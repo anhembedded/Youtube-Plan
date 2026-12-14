@@ -2,7 +2,7 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Phiên bản | 1.0 · 2026-12-14 |
+| Phiên bản | 1.1 · 2026-12-14 |
 | Trạng thái | Bản đề xuất để Owner duyệt, chưa áp dụng trên YouTube Studio |
 | Ngách | [AMN-15 · English Learning System](../Niche.md) |
 | Tệp hình | [Art/](Art/) |
@@ -17,7 +17,7 @@
 | Handle ưu tiên | `@CornerStoriesEnglish` |
 | Handle dự phòng | `@TheCornerStoriesEnglish` |
 | Khẩu hiệu hồ sơ | Everyday English through comic stories. |
-| Chữ trên banner | The Corner Stories · English Learning World |
+| Chữ trên banner | The Corner Stories |
 | Định vị | Truyện tranh tiếng Anh giao tiếp cho người học A2–B1. Xem truyện có bubble, luyện với Notebook rồi nghe lại. |
 
 Tên theo [wordmark của series](presentation-assets/08_brand_identity/masthead_the_corner_stories.png). Khẩu hiệu và định vị theo [CH-1, CH-2 và CH-7](README.md). Handle chờ kiểm tra khả dụng khi thiết lập kênh. [YouTube Help · Hồ sơ kênh](https://support.google.com/youtube/answer/2657964?hl=en)
@@ -29,11 +29,13 @@ Mở `YouTube Studio → Customization → Profile` và chọn tệp ở cột �
 | Tệp | Kích thước và dung lượng | Cách dùng |
 | :--- | :--- | :--- |
 | [avatar-800x800.png](Art/avatar-800x800.png) | PNG, 800 × 800, khoảng 962 KB | Profile picture. Crop Gemma từ tranh nhóm trước café. Kiểm crop tròn ở 98 px. |
-| [banner-2560x1440.jpg](Art/banner-2560x1440.jpg) | JPG, 2560 × 1440, khoảng 895 KB | Banner image. Dàn cast ở Leo’s Café, tên trong vùng giữa mô phỏng 1544 × 422. Một phần cast nằm dưới vùng crop điện thoại. |
+| [banner-2560x1440.jpg](Art/banner-2560x1440.jpg) | JPG, 2560 × 1440, khoảng 1,86 MB | Cảnh mới dành riêng cho banner. Tên kênh và cả sáu đầu, gồm tóc và mũ, nằm trong vùng crop 1544 × 422 đã kiểm. |
 | [watermark-150x150.png](Art/watermark-150x150.png) | PNG trong suốt, 150 × 150, khoảng 35 KB | Video watermark dự phòng. Dẫn xuất từ [icon café có sẵn](presentation-assets/04_illustrated_icons/icon_coffee.png). Kiểm vị trí với bubble và CTA trong Studio rồi chọn thời điểm hiển thị. |
-| [preview-banner-safezone.jpg](Art/preview-banner-safezone.jpg) | JPG xem thử crop điện thoại và avatar | Dùng để duyệt, kiểm lại crop trên thiết bị thật trong Studio. |
+| [preview-banner-safezone.jpg](Art/preview-banner-safezone.jpg) | JPG xem trước khung TV và crop điện thoại | Dùng để duyệt, kiểm lại crop trên thiết bị thật trong Studio. |
 
-![Xem trước banner và avatar trên điện thoại](Art/preview-banner-safezone.jpg)
+![Xem trước banner trên TV và điện thoại](Art/preview-banner-safezone.jpg)
+
+[Thông số từng nhân vật, prompt và kiểm vùng an toàn](Banner-Art-Direction.md).
 
 ### 2.1. Tranh gốc và biến thể
 
