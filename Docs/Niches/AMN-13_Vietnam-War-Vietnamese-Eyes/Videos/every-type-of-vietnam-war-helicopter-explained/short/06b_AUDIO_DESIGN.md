@@ -17,7 +17,7 @@
 
 - Một bản nhạc liền mạch `BGM-23` Curious Historical Adventure, nhẹ, có nhịp tò mò, không trailer. 101 từ @165 WPM ≈36.7s theo script v1.1; chưa có take thật. 56s là mốc tham chiếu, 5s tail S10. Không kéo giọng hoặc lấp thời lượng bằng SFX.
 - S01–S03 0–8s: hình H-21 liền mạch, VO vào ~0.5s, nhạc không lấn Flying Banana. S04–S05 8–21s: nhạc ổn định, mốc lịch sử và rotor rõ. S06–S07 21–36s: đổi màu nhạc nhẹ vào từ turbine, không fake motor. S08 36–43s: chốt câu chuyện H-21. S09 43–51s: mở rộng thế giới trực thăng, không tiếng shutter. S10 51–56s: end card, im thoại, fade sạch.
-- Chỉ dùng âm thanh kho nếu audition đạt chất lượng. Tắt âm gốc VF-03/04; VF-01 không còn dùng trong thiết kế v1.1. Không mô phỏng tiếng chiến trường. SFX là âm thiết kế, không tư liệu.
+- Chỉ dùng âm thanh kho nếu audition đạt chất lượng. Tắt âm gốc VF-03/04; `VF-01` chỉ dùng làm nền video tối tĩnh nhẹ sau chữ kết ở `S10` (tắt hoàn toàn âm gốc). Không mô phỏng tiếng chiến trường. SFX là âm thiết kế, không tư liệu.
 
 ---
 

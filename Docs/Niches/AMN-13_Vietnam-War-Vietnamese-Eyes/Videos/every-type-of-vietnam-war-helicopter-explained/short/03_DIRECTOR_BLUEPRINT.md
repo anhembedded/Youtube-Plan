@@ -53,7 +53,7 @@
 ### Module 2 — Trải nghiệm, Packaging-to-Opening Bridge & Nhịp
 
 - **Packaging (`PACKAGING-LOCKED` — Owner khóa `2026-12-14` tại `HG-1` & cập nhật tại [`SRC-609`](../../../Sources.md)):**
-  - **Tiêu đề chính (`<= 55` ký tự):** **`Before the Huey: Vietnam's Flying Banana`** (`37` ký tự — cập nhật đồng bộ với câu mở `05 v1.1`).
+  - **Tiêu đề chính (`<= 55` ký tự):** **`Before the Huey: Vietnam's Flying Banana`** (`40` ký tự — cập nhật đồng bộ với câu mở `05 v1.1`).
   - **Biến thể A/B:** **`Why Early Vietnam Helicopters Bent Like Bananas`** (`48` ký tự) · **`Why This 1961 Chopper Looked Like a Banana`** (`42` ký tự).
   - **Khung mở (`0–3 s`, vùng an toàn `y: 260–1320 px`):** Đặt ảnh thật hàng `H-21C` trên đường băng `1963` (`VA-01`) làm chủ thể trung tâm kết hợp khung đồ họa chỉ đường thân cong `03 Historical Editorial UI` (`D-217`), đối chiếu nhanh bóng cánh quạt `UH-1` (`VF-01`); không chèn chữ giật gân hay khung cảnh báo giả.
 - **Nhịp & Cầu nối (`~54–58 s`):**

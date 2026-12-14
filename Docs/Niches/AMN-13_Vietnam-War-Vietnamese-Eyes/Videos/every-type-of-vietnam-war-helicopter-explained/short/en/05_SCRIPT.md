@@ -43,8 +43,8 @@
 ### Pha 1 (`PHASE-01`): Shape Hook (`0:00 - 0:08`)
 
 #### Beat `B01` (`0:00 - 0:08` · `8s`: `non_vo=1s`, `VO avail=7s`, `cap=19w`, `script=13w`) — Meet the Flying Banana
-- **Tín hiệu hình ảnh (Visual Cue):** `VA-01` (`T1-ARCHIVE`, NARA `1963-02` flightline `H-21C` đặt lớn trong vùng an toàn `y: 260–1320 px`, giữ nguyên tỷ lệ khung ảnh; chú thích rõ `1963`). Cut thoáng cuối beat sang `VF-01` (`UH-1`, ghi công `NARA 127-R-4819`) có nhãn rõ ràng để tương phản thế hệ.
-- **Tín hiệu âm thanh (Audio Cue):** Vào VO gần như ngay trên hình H-21; pickup nhạc khám phá nhẹ chạy dưới câu đầu, không chờ intro; tắt hoàn toàn âm gốc `VF-01`.
+- **Tín hiệu hình ảnh (Visual Cue):** `VA-32` (`T1-ARCHIVE`, U.S. Army `1963-02-01` *Spatial Reveal* mở từ đường cong thân chữ U tràn trọn `1080 px` bề ngang vùng an toàn `y: 285–1185 px`, giữ nguyên tỷ lệ khung ảnh; tách riêng ghi công `1963`). Giữ nguyên hình dáng `H-21` suốt beat mở không cắt sang `Huey`.
+- **Tín hiệu âm thanh (Audio Cue):** Vào VO gần như ngay trên hình H-21; pickup nhạc khám phá nhẹ chạy dưới câu đầu, không chờ intro.
 - **Lời dẫn (Narration):**
   > Meet the Flying Banana, an early American troop transport in the Vietnam War. `[F-01]`
 
@@ -75,7 +75,7 @@
 ### Pha 4 (`PHASE-04`): Exit & Long-Form Bridge (`0:36 - 0:56`)
 
 #### Beat `B04` (`0:36 - 0:51` · `15s`: `non_vo=2s`, `VO avail=13s`, `cap=36w`, `script=29w`) — June 1964 exit, then wider fleet
-- **Tín hiệu hình ảnh (Visual Cue):** `VA-01` callback khi chốt mốc `June 1964` (`F-01`). Sau câu payoff mới mở chuỗi teaser gọn đúng mẫu (`VF-04` `CH-47` $\rightarrow$ `VA-12` mũi `AH-1G` $\rightarrow$ `VA-17` `CH-54`), mỗi hình giữ đủ thời lượng nhìn sạch không flash nhấp nháy.
+- **Tín hiệu hình ảnh (Visual Cue):** `VA-01` callback khi chốt mốc `June 1964` (`F-01`). Sau câu payoff mới mở chuỗi teaser gọn đúng mẫu (`VF-04` `CH-47` $\rightarrow$ `VA-12` mũi `AH-1G` $\rightarrow$ `VA-29` `CH-54` bụng rỗng), mỗi hình giữ trọn `1080 px` bề ngang sạch không flash nhấp nháy.
 - **Tín hiệu âm thanh (Audio Cue):** Nhạc mở rộng nhẹ nhàng ở câu kết câu chuyện; không đọc lại title Long hay tăng giọng quảng cáo; hạ êm sang đuôi tĩnh `B05`.
 - **Lời dẫn (Narration):**
   > By June nineteen sixty-four, the American Army had withdrawn the H-twenty-one from combat in Vietnam. `[F-01]`

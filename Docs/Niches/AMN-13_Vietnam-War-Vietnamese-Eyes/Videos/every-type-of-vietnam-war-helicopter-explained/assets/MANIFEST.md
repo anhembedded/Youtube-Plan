@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Kiểm Kê Ảnh Tĩnh (`VA-01..VA-28` — `9`-Field Schema)
+## 1. Kiểm Kê Ảnh Tĩnh (`VA-01..VA-32` — `9`-Field Schema)
 
 | Mã | Tên tệp cục bộ | Pixel / Mode | Lớp nguồn gốc | Giấy phép | Tác giả / Cơ quan & Ngày | URL nguồn gốc | Trạng thái & Điều kiện sử dụng |
 | :---: | :--- | :---: | :---: | :--- | :--- | :---: | :--- |
