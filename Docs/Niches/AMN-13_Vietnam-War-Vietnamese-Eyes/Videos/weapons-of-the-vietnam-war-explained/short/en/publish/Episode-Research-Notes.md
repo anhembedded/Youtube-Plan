@@ -50,8 +50,8 @@
 
 ## Corrections and updates
 
-- Corrections log for **Where They Stood: Vietnam War** is maintained alongside episode research documentation; viewers can flag any factual, date, caption, or attribution question in the comments with the timestamp (`00:SS`) and a verifiable museum or archival citation.
+- If you spot a factual, date, caption, or attribution error, please leave the episode timecode (`00:SS`) and a verifiable museum or archival citation in a comment. Material corrections are logged in [Corrections and Updates](https://github.com/anhembedded/Where-They-Stood-Vietnam-War/blob/main/Corrections-and-Updates.md). Editorial standards: [Editorial Standards](https://github.com/anhembedded/Where-They-Stood-Vietnam-War/blob/main/Editorial-Standards.md).
 
 ## Acknowledgments
 
-- Researched, written, designed, and audited by **Nathan Tran** within the solo owner workflow of **Where They Stood: Vietnam War**. No external academic adviser is credited.
+- Researched, written, designed, and reviewed by **Nathan Tran** for **Where They Stood: Vietnam War**. No external academic adviser is credited.

@@ -24,7 +24,7 @@
 
 ## 2. Phần Mô tả Video (Video Description — Copy-Paste Ready)
 
-> **Lưu ý trước khi đăng (Owner):** Khối `text` dưới đây đã **xóa 100% mã hệ thống nội bộ**. Hãy thay **`[PUBLIC LONG-FORM EPISODE URL]`** bằng URL YouTube tập dài vừa đăng (`The Weapons of the Vietnam War Explained`) và **`[PUBLIC RESEARCH NOTES URL]`** bằng URL công khai của [`Episode-Research-Notes.md`](Episode-Research-Notes.md) (trước khi bấm Publish). Khi đăng lên **Facebook Reels**, gỡ hoặc thay dòng `Watch via Related Video below` theo mô tả Reels bên dưới.
+> **Lưu ý trước khi đăng (Owner):** Khối `text` dưới đây đã **xóa 100% mã hệ thống nội bộ** và đã gắn sẵn URL Research Notes công khai trên **`Where-They-Stood-Vietnam-War`**. Trước khi bấm Publish, chỉ cần thay **`[PUBLIC LONG-FORM EPISODE URL]`** bằng URL YouTube tập dài vừa đăng (*The Weapons of the Vietnam War Explained*). Khi đăng lên **Facebook Reels**, gỡ hoặc thay dòng liên quan `Related Video` theo ghi chú Reels bên dưới.
 
 ```text
 At first glance, Vietnam's 1962 K-50M submachine gun looks unmistakably related to the Soviet WWII PPSh-41 — yet its records trace an unexpected trail across three countries.
@@ -37,7 +37,9 @@ The Weapons of the Vietnam War Explained:
 
 SOURCES & CREDITS
 Full bibliography and archival documentation:
-[PUBLIC RESEARCH NOTES URL]
+https://github.com/anhembedded/Where-They-Stood-Vietnam-War/blob/main/episodes/ep04-weapons-of-the-vietnam-war-explained/short-k50m/Episode-Research-Notes.md
+Editorial Standards: https://github.com/anhembedded/Where-They-Stood-Vietnam-War/blob/main/Editorial-Standards.md
+Corrections & Updates: https://github.com/anhembedded/Where-They-Stood-Vietnam-War/blob/main/Corrections-and-Updates.md
 
 • Primary Archive: U.S. Defense Intelligence Agency (DIA DST-1110H-394-76, Aug 1983, pp. 65, 81–82; DST-1110H-163-76, p. 69, Public Domain).
 • Historical Reporting: VTC News / Thời Đại (2017).
@@ -100,6 +102,6 @@ Where They Stood, Vietnam War weapons, K-50M submachine gun, PPSh-41, Vietnam Wa
   - `SC-S11` (`57.20–63.10 s`, `5.90 s`): Hiển thị cặp `PPSh-41` & `K-50M` trên dải trên (`y: 310–560 px`), tiêu đề `The Weapons of the Vietnam War Explained` và chỉ dẫn `Watch via Related Video below` + mũi tên đồng (`y: 668–1094 px`). Câu thoại kết `T12` kết thúc lúc `61.24 s`, chừa **`1.86 s` giữ tĩnh sạch (`61.24–63.10 s`)** hoàn toàn trên nền Obsidian (không che bởi phụ đề hay thanh UI đáy YouTube Shorts).
 - **Danh sách kiểm trước bấm Publish (`Owner` xác nhận trước khi đăng):**
   - [ ] Đã kiểm bản `.mkv` (`a35d51dd8feb`) trên điện thoại thật tại **`🔴 HG-3`**.
-  - [ ] Đã thay `[PUBLIC LONG-FORM EPISODE URL]` và `[PUBLIC RESEARCH NOTES URL]` bằng đường dẫn công khai thật (không giữ placeholder).
+  - [ ] Đã thay `[PUBLIC LONG-FORM EPISODE URL]` bằng URL YouTube công khai của tập dài (*The Weapons of the Vietnam War Explained*) *(đã gắn sẵn URL Research Notes trên `Where-They-Stood-Vietnam-War`)*.
   - [ ] Đã chọn **Related Video** trỏ về tập dài *The Weapons of the Vietnam War Explained* trong YouTube Studio và bật **Altered or synthetic content = Yes**.
   - [ ] Khi cross-post lên Facebook Reels, đã gỡ chữ `"Related Video"` trong mô tả Reels và dùng link YouTube tập dài ở mô tả / bình luận ghim.

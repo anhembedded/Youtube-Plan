@@ -41,7 +41,7 @@ Ba ứng viên do Owner cung cấp đã lưu tại `photo-set/` thay thế bộ 
 
 ## 4. Description (Copy-Paste Ready — YouTube)
 
-Khối dưới giữ nguồn ghi công từ bản gốc. **Trước khi đăng:** thay `[PUBLIC RESEARCH NOTES URL]` bằng URL công khai thật; đối chiếu từng asset và license với Research Notes, thêm permalink và thông tin ghi công/thay đổi theo điều kiện license. Không đăng placeholder. Các chapter timecode đã cập nhật đồng bộ 1:1 theo `timeline.json` (`08:46` / `525.96 s`) của bản `.mkv` `c0bd091b9938`.
+Khối dưới giữ nguồn ghi công từ bản gốc và đã gắn URL công khai trên kho **`Where-They-Stood-Vietnam-War`**. Trước khi cập nhật công khai hoàn chỉnh, kiểm tra từng hyperlink trên GitHub và thêm permalink nếu license yêu cầu chi tiết hơn. Các chapter timecode đã đồng bộ 1:1 theo `timeline.json` (`08:46` / `525.96 s`) của bản `.mkv` `c0bd091b9938`.
 
 ```text
 From World War II-era weapons to Vietnam's own workshop designs and the enormous B-52 bomber, the Vietnam War brought together generations of military technology.
@@ -65,7 +65,11 @@ CHAPTERS
 
 SOURCES & RESEARCH NOTES
 Full bibliography, archival film references, museum credits and applicable licenses:
-[PUBLIC RESEARCH NOTES URL]
+https://github.com/anhembedded/Where-They-Stood-Vietnam-War/blob/main/episodes/ep04-weapons-of-the-vietnam-war-explained/Episode-Research-Notes.md
+
+Editorial Standards & Corrections Log:
+https://github.com/anhembedded/Where-They-Stood-Vietnam-War/blob/main/Editorial-Standards.md
+https://github.com/anhembedded/Where-They-Stood-Vietnam-War/blob/main/Corrections-and-Updates.md
 
 Archival motion pictures and collections cited:
 • U.S. National Archives (NARA) Motion Pictures: ARC 31818; 127-R-4819 (CC BY 3.0); USAF 1968 (Ubon RTAFB); U.S. Army DASPO 1040VI0779 / 1040VI0781 / 1040VI0787 / 1040VI1524.

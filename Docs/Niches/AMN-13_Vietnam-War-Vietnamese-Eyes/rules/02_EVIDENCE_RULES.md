@@ -116,8 +116,12 @@ Tuyệt đối cấm AI tạo sinh giả làm ảnh tư liệu lịch sử hoặ
 
 1. **Trong phim:** Hiện thẻ nguồn tại số liệu, quyết định, trích dẫn hoặc bất đồng làm thay đổi cách hiểu; ảnh/phim/văn kiện lưu trữ luôn có nhãn xuất xứ tại chỗ (`source-tag`).
 2. **Cuối phim dài:** Đặt `Selected Sources` (`3–4` tài liệu trụ cột, đủ thời gian đọc trên điện thoại) trước End Screen và dẫn đến Research Notes trong mô tả.
-3. **Research Notes mỗi tập:** Dùng [mẫu của kênh](../Channel/Episode-Research-Notes.template.md) viết bản công khai, **loại bỏ 100% mã nội bộ (`SRC-n`, `VA-n`, `F-n`, `Bnn`) và link giữ chỗ** trước khi xuất bản.
-4. **Cấp kênh:** Dẫn đến [Editorial Standards](../Channel/Editorial-Standards.md) và [Corrections & Updates](../Channel/Corrections-and-Updates.md).
+3. **Research Notes mỗi tập & Kho công khai (`Where-They-Stood-Vietnam-War`):** Dùng [mẫu của kênh](../Channel/Episode-Research-Notes.template.md) viết bản công khai, **loại bỏ 100% mã nội bộ (`SRC-n`, `VA-n`, `F-n`, `Bnn`, `[G-n]`, `Gap n`, `AMN-13`, tên file `02_SOURCE_DOSSIER.md` / `07_REVIEW_REPORT.md`) và mọi link giữ chỗ** trước khi xuất bản. Bản sạch được sao chép, thêm vào mục lục `README.md` và push lên kho GitHub công khai của kênh **`https://github.com/anhembedded/Where-They-Stood-Vietnam-War`** (bản clone nội bộ cùng cấp thư mục: `../Where-They-Stood-Vietnam-War`) tại đường dẫn:
+   - Tập dài chính thức: `episodes/ep<NN>-<slug>/Episode-Research-Notes.md` (ví dụ `episodes/ep04-weapons-of-the-vietnam-war-explained/Episode-Research-Notes.md`), đánh số `epNN` nối tiếp tập gần nhất trên kho.
+   - Bản ngắn phễu (`short/en`) của cùng tập: đặt cạnh tập dài tại `episodes/ep<NN>-<slug>/short-<subslug>/Episode-Research-Notes.md` (hoặc gộp mục riêng nếu dùng chung URL).
+   - Mục **Corrections and updates** trong mỗi file dẫn thẳng về [`Corrections-and-Updates.md`](https://github.com/anhembedded/Where-They-Stood-Vietnam-War/blob/main/Corrections-and-Updates.md) và [`Editorial-Standards.md`](https://github.com/anhembedded/Where-They-Stood-Vietnam-War/blob/main/Editorial-Standards.md) trên chính kho công khai đó.
+   - `Publish-Pack.md` ở Tầng 8 chỉ được khóa sạch khi đã điền URL `https://github.com/anhembedded/Where-They-Stood-Vietnam-War/blob/main/...` thật (cấm giữ placeholder `[PUBLIC RESEARCH NOTES URL]`).
+4. **Cấp kênh:** Dẫn đến [`Editorial-Standards.md`](https://github.com/anhembedded/Where-They-Stood-Vietnam-War/blob/main/Editorial-Standards.md) (bản nguồn repo: [Editorial-Standards](../Channel/Editorial-Standards.md)) và [`Corrections-and-Updates.md`](https://github.com/anhembedded/Where-They-Stood-Vietnam-War/blob/main/Corrections-and-Updates.md) (bản nguồn repo: [Corrections-and-Updates](../Channel/Corrections-and-Updates.md)).
 
 | Tầng | Bàn giao `CH-9` |
 | :--- | :--- |
@@ -125,4 +129,4 @@ Tuyệt đối cấm AI tạo sinh giả làm ảnh tư liệu lịch sử hoặ
 | 3–5 · Đạo diễn, cấu trúc và kịch bản | Chọn nhịp hiện chứng cứ, giữ `Spoken Alias` trong lời, chừa chỗ `Selected Sources` trước End Screen, soạn Research Notes theo nhịp. |
 | 6 · Storyboard | Chốt chữ thẻ, vị trí, thời lượng và nhãn `T1`–`T6` / `T8` (nếu thuộc diện `D-189`) được phép hiện. |
 | 7 · Phản biện | Đối chiếu thẻ trên hình, lời dẫn và Research Notes, kể cả phần còn tranh luận. |
-| 8 · QC và chuẩn bị phát hành | Kiểm độ đọc trên điện thoại, cập nhật timecode theo bản dựng, kiểm sạch mã nội bộ trước khi trình `HG-3`. |
+| 8 · QC và chuẩn bị phát hành | Kiểm độ đọc trên điện thoại, cập nhật timecode theo bản dựng, kiểm sạch mã nội bộ, push `Episode-Research-Notes.md` lên kho công khai `https://github.com/anhembedded/Where-They-Stood-Vietnam-War` (`../Where-They-Stood-Vietnam-War`) và điền URL thật vào `Publish-Pack.md` trước khi trình `HG-3`. |
