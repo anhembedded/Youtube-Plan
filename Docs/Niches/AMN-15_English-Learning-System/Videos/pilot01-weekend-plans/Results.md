@@ -145,3 +145,7 @@ Bản dựng 1080p30 tích hợp 13 ảnh mở đầu và 8 pose Gemma, cùng th
 
 - Đã dựng lại từ timeline và các lớp nguồn, qua bản nền v2.34. Bản xuất `pilot01-v235-1080p-review.mp4` lưu ngoài Git trong `Videos/AMN-15/Pilot01-v235/delivery/`. Các bước ghép lại dùng `libx264` vì máy không có NVENC. SHA-256 của bản dựng lại là `b259a0b2ee6bac89c7c69aec3e7aef27611120641d5b7bb49d9353d2270fb83a`.
 - Recipe xác nhận MP4 1920×1080, 30 fps, 23.265 frame, 775,5 s và bảy chapter. Giải mã hết file thành công, 1.551 mẫu kiểm không có khung gần đen. Tương quan thấp nhất của tám cửa sổ âm thanh với bản nền là 0.99937. QG-6 chờ Owner xem hình và nghe trên điện thoại ở tốc độ thật.
+
+## Bản duyệt v2.36 · Lỗi Python ở cảnh Cap (2026-12-14)
+
+Đã thay hình ở 00:35,800 và 08:50,400 theo lựa chọn của Owner (chat 2026-12-14). Bản MP4 lưu ngoài Git tại `Videos/AMN-15/Pilot01-v235/delivery/pilot01-v236-1080p-review.mp4`. [Khung, cách dựng và kết quả kiểm](owner-review/cap-code-v236/README.md). QG-6 chờ xem hình và nghe ở tốc độ thật.

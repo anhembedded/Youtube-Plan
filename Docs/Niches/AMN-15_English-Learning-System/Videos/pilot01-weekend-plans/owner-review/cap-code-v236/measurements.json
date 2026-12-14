@@ -1,0 +1,31 @@
+{
+  "file": "pilot01-v236-1080p-review.mp4",
+  "sha256": "eb8448efec98fba3a9e5c58236a07417c01ea68d9aff389855346bf828ed7568",
+  "audio_hash": "SHA256=174966710d6475761bfa132f03feb2d528990e6dbb2ca50e1f6fb3b3da6f1603",
+  "chapters": 7,
+  "frames": 23265,
+  "fps": 30,
+  "duration": 775.5,
+  "changed_frame_ranges_end_exclusive": [
+    [
+      1074,
+      1137
+    ],
+    [
+      15912,
+      15975
+    ]
+  ],
+  "mean_luma_delta_at_boundary_frames": {
+    "1073": 0.225,
+    "1074": 0.338,
+    "1105": 0.339,
+    "1136": 0.339,
+    "1137": 0.148,
+    "15911": 0.227,
+    "15912": 0.338,
+    "15943": 0.339,
+    "15974": 0.339,
+    "15975": 0.156
+  }
+}
