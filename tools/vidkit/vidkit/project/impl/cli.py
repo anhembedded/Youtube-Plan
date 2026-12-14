@@ -83,7 +83,7 @@ def _add_video_commands(sub) -> None:
     add_make_arguments(sub.add_parser("video-make", help="check, subtitles, build, review and manifest of one video in one command"))
     add_review_arguments(sub.add_parser("video-review", help="the numbered checks and contact sheets of a rendered video"))
     add_storyboard_arguments(sub.add_parser("video-storyboard", help="draw storyboard frames and contact sheets without needing voice or sounds"))
-    add_describe_arguments(sub.add_parser("video-describe", help="print scenes.json key docs or regenerate schemas and KEYS.md"))
+    add_describe_arguments(sub.add_parser("video-describe", help="print layer key docs or regenerate schemas and KEYS.md"))
     add_cutout_arguments(sub.add_parser("video-cutout", help="cut museum objects out of their photographs (needs the optional matting packages)"))
     add_track_arguments(sub.add_parser("video-track", help="follow a region through a clip and write its path to track.json (needs vidkit[motion])"))
     add_proxy_arguments(sub.add_parser("video-proxy", help="make small all-intra proxies of footage files to look at and seek quickly"))

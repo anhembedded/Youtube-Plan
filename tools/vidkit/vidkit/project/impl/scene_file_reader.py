@@ -22,6 +22,7 @@ from .intent_wiring import expand_intent_scenes
 from .scene_includes import resolve_includes, scene_pointer
 from .fx_names import canonical_fx
 from .camera_units import mixed_camera_units
+from .pack_tables import with_pack_tables
 from .scene_key_checker import check_keys, check_kinds
 from .scene_subjects import parse_subjects
 
@@ -67,8 +68,10 @@ def fx_fields() -> tuple[tuple[str, tuple[str, ...]], ...]:
 class SceneFileReader(SceneReader):
     """Parses and validates scenes.json in a single pass with typo detection."""
 
-    def __init__(self, particle_presets: dict[str, dict] | None = None) -> None:
-        self._particle_presets = particle_presets or {}
+    def __init__(self, particle_presets: dict[str, dict] | None = None, looks: dict[str, dict] | None = None, easings: dict[str, str] | None = None,
+                 defaults: dict | None = None) -> None:
+        """The tables of the niche pack a compiled timeline may name: `particle_presets`, `looks`, `easings` and `defaults` (VK-133, VK-129, VK-130, VK-144, VK-177)."""
+        self._pack_tables = {k: v for k, v in (("particle_presets", particle_presets), ("looks", looks), ("easings", easings), ("defaults", defaults)) if v}
 
     def read(self, path: Path, lang: str, reporter: Reporter | None = None) -> SceneFileSpec:
         if not path.is_file():
@@ -109,8 +112,7 @@ class SceneFileReader(SceneReader):
         joins = [self._parse_join(sc.get("join"), file, []) if isinstance(sc, dict) else None for sc in scenes]
         plain = {**data, "scenes": [{k: v for k, v in sc.items() if k != "join"} if isinstance(sc, dict) else sc for sc in scenes]}
         diagnostics: list[Diagnostic] = []
-        if self._particle_presets:
-            plain["pack"] = {**plain.get("pack", {}), "particle_presets": self._particle_presets}
+        plain = with_pack_tables(plain, self._pack_tables)
         spec = self._parse_and_validate(plain, file, diagnostics)
         self._report_diagnostics(diagnostics, reporter, file)
         return replace(spec, scenes=tuple(replace(sc, join=joins[k]) for k, sc in enumerate(spec.scenes)))

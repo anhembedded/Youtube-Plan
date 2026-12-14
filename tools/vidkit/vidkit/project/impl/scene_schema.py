@@ -188,9 +188,13 @@ def describe_markdown() -> str:
     True
     """
     lines = [
-        "# Từ điển khóa `scenes.json`",
+        "# Từ điển khóa của một lớp (`layer` trong `timeline.json`)",
         "",
         "Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`python -m vidkit video-describe --write-docs`, D-178, VK-98). Không sửa tay.",
+        "",
+        "Chỉ hai nhóm bảng áp dụng cho `timeline.json` (D-213): **Khóa chung của mọi lớp** và các bảng **Hiệu ứng**; mọi giờ trong một lớp là giây tính từ đầu clip chứa nó "
+        "(`docs/modules/timeline.md` §4.1, §4.6) và mốc `{\"say\": ...}` không dùng được (chỉ nhận số và `\"end\"`). Các bảng còn lại (khóa cấp cao nhất, cảnh, camera, tiêu đề, phụ đề, "
+        "tiếng động, nhạc nền) là của tệp `scenes.json` cũ, đã gỡ; giữ để tra cứu.",
         "",
     ]
     for title, specs in _sections().values():

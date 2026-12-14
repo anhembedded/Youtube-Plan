@@ -24,8 +24,8 @@ def _occlusion_project(root: Path, cover: bool = True) -> Path:
     slab = {"fx": "comic-motion", "picture": "VA-04", "motion_kind": "static"}
     tl = json.loads((root / "timeline.json").read_text(encoding="utf-8"))
     tl["tracks"][0]["clips"][1]["picture"] = "VA-03"
-    # key times are seconds from the start of the scene the overlay clip sits in
-    enter = {**slab, "keys": [{"t": 0.6, "x": 1920.0, "ease": "linear"}, {"t": 1.0, "x": 0.0}]}
+    # key times are seconds from the start of the overlay clip itself (timeline design 4.6, VK-166): the entering slab starts at its clip start, 0.6 s into the scene
+    enter = {**slab, "keys": [{"t": 0.0, "x": 1920.0, "ease": "linear"}, {"t": 0.4, "x": 0.0}]}
     leave = {**slab, "keys": [{"t": 0.0, "x": 0.0, "ease": "linear"}, {"t": 0.4, "x": -1920.0}]}
     tl["tracks"].insert(1, {"name": "slab", "kind": "overlay", "clips": [{"id": "PL1", "start": 0.6, "duration": 0.4, "layer": enter}, {"id": "PL2", "start": 1.0, "duration": 0.4, "layer": leave}]})
     (root / "timeline.json").write_text(json.dumps(tl), encoding="utf-8")

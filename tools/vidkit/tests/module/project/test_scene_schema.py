@@ -97,6 +97,15 @@ class TestSceneSchema(unittest.TestCase):
         self.assertEqual(json.loads(scene_path.read_text(encoding="utf-8")), scene_schema())
         self.assertEqual(keys_path.read_text(encoding="utf-8"), describe_markdown())
 
+    def test_vk98_the_key_dictionary_describes_the_timeline_layer_and_offers_no_say_moment(self):
+        """VK-98 (review of 2026-12-14): `KEYS.md` is titled for the layer of `timeline.json`, says that times count from the clip start, and its `target_span` does not offer a `{"say": ...}` moment, which the timeline refuses."""
+        text = describe_markdown()
+        self.assertTrue(text.startswith("# Từ điển khóa của một lớp (`layer` trong `timeline.json`)"))
+        self.assertIn("giây tính từ đầu clip", text)
+        row = next(line for line in text.splitlines() if line.startswith("| `target_span`"))
+        self.assertIn("bị từ chối", row)
+        self.assertNotIn("hoặc mốc", row)
+
     def test_real_projects_match_the_schema(self):
         schema = scene_file_schema()
         scene_files = sorted((REPO / "Docs").rglob("scenes.json"))

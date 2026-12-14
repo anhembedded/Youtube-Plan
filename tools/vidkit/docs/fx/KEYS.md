@@ -1,6 +1,8 @@
-# Từ điển khóa `scenes.json`
+# Từ điển khóa của một lớp (`layer` trong `timeline.json`)
 
 Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`python -m vidkit video-describe --write-docs`, D-178, VK-98). Không sửa tay.
+
+Chỉ hai nhóm bảng áp dụng cho `timeline.json` (D-213): **Khóa chung của mọi lớp** và các bảng **Hiệu ứng**; mọi giờ trong một lớp là giây tính từ đầu clip chứa nó (`docs/modules/timeline.md` §4.1, §4.6) và mốc `{"say": ...}` không dùng được (chỉ nhận số và `"end"`). Các bảng còn lại (khóa cấp cao nhất, cảnh, camera, tiêu đề, phụ đề, tiếng động, nhạc nền) là của tệp `scenes.json` cũ, đã gỡ; giữ để tra cứu.
 
 ## Khóa cấp cao nhất (`scenes.json`)
 
@@ -119,7 +121,7 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 | `enter` | `string` | — | Kiểu vào có tên cho lớp (`rise`, `fade`, `pop`, `slide_left`, `slide_right`). |
 | `exit` | `string` | — | Kiểu ra có tên cho lớp (`fade`, `sink`). |
 | `emphasis` | `any` | — | Kiểu nhấn có tên ở giữa lớp (`pulse`) hoặc cấu hình nhấn chữ của thẻ `FX-07`. |
-| `keys` | `list` | — | Khóa thô biến đổi lớp `[{t, x, y, scale, opacity, rotate, ease}]`; `ease` là tên đường cong (`out_cubic`, `in_out_back`, `bezier(0.2,0,0,1)` hay tên trong `pack.easings`). |
+| `keys` | `list` | — | Khóa thô biến đổi lớp `[{t, x, y, scale, opacity, rotate, ease}]`; `t` là giây tính từ đầu clip chứa lớp (`docs/modules/timeline.md` §4.6); `ease` là tên đường cong (`out_cubic`, `in_out_back`, `bezier(0.2,0,0,1)` hay tên trong `pack.easings`). |
 | `id` | `string` | — | Tên của lớp trong cảnh để lớp khác đi theo (`parent`); mỗi tên dùng một lần. |
 | `parent` | `string` | — | Tên lớp cha (`id`) đã khai trước: lớp này đi theo biến đổi của lớp cha. |
 | `parent_offset` | `any` | — | Lệch `[x, y]` pixel so với lớp cha, quay và co theo lớp cha. Đơn vị: px. |
@@ -505,7 +507,7 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 
 | Khóa | Kiểu | Mặc định | Mô tả |
 |---|---|---|---|
-| `look` | `string` | — | Tên tông màu trong `pack.looks` (thay bằng các số bên dưới khi đọc cảnh). |
+| `look` | `string` | — | Tên tông màu trong `looks` của `pack.json` ngách (thay bằng các số bên dưới khi đọc cảnh); tên chưa định nghĩa bị từ chối, không có mặc định. |
 | `brightness` | `number` | — | Độ sáng của mọi lớp bên dưới (1 = giữ nguyên). |
 | `contrast` | `number` | — | Độ tương phản (1 = giữ nguyên). |
 | `saturation` | `number` | — | Độ bão hòa màu (1 = giữ nguyên, 0 = trắng đen). |
@@ -523,7 +525,7 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 | `box_ratio` | `any` | — | Hộp bong bóng `[x0, y0, x1, y1]` theo phần khung. |
 | `tail_tip_ratio` | `any` | — | Đầu đuôi bong bóng `[x, y]` theo phần khung. |
 | `target_phrase` | `string` | — | Cụm lời được nói cùng lúc bong bóng hiện. |
-| `target_span` | `list` | — | Khoảng nói cụm đó `[bắt đầu, kết thúc]`, mỗi đầu là giây hoặc mốc `{"say": ...}`. |
+| `target_span` | `list` | — | Khoảng nói cụm đó `[bắt đầu, kết thúc]`, mỗi đầu là số giây tính từ đầu clip hoặc `"end"`; mốc `{"say": ...}` bị từ chối ở `timeline.json`. |
 | `picture` | `string` | — | Mã ảnh RGBA của bong bóng đã tách (`extracted_overlay`). |
 | `pop_seconds` | `number` | — | Thời gian bong bóng bật ra (mặc định 0,14 giây). |
 | `text_box_ratio` | `any` | — | Vùng chữ bên trong PNG giấy `[x0,y0,x1,y1]` theo tỷ lệ ảnh. Bật chữ thời gian dựng cho `extracted_overlay`; tô `target_phrase` đúng `target_span`. |

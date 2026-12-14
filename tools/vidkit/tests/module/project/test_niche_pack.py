@@ -25,6 +25,19 @@ class TestPackLoader(unittest.TestCase):
             pack = JsonNichePackLoader(Path(tmp)).load("X")
         self.assertEqual((pack.font_family, pack.lint.source_line, pack.lint.still_seconds, pack.theme, pack.review), ("Foo", True, None, Theme(), ReviewProfile()))
 
+    def test_vk177_a_pack_may_carry_looks_easings_and_defaults(self):
+        """VK-177: `looks`, `easings` and `defaults` of `pack.json` load into the pack as plain tables; a table of the wrong kind is refused naming the file."""
+        with tempfile.TemporaryDirectory() as tmp:
+            pack_in(Path(tmp), "X", {"schema": 1, "looks": {"warm": {"tint": [255, 170, 80], "tint_amount": 0.2}}, "easings": {"snap": "bezier(0.2,0,0,1)"},
+                                     "defaults": {"effect": {"strength": 0.8}}}, "X_name")
+            pack = JsonNichePackLoader(Path(tmp)).load("X")
+            self.assertEqual((pack.looks, pack.easings, pack.defaults), ({"warm": {"tint": (255, 170, 80), "tint_amount": 0.2}}, {"snap": "bezier(0.2,0,0,1)"}, {"effect": {"strength": 0.8}}))
+            self.assertEqual((NichePack("N").looks, NichePack("N").easings, NichePack("N").defaults), ({}, {}, {}))
+            pack_in(Path(tmp), "X", {"schema": 1, "looks": ["warm"]}, "X_name")
+            with self.assertRaises(VidkitError) as caught:
+                JsonNichePackLoader(Path(tmp)).load("X")
+            self.assertIn("pack.json", str(caught.exception))
+
     def test_a_pack_may_set_the_pacing_rules_and_the_defaults_hold_without_them(self):
         """VK-65: `pacing` of a pack sets the seconds of each kind of pause, the longest stretch of speech and the gap that ends a stretch; without it the rules of `PacingRules` apply;
         a limit of 0 is refused naming the file."""

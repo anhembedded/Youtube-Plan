@@ -142,3 +142,6 @@ class NichePack:
     focus_height: float = 0.5
     pacing: PacingRules = field(default_factory=PacingRules)
     particle_presets: dict[str, dict] = field(default_factory=dict)
+    looks: dict[str, dict] = field(default_factory=dict)
+    easings: dict[str, str] = field(default_factory=dict)
+    defaults: dict = field(default_factory=dict)

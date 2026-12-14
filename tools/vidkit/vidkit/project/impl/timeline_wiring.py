@@ -50,5 +50,5 @@ def timeline_builder(scenes: ProjectSceneBuilder, audio: AudioPlanner, pack: Nic
     """
     style = pack.subtitles
     captions = SplitterCaptionPlanner(CharShareCaptionSplitter(style.max_chars, style.punctuation_min, style.min_seconds, style.merge_max))
-    return TimelineVideoBuilder(timeline_analyst(pack), SceneEditCompiler(RatioFrameFitter()), scenes, audio, SceneFileReader(pack.particle_presets), HashedVoiceJoiner(FfmpegSoundMixer()),
+    return TimelineVideoBuilder(timeline_analyst(pack), SceneEditCompiler(RatioFrameFitter()), scenes, audio, SceneFileReader(pack.particle_presets, pack.looks, pack.easings, pack.defaults), HashedVoiceJoiner(FfmpegSoundMixer()),
                                 captions, SrtWriter(), edit_defaults(pack), dry)
