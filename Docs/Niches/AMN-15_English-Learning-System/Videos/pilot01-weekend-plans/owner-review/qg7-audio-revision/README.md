@@ -65,3 +65,7 @@ Rà độ đổi hình ở 320 px tại ngưỡng FFmpeg scene score 0,30 đánh
 File duyệt ngoài Git là `pilot01-v241-1080p-review.mp4`. Giữ 13:03,5, 1080p30 và bảy chapter, giải mã toàn bộ. AAC giống v2.39/v2.40 theo packet hash. Notebook v2.40, Takeaways 22 s và End Screen 7 s tiếp tục dùng qua cùng vị trí hình. Rà cửa sổ Your Turn cho khoảng 7,36 s giữa câu hỏi và đáp mẫu dựa trên mốc ASR. Đo cắt và spot check bổ sung cho rà thủ công, chưa có bảng shot toàn tập đủ trường của craft_signals.
 
 QG-7 tiếp tục REVISE. Đã hoàn tất hai ô trích và hai lỗi chớp. Chờ rà mối nối âm thanh bằng tai, nghe xác nhận các cue ASR còn bất nhất, đối chiếu nguồn ngoài vùng thay, và duyệt phạm vi/HG-2/HG-3. File Notebook đã chuẩn bị, còn thiếu URL công khai. [Gói đăng nháp](../../long/en/publish/Publish-Pack.md).
+
+### Lượt QG-7 sau v2.41
+
+Đã chạy lại với [162 hàng shot](v241-shot-table.json), [kiểm âm và craft](v241-audio-and-craft-audit.md). [Báo cáo](../../long/07_REVIEW_REPORT.md) dẫn các cửa sổ còn mở theo đúng SHA.

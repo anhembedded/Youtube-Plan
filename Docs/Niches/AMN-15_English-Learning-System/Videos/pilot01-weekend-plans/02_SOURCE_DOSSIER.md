@@ -89,3 +89,7 @@
 ## Phúc kiểm nguồn bản duyệt v2.39
 
 S04 thay nguyên vùng nhạc VA-763 bằng mix tái xuất từ VP-032 có BGM-01. Hai vùng âm thanh nhúng ENV06-B dùng BGM-01 và VA-321 theo recipe. [Hồ sơ thay thế và giới hạn kiểm](owner-review/qg7-audio-revision/README.md#bản-duyệt-v239--2026-12-14). Quyền dùng VA-763 trong các bản lịch sử và xác minh nguồn toàn bản v2.39 vẫn là các mục mở trong [ERR-L01](long/07_REVIEW_REPORT.md).
+
+## Đối chiếu nguồn theo SHA v2.41
+
+Hook, nền café/chợ, hai vùng thay S04/gallery, các take kiểm và phần lớn chuỗi VA-837 đã có đối chiếu waveform hoặc recipe tới bản xuất. Vùng đầu mix thừa kế còn thiếu xác nhận từng lớp ở mốc 00:19,1, 00:20,1 và 00:52,6, cùng Replay. [Đối chiếu và giới hạn](owner-review/qg7-audio-revision/v241-audio-and-craft-audit.md).

@@ -5,6 +5,9 @@
 - [Gói đăng nháp v2.41](../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/publish/Publish-Pack.md) và [PDF Notebook nhẹ](../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/booklet/Corner-Notebook-Weekend-Plans.pdf) đã có. URL Notebook công khai còn thiếu. Hồ sơ QG-7 tiếp tục REVISE, chưa có HG-1 bảy chương, HG-2 hay HG-3. Giữ bản v2.35 người dùng đã chốt. Loại bỏ suy diễn PASS từ scan hoặc ASR.
 - [Tiếp nối đúng lỗi và mốc](../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/07_REVIEW_REPORT.md). Nghe các cue còn bất nhất, rà đủ provenance của mix thừa kế, hoàn thiện shot log, rồi trình nghiệm thu điện thoại và đúng file.
 
+- Rà lại v2.41 đã chạy 162 shot và QG-7 độc lập. [Hồ sơ cue và mix](../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/qg7-audio-revision/v241-audio-and-craft-audit.md) thay cho nhắc làm bảng shot. Hai cue và ba vùng mix còn cần kiểm theo báo cáo. Gói WAV đối chiếu cục bộ `v241-audio-cue-review.zip`.
+- [Bộ thiết lập YouTube The Corner Stories](../Docs/Niches/AMN-15_English-Learning-System/Channel/branding-review/README.md) dùng tranh kênh Owner gửi và tên mới. Zip cục bộ `The-Corner-Stories-channel-kit.zip`. Handle chưa xác nhận trên Studio.
+
 ---
 
 # Bàn giao mới nhất · AMN-15 Pilot 01 long/en (2026-12-14)

@@ -1,5 +1,7 @@
 # Cấu hình Kênh & Hồ sơ Thương hiệu (`AMN-15` — English Learning System)
 
+[Bộ thiết lập YouTube và ảnh The Corner Stories](branding-review/README.md) · Bản đề xuất để duyệt, chưa áp vào Studio.
+
 > **Trạng thái kích hoạt:** Đang cập nhật theo [D-214](../../../Decisions/D-214_accept-pro014-to-pro017-amn15-complete-pilot01-ecosystem.md) (`EPIC-042` nâng cấp trọn vẹn `Pilot 01` theo triết lý *Meaning Through Experience & No Vietnamese Narration*), chưa đặt tên kênh công khai và chưa tạo tài khoản/repo công khai cho tới khi hoàn tất các cổng duyệt.
 
 | Mã | Quy chuẩn thiết kế (`SL-04 v0.3`) | Nguồn xuất xứ (`Research/` & Quyết định) |

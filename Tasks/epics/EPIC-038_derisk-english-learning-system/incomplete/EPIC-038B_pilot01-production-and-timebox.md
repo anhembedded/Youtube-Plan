@@ -77,6 +77,10 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 
 ## Resume
 
+- **2026-12-14 · Tái kiểm v2.41.** Đã đối chiếu nguồn theo SHA, trích gói nghe hai cue và mối nối. 162 hàng shot đã chạy craft_signals; ERR-L06 đóng trong phạm vi bảng và ID âm. [QG-7](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/07_REVIEW_REPORT.md) tiếp tục REVISE.
+- **Tiếp theo.** Nghe hai cue FP-S04-01 và FP21, các mối nối S04/gallery, xác nhận từng lớp ở ba vùng mix cũ, xử lý AA-24 và duyệt HG-1/2/3. Gói đăng cần URL Notebook công khai.
+
+
 - **2026-12-14 · v2.41.** Đã bỏ hai frame chớp mặt tiền café trong mỗi lượt truyện, giữ nguyên nhịp và thoại. Bản duyệt đã giải mã và xác minh AAC. [Ảnh đối chiếu và số đo](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/qg7-audio-revision/README.md#bản-duyệt-v241--2026-12-14).
 
 - **2026-12-14 · v2.40.** Đã sửa hai ô trích Notebook, kiểm độc lập, giải mã toàn tập và xác minh AAC trùng v2.39. Đã rà dấu vết các cue thay toàn timeline, sàng lọc lời phát theo 101 cửa sổ và chuẩn bị bản Notebook nhẹ cùng gói đăng. [Kết quả](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/qg7-audio-revision/README.md#bản-duyệt-v240--2026-12-14).

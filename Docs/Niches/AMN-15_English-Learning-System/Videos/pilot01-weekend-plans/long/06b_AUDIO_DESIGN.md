@@ -257,3 +257,7 @@ Giữ ORI-01 và năm trích đoạn. Ví dụ mới dùng Jessica hoặc Mark t
 ## Mix thử v2.39
 
 Hai lượt S04 dùng mix tái xuất VP-032 với BGM-01 tại MUS03, khôi phục tiếng cười Jessica tại 01:04,430 và 09:19,030. Hai lượt ENV06-B dùng BGM-01 và VA-321 thay âm thanh nhúng trong vùng đã khớp 2,7 s. ORI-06 Jessica vào Takeaways. [Nguồn, các cửa sổ thay và giới hạn kiểm](../owner-review/qg7-audio-revision/README.md#bản-duyệt-v239--2026-12-14).
+
+## Nguồn bản v2.41
+
+[Đối chiếu cue và nguồn mix theo SHA](../owner-review/qg7-audio-revision/v241-audio-and-craft-audit.md) ghi take, lớp nền, cửa sổ và những chỗ cần nghe. Công cụ xác nhận nhận diện waveform và thứ tự thay lớp. Kết quả không thay nghiệm thu âm thanh trên thiết bị.
