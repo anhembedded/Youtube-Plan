@@ -32,7 +32,8 @@
 | PL-308 | `plates/PL-308_s07-infantry-print.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-309 | `plates/PL-309_s08-arvn-16x9.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-310 | `plates/PL-310_s09-va02-backdrop.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
-| PL-311 | `plates/PL-311_s09-stat-overlay.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
+| PL-311 | `plates/PL-311_s09-stat-overlay.png` | EP-01 Discover `21 / 30` overlay (`D-217` temporal reveal) | In-house | 2026-12-14 |
+| PL-371 | `plates/PL-371_s09-context.png` | EP-01 Investigate `1967 Congressional Inquiry` overlay (`D-217`) | In-house | 2026-12-14 |
 | PL-312 | `plates/PL-312_s10b-m14-plate.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-313 | `plates/PL-313_s12-sks-overlay.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-314 | `plates/PL-314_s13-ak47-composite.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |

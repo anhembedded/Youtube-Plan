@@ -3,11 +3,11 @@
   "project": "VP-039",
   "name": "weapons-of-the-vietnam-war-explained",
   "lang": "en",
-  "built_at": "2026-12-14T12:18:13Z",
+  "built_at": "2026-12-14T13:12:20Z",
   "inputs": {
     "script": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/timeline.json",
-      "sha256_12": "8802a3a86df3"
+      "sha256_12": "e6b2a3428b92"
     },
     "project": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/project.json",
@@ -91,15 +91,15 @@
     },
     "asset:plates/PL-304_editorial-materials-v2.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/plates/PL-304_editorial-materials-v2.png",
-      "sha256_12": "ca7158a5abbd"
+      "sha256_12": "ea4eacb73aba"
     },
     "asset:plates/PL-305_material-m14.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/plates/PL-305_material-m14.png",
-      "sha256_12": "6fe56d0c318e"
+      "sha256_12": "38b54da53927"
     },
     "asset:plates/PL-306_material-m16.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/plates/PL-306_material-m16.png",
-      "sha256_12": "2c7296ad7cb5"
+      "sha256_12": "f7626bb1f9b3"
     },
     "asset:plates/PL-307_s07-editorial-base.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/plates/PL-307_s07-editorial-base.png",
@@ -119,7 +119,7 @@
     },
     "asset:plates/PL-311_s09-stat-overlay.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/plates/PL-311_s09-stat-overlay.png",
-      "sha256_12": "a031adbe0e3a"
+      "sha256_12": "a9f4a69aac1e"
     },
     "asset:plates/PL-312_s10b-m14-plate.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/plates/PL-312_s10b-m14-plate.png",
@@ -127,7 +127,7 @@
     },
     "asset:plates/PL-313_s12-sks-overlay.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/plates/PL-313_s12-sks-overlay.png",
-      "sha256_12": "4064ca5738e9"
+      "sha256_12": "57e5585756f8"
     },
     "asset:plates/PL-314_s13-ak47-composite.jpg": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/plates/PL-314_s13-ak47-composite.jpg",
@@ -303,15 +303,15 @@
     },
     "asset:plates/PL-357_s45-editorial-spread.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/plates/PL-357_s45-editorial-spread.png",
-      "sha256_12": "6b487b52c91a"
+      "sha256_12": "a74bcea21cdf"
     },
     "asset:plates/PL-358_s45-huey-footage-frame.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/plates/PL-358_s45-huey-footage-frame.png",
-      "sha256_12": "847bde3c84e2"
+      "sha256_12": "0fe592f8014c"
     },
     "asset:plates/PL-359_s45-cobra-card.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/plates/PL-359_s45-cobra-card.png",
-      "sha256_12": "1816bc3d49b3"
+      "sha256_12": "46717f5e62d7"
     },
     "asset:plates/PL-360_scale-usaf-archive.jpg": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/plates/PL-360_scale-usaf-archive.jpg",
@@ -339,7 +339,7 @@
     },
     "asset:plates/PL-366_s53-sources.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/plates/PL-366_s53-sources.png",
-      "sha256_12": "6f4925b1f9d7"
+      "sha256_12": "df3dc8d97721"
     },
     "asset:plates/PL-367_s54-endscreen.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/plates/PL-367_s54-endscreen.png",
@@ -351,7 +351,11 @@
     },
     "asset:plates/PL-370_s12-sks-plate.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/plates/PL-370_s12-sks-plate.png",
-      "sha256_12": "39776a4db730"
+      "sha256_12": "2c8722ee5fa9"
+    },
+    "asset:plates/PL-371_s09-context.png": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/plates/PL-371_s09-context.png",
+      "sha256_12": "e7a3327f04a1"
     },
     "asset:../../assets/clips/VF-02_foulke1524_uh1-laikhe-takeoff.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/clips/VF-02_foulke1524_uh1-laikhe-takeoff.mp4",
@@ -899,17 +903,17 @@
     },
     "register": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/asset-register.md",
-      "sha256_12": "c9541b10a23c"
+      "sha256_12": "96ac3c3016a4"
     }
   },
   "output": {
     "file_name": "weapons-of-the-vietnam-war-explained.mkv",
     "kept_in_repo": false,
-    "size_bytes": 195664416,
+    "size_bytes": 197949198,
     "duration_s": 539.766,
     "integrated_lufs": -14.7,
     "true_peak_db": -1.6,
-    "sha256_12": "fa144418668b",
+    "sha256_12": "0482d6b711cd",
     "container": "matroska,webm",
     "subtitle": {
       "speech": true,

@@ -4,7 +4,7 @@
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War (`Track EN`)
 - **Series:** `EP-01` / `10` — [Series 10 Video Thử nghiệm (`D-215`)](../../topic-pool/Topic-Pool.md) · Trụ cột: **01 · Military Encyclopedia** · Thời lượng thử tham khảo: `10–15 phút` *(không phải quota cứng theo `D-163`)*
 - **Ngày khởi tạo:** 2026-12-12
-- **Trạng thái tổng thể:** 🟡 In progress (`QG-1`: `🟢 Conditions Satisfied (v1.2)`, `QG-2`: `🟢 PASS (v2.1 · D-216: 13 clip VF-02..13 PD-USGov / CC BY 3.0 đã sạch quyền; VA-01 loại theo [BAN-06])`, `🔴 HG-1 / QG-3`: `🟢 PASS`, `QG-4`: `🟢 PASS (long/04 v1.3)`, `QG-5`: `🟢 PASS (long/en v1.3: 95/95 TTS đo thật 442.96s gồm T95 outro)`, `QG-6`: `🟢 PASS (06 v3.1 + 06b v2.1 · 54/54 khung + VP-038)`, `QG-7`: `🟢 PASS (2026-12-13)`, **`🔴 HG-2`: `🟢 Locked (2026-12-13)`**, Tầng 8 (`VP-039_en`): `🟢 Master Built trên PC (fa144418668b, 0 FLAG, 45/45 sheets sạch)`, **`🔴 HG-3 / QG-8`: `🟡 Chờ Owner kiểm điện thoại & duyệt (HG-3)`** · `short/en` `⚪ QG-6 Pending`)
+- **Trạng thái tổng thể:** 🟡 In progress (`QG-1`: `🟢 Conditions Satisfied (v1.2)`, `QG-2`: `🟢 PASS (v2.1 · D-216: 13 clip VF-02..13 PD-USGov / CC BY 3.0 đã sạch quyền; VA-01 loại theo [BAN-06])`, `🔴 HG-1 / QG-3`: `🟢 PASS`, `QG-4`: `🟢 PASS (long/04 v1.3)`, `QG-5`: `🟢 PASS (long/en v1.3: 95/95 TTS đo thật 442.96s gồm T95 outro)`, `QG-6`: `🟢 PASS (06 v3.1 + 06b v2.1 · 54/54 khung + VP-038)`, `QG-7`: `🟢 PASS (2026-12-13)`, **`🔴 HG-2`: `🟢 Locked (2026-12-13)`**, Tầng 8 (`VP-039_en`): `🟢 Master Built trên PC (0482d6b711cd, 0 FLAG · bỏ container D-217)`, **`🔴 HG-3 / QG-8`: `🟡 Chờ Owner kiểm điện thoại & duyệt (HG-3)`** · `short/en` `⚪ QG-6 Pending`)
 
 ---
 
@@ -24,7 +24,7 @@
 
 | Biến thể | Cổng QG-3 / 🔴 HG-1 (Đạo diễn) | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Bản dài EN (`long/en` — Chủ lực)** | 🟢 PASS (`03 v1.3`, `SRC-586`) | 🟢 PASS (`04 v1.3`: `8:46`, `23` beat) | 🟢 PASS (`05 v1.3`: `95/95` TTS; đã gen lại `T15`/`T19` `[slight firmly]` & kiểm STT) | 🟢 PASS (`06 v3.1` + `06b v2.1`: `BGM-23..26` & `SFX-51..52` + `T95` outro; `VP-038` đã sửa sạch) | 🟢 PASS (`2026-12-13` · [`07_REVIEW_REPORT.md`](long/07_REVIEW_REPORT.md)) | 🟢 Locked (`2026-12-13`, Owner duyệt) | 🟢 Master Built (`fa144418668b`, `186.60 MiB`, `45/45` sheets + `12` spot frames sạch) | 🟡 Chờ Owner kiểm ĐT & duyệt (`HG-3`) |
+| **Bản dài EN (`long/en` — Chủ lực)** | 🟢 PASS (`03 v1.3`, `SRC-586`) | 🟢 PASS (`04 v1.3`: `8:46`, `23` beat) | 🟢 PASS (`05 v1.3`: `95/95` TTS; đã gen lại `T15`/`T19` `[slight firmly]` & kiểm STT) | 🟢 PASS (`06 v3.1` + `06b v2.1`: `BGM-23..26` & `SFX-51..52` + `T95` outro; `VP-038` đã sửa sạch) | 🟢 PASS (`2026-12-13` · [`07_REVIEW_REPORT.md`](long/07_REVIEW_REPORT.md)) | 🟢 Locked (`2026-12-13`, Owner duyệt) | 🟢 Master Built (`0482d6b711cd`, `188.78 MiB`, bỏ container `D-217` + `S09` 3 bước) | 🟡 Chờ Owner kiểm ĐT & duyệt (`HG-3`) |
 | **Bản ngắn EN (`short/en` — Phễu `D-088`)** | 🟢 PASS (`03 v1.2`, `SRC-586`) | 🟢 PASS (`04`: `1:08`, `6` beat) | 🟢 PASS (`05` `153` từ đọc / `05b` `T01..T12`) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 
 *(Chưa khởi tạo nhánh `vi/` — theo `Channel/` Track EN.)*

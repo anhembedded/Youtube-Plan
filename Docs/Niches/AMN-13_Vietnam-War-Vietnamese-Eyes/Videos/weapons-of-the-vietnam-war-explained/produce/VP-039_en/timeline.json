@@ -255,6 +255,9 @@
     },
     "PL-370": {
       "file": "plates/PL-370_s12-sks-plate.png"
+    },
+    "PL-371": {
+      "file": "plates/PL-371_s09-context.png"
     }
   },
   "clips": {
@@ -1471,8 +1474,21 @@
           }
         },
         {
+          "id": "ov-s09-ctx",
+          "start": 55.3,
+          "end": 67.86,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-371",
+            "dz": 0,
+            "transparent": true,
+            "enter": "fade",
+            "source": "none"
+          }
+        },
+        {
           "id": "ov-s09-stat",
-          "start": 54.76,
+          "start": 59.2,
           "end": 67.86,
           "layer": {
             "fx": "FX-01",
@@ -2288,10 +2304,10 @@
             "from": 0.25,
             "fit": "contain",
             "rect": [
-              0.086,
-              0.155,
-              0.42,
-              0.601
+              0.075,
+              0.2,
+              0.45,
+              0.7
             ],
             "border": false,
             "fade": [
