@@ -34,5 +34,5 @@
 | VO-10 | `../../assets/audio/T10_narrator_totals_unconfirmed.mp3` | Self-generated ElevenLabs `Chuck Miller` `eleven_v4` (`v1.2`) | In-house | 2026-12-14 |
 | VO-11 | `../../assets/audio/T11_narrator_dozens_layered.mp3` | Self-generated ElevenLabs `Chuck Miller` `eleven_v4` (`v1.2`) | In-house | 2026-12-14 |
 | VO-12 | `../../assets/audio/T12_narrator_funnel_bridge.mp3` | Self-generated ElevenLabs `Chuck Miller` `eleven_v4` (`v1.2`) | In-house | 2026-12-14 |
-| BGM-23 | Repo audio track `Docs/Resources/Audio/BGM/BGM-23_curious-historical-adventure.mp3` | ElevenLabs self-created music (D-100) | In-house | 2026-12-13 |
-| BGM-24 | Repo audio track `Docs/Resources/Audio/BGM/BGM-24_light-wit-archival-detective.mp3` | ElevenLabs self-created music (D-100) | In-house | 2026-12-13 |
+| BGM-23 | Repo audio track `Docs/Resources/Audio/BGM/` | ElevenLabs self-created music (`BGM-23`, D-100) | In-house | 2026-12-13 |
+| BGM-24 | Repo audio track `Docs/Resources/Audio/BGM/` | ElevenLabs self-created music (`BGM-24`, D-100) | In-house | 2026-12-13 |

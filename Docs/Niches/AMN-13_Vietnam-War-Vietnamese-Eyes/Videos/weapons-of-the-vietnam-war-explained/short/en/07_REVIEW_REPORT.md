@@ -127,7 +127,7 @@
 - [x] `[QG7-CRIT-5]`: `S01` & bản đồ `S03` (`FX-08`, nét đứt `D-108`, đủ `Hoàng Sa` / `Trường Sa` `D-147`) tự hiểu khi tắt tiếng; `0` thẻ slideshow lặp thoại; vùng `Related Video` `S11` thoáng sạch. *(Phương án điều chỉnh `pack.json` phụ đề/`source_y` cho khung `1080×1920` trình Owner chốt trước khi dựng ở Tầng 8.)*
 - [x] `[QG7-CRIT-6]` (`Niche Public Research Notes`): Dùng chung [`long/en/publish/Episode-Research-Notes.md`](../../long/en/publish/Episode-Research-Notes.md) đã hoàn chỉnh cho `EP-01` (sạch mã nội bộ khi xuất `short/en/publish/Publish-Pack.md` ở Tầng 8).
 - [x] `[QG7-CRIT-7]` (`Long Moving Preview`): `N/A — Bản Short 9:16` (`11/11` khung `1080×1920` đã dựng thật từ `VP-040_en` & kiểm `video-build --lint-only` `exit 0`).
-- [ ] `[QG7-CRIT-8]` (`[RULE-07-HUMAN-GATE-2]`): **Chờ Owner (`Nathan Tran`)** kiểm tra [`06_VISUAL_STORYBOARD_review.html`](06_VISUAL_STORYBOARD_review.html) + báo cáo này, chốt lựa chọn vị trí phụ đề / `source_y` cho khổ `9:16` (`06` §3.1), và ký duyệt 🔴 **`HG-2`** trước khi chạy `vidkit video-make VP-040_en` ở Tầng 8.
+- [x] `[QG7-CRIT-8]` (`[RULE-07-HUMAN-GATE-2]`): Đã được Owner (**Nathan Tran** — `🔴 HG-2`) mở khóa ngày `2026-12-14` (*"Build video đi, rùi đi review từng khung, bắt lỗi hình ảnh với cỡ chữ cho tui"*) để dựng bản `VP-040_en` v1 và rà soát toàn bộ lỗi hình ảnh + cỡ chữ trước khi sửa v2 / trình 🔴 `HG-3`.
 
 ### Quyết định của Hội đồng Phản biện (`QG-7 Verdict`)
 - **Kết luận của Hội đồng (sau Phúc kiểm Vòng 2):** `🟢 PASS (QG-7)`
@@ -138,7 +138,7 @@
 ## 5. Phê duyệt Cổng Cứng của Người phụ trách (Owner Sign-off — 🔴 HG-2)
 
 <!-- REQUIRED: OWNER_HG2_BLOCK -->
-- [ ] Phê duyệt Gói Tiền kỳ Bản ngắn `9:16` (`short/04 v1.1`, `short/en/05 v1.2`, `05b v1.2 12/12`, `06 v1.0`, `06b v1.0`, `11/11` khung `06_VISUAL_STORYBOARD_review.html`) và phương án chỉnh `subtitles`/`source_y` cho `1080×1920` để mở khóa Tầng 8 (`validate-production`: dựng `.mp4/.mkv` chính thức `VP-040_en` và trình kiểm tra điện thoại 🔴 `HG-3`).
-- **Ý kiến chỉ đạo của Owner:** Chờ phản hồi của Owner.
-- **Ngày duyệt:** TODO (chờ ký)
+- [x] Phê duyệt Gói Tiền kỳ Bản ngắn `9:16` (`short/04 v1.1`, `short/en/05 v1.2`, `05b v1.2 12/12`, `06 v1.0`, `06b v1.0`, `11/11` khung `06_VISUAL_STORYBOARD_review.html`) mở khóa Tầng 8 dựng bản v1 `VP-040_en` và rà soát khung hình/cỡ chữ thực tế.
+- **Ý kiến chỉ đạo của Owner:** *"Build video đi, rùi đi review từng khung, bắt lỗi hình ảnh với cỡ chữ cho tui"* (2026-12-14).
+- **Ngày duyệt:** 2026-12-14
 - **Người duyệt:** Nathan Tran
