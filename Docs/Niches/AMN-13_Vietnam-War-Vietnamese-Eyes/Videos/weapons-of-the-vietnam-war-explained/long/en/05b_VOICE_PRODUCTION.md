@@ -56,7 +56,7 @@
 
 ## 3. Quy ước Điểm dừng, Nhịp thở & Tách Lớp (`D-212`)
 
-- **Văn bản TTS & Allowlist Tag (`strip_voice_tags.py` · `Eleven v4`):** `§3b` giữ nguyên `95` câu sạch `D-212` làm baseline (`0` tag cho gen từng câu sạch / đối chiếu `AA-22`); `95` khung câu rời `§4` (`T01..T95` chia theo beat `B01..B23`) gắn Audio Tags trực tiếp cho **`Eleven v4`** chỉ sử dụng whitelist hợp lệ (`conversational,curious,dryly,engaging,firmly,intrigued,lightly amused,matter-of-fact,measured,observant,quietly,reflective,sober,solemnly,somber,storytelling,thoughtfully,warmly`), tuyệt đối **không** dùng `BANNED_TAGS` (`inhales deeply`, `sighs`, `annoyed`, `serious`), `<break>` hay timecode. Chạy `strip_voice_tags.py ... --markdown --check --allow="..."` và kiểm parity sau khi bóc tag trước TTS. Nếu câu nào `Eleven v4` đọc chưa đạt, chỉ gen lại đúng câu đó (`TR-11`, `1` ký tự tag = `1` credit theo `D-006`).
+- **Văn bản TTS & Allowlist Tag (`strip_voice_tags.py` · `Eleven v4`):** `§3b` giữ nguyên `95` câu sạch `D-212` làm baseline (`0` tag cho gen từng câu sạch / đối chiếu `AA-22`); `95` khung câu rời `§4` (`T01..T95` chia theo beat `B01..B23`) gắn Audio Tags trực tiếp cho **`Eleven v4`** chỉ sử dụng whitelist hợp lệ (`conversational,curious,dryly,engaging,firmly,intrigued,lightly amused,matter-of-fact,measured,observant,quietly,reflective,slight firmly,sober,solemnly,somber,storytelling,thoughtfully,warmly`), tuyệt đối **không** dùng `BANNED_TAGS` (`inhales deeply`, `sighs`, `annoyed`, `serious`), `<break>` hay timecode. Chạy `strip_voice_tags.py ... --markdown --check --allow="..."` và kiểm parity sau khi bóc tag trước TTS. Nếu câu nào `Eleven v4` đọc chưa đạt, chỉ gen lại đúng câu đó (`TR-11`, `1` ký tự tag = `1` credit theo `D-006`).
 - **Tách khoảng lặng ngoài file thu (`D-212` / `timeline.json`):** Khoảng lặng mở beat nằm ngoài file `.mp3` câu đọc, đặt trực tiếp qua `start` trên track `voice`:
 
 | Beat | Hold trước lời / Thở hình | Cơ hội diễn xuất / Âm thanh nền dự kiến |
@@ -246,7 +246,7 @@
 ```
 **`T15`** -> `T15_narrator_b03_05.mp3` *(Dứt khoát, khóa phạm vi mẫu)*
 ```text
-[firmly] That was one group, not the whole army.
+[slight firmly] That was one group, not the whole army.
 ```
 **`T16`** -> `T16_narrator_b03_06.mp3` *(Giữ tông chung của `B03`)*
 ```text
@@ -266,7 +266,7 @@
 ```
 **`T19`** -> `T19_narrator_b04_02.mp3` *(Chặn ngắn, phá định kiến)*
 ```text
-[firmly] It is not a Kalashnikov.
+[slight firmly] It is not a Kalashnikov.
 ```
 **`T20`** -> `T20_narrator_b04_03.mp3` *(Nhấn rõ tên S-K-S)*
 ```text

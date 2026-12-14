@@ -63,4 +63,4 @@
 
 | Ngày | Biến thể | Mã dự án / Tệp xuất | Thông số đo (`sha256_12`) | Kết quả kiểm | Trạng thái cổng |
 | :---: | :--- | :--- | :--- | :--- | :---: |
-| 2026-12-14 | `long/en` (`16:9`) | [`VP-039_en`](produce/VP-039_en/project.json) $\rightarrow$ `weapons-of-the-vietnam-war-explained.mkv` + `.srt` | `526.0 s` (`8:46`), `1920×1080 @ 30 fps`, `107.34 MiB`, `-14.8 LUFS`, `-1.0 dBTP`, `0` C2PA, `137` cue SRT (`e31f92257450` / `afb97d7c38f3`) | `0` FLAG (`--workers 3`, `h264_qsv`); `44/44` contact sheets `1 s` + chính tả `.srt`; xem [`08_FINAL_QC.md`](long/en/08_FINAL_QC.md) | 🟡 Chờ Owner duyệt (HG-3) |
+| 2026-12-14 | `long/en` (`16:9`) | [`VP-039_en`](produce/VP-039_en/project.json) $\rightarrow$ `weapons-of-the-vietnam-war-explained.mkv` + `.srt` | `539.77 s` (`09:00`), `1920×1080 @ 30 fps`, `109.29 MiB`, `-14.8 LUFS`, `-1.5 dBTP`, `0` C2PA, `137` cue SRT (`cf6614ae10a3` / `8b737cf47cec`) | `0` FLAG (`--workers 3`, `h264_qsv`); đã kiểm contact sheets sau fix `S14`; remux `--audio-only` khi thay `T15`/`T19` `[slight firmly]`; xem [`08_FINAL_QC.md`](long/en/08_FINAL_QC.md) | 🟡 Chờ Owner duyệt (HG-3) |

@@ -15,7 +15,8 @@
 | VA-20 | `../../assets/images/VA-20_b52-arc-light.jpg` | Approved EP-01 MANIFEST archival asset (`02_SOURCE_DOSSIER.md` v2.1) | Cleared PD / CC0 / CC BY / CC BY-SA | 2026-12-13 |
 | VA-21 | `../../assets/images/VA-21_sam2-dvina-vietnam.jpg` | Approved EP-01 MANIFEST archival asset (`02_SOURCE_DOSSIER.md` v2.1) | Cleared PD / CC0 / CC BY / CC BY-SA | 2026-12-13 |
 | VA-26 | `../../assets/images/VA-26_m16a1-vietnam-era-museum.jpg` | Approved EP-01 MANIFEST archival asset (`02_SOURCE_DOSSIER.md` v2.1) | Cleared PD / CC0 / CC BY / CC BY-SA | 2026-12-13 |
-| VA-28 | `../../assets/images/VA-28_sks-simonov-studio-color.jpg` | Approved EP-01 MANIFEST archival asset (`02_SOURCE_DOSSIER.md` v2.1) | Cleared PD / CC0 / CC BY / CC BY-SA | 2026-12-13 |
+| VA-28 | `../../assets/images/VA-28_sks-simonov-studio-color.jpg` | Replaced by `VA-51` Armémuseum (`Public domain`) in `S12`/`S14` (dropped) | CC BY-SA 3.0 fr | 2026-12-14 |
+| VA-51 | `../../assets/images/VA-51_sks-armemuseum.jpg` | Armémuseum (The Swedish Army Museum · `AM.045810`) | Public domain | 2026-12-14 |
 | VA-32 | `../../assets/images/VA-32_b40-b41-museum-pair.jpg` | Approved EP-01 MANIFEST archival asset (`02_SOURCE_DOSSIER.md` v2.1) | Cleared PD / CC0 / CC BY / CC BY-SA | 2026-12-13 |
 | VA-40 | `../../assets/images/VA-40_b52d-museum-color.jpg` | Approved EP-01 MANIFEST archival asset (`02_SOURCE_DOSSIER.md` v2.1) | Cleared PD / CC0 / CC BY / CC BY-SA | 2026-12-13 |
 | VA-47 | `../../assets/images/VA-47_m102-105mm-firebase-exodus.jpg` | Approved EP-01 MANIFEST archival asset (`02_SOURCE_DOSSIER.md` v2.1) | Cleared PD / CC0 / CC BY / CC BY-SA | 2026-12-13 |
@@ -51,10 +52,10 @@
 | PL-328 | `plates/PL-328_s24-k50m-mounted.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-329 | `plates/PL-329_s24-placard.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-330 | `plates/PL-330_archival-lineage-v2.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
-| PL-331 | `plates/PL-331_lineage-ppsh41-ai-paper-v2.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
-| PL-332 | `plates/PL-332_lineage-type50-ai-paper-v2.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
-| PL-333 | `plates/PL-333_lineage-z1-ai-paper-v2.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
-| PL-334 | `plates/PL-334_lineage-french-ai-paper-v2.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
+| PL-331 | `plates/PL-331_lineage-ppsh41-paper-v2.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-14 |
+| PL-332 | `plates/PL-332_lineage-type50-paper-v2.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-14 |
+| PL-333 | `plates/PL-333_lineage-z1-paper-v2.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-14 |
+| PL-334 | `plates/PL-334_lineage-french-paper-v2.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-14 |
 | PL-335 | `plates/PL-335_lineage-arrow-origin.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-336 | `plates/PL-336_lineage-arrow-z1.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-337 | `plates/PL-337_lineage-arrow-influence.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
@@ -89,6 +90,7 @@
 | PL-366 | `plates/PL-366_s53-sources.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-367 | `plates/PL-367_s54-endscreen.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-369 | `plates/PL-369_s15a-m79-stock.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
+| PL-370 | `plates/PL-370_s12-sks-plate.jpg` | EP-01 SKS Battlefield Bronze cutout plate (`VA-51` Armémuseum PD) | In-house | 2026-12-14 |
 | PL-368 | `plates/PL-368_s03-uh1-rotor-16x9.mp4` | US National Archives 127-R-4819 cropped 16:9 | CC BY 3.0 | 2026-12-13 |
 | VF-02 | `../../assets/clips/VF-02_foulke1524_uh1-laikhe-takeoff.mp4` | Cleared archival moving image (`D-216` / `MANIFEST.md` §2) | Public domain | 2026-12-13 |
 | VF-04 | `../../assets/clips/VF-04_usaf1968_b52d-tarmac-ubon.mp4`, `../../assets/clips/VF-04b_usaf1968_b52d-cockpit.mp4` | Cleared archival moving image (`D-216` / `MANIFEST.md` §2) | Public domain | 2026-12-13 |

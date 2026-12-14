@@ -1,8 +1,8 @@
 # Publish Pack — `weapons-of-the-vietnam-war-explained` (`long/en`)
 
-**Revision:** v1.3 — Script-aligned titles, 3 owner thumbnails & YouTube Studio Tags (`VP-039_en` `e31f92257450`) · 2026-12-14
+**Revision:** v1.4 — Built `VP-039_en` `09:00` (`539.77 s`, `cf6614ae10a3`), `S01` uncropped `PPSh-41`, `S14` uncropped, static `S54` end screen, `3.0 s` chapter pauses · 2026-12-14
 
-> **Owner gate: QG-8 / HG-3 — OPEN.** Chưa đăng công khai khi chưa có duyệt tay của Owner. Giữ bản dựng 8:46 và phạm vi lịch sử đã duyệt; revision này chỉ thay đổi packaging. Các nguồn/quyền dưới đây kế thừa Publish Pack Owner cung cấp, chưa được tái kiểm độc lập.
+> **Owner gate: QG-8 / HG-3 — OPEN.** Chưa đăng công khai khi chưa có duyệt tay của Owner. Đã hoàn tất rebuild `.mkv` `539.77 s` (`09:00`) bằng `--workers 3` (`cf6614ae10a3`, `-14.8 LUFS` / `-1.5 dBTP`, `0` C2PA, `build-manifest.json` khớp 100% `timeline.json`); **nếu Owner thay 2 file thoại `T15`/`T19` (`[slight firmly]`), chỉ cần chạy `video-make --audio-only` để đóng gói lại âm thanh (hoặc `--workers 3 --scene-cache on` nếu đổi độ dài câu)**. Các nguồn/quyền dưới đây kế thừa Publish Pack Owner cung cấp, chưa được tái kiểm độc lập.
 
 ## 1. Tóm tắt xuất bản (`16:9` Long-form)
 
@@ -11,10 +11,10 @@
 | Kênh | Where They Stood |
 | Format | Long-form `16:9` (`1920×1080`, `30 fps`, English) |
 | Trụ cột | Pillar 01 — Military Encyclopedia · *Illustrated History* (EP-01) |
-| Tệp dựng chính | `produce/VP-039_en/build/weapons-of-the-vietnam-war-explained.mkv` (`08:46` / `526.0 s`, `107.34 MiB`, `sha256_12: e31f92257450`, switchable UTF-8 `.srt` track) |
+| Tệp dựng chính | `produce/VP-039_en/build/weapons-of-the-vietnam-war-explained.mkv` (`09:00` / `539.77 s`, `109.29 MiB`, `sha256_12: cf6614ae10a3`, switchable UTF-8 `.srt` track `8b737cf47cec` — *dùng `T15`/`T19` hiện có; có thể chạy `--audio-only` khi thay `T15`/`T19` `[slight firmly]`*) |
 | Tệp phụ đề rời | `produce/VP-039_en/build/weapons-of-the-vietnam-war-explained.srt` |
 | Nhãn AI YouTube Studio | Giữ quyết định `Modified or synthetic content = Yes` của Publish Pack gốc; Owner xác nhận khi upload. |
-| Công bố trong video | Thẻ cuối (`511–526 s`), nhãn `Illustrative AI texture` trên các khung đồ họa biên tập và disclosure trong description — theo báo cáo gốc. |
+| Công bố trong video | Thẻ cuối (`524.8–539.8 s`, `0%` zoom), nguồn lưu trữ đầy đủ trên từng khung hình và disclosure AI trong YouTube Studio + Description (`không` gắn chữ `"Illustrative AI texture"` đè lên ảnh tư liệu thật). |
 | Trạng thái | Packaging revision; chưa nghiệm thu bản dựng, thumbnail hoặc quyền phát hành. |
 
 ## 2. Titles (A / B / C)
@@ -41,7 +41,7 @@ Ba ứng viên do Owner cung cấp đã lưu tại `photo-set/` thay thế bộ 
 
 ## 4. Description (Copy-Paste Ready — YouTube)
 
-Khối dưới giữ nguồn ghi công từ bản gốc. **Trước khi đăng:** thay `[PUBLIC RESEARCH NOTES URL]` bằng URL công khai thật; đối chiếu từng asset và license với Research Notes, thêm permalink và thông tin ghi công/thay đổi theo điều kiện license. Không đăng placeholder. Các chapter timecode giữ nguyên theo Publish Pack gốc; kiểm lại với bản 8:46 cuối.
+Khối dưới giữ nguồn ghi công từ bản gốc. **Trước khi đăng:** thay `[PUBLIC RESEARCH NOTES URL]` bằng URL công khai thật; đối chiếu từng asset và license với Research Notes, thêm permalink và thông tin ghi công/thay đổi theo điều kiện license. Không đăng placeholder. Các chapter timecode đã cập nhật theo `timeline.json` (`09:00` / `539.78 s`, nghỉ `3.0 s` cuối mỗi chapter); kiểm lại với bản `.mkv` cuối sau rebuild.
 
 ```text
 From World War II-era weapons to Vietnam's own workshop designs and the enormous B-52 bomber, the Vietnam War brought together generations of military technology.
@@ -52,16 +52,16 @@ Featuring authentic archival footage, historical photographs, museum collections
 
 CHAPTERS
 0:00 Introduction
-0:19 The M14 and M16
-1:17 The SKS and AK-47
-1:59 Beyond the Rifle
-2:40 Captured Weapons — Operation Coburg
-3:02 The Claymore
-3:24 The Story of the K-50M
-4:28 Tanks and Armored Vehicles
-4:58 Anti-Armor Weapons and Artillery
-6:47 The War in the Sky
-7:56 Three Eras, One War
+0:20 The M14 and M16
+1:20 The SKS and AK-47
+2:04 Beyond the Rifle
+2:47 Captured Weapons — Operation Coburg
+3:11 The Claymore
+3:33 The Story of the K-50M
+4:38 Tanks and Armored Vehicles
+5:10 Anti-Armor Weapons and Artillery
+7:01 The War in the Sky
+8:10 Three Eras, One War
 
 SOURCES & RESEARCH NOTES
 Full bibliography, archival film references, museum credits and applicable licenses:
@@ -69,7 +69,7 @@ Full bibliography, archival film references, museum credits and applicable licen
 
 Archival motion pictures and collections cited:
 • U.S. National Archives (NARA) Motion Pictures: ARC 31818; 127-R-4819 (CC BY 3.0); USAF 1968 (Ubon RTAFB); U.S. Army DASPO 1040VI0779 / 1040VI0781 / 1040VI0787 / 1040VI1524.
-• Museum and Commons photography: National Museum of Scotland (CC0), Armémuseum (CC BY-SA 4.0), Balon Greyjoy (CC0), ZiaLater (CC0), Gary Todd (CC0), Joe Loong (CC BY-SA 2.0), Rama (CC BY-SA 3.0 FR), Joshbaumgartner (AHM · CC BY-SA 4.0), User:Nemo5576 (CC BY-SA 4.0), Atirador (CC BY-SA 3.0), kitmasterbloke (CC BY 2.0), M J Richardson (CC BY-SA 2.0), Z3144228 (CC BY-SA 4.0), Vietnam National Museum of History.
+• Museum and Commons photography: National Museum of Scotland (CC0), Armémuseum (M14 CC BY-SA 4.0; SKS Public domain), Balon Greyjoy (CC0), ZiaLater (CC0), Gary Todd (CC0), Joe Loong (CC BY-SA 2.0), Joshbaumgartner (AHM · CC BY-SA 4.0), User:Nemo5576 (CC BY-SA 4.0), Atirador (CC BY-SA 3.0), kitmasterbloke (CC BY 2.0), M J Richardson (CC BY-SA 2.0), Z3144228 (CC BY-SA 4.0), Vietnam National Museum of History.
 • Archival records: U.S. Army Center of Military History (CMH); U.S. House Ichord Report (1967); Defense Intelligence Agency (DIA DST-1110H-394-76, 1983); SAC History No. 105; U.S. Army Heritage and Education Center (USAHEC).
 
 ABOUT WHERE THEY STOOD
@@ -97,7 +97,7 @@ Which weapon or piece of military equipment surprised you the most in this episo
 And what part of the Vietnam War would you like us to explore next?
 ```
 
-### YouTube Native End Screen (`8:31–8:46` / `511–526 s`)
+### YouTube Native End Screen (`8:45–9:00` / `524.8–539.8 s`)
 
 - Giữ bố cục đã chừa sẵn trên `PL-367` (*IN THIS SERIES · Military Encyclopedia · Vietnam War*), theo bản gốc.
 - Đặt 1 playlist card (*Military Encyclopedia · Vietnam War*) và 1 subscribe button theo bố cục thực tế. Chỉ liên kết playlist khi đã tồn tại và có nội dung phù hợp; nếu chưa có, Owner chọn phương án end screen khả dụng.

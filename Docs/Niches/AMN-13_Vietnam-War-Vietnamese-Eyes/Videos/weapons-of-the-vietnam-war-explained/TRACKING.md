@@ -24,7 +24,7 @@
 
 | Biến thể | Cổng QG-3 / 🔴 HG-1 (Đạo diễn) | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Bản dài EN (`long/en` — Chủ lực)** | 🟢 PASS (`03 v1.3`, `SRC-586`) | 🟢 PASS (`04 v1.3`: `8:46`, `23` beat) | 🟢 PASS (`05 v1.3`: `95/95` TTS đo thật `442.96 s` gồm `T95` outro) | 🟢 PASS (`06 v3.1` + `06b v2.1`: `BGM-23..26` & `SFX-51..52` + `T95` outro; `VP-038` đã sửa sạch) | 🟢 PASS (`2026-12-13` · [`07_REVIEW_REPORT.md`](long/07_REVIEW_REPORT.md)) | 🟢 Locked (`2026-12-13`, Owner duyệt) | 🟢 Built (`VP-039_en` · `526.0 s` `e31f92257450`) | 🟡 Chờ Owner duyệt (HG-3) |
+| **Bản dài EN (`long/en` — Chủ lực)** | 🟢 PASS (`03 v1.3`, `SRC-586`) | 🟢 PASS (`04 v1.3`: `8:46`, `23` beat) | 🟢 PASS (`05 v1.3`: `95/95` TTS; `05b` đổi `T15`/`T19` -> `[slight firmly]` chờ regen `2` MP3) | 🟢 PASS (`06 v3.1` + `06b v2.1`: `BGM-23..26` & `SFX-51..52` + `T95` outro; `VP-038` đã sửa sạch) | 🟢 PASS (`2026-12-13` · [`07_REVIEW_REPORT.md`](long/07_REVIEW_REPORT.md)) | 🟢 Locked (`2026-12-13`, Owner duyệt) | 🟢 Built `09:00` (`VP-039_en` · `539.77 s` `cf6614ae10a3`; khớp `build-manifest.json`, remux `--audio-only` khi thay `T15`/`T19`) | 🟡 Chờ Owner duyệt (HG-3) |
 | **Bản ngắn EN (`short/en` — Phễu `D-088`)** | 🟢 PASS (`03 v1.2`, `SRC-586`) | 🟢 PASS (`04`: `1:08`, `6` beat) | 🟢 PASS (`05` `153` từ đọc / `05b` `T01..T12`) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 
 *(Chưa khởi tạo nhánh `vi/` — theo `Channel/` Track EN.)*
