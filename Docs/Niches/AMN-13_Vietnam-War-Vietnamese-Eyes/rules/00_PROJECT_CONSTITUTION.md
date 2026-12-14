@@ -2,9 +2,9 @@
 
 - **Mã ngách:** `AMN-13`
 - **Tên ngách:** Where They Stood: Vietnam War (`vietnam-war-vietnamese-eyes`)
-- **Ngày ban hành:** 2026-11-19 (Ghi đè đồng bộ chuẩn hệ thống `V3` ngày 2026-11-25, cập nhật `D-189` ngày 2026-11-29, `D-215` & `SRC-586`/`SRC-587`/`SRC-588` ngày 2026-12-12, căn cứ [D-141](../../../Decisions/D-141_three-process-8-layer-documentary-system.md), [D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md), [D-151](../../../Decisions/D-151_amn13-editorial-philosophy-option-a-and-dramatic-voice.md), [D-153](../../../Decisions/D-153_amn13-separate-vietnamese-comic-channel.md), [D-215](../../../Decisions/D-215_amn13-four-pillars-entertainment-philosophy-and-10-video-test-series.md))
+- **Ngày ban hành:** 2026-11-19 (Ghi đè đồng bộ chuẩn hệ thống `V3` ngày 2026-11-25, cập nhật `D-189` ngày 2026-11-29, `D-215` & `SRC-586`/`SRC-587`/`SRC-588` ngày 2026-12-12, `D-217` ngày 2026-12-14, căn cứ [D-141](../../../Decisions/D-141_three-process-8-layer-documentary-system.md), [D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md), [D-151](../../../Decisions/D-151_amn13-editorial-philosophy-option-a-and-dramatic-voice.md), [D-153](../../../Decisions/D-153_amn13-separate-vietnamese-comic-channel.md), [D-215](../../../Decisions/D-215_amn13-four-pillars-entertainment-philosophy-and-10-video-test-series.md), [D-217](../../../Decisions/D-217_amn13-dark-cinematic-baseline-and-anti-container-principles.md))
 - **Cơ chế ràng buộc:** Luật tối cao của ngách `AMN-13`; mọi hồ sơ, kịch bản và bản dựng ở `WORKFLOW_01` đến `WORKFLOW_08` phải tuyệt đối tuân thủ.
-- **Hồ sơ gốc kênh:** [`../Channel/README.md`](../Channel/README.md) (`CH-1` đến `CH-12`, `AX-1` đến `AX-10`) · Kênh Việt: [`../Channel-vi/README.md`](../Channel-vi/README.md)
+- **Hồ sơ gốc kênh & Chuẩn thị giác:** [`../Channel/README.md`](../Channel/README.md) (`CH-1` đến `CH-12`, `AX-1` đến `AX-10`) · [`../Channel/Best-Practice-Visuals/README.md`](../Channel/Best-Practice-Visuals/README.md) (`BP-01..BP-05`, chuẩn Dark Cinematic & Anti-Container theo `D-217`) · Kênh Việt: [`../Channel-vi/README.md`](../Channel-vi/README.md)
 
 ## 0. Khối Biến Ràng buộc Hệ thống (Layer 0 Workflow Binding Block)
 | Biến chuẩn hóa (`Layer 0 Key`) | Giá trị Khai báo cho Ngách `AMN-13` | Tầng Sử dụng Chính |
@@ -141,7 +141,7 @@ flowchart LR
 - `[ACT-CORRECT]` **[BẮT BUỘC]** Khi phát hiện sai sót sau phát hành, phải đánh giá tác động, đính chính công khai (ghim bình luận, sửa mô tả, biên tập lại nếu nghiêm trọng) và ghi nhận vào `Sources.md` / `Corrections-and-Updates.md` / `DECISIONS.md`.
 
 ### `[RED-06]` Quyền Sáng tạo của Đạo diễn, Chất lượng Dựng & Không Mở Lại Cổng Cũ (`SRC-586`)
-- Tầng 3 (`03_DIRECTOR_BLUEPRINT.md`) thiết kế trải nghiệm tối ưu mà không tự gò bó vì thiếu công cụ; các nhu cầu đồ họa mới được gắn cờ `[TECH-REQUEST]` (Tầng 3) và `[Asset Spec mới: <spec> | FALLBACK: <shot>]` (Tầng 6 — khớp parser của `storyboard_html.py` & `WORKFLOW_06`).
+- Tầng 3 (`03_DIRECTOR_BLUEPRINT.md`) thiết kế trải nghiệm tối ưu mà không tự gò bó vì thiếu công cụ; mọi đề xuất thị giác từ Tầng 3 đến Tầng 8 phải đối chiếu [`../Channel/Best-Practice-Visuals/README.md`](../Channel/Best-Practice-Visuals/README.md) (`BP-01..BP-05`, [D-217](../../../Decisions/D-217_amn13-dark-cinematic-baseline-and-anti-container-principles.md)); các nhu cầu đồ họa mới được gắn cờ `[TECH-REQUEST]` (Tầng 3) và `[Asset Spec mới: <spec> | FALLBACK: <shot>]` (Tầng 6 — khớp parser của `storyboard_html.py` & `WORKFLOW_06`).
 - **Tuyệt đối không hạ chuẩn chất lượng vì tái sử dụng tài sản hay chi phí dựng**, không ép giọng đọc/retime giọng vừa timecode thay vì chỉnh nhịp hình/timeline, và không dùng kết quả kiểm định của phiên bản cũ để chứng nhận cho bản sửa mới (`SRC-588`: mọi bản sửa kịch bản có thay đổi cửa sổ hoặc lời phải `DRAFT / REVALIDATE` qua đối chiếu dossier, `reverse-sync` Tầng 4 và bàn đọc `1x` trước khi khóa lại `QG-5`). Sau khi `HG-1` khóa theo phê duyệt của Owner thì đi thẳng quy trình 3 cổng `HG-1/HG-2/HG-3`.
 
 ### `[RED-07]` Ba Cổng Phê duyệt của Owner (Human Gates)

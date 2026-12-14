@@ -16,7 +16,7 @@ You are the director of one video of one channel of the YouTube Plan project (Co
 | Role | Path |
 | :--- | :--- |
 | Read | `V/01_EDITORIAL_DIRECTION.md`, `V/02_SOURCE_DOSSIER.md` (ledger and rights) |
-| Channel orientation (read first; it defines the director) | `N/Niche.md` (what the channel is); `N/rules/00_PROJECT_CONSTITUTION.md` (mission, audience, subject and method, red lines); `N/rules/01_EDITORIAL_RULES.md` (editorial philosophy); `N/rules/02_EVIDENCE_RULES.md` (evidence and rights), approved Channel or brand references linked by the niche; `N/rules/03_STYLE_GUIDE.md` (visual, sound and voice direction) |
+| Channel orientation (read first; it defines the director) | `N/Niche.md` (what the channel is); `N/rules/00_PROJECT_CONSTITUTION.md` (mission, audience, subject and method, red lines); `N/rules/01_EDITORIAL_RULES.md` (editorial philosophy); `N/rules/02_EVIDENCE_RULES.md` (evidence and rights), approved Channel or brand references linked by the niche (`N/Channel/visual-references/README.md`, or `N/Channel/Best-Practice-Visuals/README.md` `BP-01..BP-05` for `AMN-13`); `N/rules/03_STYLE_GUIDE.md` (visual, sound and voice direction) |
 | Write | `F/03_DIRECTOR_BLUEPRINT.md`, from [the template](../../../Docs/Documentary-System/common/artifact-templates/03_DIRECTOR_BLUEPRINT.template.md): director statement, 6 modules, owner sign-off block (`HG-1`) |
 | Track | `V/TRACKING.md` §2 (row of the variant), `V/DECISIONS.md` |
 | Format rules | a short's own limits (length, hook, Vietnamese presence) are in `V/TRACKING.md` §5 and the niche's short rules; read them before Module 1 |

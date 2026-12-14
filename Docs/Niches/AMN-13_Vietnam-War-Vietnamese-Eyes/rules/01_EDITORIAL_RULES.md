@@ -3,7 +3,7 @@
 - **Mã ngách:** `AMN-13`
 - **Tên ngách:** Where They Stood: Vietnam War (`vietnam-war-vietnamese-eyes`)
 - **Ngày ban hành:** 2026-11-19 (Ghi đè đồng bộ chuẩn hệ thống `V3` ngày 2026-11-25, cập nhật 4 trụ cột theo [D-215](../../../Decisions/D-215_amn13-four-pillars-entertainment-philosophy-and-10-video-test-series.md) và đồng bộ `OWNER REVIEW` [`SRC-586`](../Sources.md)/[`SRC-587`](../Sources.md)/[`SRC-588`](../Sources.md) ngày 2026-12-12, căn cứ [D-141](../../../Decisions/D-141_three-process-8-layer-documentary-system.md), [D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md), [D-151](../../../Decisions/D-151_amn13-editorial-philosophy-option-a-and-dramatic-voice.md))
-- **Hồ sơ gốc:** [`../Channel/Editorial-and-Trust.md`](../Channel/Editorial-and-Trust.md)
+- **Hồ sơ gốc & Chuẩn thị giác:** [`../Channel/Editorial-and-Trust.md`](../Channel/Editorial-and-Trust.md) · [`../Channel/Best-Practice-Visuals/README.md`](../Channel/Best-Practice-Visuals/README.md) (`BP-01..BP-05`, [D-217](../../../Decisions/D-217_amn13-dark-cinematic-baseline-and-anti-container-principles.md))
 
 ---
 
@@ -76,7 +76,7 @@ Các mốc dưới đây chỉ để thử khi lập kế hoạch (`SRC-588`: **
 | Cửa mở và bối cảnh | Cân nhắc hình mở `0–3 s`, nhận diện `5–12 s`, định hướng câu hỏi `10–15 s`. | Có thể kiểm lời hứa trong `0–30 s`, tham khảo cửa mở khoảng `40 s` hoặc `80` từ. |
 | Tiến triển và kết | Có thể thử đổi hướng ở `45–60%`, payoff ở `80–88%` và kết khoảng `8–14 s` nếu hợp chủ đề. | Có thể thử re-hook mỗi `~2–3 phút`, payoff ở `85–92%` hoặc kết khoảng `35–50 s` nếu hợp chủ đề. |
 
-Bản đồ khi dùng tuân thủ `CH-12` và quy chuẩn đọc hình khi tắt tiếng. Thông số an toàn, độ rõ và mastering áp dụng theo [Style Guide](03_STYLE_GUIDE.md). Tham khảo kỹ thuật kể chuyện trong [WORKFLOW_03](../../../Documentary-System/common/workflows/P2_directing-and-creation/WORKFLOW_03_DOCUMENTARY_DIRECTING.md) và [WORKFLOW_04](../../../Documentary-System/common/workflows/P2_directing-and-creation/WORKFLOW_04_STORY_ARCHITECTURE.md).
+Bản đồ khi dùng tuân thủ `CH-12` và quy chuẩn đọc hình khi tắt tiếng. Thông số an toàn, độ rõ, chống đóng hộp (anti-container) và mastering áp dụng theo [Style Guide](03_STYLE_GUIDE.md) và [Best-Practice-Visuals](../Channel/Best-Practice-Visuals/README.md) (`BP-01..BP-05`, [D-217](../../../Decisions/D-217_amn13-dark-cinematic-baseline-and-anti-container-principles.md)). Tham khảo kỹ thuật kể chuyện trong [WORKFLOW_03](../../../Documentary-System/common/workflows/P2_directing-and-creation/WORKFLOW_03_DOCUMENTARY_DIRECTING.md) và [WORKFLOW_04](../../../Documentary-System/common/workflows/P2_directing-and-creation/WORKFLOW_04_STORY_ARCHITECTURE.md).
 
 ### 3.3. Năm Cầu nối Nhận thức cho Khán giả Quốc tế (`[ED-PRIN-06]` — Cold-Viewer Safeguards)
 1. **Giải mã ngầm định văn hóa – sinh thái (`Cultural & Ecological Bridge`):** Giải thích cơ chế sinh tồn cụ thể đằng sau nhà vườn, mùa vụ, kinh rạch, tập quán bản địa thay vì mặc định người xem tự hiểu.

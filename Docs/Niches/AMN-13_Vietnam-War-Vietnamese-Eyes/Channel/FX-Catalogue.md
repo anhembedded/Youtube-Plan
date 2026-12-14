@@ -2,7 +2,7 @@
 
 - **Ngách áp dụng:** `AMN-13` — *Where They Stood: Vietnam War* (chỉ dùng cho các video của ngách AMN-13; không làm thay đổi phong cách `label` của `AMN-8` hay các ngách khác).
 - **Cấu hình cấp ngách:** [`../pack.json`](../pack.json) (`"card_style": "editorial"`, `"map_style": "dark"`).
-- **Quy chuẩn nền:** [`../rules/03_STYLE_GUIDE.md`](../rules/03_STYLE_GUIDE.md) · [`Editorial-and-Trust.md`](Editorial-and-Trust.md) · [`tools/vidkit/docs/fx/README.md`](../../../../tools/vidkit/docs/fx/README.md).
+- **Quy chuẩn nền:** [`../rules/03_STYLE_GUIDE.md`](../rules/03_STYLE_GUIDE.md) · [`Best-Practice-Visuals/README.md`](Best-Practice-Visuals/README.md) (`BP-01..BP-05`, [D-217](../../../Decisions/D-217_amn13-dark-cinematic-baseline-and-anti-container-principles.md)) · [`Editorial-and-Trust.md`](Editorial-and-Trust.md) · [`tools/vidkit/docs/fx/README.md`](../../../../tools/vidkit/docs/fx/README.md).
 
 ---
 
@@ -20,6 +20,6 @@
 ## 2. Quy tắc dùng lại khi dựng các tập tiếp theo của AMN-13
 
 1. **Mở tập (`SC-3` hoặc cảnh giới thiệu tên tập):** Luôn dùng `editorial-title` trên nền ảnh/phim hiện trường gốc toàn khung + cue **`SFX-12`** (`hit_low`) tại `at: 0.0`; không dùng hộp bo tròn `info-card` làm màn hình tựa tập.
-2. **Thẻ thông tin & câu hỏi (`info-card`, `question-card`):** Không cần tự vẽ lại style từng cảnh — chỉ cần giữ `"card_style": "editorial"` trong `pack.json` của AMN-13 là toàn bộ các tập mới tự động nhận HUD nổi không hộp.
+2. **Thẻ thông tin, bố cục không hộp & câu hỏi (`info-card`, `question-card`, unified canvas):** Không đóng hộp hiện vật đơn lẻ khi không có nhu cầu phân biệt nguồn/so sánh; ưu tiên canvas thống nhất + *Subject First* theo [`Best-Practice-Visuals/README.md`](Best-Practice-Visuals/README.md) (`BP-05`, [D-217](../../../Decisions/D-217_amn13-dark-cinematic-baseline-and-anti-container-principles.md)). Với HUD chữ/câu hỏi nổi, giữ `"card_style": "editorial"` trong `pack.json` của AMN-13 để các tập mới tự động nhận lớp chữ sạch không viền hộp.
 3. **Bản đồ (`map-journey`):** Mọi bản đồ đều phải kiểm 2 điều kiện của [`CH-12`](Editorial-and-Trust.md#17-ch-12--bản-đồ-lịch-sử--tác-chiến-chuẩn-hóa-d-022-d-108): **đọc hiểu được khi tắt tiếng** và **có animation rõ ràng**.
 4. **Phim tài liệu gốc (`footage-clip`):** Luôn đặt `"fit": "contain"` để giữ nguyên tỷ lệ gốc (4:3 / ~3:4) trên nền tối, **không crop** ép sang 16:9.

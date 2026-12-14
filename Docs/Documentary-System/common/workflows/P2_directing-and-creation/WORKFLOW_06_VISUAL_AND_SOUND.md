@@ -24,7 +24,7 @@ You are the Visual Director (cinematographer & information designer) and Sound D
 2. `[format]/03_DIRECTOR_BLUEPRINT.md` (approved at `🔴 HG-1`): format, locked packaging, visual and sonic identity, payoff treatment and dependencies, listening intent and ending.
 3. `[format]/04_STORY_ARCHITECTURE.md` (passed `QG-4`): Beat Sheet windows and holds, visual purposes and payoffs, assigned visual explanations and counter-evidence, evidence classes, cleared assets and planned dependencies. Verify availability and rights before use and carry the approved fallback and disclosure if needed.
 4. `01_EDITORIAL_DIRECTION.md` (`Audience Contract` §1.1 & `Visual Feasibility` §2.2) and `02_SOURCE_DOSSIER.md` (passed `QG-2`): cleared visual assets (`VA-n`), `T1`–`T6` classes, and **Platform Readiness (`Resolution / LOW-RES / 9:16 vs 16:9 framing / Clean In-Out`)**.
-5. **Niche Layer 0 rules & Stock:** `00_PROJECT_CONSTITUTION.md` (`[RED-*]`), `02_EVIDENCE_RULES.md`, `03_STYLE_GUIDE.md`, `pack.json`, `tools/vidkit/docs/fx/README.md`, and `Docs/Resources/Audio/`.
+5. **Niche Layer 0 rules, Visual Benchmarks & Stock:** `00_PROJECT_CONSTITUTION.md` (`[RED-*]`), `02_EVIDENCE_RULES.md`, `03_STYLE_GUIDE.md`, the niche's `Channel/visual-references/README.md` (`Channel/Best-Practice-Visuals/README.md` `BP-01..BP-05` for `AMN-13`, `DO/DON'T` & unified-canvas anti-container principles), `pack.json`, `tools/vidkit/docs/fx/README.md`, and `Docs/Resources/Audio/`.
 
 ## HARD RULES
 Every rule below is a binary `MUST` enforced by `ACCEPTANCE (QG-6)`. Follow the approved niche and blueprint for creative decisions. Before closing the gate, verify central visual dependencies and distinguish planned assets from cleared assets.
@@ -76,7 +76,7 @@ Declare `ACTIVE_STORYBOARD_PROFILE` at the top of `06_VISUAL_STORYBOARD.md` and 
 
 ### Profile B: `IF Long (16:9 · natural runtime)`
 - Group and evaluate shots by sequence. `4–10 s` per shot and `70–130` shots are optional planning references. Hold a document, object, diagram or place for as long as the viewer needs to observe or understand it.
-- Evaluate text-card runs in context. Apply binding niche requirements (including niche `Channel/visual-references/` `BP-01..BP-04` outpainting, anti-sticker-box, and `16:9` typography scaling limits) and preserve the approved listening intent.
+- Evaluate text-card runs in context. Apply binding niche requirements (including niche `Channel/visual-references/` or `AMN-13`'s `Channel/Best-Practice-Visuals/` `BP-01..BP-05` — outpainting, Subject First unified canvas / anti-container, temporal visual choreography, and `16:9` typography scaling limits) and preserve the approved listening intent.
 
 ## PROCEDURE (Strict Linear Order: Step 0 → Step 7)
 0. **Step 0 — Lock Format Profile & Inventory Stock:** Bind inputs `03`–`05b`, niche requirements and stock. Lock the format. State the audiovisual aim of each sequence and how it connects to the opening, approved payoffs and ending. Choose FX and sound stock after setting that treatment.
