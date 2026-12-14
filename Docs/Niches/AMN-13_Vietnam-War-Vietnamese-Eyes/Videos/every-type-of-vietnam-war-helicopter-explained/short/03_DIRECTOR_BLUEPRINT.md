@@ -2,14 +2,14 @@
 
 <!-- SCHEMA: DIRECTORS_BLUEPRINT_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS -->
-- **Video:** The Helicopters of the Vietnam War Explained — Funnel Short (`every-type-of-vietnam-war-helicopter-explained`)
+- **Video:** Before the Huey: Vietnam's Flying Banana — Funnel Short (`every-type-of-vietnam-war-helicopter-explained`)
 - **Định dạng:** Bản ngắn 9:16 <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
 - **Hồ sơ Đạo diễn (`ACTIVE_DIRECTING_PROFILE`):** `Profile A: Short 9:16` · **`REALIZATION_PROFILE`:** `Historical Aviation Adventure Documentary` — *Footage-led Historical Discovery × Mechanical Paradox* (`VF-01`, `VF-03` + `VA-01`, kết hợp lớp UI/đồ họa [`D-217`](../../../../../Decisions/D-217_all-projects-ai-generated-ui-and-decorative-graphics.md); `0` `T7`, `0` `T8` tại [`../assets/MANIFEST.md`](../assets/MANIFEST.md); giữ `AO-01 LC-47746a` tùy chọn Tầng 6)
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes (`Track EN` · Trụ cột `01 · Military Encyclopedia`)
 - **Ngày lập:** 2026-12-14 <!-- FORMAT: YYYY-MM-DD -->
 - **Cổng chất lượng:** `QG-3` / 🔴 `HG-1`
 - **Trạng thái:** 🟢 Owner đã duyệt (HG-1) <!-- ENUM: "🟡 Draft", "REVISE", "HOLD", "PIVOT", "BLOCKED", "🟡 Chờ Owner duyệt (HG-1)", "🟢 Owner đã duyệt (HG-1)" -->
-- **ARTIFACT_VERSION:** `1.2` — Locked Option **`3B` (`H-21 Shawnee` — *"The Flying Banana"*)** *(Owner duyệt [`SRC-607`](../../../Sources.md): `"3B đi. và sang tần 4"`, `PACKAGING-LOCKED`, đồng bộ [`../long/03_DIRECTOR_BLUEPRINT.md`](../long/03_DIRECTOR_BLUEPRINT.md) `v1.2`)*
+- **ARTIFACT_VERSION:** `1.3` — Locked Option **`3B` (`H-21 Shawnee` — *"The Flying Banana"*)** & Reverse-Synced Short Title **`Before the Huey: Vietnam's Flying Banana`** *(Owner duyệt [`SRC-607`](../../../Sources.md) & [`SRC-609`](../../../Sources.md), `PACKAGING-LOCKED`, đồng bộ [`short/en/05_SCRIPT.md`](en/05_SCRIPT.md) `v1.1`)*
 
 ---
 
@@ -52,9 +52,9 @@
 
 ### Module 2 — Trải nghiệm, Packaging-to-Opening Bridge & Nhịp
 
-- **Packaging (`PACKAGING-LOCKED` — Owner khóa `2026-12-14` tại `HG-1`, `SRC-607`):**
-  - **Tiêu đề chính (`<= 55` ký tự):** **`Why Early Vietnam Helicopters Bent Like Bananas`** (`48` ký tự).
-  - **Biến thể A/B:** **`Why This 1961 Chopper Looked Like a Banana`** (`42` ký tự).
+- **Packaging (`PACKAGING-LOCKED` — Owner khóa `2026-12-14` tại `HG-1` & cập nhật tại [`SRC-609`](../../../Sources.md)):**
+  - **Tiêu đề chính (`<= 55` ký tự):** **`Before the Huey: Vietnam's Flying Banana`** (`37` ký tự — cập nhật đồng bộ với câu mở `05 v1.1`).
+  - **Biến thể A/B:** **`Why Early Vietnam Helicopters Bent Like Bananas`** (`48` ký tự) · **`Why This 1961 Chopper Looked Like a Banana`** (`42` ký tự).
   - **Khung mở (`0–3 s`, vùng an toàn `y: 260–1320 px`):** Đặt ảnh thật hàng `H-21C` trên đường băng `1963` (`VA-01`) làm chủ thể trung tâm kết hợp khung đồ họa chỉ đường thân cong `03 Historical Editorial UI` (`D-217`), đối chiếu nhanh bóng cánh quạt `UH-1` (`VF-01`); không chèn chữ giật gân hay khung cảnh báo giả.
 - **Nhịp & Cầu nối (`~54–58 s`):**
   - `0–8 s`: Hook hình dáng cong của `H-21` (`VA-01`) đặt câu hỏi vì sao trực thăng Mỹ đời đầu trông lạ như vậy.
@@ -114,5 +114,5 @@
 
 ### Khối Ký duyệt Cổng cứng `🔴 HG-1` (Owner Sign-off)
 
-- **Ngày và lời duyệt:** `2026-12-14` (`SRC-607`): Owner chốt **`3B đi. và sang tần 4`** — phê duyệt phương án **`3B` (`H-21 Shawnee` — *"The Flying Banana"*)**, khóa **`PACKAGING-LOCKED`** với tiêu đề chính *Why Early Vietnam Helicopters Bent Like Bananas* (giữ *Why This 1961 Chopper Looked Like a Banana* làm biến thể A/B), và cho phép bước thẳng sang Tầng 4 (`04_STORY_ARCHITECTURE.md`).
+- **Ngày và lời duyệt:** `2026-12-14` (`SRC-607` & `SRC-609`): Owner chốt **`3B đi. và sang tần 4`** và xác nhận **`ok`** đổi tựa chính bản ngắn sang **`Before the Huey: Vietnam's Flying Banana`** (đồng bộ từ `short/en/05 v1.1`), giữ **`PACKAGING-LOCKED`** và mở tiếp **Tầng 6 (`write-storyboard`)**.
 - **`REVALIDATION_SCOPE`:** Đồng bộ `short/03 v1.2` + `long/03 v1.2`, `D-217`, `VA-01 + VF-01/03/04`. Nếu tải thêm được `AO-01 LC-47746a` ở Tầng 6, chỉ cập nhật cục bộ ô tư liệu trong Beat Sheet mà không mở lại `HG-1`.

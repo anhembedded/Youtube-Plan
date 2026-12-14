@@ -9,11 +9,11 @@
 - **Vai trò ngôn ngữ:** Ngôn ngữ nguồn (`Source Language`, `Baseline EN`) <!-- ENUM: "Ngôn ngữ nguồn (Source Language)", "Ngôn ngữ chuyển thể theo D-127" -->
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** 2026-12-14 <!-- FORMAT: YYYY-MM-DD -->
-- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.1` · `UPSTREAM_VERSIONS: 01 v1.1, 02 QG-2 PASS (v1.0), short/03 v1.2 (Option 3B: H-21, HG-1 LOCKED), short/04 v1.1 (🟢 PASS)` · `LAST_VALIDATED: 2026-12-14` (`Revalidated v1.1 — mọi kiểm tra kỹ thuật/chứng cứ PASS; chỉ chờ Owner chốt tựa Short mới`)
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.1` · `UPSTREAM_VERSIONS: 01 v1.1, 02 QG-2 PASS (v1.0), short/03 v1.3 (Title synced & PACKAGING-LOCKED, SRC-609), short/04 v1.1 (🟢 PASS)` · `LAST_VALIDATED: 2026-12-14` (`Revalidated & QG-5 PASS`)
 - **Cổng chất lượng:** `QG-5`
-- **Trạng thái:** 🟡 Draft <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-5)" -->
+- **Trạng thái:** 🟢 Pass (QG-5) <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-5)" -->
 
-- **Packaging revision:** Title Short mới là ứng viên trình Owner duyệt (`Why Early Vietnam Helicopters Bent Like Bananas` là title upstream cần reverse-sync; nội dung không trả lời nguyên nhân hình dáng cong). Giữ Option 3B H-21, title Long và phạm vi HG-1; không tự ký khóa title mới.
+- **Packaging revision:** Owner đã xác nhận [`SRC-609`](../../../../Sources.md) đổi tựa chính Short thành **`Before the Huey: Vietnam's Flying Banana`** và cập nhật đồng bộ vào [`../03_DIRECTOR_BLUEPRINT.md`](../03_DIRECTOR_BLUEPRINT.md) (`v1.3`). Giữ Option `3B` `H-21`, title Long và phạm vi `HG-1`.
 
 ---
 
@@ -106,10 +106,10 @@
 - [x] `[QG5-CRIT-3]` (`[RULE-05-TAGGING]`, `[RULE-05-LEVEL-FREEZING]`): Đã đối chiếu toàn bộ `7` câu với `02_SOURCE_DOSSIER.md` (`F-01`, `F-02`, `F-03`, `I-01`) — `100%` khớp phạm vi, không suy diễn nguyên nhân dáng cong.
 - [x] `[QG5-CRIT-4]` (`[RULE-05-NO-FABRICATION]`, kiểm biên tập): Không thêm nguyên nhân thân cong, không bịa nội tâm, không hướng dẫn thao tác.
 - [x] `[QG5-CRIT-5]` (`[RULE-05-PRONUNCIATION]`): Từ điển `05b §2` đã chuẩn bị; giữ phụ thuộc nghe take thật khi gen voice.
-- [ ] `[QG5-CRIT-6]`: Hook và payoff khớp hoàn toàn; **trình Owner xác nhận đổi tựa Short từ `Why Early Vietnam Helicopters Bent Like Bananas` sang `Before the Huey: Vietnam's Flying Banana`** để cập nhật ngược về `short/03_DIRECTOR_BLUEPRINT.md` (không tự khóa thay Owner).
+- [x] `[QG5-CRIT-6]`: Hook và payoff khớp hoàn toàn; Owner đã chốt [`SRC-609`](../../../../Sources.md) cập nhật tựa chính Short thành **`Before the Huey: Vietnam's Flying Banana`** tại [`../03_DIRECTOR_BLUEPRINT.md`](../03_DIRECTOR_BLUEPRINT.md) `v1.3`.
 - [x] `[QG5-CRIT-7]` (`[RULE-05-AI-DELIVERY]`): Đã chạy `verify_aa22.py` (`7/7` parity `0` sai lệch giữa `05`, `05b §3b`, `05b §4`) & `strip_voice_tags.py` (`exit 0`).
 - [x] `[QG5-CRIT-8]` (kiểm văn bản): `B05` không thoại, giữ title Long, nguồn và safe zone; quyền theo manifest đã đối chiếu (`VA-01`, `VF-01/03/04`, `VA-12/17`).
 - [x] `[QG5-CRIT-9]`: Đã chạy `check_narration.py --lang en` sạch **`11/11 PASS` (`0 REVIEW`)**.
-- [x] `[QG5-CRIT-10]`: Hoàn tất `AA-01..24` & toàn bộ kiểm định kỹ thuật `v1.1`; trạng thái **`🟡 Draft` (`Chờ 1 chữ duyệt Title Short mới để đóng `🟢 Pass QG-5`)**.
+- [x] `[QG5-CRIT-10]`: Hoàn tất `AA-01..24`, khóa tựa Short mới và đạt **`🟢 Pass (QG-5)`** sẵn sàng mở **Tầng 6 (`write-storyboard`)**.
 
 **Revision note:** v1.1 Director's Performance & Entertainment Polish. Giữ 4 pha/5 beat và Option 3B; script/voice đồng bộ mới; không thay đổi repo, không xác nhận quyền hay duyệt gate độc lập. Bản 05b được dựng lại từ file Long gửi nhầm, không sử dụng lời thoại Long.

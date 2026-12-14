@@ -1,23 +1,23 @@
-# 06b — Bản Thiết kế Âm thanh & Nhạc nền (Audio Design & Soundscape)
+# 06b — Bản Thiết kế Âm thanh & Nhạc nền (Audio Design & Soundscape — Bản ngắn 9:16)
 
 <!-- SCHEMA: AUDIO_DESIGN_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS -->
-- **Video:** Every Type of Vietnam War Helicopter Explained (`every-type-of-vietnam-war-helicopter-explained`)
-- **Định dạng:** Bản ngắn Shorts/Reels (9:16) <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Hồ sơ Âm thanh (`ACTIVE_AUDIO_PROFILE`):** [`Profile A: Short 9:16` / `Profile B: Long 16:9`]. Thực hiện đúng ý đồ nghe đã duyệt.
+- **Video:** Before the Huey: Vietnam's Flying Banana *(slug thư mục: `every-type-of-vietnam-war-helicopter-explained`)*
+- **Định dạng:** Bản ngắn 9:16 <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
+- **Hồ sơ Âm thanh (`ACTIVE_AUDIO_PROFILE`):** `Profile A: Short 9:16` · *Historical Aviation Adventure Documentary* (`Chuck Miller`, `165 WPM` crisp delivery, `0` âm gốc chiến trường, `0` tiếng động cơ/súng giả)
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
-- **Ngày lập:** 2026-12-12 <!-- FORMAT: YYYY-MM-DD -->
-- **Cổng chất lượng:** `QG-6` (đồng hành cùng `06_VISUAL_STORYBOARD.md`)
-- **Trạng thái:** 🟡 Draft <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-6)" -->
+- **Ngày lập:** 2026-12-14 <!-- FORMAT: YYYY-MM-DD -->
+- **Cổng chất lượng:** `QG-6` (đồng hành cùng `short/06_VISUAL_STORYBOARD.md`)
+- **Trạng thái:** 🟢 Pass (QG-6) <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-6)" -->
 
 ---
 
 ## 1. Ý đồ Nghe và Diễn tiến Âm thanh
 
-- **Bản sắc và mạch:** [Ghi giọng, nhạc, môi trường, motif âm, nhịp lặng và cách chúng nối các chặng. Chọn theo Blueprint và yêu cầu ngách.]
-- **Cách dùng:** [Ghi mục đích cue, âm duy trì, thiết kế tối giản, khoảng lặng và lớp không dùng. Ghi nhạc và âm theo chức năng, không đổi cue chỉ vì đến mốc thời gian.]
-- **Nguồn:** [Phân biệt bản ghi lịch sử đã xác minh với âm thiết kế, tái tạo hoặc minh họa. Ghi nguồn, quyền và nhãn cần dùng. Âm minh họa không xác nhận điều kiện lịch sử.]
-- **Khoảng lặng:** [Beat/shot, giây, âm được giữ hoặc bỏ và cách thực hiện. Phân biệt khoảng lặng có chủ đích với mất tín hiệu.]
+- **Bản sắc và mạch:** Giữ nhịp mở cửa dứt khoát cho Shorts/Reels: `Chuck Miller` đọc gọn gàng trong `~36.7 s` (`101` từ `@ 165 WPM`), lồng mượt trên một bản nhạc xuyên suốt duy nhất (`BGM-23` *Curious Historical Adventure*) để tránh đổi cue nhạc gãy nhịp trong khung ngắn `56 s`.
+- **Cách dùng:** Vào giọng gần như ngay ở `0:00.5` trên nền hình `H-21` (`S01`), hãm nhẹ một nhịp trước chữ *"turbine"* (`S05–S06`) bằng `SFX-48`, giữ không khí mở rộng ở chuỗi 3 hình dáng (`S08`) và fade sạch trước `56.0 s` (`S09`).
+- **Nguồn:** `100%` dùng nhạc & SFX sáng tác sẵn trong `Docs/Resources/Audio/` (`BGM-23`, `SFX-04, 25, 48, 51`); tắt `100%` âm thanh gốc của `VF-01, VF-03, VF-04`.
+- **Khoảng lặng:** Chừa `~1 s` nhịp nhìn ở `0:20–0:21` (`S04` khoanh hai cụm rotor), `~1 s` hẫng trước đổi thế hệ (`S05–S06`), và trọn **`5 s` im thoại ở thẻ kết `B05` (`S09`)** giúp mắt đọc gọn tựa bản dài.
 
 ---
 
@@ -25,34 +25,33 @@
 
 ### Lớp 1: Giọng đọc (Voiceover — VO)
 <!-- REQUIRED: VO_PARAMS -->
-- **Giọng và cách nghe:** [Mức lời, dải động, nguy cơ che lời, méo/clipping, cao độ và mức dễ nghe. Ghi cơ sở và đơn vị đo, cùng bước kiểm bằng tai khi có giọng.]
-- **Ducking:** [Khi dùng: nguồn kích, mức giảm tương đối theo `below_db` hoặc cách chỉnh khác. Ghi mục đích và chỗ nghe kiểm.]
+- **Giọng và cách nghe:** `Chuck Miller` (`Eleven v4`), mục tiêu `-15.5 LUFS` (integrated trên phần đọc, gọn gàng trên loa điện thoại), peak `≤ −1.5 dBTP`. Kiểm phát âm *Saigon, Shawnees, Huey*.
+- **Ducking:** Sidechain kích từ kênh thoại (`VO`): giảm `BGM-23` thêm **`-9 dB`** tương đối (từ `-18 dBFS` xuống `-27 dBFS` khi đang đọc), attack `60 ms`, release `350 ms` cho nhịp đáp nhanh đặc trưng Shorts/Reels.
 
 ### Lớp 2: Nhạc nền, độ liền mạch và điểm chuyển (BGM Track & Reset Plan)
 <!-- REQUIRED: BGM_TRACKS_TABLE -->
 | Khung thời gian / Chặng | Phân đoạn hoặc Beat | Mã & Tên bản nhạc (`BGM-nn` trong kho) | Vai trò kể chuyện | Mức âm khi không VO | Mức giảm khi có VO (dB tương đối) | Chuyển nhạc (`Transition / Reset`) |
 | :---: | :---: | :--- | :--- | :---: | :---: | :--- |
-| [0:00 - ...] | `SEQ-01` (`B01..`) | `BGM-..` | [Mở không gian & giữ sức căng ban đầu] | [Mức, đơn vị/cơ sở] | [Mức giảm, dB] | [Giữ qua chặng hoặc chuyển có chủ đích] |
-| [... - ...] | `SEQ-02` (`B0..`) | `BGM-..` | [Đổi nhịp/màu nhạc nếu phục vụ chặng] | [Mức, đơn vị/cơ sở] | [Mức giảm, dB] | [Hạ sâu trước khoảng lặng / cao trào] |
-| [Cảnh cuối] | `Outro / End Card` | [Cue kết nếu có] | [Dư âm kết thúc & bàn giao CTA] | [Mức, đơn vị/cơ sở] | [Mức giảm, dB] | [Fade out mượt về cuối] |
+| `0:00 - 0:56` | `PHASE-01`..`04` (`B01..B05`) | `BGM-23` (*Curious Historical Adventure*, trích đoạn `56 s` khớp cadence) | Giữ một mạch tò mò – hóm nhẹ liền mạch từ câu hook `Flying Banana` sang thẻ cầu nối bản dài | `-18 dBFS` (`S04`, `S08–S09`) | `-9 dB` (`-27 dBFS`) | Vào ngay `0:00`, nổi nhẹ `S06` (`turbine`), fade out êm từ `0:53` về `-inf` tại `0:56` |
 
 ### Lớp 3: Âm thanh Môi trường & Room Tone (Ambience / Room Tone Bed)
 <!-- REQUIRED: AMBIENCE_TABLE -->
 | Khung thời gian | Không gian âm thanh | Mã / Tệp âm thanh nguồn | Mức âm lượng | Vai trò kỹ thuật |
 | :---: | :--- | :--- | :---: | :--- |
-| Toàn bộ video | Room tone nền tĩnh | `[Tệp room tone / ambience có sẵn]` | [Nếu dùng, mức và cơ sở] | [Kết nối không gian hay giữ lặng chủ ý] |
+| `0:00 - 0:56` *(Toàn bộ Short)* | Room tone nền tĩnh ổn định | `SFX-25` (`Docs/Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3`) | `-38 dBFS` *(RMS)* | Giữ nền âm sạch liên tục giữa hai nhịp nghỉ ngắn và sau khi hạ thoại ở `0:51` |
 
 ### Lớp 4: Danh mục Hiệu ứng Âm thanh Điểm xuyết (SFX Cues — Kiểm bằng `check_stock.py`)
 <!-- REQUIRED: SFX_TABLE -->
 | Thời điểm / Cụm từ neo | Khớp Shot (`Sxx`) | Mã & Tên hiệu ứng (`SFX-nn`) | Tệp nguồn trong kho (`Docs/Resources/Audio/SFX/`) | Chức năng và nguồn gốc |
 | :---: | :---: | :--- | :--- | :--- |
-| [Khung theo Blueprint] | [Cảnh] | [Mã nếu dùng] | [Tệp, xuất xứ, hoặc spec] | [Chức năng trong trải nghiệm nghe] |
-| [Beat/hold theo Blueprint] | `S..` | `Khoảng lặng chiến lược` | [Nguồn room tone nếu dùng] | Ngắt VO & BGM tạo độ rơi nhận thức theo Silence Map |
+| `0:08` (`S04` *Saigon Dec 1961*) | `S04` | `SFX-04` (*Tick Card*) | `SFX-04_tick-card.mp3` | Điểm nhịp nhẹ (`-27 dBFS`) khi thẻ mốc `Dec 1961` hiện lên |
+| `0:27` (`S06->S07` *turbine*) | `S06` | `SFX-48` (*Focus Breath*) | `SFX-48_focus-breath.mp3` | Nhịp chuyển êm sang cảnh `UH-1` bay thoát bụi đỏ |
+| `0:36` (`S08` *June 1964*), `0:42` (`S09`) | `S08, S09` | `SFX-51` (*Archival Shutter*) | `SFX-51_archival-shutter-snap.mp3` | Tiếng bấm cơ khẽ (`-26 dBFS`) báo cắt sang chuỗi hình dáng bản dài |
 
-### 2b. Danh mục Âm thanh Cần Tạo Mới (`Sounds to Create` — nếu chưa có trong kho)
+### 2b. Danh mục Âm thanh Cần Tạo Mới (`Sounds to Create`)
 | Mã dự kiến | Shot (`Sxx`) | Độ dài (giây) | Mô tả / Prompt chi tiết để tạo mới | Trạng thái |
 | :---: | :---: | :---: | :--- | :---: |
-| `[Không có — 100% dùng kho có sẵn]` | — | — | — | 🟢 Đủ trong kho |
+| `[Không có — 100% dùng kho có sẵn]` | — | — | Đủ `100%` trong kho cục bộ (`check_stock.py` exit `0`). | 🟢 Đủ trong kho |
 
 ---
 
@@ -61,8 +60,6 @@
 <!-- REQUIRED: MASTERING_SPECS_TABLE -->
 | Kênh | Kế hoạch và đơn vị | Kiểm tra cần làm | Kết quả đo/nghe nếu có |
 | :--- | :--- | :--- | :--- |
-| Giọng | [LUFS khi phù hợp, dBTP để kiểm đỉnh] | Lời rõ và dễ nghe, dải động, clipping và che lời | [Tạm tính / tệp đã đo và kết quả] |
-| Nhạc, môi trường và SFX | [dB tương đối và mốc tham chiếu, dBFS nếu có đo và ghi peak/RMS] | Cân bằng, nhịp ducking và khoảng lặng | [Tạm tính / tệp đã đo hoặc nghe] |
-| Tổng thể xuất bản | `−14 LUFS integrated (±1.0 LUFS)`, `≤ −1 dBTP`, theo yêu cầu nền tảng/ngách đã duyệt | Tầng 8 đo file xuất, nghe bản phối và ghi vào `08_FINAL_QC.md` | [Chờ bản xuất / đường dẫn và số đo] |
-
-`dB` cho mức thay đổi hay chênh lệch có tham chiếu. `dBFS` cho mức tín hiệu số với cách đo ghi rõ. `dBTP` dành cho đỉnh thực. `LUFS` dùng cùng khoảng đo (integrated, short-term hoặc momentary). Kiểm đỉnh, mức lời, dải động và độ rõ khi nghe như các kết quả riêng.
+| **Giọng đọc (`VO`)** | `-15.5 LUFS` (vùng thoại), `≤ −1.5 dBTP` | Nghe kiểm trên loa điện thoại `9:16`, đảm bảo rõ `Saigon / Shawnees / sixty-one` | Đo thật tại Tầng 8 |
+| **Nhạc & SFX** | `BGM`: `-18 dBFS` (`-27 dBFS` khi có thoại); `SFX`: `-26` đến `-27 dBFS`; `SFX-25`: `-38 dBFS` | Fade sạch trước `56.0 s` không bị cắt gắt | Đo thật tại Tầng 8 |
+| **Tổng thể xuất bản (`Shorts/Reels`)** | **`−14.0 LUFS integrated (±1.0 LUFS)`**, **`≤ −1.0 dBTP`** | Tầng 8 đo `ffmpeg ebur128` và ghi vào `short/en/08_FINAL_QC.md` | `[Chờ trộn bản xuất Tầng 8]` |

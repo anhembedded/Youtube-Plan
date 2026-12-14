@@ -5,7 +5,7 @@
 - **Ngôn ngữ:** Tiếng Anh (`Track EN` · `International-EN`)
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** 2026-12-14
-- **Trạng thái:** 🟡 Draft *(Đồng bộ `7/7` đơn vị `T01..T07`; title ứng viên chờ Owner duyệt, chờ gen TTS & nghe kiểm `1x`)*
+- **Trạng thái:** 🟢 Sẵn sàng thu âm (`v1.1` · `7/7` câu `0` sai lệch `AA-22`, sạch `strip_voice_tags.py`, `QG-5 PASS`; chờ gen TTS & nghe kiểm `1x`)
 - **Phiên bản kịch bản đối chiếu:** [`05_SCRIPT.md`](05_SCRIPT.md) (`ARTIFACT_VERSION: 1.1`, `101` từ, khung `0:56` / `B01..B05`)
 
 ---
@@ -133,4 +133,4 @@
 | Giọng thử / giọng thật | Chưa gen, chưa đo | Chuck Miller, cấu hình kế thừa từ Long. |
 | Nghe kiểm tra | Pending 1x | Đọc đúng tên, ngữ điệu tự nhiên, không ép tốc độ. |
 
-**Bàn giao:** Dùng `7` tệp mới; không tái sử dụng `71` tệp của Long. Toàn bộ validator (`verify_aa22.py`, `strip_voice_tags.py`, `check_narration.py`) đã đạt `PASS`; chỉ còn chờ Owner xác nhận tựa Short ứng viên **`Before the Huey: Vietnam's Flying Banana`** trước khi đóng `QG-5 PASS` cho nhánh ngắn. Cân lại timeline theo take thật ở Tầng 6/8.
+**Bàn giao:** Dùng `7` tệp mới; không tái sử dụng `71` tệp của Long. Toàn bộ validator (`verify_aa22.py`, `strip_voice_tags.py`, `check_narration.py`) và tựa Short **`Before the Huey: Vietnam's Flying Banana`** đã được Owner duyệt (`SRC-609` → **`🟢 Pass (QG-5)`**). Chuyển Tầng 6 (`write-storyboard`) dựng storyboard & cân lại timeline theo take thật ở Tầng 8.
