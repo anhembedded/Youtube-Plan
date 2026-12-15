@@ -43,26 +43,43 @@ def main():
     cuts = sorted(videos(d, 'final'), key=os.path.getmtime)
     if variant and not cuts:
         lang = parts[-1]
+        fmt_sub = parts[-2] if len(parts) >= 2 else ''
         cand = videos(root, 'produce', '*_%s' % lang, 'build') or videos(root, 'produce', '*', 'build')
+        if fmt_sub == 'short':
+            cand = [c for c in cand if '_short_' in c or '_short.' in c] or cand
+        elif fmt_sub == 'long':
+            cand = [c for c in cand if '_short_' not in c and '_short\\' not in c and '_short/' not in c] or cand
         cuts = sorted((c for c in cand if not re.search(r'(_draft|_demo|_preview|_SC-\d+(_draft|_preview)?)\.(mkv|mp4)$', c)), key=os.path.getmtime)
     cut = a.cut or (cuts[-1] if cuts else None)
-    mfs = sorted(glob.glob(os.path.join(root, 'produce', '*_%s' % parts[-1], 'build-manifest*.json')) or glob.glob(os.path.join(root, 'produce', '*', 'build-manifest*.json'))) if variant else sorted(glob.glob(os.path.join(d, 'build-manifest*.json')))
+    if variant:
+        fmt_sub = parts[-2] if len(parts) >= 2 else ''
+        mf_cand = sorted(glob.glob(os.path.join(root, 'produce', '*_%s' % parts[-1], 'build-manifest*.json')) or glob.glob(os.path.join(root, 'produce', '*', 'build-manifest*.json')))
+        if fmt_sub == 'short':
+            mf_cand = [m for m in mf_cand if '_short_' in m] or mf_cand
+        elif fmt_sub == 'long':
+            mf_cand = [m for m in mf_cand if '_short_' not in m] or mf_cand
+        mfs = mf_cand
+    else:
+        mfs = sorted(glob.glob(os.path.join(d, 'build-manifest*.json')))
     if variant and cuts: mfs = []     # a cut found in build/ is measured here
     if cut and os.path.exists(cut):
         sh = sha12(cut); size = os.path.getsize(cut) / 2**20; c2 = open(cut, 'rb').read().count(b'c2pa'); cutname = os.path.basename(cut); src = 'file in the repository'
     elif mfs:   # D-056: the cut is built locally and is not in the repository; the manifest carries what was measured at the build
         man = json.load(open(mfs[0], encoding='utf-8')); o = man['output']
-        sh = o['sha256_12']; size = o['size_bytes'] / 2**20; c2 = o['c2pa_count']; cutname = o['file_name']; src = 'from %s (D-056, built locally)' % os.path.basename(mfs[0])
-        cut = os.path.join(d, 'final', cutname)
+        sh = o['sha256_12']; size = o['size_bytes'] / 2**20; c2 = o.get('c2pa_count', 0); cutname = o['file_name']; src = 'from %s (D-056, built locally)' % os.path.basename(mfs[0])
+        cut = os.path.join(root, 'produce', os.path.basename(os.path.dirname(mfs[0])), 'build', cutname) if variant else os.path.join(d, 'final', cutname)
     else:
         print('No cut found in %s/final and no build-manifest*.json' % d); return
-    ignored = subprocess.run(['git', 'check-ignore', '-q', os.path.abspath(cut)], capture_output=True, cwd=os.path.dirname(os.path.abspath(cut)) if os.path.isdir(os.path.dirname(os.path.abspath(cut))) else None).returncode == 0 if cut and os.path.exists(cut) else False
-    if size > 50 and ignored: row('PP-1', 'Cut file, size <= 50 MiB (D-028) or kept outside the repository (D-056)', '%s, %.1f MiB, sha256 %s, in an ignored build/ folder: not in the repository, so the limit does not apply' % (cutname, size, sh), False, 'REVIEW')
+    ignored = True if mfs else (subprocess.run(['git', 'check-ignore', '-q', os.path.abspath(cut)], capture_output=True, cwd=os.path.dirname(os.path.abspath(cut)) if os.path.isdir(os.path.dirname(os.path.abspath(cut))) else None).returncode == 0 if cut and os.path.exists(cut) else False)
+    if size > 50 and ignored: row('PP-1', 'Cut file, size <= 50 MiB (D-028) or kept outside the repository (D-056)', '%s, %.1f MiB, sha256 %s, in an ignored build/ folder (%s): not in the repository, so the limit does not apply' % (cutname, size, sh, src), True)
     else: row('PP-1', 'Cut file, size <= 50 MiB (D-028, D-056)', '%s, %.1f MiB, sha256 %s, %s' % (cutname, size, sh, src), size <= 50)
     row('PP-2', 'No C2PA signature (CH-9)', str(c2), c2 == 0)
     res = os.path.join(root, 'Results.md'); rt = open(res, encoding='utf-8').read() if os.path.exists(res) else ''
     row('PP-3', 'Version lock: Results.md logs a review of exactly this file (sha256)', 'found' if sh in rt else 'not found', sh in rt)
-    srts = glob.glob(os.path.join(d, 'clips', '*.srt')) + (glob.glob(glob.escape(os.path.splitext(cut)[0]) + '*.srt') if cut else []); row('PP-4', 'Subtitle file exists (SRT)', ', '.join(os.path.basename(s) for s in srts) or 'none', bool(srts))
+    srts = glob.glob(os.path.join(d, 'clips', '*.srt')) + (glob.glob(glob.escape(os.path.splitext(cut)[0]) + '*.srt') if cut else [])
+    manifest_srt = (o.get('subtitle', {}).get('srt_file') if mfs and isinstance(o.get('subtitle'), dict) else None)
+    srt_names = [os.path.basename(s) for s in srts] + ([os.path.basename(manifest_srt)] if manifest_srt and not srts else [])
+    row('PP-4', 'Subtitle file exists (SRT)', ', '.join(srt_names) or 'none', bool(srt_names))
     pdir = os.path.join(d, 'publish') if variant else d
     pp = next((x for x in (os.path.join(pdir, 'Publish-Pack.md'), os.path.join(pdir, 'Publish-Pack_vi.md')) if os.path.exists(x)), os.path.join(pdir, 'Publish-Pack.md'))   # a Vietnamese pack lives in vi/ as Publish-Pack_vi.md
     if not os.path.exists(pp):

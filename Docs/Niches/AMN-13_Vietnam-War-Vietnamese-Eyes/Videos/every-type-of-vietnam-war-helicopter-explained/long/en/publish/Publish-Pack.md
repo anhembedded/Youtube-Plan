@@ -90,14 +90,14 @@ This documentary explores why no single aircraft could handle every mission — 
 CHAPTERS
 0:00 A Sky Full of Unusual Shapes
 0:20 Piston Pioneers: H-21 Flying Banana & Marine UH-34s
-1:24 Inside the Huey: Why a Hidden Gas Turbine Changed Lift
-2:32 Eyes & Gunships: OH-6A Loach and Tandem AH-1G Cobra
-3:25 Heavy Lifters: Chinook, Sea Knight Cracks, Skycrane & Sea Stallion
-4:36 Dust Off & Rescue: Major Kelly and Air-Refueled HH-3E/53s
-5:53 Vietnamization Challenges & North Vietnam's 919th Regiment
-7:00 Evacuation at Sea & Looking Back Across Every Shape
-7:28 Selected Sources
-7:35 Credits & Related Episodes
+1:23 Inside the Huey: Why a Hidden Gas Turbine Changed Lift
+2:31 Eyes & Gunships: OH-6A Loach and Tandem AH-1G Cobra
+3:24 Heavy Lifters: Chinook, Sea Knight Cracks, Skycrane & Sea Stallion
+4:52 Dust Off & Rescue: Major Kelly and Air-Refueled HH-3E/53s
+5:51 Vietnamization Challenges & North Vietnam's 919th Regiment
+6:53 Evacuation at Sea & Looking Back Across Every Shape
+7:21 Selected Sources
+7:28 Credits & Related Episodes
 
 VERIFIED HISTORICAL ARCHIVES & RESEARCH NOTES
 Complete claim-to-source ledger, limitations, and museum attributions live in our public Episode Research Notes dossier accompanying this episode.
@@ -112,7 +112,7 @@ Primary & Secondary References:
 • Vietnamese Accounts — Bao Nhan Dan, Thanh Nien, VietnamPlus (TTXVN), and History of the 916th Regiment (NXB QDND, 2015)
 
 VISUAL ARCHIVES & ATTRIBUTION CREDITS
-• US National Archives (NARA) 127-R-4819 (1967, CC BY 3.0); ARC 31818 / 111-LC-52590 (1968, PD-USGov); U.S. Army DASPO 1040VI1524 (PD-USGov); DoD / 101st Airborne (1968, PD-USGov).
+• US National Archives (NARA) 127-R-4819 (1967, CC BY 3.0); ARC 654153 (1963, CC0 1.0); LC-47746a (1964, PD-USGov); USAF-38641 (1964, PD-USGov); ARC 31818 / 111-LC-52590 (1968, PD-USGov); U.S. Army DASPO 1040VI1524 (PD-USGov); DoD / 101st Airborne (1968, PD-USGov).
 • KTV / National Archives of Korea — Fierce Tiger Division archival footage (1967, KOGL Type 1).
 • Museum & archival photographers: Balon Greyjoy (UH-1, CC0), Alan Wilson (Skycrane, CC BY-SA 2.0), USMC Archives (Sea Stallion, CC BY 2.0), Eric Friedebach (HH-3E, CC BY 2.0), and kitmasterbloke (Mi-4 #5951 & Mi-6 #7609 at Hanoi Air Defense–Air Force Museum, CC BY 2.0).
 
@@ -124,9 +124,9 @@ Historical storytelling grounded in documented archives from every angle — exp
 
 ### 1.3. Thumbnails (`1920×1080`, YouTube Studio *Test & Compare*)
 
-| Biến thể | Tệp tải lên (tất cả ở `1920×1080`, `0` C2PA) | Điểm nhấn & An toàn nhãn thời lượng (`7:44`) |
+| Biến thể | Tệp tải lên (tất cả ở `1920×1080`, `0` C2PA) | Điểm nhấn & An toàn nhãn thời lượng (`7:37`) |
 | :--- | :--- | :--- |
-| **A — Fleet Shapes Showcase *(Ưu tiên mặc định)*** | [`thumbnail_1_fleet-shapes.jpg`](thumbnail_1_fleet-shapes.jpg) / [`thumbnail_16x9.jpg`](thumbnail_16x9.jpg) | Chia khối không đối xứng: H-21 *"Flying Banana"* bay trái + mũi `UH-1` CC0 & khung rỗng `CH-54` bên phải; chữ **`BEYOND THE HUEY`** đặt gọn vùng tối đáy trái, góc dưới phải thoáng sạch cho mốc `7:44`. |
+| **A — Fleet Shapes Showcase *(Ưu tiên mặc định)*** | [`thumbnail_1_fleet-shapes.jpg`](thumbnail_1_fleet-shapes.jpg) / [`thumbnail_16x9.jpg`](thumbnail_16x9.jpg) | Chia khối không đối xứng: H-21 *"Flying Banana"* bay trái + mũi `UH-1` CC0 & khung rỗng `CH-54` bên phải; chữ **`BEYOND THE HUEY`** đặt gọn vùng tối đáy trái, góc dưới phải thoáng sạch cho mốc `7:37`. |
 | **B — Unexpected Shapes *(Thử tò mò)*** | [`thumbnail_2_skycrane-no-cabin.jpg`](thumbnail_2_skycrane-no-cabin.jpg) | Toàn khung `CH-54 Tarhe` Đồi 680 lộ khung bụng rỗng; chữ tương phản **`NO CABIN?`** + phụ đề 2 dòng bên trái, nền phải thoáng. |
 | **C — Two Skies of Vietnam *(Thử đối xứng hai miền)*** | [`thumbnail_3_two-skies-chinook-mi6.jpg`](thumbnail_3_two-skies-chinook-mi6.jpg) | `CH-47 Chinook` (`1967`, trái) đối diện `Mil Mi-6 Hook #7609` (bảo tàng Hà Nội đã cắt sạch xe hiện đại, phải); chữ **`TWO SKIES OF VIETNAM`** trên dải tối đỉnh, nhãn phụ chừa thoáng góc dưới phải. |
 
@@ -143,12 +143,12 @@ Where They Stood, Vietnam War helicopters, helicopters of the Vietnam War, Vietn
 - **Paid promotion:** Unticked (`No`).
 - **Category / Language:** `Education` (hoặc `Documentary` nếu bật) / Video language: `English (United States)`.
 - **Subtitles:** Đã nhúng sẵn soft track UTF-8 `subrip eng default=1 forced=0` trong tệp `.mkv`; tải bổ sung tệp rời `.srt` nếu cần kiểm tra/sửa câu chữ trong YouTube Studio Subtitles editor.
-- **Native End Screen (`7:35–7:44` / `455.3–464.3 s` — `9.0 s`):** Thêm `2` thành phần bên vùng phải tối đã chừa trống (`x = 1160..1860`): **1 video element** (*The Weapons of the Vietnam War Explained* — EP-01 hoặc *Best for viewer*) + **1 Subscribe badge** bên dưới/góc phải.
+- **Native End Screen (`7:28–7:37` / `448.3–457.3 s` — `9.0 s`):** Thêm `2` thành phần bên vùng phải tối đã chừa trống (`x = 1160..1860`): **1 video element** (*The Weapons of the Vietnam War Explained* — EP-01 hoặc *Best for viewer*) + **1 Subscribe badge** bên dưới/góc phải.
 
 ### 1.6. Pinned Comment (Copy-Paste Ready — `D-053` sạch mã nội bộ)
 
 ```text
-Out of every helicopter silhouette in this film, which design surprised you the most — the curved H-21 Flying Banana, the open-spine Skycrane, or seeing the huge Soviet-built Mi-6 in Hanoi? And notice right around 5:03 when Maj. Kelly's radio call hits — sitting with only the aircraft rotor sky noise there says more than music ever could.
+Out of every helicopter silhouette in this film, which design surprised you the most — the curved H-21 Flying Banana, the open-spine Skycrane, or seeing the huge Soviet-built Mi-6 in Hanoi? And notice right around 5:01 when Maj. Kelly's radio call hits — sitting with only the aircraft rotor sky noise there says more than music ever could.
 
 Historical notes & records: U.S. Army operational, medical, and highland hover-test accounts come from Lt. Gen. John J. Tolson's Vietnam Studies: Airmobility (CMH Pub 90-4) and Peter Dorland & James Nanney's Dust Off (CMH Pub 90-28-1). Marine Sea Knight, UH-34 Choctaw, and Sea Cobra history draws from LtCol. William R. Fails's Marines and Helicopters, 1962–1973, and Air Force aerial-refueling rescue accounts come from Maj. Earl H. Tilford's Search and Rescue in Southeast Asia, 1961–1975. South Vietnamese manual translation bottlenecks follow John T. Correll's Vietnamization analysis, while North Vietnam's 919th Transport Regiment records combine official accounts from Bao Nhan Dan, Thanh Nien, VietnamPlus (TTXVN), and NXB Quan doi nhan dan (2015) cross-checked against declassified CIA/NPIC aerial intelligence reports. What remains open in public records: complete war-wide VPAF helicopter sortie totals and day-by-day post-1973 VNAF fleet grounding rosters. All archive links sit in the description above.
 ```
