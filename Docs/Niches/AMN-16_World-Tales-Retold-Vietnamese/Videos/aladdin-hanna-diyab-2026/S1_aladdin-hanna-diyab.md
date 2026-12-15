@@ -1,10 +1,10 @@
 # S-1 — Aladdin không có trong bản gốc, và người kể bị lãng quên: kịch bản (AMN-16)
 
 - **Version:** 0.1 (2026-12-15)
-- **Status:** Draft; tự kiểm theo brief; chưa có đánh giá độc lập (tạm dừng theo [D-041](../../../../Decisions/D-041_amn11-gate2-pass-to-derisk.md)); chờ owner duyệt
+- **Status:** Owner approved ("Duyệt kịch bản", chat 2026-12-15); tự kiểm theo brief; chưa có đánh giá độc lập (tạm dừng theo [D-041](../../../../Decisions/D-041_amn11-gate2-pass-to-derisk.md))
 - **Tests:** A44, A45, A47, A49, R-48, R-49
 - **Brief:** [Pilot-Brief.md](Pilot-Brief.md)
-- **Next step:** owner duyệt kịch bản; 049C: chọn giọng, tạo tiếng, dựng, đo giờ
+- **Next step:** 049C: owner chọn giọng và tạo tiếng (D-055), dựng, đo giờ
 
 ## At a glance
 ### Logline
@@ -210,5 +210,8 @@ AMN-16 chưa có `Channel/` nên chưa có tuyên ngôn. Nguyên tắc tạm cho
 
 ## 10. Reviews and approval
 ### Round 1 — tự kiểm của trợ lý
-- **Result:** đạt theo §9; chưa có đánh giá độc lập (tạm dừng theo D-041); chưa có duyệt của owner.
+- **Result:** đạt theo §9; chưa có đánh giá độc lập (tạm dừng theo D-041).
+
+### Round 2 — owner
+- **Result:** duyệt kịch bản ("Duyệt kịch bản, mở 049C", chat 2026-12-15).
 - **Changed:** —

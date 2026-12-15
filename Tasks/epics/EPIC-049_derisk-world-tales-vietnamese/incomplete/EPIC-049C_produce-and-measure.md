@@ -1,23 +1,43 @@
 # EPIC-049C — Dựng, đăng và đo video thử của AMN-16
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Task type:** Execution
 **Reasoning demand:** Medium
-**Readiness:** Draft — chờ 049B và duyệt của owner cho kênh, giọng, đăng
+**Readiness:** Blocked — chờ owner chọn giọng và công cụ, nhạc, phông chữ, nhìn khung hình, kênh và việc đăng
 **Source:** [D-223](../../../../Docs/Decisions/D-223_amn16-gate2-pass-narrow-derisk-pause-amn8.md)
 **Risk:** 🔴
 **Size:** M
 **Epic:** [EPIC-049](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-049B](EPIC-049B_pilot-brief-and-script.md)
+**Depends on:** [EPIC-049B](../completed/EPIC-049B_pilot-brief-and-script.md)
 
 ---
 
 ## 1. Context and problem
-Dựng bằng `vidkit` (hướng dẫn `tools/vidkit/docs/USAGE.md`), đăng Shorts và Reels sau khi owner duyệt, đo `KPI-1..KPI-7`, RPM thật, trạng thái nhãn.
+Kịch bản [S1](../../../../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/S1_aladdin-hanna-diyab.md) đã được owner duyệt (2026-12-15). Dựng bằng `vidkit` (hướng dẫn `tools/vidkit/docs/USAGE.md`), đăng Shorts và Reels sau khi owner duyệt, đo `KPI-1..KPI-7`, RPM thật, trạng thái nhãn.
+
+### 1.1 Plan (thứ tự; mỗi bước chờ owner được đánh dấu)
+1. **Máy:** `video-doctor` ngày 2026-12-15: 10 PASS hoặc INFO và 1 FLAG, `ENV-3` thiếu `libraqm`, nên chữ tiếng Việt có thể dựng khác và khung chuẩn có thể lỗi trên Windows; cần sửa hoặc owner chấp nhận.
+2. **Dự án:** sao chép dự án mẫu thành `produce/VP-035_vi/` trong thư mục video; viết `timeline.json` từ S1 §2 (9 cảnh, 5 hình); cần một gói ngách `pack.json` cho AMN-16 (diện mạo: nền tối, chữ trắng, không dáng thiếu nhi).
+3. **Cổng xem khung (D-119):** xuất khung từng cảnh, **owner duyệt bố cục** trước khi dựng.
+4. **Giọng:** owner tạo giọng ở công cụ đã duyệt ([D-006](../../../../Docs/Decisions/D-006_use-elevenlabs-starter-for-pilot.md)), một tệp cho mỗi câu thoại ([D-055](../../../../Docs/Decisions/D-055_amn8-voice-first-narration-and-owner-read-aloud.md) nếu có); chưa có giọng tiếng Việt đã chọn.
+5. **Dựng:** `video-build --lint-only`, rồi `video-make`; đọc các hàng `FLAG` và `REVIEW`; xem contact sheet.
+6. **Owner xem trên điện thoại;** đăng là việc của owner; khai nhãn theo [Pilot-Brief §4](../../../../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/Pilot-Brief.md).
+7. **Đo:** bấm giờ (`KPI-7`); sau khi đăng, đọc `KPI-1` đến `KPI-6` và trạng thái nhãn ở YouTube Studio; ghi `A45` đến `A50`.
+
+### 1.2 Cần owner quyết (chưa làm gì trong số này)
+- Giọng đọc tiếng Việt và thiết lập; nhạc (hoặc không nhạc); phông chữ (đề xuất Be Vietnam Pro đã có trong repo, chưa kiểm giấy phép cho video này).
+- Có sửa `ENV-3` (libraqm) hay chấp nhận kết quả hiện tại.
+- Kênh đăng và tài khoản (chưa có kênh cho AMN-16); quyết định đăng và thời điểm.
 
 ## 3. Acceptance criteria
 - [ ] 1. (`C7`) Video dựng xong, owner duyệt trước khi đăng.
 - [ ] 2. (`KPI-1` đến `KPI-7`, `A48`, `A50`) Số đo ghi lại bằng số thật.
 - [ ] 3. (`A45`, `A46`, `A47`) Trạng thái nhãn, kết quả xét duyệt và RPM thật ghi lại; mỗi giả định kiểm hoặc bác.
 - [ ] 4. `check_docs.py` đạt 0 lỗi.
+
+## Resume
+- **Last verified:** 2026-12-15: mở task sau khi owner duyệt kịch bản; `video-doctor`: `ENV-3` FLAG (thiếu libraqm); chưa tạo dự án, chưa có giọng. Số dự án đề xuất `VP-035_vi` (VP-034 là số lớn nhất đang dùng, chưa kiểm hết các ngách).
+- **Unchecked criteria:** 1 đến 4.
+- **Blocker:** quyết định của owner ở mục 1.2.
+- **Next action:** nhận quyết định của owner; rồi bước 2 (dự án và `timeline.json`).

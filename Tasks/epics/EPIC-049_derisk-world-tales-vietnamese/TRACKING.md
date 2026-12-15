@@ -18,8 +18,8 @@ gantt
     section De-risk
     D-223 Gate 2 PASS                     :done,    d1, 2026-12-15, 1d
     EPIC-049A Nguon va quyen hinh         :done,    a, after d1, 2d
-    EPIC-049B Brief va kich ban           :active,  b, after a, 3d
-    EPIC-049C Dung dang va do             :         c, after b, 5d
+    EPIC-049B Brief va kich ban           :done,    b, after a, 3d
+    EPIC-049C Dung dang va do             :active,  c, after b, 5d
 ```
 
 ---
@@ -29,8 +29,8 @@ gantt
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
 | [EPIC-049A](completed/EPIC-049A_sources-and-rights.md) | Bản số hóa và giấy phép hình | `main` | 🔴 | ✅ Done | 2026-12-15 |
-| [EPIC-049B](incomplete/EPIC-049B_pilot-brief-and-script.md) | Brief và kịch bản | `main` | 🟡 | 🟡 In progress | — |
-| [EPIC-049C](incomplete/EPIC-049C_produce-and-measure.md) | Dựng, đăng, đo | `main` | 🔴 | 🔵 Backlog | — |
+| [EPIC-049B](completed/EPIC-049B_pilot-brief-and-script.md) | Brief và kịch bản | `main` | 🟡 | ✅ Done | 2026-12-15 |
+| [EPIC-049C](incomplete/EPIC-049C_produce-and-measure.md) | Dựng, đăng, đo | `main` | 🔴 | 🟡 In progress | — |
 
 ---
 
@@ -38,6 +38,8 @@ gantt
 
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
+| 2026-12-15 | `EPIC-049C` | Mở; chờ quyết định của owner về giọng, nhạc, phông chữ, `ENV-3`, kênh. |
+| 2026-12-15 | `EPIC-049B` | Owner duyệt kịch bản; xong. |
 | 2026-12-15 | `EPIC-049B` | Viết brief và kịch bản S1 (Aladdin và Hanna Diyab); chờ owner duyệt. |
 | 2026-12-15 | `EPIC-049A` | Xong: owner chọn hình 01, 04, 09, 10, 12; `SRC-574..583`. |
 | 2026-12-15 | `EPIC-049A` | Bắt đầu; lập bảng nguồn và hình cho Aladdin và Hanna Diyab, lưu `SRC-574..578`. |

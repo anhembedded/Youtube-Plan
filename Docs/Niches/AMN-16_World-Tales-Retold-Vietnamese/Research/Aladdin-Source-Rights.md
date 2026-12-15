@@ -40,7 +40,7 @@ Các điểm cần biết:
 Các hình từ Commons ở trên có độ phân giải thấp để làm hình nền Short dọc 1080×1920. Hình độ phân giải cao đã tìm được ở kho mở của Met và Cleveland (bảng trên). Gallica có điều kiện phi thương mại; không dùng.
 
 ## 3. Bộ hình owner đã chọn (2026-12-15)
-Owner xem các tệp tải về và chọn năm hình (đang để ở `Downloads\AMN-16_hinh-ung-vien`, chưa đưa vào repo; sẽ vào thư mục video khi có brief ở [EPIC-049B](../../../../Tasks/epics/EPIC-049_derisk-world-tales-vietnamese/incomplete/EPIC-049B_pilot-brief-and-script.md)):
+Owner xem các tệp tải về và chọn năm hình (đang để ở `Downloads\AMN-16_hinh-ung-vien`, chưa đưa vào repo; sẽ vào thư mục video khi có brief ở [EPIC-049B](../../../../Tasks/epics/EPIC-049_derisk-world-tales-vietnamese/completed/EPIC-049B_pilot-brief-and-script.md)):
 
 | Số | Hình | Giấy phép | Kích thước đã có | Vai trò dự kiến |
 | :-: | :--- | :--- | :--- | :--- |

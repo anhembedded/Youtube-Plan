@@ -3,10 +3,10 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 0.1 (2026-12-15) |
-| Status | Draft, chờ owner duyệt; chưa có đánh giá độc lập (tạm dừng theo [D-041](../../../../Decisions/D-041_amn11-gate2-pass-to-derisk.md)) |
-| Task | [EPIC-049B](../../../../../Tasks/epics/EPIC-049_derisk-world-tales-vietnamese/incomplete/EPIC-049B_pilot-brief-and-script.md) |
+| Status | Owner approved ("Duyệt kịch bản", chat 2026-12-15, áp cho kịch bản S1 và brief này); chưa có đánh giá độc lập (tạm dừng theo [D-041](../../../../Decisions/D-041_amn11-gate2-pass-to-derisk.md)) |
+| Task | [EPIC-049B](../../../../../Tasks/epics/EPIC-049_derisk-world-tales-vietnamese/completed/EPIC-049B_pilot-brief-and-script.md) |
 | Subject | Nguồn gốc truyện Aladdin và vai trò của Hanna Diyab; nguồn: [SRC-562](../../../../Evidence/SRC-562.txt), [SRC-570](../../../../Evidence/SRC-570.txt); nguồn và hình: [Aladdin-Source-Rights](../../Research/Aladdin-Source-Rights.md) |
-| Next step | Owner duyệt brief, rồi kịch bản [S1](S1_aladdin-hanna-diyab.md); 049C dựng và đăng sau khi owner duyệt từng bước |
+| Next step | [EPIC-049C](../../../../../Tasks/epics/EPIC-049_derisk-world-tales-vietnamese/incomplete/EPIC-049C_produce-and-measure.md): dựng bằng `vidkit`, owner làm giọng, owner duyệt từng bước và đăng |
 
 ## At a glance
 | | |

@@ -24,5 +24,5 @@ Giả định `A49`: bản số hóa của Galland, Lane và tranh minh họa c�
 ## Resume
 - **Last verified:** 2026-12-15: xong. Owner chọn hình 01, 04, 09, 10, 12 (bảng ở Aladdin-Source-Rights §3); giấy phép đã đọc ở `SRC-574..583`. Gallica và HathiTrust chặn truy cập tự động; ảnh BnF bị loại vì điều khoản phi thương mại.
 - **Unchecked criteria:** không.
-- **Blocker:** không. Còn mở, chuyển sang [EPIC-049B](../incomplete/EPIC-049B_pilot-brief-and-script.md): ấn bản Galland đầu, văn bản của Diyab, hình 09 và 10 chỉ 467 đến 915 px.
+- **Blocker:** không. Còn mở, chuyển sang [EPIC-049B](../completed/EPIC-049B_pilot-brief-and-script.md): ấn bản Galland đầu, văn bản của Diyab, hình 09 và 10 chỉ 467 đến 915 px.
 - **Next action:** không; xem 049B.

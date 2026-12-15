@@ -1,6 +1,6 @@
 # EPIC-049 — De-risk hẹp ngách Cổ tích và thần thoại thế giới kể lại bằng tiếng Việt (AMN-16)
 
-- **Status:** 🟡 In progress (2026-12-15) — 049A xong; 049B đang làm, chờ owner duyệt kịch bản
+- **Status:** 🟡 In progress (2026-12-15) — 049A, 049B xong; 049C đang chờ quyết định của owner về giọng, nhạc, chữ
 - **Origin:** [D-223](../../../Docs/Decisions/D-223_amn16-gate2-pass-narrow-derisk-pause-amn8.md) (Gate 2 PASS có điều kiện), từ [Discover §8](../../../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Research/Discover.md) và [EPIC-048](../EPIC-048_discover-world-tales-vietnamese/README.md)
 - **North star:** [Niche.md](../../../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Niche.md) · [Validation-Strategy](../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md)
 - **Phases:** Charter: skipped — [D-223](../../../Docs/Decisions/D-223_amn16-gate2-pass-narrow-derisk-pause-amn8.md) đặt phạm vi · Discover: written — [Discover của ngách](../../../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Research/Discover.md) · De-risk: đây là epic De-risk; việc đo nằm ở các task con
@@ -28,8 +28,8 @@
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
 | [EPIC-049A](completed/EPIC-049A_sources-and-rights.md) | Chọn bản số hóa và kiểm giấy phép hình cho chủ đề đầu (`A49`) (`Research` · Reasoning: `High`) | `D-223` | 🔴 | ✅ Done |
-| [EPIC-049B](incomplete/EPIC-049B_pilot-brief-and-script.md) | Brief và kịch bản video thử đầu, kèm bản ghi lý do khai nhãn (`Design` · Reasoning: `High`) | `EPIC-049A` | 🟡 | 🟡 In progress |
-| [EPIC-049C](incomplete/EPIC-049C_produce-and-measure.md) | Dựng, đăng sau khi owner duyệt, đo `KPI-1..KPI-7`, RPM và trạng thái nhãn (`Execution` · Reasoning: `Medium`) | `EPIC-049B`, duyệt của owner | 🔴 | 🔵 Backlog |
+| [EPIC-049B](completed/EPIC-049B_pilot-brief-and-script.md) | Brief và kịch bản video thử đầu, kèm bản ghi lý do khai nhãn (`Design` · Reasoning: `High`) | `EPIC-049A` | 🟡 | ✅ Done |
+| [EPIC-049C](incomplete/EPIC-049C_produce-and-measure.md) | Dựng, đăng sau khi owner duyệt, đo `KPI-1..KPI-7`, RPM và trạng thái nhãn (`Execution` · Reasoning: `Medium`) | `EPIC-049B`, duyệt của owner | 🔴 | 🟡 In progress |
 
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |

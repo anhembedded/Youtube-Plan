@@ -1,6 +1,6 @@
 # EPIC-049B — Brief và kịch bản video thử đầu của AMN-16
 
-**Status:** 🟡 In progress
+**Status:** ✅ Done (2026-12-15)
 **Task type:** Design
 **Reasoning demand:** High
 **Readiness:** Draft — chờ owner duyệt kịch bản
@@ -19,11 +19,11 @@ Chủ đề đầu đề xuất: Aladdin không có trong bản gốc, người 
 ## 3. Acceptance criteria
 - [x] 1. (`R-49`, `A46`) Brief và kịch bản nguyên bản có bình luận, mọi chi tiết có nguồn (`SRC-562`, `SRC-570`) (2026-12-15, [Pilot-Brief](../../../../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/Pilot-Brief.md), [S1](../../../../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/S1_aladdin-hanna-diyab.md)).
 - [x] 2. (`R-48`, `A45`) Bản ghi lý do khai nhãn "không dành cho trẻ em" viết cho video (Pilot-Brief §4).
-- [ ] 3. Owner duyệt kịch bản.
+- [x] 3. Owner duyệt kịch bản ("Duyệt kịch bản", chat 2026-12-15).
 - [x] 4. `check_docs.py` đạt 0 lỗi (2026-12-15).
 
 ## Resume
 - **Last verified:** 2026-12-15: brief `Pilot-Brief.md` (PB-1 đến PB-11, bản ghi lý do khai nhãn) và kịch bản `S1_aladdin-hanna-diyab.md` (9 cảnh, 320 từ, ước tính 125 đến 145 giây) viết xong; năm hình đã chép vào `images/`; `check_docs.py` 0 lỗi. Chỉ dựa trên hai nguồn thứ cấp (SRC-562, SRC-570).
-- **Unchecked criteria:** 3 (owner duyệt kịch bản).
-- **Blocker:** chờ owner đọc và duyệt kịch bản.
-- **Next action:** sửa theo ý owner; khi duyệt, đóng 049B và mở 049C (cần owner duyệt giọng, công cụ, nhạc, phông chữ trước khi dựng).
+- **Unchecked criteria:** không.
+- **Blocker:** không.
+- **Next action:** không; xem [EPIC-049C](../incomplete/EPIC-049C_produce-and-measure.md).
