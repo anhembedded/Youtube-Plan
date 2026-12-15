@@ -15,6 +15,8 @@
 | 2. Tạm dừng một ngách để nhường chỗ (như [D-085](D-085_pause-amn11-for-amn12.md)) | Giữ trần 4; cắt ngang ngách bị dừng |
 | 3. Giữ AMN-16 trong sổ chờ đến khi một ngách ra De-risk hoặc bị bỏ | Không thêm tải; AMN-16 chưa bắt đầu |
 
+**Cập nhật cùng ngày:** cách 3 bị thay bởi [D-221](D-221_amn16-discover-only-cap-exception.md) (Discover mỏng chạy theo ngoại lệ tạm thời; De-risk vẫn chờ chỗ). Đoạn dưới giữ lại như lịch sử.
+
 **Owner chọn cách 3** (chat, 2026-12-15: *"3"*). AMN-16 nằm trong sổ chờ. Không tạo thư mục ngách và epic cho đến khi một trong bốn ngách đang chạy rời trần (xong De-risk hoặc bị bỏ) và owner cho bắt đầu. Khi đó chạy Discover mỏng theo PRO-022 §4 mà không cần duyệt lại phạm vi.
 
 ## Hướng ghi nhận cho sau này (chưa duyệt, chưa nằm trong phạm vi)
