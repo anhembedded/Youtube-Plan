@@ -1,1 +1,1 @@
-{"blur": 0.0, "bright": 1.0, "d": 10.97, "f": [0.1, 0.18, 0.88, 0.8], "m": [0.02, 0.14, 0.98, 0.86], "pic": "../../assets/images/VA-11_ah1g-cobra-pleiku-1969.jpg"}
+{"blur": 0.0, "bright": 1.0, "d": 4.91, "f": [0.1, 0.12, 0.88, 0.88], "m": [0.02, 0.0817, 0.98, 0.9183], "pic": "../../assets/images/VA-14_ch47-chinook-wheeler-1967.jpg"}

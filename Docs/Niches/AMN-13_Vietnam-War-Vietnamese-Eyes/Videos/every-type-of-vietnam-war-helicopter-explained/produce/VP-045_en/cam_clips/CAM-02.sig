@@ -1,1 +1,1 @@
-{"blur": 0.0, "bright": 1.0, "d": 5.285, "f": [0.0028, 0.0028, 0.9972, 0.9972], "m": [0.04, 0.02, 0.96, 0.94], "pic": "plates/PL-598_va24-whole-bed.png"}
+{"clip": "../../assets/clips/VF-16_lc47746a_h21-landing-dust-1964.mp4", "d": 13.595, "map": "PL-505a_s05-map1.png", "mh": 98316, "split": "v1"}

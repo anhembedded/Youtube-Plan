@@ -1,1 +1,1 @@
-{"blur": 0.0, "bright": 1.0, "d": 5.91, "f": [0.08, 0.1, 0.98, 0.88], "m": [0.01, 0.0594, 0.99, 0.9006], "pic": "../../assets/images/VA-05_uh1-iroquois-museum-cc0.jpg"}
+{"blur": 0.0, "bright": 1.0, "d": 11.385, "f": [0.04, 0.14, 0.96, 0.86], "m": [0.14, 0.18, 0.86, 0.78], "pic": "../../assets/images/VA-12_ah1g-cobra-camau-1971.jpg"}

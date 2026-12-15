@@ -3,11 +3,11 @@
   "project": "VP-045",
   "name": "the-helicopters-of-the-vietnam-war-explained",
   "lang": "en",
-  "built_at": "2026-12-15T09:56:33Z",
+  "built_at": "2026-12-15T16:36:15Z",
   "inputs": {
     "script": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/timeline.json",
-      "sha256_12": "2aa6a7cd6634"
+      "sha256_12": "f297f90ad628"
     },
     "project": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/project.json",
@@ -121,6 +121,10 @@
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/images/VA-32_h21-inflight-banana-1963.jpg",
       "sha256_12": "fd65e4b3c601"
     },
+    "asset:../../assets/images/VA-33_uh1h-profile-specimen-usarmy.jpg": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/images/VA-33_uh1h-profile-specimen-usarmy.jpg",
+      "sha256_12": "8a8c5bde2c24"
+    },
     "asset:plates/PL-500_matte-dark.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/plates/PL-500_matte-dark.png",
       "sha256_12": "32779ee6080a"
@@ -155,27 +159,27 @@
     },
     "asset:plates/PL-505a_s05-map1.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/plates/PL-505a_s05-map1.png",
-      "sha256_12": "106cc3248e2c"
+      "sha256_12": "19c0c8e5740d"
     },
     "asset:plates/PL-505b_s05-map2.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/plates/PL-505b_s05-map2.png",
-      "sha256_12": "e474b97d7456"
+      "sha256_12": "6258b9e3e05a"
     },
     "asset:plates/PL-505c_s05-map3.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/plates/PL-505c_s05-map3.png",
-      "sha256_12": "4a2b882877f4"
+      "sha256_12": "f37a10801408"
     },
     "asset:plates/PL-505d_s05-map4.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/plates/PL-505d_s05-map4.png",
-      "sha256_12": "0e8f720d49ed"
+      "sha256_12": "298864c8d401"
     },
-    "asset:plates/PL-506_s06-va01-scrim.png": {
-      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/plates/PL-506_s06-va01-scrim.png",
-      "sha256_12": "cf6528617850"
+    "asset:plates/PL-506_s06-arc-scrim.png": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/plates/PL-506_s06-arc-scrim.png",
+      "sha256_12": "25b65076c356"
     },
-    "asset:plates/PL-507_s07-rotors.png": {
-      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/plates/PL-507_s07-rotors.png",
-      "sha256_12": "aeb513336554"
+    "asset:plates/PL-507b_s07-lc-scrim.png": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/plates/PL-507b_s07-lc-scrim.png",
+      "sha256_12": "13cbb1191f5e"
     },
     "asset:plates/PL-508_s08-withdraw.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/plates/PL-508_s08-withdraw.png",
@@ -183,15 +187,15 @@
     },
     "asset:plates/PL-509a_s09-map1.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/plates/PL-509a_s09-map1.png",
-      "sha256_12": "59c0f27be6cd"
+      "sha256_12": "c8eb718232fc"
     },
     "asset:plates/PL-509b_s09-map2.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/plates/PL-509b_s09-map2.png",
-      "sha256_12": "a5d9935f5998"
+      "sha256_12": "35f7ca953360"
     },
     "asset:plates/PL-509c_s09-map3.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/plates/PL-509c_s09-map3.png",
-      "sha256_12": "060cae136c33"
+      "sha256_12": "f46828ceb4d4"
     },
     "asset:plates/PL-510_s10-va02-scrim.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/plates/PL-510_s10-va02-scrim.png",
@@ -216,6 +220,10 @@
     "asset:plates/PL-514_s14-vf03-scrim.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/plates/PL-514_s14-vf03-scrim.png",
       "sha256_12": "84eacdc2f5af"
+    },
+    "asset:plates/PL-514a_s14-spotdiff.png": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/plates/PL-514a_s14-spotdiff.png",
+      "sha256_12": "feff685d5a9e"
     },
     "asset:plates/PL-515a_s15-axes.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/plates/PL-515a_s15-axes.png",
@@ -379,7 +387,7 @@
     },
     "asset:plates/PL-543a_s43-map-north.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/plates/PL-543a_s43-map-north.png",
-      "sha256_12": "b741c10bd528"
+      "sha256_12": "cf6d148d0af8"
     },
     "asset:plates/PL-543b_s43-mi4.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/plates/PL-543b_s43-mi4.png",
@@ -387,7 +395,7 @@
     },
     "asset:plates/PL-543c_s43-map-pins.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/plates/PL-543c_s43-map-pins.png",
-      "sha256_12": "cd89dcd8ddef"
+      "sha256_12": "4c8233a718fd"
     },
     "asset:plates/PL-543s_s43-mi4-scrim.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/plates/PL-543s_s43-mi4-scrim.png",
@@ -497,165 +505,189 @@
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/clips/VF-10_rok-fiercetiger_ch47-sling-hd-1967.mp4",
       "sha256_12": "885f0e143462"
     },
+    "asset:../../assets/clips/VF-11_arc654153_h21-airborne-close-1963.mp4": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/clips/VF-11_arc654153_h21-airborne-close-1963.mp4",
+      "sha256_12": "00e5e15304bb"
+    },
+    "asset:../../assets/clips/VF-12_arc654153_h21-flight-profile-1963.mp4": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/clips/VF-12_arc654153_h21-flight-profile-1963.mp4",
+      "sha256_12": "dd39c69a3f21"
+    },
+    "asset:../../assets/clips/VF-13_lc47746a_h21-takeoff-1964.mp4": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/clips/VF-13_lc47746a_h21-takeoff-1964.mp4",
+      "sha256_12": "ca2a691804f2"
+    },
+    "asset:../../assets/clips/VF-14_lc47746a_h21-lz-troops-1964.mp4": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/clips/VF-14_lc47746a_h21-lz-troops-1964.mp4",
+      "sha256_12": "00d857c8b176"
+    },
+    "asset:../../assets/clips/VF-15_lc47746a_h21-airborne-pair-1964.mp4": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/clips/VF-15_lc47746a_h21-airborne-pair-1964.mp4",
+      "sha256_12": "4a50aece46e3"
+    },
+    "asset:../../assets/clips/VF-16_lc47746a_h21-landing-dust-1964.mp4": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/clips/VF-16_lc47746a_h21-landing-dust-1964.mp4",
+      "sha256_12": "ac672824e956"
+    },
+    "asset:../../assets/clips/VF-17_usaf38641_uh34-flight-1964.mp4": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/clips/VF-17_usaf38641_uh34-flight-1964.mp4",
+      "sha256_12": "cb2865d6712e"
+    },
     "asset:cam_clips/CAM-01.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-01.mp4",
       "sha256_12": "1e0debbfb19d"
     },
     "asset:cam_clips/CAM-02.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-02.mp4",
-      "sha256_12": "f428ca39f40a"
+      "sha256_12": "7f23157e668b"
     },
     "asset:cam_clips/CAM-03.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-03.mp4",
-      "sha256_12": "06052c2763d8"
+      "sha256_12": "3ea7941a98ff"
     },
     "asset:cam_clips/CAM-04.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-04.mp4",
-      "sha256_12": "5154cc2e4484"
+      "sha256_12": "60837f06df5a"
     },
     "asset:cam_clips/CAM-05.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-05.mp4",
-      "sha256_12": "f24e72e1a397"
+      "sha256_12": "8354499d2707"
     },
     "asset:cam_clips/CAM-06.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-06.mp4",
-      "sha256_12": "b4520dd4964f"
+      "sha256_12": "a42148421cb8"
     },
     "asset:cam_clips/CAM-07.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-07.mp4",
-      "sha256_12": "8354499d2707"
+      "sha256_12": "fa552131d4ba"
     },
     "asset:cam_clips/CAM-08.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-08.mp4",
-      "sha256_12": "a42148421cb8"
+      "sha256_12": "3461bc2c5db5"
     },
     "asset:cam_clips/CAM-09.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-09.mp4",
-      "sha256_12": "fa552131d4ba"
+      "sha256_12": "99ef1f8cc16f"
     },
     "asset:cam_clips/CAM-10.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-10.mp4",
-      "sha256_12": "99ef1f8cc16f"
+      "sha256_12": "af632d8c4b2b"
     },
     "asset:cam_clips/CAM-11.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-11.mp4",
-      "sha256_12": "9b04f2422486"
+      "sha256_12": "028a1a1943a5"
     },
     "asset:cam_clips/CAM-12.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-12.mp4",
-      "sha256_12": "028a1a1943a5"
+      "sha256_12": "8dd08b5988d1"
     },
     "asset:cam_clips/CAM-13.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-13.mp4",
-      "sha256_12": "1cfc78f5d5bb"
+      "sha256_12": "ca9b3457399c"
     },
     "asset:cam_clips/CAM-14.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-14.mp4",
-      "sha256_12": "04c892bc058c"
+      "sha256_12": "17be4182ea95"
     },
     "asset:cam_clips/CAM-15.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-15.mp4",
-      "sha256_12": "17be4182ea95"
+      "sha256_12": "e8e71a364ddd"
     },
     "asset:cam_clips/CAM-16.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-16.mp4",
-      "sha256_12": "e8e71a364ddd"
+      "sha256_12": "3a13bdffdce6"
     },
     "asset:cam_clips/CAM-17.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-17.mp4",
-      "sha256_12": "3a13bdffdce6"
+      "sha256_12": "ee5d44923609"
     },
     "asset:cam_clips/CAM-18.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-18.mp4",
-      "sha256_12": "3da854c3eeaa"
+      "sha256_12": "bc8fafcc84af"
     },
     "asset:cam_clips/CAM-19.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-19.mp4",
-      "sha256_12": "2b0a8127c3d3"
+      "sha256_12": "ce6e4133faf1"
     },
     "asset:cam_clips/CAM-20.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-20.mp4",
-      "sha256_12": "ce6e4133faf1"
+      "sha256_12": "b1ac04bcfb29"
     },
     "asset:cam_clips/CAM-21.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-21.mp4",
-      "sha256_12": "b1ac04bcfb29"
+      "sha256_12": "0613218e102e"
     },
     "asset:cam_clips/CAM-22.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-22.mp4",
-      "sha256_12": "86064b3bac8e"
+      "sha256_12": "fccf47c634e4"
     },
     "asset:cam_clips/CAM-23.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-23.mp4",
-      "sha256_12": "fccf47c634e4"
+      "sha256_12": "23140ccebfae"
     },
     "asset:cam_clips/CAM-24.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-24.mp4",
-      "sha256_12": "cb0128c87af5"
+      "sha256_12": "a2f6ce1fb0e7"
     },
     "asset:cam_clips/CAM-25.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-25.mp4",
-      "sha256_12": "e978fa0542f3"
+      "sha256_12": "4253984c1c46"
     },
     "asset:cam_clips/CAM-26.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-26.mp4",
-      "sha256_12": "4253984c1c46"
+      "sha256_12": "e298c32da20d"
     },
     "asset:cam_clips/CAM-27.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-27.mp4",
-      "sha256_12": "e298c32da20d"
+      "sha256_12": "c9cdd773a9e3"
     },
     "asset:cam_clips/CAM-28.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-28.mp4",
-      "sha256_12": "c9cdd773a9e3"
+      "sha256_12": "e794be2d91cc"
     },
     "asset:cam_clips/CAM-29.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-29.mp4",
-      "sha256_12": "e794be2d91cc"
+      "sha256_12": "6c43ad69a5e8"
     },
     "asset:cam_clips/CAM-30.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-30.mp4",
-      "sha256_12": "6c43ad69a5e8"
+      "sha256_12": "5414d0c4af38"
     },
     "asset:cam_clips/CAM-31.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-31.mp4",
-      "sha256_12": "5414d0c4af38"
+      "sha256_12": "d7dd294bed5a"
     },
     "asset:cam_clips/CAM-32.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-32.mp4",
-      "sha256_12": "00aaeaf28265"
+      "sha256_12": "2fe246fa4572"
     },
     "asset:cam_clips/CAM-33.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-33.mp4",
-      "sha256_12": "2fe246fa4572"
+      "sha256_12": "2437d8f4e535"
     },
     "asset:cam_clips/CAM-34.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-34.mp4",
-      "sha256_12": "c3fa22411937"
+      "sha256_12": "e57909a253df"
     },
     "asset:cam_clips/CAM-35.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-35.mp4",
-      "sha256_12": "e57909a253df"
+      "sha256_12": "75dfa0476a39"
     },
     "asset:cam_clips/CAM-36.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-36.mp4",
-      "sha256_12": "75dfa0476a39"
+      "sha256_12": "dcb2f48631d9"
     },
     "asset:cam_clips/CAM-37.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-37.mp4",
-      "sha256_12": "dcb2f48631d9"
+      "sha256_12": "2e5593a35440"
     },
     "asset:cam_clips/CAM-38.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-38.mp4",
-      "sha256_12": "2e5593a35440"
+      "sha256_12": "b377ecf17a0c"
     },
     "asset:cam_clips/CAM-39.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-39.mp4",
-      "sha256_12": "b377ecf17a0c"
-    },
-    "asset:cam_clips/CAM-40.mp4": {
-      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/cam_clips/CAM-40.mp4",
-      "sha256_12": "9231eb7bd616"
+      "sha256_12": "05220fa17a74"
     },
     "asset:../../assets/audio/T01_narrator_flying_banana_flying_crane.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T01_narrator_flying_banana_flying_crane.mp3",
@@ -663,7 +695,7 @@
     },
     "asset:../../assets/audio/T02_narrator_unlikely_lineup_but_all.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T02_narrator_unlikely_lineup_but_all.mp3",
-      "sha256_12": "6e3efbfc4390"
+      "sha256_12": "bc12b1df429b"
     },
     "asset:../../assets/audio/T03_narrator_how_did_such_different.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T03_narrator_how_did_such_different.mp3",
@@ -671,7 +703,7 @@
     },
     "asset:../../assets/audio/T04_narrator_lets_start_with_the.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T04_narrator_lets_start_with_the.mp3",
-      "sha256_12": "59f2abf85390"
+      "sha256_12": "50cd37ff5826"
     },
     "asset:../../assets/audio/T05_narrator_december_nineteen_sixtyone_the.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T05_narrator_december_nineteen_sixtyone_the.mp3",
@@ -683,7 +715,7 @@
     },
     "asset:../../assets/audio/T07_narrator_well_that_curved_body.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T07_narrator_well_that_curved_body.mp3",
-      "sha256_12": "1decb1f24ad1"
+      "sha256_12": "6520b7177d0e"
     },
     "asset:../../assets/audio/T08_narrator_certainly_had_memorable_shape.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T08_narrator_certainly_had_memorable_shape.mp3",
@@ -699,7 +731,7 @@
     },
     "asset:../../assets/audio/T11_narrator_you_might_expect_that.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T11_narrator_you_might_expect_that.mp3",
-      "sha256_12": "62d1d77fe93c"
+      "sha256_12": "b13e9a31f77d"
     },
     "asset:../../assets/audio/T12_narrator_the_marines_brought_their.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T12_narrator_the_marines_brought_their.mp3",
@@ -711,7 +743,7 @@
     },
     "asset:../../assets/audio/T14_narrator_meanwhile_the_hueys_big.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T14_narrator_meanwhile_the_hueys_big.mp3",
-      "sha256_12": "fca37b88f802"
+      "sha256_12": "9af346f1be37"
     },
     "asset:../../assets/audio/T15_narrator_gas_turbine_gave_more.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T15_narrator_gas_turbine_gave_more.mp3",
@@ -727,7 +759,7 @@
     },
     "asset:../../assets/audio/T18_narrator_now_put_two_later.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T18_narrator_now_put_two_later.mp3",
-      "sha256_12": "a20e4767ad5b"
+      "sha256_12": "2f36184ae54d"
     },
     "asset:../../assets/audio/T19_narrator_they_look_remarkably_similar.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T19_narrator_they_look_remarkably_similar.mp3",
@@ -743,7 +775,7 @@
     },
     "asset:../../assets/audio/T22_narrator_much_for_judging_helicopter.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T22_narrator_much_for_judging_helicopter.mp3",
-      "sha256_12": "65943cd1db74"
+      "sha256_12": "bde56ffd5d83"
     },
     "asset:../../assets/audio/T23_narrator_hueys_flew_with_american.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T23_narrator_hueys_flew_with_american.mp3",
@@ -755,11 +787,11 @@
     },
     "asset:../../assets/audio/T25_narrator_but_not_every_job.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T25_narrator_but_not_every_job.mp3",
-      "sha256_12": "a39b481dca7f"
+      "sha256_12": "8893ea014ca4"
     },
     "asset:../../assets/audio/T26_narrator_for_start_meet_this.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T26_narrator_for_start_meet_this.mp3",
-      "sha256_12": "80ed6dd8e746"
+      "sha256_12": "7f61e8204622"
     },
     "asset:../../assets/audio/T27_narrator_the_ohsixa_cayuse_nicknamed.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T27_narrator_the_ohsixa_cayuse_nicknamed.mp3",
@@ -771,15 +803,15 @@
     },
     "asset:../../assets/audio/T29_narrator_quite_change_from_those.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T29_narrator_quite_change_from_those.mp3",
-      "sha256_12": "551895cfb648"
+      "sha256_12": "911325a5bde9"
     },
     "asset:../../assets/audio/T30_narrator_the_cobra_took_helicopter.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T30_narrator_the_cobra_took_helicopter.mp3",
-      "sha256_12": "4d9ad698dbff"
+      "sha256_12": "72915c14e0c4"
     },
     "asset:../../assets/audio/T31_narrator_from_the_front_the.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T31_narrator_from_the_front_the.mp3",
-      "sha256_12": "8b4a2d0f582c"
+      "sha256_12": "68b5c9bac73c"
     },
     "asset:../../assets/audio/T32_narrator_instead_sitting_side_side.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T32_narrator_instead_sitting_side_side.mp3",
@@ -795,7 +827,7 @@
     },
     "asset:../../assets/audio/T35_narrator_from_that_narrow_cockpit.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T35_narrator_from_that_narrow_cockpit.mp3",
-      "sha256_12": "d1480bc86029"
+      "sha256_12": "249d40e94819"
     },
     "asset:../../assets/audio/T36_narrator_thats_the_chfortyseven_chinook.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T36_narrator_thats_the_chfortyseven_chinook.mp3",
@@ -803,15 +835,15 @@
     },
     "asset:../../assets/audio/T37_narrator_watch_the_loads_hanging.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T37_narrator_watch_the_loads_hanging.mp3",
-      "sha256_12": "89ed7816beb9"
+      "sha256_12": "023fe3b3abf2"
     },
     "asset:../../assets/audio/T38_narrator_the_helicopter_had_become.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T38_narrator_the_helicopter_had_become.mp3",
-      "sha256_12": "8cb690b30458"
+      "sha256_12": "75bae7e0576c"
     },
     "asset:../../assets/audio/T39_narrator_the_marines_had_similarlooking.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T39_narrator_the_marines_had_similarlooking.mp3",
-      "sha256_12": "5880eb684bbe"
+      "sha256_12": "6f14635d396c"
     },
     "asset:../../assets/audio/T40_narrator_their_chfortysix_sea_knight.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T40_narrator_their_chfortysix_sea_knight.mp3",
@@ -823,11 +855,11 @@
     },
     "asset:../../assets/audio/T42_narrator_and_those_old_choctaws.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T42_narrator_and_those_old_choctaws.mp3",
-      "sha256_12": "6a5b268e3b0f"
+      "sha256_12": "647972c4d348"
     },
-    "asset:../../assets/audio/audition_c/Long_T43_audition_chuckles.mp3": {
-      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/audition_c/Long_T43_audition_chuckles.mp3",
-      "sha256_12": "92509b77df94"
+    "asset:../../assets/audio/T43_narrator_and_then_theres_this.mp3": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T43_narrator_and_then_theres_this.mp3",
+      "sha256_12": "c1f8fe075be0"
     },
     "asset:../../assets/audio/T44_narrator_thats_the_chfiftyfour_tarhe.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T44_narrator_thats_the_chfiftyfour_tarhe.mp3",
@@ -835,7 +867,7 @@
     },
     "asset:../../assets/audio/T45_narrator_that_unusual_aircraft_carried.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T45_narrator_that_unusual_aircraft_carried.mp3",
-      "sha256_12": "5432b7870714"
+      "sha256_12": "dfb9529a8553"
     },
     "asset:../../assets/audio/T46_narrator_and_the_marines_chfiftythree.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T46_narrator_and_the_marines_chfiftythree.mp3",
@@ -843,7 +875,7 @@
     },
     "asset:../../assets/audio/T47_narrator_but_not_everything_lifted.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T47_narrator_but_not_everything_lifted.mp3",
-      "sha256_12": "4a730d3bf6fe"
+      "sha256_12": "678a1ee0ff8d"
     },
     "asset:../../assets/audio/T48_narrator_beginning_nineteen_sixtytwo_army.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T48_narrator_beginning_nineteen_sixtytwo_army.mp3",
@@ -859,7 +891,7 @@
     },
     "asset:../../assets/audio/T51_narrator_kellys_reply_over_the.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T51_narrator_kellys_reply_over_the.mp3",
-      "sha256_12": "83c0f9d0a310"
+      "sha256_12": "65cb76ba45a5"
     },
     "asset:../../assets/audio/T52_narrator_was_killed_soon_afterward.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T52_narrator_was_killed_soon_afterward.mp3",
@@ -891,7 +923,7 @@
     },
     "asset:../../assets/audio/T59_narrator_and_remember_those_helicopters.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T59_narrator_and_remember_those_helicopters.mp3",
-      "sha256_12": "ab7879e60eef"
+      "sha256_12": "7d1570817692"
     },
     "asset:../../assets/audio/T60_narrator_american_forces_withdrew_south.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T60_narrator_american_forces_withdrew_south.mp3",
@@ -907,7 +939,7 @@
     },
     "asset:../../assets/audio/T63_narrator_and_what_about_the.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T63_narrator_and_what_about_the.mp3",
-      "sha256_12": "a067cb3a3815"
+      "sha256_12": "dce2758aa130"
     },
     "asset:../../assets/audio/T64_narrator_north_vietnams_nine_hundred.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T64_narrator_north_vietnams_nine_hundred.mp3",
@@ -915,7 +947,7 @@
     },
     "asset:../../assets/audio/T65_narrator_just_look_the_giant.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T65_narrator_just_look_the_giant.mp3",
-      "sha256_12": "ed2888f22e43"
+      "sha256_12": "746d8eee8188"
     },
     "asset:../../assets/audio/T66_narrator_vietnamese_accounts_describe_them.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T66_narrator_vietnamese_accounts_describe_them.mp3",
@@ -923,7 +955,7 @@
     },
     "asset:../../assets/audio/T67_narrator_those_accounts_tell_great.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T67_narrator_those_accounts_tell_great.mp3",
-      "sha256_12": "1054442719f9"
+      "sha256_12": "b11767d28c25"
     },
     "asset:../../assets/audio/T68_narrator_april_nineteen_seventyfive_some.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/assets/audio/T68_narrator_april_nineteen_seventyfive_some.mp3",
@@ -971,17 +1003,17 @@
     },
     "register": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-045_en/asset-register.md",
-      "sha256_12": "a6c11d5c132e"
+      "sha256_12": "1ffa1c950ceb"
     }
   },
   "output": {
     "file_name": "the-helicopters-of-the-vietnam-war-explained.mkv",
     "kept_in_repo": false,
-    "size_bytes": 82762887,
-    "duration_s": 464.3,
-    "integrated_lufs": -14.6,
-    "true_peak_db": -1.1,
-    "sha256_12": "b78d7370d5ee",
+    "size_bytes": 84716700,
+    "duration_s": 457.333,
+    "integrated_lufs": -14.7,
+    "true_peak_db": -1.2,
+    "sha256_12": "9ec20332b818",
     "container": "matroska,webm",
     "subtitle": {
       "speech": true,
@@ -989,7 +1021,7 @@
       "default": true,
       "language": "eng",
       "srt_file": "the-helicopters-of-the-vietnam-war-explained.srt",
-      "srt_sha256_12": "843d3d2963f1"
+      "srt_sha256_12": "48e61b15f58c"
     }
   },
   "checks": {
@@ -997,7 +1029,6 @@
     "review": [
       "AU-4",
       "MO-10",
-      "TX-1",
       "TX-2",
       "DL-4",
       "DL-5",

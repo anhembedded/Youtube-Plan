@@ -2,8 +2,8 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| **Video** | `AMN-13`, `EP-03` Long — *The Helicopters of the Vietnam War Explained* ([`05_SCRIPT.md`](../05_SCRIPT.md) `v1.2`) |
-| **Kịch bản & Nguồn gốc** | [`05_SCRIPT.md`](../05_SCRIPT.md) (`v1.2`) · [`02_SOURCE_DOSSIER.md`](../../../02_SOURCE_DOSSIER.md) · [`08_FINAL_QC.md`](../08_FINAL_QC.md) (`🟡 Chờ Owner kiểm HG-3`) |
+| **Video** | `AMN-13`, `EP-03` Long — *The Helicopters of the Vietnam War Explained* ([`05_SCRIPT.md`](../05_SCRIPT.md) `v1.3`) |
+| **Kịch bản & Nguồn gốc** | [`05_SCRIPT.md`](../05_SCRIPT.md) (`v1.3`) · [`02_SOURCE_DOSSIER.md`](../../../02_SOURCE_DOSSIER.md) · [`08_FINAL_QC.md`](../08_FINAL_QC.md) (`🟡 Chờ Owner kiểm HG-3`) |
 | **Quy chuẩn áp dụng** | [`Platform-Settings.md`](../../../../../Channel/Platform-Settings.md) (`CH-5`), [`Editorial-and-Trust.md`](../../../../../Channel/Editorial-and-Trust.md) (`CH-9`, `CH-10`), `D-012 / D-033 / D-038 / D-046 / D-133 / D-185` |
 | Trạng thái đăng | Chưa đăng — Đang hoàn thiện nghiệm thu bản dựng `VP-045_en` (chờ Owner kiểm trên màn hình điện thoại / PC ở HG-3) |
 | **Bước tiếp theo** | Owner kiểm bản dựng `.mkv` (`16:9`, bật/tắt phụ đề `.srt`) & 3 biến thể thumbnail, duyệt `🔴 HG-3` trong [`08_FINAL_QC.md`](../08_FINAL_QC.md), sau đó tải **Private** lên **YouTube** theo mục `§1`, kiểm tra `Content ID`, xem lại trên điện thoại rồi mới chuyển **Public** và ghi link + số phút (`KPI-7`) vào [`Results.md`](../../../Results.md). |
@@ -12,13 +12,13 @@
 
 ## At a glance — Tệp tải lên & Kiểm chứng kỹ thuật (`VP-045_en`)
 
-| Hạng mục | Tệp khóa (`b78d7370d5ee`) | Thông số đo thực tế (`08_FINAL_QC.md`) |
+| Hạng mục | Tệp khóa (`9ec20332b818`) | Thông số đo thực tế (`08_FINAL_QC.md`) |
 | :--- | :--- | :--- |
-| **Video chuẩn (`.mkv`, ưu tiên tải YouTube `D-185`)** | [`the-helicopters-of-the-vietnam-war-explained.mkv`](../../../produce/VP-045_en/build/the-helicopters-of-the-vietnam-war-explained.mkv) | `1920×1080` (`16:9`), `30 fps`, `464.321 s` (`07:44`), `78.93 MiB` (`82,762,887` bytes), `sha256_12: b78d7370d5ee`, `c2pa = 0`, `-14.6 LUFS / -1.1 dBTP` |
-| **Phụ đề mềm tích hợp + tệp `.srt` dự phòng** | [`the-helicopters-of-the-vietnam-war-explained.mkv`](../../../produce/VP-045_en/build/the-helicopters-of-the-vietnam-war-explained.mkv) & [`.srt`](../../../produce/VP-045_en/build/the-helicopters-of-the-vietnam-war-explained.srt) | Soft track `subrip eng default=1 forced=0` (`D-185`), `125` cues khớp tuyệt đối `00:00–07:28`, ảnh video sạch `0` chữ phụ đề đốt cứng |
+| **Video chuẩn (`.mkv`, ưu tiên tải YouTube `D-185`)** | [`the-helicopters-of-the-vietnam-war-explained.mkv`](../../../produce/VP-045_en/build/the-helicopters-of-the-vietnam-war-explained.mkv) | `1920×1080` (`16:9`), `30 fps`, `457.333 s` (`07:37`), `80.79 MiB` (`84,716,700` bytes), `sha256_12: 9ec20332b818`, `-14.7 LUFS / -1.2 dBTP` |
+| **Phụ đề mềm tích hợp + tệp `.srt` dự phòng** | [`the-helicopters-of-the-vietnam-war-explained.mkv`](../../../produce/VP-045_en/build/the-helicopters-of-the-vietnam-war-explained.mkv) & [`.srt`](../../../produce/VP-045_en/build/the-helicopters-of-the-vietnam-war-explained.srt) | Soft track `subrip` (`D-185`), `126` cues khớp `00:00:01–00:07:20`, ảnh video sạch `0` chữ phụ đề đốt cứng |
 | **3 biến thể Thumbnail `16:9` (*Test & Compare*, `1920×1080`)** | [`thumbnail_1_fleet-shapes.jpg`](thumbnail_1_fleet-shapes.jpg) (ưu tiên -> [`thumbnail_16x9.jpg`](thumbnail_16x9.jpg)), [`thumbnail_2_skycrane-no-cabin.jpg`](thumbnail_2_skycrane-no-cabin.jpg), [`thumbnail_3_two-skies-chinook-mi6.jpg`](thumbnail_3_two-skies-chinook-mi6.jpg) | Bản sao đồng bộ tại [`../../../photo-set/`](../../../photo-set/); nền ảnh thật lịch sử (`PD-USGov` / `CC0` / `CC BY 2.0`), góc dưới phải thoáng cho nhãn `7:44` |
 | **Nền tảng mục tiêu (`D-012`, `D-046`)** | **YouTube Long-form (`Where They Stood`)** | Bản dài `16:9` đăng trực tiếp trên kênh YouTube chính thức; liên kết chéo với phễu Short `VP-044_short_en` |
-| **Biến đổi cần ghi nhận (`PM-9`)** | Tập #03 (*EP-03*) của Trụ cột `01 · Military Encyclopedia` | Dark Tactical Mercator `1:1` vector maps, Motion Storyboard `Level 3–4` (*Subject First — Container Last*), giọng `Chuck Miller` `eleven_v4` (`Audition C [chuckles]` ở `T43`), Natural Runtime `07:44` |
+| **Biến đổi cần ghi nhận (`PM-9`)** | Tập #03 (*EP-03*) của Trụ cột `01 · Military Encyclopedia` | Bản đồ chia đôi 50/50 + phim `VF-11..VF-17`, bảng `S14a` `UH-1D` vs `UH-1H`, giọng `Chuck Miller` `eleven_v4` `v1.3` (`Take 3 [solemnly]` ở `T47` & `T51`), Natural Runtime `07:37` |
 
 ---
 

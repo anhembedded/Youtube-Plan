@@ -1,1 +1,1 @@
-{"blur": 0.0, "bright": 1.0, "d": 6.03, "f": [0.02, 0.14, 0.98, 0.86], "m": [0.08, 0.16, 0.9, 0.82], "pic": "../../assets/images/VA-01_h21-shawnee-flightline-1963.jpg"}
+{"clip": "../../assets/clips/VF-17_usaf38641_uh34-flight-1964.mp4", "d": 12.235, "map": "PL-509a_s09-map1.png", "mh": 132723, "split": "v1"}

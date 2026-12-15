@@ -1,1 +1,1 @@
-{"blur": 0.0, "bright": 1.0, "d": 7.15, "f": [0.0028, 0.0028, 0.9972, 0.9972], "m": [0.04, 0.02, 0.96, 0.94], "pic": "plates/PL-530b_s30-skycrane-bed.png"}
+{"blur": 0.0, "bright": 1.0, "d": 3.429, "f": [0.01, 0.02, 0.99, 0.84], "m": [0.08, 0.06, 0.92, 0.78], "pic": "../../assets/images/VA-30_ch54-clinic-pod-vietnam.jpg"}
