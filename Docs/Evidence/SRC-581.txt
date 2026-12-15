@@ -1,0 +1,6 @@
+Europeana API (khóa thử công khai của Europeana), đọc 2026-12-15. https://api.europeana.eu/record/v2/
+Kết quả: truy vấn 'Les mille et une nuits Galland 1712' trả 0 mục; 'Aladdin lampe merveilleuse Galland' và "Histoire d'Aladdin" trả cùng 1 mục.
+Mục duy nhất: "Histoire d'Aladdin, ou la lampe merveilleuse" (Thư viện Quốc gia Pháp, ark:/12148/bpt6k5836886w), nhà in Deckherr (Montbéliard), 1 tập 84 trang in-4, tiếng Pháp; mô tả: "[Mille et une nuits. Aladin et la lampe merveilleuse (français). 18..]" (thế kỷ 19, không phải ấn bản Galland đầu).
+Quyền theo Europeana (edmRights): http://rightsstatements.org/vocab/NoC-OKLR/1.0/ (Out of copyright, non-commercial re-use only, các giới hạn pháp lý khác).
+Liên kết xem: https://gallica.bnf.fr/ark:/12148/bpt6k5836886w
+HathiTrust (catalog và tìm toàn văn) và trang web Europeana trả HTTP 403 với thử thách Cloudflare; không vượt chặn.

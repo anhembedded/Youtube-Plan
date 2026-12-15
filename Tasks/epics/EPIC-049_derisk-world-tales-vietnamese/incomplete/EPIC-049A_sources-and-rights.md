@@ -26,4 +26,5 @@ Giả định `A49`: bản số hóa của Galland, Lane và tranh minh họa c�
 - **Unchecked criteria:** 2 (chưa xem hình nào, độ phân giải thấp, chưa chọn hình cuối); 3 (`check_docs.py` sau khi đóng).
 - **Blocker:** không. Cần owner xem các hình ứng viên (Ford 297 và 303, bản thảo Galland, Coster, Lucas, Gérôme) và chọn hướng hình.
 - **Gallica (2026-12-15):** hai lần gọi tìm kiếm (SRU) trả HTTP 403, trang thử thách Cloudflare chặn truy cập tự động; không vượt chặn. Owner tự tìm trên trình duyệt hoặc dùng nguồn khác.
-- **Next action:** thử HathiTrust hoặc Europeana cho ấn bản Galland đầu và hình độ phân giải cao hơn, hoặc owner tìm trên Gallica bằng trình duyệt; đọc điều khoản dùng ảnh của BnF; cập nhật `A49` ở `Docs/README.md` §6 khi đóng.
+- **HathiTrust và Europeana (2026-12-15, `SRC-581`):** web của cả hai bị chặn 403; API Europeana chỉ trả một bản in thế kỷ 19 của BnF với quyền `NoC-OKLR` (chỉ phi thương mại). Không có ấn bản Galland đầu; ảnh BnF có thể vướng điều khoản phi thương mại.
+- **Next action:** owner quyết có dùng hình BnF không, hoặc chọn hình từ kho bảo tàng có giấy phép mở (CC0 hoặc miền công cộng) và đọc điều khoản của BnF nếu cần; cập nhật `A49` ở `Docs/README.md` §6 khi đóng.
