@@ -2,9 +2,9 @@
 
 - **Video:** The Tanks and Armored Vehicles of the Vietnam War (`tanks-and-armored-vehicles-of-vietnam-war`)
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War (`Track EN`)
-- **Series:** `EP-06` / `10` — [Series 10 Video Thử nghiệm (`D-215`)](../../topic-pool/Topic-Pool.md) · Trụ cột: **01 · Military Encyclopedia** · Thời lượng thử tham khảo: `8–12 phút` *(không phải quota cứng theo `D-163`)*
+- **Series:** `EP-06` / `10` — [Series 10 Video Thử nghiệm (`D-215`)](../../topic-pool/Topic-Pool.md) · Trụ cột: **01 · Military Encyclopedia** · Thời lượng thử tham khảo: `8–12 phút` *(ước lượng Tầng 1 `~10–14 phút`, không phải quota cứng theo `D-163`)*
 - **Ngày khởi tạo:** 2026-12-12
-- **Trạng thái tổng thể:** ⚪ QG-0 PASS — Đã mở thư mục (xếp hàng #06 trong series D-215)
+- **Trạng thái tổng thể:** 🟡 QG-1 CONDITIONAL PASS — Đã hoàn tất Tầng 1 (`01_EDITORIAL_DIRECTION.md v1.0`), sẵn sàng mở Tầng 2 (`build-evidence-ledger`) trong worktree `wip/amn13-ep06`
 
 ---
 
@@ -13,14 +13,14 @@
 | Cổng | Tên cổng | Hồ sơ đầu ra | Phụ trách | Trạng thái (`PASS` / `CONDITIONAL PASS` / `REVISE` / `HOLD` / `PIVOT` / `REJECT` / `BLOCKED`) | Ngày hoàn thành | Ghi chú & Biên bản |
 | :---: | :--- | :--- | :---: | :---: | :---: | :--- |
 | **QG-0** | Đề tài & Bản sắc Ngách | [`Topic-Pool.md`](../../topic-pool/Topic-Pool.md) | Owner / Biên tập | 🟢 PASS | 2026-12-12 | Tập #06 trong series 10 video (D-215) ([D-215](../../../../Decisions/D-215_amn13-four-pillars-entertainment-philosophy-and-10-video-test-series.md)) |
-| **QG-1** | Định hướng Biên tập | [`01_EDITORIAL_DIRECTION.md`](01_EDITORIAL_DIRECTION.md) | Biên tập (`set-editorial-direction`) | ⚪ Pending | — | Chờ chạy Tầng 1 (`WORKFLOW_01`) |
-| **QG-2** | Sổ Bằng chứng & Nguồn | [`02_SOURCE_DOSSIER.md`](02_SOURCE_DOSSIER.md) | Nghiên cứu | ⚪ Pending | — | Chờ sau `QG-1` |
+| **QG-1** | Định hướng Biên tập | [`01_EDITORIAL_DIRECTION.md`](01_EDITORIAL_DIRECTION.md) | Biên tập (`set-editorial-direction`) | 🟡 CONDITIONAL PASS | 2026-12-15 | `v1.0`: `Hybrid Object × Comparative Discovery` (Terrain, Adaptation & Clash), `DUAL-SPLIT`; 2 điều kiện Tầng 2 (nguồn VN/`USMC` + `D-216` footage/ảnh `PT-76`, `M41`, `LVTP-5`) |
+| **QG-2** | Sổ Bằng chứng & Nguồn | [`02_SOURCE_DOSSIER.md`](02_SOURCE_DOSSIER.md) | Nghiên cứu (`build-evidence-ledger`) | ⚪ Pending | — | Mở tiếp theo theo `Research Handoff Contract` (`01` §6) |
 
 ---
 
 ## 2. Ma trận Tiến độ theo Từng Biến thể (Cổng QG-3 đến QG-8)
 
-*Quy ước luồng cổng: `QG-3` (Đạo diễn / 🔴 **HG-1**) $ightarrow$ `QG-4` (Cấu trúc) $ightarrow$ `QG-5` (Kịch bản 3 lượt) $ightarrow$ `QG-6` (Storyboard & Audio Plan) $ightarrow$ `QG-7` (Phản biện độc lập 5 vai) $ightarrow$ 🔴 **HG-2 (Owner duyệt Storyboard + Audio Dry-run)** $ightarrow$ Sản xuất kỹ thuật $ightarrow$ 🔴 **HG-3 (QG-8: Owner duyệt bản dựng .mp4/.mkv)**.*
+*Quy ước luồng cổng: `QG-3` (Đạo diễn / 🔴 **HG-1**) $\rightarrow$ `QG-4` (Cấu trúc) $\rightarrow$ `QG-5` (Kịch bản 3 lượt) $\rightarrow$ `QG-6` (Storyboard & Audio Plan) $\rightarrow$ `QG-7` (Phản biện độc lập 5 vai) $\rightarrow$ 🔴 **HG-2 (Owner duyệt Storyboard + Audio Dry-run)** $\rightarrow$ Sản xuất kỹ thuật $\rightarrow$ 🔴 **HG-3 (QG-8: Owner duyệt bản dựng .mp4/.mkv)**.*
 
 | Biến thể | Cổng QG-3 / 🔴 HG-1 (Đạo diễn) | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -51,3 +51,4 @@
 | Ngày | Biến thể | Khâu công việc | Số giờ | Người thực hiện | Sản phẩm đạt được |
 | :---: | :---: | :--- | :---: | :--- | :--- |
 | 2026-12-12 | Chung | Khởi tạo thư mục tập `EP-06` qua `init_video.py` theo `D-215` | 0 | Trợ lý | Khung thư mục V3 (`long/en`, `short/en`) |
+| 2026-12-15 | Chung | Tầng 1 (`set-editorial-direction`): khảo sát sơ bộ `SRC-562`/`578`, API Commons/Archive.org, benchmark YouTube và soạn `01_EDITORIAL_DIRECTION.md v1.0` | 0 | Trợ lý | `01_EDITORIAL_DIRECTION.md` (`🟡 CONDITIONAL PASS QG-1`), `DECISIONS.md` (`VD-02`), `TRACKING.md` |
