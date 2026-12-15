@@ -1,12 +1,14 @@
 # Gói Xuất bản Video (Publishing Package — Long 16:9)
 
+- **ARTIFACT_VERSION:** `1.1` — Packaging & Release Integrity Pass · `2026-12-16`
+
 | Trường | Giá trị |
 | :--- | :--- |
 | **Video** | `AMN-13`, `EP-03` Long — *The Helicopters of the Vietnam War Explained* ([`05_SCRIPT.md`](../05_SCRIPT.md) `v1.3`) |
 | **Kịch bản & Nguồn gốc** | [`05_SCRIPT.md`](../05_SCRIPT.md) (`v1.3`) · [`02_SOURCE_DOSSIER.md`](../../../02_SOURCE_DOSSIER.md) · [`08_FINAL_QC.md`](../08_FINAL_QC.md) (`🟡 Chờ Owner kiểm HG-3`) |
 | **Quy chuẩn áp dụng** | [`Platform-Settings.md`](../../../../../Channel/Platform-Settings.md) (`CH-5`), [`Editorial-and-Trust.md`](../../../../../Channel/Editorial-and-Trust.md) (`CH-9`, `CH-10`), `D-012 / D-033 / D-038 / D-046 / D-133 / D-185` |
 | Trạng thái đăng | Chưa đăng — Đang hoàn thiện nghiệm thu bản dựng `VP-045_en` (chờ Owner kiểm trên màn hình điện thoại / PC ở HG-3) |
-| **Bước tiếp theo** | Owner kiểm bản dựng `.mkv` (`16:9`, bật/tắt phụ đề `.srt`) & 3 biến thể thumbnail, duyệt `🔴 HG-3` trong [`08_FINAL_QC.md`](../08_FINAL_QC.md), sau đó tải **Private** lên **YouTube** theo mục `§1`, kiểm tra `Content ID`, xem lại trên điện thoại rồi mới chuyển **Public** và ghi link + số phút (`KPI-7`) vào [`Results.md`](../../../Results.md). |
+| **Bước tiếp theo** | Owner kiểm bản dựng `.mkv` / `.mp4` (`16:9`, bật/tắt phụ đề `.srt`) & chốt bộ Thumbnail (`1920×1080` ảnh thật sẵn có vs bản AI đề xuất), duyệt `🔴 HG-3` trong [`08_FINAL_QC.md`](../08_FINAL_QC.md), sau đó tải **Private** lên **YouTube** theo mục `§1`, kiểm tra `Content ID`, xem lại trên điện thoại rồi mới chuyển **Public** và ghi link + số phút (`KPI-7`) vào [`Results.md`](../../../Results.md). |
 
 ---
 
@@ -70,37 +72,37 @@ The Helicopters of the Vietnam War Explained
 Why Vietnam War Helicopters Looked So Different
 ```
 
-- **Phương án 3 (Thử A/B *Test & Compare* — Tương phản hai bầu trời, ghép Thumbnail 3 `TWO SKIES OF VIETNAM`, `49` ký tự):**
+- **Phương án 3 (Thử A/B *Test & Compare* — Tương phản hai miền, ghép Thumbnail 3 `TWO SKIES OF VIETNAM`, `42` ký tự):**
 ```text
-From Hueys to Soviet Mi-6s: Vietnam Helicopters
+Vietnam War Helicopters: From Huey to Mi-6
 ```
+
+**Chiến lược test:** Giữ `Title 1` (`HG-1` locked) cho cả 3 thumbnail ở vòng đầu để cô lập hiệu ứng hình ảnh (`Test & Compare` đánh giá theo watch time, chỉ bật sau khi chuyển khỏi `Private`). Nếu Owner duyệt mở thử title, chạy vòng riêng hoặc ghi rõ không quy riêng hiệu quả cho ảnh.
 
 ### 1.2. Video Description (Copy-Paste Ready — YouTube Studio)
 
 ```text
-Image: Genuine archival US Army/USMC/USAF film & photos (PD-USGov, NARA CC BY 3.0, KOGL Type 1) alongside verified museum specimens (CC0, CC BY-SA 2.0, CC BY 2.0) and original borderless editorial maps/graphics.
+Image: Genuine archival US Army/USMC/USAF film & photos (PD-USGov, NARA CC0 1.0, CC BY 3.0, KOGL Type 1) alongside verified museum specimens (CC0, CC BY-SA 2.0, CC BY 2.0) and original borderless editorial maps/graphics.
 Script: Original documentary synthesis grounded in U.S. military histories, declassified aerial intelligence, and Vietnamese historical accounts.
 Narration: Natural AI-assisted English narration (Chuck Miller voice profile) with curated editorial score and subtle sound cues; archival film audio tracks muted.
 Note: Non-operational historical and aviation design documentary — no combat tactics, weapons aiming, or flying instruction.
 
-From the twin-rotor "Flying Banana" and teardrop Loach scout to detachable-pod Skycranes, air-refueled rescue crews, and Soviet-built Mi-6s in Hanoi, the Vietnam War demanded helicopters shaped for radically different jobs.
+A flying banana, a helicopter that looks like it's missing half its body, and the famous Huey. Why did the Vietnam War need so many different helicopters?
 
-This documentary explores why no single aircraft could handle every mission — how tropical heat, structural fatigue, thousands of untranslated maintenance pages, and two opposing supply chains shaped helicopter operations across North and South Vietnam from 1961 to 1975.
+Explore the aircraft that shaped the war across North and South Vietnam — from the H-21 Flying Banana and UH-1 Huey to the Chinook, Skycrane, and Soviet-built Mi-4 and Mi-6. Discover how heat, engineering, maintenance and rescue missions shaped these very different machines, and see what the historical record tells us about keeping them flying.
 
 CHAPTERS
 0:00 A Sky Full of Unusual Shapes
-0:20 Piston Pioneers: H-21 Flying Banana & Marine UH-34s
-1:23 Inside the Huey: Why a Hidden Gas Turbine Changed Lift
-2:31 Eyes & Gunships: OH-6A Loach and Tandem AH-1G Cobra
-3:24 Heavy Lifters: Chinook, Sea Knight Cracks, Skycrane & Sea Stallion
-4:52 Dust Off & Rescue: Major Kelly and Air-Refueled HH-3E/53s
-5:51 Vietnamization Challenges & North Vietnam's 919th Regiment
-6:53 Evacuation at Sea & Looking Back Across Every Shape
-7:21 Selected Sources
-7:28 Credits & Related Episodes
+0:20 The Flying Banana & the Choctaw
+1:23 The Huey: Same Shape, Different Performance
+2:31 The Loach & the Cobra
+3:24 The Heavy Lifters: Chinook to Skycrane
+4:52 Dust Off & Rescue
+5:51 Keeping Helicopters Flying: North & South
+6:53 The Final Days & Legacy
 
 VERIFIED HISTORICAL ARCHIVES & RESEARCH NOTES
-Complete claim-to-source ledger, limitations, and museum attributions live in our public Episode Research Notes dossier accompanying this episode.
+Complete claim-to-source ledger, limitations, and museum attributions live in our accompanying Episode Research Notes dossier.
 
 Primary & Secondary References:
 • U.S. Army CMH Pub 90-4 — Vietnam Studies: Airmobility, 1961–1971 (Lt. Gen. John J. Tolson): https://archive.org/details/airmobility1961100tols
@@ -112,25 +114,27 @@ Primary & Secondary References:
 • Vietnamese Accounts — Bao Nhan Dan, Thanh Nien, VietnamPlus (TTXVN), and History of the 916th Regiment (NXB QDND, 2015)
 
 VISUAL ARCHIVES & ATTRIBUTION CREDITS
-• US National Archives (NARA) 127-R-4819 (1967, CC BY 3.0); ARC 654153 (1963, CC0 1.0); LC-47746a (1964, PD-USGov); USAF-38641 (1964, PD-USGov); ARC 31818 / 111-LC-52590 (1968, PD-USGov); U.S. Army DASPO 1040VI1524 (PD-USGov); DoD / 101st Airborne (1968, PD-USGov).
+• US National Archives (NARA) 127-R-4819 (1967, CC BY 3.0); ARC 654153 (1963, CC0 1.0); LC-47746a (1964, PD-USGov); USAF-38641 (1964, PD-USGov); ARC 31818 / 111-LC-52590 (1968, PD-USGov); U.S. Army DASPO 1040VI1524 (PD-USGov); DoD / 101st Airborne (1968, PD-USGov); U.S. Army 159th Aviation UH-1H specimen (1990, PD-USGov).
 • KTV / National Archives of Korea — Fierce Tiger Division archival footage (1967, KOGL Type 1).
 • Museum & archival photographers: Balon Greyjoy (UH-1, CC0), Alan Wilson (Skycrane, CC BY-SA 2.0), USMC Archives (Sea Stallion, CC BY 2.0), Eric Friedebach (HH-3E, CC BY 2.0), and kitmasterbloke (Mi-4 #5951 & Mi-6 #7609 at Hanoi Air Defense–Air Force Museum, CC BY 2.0).
 
 ABOUT WHERE THEY STOOD
-Historical storytelling grounded in documented archives from every angle — exploring the machines, evidence gaps, and human decisions behind historical events.
+Historical storytelling grounded in documented archives from multiple perspectives — exploring the machines, evidence gaps, and human decisions behind historical events.
 
 #VietnamWar #MilitaryHistory #AviationHistory #HelicopterHistory #HistoryDocumentary
 ```
 
 ### 1.3. Thumbnails (`1920×1080`, YouTube Studio *Test & Compare*)
 
-| Biến thể | Tệp tải lên (tất cả ở `1920×1080`, `0` C2PA) | Điểm nhấn & An toàn nhãn thời lượng (`7:37`) |
+| Biến thể | Tệp tải lên (đã xuất & kiểm tại `1920×1080`, `0` C2PA) | Điểm nhấn & An toàn nhãn thời lượng (`7:37`) |
 | :--- | :--- | :--- |
-| **A — Fleet Shapes Showcase *(Ưu tiên mặc định)*** | [`thumbnail_1_fleet-shapes.jpg`](thumbnail_1_fleet-shapes.jpg) / [`thumbnail_16x9.jpg`](thumbnail_16x9.jpg) | Chia khối không đối xứng: H-21 *"Flying Banana"* bay trái + mũi `UH-1` CC0 & khung rỗng `CH-54` bên phải; chữ **`BEYOND THE HUEY`** đặt gọn vùng tối đáy trái, góc dưới phải thoáng sạch cho mốc `7:37`. |
-| **B — Unexpected Shapes *(Thử tò mò)*** | [`thumbnail_2_skycrane-no-cabin.jpg`](thumbnail_2_skycrane-no-cabin.jpg) | Toàn khung `CH-54 Tarhe` Đồi 680 lộ khung bụng rỗng; chữ tương phản **`NO CABIN?`** + phụ đề 2 dòng bên trái, nền phải thoáng. |
-| **C — Two Skies of Vietnam *(Thử đối xứng hai miền)*** | [`thumbnail_3_two-skies-chinook-mi6.jpg`](thumbnail_3_two-skies-chinook-mi6.jpg) | `CH-47 Chinook` (`1967`, trái) đối diện `Mil Mi-6 Hook #7609` (bảo tàng Hà Nội đã cắt sạch xe hiện đại, phải); chữ **`TWO SKIES OF VIETNAM`** trên dải tối đỉnh, nhãn phụ chừa thoáng góc dưới phải. |
+| **A — Fleet Shapes Showcase *(Ưu tiên mặc định)*** | [`thumbnail_1_fleet-shapes.jpg`](thumbnail_1_fleet-shapes.jpg) / [`thumbnail_16x9.jpg`](thumbnail_16x9.jpg) | Chia khối không đối xứng: ảnh thật `H-21` *"Flying Banana"* bay trái + mũi `UH-1` CC0 & khung rỗng `CH-54` bên phải; chữ **`BEYOND THE HUEY`** đặt gọn vùng tối đáy trái, góc dưới phải thoáng sạch cho mốc `7:37`. |
+| **B — Unexpected Shapes *(Thử tò mò)*** | [`thumbnail_2_skycrane-no-cabin.jpg`](thumbnail_2_skycrane-no-cabin.jpg) | Ảnh thật `CH-54 Tarhe` Đồi 680 lộ khung bụng rỗng (giữ nguyên buồng lái kính phía trước); chữ tương phản **`NO CABIN?`** + phụ đề 2 dòng bên trái, nền phải thoáng. |
+| **C — Two Skies of Vietnam *(Thử đối xứng hai miền)*** | [`thumbnail_3_two-skies-chinook-mi6.jpg`](thumbnail_3_two-skies-chinook-mi6.jpg) | Ảnh thật `CH-47 Chinook` (`1967`, trái) đối diện `Mil Mi-6 Hook #7609` (Bảo tàng PKKQ Hà Nội, phải); chữ **`TWO SKIES OF VIETNAM`** trên dải tối đỉnh, chừa thoáng góc dưới phải. |
 
-### 1.4. YouTube Studio Tags (`441/500` ký tự — Copy-Paste)
+*(Ghi chú chờ Owner chốt ở `🔴 HG-3`: 3 concept AI-minh-họa `1024×576` Owner gửi ngày `2026-12-16` — `WHERE'S THE CABIN?`, `BEYOND THE HUEY`, `TWO SIDES` — hiện giữ ngoài gói tải lên do luật `AMN-13 [RED-04]` cấm ảnh AI mô phỏng cảnh chiến trường/khí tài `T7` trên `Track EN`, độ phân giải `1024×576 < 1920×1080`, và `WHERE'S THE CABIN?` bị AI xóa mất buồng lái trước của `CH-54`.)*
+
+### 1.4. YouTube Studio Tags (`433/500` ký tự — Copy-Paste)
 
 ```text
 Where They Stood, Vietnam War helicopters, helicopters of the Vietnam War, Vietnam War documentary, military aviation history, H-21 Flying Banana, UH-34 Choctaw, UH-1 Huey turbine, OH-6A Cayuse Loach, AH-1G Cobra, CH47 Chinook Vietnam, CH46 Sea Knight, CH54 Skycrane, CH53 Sea Stallion, Dust Off Vietnam, Major Charles Kelly, HH-3E Jolly Green Giant, VNAF helicopters, VPAF 919th Regiment, Mil Mi-4 Mi-6 Hook, Operation Frequent Wind
@@ -139,16 +143,26 @@ Where They Stood, Vietnam War helicopters, helicopters of the Vietnam War, Vietn
 ### 1.5. YouTube Studio Settings (`Channel/Platform-Settings.md`)
 - **Visibility first upload:** Upload **Private** -> chờ kiểm `Checks (Copyright / Restrictions)` xong (`PM-13`) -> kiểm trên điện thoại & PC (bật/tắt track phụ đề `English`, kiểm độ sáng nền video/chữ, âm lượng lời thoại & khoảng lặng Kelly `S35`) -> chỉ chuyển **Public** khi sạch `0` khiếu nại Content ID.
 - **Made for kids:** `No, it's not made for kids`.
-- **Altered or synthetic content:** **`Yes`** *(bắt buộc theo `Channel/Platform-Settings.md`, `D-031`, `D-033`: giọng đọc AI-assisted `Chuck Miller`, đồ họa bản đồ & minh họa biên tập nền không phải phim tư liệu thô)*.
+- **Altered or synthetic content:** **`Yes`** *(lựa chọn thận trọng theo `Channel/Platform-Settings.md`, `D-031`, `D-033`: giọng đọc AI-assisted `Chuck Miller`, đồ họa bản đồ & minh họa biên tập nền không phải phim tư liệu thô)*.
 - **Paid promotion:** Unticked (`No`).
 - **Category / Language:** `Education` (hoặc `Documentary` nếu bật) / Video language: `English (United States)`.
-- **Subtitles:** Đã nhúng sẵn soft track UTF-8 `subrip eng default=1 forced=0` trong tệp `.mkv`; tải bổ sung tệp rời `.srt` nếu cần kiểm tra/sửa câu chữ trong YouTube Studio Subtitles editor.
-- **Native End Screen (`7:28–7:37` / `448.3–457.3 s` — `9.0 s`):** Thêm `2` thành phần bên vùng phải tối đã chừa trống (`x = 1160..1860`): **1 video element** (*The Weapons of the Vietnam War Explained* — EP-01 hoặc *Best for viewer*) + **1 Subscribe badge** bên dưới/góc phải.
+- **Subtitles:** Đã nhúng sẵn soft track UTF-8 `subrip eng default=1 forced=0` trong tệp `.mkv`; vẫn nên tải bổ sung tệp rời `.srt` UTF-8 trong YouTube Studio Subtitles editor và kiểm lại cue sau khi xử lý.
+- **Native End Screen (`7:28–7:37` / `448.33–457.33 s` — `9.00 s` thực tế từ `timeline.json`):** Khớp cửa sổ `5–20 s` của YouTube (`SC-S49` dài trọn `9.00 s` tách riêng khỏi `SC-S48` *Selected Sources*). Thêm `2` thành phần bên vùng phải tối đã chừa trống (`x = 1160..1860`): **1 video element** (*The Weapons of the Vietnam War Explained* — EP-01 hoặc *Best for viewer*) + **1 Subscribe badge** bên dưới/góc phải.
 
 ### 1.6. Pinned Comment (Copy-Paste Ready — `D-053` sạch mã nội bộ)
 
 ```text
-Out of every helicopter silhouette in this film, which design surprised you the most — the curved H-21 Flying Banana, the open-spine Skycrane, or seeing the huge Soviet-built Mi-6 in Hanoi? And notice right around 5:01 when Maj. Kelly's radio call hits — sitting with only the aircraft rotor sky noise there says more than music ever could.
+A flying banana, a Skycrane that looks like it's missing half its fuselage, and the enormous Soviet-built Mi-6. Which helicopter silhouette surprised you most? And notice around 5:01 when Maj. Kelly's radio call hits — sitting with only the aircraft ambient hush says more than music ever could.
 
-Historical notes & records: U.S. Army operational, medical, and highland hover-test accounts come from Lt. Gen. John J. Tolson's Vietnam Studies: Airmobility (CMH Pub 90-4) and Peter Dorland & James Nanney's Dust Off (CMH Pub 90-28-1). Marine Sea Knight, UH-34 Choctaw, and Sea Cobra history draws from LtCol. William R. Fails's Marines and Helicopters, 1962–1973, and Air Force aerial-refueling rescue accounts come from Maj. Earl H. Tilford's Search and Rescue in Southeast Asia, 1961–1975. South Vietnamese manual translation bottlenecks follow John T. Correll's Vietnamization analysis, while North Vietnam's 919th Transport Regiment records combine official accounts from Bao Nhan Dan, Thanh Nien, VietnamPlus (TTXVN), and NXB Quan doi nhan dan (2015) cross-checked against declassified CIA/NPIC aerial intelligence reports. What remains open in public records: complete war-wide VPAF helicopter sortie totals and day-by-day post-1973 VNAF fleet grounding rosters. All archive links sit in the description above.
+Historical notes & records: U.S. Army operational, medical, and highland hover-test accounts come from Lt. Gen. John J. Tolson's Vietnam Studies: Airmobility (CMH Pub 90-4) and Peter Dorland & James Nanney's Dust Off (CMH Pub 90-28-1). Marine Sea Knight, UH-34 Choctaw, and Sea Cobra history draws from LtCol. William R. Fails's Marines and Helicopters, 1962–1973, and Air Force aerial-refueling rescue accounts come from Maj. Earl H. Tilford's Search and Rescue in Southeast Asia, 1961–1975. South Vietnamese manual translation bottlenecks follow John T. Correll's Vietnamization analysis, while North Vietnam's 919th Transport Regiment records combine official accounts from Bao Nhan Dan, Thanh Nien, VietnamPlus (TTXVN), and NXB Quan doi nhan dan (2015) cross-checked against declassified CIA/NPIC aerial intelligence reports. What remains open in public records: complete war-wide VPAF helicopter sortie totals and day-by-day post-1973 VNAF fleet grounding rosters. All archive links live in the description above.
 ```
+
+---
+
+## 2. YouTube Release Checks & `🔴 HG-3` Sign-off (`2026-12-16`)
+
+- **Chapters (`https://support.google.com/youtube/answer/9884579`):** Đã gộp `Selected Sources` (`7.50 s`) và `Credits` (`9.00 s`) vào chương cuối `6:53` (`44.75 s`) để **8/8 chapters** đều `>= 20 s` (trên ngưỡng `10 s` của YouTube) và khớp đúng `timeline.json` `v1.3`.
+- **End screens (`https://support.google.com/youtube/answer/6388789`):** `SC-S49` (`448.33–457.33 s`) đạt **`9.00 s`** (nằm gọn trong cửa sổ `5–20 s`).
+- **A/B Test & Compare (`https://support.google.com/youtube/answer/16391400`):** Tối đa `3` biến thể, đánh giá theo watch time, chỉ bật sau khi thoát `Private`.
+- **Subtitles (`https://support.google.com/youtube/answer/2734698`):** Hỗ trợ `.srt` UTF-8.
+- **Cổng cứng `🔴 HG-3`:** Mở cho Owner kiểm bản `.mp4`/`.mkv`, phụ đề `.srt`, quyền/attribution và phê duyệt trước khi chuyển `Public`.
