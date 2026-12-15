@@ -58,7 +58,7 @@ Hai trục nội dung (*Military History* và *Human Stories*) **dùng chung m�
   4. Cấm `"source": "none"`: chuỗi này in đúng chữ `none` lên màn hình. `LINT-SOURCE-LINE` không bắt lỗi này (với lớp ảnh, `none` là nguồn hợp lệ), nên không truyền nó; sau khi dựng, dùng `video-frame --info` để liệt kê chữ trên khung và chắc không có `none`.
 - **Toàn bộ video lưu trữ giữ nguyên tỷ lệ gốc (`footage-clip` `fit: "contain"`):** Không crop ép clip 4:3 / ~3:4 sang 16:9; với nguồn độ phân giải thấp (`320×240`), ưu tiên tải bản master `.mpeg` phân giải cao trước Tầng 6 hoặc mở rộng vùng hình hợp lý trên nền Dark Cinematic, **không ép thu nhỏ vào khung hộp hay upscale giả chi tiết**.
 - **Quy chuẩn bản đồ (`CH-12`, `[RULE-06-MAP-SELF-EXPLANATORY]`):** Mọi bản đồ `map-journey` phải **tự hiểu được khi tắt tiếng** (tiêu đề/thẻ mục đích, nhãn có ngữ cảnh, phạm vi/thước tỷ lệ & nguồn, biên giới đất liền nét đứt, Hoàng Sa/Trường Sa & tên biển theo [D-147](../../../Decisions/D-147_amn13-paracel-spratly-allowed-on-maps.md)) và **bắt buộc có animation** (`descend_from`, push/zoom, tuyến đường chạy, vùng sáng xuất hiện theo nhịp lời).
-- **Long-Form Motion Audit tại `QG-6`:** Mọi bản dài `16:9` bắt buộc xuất và duyệt một đoạn **moving storyboard preview liên tục dài `60–90 giây`** ở phần thân giải thích (có lời dẫn nháp/thật và một lớp phụ đề, kèm điểm cắt vào/ra) trước khi sang `QG-7` (`Short 9:16` ghi `N/A — Short`).
+- **Long-Form Motion Audit tại `QG-6`:** Mọi bản dài `16:9` bắt buộc xuất và duyệt **`60–90 giây` moving storyboard preview** (`1` trích đoạn liên tục hoặc tối đa `2` trích đoạn kiểm thử phần thân giải thích & chuyển tông, tổng `60–90 s`, có lời dẫn nháp/thật và một lớp phụ đề, kèm điểm cắt vào/ra) trước khi sang `QG-7` (`Short 9:16` ghi `N/A — Short`).
 
 ---
 

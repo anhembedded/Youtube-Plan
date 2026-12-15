@@ -4,7 +4,7 @@
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War (`Track EN`)
 - **Series:** `EP-06` / `10` — [Series 10 Video Thử nghiệm (`D-215`)](../../topic-pool/Topic-Pool.md) · Trụ cột: **01 · Military Encyclopedia** · Thời lượng thử tham khảo: `8–12 phút` *(ước lượng Tầng 1 `~10–14 phút`, không phải quota cứng theo `D-163`)*
 - **Ngày khởi tạo:** 2026-12-12
-- **Trạng thái tổng thể:** 🟢 QG-4 PASS (Đã khóa `🔴 HG-1` `2026-12-15` · [`SRC-634`](../../Sources.md)) — Đã ký duyệt `long/03 v1.1` & `short/03 v1.1` (`PACKAGING-LOCKED`), hoàn tất Tầng 4 ([`long/04_STORY_ARCHITECTURE.md`](long/04_STORY_ARCHITECTURE.md) `22` beat / `10:24` & [`short/04_STORY_ARCHITECTURE.md`](short/04_STORY_ARCHITECTURE.md) `5` beat / `1:03`, đạt `🟢 QG-4 PASS`), `0` mua `Tier C` (`VD-06`); sẵn sàng mở **Tầng 5 (`write-script`)** trên nhánh `wip/amn13-ep06`
+- **Trạng thái tổng thể:** 🟢 QG-4 PASS (`v1.1` Revalidated `2026-12-15` · [`SRC-635`](../../Sources.md)) — Đã khóa `🔴 HG-1` (`long/03 v1.1` & `short/03 v1.1`), tích hợp & tái thẩm định trọn vẹn Tầng 4 **`v1.1`** ([`long/04_STORY_ARCHITECTURE.md`](long/04_STORY_ARCHITECTURE.md) `10:05` / `1,019` từ trần nháp & [`short/04_STORY_ARCHITECTURE.md`](short/04_STORY_ARCHITECTURE.md) `1:00` / `114` từ trần nháp, bổ sung `§2b` & đồng bộ `rules/03_STYLE_GUIDE.md`); sẵn sàng mở **Tầng 5 (`write-script`)** trên nhánh `wip/amn13-ep06`
 
 ---
 
@@ -24,8 +24,8 @@
 
 | Biến thể | Cổng QG-3 / 🔴 HG-1 (Đạo diễn) | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Bản dài EN (`long/en` — Chủ lực)** | 🟢 `PASS` (`HG-1 LOCKED` `v1.1`, `2026-12-15`) | 🟢 `PASS` (`10:24`, `22` beat) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
-| **Bản ngắn EN (`short/en` — Phễu `D-088`)** | 🟢 `PASS` (`HG-1 LOCKED` `v1.1`, `2026-12-15`) | 🟢 `PASS` (`1:03`, `5` beat) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản dài EN (`long/en` — Chủ lực)** | 🟢 `PASS` (`HG-1 LOCKED` `v1.1`, `2026-12-15`) | 🟢 `PASS` (`v1.1`: `10:05`, `1,019` từ) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản ngắn EN (`short/en` — Phễu `D-088`)** | 🟢 `PASS` (`HG-1 LOCKED` `v1.1`, `2026-12-15`) | 🟢 `PASS` (`v1.1`: `1:00`, `114` từ) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 
 *(Chưa khởi tạo nhánh `vi/` — theo `Channel/` Track EN.)*
 
@@ -58,3 +58,4 @@
 | 2026-12-15 | Long & Short (`en`) | Tầng 3 (`design-director-blueprint` / `QG-3`): tích hợp chỉ thị Owner (`không mua Tier C`, duyệt `Outline B` & `M50 Ontos`, đối chiếu `EP-01`), soạn đủ 6 module `long/03 v1.0` & `short/03 v1.0` chờ `🔴 HG-1` | 0 | Trợ lý | [`long/03_DIRECTOR_BLUEPRINT.md`](long/03_DIRECTOR_BLUEPRINT.md) (`🟡 Chờ Owner duyệt HG-1`), [`short/03_DIRECTOR_BLUEPRINT.md`](short/03_DIRECTOR_BLUEPRINT.md), `DECISIONS.md` (`VD-06`), `TRACKING.md` |
 | 2026-12-15 | Long & Short (`en`) | Tầng 3 (`v1.1` Revalidation theo `SRC-633`): tích hợp `03 Long & Short v1.1` (Ontos sớm Chặng 1, nhánh VN Chặng 2–3, Packaging sạch), kiểm `ffprobe` `SAR`/`DAR` `VF-01..11` & đồng bộ `rules/03_STYLE_GUIDE.md` | 0 | Trợ lý & Owner | `long/03 v1.1` & `short/03 v1.1` (`[QG3-CRIT-1..7] PASS`, chờ `🔴 HG-1`), `MANIFEST.md` (`DAR 4:3`), `rules/03_STYLE_GUIDE.md`, `DECISIONS.md` (`VD-07`) |
 | 2026-12-15 | Long & Short (`en`) | Khóa `🔴 HG-1` (`SRC-634`) & hoàn tất Tầng 4 (`architect-story`): lập Sequence Map + Beat Sheet 8 cột cho bản dài (`SEQ-01..07`, `22` beat `10:24`) & bản ngắn (`PHASE-1..4`, `5` beat `1:03`) | 0 | Owner & Trợ lý | `long/03 v1.1` & `short/03 v1.1` (`🟢 PASS`), [`long/04`](long/04_STORY_ARCHITECTURE.md) (`🟢 QG-4 PASS`), [`short/04`](short/04_STORY_ARCHITECTURE.md) (`🟢 QG-4 PASS`), `DECISIONS.md` (`VD-08`), `TRACKING.md` |
+| 2026-12-15 | Long & Short (`en`) | Tầng 4 (`v1.1` Revalidation theo `SRC-635`): tinh gọn trần thoại (`10:05` / `1,019` từ Long; `1:00` / `114` từ Short), bổ sung `§2b` hài đương đại, kiểm lại `VF-02` (`B08`) & biến thể `B17`, đồng bộ `rules/03_STYLE_GUIDE.md` | 0 | Owner & Trợ lý | `long/04 v1.1` & `short/04 v1.1` (`🟢 QG-4 PASS`), `rules/03_STYLE_GUIDE.md`, `DECISIONS.md` (`VD-09`), `TRACKING.md` |
