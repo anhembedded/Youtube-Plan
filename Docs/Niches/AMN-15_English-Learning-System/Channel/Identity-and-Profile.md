@@ -88,7 +88,7 @@ Thông số bên dưới đã được đối chiếu với bộ ảnh hiện c�
 
 ### 2.2. Visual identity & comedy direction
 
-Giữ **ZUP-01 — Zodiac Urban Pop / Tactile Ink & Print**, tạo hình và nhận diện thời trang riêng của từng nhân vật theo hồ sơ đã duyệt. Banner đại diện cho thế giới nhân vật; avatar đại diện cho gương mặt thương hiệu. Không cố định mọi thiết kế vào cảnh mưa, đèn neon, quán café hay một kiểu bố cục nhóm.
+Giữ **ZUP-01 — Zodiac Urban Pop / Tactile Ink & Print**, theo [Prompt Kit](ZUP-01_Tactile-Ink-and-Print_Prompt-Kit.md) và [reference màu ban ngày](visual-references/README.md#color-and-mood-references), cùng tạo hình và nhận diện thời trang riêng của từng nhân vật theo hồ sơ đã duyệt. Banner đại diện cho thế giới nhân vật; avatar đại diện cho gương mặt thương hiệu. Không cố định mọi thiết kế vào cảnh mưa, đèn neon, quán café hay một kiểu bố cục nhóm.
 
 Tận dụng ngôn ngữ truyện tranh: reaction close-ups, biểu cảm khuôn mặt, đối lập giữa lời nói và hình ảnh, panel timing, speech bubbles, khoảng lặng deadpan, visual callbacks, sticker hoặc meme-like inserts khi có chức năng kể chuyện. Hài hước có thể đến từ một cú cắt tĩnh đúng lúc; không yêu cầu skeletal animation. Không lạm dụng chữ, hiệu ứng, sticker hay biểu cảm phóng đại làm mất khả năng đọc tình huống và ngôn ngữ.
 

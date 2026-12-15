@@ -77,6 +77,8 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 
 ## Resume
 
+- **2026-12-15 · ZUP-01 v2.0.** [Hồ sơ thử mỹ thuật](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/zup01-v2-trial/README.md) chờ Owner nghiệm thu trước khi thay asset Pilot. Các yêu cầu QG hiện hành tiếp tục áp dụng.
+
 - **2026-12-15 · D-219.** Ở lượt duyệt kế tiếp, đối chiếu bản v2.41 với [tiêu chí AMN-15](../../../../Docs/Niches/AMN-15_English-Learning-System/rules/01_EDITORIAL_RULES.md#tiêu-chí-theo-cổng). Kiểm nhịp setup–reaction–payoff, cue dễ bị cường điệu, khả năng hiểu khi xem bằng tiếng Anh và lời hứa trong gói đăng. Chưa có kết quả tái kiểm theo D-219.
 
 - **2026-12-14 · Tái kiểm v2.41.** Đã đối chiếu nguồn theo SHA, trích gói nghe hai cue và mối nối. 162 hàng shot đã chạy craft_signals; ERR-L06 đóng trong phạm vi bảng và ID âm. [QG-7](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/07_REVIEW_REPORT.md) tiếp tục REVISE.

@@ -76,7 +76,7 @@ Hệ thống dùng chung nền tảng cho cả `3` sản phẩm, đồng thời 
 
 ### 2.4 Art direction cho UI video và chương học
 
-Giữ BP-14 cho chất liệu tranh, BP-53/54 cho nhịp đọc trên giấy. Với video mới, xem lại clip AMN-15 đã duyệt ở chương tương ứng và đối chiếu BP-14, BP-53/54. Current của Pilot 01 giữ môi trường điện ảnh, scrapbook, Polaroid, sticker, hoa văn và chất liệu giấy. Tổ chức một điểm đọc chính mỗi nhịp bằng cấp chữ, vị trí và thời điểm reveal, đồng thời giữ bản sắc họa tiết. Gemma dùng chất Y2K qua bố cục Polaroid lệch nhẹ, rose, băng dán và một điểm caro; Cap dùng đường kẻ mảnh, slate, Fraunces và trật tự tĩnh. Điều tiết theo loại hoạt động để cùng họ AMN-15 qua từ truyện sang học.
+Giữ BP-14 cho chất liệu tranh, BP-53/54 cho nhịp đọc trên giấy. Với video mới, xem lại clip đã duyệt ở chương tương ứng. Dùng BP-53/54 để kiểm phần trình bày và [Prompt Kit §4](ZUP-01_Tactile-Ink-and-Print_Prompt-Kit.md#4-visual-qa-checklist-13-tiêu-chí-nghiệm-thu-ảnh-sau-khi-gen) để kiểm chất liệu, nhận diện và ánh sáng đúng cảnh. Current của Pilot 01 giữ môi trường điện ảnh, scrapbook, Polaroid, sticker, hoa văn và chất liệu giấy. Tổ chức một điểm đọc chính mỗi nhịp bằng cấp chữ, vị trí và thời điểm reveal, đồng thời giữ bản sắc họa tiết. Gemma dùng chất Y2K qua bố cục Polaroid lệch nhẹ, rose, băng dán và một điểm caro; Cap dùng đường kẻ mảnh, slate, Fraunces và trật tự tĩnh. Điều tiết theo loại hoạt động để cùng họ AMN-15 qua từ truyện sang học.
 
 | Chương | Vật thể dẫn hướng | Khi lời dẫn hết |
 |---|---|---|

@@ -20,7 +20,7 @@
 | `BP-11` | Road-trip 3 khung (*"Worth the detour."*) | `Reference` | [ref-05_roadtrip-worth-the-detour.jpg](samples/ref-05_roadtrip-worth-the-detour.jpg) | Bố cục 2 khung trái + 1 khung toàn cảnh hoàng hôn (Archer, Gemma, Libby) |
 | `BP-12` | Khung POV tương tác (*"Want to join us?"*) | `Reference` | [ref-06_pov-want-to-join-us.jpg](samples/ref-06_pov-want-to-join-us.jpg) | Khung nhìn thứ nhất + nhãn `"Your turn..."` cho *Participate* (Rio & Leo) |
 | `BP-13` | Phố mưa dưới ô (*"Let's walk."*) | `Reference` | [ref-07_rainy-street-lets-walk.jpg](samples/ref-07_rainy-street-lets-walk.jpg) | Tông ánh sáng đêm mưa phản chiếu + đối lập trang phục Cap & Gemma |
-| `BP-14` | Sân thượng đêm mưa (*"Want some company?"*) | `Reference` | [ref-08_rooftop-want-some-company.jpg](samples/ref-08_rooftop-want-some-company.jpg) | Ref mỹ thuật bắt buộc cho mọi lượt gen và sửa ảnh AMN-15. Khóa nét mực, hạt giấy, chất liệu và cách vẽ gương mặt. |
+| `BP-14` | Sân thượng đêm mưa (*"Want some company?"*) | `Reference` | [ref-08_rooftop-want-some-company.jpg](samples/ref-08_rooftop-want-some-company.jpg) | Benchmark chất liệu kế thừa. Đối chiếu nét mực, hạt in, vật liệu và nét mặt trưởng thành. Chọn master hoặc benchmark tương đương khi đủ thông tin. Màu và ánh sáng theo Scene Direction. |
 | `BP-15` | Mặt tiền *The Corner Café* (*"Morning!"*) | `Reference` | [ref-09_corner-cafe-morning-open.jpg](samples/ref-09_corner-cafe-morning-open.jpg) | Establishing shot quán cà phê trung tâm (Gemma, Cap, Leo) |
 | `BP-16` | Banner đêm sân thượng `AMN-15` | `Reference` | [ref-10_brand-rooftop-night-banner.jpg](samples/ref-10_brand-rooftop-night-banner.jpg) | Key visual `"Real English • Real People • Real Feelings"` (đủ `6` nhân vật) |
 | `BP-17` | Hệ thống đồ họa kênh `AMN-15` | `Reference` | [ref-11_brand-graphic-system-board.jpg](samples/ref-11_brand-graphic-system-board.jpg) | Tham chiếu thumbnail, callout/badge, khung end-screen, bảng màu & icon set |
@@ -104,3 +104,13 @@ Các clip dưới đây là candidate dùng để review cue. Trạng thái nghi
 ### Pilot 01 v2.35 · Rà thay artwork trong panel
 
 Khi thay ảnh đã đăng ký theo canvas bằng một ảnh độc lập, kiểm lại vị trí đặt theo panel và focal của mặt hay đạo cụ. Kiểm frame đầu tại chỗ nối để phát hiện giấy trống lóe trước lớp inset. Ngoài phần kể chuyện, so sprite ở mốc đổi người nói để phát hiện nhảy cỡ đầu và pose giữ quá lâu. [Hồ sơ review v2.35](../../Videos/pilot01-weekend-plans/owner-review/art-style-v235/README.md).
+
+## Color and Mood References
+
+Ba ảnh PNG gốc Owner chọn ngày 2026-12-15 đã được đối chiếu với tệp đính kèm. Dùng cho palette, exposure, độ tách màu và năng lượng của cảnh ban ngày hoặc branding. Bố cục và chữ của banner thuộc thiết kế kênh. [Prompt Kit §2.0](../ZUP-01_Tactile-Ink-and-Print_Prompt-Kit.md#20-primary-art-direction--vibrant-cinematic-urban-pop)
+
+| Tệp nguồn | Vai trò |
+| :--- | :--- |
+| [Real English. Real chaos. Real fun.](../Art/owner-selection-2026-12-15/banner-real-english.png) | Màu chủ đạo: xanh trời, kem, hồng và vàng chọn lọc. |
+| [Everyday English, but make it iconic.](../Art/owner-selection-2026-12-15/banner-everyday-english.png) | Ánh sáng café ban ngày, tách nhân vật khỏi môi trường. |
+| [Everyday English · ven sông](../Art/owner-selection-2026-12-15/banner-everyday-english-riverside.png) | Ánh sáng ngoài trời, môi trường và năng lượng cảnh nhóm. |

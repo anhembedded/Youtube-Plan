@@ -8,7 +8,7 @@ Dùng [Official Character Bible](../Channel/Zodiac-Universe_Character-Bible.md) 
 
 ## 2. Ngôn ngữ hình ảnh
 
-[CH-7](../Channel/README.md#ch-7--quy-tắc-đạo-diễn-hình-ảnh-cho-cảnh-truyện) chi phối đạo diễn. Chỉ rõ góc nhìn, dấu hiệu để người xem suy nghĩa, nhịp setup–reaction–payoff và thời gian đọc hình. Dùng [Visual References](../Channel/visual-references/README.md) và [ZUP-01](../Channel/ZUP-01_Tactile-Ink-and-Print_Prompt-Kit.md) để giữ chất liệu và tính nhất quán khi khai thác thời trang, biểu cảm và visual comedy.
+[CH-7](../Channel/README.md#ch-7--quy-tắc-đạo-diễn-hình-ảnh-cho-cảnh-truyện) chi phối đạo diễn. Chỉ rõ góc nhìn, dấu hiệu để người xem suy nghĩa, nhịp setup–reaction–payoff và thời gian đọc hình. Dùng [Visual References](../Channel/visual-references/README.md) và [ZUP-01](../Channel/ZUP-01_Tactile-Ink-and-Print_Prompt-Kit.md) để giữ chất liệu và nhận diện, gán riêng reference màu và master cảnh. BP-14 dùng cho chất liệu khi cần. Hướng vibrant daylight và màu đêm được điều tiết theo tình huống. v2.0 chờ nghiệm thu trước khi áp dụng production.
 
 ## 3. Trình bày và hồ sơ công khai
 

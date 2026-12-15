@@ -1,5 +1,7 @@
 # Banner The Corner Stories · cảnh hội thoại tại Corner Café
 
+> Các prompt đã chạy dưới đây ghi lại bản artwork lịch sử. Lượt thử mới dùng [ZUP-01 Prompt Kit](ZUP-01_Tactile-Ink-and-Print_Prompt-Kit.md) để gán vai trò reference và chọn ánh sáng theo cảnh.
+
 ## Banner hiện hành · 2026-12-15
 
 Ảnh gốc [The Corner Stories ngoài Corner Café](Art/owner-selection-2026-12-15/banner-real-english.png) do Owner chọn, với dòng chữ “Real English. Real chaos. Real fun.”. [JPEG 2560 × 1440](Art/banner-2560x1440.jpg) đặt tranh ở giữa trên nền mờ lấy từ cùng ảnh. [Crop giữa 1544 × 422](Art/banner-mobile-crop.jpg) đã kiểm thấy tên kênh, dòng chữ và sáu gương mặt. [Xem toàn khung và crop điện thoại](Art/preview-banner-safezone.jpg).

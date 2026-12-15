@@ -1,5 +1,7 @@
 # Artwork · Notebook v2.32
 
+> Các prompt đã chạy dưới đây ghi lại bản artwork lịch sử. Lượt thử mới dùng [ZUP-01 Prompt Kit](../../../../Channel/ZUP-01_Tactile-Ink-and-Print_Prompt-Kit.md) để gán vai trò reference và chọn ánh sáng theo cảnh.
+
 Đính [BP-14](../../../../Channel/visual-references/samples/ref-08_rooftop-want-some-company.jpg) cùng ảnh mẫu [Notebook Current](../ui-refinement-v223/editable/TPL-02-note-01-base.jpg). Mỗi ví dụ giao một JPEG 16:9 theo tên bên dưới, trong thư mục `assets/images/notebook-v232/` của Pilot. Đây là tình huống minh họa cách dùng, ngoài diễn biến chính của tập.
 
 Đích bố cục giữ mặt và đạo cụ chính ở vùng giữa. Chữ và speech bubble được đặt riêng khi dựng.

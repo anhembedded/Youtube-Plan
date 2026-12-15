@@ -1,5 +1,7 @@
 # Poster The Corner Stories · Tờ vé bay
 
+> Các prompt đã chạy dưới đây ghi lại bản artwork lịch sử. Lượt thử mới dùng [ZUP-01 Prompt Kit](ZUP-01_Tactile-Ink-and-Print_Prompt-Kit.md) để gán vai trò reference và chọn ánh sáng theo cảnh.
+
 Gemma và Leo cùng phản ứng khi tờ vé bị gió cuốn trên phố mưa. Rio ôm máy ảnh, Cap giữ đĩa vinyl, Libby giữ tai nghe và Archer giữ mũ. Phối cảnh chéo và đường nhìn hướng lên tờ vé. Masthead ở khoảng tối phía trên trái, dùng Fraunces Bold và Black.
 
 - [Poster 2560 × 1440](Art/poster-ve-bay-2560x1440.jpg)

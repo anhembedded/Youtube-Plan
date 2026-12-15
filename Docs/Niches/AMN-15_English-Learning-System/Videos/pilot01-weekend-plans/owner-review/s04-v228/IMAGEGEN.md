@@ -1,5 +1,7 @@
 # Prompt ImageGen · S04 v2.28
 
+> Các prompt đã chạy dưới đây ghi lại bản artwork lịch sử. Lượt thử mới dùng [ZUP-01 Prompt Kit](../../../../Channel/ZUP-01_Tactile-Ink-and-Print_Prompt-Kit.md) để gán vai trò reference và chọn ánh sáng theo cảnh.
+
 Dùng ImageGen tích hợp để chỉnh ảnh raster từ khung sofa VA-285. BP-14 là nguồn tham chiếu chất liệu. Ảnh MF-04B chỉ tham chiếu biểu cảm cười vì vị trí TV và đèn bị đảo so với khung dựng.
 
 ## VA-842 · Cười vì TV
