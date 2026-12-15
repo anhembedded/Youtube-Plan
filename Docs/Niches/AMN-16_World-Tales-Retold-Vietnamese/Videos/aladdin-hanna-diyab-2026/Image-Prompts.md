@@ -37,6 +37,7 @@ Reply only "Ready" and wait for scene 1.
 ```
 
 ## 2. Câu lệnh từng hình (dán lần lượt)
+Hình đã nhận (2026-12-15): `IL-1` đến `IL-6`. Còn thiếu: `IL-7`, `IL-8`, `IL-9`, `IL-10`.
 Mỗi câu độc lập để dán riêng; câu lệnh chung §1 phải đã gửi trước.
 
 **IL-1 — SC-1 và SC-9 (cảnh mở đầu và cuối)**
@@ -77,6 +78,16 @@ SCENE IL-7. The Hall of Mirrors at Versailles. THE YOUNG NARRATOR, seen from beh
 **IL-8 — SC-7 (trở về Aleppo, có nhà lớn)**
 ```text
 SCENE IL-8. The stone courtyard of a large house in Aleppo, early 1700s, with a small fountain, an arched open hall (iwan) and a lemon tree. THE YOUNG NARRATOR, now somewhat older, sits alone in the late afternoon light on a stone bench in the same indigo robe, seen in profile at a distance. Calm and settled mood, warm light on pale stone.
+```
+
+**IL-9 — SC-8 (ý mang theo: ai là người kể đầu tiên) — thay cho hình lặp**
+```text
+SCENE IL-9. An old Arabic manuscript page and a European printed book lying side by side on a wooden table in warm candlelight, a pair of hands (no face, only the hands of an unseen person) just placing one on top of the other, as if a story is being handed from one person to another. Dark room, shallow depth of field. Quiet, thoughtful mood.
+```
+
+**IL-10 — SC-9 (câu hỏi cuối) — thay cho hình lặp**
+```text
+SCENE IL-10. A narrow old street in Aleppo at night, stone walls and arches, one lit iron lantern hanging on a wall casting a warm pool of light on the cobbles, a single small figure walking away into the dark seen from behind in a long indigo robe with a red-brown sash. Empty, quiet, open-ended mood. Dark upper and lower thirds.
 ```
 
 ## 3. Kiểm trước khi nhận hình

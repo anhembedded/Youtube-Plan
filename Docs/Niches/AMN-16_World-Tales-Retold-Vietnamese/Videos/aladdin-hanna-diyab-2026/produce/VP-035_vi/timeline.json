@@ -12,7 +12,15 @@
    "file": "../../images/VA-03_lucas-1704-title-page.jpg"
   },
   "VA-04": {
-   "file": "../../images/VA-04_met-726483-aleppo-1844.jpg"
+   "file": "../../images/VA-04_met-726483-aleppo-1844.jpg",
+   "tone": {
+    "crop": [
+     0.03,
+     0.035,
+     0.97,
+     0.965
+    ]
+   }
   },
   "VA-05": {
    "file": "../../images/VA-05_cma-1945.383-al-jazari-1315.jpg",
@@ -24,6 +32,30 @@
      0.975
     ]
    }
+  },
+  "VA-28": {
+   "file": "../../images/VA-28_il-1_manuscript-oil-lamp.png"
+  },
+  "VA-29": {
+   "file": "../../images/VA-29_il-2_scholar-writing.png"
+  },
+  "VA-30": {
+   "file": "../../images/VA-30_il-3_paris-door.png"
+  },
+  "VA-31": {
+   "file": "../../images/VA-31_il-4_storytelling.png"
+  },
+  "VA-32": {
+   "file": "../../images/VA-32_il-5_caravan-harbour.png"
+  },
+  "VA-33": {
+   "file": "../../images/VA-33_il-6_cloth-shop.png"
+  },
+  "VA-34": {
+   "file": "../../images/VA-34_il-7_versailles-hall-of-mirrors.png"
+  },
+  "VA-35": {
+   "file": "../../images/VA-35_il-8_aleppo-courtyard.png"
   }
  },
  "tracks": [
@@ -33,8 +65,8 @@
    "clips": [
     {
      "id": "1",
-     "picture": "VA-01",
-     "source": "Cleveland Museum 1915.304 · CC0",
+     "picture": "VA-28",
+     "source": "Minh họa do AI vẽ, không phải tư liệu",
      "end": {
       "after": "L2",
       "plus": 0.4
@@ -43,13 +75,13 @@
       "zoom": 1.0
      },
      "move": {
-      "zoom": 1.15
+      "zoom": 1.08
      }
     },
     {
      "id": "2",
-     "picture": "VA-02",
-     "source": "Coster, 1714 · Public Domain",
+     "picture": "VA-29",
+     "source": "Minh họa do AI vẽ, không phải tư liệu",
      "end": {
       "after": "L4",
       "plus": 0.4
@@ -63,8 +95,8 @@
     },
     {
      "id": "3",
-     "picture": "VA-03",
-     "source": "Paul Lucas, 1704 · Public Domain",
+     "picture": "VA-30",
+     "source": "Minh họa do AI vẽ, không phải tư liệu",
      "end": {
       "after": "L7",
       "plus": 0.4
@@ -73,28 +105,43 @@
       "zoom": 1.0
      },
      "move": {
-      "zoom": 1.0
+      "zoom": 1.08
      }
     },
     {
      "id": "4",
-     "picture": "VA-01",
-     "source": "Cleveland Museum 1915.304 · CC0",
+     "picture": "VA-31",
+     "source": "Minh họa do AI vẽ, không phải tư liệu",
      "end": {
       "after": "L10",
       "plus": 0.4
      },
      "frame": {
-      "zoom": 1.1
+      "zoom": 1.0
      },
      "move": {
-      "zoom": 1.25
+      "zoom": 1.0
      }
     },
     {
      "id": "5",
      "picture": "VA-05",
      "source": "Cleveland Museum 1945.383 · CC0",
+     "end": {
+      "after": "L14",
+      "plus": 0.4
+     },
+     "frame": {
+      "zoom": 1.0
+     },
+     "move": {
+      "zoom": 1.08
+     }
+    },
+    {
+     "id": "6",
+     "picture": "VA-32",
+     "source": "Minh họa do AI vẽ, không phải tư liệu",
      "end": {
       "after": "L15",
       "plus": 0.4
@@ -103,13 +150,28 @@
       "zoom": 1.0
      },
      "move": {
-      "zoom": 1.2
+      "zoom": 1.0
      }
     },
     {
-     "id": "6",
-     "picture": "VA-04",
-     "source": "Met Museum 726483, 1844 · Open Access",
+     "id": "7",
+     "picture": "VA-33",
+     "source": "Minh họa do AI vẽ, không phải tư liệu",
+     "end": {
+      "after": "L16",
+      "plus": 0.4
+     },
+     "frame": {
+      "zoom": 1.0
+     },
+     "move": {
+      "zoom": 1.08
+     }
+    },
+    {
+     "id": "8",
+     "picture": "VA-34",
+     "source": "Minh họa do AI vẽ, không phải tư liệu",
      "end": {
       "after": "L18",
       "plus": 0.4
@@ -118,43 +180,43 @@
       "zoom": 1.0
      },
      "move": {
-      "zoom": 1.15
+      "zoom": 1.0
      }
     },
     {
-     "id": "7",
-     "picture": "VA-04",
-     "source": "Met Museum 726483, 1844 · Open Access",
+     "id": "9",
+     "picture": "VA-35",
+     "source": "Minh họa do AI vẽ, không phải tư liệu",
      "end": {
       "after": "L20",
       "plus": 0.4
      },
      "frame": {
-      "zoom": 1.15
+      "zoom": 1.0
      },
      "move": {
-      "zoom": 1.3
+      "zoom": 1.08
      }
     },
     {
-     "id": "8",
-     "picture": "VA-05",
-     "source": "Cleveland Museum 1945.383 · CC0",
+     "id": "10",
+     "picture": "VA-02",
+     "source": "Coster, 1714 · Public Domain",
      "end": {
       "after": "L21",
       "plus": 0.4
      },
      "frame": {
-      "zoom": 1.2
+      "zoom": 1.0
      },
      "move": {
-      "zoom": 1.3
+      "zoom": 1.0
      }
     },
     {
-     "id": "9",
-     "picture": "VA-01",
-     "source": "Cleveland Museum 1915.304 · CC0",
+     "id": "11",
+     "picture": "VA-04",
+     "source": "Met Museum 726483, 1844 · Open Access",
      "end": {
       "after": "L22",
       "plus": 0.6
@@ -163,7 +225,7 @@
       "zoom": 1.0
      },
      "move": {
-      "zoom": 1.1
+      "zoom": 1.08
      }
     }
    ]
@@ -203,8 +265,8 @@
      "layer": {
       "fx": "FX-07",
       "lines": [
-       "ẤN BẢN GALLAND",
-       "LA HAYE, 1714"
+       "ANTOINE GALLAND",
+       "HỌC GIẢ PHÁP"
       ]
      }
     },
@@ -222,21 +284,6 @@
       "lines": [
        "PARIS",
        "25/3/1709"
-      ]
-     }
-    },
-    {
-     "id": "T3b",
-     "start": {
-      "with": "L7"
-     },
-     "end": {
-      "after": "L7"
-     },
-     "layer": {
-      "fx": "FX-07",
-      "lines": [
-       "SÁCH CỦA PAUL LUCAS, 1704"
       ]
      }
     },
@@ -259,33 +306,16 @@
     {
      "id": "T5",
      "start": {
-      "with": "L12"
+      "with": "L13"
      },
      "end": {
-      "after": "L13",
-      "plus": 0.4
+      "after": "L14"
      },
      "layer": {
       "fx": "FX-07",
       "lines": [
        "BẢN THẢO Ả RẬP, DAMASCUS, 1315",
        "KHÔNG PHẢI TRUYỆN ALADDIN"
-      ]
-     }
-    },
-    {
-     "id": "T6",
-     "start": {
-      "with": "L16"
-     },
-     "end": {
-      "after": "L16",
-      "plus": 0.8
-     },
-     "layer": {
-      "fx": "FX-07",
-      "lines": [
-       "ALEPPO, ẢNH CHỤP NĂM 1844"
       ]
      }
     },
@@ -301,21 +331,6 @@
       "fx": "FX-07",
       "lines": [
        "GIẢ THUYẾT, CHƯA ĐƯỢC CHỨNG MINH"
-      ]
-     }
-    },
-    {
-     "id": "T7",
-     "start": {
-      "with": "L19"
-     },
-     "end": {
-      "after": "L19"
-     },
-     "layer": {
-      "fx": "FX-07",
-      "lines": [
-       "ALEPPO"
       ]
      }
     },

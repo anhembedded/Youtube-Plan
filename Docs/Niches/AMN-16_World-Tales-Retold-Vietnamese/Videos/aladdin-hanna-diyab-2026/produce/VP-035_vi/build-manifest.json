@@ -3,11 +3,11 @@
   "project": "VP-035",
   "name": "aladdin-hanna-diyab-2026",
   "lang": "vi",
-  "built_at": "2026-12-15T14:24:13Z",
+  "built_at": "2026-12-15T14:49:53Z",
   "inputs": {
     "script": {
       "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/produce/VP-035_vi/timeline.json",
-      "sha256_12": "8bb4e4002c58"
+      "sha256_12": "bb497eb939b3"
     },
     "project": {
       "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/produce/VP-035_vi/project.json",
@@ -32,6 +32,38 @@
     "asset:../../images/VA-05_cma-1945.383-al-jazari-1315.jpg": {
       "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/images/VA-05_cma-1945.383-al-jazari-1315.jpg",
       "sha256_12": "0d1abdfb94c3"
+    },
+    "asset:../../images/VA-28_il-1_manuscript-oil-lamp.png": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/images/VA-28_il-1_manuscript-oil-lamp.png",
+      "sha256_12": "d472f8f9917c"
+    },
+    "asset:../../images/VA-29_il-2_scholar-writing.png": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/images/VA-29_il-2_scholar-writing.png",
+      "sha256_12": "1d844bc33414"
+    },
+    "asset:../../images/VA-30_il-3_paris-door.png": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/images/VA-30_il-3_paris-door.png",
+      "sha256_12": "8ca0bf20d91b"
+    },
+    "asset:../../images/VA-31_il-4_storytelling.png": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/images/VA-31_il-4_storytelling.png",
+      "sha256_12": "dcfb82ce9924"
+    },
+    "asset:../../images/VA-32_il-5_caravan-harbour.png": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/images/VA-32_il-5_caravan-harbour.png",
+      "sha256_12": "05737d425221"
+    },
+    "asset:../../images/VA-33_il-6_cloth-shop.png": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/images/VA-33_il-6_cloth-shop.png",
+      "sha256_12": "97bca4d022e8"
+    },
+    "asset:../../images/VA-34_il-7_versailles-hall-of-mirrors.png": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/images/VA-34_il-7_versailles-hall-of-mirrors.png",
+      "sha256_12": "de67e590182c"
+    },
+    "asset:../../images/VA-35_il-8_aleppo-courtyard.png": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/images/VA-35_il-8_aleppo-courtyard.png",
+      "sha256_12": "b2d729bcb1a4"
     },
     "asset:../../voice/VA-06_L1.wav": {
       "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/voice/VA-06_L1.wav",
@@ -123,17 +155,17 @@
     },
     "register": {
       "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/S1_aladdin-hanna-diyab.md",
-      "sha256_12": "af0ca26095d9"
+      "sha256_12": "caa4d67f3a68"
     }
   },
   "output": {
     "file_name": "aladdin-hanna-diyab-2026.mkv",
     "kept_in_repo": false,
-    "size_bytes": 33105437,
+    "size_bytes": 30080678,
     "duration_s": 88.1,
     "integrated_lufs": -13.9,
     "true_peak_db": -2.2,
-    "sha256_12": "abc3e360b657",
+    "sha256_12": "214a839a2a7e",
     "container": "matroska,webm",
     "subtitle": {
       "speech": true,

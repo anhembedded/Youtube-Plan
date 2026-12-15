@@ -95,47 +95,47 @@ AMN-16 chưa có `Channel/` nên chưa có tuyên ngôn. Nguyên tắc tạm cho
 ## 2. Script (audio and video)
 ### SC-1 · 0:00–0:12
 - **Lời đọc:** Aladdin không có trong *Nghìn lẻ một đêm*. [nghỉ ngắn] Chưa ai tìm thấy một bản thảo nào của truyện này có trước bản in của người dịch người Pháp.
-- **Hình và chữ trên màn hình:** VA-01 làm nền; chữ lớn "Aladdin không có trong bản gốc"; phóng chậm.
+- **Hình và chữ trên màn hình:** IL-1 làm nền; chữ lớn "Aladdin không có trong bản gốc"; phóng chậm.
 - **Dữ kiện:** F-1
 
 ### SC-2 · 0:12–0:26
 - **Lời đọc:** Người đưa nó vào sách là Antoine Galland, học giả người Pháp. Ông dịch bộ truyện từ một bản thảo Ả Rập còn dở dang, và đến một lúc, ông hết truyện để dịch.
-- **Hình và chữ trên màn hình:** VA-02 lồng khung giữa màn, nền tối; chú thích "Ấn bản Galland, La Haye, 1714".
+- **Hình và chữ trên màn hình:** IL-2; chú thích "Antoine Galland, học giả Pháp".
 - **Dữ kiện:** F-2, F-3
 
 ### SC-3 · 0:26–0:46
 - **Lời đọc:** Ngày hai mươi lăm tháng Ba năm một nghìn bảy trăm lẻ chín, ở Paris, ông gặp một thanh niên khoảng hai mươi tuổi từ Aleppo. [nghỉ ngắn] Tên anh là Hanna Diyab. Anh đi cùng nhà du hành người Pháp Paul Lucas, làm bạn đồng hành và thông dịch.
-- **Hình và chữ trên màn hình:** VA-03 lồng khung; chữ "Paris, 25/3/1709"; chú thích "Sách của Paul Lucas, 1704".
+- **Hình và chữ trên màn hình:** IL-3; chữ "Paris, 25/3/1709".
 - **Dữ kiện:** F-4
 
 ### SC-4 · 0:46–1:01
 - **Lời đọc:** Qua những buổi gặp riêng, Diyab kể cho Galland nhiều truyện, trong đó có Aladdin và Ali Baba. [nghỉ ngắn] Galland in chúng vào đầu những năm một nghìn bảy trăm mười. Tên Diyab không có trong sách.
-- **Hình và chữ trên màn hình:** VA-01 nền; chữ "Aladdin, Ali Baba: không ghi tên người kể".
+- **Hình và chữ trên màn hình:** IL-4; chữ "Aladdin, Ali Baba: không ghi tên người kể".
 - **Dữ kiện:** F-5, F-6
 
 ### SC-5 · 1:01–1:30
 - **Lời đọc:** Diyab lấy câu chuyện từ đâu? [nghỉ vừa] Các học giả chưa biết. Theo nhật ký của Galland, ông nghe Diyab kể. Một nguồn khác ghi rằng Diyab đưa cho ông một bản thảo. Có thể Diyab ghép truyện từ những người kể ở Aleppo và dọc đường đi Paris, và cũng có thể ông tìm được một bản thảo nay đã mất.
-- **Hình và chữ trên màn hình:** VA-05; chú thích "Bản thảo Ả Rập, Damascus, 1315. Không phải truyện Aladdin".
+- **Hình và chữ trên màn hình:** VA-05 cho các câu về bản thảo, rồi IL-5 cho câu cuối cảnh; chú thích "Bản thảo Ả Rập, Damascus, 1315. Không phải truyện Aladdin".
 - **Dữ kiện:** F-5, F-7
 
 ### SC-6 · 1:30–1:55
 - **Lời đọc:** Một giả thuyết gần đây cho rằng Aladdin mang trải nghiệm của chính Diyab. [nghỉ ngắn] Một chàng trai nghèo ở Aleppo, bị đuổi khỏi nghề buôn vải, rồi đứng trước sự xa hoa của Versailles. [nghỉ vừa] Đó là giả thuyết của học giả Paulo Lemos Horta, chưa phải điều đã được chứng minh.
-- **Hình và chữ trên màn hình:** VA-04; chú thích "Aleppo, ảnh chụp năm 1844".
+- **Hình và chữ trên màn hình:** IL-6 cho câu đầu, IL-7 (Versailles) cho hai câu sau.
 - **Dữ kiện:** F-8, F-9
 
 ### SC-7 · 1:55–2:05
 - **Lời đọc:** Diyab sau đó trở về Aleppo. Một cuộc điều tra dân số cho thấy ông có một trong những ngôi nhà lớn của thành phố.
-- **Hình và chữ trên màn hình:** VA-04, phóng chậm; chữ "Aleppo".
+- **Hình và chữ trên màn hình:** IL-8 (sân nhà ở Aleppo), phóng chậm.
 - **Dữ kiện:** F-10
 
 ### SC-8 · 2:05–2:14
 - **Lời đọc:** Lần sau nghe một câu chuyện quen, thử hỏi ai là người kể đầu tiên, và vì sao tên họ không còn.
-- **Hình và chữ trên màn hình:** VA-05 mờ dần.
+- **Hình và chữ trên màn hình:** VA-02 (trang tựa ấn bản Galland, La Haye 1714).
 - **Dữ kiện:** —
 
 ### SC-9 · 2:14–2:20
 - **Lời đọc:** Có câu chuyện nào bạn thuộc nằm lòng, mà không biết ai kể đầu tiên?
-- **Hình và chữ trên màn hình:** VA-01 nền; chữ là chính câu hỏi.
+- **Hình và chữ trên màn hình:** VA-04 (Aleppo, ảnh chụp năm 1844) nền; chữ là chính câu hỏi.
 - **Dữ kiện:** —
 
 ## 3. Voice direction and pronunciation
@@ -319,6 +319,54 @@ AMN-16 chưa có `Channel/` nên chưa có tuyên ngôn. Nguyên tắc tạm cho
 - **Nguồn:** giọng `Trung`, ElevenLabs v4, owner tạo (D-224); tệp hiện có là âm thử từ thư viện giọng trên máy owner, chỉ để xem bố cục, không đăng; thay bằng giọng `Trung` thật
 - **Giấy phép:** theo điều khoản gói ElevenLabs Starter ([D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md))
 - **Kiểm ngày:** 2026-12-15
+
+### VA-28 — IL-1: Bản thảo Ả Rập dưới đèn dầu (SC-1, SC-9)
+- **Tệp:** `images/VA-28_il-1_manuscript-oil-lamp.png`
+- **Nguồn:** hình AI vẽ tái hiện, do owner tạo bằng công cụ tạo ảnh bên ngoài theo [Image-Prompts](Image-Prompts.md) (D-226); công cụ do owner chưa báo; không phải tư liệu, chú thích "Minh họa do AI vẽ" trên màn hình
+- **Giấy phép:** theo điều khoản của công cụ tạo ảnh, owner xác nhận trước khi đăng (Open question)
+- **Kiểm ngày:** 2026-12-15 (đã xem: không chữ trong hình, không dấu hiệu thiếu nhi; có mặt người nghiêng, là nhân vật hư cấu)
+
+### VA-29 — IL-2: Học giả Pháp viết bên ánh nến (SC-2)
+- **Tệp:** `images/VA-29_il-2_scholar-writing.png`
+- **Nguồn:** hình AI vẽ tái hiện, do owner tạo bằng công cụ tạo ảnh bên ngoài theo [Image-Prompts](Image-Prompts.md) (D-226); công cụ do owner chưa báo; không phải tư liệu, chú thích "Minh họa do AI vẽ" trên màn hình
+- **Giấy phép:** theo điều khoản của công cụ tạo ảnh, owner xác nhận trước khi đăng (Open question)
+- **Kiểm ngày:** 2026-12-15 (đã xem: không chữ trong hình, không dấu hiệu thiếu nhi; có mặt người nghiêng, là nhân vật hư cấu)
+
+### VA-30 — IL-3: Thanh niên Levant ở cửa nhà phố Paris (SC-3)
+- **Tệp:** `images/VA-30_il-3_paris-door.png`
+- **Nguồn:** hình AI vẽ tái hiện, do owner tạo bằng công cụ tạo ảnh bên ngoài theo [Image-Prompts](Image-Prompts.md) (D-226); công cụ do owner chưa báo; không phải tư liệu, chú thích "Minh họa do AI vẽ" trên màn hình
+- **Giấy phép:** theo điều khoản của công cụ tạo ảnh, owner xác nhận trước khi đăng (Open question)
+- **Kiểm ngày:** 2026-12-15 (đã xem: không chữ trong hình, không dấu hiệu thiếu nhi; có mặt người nghiêng, là nhân vật hư cấu)
+
+### VA-31 — IL-4: Buổi kể chuyện, người nghe ghi chép (SC-4, SC-8)
+- **Tệp:** `images/VA-31_il-4_storytelling.png`
+- **Nguồn:** hình AI vẽ tái hiện, do owner tạo bằng công cụ tạo ảnh bên ngoài theo [Image-Prompts](Image-Prompts.md) (D-226); công cụ do owner chưa báo; không phải tư liệu, chú thích "Minh họa do AI vẽ" trên màn hình
+- **Giấy phép:** theo điều khoản của công cụ tạo ảnh, owner xác nhận trước khi đăng (Open question)
+- **Kiểm ngày:** 2026-12-15 (đã xem: không chữ trong hình, không dấu hiệu thiếu nhi; có mặt người nghiêng, là nhân vật hư cấu)
+
+### VA-32 — IL-5: Đoàn lạc đà trên đường ra cảng (SC-5)
+- **Tệp:** `images/VA-32_il-5_caravan-harbour.png`
+- **Nguồn:** hình AI vẽ tái hiện, do owner tạo bằng công cụ tạo ảnh bên ngoài theo [Image-Prompts](Image-Prompts.md) (D-226); công cụ do owner chưa báo; không phải tư liệu, chú thích "Minh họa do AI vẽ" trên màn hình
+- **Giấy phép:** theo điều khoản của công cụ tạo ảnh, owner xác nhận trước khi đăng (Open question)
+- **Kiểm ngày:** 2026-12-15 (đã xem: không chữ trong hình, không dấu hiệu thiếu nhi; có mặt người nghiêng, là nhân vật hư cấu)
+
+### VA-33 — IL-6: Cửa hiệu vải ở chợ có mái (SC-6)
+- **Tệp:** `images/VA-33_il-6_cloth-shop.png`
+- **Nguồn:** hình AI vẽ tái hiện, do owner tạo bằng công cụ tạo ảnh bên ngoài theo [Image-Prompts](Image-Prompts.md) (D-226); công cụ do owner chưa báo; không phải tư liệu, chú thích "Minh họa do AI vẽ" trên màn hình
+- **Giấy phép:** theo điều khoản của công cụ tạo ảnh, owner xác nhận trước khi đăng (Open question)
+- **Kiểm ngày:** 2026-12-15 (đã xem: không chữ trong hình, không dấu hiệu thiếu nhi; có mặt người nghiêng, là nhân vật hư cấu)
+
+### VA-34 — IL-7: Phòng Gương Versailles (SC-6)
+- **Tệp:** `images/VA-34_il-7_versailles-hall-of-mirrors.png`
+- **Nguồn:** hình AI vẽ tái hiện, do owner tạo bằng công cụ tạo ảnh bên ngoài theo [Image-Prompts](Image-Prompts.md) (D-226); công cụ do owner chưa báo; cắt từ tờ ghép 8 khung 1024×1536 của owner (ô 512×384, đặt giữa nền mờ cùng hình để thành khổ dọc, phóng khoảng 2,1 lần nên mềm); không phải tư liệu, chú thích "Minh họa do AI vẽ" trên màn hình
+- **Giấy phép:** theo điều khoản của công cụ tạo ảnh, owner xác nhận trước khi đăng (Open question)
+- **Kiểm ngày:** 2026-12-15 (đã xem: không chữ trong hình, không dấu hiệu thiếu nhi; có người, là nhân vật hư cấu)
+
+### VA-35 — IL-8: Sân nhà lớn ở Aleppo (SC-7)
+- **Tệp:** `images/VA-35_il-8_aleppo-courtyard.png`
+- **Nguồn:** hình AI vẽ tái hiện, do owner tạo bằng công cụ tạo ảnh bên ngoài theo [Image-Prompts](Image-Prompts.md) (D-226); công cụ do owner chưa báo; cắt từ tờ ghép 8 khung 1024×1536 của owner (ô 512×384, đặt giữa nền mờ cùng hình để thành khổ dọc, phóng khoảng 2,1 lần nên mềm); không phải tư liệu, chú thích "Minh họa do AI vẽ" trên màn hình
+- **Giấy phép:** theo điều khoản của công cụ tạo ảnh, owner xác nhận trước khi đăng (Open question)
+- **Kiểm ngày:** 2026-12-15 (đã xem: không chữ trong hình, không dấu hiệu thiếu nhi; có người, là nhân vật hư cấu)
 
 ## 8. Export and publishing
 - Xuất: 1080×1920, 30 fps, một file cho mọi nền tảng, không watermark (cấu hình `vidkit`, 049C).
