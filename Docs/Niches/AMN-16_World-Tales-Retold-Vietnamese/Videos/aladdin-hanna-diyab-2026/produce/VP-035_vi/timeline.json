@@ -15,7 +15,15 @@
    "file": "../../images/VA-04_met-726483-aleppo-1844.jpg"
   },
   "VA-05": {
-   "file": "../../images/VA-05_cma-1945.383-al-jazari-1315.jpg"
+   "file": "../../images/VA-05_cma-1945.383-al-jazari-1315.jpg",
+   "tone": {
+    "crop": [
+     0.015,
+     0.015,
+     0.47,
+     0.975
+    ]
+   }
   }
  },
  "tracks": [
@@ -26,7 +34,7 @@
     {
      "id": "1",
      "picture": "VA-01",
-     "source": "Cleveland Museum of Art 1915.304 · CC0",
+     "source": "Cleveland Museum 1915.304 · CC0",
      "end": {
       "after": "L2",
       "plus": 0.4
@@ -41,7 +49,7 @@
     {
      "id": "2",
      "picture": "VA-02",
-     "source": "D. Coster, La Haye 1714 · Public Domain (Wikimedia Commons)",
+     "source": "Coster, 1714 · Public Domain",
      "end": {
       "after": "L4",
       "plus": 0.4
@@ -56,7 +64,7 @@
     {
      "id": "3",
      "picture": "VA-03",
-     "source": "Trang tựa sách của Paul Lucas, 1704 · Public Domain (Wikimedia Commons)",
+     "source": "Paul Lucas, 1704 · Public Domain",
      "end": {
       "after": "L7",
       "plus": 0.4
@@ -71,7 +79,7 @@
     {
      "id": "4",
      "picture": "VA-01",
-     "source": "Cleveland Museum of Art 1915.304 · CC0",
+     "source": "Cleveland Museum 1915.304 · CC0",
      "end": {
       "after": "L10",
       "plus": 0.4
@@ -86,7 +94,7 @@
     {
      "id": "5",
      "picture": "VA-05",
-     "source": "Cleveland Museum of Art 1945.383 · CC0",
+     "source": "Cleveland Museum 1945.383 · CC0",
      "end": {
       "after": "L15",
       "plus": 0.4
@@ -101,7 +109,7 @@
     {
      "id": "6",
      "picture": "VA-04",
-     "source": "Met Museum 726483, Girault de Prangey, 1844 · Open Access",
+     "source": "Met Museum 726483, 1844 · Open Access",
      "end": {
       "after": "L18",
       "plus": 0.4
@@ -116,7 +124,7 @@
     {
      "id": "7",
      "picture": "VA-04",
-     "source": "Met Museum 726483, Girault de Prangey, 1844 · Open Access",
+     "source": "Met Museum 726483, 1844 · Open Access",
      "end": {
       "after": "L20",
       "plus": 0.4
@@ -131,7 +139,7 @@
     {
      "id": "8",
      "picture": "VA-05",
-     "source": "Cleveland Museum of Art 1945.383 · CC0",
+     "source": "Cleveland Museum 1945.383 · CC0",
      "end": {
       "after": "L21",
       "plus": 0.4
@@ -146,7 +154,7 @@
     {
      "id": "9",
      "picture": "VA-01",
-     "source": "Cleveland Museum of Art 1915.304 · CC0",
+     "source": "Cleveland Museum 1915.304 · CC0",
      "end": {
       "after": "L22",
       "plus": 0.6
@@ -176,9 +184,11 @@
      "layer": {
       "fx": "FX-07",
       "lines": [
-       "ALADDIN KHÔNG CÓ",
+       "ALADDIN",
+       "KHÔNG CÓ",
        "TRONG BẢN GỐC"
-      ]
+      ],
+      "size": 90
      }
     },
     {
