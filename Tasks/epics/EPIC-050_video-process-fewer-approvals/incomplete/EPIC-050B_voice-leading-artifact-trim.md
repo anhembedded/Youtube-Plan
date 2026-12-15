@@ -23,12 +23,12 @@ Cả 22 tệp giọng của video Aladdin có tiếng ngân khoảng 100 ms ở 
 | PRB-2 | Cắt tay dễ cắt nhầm phụ âm đầu câu như "Một" hay "Các" | Ngưỡng độ ồn chưa chuẩn hóa | `AC2` |
 
 ## 3. Acceptance criteria
-- [ ] 1. `AC2`: lệnh kiểm báo tệp giọng có tiếng ngân đầu câu (đỉnh ngắn rồi im) và cắt đến hết tiếng ngân, giữ phần còn lại nguyên.
-- [ ] 2. `AC2`: trên 22 tệp của video Aladdin, kết quả giống bản cắt tay (cắt đến hết tiếng ngân, 140 đến 230 ms) và không tệp nào mất âm đầu câu.
-- [ ] 3. Có kiểm thử đơn vị với tệp tổng hợp có và không có tiếng ngân (`AC2`).
+- [x] 1. `AC2`: lệnh kiểm báo tệp giọng có tiếng ngân đầu câu (đỉnh ngắn rồi im) và cắt đến hết tiếng ngân, giữ phần còn lại nguyên.
+- [x] 2. `AC2`: trên 22 tệp của video Aladdin, kết quả giống bản cắt tay (cắt đến hết tiếng ngân, 140 đến 230 ms) và không tệp nào mất âm đầu câu.
+- [x] 3. Có kiểm thử đơn vị với tệp tổng hợp có và không có tiếng ngân (`AC2`).
 
 ## Resume
-- **Last verified:** 2026-12-15: lập bản nháp, chưa làm.
-- **Unchecked criteria:** tất cả.
-- **Blocker:** chưa viết đủ hợp đồng việc (đầu vào, phạm vi, ngưỡng); mã theo [vidkit-code-rules](../../../../.agents/rules/vidkit-code-rules.md).
-- **Next action:** viết hợp đồng việc từ số đo ở [Resume của 049C](../../EPIC-049_derisk-world-tales-vietnamese/incomplete/EPIC-049C_produce-and-measure.md) và đoạn mã cắt tạm, rồi đưa lên `Ready`.
+- **Last verified:** 2026-12-15: lệnh `video-voice-trim` (VK-181). Trên 22 tệp gốc của video Aladdin phát hiện đủ 22 (hớ 50 đến 140 ms, một tệp đến 230 ms), kết quả cắt khác bản cắt tay dưới 60 ms ở cả 22 tệp. Trên 22 tệp đã cắt tay có 2 tệp bị báo nhầm, nên lệnh chỉ cắt khi từ một nửa số tệp có dấu hiệu (hoặc `--force`). 8 kiểm thử mới qua; cả nhóm `audio` qua. Đây là tự kiểm, chưa có rà soát độc lập (D-041). Không nghe lại từng tệp sau khi cắt: chỉ so độ dài với bản cắt tay đã được chủ kênh nghe ("nghe ổn đấy").
+- **Unchecked criteria:** không.
+- **Blocker:** mã và kiểm thử đã xong nhưng hợp đồng việc còn `Draft`, nên chưa thể ghi Done; cần điền DoR-1..7 và bảng kiểm chứng (mã làm trước theo yêu cầu của chủ kênh).
+- **Next action:** viết bảng kiểm chứng, nâng `Ready`, rồi đóng; khi có video mới, chạy dry-run trước.

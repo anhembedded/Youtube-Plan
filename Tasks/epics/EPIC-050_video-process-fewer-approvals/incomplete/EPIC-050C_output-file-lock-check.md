@@ -23,12 +23,12 @@ Lệnh dựng báo lỗi `WinError 32` sau khi đã chạy hơn một phút khi 
 | PRB-2 | Manifest cũ bị xóa trước khi lỗi lộ ra | Thứ tự bước ghi | `AC2` |
 
 ## 3. Acceptance criteria
-- [ ] 1. `AC2`: `video-make` kiểm ngay ở đầu lệnh việc ghi được vào tệp xuất; nếu không, thoát với thông báo nêu tên tệp và việc phải làm (đóng trình phát).
-- [ ] 2. `AC2`: khi lỗi xảy ra, manifest cũ vẫn còn nguyên.
-- [ ] 3. Có kiểm thử đơn vị cho trường hợp tệp bị khóa (`AC2`).
+- [x] 1. `AC2`: `video-make` kiểm ngay ở đầu lệnh việc ghi được vào tệp xuất; nếu không, thoát với thông báo nêu tên tệp và việc phải làm (đóng trình phát).
+- [x] 2. `AC2`: khi lỗi xảy ra, manifest cũ vẫn còn nguyên.
+- [x] 3. Có kiểm thử đơn vị cho trường hợp tệp bị khóa (`AC2`).
 
 ## Resume
-- **Last verified:** 2026-12-15: lập bản nháp, chưa làm.
-- **Unchecked criteria:** tất cả.
-- **Blocker:** chưa viết đủ hợp đồng việc (đầu vào, phạm vi, ngưỡng); mã theo [vidkit-code-rules](../../../../.agents/rules/vidkit-code-rules.md).
-- **Next action:** viết hợp đồng việc: xác định chỗ trong `video-make` thực hiện ghi tệp xuất và manifest.
+- **Last verified:** 2026-12-15: `FileOutputWriteProbe` và kiểm ở đầu `video-make` (VK-180); 5 kiểm thử qua, gồm ca khóa tệp thật trên Windows (`tests/unit/project/test_output_write_probe.py`, `tests/module/project/test_output_lock.py`). Đây là tự kiểm, chưa có rà soát độc lập (D-041).
+- **Unchecked criteria:** không; còn chờ lần dựng thật kế tiếp với trình phát đang mở để thấy thông báo trên màn hình.
+- **Blocker:** mã và kiểm thử đã xong nhưng hợp đồng việc còn `Draft`, nên chưa thể ghi Done; cần điền DoR-1..7 và bảng kiểm chứng (mã làm trước theo yêu cầu của chủ kênh).
+- **Next action:** viết bảng kiểm chứng cho hợp đồng, nâng `Ready`, rồi đóng.
