@@ -7,7 +7,7 @@
 | Time-box | Tối đa một ngày làm việc của trợ lý, đặt trước khi bắt đầu |
 | Status | Đang làm: U-1 đã đo, U-2 đến U-4 và DA còn lại chưa làm |
 | Inputs | [PRO-022](../../../../Tasks/proposal/PRO-022.md), [Sàng lọc §2.6](../../../Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md), [Niche-Criteria](../../../Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md), đo [SRC-558](../../../Evidence/SRC-558.tsv) ngày 2026-12-15 |
-| Next step | [EPIC-048A](../../../../Tasks/epics/EPIC-048_discover-world-tales-vietnamese/incomplete/EPIC-048A_research-areas.md): U-2 (RPM), U-3 (nhãn trẻ em), U-4 (nguồn miền công cộng) |
+| Next step | [EPIC-048A](../../../../Tasks/epics/EPIC-048_discover-world-tales-vietnamese/completed/EPIC-048A_research-areas.md): U-2 (RPM), U-3 (nhãn trẻ em), U-4 (nguồn miền công cộng) |
 
 **Câu hỏi nghiên cứu:** *Truyện cổ và thần thoại thế giới kể lại bằng tiếng Việt cho người lớn, ở định dạng của Chiến lược kiểm chứng, có chỗ đứng không?*
 
@@ -39,13 +39,33 @@ Owner đề xuất ngách ngày 2026-12-15; duyệt phương án B của [PRO-02
 
 ## 4. Evidence areas
 ### DA-1 Định vị và góc
-Khán giả là người trưởng thành, không nhắm trẻ em và không phải nội dung 18+ ([D-222](../../../Decisions/D-222_amn16-adult-audience.md)). Các dấu hiệu định vị cho người lớn là giả thuyết, kiểm ở U-3 (`DA-8`) và De-risk. Phần còn lại chưa làm.
+- Khán giả là người trưởng thành, không nhắm trẻ em và không phải nội dung 18+ ([D-222](../../../Decisions/D-222_amn16-adult-audience.md)). Các dấu hiệu định vị cho người lớn là giả thuyết, kiểm ở `DA-8` và De-risk.
+- **Hẹp đến đâu:** "cổ tích và thần thoại thế giới" rộng và đông (`DA-7`). Có chỗ đứng hẹp hơn là góc **SL-01: nguồn gốc và so sánh các bản của một truyện** (ví dụ Aladdin không có trong bản gốc, Hanna Diyab). Góc này có nguồn đã đọc (SRC-562, SRC-570) và chưa có video trong mẫu 20 kết quả (SRC-558).
+- **Định dạng theo D-012:** giai đoạn 1 dùng video dọc 1 đến 3 phút (cổng CR-42). Một truyện kể theo góc nguồn gốc kể trọn được trong thời lượng đó (Judgment, chưa thử). "Truyện ngủ" nhiều giờ (SL-02) là định dạng dài, không dùng ở giai đoạn 1, và còn dễ rơi vào rủi ro nội dung lặp lại (`DA-8`).
+- **Kết luận:** không loại ngách; đề xuất vào De-risk với SL-01 ở dạng Shorts, SL-02 để sau. Xem rủi ro kho góc nhỏ ở `DA-10`.
 ### DA-2 Tâm lý khán giả
-Chưa làm.
+- **Cơ chế (nguồn có sẵn của dự án, [System-Thinking](../../../Project-Management/Initiation-phase/Discover/Frameworks/System-Thinking.md)):** tò mò theo khoảng trống thông tin giữ người xem (PSY-4); ba mươi giây đầu phải khớp kỳ vọng từ tiêu đề và hình thu nhỏ (PSY-8, SRC-56). Nhu cầu "nghe để ngủ và thư giãn" rất lớn trên YouTube (ND-6, SRC-88, SRC-92) nhưng đó là nhu cầu của SL-02, không phải của góc nguồn gốc.
+- **Nhờn:** không có cơ sở cho "khán giả không bao giờ nhờn" (PSY-2). Công thức "X không có trong bản gốc" lặp lại sẽ cũ và còn gần với nội dung theo khuôn mẫu (`DA-8`, DS-6).
+- **Kết luận:** không loại ngách. Giả thuyết nhờn và nhu cầu thật của góc nguồn gốc chuyển De-risk (A48).
+
+#### Trải nghiệm người xem (AX-n)
+| ID | Người xem cần | Bằng chứng hoặc cơ sở | Đo bằng |
+| :--- | :--- | :--- | :--- |
+| AX-1 | Dừng lại ở câu mở có một khoảng trống thông tin thật ("Aladdin không có trong bản gốc") | PSY-4; SRC-562; Assumption về mức hút | KPI-1, Intro 30 giây (SRC-56) |
+| AX-2 | Ở lại vì phần kể khớp với lời hứa của tiêu đề, trọn một truyện trong 1 đến 3 phút | PSY-8, SRC-56; Assumption về độ dài | KPI-2 |
+| AX-3 | Tin vì nguồn được nêu và chỗ còn tranh luận nói rõ (ví dụ vai trò tác giả của Diyab) | SRC-562 (còn tranh luận); Assumption về niềm tin | Bình luận nghi ngờ hoặc sửa lỗi; KPI-4 |
+| AX-4 | Ngạc nhiên bằng một chi tiết thật có nguồn (người kể bị lãng quên) | SRC-562, SRC-570; Assumption | KPI-2 ở điểm giữa video; KPI-4 |
+| AX-5 | Thấy giọng và hình dành cho người lớn: không dấu hiệu thiếu nhi | SRC-559, SRC-561; D-222 | Bản ghi lý do khai nhãn từng video; không bị ghi đè |
+| AX-6 | Mang theo một ý đáng nhớ sau video | A6 (Open); Assumption | Bình luận, KPI-3 |
 ### DA-3 Xã hội và văn hóa
-Chưa làm.
+- Khán giả: người trưởng thành Việt Nam quen với tên Aladdin, Sinbad, các vị thần Hy Lạp và Bắc Âu qua phim và sách, nhưng ít biết nguồn gốc. Bằng chứng gián tiếp: các video thần thoại và *Nghìn lẻ một đêm* tiếng Việt có lượt xem lớn, ví dụ "Toàn bộ về Thần Thoại Hy Lạp trong 4 tiếng" 5,8 triệu lượt (SRC-558).
+- Nhạy cảm: *Nghìn lẻ một đêm* có cảnh tình dục và bạo lực, và cách phương Tây tiếp nhận nó mang dấu vết nhìn Đông phương từ trên xuống. Chưa đọc nguồn về vấn đề này (Assumption); biện pháp là bỏ hoặc kể lướt cảnh nhạy cảm theo D-222 và tránh khẳng định về một nền văn hóa không có nguồn.
+- Truyền thuyết Việt: chủ đề văn hóa quen thuộc, ít nhạy cảm chính trị (Judgment).
+- **Kết luận:** không loại ngách; rủi ro nhạy cảm kiểm bằng bộ lọc nội dung từng truyện ở De-risk.
 ### DA-4 Hành vi trên nền tảng
-Chưa làm (U-3 sẽ phủ chính sách trẻ em).
+- Chưa có số đo hành vi lướt, xem hết, theo dõi cho loại nội dung này; chỉ đo được trên video thật (KPI-1 đến KPI-6, [Chiến lược kiểm chứng §4](../../../Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md)).
+- Bằng chứng gián tiếp (SRC-558): kênh lớn ở mảng này sống bằng video dài vài giờ (audiobook, "3H thần thoại Bắc Âu" 540.308 lượt), còn kênh mới làm định dạng ngủ thì lượt xem rất thấp (`DA-7`). Video dọc 1 đến 3 phút theo D-012 chưa có số đo cho mảng này.
+- **Kết luận:** không loại ngách; toàn bộ phép đo hành vi chuyển De-risk.
 ### DA-5 Thị trường
 **Fact ([SRC-558](../../../Evidence/SRC-558.tsv), 2026-12-15, 11 truy vấn có kết quả, 20 kết quả đầu mỗi truy vấn, 213 video có số lượt xem):** trung vị 36.733 lượt, 79 video từ 100.000 lượt, 39 video dưới 1.000 lượt.
 
@@ -121,21 +141,106 @@ Chưa làm (U-3 sẽ phủ chính sách trẻ em).
 3. **D-222 chưa phủ nội dung lặp lại.** Định dạng "truyện ngủ" chỉ đọc lại một truyện, dùng ảnh tĩnh, rơi vào các ví dụ không đạt của SRC-560 nếu không có bình luận hay góc nhìn riêng. Góc nguồn gốc và so sánh các bản (SL-01) có sẵn "original commentary", an toàn hơn về chính sách so với truyện ngủ thuần (SL-02).
 4. **Quyết định pháp lý thuộc về owner:** YouTube khuyên hỏi luật sư khi không chắc; mức rủi ro chấp nhận được là việc của owner (chuyển Gate 2).
 ### DA-9 Sản xuất và chi phí
-Chưa làm.
+- **Công cụ đã có (Fact, theo hồ sơ dự án):** bộ công cụ video `vidkit` (D-067), gói giọng ElevenLabs đã mua (D-006), giọng tách theo câu cho mọi ngách (D-212). Hình: tranh cổ miền công cộng hoặc CC0 từ bộ sưu tập mở của bảo tàng theo D-014, D-047, D-113; mỗi tư liệu cụ thể cần xác minh và owner duyệt.
+- **Giờ mỗi video:** Unknown. Góc nguồn gốc cần đọc thêm tài liệu học thuật nên tốn công hơn kể lại thuần (Judgment). Quỹ giờ là 35 giờ mỗi tuần cho mọi kênh (C3), nên AMN-16 chỉ có thể là phần chia nhỏ khi vào De-risk (R-42, R-53). Đo bằng KPI-7 ở video thử.
+- **Chi phí hình:** chưa thử theo CR-22; chuyển De-risk.
+- **Kết luận:** không loại ngách; giờ và chi phí là phép đo De-risk (A50).
 ### DA-10 Hệ thống và phản chứng
-Chưa làm.
+**Ba câu hỏi bác bỏ:**
+1. **Video số 50 lấy nguyên liệu ở đâu?** Truyện thì đủ: *Metamorphoses* kể hơn 250 truyện (SRC-568) và *Nghìn lẻ một đêm* gồm nhiều tập (chưa đếm). Nhưng **kho góc "nguồn gốc bị tranh luận" nhỏ**: những truyện mồ côi như Aladdin, Ali Baba (SRC-562) chỉ là một số ít. Sau đó phải chuyển sang góc "so sánh các bản" rộng hơn (DS-10).
+2. **Khán giả có nhờn sau 3 video không?** Có nguy cơ nếu công thức không đổi (PSY-2 không ủng hộ "không bao giờ nhờn"); giảm bằng cách đổi góc mỗi video.
+3. **Biến số bị bỏ sót có thể giết ngách:** RPM khán giả Việt (SRC-571); nhãn "made for kids" tự khai (SRC-559); chính sách nội dung không xác thực đổi tên và siết từ 2025-07-15 (SRC-560); kênh audiobook lớn đã chiếm từ khóa (DA-7).
+
+**Ba bẫy hệ thống ([Failure-Traps](../../../Project-Management/Initiation-phase/Discover/Frameworks/Failure-Traps.md)):**
+- Đứt nguồn: thấp ở truyện, vừa ở góc nguồn gốc (kho nhỏ).
+- Nhờn cảm xúc: vừa nếu lặp một công thức.
+- Mất lợi thế bất đối xứng: **cao.** Mọi kênh AI đều kể lại được truyện miền công cộng; lợi thế chỉ có ở việc đọc nguồn học thuật tiếng Anh và đặt góc riêng (CR-33 🟡).
+
+**TR-1 đến TR-5 cho định dạng của ngách:**
+| Bẫy | Với AMN-16 | Cách phòng |
+| :--- | :--- | :--- |
+| TR-1 Lazy aggregation | Đọc lại bản dịch, ảnh tĩnh: SRC-560 gọi tên "readings of other materials" | Kịch bản và bình luận nguyên bản; góc riêng mỗi video |
+| TR-2 Template overlap | Công thức "X không có trong bản gốc" lặp lại | Đổi góc theo từng truyện; không dùng giọng và prompt mặc định phổ biến |
+| TR-3 Outlier emulation | Dựng video ngủ nhiều giờ để bắt chước kênh lớn | Giai đoạn 1 chỉ video 1 đến 3 phút (D-012) |
+| TR-4 Translation theft | Lấy bản dịch tiếng Việt hiện đại làm nguồn | Chỉ dùng bản cổ miền công cộng (DA-6) |
+| TR-5 Flatline panic | Lượt xem thấp ở tháng đầu (kênh mới cùng định dạng chỉ có vài trăm lượt, DS-2) | Cam kết một cụm video cố định theo Chiến lược kiểm chứng trước khi đổi |
 
 ## 5. Chấm theo Niche-Criteria
-Chưa chấm; mọi ô là ❔ cho tới khi mảng DA tương ứng có kết luận có nguồn.
+Chấm theo góc **SL-01** ở dạng video dọc 1 đến 3 phút (giai đoạn 1). Ô nhận định ghi rõ là nhận định. Tiêu chí định nghĩa ở [Niche-Criteria](../../../Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md).
+
+| Lớp | Tiêu chí | Mức | Mảng | Bằng chứng |
+| :-: | :--- | :-: | :--- | :--- |
+| 0 | CR-36 An toàn chính sách | 🟡 | DA-8 | SRC-559..561; không có ô "người lớn", D-222 giảm nhưng không bảo đảm; rập khuôn giảm nhờ góc nguồn gốc |
+| 0 | CR-35 Hình không cần dữ liệu khó | 🟡 | DA-9 | Nhận định; có quy trình tranh CC0 và miền công cộng (D-113), chưa xác minh bức nào cho chủ đề này |
+| 0 | CR-40 Remake, không copy | ✅ | DA-6, DA-8 | Nhận định theo thiết kế: nguồn cổ miền công cộng, lời kể nguyên bản (SRC-562..569) |
+| 0 | CR-42 Trọn chuyện trong video ngắn | 🟡 | DA-1 | Nhận định: truyện theo góc nguồn gốc kể trọn được trong 1 đến 3 phút; chưa thử |
+| 0 | CR-41 Owner kiểm chứng được nguồn | 🟡 | DA-6 | Owner đọc tiếng Việt và tiếng Anh; nguồn chính là bản dịch tiếng Anh (Lane, Burton, Brodeur, Garth); bản Pháp của Galland cần trợ lý đối chiếu |
+| 1 | CR-31 Cung đúng chủ đề còn trống | 🟡 | DA-7 | Góc nguồn gốc chưa có video trong mẫu 20 kết quả, nhưng mẫu nhỏ và chỉ xem tiêu đề |
+| 1 | CR-33 Lợi thế khó sao chép | 🟡 | DA-7, DA-10 | Nhận định: lợi thế là đọc nguồn học thuật tiếng Anh và đặt góc riêng; kênh AI khác kể lại truyện miền công cộng được |
+| 1 | CR-30 Chạm một nhu cầu có nguồn | 🟡 | DA-2 | ND-6 cho truyện ngủ (SRC-88, SRC-92); với góc nguồn gốc là nhận định (ND-1, thông tin) |
+| 1 | CR-43 Câu mở trong giây đầu | ✅ | DA-1, DA-2 | Nhận định: "Aladdin không có trong bản gốc" có nguồn (SRC-562, SRC-570); đo bằng KPI-1 sau khi đăng |
+| 1 | CR-32 Nhu cầu kế bên đã chứng minh | ✅ | DA-5, DA-7 | SRC-558: truy vấn kế bên có video trên 100.000 lượt (Aladdin: 7, Bắc Âu: 9, Sinbad: 5 trong 20 kết quả) |
+| 2 | CR-23 Kho nguồn đủ lớn | 🟡 | DA-6, DA-10 | Truyện nhiều (SRC-568); kho góc "nguồn gốc bị tranh luận" nhỏ (DS-10) |
+| 2 | CR-34 Quyền của nguồn | 🟡 | DA-6 | Nguồn cổ ở miền công cộng theo ngày mất (Judgment); chưa chọn bản số hóa, chưa kiểm hình |
+| 2 | CR-38 Doanh thu | ❔ | DA-5 | Chưa có số đo thật; chỉ báo của bên thứ ba cho thấy thấp ($0,136, SRC-571) |
+| 2 | CR-39 Lâu bền và giữ chân | ✅ | DA-1 | Nhận định: truyện miền công cộng không cũ; giữ chân chưa đo |
+| 2 | CR-37 Hợp một người, giọng AI | 🟡 | DA-9 | Nhận định: công cụ đã có; giờ mỗi video chưa đo |
+| 2 | CR-22 Chi phí hình mỗi video | ❔ | DA-9 | Chưa thử |
+| 2 | CR-44 Nhịp đăng của loạt thử | 🟡 | DA-9, DA-10 | Nhận định: kho truyện đủ, nhưng quỹ giờ dùng chung (C3) và kho góc nhỏ |
+| 2 | CR-24 Khoảng trống tiếng Anh theo mẫu | Không áp dụng | DA-7 | Ngách là tiếng Việt; thay bằng số đo tiếng Việt ở DA-7 |
+
+Không có ❌ ở lớp 0. Kết quả cơ bản: không bị loại, nhưng chưa có ô nào ở lớp 2 về tiền đạt.
 
 ## 6. Đối chiếu Clarify
-Chưa làm.
+| Mã Clarify | Với ngách này | Trạng thái |
+| :--- | :--- | :--- |
+| P1 (dòng tiền) | RPM khán giả Việt khoảng $0,136 mỗi 1.000 lượt xem (SRC-571); cần khoảng 735.000 lượt xem mỗi tháng cho $100 mỗi tháng. Đụng nỗi đau dòng tiền nếu chỉ có bản tiếng Việt | Mâu thuẫn, owner quyết ở Gate 2 (bản tiếng Anh) |
+| P2 (ngách, ngôn ngữ, đối tượng) | Ngách đã nêu; ngôn ngữ tiếng Việt, đối tượng người lớn (D-220, D-222) | Đã trả lời cho ngách này |
+| P3 (cơ chế tăng trưởng) | Chưa đo hành vi lướt và đề xuất cho video dọc 1 đến 3 phút | TODO → De-risk |
+| P4 (lý do xem hết) | Góc nguồn gốc cho một lý do (khoảng trống thông tin); bài học áp dụng được là giả định A6 | TODO → De-risk |
+| P5 (bằng chứng sớm) | Discover đã đo thị trường; cần video thử | TODO → De-risk |
+| O1, O5 | Kiếm tiền và chứng minh khán giả lặp lại: chưa có số đo; O1 yếu theo RPM | TODO → De-risk |
+| O2 | Quy trình bằng `vidkit`; giờ mỗi video chưa đo (KPI-7) | TODO → De-risk |
+| O3 | Ngách, ngôn ngữ, định dạng chọn bằng dữ liệu thật qua Discover này | Đã trả lời một phần; quyết ở Gate 2 |
+| O4 (bài học) | AX-6; A6 Open | TODO → De-risk |
+| G1 | Quyết định của owner (D-220, D-221) | Đã trả lời |
+| G2 | Tiếng Việt cho giai đoạn 1; bản tiếng Anh là hướng sau (D-220) | Mâu thuẫn một phần với P1, owner quyết |
+| G3 | Video dọc 1 đến 3 phút cho giai đoạn 1 (D-012); SL-01 kể trọn được (Judgment) | Đã trả lời, kiểm ở De-risk |
+| G4 | `vidkit`, ElevenLabs (DA-9) | Đã trả lời |
+| G5 | Nguồn: bản cổ miền công cộng (DA-6) | Đã trả lời; còn TODO chọn bản số hóa |
+| G6 | Doanh thu quảng cáo YouTube; RPM thấp (DA-5) | Đã trả lời bằng chỉ báo, đo thật ở De-risk |
+| G7 | Tín hiệu đề xuất cho video dọc chưa đo | TODO → De-risk |
+| G8 | YouTube Shorts và Facebook Reels (D-046) | Đã trả lời |
+| G9 | Ngưỡng KPI: chưa chốt | TODO → Plan |
+| C1 | Remake: nguồn cổ, lời kể mới; không dùng bản dịch tiếng Việt hiện đại (TR-4) | Đã trả lời |
+| C2 | Chưa chi; không cần chi cho Discover | Không đụng |
+| C3 | Quỹ 35 giờ mỗi tuần dùng chung; thêm ngách thứ năm vào De-risk làm căng (R-53) | Mâu thuẫn, owner quyết |
+| C5 | Nhãn trẻ em và nội dung không xác thực (DA-8) | Đã trả lời, có rủi ro R-48, R-49 |
+| C7 | Owner duyệt mọi tư liệu bên thứ ba, đăng, chi tiền | Giữ nguyên |
+| C8 | Kiếm tiền từ YouTube mở cho người sống ở Việt Nam; RPM theo khán giả (DA-5) | Đã trả lời |
+| A6, A8, A9 | A6 (bài học): làm yếu thêm vì chưa có bằng chứng; A8 (đăng nhiều nền tảng): không đụng; A9 (tín hiệu ngắn dự báo kiếm tiền): làm yếu theo RPM thấp | Open, kiểm ở De-risk |
+| AC1, AC3, AC4, AC5, AC6 | Đo ở De-risk: AC3 bằng KPI-7, AC6 bằng KPI-1 đến KPI-7 | TODO → De-risk |
+| R | Sáu rủi ro mới R-48 đến R-53 (§6a2) | Đã ghi |
 
 ## 6a. Giả định rủi ro nhất (vào sổ giả định)
-Chưa ghi vào sổ giả định; sẽ ghi khi [EPIC-048B](../../../../Tasks/epics/EPIC-048_discover-world-tales-vietnamese/incomplete/EPIC-048B_synthesis.md) chạy.
+| A | Giả định | Kiểm bằng |
+| :--- | :--- | :--- |
+| A45 | (Chính sách) Cách định vị người lớn của D-222 giữ các video của ngách ở "not made for kids" mà không bị ghi đè hay mất tính năng (SRC-559, SRC-561, R-48) | Bản ghi lý do khai nhãn từng video; theo dõi trạng thái trong YouTube Studio ở loạt thử đầu |
+| A46 | (Chính sách) Video theo góc nguồn gốc kèm bình luận nguyên bản qua được xét duyệt nội dung không xác thực và nội dung dùng lại (SRC-560, R-49) | Kết quả xét duyệt kiếm tiền của kênh; so một video "truyện ngủ" thuần nếu có |
+| A47 | (Tiền) RPM thật của khán giả Việt cho nội dung này không thấp hơn nhiều so với $0,136 mỗi 1.000 lượt xem (SRC-571, R-50, A9) | YouTube Studio thật khi đủ ngưỡng; so với số của nhà cung cấp |
+| A48 | (Nhu cầu) Video góc nguồn gốc đạt KPI-1 và KPI-2 theo trung vị của loạt thử, dù video gần nhất trong mẫu chỉ có 1.059 lượt (R-51) | KPI-1 đến KPI-6 trên Shorts và Facebook Reels |
+| A49 | (Nguồn, quyền) Bản số hóa cụ thể của Galland, Lane, Burton, Golding, Garth, *Prose Edda* và tranh minh họa có giấy phép dùng được (R-52) | Đọc giấy phép của từng bản và từng hình; owner duyệt (C7, D-113) |
+| A50 | (Sản xuất) Một video SL-01 làm xong trong phần giờ phân bổ bền vững của owner từ 35 giờ mỗi tuần (R-53, KPI-7) | Bấm giờ ở video thử |
 
 ## 6a2. Rủi ro (ghi ở Approach §7)
-Chưa ghi.
+| R | Rủi ro của ngách | Cách xử lý |
+| :--- | :--- | :--- |
+| R-48 | Nếu YouTube hoặc FTC coi cổ tích là nhắm trẻ em dù định vị người lớn (SRC-559, SRC-561), video bị gắn nhãn, mất tính năng và bị đề xuất cạnh video trẻ em | D-222: không dấu hiệu thiếu nhi; bản ghi lý do khai nhãn từng video; owner quyết mức chấp nhận rủi ro pháp lý |
+| R-49 | Nếu video là đọc lại truyện kèm ảnh tĩnh hoặc theo khuôn lặp lại, bị coi là nội dung không xác thực hoặc dùng lại, kênh không bật được kiếm tiền (SRC-560) | Góc và bình luận nguyên bản mỗi video; ưu tiên SL-01 hơn truyện ngủ thuần |
+| R-50 | Nếu chỉ có khán giả Việt, RPM khoảng $0,136 mỗi 1.000 lượt xem (SRC-571) khiến doanh thu quá thấp | Đo RPM thật; owner cân nhắc bản tiếng Anh ở Gate 2 |
+| R-51 | Nếu mảng đông và kênh mới cùng định dạng chỉ có vài trăm lượt xem (SRC-558), nhu cầu của góc nguồn gốc không đủ | Loạt thử có điểm dừng theo Chiến lược kiểm chứng; không đổi chủ đề hoảng loạn (TR-5) |
+| R-52 | Nếu dùng bản số hóa, bản dịch hiện đại hoặc hình có giấy phép không rõ, vướng bản quyền (TR-4, C1) | Chỉ dùng bản cổ; đọc giấy phép từng bản và hình; owner duyệt |
+| R-53 | Nếu AMN-16 vào De-risk song song bốn ngách khác, vượt quỹ 35 giờ mỗi tuần (C3, R-42) | Chỉ vào De-risk khi có chỗ trong trần 4 ngách (D-221) |
 
 ## 6b. Discover findings (AMN-16 DS)
 | ID | Phát hiện | Ảnh hưởng | Chứng minh bằng |
@@ -147,14 +252,25 @@ Chưa ghi.
 | DS-5 | Nhãn "made for kids" do chủ kênh tự khai và chịu trách nhiệm; không có ô "người lớn"; D-222 đúng hướng nhưng chưa bảo đảm | Rủi ro chính sách, cần lý do khai từng video | SRC-559, SRC-561 |
 | DS-7 | Nguồn tư liệu chính (Galland, Lane, Burton, Golding, Garth, Prose Edda) đủ cũ để ở miền công cộng theo ngày mất của tác giả; việc cần làm là chọn bản số hóa cụ thể và tránh bản dịch tiếng Việt hiện đại | Nguồn và quyền (DA-6) | SRC-563..569 |
 | DS-8 | Câu chuyện "Aladdin không có trong bản gốc, người kể là Hanna Diyab" có ít nhất hai nguồn độc lập đã đọc; vài chi tiết (tác giả thật của Diyab, năm in) còn tranh luận | Chủ đề đầu tiên khả thi về nguồn | SRC-562, SRC-570 |
+| DS-10 | Kho góc "nguồn gốc bị tranh luận" nhỏ (vài truyện mồ côi như Aladdin, Ali Baba), nên video số 50 phải dùng góc rộng hơn "so sánh các bản" | Lượng video có thể làm theo SL-01 (CR-23, CR-44) | SRC-562, SRC-568 |
+| DS-11 | Nhãn trẻ em có thể làm mất tính năng; danh sách tính năng chưa đọc | Doanh thu (CR-38) | SRC-561 |
 | DS-9 | RPM của khán giả Việt chỉ khoảng $0,136 mỗi 1.000 lượt xem (mẫu một nhà cung cấp), thấp hơn 86% trung bình thế giới; cần khoảng 735.000 lượt xem mỗi tháng cho $100 mỗi tháng | Tiền (Clarify C8), cân nhắc thêm bản tiếng Anh | SRC-571, SRC-572, SRC-573 |
 | DS-6 | "Truyện ngủ" thuần (đọc lại, ảnh tĩnh) có nguy cơ bị coi là nội dung lặp lại hoặc dùng lại; góc nguồn gốc kèm bình luận an toàn hơn | Chọn SL-01 trước SL-02 | SRC-560 |
 
 ## 7. Chuyển De-risk
-Chưa liệt kê; chỉ gồm những gì chỉ đo được trên video thật, ghi khi tổng hợp.
+| Câu hỏi | Vì sao không trả lời được ở Discover | Đo bằng |
+| :--- | :--- | :--- |
+| Góc nguồn gốc có giữ người xem Shorts và Reels không (A48) | Chỉ video thật cho hành vi người xem | KPI-1 đến KPI-6 |
+| Nhãn trẻ em và nội dung không xác thực có xảy ra không (A45, A46) | Chính sách áp theo từng video và kênh | Trạng thái trong YouTube Studio; bản ghi lý do khai nhãn |
+| RPM thật của khán giả Việt (A47) | Chỉ có trong YouTube Studio của kênh đã bật kiếm tiền | RPM thật |
+| Giờ mỗi video (A50) | Đo trên một video | KPI-7 |
+| Bản số hóa và hình có giấy phép dùng được (A49) | Cần chọn bản và hình cụ thể | Đọc giấy phép; owner duyệt |
 
 ## 8. Conclusion and Gate 2
-Chưa có. Owner duyệt Gate 2 của AMN-16 sau EPIC-048B.
+- **Kết luận:** AMN-16 không bị loại ở lớp 0 (không có ❌). Điểm mạnh là nguồn tư liệu miền công cộng, câu chuyện Aladdin có nguồn và một khoảng trống góc nguồn gốc. Điểm yếu lớn nhất là tiền: RPM của khán giả Việt chỉ khoảng $0,136 mỗi 1.000 lượt xem (chỉ báo của một nhà cung cấp, chưa phải số đo thật). Rủi ro chính sách (nhãn trẻ em, nội dung không xác thực) giảm được nhưng không loại hết, và thị trường đông với kênh mới cùng định dạng có lượt rất thấp.
+- **Đề xuất cho owner:** Gate 2 **PASS có điều kiện cho De-risk hẹp**, chỉ khi một trong bốn ngách đang chạy rời trần (D-221) hoặc owner chọn cách khác. Phạm vi De-risk hẹp: góc SL-01, video dọc 1 đến 3 phút bằng tiếng Việt, một cụm nhỏ (vài video), đo KPI-1 đến KPI-7, ghi bản ghi lý do khai nhãn, và bấm giờ. Chưa làm "truyện ngủ" nhiều giờ.
+- **Quyết định cần owner:** (1) Có đưa bản tiếng Anh vào phạm vi không: RPM Mỹ $4,08 so với Việt Nam $0,136 (SRC-573, SRC-571, cùng nhà cung cấp, chưa đo cho nội dung này) là chỗ duy nhất thay đổi bức tranh tiền; (2) chấp nhận mức rủi ro pháp lý của nhãn trẻ em (YouTube khuyên hỏi luật sư khi không chắc); (3) cách nhường chỗ trong trần 4 ngách.
+- **Owner duyệt:** Gate 2 của AMN-16.
 
 ## Sources
 - **SRC-571:** Dynamoi, "Vietnam YouTube RPM (2026)" ([bản lưu](../../../Evidence/SRC-571.txt)); **SRC-572:** YouTube Help, "Understand ad revenue analytics" ([bản lưu](../../../Evidence/SRC-572.txt)); **SRC-573:** Dynamoi, "United States YouTube RPM (2026)" ([bản lưu](../../../Evidence/SRC-573.txt)); đọc 2026-12-15.
