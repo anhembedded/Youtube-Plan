@@ -1,7 +1,6 @@
 # Ali Baba — tổng hợp sản xuất (bản web, 2026-12-16)
 
 ## Trạng thái
-- **Cập nhật 2026-12-16:** bản dựng mới nhất có 80 cảnh, đối thoại dài, dài 707 giây; xem [Script-80-canh-doi-thoai](Script-80-canh-doi-thoai.md), [Ho-so-ban-quyen](Ho-so-ban-quyen.md) và [Pilot-Brief](Pilot-Brief.md). Các số 72 cảnh và 10:08 dưới đây là của bản trước.
 - Video dựng trên web Muse: 72 cảnh cắt từ 9 tờ ghép (mỗi tờ 8 cảnh, 2 cột × 4 hàng, theo `Docs/Resources/Images/README.md`), dài 10:08, 1280×720, 30fps.
 - Ngoài EPIC-049 De-risk Shorts; đo riêng, không trộn KPI cụm Shorts.
 
@@ -34,3 +33,6 @@ Lưu ý còn mở: chi tiết "cân" theo bản kể phổ biến (Galland gốc
 ## Việc còn lại cho owner
 - Nghe/xem bản cuối, quyết định giọng nhân bản local thay giọng web nếu muốn.
 - Chọn kênh đăng AMN-16, viết lý do "not made for kids", đăng Private kiểm tra nhãn trước khi Public.
+
+## Bài học âm lượng nhạc (2026-12-16)
+Nhạc nền tự chế ở mức khoảng 12% nhưng khi trộn tự động bị hạ thêm một nửa, đo thực tế nhỏ hơn giọng đọc khoảng 15dB nên gần như không nghe thấy. Cách đúng: trộn không tự động hạ âm lượng, nâng nhạc gấp khoảng 3 lần so với bản chìm, đo lại bằng volumedetect/loudnorm trước khi gửi; nhạc vẫn nằm dưới giọng đọc, đoạn cao trào nổi hơn. Quy chuẩn: nhạc khoảng 10–15% cảm nhận thực tế, kiểm tra bằng tai và số đo, không chỉ theo phần trăm đặt trong lệnh trộn.
