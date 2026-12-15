@@ -40,8 +40,10 @@ Nguồn duy nhất: [Sổ ngách](../Niches/README.md) (thư mục, epic, trạn
 | 2026-11-26 | Mở Discover mỏng AMN-14 (*Everything Explained* / *Kỹ sư chơi ghita*) dưới ngoại lệ tạm thời 3 ngách; tiếng Việt; `16:9` + Shorts phễu | [D-157](../Decisions/D-157_open-amn14-everything-explained-discover.md) |
 | 2026-11-26 | Duyệt Gate 2 AMN-14 (`ConMeoBietBoi`) vào De-risk dưới ngoại lệ tạm thời 3 ngách ở De-risk; mở tập thử `TOPIC-09` (*chạy rô-đai xe mới*) | [D-158](../Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md) |
 | 2026-11-27 | Chốt chiến lược biên tập 2 chế độ + Cụm `Know → Understand → Apply` linh hoạt cho `AMN-14` (`Cấp 3` standalone `16:9` từng mẫu xe, `Shorts` là định dạng phân phối); làm lại Pilot 01 `Cấp 1`; cập nhật `C3` lên tổng `35 giờ/tuần` toàn bộ các kênh | [D-170](../Decisions/D-170_amn14-two-mode-editorial-and-know-understand-apply-clusters.md) |
+| 2026-12-15 | Mở Discover mỏng `AMN-16` (cổ tích và thần thoại thế giới kể bằng tiếng Việt) theo ngoại lệ tạm thời chỉ cho Discover; trần 4 ngách ở De-risk giữ nguyên | [D-220](../Decisions/D-220_accept-pro022-amn16-world-tales-vietnamese.md), [D-221](../Decisions/D-221_amn16-discover-only-cap-exception.md) |
 | 2026-12-02 | Mở ngách ứng viên `AMN-15` (Hệ thống học tiếng Anh tự nhiên & lặp lại ngắt quãng) vào Discover mỏng và tăng trần số ngách active cùng lúc lên `+1` (`4` ngách: `AMN-8`, `AMN-13`, `AMN-14` ở De-risk + `AMN-15` ở Discover) | [D-202](../Decisions/D-202_open-amn15-english-learning-discover-and-raise-wip-cap.md) |
 | 2026-12-02 | Duyệt Gate 2 `AMN-15` (`OPT-A`: vào De-risk hẹp theo góc `SL-04` người lớn/SV, bỏ mũi nhọn SGK THPT; bước 1 chỉ `1` spike giọng AI `S-1` + `1` tập Pilot đo `KPI-7`) | [D-204](../Decisions/D-204_amn15-gate2-pass-sl04-narrow-derisk.md) |
+| 2026-12-15 | Duyệt Gate 2 `AMN-16` vào De-risk hẹp (có bản tiếng Anh), tạm dừng `AMN-8` để giữ trần 4; thử trước, đổi hình thức nếu không ổn | [D-223](../Decisions/D-223_amn16-gate2-pass-narrow-derisk-pause-amn8.md) |
 
 ## 4. Checklist đổi hướng
 Khi một quyết định bỏ hay đổi một ngách, một định dạng, một nền tảng hoặc đường kiếm tiền, cùng một lần sửa phải:

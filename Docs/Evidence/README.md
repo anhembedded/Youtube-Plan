@@ -176,3 +176,22 @@ Quan sát khi lưu: tiêu đề hiện tại của SRC-6 là "Disclosing use of 
 | SRC-375 | spokesman.com (AP, McNamara gặp Giáp 1995) | 200 | .txt (tóm tắt, đọc 2026-11-13) | — |
 | SRC-376 | archives.gov/milestone-documents/tonkin-gulf-resolution | 200 | .txt (tóm tắt, đọc 2026-11-13) | — |
 | SRC-544 | https://www.youtube.com/results (`hl=vi&gl=VN`, `13` truy vấn học tiếng Anh & `Global Success`, đo `2026-12-02`) | 200 | .tsv (`124` kết quả trang đầu) | — |
+| SRC-558 | https://www.youtube.com/results (`hl=en&gl=US`, `12` truy vấn tiếng Việt cho AMN-16, đo `2026-12-15`) | 200 | .tsv (`215` kết quả, 1 truy vấn trả `0`) | — |
+| SRC-559 | support.google.com/youtube/answer/9528076 | 200 | .txt (trích tự động, đọc 2026-12-15) | — |
+| SRC-560 | support.google.com/youtube/answer/1311392 | 200 | .txt (trích tự động, đọc 2026-12-15) | — |
+| SRC-561 | support.google.com/youtube/answer/9684541 | 200 | .txt (trích tự động, đọc 2026-12-15) | — |
+| SRC-562 đến SRC-569 | en.wikipedia.org (`action=raw`): Aladdin, Les_Mille_et_Une_Nuits, Antoine_Galland, Edward_William_Lane, Richard_Francis_Burton, Prose_Edda, Metamorphoses, Lĩnh_Nam_chích_quái | 200 | .txt (wikitext, đọc 2026-12-15) | — |
+| SRC-570 | time.com/5592303/aladdin-true-history/ | 200 | .txt (trích tự động, đọc 2026-12-15) | — |
+| SRC-571 | dynamoi.com/data/youtube-adsense-rpm/vn | 200 | .txt (trích tự động, đọc 2026-12-15) | — |
+| SRC-572 | support.google.com/youtube/answer/9314357 | 200 | .txt (trích tự động, đọc 2026-12-15) | — |
+| SRC-573 | dynamoi.com/data/youtube-adsense-rpm/us | 200 | .txt (trích tự động, đọc 2026-12-15) | — |
+| SRC-574 | gutenberg.org/ebooks/128 (pg128.txt) | 200 | .txt (trích tự động, đọc 2026-12-15) | — |
+| SRC-575 | archive.org/details/lesmilleetunenui05galluoft | 200 | .txt (trích tự động, đọc 2026-12-15) | — |
+| SRC-576 | fr.wikisource.org (API) | 200 | .txt (trích tự động, đọc 2026-12-15) | — |
+| SRC-577 | commons.wikimedia.org (API) | 200 | .txt (trích tự động, đọc 2026-12-15) | — |
+| SRC-578 | gutenberg.org/policy/permission.html | 200 | .txt (trích tự động, đọc 2026-12-15) | — |
+| SRC-579 | commons.wikimedia.org (API) | 200 | .txt (đọc 2026-12-15) | — |
+| SRC-580 | archive.org (advancedsearch, OCR) | 200 | .txt (đọc 2026-12-15) | — |
+| SRC-581 | api.europeana.eu (API) | 200 | .txt (đọc 2026-12-15) | — |
+| SRC-582 | collectionapi.metmuseum.org | 200 | .txt (đọc 2026-12-15) | — |
+| SRC-583 | openaccess-api.clevelandart.org | 200 | .txt (đọc 2026-12-15) | — |
