@@ -12,6 +12,8 @@ Sổ đăng ký chung: [Docs/README.md §7](../../README.md#7-source-register).
 | SRC-576 | Wikisource tiếng Pháp, *Histoire d’Aladdin* (bản 1806, tập V) ([bản lưu](../../Evidence/SRC-576.txt)) | Bản số hóa, chỉ khung chỉ mục | 2026-12-15 |
 | SRC-577 | Wikimedia Commons, hình Ford trong Lang (Longman 1898), trang 297 và 303 ([bản lưu](../../Evidence/SRC-577.txt)) | Giấy phép hình: Public domain (Ford mất 1941) | 2026-12-15 |
 | SRC-578 | Project Gutenberg, 'Permission How-To' ([bản lưu](../../Evidence/SRC-578.txt)) | Chính sách quyền dùng; nhãn hiệu tên Project Gutenberg | 2026-12-15 |
+| SRC-579 | Wikimedia Commons, giấy phép bốn hình ứng viên (bản thảo Galland, Coster 1714, Paul Lucas 1704, Gérôme 1869) ([bản lưu](../../Evidence/SRC-579.txt)) | Giấy phép hình | 2026-12-15 |
+| SRC-580 | Internet Archive, tìm ấn bản Galland 1704 đến 1730 và kiểm OCR ([bản lưu](../../Evidence/SRC-580.txt)) | Kết quả tìm kiếm | 2026-12-15 |
 | SRC-562 đến SRC-569 | Wikipedia (wikitext qua `action=raw`): Aladdin, Les Mille et Une Nuits, Antoine Galland, Edward William Lane, Richard Francis Burton, Prose Edda, Metamorphoses, Lĩnh Nam chích quái; bản lưu `Docs/Evidence/SRC-562.txt` đến `SRC-569.txt` | Bách khoa, thứ cấp | 2026-12-15 |
 | SRC-570 | Time, "Aladdin's True History" ([bản lưu](../../Evidence/SRC-570.txt)) | Báo chí, thứ cấp | 2026-12-15 |
 | SRC-559 | YouTube Help, "Determining if your content is made for kids" ([bản lưu](../../Evidence/SRC-559.txt)) | Chính sách YouTube | 2026-12-15 |

@@ -1,0 +1,19 @@
+Wikimedia Commons (API), giấy phép và mô tả của bốn hình ứng viên cho video Aladdin và Hanna Diyab. Đọc 2026-12-15. https://commons.wikimedia.org/
+Tệp: Arabian nights manuscript.jpg; David-Coster-Mille-et-Une-Nuit.jpg; 1704 Voyage du sieur Paul Lucas au Levant, Ier volume.JPG; A Strolling Merchant, by Jean-Léon Gérôme 2.png
+
+## File:1704, Voyage du sieur Paul Lucas au Levant, Ier volume chez Guillaume Vandive.JPG
+ license: Public domain | artist: scannage personnel | date: 1704 | desc: Page de titre du premier volume de Voyage du Sieur Paul Lucas au Levant, chez Guillaume Vandive à Paris. | credit: livre | 515 x 910
+ perm: |Permission=
+ cats: ['Guillaume Vandive', '1704 books']
+## File:A Strolling Merchant, by Jean-Léon Gérôme 2.png
+ license: Public domain | artist: Jean-Léon Gérôme | date: 1869 | desc: A Strolling Merchant, by Jean-Léon Gérôme | credit: internet | 870 x 1264
+ perm: -
+ cats: ['Orientalist paintings by Jean-Léon Gérôme']
+## File:Arabian nights manuscript.jpg
+ license: Public domain | artist: Unknown authorUnknown author | date: AD 1450-1593 | desc: Two pages from the Galland Manuscript containing stories that later appeared in Galland's The Thousand and One Nights. Written sometime between AD 1450[1] and 1593[2] and now in the collection of the Bibliotheque Nationale in Paris [1] | credit: https://expositions.bnf.fr/livrarab/gros_plan/mille/mille_2.htm | 600 x 427
+ perm: -
+ cats: ['Arabian Nights manuscript', 'Arabic-language manuscripts']
+## File:David-Coster-Mille-et-Une-Nuit.jpg
+ license: Public domain | artist: David Coster (1686-1752) | date: 2011-11-23 | desc: Illustration from The Arabian Nights by Dutch artist David Coster: Shahrazad tells her story to Shahryar, while her sister Dunyazad is listening. Plus other stories in the smaller frames, like "The ebony horse" and "The fisherman and the jinn". | credit: Antoine Galland - Les Mille et Une Nuit, Contes Arabes, Vol. 2, Chez Pierre Husson, The Hague, 1714 | 467 x 888
+ perm: -
+ cats: ['Shahryār', 'Scheherazade', 'Ebony horse', 'Genies of the Arabian Nights', 'Genies in art', 'Illustrations to the Arabian Nights']

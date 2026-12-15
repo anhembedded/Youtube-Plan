@@ -22,7 +22,7 @@ Giả định `A49`: bản số hóa của Galland, Lane và tranh minh họa c�
 - [ ] 3. `check_docs.py` đạt 0 lỗi.
 
 ## Resume
-- **Last verified:** 2026-12-15: bảng nguồn và hình ở [Source-Rights](../../../../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Research/Aladdin-Source-Rights.md), `SRC-574..578`. Galland 1806 tập 5 (Internet Archive) và hai hình Ford (Commons, PD) có giấy phép đã đọc; Lang 1898 là tuyển tập thiếu nhi, không làm nguồn chính; chưa tìm được văn bản của Diyab.
-- **Unchecked criteria:** 2 (hình: chưa chọn hình, chưa xem hai hình Ford); 3 (`check_docs.py` sau khi đóng).
-- **Blocker:** không. Cần owner xem hai hình Ford (trang 297 và 303) và cho biết có dùng phong cách này không, vì có thể gợi sách thiếu nhi (`R-48`).
-- **Next action:** tìm bản số hóa tập 9 và 10 của ấn bản Galland đầu; tìm hình ngoài Ford có giấy phép đã đọc; cập nhật `A49` ở `Docs/README.md` §6 khi đóng.
+- **Last verified:** 2026-12-15 (lần 2: tìm hình thay thế, `SRC-579..580`): thêm bản thảo Galland, Coster 1714, Paul Lucas 1704, Gérôme 1869 (Commons, PD, độ phân giải thấp, chưa xem hình); ba tập Husson trên Internet Archive không có Aladdin. Lần 1: bảng nguồn và hình ở [Source-Rights](../../../../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Research/Aladdin-Source-Rights.md), `SRC-574..578`. Galland 1806 tập 5 (Internet Archive) và hai hình Ford (Commons, PD) có giấy phép đã đọc; Lang 1898 là tuyển tập thiếu nhi, không làm nguồn chính; chưa tìm được văn bản của Diyab.
+- **Unchecked criteria:** 2 (chưa xem hình nào, độ phân giải thấp, chưa chọn hình cuối); 3 (`check_docs.py` sau khi đóng).
+- **Blocker:** không. Cần owner xem các hình ứng viên (Ford 297 và 303, bản thảo Galland, Coster, Lucas, Gérôme) và chọn hướng hình.
+- **Next action:** thử Gallica (BnF) cho ấn bản Galland đầu và hình độ phân giải cao hơn; đọc điều khoản dùng ảnh của BnF; cập nhật `A49` ở `Docs/README.md` §6 khi đóng.

@@ -1,0 +1,9 @@
+Internet Archive, tìm kiếm ấn bản Galland in 1704 đến 1730 (advancedsearch, đọc 2026-12-15), và kiểm văn bản OCR của ba tập tìm được.
+
+{"date": "1714-01-01T00:00:00Z", "identifier": "lesmilleetunenu06gallgoog", "title": "les mille et une nuit, contes arabes."}
+{"date": "1714-01-01T00:00:00Z", "identifier": "lesmilleetunenu08gallgoog", "publisher": "Husson", "title": "Les mille et une nuit,: contes arabes."}
+{"date": "1728-01-01T00:00:00Z", "identifier": "lesmilleetunenu09gallgoog", "publisher": "Husson", "title": "Les mille et une nuit,: contes arabes"}
+lesmilleetunenu06gallgoog: 265355 ký tự OCR; số lần 'Aladdin' hoặc 'Aladin': 0
+lesmilleetunenu08gallgoog: 247296 ký tự OCR; số lần 'Aladdin' hoặc 'Aladin': 0
+lesmilleetunenu09gallgoog: 257567 ký tự OCR; số lần 'Aladdin' hoặc 'Aladin': 0
+Kết luận: ba tập (1714, 1714, 1728, nhà Husson, La Haye) không chứa truyện Aladdin trong văn bản OCR; chưa tìm thấy tập đầu có Aladdin ở Internet Archive.
