@@ -3,7 +3,7 @@
   "project": "VP-035",
   "name": "aladdin-hanna-diyab-2026",
   "lang": "vi",
-  "built_at": "2026-12-15T15:59:37Z",
+  "built_at": "2026-12-15T16:40:39Z",
   "inputs": {
     "script": {
       "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/produce/VP-035_vi/timeline.json",
@@ -165,7 +165,7 @@
     "duration_s": 88.1,
     "integrated_lufs": -13.9,
     "true_peak_db": -2.2,
-    "sha256_12": "6e0c6fff83a5",
+    "sha256_12": "4ddc8afd2819",
     "container": "matroska,webm",
     "subtitle": {
       "speech": true,
