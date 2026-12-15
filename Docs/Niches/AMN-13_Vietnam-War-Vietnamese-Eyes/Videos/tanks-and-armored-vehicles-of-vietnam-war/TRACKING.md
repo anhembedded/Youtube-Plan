@@ -4,7 +4,7 @@
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War (`Track EN`)
 - **Series:** `EP-06` / `10` — [Series 10 Video Thử nghiệm (`D-215`)](../../topic-pool/Topic-Pool.md) · Trụ cột: **01 · Military Encyclopedia** · Thời lượng thử tham khảo: `8–12 phút` *(ước lượng Tầng 1 `~10–14 phút`, không phải quota cứng theo `D-163`)*
 - **Ngày khởi tạo:** 2026-12-12
-- **Trạng thái tổng thể:** 🟡 QG-1 CONDITIONAL PASS (`v1.1`) — Đã cập nhật hướng *Machines with Character (Entertainment-led)* theo Owner, sẵn sàng mở Tầng 2 (`build-evidence-ledger`) trong worktree `wip/amn13-ep06`
+- **Trạng thái tổng thể:** 🟢 QG-2 PASS (`v1.0`) — Hoàn tất Sổ Bằng chứng & Nguồn (`02_SOURCE_DOSSIER.md`, `11` nguồn văn bản cục bộ `SRC-562/578/620..629`, `23` ảnh sạch `VA-01..23`, `11` clip `VF-01..11` theo `D-216`, `Story Opportunity Ledger` & `3` outline), đóng `3/3` điều kiện `QG-1 v1.1`; sẵn sàng mở **Tầng 3 (`design-director-blueprint` / `HG-1`)** trong worktree `wip/amn13-ep06`
 
 ---
 
@@ -14,7 +14,7 @@
 | :---: | :--- | :--- | :---: | :---: | :---: | :--- |
 | **QG-0** | Đề tài & Bản sắc Ngách | [`Topic-Pool.md`](../../topic-pool/Topic-Pool.md) | Owner / Biên tập | 🟢 PASS | 2026-12-12 | Tập #06 trong series 10 video (D-215) ([D-215](../../../../Decisions/D-215_amn13-four-pillars-entertainment-philosophy-and-10-video-test-series.md)) |
 | **QG-1** | Định hướng Biên tập | [`01_EDITORIAL_DIRECTION.md`](01_EDITORIAL_DIRECTION.md) | Biên tập (`set-editorial-direction`) | 🟡 CONDITIONAL PASS | 2026-12-15 | `v1.1` (*Machines with Character*, `Entertainment-first`, `DUAL-SPLIT`); `3` điều kiện Tầng 2 (nguồn VN/`USMC`, `D-216` footage/ảnh, `Story Opportunity Ledger` §6.1 + `2–3` outline cạnh tranh) |
-| **QG-2** | Sổ Bằng chứng & Nguồn | [`02_SOURCE_DOSSIER.md`](02_SOURCE_DOSSIER.md) | Nghiên cứu (`build-evidence-ledger`) | ⚪ Pending | — | Mở tiếp theo theo `Research Handoff Contract` (`01` §6) |
+| **QG-2** | Sổ Bằng chứng & Nguồn | [`02_SOURCE_DOSSIER.md`](02_SOURCE_DOSSIER.md) | Nghiên cứu (`build-evidence-ledger`) | 🟢 PASS | 2026-12-15 | Đóng `3/3` điều kiện `QG-1 v1.1`: `SRC-620..631` cục bộ (`USMC`, `CIA NPIC`, `Nhân Dân`, `Thanh Niên`, `BTLSQG`), `24` `F-nn`, `4` `I-nn`, `23` ảnh `VA-01..23`, `11` clip `VF-01..11` (`D-216`), `Story Opportunity Ledger`, `3` outline (`A/B/C`), `PACKAGING-EVIDENCE-COMPATIBLE` & `Market Note` |
 
 ---
 
@@ -53,3 +53,4 @@
 | 2026-12-12 | Chung | Khởi tạo thư mục tập `EP-06` qua `init_video.py` theo `D-215` | 0 | Trợ lý | Khung thư mục V3 (`long/en`, `short/en`) |
 | 2026-12-15 | Chung | Tầng 1 (`set-editorial-direction`): khảo sát sơ bộ `SRC-562`/`578`, API Commons/Archive.org, benchmark YouTube và soạn `01_EDITORIAL_DIRECTION.md v1.0` | 0 | Trợ lý | `01_EDITORIAL_DIRECTION.md` (`🟡 CONDITIONAL PASS QG-1`), `DECISIONS.md` (`VD-02`), `TRACKING.md` |
 | 2026-12-15 | Chung | Tầng 1 (`v1.1`): tích hợp định hướng *Machines with Character* & *Entertainment Contract* của Owner, đồng bộ `D-215..D-218` | 0 | Trợ lý | `01_EDITORIAL_DIRECTION.md v1.1` (`🟡 CONDITIONAL PASS QG-1`), `DECISIONS.md` (`VD-03`), `TRACKING.md` |
+| 2026-12-15 | Chung | Tầng 2 (`build-evidence-ledger`): tải & đọc toàn văn `SRC-620..629` (`USMC`/`CIA`/báo chí & bảo tàng VN), tải kiểm `23` ảnh `VA-01..23`, cắt kiểm mắt `11` clip `VF-01..11` (`D-216`), phân hạng `F/I/H/U` + `Story Opportunity Ledger` + `3` outline | 0 | Trợ lý | [`02_SOURCE_DOSSIER.md`](02_SOURCE_DOSSIER.md) (`🟢 QG-2 PASS`), [`sources/README.md`](sources/README.md), [`assets/MANIFEST.md`](assets/MANIFEST.md), `DECISIONS.md` (`VD-04`), `TRACKING.md` |
