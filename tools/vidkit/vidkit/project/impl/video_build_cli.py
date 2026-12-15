@@ -132,7 +132,7 @@ def compose_video(project, pack, accel: str = "auto", quality: str = "sample", m
     if not project.timeline:
         raise VidkitError(f"the project {project.folder} has no `timeline.json`: the `scenes.json` path was removed (D-213)", file=str(project.folder / "project.json"),
                           fix="write `inputs.timeline` in project.json and build from a timeline (docs/TUTORIAL.md §5c); the last version that built `scenes.json` is commit f1d9635")
-    built = timeline_builder(scenes, audio_planner or planner, pack, dry).build(project)
+    built = timeline_builder(scenes, audio_planner or planner, pack, dry, portrait=getattr(project, "height", 0) > getattr(project, "width", 0)).build(project)
     return replace(built, motion_cache=cache), ctx, RuleLinter(lint_rules(pack, ctx, built.origins, built.motion_texts))
 
 

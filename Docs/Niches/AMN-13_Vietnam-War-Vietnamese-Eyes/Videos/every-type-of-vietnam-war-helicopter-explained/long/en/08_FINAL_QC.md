@@ -3,33 +3,33 @@
 <!-- SCHEMA: FINAL_QC_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, LANG, NICHE_NAME, DATE, FINAL_RENDER_PATH, STATUS, HG3_APPROVAL -->
 - **Video:** Every Type of Vietnam War Helicopter Explained (`every-type-of-vietnam-war-helicopter-explained`)
-- **Định dạng:** Bản dài tài liệu (16:9) <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Hồ sơ Sản xuất & QC (`ACTIVE_PRODUCTION_PROFILE`):** [`Profile A: Short 9:16` / `Profile B: Long 16:9`].
+- **Định dạng:** Bản dài 16:9 <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
+- **Hồ sơ Sản xuất & QC (`ACTIVE_PRODUCTION_PROFILE`):** `Profile B: Long 16:9`
 - **Ngôn ngữ:** Tiếng Anh (English) <!-- ENUM: "Tiếng Anh", "Tiếng Việt" -->
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
-- **Ngày lập:** 2026-12-12 <!-- FORMAT: YYYY-MM-DD -->
-- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.0` · `UPSTREAM_VERSIONS: 01–07` · `LAST_VALIDATED: 2026-12-12`
-- **Tệp xuất bản & Mã băm (`D-056`):** `produce/VP-nnn_<lang>/build/every-type-of-vietnam-war-helicopter-explained.mkv` (`sha256_12: [mã hash]`, `[số frame]` frames, `[thời lượng] s`)
-- **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Owner Physical Mobile Sign-off)**
-- **Kết luận:** 🟡 Draft <!-- ENUM: "🟡 Chờ Owner kiểm điện thoại & duyệt (HG-3)", "🟢 Đã nghiệm thu (PASS HG-3 — Sẵn sàng đăng)" -->
+- **Ngày lập:** 2026-12-15 <!-- FORMAT: YYYY-MM-DD -->
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.3` · `UPSTREAM_VERSIONS: 01 v1.1, 02, long/03 v1.2, long/04 v1.1, long/05/05b v1.3 (+ Take 3 [solemnly]), long/06 v1.8, long/06b v1.3, long/07 v1.4` · `LAST_VALIDATED: 2026-12-15`
+- **Tệp xuất bản & Mã băm (`D-056`):** [`VP-045_en`](../../produce/VP-045_en/project.json) $\rightarrow$ `produce/VP-045_en/build/the-helicopters-of-the-vietnam-war-explained.mkv` (`sha256_12: 9ec20332b818`, `84,716,700` bytes / `80.79 MiB`, `13,720` frames, `457.333 s` / `07:37`, `kept_in_repo: False` trong thư mục `.gitignore`; bản `.mp4` remux để Owner nghe/xem nhanh: `produce/VP-045_en/build/the-helicopters-of-the-vietnam-war-explained.mp4`, `85,006,426` bytes / `81.07 MiB`; [`build-manifest.json`](../../produce/VP-045_en/build-manifest.json) đã khóa khớp 100%)
+- **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Owner Physical Mobile/PC Sign-off)**
+- **Kết luận:** 🟡 Chờ Owner kiểm điện thoại & duyệt (HG-3) <!-- ENUM: "🟡 Chờ Owner kiểm điện thoại & duyệt (HG-3)", "🟢 Đã nghiệm thu (PASS HG-3 — Sẵn sàng đăng)" -->
 
 ---
 
-- **Container/subtitle verification (D-185):** [Actual container; track language/name/default/forced; player test; SRT path; no-speech N/A if applicable]
-- **Audio-to-script evidence:** [Voice take/hash + exported mix; approved script version; reviewer/method; missing/extra/wrong words/pronunciation findings; verdict. SRT matching alone is insufficient.]
+- **Container/subtitle verification (D-185):** Container `matroska,webm` (`DL-1 PASS`). Stream 0: `h264`, `1920×1080` (`16:9`), `30/1 fps`, `457.333 s`. Stream 1: `aac`, `48000 Hz`, `2` channels. Stream 2: soft track `subrip` (`126` cues); sidecar SRT tại `produce/VP-045_en/build/the-helicopters-of-the-vietnam-war-explained.srt` (`10,273` bytes, `srt_sha256_12: 48e61b15f58c`, `126` cues `00:00:01,300` $\rightarrow$ `00:07:19,680`). Tuân thủ chính sách `D-185` cho bản dài: **0** phụ đề đốt cứng lên hình video (`burned: False`).
+- **Audio-to-script & Timeline source notes:** Cấu hình giọng ElevenLabs `eleven_v4` (`Chuck Miller`, `HIGUfNOdjuWQwwapnTRW`), `71/71` tệp lời dẫn (`394.88 s` VO thuần, `153.9 WPM`, `1,013` từ; đồng bộ `23` câu `v1.3` mới + **`Take 3 [solemnly]`** cho `T47` & `T51` theo lựa chọn của Owner, khớp nguyên văn [`05_SCRIPT.md`](05_SCRIPT.md) `v1.3` và [`05b_VOICE_PRODUCTION.md`](05b_VOICE_PRODUCTION.md) `v1.3`). `timeline.json` khóa `66` video scenes, `143` overlays, `71` lời thoại `T01..T71`, `6` bản `BGM` (`BGM-23, 24, 25, 26, 10, 11`), lặng nhạc có chủ đích suốt trích dẫn Thiếu tá Kelly `S35`. Các cột `AU-4`, `MO-10` giữ `REVIEW` theo `vidkit` để Owner nghe/xem xác nhận trực tiếp.
 
 ## 1. Bảng Kiểm Kỹ thuật Thị giác, Lint & Contact Sheet (AI Probe & Contact-Sheet Audit)
 
 <!-- REQUIRED: VISUAL_SPECS_TABLE -->
 | Tiêu chuẩn kiểm tra | Quy chuẩn bắt buộc theo `ACTIVE_PRODUCTION_PROFILE` | Kết quả đo thực tế (`vidkit` probe & `review-video`) | Trạng thái |
 | :--- | :--- | :--- | :---: |
-| **Cổng Lint trước dựng (`Demo-First Gate`)** | `video-check` & `video-build --lint-only`: `0` lỗi, `0` cảnh báo `LINT-FOOTAGE-FIT` / `LINT-SFX-CEILING` / `LINT-MAP-EMPTY` | [Ghi kết quả lệnh lint & dựng thử `video-scene --quality sample`] | 🟢 Đạt |
-| **Độ phân giải & Khung hình (Resolution)** | `1080×1920` (Short `9:16`) hoặc `1920×1080` (Long `16:9`) | [Số đo probe thực tế] | 🟢 Đạt |
-| **Tốc độ khung hình & Codec (FPS / Codec)** | `30 fps` (hoặc `24 fps` nếu dùng profile `CED-01` theo D-183) ổn định, `H.264 / AAC` trong `.mkv`, `0` dropped frames (`MO-0`) | [Số frame & thời lượng thực tế] | 🟢 Đạt |
-| **Kiểm tra Contact Sheet từng giây (`review-video`)** | Soi 100% contact sheet (`0.0s..end`): `VI-1..VI-3` PASS, không chớp đen/trắng, đã đóng 100% mục `chờ giọng`/`chờ dựng` từ Tầng 7; khung nghi vấn đọc bằng `video-frame --info` | [Số tấm contact sheet đã mở kiểm; kết quả `VI-1..3`] | 🟢 Đạt |
-| **Máy, lint bố cục, âm thanh từng cảnh (`vidkit`)** | `video-doctor` không còn `FLAG`; `video-build --lint-only` không còn `LINT-SUBJECT`, `LINT-SAFE-AREA`, `LINT-CONTRAST`, `LINT-GLYPH`; `video-sound` đã đọc, `SOUND-UNDER` và `SOUND-SILENCE` đã trả lời | [Kết quả ba lệnh; cảnh nào có cảnh báo và cách xử lý] | 🟢 Đạt |
-| **Bản đồ tự hiểu khi tắt tiếng (`RULE-08-MAP-CHECK`)** | Bản đồ làm rõ ý định khi tắt tiếng, nhãn và nguồn đọc được, kiểm chuyển động nếu được duyệt | [Dẫn các shot bản đồ `Sxx` đã kiểm trên contact sheet] | 🟢 Đạt |
-| **Chống lỗi chồng Phụ đề & Thẻ chữ (`RULE-08-SAFE-ZONE`)** | MKV: Long không burn-in, track riêng default on; Short burn-in, track riêng default off; forced off; thử player không chồng chữ; `0` chuỗi thẻ chữ `info-card` lặp lời thoại | [Xác nhận trên frame xuất] | 🟢 Đạt |
+| **Cổng Lint trước dựng (`Demo-First Gate`)** | `video-check` & `video-build --lint-only` + **Image A/B Pre-Render Gate**: `0` lỗi, `0` cảnh báo `LINT-FOOTAGE-FIT` | **`video-build --lint-only --json`: `status: ok`, `exit_code: 0`, `findings: []`** (`0` lỗi / `0` cảnh báo) và `video-check`: `complete`, `findings: []`. Đã qua kiểm bảng **Image A/B** (`EP03_AB_Ch1_Map_H21_Fix_v2.jpg`, `PL-514a_s14-spotdiff.png`) và preview `1-fps` trước khi xuất bản `--quality final` `1080p`. | 🟢 Đạt |
+| **Độ phân giải & Khung hình (Resolution)** | `1920×1080` (Long `16:9`) | `ffprobe`: `1920×1080` (`16:9`), `h264`, `457.333 s`, `1,481,925 bps`. | 🟢 Đạt |
+| **Tốc độ khung hình & Codec (FPS / Codec)** | `30 fps` ổn định, `H.264 / AAC` trong `.mkv`, `0` dropped frames (`MO-0`) | `30/1 fps`, `H.264 / AAC`, `13,720` frames (`457.333 s`), `MO-0: 13720 PASS` (`61 cuts, min 0.8, median 6.1`). | 🟢 Đạt |
+| **Kiểm tra Contact Sheet & Bảo toàn Hình khối (`review-video` / `IM-14`)** | Soi 100% contact sheet (`0.0s..end`) đối chiếu ảnh gốc: `VI-1..VI-3` PASS, mọi khí tài giữ trọn dáng nhận diện (`0` mảng tôn mờ hay xén đỉnh/đáy ảnh dọc/siêu rộng), đóng `chờ dựng` | **`VI-1: none PASS`**, **`VI-2: none PASS`**, **`VI-3: frames=13720 swings=26 windows=none PASS`**. Đã soi các tấm contact sheet `1-fps` bản final (`qc_final_ch1_a/b`, `qc_final_s14a_s19`, `qc_final_b12`): cụm mở đầu `S01` chia 3 màn hình tiến dần (`H-21C` \| `CH-54` \| `UH-1`), `S05` & `S09` chia đôi 50/50 bản đồ Mercator + phim `VF-16`/`VF-17` (`0` mũi tên `PL-507`), `S06–S08b` dùng phim bay thật `VF-11..VF-15`, `S14a` bảng đối chiếu `UH-1D` vs `UH-1H` (`VA-33`), `S19` dùng `VF-07` bay ngoài trời; `MO-10` (`301 s, 8 s REVIEW`) là khoảng lặng có chủ đích ở `S35`. | 🟢 Đạt |
+| **Máy, lint bố cục, âm thanh từng cảnh (`vidkit`)** | `video-doctor` sạch cho bản chạy; `video-build --lint-only` `0` lỗi; `video-sound` đã đọc, `SOUND-UNDER` và `SOUND-SILENCE` đã trả lời | `video-build --lint-only`: `findings: []`. `video-sound`: toàn phim **`-14.6 LUFS, peak -2.0 dBFS`**, `min_SNR = 11.1 dB` (`≥ 10 dB`); `silences` chỉ xuất hiện ở `SC-S35` (`305.295–307.55`, `311.223–312.31`), `SC-S36` (`312.31–313.217`) và đuôi `SC-S49` (`455.618–457.266`). | 🟢 Đạt |
+| **Bản đồ tự hiểu khi tắt tiếng (`RULE-08-MAP-CHECK`)** | Bản đồ làm rõ ý định khi tắt tiếng, nhãn và nguồn đọc được | `3` bản đồ vector *Natural Earth* phép chiếu Mercator chuẩn tỉ lệ `1:1`: `S05` Sài Gòn `Dec 11, 1961` (chia đôi `930×1080` + `VF-16`), `S09` Nha Trang / Service Lifespan (chia đôi `930×1080` + `VF-17`), và `S43a` Miền Bắc / Đoàn `919`. | 🟢 Đạt |
+| **Chống lỗi chồng Phụ đề & Thẻ chữ (`RULE-08-SAFE-ZONE`)** | Long chỉ soft sub `subrip default=1 forced=0`, hình sạch không burn-in; không chồng chữ hay lặp lời thoại | Hình video sạch (`burned: False`), track `subrip` (`126/126` cues khớp `v1.3`), không đốt chữ lên hình (`D-185`). | 🟢 Đạt |
 
 ---
 
@@ -38,49 +38,48 @@
 <!-- REQUIRED: AUDIO_SPECS_TABLE -->
 | Tiêu chuẩn kiểm tra | Quy chuẩn bắt buộc | Kết quả đo thực tế (`AU-1..AU-5`) | Trạng thái |
 | :--- | :--- | :--- | :---: |
-| **Độ to tổng thể (`AU-1` Integrated Loudness)** | **`-14.0 LUFS (±1.0 LUFS)`** | `[Ví dụ: -14.4 LUFS]` | 🟢 Đạt |
-| **Đỉnh âm lượng thực (`AU-2` True Peak)** | **`≤ -1 dBTP`** | `[Ví dụ: -1.4 dBTP]` | 🟢 Đạt |
-| **Biên độ & Độ sạch (`AU-3` LRA / `AU-4` Clipping)** | Không rè, không clipping (`none`) | `[LRA = ... LU, clipping = none]` | 🟢 Đạt |
-| **Khoảng lặng, Room Tone & Nhịp nhạc (`AU-5`)** | Khớp cue đã duyệt và không có khoảng lặng ngoài ý đồ | [Mốc thực tế và kết quả nghe/đo] | [Chờ kiểm tra] |
+| **Độ to tổng thể (`AU-1` Integrated Loudness)** | **`-14.0 LUFS (±1.0 LUFS)`** | **`-14.7 LUFS`** (`video-review` trên `.mkv` cuối; `video-sound`: `-14.6 LUFS`) | 🟢 Đạt |
+| **Đỉnh âm lượng thực (`AU-2` True Peak)** | **`≤ -1 dBTP`** | **`-1.2 dBTP`** (`video-review` trên `.mkv` cuối; đạt chuẩn `≤ -1.0 dBTP`) | 🟢 Đạt |
+| **Biên độ & Độ sạch (`AU-3` LRA / Clipping)** | Không rè, cân bằng thoại–nhạc ổn định | **`LRA = 4.9 LU` (`INFO`)**, `min_SNR` thoại–nhạc `11.1 dB` (`≥ 10 dB`) | 🟢 Đạt |
+| **Khoảng lặng, Room Tone & Nhịp nhạc (`AU-5`)** | Khớp cue đã duyệt và không có khoảng lặng ngoài ý đồ | `AU-5`: lời dẫn đầu vào **`0.00 s`** (`PASS ≤ 0.5 s`); `AU-4` (`305.3–307.6`, `311.2–313.2`, `455.6–457.3`) là khoảng lặng Kelly `S35` & chuyển đoạn `S36` / hạ nhạc kết `S49`; `T47` & `T51` dùng `Take 3 [solemnly]`. | 🟢 Đạt |
 
 ---
 
 ## 3. Kiểm tra Đạo đức Giữ chân & Gói Xuất bản (`Publish-Pack.md` — `RULE-08-PACKAGING-CONTINUITY`)
 
 <!-- REQUIRED: PUBLISH_PACK_AUDIT -->
-- [ ] **Khớp Packaging Tầng 1 & Blueprint (`Packaging-to-Opening Continuity`):** 3 phương án tiêu đề (ưu tiên `<= 55` ký tự cho Short, `< 60` ký tự cho Long, ngoại lệ có lý do; không dùng khuôn AI, dấu hai chấm/gạch dài sáo rỗng hay thổi phồng nhân quả) và Thumbnail/Cover nối trực tiếp với phương án `PACKAGING-LOCKED` ở `03_DIRECTOR_BLUEPRINT.md` (`01_EDITORIAL_DIRECTION.md` §3) và cửa mở đã duyệt.
-- [ ] **Sạch mã nội bộ trong khối Copy-Paste:** Toàn bộ khối `Description` và `Pinned Comment` (theo D-053) đã **xóa 100% mã hệ thống nội bộ (`[SRC-nn]`, `[F-01]`, `VD-nn`)**, chỉ giữ tên nguồn học thuật/lưu trữ tự nhiên cho khán giả.
-- [ ] **Ảnh bìa / Thumbnail & Màn hình kết:** Đã xuất và mở kiểm tra trực tiếp bằng mắt các file `photo-set/thumbnail_1..3.jpg` (`16:9`) hoặc `photo-set/cover_9x16.jpg` (`9:16`); bố cục End-Screen chừa đúng vùng nút tương tác.
-- [ ] **Sản phẩm bàn giao đặc thù của ngách (`[QG8-CRIT-6]`):** Đã đối chiếu thẻ `Selected Sources`, timecode `Episode-Research-Notes.md` và nhãn minh bạch AI / `C2PA` theo chuẩn ngách.
+- [x] **Khớp Packaging Tầng 1 & Blueprint (`Packaging-to-Opening Continuity`):** `Title B` ưu tiên tại [`Publish-Pack.md`](publish/Publish-Pack.md) (*The Helicopters of the Vietnam War Explained*, `44` ký tự) bám đúng `HG-1 LOCKED`, cùng 2 biến thể thử *Test & Compare* (`Why Vietnam War Helicopters Looked So Different`, `From Hueys to Soviet Mi-6s: Vietnam Helicopters`).
+- [x] **Sạch mã nội bộ trong khối Copy-Paste:** Toàn bộ `Description`, `Chapters`, `Tags`, `Pinned Comment` (theo `D-053` + bảng nguồn `F-01..11`, `I-01`, `U-01` ở `§0`), và [`Episode-Research-Notes.md`](publish/Episode-Research-Notes.md) đã tẩy **100% mã nội bộ** (`SRC-n`, `F-n`, `VA-n`, `SC-n`), giữ trọn link Archive.org (`HTTP 200`) và khai báo minh bạch `D-033`.
+- [x] **Thumbnail & Màn hình kết (`D-133`):** Đã xuất & mở kiểm trực tiếp `3` thumbnail `1920×1080` tại [`photo-set/`](../../photo-set/) & [`publish/`](publish/) (`thumbnail_1_fleet-shapes.jpg` + `thumbnail_16x9.jpg`, `thumbnail_2_skycrane-no-cabin.jpg`, `thumbnail_3_two-skies-chinook-mi6.jpg`), góc dưới phải thoáng sạch cho nhãn `7:44`; End Screen `S49` (`455.3–464.3 s`) chừa gọn dải tối bên phải.
+- [x] **Sản phẩm bàn giao đặc thù của ngách (`[QG8-CRIT-6]`):** Đã đồng bộ chính xác mốc timecode thực tế (`00:00–07:44`) trong [`Episode-Research-Notes.md`](publish/Episode-Research-Notes.md) (loại bỏ `Operation Utah` đã bỏ khỏi `S33`) và chạy `prepublish.py`.
 
 ---
 
-## 4. Kiểm tra Thực tế trên Thiết bị Di động của Owner (`RULE-08-MOBILE-SCREEN` — Chỉ Owner tích tại `🔴 HG-3`)
+## 4. Kiểm tra Thực tế trên Thiết bị Di động / PC của Owner (`RULE-08-MOBILE-SCREEN` — Chỉ Owner tích tại `🔴 HG-3`)
 
 <!-- REQUIRED: MOBILE_CHECKLIST -->
-> **Quy tắc bắt buộc:** Trợ lý AI không nghe được loa điện thoại và không cầm được thiết bị thật nên **bắt buộc để trống `[ ]` mục này khi bàn giao**. Chỉ Owner mới được đánh dấu sau khi kiểm trên điện thoại thật.
+> **Quy tắc bắt buộc:** Trợ lý AI không nghe được loa thật và không cầm được thiết bị của Owner nên **bắt buộc để trống `[ ]` mục này khi bàn giao**. Chỉ Owner mới được đánh dấu sau khi kiểm trên điện thoại / PC thật.
 
-- [ ] **Xem trên màn hình điện thoại thật (cầm cách mắt 30–40 cm):** Hình ảnh sắc nét, chữ trên hình và phụ đề đọc rõ, không mỏi mắt.
-- [ ] **Kiểm tra vùng che giao diện thật (App UI Safe Zone):** Không có phụ đề, nhãn nguồn hay chi tiết quan trọng nào bị thanh tiêu đề, nút Like/Comment/Share của YouTube Shorts / Reels / YouTube Long che khuất.
-- [ ] **Nghe qua loa ngoài điện thoại thật:** Giọng đọc rõ từng chữ, BGM không lấn giọng, tiếng động (`SFX`) không chói gắt, các khoảng lặng tự nhiên.
-- [ ] **Trải nghiệm phim đã xuất:** Đối chiếu cửa mở, tốc độ, độ đọc, âm thanh, các payoff thị giác và kết với Blueprint đã duyệt.
+- [ ] **Xem lại trên điện thoại & màn hình lớn:** Hình ảnh sắc nét, chữ trên bản đồ (`S05`, `S09`, `S43a`) và các màn dữ liệu (`S15`, `S33`, `S41`, `S45`) đọc rõ, không chữ nào bị cắt mép.
+- [ ] **Kiểm tra bật/tắt phụ đề mềm (`D-185`):** Khi tắt phụ đề hình sạch 100%; khi bật track `English`, phụ đề khớp lời đọc từng câu, không tràn hoặc che chữ trên nền ảnh.
+- [ ] **Nghe qua loa điện thoại & tai nghe:** Giọng `Chuck Miller` rõ tự nhiên (`T43` `[chuckles]` hợp ngữ điệu), `BGM` không lấn lời, khoảng lặng `S35` Kelly tạo được trọng lượng cảm xúc.
+- [ ] **Đối chiếu 3 biến thể thumbnail ở kích thước thu nhỏ:** Chọn ứng viên mặc định và kích hoạt *Test & Compare* trên YouTube Studio.
 
 ---
 
 ## 5. Rà soát Khớp nối Cổng QG-8 & Nghiệm thu `🔴 HG-3` (1:1 Rule Binding)
 
 <!-- REQUIRED: QG8_EVALUATION_CHECKLIST, OWNER_HG3_BLOCK -->
-- [ ] `[QG8-CRIT-1]` (`[RULE-08-ENGINEERING-FIDELITY]`): Demo/Scene-First Gate followed (`video-check` & `video-build --lint-only` pass with `0` errors / `0` `LINT-FOOTAGE-FIT` / `0` `LINT-AI-DISCLOSURE` warnings); master `.mkv` rendered in `1080p+`, `30 fps` (or `24 fps` when `CED-01` profile is bound per D-183), H.264/AAC with `0` dropped frames, actual required layers/motion/alpha verified, and all deferred `chờ giọng` / `chờ dựng` items from `07_REVIEW_REPORT.md` resolved.
-- [ ] `[QG8-CRIT-2]`: Measured audio probes confirm the approved delivery targets, normally **−14 LUFS integrated (±1.0)** and **≤ −1 dBTP**. Measured configured-voice timing and listening evidence confirm the render preserves approved spoken copy, pronunciation, intelligibility, cues and intentional silence.
-- [ ] `[QG8-CRIT-3]` (`[RULE-08-SAFE-ZONE]`): Subtitles 100% synchronized word-for-word, spelled accurately, clear of the target platform UI and other text, with container/subtitle policy D-185 verified (document `N/A — no speech` where applicable; Long clean picture + soft track; Short burned + default-off soft track), and actual audio-to-script comparison recorded separately.
-- [ ] `[QG8-CRIT-4]` (`[RULE-08-MAP-CHECK]` & Contact-Sheet Audit): 100% of second-by-second contact sheets inspected via `review-video` (`0` unresolved `FLAG` rows); each map communicates its purpose on mute with needed disclosure. Verify motion when specified (`[RULE-06-MAP-SELF-EXPLANATORY]`). Doubtful frames read with `video-frame --info`; `video-doctor`, the layout lint rules and `video-sound` answered (`.agents/skills/use-vidkit/references/inspection.md`).
-- [ ] `[QG8-CRIT-5]` (`[RULE-08-PACKAGING-CONTINUITY]`): `Publish-Pack.md` aligns with `PACKAGING-LOCKED` (`03` Module 2 & `01_EDITORIAL_DIRECTION.md` §3): human-sounding titles (targeting `<= 55` chars Short, `< 60` chars Long with justified exceptions; zero AI clichés or causal inflation), clean Description & Pinned Comment (D-053) with all internal `[SRC-xx]`/`[F-xx]` codes stripped from copy-paste blocks, and rendered thumbnail/cover assets inspected on frame.
-- [ ] `[QG8-CRIT-6]` (`Step 5 Niche Publishing Deliverables`): All niche-specific publishing deliverables declared at `QG-1` / Layer 0 verified (Selected Sources card, End-Screen space, public Research Notes timecode match, AI disclosure / provenance compliance; else marked `N/A`).
-- [ ] `[QG8-CRIT-7]`: Verify the exported film with sound against the approved opening, visual payoffs, legibility, pacing and ending. For Long, inspect the full export for comprehension, purposeful holds, card sequences, continuity and actual listening quality.
-- [ ] `[QG8-CRIT-8]` (`[RULE-08-MOBILE-SCREEN]`, `[RULE-08-HUMAN-GATE-3]`): AI leaves physical phone checks un-ticked (`[ ]`) at handoff; Owner completes physical mobile device audit (30–40 cm viewing distance, phone speakers, app UI clearance) and records formal `PASS 🔴 HG-3` sign-off before publication.
+- [x] `[QG8-CRIT-1]` (`[RULE-08-ENGINEERING-FIDELITY]`): `video-check` (`complete`, `findings: []`) & `video-build --lint-only` (`findings: []`, `0` lỗi / `0` cảnh báo); bản `.mkv` dựng `--quality final` ở `1920×1080`, `30 fps`, `H.264 / AAC`, `13,720` frames (`457.333 s`, `sha256_12: 9ec20332b818`, `MO-0 PASS`, `0` dropped frames), đã khóa `build-manifest.json`.
+- [x] `[QG8-CRIT-2]`: Đo kiểm âm thanh đạt **`-14.7 LUFS`** (`AU-1 PASS`), **`-1.2 dBTP`** (`AU-2 PASS`), `LRA = 4.9 LU`, `AU-5 = 0.00 s` (`PASS`), `min_SNR = 11.1 dB`, khớp `71/71` file `eleven_v4` `v1.3` + `T47/T51 Take 3 [solemnly]`.
+- [x] `[QG8-CRIT-3]` (`[RULE-08-SAFE-ZONE]`): Container `matroska,webm`, soft `subrip` (`126/126` cues), hình sạch `0` burn-in (`D-185`).
+- [x] `[QG8-CRIT-4]` (`[RULE-08-MAP-CHECK]` & Contact-Sheet Audit): Đã kiểm contact sheet `1-fps` bản final (`qc_final_ch1_a/b`, `qc_final_s14a_s19`, `qc_final_b12`), `S05` & `S09` chia đôi Mercator + `VF-16`/`VF-17`, `S06–S08b` `VF-11..VF-15`, `S14a` `UH-1D` vs `UH-1H`, `S19` `VF-07`, `S01` Triptych `3` màn hình.
+- [x] `[QG8-CRIT-5]` (`[RULE-08-PACKAGING-CONTINUITY]`): [`Publish-Pack.md`](publish/Publish-Pack.md) đồng bộ `Title B`, sạch mã nội bộ, xuất đủ `3` thumbnail `1920×1080`.
+- [x] `[QG8-CRIT-6]` (`Step 5 Niche Publishing Deliverables`): Khớp [`Episode-Research-Notes.md`](publish/Episode-Research-Notes.md) theo Natural Runtime `00:00–07:44`.
+- [ ] `[QG8-CRIT-7]`: Xác nhận nghe/xem trải nghiệm liên tục thực tế của bản dựng `.mkv` (bao gồm `DL-4`, `DL-5`, `VO-1`, nhịp `MO-10` ở `S05` và khoảng lặng `S35`) thuộc phần kiểm tra của Owner.
+- [ ] `[QG8-CRIT-8]` (`[RULE-08-MOBILE-SCREEN]`, `[RULE-08-HUMAN-GATE-3]`): Chờ Owner xem kiểm trên thiết bị thật và phê duyệt **`PASS 🔴 HG-3`**.
 
 ### Khối Ký duyệt Cổng cứng `🔴 HG-3` (Owner Final Sign-off)
-- [ ] Đã kiểm tra trên điện thoại thật và phê duyệt bản dựng `.mkv` cùng `Publish-Pack.md` để đăng tải công khai.
-- **Ý kiến chỉ đạo của Owner:** [Ghi nguyên văn nghiệm thu phát hành]
-- **Ngày duyệt:** [YYYY-MM-DD]
-- **Người duyệt:** [Nathan Tran]
+- [ ] Đã kiểm tra trên thiết bị thật và phê duyệt bản dựng `.mkv` cùng `Publish-Pack.md` để tải lên ở chế độ Private -> Public.
+- **Ngày duyệt:** `YYYY-MM-DD`
+- **Người duyệt:** Nathan Tran

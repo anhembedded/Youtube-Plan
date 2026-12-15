@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "VP-045",
+  "name": "the-helicopters-of-the-vietnam-war-explained",
+  "niche": "AMN-13",
+  "lang": "en",
+  "composition": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "inputs": {
+    "timeline": "timeline.json",
+    "register": "asset-register.md",
+    "images": "../../assets/images",
+    "sounds": "repo:Docs/Resources/Audio/SFX",
+    "music_dir": "repo:Docs/Resources/Audio/BGM"
+  },
+  "output": "build"
+}

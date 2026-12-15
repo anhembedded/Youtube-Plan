@@ -1,0 +1,1 @@
+{"blur": 0.0, "bright": 1.0, "d": 3.429, "f": [0.01, 0.02, 0.99, 0.84], "m": [0.08, 0.06, 0.92, 0.78], "pic": "../../assets/images/VA-30_ch54-clinic-pod-vietnam.jpg"}

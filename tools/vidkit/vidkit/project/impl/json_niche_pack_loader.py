@@ -70,7 +70,7 @@ class JsonNichePackLoader(NichePackLoader):
     'load'
     """
     SCHEMA = 1
-    SECTIONS = {"lint": LintSettings, "review": ReviewProfile, "subtitles": SubtitleStyle, "script": ScriptTemplate, "join": JoinSettings, "assets": AssetSettings,
+    SECTIONS = {"lint": LintSettings, "review": ReviewProfile, "subtitles": SubtitleStyle, "subtitles_portrait": SubtitleStyle, "script": ScriptTemplate, "join": JoinSettings, "assets": AssetSettings,
                 "map": MapPolicy, "theme": Theme, "pacing": PacingRules}
 
     def __init__(self, repo_root: Path, niches: str = "Docs/Niches") -> None:
@@ -161,6 +161,7 @@ class JsonNichePackLoader(NichePackLoader):
                 raise VidkitError(f"`fonts.{role}` must name a font file", file=str(file), fix=f"set `fonts.{role}` to a font file name")
         checks = ((pack.sheet_step > 0, "sheet_step", "above 0"), (0 < pack.focus_height <= 1, "focus_height", "between 0 (not included) and 1"),
                   (0 < pack.subtitles.bottom <= 1, "subtitles.bottom", "between 0 (not included) and 1"),
+                  (pack.subtitles_portrait is None or 0 < pack.subtitles_portrait.bottom <= 1, "subtitles_portrait.bottom", "between 0 (not included) and 1"),
                   (pack.lint.still_seconds is None or pack.lint.still_seconds > 0, "lint.still_seconds", "above 0"),
                   (pack.lint.footage_fit in (None, "cover", "contain"), "lint.footage_fit", "'cover' or 'contain'"),
                   (pack.lint.luma_floor is None or 0 <= pack.lint.luma_floor <= 255, "lint.luma_floor", "from 0 to 255"),
