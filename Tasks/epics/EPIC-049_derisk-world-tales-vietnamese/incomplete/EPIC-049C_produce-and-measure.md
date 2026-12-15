@@ -43,5 +43,6 @@ Kịch bản [S1](../../../../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/V
 - **Quyết định (2026-12-15):** [D-224](../../../../Docs/Decisions/D-224_amn16-aladdin-video-voice-trung-no-music-be-vietnam-pro.md): giọng `Trung`, không nhạc, Be Vietnam Pro. Danh sách 22 câu để tạo giọng: [Voice-Lines.md](../../../../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/Voice-Lines.md).
 - **Bố cục thử (2026-12-15):** đã tạo `pack.json`, dự án `VP-035_vi` (9 ảnh, 10 thẻ chữ, 22 câu thoại), giọng thử từ thư viện trên máy owner (chỉ xem bố cục, không đăng; tệp `voice/` và `build/` không đưa vào git). `video-check` đủ, `video-timeline` 41 đoạn 0 lỗi, `video-build --lint-only` 0 lỗi; dài 91,5 s với giọng thử. Khung xem thử thấy: chữ mở đầu nhỏ, nguồn ảnh ở đỉnh nhỏ và chồng hoa văn ở tranh Coster, tranh al-Jazari có sọc trắng ở mép (cần cắt), ảnh Aleppo tối, Coster/Lucas mờ do phóng to.
 - **Sửa bố cục (2026-12-15):** chữ mở đầu lớn hơn, chia 3 dòng; dòng nguồn ảnh rút gọn; tranh al-Jazari cắt chỉ còn trang hình (hết sọc trắng). Còn lại: ảnh Aleppo tối, Coster/Lucas mờ do phóng to, trang Lucas trắng gắt, `ENV-3` chưa quyết.
-- **Blocker:** owner duyệt bố cục (cổng xem khung); owner tạo 22 tệp giọng `Trung` (bước 4); `ENV-3` chưa quyết; kênh đăng chưa có.
-- **Next action:** owner duyệt bố cục (khung xuất lại); sau đó nhận 22 tệp giọng thật, dựng bằng `video-make`.
+- **Bố cục duyệt (2026-12-15):** owner duyệt bố cục (cổng xem khung D-119), với giọng thử.
+- **Blocker:** owner tạo 22 tệp giọng `Trung` (bước 4); `ENV-3` chưa quyết; kênh đăng chưa có.
+- **Next action:** nhận 22 tệp giọng `Trung` (`VA-06_L1.wav` đến `VA-27_L22.wav`, thư mục `voice/`, thay tệp thử), chạy `video-timeline` để xem độ dài thật, rồi dựng bằng `video-make`.
