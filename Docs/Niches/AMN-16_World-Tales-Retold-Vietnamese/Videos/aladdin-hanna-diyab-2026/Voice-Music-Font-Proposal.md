@@ -3,7 +3,7 @@
 | Trường | Giá trị |
 | :--- | :--- |
 | Phiên bản | 0.1 (2026-12-15) |
-| Trạng thái | Đề xuất của trợ lý, chờ owner nghe và chọn; chưa nghe được giọng hay nhạc nào |
+| Trạng thái | Owner chọn `Trung`, không nhạc, Be Vietnam Pro ([D-224](../../../../Decisions/D-224_amn16-aladdin-video-voice-trung-no-music-be-vietnam-pro.md)) |
 | Nối với | [EPIC-049C](../../../../../Tasks/epics/EPIC-049_derisk-world-tales-vietnamese/incomplete/EPIC-049C_produce-and-measure.md) §1.2, [S1](S1_aladdin-hanna-diyab.md) §3 đến §6 |
 
 Trợ lý không nghe được âm thanh và không có khóa ElevenLabs, nên mọi lựa chọn về âm thanh dưới đây là **đề xuất theo tiền lệ trong repo**, không phải kết quả nghe.

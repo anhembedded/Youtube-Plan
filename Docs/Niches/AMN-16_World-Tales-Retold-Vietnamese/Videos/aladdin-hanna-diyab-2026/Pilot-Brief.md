@@ -83,7 +83,7 @@ Rủi ro và phát hiện của ngách ở [Discover §6a2 và §8a](../../Resea
 | AC6 | Một điểm dữ liệu cho việc ngách qua kiểm chứng | KPI-1 đến KPI-7 | Lô video |
 
 ## 3. Open points
-- Giọng đọc, nhạc, phông chữ: chưa chọn; cần owner duyệt (chi tiền hoặc công cụ). Phase: 049C.
+- Giọng `Trung`, không nhạc, Be Vietnam Pro: đã chọn ([D-224](../../../../Decisions/D-224_amn16-aladdin-video-voice-trung-no-music-be-vietnam-pro.md)); cần nghe bản thật. Phase: 049C.
 - Ấn bản Galland đầu và văn bản của Diyab: chưa đọc; không cần cho kịch bản này vì không trích câu chữ gốc. Phase: sau.
 - Trang liệt kê tính năng bị tắt khi gắn nhãn trẻ em (DS-11): chưa đọc. Phase: 049C.
 - Hình 02 và 03 (Coster, Lucas) chỉ 467 đến 915 px: dùng nhỏ hoặc lồng khung; kiểm trên điện thoại. Phase: 049C.

@@ -40,5 +40,6 @@ Kịch bản [S1](../../../../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/V
 - **Last verified:** 2026-12-15: mở task sau khi owner duyệt kịch bản; `video-doctor`: `ENV-3` FLAG (thiếu libraqm); chưa tạo dự án, chưa có giọng. Số dự án đề xuất `VP-035_vi` (VP-034 là số lớn nhất đang dùng, chưa kiểm hết các ngách).
 - **Unchecked criteria:** 1 đến 4.
 - **Đề xuất (2026-12-15):** [Voice-Music-Font-Proposal](../../../../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/Voice-Music-Font-Proposal.md): giọng `Trung` (baseline AMN-8 VI), nhạc `BGM-02` hoặc không nhạc, phông Be Vietnam Pro; chờ owner nghe và chọn.
-- **Blocker:** quyết định của owner ở mục 1.2.
-- **Next action:** nhận quyết định của owner; rồi bước 2 (dự án và `timeline.json`).
+- **Quyết định (2026-12-15):** [D-224](../../../../Docs/Decisions/D-224_amn16-aladdin-video-voice-trung-no-music-be-vietnam-pro.md): giọng `Trung`, không nhạc, Be Vietnam Pro. Danh sách 22 câu để tạo giọng: [Voice-Lines.md](../../../../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/Voice-Lines.md).
+- **Blocker:** owner tạo 22 tệp giọng (bước 4); `ENV-3` chưa quyết; kênh đăng chưa có.
+- **Next action:** nhận 22 tệp giọng của owner (độ dài thật quyết thời gian cảnh), rồi tạo dự án `VP-035_vi`, gói ngách `pack.json` và `timeline.json`; xuất khung cho owner duyệt bố cục.

@@ -141,19 +141,20 @@ AMN-16 chưa có `Channel/` nên chưa có tuyên ngôn. Nguyên tắc tạm cho
 ## 3. Voice direction and pronunciation
 - Giọng trưởng thành, trầm, chậm vừa, như người kể chuyện lịch sử; không giọng kể chuyện thiếu nhi; không nhạc nền vui.
 - Nghỉ ở các dấu `[nghỉ ngắn]`, `[nghỉ vừa]`; nhấn câu mở và câu hỏi cuối.
-- Tên riêng: Galland, Aleppo, Hanna Diyab, Paul Lucas, Versailles, Paulo Lemos Horta, Ali Baba. Cách đọc phù hợp với mô hình giọng đã chọn: chưa kiểm (giọng chưa chọn ở 049C; đọc tài liệu của công cụ rồi ghi lại).
+- Giọng: `Trung – Soft, Smooth and Narrative` ([D-224](../../../../Decisions/D-224_amn16-aladdin-video-voice-trung-no-music-be-vietnam-pro.md)). Cần nghe bản thật để chắc giọng không nghe như truyện thiếu nhi.
+- Tên riêng: Galland, Aleppo, Hanna Diyab, Paul Lucas, Versailles, Paulo Lemos Horta, Ali Baba. Cách đọc đúng với giọng `Trung`: chưa kiểm (nghe bản thử rồi ghi lại).
 
 ## 4. Input for the AI voice tool
-- Văn bản dán vào công cụ: phần **Lời đọc** của SC-1 đến SC-9 theo thứ tự, bỏ dấu sao của chữ nghiêng; số viết bằng chữ như trong kịch bản.
-- Mô hình, giọng, thiết lập, số ký tự: chưa chọn; owner duyệt ở 049C (công cụ đã duyệt: ElevenLabs, [D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md); bản giọng tiếng Việt chưa nghe thử).
+- Văn bản dán vào công cụ: từng câu ở [Voice-Lines.md](Voice-Lines.md) (22 câu, 1.493 ký tự, mỗi câu một tệp theo [D-212](../../../../Decisions/D-212_voice-split-per-line-for-all-niches.md)); số viết bằng chữ như trong kịch bản.
+- Công cụ: ElevenLabs ([D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md)); giọng `Trung`, mô hình v4 ([D-224](../../../../Decisions/D-224_amn16-aladdin-video-voice-trung-no-music-be-vietnam-pro.md)); thiết lập chưa chọn; khoảng 1.520 ký tự lời đọc cho một lần tạo.
 
 ## 5. On-screen text and captions
-- Phông chữ: chưa chọn; giấy phép ghi ở §7 khi chọn (049C).
+- Phông chữ: Be Vietnam Pro, Bold cho dòng mở và câu hỏi cuối, Regular cho phụ đề và chú thích ([D-224](../../../../Decisions/D-224_amn16-aladdin-video-voice-trung-no-music-be-vietnam-pro.md)); giấy phép SIL OFL 1.1 ([Fonts/README](../../../../Resources/Fonts/README.md)).
 - Chữ trắng trên nền tối, chú thích niên đại ở dưới ảnh; vùng an toàn theo giao diện của Shorts và Reels; kiểm bằng xem thử trên điện thoại (049C).
 - Phụ đề đốt vào hình: có (đa số người xem Shorts tắt tiếng).
 
 ## 6. Sound
-- Nhạc và hiệu ứng: không dùng trong bản nháp; nếu thêm nhạc nền thì phải có giấy phép đã đọc và owner duyệt (049C).
+- Không nhạc và không hiệu ứng ([D-224](../../../../Decisions/D-224_amn16-aladdin-video-voice-trung-no-music-be-vietnam-pro.md)); chỉ có giọng đọc.
 - Âm lượng mục tiêu: theo cấu hình của `vidkit` (049C).
 
 ## 7. Asset register and rights
