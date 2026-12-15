@@ -2,7 +2,7 @@
 
 - **Tập:** When Weekend Plans Fall Through · Short `9:16`, English A2–B1.
 - **Bản kiểm:** [MP4 v1.1](../pilot01-short-v1.1-review.mp4) · 1080 × 1920, 24 fps, 28,000 giây. [QC và mã băm](../08_FINAL_QC.md).
-- **Trạng thái:** Nháp. QG-7 đã PASS. Chờ HG-2 và HG-3 trước khi chốt bản đăng.
+- **Trạng thái:** Nháp. QG-7 đã PASS. Chờ HG-2 và HG-3 trước khi chốt bản đăng. Chưa tải lên Studio.
 
 ## Tiêu đề
 
@@ -11,7 +11,9 @@
 ## Mô tả
 
 ```text
-Gemma was practically out the door. Then Cap called to ask for a rain check. And yes, he has a follow-up question.
+Gemma was practically out the door. Then Cap called to ask for a rain check.
+
+And yes, he has a follow-up question.
 
 The Corner Stories is an original comic sitcom with natural English for A2–B1 learners.
 
@@ -21,7 +23,7 @@ AI-assisted illustration and voice.
 
 ## Khung đại diện
 
-Chọn khung mở gần 0:01 trên đúng bản Short. Gemma nhìn màn hình và cầm giày còn lại, giữ tò mò về phản ứng của Cap. Đối chiếu [khung S01](../preview/S01_preview.jpg) ở cỡ màn hình điện thoại khi nghiệm thu.
+[JPEG 1080 × 1920](cover_9x16.jpg) trích tại 0:01 từ bản v1.1. Khung có đồng hồ 17:55, Gemma nhìn điện thoại và cầm chiếc giày còn lại trước khi cuộc gọi xuất hiện.
 
 ## Cầu nối tập dài
 
@@ -31,6 +33,7 @@ Giữ kết thúc Short tự đứng được. Sau khi tập dài có bản phá
 
 - [x] QG-7 xác minh MP4 v1.1.
 - [ ] Owner duyệt HG-2 và nghiệm thu HG-3 trên điện thoại.
-- [ ] Xác nhận đúng file và phụ đề tiếng Anh. Kiểm vùng giao diện, nhất là lịch, hai bàn chân và mốc 17:55.
+- [x] Đối chiếu đúng MP4 v1.1 và [SRT tiếng Anh sáu cue](../pilot01-short-v1.1.en.srt).
+- [ ] Kiểm vùng giao diện thật, nhất là lịch, hai bàn chân và mốc 17:55.
 - [ ] Điền trạng thái AI theo nội dung thực, mô tả và khung đại diện.
 - [ ] Nếu dùng cầu nối tập dài, xác nhận đúng tập đích đã sẵn sàng.

@@ -17,7 +17,7 @@
 
 ## Kiểm kỹ thuật trước nghiệm thu · v2.41
 
-Bản duyệt hiện hành `pilot01-v241-1080p-review.mp4`. Giải mã A/V toàn tập và kiểm 23.505 frame, 1080p30, bảy chapter, 783,5 s. AAC trùng v2.40. [SHA và ảnh đối chiếu cú cắt café](../../owner-review/qg7-audio-revision/README.md#bản-duyệt-v241--2026-12-14). QC xuất bản vẫn chờ QG-7/HG-2/HG-3.
+Bản duyệt hiện hành `pilot01-v241-1080p-review.mp4`. Giải mã A/V toàn tập và kiểm 23.505 frame, 1080p30, bảy chapter, 783,5 s. AAC trùng v2.40. [SHA và ảnh đối chiếu cú cắt café](../../owner-review/qg7-audio-revision/README.md#bản-duyệt-v241--2026-12-14). QC xuất bản vẫn chờ QG-7/HG-2/HG-3. Ngày 2026-12-16, lượt chuẩn bị [gói đăng](publish/Publish-Pack.md) xác nhận ba ảnh bìa, mốc chương theo biên bản và PDF Notebook sáu trang. Chưa tìm thấy tệp MP4 v2.41 tại đường dẫn bàn giao để kiểm lại SHA hoặc khóa phụ đề.
 
 ## Kiểm kỹ thuật trước nghiệm thu · v2.40
 

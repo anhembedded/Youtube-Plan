@@ -2,7 +2,7 @@
 
 > [Quy tắc biên tập AMN-15](../../../../../rules/01_EDITORIAL_RULES.md) · Khi duyệt copy, đặt tình huống Gemma bị đổi kế hoạch và phản ứng của cô ở phần mở. Giữ Notebook và mục học ở phần hướng dẫn xem.
 
-Mốc chapter lấy từ [bản duyệt v2.41 dài 13:03,5](../../../owner-review/qg7-audio-revision/v241-review-evidence.json) và [lời hứa đã khóa](../../../01_EDITORIAL_DIRECTION.md). Đây là bản nháp để chuẩn bị, chờ bản phát hành và các cổng duyệt. Chương cần đo lại nếu sửa thời lượng.
+Mốc chapter lấy từ [bản duyệt v2.41 dài 13:03,5](../../../owner-review/qg7-audio-revision/v241-review-evidence.json) và [lời hứa đã khóa](../../../01_EDITORIAL_DIRECTION.md). Bảy chương đủ tối thiểu 10 giây theo [hướng dẫn YouTube](https://support.google.com/youtube/answer/9884579). Đây là bản nháp để chuẩn bị, chờ bản phát hành và các cổng duyệt. Chương cần đo lại nếu sửa thời lượng.
 
 ## Tiêu đề
 
@@ -19,7 +19,7 @@ Follow Gemma and Cap, pick up five expressions from their conversations, and try
 
 Start with the comic, practice with The Corner Notebook, and replay the story without speech bubbles to focus on listening.
 
-0:00 Comic Experience
+00:00 Comic Experience
 3:46 The Corner Notebook
 6:21 Comic Recall
 7:35 Your Turn
@@ -45,6 +45,6 @@ For the meanings and usage of the expressions in this episode, see Cambridge Dic
 
 ## Chuẩn bị tiếp
 
-- Ảnh bìa ưu tiên giữ đối lập Gemma đang chuẩn bị ra ngoài và Cap mắc lỗi ở laptop. Phương án thứ hai lấy phản ứng của Gemma khi đọc tin nhắn. Phương án thứ ba dùng tình huống dời hẹn ở bàn cà phê. [Ba mẫu ở kích thước nhỏ](../../../owner-review/qg7-audio-revision/thumbnail-draft-phone-size.jpg) dùng để đối chiếu trước khi chốt.
+- Ảnh bìa ưu tiên giữ đối lập Gemma đang chuẩn bị ra ngoài và Cap mắc lỗi ở laptop. Các phương án còn lại tập trung vào Cap gọi xin dời hẹn và phản ứng của Gemma. [Ba ảnh JPEG và lựa chọn mặc định](Publish-Pack.md).
 - Outro có lời dẫn tới Notebook trong bình luận ghim. Cần gắn URL Notebook thật và kiểm truy cập trước khi dùng bình luận ở trên để đăng. Đây là việc mở của gói đăng, chưa có URL đã xác nhận.
 - Ý định nội dung theo hồ sơ là học tiếng Anh giao tiếp cho A2–B1, nhãn Not made for kids. Việc tải và đặt chế độ hiển thị thực hiện sau khi có bản đã duyệt.

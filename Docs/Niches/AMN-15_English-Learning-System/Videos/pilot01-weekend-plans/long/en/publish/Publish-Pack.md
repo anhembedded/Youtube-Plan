@@ -3,17 +3,18 @@
 > [Quy tắc biên tập AMN-15](../../../../../rules/01_EDITORIAL_RULES.md) · Tại lượt duyệt gói đăng kế tiếp, kiểm title, thumbnail, copy và bình luận ghim theo ED-PRIN-06.
 
 - **Tập:** When Weekend Plans Fall Through (`pilot01-weekend-plans`) · AMN-15 · 16:9 English A2–B1.
-- **Trạng thái:** Nháp chuẩn bị cho bản duyệt v2.41. QG-7 REVISE, HG-2/HG-3 chờ. [Phản biện](../../07_REVIEW_REPORT.md) · [QC](../08_FINAL_QC.md).
+- **Trạng thái:** Nháp chuẩn bị cho bản duyệt v2.41. QG-7 `REVISE`, phạm vi HG-1 bảy chương và HG-2/HG-3 còn chờ. Chưa tải lên Studio. [Phản biện](../../07_REVIEW_REPORT.md) · [QC](../08_FINAL_QC.md).
 
 ## 1. Tệp và metadata
 
 | Thành phần | Bản dùng khi duyệt |
 | :--- | :--- |
-| Video | `pilot01-v241-1080p-review.mp4`, 1080p30, 13:03,5, 7 chương. [SHA-256 và mốc chính xác](../../../owner-review/qg7-audio-revision/v241-review-evidence.json). |
+| Video | `pilot01-v241-1080p-review.mp4`, 1080p30, 13:03,5, 7 chương. Chưa tìm thấy tệp v2.41 ở đường dẫn bàn giao trong lượt kiểm 2026-12-16. [SHA-256 và mốc chính xác](../../../owner-review/qg7-audio-revision/v241-review-evidence.json). |
 | Tiêu đề ưu tiên | When Weekend Plans Fall Through \| English in Context |
 | Phương án tiêu đề | Can We Take a Rain Check? \| Everyday English Story / Five English Phrases for When Plans Change |
 | Copy | [Mô tả, chapter, hashtags và bình luận ghim](YouTube-copy-draft.md). Giữ đoạn thông báo minh họa và giọng có hỗ trợ AI. |
-| Thumbnail | Đề xuất dùng [A · Gemma và Cap](../../../owner-review/qg7-audio-revision/thumbnail-draft-a.jpg). [Ba lựa chọn xem nhỏ](../../../owner-review/qg7-audio-revision/thumbnail-draft-phone-size.jpg). |
+| Thumbnail | [A · Plans Changed](thumbnail_1_weekend-plans.jpg), [B · A Rain Check?](thumbnail_2_rain-check.jpg), [C · What Now?](thumbnail_3_change-of-plans.jpg). Ba JPEG 1920 × 1080. Đề xuất A và dùng cùng ảnh làm [bản mặc định](thumbnail_16x9.jpg). [Xem cả ba ở kích thước nhỏ](../../../owner-review/qg7-audio-revision/thumbnail-draft-phone-size.jpg). |
+| Phụ đề | Chưa khóa SRT cho đúng bản bảy chương. |
 | Notebook | [PDF tải nhẹ 6 trang](../../../booklet/Corner-Notebook-Weekend-Plans.pdf) và [trang xem thử](../../../owner-review/qg7-audio-revision/v240-booklet-pages.jpg). PDF đích khoảng 6,35 MB. URL công khai vẫn chưa có. |
 | Tags | everyday English, English in context, English listening, English comic, A2 English, B1 English, rain check |
 
@@ -23,9 +24,17 @@ Gemma giới thiệu Notebook miễn phí và chỉ khán giả tới bình lu�
 
 Khoảng từ 12:56,500 đến 13:03,500 dành cho màn hình kết, theo bản v2.35 Owner duyệt. Giữ vùng phải cho phần tử Studio nếu cần. Soi trên điện thoại và kiểm phần tử tương tác không che Notebook hay tranh; xử lý khác biệt với AA-24 trong lượt nghiệm thu.
 
-## 3. Điều kiện khóa gói
+## 3. Căn cứ chọn ảnh và tiêu đề
 
-- [ ] QG-7 có verdict cho đúng file và Owner ghi nhận phạm vi bảy chương, HG-2.
+Tập mở bằng việc Gemma đã chuẩn bị ra ngoài còn Cap phải dời hẹn. A cho thấy cả hai phía của cuộc gọi và dòng “Plans Changed” đọc được trong bản xem nhỏ. B đặt cụm “A Rain Check?” lên đầu cho người tìm theo cụm từ. C tập trung vào Gemma và mở câu hỏi cô sẽ làm gì tiếp. Chữ chính ở nửa trái trên cả ba ảnh, chừa góc dưới phải cho thời lượng.
+
+Các tiêu đề như *A Rainy Day* và *My Busy Weekend Routine in Ireland* mở bằng tình huống đời thường rồi nêu lợi ích học tiếng Anh. Hai mẫu dùng để so cách đặt tên. [A Rainy Day](https://www.youtube.com/watch?v=bPMvjWHcDPY) · [My Busy Weekend Routine in Ireland](https://www.youtube.com/watch?v=431yG6uyvuU).
+
+## 4. Điều kiện khóa gói
+
+- [ ] Khôi phục tệp v2.41 đúng SHA hoặc khóa, kiểm và ghi SHA cho bản thay thế.
+- [ ] Xử lý hai mục Major về nguồn âm và đối chiếu thoại, chốt End Screen, chạy lại QG-7 trên đúng file và ghi nhận HG-1 phạm vi bảy chương cùng HG-2.
+- [ ] Chốt phụ đề tiếng Anh theo lời phát của bản khóa.
 - [ ] Chốt một thumbnail, kiểm artwork và chữ ở kích thước điện thoại.
 - [ ] Điền và thử URL Notebook không cần đăng nhập.
 - [ ] Owner xem/nghe toàn tập 1× trên điện thoại và chốt HG-3.
