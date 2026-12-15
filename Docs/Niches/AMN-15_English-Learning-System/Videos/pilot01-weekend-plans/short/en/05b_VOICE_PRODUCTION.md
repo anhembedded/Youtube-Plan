@@ -5,7 +5,7 @@
 - **Ngôn ngữ:** Tiếng Anh (English)
 - **Ngách:** AMN-15_English-Learning-System
 - **Ngày lập:** 2026-12-15
-- **Trạng thái:** 🟡 Draft · Chữ sạch của đề xuất mới, chờ tái duyệt HG-1/QG-4 và take.
+- **Trạng thái:** 🟡 Draft · Chữ sạch của kịch bản đã đối chiếu với phạm vi đã duyệt. Chờ take.
 - **Kịch bản:** [Short 05 v1.2](05_SCRIPT.md)
 
 ## 1. Giọng và cách đọc

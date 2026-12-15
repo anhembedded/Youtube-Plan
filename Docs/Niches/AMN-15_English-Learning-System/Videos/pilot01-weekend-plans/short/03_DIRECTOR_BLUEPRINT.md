@@ -9,7 +9,7 @@
 - **Ngày lập:** 2026-12-03 <!-- FORMAT: YYYY-MM-DD -->
 - **Phiên bản:** v1.2 · 2026-12-15
 - **Cổng chất lượng:** `QG-3` / 🔴 `HG-1`
-- **Trạng thái:** 🟡 Chờ Owner duyệt (HG-1)
+- **Trạng thái:** 🟢 Owner đã duyệt (HG-1)
 
 ## 1. Tuyên ngôn Đạo diễn & Tính khả thi
 
@@ -70,10 +70,10 @@ Gắn CK-03 với nguyên nhân thể hiện trên hình. Dùng lịch thứ B�
 | `QG3-CRIT-5` | Lịch mới và xác nhận đóng mạch. Kiểm khả năng đọc ngưỡng cửa, một chiếc giày và giờ hẹn trong animatic. |
 | `QG3-CRIT-6` | So sánh lựa chọn trong Module 6 và Architecture v1.3. |
 | `QG3-CRIT-7` | Cú chốt có chuyển trạng thái bằng hình và khoảng đọc. Độ rõ, hài và hiểu nghĩa cần kiểm trên bản thử. |
-| `QG3-CRIT-8` | Chờ Owner duyệt hướng đối đáp ở Blueprint v1.2. Lời duyệt ngày 2026-12-15 áp dụng cho v1.1. |
+| `QG3-CRIT-8` | Owner duyệt Blueprint v1.2 ngày 2026-12-15 bằng lời “duyet”. |
 
 ### Khối Ký duyệt Cổng cứng 🔴 HG-1
 
 - **Lịch sử:** Owner duyệt `Blueprint v1.0` ngày 2026-12-03, lời duyệt *“Duyet”*. Tiêu đề, cấu trúc và kết của phiên bản đó được ghi lại trong Git.
-- **Bản duyệt lịch sử:** v1.1, lời “duyet” ngày 2026-12-15, hướng croissant. **Bản trình v1.2:** `REVALIDATION_SCOPE` chỉ gồm Short EN, tầm nhìn cuộc gọi, payoff đối đáp và VO ở BS04–05. Giữ tiêu đề, hai CK, giờ hẹn và tình bạn.
-- **Sau HG-1:** tái kiểm [Architecture v1.3](04_STORY_ARCHITECTURE.md). [Script v1.2](en/05_SCRIPT.md) và 05b là bản chữ chờ duyệt phạm vi, chưa khóa take.
+- **Bản duyệt lịch sử:** v1.1, lời “duyet” ngày 2026-12-15, hướng croissant. **Bản duyệt v1.2 ngày 2026-12-15:** `REVALIDATION_SCOPE` chỉ gồm Short EN, tầm nhìn cuộc gọi, payoff đối đáp và VO ở BS04–05. Giữ tiêu đề, hai CK, giờ hẹn và tình bạn.
+- **Sau HG-1:** đã kiểm lại [Architecture v1.3](04_STORY_ARCHITECTURE.md). [Script v1.2](en/05_SCRIPT.md) và 05b khớp lời, chờ nghe take để chốt QG-5.
