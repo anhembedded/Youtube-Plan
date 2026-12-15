@@ -1,92 +1,98 @@
-# 06 — Bảng Phân cảnh Thị giác (Visual Storyboard)
+# 06 — Bảng Phân cảnh Thị giác (Visual Storyboard — Bản ngắn 9:16)
 
 <!-- SCHEMA: VISUAL_STORYBOARD_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, LANG_ROLE, NICHE_NAME, DATE, STATUS -->
-- **Video:** Every Type of Vietnam War Helicopter Explained (`every-type-of-vietnam-war-helicopter-explained`)
-- **Định dạng:** Bản ngắn Shorts/Reels (9:16) <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Hồ sơ Phân cảnh (`ACTIVE_STORYBOARD_PROFILE`):** [`Profile A: Short 9:16` / `Profile B: Long 16:9 · Natural Runtime`. Ghi khung, nền tảng, lớp UI đích và yêu cầu ngách.]
-- **Ngôn ngữ kịch bản gốc (Baseline Language):** Ngôn ngữ chuẩn của video (xem TRACKING.md) <!-- ENUM: "Tiếng Anh", "Tiếng Việt" theo D-127 -->
+- **Video:** Before the Huey: Vietnam's Flying Banana *(phễu cho bản dài `The Helicopters of the Vietnam War Explained`, slug `every-type-of-vietnam-war-helicopter-explained`)*
+- **Định dạng:** Bản ngắn 9:16 <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
+- **Hồ sơ Phân cảnh (`ACTIVE_STORYBOARD_PROFILE`):** `Profile A: Short 9:16` (`1080×1920`, *YouTube Shorts & Facebook Reels*, vùng an toàn bắt buộc `top >= 230 px`, `bottom <= 1382 px`, `right <= 918 px`, `source-tag` tại `y = 238 px`, toàn bộ clip lưu trữ giữ `fit: "contain"` theo [`03_STYLE_GUIDE.md`](../../../rules/03_STYLE_GUIDE.md) §1.2, `0` `T7`, `0` `T8`, `0` `[BAN-06]`, khóa Phương án `3B: H-21`)
+- **Ngôn ngữ kịch bản gốc (Baseline Language):** Tiếng Anh <!-- ENUM: "Tiếng Anh", "Tiếng Việt" theo D-127 -->
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
-- **Ngày lập:** 2026-12-12 <!-- FORMAT: YYYY-MM-DD -->
-- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.0` · `UPSTREAM_VERSIONS: 01 v1.0, 02 v1.0, 03 v1.0, 04 v1.0, 05 v1.0` · `LAST_VALIDATED: 2026-12-12`
+- **Ngày lập:** 2026-12-14 <!-- FORMAT: YYYY-MM-DD -->
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.8` · `UPSTREAM_VERSIONS: 01 v1.1, 02 QG-2 PASS (v1.0), short/03 v1.3 (Title synced & PACKAGING-LOCKED, SRC-609), short/04 v1.1 (🟢 PASS), short/en/05 v1.2 (synced)` · `LAST_VALIDATED: 2026-12-14`
 - **Cổng chất lượng:** `QG-6` (sau khi đạt chuyển sang Hội đồng 5 vai `QG-7` trước khi trình 🔴 **HUMAN GATE 2**)
-- **Trạng thái:** 🟡 Draft <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-6)" -->
+- **Trạng thái:** 🟢 Pass (QG-6) <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-6)" -->
 
 ---
 
 ## 1. Nguyên tắc Thị giác & Thực thi (`RULE-06-PRODUCTION-GROUNDING` & `RULE-06-VALUE-ADD-VISUALS`)
 
-1. **Ý đồ và kỹ thuật:** [Mục đích hình và âm của từng chặng, cách nối cửa mở, phát hiện chính và phần kết. Chọn kỹ thuật sau đó. Với tư liệu hoặc FX mới, ghi spec, `[TECH-REQUEST]` khi cần và phương án dự phòng đủ quyền, đúng chứng cứ, thực thi được.]
-2. **Mục đích thị giác:** [Chọn nhãn hiện hành trong Cột 6 và giải thích vai trò của shot trong chặng. Có thể xác nhận trực tiếp lời kể, cho thấy chứng cứ hay hệ quả, định vị, tạo không khí, dành thời gian quan sát hoặc nối mạch.]
-3. **Chữ và bản đồ:** [Tách phụ đề, nhãn nguồn và chữ nội dung. Chỉ nhắc lại ý quan trọng khi giúp hiểu hoặc kiểm chứng. Bản đồ tự hiểu khi tắt tiếng. Dùng chữ, chú thích, nguồn, ngày, phạm vi và chuyển động theo nhu cầu đọc.]
-4. **Toàn vẹn:** [Giữ T1–T6 (hoặc T8 chỉ trên track minh họa được phép), cấm T7 theo RED-04. Đối chiếu riêng nguồn gốc, quan hệ với mệnh đề, biến đổi, quyền và trạng thái. Tư liệu bối cảnh vẫn là bối cảnh khi phục chế. Ghi rõ phạm vi bất định và nhãn tiếng đích ở cỡ đọc được.]
-5. **Bàn giao CTA & Màn hình kết:** [Ghi rõ vị trí, thời lượng, chữ trên hình, vùng chừa nút End-Screen tương tác (với Long 16:9) hoặc thẻ hồ sơ cuối (với Short 9:16) theo Module 2 của Blueprint.]
-6. **Liên tục hình và âm:** [Ghi motif, bố cục, chuyển cảnh, hướng nhìn, nhịp và âm xuyên chặng. Ghi phần đổi ý nghĩa khi quay lại motif và tránh nối các hình lưu trữ thành sự kiện chưa được ghi nhận.]
+**v1.8 — Đồng bộ Kịch bản `05/05b v1.2` (`106` từ / `7` T-ID, `0` thay đổi bố cục) trên nền `v1.7` (kế thừa `v1.6` *Subject First — Container Last* `BP-05`/`BP-06`, `0` thẻ giấy).** Giữ nguyên `10` shot IDs / `5` beat / `T01..T07` (`106` từ). Cập nhật: (1) **Natural Runtime:** toàn bộ mốc `0:00–0:56` là cửa sổ tham khảo tiền kỳ — tại Tầng 8 căn thời lượng hoàn toàn theo take thật `Chuck Miller` (`~38.5 s` VO ước tính + `~3–4 s` tail gọn `S10`), không kéo ảnh hoặc nhạc để ép đủ `56 s`; (2) **Visual Variety:** giữ quyền chọn cỡ cảnh của đạo diễn (`MS` mở chặt `1.55x` tại `S01` -> *Spatial Reveal* `S02–03`, `WS` không cắt cánh quạt ngang tại `S05/07/09`); (3) **Synchronization:** khớp `short/06b v1.3` (`BGM-23` đã audition & `05b v1.2`), xóa tham chiếu `VF-07` cũ ở §2a `S05` (nền `#0E1217`), chốt `Alternatives §2b` (`AO-01` đã khép tại `task-992`, giữ `VA-32`/`VA-01`), và đồng bộ checklist `v1.8`.
 
----
+- **Master-frame-first:** Dựng bố cục hoàn chỉnh trước rồi tách thành lớp ảnh/phim thật, giấy/nền, typography động, nhãn nguồn, annotation. Không ép thiết kế vào danh sách FX có sẵn. AI chỉ tạo vật liệu trang trí trống (giấy ngà, film edge, tab, khung mực, ánh sáng nền); không tạo máy bay, người, ảnh lịch sử, chữ nguồn giả. Gắn disclosure theo D-219 khi dùng. Không skeletal animation, không 2.5D warp, không sửa nội dung chứng cứ.
+- **Grammar:** ưu tiên full-frame archive, exhibition hero, editorial dossier và comparison có mục đích; không lặp pan/zoom, spotlight, grid, nền side-blur. Chuyển động phim thật giữ `fit: "contain"`, tỷ lệ và tốc độ gốc; bố cục ngoài khung nguồn thiết kế chủ động. Không loop/hold kéo dài để đủ giây. Mỗi cửa sổ dài là cụm nhịp hình, không mặc định một ảnh kéo hết cửa sổ; nếu chưa đủ asset đúng mẫu, rút thời lượng hoặc mở discovery, không dùng nhầm mẫu.
+- **Evidence:** giữ nhãn riêng cho từng ảnh/clip, tách thời điểm ảnh khỏi sự kiện, không giả cùng cảnh/cùng tỷ lệ, không vẽ tuyến hoặc cấu trúc chưa có chứng cứ. Kiểm quyền/crop/attribution theo manifest trước render. `VA-08` loại bỏ; `0 T7`, `0 T8`, `[BAN-01/06]`. Không đổi HG-1, lời dẫn, title hoặc voice configuration.
+- **Timing:** Mốc shot là cửa sổ tham chiếu; T-ID trùng giữa hai shot là một câu VO liên tục, không gen lại. Sau take thật, căn cut theo từ neo và cadence, không retime VO, không kéo dài hình để lấp giây. Nếu cần retime các shot, cập nhật storyboard và audio cùng lúc, giữ đuôi đã khóa.
+- **9:16:** 1080×1920, safe zone x<=918, y=238..1340, source-tag y=238, phụ đề y=1210..1330; kiểm trên mobile. Không phóng ảnh ngang đến mất rotor. `AO-01` task-992 báo 9.2 KiB/s; chủ động tìm bản hợp pháp thay thế nếu có, nhưng không dùng AI làm H-21 giả.
+- **Master frames:** S01–03 hero H-21 (`MS -> WS` *Spatial Reveal*), S04 date dossier, S05 rotor detail, S06/S07 thế hệ piston–turbine, S08 callback, S10 end card. Chữ, giấy và ảnh tách lớp, không dùng viền vàng toàn khung. S07 Huey xuất hiện đúng T05; các mốc thời gian (`~56 s` trần tham khảo) sẽ co gọn tự nhiên theo voice take thật ở Tầng 8 (`~3–4 s` tail `S10` không VO). Không chèn VF-01 vào câu giới thiệu H-21; không giả footage lịch sử.
 
 ## 2. Bảng Phân cảnh Chi tiết 10 Trường (10-Field Shot-by-Shot Table)
 
 <!-- REQUIRED: SHOT_TABLE_10_FIELDS -->
-<!-- PARSER_CONTRACT: Giữ đúng 10 cột dữ liệu để tương thích 100% với storyboard_html.py và craft_signals.py:
-  Col 1: **`S01`** (Shot ID)
-  Col 2: B01 · "<cụm từ neo lời đã duyệt đúng ngôn ngữ>" hoặc B01 · VO=N/A (giữ mã Bnn)
-  Col 3: 0:00 - 0:04 (~4s) (Target Duration & Window — bắt buộc mở đầu bằng m:ss - m:ss)
-  Col 4: Framing & Composition (ECU/CU/MCU/MS/WS + vị trí điểm nhìn trong Safe Zone)
-  Col 5: Visual Content & On-Screen Text Layer (Mô tả hình ảnh + lớp chữ trên hình tách biệt phụ đề: `source-tag`/`dateline`/Callout/TEXT: NONE)
-  Col 6: Visual Purpose ([HOOK-CONTRAST] / [PROOF] / [ORIENTATION] / [SCALE] / [METAPHOR] / [BREATH] + lý do 1 dòng theo chức năng)
-  Col 7: Camera & Graphic Motion (Push-in / Pan / Tilt / Static hold có chủ đích + mã FX-nn)
-  Col 8: Asset Source & Integrity Tag ([Asset có sẵn: <file>] hoặc [Asset Spec mới: <spec> \| FALLBACK: <shot>] + [T1-ARCHIVE]..[T6-CONTEMPORARY])
-  Col 9: Lighting, Palette & Audio Cue (Màu sắc/ánh sáng + cue SFX-nn / BGM-nn đồng bộ)
-  Col 10: Transition & Safe-Zone Check (Cut/Dissolve + kiểm tra vùng an toàn UI & phụ đề)
--->
+<!-- PARSER_CONTRACT: Giữ đúng 10 cột dữ liệu để tương thích 100% với storyboard_html.py và craft_signals.py -->
 
 | Shot # | Khớp Beat & Cụm từ neo (`Beat & Anchor Cue`) | Thời lượng (`Window & ~s`) | Cỡ cảnh & Bố cục (`Framing`) | Nội dung Hình ảnh & Lớp Chữ trên hình (`Visual & On-Screen Text`) | Mục đích Thị giác (`Visual Purpose`) | Chuyển động Máy & Đồ họa (`Camera & FX Motion`) | Tư liệu Nguồn & Phân loại (`T1`–`T6`) | Ánh sáng, Bảng màu & Cue Âm thanh | Chuyển cảnh & Kiểm tra Safe Zone |
 | :---: | :--- | :---: | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **`S01`** | B01 · *"[3–5 chữ đầu của câu mở]"* | 0:00 - 0:04 (~4s) | Extreme Close-Up (ECU) · Tâm nhìn giữa khung an toàn | [Mô tả chi tiết vật lý/nghịch lý mở màn] · `TEXT: NONE` (không đè nhãn hành chính ở 0–3s) | `[HOOK-CONTRAST]` Gây đứt gãy thị giác ngay giây đầu tiên khi tắt tiếng | Slow Push-in `1.00 -> 1.08` (`micro-push`) | `[Asset có sẵn: VA-01_hero.jpg]` `[T1-ARCHIVE]` | Tương phản cao, nền tối làm nổi chi tiết · `SFX-01` mở màn | Hard Cut · Safe Zone `9:16` / `16:9` sạch |
-| **`S02`** | B01 · *"[cụm từ neo thứ hai]"* | 0:04 - 0:09 (~5s) | Medium Close-Up (MCU) · 1/3 trên | [Mô tả hiện vật/tài liệu định danh] · `TEXT: [`source-tag` Nguồn lưu trữ + `dateline` Địa điểm/Năm]` | `[PROOF]` Xác lập danh tính và xuất xứ vật chứng sau cú ngắt 0–3s | Slow Pan ngang mở rộng (`pan-and-tilt-reveal`) | `[Asset có sẵn: VA-02_context.jpg]` `[T1-ARCHIVE]` | Ánh sáng trung tính chuẩn bảng màu kênh · `BGM-01` vào nền | Cut theo nhịp lời · Chữ không chạm vùng phụ đề |
-| **`S03`** | B02 · VO=N/A | 0:09 - 0:16 (~7s) | Wide Shot (WS) · Bản đồ toàn khung | [Bản đồ định vị] · `TEXT: [Vùng, mốc và nguồn dễ đọc]` | `[ORIENTATION]` Cho người xem đủ thời gian đối chiếu hai vị trí | Giữ tĩnh có chủ đích (`map-journey`) | `[Asset Spec mới: Bản đồ định vị hai vùng \| FALLBACK: VA-03_archive_map.jpg]` `[T4-EXPLANATORY]` | Theo bảng màu ngách · giữ âm nền chủ ý | Dissolve 0.4s · Nhãn đọc rõ trên UI đích |
+| **`S01`** | B01 · T01 · Meet the Flying Banana, an early American troop transport in Vietnam... and yes, the nickname makes perfect sense. | 0:00 - 0:03 (~3s) | MS · `Spatial Reveal` `1.55x` thân cong H-21 `1080 px` tràn ngang | Mở chặt `VA-32` (`1.55x` thân cong chữ U) tràn **`100%` bề ngang `1080 px`** trên nền `#0E1217`, chuẩn bị kéo lùi lộ 2 cánh quạt khi T01 vang lên (`0` thẻ giấy kem). | [HOOK-CONTRAST] Bắt mắt người xem mobile ngay giây `0.5` bằng đường cong lạ lẫm của H-21. | `Spatial Reveal` (`1.55x -> 1.0x`) nối mượt sang `S02`. | `[Asset có sẵn: assets/images/VA-32_h21-inflight-banana-1963.jpg]` `[T1-ARCHIVE]` | BGM-23 · nền tối `#0E1217`; giữ màu ảnh gốc. không SFX mặc định | Giữ safe zone x<=918, y=238..1340; tràn `1080 px` ngang. |
+| **`S02`** | B01 · T01 · Meet the Flying Banana, an early American troop transport in Vietnam... and yes, the nickname makes perfect sense. | 0:03 - 0:06 (~3s) | WS · tiếp nối S01 (`Layer Reveal` `1080 px`) | Mở trọn `VA-32` (`1.0x`) rộng `1080 px`, tựa lớn **`Flying Banana`** / `H-21C Shawnee` (`SourceSerif4`) hòa trực tiếp vào dải tối chân ảnh. | [PROOF] Định danh Flying Banana đúng lúc mắt vừa thấy hết 2 cánh quạt. | Không cut; tựa hiện theo nhịp nói. | `[Asset có sẵn: assets/images/VA-32_h21-inflight-banana-1963.jpg]` `[T1-ARCHIVE]` | BGM-23 · chữ `#F4F1EA/#D4A34E`; không SFX mặc định | Giữ safe zone x<=918, y=238..1340; không cắt rotor. |
+| **`S03`** | B01 · T01 · Meet the Flying Banana, an early American troop transport in Vietnam... and yes, the nickname makes perfect sense. | 0:06 - 0:08 (~2s) | WS · tiếp nối S01 (`1080 px`) | Giữ `VA-32` đúng đối tượng T01 hết beat trước khi cắt sang bản đồ Sài Gòn `S04`. | [BREATH] Giữ nhận diện đúng H-21 hết T01, tránh cắt sang Huey sớm. | Không cut; giữ nhịp thở sang `S04`. | `[Asset có sẵn: assets/images/VA-32_h21-inflight-banana-1963.jpg]` `[T1-ARCHIVE]` | BGM-23 · giữ màu nguồn. không SFX mặc định | Giữ safe zone x<=918, y=238..1340; liền S01–S03. |
+| **`S04`** | B02 · T02 · In December nineteen sixty-one, H-twenty-one Shawnees arrived in Saigon with two American Army helicopter companies. | 0:08 - 0:15 (~7s) | WS · bản đồ tối `9:16` `Progressive Reveal` | **`8–9.8s` Establish** bản đồ tối trống (`102.6°E–115.6°E`); **`9.8–11.5s` Focus** pin Saigon + `Dec 11, 1961`; **`11.5–13.5s` Context** `8th & 57th Cos.`; **`13.5–15s` Spec Lock** chốt `Twin-rotor H-21C` + `Flightline photo dated Feb 1963 (separate record)` (**không lộ mã nội bộ `VA-01`**). | [ORIENTATION] Khám phá từng lớp thông tin đúng lúc narrator kể trên mobile không chồng chữ. | Push nhẹ `~3%` + 4 tầng *Progressive Reveal* + xung radar tại Sài Gòn. | [T4-EXPLANATORY: Natural Earth Dark Tactical Map 9:16] | BGM-23 · biển `#0E151E`, bờ `#D2A354`, xung `#D94B34`. SFX-04 tùy chọn ở mốc 9.8s | `PRIMARY RECORD` cách hẳn `SAIGON HARBOR`; `114°E` & `HOANG SA` gọn trong khung. |
+| **`S05`** | B02 · T03 · Notice that curved body and those two enormous rotors, one at each end. | 0:15 - 0:21 (~6s) | WS · `VA-01` `1080 px` tràn ngang | `VA-01` tràn **`100%` bề ngang `1080 px`** trên `#0E1217`, hai nhãn **`FRONT ROTOR` & `AFT ROTOR` đặt trên nền tối chữ + mũi tên viền tối** nổi rõ trên bầu trời xám, tựa `Twin Rotors` hòa mép dưới. | `[PROOF]` Giúp người xem nhận diện ngay 2 cụm cánh quạt mà lời dẫn vừa miêu tả | Bật tuần tự `FRONT -> AFT ROTOR` trên nền `#0E1217`. | `[Asset có sẵn: assets/images/VA-01_h21-shawnee-flightline-1963.jpg]` `[T1-ARCHIVE / T4-EXPLANATORY]` | BGM-23 · bảng chữ `#F4F1EA/#D4A34E`. không SFX mặc định | Giữ safe zone x<=918, y=238..1340; tương phản mũi tên cao. |
+| **`S06`** | B03 · T04 · But beneath that unusual shape was a heavy piston engine that struggled in Vietnam's tropical heat. | 0:21 - 0:28 (~7s) | WS · chữ nổi `BP-04` trên nền `VA-01` làm tối | Typography `Heavy Piston Engine` (`SourceSerif4`) & san hô `#D94B34` đặt trực tiếp trên nền **`VA-01` (`H-21C`, NARA Feb 1963) làm tối `20%`** (gắn badge `ARCHIVAL PHOTO: HQ USMC History Ch. 2 · NARA Feb 1963`), giữ trọn nhận diện `H-21` suốt `T04`. | [PROOF] Nêu giới hạn piston ngay trên bối cảnh H-21 mà không lộ sớm `Huey` trước `T05`. | Cut sang chữ nổi trực tiếp trên `VA-01` làm tối, nhạc hạ nhẹ. | `[Asset có sẵn: assets/images/VA-01_h21-shawnee-flightline-1963.jpg]` `[T4-EXPLANATORY / T1-ARCHIVE]` | BGM-23 · chữ `#F4F1EA/#D94B34` trên `VA-01` làm tối. không SFX mặc định | Giữ safe zone x<=918, y=238..1340; 0 cảnh Huey trong S06. |
+| **`S07`** | B03 · T05 · The Huey's lighter turbine offered more power for its weight, a real advantage in that heat. | 0:28 - 0:36 (~8s) | WS · `VF-03` `fit: "contain"` `1080 px` ngang | `VF-03` Huey Lai Khê giữ đúng tỷ lệ gốc **`fit: "contain"` phủ trọn `1080×730 px` bề ngang** (không crop dọc gây nhòe `480 px`), tựa `Gas Turbine Era` hòa vào dải scrim tối rìa dưới clip. | [PROOF] Giữ độ nét thực chất của tư liệu SD `VF-03` đồng bộ ngôn ngữ `1080 px` tràn ngang. | Chuyển động thật `fit: "contain"`, không zoom/blur; nhạc mở sáng. | `[Asset có sẵn: assets/clips/VF-03_foulke1524_uh1-laikhe-takeoff.mp4]` `[T1-ARCHIVE]` | BGM-23 · bảng màu kênh, giữ màu gốc `VF-03`. SFX-48 tùy chọn | Giữ safe zone x<=918, y=238..1340; phụ đề tách dưới rìa clip. |
+| **`S08`** | B04 · T06 · By June nineteen sixty-four, the American Army had withdrawn the H-twenty-one from combat in Vietnam. | 0:36 - 0:43 (~7s) | WS · `VA-01` `1080 px` callback 1964 | `VA-01` trở lại **tràn `1080 px` ngang** trên nền `#0E1217`, kicker đỏ san hô `JUNE 1964` + tựa `H-21 Withdrawn` hòa rìa dưới, ngày ảnh `Feb 1963` rõ ràng. | [PROOF] Khép chuyện H-21 trước khi mở teaser. | Hold vừa T06 trên nền `#0E1217`, không shutter. | `[Asset có sẵn: assets/images/VA-01_h21-shawnee-flightline-1963.jpg]` `[T1-ARCHIVE]` | BGM-23 · chữ `#D94B34/#F4F1EA`. không SFX mặc định | Giữ safe zone x<=918, y=238..1340; tách nguồn ảnh khỏi mốc 1964. |
+| **`S09`** | B04 · T07 · The Banana's chapter was over, but Vietnam's helicopter story was just getting started. | 0:43 - 0:51 (~8s) | WS · teaser `1080 px` `VF-04 -> VA-12 -> VA-29` | `VF-04` (`CH-47 Chinook`) -> `VA-12` (`AH-1G Cobra`) -> `VA-29` (`CH-54 Skycrane`, nhãn `U.S. ARMY (HILL 680)`) phủ trọn **`100%` bề ngang `1080 px` không hộp thẻ**, chú thích `Heavy-Lift Skycrane · 1 of Many Designs` (**không đặt CTA sớm trước `S10`**). | [SCALE] Giữ nhất quán `1080 px` tràn ngang và nhường CTA duy nhất cho `S10`. | Cắt 3 nhịp ngang `1080 px` nối tiếp trên `VF-04 -> VA-12 -> VA-29`, không flash. | `[Asset có sẵn: assets/clips/VF-04_arc31818_ch47-sling-1968.mp4, assets/images/VA-12_ah1g-cobra-camau-1971.jpg, assets/images/VA-29_ch54-hill680-bare-spine-1968.jpg]` `[T1-ARCHIVE]` | BGM-23 · nền `#0E1217`; giữ màu gốc. không SFX mặc định | Giữ safe zone x<=918, y=238..1340; bỏ từ `Watch` trước S10. |
+| **`S10`** | B05 · VO=N/A | 0:51 - 0:56 *(~3–5s tail tự nhiên)* | WS · end card trên `VF-01` + đủ ghi công `CC BY 3.0` | Title Long `The Helicopters of the Vietnam War Explained`, CTA `Watch next on Where They Stood` đặt trên `VF-01` crop `230 px` pillarbox làm tối (`28%`), gắn badge `VIDEO CONTEXT: US National Archives · 127-R-4819 (CC BY 3.0)` + ghi rõ `NARA 127-R-4819 (CC BY 3.0)` ở khối `Sources:`. | [ORIENTATION] Giữ sạch 1 CTA cuối và ghi công đầy đủ giấy phép `CC BY 3.0` của `VF-01`. | Chữ tĩnh gọn ~3–5s trên `VF-01` trôi nhẹ, fade nhạc cuối tự nhiên (không kéo tail đủ `56 s`). | `[Asset có sẵn: assets/clips/VF-01_usmc_medina-rotor-hd-1967.mp4]` `[T4-EXPLANATORY / T1-ARCHIVE]` | BGM-23 · nền `VF-01` tối, chữ `#F4F1EA/#D2A354`. không SFX mặc định | Đủ `127-R-4819 (CC BY 3.0)` ở badge lẫn `Sources:`; không VO. |
 
 ---
+
+---
+
+## 2a. Biên đạo Diễn tiến Thị giác (Motion Storyboard — `9:16 Level 3–4`)
+
+| Shot | Ngôn ngữ Diễn tiến | Initial State | Visual Development | Discovery | Final State | Transition Motivation |
+| :---: | :--- | :--- | :--- | :--- | :--- | :--- |
+| **`S01–03`** | *Spatial Reveal* | `VA-32` zoomed `1.55x` vào thân cong chữ U | Kéo lùi mượt + mở chữ `FLYING BANANA` lúc `3.2 s` | Tự thấy dáng cong & 2 rotor bay trên sông Việt | Khung toàn thân ổn định + chú thích `U.S. Army` | Chuyển thẳng vào lịch sử mốc đến (`S04`) |
+| **`S04`** | *Progressive Reveal* | Bản đồ tối `9:16` trống (`8–9.8s`) | Bật pin Saigon `Dec 11` $\rightarrow$ mở `8th/57th` $\rightarrow$ chốt `H-21C` | Không ngợp chữ trên màn hình điện thoại nhỏ | Toàn bộ hồ sơ khớp với lời câu `T02` | Trả về sân đỗ `VA-01` để chỉ 2 rotor (`S05`) |
+| **`S05`** | *Focus Transfer* | `VA-01` nguyên dáng `1080 px` trên nền tối `#0E1217` | Bật lần lượt mũi tên `FRONT ROTOR` $\rightarrow$ `AFT ROTOR` | Định vị trực quan hai đầu cánh quạt trước/sau | Cả 2 chốt vàng nằm gọn trên bầu trời trống | Mở động cơ piston bên trong (`S06`) |
 
 ## 2b. Phương án xử lý hình ảnh (`RULE-06-ALTERNATIVES`)
-
-<!-- REQUIRED: ALTERNATIVES_TABLE. Ghi phương án chọn. Chỉ so sánh khi có lựa chọn ảnh hưởng thực chất đến ý đồ. -->
-
+<!-- REQUIRED: ALTERNATIVES_TABLE. Ghi phương án chọn. -->
 | Shot | Phương án | Mô tả Ý tưởng Thị giác & Chuyển động | Đánh đổi (Trade-off) | Khuyến nghị |
 | :--- | :--- | :--- | :--- | :--- |
-| `S01` | A | [Ý tưởng hình ảnh mở đầu A] | [Ưu / nhược] | Khuyến nghị |
-| `S01` | B | [Ý tưởng hình ảnh mở đầu B khác biệt thực sự] | [Ưu / nhược] | |
+| S01–S03 | A | Một master frame H-21 `VA-32` liên tục (`1.55x MS -> 1.0x WS` *Spatial Reveal*) | Rõ vật thể, không cắt lặp | Chọn (`v1.7`) |
+| S01–S03 | B | Cắt crop ảnh rồi chuyển sang Huey sớm | Dễ hiểu nhầm vật thể và lặp | Loại |
+| S04–S06 | A | Bản đồ tối 4 nhịp `S04`, chỉ rotor `VA-01` `S05`, nền tối `VA-01` giải thích piston `S06` | Mỗi bố cục có nhiệm vụ riêng, không lộ `Huey` trước `T05` | Chọn (`v1.7`) |
+| S04–S06 | B | Tải cuộn phim `AO-01` từ Archive.org | CDN thực tế nghẽn `9.2 KiB/s` (`task-992`); không thỏa hiệp tiến độ khi `VA-32`/`VA-01` đủ sắc | Đóng (giữ `A`) |
+| S09–S10 | A | Teaser `1080 px` không CTA lặp ở `S09`, end card tĩnh `VF-01` `3–5 s` gọn ở `S10` | Không làm Short thành quảng cáo, khớp nhịp nói tự nhiên | Chọn (`v1.7`) |
 
----
+### 2c. Phản hồi Tín hiệu Thủ công (`craft_signals.py` — `2/12` signals flagged)
+- Kiểm tra trực tiếp trên `short/06_VISUAL_STORYBOARD.md v1.8`: `CR-02..CR-07`, `CR-09..CR-12` đều `none`. Hai tín hiệu còn lại được giải trình cụ thể:
+  - **`CR-01` (`JUSTIFIED` · `S01–S10` `MS`/`WS`):** `S01` mở chặt cỡ `MS` (`1.55x`), các cảnh ngang từ `S02` trở đi giữ `1080 px` tràn ngang theo tỷ lệ gốc (`WS` / `fit: "contain"`) để bảo toàn cả hai đầu cánh quạt hay tải treo (`VA-32/01`, `VF-03/04`, `VA-12/29`) theo quyền chọn cỡ cảnh của đạo diễn, luân phiên qua **6 bố cục chức năng** (*Hero `1.55x -> 1.0x` `S01–S03` $\rightarrow$ Bản đồ tối 4 nhịp `S04` $\rightarrow$ Rotor callouts `S05` $\rightarrow$ Typography trực tiếp trên `VA-01` tối `S06` $\rightarrow$ Phim `fit: "contain"` `VF-03` `S07` $\rightarrow$ Callback/Teaser `1080 px`/End card `S08–S10`*).
+  - **`CR-08` (`JUSTIFIED` · `VA-32` ở `S01–S03`, `VA-01` ở `S05/S06/S08`):** `S01–S03` là một Master Frame liên tục thực thi *Spatial Reveal* trên `VA-32` (`1.55x -> 1.0x`), còn `VA-01` phục vụ 3 chức năng khác nhau hoàn toàn (*chỉ 2 rotor `S05` -> nền tối chữ hạn chế piston `S06` không lộ Huey sớm -> callback 1964 `S08`*, không còn tham chiếu `VF-07` thừa).
 
 ## 3. Bảng Phụ thuộc Tư liệu / Hiệu ứng & Kiểm tra Moving Preview
-
 ### 3.1. Bảng Kiểm kê Phụ thuộc (`Dependency & Open Items Table`)
 | Hạng mục, mã Shot | Trạng thái | Chứng cứ, quyền và đường dẫn/spec | Phương án dự phòng hoặc trạng thái hình xem trước | Phụ trách, khi nào dùng dự phòng và minh chứng cần có |
-| :--- | :--- | :--- | :--- | :--- |
-| [Vật chứng], `S01` | Có sẵn | [VA, nguồn, quyền, điều kiện sẵn sàng, đường dẫn] | [Bản thực] | [Cách đã xác minh] |
-| [Bản đồ], `S03` | Dự kiến | [Spec, quyền, liên kết `TECH-REQUEST` nếu có] | [Có thể dựng từ tư liệu dự phòng đã đủ quyền, đánh dấu `[Preview: Fallback]`. Khung chỉ duyệt bố cục dùng `[Preview: Placeholder]`] | [Người/tầng chịu trách nhiệm, mốc chuyển, bằng chứng cần kiểm] |
+| :--- | :---: | :--- | :--- | :--- |
+| VA-01, VA-12, VA-29, VA-32 | READY (`v1.8`) | assets/images, nguồn theo manifest | S01 `1.55x -> S02/03` full `1080 px`; S05/S08/S09 tràn ngang | Đã kiểm mắt & render `10/10` khung `v1.8` |
+| VF-03, VF-04, VF-01 | READY (`v1.8`) | assets/clips, `fit: "contain"`, âm gốc tắt | `S07` `VF-03` `1080×730`; `S10` `VF-01` crop `230 px` pillarbox + ghi `CC BY 3.0` | Tầng 6/8 kiểm clip và nguồn |
+| AO-01 LC-47746a | CLOSED (`Archive CDN stalled`) | task-992 báo `9.2 KiB/s`; phương án A (`VA-32/01`) đạt chuẩn | Giữ ảnh lịch sử rõ nét thay cho chờ CDN | Đóng tại `v1.7–v1.8` |
+| T4 master frames | READY (`v1.8`) | D-219, không chữ/nguồn giả | Đã dựng vector bản đồ tối `S04` & `BP-05/06` | Trình Owner qua moving preview `HG-2` |
+| BGM-23 / SFX | READY (`06b v1.3`) | `06b v1.3` (`BGM-23` `90.0s` đã audition) | Bỏ cue thừa, giữ optional `SFX-04/48` A/B tại Tầng 8 | Owner nghe kiểm `EP03_short_moving_preview.mp4` tại `HG-2` |
 
-### 3.2. Kiểm tra Đoạn Xem thử Chuyển động 60–90s (`Procedure 6 — Bắt buộc cho mọi video Long 16:9`)
-- **Áp dụng:** [`Bắt buộc (Long 16:9)` / `N/A — Bản Short 9:16`]
-- **Đoạn và lý do chọn (60–90 s, có điểm cắt vào/ra):** [Beat, mốc giây và rủi ro cần thử].
-- **Đường dẫn và cơ sở giọng/phụ đề:** [Tệp, giọng thử/giọng đúng cấu hình hoặc đoạn không có lời, một lớp phụ đề khi có lời].
-- **Kiểm tra hình tĩnh và HTML:** [Cửa mở, phát hiện chính và phần kết. Ghi khung thật, dự phòng và placeholder].
-- **Kết quả xem/nghe đoạn chuyển động:** [Ghi phần đã xem hoặc nghe, nhịp và kết nối, mốc chưa xác minh, kết luận và xử lý].
-
----
+### 3.2. Kiểm tra Đoạn Xem thử Chuyển động (`Procedure 6`)
+- **Bản dựng chuyển động dọc `9:16` đầy đủ (`0:00–0:56` trần tham khảo — `v1.8` đồng bộ `05 v1.2`):** Đã xuất và kiểm mắt/tai trực tiếp [`short/preview/EP03_short_moving_preview.mp4`](preview/EP03_short_moving_preview.mp4) (`1080×1920`, `24 fps`, `BGM-23` đã audition): `S01` mở `1.55x MS` sang `S02–03` `Flying Banana` `1080 px`, `S04` sạch `0` mã nội bộ & `0` chồng chữ, `S05` tương phản cao trên nền `#0E1217`, `S06` giữ `VA-01` H-21 (`0` Huey sớm), `S07` giữ `VF-03` `fit: "contain"` `1080×730 px`, `S09` `VF-04 -> VA-12 -> VA-29` tràn `1080 px` không CTA lặp, và `S10` đủ `NARA 127-R-4819 (CC BY 3.0)`. Thời lượng cuối cùng sẽ co giãn tự nhiên theo voice take thật ở Tầng 8.
+- **Khung tĩnh & HTML:** Đã render lại `10/10` khung `v1.8` tại [`short/preview/`](preview/) và kiểm [`short/en/06_VISUAL_STORYBOARD_review.html`](en/06_VISUAL_STORYBOARD_review.html).
 
 ## 4. Kiểm tra Trước Cổng QG-6 (Evaluation Matrix — 1:1 Rule Binding)
-
 <!-- REQUIRED: STORYBOARD_EVALUATION_CHECKLIST -->
-- [ ] `[QG6-CRIT-1]`: (`[RULE-06-PRODUCTION-GROUNDING]`, `[RULE-06-VALUE-ADD-VISUALS]`): All ten fields are populated. Stable beat IDs, language anchors or visual-only markers, time windows, purpose tags and rationale connect each shot to its sequence. New specs use the existing dependency and fallback mechanism.
-- [ ] `[QG6-CRIT-2]`: (`[RULE-06-VISUAL-INTEGRITY]`): Check T1–T6 (plus T8 only on authorized illustration tracks; never on archival-only tracks), original provenance, claim relationship, transformation, rights, readiness and readable localized labels. T7 is prohibited. Cleared, executable and evidence-safe fallbacks preserve intended payoffs. Unresolved material blockers or central payoffs preclude PASS.
-- [ ] `[QG6-CRIT-3]`: Check connected shot and beat timing, deliberate non-VO holds, niche pacing and actual platform/aspect/UI legibility. Reconcile overrun with shot timing or Layer 4 before considering a script edit.
-- [ ] `[QG6-CRIT-4]`: (`[RULE-06-MAP-SELF-EXPLANATORY]`): Text roles and captions are distinct. Reinforcement is purposeful and disclosures remain readable. Maps communicate on mute with the context and source the shot needs. Use animation where it helps or is specifically required.
-- [ ] `[QG6-CRIT-5]`: (`[RULE-06-AUDIO-STANDARD]`): Four-layer plan supports the approved listening intent. Verify stock and provenance. Document narrative function, mix targets with units, and timing. Distinguish planned levels from measured evidence and hand final mix checks to Layer 8.
-- [ ] `[QG6-CRIT-6]`: (`[RULE-06-ALTERNATIVES]`, `[RULE-06-NOVELTY]`): Review motifs, composition, continuity, emotional progression and sound across sequences. Explain the chosen treatment and material alternatives. Preserve identity and the limits of archival evidence.
-- [ ] `[QG6-CRIT-7]`: (`[RULE-06-PREVIEW-BEFORE-GATE]`): Each shot has a rendered frame and the HTML review has zero missing required files. Verify opening, payoffs and ending. Check focal point, legibility, localization and UI overlap. Mark any placeholder or fallback and record readiness separately.
-- [ ] `[QG6-CRIT-8]`: (`Procedure 3 CTA Handoff`): Realize the approved CTA/end-screen or omission. Keep spoken content exact and carry language-specific anchors and holds into retiming. Any narration change goes through Layer 5.
-- [ ] `[QG6-CRIT-9]`: (`Procedure 6 Long-Form Motion Audit`): All Long 16:9 projects have an inspected, high-risk `60–90 s` moving preview. Record reason, path, timecodes, voice basis, what was verified and verdict. Check continuity, holds and any text-card run in context. Short: `N/A — Short`.
-- [ ] `[QG6-CRIT-10]`: (`Procedure 7 Niche Handoff`, `[RULE-06-GATE-SEQUENCE]`): Verify niche handoffs and document authorized open dependencies with fallback, responsible stage, verification evidence and activation condition. Keep `QG-6 → QG-7 → 🔴 HG-2`.
+- [x] `[QG6-CRIT-1]`: Đủ 10 cột, `S01..S10`, `T01..T07`, giữ quyền chọn cỡ cảnh `MS`/`WS`.
+- [x] `[QG6-CRIT-2]`: Đúng nguồn, tách `Dec 1961` vs `Photo: Feb 1963`, `0` `T7`/`T8`/`VA-08`.
+- [x] `[QG6-CRIT-3]`: Áp dụng **Natural Runtime** (`56 s` chỉ là mốc trần tham khảo; `Chuck Miller` take thật ở Tầng 8 quyết định cắt dựng, không kéo ảnh/nhạc lấp giây).
+- [x] `[QG6-CRIT-4]`: Kiểm chặt safe zone `9:16` (`x <= 918 px`, `source-tag` `y=238`, phụ đề `y <= 1340 px`) trên cả 10 khung và file MP4 dọc.
+- [x] `[QG6-CRIT-5]`: Đồng bộ `short/06b_AUDIO_DESIGN.md v1.3` (`05b v1.2`) (`BGM-23` đã audition `90.0 s`, `check_stock.py` `exit 0`).
+- [x] `[QG6-CRIT-6]`: Đã cập nhật sạch Alternatives §2b (khép `AO-01`) và giải trình `CR-01 / CR-08` tại §2c (`craft_signals.py`).
+- [x] `[QG6-CRIT-7]`: Đã render `10/10` frame `v1.8` (phụ đề `v1.2`) và đồng bộ trang HTML (`0` missing files).
+- [x] `[QG6-CRIT-8]`: Thẻ `S10` tail tự nhiên `~3–5 s` sạch sẽ dẫn **`The Helicopters of the Vietnam War Explained`** (CTA trung tính theo nền tảng).
+- [x] `[QG6-CRIT-9]`: Long `60–90s` N/A cho Short; đã xuất & kiểm đầy đủ bản chuyển động dọc `EP03_short_moving_preview.mp4` (`v1.8`, phụ đề `v1.2`) theo `03_STYLE_GUIDE.md` §1.4.
+- [x] `[QG6-CRIT-10]`: Đồng bộ `short/06 v1.8`, `short/06b v1.3`, `short/en/05 & 05b v1.2`, `Episode-Research-Notes.md`, sạch `check_stock`/`check_docs`, sẵn sàng tái kiểm `QG-7` $\rightarrow$ trình `🔴 HG-2`.

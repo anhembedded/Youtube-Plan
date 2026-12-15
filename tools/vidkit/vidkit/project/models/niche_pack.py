@@ -130,6 +130,7 @@ class NichePack:
     review: ReviewProfile = field(default_factory=ReviewProfile)
     sheet_step: float = 1.0
     subtitles: SubtitleStyle = field(default_factory=SubtitleStyle)
+    subtitles_portrait: SubtitleStyle | None = None
     script: ScriptTemplate = field(default_factory=ScriptTemplate)
     voice: VoiceSettings = field(default_factory=VoiceSettings)
     join: JoinSettings = field(default_factory=JoinSettings)

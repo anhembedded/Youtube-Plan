@@ -1,0 +1,1 @@
+{"clip": "../../assets/clips/VF-17_usaf38641_uh34-flight-1964.mp4", "d": 12.235, "map": "PL-509a_s09-map1.png", "mh": 132723, "split": "v1"}

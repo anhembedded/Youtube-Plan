@@ -104,10 +104,12 @@ class ProjectSceneBuilder(SceneGraphBuilder):
     def subtitle_setup(self, spec: SceneFileSpec, project: VideoProject) -> tuple:
         """`(scene, burned, size, bottom, edge, highlight)` of every scene: all that decides how the words look in the picture."""
         burned = self._delivery.plan(project).burned
-        return tuple((s.name, burned and s.subtitles, *self._subtitle_style(s)) for s in spec.scenes)
+        frame_size = (project.width, project.height)
+        return tuple((s.name, burned and s.subtitles, *self._subtitle_style(s, frame_size)) for s in spec.scenes)
 
-    def _subtitle_style(self, spec: SceneSpec) -> tuple:
-        st, ovr = self._pack.subtitles, spec.subtitle_override
+    def _subtitle_style(self, spec: SceneSpec, size: tuple[int, int]) -> tuple:
+        st = self._pack.subtitles_portrait if (size[1] > size[0] and self._pack.subtitles_portrait is not None) else self._pack.subtitles
+        ovr = spec.subtitle_override
         return tuple(getattr(ovr, key) if ovr is not None and getattr(ovr, key) is not None else getattr(st, key) for key in ("size", "bottom", "edge", "highlight"))
 
     @staticmethod
@@ -274,5 +276,5 @@ class ProjectSceneBuilder(SceneGraphBuilder):
             self._note(origins, spec, out[-1], "/title")
         if spec.subtitles:
             mine = [(c.start - span.start, c.end - span.start, c.text) for c in cues if c.end > span.start and c.start < span.end]
-            out.append(SubtitleLayer(mine, whole, *self._subtitle_style(spec)))
+            out.append(SubtitleLayer(mine, whole, *self._subtitle_style(spec, scope.size)))
         return out
