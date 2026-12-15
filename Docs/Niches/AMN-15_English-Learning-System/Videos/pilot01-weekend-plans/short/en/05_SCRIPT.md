@@ -11,7 +11,7 @@
 - **Ngày lập:** 2026-12-15
 - **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.2` · `UPSTREAM_VERSIONS: 01 v1.1, 02 v1.0, Short 03 v1.2 (HG-1 đã duyệt), Short 04 v1.3 (QG-4 PASS)` · `LAST_VALIDATED: 2026-12-15 (rà chữ, nguồn, parity và dự toán; đã đo take; chờ nghe duyệt)`
 - **Cổng chất lượng:** `QG-5`
-- **Trạng thái:** 🟡 Draft — Creative Revision; đã có take đúng cấu hình, chờ nghe duyệt diễn xuất.
+- **Trạng thái:** 🟢 Pass (QG-5) · Voice v1.2 đã được Owner nghe duyệt.
 
 ## 1. Nhật ký Ba Lượt Viết & Sàng lọc Nhịp câu
 
@@ -113,9 +113,9 @@ Rà ở cấp văn bản. Chưa nghe take Jessica/Mark, chưa xem animatic; khô
 | Tiêu chí | Trạng thái |
 | :--- | :--- |
 | QG5-CRIT-1, QG5-CRIT-3, QG5-CRIT-4, QG5-CRIT-6, QG5-CRIT-8 | Đã rà chữ; đã đối chiếu hai cụm và mã nguồn với dossier. Payoff và cue mới đã được đối chiếu với Short 03 v1.2 và Short 04 v1.3. |
-| QG5-CRIT-2, QG5-CRIT-5, QG5-CRIT-7 | Đã tính số từ và thời lượng dự toán; đã chạy sàng lọc lời và so 05b, chưa đo take. |
-| QG5-CRIT-9, QG5-CRIT-10, QG5-CRIT-11 | Đã rà chữ và tám chiều; chờ nghe đánh giá giọng thực, kiểm animatic, chất hài, nhịp punchline và nghe hiểu. |
+| QG5-CRIT-2, QG5-CRIT-5, QG5-CRIT-7 | Đã tính số từ và thời lượng dự toán; đã chạy sàng lọc lời và so 05b, đã đo sáu take, tổng 9,28 giây, vừa cửa sổ từng beat. |
+| QG5-CRIT-9, QG5-CRIT-10, QG5-CRIT-11 | Đã rà chữ và tám chiều; Owner đã nghe duyệt. Tầng 6/7 kiểm chất hài và nghe hiểu khi ghép hình. |
 
-**Kết luận:** QG-5 🟡 Draft — chưa PASS. Chỉ chuyển sang khóa sản xuất sau khi nghe take đúng cấu hình và xác minh cue qua animatic.
+**Kết luận:** QG-5 🟢 PASS ngày 2026-12-15. Owner xác nhận “OK ngon ruif do” sau bản nghe thử 28 giây. Sáu take đã chốt cho Tầng 6. Camera, reveal và khả năng đọc khi ghép hình được kiểm ở QG-6/7.
 
 **Chuyển giao:** Short 03 v1.2, Short 04 v1.3 và 05b đã đồng bộ đề xuất. Theo phạm vi đã duyệt, cập nhật 06 Visual Storyboard, 06b Audio Design, 07 Review, 08 Final QC và Publish Pack theo revision đã duyệt. Không tự động đổi Human Gate hoặc cấu hình giọng. Không coi bản croissant đã duyệt trước đây là sai canon; đây là đề xuất creative replacement.

@@ -76,4 +76,4 @@ Gắn CK-03 với nguyên nhân thể hiện trên hình. Dùng lịch thứ B�
 
 - **Lịch sử:** Owner duyệt `Blueprint v1.0` ngày 2026-12-03, lời duyệt *“Duyet”*. Tiêu đề, cấu trúc và kết của phiên bản đó được ghi lại trong Git.
 - **Bản duyệt lịch sử:** v1.1, lời “duyet” ngày 2026-12-15, hướng croissant. **Bản duyệt v1.2 ngày 2026-12-15:** `REVALIDATION_SCOPE` chỉ gồm Short EN, tầm nhìn cuộc gọi, payoff đối đáp và VO ở BS04–05. Giữ tiêu đề, hai CK, giờ hẹn và tình bạn.
-- **Sau HG-1:** đã kiểm lại [Architecture v1.3](04_STORY_ARCHITECTURE.md). [Script v1.2](en/05_SCRIPT.md) và 05b khớp lời, chờ nghe take để chốt QG-5.
+- **Sau HG-1:** đã kiểm lại [Architecture v1.3](04_STORY_ARCHITECTURE.md). [Script v1.2](en/05_SCRIPT.md) và 05b khớp lời, đã được Owner nghe duyệt và chốt QG-5.
