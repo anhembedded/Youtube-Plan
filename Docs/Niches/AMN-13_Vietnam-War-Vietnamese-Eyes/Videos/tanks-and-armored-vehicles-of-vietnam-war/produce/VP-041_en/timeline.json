@@ -4,7 +4,12 @@
     "PL-501": {
       "file": "plates/PL-501_va10-vertical.jpg",
       "subjects": {
-        "hero": [0.1, 0.25, 0.9, 0.65]
+        "hero": [
+          0.1,
+          0.25,
+          0.9,
+          0.65
+        ]
       }
     },
     "PL-502": {
@@ -13,7 +18,12 @@
     "PL-503": {
       "file": "plates/PL-503_va12-barrels-v.jpg",
       "subjects": {
-        "hero": [0.05, 0.22, 0.95, 0.65]
+        "hero": [
+          0.05,
+          0.22,
+          0.95,
+          0.65
+        ]
       }
     },
     "PL-504": {
@@ -28,13 +38,23 @@
     "PL-507": {
       "file": "plates/PL-507_va11-hue-v.jpg",
       "subjects": {
-        "hero": [0.48, 0.24, 0.9, 0.56]
+        "hero": [
+          0.48,
+          0.24,
+          0.9,
+          0.56
+        ]
       }
     },
     "PL-508": {
       "file": "plates/PL-508_va11-masonry-v.jpg",
       "subjects": {
-        "hero": [0.2, 0.24, 0.85, 0.6]
+        "hero": [
+          0.2,
+          0.24,
+          0.85,
+          0.6
+        ]
       }
     },
     "PL-512": {
@@ -43,7 +63,12 @@
     "PL-509": {
       "file": "plates/PL-509_va12-reflection-v.jpg",
       "subjects": {
-        "hero": [0.08, 0.24, 0.92, 0.64]
+        "hero": [
+          0.08,
+          0.24,
+          0.92,
+          0.64
+        ]
       }
     },
     "PL-510": {
@@ -166,16 +191,16 @@
             "fx": "map-journey",
             "look": "dark",
             "window": [
-              101.0,
-              117.5,
-              3.5,
-              22.5
+              101.8,
+              117.0,
+              5.2,
+              21.0
             ],
             "descend_from": [
-              98.0,
-              120.5,
-              1.5,
-              24.5
+              97.5,
+              120.0,
+              4.0,
+              23.5
             ],
             "border_policy": "dashed",
             "fill": true,
@@ -371,7 +396,8 @@
             "picture": "PL-502",
             "dz": 0.0,
             "transparent": true,
-            "source": "backdrop"
+            "source": "backdrop",
+            "enter": "fade"
           }
         },
         {
@@ -434,7 +460,7 @@
             "fx": "source-tag",
             "category": "record",
             "badge": "",
-            "text": "Footage: U.S. DoD 1962 Demo (PIN 28715 · PD)",
+            "text": "Footage: U.S. DoD / NARA 1962 Demo (ARC 28715 · PD)",
             "x": 0.067,
             "y": 0.123,
             "size": 42,
@@ -482,7 +508,7 @@
             "fx": "source-tag",
             "category": "record",
             "badge": "",
-            "text": "Footage: NARA / USMC 1966 Patrol (PIN 27007 · PD)",
+            "text": "Footage: U.S. Army / DoD 1966 (PIN 27007 · PD)",
             "x": 0.067,
             "y": 0.123,
             "size": 42,
@@ -516,7 +542,7 @@
             "badge": "",
             "text": "Map: Natural Earth · Historical Orientation",
             "x": 0.067,
-            "y": 0.123,
+            "y": 0.11,
             "size": 42,
             "edge": 0.0,
             "panel": false
@@ -594,7 +620,7 @@
             "fx": "source-tag",
             "category": "photo",
             "badge": "",
-            "text": "Credits: NARA (PD), USMC (PD), Wikimedia (CC BY-SA 3.0)",
+            "text": "Credits: U.S. Army / NARA (PD), Z3144228 (CC BY-SA 4.0)",
             "x": 0.067,
             "y": 0.123,
             "size": 42,

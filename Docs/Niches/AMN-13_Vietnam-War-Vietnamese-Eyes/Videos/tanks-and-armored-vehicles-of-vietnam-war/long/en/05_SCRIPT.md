@@ -38,6 +38,8 @@
 <!-- RULE: Mọi câu khẳng định dữ kiện phải ghi kèm mã bằng chứng [F-n], nhận định [I-n], giả thuyết [H-n] hoặc giai thoại [U-n]. -->
 <!-- RULE: CẤM TUYỆT ĐỐI BỊA ĐẶT TÂM LÝ [RED-03] (Không tự suy diễn nội tâm hoặc bịa thoại khi không có nhật ký/hồi ký gốc). -->
 
+> **Ghi chú đồng bộ thời lượng thực đo (`QG-6 · VP-042_en`):** Các mốc giờ dưới tiêu đề Beat (`0:00 - 10:05`) là **mốc ước lượng nháp từ `04 v1.1`** trước khi thu giọng. Tổng độ dài thực đo của `70/70` tệp giọng `Chuck Miller` là **`384.08 s` (`6:24.08`)** và tổng thời lượng dựng chuẩn sau nhịp nghỉ hữu cơ (`D-212`) là **`468.50 s` (`7:48.50`)** (`S01..S35`) — ánh xạ từng giây chính xác nằm tại [`06_VISUAL_STORYBOARD.md`](06_VISUAL_STORYBOARD.md) §2 & §3. Toàn bộ lời đọc `T01..T70` giữ nguyên `100%` không đổi.
+
 ### Phân đoạn 1 (`SEQ-01`): The Oddest Machines (`0:00 - 0:42`)
 
 #### Beat `B01` (`0:00 - 0:22` · `22s`: `non_vo=3s`, `VO avail=19s` · trần `38`, viết `35` từ) — Visual Surprise & Early Ontos Answer

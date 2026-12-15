@@ -8,10 +8,10 @@
 | VA-10 | `../../assets/images/VA-10_m50-ontos-vietnam-1967.jpg` | USMC Archive / Vietnam 1967 | Public domain | 2026-12-15 |
 | VA-11 | `../../assets/images/VA-11_m50-ontos-hue-1968.jpg` | USMC Archives / Hue 2/1968 | CC BY 2.0 | 2026-12-15 |
 | VA-12 | `../../assets/images/VA-12_m50-ontos-museum-2023.jpg` | J. Schierbecker / Wikimedia Commons (2023) | CC BY-SA 4.0 | 2026-12-15 |
-| VA-21 | `../../assets/images/VA-21_t54-tank-848-hcmc-museum.jpg` | Wikimedia Commons (T-54 #848) | CC BY-SA 3.0 | 2026-12-15 |
-| VA-23 | `../../assets/images/VA-23_m48a3-hosed-down-mud-vietnam.jpg` | NARA / USMC | Public domain | 2026-12-15 |
-| VF-05 | `../../assets/clips/VF-05_27007_m48-jungle-1966.mp4` | NARA / USMC PIN 27007 (1966) | Public domain | 2026-12-15 |
-| VF-11 | `../../assets/clips/VF-11_28715_m50-ontos-field.mp4` | U.S. DoD PIN 28715 (1962 Demo) | Public domain | 2026-12-15 |
+| VA-15 | `../../assets/images/VA-15_t54-tank-hanoi-museum.jpg` | Z3144228 / Vietnam Military History Museum (2017) | CC BY-SA 4.0 | 2026-12-15 |
+| VA-23 | `../../assets/images/VA-23_m48a3-hosed-down-mud-vietnam.jpg` | NARA / U.S. Army | Public domain | 2026-12-15 |
+| VF-05 | `../../assets/clips/VF-05_27007_m48-jungle-1966.mp4` | U.S. Army / DoD PIN 27007 (1966) | Public domain | 2026-12-15 |
+| VF-11 | `../../assets/clips/VF-11_28715_m50-ontos-field.mp4` | U.S. DoD / NARA ARC 28715 (1962 Demo) | Public domain | 2026-12-15 |
 | PL-401 | `plates/PL-401_vf11-vertical.mp4` | VF-11 DAR 4:3 framed over dark Obsidian blur | Public domain | 2026-12-15 |
 | PL-402 | `plates/PL-402_vf05-vertical.mp4` | VF-05 DAR 4:3 framed over dark Obsidian blur | Public domain | 2026-12-15 |
 | PL-501 | `plates/PL-501_va10-vertical.jpg` | VA-10 M50 Ontos Vietnam 1967 plate | Public domain | 2026-12-15 |
@@ -24,7 +24,7 @@
 | PL-508 | `plates/PL-508_va11-masonry-v.jpg` | VA-11 tight masonry street crop | CC BY 2.0 | 2026-12-15 |
 | PL-512 | `plates/PL-512_hughes-caption.png` | Transparent attribution Col. Stanley Hughes | In-house | 2026-12-15 |
 | PL-509 | `plates/PL-509_va12-reflection-v.jpg` | VA-12 museum reflection plate | CC BY-SA 4.0 | 2026-12-15 |
-| PL-510 | `plates/PL-510_funnel-armor-v.jpg` | Cleared armor collage VA-23, VA-03, VA-21 (#848) | Cleared PD / CC BY-SA | 2026-12-15 |
+| PL-510 | `plates/PL-510_funnel-armor-v.jpg` | Cleared armor collage VA-23, VA-03, VA-15 (T-54) | Cleared PD / CC BY-SA 4.0 | 2026-12-15 |
 | PL-511 | `plates/PL-511_hue-map-overlay.png` | Transparent editorial header for Hue map | In-house | 2026-12-15 |
 | VO-01 | `../../assets/audio/T01_narrator_stand_out.mp3` | ElevenLabs Chuck Miller eleven_v4 | In-house | 2026-12-15 |
 | VO-02 | `../../assets/audio/T02_narrator_m50_ontos.mp3` | ElevenLabs Chuck Miller eleven_v4 | In-house | 2026-12-15 |

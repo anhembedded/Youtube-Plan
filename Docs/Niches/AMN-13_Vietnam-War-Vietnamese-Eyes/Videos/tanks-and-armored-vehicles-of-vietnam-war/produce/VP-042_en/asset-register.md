@@ -51,7 +51,7 @@
 | PL-335 | `plates/PL-335_benhet-hdr.png` | EP-06 Long exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-15 |
 | PL-336 | `plates/PL-336_benhai-map-hdr.png` | EP-06 Long exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-15 |
 | PL-337 | `plates/PL-337_t54-848-hdr.png` | EP-06 Long exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-15 |
-| PL-338 | `plates/PL-338_sheridan-train-badge.png` | EP-06 Long exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-15 |
+| PL-338 | `plates/PL-334b_sheridan-train-badge.png` | EP-06 Long exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-15 |
 | VO-01 | `../../assets/audio/T01_narrator_b01_01.mp3` | ElevenLabs Chuck Miller eleven_v4 | In-house | 2026-12-15 |
 | VO-02 | `../../assets/audio/T02_narrator_b01_02.mp3` | ElevenLabs Chuck Miller eleven_v4 | In-house | 2026-12-15 |
 | VO-03 | `../../assets/audio/T03_narrator_b01_03.mp3` | ElevenLabs Chuck Miller eleven_v4 | In-house | 2026-12-15 |
