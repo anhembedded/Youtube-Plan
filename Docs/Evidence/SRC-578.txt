@@ -1,0 +1,84 @@
+Project Gutenberg, trang 'Permission How-To' (https://www.gutenberg.org/policy/permission.html). Đọc 2026-12-15, trích tự động.
+
+
+Permission How-to | Project Gutenberg
+Open Search
+X
+Close Search
+Go!
+ Donate 
+About
+▼
+About Project Gutenberg 
+Reading Options & Kindle
+Contact Us
+History &amp; Philosophy
+Help Pages
+Offline Catalogs
+Donate
+Frequently Downloaded
+Main Categories
+Reading Lists
+Search Options
+Frequently Downloaded
+Main Categories
+Project Gutenberg Permissions, Licensing and other Common Requests
+Overview
+Project Gutenberg receives many requests for permissions to use eBooks, images from eBooks, or extracts. Most such requests do not need a custom response, since permission is included in the items themselves (even for commercial use), or in the narrative below.
+This How-To provides responses to the most common inquiries. If your inquiry is not addressed, please email 
+the leadership
+ with your permission requests. Responses are typically received within a day or so (or, re-send your request!).
+Contents
+Most permissions not needed
+Terms of Use
+Trademark Permission to “Trade On” the Project Gutenberg name
+Crediting
+Linking
+Project Gutenberg as Publisher
+Quotes and extracts from Project Gutenberg items
+Copyright page and trademarks from Source
+Citing Project Gutenberg
+No paperwork
+US only
+No “sweat of the brow”
+For copyrighted content
+Commercial use of Project Gutenberg trademark
+Higher resolution images
+More details on items
+Reporting errata 
+Most permissions not needed
+Most permission requests we receive do not require a custom response. The vast majority of Project Gutenberg eBooks are in the public domain in the US. This means that nobody can grant, or withhold, permission to do with this item as you please.
+“As you please” includes any commercial use, republishing in any format, making derivative works or performances, etc. Read more about the public domain in 
+Wikipedia
+.
+Terms of Use
+All use of the web site and content at www.gutenberg.org is subject to its Terms of Use. Find them on the main page of 
+www.gutenberg.org
+.
+Trademark Permission to “Trade On” the Project Gutenberg name
+The name “Project Gutenberg” is a registered trademark. The 
+Small Print License
+ guides terms of use. Basically, you need to pay royalties for commercial use (mentioned below). This restriction is mainly to prevent you selling things that might be mis-perceived as being sold and/or supported by Project Gutenberg, when Project Gutenberg has no involvement. It is intended to recognize the value of the Project Gutenberg name.
+No permission is needed for non-commercial use. So, for example, you can freely redistribute any eBook, anywhere, any time, with or without the “Project Gutenberg” trademark included. The Small Print has more details. Note that if you are not in the US, you must confirm yourself whether an item is free to redistribute where you are.
+Linking
+No permission is needed to link to www.gutenberg.org or to any page or address within it.
+To link to a specific eBook, link to the landing page for that eBook, not to specific files. So, for example, you would link to www.gutenberg.org/ebooks/19033 rather than “deep linking” to the specific HTML, plain text, etc. www.gutenberg.org prohibits deep links automatically (based on the HTTP referrer), because from time to time the underlying structure of an eBook might change.
+More detail, mostly for webmasters, is in our 
+linking
+ document.
+Crediting
+No permission is needed to credit Project Gutenberg as the source of something you use. This applies even for commercial use. A link to the landing page (wherebot HTML AND ebook files are presented) of a book is appreciated.
+Project Gutenberg as Publisher
+Project Gutenberg does not promise or enforce adherence to any particular source item. We typically make each eBook from a single print book, but sometimes multiple print books are used. Even with a single print book, we might make changes: spelling modernization (though we generally prefer the original spelling), dehyphenation, conversion to HTML or other formats, etc. Therefore, we are the publisher of our eBooks, even if print sources were used from prior publishers.
+Sometimes an eBook will include mention of its source, and even then, this is can’t be assumed that our eBooks are identical to that source print book.
+Quotes and extracts from Project Gutenberg items
+No permission is needed to use quotes from Project Gutenberg items (in the US, this would be “fair use”). This applies for all use, including commercial use. In other words, no royalties are due for quotes even if they are used for commercial products.
+It is always OK to cite Project Gutenberg as the publication source (see below for how to cite), and it is also OK to not cite Project Gutenberg: your choice.
+Copyright page and trademarks from Source
+Sometimes an eBook will include a transcription or image of the original title page, verso (obverse) or other pages from a source print book used for the eBook. This may include a copyright statement, which will usually be before 1964 (see our 
+“copyright how-to”
+ for details). This does not mean that item is still copyrighted. The header/footer in the eBook from Project Gutenberg will mention that such items are in the public domain in the US.
+Similarly, eBooks might include images or text that are (or were) trademarks in the US or elsewhere. This might include print publisher names or marks, publication associations, or marks depicted as images or words within the eBooks. Project Gutenberg is providing such items “as is,” with no representation of ownership, or whether any such marks are still active.
+It is permitted, but not required, for our volunteer eBook producers to include front matter from print books they use.
+Citing Project Gutenberg
+You can use any standard bibliographic format to cite the eBooks you find in Project Gutenberg. We use “Urbana, Illinois” as the publication source, since that is the historic home of our efforts. Note that the publication date is also known as the “release date”, which is included in each Project Gutenberg eBook’s header inform

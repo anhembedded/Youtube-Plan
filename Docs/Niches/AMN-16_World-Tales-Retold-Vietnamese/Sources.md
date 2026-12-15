@@ -7,6 +7,11 @@ Sổ đăng ký chung: [Docs/README.md §7](../../README.md#7-source-register).
 | SRC-571 | Dynamoi, "Vietnam YouTube RPM (2026)" ([bản lưu](../../Evidence/SRC-571.txt)); số đo trên các kênh kết nối với nhà cung cấp, không phải mức cả nước | Số liệu bên thứ ba | 2026-12-15 |
 | SRC-572 | YouTube Help, "Understand ad revenue analytics" (định nghĩa RPM) ([bản lưu](../../Evidence/SRC-572.txt)) | Chính sách YouTube | 2026-12-15 |
 | SRC-573 | Dynamoi, "United States YouTube RPM (2026)" ([bản lưu](../../Evidence/SRC-573.txt)) | Số liệu bên thứ ba | 2026-12-15 |
+| SRC-574 | Project Gutenberg #128, Lang, *The Arabian Nights Entertainments* (1898) ([bản lưu](../../Evidence/SRC-574.txt)) | Bản dịch lược, có truyện Aladdin | 2026-12-15 |
+| SRC-575 | Internet Archive, Galland, *Les mille et une nuits*, tập 5, Le Normant 1806 ([bản lưu](../../Evidence/SRC-575.txt)) | Bản số hóa tiếng Pháp, có truyện Aladdin | 2026-12-15 |
+| SRC-576 | Wikisource tiếng Pháp, *Histoire d’Aladdin* (bản 1806, tập V) ([bản lưu](../../Evidence/SRC-576.txt)) | Bản số hóa, chỉ khung chỉ mục | 2026-12-15 |
+| SRC-577 | Wikimedia Commons, hình Ford trong Lang (Longman 1898), trang 297 và 303 ([bản lưu](../../Evidence/SRC-577.txt)) | Giấy phép hình: Public domain (Ford mất 1941) | 2026-12-15 |
+| SRC-578 | Project Gutenberg, 'Permission How-To' ([bản lưu](../../Evidence/SRC-578.txt)) | Chính sách quyền dùng; nhãn hiệu tên Project Gutenberg | 2026-12-15 |
 | SRC-562 đến SRC-569 | Wikipedia (wikitext qua `action=raw`): Aladdin, Les Mille et Une Nuits, Antoine Galland, Edward William Lane, Richard Francis Burton, Prose Edda, Metamorphoses, Lĩnh Nam chích quái; bản lưu `Docs/Evidence/SRC-562.txt` đến `SRC-569.txt` | Bách khoa, thứ cấp | 2026-12-15 |
 | SRC-570 | Time, "Aladdin's True History" ([bản lưu](../../Evidence/SRC-570.txt)) | Báo chí, thứ cấp | 2026-12-15 |
 | SRC-559 | YouTube Help, "Determining if your content is made for kids" ([bản lưu](../../Evidence/SRC-559.txt)) | Chính sách YouTube | 2026-12-15 |

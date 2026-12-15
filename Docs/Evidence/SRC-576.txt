@@ -1,0 +1,8 @@
+Wikisource tiếng Pháp, trang 'Les Mille et Une Nuits/Histoire d’Aladdin' (bản số hóa từ ấn bản Galland, Le Normant, 1806, tập V). Đọc 2026-12-15 qua API. https://fr.wikisource.org/wiki/Les_Mille_et_Une_Nuits/Histoire_d%E2%80%99Aladdin
+Nội dung wikitext của trang (chỉ khung chỉ mục):
+
+{{TextQuality|100%}}
+<pages index="Les Mille et Une Nuits, trad. Galland, Le Normant, 1806, V.djvu" from=387 to=476   header=1 next="[[../Suite de l’histoire d’Aladdin|Suite de l’histoire d’Aladdin]]" />
+{{Modernisation|
+*
+}}

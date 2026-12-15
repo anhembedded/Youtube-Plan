@@ -1,0 +1,32 @@
+Wikimedia Commons, hình minh họa của Henry J. Ford trong Lang, The Arabian Nights Entertainments (Longman 1898). Đọc 2026-12-15 qua API.
+https://commons.wikimedia.org/wiki/File:Arabian_nights%27_entertainments_(Longman_1898)_Ford_illustration_at_page_297.png
+
+File:Arabian nights' entertainments (Longman 1898) Ford illustration at page 297.png
+{"Artist": "Henry Justice Ford", "DateTimeOriginal": "1898", "LicenseShortName": "Public domain", "Copyrighted": "False", "Credit": "The Arabian nights entertainments. Lang, ed.; Ford, ill. Longman. 1898. [crown edition] Internet Archive identifier: arabiannightsent00lang"}
+== {{int:filedesc}} ==
+{{Information
+|Description=illustration to tale 
+|Source= The Arabian nights entertainments. Lang, ed.; Ford, ill. Longman. 1898. [crown edition] {{IA|arabiannightsent00lang}}
+|Date= 1898
+|Author= {{Creator:Henry J. Ford}}
+|Permission={{PD-scan|PD-old-auto-expired|deathyear=1941}}
+|other_versions=
+}}
+[[Category:The Arabian Nights Entertainments (Andrew Lang, 1898)]]
+[[Category:Aladdin]]
+[[Category:Genies of the Arabian Nights]]
+[[Category:Genies in art]]
+
+File:Arabian nights' entertainments (Longman 1898) Ford illustration at page 303.png
+{"Artist": "Henry Justice Ford", "DateTimeOriginal": "1898", "LicenseShortName": "Public domain", "Copyrighted": "False", "Credit": "The Arabian nights entertainments. Lang, ed.; Ford, ill. Longman. 1898. [crown edition] Internet Archive identifier: arabiannightsent00lang"}
+== {{int:filedesc}} ==
+{{Information
+|Description=illustration to tale 
+|Source= The Arabian nights entertainments. Lang, ed.; Ford, ill. Longman. 1898. [crown edition] {{IA|arabiannightsent00lang}}
+|Date= 1898
+|Author= {{Creator:Henry J. Ford}}
+|Permission={{PD-scan|PD-old-auto-expired|deathyear=1941}}
+|other_versions=
+}}
+[[Category:The Arabian Nights Entertainments (Andrew Lang, 1898)]]
+[[Category:Aladdin]]
