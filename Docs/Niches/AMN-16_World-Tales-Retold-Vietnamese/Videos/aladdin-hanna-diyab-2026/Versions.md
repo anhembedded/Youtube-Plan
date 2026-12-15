@@ -30,3 +30,9 @@ Tạo ngày 2026-12-15 (23:21 giờ Việt Nam) từ `VP-036_vi` để tải lê
 - Khác bản `.mkv`: **không có track phụ đề** (track `.srt` của `.mkv` bị bỏ). Phụ đề đã đốt vào hình; tải riêng `aladdin-hanna-diyab-2026_CC_youtube.srt` lên YouTube.
 - Đã kiểm: ffprobe đọc đủ một luồng hình và một luồng tiếng; ffmpeg giải mã hết tệp không báo lỗi. Chưa kiểm bằng cách tải thử lên YouTube hay Facebook, và chưa xem trên điện thoại.
 
+
+## Dựng lại bản A (2026-12-15, 23:40 giờ Việt Nam)
+Owner yêu cầu dựng lại bản A sau khi giữ `VP-035_vi` trong Git (chat 2026-12-15). Cùng lệnh `video-make --quality final --accept`, máy đã có `libraqm`.
+- Tệp: `produce/VP-035_vi/build/aladdin-hanna-diyab-2026.mkv` (không nằm trong Git), 29.977.182 byte (28,6 MiB), mã băm SHA-256 bắt đầu `4ddc8afd2819`; `video-make` chạy 84,8 s; tệp `build-manifest.json` của dự án được ghi lại theo lần dựng này.
+- **Mã băm khác `6e0c6fff83a5` của lần dựng lúc 22:59**, nên bản dựng lại không trùng từng byte với bản đó. Chưa so từng khung hình, nên chưa biết hình có giống hệt hay không.
+- Bản đầu lúc 21:49 (`214a839a2a7e`, chưa có `libraqm`, đã được owner duyệt) không dựng lại được trên máy này; chỉ còn một bản sao ngoài Git.
