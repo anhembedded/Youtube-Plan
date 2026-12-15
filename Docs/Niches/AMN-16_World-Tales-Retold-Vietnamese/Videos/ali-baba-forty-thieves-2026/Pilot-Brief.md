@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.1 (2026-12-16) |
+| Version | 0.2 (2026-12-16): cập nhật theo bản 80 cảnh có đối thoại ([Script-80-canh-doi-thoai](Script-80-canh-doi-thoai.md), [Ho-so-ban-quyen](Ho-so-ban-quyen.md)) |
 | Status | Blueprint ready: viết lại từ [Production-Notes](Production-Notes.md), [Script-15min](Script-15min.md) và [Production-Standard](../../Workflow/Production-Standard.md); owner chưa duyệt brief này; chưa có đánh giá độc lập (tạm dừng theo [D-041](../../../../Decisions/D-041_amn11-gate2-pass-to-derisk.md)) |
 | Task | Chưa có việc riêng: video dài nằm ngoài cụm Shorts của [EPIC-049](../../../../../Tasks/epics/EPIC-049_derisk-world-tales-vietnamese/README.md); đo riêng, không trộn KPI với cụm Shorts ([Production-Notes](Production-Notes.md)) |
 | Subject | Truyện Ali Baba không có trong các bản thảo Ả Rập gốc của *Nghìn lẻ một đêm*; Galland ghi lại từ lời kể của Hanna Diyab. Nguồn nền của ngách: [Discover](../../Research/Discover.md) §3 (đã đọc [SRC-562](../../../../Evidence/SRC-562.txt), [SRC-564](../../../../Evidence/SRC-564.txt)) |
@@ -13,7 +13,7 @@
 | :--- | :--- |
 | Audience and promise | Người lớn Việt Nam thích lịch sử và văn học; nghe trọn truyện Ali Baba bằng lời kể mới, hài và duyên, rồi biết câu chuyện này không có bản gốc và ai đã kể nó |
 | Insight | Câu chuyện nổi tiếng nhất về hang kho báu mở bằng mật khẩu không nằm trong bản thảo Ả Rập nào có trước thế kỷ 18 ([Script-15min](Script-15min.md), cảnh 1; cần đối chiếu nguồn, PB-L3) |
-| Format | Video dài 16:9, khoảng 15 phút, tiếng Việt ([Script-15min](Script-15min.md)); bản dựng thử trên web dài 10:08, 1280×720, 30 fps ([Production-Notes](Production-Notes.md)) |
+| Format | Video dài 16:9, khoảng 15 phút, tiếng Việt ([Script-15min](Script-15min.md)); bản dựng thử trên web đầu dài 10:08 với 72 cảnh ([Production-Notes](Production-Notes.md)); bản mới nhất 80 cảnh có đối thoại dài 707 giây (11:47), 1280×720, 30 fps ([Ho-so-ban-quyen](Ho-so-ban-quyen.md); tệp video không nằm trong repo) |
 | Not done | Dữ kiện chưa đối chiếu với nguồn đã đọc; bảng nguồn và quyền hình; chọn kênh; điều khoản công cụ vẽ hình AI; đăng |
 | Done when | Mọi PB-L có trạng thái; kịch bản kiểm theo brief; owner duyệt |
 
@@ -25,7 +25,7 @@ Yêu cầu chung của ngách (không hướng tới trẻ em, góc và bình lu
 | :--- | :--- | :--- | :--- | :--- |
 | PB-L1 | Tuân thủ [Production-Standard](../../Workflow/Production-Standard.md) ([D-228](../../../../Decisions/D-228_amn16-production-standard.md)): tờ ghép 8 cảnh, thoại khớp hình từng cảnh, hook có tiếng ngay giây đầu | D-228 | Đọc [Storyboard-72-canh](Storyboard-72-canh.md) và [Script-72-canh](Script-72-canh.md) | Met trên giấy; chưa kiểm bằng bản dựng cuối |
 | PB-L2 | Có một hình ảnh hoặc câu hỏi ở đầu và trở lại đúng nó ở cuối; lời hứa 10 giây đầu được trả ở cuối | Production-Standard §2 | Đọc cảnh 1 và cảnh cuối | Not yet |
-| PB-L3 | Mọi dữ kiện lịch sử có nguồn đã đọc: ngày Galland ghi nhật ký, vai trò của Diyab, bản thảo Bodleian 1910, kết luận về bản Varsy; chỗ tranh luận nói rõ. Hiện kịch bản không gắn mã nguồn `SRC-n` nào | PB-3, R-52 | Lập bảng nguồn riêng cho video, đối chiếu từng dữ kiện ở [Script-15min](Script-15min.md) cảnh 1 và cảnh cuối | **Not yet** |
+| PB-L3 | Mọi dữ kiện lịch sử có nguồn đã đọc: ngày Galland ghi nhật ký, vai trò của Diyab, bản thảo Bodleian 1910, kết luận về bản Varsy; chỗ tranh luận nói rõ. Hiện kịch bản không gắn mã nguồn `SRC-n` nào | PB-3, R-52 | Lập bảng nguồn riêng cho video, đối chiếu từng dữ kiện ở [Script-15min](Script-15min.md) cảnh 1 và cảnh cuối | **Not yet** | Ngày "27 tháng 5 năm 1709" ở cảnh 1 của bản 80 cảnh chưa có nguồn trong repo: nguồn đã đọc ([SRC-562](../../../../Evidence/SRC-562.txt)) nói về Aladdin (gặp Diyab 25 tháng 3, nghe Aladdin 8 tháng 5 năm 1709), không về Ali Baba.
 | PB-L4 | Chi tiết truyện theo bản kể phổ biến nói rõ khi khác Galland gốc (ví dụ cân và đồ đong) | PB-3 | Đọc "Lưu ý còn mở" trong [Production-Notes](Production-Notes.md) | Not yet |
 | PB-L5 | Hai vòng kiểm độc lập trước khi dựng: biên tập, và khớp hình với dữ kiện | Production-Standard §3 | [Production-Notes](Production-Notes.md) ghi hai vòng đã chạy và các lỗi đã sửa ở v5; chưa có hồ sơ người kiểm | Not yet |
 | PB-L6 | Hình AI vẽ: chú thích "Minh họa do AI vẽ" trên màn hình, khai nội dung thay đổi (altered content) khi đăng, owner xác nhận điều khoản công cụ vẽ trước khi đăng công khai; owner chọn Muse AI làm công cụ vẽ (chat 2026-12-16), điều khoản của Muse AI chưa đọc | Production-Standard §1, D-226 | Đọc [Image-Prompts-9-to-ghep](Image-Prompts-9-to-ghep.md); owner xác nhận | Not yet |
@@ -33,6 +33,8 @@ Yêu cầu chung của ngách (không hướng tới trẻ em, góc và bình lu
 | PB-L8 | Phụ đề và dòng tiêu đề không chồng nhau; kiểm khung hình trước khi gửi | Production-Standard §3 | Chụp khung hình bản dựng cuối | Not yet |
 | PB-L9 | Giọng đọc: chọn giữa giọng web và giọng nhân bản của owner ([D-225](../../../../Decisions/D-225_amn16-aladdin-video-voice-owner-clone-local.md)); tốc độ 1,5 lần so với bản chậm đầu (2 lần quá nhanh) | D-225 | Owner nghe bản cuối | Not yet |
 | PB-L10 | Màn cuối và mô tả video theo [Production-Standard](../../Workflow/Production-Standard.md) §8 (mẫu ghi công do owner duyệt 2026-12-16, áp cho mọi video AMN-16): không ghi phần AI làm là của owner; nguồn của dữ kiện quan trọng nói ngay trong lời kể; màn cuối chỉ liệt kê nguồn đã đọc | R-49, PB-L3, PB-L6, D-225, D-226 | Đọc màn cuối và mô tả video | Not yet (chưa dựng màn cuối) |
+| PB-L11 | Lời thoại trực tiếp của người thật (Galland, Diyab) ở cảnh 3, 7 và 8 của [Script-80-canh-doi-thoai](Script-80-canh-doi-thoai.md) là lời bịa, không có nguồn: hoặc đổi thành lời người dẫn, hoặc giữ và ghi rõ trên màn hình hay lời dẫn là tái hiện, không phải lời thật; kiểm quy định khai nội dung AI của YouTube khi giọng AI đóng người thật | PB-3, R-49, D-228 §7 | Đọc lại các cảnh có `Galland:` và `Diyab:`; owner chọn cách xử lý | **Not yet** (chờ owner chọn) |
+| PB-L12 | Hồ sơ bản quyền nhạc và video ([Ho-so-ban-quyen](Ho-so-ban-quyen.md)): hai tệp có mã băm (`.mp3`, `.mp4`) cần có chỗ lưu và kiểm lại mã băm; hồ sơ chỉ là bằng chứng ngày tạo, không phải Content ID | R-52, D-228 §7 | Chạy lại SHA-256 trên hai tệp và so với hồ sơ | **Not yet** (tệp không có trong repo, chưa kiểm) |
 
 ## 1b. Trải nghiệm người xem
 | AX | Where in this video | PB | Read after posting |
@@ -74,7 +76,7 @@ Yêu cầu chung của ngách (không hướng tới trẻ em, góc và bình lu
 - Bản chi tiết "cân" và "đồ đong" (PB-L4): hình vẽ theo cân nên thoại giữ cân; cần quyết có ghi chú hay không. Phase: trước khi dựng cuối.
 - Điều khoản của công cụ vẽ hình: owner xác nhận. Phase: trước khi đăng công khai.
 - Kênh đăng AMN-16 chưa chọn. Phase: owner.
-- Chưa có đo độ dài giọng thật; mục tiêu 15 phút so với bản web 10:08. Phase: khi có giọng.
+- Chưa có đo độ dài giọng thật; mục tiêu 15 phút so với bản web mới nhất 11:47 (707 giây, [Ho-so-ban-quyen](Ho-so-ban-quyen.md)). Phase: khi có giọng.
 
 ## 4. Bản ghi lý do khai nhãn (D-222 biện pháp 5), 2026-12-16
 Dự kiến khai: **không phải nội dung dành cho trẻ em** ([D-222](../../../../Decisions/D-222_amn16-adult-audience.md)). Đây là bản ghi dự kiến, chưa kiểm trên bản dựng cuối. Căn cứ theo các yếu tố của YouTube ([SRC-559](../../../../Evidence/SRC-559.txt), [SRC-561](../../../../Evidence/SRC-561.txt)):
