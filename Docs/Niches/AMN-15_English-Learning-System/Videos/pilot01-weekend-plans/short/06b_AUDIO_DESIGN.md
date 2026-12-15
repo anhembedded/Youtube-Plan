@@ -1,9 +1,9 @@
 # 06b — Thiết kế Âm thanh (Short 9:16)
 
 - **Video:** When Weekend Plans Fall Through (`pilot01-weekend-plans`)
-- **Phiên bản:** 1.3 · 2026-12-15
+- **Phiên bản:** 1.5 · 2026-12-15
 - **Nguồn:** [Script 1.2](en/05_SCRIPT.md) · [6 take Mark/Jessica đã duyệt](en/05b_VOICE_PRODUCTION.md) · [Storyboard](06_VISUAL_STORYBOARD.md)
-- **Trạng thái:** 🟡 Voice và nguồn Foley đã chọn. Mix bản đăng còn chờ artwork và nghiệm thu.
+- **Trạng thái:** 🟡 Voice và nguồn Foley đã chọn. Đã đo mix bản xem 1080p. Chờ nghiệm thu.
 
 | Lớp | Quyết định | Tình trạng |
 | :--- | :--- | :--- |
@@ -22,3 +22,5 @@
 | R06 | S07 | 24,00s | 25,68s | 2,32s đến hết Short, gồm nhịp xác nhận. |
 
 Thời lượng WAV lấy từ [hồ sơ đo](en/voice-review-v12/voice-takes.json). Animatic dùng cùng nguồn voice và khoảng giữ hình. Tiếng báo kết thúc khoảng 3,21s trước khi R01 vào 3,35s. Mix đích nếu có ambience/Foley dùng mốc dự kiến −14 LUFS-I, true peak tối đa −1 dBTP. Mốc này cần đo trên bản giao cuối.
+
+Bản [MP4 để duyệt](en/pilot01-short-v1.1-review.mp4) qua two-pass loudnorm để cân mục tiêu. Đo lại trên AAC được −13,92 LUFS-I và −1,41 dBTP.
