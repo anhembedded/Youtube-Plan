@@ -33,7 +33,7 @@ Yêu cầu chung của ngách (không hướng tới trẻ em, góc và bình lu
 | PB-L8 | Phụ đề và dòng tiêu đề không chồng nhau; kiểm khung hình trước khi gửi | Production-Standard §3 | Chụp khung hình bản dựng cuối | Not yet |
 | PB-L9 | Giọng đọc: chọn giữa giọng web và giọng nhân bản của owner ([D-225](../../../../Decisions/D-225_amn16-aladdin-video-voice-owner-clone-local.md)); tốc độ 1,5 lần so với bản chậm đầu (2 lần quá nhanh) | D-225 | Owner nghe bản cuối | Not yet |
 | PB-L10 | Màn cuối và mô tả video theo [Production-Standard](../../Workflow/Production-Standard.md) §8 (mẫu ghi công do owner duyệt 2026-12-16, áp cho mọi video AMN-16): không ghi phần AI làm là của owner; nguồn của dữ kiện quan trọng nói ngay trong lời kể; màn cuối chỉ liệt kê nguồn đã đọc | R-49, PB-L3, PB-L6, D-225, D-226 | Đọc màn cuối và mô tả video | Not yet (chưa dựng màn cuối) |
-| PB-L11 | Lời thoại trực tiếp của người thật (Galland, Diyab) ở cảnh 3, 7 và 8 của [Script-80-canh-doi-thoai](Script-80-canh-doi-thoai.md) là lời bịa, không có nguồn: hoặc đổi thành lời người dẫn, hoặc giữ và ghi rõ trên màn hình hay lời dẫn là tái hiện, không phải lời thật; kiểm quy định khai nội dung AI của YouTube khi giọng AI đóng người thật | PB-3, R-49, D-228 §7 | Đọc lại các cảnh có `Galland:` và `Diyab:`; owner chọn cách xử lý | **Not yet** (chờ owner chọn) |
+| PB-L11 | Lời thoại trực tiếp của người thật (Galland, Diyab) ở cảnh 3, 7 và 8 của [Script-80-canh-doi-thoai](Script-80-canh-doi-thoai.md) là lời bịa, không có nguồn: hoặc đổi thành lời người dẫn, hoặc giữ và ghi rõ trên màn hình hay lời dẫn là tái hiện, không phải lời thật; kiểm quy định khai nội dung AI của YouTube khi giọng AI đóng người thật | PB-3, R-49, D-228 §7 | Đọc lại các cảnh có `Galland:` và `Diyab:`; owner chọn cách xử lý | **Not yet**: owner chọn K2 (chuyển thoại của Galland và Diyab sang lời dẫn) ngày 2026-12-16; chưa sửa các dòng trong kịch bản và chưa tạo lại giọng |
 | PB-L12 | Hồ sơ bản quyền nhạc và video ([Ho-so-ban-quyen](Ho-so-ban-quyen.md)): hai tệp có mã băm (`.mp3`, `.mp4`) cần có chỗ lưu và kiểm lại mã băm; hồ sơ chỉ là bằng chứng ngày tạo, không phải Content ID | R-52, D-228 §7 | Chạy lại SHA-256 trên hai tệp và so với hồ sơ | **Not yet** (tệp không có trong repo, chưa kiểm) |
 
 ## 1b. Trải nghiệm người xem
@@ -47,16 +47,16 @@ Yêu cầu chung của ngách (không hướng tới trẻ em, góc và bình lu
 | AX-6 | Đoạn cuối: quay lại câu hỏi ai là tác giả; câu hỏi cuối chưa viết riêng cho bản dài | PB-L2 | Bình luận; KPI-3 |
 
 ## 1c. Lựa chọn kiểu video
-Theo [Style-Menu](../../Workflow/Style-Menu.md). Owner chưa chọn; cột "Bản đang có" là hiện trạng, cột "Đề xuất" là của trợ lý.
+Theo [Style-Menu](../../Workflow/Style-Menu.md). Owner duyệt toàn bộ cột "Đề xuất" ("ok duyệt", chat 2026-12-16); cột "Bản đang có" là hiện trạng.
 
 | Mục | Bản đang có (80 cảnh) | Đề xuất | Chọn (owner) |
 | :--- | :--- | :--- | :--- |
-| Kiểu kể | Lời dẫn + thoại, gồm thoại của Galland và Diyab (K3) | K2: giữ thoại nhân vật trong truyện; chuyển thoại của Galland và Diyab sang lời dẫn (PB-L11) | Chờ owner |
-| Định dạng | Ngang 16:9, 707 giây (F2) | F2 | Chờ owner |
-| Giọng | Nhiều giọng (G3) | G3 | Chờ owner |
-| Hình | Tờ ghép, hình AI (H1, H3) | H1, H3 | Chờ owner |
-| Phụ đề | Theo nhân vật, karaoke (P2) | P2 | Chờ owner |
-| Nhạc | Tự chế (N2) | N2, kèm hồ sơ PB-L12 | Chờ owner |
+| Kiểu kể | Lời dẫn + thoại, gồm thoại của Galland và Diyab (K3) | K2: giữ thoại nhân vật trong truyện; chuyển thoại của Galland và Diyab sang lời dẫn (PB-L11) | Đề xuất, owner duyệt 2026-12-16 |
+| Định dạng | Ngang 16:9, 707 giây (F2) | F2 | Đề xuất, owner duyệt 2026-12-16 |
+| Giọng | Nhiều giọng (G3) | G3 | Đề xuất, owner duyệt 2026-12-16 |
+| Hình | Tờ ghép, hình AI (H1, H3) | H1, H3 | Đề xuất, owner duyệt 2026-12-16 |
+| Phụ đề | Theo nhân vật, karaoke (P2) | P2 | Đề xuất, owner duyệt 2026-12-16 |
+| Nhạc | Tự chế (N2) | N2, kèm hồ sơ PB-L12 | Đề xuất, owner duyệt 2026-12-16 |
 
 ## 2. Coverage of known items
 | Item | Covered by |
