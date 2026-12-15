@@ -12,4 +12,4 @@
 
 ## Hệ quả
 - Chi tiêu mới: không.
-- Thời lượng và nhịp theo giọng này (91,5 s); mục tiêu 120 đến 150 s của [Pilot-Brief](../Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/Pilot-Brief.md) chưa đạt, cần xem lại ở bước đo.
+- Thời lượng và nhịp theo giọng này (88,1 s); mục tiêu 120 đến 150 s của [Pilot-Brief](../Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/Pilot-Brief.md) chưa đạt, cần xem lại ở bước đo.

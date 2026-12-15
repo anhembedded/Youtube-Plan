@@ -10,7 +10,7 @@
 ## At a glance — tệp cần lấy và truy vết góc nhìn người xem
 | Hạng mục | Giá trị / đường dẫn | Căn cứ |
 | :--- | :--- | :--- |
-| **Video cuối (`.mkv`)** | `produce/VP-035_vi/build/aladdin-hanna-diyab-2026.mkv` (không nằm trong Git, D-056); mã băm ở `produce/VP-035_vi/build-manifest.json` | 1080×1920, 91,5 s. Dưới ngưỡng 120 đến 150 s của PB-11, ghi nhận ở bước đo |
+| **Video cuối (`.mkv`)** | `produce/VP-035_vi/build/aladdin-hanna-diyab-2026.mkv` (không nằm trong Git, D-056); mã băm ở `produce/VP-035_vi/build-manifest.json` | 1080×1920, 88,1 s. Dưới ngưỡng 120 đến 150 s của PB-11, ghi nhận ở bước đo |
 | **Phụ đề (`.srt`)** | `produce/VP-035_vi/build/aladdin-hanna-diyab-2026_CC_youtube.srt` | Người xem tắt tiếng vẫn hiểu hết, tên riêng ít quen (`AX-10`, `SRC-206`) |
 | **Ảnh bìa 9:16** | Khung mở đầu SC-1: đĩa Abbasid với dòng "ALADDIN KHÔNG CÓ TRONG BẢN GỐC" | Câu mở là phát hiện trong 3 giây đầu (`AX-1`, `SRC-204`) |
 | **Quy tắc trên điện thoại** | Kiểm cơ học bởi `check_docs.py` | 1. **Tiêu đề** (`AX-1`, `AX-7`, `SRC-204`): ý cốt lõi nằm trước mốc bị cắt (~50 đến 60 ký tự).<br>2. **Caption Reels** (`AX-1`, `AX-8`, `D-029`): dòng 1 ≤ 90 ký tự, phần nguồn tách xuống sau một dòng trống.<br>3. **Bình luận ghim** (`AX-9`, `AX-8`): đoạn 1 là câu hỏi cho người xem, đoạn 2 bắt đầu bằng `Sources:` |
