@@ -2,7 +2,7 @@
 
 ## Banner hiện hành · 2026-12-15
 
-Owner gửi tranh nhóm ngồi tại Corner Café. [JPEG 2560 × 1440](Art/banner-2560x1440.jpg) đặt tranh lên nền nhòe lấy từ cùng ảnh. [Crop giữa 1544 × 422](Art/banner-mobile-crop.jpg) đã kiểm thấy tên kênh, handle, dòng giới thiệu và sáu gương mặt. [Xem toàn khung và crop điện thoại](Art/preview-banner-safezone.jpg).
+Ảnh gốc [The Corner Stories ngoài Corner Café](Art/owner-selection-2026-12-15/banner-real-english.png) do Owner chọn, với dòng chữ “Real English. Real chaos. Real fun.”. [JPEG 2560 × 1440](Art/banner-2560x1440.jpg) đặt tranh ở giữa trên nền mờ lấy từ cùng ảnh. [Crop giữa 1544 × 422](Art/banner-mobile-crop.jpg) đã kiểm thấy tên kênh, dòng chữ và sáu gương mặt. [Xem toàn khung và crop điện thoại](Art/preview-banner-safezone.jpg).
 
 ## Hồ sơ bản 2026-12-14
 

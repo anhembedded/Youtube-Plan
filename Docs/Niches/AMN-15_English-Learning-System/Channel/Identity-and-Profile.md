@@ -2,7 +2,7 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Phiên bản | 1.5 · 2026-12-15 |
+| Phiên bản | 1.6 · 2026-12-15 |
 | Trạng thái | Đã cập nhật hồ sơ trong repo theo bản Owner gửi. Chờ nghiệm thu hồ sơ trên YouTube Studio. |
 | Ngách | [AMN-15 · English Learning System](../Niche.md) |
 | Tệp hình | [Art/](Art/) |
@@ -17,7 +17,7 @@
 | Handle ưu tiên | `@CornerStoriesEnglish` |
 | Handle dự phòng | `@TheCornerStoriesEnglish` |
 | Khẩu hiệu hồ sơ | **Plot twists. Punchlines. English.** theo [D-219](../../../Decisions/D-219_amn15-entertainment-first-brand-vision.md) |
-| Chữ trên banner hiện tại | The Corner Stories · @CornerStoriesEnglish · Learn English through real stories |
+| Chữ trên banner hiện tại | The Corner Stories · Real English. Real chaos. Real fun. |
 | Định vị | Một thế giới sitcom truyện tranh với dàn nhân vật xuất hiện xuyên suốt, lời thoại có duyên, tình huống đời thường, hài hước hiện đại và văn hóa Internet. Khán giả thưởng thức câu chuyện đồng thời khám phá, ghi nhớ và vận dụng tiếng Anh tự nhiên. Đối tượng chính: A2–B1. |
 | Brand vision | Entertainment-first, character-driven educational IP. |
 | Brand personality | Witty, charming, playful, expressive, relatable, contemporary and occasionally unpredictable. |
@@ -69,14 +69,14 @@ Thông số bên dưới đã được đối chiếu với bộ ảnh hiện c�
 
 | Tệp | Kích thước và dung lượng | Cách dùng |
 | :--- | :--- | :--- |
-| [avatar-800x800.png](Art/avatar-800x800.png) | PNG, 800 × 800, khoảng 1,26 MB | Profile picture. Tranh neon Owner gửi, Gemma cầm ly và sách trong bố cục tròn. Khi nghiệm thu, kiểm độ rõ của khuôn mặt và biểu cảm ở crop tròn 98 px. |
-| [banner-2560x1440.jpg](Art/banner-2560x1440.jpg) | JPG, 2560 × 1440, khoảng 656 KB | Tranh nhóm Owner gửi. Tên kênh, handle, dòng giới thiệu và cả sáu gương mặt xuất hiện trong [crop 1544 × 422](Art/banner-mobile-crop.jpg). Nghiệm thu lại trên Studio. Với bố cục tương lai, ưu tiên tên kênh và nhận diện cốt lõi trong vùng crop. |
+| [avatar-800x800.png](Art/avatar-800x800.png) | PNG, 800 × 800, khoảng 1,03 MB | Gemma nháy mắt, cầm ly và sổ trên nền xanh, kèm wordmark. Đã xem bản thu nhỏ 98 px. Kiểm lại crop tròn khi nghiệm thu trên Studio. |
+| [banner-2560x1440.jpg](Art/banner-2560x1440.jpg) | JPG, 2560 × 1440, khoảng 580 KB | Cả nhóm ngoài Corner Café. Tên kênh, dòng chữ trong tranh và sáu gương mặt đều thấy được trong [crop 1544 × 422](Art/banner-mobile-crop.jpg). Nghiệm thu lại trên Studio. |
 | [watermark-150x150.png](Art/watermark-150x150.png) | PNG trong suốt, 150 × 150, khoảng 35 KB | Video watermark dự phòng. Dẫn xuất từ [icon café có sẵn](presentation-assets/04_illustrated_icons/icon_coffee.png). Chỉ bật sau khi kiểm không che speech bubbles, phụ đề, gag hình ảnh và CTA. |
 | [preview-banner-safezone.jpg](Art/preview-banner-safezone.jpg) | JPG xem trước khung TV và crop điện thoại | Dùng để duyệt, kiểm lại crop trên thiết bị thật trong Studio. |
 
 ![Xem trước banner trên TV và điện thoại](Art/preview-banner-safezone.jpg)
 
-[Bố cục và kiểm vùng an toàn của banner hiện hành](Banner-Art-Direction.md#banner-hiện-hành--2026-12-15).
+[Bố cục và kiểm vùng an toàn của banner hiện hành](Banner-Art-Direction.md#banner-hiện-hành--2026-12-15). [Sáu ảnh gốc Owner chọn](Art/README.md#bộ-ảnh-gốc-owner-chọn).
 
 ### 2.1. Tranh gốc và biến thể
 
@@ -134,4 +134,4 @@ Chỉ giữ các lời hứa về Notebook và replay trên hồ sơ công khai 
 
 **Acceptance principle:** Một sản phẩm đúng kiến thức nhưng nhàm chán, thiếu duyên hoặc thoại thiếu tự nhiên chưa đáp ứng tầm nhìn thương hiệu. Cũng không đạt nếu gây cười nhưng đánh mất khả năng học qua ngữ cảnh. Review phải kiểm cả hai giá trị bằng tình huống, lời thoại và bản dựng thực tế, không chỉ đếm slang, meme hay tag diễn xuất.
 
-**Ghi chú phiên bản:** v1.5 hợp nhất nội dung từ `Identity-and-Profile_AMN15_v1.3.md` do Owner gửi với bộ ảnh hiện hành đã kiểm trong repo. Handle, crop trên thiết bị thật và hồ sơ Studio chờ nghiệm thu.
+**Ghi chú phiên bản:** v1.6 ghi bộ ảnh kênh mới do Owner chọn ngày 2026-12-15. Mô tả và bio dùng nội dung đã tích hợp ở v1.5. Handle và hồ sơ trên thiết bị thật chờ nghiệm thu trong Studio.
