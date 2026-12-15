@@ -39,5 +39,6 @@ Kịch bản [S1](../../../../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/V
 ## Resume
 - **Last verified:** 2026-12-15: mở task sau khi owner duyệt kịch bản; `video-doctor`: `ENV-3` FLAG (thiếu libraqm); chưa tạo dự án, chưa có giọng. Số dự án đề xuất `VP-035_vi` (VP-034 là số lớn nhất đang dùng, chưa kiểm hết các ngách).
 - **Unchecked criteria:** 1 đến 4.
+- **Đề xuất (2026-12-15):** [Voice-Music-Font-Proposal](../../../../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/Voice-Music-Font-Proposal.md): giọng `Trung` (baseline AMN-8 VI), nhạc `BGM-02` hoặc không nhạc, phông Be Vietnam Pro; chờ owner nghe và chọn.
 - **Blocker:** quyết định của owner ở mục 1.2.
 - **Next action:** nhận quyết định của owner; rồi bước 2 (dự án và `timeline.json`).
