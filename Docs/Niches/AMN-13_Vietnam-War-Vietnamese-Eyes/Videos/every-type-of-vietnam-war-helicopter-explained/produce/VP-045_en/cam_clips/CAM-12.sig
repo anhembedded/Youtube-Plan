@@ -1,1 +1,1 @@
-{"blur": 0.0, "bright": 1.0, "d": 13.34, "f": [0.02, 0.14, 0.98, 0.86], "m": [0.22, 0.22, 0.86, 0.72], "pic": "../../assets/images/VA-10_oh6a-1st-cav-staging-1968.jpg"}
+{"blur": 0.0, "bright": 1.0, "d": 6.99, "f": [0.02, 0.1265, 0.98, 0.8535], "m": [0.1, 0.16, 0.88, 0.8], "pic": "../../assets/images/VA-09_oh6a-cayuse-recon-1970.jpg"}

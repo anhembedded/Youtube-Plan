@@ -1,1 +1,1 @@
-{"blur": 0.0, "bright": 1.0, "d": 4.75, "f": [0.12, 0.15, 0.86, 0.88], "m": [0.02, 0.0817, 0.98, 0.9183], "pic": "../../assets/images/VA-14_ch47-chinook-wheeler-1967.jpg"}
+{"blur": 0.0, "bright": 1.0, "d": 11.295, "f": [0.02, 0.12, 0.98, 0.86], "m": [0.08, 0.16, 0.9, 0.82], "pic": "../../assets/images/VA-16_ch46-khe-sanh-marines-1968.jpg"}

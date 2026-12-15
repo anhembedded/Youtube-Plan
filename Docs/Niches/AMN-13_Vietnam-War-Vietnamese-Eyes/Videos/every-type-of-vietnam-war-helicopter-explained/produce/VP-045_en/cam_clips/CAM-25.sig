@@ -1,1 +1,1 @@
-{"blur": 0.0, "bright": 1.0, "d": 3.605, "f": [0.02, 0.02, 0.98, 0.84], "m": [0.16, 0.06, 0.84, 0.66], "pic": "../../assets/images/VA-30_ch54-clinic-pod-vietnam.jpg"}
+{"blur": 0.0, "bright": 1.0, "d": 3.045, "f": [0.01, 0.05, 0.99, 0.87], "m": [0.06, 0.09, 0.96, 0.84], "pic": "../../assets/images/VA-18_ch54a-tarhe-museum.jpg"}

@@ -1,1 +1,1 @@
-{"blur": 0.0, "bright": 1.0, "d": 6.03, "f": [0.02, 0.14, 0.98, 0.86], "m": [0.08, 0.16, 0.9, 0.82], "pic": "../../assets/images/VA-01_h21-shawnee-flightline-1963.jpg"}
+{"blur": 0.0, "bright": 1.0, "d": 7.825, "f": [0.08, 0.22, 0.78, 0.78], "m": [0.02, 0.14, 0.98, 0.86], "pic": "../../assets/images/VA-01_h21-shawnee-flightline-1963.jpg"}

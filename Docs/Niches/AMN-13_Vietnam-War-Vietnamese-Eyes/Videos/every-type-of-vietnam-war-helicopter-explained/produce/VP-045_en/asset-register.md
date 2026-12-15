@@ -121,25 +121,25 @@
 | PL-500 | `plates/PL-500_matte-dark.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
 | PL-501 | `plates/PL-501_s01-scrim.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
 | PL-502 | `plates/PL-502_pillar-veil.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
-| PL-503 | `plates/PL-502a_s02-va31-scrim.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
-| PL-504 | `plates/PL-502b_s02-vf01-scrim.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
-| PL-505 | `plates/PL-503a_s03-vf07-scrim.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
-| PL-506 | `plates/PL-503b_s03-va25-scrim.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
-| PL-507 | `plates/PL-504a_s04-scrim.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
-| PL-508 | `plates/PL-504b_s04-title.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
-| PL-509 | `plates/PL-505a_s05-map1.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
-| PL-510 | `plates/PL-505b_s05-map2.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
-| PL-511 | `plates/PL-505c_s05-map3.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
-| PL-512 | `plates/PL-505d_s05-map4.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
-| PL-513 | `plates/PL-506_s06-va01-scrim.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
-| PL-514 | `plates/PL-507_s07-rotors.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
-| PL-515 | `plates/PL-508_s08-withdraw.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
-| PL-516 | `plates/PL-509a_s09-map1.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
-| PL-517 | `plates/PL-509b_s09-map2.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
-| PL-518 | `plates/PL-509c_s09-map3.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
-| PL-519 | `plates/PL-510_s10-va02-scrim.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
-| PL-520 | `plates/PL-511_s11-vf02-scrim.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
-| PL-521 | `plates/PL-512_s12-va05-panel.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
+| PL-503 | `plates/PL-502b_s02-vf01-scrim.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
+| PL-504 | `plates/PL-503a_s03-vf07-scrim.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
+| PL-505 | `plates/PL-503b_s03-va25-scrim.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
+| PL-506 | `plates/PL-504a_s04-scrim.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
+| PL-507 | `plates/PL-504b_s04-title.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
+| PL-508 | `plates/PL-505a_s05-map1.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
+| PL-509 | `plates/PL-505b_s05-map2.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
+| PL-510 | `plates/PL-505c_s05-map3.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
+| PL-511 | `plates/PL-505d_s05-map4.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
+| PL-512 | `plates/PL-506_s06-va01-scrim.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
+| PL-513 | `plates/PL-507_s07-rotors.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
+| PL-514 | `plates/PL-508_s08-withdraw.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
+| PL-515 | `plates/PL-509a_s09-map1.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
+| PL-516 | `plates/PL-509b_s09-map2.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
+| PL-517 | `plates/PL-509c_s09-map3.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
+| PL-518 | `plates/PL-510_s10-va02-scrim.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
+| PL-519 | `plates/PL-511_s11-vf02-scrim.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
+| PL-520 | `plates/PL-512_s12-va05-panel.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
+| PL-521 | `plates/PL-512b_s12-va05-bed.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
 | PL-522 | `plates/PL-513_s13-va07-scrim.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
 | PL-523 | `plates/PL-514_s14-vf03-scrim.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
 | PL-524 | `plates/PL-515a_s15-axes.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
@@ -198,45 +198,47 @@
 | PL-577 | `plates/PL-547b_s47-va29-scrim.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
 | PL-578 | `plates/PL-548_s48-sources.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
 | PL-579 | `plates/PL-549_s49-endscreen.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
-| PL-580 | `plates/PL-599_va25-clean.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
-| CAM-01 | `cam_clips/CAM-01.mp4` | Camera pan/zoom render from `VA-32` (Photo: 57th Helicopter Co. · U.S. Army (Feb 1, 1963 · PD)) | In-house | 2026-12-14 |
-| CAM-02 | `cam_clips/CAM-02.mp4` | Camera pan/zoom render from `VA-31` (Photo: NARA 111-CCV-110-CC39718 (Open-frame cockpit · PD)) | In-house | 2026-12-14 |
-| CAM-03 | `cam_clips/CAM-03.mp4` | Camera pan/zoom render from `PL-599` (Museum Specimen: Hanoi Air Defense Museum · kitmasterbloke (CC BY 2.0)) | In-house | 2026-12-14 |
-| CAM-04 | `cam_clips/CAM-04.mp4` | Camera pan/zoom render from `VA-01` (Event: Dec 1961 · Photo: SP5 C. E. Sparrow / NARA (Feb 21, 1963 · PD)) | In-house | 2026-12-14 |
+| PL-580 | `plates/PL-596_va29-whole-bed.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
+| PL-581 | `plates/PL-597_va22-whole-bed.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
+| PL-582 | `plates/PL-598_va24-whole-bed.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
+| PL-583 | `plates/PL-599_va25-clean.png` | EP-03 Long `HG-2` approved plate/overlay (`D-217`) | In-house | 2026-12-14 |
+| CAM-01 | `cam_clips/CAM-01.mp4` | 3-panel progressive opening triptych (VA-32 H-21 | VA-29 CH-54 | VF-07 UH-1 flight) | In-house | 2026-12-14 |
+| CAM-02 | `cam_clips/CAM-02.mp4` | Camera pan/zoom render from `PL-598` (Museum Specimen: Mil Mi-6 #7609 · Hanoi Museum · kitmasterbloke (CC BY 2.0)) | In-house | 2026-12-14 |
+| CAM-03 | `cam_clips/CAM-03.mp4` | Camera pan/zoom render from `VA-01` (Event: Dec 1961 · Photo: SP5 C. E. Sparrow / NARA (Feb 21, 1963 · PD)) | In-house | 2026-12-14 |
+| CAM-04 | `cam_clips/CAM-04.mp4` | Camera pan/zoom render from `VA-01` (Photo: NARA 111-CCV-100-CC22653 (Feb 21, 1963 · PD)) | In-house | 2026-12-14 |
 | CAM-05 | `cam_clips/CAM-05.mp4` | Camera pan/zoom render from `VA-01` (Photo: NARA 111-CCV-100-CC22653 (Feb 21, 1963 · PD)) | In-house | 2026-12-14 |
-| CAM-06 | `cam_clips/CAM-06.mp4` | Camera pan/zoom render from `VA-01` (Photo: NARA 111-CCV-100-CC22653 (Feb 21, 1963 · PD)) | In-house | 2026-12-14 |
-| CAM-07 | `cam_clips/CAM-07.mp4` | Camera pan/zoom render from `VA-01` (Record: U.S. Army CMH Pub 90-4 · Photo: NARA Feb 1963 (PD)) | In-house | 2026-12-14 |
-| CAM-08 | `cam_clips/CAM-08.mp4` | Camera pan/zoom render from `VA-02` (Photo: RVNAF UH-34 · U.S. DoD / NARA (1966 · PD)) | In-house | 2026-12-14 |
-| CAM-09 | `cam_clips/CAM-09.mp4` | Camera pan/zoom render from `VA-05` (Specimen: UH-1 Iroquois · Balon Greyjoy / VASC (CC0)) | In-house | 2026-12-14 |
-| CAM-10 | `cam_clips/CAM-10.mp4` | Camera pan/zoom render from `VA-07` (Photo: SP4 James Boak / NARA (Sept 12, 1969 · PD)) | In-house | 2026-12-14 |
-| CAM-11 | `cam_clips/CAM-11.mp4` | Camera pan/zoom render from `PL-518` (Photo: VNAF UH-1 Handover · U.S. DoD HD-SN-99-02060 (Nov 4, 1970 · PD)) | In-house | 2026-12-14 |
-| CAM-12 | `cam_clips/CAM-12.mp4` | Camera pan/zoom render from `VA-10` (Photo: OH-6A Cayuse · SP4 G. M. Fairall / NARA (Apr 30, 1968 · PD)) | In-house | 2026-12-14 |
-| CAM-13 | `cam_clips/CAM-13.mp4` | Camera pan/zoom render from `VA-09` (Photo: OH-6A recon · SP4 King / NARA (Jul 1, 1970 · PD)) | In-house | 2026-12-14 |
-| CAM-14 | `cam_clips/CAM-14.mp4` | Camera pan/zoom render from `VA-05` (Museum Specimen: UH-1 · Balon Greyjoy / VASC (CC0)) | In-house | 2026-12-14 |
-| CAM-15 | `cam_clips/CAM-15.mp4` | Camera pan/zoom render from `VA-12` (Photo: AH-1G Cobra · SP5 Austin / NARA (Ca Mau, Jul 29, 1971 · PD)) | In-house | 2026-12-14 |
-| CAM-16 | `cam_clips/CAM-16.mp4` | Camera pan/zoom render from `VA-12` (Photo: AH-1G Cobra · SP5 Austin / NARA (Ca Mau, 1971 · PD)) | In-house | 2026-12-14 |
-| CAM-17 | `cam_clips/CAM-17.mp4` | Camera pan/zoom render from `VA-05` (Museum Specimen: UH-1 Iroquois · Balon Greyjoy / VASC (CC0)) | In-house | 2026-12-14 |
-| CAM-18 | `cam_clips/CAM-18.mp4` | Camera pan/zoom render from `VA-11` (Photo: AH-1G Cobra · Pleiku (Jan 16, 1969 · Sea Cobra tested 1971) · NARA) | In-house | 2026-12-14 |
-| CAM-19 | `cam_clips/CAM-19.mp4` | Camera pan/zoom render from `VA-14` (Photo: CH-47 Chinook · Op Wheeler · U.S. Army NARA (1967 · PD)) | In-house | 2026-12-14 |
-| CAM-20 | `cam_clips/CAM-20.mp4` | Camera pan/zoom render from `VA-16` (Photo: CH-46 Sea Knight · Near Khe Sanh · USMC (Oct 9, 1968 · PD)) | In-house | 2026-12-14 |
-| CAM-21 | `cam_clips/CAM-21.mp4` | Camera pan/zoom render from `VA-16` (Record: HQ USMC History (1967 CH-46 mods) · Photo: Khe Sanh (1968 · PD)) | In-house | 2026-12-14 |
-| CAM-22 | `cam_clips/CAM-22.mp4` | Camera pan/zoom render from `VA-03` (Photo: USMC HMM-362 UH-34 · PH1 J. C. Cote (Apr 1966 · PD)) | In-house | 2026-12-14 |
-| CAM-23 | `cam_clips/CAM-23.mp4` | Camera pan/zoom render from `VA-31` (Photo: CH-54 Tarhe · U.S. Army NARA 111-CCV-110-CC39718 (PD)) | In-house | 2026-12-14 |
-| CAM-24 | `cam_clips/CAM-24.mp4` | Camera pan/zoom render from `PL-530b` (Photo: CH-54 Tarhe (Hill 680, Bare Spine) · U.S. Army (PD)) | In-house | 2026-12-14 |
-| CAM-25 | `cam_clips/CAM-25.mp4` | Camera pan/zoom render from `VA-30` (Photo: CH-54 w/ Air Cavity Clinic Pod · U.S. Army (PD)) | In-house | 2026-12-14 |
-| CAM-26 | `cam_clips/CAM-26.mp4` | Camera pan/zoom render from `VA-18` (Museum Specimen: CH-54A Tarhe · Alan Wilson (CC BY-SA 2.0)) | In-house | 2026-12-14 |
-| CAM-27 | `cam_clips/CAM-27.mp4` | Camera pan/zoom render from `PL-532` (Photo: USMC CH-53 Sea Stallion · USMC Archives (Quantico 1968 · CC BY 2.0)) | In-house | 2026-12-14 |
-| CAM-28 | `cam_clips/CAM-28.mp4` | Camera pan/zoom render from `VA-07` (Event: Jul 1, 1964 · Illustrative Photo: NARA 1969 (PD)) | In-house | 2026-12-14 |
-| CAM-29 | `cam_clips/CAM-29.mp4` | Camera pan/zoom render from `VA-21` (Photo: USAF HH-53 & HH-3E · Da Nang AB (Sept 1970 · PD)) | In-house | 2026-12-14 |
-| CAM-30 | `cam_clips/CAM-30.mp4` | Camera pan/zoom render from `VA-22` (Museum Specimen: HH-3E Jolly Green · Eric Friedebach (CC BY 2.0)) | In-house | 2026-12-14 |
-| CAM-31 | `cam_clips/CAM-31.mp4` | Camera pan/zoom render from `VA-20` (Photo: HC-130P refueling HH-3E & HH-53B (Jun 16, 1970 · NARA · PD)) | In-house | 2026-12-14 |
-| CAM-32 | `cam_clips/CAM-32.mp4` | Camera pan/zoom render from `VA-21` (Photo: USAF SAR Crews · Da Nang AB (Sept 1970 · PD)) | In-house | 2026-12-14 |
-| CAM-33 | `cam_clips/CAM-33.mp4` | Camera pan/zoom render from `PL-540` (Photo: ARVN 8th Airborne CH-47 (LZ Stud, Apr 1968) · SSG L. Dacurro / NARA (PD)) | In-house | 2026-12-14 |
-| CAM-34 | `cam_clips/CAM-34.mp4` | Camera pan/zoom render from `PL-543b` (Museum Specimen: Mil Mi-4 #5951 · Hanoi Museum · kitmasterbloke (CC BY 2.0)) | In-house | 2026-12-14 |
-| CAM-35 | `cam_clips/CAM-35.mp4` | Camera pan/zoom render from `PL-599` (Museum Specimen: Mil Mi-6 Hook · Hanoi Museum · kitmasterbloke (CC BY 2.0)) | In-house | 2026-12-14 |
-| CAM-36 | `cam_clips/CAM-36.mp4` | Camera pan/zoom render from `PL-546` (Photo: USS Okinawa · Operation Frequent Wind (Apr 1975 · U.S. Marines PD)) | In-house | 2026-12-14 |
-| CAM-37 | `cam_clips/CAM-37.mp4` | Camera pan/zoom render from `VA-28` (Photo: USAF HH-53 · USS Midway (Apr 28, 1975 · U.S. Navy PD)) | In-house | 2026-12-14 |
-| CAM-38 | `cam_clips/CAM-38.mp4` | Camera pan/zoom render from `VA-32` (Photo: H-21 Shawnee · U.S. Army (Feb 1, 1963 · PD)) | In-house | 2026-12-14 |
-| CAM-39 | `cam_clips/CAM-39.mp4` | Camera pan/zoom render from `VA-29` (Photo: CH-54 Tarhe · Hill 680 · U.S. Army (PD)) | In-house | 2026-12-14 |
-| CAM-40 | `cam_clips/CAM-40.mp4` | Camera pan/zoom render from `PL-599` (Museum Specimen: Mil Mi-6 Hook · Hanoi Museum · kitmasterbloke (CC BY 2.0)) | In-house | 2026-12-14 |
-| CAM-41 | `cam_clips/CAM-41.mp4` | Camera pan/zoom render from `VA-23` (VA-23 Mil Mi-4 #5951 · Hanoi Museum · kitmasterbloke CC BY 2.0) | In-house | 2026-12-14 |
+| CAM-06 | `cam_clips/CAM-06.mp4` | Camera pan/zoom render from `VA-01` (Record: U.S. Army CMH Pub 90-4 · Photo: NARA Feb 1963 (PD)) | In-house | 2026-12-14 |
+| CAM-07 | `cam_clips/CAM-07.mp4` | Camera pan/zoom render from `VA-02` (Photo: RVNAF UH-34 · U.S. DoD / NARA (1966 · PD)) | In-house | 2026-12-14 |
+| CAM-08 | `cam_clips/CAM-08.mp4` | Camera pan/zoom render from `PL-512b` (Specimen: UH-1 Iroquois · Balon Greyjoy / VASC (CC0)) | In-house | 2026-12-14 |
+| CAM-09 | `cam_clips/CAM-09.mp4` | Camera pan/zoom render from `VA-07` (Photo: SP4 James Boak / NARA (Sept 12, 1969 · PD)) | In-house | 2026-12-14 |
+| CAM-10 | `cam_clips/CAM-10.mp4` | Camera pan/zoom render from `PL-518` (Photo: VNAF UH-1 Handover · U.S. DoD HD-SN-99-02060 (Nov 4, 1970 · PD)) | In-house | 2026-12-14 |
+| CAM-11 | `cam_clips/CAM-11.mp4` | Camera pan/zoom render from `VA-10` (Photo: OH-6A Cayuse · SP4 G. M. Fairall / NARA (Apr 30, 1968 · PD)) | In-house | 2026-12-14 |
+| CAM-12 | `cam_clips/CAM-12.mp4` | Camera pan/zoom render from `VA-09` (Photo: OH-6A recon · SP4 King / NARA (Jul 1, 1970 · PD)) | In-house | 2026-12-14 |
+| CAM-13 | `cam_clips/CAM-13.mp4` | Camera pan/zoom render from `VA-05` (Museum Specimen: UH-1 · Balon Greyjoy / VASC (CC0)) | In-house | 2026-12-14 |
+| CAM-14 | `cam_clips/CAM-14.mp4` | Camera pan/zoom render from `VA-12` (Photo: AH-1G Cobra · SP5 Austin / NARA (Ca Mau, Jul 29, 1971 · PD)) | In-house | 2026-12-14 |
+| CAM-15 | `cam_clips/CAM-15.mp4` | Camera pan/zoom render from `VA-12` (Photo: AH-1G Cobra · SP5 Austin / NARA (Ca Mau, 1971 · PD)) | In-house | 2026-12-14 |
+| CAM-16 | `cam_clips/CAM-16.mp4` | Camera pan/zoom render from `VA-05` (Museum Specimen: UH-1 Iroquois · Balon Greyjoy / VASC (CC0)) | In-house | 2026-12-14 |
+| CAM-17 | `cam_clips/CAM-17.mp4` | Camera pan/zoom render from `VA-11` (Photo: AH-1G Cobra · Pleiku (Jan 16, 1969 · Sea Cobra tested 1971) · NARA) | In-house | 2026-12-14 |
+| CAM-18 | `cam_clips/CAM-18.mp4` | Camera pan/zoom render from `VA-14` (Photo: CH-47 Chinook · Op Wheeler · U.S. Army NARA (1967 · PD)) | In-house | 2026-12-14 |
+| CAM-19 | `cam_clips/CAM-19.mp4` | Camera pan/zoom render from `VA-16` (Photo: CH-46 Sea Knight · Near Khe Sanh · USMC (Oct 9, 1968 · PD)) | In-house | 2026-12-14 |
+| CAM-20 | `cam_clips/CAM-20.mp4` | Camera pan/zoom render from `VA-16` (Record: HQ USMC History (1967 CH-46 mods) · Photo: Khe Sanh (1968 · PD)) | In-house | 2026-12-14 |
+| CAM-21 | `cam_clips/CAM-21.mp4` | Camera pan/zoom render from `VA-03` (Photo: USMC HMM-362 UH-34 · PH1 J. C. Cote (Apr 1966 · PD)) | In-house | 2026-12-14 |
+| CAM-22 | `cam_clips/CAM-22.mp4` | Camera pan/zoom render from `VA-31` (Photo: CH-54 Tarhe · U.S. Army NARA 111-CCV-110-CC39718 (PD)) | In-house | 2026-12-14 |
+| CAM-23 | `cam_clips/CAM-23.mp4` | Camera pan/zoom render from `PL-530b` (Photo: CH-54 Tarhe (Hill 680, Bare Spine) · U.S. Army (PD)) | In-house | 2026-12-14 |
+| CAM-24 | `cam_clips/CAM-24.mp4` | Camera pan/zoom render from `VA-30` (Photo: CH-54 w/ Air Cavity Clinic Pod · U.S. Army (PD)) | In-house | 2026-12-14 |
+| CAM-25 | `cam_clips/CAM-25.mp4` | Camera pan/zoom render from `VA-18` (Museum Specimen: CH-54A Tarhe · Alan Wilson (CC BY-SA 2.0)) | In-house | 2026-12-14 |
+| CAM-26 | `cam_clips/CAM-26.mp4` | Camera pan/zoom render from `PL-532` (Photo: USMC CH-53 Sea Stallion · USMC Archives (Quantico 1968 · CC BY 2.0)) | In-house | 2026-12-14 |
+| CAM-27 | `cam_clips/CAM-27.mp4` | Camera pan/zoom render from `VA-07` (Event: Jul 1, 1964 · Illustrative Photo: NARA 1969 (PD)) | In-house | 2026-12-14 |
+| CAM-28 | `cam_clips/CAM-28.mp4` | Camera pan/zoom render from `VA-21` (Photo: USAF HH-53 & HH-3E · Da Nang AB (Sept 1970 · PD)) | In-house | 2026-12-14 |
+| CAM-29 | `cam_clips/CAM-29.mp4` | Camera pan/zoom render from `PL-597` (Museum Specimen: HH-3E Jolly Green · Eric Friedebach (CC BY 2.0)) | In-house | 2026-12-14 |
+| CAM-30 | `cam_clips/CAM-30.mp4` | Camera pan/zoom render from `VA-20` (Photo: HC-130P refueling HH-3E & HH-53B (Jun 16, 1970 · NARA · PD)) | In-house | 2026-12-14 |
+| CAM-31 | `cam_clips/CAM-31.mp4` | Camera pan/zoom render from `VA-21` (Photo: USAF SAR Crews · Da Nang AB (Sept 1970 · PD)) | In-house | 2026-12-14 |
+| CAM-32 | `cam_clips/CAM-32.mp4` | Camera pan/zoom render from `PL-540` (Photo: ARVN 8th Airborne CH-47 (LZ Stud, Apr 1968) · SSG L. Dacurro / NARA (PD)) | In-house | 2026-12-14 |
+| CAM-33 | `cam_clips/CAM-33.mp4` | Camera pan/zoom render from `PL-543b` (Museum Specimen: Mil Mi-4 #5951 · Hanoi Museum · kitmasterbloke (CC BY 2.0)) | In-house | 2026-12-14 |
+| CAM-34 | `cam_clips/CAM-34.mp4` | Camera pan/zoom render from `PL-599` (Museum Specimen: Mil Mi-6 Hook · Hanoi Museum · kitmasterbloke (CC BY 2.0)) | In-house | 2026-12-14 |
+| CAM-35 | `cam_clips/CAM-35.mp4` | Camera pan/zoom render from `PL-546` (Photo: USS Okinawa · Operation Frequent Wind (Apr 1975 · U.S. Marines PD)) | In-house | 2026-12-14 |
+| CAM-36 | `cam_clips/CAM-36.mp4` | Camera pan/zoom render from `VA-28` (Photo: USAF HH-53 · USS Midway (Apr 28, 1975 · U.S. Navy PD)) | In-house | 2026-12-14 |
+| CAM-37 | `cam_clips/CAM-37.mp4` | Camera pan/zoom render from `VA-32` (Photo: H-21 Shawnee · U.S. Army (Feb 1, 1963 · PD)) | In-house | 2026-12-14 |
+| CAM-38 | `cam_clips/CAM-38.mp4` | Camera pan/zoom render from `PL-596` (Photo: CH-54 Tarhe · Hill 680 · U.S. Army (PD)) | In-house | 2026-12-14 |
+| CAM-39 | `cam_clips/CAM-39.mp4` | Camera pan/zoom render from `PL-598` (Museum Specimen: Mil Mi-6 #7609 · Hanoi Museum · kitmasterbloke (CC BY 2.0)) | In-house | 2026-12-14 |
+| CAM-40 | `cam_clips/CAM-40.mp4` | Camera pan/zoom render from `VA-23` (VA-23 Mil Mi-4 #5951 · Hanoi Museum · kitmasterbloke CC BY 2.0) | In-house | 2026-12-14 |

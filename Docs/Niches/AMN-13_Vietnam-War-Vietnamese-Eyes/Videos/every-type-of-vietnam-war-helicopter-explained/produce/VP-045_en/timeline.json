@@ -93,61 +93,61 @@
       "file": "plates/PL-502_pillar-veil.png"
     },
     "PL-503": {
-      "file": "plates/PL-502a_s02-va31-scrim.png"
-    },
-    "PL-504": {
       "file": "plates/PL-502b_s02-vf01-scrim.png"
     },
-    "PL-505": {
+    "PL-504": {
       "file": "plates/PL-503a_s03-vf07-scrim.png"
     },
-    "PL-506": {
+    "PL-505": {
       "file": "plates/PL-503b_s03-va25-scrim.png"
     },
-    "PL-507": {
+    "PL-506": {
       "file": "plates/PL-504a_s04-scrim.png"
     },
-    "PL-508": {
+    "PL-507": {
       "file": "plates/PL-504b_s04-title.png"
     },
-    "PL-509": {
+    "PL-508": {
       "file": "plates/PL-505a_s05-map1.png"
     },
-    "PL-510": {
+    "PL-509": {
       "file": "plates/PL-505b_s05-map2.png"
     },
-    "PL-511": {
+    "PL-510": {
       "file": "plates/PL-505c_s05-map3.png"
     },
-    "PL-512": {
+    "PL-511": {
       "file": "plates/PL-505d_s05-map4.png"
     },
-    "PL-513": {
+    "PL-512": {
       "file": "plates/PL-506_s06-va01-scrim.png"
     },
-    "PL-514": {
+    "PL-513": {
       "file": "plates/PL-507_s07-rotors.png"
     },
-    "PL-515": {
+    "PL-514": {
       "file": "plates/PL-508_s08-withdraw.png"
     },
-    "PL-516": {
+    "PL-515": {
       "file": "plates/PL-509a_s09-map1.png"
     },
-    "PL-517": {
+    "PL-516": {
       "file": "plates/PL-509b_s09-map2.png"
     },
-    "PL-518": {
+    "PL-517": {
       "file": "plates/PL-509c_s09-map3.png"
     },
-    "PL-519": {
+    "PL-518": {
       "file": "plates/PL-510_s10-va02-scrim.png"
     },
-    "PL-520": {
+    "PL-519": {
       "file": "plates/PL-511_s11-vf02-scrim.png"
     },
-    "PL-521": {
+    "PL-520": {
       "file": "plates/PL-512_s12-va05-panel.png"
+    },
+    "PL-521": {
+      "file": "plates/PL-512b_s12-va05-bed.png"
     },
     "PL-522": {
       "file": "plates/PL-513_s13-va07-scrim.png"
@@ -324,6 +324,15 @@
       "file": "plates/PL-549_s49-endscreen.png"
     },
     "PL-580": {
+      "file": "plates/PL-596_va29-whole-bed.png"
+    },
+    "PL-581": {
+      "file": "plates/PL-597_va22-whole-bed.png"
+    },
+    "PL-582": {
+      "file": "plates/PL-598_va24-whole-bed.png"
+    },
+    "PL-583": {
       "file": "plates/PL-599_va25-clean.png"
     }
   },
@@ -377,8 +386,7 @@
     "CAM-37": "cam_clips/CAM-37.mp4",
     "CAM-38": "cam_clips/CAM-38.mp4",
     "CAM-39": "cam_clips/CAM-39.mp4",
-    "CAM-40": "cam_clips/CAM-40.mp4",
-    "CAM-41": "cam_clips/CAM-41.mp4"
+    "CAM-40": "cam_clips/CAM-40.mp4"
   },
   "loudness": {
     "lufs": -14.0,
@@ -392,28 +400,6 @@
         {
           "id": "S01",
           "start": 0.0,
-          "end": 2.85,
-          "layer": {
-            "fx": "FX-01",
-            "picture": "PL-500",
-            "dz": 0.0,
-            "source": "none"
-          }
-        },
-        {
-          "id": "S02a",
-          "start": 2.85,
-          "end": 4.3,
-          "layer": {
-            "fx": "FX-01",
-            "picture": "PL-500",
-            "dz": 0.0,
-            "source": "none"
-          }
-        },
-        {
-          "id": "S02b",
-          "start": 4.3,
           "end": 6.565,
           "layer": {
             "fx": "FX-01",
@@ -461,7 +447,7 @@
           "end": 33.445,
           "layer": {
             "fx": "FX-01",
-            "picture": "PL-509",
+            "picture": "PL-508",
             "dz": 0.006,
             "source": "none"
           }
@@ -516,7 +502,7 @@
           "end": 78.975,
           "layer": {
             "fx": "FX-01",
-            "picture": "PL-516",
+            "picture": "PL-515",
             "dz": 0.006,
             "source": "none"
           }
@@ -1124,28 +1110,10 @@
         {
           "id": "ovc-s01",
           "start": 0.0,
-          "end": 2.85,
+          "end": 6.565,
           "layer": {
             "fx": "footage-clip",
             "clip": "CAM-01",
-            "from": 0.0,
-            "fit": "contain",
-            "rect": [
-              0.0,
-              0.0,
-              1.0,
-              1.0
-            ],
-            "border": false
-          }
-        },
-        {
-          "id": "ovc-s02a",
-          "start": 2.85,
-          "end": 4.3,
-          "layer": {
-            "fx": "footage-clip",
-            "clip": "CAM-02",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1163,7 +1131,7 @@
           "end": 14.875,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-03",
+            "clip": "CAM-02",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1181,7 +1149,7 @@
           "end": 39.175,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-04",
+            "clip": "CAM-03",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1199,7 +1167,7 @@
           "end": 46.7,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-05",
+            "clip": "CAM-04",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1217,7 +1185,7 @@
           "end": 52.86,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-06",
+            "clip": "CAM-05",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1235,7 +1203,7 @@
           "end": 65.39,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-07",
+            "clip": "CAM-06",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1253,7 +1221,7 @@
           "end": 84.34,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-08",
+            "clip": "CAM-07",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1271,7 +1239,7 @@
           "end": 99.485,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-09",
+            "clip": "CAM-08",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1289,7 +1257,7 @@
           "end": 105.735,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-10",
+            "clip": "CAM-09",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1307,7 +1275,7 @@
           "end": 148.635,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-11",
+            "clip": "CAM-10",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1325,7 +1293,7 @@
           "end": 164.985,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-12",
+            "clip": "CAM-11",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1343,7 +1311,7 @@
           "end": 171.675,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-13",
+            "clip": "CAM-12",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1361,7 +1329,7 @@
           "end": 177.285,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-14",
+            "clip": "CAM-13",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1379,7 +1347,7 @@
           "end": 188.45,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-15",
+            "clip": "CAM-14",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1397,7 +1365,7 @@
           "end": 190.3,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-16",
+            "clip": "CAM-15",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1415,7 +1383,7 @@
           "end": 192.15,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-17",
+            "clip": "CAM-16",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1433,7 +1401,7 @@
           "end": 204.835,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-18",
+            "clip": "CAM-17",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1451,7 +1419,7 @@
           "end": 221.795,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-19",
+            "clip": "CAM-18",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1469,7 +1437,7 @@
           "end": 236.855,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-20",
+            "clip": "CAM-19",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1487,7 +1455,7 @@
           "end": 243.945,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-21",
+            "clip": "CAM-20",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1505,7 +1473,7 @@
           "end": 250.69,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-22",
+            "clip": "CAM-21",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1523,7 +1491,7 @@
           "end": 257.515,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-23",
+            "clip": "CAM-22",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1541,7 +1509,7 @@
           "end": 264.365,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-24",
+            "clip": "CAM-23",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1559,7 +1527,7 @@
           "end": 267.67,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-25",
+            "clip": "CAM-24",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1577,7 +1545,7 @@
           "end": 270.415,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-26",
+            "clip": "CAM-25",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1595,7 +1563,7 @@
           "end": 276.095,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-27",
+            "clip": "CAM-26",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1613,7 +1581,7 @@
           "end": 302.685,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-28",
+            "clip": "CAM-27",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1631,7 +1599,7 @@
           "end": 327.545,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-29",
+            "clip": "CAM-28",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1649,7 +1617,7 @@
           "end": 341.405,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-30",
+            "clip": "CAM-29",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1667,7 +1635,7 @@
           "end": 348.255,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-31",
+            "clip": "CAM-30",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1685,7 +1653,7 @@
           "end": 353.06,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-32",
+            "clip": "CAM-31",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1703,7 +1671,7 @@
           "end": 366.635,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-33",
+            "clip": "CAM-32",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1721,7 +1689,7 @@
           "end": 396.585,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-34",
+            "clip": "CAM-33",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1739,7 +1707,7 @@
           "end": 400.13,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-35",
+            "clip": "CAM-34",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1757,7 +1725,7 @@
           "end": 428.155,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-36",
+            "clip": "CAM-35",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1775,7 +1743,7 @@
           "end": 433.245,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-37",
+            "clip": "CAM-36",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1793,7 +1761,7 @@
           "end": 434.97,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-38",
+            "clip": "CAM-37",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1811,7 +1779,7 @@
           "end": 437.97,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-39",
+            "clip": "CAM-38",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1829,7 +1797,7 @@
           "end": 447.79,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-40",
+            "clip": "CAM-39",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1847,7 +1815,7 @@
           "end": 419.54,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-41",
+            "clip": "CAM-40",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -1857,72 +1825,6 @@
               1.0
             ],
             "border": false
-          }
-        },
-        {
-          "id": "ov-s01",
-          "start": 0.0,
-          "end": 2.85,
-          "layer": {
-            "fx": "FX-01",
-            "picture": "PL-501",
-            "dz": 0,
-            "transparent": true,
-            "source": "none"
-          }
-        },
-        {
-          "id": "ov-s02a",
-          "start": 2.85,
-          "end": 4.3,
-          "layer": {
-            "fx": "FX-01",
-            "picture": "PL-503",
-            "dz": 0,
-            "transparent": true,
-            "source": "none"
-          }
-        },
-        {
-          "id": "ov-s02b-v",
-          "start": 4.3,
-          "end": 6.565,
-          "layer": {
-            "fx": "footage-clip",
-            "clip": "VF-01",
-            "from": 0.5,
-            "fit": "contain",
-            "rect": [
-              0.0,
-              0.0,
-              1.0,
-              1.0
-            ],
-            "border": false
-          }
-        },
-        {
-          "id": "ov-s02b-p",
-          "start": 4.3,
-          "end": 6.565,
-          "layer": {
-            "fx": "FX-01",
-            "picture": "PL-502",
-            "dz": 0,
-            "transparent": true,
-            "source": "none"
-          }
-        },
-        {
-          "id": "ov-s02b-s",
-          "start": 4.3,
-          "end": 6.565,
-          "layer": {
-            "fx": "FX-01",
-            "picture": "PL-504",
-            "dz": 0,
-            "transparent": true,
-            "source": "none"
           }
         },
         {
@@ -1949,7 +1851,7 @@
           "end": 9.89,
           "layer": {
             "fx": "FX-01",
-            "picture": "PL-505",
+            "picture": "PL-504",
             "dz": 0,
             "transparent": true,
             "source": "none"
@@ -1961,7 +1863,7 @@
           "end": 14.875,
           "layer": {
             "fx": "FX-01",
-            "picture": "PL-506",
+            "picture": "PL-505",
             "dz": 0,
             "transparent": true,
             "source": "none"
@@ -1991,7 +1893,7 @@
           "end": 19.86,
           "layer": {
             "fx": "FX-01",
-            "picture": "PL-507",
+            "picture": "PL-506",
             "dz": 0,
             "transparent": true,
             "source": "none"
@@ -2003,7 +1905,7 @@
           "end": 19.86,
           "layer": {
             "fx": "FX-01",
-            "picture": "PL-508",
+            "picture": "PL-507",
             "dz": 0,
             "transparent": true,
             "source": "none",
@@ -2016,7 +1918,7 @@
           "end": 33.445,
           "layer": {
             "fx": "FX-01",
-            "picture": "PL-510",
+            "picture": "PL-509",
             "dz": 0,
             "transparent": true,
             "source": "none",
@@ -2029,7 +1931,7 @@
           "end": 33.445,
           "layer": {
             "fx": "FX-01",
-            "picture": "PL-511",
+            "picture": "PL-510",
             "dz": 0,
             "transparent": true,
             "source": "none",
@@ -2042,7 +1944,7 @@
           "end": 33.445,
           "layer": {
             "fx": "FX-01",
-            "picture": "PL-512",
+            "picture": "PL-511",
             "dz": 0,
             "transparent": true,
             "source": "none",
@@ -2055,7 +1957,7 @@
           "end": 39.175,
           "layer": {
             "fx": "FX-01",
-            "picture": "PL-513",
+            "picture": "PL-512",
             "dz": 0,
             "transparent": true,
             "source": "none"
@@ -2067,7 +1969,7 @@
           "end": 46.7,
           "layer": {
             "fx": "FX-01",
-            "picture": "PL-513",
+            "picture": "PL-512",
             "dz": 0,
             "transparent": true,
             "source": "none"
@@ -2079,7 +1981,7 @@
           "end": 52.86,
           "layer": {
             "fx": "FX-01",
-            "picture": "PL-513",
+            "picture": "PL-512",
             "dz": 0,
             "transparent": true,
             "source": "none"
@@ -2091,7 +1993,7 @@
           "end": 52.86,
           "layer": {
             "fx": "FX-01",
-            "picture": "PL-514",
+            "picture": "PL-513",
             "dz": 0,
             "transparent": true,
             "source": "none",
@@ -2104,7 +2006,7 @@
           "end": 65.39,
           "layer": {
             "fx": "FX-01",
-            "picture": "PL-513",
+            "picture": "PL-512",
             "dz": 0,
             "transparent": true,
             "source": "none"
@@ -2116,7 +2018,7 @@
           "end": 65.39,
           "layer": {
             "fx": "FX-01",
-            "picture": "PL-515",
+            "picture": "PL-514",
             "dz": 0,
             "transparent": true,
             "source": "none",
@@ -2129,7 +2031,7 @@
           "end": 78.975,
           "layer": {
             "fx": "FX-01",
-            "picture": "PL-517",
+            "picture": "PL-516",
             "dz": 0,
             "transparent": true,
             "source": "none",
@@ -2142,7 +2044,7 @@
           "end": 78.975,
           "layer": {
             "fx": "FX-01",
-            "picture": "PL-518",
+            "picture": "PL-517",
             "dz": 0,
             "transparent": true,
             "source": "none",
@@ -2155,7 +2057,7 @@
           "end": 84.34,
           "layer": {
             "fx": "FX-01",
-            "picture": "PL-519",
+            "picture": "PL-518",
             "dz": 0,
             "transparent": true,
             "source": "none"
@@ -2197,7 +2099,7 @@
           "end": 89.945,
           "layer": {
             "fx": "FX-01",
-            "picture": "PL-520",
+            "picture": "PL-519",
             "dz": 0,
             "transparent": true,
             "source": "none"
@@ -2209,7 +2111,7 @@
           "end": 99.485,
           "layer": {
             "fx": "FX-01",
-            "picture": "PL-521",
+            "picture": "PL-520",
             "dz": 0,
             "transparent": true,
             "source": "none"
@@ -2251,7 +2153,7 @@
           "end": 102.56,
           "layer": {
             "fx": "FX-01",
-            "picture": "PL-520",
+            "picture": "PL-519",
             "dz": 0,
             "transparent": true,
             "source": "none"
@@ -2633,7 +2535,7 @@
           "layer": {
             "fx": "footage-clip",
             "clip": "VF-05",
-            "from": 0.5,
+            "from": 7.2,
             "fit": "contain",
             "rect": [
               0.0,
@@ -3108,7 +3010,7 @@
           "end": 436.42,
           "layer": {
             "fx": "FX-01",
-            "picture": "PL-504",
+            "picture": "PL-503",
             "dz": 0,
             "transparent": true,
             "source": "none"
