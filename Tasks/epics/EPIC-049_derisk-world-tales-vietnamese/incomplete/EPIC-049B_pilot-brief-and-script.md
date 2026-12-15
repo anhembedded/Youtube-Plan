@@ -9,7 +9,7 @@
 **Size:** M
 **Epic:** [EPIC-049](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-049A](EPIC-049A_sources-and-rights.md)
+**Depends on:** [EPIC-049A](../completed/EPIC-049A_sources-and-rights.md)
 
 ---
 

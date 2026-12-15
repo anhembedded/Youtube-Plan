@@ -4,7 +4,7 @@
 | :--- | :--- |
 | Phiên bản | 0.1 (2026-12-15) |
 | Trạng thái | Bản nháp của trợ lý, chờ owner xem hình; chưa có đánh giá độc lập (tạm dừng theo [D-041](../../../Decisions/D-041_amn11-gate2-pass-to-derisk.md)) |
-| Nối với | [EPIC-049A](../../../../Tasks/epics/EPIC-049_derisk-world-tales-vietnamese/incomplete/EPIC-049A_sources-and-rights.md), giả định `A49`, rủi ro `R-52` |
+| Nối với | [EPIC-049A](../../../../Tasks/epics/EPIC-049_derisk-world-tales-vietnamese/completed/EPIC-049A_sources-and-rights.md), giả định `A49`, rủi ro `R-52` |
 
 ## 1. Văn bản nguồn
 Kịch bản là bản kể nguyên bản; các bản dưới đây chỉ để đọc và đối chiếu, không sao chép lời (nguyên tắc remake). Ngày mất của tác giả theo Wikipedia đã lưu ([SRC-562 đến SRC-569](../Sources.md)).
@@ -39,5 +39,18 @@ Các điểm cần biết:
 
 Các hình từ Commons ở trên có độ phân giải thấp để làm hình nền Short dọc 1080×1920. Hình độ phân giải cao đã tìm được ở kho mở của Met và Cleveland (bảng trên). Gallica có điều kiện phi thương mại; không dùng.
 
-## 3. Kết luận cho `A49`
-Một phần đã kiểm: văn bản Galland 1806, hai hình Ford và bốn hình thay thế (bản thảo, Coster, Lucas, Gérôme) ở miền công cộng theo Commons. Chưa kiểm: bản Galland đầu, văn bản của Diyab, độ phân giải đủ cho Short dọc, điều khoản của BnF. `A49` chưa đóng.
+## 3. Bộ hình owner đã chọn (2026-12-15)
+Owner xem các tệp tải về và chọn năm hình (đang để ở `Downloads\AMN-16_hinh-ung-vien`, chưa đưa vào repo; sẽ vào thư mục video khi có brief ở [EPIC-049B](../../../../Tasks/epics/EPIC-049_derisk-world-tales-vietnamese/incomplete/EPIC-049B_pilot-brief-and-script.md)):
+
+| Số | Hình | Giấy phép | Kích thước đã có | Vai trò dự kiến |
+| :-: | :--- | :--- | :--- | :--- |
+| 01 | Aleppo từ cổng Antioch, daguerreotype 1844 (Met 726483) | Met Open Access, miền công cộng ([SRC-582](../../../Evidence/SRC-582.txt)) | 4000×3153 | Phần Hanna Diyab; chú thích năm 1844 |
+| 04 | Al-Jazarī, bản chép Damascus 1315 (Cleveland 1945.383) | CC0 ([SRC-583](../../../Evidence/SRC-583.txt)) | 3400×2364 (bản in), gốc 10771×7489 | Hình bản thảo Ả Rập, không gọi là bản thảo Galland |
+| 09 | Coster, minh họa khung truyện Shahrazad, La Haye 1714 | Public domain, Coster mất 1752 ([SRC-579](../../../Evidence/SRC-579.txt)) | 467×888 | Bản in sớm của Galland; chỉ hợp làm hình nhỏ hoặc lồng khung |
+| 10 | Trang tựa *Voyage du sieur Paul Lucas au Levant*, Paris, 1704 | Public domain, tệp tập 1 ([SRC-579](../../../Evidence/SRC-579.txt)) | 515×910 | Chuyến đi của Diyab cùng Lucas; chỉ hợp làm hình nhỏ |
+| 12 | Đĩa men Abbasid, Basra, 830 đến 900 (Cleveland 1915.304) | CC0 ([SRC-583](../../../Evidence/SRC-583.txt)) | 3400×3177 | Bối cảnh thế giới Ả Rập thời Abbasid |
+
+Giới hạn: hình 09 và 10 dưới 1000 px, phóng lên màn dọc 1080×1920 sẽ mờ; dùng nhỏ. Không hình nào vẽ Aladdin hay cây đèn, nên phần kể về nhân vật dựa vào lời và hoạt cảnh chữ. Đã loại: Ford (dáng sách thiếu nhi), bản thảo BnF (điều khoản phi thương mại của BnF chưa rõ), Gérôme, Kalila wa Dimna, Dalziel, Tuti-nama.
+
+## 4. Kết luận cho `A49`
+Đã kiểm: văn bản Galland 1806 ở miền công cộng và năm hình đã chọn có giấy phép đã đọc (CC0 hoặc miền công cộng). Chưa kiểm: bản Galland đầu, văn bản của Diyab, độ phân giải của hình 09 và 10. `A49` đóng cho mục đích video thử đầu; phần còn mở chuyển sang 049B. `A49` chưa đóng.

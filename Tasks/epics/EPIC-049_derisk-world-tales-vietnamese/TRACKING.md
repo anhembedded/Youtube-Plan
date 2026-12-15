@@ -17,7 +17,7 @@ gantt
 
     section De-risk
     D-223 Gate 2 PASS                     :done,    d1, 2026-12-15, 1d
-    EPIC-049A Nguon va quyen hinh         :active,  a, after d1, 2d
+    EPIC-049A Nguon va quyen hinh         :done,    a, after d1, 2d
     EPIC-049B Brief va kich ban           :         b, after a, 3d
     EPIC-049C Dung dang va do             :         c, after b, 5d
 ```
@@ -28,7 +28,7 @@ gantt
 
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
-| [EPIC-049A](incomplete/EPIC-049A_sources-and-rights.md) | Bản số hóa và giấy phép hình | `main` | 🔴 | 🟡 In progress | — |
+| [EPIC-049A](completed/EPIC-049A_sources-and-rights.md) | Bản số hóa và giấy phép hình | `main` | 🔴 | ✅ Done | 2026-12-15 |
 | [EPIC-049B](incomplete/EPIC-049B_pilot-brief-and-script.md) | Brief và kịch bản | `main` | 🟡 | 🔵 Backlog | — |
 | [EPIC-049C](incomplete/EPIC-049C_produce-and-measure.md) | Dựng, đăng, đo | `main` | 🔴 | 🔵 Backlog | — |
 
@@ -38,6 +38,7 @@ gantt
 
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
+| 2026-12-15 | `EPIC-049A` | Xong: owner chọn hình 01, 04, 09, 10, 12; `SRC-574..583`. |
 | 2026-12-15 | `EPIC-049A` | Bắt đầu; lập bảng nguồn và hình cho Aladdin và Hanna Diyab, lưu `SRC-574..578`. |
 | 2026-12-15 | Scaffold | Lập epic theo [D-223](../../../Docs/Decisions/D-223_amn16-gate2-pass-narrow-derisk-pause-amn8.md). |
 
