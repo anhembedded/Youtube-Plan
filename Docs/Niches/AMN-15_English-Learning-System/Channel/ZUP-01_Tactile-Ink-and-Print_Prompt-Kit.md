@@ -1,8 +1,8 @@
 # `ZUP-01` — *Vibrant Urban Pop · Tactile Ink & Print* Material Profile & `6`-Layer ImageGen Prompt Kit (`AMN-15`)
 
-- **Trạng thái:** `v2.0 Proposed Material Profile` (`2026-12-15`) — Vibrant Urban Pop & Reference Decoupling Pass; chờ Owner duyệt master frame thử nghiệm trước khi thay chuẩn production.
+- **Trạng thái:** `v2.0 Approved Material Profile` (`2026-12-15`) — Owner duyệt định hướng Vibrant Urban Pop và cơ chế reference sau khi xem bộ thử A–E. Áp dụng cho sản xuất mới và các lượt sửa có chọn lọc theo [D-220](../../../Decisions/D-220_amn15-zup01-v2-art-direction-trial.md).
 - **Lịch sử:** `v1.0 Approved Material Profile` (`2026-12-05`) được Owner chấm **`9/10`** trên `2` sprite `Gemma` & `Cap` đối chiếu với `BP-14` (*Rio & Libby rooftop*). Kết quả này chỉ xác nhận chất liệu v1.0, không phải nghiệm thu v2.0.
-- **Đối chiếu v1.0:** Bản prompt kit trước migration nằm ở commit `e490cc2e`. Bản dựng đã khóa tiếp tục dùng asset đã duyệt cho đến khi Owner nghiệm thu v2.0.
+- **Đối chiếu v1.0:** Bản prompt kit trước migration nằm ở commit `e490cc2e`. Các plate đã khóa được rà theo ý đồ cảnh trước khi thay.
 - **Mã phong cách:** giữ `ZUP-01` và kiến trúc 6 lớp; không tạo mã style mới. Tên mỹ thuật mở rộng: **Vibrant Urban Pop — Tactile Ink & Print**.
 - **Tầm nhìn:** The Corner Stories là entertainment-first, character-driven educational IP: duyên dáng, hài hước, thời trang, đương đại và không ngại meme culture. Chất liệu graphic novel trưởng thành kết hợp năng lượng pop hiện đại; không mặc định trầm lắng, hoài cổ hoặc chữa lành.
 - **Chuẩn theo cảnh.** Master frame điện ảnh đã duyệt của cảnh hoặc sequence cung cấp bối cảnh, bố cục, nguồn sáng và continuity. Xem §2.0.
@@ -213,7 +213,7 @@ Trước khi đưa bất kỳ ảnh mới nào vào sản xuất chính thức (
 
 ## 5. Đồng bộ tài liệu liên quan (handoff)
 
-- Tài liệu này là đề xuất nguồn chuẩn cho Layer 1–2 và hướng dẫn Color Direction ở Layer 5. Giữ `ZUP-01`, schema profile, dữ liệu canonical, các ID nhân vật và workflow 6 lớp. Không thay triết lý English-only hoặc phương pháp học.
+- Tài liệu này là nguồn chuẩn cho Layer 1–2 và hướng dẫn Color Direction ở Layer 5. Giữ `ZUP-01`, schema profile, dữ liệu canonical, các ID nhân vật và workflow 6 lớp. Không thay triết lý English-only hoặc phương pháp học.
 - Sau khi Owner duyệt, rà soát đúng tài liệu đang tồn tại: `Identity-and-Profile.md`, `Banner-Art-Direction.md`, `Poster-Art-Direction.md`, `Visual-Style-and-Workflow.md`, `README.md` (CH-7/CH-9), Niche/Style Guide, reference registry, profile `prompt_references`, template prompt và checklist/QG có tham chiếu ZUP-01/BP-14. Chỉ cập nhật những nơi thực sự mâu thuẫn; không tạo rule trùng nguồn chuẩn.
 - Gỡ yêu cầu sao chép palette đêm mưa hoặc đính kèm BP-14 vô điều kiện trong các prompt cũ; không xóa benchmark BP-14 hoặc reference identity còn hữu ích. Thay bằng reference role và lựa chọn phù hợp. Các đường dẫn benchmark màu mới phải được xác minh trước khi ghi vào repo.
 - Trước khi áp dụng: rà soát mâu thuẫn rule, chạy validator hiện có và báo cáo trạng thái riêng giữa kiểm kỹ thuật, nghiệm thu hình ảnh và Owner approval. Không tự đánh dấu PASS.

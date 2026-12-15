@@ -16,7 +16,7 @@ Instead of generating an image, prepare a ready-to-run **Image Generation Brief*
    - Background requirement (`SOLID PURE WHITE #FFFFFF` for character/prop cutouts; `16:9` widescreen with no characters/text for backgrounds)
    - Negative constraints (no chibi, no text/watermarks/borders, no third-party logos `C1`).
 
-Với **AMN-15 / ZUP-01**, dùng [Prompt Kit](../../Docs/Niches/AMN-15_English-Learning-System/Channel/ZUP-01_Tactile-Ink-and-Print_Prompt-Kit.md) để chọn reference theo vai trò. Khi thử v2.0, đưa Primary Art Direction và Scene Color & Lighting từ kit vào prompt. BP-14 bổ sung nét mực và vật liệu khi cần. Nếu master hoặc benchmark đã duyệt cung cấp đủ thông tin chất liệu, bỏ đính kèm BP-14. Scene Direction giữ quyền quyết định màu và ánh sáng. Giữ Output Contract của CH-7. v2.0 đang chờ Owner nghiệm thu trước khi áp dụng vào production.
+Với **AMN-15 / ZUP-01**, dùng [Prompt Kit](../../Docs/Niches/AMN-15_English-Learning-System/Channel/ZUP-01_Tactile-Ink-and-Print_Prompt-Kit.md) để chọn reference theo vai trò. Với v2.0, đưa Primary Art Direction và Scene Color & Lighting từ kit vào prompt. BP-14 bổ sung nét mực và vật liệu khi cần. Nếu master hoặc benchmark đã duyệt cung cấp đủ thông tin chất liệu, bỏ đính kèm BP-14. Scene Direction giữ quyền quyết định màu và ánh sáng. Giữ Output Contract của CH-7. ZUP-01 v2.0 đã được Owner duyệt.
 
 ### Mandatory character packet for every image with a named character
 

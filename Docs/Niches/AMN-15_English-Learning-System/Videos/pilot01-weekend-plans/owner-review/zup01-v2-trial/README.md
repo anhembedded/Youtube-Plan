@@ -1,6 +1,6 @@
 # ZUP-01 v2.0 · Hồ sơ thử mỹ thuật AMN-15
 
-**2026-12-15 · Đã dựng thử và rà sơ bộ. Chờ Owner nghiệm thu.** Phạm vi theo [D-220](../../../../../../Decisions/D-220_amn15-zup01-v2-art-direction-trial.md) và [Prompt Kit](../../../../Channel/ZUP-01_Tactile-Ink-and-Print_Prompt-Kit.md). Các thử nghiệm là bản riêng và chưa đi vào cut Pilot.
+**2026-12-15 · Owner duyệt định hướng ZUP-01 v2.0 sau khi nhận bộ thử.** Phạm vi theo [D-220](../../../../../../Decisions/D-220_amn15-zup01-v2-art-direction-trial.md) và [Prompt Kit](../../../../Channel/ZUP-01_Tactile-Ink-and-Print_Prompt-Kit.md). Các thử nghiệm là bản riêng và chưa đi vào cut Pilot.
 
 ## Bằng chứng hình và đoạn dựng
 
@@ -8,7 +8,7 @@
 - [A/B ImageGen](ab-imagegen.jpg). Trái là nguồn kế thừa, phải là ảnh thử v2.0. Đối chiếu riêng vì phép sinh ảnh có thể dịch nét và crop. Ảnh A và D giữ khung 16:9 nhưng đổi kích thước raster. B và C giữ kích thước nguồn.
 - [Đoạn dựng A/B 11,6 giây](zup01-v2-ab-review.mp4). Bản tĩnh cắt nối, không thoại. 0:00 A café, 0:02,4 B ngoài trời, 0:05 C reaction, 0:06,4 D đêm, 0:09 E sprite. Reaction có hold ngắn để xem cú chốt khi chuyển cảnh. Video 1280 × 360, 30 fps, 348 frame, đã giải mã toàn bộ bằng FFmpeg. Kiểm trên điện thoại thật thuộc lượt Owner xem.
 
-| Nhóm | Nguồn và ảnh thử | Quan sát QA và xử lý sau nghiệm thu |
+| Nhóm | Nguồn và ảnh thử | Quan sát QA và xử lý trong production |
 | :--- | :--- | :--- |
 | A · Café ban ngày | [MF-06](../../assets/images/MF-06_cafe-overplanned.jpg) · [A v2](A-cafe-v2.png) | Khung v2 mở sắc xanh qua cửa sổ, đọc rõ vải và nét mực. Gemma cười lớn, Cap giữ cái nhìn khó chịu nhẹ. Nét và chi tiết trang sổ, viền đồ vật có sai khác nhỏ. Giữ MF-06 hiện tại. Ưu tiên grade trên plate nếu cảnh cần khớp pixel với insert. |
 | B · Ngoài trời | [VA-334 gallery arrival](../../assets/images/final-pacing/transitions/VA-334_env06-gallery-arrival.png) · [B v2](B-street-v2.png) | Kem sáng và xanh trời tách khỏi nền tốt hơn. Mảng tweed, denim, bóng đổ và dáng đi vẫn đọc được. Rà texture chi tiết và màu local trong toàn cụm street → gallery cùng nguồn sáng. Đây là nhóm ưu tiên sửa có chọn lọc. |
@@ -20,7 +20,7 @@
 
 Đã đối chiếu các plate A–C, sprite dùng lại và [contact sheet v2.37](../qg7-v237/contact-sheet-v237.jpg) của toàn tập, đồng thời kiểm kê [shot table v2.41](../qg7-audio-revision/v241-shot-table.json). Bản MP4 v2.41 không có tại đường dẫn bàn giao trên máy chạy kiểm. Các nhận xét màu dưới đây là rà nhóm asset và ảnh đại diện, chưa phải nghiệm thu từng shot của v2.41. Thư mục AMN-15 hiện có một video. Short, Notebook và Passive Listening truy vết theo asset Pilot dùng chung.
 
-| Nhóm | Khuyến nghị sau Owner Gate |
+| Nhóm | Khuyến nghị cho production |
 | :--- | :--- |
 | Giữ | Nội thất tối có đèn bàn, cảnh sofa/điện thoại đêm, ngoại cảnh theo hoàng hôn có chủ đích, chất giấy Notebook và local colors đã khóa. Giữ câu chuyện, nhịp dựng, sprite được duyệt và asset gốc trong cut hiện tại. |
 | Ưu tiên đối chiếu và sửa có chọn lọc | Café ban ngày, arrival/gallery và market: kiểm mảng cam/nâu và mức tách màu khi so các góc cùng sequence. Thử cùng một grade trên cụm có chung nguồn sáng và duyệt chỗ nối. |
@@ -35,4 +35,4 @@
 
 ## Owner Gate
 
-Owner chọn các mẫu dùng làm benchmark sau khi xem A–E, clip trên điện thoại và mức khớp sprite. Sau đó mới áp dụng v2.0 vào production, xác nhận phạm vi các plate ban ngày cần chỉnh và kiểm continuity trên đúng bản dựng. Hồ sơ này chưa ghi Approved, QG PASS hay kết quả nghiệm thu trên Studio.
+Owner đã duyệt v2.0 ngày 2026-12-15. Bộ A–E là hồ sơ thử đi kèm quyết định. Khi sửa Pilot, chọn plate theo tình trạng thực tế, kiểm continuity và sprite trên đúng bản dựng rồi ghi kết quả các cổng của tập riêng.
