@@ -2,7 +2,7 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Phiên bản | 1.2 · 2026-12-14 |
+| Phiên bản | 1.3 · 2026-12-15 |
 | Trạng thái | Bản đề xuất để Owner duyệt, chưa áp dụng trên YouTube Studio |
 | Ngách | [AMN-15 · English Learning System](../Niche.md) |
 | Tệp hình | [Art/](Art/) |
@@ -17,7 +17,7 @@
 | Handle ưu tiên | `@CornerStoriesEnglish` |
 | Handle dự phòng | `@TheCornerStoriesEnglish` |
 | Khẩu hiệu hồ sơ | Everyday English through comic stories. |
-| Chữ trên banner | The Corner Stories |
+| Chữ trên banner | The Corner Stories · @CornerStoriesEnglish · Learn English through real stories |
 | Định vị | Truyện tranh tiếng Anh giao tiếp cho người học A2–B1. Xem truyện có bubble, luyện với Notebook rồi nghe lại. |
 
 Tên theo [wordmark của series](presentation-assets/08_brand_identity/masthead_the_corner_stories.png). Khẩu hiệu và định vị theo [CH-1, CH-2 và CH-7](README.md). Handle chờ kiểm tra khả dụng khi thiết lập kênh. [YouTube Help · Hồ sơ kênh](https://support.google.com/youtube/answer/2657964?hl=en)
@@ -28,14 +28,14 @@ Mở `YouTube Studio → Customization → Profile` và chọn tệp ở cột �
 
 | Tệp | Kích thước và dung lượng | Cách dùng |
 | :--- | :--- | :--- |
-| [avatar-800x800.png](Art/avatar-800x800.png) | PNG, 800 × 800, khoảng 962 KB | Profile picture. Crop Gemma từ tranh nhóm trước café. Kiểm crop tròn ở 98 px. |
-| [banner-2560x1440.jpg](Art/banner-2560x1440.jpg) | JPG, 2560 × 1440, khoảng 1,66 MB | Cảnh mới dành riêng cho banner. Tên kênh và cả sáu đầu, gồm tóc và mũ, nằm trong vùng crop 1544 × 422 đã kiểm. |
+| [avatar-800x800.png](Art/avatar-800x800.png) | PNG, 800 × 800, khoảng 1,26 MB | Profile picture. Tranh neon Owner gửi, Gemma cầm ly và sách trong bố cục tròn. Kiểm crop tròn trong Studio. |
+| [banner-2560x1440.jpg](Art/banner-2560x1440.jpg) | JPG, 2560 × 1440, khoảng 656 KB | Tranh nhóm Owner gửi. Tên kênh, handle, dòng giới thiệu và sáu gương mặt nằm trong crop 1544 × 422 đã kiểm. |
 | [watermark-150x150.png](Art/watermark-150x150.png) | PNG trong suốt, 150 × 150, khoảng 35 KB | Video watermark dự phòng. Dẫn xuất từ [icon café có sẵn](presentation-assets/04_illustrated_icons/icon_coffee.png). Kiểm vị trí với bubble và CTA trong Studio rồi chọn thời điểm hiển thị. |
 | [preview-banner-safezone.jpg](Art/preview-banner-safezone.jpg) | JPG xem trước khung TV và crop điện thoại | Dùng để duyệt, kiểm lại crop trên thiết bị thật trong Studio. |
 
 ![Xem trước banner trên TV và điện thoại](Art/preview-banner-safezone.jpg)
 
-[Thông số từng nhân vật, prompt và kiểm vùng an toàn](Banner-Art-Direction.md).
+[Bố cục và kiểm vùng an toàn của banner hiện hành](Banner-Art-Direction.md#banner-hiện-hành--2026-12-15).
 
 ### 2.1. Tranh gốc và biến thể
 

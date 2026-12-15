@@ -2,7 +2,7 @@
 
 Tệp hình kênh của AMN-15. [Hồ sơ nhận diện và bảng chọn ảnh](../Identity-and-Profile.md) · [Cài đặt YouTube Studio](../Platform-Settings.md).
 
-Banner hiện hành: [file đưa lên Studio](banner-2560x1440.jpg) · [crop điện thoại](banner-mobile-crop.jpg) · [spec tạo hình](../Banner-Art-Direction.md).
+Ảnh kênh ngày 2026-12-15 · [avatar](avatar-800x800.png) · Banner [file đưa lên Studio](banner-2560x1440.jpg) · [crop điện thoại](banner-mobile-crop.jpg) · [bố cục và kiểm crop](../Banner-Art-Direction.md#banner-hiện-hành--2026-12-15).
 
 Poster Tờ vé bay · [bản 2560 × 1440](poster-ve-bay-2560x1440.jpg) · [ảnh sạch chữ](poster-ve-bay-art.jpg) · [hồ sơ tạo hình](../Poster-Art-Direction.md).
 
