@@ -1,0 +1,159 @@
+{
+  "schema": 1,
+  "project": "VP-035",
+  "name": "aladdin-hanna-diyab-2026",
+  "lang": "vi",
+  "built_at": "2026-12-15T14:16:25Z",
+  "inputs": {
+    "script": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/produce/VP-035_vi/timeline.json",
+      "sha256_12": "8bb4e4002c58"
+    },
+    "project": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/produce/VP-035_vi/project.json",
+      "sha256_12": "109974a65208"
+    },
+    "asset:../../images/VA-01_cma-1915.304-abbasid-dish.jpg": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/images/VA-01_cma-1915.304-abbasid-dish.jpg",
+      "sha256_12": "41bb48e8c7b3"
+    },
+    "asset:../../images/VA-02_coster-1714-shahrazad.jpg": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/images/VA-02_coster-1714-shahrazad.jpg",
+      "sha256_12": "c23959aaac0c"
+    },
+    "asset:../../images/VA-03_lucas-1704-title-page.jpg": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/images/VA-03_lucas-1704-title-page.jpg",
+      "sha256_12": "c1d23ce9c552"
+    },
+    "asset:../../images/VA-04_met-726483-aleppo-1844.jpg": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/images/VA-04_met-726483-aleppo-1844.jpg",
+      "sha256_12": "cbdfae7f2d31"
+    },
+    "asset:../../images/VA-05_cma-1945.383-al-jazari-1315.jpg": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/images/VA-05_cma-1945.383-al-jazari-1315.jpg",
+      "sha256_12": "0d1abdfb94c3"
+    },
+    "asset:../../voice/VA-06_L1.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/voice/VA-06_L1.wav",
+      "sha256_12": "978d0a71353c"
+    },
+    "asset:../../voice/VA-07_L2.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/voice/VA-07_L2.wav",
+      "sha256_12": "c8d38f56c3ea"
+    },
+    "asset:../../voice/VA-08_L3.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/voice/VA-08_L3.wav",
+      "sha256_12": "c6c1ffc250e4"
+    },
+    "asset:../../voice/VA-09_L4.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/voice/VA-09_L4.wav",
+      "sha256_12": "4c684cca3d87"
+    },
+    "asset:../../voice/VA-10_L5.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/voice/VA-10_L5.wav",
+      "sha256_12": "98b01e6ac336"
+    },
+    "asset:../../voice/VA-11_L6.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/voice/VA-11_L6.wav",
+      "sha256_12": "84d82da57ad8"
+    },
+    "asset:../../voice/VA-12_L7.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/voice/VA-12_L7.wav",
+      "sha256_12": "752b1e4c53d0"
+    },
+    "asset:../../voice/VA-13_L8.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/voice/VA-13_L8.wav",
+      "sha256_12": "fe3d83439ace"
+    },
+    "asset:../../voice/VA-14_L9.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/voice/VA-14_L9.wav",
+      "sha256_12": "eb6c4e41d77f"
+    },
+    "asset:../../voice/VA-15_L10.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/voice/VA-15_L10.wav",
+      "sha256_12": "0645320eee00"
+    },
+    "asset:../../voice/VA-16_L11.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/voice/VA-16_L11.wav",
+      "sha256_12": "84d59d86cd11"
+    },
+    "asset:../../voice/VA-17_L12.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/voice/VA-17_L12.wav",
+      "sha256_12": "cf686cf772a5"
+    },
+    "asset:../../voice/VA-18_L13.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/voice/VA-18_L13.wav",
+      "sha256_12": "c3a4850cd109"
+    },
+    "asset:../../voice/VA-19_L14.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/voice/VA-19_L14.wav",
+      "sha256_12": "bb2986535a0d"
+    },
+    "asset:../../voice/VA-20_L15.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/voice/VA-20_L15.wav",
+      "sha256_12": "f8d6116a1ae7"
+    },
+    "asset:../../voice/VA-21_L16.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/voice/VA-21_L16.wav",
+      "sha256_12": "a57545b7557d"
+    },
+    "asset:../../voice/VA-22_L17.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/voice/VA-22_L17.wav",
+      "sha256_12": "0fc72ec4b680"
+    },
+    "asset:../../voice/VA-23_L18.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/voice/VA-23_L18.wav",
+      "sha256_12": "241ef92e51d1"
+    },
+    "asset:../../voice/VA-24_L19.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/voice/VA-24_L19.wav",
+      "sha256_12": "0873fef933dc"
+    },
+    "asset:../../voice/VA-25_L20.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/voice/VA-25_L20.wav",
+      "sha256_12": "41867669baa4"
+    },
+    "asset:../../voice/VA-26_L21.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/voice/VA-26_L21.wav",
+      "sha256_12": "627d0160d54c"
+    },
+    "asset:../../voice/VA-27_L22.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/voice/VA-27_L22.wav",
+      "sha256_12": "387c44146594"
+    },
+    "register": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/S1_aladdin-hanna-diyab.md",
+      "sha256_12": "af0ca26095d9"
+    }
+  },
+  "output": {
+    "file_name": "aladdin-hanna-diyab-2026.mkv",
+    "kept_in_repo": false,
+    "size_bytes": 34004077,
+    "duration_s": 91.466,
+    "integrated_lufs": -13.9,
+    "true_peak_db": -2.5,
+    "sha256_12": "99f5a13a9518",
+    "container": "matroska,webm",
+    "subtitle": {
+      "speech": true,
+      "burned": true,
+      "default": false,
+      "language": "vie",
+      "srt_file": "aladdin-hanna-diyab-2026_CC_youtube.srt",
+      "srt_sha256_12": "bac24e327c8d"
+    }
+  },
+  "checks": {
+    "flag": [],
+    "review": [
+      "AU-4",
+      "TX-1",
+      "TX-2",
+      "DL-4",
+      "DL-5",
+      "VO-1"
+    ]
+  },
+  "sampler": "CvCubicSampler"
+}

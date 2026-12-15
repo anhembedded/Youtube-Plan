@@ -46,5 +46,6 @@ Kịch bản [S1](../../../../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/V
 - **Bố cục duyệt (2026-12-15):** owner duyệt bố cục (cổng xem khung D-119), với giọng thử.
 - **Bản dựng (2026-12-15):** owner chỉ dùng giọng có sẵn trên máy ("tự lấy đi"), không tạo giọng `Trung`. `video-make --quality sample` dựng `build/aladdin-hanna-diyab-2026.mkv` (91,5 s, 17,6 MB, không đưa vào git) bằng giọng `giongHaiNgoai`; `final` cần OpenCV, chưa cài. Các mục DL-5, VO-1 chờ người xem và nghe.
 - **Giọng chốt (2026-12-15):** [D-225](../../../../Docs/Decisions/D-225_amn16-aladdin-video-voice-owner-clone-local.md): owner tự nhân bản `giongHaiNgoai`, xác nhận dùng được (chưa lưu mẫu gốc).
-- **Blocker:** `ENV-3` chưa quyết; kênh đăng chưa có; thời lượng 91,5 s thấp hơn mục tiêu 120 đến 150 s.
-- **Next action:** owner xem `build/aladdin-hanna-diyab-2026.mkv` trên điện thoại và duyệt; sau đó lập `Publish-Pack.md`, owner đăng và đo KPI.
+- **Video duyệt (2026-12-15):** owner duyệt bản dựng `VP-035_vi` (`final`, 91,5 s); đã lập [Publish-Pack](../../../../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/Publish-Pack.md) và commit `build-manifest.json`.
+- **Blocker:** kênh đăng chưa có; ô "Altered content" của YouTube owner quyết (giọng nhân bản); `ENV-3` chưa quyết; độ dài 91,5 s thấp hơn mục tiêu 120 đến 150 s.
+- **Next action:** owner chọn kênh, đăng Private, xem trên điện thoại, chuyển Public, báo link và số phút; sau 7 ngày đọc KPI-1 đến KPI-7, RPM và nhãn trẻ em, cập nhật A45 đến A50.
