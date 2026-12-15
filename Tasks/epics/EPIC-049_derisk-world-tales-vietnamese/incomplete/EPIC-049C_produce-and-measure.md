@@ -27,7 +27,7 @@ Kịch bản [S1](../../../../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/V
 
 ### 1.2 Cần owner quyết (chưa làm gì trong số này)
 - Giọng đọc tiếng Việt và thiết lập; nhạc (hoặc không nhạc); phông chữ (đề xuất Be Vietnam Pro đã có trong repo, chưa kiểm giấy phép cho video này).
-- Có sửa `ENV-3` (libraqm) hay chấp nhận kết quả hiện tại.
+- ~~Có sửa `ENV-3` (libraqm) hay chấp nhận kết quả hiện tại.~~ Owner chọn sửa: đã cài `libraqm` 0.11.0 ngày 2026-12-15 (TASK-027).
 - Kênh đăng và tài khoản (chưa có kênh cho AMN-16); quyết định đăng và thời điểm.
 
 ## 3. Acceptance criteria
@@ -49,4 +49,5 @@ Kịch bản [S1](../../../../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/V
 - **Video duyệt (2026-12-15):** owner duyệt bản dựng `VP-035_vi` (`final`, 88,1 s); đã lập [Publish-Pack](../../../../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/Publish-Pack.md) và commit `build-manifest.json`.
 - **Hình đổi (2026-12-15):** owner thấy hình chưa phù hợp, chọn AI vẽ tái hiện ([D-226](../../../../Docs/Decisions/D-226_amn16-aladdin-video-ai-reenactment-images.md)), tự tạo 8 hình bằng công cụ ngoài (công cụ chưa báo). Đã dựng lại với 8 hình AI (`VA-28` đến `VA-35`) và 3 ảnh thật (`VA-05`, `VA-02`, `VA-04`), không hình nào lặp. Hai hình `IL-7` (Versailles) và `IL-8` (sân nhà Aleppo) cắt từ ô 512×384 của tờ ghép, đặt giữa nền mờ, nên mềm; owner có thể tạo lại ở khổ 9:16.
 - **Blocker:** owner xác nhận điều khoản của công cụ tạo ảnh đã dùng (Open question) và duyệt bản dựng mới; kênh đăng chưa có; `ENV-3` chưa quyết.
+- **ENV-3 (2026-12-15):** `libraqm` đã cài, `video-doctor` hết `FLAG`. Bản dựng owner đã duyệt được dựng khi chưa có `libraqm`, nên chữ tiếng Việt trên thẻ có thể xếp khác khi dựng lại; chưa dựng lại, chờ owner quyết có dựng lại và xem lại hay không.
 - **Next action:** owner xem `build/aladdin-hanna-diyab-2026.mkv` và duyệt (hoặc tạo lại IL-7, IL-8 khổ dọc); sau đó chọn kênh, đăng Private, đo KPI.
