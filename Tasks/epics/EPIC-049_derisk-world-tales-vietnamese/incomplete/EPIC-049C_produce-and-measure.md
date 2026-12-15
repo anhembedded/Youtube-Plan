@@ -45,5 +45,6 @@ Kịch bản [S1](../../../../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/V
 - **Sửa bố cục (2026-12-15):** chữ mở đầu lớn hơn, chia 3 dòng; dòng nguồn ảnh rút gọn; tranh al-Jazari cắt chỉ còn trang hình (hết sọc trắng). Còn lại: ảnh Aleppo tối, Coster/Lucas mờ do phóng to, trang Lucas trắng gắt, `ENV-3` chưa quyết.
 - **Bố cục duyệt (2026-12-15):** owner duyệt bố cục (cổng xem khung D-119), với giọng thử.
 - **Bản dựng (2026-12-15):** owner chỉ dùng giọng có sẵn trên máy ("tự lấy đi"), không tạo giọng `Trung`. `video-make --quality sample` dựng `build/aladdin-hanna-diyab-2026.mkv` (91,5 s, 17,6 MB, không đưa vào git) bằng giọng `giongHaiNgoai`; `final` cần OpenCV, chưa cài. Các mục DL-5, VO-1 chờ người xem và nghe.
-- **Blocker:** nguồn và sự đồng ý của giọng `giongHaiNgoai` chưa kiểm (không đăng khi chưa rõ); D-224 ghi giọng `Trung`, chưa sửa; `ENV-3` chưa quyết; kênh đăng chưa có.
-- **Next action:** owner xem `build/aladdin-hanna-diyab-2026.mkv` trên điện thoại và quyết giọng (giữ `giongHaiNgoai` kèm bằng chứng nguồn và sự đồng ý, hoặc tạo `Trung`); sau đó ghi quyết định thay D-224 nếu đổi giọng.
+- **Giọng chốt (2026-12-15):** [D-225](../../../../Docs/Decisions/D-225_amn16-aladdin-video-voice-owner-clone-local.md): owner tự nhân bản `giongHaiNgoai`, xác nhận dùng được (chưa lưu mẫu gốc).
+- **Blocker:** `ENV-3` chưa quyết; kênh đăng chưa có; thời lượng 91,5 s thấp hơn mục tiêu 120 đến 150 s.
+- **Next action:** owner xem `build/aladdin-hanna-diyab-2026.mkv` trên điện thoại và duyệt; sau đó lập `Publish-Pack.md`, owner đăng và đo KPI.
