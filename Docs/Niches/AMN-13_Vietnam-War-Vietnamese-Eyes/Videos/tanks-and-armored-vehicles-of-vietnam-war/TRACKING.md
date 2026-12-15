@@ -4,7 +4,7 @@
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War (`Track EN`)
 - **Series:** `EP-06` / `10` — [Series 10 Video Thử nghiệm (`D-215`)](../../topic-pool/Topic-Pool.md) · Trụ cột: **01 · Military Encyclopedia** · Thời lượng thử tham khảo: `8–12 phút` *(ước lượng Tầng 1 `~10–14 phút`, không phải quota cứng theo `D-163`)*
 - **Ngày khởi tạo:** 2026-12-12
-- **Trạng thái tổng thể:** 🟢 QG-4 PASS (`v1.1` Revalidated `2026-12-15` · [`SRC-635`](../../Sources.md)) — Đã khóa `🔴 HG-1` (`long/03 v1.1` & `short/03 v1.1`), tích hợp & tái thẩm định trọn vẹn Tầng 4 **`v1.1`** ([`long/04_STORY_ARCHITECTURE.md`](long/04_STORY_ARCHITECTURE.md) `10:05` / `1,019` từ trần nháp & [`short/04_STORY_ARCHITECTURE.md`](short/04_STORY_ARCHITECTURE.md) `1:00` / `114` từ trần nháp, bổ sung `§2b` & đồng bộ `rules/03_STYLE_GUIDE.md`); sẵn sàng mở **Tầng 5 (`write-script`)** trên nhánh `wip/amn13-ep06`
+- **Trạng thái tổng thể:** 🟢 QG-5 PASS (`2026-12-15` · trên `wip/amn13-ep06`) — Hoàn tất trọn vẹn Tầng 5 (`write-script`) cho cả [`long/en/05_SCRIPT.md`](long/en/05_SCRIPT.md) (`931` từ đọc / `846` token, `70` câu `T01..T70`, `0` beat vượt trần) + [`long/en/05b_VOICE_PRODUCTION.md`](long/en/05b_VOICE_PRODUCTION.md) và [`short/en/05_SCRIPT.md`](short/en/05_SCRIPT.md) (`112` từ đọc / `107` token, `12` câu `T01..T12`) + [`short/en/05b_VOICE_PRODUCTION.md`](short/en/05b_VOICE_PRODUCTION.md), đạt parity `AA-22 = 100%` & kiểm sạch tag `Eleven v4`; sẵn sàng chuyển **Tầng 6 (`write-storyboard`)** (hoặc chờ Owner gen TTS `Chuck Miller`).
 
 ---
 
@@ -24,8 +24,8 @@
 
 | Biến thể | Cổng QG-3 / 🔴 HG-1 (Đạo diễn) | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Bản dài EN (`long/en` — Chủ lực)** | 🟢 `PASS` (`HG-1 LOCKED` `v1.1`, `2026-12-15`) | 🟢 `PASS` (`v1.1`: `10:05`, `1,019` từ) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
-| **Bản ngắn EN (`short/en` — Phễu `D-088`)** | 🟢 `PASS` (`HG-1 LOCKED` `v1.1`, `2026-12-15`) | 🟢 `PASS` (`v1.1`: `1:00`, `114` từ) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản dài EN (`long/en` — Chủ lực)** | 🟢 `PASS` (`HG-1 LOCKED` `v1.1`, `2026-12-15`) | 🟢 `PASS` (`v1.1`: `10:05`, `1,019` từ) | 🟢 `PASS` (`931` từ / `70` câu `D-212`, `AA-22` 1:1) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản ngắn EN (`short/en` — Phễu `D-088`)** | 🟢 `PASS` (`HG-1 LOCKED` `v1.1`, `2026-12-15`) | 🟢 `PASS` (`v1.1`: `1:00`, `114` từ) | 🟢 `PASS` (`112` từ / `12` câu `D-212`, `AA-22` 1:1) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 
 *(Chưa khởi tạo nhánh `vi/` — theo `Channel/` Track EN.)*
 
@@ -59,3 +59,4 @@
 | 2026-12-15 | Long & Short (`en`) | Tầng 3 (`v1.1` Revalidation theo `SRC-633`): tích hợp `03 Long & Short v1.1` (Ontos sớm Chặng 1, nhánh VN Chặng 2–3, Packaging sạch), kiểm `ffprobe` `SAR`/`DAR` `VF-01..11` & đồng bộ `rules/03_STYLE_GUIDE.md` | 0 | Trợ lý & Owner | `long/03 v1.1` & `short/03 v1.1` (`[QG3-CRIT-1..7] PASS`, chờ `🔴 HG-1`), `MANIFEST.md` (`DAR 4:3`), `rules/03_STYLE_GUIDE.md`, `DECISIONS.md` (`VD-07`) |
 | 2026-12-15 | Long & Short (`en`) | Khóa `🔴 HG-1` (`SRC-634`) & hoàn tất Tầng 4 (`architect-story`): lập Sequence Map + Beat Sheet 8 cột cho bản dài (`SEQ-01..07`, `22` beat `10:24`) & bản ngắn (`PHASE-1..4`, `5` beat `1:03`) | 0 | Owner & Trợ lý | `long/03 v1.1` & `short/03 v1.1` (`🟢 PASS`), [`long/04`](long/04_STORY_ARCHITECTURE.md) (`🟢 QG-4 PASS`), [`short/04`](short/04_STORY_ARCHITECTURE.md) (`🟢 QG-4 PASS`), `DECISIONS.md` (`VD-08`), `TRACKING.md` |
 | 2026-12-15 | Long & Short (`en`) | Tầng 4 (`v1.1` Revalidation theo `SRC-635`): tinh gọn trần thoại (`10:05` / `1,019` từ Long; `1:00` / `114` từ Short), bổ sung `§2b` hài đương đại, kiểm lại `VF-02` (`B08`) & biến thể `B17`, đồng bộ `rules/03_STYLE_GUIDE.md` | 0 | Owner & Trợ lý | `long/04 v1.1` & `short/04 v1.1` (`🟢 QG-4 PASS`), `rules/03_STYLE_GUIDE.md`, `DECISIONS.md` (`VD-09`), `TRACKING.md` |
+| 2026-12-15 | Long & Short (`en`) | Tầng 5 (`write-script`): viết 3 lượt (`Pass A/B/C`), đánh giá `Cold/Expressive Read` 8 chiều (`D-218`), sàng lọc `check_narration.py`, `strip_voice_tags.py` & đối khớp `AA-22` `1:1` cho bản dài (`931` từ, `T01..T70`) & bản ngắn (`112` từ, `T01..T12`) | 0 | Trợ lý | [`long/en/05`](long/en/05_SCRIPT.md), [`long/en/05b`](long/en/05b_VOICE_PRODUCTION.md), [`short/en/05`](short/en/05_SCRIPT.md), [`short/en/05b`](short/en/05b_VOICE_PRODUCTION.md) (`🟢 QG-5 PASS`), `DECISIONS.md` (`VD-10`), `TRACKING.md` |
