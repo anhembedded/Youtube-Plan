@@ -77,7 +77,7 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 
 ## Resume
 
-- **2026-12-15 · Short 9:16.** Owner duyệt HG-1 Blueprint v1.1, QG-4 đạt cho Architecture v1.2. [Kịch bản Short v1.1](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/short/en/05_SCRIPT.md) và hồ sơ giọng có 5 câu, 24 từ, đã kiểm khớp chữ. Tiếp theo: đo và nghe 5 take Jessica/Mark để kiểm QG-5, rồi đồng bộ storyboard và audio design khi đạt.
+- **2026-12-15 · Short 9:16.** [Script v1.2](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/short/en/05_SCRIPT.md) giữ lời thoại Owner sửa. 05b đã khớp 6 câu. Short 03 v1.2 và Short 04 v1.3 đồng bộ payoff ở ngưỡng cửa và cách phân VO. Chờ tái duyệt HG-1 phần thay đổi, kiểm lại QG-4 rồi nghe take để đóng QG-5.
 
 - **2026-12-15 · ZUP-01 v2.0.** [Hồ sơ thử mỹ thuật](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/zup01-v2-trial/README.md) đã được Owner duyệt về định hướng. Ở lượt sửa mỹ thuật, ưu tiên đối chiếu café, street và gallery ban ngày, rồi sửa plate có bằng chứng lệch màu hoặc lệch continuity. Các yêu cầu QG hiện hành tiếp tục áp dụng.
 
