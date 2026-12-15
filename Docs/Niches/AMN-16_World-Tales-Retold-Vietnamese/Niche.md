@@ -13,7 +13,7 @@
 | Đạt ở đâu | Discover mỏng xong (2026-12-15): không có ❌ ở lớp 0; nguồn cổ ở miền công cộng; có khoảng trống góc nguồn gốc (Aladdin, Hanna Diyab); thị trường tiếng Việt có nhu cầu nhưng bị audiobook đọc nguyên văn chiếm |
 | Chưa biết | RPM thật của khán giả Việt (chỉ báo $0,136 mỗi 1.000 lượt xem), có bị nhãn trẻ em hay nội dung không xác thực không, giờ mỗi video, bản số hóa có giấy phép dùng được |
 | Cần owner duyệt | Đã duyệt Gate 2 PASS có điều kiện ([D-223](../../Decisions/D-223_amn16-gate2-pass-narrow-derisk-pause-amn8.md)); còn duyệt từng bước cần tài khoản, tiền, đăng bài |
-| Bước tiếp | Lập epic De-risk hẹp (SL-01, video dọc 1 đến 3 phút, có bản tiếng Anh sau) |
+| Bước tiếp | Owner duyệt [kịch bản S1](Videos/aladdin-hanna-diyab-2026/S1_aladdin-hanna-diyab.md); rồi dựng, đăng và đo ([EPIC-049C](../../../Tasks/epics/EPIC-049_derisk-world-tales-vietnamese/incomplete/EPIC-049C_produce-and-measure.md)) |
 
 Hồ sơ ngách là bản tóm tắt; số đo và nguồn ở [Research/Discover.md](Research/Discover.md) và [Sources.md](Sources.md).
 
