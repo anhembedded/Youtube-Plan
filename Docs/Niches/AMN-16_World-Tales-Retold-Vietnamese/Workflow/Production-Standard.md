@@ -59,3 +59,6 @@ Sửa xong mới dựng. Sau khi dựng, chụp khung hình kiểm tra phụ đ�
 3. **Màn cuối chỉ liệt kê nguồn đã đọc thật.** Nó không thay việc đối chiếu dữ kiện: mỗi video cần bảng nguồn riêng (`SRC-n`) trước khi duyệt kịch bản.
 4. **Cùng danh sách dán vào mô tả video.** Khai nội dung AI (altered content) khi đăng vẫn bắt buộc, như §1.5.
 5. Màn cuối được phép dùng hộp nền (D-121, ngoại lệ của chữ trơn); kiểm khung hình để chữ không chồng phụ đề.
+
+## 9. Menu chọn kiểu video
+Mỗi video chọn kiểu kể (lời dẫn trọn, lời dẫn + thoại nhân vật hư cấu, lời dẫn + thoại người thật), định dạng, giọng, hình, phụ đề và nhạc theo [Style-Menu](Style-Menu.md), rồi ghi lựa chọn vào `Pilot-Brief.md` của video trước khi tạo giọng và hình.

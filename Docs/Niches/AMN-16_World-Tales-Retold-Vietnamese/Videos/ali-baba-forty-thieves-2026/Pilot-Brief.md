@@ -46,6 +46,18 @@ Yêu cầu chung của ngách (không hướng tới trẻ em, góc và bình lu
 | AX-5 | Toàn video: không dấu hiệu thiếu nhi | PB-1, PB-L7 | Bản ghi §4; không bị ghi đè nhãn |
 | AX-6 | Đoạn cuối: quay lại câu hỏi ai là tác giả; câu hỏi cuối chưa viết riêng cho bản dài | PB-L2 | Bình luận; KPI-3 |
 
+## 1c. Lựa chọn kiểu video
+Theo [Style-Menu](../../Workflow/Style-Menu.md). Owner chưa chọn; cột "Bản đang có" là hiện trạng, cột "Đề xuất" là của trợ lý.
+
+| Mục | Bản đang có (80 cảnh) | Đề xuất | Chọn (owner) |
+| :--- | :--- | :--- | :--- |
+| Kiểu kể | Lời dẫn + thoại, gồm thoại của Galland và Diyab (K3) | K2: giữ thoại nhân vật trong truyện; chuyển thoại của Galland và Diyab sang lời dẫn (PB-L11) | Chờ owner |
+| Định dạng | Ngang 16:9, 707 giây (F2) | F2 | Chờ owner |
+| Giọng | Nhiều giọng (G3) | G3 | Chờ owner |
+| Hình | Tờ ghép, hình AI (H1, H3) | H1, H3 | Chờ owner |
+| Phụ đề | Theo nhân vật, karaoke (P2) | P2 | Chờ owner |
+| Nhạc | Tự chế (N2) | N2, kèm hồ sơ PB-L12 | Chờ owner |
+
 ## 2. Coverage of known items
 | Item | Covered by |
 | :--- | :--- |
