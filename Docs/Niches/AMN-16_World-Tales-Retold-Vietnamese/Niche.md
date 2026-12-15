@@ -35,3 +35,6 @@ Ba bẫy và năm phản chứng ở [Discover](Research/Discover.md); kho góc 
 Lớp 0: không ❌. Ô ❔: CR-38 (doanh thu), CR-22 (chi phí hình). Chi tiết ở [Discover §5](Research/Discover.md).
 ## 9. Kết luận và bước tiếp
 Đề xuất PASS có điều kiện cho De-risk hẹp, chỉ khi có chỗ trong trần 4 ngách; owner quyết Gate 2 ([Discover §8](Research/Discover.md)).
+
+## Ghi chú đánh số khi chuyển sang repo gốc
+Khi chép ngách vào repo gốc (2026-12-16), các giả định cũ A44 đến A49 của ngách này được đánh số lại thành A45 đến A50 vì A44 đã dùng cho AMN-13. Riêng `Videos/aladdin-hanna-diyab-2026/S1_aladdin-hanna-diyab.md` vẫn ghi số cũ (A44, A45, A47, A49), vì sửa tệp này sẽ làm các bản dựng của video hết khớp. Khi đọc S1, cộng thêm 1 vào các số A đó.
