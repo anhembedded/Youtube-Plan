@@ -13,40 +13,45 @@
 4. **Ảnh thật vẫn là chứng cứ.** Hình AI chỉ minh họa; dữ kiện có ảnh tư liệu thì dùng ảnh tư liệu.
 5. **Ghi vào danh sách tài sản của kịch bản** từng khung cắt (một mã `VA-n` mỗi khung), kèm công cụ, ngày tạo, ghi chú đã cắt từ tờ ghép; giấy phép theo điều khoản của công cụ, owner xác nhận trước khi đăng.
 
-## 2. Chọn kiểu tờ ghép
-| Kiểu | Bố cục | Khung | Khi nào dùng |
-| :--- | :--- | :--- | :--- |
-| **A. 2×2 khung dọc (khuyến nghị)** | Tờ gần vuông, 2 cột 2 hàng, mỗi khung dọc 9:16 | 4 cảnh mỗi tờ; ở tờ 2048×2048 mỗi khung khoảng 1024×1820, gần đủ 1080×1920 | Video 8 đến 12 cảnh: 2 đến 3 tờ. Hình dùng được nguyên khổ dọc |
-| **B. 4×2 khung ngang (đã thử)** | 2 cột 4 hàng, mỗi khung 4:3 | 8 cảnh một tờ; tờ 1024×1536 chỉ ra mỗi khung 512×384 | Chỉ để xem trước nhanh hay làm hình phụ: phải phóng khoảng 2,1 lần và đặt giữa nền mờ để thành khổ dọc, nên mềm (đo ở video Aladdin) |
-
-Kích thước thật phụ thuộc công cụ; chọn mức phân giải cao nhất công cụ cho. Nếu khung cắt ra dưới khoảng 1000 px chiều ngang, dùng làm hình phụ chứ không làm hình mở đầu.
+## 2. Kiểu tờ ghép chuẩn: 8 khung (2 cột × 4 hàng)
+Owner chốt kiểu này làm quy ước (chat 2026-12-15, kèm ảnh mẫu là tờ "Hành trình qua tám khung cảnh lịch sử" của video Aladdin):
+- Một ảnh dọc tỉ lệ khoảng 2:3 (mẫu: 1024×1536), gồm **8 khung ngang 4:3**, 2 cột × 4 hàng, đọc từ trái sang phải, từ trên xuống dưới.
+- Các khung cách nhau bằng đường mảnh tối, không viền, không số, không chữ.
+- Một tờ đủ cho video 8 cảnh; video nhiều cảnh hơn thì tạo thêm tờ cùng nhân vật.
+- Hạn chế đo được (video Aladdin): mỗi khung chỉ 512×384 nên khi dùng khổ dọc phải phóng khoảng 2,1 lần và đặt giữa nền mờ, hình mềm hơn hình tạo riêng. Dùng làm hình chính khi chấp nhận độ mềm; nếu một cảnh quan trọng (mở đầu, câu hỏi cuối) cần nét thì nhờ công cụ tạo lại riêng khung đó khổ 9:16.
 
 ## 3. Câu lệnh mẫu (thay phần trong ngoặc vuông)
-Dán một lần cho mỗi tờ. Điền cảnh theo kịch bản của video; điền mô tả nhân vật một lần và giữ nguyên ở mọi tờ.
+Dán một lần cho mỗi tờ. Điền chủ đề và nhân vật một lần; giữ nguyên mô tả nhân vật ở mọi tờ của cùng video.
 
 ```text
-Create ONE image that is a contact sheet of [4] separate scenes in a [2x2] grid, for a documentary short about [TOPIC, PLACE, ERA]. Each cell is a separate vertical 9:16 painting, with thin dark gutters between cells and NO text, numbers, labels or borders drawn in the image. All cells share the same cast, palette and painting style. Output the largest resolution you can.
+Create ONE image: a contact sheet of 8 separate scenes arranged in a grid of 2 columns by 4 rows (8 cells, each cell landscape 4:3), for a documentary short about [TOPIC, PLACE, ERA]. The whole image is vertical, about 2:3 (for example 1024x1536 or larger). Separate the cells only with thin dark gutters. Do NOT draw any text, numbers, captions, labels, frames or borders. Each cell is its own complete painting. All cells share the same cast, palette and painting style. Use the highest resolution you can.
 
-STYLE for every cell: realistic documentary oil painting in the manner of [ERA/REGION] history painting; serious, adult, restrained; muted earthy palette; low warm candlelight or soft daylight; visible brush texture, slight film grain; cinematic composition. Keep the top 10% and bottom 25% of every cell visually calm and dark (captions go there).
+STYLE for every cell: realistic documentary oil painting in the manner of [ERA/REGION] history painting; serious, adult, restrained; muted earthy palette; low warm candlelight or soft daylight; visible brush texture, slight film grain; cinematic composition with the main subject in the middle half of the cell (the cells will be cropped).
 
-HARD RULES: no text, letters, signatures, logos or watermarks anywhere; no cartoon, anime, 3D-render, glossy or toy-like look; nothing aimed at children; no magic, no sparkles; no modern objects or clothing; do NOT show any real person's face (people are seen from behind, in profile, in deep shadow or small in the frame, faces unrecognizable); no gore, no nudity.
+HARD RULES: no text, letters, signatures, logos or watermarks anywhere; no cartoon, anime, 3D-render, glossy or toy-like look; nothing aimed at children; no magic effects or sparkles; no modern objects or clothing; do NOT show any real person's face (people are seen from behind, in profile, in deep shadow or small in the frame, faces unrecognizable); no gore, no nudity. No two cells show the same scene.
 
 RECURRING CAST (identical in every cell where they appear):
-- [NAME/ROLE 1]: [age, build, clothing in 2 to 3 colours, hair/headgear].
-- [NAME/ROLE 2]: [same detail].
+- [ROLE 1]: [age, build, clothing in 2 to 3 colours, hair or headgear].
+- [ROLE 2]: [same level of detail].
 - [EXTRAS]: [generic description, faces hidden].
 
-THE [4] CELLS, in reading order (left to right, top to bottom):
+THE 8 CELLS, in reading order (left to right, then top to bottom):
 1. [Scene 1: place, time of day, who, what they are doing, light, mood.]
 2. [Scene 2.]
 3. [Scene 3.]
 4. [Scene 4.]
+5. [Scene 5.]
+6. [Scene 6.]
+7. [Scene 7.]
+8. [Scene 8.]
 ```
 
-Hai khung đầu của một tờ nên là cảnh có nhân vật chính để chốt trang phục; nếu công cụ cho đính ảnh tham chiếu, dùng tờ đầu làm tham chiếu cho các tờ sau.
+Mẹo: cảnh 1 đến 4 nên có nhân vật chính để chốt trang phục; nếu công cụ cho đính ảnh tham chiếu, dùng tờ đầu làm tham chiếu cho tờ sau. Mỗi ô nên là một cảnh kịch bản khác nhau (quy tắc §1.2); dùng lại [danh sách cảnh của kịch bản](../../Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/Image-Brief.md) làm mẫu.
+
+Ví dụ đã điền cho video Aladdin (bản gốc owner đã dùng): [Image-Prompts](../../Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/Image-Prompts.md).
 
 ## 4. Cắt tờ ghép
 1. Lưu tờ nguyên bản vào `images/` của video (tên `VA-n_sheet-m.png`) hoặc giữ ngoài repo nếu nặng; ghi tên tờ trong danh sách tài sản.
-2. Cắt theo lưới đều, bỏ khoảng 3 px quanh mỗi khung để mất viền trắng; xem từng khung trước khi dùng.
-3. Khung dọc dùng nguyên khổ; khung ngang đặt giữa nền mờ cùng hình, phủ tối khoảng 60%, mép trên dưới làm mờ dần.
+2. Cắt theo lưới 2×4 đều (mỗi khung bằng một nửa bề ngang và một phần tư chiều cao), bỏ khoảng 3 px quanh mỗi khung để mất viền trắng; xem từng khung trước khi dùng.
+3. Khung ngang (kiểu chuẩn) đặt giữa khổ dọc 1080×1920, nền là chính khung đó phóng to, làm mờ và phủ tối khoảng 60%, mép trên dưới của khung làm mờ dần; nếu công cụ cho tạo khung dọc 9:16 thì dùng nguyên khổ.
 4. Kiểm từng khung: không chữ, không mặt rõ, không thiếu nhi, nhân vật đúng trang phục; khung nào trượt thì nhờ công cụ tạo lại riêng khung đó (câu "sửa" ở [Image-Prompts](../../Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/Image-Prompts.md) §3).
