@@ -188,6 +188,138 @@ AMN-16 chưa có `Channel/` nên chưa có tuyên ngôn. Nguyên tắc tạm cho
 - **Giấy phép:** CC0 ([SRC-583](../../../../Evidence/SRC-583.txt))
 - **Kiểm ngày:** 2026-12-15
 
+### VA-06 — Câu thoại L1
+- **Tệp:** `voice/VA-06_L1.wav`
+- **Nguồn:** giọng `Trung`, ElevenLabs v4, owner tạo (D-224); tệp hiện có là âm thử từ thư viện giọng trên máy owner, chỉ để xem bố cục, không đăng; thay bằng giọng `Trung` thật
+- **Giấy phép:** theo điều khoản gói ElevenLabs Starter ([D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md))
+- **Kiểm ngày:** 2026-12-15
+
+### VA-07 — Câu thoại L2
+- **Tệp:** `voice/VA-07_L2.wav`
+- **Nguồn:** giọng `Trung`, ElevenLabs v4, owner tạo (D-224); tệp hiện có là âm thử từ thư viện giọng trên máy owner, chỉ để xem bố cục, không đăng; thay bằng giọng `Trung` thật
+- **Giấy phép:** theo điều khoản gói ElevenLabs Starter ([D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md))
+- **Kiểm ngày:** 2026-12-15
+
+### VA-08 — Câu thoại L3
+- **Tệp:** `voice/VA-08_L3.wav`
+- **Nguồn:** giọng `Trung`, ElevenLabs v4, owner tạo (D-224); tệp hiện có là âm thử từ thư viện giọng trên máy owner, chỉ để xem bố cục, không đăng; thay bằng giọng `Trung` thật
+- **Giấy phép:** theo điều khoản gói ElevenLabs Starter ([D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md))
+- **Kiểm ngày:** 2026-12-15
+
+### VA-09 — Câu thoại L4
+- **Tệp:** `voice/VA-09_L4.wav`
+- **Nguồn:** giọng `Trung`, ElevenLabs v4, owner tạo (D-224); tệp hiện có là âm thử từ thư viện giọng trên máy owner, chỉ để xem bố cục, không đăng; thay bằng giọng `Trung` thật
+- **Giấy phép:** theo điều khoản gói ElevenLabs Starter ([D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md))
+- **Kiểm ngày:** 2026-12-15
+
+### VA-10 — Câu thoại L5
+- **Tệp:** `voice/VA-10_L5.wav`
+- **Nguồn:** giọng `Trung`, ElevenLabs v4, owner tạo (D-224); tệp hiện có là âm thử từ thư viện giọng trên máy owner, chỉ để xem bố cục, không đăng; thay bằng giọng `Trung` thật
+- **Giấy phép:** theo điều khoản gói ElevenLabs Starter ([D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md))
+- **Kiểm ngày:** 2026-12-15
+
+### VA-11 — Câu thoại L6
+- **Tệp:** `voice/VA-11_L6.wav`
+- **Nguồn:** giọng `Trung`, ElevenLabs v4, owner tạo (D-224); tệp hiện có là âm thử từ thư viện giọng trên máy owner, chỉ để xem bố cục, không đăng; thay bằng giọng `Trung` thật
+- **Giấy phép:** theo điều khoản gói ElevenLabs Starter ([D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md))
+- **Kiểm ngày:** 2026-12-15
+
+### VA-12 — Câu thoại L7
+- **Tệp:** `voice/VA-12_L7.wav`
+- **Nguồn:** giọng `Trung`, ElevenLabs v4, owner tạo (D-224); tệp hiện có là âm thử từ thư viện giọng trên máy owner, chỉ để xem bố cục, không đăng; thay bằng giọng `Trung` thật
+- **Giấy phép:** theo điều khoản gói ElevenLabs Starter ([D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md))
+- **Kiểm ngày:** 2026-12-15
+
+### VA-13 — Câu thoại L8
+- **Tệp:** `voice/VA-13_L8.wav`
+- **Nguồn:** giọng `Trung`, ElevenLabs v4, owner tạo (D-224); tệp hiện có là âm thử từ thư viện giọng trên máy owner, chỉ để xem bố cục, không đăng; thay bằng giọng `Trung` thật
+- **Giấy phép:** theo điều khoản gói ElevenLabs Starter ([D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md))
+- **Kiểm ngày:** 2026-12-15
+
+### VA-14 — Câu thoại L9
+- **Tệp:** `voice/VA-14_L9.wav`
+- **Nguồn:** giọng `Trung`, ElevenLabs v4, owner tạo (D-224); tệp hiện có là âm thử từ thư viện giọng trên máy owner, chỉ để xem bố cục, không đăng; thay bằng giọng `Trung` thật
+- **Giấy phép:** theo điều khoản gói ElevenLabs Starter ([D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md))
+- **Kiểm ngày:** 2026-12-15
+
+### VA-15 — Câu thoại L10
+- **Tệp:** `voice/VA-15_L10.wav`
+- **Nguồn:** giọng `Trung`, ElevenLabs v4, owner tạo (D-224); tệp hiện có là âm thử từ thư viện giọng trên máy owner, chỉ để xem bố cục, không đăng; thay bằng giọng `Trung` thật
+- **Giấy phép:** theo điều khoản gói ElevenLabs Starter ([D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md))
+- **Kiểm ngày:** 2026-12-15
+
+### VA-16 — Câu thoại L11
+- **Tệp:** `voice/VA-16_L11.wav`
+- **Nguồn:** giọng `Trung`, ElevenLabs v4, owner tạo (D-224); tệp hiện có là âm thử từ thư viện giọng trên máy owner, chỉ để xem bố cục, không đăng; thay bằng giọng `Trung` thật
+- **Giấy phép:** theo điều khoản gói ElevenLabs Starter ([D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md))
+- **Kiểm ngày:** 2026-12-15
+
+### VA-17 — Câu thoại L12
+- **Tệp:** `voice/VA-17_L12.wav`
+- **Nguồn:** giọng `Trung`, ElevenLabs v4, owner tạo (D-224); tệp hiện có là âm thử từ thư viện giọng trên máy owner, chỉ để xem bố cục, không đăng; thay bằng giọng `Trung` thật
+- **Giấy phép:** theo điều khoản gói ElevenLabs Starter ([D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md))
+- **Kiểm ngày:** 2026-12-15
+
+### VA-18 — Câu thoại L13
+- **Tệp:** `voice/VA-18_L13.wav`
+- **Nguồn:** giọng `Trung`, ElevenLabs v4, owner tạo (D-224); tệp hiện có là âm thử từ thư viện giọng trên máy owner, chỉ để xem bố cục, không đăng; thay bằng giọng `Trung` thật
+- **Giấy phép:** theo điều khoản gói ElevenLabs Starter ([D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md))
+- **Kiểm ngày:** 2026-12-15
+
+### VA-19 — Câu thoại L14
+- **Tệp:** `voice/VA-19_L14.wav`
+- **Nguồn:** giọng `Trung`, ElevenLabs v4, owner tạo (D-224); tệp hiện có là âm thử từ thư viện giọng trên máy owner, chỉ để xem bố cục, không đăng; thay bằng giọng `Trung` thật
+- **Giấy phép:** theo điều khoản gói ElevenLabs Starter ([D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md))
+- **Kiểm ngày:** 2026-12-15
+
+### VA-20 — Câu thoại L15
+- **Tệp:** `voice/VA-20_L15.wav`
+- **Nguồn:** giọng `Trung`, ElevenLabs v4, owner tạo (D-224); tệp hiện có là âm thử từ thư viện giọng trên máy owner, chỉ để xem bố cục, không đăng; thay bằng giọng `Trung` thật
+- **Giấy phép:** theo điều khoản gói ElevenLabs Starter ([D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md))
+- **Kiểm ngày:** 2026-12-15
+
+### VA-21 — Câu thoại L16
+- **Tệp:** `voice/VA-21_L16.wav`
+- **Nguồn:** giọng `Trung`, ElevenLabs v4, owner tạo (D-224); tệp hiện có là âm thử từ thư viện giọng trên máy owner, chỉ để xem bố cục, không đăng; thay bằng giọng `Trung` thật
+- **Giấy phép:** theo điều khoản gói ElevenLabs Starter ([D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md))
+- **Kiểm ngày:** 2026-12-15
+
+### VA-22 — Câu thoại L17
+- **Tệp:** `voice/VA-22_L17.wav`
+- **Nguồn:** giọng `Trung`, ElevenLabs v4, owner tạo (D-224); tệp hiện có là âm thử từ thư viện giọng trên máy owner, chỉ để xem bố cục, không đăng; thay bằng giọng `Trung` thật
+- **Giấy phép:** theo điều khoản gói ElevenLabs Starter ([D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md))
+- **Kiểm ngày:** 2026-12-15
+
+### VA-23 — Câu thoại L18
+- **Tệp:** `voice/VA-23_L18.wav`
+- **Nguồn:** giọng `Trung`, ElevenLabs v4, owner tạo (D-224); tệp hiện có là âm thử từ thư viện giọng trên máy owner, chỉ để xem bố cục, không đăng; thay bằng giọng `Trung` thật
+- **Giấy phép:** theo điều khoản gói ElevenLabs Starter ([D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md))
+- **Kiểm ngày:** 2026-12-15
+
+### VA-24 — Câu thoại L19
+- **Tệp:** `voice/VA-24_L19.wav`
+- **Nguồn:** giọng `Trung`, ElevenLabs v4, owner tạo (D-224); tệp hiện có là âm thử từ thư viện giọng trên máy owner, chỉ để xem bố cục, không đăng; thay bằng giọng `Trung` thật
+- **Giấy phép:** theo điều khoản gói ElevenLabs Starter ([D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md))
+- **Kiểm ngày:** 2026-12-15
+
+### VA-25 — Câu thoại L20
+- **Tệp:** `voice/VA-25_L20.wav`
+- **Nguồn:** giọng `Trung`, ElevenLabs v4, owner tạo (D-224); tệp hiện có là âm thử từ thư viện giọng trên máy owner, chỉ để xem bố cục, không đăng; thay bằng giọng `Trung` thật
+- **Giấy phép:** theo điều khoản gói ElevenLabs Starter ([D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md))
+- **Kiểm ngày:** 2026-12-15
+
+### VA-26 — Câu thoại L21
+- **Tệp:** `voice/VA-26_L21.wav`
+- **Nguồn:** giọng `Trung`, ElevenLabs v4, owner tạo (D-224); tệp hiện có là âm thử từ thư viện giọng trên máy owner, chỉ để xem bố cục, không đăng; thay bằng giọng `Trung` thật
+- **Giấy phép:** theo điều khoản gói ElevenLabs Starter ([D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md))
+- **Kiểm ngày:** 2026-12-15
+
+### VA-27 — Câu thoại L22
+- **Tệp:** `voice/VA-27_L22.wav`
+- **Nguồn:** giọng `Trung`, ElevenLabs v4, owner tạo (D-224); tệp hiện có là âm thử từ thư viện giọng trên máy owner, chỉ để xem bố cục, không đăng; thay bằng giọng `Trung` thật
+- **Giấy phép:** theo điều khoản gói ElevenLabs Starter ([D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md))
+- **Kiểm ngày:** 2026-12-15
+
 ## 8. Export and publishing
 - Xuất: 1080×1920, 30 fps, một file cho mọi nền tảng, không watermark (cấu hình `vidkit`, 049C).
 - Tiêu đề (đề xuất): "Aladdin không có trong bản gốc, và người kể bị lãng quên".

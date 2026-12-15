@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "VP-035",
+  "name": "aladdin-hanna-diyab-2026",
+  "niche": "AMN-16",
+  "lang": "vi",
+  "composition": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "inputs": {
+    "timeline": "timeline.json",
+    "register": "../../S1_aladdin-hanna-diyab.md",
+    "images": "../../images",
+    "sounds": "../../sounds"
+  },
+  "output": "build"
+}

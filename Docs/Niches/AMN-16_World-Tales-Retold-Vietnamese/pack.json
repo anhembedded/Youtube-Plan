@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "name": "AMN-16",
+  "comment": "Niche pack of AMN-16 for vidkit (D-223, D-224): dark ink ground, warm cream text, muted gold accent; Be Vietnam Pro only, no music; adult documentary look, no children's-book cues (R-48).",
+  "font_family": "BeVietnamPro",
+  "fonts": {
+    "sans": "BeVietnamPro-Regular.ttf",
+    "sans_bold": "BeVietnamPro-Bold.ttf"
+  },
+  "theme": {
+    "background": [
+      13,
+      15,
+      18
+    ],
+    "accent": [
+      197,
+      160,
+      89
+    ],
+    "text": [
+      240,
+      236,
+      226
+    ],
+    "subtitle_text": [
+      255,
+      255,
+      255
+    ],
+    "subtitle_stroke": [
+      20,
+      20,
+      20
+    ]
+  },
+  "lint": {
+    "still_seconds": 3.0,
+    "luma_floor": 26.0,
+    "source_line": true,
+    "text_overlap": true
+  },
+  "subtitles": {
+    "size": 48,
+    "bottom": 0.84,
+    "edge": 0.12,
+    "highlight": true
+  },
+  "script": {
+    "heading": "^## 2[.]",
+    "name_pattern": "SC-[0-9]+",
+    "column": 2,
+    "dropped": [
+      "dropped"
+    ]
+  },
+  "voice": {
+    "noise_db": -35.0,
+    "min_pause": 0.18,
+    "plan": {
+      "sentence_gap": 0.45,
+      "scene_gap": 0.85,
+      "before_last": 1.1,
+      "lead": 0.15,
+      "end": 0.4
+    }
+  },
+  "join": {
+    "fx": "FX-11",
+    "seconds": 0.5
+  },
+  "assets": {
+    "max_image_bytes": 5242880
+  },
+  "loudness": {
+    "lufs": -14.0,
+    "true_peak_db": -1.5
+  },
+  "focus_height": 0.5,
+  "sheet_step": 1.0
+}
