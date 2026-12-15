@@ -4,8 +4,8 @@ Mỗi bản dựng là một dự án riêng trong `produce/` (mã `VP-nnn`, [D-
 
 | Bản | Dự án | Dựng lúc (giờ Việt Nam, 2026-12-15) | Thời gian dựng | Tệp: kích thước, mã băm | Trạng thái |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| A | [`VP-035_vi`](produce/VP-035_vi/project.json) | khoảng 22:59 (dựng có `libraqm`, sau bản đầu lúc 21:49 chưa có `libraqm`) | 102,7 s | 28,6 MiB, `6e0c6fff83a5` (bản đầu chưa có `libraqm`: `214a839a2a7e`, đã được owner duyệt) | Bản đang dùng cho [Publish-Pack](Publish-Pack.md); chờ owner xem lại bản có `libraqm` |
-| B | [`VP-036_vi`](produce/VP-036_vi/project.json) | 23:08:50 đến 23:10:07 | 76,4 s (`video-build` 50,6 s) | 32,9 MiB, `2f5aa2d21da1` | Bản thử theo quy chuẩn hình ảnh của AMN-8; chờ owner xem |
+| A | [`VP-035_vi`](produce/VP-035_vi/project.json) | khoảng 22:59 (dựng có `libraqm`, sau bản đầu lúc 21:49 chưa có `libraqm`) | 102,7 s | 28,6 MiB, `6e0c6fff83a5` (bản đầu chưa có `libraqm`: `214a839a2a7e`, đã được owner duyệt) | Không dùng để đăng (owner chọn bản B, chat 2026-12-15) |
+| B | [`VP-036_vi`](produce/VP-036_vi/project.json) | 23:08:50 đến 23:10:07 | 76,4 s (`video-build` 50,6 s) | 32,9 MiB, `2f5aa2d21da1` | **Được owner chọn để đăng** (chat 2026-12-15); là bản [Publish-Pack](Publish-Pack.md) trỏ tới |
 
 Cả hai dài 88,1 s, 1080×1920, 30 fps, −13,9 LUFS.
 
@@ -21,4 +21,4 @@ Theo lời owner (2026-12-15): *"Áp chuyển động và chữ trơn"*, rút t�
 
 ## Chưa biết
 - Chuyển động của bản B chỉ được xem trên 8 khung tĩnh, chưa xem video chạy; độ mượt của kéo/đẩy chưa kiểm.
-- Bản B chưa được owner so với bản A trên điện thoại.
+- Owner chọn bản B; chưa ghi lại việc đã xem trên điện thoại hay chưa.

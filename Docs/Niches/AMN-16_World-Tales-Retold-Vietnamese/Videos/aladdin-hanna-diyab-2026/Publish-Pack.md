@@ -4,14 +4,14 @@
 | :--- | :--- |
 | Video | `AMN-16`, video thử đầu, bản tiếng Việt — kịch bản [S1_aladdin-hanna-diyab.md](S1_aladdin-hanna-diyab.md) (owner duyệt 2026-12-15), brief [Pilot-Brief.md](Pilot-Brief.md) |
 | Nền tảng | **YouTube Shorts và Facebook Reels** ([D-046](../../../../Decisions/D-046_drop-tiktok-from-validation.md)); chưa có kênh đăng, tài khoản do owner quyết |
-| Trạng thái đăng | Chưa đăng. Owner đã duyệt bản dựng `VP-035_vi` (2026-12-15); giọng theo [D-225](../../../../Decisions/D-225_amn16-aladdin-video-voice-owner-clone-local.md) |
+| Trạng thái đăng | Chưa đăng. Owner chọn bản B `VP-036_vi` (chat 2026-12-15, so với bản A ở [Versions](Versions.md)); giọng theo [D-225](../../../../Decisions/D-225_amn16-aladdin-video-voice-owner-clone-local.md) |
 | Bước tiếp theo | Owner chọn kênh, tải lên chế độ Private, xem trên điện thoại, chuyển Public rồi báo link và số phút làm để ghi vào bản kết quả |
 
 ## At a glance — tệp cần lấy và truy vết góc nhìn người xem
 | Hạng mục | Giá trị / đường dẫn | Căn cứ |
 | :--- | :--- | :--- |
-| **Video cuối (`.mkv`)** | `produce/VP-035_vi/build/aladdin-hanna-diyab-2026.mkv` (không nằm trong Git, D-056); mã băm ở `produce/VP-035_vi/build-manifest.json` | 1080×1920, 88,1 s. Dưới ngưỡng 120 đến 150 s của PB-11, ghi nhận ở bước đo |
-| **Phụ đề (`.srt`)** | `produce/VP-035_vi/build/aladdin-hanna-diyab-2026_CC_youtube.srt` | Người xem tắt tiếng vẫn hiểu hết, tên riêng ít quen (`AX-10`, `SRC-206`) |
+| **Video cuối (`.mkv`)** | `produce/VP-036_vi/build/aladdin-hanna-diyab-2026.mkv` (không nằm trong Git, D-056); mã băm ở `produce/VP-036_vi/build-manifest.json` | 1080×1920, 88,1 s, 32,9 MiB. Dưới ngưỡng 120 đến 150 s của PB-11, ghi nhận ở bước đo |
+| **Phụ đề (`.srt`)** | `produce/VP-036_vi/build/aladdin-hanna-diyab-2026_CC_youtube.srt` | Người xem tắt tiếng vẫn hiểu hết, tên riêng ít quen (`AX-10`, `SRC-206`) |
 | **Ảnh bìa 9:16** | Khung mở đầu SC-1: bản thảo Ả Rập dưới đèn dầu với dòng "ALADDIN KHÔNG CÓ TRONG BẢN GỐC" | Câu mở là phát hiện trong 3 giây đầu (`AX-1`, `SRC-204`) |
 | **Quy tắc trên điện thoại** | Kiểm cơ học bởi `check_docs.py` | 1. **Tiêu đề** (`AX-1`, `AX-7`, `SRC-204`): ý cốt lõi nằm trước mốc bị cắt (~50 đến 60 ký tự).<br>2. **Caption Reels** (`AX-1`, `AX-8`, `D-029`): dòng 1 ≤ 90 ký tự, phần nguồn tách xuống sau một dòng trống.<br>3. **Bình luận ghim** (`AX-9`, `AX-8`): đoạn 1 là câu hỏi cho người xem, đoạn 2 bắt đầu bằng `Sources:` |
 
