@@ -13,11 +13,19 @@
 4. **Ảnh thật vẫn là chứng cứ.** Hình AI chỉ minh họa; dữ kiện có ảnh tư liệu thì dùng ảnh tư liệu.
 5. **Ghi vào danh sách tài sản của kịch bản** từng khung cắt (một mã `VA-n` mỗi khung), kèm công cụ, ngày tạo, ghi chú đã cắt từ tờ ghép; giấy phép theo điều khoản của công cụ, owner xác nhận trước khi đăng.
 
+## 1b. Cần bao nhiêu hình và bao nhiêu tờ
+Số hình phụ thuộc độ dài video và nội dung, không cố định:
+1. **Lập danh sách cảnh từ kịch bản** (mỗi cảnh một ý, một khoảng lời đọc). Mỗi cảnh cần một hình khác nhau.
+2. **Trừ cảnh đã có ảnh tư liệu thật** (CC0 hoặc miền công cộng đã kiểm); phần còn lại là số hình AI cần vẽ.
+3. **Số tờ = số hình AI chia 8, làm tròn lên.** Ô còn dư của tờ cuối dùng làm hình dự phòng (thay hình trượt, thêm cảnh khi video dài ra).
+4. **Ước lượng ban đầu:** khoảng một hình cho mỗi 8 giây lời đọc (đo ở video Aladdin, 88 s, 11 hình gồm 8 hình AI và 3 ảnh thật); đây là Assumption cho video khác, đo lại ở mỗi video và điều chỉnh. Video 60 giây cần khoảng 7 hình, 3 phút khoảng 22 hình (ba tờ).
+5. Báo số tờ và danh sách cảnh cho từng tờ trước khi owner tạo hình, để owner không phải tạo thừa hay thiếu.
+
 ## 2. Kiểu tờ ghép chuẩn: 8 khung (2 cột × 4 hàng)
 Owner chốt kiểu này làm quy ước (chat 2026-12-15, kèm ảnh mẫu là tờ "Hành trình qua tám khung cảnh lịch sử" của video Aladdin):
 - Một ảnh dọc tỉ lệ khoảng 2:3 (mẫu: 1024×1536), gồm **8 khung ngang 4:3**, 2 cột × 4 hàng, đọc từ trái sang phải, từ trên xuống dưới.
 - Các khung cách nhau bằng đường mảnh tối, không viền, không số, không chữ.
-- Một tờ đủ cho video 8 cảnh; video nhiều cảnh hơn thì tạo thêm tờ cùng nhân vật.
+- Mỗi tờ chứa tối đa 8 cảnh; số tờ theo §1b; video nhiều cảnh hơn thì tạo thêm tờ cùng nhân vật.
 - Hạn chế đo được (video Aladdin): mỗi khung chỉ 512×384 nên khi dùng khổ dọc phải phóng khoảng 2,1 lần và đặt giữa nền mờ, hình mềm hơn hình tạo riêng. Dùng làm hình chính khi chấp nhận độ mềm; nếu một cảnh quan trọng (mở đầu, câu hỏi cuối) cần nét thì nhờ công cụ tạo lại riêng khung đó khổ 9:16.
 
 ## 3. Câu lệnh mẫu (thay phần trong ngoặc vuông)
