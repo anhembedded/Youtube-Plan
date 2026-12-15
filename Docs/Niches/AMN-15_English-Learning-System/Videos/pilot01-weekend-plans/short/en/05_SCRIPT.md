@@ -9,9 +9,9 @@
 - **Vai trò ngôn ngữ:** Ngôn ngữ nguồn (Source Language)
 - **Ngách:** AMN-15_English-Learning-System
 - **Ngày lập:** 2026-12-15
-- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.2` · `UPSTREAM_VERSIONS: 01 v1.1, 02 v1.0, Short 03 v1.2 (HG-1 đã duyệt), Short 04 v1.3 (QG-4 PASS)` · `LAST_VALIDATED: 2026-12-15 (rà chữ, nguồn, parity và dự toán; chờ take)`
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.2` · `UPSTREAM_VERSIONS: 01 v1.1, 02 v1.0, Short 03 v1.2 (HG-1 đã duyệt), Short 04 v1.3 (QG-4 PASS)` · `LAST_VALIDATED: 2026-12-15 (rà chữ, nguồn, parity và dự toán; đã đo take; chờ nghe duyệt)`
 - **Cổng chất lượng:** `QG-5`
-- **Trạng thái:** 🟡 Draft — Creative Revision; đã chốt phạm vi upstream, chờ nghiệm thu take.
+- **Trạng thái:** 🟡 Draft — Creative Revision; đã có take đúng cấu hình, chờ nghe duyệt diễn xuất.
 
 ## 1. Nhật ký Ba Lượt Viết & Sàng lọc Nhịp câu
 
@@ -114,7 +114,7 @@ Rà ở cấp văn bản. Chưa nghe take Jessica/Mark, chưa xem animatic; khô
 | :--- | :--- |
 | QG5-CRIT-1, QG5-CRIT-3, QG5-CRIT-4, QG5-CRIT-6, QG5-CRIT-8 | Đã rà chữ; đã đối chiếu hai cụm và mã nguồn với dossier. Payoff và cue mới đã được đối chiếu với Short 03 v1.2 và Short 04 v1.3. |
 | QG5-CRIT-2, QG5-CRIT-5, QG5-CRIT-7 | Đã tính số từ và thời lượng dự toán; đã chạy sàng lọc lời và so 05b, chưa đo take. |
-| QG5-CRIT-9, QG5-CRIT-10, QG5-CRIT-11 | Đã rà chữ và tám chiều; chờ nghe giọng thực, kiểm animatic, chất hài, nhịp punchline và nghe hiểu. |
+| QG5-CRIT-9, QG5-CRIT-10, QG5-CRIT-11 | Đã rà chữ và tám chiều; chờ nghe đánh giá giọng thực, kiểm animatic, chất hài, nhịp punchline và nghe hiểu. |
 
 **Kết luận:** QG-5 🟡 Draft — chưa PASS. Chỉ chuyển sang khóa sản xuất sau khi nghe take đúng cấu hình và xác minh cue qua animatic.
 

@@ -1,0 +1,234 @@
+{
+  "script_revision": "1.2",
+  "provider": "ElevenLabs",
+  "model_id": "eleven_v4",
+  "flow_id": "oQDMygVOrIn5VY4jrjSZ",
+  "recorded_client_date": "2026-12-15",
+  "source_takes": [
+    {
+      "id": "R01",
+      "speaker": "Mark",
+      "text": "Sorry, something came up at work.",
+      "voice_id": "UgBBYS2sOqTuMpoF3BR0",
+      "generation_id": "GAneuEIQ8JubAKrIAr3u",
+      "node_id": "ttXgqiUBJxY43ui9Uh1Z",
+      "provider_duration_s": 2.24,
+      "dry_run_start_s": 3.35,
+      "alignment_text": "Sorry, something came up at work.",
+      "alignment_seconds": [
+        {
+          "start": 0,
+          "end": 0.72,
+          "text": "Sorry,"
+        },
+        {
+          "start": 0.88,
+          "end": 1.12,
+          "text": "something"
+        },
+        {
+          "start": 1.2,
+          "end": 1.36,
+          "text": "came"
+        },
+        {
+          "start": 1.4,
+          "end": 1.44,
+          "text": "up"
+        },
+        {
+          "start": 1.52,
+          "end": 1.6,
+          "text": "at"
+        },
+        {
+          "start": 1.68,
+          "end": 2.32,
+          "text": "work."
+        }
+      ],
+      "wav_duration_s": 2.24,
+      "sha256_wav": "58d257563ec37684e653ca4d8fa5a5da7d3273a8434f60a872aae4d242093837"
+    },
+    {
+      "id": "R02",
+      "speaker": "Mark",
+      "text": "Can we take a rain check?",
+      "voice_id": "UgBBYS2sOqTuMpoF3BR0",
+      "generation_id": "yiDQamXwZsifeOnoFgAm",
+      "node_id": "TqcwEQtyT8RZMkG0VcC1",
+      "provider_duration_s": 1.44,
+      "dry_run_start_s": 8.5,
+      "alignment_text": "Can we take a rain check?",
+      "alignment_seconds": [
+        {
+          "start": 0,
+          "end": 0.16,
+          "text": "Can"
+        },
+        {
+          "start": 0.24,
+          "end": 0.4,
+          "text": "we"
+        },
+        {
+          "start": 0.48,
+          "end": 0.56,
+          "text": "take"
+        },
+        {
+          "start": 0.6,
+          "end": 0.64,
+          "text": "a"
+        },
+        {
+          "start": 0.72,
+          "end": 0.88,
+          "text": "rain"
+        },
+        {
+          "start": 0.96,
+          "end": 1.52,
+          "text": "check?"
+        }
+      ],
+      "wav_duration_s": 1.44,
+      "sha256_wav": "29c5ae93a1367fb9e32bdd4741e29d31e9cbb91325bf0f1ba2edfd4e99b7d150"
+    },
+    {
+      "id": "R03",
+      "speaker": "Mark",
+      "text": "Tomorrow at ten?",
+      "voice_id": "UgBBYS2sOqTuMpoF3BR0",
+      "generation_id": "MGSKy9IIvTHIrRSTK9UC",
+      "node_id": "rXdqk1z37k5NWAObd6Pj",
+      "provider_duration_s": 1.2,
+      "dry_run_start_s": 10.3,
+      "alignment_text": "Tomorrow at ten?",
+      "alignment_seconds": [
+        {
+          "start": 0,
+          "end": 0.48,
+          "text": "Tomorrow"
+        },
+        {
+          "start": 0.56,
+          "end": 0.72,
+          "text": "at"
+        },
+        {
+          "start": 0.88,
+          "end": 1.28,
+          "text": "ten?"
+        }
+      ],
+      "wav_duration_s": 1.2,
+      "sha256_wav": "80db41bebadfca70ef4d4e20bdc1a337925b58bc862bb2d50cd5e58a1a3f33a1"
+    },
+    {
+      "id": "R04",
+      "speaker": "Jessica",
+      "text": "I was already out the door!",
+      "voice_id": "cgSgspJ2msm6clMCkdW9",
+      "generation_id": "1cNw3coxvvA7jef3EdIz",
+      "node_id": "ML6ide171NB4eXcCLB1K",
+      "provider_duration_s": 1.84,
+      "dry_run_start_s": 15.1,
+      "alignment_text": "I was already out the door!",
+      "alignment_seconds": [
+        {
+          "start": 0,
+          "end": 0.16,
+          "text": "I"
+        },
+        {
+          "start": 0.28,
+          "end": 0.4,
+          "text": "was"
+        },
+        {
+          "start": 0.48,
+          "end": 0.8,
+          "text": "already"
+        },
+        {
+          "start": 0.88,
+          "end": 0.96,
+          "text": "out"
+        },
+        {
+          "start": 1.04,
+          "end": 1.12,
+          "text": "the"
+        },
+        {
+          "start": 1.36,
+          "end": 1.92,
+          "text": "door!"
+        }
+      ],
+      "wav_duration_s": 1.84,
+      "sha256_wav": "d161477902a02ea369861238aa50796b3663e572218be24646960a6246778c1f"
+    },
+    {
+      "id": "R05",
+      "speaker": "Mark",
+      "text": "Both feet?",
+      "voice_id": "UgBBYS2sOqTuMpoF3BR0",
+      "generation_id": "9Aggm4HisqxfaSs6PK4A",
+      "node_id": "EtkxP8iPBsKVml1BdLeY",
+      "provider_duration_s": 0.88,
+      "dry_run_start_s": 21.1,
+      "alignment_text": "Both feet?",
+      "alignment_seconds": [
+        {
+          "start": 0,
+          "end": 0.32,
+          "text": "Both"
+        },
+        {
+          "start": 0.4,
+          "end": 0.96,
+          "text": "feet?"
+        }
+      ],
+      "wav_duration_s": 0.88,
+      "sha256_wav": "4927ef74c2ef43441d09c726a188be3f6de5e63ff2df4889c16ef3fb11602b13"
+    },
+    {
+      "id": "R06",
+      "speaker": "Jessica",
+      "text": "Let's not get technical.",
+      "voice_id": "cgSgspJ2msm6clMCkdW9",
+      "generation_id": "dF4KBkDMVg50FhAVJmCz",
+      "node_id": "RDuNKzOJLpt2ABMRgHRF",
+      "provider_duration_s": 1.68,
+      "dry_run_start_s": 24,
+      "alignment_text": "Let's not get technical.",
+      "alignment_seconds": [
+        {
+          "start": 0,
+          "end": 0.4,
+          "text": "Let's"
+        },
+        {
+          "start": 0.48,
+          "end": 0.64,
+          "text": "not"
+        },
+        {
+          "start": 0.72,
+          "end": 0.8,
+          "text": "get"
+        },
+        {
+          "start": 1.12,
+          "end": 1.76,
+          "text": "technical."
+        }
+      ],
+      "wav_duration_s": 1.68,
+      "sha256_wav": "0344a60fcf048b7de46338de75f33773aa86f31e5f3e2d624366521dd77c0d20"
+    }
+  ]
+}
