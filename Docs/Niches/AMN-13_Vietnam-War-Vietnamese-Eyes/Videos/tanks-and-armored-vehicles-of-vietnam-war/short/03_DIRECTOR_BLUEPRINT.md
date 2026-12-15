@@ -8,8 +8,8 @@
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** 2026-12-15 <!-- FORMAT: YYYY-MM-DD -->
 - **Cổng chất lượng:** `QG-3` / 🔴 `HG-1`
-- **Trạng thái:** 🟡 Chờ Owner duyệt (HG-1) <!-- ENUM: "🟡 Draft", "REVISE", "HOLD", "PIVOT", "BLOCKED", "🟡 Chờ Owner duyệt (HG-1)", "🟢 Owner đã duyệt (HG-1)" -->
-- **ARTIFACT_VERSION:** `1.1` — *Short-native Visual Comedy & Complete Payoff* (Revalidated `2026-12-15` theo `SRC-633`, đã kiểm `ffprobe DAR 4:3` của `VF-11`, đồng bộ `long/03 v1.1` & `VD-06`, chờ Owner ký duyệt `🔴 HG-1`).
+- **Trạng thái:** 🟢 Owner đã duyệt (HG-1) <!-- ENUM: "🟡 Draft", "REVISE", "HOLD", "PIVOT", "BLOCKED", "🟡 Chờ Owner duyệt (HG-1)", "🟢 Owner đã duyệt (HG-1)" -->
+- **ARTIFACT_VERSION:** `1.1` — **`HG-1 LOCKED`** (`2026-12-15`, [`SRC-634`](../../../Sources.md) — *Short-native Visual Comedy & Complete Payoff*, đã kiểm `ffprobe DAR 4:3` của `VF-11`, đồng bộ `long/03 v1.1` & `VD-06`, `PACKAGING-LOCKED`).
 
 ---
 
@@ -123,13 +123,13 @@
 | `[QG3-CRIT-5]` | **🟢 PASS** — Khóa `Track EN`, `NO PRIOR MODEL`, `Function-First`, `1` địa danh (`Hue`) trong safe zone `9:16` (`y: 260–1320 px`, `x <= 910 px`). |
 | `[QG3-CRIT-6]` | **🟢 PASS** — Đã đối chiếu đánh đổi giữa `M50 Ontos` (chọn) và `M113 ACAV` (dự phòng), đồng thời kế thừa cấu trúc `1` hiện vật sắc nét từ [`EP-01 short/03`](../../weapons-of-the-vietnam-war-explained/short/03_DIRECTOR_BLUEPRINT.md). |
 | `[QG3-CRIT-7]` | **🟢 PASS** — Đã kiểm `ffprobe` trực tiếp `VF-11` (`720×480` coded raster, `SAR 8:9`, **`DAR 4:3`**) vào [`MANIFEST.md`](../assets/MANIFEST.md), đủ `VA-10/11/12` + `T4` map mini (`0` phụ thuộc ngoài), giữ vùng `Related Video`. |
-| `[QG3-CRIT-8]` | ⚪ **Pending — chờ quyết định của Owner** (`HG-1` OPEN; chờ Owner ký duyệt `short/03 v1.1` & `long/03 v1.1`). |
+| `[QG3-CRIT-8]` | **🟢 PASS — Đã duyệt tại `HG-1` (`2026-12-15`, [`SRC-634`](../../../Sources.md))**: Owner xác nhận *"Duyệt HG-1. next"*, khóa `PACKAGING-LOCKED` cho `short/03 v1.1` đồng bộ `long/03 v1.1` và mở đường sang Tầng 4 (`architect-story`). |
 
 ### Khối Ký duyệt Cổng cứng `🔴 HG-1` (Owner Sign-off)
 
-- **Ngày và lời duyệt:** [Chờ Owner duyệt bản `short/03_DIRECTOR_BLUEPRINT.md v1.1` đồng bộ với `long/03 v1.1`]
-- **Hướng được duyệt, phiên bản và điều kiện:** [Chờ Owner — đề xuất: `short/03 v1.1` nhánh phễu `M50 Ontos` (`~60–65 s`), `0` dùng `"The Thing"` & `"tiny tank"`, ghi rõ `VF-11` là phim `1962` (`DAR 4:3`), không giả âm thanh cơ giới trên clip câm, giữ `[NO-HUMOR ZONE]` ở Huế `1968`]
-- **Packaging và `REVALIDATION_SCOPE` (nếu đổi trọng yếu):** Dự kiến khóa `PACKAGING-LOCKED`: **`The Strange Story of the M50 Ontos in Vietnam`** (`45` ký tự; giữ `Vietnam War Armor: Meet the M50 Ontos` `37` ký tự làm A/B test) + hình mở `VF-11` (`MEET THE ONTOS`).
+- **Ngày và lời duyệt:** `2026-12-15` — Owner trong chat: *"Duyệt HG-1. next"* ([`SRC-634`](../../../Sources.md)).
+- **Hướng được duyệt, phiên bản và điều kiện:** `short/03_DIRECTOR_BLUEPRINT.md` **`v1.1`** — nhánh phễu **`M50 Ontos`** (`~60–65 s` tham chiếu trong dải `60–75 s`), `0` dùng `"The Thing"` & `"tiny tank"`, ghi rõ `VF-11` là phim `1962` (`DAR 4:3`), không giả âm thanh cơ giới/súng đồng bộ trên clip câm, giữ `[NO-HUMOR ZONE]` ở Huế `1968`, đồng bộ [`../long/03_DIRECTOR_BLUEPRINT.md`](../long/03_DIRECTOR_BLUEPRINT.md) **`v1.1`**.
+- **Packaging và `REVALIDATION_SCOPE` (nếu đổi trọng yếu):** **`PACKAGING-LOCKED`** — **`The Strange Story of the M50 Ontos in Vietnam`** (`45` ký tự; giữ `Vietnam War Armor: Meet the M50 Ontos` `37` ký tự làm A/B test) + hình mở `VF-11` (`MEET THE ONTOS`). Mọi thay đổi trọng yếu về đối tượng, lời hứa hoặc quy mô cần `reverse-sync` phần bị ảnh hưởng.
 
 ### Revision notes — v1.1 / Bàn giao
 

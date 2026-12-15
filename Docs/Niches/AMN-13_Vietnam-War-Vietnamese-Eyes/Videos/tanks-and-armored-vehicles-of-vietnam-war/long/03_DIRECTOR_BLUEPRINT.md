@@ -8,8 +8,8 @@
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** 2026-12-15 <!-- FORMAT: YYYY-MM-DD -->
 - **Cổng chất lượng:** `QG-3` / 🔴 `HG-1`
-- **Trạng thái:** 🟡 Chờ Owner duyệt (HG-1) <!-- ENUM: "🟡 Draft", "REVISE", "HOLD", "PIVOT", "BLOCKED", "🟡 Chờ Owner duyệt (HG-1)", "🟢 Owner đã duyệt (HG-1)" -->
-- **ARTIFACT_VERSION:** `1.1` — *Directorial Experience & Entertainment Pass* (Revalidated `2026-12-15` theo `SRC-633`, giữ `Outline B` cải tiến và `VD-06`, đồng bộ `rules/03_STYLE_GUIDE.md` & `MANIFEST.md` `DAR/SAR`, `PACKAGING-EVIDENCE-COMPATIBLE`, chờ Owner ký duyệt `🔴 HG-1`).
+- **Trạng thái:** 🟢 Owner đã duyệt (HG-1) <!-- ENUM: "🟡 Draft", "REVISE", "HOLD", "PIVOT", "BLOCKED", "🟡 Chờ Owner duyệt (HG-1)", "🟢 Owner đã duyệt (HG-1)" -->
+- **ARTIFACT_VERSION:** `1.1` — **`HG-1 LOCKED`** (`2026-12-15`, [`SRC-634`](../../../Sources.md) — *Directorial Experience & Entertainment Pass*, Revalidated theo `SRC-633`, giữ `Outline B` cải tiến và `VD-06`, đồng bộ `rules/03_STYLE_GUIDE.md` & `MANIFEST.md` `DAR/SAR`, `PACKAGING-LOCKED`).
 
 ---
 
@@ -150,13 +150,13 @@
 | `[QG3-CRIT-5]` | **🟢 PASS** — Khóa `Track EN`, `NO PRIOR MODEL`, `Function-First`, `Toponym Budget <= 3`, nhãn năm/ngữ cảnh rõ cho `VF-08..11` & ảnh bảo tàng `T6`. |
 | `[QG3-CRIT-6]` | **🟢 PASS** — Đối chiếu đầy đủ `Outline B cải tiến` (`6` chặng chỉnh lại trình tự `v1.1`) với `Outline A/C`, đồng thời neo dấu ấn kế thừa & đổi mới trực tiếp với [`EP-01` (`weapons-of-the-vietnam-war-explained`)](../../weapons-of-the-vietnam-war-explained/long/03_DIRECTOR_BLUEPRINT.md). |
 | `[QG3-CRIT-7]` | **🟢 PASS** — Đã kiểm `ffprobe` tỷ lệ gốc toàn bộ `VF-01..11` (`DAR 4:3` / `131:96` / `16:9` trong [`MANIFEST.md`](../assets/MANIFEST.md)), khóa `23` ảnh (`16 PD + 7 CC`, `6 CONDITIONAL` crop), tách `Selected Sources` khỏi `End Screen`; bài kiểm `60–90 s` moving preview bàn giao rõ cho Tầng 6. |
-| `[QG3-CRIT-8]` | ⚪ **Pending — chờ quyết định của Owner** (`HG-1` OPEN; chờ Owner ký duyệt `long/03 v1.1` & `short/03 v1.1` cùng khóa `PACKAGING-LOCKED`). |
+| `[QG3-CRIT-8]` | **🟢 PASS — Đã duyệt tại `HG-1` (`2026-12-15`, [`SRC-634`](../../../Sources.md))**: Owner xác nhận *"Duyệt HG-1. next"*, khóa `PACKAGING-LOCKED` cho `long/03 v1.1` & `short/03 v1.1` và mở đường sang Tầng 4 (`architect-story`). |
 
 ### Khối Ký duyệt Cổng cứng `🔴 HG-1` (Owner Sign-off)
 
-- **Ngày và lời duyệt:** [Chờ Owner duyệt bản `long/03_DIRECTOR_BLUEPRINT.md v1.1` & `short/03_DIRECTOR_BLUEPRINT.md v1.1`]
-- **Hướng được duyệt, phiên bản và điều kiện:** [Chờ Owner — đề xuất: `long/03 v1.1` (*Outline B cải tiến*, giải `Ontos` sớm, nhánh VN từ Chặng 2–3, `0` mua `Tier C`, không giả SFX đồng bộ trên clip câm) + `short/03 v1.1` (`M50 Ontos`, `~60–65 s`, không gọi `"tiny tank"`)]
-- **Packaging và `REVALIDATION_SCOPE` (nếu đổi trọng yếu):** Dự kiến khóa `PACKAGING-LOCKED`: **`Title A`** (*The Tanks and Armored Vehicles of the Vietnam War*, `49` ký tự; giữ `Title C` cho A/B test) + **Primary Thumbnail `Concept 1 — Strange Fleet in the Mud` (`VIETNAM WAR ARMOR`)** (giữ `Concept 2` `STRANGE ARMOR` cho A/B test). Mọi thay đổi trọng yếu về lời hứa, đối tượng xe chính hoặc mở lại `Tier C` sẽ mở `REVALIDATION_SCOPE` tương ứng.
+- **Ngày và lời duyệt:** `2026-12-15` — Owner trong chat: *"Duyệt HG-1. next"* ([`SRC-634`](../../../Sources.md)).
+- **Hướng được duyệt, phiên bản và điều kiện:** `long/03_DIRECTOR_BLUEPRINT.md` **`v1.1`** (*Outline B cải tiến* `6` chặng `The Oddest Machines -> Paper vs. Mud -> People Before Machines -> The Odd Ones Revisited -> A Wider War -> Keeping Them Running`, giải `Ontos` sớm Chặng 1, nhánh QĐNDVN thực chất từ Chặng 2–3, `0` mua `Tier C`, không giả âm gốc đồng bộ trên clip câm, Dark Cinematic linh hoạt scrim tùy cảnh, tách `Selected Sources` khỏi `End Screen`) và [`../short/03_DIRECTOR_BLUEPRINT.md`](../short/03_DIRECTOR_BLUEPRINT.md) **`v1.1`**.
+- **Packaging và `REVALIDATION_SCOPE` (nếu đổi trọng yếu):** **`PACKAGING-LOCKED`** — **`Title A`** (*The Tanks and Armored Vehicles of the Vietnam War*, `49` ký tự; giữ `Title C` *Vietnam War Armor: The Strange Stories Behind It* `48` ký tự cho A/B test) + **Primary Thumbnail `Concept 1 — Strange Fleet in the Mud` (`VIETNAM WAR ARMOR`)** (giữ `Concept 2` `STRANGE ARMOR` cho A/B test). Mọi thay đổi trọng yếu về lời hứa, đối tượng xe chính hoặc mở lại `Tier C` sẽ mở `REVALIDATION_SCOPE` tương ứng.
 
 ### Revision notes — v1.1 / Bàn giao
 
