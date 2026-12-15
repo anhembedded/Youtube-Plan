@@ -22,3 +22,11 @@ Theo lời owner (2026-12-15): *"Áp chuyển động và chữ trơn"*, rút t�
 ## Chưa biết
 - Chuyển động của bản B chỉ được xem trên 8 khung tĩnh, chưa xem video chạy; độ mượt của kéo/đẩy chưa kiểm.
 - Owner chọn bản B; chưa ghi lại việc đã xem trên điện thoại hay chưa.
+
+## Bản `.mp4` của bản B
+Tạo ngày 2026-12-15 (23:21 giờ Việt Nam) từ `VP-036_vi` để tải lên nền tảng khi cần, theo cách D-185 cho phép (bản dẫn xuất, giữ `.mkv` làm bản gốc).
+- Tệp: `produce/VP-036_vi/build/aladdin-hanna-diyab-2026.mp4` (không nằm trong Git, D-056), 32,96 MiB, 88,10 s, 1080×1920.
+- Cách làm: `ffmpeg -map 0:v -map 0:a -c copy -movflags +faststart`; chép nguyên luồng H.264 và AAC, không mã hóa lại, nên hình và tiếng giống hệt bản `.mkv`.
+- Khác bản `.mkv`: **không có track phụ đề** (track `.srt` của `.mkv` bị bỏ). Phụ đề đã đốt vào hình; tải riêng `aladdin-hanna-diyab-2026_CC_youtube.srt` lên YouTube.
+- Đã kiểm: ffprobe đọc đủ một luồng hình và một luồng tiếng; ffmpeg giải mã hết tệp không báo lỗi. Chưa kiểm bằng cách tải thử lên YouTube hay Facebook, và chưa xem trên điện thoại.
+
