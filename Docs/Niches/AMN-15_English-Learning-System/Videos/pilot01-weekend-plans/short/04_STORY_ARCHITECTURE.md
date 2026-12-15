@@ -7,10 +7,10 @@
 - **Hồ sơ Kiến trúc (`ACTIVE_ARCHITECTURE_PROFILE`):** `Profile A: Short 9:16`
 - **Ngách:** AMN-15_English-Learning-System
 - **Ngày lập:** 2026-12-03 <!-- FORMAT: YYYY-MM-DD -->
-- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.2` · `UPSTREAM_VERSIONS: 01 v1.1, 02 v1.0, Short 03 v1.0 (HG-1 bản gốc), v1.1 (chờ tái duyệt), D-219, D-220` · `LAST_VALIDATED: 2026-12-03 (v1.0)`
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.2` · `UPSTREAM_VERSIONS: 01 v1.1, 02 v1.0, Short 03 v1.1 (HG-1 2026-12-15), D-219, D-220` · `LAST_VALIDATED: 2026-12-15 (v1.2)`
 - **Ngày sửa:** 2026-12-15
 - **Cổng chất lượng:** `QG-4`
-- **Trạng thái:** 🟡 REVISE (`QG-4` mở lại) · Đề xuất cấu trúc mới chờ tái duyệt định hướng và phản biện.
+- **Trạng thái:** 🟢 PASS (QG-4) · Phạm vi kiến trúc v1.2.
 
 ## 1. So sánh Phương án Cấu trúc & Bản đồ Phân đoạn Tổng thể (Sequence Map)
 
@@ -26,7 +26,7 @@
 | **Một croissant cho mỗi chiếc giày** | Quy tắc hài đơn giản → Cap ghi nhận một chiếc → Gemma xỏ thêm chiếc thứ hai dù không còn đi đâu → Cap cập nhật hai bánh. | **Chọn v1.2.** Có escalation, visual misdirection, payoff và một khoảnh khắc có thể đứng độc lập như reaction meme. |
 
 - **Phạm vi:** một tình huống giữa hai người bạn, tối thứ Sáu trước giờ hẹn, dời sang thứ Bảy 10 giờ. Không chuyển cảnh sang ngày hôm sau. Giữ tiêu đề đã khóa của [Short 03](03_DIRECTOR_BLUEPRINT.md) làm lời hứa hiện hành để đối chiếu.
-- **Upstream:** [01 Editorial Direction](../01_EDITORIAL_DIRECTION.md) giữ AX-6 và khả năng hiểu A2–B1 qua trải nghiệm. [02 Source Dossier](../02_SOURCE_DOSSIER.md) giữ chứng cứ ngôn ngữ. [Short 03](03_DIRECTOR_BLUEPRINT.md) đã duyệt bản mở 17:55, sự cố công việc, lịch thứ Bảy và kết nhẹ nhõm. Phương án này thay cách mở qua chi tiết đôi giày, điểm kết, cơ chế liên lạc (thông báo cuộc gọi video đến lúc 17:55) và lựa chọn plate. Phạm vi này đã được đưa vào Short 03 v1.1, chờ tái duyệt HG-1. Bản này là đề xuất, chưa mở việc viết hoặc dựng theo phương án mới.
+- **Upstream:** [01 Editorial Direction](../01_EDITORIAL_DIRECTION.md) giữ AX-6 và khả năng hiểu A2–B1 qua trải nghiệm. [02 Source Dossier](../02_SOURCE_DOSSIER.md) giữ chứng cứ ngôn ngữ. [Short 03](03_DIRECTOR_BLUEPRINT.md) đã duyệt bản mở 17:55, sự cố công việc, lịch thứ Bảy và kết nhẹ nhõm. Phương án này thay cách mở qua chi tiết đôi giày, điểm kết, cơ chế liên lạc (thông báo cuộc gọi video đến lúc 17:55) và lựa chọn plate. Owner đã duyệt đúng phạm vi trong Short 03 v1.1. Tầng 5 triển khai theo beat bên dưới.
 - **Giọng nhân vật:** đọc [Gemma](../../../Channel/characters/gemma/profile.json), [Cap](../../../Channel/characters/cap/profile.json) và [Character Bible](../../../Channel/Zodiac-Universe_Character-Bible.md). Gemma phản ứng nhanh, dùng cử chỉ rộng và tự tìm cách biến thất vọng thành trò vui. Cap xử lý lịch trước, đáp bằng hành động cụ thể và giữ deadpan. Chất hài đến từ việc hai người bắt được ý nhau như bạn bè.
 - **Cách học:** `CK-03` *Something came up* gắn với việc bất ngờ phát sinh ở chỗ làm. `CK-04` *Can we take a rain check?* gắn với một lời đề nghị hẹn lại thực sự. Natural English, Show Don't Explain, zero Vietnamese narration. Cảnh tự khép lại theo AX-6.
 
@@ -57,12 +57,12 @@
 
 | Tiêu chí | Kết quả ở lượt sửa này |
 | :--- | :--- |
-| `QG4-CRIT-1` · Mạch, lời hứa và payoff | Đã map câu chuyện từ cú hụt kèo đến nhận lời. Cú chốt mới chờ tái duyệt ở Short 03. |
+| `QG4-CRIT-1` · Mạch, lời hứa và payoff | Đã map câu chuyện từ cú hụt kèo đến nhận lời. Cú chốt mới khớp Short 03 v1.1 đã duyệt. |
 | `QG4-CRIT-2` · Schema, timing và VO | Đủ 8 cột, 5 beat nối kín trong 28 giây. Số học là dự toán, chiều dài take chưa đo. |
 | `QG4-CRIT-3` · Nguồn và điểm neo | Giữ `F-01`, `F-03`, `I-01`, `SF-02` theo v1.1; đã đối chiếu với 02 Source Dossier v1.0. Chi tiết giày, bánh và trò thương lượng là hư cấu nội bộ. Plate mới chưa nhận VA-ID hoặc chứng nhận sẵn sàng. |
-| `QG4-CRIT-4` · Blueprint và ngữ cảnh | `BS02` có lý do lịch đổi. `BS03` và `BS05` cho thấy lời hẹn lại thật. Khác biệt về hook, cơ chế liên lạc, payoff và plate được chuyển về HG-1 đúng phạm vi Short. |
+| `QG4-CRIT-4` · Blueprint và ngữ cảnh | `BS02` có lý do lịch đổi. `BS03` và `BS05` cho thấy lời hẹn lại thật. HG-1 v1.1 đã khóa hook, cơ chế liên lạc, payoff và hướng plate đúng phạm vi Short. |
 | `QG4-CRIT-5` · Phân tầng | Beat Sheet mô tả hành động, mục đích, thời lượng và cue. Lời thoại đầy đủ thuộc Tầng 5, shot list thuộc Tầng 6. |
-| `QG4-CRIT-6` · Phương án và phụ thuộc | Đã so bốn hướng. Còn tái duyệt blueprint, phản biện kiến trúc và khóa tài sản âm thanh đúng tầng. |
+| `QG4-CRIT-6` · Phương án và phụ thuộc | Đã so bốn hướng. Đã tái duyệt blueprint và rà kiến trúc. Khóa VA-04 đúng tệp trước HG-2. Trong lượt thử nhịp, dùng im lặng. |
 
 ### Entertainment & Character Gate trong QG-4
 
@@ -76,7 +76,7 @@
 | Có khoảnh khắc đáng nhớ/chia sẻ không? | Người xem thử có thể kể lại trò một bánh mỗi giày và chọn được reaction frame đáng nhớ; kiểm tra họ hiểu đây là trò đùa giữa bạn bè. | Chỉ thấy dễ thương chung chung, không nhớ khoảnh khắc cụ thể, hoặc hiểu nhầm thành đòi bồi thường thật. |
 | Có lý do muốn xem thêm The Corner Stories không? | Người xem thử nhận ra sự tương phản Gemma–Cap, muốn biết các nhân vật sẽ xử lý tình huống khác ra sao. Video có payoff đầy đủ và không cần CTA để hoàn thành mạch. | Chỉ nhớ hai cụm từ, không nhớ nhân vật; phải chèn CTA hoặc bỏ kết để buộc xem tiếp. |
 
-**Kết luận:** 🟡 **REVISE (`QG-4`)**. Short 03 v1.1 đang trình lại trong phạm vi hook, cuộc gọi video, quy tắc hài, payoff và hướng tạo plate. Sau HG-1 đúng phạm vi, phản biện QG-4 bằng tiêu chí ở trên. Kết quả của v1.0 là hồ sơ lịch sử.
+**Kết luận:** 🟢 **PASS (`QG-4`) ở cấp kiến trúc.** Đã đi thử trên giấy cả năm beat sau HG-1. Bước xỏ giày thứ hai trả đúng quy tắc Gemma đã đặt, Cap thấy được qua cuộc gọi và lịch vẫn giữ giờ hẹn. Hai cụm có nguyên nhân và hình hỗ trợ. Chuyển Tầng 5. Tầng 6/7 kiểm lại độ đọc và hiểu trên bản dựng thử.
 
 ### Tài liệu cần đồng bộ sau duyệt
 

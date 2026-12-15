@@ -9,7 +9,7 @@
 - **Ngày lập:** 2026-12-03 <!-- FORMAT: YYYY-MM-DD -->
 - **Phiên bản:** v1.1 · 2026-12-15
 - **Cổng chất lượng:** `QG-3` / 🔴 `HG-1`
-- **Trạng thái:** 🟡 Chờ Owner duyệt (HG-1)
+- **Trạng thái:** 🟢 Owner đã duyệt (HG-1)
 
 ## 1. Tuyên ngôn Đạo diễn & Tính khả thi
 
@@ -17,7 +17,7 @@
 
 - **Phạm vi giữ lại:** 17:55 tối thứ Sáu, công việc bất ngờ của Cap, hẹn lại thứ Bảy 10 giờ, 28 giây dự kiến trong khung 9:16. Khán giả hiểu trọn câu chuyện trong Short theo AX-6. Tiếng Anh hội thoại tự nhiên, không có lời dẫn tiếng Việt.
 - **Thay đổi cần duyệt:** hook một chiếc giày đang mang, thông báo cuộc gọi video đến lúc 17:55, cú lật một thành hai giày và một thành hai croissant, cùng hướng tạo master dọc/reaction mới.
-- **Nguồn:** [Editorial Direction](../01_EDITORIAL_DIRECTION.md), [Source Dossier](../02_SOURCE_DOSSIER.md) và [Hiến chương](../../../rules/00_PROJECT_CONSTITUTION.md). [Architecture v1.2](04_STORY_ARCHITECTURE.md) là phương án Owner gửi để cụ thể hóa phạm vi tái duyệt, đang mở QG-4.
+- **Nguồn:** [Editorial Direction](../01_EDITORIAL_DIRECTION.md), [Source Dossier](../02_SOURCE_DOSSIER.md) và [Hiến chương](../../../rules/00_PROJECT_CONSTITUTION.md). [Architecture v1.2](04_STORY_ARCHITECTURE.md) là phương án Owner gửi để cụ thể hóa phạm vi tái duyệt, đã được kiểm lại QG-4.
 
 ## 2. Trục Nội dung & Điểm tựa
 
@@ -70,10 +70,10 @@ Gắn CK-03 với nguyên nhân thể hiện trên hình. Dùng lịch thứ B�
 | `QG3-CRIT-5` | Lịch mới và xác nhận đóng mạch. Kiểm khả năng đọc số giày, bánh và giờ trong animatic. |
 | `QG3-CRIT-6` | So sánh lựa chọn trong Module 6 và Architecture v1.2. |
 | `QG3-CRIT-7` | Cú chốt có chuyển trạng thái bằng hình và khoảng đọc. Độ rõ, hài và hiểu nghĩa cần kiểm trên bản thử. |
-| `QG3-CRIT-8` | Chờ Owner duyệt Blueprint v1.1. |
+| `QG3-CRIT-8` | Owner duyệt Blueprint v1.1 bằng lời “duyet” ngày 2026-12-15. |
 
 ### Khối Ký duyệt Cổng cứng 🔴 HG-1
 
 - **Lịch sử:** Owner duyệt `Blueprint v1.0` ngày 2026-12-03, lời duyệt *“Duyet”*. Tiêu đề, cấu trúc và kết của phiên bản đó được ghi lại trong Git.
-- **Bản đang trình:** `Blueprint v1.1`. `REVALIDATION_SCOPE`: Short EN, hook, cơ chế cuộc gọi, escalation một/hai giày, payoff một/hai bánh và hướng plate dọc. Tiêu đề hiện hành, CK-03/04 và phạm vi bạn bè được giữ. Long và các nhánh khác ngoài phạm vi.
-- **Bước sau HG-1:** xác minh lại QG-4 với Architecture v1.2. Chỉ khi QG-4 đạt mới chuyển Tầng 5 và Tầng 6.
+- **Bản đã duyệt ngày 2026-12-15:** `Blueprint v1.1`. `REVALIDATION_SCOPE`: Short EN, hook, cơ chế cuộc gọi, escalation một/hai giày, payoff một/hai bánh và hướng plate dọc. Tiêu đề hiện hành, CK-03/04 và phạm vi bạn bè được giữ. Long và các nhánh khác ngoài phạm vi.
+- **Sau HG-1:** QG-4 đã đối chiếu [Architecture v1.2](04_STORY_ARCHITECTURE.md). [Tầng 5](en/05_SCRIPT.md) đã có bản chữ, chờ kiểm giọng trước khi đóng QG-5.
