@@ -27,4 +27,5 @@ Giả định `A49`: bản số hóa của Galland, Lane và tranh minh họa c�
 - **Blocker:** không. Cần owner xem các hình ứng viên (Ford 297 và 303, bản thảo Galland, Coster, Lucas, Gérôme) và chọn hướng hình.
 - **Gallica (2026-12-15):** hai lần gọi tìm kiếm (SRU) trả HTTP 403, trang thử thách Cloudflare chặn truy cập tự động; không vượt chặn. Owner tự tìm trên trình duyệt hoặc dùng nguồn khác.
 - **HathiTrust và Europeana (2026-12-15, `SRC-581`):** web của cả hai bị chặn 403; API Europeana chỉ trả một bản in thế kỷ 19 của BnF với quyền `NoC-OKLR` (chỉ phi thương mại). Không có ấn bản Galland đầu; ảnh BnF có thể vướng điều khoản phi thương mại.
-- **Next action:** owner quyết có dùng hình BnF không, hoặc chọn hình từ kho bảo tàng có giấy phép mở (CC0 hoặc miền công cộng) và đọc điều khoản của BnF nếu cần; cập nhật `A49` ở `Docs/README.md` §6 khi đóng.
+- **Kho mở (2026-12-15, `SRC-582..583`):** Met và Cleveland có hình độ phân giải cao: daguerreotype Aleppo 1844 (4000×3153), al-Jazarī 1315 (Syria, CC0), folio Kalila wa Dimna, khắc gỗ Dalziel; mới đọc giấy phép, chưa xem hình, chưa tải vào kho.
+- **Next action:** owner xem các hình ứng viên và chọn bộ hình cuối; tôi tải bản đã chọn vào thư mục video khi có kịch bản (049B); cập nhật `A49` khi đóng; cập nhật `A49` ở `Docs/README.md` §6 khi đóng.

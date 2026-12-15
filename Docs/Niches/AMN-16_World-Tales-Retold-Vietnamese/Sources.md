@@ -15,6 +15,8 @@ Sổ đăng ký chung: [Docs/README.md §7](../../README.md#7-source-register).
 | SRC-579 | Wikimedia Commons, giấy phép bốn hình ứng viên (bản thảo Galland, Coster 1714, Paul Lucas 1704, Gérôme 1869) ([bản lưu](../../Evidence/SRC-579.txt)) | Giấy phép hình | 2026-12-15 |
 | SRC-580 | Internet Archive, tìm ấn bản Galland 1704 đến 1730 và kiểm OCR ([bản lưu](../../Evidence/SRC-580.txt)) | Kết quả tìm kiếm | 2026-12-15 |
 | SRC-581 | Europeana API, tìm ấn bản Galland và truyện Aladdin (BnF, Gallica) ([bản lưu](../../Evidence/SRC-581.txt)) | Kết quả tìm kiếm và quyền tái sử dụng NoC-OKLR | 2026-12-15 |
+| SRC-582 | The Metropolitan Museum of Art, Open Access (đối tượng 410109, 726483, 453135) ([bản lưu](../../Evidence/SRC-582.txt)) | Giấy phép hình (Open Access) và chính sách qua README | 2026-12-15 |
+| SRC-583 | Cleveland Museum of Art Open Access (1945.383, 1962.279.170.b) ([bản lưu](../../Evidence/SRC-583.txt)) | Giấy phép hình CC0 và chính sách | 2026-12-15 |
 | SRC-562 đến SRC-569 | Wikipedia (wikitext qua `action=raw`): Aladdin, Les Mille et Une Nuits, Antoine Galland, Edward William Lane, Richard Francis Burton, Prose Edda, Metamorphoses, Lĩnh Nam chích quái; bản lưu `Docs/Evidence/SRC-562.txt` đến `SRC-569.txt` | Bách khoa, thứ cấp | 2026-12-15 |
 | SRC-570 | Time, "Aladdin's True History" ([bản lưu](../../Evidence/SRC-570.txt)) | Báo chí, thứ cấp | 2026-12-15 |
 | SRC-559 | YouTube Help, "Determining if your content is made for kids" ([bản lưu](../../Evidence/SRC-559.txt)) | Chính sách YouTube | 2026-12-15 |
