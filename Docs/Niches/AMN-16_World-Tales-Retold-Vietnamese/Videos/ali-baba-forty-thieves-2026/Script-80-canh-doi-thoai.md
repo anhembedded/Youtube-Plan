@@ -1,5 +1,7 @@
 # Kịch bản Ali Baba v9 — 80 cảnh, đối thoại dài
 
+> **Sửa 2026-12-16 (v9.1):** owner chọn kiểu kể K2 ([Style-Menu](../../Workflow/Style-Menu.md), [Pilot-Brief](Pilot-Brief.md) §1c): thoại trực tiếp của Galland và Diyab ở cảnh 3, 7 và 8 (5 dòng) đã chuyển thành lời dẫn, vì không có nguồn cho lời của người thật. Các dòng này cần tạo lại giọng và dựng lại; thoại nhân vật trong truyện giữ nguyên. Ngày ở cảnh 1 và các dữ kiện về Galland, Diyab vẫn chưa có nguồn đã đọc (PB-L3).
+
 ### Cảnh 1
 
 - **Narrator:** Paris, đêm 27 tháng 5 năm 1709. Một học giả ngoài sáu mươi đang ghi nhật ký bên ánh nến. Ông chưa biết trang giấy này sắp gắn với một trong những truyện nổi tiếng nhất thế giới.
@@ -11,7 +13,7 @@
 ### Cảnh 3
 
 - **Narrator:** Tám năm sau, câu chuyện được in trong tập mười một bộ Nghìn lẻ một đêm bản tiếng Pháp.
-- **Diyab:** Câu chuyện tôi kể hôm ấy, ông ghi lại hết chứ?
+- **Narrator:** Câu chuyện đi vào sách, còn người kể chỉ còn được nhắc trong nhật ký của Galland.
 - **Narrator:** Galland đã mất hai năm trước khi sách in. Khâu quảng bá, đành nhờ hậu thế.
 
 ### Cảnh 4
@@ -29,14 +31,13 @@
 ### Cảnh 7
 
 - **Narrator:** Trước hết cứ nghe truyện đã. Diyab kể, Galland ghi.
-- **Diyab:** Ở xứ tôi, có một người đốn củi nghèo tên là Ali Baba.
+- **Narrator:** Và truyện bắt đầu thế này: có một người đốn củi nghèo tên là Ali Baba.
 - **Narrator:** Một người tung hứng, một người bắt bóng, khán giả ba trăm năm sau vẫn đang ngồi xem.
 
 ### Cảnh 8
 
-- **Galland:** Anh kể chuyện này ở Aleppo, hay tự nghĩ ra?
-- **Diyab:** Ở quê tôi, người già kể cho trẻ nghe bên bếp lửa. Tôi chỉ mang nó sang Paris.
-- **Galland:** Vậy tôi ghi lại, và tên người kể sẽ nằm trong nhật ký của tôi.
+- **Narrator:** Chuyện này mang từ Aleppo sang, hay do chính Diyab dựng nên? Không ai còn hỏi được anh nữa.
+- **Narrator:** Điều chắc chắn chỉ là: Galland đã ghi tên người kể vào nhật ký của mình.
 
 ### Cảnh 9
 
