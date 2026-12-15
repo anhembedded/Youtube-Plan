@@ -77,6 +77,8 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 
 ## Resume
 
+- **2026-12-15 · Short 9:16.** [Architecture v1.1](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/short/04_STORY_ARCHITECTURE.md) mở lại QG-4. Đã chọn payoff lịch hẹn và croissant. Trình lại Short 03 ở phạm vi hook, payoff và plate mới để tái duyệt HG-1, rồi phản biện QG-4 trước khi viết thoại hoặc dựng.
+
 - **2026-12-15 · ZUP-01 v2.0.** [Hồ sơ thử mỹ thuật](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/zup01-v2-trial/README.md) đã được Owner duyệt về định hướng. Ở lượt sửa mỹ thuật, ưu tiên đối chiếu café, street và gallery ban ngày, rồi sửa plate có bằng chứng lệch màu hoặc lệch continuity. Các yêu cầu QG hiện hành tiếp tục áp dụng.
 
 - **2026-12-15 · D-219.** Ở lượt duyệt kế tiếp, đối chiếu bản v2.41 với [tiêu chí AMN-15](../../../../Docs/Niches/AMN-15_English-Learning-System/rules/01_EDITORIAL_RULES.md#tiêu-chí-theo-cổng). Kiểm nhịp setup–reaction–payoff, cue dễ bị cường điệu, khả năng hiểu khi xem bằng tiếng Anh và lời hứa trong gói đăng. Chưa có kết quả tái kiểm theo D-219.

@@ -23,7 +23,7 @@
 
 | Biến thể | Cổng QG-3 / 🔴 HG-1 (Đạo diễn) | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Bản ngắn EN (`short/en`)** | 🟢 PASS (HG-1 2026-12-03) | 🟢 PASS (2026-12-03) | 🟢 PASS (2026-12-03) | 🟢 PASS (2026-12-03) | 🟡 REVISE (`v2.0` 2026-12-03: đóng `ERR-S02..03`, còn `ERR-S01` `VA-04`) | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản ngắn EN (`short/en`)** | 🟢 HG-1 bản gốc 2026-12-03 · 🟡 [Tái duyệt hook, payoff và plate cho v1.1](short/04_STORY_ARCHITECTURE.md) | 🟡 REVISE (mở lại 2026-12-15) | 🟡 Bản gốc đã duyệt · v1.1 chờ thẩm định | 🟡 Bản gốc đã duyệt · v1.1 chờ thẩm định | 🟡 REVISE bản gốc (`VA-04`) · v1.1 chưa phản biện | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 | **Bản ngắn VI (`short/vi`)** | ⚪ N/A (No VI Narration) | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A |
 | **Bản dài EN (`long/en`)** | 🟢 HG-1 cho thiết kế gốc · 🟡 Addendum bảy chương chờ chốt | 🟡 [Mốc thực tế v2.39](long/04_STORY_ARCHITECTURE.md) | 🟡 [Chỉ mục thoại](long/en/05_SCRIPT.md) và [take ORI-06](long/en/05b_VOICE_PRODUCTION.md) · đối soát nguyên văn còn mở | 🟡 [Bản duyệt v2.41](owner-review/qg7-audio-revision/README.md#bản-duyệt-v241--2026-12-14) | 🟡 [REVISE](long/07_REVIEW_REPORT.md) · đã kiểm 162 shot; còn soát nguồn đoạn đầu, nghe cue và AA-22/23/24 | ⚪ Pending | 🟡 [v2.41 · 13:03,5](owner-review/qg7-audio-revision/v241-review-evidence.json) | ⚪ Pending |
 | **Bản dài VI (`long/vi`)** | ⚪ N/A (No VI Narration) | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A |
