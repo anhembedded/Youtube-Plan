@@ -117,7 +117,7 @@ Thấy chỗ sai? Hãy trả lời ở đây, chúng tôi sẽ sửa và ghi l�
 ## 2b. Nhãn trẻ em (`R-48`): làm trước và ngay sau khi tải lên
 Đây là các bước cho owner; tôi không có quyền vào kênh. Lý do khai ở [Pilot-Brief §4](Pilot-Brief.md).
 1. **Trước khi tải:** vào YouTube Studio > Settings > Channel > Advanced settings > Audience. Đặt mặc định của kênh là **No, set this channel as not made for kids**, hoặc chọn khai từng video; không để mặc định là "made for kids". (Tên menu có thể đổi; nếu khác, ghi lại tên đúng vào bản kết quả.)
-2. **Khi tải:** ô **Audience** của video chọn **No, it's not made for kids**. Không chọn hạn chế độ tuổi (age restriction) để "chứng minh" người lớn: đó là cài đặt khác và làm mất người xem.
+2. **Khi tải:** ô **Audience** của video chọn **No, it's not made for kids**. Trên giao diện tiếng Việt (owner chụp màn hình, 2026-12-15) đó là **"Không, nội dung này không dành cho trẻ em"**. Mục **"Giới hạn độ tuổi"** ngay bên dưới để nguyên, không bấm "Hiện thêm" để chọn hạn chế: đó là cài đặt khác, không chứng minh được video cho người lớn và làm mất người xem.
 3. **Ngay sau khi tải, trước khi đổi sang Public:** mở lại trang chi tiết video và nhìn ô Audience. Phải là "Not made for kids". Chụp màn hình ghi lại.
 4. **Nếu YouTube đổi sang "made for kids" hoặc báo bạn đã khai sai:** dừng, không đổi qua lại nhiều lần, không đăng Public; chụp màn hình thông báo, gửi cho tôi. Tôi ghi lại và đưa phương án cho bạn quyết (khai lại có giải thích, đổi tên và hình, hoặc bỏ video).
 5. **Sau 7 ngày:** kiểm lại ô Audience và ghi vào bản kết quả cùng chỉ số (bước 3 dưới).
