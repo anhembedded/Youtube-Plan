@@ -4,7 +4,7 @@
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War (`Track EN`)
 - **Series:** `EP-06` / `10` — [Series 10 Video Thử nghiệm (`D-215`)](../../topic-pool/Topic-Pool.md) · Trụ cột: **01 · Military Encyclopedia** · Thời lượng thử tham khảo: `8–12 phút` *(ước lượng Tầng 1 `~10–14 phút`, không phải quota cứng theo `D-163`)*
 - **Ngày khởi tạo:** 2026-12-12
-- **Trạng thái tổng thể:** 🟢 QG-2 PASS (`v1.1` Revalidated `2026-12-15`) — Đã hoàn tất tái thẩm định trực tiếp theo bản sửa của Owner (`SRC-632`), nâng cấp `10` clip lên `720×480` master (cùng `1` clip `640×360`), chốt `23` ảnh sạch (`16 PD + 7 CC`), cập nhật `rules/01..03` và `Outline B cải tiến`; sẵn sàng mở **Tầng 3 (`design-director-blueprint` / `HG-1`)** trong worktree `wip/amn13-ep06`
+- **Trạng thái tổng thể:** 🟡 Chờ Owner duyệt (`HG-1` · QG-3) — Đã hoàn thành Tầng 3 ([`long/03_DIRECTOR_BLUEPRINT.md`](long/03_DIRECTOR_BLUEPRINT.md) `v1.0` theo **Outline B cải tiến** & [`short/03_DIRECTOR_BLUEPRINT.md`](short/03_DIRECTOR_BLUEPRINT.md) `v1.0` nhánh **`M50 Ontos`**), khóa đóng vĩnh viễn mọi nhánh mua `Tier C` theo chỉ thị Owner (`"không bao giờ mua"`), đối chiếu chuẩn gần nhất từ `EP-01` (`weapons-of-the-vietnam-war-explained`) và đang dừng chờ Owner ký duyệt **`🔴 HG-1`** trước khi mở Tầng 4 (`architect-story`)
 
 ---
 
@@ -24,8 +24,8 @@
 
 | Biến thể | Cổng QG-3 / 🔴 HG-1 (Đạo diễn) | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Bản dài EN (`long/en` — Chủ lực)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
-| **Bản ngắn EN (`short/en` — Phễu `D-088`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản dài EN (`long/en` — Chủ lực)** | 🟡 Chờ Owner duyệt (`HG-1`) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản ngắn EN (`short/en` — Phễu `D-088`)** | 🟡 Chờ Owner duyệt (`HG-1`) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 
 *(Chưa khởi tạo nhánh `vi/` — theo `Channel/` Track EN.)*
 
@@ -55,3 +55,4 @@
 | 2026-12-15 | Chung | Tầng 1 (`v1.1`): tích hợp định hướng *Machines with Character* & *Entertainment Contract* của Owner, đồng bộ `D-215..D-218` | 0 | Trợ lý | `01_EDITORIAL_DIRECTION.md v1.1` (`🟡 CONDITIONAL PASS QG-1`), `DECISIONS.md` (`VD-03`), `TRACKING.md` |
 | 2026-12-15 | Chung | Tầng 2 (`build-evidence-ledger`): tải & đọc toàn văn `SRC-620..629` (`USMC`/`CIA`/báo chí & bảo tàng VN), tải kiểm `23` ảnh `VA-01..23`, cắt kiểm mắt `11` clip `VF-01..11` (`D-216`), phân hạng `F/I/H/U` + `Story Opportunity Ledger` + `3` outline | 0 | Trợ lý | [`02_SOURCE_DOSSIER.md`](02_SOURCE_DOSSIER.md) (`🟢 QG-2 PASS`), [`sources/README.md`](sources/README.md), [`assets/MANIFEST.md`](assets/MANIFEST.md), `DECISIONS.md` (`VD-04`), `TRACKING.md` |
 | 2026-12-15 | Chung | Tầng 2 (`v1.1` Revalidation theo `SRC-632`): đồng bộ `02 v1.1` + cập nhật `rules/01..03`, đối soát lại `F-02..21` trên file gốc, loại giả mác `ITN`, nâng `VF-03..11` lên `.mpeg` `720×480` master | 0 | Trợ lý & Owner | `02_SOURCE_DOSSIER.md v1.1` (`🟢 QG-2 PASS`), `rules/01..03`, `MANIFEST.md` (`720×480`), `DECISIONS.md` (`VD-05`), `TRACKING.md` |
+| 2026-12-15 | Long & Short (`en`) | Tầng 3 (`design-director-blueprint` / `QG-3`): tích hợp chỉ thị Owner (`không mua Tier C`, duyệt `Outline B` & `M50 Ontos`, đối chiếu `EP-01`), soạn đủ 6 module `long/03 v1.0` & `short/03 v1.0` chờ `🔴 HG-1` | 0 | Trợ lý | [`long/03_DIRECTOR_BLUEPRINT.md`](long/03_DIRECTOR_BLUEPRINT.md) (`🟡 Chờ Owner duyệt HG-1`), [`short/03_DIRECTOR_BLUEPRINT.md`](short/03_DIRECTOR_BLUEPRINT.md), `DECISIONS.md` (`VD-06`), `TRACKING.md` |
