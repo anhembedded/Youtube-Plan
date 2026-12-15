@@ -38,7 +38,7 @@
 
 ## 3. Acceptance criteria
 - [x] 1. `AC2`: kiểm báo hình dùng lặp quá số lần cho phép của một ngách (số lần đặt trong gói ngách) và nêu cảnh nào.
-- [x] 2. `AC2`: kiểm báo hình đã đăng ký mà không clip nào dùng (cảnh báo); hình chưa đăng ký vẫn do `video-timeline` chặn như trước. So danh sách cảnh của kịch bản với hình chuyển sang [EPIC-050D](../incomplete/EPIC-050D_generate-voice-lines-publish-pack-image-plan.md), vì kịch bản chưa có danh sách cảnh có cấu trúc.
+- [x] 2. `AC2`: kiểm báo hình đã đăng ký mà không clip nào dùng (cảnh báo); hình chưa đăng ký vẫn do `video-timeline` chặn như trước. So danh sách cảnh của kịch bản với hình chuyển sang [EPIC-050D](EPIC-050D_generate-voice-lines-publish-pack-image-plan.md), vì kịch bản chưa có danh sách cảnh có cấu trúc.
 - [x] 3. `AC2`: kiểm báo mọi hình AI (theo dòng đăng ký) thiếu dòng chú thích trên màn hình.
 - [x] 4. Có kiểm thử đơn vị cho từng kiểm trên bố cục của video Aladdin (`AC2`).
 

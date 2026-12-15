@@ -3,7 +3,7 @@
 | Trường | Giá trị |
 | :--- | :--- |
 | Phiên bản | 0.1, bản nháp (2026-12-15) |
-| Trạng thái | **Chờ owner duyệt trước khi viết mã** ([EPIC-050D](../../../Tasks/epics/EPIC-050_video-process-fewer-approvals/incomplete/EPIC-050D_generate-voice-lines-publish-pack-image-plan.md) tiêu chí 2) |
+| Trạng thái | **Owner duyệt phương án A (chat 2026-12-15)**; đã làm danh sách câu thoại và số tờ ảnh (`VK-183`); khung Publish-Pack hoãn |
 | Căn cứ | [PRO-023](../../../Tasks/proposal/PRO-023.md) §4; [D-227](../../Decisions/D-227_accept-pro023-three-approval-points.md); [quy ước hình](../Images/README.md) §1b |
 | Ví dụ đo | Kịch bản [S1 của video Aladdin](../../Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/aladdin-hanna-diyab-2026/S1_aladdin-hanna-diyab.md) |
 
