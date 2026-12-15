@@ -1,5 +1,6 @@
 {
   "schema": "timeline/1",
+  "comment": "EP-06 Long 16:9 (VP-042_en) polished EP-03 Dark Cinematic Theme (#0E1217, 0 side-blur, S01 3-column progressive opening + locked dz=0.0 text/badges).",
   "pictures": {
     "PL-301": {
       "file": "plates/PL-301_title-ontos.png"
@@ -12,6 +13,9 @@
     },
     "PL-304": {
       "file": "plates/PL-304_three-forces-16x9.jpg"
+    },
+    "PL-339": {
+      "file": "plates/PL-304b_episode-title-16x9.jpg"
     },
     "PL-305": {
       "file": "plates/PL-305_macov-survey.png"
@@ -103,9 +107,6 @@
     "PL-334": {
       "file": "plates/PL-334_lvtp-1962-badge.png"
     },
-    "PL-338": {
-      "file": "plates/PL-334b_sheridan-train-badge.png"
-    },
     "PL-335": {
       "file": "plates/PL-335_benhet-hdr.png"
     },
@@ -114,9 +115,85 @@
     },
     "PL-337": {
       "file": "plates/PL-337_t54-848-hdr.png"
+    },
+    "PL-338": {
+      "file": "plates/PL-334b_sheridan-train-badge.png"
+    },
+    "PL-340": {
+      "file": "plates/PL-339a_s03-vf01-badge.png"
+    },
+    "PL-341": {
+      "file": "plates/PL-339b_s05-vf03-badge.png"
+    },
+    "PL-342": {
+      "file": "plates/PL-339c_s07-vf05-badge.png"
+    },
+    "PL-343": {
+      "file": "plates/PL-339d_s13-vf04-badge.png"
+    },
+    "PL-344": {
+      "file": "plates/PL-339e_langvei-map-hdr.png"
+    },
+    "PL-345": {
+      "file": "plates/PL-345_s04a-text-ov.png"
+    },
+    "PL-346": {
+      "file": "plates/PL-346_s04b-title-ov.png"
+    },
+    "PL-347": {
+      "file": "plates/PL-347_s10-badge.png"
+    },
+    "PL-348": {
+      "file": "plates/PL-348_s12-badge.png"
+    },
+    "PL-349": {
+      "file": "plates/PL-349_s19-badge.png"
+    },
+    "PL-350": {
+      "file": "plates/PL-350_s20-badge.png"
+    },
+    "PL-351": {
+      "file": "plates/PL-351_s22-badge.png"
+    },
+    "PL-352": {
+      "file": "plates/PL-352_s24-badge.png"
+    },
+    "PL-353": {
+      "file": "plates/PL-353_s26-cia-ov.png"
+    },
+    "PL-354": {
+      "file": "plates/PL-354_s09-ov.png"
+    },
+    "PL-355": {
+      "file": "plates/PL-355_s14-ov.png"
+    },
+    "PL-356": {
+      "file": "plates/PL-356_s18-ov.png"
+    },
+    "PL-357": {
+      "file": "plates/PL-357_s28-ov.png"
+    },
+    "PL-358": {
+      "file": "plates/PL-358_s30-ov.png"
+    },
+    "PL-359": {
+      "file": "plates/PL-359_s32a-ov.png"
+    },
+    "PL-360": {
+      "file": "plates/PL-360_s32b-ov.png"
+    },
+    "PL-361": {
+      "file": "plates/PL-361_s33-ov.png"
+    },
+    "PL-362": {
+      "file": "plates/PL-362_s34-sources-ov.png"
+    },
+    "PL-363": {
+      "file": "plates/PL-363_s35-endscreen-ov.png"
     }
   },
   "clips": {
+    "CAM-01": "plates/CAM-01_s01-triptych.mp4",
     "PL-401": "plates/PL-401_vf11-16x9.mp4",
     "PL-402": "plates/PL-402_vf01-m113-16x9.mp4",
     "PL-403": "plates/PL-403_vf03-m48dust-16x9.mp4",
@@ -143,9 +220,16 @@
           "end": 6.4,
           "layer": {
             "fx": "footage-clip",
-            "clip": "PL-401",
+            "clip": "CAM-01",
             "from": 0.0,
             "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
             "fade": [
               0.15,
               0.15
@@ -156,18 +240,15 @@
           "id": "S02",
           "start": 6.4,
           "end": 17.6,
-          "picture": "PL-302",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-302",
+            "dz": 0.035,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.35
-          },
-          "frame": {
-            "zoom": 1.0,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.05,
-            "anchor": "center"
           }
         },
         {
@@ -179,6 +260,13 @@
             "clip": "PL-402",
             "from": 0.0,
             "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
             "fade": [
               0.15,
               0.15
@@ -190,21 +278,33 @@
           }
         },
         {
-          "id": "S04",
+          "id": "S04a",
           "start": 21.4,
-          "end": 33.1,
-          "picture": "PL-304",
+          "end": 28.5,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-304",
+            "dz": 0.015,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.35
+          }
+        },
+        {
+          "id": "S04b",
+          "start": 28.5,
+          "end": 33.1,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-339",
+            "dz": 0.025,
+            "source": "none"
           },
-          "frame": {
-            "zoom": 1.05,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.0,
-            "anchor": "center"
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.4
           }
         },
         {
@@ -216,6 +316,13 @@
             "clip": "PL-403",
             "from": 0.0,
             "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
             "fade": [
               0.15,
               0.15
@@ -235,6 +342,13 @@
             "clip": "PL-404",
             "from": 0.0,
             "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
             "fade": [
               0.15,
               0.15
@@ -254,6 +368,13 @@
             "clip": "PL-405",
             "from": 0.0,
             "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
             "fade": [
               0.15,
               0.15
@@ -268,54 +389,45 @@
           "id": "S08",
           "start": 62.9,
           "end": 78.8,
-          "picture": "PL-306",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-306",
+            "dz": 0.035,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.35
-          },
-          "frame": {
-            "zoom": 1.0,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.05,
-            "anchor": "right"
           }
         },
         {
           "id": "S09",
           "start": 78.8,
           "end": 89.8,
-          "picture": "PL-307",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-307",
+            "dz": 0.02,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.35
-          },
-          "frame": {
-            "zoom": 1.0,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.05,
-            "anchor": "center"
           }
         },
         {
           "id": "S10",
           "start": 89.8,
           "end": 96.4,
-          "picture": "PL-308",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-308",
+            "dz": 0.035,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.35
-          },
-          "frame": {
-            "zoom": 1.05,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.0,
-            "anchor": "center"
           }
         },
         {
@@ -421,18 +533,15 @@
           "id": "S12",
           "start": 107.2,
           "end": 112.5,
-          "picture": "PL-310",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-310",
+            "dz": 0.035,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.35
-          },
-          "frame": {
-            "zoom": 1.0,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.05,
-            "anchor": "center"
           }
         },
         {
@@ -444,6 +553,13 @@
             "clip": "PL-406",
             "from": 0.0,
             "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
             "fade": [
               0.15,
               0.15
@@ -458,18 +574,15 @@
           "id": "S14",
           "start": 125.1,
           "end": 139.9,
-          "picture": "PL-311",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-311",
+            "dz": 0.02,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.35
-          },
-          "frame": {
-            "zoom": 1.05,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.0,
-            "anchor": "center"
           }
         },
         {
@@ -481,6 +594,13 @@
             "clip": "PL-407",
             "from": 0.0,
             "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
             "fade": [
               0.15,
               0.15
@@ -500,6 +620,13 @@
             "clip": "PL-408",
             "from": 0.0,
             "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
             "fade": [
               0.15,
               0.15
@@ -514,72 +641,60 @@
           "id": "S17",
           "start": 160.1,
           "end": 181.6,
-          "picture": "PL-312",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-312",
+            "dz": 0.035,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.35
-          },
-          "frame": {
-            "zoom": 1.0,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.05,
-            "anchor": "center"
           }
         },
         {
           "id": "S18",
           "start": 181.6,
           "end": 203.8,
-          "picture": "PL-314",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-314",
+            "dz": 0.02,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.35
-          },
-          "frame": {
-            "zoom": 1.05,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.0,
-            "anchor": "center"
           }
         },
         {
           "id": "S19",
           "start": 203.8,
           "end": 214.2,
-          "picture": "PL-315",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-315",
+            "dz": 0.035,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.35
-          },
-          "frame": {
-            "zoom": 1.05,
-            "anchor": "left"
-          },
-          "move": {
-            "zoom": 1.0,
-            "anchor": "center"
           }
         },
         {
           "id": "S20",
           "start": 214.2,
           "end": 226.0,
-          "picture": "PL-316",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-316",
+            "dz": 0.035,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.35
-          },
-          "frame": {
-            "zoom": 1.0,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.05,
-            "anchor": "right"
           }
         },
         {
@@ -591,6 +706,13 @@
             "clip": "PL-409",
             "from": 0.0,
             "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
             "fade": [
               0.15,
               0.15
@@ -605,18 +727,15 @@
           "id": "S22",
           "start": 230.6,
           "end": 247.5,
-          "picture": "PL-317",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-317",
+            "dz": 0.035,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.35
-          },
-          "frame": {
-            "zoom": 1.0,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.05,
-            "anchor": "center"
           }
         },
         {
@@ -628,6 +747,13 @@
             "clip": "PL-410",
             "from": 0.0,
             "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
             "fade": [
               0.15,
               0.15
@@ -642,36 +768,30 @@
           "id": "S24a",
           "start": 259.6,
           "end": 273.3,
-          "picture": "PL-318",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-318",
+            "dz": 0.03,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.35
-          },
-          "frame": {
-            "zoom": 1.0,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.04,
-            "anchor": "center"
           }
         },
         {
           "id": "S24b",
           "start": 273.3,
           "end": 281.4,
-          "picture": "PL-319",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-319",
+            "dz": 0.02,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.4
-          },
-          "frame": {
-            "zoom": 1.03,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.0,
-            "anchor": "center"
           }
         },
         {
@@ -782,54 +902,45 @@
           "id": "S26",
           "start": 293.6,
           "end": 311.5,
-          "picture": "PL-320",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-320",
+            "dz": 0.02,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.35
-          },
-          "frame": {
-            "zoom": 1.0,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.05,
-            "anchor": "center"
           }
         },
         {
           "id": "S27",
           "start": 311.5,
           "end": 332.5,
-          "picture": "PL-321",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-321",
+            "dz": 0.035,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.35
-          },
-          "frame": {
-            "zoom": 1.05,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.0,
-            "anchor": "center"
           }
         },
         {
           "id": "S28",
           "start": 332.5,
           "end": 342.4,
-          "picture": "PL-322",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-322",
+            "dz": 0.02,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.35
-          },
-          "frame": {
-            "zoom": 1.0,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.05,
-            "anchor": "center"
           }
         },
         {
@@ -939,144 +1050,120 @@
           "id": "S30",
           "start": 355.0,
           "end": 374.2,
-          "picture": "PL-323",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-323",
+            "dz": 0.02,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.35
-          },
-          "frame": {
-            "zoom": 1.05,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.0,
-            "anchor": "center"
           }
         },
         {
           "id": "S31",
           "start": 374.2,
           "end": 397.8,
-          "picture": "PL-324",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-324",
+            "dz": 0.035,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.35
-          },
-          "frame": {
-            "zoom": 1.0,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.05,
-            "anchor": "center"
           }
         },
         {
           "id": "S32a",
           "start": 397.8,
           "end": 409.1,
-          "picture": "PL-325",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-325",
+            "dz": 0.015,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.35
-          },
-          "frame": {
-            "zoom": 1.0,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.04,
-            "anchor": "center"
           }
         },
         {
           "id": "S32b",
           "start": 409.1,
           "end": 421.8,
-          "picture": "PL-326",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-326",
+            "dz": 0.025,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.4
-          },
-          "frame": {
-            "zoom": 1.03,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.0,
-            "anchor": "center"
           }
         },
         {
           "id": "S33a",
           "start": 421.8,
           "end": 433.8,
-          "picture": "PL-327",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-327",
+            "dz": 0.03,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.35
-          },
-          "frame": {
-            "zoom": 1.0,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.04,
-            "anchor": "center"
           }
         },
         {
           "id": "S33b",
           "start": 433.8,
           "end": 442.5,
-          "picture": "PL-328",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-328",
+            "dz": 0.02,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.4
-          },
-          "frame": {
-            "zoom": 1.03,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.0,
-            "anchor": "center"
           }
         },
         {
           "id": "S34",
           "start": 442.5,
           "end": 453.5,
-          "picture": "PL-329",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-329",
+            "dz": 0.01,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.5
-          },
-          "frame": {
-            "zoom": 1.0,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.01,
-            "anchor": "center"
           }
         },
         {
           "id": "S35",
           "start": 453.5,
           "end": 468.5,
-          "picture": "PL-330",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-330",
+            "dz": 0.01,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.5
-          },
-          "frame": {
-            "zoom": 1.0,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.01,
-            "anchor": "center"
           }
         }
       ]
@@ -1099,22 +1186,6 @@
           }
         },
         {
-          "id": "src-S01",
-          "start": 0.0,
-          "end": 6.4,
-          "layer": {
-            "fx": "source-tag",
-            "category": "record",
-            "badge": "",
-            "text": "Footage: U.S. DoD 1962 Demo (ARC 28715 · PD)",
-            "x": 0.1667,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
-          }
-        },
-        {
           "id": "hdr-S02",
           "start": 6.4,
           "end": 17.6,
@@ -1128,67 +1199,55 @@
           }
         },
         {
-          "id": "src-S02",
-          "start": 6.4,
-          "end": 17.6,
-          "layer": {
-            "fx": "source-tag",
-            "category": "photo",
-            "badge": "",
-            "text": "Photo: USMC Archive · Vietnam 1967 (PD)",
-            "x": 0.078,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
-          }
-        },
-        {
-          "id": "src-S03",
+          "id": "hdr-S03",
           "start": 17.6,
           "end": 21.4,
           "layer": {
-            "fx": "source-tag",
-            "category": "record",
-            "badge": "",
-            "text": "Footage: NARA / DASPO 1967 (1040VI0787 · PD)",
-            "x": 0.1667,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
+            "fx": "micro-push",
+            "picture": "PL-340",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
           }
         },
         {
-          "id": "src-S04",
+          "id": "hdr-S04a",
           "start": 21.4,
+          "end": 28.5,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-345",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S04b",
+          "start": 28.5,
           "end": 33.1,
           "layer": {
-            "fx": "source-tag",
-            "category": "photo",
-            "badge": "",
-            "text": "Credits: NARA (PD), U.S. Army (PD), Nick-D (CC BY-SA 4.0)",
-            "x": 0.078,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
+            "fx": "micro-push",
+            "picture": "PL-346",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
           }
         },
         {
-          "id": "src-S05",
+          "id": "hdr-S05",
           "start": 33.1,
           "end": 41.3,
           "layer": {
-            "fx": "source-tag",
-            "category": "record",
-            "badge": "",
-            "text": "Footage: NARA / U.S. Army 1969 (PIN 30249 · PD)",
-            "x": 0.1667,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
+            "fx": "micro-push",
+            "picture": "PL-341",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
           }
         },
         {
@@ -1205,35 +1264,16 @@
           }
         },
         {
-          "id": "src-S06",
-          "start": 41.3,
-          "end": 55.6,
-          "layer": {
-            "fx": "source-tag",
-            "category": "record",
-            "badge": "",
-            "text": "Footage: NARA / Mud Convoy 1966 (LC-50920 · PD)",
-            "x": 0.078,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
-          }
-        },
-        {
-          "id": "src-S07",
+          "id": "hdr-S07",
           "start": 55.6,
           "end": 62.9,
           "layer": {
-            "fx": "source-tag",
-            "category": "record",
-            "badge": "",
-            "text": "Footage: U.S. Army / DoD 1966 (PIN 27007 · PD)",
-            "x": 0.1667,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
+            "fx": "micro-push",
+            "picture": "PL-342",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
           }
         },
         {
@@ -1250,51 +1290,29 @@
           }
         },
         {
-          "id": "src-S08",
-          "start": 62.9,
-          "end": 78.8,
-          "layer": {
-            "fx": "source-tag",
-            "category": "photo",
-            "badge": "",
-            "text": "Photo: U.S. Army An Lao 1967 (NARA · PD)",
-            "x": 0.078,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
-          }
-        },
-        {
-          "id": "src-S09",
+          "id": "hdr-S09",
           "start": 78.8,
           "end": 89.8,
           "layer": {
-            "fx": "source-tag",
-            "category": "photo",
-            "badge": "",
-            "text": "Photos: U.S. Army / ARVN M41 Archives (PD)",
-            "x": 0.078,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
+            "fx": "micro-push",
+            "picture": "PL-354",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
           }
         },
         {
-          "id": "src-S10",
+          "id": "hdr-S10",
           "start": 89.8,
           "end": 96.4,
           "layer": {
-            "fx": "source-tag",
-            "category": "photo",
-            "badge": "",
-            "text": "Photo: Dong Ha Display M41 (#46646 · Public Domain Ref.)",
-            "x": 0.078,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
+            "fx": "micro-push",
+            "picture": "PL-347",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
           }
         },
         {
@@ -1311,67 +1329,42 @@
           }
         },
         {
-          "id": "src-S11",
-          "start": 96.4,
-          "end": 107.2,
-          "layer": {
-            "fx": "source-tag",
-            "category": "record",
-            "badge": "",
-            "text": "Map: Natural Earth · Regiment 202 (Oct 1959)",
-            "x": 0.078,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
-          }
-        },
-        {
-          "id": "src-S12",
+          "id": "hdr-S12",
           "start": 107.2,
           "end": 112.5,
           "layer": {
-            "fx": "source-tag",
-            "category": "photo",
-            "badge": "",
-            "text": "Photo: Z3144228 · Hanoi Military Museum T-54 (CC BY-SA 4.0)",
-            "x": 0.078,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
+            "fx": "micro-push",
+            "picture": "PL-348",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
           }
         },
         {
-          "id": "src-S13",
+          "id": "hdr-S13",
           "start": 112.5,
           "end": 125.1,
           "layer": {
-            "fx": "source-tag",
-            "category": "record",
-            "badge": "",
-            "text": "Footage: NARA / 11th ACR 1969 (PIN 30249 · PD)",
-            "x": 0.1667,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
+            "fx": "micro-push",
+            "picture": "PL-343",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
           }
         },
         {
-          "id": "src-S14",
+          "id": "hdr-S14",
           "start": 125.1,
           "end": 139.9,
           "layer": {
-            "fx": "source-tag",
-            "category": "photo",
-            "badge": "",
-            "text": "Photos: U.S. Army M113 ACAV Archive (PD)",
-            "x": 0.078,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
+            "fx": "micro-push",
+            "picture": "PL-355",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
           }
         },
         {
@@ -1388,22 +1381,6 @@
           }
         },
         {
-          "id": "src-S15",
-          "start": 139.9,
-          "end": 152.9,
-          "layer": {
-            "fx": "source-tag",
-            "category": "record",
-            "badge": "",
-            "text": "Footage: NARA / 1967 Terrain Context (1040VI0787 · PD)",
-            "x": 0.1667,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
-          }
-        },
-        {
           "id": "hdr-S16",
           "start": 152.9,
           "end": 160.1,
@@ -1414,22 +1391,6 @@
             "transparent": true,
             "source": "backdrop",
             "enter": "fade"
-          }
-        },
-        {
-          "id": "src-S16",
-          "start": 152.9,
-          "end": 160.1,
-          "layer": {
-            "fx": "source-tag",
-            "category": "record",
-            "badge": "",
-            "text": "Footage: U.S. Army / DoD 1966 M113 Patrol (PIN 27007 · PD)",
-            "x": 0.1667,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
           }
         },
         {
@@ -1446,67 +1407,42 @@
           }
         },
         {
-          "id": "src-S17",
-          "start": 160.1,
-          "end": 181.6,
-          "layer": {
-            "fx": "source-tag",
-            "category": "photo",
-            "badge": "",
-            "text": "Photo: Nick-D · PT-76 Museum Ref. (CC BY-SA 4.0) · Text: PAVN Armor History",
-            "x": 0.078,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
-          }
-        },
-        {
-          "id": "src-S18",
+          "id": "hdr-S18",
           "start": 181.6,
           "end": 203.8,
           "layer": {
-            "fx": "source-tag",
-            "category": "photo",
-            "badge": "",
-            "text": "Photos: U.S. Army M114 & M113 Archives (PD)",
-            "x": 0.078,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
+            "fx": "micro-push",
+            "picture": "PL-356",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
           }
         },
         {
-          "id": "src-S19",
+          "id": "hdr-S19",
           "start": 203.8,
           "end": 214.2,
           "layer": {
-            "fx": "source-tag",
-            "category": "photo",
-            "badge": "",
-            "text": "Photo: J. Schierbecker, 2023 Museum Ref. (CC BY-SA 4.0)",
-            "x": 0.078,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
+            "fx": "micro-push",
+            "picture": "PL-349",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
           }
         },
         {
-          "id": "src-S20",
+          "id": "hdr-S20",
           "start": 214.2,
           "end": 226.0,
           "layer": {
-            "fx": "source-tag",
-            "category": "photo",
-            "badge": "",
-            "text": "Photo: USMC Archives, Hue Feb 1968 (CC BY 2.0)",
-            "x": 0.078,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
+            "fx": "micro-push",
+            "picture": "PL-350",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
           }
         },
         {
@@ -1523,35 +1459,16 @@
           }
         },
         {
-          "id": "src-S21",
-          "start": 226.0,
-          "end": 230.6,
-          "layer": {
-            "fx": "source-tag",
-            "category": "record",
-            "badge": "",
-            "text": "Footage: U.S. DoD 1962 Demo (ARC 28715 · PD)",
-            "x": 0.1667,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
-          }
-        },
-        {
-          "id": "src-S22",
+          "id": "hdr-S22",
           "start": 230.6,
           "end": 247.5,
           "layer": {
-            "fx": "source-tag",
-            "category": "photo",
-            "badge": "",
-            "text": "Photo: USMC Archives, LVTP-5 Crew 1969 (CC BY 2.0)",
-            "x": 0.078,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
+            "fx": "micro-push",
+            "picture": "PL-351",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
           }
         },
         {
@@ -1568,83 +1485,55 @@
           }
         },
         {
-          "id": "src-S23",
-          "start": 247.5,
-          "end": 259.6,
-          "layer": {
-            "fx": "source-tag",
-            "category": "record",
-            "badge": "",
-            "text": "Footage: U.S. Army 1960s Training (PIN 36879 · PD)",
-            "x": 0.1667,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
-          }
-        },
-        {
-          "id": "src-S24a",
+          "id": "hdr-S24a",
           "start": 259.6,
           "end": 273.3,
           "layer": {
-            "fx": "source-tag",
-            "category": "photo",
-            "badge": "",
-            "text": "Photos: NARA / U.S. Army Sheridan 1969 (PD)",
-            "x": 0.078,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
+            "fx": "micro-push",
+            "picture": "PL-352",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
           }
         },
         {
-          "id": "src-S24b",
+          "id": "hdr-S24b",
           "start": 273.3,
           "end": 281.4,
           "layer": {
-            "fx": "source-tag",
-            "category": "photo",
-            "badge": "",
-            "text": "Photos: NARA / U.S. Army Sheridan 1969 (PD)",
-            "x": 0.078,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
+            "fx": "micro-push",
+            "picture": "PL-352",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
           }
         },
         {
-          "id": "src-S25",
+          "id": "hdr-S25",
           "start": 281.4,
           "end": 293.6,
           "layer": {
-            "fx": "source-tag",
-            "category": "record",
-            "badge": "",
-            "text": "Map: Natural Earth · Se Pon / Lang Vei Approach",
-            "x": 0.078,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
+            "fx": "micro-push",
+            "picture": "PL-344",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
           }
         },
         {
-          "id": "src-S26",
+          "id": "hdr-S26",
           "start": 293.6,
           "end": 311.5,
           "layer": {
-            "fx": "source-tag",
-            "category": "record",
-            "badge": "",
-            "text": "Record: CIA/NPIC L-4878 (26 Feb 1968) · Ref: Nick-D PT-76 (CC BY-SA 4.0)",
-            "x": 0.078,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
+            "fx": "micro-push",
+            "picture": "PL-353",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
           }
         },
         {
@@ -1661,35 +1550,16 @@
           }
         },
         {
-          "id": "src-S27",
-          "start": 311.5,
-          "end": 332.5,
-          "layer": {
-            "fx": "source-tag",
-            "category": "photo",
-            "badge": "",
-            "text": "Photo: U.S. Army Archive, Ben Het March 1969 (PD)",
-            "x": 0.078,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
-          }
-        },
-        {
-          "id": "src-S28",
+          "id": "hdr-S28",
           "start": 332.5,
           "end": 342.4,
           "layer": {
-            "fx": "source-tag",
-            "category": "photo",
-            "badge": "",
-            "text": "Credits: Bukvoed (Latrun · CC BY 2.5) & Max Smith Beijing Ref. (PD)",
-            "x": 0.078,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
+            "fx": "micro-push",
+            "picture": "PL-357",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
           }
         },
         {
@@ -1706,35 +1576,16 @@
           }
         },
         {
-          "id": "src-S29",
-          "start": 342.4,
-          "end": 355.0,
-          "layer": {
-            "fx": "source-tag",
-            "category": "record",
-            "badge": "",
-            "text": "Map: Natural Earth · Ben Hai River Crossing (April 1972)",
-            "x": 0.078,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
-          }
-        },
-        {
-          "id": "src-S30",
+          "id": "hdr-S30",
           "start": 355.0,
           "end": 374.2,
           "layer": {
-            "fx": "source-tag",
-            "category": "photo",
-            "badge": "",
-            "text": "Credits: Z3144228 · Hanoi T-54 (CC BY-SA 4.0) & NARA M48 (PD)",
-            "x": 0.078,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
+            "fx": "micro-push",
+            "picture": "PL-358",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
           }
         },
         {
@@ -1751,115 +1602,81 @@
           }
         },
         {
-          "id": "src-S31",
-          "start": 374.2,
-          "end": 397.8,
-          "layer": {
-            "fx": "source-tag",
-            "category": "photo",
-            "badge": "",
-            "text": "Photo: HappyMidnight · T-54 #848 HCMC Museum (CC BY-SA 3.0)",
-            "x": 0.078,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
-          }
-        },
-        {
-          "id": "src-S32a",
+          "id": "hdr-S32a",
           "start": 397.8,
           "end": 409.1,
           "layer": {
-            "fx": "source-tag",
-            "category": "photo",
-            "badge": "",
-            "text": "Photos: U.S. Army M88 (1971) & Jungle Convoy Archives (PD)",
-            "x": 0.078,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
+            "fx": "micro-push",
+            "picture": "PL-359",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
           }
         },
         {
-          "id": "src-S32b",
+          "id": "hdr-S32b",
           "start": 409.1,
           "end": 421.8,
           "layer": {
-            "fx": "source-tag",
-            "category": "photo",
-            "badge": "",
-            "text": "Photos: U.S. Army M88 (1971) & Jungle Convoy Archives (PD)",
-            "x": 0.078,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
+            "fx": "micro-push",
+            "picture": "PL-360",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
           }
         },
         {
-          "id": "src-S33a",
+          "id": "hdr-S33a",
           "start": 421.8,
           "end": 433.8,
           "layer": {
-            "fx": "source-tag",
-            "category": "photo",
-            "badge": "",
-            "text": "Photos: NARA M48A3 (PD) & J. Schierbecker 2023 Museum Ref. (CC BY-SA 4.0)",
-            "x": 0.078,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
+            "fx": "micro-push",
+            "picture": "PL-361",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
           }
         },
         {
-          "id": "src-S33b",
+          "id": "hdr-S33b",
           "start": 433.8,
           "end": 442.5,
           "layer": {
-            "fx": "source-tag",
-            "category": "photo",
-            "badge": "",
-            "text": "Photos: NARA M48A3 (PD) & J. Schierbecker 2023 Museum Ref. (CC BY-SA 4.0)",
-            "x": 0.078,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
+            "fx": "micro-push",
+            "picture": "PL-361",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
           }
         },
         {
-          "id": "src-S34",
+          "id": "hdr-S34",
           "start": 442.5,
           "end": 453.5,
           "layer": {
-            "fx": "source-tag",
-            "category": "record",
-            "badge": "",
-            "text": "Compiled Sources: NARA, USMC, CMH, CIA/NPIC & Museum Credits",
-            "x": 0.078,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
+            "fx": "micro-push",
+            "picture": "PL-362",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
           }
         },
         {
-          "id": "src-S35",
+          "id": "hdr-S35",
           "start": 453.5,
           "end": 468.5,
           "layer": {
-            "fx": "source-tag",
-            "category": "record",
-            "badge": "",
-            "text": "Series: Where They Stood · Next: Weapons of the Vietnam War",
-            "x": 0.078,
-            "y": 0.042,
-            "size": 30,
-            "edge": 0.0,
-            "panel": false
+            "fx": "micro-push",
+            "picture": "PL-363",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
           }
         }
       ]

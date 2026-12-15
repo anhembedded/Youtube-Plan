@@ -4,54 +4,80 @@
 
 | ID | Tệp | Source | Licence | Date |
 | --- | --- | --- | --- | --- |
-| PL-401 | `plates/PL-401_vf11-16x9.mp4` | Archival 4:3/16:9 NARA/DoD footage plate | Public domain | 2026-12-15 |
-| PL-402 | `plates/PL-402_vf01-m113-16x9.mp4` | Archival 4:3/16:9 NARA/DoD footage plate | Public domain | 2026-12-15 |
-| PL-403 | `plates/PL-403_vf03-m48dust-16x9.mp4` | Archival 4:3/16:9 NARA/DoD footage plate | Public domain | 2026-12-15 |
-| PL-404 | `plates/PL-404_vf07-mud-16x9.mp4` | Archival 4:3/16:9 NARA/DoD footage plate | Public domain | 2026-12-15 |
-| PL-405 | `plates/PL-405_vf05-m48-16x9.mp4` | Archival 4:3/16:9 NARA/DoD footage plate | Public domain | 2026-12-15 |
-| PL-406 | `plates/PL-406_vf04-acav-16x9.mp4` | Archival 4:3/16:9 NARA/DoD footage plate | Public domain | 2026-12-15 |
-| PL-407 | `plates/PL-407_vf02-m113logs-16x9.mp4` | Archival 4:3/16:9 NARA/DoD footage plate | Public domain | 2026-12-15 |
-| PL-408 | `plates/PL-408_vf06-m113field-16x9.mp4` | Archival 4:3/16:9 NARA/DoD footage plate | Public domain | 2026-12-15 |
-| PL-409 | `plates/PL-409_vf10-lvtp-16x9.mp4` | Archival 4:3/16:9 NARA/DoD footage plate | Public domain | 2026-12-15 |
-| PL-410 | `plates/PL-410_vf08-sheridan-16x9.mp4` | Archival 4:3/16:9 NARA/DoD footage plate | Public domain | 2026-12-15 |
-| PL-301 | `plates/PL-301_title-ontos.png` | EP-06 Long exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-15 |
-| PL-302 | `plates/PL-302_va10-ontos-16x9.jpg` | EP-06 Long exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-15 |
-| PL-303 | `plates/PL-303_ontos-callout.png` | EP-06 Long exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-15 |
-| PL-304 | `plates/PL-304_three-forces-16x9.jpg` | EP-06 Long exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-15 |
-| PL-305 | `plates/PL-305_macov-survey.png` | EP-06 Long exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-15 |
-| PL-306 | `plates/PL-306_va01-patton-16x9.jpg` | EP-06 Long exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-15 |
-| PL-307 | `plates/PL-307_m41-arvn-16x9.jpg` | EP-06 Long exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-15 |
-| PL-308 | `plates/PL-308_va08-captured-m41-16x9.jpg` | EP-06 Long exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-15 |
-| PL-309 | `plates/PL-309_202-timeline.png` | EP-06 Long exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-15 |
-| PL-310 | `plates/PL-310_va15-t54-museum-16x9.jpg` | EP-06 Long exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-15 |
-| PL-311 | `plates/PL-311_va03-acav-16x9.jpg` | EP-06 Long exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-15 |
-| PL-312 | `plates/PL-312_va19-pt76-tracks-16x9.jpg` | EP-06 Long exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-15 |
-| PL-313 | `plates/PL-313_le-xuan-kien.png` | EP-06 Long exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-15 |
-| PL-314 | `plates/PL-314_m114-vs-m113-16x9.jpg` | EP-06 Long exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-15 |
-| PL-315 | `plates/PL-315_va12-barrels-16x9.jpg` | EP-06 Long exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-15 |
-| PL-316 | `plates/PL-316_va11-hue-16x9.jpg` | EP-06 Long exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-15 |
-| PL-317 | `plates/PL-317_va14-lvtp5-roof-16x9.jpg` | EP-06 Long exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-15 |
-| PL-318 | `plates/PL-318_va16-sheridan-jungle-16x9.jpg` | EP-06 Long exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-15 |
-| PL-319 | `plates/PL-319_va17-sheridan-color-16x9.jpg` | EP-06 Long exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-15 |
-| PL-320 | `plates/PL-320_cia-l4878-pt76-16x9.jpg` | EP-06 Long exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-15 |
-| PL-321 | `plates/PL-321_va18-benhet-16x9.jpg` | EP-06 Long exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-15 |
-| PL-322 | `plates/PL-322_btr50-k63-16x9.jpg` | EP-06 Long exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-15 |
-| PL-323 | `plates/PL-323_quangtri-1972-16x9.jpg` | EP-06 Long exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-15 |
-| PL-324 | `plates/PL-324_va21-t54-848-16x9.jpg` | EP-06 Long exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-15 |
-| PL-325 | `plates/PL-325_va05-m88-16x9.jpg` | EP-06 Long exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-15 |
-| PL-326 | `plates/PL-326_okinawa-26acres-16x9.jpg` | EP-06 Long exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-15 |
-| PL-327 | `plates/PL-327_va23-mud-wash-16x9.jpg` | EP-06 Long exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-15 |
-| PL-328 | `plates/PL-328_closing-museum-16x9.jpg` | EP-06 Long exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-15 |
-| PL-329 | `plates/PL-329_selected-sources-16x9.jpg` | EP-06 Long exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-15 |
-| PL-330 | `plates/PL-330_endscreen-16x9.jpg` | EP-06 Long exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-15 |
-| PL-331 | `plates/PL-331_arvn20-hdr.png` | EP-06 Long exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-15 |
-| PL-332 | `plates/PL-332_terrain-1967-badge.png` | EP-06 Long exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-15 |
-| PL-333 | `plates/PL-333_readiness-90-badge.png` | EP-06 Long exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-15 |
-| PL-334 | `plates/PL-334_lvtp-1962-badge.png` | EP-06 Long exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-15 |
-| PL-335 | `plates/PL-335_benhet-hdr.png` | EP-06 Long exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-15 |
-| PL-336 | `plates/PL-336_benhai-map-hdr.png` | EP-06 Long exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-15 |
-| PL-337 | `plates/PL-337_t54-848-hdr.png` | EP-06 Long exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-15 |
-| PL-338 | `plates/PL-334b_sheridan-train-badge.png` | EP-06 Long exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-15 |
+| CAM-01 | `plates/CAM-01_s01-triptych.mp4` | Archival 4:3/16:9 NARA/DoD footage plate | Public domain | 2026-12-16 |
+| PL-401 | `plates/PL-401_vf11-16x9.mp4` | Archival 4:3/16:9 NARA/DoD footage plate | Public domain | 2026-12-16 |
+| PL-402 | `plates/PL-402_vf01-m113-16x9.mp4` | Archival 4:3/16:9 NARA/DoD footage plate | Public domain | 2026-12-16 |
+| PL-403 | `plates/PL-403_vf03-m48dust-16x9.mp4` | Archival 4:3/16:9 NARA/DoD footage plate | Public domain | 2026-12-16 |
+| PL-404 | `plates/PL-404_vf07-mud-16x9.mp4` | Archival 4:3/16:9 NARA/DoD footage plate | Public domain | 2026-12-16 |
+| PL-405 | `plates/PL-405_vf05-m48-16x9.mp4` | Archival 4:3/16:9 NARA/DoD footage plate | Public domain | 2026-12-16 |
+| PL-406 | `plates/PL-406_vf04-acav-16x9.mp4` | Archival 4:3/16:9 NARA/DoD footage plate | Public domain | 2026-12-16 |
+| PL-407 | `plates/PL-407_vf02-m113logs-16x9.mp4` | Archival 4:3/16:9 NARA/DoD footage plate | Public domain | 2026-12-16 |
+| PL-408 | `plates/PL-408_vf06-m113field-16x9.mp4` | Archival 4:3/16:9 NARA/DoD footage plate | Public domain | 2026-12-16 |
+| PL-409 | `plates/PL-409_vf10-lvtp-16x9.mp4` | Archival 4:3/16:9 NARA/DoD footage plate | Public domain | 2026-12-16 |
+| PL-410 | `plates/PL-410_vf08-sheridan-16x9.mp4` | Archival 4:3/16:9 NARA/DoD footage plate | Public domain | 2026-12-16 |
+| PL-301 | `plates/PL-301_title-ontos.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-302 | `plates/PL-302_va10-ontos-16x9.jpg` | EP-06 Long EP-03-themed exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-16 |
+| PL-303 | `plates/PL-303_ontos-callout.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-304 | `plates/PL-304_three-forces-16x9.jpg` | EP-06 Long EP-03-themed exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-16 |
+| PL-305 | `plates/PL-305_macov-survey.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-306 | `plates/PL-306_va01-patton-16x9.jpg` | EP-06 Long EP-03-themed exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-16 |
+| PL-307 | `plates/PL-307_m41-arvn-16x9.jpg` | EP-06 Long EP-03-themed exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-16 |
+| PL-308 | `plates/PL-308_va08-captured-m41-16x9.jpg` | EP-06 Long EP-03-themed exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-16 |
+| PL-309 | `plates/PL-309_202-timeline.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-310 | `plates/PL-310_va15-t54-museum-16x9.jpg` | EP-06 Long EP-03-themed exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-16 |
+| PL-311 | `plates/PL-311_va03-acav-16x9.jpg` | EP-06 Long EP-03-themed exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-16 |
+| PL-312 | `plates/PL-312_va19-pt76-tracks-16x9.jpg` | EP-06 Long EP-03-themed exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-16 |
+| PL-313 | `plates/PL-313_le-xuan-kien.png` | EP-06 Long EP-03-themed exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-16 |
+| PL-314 | `plates/PL-314_m114-vs-m113-16x9.jpg` | EP-06 Long EP-03-themed exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-16 |
+| PL-315 | `plates/PL-315_va12-barrels-16x9.jpg` | EP-06 Long EP-03-themed exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-16 |
+| PL-316 | `plates/PL-316_va11-hue-16x9.jpg` | EP-06 Long EP-03-themed exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-16 |
+| PL-317 | `plates/PL-317_va14-lvtp5-roof-16x9.jpg` | EP-06 Long EP-03-themed exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-16 |
+| PL-318 | `plates/PL-318_va16-sheridan-jungle-16x9.jpg` | EP-06 Long EP-03-themed exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-16 |
+| PL-319 | `plates/PL-319_va17-sheridan-color-16x9.jpg` | EP-06 Long EP-03-themed exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-16 |
+| PL-320 | `plates/PL-320_cia-l4878-pt76-16x9.jpg` | EP-06 Long EP-03-themed exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-16 |
+| PL-321 | `plates/PL-321_va18-benhet-16x9.jpg` | EP-06 Long EP-03-themed exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-16 |
+| PL-322 | `plates/PL-322_btr50-k63-16x9.jpg` | EP-06 Long EP-03-themed exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-16 |
+| PL-323 | `plates/PL-323_quangtri-1972-16x9.jpg` | EP-06 Long EP-03-themed exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-16 |
+| PL-324 | `plates/PL-324_va21-t54-848-16x9.jpg` | EP-06 Long EP-03-themed exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-16 |
+| PL-325 | `plates/PL-325_va05-m88-16x9.jpg` | EP-06 Long EP-03-themed exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-16 |
+| PL-326 | `plates/PL-326_okinawa-26acres-16x9.jpg` | EP-06 Long EP-03-themed exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-16 |
+| PL-327 | `plates/PL-327_va23-mud-wash-16x9.jpg` | EP-06 Long EP-03-themed exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-16 |
+| PL-328 | `plates/PL-328_closing-museum-16x9.jpg` | EP-06 Long EP-03-themed exhibition/editorial plate | Cleared PD / CC BY / CC BY-SA (EP-06 MANIFEST) | 2026-12-16 |
+| PL-329 | `plates/PL-329_selected-sources-16x9.jpg` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-330 | `plates/PL-330_endscreen-16x9.jpg` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-331 | `plates/PL-331_arvn20-hdr.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-332 | `plates/PL-332_terrain-1967-badge.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-333 | `plates/PL-333_readiness-90-badge.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-334 | `plates/PL-334_lvtp-1962-badge.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-335 | `plates/PL-335_benhet-hdr.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-336 | `plates/PL-336_benhai-map-hdr.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-337 | `plates/PL-337_t54-848-hdr.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-338 | `plates/PL-334b_sheridan-train-badge.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-339 | `plates/PL-304b_episode-title-16x9.jpg` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-340 | `plates/PL-339a_s03-vf01-badge.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-341 | `plates/PL-339b_s05-vf03-badge.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-342 | `plates/PL-339c_s07-vf05-badge.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-343 | `plates/PL-339d_s13-vf04-badge.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-344 | `plates/PL-339e_langvei-map-hdr.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-345 | `plates/PL-345_s04a-text-ov.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-346 | `plates/PL-346_s04b-title-ov.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-347 | `plates/PL-347_s10-badge.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-348 | `plates/PL-348_s12-badge.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-349 | `plates/PL-349_s19-badge.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-350 | `plates/PL-350_s20-badge.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-351 | `plates/PL-351_s22-badge.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-352 | `plates/PL-352_s24-badge.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-353 | `plates/PL-353_s26-cia-ov.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-354 | `plates/PL-354_s09-ov.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-355 | `plates/PL-355_s14-ov.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-356 | `plates/PL-356_s18-ov.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-357 | `plates/PL-357_s28-ov.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-358 | `plates/PL-358_s30-ov.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-359 | `plates/PL-359_s32a-ov.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-360 | `plates/PL-360_s32b-ov.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-361 | `plates/PL-361_s33-ov.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-362 | `plates/PL-362_s34-sources-ov.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-363 | `plates/PL-363_s35-endscreen-ov.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
 | VO-01 | `../../assets/audio/T01_narrator_b01_01.mp3` | ElevenLabs Chuck Miller eleven_v4 | In-house | 2026-12-15 |
 | VO-02 | `../../assets/audio/T02_narrator_b01_02.mp3` | ElevenLabs Chuck Miller eleven_v4 | In-house | 2026-12-15 |
 | VO-03 | `../../assets/audio/T03_narrator_b01_03.mp3` | ElevenLabs Chuck Miller eleven_v4 | In-house | 2026-12-15 |

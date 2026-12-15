@@ -12,20 +12,21 @@
 | VA-23 | `../../assets/images/VA-23_m48a3-hosed-down-mud-vietnam.jpg` | NARA / U.S. Army | Public domain | 2026-12-15 |
 | VF-05 | `../../assets/clips/VF-05_27007_m48-jungle-1966.mp4` | U.S. Army / DoD PIN 27007 (1966) | Public domain | 2026-12-15 |
 | VF-11 | `../../assets/clips/VF-11_28715_m50-ontos-field.mp4` | U.S. DoD / NARA ARC 28715 (1962 Demo) | Public domain | 2026-12-15 |
-| PL-401 | `plates/PL-401_vf11-vertical.mp4` | VF-11 DAR 4:3 framed over dark Obsidian blur | Public domain | 2026-12-15 |
-| PL-402 | `plates/PL-402_vf05-vertical.mp4` | VF-05 DAR 4:3 framed over dark Obsidian blur | Public domain | 2026-12-15 |
-| PL-501 | `plates/PL-501_va10-vertical.jpg` | VA-10 M50 Ontos Vietnam 1967 plate | Public domain | 2026-12-15 |
-| PL-502 | `plates/PL-502_ontos-hdr.png` | Transparent editorial typography header | In-house | 2026-12-15 |
-| PL-503 | `plates/PL-503_va12-barrels-v.jpg` | VA-12 cropped away museum placard | CC BY-SA 4.0 | 2026-12-15 |
-| PL-504 | `plates/PL-504_six-guns-label.png` | Transparent editorial typography for 6 barrels | In-house | 2026-12-15 |
-| PL-505 | `plates/PL-505_paradox-strip.png` | Transparent editorial typography for paradox | In-house | 2026-12-15 |
-| PL-506 | `plates/PL-506_reduction-v.jpg` | Editorial reduction graphic + dimmed VA-10 | In-house / PD | 2026-12-15 |
-| PL-507 | `plates/PL-507_va11-hue-v.jpg` | VA-11 cropped clean of borders and punch holes | CC BY 2.0 | 2026-12-15 |
-| PL-508 | `plates/PL-508_va11-masonry-v.jpg` | VA-11 tight masonry street crop | CC BY 2.0 | 2026-12-15 |
-| PL-512 | `plates/PL-512_hughes-caption.png` | Transparent attribution Col. Stanley Hughes | In-house | 2026-12-15 |
-| PL-509 | `plates/PL-509_va12-reflection-v.jpg` | VA-12 museum reflection plate | CC BY-SA 4.0 | 2026-12-15 |
-| PL-510 | `plates/PL-510_funnel-armor-v.jpg` | Cleared armor collage VA-23, VA-03, VA-15 (T-54) | Cleared PD / CC BY-SA 4.0 | 2026-12-15 |
-| PL-511 | `plates/PL-511_hue-map-overlay.png` | Transparent editorial header for Hue map | In-house | 2026-12-15 |
+| PL-401 | `plates/PL-401_vf11-vertical.mp4` | VF-11 full 1080px Obsidian-feathered plate | Public domain | 2026-12-16 |
+| PL-402 | `plates/PL-402_vf05-vertical.mp4` | VF-05 full 1080px Obsidian-feathered plate | Public domain | 2026-12-16 |
+| PL-501 | `plates/PL-501_va10-vertical.jpg` | VA-10 full 1080px plate | Public domain | 2026-12-16 |
+| PL-502 | `plates/PL-502_ontos-hdr.png` | Progressive M50 Ontos rim title overlay | In-house | 2026-12-16 |
+| PL-513 | `plates/PL-502a_s01-chrome.png` | S01 unified opening chrome & badge | Public domain | 2026-12-16 |
+| PL-503 | `plates/PL-503_va12-barrels-v.jpg` | VA-12 full 1080px Obsidian plate | CC BY-SA 4.0 | 2026-12-16 |
+| PL-504 | `plates/PL-504_six-guns-label.png` | Transparent typography Six 106mm Rifles | In-house | 2026-12-16 |
+| PL-505 | `plates/PL-505_paradox-strip.png` | Transparent badge & paradox overlay | In-house | 2026-12-16 |
+| PL-506 | `plates/PL-506_reduction-v.jpg` | Borderless reduction editorial over VA-10 | In-house / PD | 2026-12-16 |
+| PL-507 | `plates/PL-507_va11-hue-v.jpg` | VA-11 full 1080px Obsidian Hue plate | CC BY 2.0 | 2026-12-16 |
+| PL-508 | `plates/PL-508_va11-masonry-v.jpg` | VA-11 full 1080px masonry crop | CC BY 2.0 | 2026-12-16 |
+| PL-512 | `plates/PL-512_hughes-caption.png` | Transparent attribution Col. Stanley Hughes | In-house | 2026-12-16 |
+| PL-509 | `plates/PL-509_va12-reflection-v.jpg` | VA-12 full 1080px closing reflection plate | CC BY-SA 4.0 | 2026-12-16 |
+| PL-510 | `plates/PL-510_funnel-armor-v.jpg` | Cleared armor funnel end card | Cleared PD / CC BY-SA 4.0 | 2026-12-16 |
+| PL-511 | `plates/PL-511_hue-map-overlay.png` | Dark Obsidian Hue map header overlay | In-house | 2026-12-16 |
 | VO-01 | `../../assets/audio/T01_narrator_stand_out.mp3` | ElevenLabs Chuck Miller eleven_v4 | In-house | 2026-12-15 |
 | VO-02 | `../../assets/audio/T02_narrator_m50_ontos.mp3` | ElevenLabs Chuck Miller eleven_v4 | In-house | 2026-12-15 |
 | VO-03 | `../../assets/audio/T03_narrator_antitank_role.mp3` | ElevenLabs Chuck Miller eleven_v4 | In-house | 2026-12-15 |

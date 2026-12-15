@@ -4,13 +4,13 @@
 <!-- REQUIRED: STORYBOARD_METADATA, SOURCE_POLICY, STORYBOARD_SCENE_TABLE, TIMELINE_AUDIT -->
 - **Video:** The Tanks and Armored Vehicles of the Vietnam War — Funnel Short (`tanks-and-armored-vehicles-of-vietnam-war`)
 - **Định dạng:** Bản ngắn `9:16` (`1080×1920`, `30 fps` · Dự án `vidkit`: [`produce/VP-041_en/`](../../produce/VP-041_en/))
-- **Hồ sơ Phong cách & Tham chiếu Kênh:** [`03_STYLE_GUIDE.md`](../../../../rules/03_STYLE_GUIDE.md) (*Obsidian `#0F1216` & Battlefield Bronze `#D6A84E / #F2EFE6 / #C46C4A`*, anti-container `D-217`, linh hoạt scrim `SRC-633`) & [`Channel/Best-Practice-Visuals/README.md`](../../../../Channel/Best-Practice-Visuals/README.md) (`BP-01..BP-05`).
+- **Hồ sơ Phong cách & Tham chiếu Kênh:** [`03_STYLE_GUIDE.md`](../../../../rules/03_STYLE_GUIDE.md) (*Obsidian `#0E1217` / `#0F1216`, Ivory `#F4F1EA`, Bronze `#D4A34E`, Coral `#D94B34`*, chuẩn `Subject First` `1080 px` tràn ngang không `side-blur` theo `EP-03` `BP-05..07`, [D-217](../../../../../../Decisions/D-217_amn13-dark-cinematic-baseline-and-anti-container-principles.md)) & [`Channel/Best-Practice-Visuals/README.md`](../../../../Channel/Best-Practice-Visuals/README.md) (`BP-01..BP-07`).
 - **Tài liệu nguồn đồng bộ:**
   - Script & Audio (`QG-5`): [`05_SCRIPT.md`](05_SCRIPT.md) (`v1.0`, `112` đơn vị đọc) & [`05b_VOICE_PRODUCTION.md`](05b_VOICE_PRODUCTION.md) (`12/12` take thật `Chuck Miller · eleven_v4` đo được **`47.28 s`**)
   - Kho tư liệu (`QG-2b`): [`assets/MANIFEST.md`](../../assets/MANIFEST.md) (`100%` ảnh `PD / CC BY / CC BY-SA`, `100%` footage `CC0 / PD`)
   - Blueprint đã khóa (`HG-1`): [`short/03_DIRECTOR_BLUEPRINT.md`](../03_DIRECTOR_BLUEPRINT.md) (`v1.1`)
-- **Ngày lập:** 2026-12-15
-- **Trạng thái:** 🟢 Pass (QG-6 · Đã kiểm `video-timeline`, `video-build --lint-only`, `video-sound` & `11/11` khung `preview/` trên `VP-041_en`)
+- **Ngày cập nhật:** 2026-12-16 (`v1.2`: đồng bộ *timeline theme* `#0E1217` không *side-blur*, ảnh/clip tràn ngang `1080 px` & hợp nhất `S01` thành 1 màn hình mở đầu liên tục `0.00–7.10 s` kiểu `EP-03`)
+- **Trạng thái:** 🟢 Pass (QG-6 · Đã dựng lại `VP-041_en` `--quality preview` `DL-1..3 PASS` và kiểm mắt `1080×1920` sạch `0` lỗi)
 
 ---
 
@@ -18,8 +18,8 @@
 
 | Chiều thiết kế | Quy tắc bắt buộc cho `EP-06` Funnel Short (`VP-041_en`) |
 | :--- | :--- |
-| **Vào thẳng 3 giây đầu (`S01`)** | Không intro logo. Mở bằng `0.60 s` hình chuyển động trước trên `VF-11` (`M50 Ontos` lăn xích `1962 Demo`, giữ nguyên **`DAR 4:3`** trong khung `1040×780 px` trên nền tối mờ `#0F1216`) kèm tiêu đề thoáng không hộp `MEET THE M50 ONTOS` ở `y = 265–382 px` (cách sạch mép ảnh). |
-| **Tỷ lệ khung hình gốc (`DAR 4:3` & Crop sạch)** | `VF-11` và `VF-05` (`720×480 DAR 4:3`) được đóng khung đúng tỷ lệ `4:3` (`PL-401`, `PL-402`) — tuyệt đối không kéo giãn. `VA-11` (`Hue 1968`) được crop bỏ sạch toàn bộ viền trắng + hai lỗ đục bìa mép phải (`crop_norm=[0.04, 0.05, 0.885, 0.945]`). `VA-12` (`2023 Museum Ref.`) được crop bỏ bảng chữ bảo tàng bên trái (`x >= 0.17–0.20`). |
+| **Vào thẳng 1 màn hình mở đầu (`S01` `0:00–7.10s`)** | Hợp nhất cụm mở đầu thành **1 master screen liên tục** kiểu `EP-03` (`S01`: `VF-11` tràn **ngang `1080 px` hòa đen `#0E1217`** không có viền xám mờ, mở `ARCHIVAL FILM` pill `y=232 px` và lộ dần tiêu đề `M50 Ontos` lúc `3.55 s` ngay trên rìa tối dưới clip). |
+| **Tỷ lệ `DAR 4:3` & Tràn ngang `1080 px` (`0` Side-Blur)** | Mọi clip & ảnh ngang (`VF-11`, `VF-05`, `VA-12`, `VA-11`, `VA-23/15`) trải **trọn `1080 px` bề ngang** với chuyển tối mềm đỉnh/đáy hòa thẳng vào `#0E1217` (**bỏ 100% khung hộp & nền mờ xám**), giữ nguyên hình dáng nòng và cắt sạch viền quét phim `3%`. |
 | **Bản đồ `T4` tuân thủ `D-147`** | `S06` dùng `FX-08 map-journey` chế độ `look: "dark"`, `border_policy: "dashed"`, định vị `Hue (Feb 1968)` cùng `Hanoi`, `Saigon` và hiển thị đầy đủ **`Hoàng Sa (Paracel)`** (`112.0, 16.5`) & **`Trường Sa (Spratly)`** (`114.5, 10.2`) với `subtitle_top: 0.68`. |
 | **Ranh giới `[NO-HUMOR ZONE]`** | Ngắt dứt khoát tông hài nhẹ bằng `1.05 s` lặng lời + nhịp chuyển bản đồ `Hue` tại `S06` (`24.90–25.95 s`), kéo dài liên tục hết `S07..S09` (*Hue `1968` & thương vong kíp xe*). Tuyệt đối không dùng `"The Thing"` (`U-02`) hay `"tiny tank"`. |
 | **An toàn UI Shorts & Reels (`D-088`)** | Vùng chữ đồ họa giữ trong `x: 72–918 px`, `y: 230–1382 px`. Nhãn nguồn `FX-19` cố định ở `y: 0.123` (`236 px`, `panel: false`, `edge: 0.0`). Ở `S11` (`53.00–58.80 s`), toàn bộ `bottom >= 28%` (`y > 1382`) & `right >= 15%` (`x > 918`) để sạch cho nút `Related Video` trỏ về bản dài. |

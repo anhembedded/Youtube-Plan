@@ -1,5 +1,6 @@
 {
   "schema": "timeline/1",
+  "comment": "EP-06 Short 9:16 (VP-041_en) rebuilt on EP-03 Dark Cinematic Theme (#0E1217, 1080px horizontal Obsidian feather, unified S01 opening master frame).",
   "pictures": {
     "PL-501": {
       "file": "plates/PL-501_va10-vertical.jpg",
@@ -14,6 +15,9 @@
     },
     "PL-502": {
       "file": "plates/PL-502_ontos-hdr.png"
+    },
+    "PL-513": {
+      "file": "plates/PL-502a_s01-chrome.png"
     },
     "PL-503": {
       "file": "plates/PL-503_va12-barrels-v.jpg",
@@ -94,12 +98,19 @@
         {
           "id": "S01",
           "start": 0.0,
-          "end": 3.6,
+          "end": 7.1,
           "layer": {
             "fx": "footage-clip",
             "clip": "PL-401",
             "from": 0.0,
             "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
             "fade": [
               0.15,
               0.15
@@ -107,39 +118,18 @@
           }
         },
         {
-          "id": "S02",
-          "start": 3.6,
-          "end": 7.1,
-          "picture": "PL-501",
-          "transition": {
-            "fx": "crossfade",
-            "seconds": 0.25
-          },
-          "frame": {
-            "zoom": 1.0,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.07,
-            "anchor": "center"
-          }
-        },
-        {
           "id": "S03",
           "start": 7.1,
           "end": 12.1,
-          "picture": "PL-503",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-503",
+            "dz": 0.02,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.3
-          },
-          "frame": {
-            "zoom": 1.05,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.0,
-            "anchor": "center"
           }
         },
         {
@@ -155,6 +145,13 @@
             "clip": "PL-402",
             "from": 0.0,
             "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
             "fade": [
               0.15,
               0.15
@@ -165,18 +162,15 @@
           "id": "S05",
           "start": 18.2,
           "end": 24.9,
-          "picture": "PL-506",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-506",
+            "dz": 0.03,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.3
-          },
-          "frame": {
-            "zoom": 1.0,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.04,
-            "anchor": "center"
           }
         },
         {
@@ -282,90 +276,75 @@
           "id": "S07",
           "start": 30.8,
           "end": 36.8,
-          "picture": "PL-507",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-507",
+            "dz": 0.04,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.4
-          },
-          "frame": {
-            "zoom": 1.0,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.05,
-            "anchor": "right"
           }
         },
         {
           "id": "S08",
           "start": 36.8,
           "end": 42.3,
-          "picture": "PL-508",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-508",
+            "dz": 0.04,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.35
-          },
-          "frame": {
-            "zoom": 1.0,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.04,
-            "anchor": "center"
           }
         },
         {
           "id": "S09",
           "start": 42.3,
           "end": 48.0,
-          "picture": "PL-507",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-507",
+            "dz": 0.02,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.4
-          },
-          "frame": {
-            "zoom": 1.05,
-            "anchor": "right"
-          },
-          "move": {
-            "zoom": 1.0,
-            "anchor": "center"
           }
         },
         {
           "id": "S10",
           "start": 48.0,
           "end": 53.0,
-          "picture": "PL-509",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-509",
+            "dz": 0.03,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.45
-          },
-          "frame": {
-            "zoom": 1.0,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.04,
-            "anchor": "center"
           }
         },
         {
           "id": "S11",
           "start": 53.0,
           "end": 58.8,
-          "picture": "PL-510",
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-510",
+            "dz": 0.02,
+            "source": "none"
+          },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.35
-          },
-          "frame": {
-            "zoom": 1.03,
-            "anchor": "center"
-          },
-          "move": {
-            "zoom": 1.0,
-            "anchor": "center"
           }
         }
       ]
@@ -375,21 +354,20 @@
       "kind": "overlay",
       "clips": [
         {
-          "id": "hdr-s01",
+          "id": "hdr-s01-c",
           "start": 0.0,
-          "end": 3.6,
+          "end": 7.1,
           "layer": {
             "fx": "micro-push",
-            "picture": "PL-502",
+            "picture": "PL-513",
             "dz": 0.0,
             "transparent": true,
-            "source": "backdrop",
-            "enter": "fade"
+            "source": "backdrop"
           }
         },
         {
-          "id": "hdr-s02",
-          "start": 3.6,
+          "id": "hdr-s01-t",
+          "start": 3.55,
           "end": 7.1,
           "layer": {
             "fx": "micro-push",
@@ -450,182 +428,6 @@
             "transparent": true,
             "source": "backdrop",
             "enter": "fade"
-          }
-        },
-        {
-          "id": "src-S01",
-          "start": 0.0,
-          "end": 3.6,
-          "layer": {
-            "fx": "source-tag",
-            "category": "record",
-            "badge": "",
-            "text": "Footage: U.S. DoD / NARA 1962 Demo (ARC 28715 · PD)",
-            "x": 0.067,
-            "y": 0.123,
-            "size": 42,
-            "edge": 0.0,
-            "panel": false
-          }
-        },
-        {
-          "id": "src-S02",
-          "start": 3.6,
-          "end": 7.1,
-          "layer": {
-            "fx": "source-tag",
-            "category": "photo",
-            "badge": "",
-            "text": "Photo: USMC Archive · Vietnam 1967 (PD)",
-            "x": 0.067,
-            "y": 0.123,
-            "size": 42,
-            "edge": 0.0,
-            "panel": false
-          }
-        },
-        {
-          "id": "src-S03",
-          "start": 7.1,
-          "end": 12.1,
-          "layer": {
-            "fx": "source-tag",
-            "category": "photo",
-            "badge": "",
-            "text": "Photo: J. Schierbecker, 2023 Museum Ref. (CC BY-SA 4.0)",
-            "x": 0.067,
-            "y": 0.123,
-            "size": 42,
-            "edge": 0.0,
-            "panel": false
-          }
-        },
-        {
-          "id": "src-S04",
-          "start": 12.1,
-          "end": 18.2,
-          "layer": {
-            "fx": "source-tag",
-            "category": "record",
-            "badge": "",
-            "text": "Footage: U.S. Army / DoD 1966 (PIN 27007 · PD)",
-            "x": 0.067,
-            "y": 0.123,
-            "size": 42,
-            "edge": 0.0,
-            "panel": false
-          }
-        },
-        {
-          "id": "src-S05",
-          "start": 18.2,
-          "end": 24.9,
-          "layer": {
-            "fx": "source-tag",
-            "category": "record",
-            "badge": "",
-            "text": "Source: USMC History 1967 & USMC Archive (PD)",
-            "x": 0.067,
-            "y": 0.123,
-            "size": 42,
-            "edge": 0.0,
-            "panel": false
-          }
-        },
-        {
-          "id": "src-S06",
-          "start": 24.9,
-          "end": 30.8,
-          "layer": {
-            "fx": "source-tag",
-            "category": "record",
-            "badge": "",
-            "text": "Map: Natural Earth · Historical Orientation",
-            "x": 0.067,
-            "y": 0.11,
-            "size": 42,
-            "edge": 0.0,
-            "panel": false
-          }
-        },
-        {
-          "id": "src-S07",
-          "start": 30.8,
-          "end": 36.8,
-          "layer": {
-            "fx": "source-tag",
-            "category": "photo",
-            "badge": "",
-            "text": "Photo: USMC Archives, Hue Feb 1968 (CC BY 2.0)",
-            "x": 0.067,
-            "y": 0.123,
-            "size": 42,
-            "edge": 0.0,
-            "panel": false
-          }
-        },
-        {
-          "id": "src-S08",
-          "start": 36.8,
-          "end": 42.3,
-          "layer": {
-            "fx": "source-tag",
-            "category": "photo",
-            "badge": "",
-            "text": "Photo: USMC Archives (CC BY 2.0) · Text: USMC History",
-            "x": 0.067,
-            "y": 0.123,
-            "size": 42,
-            "edge": 0.0,
-            "panel": false
-          }
-        },
-        {
-          "id": "src-S09",
-          "start": 42.3,
-          "end": 48.0,
-          "layer": {
-            "fx": "source-tag",
-            "category": "photo",
-            "badge": "",
-            "text": "Photo: USMC Archives, Hue Feb 1968 (CC BY 2.0)",
-            "x": 0.067,
-            "y": 0.123,
-            "size": 42,
-            "edge": 0.0,
-            "panel": false
-          }
-        },
-        {
-          "id": "src-S10",
-          "start": 48.0,
-          "end": 53.0,
-          "layer": {
-            "fx": "source-tag",
-            "category": "photo",
-            "badge": "",
-            "text": "Photo: J. Schierbecker, 2023 Museum Ref. (CC BY-SA 4.0)",
-            "x": 0.067,
-            "y": 0.123,
-            "size": 42,
-            "edge": 0.0,
-            "panel": false
-          }
-        },
-        {
-          "id": "src-S11",
-          "start": 53.0,
-          "end": 58.8,
-          "layer": {
-            "fx": "source-tag",
-            "category": "photo",
-            "badge": "",
-            "text": "Credits: U.S. Army / NARA (PD), Z3144228 (CC BY-SA 4.0)",
-            "x": 0.067,
-            "y": 0.123,
-            "size": 42,
-            "edge": 0.0,
-            "panel": false
           }
         }
       ]
