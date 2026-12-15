@@ -25,6 +25,8 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [PRO-015](proposal/PRO-015.md) | Kiến trúc Tập Dài Hoàn chỉnh 8 Phần cho `AMN-15`, Shared Presentation Design System & Bộ Template `TPL-01..TPL-08` (`v2.0`) | ✅ Accepted ([D-214](../Docs/Decisions/D-214_accept-pro014-to-pro017-amn15-complete-pilot01-ecosystem.md)) → [EPIC-042](epics/EPIC-042_amn15-complete-pilot01-ecosystem/README.md) | 2026-12-05 |
 | [PRO-016](proposal/PRO-016.md) | Hệ thống Sổ tay Học tập Đồng hành (*Companion Learning Booklet System — The Corner Notebook*, `BK-01..06`, chung `episode-learning.json`, GitHub Pages miễn phí) | ✅ Accepted ([D-214](../Docs/Decisions/D-214_accept-pro014-to-pro017-amn15-complete-pilot01-ecosystem.md)) → [EPIC-042](epics/EPIC-042_amn15-complete-pilot01-ecosystem/README.md) | 2026-12-05 |
 | [PRO-017](proposal/PRO-017.md) | Video Đồng hành Nghe Thụ động (*Passive Listening Companion*, `~2–3m`, `Mode B Sprite Dialogue`, `1` template `PL-01`, chung `episode-learning.json`) | ✅ Accepted ([D-214](../Docs/Decisions/D-214_accept-pro014-to-pro017-amn15-complete-pilot01-ecosystem.md)) → [EPIC-042](epics/EPIC-042_amn15-complete-pilot01-ecosystem/README.md) | 2026-12-05 |
+| [PRO-022](proposal/PRO-022.md) | Ngách cổ tích và thần thoại thế giới kể lại bằng tiếng Việt (AMN-16), Discover mỏng | ✅ Accepted → [EPIC-048](epics/EPIC-048_discover-world-tales-vietnamese/README.md) ([D-220](../Docs/Decisions/D-220_accept-pro022-amn16-world-tales-vietnamese.md)) | 2026-12-15 |
+| [PRO-023](proposal/PRO-023.md) | Rút gọn các điểm owner phải duyệt mỗi video về ba | ✅ Accepted một phần ([D-227](../Docs/Decisions/D-227_accept-pro023-three-approval-points.md)) → [EPIC-050](epics/EPIC-050_video-process-fewer-approvals/README.md) | 2026-12-15 |
 
 ## Epics
 
@@ -75,6 +77,9 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [EPIC-043](epics/EPIC-043_amn15-opening-directors-cut/README.md) | AMN-15: một video Opening Director’s Cut `S00–S03` có tiếng để Owner duyệt hướng | 🟡 In progress (`1/3`) | 043A Done: animatic và prompt; 043B chờ hình/âm |
 | [EPIC-044](epics/EPIC-044_vidkit-comic-transition-fx/README.md) | Vidkit dynamic comic và chuyển cảnh theo hành động cho Pilot 01 | 🟡 In progress (5/6) | 044F có candidate và A/B, chờ Owner xem |
 | [EPIC-045](epics/EPIC-045_amn13-ep01-post-mortem-rules-and-vidkit-fixes/README.md) | Hậu kiểm `AMN-13 EP-01`: chuẩn hóa rule chính tả `.srt` & plate `FX-01`, sửa closure pickling `vidkit`, cập nhật `check_docs` & lưu mẫu `Best-Practice-Visuals` | 🟡 In progress (`1/4` · `C` xong; `A, D Ready`; `B Blocked` chờ `EP-01 HG-3`) | Chờ Owner làm sau (`EPIC-045A/C/D` Ready) |
+| [EPIC-049](epics/EPIC-049_derisk-world-tales-vietnamese/README.md) | De-risk hẹp AMN-16: video thử SL-01, đo KPI, RPM, nhãn trẻ em | 🟡 In progress (2/3) | 049A, 049B xong; 049C chờ quyết định giọng, nhạc, chữ |
+| [EPIC-050](epics/EPIC-050_video-process-fewer-approvals/README.md) | Kiểm tự động của vidkit để mỗi video chỉ còn ba điểm owner duyệt (PRO-023) | 🔵 Backlog (0/4) | 050A đến 050D còn là bản nháp, chờ chốt phạm vi từng việc |
+| [EPIC-048](epics/EPIC-048_discover-world-tales-vietnamese/README.md) | Discover ngách AMN-16: cổ tích và thần thoại thế giới kể bằng tiếng Việt | 🟡 In progress (2/2 task) | Discover xong; Gate 2 PASS (D-223), De-risk hẹp |
 
 ## Standalone tasks
 
