@@ -32,7 +32,7 @@ gantt
 | [EPIC-050A](completed/EPIC-050A_preflight-picture-checks.md) | Kiểm hình trước khi dựng | `main` | 🟡 | ✅ Done (2026-12-15) | — |
 | [EPIC-050B](completed/EPIC-050B_voice-leading-artifact-trim.md) | Cắt tiếng ngân đầu câu | `main` | 🟡 | ✅ Done (2026-12-15) | — |
 | [EPIC-050C](completed/EPIC-050C_output-file-lock-check.md) | Báo tệp xuất bị khóa | `main` | 🟢 | ✅ Done (2026-12-15) | — |
-| [EPIC-050D](incomplete/EPIC-050D_generate-voice-lines-publish-pack-image-plan.md) | Tự sinh danh sách câu thoại, Publish-Pack, kế hoạch ảnh | `main` | 🟡 | 🔵 Draft | — |
+| [EPIC-050D](incomplete/EPIC-050D_generate-voice-lines-publish-pack-image-plan.md) | Tự sinh danh sách câu thoại, Publish-Pack, kế hoạch ảnh | `main` | 🟡 | 🟡 In progress | — |
 
 ---
 

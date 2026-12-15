@@ -30,7 +30,7 @@
 | [EPIC-050A](completed/EPIC-050A_preflight-picture-checks.md) | Kiểm trước khi dựng: hình trùng, hình thiếu, hình chưa đăng ký, thiếu chú thích hình AI (`Execution` · `Medium`) | `D-227` | 🟡 | ✅ Done (2026-12-15) |
 | [EPIC-050B](completed/EPIC-050B_voice-leading-artifact-trim.md) | Phát hiện và cắt tiếng ngân đầu câu của tệp giọng (`Execution` · `Medium`) | `D-227` | 🟡 | ✅ Done (2026-12-15) |
 | [EPIC-050C](completed/EPIC-050C_output-file-lock-check.md) | Báo sớm khi tệp xuất đang bị chương trình khác mở (`Execution` · `Low`) | `D-227` | 🟢 | ✅ Done (2026-12-15) |
-| [EPIC-050D](incomplete/EPIC-050D_generate-voice-lines-publish-pack-image-plan.md) | Tự sinh danh sách câu thoại, khung Publish-Pack và kế hoạch số tờ ảnh từ kịch bản (`Design` rồi `Execution` · `Medium`) | `D-227` | 🟡 | 🔵 Draft |
+| [EPIC-050D](incomplete/EPIC-050D_generate-voice-lines-publish-pack-image-plan.md) | Tự sinh danh sách câu thoại, khung Publish-Pack và kế hoạch số tờ ảnh từ kịch bản (`Design` rồi `Execution` · `Medium`) | `D-227` | 🟡 | 🟡 In progress |
 
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |
