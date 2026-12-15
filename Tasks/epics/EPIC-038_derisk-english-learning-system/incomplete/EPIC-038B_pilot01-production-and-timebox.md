@@ -77,7 +77,7 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 
 ## Resume
 
-- **2026-12-15 · Short 9:16.** Owner duyệt bản nghe sáu take, QG-5 PASS. [Storyboard v1.2](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/short/06_VISUAL_STORYBOARD.md) có tám khung bố cục và animatic 28s. QG-6 còn REVISE. Tiếp theo kiểm reveal ở 22s, chốt master và reaction theo góc nhìn cuộc gọi, khóa nguồn Foley rồi chạy QG-6 và phản biện QG-7.
+- **2026-12-15 · Short 9:16.** QG-5 PASS. [Storyboard v1.3](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/short/06_VISUAL_STORYBOARD.md) có animatic 28s với khung Cap, hai trạng thái lịch và nguồn tiếng báo đã kiểm. QG-6 REVISE. [Bộ prompt artwork](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/short/en/ARTWORK_BRIEF.md) đã sẵn sàng. Chờ ảnh mới để so camera, reveal và độ đọc trên điện thoại rồi kiểm lại QG-6 trước QG-7.
 
 - **2026-12-15 · ZUP-01 v2.0.** [Hồ sơ thử mỹ thuật](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/zup01-v2-trial/README.md) đã được Owner duyệt về định hướng. Ở lượt sửa mỹ thuật, ưu tiên đối chiếu café, street và gallery ban ngày, rồi sửa plate có bằng chứng lệch màu hoặc lệch continuity. Các yêu cầu QG hiện hành tiếp tục áp dụng.
 
