@@ -39,7 +39,7 @@ Documentary oil painting, realistic, muted earthy palette, low warm light, paint
 ```
 
 ## 5. Owner làm gì
-1. Chọn công cụ vẽ và xác nhận điều khoản dùng hình cho video đăng công khai (Tier quyết định của owner; xem D-226).
+1. Chọn công cụ tạo ảnh bên ngoài (Claude Code không tạo được ảnh chân thực, đã vẽ thử bằng mã và loại) và xác nhận điều khoản dùng hình cho video đăng công khai ([D-226](../../../../Decisions/D-226_amn16-aladdin-video-ai-reenactment-images.md)).
 2. Tạo 8 hình, nghe lại từng hình theo §2; hình nào có chữ, mặt rõ, hay trông thiếu nhi thì tạo lại.
 3. Đặt tệp ở `images/` theo tên `IL-1.png` đến `IL-8.png`, báo công cụ và ngày tạo.
 4. Tôi ghi từng hình vào [S1 §7](S1_aladdin-hanna-diyab.md), sửa timeline, dựng lại và xuất khung cho owner duyệt.
