@@ -12,9 +12,9 @@
 
 ## At a glance — Tệp tải lên & Kiểm chứng kỹ thuật (`VP-045_en`)
 
-| Hạng mục | Tệp khóa (`eab6fffbd2ce`) | Thông số đo thực tế (`08_FINAL_QC.md`) |
+| Hạng mục | Tệp khóa (`b78d7370d5ee`) | Thông số đo thực tế (`08_FINAL_QC.md`) |
 | :--- | :--- | :--- |
-| **Video chuẩn (`.mkv`, ưu tiên tải YouTube `D-185`)** | [`the-helicopters-of-the-vietnam-war-explained.mkv`](../../../produce/VP-045_en/build/the-helicopters-of-the-vietnam-war-explained.mkv) | `1920×1080` (`16:9`), `30 fps`, `464.32 s` (`07:44`), `86.27 MiB` (`90,457,652` bytes), `sha256_12: eab6fffbd2ce`, `c2pa = 0`, `-14.6 LUFS / -1.1 dBTP` |
+| **Video chuẩn (`.mkv`, ưu tiên tải YouTube `D-185`)** | [`the-helicopters-of-the-vietnam-war-explained.mkv`](../../../produce/VP-045_en/build/the-helicopters-of-the-vietnam-war-explained.mkv) | `1920×1080` (`16:9`), `30 fps`, `464.321 s` (`07:44`), `78.93 MiB` (`82,762,887` bytes), `sha256_12: b78d7370d5ee`, `c2pa = 0`, `-14.6 LUFS / -1.1 dBTP` |
 | **Phụ đề mềm tích hợp + tệp `.srt` dự phòng** | [`the-helicopters-of-the-vietnam-war-explained.mkv`](../../../produce/VP-045_en/build/the-helicopters-of-the-vietnam-war-explained.mkv) & [`.srt`](../../../produce/VP-045_en/build/the-helicopters-of-the-vietnam-war-explained.srt) | Soft track `subrip eng default=1 forced=0` (`D-185`), `125` cues khớp tuyệt đối `00:00–07:28`, ảnh video sạch `0` chữ phụ đề đốt cứng |
 | **3 biến thể Thumbnail `16:9` (*Test & Compare*, `1920×1080`)** | [`thumbnail_1_fleet-shapes.jpg`](thumbnail_1_fleet-shapes.jpg) (ưu tiên -> [`thumbnail_16x9.jpg`](thumbnail_16x9.jpg)), [`thumbnail_2_skycrane-no-cabin.jpg`](thumbnail_2_skycrane-no-cabin.jpg), [`thumbnail_3_two-skies-chinook-mi6.jpg`](thumbnail_3_two-skies-chinook-mi6.jpg) | Bản sao đồng bộ tại [`../../../photo-set/`](../../../photo-set/); nền ảnh thật lịch sử (`PD-USGov` / `CC0` / `CC BY 2.0`), góc dưới phải thoáng cho nhãn `7:44` |
 | **Nền tảng mục tiêu (`D-012`, `D-046`)** | **YouTube Long-form (`Where They Stood`)** | Bản dài `16:9` đăng trực tiếp trên kênh YouTube chính thức; liên kết chéo với phễu Short `VP-044_short_en` |
