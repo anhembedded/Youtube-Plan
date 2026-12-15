@@ -1,0 +1,49 @@
+# EPIC-049 — Tracking
+
+- **Epic:** [README](README.md)
+- **Status:** 🔵 Backlog (2026-12-15)
+- **Target completion:** None — không có deadline ([Clarify §5.1](../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md), C4)
+- **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
+
+---
+
+## 1. Schedule (Gantt)
+
+```mermaid
+gantt
+    title EPIC-049 - De-risk AMN-16 World Tales Vietnamese
+    dateFormat  YYYY-MM-DD
+    axisFormat  %d/%m
+
+    section De-risk
+    D-223 Gate 2 PASS                     :done,    d1, 2026-12-15, 1d
+    EPIC-049A Nguon va quyen hinh         :         a, after d1, 2d
+    EPIC-049B Brief va kich ban           :         b, after a, 3d
+    EPIC-049C Dung dang va do             :         c, after b, 5d
+```
+
+---
+
+## 2. Task matrix
+
+| Id | Task | Branch / PR | Risk | Status | Target / Merged |
+| :--- | :--- | :--- | :-: | :--- | :--- |
+| [EPIC-049A](incomplete/EPIC-049A_sources-and-rights.md) | Bản số hóa và giấy phép hình | `main` | 🔴 | 🔵 Backlog | — |
+| [EPIC-049B](incomplete/EPIC-049B_pilot-brief-and-script.md) | Brief và kịch bản | `main` | 🟡 | 🔵 Backlog | — |
+| [EPIC-049C](incomplete/EPIC-049C_produce-and-measure.md) | Dựng, đăng, đo | `main` | 🔴 | 🔵 Backlog | — |
+
+---
+
+## 3. Log
+
+| Date | Item | Event and outcome |
+| :--- | :--- | :--- |
+| 2026-12-15 | Scaffold | Lập epic theo [D-223](../../../Docs/Decisions/D-223_amn16-gate2-pass-narrow-derisk-pause-amn8.md). |
+
+---
+
+## 4. Blockers and dependencies
+
+| Blocker or dependency | Tasks affected | Resolution / owner | Status |
+| :--- | :--- | :--- | :--- |
+| Duyệt của owner cho kênh, chi tiền, đăng và tư liệu bên thứ ba | `EPIC-049C` | Owner duyệt từng bước | 🟡 Open |
