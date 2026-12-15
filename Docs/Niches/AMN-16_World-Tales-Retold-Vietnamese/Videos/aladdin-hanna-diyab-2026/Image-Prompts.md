@@ -6,6 +6,8 @@
 | Dành cho | Owner dán vào công cụ tạo ảnh bên ngoài; nội dung dán viết bằng tiếng Anh |
 | Nối với | [Image-Brief](Image-Brief.md) (quy tắc và lý do), [D-226](../../../../Decisions/D-226_amn16-aladdin-video-ai-reenactment-images.md) |
 
+> Từ 2026-12-15 owner chọn tạo hình theo tờ ghép nhiều cảnh làm quy tắc chung: [Resources/Images](../../../../Resources/Images/README.md). Tệp này là lần thử đầu, từng hình một.
+
 ## Cách dùng
 1. Mở một cuộc trò chuyện mới trong công cụ. Dán **§1 (câu lệnh chung)** trước, chờ công cụ xác nhận đã hiểu.
 2. Dán lần lượt **§2** từng hình; mỗi lần một hình. Hình đầu tiên nên là `IL-3` (có nhân vật chính) để chốt trang phục, rồi dùng hình đó làm ảnh mẫu cho các hình có người (nếu công cụ cho đính ảnh tham chiếu).
