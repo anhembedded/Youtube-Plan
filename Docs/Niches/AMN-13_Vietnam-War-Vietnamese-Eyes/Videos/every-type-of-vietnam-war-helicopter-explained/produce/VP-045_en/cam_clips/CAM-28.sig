@@ -1,0 +1,1 @@
+{"blur": 0.0, "bright": 1.0, "d": 9.11, "f": [0.04, 0.146, 0.96, 0.834], "m": [0.16, 0.16, 0.84, 0.78], "pic": "../../assets/images/VA-07_uh1d-dustoff-liftoff-1969.jpg"}

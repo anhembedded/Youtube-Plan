@@ -1,0 +1,1 @@
+{"blur": 0.0, "bright": 1.0, "d": 9.84, "f": [0.02, 0.1, 0.96, 0.88], "m": [0.22, 0.18, 0.96, 0.8], "pic": "../../assets/images/VA-05_uh1-iroquois-museum-cc0.jpg"}

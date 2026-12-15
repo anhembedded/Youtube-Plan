@@ -1,0 +1,1 @@
+{"blur": 0.0, "bright": 1.0, "d": 1.75, "f": [0.1, 0.1478, 0.88, 0.8522], "m": [0.03, 0.1478, 0.97, 0.8522], "pic": "../../assets/images/VA-31_ch54-tarmac-open-frame-nara.jpg"}

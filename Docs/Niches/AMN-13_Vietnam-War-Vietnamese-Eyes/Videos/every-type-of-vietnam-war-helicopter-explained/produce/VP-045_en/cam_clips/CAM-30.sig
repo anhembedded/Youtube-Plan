@@ -1,0 +1,1 @@
+{"blur": 0.0, "bright": 1.0, "d": 14.16, "f": [0.02, 0.02, 0.98, 0.85], "m": [0.12, 0.1, 0.88, 0.74], "pic": "../../assets/images/VA-22_hh3e-jolly-green-museum.jpg"}

@@ -1,0 +1,1 @@
+{"blur": 0.0, "bright": 1.0, "d": 3.045, "f": [0.02, 0.12, 0.98, 0.86], "m": [0.1, 0.16, 0.9, 0.82], "pic": "../../assets/images/VA-18_ch54a-tarhe-museum.jpg"}

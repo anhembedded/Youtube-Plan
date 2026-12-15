@@ -1,0 +1,1 @@
+{"blur": 0.0, "bright": 1.0, "d": 5.39, "f": [0.02, 0.16, 0.98, 0.88], "m": [0.1, 0.2, 0.9, 0.82], "pic": "../../assets/images/VA-28_frequent-wind-hh53-midway-1975.jpg"}
