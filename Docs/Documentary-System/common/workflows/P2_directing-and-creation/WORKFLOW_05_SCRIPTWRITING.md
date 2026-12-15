@@ -34,6 +34,7 @@ Do not reduce documentary writing to information delivery or mechanical retentio
 5. **Niche Layer 0 rules & Style Precedence:**
    - `00_PROJECT_CONSTITUTION.md` (`[RED-*]`, `[TARGET_AUDIENCE]`) & `01_EDITORIAL_RULES.md` (`[ED-PRIN-*]`, `AX-*`).
    - Bind the niche Style Guide and approved blueprint for narrator, register, rhythm and approved limits. Use natural spoken syntax and attribution.
+   - For AMN-15 dialogue, bind the [Character Bible and each speaker's individual profile](../../../../Niches/AMN-15_English-Learning-System/Channel/characters/README.md#hồ-sơ-đọc-trước-khi-viết-thoại) before drafting. For QG-5, record the profiles used and the cue IDs where character voice was checked.
 
 ## HARD RULES
 Rule types: every rule below is a binary `MUST` enforced 1:1 by `ACCEPTANCE (QG-5)`. Craft guidance lives under `DEFAULTS`.

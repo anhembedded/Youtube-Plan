@@ -4,6 +4,8 @@
 
 ## Biên tập và kịch bản
 
+**Đầu vào bắt buộc trước khi viết hoặc sửa thoại.** Đọc [Character Bible](../Channel/Zodiac-Universe_Character-Bible.md) và [`profile.json` của từng nhân vật có thoại trong cảnh](../Channel/characters/README.md#hồ-sơ-đọc-trước-khi-viết-thoại). Dùng mục tiêu và quan hệ để chọn ý định của nhân vật trong cảnh. Dùng giọng thoại, thói quen và giới hạn trong hồ sơ để chọn từ, nhịp nói và phản ứng.
+
 - **[ED-PRIN-01] Lý do xem tiếp.** Pitch bằng nhân vật muốn gì, điều gì cản họ, và phản ứng, bất ngờ hoặc hệ quả nào đáng chờ. Tóm tắt được lý do xem tiếp dù bỏ tên cụm từ học. Kéo tò mò bằng xung đột và payoff mà tập thực sự có.
 - **[ED-PRIN-02] Chất hài có tác giả.** Viết banter, sarcasm, deadpan, trớ trêu và tự trào từ mục tiêu, điểm yếu và quan hệ đã ghi ở [Character Bible](../Channel/Zodiac-Universe_Character-Bible.md). Dùng reaction, khoảng lặng và đối lập khi có lý do. Thử hoán đổi người nói ở các cue chính: nếu câu vẫn tự nhiên với mọi nhân vật, rà lại giọng riêng. Chọn thoại có thể thành running joke hoặc reaction của chính kênh khi cảnh tạo được cơ hội.
 - **[ED-PRIN-03] Tiếng Anh thật, nghĩa có thể suy ra.** Với slang, meme hoặc cách nói ngầm, ghi người nói, đối tượng, sắc thái dự kiến và tín hiệu trong cảnh giúp suy nghĩa. Kiểm bằng lượt xem không cần bản dịch hoặc Notebook. Có thể dùng cụm như “The math isn't mathing” khi mâu thuẫn hiện rõ và đúng giọng nhân vật.
@@ -18,7 +20,7 @@ Ví dụ giọng riêng: Gemma nói “This is my main character era.” Cap đ�
 | Cổng | Ghi trong hồ sơ | Trả về xử lý khi |
 | :--- | :--- | :--- |
 | QG-1 | Nêu tình huống, xung đột, payoff dự kiến, lý do xem tiếp và giá trị học đến từ cảnh. Đối chiếu thumbnail/title nháp với lời hứa. | Pitch chỉ liệt kê cụm từ học hoặc lời hứa không có trong tập. |
-| QG-5 | Lưu cold read và expressive read theo chuẩn chung. Chỉ ra các cue thể hiện giọng riêng, sắc thái khó, tín hiệu suy nghĩa và cách phân loại trong Notebook. | Câu thoại vô hồn, quá lịch sự so với xung đột, hoặc cần giải nghĩa ngoài cảnh mới hiểu ý định. |
+| QG-5 | Lưu cold read và expressive read theo chuẩn chung. Ghi hồ sơ nhân vật đã dùng và dẫn cue then chốt chứng minh giọng riêng. Chỉ ra các cue thể hiện giọng riêng, sắc thái khó, tín hiệu suy nghĩa và cách phân loại trong Notebook. | Câu thoại vô hồn, quá lịch sự so với xung đột, hoặc cần giải nghĩa ngoài cảnh mới hiểu ý định. |
 | QG-6 | Gắn ID hoặc timecode cho setup, reaction, payoff và cue âm/giọng quan trọng. Kiểm thời gian đọc hình và nhịp thoại. | Cắt mất phản ứng, hiệu ứng che lời hoặc dấu hiệu thị giác cần để suy nghĩa chưa có. |
 | QG-7 | Người phản biện xem bản nháp ở tốc độ thường và ghi timecode nơi có hoặc hụt nhịp, lệch giọng, cường điệu hoặc mơ hồ về nghĩa. Rà các mục học, recall và POV tương ứng. | Giá trị giải trí hay khả năng hiểu suy giảm ở cảnh then chốt. Đưa lỗi về đúng tầng rồi kiểm lại. |
 | QG-8 | Đối chiếu bản cuối trên điện thoại với lời hứa của thumbnail, tiêu đề, copy và mục học. Ghi bằng chứng trước HG-3. | Bản giao thiếu beat đã hứa, cue khó bị mất nghĩa hoặc packaging làm sai kỳ vọng. |
