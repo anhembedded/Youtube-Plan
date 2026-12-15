@@ -48,10 +48,10 @@
 ## 3. Kiểm tra Đạo đức Giữ chân & Gói Xuất bản (`Publish-Pack.md` — `RULE-08-PACKAGING-CONTINUITY`)
 
 <!-- REQUIRED: PUBLISH_PACK_AUDIT -->
-- [x] **Khớp Packaging Tầng 1 & Blueprint (`Packaging-to-Opening Continuity`):** `Title B` ưu tiên tại [`Publish-Pack.md`](publish/Publish-Pack.md) (*The Helicopters of the Vietnam War Explained*, `44` ký tự) bám đúng `HG-1 LOCKED`, cùng 2 biến thể thử *Test & Compare* (`Why Vietnam War Helicopters Looked So Different`, `From Hueys to Soviet Mi-6s: Vietnam Helicopters`).
+- [x] **Khớp Packaging Tầng 1 & Blueprint (`Packaging-to-Opening Continuity`):** `Title B` ưu tiên tại [`Publish-Pack.md`](publish/Publish-Pack.md) (*The Helicopters of the Vietnam War Explained*, `44` ký tự) bám đúng `HG-1 LOCKED`, cùng 2 biến thể thử *Test & Compare* (`Why Vietnam War Helicopters Looked So Different`, `Vietnam War Helicopters: From Huey to Mi-6`).
 - [x] **Sạch mã nội bộ trong khối Copy-Paste:** Toàn bộ `Description`, `Chapters`, `Tags`, `Pinned Comment` (theo `D-053` + bảng nguồn `F-01..11`, `I-01`, `U-01` ở `§0`), và [`Episode-Research-Notes.md`](publish/Episode-Research-Notes.md) đã tẩy **100% mã nội bộ** (`SRC-n`, `F-n`, `VA-n`, `SC-n`), giữ trọn link Archive.org (`HTTP 200`) và khai báo minh bạch `D-033`.
-- [x] **Thumbnail & Màn hình kết (`D-133`):** Đã xuất & mở kiểm trực tiếp `3` thumbnail `1920×1080` tại [`photo-set/`](../../photo-set/) & [`publish/`](publish/) (`thumbnail_1_fleet-shapes.jpg` + `thumbnail_16x9.jpg`, `thumbnail_2_skycrane-no-cabin.jpg`, `thumbnail_3_two-skies-chinook-mi6.jpg`), góc dưới phải thoáng sạch cho nhãn `7:44`; End Screen `S49` (`455.3–464.3 s`) chừa gọn dải tối bên phải.
-- [x] **Sản phẩm bàn giao đặc thù của ngách (`[QG8-CRIT-6]`):** Đã đồng bộ chính xác mốc timecode thực tế (`00:00–07:44`) trong [`Episode-Research-Notes.md`](publish/Episode-Research-Notes.md) (loại bỏ `Operation Utah` đã bỏ khỏi `S33`) và chạy `prepublish.py`.
+- [x] **Thumbnail & Màn hình kết (`D-133`):** Đã xuất lại & mở kiểm trực tiếp `3` thumbnail minh họa biên tập `1920×1080` (`T8` từ ảnh tư liệu thật theo ủy quyền Owner `2026-12-16`) tại [`photo-set/`](../../photo-set/) & [`publish/`](publish/) (`thumbnail_1_fleet-shapes.jpg` + `thumbnail_16x9.jpg`, `thumbnail_2_skycrane-no-cabin.jpg` đã giữ đủ buồng lái kính `CH-54`, `thumbnail_3_two-skies-chinook-mi6.jpg` `CH-47` vs `Mi-6 #7609` VPAF sạch khói nổ), góc dưới phải thoáng sạch cho nhãn `7:37`; End Screen `S49` (`448.33–457.33 s`, `9.00 s`) chừa gọn dải tối bên phải.
+- [x] **Sản phẩm bàn giao đặc thù của ngách (`[QG8-CRIT-6]`):** Đã đồng bộ chính xác mốc timecode thực tế (`00:00–07:37`) trong [`Episode-Research-Notes.md`](publish/Episode-Research-Notes.md) và chạy `prepublish.py`.
 
 ---
 

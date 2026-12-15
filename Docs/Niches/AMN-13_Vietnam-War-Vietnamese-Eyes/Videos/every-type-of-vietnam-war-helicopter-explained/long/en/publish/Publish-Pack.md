@@ -18,7 +18,7 @@
 | :--- | :--- | :--- |
 | **Video chuẩn (`.mkv`, ưu tiên tải YouTube `D-185`)** | [`VP-045_en`](../../../produce/VP-045_en/project.json) $\rightarrow$ `produce/VP-045_en/build/the-helicopters-of-the-vietnam-war-explained.mkv` | `1920×1080` (`16:9`), `30 fps`, `457.333 s` (`07:37`), `80.79 MiB` (`84,716,700` bytes), `sha256_12: 9ec20332b818`, `-14.7 LUFS / -1.2 dBTP` |
 | **Phụ đề mềm tích hợp + tệp `.srt` dự phòng** | `produce/VP-045_en/build/the-helicopters-of-the-vietnam-war-explained.mkv` & `.srt` | Soft track `subrip` (`D-185`), `126` cues khớp `00:00:01–00:07:20`, ảnh video sạch `0` chữ phụ đề đốt cứng |
-| **3 biến thể Thumbnail `16:9` (*Test & Compare*, `1920×1080`)** | [`thumbnail_1_fleet-shapes.jpg`](thumbnail_1_fleet-shapes.jpg) (ưu tiên -> [`thumbnail_16x9.jpg`](thumbnail_16x9.jpg)), [`thumbnail_2_skycrane-no-cabin.jpg`](thumbnail_2_skycrane-no-cabin.jpg), [`thumbnail_3_two-skies-chinook-mi6.jpg`](thumbnail_3_two-skies-chinook-mi6.jpg) | Bản sao đồng bộ tại [`../../../photo-set/`](../../../photo-set/); nền ảnh thật lịch sử (`PD-USGov` / `CC0` / `CC BY 2.0`), góc dưới phải thoáng cho nhãn `7:44` |
+| **3 biến thể Thumbnail `16:9` (*Test & Compare*, `1920×1080`)** | [`thumbnail_1_fleet-shapes.jpg`](thumbnail_1_fleet-shapes.jpg) (ưu tiên -> [`thumbnail_16x9.jpg`](thumbnail_16x9.jpg)), [`thumbnail_2_skycrane-no-cabin.jpg`](thumbnail_2_skycrane-no-cabin.jpg), [`thumbnail_3_two-skies-chinook-mi6.jpg`](thumbnail_3_two-skies-chinook-mi6.jpg) | Bản sao đồng bộ tại [`../../../photo-set/`](../../../photo-set/); tranh minh họa biên tập (`T8`) dựng theo ảnh tư liệu `VA-05/14/17/24/25/29/31/32` theo ủy quyền của Owner (`2026-12-16`), `1920×1080` (`< 620 KiB`), góc dưới phải sạch dấu hiệu & thoáng cho nhãn `7:37` |
 | **Nền tảng mục tiêu (`D-012`, `D-046`)** | **YouTube Long-form (`Where They Stood`)** | Bản dài `16:9` đăng trực tiếp trên kênh YouTube chính thức; liên kết chéo với phễu Short `VP-044_short_en` |
 | **Biến đổi cần ghi nhận (`PM-9`)** | Tập #03 (*EP-03*) của Trụ cột `01 · Military Encyclopedia` | Bản đồ chia đôi 50/50 + phim `VF-11..VF-17`, bảng `S14a` `UH-1D` vs `UH-1H`, giọng `Chuck Miller` `eleven_v4` `v1.3` (`Take 3 [solemnly]` ở `T47` & `T51`), Natural Runtime `07:37` |
 
@@ -67,12 +67,12 @@ Dữ kiện F-n có nói trong lời đọc mà không vào bình luận: không
 The Helicopters of the Vietnam War Explained
 ```
 
-- **Phương án 2 (Thử A/B *Test & Compare* — Điểm móc hình dáng lạ, ghép Thumbnail 2 `NO CABIN?`, `47` ký tự):**
+- **Phương án 2 (Thử A/B *Test & Compare* — Điểm móc hình dáng lạ, ghép Thumbnail 2 `WHERE'S THE CABIN?`, `47` ký tự):**
 ```text
 Why Vietnam War Helicopters Looked So Different
 ```
 
-- **Phương án 3 (Thử A/B *Test & Compare* — Tương phản hai miền, ghép Thumbnail 3 `TWO SKIES OF VIETNAM`, `42` ký tự):**
+- **Phương án 3 (Thử A/B *Test & Compare* — Tương phản hai miền, ghép Thumbnail 3 `TWO SIDES`, `42` ký tự):**
 ```text
 Vietnam War Helicopters: From Huey to Mi-6
 ```
@@ -82,7 +82,7 @@ Vietnam War Helicopters: From Huey to Mi-6
 ### 1.2. Video Description (Copy-Paste Ready — YouTube Studio)
 
 ```text
-Image: Genuine archival US Army/USMC/USAF film & photos (PD-USGov, NARA CC0 1.0, CC BY 3.0, KOGL Type 1) alongside verified museum specimens (CC0, CC BY-SA 2.0, CC BY 2.0) and original borderless editorial maps/graphics.
+Image: Genuine archival US Army/USMC/USAF film & photos (PD-USGov, NARA CC0 1.0, CC BY 3.0, KOGL Type 1) alongside verified museum specimens (CC0, CC BY-SA 2.0, CC BY 2.0) and original borderless editorial maps/graphics. Thumbnails are editorial illustrations based on historical aircraft references, not archival photographs.
 Script: Original documentary synthesis grounded in U.S. military histories, declassified aerial intelligence, and Vietnamese historical accounts.
 Narration: Natural AI-assisted English narration (Chuck Miller voice profile) with curated editorial score and subtle sound cues; archival film audio tracks muted.
 Note: Non-operational historical and aviation design documentary — no combat tactics, weapons aiming, or flying instruction.
@@ -124,15 +124,15 @@ Historical storytelling grounded in documented archives from multiple perspectiv
 #VietnamWar #MilitaryHistory #AviationHistory #HelicopterHistory #HistoryDocumentary
 ```
 
-### 1.3. Thumbnails (`1920×1080`, YouTube Studio *Test & Compare*)
+### 1.3. Thumbnails (`1920×1080`, YouTube Studio *Test & Compare* — Editorial Illustration `T8`)
 
-| Biến thể | Tệp tải lên (đã xuất & kiểm tại `1920×1080`, `0` C2PA) | Điểm nhấn & An toàn nhãn thời lượng (`7:37`) |
+| Biến thể | Tệp tải lên (`1920×1080`, `< 620 KiB`, gốc minh họa AI từ tư liệu thật) | Điểm nhấn, Độ chính xác kỹ thuật & Vùng an toàn (`7:37`) |
 | :--- | :--- | :--- |
-| **A — Fleet Shapes Showcase *(Ưu tiên mặc định)*** | [`thumbnail_1_fleet-shapes.jpg`](thumbnail_1_fleet-shapes.jpg) / [`thumbnail_16x9.jpg`](thumbnail_16x9.jpg) | Chia khối không đối xứng: ảnh thật `H-21` *"Flying Banana"* bay trái + mũi `UH-1` CC0 & khung rỗng `CH-54` bên phải; chữ **`BEYOND THE HUEY`** đặt gọn vùng tối đáy trái, góc dưới phải thoáng sạch cho mốc `7:37`. |
-| **B — Unexpected Shapes *(Thử tò mò)*** | [`thumbnail_2_skycrane-no-cabin.jpg`](thumbnail_2_skycrane-no-cabin.jpg) | Ảnh thật `CH-54 Tarhe` Đồi 680 lộ khung bụng rỗng (giữ nguyên buồng lái kính phía trước); chữ tương phản **`NO CABIN?`** + phụ đề 2 dòng bên trái, nền phải thoáng. |
-| **C — Two Skies of Vietnam *(Thử đối xứng hai miền)*** | [`thumbnail_3_two-skies-chinook-mi6.jpg`](thumbnail_3_two-skies-chinook-mi6.jpg) | Ảnh thật `CH-47 Chinook` (`1967`, trái) đối diện `Mil Mi-6 Hook #7609` (Bảo tàng PKKQ Hà Nội, phải); chữ **`TWO SKIES OF VIETNAM`** trên dải tối đỉnh, chừa thoáng góc dưới phải. |
+| **A — Fleet Shapes / Control *(Ưu tiên mặc định)*** | [`thumbnail_1_fleet-shapes.jpg`](thumbnail_1_fleet-shapes.jpg) / [`thumbnail_16x9.jpg`](thumbnail_16x9.jpg) (`611.3 KiB`) | Tranh minh họa biên tập đối chiếu `H-21` (*Flying Banana*), `UH-1` (`709` cửa trượt mở), và `CH-54` (*buồng lái kính trước nguyên vẹn + lưng rỗng*); chữ **`BEYOND THE HUEY`** nổi bật góc trên trái, góc dưới phải thoáng sạch cho mốc `7:37`. |
+| **B — Visual Mystery / Challenger** | [`thumbnail_2_skycrane-no-cabin.jpg`](thumbnail_2_skycrane-no-cabin.jpg) (`569.5 KiB`) | Đã sửa triệt để lỗi mất buồng lái của bản nháp trước: **`CH-54 Tarhe` có đủ cabin kính phi công ở mũi** + thân sau rỗng bụng cẩu lựu pháo `105mm` giữa trời; chữ **`WHERE'S THE CABIN?`**, sạch 100% góc dưới phải. |
+| **C — Multi-force / Challenger** | [`thumbnail_3_two-skies-chinook-mi6.jpg`](thumbnail_3_two-skies-chinook-mi6.jpg) (`552.1 KiB`) | Tách chéo sạch không khói nổ: **`CH-47 Chinook`** trên thung lũng xanh (trái) đối diện **VPAF `Mil Mi-6 Hook #7609`** xanh ô-liu mang phù hiệu sao vàng nền đỏ trên nền trời chiều (phải); chữ **`TWO SIDES`**. |
 
-*(Ghi chú chờ Owner chốt ở `🔴 HG-3`: 3 concept AI-minh-họa `1024×576` Owner gửi ngày `2026-12-16` — `WHERE'S THE CABIN?`, `BEYOND THE HUEY`, `TWO SIDES` — hiện giữ ngoài gói tải lên do luật `AMN-13 [RED-04]` cấm ảnh AI mô phỏng cảnh chiến trường/khí tài `T7` trên `Track EN`, độ phân giải `1024×576 < 1920×1080`, và `WHERE'S THE CABIN?` bị AI xóa mất buồng lái trước của `CH-54`.)*
+*(Ghi chú minh bạch: Cả 3 ảnh là minh họa biên tập `T8` dựng từ tham chiếu `VA-05/14/17/24/25/29/31/32` theo chỉ đạo trực tiếp của Owner ngày `2026-12-16`, không phải ảnh chụp lịch sử thô; được công bố minh bạch trong phần Mô tả video §1.2 và không tuyên bố `0 C2PA`.)*
 
 ### 1.4. YouTube Studio Tags (`433/500` ký tự — Copy-Paste)
 
