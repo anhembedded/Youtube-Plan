@@ -14,5 +14,11 @@
    - Giọng đọc trầm, chậm, không giọng "kể cho trẻ".
 4. **Hệ quả cho Discover:** U-3 phải đọc chính sách YouTube về nhãn nội dung dành cho trẻ em và kiểm xem cách định vị trên có đủ không; kết quả ghi vào `DA-8`. Nếu chính sách cho thấy cổ tích khó thoát nhãn dù nhắm người lớn, đó là rủi ro lớn cho Gate 2.
 
+## Bổ sung sau U-3 (2026-12-15)
+Đã đọc ba trang chính sách YouTube ([SRC-559](../Evidence/SRC-559.txt), [SRC-560](../Evidence/SRC-560.txt), [SRC-561](../Evidence/SRC-561.txt)); phân tích ở [Discover DA-8](../Niches/AMN-16_World-Tales-Retold-Vietnamese/Research/Discover.md). Kết luận: các biện pháp trên đúng hướng nhưng chưa bảo đảm, vì không có ô "người lớn" và chủ kênh tự chịu trách nhiệm khai nhãn. Thêm hai biện pháp:
+5. **Lý do khai nhãn theo từng video:** mỗi video lưu một bản ghi lý do đặt "not made for kids", liệt kê từng yếu tố YouTube nêu (chủ đề, nhân vật hoạt hình, ngôn ngữ, người xem dự định) và bằng chứng. Không dựa vào ghi chú "13+" một mình, vì YouTube nói FTC cân nó với các yếu tố khác.
+6. **Không để nội dung lặp lại:** mỗi video có góc, bình luận hoặc so sánh riêng; ưu tiên góc nguồn gốc và so sánh các bản hơn "truyện ngủ" đọc lại thuần, vì ảnh tĩnh kèm đọc lại là ví dụ không đạt của chính sách nội dung không xác thực.
+Mức rủi ro pháp lý chấp nhận được là việc của owner, quyết ở Gate 2.
+
 ## Chưa biết
 Khán giả Việt có đủ lượng người lớn tìm truyện cổ để kênh sống được không (U-1, U-2). Số đo U-1 cho thấy nhóm kênh lớn của truy vấn "cổ tích kể đêm khuya" là thiếu nhi, nên cầu của người lớn phải đo riêng ([Discover DA-5](../Niches/AMN-16_World-Tales-Retold-Vietnamese/Research/Discover.md)).

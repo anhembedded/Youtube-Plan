@@ -1,0 +1,135 @@
+URL: https://support.google.com/youtube/answer/9684541?hl=en
+Retrieved: 2026-12-15
+Raw: 1639672 bytes, SHA-256 06f6d66ed0efb06bb723dc074d700986f4cdf7e03ff0805bf3e07f454a51f75a
+Note: văn bản trích tự động; chỉ để kiểm chứng.
+---
+
+Frequently asked questions about “made for kids” - YouTube Help       Skip to main content 
+YouTube Help
+Sign in
+Google Help
+Help Center
+Fix a problem
+Watch videos
+Manage your account & settings
+Supervised experiences on YouTube
+YouTube Premium
+Create & grow your channel
+Monetize your content
+Policy, safety, & copyright
+Community
+YouTube
+Privacy Policy
+YouTube Terms of Service
+Submit feedback   
+Send feedback on...
+This help content & information
+General Help Center experience
+CloseNext
+Help Center
+Community
+Creator Tips
+YouTube
+Fix a problem
+Troubleshoot problems playing videosTroubleshoot account issuesFix upload problemsGet help with the YouTube Partner ProgramLearn about recent updates on YouTubeGet help with YouTube
+Watch videos
+Find videos to watchChange video settingsWatch videos on different devicesComment, subscribe, & connect with creatorsSave or share videos & playlistsTroubleshoot problems playing videosPurchase & manage movies, TV shows & products on YouTube
+Manage your account & settings
+Sign up and manage your accountManage account settingsManage privacy settingsManage ad settingsManage accessibility settingsTroubleshoot account issuesYouTube updates
+Supervised experiences on YouTube
+Supervised accounts for kidsSupervised accounts for teens
+YouTube Premium
+Join YouTube PremiumYouTube Premium benefitsManage your Premium membershipManage Premium billing & paymentsFix YouTube Premium issues
+Create & grow your channel
+Upload videosEdit videos & video settingsCreate ShortsEdit videos with YouTube CreateCustomize & manage your channelAnalyze performance with analyticsTranslate videos, subtitles, & captionsManage your posts & commentsLive stream on YouTubeYouTube Creator CommunityBecome a podcast creator on YouTubeCreator and Studio App updates
+Monetize your content
+YouTube Partner ProgramMake money on YouTubeGet paidUnderstand ads and related policiesGet help with the YouTube Partner ProgramYouTube for Content Managers
+Policy, safety, & copyright
+YouTube policiesReporting and enforcementPrivacy and safety centerCopyright and rights management
+Privacy and safety center
+Made for kids content
+Frequently asked questions about “made for kids”       
+Frequently asked questions about “made for kids”
+COPPA and YouTube: Answering Your Top Questions
+Subscribe to the YouTube Creators channel for the latest news, updates, and tips.
+Regardless of your location, you’re legally required to comply with the Children’s Online Privacy Protection Act and/or other laws. You’re required to tell us that your videos are made for kids if you make kids’ content. These changes are to better protect kids and their privacy, and to comply with the law.
+Why is it the creator’s responsibility to comply if YouTube is the one collecting data (not the creator)?
+YouTube and creators share responsibility for complying with children’s privacy rules under various laws. We rely on you to tell us if your content is intended for kids because you know your content best. We trust you to set your audience accurately, and we’ll only override your audience setting choice in cases of error or abuse. Once you set your audience, we’ll limit how we use and collect data on that content to align with the audience setting.
+How do I know if my content is NOT made for kids?
+According to guidance from the FTC, if your video has actors, characters, activities, games, songs, stories, or other subject matter that reflects an intent to target children, it’s likely “made for kids.” If not, it’s unlikely that your content needs to be marked as “made for kids”.
+A video is not necessarily made for kids just because:
+It’s safe or appropriate for everyone to watch (aka it’s “family friendly”)
+It covers an activity that’s traditionally associated with children
+Children may incidentally see it
+Here are some examples of the types of videos that could be considered “general audience”, in the absence of information suggesting an intent to target kids:
+A DIY video teaching hobbyists how to remake dolls or to make clay figures
+A family vlog about an amusement park visit
+A video featuring detailed instructions around creating mods
+A satirical video with adults singing along to kids songs
+An animated program that appeals to everyone
+A Minecraft video that includes adult humor
+Remember to carefully consider who you’re trying to reach with your videos as you evaluate your content and the factors above.
+Is “general audience” content the same as “mixed audience” content?
+No. General audience content is content that could appeal to everyone, but isn’t intended specifically for children, or content that is intended for a teen or older audience. General audience content should be set as “not made for kids.”
+    Here are some examples of the types of videos that could be considered “general audience”, in the absence of information suggesting an intent to target kids.
+A DIY video teaching hobbyists how to remake dolls or to make clay figurines
+A family vlog telling other parents about an amusement park visit
+A video featuring detailed instructions around creating mods or avatars
+Animated content that appeals to everyone
+A gaming video that features adult humor
+Mixed audience content, on the other hand, is considered a type of made for kids content. This is content that targets children as one of its audiences, even if it’s not the main or primary audience, and that qualifies as child directed after balancing the factors described above.
+Can I just add a disclaimer that my content isn’t made for kids?
+Adding a disclaimer stating that your content is meant for 13+ audiences doesn’t mean that the FTC will automatically deem your content as not made for kids. It is definitely a factor that can help determine your intended audience, but the FTC will weigh it against the other COPPA factors such as:
+The presence of characters, activities, games, toys, songs, stories, or other elements that are particularly appealing to children
+Other statements you may have made regarding your content’s intended audience that differ from the disclaimer (such as those made on a personal website)
+Do I need to prove the age of my audience if I don’t have the tools to do so? What does FTC consider as evidence that kids are watching my content?
+Any evidence you may have about the age of your viewers is just one of the factors that you should consider in designating your content as “made for kids”. Unfortunately, YouTube Insights isn’t designed to help determine if kids are watching your content. The FTC has advised that considering data, like results from a survey about your users’ ages, could be helpful in determining if your content is made for kids.
+Why didn’t YouTube add a “mixed audience” setting option? 
+In designing the audience setting feature, we streamlined the options for creators by creating a single “made for kids” category to avoid further confusion in an already unclear space. There are some complexities with the mixed audience category, and we’ve submitted public comments to the FTC to help us create a better solution for creators, including mixed audience creators.
+What features are not available on content that is made for kids, and why are those features not available?
+You can find a list of features here that are not currently available on content made for kids. All or part of these features may rely on user data. To help protect kids’ privacy and meet legal requirements, we have to limit data collection and use on videos that are set as “made for kids.”
+How will recommendations work for made for kids or not made for kids content? Will the discovery of my videos be affected?
+The goal of YouTube’s recommendations systems is to help users find videos they want to watch and connect users with the content they love -- including content designated as “made for kids”. We work to give users content that interests them and gives them a quality experience on YouTube. Videos that are set as “made for kids” are more likely to be recommended alongside other kids’ videos. To ensure your content is reaching the right audience, it’s important to accurately designate your content as “made for kids” or “not made for kids.”
+This video seems inappropriate. Why is it set as “made for kids?”
+When a video or channel’s audience is set as “made for kids,” it indicates that children are either the primary audience of the content or that the video is directed at children. The ability to set the content audience as “made for kids” is available to help creators better comply with COPPA.
+We also have systems in place to determine the appropriateness of content on YouTube. YouTube’s Community Guidelines outline what is and is not allowed on YouTube. We invest in the technology and teams that help give kids and families the best protection possible on YouTube. For example, we age-restrict content that is meant for adult audiences but could easily be confused with family content. We also remove this content if it explicitly targets minors and families in the title, description, or tags. If there’s content that you think violates YouTube’s Community Guidelines, you can also use the reporting feature to submit it for review by our YouTube staff.
+If content is set as “made for kids,” does that mean it will be included in the YouTube Kids app?
+Videos set as “made for kids” are not automatically included in the YouTube Kids app. Our content policies make sure content in YouTube Kids is age-appropriate, adheres to our quality principles, and meets the widespread interests of kids globally. We use a mix of automated filters, user feedback, and human review to decide whether content is suitable for the YouTube Kids app.
+Was this helpful?
+How can we improve it?
+YesNo
+Submit
+Need more help? 
+Try these next steps:     
+   Post to the help community    Get answers from community members                     
+true 
+Made for kids content
+1 of 4Set your channel or video’s audience
+2 of 4Determining if your content is "made for kids"
+3 of 4Best practices for kids & family content
+4 of 4Frequently asked questions about “made for kids”          
+  ©2026 Google   
+  Privacy Policy   
+  YouTube Terms of Service             Language   Afrikaans‎azərbaycan‎bosanski‎català‎dansk‎Deutsch‎eesti‎English (United Kingdom)‎español‎español (Latinoamérica)‎euskara‎Filipino‎français‎français (Canada)‎Gaeilge‎galego‎hrvatski‎Indonesia‎isiZulu‎italiano‎Kiswahili‎latviešu‎lietuvių‎magyar‎Malti‎Melayu‎Nederlands‎norsk‎o‘zbek‎polski‎português‎português (Brasil)‎română‎shqip‎slovenčina‎slovenščina‎suomi‎svenska‎Tiếng Việt‎Türkçe‎íslenska‎čeština‎Ελληνικά‎беларуская‎български‎кыргызча‎македонски‎монгол‎русский‎српски‎українська‎қазақ тілі‎հայերեն‎‏עברית‏اردو‏العربية‏فارسیनेपाली‎मराठी‎हिन्दी‎অসমীয়া‎বাংলা‎ਪੰਜਾਬੀ‎ગુજરાતી‎ଓଡ଼ିଆ‎தமிழ்‎తెలుగు‎ಕನ್ನಡ‎മലയാളം‎සිංහල‎ไทย‎ລາວ‎မြန်မာ‎ქართული‎አማርኛ‎ខ្មែរ‎中文（简体）‎中文（繁體）‎中文（香港）‎日本語‎한국어‎ English‎      
+Enable Dark Mode         
+Send feedback on... This help content & information General Help Center experience                   
+Search
+Clear search
+Close search
+Google apps
+Main menu                
+10304753364564684256                                                           
+true                         
+Search Help Center   
+false   
+true    
+true    
+true                                                                                       
+true   
+true   
+59                                                                                           
+false    
+false                                                                                                                                                                              
+false   
+false                                                                  
+false

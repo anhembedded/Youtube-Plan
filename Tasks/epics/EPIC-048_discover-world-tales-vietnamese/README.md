@@ -18,8 +18,8 @@
 ## 2. Goals — measurable
 | Metric | Today (2026-12-15) | When the epic is done |
 | :--- | :-: | :-: |
-| Mảng `DA-1` đến `DA-10` có kết luận từ nguồn đã đọc hoặc đo, hoặc lý do chuyển De-risk | 0 / 10 kết luận; `DA-5`, `DA-7` có số đo một phần | 10 / 10 |
-| Bốn câu hỏi U-1 đến U-4 của PRO-022 | U-1 đo xong; U-2, U-3, U-4 chưa | 4 / 4 |
+| Mảng `DA-1` đến `DA-10` có kết luận từ nguồn đã đọc hoặc đo, hoặc lý do chuyển De-risk | 0 / 10 kết luận; `DA-5`, `DA-6`, `DA-7`, `DA-8` đã có số đo hoặc nguồn đã đọc | 10 / 10 |
+| Bốn câu hỏi U-1 đến U-4 của PRO-022 | U-1 đến U-4 đã làm xong (2026-12-15) | 4 / 4 |
 | Dòng `Niche-Criteria §5` có câu trả lời, phase hoặc mâu thuẫn | 0 | Đủ mọi dòng |
 | Quyết định Gate 2 của owner | Chưa trình | Owner đã quyết |
 
@@ -39,4 +39,6 @@
 - Hướng "truyện cổ Việt Nam lồng tiếng Anh" ([D-220](../../../Docs/Decisions/D-220_accept-pro022-amn16-world-tales-vietnamese.md)).
 
 ## Notes (newest first)
+- **2026-12-15** — U-4 và U-2 xong: bảng nguồn miền công cộng (`SRC-562..570`), RPM Việt Nam $0,136 mỗi 1.000 lượt xem (`SRC-571..573`); ghi `DS-7..DS-9`.
+- **2026-12-15** — U-3 xong: đọc và lưu `SRC-559..561`; D-222 đúng hướng nhưng chưa bảo đảm, ghi `DS-5`, `DS-6` và bổ sung hai biện pháp vào D-222.
 - **2026-12-15** — Khởi tạo epic và khung `AMN-16`; đo U-1 (`SRC-558`, 12 truy vấn); ghi `DS-1..DS-4`.

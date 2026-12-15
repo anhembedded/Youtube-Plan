@@ -1,0 +1,34 @@
+URL: https://en.wikipedia.org/wiki/L%C4%A9nh_Nam_ch%C3%ADch_qu%C3%A1i
+Retrieved: 2026-12-15
+Raw: 2109 bytes (wikitext qua action=raw), SHA-256 1e02588a0b69ffd75768831ee26898c24fd2dfc2d5f1f7ff53d5b0b04e4f5579
+Note: nguồn bách khoa (thứ cấp), chỉ để định hướng và kiểm chéo; không phải bản chép tay hay bài học thuật gốc.
+---
+
+{{Short description|14th-century Vietnamese semi-fictional work}}
+{{italic title}}
+
+[[File:嶺南摭怪列傳.jpg|right|thumb|222px|One page]]
+
+'''''Lĩnh Nam chích quái''''' ({{lang-vi-hantu|嶺南摭怪}} lit. "Selection of Strange Tales in [[Lingnan|Lĩnh Nam]]") is a 14th-century Vietnamese work on folklore written in [[chữ Hán]] by {{ill|Trần Thế Pháp|vi}}.<ref>Patricia M. Pelley Postcolonial Vietnam: New Histories of the National Past – Page 270  2002 "The original titles are Việt điện u linh tập, Lĩnh nam trích quái, [[Truyền kỳ mạn lục]], [[Thiên Nam ngữ lục]], and Tân đính hiệu binh Việt điện u linh tập. For help in translating the titles, I have relied on Nguyễn Khắc Viện and Hữu Ngọc, Vietnamese ..."</ref><ref>Southeast Asia in the 9th to 14th centuries – Page 181 David G. Marr, Anthony Crothers Milner – 1986  ... texts concerned are the "Record of Generations of Southern Viet" (Việt Nam thế chí) and the collection of "Wondrous Tales of Linh Nam" (Lĩnh Nam chích quái).</ref> The title indicates strange tales "plucked from the dust" of the [[Lingnan]] region of [[Southern China]] and [[Northern Vietnam]].<ref>Olga Dror Cult, Culture, and Authority: Princess Liễu Hạnh in Vietnamese History – Page 249 Lĩnh Nam chích quái (Wonders Plucked from the Dust of Linh Nam). Trans. Đinh Gia Khánh and Nguyễn Ngọc San. Hanoi</ref>
+
+Later editors who worked on the collection include [[Vũ Quỳnh]] (1452–1516) and [[:vi:Kiều Phú|Kiều Phú]] (1447–?).
+
+==History==
+{{Empty section|date=April 2017}}
+
+==See also==
+*''[[Việt Điện U Linh Tập]]''
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://leminhkhai.wordpress.com/2017/04/05/the-ming-occupation-period-origins-of-the-linh-nam-chich-quai/ The Ming-occupation-period origins of the Lĩnh Nam Chích Quái ?]
+
+{{Vietnamese mythology}}
+{{Authority control}}
+
+{{DEFAULTSORT:Linh Nam chich quai}}
+[[Category:Vietnamese history texts]]
+[[Category:Vietnamese short story collections]]
+[[Category:Chinese-language literature of Vietnam]]

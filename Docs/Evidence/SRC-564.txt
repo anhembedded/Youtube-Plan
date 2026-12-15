@@ -1,0 +1,116 @@
+URL: https://en.wikipedia.org/wiki/Antoine_Galland
+Retrieved: 2026-12-15
+Raw: 12817 bytes (wikitext qua action=raw), SHA-256 d3067d38c64f61980aeb9ef62ed778ccfdfbf060bd7b85bdd9ced399775999df
+Note: nguồn bách khoa (thứ cấp), chỉ để định hướng và kiểm chéo; không phải bản chép tay hay bài học thuật gốc.
+---
+
+{{Short description|French orientalist, numismatist and translator (1646–1715)}}
+{{for|the publisher and printer|Antoine Galland (1763–1851)}}
+{{Infobox person
+| name          = Antoine Galland
+| image         = QT - Antoine Galland.PNG
+| alt           = 
+| caption       = 
+| birth_name    = 
+| birth_date    = {{Birth date|1646|04|04|df=yes}}
+| birth_place   = [[Rollot]], [[Picardy]], [[Kingdom of France]]
+| death_date    = {{Death date and age|1715|02|17|1646|04|04|df=yes}}
+| death_place   = [[Caen]], [[Normandy]], [[Kingdom of France]]
+| nationality   = 
+| other_names   = 
+| occupation    = {{Flatlist|
+*Orientalist
+*archaeologist
+ }}
+| years_active  = 1670–1715
+| known_for     = First European translator of ''[[One Thousand and One Nights]]''
+| notable_works = ''[[Les mille et une nuits]]''
+}}
+'''Antoine Galland''' ({{IPA|fr|ɑ̃twan ɡalɑ̃|lang}}; 4 April 1646 – 17 February 1715) was a French [[oriental studies|orientalist]] and [[archaeologist]], most famous as the first European translator of ''[[One Thousand and One Nights]]'', which he called ''[[Les mille et une nuits]]''. His version of the tales appeared in twelve volumes between 1704 and 1717 and exerted a significant influence on subsequent European literature and attitudes to the [[Muslim world|Islamic world]]. [[Jorge Luis Borges]] has suggested that [[Romanticism]] began when his translation was first read.
+
+==Life and work==
+Galland was born at [[Rollot]] in [[Picardy]] (now in the department of [[Somme (department)|Somme]]). After completing school at [[Noyon]], he studied Greek and Latin in Paris, where he also acquired some Arabic. In 1670 he was attached to the French embassy at [[Istanbul]] because of his excellent knowledge of Greek and, in 1673, he travelled in [[Syria]] and the [[Levant]], where he copied a great number of inscriptions,
+sketched and—in some cases—removed historical monuments.
+
+After a brief visit to France, where his collection of ancient coins attracted some attention, Galland returned to the Levant in 1677. In 1679 he undertook a third voyage, being commissioned by the [[Louis XIV's East India Company|French East India Company]] to collect for the cabinet of [[Jean-Baptiste Colbert|Colbert]]. On the expiration of this commission, he was instructed by the government to continue his research, and had the title of [[antiquary]] to the king ([[Louis XIV]]) conferred upon him. During his prolonged residences abroad, he acquired a thorough knowledge of the [[Arabic language|Arabic]], [[Turkish language|Turkish]], and [[Persian language|Persian]] languages and literatures, which, on his final return to France, enabled him to render valuable assistance to [[Melchisédech Thévenot]], the keeper of the royal library, and to [[Barthélemy d'Herbelot de Molainville]].
+
+When d'Herbelot died in 1695, Galland continued his ''[[Bibliothèque orientale]]'' ('Oriental Library'), a huge compendium of information about Islamic culture, and principally a translation of the great Arabic encyclopedia ''[[Kashf al-Zunun]]'' by the celebrated Ottoman scholar [[Kâtip Çelebi]]. It was finally published in 1697 and was a major contribution to European knowledge about the Middle East, influencing writers such as [[William Thomas Beckford|William Beckford]] (in his oriental tale ''[[Vathek]]'').{{Citation needed|date=August 2014}}
+
+After the deaths of Thévenot and d'Herbelot, Galland lived for some time at [[Caen]] under the roof of Nicolas Foucault, the intendant of Caen, himself no mean archaeologist. There he began, in 1704, the publication of ''Les mille et Une Nuits'', which excited immense interest during the time of its appearance and is still the standard French translation. In 1709 he was appointed to the chair of Arabic in the [[Collège de France]]. He continued to discharge the duties of this post until his death in 1715.
+
+Besides a number of archaeological works, especially in the department of [[numismatics]], Galland published in 1694 a compilation from the Arabic, [[Persian language|Persian]], and [[Turkish language|Turkish]], entitled ''Paroles remarquables, bons mots et maximes des orientaux'',<ref>{{Cite book |url=https://gallica.bnf.fr/ark:/12148/bpt6k5778531c |title=Les paroles remarquables, les bons mots et les maximes des orientaux . Traduction de leurs ouvrages en arabe, en persan et en turc, avec des remarques |date=1694 |language=EN}}</ref> and in 1699 a translation from an Arabic manuscript, ''De l'origine et du progrès du café''.<ref>{{Cite book |last=Galland |first=Antoine (1646-1715) Auteur du texte |url=https://gallica.bnf.fr/ark:/12148/bpt6k6581311r |title=De l'Origine et du progrès du café, opuscule du XVIIe siècle par Galland,... Nouvelle édition augmentée d'instructions sur les propriétés de cette fève et le meilleur procédé pour en obtenir la boisson dans toute sa perfection [par Cadet de Vaux] |date=1836 |language=EN}}</ref> The former of these works appeared in an English translation in 1795. His ''Contes et fables indiennes de [[Bidpai]] et de Lokrnan'' was published posthumously in 1724. Among his numerous manuscripts are a translation of the [[Qur'an]] and a ''Histoire générale des empereurs Turcs''. His journal was published by Charles Schefer in 1881.<ref>Details of life from chronology in Garnier Flammarion.</ref>
+
+===Translation of ''The Thousand and One Nights''===
+{{Main|Les Mille et Une Nuits}}
+[[File:First European edition of Arabian Nights, Les Mille et une Nuit, by Antoine Galland, 1730 CE, Paris.jpg|thumb|upright=1.25|The first European edition of Arabian Nights, ''Les Mille et une Nuits'', by Antoine Galland, 1730 AD, Paris]]
+Galland had come across a manuscript of ''[[Sindbad the Sailor|The Tale of Sindbad the Sailor]]'' in [[Constantinople]] during the 1690s and, in 1701, he published his translation of it into French.<ref name=oxford>{{cite book|title=Arabian Nights' Entertainments|year=2009|publisher=Oxford UP|location=Oxford|pages=ix-xxiii|editor=Robert L. Mack|chapter=Introduction}}</ref>  Its success encouraged him to embark on a translation of a fourteenth- or fifteenth-century Syrian manuscript (now known as the [[Galland Manuscript]]) of ''The Thousand and One Nights''. The first two volumes of this work, under the title ''Mille et Une Nuits'', appeared in 1704. The twelfth and final volume was published posthumously in 1717.
+
+He translated the first part of his work solely from the Syrian manuscript. In 1709 he was introduced to a [[Maronite]] Christian from [[Aleppo]], [[Hanna Diyab]], who recounted in French fourteen more stories to Galland from memory. He chose to include seven of these tales in his version of the ''Nights''.
+
+Mystery surrounds the origins of some of the most famous tales. For instance, there are no Arabic versions of ''[[Aladdin]]'' and ''[[Ali Baba]]'' (the so-called "orphan tales") which pre-date Galland's edition.<ref>Haddawy, The Arabian Nights, Introduction pp.xvi</ref> Galland wrote down these tales from the words of Hanna Diyab.<ref name="Horta">{{cite book |last1=Horta |first1=Paulo Lemos |title=Aladdin: A New Translation |date=2018 |publisher=[[Liveright Publishing]] |isbn=9781631495175 |pages=8–10 |url=https://books.google.com/books?id=im1SDwAAQBAJ&pg=PT8 |access-date=23 May 2019}}</ref><ref>Paulo Lemos Horta, ''Marvellous Thieves: Secret Authors of the Arabian Nights'' (Cambridge, MA: Harvard University Press, 2017), pp. 24-95.</ref><ref name="Time">{{cite magazine |last1=Waxman |first1=Olivia B. |title=Was Aladdin Based on a Real Person? Here's Why Scholars Are Starting to Think So |url=https://time.com/5592303/aladdin-true-history/ |magazine=[[Time (magazine)|Time]] |date=May 23, 2019 |access-date=3 February 2021}}</ref>
+
+Galland also adapted his translation to the taste of the time. The immediate success the tales enjoyed was partly due to the vogue for [[fairy story|fairy stories]] (French: ''contes de fées''),<ref name=muhawi>{{cite journal|last=Muhawi|first=Ibrahim|title=The "Arabian Nights" and the Question of Authorship|journal=Journal of Arabic Literature|year=2005|volume=36|issue=3|pages=323–337|doi=10.1163/157006405774909899}}</ref> which had been started in France in the 1690s by his friend [[Charles Perrault]]. Galland was also eager to conform to the [[Canon (basic principle)|literary canons]] of the era. He cut many of the erotic passages as well as all of the poetry. This caused [[Sir Richard Burton]] to refer to "Galland's delightful abbreviation and adaptation" which "in no wise represent(s) the eastern original."<ref>Burton, A Thousand Nights and a Night, v1, Translator's Foreword pp. x</ref>
+
+His translation was greeted with immense enthusiasm and had soon been translated into many other European languages: [[English (language)|English]] (a "[[Grub Street]]" version appeared in 1706), [[German (language)|German]] (1712), [[Italian (language)|Italian]] (1722), [[Dutch language|Dutch]] (1732), [[Russian (language)|Russian]] (1763), and [[Polish (language)|Polish]] (1768). They produced a wave of imitations and the widespread 18th century fashion for oriental tales.<ref>This section: Irwin, Chapter 1; some details from Garnier-Flammarion introduction</ref> As [[Jorge Luis Borges]] wrote:<blockquote>Another fact is undeniable. The most famous and eloquent encomiums of ''The Thousand and One Nights'' – by [[Samuel Taylor Coleridge|Coleridge]], [[Thomas de Quincey]], [[Stendhal]], [[Alfred Lord Tennyson|Tennyson]], [[Edgar Allan Poe]], [[Cardinal Newman|Newman]] – are from readers of Galland's translation. Two hundred years and ten better translations have passed, but the man in Europe or the Americas who thinks of the ''Thousand and One Nights'' thinks, invariably, of this first translation. The Spanish adjective ''milyunanochesco'' [thousand-and-one-nights-esque] ... has nothing to do with the erudite obscenities of [[Sir Richard Burton|Burton]] or [[J. C. Mardrus|Mardrus]] and everything to do with Antoine Galland's bijoux and sorceries.<ref>Borges, pp. 92-93</ref></blockquote>
+
+==Works==
+* ''Les paroles remarquables, les bons mots et les maximes des Orientaux, S. Benard'', 1694
+* ''Contes et fables indiennes, de [[Bidpaï]] et de Lokman; traduites d'Ali-Tchelebi ben Saleh, auteur turc''.
+* ''Histoire de l'esclavage d'un marchand de la ville de Cassis, à Tunis'', ''La Bibliothèque, « L'écrivain voyageur »''.
+* De l’origine et du progrès du café, La Bibliothèque, coll. « L'écrivain voyageur ».
+* ''Le Voyage à Smyrne, Chandeigne'', ''coll. « Magellane »'', 2000.
+* ''Histoire de Noureddin et de la belle persane'', André Versaille Éditeur, 2009
+* ''Histoire d'Aladin ou la lampe merveilleuse''
+* ''Les Milles et une Nuits''
+
+== See also ==
+{{Portal|Children's literature}}
+
+* [[Charles Perrault]]
+* [[Giambattista Basile]]
+* [[Giovanni Francesco Straparola|Giovanni Straparola]]
+
+==References==
+{{Reflist}}
+
+==Sources==
+*''Les mille et une nuits'' as translated by Galland (Garnier Flammarrion edition, 1965)
+*Jorge Luis Borges, "The Translators of ''The Thousand and One Nights''" in ''The Total Library: Non-Fiction 1922-1986'', ed. Eliot Weinberger (Penguin, 1999)
+*[[Sir Richard Burton]] - ''[[The Book of the Thousand Nights and a Night]]'', Volume 1 by Richard Francis Burton, printed by the Burton Club for private subscribers only, printed in the USA
+*[[Robert Graham Irwin|Robert Irwin]] ''The Arabian Nights: A Companion'' (Penguin, 1995)
+
+==External links==
+{{wikisource|works=or}}
+{{Commons category|Antoine Galland}}
+* {{Gutenberg author |id=31901| name=Antoine Galland}}
+* {{Internet Archive author |sname=Antoine Galland}}
+* {{Librivox author | id=6521}}
+*[http://rollot.baillet.org/rolsars/rolo07.htm Antoine Galland] by Maxime de Sars (in French)
+
+{{Panchatantra}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Galland, Antoine}}
+[[Category:1646 births]]
+[[Category:1715 deaths]]
+[[Category:French Arabists]]
+[[Category:18th-century French archaeologists]]
+[[Category:18th-century French translators]]
+[[Category:18th-century French male non-fiction writers]]
+[[Category:17th-century French writers]]
+[[Category:17th-century French male writers]]
+[[Category:18th-century French writers]]
+[[Category:17th-century French translators]]
+[[Category:17th-century antiquarians]]
+[[Category:Arabic–French translators]]
+[[Category:Translators from Arabic]]
+[[Category:Academic staff of the Collège de France]]
+[[Category:French fantasy writers]]
+[[Category:Collectors of fairy tales]]
+[[Category:Translators of One Thousand and One Nights]]
+[[Category:Translators of the Quran into French]]
+[[Category:Members of the Académie des Inscriptions et Belles-Lettres]]
+[[Category:People from Somme (department)]]
+[[Category:Panchatantra]]
+[[Category:People from the Province of Picardy]]

@@ -37,6 +37,8 @@ gantt
 
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
+| 2026-12-15 | `EPIC-048A` | U-4 và U-2: lưu `SRC-562..573`; ghi `DA-5`, `DA-6`, `DS-7..DS-9`. |
+| 2026-12-15 | `EPIC-048A` | U-3: đọc và lưu `SRC-559..561` (nhãn trẻ em, nội dung lặp lại); ghi `DA-8`, `DS-5`, `DS-6`. |
 | 2026-12-15 | `EPIC-048A` | Đo U-1 (`SRC-558`, 12 truy vấn, 215 dòng); ghi `DS-1..DS-4` vào Discover. |
 | 2026-12-15 | Scaffold | Khởi tạo `EPIC-048` và khung `AMN-16` theo [D-221](../../../Docs/Decisions/D-221_amn16-discover-only-cap-exception.md). |
 
