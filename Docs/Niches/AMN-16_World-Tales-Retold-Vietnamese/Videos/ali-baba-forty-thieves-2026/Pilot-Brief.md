@@ -32,7 +32,7 @@ Yêu cầu chung của ngách (không hướng tới trẻ em, góc và bình lu
 | PB-L7 | Hình không có chữ hay logo, không mặt người thật rõ, bạo lực chỉ kể | PB-1 | Xem từng hình sau khi tạo | Not yet (chưa có hình thật) |
 | PB-L8 | Phụ đề và dòng tiêu đề không chồng nhau; kiểm khung hình trước khi gửi | Production-Standard §3 | Chụp khung hình bản dựng cuối | Not yet |
 | PB-L9 | Giọng đọc: chọn giữa giọng web và giọng nhân bản của owner ([D-225](../../../../Decisions/D-225_amn16-aladdin-video-voice-owner-clone-local.md)); tốc độ 1,5 lần so với bản chậm đầu (2 lần quá nhanh) | D-225 | Owner nghe bản cuối | Not yet |
-| PB-L10 | Màn cuối ghi đúng ai làm gì, không ghi phần AI làm là của owner: sản xuất và chỉ đạo: owner; giọng đọc: owner (nhân bản giọng bằng AI); kịch bản: biên soạn có AI hỗ trợ, theo nguồn liệt kê; hình minh họa: do AI vẽ (Muse AI), chọn lọc và duyệt bởi owner; liệt kê nguồn tư liệu đã đọc. Cùng danh sách dán vào mô tả video. Nguồn của các dữ kiện quan trọng cũng nói ngay trong lời kể, không chỉ ở màn cuối | R-49, PB-L3, PB-L6, D-225, D-226 | Đọc màn cuối và mô tả video; mẫu duyệt bởi owner (chat 2026-12-16) | Not yet (chưa dựng màn cuối) |
+| PB-L10 | Màn cuối và mô tả video theo [Production-Standard](../../Workflow/Production-Standard.md) §7 (mẫu ghi công do owner duyệt 2026-12-16, áp cho mọi video AMN-16): không ghi phần AI làm là của owner; nguồn của dữ kiện quan trọng nói ngay trong lời kể; màn cuối chỉ liệt kê nguồn đã đọc | R-49, PB-L3, PB-L6, D-225, D-226 | Đọc màn cuối và mô tả video | Not yet (chưa dựng màn cuối) |
 
 ## 1b. Trải nghiệm người xem
 | AX | Where in this video | PB | Read after posting |

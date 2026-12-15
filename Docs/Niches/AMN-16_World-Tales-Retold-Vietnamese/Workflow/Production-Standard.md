@@ -2,7 +2,7 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Phiên bản | 1.0 (2026-12-16) |
+| Phiên bản | 1.1 (2026-12-16): thêm §7 ghi công và nguồn ở màn cuối, owner duyệt mẫu trong chat 2026-12-16 |
 | Áp dụng | Mọi video AMN-16 (World Tales Retold in Vietnamese), ngắn và dài |
 | Căn cứ | Video Ali Baba dựng trên web 2026-12-16 (`Videos/ali-baba-forty-thieves-2026/Production-Notes.md`); [D-228](../../../Decisions/D-228_amn16-production-standard.md); quy tắc tờ ghép `Docs/Resources/Images/README.md`; nguyên tắc kịch bản AMN-13 (D-094, D-098, D-099) |
 
@@ -40,3 +40,16 @@ Sửa xong mới dựng. Sau khi dựng, chụp khung hình kiểm tra phụ đ�
 ## 6. Đăng và đo
 1. Mỗi video viết lý do "not made for kids"; tránh từ khóa metadata hướng thiếu nhi.
 2. Đăng Private kiểm tra nhãn trước khi Public; đo KPI theo Validation Strategy, không trộn KPI video dài với cụm Shorts De-risk.
+
+## 7. Ghi công và nguồn ở màn cuối (mọi video AMN-16)
+Áp cho mọi video làm từ nay; video đã dựng xong (ví dụ Aladdin) sửa khi dựng lại.
+1. **Ghi đúng ai làm gì, không ghi phần AI làm là của owner.** Mẫu màn cuối (owner duyệt 2026-12-16), thay phần trong ngoặc theo video:
+   - Sản xuất và chỉ đạo: [tên owner]
+   - Giọng đọc: [tên owner] (nhân bản giọng bằng AI); nếu dùng giọng khác thì ghi đúng giọng đó
+   - Kịch bản: biên soạn có AI hỗ trợ, theo nguồn liệt kê bên dưới
+   - Hình minh họa: do AI vẽ ([tên công cụ]), chọn lọc và duyệt bởi [tên owner]; hình tư liệu thật ghi tên bảo tàng hoặc thư viện và giấy phép
+   - Nguồn tư liệu: danh sách nguồn đã đọc của video (bảng nguồn của video)
+2. **Nguồn của dữ kiện quan trọng nói ngay trong lời kể** (ví dụ "theo nhật ký của Galland"), không chỉ ở màn cuối. Giả thuyết gắn tên người đề xuất.
+3. **Màn cuối chỉ liệt kê nguồn đã đọc thật.** Nó không thay việc đối chiếu dữ kiện: mỗi video cần bảng nguồn riêng (`SRC-n`) trước khi duyệt kịch bản.
+4. **Cùng danh sách dán vào mô tả video.** Khai nội dung AI (altered content) khi đăng vẫn bắt buộc, như §1.5.
+5. Màn cuối được phép dùng hộp nền (D-121, ngoại lệ của chữ trơn); kiểm khung hình để chữ không chồng phụ đề.
