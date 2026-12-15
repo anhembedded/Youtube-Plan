@@ -1,5 +1,7 @@
 # Gói Xuất bản Video · Pilot 01 Long EN
 
+> [Quy tắc biên tập AMN-15](../../../../../rules/01_EDITORIAL_RULES.md) · Tại lượt duyệt gói đăng kế tiếp, kiểm title, thumbnail, copy và bình luận ghim theo ED-PRIN-06.
+
 - **Tập:** When Weekend Plans Fall Through (`pilot01-weekend-plans`) · AMN-15 · 16:9 English A2–B1.
 - **Trạng thái:** Nháp chuẩn bị cho bản duyệt v2.41. QG-7 REVISE, HG-2/HG-3 chờ. [Phản biện](../../07_REVIEW_REPORT.md) · [QC](../08_FINAL_QC.md).
 

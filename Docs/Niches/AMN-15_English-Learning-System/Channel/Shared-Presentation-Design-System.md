@@ -1,5 +1,7 @@
 # Shared Presentation Design System (`v0.4`) — *The Corner Stories · The Corner Notebook · Your Turn*
 
+> [Quy tắc biên tập AMN-15](../rules/01_EDITORIAL_RULES.md) · Giữ nhịp câu chuyện khi chuyển sang lớp học. Các ví dụ trong Notebook cần làm rõ sắc thái và hoàn cảnh dùng bằng ngôn ngữ gọn, dựa trên hành động khán giả đã xem.
+
 - **Trạng thái:** `v0.4` (**Complete Artwork First — Selective Asset Separation**, `2026-12-05`; cập nhật theo *Owner Correction — Complete Artwork First* và *Wave 1 Visual Review*).
 - **Mục tiêu tối thượng:** *"The objective is not to decorate an educational slide with comic artwork. The objective is to deliver education through a graphic novel experience."* — **Quality first. Reuse where valuable. Separate only what needs control.**
 - **Tham chiếu nghệ thuật (`Art Direction`):** [BP-29..BP-54](visual-references/README.md); **Primary Material Reference:** [BP-14](visual-references/samples/ref-08_rooftop-want-some-company.jpg) (*Rio & Libby rooftop*) + 2 sprite `Tactile Ink & Print` (`9/10`); **Primary UI Scrapbook Reference:** [BP-53](visual-references/samples/ui-ref-01_organic-scrapbook-summary.jpg) & [BP-54](visual-references/samples/ui-ref-02_4-template-organic-sheet.jpg).

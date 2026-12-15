@@ -1,5 +1,7 @@
 # 01 — Định hướng Biên tập (Editorial Direction)
 
+> [Quy tắc biên tập AMN-15](../../rules/01_EDITORIAL_RULES.md) · Áp dụng D-219 tại lượt duyệt kế tiếp. Rà cách kế hoạch cuối tuần bị đảo lộn, phản ứng riêng của Gemma và Cap, payoff khi hai người kể lại đã làm gì, và cách cảnh tạo cơ hội hiểu cụm từ. Đối chiếu luôn lời hứa của packaging. Kết quả QG-1 bên dưới thuộc lượt duyệt trước D-219.
+
 > **Bản review hiện hành (2026-12-14).** [v2.37](owner-review/qg7-v237/review.html) là bản Long EN 12:55,5 có bảy chương. Mức 4–5 phút trong hồ sơ dưới đây là định mức của phương án ban đầu. Mở rộng format đang chờ đối chiếu [addendum đạo diễn](long/03_DIRECTOR_BLUEPRINT.md) trước quyết định phát hành.
 
 

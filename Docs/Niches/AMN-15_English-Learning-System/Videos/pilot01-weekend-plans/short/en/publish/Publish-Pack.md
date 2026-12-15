@@ -1,5 +1,7 @@
 # Gói Xuất bản Video (Publishing Package)
 
+> [Quy tắc biên tập AMN-15](../../../../../rules/01_EDITORIAL_RULES.md) · Tại lượt duyệt gói đăng kế tiếp, kiểm title, thumbnail, copy và bình luận ghim theo ED-PRIN-06.
+
 - **Video:** When Weekend Plans Fall Through (`pilot01-weekend-plans`)
 - **Định dạng:** Bản ngắn Shorts/Reels (9:16) (Bản dài 16:9 / Bản ngắn 9:16)
 - **Ngôn ngữ:** Tiếng Anh (English) (Tiếng Anh / Tiếng Việt)

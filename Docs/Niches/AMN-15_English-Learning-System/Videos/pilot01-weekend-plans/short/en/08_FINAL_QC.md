@@ -1,5 +1,7 @@
 # 08 — Kiểm định Chất lượng Bản dựng Cuối (Final QC & Deliverables)
 
+> [Quy tắc biên tập AMN-15](../../../../rules/01_EDITORIAL_RULES.md) · Tại QG-8/HG-3, đối chiếu bản cuối trên điện thoại với tình huống và payoff thể hiện trong thumbnail, tiêu đề và mô tả.
+
 <!-- SCHEMA: FINAL_QC_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, LANG, NICHE_NAME, DATE, FINAL_RENDER_PATH, STATUS, HG3_APPROVAL -->
 - **Video:** When Weekend Plans Fall Through (`pilot01-weekend-plans`)

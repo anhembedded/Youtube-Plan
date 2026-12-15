@@ -1,5 +1,7 @@
 # 06 — Storyboard Thị giác (Short 9:16)
 
+> [Quy tắc biên tập AMN-15](../../../rules/01_EDITORIAL_RULES.md) · Ở lượt rà QG-6 tiếp theo, đối chiếu setup, phản ứng, payoff và cue âm/giọng ở đúng vị trí trên timeline.
+
 - **Video:** When Weekend Plans Fall Through (`pilot01-weekend-plans`)
 - **Định dạng:** Bản ngắn 9:16 (`1080×1920 @ 24 fps`, tái sử dụng `MF-01..MF-03A/B` từ `long/`)
 - **Ngày lập:** 2026-12-03

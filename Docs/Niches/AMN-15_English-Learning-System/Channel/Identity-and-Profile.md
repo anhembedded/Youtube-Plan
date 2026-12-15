@@ -2,8 +2,8 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Phiên bản | 1.3 · 2026-12-15 |
-| Trạng thái | Bản đề xuất để Owner duyệt, chưa áp dụng trên YouTube Studio |
+| Phiên bản | 1.4 · 2026-12-15 |
+| Trạng thái | Định vị theo D-219, chờ áp dụng trên YouTube Studio |
 | Ngách | [AMN-15 · English Learning System](../Niche.md) |
 | Tệp hình | [Art/](Art/) |
 | Cấu hình kỹ thuật | [Platform-Settings.md](Platform-Settings.md) |
@@ -16,11 +16,11 @@
 | Tên hiển thị | **The Corner Stories** |
 | Handle ưu tiên | `@CornerStoriesEnglish` |
 | Handle dự phòng | `@TheCornerStoriesEnglish` |
-| Khẩu hiệu hồ sơ | Everyday English through comic stories. |
+| Khẩu hiệu hồ sơ | Plot twists. Punchlines. English. |
 | Chữ trên banner | The Corner Stories · @CornerStoriesEnglish · Learn English through real stories |
-| Định vị | Truyện tranh tiếng Anh giao tiếp cho người học A2–B1. Xem truyện có bubble, luyện với Notebook rồi nghe lại. |
+| Định vị | Sitcom truyện tranh giải trí dẫn dắt, nhân vật làm trung tâm. Người học A2–B1 khám phá tiếng Anh giao tiếp hiện đại qua câu chuyện, Notebook và lượt nghe lại. |
 
-Tên theo [wordmark của series](presentation-assets/08_brand_identity/masthead_the_corner_stories.png). Khẩu hiệu và định vị theo [CH-1, CH-2 và CH-7](README.md). Handle chờ kiểm tra khả dụng khi thiết lập kênh. [YouTube Help · Hồ sơ kênh](https://support.google.com/youtube/answer/2657964?hl=en)
+Tên theo [wordmark của series](presentation-assets/08_brand_identity/masthead_the_corner_stories.png). Khẩu hiệu, định vị và copy theo [Hiến chương The Corner Stories](../rules/00_PROJECT_CONSTITUTION.md). Dòng chữ trên banner ghi nguyên văn tác phẩm Owner gửi. Handle chờ kiểm tra khả dụng khi thiết lập kênh. [YouTube Help · Hồ sơ kênh](https://support.google.com/youtube/answer/2657964?hl=en)
 
 ## 2. Hình ảnh đưa lên Studio
 
@@ -52,15 +52,23 @@ Mở `YouTube Studio → Customization → Profile` và chọn tệp ở cột �
 Dán vào ô `Description` trong `Customization → Profile`.
 
 ```text
-Learn everyday English through original illustrated stories. Join Gemma, Cap, and their friends as plans change, conversations get awkward, and ordinary days turn into good stories.
+Welcome to The Corner Stories, where life is messy, friends are chaotic, and somehow you're learning English.
 
-Watch with comic speech bubbles, practice useful expressions in The Corner Notebook, then replay the story without bubbles to see how much you can understand by listening. For A2–B1 English learners.
+Join Gemma, Cap, and their friends as they navigate awkward conversations, questionable decisions, unexpected adventures, and the occasional main character moment.
+
+Expect original comic stories, witty dialogue, relatable humor, internet culture, and the kind of English people actually use.
+
+Watch the chaos unfold. Pick up natural expressions. Practice with The Corner Notebook. Replay the story and see how much you understand.
+
+Designed for A2–B1 learners who want the kind of conversations that happen outside a textbook.
+
+Plot twists. Punchlines. English.
 ```
 
 ### Bio ngắn
 
 ```text
-Everyday English through original comic stories for A2–B1 learners.
+Original comic sitcoms. Natural English for A2–B1 learners. Plot twists. Punchlines. English.
 ```
 
 ### Link trên hồ sơ

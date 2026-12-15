@@ -1,5 +1,7 @@
 # Quy chuẩn Diễn xuất Giọng nói & Đạo diễn Âm thanh (`CH-6`, `AMN-15`)
 
+> [Quy tắc biên tập AMN-15](../rules/01_EDITORIAL_RULES.md) · Đọc thử lời thoại để tìm mục đích, subtext, nhịp giao lượt và cách từng nhân vật phản ứng. Nghe cue có sarcasm, deadpan hoặc chốt câu ở tốc độ thường và ghi cue cần giảm cường độ, khoảng dừng hoặc độ lên giọng.
+
 > **Trạng thái:** Quy chuẩn chính thức (`Channel/`, kế thừa và nâng cấp từ `CH-4` theo chỉ đạo của Owner ngày `2026-12-03`). Áp dụng cho mọi kịch bản thoại, chỉ đạo ElevenLabs Text-to-Dialogue và bảng âm thanh của `AMN-15`.
 
 ---

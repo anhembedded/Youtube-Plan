@@ -9,6 +9,8 @@
 
 ## 1. Creative Vision
 
+[Hiến chương The Corner Stories](../rules/00_PROJECT_CONSTITUTION.md) chi phối cách dùng canon trong sitcom. Khi chọn slang, câu cửa miệng, reaction hoặc callback, bám vào mục tiêu, điểm yếu, quan hệ và comedy engine của từng nhân vật. Dùng signature dialogue như mẫu giọng để viết câu mới theo tình huống.
+
 Six friends with different personalities, fashion identities, ambitions and insecurities navigate the unpredictable realities of everyday life.
 
 The universe explores friendship, identity, ambition, freedom, emotional connection and the experience of growing into adulthood.

@@ -1,5 +1,7 @@
 # 05 — Kịch bản Hoàn chỉnh (Full Script — Long 16:9)
 
+> [Quy tắc biên tập AMN-15](../../../../rules/01_EDITORIAL_RULES.md) · Ở lượt rà QG-5 tiếp theo, đọc trơn và đọc diễn các cue chính. Kiểm giọng riêng, chất tự nhiên của biến chuyển cảm xúc và dấu hiệu suy nghĩa trong cảnh.
+
 <!-- SCHEMA: FULL_SCRIPT_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, LANG, LANG_ROLE, NICHE_NAME, DATE, STATUS -->
 - **Video:** When Weekend Plans Fall Through (`pilot01-weekend-plans`)

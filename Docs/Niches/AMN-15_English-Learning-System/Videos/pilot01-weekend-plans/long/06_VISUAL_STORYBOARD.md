@@ -1,5 +1,7 @@
 # 06 — Storyboard Thị giác & Kế hoạch Tạo ảnh (`Visual Storyboard` — Long 16:9)
 
+> [Quy tắc biên tập AMN-15](../../../rules/01_EDITORIAL_RULES.md) · Ở lượt rà QG-6 tiếp theo, đối chiếu setup, phản ứng, payoff và cue âm/giọng ở đúng vị trí trên timeline.
+
 - **Video:** When Weekend Plans Fall Through (`pilot01-weekend-plans`)
 - **Định dạng:** Bản dài 16:9 · Timeline `1920×1080 @ 30 fps` · `vidkit.timeline` + `vidkit.comic` + `Presentation CLI` (`TPL-01..08`, `PL-01`, `BK-01..06`)
 - **Ngách:** `AMN-15_English-Learning-System`

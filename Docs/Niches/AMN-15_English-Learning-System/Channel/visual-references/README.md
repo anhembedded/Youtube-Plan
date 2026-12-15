@@ -1,5 +1,7 @@
 # Visual References & Character Sheets (`AMN-15` — Zodiac Urban Pop `ZUP-01`)
 
+> [Quy tắc biên tập AMN-15](../../rules/01_EDITORIAL_RULES.md) · Khi chọn panel và mẫu chuyển động, ưu tiên biểu cảm, thời trang, phản ứng và nhịp setup–payoff phục vụ đúng nhân vật.
+
 - **Quy chuẩn:** Chứa bảng tạo hình nhân vật & mẫu phong cách thị giác cho ngách `AMN-15` theo [Zodiac-Universe_Character-Bible.md](../Zodiac-Universe_Character-Bible.md) (`v0.2 — Proposed Canon`), **Character Consistency Bible (`v1.1` — Proposed design standard)** ([Character-Consistency-Bible.md](Character-Consistency-Bible.md)) và tệp thông số chuẩn máy đọc [`AMN15_Character_Canon_v1.json`](AMN15_Character_Canon_v1.json) *(chưa tích hợp vào mã nguồn `vidkit`)*.
 - **Ràng buộc sản xuất:** Mọi tệp dưới `50 MiB` (`D-028`); áp dụng pose swapping, layered compositing, parallax và camera motion (**không skeletal animation**); không sao chép logo thương hiệu thật (`C1` — lưu ý xóa/đổi chi tiết giống logo giày trên bản sprite trích xuất cuối của `Leo` sang họa tiết sư tử/mặt trời riêng).
 

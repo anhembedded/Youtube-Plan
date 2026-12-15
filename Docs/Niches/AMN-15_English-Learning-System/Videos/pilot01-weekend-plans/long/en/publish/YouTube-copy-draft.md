@@ -1,5 +1,7 @@
 # Bản nháp nội dung đăng YouTube · Pilot 01
 
+> [Quy tắc biên tập AMN-15](../../../../../rules/01_EDITORIAL_RULES.md) · Khi duyệt copy, đặt tình huống Gemma bị đổi kế hoạch và phản ứng của cô ở phần mở. Giữ Notebook và mục học ở phần hướng dẫn xem.
+
 Mốc chapter lấy từ [bản duyệt v2.41 dài 13:03,5](../../../owner-review/qg7-audio-revision/v241-review-evidence.json) và [lời hứa đã khóa](../../../01_EDITORIAL_DIRECTION.md). Đây là bản nháp để chuẩn bị, chờ bản phát hành và các cổng duyệt. Chương cần đo lại nếu sửa thời lượng.
 
 ## Tiêu đề
@@ -11,7 +13,9 @@ Mốc chapter lấy từ [bản duyệt v2.41 dài 13:03,5](../../../owner-revie
 ## Mô tả
 
 ```text
-Gemma’s Friday night takes an unexpected turn when Cap has to change their plans. Watch the story, learn five everyday English expressions in context, then try using one yourself.
+Gemma’s Friday night is all planned out. Then Cap asks for a rain check. So what do you do with a Friday night that just opened up?
+
+Follow Gemma and Cap, pick up five expressions from their conversations, and try a reply of your own.
 
 Start with the comic, practice with The Corner Notebook, and replay the story without speech bubbles to focus on listening.
 
