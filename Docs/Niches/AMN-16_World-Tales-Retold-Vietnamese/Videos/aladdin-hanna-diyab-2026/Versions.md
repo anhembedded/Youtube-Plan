@@ -1,0 +1,24 @@
+# Các bản dựng — video Aladdin và Hanna Diyab (AMN-16)
+
+Mỗi bản dựng là một dự án riêng trong `produce/` (mã `VP-nnn`, [D-080](../../../../Decisions/D-080_vidkit-produce-folder-and-project-ids.md)); bản mới không ghi đè bản cũ. Cùng một kịch bản, giọng và hình; chỉ bố cục khác nhau.
+
+| Bản | Dự án | Dựng lúc (giờ Việt Nam, 2026-12-15) | Thời gian dựng | Tệp: kích thước, mã băm | Trạng thái |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| A | [`VP-035_vi`](produce/VP-035_vi/project.json) | khoảng 22:59 (dựng có `libraqm`, sau bản đầu lúc 21:49 chưa có `libraqm`) | 102,7 s | 28,6 MiB, `6e0c6fff83a5` (bản đầu chưa có `libraqm`: `214a839a2a7e`, đã được owner duyệt) | Bản đang dùng cho [Publish-Pack](Publish-Pack.md); chờ owner xem lại bản có `libraqm` |
+| B | [`VP-036_vi`](produce/VP-036_vi/project.json) | 23:08:50 đến 23:10:07 | 76,4 s (`video-build` 50,6 s) | 32,9 MiB, `2f5aa2d21da1` | Bản thử theo quy chuẩn hình ảnh của AMN-8; chờ owner xem |
+
+Cả hai dài 88,1 s, 1080×1920, 30 fps, −13,9 LUFS.
+
+## Bản B khác bản A ở đâu
+Theo lời owner (2026-12-15): *"Áp chuyển động và chữ trơn"*, rút từ [CH-15](../../../AMN-8_Museum-Object-Stories/Channel/Visual-Effects-Checklist.md) và [D-121](../../../../Decisions/D-121_amn8-on-screen-text-plain-small-no-boxes.md) của AMN-8.
+
+| Thay đổi | Bản A | Bản B | Lý do |
+| :--- | :--- | :--- | :--- |
+| Chuyển động của 5 hình đứng yên (VA-29, VA-31, VA-32, VA-34, VA-02, mỗi hình 7 đến 9 s) | zoom 1,0 đến 1,0 | đẩy vào hoặc kéo ra xen kẽ (1,0 đến 1,08 hoặc 1,08 đến 1,0) | CH-15: hình tĩnh tối đa 2,5 đến 3 s |
+| Thẻ chữ T1, T2, T3, T4, T6b | có hộp | chữ trơn, không hộp; cỡ 76 (T1), 52 (còn lại) | D-121: hộp che tranh |
+| Thẻ T5 và T9 | có hộp | giữ hộp | nằm trên hình sáng (bản thảo Cleveland, ảnh Aleppo): chữ trơn trắng hòa vào nền |
+| Kịch bản, giọng, hình, phụ đề | | không đổi | |
+
+## Chưa biết
+- Chuyển động của bản B chỉ được xem trên 8 khung tĩnh, chưa xem video chạy; độ mượt của kéo/đẩy chưa kiểm.
+- Bản B chưa được owner so với bản A trên điện thoại.
