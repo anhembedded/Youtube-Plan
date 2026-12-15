@@ -89,12 +89,25 @@ Rủi ro và phát hiện của ngách ở [Discover §6a2 và §8a](../../Resea
 - Hình 02 và 03 (Coster, Lucas) chỉ 467 đến 915 px: dùng nhỏ hoặc lồng khung; kiểm trên điện thoại. Phase: 049C.
 - Cách khai AI trên từng nền tảng: owner xác nhận ở 049C.
 
-## 4. Bản ghi lý do khai nhãn (D-222 biện pháp 5)
-Khai: **không phải nội dung dành cho trẻ em**. Lý do, theo các yếu tố ở [SRC-559](../../../../Evidence/SRC-559.txt):
-- Chủ đề: nguồn gốc văn bản và việc ghi nhận tác giả, cho người lớn quan tâm lịch sử và văn học.
-- Không có diễn viên hay mô hình trẻ em; không nhân vật, nhân vật nổi tiếng hay đồ chơi hấp dẫn trẻ em, kể cả hoạt hình; không hình Disney.
-- Ngôn ngữ và nhịp: người lớn, không trò chơi, bài hát hay hoạt động cho trẻ.
-- Hình: tác phẩm bảo tàng, ảnh tư liệu, trang sách cổ (kịch bản §7), không minh họa sách thiếu nhi.
-- Câu hỏi cuối gọi người xem là người trưởng thành.
+## 4. Bản ghi lý do khai nhãn (D-222 biện pháp 5), cập nhật 2026-12-15 cho bản B (`VP-036_vi`)
+Khai: **không phải nội dung dành cho trẻ em**. Bản ghi cũ, và dòng PB-1 ở §9 của kịch bản S1, ghi hình là tác phẩm bảo tàng và ảnh tư liệu; sai với bản dựng hiện nay (S1 chưa sửa vì sửa S1 làm hỏng mã kiểm của hai bản dựng; bản ghi này thay thế), vì 8 trong 11 hình là hình AI vẽ tái hiện ([D-226](../../../../Decisions/D-226_amn16-aladdin-video-ai-reenactment-images.md)). Bản dưới đây đối chiếu từng yếu tố ở [SRC-559](../../../../Evidence/SRC-559.txt) với bản dựng thật.
 
-Giới hạn: YouTube không có ô "người lớn" và chủ kênh tự chịu trách nhiệm; truyện cổ tích dễ bị coi là hướng tới trẻ em ([SRC-559](../../../../Evidence/SRC-559.txt), [SRC-561](../../../../Evidence/SRC-561.txt)). Owner đã chấp nhận rủi ro này ([D-223](../../../../Decisions/D-223_amn16-gate2-pass-narrow-derisk-pause-amn8.md)). Bản ghi này không bảo đảm nền tảng đồng ý; theo dõi trạng thái ở YouTube Studio sau khi đăng.
+| Yếu tố của YouTube (SRC-559) | Trong video này | Đã kiểm bằng gì (2026-12-15) |
+| :--- | :--- | :--- |
+| Chủ đề | Nguồn gốc của một truyện và việc người kể không được ghi tên; cho người đọc lịch sử, văn học | Đọc kịch bản S1 §1 và §2 |
+| Trẻ em là đối tượng định hướng (trong siêu dữ liệu) | Không. Tiêu đề, mô tả, thẻ, bình luận ghim không có chữ "thiếu nhi", "trẻ em", "cho bé", "cổ tích", "kể chuyện", "ngủ" | Tìm các chữ đó trong Publish-Pack, phụ đề `.srt` và S1: không có kết quả |
+| Diễn viên hoặc người mẫu trẻ em | Không. Nhân vật trong hình AI là người lớn, nhìn nghiêng hoặc từ sau lưng | Xem 8 khung ngày 2026-12-15 |
+| Nhân vật, người nổi tiếng hay đồ chơi hấp dẫn trẻ em, kể cả hoạt hình | **Có một điểm yếu:** tên "Aladdin" gắn với một nhân vật mà trẻ em biết. Video không vẽ nhân vật đó: không đèn thần, thần đèn, thảm bay, không hình Disney, không hoạt hình; hình là tranh sơn dầu tả thực, màu trầm | Xem 8 khung; Image-Prompts đã cấm các chi tiết này |
+| Ngôn ngữ dành cho trẻ | Không. Câu dài, có dữ kiện, ngày tháng và tên học giả | Đọc S1 §2 |
+| Hoạt động hấp dẫn trẻ (đóng vai, bài hát, trò chơi, học mầm non) | Không. Không nhạc, không trò chơi; câu hỏi cuối gọi người xem trưởng thành | S1 §2, D-224 |
+| Bài hát, truyện hay thơ cho trẻ | Video kể về nguồn gốc của một truyện, không kể lại truyện Aladdin cho trẻ nghe | S1 §2 (SC-1 đến SC-9) |
+| Giọng | Giọng trưởng thành, trầm, chậm; là bản nhân bản giọng của owner ([D-225](../../../../Decisions/D-225_amn16-aladdin-video-voice-owner-clone-local.md)) | Owner đã nghe |
+| Quảng bá cho trẻ em | Không. Không dùng quảng bá trả tiền | [Publish-Pack](Publish-Pack.md) §1.4 |
+| Dữ liệu thật về người xem | Chưa có: video chưa đăng | Đo sau khi đăng ở bước 3 của Publish-Pack |
+
+**Điều chưa kiểm hoặc chưa biết**
+- Không biết YouTube có chấp nhận khai "không dành cho trẻ em" cho một video có tên Aladdin hay không. YouTube nói họ chỉ ghi đè khi có sai sót hay lạm dụng ([SRC-561](../../../../Evidence/SRC-561.txt)), nhưng không có ô "người lớn" và chủ kênh tự chịu trách nhiệm.
+- Tôi chưa kiểm hết các thẻ hay hình ảnh đại diện của kênh (kênh chưa có, owner chọn).
+- Tôi xem tám khung đã chọn, không phải từng khung của video.
+
+**Hậu quả nếu bị gắn nhãn trẻ em** ([SRC-559](../../../../Evidence/SRC-559.txt)): được đề xuất cạnh video trẻ em; mất một số tính năng (như bình luận). Owner đã chấp nhận rủi ro này ([D-223](../../../../Decisions/D-223_amn16-gate2-pass-narrow-derisk-pause-amn8.md)). Bản ghi này không bảo đảm nền tảng đồng ý.
