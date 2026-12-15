@@ -1,0 +1,786 @@
+{
+  "schema": "timeline/1",
+  "pictures": {
+    "PL-501": {
+      "file": "plates/PL-501_va10-vertical.jpg",
+      "subjects": {
+        "hero": [0.1, 0.25, 0.9, 0.65]
+      }
+    },
+    "PL-502": {
+      "file": "plates/PL-502_ontos-hdr.png"
+    },
+    "PL-503": {
+      "file": "plates/PL-503_va12-barrels-v.jpg",
+      "subjects": {
+        "hero": [0.05, 0.22, 0.95, 0.65]
+      }
+    },
+    "PL-504": {
+      "file": "plates/PL-504_six-guns-label.png"
+    },
+    "PL-505": {
+      "file": "plates/PL-505_paradox-strip.png"
+    },
+    "PL-506": {
+      "file": "plates/PL-506_reduction-v.jpg"
+    },
+    "PL-507": {
+      "file": "plates/PL-507_va11-hue-v.jpg",
+      "subjects": {
+        "hero": [0.48, 0.24, 0.9, 0.56]
+      }
+    },
+    "PL-508": {
+      "file": "plates/PL-508_va11-masonry-v.jpg",
+      "subjects": {
+        "hero": [0.2, 0.24, 0.85, 0.6]
+      }
+    },
+    "PL-512": {
+      "file": "plates/PL-512_hughes-caption.png"
+    },
+    "PL-509": {
+      "file": "plates/PL-509_va12-reflection-v.jpg",
+      "subjects": {
+        "hero": [0.08, 0.24, 0.92, 0.64]
+      }
+    },
+    "PL-510": {
+      "file": "plates/PL-510_funnel-armor-v.jpg"
+    },
+    "PL-511": {
+      "file": "plates/PL-511_hue-map-overlay.png"
+    }
+  },
+  "clips": {
+    "PL-401": "plates/PL-401_vf11-vertical.mp4",
+    "PL-402": "plates/PL-402_vf05-vertical.mp4"
+  },
+  "loudness": {
+    "lufs": -14,
+    "true_peak_db": -1.5
+  },
+  "tracks": [
+    {
+      "name": "Pictures",
+      "kind": "video",
+      "clips": [
+        {
+          "id": "S01",
+          "start": 0.0,
+          "end": 3.6,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-401",
+            "from": 0.0,
+            "fit": "contain",
+            "fade": [
+              0.15,
+              0.15
+            ]
+          }
+        },
+        {
+          "id": "S02",
+          "start": 3.6,
+          "end": 7.1,
+          "picture": "PL-501",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.25
+          },
+          "frame": {
+            "zoom": 1.0,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.07,
+            "anchor": "center"
+          }
+        },
+        {
+          "id": "S03",
+          "start": 7.1,
+          "end": 12.1,
+          "picture": "PL-503",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.3
+          },
+          "frame": {
+            "zoom": 1.05,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.0,
+            "anchor": "center"
+          }
+        },
+        {
+          "id": "S04",
+          "start": 12.1,
+          "end": 18.2,
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.25
+          },
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-402",
+            "from": 0.0,
+            "fit": "contain",
+            "fade": [
+              0.15,
+              0.15
+            ]
+          }
+        },
+        {
+          "id": "S05",
+          "start": 18.2,
+          "end": 24.9,
+          "picture": "PL-506",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.3
+          },
+          "frame": {
+            "zoom": 1.0,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.04,
+            "anchor": "center"
+          }
+        },
+        {
+          "id": "S06",
+          "start": 24.9,
+          "end": 30.8,
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.45
+          },
+          "layer": {
+            "fx": "map-journey",
+            "look": "dark",
+            "window": [
+              101.0,
+              117.5,
+              3.5,
+              22.5
+            ],
+            "descend_from": [
+              98.0,
+              120.5,
+              1.5,
+              24.5
+            ],
+            "border_policy": "dashed",
+            "fill": true,
+            "relief": true,
+            "graticule": true,
+            "scale_bar": true,
+            "label_scale": 1.45,
+            "subtitle_top": 0.62,
+            "title": "",
+            "subtitle": "",
+            "fig": "",
+            "footer": "",
+            "places": [
+              {
+                "name": "Hue (Feb 1968)",
+                "lon": 107.59,
+                "lat": 16.46,
+                "side": "left",
+                "tier": "major"
+              },
+              {
+                "name": "Hanoi",
+                "lon": 105.85,
+                "lat": 21.03,
+                "side": "left",
+                "tier": "minor"
+              },
+              {
+                "name": "Saigon",
+                "lon": 106.7,
+                "lat": 10.77,
+                "side": "left",
+                "tier": "minor"
+              },
+              {
+                "name": "Hoàng Sa (Paracel)",
+                "lon": 112.0,
+                "lat": 16.5,
+                "side": "r",
+                "tier": "minor"
+              },
+              {
+                "name": "Trường Sa (Spratly)",
+                "lon": 114.5,
+                "lat": 10.2,
+                "side": "r",
+                "tier": "minor"
+              }
+            ],
+            "points": [
+              [
+                107.59,
+                16.46
+              ]
+            ],
+            "route_label": "",
+            "route_span": [
+              0.5,
+              4.8
+            ],
+            "map": {
+              "layers": [
+                "coastline",
+                "land",
+                "borders_dashed",
+                "places"
+              ],
+              "names": [
+                "Hue (Feb 1968)",
+                "Hanoi",
+                "Saigon",
+                "Hoàng Sa (Paracel)",
+                "Trường Sa (Spratly)"
+              ]
+            }
+          }
+        },
+        {
+          "id": "S07",
+          "start": 30.8,
+          "end": 36.8,
+          "picture": "PL-507",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.4
+          },
+          "frame": {
+            "zoom": 1.0,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.05,
+            "anchor": "right"
+          }
+        },
+        {
+          "id": "S08",
+          "start": 36.8,
+          "end": 42.3,
+          "picture": "PL-508",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          },
+          "frame": {
+            "zoom": 1.0,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.04,
+            "anchor": "center"
+          }
+        },
+        {
+          "id": "S09",
+          "start": 42.3,
+          "end": 48.0,
+          "picture": "PL-507",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.4
+          },
+          "frame": {
+            "zoom": 1.05,
+            "anchor": "right"
+          },
+          "move": {
+            "zoom": 1.0,
+            "anchor": "center"
+          }
+        },
+        {
+          "id": "S10",
+          "start": 48.0,
+          "end": 53.0,
+          "picture": "PL-509",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.45
+          },
+          "frame": {
+            "zoom": 1.0,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.04,
+            "anchor": "center"
+          }
+        },
+        {
+          "id": "S11",
+          "start": 53.0,
+          "end": 58.8,
+          "picture": "PL-510",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          },
+          "frame": {
+            "zoom": 1.03,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.0,
+            "anchor": "center"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Editorial Overlay",
+      "kind": "overlay",
+      "clips": [
+        {
+          "id": "hdr-s01",
+          "start": 0.0,
+          "end": 3.6,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-502",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-s02",
+          "start": 3.6,
+          "end": 7.1,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-502",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop"
+          }
+        },
+        {
+          "id": "hdr-s03",
+          "start": 7.1,
+          "end": 12.1,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-504",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-s04",
+          "start": 12.1,
+          "end": 18.2,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-505",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-s06",
+          "start": 24.9,
+          "end": 30.8,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-511",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-s08",
+          "start": 36.8,
+          "end": 42.3,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-512",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "src-S01",
+          "start": 0.0,
+          "end": 3.6,
+          "layer": {
+            "fx": "source-tag",
+            "category": "record",
+            "badge": "",
+            "text": "Footage: U.S. DoD 1962 Demo (PIN 28715 · PD)",
+            "x": 0.067,
+            "y": 0.123,
+            "size": 42,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S02",
+          "start": 3.6,
+          "end": 7.1,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Photo: USMC Archive · Vietnam 1967 (PD)",
+            "x": 0.067,
+            "y": 0.123,
+            "size": 42,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S03",
+          "start": 7.1,
+          "end": 12.1,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Photo: J. Schierbecker, 2023 Museum Ref. (CC BY-SA 4.0)",
+            "x": 0.067,
+            "y": 0.123,
+            "size": 42,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S04",
+          "start": 12.1,
+          "end": 18.2,
+          "layer": {
+            "fx": "source-tag",
+            "category": "record",
+            "badge": "",
+            "text": "Footage: NARA / USMC 1966 Patrol (PIN 27007 · PD)",
+            "x": 0.067,
+            "y": 0.123,
+            "size": 42,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S05",
+          "start": 18.2,
+          "end": 24.9,
+          "layer": {
+            "fx": "source-tag",
+            "category": "record",
+            "badge": "",
+            "text": "Source: USMC History 1967 & USMC Archive (PD)",
+            "x": 0.067,
+            "y": 0.123,
+            "size": 42,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S06",
+          "start": 24.9,
+          "end": 30.8,
+          "layer": {
+            "fx": "source-tag",
+            "category": "record",
+            "badge": "",
+            "text": "Map: Natural Earth · Historical Orientation",
+            "x": 0.067,
+            "y": 0.123,
+            "size": 42,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S07",
+          "start": 30.8,
+          "end": 36.8,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Photo: USMC Archives, Hue Feb 1968 (CC BY 2.0)",
+            "x": 0.067,
+            "y": 0.123,
+            "size": 42,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S08",
+          "start": 36.8,
+          "end": 42.3,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Photo: USMC Archives (CC BY 2.0) · Text: USMC History",
+            "x": 0.067,
+            "y": 0.123,
+            "size": 42,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S09",
+          "start": 42.3,
+          "end": 48.0,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Photo: USMC Archives, Hue Feb 1968 (CC BY 2.0)",
+            "x": 0.067,
+            "y": 0.123,
+            "size": 42,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S10",
+          "start": 48.0,
+          "end": 53.0,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Photo: J. Schierbecker, 2023 Museum Ref. (CC BY-SA 4.0)",
+            "x": 0.067,
+            "y": 0.123,
+            "size": 42,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S11",
+          "start": 53.0,
+          "end": 58.8,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Credits: NARA (PD), USMC (PD), Wikimedia (CC BY-SA 3.0)",
+            "x": 0.067,
+            "y": 0.123,
+            "size": 42,
+            "edge": 0.0,
+            "panel": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "Voice",
+      "kind": "voice",
+      "clips": [
+        {
+          "id": "T01",
+          "audio": "../../assets/audio/T01_narrator_stand_out.mp3",
+          "text": "Well... that's one way to stand out.",
+          "start": 0.6
+        },
+        {
+          "id": "T02",
+          "audio": "../../assets/audio/T02_narrator_m50_ontos.mp3",
+          "text": "It's called the M50 Ontos.",
+          "start": 3.9
+        },
+        {
+          "id": "T03",
+          "audio": "../../assets/audio/T03_narrator_antitank_role.mp3",
+          "text": "Marines built anti-tank battalions around this six-gun tracked vehicle.",
+          "start": 7.45
+        },
+        {
+          "id": "T04",
+          "audio": "../../assets/audio/T04_narrator_rarely_tanks.mp3",
+          "text": "Only problem: American units in Vietnam rarely ran into enemy tanks.",
+          "start": 12.4
+        },
+        {
+          "id": "T05",
+          "audio": "../../assets/audio/T05_narrator_shrank_companies.mp3",
+          "text": "By 1967, those battalions shrank to companies.",
+          "start": 18.55
+        },
+        {
+          "id": "T06",
+          "audio": "../../assets/audio/T06_narrator_why_keep.mp3",
+          "text": "So why keep it?",
+          "start": 22.9
+        },
+        {
+          "id": "T07",
+          "audio": "../../assets/audio/T07_narrator_answer_hue.mp3",
+          "text": "In February 1968, the answer came in Hue.",
+          "start": 25.95
+        },
+        {
+          "id": "T08",
+          "audio": "../../assets/audio/T08_narrator_hue_streets.mp3",
+          "text": "During intense street fighting across the city, Marine infantry needed close support.",
+          "start": 31.15
+        },
+        {
+          "id": "T09",
+          "audio": "../../assets/audio/T09_narrator_hughes_walls.mp3",
+          "text": "Colonel Stanley Hughes noted the Ontos opened routes through masonry walls.",
+          "start": 37.1
+        },
+        {
+          "id": "T10",
+          "audio": "../../assets/audio/T10_narrator_crew_losses.mp3",
+          "text": "It proved vital for infantry, even with heavy crew losses.",
+          "start": 42.65
+        },
+        {
+          "id": "T11",
+          "audio": "../../assets/audio/T11_narrator_reshaped_ground.mp3",
+          "text": "Designed for tank battles, the Ontos was reshaped by the ground.",
+          "start": 48.3
+        },
+        {
+          "id": "T12",
+          "audio": "../../assets/audio/T12_narrator_funnel_long.mp3",
+          "text": "Explore the war's other armored machines in the full episode.",
+          "start": 53.3
+        }
+      ]
+    },
+    {
+      "name": "Score",
+      "kind": "bgm",
+      "clips": [
+        {
+          "id": "bgm-open",
+          "sound": "BGM-24",
+          "start": 0.0,
+          "end": 25.0,
+          "below_voice_db": 15,
+          "fade_in": 0.25,
+          "fade_out": 0.8,
+          "loop": true
+        },
+        {
+          "id": "bgm-hue",
+          "sound": "BGM-22",
+          "start": 25.8,
+          "end": 48.0,
+          "below_voice_db": 21,
+          "fade_in": 0.7,
+          "fade_out": 0.7,
+          "loop": true
+        },
+        {
+          "id": "bgm-outro",
+          "sound": "BGM-23",
+          "start": 48.0,
+          "end": 58.8,
+          "below_voice_db": 14,
+          "fade_in": 0.5,
+          "fade_out": 1.6,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "name": "Spot Effects",
+      "kind": "sfx",
+      "clips": [
+        {
+          "id": "sfx-rt-0",
+          "sound": "SFX-25",
+          "start": 0.0,
+          "end": 15.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-1",
+          "sound": "SFX-25",
+          "start": 15.0,
+          "end": 30.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-2",
+          "sound": "SFX-25",
+          "start": 30.0,
+          "end": 45.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-3",
+          "sound": "SFX-25",
+          "start": 45.0,
+          "end": 58.8,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-s01",
+          "sound": "SFX-51",
+          "start": 0.05,
+          "gain_db": -16
+        },
+        {
+          "id": "sfx-s04",
+          "sound": "SFX-28",
+          "start": 12.15,
+          "gain_db": -18
+        },
+        {
+          "id": "sfx-s05",
+          "sound": "SFX-04",
+          "start": 18.5,
+          "gain_db": -18
+        },
+        {
+          "id": "sfx-s06",
+          "sound": "SFX-48",
+          "start": 25.1,
+          "gain_db": -22
+        },
+        {
+          "id": "sfx-s11",
+          "sound": "SFX-05",
+          "start": 53.1,
+          "gain_db": -16
+        }
+      ]
+    }
+  ]
+}

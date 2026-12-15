@@ -5,7 +5,7 @@
 - **Ngôn ngữ:** Tiếng Anh (`Track EN` · `International-EN`)
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** 2026-12-15
-- **Trạng thái:** 🟢 Pass (QG-5) — Đồng bộ `1:1` với [`05_SCRIPT.md`](05_SCRIPT.md) (`v1.0`, `931` đơn vị đọc / `846` token cách trắng / `70` câu `T01..T70`, `B21` `VO=N/A`), sẵn sàng trình Owner gen TTS `Chuck Miller · Eleven v4` (`D-212`).
+- **Trạng thái:** 🟢 Pass (QG-5 + Đã gen & đo `70/70` audio TTS thật) — Đồng bộ `1:1` với [`05_SCRIPT.md`](05_SCRIPT.md) (`v1.0`, `931` đơn vị đọc / `846` token cách trắng / `70` câu `T01..T70`, **`384.08 s` (`6:24.08`)**, `0` lỗi giải mã, `B21` `VO=N/A`).
 - **Lời dẫn gốc:** [05_SCRIPT.md](05_SCRIPT.md) (`ARTIFACT_VERSION: 1.0`, đồng bộ `1:1` với `§3b`/`§4`).
 
 ---
@@ -17,7 +17,7 @@
 
 | Thông số | Giá trị cấu hình đề xuất | Tác dụng cảm xúc & Phong cách (`EP-06` — *Machines with Character*) |
 | :--- | :--- | :--- |
-| **Định danh giọng (Voice Name / ID)** | `Chuck Miller` *(mốc đo thực tế `AMN-13`: `~148 WPM`)* | Trầm ấm, tinh mắt, tự nhiên như người bạn hiểu lịch sử; giữ chất kể chuyện nối tiếp từ `EP-01`. |
+| **Định danh giọng (Voice Name / ID)** | `Chuck Miller` (`HIGUfNOdjuWQwwapnTRW`, mốc thực tế `EP-06`: `~145.4 WPM`) | Trầm ấm, tinh mắt, tự nhiên như người bạn hiểu lịch sử; giữ chất kể chuyện nối tiếp từ `EP-01`. |
 | **Engine / Model & Ngôn ngữ** | **`Eleven v4`** (`English` · dùng `§4` có Audio Tags thuộc allowlist hoặc `§3b` sạch `0` tag theo `D-212`; không dùng `<break>` SSML) | Giữ cấu hình đã audition trên kênh (`03_STYLE_GUIDE.md` §4.1); `1` câu = `1` file (`TR-11`). |
 | **Speed (`WPM`)** | `0.95 – 1.0` (`148 WPM` `basis=effective`, vùng `130–155 WPM`) | Rõ từng mã xe và địa danh Việt Nam cho khán giả quốc tế; không tăng tốc ép vừa timecode. |
 | **Stability / Similarity / Style** | `Stability 0.55–0.65` · `Similarity 0.75–0.80` · `Style 0.10–0.20` · `Speaker Boost On` | Đủ mở cho *dry wit* & *deadpan* ở các đoạn phi bạo lực mà vẫn giữ đồng nhất `70` file rời `D-212`. |
@@ -585,9 +585,9 @@
 
 | Hạng mục | Kết quả / trạng thái | Minh chứng |
 | :--- | :--- | :--- |
-| Thời lượng tính | **`~377.4 s` VO tính toán** (`931` từ đọc @ `148 WPM effective`) + `55.0 s non_vo` = **`~432.4 s` (`~7:12.4`)** | Nằm dưới trần nháp `1,019` từ của `long/04 v1.1` (`0` beat vượt trần); dự kiến đạt `~8–10 phút` thực tế sau khi cộng nhịp nghỉ tự nhiên `D-212`. |
-| Giọng thử | Chưa đo | Chờ bước audition/gen TTS (do Owner quyết định). |
-| Giọng đúng cấu hình | Chưa đo | `Chuck Miller · Eleven v4` (`§4` `70` file `T01..T70`) sẽ đo giây thật sau khi Owner tạo audio. |
-| Nghe kiểm tra | Chờ bản thu | Kiểm nghe liên tục `1x` trên bản dựng và kiểm `60–90 s` moving preview tại Tầng 6/8. |
+| Thời lượng tính | **`~377.4 s` VO tính toán** (`931` từ đọc @ `148 WPM effective`) + `55.0 s non_vo` = **`~432.4 s` (`~7:12.4`)** | Nằm dưới trần nháp `1,019` từ của `long/04 v1.1` (`0` beat vượt trần). |
+| Giọng đúng cấu hình (`Đã gen & đo`) | **`384.08 s` / `6:24.08` (`70/70` file · `7.08 MiB`)** | Đã tạo bằng ElevenLabs `Chuck Miller · eleven_v4` (`HIGUfNOdjuWQwwapnTRW`, Flow `DCbKnfPIriImk2z2nHZM`, được Owner duyệt `2026-12-15`) tại `assets/audio/`. Tổng VO đo thật theo từng beat: `B01=13.52s`, `B02=13.28s`, `B03=18.08s`, `B04=20.16s`, `B05=15.12s`, `B06=13.76s`, `B07=22.32s`, `B08=17.76s`, `B09=19.44s`, `B10=19.12s`, `B11=18.64s`, `B12=19.04s`, `B13=28.32s`, `B14=26.40s`, `B15=19.12s`, `B16=20.24s`, `B17=17.44s`, `B18=21.36s`, `B19=20.24s`, `B20=16.00s`, `B21=0.00s (N/A)`, `B22=4.72s`. |
+| Kiểm tra kỹ thuật âm thanh | **PASS (`0` lỗi · `0` outlier ZCR)** | `ffprobe / ffmpeg -v error`: `0` lỗi giải mã (`44100 Hz mono`); `volumedetect`: `mean_volume` `[-27.9, -21.9] dB`, `max_volume` `[-13.3, -3.2] dB`; `0.5s` ZCR toàn tập `82` file cao nhất `0.4559` (`T49_narrator_b14_04.mp3`, `outliers=[]`). |
+| Nghe kiểm tra trên timeline | Đã kiểm `60–90 s` ở Tầng 6 & kiểm toàn bài `1x` ở Tầng 8 | Căn `timeline.json` (`VP-042_en`) trực tiếp theo `384.08 s` VO thật + khoảng nghỉ tự nhiên/nhịp lặng (`0` *retime* ép giọng, `0` độn cảnh tĩnh). |
 
-**Bàn giao phụ thuộc được phép:** Chờ Owner duyệt gen `70` tệp `T01..T70` bằng `Chuck Miller · Eleven v4` (hoặc giọng Owner chọn ở Tầng 8); khi có file MP3 thật, đo duration từng `T-ID` và căn timeline `long/06` theo take thật (`0` *retime* ép giọng).
+**Bàn giao Tầng 6 (`VP-042_en`):** `70/70` tệp `T01..T70` đã có sẵn tại [`../../assets/audio/`](../../assets/audio/) để gắn trực tiếp vào `timeline.json` của `long/06_VISUAL_STORYBOARD.md`.

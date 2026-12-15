@@ -5,7 +5,7 @@
 - **Ngôn ngữ:** Tiếng Anh (`Track EN` · `International-EN`)
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** 2026-12-15
-- **Trạng thái:** 🟢 Pass (QG-5) — Đồng bộ `1:1` với [`05_SCRIPT.md`](05_SCRIPT.md) (`v1.0`, `112` đơn vị đọc / `12` câu `T01..T12`), sẵn sàng trình Owner gen TTS `Chuck Miller · Eleven v4` (`D-212`).
+- **Trạng thái:** 🟢 Pass (QG-5 + Đã gen & đo `12/12` audio TTS thật) — Đồng bộ `1:1` với [`05_SCRIPT.md`](05_SCRIPT.md) (`v1.0`, `112` đơn vị đọc / `12` câu `T01..T12`, **`47.28 s`**, `0` lỗi giải mã).
 - **Lời dẫn gốc:** [05_SCRIPT.md](05_SCRIPT.md) (`ARTIFACT_VERSION: 1.0`, đồng bộ `1:1` với `§3b`/`§4`).
 
 ---
@@ -17,7 +17,7 @@
 
 | Thông số | Giá trị cấu hình đề xuất | Tác dụng cảm xúc & Phong cách |
 | :--- | :--- | :--- |
-| **Định danh giọng (Voice Name / ID)** | `Chuck Miller` | Gọn, tinh mắt, tò mò tự nhiên; phù hợp giọng dẫn *Field Guide* trên feed dọc thay vì hét câu view. |
+| **Định danh giọng (Voice Name / ID)** | `Chuck Miller` (`HIGUfNOdjuWQwwapnTRW`) | Gọn, tinh mắt, tò mò tự nhiên; phù hợp giọng dẫn *Field Guide* trên feed dọc thay vì hét câu view. |
 | **Engine / Model & Ngôn ngữ** | **`Eleven v4`** (`English` · dùng `§4` có Audio Tags thuộc allowlist hoặc `§3b` sạch `0` tag theo `D-212`; tuyệt đối không dùng `<break>` SSML) | Giữ nguyên cấu hình giọng đã audition trên kênh (`03_STYLE_GUIDE.md` §4.1). |
 | **Tốc độ đọc tham chiếu (Speed / WPM)** | `1.0 – 1.05` (`165 WPM` `basis=effective`, vùng chuẩn `160–180 WPM`) | Giữ nguyên cấu hình, không tăng tốc ép vừa timecode. |
 | **Stability / Similarity / Style** | `Stability 0.55–0.65` · `Similarity 0.75–0.80` · `Style 0.10–0.20` · `Speaker Boost On` | Giữ màu giọng đồng nhất giữa `12` tệp rời `D-212`, đủ độ mở cho nét hóm đầu bài và sự điềm tĩnh ở Huế. |
@@ -160,9 +160,9 @@
 
 | Hạng mục | Kết quả / trạng thái | Minh chứng |
 | :--- | :--- | :--- |
-| Thời lượng tính | **`~40.7 s` VO tính toán** (`112` từ @ `165 WPM effective`) + `6.0 s non_vo` = **`~46.7 s`** | Khớp `short/04 v1.1` (`112 <= 114` từ trần nháp, lọt thoải mái trong khung `60 s` / `60–75 s`). |
-| Giọng thử | Chưa đo | Chờ bước audition/gen TTS (do Owner quyết định). |
-| Giọng đúng cấu hình | Chưa đo | `Chuck Miller · Eleven v4` (`§4` `12` file `T01..T12`) sẽ đo giây thật sau khi Owner tạo audio. |
-| Nghe kiểm tra | Chờ bản thu | Sẽ kiểm thực tế `1x` trên điện thoại tại Tầng 6/8. |
+| Thời lượng tính | **`~40.7 s` VO tính toán** (`112` từ @ `165 WPM effective`) + `6.0 s non_vo` = **`~46.7 s`** | Trần nháp `short/04 v1.1` là `<= 114` từ (`60 s` trần Short). |
+| Giọng đúng cấu hình (`Đã gen & đo`) | **`47.28 s` (`12/12` file · `0.93 MiB`)** | Đã tạo bằng ElevenLabs `Chuck Miller · eleven_v4` (`HIGUfNOdjuWQwwapnTRW`, Flow `yNVzfB1q3w0l8yWck62f`, được Owner duyệt `2026-12-15`) tại `assets/audio/`: `T01=2.88s, T02=2.48s` (`B01=5.36s`), `T03=4.24s, T04=5.44s, T05=4.00s, T06=1.68s` (`B02=15.36s`), `T07=4.24s` (`B03=4.24s`), `T08=5.20s, T09=4.80s, T10=4.32s` (`B04=14.32s`), `T11=4.40s, T12=3.60s` (`B05=8.00s`). |
+| Kiểm tra kỹ thuật âm thanh | **PASS (`0` lỗi · `0` outlier ZCR)** | `ffprobe / ffmpeg -v error`: `0` lỗi giải mã (`44100 Hz mono`); `volumedetect`: `mean_volume` `[-27.8, -23.5] dB`, `max_volume` `[-11.6, -4.1] dB`; `0.5s` ZCR toàn tập `82` file `<= 0.4559` (`outliers=[]`). |
+| Nghe kiểm tra trên timeline | Khớp chuẩn ở Tầng 6/8 | Căn `timeline.json` (`VP-041_en`) theo giây đo thật (`47.28 s` + khoảng nghỉ `~10.3 s` = `~57.6 s <= 60 s`), `0` *retime* ép giọng; kiểm nghe `1x` trên bản dựng ở Tầng 8. |
 
-**Bàn giao phụ thuộc được phép:** Chờ Owner duyệt gen `12` tệp `T01..T12` bằng `Chuck Miller · Eleven v4` (hoặc giọng Owner chọn ở Tầng 8); khi có file MP3 thật, đo duration từng `T-ID` và căn timeline `short/06` theo take thật (`0` *retime* ép giọng).
+**Bàn giao Tầng 6 (`VP-041_en`):** `12/12` tệp `T01..T12` đã có sẵn tại [`../../assets/audio/`](../../assets/audio/) để gắn trực tiếp vào `timeline.json` của `short/06_VISUAL_STORYBOARD.md`.

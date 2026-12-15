@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "VP-041",
+  "name": "tanks-and-armored-vehicles-of-vietnam-war",
+  "niche": "AMN-13",
+  "lang": "en",
+  "composition": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "inputs": {
+    "timeline": "timeline.json",
+    "register": "asset-register.md",
+    "images": "plates",
+    "sounds": "repo:Docs/Resources/Audio/SFX",
+    "music_dir": "repo:Docs/Resources/Audio/BGM"
+  },
+  "output": "build"
+}

@@ -1,0 +1,2700 @@
+{
+  "schema": "timeline/1",
+  "pictures": {
+    "PL-301": {
+      "file": "plates/PL-301_title-ontos.png"
+    },
+    "PL-302": {
+      "file": "plates/PL-302_va10-ontos-16x9.jpg"
+    },
+    "PL-303": {
+      "file": "plates/PL-303_ontos-callout.png"
+    },
+    "PL-304": {
+      "file": "plates/PL-304_three-forces-16x9.jpg"
+    },
+    "PL-305": {
+      "file": "plates/PL-305_macov-survey.png"
+    },
+    "PL-306": {
+      "file": "plates/PL-306_va01-patton-16x9.jpg"
+    },
+    "PL-307": {
+      "file": "plates/PL-307_m41-arvn-16x9.jpg"
+    },
+    "PL-308": {
+      "file": "plates/PL-308_va08-captured-m41-16x9.jpg"
+    },
+    "PL-309": {
+      "file": "plates/PL-309_202-timeline.png"
+    },
+    "PL-310": {
+      "file": "plates/PL-310_va15-t54-museum-16x9.jpg"
+    },
+    "PL-311": {
+      "file": "plates/PL-311_va03-acav-16x9.jpg"
+    },
+    "PL-312": {
+      "file": "plates/PL-312_va19-pt76-tracks-16x9.jpg"
+    },
+    "PL-313": {
+      "file": "plates/PL-313_le-xuan-kien.png"
+    },
+    "PL-314": {
+      "file": "plates/PL-314_m114-vs-m113-16x9.jpg"
+    },
+    "PL-315": {
+      "file": "plates/PL-315_va12-barrels-16x9.jpg"
+    },
+    "PL-316": {
+      "file": "plates/PL-316_va11-hue-16x9.jpg"
+    },
+    "PL-317": {
+      "file": "plates/PL-317_va14-lvtp5-roof-16x9.jpg"
+    },
+    "PL-318": {
+      "file": "plates/PL-318_va16-sheridan-jungle-16x9.jpg"
+    },
+    "PL-319": {
+      "file": "plates/PL-319_va17-sheridan-color-16x9.jpg"
+    },
+    "PL-320": {
+      "file": "plates/PL-320_cia-l4878-pt76-16x9.jpg"
+    },
+    "PL-321": {
+      "file": "plates/PL-321_va18-benhet-16x9.jpg"
+    },
+    "PL-322": {
+      "file": "plates/PL-322_btr50-k63-16x9.jpg"
+    },
+    "PL-323": {
+      "file": "plates/PL-323_quangtri-1972-16x9.jpg"
+    },
+    "PL-324": {
+      "file": "plates/PL-324_va21-t54-848-16x9.jpg"
+    },
+    "PL-325": {
+      "file": "plates/PL-325_va05-m88-16x9.jpg"
+    },
+    "PL-326": {
+      "file": "plates/PL-326_okinawa-26acres-16x9.jpg"
+    },
+    "PL-327": {
+      "file": "plates/PL-327_va23-mud-wash-16x9.jpg"
+    },
+    "PL-328": {
+      "file": "plates/PL-328_closing-museum-16x9.jpg"
+    },
+    "PL-329": {
+      "file": "plates/PL-329_selected-sources-16x9.jpg"
+    },
+    "PL-330": {
+      "file": "plates/PL-330_endscreen-16x9.jpg"
+    },
+    "PL-331": {
+      "file": "plates/PL-331_arvn20-hdr.png"
+    },
+    "PL-332": {
+      "file": "plates/PL-332_terrain-1967-badge.png"
+    },
+    "PL-333": {
+      "file": "plates/PL-333_readiness-90-badge.png"
+    },
+    "PL-334": {
+      "file": "plates/PL-334_lvtp-1962-badge.png"
+    },
+    "PL-338": {
+      "file": "plates/PL-338_sheridan-train-badge.png"
+    },
+    "PL-335": {
+      "file": "plates/PL-335_benhet-hdr.png"
+    },
+    "PL-336": {
+      "file": "plates/PL-336_benhai-map-hdr.png"
+    },
+    "PL-337": {
+      "file": "plates/PL-337_t54-848-hdr.png"
+    }
+  },
+  "clips": {
+    "PL-401": "plates/PL-401_vf11-16x9.mp4",
+    "PL-402": "plates/PL-402_vf01-m113-16x9.mp4",
+    "PL-403": "plates/PL-403_vf03-m48dust-16x9.mp4",
+    "PL-404": "plates/PL-404_vf07-mud-16x9.mp4",
+    "PL-405": "plates/PL-405_vf05-m48-16x9.mp4",
+    "PL-406": "plates/PL-406_vf04-acav-16x9.mp4",
+    "PL-407": "plates/PL-407_vf02-m113logs-16x9.mp4",
+    "PL-408": "plates/PL-408_vf06-m113field-16x9.mp4",
+    "PL-409": "plates/PL-409_vf10-lvtp-16x9.mp4",
+    "PL-410": "plates/PL-410_vf08-sheridan-16x9.mp4"
+  },
+  "loudness": {
+    "lufs": -14,
+    "true_peak_db": -1.5
+  },
+  "tracks": [
+    {
+      "name": "Pictures",
+      "kind": "video",
+      "clips": [
+        {
+          "id": "S01",
+          "start": 0.0,
+          "end": 6.4,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-401",
+            "from": 0.0,
+            "fit": "contain",
+            "fade": [
+              0.15,
+              0.15
+            ]
+          }
+        },
+        {
+          "id": "S02",
+          "start": 6.4,
+          "end": 17.6,
+          "picture": "PL-302",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          },
+          "frame": {
+            "zoom": 1.0,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.05,
+            "anchor": "center"
+          }
+        },
+        {
+          "id": "S03",
+          "start": 17.6,
+          "end": 21.4,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-402",
+            "from": 0.0,
+            "fit": "contain",
+            "fade": [
+              0.15,
+              0.15
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.25
+          }
+        },
+        {
+          "id": "S04",
+          "start": 21.4,
+          "end": 33.1,
+          "picture": "PL-304",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          },
+          "frame": {
+            "zoom": 1.05,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.0,
+            "anchor": "center"
+          }
+        },
+        {
+          "id": "S05",
+          "start": 33.1,
+          "end": 41.3,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-403",
+            "from": 0.0,
+            "fit": "contain",
+            "fade": [
+              0.15,
+              0.15
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.25
+          }
+        },
+        {
+          "id": "S06",
+          "start": 41.3,
+          "end": 55.6,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-404",
+            "from": 0.0,
+            "fit": "contain",
+            "fade": [
+              0.15,
+              0.15
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.25
+          }
+        },
+        {
+          "id": "S07",
+          "start": 55.6,
+          "end": 62.9,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-405",
+            "from": 0.0,
+            "fit": "contain",
+            "fade": [
+              0.15,
+              0.15
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.25
+          }
+        },
+        {
+          "id": "S08",
+          "start": 62.9,
+          "end": 78.8,
+          "picture": "PL-306",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          },
+          "frame": {
+            "zoom": 1.0,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.05,
+            "anchor": "right"
+          }
+        },
+        {
+          "id": "S09",
+          "start": 78.8,
+          "end": 89.8,
+          "picture": "PL-307",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          },
+          "frame": {
+            "zoom": 1.0,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.05,
+            "anchor": "center"
+          }
+        },
+        {
+          "id": "S10",
+          "start": 89.8,
+          "end": 96.4,
+          "picture": "PL-308",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          },
+          "frame": {
+            "zoom": 1.05,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.0,
+            "anchor": "center"
+          }
+        },
+        {
+          "id": "S11",
+          "start": 96.4,
+          "end": 107.2,
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.4
+          },
+          "layer": {
+            "fx": "map-journey",
+            "look": "dark",
+            "border_policy": "dashed",
+            "window": [
+              99.0,
+              117.0,
+              8.0,
+              23.5
+            ],
+            "descend_from": [
+              95.0,
+              120.0,
+              6.0,
+              25.5
+            ],
+            "fill": true,
+            "relief": true,
+            "graticule": true,
+            "scale_bar": true,
+            "label_scale": 1.35,
+            "subtitle_top": 0.72,
+            "title": "",
+            "subtitle": "",
+            "fig": "",
+            "footer": "",
+            "places": [
+              {
+                "name": "Hanoi (Oct 1959)",
+                "lon": 105.85,
+                "lat": 21.03,
+                "side": "r",
+                "tier": "major"
+              },
+              {
+                "name": "Da Nang (1965)",
+                "lon": 108.22,
+                "lat": 16.05,
+                "side": "l",
+                "tier": "minor"
+              },
+              {
+                "name": "Saigon",
+                "lon": 106.7,
+                "lat": 10.77,
+                "side": "l",
+                "tier": "minor"
+              },
+              {
+                "name": "Hoàng Sa (Paracel)",
+                "lon": 112.0,
+                "lat": 16.5,
+                "side": "r",
+                "tier": "minor"
+              },
+              {
+                "name": "Trường Sa (Spratly)",
+                "lon": 114.5,
+                "lat": 10.2,
+                "side": "r",
+                "tier": "minor"
+              }
+            ],
+            "points": [
+              [
+                105.85,
+                21.03
+              ]
+            ],
+            "route_label": "",
+            "route_span": [
+              0.5,
+              9.0
+            ],
+            "map": {
+              "layers": [
+                "coastline",
+                "land",
+                "borders_dashed",
+                "places"
+              ],
+              "names": [
+                "Hanoi (Oct 1959)",
+                "Da Nang (1965)",
+                "Saigon",
+                "Hoàng Sa (Paracel)",
+                "Trường Sa (Spratly)"
+              ]
+            }
+          }
+        },
+        {
+          "id": "S12",
+          "start": 107.2,
+          "end": 112.5,
+          "picture": "PL-310",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          },
+          "frame": {
+            "zoom": 1.0,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.05,
+            "anchor": "center"
+          }
+        },
+        {
+          "id": "S13",
+          "start": 112.5,
+          "end": 125.1,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-406",
+            "from": 0.0,
+            "fit": "contain",
+            "fade": [
+              0.15,
+              0.15
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.25
+          }
+        },
+        {
+          "id": "S14",
+          "start": 125.1,
+          "end": 139.9,
+          "picture": "PL-311",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          },
+          "frame": {
+            "zoom": 1.05,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.0,
+            "anchor": "center"
+          }
+        },
+        {
+          "id": "S15",
+          "start": 139.9,
+          "end": 152.9,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-407",
+            "from": 0.0,
+            "fit": "contain",
+            "fade": [
+              0.15,
+              0.15
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.25
+          }
+        },
+        {
+          "id": "S16",
+          "start": 152.9,
+          "end": 160.1,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-408",
+            "from": 0.0,
+            "fit": "contain",
+            "fade": [
+              0.15,
+              0.15
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.25
+          }
+        },
+        {
+          "id": "S17",
+          "start": 160.1,
+          "end": 181.6,
+          "picture": "PL-312",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          },
+          "frame": {
+            "zoom": 1.0,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.05,
+            "anchor": "center"
+          }
+        },
+        {
+          "id": "S18",
+          "start": 181.6,
+          "end": 203.8,
+          "picture": "PL-314",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          },
+          "frame": {
+            "zoom": 1.05,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.0,
+            "anchor": "center"
+          }
+        },
+        {
+          "id": "S19",
+          "start": 203.8,
+          "end": 214.2,
+          "picture": "PL-315",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          },
+          "frame": {
+            "zoom": 1.05,
+            "anchor": "left"
+          },
+          "move": {
+            "zoom": 1.0,
+            "anchor": "center"
+          }
+        },
+        {
+          "id": "S20",
+          "start": 214.2,
+          "end": 226.0,
+          "picture": "PL-316",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          },
+          "frame": {
+            "zoom": 1.0,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.05,
+            "anchor": "right"
+          }
+        },
+        {
+          "id": "S21",
+          "start": 226.0,
+          "end": 230.6,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-409",
+            "from": 0.0,
+            "fit": "contain",
+            "fade": [
+              0.15,
+              0.15
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.25
+          }
+        },
+        {
+          "id": "S22",
+          "start": 230.6,
+          "end": 247.5,
+          "picture": "PL-317",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          },
+          "frame": {
+            "zoom": 1.0,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.05,
+            "anchor": "center"
+          }
+        },
+        {
+          "id": "S23",
+          "start": 247.5,
+          "end": 259.6,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-410",
+            "from": 0.0,
+            "fit": "contain",
+            "fade": [
+              0.15,
+              0.15
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.25
+          }
+        },
+        {
+          "id": "S24a",
+          "start": 259.6,
+          "end": 273.3,
+          "picture": "PL-318",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          },
+          "frame": {
+            "zoom": 1.0,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.04,
+            "anchor": "center"
+          }
+        },
+        {
+          "id": "S24b",
+          "start": 273.3,
+          "end": 281.4,
+          "picture": "PL-319",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.4
+          },
+          "frame": {
+            "zoom": 1.03,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.0,
+            "anchor": "center"
+          }
+        },
+        {
+          "id": "S25",
+          "start": 281.4,
+          "end": 293.6,
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.4
+          },
+          "layer": {
+            "fx": "map-journey",
+            "look": "dark",
+            "border_policy": "dashed",
+            "window": [
+              101.0,
+              117.0,
+              8.0,
+              22.5
+            ],
+            "descend_from": [
+              99.0,
+              119.0,
+              6.5,
+              24.0
+            ],
+            "fill": true,
+            "relief": true,
+            "graticule": true,
+            "scale_bar": true,
+            "label_scale": 1.35,
+            "subtitle_top": 0.72,
+            "title": "",
+            "subtitle": "",
+            "fig": "",
+            "footer": "",
+            "places": [
+              {
+                "name": "Lang Vei / Khe Sanh (1968)",
+                "lon": 106.64,
+                "lat": 16.61,
+                "side": "l",
+                "tier": "major"
+              },
+              {
+                "name": "Hue",
+                "lon": 107.59,
+                "lat": 16.46,
+                "side": "r",
+                "tier": "minor"
+              },
+              {
+                "name": "Hanoi",
+                "lon": 105.85,
+                "lat": 21.03,
+                "side": "r",
+                "tier": "minor"
+              },
+              {
+                "name": "Hoàng Sa (Paracel)",
+                "lon": 112.0,
+                "lat": 16.5,
+                "side": "r",
+                "tier": "minor"
+              },
+              {
+                "name": "Trường Sa (Spratly)",
+                "lon": 114.5,
+                "lat": 10.2,
+                "side": "r",
+                "tier": "minor"
+              }
+            ],
+            "points": [
+              [
+                105.85,
+                21.03
+              ],
+              [
+                106.64,
+                16.61
+              ]
+            ],
+            "route_label": "Bn 198 approach",
+            "route_span": [
+              0.5,
+              10.5
+            ],
+            "map": {
+              "layers": [
+                "coastline",
+                "land",
+                "borders_dashed",
+                "places",
+                "tracks"
+              ],
+              "names": [
+                "Lang Vei / Khe Sanh (1968)",
+                "Hue",
+                "Hanoi",
+                "Hoàng Sa (Paracel)",
+                "Trường Sa (Spratly)"
+              ]
+            }
+          }
+        },
+        {
+          "id": "S26",
+          "start": 293.6,
+          "end": 311.5,
+          "picture": "PL-320",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          },
+          "frame": {
+            "zoom": 1.0,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.05,
+            "anchor": "center"
+          }
+        },
+        {
+          "id": "S27",
+          "start": 311.5,
+          "end": 332.5,
+          "picture": "PL-321",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          },
+          "frame": {
+            "zoom": 1.05,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.0,
+            "anchor": "center"
+          }
+        },
+        {
+          "id": "S28",
+          "start": 332.5,
+          "end": 342.4,
+          "picture": "PL-322",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          },
+          "frame": {
+            "zoom": 1.0,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.05,
+            "anchor": "center"
+          }
+        },
+        {
+          "id": "S29",
+          "start": 342.4,
+          "end": 355.0,
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.4
+          },
+          "layer": {
+            "fx": "map-journey",
+            "look": "dark",
+            "border_policy": "dashed",
+            "window": [
+              101.0,
+              117.0,
+              8.0,
+              22.0
+            ],
+            "descend_from": [
+              99.0,
+              119.0,
+              6.5,
+              24.0
+            ],
+            "fill": true,
+            "relief": true,
+            "graticule": true,
+            "scale_bar": true,
+            "label_scale": 1.35,
+            "subtitle_top": 0.72,
+            "title": "",
+            "subtitle": "",
+            "fig": "",
+            "footer": "",
+            "places": [
+              {
+                "name": "Ben Hai River (Apr 1972)",
+                "lon": 107.05,
+                "lat": 17.01,
+                "side": "l",
+                "tier": "major"
+              },
+              {
+                "name": "Quang Tri",
+                "lon": 107.18,
+                "lat": 16.75,
+                "side": "r",
+                "tier": "minor"
+              },
+              {
+                "name": "Hue",
+                "lon": 107.59,
+                "lat": 16.05,
+                "side": "l",
+                "tier": "minor"
+              },
+              {
+                "name": "Hoàng Sa (Paracel)",
+                "lon": 112.0,
+                "lat": 16.5,
+                "side": "r",
+                "tier": "minor"
+              },
+              {
+                "name": "Trường Sa (Spratly)",
+                "lon": 114.5,
+                "lat": 10.2,
+                "side": "r",
+                "tier": "minor"
+              }
+            ],
+            "points": [
+              [
+                107.05,
+                17.01
+              ],
+              [
+                107.18,
+                16.75
+              ]
+            ],
+            "route_label": "",
+            "route_span": [
+              0.5,
+              11.0
+            ],
+            "map": {
+              "layers": [
+                "coastline",
+                "land",
+                "borders_dashed",
+                "places"
+              ],
+              "names": [
+                "Ben Hai River (Apr 1972)",
+                "Quang Tri",
+                "Hue",
+                "Hoàng Sa (Paracel)",
+                "Trường Sa (Spratly)"
+              ]
+            }
+          }
+        },
+        {
+          "id": "S30",
+          "start": 355.0,
+          "end": 374.2,
+          "picture": "PL-323",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          },
+          "frame": {
+            "zoom": 1.05,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.0,
+            "anchor": "center"
+          }
+        },
+        {
+          "id": "S31",
+          "start": 374.2,
+          "end": 397.8,
+          "picture": "PL-324",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          },
+          "frame": {
+            "zoom": 1.0,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.05,
+            "anchor": "center"
+          }
+        },
+        {
+          "id": "S32a",
+          "start": 397.8,
+          "end": 409.1,
+          "picture": "PL-325",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          },
+          "frame": {
+            "zoom": 1.0,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.04,
+            "anchor": "center"
+          }
+        },
+        {
+          "id": "S32b",
+          "start": 409.1,
+          "end": 421.8,
+          "picture": "PL-326",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.4
+          },
+          "frame": {
+            "zoom": 1.03,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.0,
+            "anchor": "center"
+          }
+        },
+        {
+          "id": "S33a",
+          "start": 421.8,
+          "end": 433.8,
+          "picture": "PL-327",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          },
+          "frame": {
+            "zoom": 1.0,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.04,
+            "anchor": "center"
+          }
+        },
+        {
+          "id": "S33b",
+          "start": 433.8,
+          "end": 442.5,
+          "picture": "PL-328",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.4
+          },
+          "frame": {
+            "zoom": 1.03,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.0,
+            "anchor": "center"
+          }
+        },
+        {
+          "id": "S34",
+          "start": 442.5,
+          "end": 453.5,
+          "picture": "PL-329",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.5
+          },
+          "frame": {
+            "zoom": 1.0,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.01,
+            "anchor": "center"
+          }
+        },
+        {
+          "id": "S35",
+          "start": 453.5,
+          "end": 468.5,
+          "picture": "PL-330",
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.5
+          },
+          "frame": {
+            "zoom": 1.0,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.01,
+            "anchor": "center"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Editorial Overlay",
+      "kind": "overlay",
+      "clips": [
+        {
+          "id": "hdr-S01",
+          "start": 0.0,
+          "end": 6.4,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-301",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "src-S01",
+          "start": 0.0,
+          "end": 6.4,
+          "layer": {
+            "fx": "source-tag",
+            "category": "record",
+            "badge": "",
+            "text": "Footage: U.S. DoD 1962 Demo (PIN 28715 · PD)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "hdr-S02",
+          "start": 6.4,
+          "end": 17.6,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-303",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "src-S02",
+          "start": 6.4,
+          "end": 17.6,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Photo: USMC Archive · Vietnam 1967 (PD)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S03",
+          "start": 17.6,
+          "end": 21.4,
+          "layer": {
+            "fx": "source-tag",
+            "category": "record",
+            "badge": "",
+            "text": "Footage: NARA / DASPO 1967 (PIN 0787 · PD)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S04",
+          "start": 21.4,
+          "end": 33.1,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Credits: NARA (PD), U.S. Army (PD), Wikimedia (CC BY-SA)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S05",
+          "start": 33.1,
+          "end": 41.3,
+          "layer": {
+            "fx": "source-tag",
+            "category": "record",
+            "badge": "",
+            "text": "Footage: NARA / U.S. Army 1969 (PIN 30249 · PD)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "hdr-S06",
+          "start": 41.3,
+          "end": 55.6,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-305",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "src-S06",
+          "start": 41.3,
+          "end": 55.6,
+          "layer": {
+            "fx": "source-tag",
+            "category": "record",
+            "badge": "",
+            "text": "Footage: NARA / Mud Convoy 1966 (LC-50920 · PD)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S07",
+          "start": 55.6,
+          "end": 62.9,
+          "layer": {
+            "fx": "source-tag",
+            "category": "record",
+            "badge": "",
+            "text": "Footage: NARA / USMC 1966 (PIN 27007 · PD)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "hdr-S08",
+          "start": 62.9,
+          "end": 78.8,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-331",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "src-S08",
+          "start": 62.9,
+          "end": 78.8,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Photo: U.S. Army An Lao 1967 (NARA · PD)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S09",
+          "start": 78.8,
+          "end": 89.8,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Photos: U.S. Army / ARVN M41 Archives (PD)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S10",
+          "start": 89.8,
+          "end": 96.4,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Photo: Dong Ha Display M41 (#46646 · Public Domain Ref.)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "hdr-S11",
+          "start": 96.4,
+          "end": 107.2,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-309",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "src-S11",
+          "start": 96.4,
+          "end": 107.2,
+          "layer": {
+            "fx": "source-tag",
+            "category": "record",
+            "badge": "",
+            "text": "Map: Natural Earth · Regiment 202 (Oct 1959)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S12",
+          "start": 107.2,
+          "end": 112.5,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Photo: Vietnam Military History Museum T-54 (CC BY-SA 4.0)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S13",
+          "start": 112.5,
+          "end": 125.1,
+          "layer": {
+            "fx": "source-tag",
+            "category": "record",
+            "badge": "",
+            "text": "Footage: NARA / 11th ACR 1969 (PIN 30249 · PD)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S14",
+          "start": 125.1,
+          "end": 139.9,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Photos: U.S. Army M113 ACAV Archive (PD)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "hdr-S15",
+          "start": 139.9,
+          "end": 152.9,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-332",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "src-S15",
+          "start": 139.9,
+          "end": 152.9,
+          "layer": {
+            "fx": "source-tag",
+            "category": "record",
+            "badge": "",
+            "text": "Footage: NARA / 1967 Terrain Context (PIN 0787 · PD)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "hdr-S16",
+          "start": 152.9,
+          "end": 160.1,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-333",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "src-S16",
+          "start": 152.9,
+          "end": 160.1,
+          "layer": {
+            "fx": "source-tag",
+            "category": "record",
+            "badge": "",
+            "text": "Footage: NARA / 1966 M113 Field Patrol (PIN 27007 · PD)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "hdr-S17",
+          "start": 160.1,
+          "end": 181.6,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-313",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "src-S17",
+          "start": 160.1,
+          "end": 181.6,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Photo: PT-76 Museum Ref. (Creative Commons) · Text: PAVN Armor History",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S18",
+          "start": 181.6,
+          "end": 203.8,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Photos: U.S. Army M114 & M113 Archives (PD)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S19",
+          "start": 203.8,
+          "end": 214.2,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Photo: J. Schierbecker, 2023 Museum Ref. (CC BY-SA 4.0)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S20",
+          "start": 214.2,
+          "end": 226.0,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Photo: USMC Archives, Hue Feb 1968 (CC BY 2.0)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "hdr-S21",
+          "start": 226.0,
+          "end": 230.6,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-334",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "src-S21",
+          "start": 226.0,
+          "end": 230.6,
+          "layer": {
+            "fx": "source-tag",
+            "category": "record",
+            "badge": "",
+            "text": "Footage: U.S. DoD 1962 Demo (PIN 28715 · PD)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S22",
+          "start": 230.6,
+          "end": 247.5,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Photo: USMC Archives, LVTP-5 Crew 1969 (CC BY 2.0)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "hdr-S23",
+          "start": 247.5,
+          "end": 259.6,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-338",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "src-S23",
+          "start": 247.5,
+          "end": 259.6,
+          "layer": {
+            "fx": "source-tag",
+            "category": "record",
+            "badge": "",
+            "text": "Footage: U.S. Army 1960s Training (PIN 36879 · PD)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S24a",
+          "start": 259.6,
+          "end": 273.3,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Photos: NARA / U.S. Army Sheridan 1969 (PD)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S24b",
+          "start": 273.3,
+          "end": 281.4,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Photos: NARA / U.S. Army Sheridan 1969 (PD)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S25",
+          "start": 281.4,
+          "end": 293.6,
+          "layer": {
+            "fx": "source-tag",
+            "category": "record",
+            "badge": "",
+            "text": "Map: Natural Earth · Se Pon / Lang Vei Approach",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S26",
+          "start": 293.6,
+          "end": 311.5,
+          "layer": {
+            "fx": "source-tag",
+            "category": "record",
+            "badge": "",
+            "text": "Record: CIA/NPIC L-4878 (26 Feb 1968) · Ref: PT-76 (CC)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "hdr-S27",
+          "start": 311.5,
+          "end": 332.5,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-335",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "src-S27",
+          "start": 311.5,
+          "end": 332.5,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Photo: U.S. Army Archive, Ben Het March 1969 (PD)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S28",
+          "start": 332.5,
+          "end": 342.4,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Credits: Bukvoed (Latrun · CC BY 2.5) & Beijing Museum Ref. (PD)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "hdr-S29",
+          "start": 342.4,
+          "end": 355.0,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-336",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "src-S29",
+          "start": 342.4,
+          "end": 355.0,
+          "layer": {
+            "fx": "source-tag",
+            "category": "record",
+            "badge": "",
+            "text": "Map: Natural Earth · Ben Hai River Crossing (April 1972)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S30",
+          "start": 355.0,
+          "end": 374.2,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Credits: Vietnam Military History Museum (CC BY-SA 4.0) & NARA (PD)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "hdr-S31",
+          "start": 374.2,
+          "end": 397.8,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-337",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "src-S31",
+          "start": 374.2,
+          "end": 397.8,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Photo: Wikimedia Commons, T-54 #848 HCMC Museum (CC BY-SA 3.0)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S32a",
+          "start": 397.8,
+          "end": 409.1,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Photos: U.S. Army M88 (1971) & Jungle Convoy Archives (PD)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S32b",
+          "start": 409.1,
+          "end": 421.8,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Photos: U.S. Army M88 (1971) & Jungle Convoy Archives (PD)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S33a",
+          "start": 421.8,
+          "end": 433.8,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Photos: NARA M48A3 (PD) & J. Schierbecker 2023 Museum Ref. (CC BY-SA 4.0)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S33b",
+          "start": 433.8,
+          "end": 442.5,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Photos: NARA M48A3 (PD) & J. Schierbecker 2023 Museum Ref. (CC BY-SA 4.0)",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S34",
+          "start": 442.5,
+          "end": 453.5,
+          "layer": {
+            "fx": "source-tag",
+            "category": "record",
+            "badge": "",
+            "text": "Compiled Sources: NARA, USMC, CMH, CIA/NPIC & Museum Credits",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S35",
+          "start": 453.5,
+          "end": 468.5,
+          "layer": {
+            "fx": "source-tag",
+            "category": "record",
+            "badge": "",
+            "text": "Series: Vietnam War Through Vietnamese Eyes · Next: EP-01 Weapons",
+            "x": 0.078,
+            "y": 0.042,
+            "size": 30,
+            "edge": 0.0,
+            "panel": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "Voice",
+      "kind": "voice",
+      "clips": [
+        {
+          "id": "T01",
+          "audio": "../../assets/audio/T01_narrator_b01_01.mp3",
+          "text": "Well... that's certainly one way to stand out in a parking lot.",
+          "start": 1.5
+        },
+        {
+          "id": "T02",
+          "audio": "../../assets/audio/T02_narrator_b01_02.mp3",
+          "text": "Meet the M50 Ontos — an armored tracked vehicle carrying six heavy recoilless rifles.",
+          "start": 6.8
+        },
+        {
+          "id": "T03",
+          "audio": "../../assets/audio/T03_narrator_b01_03.mp3",
+          "text": "Marines originally fielded it to hunt enemy tanks.",
+          "start": 13.62
+        },
+        {
+          "id": "T04",
+          "audio": "../../assets/audio/T04_narrator_b02_01.mp3",
+          "text": "Yet helicopters and infantry weren't the whole war.",
+          "start": 18.0
+        },
+        {
+          "id": "T05",
+          "audio": "../../assets/audio/T05_narrator_b02_02.mp3",
+          "text": "American, South Vietnamese, and North Vietnamese forces all sent very different armor into the mud.",
+          "start": 21.85
+        },
+        {
+          "id": "T06",
+          "audio": "../../assets/audio/T06_narrator_b02_03.mp3",
+          "text": "So why did early planners doubt tanks belonged here at all?",
+          "start": 28.9
+        },
+        {
+          "id": "T07",
+          "audio": "../../assets/audio/T07_narrator_b03_01.mp3",
+          "text": "Before 1965, American armor schools barely taught Vietnam, leaving early tanks parked behind.",
+          "start": 33.55
+        },
+        {
+          "id": "T08",
+          "audio": "../../assets/audio/T08_narrator_b03_02.mp3",
+          "text": "Then a 1967 survey rated terrain 61% workable dry, and 46% wet — with organic support.",
+          "start": 41.75
+        },
+        {
+          "id": "T09",
+          "audio": "../../assets/audio/T09_narrator_b03_03.mp3",
+          "text": "Fair enough... though the mud disagreed.",
+          "start": 51.05
+        },
+        {
+          "id": "T10",
+          "audio": "../../assets/audio/T10_narrator_b04_01.mp3",
+          "text": "Marine M48 tanks landed at Da Nang in 1965, followed by Army units.",
+          "start": 56.05
+        },
+        {
+          "id": "T11",
+          "audio": "../../assets/audio/T11_narrator_b04_02.mp3",
+          "text": "In 1971, South Vietnam's 20th Armor converted to them.",
+          "start": 63.35
+        },
+        {
+          "id": "T12",
+          "audio": "../../assets/audio/T12_narrator_b04_03.mp3",
+          "text": "American records noted a genuine hurdle: Vietnamese had no ready term for its ballistic computer, briefly translating it as an adding machine.",
+          "start": 68.4
+        },
+        {
+          "id": "T13",
+          "audio": "../../assets/audio/T13_narrator_b05_01.mp3",
+          "text": "Beside the heavy Pattons stood the lighter M41.",
+          "start": 79.25
+        },
+        {
+          "id": "T14",
+          "audio": "../../assets/audio/T14_narrator_b05_02.mp3",
+          "text": "South Vietnam fielded five squadrons by late 1965, from Saigon to Laos.",
+          "start": 83.3
+        },
+        {
+          "id": "T15",
+          "audio": "../../assets/audio/T15_narrator_b05_03.mp3",
+          "text": "Yet North Vietnamese units also captured an M41-A1 to train crews.",
+          "start": 90.25
+        },
+        {
+          "id": "T16",
+          "audio": "../../assets/audio/T16_narrator_b06_01.mp3",
+          "text": "North Vietnam didn't wait for American tanks to land.",
+          "start": 96.85
+        },
+        {
+          "id": "T17",
+          "audio": "../../assets/audio/T17_narrator_b06_02.mp3",
+          "text": "In October 1959, it founded its first tank regiment, the 202.",
+          "start": 100.85
+        },
+        {
+          "id": "T18",
+          "audio": "../../assets/audio/T18_narrator_b06_03.mp3",
+          "text": "That was nearly six years before Marines landed their Pattons at Da Nang.",
+          "start": 107.65
+        },
+        {
+          "id": "T19",
+          "audio": "../../assets/audio/T19_narrator_b07_01.mp3",
+          "text": "Still, heavy tanks couldn't carry infantry across flooded rice fields.",
+          "start": 114.5
+        },
+        {
+          "id": "T20",
+          "audio": "../../assets/audio/T20_narrator_b07_02.mp3",
+          "text": "That job fell to an aluminum carrier: the M113.",
+          "start": 119.75
+        },
+        {
+          "id": "T21",
+          "audio": "../../assets/audio/T21_narrator_b07_03.mp3",
+          "text": "At Ap Bac in early 1963, at least 14 gunners were killed.",
+          "start": 125.55
+        },
+        {
+          "id": "T22",
+          "audio": "../../assets/audio/T22_narrator_b07_04.mp3",
+          "text": "So South Vietnamese regiments added 46 armor shields — creating the design American units later called ACAV.",
+          "start": 131.3
+        },
+        {
+          "id": "T23",
+          "audio": "../../assets/audio/T23_narrator_b08_01.mp3",
+          "text": "Shields weren't the only improvisation.",
+          "start": 140.35
+        },
+        {
+          "id": "T24",
+          "audio": "../../assets/audio/T24_narrator_b08_02.mp3",
+          "text": "Official American histories describe South Vietnamese mechanics between 1963 and 1965 maintaining over 90% readiness.",
+          "start": 143.35
+        },
+        {
+          "id": "T25",
+          "audio": "../../assets/audio/T25_narrator_b08_03.mp3",
+          "text": "Without standard recovery trucks or spare shipments, field ingenuity kept broken metal moving.",
+          "start": 153.35
+        },
+        {
+          "id": "T26",
+          "audio": "../../assets/audio/T26_narrator_b09_01.mp3",
+          "text": "Years later, on a very different front in Laos, North Vietnamese crews faced their own mechanical wall.",
+          "start": 160.55
+        },
+        {
+          "id": "T27",
+          "audio": "../../assets/audio/T27_narrator_b09_02.mp3",
+          "text": "During the 1969 march, severe track and wheel failures crippled nearly the entire unit.",
+          "start": 167.9
+        },
+        {
+          "id": "T28",
+          "audio": "../../assets/audio/T28_narrator_b09_03.mp3",
+          "text": "Yet Vietnamese armor accounts record crews and support trucks still getting 10 of 11 tanks there.",
+          "start": 174.9
+        },
+        {
+          "id": "T29",
+          "audio": "../../assets/audio/T29_narrator_b10_01.mp3",
+          "text": "Not every carrier kept rolling, though.",
+          "start": 182.05
+        },
+        {
+          "id": "T30",
+          "audio": "../../assets/audio/T30_narrator_b10_02.mp3",
+          "text": "While the M113 thrived, the newer M114 scout vehicle bogged down climbing muddy banks.",
+          "start": 185.1
+        },
+        {
+          "id": "T31",
+          "audio": "../../assets/audio/T31_narrator_b10_03.mp3",
+          "text": "South Vietnam replaced theirs in 1964.",
+          "start": 192.7
+        },
+        {
+          "id": "T32",
+          "audio": "../../assets/audio/T32_narrator_b10_04.mp3",
+          "text": "The American Army finally dropped it in 1973. Paperwork took a little longer.",
+          "start": 197.4
+        },
+        {
+          "id": "T33",
+          "audio": "../../assets/audio/T33_narrator_b11_01.mp3",
+          "text": "That returns us to our six-barreled curiosity.",
+          "start": 204.25
+        },
+        {
+          "id": "T34",
+          "audio": "../../assets/audio/T34_narrator_b11_02.mp3",
+          "text": "Built for anti-tank battalions, Marines shrank Ontos units by late 1967.",
+          "start": 208.05
+        },
+        {
+          "id": "T35",
+          "audio": "../../assets/audio/T35_narrator_b11_03.mp3",
+          "text": "Then came Hue in February 1968.",
+          "start": 215.2
+        },
+        {
+          "id": "T36",
+          "audio": "../../assets/audio/T36_narrator_b11_04.mp3",
+          "text": "During intense street battles, Marine leaders counted on it to clear paths through masonry walls.",
+          "start": 219.35
+        },
+        {
+          "id": "T37",
+          "audio": "../../assets/audio/T37_narrator_b12_01.mp3",
+          "text": "Or look at this 45 short-ton Marine landing tractor.",
+          "start": 226.45
+        },
+        {
+          "id": "T38",
+          "audio": "../../assets/audio/T38_narrator_b12_02.mp3",
+          "text": "Notice where those Marines are sitting? Right on the roof.",
+          "start": 231.05
+        },
+        {
+          "id": "T39",
+          "audio": "../../assets/audio/T39_narrator_b12_03.mp3",
+          "text": "A photograph alone can't prove each rider's motive.",
+          "start": 234.8
+        },
+        {
+          "id": "T40",
+          "audio": "../../assets/audio/T40_narrator_b12_04.mp3",
+          "text": "Yet Marine Brigadier General William Weise recalled troops avoided riding inside because fuel tanks ran beneath the floor in mine-heavy terrain.",
+          "start": 238.85
+        },
+        {
+          "id": "T41",
+          "audio": "../../assets/audio/T41_narrator_b13_01.mp3",
+          "text": "Then there was the M551 Sheridan.",
+          "start": 247.95
+        },
+        {
+          "id": "T42",
+          "audio": "../../assets/audio/T42_narrator_b13_02.mp3",
+          "text": "When commanders earlier saw it lacking main ammunition, one called it a $300,000 machine gun platform.",
+          "start": 251.4
+        },
+        {
+          "id": "T43",
+          "audio": "../../assets/audio/T43_narrator_b13_03.mp3",
+          "text": "That procurement joke ended fast in combat.",
+          "start": 261.6
+        },
+        {
+          "id": "T44",
+          "audio": "../../assets/audio/T44_narrator_b13_04.mp3",
+          "text": "On February 15, 1969, its first action triggered a devastating blast from combustible shell casings.",
+          "start": 265.5
+        },
+        {
+          "id": "T45",
+          "audio": "../../assets/audio/T45_narrator_b13_05.mp3",
+          "text": "Other crews later praised its canister firepower, yet that first shock shook unit confidence.",
+          "start": 273.75
+        },
+        {
+          "id": "T46",
+          "audio": "../../assets/audio/T46_narrator_b14_01.mp3",
+          "text": "Meanwhile, heavy steel had already crossed from North Vietnam.",
+          "start": 281.85
+        },
+        {
+          "id": "T47",
+          "audio": "../../assets/audio/T47_narrator_b14_02.mp3",
+          "text": "In 1967, Battalion 198 drove 22 PT-76 tanks south.",
+          "start": 286.45
+        },
+        {
+          "id": "T48",
+          "audio": "../../assets/audio/T48_narrator_b14_03.mp3",
+          "text": "Before Lang Vei in February 1968, local Van Kieu villagers built bamboo rafts and carried shells across the Se Pon River.",
+          "start": 294.05
+        },
+        {
+          "id": "T49",
+          "audio": "../../assets/audio/T49_narrator_b14_04.mp3",
+          "text": "Weeks later, declassified CIA photo analysts spotted those tracks and three tanks.",
+          "start": 304.1
+        },
+        {
+          "id": "T50",
+          "audio": "../../assets/audio/T50_narrator_b15_01.mp3",
+          "text": "A year later came Ben Het, March 1969.",
+          "start": 311.95
+        },
+        {
+          "id": "T51",
+          "audio": "../../assets/audio/T51_narrator_b15_02.mp3",
+          "text": "People often call it the war's only tank-on-tank battle.",
+          "start": 316.7
+        },
+        {
+          "id": "T52",
+          "audio": "../../assets/audio/T52_narrator_b15_03.mp3",
+          "text": "Both American and Vietnamese records confirm losses on both sides, including two American tankers killed.",
+          "start": 321.25
+        },
+        {
+          "id": "T53",
+          "audio": "../../assets/audio/T53_narrator_b15_04.mp3",
+          "text": "It was only the sole clash involving American tanks.",
+          "start": 328.8
+        },
+        {
+          "id": "T54",
+          "audio": "../../assets/audio/T54_narrator_b16_01.mp3",
+          "text": "After 1971, North Vietnam mechanized Regiment 202 with Soviet BTR-50 and Chinese K-63 carriers.",
+          "start": 332.95
+        },
+        {
+          "id": "T55",
+          "audio": "../../assets/audio/T55_narrator_b16_02.mp3",
+          "text": "Like American designs, amphibious steel had real limits.",
+          "start": 342.85
+        },
+        {
+          "id": "T56",
+          "audio": "../../assets/audio/T56_narrator_b16_03.mp3",
+          "text": "Crossing the Ben Hai River in April 1972, many vehicles ran aground and suffered bombing in the open.",
+          "start": 347.55
+        },
+        {
+          "id": "T57",
+          "audio": "../../assets/audio/T57_narrator_b17_01.mp3",
+          "text": "Across Quang Tri that same spring, medium tanks collided.",
+          "start": 355.45
+        },
+        {
+          "id": "T58",
+          "audio": "../../assets/audio/T58_narrator_b17_02.mp3",
+          "text": "North Vietnam's 36-ton T-54 and T-55 tanks met South Vietnamese M48A3s.",
+          "start": 360.35
+        },
+        {
+          "id": "T59",
+          "audio": "../../assets/audio/T59_narrator_b17_03.mp3",
+          "text": "Both sides' records confirm steep losses — far from an infantry-only war.",
+          "start": 368.4
+        },
+        {
+          "id": "T60",
+          "audio": "../../assets/audio/T60_narrator_b18_01.mp3",
+          "text": "By 1975, North Vietnam concentrated over 500 armored vehicles.",
+          "start": 374.65
+        },
+        {
+          "id": "T61",
+          "audio": "../../assets/audio/T61_narrator_b18_02.mp3",
+          "text": "On April 30, tank 390, tank 843, and carrier R-15 reached Independence Palace in Saigon.",
+          "start": 381.3
+        },
+        {
+          "id": "T62",
+          "audio": "../../assets/audio/T62_narrator_b18_03.mp3",
+          "text": "Today they stand in museums, leaving one question: what actually kept hundreds of machines running?",
+          "start": 390.05
+        },
+        {
+          "id": "T63",
+          "audio": "../../assets/audio/T63_narrator_b19_01.mp3",
+          "text": "Even America's vast supply chain only met 50 to 60 percent of armor spare demands.",
+          "start": 398.25
+        },
+        {
+          "id": "T64",
+          "audio": "../../assets/audio/T64_narrator_b19_02.mp3",
+          "text": "Mechanics filled the rest by stripping wrecks and scrounging Saigon depots.",
+          "start": 404.35
+        },
+        {
+          "id": "T65",
+          "audio": "../../assets/audio/T65_narrator_b19_03.mp3",
+          "text": "And after the war, auditors opened 26 acres of containers in Okinawa lacking inventory lists.",
+          "start": 409.55
+        },
+        {
+          "id": "T66",
+          "audio": "../../assets/audio/T66_narrator_b19_04.mp3",
+          "text": "The parts were there. The inventory was not.",
+          "start": 417.0
+        },
+        {
+          "id": "T67",
+          "audio": "../../assets/audio/T67_narrator_b20_01.mp3",
+          "text": "In the end, steel never crossed Vietnam by itself.",
+          "start": 422.25
+        },
+        {
+          "id": "T68",
+          "audio": "../../assets/audio/T68_narrator_b20_02.mp3",
+          "text": "From mud-caked American Pattons to mechanics on both Vietnamese sides, human grit kept metal moving.",
+          "start": 426.7
+        },
+        {
+          "id": "T69",
+          "audio": "../../assets/audio/T69_narrator_b20_03.mp3",
+          "text": "A tank looks impressive in a museum. Keeping it alive is another story.",
+          "start": 434.3
+        },
+        {
+          "id": "T70",
+          "audio": "../../assets/audio/T70_narrator_b22_01.mp3",
+          "text": "Next, see what infantry carried beside this armor in our Weapons episode.",
+          "start": 455.5
+        }
+      ]
+    },
+    {
+      "name": "Score",
+      "kind": "bgm",
+      "clips": [
+        {
+          "id": "bgm-01-open",
+          "sound": "BGM-24",
+          "start": 0.0,
+          "end": 55.6,
+          "below_voice_db": 16,
+          "fade_in": 0.3,
+          "fade_out": 0.6,
+          "loop": true
+        },
+        {
+          "id": "bgm-02-hist",
+          "sound": "BGM-23",
+          "start": 55.6,
+          "end": 112.5,
+          "below_voice_db": 16,
+          "fade_in": 0.6,
+          "fade_out": 1.2,
+          "loop": true
+        },
+        {
+          "id": "bgm-03-apbac",
+          "sound": "BGM-22",
+          "start": 114.2,
+          "end": 160.1,
+          "below_voice_db": 21,
+          "fade_in": 0.8,
+          "fade_out": 0.8,
+          "loop": true
+        },
+        {
+          "id": "bgm-04-laos",
+          "sound": "BGM-25",
+          "start": 160.1,
+          "end": 181.6,
+          "below_voice_db": 18,
+          "fade_in": 0.6,
+          "fade_out": 0.6,
+          "loop": true
+        },
+        {
+          "id": "bgm-05-m114",
+          "sound": "BGM-24",
+          "start": 181.6,
+          "end": 214.2,
+          "below_voice_db": 16,
+          "fade_in": 0.4,
+          "fade_out": 0.8,
+          "loop": true
+        },
+        {
+          "id": "bgm-06-hue-lvtp",
+          "sound": "BGM-22",
+          "start": 215.1,
+          "end": 247.5,
+          "below_voice_db": 21,
+          "fade_in": 0.7,
+          "fade_out": 0.6,
+          "loop": true
+        },
+        {
+          "id": "bgm-07-sher-irony",
+          "sound": "BGM-24",
+          "start": 247.5,
+          "end": 259.6,
+          "below_voice_db": 16,
+          "fade_in": 0.3,
+          "fade_out": 0.8,
+          "loop": true
+        },
+        {
+          "id": "bgm-08-combat",
+          "sound": "BGM-22",
+          "start": 261.2,
+          "end": 374.2,
+          "below_voice_db": 21,
+          "fade_in": 0.9,
+          "fade_out": 0.8,
+          "loop": true
+        },
+        {
+          "id": "bgm-09-1975",
+          "sound": "BGM-26",
+          "start": 374.2,
+          "end": 397.8,
+          "below_voice_db": 17,
+          "fade_in": 0.7,
+          "fade_out": 0.6,
+          "loop": true
+        },
+        {
+          "id": "bgm-10-supply",
+          "sound": "BGM-23",
+          "start": 397.8,
+          "end": 421.8,
+          "below_voice_db": 16,
+          "fade_in": 0.5,
+          "fade_out": 0.7,
+          "loop": true
+        },
+        {
+          "id": "bgm-11-close",
+          "sound": "BGM-11",
+          "start": 421.8,
+          "end": 468.5,
+          "below_voice_db": 15,
+          "fade_in": 0.8,
+          "fade_out": 3.5,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "name": "Spot Effects",
+      "kind": "sfx",
+      "clips": [
+        {
+          "id": "sfx-rt-00",
+          "sound": "SFX-25",
+          "start": 0.0,
+          "end": 15.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-01",
+          "sound": "SFX-25",
+          "start": 15.0,
+          "end": 30.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-02",
+          "sound": "SFX-25",
+          "start": 30.0,
+          "end": 45.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-03",
+          "sound": "SFX-25",
+          "start": 45.0,
+          "end": 60.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-04",
+          "sound": "SFX-25",
+          "start": 60.0,
+          "end": 75.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-05",
+          "sound": "SFX-25",
+          "start": 75.0,
+          "end": 90.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-06",
+          "sound": "SFX-25",
+          "start": 90.0,
+          "end": 105.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-07",
+          "sound": "SFX-25",
+          "start": 105.0,
+          "end": 120.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-08",
+          "sound": "SFX-25",
+          "start": 120.0,
+          "end": 135.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-09",
+          "sound": "SFX-25",
+          "start": 135.0,
+          "end": 150.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-10",
+          "sound": "SFX-25",
+          "start": 150.0,
+          "end": 165.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-11",
+          "sound": "SFX-25",
+          "start": 165.0,
+          "end": 180.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-12",
+          "sound": "SFX-25",
+          "start": 180.0,
+          "end": 195.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-13",
+          "sound": "SFX-25",
+          "start": 195.0,
+          "end": 210.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-14",
+          "sound": "SFX-25",
+          "start": 210.0,
+          "end": 225.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-15",
+          "sound": "SFX-25",
+          "start": 225.0,
+          "end": 240.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-16",
+          "sound": "SFX-25",
+          "start": 240.0,
+          "end": 255.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-17",
+          "sound": "SFX-25",
+          "start": 255.0,
+          "end": 270.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-18",
+          "sound": "SFX-25",
+          "start": 270.0,
+          "end": 285.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-19",
+          "sound": "SFX-25",
+          "start": 285.0,
+          "end": 300.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-20",
+          "sound": "SFX-25",
+          "start": 300.0,
+          "end": 315.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-21",
+          "sound": "SFX-25",
+          "start": 315.0,
+          "end": 330.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-22",
+          "sound": "SFX-25",
+          "start": 330.0,
+          "end": 345.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-23",
+          "sound": "SFX-25",
+          "start": 345.0,
+          "end": 360.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-24",
+          "sound": "SFX-25",
+          "start": 360.0,
+          "end": 375.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-25",
+          "sound": "SFX-25",
+          "start": 375.0,
+          "end": 390.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-26",
+          "sound": "SFX-25",
+          "start": 390.0,
+          "end": 405.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-27",
+          "sound": "SFX-25",
+          "start": 405.0,
+          "end": 420.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-28",
+          "sound": "SFX-25",
+          "start": 420.0,
+          "end": 435.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-29",
+          "sound": "SFX-25",
+          "start": 435.0,
+          "end": 450.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-30",
+          "sound": "SFX-25",
+          "start": 450.0,
+          "end": 465.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-31",
+          "sound": "SFX-25",
+          "start": 465.0,
+          "end": 468.5,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-open",
+          "sound": "SFX-51",
+          "start": 0.05,
+          "gain_db": -16
+        },
+        {
+          "id": "sfx-macov",
+          "sound": "SFX-28",
+          "start": 41.35,
+          "gain_db": -18
+        },
+        {
+          "id": "sfx-m41",
+          "sound": "SFX-51",
+          "start": 78.85,
+          "gain_db": -16
+        },
+        {
+          "id": "sfx-apbac-shift",
+          "sound": "SFX-48",
+          "start": 112.9,
+          "gain_db": -22
+        },
+        {
+          "id": "sfx-m114-tick",
+          "sound": "SFX-04",
+          "start": 197.1,
+          "gain_db": -18
+        },
+        {
+          "id": "sfx-hue-shift",
+          "sound": "SFX-48",
+          "start": 214.4,
+          "gain_db": -22
+        },
+        {
+          "id": "sfx-sher-shift",
+          "sound": "SFX-48",
+          "start": 259.9,
+          "gain_db": -22
+        },
+        {
+          "id": "sfx-cia-paper",
+          "sound": "SFX-28",
+          "start": 303.7,
+          "gain_db": -18
+        },
+        {
+          "id": "sfx-okinawa",
+          "sound": "SFX-04",
+          "start": 416.7,
+          "gain_db": -18
+        },
+        {
+          "id": "sfx-sources",
+          "sound": "SFX-05",
+          "start": 442.6,
+          "gain_db": -16
+        }
+      ]
+    }
+  ]
+}
