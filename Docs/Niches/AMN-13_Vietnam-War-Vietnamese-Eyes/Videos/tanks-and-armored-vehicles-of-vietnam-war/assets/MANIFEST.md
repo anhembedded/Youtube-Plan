@@ -42,7 +42,7 @@
 
 ### 2.1. Mười một Đoạn Phim Đã Tải, Cắt Sạch & Kiểm Mắt Khung Đầu–Giữa–Cuối (`assets/clips/`, `0` lỗi giải mã `ffmpeg`)
 
-> Mọi tệp đều đã nâng cấp từ bản gốc `.mpeg` / `.webm` trên Archive.org / Wikimedia Commons (`0` bản `320×240` còn lại), chạy `ffprobe`, kiểm `ffmpeg -v error decode = 0`, tách âm (`-an`), cắt sạch khỏi slates/clappers và xem trực tiếp bảng tiếp xúc `Start / Mid / End`. Toàn bộ giữ đúng tỷ lệ gốc (`fit: "contain"` mở rộng vùng hình hợp lý trên nền Dark Cinematic `D-217`, không ép hộp nhỏ).
+> Mọi tệp đều đã nâng cấp từ bản gốc `.mpeg` / `.webm` trên Archive.org / Wikimedia Commons (`0` bản `320×240` còn lại), chạy `ffprobe` (kiểm cả `SAR`/`DAR`), kiểm `ffmpeg -v error decode = 0`, tách âm (`-an`), cắt sạch khỏi slates/clappers và xem trực tiếp bảng tiếp xúc `Start / Mid / End`. Kết quả `ffprobe` tỷ lệ hiển thị gốc (`2026-12-15`): `VF-03..06, 08..11` (`720×480` coded raster, `SAR 8:9`, **`DAR 4:3`**), `VF-01..02` (`720×480` raster, `SAR 131:144`, `DAR 131:96` `~4:3`), `VF-07` (`640×360`, `16:9` vuông). Toàn bộ giữ đúng tỷ lệ hiển thị gốc `DAR` (không bó khung hộp giả hay upscale giả chi tiết).
 
 | Mã | Tệp cục bộ (`< 50 MiB`) | Cơ quan & URL gốc (`Catalogue`) | Ngày & Địa điểm | Nội dung kiểm mắt & Giá trị kể chuyện | `In/Out` từ cuộn gốc (`Thời lượng`) | Lớp & Hạn chế | Quyền & Thương mại | Chất lượng (`px` / `fps` / `MiB`) |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :---: |
