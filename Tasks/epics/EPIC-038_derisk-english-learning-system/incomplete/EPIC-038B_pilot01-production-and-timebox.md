@@ -77,6 +77,8 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 
 ## Resume
 
+- **2026-12-16 · Bàn giao sang PC.** Mở [handover AMN-15](../../../../Docs/Niches/AMN-15_English-Learning-System/HANDOVER.md) để tìm bản Long Private và xác minh trạng thái Studio, lấy đúng MP4 nếu cần chuyển máy, rồi duyệt Blueprint Short v1.3.
+
 - **2026-12-16 · Learner-Centric Packaging.** [Publish Pack v1.2](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/publish/Publish-Pack.md) ưu tiên title A về cách nói về cuối tuần. Owner chốt ứng viên trên bản khóa. Ghi hiệu quả bằng dữ liệu thực sau khi phát hành. SRT và nghiệm thu bản dựng còn mở.
 
 - **2026-12-16 · Hoàn thiện gói đăng Long.** [Publish Pack v1.1](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/publish/Publish-Pack.md) đối chiếu mẫu AMN-13, có copy Studio, A/B/C, Notebook đã xác minh và kế hoạch End Screen. Tiếp tục khóa SRT, rà nguồn âm và hai cue trên đúng MP4, phản biện và nghiệm thu trước khi đăng.

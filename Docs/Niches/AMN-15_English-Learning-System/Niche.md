@@ -8,6 +8,8 @@
 | Trạng thái | **De-risk bước 1a (`EPIC-038D/E` + `EPIC-040A..F`: xây lát cắt Đợt 1 `vidkit.comic` & chạy Spike `S-2` `15–20s` `Gemma × Cap`; giữ khóa Pilot dài `EPIC-038B`)** |
 | Nối với | [Creative Vision (`2026-12-03`)](Research/Creative-Vision-and-Animation-Direction.md) · [CVLS `v0.1`](Research/Comic-Visual-Language-System_CVLS.md) · [Spike `S-2` (`15–20s`)](Research/S2_cvls-coffee-spill-spike.md) · [Hồ sơ Kênh (`Channel/`)](Channel/README.md) · [Discover của ngách](Research/Discover.md) · [Ứng viên SL-04](Research/Series-28-Day-Evaluation.md) · [Mẫu M-01](Research/Sample_Show-Dont-Explain_I-Didnt-Mean-To.md) · [Ý tưởng ZUP-01](Research/Character-Universe_Zodiac-Urban-Pop_ZUP01.md) · [Character Bible (`6` nhân vật)](Channel/Zodiac-Universe_Character-Bible.md) · [Visual References (`BP-01..BP-28`)](Channel/visual-references/README.md) · [Nguồn riêng](Sources.md) · [EPIC-037](../../../Tasks/epics/EPIC-037_discover-english-learning-system/README.md) · [EPIC-038](../../../Tasks/epics/EPIC-038_derisk-english-learning-system/README.md) · [EPIC-040](../../../Tasks/epics/EPIC-040_vidkit-comic-module-and-character-bundles/README.md) · [Clarify G1, G2, G3](../../Project-Management/Initiation-phase/Clarify/Clarify.md) · [Niche-Criteria](../../Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md) |
 
+[Bàn giao Pilot 01 trên PC](HANDOVER.md) · trạng thái Long/Short, file cần chuyển và bước tiếp theo.
+
 ## At a glance
 | | |
 | :--- | :--- |
