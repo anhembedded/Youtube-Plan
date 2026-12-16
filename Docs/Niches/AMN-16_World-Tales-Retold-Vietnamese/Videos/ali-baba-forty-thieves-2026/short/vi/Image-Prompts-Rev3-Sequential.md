@@ -86,7 +86,8 @@ Matched end frame of AX06A with same viewpoint, seam and rock geometry; Cassim h
 
 ## AX07C
 
-- **Đích:** images/AX07C_rev3.jpg. **Khổ:** dọc 9:16.
+- **Đích ban đầu:** images/AX07C_rev3.jpg. **Khổ:** dọc 9:16.
+- **Bản Final sau review 1 fps.** [AX07C Final](images/AX07C_final.jpg) dùng lại tạo hình, tư thế phủi tay và nguồn sáng của AX07C. Lùi máy để thấy toàn thân Cassim ở trái, bốn bao và vài đồng vàng ở phải. Không gian dưới bao dành cho phụ đề. ImageGen, 941 × 1672. SHA-256 `26a2acc0caa9fb289ac67e709180f8f531f36985893792e1728af350dd001a4f`.
 - **Tham chiếu:** VA-14; VA-06; Cassim-reference.
 
 ```text

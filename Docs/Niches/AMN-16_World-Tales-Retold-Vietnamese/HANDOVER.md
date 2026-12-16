@@ -1,6 +1,6 @@
 # Handover Ngách `AMN-16` — *World Tales Retold (Tiếng Việt)*
 
-- **Cập nhật 2026-12-17.** Đã dựng Rev 3 Full HD từ [timeline JSON của VP-046_vi](Videos/ali-baba-forty-thieves-2026/produce/VP-046_vi/README.md). [MP4 duyệt 540 × 960](Videos/ali-baba-forty-thieves-2026/short/vi/preview/rev3/Rev3-art-review-80s.mp4) lưu bước đối chiếu trước khi dựng JSON.
+- **Cập nhật 2026-12-17.** Đã dựng Rev 3 Final Full HD từ [timeline JSON của VP-046_vi](Videos/ali-baba-forty-thieves-2026/produce/VP-046_vi/README.md). [MP4 duyệt 540 × 960](Videos/ali-baba-forty-thieves-2026/short/vi/preview/rev3/Rev3-art-review-80s.mp4) lưu bước đối chiếu trước khi dựng JSON.
 - **Branch làm việc:** `main` (đã hợp nhất với worktree `codex/amn16-ali-baba-short` theo chỉ đạo trực tiếp của Owner; làm tiếp trên `main` hoặc tách worktree mới theo [D-173](../../Decisions/D-173_per-niche-git-worktree-production.md) khi cần dựng song song)
 - **Các đầu việc đang mở:**
   1. **Ali Baba Short · `VP-046_vi`:** **`🟢 PASS (QG-7)` / `🟢 ĐÃ DUYỆT HG-2` → Chờ Owner `🔴 HG-3`** · [Báo cáo QC cuối `08_FINAL_QC.md`](Videos/ali-baba-forty-thieves-2026/short/vi/08_FINAL_QC.md) · [Gói xuất bản `Publish-Pack.md`](Videos/ali-baba-forty-thieves-2026/short/vi/publish/Publish-Pack.md) · [Báo cáo QG-7](Videos/ali-baba-forty-thieves-2026/short/07_REVIEW_REPORT.md) · [Trang duyệt](Videos/ali-baba-forty-thieves-2026/short/vi/06_VISUAL_STORYBOARD_review.html).
@@ -50,9 +50,9 @@
 ## Resume
 
 - **Sửa theo review 2026-12-17.** [AX15](Videos/ali-baba-forty-thieves-2026/short/vi/images/AX15_rev3.jpg) cho thấy rõ một cánh tay nối từ vai đến bàn tay áp đá. Tay còn lại khuất sau thân. Đã cập nhật S15 và đầu S16 trong MP4 duyệt.
-- **Kết quả:** [Rev 3 Full HD](Videos/ali-baba-forty-thieves-2026/produce/VP-046_vi/README.md) đã dựng từ 32 trạng thái của 7 trang trong VidKit, có 2.421 khung và 37 cue âm trùng mốc Rev 2. Lint và kiểm giải mã MKV đã qua.
+- **Kết quả:** [Rev 3 Full HD](Videos/ali-baba-forty-thieves-2026/produce/VP-046_vi/README.md) đã dựng từ 31 trạng thái của 7 trang trong VidKit, có 2.421 khung và 37 cue âm trùng mốc Rev 2. Lint và kiểm giải mã MKV đã qua.
 - **Còn mở:** Owner duyệt bản MKV có tiếng và độ nét ở Full HD. QG-7, HG-2 và HG-3 của Rev 3 còn mở. [Hồ sơ ảnh](Videos/ali-baba-forty-thieves-2026/short/vi/preview/rev3/Rev3-art-register.json) ghi pixel gốc và hash.
-- **Bước tiếp:** [Review Rev 3 ở 1 fps](Videos/ali-baba-forty-thieves-2026/short/vi/08_REV3_FRAME_REVIEW.md) đã xem 81 khung. Sửa nhịp mở quy mô S04 trước và kiểm lại S07–S08, S14 trên bản dựng kế tiếp.
+- **Bước tiếp:** [Review Rev 3 ở 1 fps](Videos/ali-baba-forty-thieves-2026/short/vi/08_REV3_FRAME_REVIEW.md) đã xem 81 khung. Đã sửa nhịp mở quy mô S04, lùi máy để đọc đống bao ở S07–S08 và mở toàn khung kỵ mã ở S14. Owner xem bản MKV Final trên điện thoại.
 
 ## 3. Hướng Dẫn Nhanh & Kiểm Định Trước Commit
 

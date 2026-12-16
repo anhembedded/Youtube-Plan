@@ -134,6 +134,7 @@
 | `VA-28` | Rev 3 · AX12A · Cassim ngồi sụp · `images/AX12A_rev3.jpg` | AI ImageGen | In-house |
 | `VA-29` | Rev 3 · AX12B · Bao và xu bỏ lại · `images/AX12B_rev3.jpg` | AI ImageGen | In-house |
 | `VA-30` | Rev 3 · AX15 · Cassim áp một tay vào cửa đá · `images/AX15_rev3.jpg` | AI ImageGen | In-house |
+| `VA-31` | Rev 3 Final · AX07C · Cassim phủi tay cạnh đống bao vàng đã chất · `images/AX07C_final.jpg` | AI ImageGen | In-house |
 | `VO-01` | Thoại T01 · `voice/T01_narrator_b01.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |
 | `VO-02` | Thoại T02 · `voice/T02_narrator_b01.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |
 | `VO-03` | Thoại T03 · `voice/T03_narrator_b01.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |

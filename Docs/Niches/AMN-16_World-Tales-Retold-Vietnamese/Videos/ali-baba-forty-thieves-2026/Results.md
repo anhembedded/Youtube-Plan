@@ -1,6 +1,6 @@
 # Số đo Hiệu quả Video (Video Performance Results)
 
-> Bản dựng mới nhất là [Rev 3 bằng VidKit](produce/VP-046_vi/README.md), chờ nghiệm thu. Mục 2.0 lưu số đo Rev 2 để đối chiếu.
+> Bản dựng mới nhất là [Rev 3 Final bằng VidKit](produce/VP-046_vi/README.md), chờ nghiệm thu. Mục 2.0 lưu số đo Rev 2 để đối chiếu.
 
 - **Video:** Có cả kho vàng, nhưng quên mất mật khẩu (`ali-baba-forty-thieves-2026`)
 - **Ngách:** `AMN-16_World-Tales-Retold-Vietnamese`
@@ -22,6 +22,8 @@
 ## 2. Số đo Hiệu quả theo Từng Biến thể (Variant Analytics Snapshots)
 
 ### 2.0 Kiểm bản dựng kỹ thuật trước khi đăng (Pre-publish Technical Verification)
+
+- **Rev 3 Final · 2026-12-17 · `72cf3290dca4`.** Đã sửa và [kiểm lại ba điểm hình](short/vi/08_REV3_FRAME_REVIEW.md#kiểm-lại-sau-sửa-trên-rev-3-final). MKV 1080 × 1920, 30 fps, 2.421 khung, 80,70 s. Giải mã hết tệp. [Hồ sơ dựng và kiểm bản Final](produce/VP-046_vi/README.md#kiểm-bản-final).
 
 - **Rev 3 · 2026-12-17 · `85e1b5f9b33e` · REVISE.** [Review 81 khung, mỗi giây một khung](short/vi/08_REV3_FRAME_REVIEW.md) ghi một lỗi cao ở S04 và hai lỗi thấp ở S07–S08, S14.
 

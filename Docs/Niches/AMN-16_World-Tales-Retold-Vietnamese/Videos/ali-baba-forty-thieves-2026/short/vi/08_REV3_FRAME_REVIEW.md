@@ -22,3 +22,11 @@ Bản kiểm là MKV trong [manifest VP-046_vi](../../produce/VP-046_vi/build-ma
 | 1:11–1:20 | AX15 cho thấy một cánh tay áp đá, tay kia khuất sau thân. Mẫu 1:17 và 1:18 cho thấy cú chuyển từ cửa đá sang cửa gỗ. CTA đọc được ở 1:19–1:20. |
 
 Không thấy khung đen toàn màn hình hoặc phụ đề đè mặt trong 81 mẫu. Lượt này kiểm hình và chữ đã xuất ở 1 fps. Các chuyển động ngắn giữa hai mẫu, âm thanh và độ đọc trên điện thoại còn mở.
+
+## Kiểm lại sau sửa trên Rev 3 Final
+
+- S04 cắt từ chi tiết rương và đai sang toàn đoàn lúc 15,43 s. Khung 0:16 (#481) thấy cả người dẫn, đàn la và chiều sâu đường núi.
+- S07–S08 dùng AX07C Final. Khung 0:38–0:39 (#1141, #1171) thấy bàn tay phủi bụi, cả hai chân đứng trên nền và bốn bao đã chất.
+- S14 dùng kỵ mã toàn khung từ 68,17 s. Khung 1:09–1:10 (#2071, #2101) đọc rõ ba bóng kỵ mã và đường núi. Đã kiểm AX15 ở 1:12 (#2161).
+
+Đã trích 81 mẫu ở 1 fps từ MKV Final, đối chiếu những mốc sửa và rà sai khác hình trên cả 81 cặp mẫu. Ở các giây ngoài đoạn sửa, chênh lệch độ sáng trung bình giữa hai bản tối đa 0,44/255 khi đo trên khung 135 × 240. Bằng chứng cục bộ nằm ở `build/rev3-final-review/before-after.jpg`.

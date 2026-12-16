@@ -1,6 +1,6 @@
 {
   "schema": "timeline/1",
-  "comment": "VP-046_vi Rev 3 · 7 trang, 32 trạng thái, 2421 khung. Giữ thoại, SFX, ambience và BGM của Rev 2. Nối 0,01 s được VidKit làm tròn thành 0 frame ở 30 fps để cắt cứng, ghi đè hòa hình mặc định của AMN-16.",
+  "comment": "VP-046_vi Rev 3 Final · 7 trang, 31 trạng thái, 2421 khung. S04 cắt thẳng từ chi tiết sang toàn đoàn, AX07C khoe đủ bao và cử chỉ, S14 kỵ mã toàn khung. Giữ 37 cue âm của Rev 2. Nối 0,01 s được VidKit làm tròn thành 0 frame ở 30 fps để cắt cứng.",
   "pictures": {
     "AX01": {
       "file": "../../short/vi/images/VA-01_ket-trong-hang.jpg"
@@ -45,7 +45,7 @@
       "file": "../../short/vi/images/VA-06_bao-vang.jpg"
     },
     "AX07C": {
-      "file": "../../short/vi/images/AX07C_rev3.jpg"
+      "file": "../../short/vi/images/AX07C_final.jpg"
     },
     "AX08": {
       "file": "../../short/vi/images/VA-07_goi-sai.jpg"
@@ -506,48 +506,8 @@
           "source": "backdrop"
         },
         {
-          "id": "S04-P06",
-          "start": 15.433333333333334,
-          "end": 17.6,
-          "layer": {
-            "fx": "comic-panel",
-            "kind": "inset",
-            "picture": "AX04A",
-            "polygon": [
-              [
-                0.05,
-                0.12
-              ],
-              [
-                0.95,
-                0.12
-              ],
-              [
-                0.95,
-                0.49
-              ],
-              [
-                0.05,
-                0.49
-              ]
-            ],
-            "placement": "panel",
-            "border_width_ratio": 0,
-            "focal": [
-              0.28976035,
-              0.48609401
-            ],
-            "zoom": 1.92857143
-          },
-          "transition": {
-            "fx": "FX-11",
-            "seconds": 0.01
-          },
-          "source": "backdrop"
-        },
-        {
           "id": "S04-P07",
-          "start": 17.6,
+          "start": 15.433333333333334,
           "end": 21.833333333333332,
           "layer": {
             "fx": "comic-panel",
@@ -585,7 +545,7 @@
                 "ease": "linear"
               },
               {
-                "t": 4.2,
+                "t": 6.38,
                 "scale": 1.02
               }
             ]
@@ -978,7 +938,7 @@
             "placement": "panel",
             "border_width_ratio": 0,
             "focal": [
-              0.50001063,
+              0.5,
               0.5
             ],
             "zoom": 1.0,
@@ -1029,7 +989,7 @@
             "placement": "panel",
             "border_width_ratio": 0,
             "focal": [
-              0.50001063,
+              0.5,
               0.5
             ],
             "zoom": 1.0,
@@ -1516,29 +1476,40 @@
             "picture": "AX14",
             "polygon": [
               [
-                0.05,
-                0.12
+                0,
+                0
               ],
               [
-                0.95,
-                0.12
+                1,
+                0
               ],
               [
-                0.95,
-                0.35
+                1,
+                1
               ],
               [
-                0.05,
-                0.35
+                0,
+                1
               ]
             ],
             "placement": "panel",
             "border_width_ratio": 0,
             "focal": [
               0.5,
-              0.42555556
+              0.5
             ],
-            "zoom": 1.0
+            "zoom": 1,
+            "keys": [
+              {
+                "t": 0,
+                "scale": 1,
+                "ease": "linear"
+              },
+              {
+                "t": 2.11,
+                "scale": 1.02
+              }
+            ]
           },
           "transition": {
             "fx": "FX-11",
@@ -1802,58 +1773,6 @@
               "box": [
                 54,
                 806,
-                1026,
-                1229
-              ]
-            }
-          }
-        },
-        {
-          "id": "S04-P06-AX04B",
-          "start": {
-            "with": "S04-P06"
-          },
-          "end": {
-            "after": "S04-P06"
-          },
-          "layer": {
-            "fx": "comic-panel",
-            "kind": "inset",
-            "picture": "AX04B",
-            "polygon": [
-              [
-                0.05,
-                0.5
-              ],
-              [
-                0.95,
-                0.5
-              ],
-              [
-                0.95,
-                0.64
-              ],
-              [
-                0.05,
-                0.64
-              ]
-            ],
-            "placement": "panel",
-            "border_width_ratio": 0,
-            "focal": [
-              0.5,
-              0.49155556
-            ],
-            "zoom": 1.0,
-            "enter_seconds": 0.26666666666666666,
-            "enter_offset": [
-              0,
-              -0.14
-            ],
-            "mask": {
-              "box": [
-                54,
-                960,
                 1026,
                 1229
               ]
@@ -2196,45 +2115,6 @@
                 1229
               ]
             }
-          }
-        },
-        {
-          "id": "S14-P28-AX13",
-          "start": {
-            "with": "S14-P28"
-          },
-          "end": {
-            "after": "S14-P28"
-          },
-          "layer": {
-            "fx": "comic-panel",
-            "kind": "inset",
-            "picture": "AX13",
-            "polygon": [
-              [
-                0.05,
-                0.36
-              ],
-              [
-                0.95,
-                0.36
-              ],
-              [
-                0.95,
-                0.64
-              ],
-              [
-                0.05,
-                0.64
-              ]
-            ],
-            "placement": "panel",
-            "border_width_ratio": 0,
-            "focal": [
-              0.5,
-              0.314
-            ],
-            "zoom": 1.0
           }
         },
         {
