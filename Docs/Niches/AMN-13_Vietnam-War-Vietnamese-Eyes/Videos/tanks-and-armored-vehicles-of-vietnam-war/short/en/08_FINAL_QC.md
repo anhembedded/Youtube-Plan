@@ -50,7 +50,7 @@
 <!-- REQUIRED: PUBLISH_PACK_AUDIT -->
 - [x] **Khớp Packaging Tầng 1 & Blueprint (`Packaging-to-Opening Continuity`):** 3 phương án tiêu đề (`45 / 37 / 47` ký tự, tất cả `<= 55` ký tự chuẩn di động; `0` công thức AI, `0` gạch dài/từ cấm `"tiny tank"` hoặc `"The Thing"`) và `cover_9x16.jpg` nối trực tiếp với cửa mở `VF-11` (`0–3.6 s`) & `short/03_DIRECTOR_BLUEPRINT.md`.
 - [x] **Sạch mã nội bộ trong khối Copy-Paste:** Toàn bộ khối `Description`, `Caption Reels`, và `Pinned Comment` (`D-053`) trong [`publish/Publish-Pack.md`](publish/Publish-Pack.md) & [`publish/Episode-Research-Notes.md`](publish/Episode-Research-Notes.md) đã kiểm sạch **100% mã nội bộ (`[SRC-nn]`, `[F-nn]`, `VA-nn`, `VF-nn`, `Bnn`, `VD-nn`)**.
-- [x] **Ảnh bìa / Thumbnail & Màn hình kết:** Đã xuất và mở kiểm tra trực tiếp bằng mắt [`photo-set/cover_9x16.jpg`](../../photo-set/cover_9x16.jpg) & [`publish/cover_9x16.jpg`](publish/cover_9x16.jpg) (`VA-10` màu 1967, nhãn nguồn trên đỉnh, tựa `M50 Ontos / Six 106mm Rifles · Hue 1968` trong vùng vàng 20–65%, đáy thoáng sạch 28%); `S11` giữ trống `Related Video`.
+- [x] **Ảnh bìa / Thumbnail & Màn hình kết:** Đã xuất & mở kiểm trực tiếp bản cập nhật `v2` (`1080×1920`) [`photo-set/cover_9x16.jpg`](../../photo-set/cover_9x16.jpg) & [`publish/cover_9x16.jpg`](publish/cover_9x16.jpg) (`VA-12` ảnh thật `6` nòng `106mm`, tựa `WHERE ARE THE TANKS?`, sạch `15%` đỉnh & `26%` đáy, kèm dự phòng `cover_9x16_alt_built.jpg` trên `VA-10`); `S11` giữ trống `Related Video`.
 - [x] **Sản phẩm bàn giao đặc thù của ngách (`[QG8-CRIT-6]`):** Đã đồng bộ [`publish/Episode-Research-Notes.md`](publish/Episode-Research-Notes.md) với timecode khớp chính xác `0.00–58.80 s` và `prepublish.py` `PP-1..PP-15 PASS`.
 
 ---

@@ -16,7 +16,7 @@
 | :--- | :--- | :--- |
 | **Video chuẩn (`.mkv`, ưu tiên tải YouTube `D-185`)** | [`VP-041_en`](../../../produce/VP-041_en/project.json) $\rightarrow$ `produce/VP-041_en/build/tanks-and-armored-vehicles-of-vietnam-war.mkv` | `1080×1920` (`9:16`), `30 fps`, `58.80 s` (`1,764` frames), `10.33 MiB`, `sha256_12: 06cb26b68e16`, `c2pa = 0`, `-14.2 LUFS / -1.1 dBTP` |
 | **Phụ đề rời YouTube (`.srt`)** | `produce/VP-041_en/build/tanks-and-armored-vehicles-of-vietnam-war_CC_youtube.srt` | `24` cues `TX-1..4 PASS`, soft track `subrip eng default=0 forced=0` (`d910e6688a15`, `D-185`) |
-| **Ảnh bìa dọc `9:16` (`.jpg`)** | [`cover_9x16.jpg`](cover_9x16.jpg) & [`photo-set/cover_9x16.jpg`](../../../photo-set/cover_9x16.jpg) | `1080×1920`, nền ảnh `VA-10` màu 1967 trong vùng vàng `20–65%`, chữ **`M50 Ontos / Six 106mm Rifles · Hue 1968`**, đáy `28%` thoáng sạch |
+| **Ảnh bìa dọc `9:16` (`.jpg`)** | [`cover_9x16.jpg`](cover_9x16.jpg) & [`photo-set/cover_9x16.jpg`](../../../photo-set/cover_9x16.jpg) *(dự phòng: [`cover_9x16_alt_built.jpg`](../../../photo-set/cover_9x16_alt_built.jpg))* | `1080×1920`, ảnh thật `VA-12` (`6` nòng `106mm` USMC, `0%` AI), tựa **`WHERE ARE THE TANKS?`** trong vùng vàng, đáy `26%` thoáng sạch |
 | **Nền tảng mục tiêu (`D-046`)** | **1.** YouTube Shorts · **2.** Facebook Reels | TikTok đã loại theo `D-046`; chỉ tải file sạch không watermark nền tảng khác |
 | **Biến đổi cần ghi nhận (`PM-9`)** | Tập #06 (*EP-06*) Short phễu (`D-088`) | `Profile A Short`, `58.80 s`, `Chuck Miller · eleven_v4`, bản đồ Huế Natural Earth 3 stage (`D-147`), `5` clip lưu trữ + ảnh Huế Citadel (`VA-24`) & kíp xe (`VA-25`) |
 
@@ -112,10 +112,10 @@ Full claim-to-source ledger and evidence limits live in our Episode Research Not
 M50 Ontos, M50 Ontos Vietnam, Ontos Vietnam War, Vietnam War armored vehicles, Vietnam War tanks, Battle of Hue 1968, US Marine Corps history, military history, Where They Stood
 ```
 
-### 1.3b. Cover / thumbnail direction — giữ nguyên bản dựng `VP-041_en`
+### 1.3b. Cover / thumbnail đã cập nhật & kiểm mắt (`2026-12-16` — `0%` AI)
 
-- **Cover hiện có (`cover_9x16.jpg`):** giữ làm bản mặc định (nền ảnh `VA-10` màu 1967, chữ `M50 Ontos / Six 106mm Rifles · Hue 1968`, đáy `28%` thoáng sạch).
-- **Ứng viên bổ trợ theo Title A (tùy chọn cho Owner nếu muốn tái xuất ảnh bìa):** một ảnh Ontos lưu trữ đã kiểm quyền, chủ thể lớn, tương phản rõ, text tối giản `BUILT TO HUNT TANKS` nằm gọn trong vùng `20–65%` chiều cao, không dán khung trang trí hay dùng ảnh AI.
+- **Cover mặc định mới ([`cover_9x16.jpg`](cover_9x16.jpg)):** Dựng `1080×1920` từ ảnh bảo tàng thật `VA-12` (`6` nòng `106mm` thật, nhãn `MUSEUM PHOTO · USMC M50 ONTOS (6x 106MM)`), tựa đậm trắng–đỏ **`WHERE ARE THE TANKS?`**, chừa sạch `15%` trên và `26%` đáy.
+- **Cover dự phòng ([`cover_9x16_alt_built.jpg`](../../../photo-set/cover_9x16_alt_built.jpg)):** Dựng `1080×1920` từ ảnh màu lưu trữ Việt Nam `1967` thật (`VA-10`, nhãn `ARCHIVAL PHOTO · VIETNAM 1967 (PD)`), tựa **`BUILT TO HUNT TANKS`**, dùng thay thế nếu Owner muốn đổi sang ảnh thực địa 1967.
 
 ### 1.4. Các ô chọn nhanh trong YouTube Studio (`Platform-Settings.md` `CH-5`)
 
