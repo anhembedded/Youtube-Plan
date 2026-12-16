@@ -1,12 +1,9 @@
 {
   "schema": "timeline/1",
-  "comment": "EP-06 Long 16:9 (VP-042_en) Dark Cinematic Theme (#0E1217, 0 side-blur) + classic S01 VF-11 Ontos live hook + themed S04b Episode Title screen.",
+  "comment": "EP-06 Long 16:9 (VP-042_en) v1.3: EP-03 Natural Earth progressive maps, +6dB BGM, varied Pan/Tilt/Zoom-Out moves, Wipe/SoftOpen/Cut/Crossfade transitions, and additional VF footage.",
   "pictures": {
     "PL-301": {
       "file": "plates/PL-301_title-ontos.png"
-    },
-    "PL-302": {
-      "file": "plates/PL-302_va10-ontos-16x9.jpg"
     },
     "PL-303": {
       "file": "plates/PL-303_ontos-callout.png"
@@ -14,86 +11,11 @@
     "PL-304": {
       "file": "plates/PL-304_three-forces-16x9.jpg"
     },
-    "PL-339": {
-      "file": "plates/PL-304b_episode-title-16x9.jpg"
-    },
     "PL-305": {
       "file": "plates/PL-305_macov-survey.png"
     },
-    "PL-306": {
-      "file": "plates/PL-306_va01-patton-16x9.jpg"
-    },
-    "PL-307": {
-      "file": "plates/PL-307_m41-arvn-16x9.jpg"
-    },
-    "PL-308": {
-      "file": "plates/PL-308_va08-captured-m41-16x9.jpg"
-    },
-    "PL-309": {
-      "file": "plates/PL-309_202-timeline.png"
-    },
-    "PL-310": {
-      "file": "plates/PL-310_va15-t54-museum-16x9.jpg"
-    },
-    "PL-311": {
-      "file": "plates/PL-311_va03-acav-16x9.jpg"
-    },
-    "PL-312": {
-      "file": "plates/PL-312_va19-pt76-tracks-16x9.jpg"
-    },
     "PL-313": {
       "file": "plates/PL-313_le-xuan-kien.png"
-    },
-    "PL-314": {
-      "file": "plates/PL-314_m114-vs-m113-16x9.jpg"
-    },
-    "PL-315": {
-      "file": "plates/PL-315_va12-barrels-16x9.jpg"
-    },
-    "PL-316": {
-      "file": "plates/PL-316_va11-hue-16x9.jpg"
-    },
-    "PL-317": {
-      "file": "plates/PL-317_va14-lvtp5-roof-16x9.jpg"
-    },
-    "PL-318": {
-      "file": "plates/PL-318_va16-sheridan-jungle-16x9.jpg"
-    },
-    "PL-319": {
-      "file": "plates/PL-319_va17-sheridan-color-16x9.jpg"
-    },
-    "PL-320": {
-      "file": "plates/PL-320_cia-l4878-pt76-16x9.jpg"
-    },
-    "PL-321": {
-      "file": "plates/PL-321_va18-benhet-16x9.jpg"
-    },
-    "PL-322": {
-      "file": "plates/PL-322_btr50-k63-16x9.jpg"
-    },
-    "PL-323": {
-      "file": "plates/PL-323_quangtri-1972-16x9.jpg"
-    },
-    "PL-324": {
-      "file": "plates/PL-324_va21-t54-848-16x9.jpg"
-    },
-    "PL-325": {
-      "file": "plates/PL-325_va05-m88-16x9.jpg"
-    },
-    "PL-326": {
-      "file": "plates/PL-326_okinawa-26acres-16x9.jpg"
-    },
-    "PL-327": {
-      "file": "plates/PL-327_va23-mud-wash-16x9.jpg"
-    },
-    "PL-328": {
-      "file": "plates/PL-328_closing-museum-16x9.jpg"
-    },
-    "PL-329": {
-      "file": "plates/PL-329_selected-sources-16x9.jpg"
-    },
-    "PL-330": {
-      "file": "plates/PL-330_endscreen-16x9.jpg"
     },
     "PL-331": {
       "file": "plates/PL-331_arvn20-hdr.png"
@@ -109,9 +31,6 @@
     },
     "PL-335": {
       "file": "plates/PL-335_benhet-hdr.png"
-    },
-    "PL-336": {
-      "file": "plates/PL-336_benhai-map-hdr.png"
     },
     "PL-337": {
       "file": "plates/PL-337_t54-848-hdr.png"
@@ -130,9 +49,6 @@
     },
     "PL-343": {
       "file": "plates/PL-339d_s13-vf04-badge.png"
-    },
-    "PL-344": {
-      "file": "plates/PL-339e_langvei-map-hdr.png"
     },
     "PL-345": {
       "file": "plates/PL-345_s04a-text-ov.png"
@@ -167,9 +83,6 @@
     "PL-355": {
       "file": "plates/PL-355_s14-ov.png"
     },
-    "PL-356": {
-      "file": "plates/PL-356_s18-ov.png"
-    },
     "PL-357": {
       "file": "plates/PL-357_s28-ov.png"
     },
@@ -190,6 +103,48 @@
     },
     "PL-363": {
       "file": "plates/PL-363_s35-endscreen-ov.png"
+    },
+    "PL-364a": {
+      "file": "plates/PL-364_map202_stage1.png"
+    },
+    "PL-364b": {
+      "file": "plates/PL-364_map202_stage2.png"
+    },
+    "PL-364c": {
+      "file": "plates/PL-364_map202_stage3.png"
+    },
+    "PL-365a": {
+      "file": "plates/PL-365_maplv_stage1.png"
+    },
+    "PL-365b": {
+      "file": "plates/PL-365_maplv_stage2.png"
+    },
+    "PL-365c": {
+      "file": "plates/PL-365_maplv_stage3.png"
+    },
+    "PL-366a": {
+      "file": "plates/PL-366_mapbh_stage1.png"
+    },
+    "PL-366b": {
+      "file": "plates/PL-366_mapbh_stage2.png"
+    },
+    "PL-366c": {
+      "file": "plates/PL-366_mapbh_stage3.png"
+    },
+    "PL-368": {
+      "file": "plates/PL-368_s02b-badge.png"
+    },
+    "PL-369": {
+      "file": "plates/PL-369_s08b-ov.png"
+    },
+    "PL-370": {
+      "file": "plates/PL-370_s18a-m114-ov.png"
+    },
+    "PL-371": {
+      "file": "plates/PL-371_s18b-m113-ov.png"
+    },
+    "PL-372": {
+      "file": "plates/PL-372_s23b-sher-ov.png"
     }
   },
   "clips": {
@@ -202,7 +157,39 @@
     "PL-407": "plates/PL-407_vf02-m113logs-16x9.mp4",
     "PL-408": "plates/PL-408_vf06-m113field-16x9.mp4",
     "PL-409": "plates/PL-409_vf10-lvtp-16x9.mp4",
-    "PL-410": "plates/PL-410_vf08-sheridan-16x9.mp4"
+    "PL-410": "plates/PL-410_vf08-sheridan-16x9.mp4",
+    "PL-411": "plates/PL-411_vf11-duo-16x9.mp4",
+    "PL-412": "plates/PL-412_vf05-patton-16x9.mp4",
+    "PL-413": "plates/PL-413_vf01-climb-16x9.mp4",
+    "PL-414": "plates/PL-414_vf09-turret-16x9.mp4",
+    "PL-415": "plates/PL-415_vf07-oki-bed-16x9.mp4",
+    "PL-416": "plates/PL-416_endscreen-bed-16x9.mp4",
+    "PL-417": "plates/PL-417_cam-map-202.mp4",
+    "PL-418": "plates/PL-418_cam-map-lv.mp4",
+    "PL-419": "plates/PL-419_cam-map-bh.mp4",
+    "PL-420": "plates/PL-420_cam-s02a.mp4",
+    "PL-421": "plates/PL-421_cam-s04b.mp4",
+    "PL-422": "plates/PL-422_cam-s08a.mp4",
+    "PL-423": "plates/PL-423_cam-s09.mp4",
+    "PL-424": "plates/PL-424_cam-s10.mp4",
+    "PL-425": "plates/PL-425_cam-s12.mp4",
+    "PL-426": "plates/PL-426_cam-s14.mp4",
+    "PL-427": "plates/PL-427_cam-s17.mp4",
+    "PL-428": "plates/PL-428_cam-s18a.mp4",
+    "PL-429": "plates/PL-429_cam-s19.mp4",
+    "PL-430": "plates/PL-430_cam-s20.mp4",
+    "PL-431": "plates/PL-431_cam-s22.mp4",
+    "PL-432": "plates/PL-432_cam-s24a.mp4",
+    "PL-433": "plates/PL-433_cam-s24b.mp4",
+    "PL-434": "plates/PL-434_cam-s26.mp4",
+    "PL-435": "plates/PL-435_cam-s27.mp4",
+    "PL-436": "plates/PL-436_cam-s28.mp4",
+    "PL-437": "plates/PL-437_cam-s30.mp4",
+    "PL-438": "plates/PL-438_cam-s31.mp4",
+    "PL-439": "plates/PL-439_cam-s32a.mp4",
+    "PL-440": "plates/PL-440_cam-s33a.mp4",
+    "PL-441": "plates/PL-441_cam-s33b.mp4",
+    "PL-442": "plates/PL-442_cam-s34.mp4"
   },
   "loudness": {
     "lufs": -14,
@@ -230,24 +217,61 @@
             ],
             "border": false,
             "fade": [
-              0.15,
-              0.15
+              0.12,
+              0.12
             ]
           }
         },
         {
-          "id": "S02",
+          "id": "S02a",
           "start": 6.4,
-          "end": 17.6,
+          "end": 13.3,
           "layer": {
-            "fx": "FX-01",
-            "picture": "PL-302",
-            "dz": 0.035,
-            "source": "none"
+            "fx": "footage-clip",
+            "clip": "PL-420",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
           },
           "transition": {
             "fx": "crossfade",
             "seconds": 0.35
+          }
+        },
+        {
+          "id": "S02b",
+          "start": 13.3,
+          "end": 17.6,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-411",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.08
           }
         },
         {
@@ -267,13 +291,13 @@
             ],
             "border": false,
             "fade": [
-              0.15,
-              0.15
+              0.12,
+              0.12
             ]
           },
           "transition": {
-            "fx": "crossfade",
-            "seconds": 0.25
+            "fx": "wipe",
+            "seconds": 0.45
           }
         },
         {
@@ -283,7 +307,7 @@
           "layer": {
             "fx": "FX-01",
             "picture": "PL-304",
-            "dz": 0.015,
+            "dz": 0.0,
             "source": "none"
           },
           "transition": {
@@ -296,14 +320,25 @@
           "start": 28.5,
           "end": 33.1,
           "layer": {
-            "fx": "FX-01",
-            "picture": "PL-339",
-            "dz": 0.025,
-            "source": "none"
+            "fx": "footage-clip",
+            "clip": "PL-421",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
           },
           "transition": {
-            "fx": "crossfade",
-            "seconds": 0.4
+            "fx": "soft-open",
+            "seconds": 0.55
           }
         },
         {
@@ -323,13 +358,13 @@
             ],
             "border": false,
             "fade": [
-              0.15,
-              0.15
+              0.12,
+              0.12
             ]
           },
           "transition": {
-            "fx": "crossfade",
-            "seconds": 0.25
+            "fx": "wipe",
+            "seconds": 0.45
           }
         },
         {
@@ -349,13 +384,13 @@
             ],
             "border": false,
             "fade": [
-              0.15,
-              0.15
+              0.12,
+              0.12
             ]
           },
           "transition": {
             "fx": "crossfade",
-            "seconds": 0.25
+            "seconds": 0.35
           }
         },
         {
@@ -375,24 +410,61 @@
             ],
             "border": false,
             "fade": [
-              0.15,
-              0.15
+              0.12,
+              0.12
+            ]
+          },
+          "transition": {
+            "fx": "wipe",
+            "seconds": 0.45
+          }
+        },
+        {
+          "id": "S08a",
+          "start": 62.9,
+          "end": 68.0,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-422",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
             ]
           },
           "transition": {
             "fx": "crossfade",
-            "seconds": 0.25
+            "seconds": 0.35
           }
         },
         {
-          "id": "S08",
-          "start": 62.9,
+          "id": "S08b",
+          "start": 68.0,
           "end": 78.8,
           "layer": {
-            "fx": "FX-01",
-            "picture": "PL-306",
-            "dz": 0.035,
-            "source": "none"
+            "fx": "footage-clip",
+            "clip": "PL-412",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
           },
           "transition": {
             "fx": "crossfade",
@@ -404,14 +476,25 @@
           "start": 78.8,
           "end": 89.8,
           "layer": {
-            "fx": "FX-01",
-            "picture": "PL-307",
-            "dz": 0.02,
-            "source": "none"
+            "fx": "footage-clip",
+            "clip": "PL-423",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
           },
           "transition": {
-            "fx": "crossfade",
-            "seconds": 0.35
+            "fx": "wipe",
+            "seconds": 0.45
           }
         },
         {
@@ -419,113 +502,51 @@
           "start": 89.8,
           "end": 96.4,
           "layer": {
-            "fx": "FX-01",
-            "picture": "PL-308",
-            "dz": 0.035,
-            "source": "none"
+            "fx": "footage-clip",
+            "clip": "PL-424",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
           },
           "transition": {
             "fx": "crossfade",
-            "seconds": 0.35
+            "seconds": 0.08
           }
         },
         {
           "id": "S11",
           "start": 96.4,
           "end": 107.2,
-          "transition": {
-            "fx": "crossfade",
-            "seconds": 0.4
-          },
           "layer": {
-            "fx": "map-journey",
-            "look": "dark",
-            "border_policy": "dashed",
-            "window": [
-              99.0,
-              118.0,
-              7.5,
-              24.5
+            "fx": "footage-clip",
+            "clip": "PL-417",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
             ],
-            "descend_from": [
-              95.0,
-              120.0,
-              6.0,
-              25.5
-            ],
-            "fill": true,
-            "relief": true,
-            "graticule": true,
-            "scale_bar": true,
-            "label_scale": 1.35,
-            "subtitle_top": 0.72,
-            "title": "",
-            "subtitle": "",
-            "fig": "",
-            "footer": "",
-            "places": [
-              {
-                "name": "Hanoi (Oct 1959)",
-                "lon": 105.85,
-                "lat": 21.03,
-                "side": "r",
-                "tier": "major"
-              },
-              {
-                "name": "Da Nang (1965)",
-                "lon": 108.22,
-                "lat": 16.05,
-                "side": "r",
-                "tier": "minor"
-              },
-              {
-                "name": "Saigon",
-                "lon": 106.7,
-                "lat": 10.77,
-                "side": "r",
-                "tier": "minor"
-              },
-              {
-                "name": "Hoàng Sa (Paracel)",
-                "lon": 112.0,
-                "lat": 16.5,
-                "side": "l",
-                "tier": "minor"
-              },
-              {
-                "name": "Trường Sa (Spratly)",
-                "lon": 114.5,
-                "lat": 10.2,
-                "side": "r",
-                "tier": "minor"
-              }
-            ],
-            "points": [
-              [
-                105.85,
-                21.03
-              ]
-            ],
-            "route_label": "",
-            "route_span": [
-              0.5,
-              9.0
-            ],
-            "map": {
-              "layers": [
-                "coastline",
-                "land",
-                "borders_dashed",
-                "places"
-              ],
-              "names": [
-                "Hanoi (Oct 1959)",
-                "Da Nang (1965)",
-                "Saigon",
-                "Hoàng Sa (Paracel)",
-                "Trường Sa (Spratly)"
-              ]
-            }
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
+          },
+          "transition": {
+            "fx": "wipe",
+            "seconds": 0.45
           }
         },
         {
@@ -533,10 +554,21 @@
           "start": 107.2,
           "end": 112.5,
           "layer": {
-            "fx": "FX-01",
-            "picture": "PL-310",
-            "dz": 0.035,
-            "source": "none"
+            "fx": "footage-clip",
+            "clip": "PL-425",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
           },
           "transition": {
             "fx": "crossfade",
@@ -560,13 +592,13 @@
             ],
             "border": false,
             "fade": [
-              0.15,
-              0.15
+              0.12,
+              0.12
             ]
           },
           "transition": {
-            "fx": "crossfade",
-            "seconds": 0.25
+            "fx": "soft-open",
+            "seconds": 0.55
           }
         },
         {
@@ -574,10 +606,21 @@
           "start": 125.1,
           "end": 139.9,
           "layer": {
-            "fx": "FX-01",
-            "picture": "PL-311",
-            "dz": 0.02,
-            "source": "none"
+            "fx": "footage-clip",
+            "clip": "PL-426",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
           },
           "transition": {
             "fx": "crossfade",
@@ -601,13 +644,13 @@
             ],
             "border": false,
             "fade": [
-              0.15,
-              0.15
+              0.12,
+              0.12
             ]
           },
           "transition": {
-            "fx": "crossfade",
-            "seconds": 0.25
+            "fx": "wipe",
+            "seconds": 0.45
           }
         },
         {
@@ -627,13 +670,13 @@
             ],
             "border": false,
             "fade": [
-              0.15,
-              0.15
+              0.12,
+              0.12
             ]
           },
           "transition": {
             "fx": "crossfade",
-            "seconds": 0.25
+            "seconds": 0.08
           }
         },
         {
@@ -641,29 +684,77 @@
           "start": 160.1,
           "end": 181.6,
           "layer": {
-            "fx": "FX-01",
-            "picture": "PL-312",
-            "dz": 0.035,
-            "source": "none"
+            "fx": "footage-clip",
+            "clip": "PL-427",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
           },
           "transition": {
-            "fx": "crossfade",
-            "seconds": 0.35
+            "fx": "soft-open",
+            "seconds": 0.55
           }
         },
         {
-          "id": "S18",
+          "id": "S18a",
           "start": 181.6,
-          "end": 203.8,
+          "end": 189.2,
           "layer": {
-            "fx": "FX-01",
-            "picture": "PL-314",
-            "dz": 0.02,
-            "source": "none"
+            "fx": "footage-clip",
+            "clip": "PL-428",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
           },
           "transition": {
-            "fx": "crossfade",
-            "seconds": 0.35
+            "fx": "wipe",
+            "seconds": 0.45
+          }
+        },
+        {
+          "id": "S18b",
+          "start": 189.2,
+          "end": 203.8,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-413",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
+          },
+          "transition": {
+            "fx": "wipe",
+            "seconds": 0.45
           }
         },
         {
@@ -671,14 +762,25 @@
           "start": 203.8,
           "end": 214.2,
           "layer": {
-            "fx": "FX-01",
-            "picture": "PL-315",
-            "dz": 0.035,
-            "source": "none"
+            "fx": "footage-clip",
+            "clip": "PL-429",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
           },
           "transition": {
             "fx": "crossfade",
-            "seconds": 0.35
+            "seconds": 0.08
           }
         },
         {
@@ -686,14 +788,25 @@
           "start": 214.2,
           "end": 226.0,
           "layer": {
-            "fx": "FX-01",
-            "picture": "PL-316",
-            "dz": 0.035,
-            "source": "none"
+            "fx": "footage-clip",
+            "clip": "PL-430",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
           },
           "transition": {
-            "fx": "crossfade",
-            "seconds": 0.35
+            "fx": "soft-open",
+            "seconds": 0.55
           }
         },
         {
@@ -713,13 +826,13 @@
             ],
             "border": false,
             "fade": [
-              0.15,
-              0.15
+              0.12,
+              0.12
             ]
           },
           "transition": {
-            "fx": "crossfade",
-            "seconds": 0.25
+            "fx": "wipe",
+            "seconds": 0.45
           }
         },
         {
@@ -727,10 +840,21 @@
           "start": 230.6,
           "end": 247.5,
           "layer": {
-            "fx": "FX-01",
-            "picture": "PL-317",
-            "dz": 0.035,
-            "source": "none"
+            "fx": "footage-clip",
+            "clip": "PL-431",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
           },
           "transition": {
             "fx": "crossfade",
@@ -738,9 +862,9 @@
           }
         },
         {
-          "id": "S23",
+          "id": "S23a",
           "start": 247.5,
-          "end": 259.6,
+          "end": 252.0,
           "layer": {
             "fx": "footage-clip",
             "clip": "PL-410",
@@ -754,13 +878,39 @@
             ],
             "border": false,
             "fade": [
-              0.15,
-              0.15
+              0.12,
+              0.12
+            ]
+          },
+          "transition": {
+            "fx": "wipe",
+            "seconds": 0.45
+          }
+        },
+        {
+          "id": "S23b",
+          "start": 252.0,
+          "end": 259.6,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-414",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
             ]
           },
           "transition": {
             "fx": "crossfade",
-            "seconds": 0.25
+            "seconds": 0.08
           }
         },
         {
@@ -768,14 +918,25 @@
           "start": 259.6,
           "end": 273.3,
           "layer": {
-            "fx": "FX-01",
-            "picture": "PL-318",
-            "dz": 0.03,
-            "source": "none"
+            "fx": "footage-clip",
+            "clip": "PL-432",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
           },
           "transition": {
-            "fx": "crossfade",
-            "seconds": 0.35
+            "fx": "soft-open",
+            "seconds": 0.55
           }
         },
         {
@@ -783,118 +944,51 @@
           "start": 273.3,
           "end": 281.4,
           "layer": {
-            "fx": "FX-01",
-            "picture": "PL-319",
-            "dz": 0.02,
-            "source": "none"
+            "fx": "footage-clip",
+            "clip": "PL-433",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
           },
           "transition": {
             "fx": "crossfade",
-            "seconds": 0.4
+            "seconds": 0.35
           }
         },
         {
           "id": "S25",
           "start": 281.4,
           "end": 293.6,
-          "transition": {
-            "fx": "crossfade",
-            "seconds": 0.4
-          },
           "layer": {
-            "fx": "map-journey",
-            "look": "dark",
-            "border_policy": "dashed",
-            "window": [
-              101.0,
-              117.5,
-              8.0,
-              23.0
+            "fx": "footage-clip",
+            "clip": "PL-418",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
             ],
-            "descend_from": [
-              99.0,
-              119.5,
-              6.5,
-              24.5
-            ],
-            "fill": true,
-            "relief": true,
-            "graticule": true,
-            "scale_bar": true,
-            "label_scale": 1.35,
-            "subtitle_top": 0.72,
-            "title": "",
-            "subtitle": "",
-            "fig": "",
-            "footer": "",
-            "places": [
-              {
-                "name": "Lang Vei / Khe Sanh (1968)",
-                "lon": 106.64,
-                "lat": 16.61,
-                "side": "r",
-                "tier": "major"
-              },
-              {
-                "name": "Hue",
-                "lon": 107.59,
-                "lat": 16.46,
-                "side": "l",
-                "tier": "minor"
-              },
-              {
-                "name": "Hanoi",
-                "lon": 105.85,
-                "lat": 21.03,
-                "side": "r",
-                "tier": "minor"
-              },
-              {
-                "name": "Hoàng Sa (Paracel)",
-                "lon": 112.0,
-                "lat": 16.5,
-                "side": "l",
-                "tier": "minor"
-              },
-              {
-                "name": "Trường Sa (Spratly)",
-                "lon": 114.5,
-                "lat": 10.2,
-                "side": "r",
-                "tier": "minor"
-              }
-            ],
-            "points": [
-              [
-                105.85,
-                21.03
-              ],
-              [
-                106.64,
-                16.61
-              ]
-            ],
-            "route_label": "Bn 198 approach",
-            "route_span": [
-              0.5,
-              10.5
-            ],
-            "map": {
-              "layers": [
-                "coastline",
-                "land",
-                "borders_dashed",
-                "places",
-                "tracks"
-              ],
-              "names": [
-                "Lang Vei / Khe Sanh (1968)",
-                "Hue",
-                "Hanoi",
-                "Hoàng Sa (Paracel)",
-                "Trường Sa (Spratly)"
-              ]
-            }
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
+          },
+          "transition": {
+            "fx": "wipe",
+            "seconds": 0.45
           }
         },
         {
@@ -902,10 +996,21 @@
           "start": 293.6,
           "end": 311.5,
           "layer": {
-            "fx": "FX-01",
-            "picture": "PL-320",
-            "dz": 0.02,
-            "source": "none"
+            "fx": "footage-clip",
+            "clip": "PL-434",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
           },
           "transition": {
             "fx": "crossfade",
@@ -917,14 +1022,25 @@
           "start": 311.5,
           "end": 332.5,
           "layer": {
-            "fx": "FX-01",
-            "picture": "PL-321",
-            "dz": 0.035,
-            "source": "none"
+            "fx": "footage-clip",
+            "clip": "PL-435",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
           },
           "transition": {
-            "fx": "crossfade",
-            "seconds": 0.35
+            "fx": "soft-open",
+            "seconds": 0.55
           }
         },
         {
@@ -932,117 +1048,51 @@
           "start": 332.5,
           "end": 342.4,
           "layer": {
-            "fx": "FX-01",
-            "picture": "PL-322",
-            "dz": 0.02,
-            "source": "none"
+            "fx": "footage-clip",
+            "clip": "PL-436",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
           },
           "transition": {
-            "fx": "crossfade",
-            "seconds": 0.35
+            "fx": "wipe",
+            "seconds": 0.45
           }
         },
         {
           "id": "S29",
           "start": 342.4,
           "end": 355.0,
-          "transition": {
-            "fx": "crossfade",
-            "seconds": 0.4
-          },
           "layer": {
-            "fx": "map-journey",
-            "look": "dark",
-            "border_policy": "dashed",
-            "window": [
-              101.5,
-              117.5,
-              9.0,
-              22.5
+            "fx": "footage-clip",
+            "clip": "PL-419",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
             ],
-            "descend_from": [
-              99.5,
-              119.5,
-              6.5,
-              24.5
-            ],
-            "fill": true,
-            "relief": true,
-            "graticule": true,
-            "scale_bar": true,
-            "label_scale": 1.35,
-            "subtitle_top": 0.72,
-            "title": "",
-            "subtitle": "",
-            "fig": "",
-            "footer": "",
-            "places": [
-              {
-                "name": "Ben Hai River (Apr 1972)",
-                "lon": 107.05,
-                "lat": 17.01,
-                "side": "l",
-                "tier": "major"
-              },
-              {
-                "name": "Quang Tri",
-                "lon": 107.18,
-                "lat": 16.75,
-                "side": "r",
-                "tier": "minor"
-              },
-              {
-                "name": "Hue",
-                "lon": 107.59,
-                "lat": 16.46,
-                "side": "l",
-                "tier": "minor"
-              },
-              {
-                "name": "Hoàng Sa (Paracel)",
-                "lon": 112.0,
-                "lat": 16.5,
-                "side": "l",
-                "tier": "minor"
-              },
-              {
-                "name": "Trường Sa (Spratly)",
-                "lon": 114.5,
-                "lat": 10.2,
-                "side": "r",
-                "tier": "minor"
-              }
-            ],
-            "points": [
-              [
-                107.05,
-                17.01
-              ],
-              [
-                107.18,
-                16.75
-              ]
-            ],
-            "route_label": "",
-            "route_span": [
-              0.5,
-              11.0
-            ],
-            "map": {
-              "layers": [
-                "coastline",
-                "land",
-                "borders_dashed",
-                "places"
-              ],
-              "names": [
-                "Ben Hai River (Apr 1972)",
-                "Quang Tri",
-                "Hue",
-                "Hoàng Sa (Paracel)",
-                "Trường Sa (Spratly)"
-              ]
-            }
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
+          },
+          "transition": {
+            "fx": "wipe",
+            "seconds": 0.45
           }
         },
         {
@@ -1050,10 +1100,21 @@
           "start": 355.0,
           "end": 374.2,
           "layer": {
-            "fx": "FX-01",
-            "picture": "PL-323",
-            "dz": 0.02,
-            "source": "none"
+            "fx": "footage-clip",
+            "clip": "PL-437",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
           },
           "transition": {
             "fx": "crossfade",
@@ -1065,14 +1126,25 @@
           "start": 374.2,
           "end": 397.8,
           "layer": {
-            "fx": "FX-01",
-            "picture": "PL-324",
-            "dz": 0.035,
-            "source": "none"
+            "fx": "footage-clip",
+            "clip": "PL-438",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
           },
           "transition": {
-            "fx": "crossfade",
-            "seconds": 0.35
+            "fx": "soft-open",
+            "seconds": 0.55
           }
         },
         {
@@ -1080,14 +1152,25 @@
           "start": 397.8,
           "end": 409.1,
           "layer": {
-            "fx": "FX-01",
-            "picture": "PL-325",
-            "dz": 0.015,
-            "source": "none"
+            "fx": "footage-clip",
+            "clip": "PL-439",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
           },
           "transition": {
-            "fx": "crossfade",
-            "seconds": 0.35
+            "fx": "wipe",
+            "seconds": 0.45
           }
         },
         {
@@ -1095,14 +1178,25 @@
           "start": 409.1,
           "end": 421.8,
           "layer": {
-            "fx": "FX-01",
-            "picture": "PL-326",
-            "dz": 0.025,
-            "source": "none"
+            "fx": "footage-clip",
+            "clip": "PL-415",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
           },
           "transition": {
-            "fx": "crossfade",
-            "seconds": 0.4
+            "fx": "wipe",
+            "seconds": 0.45
           }
         },
         {
@@ -1110,14 +1204,25 @@
           "start": 421.8,
           "end": 433.8,
           "layer": {
-            "fx": "FX-01",
-            "picture": "PL-327",
-            "dz": 0.03,
-            "source": "none"
+            "fx": "footage-clip",
+            "clip": "PL-440",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
           },
           "transition": {
-            "fx": "crossfade",
-            "seconds": 0.35
+            "fx": "soft-open",
+            "seconds": 0.55
           }
         },
         {
@@ -1125,14 +1230,25 @@
           "start": 433.8,
           "end": 442.5,
           "layer": {
-            "fx": "FX-01",
-            "picture": "PL-328",
-            "dz": 0.02,
-            "source": "none"
+            "fx": "footage-clip",
+            "clip": "PL-441",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
           },
           "transition": {
             "fx": "crossfade",
-            "seconds": 0.4
+            "seconds": 0.35
           }
         },
         {
@@ -1140,14 +1256,25 @@
           "start": 442.5,
           "end": 453.5,
           "layer": {
-            "fx": "FX-01",
-            "picture": "PL-329",
-            "dz": 0.01,
-            "source": "none"
+            "fx": "footage-clip",
+            "clip": "PL-442",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
           },
           "transition": {
-            "fx": "crossfade",
-            "seconds": 0.5
+            "fx": "soft-open",
+            "seconds": 0.55
           }
         },
         {
@@ -1155,14 +1282,25 @@
           "start": 453.5,
           "end": 468.5,
           "layer": {
-            "fx": "FX-01",
-            "picture": "PL-330",
-            "dz": 0.01,
-            "source": "none"
+            "fx": "footage-clip",
+            "clip": "PL-416",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
           },
           "transition": {
             "fx": "crossfade",
-            "seconds": 0.5
+            "seconds": 0.35
           }
         }
       ]
@@ -1185,12 +1323,25 @@
           }
         },
         {
-          "id": "hdr-S02",
+          "id": "hdr-S02a",
           "start": 6.4,
-          "end": 17.6,
+          "end": 13.3,
           "layer": {
             "fx": "micro-push",
             "picture": "PL-303",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S02b",
+          "start": 13.3,
+          "end": 17.6,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-368",
             "dz": 0.0,
             "transparent": true,
             "source": "backdrop",
@@ -1276,12 +1427,25 @@
           }
         },
         {
-          "id": "hdr-S08",
+          "id": "hdr-S08a",
           "start": 62.9,
-          "end": 78.8,
+          "end": 68.0,
           "layer": {
             "fx": "micro-push",
             "picture": "PL-331",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S08b",
+          "start": 68.0,
+          "end": 78.8,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-369",
             "dz": 0.0,
             "transparent": true,
             "source": "backdrop",
@@ -1315,12 +1479,37 @@
           }
         },
         {
-          "id": "hdr-S11",
+          "id": "hdr-S11-1",
           "start": 96.4,
           "end": 107.2,
           "layer": {
             "fx": "micro-push",
-            "picture": "PL-309",
+            "picture": "PL-364a",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop"
+          }
+        },
+        {
+          "id": "hdr-S11-2",
+          "start": 98.8,
+          "end": 107.2,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-364b",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S11-3",
+          "start": 101.0,
+          "end": 107.2,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-364c",
             "dz": 0.0,
             "transparent": true,
             "source": "backdrop",
@@ -1406,12 +1595,25 @@
           }
         },
         {
-          "id": "hdr-S18",
+          "id": "hdr-S18a",
           "start": 181.6,
+          "end": 189.2,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-370",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S18b",
+          "start": 189.2,
           "end": 203.8,
           "layer": {
             "fx": "micro-push",
-            "picture": "PL-356",
+            "picture": "PL-371",
             "dz": 0.0,
             "transparent": true,
             "source": "backdrop",
@@ -1471,12 +1673,25 @@
           }
         },
         {
-          "id": "hdr-S23",
+          "id": "hdr-S23a",
           "start": 247.5,
-          "end": 259.6,
+          "end": 252.0,
           "layer": {
             "fx": "micro-push",
             "picture": "PL-338",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S23b",
+          "start": 252.0,
+          "end": 259.6,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-372",
             "dz": 0.0,
             "transparent": true,
             "source": "backdrop",
@@ -1510,12 +1725,37 @@
           }
         },
         {
-          "id": "hdr-S25",
+          "id": "hdr-S25-1",
           "start": 281.4,
           "end": 293.6,
           "layer": {
             "fx": "micro-push",
-            "picture": "PL-344",
+            "picture": "PL-365a",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop"
+          }
+        },
+        {
+          "id": "hdr-S25-2",
+          "start": 283.6,
+          "end": 293.6,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-365b",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S25-3",
+          "start": 286.0,
+          "end": 293.6,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-365c",
             "dz": 0.0,
             "transparent": true,
             "source": "backdrop",
@@ -1562,12 +1802,37 @@
           }
         },
         {
-          "id": "hdr-S29",
+          "id": "hdr-S29-1",
           "start": 342.4,
           "end": 355.0,
           "layer": {
             "fx": "micro-push",
-            "picture": "PL-336",
+            "picture": "PL-366a",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop"
+          }
+        },
+        {
+          "id": "hdr-S29-2",
+          "start": 344.6,
+          "end": 355.0,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-366b",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S29-3",
+          "start": 347.2,
+          "end": 355.0,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-366c",
             "dz": 0.0,
             "transparent": true,
             "source": "backdrop",
@@ -2115,7 +2380,7 @@
           "sound": "BGM-24",
           "start": 0.0,
           "end": 55.6,
-          "below_voice_db": 16,
+          "below_voice_db": 10.0,
           "fade_in": 0.3,
           "fade_out": 0.6,
           "loop": true
@@ -2125,7 +2390,7 @@
           "sound": "BGM-23",
           "start": 55.6,
           "end": 112.5,
-          "below_voice_db": 16,
+          "below_voice_db": 10.0,
           "fade_in": 0.6,
           "fade_out": 1.2,
           "loop": true
@@ -2135,7 +2400,7 @@
           "sound": "BGM-22",
           "start": 114.2,
           "end": 160.1,
-          "below_voice_db": 21,
+          "below_voice_db": 15.0,
           "fade_in": 0.8,
           "fade_out": 0.8,
           "loop": true
@@ -2145,7 +2410,7 @@
           "sound": "BGM-25",
           "start": 160.1,
           "end": 181.6,
-          "below_voice_db": 18,
+          "below_voice_db": 12.0,
           "fade_in": 0.6,
           "fade_out": 0.6,
           "loop": true
@@ -2155,7 +2420,7 @@
           "sound": "BGM-24",
           "start": 181.6,
           "end": 214.2,
-          "below_voice_db": 16,
+          "below_voice_db": 10.0,
           "fade_in": 0.4,
           "fade_out": 0.8,
           "loop": true
@@ -2165,7 +2430,7 @@
           "sound": "BGM-22",
           "start": 215.1,
           "end": 247.5,
-          "below_voice_db": 21,
+          "below_voice_db": 15.0,
           "fade_in": 0.7,
           "fade_out": 0.6,
           "loop": true
@@ -2175,7 +2440,7 @@
           "sound": "BGM-24",
           "start": 247.5,
           "end": 259.6,
-          "below_voice_db": 16,
+          "below_voice_db": 10.0,
           "fade_in": 0.3,
           "fade_out": 0.8,
           "loop": true
@@ -2185,7 +2450,7 @@
           "sound": "BGM-22",
           "start": 261.2,
           "end": 374.2,
-          "below_voice_db": 21,
+          "below_voice_db": 15.0,
           "fade_in": 0.9,
           "fade_out": 0.8,
           "loop": true
@@ -2195,7 +2460,7 @@
           "sound": "BGM-26",
           "start": 374.2,
           "end": 397.8,
-          "below_voice_db": 17,
+          "below_voice_db": 11.0,
           "fade_in": 0.7,
           "fade_out": 0.6,
           "loop": true
@@ -2205,7 +2470,7 @@
           "sound": "BGM-23",
           "start": 397.8,
           "end": 421.8,
-          "below_voice_db": 16,
+          "below_voice_db": 10.0,
           "fade_in": 0.5,
           "fade_out": 0.7,
           "loop": true
@@ -2215,7 +2480,7 @@
           "sound": "BGM-11",
           "start": 421.8,
           "end": 468.5,
-          "below_voice_db": 15,
+          "below_voice_db": 9.0,
           "fade_in": 0.8,
           "fade_out": 3.5,
           "loop": true
