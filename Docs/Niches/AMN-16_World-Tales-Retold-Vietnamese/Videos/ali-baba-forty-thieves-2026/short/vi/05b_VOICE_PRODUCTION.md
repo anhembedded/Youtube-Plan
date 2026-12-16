@@ -15,10 +15,10 @@
 
 ## 1. Phương án & Cấu hình Giọng đọc
 
-> Chốt cùng giọng người kể Long Rev 2.6, không tự chọn Voice ID. Giữ cấu hình đang thử của Long, không lấy config/voice Aladdin lịch sử làm mặc định. 
+> Đã khóa theo Owner duyệt (2026-12-16): **`Trọng Nhân - Warm & Deep Storyteller`** (`suTVCcP9E3x5q1uX2iMu`, `K1` một người kể, biến tấu nhẹ Cassim). Không tự đổi sang Voice ID khác.
 | Thông số | Giá trị | Giới hạn |
 | :--- | :--- | :--- |
-| Voice / K1 | Long ứng viên Trọng Nhân (suTVCcP9E3x5q1uX2iMu), Tung Anh (cKxI7IOUsPeiDfNgV1cE); chưa khóa. K1 một người kể, biến tấu nhẹ Cassim. | Owner nghe và chốt; không tự đổi voice hoặc chi credits. |
+| Voice / K1 | **Đã khóa (Owner 2026-12-16):** `Trọng Nhân - Warm & Deep Storyteller` (`suTVCcP9E3x5q1uX2iMu`) · `K1` một người kể, biến tấu nhẹ Cassim (`T08`, `T12`). | Không tự đổi sang giọng khác (`Tung Anh` giữ làm ghi nhận tham chiếu cũ). |
 | Model | eleven_v4, language_code=vi, Request Stitching trong beat; stability=0.42, similarity_boost=0.78, theo Long nếu được duyệt. | Không ép speed; nếu dùng local/fallback không tương thích tag, strip §4 tự động. Không phát sinh stream thứ hai. |
 | Tốc độ | Mốc scratch Long Rev 2.3: 194,0 tiếng/phút → 237 tiếng ≈ 73.3s raw + 8s dựng = 81.3s (dự kiến). | Chưa thu Short. Khóa 60–90s sau nghe thật. |
 | Audio Tags | 14/22 ID; chỉ dùng whitelist 15 tag đã được Long kiểm thử; 0 tag ngoài allowlist trong payload. | Không gắn tag vào mọi câu; không coi lịch sử STT là PASS bản mới. |

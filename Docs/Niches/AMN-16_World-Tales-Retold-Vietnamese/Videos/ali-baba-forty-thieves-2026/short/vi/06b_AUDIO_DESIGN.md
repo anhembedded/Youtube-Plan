@@ -8,7 +8,7 @@
 - **Ngách:** AMN-16_World-Tales-Retold-Vietnamese
 - **Ngày lập:** 2026-12-16
 - **Cổng chất lượng:** `QG-6` (đồng hành cùng `06_VISUAL_STORYBOARD.md`)
-- **Trạng thái:** 🟡 Draft — Hoàn tất kế hoạch 4 lớp đồng bộ `18` nhịp *Motion-Comic*, dùng `100%` kho có sẵn, chờ Owner chọn Voice ID
+- **Trạng thái:** 🟡 Draft — Hoàn tất kế hoạch 4 lớp đồng bộ `18` nhịp *Motion-Comic*, dùng `100%` kho có sẵn; **đã khóa giọng `Trọng Nhân`** (`suTVCcP9E3x5q1uX2iMu`), chờ gen WAV & tạo `3` tờ ảnh
 
 ---
 
@@ -28,7 +28,7 @@
 
 ### Lớp 1: Giọng đọc (Voiceover — VO)
 <!-- REQUIRED: VO_PARAMS -->
-- **Giọng và cách nghe:** Đọc theo `short/vi/05b_VOICE_PRODUCTION.md` (`22` ID `T01..T22`, `1` luồng Single-Stream có `Audio Tags`). Giọng đọc chính **`CHƯA KHÓA`** (chờ Owner chọn `Trọng Nhân` hay `Tung Anh` và cấu hình `K1` hay `K2`). Mức giọng kế hoạch: `-16.0 LUFS` trung bình, đỉnh thực `≤ −1.5 dBTP`, rõ phụ âm đầu/cuối trên loa điện thoại.
+- **Giọng và cách nghe:** Đọc theo `short/vi/05b_VOICE_PRODUCTION.md` (`22` ID `T01..T22`, `1` luồng Single-Stream có `Audio Tags`). Giọng đọc chính **đã khóa theo Owner (2026-12-16): `Trọng Nhân - Warm & Deep Storyteller` (`suTVCcP9E3x5q1uX2iMu`)**, khung `K1` một người kể diễn biến hóa. Mức giọng kế hoạch: `-16.0 LUFS` trung bình, đỉnh thực `≤ −1.5 dBTP`, rõ phụ âm đầu/cuối trên loa điện thoại.
 - **Ducking:** Khi giọng đọc hoạt động (`signal threshold: -28 dBFS`), `BGM` tự nén mềm `-10 dB` (`~ −30 dBFS` dưới VO) và hồi mượt `0,45 s` ở các quãng nghỉ (trừ chặng `S11–S13` tắt hẳn nhạc).
 
 ### Lớp 2: Nhạc nền, độ liền mạch và điểm chuyển (BGM Track & Reset Plan)
