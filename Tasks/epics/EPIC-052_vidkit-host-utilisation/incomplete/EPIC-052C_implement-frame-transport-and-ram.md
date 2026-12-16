@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** High — vòng đời bộ nhớ chung giữa nhiều tiến trình
-**Readiness:** Draft — chờ thiết kế của `EPIC-052B`; riêng phần đổi số tiến trình mặc định chờ `Q-056`
+**Readiness:** Draft — chờ thiết kế của `EPIC-052B`
 **Source:** Owner, chat 2026-12-16: *"tạo epic push, tui sẽ làm sau"*, sau khi đọc bản soát hiệu năng
 **Risk:** 🟡 — có thể treo bản dựng hoặc rò bộ nhớ khi lỗi giữa chừng
 **Size:** M — bộ dựng song song, bộ chia sẻ ảnh và test
 **Epic:** [EPIC-052](../README.md)
 **Gate:** Implement
-**Depends on:** [EPIC-052B](EPIC-052B_design-frame-transport-ram-review.md); `Q-056` (chỉ phần mặc định)
+**Depends on:** [EPIC-052B](EPIC-052B_design-frame-transport-ram-review.md); [D-236](../../../../Docs/Decisions/D-236_vidkit-default-workers-from-cores-and-ram.md) (đã duyệt)
 
 ---
 
@@ -39,18 +39,18 @@ Như [EPIC-052B](EPIC-052B_design-frame-transport-ram-review.md) §2.
 - [ ] 2. RAM riêng của một tiến trình vẽ lúc khởi động ở `VP-039_en` ≤ 350 MiB (C3).
 - [ ] 3. Khung trùng từng byte với bộ dựng một tiến trình (AC3).
 - [ ] 4. Sau lỗi vẽ, bộ mã hóa dừng sớm và Ctrl+C: không còn bộ nhớ chung hay tiến trình con, có test (AC3).
-- [ ] 5. Số tiến trình mặc định, `USAGE.md` và `VK-32` nói cùng một quy tắc (C3).
+- [ ] 5. Số tiến trình mặc định tính theo nhân thật và RAM trống, được in ra khi dựng; `USAGE.md` và `VK-32` nói cùng quy tắc (D-236, C3).
 
 ## 4. Approach
 
 ### 4.1 Selected solution
-Chưa chốt: lấy từ `EPIC-052B`.
+Chưa chốt: lấy từ `EPIC-052B`. Số tiến trình mặc định theo [D-236](../../../../Docs/Decisions/D-236_vidkit-default-workers-from-cores-and-ram.md).
 
 ### 4.2 Execution plan
 `EPIC-052B` điền.
 
 ### 4.3 Conditional handling and stop conditions
-- **Conditional handling:** chưa có trả lời `Q-056` thì giữ mặc định 4 và sửa tài liệu cho khớp.
+- **Conditional handling:** `EPIC-052B` điền.
 - **Stop conditions:** một khung lệch; bộ nhớ chung còn lại sau khi tiến trình cha thoát.
 
 ## 5. Output

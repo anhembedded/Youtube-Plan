@@ -9,7 +9,7 @@
 **Size:** S — một lượt rà, hai video đo lại
 **Epic:** [EPIC-052](../README.md)
 **Gate:** Validate
-**Depends on:** [EPIC-052A](EPIC-052A_map-and-still-layer-waste.md), [EPIC-052C](EPIC-052C_implement-frame-transport-and-ram.md), [EPIC-052D](EPIC-052D_implement-review-passes-and-scene-cache.md), [EPIC-052E](EPIC-052E_gpu-sampler-and-warper.md) (bỏ `E` nếu `Q-055` bị từ chối)
+**Depends on:** [EPIC-052A](EPIC-052A_map-and-still-layer-waste.md), [EPIC-052C](EPIC-052C_implement-frame-transport-and-ram.md), [EPIC-052D](EPIC-052D_implement-review-passes-and-scene-cache.md), [EPIC-052E](EPIC-052E_gpu-sampler-and-warper.md)
 
 ---
 

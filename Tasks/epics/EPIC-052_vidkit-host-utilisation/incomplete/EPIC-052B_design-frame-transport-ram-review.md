@@ -3,7 +3,7 @@
 **Status:** 🔵 Backlog
 **Task type:** Design
 **Reasoning demand:** High — đổi hợp đồng giữa bộ dựng song song, bộ đệm cảnh và bộ mã hóa, kèm vòng đời bộ nhớ chung khi lỗi
-**Readiness:** Ready — các số đo đã có; hai câu hỏi `Q-055`, `Q-056` không chặn việc thiết kế
+**Readiness:** Ready — các số đo đã có; owner đã chốt [D-235](../../../../Docs/Decisions/D-235_vidkit-gpu-sampling-for-final-builds.md) và [D-236](../../../../Docs/Decisions/D-236_vidkit-default-workers-from-cores-and-ram.md)
 **Source:** Owner, chat 2026-12-16: *"tạo epic push, tui sẽ làm sau"*, sau khi đọc bản soát hiệu năng
 **Risk:** 🟡 — thiết kế sai vòng đời bộ nhớ chung có thể treo bản dựng hoặc rò RAM
 **Size:** M — một tài liệu thiết kế và hợp đồng của `EPIC-052C`, `EPIC-052D`
@@ -53,7 +53,7 @@ Sau khi bỏ việc vẽ thừa (`EPIC-052A`), bản thử cho thấy ba giới 
 ## 3. Acceptance criteria
 - [ ] 1. Tài liệu thiết kế so ít nhất hai lựa chọn cho mỗi PRB theo CR-1 đến CR-3 và chọn một, có số đo (C3).
 - [ ] 2. Thiết kế nói rõ ai giải phóng một ô bộ nhớ chung và khi nào, kể cả khi bộ đệm cảnh còn giữ khung (CR-1, AC3).
-- [ ] 3. `EPIC-052C` và `EPIC-052D` đủ DoR-1 đến DoR-7; phần chờ `Q-056` được tách riêng (C3).
+- [ ] 3. `EPIC-052C` và `EPIC-052D` đủ DoR-1 đến DoR-7 (C3).
 
 ## 4. Approach
 
@@ -64,11 +64,11 @@ Các ứng viên để so, chưa chốt:
 | :--- | :--- | :--- |
 | PRB-1 | SL-01 vòng ô bộ nhớ chung: tiến trình con ghi RGB thẳng vào ô, ống chỉ chở tên ô · SL-02 mỗi tiến trình con tự mã hóa một đoạn rồi ghép | SL-01 đã thử: 40,4 xuống 33,9 s ở 8 tiến trình. SL-02 chưa đo |
 | PRB-2 | SL-03 ảnh đọc thẳng trên bộ nhớ chung, không chép · SL-04 chỉ gửi ảnh của cảnh đang vẽ; cả hai kèm `OPENBLAS_NUM_THREADS=1` cho tiến trình con | Biến này đưa RAM riêng sau khi nạp numpy từ 371 xuống 18 MiB |
-| PRB-3 | SL-05 số nhỏ hơn giữa "số nhân thật cộng hai" và "RAM trống chia RAM ước lượng mỗi tiến trình" · SL-06 giữ 4 và sửa tài liệu | Hiện trạng bão hòa ở 8 tiến trình trên 6 nhân |
+| PRB-3 | SL-05 số nhỏ hơn giữa "số nhân thật cộng hai" và "RAM trống chia RAM ước lượng mỗi tiến trình" · SL-06 chia RAM trống theo số đo của tiến trình đầu tiên sau khi nạp cảnh | Hiện trạng bão hòa ở 8 tiến trình trên 6 nhân |
 | PRB-4 | SL-07 thêm `-vn` cho hai lượt tiếng và chạy các lượt cùng lúc · SL-08 gộp một lượt · SL-09 cắt lượt `signalstats` theo đoạn | SL-08 đã đo: 11,8 s so với 16,7 s tổng năm lượt. SL-07 và SL-09 chưa đo |
 | PRB-5 | SL-10 trần theo số khung và chỗ trống của ổ đĩa · SL-11 giữ 8 GiB và báo trước khi không đủ; cả hai kèm dọn `.part` cũ | Ổ C còn 38 GB ngày đo |
 
-- **Decision / authority reference:** thiết kế trong phạm vi epic; đổi mức mặc định 4 tiến trình chờ `Q-056`.
+- **Decision / authority reference:** thiết kế trong phạm vi epic; PRB-3 theo [D-236](../../../../Docs/Decisions/D-236_vidkit-default-workers-from-cores-and-ram.md), chỉ còn chọn công thức.
 
 ### 4.2 Execution plan
 | Step | Target file or object | Action | Expected result |
@@ -78,7 +78,7 @@ Các ứng viên để so, chưa chốt:
 | 3 | `EPIC-052C`, `EPIC-052D` trong `incomplete/` | Điền đầu vào, kế hoạch và bảng kiểm | `Readiness: Ready` |
 
 ### 4.3 Conditional handling and stop conditions
-- **Conditional handling:** nếu `Q-056` chưa có trả lời, `EPIC-052C` giữ mặc định 4 và chỉ sửa tài liệu cho khớp mã.
+- **Conditional handling:** không đo được RAM trống trên một hệ điều hành thì tính theo số nhân và giới hạn ở 4.
 - **Stop conditions:** lựa chọn tốt nhất cần một gói mới, hoặc làm đổi điểm ảnh.
 
 ## 5. Output
