@@ -11,19 +11,33 @@
 - **[ED-PRIN-03] Tiếng Anh thật, nghĩa có thể suy ra.** Với slang, meme hoặc cách nói ngầm, ghi người nói, đối tượng, sắc thái dự kiến và tín hiệu trong cảnh giúp suy nghĩa. Kiểm bằng lượt xem không cần bản dịch hoặc Notebook. Có thể dùng cụm như “The math isn't mathing” khi mâu thuẫn hiện rõ và đúng giọng nhân vật.
 - **[ED-PRIN-04] Học từ tình huống.** Chọn cụm có ích sau khi đã xác định cảnh. Trong Notebook, phân biệt cách nói thông dụng có thể chuyển sang ngữ cảnh khác, slang thân mật và meme phụ thuộc tình huống. Ghi khi nào và nói với ai, kèm cách nói thông dụng tương đương nếu cần. Recall gợi lại hành động hoặc ý định. POV Transfer đưa người xem vào một lượt đáp mới. Với cụm ôn lại, ghi lần xuất hiện trước và mục đích mới trong kế hoạch liên tập.
 - **[ED-PRIN-05] Từ lời thoại đến bản dựng.** Đọc thoại trơn rồi nghe thử các cue khó ở tốc độ thường. Chỉ đạo subtext, nhịp giao lượt và mức năng lượng qua [CH-6](../Channel/Voice-Acting-and-Sound-Direction.md). Đánh dấu setup, reaction và payoff trên storyboard/timeline theo [CH-7](../Channel/README.md). Dùng biểu cảm, góc nhìn, hold hoặc chuyển panel để truyền nghĩa và chất hài. Chỉ dùng nhạc, hiệu ứng và tag diễn xuất khi chúng phục vụ beat.
-- **[ED-PRIN-06] Lời hứa khi xuất bản.** Hook, tiêu đề, thumbnail và mô tả mở bằng tình huống, quan hệ hoặc phản ứng có thật trong tập. Thông tin học tiếng Anh và Notebook giúp người xem biết cách tham gia. Bình luận ghim hoặc Shorts có thể mời khán giả đáp lại, chia sẻ reaction hay thử nhập vai. [Hồ sơ](../Channel/Identity-and-Profile.md) · [Cộng đồng & thiết lập](../Channel/Platform-Settings.md).
+- **[ED-PRIN-06] Lời hứa khi xuất bản.** Đặt nhu cầu học tiếng Anh của người xem làm điểm xuất phát cho title và câu mở mô tả. Phối hợp thumbnail, hook, câu chuyện và phần luyện theo [Learner-Centric Packaging](#learner-centric-packaging).
 
 Ví dụ giọng riêng: Gemma nói “This is my main character era.” Cap đáp “You missed the bus.” Gemma chốt “It's called character development.” Cú trễ xe làm rõ lời tự trào và cho thấy chỗ để Cap diễn deadpan. Đây là ví dụ biên tập từ [SRC-594](../Sources.md).
+
+## Learner-Centric Packaging
+
+Áp dụng cho AMN-15 trên cả Long và Shorts. Người xem chính là người học tiếng Anh A2–B1, kể cả người mới gặp The Corner Stories. Khi viết title, xác định họ muốn nói gì, xử lý tình huống nào, luyện kỹ năng gì và có thể hiểu hoặc diễn đạt được gì sau khi xem. Dùng tiếng Anh dễ tiếp cận. Chọn mục tiêu giao tiếp, luyện nghe, hội thoại hoặc mức trình độ phù hợp với nội dung. Tên tập hư cấu, idiom ít quen và tên nhân vật chỉ dùng khi người mới vẫn hiểu ngay giá trị học. [D-229](../../../Decisions/D-229_amn15-learner-centric-packaging.md).
+
+| Thành phần | Trách nhiệm |
+| :--- | :--- |
+| Title | Cho thấy giá trị học và kết quả giao tiếp cụ thể mà tập có thể thực hiện. Ghi A2–B1 nếu hữu ích và đúng với tập. |
+| Thumbnail | Truyền cảm xúc, tò mò và chất giải trí bằng tình huống hoặc phản ứng có thật trong tập. |
+| Mở đầu và mô tả | Câu đầu mô tả nói với người học về mục tiêu. Hook đưa tình huống hoặc cơ hội nghe/nói đã hứa vào sớm. |
+| Câu chuyện | Tạo gắn bó với nhân vật và giữ sức hút giải trí bằng hành động, xung đột và payoff. |
+| Notebook và replay | Khi tập có các phần này, dùng để luyện tập, củng cố và hỗ trợ ghi nhớ qua lượt nghe lại. |
+
+Khi cập nhật gói đăng cho một câu chuyện đã duyệt, chọn title dựa trên opening và giá trị thực của tập. Ghi ứng viên, giả thuyết và phiên bản bản dựng trong Publish Pack. Owner chốt title trên bản khóa. Sau phát hành, ghi metadata thực tế, impressions, CTR theo nguồn lưu lượng khi có đủ dữ liệu, độ giữ chân 30 giây với Long hoặc chỉ số mở đầu phù hợp với Short, cùng thời lượng xem và kết quả thử nghiệm. So title bằng cùng một bìa khi có thể. Số đo thu hút và xem tiếp cho biết phản ứng khán giả với gói đăng. Đánh giá vận dụng tiếng Anh bằng phản hồi hoặc bài thử người học riêng.
 
 ## Tiêu chí theo cổng
 
 | Cổng | Ghi trong hồ sơ | Trả về xử lý khi |
 | :--- | :--- | :--- |
-| QG-1 | Nêu tình huống, xung đột, payoff dự kiến, lý do xem tiếp và giá trị học đến từ cảnh. Đối chiếu thumbnail/title nháp với lời hứa. | Pitch chỉ liệt kê cụm từ học hoặc lời hứa không có trong tập. |
+| QG-1 | Nêu tình huống, xung đột, payoff dự kiến, lý do xem tiếp và giá trị học đến từ cảnh. Ghi mục tiêu người học cho title nháp và cảm xúc hoặc tình huống trên thumbnail. Kiểm phần mở có thực hiện lời hứa. | Pitch chỉ liệt kê cụm từ học hoặc lời hứa không có trong tập. |
 | QG-4 | **Entertainment & Character Gate.** Ghi lý do xem hết nếu người xem đã biết cụm từ, vai trò của từng nhân vật trong xung đột và điểm neo hình ảnh của payoff. Đối chiếu Character Bible, hồ sơ từng nhân vật và khả năng hiểu qua ngữ cảnh. Với Short, kiểm mạch tự khép theo AX-6. | Hook thiếu sức kéo, có thể hoán đổi hành động giữa nhân vật mà không đổi chất cảnh, cú chốt thiếu căn cứ hoặc mạch học lệ thuộc lời giải thích. |
 | QG-5 | Lưu cold read và expressive read theo chuẩn chung. Ghi hồ sơ nhân vật đã dùng và dẫn cue then chốt chứng minh giọng riêng. Chỉ ra các cue thể hiện giọng riêng, sắc thái khó, tín hiệu suy nghĩa và cách phân loại trong Notebook. | Câu thoại vô hồn, quá lịch sự so với xung đột, hoặc cần giải nghĩa ngoài cảnh mới hiểu ý định. |
 | QG-6 | Gắn ID hoặc timecode cho setup, reaction, payoff và cue âm/giọng quan trọng. Kiểm thời gian đọc hình và nhịp thoại. Khi duyệt hình theo ZUP-01 v2.0, kèm bằng chứng theo [Visual QA trong Prompt Kit](../Channel/ZUP-01_Tactile-Ink-and-Print_Prompt-Kit.md#4-visual-qa-checklist-13-tiêu-chí-nghiệm-thu-ảnh-sau-khi-gen). | Cắt mất phản ứng, hiệu ứng che lời hoặc dấu hiệu thị giác cần để suy nghĩa chưa có. |
 | QG-7 | Người phản biện xem bản nháp ở tốc độ thường và ghi timecode nơi có hoặc hụt nhịp, lệch giọng, cường điệu hoặc mơ hồ về nghĩa. Rà các mục học, recall và POV tương ứng. | Giá trị giải trí hay khả năng hiểu suy giảm ở cảnh then chốt. Đưa lỗi về đúng tầng rồi kiểm lại. |
-| QG-8 | Đối chiếu bản cuối trên điện thoại với lời hứa của thumbnail, tiêu đề, copy và mục học. Ghi bằng chứng trước HG-3. | Bản giao thiếu beat đã hứa, cue khó bị mất nghĩa hoặc packaging làm sai kỳ vọng. |
+| QG-8 | Đối chiếu mục tiêu từ title và câu mở mô tả với hook, nội dung và phần luyện trên bản cuối. Kiểm ảnh bìa trên điện thoại và ghi bằng chứng trước HG-3. | Bản giao thiếu beat đã hứa, cue khó bị mất nghĩa hoặc packaging làm sai kỳ vọng. |
 
 Áp dụng nguyên tắc [AX-1 đến AX-7](../Channel/README.md#ax) cùng các tiêu chí trên.

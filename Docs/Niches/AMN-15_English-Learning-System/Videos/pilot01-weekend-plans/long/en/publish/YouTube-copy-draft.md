@@ -1,19 +1,28 @@
 # Copy YouTube · Pilot 01 Long EN
 
-[Bản đầy đủ và checklist](Publish-Pack.md) · Bản copy này dùng cùng title, mô tả, tags và bình luận ghim với Publish Pack v1.1.
+[Bản đầy đủ và checklist](Publish-Pack.md) · Copy cùng Publish Pack v1.2. Title A là ứng viên ưu tiên, chờ Owner duyệt trên bản khóa.
 
 ## Titles
 
-1. When Weekend Plans Fall Through | English in Context
-2. Can We Take a Rain Check? | Everyday English Story
-3. Five English Phrases for When Plans Change
+1. How to Talk About Your Weekend in English | A2–B1
+2. English Listening Practice: Weekend Plans (A2–B1)
+3. 5 English Phrases for Talking About Your Weekend
 
 ## Description · YouTube
 
 ```text
-Gemma’s Friday night is all planned out. Then Cap asks for a rain check. So what do you do with a Friday night that just opened up?
+Want to talk about your weekend more naturally in English?
 
-Follow Gemma and Cap, pick up five expressions from their conversations, and try a reply of your own.
+Practice everyday English with Gemma and Cap. Learn five useful expressions for making and changing plans, talking about what happened, and describing your weekend. This episode is designed for A2–B1 English learners.
+
+Gemma is ready for Friday night, but Cap needs to change their plans. Follow their conversation, see how Gemma spends her weekend, and try a reply of your own.
+
+Five expressions you'll hear:
+- Something came up.
+- Can we take a rain check?
+- I ended up...
+- It was pretty chill.
+- Let's play it by ear.
 
 Download your free Corner Notebook (PDF):
 https://raw.githubusercontent.com/anhembedded/Corner-Stories-English/main/notebooks/ep01-weekend-plans/en/corner-notebook.pdf
@@ -43,14 +52,16 @@ Narration: AI-generated voices.
 ## Tags
 
 ```text
-The Corner Stories, weekend plans, rain check, take a rain check, everyday English, English through stories, English listening practice, English conversation, conversational English, English comic, A2 English, B1 English, English in context, learn English with stories
+The Corner Stories, how to talk about your weekend in English, weekend plans in English, English listening practice, A2 English listening, B1 English listening, English conversation practice, everyday English, English through stories, English comic, conversational English, learn English with stories, talking about the weekend, changing plans in English, take a rain check, something came up, English in context
 ```
 
 ## Pinned comment
 
 ```text
-Download your free Corner Notebook:
-https://raw.githubusercontent.com/anhembedded/Corner-Stories-English/main/notebooks/ep01-weekend-plans/en/corner-notebook.pdf
+Your turn! A friend texts, “Something came up. Can we take a rain check?”
 
-A friend texts, “Something came up. Can we take a rain check?” What would you reply? Try one natural sentence in English.
+What would you reply? Try one natural sentence in English.
+
+Practice the five expressions again with your free Corner Notebook (PDF):
+https://raw.githubusercontent.com/anhembedded/Corner-Stories-English/main/notebooks/ep01-weekend-plans/en/corner-notebook.pdf
 ```

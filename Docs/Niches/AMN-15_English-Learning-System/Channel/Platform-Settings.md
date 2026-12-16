@@ -1,6 +1,6 @@
 # Cài đặt YouTube Studio và mặc định tải lên · AMN-15
 
-> [Quy tắc biên tập AMN-15](../rules/01_EDITORIAL_RULES.md) · D-219 chi phối lời hứa trong mô tả, metadata tập và tương tác cộng đồng.
+> [Quy tắc biên tập AMN-15](../rules/01_EDITORIAL_RULES.md) · Lời hứa trong title và đoạn mở mô tả áp dụng [Learner-Centric Packaging](../rules/01_EDITORIAL_RULES.md#learner-centric-packaging).
 
 | Trường | Giá trị |
 | :--- | :--- |

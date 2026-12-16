@@ -95,6 +95,8 @@
 
 ## 3. Đóng gói Thử nghiệm (`PACKAGING-CANDIDATE` — `RULE-01-PACKAGING-AND-VALUE`)
 
+> Hai phương án dưới đây thuộc lượt duyệt QG-1 lịch sử. Các title Long EN hiện hành dùng [Publish Pack v1.2](long/en/publish/Publish-Pack.md) và [Learner-Centric Packaging](../../rules/01_EDITORIAL_RULES.md#learner-centric-packaging).
+
 <!-- REQUIRED: PACKAGING_STRESS_TEST -->
 - **Trạng thái đóng gói:** `PACKAGING-CANDIDATE`
 - **Độ tin cậy dự báo hiệu quả (`Performance Confidence`):** `Unvalidated` (`EDITORIAL ESTIMATE`, chờ kiểm chứng ở `EPIC-038C`)

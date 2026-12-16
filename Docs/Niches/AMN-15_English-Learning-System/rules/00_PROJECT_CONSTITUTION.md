@@ -19,6 +19,10 @@
 
 Phát triển running jokes, câu cửa miệng, reaction images, mini-sitcom độc lập và callback liên tập. Gieo lại cụm từ có giá trị trong tình huống mới để người xem gặp lại chúng tự nhiên. Khi dùng trend, đặt nó vào góc nhìn riêng của nhân vật và giữ đủ bối cảnh cho người xem lần đầu.
 
+## Xuất bản cho người học
+
+Tiêu đề và câu mở mô tả nêu điều người học A2–B1 có thể hiểu, nói hoặc luyện trong tập. Bìa truyền cảm xúc và tình huống. Hook sớm thực hiện lời hứa để câu chuyện đưa người xem vào hội thoại, rồi Notebook và replay giúp luyện thêm khi có. [Learner-Centric Packaging](01_EDITORIAL_RULES.md#learner-centric-packaging) · [D-229](../../../Decisions/D-229_amn15-learner-centric-packaging.md).
+
 ## Quy tắc triển khai
 
 [Quy tắc biên tập và cổng kiểm](01_EDITORIAL_RULES.md) quy định bằng chứng cần có ở từng tầng. [Channel/README](../Channel/README.md) dẫn tới hồ sơ nhân vật, hình, thoại, dữ liệu học và xuất bản. Hồ sơ đang mở phải ghi những điểm cần kiểm lại theo D-219 và giữ kết quả nghiệm thu của từng phiên bản có bằng chứng.
