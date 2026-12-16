@@ -913,6 +913,8 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-583 | Cleveland Museum of Art Open Access (1945.383, 1962.279.170.b) — https://openaccess-api.clevelandart.org/ | Giấy phép hình CC0 và chính sách | Kiểm tra 2026-12-15; [bản lưu](Evidence/SRC-583.txt) |
 | SRC-636 | Owner yêu cầu đưa định vị giải trí dẫn dắt của The Corner Stories vào quy tắc cao nhất của AMN-15. [Hồ sơ nguồn](Niches/AMN-15_English-Learning-System/Sources.md) · [D-231](Decisions/D-231_amn15-entertainment-first-brand-vision.md) | The owner | 2026-12-15 |
 | SRC-637 | Owner Directive ngày 2026-12-15, ZUP-01 Material Profile v2.0 đính kèm và phản hồi “good. approve” sau khi nhận bộ thử. [Hồ sơ nguồn](Niches/AMN-15_English-Learning-System/Sources.md) | The owner | 2026-12-15 |
+| SRC-638 | Wikisource tiếng Pháp, Antoine Galland, *Les Mille et Une Nuits*, «Histoire d’Ali Baba et de quarante voleurs exterminés par une esclave» (Le Normant 1806, tập VI, tr. 350–440) — https://fr.wikisource.org/wiki/Les_Mille_et_Une_Nuits/Histoire_d%E2%80%99Ali_Baba | Bản số hóa văn bản gốc tiếng Pháp | Kiểm tra 2026-12-16; [bản lưu](Evidence/SRC-638.txt) |
+| SRC-639 | Project Gutenberg #37679, *Ali Baba, or the Forty Thieves* (bản retelling phạm vi công cộng tiếng Anh) — https://www.gutenberg.org/ebooks/37679 | Văn bản phạm vi công cộng đối chiếu | Kiểm tra 2026-12-16; [bản lưu](Evidence/SRC-639.txt) |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
 Nhật ký các tình huống phân tích đánh đổi chiến lược, quản trị rủi ro chính sách và xử lý bài toán kiến trúc thực tế. Được cấu trúc theo chuẩn STAR (Situation - Task - Action - Result) phục vụ portfolio chuyên môn và phỏng vấn nghề nghiệp (Senior PM / Product Lead).
