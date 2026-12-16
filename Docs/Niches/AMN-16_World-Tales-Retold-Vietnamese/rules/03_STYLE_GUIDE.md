@@ -55,8 +55,8 @@ Trước khi Owner phê duyệt tạo toàn bộ bộ câu thoại (và trước
 
 ---
 
-## 4. Tóm tắt Thị giác, Phụ đề & Nhạc nền (`Production-Standard`)
+## 4. Đạo diễn Cảnh truyện Chuyển động (`CH-8`), Phụ đề & Nhạc nền (`Production-Standard`)
 
-- **Hình ảnh:** Tờ ghép `2×4 = 8` cảnh sơn dầu tài liệu trầm cho người lớn (`D-226`, `D-228`), không dấu hiệu thiếu nhi, chú thích `"Minh họa do AI vẽ"` với cảnh tái hiện AI và khai `Altered content = Yes`.
-- **Chuyển động & khoảng lặng:** Zoom chậm một chiều, `30 fps`, không lạm dụng chuyển cảnh gây chóng mặt; khoảng lặng từng nhịp đặt ở `timeline.json` (`D-212`), không nướng khoảng lặng dài vào file WAV.
+- **Hình ảnh & Đạo diễn:** Áp dụng [`Channel/Visual-Storytelling-Direction.md`](../Channel/Visual-Storytelling-Direction.md) (kế thừa grammar từ `AMN-15` `pilot01-weekend-plans` trên chất sơn dầu người lớn `D-226`, `D-228`): **không** dựng slideshow tĩnh đơn điệu; phối hợp tờ ghép `2×4`, `ACTING_SHEET` (`2×2` cùng góc máy đổi biểu cảm/tay), `COMIC_PAGE` (`1→2→3` / `Split` / `Inset`), chú thích `"Minh họa do AI vẽ"` và khai `Altered content = Yes`.
+- **Chuyển động, lớp `vidkit` & khoảng lặng:** Phối chuyển động máy một chiều nhẹ với lớp môi trường (`Particles`, `LightSweep`, `Vignette`, `Gloom` tiết chế), `J/L-cut` chuyển không gian (`ENV`), `30 fps`, không giật/morph giả; khoảng lặng từng nhịp đặt ở `timeline.json` (`D-212`), không nướng khoảng lặng dài vào file WAV.
 - **Phụ đề & Màn cuối:** Theo [`Style-Menu.md`](../Workflow/Style-Menu.md) (`P1` chữ trơn cho `K1` hoặc `P2` phân màu không hộp nền đen cho `K2`); màn cuối ghi công & nguồn thật theo [`Production-Standard §8`](../Workflow/Production-Standard.md#8-ghi-công-và-nguồn-ở-màn-cuối-mọi-video-amn-16).

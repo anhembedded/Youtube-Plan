@@ -45,7 +45,7 @@ Tốc độ giọng: giữ nhịp đọc tự nhiên của giọng đã được
 ## 4. Hình
 | Lựa chọn | Mô tả | Nguồn | Ghi chú |
 | :--- | :--- | :--- | :--- |
-| H1. Tờ ghép 8 cảnh | Mỗi cảnh một hình khác nhau; số tờ = số cảnh chia 8, làm tròn lên | [Production-Standard §1](Production-Standard.md); [D-226](../../../Decisions/D-226_amn16-aladdin-video-ai-reenactment-images.md) | Bắt buộc với hình AI |
+| H1. Tờ ghép `2×4` & *Motion-Comic* (`HERO` + `ACTING_SHEET` + `COMIC_PAGE`) | Kết hợp tờ ghép 8 cảnh, `ACTING_SHEET` cùng góc máy (`2×2`), mở panel `1→2→3`/`Split`/`Inset` và lớp môi trường `vidkit` (`CH-8`) | [`Visual-Storytelling-Direction`](../Channel/Visual-Storytelling-Direction.md) · [D-226](../../../Decisions/D-226_amn16-aladdin-video-ai-reenactment-images.md) | Bắt buộc cho hình AI thế hệ mới; không dựng slideshow tĩnh đơn điệu |
 | H2. Ảnh tư liệu thật (CC0 hoặc miền công cộng) | Ghi bảo tàng, thư viện và giấy phép | [Aladdin-Source-Rights](../Research/Aladdin-Source-Rights.md) | Nên pha với H1, không chỉ ảnh tĩnh |
 | H3. Hình AI vẽ bằng Muse AI | Chú thích "Minh họa do AI vẽ"; khai nội dung thay đổi | Owner chọn Muse AI (chat 2026-12-16) | Điều khoản của Muse AI chưa đọc |
 

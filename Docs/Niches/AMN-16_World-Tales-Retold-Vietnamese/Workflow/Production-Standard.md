@@ -6,12 +6,12 @@
 | Áp dụng | Mọi video AMN-16 (World Tales Retold in Vietnamese), ngắn và dài — **không áp đặt sang các ngách khác** |
 | Căn cứ | Video Ali Baba dựng 2026-12-16; [D-228](../../../Decisions/D-228_amn16-production-standard.md); [D-237](../../../Decisions/D-237_amn16-narrator-meme-voice-acting-and-sync-validation.md); quy tắc tờ ghép `Docs/Resources/Images/README.md`; chuẩn 8 tầng ([Documentary-System](../../../Documentary-System/README.md)) |
 
-## 1. Hình ảnh: tờ ghép 8 cảnh
-1. Tạo hình theo **tờ ghép 2 cột × 4 hàng = 8 cảnh khác nhau trong một tấm**, cắt từng khung ra dùng. Không dùng lại/cắt góc một tranh cho nhiều cảnh.
-2. **Số tờ = số cảnh ÷ 8, làm tròn lên** (72 cảnh = 9 tờ). Mỗi cảnh một hình khác nhau, khớp đúng đoạn thoại của cảnh đó.
-3. Mỗi hình hiện trên màn hình khoảng **10–15 giây** (video dài); cảnh ngắn hơn phải có chủ đích nhịp.
-4. Tranh sơn dầu tài liệu, màu trầm, người lớn; không dấu hiệu thiếu nhi, không mặt người thật rõ, không chữ/logo trong hình, bạo lực chỉ kể không tả đồ họa.
-5. Hình AI vẽ tái hiện: chú thích "Minh họa do AI vẽ" trên màn hình, chọn Altered content = Yes khi đăng, owner xác nhận điều khoản công cụ trước khi đăng công khai.
+## 1. Hình ảnh & Đạo diễn cảnh truyện (`Motion-Comic`, tham chiếu `Channel/Visual-Storytelling-Direction.md`)
+1. Tạo hình theo **tờ ghép `2×4` = 8 cảnh** hoặc **`ACTING_SHEET` (`2×2` = 4 trạng thái cùng góc máy)** rồi cắt riêng từng ô sắc nét để dựng theo ngữ pháp *Motion-Comic* (`CH-8`, kế thừa grammar từ `AMN-15` `pilot01-weekend-plans`); **không** dựng slideshow đơn điệu kiểu mỗi khung đứng zoom nhẹ `10–15 s` thiếu diễn xuất.
+2. **Đạo diễn cut quyết định số lượng artwork:** Kết hợp `HERO_PLATE` (cảnh thiết lập/hook), `ACTING_SHEET` (đổi biểu cảm/tay trên cùng góc máy cho nhịp hài *deadpan* hoặc thử sai), và `COMIC_PAGE` (`1→2→3` panel, `Split-Screen`, `Inset` nguyên nhân–hệ quả) tùy diễn tiến kịch bản; không tái sử dụng cẩu thả hay cắt góc mờ làm vỡ pixel.
+3. Mỗi nhịp hình gắn chặt với hành động, phản ứng, điểm nhìn (`hold` ở câu đinh hoặc cắt nhanh khi cao trào); đổi không gian (`ENV`) đi qua `J/L-cut` âm thanh và điểm neo thị giác.
+4. Tranh sơn dầu tài liệu, màu trầm, người lớn; không dấu hiệu thiếu nhi, không mặt người thật rõ, không chữ/logo trong hình, bạo lực chỉ kể không tả đồ họa (`D-226`).
+5. Hình AI vẽ tái hiện: chú thích `"Minh họa do AI vẽ"` trên màn hình, chọn `Altered content = Yes` khi đăng, Owner xác nhận điều khoản công cụ trước khi đăng công khai.
 
 ## 2. Kịch bản (`Pass A → Pass B → Pass C` theo Tầng 5)
 1. **Narrator Personality Pass (`rules/01` §1):** Người kể là một người bạn có cá tính, quan điểm và khiếu hài hước — chủ động bình luận tình huống, *deadpan*, châm biếm nhẹ và liên tưởng bất ngờ; tham khảo tinh thần trò chuyện của *Vui Vẻ* và *Văn Vở*, tự phát triển bản sắc riêng, không sao chép. Dữ kiện nguồn tách khỏi lời bình hiện đại (`[F/I/H/U]`).
@@ -35,7 +35,7 @@ Phân tách rạch ròi ba lớp kiểm tra (chi tiết tại [`rules/01 §3`](.
 
 ## 5. Diễn xuất Giọng đọc, Hiệu ứng & Phụ đề
 1. **Diễn xuất Giọng đọc (`Single Source` + Audio Tags):** Tuân thủ [`rules/03_STYLE_GUIDE.md`](../rules/03_STYLE_GUIDE.md) và [`Channel/Voice-Acting-and-Sound-Direction.md`](../Channel/Voice-Acting-and-Sound-Direction.md) — khai báo đủ 5 yếu tố diễn xuất cho từng cụm beat ở `§3a`, viết 1 luồng section/subsection tại `§4` kèm Audio Tags tương thích model (rút `CLEAN` tự động qua `strip_voice_tags.py`), loại bỏ `BANNED_TAGS`, không gắn tag máy móc, không tự ý đổi `Voice ID`/model/tham số đã Owner duyệt, và **bắt buộc vượt Voice Quality Gate trên audio thử thật** trước khi tạo trọn bộ. Tốc độ đọc giữ tự nhiên theo giọng được Owner duyệt (không ép giả định cứng).
-2. **Hiệu ứng hình:** **zoom chậm một chiều**, không lia qua lại gây chóng mặt; mờ dần chuyển cảnh; viền tối và hạt phim nhẹ; 30fps.
+2. **Hiệu ứng hình & lớp `vidkit`:** Ưu tiên ngôn ngữ *Motion-Comic* ([`Visual-Storytelling-Direction.md`](../Channel/Visual-Storytelling-Direction.md)): giữ máy tĩnh khi diễn xuất cần đọc nét mặt (`Acting Hold`), mở/chia panel (`Inset`/`Split`), **zoom/pan chậm một chiều** tiết chế; kết hợp lớp `Particles` (bụi hang, tàn lửa, sương rừng), `LightSweep` (khe sáng cửa đá), `Vignette` và `comic-fx` (`Gloom`, `Radial` nhẹ cho người lớn), `30 fps`, tuyệt đối không *skeletal animation* hay lạm dụng hiệu ứng gây rối mắt.
 3. **Hiệu ứng điểm nhấn theo nội dung** (ánh sáng cửa đá khi hô mật khẩu, lấp lánh kho báu, dấu vết phát sáng, vệt sáng vũ khí) dùng tiết chế, đúng chất truyện người lớn.
 4. **Phụ đề:** không để dòng tiêu đề nằm sát/chồng phụ đề; tiêu đề chỉ ở đoạn hook mở đầu; chữ trơn hoặc viền dày đổ bóng (cấm hộp nền đen mờ gây sọc dọc).
 

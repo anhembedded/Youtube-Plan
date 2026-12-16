@@ -56,14 +56,14 @@
 ## 3. Rà soát Bản quyền, Vai trò Thị giác (`T8`) & Độ phủ Định dạng
 
 <!-- REQUIRED: VISUAL_RIGHTS_TABLE -->
-Short Trailer `v3.0` sử dụng **100% minh họa sơn dầu AI tái hiện** theo quyết định [D-226](../../../../Decisions/D-226_amn16-aladdin-video-ai-reenactment-images.md) và chuẩn tờ ghép `2×4` ([`Docs/Resources/Images/README.md`](../../../../Resources/Images/README.md), [`BP-01`](../../Channel/visual-references/README.md)): tổng `16` khung cắt từ `2` tờ ghép dọc (`Tờ S1: VA-01..VA-08`, `Tờ S2: VA-09..VA-16`).
+Short Trailer `v3.0` sử dụng **100% minh họa sơn dầu AI tái hiện theo ngữ pháp Motion-Comic** ([`CH-8` / `BP-03`](../../Channel/Visual-Storytelling-Direction.md), [D-226](../../../../Decisions/D-226_amn16-aladdin-video-ai-reenactment-images.md)): tổng `20` ô tranh cắt từ `2` tờ ghép `2×4` (`VA-01..VA-11`, `VA-16..VA-20`) và `1` tờ `ACTING_SHEET` `2×2` khóa góc máy (`VA-12..VA-15`).
 
 | Mã `VA-nn` | Tên khung ảnh (từ 2 tờ ghép `2×4`) | Lớp | Vai trò · Biến đổi · Giới hạn hiển thị | Nguồn & Giấy phép | Trạng thái Quyền | Độ sẵn sàng Kỹ thuật |
 | :---: | :--- | :---: | :--- | :--- | :---: | :--- |
-| `VA-01..VA-08` | Tờ S1 (`8` ô, `B01–B04`: Cassim trong hang tối + bát vừng + hai anh em + 10 con la + vách đá mở + cửa đá đóng + đống bao vàng + hô nhầm `"Lúa mạch!"`) | `[T8-ILLUSTRATIVE-RECONSTRUCTION]` | `Illustrative Scene` · Cắt sắc nét từng ô dọc `3:4` cho khung `9:16` · Bắt buộc nhãn `"Minh họa do AI vẽ"` & tick *Altered content* | Owner tạo qua Gemini/Nano Banana theo `short/vi/Image-Prompts-Trailer-16-canh.md` | `🟡 PENDING OWNER GEN` *(chờ Owner tạo & xác nhận điều khoản công cụ)* | Đã chốt layout `9:16` an toàn qua `short/vi/preview/S01..S08_preview.jpg` |
-| `VA-09..VA-16` | Tờ S2 (`8` ô, `B05–B07`: Vách đá bất động + Cassim đập tay lên đá + cửa đá không tay nắm + bóng lưng gục bên bao vàng + đoàn ngựa băng rừng + thủ lĩnh dừng trước cửa + Cassim nín thở + hàng chum dầu đêm trước nhà Ali Baba) | `[T8-ILLUSTRATIVE-RECONSTRUCTION]` | `Illustrative Scene` · Cắt sắc nét từng ô dọc `3:4` · Bắt buộc nhãn `"Minh họa do AI vẽ"` & không trưng bạo lực trực diện | Owner tạo qua Gemini/Nano Banana theo `short/vi/Image-Prompts-Trailer-16-canh.md` | `🟡 PENDING OWNER GEN` *(chờ Owner tạo & xác nhận điều khoản công cụ)* | Đã chốt layout `9:16` an toàn qua `short/vi/preview/S09..S16_preview.jpg` |
+| `VA-01..VA-11`, `VA-16..VA-20` | `2` tờ ghép `2×4` (`16` ô: hang tối `VA-01/03`, hạt vừng inset `VA-02`, split `VA-04/05`, đoàn la `VA-06`, tự đắc `VA-07`, cửa đá `VA-08/09`, sập cửa `VA-10`, đống vàng `VA-11`, gục bên vàng `VA-16`, áp tai `VA-17`, đoàn ngựa `VA-18`, thủ lĩnh `VA-19`, sân chum dầu `VA-20`) | `[T8-ILLUSTRATIVE-RECONSTRUCTION]` | `HERO_PLATE` / `COMIC_PAGE` / `Master + Controlled Edit` · Cắt từng ô dọc `3:4` cho `9:16` · Nhãn `"Minh họa do AI vẽ"` & tick *Altered content* | Owner tạo qua Gemini/Nano Banana theo `short/vi/Image-Prompts-Trailer-Motion-Comic.md` | `🟡 PENDING OWNER GEN` *(chờ Owner tạo & xác nhận điều khoản công cụ)* | Đã chốt layout `9:16` qua `short/vi/preview/S01..S18_preview.jpg` |
+| `VA-12..VA-15` | `1` tờ `ACTING_SHEET` `2×2` (`4` trạng thái khóa cùng góc máy trước cửa đá: tự tin hô `"Lúa mạch"` → khựng im nhìn đá → hai tay tì đá bối rối → vai rũ bất lực) | `[T8-ILLUSTRATIVE-RECONSTRUCTION]` | `ACTING_SHEET` (`pose swapping`, không skeletal animation) · Cắt chính xác cùng tọa độ `4` ô `3:4` để giữ nền đá đứng yên khi nhân vật đổi trạng thái | Owner tạo qua Gemini/Nano Banana theo `short/vi/Image-Prompts-Trailer-Motion-Comic.md` | `🟡 PENDING OWNER GEN` *(chờ Owner tạo & xác nhận điều khoản công cụ)* | Đã chốt layout `S10..S13` trên `short/vi/preview/` |
 
-- **Kết luận Độ phủ Thị giác:** `SUFFICIENT WITH T8 ILLUSTRATION TRACK` (`16` cảnh duy nhất cho `~81 s`, trung bình `~5,1 s/cảnh`, `0` ảnh chụp/clip vi phạm bản quyền bên thứ ba). Khai báo *Altered content = Yes* trên YouTube Studio khi đăng.
+- **Kết luận Độ phủ Thị giác:** `SUFFICIENT WITH T8 MOTION-COMIC TRACK` (`20` ô diễn xuất & bối cảnh cho `18` nhịp dựng `~81 s`, hỗ trợ *Master + Controlled Edit*, `Split`, `Inset`, `ACTING_SHEET` `4` trạng thái và `0` ảnh chụp vi phạm bản quyền bên thứ ba). Khai báo *Altered content = Yes* trên YouTube Studio khi đăng.
 
 ---
 
@@ -74,10 +74,10 @@ Short Trailer `v3.0` sử dụng **100% minh họa sơn dầu AI tái hiện** t
 - [x] `[QG2-CRIT-2]`: Đã nêu rõ giới hạn văn bản văn học vs sự kiện lịch sử, tách `E-01` (Short) khỏi `E-02..E-05` (Long deferred).
 - [x] `[QG2-CRIT-3]`: Đã lưu đầy đủ cục bộ `SRC-638.txt` (`88.847` ký tự) và `SRC-639.txt` (`28.223` ký tự) trong `Docs/Evidence/`, không để link treo chưa kiểm tra.
 - [x] `[QG2-CRIT-4]`: Khớp nguyên liệu hài `SF-01`, `SF-02` với `short/vi/05_SCRIPT.md §2b`; khai báo trung thực nền tảng bị chặn đăng nhập.
-- [x] `[QG2-CRIT-5]`: Tất cả `VA-01..VA-16` phân loại `[T8-ILLUSTRATIVE-RECONSTRUCTION]` theo `D-226`, ghi rõ trạng thái chờ Owner tạo và nhãn `"Minh họa do AI vẽ"`.
+- [x] `[QG2-CRIT-5]`: Tất cả `VA-01..VA-20` phân loại `[T8-ILLUSTRATIVE-RECONSTRUCTION]` theo `D-226`, ghi rõ trạng thái chờ Owner tạo và nhãn `"Minh họa do AI vẽ"`.
 - [x] `[QG2-CRIT-6]`: Không bịa lời thoại trong ledger; mọi thông số `10` con la, `Sésame`, `Orge` khóa chuẩn.
 - [x] `[QG2-CRIT-7]`: Khớp `AMN-16` `02_EVIDENCE_RULES.md`.
 
 ### Phán quyết Cổng `QG-2`
 - **Trạng thái cổng `QG-2`:** **`PASS` (Phạm vi Short Story Trailer `v3.0`)**
-- **Điều kiện còn mở:** *Hạng mục:* `VA-01..VA-16` do Owner tự tạo · *Tầng chịu trách nhiệm:* Owner / Tầng 8 · *Bằng chứng cần có:* 2 ảnh tờ ghép đặt tại `short/vi/sheets/` hoặc `images/` + xác nhận quyền công cụ.
+- **Điều kiện còn mở:** *Hạng mục:* `VA-01..VA-20` (`2` tờ `2×4` + `1` `ACTING_SHEET` `2×2`) do Owner tự tạo · *Tầng chịu trách nhiệm:* Owner / Tầng 8 · *Bằng chứng cần có:* `3` ảnh đặt tại `short/vi/sheets/` + xác nhận quyền công cụ.

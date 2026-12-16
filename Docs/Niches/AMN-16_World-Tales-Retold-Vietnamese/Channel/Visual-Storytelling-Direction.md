@@ -1,0 +1,48 @@
+# Đạo diễn Hình ảnh & Cảnh truyện Chuyển động (`CH-8`: *Motion-Comic & Cinematic Storytelling* · `AMN-16`)
+
+- **Hồ sơ cha:** [`README.md`](README.md) · **Tham chiếu:** [`visual-references/README.md`](visual-references/README.md) · [`../Workflow/Production-Standard.md`](../Workflow/Production-Standard.md)
+- **Nguồn cảm hứng phương pháp:** Chuẩn đạo diễn *Motion-Comic & Cinematic Environment Grammar* (`CH-7`) đã kiểm chứng tại [`AMN-15` (`pilot01-weekend-plans`)](../../AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md), điều chỉnh toàn vẹn sang chất liệu **tranh sơn dầu tài liệu trầm cho người lớn** (`D-226`) của `AMN-16`.
+
+---
+
+## 1. Nguyên tắc Cốt lõi: Đạo diễn Kể chuyện Trước, Không Dựng Slideshow Tĩnh
+
+> **"Làm cho khung tranh có sự sống ngay cả khi nhân vật không nhúc nhích; diễn hoạt câu chuyện chứ không chỉ lướt từng bức ảnh."**
+
+1. **Cấm công thức `1 câu / 10–15 s = 1 tranh tĩnh zoom nhẹ rồi mờ dần`:** Người xem không xem slide thuyết trình. Mỗi cảnh phải được **đạo diễn từ ý định nhân vật, hành động, phản ứng, điểm nhìn, chuyển đổi không gian và nhịp hài/hồi hộp** trước khi chia số lượng ảnh cần vẽ.
+2. **Thứ tự thiết kế tại Tầng 6:**
+   1. Xác định khán giả cần cảm nhận gì ở từng beat (gài bẫy tự tin, cú hụt im lặng, căng thẳng bên ngoài vs bên trong, chuyển điểm nhìn).
+   2. Chọn bố cục khung (`HERO_PLATE`, `ACTING_SHEET`, `COMIC_PAGE` nhiều ô, `Split-Screen`, `Inset Panel`), quỹ đạo máy, lớp ánh sáng/hạt môi trường và cue âm thanh (`J/L-cut`, khoảng im).
+   3. Chỉ sau khi chốt ý đồ đạo diễn mới xuất prompt tạo các tờ ghép & tờ diễn xuất khớp chính xác nhu cầu từng cut.
+3. **Không *skeletal animation*, không *morph* mặt, không nhại lại *zoom* máy móc:** Toàn bộ diễn xuất hình ảnh thực hiện qua thay trạng thái tư thế (`pose swapping`), mở/đóng panel có chủ đích và chuyển động đa lớp trong `vidkit`.
+
+---
+
+## 2. Ba Phương thức Tạo & Phối hợp Hình ảnh trong Một Cảnh
+
+Thay vì vẽ tất cả bằng các khung rời rạc không liên kết, mỗi video `AMN-16` phối hợp linh hoạt `3` loại tài sản trên nền sơn dầu tài liệu:
+
+| Phương thức | Định nghĩa & Cách dùng | Khi nào ưu tiên dùng |
+| :--- | :--- | :--- |
+| **1. `COMIC_PAGE` (Đa ô · `Split` · `Inset` · `1→2→3`)** | Mở dần hoặc chia khung có chủ đích trên một không gian màn hình thống nhất (lưới `2×4` cấp các ô, sau đó `vidkit.comic` cắt & mở lần lượt `1 → 2 → 3` ô, `FX-06 Split`, `FX-05 Inset`). | Chuỗi nhân–quả (*setup → hành động → phản ứng*), đối chiếu giàu–nghèo, hai không gian xảy ra cùng lúc (ví dụ trong hang tối vs ngoài rừng). |
+| **2. `ACTING_SHEET` / `Master + Controlled Edit` (Tờ Diễn xuất Cùng Góc Máy)** | **Khóa cứng** góc máy, bối cảnh, trang phục và hướng sáng; chỉ đổi nét mặt, ánh mắt, vị trí tay/đạo cụ qua `2–4` ô (`2×2` hoặc một phần của tờ `2×4`). | Màn hài *deadpan*, ngập ngừng, thử sai liên tiếp (như Cassim thử hết các tên hạt trước cửa đá), phản ứng mắt/vai trước khoảng lặng — tạo cảm giác nhân vật đang diễn thật chứ không nhảy góc máy vô cớ. |
+| **3. `HERO_PLATE` + Lớp Môi trường `vidkit`** | Tranh đơn ở cỡ hiển thị lớn nhất kết hợp các lớp ánh sáng & khí quyển thời gian thực của `vidkit`: `ParticlesFactory` (bụi hang trong tia sáng, tro lửa, sương rừng), `EffectFactory` (`LightSweep` khe cửa mở, `Glow`, `Vignette` thắt tối), `comic-fx` tiết chế (`gloom`, `radial` nhẹ). | Hook mở đầu `0–3 s`, cảnh toàn rộng xác lập địa lý hoặc khoảnh khắc chuyển sang vùng tối `[NO-HUMOR ZONE]`. |
+
+---
+
+## 3. Ngữ pháp Dựng Cảnh & Chuyển Không gian (`ENV` vs `PANEL` vs `SHOT`)
+
+1. **Phân biệt rõ ba cấp độ cắt:**
+   - `PANEL`: Mở thêm ô mới, chèn `Inset` hoặc chia `Split` trong cùng nhịp kể để hé lộ nguyên nhân/hệ quả mới.
+   - `SHOT`: Đổi cỡ cảnh (`WS → MS → ECU`) hoặc đổi sang ô tiếp theo của `ACTING_SHEET` theo đúng điểm rơi thoại hay cử chỉ.
+   - `ENV`: Đổi địa điểm hoặc thời gian (*trong nhà → đường núi → trong hang → sân đêm*). Không mặc định fade mờ qua ảnh tiếp theo; ưu tiên chuỗi **tín hiệu chuẩn bị / `J/L-cut` âm thanh → chuyển cảnh có lý do (khe cửa khép, bóng đổ, ánh bình minh) → khung định vị nơi mới**.
+2. **Mỗi hiệu ứng phải có nguyên nhân câu chuyện:** Không rải bụi/hạt/nháy sáng chỉ để "cho đẹp". Mọi hạt hoặc vệt sáng phải **tắt hẳn** hoặc rút về nền tối khi rơi vào khoảng lặng kịch tính (`S03`, `S11` im lặng).
+3. **Đặt chữ & phụ đề sạch sẽ:** Không tự vẽ chữ lời thoại hay tem SFX vào prompt ảnh AI; toàn bộ nhãn thoại ngắn, chữ gạch sai và *End Card* (`FX-07`, `FX-21`, `FX-22`, `FX-29`) kết xuất bằng code `vidkit` tách hoàn toàn khỏi vùng phụ đề (`BP-02`).
+
+---
+
+## 4. Giới hạn Người lớn & Toàn vẹn Ngách (`AMN-16`)
+
+- Kế thừa phương pháp đạo diễn chuyển động từ `AMN-15`, **không** mang nét hoạt hình sáng rực hay icon trẻ con (*sparkle*, dấu chớp anime lộ liễu) vào tranh sơn dầu `AMN-16` (`D-222`, `D-226`).
+- Dùng `comic-fx` (`radial`, `gloom`) ở độ mờ thấp (`opacity 0.16–0.28`) để nâng tâm lý căng thẳng/tuyệt vọng; tuyệt đối không dùng hiệu ứng hài khi đã vào `[NO-HUMOR ZONE]`.
+- Mọi khung AI đều giữ nhãn `"Minh họa do AI vẽ"` (`FX-19`) và khai `Altered content = Yes` khi xuất bản.
