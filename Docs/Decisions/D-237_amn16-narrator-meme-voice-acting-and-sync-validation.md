@@ -34,3 +34,7 @@
 
 ## 3. Hạng mục Vẫn Chờ Owner Duyệt Cho Từng Video Cụ thể
 - Với từng video mới của `AMN-16` (kể cả `ali-baba-forty-thieves-2026` đang chạy thử): Owner vẫn giữ toàn quyền chốt **`Voice ID`**, **`model`**, **`stability`/`similarity_boost`**, **`K1` vs `K2`**, duyệt **`Voice Quality Gate` trên audio thật**, duyệt **`HG-1`/`HG-2`/`HG-3`** và quyết định đăng công khai.
+
+## 4. Cập nhật 2026-12-16 (Chỉ đạo Owner: Rút gọn `05b` về 1 Luồng Section/Subsection)
+- **Thay đổi:** Owner yêu cầu bỏ dạng lặp 3 bản (`§3b` bảng + `§4` sạch + `§4b` TSV) trong `05b_VOICE_PRODUCTION.md` của `AMN-16`, chuyển về **1 luồng duy nhất dạng section & subsection (`§4`)** có sẵn Audio Tags để dễ đọc/review trực tiếp từng câu, còn bản sạch `CLEAN` rút tự động bằng `strip_voice_tags.py --markdown`.
+- **Cập nhật kèm:** `Workflow/templates/05b_VOICE_PRODUCTION.amn16.template.md`, `ali-baba-forty-thieves-2026/long/vi/05b_VOICE_PRODUCTION.md`, `rules/01`, `rules/03`, `Channel/README.md`, `Channel/Voice-Acting-and-Sound-Direction.md`, `Workflow/Production-Standard.md`, `Workflow/Style-Menu.md`, và hỗ trợ mode `SINGLE_STREAM` trong `.github/scripts/check_voice_sync.py` + `.github/scripts/check_docs.py` (giữ nguyên tương thích ngược cho file cũ có `§3b`/`§4b`).

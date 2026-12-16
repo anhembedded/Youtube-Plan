@@ -16,18 +16,17 @@ Mọi cụm beat trong `05b_VOICE_PRODUCTION.md` **bắt buộc** khai báo đ�
 
 ---
 
-## 2. Hai Profile Song song: `CLEAN` & `EXPRESSIVE_TAGGED` (`D-212`)
+## 2. Cấu trúc Một Luồng Section/Subsection (`Single Source` + Audio Tags · `D-212`)
 
-Trong mọi hồ sơ `05b_VOICE_PRODUCTION.md` mới của `AMN-16`:
-- **`§3b` (`CLEAN` bảng tra cứu) & `§4` (`CLEAN` khối chữ từng câu):** Lưu văn bản thuần túy `0` thẻ `[...]`, `0` `<break>` SSML. Dùng cho đối chiếu chữ, tạo phụ đề `.srt`, và dự phòng cho giọng local (`G1`) hoặc model không hỗ trợ Audio Tags.
-- **`§4b` (`EXPRESSIVE_TAGGED` bảng TSV):** Lưu payload gửi trực tiếp model hỗ trợ tag (`eleven_v4` hoặc model tương thích).
+Trong mọi hồ sơ `05b_VOICE_PRODUCTION.md` mới của `AMN-16` (mẫu [`05b_VOICE_PRODUCTION.amn16.template.md`](../Workflow/templates/05b_VOICE_PRODUCTION.amn16.template.md)):
+- **Duy trì đúng 1 luồng văn bản tại `§4`** (chia theo `### SC-nn` và các khối ```` ```text ```` cho từng `T001..Tnn`) để Owner đọc và duyệt trực tiếp toàn bộ lời đọc lẫn `[tag]` diễn xuất, **không lặp bảng `§3b` hay `TSV` `§4b`**.
+- **Bản `CLEAN` rút tự động:** Khi tạo phụ đề `.srt` hoặc chạy giọng local (`G1`) không hỗ trợ Audio Tags, bóc `[...]` tự động bằng `strip_voice_tags.py <05b> --markdown`.
 - **Quy tắc đồng bộ tuyệt đối:**
-  - `§3b`, `§4` và `§4b` phải giữ **cùng bộ `T001..Tnn`**, **cùng thứ tự**, **cùng đường dẫn file audio (`voice/...`)** và **khớp nghĩa với `05_SCRIPT.md`**.
-  - Khi bóc toàn bộ `[tag]` khỏi `§4b`, văn bản còn lại phải khớp `100%` với `§3b` và `§4`.
+  - `§4` phải giữ `T001..Tnn` duy nhất theo thứ tự, tên file audio duy nhất (`voice/...`), `0` `BANNED_TAGS`, `0` `<break>` SSML, không gắn tag tràn lan (`--max-tag-ratio 0.85`), và khớp `100%` lời với `05_SCRIPT.md` sau khi bóc `[tag]`.
   - Xác minh kỹ thuật bằng:
     ```powershell
-    python .github/scripts/strip_voice_tags.py <path/to/05b_VOICE_PRODUCTION.md> --markdown --check --allow=""
-    python .github/scripts/check_voice_sync.py <path/to/05b_VOICE_PRODUCTION.md> --script <path/to/05_SCRIPT.md> --require-expressive --clean-sec4 --max-tag-ratio 0.85
+    python .github/scripts/strip_voice_tags.py <path/to/05b_VOICE_PRODUCTION.md> --markdown --check --allow="chuckles,confident,confused,conversational,curious,dryly,excited,measured,mischievously,sad,sarcastic,sober,surprised,thoughtful,warmly"
+    python .github/scripts/check_voice_sync.py <path/to/05b_VOICE_PRODUCTION.md> --script <path/to/05_SCRIPT.md> --max-tag-ratio 0.85
     ```
 
 ---
@@ -58,6 +57,6 @@ Chạy kiểm thử **Scratch A/B** trên các cảnh đại diện trước khi
 | 5 | Nhịp *punchline*, khoảng nghỉ, nối câu có tự nhiên không? | Nghe file MP3 nối cụm cảnh (`0,35 s` đệm) |
 | 6 | TTS có đọc nhầm Audio Tag thành lời thoại hoặc phát âm sai tên riêng không? | Scribe STT (`scribe_v2`) + nghe kiểm từ điển phát âm |
 | 7 | Chuyển đổi giữa hài hước, hồi hộp và `[NO-HUMOR ZONE]` có mượt không? | Nghe cụm chuyển cảnh (ví dụ `T075 -> T078`) |
-| 8 | Script, `CLEAN` và `EXPRESSIVE_TAGGED` có đồng bộ `100%`? | `check_voice_sync.py` + `strip_voice_tags.py` exit `0` |
+| 8 | Script `05` và `05b §4` (khi bóc tag) có đồng bộ `100%`? | `check_voice_sync.py` + `strip_voice_tags.py` exit `0` |
 
 > **Phân công rõ:** Máy chỉ xác nhận được tiêu chí `(6)` (sàng STT) và `(8)`; tiêu chí `(1)–(5)` và `(7)` **bắt buộc do Owner nghe audio thật để nghiệm thu**.

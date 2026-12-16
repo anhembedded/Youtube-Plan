@@ -13,7 +13,7 @@
 ### 1a. Video dài `ali-baba-forty-thieves-2026` (`long/vi`) — Rev 2.2 / Rev 2.3
 1. **Đồng bộ Tầng 5 (`05` & `05b`):**
    - [`05_SCRIPT.md`](Videos/ali-baba-forty-thieves-2026/long/vi/05_SCRIPT.md) (`Rev 2.2`): bản kể `9` cảnh, `182` ID (`T001..T182`), **`2.165` tiếng** (`9.666` ký tự sạch), có góc nhìn người kể & callback/meme Việt tự nhiên, vẫn giữ vùng nghiêm không pha trò (cái chết Cassim, tang lễ, giải phóng nô lệ). `check_narration.py --lang vi`: `195` câu, dài nhất `30` tiếng (`< 35`, `NR-5 PASS`), `6` mục `REVIEW` advisory.
-   - [`05b_VOICE_PRODUCTION.md`](Videos/ali-baba-forty-thieves-2026/long/vi/05b_VOICE_PRODUCTION.md) (`Rev 2.3`): giữ nguyên `182` lời sạch `CLEAN` ở `§3b`/`§4` (`strip_voice_tags.py --markdown --check --allow=""` đạt **`0` tag**), bổ sung bảng `EXPRESSIVE_TAGGED` ở `§4b` với `65` dòng gắn Audio Tags.
+   - [`05b_VOICE_PRODUCTION.md`](Videos/ali-baba-forty-thieves-2026/long/vi/05b_VOICE_PRODUCTION.md) (`Rev 2.3 Single-Stream`): giữ 1 luồng duy nhất dạng section/subsection tại `§4` gồm đủ `182` câu (`65` câu gắn Audio Tags diễn xuất thuộc allowlist 15 thẻ, `0` `BANNED_TAGS`; bản sạch `CLEAN` rút tự động bằng `strip_voice_tags.py --markdown`).
 2. **Thay sạch thẻ cảm xúc cấm (`BANNED_TAGS`) & kiểm âm STT:**
    - Đã thay toàn bộ `9` thẻ thuộc `BANNED_TAGS` sang `15` thẻ nhẹ nhàng, không kịch hóa quá trớn (`[whispers]` → `[measured]` / `[sober]`, `[serious]` → `[sober]` / `[measured]`, `[sighs]` → `[dryly]`, `[annoyed]` → `[conversational]`). Hiện `0` thẻ trúng `BANNED_TAGS`.
    - Kiểm tra chéo qua ElevenLabs Scribe STT (`scribe_v2`, `language_code="vi"`) trên mẫu đại diện cả `15` nhóm thẻ (`T005, T007, T009, T038, T040, T041, T043, T044, T056, T071, T075, T078, T082, T122, T132, T141`): **`0` thẻ bị đọc thành chữ tiếng Anh**.
@@ -61,12 +61,12 @@ git pull --ff-only origin main
 - **Tạo lại `7` file MP3 nghe thử theo cảnh trên PC (không cần gọi lại API cho Trọng Nhân):** có thể dùng `ffmpeg` nối các tệp `long/vi/voice/*.wav` của `SCRATCH_REV23_IDS` (`SC-01, 03(T036..T045), 04, 05, 07, 08, 09`) với `0,35s` khoảng lặng giữa các câu vào `build/scratch-preview/`.
 - **Kiểm định trước mọi lần commit:**
   ```powershell
-  python .github/scripts/strip_voice_tags.py Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/long/vi/05b_VOICE_PRODUCTION.md --markdown --check --allow=""
-  python .github/scripts/check_voice_sync.py Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/long/vi/05b_VOICE_PRODUCTION.md --script Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/long/vi/05_SCRIPT.md --require-expressive --clean-sec4 --max-tag-ratio 0.85
+  python .github/scripts/strip_voice_tags.py Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/long/vi/05b_VOICE_PRODUCTION.md --markdown --check --allow="chuckles,confident,confused,conversational,curious,dryly,excited,measured,mischievously,sad,sarcastic,sober,surprised,thoughtful,warmly"
+  python .github/scripts/check_voice_sync.py Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/long/vi/05b_VOICE_PRODUCTION.md --script Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/long/vi/05_SCRIPT.md --allow="chuckles,confident,confused,conversational,curious,dryly,excited,measured,mischievously,sad,sarcastic,sober,surprised,thoughtful,warmly" --max-tag-ratio 0.85
   python .github/scripts/status_page.py
   python .github/scripts/check_docs.py
   ```
-- **Ghi chú quy chuẩn mới cấp Ngách (`D-237`):** Đã lập đủ [`rules/00..03`](rules/00_PROJECT_CONSTITUTION.md), [`Channel/README.md`](Channel/README.md), [`Voice-Acting-and-Sound-Direction.md`](Channel/Voice-Acting-and-Sound-Direction.md) và [`Workflow/templates/Meme-Cultural-Research-Log.md`](Workflow/templates/Meme-Cultural-Research-Log.md). Riêng `ali-baba` hiện đã chạy song song `CLEAN` + `EXPRESSIVE_TAGGED` & kiểm `127` WAV; trước khi chấm `🟢 Pass (QG-5)` cho video tương lai hoặc `ali-baba`, bổ sung nhật ký meme (`MF-nn`) theo mẫu mới và hoàn thiện `02_SOURCE_DOSSIER.md`.
+- **Ghi chú quy chuẩn mới cấp Ngách (`D-237`):** Đã lập đủ [`rules/00..03`](rules/00_PROJECT_CONSTITUTION.md), [`Channel/README.md`](Channel/README.md), [`Voice-Acting-and-Sound-Direction.md`](Channel/Voice-Acting-and-Sound-Direction.md) và [`Workflow/templates/Meme-Cultural-Research-Log.md`](Workflow/templates/Meme-Cultural-Research-Log.md). Riêng `ali-baba` hiện đã chuyển sang cấu trúc 1 luồng section/subsection (`§4` chứa sẵn Audio Tags, `CLEAN` rút tự động) & kiểm `127` WAV; trước khi chấm `🟢 Pass (QG-5)` cho video tương lai hoặc `ali-baba`, bổ sung nhật ký meme (`MF-nn`) theo mẫu mới và hoàn thiện `02_SOURCE_DOSSIER.md`.
 - **Ràng buộc Git:** Kiểm tra `git status` trước khi `add`; giữ dung lượng từng tệp `< 50 MiB` (`D-028`), không commit `build/` hay `.env`.
 
 **Prompt tiếp nối cho AI trên PC:**

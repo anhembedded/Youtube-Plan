@@ -46,7 +46,53 @@ T02\t[dryly] Câu hai có nhận xét.
 """
 
 
+VALID_SINGLE_05B = """# 05b
+## 4. Kịch bản Giọng đọc theo Cảnh
+### `SC-01`
+**`T01`** (`Narrator`) -> `voice/T01_narrator_sc01.wav`
+```text
+Câu một mở đầu.
+```
+
+**`T02`** (`Narrator`) -> `voice/T02_narrator_sc01.wav`
+```text
+[dryly] Câu hai có nhận xét.
+```
+"""
+
+
 class TestVoiceSync(unittest.TestCase):
+    def test_valid_single_stream_with_script(self):
+        errs, stats = validate_voice_sync(
+            VALID_SINGLE_05B,
+            allow=["dryly", "sarcastic"],
+            require_expressive=True,
+            max_tag_ratio=0.85,
+            script_text=SAMPLE_SCRIPT,
+        )
+        self.assertEqual(errs, [])
+        self.assertEqual(stats["mode"], "SINGLE_STREAM")
+        self.assertEqual(stats["sec4_count"], 2)
+        self.assertEqual(stats["tagged_lines"], 1)
+
+    def test_single_stream_catches_banned_tag_and_allowlist(self):
+        bad = VALID_SINGLE_05B.replace("[dryly]", "[whispers]")
+        errs, _ = validate_voice_sync(bad, allow=["dryly", "whispers"])
+        self.assertTrue(any("banned tag" in e for e in errs), errs)
+
+        bad_allow = VALID_SINGLE_05B.replace("[dryly]", "[excited]")
+        errs2, _ = validate_voice_sync(bad_allow, allow=["dryly"])
+        self.assertTrue(any("outside allowlist" in e for e in errs2), errs2)
+
+    def test_single_stream_catches_script_drift_and_over_tagging(self):
+        bad_script = SAMPLE_SCRIPT.replace("Câu hai có nhận xét.", "Câu hai đã sửa khác.")
+        errs, _ = validate_voice_sync(VALID_SINGLE_05B, allow=["dryly"], script_text=bad_script)
+        self.assertTrue(any("05_SCRIPT vs 05b §4" in e for e in errs), errs)
+
+        over = VALID_SINGLE_05B.replace("Câu một mở đầu.", "[dryly] Câu một mở đầu.")
+        errs2, _ = validate_voice_sync(over, allow=["dryly"], max_tag_ratio=0.85)
+        self.assertTrue(any("Over-tagging" in e for e in errs2), errs2)
+
     def test_valid_dual_profile_with_script(self):
         errs, stats = validate_voice_sync(
             VALID_DUAL_05B,

@@ -22,7 +22,7 @@ Cách dùng: đọc mục 1 (kiểu kể) trước, vì nó quyết số giọng
 | Rủi ro nhãn trẻ em (R-48) | Thấp nhất | Cao hơn: thoại nhân vật gần phim hoạt hình hơn | Như K2, cộng thêm rủi ro dữ kiện |
 | Rủi ro "nội dung lặp lại" (R-49) | Cao hơn: dễ thành đọc lại truyện | Thấp hơn: có cách kể riêng | Thấp hơn |
 | Công làm | Ít nhất: ví dụ Aladdin 22 dòng thoại, một giọng ([Voice-Lines](../Videos/aladdin-hanna-diyab-2026/Voice-Lines.md)) | Nhiều hơn: nhiều giọng, nhiều dòng, khóa thời gian từng dòng; chưa đo | Như K2, thêm kiểm từng lời của người thật; chưa đo |
-| Hợp khi | Video ngắn dọc **hoặc** video dài kể mạch liền có ít câu thoại ngắn (tối ưu cá tính bạn kể chuyện & tiết kiệm đổi giọng, khi dùng cùng `EXPRESSIVE_TAGGED`) | Video dài có nhiều cảnh đối thoại qua lại giữa các nhân vật | Chỉ khi ghi rõ trên màn hình "tái hiện, không phải lời thật", hoặc khi lời thoại lấy đúng từ nguồn đã đọc |
+| Hợp khi | Video ngắn dọc **hoặc** video dài kể mạch liền có ít câu thoại ngắn (tối ưu cá tính bạn kể chuyện & tiết kiệm đổi giọng, khi dùng kèm Audio Tags trong `§4`) | Video dài có nhiều cảnh đối thoại qua lại giữa các nhân vật | Chỉ khi ghi rõ trên màn hình "tái hiện, không phải lời thật", hoặc khi lời thoại lấy đúng từ nguồn đã đọc |
 | Mặc định đề xuất | **Video ngắn** · **Thử trước trên video dài ít thoại (`K1` diễn xuất)** | **Video dài đối thoại nhiều lượt** | Không đặt làm mặc định |
 
 Chú thích: K3 chỉ nên dùng với lời thoại có trích dẫn từ nguồn, hoặc có dòng "tái hiện" rõ trên màn hình. Nếu không, chuyển phần đó sang lời dẫn (K2).
@@ -33,11 +33,11 @@ Chú thích: K3 chỉ nên dùng với lời thoại có trích dẫn từ ngu�
 | F1. Shorts dọc 9:16 | Khoảng 120 đến 150 giây; YouTube Shorts và Facebook Reels | [D-012](../../../Decisions/D-012_validate-niche-with-short-video-first.md); mục tiêu trong [brief Aladdin](../Videos/aladdin-hanna-diyab-2026/Pilot-Brief.md) | Mặc định cho cụm De-risk |
 | F2. Video dài ngang 16:9 | Khoảng 15 phút | Brief Ali Baba | Ngoài cụm Shorts; đo riêng, không trộn KPI |
 
-## 3. Giọng đọc & Profile Diễn xuất (`CLEAN` vs. `EXPRESSIVE_TAGGED`)
+## 3. Giọng đọc & Chế độ Diễn xuất (`Single Source` + Audio Tags)
 | Lựa chọn | Mô tả | Nguồn | Ghi chú |
 | :--- | :--- | :--- | :--- |
-| G1. Giọng nhân bản của owner, chạy trên máy | Không tốn credit, không cần khóa API; dùng bản **`CLEAN`** (`§3b`/`§4`) | [D-225](../../../Decisions/D-225_amn16-aladdin-video-voice-owner-clone-local.md) | Chưa có mẫu giọng gốc và giấy phép bằng văn bản |
-| G2. Giọng TTS diễn xuất (ví dụ `Eleven v4` + Audio Tags) | Duy trì song song **`CLEAN` + `EXPRESSIVE_TAGGED` (`§4b`)** trên cùng `T-ID` (`D-212`); dùng `Scratch A/B` vượt **Voice Quality Gate** trước khi Owner chốt gen hàng loạt | [`Voice-Acting-and-Sound-Direction`](../Channel/Voice-Acting-and-Sound-Direction.md) · [D-237](../../../Decisions/D-237_amn16-narrator-meme-voice-acting-and-sync-validation.md) | Phải kiểm STT không đọc nhầm tag và không dùng `BANNED_TAGS` |
+| G1. Giọng nhân bản của owner, chạy trên máy | Không tốn credit, không cần khóa API; rút bản sạch từ `§4` qua `strip_voice_tags.py --markdown` | [D-225](../../../Decisions/D-225_amn16-aladdin-video-voice-owner-clone-local.md) | Chưa có mẫu giọng gốc và giấy phép bằng văn bản |
+| G2. Giọng TTS diễn xuất (ví dụ `Eleven v4` + Audio Tags) | Ghi trực tiếp 1 luồng section/subsection tại `§4` kèm Audio Tags trên `T-ID` (`D-212`); dùng `Scratch A/B` vượt **Voice Quality Gate** trước khi Owner chốt gen hàng loạt | [`Voice-Acting-and-Sound-Direction`](../Channel/Voice-Acting-and-Sound-Direction.md) · [D-237](../../../Decisions/D-237_amn16-narrator-meme-voice-acting-and-sync-validation.md) | Phải kiểm STT không đọc nhầm tag và không dùng `BANNED_TAGS` |
 | G3. Nhiều giọng cho K2, K3 | Mỗi nhân vật một giọng, khóa từng dòng trên timeline | [Production-Standard §7](Production-Standard.md) | Chỉ tách vai khi `K1` diễn xuất không đủ phân biệt nhân vật |
 
 Tốc độ giọng: giữ nhịp đọc tự nhiên của giọng đã được Owner nghe duyệt qua **Voice Quality Gate**; không ép tốc độ giả định (`rules/03 §3`).

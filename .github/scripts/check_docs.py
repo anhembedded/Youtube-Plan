@@ -697,6 +697,7 @@ def check_voice_sync_files(target_md=None):
     for path in files:
         content = read(path)
         has_dual = bool(re.search(r"^##\s+4b\.", content, re.MULTILINE))
+        has_3b = bool(re.search(r"^##\s+3b\.", content, re.MULTILINE))
         is_amn16 = path.startswith("Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/")
         if not (has_dual or is_amn16):
             continue
@@ -704,8 +705,8 @@ def check_voice_sync_files(target_md=None):
         script_txt = read(script_rel) if os.path.exists(os.path.join(ROOT, script_rel)) else None
         errs, _ = validate_voice_sync(
             content,
-            clean_sec4=True,
-            max_tag_ratio=0.85 if has_dual else None,
+            clean_sec4=True if has_dual else False,
+            max_tag_ratio=0.85 if (has_dual or (is_amn16 and not has_3b)) else None,
             script_text=script_txt,
         )
         for err in errs:

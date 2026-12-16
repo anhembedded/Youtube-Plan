@@ -1,4 +1,4 @@
-# 05b — Hồ sơ Sản xuất Giọng đọc `AMN-16` (Voice Production Dossier — 2 Profile Song song)
+# 05b — Hồ sơ Sản xuất Giọng đọc `AMN-16` (Single-Stream · Audio Tags)
 
 - **Video:** `{{VIDEO_TITLE}}` (`{{VIDEO_SLUG}}`)
 - **Định dạng:** `{{FORMAT}}` (`Profile A: Short 9:16` / `Profile B: Long 16:9`)
@@ -6,7 +6,7 @@
 - **Ngách:** `AMN-16_World-Tales-Retold-Vietnamese`
 - **Ngày lập:** `{{YYYY-MM-DD}}`
 - **Trạng thái:** 🟡 Draft / 🟢 Pass
-- **Kịch bản đối chiếu:** `05_SCRIPT.md` (`{{ARTIFACT_VERSION}}` — đồng bộ `1:1` mọi ID)
+- **Kịch bản đối chiếu:** `05_SCRIPT.md` (`{{ARTIFACT_VERSION}}` — đồng bộ `1:1` mọi `T-ID`)
 - **Nhật ký meme:** [Liên kết tới bảng `MF-nn` đã duyệt]
 
 ---
@@ -19,7 +19,7 @@
 | :--- | :--- | :--- |
 | **Kiểu kể (`Style-Menu`)** | `[K1 (1 giọng kể có biến hóa thoại ngắn) / K2 (nhiều giọng)]` | `[Lý do chọn]` |
 | **Voice Name / ID** | `[Ví dụ: Trọng Nhân - Warm & Deep Storyteller (suTVCcP9E3x5q1uX2iMu) — Chờ chốt / Đã khóa]` | `[Tính cách giọng: bạn kể chuyện hóm hỉnh, ấm nhưng biết lắng xuống]` |
-| **Model & Ngôn ngữ** | `[Ví dụ: eleven_v4 · language_code="vi" · Request Stitching]` | `CLEAN` (`§3b`/`§4`) + `EXPRESSIVE_TAGGED` (`§4b`) |
+| **Model & Ngôn ngữ** | `[Ví dụ: eleven_v4 · language_code="vi" · Request Stitching]` | 1 luồng duy nhất trong `§4` (Audio Tags trực tiếp; rút `CLEAN` tự động qua `strip_voice_tags.py --markdown`) |
 | **Thông số giọng** | `[stability=0.42 · similarity_boost=0.78]` | `[Đủ linh hoạt cho deadpan & hỏi vặn nhưng giữ ổn định màu giọng]` |
 | **Tập Audio Tags đã duyệt** | `[Ví dụ: chuckles,confident,confused,conversational,curious,dryly,excited,measured,mischievously,sad,sarcastic,sober,surprised,thoughtful,warmly]` | **0** thẻ thuộc `BANNED_TAGS`; đã qua audition/STT trên đúng model |
 
@@ -36,14 +36,12 @@
 
 ---
 
-## 3. Quy ước Điểm dừng, Nhịp thở & Tách khoảng lặng (`D-212`)
+## 3. Quy ước Ngắt nghỉ & Chỉ đạo Diễn xuất theo Cụm Beat
 
-- **Đồng bộ hai profile:** `§3b` và `§4` giữ **100% chữ sạch (`0` tag)**; `§4b` giữ **bản có Audio Tags diễn xuất** trên cùng `T001..Tnn`. Không nhúng `<break>`, `[pause]`, thời lượng giây hay tên nhân vật vào văn bản gửi TTS.
-- **Khoảng lặng tách ngoài file âm thanh (`video-retime` / `timeline.json`):** Liệt kê các mốc nghỉ `>= 0,5 s` tại đầu/cuối cảnh, sau punchline và trước vùng `[NO-HUMOR ZONE]`.
+- **Quy tắc 1 luồng (`D-212` + `D-237`):** `§4` là nguồn chữ duy nhất dưới dạng section/subsection để Owner review trực tiếp cùng Audio Tags. Không lặp lại bảng `CLEAN` hay `TSV`; khi cần chữ sạch cho phụ đề `.srt` hoặc fallback model không hỗ trợ tag, tách tự động bằng `strip_voice_tags.py <file> --markdown`. Không nhúng `<break>`, `[pause]`, thời lượng giây hay tên nhân vật vào khối ```` ```text ````.
+- **Khoảng lặng tách ngoài file âm thanh (`video-retime` / `timeline.json`):** Liệt kê các mốc nghỉ `>= 0,5 s` tại đầu/cuối cảnh, sau punchline và trước `[NO-HUMOR ZONE]`.
 
----
-
-## 3a. Chỉ đạo Diễn xuất Từng Cụm Beat (5 Yếu tố Bắt buộc)
+### 3a. Chỉ đạo Diễn xuất Từng Cụm Beat (5 Yếu tố Bắt buộc)
 
 | Cụm / Cảnh | Dải `T-ID` | Ý đồ diễn xuất | Trạng thái cảm xúc | Thái độ người kể | Ngữ điệu, nhịp & ngắt nghỉ | Điểm chuyển cảm xúc / `[NO-HUMOR ZONE]` |
 | :--- | :---: | :--- | :--- | :--- | :--- | :--- |
@@ -51,33 +49,21 @@
 
 ---
 
-## 3b. Danh mục Một tệp mỗi câu — `CLEAN` (`D-212` · `0` tag)
+## 4. Kịch bản Giọng đọc theo Cảnh (`D-212` · Single Source + Audio Tags)
 
-| Mã | Cảnh / Beat | Vai đọc | Lời sạch (`CLEAN`) | Tệp dự kiến | Chỉ dẫn sắc thái |
-| :---: | :---: | :---: | :--- | :--- | :--- |
-| `T001` | `SC-01` | Narrator | `[Câu sạch 1]` | `voice/T001_narrator_sc01.wav` | `[Ý đồ & nhịp ngắn]` |
+*(Dạng section & subsection để review trực tiếp: mỗi câu là một khối ```` ```text ```` gắn đúng tên file `.wav`; chỉ gắn `[tag]` ở câu thật sự cần sắc thái, chỉ thêm ghi chú `*(`...`)*` ở câu có lưu ý diễn xuất riêng ngoài `§3a`. Kiểm tự động bằng `check_voice_sync.py <05b> --script <05> --max-tag-ratio 0.85`.)*
 
----
+### `SC-01` (`00:00–01:00` · `[N]` tiếng) — `[Tên cảnh]`
+- **Diễn xuất & nhịp cảnh:** `[Tóm tắt ngắn nhịp nối trong cảnh và điểm dừng chính]`
 
-## 4. Khối TTS `CLEAN` — Một khung mỗi câu (`0` tag)
-
-*(Kiểm tự động bằng `strip_voice_tags.py <file> --markdown --check --allow=""` đạt `0` tag.)*
-
-### `SC-01`
-**`T001`** (`SC-01`) -> `voice/T001_narrator_sc01.wav`
+**`T001`** (`Narrator`) -> `voice/T001_narrator_sc01.wav`
 ```text
-[Câu sạch 1]
+[Câu 1 mở cảnh — không cần tag nếu đọc tự nhiên theo nhịp cảnh]
 ```
 
----
-
-## 4b. Khối TTS `EXPRESSIVE_TAGGED` — Audio Tags diễn xuất trực tiếp (`TSV`)
-
-*(Chỉ gắn tag ở câu thực sự cần sắc thái diễn xuất; không gắn tag máy móc mọi dòng. Kiểm đồng bộ với `05_SCRIPT.md`, `§3b` và `§4` bằng `check_voice_sync.py --require-expressive --clean-sec4`.)*
-
-```tsv
-id	text
-T001	[tag_nếu_cần] [Câu 1 khớp nguyên văn với §3b/§4 khi bóc tag]
+**`T002`** (`Narrator`) -> `voice/T002_narrator_sc01.wav` *(`aside deadpan`)*
+```text
+[mischievously] [Câu 2 có Audio Tag diễn xuất trực tiếp]
 ```
 
 ---
@@ -86,7 +72,7 @@ T001	[tag_nếu_cần] [Câu 1 khớp nguyên văn với §3b/§4 khi bóc tag]
 
 | Kiểm mục | Phương pháp | Kết quả / Trạng thái | Ghi chú thực tế |
 | :--- | :--- | :--- | :--- |
-| Đồng bộ `05` ↔ `CLEAN` ↔ `TAGGED` | `check_voice_sync.py` + `strip_voice_tags.py` | `[Chưa chạy / PASS]` | `[Ghi lệnh & output]` |
+| Đồng bộ `05` ↔ `05b` & Tag | `check_voice_sync.py` + `strip_voice_tags.py` | `[Chưa chạy / PASS]` | `[Ghi lệnh & output]` |
 | Sàng đọc nhầm tag & tên riêng | Scribe STT (`scribe_v2`) trên mẫu đại diện | `[Chưa chạy / 0 tag đọc nhầm]` | `[Liệt kê T-ID đã test]` |
 | Nghe thử thực tế `Scratch A/B` | Owner nghe ghép `1×` các cụm đại diện | `[Chờ Owner nghe]` | `[Đường dẫn preview & điểm cần chỉnh]` |
 | `8` tiêu chí Voice Quality Gate (`rules/03`) | Đánh giá sau khi nghe audio thật | `[Chờ audio thật]` | `[Cá tính, hài tình huống, meme hợp thời, nhịp punchline, chuyển nghiêm]` |

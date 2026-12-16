@@ -20,14 +20,14 @@ Giọng đọc của `AMN-16` là **một phần của nghệ thuật kể chuy�
 
 ---
 
-## 2. Hai Profile Song song (`CLEAN` + `EXPRESSIVE_TAGGED`) & Đồng bộ `D-212`
+## 2. Cấu trúc Một Luồng (`Single Source` + Audio Tags) & Đồng bộ `D-212`
 
-Mỗi video `AMN-16` xuất giọng theo chuẩn một file mỗi câu [`D-212`](../../../Decisions/D-212_voice-split-per-line-for-all-niches.md) (`T001..Tnn`) và duy trì đồng thời **hai profile trên cùng danh sách mã ID & tên tệp** trong `05b_VOICE_PRODUCTION.md`:
+Mỗi video `AMN-16` xuất giọng theo chuẩn một file mỗi câu [`D-212`](../../../Decisions/D-212_voice-split-per-line-for-all-niches.md) (`T001..Tnn`) và dùng **một luồng duy nhất theo dạng section & subsection (`§4`)** trong `05b_VOICE_PRODUCTION.md` (không lặp bảng `§3b` hay `TSV` `§4b`):
 
-| Thành phần trong `05b` | Vai trò | Quy tắc kỹ thuật |
+| Thành phần | Vai trò | Quy tắc kỹ thuật |
 | :--- | :--- | :--- |
-| **`§3b` & `§4` — `CLEAN`** | Lời đọc thuần túy làm chuẩn gốc, phụ đề và fallback nếu model/engine không dùng tag. | **`0` thẻ `[...]`**, `0` `<break>` SSML, `0` mã nguồn `[F/E/H/U]`. Giữ bảng chữ sạch 100% theo `strip_voice_tags.py --allow=""`. |
-| **`§4b` — `EXPRESSIVE_TAGGED`** | Payload có Audio Tags diễn xuất gửi trực tiếp vào model hỗ trợ tag (như `Eleven v4`). | Bảng TSV `ID \t payload`. Sau khi bóc toàn bộ `[tag]`, nội dung chữ **phải khớp 100%** với `§3b`/`§4` và đồng bộ nghĩa với `05_SCRIPT.md` (kiểm bằng `check_voice_sync.py`). |
+| **`§4` — Nguồn duy nhất (`Single Source`)** | Dạng section (`### SC-nn`) và từng khối ```` ```text ```` cho từng `T-ID`, chứa lời đọc kèm `[tag]` diễn xuất tại những câu cần chuyển sắc thái để Owner review trực tiếp. | **`0` thẻ thuộc `BANNED_TAGS`**, `0` `<break>` SSML, `0` mã nguồn `[F/E/H/U]`. Khớp `100%` lời với `05_SCRIPT.md` khi bóc `[tag]` (kiểm bằng `check_voice_sync.py`). |
+| **Bản `CLEAN` dẫn xuất tự động** | Dùng cho phụ đề `.srt`, đối chiếu chữ hoặc fallback cho model không hỗ trợ Audio Tags. | Tách tự động từ `§4` bằng `strip_voice_tags.py <05b> --markdown` (hoặc `--allow=""`), không lưu trùng lặp bằng tay trong `05b`. |
 
 ### Quy định sử dụng Audio Tags
 - **Không đóng khung cố định, đối chiếu theo model:** Các tag như `[mischievously]`, `[sarcastic]`, `[curious]`, `[confused]`, `[chuckles]`, `[surprised]`, `[thoughtful]`, `[dryly]`, `[measured]`, `[sober]`, `[warmly]`, `[conversational]`, `[confident]`, `[excited]`, `[sad]` là tập đã thử nghiệm trên `Eleven v4`; với model/engine khác, **bắt buộc đối chiếu tài liệu model và thử âm thanh thật** trước khi đưa vào dùng.
@@ -48,7 +48,7 @@ Trước khi Owner phê duyệt tạo toàn bộ bộ câu thoại (và trước
 5. Nhịp *punchline*, ngắt chữ và độ trễ có vừa tai, không vấp/không nuốt chữ không?
 6. TTS có đọc nhầm tên Audio Tag thành chữ tiếng Anh (hoặc tạo tiếng cười/thở giả) không?
 7. Chuyển đổi từ hài sang nghiêm (`[NO-HUMOR ZONE]`) có tự nhiên, mượt mà không?
-8. `05_SCRIPT.md`, `CLEAN` (`§3b`/`§4`) và `EXPRESSIVE_TAGGED` (`§4b`) có khớp `100%` ID, lời và tên file (`check_voice_sync.py` pass) không?
+8. `05_SCRIPT.md` và `§4` của `05b_VOICE_PRODUCTION.md` (khi bóc `[tag]`) có khớp `100%` ID, lời và tên file (`check_voice_sync.py` pass) không?
 
 > **Ranh giới bắt buộc:** Kiểm tra văn bản & STT chỉ chứng minh phần kỹ thuật sạch lỗi; **nghe thử bằng audio thực tế và xác nhận của Owner là bước không thể thay thế**.
 

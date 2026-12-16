@@ -23,7 +23,7 @@
 Phân tách rạch ròi ba lớp kiểm tra (chi tiết tại [`rules/01 §3`](../rules/01_EDITORIAL_RULES.md#3-phân-biệt-kiểm-định-tự-động-vs-nghiệm-thu-nghệ-thuật-của-owner)):
 1. **Kiểm định kỹ thuật tự động (trước khi gen audio hàng loạt & trước commit):**
    - `check_narration.py` (nhịp nghe & chiều dài câu);
-   - `strip_voice_tags.py` & `check_voice_sync.py` (đồng bộ 1:1 `05_SCRIPT` ↔ `CLEAN` ↔ `EXPRESSIVE_TAGGED`, `0` `BANNED_TAGS`, `0` SSML/thẻ cấm);
+   - `strip_voice_tags.py` & `check_voice_sync.py` (đồng bộ 1:1 `05_SCRIPT` ↔ `05b §4` sau khi bóc tag, `0` `BANNED_TAGS`, `0` SSML/thẻ cấm);
    - `check_docs.py` (liên kết, quy tắc tài liệu) & sàng STT (`scribe_v2`) trên mẫu audio thử để bắt lỗi đọc nhầm tag.
 2. **Phản biện độc lập 5 vai (`QG-7` · khác phiên viết):** Đối chiếu chứng cứ, cá tính người kể, meme hợp thời điểm vs. nhồi slang, `[NO-HUMOR ZONE]`, khớp hình và bản quyền.
 3. **Nghiệm thu nghệ thuật của Owner:** Nghe thử audio thật (`Voice Quality Gate` tại [`Channel/Voice-Acting-and-Sound-Direction.md §4`](../Channel/Voice-Acting-and-Sound-Direction.md#4-cổng-chất-lượng-giọng-đọc-voice-quality-gate--nghe-kiểm-thực-tế)) trước khi gen hàng loạt, kiểm khung hình phụ đề/tiêu đề và xem bản dựng cuối trước khi xuất bản.
@@ -34,7 +34,7 @@ Phân tách rạch ròi ba lớp kiểm tra (chi tiết tại [`rules/01 §3`](.
 3. Lời hứa trong 10 giây đầu phải được trả ở cuối video. Khoảng lặng chỉ đặt sau hook, không đặt trước.
 
 ## 5. Diễn xuất Giọng đọc, Hiệu ứng & Phụ đề
-1. **Diễn xuất Giọng đọc & 2 Profile (`CLEAN` + `EXPRESSIVE_TAGGED`):** Tuân thủ [`rules/03_STYLE_GUIDE.md`](../rules/03_STYLE_GUIDE.md) và [`Channel/Voice-Acting-and-Sound-Direction.md`](../Channel/Voice-Acting-and-Sound-Direction.md) — khai báo đủ 5 yếu tố diễn xuất cho từng cụm beat, chèn Audio Tags tương thích model vào `EXPRESSIVE_TAGGED` (`§4b`) khi dùng model hỗ trợ tag, loại bỏ `BANNED_TAGS`, không gắn tag máy móc, không tự ý đổi `Voice ID`/model/tham số đã Owner duyệt, và **bắt buộc vượt Voice Quality Gate trên audio thử thật** trước khi tạo trọn bộ. Tốc độ đọc giữ tự nhiên theo giọng được Owner duyệt (không ép giả định cứng).
+1. **Diễn xuất Giọng đọc (`Single Source` + Audio Tags):** Tuân thủ [`rules/03_STYLE_GUIDE.md`](../rules/03_STYLE_GUIDE.md) và [`Channel/Voice-Acting-and-Sound-Direction.md`](../Channel/Voice-Acting-and-Sound-Direction.md) — khai báo đủ 5 yếu tố diễn xuất cho từng cụm beat ở `§3a`, viết 1 luồng section/subsection tại `§4` kèm Audio Tags tương thích model (rút `CLEAN` tự động qua `strip_voice_tags.py`), loại bỏ `BANNED_TAGS`, không gắn tag máy móc, không tự ý đổi `Voice ID`/model/tham số đã Owner duyệt, và **bắt buộc vượt Voice Quality Gate trên audio thử thật** trước khi tạo trọn bộ. Tốc độ đọc giữ tự nhiên theo giọng được Owner duyệt (không ép giả định cứng).
 2. **Hiệu ứng hình:** **zoom chậm một chiều**, không lia qua lại gây chóng mặt; mờ dần chuyển cảnh; viền tối và hạt phim nhẹ; 30fps.
 3. **Hiệu ứng điểm nhấn theo nội dung** (ánh sáng cửa đá khi hô mật khẩu, lấp lánh kho báu, dấu vết phát sáng, vệt sáng vũ khí) dùng tiết chế, đúng chất truyện người lớn.
 4. **Phụ đề:** không để dòng tiêu đề nằm sát/chồng phụ đề; tiêu đề chỉ ở đoạn hook mở đầu; chữ trơn hoặc viền dày đổ bóng (cấm hộp nền đen mờ gây sọc dọc).

@@ -136,6 +136,81 @@ def _extract_script_narration(script_text: str) -> str:
     return " ".join(lines)
 
 
+def _check_unique(rows: list[dict], label: str, errors: list[str], check_files: bool = False) -> list[str]:
+    ids = [r["tid"] for r in rows]
+    dup_ids = [k for k, v in Counter(ids).items() if v > 1]
+    if dup_ids:
+        errors.append(f"{label}: duplicate T-ID(s): {', '.join(dup_ids)}")
+    if check_files:
+        files = [r["file"] for r in rows]
+        dup_f = [k for k, v in Counter(files).items() if v > 1]
+        if dup_f:
+            errors.append(f"{label}: duplicate audio filename(s): {', '.join(dup_f)}")
+    return ids
+
+
+def _check_tagged_rows(
+    rows: list[dict],
+    label: str,
+    allow: list[str] | None,
+    errors: list[str],
+    require_clean: bool = False,
+) -> int:
+    """Validate SSML, banned tags, allowlist, and return count of tagged rows."""
+    tagged_count = 0
+    for r in rows:
+        tid = r["tid"]
+        payload = r["text"]
+        if FORBIDDEN_SSML.search(payload):
+            errors.append(f"{label} {tid}: forbidden SSML/<break>/[pause] found")
+        _, banned_found = strip_tags(payload, BANNED_TAGS)
+        if banned_found:
+            errors.append(f"{label} {tid}: banned tag(s) {dict(banned_found)}")
+        has_tag = bool(TAG_RE.search(payload))
+        if has_tag:
+            tagged_count += 1
+        if require_clean and has_tag:
+            errors.append(f"{label} {tid}: bracket tag found inside CLEAN {label} block")
+        elif (not require_clean) and allow is not None:
+            extra = tags_outside(payload, allow)
+            if extra:
+                errors.append(f"{label} {tid}: tag(s) outside allowlist: {dict(extra)}")
+    return tagged_count
+
+
+def _check_script_parity(script_text: str, clean_texts: list[str], baseline_label: str, errors: list[str]) -> int:
+    """Verify non-digit spoken wording parity between 05_SCRIPT.md and 05b clean text."""
+    narr = _extract_script_narration(script_text)
+    if not narr:
+        errors.append("--script: 0 `Lời dẫn` / `Narration` quoted blocks found in 05_SCRIPT.md")
+        return 0
+
+    def non_digit_words(s: str) -> list[str]:
+        return [w for w in _norm_for_script_compare(s).split() if not w.isdigit()]
+
+    w_script = non_digit_words(narr)
+    w_clean = non_digit_words(" ".join(clean_texts))
+    if w_script == w_clean:
+        return 0
+
+    digits_in_script = len(re.findall(r"\b\d+\b", EVIDENCE_TAG_RE.sub(" ", narr)))
+    if digits_in_script == 0:
+        pos = next((i for i, (a, b) in enumerate(zip(w_script, w_clean)) if a != b), min(len(w_script), len(w_clean)))
+        ctx_s = " ".join(w_script[max(0, pos - 3):pos + 5])
+        ctx_c = " ".join(w_clean[max(0, pos - 3):pos + 5])
+        errors.append(f"05_SCRIPT vs {baseline_label} wording mismatch near token {pos}: script='{ctx_s}' vs 05b='{ctx_c}'")
+        return 1
+
+    it = iter(w_clean)
+    missing = [w for w in w_script if w not in it]
+    if missing:
+        errors.append(
+            f"05_SCRIPT vs {baseline_label}: script word(s) missing/out-of-order in 05b clean text: {' '.join(missing[:8])}"
+        )
+        return len(missing)
+    return 0
+
+
 def validate_voice_sync(
     doc_05b: str,
     allow: list[str] | None = None,
@@ -149,105 +224,80 @@ def validate_voice_sync(
     parsed = parse_05b_sections(doc_05b)
     s3b, s4, s4b = parsed["sec3b"], parsed["sec4"], parsed["sec4b"]
 
-    if not s3b:
-        errors.append("§3b table has 0 parsed `Tnn` rows")
+    single_stream = bool(s4) and not s3b and not s4b
     if not s4:
         errors.append("§4 has 0 parsed `Tnn` ```text``` blocks")
+    if (not single_stream) and (not s3b):
+        errors.append("§3b table has 0 parsed `Tnn` rows")
 
-    is_dual = bool(s4b) or require_expressive
+    is_dual = bool(s4b) or (require_expressive and not single_stream)
     if clean_sec4 is None:
         clean_sec4 = bool(s4b)
 
-    if require_expressive and not s4b:
+    if require_expressive and not s4b and not single_stream:
         errors.append("§4b `EXPRESSIVE_TAGGED` ```tsv``` section missing (`--require-expressive`)")
 
-    def _check_unique(rows: list[dict], label: str, check_files: bool = False) -> list[str]:
-        ids = [r["tid"] for r in rows]
-        dup_ids = [k for k, v in Counter(ids).items() if v > 1]
-        if dup_ids:
-            errors.append(f"{label}: duplicate T-ID(s): {', '.join(dup_ids)}")
-        if check_files:
-            files = [r["file"] for r in rows]
-            dup_f = [k for k, v in Counter(files).items() if v > 1]
-            if dup_f:
-                errors.append(f"{label}: duplicate audio filename(s): {', '.join(dup_f)}")
-        return ids
+    ids_4 = _check_unique(s4, "§4", errors, check_files=True)
 
-    ids_3b = _check_unique(s3b, "§3b", check_files=True)
-    ids_4 = _check_unique(s4, "§4", check_files=True)
-    ids_4b = _check_unique(s4b, "§4b", check_files=False) if s4b else []
-
-    if s3b and s4:
-        if ids_3b != ids_4:
-            only_3b = [x for x in ids_3b if x not in set(ids_4)]
-            only_4 = [x for x in ids_4 if x not in set(ids_3b)]
-            errors.append(
-                f"§3b vs §4 T-ID mismatch/order drift (only §3b={only_3b[:5]}, only §4={only_4[:5]})"
-            )
-        map_3b = {r["tid"]: r for r in s3b}
-        for r4 in s4:
-            tid = r4["tid"]
-            if tid in map_3b:
-                if r4["file"] != map_3b[tid]["file"]:
-                    errors.append(f"{tid}: filename mismatch §3b='{map_3b[tid]['file']}' vs §4='{r4['file']}'")
-                txt4_cmp = r4["text"] if clean_sec4 else _strip_all_square_tags(r4["text"])
-                if txt4_cmp != map_3b[tid]["text"]:
-                    errors.append(f"{tid}: text drift between §3b and §4")
-
-    # Forbidden SSML / banned tags in §3b & §4
-    for r in s3b:
-        if TAG_RE.search(r["text"]):
-            errors.append(f"§3b {r['tid']}: bracket tag found in CLEAN baseline table")
-        if FORBIDDEN_SSML.search(r["text"]):
-            errors.append(f"§3b {r['tid']}: forbidden SSML/<break>/[pause] found")
-
-    for r in s4:
-        if FORBIDDEN_SSML.search(r["text"]):
-            errors.append(f"§4 {r['tid']}: forbidden SSML/<break>/[pause] found")
-        _, banned_found = strip_tags(r["text"], BANNED_TAGS)
-        if banned_found:
-            errors.append(f"§4 {r['tid']}: banned tag(s) {dict(banned_found)}")
-        if clean_sec4 and TAG_RE.search(r["text"]):
-            errors.append(f"§4 {r['tid']}: bracket tag found inside CLEAN §4 block")
-        elif (not clean_sec4) and allow is not None:
-            extra = tags_outside(r["text"], allow)
-            if extra:
-                errors.append(f"§4 {r['tid']}: tag(s) outside allowlist: {dict(extra)}")
-
-    tagged_count = 0
-    if s4b:
-        if ids_3b and ids_4b != ids_3b:
-            only_3b = [x for x in ids_3b if x not in set(ids_4b)]
-            only_4b = [x for x in ids_4b if x not in set(ids_3b)]
-            errors.append(
-                f"§3b vs §4b T-ID mismatch/order drift (only §3b={only_3b[:5]}, only §4b={only_4b[:5]})"
-            )
-        map_3b = {r["tid"]: r for r in s3b}
-        for r4b in s4b:
-            tid = r4b["tid"]
-            payload = r4b["text"]
-            if FORBIDDEN_SSML.search(payload):
-                errors.append(f"§4b {tid}: forbidden SSML/<break>/[pause] found")
-            _, banned_found = strip_tags(payload, BANNED_TAGS)
-            if banned_found:
-                errors.append(f"§4b {tid}: banned tag(s) {dict(banned_found)}")
-            if TAG_RE.search(payload):
-                tagged_count += 1
-            if allow is not None:
-                extra = tags_outside(payload, allow)
-                if extra:
-                    errors.append(f"§4b {tid}: tag(s) outside allowlist: {dict(extra)}")
-            if tid in map_3b:
-                stripped = _strip_all_square_tags(payload)
-                if stripped != map_3b[tid]["text"]:
-                    errors.append(
-                        f"§4b {tid}: stripped payload text differs from §3b CLEAN "
-                        f"('{stripped}' != '{map_3b[tid]['text']}')"
-                    )
+    if single_stream:
+        tagged_count = _check_tagged_rows(s4, "§4", allow, errors, require_clean=bool(clean_sec4))
+        total_lines = len(s4)
+        baseline_texts = [_strip_all_square_tags(r["text"]) for r in s4]
+        baseline_label = "05b §4"
+        mode = "SINGLE_STREAM"
     else:
-        tagged_count = sum(1 for r in s4 if TAG_RE.search(r["text"]))
+        ids_3b = _check_unique(s3b, "§3b", errors, check_files=True)
+        ids_4b = _check_unique(s4b, "§4b", errors, check_files=False) if s4b else []
 
-    total_lines = len(s4b) if s4b else len(s4)
+        if s3b and s4:
+            if ids_3b != ids_4:
+                only_3b = [x for x in ids_3b if x not in set(ids_4)]
+                only_4 = [x for x in ids_4 if x not in set(ids_3b)]
+                errors.append(
+                    f"§3b vs §4 T-ID mismatch/order drift (only §3b={only_3b[:5]}, only §4={only_4[:5]})"
+                )
+            map_3b = {r["tid"]: r for r in s3b}
+            for r4 in s4:
+                tid = r4["tid"]
+                if tid in map_3b:
+                    if r4["file"] != map_3b[tid]["file"]:
+                        errors.append(f"{tid}: filename mismatch §3b='{map_3b[tid]['file']}' vs §4='{r4['file']}'")
+                    txt4_cmp = r4["text"] if clean_sec4 else _strip_all_square_tags(r4["text"])
+                    if txt4_cmp != map_3b[tid]["text"]:
+                        errors.append(f"{tid}: text drift between §3b and §4")
+
+        for r in s3b:
+            if TAG_RE.search(r["text"]):
+                errors.append(f"§3b {r['tid']}: bracket tag found in CLEAN baseline table")
+            if FORBIDDEN_SSML.search(r["text"]):
+                errors.append(f"§3b {r['tid']}: forbidden SSML/<break>/[pause] found")
+
+        sec4_tagged = _check_tagged_rows(s4, "§4", allow, errors, require_clean=bool(clean_sec4))
+        if s4b:
+            if ids_3b and ids_4b != ids_3b:
+                only_3b = [x for x in ids_3b if x not in set(ids_4b)]
+                only_4b = [x for x in ids_4b if x not in set(ids_3b)]
+                errors.append(
+                    f"§3b vs §4b T-ID mismatch/order drift (only §3b={only_3b[:5]}, only §4b={only_4b[:5]})"
+                )
+            tagged_count = _check_tagged_rows(s4b, "§4b", allow, errors, require_clean=False)
+            map_3b = {r["tid"]: r for r in s3b}
+            for r4b in s4b:
+                tid = r4b["tid"]
+                if tid in map_3b:
+                    stripped = _strip_all_square_tags(r4b["text"])
+                    if stripped != map_3b[tid]["text"]:
+                        errors.append(
+                            f"§4b {tid}: stripped payload text differs from §3b CLEAN "
+                            f"('{stripped}' != '{map_3b[tid]['text']}')"
+                        )
+        else:
+            tagged_count = sec4_tagged
+        total_lines = len(s4b) if s4b else len(s4)
+        baseline_texts = [r["text"] for r in s3b]
+        baseline_label = "05b §3b"
+        mode = "DUAL_PROFILE" if is_dual else "CLEAN_ONLY"
+
     tag_ratio = (tagged_count / total_lines) if total_lines else 0.0
     if max_tag_ratio is not None and total_lines > 0 and tag_ratio > max_tag_ratio:
         errors.append(
@@ -255,45 +305,15 @@ def validate_voice_sync(
             f"exceeds --max-tag-ratio={max_tag_ratio:.0%}"
         )
 
-    # Optional --script parity check (non-digit lexical sequence comparison)
     script_diff_count = 0
-    if script_text is not None and s3b:
-        narr = _extract_script_narration(script_text)
-        if not narr:
-            errors.append("--script: 0 `Lời dẫn` / `Narration` quoted blocks found in 05_SCRIPT.md")
-        else:
-            # Remove numeric tokens from comparison because 05_SCRIPT may keep digits (1709) while 05b spells them out
-            def non_digit_words(s: str) -> list[str]:
-                return [w for w in _norm_for_script_compare(s).split() if not w.isdigit()]
-
-            w_script = non_digit_words(narr)
-            w_clean = non_digit_words(" ".join(r["text"] for r in s3b))
-            # Check exact length/sequence only when identical; report mismatches cleanly if any
-            if w_script != w_clean:
-                # Allow benign spoken-number words mismatch when script had digits (digits removed from w_script vs spelled words in w_clean)
-                digits_in_script = len(re.findall(r"\b\d+\b", EVIDENCE_TAG_RE.sub(" ", narr)))
-                if digits_in_script == 0:
-                    # Find first diverging index for actionable diagnostics
-                    pos = next((i for i, (a, b) in enumerate(zip(w_script, w_clean)) if a != b), min(len(w_script), len(w_clean)))
-                    ctx_s = " ".join(w_script[max(0, pos - 3):pos + 5])
-                    ctx_c = " ".join(w_clean[max(0, pos - 3):pos + 5])
-                    errors.append(f"05_SCRIPT vs 05b §3b wording mismatch near token {pos}: script='{ctx_s}' vs 05b='{ctx_c}'")
-                    script_diff_count = 1
-                else:
-                    # Still verify non-digit script words appear as an ordered subsequence of 05b clean words
-                    it = iter(w_clean)
-                    missing = [w for w in w_script if w not in it]
-                    if missing:
-                        errors.append(
-                            f"05_SCRIPT vs 05b §3b: script word(s) missing/out-of-order in 05b clean text: {' '.join(missing[:8])}"
-                        )
-                        script_diff_count = len(missing)
+    if script_text is not None and baseline_texts:
+        script_diff_count = _check_script_parity(script_text, baseline_texts, baseline_label, errors)
 
     stats = {
         "sec3b_count": len(s3b),
         "sec4_count": len(s4),
         "sec4b_count": len(s4b),
-        "mode": "DUAL_PROFILE" if is_dual else "SINGLE_PROFILE",
+        "mode": mode,
         "tagged_lines": tagged_count,
         "tag_ratio": tag_ratio,
         "script_checked": script_text is not None,
@@ -307,8 +327,8 @@ def main(argv: list[str]) -> int:
     ap.add_argument("file_05b", help="Path to 05b_VOICE_PRODUCTION.md")
     ap.add_argument("--script", dest="file_05", help="Optional path to 05_SCRIPT.md for spoken wording parity")
     ap.add_argument("--allow", help="Comma-separated allowlist of Audio Tags (e.g. 'chuckles,curious,sarcastic')")
-    ap.add_argument("--require-expressive", action="store_true", help="Fail if §4b EXPRESSIVE_TAGGED TSV is missing")
-    ap.add_argument("--clean-sec4", action="store_true", help="Require §4 ```text``` blocks to have 0 tags")
+    ap.add_argument("--require-expressive", action="store_true", help="Fail if expressive stream (§4b in dual-profile, or §4 in single-stream) is missing")
+    ap.add_argument("--clean-sec4", action="store_true", help="Require §4 ```text``` blocks to have 0 tags (for dual-profile/CLEAN-only files)")
     ap.add_argument("--max-tag-ratio", type=float, default=None, help="Fail if tagged_lines/total_lines > threshold (e.g. 0.85)")
     args = ap.parse_args(argv[1:])
 
