@@ -267,7 +267,8 @@ class ProjectSceneBuilder(SceneGraphBuilder):
 
     def _frame_layers(self, spec: SceneSpec, scope: SceneScope, span: SceneSpan, cues: list[Cue], origins: dict[int, LayerOrigin] | None = None) -> list[Layer]:
         whole = (0.0, scope.seconds + 1.0)
-        out: list[Layer] = [SourceLineLayer(scope.source, whole, scope.source_size, spec.source_y, spec.source_column)] if scope.source else []
+        has_source = bool(scope.source and scope.source.strip().lower() not in ("backdrop", "none", "background", "natural earth"))
+        out: list[Layer] = [SourceLineLayer(scope.source, whole, scope.source_size, spec.source_y, spec.source_column)] if has_source else []
         for line in out:
             self._note(origins, spec, line, "/source")
         if spec.title is not None:

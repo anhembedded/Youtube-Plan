@@ -100,8 +100,8 @@ def has_voice(scene: SceneSound, noise_db: float) -> bool:
 
 
 def sound_findings(scenes: Sequence[SceneSound], silence_noise_db: float, bed_floor: float, bed_ceiling: float, margin: float) -> list[tuple[str, str, str, float, str]]:
-    """`(code, message, scene, second, fix)`: `SOUND-UNDER` for a scene with a voice and music whose voice-over-music difference is below the pack's lower bed limit minus `margin` (the music sits too
-    close to the voice), `SOUND-SILENCE` for each silence of the mix inside a scene that has a voice.
+    """`(code, message, scene, second, fix)`: `SOUND-UNDER` when voice-over-music is below the lower bed limit minus `margin` (music too loud); `SOUND-QUIET` when it exceeds `bed_ceiling` (music too faint);
+    `SOUND-SILENCE` for each silence of the mix inside a scene that has a voice.
 
     >>> sound_findings([], -45.0, 26.0, 30.0, 6.0)
     []
@@ -113,6 +113,9 @@ def sound_findings(scenes: Sequence[SceneSound], silence_noise_db: float, bed_fl
         if s.voice_over_music_db is not None and s.voice_over_music_db < bed_floor - margin:
             found.append(("SOUND-UNDER", f"the music is {s.voice_over_music_db:.1f} dB under the voice; the niche pack plans the bed {bed_floor:g} to {bed_ceiling:g} dB under it ({margin:g} dB of margin for the spread between scenes)",
                           s.scene, s.start, "lower `music_below_db` (or `below_db` of the music entry of this scene) so the bed sits further under the voice"))
+        elif s.voice_over_music_db is not None and s.voice_over_music_db > bed_ceiling:
+            found.append(("SOUND-QUIET", f"the music is {s.voice_over_music_db:.1f} dB under the voice, quieter than the niche pack ceiling {bed_ceiling:g} dB",
+                          s.scene, s.start, "raise the bed by setting a smaller `below_db` / `below_voice_db` (or `music_below_db`) on this scene's music track"))
         for a, b in s.silences:
             found.append(("SOUND-SILENCE", f"silence from {a:.1f} s to {b:.1f} s inside speech", s.scene, a, "close the gap in the voice (`video-retime`, a shorter pause) or fill it with a sound"))
     return found

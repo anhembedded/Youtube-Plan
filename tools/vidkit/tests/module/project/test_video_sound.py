@@ -98,6 +98,14 @@ class TestFindings(unittest.TestCase):
         self.assertTrue(fix)
         self.assertEqual(sound_findings(s, -45.0, 26.0, 30.0, 8.0), [])
 
+    def test_music_quieter_than_bed_ceiling_emits_sound_quiet(self):
+        """VK-110: a voiced scene with music further below the voice than `bed_ceiling` emits `SOUND-QUIET`."""
+        s = [scene(voice=-28.0, music=-50.0)]
+        (code, message, name, second, fix) = sound_findings(s, -45.0, 8.0, 16.5, 4.0)[0]
+        self.assertEqual((code, name, second), ("SOUND-QUIET", "SC-1", 0.0))
+        self.assertIn("22.0 dB", message)
+        self.assertTrue(fix)
+
     def test_a_scene_without_a_voice_or_without_music_has_no_sound_under(self):
         """VK-110: a silent scene is not counted as having a voice (its mean is near -91 dB, under the profile's silence level), and a scene without music has no difference to judge."""
         self.assertFalse(has_voice(scene(voice=-91.0), -45.0))

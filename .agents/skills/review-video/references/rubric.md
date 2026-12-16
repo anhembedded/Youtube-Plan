@@ -35,6 +35,7 @@ Read `video-sound` (`.agents/skills/use-vidkit/references/inspection.md`) beside
 | AU-6 | Effects against speech | effects under the voice, none masking a word (`CH-11`, D-039); no music |
 | AU-7 | Names and terms | read the IPA table of the script against the voice; the assistant cannot hear, so this row is the owner's or a listener's |
 | AU-8 | Phone speaker | speech clear on a phone speaker: the owner's phone check (Editor-Brief §8) |
+| AU-9 | BGM audibility presence (`video-sound`) | scored documentary music bed measures in the audible target range (`8–15 dB` under voice / `<= 16.5 dB` for `AMN-13` `BP-08`; no unintended `SOUND-QUIET` warning where music should carry energy); deep `18–25 dB` beds reserved only for sparse solemn holds |
 
 ## 3. Colour (CO)
 | ID | Check | Pass |
@@ -57,7 +58,7 @@ Read `video-sound` (`.agents/skills/use-vidkit/references/inspection.md`) beside
 | IM-5 | Text on faces & objects | none, on any frame (`CH-8`, `CS-007`); badges and labels must maintain clear margins from the subject; redundant notes must not cover pedestals or bodies |
 | IM-6 | Credit line | present when its picture shows (`CH-9`, D-020) |
 | IM-7 | Provenance | every picture is a `VA-nn` of the register with a licence; no stock, no AI-made picture, no logo of a third party |
-| IM-8 | Maps and graphics | approved sources (D-022); national borders and country labels present on cross-border maps; all spoken locations (e.g. TP. Hồ Chí Minh, Angkor) shown with markers; map duration strictly matches geographic narration and transitions when provenance begins |
+| IM-8 | Maps and graphics | approved sources (D-022); national borders and country labels present on cross-border maps; all spoken locations shown with markers; map duration matches narration; on `AMN-13` uses `BP-06` **Natural Earth Dark Tactical Map** (`#0E151E`/`#161E29`/`#D2A354`, `D-147` islands/seas) + progressive overlay stages (`0` standalone legacy `FX-08` parchment/static maps) |
 | IM-9 | Respect | culture and religion shown without mockery; a sensitive image has its context on screen (`CH-7`) |
 | IM-10 | Comparative dual framing | when comparing two objects/styles (`split-compare`), display side-by-side split screen (50/50); camera moves must be continuous and monotonic without jerks, jumps, or bobbing/oscillation (dao động lên xuống); both panels simultaneously zoom into compared details; offset panels must register protected regions with `ox` to guarantee head/halo protection |
 | IM-11 | Caliper alignment & clearance | measurement calipers (`scale-bracket`) must physically touch the topmost pinnacle and bottommost base of the measured object calibrated against pixel ground truth (never stop mid-body); vertical ruler line and measurement badges must maintain ≥ 30 px clearance from the object's body and regalia with zero overlap |
@@ -73,9 +74,10 @@ Read `video-sound` (`.agents/skills/use-vidkit/references/inspection.md`) beside
 | MO-3 | Hold | ≥ 2.5 s on a key detail (`AX-12`) |
 | MO-4 | Orientation | a close-up is reached from the whole, never by a jump (owner feedback, SRC-242, SRC-243) |
 | MO-5 | Comfort | no continuous large swings; total camera travel per scene is explainable by what the voice says |
-| MO-6 | Transitions | cut or crossfade only (Editor-Brief §8) |
+| MO-6 | Transitions & move diversity | deliberate transition mix matching beat structure (`cut` / `0.08 s` fast crossfade, `0.35 s` `crossfade`, `wipe`, `soft-open`; zero 100% monotonic single-transition runs); camera moves mix `>= 4` move types (`PAN`, `TILT`, `ZOOM_OUT`, `SLOW_IN/OUT`, `ZOOM_IN`, `STILLNESS`) with no `zoom-in` dominance (`> 45%` without beat justification) |
 | MO-7 | Cadence | something new to see or learn about every 15–20 s (`AX-3`): count them on the sheets |
 | MO-8 to MO-10 | Measured shots and motion | **auto**: cut count and shot length; motion per second with the busiest seconds, to look at them first; longest near-static run. Numbers point the eye, they do not judge; whether a move is sensible is RE-1 and RE-6 |
+| MO-11 | Strict layer separation & `0` `"none"` | camera motion (`zoompan`, `kenburns`, `camera`) moves photography/footage ONLY; `0 px` drift on titles, category pills, HUD cards, and map labels across `t_start / t_mid / t_end` at `1080p`; `0` literal `"none"` text rendered anywhere on frame (`video-frame --info`) |
 
 ## 6. Text and subtitles (TX)
 | ID | Check | Pass |

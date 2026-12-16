@@ -31,15 +31,15 @@ def framing(size):
 
 
 def motion(m):
-    t = m.lower()
-    if re.search(r"đứng|static|không chuyển động|không có chuyển động|^\s*[-—]?\s*$|\bnone\b", t) and not re.search(r"push|pull|pan|lia|đẩy|lùi|zoom", t):
-        return "static"
-    if re.search(r"push|đẩy|zoom in|tiến|creep", t):
+    t = m.lower().replace("_", " ")
+    if re.search(r"push|đẩy|zoom in|slow in|tiến|creep|dz:\s*0?\.[0-9]*[1-9]", t):
         return "push"
-    if re.search(r"pull|lùi|zoom out|reveal", t):
+    if re.search(r"pull|lùi|zoom out|slow out|reveal", t):
         return "pull"
-    if re.search(r"pan|lia|track|trượt|tilt", t):
+    if re.search(r"\bpan\b|lia|track|trượt|\btilt\b", t):
         return "pan"
+    if re.search(r"stillness|đứng|static|không chuyển động|không có chuyển động|^\s*[-—]?\s*$|\bnone\b|dz:\s*0(?:\.0+)?\b", t):
+        return "static"
     return "other"
 
 
@@ -97,7 +97,7 @@ def main():
         return sid(i) if i == j else "%s-%s" % (sid(i), sid(j))
 
     fr = [framing(shots[n]["size"]) for n in ids]
-    mo = [motion(shots[n]["motion"]) for n in ids]
+    mo = [motion(shots[n]["motion"] + " " + shots[n]["size"] + " " + shots[n]["asset"]) for n in ids]
     du = [plan[n]["dur"] for n in ids]
     r = runs(fr, lambda x: x if x != "other" else None, 3)
     rows.append(("CR-01", "3 or more shots in a row with the same framing class", "; ".join("%s (%s)" % (rng(i, j), fr[i]) for i, j in r), "Guide §2.4"))
@@ -157,6 +157,26 @@ def main():
     mood = [re.sub(r"\s+", " ", shots[n]["mood"].lower()).strip() for n in ids]
     r = runs(mood, lambda x: x or None, 4)
     rows.append(("CR-12", "4 or more shots in a row with identical light and colour note", "; ".join(rng(i, j) for i, j in r), "Guide §4"))
+    moving = [m for m in mo if m not in ("static", "other")]
+    if len(moving) >= 4:
+        counts = {}
+        for m in moving:
+            counts[m] = counts.get(m, 0) + 1
+        top_m, top_c = max(counts.items(), key=lambda kv: kv[1])
+        dom = f"{top_m}: {top_c}/{len(moving)} moving shots ({100 * top_c // len(moving)}%)" if top_c / len(moving) > 0.45 else ""
+    else:
+        dom = ""
+    rows.append(("CR-13", "Single camera-move family > 45% of moving shots (monotonous motion)", dom, "Guide §3.1"))
+    clips_dir = os.path.join(v, "clips")
+    unused_vf = []
+    if os.path.isdir(clips_dir):
+        ref_blob = "\n".join(shots[n]["size"] + "\n" + shots[n]["desc"] + "\n" + shots[n]["asset"] + "\n" + shots[n]["mood"] for n in ids)
+        for fn in sorted(os.listdir(clips_dir)):
+            if fn.lower().endswith((".mp4", ".mov", ".mkv", ".webm")) and re.match(r"vf-\d+", fn, re.I):
+                vf_code = re.match(r"(vf-\d+)", fn, re.I).group(1).upper()
+                if fn not in ref_blob and vf_code not in ref_blob.upper():
+                    unused_vf.append(fn)
+    rows.append(("CR-14", "Archival VF-* video clip(s) on disk unused in storyboard", ", ".join(unused_vf), "Video-First"))
 
     flagged = [x for x in rows if x[2]]
     print("| ID | Signal | Found (shots) | Basis | Judgment (PROBLEM or JUSTIFIED, and why) |\n| :--- | :--- | :--- | :--- | :--- |")

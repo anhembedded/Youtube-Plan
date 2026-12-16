@@ -23,6 +23,8 @@ Purpose: catch weak film design that no integrity rule catches (monotone cutting
 | CR-10 | Adjacent pans in opposite directions | the screen direction flips with no reason | a reversal that means something in the beat | keep one direction across the cut |
 | CR-11 | Reading load or consecutive text cards | text is hard to read or the run obscures the evidence or sequence | adequate reading time and clear roles for each card | simplify, hold, change placement or re-stage as needed |
 | CR-12 | Identical light and colour note 4 or more shots in a row | the palette does not follow the arc (guide §4) | a sustained mood named in `03` | change tone at the beat where the emotion changes |
+| CR-13 | Single camera-move family > 45% of moving shots | monotonous motion (e.g. zoom-in slideshow) not motivated by beats | a deliberate signature progression named in `03`/`04` | alternate `PAN_LR`, `PAN_RL`, `TILT_UP`, `TILT_DN`, `ZOOM_OUT`, `SLOW_OUT`, `SLOW_IN`, `ZOOM_IN`, `STILLNESS` |
+| CR-14 | Unused `VF-*` archival video clip(s) on disk | idle `VF-*` footage left in `clips/` while static stills/black slides carry eligible action or bed shots | unusable framing, wrong era/subject, or wrong aspect confirmed in `02` | swap eligible stills/backdrops to `VF-*` footage or darkened `VIDEO CONTEXT` beds |
 
 ## Manual checks (read the files)
 | ID | Check | Evidence to quote |
@@ -40,7 +42,7 @@ Purpose: catch weak film design that no integrity rule catches (monotone cutting
 | F-1 | Where does the eye go first, and is that the thing the shot is about? | the element you looked at first and the shot's stated job |
 | F-2 | Can the on-screen text be read at phone size (the smallest text, high enough contrast)? | the text and its apparent size |
 | F-3 | Does anything overlap, crowd another label, or touch an edge or the safe zone? | the two things that collide |
-| F-4 | Does the picture show what the storyboard row promises (asset, label, mood)? | one difference, or "matches" with the visible label |
+| F-4 | Does the picture show what the storyboard row promises (asset, label, mood), use the niche's current visual standard (`BP-06` Natural Earth dark tactical map instead of legacy `FX-08`), and keep text/badges separated from zoomed media? | one difference, legacy map/baked text on animated plate, or "matches" with the visible label |
 
 Frames show composition and legibility at the inspected size. Motion, synchronization and listening require appropriate playback evidence. A defect that depends on exact coordinates or settings is logged `chờ dựng`, and a second-by-second look at the built cut belongs to Layer 8 (`review-video`, contact sheets).
 
