@@ -19,7 +19,7 @@
 
 ## 2. Ma trận Tiến độ theo Từng Biến thể (Cổng QG-3 đến QG-8)
 
-**2026-12-16 · Short EN:** [PRO-024](../../../../../Tasks/proposal/PRO-024.md) đề xuất format Learn through Comedy và ba prototype. Chờ Owner duyệt phạm vi thử trước khi mở lại 03–05. Bản v1.1 trong bảng là đối chứng của lượt thử.
+**2026-12-16 · Short EN:** [PRO-024](../../../../../Tasks/proposal/PRO-024.md) v0.2 đề xuất prototype A *Full Glam, Couch Plans — When You Want to Say* (21,5 giây). Chờ Owner duyệt phạm vi thử trước khi mở lại 03–05. Bản v1.1 trong bảng là đối chứng của lượt thử.
 
 *Quy ước luồng cổng: `QG-3` (Đạo diễn / 🔴 **HG-1**) $\rightarrow$ `QG-4` (Cấu trúc) $\rightarrow$ `QG-5` (Kịch bản 3 lượt) $\rightarrow$ `QG-6` (Storyboard & Audio Plan) $\rightarrow$ `QG-7` (Phản biện độc lập 5 vai) $\rightarrow$ 🔴 **HG-2 (Owner duyệt Storyboard + Audio Dry-run)** $\rightarrow$ Sản xuất kỹ thuật $\rightarrow$ 🔴 **HG-3 (QG-8: Owner duyệt bản dựng .mp4)**.*
 
