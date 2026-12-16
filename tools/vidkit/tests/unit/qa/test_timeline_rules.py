@@ -124,6 +124,32 @@ class TestBedRange(unittest.TestCase):
         self.assertEqual([f.pointer for f in found], ["t.json#/p/b", "t.json#/p/d"])
 
 
+class TestBoundaries(unittest.TestCase):
+    """VK-178: a limit written in the pack is allowed, one step past it is not."""
+
+    def test_vk178_double_crop_edges(self):
+        rule = DoubleCropRule(0.10, 1.05, 1.12, "error")
+        at = lambda zoom, loss: rule.check(view([shot("A", 0, 3, zoom=(1.0, zoom), loss=loss)]))
+        self.assertEqual(len(at(1.05, 0.2)), 1)            # the warn zoom itself is reported
+        self.assertEqual(at(1.049, 0.2), [])
+        self.assertEqual(at(1.05, 0.2)[0].severity, "warning")
+        self.assertEqual(at(1.12, 0.2)[0].severity, "error")      # the error zoom itself takes the build level
+        self.assertEqual(at(1.5, 0.10), [])                # a loss equal to the minimum is allowed
+
+    def test_vk178_bed_range_edges(self):
+        rule = BedRangeRule(8.0, 15.0, "warning")
+        beds = [BedShot("lo", 0, 1, 8.0, "/a"), BedShot("hi", 1, 2, 15.0, "/b")]
+        self.assertEqual(rule.check(view(beds=beds)), [])
+        self.assertEqual(len(rule.check(view(beds=[BedShot("x", 0, 1, 15.01, "/c")]))), 1)
+
+    def test_vk178_the_least_number_of_clips_is_a_parameter(self):
+        zooming = [shot(str(k), k, k + 1, zoom=(1.0, 1.2)) for k in range(3)]
+        self.assertEqual(CameraMixRule(0.45, "warning").check(view(zooming)), [])
+        self.assertEqual(len(CameraMixRule(0.45, "warning", few=3).check(view(zooming))), 1)
+        joins = [JoinUse(f"c{k}", "FX-11", 0.3, "/p") for k in range(2)]
+        self.assertEqual(len(JoinMixRule("warning", few=2).check(view(joins=joins))), 1)
+
+
 class TestRuleSet(unittest.TestCase):
     """VK-178 (RuleSet)."""
 

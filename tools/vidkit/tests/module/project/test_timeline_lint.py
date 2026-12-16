@@ -4,17 +4,23 @@ from __future__ import annotations
 import json
 import tempfile
 import unittest
-from dataclasses import replace
+from dataclasses import dataclass, replace
+from unittest.mock import patch
 from pathlib import Path
 from types import SimpleNamespace
 
 from tests.fakes.timeline import FakeKeyCatalogue, parse, timeline
+from tests.fakes.doubles import RecordingReporter
 from vidkit.assets import AssetRecord, AssetRegister
 from vidkit.core import VidkitError
-from vidkit.project import JsonNichePackLoader, NichePack, RegisterOriginResolver, StandardTimelineLinter, StandardTimelineViewBuilder
+from vidkit.project import JsonNichePackLoader, NichePack, RegisterOriginResolver, StandardTimelineLinter, StandardTimelineViewBuilder, TimelineLinter
+from vidkit.project.impl import timeline_video_builder, video_build_cli
+from vidkit.project.impl.timeline_video_builder import TimelineVideoBuilder
+from vidkit.project.models.options import BuildOptions
 from vidkit.project.impl.timeline_lint_rules import timeline_rules
 from vidkit.project.models.niche_pack import LintSettings
 from vidkit.project.models.video_build import BuiltVideo
+from vidkit.qa import Finding
 from vidkit.timeline import GraphEditResolver
 
 
@@ -170,6 +176,89 @@ class TestPackKeys(unittest.TestCase):
         pack = JsonNichePackLoader(repo).load("AMN-13")
         self.assertEqual(len(timeline_rules(pack.lint)), 6)
         self.assertEqual((pack.bed_below_db, pack.bed_default_db), ((-10.0, 26.0), 6.0))
+
+
+@dataclass(frozen=True)
+class _Project:
+    script: Path = Path("timeline.json")
+    voice: Path = Path("v.wav")
+    subtitles: Path = Path("s.srt")
+    images: Path = Path(".")
+    name: str = "demo"
+    niche: str = "n"
+    width: int = 1080
+    height: int = 1920
+    fps: int = 30
+    folder: Path = Path(".")
+    register: Path | None = None
+
+    @property
+    def output(self) -> Path:
+        return self.folder / "build"
+
+
+@dataclass(frozen=True)
+class _Spec:
+    voice_mean_db: float | None = -20.0
+    scenes: tuple = ()
+
+
+class TestBuildKeepsThePlan(unittest.TestCase):
+    """VK-178: the timeline build hands the analysis it made to the lint, and analyses once."""
+
+    def test_vk178_built_video_carries_the_plan_and_analyse_runs_once(self):
+        data = {**timeline([footage("A", "PL-1", 2.0)]), "clips": {"PL-1": "x.mp4"}}
+        plan, calls = built_plan(data), []
+        analyst = SimpleNamespace(analyse=lambda project: calls.append(1) or (plan[0], {}, plan[2], plan[1], ()))
+        compiled = SimpleNamespace(voice=[("a.mp3", 0.0, "T", None)], seconds=2.0, lines=[], times=[], spans=[])
+        scenes = SimpleNamespace(build_scene=lambda *a: ("scene", 2.0), subtitle_setup=lambda *a: ())
+        audio = SimpleNamespace(plan_sounds=lambda *a: (), plan_loudness=lambda spec: None)
+        builder = TimelineVideoBuilder(analyst, SimpleNamespace(compile=lambda *a: compiled), scenes, audio, SimpleNamespace(read_data=lambda *a: _Spec()), None,
+                                       SimpleNamespace(cues=lambda lines: []), None, None, dry=True)
+        with patch.object(timeline_video_builder, "scene_data", lambda *a: {}):
+            built = builder.build(_Project())
+        self.assertEqual((len(calls), built.plan), (1, plan))
+
+
+class _Recording(RecordingReporter):
+    def __init__(self):
+        super().__init__()
+        self.findings = []
+
+    def record_finding(self, code, severity, *rest):
+        self.findings.append((code, severity, rest))
+
+
+class _FakeLinter(TimelineLinter):
+    def __init__(self, severity):
+        self.severity, self.seen = severity, []
+
+    def findings(self, built, project, pack):
+        self.seen.append(pack)
+        return [Finding("LINT-DWELL", "too long", None, 1.0, self.severity, "t.json", "t.json#/tracks/0/clips/0", "cut sooner")]
+
+
+class TestBuildCommandWiring(unittest.TestCase):
+    """VK-178: `video-build` runs the timeline lint beside the scene lint, reports it with its pointer and fix, and stops only on an error."""
+
+    def run_lint(self, severity):
+        said, fake, pack = _Recording(), _FakeLinter(severity), NichePack("n")
+        compose = lambda *a, **k: (SimpleNamespace(scene=None), None, SimpleNamespace(run=lambda scene: []))
+        command = video_build_cli.StandardBuildCommand(SimpleNamespace(load=lambda folder: _Project()), SimpleNamespace(load=lambda niche: pack), said, None, None, None, None, None,
+                                                       lambda folder: Path("."), timeline_linter=fake)
+        with patch.object(video_build_cli, "compose_video", compose):
+            code = command.run(BuildOptions(Path("."), lint_only=True, repo=Path(".")))
+        return code, said, fake, pack
+
+    def test_vk178_a_warning_is_reported_with_pointer_and_fix_and_does_not_stop(self):
+        code, said, fake, pack = self.run_lint("warning")
+        self.assertEqual((code, fake.seen), (0, [pack]))
+        self.assertEqual(said.findings[0][:2], ("LINT-DWELL", "warning"))
+        self.assertIn("t.json#/tracks/0/clips/0", said.findings[0][2])
+        self.assertIn("cut sooner", said.findings[0][2])
+
+    def test_vk178_an_error_stops_the_build_with_exit_1(self):
+        self.assertEqual(self.run_lint("error")[0], 1)
 
 
 if __name__ == "__main__":

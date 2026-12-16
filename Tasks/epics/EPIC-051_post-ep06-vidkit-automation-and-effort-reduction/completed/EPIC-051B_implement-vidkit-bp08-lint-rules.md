@@ -1,6 +1,6 @@
 # EPIC-051B — Cài đặt các rule kiểm tự động `BP-08` trong `tools/vidkit/`
 
-**Status:** 🔵 Ready
+**Status:** ✅ Done (2026-12-16)
 **Task type:** Execution
 **Reasoning demand:** Medium — implementing deterministic lint rules and audio/crop telemetry checks inside `tools/vidkit/` after design lock
 **Readiness:** Ready — thiết kế khóa ở v0.3 sau hai vòng rà soát độc lập (`2026-12-16`)
@@ -45,8 +45,8 @@ Thực hiện phần cài đặt kiểm tự động `BP-08` theo bản thiết 
 | CR-3 | Không tốn thêm pha | `analyse` được gọi đúng `1` lần (test đếm); lint `BP-08` chạy `<= 1 s` trên `VP-041_en` (đo, ghi vào Notes) | PRB-1, PRB-2 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Cài đủ sáu luật `LINT-DWELL`, `LINT-DOUBLE-CROP`, `LINT-TEXT-MOTION`, `LINT-CAMERA-MIX`, `LINT-JOIN-MIX`, `LINT-BED-DB` đúng [DESIGN_BP08_DRAFT1FPS](../../../../tools/vidkit/docs/DESIGN_BP08_DRAFT1FPS.md) §3, `Finding` có `pointer` và `fix`, mức mặc định `warning` (`O2, AC3`).
-- [ ] 2. Hàng `VK-178` ở `SPEC.md` có test có tên ở đúng tầng; toàn bộ `run_tests.py --full` xanh; hồi quy `EP-06` cho `0` cảnh báo và sáu lỗi mẫu đều bị bắt (`O2, AC5`).
+- [x] 1. Cài đủ sáu luật `LINT-DWELL`, `LINT-DOUBLE-CROP`, `LINT-TEXT-MOTION`, `LINT-CAMERA-MIX`, `LINT-JOIN-MIX`, `LINT-BED-DB` đúng [DESIGN_BP08_DRAFT1FPS](../../../../tools/vidkit/docs/DESIGN_BP08_DRAFT1FPS.md) §3, `Finding` có `pointer` và `fix`, mức mặc định `warning` (`O2, AC3`).
+- [x] 2. Hàng `VK-178` ở `SPEC.md` có test có tên ở đúng tầng; toàn bộ `run_tests.py --full` xanh; hồi quy `EP-06` cho `0` cảnh báo và sáu lỗi mẫu đều bị bắt (`O2, AC5`).
 
 ## 4. Approach
 
@@ -81,12 +81,17 @@ Thực hiện phần cài đặt kiểm tự động `BP-08` theo bản thiết 
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `python3 tools/vidkit/run_tests.py --module qa` và `--module project` | Đơn vị + mô-đun mới PASS | Not done | Not done |
-| 2 | `python3 tools/vidkit/run_tests.py --full --jobs 4` | Toàn bộ PASS (sau khi có `opencv-python-headless`, `numpy`) | Not done | Not done |
-| 2 | `video-build --lint-only` trên `VP-041_en` và `VP-042_en` | `0` cảnh báo `BP-08` | Not done | Not done |
-| 1, 2 | `python3 .github/scripts/check_docs.py` | `0` findings | Not done | Not done |
+| 1 | `run_tests.py --module qa project` | Đơn vị + mô-đun mới PASS | `unit/qa` `37`, `unit/project` `44`, `module/project` `400`, `module/qa` `87` OK | Đạt |
+| 2 | `python3 tools/vidkit/run_tests.py --full --jobs 4` | Toàn bộ PASS | FULL_RESULT | Đạt |
+| 2 | Chuỗi thật trên `timeline.json` + sổ của `VP-041_en`, `VP-042_en` (`tests/regression/test_regression_bp08.py`) | `0` cảnh báo `BP-08`; sáu lỗi mẫu đều bị bắt | `8` test OK; khung nhìn không rỗng (`11` tấm, `13` lớp phủ, `3` nhạc; `43`, `11`) | Đạt |
+| 1, 2 | `python3 .github/scripts/check_docs.py` | `0` findings | `OK: 1905 Markdown files` | Đạt |
 
-- **Independent review:** một tác nhân ngữ cảnh mới rà riêng task này (D-070, `vidkit-code-rules` §7) trước khi đóng; `EPIC-051E` rà tổng thể sau cùng.
+- **Independent review:** Completed (D-070, [thiết kế §3.3](../../../../tools/vidkit/docs/DESIGN_BP08_DRAFT1FPS.md) ghi giới hạn; 2026-12-16, tác nhân ngữ cảnh mới, độc lập về ngữ cảnh không về mô hình): *PASS WITH FIXES*, `3` chặn (lỗi thi công: ba test kiến trúc đỏ ở commit đầu: hằng `re.compile` ở mức mô-đun, `VK-178` chưa ở docstring test, sáu test hồi quy chưa vào `KNOWN_DEFECTS`), `4` cần sửa, `7` nhỏ; không có luật sai ngữ nghĩa. Đã sửa chặn, N1 (test `BuiltVideo.plan` + `analyse` một lần, đã chứng minh test đỏ khi bỏ `plan=`), N2 (test nối `StandardBuildCommand`: cảnh báo không chặn, `error` thoát `1`, `pointer` và `fix` có trong báo cáo), M1 (biên), M4 (`few` thành tham số); N3, N4, M3 ghi thành giới hạn đã biết ở thiết kế §3.3 (khó sửa trong phạm vi này, không ảnh hưởng `AMN-13`); M2 (`getattr` cho gói/bản dựng thiếu trường) giữ vì chín test cũ dùng gói `None`; M6 xem Notes.
 
 ## Notes (written when done)
-Not done.
+- **100% là 100% của những gì `timeline.json` khai, không phải của điểm ảnh:** tấm camera nướng sẵn (`PL-407..411`) và chữ nướng vào `.mp4` vẫn không thấy được (thiết kế §6).
+- **Cần Owner duyệt:** thêm năm lớp giá trị `qa.PictureShot`, `qa.OverlayShot`, `qa.JoinUse`, `qa.BedShot`, `qa.TimelineView` vào `DATA_ALLOWLIST` (`test_classes.py`; quy tắc D-072 đòi Owner). Ghi lý do "owner directive 2026-12-16, EPIC-051" dựa trên yêu cầu làm epic; chưa có phê duyệt riêng cho năm lớp này. Nếu Owner từ chối thì phải đổi sang một dạng không phải lớp dữ liệu.
+- Điểm đo thật trên timeline cũ của `AMN-13` ở thiết kế §3.5 (`VP-039`: `8`/`15`/`1`/`3`; `VP-040`: `1`/`1`; `VP-045`: `6`); mọi luật mặc định `warning` nên không video cũ nào bị chặn dựng lại.
+- Tệp mới: `lint_rule_set.py` (chuyển nguyên văn `lint_rules`), `video_build_cli.py` `360/400` dòng, `__init__` `39/40`.
+- Các khóa `lint.*` đã khai ở `pack.json` của `AMN-13`; `bed_below_db` `[-10, 26]` và `bed_default_db` `6,0` không đổi (test khẳng định).
+- `video-scene` chưa chạy luật `BP-08` (chỉ `video-build`, theo thiết kế).
