@@ -34,4 +34,5 @@ class PackZoneProvider(ZoneProvider):
                 raise VidkitError(f"`lint.safe_zone` has no `{shape}` strips for a {width}x{height} frame", fix=f"write `lint.safe_zone.{shape}` in the pack; the numbers are not guessed")
             zone = zone[shape]
         found = ReferenceSafeStrips(pack.theme.reference_width).strips(frame, zone)
-        return tuple((round(r.x0), round(r.y0), round(r.x1) - round(r.x0), round(r.y1) - round(r.y0)) for _, r in found)
+        boxes = [(max(0, round(r.x0)), max(0, round(r.y0)), min(width, round(r.x1)), min(height, round(r.y1))) for _, r in found]
+        return tuple((x0, y0, x1 - x0, y1 - y0) for x0, y0, x1, y1 in boxes if x1 > x0 and y1 > y0)    # clipped to the frame; a strip under half a pixel is dropped (drawbox reads 0 as "to the edge")

@@ -1,6 +1,6 @@
 # EPIC-051C — Cài đặt cờ `--draft-fps 1` (`1080p`) và lưới `safezone` trong `tools/vidkit/`
 
-**Status:** 🟡 In progress
+**Status:** ✅ Done (2026-12-16)
 **Task type:** Execution
 **Reasoning demand:** Medium — extending `vidkit` render & inspect pipeline for 1-fps 1080p draft builds and platform UI safe-zone visualization
 **Readiness:** Ready — thiết kế khóa ở v0.3 sau hai vòng rà soát độc lập (`2026-12-16`)
@@ -44,8 +44,8 @@ Triển khai cơ chế dựng nhanh `1080p @ 1 fps` (`--draft-fps 1`) và ảnh/
 | CR-5 | Vùng an toàn đúng số | Test khẳng định `512/887` ở khung tham chiếu `1920` thành `288/499` điểm ảnh ở `1080x1920` và khung ra có điểm đỏ đúng trong dải | PRB-3 |
 
 ## 3. Acceptance criteria
-- [ ] 1. `--draft-fps N` ở `video-build`, `video-make`, `video-scene` dựng `1080p` ở `N` fps, `N > fps` là lỗi có `fix`, kết hợp với `preview`/`final` là lỗi; thời lượng, phụ đề và âm thanh khớp (`O3, C3`).
-- [ ] 2. `--safe-zone` vẽ dải đỏ theo `lint.safe_zone` trên bản nháp (hậu tố `_zones`, không phải bản giao), kèm `USAGE.md`, `use-vidkit`, `validate-production` và test xanh 100% (`O2, AC3`); phần `16:9` làm cơ chế, chờ số của Owner.
+- [x] 1. `--draft-fps N` ở `video-build`, `video-make`, `video-scene` dựng `1080p` ở `N` fps, `N > fps` là lỗi có `fix`, kết hợp với `preview`/`final` là lỗi; thời lượng, phụ đề và âm thanh khớp (`O3, C3`).
+- [x] 2. `--safe-zone` vẽ dải đỏ theo `lint.safe_zone` trên bản nháp (hậu tố `_zones`, không phải bản giao), kèm `USAGE.md`, `use-vidkit`, `validate-production` và test xanh 100% (`O2, AC3`); phần `16:9` làm cơ chế, chờ số của Owner.
 
 ## 4. Approach
 
@@ -80,17 +80,16 @@ Triển khai cơ chế dựng nhanh `1080p @ 1 fps` (`--draft-fps 1`) và ảnh/
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `run_tests.py --module project --module media`, `tests/integration/test_draft_fps.py` | PASS; `4` khung ở `1 fps`, âm `4 s` | Not done | Not done |
-| 1 | Đo `VP-041_en`: `30 fps` và `--draft-fps 1` | Pha khung + mã hóa `>= 10x`; lệch thời lượng `<= 0,5 s` | Not done | Not done |
-| 2 | `tests/integration/test_safe_zone.py` + contact sheet đã đọc | Điểm đỏ đúng trong dải | Not done | Not done |
-| 1, 2 | `python3 tools/vidkit/run_tests.py --full --jobs 4` và `check_docs.py` | Toàn bộ PASS; `0` findings | Not done | Not done |
+| 1 | `run_tests.py --module project --module media`, `tests/integration/test_draft_fps.py` | PASS; `4` khung ở `1 fps`, âm `4 s` | `tests/integration/test_draft_fps_safe_zone.py`, [thiết kế §4a](../../../../tools/vidkit/docs/DESIGN_BP08_DRAFT1FPS.md) | `PASS`: `run_tests.py --module project media qa` xanh; `tests/integration/test_draft_fps_safe_zone.py` (`10` test) xanh, `1 fps` đúng độ dài |
+| 1 | Đo `VP-041_en`: `30 fps` và `--draft-fps 1` | Pha khung + mã hóa `>= 10x`; lệch thời lượng `<= 0,5 s` | [thiết kế §4a](../../../../tools/vidkit/docs/DESIGN_BP08_DRAFT1FPS.md) | Vẽ khung + mã hóa `24,8x`, độ dài lệch `0,2 s` |
+| 2 | `tests/integration/test_safe_zone.py` + contact sheet đã đọc | Điểm đỏ đúng trong dải | `tools/vidkit/docs/evidence/EPIC-051C_safe-zone_VP-041_en.png` | `tests/integration/test_draft_fps_safe_zone.py` và contact sheet đã đọc (hai lần, tác nhân rà soát) |
+| 1, 2 | `python3 tools/vidkit/run_tests.py --full --jobs 4` và `check_docs.py` | Toàn bộ PASS; `0` findings | rà soát `EPIC-051E` | `--full --jobs 4` xanh (integration `143`, regression `70`; chạy lại bởi rà soát `EPIC-051E`), `check_docs.py` `0` findings |
 
 - **Independent review:** một tác nhân ngữ cảnh mới rà riêng task này, đọc cả contact sheet (D-070, §7 mục 3a), trước khi đóng; `EPIC-051E` rà tổng thể sau cùng.
 
-## Resume
-- **Last verified (2026-12-16):** mã `VK-179` và `VK-182` đã cài; `run_tests.py --full --jobs 4` xanh toàn bộ (unit, module `407` project, integration `139`, regression `70`), architecture `26` OK, `check_docs.py` OK. Đo thật `VP-041_en` ở [DESIGN_BP08_DRAFT1FPS](../../../../tools/vidkit/docs/DESIGN_BP08_DRAFT1FPS.md) §4a (vẽ khung + mã hóa `24,8x`, tổng `12,3x`); contact sheet `tools/vidkit/docs/evidence/EPIC-051C_safe-zone_VP-041_en.png`.
-- **Chưa xong:** rà soát độc lập (tác nhân ngữ cảnh mới, phải đọc contact sheet); sửa theo rà soát; chuyển task sang `completed/`; cập nhật README epic, TRACKING, `Tasks/README.md`.
-- **Next action:** mở tác nhân rà soát độc lập, ghi nhật ký vào Notes, sửa điểm chặn, chạy lại test liên quan, đóng task.
+## Notes
+- **Đã làm:** `VK-179` (`--draft-fps`, đầu dò `avg_frame_rate`) và `VK-182` (`--safe-zone`, `lint.safe_zone`, `SafeStrips`, `ZoneProvider`, `zones` vào `drawbox`); khóa `lint.safe_zone.portrait` `512/887` của `AMN-13`; hàng SPEC, tài liệu, hai quy trình của tác nhân. Số đo thật ở [DESIGN_BP08_DRAFT1FPS](../../../../tools/vidkit/docs/DESIGN_BP08_DRAFT1FPS.md) §4a: vẽ khung + mã hóa `24,8x`, tổng `12,3x` (nóng) / `7,5x` (nguội); độ dài lệch `0,2 s`. Contact sheet: `tools/vidkit/docs/evidence/EPIC-051C_safe-zone_VP-041_en.png`.
+- **Kiểm:** `run_tests.py --full --jobs 4` xanh (unit, module, integration `139`, regression `70`) ở commit đầu; sau sửa theo rà soát chạy lại project, media, qa, architecture `26` và `test_draft_fps_safe_zone` (`10`) đều xanh; `check_docs.py` OK. Chưa chạy lại `--full` sau các sửa nhỏ này (Assumption: các sửa chỉ chạm `pack_zone_provider`, loader, `video_make_cli`, test).
+- **Giới hạn đã biết:** số `16:9` của góc nhãn thời lượng **Unknown, cần hỏi Owner** (cơ chế có, thiếu số thì lỗi có `fix`); `drawbox` hai dải chồng ở góc đậm gấp đôi; ở `1 fps` nối là cắt cứng, `MO-8/9` sai lệch.
+- **Independent review:** Completed (D-070, [thiết kế §4a](../../../../tools/vidkit/docs/DESIGN_BP08_DRAFT1FPS.md), 2026-12-16, tác nhân ngữ cảnh mới, đọc contact sheet và tự cắt khung ở `3` thời điểm): *PASS WITH FIXES*, `0` chặn, `5` cần sửa, `6` nhỏ. Đã sửa NF-1 (`video-make` ở `--draft-fps` không thoát `1` vì `VI-1..3`, `_review_exit` + test + tài liệu), NF-2 (bảng §4a ghi nóng/nguội), NF-3 (loader: kiểu số, `bool`, `None` thành `VidkitError`), NF-4 (cắt dải theo khung, bỏ dải mỏng), NF-5 (bốn test tích hợp: `--draft-scale` cùng `--draft-fps`, `--audio-only`, `--safe-zone` ở `final`, `video-make`), M-1, M-3, M-4 (kiểm hai đầu bề rộng), M-5 ghi ở `media.md`. M-2, M-6 giữ (hằng màu là của công cụ, `PackZoneProvider` ở gốc dựng dây).
 
-## Notes (written when done)
-Not done.

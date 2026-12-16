@@ -48,6 +48,13 @@ class TestPackZoneProvider(unittest.TestCase):
         self.assertIn("lint.safe_zone", fixes[1])
 
 
+class TestZoneClipping(unittest.TestCase):
+    def test_vk182_a_strip_is_clipped_to_the_frame_and_a_hair_thin_one_is_dropped(self):
+        """VK-182: a strip wider than the frame is cut to it, one under half a pixel is left out (ffmpeg drawbox reads 0 as the whole edge)."""
+        got = PackZoneProvider().zones(_pack(safe_zone={"top": 0.5, "bottom": 5000}), SHORT)
+        self.assertEqual(got, ((0, 0, 1080, 1920),))
+
+
 class TestPackKey(unittest.TestCase):
     def _load(self, lint: dict) -> NichePack:
         with tempfile.TemporaryDirectory() as tmp:
@@ -63,7 +70,7 @@ class TestPackKey(unittest.TestCase):
 
     def test_vk182_a_wrong_key_or_a_negative_number_is_refused_with_a_fix(self):
         """VK-182: unknown sides, a mix of the two shapes and negative numbers all stop the load."""
-        for bad in ({"middle": 5}, {"top": 5, "portrait": {}}, {"top": -1}, {"portrait": {"top": -1}}, {"portrait": {"centre": 1}}):
+        for bad in ({"middle": 5}, {"top": 5, "portrait": {}}, {"top": -1}, {"portrait": {"top": -1}}, {"portrait": {"centre": 1}}, {"portrait": {"top": "a"}}, {"portrait": {"top": None}}, {"top": True}):
             with self.assertRaises(VidkitError, msg=bad) as caught:
                 self._load({"safe_zone": bad})
             self.assertTrue(caught.exception.fix)

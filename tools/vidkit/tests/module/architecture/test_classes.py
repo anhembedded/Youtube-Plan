@@ -74,11 +74,11 @@ DATA_ALLOWLIST = {
     "comic.CharacterBundle": "immutable value (EPIC-040C, VK-160; owner SRC-552)",
     "comic.ComicMotionTag": "immutable value (EPIC-040C, VK-161; owner SRC-552)",
     "comic.ComicError": "exception (EPIC-040C, VK-42; owner SRC-552)",
-    "qa.PictureShot": "immutable value (EPIC-051B, VK-178; owner directive 2026-12-16, EPIC-051)",
-    "qa.OverlayShot": "immutable value (EPIC-051B, VK-178; owner directive 2026-12-16, EPIC-051)",
-    "qa.JoinUse": "immutable value (EPIC-051B, VK-178; owner directive 2026-12-16, EPIC-051)",
-    "qa.BedShot": "immutable value (EPIC-051B, VK-178; owner directive 2026-12-16, EPIC-051)",
-    "qa.TimelineView": "immutable value (EPIC-051B, VK-178; owner directive 2026-12-16, EPIC-051)",
+    "qa.PictureShot": "immutable value (EPIC-051B, VK-178; owner approved in chat 2026-12-16, EPIC-051)",
+    "qa.OverlayShot": "immutable value (EPIC-051B, VK-178; owner approved in chat 2026-12-16, EPIC-051)",
+    "qa.JoinUse": "immutable value (EPIC-051B, VK-178; owner approved in chat 2026-12-16, EPIC-051)",
+    "qa.BedShot": "immutable value (EPIC-051B, VK-178; owner approved in chat 2026-12-16, EPIC-051)",
+    "qa.TimelineView": "immutable value (EPIC-051B, VK-178; owner approved in chat 2026-12-16, EPIC-051)",
 }
 
 

@@ -72,6 +72,35 @@ class TestDraftBuilds(unittest.TestCase):
         facts = FfprobeProbe().facts(self.build / "scenes" / "hello-object-2026_SC-1_draft1fps.mkv")
         self.assertEqual((facts.fps, round(facts.duration)), (1.0, 7))
 
+    def test_vk179_draft_scale_and_draft_fps_together_make_a_small_1_fps_draft(self):
+        """VK-179: both flags give `_draft_1fps.mkv`, half size, 1 fps."""
+        r, _ = self.run_cmd("video-build", "--quality", "sample", "--draft-scale", "0.5", "--draft-fps", "1")
+        self.assertEqual(r.returncode, 0, r.stderr[-400:])
+        facts = FfprobeProbe().facts(self.build / "hello-object-2026_draft_1fps.mkv")
+        self.assertEqual((facts.width, facts.height, facts.fps), (270, 480, 1.0))
+
+    def test_vk179_audio_only_remuxes_an_existing_1_fps_draft(self):
+        """VK-179: `--audio-only` on the draft flags replaces the sound of the existing `_draft1fps.mkv` and keeps its rate."""
+        self.run_cmd("video-build", "--quality", "sample", "--draft-fps", "1")
+        r, _ = self.run_cmd("video-build", "--quality", "sample", "--draft-fps", "1", "--audio-only")
+        self.assertEqual(r.returncode, 0, r.stderr[-400:])
+        self.assertEqual(FfprobeProbe().facts(self.build / "hello-object-2026_draft1fps.mkv").fps, 1.0)
+
+    def test_vk182_safe_zone_at_final_is_marked_and_writes_no_manifest(self):
+        """VK-182: `--quality final --safe-zone` ends `_zones.mkv` and leaves no `build-manifest.json`, so it cannot pass for a delivery."""
+        self.set_zone({"portrait": {"top": 512, "bottom": 887}})
+        r, _ = self.run_cmd("video-build", "--quality", "final", "--safe-zone")
+        self.assertEqual(r.returncode, 0, r.stderr[-400:])
+        self.assertTrue((self.build / "hello-object-2026_zones.mkv").exists())
+        self.assertFalse((self.build / "hello-object-2026.mkv").exists() or (self.proj / "build-manifest.json").exists())
+
+    def test_vk182_video_make_runs_with_safe_zone_on_a_1_fps_draft(self):
+        """VK-182, VK-179: `video-make` with both flags exits 0 and writes `_draft1fps_zones.mkv`."""
+        self.set_zone({"portrait": {"top": 512, "bottom": 887}})
+        r, _ = self.run_cmd("video-make", "--quality", "sample", "--draft-fps", "1", "--safe-zone", "--no-sheets")
+        self.assertEqual(r.returncode, 0, (r.stderr or r.stdout)[-600:])
+        self.assertTrue((self.build / "hello-object-2026_draft1fps_zones.mkv").exists())
+
     def test_vk179_a_draft_rate_with_a_final_build_or_above_the_project_rate_is_refused(self):
         """VK-179: `--draft-fps` is for a sample only and never above the project's own rate; the message says how to fix it."""
         for args in (("--quality", "final", "--draft-fps", "1"), ("--quality", "sample", "--draft-fps", "99")):
@@ -90,9 +119,9 @@ class TestDraftBuilds(unittest.TestCase):
         self.assertEqual(plain.size, zoned.size)
         for y in range(260, 510, 10):
             self.assertEqual(plain.getpixel((20, y)), zoned.getpixel((20, y)), y)
-        for y in (10, 100, 240, 530, 800, 950):
-            (pr, pg, pb), (zr, zg, zb) = plain.getpixel((20, y)), zoned.getpixel((20, y))
-            self.assertTrue(zr > pr and zg < pg and zb < pb, (y, plain.getpixel((20, y)), zoned.getpixel((20, y))))
+        for x, y in ((20, 10), (20, 100), (20, 240), (500, 530), (520, 800), (500, 950)):     # both ends of the width, so the strips are full width
+            (pr, pg, pb), (zr, zg, zb) = plain.getpixel((x, y)), zoned.getpixel((x, y))
+            self.assertTrue(zr > pr and zg < pg and zb < pb, (x, y, plain.getpixel((x, y)), zoned.getpixel((x, y))))
 
     def test_vk182_safe_zone_with_no_strips_in_the_pack_stops_before_the_build_with_a_fix(self):
         """VK-182: a pack with no `lint.safe_zone` and no `lint.safe_area` gives an error that names the key, and draws nothing."""

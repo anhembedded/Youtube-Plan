@@ -12,6 +12,9 @@ import argparse, glob, hashlib, json, os, re, struct, subprocess
 import sys
 if hasattr(sys.stdout, 'reconfigure'): sys.stdout.reconfigure(encoding='utf-8')   # the Vietnamese status line stopped the script on Windows (cp1252) when its output was redirected
 
+# a file the toolkit makes for looking, never a cut: _draft, _draft_scale 1fps names, _zones, _demo, _preview, one scene (EPIC-051C marks)
+DRAFT_NAME = re.compile(r'(_draft(_?\d+fps)?|_demo|_preview|_zones|_SC-\d+(_draft|_preview)?)+\.(mkv|mp4)$')
+
 def sha12(p):
     h = hashlib.sha256()
     with open(p, 'rb') as f:
@@ -118,7 +121,7 @@ def main():
             cand = [c for c in cand if '_short_' in c or '_short.' in c] or cand
         elif fmt_sub == 'long':
             cand = [c for c in cand if '_short_' not in c and '_short\\' not in c and '_short/' not in c] or cand
-        cuts = sorted((c for c in cand if not re.search(r'(_draft|_demo|_preview|_SC-\d+(_draft|_preview)?)\.(mkv|mp4)$', c)), key=os.path.getmtime)
+        cuts = sorted((c for c in cand if not DRAFT_NAME.search(c)), key=os.path.getmtime)
     cut = a.cut or (cuts[-1] if cuts else None)
     if variant:
         fmt_sub = parts[-2] if len(parts) >= 2 else ''
