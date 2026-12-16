@@ -7,14 +7,11 @@ from collections.abc import Callable
 from dataclasses import replace
 from pathlib import Path
 
-from vidkit.assets import CachedNaturalEarthSource, FileFontSource, ImageStore
+from vidkit.assets import CachedNaturalEarthSource, FileFontSource, ImageStore, MarkdownAssetRegister
 from vidkit.audio import CueClipper, DeliveryCueClipper
 from vidkit.core import Ctx, MotionCache, FocusCropPlanner, PaddedLanczosSampler, PillowCanvasFactory, PillowFrameBlender, PillowTextRenderer, PlannedCameraFactory, SmoothStep, SubtitleTrack, VidkitError
 from vidkit.media import ContentAddressedMotionCache, FallbackMotionCache, FfmpegEncoder, FfmpegFootageSource, FfmpegInfoProbe, FfmpegLevelMeter, FfmpegRemuxer, FfmpegSoundMixer, FfmpegSubtitleExtractor, FfprobeProbe, FallbackProbe, RemotionMotionRenderer
-from vidkit.qa import (
-    AiDisclosureRule, AspectRatioRule, BandingRule, ContrastRule, TrackLostRule, DeliveryChecker, DeliveryChecks, FootageFitRule, GlyphRule, LookDriftRule, MapContentRule, MaskSubjectRule, ProbeFactsChecker, RuleLinter,
-    SafeAreaRule, SourceLineRule, SplitAttentionRule, StillnessRule, SubjectRule, TextOverlapRule, TransitionFloorRule, UnknownLayerRule
-)
+from vidkit.qa import DeliveryChecker, DeliveryChecks, ProbeFactsChecker, RuleLinter
 from vidkit.render import MonotonicStopwatch
 from vidkit.scene import CumulativeBoundary
 
@@ -24,12 +21,14 @@ from ..contracts.delivery_record import DeliveryRecord
 from ..contracts.motion_preparer import MotionPreparer
 from ..contracts.run_estimator import RunEstimator
 from ..contracts.run_history import RunHistory
+from ..contracts.timeline_lint import TimelineLinter
 from ..models.options import BuildOptions
 from ..models.render_profile import MotionSettings
 from .build_delivery_files import BuildDeliveryFiles
 from .composition_delivery_policy import CompositionDeliveryPolicy
 from .console_reporter import ConsoleReporter
 from .json_delivery_record import JsonDeliveryRecord
+from .lint_rule_set import lint_rules
 from .encoder_choice import add_encoder_argument, choose_codec, make_encoder
 from .output_mode import add_json_argument
 from .render_adapters import (
@@ -50,6 +49,8 @@ from .repo_root import find_repo_root
 from .scene_cache_wiring import positive_gb, with_scene_cache
 from .runtime import available_cores, workers_for
 from .standard_run_estimator import StandardRunEstimator, size_text
+from .standard_timeline_linter import StandardTimelineLinter
+from .standard_timeline_view_builder import StandardTimelineViewBuilder
 from .transition_factories import standard_transition_registry
 
 __all__ = ["StandardBuildCommand", "add_build_arguments", "compose_video", "lint_rules", "load_pack", "run_video_build", "script_readers"]
@@ -136,46 +137,6 @@ def compose_video(project, pack, accel: str = "auto", quality: str = "sample", m
     return replace(built, motion_cache=cache), ctx, RuleLinter(lint_rules(pack, ctx, built.origins, built.motion_texts))
 
 
-def lint_rules(pack, ctx, origins=None, motion_texts=()) -> tuple:
-    """The lint rules a niche switched on, each with its limit; the check for layers the lint does not know always runs, and so do `LINT-SUBJECT` (it finds nothing unless the scene file has `subjects`)
-    and `LINT-GLYPH`. `origins` is `BuiltVideo.origins` (where each layer was written, for the `pointer` of a finding) and `motion_texts` the strings of the `motions` (VK-108).
-
-    >>> lint_rules.__name__
-    'lint_rules'
-    """
-    lint, rules = pack.lint, []
-    pointers = {key: origin.ref for key, origin in (origins or {}).items()}
-    if lint.source_line:
-        rules.append(SourceLineRule())
-        rules.append(AiDisclosureRule())
-    if lint.still_seconds is not None:
-        rules.append(StillnessRule(lint.still_seconds))
-    if lint.text_overlap:
-        rules.append(TextOverlapRule(ctx))
-    if lint.luma_floor is not None:
-        rules.append(TransitionFloorRule(lint.luma_floor))
-    if getattr(lint, "aspect_ratio", False):
-        rules.append(AspectRatioRule())
-    if getattr(lint, "map_content", True):
-        rules.append(MapContentRule())
-    if getattr(lint, "footage_fit", None):
-        rules.append(FootageFitRule(lint.footage_fit))
-    rules.append(SubjectRule(ctx, pointers))
-    rules.append(MaskSubjectRule())
-    rules.append(TrackLostRule())
-    rules.append(LookDriftRule(getattr(lint, "look_target", None), ctx=ctx))
-    if getattr(lint, "safe_area", None):
-        rules.append(SafeAreaRule(ctx, lint.safe_area, pointers))
-    if getattr(lint, "split_attention", False):
-        rules.append(SplitAttentionRule())
-    if getattr(lint, "banding", None):
-        rules.append(BandingRule(ctx, int(lint.banding)))
-    if getattr(lint, "contrast", None):
-        rules.append(ContrastRule(ctx, float(lint.contrast["min"]), pointers))
-    rules.append(GlyphRule(ctx, motion_texts, pointers))
-    return tuple(rules) + (UnknownLayerRule(),)
-
-
 def load_pack(project, repo: Path):
     """The niche pack of a project, found by its `niche` name.
 
@@ -207,11 +168,13 @@ class StandardBuildCommand(BuildCommand):
         delivery_checks: DeliveryChecker | None = None,
         run_estimator: RunEstimator | None = None,
         history_factory: Callable[[Path], RunHistory] | None = None,
+        timeline_linter: TimelineLinter | None = None,
     ) -> None:
         self._policy = delivery_policy or CompositionDeliveryPolicy()
         self._clipper = cue_clipper or DeliveryCueClipper()
         self._record = delivery_record or JsonDeliveryRecord()
         self._checks = delivery_checks or DeliveryChecks(FfmpegSubtitleExtractor())
+        self._timeline_linter = timeline_linter or StandardTimelineLinter(StandardTimelineViewBuilder(), lambda pack: MarkdownAssetRegister(dropped=pack.script.dropped))
         self._project_loader = project_loader
         self._pack_loader = pack_loader
         self._reporter = reporter
@@ -275,11 +238,12 @@ class StandardBuildCommand(BuildCommand):
             project = scaled_project(self._project_loader.load(options.folder), options.draft_scale, quality=options.quality)
             sampler_name = type(make_sampler(options.accel, quality=options.quality)).__name__
             self._reporter.info(f"sampler: {sampler_name} (quality={options.quality}, size={project.width}x{project.height})")
-            built, ctx, linter = compose_video(project, self._pack_loader.load(project.niche), accel=options.accel, quality=options.quality, motion=options.motion, reporter=self._reporter, **({"dry": True} if options.estimate_only else {}))
+            pack = self._pack_loader.load(project.niche)
+            built, ctx, linter = compose_video(project, pack, accel=options.accel, quality=options.quality, motion=options.motion, reporter=self._reporter, **({"dry": True} if options.estimate_only else {}))
             phases: dict[str, float] = {}
             self._phase(phases, "scene build", watch.seconds() - t0)
             t1 = watch.seconds()
-            findings = linter.run(built.scene)
+            findings = linter.run(built.scene) + self._timeline_linter.findings(built, project, pack)
             self._phase(phases, "lint", watch.seconds() - t1)
             for f in findings:
                 self._reporter.info(f"{f.severity.upper()} {f.code} {f.scene} {f.second if f.second is None else format(f.second, '.1f')} s: {f.message}")

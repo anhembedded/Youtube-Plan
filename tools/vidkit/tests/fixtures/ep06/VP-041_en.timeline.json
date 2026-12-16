@@ -1,0 +1,704 @@
+{
+  "schema": "timeline/1",
+  "comment": "EP-06 Short 9:16 (VP-041_en) v1.4: Option A Hue Citadel (VA-24) -> Tight Ontos (VA-11) -> Ontos Crew Hue (VA-25), wide-preserved S02/S10, EP-03 Hue radar map, +6dB BGM, borderless overlays.",
+  "pictures": {
+    "PL-502": {
+      "file": "plates/PL-502_ontos-hdr.png"
+    },
+    "PL-513": {
+      "file": "plates/PL-513_s01-chrome.png"
+    },
+    "PL-504": {
+      "file": "plates/PL-504_six-guns-label.png"
+    },
+    "PL-505": {
+      "file": "plates/PL-505_paradox-strip.png"
+    },
+    "PL-512": {
+      "file": "plates/PL-512_hughes-caption.png"
+    },
+    "PL-519": {
+      "file": "plates/PL-511_hue_stage1.png"
+    },
+    "PL-520": {
+      "file": "plates/PL-511_hue_stage2.png"
+    },
+    "PL-521": {
+      "file": "plates/PL-511_hue_stage3.png"
+    },
+    "PL-514": {
+      "file": "plates/PL-514_s05-reduction-ov.png"
+    },
+    "PL-515": {
+      "file": "plates/PL-515_s07-hue-ov.png"
+    },
+    "PL-516": {
+      "file": "plates/PL-516_s09-loss-ov.png"
+    },
+    "PL-517": {
+      "file": "plates/PL-517_s10-mus-ov.png"
+    },
+    "PL-518": {
+      "file": "plates/PL-518_s11-funnel-ov.png"
+    }
+  },
+  "clips": {
+    "PL-401": "plates/PL-401_vf11-vertical.mp4",
+    "PL-402": "plates/PL-402_vf05-vertical.mp4",
+    "PL-403": "plates/PL-403_vf11-duo-v.mp4",
+    "PL-404": "plates/PL-404_vf06-bed-v.mp4",
+    "PL-405": "plates/PL-405_vf03-funnel-bed-v.mp4",
+    "PL-406": "plates/PL-406_cam-map-hue.mp4",
+    "PL-407": "plates/PL-407_cam-s02.mp4",
+    "PL-408": "plates/PL-408_cam-s07.mp4",
+    "PL-409": "plates/PL-409_cam-s08.mp4",
+    "PL-410": "plates/PL-410_cam-s10.mp4",
+    "PL-411": "plates/PL-411_cam-s09-crew.mp4"
+  },
+  "loudness": {
+    "lufs": -14,
+    "true_peak_db": -1.5
+  },
+  "tracks": [
+    {
+      "name": "Pictures",
+      "kind": "video",
+      "clips": [
+        {
+          "id": "S01",
+          "start": 0.0,
+          "end": 3.6,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-401",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
+          }
+        },
+        {
+          "id": "S02",
+          "start": 3.6,
+          "end": 7.1,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-407",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "S03",
+          "start": 7.1,
+          "end": 12.1,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-403",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
+          },
+          "transition": {
+            "fx": "wipe",
+            "seconds": 0.45
+          }
+        },
+        {
+          "id": "S04",
+          "start": 12.1,
+          "end": 18.2,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-402",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.08
+          }
+        },
+        {
+          "id": "S05",
+          "start": 18.2,
+          "end": 24.9,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-404",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
+          },
+          "transition": {
+            "fx": "wipe",
+            "seconds": 0.45
+          }
+        },
+        {
+          "id": "S06",
+          "start": 24.9,
+          "end": 30.8,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-406",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
+          },
+          "transition": {
+            "fx": "soft-open",
+            "seconds": 0.55
+          }
+        },
+        {
+          "id": "S07",
+          "start": 30.8,
+          "end": 36.8,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-408",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "S08",
+          "start": 36.8,
+          "end": 42.3,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-409",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.08
+          }
+        },
+        {
+          "id": "S09",
+          "start": 42.3,
+          "end": 48.0,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-411",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "S10",
+          "start": 48.0,
+          "end": 53.0,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-410",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
+          },
+          "transition": {
+            "fx": "wipe",
+            "seconds": 0.45
+          }
+        },
+        {
+          "id": "S11",
+          "start": 53.0,
+          "end": 58.8,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-405",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
+          },
+          "transition": {
+            "fx": "soft-open",
+            "seconds": 0.55
+          }
+        }
+      ]
+    },
+    {
+      "name": "Editorial Overlay",
+      "kind": "overlay",
+      "clips": [
+        {
+          "id": "hdr-s01",
+          "start": 0.0,
+          "end": 3.6,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-513",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-s02",
+          "start": 3.6,
+          "end": 7.1,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-502",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-s03",
+          "start": 7.1,
+          "end": 12.1,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-504",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-s04",
+          "start": 12.1,
+          "end": 18.2,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-505",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-s05",
+          "start": 18.2,
+          "end": 24.9,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-514",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-s06-1",
+          "start": 24.9,
+          "end": 30.8,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-519",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop"
+          }
+        },
+        {
+          "id": "hdr-s06-2",
+          "start": 26.2,
+          "end": 30.8,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-520",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-s06-3",
+          "start": 27.6,
+          "end": 30.8,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-521",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-s07",
+          "start": 30.8,
+          "end": 36.8,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-515",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-s08",
+          "start": 36.8,
+          "end": 42.3,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-512",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-s09",
+          "start": 42.3,
+          "end": 48.0,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-516",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-s10",
+          "start": 48.0,
+          "end": 53.0,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-517",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-s11",
+          "start": 53.0,
+          "end": 58.8,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-518",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Voice",
+      "kind": "voice",
+      "clips": [
+        {
+          "id": "T01",
+          "audio": "../../assets/audio/T01_narrator_stand_out.mp3",
+          "text": "Well... that's one way to stand out.",
+          "start": 0.6
+        },
+        {
+          "id": "T02",
+          "audio": "../../assets/audio/T02_narrator_m50_ontos.mp3",
+          "text": "It's called the M50 Ontos.",
+          "start": 3.9
+        },
+        {
+          "id": "T03",
+          "audio": "../../assets/audio/T03_narrator_antitank_role.mp3",
+          "text": "Marines built anti-tank battalions around this six-gun tracked vehicle.",
+          "start": 7.45
+        },
+        {
+          "id": "T04",
+          "audio": "../../assets/audio/T04_narrator_rarely_tanks.mp3",
+          "text": "Only problem: American units in Vietnam rarely ran into enemy tanks.",
+          "start": 12.4
+        },
+        {
+          "id": "T05",
+          "audio": "../../assets/audio/T05_narrator_shrank_companies.mp3",
+          "text": "By 1967, those battalions shrank to companies.",
+          "start": 18.55
+        },
+        {
+          "id": "T06",
+          "audio": "../../assets/audio/T06_narrator_why_keep.mp3",
+          "text": "So why keep it?",
+          "start": 22.9
+        },
+        {
+          "id": "T07",
+          "audio": "../../assets/audio/T07_narrator_answer_hue.mp3",
+          "text": "In February 1968, the answer came in Hue.",
+          "start": 25.95
+        },
+        {
+          "id": "T08",
+          "audio": "../../assets/audio/T08_narrator_hue_streets.mp3",
+          "text": "During intense street fighting across the city, Marine infantry needed close support.",
+          "start": 31.15
+        },
+        {
+          "id": "T09",
+          "audio": "../../assets/audio/T09_narrator_hughes_walls.mp3",
+          "text": "Colonel Stanley Hughes noted the Ontos opened routes through masonry walls.",
+          "start": 37.1
+        },
+        {
+          "id": "T10",
+          "audio": "../../assets/audio/T10_narrator_crew_losses.mp3",
+          "text": "It proved vital for infantry, even with heavy crew losses.",
+          "start": 42.65
+        },
+        {
+          "id": "T11",
+          "audio": "../../assets/audio/T11_narrator_reshaped_ground.mp3",
+          "text": "Designed for tank battles, the Ontos was reshaped by the ground.",
+          "start": 48.3
+        },
+        {
+          "id": "T12",
+          "audio": "../../assets/audio/T12_narrator_funnel_long.mp3",
+          "text": "Explore the war's other armored machines in the full episode.",
+          "start": 53.3
+        }
+      ]
+    },
+    {
+      "name": "Score",
+      "kind": "bgm",
+      "clips": [
+        {
+          "id": "bgm-open",
+          "sound": "BGM-24",
+          "start": 0.0,
+          "end": 25.0,
+          "below_voice_db": 9.0,
+          "fade_in": 0.25,
+          "fade_out": 0.8,
+          "loop": true
+        },
+        {
+          "id": "bgm-hue",
+          "sound": "BGM-22",
+          "start": 25.8,
+          "end": 48.0,
+          "below_voice_db": 15.0,
+          "fade_in": 0.7,
+          "fade_out": 0.7,
+          "loop": true
+        },
+        {
+          "id": "bgm-outro",
+          "sound": "BGM-23",
+          "start": 48.0,
+          "end": 58.8,
+          "below_voice_db": 8.0,
+          "fade_in": 0.5,
+          "fade_out": 1.6,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "name": "Spot Effects",
+      "kind": "sfx",
+      "clips": [
+        {
+          "id": "sfx-rt-0",
+          "sound": "SFX-25",
+          "start": 0.0,
+          "end": 15.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-1",
+          "sound": "SFX-25",
+          "start": 15.0,
+          "end": 30.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-2",
+          "sound": "SFX-25",
+          "start": 30.0,
+          "end": 45.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-3",
+          "sound": "SFX-25",
+          "start": 45.0,
+          "end": 58.8,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-s01",
+          "sound": "SFX-51",
+          "start": 0.05,
+          "gain_db": -16
+        },
+        {
+          "id": "sfx-s04",
+          "sound": "SFX-28",
+          "start": 12.15,
+          "gain_db": -18
+        },
+        {
+          "id": "sfx-s05",
+          "sound": "SFX-04",
+          "start": 18.5,
+          "gain_db": -18
+        },
+        {
+          "id": "sfx-s06",
+          "sound": "SFX-48",
+          "start": 25.1,
+          "gain_db": -22
+        },
+        {
+          "id": "sfx-s11",
+          "sound": "SFX-05",
+          "start": 53.1,
+          "gain_db": -16
+        }
+      ]
+    }
+  ]
+}

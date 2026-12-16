@@ -149,7 +149,23 @@ class JsonNichePackLoader(NichePackLoader):
                 args[key] = _plain(data[key])
         pack = NichePack(**args, niche_dir=file.parent)
         self._ranges(pack, file)
+        self._lint_ranges(pack.lint, file)
         return pack
+
+    @staticmethod
+    def _lint_ranges(lint: LintSettings, file: Path) -> None:
+        """The limits of the BP-08 rules (VK-178): each must be a number that can work, and a pair must run from the lower to the higher."""
+        bed, crop = lint.bed_db_range, (lint.crop_zoom_warn, lint.crop_zoom_error)
+        checks = ((lint.dwell_seconds is None or lint.dwell_seconds > 0, "lint.dwell_seconds", "above 0"),
+                  (0 <= lint.crop_loss_min < 1, "lint.crop_loss_min", "from 0 up to, not including, 1"),
+                  ((crop[0] is None) == (crop[1] is None), "lint.crop_zoom_warn and lint.crop_zoom_error", "both written or both left out"),
+                  (crop[0] is None or crop[1] is None or 1 <= crop[0] <= crop[1], "lint.crop_zoom_warn and lint.crop_zoom_error", "1 or more, warn not above error"),
+                  (lint.zoom_in_share is None or 0 <= lint.zoom_in_share < 1, "lint.zoom_in_share", "from 0 up to, not including, 1"),
+                  (bed is None or 0 <= bed[0] <= bed[1], "lint.bed_db_range", "two numbers of 0 or more, lowest first"),
+                  (lint.bp08_level in ("warning", "error"), "lint.bp08_level", "'warning' or 'error'"))
+        for ok, key, wanted in checks:
+            if not ok:
+                raise VidkitError(f"`{key}` must be {wanted}", file=str(file), fix=f"change `{key}` in the pack")
 
     @staticmethod
     def _ranges(pack: NichePack, file: Path) -> None:

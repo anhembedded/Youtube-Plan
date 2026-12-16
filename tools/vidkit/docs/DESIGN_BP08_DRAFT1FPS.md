@@ -115,15 +115,15 @@ Hai diễn giải cần Owner biết:
 - `--audio-only`: chạy như bình thường (cảnh vẫn được dựng); lỗi `error` vẫn dừng như mọi lint.
 - `--json`: mỗi `Finding` mang `pointer` = `<timeline.json>#/tracks/<i>/clips/<j>` và `fix` (quy tắc §10 mục 4).
 
-### 3.5 Điểm vi phạm dự kiến trên các timeline có sẵn của `AMN-13` (rà soát đọc `timeline.json`, 2026-12-16)
-| Video | Luật sẽ cảnh báo (ước theo đọc dữ liệu hai lần, `EPIC-051B` đo lại bằng mã) |
+### 3.5 Điểm vi phạm trên các timeline có sẵn của `AMN-13` (đo bằng mã ở `EPIC-051B`, 2026-12-16)
+Đo bằng chuỗi thật (bộ phân tích cú pháp, bộ giải giờ, `StandardTimelineViewBuilder`, sáu luật) trên `timeline.json` và sổ tài sản thật; độ dài tệp giọng/nhạc được thay bằng `2 s` nên chỉ những clip có `start`/`end` tường minh là chính xác (mọi clip `video`, `overlay`, `bgm` của `AMN-13` đều có). `VP-037` và `VP-038` không còn `timeline.json` (đường `scenes.json` đã bỏ, D-213) nên không đo được; số của vòng rà soát đọc tay trước đây cho hai video đó không còn là bằng chứng.
+| Video | Số cảnh báo (mã luật) |
 | :--- | :--- |
-| `VP-041_en`, `VP-042_en` (`EP-06`) | `0` (chuẩn của CR-1); đã kiểm cả `TEXT-MOTION`, `BED`, `CAMERA-MIX`; `LINT-DWELL` không kích hoạt (`VP-042_en` là khung ngang, không `VA` nào liền kề hai lần) |
-| `VP-044` (Short) | Không `LINT-DWELL` (`PL-400` là tấm nền tự làm, `origin = None`); không `LINT-JOIN-MIX` (không khai `transition`) |
-| `VP-039` | `LINT-CAMERA-MIX`: `18/24` clip zoom-in; `LINT-BED-DB` |
-| `VP-038` | `LINT-DOUBLE-CROP`: `zoom` khung `1.22..1.32`; `LINT-CAMERA-MIX`: `7/8` clip zoom-in (`0.88`) |
-| `VP-037`, `VP-045` | `LINT-BED-DB`: `below_voice_db` `15.5..22` |
-| `VP-040` | `LINT-BED-DB`: chỉ giá trị `17` (các giá trị `14`, `13` trong khoảng) |
+| `VP-041_en`, `VP-042_en` (`EP-06`) | `0` (chuẩn của CR-1; test hồi quy giữ nguyên) |
+| `VP-044_short_en` | `0` (`PL-400` là tấm nền tự làm, không tính; không khai `transition`) |
+| `VP-045_en` | `6` `LINT-BED-DB` |
+| `VP-039_en` | `8` `LINT-DWELL`, `15` `LINT-DOUBLE-CROP`, `1` `LINT-CAMERA-MIX`, `3` `LINT-BED-DB` |
+| `VP-040_en` | `1` `LINT-DWELL` (`VA-07` `16,7 s`), `1` `LINT-BED-DB` (`17 dB`) |
 Vì mặc định `warning`, những điểm này **không** chặn dựng lại; chúng là đúng thông tin mà `BP-08` muốn người dựng thấy.
 
 ## 4. Thiết kế `--draft-fps` (`VK-179`)

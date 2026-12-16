@@ -30,6 +30,16 @@ class LintSettings:
     banding: int | None = None                # longest one-level step, in pixels of a 1080-wide frame, a dark gradient may show; none: no rule (LINT-BANDING, VK-137)
     split_attention: bool = False             # comic effects may not cover the words they mark, deadpan holds stay silent (LINT-COMIC-SPLIT-ATTENTION, VK-161)
     sound_max_offset_db: dict[str, float] = field(default_factory=dict)   # per-SFX upper offset cap in dB (e.g. room tone <= -32)
+    dwell_seconds: float | None = None        # longest one `VA-nn` picture may stay on screen in a row, in seconds; none: no rule (LINT-DWELL, VK-178)
+    dwell_portrait_only: bool = True          # LINT-DWELL checks a portrait frame only (the long videos hold longer)
+    crop_loss_min: float = 0.10               # share of a picture the fit may cut before a deep zoom counts as a double crop (BP-08 section 1)
+    crop_zoom_warn: float | None = None       # zoom from which a picture that is cut by the fit is reported; none, with `crop_zoom_error`: no rule (LINT-DOUBLE-CROP, VK-178)
+    crop_zoom_error: float | None = None      # zoom from which that report takes `bp08_level`
+    overlay_static: bool = False              # text and badge overlays must have `dz` 0 and be transparent (LINT-TEXT-MOTION, VK-178)
+    zoom_in_share: float | None = None        # most picture clips that may zoom in, as a share from 0 to 1; none: no rule (LINT-CAMERA-MIX, VK-178)
+    join_mix: bool = False                    # the named joins may not all be one effect (LINT-JOIN-MIX, VK-178)
+    bed_db_range: tuple[float, float] | None = None   # advised dB of the music under the voice, lowest then highest; none: no rule; the hard limit stays `bed_below_db` (LINT-BED-DB, VK-178)
+    bp08_level: str = "warning"               # `warning` or `error`: what the BP-08 rules do to a build (VK-178)
 
 
 @dataclass(frozen=True)

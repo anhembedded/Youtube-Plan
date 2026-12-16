@@ -9,6 +9,16 @@
     "source_line": true,
     "text_overlap": false,
     "footage_fit": "contain",
+    "dwell_seconds": 7.0,
+    "dwell_portrait_only": true,
+    "crop_loss_min": 0.10,
+    "crop_zoom_warn": 1.05,
+    "crop_zoom_error": 1.12,
+    "overlay_static": true,
+    "zoom_in_share": 0.45,
+    "join_mix": true,
+    "bed_db_range": [8, 15],
+    "bp08_level": "warning",
     "sound_max_offset_db": {
       "SFX-25": -27.0,
       "AMB-FIELD": -20.0
