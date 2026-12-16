@@ -90,7 +90,7 @@ Thực hiện phần cài đặt kiểm tự động `BP-08` theo bản thiết 
 
 ## Notes (written when done)
 - **100% là 100% của những gì `timeline.json` khai, không phải của điểm ảnh:** tấm camera nướng sẵn (`PL-407..411`) và chữ nướng vào `.mp4` vẫn không thấy được (thiết kế §6).
-- **Cần Owner duyệt:** thêm năm lớp giá trị `qa.PictureShot`, `qa.OverlayShot`, `qa.JoinUse`, `qa.BedShot`, `qa.TimelineView` vào `DATA_ALLOWLIST` (`test_classes.py`; quy tắc D-072 đòi Owner). Ghi lý do "owner directive 2026-12-16, EPIC-051" dựa trên yêu cầu làm epic; chưa có phê duyệt riêng cho năm lớp này. Nếu Owner từ chối thì phải đổi sang một dạng không phải lớp dữ liệu.
+- **Cần Owner duyệt:** thêm năm lớp giá trị `qa.PictureShot`, `qa.OverlayShot`, `qa.JoinUse`, `qa.BedShot`, `qa.TimelineView` vào `DATA_ALLOWLIST` (`test_classes.py`; quy tắc D-072 đòi Owner). Ghi lý do "owner directive 2026-12-16, EPIC-051" dựa trên yêu cầu làm epic; chưa có phê duyệt riêng cho năm lớp này. Nếu Owner từ chối thì phải đổi sang một dạng không phải lớp dữ liệu. **Owner đã duyệt trong chat ngày `2026-12-16` ("Duyệt").**
 - Điểm đo thật trên timeline cũ của `AMN-13` ở thiết kế §3.5 (`VP-039`: `8`/`15`/`1`/`3`; `VP-040`: `1`/`1`; `VP-045`: `6`); mọi luật mặc định `warning` nên không video cũ nào bị chặn dựng lại.
 - Tệp mới: `lint_rule_set.py` (chuyển nguyên văn `lint_rules`), `video_build_cli.py` `360/400` dòng, `__init__` `39/40`.
 - Các khóa `lint.*` đã khai ở `pack.json` của `AMN-13`; `bed_below_db` `[-10, 26]` và `bed_default_db` `6,0` không đổi (test khẳng định).
