@@ -16,8 +16,8 @@
 ## 2. Kịch bản (`Pass A → Pass B → Pass C` theo Tầng 5)
 1. **Narrator Personality Pass (`rules/01` §1):** Người kể là một người bạn có cá tính, quan điểm và khiếu hài hước — chủ động bình luận tình huống, *deadpan*, châm biếm nhẹ và liên tưởng bất ngờ; tham khảo tinh thần trò chuyện của *Vui Vẻ* và *Văn Vở*, tự phát triển bản sắc riêng, không sao chép. Dữ kiện nguồn tách khỏi lời bình hiện đại (`[F/I/H/U]`).
 2. **Meme & Cultural Relevance Pass (`rules/02` §2):** Trước khi khóa `05_SCRIPT.md` và tạo giọng, bắt buộc khảo sát cộng đồng Facebook, meme groups, TikTok, Threads và văn hóa Gen Z Việt Nam đang thịnh hành (`templates/Meme-Cultural-Research-Log.md`), ghi đủ **nguồn, ngày nghiên cứu, ngữ cảnh, ý nghĩa, đánh giá phù hợp**; nếu nền tảng bị chặn phải báo cáo giới hạn và tìm nguồn mở thay thế (cấm bịa trend). **Không áp quota số lượng meme tối thiểu.**
-3. **Mạch kể & Van điều tiết (`[NO-HUMOR ZONE]`):** Đặt khán giả vào khoảnh khắc truyện (thì hiện tại, hậu kiến nguồn gốc dồn về cuối hoặc điểm hé lộ); bỏ công thức cứng *"mỗi cảnh một câu chốt meme"* hay ép tỷ lệ cảnh đùa; ngắt hài đột ngột khi chạm tới cái chết, tang lễ hoặc thân phận nô lệ (`rules/00 §2`).
-4. **Cấu trúc & Khớp hình:** Triển khai qua cấu trúc 8 tầng ([`rules/01 §2`](../rules/01_EDITORIAL_RULES.md#2-trách-nhiệm-từng-tầng-trong-hệ-thống-8-tầng-cho-amn-16)); mở đầu bằng hình ảnh/nghịch lý đắt nhất và kết trả trọn lời hứa; độ dài cảnh cân bằng, khớp ô hình tờ ghép.
+3. **Mạch kể & Van điều tiết (`[NO-HUMOR ZONE]`):** **`AMN-16` là kênh kể chuyện có chiều sâu, không phải kênh kiến thức dùng truyện làm ví dụ.** Đặt khán giả vào khoảnh khắc truyện (thì hiện tại, nhịp căng–thả tự nhiên; khảo cứu văn bản đưa xuống Show Notes/mô tả hoặc chỉ nhắc thật ngắn nếu làm sâu *payoff* nhân vật, không biến phần kết thành bài giảng). Bỏ công thức cứng *"mỗi cảnh một câu chốt meme"* hay ép tỷ lệ cảnh đùa; ngắt hài đột ngột khi chạm tới cái chết, tang lễ hoặc thân phận nô lệ (`rules/00 §2`).
+4. **Cấu trúc & Khớp hình:** Triển khai qua cấu trúc 8 tầng ([`rules/01 §2`](../rules/01_EDITORIAL_RULES.md#2-trách-nhiệm-từng-tầng-trong-hệ-thống-8-tầng-cho-amn-16)); mở đầu bằng tình huống/nghịch lý đắt nhất ngay trong câu chuyện và kết trả trọn *payoff* nhân vật (với Short `60–90 s`, dùng **Story Narrative Trailer** dừng ở *cliffhanger* dẫn về bản dài); độ dài cảnh cân bằng, khớp ô hình tờ ghép.
 
 ## 3. Kiểm định Tự động, QC Độc lập (`QG-7`) & Duyệt Nghệ thuật của Owner
 Phân tách rạch ròi ba lớp kiểm tra (chi tiết tại [`rules/01 §3`](../rules/01_EDITORIAL_RULES.md#3-phân-biệt-kiểm-định-tự-động-vs-nghiệm-thu-nghệ-thuật-của-owner)):
@@ -29,7 +29,7 @@ Phân tách rạch ròi ba lớp kiểm tra (chi tiết tại [`rules/01 §3`](.
 3. **Nghiệm thu nghệ thuật của Owner:** Nghe thử audio thật (`Voice Quality Gate` tại [`Channel/Voice-Acting-and-Sound-Direction.md §4`](../Channel/Voice-Acting-and-Sound-Direction.md#4-cổng-chất-lượng-giọng-đọc-voice-quality-gate--nghe-kiểm-thực-tế)) trước khi gen hàng loạt, kiểm khung hình phụ đề/tiêu đề và xem bản dựng cuối trước khi xuất bản.
 
 ## 4. Hook mở đầu và chất kênh
-1. **Không để 2–3 giây đầu im lặng.** Câu hook nói ngay giây đầu: chi tiết đắt nhất của truyện + một nghịch lý/câu hỏi chưa giải (ví dụ Ali Baba: "Vừng ơi, mở ra. Nhưng câu chuyện này, không có bản gốc.").
+1. **Không để 2–3 giây đầu im lặng.** Câu hook nói ngay giây đầu: tình tiết đắt nhất hoặc nghịch lý ngay trong câu chuyện (ví dụ Ali Baba Long: *"Một người buôn dầu gõ cửa xin ngủ nhờ..."* / Short Cassim Trailer: *"Cả kho vàng ngay trước mắt, nhưng ông anh này lại không thể ra ngoài."* — **không** dùng hook kiến thức kiểu *"không có bản gốc"*).
 2. Âm thanh nhận diện cố định của kênh (một tiếng động ngắn lặp lại mọi video) và hình ảnh nhận diện cố định: tranh sơn dầu màu trầm, một font tiêu đề, một màu nhấn, phụ đề một kiểu.
 3. Lời hứa trong 10 giây đầu phải được trả ở cuối video. Khoảng lặng chỉ đặt sau hook, không đặt trước.
 
@@ -57,7 +57,7 @@ Phân tách rạch ròi ba lớp kiểm tra (chi tiết tại [`rules/01 §3`](.
    - Kịch bản: biên soạn có AI hỗ trợ, theo nguồn liệt kê bên dưới
    - Hình minh họa: do AI vẽ ([tên công cụ]), chọn lọc và duyệt bởi [tên owner]; hình tư liệu thật ghi tên bảo tàng hoặc thư viện và giấy phép
    - Nguồn tư liệu: danh sách nguồn đã đọc của video (bảng nguồn của video)
-2. **Nguồn của dữ kiện quan trọng nói ngay trong lời kể** (ví dụ "theo nhật ký của Galland"), không chỉ ở màn cuối. Giả thuyết gắn tên người đề xuất.
+2. **Ghi công & tư liệu trong lời kể:** chỉ nhắc ngắn gọn người kể/tác giả khi phục vụ *payoff* nhân vật (không kéo thành bài giảng); chi tiết khảo cứu học thuật đầy đủ đưa xuống **Show Notes / mô tả** và màn nguồn. Giả thuyết gắn tên người đề xuất.
 3. **Màn cuối chỉ liệt kê nguồn đã đọc thật.** Nó không thay việc đối chiếu dữ kiện: mỗi video cần bảng nguồn riêng (`SRC-n`) trước khi duyệt kịch bản.
 4. **Cùng danh sách dán vào mô tả video.** Khai nội dung AI (altered content) khi đăng vẫn bắt buộc, như §1.5.
 5. Màn cuối được phép dùng hộp nền (D-121, ngoại lệ của chữ trơn); kiểm khung hình để chữ không chồng phụ đề.

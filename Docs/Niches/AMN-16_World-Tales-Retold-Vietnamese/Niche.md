@@ -9,8 +9,8 @@
 ## At a glance
 | | |
 | :--- | :--- |
-| Ngách là gì | Truyện cổ và thần thoại thế giới (*Nghìn lẻ một đêm*, thần thoại Hy Lạp, Bắc Âu, Ai Cập, truyền thuyết Việt) kể lại bằng tiếng Việt cho khán giả người lớn ([D-222](../../Decisions/D-222_amn16-adult-audience.md)): người bạn kể chuyện có cá tính, quan điểm, óc hài hước, bình luận tinh tế và văn hóa Gen Z phù hợp hoàn cảnh (`CH-2`/`CH-3`), dữ kiện gốc tách bạch khỏi lời bình (`[F/I/H/U]`), diễn xuất giọng có chủ đích (`CH-6`) |
-| Đạt ở đâu | Gate 2 PASS có điều kiện ([D-223](../../Decisions/D-223_amn16-gate2-pass-narrow-derisk-pause-amn8.md)); đã chuẩn hóa quy chuẩn sản xuất ([D-228](../../Decisions/D-228_amn16-production-standard.md)), luật Tầng 0 ([`rules/`](rules/00_PROJECT_CONSTITUTION.md)), hồ sơ kênh ([`Channel/`](Channel/README.md)), bản dựng thử `Aladdin` (`VP-036_vi`) & `Ali Baba` Rev 2.2/2.3 Scratch A/B ([`HANDOVER.md`](HANDOVER.md)) |
+| Ngách là gì | **Kênh kể chuyện có chiều sâu (*Entertainment-first Storytelling*), KHÔNG phải kênh kiến thức dùng truyện làm ví dụ** (chỉ đạo Owner `2026-12-16`): truyện cổ và thần thoại thế giới kể lại bằng tiếng Việt cho khán giả người lớn ([D-222](../../Decisions/D-222_amn16-adult-audience.md)) — người bạn kể chuyện có cá tính, quan điểm, óc hài hước *deadpan*, bình luận tinh tế và văn hóa Gen Z phù hợp hoàn cảnh (`CH-2`/`CH-3`), dữ kiện/khảo cứu không biến kịch bản thành bài giảng (`CH-4`, tri thức chỉ xuất hiện khi phục vụ tình tiết/payoff hoặc chuyển vào Show Notes/mô tả) |
+| Đạt ở đâu | Gate 2 PASS có điều kiện ([D-223](../../Decisions/D-223_amn16-gate2-pass-narrow-derisk-pause-amn8.md)); đã chuẩn hóa quy chuẩn sản xuất ([D-228](../../Decisions/D-228_amn16-production-standard.md)), luật Tầng 0 ([`rules/`](rules/00_PROJECT_CONSTITUTION.md)), hồ sơ kênh ([`Channel/`](Channel/README.md)), `Ali Baba` `long/vi` (`Rev 2.6`) + `short/vi` (`v3.0 Story Trailer`) & lịch sử `Aladdin` (`VP-036_vi`) ([`HANDOVER.md`](HANDOVER.md)) |
 | Chưa biết | RPM thật của khán giả Việt (chỉ báo $0,136 mỗi 1.000 lượt xem), có bị nhãn trẻ em (`R-48`) hay nội dung không xác thực (`R-49`) không, giờ mỗi video (`KPI-7`), chốt `Voice ID` & `K1`/`K2` cho bản dài |
 | Cần owner duyệt | Giữ quyền duyệt tại `HG-1`..`HG-3`, chốt `Voice ID`/cấu hình giọng qua **Voice Quality Gate** (không tự gen hàng loạt hay đổi giọng), nguồn/bản quyền ngoài phạm vi CC0 và việc đăng công khai |
 | Bước tiếp | Xem [`HANDOVER.md`](HANDOVER.md): Owner nghe duyệt Scratch A/B `ali-baba` (`Trọng Nhân` vs `Tung Anh`, `K1`/`K2`) + hoàn tất `02_SOURCE_DOSSIER.md`; đồng thời tiếp tục `Aladdin` theo [`EPIC-049C`](../../../Tasks/epics/EPIC-049_derisk-world-tales-vietnamese/incomplete/EPIC-049C_produce-and-measure.md) |
@@ -18,7 +18,7 @@
 Hồ sơ ngách là bản tóm tắt; số đo và nguồn ở [Research/Discover.md](Research/Discover.md) và [Sources.md](Sources.md).
 
 ## 1. Định vị, tâm lý, xã hội (DA-1, DA-2, DA-3)
-Khán giả là người lớn ([D-222](../../Decisions/D-222_amn16-adult-audience.md)). Góc đầu tiên SL-01: nguồn gốc và so sánh các bản, video dọc 1 đến 3 phút; truyện ngủ dài (SL-02) để sau. Xem [Discover §4](Research/Discover.md).
+Khán giả là người lớn ([D-222](../../Decisions/D-222_amn16-adult-audience.md)). Định hướng từ `2026-12-16` (`Owner directive`): **kể chuyện có chiều sâu (*Entertainment-first Storytelling*)**, không phải kênh kiến thức dùng truyện làm ví dụ — bản dài (`16:9`) kể trọn mạch truyện nhập vai và payoff nhân vật; bản ngắn (`9:16`, `60–90 s`) là **Story Narrative Trailer** trích một cung tình huống/cao trào dừng trước kết cục để dẫn sang bản dài (thay cho hướng short kiến thức nguồn gốc `Aladdin` trước đó; xem [Discover §4](Research/Discover.md)).
 ## 2. Hành vi trên nền tảng và thị trường (DA-4, DA-5)
 Chưa có số đo hành vi; chuyển De-risk. Số đo thị trường ở SRC-558. RPM Việt khoảng $0,136 mỗi 1.000 lượt xem (SRC-571). Xem [Discover §4](Research/Discover.md).
 ## 3. Nguồn và quyền (DA-6)

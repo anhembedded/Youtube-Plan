@@ -30,7 +30,7 @@ Chú thích: K3 chỉ nên dùng với lời thoại có trích dẫn từ ngu�
 ## 2. Định dạng và độ dài
 | Lựa chọn | Mô tả | Nguồn | Ghi chú |
 | :--- | :--- | :--- | :--- |
-| F1. Shorts dọc 9:16 | Khoảng 120 đến 150 giây; YouTube Shorts và Facebook Reels | [D-012](../../../Decisions/D-012_validate-niche-with-short-video-first.md); mục tiêu trong [brief Aladdin](../Videos/aladdin-hanna-diyab-2026/Pilot-Brief.md) | Mặc định cho cụm De-risk |
+| F1. Shorts dọc 9:16 | **Story Narrative Trailer (`60–90 s`, hướng mới):** trích 1 cung cao trào dẫn sang Long (`Ali Baba Cassim Trailer v3.0`) · *Lịch sử:* `120–150 s` (`Aladdin` `EPIC-049`) | `Ali Baba short/vi v3.0` | Trailer không spoil kết cục, gắn Related Video sang Long |
 | F2. Video dài ngang 16:9 | Khoảng 15 phút | Brief Ali Baba | Ngoài cụm Shorts; đo riêng, không trộn KPI |
 
 ## 3. Giọng đọc & Chế độ Diễn xuất (`Single Source` + Audio Tags)

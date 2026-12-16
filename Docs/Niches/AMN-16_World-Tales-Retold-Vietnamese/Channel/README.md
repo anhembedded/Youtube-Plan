@@ -14,7 +14,7 @@
 
 | Mã | Hạng mục | Tóm tắt cấu hình chuẩn | Tài liệu chi tiết |
 | :--- | :--- | :--- | :--- |
-| **CH-1** | **Khán giả & Định vị** | Khán giả người lớn tại Việt Nam (`Not Made for Kids` · [D-222](../../../Decisions/D-222_amn16-adult-audience.md)); mỗi video có bản ghi lý do khai nhãn (`R-48`). | [Editorial-and-Trust §1.1](Editorial-and-Trust.md#11-ch-1-đến-ch-5--định-vị-cá-tính-người-kể--văn-hóa-meme) |
+| **CH-1** | **Khán giả & Định vị** | **Kênh kể chuyện có chiều sâu** cho người lớn tại Việt Nam (`Not Made for Kids` · [D-222](../../../Decisions/D-222_amn16-adult-audience.md)), không phải kênh kiến thức; Long kể nhập vai, Short (`60–90 s`) là Story Trailer dẫn về Long. | [Editorial-and-Trust §1.1](Editorial-and-Trust.md#11-ch-1-đến-ch-5--định-vị-cá-tính-người-kể--văn-hóa-meme) |
 | **CH-2** | **Cá tính Người kể (*Narrator Personality*)** | Người bạn mê truyện có chính kiến, quan sát tinh tế, hài tình huống/*deadpan*/tương phản; tham khảo tinh thần gần gũi của *Vui Vẻ* / *Văn Vở*, không sao chép. | [Editorial-and-Trust §1.1](Editorial-and-Trust.md#11-ch-1-đến-ch-5--định-vị-cá-tính-người-kể--văn-hóa-meme) |
 | **CH-3** | **Meme & Văn hóa Gen Z Việt Nam** | Bắt buộc nghiên cứu thực tế theo ngữ cảnh & ngày tra cứu trước khi khóa kịch bản (`MF-nn`); báo cáo trung thực nếu nền tảng bị chặn; **0** quota meme cứng. | [Editorial-and-Trust §1.1](Editorial-and-Trust.md#11-ch-1-đến-ch-5--định-vị-cá-tính-người-kể--văn-hóa-meme) |
 | **CH-4** | **Ranh giới `[NO-HUMOR ZONE]` & Chứng cứ** | Tách bạch lời bình hiện đại khỏi dữ kiện nguồn gốc `[F/I/H/U]`; ngắt hài đột ngột trước cái chết, tang lễ, nô lệ. | [Editorial-and-Trust §1.1](Editorial-and-Trust.md#11-ch-1-đến-ch-5--định-vị-cá-tính-người-kể--văn-hóa-meme) |

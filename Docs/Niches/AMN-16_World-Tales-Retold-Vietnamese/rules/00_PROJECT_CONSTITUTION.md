@@ -11,7 +11,8 @@
 
 `AMN-16` kể lại các câu chuyện dân gian, cổ tích, thần thoại và hành trình nguồn gốc tác phẩm cho **khán giả người lớn tại Việt Nam** ([D-222](../../../Decisions/D-222_amn16-adult-audience.md)), theo tinh thần:
 
-> **Người kể có cá tính và khiếu hài hước riêng · Meme là công cụ kể chuyện · Giọng đọc là diễn xuất · Dữ kiện nguồn gốc tách bạch khỏi lời bình hiện đại.**
+> **`AMN-16` là kênh kể chuyện có chiều sâu (*Entertainment-first Storytelling*), KHÔNG phải kênh kiến thức dùng truyện làm ví dụ.**
+> **Người kể có cá tính và khiếu hài hước riêng · Kể trọn mạch truyện nhập vai · Meme phục vụ tình tiết · Khảo cứu chỉ dùng khi phục vụ payoff nhân vật hoặc đưa vào Show Notes/mô tả.**
 
 Mọi định hướng về hài hước, ngôn ngữ Gen Z Việt Nam và bình luận cá nhân **chỉ có hiệu lực trong phạm vi `AMN-16`**, không áp đặt lên `AMN-8`, `AMN-13`, `AMN-14` hay `AMN-15`.
 
