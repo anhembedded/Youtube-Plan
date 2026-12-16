@@ -26,7 +26,7 @@ Thay vì vẽ tất cả bằng các khung rời rạc không liên kết, mỗi
 | :--- | :--- | :--- |
 | **1. `COMIC_PAGE` (Đa ô · `Split` · `Inset` · `1→2→3`)** | Mở dần hoặc chia khung có chủ đích trên một không gian màn hình thống nhất (lưới `2×4` cấp các ô, sau đó `vidkit.comic` cắt & mở lần lượt `1 → 2 → 3` ô, `FX-06 Split`, `FX-05 Inset`). | Chuỗi nhân–quả (*setup → hành động → phản ứng*), đối chiếu giàu–nghèo, hai không gian xảy ra cùng lúc (ví dụ trong hang tối vs ngoài rừng). |
 | **2. `ACTING_SHEET` / `Master + Controlled Edit` (Tờ Diễn xuất Cùng Góc Máy)** | **Khóa cứng** góc máy, bối cảnh, trang phục và hướng sáng; chỉ đổi nét mặt, ánh mắt, vị trí tay/đạo cụ qua `2–4` ô (`2×2` hoặc một phần của tờ `2×4`). | Màn hài *deadpan*, ngập ngừng, thử sai liên tiếp (như Cassim thử hết các tên hạt trước cửa đá), phản ứng mắt/vai trước khoảng lặng — tạo cảm giác nhân vật đang diễn thật chứ không nhảy góc máy vô cớ. |
-| **3. `HERO_PLATE` + Lớp Môi trường `vidkit`** | Tranh đơn ở cỡ hiển thị lớn nhất kết hợp các lớp ánh sáng & khí quyển thời gian thực của `vidkit`: `ParticlesFactory` (bụi hang trong tia sáng, tro lửa, sương rừng), `EffectFactory` (`LightSweep` khe cửa mở, `Glow`, `Vignette` thắt tối), `comic-fx` tiết chế (`gloom`, `radial` nhẹ). | Hook mở đầu `0–3 s`, cảnh toàn rộng xác lập địa lý hoặc khoảnh khắc chuyển sang vùng tối `[NO-HUMOR ZONE]`. |
+| **3. `HERO_PLATE` + Hệ thống FX `vidkit` của ngách truyện (`AMN-15`)** | Do hình nguồn đều là **tranh tĩnh**, `AMN-16` **khuyến khích sử dụng trọn bộ FX dựng truyện của `AMN-15` trong `vidkit`** để tạo sức sống, lực va chạm và nhịp cảm xúc mà không cần vẽ thêm khung hay dùng *skeletal animation*: `comic-motion` (`breath`, `bob`, `slide_in`, `parallax`), `comic-panel` (`inset` scale/trượt, `diagonal_split` có `split_keys`, `panel_breaking`), `comic-fx` (`speed_lines`, `radial_focus_lines`, `gloom_lines`, `directional_lines`, `impact_burst`, `impact_frame`, `color_shift`, `deadpan_hold`), `comic-manpu` (`sweat` lúc lúng túng), `comic-sfx` (chữ nhấn tiết chế), `warp` (rung/uốn nhẹ lửa/khói/áo), `particles` (`dust`, `embers`, `rain`), `effect` (`glow`, `light-sweep`, `vignette`, `film-grain`, `chromatic-offset`) và `adjust`. | Xuyên suốt từ hook `0–3 s`, pha hài *deadpan*, chuyển cảnh cao trào tới vùng tâm lý `[NO-HUMOR ZONE]` để biến tranh tĩnh thành trải nghiệm điện ảnh sống động. |
 
 ---
 
@@ -41,8 +41,8 @@ Thay vì vẽ tất cả bằng các khung rời rạc không liên kết, mỗi
 
 ---
 
-## 4. Giới hạn Người lớn & Toàn vẹn Ngách (`AMN-16`)
+## 4. Khuyến khích Dùng FX Ngách Truyện & Giới hạn Người lớn (`AMN-16`)
 
-- Kế thừa phương pháp đạo diễn chuyển động từ `AMN-15`, **không** mang nét hoạt hình sáng rực hay icon trẻ con (*sparkle*, dấu chớp anime lộ liễu) vào tranh sơn dầu `AMN-16` (`D-222`, `D-226`).
-- Dùng `comic-fx` (`radial`, `gloom`) ở độ mờ thấp (`opacity 0.16–0.28`) để nâng tâm lý căng thẳng/tuyệt vọng; tuyệt đối không dùng hiệu ứng hài khi đã vào `[NO-HUMOR ZONE]`.
+- **Chủ trương khuyến khích (`Owner 2026-12-16`):** Vì toàn bộ nguyên liệu hình ảnh của `AMN-16` đều là **tranh tĩnh**, Owner **chủ động khuyến khích dùng hệ thống FX của ngách truyện `AMN-15`** ([`KEYS.md`](../../../../tools/vidkit/docs/fx/KEYS.md) § `comic-*`, `effect`, `particles`, `warp`, `adjust`) để thổi chuyển động, nhịp hài và sức nặng điện ảnh cho từng khung tranh.
+- **Điều tiết đúng tông người lớn (`D-222`, `D-226`):** Chọn bảng màu hiệu ứng trầm hợp sơn dầu (vàng đồng, xám khói, đỏ sẫm, than chì thay vì màu neon sặc sỡ trẻ em); dùng `comic-fx` (`radial_focus_lines`, `gloom_lines`, `directional_lines`, `impact_frame`, `impact_burst`, `color_shift`) ở mức độ vừa phải (`opacity ~0.18–0.35`, tắt hoặc giảm trong `[NO-HUMOR ZONE]` nếu mang sắc thái hài); `comic-manpu` (như `sweat`) và `comic-sfx` dùng đúng chỗ đắt giá và tránh trùng đè lên phụ đề.
 - Mọi khung AI đều giữ nhãn `"Minh họa do AI vẽ"` (`FX-19`) và khai `Altered content = Yes` khi xuất bản.
