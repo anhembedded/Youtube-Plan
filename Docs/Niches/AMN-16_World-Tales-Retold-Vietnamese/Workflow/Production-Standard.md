@@ -25,8 +25,11 @@ Phân tách rạch ròi ba lớp kiểm tra (chi tiết tại [`rules/01 §3`](.
    - `check_narration.py` (nhịp nghe & chiều dài câu);
    - `strip_voice_tags.py` & `check_voice_sync.py` (đồng bộ 1:1 `05_SCRIPT` ↔ `05b §4` sau khi bóc tag, `0` `BANNED_TAGS`, `0` SSML/thẻ cấm);
    - `check_docs.py` (liên kết, quy tắc tài liệu) & sàng STT (`scribe_v2`) trên mẫu audio thử để bắt lỗi đọc nhầm tag.
-2. **Phản biện độc lập 5 vai (`QG-7` · khác phiên viết):** Đối chiếu chứng cứ, cá tính người kể, meme hợp thời điểm vs. nhồi slang, `[NO-HUMOR ZONE]`, khớp hình và bản quyền.
-3. **Nghiệm thu nghệ thuật của Owner:** Nghe thử audio thật (`Voice Quality Gate` tại [`Channel/Voice-Acting-and-Sound-Direction.md §4`](../Channel/Voice-Acting-and-Sound-Direction.md#4-cổng-chất-lượng-giọng-đọc-voice-quality-gate--nghe-kiểm-thực-tế)) trước khi gen hàng loạt, kiểm khung hình phụ đề/tiêu đề và xem bản dựng cuối trước khi xuất bản.
+2. **Phản biện độc lập 5 vai (`QG-7` · khác phiên viết):** Đối chiếu chứng cứ, cá tính người kể, meme hợp thời điểm vs. nhồi slang, `[NO-HUMOR ZONE]`, *Setup–Reaction–Payoff*, chống *split-attention*, `10` tiêu chí Visual QA ảnh thật, khớp hình và bản quyền.
+3. **Nghiệm thu Kỹ thuật & Nghệ thuật của Owner (`Voice Quality Gate`, `Animatic-QC`, `QG-8`):**
+   - Nghe thử audio thật (`Voice Quality Gate` tại [`Channel/Voice-Acting-and-Sound-Direction.md §4`](../Channel/Voice-Acting-and-Sound-Direction.md#4-cổng-chất-lượng-giọng-đọc-voice-quality-gate--nghe-kiểm-thực-tế)) trước khi gen hàng loạt.
+   - Chấm `10` tiêu chí Visual QA cho mọi ô ảnh AI (`Channel/Visual-Storytelling-Direction.md §6`).
+   - Dựng animatic/MP4 bằng `vidkit` (`video-check`, `video-build --lint-only`, `video-frame --info`), soi contact sheet **`2 fps`** (`3 fps` vùng chuyển nhanh), chạy `video-sound` (`0` khoảng lặng ngoài ý đồ), đo **`-14.0 LUFS (±1.0) / ≤ -1.0 dBTP`**, khóa **SHA-256** bản xuất, và để **Owner kiểm `1×` trên điện thoại** trước khi ký xuất bản.
 
 ## 4. Hook mở đầu và chất kênh
 1. **Không để 2–3 giây đầu im lặng.** Câu hook nói ngay giây đầu: tình tiết đắt nhất hoặc nghịch lý ngay trong câu chuyện (ví dụ Ali Baba Long: *"Một người buôn dầu gõ cửa xin ngủ nhờ..."* / Short Cassim Trailer: *"Cả kho vàng ngay trước mắt, nhưng ông anh này lại không thể ra ngoài."* — **không** dùng hook kiến thức kiểu *"không có bản gốc"*).

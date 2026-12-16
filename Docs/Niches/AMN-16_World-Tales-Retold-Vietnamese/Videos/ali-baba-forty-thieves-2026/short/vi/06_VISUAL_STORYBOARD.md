@@ -71,12 +71,12 @@
 ### 3.1. Bảng Kiểm kê Phụ thuộc (`Dependency & Open Items Table`)
 | Hạng mục, mã Shot | Trạng thái | Chứng cứ, quyền và đường dẫn/spec | Phương án dự phòng hoặc trạng thái hình xem trước | Phụ trách, khi nào dùng dự phòng và minh chứng cần có |
 | :--- | :---: | :--- | :--- | :--- |
-| `2` tờ `2×4` + `1` `ACTING_SHEET` `2×2` (`VA-01..VA-20`) | Chờ Owner tạo | Spec đầy đủ tại [`Image-Prompts-Trailer-Motion-Comic.md`](Image-Prompts-Trailer-Motion-Comic.md); phân loại `[T8-ILLUSTRATIVE-RECONSTRUCTION]` (`D-226`) | Hiện dùng `18` khung `[Preview: Placeholder]` tại `short/vi/preview/S01..S18_preview.jpg` hiển thị rõ `Inset`, `Split`, `ACTING_SHEET` và safe zone `9:16` | **Owner** tạo `3` tờ ảnh & đặt vào `short/vi/sheets/`; không xuất bản nếu chưa thay khung thật |
+| `2` tờ `2×4` + `1` `ACTING_SHEET` `2×2` (`VA-01..VA-20`) | Chờ Owner tạo | Spec đầy đủ tại [`Image-Prompts-Trailer-Motion-Comic.md`](Image-Prompts-Trailer-Motion-Comic.md); phân loại `[T8-ILLUSTRATIVE-RECONSTRUCTION]` (`D-226`) | Hiện dùng `18` khung `[Preview: Placeholder]` tại `short/vi/preview/S01..S18_preview.jpg` hiển thị rõ `Inset`, `Split`, `ACTING_SHEET` và safe zone `9:16` | **Owner** tạo `3` tờ ảnh -> chấm đủ [`10` tiêu chí Visual QA](../../../../Channel/Visual-Storytelling-Direction.md#6-kiểm-duyệt-ảnh-ai-sau-khi-gen-10-tiêu-chí-visual-qa--kế-thừa-amn-15-zup-01-4) trước khi cắt vào `images/` |
 | Voiceover `T01..T22` (`05b_VOICE_PRODUCTION.md`) | Đã khóa giọng (`Owner 2026-12-16`) | **`Trọng Nhân - Warm & Deep Storyteller`** (`suTVCcP9E3x5q1uX2iMu`, `K1`, `eleven_v4`) · sẵn sàng gen `22` câu ngắn vào `short/vi/voice/` | Mốc thời lượng `~81 s` tạm tính theo tốc độ `194 tiếng/phút` của Trọng Nhân | Chạy `22` câu ngắn -> đo thời lượng thật để khóa timeline `VP-046_vi` |
 | Kho âm thanh `BGM-23`, `BGM-09`, `SFX-04/12/25/35/41/42/48` | Có sẵn | `100%` có tệp gốc tại `Docs/Resources/Audio/{BGM,SFX}/`, xác minh qua `check_stock.py` | Không cần dự phòng âm thanh ngoài | Dùng trực tiếp trong `VP-046_vi` |
 
 ### 3.2. Kiểm tra Đoạn Xem thử Chuyển động 60–90s (`Procedure 6`)
-- **Áp dụng:** `N/A — Bản Short 9:16` (toàn bộ `18` nhịp dài `~81 s`, sẽ dựng thử trên `VP-046_vi` bằng `vidkit` kiểm `Motion-Comic`, `Particles`, `LightSweep`, `Split`, `Acting Hold` và loa điện thoại khi có giọng & `3` tờ ảnh).
+- **Áp dụng:** `N/A — Bản Short 9:16` (toàn bộ `18` nhịp dài `~81 s`; khi có đủ WAV `Trọng Nhân` & `20` ô ảnh cắt qua `Visual QA 10 tiêu chí`, dựng `animatic`/MP4 trên `VP-046_vi` và kiểm đủ `video-check`, `video-build --lint-only`, contact sheet `2–3 fps`, `video-sound`, `-14.0 LUFS / ≤ -1.0 dBTP`, SHA-256 và nghe xem `1×` trên điện thoại theo [`Visual-Storytelling-Direction.md §7`](../../../../Channel/Visual-Storytelling-Direction.md#7-quy-trình-qc-chuyển-động-animatic--bản-dựng-cuối-kế-thừa-amn-15-animatic-qc--08_final_qc)).
 
 ---
 
@@ -92,4 +92,4 @@
 - [x] `[QG6-CRIT-7]`: Xuất đủ `18/18` khung `short/vi/preview/S01..S18_preview.jpg` và trang `06_VISUAL_STORYBOARD_review.html`.
 - [x] `[QG6-CRIT-8]`: Đáp ứng kết mở `S18` gợi sang bản dài qua `FX-21` *Related Video*.
 - [x] `[QG6-CRIT-9]`: `N/A — Short`.
-- [ ] `[QG6-CRIT-10]`: Còn chờ Owner duyệt trang HTML + chọn Voice + tạo `3` tờ ảnh trước khi khóa `QG-6 → QG-7 → 🔴 HG-2`.
+- [ ] `[QG6-CRIT-10]`: Đã khóa Voice `Trọng Nhân`; còn chờ Owner duyệt trang HTML + tạo `3` tờ ảnh + chấm `Visual QA 10 tiêu chí` & dựng animatic QC (`2–3 fps`, `video-sound`, `1×` điện thoại) trước khi khóa `QG-6 → QG-7 → 🔴 HG-2`.

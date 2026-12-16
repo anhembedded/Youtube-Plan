@@ -55,8 +55,9 @@ Trước khi Owner phê duyệt tạo toàn bộ bộ câu thoại (và trước
 
 ---
 
-## 4. Đạo diễn Cảnh truyện Chuyển động (`CH-8`), Phụ đề & Nhạc nền (`Production-Standard`)
+## 4. Đạo diễn Cảnh truyện Chuyển động (`CH-8`), Visual QA & QC Bản dựng (`Production-Standard`)
 
-- **Hình ảnh & Đạo diễn:** Áp dụng [`Channel/Visual-Storytelling-Direction.md`](../Channel/Visual-Storytelling-Direction.md) (kế thừa grammar từ `AMN-15` `pilot01-weekend-plans` trên chất sơn dầu người lớn `D-226`, `D-228`): **không** dựng slideshow tĩnh đơn điệu; phối hợp tờ ghép `2×4`, `ACTING_SHEET` (`2×2` cùng góc máy đổi biểu cảm/tay), `COMIC_PAGE` (`1→2→3` / `Split` / `Inset`), chú thích `"Minh họa do AI vẽ"` và khai `Altered content = Yes`.
-- **Chuyển động, lớp `vidkit` & khoảng lặng:** Phối chuyển động máy một chiều nhẹ với lớp môi trường (`Particles`, `LightSweep`, `Vignette`, `Gloom` tiết chế), `J/L-cut` chuyển không gian (`ENV`), `30 fps`, không giật/morph giả; khoảng lặng từng nhịp đặt ở `timeline.json` (`D-212`), không nướng khoảng lặng dài vào file WAV.
+- **Hình ảnh & Đạo diễn:** Áp dụng trọn bộ [`Channel/Visual-Storytelling-Direction.md`](../Channel/Visual-Storytelling-Direction.md) (kế thừa từ `AMN-15` `pilot01-weekend-plans` & `ZUP-01 §4` trên chất sơn dầu người lớn `D-226`, `D-228`): **không** dựng slideshow tĩnh đơn điệu; rà `10` phương diện đạo diễn, phối hợp `2×4`, `ACTING_SHEET` (`2×2`), `COMIC_PAGE` (`1→2→3` / `Split` / `Inset`), chú thích `"Minh họa do AI vẽ"` và khai `Altered content = Yes`.
+- **Chuyển động, hệ FX `AMN-15` & khoảng lặng:** Chủ động tận dụng trọn bộ FX dựng truyện của `AMN-15` trong `vidkit` cho tranh tĩnh (`comic-motion`, `comic-panel` `split_keys`/`inset`, `comic-fx`, `comic-manpu`, `comic-sfx`, `warp`, `particles`, `effect`, `adjust`), `J/L-cut` chuyển `ENV`, chống *split-attention* trên câu đinh; `30 fps`; khoảng lặng đặt ở `timeline.json` (`D-212`).
+- **Visual QA & Motion QC (`§6–§7`):** Mọi ảnh AI qua `10` tiêu chí Visual QA trước khi vào dựng; bản dựng kiểm `video-check` + `--lint-only`, contact sheet `2 fps`, `video-sound` (`0` lặng ngoài ý đồ), `-14.0 LUFS / ≤ -1.0 dBTP`, SHA-256 và duyệt `1×` trên điện thoại.
 - **Phụ đề & Màn cuối:** Theo [`Style-Menu.md`](../Workflow/Style-Menu.md) (`P1` chữ trơn cho `K1` hoặc `P2` phân màu không hộp nền đen cho `K2`); màn cuối ghi công & nguồn thật theo [`Production-Standard §8`](../Workflow/Production-Standard.md#8-ghi-công-và-nguồn-ở-màn-cuối-mọi-video-amn-16).

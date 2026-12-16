@@ -46,3 +46,42 @@ Thay vì vẽ tất cả bằng các khung rời rạc không liên kết, mỗi
 - **Chủ trương khuyến khích (`Owner 2026-12-16`):** Vì toàn bộ nguyên liệu hình ảnh của `AMN-16` đều là **tranh tĩnh**, Owner **chủ động khuyến khích dùng hệ thống FX của ngách truyện `AMN-15`** ([`KEYS.md`](../../../../tools/vidkit/docs/fx/KEYS.md) § `comic-*`, `effect`, `particles`, `warp`, `adjust`) để thổi chuyển động, nhịp hài và sức nặng điện ảnh cho từng khung tranh.
 - **Điều tiết đúng tông người lớn (`D-222`, `D-226`):** Chọn bảng màu hiệu ứng trầm hợp sơn dầu (vàng đồng, xám khói, đỏ sẫm, than chì thay vì màu neon sặc sỡ trẻ em); dùng `comic-fx` (`radial_focus_lines`, `gloom_lines`, `directional_lines`, `impact_frame`, `impact_burst`, `color_shift`) ở mức độ vừa phải (`opacity ~0.18–0.35`, tắt hoặc giảm trong `[NO-HUMOR ZONE]` nếu mang sắc thái hài); `comic-manpu` (như `sweat`) và `comic-sfx` dùng đúng chỗ đắt giá và tránh trùng đè lên phụ đề.
 - Mọi khung AI đều giữ nhãn `"Minh họa do AI vẽ"` (`FX-19`) và khai `Altered content = Yes` khi xuất bản.
+
+---
+
+## 5. Mười Phương diện Đạo diễn Cut & Chống Split-Attention (Kế thừa `AMN-15 CH-7`)
+
+1. **Mười phương diện rà soát cho từng cut hoặc chuyển đoạn:**
+   (1) Artwork & diễn xuất nhân vật; (2) Camera & bố cục; (3) Chuyển động môi trường; (4) Ánh sáng điện ảnh; (5) `comic-fx` / `comic-motion`; (6) Sound design & Foley đúng vật liệu; (7) Nhạc nền & khoảng im (`deadpan_hold`); (8) Chuyển cảnh (`J/L-cut`, *match-on-action*, *graphic match*, *eyeline reveal*, *foreground occlusion*, *page wipe*); (9) Nhịp mở–đóng panel; (10) Typography biên tập.
+2. **Chống `Split-Attention` & Bảo vệ Câu Đinh:** Không xả đồng thời *impact_burst*, *comic-sfx* lớn và chuyển bố cục gắt ngay trên âm tiết của câu mật khẩu, câu đinh hoặc tên riêng lạ (`"Vừng ơi, mở ra!"`, `"Lúa mạch ơi, mở ra!"`, `Cogia Houssain`, `Hanna Diyab`). Khi đặt `deadpan_hold`, khóa ít nhất `0,8–1,0 s` im lặng trước khi buông câu *punchline*.
+3. **Khóa địa lý & nhịp tốc độ chuẩn (`30 fps`):** Trước khi viết prompt tạo ảnh, xác định sẵn vị trí cửa, trục nhìn, hướng sáng để tránh lật trục. Mốc khởi điểm nhịp dựng: bật phản ứng `4–8 frame`; mở ô panel `8–16 frame`; chuyển đoạn/che khuất `15–30 frame`. Mọi chuyển động đều có `attack → travel → settle`.
+
+---
+
+## 6. Kiểm duyệt Ảnh AI Sau Khi Gen (`10` Tiêu chí Visual QA — Kế thừa `AMN-15 ZUP-01 §4`)
+
+Trước khi cắt bất kỳ tờ `2×4` hay `ACTING_SHEET` `2×2` nào đưa vào `images/`, bắt buộc chấm đạt đủ `10` tiêu chí sau ở cỡ xem thực tế trên điện thoại:
+
+1. **Nhất quán tạo hình & trang phục:** Cassim, Ali Baba, Morgiana, Thủ lĩnh cướp giữ đúng áo choàng, màu vải, khăn/mũ giữa mọi tờ?
+2. **Diễn xuất kể được tình huống:** Biểu cảm mắt, đầu, vai và vị trí tay ở từng ô `ACTING_SHEET` (`VA-12..15`) có thực sự phân tách rõ từng trạng thái (*tự tin → khựng đơ → loay hoay → xụi lơ*) không?
+3. **Chất liệu sơn dầu người lớn (`D-226`):** Da lì tự nhiên, thấy nét cọ dầu, phân biệt được vải thô/lụa/đá/kim loại; **không** bóng nhựa CGI, **không** cam gắt, **không** nét hoạt hình thiếu nhi.
+4. **Đủ pixel sau cắt bỏ gutter:** Đo pixel từng ô sau khi cắt; kiểm độ nét của mắt và tay ở độ phân giải đích (`1080×1920` Short / `1920×1080` Long), không chấp nhận phóng mờ bể nét.
+5. **Khớp trục tuyệt đối cho `Master-swap` & `ACTING_SHEET`:** Trên các ô khóa máy (`VA-01→03`, `VA-08→09`, `VA-12..15`), nền đá, đường chân trời và hướng sáng phải đứng yên đồng trục.
+6. **Ánh sáng theo kịch bản:** Kho báu giữ tương phản vàng–đá; `[NO-HUMOR ZONE]` tối sâu và lạnh dần đúng tâm lý.
+7. **Không lỗi giải phẫu / chữ AI rác:** Không thừa ngón tay, không cận mặt trực diện biến dạng, không chữ/watermark/logo hiện đại lọt trong tranh.
+8. **An toàn bố cục (`Safe Zone`):** Chủ thể chính nằm gọn giữa (`55%` trung tâm ở `9:16`), chừa thoáng `15%` trên & `26%` dưới cho chữ `vidkit` và phụ đề `P1`.
+9. **Sạch mép khi chia `Split` & `Inset`:** Viền và đường chia giữ sạch, không hở viền trống hoặc lỡ cắt cụt đầu/tay nhân vật khi animate `diagonal_split`.
+10. **Không tận dụng ảnh lỗi:** Ô nào lệch tạo hình hoặc sai diễn xuất thì gen lại/sửa đích danh, không recolor qua loa đưa vào dựng.
+
+---
+
+## 7. Quy trình QC Chuyển động, Animatic & Bản dựng Cuối (Kế thừa `AMN-15 ANIMATIC-QC` & `08_FINAL_QC`)
+
+1. **Dựng Animatic kiểm nhịp trước bản cuối (`Animatic-First`):** Khi có WAV thật và ảnh cắt thật, dựng trước bản animatic/draft MP4 bằng `vidkit` qua đủ lệnh cổng: `video-check` → `video-build --lint-only` (`0` cảnh báo `LINT-SUBJECT` / `LINT-SAFE-AREA` / `SplitAttention`) → `video-timeline` → `video-frame --info`.
+2. **Soi từng khung hình ở `2–3 fps` (`Frame-Level Audit`):**
+   - Xuất contact sheet **`2 fps`** toàn video (và `3 fps` tại các nhịp chuyển nhanh: `inset`, `split_keys`, `acting swap`) để soi bằng mắt: đảm bảo `0` frame chớp đen/trắng, `0` nền hở mép, `0` chữ/SFX đè mặt nhân vật.
+   - Giải mã kiểm `100%` số frame của MP4 xuất bản (`0` dropped frame), lưu **SHA-256 rút gọn**, thời lượng và tổng số frame thực đo vào `08_FINAL_QC.md`.
+3. **Kiểm âm định lượng (`video-sound` & `LUFS / dBTP`):**
+   - Chạy kiểm `video-sound` xác nhận **`0` khoảng lặng ngoài ý muốn** (chỉ giữ đúng các khoảng `deadpan_hold` / thở đã thiết kế).
+   - Đo file xuất bản cuối đạt **`-14.0 LUFS (±1.0 LUFS)`**, đỉnh thực **`≤ -1.0 dBTP`**, `clipping = none`.
+4. **Kiểm `1×` trên điện thoại (`🔴 HG-3`):** Xem liền một lượt ở tốc độ thật trên điện thoại (loa ngoài) để xác nhận độ nét ảnh cắt, cỡ chữ/phụ đề, độ rõ lời thoại dưới Foley/nhạc và sự liền mạch cảm xúc trước khi ký duyệt xuất bản.

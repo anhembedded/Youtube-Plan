@@ -6,7 +6,7 @@
 
 ---
 
-## 1. Bảy Nguyên tắc Biên tập (`[ED-PRIN-01]` đến `[ED-PRIN-07]`)
+## 1. Tám Nguyên tắc Biên tập & Đạo diễn (`[ED-PRIN-01]` đến `[ED-PRIN-08]`)
 
 | Mã | Nguyên tắc | Yêu cầu thực thi | Hành vi bị cấm |
 | :--- | :--- | :--- | :--- |
@@ -17,6 +17,7 @@
 | `[ED-PRIN-05]` | **Tình tiết & Ngôn ngữ Khẩu ngữ (`[RULE-05-ORAL-SYNTAX]`)** | Mạch dẫn nối liên tục bằng ngữ nghĩa, câu hỏi tò mò, đối lập và hồi đáp; câu chữ bản thân đã tự diễn được (ngập ngừng, phản ứng khẽ, *deadpan*) trước khi gắn Audio Tags; giữ thì hiện tại khi đặt người xem vào khoảnh khắc truyện (`Production-Standard §2.2`). | Cấm văn phong dịch sách, công thức *"hiện hình → chốt slang"* lặp máy móc, hoặc dựa hoàn toàn vào tag để cứu câu viết phẳng. |
 | `[ED-PRIN-06]` | **Van Điều tiết Bi kịch (`[NO-HUMOR ZONE]`)** | Ngắt chất đùa rõ rệt trước các đoạn tử vong, tang lễ, áp bức hoặc nô lệ; nhường chỗ cho tông lắng, rõ, tôn trọng; không đặt tag hài ở vùng nghiêm. | Cấm chuyển tông đột ngột từ đùa cợt sang thương tâm trong cùng một hơi câu chưa có khoảng thở. |
 | `[ED-PRIN-07]` | **Kể chuyện có chiều sâu, không biến thành bài giảng** | Dữ kiện nguồn gốc/ghi công chỉ xuất hiện thật ngắn khi làm sâu payoff nhân vật (`T168–169` ở Ali Baba) hoặc chuyển xuống **Show Notes / mô tả** (`§2d`), giữ mức độ chắc chắn trung thực (`[F/I/H/U]`). Bản Short `9:16` là **Story Narrative Trailer (`60–90 s`)** gợi tò mò dẫn sang bản dài. | Cấm mở lời hứa "lật hồ sơ khảo cứu" rồi biến đoạn kết thành bài giảng lịch sử văn bản, hoặc làm Short dạng tóm tắt kiến thức/bật mí hết kết cục (`Spoiler`). |
+| `[ED-PRIN-08]` | **Đạo diễn Cảnh truyện & Bảo vệ *Setup–Reaction–Payoff* (`CH-8`, kế thừa `AMN-15`)** | Đặt *setup*, *reaction*, *acting hold* và *payoff* ở những khung hình đọc được ngay trên điện thoại; phối `ACTING_SHEET`, `Split`/`Inset`, hệ FX của `AMN-15` và `J/L-cut` âm thanh phục vụ diễn biến tâm lý; bảo vệ câu đinh khỏi *split-attention*. | Cấm dựng kiểu slideshow `1 câu = 1 tranh tĩnh zoom`, lạm dụng FX che lời thoại hoặc bỏ qua Visual QA ảnh thật. |
 
 ---
 
@@ -32,9 +33,9 @@ Không tạo quy trình song song ngoài [Hệ thống 3 Quy trình × 8 Tầng]
 | **Tầng 3** | `[format]/03_DIRECTOR_BLUEPRINT.md` (`QG-3 / 🔴 HG-1`) | Chọn gói kiểu kể từ [`Style-Menu.md`](../Workflow/Style-Menu.md) (`K1` vs `K2`, `G1..G3`, `N1..N2`), định vị mức độ hài và đánh dấu vùng `[NO-HUMOR ZONE]`, khóa Packaging (`PACKAGING-LOCKED`), Silence Map. **Owner duyệt `HG-1`.** |
 | **Tầng 4** | `[format]/04_STORY_ARCHITECTURE.md` (`QG-4`) | Thiết kế Sequence Map & Beat Sheet 8 cột: đặt các điểm gài *setup/payoff*, vị trí *running joke* và nhịp chuyển hài → nghiêm theo cửa sổ beat (**chưa viết lời thoại hay gắn Audio Tags**). |
 | **Tầng 5** | `[format]/[lang]/05_SCRIPT.md` & `05b_VOICE_PRODUCTION.md` (`QG-5`) | **Pass A** (cấu trúc & chứng cứ `[F/I/H/U]`) → **Pass B** (**Narrator Personality Pass** + **Meme & Cultural Relevance Pass** cập nhật tính thời điểm trước khóa script) → **Pass C** (Cold Read + Expressive Read 8 chiều nghệ thuật + `AA-01..24`). Lập **`05b` 1 luồng section/subsection có sẵn Audio Tags** (`Voice Acting & Audio Tag Pass`, `D-212`), chạy validator kỹ thuật (`strip_voice_tags.py`, `check_voice_sync.py`) rồi gen **Scratch A/B** để vượt **Voice Quality Gate** và xin **Owner duyệt giọng**. |
-| **Tầng 6** | `06_VISUAL_STORYBOARD.md` & `06b_AUDIO_DESIGN.md` (`QG-6`) | **Đạo diễn cảnh truyện trước khi vẽ (`Channel/Visual-Storytelling-Direction.md`, kế thừa grammar `AMN-15` `pilot01`):** không dựng slideshow `1 ảnh tĩnh = 1 cảnh`; phối hợp `HERO_PLATE`, `ACTING_SHEET` (khóa góc máy đổi diễn xuất), `COMIC_PAGE` (`1→2→3` / `Split` / `Inset`), lớp môi trường/ánh sáng `vidkit` (`Particles`, `LightSweep`, `Vignette`, `Gloom`), `J/L-cut` chuyển `ENV`, khoảng `Hold` đọc biểu cảm và tách khoảng lặng `video-retime` ngoài file WAV. |
-| **Tầng 7** | `[format]/07_REVIEW_REPORT.md` (`QG-7 → 🔴 HG-2`) | **Hội đồng phản biện 5 vai độc lập** kiểm lỗi 6 trường: đối chiếu chứng cứ, đánh giá cá tính người kể, lọc lỗi nhồi slang thiếu tình huống, kiểm tính đồng bộ `05` ↔ `05b §4` (khi bóc tag), phân định rõ hạng mục kiểm bằng file âm thanh sẵn có vs. `chờ giọng`/`chờ dựng`. **Owner ký `HG-2`.** |
-| **Tầng 8** | `08_FINAL_QC.md` & `Publish-Pack.md` (`QG-8 → 🔴 HG-3`) | Gen trọn bộ câu thoại theo `Voice ID` đã khóa của Owner, chạy `Voice Quality Gate` đủ 100% file, dựng `vidkit` với thời gian thực đo, kiểm khung chữ/phụ đề, khai `Altered content` & `Not Made for Kids`, **Owner kiểm điện thoại và ký `HG-3`**. |
+| **Tầng 6** | `06_VISUAL_STORYBOARD.md` & `06b_AUDIO_DESIGN.md` (`QG-6`) | **Đạo diễn cảnh truyện & Visual QA (`Channel/Visual-Storytelling-Direction.md`, kế thừa trọn bộ `AMN-15`):** không dựng slideshow tĩnh; rà `10` phương diện đạo diễn, phối `HERO_PLATE`, `ACTING_SHEET`, `COMIC_PAGE` (`1→2→3`/`Split`/`Inset`), trọn bộ FX `AMN-15` trong `vidkit`, `J/L-cut` chuyển `ENV`, chống *split-attention*; chấm đủ `10` tiêu chí Visual QA khi nhận ảnh AI thật và xuất `animatic` kiểm nhịp nếu đã có voice. |
+| **Tầng 7** | `[format]/07_REVIEW_REPORT.md` (`QG-7 → 🔴 HG-2`) | **Hội đồng phản biện 5 vai độc lập** kiểm lỗi 6 trường: đối chiếu chứng cứ, cá tính người kể, meme hợp cảnh, `[NO-HUMOR ZONE]`, đồng bộ `05` ↔ `05b §4` (khi bóc tag), đánh giá đạo diễn *Setup–Reaction–Payoff* / chống *split-attention* / Visual QA `10` tiêu chí, và phân định rõ hạng mục kiểm thực tế vs `chờ giọng`/`chờ ảnh`/`chờ dựng`. **Owner ký `HG-2`.** |
+| **Tầng 8** | `08_FINAL_QC.md` & `Publish-Pack.md` (`QG-8 → 🔴 HG-3`) | Gen trọn bộ câu thoại theo `Voice ID` đã khóa, chạy `Voice Quality Gate` đủ 100%, chấm `10` tiêu chí Visual QA ảnh cắt, chạy `video-check` & `video-build --lint-only` (`0` lỗi/cảnh báo), kiểm contact sheet `2 fps` (và `3 fps` chỗ cắt nhanh), đo `video-sound` (`0` khoảng lặng ngoài ý đồ) + `-14.0 LUFS / ≤ -1.0 dBTP`, lưu SHA-256 + số frame giải mã, khai `Altered content` & `Not Made for Kids`, **Owner kiểm `1×` trên điện thoại và ký `HG-3`**. |
 
 ---
 
