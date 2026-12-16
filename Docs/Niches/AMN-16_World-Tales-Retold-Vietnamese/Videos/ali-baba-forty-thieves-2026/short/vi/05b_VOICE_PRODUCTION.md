@@ -6,7 +6,7 @@
 - **Ngôn ngữ:** Tiếng Việt
 - **Ngách:** AMN-16_World-Tales-Retold-Vietnamese
 - **Ngày lập:** 2026-12-16
-- **Trạng thái:** 🟡 Draft — Story Trailer v3.0, chờ Owner nghe/duyệt
+- **Trạng thái:** 🟡 Draft — Story Trailer v3.0, đã có 22 WAV, chờ Owner nghe/duyệt
 - **Phiên bản kịch bản đối chiếu:** 05_SCRIPT.md v3.0; T01..T22, 1:1 sau strip.
 
 **Lịch sử & quyết định Owner 16/12/2026:** Owner chọn chuyển hướng Short chủ lực của `AMN-16` từ dạng kiến thức (`Aladdin – Hanna Diyab`) sang **Story Narrative Trailer** cho *Ali Baba* (`ali-baba-forty-thieves-2026/short/vi/`). Toàn bộ thư mục `aladdin-hanna-diyab-2026` (`v1.0`/`v2.1`) được giữ nguyên làm lịch sử, không bị ghi đè. ID `T01..T22` của bản này thuộc trailer mới, không tái sử dụng tự động WAV/asset cũ.
@@ -20,7 +20,7 @@
 | :--- | :--- | :--- |
 | Voice / K1 | **Đã khóa (Owner 2026-12-16):** `Trọng Nhân - Warm & Deep Storyteller` (`suTVCcP9E3x5q1uX2iMu`) · `K1` một người kể, biến tấu nhẹ Cassim (`T08`, `T12`). | Không tự đổi sang giọng khác (`Tung Anh` giữ làm ghi nhận tham chiếu cũ). |
 | Model | eleven_v4, language_code=vi, Request Stitching trong beat; stability=0.42, similarity_boost=0.78, theo Long nếu được duyệt. | Không ép speed; nếu dùng local/fallback không tương thích tag, strip §4 tự động. Không phát sinh stream thứ hai. |
-| Tốc độ | Mốc scratch Long Rev 2.3: 194,0 tiếng/phút → 237 tiếng ≈ 73.3s raw + 8s dựng = 81.3s (dự kiến). | Chưa thu Short. Khóa 60–90s sau nghe thật. |
+| Tốc độ | Mốc scratch Long Rev 2.3: 194,0 tiếng/phút → 237 tiếng ≈ 73.3s raw + 8s dựng = 81.3s (dự kiến). | Đã đo trên 22 WAV ở §5a. Đo mục tiêu 60–90 s trên bản dựng. |
 | Audio Tags | 14/22 ID; chỉ dùng whitelist 15 tag đã được Long kiểm thử; 0 tag ngoài allowlist trong payload. | Không gắn tag vào mọi câu; không coi lịch sử STT là PASS bản mới. |
 | Phụ đề / nhạc | Voice rõ; phụ đề trơn trong safe zone 9:16. Foley thưa và nhạc nền nếu có được duyệt theo Long, giảm nền ở câu đùa/đỉnh suspense. | Không sử dụng clip/audio meme, laugh track, nhạc nền phủ lời. |
 
@@ -227,7 +227,39 @@ Còn Cassim vẫn đang đứng sau cánh cửa ấy.
 | Hạng mục | Kết quả |
 | :--- | :--- |
 | Đồng bộ | Đã chạy `check_voice_sync.py` (`OK · [SINGLE_STREAM] §3b=0, §4=22, §4b=0, tagged=14 (63.6%), script_diff_count=0`) và `strip_voice_tags.py --markdown --check` (`0` tag cấm/ngoài allowlist); `7` beat, `2` thoại. |
-| Thời lượng | 237 đơn vị lời, ngoại suy 81.3s với tốc độ 194 tiếng/phút; chưa đo. |
-| Take | Bản trailer mới hoàn toàn, tạo và nghe từng beat sau Owner chốt voice; không ghi đè take Aladdin / Long. |
+| Thời lượng | 73,76 s lời đọc. Bản ghép kiểm giọng 79,46 s. Xem §5a. |
+| Take | Đủ 22 WAV cho trailer. Mỗi tệp ứng với một ID ở §4. |
 | Nghe QC | Hook 0–3s; nghe nụ cười trong giọng T06/T11; punchline T12–16; T17 hạ tông; silent gap T20/21; không đọc tag thành chữ. |
-| Quyết định | Chưa PASS; chốt voice cùng Long, đo 60–90s, mix, kiểm mobile; thêm related video thực tế khi xuất bản. |
+| Quyết định | Chờ Owner nghe take đã tạo. Đo 60–90 s trên bản dựng, mix, kiểm điện thoại và bổ sung video liên quan khi xuất bản. |
+
+### 5a. Đo WAV và đối chiếu Scribe
+
+- **Fact · Đo trên các WAV bên dưới (2026-12-16).** Eleven v4, K1, tiếng Việt, stability 0,42 và similarity_boost 0,78. Request Stitching dùng câu liền kề trong cùng beat. Nguồn MP3 44,1 kHz/192 kbps chuyển thành WAV PCM 16-bit, mono, 44,1 kHz. Tổng 22 tệp là **73,76 s**. Đỉnh mẫu của bản nghe thử là **−2,2 dBFS**. T01 vượt −42 dBFS ở **0,088 s** trong tệp WAV.
+- **Fact · Scribe v2 (2026-12-16).** Bản nghe kiểm **79,46 s** ghép 22 WAV, nghỉ 0,20 s giữa các câu trong beat và 0,45 s giữa các beat. Sau khi bỏ dấu câu, phân biệt hoa thường và tag ở văn bản nguồn, 20/22 câu trùng nguyên lời. T04/T22 trùng khi chuẩn hóa cách viết Alibaba thành Ali Baba. Scribe ghi nhận 0 tag bị đọc thành chữ.
+- **Assumption · Thời lượng dựng.** Với khoảng 8 s cho nhịp nghỉ và màn cuối theo §3, dự kiến **81,76 s**. Đo trên bản dựng có hình, tiếng động và màn cuối.
+- **Open question · Owner nghe ở 1×.** Xác nhận phát âm Cassim, Ali Baba và server, nhịp gây cười T12–T16, điểm hạ giọng sau T16 và khoảng nghỉ T20–T21.
+
+| Câu | Tệp WAV | Giây | Đối chiếu Scribe |
+| :--- | :--- | ---: | :--- |
+| T01 | [T01_narrator_b01.wav](voice/T01_narrator_b01.wav) | 3,68 | Khớp |
+| T02 | [T02_narrator_b01.wav](voice/T02_narrator_b01.wav) | 2,80 | Khớp |
+| T03 | [T03_narrator_b01.wav](voice/T03_narrator_b01.wav) | 2,64 | Khớp |
+| T04 | [T04_narrator_b02.wav](voice/T04_narrator_b02.wav) | 2,88 | Scribe ghi liền Alibaba |
+| T05 | [T05_narrator_b02.wav](voice/T05_narrator_b02.wav) | 5,76 | Khớp |
+| T06 | [T06_narrator_b02.wav](voice/T06_narrator_b02.wav) | 3,20 | Khớp |
+| T07 | [T07_narrator_b03.wav](voice/T07_narrator_b03.wav) | 3,84 | Khớp |
+| T08 | [T08_thoai_b03.wav](voice/T08_thoai_b03.wav) | 1,52 | Khớp |
+| T09 | [T09_narrator_b03.wav](voice/T09_narrator_b03.wav) | 4,32 | Khớp |
+| T10 | [T10_narrator_b04.wav](voice/T10_narrator_b04.wav) | 6,16 | Khớp |
+| T11 | [T11_narrator_b04.wav](voice/T11_narrator_b04.wav) | 3,04 | Khớp |
+| T12 | [T12_thoai_b04.wav](voice/T12_thoai_b04.wav) | 1,92 | Khớp |
+| T13 | [T13_narrator_b05.wav](voice/T13_narrator_b05.wav) | 1,12 | Khớp |
+| T14 | [T14_narrator_b05.wav](voice/T14_narrator_b05.wav) | 4,32 | Khớp |
+| T15 | [T15_narrator_b05.wav](voice/T15_narrator_b05.wav) | 3,68 | Khớp |
+| T16 | [T16_narrator_b05.wav](voice/T16_narrator_b05.wav) | 3,52 | Khớp |
+| T17 | [T17_narrator_b06.wav](voice/T17_narrator_b06.wav) | 2,64 | Khớp |
+| T18 | [T18_narrator_b06.wav](voice/T18_narrator_b06.wav) | 3,52 | Khớp |
+| T19 | [T19_narrator_b06.wav](voice/T19_narrator_b06.wav) | 3,20 | Khớp |
+| T20 | [T20_narrator_b06.wav](voice/T20_narrator_b06.wav) | 1,84 | Khớp |
+| T21 | [T21_narrator_b07.wav](voice/T21_narrator_b07.wav) | 2,80 | Khớp |
+| T22 | [T22_narrator_b07.wav](voice/T22_narrator_b07.wav) | 5,36 | Scribe ghi liền Alibaba |
