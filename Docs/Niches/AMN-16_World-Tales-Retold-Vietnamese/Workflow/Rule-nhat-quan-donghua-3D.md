@@ -1,0 +1,73 @@
+# RULE NHẤT QUÁN DONGHUA 3D — CHỐNG THAY ĐỔI KHUÔN MẶT, NHÂN VẬT VÀ CẢNH
+
+> Áp dụng cho mọi cảnh donghua 3D / nhân vật kiểu người thật của AMN-16.
+> Chuẩn đã duyệt: bản ghép 5 cảnh Ali Baba (cửa hang mở → vào hang → xúc vàng → dắt lừa ra, cửa khép → đường núi về làng), cắt khựng đầu, hòa cảnh mượt.
+> Nguyên tắc: **một nhân vật = một khuôn mặt, một bộ trang phục, một bộ phụ kiện xuyên tập/loạt. Một địa điểm = một bố cục, một bảng màu, một hướng sáng. Lệch là làm lại cảnh, không vá bằng phụ đề.**
+
+## 1. Thẻ nhân vật cố định (bắt buộc trước khi tạo cảnh đầu tiên)
+
+Mỗi nhân vật có một thẻ ghi trong hồ sơ tập, dùng nguyên văn cho mọi cảnh:
+
+| Trường | Phải chốt |
+|---|---|
+| Khuôn mặt | Hình dáng mặt, mắt/mày/mũi/môi, tuổi biểu kiến, màu da, dấu đặc biệt (nốt ruồi, sẹo) |
+| Tóc/râu | Kiểu, độ dài, màu, ngôi tóc, độ rậm râu; không tự mọc/mất râu giữa cảnh |
+| Thể hình | Chiều cao tương đối, dáng người, độ tuổi cơ thể |
+| Trang phục | Áo/quần/giày: kiểu, màu, chất liệu, hoa văn; lớp áo trong/ngoài; tình trạng (sạch/bẩn/rách) theo mốc truyện |
+| Phụ kiện | Thắt lưng, dây thừng chéo ngực, khăn, nhẫn, đèn, vũ khí, túi… vị trí đeo cố định, tay nào cầm |
+| Màu nhận diện | 2–3 màu chủ đạo của nhân vật, không đổi tông giữa cảnh |
+| Biểu cảm gốc | Gương mặt trung tính chuẩn để đối chiếu; biểu cảm cảnh chỉ biến đổi cơ mặt, không đổi cấu trúc mặt |
+
+Ví dụ đã duyệt — Ali Baba: áo be, gi-lê nâu, dây thừng chéo ngực, tóc đen, râu ngắn; giữ nguyên ở cả 5 cảnh ghép.
+
+**Cấm:** đổi diễn viên/khuôn mặt, trẻ/già đi, đổi màu tóc/râu, đổi trang phục không có lý do trong truyện, thêm/mất phụ kiện, nhân vật phụ biến thành bản sao khuôn mặt nhân vật chính (chống trùng mặt — anti-duplication), thêm ngón tay/chi thừa, mặt méo khi quay đầu.
+
+## 2. Bảng tham chiếu (reference sheet)
+
+- Trước sản xuất: tạo bảng tham chiếu mỗi nhân vật chính — mặt chính diện, 3/4, nghiêng, toàn thân trước/sau, cận trang phục/phụ kiện.
+- Bảng tham chiếu bối cảnh chính: toàn cảnh, các góc máy sẽ dùng, đạo cụ cố định.
+- Mọi prompt/tạo cảnh phải đính kèm hoặc trích nguyên văn thẻ nhân vật + tham chiếu tương ứng; không viết lại mô tả bằng lời khác (dễ trôi mặt).
+- Bảng tham chiếu đã duyệt là chuẩn duy nhất; muốn đổi tạo hình phải chủ kênh duyệt lại và tạo lại các cảnh đã làm.
+
+## 3. Bối cảnh, đạo cụ, ánh sáng
+
+- Mỗi địa điểm chốt: kiến trúc/bố cục, vị trí cửa/sổ/đạo cụ lớn, vật liệu, bảng màu, thời điểm trong ngày, hướng và màu ánh sáng, thời tiết.
+- Đạo cụ kể chuyện (đèn, nhẫn, bao vàng, lừa chở củi…) chốt hình dáng, kích thước tương đối, màu, vị trí xuất hiện; số lượng không tự tăng/giảm (ví dụ: ba con lừa ở mọi cảnh có lừa).
+- Cảnh nối tiếp cùng địa điểm/thời gian: giữ nguyên bố cục, ánh sáng, vị trí đạo cụ và trang phục; chỉ hành động thay đổi.
+- Đổi địa điểm/thời gian phải có nhịp chuyển cảnh rõ; không nhảy sáng–tối, nắng–mưa trong cùng một hành động.
+
+## 4. Chuyển động và ghép cảnh
+
+- Mỗi cảnh một hành động chính rõ: bắt đầu → diễn → kết thúc ở tư thế nối được sang cảnh sau.
+- **Cắt khựng đầu:** kiểm tra 0,8–2 giây đầu mỗi clip tạo ra; đoạn đứng hình/giật/mặt biến dạng phải cắt bỏ trước khi ghép (chuẩn đã duyệt: cảnh đầu cắt 2s, các cảnh sau cắt 0,8s).
+- **Hòa cảnh:** chuyển cảnh hòa 0,35s kèm hòa âm thanh tương ứng, hoặc cắt cứng đúng nhịp chuyển động nếu hòa gây bóng chồng khó chịu; không để khung đóng băng ≥0,4s ở điểm nối.
+- Tốc độ chuyển động, hướng di chuyển và hướng nhìn của nhân vật phải liên tục qua điểm nối (đi trái→phải thì cảnh sau không đảo hướng vô cớ).
+- Máy quay: một chuyển động chính mỗi cảnh (đẩy vào/lia/theo nhân vật), mượt, không giật, không zoom qua lại gây chóng mặt.
+
+## 5. Chi tiết video
+
+- Khổ và nhịp: final Full HD 1920×1080 (Shorts 1080×1920), 30fps; test cấu hình thấp duyệt trước.
+- Không chữ/logo/watermark lạ do công cụ tự sinh trên khung hình; chữ truyện tranh/phụ đề/watermark kênh thêm ở khâu dựng theo bảng Rule.
+- Không overlay "Minh họa do AI vẽ" trên khung hình; khai AI ở mô tả + credits.
+- Âm thanh môi trường liên tục qua điểm nối; nhạc/giọng theo bảng Rule (nhạc gốc tự soạn 10–15%, giọng ghim + thẻ diễn xuất).
+
+## 6. QC đối chiếu từng cảnh (bắt buộc, độc lập)
+
+1. Trích khung đầu/giữa/cuối mỗi cảnh, đặt cạnh bảng tham chiếu: mặt, tóc/râu, trang phục, phụ kiện, màu nhận diện.
+2. Kiểm tra trùng mặt: không hai nhân vật khác nhau dùng cùng một khuôn mặt; nhân vật phụ không sao chép mặt nhân vật chính.
+3. Kiểm tra bối cảnh/đạo cụ/ánh sáng so với cảnh trước–sau cùng địa điểm; đếm đạo cụ/số nhân vật.
+4. Xem điểm nối ở tốc độ thật + tua chậm: khựng, đóng băng, đảo hướng, bóng chồng quá mức.
+5. Xem tắt tiếng (đọc được hành động/biểu cảm) và có tiếng 1× trên điện thoại.
+6. Ghi báo cáo QC từng cảnh: đạt / lệch ở đâu / sửa thế nào. Chưa đạt = chưa ghép final, chưa giao.
+
+## 7. Cách sửa cảnh lệch
+
+- Lệch mặt/trang phục/bối cảnh: **tạo lại cảnh đó** với thẻ nhân vật + tham chiếu nguyên văn, giữ nguyên hành động và góc máy dự kiến; không dùng cảnh lệch rồi che bằng cắt khung/phụ đề.
+- Chỉ lệch ở đầu clip: cắt bỏ đoạn khựng/biến dạng nếu phần còn lại đủ dài và mượt.
+- Lệch nhẹ ánh sáng/màu: chỉnh màu về bảng màu chuẩn của địa điểm, đo lại sau chỉnh.
+- Sau sửa: QC lại cảnh sửa + hai điểm nối kề bên; cập nhật hồ sơ cảnh (prompt, tham chiếu, số lần tạo lại).
+- Cảnh tạo lại nhiều lần vẫn lệch: đổi góc máy/hành động đơn giản hơn hoặc báo chủ kênh, tuyệt đối không thay bằng nhân vật/cảnh khác.
+
+## 8. Hồ sơ mỗi tập
+
+Thẻ nhân vật + bảng tham chiếu, thẻ bối cảnh/đạo cụ, danh sách cảnh kèm prompt nguyên văn, điểm cắt khựng/hòa cảnh, báo cáo QC từng cảnh, SHA-256 bản test/final. Lưu cùng thư mục tập trên Drive (ảnh/clip gốc trong thư mục ảnh minh họa gốc).
