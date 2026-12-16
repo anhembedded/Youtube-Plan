@@ -15,6 +15,8 @@ def view(pictures=(), overlays=(), joins=(), beds=(), portrait=True) -> Timeline
 
 
 class TestDwell(unittest.TestCase):
+    """VK-178 (Dwell)."""
+
     def rule(self, **kw):
         return OriginDwellRule(kw.get("seconds", 7.0), kw.get("portrait_only", True), kw.get("severity", "warning"))
 
@@ -47,6 +49,8 @@ class TestDwell(unittest.TestCase):
 
 
 class TestDoubleCrop(unittest.TestCase):
+    """VK-178 (DoubleCrop)."""
+
     rule = DoubleCropRule(0.10, 1.05, 1.12, "error")
 
     def test_vk178_deep_zoom_on_a_cut_picture_takes_the_build_severity(self):
@@ -64,6 +68,8 @@ class TestDoubleCrop(unittest.TestCase):
 
 
 class TestTextMotion(unittest.TestCase):
+    """VK-178 (TextMotion)."""
+
     def overlay(self, dz, transparent):
         return OverlayShot("hdr", 0.0, 3.0, "PL-513", dz, transparent, "/tracks/1/clips/0")
 
@@ -77,6 +83,8 @@ class TestTextMotion(unittest.TestCase):
 
 
 class TestCameraMix(unittest.TestCase):
+    """VK-178 (CameraMix)."""
+
     def clips(self, zooming, still):
         return [shot(str(k), k, k + 1, zoom=(1.0, 1.2)) for k in range(zooming)] + [shot(f"s{k}", 50 + k, 51 + k, zoom=(1.0, 1.0)) for k in range(still)]
 
@@ -93,6 +101,8 @@ class TestCameraMix(unittest.TestCase):
 
 
 class TestJoinMix(unittest.TestCase):
+    """VK-178 (JoinMix)."""
+
     def joins(self, *fx):
         return [JoinUse(f"c{k}", f, 0.35, f"/tracks/0/clips/{k}") for k, f in enumerate(fx)]
 
@@ -106,6 +116,8 @@ class TestJoinMix(unittest.TestCase):
 
 
 class TestBedRange(unittest.TestCase):
+    """VK-178 (BedRange)."""
+
     def test_vk178_outside_the_advised_range_is_a_finding_and_unwritten_is_not(self):
         beds = [BedShot("a", 0, 5, 9.0, "/p/a"), BedShot("b", 5, 9, 15.5, "/p/b"), BedShot("c", 9, 12, None, "/p/c"), BedShot("d", 12, 15, 4.0, "/p/d")]
         found = BedRangeRule(8.0, 15.0, "warning").check(view(beds=beds))
@@ -113,6 +125,8 @@ class TestBedRange(unittest.TestCase):
 
 
 class TestRuleSet(unittest.TestCase):
+    """VK-178 (RuleSet)."""
+
     def test_vk178_findings_of_all_rules_are_joined_in_order(self):
         rules = RuleSetTimelineRules((BedRangeRule(8.0, 15.0, "warning"), OverlayMotionRule("warning")))
         v = view(beds=[BedShot("b", 0, 5, 20.0, "/p/b")], overlays=[OverlayShot("o", 0, 1, "PL", 0.5, True, "/p/o")])

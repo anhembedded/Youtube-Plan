@@ -7,6 +7,8 @@ from vidkit.project import RegisterOriginResolver
 
 
 class TestOriginResolver(unittest.TestCase):
+    """VK-178 (OriginResolver)."""
+
     def test_vk178_the_register_row_names_the_origin(self):
         self.assertEqual(RegisterOriginResolver({"PL-401": "VF-11 `clip` (Public domain)"}).resolve("PL-401", None), "VF-11")
         self.assertEqual(RegisterOriginResolver({"PL-408": "from VA-24 and VA-11"}).resolve("PL-408", None), "VA-24")

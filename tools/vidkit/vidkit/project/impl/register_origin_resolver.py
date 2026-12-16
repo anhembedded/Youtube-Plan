@@ -8,8 +8,8 @@ from ..contracts.timeline_lint import OriginResolver
 
 __all__ = ["RegisterOriginResolver"]
 
-_IN_REGISTER = re.compile(r"\b(VA|VF)-(\d+)")
-_IN_NAME = re.compile(r"(?i)(?<![a-z])(va|vf)-?(\d+)")
+_IN_REGISTER = r"\b(VA|VF)-(\d+)"      # patterns as text: `re` caches the compiled form, and a module holds no object made by a call (code rules 2.2)
+_IN_NAME = r"(?i)(?<![a-z])(va|vf)-?(\d+)"
 
 
 class RegisterOriginResolver(OriginResolver):
@@ -25,7 +25,7 @@ class RegisterOriginResolver(OriginResolver):
         self._sources = dict(sources)
 
     def resolve(self, plate: str, file: str | None) -> str | None:
-        found = _IN_REGISTER.search(self._sources.get(plate, ""))
+        found = re.search(_IN_REGISTER, self._sources.get(plate, ""))
         if found is None and file:
-            found = _IN_NAME.search(file.replace("\\", "/").rsplit("/", 1)[-1])
+            found = re.search(_IN_NAME, file.replace("\\", "/").rsplit("/", 1)[-1])
         return f"{found.group(1).upper()}-{int(found.group(2)):02d}" if found else None

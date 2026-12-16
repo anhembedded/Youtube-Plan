@@ -50,6 +50,8 @@ def project(register=Path("asset-register.md"), size=(1080, 1920)):
 
 
 class TestViewBuilder(unittest.TestCase):
+    """VK-178 (ViewBuilder)."""
+
     def build(self, data, sizes=None, rows=None, frame=(1080, 1920)):
         spec, placed, sz = built_plan(data, sizes)
         return StandardTimelineViewBuilder().build(spec, placed, sz, frame, "t.json", RegisterOriginResolver(rows or {}))
@@ -98,6 +100,8 @@ class TestViewBuilder(unittest.TestCase):
 
 
 class TestLinter(unittest.TestCase):
+    """VK-178 (Linter)."""
+
     def pack(self, **lint) -> NichePack:
         return NichePack("t", lint=LintSettings(**lint))
 
@@ -140,6 +144,8 @@ class TestLinter(unittest.TestCase):
 
 
 class TestPackKeys(unittest.TestCase):
+    """VK-178 (PackKeys)."""
+
     def load(self, lint: dict):
         with tempfile.TemporaryDirectory() as d:
             niche = Path(d) / "Docs" / "Niches" / "AMN-1_t"

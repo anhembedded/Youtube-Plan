@@ -243,7 +243,7 @@ class StandardBuildCommand(BuildCommand):
             phases: dict[str, float] = {}
             self._phase(phases, "scene build", watch.seconds() - t0)
             t1 = watch.seconds()
-            findings = linter.run(built.scene) + self._timeline_linter.findings(built, project, pack)
+            findings = [*linter.run(built.scene), *self._timeline_linter.findings(built, project, pack)]
             self._phase(phases, "lint", watch.seconds() - t1)
             for f in findings:
                 self._reporter.info(f"{f.severity.upper()} {f.code} {f.scene} {f.second if f.second is None else format(f.second, '.1f')} s: {f.message}")

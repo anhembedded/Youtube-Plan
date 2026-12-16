@@ -27,7 +27,8 @@ class StandardTimelineLinter(TimelineLinter):
         self._views, self._register_of = views, register_of
 
     def findings(self, built: BuiltVideo, project: VideoProject, pack: NichePack) -> list[Finding]:
-        rules, plan = timeline_rules(pack.lint), getattr(built, "plan", None)
+        lint, plan = getattr(pack, "lint", None), getattr(built, "plan", None)      # a build wired with a test pack or a bare build has neither
+        rules = timeline_rules(lint) if lint is not None else ()
         if not rules or plan is None:
             return []
         spec, placed, sizes = plan
