@@ -38,7 +38,8 @@
     "still_seconds": 3.0,
     "luma_floor": 26.0,
     "source_line": true,
-    "text_overlap": true
+    "text_overlap": true,
+    "safe_zone": {"portrait": {"top": 512, "bottom": 887}}
   },
   "subtitles": {
     "size": 48,
