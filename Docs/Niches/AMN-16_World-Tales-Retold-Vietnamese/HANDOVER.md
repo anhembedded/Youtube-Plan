@@ -49,6 +49,7 @@
 
 ## Resume
 
+- **Sửa theo review 2026-12-17.** [AX15](Videos/ali-baba-forty-thieves-2026/short/vi/images/AX15_rev3.jpg) cho thấy rõ một cánh tay nối từ vai đến bàn tay áp đá. Tay còn lại khuất sau thân. Đã cập nhật S15 và đầu S16 trong MP4 duyệt.
 - **Kết quả:** Đã tạo đủ 14 AX, thay vào 32 trạng thái của 7 trang. [Bản duyệt hình + âm](Videos/ali-baba-forty-thieves-2026/short/vi/preview/rev3/Rev3-art-review-80s.mp4) có 2.421 frame, 80,70 s và đúng luồng AAC Rev 2.
 - **Còn mở:** Owner duyệt hình có tiếng và kiểm độ nét ở Full HD. QG-7, HG-2 và HG-3 của Rev 3 còn mở. [Hồ sơ ảnh](Videos/ali-baba-forty-thieves-2026/short/vi/preview/rev3/Rev3-art-register.json) ghi pixel gốc và hash.
 - **Bước tiếp:** Duyệt các mốc hai anh em, cửa hé/khép, montage thử sai và góc toàn Cassim trước khi dùng tranh cho bản sản xuất.

@@ -183,7 +183,7 @@
         941,
         1672
       ],
-      "sha256": "b4e71211f68eefec7e9740680850a591f289b13b87dd1c15ae461d16aed9bfd3"
+      "sha256": "5a4e117886070f57ac731a28aeb36288247e1b86b5fde6913e01c804a5735c84"
     },
     "AX02A": {
       "file": "../../images/AX02A_rev3.jpg",
@@ -269,7 +269,7 @@
     "video_frames": 2421,
     "video_duration_s": 80.7,
     "duration_mux_s": 80.7,
-    "sha256": "9c5a1a88c843862bfc3567f06a4f4adf15ab4cd3884f7f84c60acb6a9427e965",
+    "sha256": "5905affb44254359d14dab0e2a5b3ba597432b6a413d0d061e57c7df0ea02d58",
     "baseline_audio_stream_sha256": "e73ec60711bff817cb4afd558984eb209d5648c865ec269074df9dbe30a8c67d",
     "baseline_audio_file_sha256": "a33bde3a7e68a9121eccd17907f2f253ed71f445c20aba7271d1b38ded669c51",
     "checks": {
