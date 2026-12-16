@@ -84,7 +84,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [EPIC-052](epics/EPIC-052_vidkit-host-utilisation/README.md) | `vidkit` dựng video tận dụng phần cứng của máy owner: bỏ việc vẽ thừa, đường khung qua bộ nhớ chung, hậu kiểm gọn, lấy mẫu ảnh trên GPU | 🔵 Planned (`0/6`; `A`, `B` `Ready`) | Owner làm sau: bắt đầu từ `EPIC-052A`; `Q-055`, `Q-056` đã duyệt ([D-235](../Docs/Decisions/D-235_vidkit-gpu-sampling-for-final-builds.md), [D-236](../Docs/Decisions/D-236_vidkit-default-workers-from-cores-and-ram.md)) |
 | [EPIC-048](epics/EPIC-048_discover-world-tales-vietnamese/README.md) | Discover ngách AMN-16: cổ tích và thần thoại thế giới kể bằng tiếng Việt | 🟡 In progress (2/2 task) | Discover xong; Gate 2 PASS (D-223), De-risk hẹp |
 
-AMN-16 · [Ali Baba Short VP-046_vi](../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/HANDOVER.md#resume) đã có 22 WAV. Bước dựng chờ 3 tờ ảnh Motion-Comic của Owner.
+AMN-16 · [Ali Baba Short VP-046_vi](../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/HANDOVER.md#resume) có storyboard 12 shot và bộ ảnh duyệt mới. Chờ Owner duyệt mạch và hình.
 
 ## Standalone tasks
 
