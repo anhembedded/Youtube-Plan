@@ -77,7 +77,7 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 
 ## Resume
 
-- **2026-12-16 · Khôi phục bản Long để kiểm.** MP4 cục bộ `pilot01-long-recovery-review.mp4`, SHA-256 `cbe50c6c05939228b7ebd631363b39ee730d3493cc40bb1016da399d25f6edb3`. Giải mã đủ 23.505 frame, bảy chương khớp v2.41, đã soi các điểm sửa. Mở [gói đăng Long](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/publish/Publish-Pack.md) để lấy đường dẫn. Tiếp theo khóa phụ đề, kiểm lại nguồn âm và hai cue trên bản tái dựng, thêm URL Notebook công khai và nghiệm thu. Chưa tải lên Studio.
+- **2026-12-16 · Khôi phục bản Long để kiểm.** MP4 cục bộ `pilot01-long-qc.mp4`, SHA-256 `96a77518f0d8778bc48c43902ecdc52814f6792b7bccb55efa116171596dad2d`. Giải mã đủ 23.505 frame, bảy chương khớp v2.41, đã soi các điểm sửa. Mở [gói đăng Long](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/publish/Publish-Pack.md) để lấy đường dẫn. Tiếp theo khóa phụ đề, kiểm lại nguồn âm và hai cue trên bản tái dựng, thêm URL Notebook công khai và nghiệm thu. Chưa tải lên Studio.
 
 - **2026-12-16 · Thiết kế lại format Short.** [PRO-024](../../../proposal/PRO-024.md) đã có audit, ba prototype, kịch bản thử A và kế hoạch voice/animatic/A2–B1. Chờ Owner duyệt phạm vi và chọn prototype trước khi cập nhật rule upstream, mở lại Short 03–05 và chạy kiểm chứng. Bản Short v1.1 dùng làm đối chứng.
 

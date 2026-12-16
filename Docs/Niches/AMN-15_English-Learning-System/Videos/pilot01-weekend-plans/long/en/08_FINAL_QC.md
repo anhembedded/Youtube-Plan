@@ -17,9 +17,9 @@
 
 ## Bản tái dựng để QC · 2026-12-16
 
-- **Tệp cục bộ** `C:/Users/hoang/Videos/AMN-15/Pilot01-v235/publish-recovery/pilot01-long-recovery-review.mp4`, SHA-256 `cbe50c6c05939228b7ebd631363b39ee730d3493cc40bb1016da399d25f6edb3`.
+- **Tệp cục bộ** `C:/Users/hoang/Videos/AMN-15/Pilot01-v235/publish-recovery/pilot01-long-qc.mp4`, SHA-256 `96a77518f0d8778bc48c43902ecdc52814f6792b7bccb55efa116171596dad2d`.
 - Tái dựng từ nền v2.37, các lớp VP-032 và ORI-06, dùng Intel Quick Sync H.264. Năm cửa sổ thay âm trùng mốc mẫu của [recipe v2.39](../../owner-review/qg7-audio-revision/rebuild_v239.py). Dùng lại hai patch Notebook v2.40 ở frame 7056 và 7938, giữ frame trong café qua hai điểm sửa v2.41. Bản tái dựng có mã băm riêng.
-- FFmpeg giải mã toàn bộ A/V. Đo 1920×1080, 30 fps, 23.505 frame, 783,5 s; bảy mốc chương trùng biên bản. Đã soi các ô Note 01/02, hai điểm nối café, Takeaways và outro. Tệp đo, bảng ảnh và trích đoạn nghe hai cue nằm cạnh MP4.
+- Đã giải mã hình/tiếng và đối chiếu mã băm luồng hình sau cân tiếng. Gain +1,8 dB và limiter oversampling cho −14,7 LUFS-I và −1,3 dBTP sau mã hóa AAC. Đo 1920×1080, 30 fps, 23.505 frame, 783,5 s; bảy mốc chương trùng biên bản. Đã soi các ô Note 01/02, hai điểm nối café, Takeaways và outro. Tệp đo, bảng ảnh và trích đoạn nghe hai cue nằm cạnh MP4.
 - [QG-7 v2.41](../07_REVIEW_REPORT.md) ghi REVISE. Bản tái dựng cần khóa phụ đề và phản biện đúng SHA, gồm các mục nguồn âm và hai cue còn mở. HG-2/HG-3 và URL Notebook công khai đang chờ.
 
 ## Kiểm kỹ thuật trước nghiệm thu · v2.41

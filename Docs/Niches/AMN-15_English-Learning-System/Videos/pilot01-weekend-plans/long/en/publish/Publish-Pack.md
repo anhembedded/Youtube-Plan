@@ -9,7 +9,7 @@
 
 | Thành phần | Bản dùng khi duyệt |
 | :--- | :--- |
-| Video | Tệp QC cục bộ `C:/Users/hoang/Videos/AMN-15/Pilot01-v235/publish-recovery/pilot01-long-recovery-review.mp4`, 1080p30, 13:03,5. Bảy mốc trùng [biên bản v2.41](../../../owner-review/qg7-audio-revision/v241-review-evidence.json). SHA-256 bản tái dựng `cbe50c6c05939228b7ebd631363b39ee730d3493cc40bb1016da399d25f6edb3`. |
+| Video | Tệp QC cục bộ `C:/Users/hoang/Videos/AMN-15/Pilot01-v235/publish-recovery/pilot01-long-qc.mp4`, 1080p30, 13:03,5. Bảy mốc trùng [biên bản v2.41](../../../owner-review/qg7-audio-revision/v241-review-evidence.json). SHA-256 bản tái dựng `96a77518f0d8778bc48c43902ecdc52814f6792b7bccb55efa116171596dad2d`. |
 | Tiêu đề ưu tiên | When Weekend Plans Fall Through \| English in Context |
 | Phương án tiêu đề | Can We Take a Rain Check? \| Everyday English Story / Five English Phrases for When Plans Change |
 | Copy | [Mô tả, chapter, hashtags và bình luận ghim](YouTube-copy-draft.md). Giữ đoạn thông báo minh họa và giọng có hỗ trợ AI. |
