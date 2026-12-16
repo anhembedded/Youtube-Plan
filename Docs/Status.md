@@ -8,6 +8,7 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
 | AMN-13 EP-01 long/en: nghiệm thu [bốn trích đoạn và bảy mẫu đối chiếu](Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/long/en/art-direction-review/acceptance.html) | Duyệt, hoặc ghi yêu cầu sửa theo shot | Xem đoạn thử ở 1× trước khi tích hợp toàn tập | 2026-12-12 |
+| AMN-16 Ali Baba Short VP-046_vi. [Storyboard mới](Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/06_VISUAL_STORYBOARD.md) bốn trang truyện, 44,44 s. | Owner duyệt mạch, diễn xuất và bộ ảnh mới. | Duyệt storyboard. Sản xuất bản Short sau bản dài được duyệt. | 2026-12-16 |
 | AMN-16 video Aladdin ([EPIC-049C](../Tasks/epics/EPIC-049_derisk-world-tales-vietnamese/incomplete/EPIC-049C_produce-and-measure.md)): đã chọn giọng, nhạc, phông chữ ([D-224](Decisions/D-224_amn16-aladdin-video-voice-trung-no-music-be-vietnam-pro.md)); còn: có sửa `ENV-3` (libraqm) không, owner tạo giọng sau khi duyệt bố cục khung, kênh đăng và tài khoản | Làm theo thứ tự trong kế hoạch 049C | Xem khung bố cục trước, rồi tạo giọng | 2026-12-15 |
 | `vidkit` EPIC-036: chọn cách sửa thiết kế ([D-200](Decisions/D-200_vidkit-epic-036-design-recheck.md) §5) và quyết các lệch còn lại (§6) | OPT-A vá triệu chứng, OPT-B một biến đổi mỗi lớp và lớp nhóm, OPT-C bộ ghép NumPy | OPT-B, sáu task R đến W | 2026-12-02 |
 | AMN-14 Pilot 01: duyệt HG-1 cho [Blueprint v0.6](Niches/AMN-14_Everything-Explained/Videos/chay-ro-dai-xe-moi-2026/long/03_DIRECTOR_BLUEPRINT.md) đã rà TASK-023 | Duyệt, yêu cầu sửa | Trình v0.6; D-192 chỉ duyệt triết lý | 2026-11-30 |
@@ -21,7 +22,7 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 ## 2. Khoảng cách tới video thử đầu tiên
 1 video thử đã đăng.
 - Epic De-risk trên bảng: [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) (🟡 In progress (video 01 đã đăng YouTube, TikTok)); [EPIC-008](../Tasks/epics/EPIC-008_derisk-software-engineering-thinking/README.md) (⏸ Tạm dừng (D-085, 2026-11-13)); [EPIC-012](../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md) (🟡 In progress); [EPIC-023](../Tasks/epics/EPIC-023_derisk-everything-explained/README.md) (🟡 In progress (EPIC-023B)); [EPIC-038](../Tasks/epics/EPIC-038_derisk-english-learning-system/README.md) (🟡 In progress (`038D/E` Done; `038B` Pilot 01 đang làm)); [EPIC-049](../Tasks/epics/EPIC-049_derisk-world-tales-vietnamese/README.md) (🟡 In progress (2/3))
-- Việc chờ owner: 10 (§1).
+- Việc chờ owner: 11 (§1).
 
 ## 3. Ngách
 Nguồn: [Sổ ngách](Niches/README.md).
