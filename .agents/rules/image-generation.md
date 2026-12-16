@@ -27,6 +27,14 @@ Apply this rule to new images, controlled edits, sprites, expression sheets and 
 - Attach the character's dossier, clean face reference, body and outfit reference, and a relevant pose or expression reference. Verify the files open, and name each attachment's role in the prompt. For AMN-15, assign separate identity, material, color/mood and continuity roles per the ZUP-01 Prompt Kit. If the tool caps attachments, assemble clearly ordered character reference sheets from the verified source files so character evidence stays present and readable.
 - For groups, check each named character independently against their reference packet before using the output. Review face, visible accessories, age, proportions and acting at the intended screen size. Correct mismatches before integrating the image or starting the full build.
 
+### Mandatory rules for Thumbnail & Cover AI prompts (`D-234`)
+When preparing a YouTube `16:9` Thumbnail or `9:16` Shorts/Reels Cover prompt for Owner generation:
+1. **Attach raw visual reference (`VA-*` / Character Dossier):** Never generate real historical equipment, uniforms, or named characters from text alone; always attach the verified reference file and lock distinctive hardware details explicitly (e.g., exact barrel count `6 × 106mm` on `M50 Ontos`, insignia matching actual branch).
+2. **Resolution, Framing & Safe-Zone Contract:** Target `16:9` (`>= 1280×720`, prefer `1920×1080`) or `9:16` (`1080×1920`); leave bottom-right corner clear for video duration timestamps on `16:9`, and keep **top `15%`** and **bottom `26%`** clear of headlines, focal subjects, and badges (`ILLUSTRATION` / `MUSEUM PHOTO`) on `9:16`.
+3. **Preserve Source Signage & Serials:** When enhancing/relighting real museum or archival photos, instruct *"preserve original museum signage, slogans, and vehicle serial markings verbatim"* (no hallucinated or dropped words).
+4. **Provenance & Disclosure Check:** Require compact honest `ILLUSTRATION` or `MUSEUM PHOTO` badge inside safe zones when stylized/non-archival, and verify niche `Altered content` settings before upload (`Platform-Settings.md`).
+5. **Pre-Publish Acceptance Gate:** Visually inspect returned AI images for exact barrel/feature counts, signage spelling, resolution, and safe-zone clearance; if AI distorts hardware counts or historical signage after retries, composite deterministically in Pillow from raw `VA-*` (§3).
+
 ## 3. Allowed Local Image Processing
 Once the Owner provides the generated image (or when working from existing repository reference assets), the assistant **may** use Python (`Pillow`, `OpenCV`) locally for deterministic post-processing:
 - Format conversion, resizing, cropping

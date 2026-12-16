@@ -111,6 +111,15 @@ Never invent modern neon, glowing greens, or Hollywood-action-movie color gradin
 3. **Battlefield Bronze / Antique Brass (`#C29B62` / `#D4AF37`):** Fine divider rules, frame lines, and subdued highlights.
 4. **Archival Seal Crimson (`#9E2A2B` / `#B92823`):** Faded official stamp inks (`DECLASSIFIED`, `TOP SECRET`).
 
+### Master AI Prompt Template & QA Rules for Thumbnails / Covers (`D-234`)
+When drafting an Owner-run AI generation/relighting brief for thumbnails or covers (`.agents/rules/image-generation.md` §2b):
+- **Standard Prompt Blocks (Always Include):**
+  1. `ATTACHED REFERENCE ROLES`: Cite exact `VA-*` / Character files and state what stays locked (`vehicle silhouette`, `exact 6 barrels — 3 stacked per side`, `branch markings`, `original museum wall placard text verbatim`).
+  2. `COMPOSITION & TYPOGRAPHY`: Max 3–5 punchy words (never repeating Title verbatim), dark tonal gradient behind text (`>= 7:1` contrast), crisp hierarchy (Ivory/Off-White lead line + Crimson contrast punch).
+  3. `SAFE ZONES & OUTPUT SPEC`: `16:9` HD (`1920×1080` or `>= 1280×720`, bottom-right dark/clear for timestamp badge) OR `9:16` (`1080×1920`, headline + `ILLUSTRATION`/`MUSEUM PHOTO` label + main subject strictly inside `16%–72%` vertical height; zero text in top `15%` or bottom `26%`).
+  4. `NEGATIVE / ANTI-HALLUCINATION`: *"No altered weapon barrel count, no invented insignia stars, no garbled background Vietnamese/English signage, no watermarks, no extra vehicles."*
+- **Mandatory Post-Gen Inspection:** Before moving files to `photo-set/`, check: **(a)** hardware/anatomy accuracy (`count barrels/wheels/characters`), **(b)** background signs & serial numbers intact, **(c)** pixel size `>= 1280×720` / `1080×1920` (re-gen or upscale cleanly if tool exported `576p`), **(d)** provenance badge inside safe zone + `Altered content` flag checked against `Platform-Settings.md`. Fallback to Pillow raw `VA-*` composite if hardware accuracy fails.
+
 ---
 
 ## 5. Pre-Submission Check (`HG-Pack` / 7-Point Audience-First Audit `D-233`)

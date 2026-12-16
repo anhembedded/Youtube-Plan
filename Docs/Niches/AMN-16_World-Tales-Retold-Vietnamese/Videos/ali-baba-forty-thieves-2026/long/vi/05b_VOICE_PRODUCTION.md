@@ -1,1059 +1,1478 @@
-# 05b — Hồ sơ Sản xuất Giọng đọc (Voice Production Dossier — Bản dài 16:9)
+# 05b — Hồ sơ Sản xuất Giọng đọc (Voice Production Dossier — Bản dài 16:9 · Rev 2.3 — Audio Tag Pass)
 
-- **Video:** Ali Baba và bốn mươi tên cướp: truyện không có bản gốc (`ali-baba-forty-thieves-2026`)
+- **Video:** Ali Baba và bốn mươi tên cướp (`ali-baba-forty-thieves-2026`)
 - **Định dạng:** Bản dài 16:9 (`Profile B: Long 16:9`)
 - **Ngôn ngữ:** Tiếng Việt
 - **Ngách:** AMN-16_World-Tales-Retold-Vietnamese
 - **Ngày lập:** 2026-12-16
-- **Trạng thái:** 🟡 Draft (chuyển từ [Script-80-canh-doi-thoai.md](../../Script-80-canh-doi-thoai.md) `v9.1` sang chuẩn Tầng 5; chờ review script & dựng `v16`)
-- **Phiên bản kịch bản đối chiếu:** [05_SCRIPT.md](05_SCRIPT.md) (`v1.0 Draft`, đồng bộ `1:1` với `108` dòng thoại `T001..T108`)
+- **Trạng thái:** 🟡 Draft — Audio Tag Pass (giữ nguyên lời Rev 2.2 `2026-12-16`; chờ owner chốt `K1` hay `K2` cho 6 câu thoại ngắn & thu scratch VO)
+- **Phiên bản kịch bản đối chiếu:** [05_SCRIPT.md](05_SCRIPT.md) (`v2.2 Rev 2.2`, giữ nguyên toàn bộ lời và 182 ID; Rev 2.3 chỉ bổ sung lớp Audio Tags)
 
 ---
 
 ## 1. Phương án & Cấu hình Giọng đọc (Voice Settings & Delivery)
 
-### Phương án Giọng đọc:
-- [x] Giọng đọc AI nhiều vai (kiểu kể **K2** / `G3` đã duyệt ở [Pilot-Brief §1c](../../Pilot-Brief.md#1c-lựa-chọn-kiểu-video): `7` vai còn hiệu lực ở `v9.1` gồm `Narrator`, `Chief`, `Ali`, `Wife`, `Cassim`, `Morgiana`, `Son` — đã loại vai `Galland` và `Diyab`). Bản `v15` dùng giọng tổng hợp thư viện Muse (`PB-L9`: điều khoản thương mại của giọng thư viện Muse **chưa đọc**, cần kiểm tại `H-3` hoặc chuyển sang giọng đã duyệt trước khi đăng).
-- [ ] Giọng đọc người thật / Owner tự thu hoặc giọng nhân bản cục bộ (`D-225`).
+### Phương án Giọng đọc (Cần owner chốt trước khi thu hàng loạt):
+- [ ] **Phương án `K1` (1 giọng kể trọn — đề xuất thử trước cho Rev 2.2):** Toàn bộ kịch bản chỉ có `6` câu thoại ngắn nằm gọn trong lời kể (`"— Đã đến lúc chưa?"` ở Cảnh 1 & 7, `"— Vừng ơi, mở ra!"`, `"— Vừng ơi, đóng lại!"`, `"— Lúa mạch ơi, mở ra!"`, `"— Chưa."`); dùng một giọng kể người lớn thống nhất sẽ tự nhiên, giữ mạch kể liền và cá tính; không mặc định nhiều giọng hoặc minh họa là dành cho trẻ em.
+- [ ] **Phương án `K2` (tách riêng 6 câu thoại ngắn):** Giọng `Narrator` cho phần dẫn + đổi giọng/biến tấu nhẹ cho `Morgiana` (`Cảnh 7`), `Chief` (`Cảnh 3`), `Cassim` (`Cảnh 5`) và giọng ẩn trong chum (`Cảnh 1 & 7`).
+- [ ] Giọng đọc người thật / Owner tự thu hoặc giọng nhân bản cục bộ (`D-225`: `giongHaiNgoai`).
 
-### Thông số Kỹ thuật (Theo `Production-Standard v1.1` & `Pilot-Brief`):
+### Thông số Kỹ thuật (Theo Rev 2.3 Audio Tag Pass & `Production-Standard v1.1`):
 | Thông số | Giá trị cấu hình | Tác dụng cảm xúc & Phong cách |
 | :--- | :--- | :--- |
-| **Định danh giọng (Voice Name / ID)** | Bản cũ `v15`: giọng tổng hợp thư viện Muse (`7` vai còn lại sau khi bỏ `Galland`, `Diyab`) · Hoặc đổi sang bộ giọng do owner chốt sau `H-3` | Phân tách rạch ròi người dẫn truyện với từng nhân vật trong truyện cổ; tránh giọng thiếu nhi (`PB-1`). |
-| **Engine / Model & Ngôn ngữ** | Thư viện giọng Muse (`v15`–`v16`, chữ sạch `0` tag theo `D-212`) hoặc `Eleven v4` nếu chuyển công cụ | Mỗi dòng thoại là một tệp riêng (`T001..T108`) để khóa thời gian theo độ dài giọng thật (`Production-Standard §7.4`). |
-| **Tốc độ đọc (Speed / WPM)** | Mốc tham khảo từ Ali Baba: `1,5×` so với bản chậm đầu (`2×` là quá nhanh, `Production-Standard §5.1`) | Đủ nhịp kể giải trí, vẫn nghe rõ tên riêng Pháp/Ả Rập ở khung đầu và kết. |
-| **Stability / Similarity / Style** | Theo cấu hình từng vai trên công cụ được chọn (chưa khóa thông số cụ thể trong repo) | Giữ nhất quán màu giọng từng nhân vật xuyên suốt `80` cảnh. |
-| **Sắc thái biểu cảm & Phụ đề màu** | Người dẫn: điềm tĩnh, duyên dáng (phụ đề màu **vàng kim**, `Production-Standard §7.2` / `H-1`); từng nhân vật thoại một dòng riêng, mỗi nhân vật một màu, karaoke tô từng từ, **không hộp nền đen mờ** (dùng viền dày + bóng đổ). | Người xem phân biệt ngay người dẫn với nhân vật; khắc phục lỗi sọc dọc khi render hộp nền. |
-| **Âm nhạc & Xử lý âm thanh** | Nhạc nền tự chế thuật toán (`Ali-Baba-nhac-nen-goc.mp3`, `707 s`, SHA-256 `9450f4b1...`), âm lượng `~10–15%` cảm nhận thực tế dưới giọng đọc, nâng nhẹ ở cao trào (`Production-Standard §7.3`, `Production-Notes.md`); đo `volumedetect`/`loudnorm` | Không tự động hạ âm lượng làm chìm nhạc (`-15 dB` như bản lỗi cũ). |
+| **Định danh giọng (Voice Name / ID)** | Chưa khóa (chọn sau khi thu scratch VO; có thể dùng giọng nhân bản local `giongHaiNgoai` theo `D-225` hoặc giọng web đã duyệt điều khoản) | Giọng trưởng thành, tếu táo khi hợp lý, như người bạn kể chuyện có ý kiến riêng; sắc thái narrator khác câu thoại; không đọc đều. |
+| **Engine / Model & Ngôn ngữ** | Chưa khóa model/Voice ID. `CLEAN` theo D-212: §4 (chữ sạch). `EXPRESSIVE_TAGGED`: §4b (Audio Tags trong payload dùng engine tương thích, ví dụ Eleven v3/v4). Giữ T001..T182. | Đề xuất EXPRESSIVE_TAGGED khi model hỗ trợ; kiểm allowlist và script trích xuất trước khi thu hàng loạt. CLEAN là fallback, không phải giới hạn nghệ thuật. |
+| **Tốc độ đọc (Speed / WPM)** | Giả định làm việc: `140–150` đơn vị/phút (ước tính `14.4–15.5` phút thoại + khoảng `55s` đệm, mốc kế hoạch `15:51`) | Kiểm bằng scratch VO trước khi khóa storyboard; khóa nhịp theo giọng thật; không ép tốc độ hay kéo dài vô cớ nếu lệch mục tiêu `15` phút. |
+| **Stability / Similarity / Style** | Khóa sau khi nghe bản scratch VO | Đảm bảo không bị đều cứng nhưng vẫn ổn định qua `9` cảnh. |
+| **Sắc thái biểu cảm & Phụ đề** | Kể chuyện với góc nhìn cá nhân, meme Việt tự nhiên, hóm hỉnh, có hồi hộp/kỳ ảo và biết nghiêm túc; phụ đề sạch chữ dễ đọc trên TV/điện thoại (không hộp nền đen mờ gây sọc dọc theo `Production-Standard §7.2`). | Nếu dùng `K1` một giọng, giữ một kiểu phụ đề trơn nhất quán; nếu dùng `K2`, đổi màu nhẹ ở 6 câu thoại ngắn. |
+| **Âm thanh nền & Khoảng lặng** | Ưu tiên hơi thở, tiếng động không gian (vó ngựa, cửa đá, đồng tiền, trống, thì thầm); **không phủ nhạc liên tục**, chừa khoảng trống cho khoảnh khắc nhận ra manh mối (Rev 2 §2). | Tạo nhịp thở nghe và tương phản với `Cảnh 8` (điệu múa trống). |
 
 ### 1b. Bản Mô tả Đạo diễn Giọng & Bối cảnh Âm thanh (`AI Voice & Audio Direction Brief`)
-> Kể chuyện cho khán giả người lớn Việt Nam như một người dẫn chuyện đêm khuya có duyên: rõ ràng, tiết chế, thỉnh thoảng pha nét hóm hỉnh nhẹ ở các tình huống đời thường, nhưng tuyệt đối nghiêm túc khi nhắc đến mất mát hoặc bạo lực. Phân biệt rõ chất giọng người dẫn (vững, trung tính, dẫn mạch lịch sử–văn học) với thoại ngắn của nhân vật trong truyện (`Ali`, `Cassim`, `Morgiana`, `Chief`, `Wife`, `Son`). Nhạc nền tự chế giữ ở mức nền rõ vừa phải (`10–15%` cảm nhận thực tế), nâng nhẹ ở cảnh hang đá, chum dầu và điệu múa dao găm.
+> Kể như một người bạn mê truyện đang giải thích và bình luận, có ý kiến riêng: không sợ chêm một câu cà khịa khi Cassim tham, một liên tưởng khi kho có mật khẩu, một câu đồng cảm với công việc bếp núc. Lời bình nói gần người nghe, như chợt nảy ý chứ không “biểu diễn câu đùa”: deadpan nhẹ ở punchline, một nhịp thở, rồi ngay lập tức trở về câu chuyện. Từ meme phải được đọc tự nhiên như tiếng Việt đời thường; không gằn giọng, không nhấn mọi từ hot. Giữ giọng ấm khi giới thiệu Morgiana, dừng hài trước khi Cassim chết, khi kể tang lễ/giải phóng nô lệ và cảnh chết. Đoạn nguồn cần rõ ràng, chân thành; có thể tự hỏi, không đọc như giảng bài.
 
 ---
 
 ## 2. Từ điển Phiên âm & Xử lý Phát âm (Pronunciation Glossary)
 
-*(Văn bản TTS giữ tên riêng Latin gốc để đối chiếu với phụ đề karaoke; số liệu trong kịch bản đã viết thành chữ tiếng Việt. Cần nghe kiểm từng dòng chứa tên riêng khi tạo lại giọng bản `v16`.)*
+*(Hướng dẫn phát âm chỉ là tham chiếu gần đúng; giữ nguyên tên Latin và năm bằng chữ trong TTS, không nhúng IPA/phiên âm vào payload; chọn một cách đọc nhất quán sau scratch VO.)*
 
 | Từ ngữ gốc | Dạng đọc TTS | Hướng dẫn đọc & `/IPA/` cho người | Lưu ý kiểm nghe (`§1` / `§3b` / Tầng 8) |
 | :--- | :--- | :--- | :--- |
-| Antoine Galland / Galland | `Antoine Galland` / `Galland` | `ăng-toan ga-lăng` (`/ɑ̃.twan ɡa.lɑ̃/`) | `Cảnh 3, 4, 8, 79`: tránh đọc lệch giữa các cảnh. |
-| Hanna Diyab / Diyab | `Hanna Diyab` / `Diyab` | `han-na đi-áp` (`/ˈhænə diˈjɑːb/`) | `Cảnh 2, 3, 7, 8, 79`. |
-| Maronite | `Maronite` | `ma-rô-nít` (`/ˈmærənaɪt/`) | `Cảnh 2` (`T002`): kiểm giọng AI không đọc nuốt âm. |
-| Aleppo | `Aleppo` | `a-lép-pô` (`/əˈlɛpoʊ/`) | `Cảnh 2, 8`. |
-| Paul Lucas | `Paul Lucas` | `pôn lu-ca` (`/pɔl ly.ka/`) | `Cảnh 2`. |
-| Ali Baba | `Ali Baba` | `a-li ba-ba` | Xuyên suốt: thống nhất ngữ điệu giữa các vai đọc. |
-| Cassim | `Cassim` | `ca-xim` (`/ˈkæsɪm/`) | `Cảnh 10, 11, 28, 31, 33, 35, 36, 39, 43, 45`. |
-| Morgiana | `Morgiana` | `mo-gi-a-na` (`/mɔːrˈdʒɑːnə/`) | `Cảnh 42, 44–58, 62–64, 69, 72, 74–75`: tên xuất hiện nhiều nhất nửa sau, phải đồng nhất cách đọc giữa `Narrator` và `Ali`. |
-| Mustapha | `Mustapha` | `mút-ta-pha` (`/ˈmʊstəfə/`) | `Cảnh 43, 47`. |
-| Duncan Macdonald | `Duncan Macdonald` | `đăn-cân mắc-đo-nần` | `Cảnh 78` (`T106`). |
-| Oxford | `Oxford` | `óc-phớt` (`/ˈɒksfərd/`) | `Cảnh 78` (`T106`). |
-| Muhsin Mahdi | `Muhsin Mahdi` | `mút-xin ma-đi` | `Cảnh 79` (`T107`). |
-| Jean Varsy | `Jean Varsy` | `giăng vác-xi` (`/ʒɑ̃ vaʁ.si/`) | `Cảnh 79` (`T107`). |
+| Ali Baba | `Ali Baba` | `a-li ba-ba` | Xuyên suốt `Cảnh 1–9`: đọc rõ ràng, không dính âm. |
+| Cassim | `Cassim` | `ca-xim` (`/ˈkæsɪm/`) | `Cảnh 2, 4, 5`: giữ thống nhất ngữ điệu. |
+| Morgiana | `Morgiana` | `mo-gi-a-na` (`/mɔːrˈdʒɑːnə/`) | `Cảnh 5, 6, 7, 8, 9`: xuất hiện rất nhiều, kiểm kỹ không đọc thành `"móc-gi-a-na"`. |
+| Baba Mustapha | `Baba Mustapha` | `ba-ba mút-ta-pha` | `Cảnh 5, 6`: ngắt nhẹ giữa `Baba` và `Mustapha`. |
+| Cogia Houssain | `Cogia Houssain` | `cô-gia hút-xên` (theo dạng tiếng Pháp của Galland) | `Cảnh 8`: tên mới ở Rev 2, bắt buộc nghe kiểm trên take thật. |
+| Abdalla | `Abdalla` | `áp-đa-la` | `Cảnh 8`: tên mới ở Rev 2, nghe kiểm không bị nuốt âm `d`. |
+| Antoine Galland / Galland | `Antoine Galland` / `Galland` | `ăng-toan ga-lăng` (`/ɑ̃.twan ɡa.lɑ̃/`) | `Cảnh 9`. |
+| Hanna Diyab / Diyab | `Hanna Diyab` / `Diyab` | `han-na đi-áp` (`/ˈhænə diˈjɑːb/`) | `Cảnh 9`. |
+| Aleppo / Paris | `Aleppo` / `Paris` | `a-lép-pô` / `pa-ri` | `Cảnh 9`. |
+| Bodleian | `Bodleian` | `bốt-li-ân` (`/ˈbɒdliən/` hoặc `/bɒdˈliːən/`) | `Cảnh 9`: thuật ngữ thư viện dễ đọc sai nhất bài — cần nghe kiểm kỹ. |
+| Muhsin Mahdi | `Muhsin Mahdi` | `mút-xin ma-đi` | `Cảnh 9`. |
+| Năm 1709 / 1717 / 1910 | `một nghìn bảy trăm lẻ chín` / `một nghìn bảy trăm mười bảy` / `một nghìn chín trăm mười` | Đọc trọn bằng chữ | Cảnh 9: T169, T171, T173, T175. |
+| Oxford | `Oxford` | Đọc gần đúng theo tên tiếng Anh, thử trên giọng đã chọn | Cảnh 9 T173; cùng đoạn với Bodleian. |
+| flex / team / skin / plot twist / vote | `flex` / `team` / `skin` / `plot twist` / `vote` | Đọc như giao tiếp tiếng Việt quen dùng; không đánh vần, không nhấn kiểu quảng cáo | T094, T133, T144, T168, T182; nếu engine phát âm khó hiểu, đề xuất sửa cả 05/05b đồng thời, không tự đổi một bên. |
 
 ---
 
-## 3. Quy ước Điểm dừng, Nhịp thở & Chia lớp Timeline (`Production-Standard §7.4`)
+## 3. Quy ước Điểm dừng, Nhịp thở & Chia lớp Timeline (`D-212`)
 
-- **Chuẩn gửi model & Tag Allowlist:** `100%` chữ sạch `0` thẻ `[...]` trong cả `§3b` và `§4` (`--allow=""`). Không nhúng `<break>` SSML hay thẻ tạm dừng vào văn bản TTS.
-- **Khóa thời gian theo giọng thật (`Production-Standard §7.4`):**
-  1. Tạo từng tệp âm thanh riêng cho từng dòng `T001..T108` (`D-212`).
-  2. Đo chính xác độ dài thật (ms/s) của từng dòng sau khi sinh giọng; **tuyệt đối không chia thời gian theo số từ ước lượng**.
-  3. Khớp mốc bắt đầu/kết thúc của khung hình (`picture`), phụ đề đổi màu theo vai, chữ chạy karaoke và chuyển cảnh theo thời lượng thật đó.
-- **Nhạc nền & Điểm rơi cao trào:**
-  - `Cảnh 1`: Không chừa `2–3 s` im lặng ở đầu; câu `T001` vào ngay giây đầu tiên.
-  - `Cảnh 3, 7, 8`: Các dòng `T003–T005`, `T009–T012` là phần mới sửa ở `v9.1` (`H-1` tạo lại giọng cho riêng các dòng này nếu dựng nối tiếp `v15` → `v16`, xóa hoàn toàn giọng `Galland` và `Diyab`).
-  - `Cảnh 80`: Sau `T108`, chừa cửa sổ kết để hiển thị màn cuối ghi công & nguồn theo `Production-Standard §8`.
+- **Chuẩn gửi model & Tag Allowlist (Owner yêu cầu Audio Tags, 2026-12-16):** Giữ nguyên lời sạch trong §3b/§4 để đối chiếu, phụ đề và engine không hỗ trợ tag; thêm §4b EXPRESSIVE_TAGGED có **tag diễn xuất ngay trong payload TTS**. Không đồng nhất “0 tag nội bộ” với “0 tag diễn xuất”. Kết hợp profile giọng K1/K2 với khả năng model; không mặc định đổi engine. 
+- **Allowlist đề xuất cho EXPRESSIVE_TAGGED:** `[chuckles]`, `[confident]`, `[confused]`, `[conversational]`, `[curious]`, `[dryly]`, `[excited]`, `[measured]`, `[mischievously]`, `[sad]`, `[sarcastic]`, `[sober]`, `[surprised]`, `[thoughtful]`, `[warmly]`. *(Đã loại bỏ toàn bộ `BANNED_TAGS` của `.github/scripts/strip_voice_tags.py` [`D-006`]: thay `[whispers]` → `[measured]`/`[sober]`, `[serious]` → `[sober]`/`[measured]`, `[sighs]` → `[dryly]`, `[annoyed]` → `[conversational]` để giữ giọng tự nhiên, không kịch hóa quá trớn.)* Chỉ các thẻ đã duyệt mới đưa vào payload; không có mã nguồn E, ID, hướng dẫn dựng, markdown hay SSML. D-212/validator repo hiện ghi `--allow=""` trên khối `§4` (`strip_voice_tags.py --markdown --check --allow=""` đạt `0` tag).
+- **Phân lớp âm thanh:** Tag giọng và phản ứng bằng giọng (thì thầm, cười khẽ, thở dài…) nằm trong TTS. Tiếng vó ngựa, cửa đá, đồng tiền, trống, nhạc/BGM, khoảng lặng đo chính xác và SFX khác nằm ngoài TTS, phối ở timeline theo cue từng cảnh. Không nhét [music], [door creaks] hay mã SFX vào lời VO. Không lặp pause trong tag và timeline.
+- **Tách khoảng lặng ngoài tệp thu (`video-retime` / `timeline.json`):**
+  - `Cảnh 1`: Chừa khoảng lặng `~1,0–1,5 s` ngay sau câu `"— Đã đến lúc chưa?"` và một nhịp sau T006; T007 bật nhẹ chất người kể rồi nối T008 (Rev 2 §2).
+  - `Cảnh 3`: Chừa khoảng lặng ngắn lúc cửa đá đóng/mở; T038–T040 đọc liền như trò chuyện, T043 deadpan.
+  - `Cảnh 5`: T068–T075 là running joke; dừng chất đùa trước T078; dồn im lặng sau mật khẩu sai (`"— Lúa mạch ơi, mở ra!"` → `"Không có gì xảy ra."`).
+  - `Cảnh 7`: Tái sử dụng bố cục mở đầu với khoảng dừng ngắn sau `"— Đã đến lúc chưa?"` và `"— Chưa."`.
+  - `Cảnh 8`: Dừng nhạc đột ngột ở `"Bất chợt, tiếng trống ngừng lại."`, giữ khoảng lặng trước `"Tên thủ lĩnh ngã xuống."`.
+  - `Cảnh 9`: Chừa `~1,0–1,5 s` trước câu hỏi kết T182 và cửa sổ cuối cho màn nguồn/ghi công (`Production-Standard §8`).
 
 ---
 
-## 3b. Danh mục Một tệp mỗi câu (`D-212` — Chữ sạch `0` tag, `T001..T108`)
+### 3a. Kiểm diễn xuất và tính liên tục (Rev 2.2)
 
-| Mã | Cảnh | Người nói | Lời | Tệp dự kiến | Chỉ dẫn sắc thái (Delivery Cue) |
+- **Không đổi kiến trúc D-212:** 182 ID / 182 file, 6 ID thoại. Cue đạo diễn ở ngoài khối text; Audio Tag được chèn trực tiếp vào payload §4b khi chọn EXPRESSIVE_TAGGED. Tệp đã đổi lời/cue cần tạo lại thích hợp sau duyệt, không giả định audio cũ khớp.
+- **Khuyến nghị thử K1 trước, chưa chốt:** một giọng kể, biến hóa nhẹ trong 6 câu thoại. K2 là đối chứng khi cần tách vai; cùng một giọng của người trong chum ở T005 và T117, thủ lĩnh ở T029/T035, Cassim T069, Morgiana T122. Không lựa engine/ID/tune thay Owner.
+- **Context-first:** đọc/nghe test theo cụm beat hoặc cả cảnh, không xem từng câu là một lời độc lập. Khi engine hỗ trợ context thì cấp câu trước/sau qua cơ chế riêng, không đưa cue dài, tên vai hay thẻ nội bộ vào payload. Chỉ đưa Audio Tags đã duyệt của profile tagged. Nếu cần, thu liền cụm có kiểm soát rồi cắt theo ID theo quy chuẩn; phải bảo toàn lời và số tệp, không tự đổi rule repo. Kiểm cuối câu không rơi giọng đều; nối tự nhiên T063–T064, T071–T075, T100–T103, T118–T122, T153–T157.
+- **Scratch A/B:** Cảnh 1 T001–T012 (hook); Cảnh 3 T036–T045 (khóa/mật khẩu); Cảnh 4 T046–T064 (kế toán, hóng chuyện); Cảnh 5 T065–T082 (nhịp Cassim); Cảnh 7 T110–T134 (callback); Cảnh 8 T135–T159 (muối, đổi skin, trống, quan điểm); Cảnh 9 T165–T182 (phát âm/nguồn và kết). Thu cả cụm ở K1, thử K2 cùng đoạn thoại; nghe nối trong bối cảnh trước khi Owner chốt.
+- **QC độ duyên:** nghe trong cụm kể, hỏi câu đùa có thêm góc nhìn hay chỉ thêm từ meme. Không tự thêm tiếng cười hoặc hiệu ứng meme; đánh dấu câu gây khựng, lặp hoặc sai thời điểm để chỉnh. Cụm T068–075 khai triển running joke, T078 chuyển nghiêm phải nghe rõ khác biệt.
+- **QC audio sau thu:** nghe đúng từ/ngôi, tên, chuyển vai, ngữ điệu, khoảng ngắt, đồng âm T005/T117, không đọc ra chữ tag/cue, không click/pop ở nối câu; đo từng tệp thật rồi xây timeline. Không khóa tốc độ đọc cứng theo ước tính.
+
+---
+
+## 3b. Danh mục Một tệp mỗi câu (câu gốc CLEAN, T001..T182)
+
+| Mã | Cảnh | Vai đọc (`K1` / `K2`) | Lời | Tệp dự kiến | Chỉ dẫn sắc thái (Delivery Cue) |
 | :---: | :---: | :---: | :--- | :--- | :--- |
-
-| `T001` | `SC-01` | Narrator | Paris, đêm 27 tháng 5 năm 1709. Một học giả ngoài sáu mươi đang ghi nhật ký bên ánh nến. Ông chưa biết trang giấy này sắp gắn với một trong những truyện nổi tiếng nhất thế giới. | `voice/T001_narrator_sc01.wav` | Mở ngay giây đầu, trầm ổn, gợi tò mò |
-| `T002` | `SC-02` | Narrator | Người kể hôm ấy là Hanna Diyab, thanh niên Maronite từ Aleppo theo chân Paul Lucas sang Pháp. Khi ấy anh chưa có tên tuổi, chỉ có tài kể chuyện rất có duyên. | `voice/T002_narrator_sc02.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T003` | `SC-03` | Narrator | Tám năm sau, câu chuyện được in trong tập mười một bộ Nghìn lẻ một đêm bản tiếng Pháp. | `voice/T003_narrator_sc03.wav` | Dẫn mạch bình tĩnh (đổi từ thoại cũ sang lời dẫn ở v9.1) |
-| `T004` | `SC-03` | Narrator | Câu chuyện đi vào sách, còn người kể chỉ còn được nhắc trong nhật ký của Galland. | `voice/T004_narrator_sc03.wav` | Dẫn mạch bình tĩnh (đổi từ thoại cũ sang lời dẫn ở v9.1) |
-| `T005` | `SC-03` | Narrator | Galland đã mất hai năm trước khi sách in. Khâu quảng bá, đành nhờ hậu thế. | `voice/T005_narrator_sc03.wav` | Dẫn mạch bình tĩnh (đổi từ thoại cũ sang lời dẫn ở v9.1) |
-| `T006` | `SC-04` | Narrator | Nhưng có một chi tiết rất lạ: không bản thảo Ả Rập nào của Nghìn lẻ một đêm có trước thế kỷ mười tám chứa Ali Baba. Bản in cổ nhất của nó lại bằng tiếng Pháp. | `voice/T006_narrator_sc04.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T007` | `SC-05` | Narrator | Những truyện như Aladdin và Ali Baba được gọi là truyện mồ côi: nổi tiếng khắp thế giới, mà không rõ cha mẹ là ai. Nghe hơi buồn, nhưng drama thì đầy đủ. | `voice/T007_narrator_sc05.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T008` | `SC-06` | Narrator | Hai cuốn sách cũ nằm cạnh nhau trong im lặng, không cuốn nào chịu nhận mình là bản gốc. Ai là tác giả, lát nữa ta quay lại xử vụ này. | `voice/T008_narrator_sc06.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T009` | `SC-07` | Narrator | Trước hết cứ nghe truyện đã. Diyab kể, Galland ghi. | `voice/T009_narrator_sc07.wav` | Dẫn mạch bình tĩnh (đổi từ thoại cũ sang lời dẫn ở v9.1) |
-| `T010` | `SC-07` | Narrator | Và truyện bắt đầu thế này: có một người đốn củi nghèo tên là Ali Baba. | `voice/T010_narrator_sc07.wav` | Dẫn mạch bình tĩnh (đổi từ thoại cũ sang lời dẫn ở v9.1) |
-| `T011` | `SC-07` | Narrator | Một người tung hứng, một người bắt bóng, khán giả ba trăm năm sau vẫn đang ngồi xem. | `voice/T011_narrator_sc07.wav` | Dẫn mạch bình tĩnh (đổi từ thoại cũ sang lời dẫn ở v9.1) |
-| `T012` | `SC-08` | Narrator | Chuyện này mang từ Aleppo sang, hay do chính Diyab dựng nên? Không ai còn hỏi được anh nữa. | `voice/T012_narrator_sc08.wav` | Dẫn mạch bình tĩnh (đổi từ thoại cũ sang lời dẫn ở v9.1) |
-| `T013` | `SC-08` | Narrator | Điều chắc chắn chỉ là: Galland đã ghi tên người kể vào nhật ký của mình. | `voice/T013_narrator_sc08.wav` | Dẫn mạch bình tĩnh (đổi từ thoại cũ sang lời dẫn ở v9.1) |
-| `T014` | `SC-09` | Narrator | Chiếc bút lông nằm trên trang giấy trắng. Câu hỏi để cuối video: rốt cuộc ai mới là người kể đầu tiên? | `voice/T014_narrator_sc09.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T015` | `SC-10` | Narrator | Ở Ba Tư xưa, hai anh em hai số phận. Cassim nhà giàu cửa rộng, Ali Baba nhà nhỏ xíu. Cùng một gia đình, hai cuộc đời chẳng giống nhau chút nào. | `voice/T015_narrator_sc10.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T016` | `SC-11` | Narrator | Cassim cưới vợ giàu, giữ cửa hiệu, đếm tiền mỗi ngày. Cuộc sống của anh ta nhìn chung là ổn, chỉ có tính tham là chưa bao giờ được chữa. | `voice/T016_narrator_sc11.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T017` | `SC-12` | Narrator | Ali Baba thì nghèo, tài sản gồm ba con lừa và một tinh thần lao động rất bền. Mỗi sáng anh dắt lừa vào rừng đốn củi. | `voice/T017_narrator_sc12.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T018` | `SC-13` | Narrator | Trong rừng sâu, anh đốn củi như mọi ngày. Một ngày bình thường, cho đến khi nó không còn bình thường nữa. | `voice/T018_narrator_sc13.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T019` | `SC-14` | Narrator | Con đường rừng dẫn tới vách đá xa xa. Không khí bắt đầu có gì đó khác thường, như thể sắp có chuyện lớn xảy ra. | `voice/T019_narrator_sc14.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T020` | `SC-15` | Narrator | Nghe tiếng vó ngựa, Ali Baba leo tót lên cây nấp. Từ trên cao, anh sắp thấy điều không ai nên thấy. | `voice/T020_narrator_sc15.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T021` | `SC-16` | Narrator | Bốn mươi kỵ sĩ tràn vào khoảng trống. Bốn mươi người, không phải bốn, không phải mười bốn. Đếm kỹ nhé, lát nữa còn điểm danh. | `voice/T021_narrator_sc16.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T022` | `SC-17` | Narrator | Tên cầm đầu đứng trước vách đá, hô một câu: | `voice/T022_narrator_sc17.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T023` | `SC-17` | Chief | Vừng ơi, mở ra! | `voice/T023_chief_sc17.wav` | Dứt khoát, vang nhẹ (mật khẩu hang đá) |
-| `T024` | `SC-17` | Narrator | Đá tách ra như một cánh cửa. Mật khẩu thời xưa đơn giản mà hiệu quả. | `voice/T024_narrator_sc17.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T025` | `SC-18` | Narrator | Cánh cửa đá mở, ánh vàng hắt ra từ trong hang. Đây không phải hang động bình thường, đây là két sắt của bốn mươi tên cướp. | `voice/T025_narrator_sc18.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T026` | `SC-19` | Narrator | Bên trong là vàng, bạc, lụa là chất cao như núi. Nhìn thôi đã thấy mùi tiền, và cả mùi nguy hiểm đi kèm. | `voice/T026_narrator_sc19.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T027` | `SC-20` | Narrator | Bọn cướp khuân bao tải vào hang, từng bao một. Làm ăn phi pháp nhưng quy trình thì rất bài bản. | `voice/T027_narrator_sc20.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T028` | `SC-21` | Narrator | Bọn cướp ra khỏi hang, thủ lĩnh đếm đủ bốn mươi người, hô: | `voice/T028_narrator_sc21.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T029` | `SC-21` | Chief | Vừng ơi, đóng lại! | `voice/T029_chief_sc21.wav` | Dứt khoát, vang nhẹ (mật khẩu hang đá) |
-| `T030` | `SC-21` | Narrator | Cửa đá khép lại, rừng yên như chưa có gì xảy ra. | `voice/T030_narrator_sc21.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T031` | `SC-22` | Narrator | Ali Baba leo xuống, tiến lại gần vách đá. Tim đập thình thịch, nhưng cơ hội kiểu này không đến hai lần. | `voice/T031_narrator_sc22.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T032` | `SC-23` | Narrator | Anh nhắc lại mật khẩu, giọng run run: | `voice/T032_narrator_sc23.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T033` | `SC-23` | Ali | Vừng ơi, mở ra. | `voice/T033_ali_sc23.wav` | Hơi run nhưng rõ chữ (lần đầu thử mật khẩu) |
-| `T034` | `SC-23` | Narrator | Cửa mở. Khoảnh khắc này mà có nhạc nền thì chắc chắn là nhạc căng thẳng. | `voice/T034_narrator_sc23.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T035` | `SC-24` | Narrator | Trong hang, Ali Baba chỉ lấy vài bao tiền vàng, vừa đủ cho ba con lừa. Biết đủ là một kỹ năng sinh tồn rất quan trọng. | `voice/T035_narrator_sc24.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T036` | `SC-25` | Narrator | Chiều xuống, ba con lừa chở vàng về nhà. Ali Baba đi bên cạnh, cố tỏ ra bình thường như người vừa trúng số độc đắc. | `voice/T036_narrator_sc25.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T037` | `SC-26` | Wife | Vàng này ở đâu ra vậy? Anh vừa làm chuyện gì nguy hiểm phải không? | `voice/T037_wife_sc26.wav` | Lo lắng rồi dứt khoát giữ bí mật |
-| `T038` | `SC-26` | Ali | Anh chỉ lấy vài bao thôi. Hang của bốn mươi tên cướp, nhưng anh không tham. | `voice/T038_ali_sc26.wav` | Chân chất, điềm tĩnh |
-| `T039` | `SC-26` | Wife | Không tham là tốt. Nhưng bí mật này, hai ta phải giữ cho thật kín. | `voice/T039_wife_sc26.wav` | Lo lắng rồi dứt khoát giữ bí mật |
-| `T040` | `SC-27` | Narrator | Đêm đó, vợ chồng Ali Baba đổ vàng ra sàn đếm dưới đèn dầu. Nhà nghèo bỗng có một buổi tối rất khác mọi buổi tối. | `voice/T040_narrator_sc27.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T041` | `SC-28` | Narrator | Vợ Ali Baba sang nhà Cassim mượn cân. Vợ Cassim tò mò đến mức tự mình mở cuộc điều tra: nàng bôi mỡ dưới đĩa cân. | `voice/T041_narrator_sc28.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T042` | `SC-29` | Narrator | Chiếc cân trả về, một đồng tiền vàng dính lại dưới đĩa. Một đồng thôi, nhưng đủ làm lộ cả kho báu. Đúng là họa từ chi tiết nhỏ. | `voice/T042_narrator_sc29.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T043` | `SC-30` | Narrator | Vợ Cassim nhìn đồng tiền, sững sờ. Nhà nghèo kia cân cái gì mà ra vàng? Câu hỏi này sắp gây ra rất nhiều chuyện. | `voice/T043_narrator_sc30.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T044` | `SC-31` | Cassim | Nói thật đi. Số vàng ấy ở đâu ra? Không nói, ta báo quan. | `voice/T044_cassim_sc31.wav` | Tham lam, gắt gỏng, tự phụ |
-| `T045` | `SC-31` | Narrator | Cassim đến nhà em trai, mặt lạnh như đá. Anh em ruột, mà mở miệng ra là mùi tống tiền. | `voice/T045_narrator_sc31.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T046` | `SC-32` | Narrator | Ali Baba kể hết và đề nghị chia nửa kho báu. Anh hào phóng thật, hoặc chỉ muốn chuyện này kết thúc trong yên ổn. | `voice/T046_narrator_sc32.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T047` | `SC-33` | Narrator | Cassim lắc đầu, chỉ tay về phía rừng. Một nửa không đủ. Tham thì thâm, câu này ông bà nói cấm có sai. | `voice/T047_narrator_sc33.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T048` | `SC-34` | Cassim | Chia nửa? Em đùa à? Kho báu ấy phải là của anh. | `voice/T048_cassim_sc34.wav` | Tham lam, gắt gỏng, tự phụ |
-| `T049` | `SC-34` | Ali | Anh trai, vàng nhiều đến đâu cũng không bằng mạng sống. Nghe em, lấy một nửa thôi. | `voice/T049_ali_sc34.wav` | Chân chất, điềm tĩnh |
-| `T050` | `SC-34` | Cassim | Không. Sáng mai anh tự đi. Mật khẩu là gì, nói lại xem. | `voice/T050_cassim_sc34.wav` | Tham lam, gắt gỏng, tự phụ |
-| `T051` | `SC-35` | Narrator | Hôm sau Cassim dắt mười con la vào rừng. Mười con la, một tham vọng rất lớn, và một trí nhớ sắp phản chủ. | `voice/T051_narrator_sc35.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T052` | `SC-36` | Narrator | Cassim đứng trước vách đá, hô mật khẩu, cửa mở. Mọi thứ suôn sẻ đến mức anh ta quên mất mình đang bước vào hang của bốn mươi tên cướp. | `voice/T052_narrator_sc36.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T053` | `SC-37` | Narrator | Trong hang, anh ta chất vàng đầy bao, bao này nối bao khác. Nhìn vàng nhiều quá, não bắt đầu quên những thứ quan trọng. | `voice/T053_narrator_sc37.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T054` | `SC-38` | Cassim | Lúa mì ơi, mở ra! Lúa mạch ơi, mở ra! | `voice/T054_cassim_sc38.wav` | Hoảng loạn tăng dần khi quên mật khẩu |
-| `T055` | `SC-38` | Narrator | Gọi đủ thứ ngũ cốc, trừ đúng câu Vừng ơi. Quên mật khẩu ngay trong két sắt. | `voice/T055_narrator_sc38.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T056` | `SC-39` | Narrator | Anh ta hét vào vách đá đóng kín. Ngoài kia tiếng vó ngựa đến gần. Khán giả biết điều Cassim chưa biết: thời gian của anh ta đã hết. | `voice/T056_narrator_sc39.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T057` | `SC-40` | Narrator | Bốn mươi tên cướp trở về hang, thủ lĩnh đứng trước cửa đá. Đêm nay, trong hang có một vị khách không được mời. | `voice/T057_narrator_sc40.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T058` | `SC-41` | Narrator | Hôm sau Ali Baba đến hang và thấy điều mình sợ nhất. Anh mang anh trai về nhà trong im lặng, phủ củi che kín trên lưng lừa. | `voice/T058_narrator_sc41.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T059` | `SC-42` | Narrator | Morgiana, người hầu gái nhà Cassim, phao tin chủ nhà ốm nặng rồi qua đời. Nàng xử lý khủng hoảng nhanh hơn cả người trong nhà. | `voice/T059_narrator_sc42.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T060` | `SC-43` | Narrator | Ali Baba bịt mắt ông thợ giày già Mustapha, dẫn đi trong đêm để khâu lại thi thể Cassim cho nguyên vẹn. Bí mật được giữ, không ai trong phố biết. | `voice/T060_narrator_sc43.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T061` | `SC-44` | Morgiana | Ông thợ giày, ông chỉ cần khâu lại cho nguyên vẹn. Việc còn lại, đừng hỏi. | `voice/T061_morgiana_sc44.wav` | Bình tĩnh, thông minh, sắc sảo |
-| `T062` | `SC-44` | Ali | Morgiana nói đúng. Xong việc, tôi đưa ông về tận nhà, mắt vẫn bịt như lúc đến. | `voice/T062_ali_sc44.wav` | Chân chất, điềm tĩnh |
-| `T063` | `SC-45` | Narrator | Bọn cướp vào hang và sững lại: thi thể Cassim đã biến mất. Có kẻ thứ hai biết mật khẩu, và kẻ đó rất cẩn thận. | `voice/T063_narrator_sc45.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T064` | `SC-46` | Narrator | Một tên cướp xuống phố hỏi thăm ông thợ giày. Hắn điều tra khá bài bản. Chỉ tiếc đối thủ phía bên kia là Morgiana. | `voice/T064_narrator_sc46.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T065` | `SC-47` | Narrator | Mustapha bị bịt mắt, lần lại con đường trong đêm ấy và dừng đúng trước một cánh cửa. Tên cướp nấp trong bóng tối, ghi nhớ ngôi nhà. | `voice/T065_narrator_sc47.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T066` | `SC-48` | Chief | Đánh dấu cửa nhà nó. Đêm mai, cả bọn sẽ đến. | `voice/T066_chief_sc48.wav` | Lạnh, uy quyền, trầm gọn |
-| `T067` | `SC-48` | Narrator | Một dấu phấn nhỏ lên cánh cửa, một kế hoạch lớn. Tên cướp quay về báo tin. | `voice/T067_narrator_sc48.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T068` | `SC-49` | Narrator | Đêm đó Morgiana cúi xuống nhìn dấu phấn trên cửa, rồi ngẩng lên. Nàng hiểu ngay. Người tính không bằng Morgiana tính. | `voice/T068_narrator_sc49.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T069` | `SC-50` | Narrator | Nàng không xóa dấu. Nàng đánh dấu giống hệt lên mọi cánh cửa trong phố. Chơi vậy ai chơi lại, cả phố bỗng thành một bài toán đố. | `voice/T069_narrator_sc50.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T070` | `SC-51` | Narrator | Bọn cướp trở lại, đứng giữa phố đầy cửa giống nhau, ngơ ngác. Lần thứ hai chúng đánh dấu kín hơn, Morgiana vẫn nhân bản khắp phố. | `voice/T070_narrator_sc51.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T071` | `SC-52` | Narrator | Hai tên trinh sát lần lượt mất mạng vì thất bại. Cuối cùng tên cầm đầu tự đến, đứng trong bóng tối ghi nhớ từng chi tiết của ngôi nhà. | `voice/T071_narrator_sc52.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T072` | `SC-53` | Chief | Hai lần đánh dấu, hai lần thất bại. Trong nhà đó có một cái đầu rất thông minh. | `voice/T072_chief_sc53.wav` | Lạnh, uy quyền, trầm gọn |
-| `T073` | `SC-53` | Chief | Lần này ta tự đi. Không dấu phấn nữa, ta ghi nhớ bằng chính mắt mình. | `voice/T073_chief_sc53.wav` | Lạnh, uy quyền, trầm gọn |
-| `T074` | `SC-54` | Narrator | Vài ngày sau, một thương nhân dầu gõ cửa xin ngủ nhờ, theo sau là đoàn lừa chở ba mươi tám chum dầu. Khách này nhìn đâu cũng thấy dấu hiệu đáng ngờ. | `voice/T074_narrator_sc54.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T075` | `SC-55` | Narrator | Ali Baba hiếu khách, mở cổng đón vào, xếp chum dầu ngay ngắn trong sân. Anh không biết mình vừa mời cả một đội quân vào nhà. | `voice/T075_narrator_sc55.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T076` | `SC-56` | Narrator | Đêm xuống, ba mươi tám chum dầu xếp hàng trong sân dưới trăng. Nhìn thì yên bình, nhưng bên trong ba mươi bảy chum có người đang nín thở. | `voice/T076_narrator_sc56.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T077` | `SC-57` | Narrator | Đêm khuya, đèn của Morgiana cạn dầu. Nàng ra sân lấy dầu, và nghe tiếng thì thầm từ một chum: | `voice/T077_narrator_sc57.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T078` | `SC-57` | Chief | Đã đến lúc chưa? | `voice/T078_chief_sc57.wav` | Lạnh, uy quyền, trầm gọn |
-| `T079` | `SC-58` | Morgiana | Chưa. Chờ thêm chút nữa. | `voice/T079_morgiana_sc58.wav` | Hạ giọng trầm giả giọng thủ lĩnh |
-| `T080` | `SC-58` | Narrator | Nàng giả giọng tên cầm đầu, trả lời từng chum một. Ba mươi bảy chum, ba mươi bảy tiếng đáp. | `voice/T080_narrator_sc58.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T081` | `SC-59` | Narrator | Nàng vào bếp, đun sôi dầu lấy từ chum dầu thật duy nhất. Không hoảng, không gọi ai. Morgiana xử lý việc nhà theo cách rất riêng. | `voice/T081_narrator_sc59.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T082` | `SC-60` | Narrator | Trong bóng tối, nàng rót dầu sôi vào từng chum một. Sân nhà yên tĩnh trở lại, như chưa từng có đội quân nào ẩn nấp ở đây. | `voice/T082_narrator_sc60.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T083` | `SC-61` | Narrator | Nửa đêm, tên cầm đầu ra sân làm hiệu, không một tiếng đáp. Hắn hiểu ra, và trèo tường trốn mất trong đêm. | `voice/T083_narrator_sc61.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T084` | `SC-62` | Narrator | Sáng hôm sau, Ali Baba ra sân, Morgiana kể lại mọi chuyện. Ba mươi bảy tên cướp đã chết ngay trong những chiếc chum chúng dùng để ẩn nấp. | `voice/T084_narrator_sc62.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T085` | `SC-63` | Ali | Morgiana, nàng cứu cả nhà này. Từ hôm nay nàng là người tự do. | `voice/T085_ali_sc63.wav` | Chân chất, điềm tĩnh |
-| `T086` | `SC-63` | Morgiana | Chủ nhà đừng cảm ơn tôi. Chỉ cần nhớ: tên cầm đầu vẫn còn sống ngoài kia. | `voice/T086_morgiana_sc63.wav` | Bình tĩnh, thông minh, sắc sảo |
-| `T087` | `SC-64` | Narrator | Ali Baba trả tự do cho Morgiana ngay hôm ấy. Nhưng tên cầm đầu còn sống, và hắn cải trang thành thương nhân vải, mở cửa hiệu trong chợ. | `voice/T087_narrator_sc64.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T088` | `SC-65` | Narrator | Hắn kết bạn với con trai Ali Baba, tặng quà, mời ăn. Từ kẻ thù thành bạn thân, hắn diễn còn thật hơn cả người thật. | `voice/T088_narrator_sc65.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T089` | `SC-66` | Narrator | Cuối cùng hắn được mời về nhà Ali Baba ăn tối. Hắn bước qua cổng, mỉm cười. Hắn đã chờ ngày này rất lâu rồi. | `voice/T089_narrator_sc66.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T090` | `SC-67` | Son | Thương nhân, vải của ông đẹp thật. Cha tôi mà thấy chắc sẽ thích. | `voice/T090_son_sc67.wav` | Thân thiện, tự nhiên, tin người |
-| `T091` | `SC-67` | Chief | Vậy mời ta về nhà cậu ăn tối đi. Ta cũng muốn gặp người cha hào phóng ấy. | `voice/T091_chief_sc67.wav` | Lạnh, uy quyền, trầm gọn |
-| `T092` | `SC-68` | Narrator | Bữa tối diễn ra dưới ánh nến, khách quý ngồi giữa nhà. Không khí ấm cúng, trừ một người đang tính chuyện trả thù. | `voice/T092_narrator_sc68.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T093` | `SC-69` | Narrator | Morgiana nhìn vị khách từ cửa, nhận ra ngay, và thấy con dao găm giấu trong áo hắn. | `voice/T093_narrator_sc69.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T094` | `SC-69` | Morgiana | Thưa chủ nhà, cho tôi múa một điệu mua vui cho khách. | `voice/T094_morgiana_sc69.wav` | Bình tĩnh, thông minh, sắc sảo |
-| `T095` | `SC-69` | Narrator | Im lặng của Morgiana thường báo hiệu sắp có biến lớn. | `voice/T095_narrator_sc69.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T096` | `SC-70` | Narrator | Nàng xin múa một điệu múa dao găm mua vui cho khách. Điệu múa đẹp, dao sáng loáng, và càng lúc càng gần vị khách. | `voice/T096_narrator_sc70.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T097` | `SC-71` | Narrator | Điệu múa lên đến cao trào, vị khách giật mình lùi lại. Tiếng vỗ tay chưa dứt thì câu chuyện bốn mươi tên cướp đã kết thúc tại bàn ăn. | `voice/T097_narrator_sc71.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T098` | `SC-72` | Narrator | Cả nhà sững sờ, Ali Baba giận dữ vì tưởng nàng giết khách vô tội. Morgiana mở áo kẻ chết, chỉ con dao giấu trong đó. Mọi chuyện sáng tỏ. | `voice/T098_narrator_sc72.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T099` | `SC-73` | Narrator | Từ đó gia đình sống yên ổn. Người cứu cả nhà hết lần này đến lần khác cuối cùng cũng được sống cuộc đời của chính mình. | `voice/T099_narrator_sc73.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T100` | `SC-74` | Ali | Morgiana, sao nàng ra tay với khách của ta? | `voice/T100_ali_sc74.wav` | Sửng sốt rồi nhận ra chân tướng |
-| `T101` | `SC-74` | Morgiana | Nhìn con dao giấu trong áo hắn đi, rồi hãy trách tôi. | `voice/T101_morgiana_sc74.wav` | Bình tĩnh, thông minh, sắc sảo |
-| `T102` | `SC-74` | Ali | Trời ơi. Nàng lại cứu cả nhà này một lần nữa. | `voice/T102_ali_sc74.wav` | Sửng sốt rồi nhận ra chân tướng |
-| `T103` | `SC-75` | Narrator | Morgiana được gả cho con trai Ali Baba, tiệc cưới ấm cúng trong sân nhà. Từ người hầu thành người nhà, cái kết rất có hậu. | `voice/T103_narrator_sc75.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T104` | `SC-76` | Narrator | Bí mật hang đá được giữ kín trong gia đình. Cánh cửa đá vẫn nằm im trong rừng, chờ một mật khẩu không ai còn dùng nữa. | `voice/T104_narrator_sc76.wav` | Kể chuyện người lớn tự nhiên, rõ nhịp câu |
-| `T105` | `SC-77` | Narrator | Quay lại Paris và câu hỏi tác giả. Trong thư viện cổ, bản thảo Pháp và Ả Rập nằm cạnh nhau, vẫn chưa ai chịu nhường ai. | `voice/T105_narrator_sc77.wav` | Lắng nhịp, đặt trọng tâm vào câu hỏi nguồn gốc |
-| `T106` | `SC-78` | Narrator | Năm 1910, Duncan Macdonald công bố một bản thảo tiếng Ả Rập ở Oxford. Tưởng như bản gốc cuối cùng đã xuất hiện sau hai trăm năm chờ đợi. | `voice/T106_narrator_sc78.wav` | Lắng nhịp, đặt trọng tâm vào câu hỏi nguồn gốc |
-| `T107` | `SC-79` | Narrator | Nhưng Muhsin Mahdi chứng minh đó là bản Jean Varsy dịch ngược từ tiếng Pháp của Galland ở thế kỷ mười chín. Vậy ai là tác giả: Galland, Diyab, hay những người kể vô danh trước đó? | `voice/T107_narrator_sc79.wav` | Lắng nhịp, đặt trọng tâm vào câu hỏi nguồn gốc |
-| `T108` | `SC-80` | Narrator | Chiếc ghế người kể chuyện trống không bên ngọn đèn, trời vừa sáng. Có bao nhiêu truyện nổi tiếng đang mang tên người ghi chép, thay vì người kể đầu tiên? | `voice/T108_narrator_sc80.wav` | Lắng nhịp, đặt trọng tâm vào câu hỏi nguồn gốc |
+| `T001` | `SC-01` | Narrator | Một người buôn dầu gõ cửa xin ngủ nhờ. | `voice/T001_narrator_sc01.wav` | Nhanh vừa, bí ẩn; tựa một cảnh đã xảy ra, không lê thê |
+| `T002` | `SC-01` | Narrator | Chủ nhà mở cửa, cho đoàn la chở ba mươi tám chiếc chum vào sân. | `voice/T002_narrator_sc01.wav` | Nhanh vừa, bí ẩn; tựa một cảnh đã xảy ra, không lê thê |
+| `T003` | `SC-01` | Narrator | Đêm xuống, một cô gái ra sân lấy dầu. | `voice/T003_narrator_sc01.wav` | Nhanh vừa, bí ẩn; tựa một cảnh đã xảy ra, không lê thê |
+| `T004` | `SC-01` | Narrator | Từ chiếc chum gần nhất, bỗng có tiếng người thì thầm: | `voice/T004_narrator_sc01.wav` | Nhanh vừa, bí ẩn; tựa một cảnh đã xảy ra, không lê thê |
+| `T005` | `SC-01` | Narrator / Giọng trong chum | Đã đến lúc chưa? | `voice/T005_thoai_sc01.wav` | Thì thầm gần và gấp; nối âm sắc với T117 |
+| `T006` | `SC-01` | Narrator | Cô đứng sững. | `voice/T006_narrator_sc01.wav` | Ngạc nhiên bị nén; không ngắt thứ tự phản ứng |
+| `T007` | `SC-01` | Narrator | Chum dầu mà biết nói thì chuyến này hơi sai sai rồi. | `voice/T007_narrator_sc01.wav` | Narrator aside — hơi ngạc nhiên, nói như chợt bình luận; nhẹ, không gào |
+| `T008` | `SC-01` | Narrator | Ali Baba không biết mình vừa đón ai vào nhà. | `voice/T008_narrator_sc01.wav` | Ngạc nhiên bị nén; không ngắt thứ tự phản ứng |
+| `T009` | `SC-01` | Narrator | Vâng, đây chính là truyện có câu thần chú huyền thoại: Vừng ơi, mở ra! | `voice/T009_narrator_sc01.wav` | Hào hứng thân mật, nhấn câu thần chú quen thuộc |
+| `T010` | `SC-01` | Narrator | Nhưng tin tôi đi, kho vàng chưa phải thứ rắc rối nhất trong truyện này. | `voice/T010_narrator_sc01.wav` | Giọng mời gọi, hơi nháy mắt bằng ngữ điệu |
+| `T011` | `SC-01` | Narrator | Đến cuối, ta còn lật lại hồ sơ xem ai đã kể câu chuyện ấy. | `voice/T011_narrator_sc01.wav` | Trò chuyện, hứa lớp khám phá chứ không dạy lịch sử |
+| `T012` | `SC-01` | Narrator | Hãy trở về một thành phố ở Ba Tư, nơi có hai anh em. | `voice/T012_narrator_sc01.wav` | Ấm và rõ lời hứa; chuyển sang giọng kể cổ |
+| `T013` | `SC-02` | Narrator | Cha mất, Cassim và Ali Baba chia nhau một gia sản không đáng là bao. | `voice/T013_narrator_sc02.wav` | Bình thản, đối lập hai số phận qua chi tiết |
+| `T014` | `SC-02` | Narrator | Gia sản chia đều, còn vận may thì hình như chia hơi thiên vị. | `voice/T014_narrator_sc02.wav` | Deadpan nhẹ ở vận may chia thiên vị; không lên lớp |
+| `T015` | `SC-02` | Narrator | Cassim cưới một góa phụ giàu có, tiếp quản việc buôn bán, có cửa hàng và người phục dịch. | `voice/T015_narrator_sc02.wav` | Bình thản, đối lập hai số phận qua chi tiết |
+| `T016` | `SC-02` | Narrator | Ali Baba cưới một người phụ nữ cũng nghèo như mình. | `voice/T016_narrator_sc02.wav` | Bình thản, đối lập hai số phận qua chi tiết |
+| `T017` | `SC-02` | Narrator | Anh có ba con lừa, sống bằng nghề đốn củi. | `voice/T017_narrator_sc02.wav` | Bình thản, đối lập hai số phận qua chi tiết |
+| `T018` | `SC-02` | Narrator | Một người sáng ra đếm tiền. | `voice/T018_narrator_sc02.wav` | Nói thẳng, vừa đủ tạo cặp đối lập với T019 |
+| `T019` | `SC-02` | Narrator | Người kia sáng ra đếm xem hôm nay chặt được bao nhiêu bó củi. | `voice/T019_narrator_sc02.wav` | Ngắt rất nhẹ trước bó củi; kiểu kể hóm hỉnh |
+| `T020` | `SC-02` | Narrator | Từ ngày giàu lên, Cassim hầu như chẳng còn coi Ali Baba là em mình. | `voice/T020_narrator_sc02.wav` | Bình thản, đối lập hai số phận qua chi tiết |
+| `T021` | `SC-02` | Narrator | Thế mà hôm nay Ali Baba sắp có màn đổi đời khiến hội đi làm thuê nghe xong chỉ biết ao ước. | `voice/T021_narrator_sc02.wav` | Giọng cà khịa gần gũi với người đi làm; không la |
+| `T022` | `SC-02` | Narrator | Hôm ấy, khi đang gom củi, anh nghe tiếng vó ngựa dồn dập. | `voice/T022_narrator_sc02.wav` | Nâng nhẹ sức tò mò; câu sau kéo sang Cảnh 3 |
+| `T023` | `SC-03` | Narrator | Sợ bị phát hiện, Ali Baba trèo lên một cây lớn, nấp sau tán lá. | `voice/T023_narrator_sc03.wav` | Thấp giọng, quan sát từ tán cây; tăng sự chờ đợi |
+| `T024` | `SC-03` | Narrator | Đoàn kỵ sĩ dừng lại gần đó. | `voice/T024_narrator_sc03.wav` | Thấp giọng, quan sát từ tán cây; tăng sự chờ đợi |
+| `T025` | `SC-03` | Narrator | Anh đếm được bốn mươi người, một quân số đủ để anh quyết định không thắc mắc thành tiếng. | `voice/T025_narrator_sc03.wav` | Đếm thật, rồi aside hóm hỉnh; nhỏ giọng vì đang nấp |
+| `T026` | `SC-03` | Narrator | Túi nào túi nấy nặng trịch, mà điểm hẹn lại là một vách núi. | `voice/T026_narrator_sc03.wav` | Thấp giọng, quan sát từ tán cây; tăng sự chờ đợi |
+| `T027` | `SC-03` | Narrator | Họ buộc ngựa rồi tiến về phía vách núi. | `voice/T027_narrator_sc03.wav` | Thấp giọng, quan sát từ tán cây; tăng sự chờ đợi |
+| `T028` | `SC-03` | Narrator | Người dẫn đầu vạch bụi cây trước vách đá và cất tiếng: | `voice/T028_narrator_sc03.wav` | Thấp giọng, quan sát từ tán cây; tăng sự chờ đợi |
+| `T029` | `SC-03` | Narrator / Thủ lĩnh | Vừng ơi, mở ra! | `voice/T029_thoai_sc03.wav` | Thần chú rõ, bình thản mà có uy |
+| `T030` | `SC-03` | Narrator | Một cánh cửa mở ra giữa vách đá. | `voice/T030_narrator_sc03.wav` | Ngạc nhiên rồi nén nhịp; để cửa đá có khoảng thở |
+| `T031` | `SC-03` | Narrator | Từng người biến mất vào trong. | `voice/T031_narrator_sc03.wav` | Ngạc nhiên rồi nén nhịp; để cửa đá có khoảng thở |
+| `T032` | `SC-03` | Narrator | Đóng lại cái là vách núi trông như chưa từng có cửa. | `voice/T032_narrator_sc03.wav` | Ngạc nhiên rồi nén nhịp; để cửa đá có khoảng thở |
+| `T033` | `SC-03` | Narrator | Ali Baba nín thở chờ đến khi họ trở ra. | `voice/T033_narrator_sc03.wav` | Ngạc nhiên rồi nén nhịp; để cửa đá có khoảng thở |
+| `T034` | `SC-03` | Narrator | Tên thủ lĩnh nói: | `voice/T034_narrator_sc03.wav` | Ngạc nhiên rồi nén nhịp; để cửa đá có khoảng thở |
+| `T035` | `SC-03` | Narrator / Thủ lĩnh | Vừng ơi, đóng lại! | `voice/T035_thoai_sc03.wav` | Cùng âm sắc giọng thủ lĩnh với T029; chắc, gọn |
+| `T036` | `SC-03` | Narrator | Tiếng vó ngựa xa dần. | `voice/T036_narrator_sc03.wav` | Từ dè chừng sang tò mò; T039–040 nối ý, không gào |
+| `T037` | `SC-03` | Narrator | Ali Baba trèo xuống. | `voice/T037_narrator_sc03.wav` | Từ dè chừng sang tò mò; T039–040 nối ý, không gào |
+| `T038` | `SC-03` | Narrator | Mật khẩu thì nghe được rồi, nhưng cái hang có xác thực hai lớp không nhỉ? | `voice/T038_narrator_sc03.wav` | Tò mò thực sự, chuyển sang câu hỏi bảo mật rất đời thường |
+| `T039` | `SC-03` | Narrator | Anh thử lặp lại câu thần chú. | `voice/T039_narrator_sc03.wav` | Từ dè chừng sang tò mò; T039–040 nối ý, không gào |
+| `T040` | `SC-03` | Narrator | Cửa mở thật; tôi chấm năm sao trải nghiệm người dùng, một sao bảo mật. | `voice/T040_narrator_sc03.wav` | Deadpan nhận xét hệ thống bảo mật sau khi cửa mở; quay lại kỳ ảo |
+| `T041` | `SC-03` | Narrator | Ánh sáng lọt qua một lỗ thông bên trên, soi những đống vàng bạc, những cuộn vải quý, những túi tiền mà băng cướp tích cóp qua nhiều năm. | `voice/T041_narrator_sc03.wav` | Thích thú trước kho báu; nụ cười nhẹ ở chi tiết lưng lừa |
+| `T042` | `SC-03` | Narrator | Anh lấy vừa sức ba con lừa, phủ củi lên vàng rồi đóng cửa hang. | `voice/T042_narrator_sc03.wav` | Thích thú trước kho báu; nụ cười nhẹ ở chi tiết lưng lừa |
+| `T043` | `SC-03` | Narrator | Sáng đi đốn củi, chiều đã có tiền nghỉ hưu sớm; riêng ba con lừa thì hôm ấy tăng ca. | `voice/T043_narrator_sc03.wav` | Punchline người đi làm và ba con lừa tăng ca; hạ giọng ở cuối |
+| `T044` | `SC-03` | Narrator | Thứ hời nhất không phải mấy túi vàng, mà là mật khẩu của cả kho. | `voice/T044_narrator_sc03.wav` | Hạ cười, gài mật khẩu quý hơn vàng |
+| `T045` | `SC-03` | Narrator | Anh chỉ không ngờ một đồng tiền duy nhất sắp làm lộ cả hai. | `voice/T045_narrator_sc03.wav` | Mỉa mai kín, gài đồng tiền sang cảnh sau |
+| `T046` | `SC-04` | Narrator | Ali Baba đóng cửa, trút vàng xuống trước mặt vợ. | `voice/T046_narrator_sc04.wav` | Đời thường, duyên nhẹ; nhấn đối lập đếm/đong |
+| `T047` | `SC-04` | Narrator | Hai người bắt đầu đếm. | `voice/T047_narrator_sc04.wav` | Đời thường, duyên nhẹ; nhấn đối lập đếm/đong |
+| `T048` | `SC-04` | Narrator | Cứ đếm thủ công kiểu này chắc phải mở hẳn một phòng kế toán. | `voice/T048_narrator_sc04.wav` | Aside kế toán, mỉa mai nhẹ; nối ý câu đếm vàng |
+| `T049` | `SC-04` | Narrator | Anh muốn chôn tiền cho kín. | `voice/T049_narrator_sc04.wav` | Đời thường, duyên nhẹ; nhấn đối lập đếm/đong |
+| `T050` | `SC-04` | Narrator | Còn vợ anh muốn biết số dư tài khoản nhà mình lên tới đâu rồi. | `voice/T050_narrator_sc04.wav` | Giọng bình vui về số dư, không làm giọng bà vợ lố |
+| `T051` | `SC-04` | Narrator | Bà sang nhà Cassim mượn một cái đấu, thứ dùng để đong thóc gạo. | `voice/T051_narrator_sc04.wav` | Đời thường, duyên nhẹ; nhấn đối lập đếm/đong |
+| `T052` | `SC-04` | Narrator | Nghe vậy, chị dâu bật ngay chế độ hóng chuyện. | `voice/T052_narrator_sc04.wav` | Hóm hỉnh như thấy bạn mình hóng chuyện, chỉ nhấn nhẹ |
+| `T053` | `SC-04` | Narrator | Nhà nghèo ấy có thứ gì nhiều đến mức phải mượn đấu? | `voice/T053_narrator_sc04.wav` | Đời thường, duyên nhẹ; nhấn đối lập đếm/đong |
+| `T054` | `SC-04` | Narrator | Bà bôi một lớp mỡ dưới đáy đấu rồi mới đưa cho em dâu. | `voice/T054_narrator_sc04.wav` | Kín đáo, nhỏ giọng; để hình ảnh làm reveal |
+| `T055` | `SC-04` | Narrator | Đến lúc nhận lại cái đấu, chị dâu lật đáy lên và thấy: | `voice/T055_narrator_sc04.wav` | Kín đáo, nhỏ giọng; để hình ảnh làm reveal |
+| `T056` | `SC-04` | Narrator | Một đồng tiền vàng. | `voice/T056_narrator_sc04.wav` | Reveal — một đồng vàng, dừng ngắn |
+| `T057` | `SC-04` | Narrator | Giấu vàng kín như bưng, cuối cùng bí mật lại bay màu vì đúng một đồng. | `voice/T057_narrator_sc04.wav` | Deadpan bí mật bay màu; nhấn một đồng, không thêm tiếng cười |
+| `T058` | `SC-04` | Narrator | Sáng hôm sau, Cassim tìm đến nhà em. | `voice/T058_narrator_sc04.wav` | Từ trớ trêu sang đối đầu; không caricature Cassim |
+| `T059` | `SC-04` | Narrator | Đến nước này, ông anh đem luôn chuyện tố cáo ra dọa em mình. | `voice/T059_narrator_sc04.wav` | Trở về căng thẳng thật; tránh hài |
+| `T060` | `SC-04` | Narrator | Ali Baba đành kể chuyện hang đá, mật khẩu, rồi đề nghị chia sẻ kho báu. | `voice/T060_narrator_sc04.wav` | Từ trớ trêu sang đối đầu; không caricature Cassim |
+| `T061` | `SC-04` | Narrator | Nhưng Cassim không muốn được chia tiền, ông muốn có luôn quyền truy cập kho vàng. | `voice/T061_narrator_sc04.wav` | Aside quyền truy cập, nối callback bảo mật |
+| `T062` | `SC-04` | Narrator | Ông chuẩn bị hẳn mười con la kéo rương lớn, xác định chơi một chuyến tất tay. | `voice/T062_narrator_sc04.wav` | Tinh nghịch nhưng gọn, nhấn tất tay |
+| `T063` | `SC-04` | Narrator | Khâu vận chuyển đã xong. | `voice/T063_narrator_sc04.wav` | Nhịp như tổng kết một kế hoạch rất chuyên nghiệp |
+| `T064` | `SC-04` | Narrator | Chỉ cần nhớ một thứ bé tí: tên hạt vừng. | `voice/T064_narrator_sc04.wav` | Hạt vừng là setup; nói gọn, không ngắt quá lâu |
+| `T065` | `SC-05` | Narrator | Cassim tìm thấy vách đá, đọc mật khẩu. | `voice/T065_narrator_sc05.wav` | Tự tin, hào hứng rồi chững lại |
+| `T066` | `SC-05` | Narrator | Cửa mở rồi khép lại sau lưng ông. | `voice/T066_narrator_sc05.wav` | Tự tin, hào hứng rồi chững lại |
+| `T067` | `SC-05` | Narrator | Ông kéo những bao vàng lớn ra gần cửa, tính xem còn nhét thêm được bao nhiêu. | `voice/T067_narrator_sc05.wav` | Tự tin, hào hứng rồi chững lại |
+| `T068` | `SC-05` | Narrator | Đầy đủ cả rồi, giờ chỉ việc đăng xuất. | `voice/T068_narrator_sc05.wav` | Deadpan đăng xuất; rất tự nhiên, không kéo dài |
+| `T069` | `SC-05` | Narrator / Cassim | Lúa mạch ơi, mở ra! | `voice/T069_thoai_sc05.wav` | Cassim gọi đầy tự tin; sau thoại chờ một nhịp |
+| `T070` | `SC-05` | Narrator | Không có gì xảy ra. | `voice/T070_narrator_sc05.wav` | Khựng thật, không meme âm thanh |
+| `T071` | `SC-05` | Narrator | Cassim thử lại. | `voice/T071_narrator_sc05.wav` | Bối rối |
+| `T072` | `SC-05` | Narrator | Lúa mì. | `voice/T072_narrator_sc05.wav` | Thử một đáp án khác như tự nhiên |
+| `T073` | `SC-05` | Narrator | Rồi cả một danh sách ngũ cốc. | `voice/T073_narrator_sc05.wav` | Nói nhanh nhẹ, không cường điệu |
+| `T074` | `SC-05` | Narrator | Một pha tự hủy chỉ vì không qua nổi bài kiểm tra một câu. | `voice/T074_narrator_sc05.wav` | Narrator aside — tiếc và hơi bật cười vì nghịch lý |
+| `T075` | `SC-05` | Narrator | Khổ nỗi, cái hang này lại không có nút quên mật khẩu. | `voice/T075_narrator_sc05.wav` | Chốt callback mật khẩu, giọng khô, không hype |
+| `T076` | `SC-05` | Narrator | Mới phút trước ông còn lo không đủ rương. | `voice/T076_narrator_sc05.wav` | Nhịp giảm, chuẩn bị cảm giác bế tắc |
+| `T077` | `SC-05` | Narrator | Giờ thì cả hang vàng chẳng giúp ông nhớ nổi một từ. | `voice/T077_narrator_sc05.wav` | Hạ giọng, câu này không còn là đùa |
+| `T078` | `SC-05` | Narrator | Rồi có tiếng động phía sau vách đá. | `voice/T078_narrator_sc05.wav` | Dừng hài hoàn toàn, nói nhỏ căng |
+| `T079` | `SC-05` | Narrator | Băng cướp đã trở về. | `voice/T079_narrator_sc05.wav` | Căng, không bồi joke |
+| `T080` | `SC-05` | Narrator | Tối hôm đó, Cassim không về nhà. | `voice/T080_narrator_sc05.wav` | Mất mát, đọc trầm |
+| `T081` | `SC-05` | Narrator | Vợ ông chờ mãi, cuối cùng nhờ Ali Baba đi tìm. | `voice/T081_narrator_sc05.wav` | Lo lắng thật |
+| `T082` | `SC-05` | Narrator | Người em đến hang và phát hiện Cassim đã bị giết. | `voice/T082_narrator_sc05.wav` | Tiết chế và nghiêm |
+| `T083` | `SC-05` | Narrator | Ali Baba đưa thi thể anh trai về thành. | `voice/T083_narrator_sc05.wav` | Trầm, thông cảm; Morgiana xuất hiện rõ vai trò |
+| `T084` | `SC-05` | Narrator | Nhưng nếu hàng xóm biết Cassim chết thế nào, người ta sẽ đặt câu hỏi. | `voice/T084_narrator_sc05.wav` | Trầm, thông cảm; Morgiana xuất hiện rõ vai trò |
+| `T085` | `SC-05` | Narrator | Những câu hỏi ấy có thể dẫn thẳng về hang kho báu. | `voice/T085_narrator_sc05.wav` | Trầm, thông cảm; Morgiana xuất hiện rõ vai trò |
+| `T086` | `SC-05` | Narrator | Ali Baba nhờ đến Morgiana, một cô gái đang sống trong thân phận nô lệ tại nhà Cassim. | `voice/T086_narrator_sc05.wav` | Trầm, thông cảm; Morgiana xuất hiện rõ vai trò |
+| `T087` | `SC-05` | Narrator | Cô bí mật nhờ người thợ giày Baba Mustapha chuẩn bị thi thể và thu xếp để hàng xóm tưởng Cassim qua đời vì bệnh. | `voice/T087_narrator_sc05.wav` | Trầm, thông cảm; Morgiana xuất hiện rõ vai trò |
+| `T088` | `SC-05` | Narrator | Một đám tang diễn ra trước mắt cả khu phố mà không ai biết chuyện trong rừng. | `voice/T088_narrator_sc05.wav` | Trầm, thông cảm; Morgiana xuất hiện rõ vai trò |
+| `T089` | `SC-05` | Narrator | Theo bản truyện xưa, Ali Baba sau đó cưới góa phụ của anh trai và chuyển đến nhà Cassim. | `voice/T089_narrator_sc05.wav` | Trầm, thông cảm; Morgiana xuất hiện rõ vai trò |
+| `T090` | `SC-05` | Narrator | Tưởng mọi chuyện đã khép lại. | `voice/T090_narrator_sc05.wav` | Nhẹ đi rồi tăng căng thẳng; nhấn bí mật chưa chấm dứt |
+| `T091` | `SC-05` | Narrator | Nhưng khi băng cướp quay về hang, thi thể Cassim đã biến mất. | `voice/T091_narrator_sc05.wav` | Nhẹ đi rồi tăng căng thẳng; nhấn bí mật chưa chấm dứt |
+| `T092` | `SC-05` | Narrator | Chúng biết còn một người nữa giữ bí mật. | `voice/T092_narrator_sc05.wav` | Nhẹ đi rồi tăng căng thẳng; nhấn bí mật chưa chấm dứt |
+| `T093` | `SC-06` | Narrator | Một tên cướp vào thành dò hỏi. | `voice/T093_narrator_sc06.wav` | Tò mò, quan sát, không nói trước mẹo, liền mạch |
+| `T094` | `SC-06` | Narrator | Hắn gặp người thợ giày Baba Mustapha, người đang khá hào hứng flex tay nghề khác thường của mình. | `voice/T094_narrator_sc06.wav` | Hóm hỉnh về tật khoe tay nghề, không nhắc cái chết kiểu hài |
+| `T095` | `SC-06` | Narrator | Được trả tiền, người thợ dẫn hắn lần lại đường đến nhà; hắn đánh một dấu phấn lên cửa. | `voice/T095_narrator_sc06.wav` | Tò mò, quan sát, không nói trước mẹo, liền mạch |
+| `T096` | `SC-06` | Narrator | Morgiana bước ra ngoài và trông thấy dấu phấn. | `voice/T096_narrator_sc06.wav` | Tò mò, quan sát, không nói trước mẹo, liền mạch |
+| `T097` | `SC-06` | Narrator | Cô không biết ai để lại, càng không biết để làm gì. | `voice/T097_narrator_sc06.wav` | Tò mò, quan sát, không nói trước mẹo, liền mạch |
+| `T098` | `SC-06` | Narrator | Nói thật, ai tự nhiên thấy cửa nhà mình có dấu lạ mà chẳng hơi rén? | `voice/T098_narrator_sc06.wav` | Xưng như người kể đặt mình vào tình huống; câu hỏi đời thường |
+| `T099` | `SC-06` | Narrator | Morgiana lấy phấn, đi dọc khu phố. | `voice/T099_narrator_sc06.wav` | Dí dỏm kín; nhịp chỉ cửa tăng dần; dừng ngay trước reveal cả phố |
+| `T100` | `SC-06` | Narrator | Khi dẫn thủ lĩnh tới, tên cướp chỉ tay về phía một cánh cửa. | `voice/T100_narrator_sc06.wav` | Tự tin lúc đầu; tăng nhịp qua T101–102 |
+| `T101` | `SC-06` | Narrator | Rồi nhìn sang cánh thứ hai. | `voice/T101_narrator_sc06.wav` | Do dự, nhìn sang cửa khác |
+| `T102` | `SC-06` | Narrator | Ơ, cánh bên kia cũng có. | `voice/T102_narrator_sc06.wav` | Ơ nhỏ, ngạc nhiên, narrator tái hiện tình huống |
+| `T103` | `SC-06` | Narrator | Cả dãy cửa đều có dấu giống nhau; Morgiana vừa cho cả khu phố mặc đồng phục. | `voice/T103_narrator_sc06.wav` | Punchline cả phố giống đồng phục; giữ nhịp khô |
+| `T104` | `SC-06` | Narrator | Tên do thám bị giết vì thất bại. | `voice/T104_narrator_sc06.wav` | Tắt hài, mô tả kết cục gián tiếp |
+| `T105` | `SC-06` | Narrator | Một tên khác thử đánh dấu bằng màu khác. | `voice/T105_narrator_sc06.wav` | Trở lại nguy hiểm; không hài ở cái chết, chốt mở cửa |
+| `T106` | `SC-06` | Narrator | Morgiana nhìn thấy và cho cả phố đổi màu theo. | `voice/T106_narrator_sc06.wav` | Mỉa mai kín ở chi tiết cả phố đổi màu |
+| `T107` | `SC-06` | Narrator | Lần thứ hai cũng thất bại, kẻ do thám thứ hai mất mạng. | `voice/T107_narrator_sc06.wav` | Trở lại cảnh nghiêm, không châm chọc cái chết |
+| `T108` | `SC-06` | Narrator | Lần thứ ba, thủ lĩnh đích thân tìm đến rồi ghi nhớ ngôi nhà. | `voice/T108_narrator_sc06.wav` | Trở lại nguy hiểm; không hài ở cái chết, chốt mở cửa |
+| `T109` | `SC-06` | Narrator | Lần này, chính Ali Baba còn mở cửa mời hắn vào cơ. | `voice/T109_narrator_sc06.wav` | Mỉa mai nhẹ rồi chốt suspense |
+| `T110` | `SC-07` | Narrator | Trở lại với vị khách và đoàn la ở đầu câu chuyện. | `voice/T110_narrator_sc07.wav` | Trở lại hook nhưng mở rộng bối cảnh; nhỏ dần theo đèn tắt |
+| `T111` | `SC-07` | Narrator | Ali Baba nhiệt tình đón vào, cho xếp hàng hóa ngoài sân. | `voice/T111_narrator_sc07.wav` | Trở lại hook nhưng mở rộng bối cảnh; nhỏ dần theo đèn tắt |
+| `T112` | `SC-07` | Narrator | Khách dùng bữa, rồi những người trong nhà lần lượt đi nghỉ. | `voice/T112_narrator_sc07.wav` | Trở lại hook nhưng mở rộng bối cảnh; nhỏ dần theo đèn tắt |
+| `T113` | `SC-07` | Narrator | Trong bếp, Morgiana vẫn còn việc phải làm. | `voice/T113_narrator_sc07.wav` | Trở lại hook nhưng mở rộng bối cảnh; nhỏ dần theo đèn tắt |
+| `T114` | `SC-07` | Narrator | Ngọn đèn tắt mà dầu trong nhà cũng đã cạn. | `voice/T114_narrator_sc07.wav` | Trở lại hook nhưng mở rộng bối cảnh; nhỏ dần theo đèn tắt |
+| `T115` | `SC-07` | Narrator | Morgiana mang bình xuống sân lấy thêm dầu. | `voice/T115_narrator_sc07.wav` | Trở lại hook nhưng mở rộng bối cảnh; nhỏ dần theo đèn tắt |
+| `T116` | `SC-07` | Narrator | Từ chiếc chum gần nhất, tiếng thì thầm lại vang lên: | `voice/T116_narrator_sc07.wav` | Trở lại hook nhưng mở rộng bối cảnh; nhỏ dần theo đèn tắt |
+| `T117` | `SC-07` | Narrator / Giọng trong chum | Đã đến lúc chưa? | `voice/T117_thoai_sc07.wav` | Thì thầm đúng âm sắc T005, tái hiện cùng tình huống |
+| `T118` | `SC-07` | Narrator | Morgiana đứng sững. | `voice/T118_narrator_sc07.wav` | Bất ngờ nhưng kiểm soát, nối câu thành phản ứng |
+| `T119` | `SC-07` | Narrator | Cô hiểu kẻ trong chum đã nhận nhầm mình. | `voice/T119_narrator_sc07.wav` | Bất ngờ nhưng kiểm soát, nối câu thành phản ứng |
+| `T120` | `SC-07` | Narrator | Hắn đang chờ hiệu lệnh của đồng bọn. | `voice/T120_narrator_sc07.wav` | Bất ngờ nhưng kiểm soát, nối câu thành phản ứng |
+| `T121` | `SC-07` | Narrator | Cô trả lời thật khẽ: | `voice/T121_narrator_sc07.wav` | Bất ngờ nhưng kiểm soát, nối câu thành phản ứng |
+| `T122` | `SC-07` | Narrator / Morgiana | Chưa. | `voice/T122_thoai_sc07.wav` | Khẽ, giả vẻ bình tĩnh như người ra lệnh; ngắn |
+| `T123` | `SC-07` | Narrator | Từ chiếc chum kế bên lại một giọng nói. | `voice/T123_narrator_sc07.wav` | Đi từ một giọng đến nhiều giọng; reveal 37 chum và thân phận khách |
+| `T124` | `SC-07` | Narrator | Rồi những giọng khác. | `voice/T124_narrator_sc07.wav` | Đi từ một giọng đến nhiều giọng; reveal 37 chum và thân phận khách |
+| `T125` | `SC-07` | Narrator | Một chum dầu, ba mươi bảy chum có người, đúng là đơn hàng chẳng ai muốn nhận. | `voice/T125_narrator_sc07.wav` | Reveal rõ số lượng, aside đơn hàng; không cười quá đà |
+| `T126` | `SC-07` | Narrator | Ali Baba vừa mời cả trùm cuối vào ngủ chung mái nhà. | `voice/T126_narrator_sc07.wav` | Trùm cuối — giọng ngạc nhiên pha lo; chuyển nghiêm ngay |
+| `T127` | `SC-07` | Narrator | Morgiana dùng dầu nóng chống lại những kẻ đang ẩn náu. | `voice/T127_narrator_sc07.wav` | Nghiêm, tiết chế, không hài |
+| `T128` | `SC-07` | Narrator | Cả ba mươi bảy tên cướp đều chết. | `voice/T128_narrator_sc07.wav` | Nói trung tính, không khoái trá |
+| `T129` | `SC-07` | Narrator | Không còn ai đáp lại, thủ lĩnh biết kế hoạch đã thất bại và bỏ trốn. | `voice/T129_narrator_sc07.wav` | Căng vừa, rõ việc thủ lĩnh trốn |
+| `T130` | `SC-07` | Narrator | Sáng hôm sau, Morgiana kể lại với Ali Baba những gì xảy ra trong lúc anh ngủ. | `voice/T130_narrator_sc07.wav` | Nhẹ nhõm rồi khép bằng nguy cơ chưa hết |
+| `T131` | `SC-07` | Narrator | Anh cứ tưởng mình chỉ đón một thương nhân qua đường. | `voice/T131_narrator_sc07.wav` | Nhẹ nhõm rồi khép bằng nguy cơ chưa hết |
+| `T132` | `SC-07` | Narrator | Để đền đáp, Ali Baba trả tự do cho cô. | `voice/T132_narrator_sc07.wav` | Trang trọng, ghi nhận tự do, không pha meme |
+| `T133` | `SC-07` | Narrator | Tới đây mới thấy ai là người thực sự gánh team trong cái nhà này. | `voice/T133_narrator_sc07.wav` | Lời bình sau khi hậu quả đã được kể; gánh team tự nhiên |
+| `T134` | `SC-07` | Narrator | Tiếc là trùm cuối vẫn chưa chịu bỏ cuộc. | `voice/T134_narrator_sc07.wav` | Hạ giọng, trùm cuối chưa bỏ cuộc; không game hóa bạo lực |
+| `T135` | `SC-08` | Narrator | Trong thành xuất hiện một người buôn vải lấy tên Cogia Houssain. | `voice/T135_narrator_sc08.wav` | Ấm, tự nhiên như bạn làm ăn; lạ nhẹ ở không ăn muối |
+| `T136` | `SC-08` | Narrator | Ông ta tỏ ra hào phóng, chẳng mấy chốc đã kết thân với con trai Ali Baba. | `voice/T136_narrator_sc08.wav` | Ấm, tự nhiên như bạn làm ăn; lạ nhẹ ở không ăn muối |
+| `T137` | `SC-08` | Narrator | Một hôm, Ali Baba mời người bạn mới đến dùng bữa. | `voice/T137_narrator_sc08.wav` | Ấm, tự nhiên như bạn làm ăn; lạ nhẹ ở không ăn muối |
+| `T138` | `SC-08` | Narrator | Vị khách chỉ có một yêu cầu hơi lạ: tuyệt đối không ăn món có muối. | `voice/T138_narrator_sc08.wav` | Ấm, tự nhiên như bạn làm ăn; lạ nhẹ ở không ăn muối |
+| `T139` | `SC-08` | Narrator | Ali Baba nhiệt tình chiều khách. | `voice/T139_narrator_sc08.wav` | Duyên nhẹ của việc nấu lại; chuyển sang tò mò |
+| `T140` | `SC-08` | Narrator | Anh bảo Morgiana nấu lại vài món. | `voice/T140_narrator_sc08.wav` | Duyên nhẹ của việc nấu lại; chuyển sang tò mò |
+| `T141` | `SC-08` | Narrator | Bữa tối đã gần dọn xong, vậy mà phút chót lại phát sinh yêu cầu đổi thực đơn. | `voice/T141_narrator_sc08.wav` | Nhịp đời thường, bất tiện thêm việc bếp |
+| `T142` | `SC-08` | Narrator | Ai từng nấu cơm cho cả nhà chắc hiểu vì sao cô muốn ra xem mặt vị khách này. | `voice/T142_narrator_sc08.wav` | Đồng cảm vui với người nấu; không giễu nhân vật |
+| `T143` | `SC-08` | Narrator | Và khi bưng thức ăn lên, cô nhận ra khuôn mặt quen thuộc. | `voice/T143_narrator_sc08.wav` | Nhận diện dần; hạ giọng ở chi tiết dao |
+| `T144` | `SC-08` | Narrator | Hóa ra người buôn dầu đã đổi skin thành người buôn vải. | `voice/T144_narrator_sc08.wav` | Nhận mặt rồi deadpan đổi skin, không khoe từ trend |
+| `T145` | `SC-08` | Narrator | Trong thế giới của câu chuyện, cùng ăn muối với chủ nhà là dấu hiệu của sự ràng buộc giữa chủ và khách. | `voice/T145_narrator_sc08.wav` | Nhận diện dần; hạ giọng ở chi tiết dao |
+| `T146` | `SC-08` | Narrator | Đến đây, chuyện kiêng muối không còn là chuyện khẩu vị nữa. | `voice/T146_narrator_sc08.wav` | Giảm đùa, nhấn không phải khẩu vị |
+| `T147` | `SC-08` | Narrator | Cô còn thấy một con dao giấu dưới áo hắn. | `voice/T147_narrator_sc08.wav` | Nhận diện dần; hạ giọng ở chi tiết dao |
+| `T148` | `SC-08` | Narrator | Hai cha con Ali Baba vẫn vui vẻ tiếp khách, không biết người trước mặt mình là ai. | `voice/T148_narrator_sc08.wav` | Giữ nhịp bữa tối và trống; không báo trước đòn kết |
+| `T149` | `SC-08` | Narrator | Trong bếp, Morgiana và một người phục dịch tên Abdalla chuẩn bị màn biểu diễn. | `voice/T149_narrator_sc08.wav` | Giữ nhịp bữa tối và trống; không báo trước đòn kết |
+| `T150` | `SC-08` | Narrator | Tiếng nhạc nổi lên. | `voice/T150_narrator_sc08.wav` | Giữ nhịp bữa tối và trống; không báo trước đòn kết |
+| `T151` | `SC-08` | Narrator | Morgiana cầm dao múa theo nhịp trống. | `voice/T151_narrator_sc08.wav` | Giữ nhịp bữa tối và trống; không báo trước đòn kết |
+| `T152` | `SC-08` | Narrator | Vị khách tưởng đây chỉ là một phần của cuộc vui. | `voice/T152_narrator_sc08.wav` | Giữ nhịp bữa tối và trống; không báo trước đòn kết |
+| `T153` | `SC-08` | Narrator | Bất chợt, tiếng trống ngừng lại. | `voice/T153_narrator_sc08.wav` | Dừng, rất gọn; để trống âm thanh |
+| `T154` | `SC-08` | Narrator | Tên thủ lĩnh ngã xuống. | `voice/T154_narrator_sc08.wav` | Trầm, tiết chế, không joke |
+| `T155` | `SC-08` | Narrator | Ali Baba hoảng hốt. | `voice/T155_narrator_sc08.wav` | Trống dừng, ngắn, kinh ngạc; nối giải thích qua phản ứng |
+| `T156` | `SC-08` | Narrator | Anh tưởng Morgiana vừa giết một vị khách vô tội. | `voice/T156_narrator_sc08.wav` | Trống dừng, ngắn, kinh ngạc; nối giải thích qua phản ứng |
+| `T157` | `SC-08` | Narrator | Chỉ khi cô cho thấy con dao giấu dưới áo hắn và nhắc lại đêm ở sân nhà, anh mới hiểu. | `voice/T157_narrator_sc08.wav` | Trống dừng, ngắn, kinh ngạc; nối giải thích qua phản ứng |
+| `T158` | `SC-08` | Narrator | Ali Baba khá có duyên với kho vàng, nhưng khoản chọn khách thì theo tôi đúng là cần xem lại. | `voice/T158_narrator_sc08.wav` | Góc nhìn narrator về chọn khách; chỉ nói sau khi thân phận thật rõ |
+| `T159` | `SC-08` | Narrator | Hai lần đều là Morgiana nhìn ra vấn đề trước mọi người. | `voice/T159_narrator_sc08.wav` | Xác nhận vai trò Morgiana ấm và thật; không tung hô bạo lực |
+| `T160` | `SC-08` | Narrator | Theo bản truyện xưa, con trai Ali Baba đồng ý lấy Morgiana. | `voice/T160_narrator_sc08.wav` | Lắng; phản chiếu hai lần mở cửa, hậu truyện rõ ràng |
+| `T161` | `SC-08` | Narrator | Một năm sau, Ali Baba mới dám trở lại hang. | `voice/T161_narrator_sc08.wav` | Lắng; phản chiếu hai lần mở cửa, hậu truyện rõ ràng |
+| `T162` | `SC-08` | Narrator | Kho báu vẫn còn, và bí mật được truyền cho con cháu. | `voice/T162_narrator_sc08.wav` | Lắng; phản chiếu hai lần mở cửa, hậu truyện rõ ràng |
+| `T163` | `SC-08` | Narrator | Nếu chỉ quan tâm kho vàng thì đây là một cái kết có hậu rồi. | `voice/T163_narrator_sc08.wav` | Lắng, bình luận cái kết có hậu nếu chỉ nhìn kho vàng |
+| `T164` | `SC-08` | Narrator | Nhưng tôi còn một thắc mắc: tại sao truyện lại mang tên Ali Baba? | `voice/T164_narrator_sc08.wav` | Tự hỏi có lý do; mở mạch đi tìm nguồn |
+| `T165` | `SC-09` | Narrator | Các bạn thử tính xem, ai đã cứu cả gia đình này? | `voice/T165_narrator_sc09.wav` | Rủ người nghe tự cộng, giọng cuộc trò chuyện |
+| `T166` | `SC-09` | Narrator | Ali Baba tìm được hang, còn Morgiana xử lý gần hết những rắc rối kéo theo. | `voice/T166_narrator_sc09.wav` | Rõ hai vế đối lập, hóm hỉnh vừa đủ |
+| `T167` | `SC-09` | Narrator | Nếu đây là bài tập nhóm, Morgiana làm gần hết bài còn Ali Baba được đứng tên đầu tiên. | `voice/T167_narrator_sc09.wav` | Nhận định cá nhân qua ví von bài tập nhóm; giữ chất deadpan |
+| `T168` | `SC-09` | Narrator | Và plot twist thú vị là tên cô từng nằm ngay trong nhan đề câu chuyện. | `voice/T168_narrator_sc09.wav` | Hào hứng thật vì phát hiện nhan đề; plot twist đọc liền tự nhiên |
+| `T169` | `SC-09` | Narrator | Ngày hai mươi bảy tháng năm, năm một nghìn bảy trăm lẻ chín, tại Paris, Antoine Galland ghi lại câu chuyện do Hanna Diyab, một người trẻ từ Aleppo, kể. | `voice/T169_narrator_sc09.wav` | Rõ tên, năm, địa danh; trầm mà không đọc như niên biểu |
+| `T170` | `SC-09` | Narrator | Phần mở đầu nhan đề ấy nói về sự nhanh trí của Morgiana. | `voice/T170_narrator_sc09.wav` | Rõ tên, năm, địa danh; trầm mà không đọc như niên biểu |
+| `T171` | `SC-09` | Narrator | Năm một nghìn bảy trăm mười bảy, truyện xuất hiện trong tập mười một của bộ Nghìn lẻ một đêm bằng tiếng Pháp của Galland. | `voice/T171_narrator_sc09.wav` | Rõ tên, năm, địa danh; trầm mà không đọc như niên biểu |
+| `T172` | `SC-09` | Narrator | Chưa có bản thảo tiếng Ả Rập nào chứa trọn truyện được xác nhận là có trước lần kể này. | `voice/T172_narrator_sc09.wav` | Rõ tên, năm, địa danh; trầm mà không đọc như niên biểu |
+| `T173` | `SC-09` | Narrator | Năm một nghìn chín trăm mười, giới nghiên cứu công bố một bản tiếng Ả Rập từ thư viện Bodleian ở Oxford. | `voice/T173_narrator_sc09.wav` | Rõ tên, năm, địa danh; trầm mà không đọc như niên biểu |
+| `T174` | `SC-09` | Narrator | Thoạt đầu người ta hy vọng đó là nguồn độc lập, nhưng Muhsin Mahdi về sau cho rằng nó dựa trên bản tiếng Pháp. | `voice/T174_narrator_sc09.wav` | Rõ tên, năm, địa danh; trầm mà không đọc như niên biểu |
+| `T175` | `SC-09` | Narrator | Nhưng chưa tìm thấy bằng chứng không có nghĩa truyện chưa từng tồn tại. | `voice/T175_narrator_sc09.wav` | Nghiêm, nói rõ giới hạn chứng cứ |
+| `T176` | `SC-09` | Narrator | Năm ấy chỉ là mốc sớm nhất hiện có ghi chép về lần kể. | `voice/T176_narrator_sc09.wav` | Khách quan, không dài giọng |
+| `T177` | `SC-09` | Narrator | Diyab có thể đã nghe một câu chuyện có trước mình. | `voice/T177_narrator_sc09.wav` | Điềm tĩnh, phân biệt bằng chứng và giả thuyết; liền mạch |
+| `T178` | `SC-09` | Narrator | Ông cũng có thể đã góp thêm những chi tiết của riêng mình. | `voice/T178_narrator_sc09.wav` | Điềm tĩnh, phân biệt bằng chứng và giả thuyết; liền mạch |
+| `T179` | `SC-09` | Narrator | Còn Galland chuyển lời kể đó thành văn bản tiếng Pháp. | `voice/T179_narrator_sc09.wav` | Điềm tĩnh, phân biệt bằng chứng và giả thuyết; liền mạch |
+| `T180` | `SC-09` | Narrator | Đến nay ta vẫn chưa tách được công lao của từng người. | `voice/T180_narrator_sc09.wav` | Ghi nhận giới hạn, không phán chắc |
+| `T181` | `SC-09` | Narrator | Với tôi, đã nhắc tới Galland thì Hanna Diyab cũng xứng đáng có tên trong phần ghi công. | `voice/T181_narrator_sc09.wav` | Chân thành, có ý kiến riêng |
+| `T182` | `SC-09` | Narrator | Nếu được đặt lại tên truyện, bạn vote cho Ali Baba hay Morgiana? | `voice/T182_narrator_sc09.wav` | Thân mật, mời vote như hỏi ý kiến bạn, không CTA gào |
 
 ---
 
-## 4. Khối TTS Từng Câu theo Cảnh (`D-212` · `T001..T108` · `0` tag)
+## 4. Khối TTS CLEAN theo Cảnh (fallback / văn bản chuẩn, T001..T182)
 
-### Cảnh `01` (`38` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Vào lời ngay giây đầu (Production-Standard §4.1: không để 2–3 s đầu im lặng) trên nền nhạc tự chế (`Ali-Baba-nhac-nen-goc.mp3`, ~10–15% cảm nhận thực tế).
+### `SC-01` (`00:00–01:01` · `132` tiếng · dự kiến / chờ scratch VO) — Vị khách đến vào buổi tối
+- **Chỉ dẫn giọng AI / Diễn xuất:** Bí ẩn, T007 bật nhẹ phản ứng meme của người kể rồi tiếp tục mạch; không đọc thành quảng cáo.
+- **Âm thanh nền đi kèm:** Gieo bí ẩn qua bước chân và tiếng trong chum; T007 nói như phản ứng thật với cảnh, hơi deadpan, rồi nối T008. Không làm sound effect át lời.
 
-**`T001`** (Narrator) -> `voice/T001_narrator_sc01.wav` *(`Mở ngay giây đầu, trầm ổn, gợi tò mò`)*
+**`T001`** (Narrator) -> `voice/T001_narrator_sc01.wav` *(`Nhanh vừa, bí ẩn; tựa một cảnh đã xảy ra, không lê thê`)*
 ```text
-Paris, đêm 27 tháng 5 năm 1709. Một học giả ngoài sáu mươi đang ghi nhật ký bên ánh nến. Ông chưa biết trang giấy này sắp gắn với một trong những truyện nổi tiếng nhất thế giới.
+Một người buôn dầu gõ cửa xin ngủ nhờ.
 ```
 
-### Cảnh `02` (`33` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T002`** (Narrator) -> `voice/T002_narrator_sc02.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Người kể hôm ấy là Hanna Diyab, thanh niên Maronite từ Aleppo theo chân Paul Lucas sang Pháp. Khi ấy anh chưa có tên tuổi, chỉ có tài kể chuyện rất có duyên.
-```
-
-### Cảnh `03` (`52` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Đổi sang lời dẫn trọn (v9.1 K2 — cần tạo lại giọng mới cho v16).
-- **Âm thanh nền đi kèm:** Nhạc nền giữ đều dưới giọng người dẫn (`K2` v9.1 đã bỏ thoại Galland/Diyab; tạo lại giọng mới thay cho bản `v15`).
-
-**`T003`** (Narrator) -> `voice/T003_narrator_sc03.wav` *(`Dẫn mạch bình tĩnh (đổi từ thoại cũ sang lời dẫn ở v9.1)`)*
-```text
-Tám năm sau, câu chuyện được in trong tập mười một bộ Nghìn lẻ một đêm bản tiếng Pháp.
-```
-
-**`T004`** (Narrator) -> `voice/T004_narrator_sc03.wav` *(`Dẫn mạch bình tĩnh (đổi từ thoại cũ sang lời dẫn ở v9.1)`)*
-```text
-Câu chuyện đi vào sách, còn người kể chỉ còn được nhắc trong nhật ký của Galland.
-```
-
-**`T005`** (Narrator) -> `voice/T005_narrator_sc03.wav` *(`Dẫn mạch bình tĩnh (đổi từ thoại cũ sang lời dẫn ở v9.1)`)*
-```text
-Galland đã mất hai năm trước khi sách in. Khâu quảng bá, đành nhờ hậu thế.
-```
-
-### Cảnh `04` (`37` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T006`** (Narrator) -> `voice/T006_narrator_sc04.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Nhưng có một chi tiết rất lạ: không bản thảo Ả Rập nào của Nghìn lẻ một đêm có trước thế kỷ mười tám chứa Ali Baba. Bản in cổ nhất của nó lại bằng tiếng Pháp.
-```
-
-### Cảnh `05` (`33` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T007`** (Narrator) -> `voice/T007_narrator_sc05.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Những truyện như Aladdin và Ali Baba được gọi là truyện mồ côi: nổi tiếng khắp thế giới, mà không rõ cha mẹ là ai. Nghe hơi buồn, nhưng drama thì đầy đủ.
-```
-
-### Cảnh `06` (`31` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T008`** (Narrator) -> `voice/T008_narrator_sc06.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Hai cuốn sách cũ nằm cạnh nhau trong im lặng, không cuốn nào chịu nhận mình là bản gốc. Ai là tác giả, lát nữa ta quay lại xử vụ này.
-```
-
-### Cảnh `07` (`44` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Đổi sang lời dẫn trọn (v9.1 K2 — cần tạo lại giọng mới cho v16).
-- **Âm thanh nền đi kèm:** Nhạc nền giữ đều dưới giọng người dẫn (`K2` v9.1 đã bỏ thoại Galland/Diyab; tạo lại giọng mới thay cho bản `v15`).
-
-**`T009`** (Narrator) -> `voice/T009_narrator_sc07.wav` *(`Dẫn mạch bình tĩnh (đổi từ thoại cũ sang lời dẫn ở v9.1)`)*
-```text
-Trước hết cứ nghe truyện đã. Diyab kể, Galland ghi.
-```
-
-**`T010`** (Narrator) -> `voice/T010_narrator_sc07.wav` *(`Dẫn mạch bình tĩnh (đổi từ thoại cũ sang lời dẫn ở v9.1)`)*
-```text
-Và truyện bắt đầu thế này: có một người đốn củi nghèo tên là Ali Baba.
-```
-
-**`T011`** (Narrator) -> `voice/T011_narrator_sc07.wav` *(`Dẫn mạch bình tĩnh (đổi từ thoại cũ sang lời dẫn ở v9.1)`)*
-```text
-Một người tung hứng, một người bắt bóng, khán giả ba trăm năm sau vẫn đang ngồi xem.
-```
-
-### Cảnh `08` (`35` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Đổi sang lời dẫn trọn (v9.1 K2 — cần tạo lại giọng mới cho v16).
-- **Âm thanh nền đi kèm:** Nhạc nền giữ đều dưới giọng người dẫn (`K2` v9.1 đã bỏ thoại Galland/Diyab; tạo lại giọng mới thay cho bản `v15`).
-
-**`T012`** (Narrator) -> `voice/T012_narrator_sc08.wav` *(`Dẫn mạch bình tĩnh (đổi từ thoại cũ sang lời dẫn ở v9.1)`)*
-```text
-Chuyện này mang từ Aleppo sang, hay do chính Diyab dựng nên? Không ai còn hỏi được anh nữa.
-```
-
-**`T013`** (Narrator) -> `voice/T013_narrator_sc08.wav` *(`Dẫn mạch bình tĩnh (đổi từ thoại cũ sang lời dẫn ở v9.1)`)*
-```text
-Điều chắc chắn chỉ là: Galland đã ghi tên người kể vào nhật ký của mình.
-```
-
-### Cảnh `09` (`22` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T014`** (Narrator) -> `voice/T014_narrator_sc09.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Chiếc bút lông nằm trên trang giấy trắng. Câu hỏi để cuối video: rốt cuộc ai mới là người kể đầu tiên?
-```
-
-### Cảnh `10` (`32` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T015`** (Narrator) -> `voice/T015_narrator_sc10.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Ở Ba Tư xưa, hai anh em hai số phận. Cassim nhà giàu cửa rộng, Ali Baba nhà nhỏ xíu. Cùng một gia đình, hai cuộc đời chẳng giống nhau chút nào.
-```
-
-### Cảnh `11` (`30` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T016`** (Narrator) -> `voice/T016_narrator_sc11.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Cassim cưới vợ giàu, giữ cửa hiệu, đếm tiền mỗi ngày. Cuộc sống của anh ta nhìn chung là ổn, chỉ có tính tham là chưa bao giờ được chữa.
-```
-
-### Cảnh `12` (`27` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T017`** (Narrator) -> `voice/T017_narrator_sc12.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Ali Baba thì nghèo, tài sản gồm ba con lừa và một tinh thần lao động rất bền. Mỗi sáng anh dắt lừa vào rừng đốn củi.
-```
-
-### Cảnh `13` (`22` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T018`** (Narrator) -> `voice/T018_narrator_sc13.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Trong rừng sâu, anh đốn củi như mọi ngày. Một ngày bình thường, cho đến khi nó không còn bình thường nữa.
-```
-
-### Cảnh `14` (`26` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T019`** (Narrator) -> `voice/T019_narrator_sc14.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Con đường rừng dẫn tới vách đá xa xa. Không khí bắt đầu có gì đó khác thường, như thể sắp có chuyện lớn xảy ra.
-```
-
-### Cảnh `15` (`22` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T020`** (Narrator) -> `voice/T020_narrator_sc15.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Nghe tiếng vó ngựa, Ali Baba leo tót lên cây nấp. Từ trên cao, anh sắp thấy điều không ai nên thấy.
-```
-
-### Cảnh `16` (`26` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T021`** (Narrator) -> `voice/T021_narrator_sc16.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Bốn mươi kỵ sĩ tràn vào khoảng trống. Bốn mươi người, không phải bốn, không phải mười bốn. Đếm kỹ nhé, lát nữa còn điểm danh.
-```
-
-### Cảnh `17` (`30` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-
-**`T022`** (Narrator) -> `voice/T022_narrator_sc17.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Tên cầm đầu đứng trước vách đá, hô một câu:
-```
-
-**`T023`** (Chief) -> `voice/T023_chief_sc17.wav` *(`Dứt khoát, vang nhẹ (mật khẩu hang đá)`)*
-```text
-Vừng ơi, mở ra!
-```
-
-**`T024`** (Narrator) -> `voice/T024_narrator_sc17.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Đá tách ra như một cánh cửa. Mật khẩu thời xưa đơn giản mà hiệu quả.
-```
-
-### Cảnh `18` (`27` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T025`** (Narrator) -> `voice/T025_narrator_sc18.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Cánh cửa đá mở, ánh vàng hắt ra từ trong hang. Đây không phải hang động bình thường, đây là két sắt của bốn mươi tên cướp.
-```
-
-### Cảnh `19` (`24` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T026`** (Narrator) -> `voice/T026_narrator_sc19.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Bên trong là vàng, bạc, lụa là chất cao như núi. Nhìn thôi đã thấy mùi tiền, và cả mùi nguy hiểm đi kèm.
-```
-
-### Cảnh `20` (`21` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T027`** (Narrator) -> `voice/T027_narrator_sc20.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Bọn cướp khuân bao tải vào hang, từng bao một. Làm ăn phi pháp nhưng quy trình thì rất bài bản.
-```
-
-### Cảnh `21` (`29` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-
-**`T028`** (Narrator) -> `voice/T028_narrator_sc21.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Bọn cướp ra khỏi hang, thủ lĩnh đếm đủ bốn mươi người, hô:
-```
-
-**`T029`** (Chief) -> `voice/T029_chief_sc21.wav` *(`Dứt khoát, vang nhẹ (mật khẩu hang đá)`)*
-```text
-Vừng ơi, đóng lại!
-```
-
-**`T030`** (Narrator) -> `voice/T030_narrator_sc21.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Cửa đá khép lại, rừng yên như chưa có gì xảy ra.
-```
-
-### Cảnh `22` (`22` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T031`** (Narrator) -> `voice/T031_narrator_sc22.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Ali Baba leo xuống, tiến lại gần vách đá. Tim đập thình thịch, nhưng cơ hội kiểu này không đến hai lần.
-```
-
-### Cảnh `23` (`28` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-
-**`T032`** (Narrator) -> `voice/T032_narrator_sc23.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Anh nhắc lại mật khẩu, giọng run run:
-```
-
-**`T033`** (Ali) -> `voice/T033_ali_sc23.wav` *(`Hơi run nhưng rõ chữ (lần đầu thử mật khẩu)`)*
-```text
-Vừng ơi, mở ra.
-```
-
-**`T034`** (Narrator) -> `voice/T034_narrator_sc23.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Cửa mở. Khoảnh khắc này mà có nhạc nền thì chắc chắn là nhạc căng thẳng.
-```
-
-### Cảnh `24` (`27` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T035`** (Narrator) -> `voice/T035_narrator_sc24.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Trong hang, Ali Baba chỉ lấy vài bao tiền vàng, vừa đủ cho ba con lừa. Biết đủ là một kỹ năng sinh tồn rất quan trọng.
-```
-
-### Cảnh `25` (`26` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T036`** (Narrator) -> `voice/T036_narrator_sc25.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Chiều xuống, ba con lừa chở vàng về nhà. Ali Baba đi bên cạnh, cố tỏ ra bình thường như người vừa trúng số độc đắc.
-```
-
-### Cảnh `26` (`46` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-
-**`T037`** (Wife) -> `voice/T037_wife_sc26.wav` *(`Lo lắng rồi dứt khoát giữ bí mật`)*
-```text
-Vàng này ở đâu ra vậy? Anh vừa làm chuyện gì nguy hiểm phải không?
-```
-
-**`T038`** (Ali) -> `voice/T038_ali_sc26.wav` *(`Chân chất, điềm tĩnh`)*
-```text
-Anh chỉ lấy vài bao thôi. Hang của bốn mươi tên cướp, nhưng anh không tham.
-```
-
-**`T039`** (Wife) -> `voice/T039_wife_sc26.wav` *(`Lo lắng rồi dứt khoát giữ bí mật`)*
-```text
-Không tham là tốt. Nhưng bí mật này, hai ta phải giữ cho thật kín.
-```
-
-### Cảnh `27` (`26` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T040`** (Narrator) -> `voice/T040_narrator_sc27.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Đêm đó, vợ chồng Ali Baba đổ vàng ra sàn đếm dưới đèn dầu. Nhà nghèo bỗng có một buổi tối rất khác mọi buổi tối.
-```
-
-### Cảnh `28` (`26` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T041`** (Narrator) -> `voice/T041_narrator_sc28.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Vợ Ali Baba sang nhà Cassim mượn cân. Vợ Cassim tò mò đến mức tự mình mở cuộc điều tra: nàng bôi mỡ dưới đĩa cân.
-```
-
-### Cảnh `29` (`29` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T042`** (Narrator) -> `voice/T042_narrator_sc29.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Chiếc cân trả về, một đồng tiền vàng dính lại dưới đĩa. Một đồng thôi, nhưng đủ làm lộ cả kho báu. Đúng là họa từ chi tiết nhỏ.
-```
-
-### Cảnh `30` (`25` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T043`** (Narrator) -> `voice/T043_narrator_sc30.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Vợ Cassim nhìn đồng tiền, sững sờ. Nhà nghèo kia cân cái gì mà ra vàng? Câu hỏi này sắp gây ra rất nhiều chuyện.
-```
-
-### Cảnh `31` (`34` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-
-**`T044`** (Cassim) -> `voice/T044_cassim_sc31.wav` *(`Tham lam, gắt gỏng, tự phụ`)*
-```text
-Nói thật đi. Số vàng ấy ở đâu ra? Không nói, ta báo quan.
-```
-
-**`T045`** (Narrator) -> `voice/T045_narrator_sc31.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Cassim đến nhà em trai, mặt lạnh như đá. Anh em ruột, mà mở miệng ra là mùi tống tiền.
-```
-
-### Cảnh `32` (`25` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T046`** (Narrator) -> `voice/T046_narrator_sc32.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Ali Baba kể hết và đề nghị chia nửa kho báu. Anh hào phóng thật, hoặc chỉ muốn chuyện này kết thúc trong yên ổn.
-```
-
-### Cảnh `33` (`23` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T047`** (Narrator) -> `voice/T047_narrator_sc33.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Cassim lắc đầu, chỉ tay về phía rừng. Một nửa không đủ. Tham thì thâm, câu này ông bà nói cấm có sai.
-```
-
-### Cảnh `34` (`42` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-
-**`T048`** (Cassim) -> `voice/T048_cassim_sc34.wav` *(`Tham lam, gắt gỏng, tự phụ`)*
-```text
-Chia nửa? Em đùa à? Kho báu ấy phải là của anh.
-```
-
-**`T049`** (Ali) -> `voice/T049_ali_sc34.wav` *(`Chân chất, điềm tĩnh`)*
-```text
-Anh trai, vàng nhiều đến đâu cũng không bằng mạng sống. Nghe em, lấy một nửa thôi.
-```
-
-**`T050`** (Cassim) -> `voice/T050_cassim_sc34.wav` *(`Tham lam, gắt gỏng, tự phụ`)*
-```text
-Không. Sáng mai anh tự đi. Mật khẩu là gì, nói lại xem.
-```
-
-### Cảnh `35` (`24` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T051`** (Narrator) -> `voice/T051_narrator_sc35.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Hôm sau Cassim dắt mười con la vào rừng. Mười con la, một tham vọng rất lớn, và một trí nhớ sắp phản chủ.
-```
-
-### Cảnh `36` (`30` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T052`** (Narrator) -> `voice/T052_narrator_sc36.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Cassim đứng trước vách đá, hô mật khẩu, cửa mở. Mọi thứ suôn sẻ đến mức anh ta quên mất mình đang bước vào hang của bốn mươi tên cướp.
-```
-
-### Cảnh `37` (`25` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T053`** (Narrator) -> `voice/T053_narrator_sc37.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Trong hang, anh ta chất vàng đầy bao, bao này nối bao khác. Nhìn vàng nhiều quá, não bắt đầu quên những thứ quan trọng.
-```
-
-### Cảnh `38` (`27` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-
-**`T054`** (Cassim) -> `voice/T054_cassim_sc38.wav` *(`Hoảng loạn tăng dần khi quên mật khẩu`)*
-```text
-Lúa mì ơi, mở ra! Lúa mạch ơi, mở ra!
-```
-
-**`T055`** (Narrator) -> `voice/T055_narrator_sc38.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Gọi đủ thứ ngũ cốc, trừ đúng câu Vừng ơi. Quên mật khẩu ngay trong két sắt.
-```
-
-### Cảnh `39` (`29` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Đoạn cao trào: nâng nhạc nền tự chế rõ hơn nhẹ nhàng dưới thoại (`Production-Standard §7.3`), giữ không gian căng thẳng kín đáo.
-
-**`T056`** (Narrator) -> `voice/T056_narrator_sc39.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Anh ta hét vào vách đá đóng kín. Ngoài kia tiếng vó ngựa đến gần. Khán giả biết điều Cassim chưa biết: thời gian của anh ta đã hết.
-```
-
-### Cảnh `40` (`24` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Đoạn cao trào: nâng nhạc nền tự chế rõ hơn nhẹ nhàng dưới thoại (`Production-Standard §7.3`), giữ không gian căng thẳng kín đáo.
-
-**`T057`** (Narrator) -> `voice/T057_narrator_sc40.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Bốn mươi tên cướp trở về hang, thủ lĩnh đứng trước cửa đá. Đêm nay, trong hang có một vị khách không được mời.
-```
-
-### Cảnh `41` (`28` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T058`** (Narrator) -> `voice/T058_narrator_sc41.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Hôm sau Ali Baba đến hang và thấy điều mình sợ nhất. Anh mang anh trai về nhà trong im lặng, phủ củi che kín trên lưng lừa.
-```
-
-### Cảnh `42` (`26` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T059`** (Narrator) -> `voice/T059_narrator_sc42.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Morgiana, người hầu gái nhà Cassim, phao tin chủ nhà ốm nặng rồi qua đời. Nàng xử lý khủng hoảng nhanh hơn cả người trong nhà.
-```
-
-### Cảnh `43` (`31` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T060`** (Narrator) -> `voice/T060_narrator_sc43.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Ali Baba bịt mắt ông thợ giày già Mustapha, dẫn đi trong đêm để khâu lại thi thể Cassim cho nguyên vẹn. Bí mật được giữ, không ai trong phố biết.
-```
-
-### Cảnh `44` (`33` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-
-**`T061`** (Morgiana) -> `voice/T061_morgiana_sc44.wav` *(`Bình tĩnh, thông minh, sắc sảo`)*
-```text
-Ông thợ giày, ông chỉ cần khâu lại cho nguyên vẹn. Việc còn lại, đừng hỏi.
-```
-
-**`T062`** (Ali) -> `voice/T062_ali_sc44.wav` *(`Chân chất, điềm tĩnh`)*
-```text
-Morgiana nói đúng. Xong việc, tôi đưa ông về tận nhà, mắt vẫn bịt như lúc đến.
-```
-
-### Cảnh `45` (`26` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T063`** (Narrator) -> `voice/T063_narrator_sc45.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Bọn cướp vào hang và sững lại: thi thể Cassim đã biến mất. Có kẻ thứ hai biết mật khẩu, và kẻ đó rất cẩn thận.
-```
-
-### Cảnh `46` (`25` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T064`** (Narrator) -> `voice/T064_narrator_sc46.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Một tên cướp xuống phố hỏi thăm ông thợ giày. Hắn điều tra khá bài bản. Chỉ tiếc đối thủ phía bên kia là Morgiana.
-```
-
-### Cảnh `47` (`28` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T065`** (Narrator) -> `voice/T065_narrator_sc47.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Mustapha bị bịt mắt, lần lại con đường trong đêm ấy và dừng đúng trước một cánh cửa. Tên cướp nấp trong bóng tối, ghi nhớ ngôi nhà.
-```
-
-### Cảnh `48` (`28` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-
-**`T066`** (Chief) -> `voice/T066_chief_sc48.wav` *(`Lạnh, uy quyền, trầm gọn`)*
-```text
-Đánh dấu cửa nhà nó. Đêm mai, cả bọn sẽ đến.
-```
-
-**`T067`** (Narrator) -> `voice/T067_narrator_sc48.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Một dấu phấn nhỏ lên cánh cửa, một kế hoạch lớn. Tên cướp quay về báo tin.
-```
-
-### Cảnh `49` (`22` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T068`** (Narrator) -> `voice/T068_narrator_sc49.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Đêm đó Morgiana cúi xuống nhìn dấu phấn trên cửa, rồi ngẩng lên. Nàng hiểu ngay. Người tính không bằng Morgiana tính.
-```
-
-### Cảnh `50` (`28` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T069`** (Narrator) -> `voice/T069_narrator_sc50.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Nàng không xóa dấu. Nàng đánh dấu giống hệt lên mọi cánh cửa trong phố. Chơi vậy ai chơi lại, cả phố bỗng thành một bài toán đố.
-```
-
-### Cảnh `51` (`27` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T070`** (Narrator) -> `voice/T070_narrator_sc51.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Bọn cướp trở lại, đứng giữa phố đầy cửa giống nhau, ngơ ngác. Lần thứ hai chúng đánh dấu kín hơn, Morgiana vẫn nhân bản khắp phố.
-```
-
-### Cảnh `52` (`30` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T071`** (Narrator) -> `voice/T071_narrator_sc52.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Hai tên trinh sát lần lượt mất mạng vì thất bại. Cuối cùng tên cầm đầu tự đến, đứng trong bóng tối ghi nhớ từng chi tiết của ngôi nhà.
-```
-
-### Cảnh `53` (`34` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-
-**`T072`** (Chief) -> `voice/T072_chief_sc53.wav` *(`Lạnh, uy quyền, trầm gọn`)*
-```text
-Hai lần đánh dấu, hai lần thất bại. Trong nhà đó có một cái đầu rất thông minh.
-```
-
-**`T073`** (Chief) -> `voice/T073_chief_sc53.wav` *(`Lạnh, uy quyền, trầm gọn`)*
-```text
-Lần này ta tự đi. Không dấu phấn nữa, ta ghi nhớ bằng chính mắt mình.
-```
-
-### Cảnh `54` (`33` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T074`** (Narrator) -> `voice/T074_narrator_sc54.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
-```text
-Vài ngày sau, một thương nhân dầu gõ cửa xin ngủ nhờ, theo sau là đoàn lừa chở ba mươi tám chum dầu. Khách này nhìn đâu cũng thấy dấu hiệu đáng ngờ.
-```
-
-### Cảnh `55` (`27` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T075`** (Narrator) -> `voice/T075_narrator_sc55.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
+**`T002`** (Narrator) -> `voice/T002_narrator_sc01.wav` *(`Nhanh vừa, bí ẩn; tựa một cảnh đã xảy ra, không lê thê`)*
 ```text
-Ali Baba hiếu khách, mở cổng đón vào, xếp chum dầu ngay ngắn trong sân. Anh không biết mình vừa mời cả một đội quân vào nhà.
+Chủ nhà mở cửa, cho đoàn la chở ba mươi tám chiếc chum vào sân.
 ```
 
-### Cảnh `56` (`29` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T076`** (Narrator) -> `voice/T076_narrator_sc56.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
+**`T003`** (Narrator) -> `voice/T003_narrator_sc01.wav` *(`Nhanh vừa, bí ẩn; tựa một cảnh đã xảy ra, không lê thê`)*
 ```text
-Đêm xuống, ba mươi tám chum dầu xếp hàng trong sân dưới trăng. Nhìn thì yên bình, nhưng bên trong ba mươi bảy chum có người đang nín thở.
+Đêm xuống, một cô gái ra sân lấy dầu.
 ```
-
-### Cảnh `57` (`24` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
 
-**`T077`** (Narrator) -> `voice/T077_narrator_sc57.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
+**`T004`** (Narrator) -> `voice/T004_narrator_sc01.wav` *(`Nhanh vừa, bí ẩn; tựa một cảnh đã xảy ra, không lê thê`)*
 ```text
-Đêm khuya, đèn của Morgiana cạn dầu. Nàng ra sân lấy dầu, và nghe tiếng thì thầm từ một chum:
+Từ chiếc chum gần nhất, bỗng có tiếng người thì thầm:
 ```
 
-**`T078`** (Chief) -> `voice/T078_chief_sc57.wav` *(`Lạnh, uy quyền, trầm gọn`)*
+**`T005`** (Thoại ngắn — K1 Narrator / K2 Giọng trong chum) -> `voice/T005_thoai_sc01.wav` *(`Thì thầm gần và gấp; nối âm sắc với T117`)*
 ```text
 Đã đến lúc chưa?
 ```
 
-### Cảnh `58` (`25` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-
-**`T079`** (Morgiana) -> `voice/T079_morgiana_sc58.wav` *(`Hạ giọng trầm giả giọng thủ lĩnh`)*
+**`T006`** (Narrator) -> `voice/T006_narrator_sc01.wav` *(`Ngạc nhiên bị nén; không ngắt thứ tự phản ứng`)*
 ```text
-Chưa. Chờ thêm chút nữa.
+Cô đứng sững.
 ```
 
-**`T080`** (Narrator) -> `voice/T080_narrator_sc58.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
+**`T007`** (Narrator) -> `voice/T007_narrator_sc01.wav` *(`Narrator aside — hơi ngạc nhiên, nói như chợt bình luận; nhẹ, không gào`)*
 ```text
-Nàng giả giọng tên cầm đầu, trả lời từng chum một. Ba mươi bảy chum, ba mươi bảy tiếng đáp.
+Chum dầu mà biết nói thì chuyến này hơi sai sai rồi.
 ```
 
-### Cảnh `59` (`27` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T081`** (Narrator) -> `voice/T081_narrator_sc59.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
+**`T008`** (Narrator) -> `voice/T008_narrator_sc01.wav` *(`Ngạc nhiên bị nén; không ngắt thứ tự phản ứng`)*
 ```text
-Nàng vào bếp, đun sôi dầu lấy từ chum dầu thật duy nhất. Không hoảng, không gọi ai. Morgiana xử lý việc nhà theo cách rất riêng.
+Ali Baba không biết mình vừa đón ai vào nhà.
 ```
 
-### Cảnh `60` (`28` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Đoạn cao trào: nâng nhạc nền tự chế rõ hơn nhẹ nhàng dưới thoại (`Production-Standard §7.3`), giữ không gian căng thẳng kín đáo.
-
-**`T082`** (Narrator) -> `voice/T082_narrator_sc60.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
+**`T009`** (Narrator) -> `voice/T009_narrator_sc01.wav` *(`Hào hứng thân mật, nhấn câu thần chú quen thuộc`)*
 ```text
-Trong bóng tối, nàng rót dầu sôi vào từng chum một. Sân nhà yên tĩnh trở lại, như chưa từng có đội quân nào ẩn nấp ở đây.
+Vâng, đây chính là truyện có câu thần chú huyền thoại: Vừng ơi, mở ra!
 ```
 
-### Cảnh `61` (`23` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T083`** (Narrator) -> `voice/T083_narrator_sc61.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
+**`T010`** (Narrator) -> `voice/T010_narrator_sc01.wav` *(`Giọng mời gọi, hơi nháy mắt bằng ngữ điệu`)*
 ```text
-Nửa đêm, tên cầm đầu ra sân làm hiệu, không một tiếng đáp. Hắn hiểu ra, và trèo tường trốn mất trong đêm.
+Nhưng tin tôi đi, kho vàng chưa phải thứ rắc rối nhất trong truyện này.
 ```
 
-### Cảnh `62` (`29` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T084`** (Narrator) -> `voice/T084_narrator_sc62.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
+**`T011`** (Narrator) -> `voice/T011_narrator_sc01.wav` *(`Trò chuyện, hứa lớp khám phá chứ không dạy lịch sử`)*
 ```text
-Sáng hôm sau, Ali Baba ra sân, Morgiana kể lại mọi chuyện. Ba mươi bảy tên cướp đã chết ngay trong những chiếc chum chúng dùng để ẩn nấp.
+Đến cuối, ta còn lật lại hồ sơ xem ai đã kể câu chuyện ấy.
 ```
 
-### Cảnh `63` (`31` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-
-**`T085`** (Ali) -> `voice/T085_ali_sc63.wav` *(`Chân chất, điềm tĩnh`)*
+**`T012`** (Narrator) -> `voice/T012_narrator_sc01.wav` *(`Ấm và rõ lời hứa; chuyển sang giọng kể cổ`)*
 ```text
-Morgiana, nàng cứu cả nhà này. Từ hôm nay nàng là người tự do.
+Hãy trở về một thành phố ở Ba Tư, nơi có hai anh em.
 ```
 
-**`T086`** (Morgiana) -> `voice/T086_morgiana_sc63.wav` *(`Bình tĩnh, thông minh, sắc sảo`)*
+### `SC-02` (`01:01–02:02` · `139` tiếng · dự kiến / chờ scratch VO) — Hai anh em, hai số phận
+- **Chỉ dẫn giọng AI / Diễn xuất:** Tương phản hai anh em bằng sự trớ trêu thường ngày; gần gũi người đi làm.
+- **Âm thanh nền đi kèm:** Nhịp đời thường; T014, T018–019 và T021 có nụ cười trong giọng. Nhạc/sound vẫn thuộc thế giới truyện, vó ngựa kéo cảnh 3.
+
+**`T013`** (Narrator) -> `voice/T013_narrator_sc02.wav` *(`Bình thản, đối lập hai số phận qua chi tiết`)*
 ```text
-Chủ nhà đừng cảm ơn tôi. Chỉ cần nhớ: tên cầm đầu vẫn còn sống ngoài kia.
+Cha mất, Cassim và Ali Baba chia nhau một gia sản không đáng là bao.
 ```
 
-### Cảnh `64` (`29` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T087`** (Narrator) -> `voice/T087_narrator_sc64.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
+**`T014`** (Narrator) -> `voice/T014_narrator_sc02.wav` *(`Deadpan nhẹ ở vận may chia thiên vị; không lên lớp`)*
 ```text
-Ali Baba trả tự do cho Morgiana ngay hôm ấy. Nhưng tên cầm đầu còn sống, và hắn cải trang thành thương nhân vải, mở cửa hiệu trong chợ.
+Gia sản chia đều, còn vận may thì hình như chia hơi thiên vị.
 ```
 
-### Cảnh `65` (`26` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T088`** (Narrator) -> `voice/T088_narrator_sc65.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
+**`T015`** (Narrator) -> `voice/T015_narrator_sc02.wav` *(`Bình thản, đối lập hai số phận qua chi tiết`)*
 ```text
-Hắn kết bạn với con trai Ali Baba, tặng quà, mời ăn. Từ kẻ thù thành bạn thân, hắn diễn còn thật hơn cả người thật.
+Cassim cưới một góa phụ giàu có, tiếp quản việc buôn bán, có cửa hàng và người phục dịch.
 ```
 
-### Cảnh `66` (`25` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T089`** (Narrator) -> `voice/T089_narrator_sc66.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
+**`T016`** (Narrator) -> `voice/T016_narrator_sc02.wav` *(`Bình thản, đối lập hai số phận qua chi tiết`)*
 ```text
-Cuối cùng hắn được mời về nhà Ali Baba ăn tối. Hắn bước qua cổng, mỉm cười. Hắn đã chờ ngày này rất lâu rồi.
+Ali Baba cưới một người phụ nữ cũng nghèo như mình.
 ```
 
-### Cảnh `67` (`32` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-
-**`T090`** (Son) -> `voice/T090_son_sc67.wav` *(`Thân thiện, tự nhiên, tin người`)*
+**`T017`** (Narrator) -> `voice/T017_narrator_sc02.wav` *(`Bình thản, đối lập hai số phận qua chi tiết`)*
 ```text
-Thương nhân, vải của ông đẹp thật. Cha tôi mà thấy chắc sẽ thích.
+Anh có ba con lừa, sống bằng nghề đốn củi.
 ```
 
-**`T091`** (Chief) -> `voice/T091_chief_sc67.wav` *(`Lạnh, uy quyền, trầm gọn`)*
+**`T018`** (Narrator) -> `voice/T018_narrator_sc02.wav` *(`Nói thẳng, vừa đủ tạo cặp đối lập với T019`)*
 ```text
-Vậy mời ta về nhà cậu ăn tối đi. Ta cũng muốn gặp người cha hào phóng ấy.
+Một người sáng ra đếm tiền.
 ```
 
-### Cảnh `68` (`24` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T092`** (Narrator) -> `voice/T092_narrator_sc68.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
+**`T019`** (Narrator) -> `voice/T019_narrator_sc02.wav` *(`Ngắt rất nhẹ trước bó củi; kiểu kể hóm hỉnh`)*
 ```text
-Bữa tối diễn ra dưới ánh nến, khách quý ngồi giữa nhà. Không khí ấm cúng, trừ một người đang tính chuyện trả thù.
+Người kia sáng ra đếm xem hôm nay chặt được bao nhiêu bó củi.
 ```
 
-### Cảnh `69` (`41` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-
-**`T093`** (Narrator) -> `voice/T093_narrator_sc69.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
+**`T020`** (Narrator) -> `voice/T020_narrator_sc02.wav` *(`Bình thản, đối lập hai số phận qua chi tiết`)*
 ```text
-Morgiana nhìn vị khách từ cửa, nhận ra ngay, và thấy con dao găm giấu trong áo hắn.
+Từ ngày giàu lên, Cassim hầu như chẳng còn coi Ali Baba là em mình.
 ```
 
-**`T094`** (Morgiana) -> `voice/T094_morgiana_sc69.wav` *(`Bình tĩnh, thông minh, sắc sảo`)*
+**`T021`** (Narrator) -> `voice/T021_narrator_sc02.wav` *(`Giọng cà khịa gần gũi với người đi làm; không la`)*
 ```text
-Thưa chủ nhà, cho tôi múa một điệu mua vui cho khách.
+Thế mà hôm nay Ali Baba sắp có màn đổi đời khiến hội đi làm thuê nghe xong chỉ biết ao ước.
 ```
 
-**`T095`** (Narrator) -> `voice/T095_narrator_sc69.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
+**`T022`** (Narrator) -> `voice/T022_narrator_sc02.wav` *(`Nâng nhẹ sức tò mò; câu sau kéo sang Cảnh 3`)*
 ```text
-Im lặng của Morgiana thường báo hiệu sắp có biến lớn.
+Hôm ấy, khi đang gom củi, anh nghe tiếng vó ngựa dồn dập.
 ```
 
-### Cảnh `70` (`25` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Đoạn cao trào: nâng nhạc nền tự chế rõ hơn nhẹ nhàng dưới thoại (`Production-Standard §7.3`), giữ không gian căng thẳng kín đáo.
+### `SC-03` (`02:02–03:58` · `264` tiếng · dự kiến / chờ scratch VO) — Thứ đáng giá hơn cả vàng
+- **Chỉ dẫn giọng AI / Diễn xuất:** Kỳ ảo kết hợp running joke bảo mật, khóa/mật khẩu; giữ chất vật lý cửa đá và kỳ thú kho báu.
+- **Âm thanh nền đi kèm:** Cửa đá và khoảng lặng; T038–T040 chuyển từ hồi hộp sang bình luận bảo mật. T043 nói đùa như chuyện công sở, trở lại lời kể T044–045.
 
-**`T096`** (Narrator) -> `voice/T096_narrator_sc70.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
+**`T023`** (Narrator) -> `voice/T023_narrator_sc03.wav` *(`Thấp giọng, quan sát từ tán cây; tăng sự chờ đợi`)*
 ```text
-Nàng xin múa một điệu múa dao găm mua vui cho khách. Điệu múa đẹp, dao sáng loáng, và càng lúc càng gần vị khách.
+Sợ bị phát hiện, Ali Baba trèo lên một cây lớn, nấp sau tán lá.
 ```
 
-### Cảnh `71` (`30` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Đoạn cao trào: nâng nhạc nền tự chế rõ hơn nhẹ nhàng dưới thoại (`Production-Standard §7.3`), giữ không gian căng thẳng kín đáo.
-
-**`T097`** (Narrator) -> `voice/T097_narrator_sc71.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
+**`T024`** (Narrator) -> `voice/T024_narrator_sc03.wav` *(`Thấp giọng, quan sát từ tán cây; tăng sự chờ đợi`)*
 ```text
-Điệu múa lên đến cao trào, vị khách giật mình lùi lại. Tiếng vỗ tay chưa dứt thì câu chuyện bốn mươi tên cướp đã kết thúc tại bàn ăn.
+Đoàn kỵ sĩ dừng lại gần đó.
 ```
 
-### Cảnh `72` (`30` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T098`** (Narrator) -> `voice/T098_narrator_sc72.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
+**`T025`** (Narrator) -> `voice/T025_narrator_sc03.wav` *(`Đếm thật, rồi aside hóm hỉnh; nhỏ giọng vì đang nấp`)*
 ```text
-Cả nhà sững sờ, Ali Baba giận dữ vì tưởng nàng giết khách vô tội. Morgiana mở áo kẻ chết, chỉ con dao giấu trong đó. Mọi chuyện sáng tỏ.
+Anh đếm được bốn mươi người, một quân số đủ để anh quyết định không thắc mắc thành tiếng.
 ```
 
-### Cảnh `73` (`27` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T099`** (Narrator) -> `voice/T099_narrator_sc73.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
+**`T026`** (Narrator) -> `voice/T026_narrator_sc03.wav` *(`Thấp giọng, quan sát từ tán cây; tăng sự chờ đợi`)*
 ```text
-Từ đó gia đình sống yên ổn. Người cứu cả nhà hết lần này đến lần khác cuối cùng cũng được sống cuộc đời của chính mình.
+Túi nào túi nấy nặng trịch, mà điểm hẹn lại là một vách núi.
 ```
 
-### Cảnh `74` (`32` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-
-**`T100`** (Ali) -> `voice/T100_ali_sc74.wav` *(`Sửng sốt rồi nhận ra chân tướng`)*
+**`T027`** (Narrator) -> `voice/T027_narrator_sc03.wav` *(`Thấp giọng, quan sát từ tán cây; tăng sự chờ đợi`)*
 ```text
-Morgiana, sao nàng ra tay với khách của ta?
+Họ buộc ngựa rồi tiến về phía vách núi.
 ```
 
-**`T101`** (Morgiana) -> `voice/T101_morgiana_sc74.wav` *(`Bình tĩnh, thông minh, sắc sảo`)*
+**`T028`** (Narrator) -> `voice/T028_narrator_sc03.wav` *(`Thấp giọng, quan sát từ tán cây; tăng sự chờ đợi`)*
 ```text
-Nhìn con dao giấu trong áo hắn đi, rồi hãy trách tôi.
+Người dẫn đầu vạch bụi cây trước vách đá và cất tiếng:
 ```
 
-**`T102`** (Ali) -> `voice/T102_ali_sc74.wav` *(`Sửng sốt rồi nhận ra chân tướng`)*
+**`T029`** (Thoại ngắn — K1 Narrator / K2 Thủ lĩnh) -> `voice/T029_thoai_sc03.wav` *(`Thần chú rõ, bình thản mà có uy`)*
 ```text
-Trời ơi. Nàng lại cứu cả nhà này một lần nữa.
+Vừng ơi, mở ra!
 ```
 
-### Cảnh `75` (`26` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T103`** (Narrator) -> `voice/T103_narrator_sc75.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
+**`T030`** (Narrator) -> `voice/T030_narrator_sc03.wav` *(`Ngạc nhiên rồi nén nhịp; để cửa đá có khoảng thở`)*
 ```text
-Morgiana được gả cho con trai Ali Baba, tiệc cưới ấm cúng trong sân nhà. Từ người hầu thành người nhà, cái kết rất có hậu.
+Một cánh cửa mở ra giữa vách đá.
 ```
 
-### Cảnh `76` (`27` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T104`** (Narrator) -> `voice/T104_narrator_sc76.wav` *(`Kể chuyện người lớn tự nhiên, rõ nhịp câu`)*
+**`T031`** (Narrator) -> `voice/T031_narrator_sc03.wav` *(`Ngạc nhiên rồi nén nhịp; để cửa đá có khoảng thở`)*
 ```text
-Bí mật hang đá được giữ kín trong gia đình. Cánh cửa đá vẫn nằm im trong rừng, chờ một mật khẩu không ai còn dùng nữa.
+Từng người biến mất vào trong.
 ```
 
-### Cảnh `77` (`27` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T105`** (Narrator) -> `voice/T105_narrator_sc77.wav` *(`Lắng nhịp, đặt trọng tâm vào câu hỏi nguồn gốc`)*
+**`T032`** (Narrator) -> `voice/T032_narrator_sc03.wav` *(`Ngạc nhiên rồi nén nhịp; để cửa đá có khoảng thở`)*
 ```text
-Quay lại Paris và câu hỏi tác giả. Trong thư viện cổ, bản thảo Pháp và Ả Rập nằm cạnh nhau, vẫn chưa ai chịu nhường ai.
+Đóng lại cái là vách núi trông như chưa từng có cửa.
 ```
 
-### Cảnh `78` (`29` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T106`** (Narrator) -> `voice/T106_narrator_sc78.wav` *(`Lắng nhịp, đặt trọng tâm vào câu hỏi nguồn gốc`)*
+**`T033`** (Narrator) -> `voice/T033_narrator_sc03.wav` *(`Ngạc nhiên rồi nén nhịp; để cửa đá có khoảng thở`)*
 ```text
-Năm 1910, Duncan Macdonald công bố một bản thảo tiếng Ả Rập ở Oxford. Tưởng như bản gốc cuối cùng đã xuất hiện sau hai trăm năm chờ đợi.
+Ali Baba nín thở chờ đến khi họ trở ra.
 ```
 
-### Cảnh `79` (`37` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-
-**`T107`** (Narrator) -> `voice/T107_narrator_sc79.wav` *(`Lắng nhịp, đặt trọng tâm vào câu hỏi nguồn gốc`)*
+**`T034`** (Narrator) -> `voice/T034_narrator_sc03.wav` *(`Ngạc nhiên rồi nén nhịp; để cửa đá có khoảng thở`)*
 ```text
-Nhưng Muhsin Mahdi chứng minh đó là bản Jean Varsy dịch ngược từ tiếng Pháp của Galland ở thế kỷ mười chín. Vậy ai là tác giả: Galland, Diyab, hay những người kể vô danh trước đó?
+Tên thủ lĩnh nói:
 ```
 
-### Cảnh `80` (`31` tiếng · thời lượng chờ đo giọng thật)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ đúng vai nói, ngắt nghỉ tự nhiên theo dấu câu.
-- **Âm thanh nền đi kèm:** Hạ nhạc kết và chuyển sang màn cuối ghi công & nguồn theo `Production-Standard §8` (bản `v15` chưa có màn cuối này).
-
-**`T108`** (Narrator) -> `voice/T108_narrator_sc80.wav` *(`Lắng nhịp, đặt trọng tâm vào câu hỏi nguồn gốc`)*
+**`T035`** (Thoại ngắn — K1 Narrator / K2 Thủ lĩnh) -> `voice/T035_thoai_sc03.wav` *(`Cùng âm sắc giọng thủ lĩnh với T029; chắc, gọn`)*
 ```text
-Chiếc ghế người kể chuyện trống không bên ngọn đèn, trời vừa sáng. Có bao nhiêu truyện nổi tiếng đang mang tên người ghi chép, thay vì người kể đầu tiên?
+Vừng ơi, đóng lại!
 ```
+
+**`T036`** (Narrator) -> `voice/T036_narrator_sc03.wav` *(`Từ dè chừng sang tò mò; T039–040 nối ý, không gào`)*
+```text
+Tiếng vó ngựa xa dần.
+```
+
+**`T037`** (Narrator) -> `voice/T037_narrator_sc03.wav` *(`Từ dè chừng sang tò mò; T039–040 nối ý, không gào`)*
+```text
+Ali Baba trèo xuống.
+```
+
+**`T038`** (Narrator) -> `voice/T038_narrator_sc03.wav` *(`Tò mò thực sự, chuyển sang câu hỏi bảo mật rất đời thường`)*
+```text
+Mật khẩu thì nghe được rồi, nhưng cái hang có xác thực hai lớp không nhỉ?
+```
+
+**`T039`** (Narrator) -> `voice/T039_narrator_sc03.wav` *(`Từ dè chừng sang tò mò; T039–040 nối ý, không gào`)*
+```text
+Anh thử lặp lại câu thần chú.
+```
+
+**`T040`** (Narrator) -> `voice/T040_narrator_sc03.wav` *(`Deadpan nhận xét hệ thống bảo mật sau khi cửa mở; quay lại kỳ ảo`)*
+```text
+Cửa mở thật; tôi chấm năm sao trải nghiệm người dùng, một sao bảo mật.
+```
+
+**`T041`** (Narrator) -> `voice/T041_narrator_sc03.wav` *(`Thích thú trước kho báu; nụ cười nhẹ ở chi tiết lưng lừa`)*
+```text
+Ánh sáng lọt qua một lỗ thông bên trên, soi những đống vàng bạc, những cuộn vải quý, những túi tiền mà băng cướp tích cóp qua nhiều năm.
+```
+
+**`T042`** (Narrator) -> `voice/T042_narrator_sc03.wav` *(`Thích thú trước kho báu; nụ cười nhẹ ở chi tiết lưng lừa`)*
+```text
+Anh lấy vừa sức ba con lừa, phủ củi lên vàng rồi đóng cửa hang.
+```
+
+**`T043`** (Narrator) -> `voice/T043_narrator_sc03.wav` *(`Punchline người đi làm và ba con lừa tăng ca; hạ giọng ở cuối`)*
+```text
+Sáng đi đốn củi, chiều đã có tiền nghỉ hưu sớm; riêng ba con lừa thì hôm ấy tăng ca.
+```
+
+**`T044`** (Narrator) -> `voice/T044_narrator_sc03.wav` *(`Hạ cười, gài mật khẩu quý hơn vàng`)*
+```text
+Thứ hời nhất không phải mấy túi vàng, mà là mật khẩu của cả kho.
+```
+
+**`T045`** (Narrator) -> `voice/T045_narrator_sc03.wav` *(`Mỉa mai kín, gài đồng tiền sang cảnh sau`)*
+```text
+Anh chỉ không ngờ một đồng tiền duy nhất sắp làm lộ cả hai.
+```
+
+### `SC-04` (`03:58–05:35` · `219` tiếng · dự kiến / chờ scratch VO) — Món đồ mượn của người chị dâu
+- **Chỉ dẫn giọng AI / Diễn xuất:** Deadpan ở chuyện kế toán, hóng chuyện và một đồng tiền; khâu vận chuyển gài mật khẩu.
+- **Âm thanh nền đi kèm:** Đồng tiền chạm nhau, dụng cụ đong; T048, T050, T052 nói vui; im nhẹ trước reveal T056 rồi chốt T057 deadpan. T061–064 gài joke mật khẩu.
+
+**`T046`** (Narrator) -> `voice/T046_narrator_sc04.wav` *(`Đời thường, duyên nhẹ; nhấn đối lập đếm/đong`)*
+```text
+Ali Baba đóng cửa, trút vàng xuống trước mặt vợ.
+```
+
+**`T047`** (Narrator) -> `voice/T047_narrator_sc04.wav` *(`Đời thường, duyên nhẹ; nhấn đối lập đếm/đong`)*
+```text
+Hai người bắt đầu đếm.
+```
+
+**`T048`** (Narrator) -> `voice/T048_narrator_sc04.wav` *(`Aside kế toán, mỉa mai nhẹ; nối ý câu đếm vàng`)*
+```text
+Cứ đếm thủ công kiểu này chắc phải mở hẳn một phòng kế toán.
+```
+
+**`T049`** (Narrator) -> `voice/T049_narrator_sc04.wav` *(`Đời thường, duyên nhẹ; nhấn đối lập đếm/đong`)*
+```text
+Anh muốn chôn tiền cho kín.
+```
+
+**`T050`** (Narrator) -> `voice/T050_narrator_sc04.wav` *(`Giọng bình vui về số dư, không làm giọng bà vợ lố`)*
+```text
+Còn vợ anh muốn biết số dư tài khoản nhà mình lên tới đâu rồi.
+```
+
+**`T051`** (Narrator) -> `voice/T051_narrator_sc04.wav` *(`Đời thường, duyên nhẹ; nhấn đối lập đếm/đong`)*
+```text
+Bà sang nhà Cassim mượn một cái đấu, thứ dùng để đong thóc gạo.
+```
+
+**`T052`** (Narrator) -> `voice/T052_narrator_sc04.wav` *(`Hóm hỉnh như thấy bạn mình hóng chuyện, chỉ nhấn nhẹ`)*
+```text
+Nghe vậy, chị dâu bật ngay chế độ hóng chuyện.
+```
+
+**`T053`** (Narrator) -> `voice/T053_narrator_sc04.wav` *(`Đời thường, duyên nhẹ; nhấn đối lập đếm/đong`)*
+```text
+Nhà nghèo ấy có thứ gì nhiều đến mức phải mượn đấu?
+```
+
+**`T054`** (Narrator) -> `voice/T054_narrator_sc04.wav` *(`Kín đáo, nhỏ giọng; để hình ảnh làm reveal`)*
+```text
+Bà bôi một lớp mỡ dưới đáy đấu rồi mới đưa cho em dâu.
+```
+
+**`T055`** (Narrator) -> `voice/T055_narrator_sc04.wav` *(`Kín đáo, nhỏ giọng; để hình ảnh làm reveal`)*
+```text
+Đến lúc nhận lại cái đấu, chị dâu lật đáy lên và thấy:
+```
+
+**`T056`** (Narrator) -> `voice/T056_narrator_sc04.wav` *(`Reveal — một đồng vàng, dừng ngắn`)*
+```text
+Một đồng tiền vàng.
+```
+
+**`T057`** (Narrator) -> `voice/T057_narrator_sc04.wav` *(`Deadpan bí mật bay màu; nhấn một đồng, không thêm tiếng cười`)*
+```text
+Giấu vàng kín như bưng, cuối cùng bí mật lại bay màu vì đúng một đồng.
+```
+
+**`T058`** (Narrator) -> `voice/T058_narrator_sc04.wav` *(`Từ trớ trêu sang đối đầu; không caricature Cassim`)*
+```text
+Sáng hôm sau, Cassim tìm đến nhà em.
+```
+
+**`T059`** (Narrator) -> `voice/T059_narrator_sc04.wav` *(`Trở về căng thẳng thật; tránh hài`)*
+```text
+Đến nước này, ông anh đem luôn chuyện tố cáo ra dọa em mình.
+```
+
+**`T060`** (Narrator) -> `voice/T060_narrator_sc04.wav` *(`Từ trớ trêu sang đối đầu; không caricature Cassim`)*
+```text
+Ali Baba đành kể chuyện hang đá, mật khẩu, rồi đề nghị chia sẻ kho báu.
+```
+
+**`T061`** (Narrator) -> `voice/T061_narrator_sc04.wav` *(`Aside quyền truy cập, nối callback bảo mật`)*
+```text
+Nhưng Cassim không muốn được chia tiền, ông muốn có luôn quyền truy cập kho vàng.
+```
+
+**`T062`** (Narrator) -> `voice/T062_narrator_sc04.wav` *(`Tinh nghịch nhưng gọn, nhấn tất tay`)*
+```text
+Ông chuẩn bị hẳn mười con la kéo rương lớn, xác định chơi một chuyến tất tay.
+```
+
+**`T063`** (Narrator) -> `voice/T063_narrator_sc04.wav` *(`Nhịp như tổng kết một kế hoạch rất chuyên nghiệp`)*
+```text
+Khâu vận chuyển đã xong.
+```
+
+**`T064`** (Narrator) -> `voice/T064_narrator_sc04.wav` *(`Hạt vừng là setup; nói gọn, không ngắt quá lâu`)*
+```text
+Chỉ cần nhớ một thứ bé tí: tên hạt vừng.
+```
+
+### `SC-05` (`05:35–07:46` · `296` tiếng · dự kiến / chờ scratch VO) — Một từ biến mất
+- **Chỉ dẫn giọng AI / Diễn xuất:** Mật khẩu sai gây hài vì tình thế; không có nút lấy lại, sau đó ngừng đùa, chuyển mất mát; Morgiana xuất hiện đúng mức trang trọng.
+- **Âm thanh nền đi kèm:** Đọc T068 bình thản; T069–075 leo thang ngũ cốc và câu lấy lại mật khẩu. Sau T077 tắt hẳn giọng đùa, tiếng vó ngựa và khoảng lặng. Tang lễ trang trọng.
+
+**`T065`** (Narrator) -> `voice/T065_narrator_sc05.wav` *(`Tự tin, hào hứng rồi chững lại`)*
+```text
+Cassim tìm thấy vách đá, đọc mật khẩu.
+```
+
+**`T066`** (Narrator) -> `voice/T066_narrator_sc05.wav` *(`Tự tin, hào hứng rồi chững lại`)*
+```text
+Cửa mở rồi khép lại sau lưng ông.
+```
+
+**`T067`** (Narrator) -> `voice/T067_narrator_sc05.wav` *(`Tự tin, hào hứng rồi chững lại`)*
+```text
+Ông kéo những bao vàng lớn ra gần cửa, tính xem còn nhét thêm được bao nhiêu.
+```
+
+**`T068`** (Narrator) -> `voice/T068_narrator_sc05.wav` *(`Deadpan đăng xuất; rất tự nhiên, không kéo dài`)*
+```text
+Đầy đủ cả rồi, giờ chỉ việc đăng xuất.
+```
+
+**`T069`** (Thoại ngắn — K1 Narrator / K2 Cassim) -> `voice/T069_thoai_sc05.wav` *(`Cassim gọi đầy tự tin; sau thoại chờ một nhịp`)*
+```text
+Lúa mạch ơi, mở ra!
+```
+
+**`T070`** (Narrator) -> `voice/T070_narrator_sc05.wav` *(`Khựng thật, không meme âm thanh`)*
+```text
+Không có gì xảy ra.
+```
+
+**`T071`** (Narrator) -> `voice/T071_narrator_sc05.wav` *(`Bối rối`)*
+```text
+Cassim thử lại.
+```
+
+**`T072`** (Narrator) -> `voice/T072_narrator_sc05.wav` *(`Thử một đáp án khác như tự nhiên`)*
+```text
+Lúa mì.
+```
+
+**`T073`** (Narrator) -> `voice/T073_narrator_sc05.wav` *(`Nói nhanh nhẹ, không cường điệu`)*
+```text
+Rồi cả một danh sách ngũ cốc.
+```
+
+**`T074`** (Narrator) -> `voice/T074_narrator_sc05.wav` *(`Narrator aside — tiếc và hơi bật cười vì nghịch lý`)*
+```text
+Một pha tự hủy chỉ vì không qua nổi bài kiểm tra một câu.
+```
+
+**`T075`** (Narrator) -> `voice/T075_narrator_sc05.wav` *(`Chốt callback mật khẩu, giọng khô, không hype`)*
+```text
+Khổ nỗi, cái hang này lại không có nút quên mật khẩu.
+```
+
+**`T076`** (Narrator) -> `voice/T076_narrator_sc05.wav` *(`Nhịp giảm, chuẩn bị cảm giác bế tắc`)*
+```text
+Mới phút trước ông còn lo không đủ rương.
+```
+
+**`T077`** (Narrator) -> `voice/T077_narrator_sc05.wav` *(`Hạ giọng, câu này không còn là đùa`)*
+```text
+Giờ thì cả hang vàng chẳng giúp ông nhớ nổi một từ.
+```
+
+**`T078`** (Narrator) -> `voice/T078_narrator_sc05.wav` *(`Dừng hài hoàn toàn, nói nhỏ căng`)*
+```text
+Rồi có tiếng động phía sau vách đá.
+```
+
+**`T079`** (Narrator) -> `voice/T079_narrator_sc05.wav` *(`Căng, không bồi joke`)*
+```text
+Băng cướp đã trở về.
+```
+
+**`T080`** (Narrator) -> `voice/T080_narrator_sc05.wav` *(`Mất mát, đọc trầm`)*
+```text
+Tối hôm đó, Cassim không về nhà.
+```
+
+**`T081`** (Narrator) -> `voice/T081_narrator_sc05.wav` *(`Lo lắng thật`)*
+```text
+Vợ ông chờ mãi, cuối cùng nhờ Ali Baba đi tìm.
+```
+
+**`T082`** (Narrator) -> `voice/T082_narrator_sc05.wav` *(`Tiết chế và nghiêm`)*
+```text
+Người em đến hang và phát hiện Cassim đã bị giết.
+```
+
+**`T083`** (Narrator) -> `voice/T083_narrator_sc05.wav` *(`Trầm, thông cảm; Morgiana xuất hiện rõ vai trò`)*
+```text
+Ali Baba đưa thi thể anh trai về thành.
+```
+
+**`T084`** (Narrator) -> `voice/T084_narrator_sc05.wav` *(`Trầm, thông cảm; Morgiana xuất hiện rõ vai trò`)*
+```text
+Nhưng nếu hàng xóm biết Cassim chết thế nào, người ta sẽ đặt câu hỏi.
+```
+
+**`T085`** (Narrator) -> `voice/T085_narrator_sc05.wav` *(`Trầm, thông cảm; Morgiana xuất hiện rõ vai trò`)*
+```text
+Những câu hỏi ấy có thể dẫn thẳng về hang kho báu.
+```
+
+**`T086`** (Narrator) -> `voice/T086_narrator_sc05.wav` *(`Trầm, thông cảm; Morgiana xuất hiện rõ vai trò`)*
+```text
+Ali Baba nhờ đến Morgiana, một cô gái đang sống trong thân phận nô lệ tại nhà Cassim.
+```
+
+**`T087`** (Narrator) -> `voice/T087_narrator_sc05.wav` *(`Trầm, thông cảm; Morgiana xuất hiện rõ vai trò`)*
+```text
+Cô bí mật nhờ người thợ giày Baba Mustapha chuẩn bị thi thể và thu xếp để hàng xóm tưởng Cassim qua đời vì bệnh.
+```
+
+**`T088`** (Narrator) -> `voice/T088_narrator_sc05.wav` *(`Trầm, thông cảm; Morgiana xuất hiện rõ vai trò`)*
+```text
+Một đám tang diễn ra trước mắt cả khu phố mà không ai biết chuyện trong rừng.
+```
+
+**`T089`** (Narrator) -> `voice/T089_narrator_sc05.wav` *(`Trầm, thông cảm; Morgiana xuất hiện rõ vai trò`)*
+```text
+Theo bản truyện xưa, Ali Baba sau đó cưới góa phụ của anh trai và chuyển đến nhà Cassim.
+```
+
+**`T090`** (Narrator) -> `voice/T090_narrator_sc05.wav` *(`Nhẹ đi rồi tăng căng thẳng; nhấn bí mật chưa chấm dứt`)*
+```text
+Tưởng mọi chuyện đã khép lại.
+```
+
+**`T091`** (Narrator) -> `voice/T091_narrator_sc05.wav` *(`Nhẹ đi rồi tăng căng thẳng; nhấn bí mật chưa chấm dứt`)*
+```text
+Nhưng khi băng cướp quay về hang, thi thể Cassim đã biến mất.
+```
+
+**`T092`** (Narrator) -> `voice/T092_narrator_sc05.wav` *(`Nhẹ đi rồi tăng căng thẳng; nhấn bí mật chưa chấm dứt`)*
+```text
+Chúng biết còn một người nữa giữ bí mật.
+```
+
+### `SC-06` (`07:46–09:13` · `198` tiếng · dự kiến / chờ scratch VO) — Một con phố toàn những dấu giống nhau
+- **Chỉ dẫn giọng AI / Diễn xuất:** Đấu trí vui qua cách cô biến dấu thành đồng phục cả phố; không joke tại sự trừng phạt.
+- **Âm thanh nền đi kèm:** Nhịp phấn và bước chân; T098 phản ứng đời thường, T100–103 cho thấy trò đánh dấu phản tác dụng; không cười hoặc meme lúc tên do thám chết. T106 một nhịp vui ngắn.
+
+**`T093`** (Narrator) -> `voice/T093_narrator_sc06.wav` *(`Tò mò, quan sát, không nói trước mẹo, liền mạch`)*
+```text
+Một tên cướp vào thành dò hỏi.
+```
+
+**`T094`** (Narrator) -> `voice/T094_narrator_sc06.wav` *(`Hóm hỉnh về tật khoe tay nghề, không nhắc cái chết kiểu hài`)*
+```text
+Hắn gặp người thợ giày Baba Mustapha, người đang khá hào hứng flex tay nghề khác thường của mình.
+```
+
+**`T095`** (Narrator) -> `voice/T095_narrator_sc06.wav` *(`Tò mò, quan sát, không nói trước mẹo, liền mạch`)*
+```text
+Được trả tiền, người thợ dẫn hắn lần lại đường đến nhà; hắn đánh một dấu phấn lên cửa.
+```
+
+**`T096`** (Narrator) -> `voice/T096_narrator_sc06.wav` *(`Tò mò, quan sát, không nói trước mẹo, liền mạch`)*
+```text
+Morgiana bước ra ngoài và trông thấy dấu phấn.
+```
+
+**`T097`** (Narrator) -> `voice/T097_narrator_sc06.wav` *(`Tò mò, quan sát, không nói trước mẹo, liền mạch`)*
+```text
+Cô không biết ai để lại, càng không biết để làm gì.
+```
+
+**`T098`** (Narrator) -> `voice/T098_narrator_sc06.wav` *(`Xưng như người kể đặt mình vào tình huống; câu hỏi đời thường`)*
+```text
+Nói thật, ai tự nhiên thấy cửa nhà mình có dấu lạ mà chẳng hơi rén?
+```
+
+**`T099`** (Narrator) -> `voice/T099_narrator_sc06.wav` *(`Dí dỏm kín; nhịp chỉ cửa tăng dần; dừng ngay trước reveal cả phố`)*
+```text
+Morgiana lấy phấn, đi dọc khu phố.
+```
+
+**`T100`** (Narrator) -> `voice/T100_narrator_sc06.wav` *(`Tự tin lúc đầu; tăng nhịp qua T101–102`)*
+```text
+Khi dẫn thủ lĩnh tới, tên cướp chỉ tay về phía một cánh cửa.
+```
+
+**`T101`** (Narrator) -> `voice/T101_narrator_sc06.wav` *(`Do dự, nhìn sang cửa khác`)*
+```text
+Rồi nhìn sang cánh thứ hai.
+```
+
+**`T102`** (Narrator) -> `voice/T102_narrator_sc06.wav` *(`Ơ nhỏ, ngạc nhiên, narrator tái hiện tình huống`)*
+```text
+Ơ, cánh bên kia cũng có.
+```
+
+**`T103`** (Narrator) -> `voice/T103_narrator_sc06.wav` *(`Punchline cả phố giống đồng phục; giữ nhịp khô`)*
+```text
+Cả dãy cửa đều có dấu giống nhau; Morgiana vừa cho cả khu phố mặc đồng phục.
+```
+
+**`T104`** (Narrator) -> `voice/T104_narrator_sc06.wav` *(`Tắt hài, mô tả kết cục gián tiếp`)*
+```text
+Tên do thám bị giết vì thất bại.
+```
+
+**`T105`** (Narrator) -> `voice/T105_narrator_sc06.wav` *(`Trở lại nguy hiểm; không hài ở cái chết, chốt mở cửa`)*
+```text
+Một tên khác thử đánh dấu bằng màu khác.
+```
+
+**`T106`** (Narrator) -> `voice/T106_narrator_sc06.wav` *(`Mỉa mai kín ở chi tiết cả phố đổi màu`)*
+```text
+Morgiana nhìn thấy và cho cả phố đổi màu theo.
+```
+
+**`T107`** (Narrator) -> `voice/T107_narrator_sc06.wav` *(`Trở lại cảnh nghiêm, không châm chọc cái chết`)*
+```text
+Lần thứ hai cũng thất bại, kẻ do thám thứ hai mất mạng.
+```
+
+**`T108`** (Narrator) -> `voice/T108_narrator_sc06.wav` *(`Trở lại nguy hiểm; không hài ở cái chết, chốt mở cửa`)*
+```text
+Lần thứ ba, thủ lĩnh đích thân tìm đến rồi ghi nhớ ngôi nhà.
+```
+
+**`T109`** (Narrator) -> `voice/T109_narrator_sc06.wav` *(`Mỉa mai nhẹ rồi chốt suspense`)*
+```text
+Lần này, chính Ali Baba còn mở cửa mời hắn vào cơ.
+```
+
+### `SC-07` (`09:13–11:01` · `242` tiếng · dự kiến / chờ scratch VO) — Tiếng người trong chiếc chum
+- **Chỉ dẫn giọng AI / Diễn xuất:** Tiếng trong chum, thái độ narrator trước đơn hàng lạ và trùm cuối; kể kết cục không đặc tả, nhận xét gánh team sau khi an toàn.
+- **Âm thanh nền đi kèm:** Góc nhìn Morgiana và tiếng trong chum, đồng màu âm T005/T117; T125–126 lời bình ngắn, sau đó giữ nghiêm ở kết cục. T133–134 là câu nhận xét sau khi an toàn, chốt mối nguy.
+
+**`T110`** (Narrator) -> `voice/T110_narrator_sc07.wav` *(`Trở lại hook nhưng mở rộng bối cảnh; nhỏ dần theo đèn tắt`)*
+```text
+Trở lại với vị khách và đoàn la ở đầu câu chuyện.
+```
+
+**`T111`** (Narrator) -> `voice/T111_narrator_sc07.wav` *(`Trở lại hook nhưng mở rộng bối cảnh; nhỏ dần theo đèn tắt`)*
+```text
+Ali Baba nhiệt tình đón vào, cho xếp hàng hóa ngoài sân.
+```
+
+**`T112`** (Narrator) -> `voice/T112_narrator_sc07.wav` *(`Trở lại hook nhưng mở rộng bối cảnh; nhỏ dần theo đèn tắt`)*
+```text
+Khách dùng bữa, rồi những người trong nhà lần lượt đi nghỉ.
+```
+
+**`T113`** (Narrator) -> `voice/T113_narrator_sc07.wav` *(`Trở lại hook nhưng mở rộng bối cảnh; nhỏ dần theo đèn tắt`)*
+```text
+Trong bếp, Morgiana vẫn còn việc phải làm.
+```
+
+**`T114`** (Narrator) -> `voice/T114_narrator_sc07.wav` *(`Trở lại hook nhưng mở rộng bối cảnh; nhỏ dần theo đèn tắt`)*
+```text
+Ngọn đèn tắt mà dầu trong nhà cũng đã cạn.
+```
+
+**`T115`** (Narrator) -> `voice/T115_narrator_sc07.wav` *(`Trở lại hook nhưng mở rộng bối cảnh; nhỏ dần theo đèn tắt`)*
+```text
+Morgiana mang bình xuống sân lấy thêm dầu.
+```
+
+**`T116`** (Narrator) -> `voice/T116_narrator_sc07.wav` *(`Trở lại hook nhưng mở rộng bối cảnh; nhỏ dần theo đèn tắt`)*
+```text
+Từ chiếc chum gần nhất, tiếng thì thầm lại vang lên:
+```
+
+**`T117`** (Thoại ngắn — K1 Narrator / K2 Giọng trong chum) -> `voice/T117_thoai_sc07.wav` *(`Thì thầm đúng âm sắc T005, tái hiện cùng tình huống`)*
+```text
+Đã đến lúc chưa?
+```
+
+**`T118`** (Narrator) -> `voice/T118_narrator_sc07.wav` *(`Bất ngờ nhưng kiểm soát, nối câu thành phản ứng`)*
+```text
+Morgiana đứng sững.
+```
+
+**`T119`** (Narrator) -> `voice/T119_narrator_sc07.wav` *(`Bất ngờ nhưng kiểm soát, nối câu thành phản ứng`)*
+```text
+Cô hiểu kẻ trong chum đã nhận nhầm mình.
+```
+
+**`T120`** (Narrator) -> `voice/T120_narrator_sc07.wav` *(`Bất ngờ nhưng kiểm soát, nối câu thành phản ứng`)*
+```text
+Hắn đang chờ hiệu lệnh của đồng bọn.
+```
+
+**`T121`** (Narrator) -> `voice/T121_narrator_sc07.wav` *(`Bất ngờ nhưng kiểm soát, nối câu thành phản ứng`)*
+```text
+Cô trả lời thật khẽ:
+```
+
+**`T122`** (Thoại ngắn — K1 Narrator / K2 Morgiana) -> `voice/T122_thoai_sc07.wav` *(`Khẽ, giả vẻ bình tĩnh như người ra lệnh; ngắn`)*
+```text
+Chưa.
+```
+
+**`T123`** (Narrator) -> `voice/T123_narrator_sc07.wav` *(`Đi từ một giọng đến nhiều giọng; reveal 37 chum và thân phận khách`)*
+```text
+Từ chiếc chum kế bên lại một giọng nói.
+```
+
+**`T124`** (Narrator) -> `voice/T124_narrator_sc07.wav` *(`Đi từ một giọng đến nhiều giọng; reveal 37 chum và thân phận khách`)*
+```text
+Rồi những giọng khác.
+```
+
+**`T125`** (Narrator) -> `voice/T125_narrator_sc07.wav` *(`Reveal rõ số lượng, aside đơn hàng; không cười quá đà`)*
+```text
+Một chum dầu, ba mươi bảy chum có người, đúng là đơn hàng chẳng ai muốn nhận.
+```
+
+**`T126`** (Narrator) -> `voice/T126_narrator_sc07.wav` *(`Trùm cuối — giọng ngạc nhiên pha lo; chuyển nghiêm ngay`)*
+```text
+Ali Baba vừa mời cả trùm cuối vào ngủ chung mái nhà.
+```
+
+**`T127`** (Narrator) -> `voice/T127_narrator_sc07.wav` *(`Nghiêm, tiết chế, không hài`)*
+```text
+Morgiana dùng dầu nóng chống lại những kẻ đang ẩn náu.
+```
+
+**`T128`** (Narrator) -> `voice/T128_narrator_sc07.wav` *(`Nói trung tính, không khoái trá`)*
+```text
+Cả ba mươi bảy tên cướp đều chết.
+```
+
+**`T129`** (Narrator) -> `voice/T129_narrator_sc07.wav` *(`Căng vừa, rõ việc thủ lĩnh trốn`)*
+```text
+Không còn ai đáp lại, thủ lĩnh biết kế hoạch đã thất bại và bỏ trốn.
+```
+
+**`T130`** (Narrator) -> `voice/T130_narrator_sc07.wav` *(`Nhẹ nhõm rồi khép bằng nguy cơ chưa hết`)*
+```text
+Sáng hôm sau, Morgiana kể lại với Ali Baba những gì xảy ra trong lúc anh ngủ.
+```
+
+**`T131`** (Narrator) -> `voice/T131_narrator_sc07.wav` *(`Nhẹ nhõm rồi khép bằng nguy cơ chưa hết`)*
+```text
+Anh cứ tưởng mình chỉ đón một thương nhân qua đường.
+```
+
+**`T132`** (Narrator) -> `voice/T132_narrator_sc07.wav` *(`Trang trọng, ghi nhận tự do, không pha meme`)*
+```text
+Để đền đáp, Ali Baba trả tự do cho cô.
+```
+
+**`T133`** (Narrator) -> `voice/T133_narrator_sc07.wav` *(`Lời bình sau khi hậu quả đã được kể; gánh team tự nhiên`)*
+```text
+Tới đây mới thấy ai là người thực sự gánh team trong cái nhà này.
+```
+
+**`T134`** (Narrator) -> `voice/T134_narrator_sc07.wav` *(`Hạ giọng, trùm cuối chưa bỏ cuộc; không game hóa bạo lực`)*
+```text
+Tiếc là trùm cuối vẫn chưa chịu bỏ cuộc.
+```
+
+### `SC-08` (`11:01–13:42` · `372` tiếng · dự kiến / chờ scratch VO) — Vị khách không ăn muối
+- **Chỉ dẫn giọng AI / Diễn xuất:** Đời thường bếp núc và đổi skin → manh mối muối → căng → hậu truyện, lời bình chọn khách đặt sau reveal.
+- **Âm thanh nền đi kèm:** Bữa tối bình thường, T141–142 đồng cảm người nấu; T144 châm nhẹ chuyện đổi diện mạo rồi chuyển nghiêm với muối/dao. Trống dừng ở T153; tránh hiệu ứng hài ở cái chết. T158 bình luận lúc đã hiểu rõ, không pha trò trên thi thể.
+
+**`T135`** (Narrator) -> `voice/T135_narrator_sc08.wav` *(`Ấm, tự nhiên như bạn làm ăn; lạ nhẹ ở không ăn muối`)*
+```text
+Trong thành xuất hiện một người buôn vải lấy tên Cogia Houssain.
+```
+
+**`T136`** (Narrator) -> `voice/T136_narrator_sc08.wav` *(`Ấm, tự nhiên như bạn làm ăn; lạ nhẹ ở không ăn muối`)*
+```text
+Ông ta tỏ ra hào phóng, chẳng mấy chốc đã kết thân với con trai Ali Baba.
+```
+
+**`T137`** (Narrator) -> `voice/T137_narrator_sc08.wav` *(`Ấm, tự nhiên như bạn làm ăn; lạ nhẹ ở không ăn muối`)*
+```text
+Một hôm, Ali Baba mời người bạn mới đến dùng bữa.
+```
+
+**`T138`** (Narrator) -> `voice/T138_narrator_sc08.wav` *(`Ấm, tự nhiên như bạn làm ăn; lạ nhẹ ở không ăn muối`)*
+```text
+Vị khách chỉ có một yêu cầu hơi lạ: tuyệt đối không ăn món có muối.
+```
+
+**`T139`** (Narrator) -> `voice/T139_narrator_sc08.wav` *(`Duyên nhẹ của việc nấu lại; chuyển sang tò mò`)*
+```text
+Ali Baba nhiệt tình chiều khách.
+```
+
+**`T140`** (Narrator) -> `voice/T140_narrator_sc08.wav` *(`Duyên nhẹ của việc nấu lại; chuyển sang tò mò`)*
+```text
+Anh bảo Morgiana nấu lại vài món.
+```
+
+**`T141`** (Narrator) -> `voice/T141_narrator_sc08.wav` *(`Nhịp đời thường, bất tiện thêm việc bếp`)*
+```text
+Bữa tối đã gần dọn xong, vậy mà phút chót lại phát sinh yêu cầu đổi thực đơn.
+```
+
+**`T142`** (Narrator) -> `voice/T142_narrator_sc08.wav` *(`Đồng cảm vui với người nấu; không giễu nhân vật`)*
+```text
+Ai từng nấu cơm cho cả nhà chắc hiểu vì sao cô muốn ra xem mặt vị khách này.
+```
+
+**`T143`** (Narrator) -> `voice/T143_narrator_sc08.wav` *(`Nhận diện dần; hạ giọng ở chi tiết dao`)*
+```text
+Và khi bưng thức ăn lên, cô nhận ra khuôn mặt quen thuộc.
+```
+
+**`T144`** (Narrator) -> `voice/T144_narrator_sc08.wav` *(`Nhận mặt rồi deadpan đổi skin, không khoe từ trend`)*
+```text
+Hóa ra người buôn dầu đã đổi skin thành người buôn vải.
+```
+
+**`T145`** (Narrator) -> `voice/T145_narrator_sc08.wav` *(`Nhận diện dần; hạ giọng ở chi tiết dao`)*
+```text
+Trong thế giới của câu chuyện, cùng ăn muối với chủ nhà là dấu hiệu của sự ràng buộc giữa chủ và khách.
+```
+
+**`T146`** (Narrator) -> `voice/T146_narrator_sc08.wav` *(`Giảm đùa, nhấn không phải khẩu vị`)*
+```text
+Đến đây, chuyện kiêng muối không còn là chuyện khẩu vị nữa.
+```
+
+**`T147`** (Narrator) -> `voice/T147_narrator_sc08.wav` *(`Nhận diện dần; hạ giọng ở chi tiết dao`)*
+```text
+Cô còn thấy một con dao giấu dưới áo hắn.
+```
+
+**`T148`** (Narrator) -> `voice/T148_narrator_sc08.wav` *(`Giữ nhịp bữa tối và trống; không báo trước đòn kết`)*
+```text
+Hai cha con Ali Baba vẫn vui vẻ tiếp khách, không biết người trước mặt mình là ai.
+```
+
+**`T149`** (Narrator) -> `voice/T149_narrator_sc08.wav` *(`Giữ nhịp bữa tối và trống; không báo trước đòn kết`)*
+```text
+Trong bếp, Morgiana và một người phục dịch tên Abdalla chuẩn bị màn biểu diễn.
+```
+
+**`T150`** (Narrator) -> `voice/T150_narrator_sc08.wav` *(`Giữ nhịp bữa tối và trống; không báo trước đòn kết`)*
+```text
+Tiếng nhạc nổi lên.
+```
+
+**`T151`** (Narrator) -> `voice/T151_narrator_sc08.wav` *(`Giữ nhịp bữa tối và trống; không báo trước đòn kết`)*
+```text
+Morgiana cầm dao múa theo nhịp trống.
+```
+
+**`T152`** (Narrator) -> `voice/T152_narrator_sc08.wav` *(`Giữ nhịp bữa tối và trống; không báo trước đòn kết`)*
+```text
+Vị khách tưởng đây chỉ là một phần của cuộc vui.
+```
+
+**`T153`** (Narrator) -> `voice/T153_narrator_sc08.wav` *(`Dừng, rất gọn; để trống âm thanh`)*
+```text
+Bất chợt, tiếng trống ngừng lại.
+```
+
+**`T154`** (Narrator) -> `voice/T154_narrator_sc08.wav` *(`Trầm, tiết chế, không joke`)*
+```text
+Tên thủ lĩnh ngã xuống.
+```
+
+**`T155`** (Narrator) -> `voice/T155_narrator_sc08.wav` *(`Trống dừng, ngắn, kinh ngạc; nối giải thích qua phản ứng`)*
+```text
+Ali Baba hoảng hốt.
+```
+
+**`T156`** (Narrator) -> `voice/T156_narrator_sc08.wav` *(`Trống dừng, ngắn, kinh ngạc; nối giải thích qua phản ứng`)*
+```text
+Anh tưởng Morgiana vừa giết một vị khách vô tội.
+```
+
+**`T157`** (Narrator) -> `voice/T157_narrator_sc08.wav` *(`Trống dừng, ngắn, kinh ngạc; nối giải thích qua phản ứng`)*
+```text
+Chỉ khi cô cho thấy con dao giấu dưới áo hắn và nhắc lại đêm ở sân nhà, anh mới hiểu.
+```
+
+**`T158`** (Narrator) -> `voice/T158_narrator_sc08.wav` *(`Góc nhìn narrator về chọn khách; chỉ nói sau khi thân phận thật rõ`)*
+```text
+Ali Baba khá có duyên với kho vàng, nhưng khoản chọn khách thì theo tôi đúng là cần xem lại.
+```
+
+**`T159`** (Narrator) -> `voice/T159_narrator_sc08.wav` *(`Xác nhận vai trò Morgiana ấm và thật; không tung hô bạo lực`)*
+```text
+Hai lần đều là Morgiana nhìn ra vấn đề trước mọi người.
+```
+
+**`T160`** (Narrator) -> `voice/T160_narrator_sc08.wav` *(`Lắng; phản chiếu hai lần mở cửa, hậu truyện rõ ràng`)*
+```text
+Theo bản truyện xưa, con trai Ali Baba đồng ý lấy Morgiana.
+```
+
+**`T161`** (Narrator) -> `voice/T161_narrator_sc08.wav` *(`Lắng; phản chiếu hai lần mở cửa, hậu truyện rõ ràng`)*
+```text
+Một năm sau, Ali Baba mới dám trở lại hang.
+```
+
+**`T162`** (Narrator) -> `voice/T162_narrator_sc08.wav` *(`Lắng; phản chiếu hai lần mở cửa, hậu truyện rõ ràng`)*
+```text
+Kho báu vẫn còn, và bí mật được truyền cho con cháu.
+```
+
+**`T163`** (Narrator) -> `voice/T163_narrator_sc08.wav` *(`Lắng, bình luận cái kết có hậu nếu chỉ nhìn kho vàng`)*
+```text
+Nếu chỉ quan tâm kho vàng thì đây là một cái kết có hậu rồi.
+```
+
+**`T164`** (Narrator) -> `voice/T164_narrator_sc08.wav` *(`Tự hỏi có lý do; mở mạch đi tìm nguồn`)*
+```text
+Nhưng tôi còn một thắc mắc: tại sao truyện lại mang tên Ali Baba?
+```
+
+### `SC-09` (`13:42–15:51` · `303` tiếng · dự kiến / chờ scratch VO) — Người đứng ngoài tên truyện
+- **Chỉ dẫn giọng AI / Diễn xuất:** Trò chuyện có nhận định về vai trò Morgiana, bất ngờ nhan đề, nguồn lịch sử giới hạn đúng; CTA thân mật.
+- **Âm thanh nền đi kèm:** Giảm nhạc, giọng tự sự chuyện nhân vật rồi điềm tĩnh về chứng cứ. T168 nhấn plot twist về nhan đề, không gào; T181–182 chân thành và gợi trao đổi.
+
+**`T165`** (Narrator) -> `voice/T165_narrator_sc09.wav` *(`Rủ người nghe tự cộng, giọng cuộc trò chuyện`)*
+```text
+Các bạn thử tính xem, ai đã cứu cả gia đình này?
+```
+
+**`T166`** (Narrator) -> `voice/T166_narrator_sc09.wav` *(`Rõ hai vế đối lập, hóm hỉnh vừa đủ`)*
+```text
+Ali Baba tìm được hang, còn Morgiana xử lý gần hết những rắc rối kéo theo.
+```
+
+**`T167`** (Narrator) -> `voice/T167_narrator_sc09.wav` *(`Nhận định cá nhân qua ví von bài tập nhóm; giữ chất deadpan`)*
+```text
+Nếu đây là bài tập nhóm, Morgiana làm gần hết bài còn Ali Baba được đứng tên đầu tiên.
+```
+
+**`T168`** (Narrator) -> `voice/T168_narrator_sc09.wav` *(`Hào hứng thật vì phát hiện nhan đề; plot twist đọc liền tự nhiên`)*
+```text
+Và plot twist thú vị là tên cô từng nằm ngay trong nhan đề câu chuyện.
+```
+
+**`T169`** (Narrator) -> `voice/T169_narrator_sc09.wav` *(`Rõ tên, năm, địa danh; trầm mà không đọc như niên biểu`)*
+```text
+Ngày hai mươi bảy tháng năm, năm một nghìn bảy trăm lẻ chín, tại Paris, Antoine Galland ghi lại câu chuyện do Hanna Diyab, một người trẻ từ Aleppo, kể.
+```
+
+**`T170`** (Narrator) -> `voice/T170_narrator_sc09.wav` *(`Rõ tên, năm, địa danh; trầm mà không đọc như niên biểu`)*
+```text
+Phần mở đầu nhan đề ấy nói về sự nhanh trí của Morgiana.
+```
+
+**`T171`** (Narrator) -> `voice/T171_narrator_sc09.wav` *(`Rõ tên, năm, địa danh; trầm mà không đọc như niên biểu`)*
+```text
+Năm một nghìn bảy trăm mười bảy, truyện xuất hiện trong tập mười một của bộ Nghìn lẻ một đêm bằng tiếng Pháp của Galland.
+```
+
+**`T172`** (Narrator) -> `voice/T172_narrator_sc09.wav` *(`Rõ tên, năm, địa danh; trầm mà không đọc như niên biểu`)*
+```text
+Chưa có bản thảo tiếng Ả Rập nào chứa trọn truyện được xác nhận là có trước lần kể này.
+```
+
+**`T173`** (Narrator) -> `voice/T173_narrator_sc09.wav` *(`Rõ tên, năm, địa danh; trầm mà không đọc như niên biểu`)*
+```text
+Năm một nghìn chín trăm mười, giới nghiên cứu công bố một bản tiếng Ả Rập từ thư viện Bodleian ở Oxford.
+```
+
+**`T174`** (Narrator) -> `voice/T174_narrator_sc09.wav` *(`Rõ tên, năm, địa danh; trầm mà không đọc như niên biểu`)*
+```text
+Thoạt đầu người ta hy vọng đó là nguồn độc lập, nhưng Muhsin Mahdi về sau cho rằng nó dựa trên bản tiếng Pháp.
+```
+
+**`T175`** (Narrator) -> `voice/T175_narrator_sc09.wav` *(`Nghiêm, nói rõ giới hạn chứng cứ`)*
+```text
+Nhưng chưa tìm thấy bằng chứng không có nghĩa truyện chưa từng tồn tại.
+```
+
+**`T176`** (Narrator) -> `voice/T176_narrator_sc09.wav` *(`Khách quan, không dài giọng`)*
+```text
+Năm ấy chỉ là mốc sớm nhất hiện có ghi chép về lần kể.
+```
+
+**`T177`** (Narrator) -> `voice/T177_narrator_sc09.wav` *(`Điềm tĩnh, phân biệt bằng chứng và giả thuyết; liền mạch`)*
+```text
+Diyab có thể đã nghe một câu chuyện có trước mình.
+```
+
+**`T178`** (Narrator) -> `voice/T178_narrator_sc09.wav` *(`Điềm tĩnh, phân biệt bằng chứng và giả thuyết; liền mạch`)*
+```text
+Ông cũng có thể đã góp thêm những chi tiết của riêng mình.
+```
+
+**`T179`** (Narrator) -> `voice/T179_narrator_sc09.wav` *(`Điềm tĩnh, phân biệt bằng chứng và giả thuyết; liền mạch`)*
+```text
+Còn Galland chuyển lời kể đó thành văn bản tiếng Pháp.
+```
+
+**`T180`** (Narrator) -> `voice/T180_narrator_sc09.wav` *(`Ghi nhận giới hạn, không phán chắc`)*
+```text
+Đến nay ta vẫn chưa tách được công lao của từng người.
+```
+
+**`T181`** (Narrator) -> `voice/T181_narrator_sc09.wav` *(`Chân thành, có ý kiến riêng`)*
+```text
+Với tôi, đã nhắc tới Galland thì Hanna Diyab cũng xứng đáng có tên trong phần ghi công.
+```
+
+**`T182`** (Narrator) -> `voice/T182_narrator_sc09.wav` *(`Thân mật, mời vote như hỏi ý kiến bạn, không CTA gào`)*
+```text
+Nếu được đặt lại tên truyện, bạn vote cho Ali Baba hay Morgiana?
+```
+
+## 4b. Khối TTS EXPRESSIVE_TAGGED — Audio Tags diễn xuất trực tiếp (Rev 2.3)
+
+**Profile đề xuất:** dùng lớp này cho model có hỗ trợ Audio Tags, ví dụ Eleven v3 / Eleven v4; chưa xác nhận engine thực tế. Từng payload dưới đây là lời có thể gửi trực tiếp cho model tương thích (chỉ lấy cột PAYLOAD; không gửi mã Txxx, header TSV, dấu code fence, hoặc mô tả cue). Không đưa hai profile vào cùng một job. Giữ nguyên tên file từ §3b; tạo lại các take được gắn tag sau khi nghe A/B.
+
+- **Độ phủ:** 65/182 ID có Audio Tag, các ID còn lại giữ tự nhiên để không kịch hóa toàn bài.
+- **Rule:** một tag có mục đích mỗi ID; một số dòng dài/đối thoại giữ ngữ cảnh liền; khi tag bị đọc thành chữ hoặc gây overacting, bỏ hoặc chỉnh trên cả manifest/allowlist sau nghe. Không thêm tag cho mọi câu.
+- **A/B bắt buộc:** T005/T117/T122 (thì thầm cùng ngữ cảnh), T038–T043 (mật khẩu/bảo mật/cười khẽ), T056–T057 (reveal/đùa), T068–T078 (Cassim, đổi hẳn hài → nghiêm), T098–T103 (dấu phấn), T144/T158/T167 (meme/nhận định), T169–T182 (nguồn). Tính thời lượng có cả hơi thở/chuckle thật.
+- **Nguồn khả năng model:** https://elevenlabs.io/docs/help-center/product/core-capabilities/text-to-speech/how-do-audio-tags-work-with-eleven-v3-and-v4 ; https://elevenlabs.io/docs/overview/capabilities/text-to-speech/best-practices — Audio Tags là chỉ dẫn cho model tương thích, kết quả tùy model/voice/context, chưa tạo audio.
+
+### Tagged payload — SC-01 (T001–T012)
+
+```tsv
+ID	PAYLOAD
+T001	Một người buôn dầu gõ cửa xin ngủ nhờ.
+T002	Chủ nhà mở cửa, cho đoàn la chở ba mươi tám chiếc chum vào sân.
+T003	Đêm xuống, một cô gái ra sân lấy dầu.
+T004	Từ chiếc chum gần nhất, bỗng có tiếng người thì thầm:
+T005	[measured] Đã đến lúc chưa?
+T006	Cô đứng sững.
+T007	[mischievously] Chum dầu mà biết nói thì chuyến này hơi sai sai rồi.
+T008	Ali Baba không biết mình vừa đón ai vào nhà.
+T009	[excited] Vâng, đây chính là truyện có câu thần chú huyền thoại: Vừng ơi, mở ra!
+T010	[mischievously] Nhưng tin tôi đi, kho vàng chưa phải thứ rắc rối nhất trong truyện này.
+T011	Đến cuối, ta còn lật lại hồ sơ xem ai đã kể câu chuyện ấy.
+T012	Hãy trở về một thành phố ở Ba Tư, nơi có hai anh em.
+```
+
+### Tagged payload — SC-02 (T013–T022)
+
+```tsv
+ID	PAYLOAD
+T013	Cha mất, Cassim và Ali Baba chia nhau một gia sản không đáng là bao.
+T014	[sarcastic] Gia sản chia đều, còn vận may thì hình như chia hơi thiên vị.
+T015	Cassim cưới một góa phụ giàu có, tiếp quản việc buôn bán, có cửa hàng và người phục dịch.
+T016	Ali Baba cưới một người phụ nữ cũng nghèo như mình.
+T017	Anh có ba con lừa, sống bằng nghề đốn củi.
+T018	Một người sáng ra đếm tiền.
+T019	[mischievously] Người kia sáng ra đếm xem hôm nay chặt được bao nhiêu bó củi.
+T020	Từ ngày giàu lên, Cassim hầu như chẳng còn coi Ali Baba là em mình.
+T021	[mischievously] Thế mà hôm nay Ali Baba sắp có màn đổi đời khiến hội đi làm thuê nghe xong chỉ biết ao ước.
+T022	Hôm ấy, khi đang gom củi, anh nghe tiếng vó ngựa dồn dập.
+```
+
+### Tagged payload — SC-03 (T023–T045)
+
+```tsv
+ID	PAYLOAD
+T023	Sợ bị phát hiện, Ali Baba trèo lên một cây lớn, nấp sau tán lá.
+T024	Đoàn kỵ sĩ dừng lại gần đó.
+T025	[mischievously] Anh đếm được bốn mươi người, một quân số đủ để anh quyết định không thắc mắc thành tiếng.
+T026	Túi nào túi nấy nặng trịch, mà điểm hẹn lại là một vách núi.
+T027	Họ buộc ngựa rồi tiến về phía vách núi.
+T028	Người dẫn đầu vạch bụi cây trước vách đá và cất tiếng:
+T029	[confident] Vừng ơi, mở ra!
+T030	Một cánh cửa mở ra giữa vách đá.
+T031	Từng người biến mất vào trong.
+T032	Đóng lại cái là vách núi trông như chưa từng có cửa.
+T033	Ali Baba nín thở chờ đến khi họ trở ra.
+T034	Tên thủ lĩnh nói:
+T035	[confident] Vừng ơi, đóng lại!
+T036	Tiếng vó ngựa xa dần.
+T037	Ali Baba trèo xuống.
+T038	[curious] Mật khẩu thì nghe được rồi, nhưng cái hang có xác thực hai lớp không nhỉ?
+T039	Anh thử lặp lại câu thần chú.
+T040	[sarcastic] Cửa mở thật; tôi chấm năm sao trải nghiệm người dùng, một sao bảo mật.
+T041	[excited] Ánh sáng lọt qua một lỗ thông bên trên, soi những đống vàng bạc, những cuộn vải quý, những túi tiền mà băng cướp tích cóp qua nhiều năm.
+T042	Anh lấy vừa sức ba con lừa, phủ củi lên vàng rồi đóng cửa hang.
+T043	Sáng đi đốn củi, chiều đã có tiền nghỉ hưu sớm; riêng ba con lừa thì hôm ấy tăng ca. [chuckles]
+T044	[thoughtful] Thứ hời nhất không phải mấy túi vàng, mà là mật khẩu của cả kho.
+T045	Anh chỉ không ngờ một đồng tiền duy nhất sắp làm lộ cả hai.
+```
+
+### Tagged payload — SC-04 (T046–T064)
+
+```tsv
+ID	PAYLOAD
+T046	Ali Baba đóng cửa, trút vàng xuống trước mặt vợ.
+T047	Hai người bắt đầu đếm.
+T048	[mischievously] Cứ đếm thủ công kiểu này chắc phải mở hẳn một phòng kế toán.
+T049	Anh muốn chôn tiền cho kín.
+T050	[mischievously] Còn vợ anh muốn biết số dư tài khoản nhà mình lên tới đâu rồi.
+T051	Bà sang nhà Cassim mượn một cái đấu, thứ dùng để đong thóc gạo.
+T052	[mischievously] Nghe vậy, chị dâu bật ngay chế độ hóng chuyện.
+T053	[curious] Nhà nghèo ấy có thứ gì nhiều đến mức phải mượn đấu?
+T054	Bà bôi một lớp mỡ dưới đáy đấu rồi mới đưa cho em dâu.
+T055	Đến lúc nhận lại cái đấu, chị dâu lật đáy lên và thấy:
+T056	[surprised] Một đồng tiền vàng.
+T057	[sarcastic] Giấu vàng kín như bưng, cuối cùng bí mật lại bay màu vì đúng một đồng.
+T058	Sáng hôm sau, Cassim tìm đến nhà em.
+T059	Đến nước này, ông anh đem luôn chuyện tố cáo ra dọa em mình.
+T060	Ali Baba đành kể chuyện hang đá, mật khẩu, rồi đề nghị chia sẻ kho báu.
+T061	[sarcastic] Nhưng Cassim không muốn được chia tiền, ông muốn có luôn quyền truy cập kho vàng.
+T062	[mischievously] Ông chuẩn bị hẳn mười con la kéo rương lớn, xác định chơi một chuyến tất tay.
+T063	Khâu vận chuyển đã xong.
+T064	[mischievously] Chỉ cần nhớ một thứ bé tí: tên hạt vừng.
+```
+
+### Tagged payload — SC-05 (T065–T092)
+
+```tsv
+ID	PAYLOAD
+T065	Cassim tìm thấy vách đá, đọc mật khẩu.
+T066	Cửa mở rồi khép lại sau lưng ông.
+T067	Ông kéo những bao vàng lớn ra gần cửa, tính xem còn nhét thêm được bao nhiêu.
+T068	[mischievously] Đầy đủ cả rồi, giờ chỉ việc đăng xuất.
+T069	[confident] Lúa mạch ơi, mở ra!
+T070	[surprised] Không có gì xảy ra.
+T071	[confused] Cassim thử lại.
+T072	[confused] Lúa mì.
+T073	Rồi cả một danh sách ngũ cốc.
+T074	[sarcastic] Một pha tự hủy chỉ vì không qua nổi bài kiểm tra một câu.
+T075	[dryly] Khổ nỗi, cái hang này lại không có nút quên mật khẩu.
+T076	Mới phút trước ông còn lo không đủ rương.
+T077	[thoughtful] Giờ thì cả hang vàng chẳng giúp ông nhớ nổi một từ.
+T078	[sober] Rồi có tiếng động phía sau vách đá.
+T079	Băng cướp đã trở về.
+T080	Tối hôm đó, Cassim không về nhà.
+T081	Vợ ông chờ mãi, cuối cùng nhờ Ali Baba đi tìm.
+T082	[sad] Người em đến hang và phát hiện Cassim đã bị giết.
+T083	Ali Baba đưa thi thể anh trai về thành.
+T084	Nhưng nếu hàng xóm biết Cassim chết thế nào, người ta sẽ đặt câu hỏi.
+T085	Những câu hỏi ấy có thể dẫn thẳng về hang kho báu.
+T086	Ali Baba nhờ đến Morgiana, một cô gái đang sống trong thân phận nô lệ tại nhà Cassim.
+T087	Cô bí mật nhờ người thợ giày Baba Mustapha chuẩn bị thi thể và thu xếp để hàng xóm tưởng Cassim qua đời vì bệnh.
+T088	Một đám tang diễn ra trước mắt cả khu phố mà không ai biết chuyện trong rừng.
+T089	Theo bản truyện xưa, Ali Baba sau đó cưới góa phụ của anh trai và chuyển đến nhà Cassim.
+T090	Tưởng mọi chuyện đã khép lại.
+T091	Nhưng khi băng cướp quay về hang, thi thể Cassim đã biến mất.
+T092	Chúng biết còn một người nữa giữ bí mật.
+```
+
+### Tagged payload — SC-06 (T093–T109)
+
+```tsv
+ID	PAYLOAD
+T093	Một tên cướp vào thành dò hỏi.
+T094	[mischievously] Hắn gặp người thợ giày Baba Mustapha, người đang khá hào hứng flex tay nghề khác thường của mình.
+T095	Được trả tiền, người thợ dẫn hắn lần lại đường đến nhà; hắn đánh một dấu phấn lên cửa.
+T096	Morgiana bước ra ngoài và trông thấy dấu phấn.
+T097	Cô không biết ai để lại, càng không biết để làm gì.
+T098	[curious] Nói thật, ai tự nhiên thấy cửa nhà mình có dấu lạ mà chẳng hơi rén?
+T099	Morgiana lấy phấn, đi dọc khu phố.
+T100	Khi dẫn thủ lĩnh tới, tên cướp chỉ tay về phía một cánh cửa.
+T101	Rồi nhìn sang cánh thứ hai.
+T102	[surprised] Ơ, cánh bên kia cũng có.
+T103	[mischievously] Cả dãy cửa đều có dấu giống nhau; Morgiana vừa cho cả khu phố mặc đồng phục.
+T104	Tên do thám bị giết vì thất bại.
+T105	Một tên khác thử đánh dấu bằng màu khác.
+T106	Morgiana nhìn thấy và cho cả phố đổi màu theo.
+T107	Lần thứ hai cũng thất bại, kẻ do thám thứ hai mất mạng.
+T108	Lần thứ ba, thủ lĩnh đích thân tìm đến rồi ghi nhớ ngôi nhà.
+T109	[mischievously] Lần này, chính Ali Baba còn mở cửa mời hắn vào cơ.
+```
+
+### Tagged payload — SC-07 (T110–T134)
+
+```tsv
+ID	PAYLOAD
+T110	Trở lại với vị khách và đoàn la ở đầu câu chuyện.
+T111	Ali Baba nhiệt tình đón vào, cho xếp hàng hóa ngoài sân.
+T112	Khách dùng bữa, rồi những người trong nhà lần lượt đi nghỉ.
+T113	Trong bếp, Morgiana vẫn còn việc phải làm.
+T114	Ngọn đèn tắt mà dầu trong nhà cũng đã cạn.
+T115	Morgiana mang bình xuống sân lấy thêm dầu.
+T116	Từ chiếc chum gần nhất, tiếng thì thầm lại vang lên:
+T117	[measured] Đã đến lúc chưa?
+T118	[surprised] Morgiana đứng sững.
+T119	Cô hiểu kẻ trong chum đã nhận nhầm mình.
+T120	Hắn đang chờ hiệu lệnh của đồng bọn.
+T121	Cô trả lời thật khẽ:
+T122	[measured] Chưa.
+T123	Từ chiếc chum kế bên lại một giọng nói.
+T124	Rồi những giọng khác.
+T125	[surprised] Một chum dầu, ba mươi bảy chum có người, đúng là đơn hàng chẳng ai muốn nhận.
+T126	[mischievously] Ali Baba vừa mời cả trùm cuối vào ngủ chung mái nhà.
+T127	Morgiana dùng dầu nóng chống lại những kẻ đang ẩn náu.
+T128	Cả ba mươi bảy tên cướp đều chết.
+T129	Không còn ai đáp lại, thủ lĩnh biết kế hoạch đã thất bại và bỏ trốn.
+T130	[thoughtful] Sáng hôm sau, Morgiana kể lại với Ali Baba những gì xảy ra trong lúc anh ngủ.
+T131	Anh cứ tưởng mình chỉ đón một thương nhân qua đường.
+T132	[warmly] Để đền đáp, Ali Baba trả tự do cho cô.
+T133	[mischievously] Tới đây mới thấy ai là người thực sự gánh team trong cái nhà này.
+T134	[sober] Tiếc là trùm cuối vẫn chưa chịu bỏ cuộc.
+```
+
+### Tagged payload — SC-08 (T135–T164)
+
+```tsv
+ID	PAYLOAD
+T135	Trong thành xuất hiện một người buôn vải lấy tên Cogia Houssain.
+T136	Ông ta tỏ ra hào phóng, chẳng mấy chốc đã kết thân với con trai Ali Baba.
+T137	Một hôm, Ali Baba mời người bạn mới đến dùng bữa.
+T138	[curious] Vị khách chỉ có một yêu cầu hơi lạ: tuyệt đối không ăn món có muối.
+T139	Ali Baba nhiệt tình chiều khách.
+T140	Anh bảo Morgiana nấu lại vài món.
+T141	[conversational] Bữa tối đã gần dọn xong, vậy mà phút chót lại phát sinh yêu cầu đổi thực đơn.
+T142	[mischievously] Ai từng nấu cơm cho cả nhà chắc hiểu vì sao cô muốn ra xem mặt vị khách này.
+T143	Và khi bưng thức ăn lên, cô nhận ra khuôn mặt quen thuộc.
+T144	[mischievously] Hóa ra người buôn dầu đã đổi skin thành người buôn vải.
+T145	[thoughtful] Trong thế giới của câu chuyện, cùng ăn muối với chủ nhà là dấu hiệu của sự ràng buộc giữa chủ và khách.
+T146	Đến đây, chuyện kiêng muối không còn là chuyện khẩu vị nữa.
+T147	[sober] Cô còn thấy một con dao giấu dưới áo hắn.
+T148	Hai cha con Ali Baba vẫn vui vẻ tiếp khách, không biết người trước mặt mình là ai.
+T149	Trong bếp, Morgiana và một người phục dịch tên Abdalla chuẩn bị màn biểu diễn.
+T150	Tiếng nhạc nổi lên.
+T151	Morgiana cầm dao múa theo nhịp trống.
+T152	Vị khách tưởng đây chỉ là một phần của cuộc vui.
+T153	[measured] Bất chợt, tiếng trống ngừng lại.
+T154	Tên thủ lĩnh ngã xuống.
+T155	[surprised] Ali Baba hoảng hốt.
+T156	Anh tưởng Morgiana vừa giết một vị khách vô tội.
+T157	Chỉ khi cô cho thấy con dao giấu dưới áo hắn và nhắc lại đêm ở sân nhà, anh mới hiểu.
+T158	[sarcastic] Ali Baba khá có duyên với kho vàng, nhưng khoản chọn khách thì theo tôi đúng là cần xem lại.
+T159	Hai lần đều là Morgiana nhìn ra vấn đề trước mọi người.
+T160	Theo bản truyện xưa, con trai Ali Baba đồng ý lấy Morgiana.
+T161	Một năm sau, Ali Baba mới dám trở lại hang.
+T162	Kho báu vẫn còn, và bí mật được truyền cho con cháu.
+T163	Nếu chỉ quan tâm kho vàng thì đây là một cái kết có hậu rồi.
+T164	[curious] Nhưng tôi còn một thắc mắc: tại sao truyện lại mang tên Ali Baba?
+```
+
+### Tagged payload — SC-09 (T165–T182)
+
+```tsv
+ID	PAYLOAD
+T165	[curious] Các bạn thử tính xem, ai đã cứu cả gia đình này?
+T166	Ali Baba tìm được hang, còn Morgiana xử lý gần hết những rắc rối kéo theo.
+T167	[mischievously] Nếu đây là bài tập nhóm, Morgiana làm gần hết bài còn Ali Baba được đứng tên đầu tiên.
+T168	[excited] Và plot twist thú vị là tên cô từng nằm ngay trong nhan đề câu chuyện.
+T169	Ngày hai mươi bảy tháng năm, năm một nghìn bảy trăm lẻ chín, tại Paris, Antoine Galland ghi lại câu chuyện do Hanna Diyab, một người trẻ từ Aleppo, kể.
+T170	Phần mở đầu nhan đề ấy nói về sự nhanh trí của Morgiana.
+T171	Năm một nghìn bảy trăm mười bảy, truyện xuất hiện trong tập mười một của bộ Nghìn lẻ một đêm bằng tiếng Pháp của Galland.
+T172	[thoughtful] Chưa có bản thảo tiếng Ả Rập nào chứa trọn truyện được xác nhận là có trước lần kể này.
+T173	Năm một nghìn chín trăm mười, giới nghiên cứu công bố một bản tiếng Ả Rập từ thư viện Bodleian ở Oxford.
+T174	Thoạt đầu người ta hy vọng đó là nguồn độc lập, nhưng Muhsin Mahdi về sau cho rằng nó dựa trên bản tiếng Pháp.
+T175	[thoughtful] Nhưng chưa tìm thấy bằng chứng không có nghĩa truyện chưa từng tồn tại.
+T176	Năm ấy chỉ là mốc sớm nhất hiện có ghi chép về lần kể.
+T177	Diyab có thể đã nghe một câu chuyện có trước mình.
+T178	Ông cũng có thể đã góp thêm những chi tiết của riêng mình.
+T179	Còn Galland chuyển lời kể đó thành văn bản tiếng Pháp.
+T180	Đến nay ta vẫn chưa tách được công lao của từng người.
+T181	[warmly] Với tôi, đã nhắc tới Galland thì Hanna Diyab cũng xứng đáng có tên trong phần ghi công.
+T182	[curious] Nếu được đặt lại tên truyện, bạn vote cho Ali Baba hay Morgiana?
+```
+
+---
 
 ## 5. Thời lượng & Trạng thái Nghe (`AA-23`)
 
 | Hạng mục | Kết quả / trạng thái | Minh chứng |
 | :--- | :--- | :--- |
-| Thời lượng tính | Chưa đo cho `v9.1` (`2.319` tiếng; ước tính ở `140–150` tiếng/phút là `~15,5–16,5` phút, ở `1,5×` thực tế `~12` phút) | [Script-80-canh-doi-thoai.md](../../Script-80-canh-doi-thoai.md) (`v9.1`), [Script-15min.md](../../Script-15min.md) |
-| Giọng thử (`v15`) | Bản cũ `Ali-Baba-v15-nhac-ro.mp4` dài `739 s` (`12:19`, `1280×720`, `30 fps`, SHA-256 `9f1f66b9...`) — dùng bản trước `v9.1`, còn giọng Galland/Diyab | [Ho-so-ban-quyen.md](../../Ho-so-ban-quyen.md) |
-| Giọng đúng cấu hình (`v9.1` / `v16`) | **Chưa tạo / chưa đo** (`0` tệp giọng `v9.1` trong repo; chờ `H-1` hoặc lượt sửa script sau review) | [Muse-Handoff.md](../../../../Workflow/Muse-Handoff.md) |
-| Nghe kiểm tra | Chưa nghe bản `v9.1` / `v16`; bản cũ `v15` đã được owner nghe lấy mẫu nhạc rõ | [Production-Notes.md](../../Production-Notes.md), [Ho-so-ban-quyen.md](../../Ho-so-ban-quyen.md) |
+| Thời lượng tính | 2165 tiếng; ở 140–150 tiếng/phút ≈ 14.4–15.5 phút lời; ở 145 tiếng/phút ≈ 896s lời + 55s ngắt/dựng = khoảng 15:51. Chưa đo VO, không ép target 15 phút. | 05_SCRIPT.md Rev 2.2 |
+| Giọng thử (scratch VO) | **Đã có `96` tệp cũ từ Rev 2.1 (`Trọng Nhân`, `eleven_v4`); sau Rev 2.2 có `58` tệp khớp lời và `38` tệp lệch lời (`long/vi/voice/`)** — cần gen lại các câu đổi & test `EXPRESSIVE_TAGGED` vs `CLEAN` | `§3a` |
+| Giọng đúng cấu hình (Rev 2.3) | **Chưa tạo / chưa đo** cho Rev 2.2/2.3; bản v15 cũ không dùng | — |
+| Kiểm văn bản | 182 CLEAN + 182 EXPRESSIVE_TAGGED trên cùng ID, 65 ID có Audio Tags (`0` thẻ trúng `BANNED_TAGS`); `strip_voice_tags.py --allow=""` (`0` tag trên `§4`), `check_docs.py` (`0` lỗi) | Đã chạy validator repo sau khi thay 9 thẻ cấm |
+| Nghe kiểm tra | **Chưa nghe**: kiểm meme phát âm đúng, câu đùa đúng nhịp, chuyển nghiêm, nối câu, tên riêng, timing & mix | Scratch VO & QC thật |
 
-**Bàn giao phụ thuộc được phép:**
-- Các dòng thay đổi của `v9.1` nằm ở `Cảnh 3` (`T003–T005`), `Cảnh 7` (`T009–T010`), `Cảnh 8` (`T011–T012`).
-- Nếu owner chỉnh sửa câu chữ trong lượt review từ Tầng 5 này (đặc biệt xử lý 4 cặp trùng thoại–kể ở `Cảnh 63–75` và chốt hook `Cảnh 1` + nguồn `PB-L3`), cập nhật `05_SCRIPT.md` trước rồi đồng bộ lại `05b_VOICE_PRODUCTION.md` trước khi sinh lại giọng (`H-1` / `v16`).
+**Bàn giao:** nguồn lời là 05 Rev 2.2, chỉ thêm profile diễn xuất Rev 2.3. Chọn EXPRESSIVE_TAGGED cho engine tương thích sau preflight allowlist, hoặc CLEAN fallback nếu không hỗ trợ. Nghe A/B trước khi Owner chốt giọng; không tự thay Voice ID / engine / stability / speed. Lưu nguồn E-01..E-05 và các tầng upstream theo quy chuẩn; không đánh QG-5 PASS khi chưa đo VO và chưa có hồ sơ nguồn.

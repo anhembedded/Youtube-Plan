@@ -1,22 +1,22 @@
-# 05 — Kịch bản Hoàn chỉnh (Full Script — Bản dài 16:9)
+# 05 — Kịch bản Hoàn chỉnh (Full Script — Bản dài 16:9 · Rev 2.2)
 
 <!-- SCHEMA: FULL_SCRIPT_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, LANG, LANG_ROLE, NICHE_NAME, DATE, STATUS -->
-- **Video:** Ali Baba và bốn mươi tên cướp: truyện không có bản gốc (`ali-baba-forty-thieves-2026`)
+- **Video:** Ali Baba và bốn mươi tên cướp (`ali-baba-forty-thieves-2026`)
 - **Định dạng:** Bản dài 16:9 <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Hồ sơ Giọng kể & Nhịp (`ACTIVE_SCRIPT_PROFILE`):** `Profile B: Long 16:9` · Kiểu kể **K2** (*Lời dẫn + thoại nhân vật hư cấu*, bỏ thoại bịa của người thật Galland & Diyab theo duyệt owner 2026-12-16 tại [Pilot-Brief §1c](../../Pilot-Brief.md#1c-lựa-chọn-kiểu-video) và [Style-Menu](../../../../Workflow/Style-Menu.md)); giọng kể duyên dáng, hài vừa phải, văn kể điện ảnh theo [Production-Standard v1.1](../../../../Workflow/Production-Standard.md).
+- **Hồ sơ Giọng kể & Nhịp (`ACTIVE_SCRIPT_PROFILE`):** `Profile B: Long 16:9` · Giọng kể cho khán giả trưởng thành — *người bạn mê truyện kể lại một tác phẩm, vừa kể vừa có ý kiến, hóm hỉnh và biết dùng ngôn ngữ mạng Việt Nam; có thể lắng xuống khi câu chuyện cần nghiêm túc* (Rev 2.2, 2026-12-16).
 - **Ngôn ngữ:** Tiếng Việt <!-- ENUM: "Tiếng Anh", "Tiếng Việt" -->
 - **Vai trò ngôn ngữ:** Ngôn ngữ nguồn (Source Language) <!-- ENUM: "Ngôn ngữ nguồn (Source Language)", "Ngôn ngữ chuyển thể theo D-127" -->
 - **Ngách:** AMN-16_World-Tales-Retold-Vietnamese
 - **Ngày lập:** 2026-12-16 <!-- FORMAT: YYYY-MM-DD -->
-- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.0` (chuyển nguyên văn toàn bộ `80` cảnh / `108` dòng thoại từ [Script-80-canh-doi-thoai.md](../../Script-80-canh-doi-thoai.md) `v9.1` sang chuẩn Tầng 5 để owner review theo quy trình 8 tầng) · `UPSTREAM_VERSIONS: chưa có 01..04 chính thức; căn cứ Pilot-Brief v0.3, Production-Standard v1.1 (D-228), Style-Menu v0.1` · `LAST_VALIDATED: 2026-12-16`
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 2.2 (Rev 2.2 — Narrator POV & Vietnamese Meme Pass)` (thay thế bản chuyển `80` cảnh `v9.1` bằng bản `Rev 2` `9` cảnh / `~15` phút do Owner đưa ngày 2026-12-16) · `UPSTREAM_VERSIONS: chưa có 01..04 chính thức trong cây 8 tầng; tham chiếu Pilot-Brief v0.3, Production-Standard v1.1 (D-228) và bảng E-01..E-05 trong Rev 2 §4` · `LAST_VALIDATED: 2026-12-16 (kiểm văn bản & đối chiếu nguồn trực tuyến; chưa đo VO)`
 - **Cổng chất lượng:** `QG-5`
 - **Trạng thái:** 🟡 Draft <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-5)" -->
 
-> **Ghi chú chuyển đổi 8 tầng & Cảnh báo nguồn:**
-> 1. Toàn bộ lời dẫn và lời thoại bên dưới được chép nguyên văn từ [Script-80-canh-doi-thoai.md](../../Script-80-canh-doi-thoai.md) (`v9.1`, đã chuyển 5 dòng thoại của Galland & Diyab ở cảnh 3, 7, 8 thành lời người dẫn theo lựa chọn `K2`).
-> 2. Video này hiện **chưa có** Tầng 0 (`rules/`), Tầng 1 (`01_EDITORIAL_DIRECTION.md`), **Tầng 2 (`02_SOURCE_DOSSIER.md` — `PB-L3` / `H-4`)**, Tầng 3 (`03_DIRECTOR_BLUEPRINT.md` — `HG-1`) và Tầng 4 (`04_STORY_ARCHITECTURE.md` — `QG-4`). Do đó mọi khẳng định lịch sử ở `Cảnh 1–5, 8, 78–79` được gắn nhãn thành thực `[CẦN NGUỒN / PB-L3]` — **không bịa mã `F-n`** khi chưa có sổ nguồn đối chiếu.
-> 3. Video này nằm **ngoài cụm Shorts De-risk của `EPIC-049`** (`Pilot-Brief`: đo riêng, không trộn KPI).
+> **Ghi chú chuyển đổi 8 tầng & Trạng thái nguồn:**
+> 1. Lời bình giữ xương sống **Rev 2 — Narrative & Entertainment Pass · 2026-12-16**, đã qua Rev 2.1 (listener-first) và được tinh chỉnh tiếp trên cả Tầng 5 và 5b thành Rev 2.2. Cảnh, ID câu và tên tệp VO không đổi. Đối thoại trong bài là lời dựng lại cho bản kể, không phải trích dẫn nguyên văn.
+> 2. **Cảnh báo Tầng 2 (`02_SOURCE_DOSSIER.md`):** Các nguồn `E-01..E-05` ở `§2d` được gắn mã tạm theo bảng của Rev 2, nhưng **chưa được tải lưu bản kiểm chứng cục bộ vào `Docs/Evidence/`** và **chưa lập `02_SOURCE_DOSSIER.md` (`PB-L3`)**. Bản này chưa thể chấm `🟢 Pass (QG-5)` cho tới khi chủ dự án lưu nguồn vào Evidence, lập hồ sơ Tầng 2 và chốt bản đọc thử giọng. Một số đoạn nguồn đã được đối chiếu online (xem §2d), không đồng nghĩa hồ sơ repo hoàn tất.
+> 3. **Phạm vi:** Nằm ngoài cụm De-risk Shorts của `EPIC-049`; đo riêng, không trộn KPI với cụm 6 video ngắn.
 
 ---
 
@@ -25,618 +25,269 @@
 <!-- REQUIRED: THREE_PASS_LOG_TABLE -->
 | Lượt viết (Pass) | Mục tiêu trọng tâm | Số đơn vị lời | Đơn vị/phút nếu dùng | Ngày hoàn thành | Ghi chú thay đổi & Kiểm định |
 | :--- | :--- | :---: | :---: | :---: | :--- |
-| **Pass A: Structure, Meaning & Evidence** | Xây khung nguồn gốc ở đầu/cuối + kể trọn truyện Ali Baba (`Script-15min.md` → `Script-72-canh.md` v5 → `Script-80-canh-doi-thoai.md` v9). | — | — | 2026-12-16 | Sửa các lỗi khớp hình-thoại, mật khẩu đóng cửa, 2 trinh sát/37 chum, đèn cạn dầu, minh oan bằng dao tại v5 (`Production-Notes.md`); **chưa lập bảng nguồn `PB-L3`**. |
-| **Pass B: Narrative Craft & Niche Voice** | Thêm đối thoại 7 nhân vật (`Narrator`, `Chief`, `Ali`, `Wife`, `Cassim`, `Morgiana`, `Son`) và bỏ thoại bịa của người thật (`Galland`, `Diyab` ở cảnh 3, 7, 8 → `v9.1`, kiểu `K2`). | 2.319 tiếng | — | 2026-12-16 | Owner duyệt `K2` trong `Pilot-Brief §1c`; cập nhật `Script-80-canh-doi-thoai.md` v9.1; bản `v15` Muse AI đang giữ chưa phản ánh bản sửa v9.1 này. |
-| **Pass C: Editorial Refinement & Listening Experience** | Chép nguyên văn bản `v9.1` (`80` cảnh, `108` dòng) sang chuẩn Tầng 5 `05_SCRIPT.md` để owner review lại từ bước script theo quy trình 8 tầng. | 2.319 tiếng | Chưa đo bản `v9.1`/`v16` (bản cũ `v15` dài `739 s` = `12:19`) | 2026-12-16 | Chưa chạy lại biên tập câu chữ mới; cần xử lý `PB-L3` (ngày `27/5/1709`, bản 1717, Macdonald 1910, Varsy/Mahdi) và `PB-L4` (`cân` vs `đồ đong`) khi review. |
+| **Pass A: Structure, Meaning & Evidence** | Giữ Rev 2.1: 9 cảnh, cold open, nhân quả, nguồn Galland/Diyab/Morgiana; không đổi outcome của truyện. | 2.165 tiếng bản hiện tại | — | 2026-12-16 | Những so sánh hiện đại là lời bình của người kể, không phải sự kiện trong nguồn. |
+| **Pass B: Narrative Craft & Narrator POV** | Owner phản hồi thiếu hóm hỉnh, thiếu góc nhìn và meme. Tạo người kể có chính kiến, xen nhận xét, deadpan, chơi chữ, đối chiếu chuyện đi làm/bảo mật/đời sống; giữ một running joke về mật khẩu. | 2.165 tiếng | Chưa đo | 2026-12-16 | Tham khảo định hướng gần gũi, giải trí và bình luận của kênh Việt; không chép câu thoại, câu cửa miệng riêng hay nhận mình đã xem toàn bộ video đối chiếu. |
+| **Pass C: Editorial Refinement & Listening Experience** | Đồng bộ toàn bộ 05b, 182 ID, voice cue cho aside và callback, nhịp nói như trò chuyện; giữ 6 câu thoại nhân vật; phân biệt câu kể nguồn với câu bình. | 2.165 tiếng | Chưa đo | 2026-12-16 | Đã chạy `check_narration.py`, `strip_voice_tags.py --allow=""` (`§4` sạch) và `check_docs.py` (`0` lỗi); `38/96` WAV cũ của Rev 2.1 đã lệch lời cần gen lại. |
 
-- **Tổng đơn vị lời bản cuối:** **`2.319` tiếng** (`108` dòng thoại `T001..T108` trên `80` cảnh: `Narrator` 82 dòng, `Chief` 7, `Ali` 7, `Morgiana` 5, `Cassim` 4, `Wife` 2, `Son` 1).
-- **Thời lượng tính & đo thật:**
-  - *Tính nhẩm theo tốc độ tham khảo `140–150` tiếng/phút (`Script-15min.md`):* `~928–994 s` (`~15,5–16,5` phút) chưa trừ đặc điểm thoại ngắn; nếu tính theo tốc độ `1,5×` thực nghiệm trong `Production-Notes.md` (`~188–200` tiếng/phút): `~696–740 s` (`~11,6–12,3` phút).
-  - *Bản cũ `Ali-Baba-v15-nhac-ro.mp4` (`Ho-so-ban-quyen.md`):* `739 s` (`12:19`) — nhưng dùng kịch bản **trước `v9.1`** (còn giọng Galland/Diyab ở cảnh 3, 7, 8) và **chưa có màn cuối `§8`**.
-  - *Bản `v9.1` / `v16` (`K2`):* **Chưa đo** (chờ `H-1` tạo lại giọng các dòng đổi ở cảnh 3, 7, 8 hoặc owner review lại từ bước script).
-- **Tốc độ tham chiếu:** Tiếng Việt, chưa đo trên bản `v9.1`; bản `v15` dùng giọng tổng hợp thư viện Muse (9 vai) ở tốc độ `1,5×` so với bản chậm đầu (`Production-Standard §5.1`).
-- **Vector độ dài câu từ `check_narration.py` (`Sentence lengths:`):**
-  - Đã chạy `check_narration.py --lang vi`: câu dài nhất `27` tiếng (`< 35` tiếng, `NR-5 PASS`), `NR-1`, `NR-3`, `NR-4`, `NR-6`, `NR-9`, `NR-10` đều `PASS` (`Sentence lengths: 7 13 18 0 18 15 ... 0 13 18`; các số `0` là thẻ `[CẦN NGUỒN / PB-L3]` sau dấu chấm).
-  - `4` mục `REVIEW` gợi ý để owner xem khi review: `NR-2` (chuỗi câu ngắn liên tiếp ở đoạn đối thoại nhanh), `NR-7` (`12` câu hỏi toàn bài), `NR-8` (mở đầu 2 từ lặp `≥ 3` lần: `"ali baba" x7`, `"bốn mươi" x3`, `"vừng ơi" x3`, `"bọn cướp" x4`), `NR-11` (chuỗi câu bucket `M` liên tiếp ở hồi giữa truyện).
-- **Phương án mở đầu đã chọn:** Hook nói ngay giây đầu (`Production-Standard §4.1`): `"Paris, đêm 27 tháng 5 năm 1709..."` (ở `Script-80-canh-doi-thoai.md` v9.1) — *lưu ý khi review:* bản `Script-72-canh.md` mở bằng `"Vừng ơi, mở ra. Nhưng câu chuyện này, không có bản gốc."` (`AX-1` trong `Pilot-Brief`), còn bản `Script-80-canh-doi-thoai.md` lại mở bằng `"Paris, đêm 27 tháng 5 năm 1709."` (ngày này hiện **chưa có nguồn** trong repo, xem `PB-L3`). Cần owner chốt câu mở ở bước review script này.
+- **Tổng lời đọc:** 2.165 tiếng (đơn vị tách bằng khoảng trắng có chữ/số, không tính dấu thoại, thẻ nguồn, title); 182 ID trên 9 cảnh.
+- **Ước tính:** 14.4–15.5 phút thoại theo giả định 140–150 tiếng/phút; ở 145 tiếng/phút khoảng 896 giây, cộng khoảng 55 giây cho ngắt/dựng → mốc kế hoạch 15:51. Mục tiêu vẫn ~15 phút; nếu audio tự nhiên dài hơn một chút, chỉ cắt câu bình yếu hoặc lặp, không tua giọng nhanh hay làm mất nút truyện.
+- **Số đo giọng thật:** Đã sinh trước đó `96` tệp `Scratch A/B` từ bản **Rev 2.1** (`Trọng Nhân`, `eleven_v4`); sau nâng cấp **Rev 2.2**, **`58` tệp còn khớp chữ sạch** và **`38` tệp đã lệch lời** (`T007, T009..T011, T067..T068, T073..T076, T110..T111, T119..T120, T125..T126, T133..T134, T136, T138..T142, T144, T146, T148, T165..T168, T175..T177, T179..T182`) — không tái dùng cho bản mới; test lại cả mạch kể + lời bình, đặc biệt Cảnh 3–6.
+- **Vector độ dài câu (`check_narration.py --lang vi`, `195` câu):** dài nhất `30` tiếng (`< 35`, `NR-5 PASS`); `NR-3`, `NR-4`, `NR-9`, `NR-10` đều `PASS`. `6` mục `REVIEW` advisory: `NR-1` (`"Lần…" x3` ở Cảnh 6 câu `108–110`), `NR-2`, `NR-6` (`"hóa ra"` ở `T144`), `NR-7` (`8` câu hỏi), `NR-8` (`"từ chiếc" x3`, `"ali baba" x14`), `NR-11` (`10` chuỗi bucket `M`). Kiểm sự liên kết của ID ngắn bằng đọc nối đoạn, không tối ưu độ dài câu máy móc.
+- **Mở đầu:** Cold open có một phản ứng kiểu người bạn cùng xem, sau đó xác lập Ali Baba và lời hứa nguồn gốc. Cảnh 7 trả manh mối; Cảnh 9 trả lời câu hỏi người có công làm nên truyện.
+
+### 1b. Giọng kể AMN-16 — Bình luận có quan điểm, meme có mục đích
+
+**Owner override 2026-12-16:** bỏ giới hạn "không meme hiện đại" của bản cũ. Giữ logic kể chuyện, nhưng tăng sự hóm hỉnh và góc nhìn của người kể. Đây không phải giọng thuyết minh tư liệu AMN-13 hoặc UI học tiếng Anh AMN-15.
+
+- **Vai người kể:** một người bạn đọc truyện cùng khán giả, biết ngạc nhiên, bênh hoặc chê hành vi, liên hệ chuyện đời thường, không chỉ tường thuật. Có thể xưng “tôi”, gọi “các bạn”; dùng “theo tôi”, “nói thật”, “tin tôi đi” khi đưa nhận định thực sự.
+- **Cách đưa meme:** hành động → nhận xét/so sánh bất ngờ → quay lại hệ quả. Không phá logic, không bắt nhân vật cổ đại nói slang; ngôn ngữ hiện đại chỉ thuộc người kể. Mật khẩu, bảo mật, đăng xuất, quên mật khẩu tạo chuỗi callback; còn “flex”, “rén”, “tất tay”, “bay màu”, “tự hủy”, “trùm cuối”, “gánh team”, “đổi skin”, “plot twist”, “vote” gợi chất trò chuyện của khán giả Việt.
+- **Góc nhìn:** không mặc định Ali Baba thiện tuyệt đối; có vận may, nhưng thiếu cảnh giác. Cassim đã tham còn lo tối đa vận chuyển, quên cái đơn giản nhất. Morgiana quan sát và hành động, khiến người kể đặt lại câu hỏi ai mới thực sự là nhân vật chính.
+- **Van điều tiết:** không đặt meme tại đoạn thi thể, tang lễ, cái chết hoặc giải phóng nô lệ; khi chuyển tới mất mát, đột ngột dừng sự khôi hài. Không tâng bốc bạo lực. Nguồn lịch sử rõ ràng, ghi công đúng; có thể nhận xét nhưng không biến giả thuyết thành dữ kiện.
+- **Không áp quota meme theo phút:** ưu tiên punchline có nguyên nhân từ cảnh; nếu câu hài không tạo góc nhìn mới, cắt. Đọc thử nguyên đoạn để kiểm câu đùa đến đúng thời điểm, không nhấn “từ meme” như từ khóa.
+
+**Tham khảo định hướng sáng tạo (không phải nguồn lịch sử E):**
+- Văn Vở, trang kênh chính thức: https://www.youtube.com/@xinchaotoilavanvo — tự định vị bình luận, đánh giá, nhận xét văn học, sử thi, thần thoại. Tham khảo nguyên tắc có tiếng nói người kể, không sao chép kịch bản.
+- Phỏng vấn Nguyễn Văn Linh/Vui Vẻ, Dân trí, 09/08/2025: https://dantri.com.vn/cong-nghe/bi-quyet-don-gian-cua-genz-xay-10-kenh-youtube-dat-chong-nut-bac-20250805222242346.htm — định hướng nội dung nhẹ nhàng, giải trí, dễ hiểu như bạn bè trò chuyện. Chỉ đối chiếu mô tả kênh và bài phỏng vấn công khai; chưa xem/transcribe đủ video mẫu để kết luận từng thủ pháp của họ. Các lời bình, running joke và cấu trúc câu trong script này do AMN-16 xây riêng.
 
 ---
 
 ## 2. Kịch bản Chi tiết từng Cảnh (Scene-by-Scene Script)
 
 <!-- REQUIRED: SCENE_SCRIPT_BLOCKS -->
-<!-- RULE: Mọi khẳng định lịch sử cần gắn mã bằng chứng [F-n]/[I-n]/[H-n]/[U-n] khớp 02_SOURCE_DOSSIER.md; hiện đánh dấu [CẦN NGUỒN / PB-L3] cho tới khi lập sổ nguồn. -->
-<!-- RULE: CẤM BỊA THOẠI NGƯỜI THẬT [RED-03] (v9.1 đã bỏ thoại Galland & Diyab theo K2). -->
+<!-- RULE: Cảnh 1..8 là chuyển kể dựa E-01; lời thoại tái sáng tác, không phải trích nguyên văn. So sánh/meme của narrator là lời bình hiện đại, không dựng làm chi tiết lịch sử. Dữ kiện lịch sử / nghiên cứu Cảnh 9 gắn mã E; thẻ không đọc. -->
 
-### Phân đoạn `SEQ-00`: Khung nguồn gốc Paris 1709 & Truyện mồ côi (`Cảnh 1–9`)
+- **Quy ước:** Ali Baba được gọi là anh xuyên suốt; Cassim là ông ở đoạn đối đầu; Morgiana là cô. Không thay đổi thời đại/ngoại hình nhân vật chỉ vì đổi cảnh. Vật đựng dầu dùng chum theo quy ước chuyển kể, không mô tả như hiện vật lịch sử.
 
-#### Cảnh `01` (`T001` · `38` tiếng · thời lượng chờ đo giọng `v9.1`) · [CẦN NGUỒN / PB-L3 — ngày 27/5/1709 chưa có nguồn đã đọc trong repo]
-- **Tín hiệu hình ảnh (Visual Cue):** Khung nguồn gốc (Tờ 1: tranh sơn dầu tài liệu, màu trầm, không lộ mặt người thật; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Vào lời ngay giây đầu (Production-Standard §4.1: không để 2–3 s đầu im lặng) trên nền nhạc tự chế (`Ali-Baba-nhac-nen-goc.mp3`, ~10–15% cảm nhận thực tế).
+### Cảnh `01` (`00:00–01:01` · `T001–T012` · `132` tiếng · mốc dự kiến) — Vị khách đến vào buổi tối
+- **Tín hiệu hình ảnh (Visual Cue):** Sân tối, bình dầu cầm tay, hàng chum, một góc nhìn gần của Morgiana *(Mục tiêu dựng: Chừa khoảng lặng sau giọng nói; chưa cho thấy người trong chum hoặc mặt tên thủ lĩnh; cắt về ban ngày.)*
+- **Tín hiệu âm thanh (Audio Cue):** Gieo bí ẩn qua bước chân và tiếng trong chum; T007 nói như phản ứng thật với cảnh, hơi deadpan, rồi nối T008. Không làm sound effect át lời.
 - **Lời dẫn (Narration):**
-  > [Narrator · `T001`] Paris, đêm 27 tháng 5 năm 1709. Một học giả ngoài sáu mươi đang ghi nhật ký bên ánh nến. Ông chưa biết trang giấy này sắp gắn với một trong những truyện nổi tiếng nhất thế giới. `[CẦN NGUỒN / PB-L3]`
+  > Một người buôn dầu gõ cửa xin ngủ nhờ. Chủ nhà mở cửa, cho đoàn la chở ba mươi tám chiếc chum vào sân.
+  > Đêm xuống, một cô gái ra sân lấy dầu. Từ chiếc chum gần nhất, bỗng có tiếng người thì thầm:
+  > — Đã đến lúc chưa?
+  > Cô đứng sững. Chum dầu mà biết nói thì chuyến này hơi sai sai rồi.
+  > Ali Baba không biết mình vừa đón ai vào nhà.
+  > Vâng, đây chính là truyện có câu thần chú huyền thoại: «Vừng ơi, mở ra!» Nhưng tin tôi đi, kho vàng chưa phải thứ rắc rối nhất trong truyện này. Đến cuối, ta còn lật lại hồ sơ xem ai đã kể câu chuyện ấy.
+  > Hãy trở về một thành phố ở Ba Tư, nơi có hai anh em.
 
-#### Cảnh `02` (`T002` · `33` tiếng · thời lượng chờ đo giọng `v9.1`) · [CẦN NGUỒN / PB-L3 — chi tiết Hanna Diyab theo chân Paul Lucas từ Aleppo]
-- **Tín hiệu hình ảnh (Visual Cue):** Khung nguồn gốc (Tờ 1: tranh sơn dầu tài liệu, màu trầm, không lộ mặt người thật; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
+### Cảnh `02` (`01:01–02:02` · `T013–T022` · `139` tiếng · mốc dự kiến) — Hai anh em, hai số phận
+- **Tín hiệu hình ảnh (Visual Cue):** Hai sinh hoạt song song: cửa hàng Cassim và Ali Baba buộc củi lên lừa *(Mục tiêu dựng: Tạo đối lập bằng hành động và tài sản, không dùng caption dạy đạo đức; tiếng vó ngựa dẫn cảnh.)*
+- **Tín hiệu âm thanh (Audio Cue):** Nhịp đời thường; T014, T018–019 và T021 có nụ cười trong giọng. Nhạc/sound vẫn thuộc thế giới truyện, vó ngựa kéo cảnh 3.
 - **Lời dẫn (Narration):**
-  > [Narrator · `T002`] Người kể hôm ấy là Hanna Diyab, thanh niên Maronite từ Aleppo theo chân Paul Lucas sang Pháp. Khi ấy anh chưa có tên tuổi, chỉ có tài kể chuyện rất có duyên. `[CẦN NGUỒN / PB-L3]`
+  > Cha mất, Cassim và Ali Baba chia nhau một gia sản không đáng là bao. Gia sản chia đều, còn vận may thì hình như chia hơi thiên vị.
+  > Cassim cưới một góa phụ giàu có, tiếp quản việc buôn bán, có cửa hàng và người phục dịch. Ali Baba cưới một người phụ nữ cũng nghèo như mình. Anh có ba con lừa, sống bằng nghề đốn củi.
+  > Một người sáng ra đếm tiền. Người kia sáng ra đếm xem hôm nay chặt được bao nhiêu bó củi. Từ ngày giàu lên, Cassim hầu như chẳng còn coi Ali Baba là em mình.
+  > Thế mà hôm nay Ali Baba sắp có màn đổi đời khiến hội đi làm thuê nghe xong chỉ biết ao ước.
+  > Hôm ấy, khi đang gom củi, anh nghe tiếng vó ngựa dồn dập.
 
-#### Cảnh `03` (`T003–T005` · `52` tiếng · thời lượng chờ đo giọng `v9.1`) · [CẦN NGUỒN / PB-L3 — tập 11 năm 1717, Galland mất hai năm trước]
-- **Tín hiệu hình ảnh (Visual Cue):** Khung nguồn gốc (Tờ 1: tranh sơn dầu tài liệu, màu trầm, không lộ mặt người thật; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền giữ đều dưới giọng người dẫn (`K2` v9.1 đã bỏ thoại Galland/Diyab; tạo lại giọng mới thay cho bản `v15`).
+### Cảnh `03` (`02:02–03:58` · `T023–T045` · `264` tiếng · mốc dự kiến) — Thứ đáng giá hơn cả vàng
+- **Tín hiệu hình ảnh (Visual Cue):** Tán lá nhìn xuống vách núi; bụi cây, cửa đá, ánh sáng kho báu *(Mục tiêu dựng: Thứ tự thấy/nghe/hiểu đúng theo góc nhìn Ali Baba; khán giả được thấy điều kỳ diệu cùng nhân vật.)*
+- **Tín hiệu âm thanh (Audio Cue):** Cửa đá và khoảng lặng; T038–T040 chuyển từ hồi hộp sang bình luận bảo mật. T043 nói đùa như chuyện công sở, trở lại lời kể T044–045.
 - **Lời dẫn (Narration):**
-  > [Narrator · `T003`] Tám năm sau, câu chuyện được in trong tập mười một bộ Nghìn lẻ một đêm bản tiếng Pháp. `[CẦN NGUỒN / PB-L3]`
-  > [Narrator · `T004`] Câu chuyện đi vào sách, còn người kể chỉ còn được nhắc trong nhật ký của Galland. `[CẦN NGUỒN / PB-L3]`
-  > [Narrator · `T005`] Galland đã mất hai năm trước khi sách in. Khâu quảng bá, đành nhờ hậu thế. `[CẦN NGUỒN / PB-L3]`
+  > Sợ bị phát hiện, Ali Baba trèo lên một cây lớn, nấp sau tán lá. Đoàn kỵ sĩ dừng lại gần đó. Anh đếm được bốn mươi người, một quân số đủ để anh quyết định không thắc mắc thành tiếng. Túi nào túi nấy nặng trịch, mà điểm hẹn lại là một vách núi.
+  > Họ buộc ngựa rồi tiến về phía vách núi.
+  > Người dẫn đầu vạch bụi cây trước vách đá và cất tiếng:
+  > — Vừng ơi, mở ra!
+  > Một cánh cửa mở ra giữa vách đá. Từng người biến mất vào trong. Đóng lại cái là vách núi trông như chưa từng có cửa.
+  > Ali Baba nín thở chờ đến khi họ trở ra. Tên thủ lĩnh nói:
+  > — Vừng ơi, đóng lại!
+  > Tiếng vó ngựa xa dần. Ali Baba trèo xuống. Mật khẩu thì nghe được rồi, nhưng cái hang có xác thực hai lớp không nhỉ?
+  > Anh thử lặp lại câu thần chú. Cửa mở thật; tôi chấm năm sao trải nghiệm người dùng, một sao bảo mật.
+  > Ánh sáng lọt qua một lỗ thông bên trên, soi những đống vàng bạc, những cuộn vải quý, những túi tiền mà băng cướp tích cóp qua nhiều năm.
+  > Anh lấy vừa sức ba con lừa, phủ củi lên vàng rồi đóng cửa hang.
+  > Sáng đi đốn củi, chiều đã có tiền nghỉ hưu sớm; riêng ba con lừa thì hôm ấy tăng ca.
+  > Thứ hời nhất không phải mấy túi vàng, mà là mật khẩu của cả kho. Anh chỉ không ngờ một đồng tiền duy nhất sắp làm lộ cả hai.
 
-#### Cảnh `04` (`T006` · `37` tiếng · thời lượng chờ đo giọng `v9.1`) · [CẦN NGUỒN / PB-L3 — không bản thảo Ả Rập nào trước thế kỷ 18]
-- **Tín hiệu hình ảnh (Visual Cue):** Khung nguồn gốc (Tờ 1: tranh sơn dầu tài liệu, màu trầm, không lộ mặt người thật; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
+### Cảnh `04` (`03:58–05:35` · `T046–T064` · `219` tiếng · mốc dự kiến) — Món đồ mượn của người chị dâu
+- **Tín hiệu hình ảnh (Visual Cue):** Đồng vàng; chiếc đong; mắt chị dâu; phản ứng của Cassim; đoàn la chuẩn bị rời thành *(Mục tiêu dựng: Để đồng tiền tự bật mí; T057 là lời bình chốt bằng cắt phản ứng. Nếu dùng graphic gag, tạo mới và giữ mỹ thuật thống nhất; không chèn meme ảnh/clip có bản quyền.)*
+- **Tín hiệu âm thanh (Audio Cue):** Đồng tiền chạm nhau, dụng cụ đong; T048, T050, T052 nói vui; im nhẹ trước reveal T056 rồi chốt T057 deadpan. T061–064 gài joke mật khẩu.
 - **Lời dẫn (Narration):**
-  > [Narrator · `T006`] Nhưng có một chi tiết rất lạ: không bản thảo Ả Rập nào của Nghìn lẻ một đêm có trước thế kỷ mười tám chứa Ali Baba. Bản in cổ nhất của nó lại bằng tiếng Pháp. `[CẦN NGUỒN / PB-L3]`
+  > Ali Baba đóng cửa, trút vàng xuống trước mặt vợ.
+  > Hai người bắt đầu đếm. Cứ đếm thủ công kiểu này chắc phải mở hẳn một phòng kế toán. Anh muốn chôn tiền cho kín. Còn vợ anh muốn biết số dư tài khoản nhà mình lên tới đâu rồi.
+  > Bà sang nhà Cassim mượn một cái đấu, thứ dùng để đong thóc gạo. `[E-01]`
+  > Nghe vậy, chị dâu bật ngay chế độ hóng chuyện. Nhà nghèo ấy có thứ gì nhiều đến mức phải mượn đấu? Bà bôi một lớp mỡ dưới đáy đấu rồi mới đưa cho em dâu. Đến lúc nhận lại cái đấu, chị dâu lật đáy lên và thấy:
+  > Một đồng tiền vàng.
+  > Giấu vàng kín như bưng, cuối cùng bí mật lại bay màu vì đúng một đồng.
+  > Sáng hôm sau, Cassim tìm đến nhà em. Đến nước này, ông anh đem luôn chuyện tố cáo ra dọa em mình. Ali Baba đành kể chuyện hang đá, mật khẩu, rồi đề nghị chia sẻ kho báu.
+  > Nhưng Cassim không muốn được chia tiền, ông muốn có luôn quyền truy cập kho vàng. Ông chuẩn bị hẳn mười con la kéo rương lớn, xác định chơi một chuyến tất tay.
+  > Khâu vận chuyển đã xong. Chỉ cần nhớ một thứ bé tí: tên hạt vừng.
 
-#### Cảnh `05` (`T007` · `33` tiếng · thời lượng chờ đo giọng `v9.1`) · [CẦN NGUỒN / PB-L3 — khái niệm truyện mồ côi]
-- **Tín hiệu hình ảnh (Visual Cue):** Khung nguồn gốc (Tờ 1: tranh sơn dầu tài liệu, màu trầm, không lộ mặt người thật; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
+### Cảnh `05` (`05:35–07:46` · `T065–T092` · `296` tiếng · mốc dự kiến) — Một từ biến mất
+- **Tín hiệu hình ảnh (Visual Cue):** Kho vàng dần tối, tay người cố mở cửa, đá đóng, đoàn la không có người chủ trở về *(Mục tiêu dựng: Tạo nhịp thử sai, có thể graphic chữ mật khẩu theo ngôn ngữ thiết kế riêng. Dừng hài trước khi cướp trở lại; cái chết kể gián tiếp, đám tang chuyển trọng tâm sang Morgiana.)*
+- **Tín hiệu âm thanh (Audio Cue):** Đọc T068 bình thản; T069–075 leo thang ngũ cốc và câu lấy lại mật khẩu. Sau T077 tắt hẳn giọng đùa, tiếng vó ngựa và khoảng lặng. Tang lễ trang trọng.
 - **Lời dẫn (Narration):**
-  > [Narrator · `T007`] Những truyện như Aladdin và Ali Baba được gọi là truyện mồ côi: nổi tiếng khắp thế giới, mà không rõ cha mẹ là ai. Nghe hơi buồn, nhưng drama thì đầy đủ. `[CẦN NGUỒN / PB-L3]`
+  > Cassim tìm thấy vách đá, đọc mật khẩu. Cửa mở rồi khép lại sau lưng ông.
+  > Ông kéo những bao vàng lớn ra gần cửa, tính xem còn nhét thêm được bao nhiêu. Đầy đủ cả rồi, giờ chỉ việc đăng xuất.
+  > — Lúa mạch ơi, mở ra!
+  > Không có gì xảy ra.
+  > Cassim thử lại. Lúa mì. Rồi cả một danh sách ngũ cốc. Một pha tự hủy chỉ vì không qua nổi bài kiểm tra một câu. Khổ nỗi, cái hang này lại không có nút quên mật khẩu.
+  > Mới phút trước ông còn lo không đủ rương. Giờ thì cả hang vàng chẳng giúp ông nhớ nổi một từ.
+  > Rồi có tiếng động phía sau vách đá.
+  > Băng cướp đã trở về.
+  > Tối hôm đó, Cassim không về nhà. Vợ ông chờ mãi, cuối cùng nhờ Ali Baba đi tìm. Người em đến hang và phát hiện Cassim đã bị giết.
+  > Ali Baba đưa thi thể anh trai về thành. Nhưng nếu hàng xóm biết Cassim chết thế nào, người ta sẽ đặt câu hỏi. Những câu hỏi ấy có thể dẫn thẳng về hang kho báu.
+  > Ali Baba nhờ đến Morgiana, một cô gái đang sống trong thân phận nô lệ tại nhà Cassim.
+  > Cô bí mật nhờ người thợ giày Baba Mustapha chuẩn bị thi thể và thu xếp để hàng xóm tưởng Cassim qua đời vì bệnh. Một đám tang diễn ra trước mắt cả khu phố mà không ai biết chuyện trong rừng.
+  > Theo bản truyện xưa, Ali Baba sau đó cưới góa phụ của anh trai và chuyển đến nhà Cassim. `[E-01]`
+  > Tưởng mọi chuyện đã khép lại. Nhưng khi băng cướp quay về hang, thi thể Cassim đã biến mất.
+  > Chúng biết còn một người nữa giữ bí mật.
 
-#### Cảnh `06` (`T008` · `31` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Khung nguồn gốc (Tờ 1: tranh sơn dầu tài liệu, màu trầm, không lộ mặt người thật; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
+### Cảnh `06` (`07:46–09:13` · `T093–T109` · `198` tiếng · mốc dự kiến) — Một con phố toàn những dấu giống nhau
+- **Tín hiệu hình ảnh (Visual Cue):** Một dấu đơn độc → hai dấu → cả phố có dấu *(Mục tiêu dựng: Hình ảnh làm reveal; khán giả hiểu mẹo từ hành động trước lời xác nhận. Màu phấn khác biệt ở lần thử thứ hai.)*
+- **Tín hiệu âm thanh (Audio Cue):** Nhịp phấn và bước chân; T098 phản ứng đời thường, T100–103 cho thấy trò đánh dấu phản tác dụng; không cười hoặc meme lúc tên do thám chết. T106 một nhịp vui ngắn.
 - **Lời dẫn (Narration):**
-  > [Narrator · `T008`] Hai cuốn sách cũ nằm cạnh nhau trong im lặng, không cuốn nào chịu nhận mình là bản gốc. Ai là tác giả, lát nữa ta quay lại xử vụ này.
+  > Một tên cướp vào thành dò hỏi. Hắn gặp người thợ giày Baba Mustapha, người đang khá hào hứng flex tay nghề khác thường của mình. Được trả tiền, người thợ dẫn hắn lần lại đường đến nhà; hắn đánh một dấu phấn lên cửa.
+  > Morgiana bước ra ngoài và trông thấy dấu phấn. Cô không biết ai để lại, càng không biết để làm gì.
+  > Nói thật, ai tự nhiên thấy cửa nhà mình có dấu lạ mà chẳng hơi rén?
+  > Morgiana lấy phấn, đi dọc khu phố.
+  > Khi dẫn thủ lĩnh tới, tên cướp chỉ tay về phía một cánh cửa. Rồi nhìn sang cánh thứ hai. Ơ, cánh bên kia cũng có.
+  > Cả dãy cửa đều có dấu giống nhau; Morgiana vừa cho cả khu phố mặc đồng phục.
+  > Tên do thám bị giết vì thất bại. Một tên khác thử đánh dấu bằng màu khác. Morgiana nhìn thấy và cho cả phố đổi màu theo. Lần thứ hai cũng thất bại, kẻ do thám thứ hai mất mạng.
+  > Lần thứ ba, thủ lĩnh đích thân tìm đến rồi ghi nhớ ngôi nhà.
+  > Lần này, chính Ali Baba còn mở cửa mời hắn vào cơ.
 
-#### Cảnh `07` (`T009–T011` · `44` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Khung nguồn gốc (Tờ 1: tranh sơn dầu tài liệu, màu trầm, không lộ mặt người thật; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền giữ đều dưới giọng người dẫn (`K2` v9.1 đã bỏ thoại Galland/Diyab; tạo lại giọng mới thay cho bản `v15`).
+### Cảnh `07` (`09:13–11:01` · `T110–T134` · `242` tiếng · mốc dự kiến) — Tiếng người trong chiếc chum
+- **Tín hiệu hình ảnh (Visual Cue):** Trở lại bố cục cold open; bóng chum; Morgiana đáp lời, ánh đèn *(Mục tiêu dựng: Tái sử dụng bố cục mở đầu có chủ đích, mở rộng thông tin mới. Không quay cận hoặc tái hiện thao tác gây chết người; chuyển qua đèn, bóng đêm và phản ứng buổi sáng.)*
+- **Tín hiệu âm thanh (Audio Cue):** Góc nhìn Morgiana và tiếng trong chum, đồng màu âm T005/T117; T125–126 lời bình ngắn, sau đó giữ nghiêm ở kết cục. T133–134 là câu nhận xét sau khi an toàn, chốt mối nguy.
 - **Lời dẫn (Narration):**
-  > [Narrator · `T009`] Trước hết cứ nghe truyện đã. Diyab kể, Galland ghi.
-  > [Narrator · `T010`] Và truyện bắt đầu thế này: có một người đốn củi nghèo tên là Ali Baba.
-  > [Narrator · `T011`] Một người tung hứng, một người bắt bóng, khán giả ba trăm năm sau vẫn đang ngồi xem.
+  > Trở lại với vị khách và đoàn la ở đầu câu chuyện. Ali Baba nhiệt tình đón vào, cho xếp hàng hóa ngoài sân.
+  > Khách dùng bữa, rồi những người trong nhà lần lượt đi nghỉ. Trong bếp, Morgiana vẫn còn việc phải làm.
+  > Ngọn đèn tắt mà dầu trong nhà cũng đã cạn. Morgiana mang bình xuống sân lấy thêm dầu. Từ chiếc chum gần nhất, tiếng thì thầm lại vang lên:
+  > — Đã đến lúc chưa?
+  > Morgiana đứng sững. Cô hiểu kẻ trong chum đã nhận nhầm mình. Hắn đang chờ hiệu lệnh của đồng bọn.
+  > Cô trả lời thật khẽ:
+  > — Chưa.
+  > Từ chiếc chum kế bên lại một giọng nói. Rồi những giọng khác.
+  > Một chum dầu, ba mươi bảy chum có người, đúng là đơn hàng chẳng ai muốn nhận. Ali Baba vừa mời cả trùm cuối vào ngủ chung mái nhà.
+  > Morgiana dùng dầu nóng chống lại những kẻ đang ẩn náu. Cả ba mươi bảy tên cướp đều chết. Không còn ai đáp lại, thủ lĩnh biết kế hoạch đã thất bại và bỏ trốn. `[E-01]`
+  > Sáng hôm sau, Morgiana kể lại với Ali Baba những gì xảy ra trong lúc anh ngủ. Anh cứ tưởng mình chỉ đón một thương nhân qua đường.
+  > Để đền đáp, Ali Baba trả tự do cho cô.
+  > Tới đây mới thấy ai là người thực sự gánh team trong cái nhà này. Tiếc là trùm cuối vẫn chưa chịu bỏ cuộc.
 
-#### Cảnh `08` (`T012–T013` · `35` tiếng · thời lượng chờ đo giọng `v9.1`) · [CẦN NGUỒN / PB-L3 — Galland ghi tên người kể vào nhật ký]
-- **Tín hiệu hình ảnh (Visual Cue):** Khung nguồn gốc (Tờ 1: tranh sơn dầu tài liệu, màu trầm, không lộ mặt người thật; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền giữ đều dưới giọng người dẫn (`K2` v9.1 đã bỏ thoại Galland/Diyab; tạo lại giọng mới thay cho bản `v15`).
+### Cảnh `08` (`11:01–13:42` · `T135–T164` · `372` tiếng · mốc dự kiến) — Vị khách không ăn muối
+- **Tín hiệu hình ảnh (Visual Cue):** Bữa tối, đĩa thức ăn, muối, Morgiana nhận mặt khách, tiết tấu điệu múa *(Mục tiêu dựng: Muối là manh mối, không minh họa bạo lực. Dừng nhạc, cắt sang phản ứng Ali Baba rồi tiết lộ con người thật của vị khách.)*
+- **Tín hiệu âm thanh (Audio Cue):** Bữa tối bình thường, T141–142 đồng cảm người nấu; T144 châm nhẹ chuyện đổi diện mạo rồi chuyển nghiêm với muối/dao. Trống dừng ở T153; tránh hiệu ứng hài ở cái chết. T158 bình luận lúc đã hiểu rõ, không pha trò trên thi thể.
 - **Lời dẫn (Narration):**
-  > [Narrator · `T012`] Chuyện này mang từ Aleppo sang, hay do chính Diyab dựng nên? Không ai còn hỏi được anh nữa. `[CẦN NGUỒN / PB-L3]`
-  > [Narrator · `T013`] Điều chắc chắn chỉ là: Galland đã ghi tên người kể vào nhật ký của mình. `[CẦN NGUỒN / PB-L3]`
+  > Trong thành xuất hiện một người buôn vải lấy tên Cogia Houssain. Ông ta tỏ ra hào phóng, chẳng mấy chốc đã kết thân với con trai Ali Baba. `[E-01]`
+  > Một hôm, Ali Baba mời người bạn mới đến dùng bữa. Vị khách chỉ có một yêu cầu hơi lạ: tuyệt đối không ăn món có muối. `[E-01]`
+  > Ali Baba nhiệt tình chiều khách. Anh bảo Morgiana nấu lại vài món.
+  > Bữa tối đã gần dọn xong, vậy mà phút chót lại phát sinh yêu cầu đổi thực đơn. Ai từng nấu cơm cho cả nhà chắc hiểu vì sao cô muốn ra xem mặt vị khách này.
+  > Và khi bưng thức ăn lên, cô nhận ra khuôn mặt quen thuộc.
+  > Hóa ra người buôn dầu đã đổi skin thành người buôn vải.
+  > Trong thế giới của câu chuyện, cùng ăn muối với chủ nhà là dấu hiệu của sự ràng buộc giữa chủ và khách. Đến đây, chuyện kiêng muối không còn là chuyện khẩu vị nữa. Cô còn thấy một con dao giấu dưới áo hắn. `[E-01]`
+  > Hai cha con Ali Baba vẫn vui vẻ tiếp khách, không biết người trước mặt mình là ai. Trong bếp, Morgiana và một người phục dịch tên Abdalla chuẩn bị màn biểu diễn. `[E-01]`
+  > Tiếng nhạc nổi lên. Morgiana cầm dao múa theo nhịp trống. Vị khách tưởng đây chỉ là một phần của cuộc vui.
+  > Bất chợt, tiếng trống ngừng lại. Tên thủ lĩnh ngã xuống.
+  > Ali Baba hoảng hốt. Anh tưởng Morgiana vừa giết một vị khách vô tội. Chỉ khi cô cho thấy con dao giấu dưới áo hắn và nhắc lại đêm ở sân nhà, anh mới hiểu.
+  > Ali Baba khá có duyên với kho vàng, nhưng khoản chọn khách thì theo tôi đúng là cần xem lại. Hai lần đều là Morgiana nhìn ra vấn đề trước mọi người.
+  > Theo bản truyện xưa, con trai Ali Baba đồng ý lấy Morgiana. Một năm sau, Ali Baba mới dám trở lại hang. Kho báu vẫn còn, và bí mật được truyền cho con cháu. `[E-01]`
+  > Nếu chỉ quan tâm kho vàng thì đây là một cái kết có hậu rồi. Nhưng tôi còn một thắc mắc: tại sao truyện lại mang tên Ali Baba?
 
-#### Cảnh `09` (`T014` · `22` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Khung nguồn gốc (Tờ 1: tranh sơn dầu tài liệu, màu trầm, không lộ mặt người thật; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
+### Cảnh `09` (`13:42–15:51` · `T165–T182` · `303` tiếng · mốc dự kiến) — Người đứng ngoài tên truyện
+- **Tín hiệu hình ảnh (Visual Cue):** Trang tên truyện, tuyến Aleppo–Paris, ảnh/tư liệu Galland và các trang bản thảo đã xác minh *(Mục tiêu dựng: Phân biệt ghi chép thật với tranh tái hiện. Không làm giả nhật ký có nội dung hoặc chữ viết được trình bày như ảnh chụp tư liệu. Kết bằng nhân vật, không kết bằng một dãy ngày tháng.)*
+- **Tín hiệu âm thanh (Audio Cue):** Giảm nhạc, giọng tự sự chuyện nhân vật rồi điềm tĩnh về chứng cứ. T168 nhấn plot twist về nhan đề, không gào; T181–182 chân thành và gợi trao đổi.
 - **Lời dẫn (Narration):**
-  > [Narrator · `T014`] Chiếc bút lông nằm trên trang giấy trắng. Câu hỏi để cuối video: rốt cuộc ai mới là người kể đầu tiên?
-
----
-
-### Phân đoạn `SEQ-01`: Hai anh em & Hang kho báu (`Cảnh 10–25`)
-
-#### Cảnh `10` (`T015` · `32` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T015`] Ở Ba Tư xưa, hai anh em hai số phận. Cassim nhà giàu cửa rộng, Ali Baba nhà nhỏ xíu. Cùng một gia đình, hai cuộc đời chẳng giống nhau chút nào.
-
-#### Cảnh `11` (`T016` · `30` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T016`] Cassim cưới vợ giàu, giữ cửa hiệu, đếm tiền mỗi ngày. Cuộc sống của anh ta nhìn chung là ổn, chỉ có tính tham là chưa bao giờ được chữa.
-
-#### Cảnh `12` (`T017` · `27` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T017`] Ali Baba thì nghèo, tài sản gồm ba con lừa và một tinh thần lao động rất bền. Mỗi sáng anh dắt lừa vào rừng đốn củi.
-
-#### Cảnh `13` (`T018` · `22` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T018`] Trong rừng sâu, anh đốn củi như mọi ngày. Một ngày bình thường, cho đến khi nó không còn bình thường nữa.
-
-#### Cảnh `14` (`T019` · `26` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T019`] Con đường rừng dẫn tới vách đá xa xa. Không khí bắt đầu có gì đó khác thường, như thể sắp có chuyện lớn xảy ra.
-
-#### Cảnh `15` (`T020` · `22` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T020`] Nghe tiếng vó ngựa, Ali Baba leo tót lên cây nấp. Từ trên cao, anh sắp thấy điều không ai nên thấy.
-
-#### Cảnh `16` (`T021` · `26` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T021`] Bốn mươi kỵ sĩ tràn vào khoảng trống. Bốn mươi người, không phải bốn, không phải mười bốn. Đếm kỹ nhé, lát nữa còn điểm danh.
-
-#### Cảnh `17` (`T022–T024` · `30` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ"). Cảnh đối thoại (Chief) — cần ô hình riêng theo Production-Standard §7.1 (lưu ý bộ prompt cũ có 72 ô, cần rà ghép 80 cảnh ở Tầng 6).
-- **Tín hiệu âm thanh (Audio Cue):** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T022`] Tên cầm đầu đứng trước vách đá, hô một câu:
-  > [Chief · `T023`] Vừng ơi, mở ra!
-  > [Narrator · `T024`] Đá tách ra như một cánh cửa. Mật khẩu thời xưa đơn giản mà hiệu quả.
-
-#### Cảnh `18` (`T025` · `27` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T025`] Cánh cửa đá mở, ánh vàng hắt ra từ trong hang. Đây không phải hang động bình thường, đây là két sắt của bốn mươi tên cướp.
-
-#### Cảnh `19` (`T026` · `24` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T026`] Bên trong là vàng, bạc, lụa là chất cao như núi. Nhìn thôi đã thấy mùi tiền, và cả mùi nguy hiểm đi kèm.
-
-#### Cảnh `20` (`T027` · `21` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T027`] Bọn cướp khuân bao tải vào hang, từng bao một. Làm ăn phi pháp nhưng quy trình thì rất bài bản.
-
-#### Cảnh `21` (`T028–T030` · `29` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ"). Cảnh đối thoại (Chief) — cần ô hình riêng theo Production-Standard §7.1 (lưu ý bộ prompt cũ có 72 ô, cần rà ghép 80 cảnh ở Tầng 6).
-- **Tín hiệu âm thanh (Audio Cue):** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T028`] Bọn cướp ra khỏi hang, thủ lĩnh đếm đủ bốn mươi người, hô:
-  > [Chief · `T029`] Vừng ơi, đóng lại!
-  > [Narrator · `T030`] Cửa đá khép lại, rừng yên như chưa có gì xảy ra.
-
-#### Cảnh `22` (`T031` · `22` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T031`] Ali Baba leo xuống, tiến lại gần vách đá. Tim đập thình thịch, nhưng cơ hội kiểu này không đến hai lần.
-
-#### Cảnh `23` (`T032–T034` · `28` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ"). Cảnh đối thoại (Ali) — cần ô hình riêng theo Production-Standard §7.1 (lưu ý bộ prompt cũ có 72 ô, cần rà ghép 80 cảnh ở Tầng 6).
-- **Tín hiệu âm thanh (Audio Cue):** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T032`] Anh nhắc lại mật khẩu, giọng run run:
-  > [Ali · `T033`] Vừng ơi, mở ra.
-  > [Narrator · `T034`] Cửa mở. Khoảnh khắc này mà có nhạc nền thì chắc chắn là nhạc căng thẳng.
-
-#### Cảnh `24` (`T035` · `27` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T035`] Trong hang, Ali Baba chỉ lấy vài bao tiền vàng, vừa đủ cho ba con lừa. Biết đủ là một kỹ năng sinh tồn rất quan trọng.
-
-#### Cảnh `25` (`T036` · `26` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T036`] Chiều xuống, ba con lừa chở vàng về nhà. Ali Baba đi bên cạnh, cố tỏ ra bình thường như người vừa trúng số độc đắc.
+  > Các bạn thử tính xem, ai đã cứu cả gia đình này? Ali Baba tìm được hang, còn Morgiana xử lý gần hết những rắc rối kéo theo. Nếu đây là bài tập nhóm, Morgiana làm gần hết bài còn Ali Baba được đứng tên đầu tiên.
+  > Và plot twist thú vị là tên cô từng nằm ngay trong nhan đề câu chuyện. `[E-02]`
+  > Ngày hai mươi bảy tháng năm, năm một nghìn bảy trăm lẻ chín, tại Paris, Antoine Galland ghi lại câu chuyện do Hanna Diyab, một người trẻ từ Aleppo, kể. `[E-02]`
+  > Phần mở đầu nhan đề ấy nói về sự nhanh trí của Morgiana. `[E-02]`
+  > Năm một nghìn bảy trăm mười bảy, truyện xuất hiện trong tập mười một của bộ Nghìn lẻ một đêm bằng tiếng Pháp của Galland. `[E-02]`
+  > Chưa có bản thảo tiếng Ả Rập nào chứa trọn truyện được xác nhận là có trước lần kể này. Năm một nghìn chín trăm mười, giới nghiên cứu công bố một bản tiếng Ả Rập từ thư viện Bodleian ở Oxford. Thoạt đầu người ta hy vọng đó là nguồn độc lập, nhưng Muhsin Mahdi về sau cho rằng nó dựa trên bản tiếng Pháp. `[E-02, E-03, E-04]`
+  > Nhưng chưa tìm thấy bằng chứng không có nghĩa truyện chưa từng tồn tại. Năm ấy chỉ là mốc sớm nhất hiện có ghi chép về lần kể. `[E-02, E-04]`
+  > Diyab có thể đã nghe một câu chuyện có trước mình. Ông cũng có thể đã góp thêm những chi tiết của riêng mình. Còn Galland chuyển lời kể đó thành văn bản tiếng Pháp. Đến nay ta vẫn chưa tách được công lao của từng người.
+  > Với tôi, đã nhắc tới Galland thì Hanna Diyab cũng xứng đáng có tên trong phần ghi công.
+  > Nếu được đặt lại tên truyện, bạn vote cho Ali Baba hay Morgiana?
 
 ---
 
-### Phân đoạn `SEQ-02`: Đồng tiền vàng, Cassim & Cuộc trả thù đầu tiên (`Cảnh 26–44`)
-
-#### Cảnh `26` (`T037–T039` · `46` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ"). Cảnh đối thoại (Ali, Wife) — cần ô hình riêng theo Production-Standard §7.1 (lưu ý bộ prompt cũ có 72 ô, cần rà ghép 80 cảnh ở Tầng 6).
-- **Tín hiệu âm thanh (Audio Cue):** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-- **Lời dẫn (Narration):**
-  > [Wife · `T037`] Vàng này ở đâu ra vậy? Anh vừa làm chuyện gì nguy hiểm phải không?
-  > [Ali · `T038`] Anh chỉ lấy vài bao thôi. Hang của bốn mươi tên cướp, nhưng anh không tham.
-  > [Wife · `T039`] Không tham là tốt. Nhưng bí mật này, hai ta phải giữ cho thật kín.
-
-#### Cảnh `27` (`T040` · `26` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T040`] Đêm đó, vợ chồng Ali Baba đổ vàng ra sàn đếm dưới đèn dầu. Nhà nghèo bỗng có một buổi tối rất khác mọi buổi tối.
-
-#### Cảnh `28` (`T041` · `26` tiếng · thời lượng chờ đo giọng `v9.1`) · `[TRUYỆN / PB-L4: bản kể phổ biến dùng 'cân', bản Galland dùng 'đồ đong']`
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T041`] Vợ Ali Baba sang nhà Cassim mượn cân. Vợ Cassim tò mò đến mức tự mình mở cuộc điều tra: nàng bôi mỡ dưới đĩa cân. `[CẦN QUYẾT / PB-L4]`
-
-#### Cảnh `29` (`T042` · `29` tiếng · thời lượng chờ đo giọng `v9.1`) · `[TRUYỆN / PB-L4: bản kể phổ biến dùng 'cân', bản Galland dùng 'đồ đong']`
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T042`] Chiếc cân trả về, một đồng tiền vàng dính lại dưới đĩa. Một đồng thôi, nhưng đủ làm lộ cả kho báu. Đúng là họa từ chi tiết nhỏ. `[CẦN QUYẾT / PB-L4]`
-
-#### Cảnh `30` (`T043` · `25` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T043`] Vợ Cassim nhìn đồng tiền, sững sờ. Nhà nghèo kia cân cái gì mà ra vàng? Câu hỏi này sắp gây ra rất nhiều chuyện.
-
-#### Cảnh `31` (`T044–T045` · `34` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ"). Cảnh đối thoại (Cassim) — cần ô hình riêng theo Production-Standard §7.1 (lưu ý bộ prompt cũ có 72 ô, cần rà ghép 80 cảnh ở Tầng 6).
-- **Tín hiệu âm thanh (Audio Cue):** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-- **Lời dẫn (Narration):**
-  > [Cassim · `T044`] Nói thật đi. Số vàng ấy ở đâu ra? Không nói, ta báo quan.
-  > [Narrator · `T045`] Cassim đến nhà em trai, mặt lạnh như đá. Anh em ruột, mà mở miệng ra là mùi tống tiền.
-
-#### Cảnh `32` (`T046` · `25` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T046`] Ali Baba kể hết và đề nghị chia nửa kho báu. Anh hào phóng thật, hoặc chỉ muốn chuyện này kết thúc trong yên ổn.
-
-#### Cảnh `33` (`T047` · `23` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T047`] Cassim lắc đầu, chỉ tay về phía rừng. Một nửa không đủ. Tham thì thâm, câu này ông bà nói cấm có sai.
-
-#### Cảnh `34` (`T048–T050` · `42` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ"). Cảnh đối thoại (Ali, Cassim) — cần ô hình riêng theo Production-Standard §7.1 (lưu ý bộ prompt cũ có 72 ô, cần rà ghép 80 cảnh ở Tầng 6).
-- **Tín hiệu âm thanh (Audio Cue):** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-- **Lời dẫn (Narration):**
-  > [Cassim · `T048`] Chia nửa? Em đùa à? Kho báu ấy phải là của anh.
-  > [Ali · `T049`] Anh trai, vàng nhiều đến đâu cũng không bằng mạng sống. Nghe em, lấy một nửa thôi.
-  > [Cassim · `T050`] Không. Sáng mai anh tự đi. Mật khẩu là gì, nói lại xem.
-
-#### Cảnh `35` (`T051` · `24` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T051`] Hôm sau Cassim dắt mười con la vào rừng. Mười con la, một tham vọng rất lớn, và một trí nhớ sắp phản chủ.
-
-#### Cảnh `36` (`T052` · `30` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T052`] Cassim đứng trước vách đá, hô mật khẩu, cửa mở. Mọi thứ suôn sẻ đến mức anh ta quên mất mình đang bước vào hang của bốn mươi tên cướp.
-
-#### Cảnh `37` (`T053` · `25` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T053`] Trong hang, anh ta chất vàng đầy bao, bao này nối bao khác. Nhìn vàng nhiều quá, não bắt đầu quên những thứ quan trọng.
-
-#### Cảnh `38` (`T054–T055` · `27` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ"). Cảnh đối thoại (Cassim) — cần ô hình riêng theo Production-Standard §7.1 (lưu ý bộ prompt cũ có 72 ô, cần rà ghép 80 cảnh ở Tầng 6).
-- **Tín hiệu âm thanh (Audio Cue):** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-- **Lời dẫn (Narration):**
-  > [Cassim · `T054`] Lúa mì ơi, mở ra! Lúa mạch ơi, mở ra!
-  > [Narrator · `T055`] Gọi đủ thứ ngũ cốc, trừ đúng câu Vừng ơi. Quên mật khẩu ngay trong két sắt.
-
-#### Cảnh `39` (`T056` · `29` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Đoạn cao trào: nâng nhạc nền tự chế rõ hơn nhẹ nhàng dưới thoại (`Production-Standard §7.3`), giữ không gian căng thẳng kín đáo.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T056`] Anh ta hét vào vách đá đóng kín. Ngoài kia tiếng vó ngựa đến gần. Khán giả biết điều Cassim chưa biết: thời gian của anh ta đã hết.
-
-#### Cảnh `40` (`T057` · `24` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Đoạn cao trào: nâng nhạc nền tự chế rõ hơn nhẹ nhàng dưới thoại (`Production-Standard §7.3`), giữ không gian căng thẳng kín đáo.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T057`] Bốn mươi tên cướp trở về hang, thủ lĩnh đứng trước cửa đá. Đêm nay, trong hang có một vị khách không được mời.
-
-#### Cảnh `41` (`T058` · `28` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T058`] Hôm sau Ali Baba đến hang và thấy điều mình sợ nhất. Anh mang anh trai về nhà trong im lặng, phủ củi che kín trên lưng lừa.
-
-#### Cảnh `42` (`T059` · `26` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T059`] Morgiana, người hầu gái nhà Cassim, phao tin chủ nhà ốm nặng rồi qua đời. Nàng xử lý khủng hoảng nhanh hơn cả người trong nhà.
-
-#### Cảnh `43` (`T060` · `31` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T060`] Ali Baba bịt mắt ông thợ giày già Mustapha, dẫn đi trong đêm để khâu lại thi thể Cassim cho nguyên vẹn. Bí mật được giữ, không ai trong phố biết.
-
-#### Cảnh `44` (`T061–T062` · `33` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ"). Cảnh đối thoại (Ali, Morgiana) — cần ô hình riêng theo Production-Standard §7.1 (lưu ý bộ prompt cũ có 72 ô, cần rà ghép 80 cảnh ở Tầng 6).
-- **Tín hiệu âm thanh (Audio Cue):** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-- **Lời dẫn (Narration):**
-  > [Morgiana · `T061`] Ông thợ giày, ông chỉ cần khâu lại cho nguyên vẹn. Việc còn lại, đừng hỏi.
-  > [Ali · `T062`] Morgiana nói đúng. Xong việc, tôi đưa ông về tận nhà, mắt vẫn bịt như lúc đến.
+**Bàn giao phần kết và nguồn (`Production-Standard §8` & Rev 2 §1, §5):**
+- Câu hỏi kết ở `Cảnh 9` mời người xem tự đặt tên câu chuyện (`Ali Baba` hay `Morgiana`), không thêm lời xin like/subscribe.
+- Màn cuối cần ghi công đúng ai làm gì (`Production-Standard §8`) và liệt kê đúng các nguồn đã đọc/kiểm trực tiếp (`E-01..E-05` sau khi tải lưu vào `Docs/Evidence/`).
 
 ---
 
-### Phân đoạn `SEQ-03`: Dấu phấn trên cửa & Trí thông minh của Morgiana (`Cảnh 45–53`)
+## 2b. Kiểm toán Giả định Khán giả & Lỗi cần xử lý ngay (`AA-01`..`AA-24` & Kế hoạch Fix)
 
-#### Cảnh `45` (`T063` · `26` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T063`] Bọn cướp vào hang và sững lại: thi thể Cassim đã biến mất. Có kẻ thứ hai biết mật khẩu, và kẻ đó rất cẩn thận.
+<!-- RULES: Không đánh dấu PASS/FAIL máy móc; kiểm từ góc nhìn khán giả lần đầu và liệt kê đúng các điểm cần fix khi bắt đầu chỉnh từ video này. -->
 
-#### Cảnh `46` (`T064` · `25` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T064`] Một tên cướp xuống phố hỏi thăm ông thợ giày. Hắn điều tra khá bài bản. Chỉ tiếc đối thủ phía bên kia là Morgiana.
+| Mã | Vị trí | Nhận định và phần đã sửa Rev 2.2 | Mức | Trạng thái / điều kiện đóng |
+| :--- | :--- | :--- | :---: | :--- |
+| AA-01 / AA-03 | Cảnh 1, 7, 9 | Chủ đề quen nhưng không mặc định người xem đã biết. Cold open nối trực tiếp Ali Baba, T007 là nhận xét người kể, tránh lời giới thiệu học thuật dài; Cảnh 7 phát hiện từ góc nhìn cô gái, không nói trước 37 chum chứa người. Cảnh 9 trả lời câu hỏi narrator đặt về tên truyện bằng nhan đề được ghi và nguồn gốc. | High | Đã sửa văn bản; nghe thử hook và payoff cùng hình. |
+| AA-02 / AA-12 | Cảnh 4, 5, 7, 8 | Giải nghĩa cái đấu ngay lần đầu (đong thóc gạo); phân biệt đong và cân. Bổ sung cánh cửa khép sau Cassim, đóng hang khi Ali Baba rời; dùng anh cho Ali Baba, ông cho Cassim, cô cho Morgiana. | Medium | Đã sửa hai file; kiểm hình không nhầm la/lừa, dụng cụ đong/cân. |
+| AA-03 / AA-07 | Cảnh 6–8 | Khôi phục quan hệ nguyên nhân: người thợ giày dẫn lần đường, Morgiana lặp mẹo dấu phấn; không ăn muối là manh mối trong thế giới truyện, không khẳng định tập tục toàn vùng. Giữ việc Morgiana trả lời tiếng trong chum và thái độ của Ali Baba tại bữa tối. | High | Sửa lời; storyboard phải cho thấy dấu phấn, tiếng trong chum, bữa ăn không muối. |
+| AA-11 / PB-L3 | Cảnh 9 | E-01/E-02 kiểm phần liên quan online; E-03 thông tin xuất bản; E-04 quan điểm của Mahdi qua Newman; E-05 abstract bối cảnh. Phân biệt lần kể sớm nhất được ghi nhận với nguồn gốc tuyệt đối; ghi tên Morgiana trong nhan đề (diễn ý từ E-02). | High | Chưa đóng: lưu Evidence, đối chiếu scan/ấn bản và lập 02_SOURCE_DOSSIER.md trong repo. |
+| AA-22 / RULE-05-PRONUNCIATION | 05/05b | Bỏ dấu câu T009 bất thường; năm tháng đọc bằng chữ, thêm Oxford, giữ tên Latin, chưa đưa phiên âm tùy tiện vào TTS. 182 ID, 6 thoại, sạch tag, text trong §3b và §4 khớp script. | Medium | Đã kiểm text trực tiếp; kiểm tên riêng bằng audio thật. |
+| AA-23 | Toàn bộ / 05b | Ước tính không phải đo; timeline chia lại bằng số tiếng và khoảng đệm, cue theo beat, gồm cả aside, deadpan, running joke và chuyển nghiêm. Từng file một câu vẫn cần đọc có ngữ cảnh; scratch VO A/B K1/K2 để nghe độ liền mạch. | High | Chưa đóng: owner chốt giọng, nghe toàn cảnh, đo và khóa timeline. |
+| Narrator POV / Humor | Cảnh 1–9 | Thêm lời bình rõ ràng ở tình huống bảo mật, chuyện làm thuê, flex/hóng chuyện, đổi thực đơn và vai trò Morgiana; tránh joke tại tang lễ/kết cục bạo lực. Từ meme là giọng narrator, không phải sự kiện. | High | Đã sửa lời và cue; kiểm độ duyên bằng scratch VO, cắt câu đùa không hiệu quả. |
+| AA-07 / Layer 6 | Storyboard | 9 cảnh là phân đoạn kể, không phải 9 hình. `Production-Standard §1.3` là tham chiếu nhịp; số shot quyết theo beat, không kéo mọi hình về 10–15 giây nếu hại nhịp. Cảnh 1/7 cần cùng không gian/cast; cảnh 3 cần kỳ ảo; Cảnh 9 cần tư liệu đúng nguồn. | Medium | Handoff sau khi khóa source + scratch VO. |
 
-#### Cảnh `47` (`T065` · `28` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T065`] Mustapha bị bịt mắt, lần lại con đường trong đêm ấy và dừng đúng trước một cánh cửa. Tên cướp nấp trong bóng tối, ghi nhớ ngôi nhà.
-
-#### Cảnh `48` (`T066–T067` · `28` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ"). Cảnh đối thoại (Chief) — cần ô hình riêng theo Production-Standard §7.1 (lưu ý bộ prompt cũ có 72 ô, cần rà ghép 80 cảnh ở Tầng 6).
-- **Tín hiệu âm thanh (Audio Cue):** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-- **Lời dẫn (Narration):**
-  > [Chief · `T066`] Đánh dấu cửa nhà nó. Đêm mai, cả bọn sẽ đến.
-  > [Narrator · `T067`] Một dấu phấn nhỏ lên cánh cửa, một kế hoạch lớn. Tên cướp quay về báo tin.
-
-#### Cảnh `49` (`T068` · `22` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T068`] Đêm đó Morgiana cúi xuống nhìn dấu phấn trên cửa, rồi ngẩng lên. Nàng hiểu ngay. Người tính không bằng Morgiana tính.
-
-#### Cảnh `50` (`T069` · `28` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T069`] Nàng không xóa dấu. Nàng đánh dấu giống hệt lên mọi cánh cửa trong phố. Chơi vậy ai chơi lại, cả phố bỗng thành một bài toán đố.
-
-#### Cảnh `51` (`T070` · `27` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T070`] Bọn cướp trở lại, đứng giữa phố đầy cửa giống nhau, ngơ ngác. Lần thứ hai chúng đánh dấu kín hơn, Morgiana vẫn nhân bản khắp phố.
-
-#### Cảnh `52` (`T071` · `30` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T071`] Hai tên trinh sát lần lượt mất mạng vì thất bại. Cuối cùng tên cầm đầu tự đến, đứng trong bóng tối ghi nhớ từng chi tiết của ngôi nhà.
-
-#### Cảnh `53` (`T072–T073` · `34` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ"). Cảnh đối thoại (Chief) — cần ô hình riêng theo Production-Standard §7.1 (lưu ý bộ prompt cũ có 72 ô, cần rà ghép 80 cảnh ở Tầng 6).
-- **Tín hiệu âm thanh (Audio Cue):** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-- **Lời dẫn (Narration):**
-  > [Chief · `T072`] Hai lần đánh dấu, hai lần thất bại. Trong nhà đó có một cái đầu rất thông minh.
-  > [Chief · `T073`] Lần này ta tự đi. Không dấu phấn nữa, ta ghi nhớ bằng chính mắt mình.
+**Lưu ý phạm vi:** Đây là audit tập trung trên hai tài liệu đã cung cấp, không giả lập việc chạy đủ bộ AA-01..AA-24 hay kiểm toàn bộ repo.
 
 ---
 
-### Phân đoạn `SEQ-04`: Ba mươi tám chiếc chum dầu (`Cảnh 54–63`)
+## 2c. Đọc Liên tục & Đánh giá Nghệ thuật Lời dẫn (`Cold Read`, `Expressive Read` & 8 Chiều Nghệ thuật · [D-218](../../../../../../Decisions/D-218_upgrade-layer-5-narrative-connectivity-expressive-scriptwriting-and-qg5.md))
 
-#### Cảnh `54` (`T074` · `33` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T074`] Vài ngày sau, một thương nhân dầu gõ cửa xin ngủ nhờ, theo sau là đoàn lừa chở ba mươi tám chum dầu. Khách này nhìn đâu cũng thấy dấu hiệu đáng ngờ.
+- **Cold Read (đọc văn bản toàn bài):** Cảnh 1 dẫn vào câu chuyện thay vì nói trước kết quả; Cảnh 7 nối chính xác lời thì thầm đã gieo, lúc này bổ sung Morgiana, hiệu lệnh và số người trong chum; Cảnh 9 đi từ câu hỏi người kể về tên truyện, qua đóng góp Morgiana tới đóng góp Hanna Diyab, phân biệt nhân vật hư cấu và người kể lịch sử. Nhịp được kiểm theo từng đoạn, không theo từng câu đứng riêng.
+- **Expressive Read (phân tích biểu cảm trên văn bản):** Đọc như đang kể lại cho bạn nghe: câu bình thường hơi thay độ cao/nhịp; sau punchline có một nhịp nhỏ rồi nối vào sự kiện. Câu ngắn nối theo cụm ý, tránh ngắt cuối mọi tệp. Dừng có chủ ý ở đồng vàng, mật khẩu sai, tiếng trong chum, muối, trống dừng và tiêu đề truyện. Chưa nghe VO thật; chưa kết luận chất lượng diễn xuất.
 
-#### Cảnh `55` (`T075` · `27` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T075`] Ali Baba hiếu khách, mở cổng đón vào, xếp chum dầu ngay ngắn trong sân. Anh không biết mình vừa mời cả một đội quân vào nhà.
-
-#### Cảnh `56` (`T076` · `29` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T076`] Đêm xuống, ba mươi tám chum dầu xếp hàng trong sân dưới trăng. Nhìn thì yên bình, nhưng bên trong ba mươi bảy chum có người đang nín thở.
-
-#### Cảnh `57` (`T077–T078` · `24` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ"). Cảnh đối thoại (Chief) — cần ô hình riêng theo Production-Standard §7.1 (lưu ý bộ prompt cũ có 72 ô, cần rà ghép 80 cảnh ở Tầng 6).
-- **Tín hiệu âm thanh (Audio Cue):** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T077`] Đêm khuya, đèn của Morgiana cạn dầu. Nàng ra sân lấy dầu, và nghe tiếng thì thầm từ một chum:
-  > [Chief · `T078`] Đã đến lúc chưa?
-
-#### Cảnh `58` (`T079–T080` · `25` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ"). Cảnh đối thoại (Morgiana) — cần ô hình riêng theo Production-Standard §7.1 (lưu ý bộ prompt cũ có 72 ô, cần rà ghép 80 cảnh ở Tầng 6).
-- **Tín hiệu âm thanh (Audio Cue):** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-- **Lời dẫn (Narration):**
-  > [Morgiana · `T079`] Chưa. Chờ thêm chút nữa.
-  > [Narrator · `T080`] Nàng giả giọng tên cầm đầu, trả lời từng chum một. Ba mươi bảy chum, ba mươi bảy tiếng đáp.
-
-#### Cảnh `59` (`T081` · `27` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T081`] Nàng vào bếp, đun sôi dầu lấy từ chum dầu thật duy nhất. Không hoảng, không gọi ai. Morgiana xử lý việc nhà theo cách rất riêng.
-
-#### Cảnh `60` (`T082` · `28` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Đoạn cao trào: nâng nhạc nền tự chế rõ hơn nhẹ nhàng dưới thoại (`Production-Standard §7.3`), giữ không gian căng thẳng kín đáo.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T082`] Trong bóng tối, nàng rót dầu sôi vào từng chum một. Sân nhà yên tĩnh trở lại, như chưa từng có đội quân nào ẩn nấp ở đây.
-
-#### Cảnh `61` (`T083` · `23` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T083`] Nửa đêm, tên cầm đầu ra sân làm hiệu, không một tiếng đáp. Hắn hiểu ra, và trèo tường trốn mất trong đêm.
-
-#### Cảnh `62` (`T084` · `29` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T084`] Sáng hôm sau, Ali Baba ra sân, Morgiana kể lại mọi chuyện. Ba mươi bảy tên cướp đã chết ngay trong những chiếc chum chúng dùng để ẩn nấp.
-
-#### Cảnh `63` (`T085–T086` · `31` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ"). Cảnh đối thoại (Ali, Morgiana) — cần ô hình riêng theo Production-Standard §7.1 (lưu ý bộ prompt cũ có 72 ô, cần rà ghép 80 cảnh ở Tầng 6).
-- **Tín hiệu âm thanh (Audio Cue):** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-- **Lời dẫn (Narration):**
-  > [Ali · `T085`] Morgiana, nàng cứu cả nhà này. Từ hôm nay nàng là người tự do.
-  > [Morgiana · `T086`] Chủ nhà đừng cảm ơn tôi. Chỉ cần nhớ: tên cầm đầu vẫn còn sống ngoài kia.
-
----
-
-### Phân đoạn `SEQ-05`: Thương nhân vải, Bữa tối & Điệu múa dao găm (`Cảnh 64–76`)
-
-#### Cảnh `64` (`T087` · `29` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T087`] Ali Baba trả tự do cho Morgiana ngay hôm ấy. Nhưng tên cầm đầu còn sống, và hắn cải trang thành thương nhân vải, mở cửa hiệu trong chợ.
-
-#### Cảnh `65` (`T088` · `26` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T088`] Hắn kết bạn với con trai Ali Baba, tặng quà, mời ăn. Từ kẻ thù thành bạn thân, hắn diễn còn thật hơn cả người thật.
-
-#### Cảnh `66` (`T089` · `25` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T089`] Cuối cùng hắn được mời về nhà Ali Baba ăn tối. Hắn bước qua cổng, mỉm cười. Hắn đã chờ ngày này rất lâu rồi.
-
-#### Cảnh `67` (`T090–T091` · `32` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ"). Cảnh đối thoại (Chief, Son) — cần ô hình riêng theo Production-Standard §7.1 (lưu ý bộ prompt cũ có 72 ô, cần rà ghép 80 cảnh ở Tầng 6).
-- **Tín hiệu âm thanh (Audio Cue):** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-- **Lời dẫn (Narration):**
-  > [Son · `T090`] Thương nhân, vải của ông đẹp thật. Cha tôi mà thấy chắc sẽ thích.
-  > [Chief · `T091`] Vậy mời ta về nhà cậu ăn tối đi. Ta cũng muốn gặp người cha hào phóng ấy.
-
-#### Cảnh `68` (`T092` · `24` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T092`] Bữa tối diễn ra dưới ánh nến, khách quý ngồi giữa nhà. Không khí ấm cúng, trừ một người đang tính chuyện trả thù.
-
-#### Cảnh `69` (`T093–T095` · `41` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ"). Cảnh đối thoại (Morgiana) — cần ô hình riêng theo Production-Standard §7.1 (lưu ý bộ prompt cũ có 72 ô, cần rà ghép 80 cảnh ở Tầng 6).
-- **Tín hiệu âm thanh (Audio Cue):** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T093`] Morgiana nhìn vị khách từ cửa, nhận ra ngay, và thấy con dao găm giấu trong áo hắn.
-  > [Morgiana · `T094`] Thưa chủ nhà, cho tôi múa một điệu mua vui cho khách.
-  > [Narrator · `T095`] Im lặng của Morgiana thường báo hiệu sắp có biến lớn.
-
-#### Cảnh `70` (`T096` · `25` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Đoạn cao trào: nâng nhạc nền tự chế rõ hơn nhẹ nhàng dưới thoại (`Production-Standard §7.3`), giữ không gian căng thẳng kín đáo.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T096`] Nàng xin múa một điệu múa dao găm mua vui cho khách. Điệu múa đẹp, dao sáng loáng, và càng lúc càng gần vị khách.
-
-#### Cảnh `71` (`T097` · `30` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Đoạn cao trào: nâng nhạc nền tự chế rõ hơn nhẹ nhàng dưới thoại (`Production-Standard §7.3`), giữ không gian căng thẳng kín đáo.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T097`] Điệu múa lên đến cao trào, vị khách giật mình lùi lại. Tiếng vỗ tay chưa dứt thì câu chuyện bốn mươi tên cướp đã kết thúc tại bàn ăn.
-
-#### Cảnh `72` (`T098` · `30` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T098`] Cả nhà sững sờ, Ali Baba giận dữ vì tưởng nàng giết khách vô tội. Morgiana mở áo kẻ chết, chỉ con dao giấu trong đó. Mọi chuyện sáng tỏ.
-
-#### Cảnh `73` (`T099` · `27` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T099`] Từ đó gia đình sống yên ổn. Người cứu cả nhà hết lần này đến lần khác cuối cùng cũng được sống cuộc đời của chính mình.
-
-#### Cảnh `74` (`T100–T102` · `32` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ"). Cảnh đối thoại (Ali, Morgiana) — cần ô hình riêng theo Production-Standard §7.1 (lưu ý bộ prompt cũ có 72 ô, cần rà ghép 80 cảnh ở Tầng 6).
-- **Tín hiệu âm thanh (Audio Cue):** Giọng nhân vật tách riêng theo từng dòng (`K2`), phụ đề đổi màu theo nhân vật + karaoke (`Production-Standard §7.2`); nhạc nền hạ gọn dưới thoại.
-- **Lời dẫn (Narration):**
-  > [Ali · `T100`] Morgiana, sao nàng ra tay với khách của ta?
-  > [Morgiana · `T101`] Nhìn con dao giấu trong áo hắn đi, rồi hãy trách tôi.
-  > [Ali · `T102`] Trời ơi. Nàng lại cứu cả nhà này một lần nữa.
-
-#### Cảnh `75` (`T103` · `26` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T103`] Morgiana được gả cho con trai Ali Baba, tiệc cưới ấm cúng trong sân nhà. Từ người hầu thành người nhà, cái kết rất có hậu.
-
-#### Cảnh `76` (`T104` · `27` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Tranh sơn dầu tài liệu (tờ ghép 8 cảnh, màu trầm, không dấu hiệu thiếu nhi, bạo lực chỉ kể không tả đồ họa; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T104`] Bí mật hang đá được giữ kín trong gia đình. Cánh cửa đá vẫn nằm im trong rừng, chờ một mật khẩu không ai còn dùng nữa.
-
----
-
-### Phân đoạn `SEQ-06`: Quay lại Paris, Bản Bodleian 1910 & Câu hỏi tác giả (`Cảnh 77–80`)
-
-#### Cảnh `77` (`T105` · `27` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Khung nguồn gốc kết (Tờ 9 ô 5–8: thư viện cổ, bản thảo Pháp–Ả Rập, ghế người kể trống; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T105`] Quay lại Paris và câu hỏi tác giả. Trong thư viện cổ, bản thảo Pháp và Ả Rập nằm cạnh nhau, vẫn chưa ai chịu nhường ai.
-
-#### Cảnh `78` (`T106` · `29` tiếng · thời lượng chờ đo giọng `v9.1`) · [CẦN NGUỒN / PB-L3 — Duncan Macdonald công bố bản thảo 1910 ở Oxford]
-- **Tín hiệu hình ảnh (Visual Cue):** Khung nguồn gốc kết (Tờ 9 ô 5–8: thư viện cổ, bản thảo Pháp–Ả Rập, ghế người kể trống; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T106`] Năm 1910, Duncan Macdonald công bố một bản thảo tiếng Ả Rập ở Oxford. Tưởng như bản gốc cuối cùng đã xuất hiện sau hai trăm năm chờ đợi. `[CẦN NGUỒN / PB-L3]`
-
-#### Cảnh `79` (`T107` · `37` tiếng · thời lượng chờ đo giọng `v9.1`) · [CẦN NGUỒN / PB-L3 — Muhsin Mahdi & bản dịch ngược Jean Varsy thế kỷ 19]
-- **Tín hiệu hình ảnh (Visual Cue):** Khung nguồn gốc kết (Tờ 9 ô 5–8: thư viện cổ, bản thảo Pháp–Ả Rập, ghế người kể trống; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc nền tự chế giữ dưới giọng đọc (~10–15% cảm nhận thực tế), zoom chậm một chiều 30fps.
-- **Lời dẫn (Narration):**
-  > [Narrator · `T107`] Nhưng Muhsin Mahdi chứng minh đó là bản Jean Varsy dịch ngược từ tiếng Pháp của Galland ở thế kỷ mười chín. Vậy ai là tác giả: Galland, Diyab, hay những người kể vô danh trước đó? `[CẦN NGUỒN / PB-L3]`
-
-#### Cảnh `80` (`T108` · `31` tiếng · thời lượng chờ đo giọng `v9.1`)
-- **Tín hiệu hình ảnh (Visual Cue):** Khung nguồn gốc kết (Tờ 9 ô 5–8: thư viện cổ, bản thảo Pháp–Ả Rập, ghế người kể trống; gắn chú thích "Minh họa do AI vẽ").
-- **Tín hiệu âm thanh (Audio Cue):** Hạ nhạc kết và chuyển sang màn cuối ghi công & nguồn theo `Production-Standard §8` (bản `v15` chưa có màn cuối này).
-- **Lời dẫn (Narration):**
-  > [Narrator · `T108`] Chiếc ghế người kể chuyện trống không bên ngọn đèn, trời vừa sáng. Có bao nhiêu truyện nổi tiếng đang mang tên người ghi chép, thay vì người kể đầu tiên?
-
----
-
-**Bàn giao phần kết và nguồn (`Production-Standard §8`):**
-- Màn cuối phải ghi công đúng người/AI và liệt kê danh sách nguồn đã đọc thật (không ghi phần AI làm là của owner; nếu dùng giọng thư viện Muse ghi đúng `"giọng tổng hợp (thư viện Muse)"`).
-- Hiện **chưa có bảng nguồn riêng cho Ali Baba (`PB-L3` / `H-4`)**, nên phần nguồn trên màn cuối và mô tả video tạm để trống chờ rà nguồn trước khi dựng `v16`.
-
----
-
-## 2b. Kiểm toán Giả định Khán giả & Độ chuẩn Chứng cứ (`AA-01`..`AA-24`)
-
-<!-- RULES: Không đánh dấu PASS/FAIL máy móc; kiểm từ góc nhìn khán giả lần đầu và chỉ rõ Beat/Câu cho mọi giả định hoặc sai lệch thời lượng/chứng cứ phát hiện được. -->
-
-| Mã `AA-nn` | Vị trí (`Cảnh / Câu`) | Phát hiện giả định / Lỗ hổng chứng cứ | Mức độ (`High` / `Medium` / `Low`) | Đề xuất & Trạng thái xử lý |
-| :---: | :---: | :--- | :---: | :--- |
-| `AA-11` / `PB-L3` | `Cảnh 1` (`T001`) | Khẳng định ngày `"27 tháng 5 năm 1709"` cho Ali Baba, nhưng nguồn đã đọc trong repo (`SRC-562`) chỉ ghi gặp Diyab `25/3/1709` và nghe Aladdin `8/5/1709`, chưa đọc nguồn xác nhận ngày `27/5/1709` của Ali Baba. | `High` | **Bắt buộc xác minh (`H-4` / Tầng 2)** trước khi khóa kịch bản; sửa ngày hoặc gắn nguồn sơ cấp/thứ cấp đã đọc. |
-| `AA-11` / `PB-L3` | `Cảnh 2–5, 8, 78–79` | Chưa lập `02_SOURCE_DOSSIER.md` với mã `F-n / I-n / H-n / SRC-n` cho các dữ kiện: bản in 1717 tập 11, Galland mất trước 2 năm, Macdonald 1910 Bodleian/Oxford, Muhsin Mahdi & Jean Varsy. | `High` | Lập sổ nguồn `PB-L3` (`H-4`) và gắn mã `[F-n]` / `[I-n]` / `[H-n]` vào từng câu tương ứng ở lượt sửa script tiếp theo. |
-| `AA-01` | `Cảnh 2` (`T002`) | Nhắc `"Maronite"` và `"Paul Lucas"` mà không định vị ngắn (khán giả Việt phổ thông có thể không biết Maronite là cộng đồng Kitô giáo ở Levant hay Paul Lucas là nhà du hành Pháp). | `Medium` | Cân nhắc thêm 3–5 tiếng định vị ngắn (`"người Kitô giáo ở Syria"`, `"nhà du hành Pháp Paul Lucas"`) nếu không làm nặng nhịp mở. |
-| `AA-09` / `PB-L1` | `Cảnh 1` (`T001`) vs `Pilot-Brief` | `Pilot-Brief AX-1` ghi hook là `"Vừng ơi, mở ra. Nhưng câu chuyện này, không có bản gốc."`, còn bản `Script-80-canh-doi-thoai.md` `v9.1` lại mở bằng `"Paris, đêm 27 tháng 5 năm 1709..."`. | `Medium` | Chốt lại câu hook mở đầu chuẩn khi owner review script; đảm bảo khớp cả `AX-1` lẫn `Production-Standard §4.1`. |
-| `AA-12` / `PB-L4` | `Cảnh 28–29` (`T037–T038`) | Bản phổ biến dùng `"cân"` (bản Galland gốc là `"đồ đong"` — `Production-Notes.md`); hiện thoại theo `"cân"` cho khớp tranh nhưng chưa có chú thích ngắn cho người xem kỹ tính. | `Low` | Giữ `"cân"` theo hình vẽ hoặc thêm 1 ghi chú gọn ở màn nguồn / mô tả video. |
-| `AA-09` / `AA-21` | `Cảnh 58 vs 64`, `62 vs 69–70`, `65 vs 72`, `66 vs 73` | Do ghép thêm các cảnh đối thoại (`v9`) vào giữa khung `72` cảnh cũ, có hiện tượng **lặp thông tin giữa cảnh thoại và cảnh kể ngay trước/sau**: ví dụ `Cảnh 63` Ali Baba vừa tuyên bố trả tự do cho Morgiana, ngay `Cảnh 64` Narrator lại kể `"Ali Baba trả tự do cho Morgiana ngay hôm ấy"`; `Cảnh 69` Morgiana vừa nói `"cho tôi múa một điệu mua vui"`, `Cảnh 70` lại kể `"Nàng xin múa một điệu múa dao găm"`; `Cảnh 72` Narrator đã kể `"Morgiana mở áo kẻ chết, chỉ con dao"`, `Cảnh 74` thoại lại lặp lại `"Nhìn con dao giấu trong áo hắn đi"`. | `High` | **Phát hiện quan trọng khi review từ script:** cần rà gọt các cặp trùng lặp giữa cảnh thoại mới (`63, 69, 74`) và cảnh kể cũ (`64, 70, 72, 73`) trong lượt Pass C mới. |
-| `AA-23` | Toàn bài (`Cảnh 1–80`) | `80` cảnh trong kịch bản vs `72` ô tranh trong `Image-Prompts-9-to-ghep.md` (9 tờ × 8 ô); chưa có thời lượng đo thật sau sửa `v9.1`. | `High` | Khớp lại danh sách cảnh/ô hình (`80` cảnh = `10` tờ theo `Production-Standard §1.2`) hoặc ghép cặp cảnh thoại vào khung phù hợp, rồi đo thời lượng thật khi dựng `v16`. |
-
----
-
-## 2c. Đọc Liên tục & Đánh giá Nghệ thuật Lời dẫn (`Cold Read`, `Expressive Read` & `8` Chiều Nghệ thuật · [D-218](../../../../../../Decisions/D-218_upgrade-layer-5-narrative-connectivity-expressive-scriptwriting-and-qg5.md))
-
-- **Cold Read (đọc liên tục `T001..T108`):** Mạch truyện hấp dẫn, có chất kể chuyện duyên dáng, gần gũi người nghe Việt (`Cảnh 15, 23, 38, 46, 58`), giọng đối thoại nhân vật tự nhiên. Tuy nhiên khi đọc liền từ `Cảnh 58` đến `Cảnh 75`, lộ rõ **4 điểm trùng nhịp kể–thoại** do chèn cảnh đối thoại vào giữa kịch bản kể sẵn (`63→64`, `69→70`, `72→74`, `73→75`). Ngoài ra, `Cảnh 3` có `3` câu Narrator liên tiếp thay cho thoại cũ (`T003–T005`) đọc hơi rời nhịp nhẹ so với `Cảnh 1–2`.
-- **Expressive Read (khả năng diễn xuất của câu chữ trước tag):** Phần lớn lời kể và thoại ngắn (`Chief`, `Cassim`, `Morgiana`, `Ali`) tạo được cao độ, nhịp nhấn rõ ràng mà không cần lạm dụng từ cảm thán. Điểm cần trau chuốt khi review là các cụm lặp motif `"câu đùa chốt cuối cảnh"` và vài chỗ trùng ý ở hồi cuối.
-
-| Chiều đánh giá | Ghi nhận thực tế & Câu dẫn chứng | Câu / đoạn yếu đã phát hiện & Đề xuất sửa cụ thể | Trạng thái |
+| Chiều đánh giá | Ghi nhận thực tế & Câu dẫn chứng | Điểm cần tinh chỉnh khi fix (nếu có) | Trạng thái |
 | :--- | :--- | :--- | :---: |
-| 1. Narrative Connectivity | Khung đầu (`1–9`) và kết (`77–80`) bọc được mạch truyện chính (`10–76`). | Sửa 4 cặp trùng thoại–kể (`63/64`, `69/70`, `72/74`, `73/75`) và nối mượt `Cảnh 3` (`T003–T005`), `Cảnh 8` (`T011–T012`) sau khi bỏ thoại Galland/Diyab. | [ ] |
-| 2. Natural Spoken Language | Văn nói tiếng Việt tự nhiên, nhịp ngắn dễ nghe (`Cảnh 12, 23, 35`). | Một số cụm chuyển ở cảnh mở (`"đang ghi nhật ký bên ánh nến"`, `"Khâu quảng bá, đành nhờ hậu thế"`) có thể cân nhắc độ nghiêm túc/hài theo gu của owner. | [ ] |
-| 3. Narrator Personality | Rõ chất người kể chuyện có duyên, hơi dí dỏm kiểu kể chuyện đêm khuya người lớn. | Giữ tiết chế để không trượt sang hài lố ở phần nguồn gốc (`Cảnh 3`: `"Khâu quảng bá, đành nhờ hậu thế"` hơi đùa trên việc Galland qua đời — nên xem lại). | [ ] |
-| 4. Emotional Range | Chuyển tông tốt từ tò mò (`1–9`) → phiêu lưu (`15–24`) → tham lam (`31–40`) → mưu trí (`45–63`) → kịch tính (`68–74`) → lắng lại (`77–80`). | Dọn trùng ở `63–75` sẽ giúp cao trào điệu múa dao găm đi thẳng vào đoạn kết không bị khựng. | [ ] |
-| 5. Entertainment Value | Câu chuyện giữ nhịp tốt suốt ~12 phút, thoại nhân vật làm sống hẳn cảnh hang đá, chia vàng, chum dầu. | Rà lại mở đầu `Cảnh 1` (`"Paris, đêm 27/5/1709"` vs `"Vừng ơi, mở ra. Nhưng câu chuyện này, không có bản gốc."`) để chốt hook mạnh nhất ngay giây đầu. | [ ] |
-| 6. Humor & Wit Opportunities | Có duyên ở `Cảnh 16, 19, 38, 50`; không có nội dung phản cảm. | Giữ tỷ lệ câu đùa vừa phải theo `Production-Standard §2.5` (~50% cảnh kết gợi hình/gợi ý); tránh đùa vào cảnh tang ma/chết chóc (`Cảnh 3` hoặc `Cảnh 40–41`). | [ ] |
-| 7. Setup, Payoff & Callback | Mở đầu hỏi ai kể đầu tiên (`Cảnh 6, 9`) → quay lại ở `Cảnh 77–80` (`Macdonald 1910`, `Varsy`, ghế trống). | Nếu giữ hook `"Vừng ơi, mở ra..."` ở cảnh 1 sẽ callback cực khít với `Cảnh 76` (`"chờ một mật khẩu không ai còn dùng nữa"`) và `Cảnh 80`. | [ ] |
-| 8. Performability | `108` dòng ngắn gọn, phân vai rõ ràng (`7` vai). | Kiểm phát âm `Antoine Galland`, `Hanna Diyab`, `Paul Lucas`, `Maronite`, `Aleppo`, `Ali Baba`, `Cassim`, `Morgiana`, `Mustapha`, `Duncan Macdonald`, `Bodleian/Oxford`, `Muhsin Mahdi`, `Jean Varsy`. | [ ] |
+| Narrative Connectivity | Làm rõ cửa khép, khâu đấu → đồng tiền → bí mật, hai lần đánh phấn, vị khách → nhận mặt; Cảnh 8–9 không lặp cùng kết luận. | Text reviewed | [ ] |
+| Natural Spoken Language | Khẩu ngữ gọn hơn, đại từ nhất quán, thuật ngữ giải nghĩa tại chỗ, nhịp theo đoạn. | Text reviewed; cần nghe | [ ] |
+| Narrator Personality | Người kể gần gũi, có quan điểm; dùng câu bình về chuyện đi làm, bảo mật, khẩu vị, gánh team; giữ độ chân thành khi kể nguồn và mất mát. | Text reviewed; cần nghe | [ ] |
+| Emotional Range | Bí ẩn → đùa có duyên → kỳ ảo → cà khịa nhẹ → nghiêm → đấu trí → hồi hộp → thở phào → lắng. Chủ động tắt chất đùa khi stakes lớn. | Cue trong 05b; cần thử | [ ] |
+| Entertainment Value | Nhìn thấy kết quả qua chi tiết: lưng lừa nặng, đấu đong, đổi mật khẩu, phố toàn dấu phấn, khách không muối. | Text reviewed | [ ] |
+| Humor & Wit | Running joke khóa/mật khẩu, kế toán, đổi skin, trùm cuối, chuyện bếp núc; lời bình tạo thêm nghĩa, không pha trò ở cái chết/nô lệ. | Text reviewed | [ ] |
+| Setup, Payoff & Callback | Gieo tiếng nói trong chum, trả sau; gieo hứa hẹn nguồn gốc, trả bằng nhan đề Morgiana và Diyab. | Text reviewed; source dossier mở | [ ] |
+| Performability | T001..T182 vẫn một tệp/ID, có cue theo beat, điểm ngắt ngoài tệp; tên riêng giữ Latin, chờ kiểm âm. | Chưa nghe | [ ] |
+
+---
+
+## 2d. Ghi chú Sản xuất, Nguồn đối chiếu & Publish Pack gợi ý (Rev 2.2)
+
+### A. Quy tắc an toàn nội dung & quyền sử dụng (Rev 2 §3)
+- Định vị người lớn bằng lối kể, bình luận và phân tích nguồn gốc; không dùng tạo hình Disney, clip meme, audio trend chưa rõ quyền hay sao chép chuyển thể hiện đại; graphic gag tự thiết kế.
+- Bạo lực diễn đạt gián tiếp, không đặc tả thi thể, dầu sôi, vết thương; không pha trò ở khoảnh khắc có người chết.
+- Thân phận Morgiana là nô lệ trong văn bản cổ, không mặc nhiên là chuẩn đạo đức hiện đại.
+- Tư liệu thật phải kiểm quyền từng ảnh/trang số hóa; AI tái hiện phải phân biệt rõ với tư liệu lịch sử; rà yêu cầu Altered Content khi đăng. Xác định nhãn đối tượng dựa trên toàn bộ nội dung/cách trình bày, lập bản ghi lý do riêng (`R-48`), không coi giọng trưởng thành là điều kiện đủ.
+
+### B. Bảng nguồn đối chiếu tạm (`E-01..E-05` — Chưa lưu cục bộ trong `Docs/Evidence/`)
+| ID | Nguồn trong Rev 2 §4 | Công dụng / giới hạn | Trạng thái kiểm chứng |
+| :--- | :--- | :--- | :--- |
+| `E-01` | Antoine Galland, *Les Mille et Une Nuits*, «Histoire d'Ali Baba et de quarante voleurs exterminés par une esclave», bản Le Normant 1806, tập 6, tr. 342–432 ([bản văn số](https://fr.wikisource.org/wiki/Les_Mille_et_Une_Nuits/Histoire_d%E2%80%99Ali_Baba)) | Xương sống cốt truyện, 10 con la, Baba Mustapha, dấu phấn, thương nhân dầu, trả tự do, không ăn muối, con trai kết hôn, trở lại hang sau 1 năm. Không gắn nhãn ảnh bản 1806 là bản in 1717. | Đã đối chiếu các đoạn liên quan trên bản số; chưa lưu Evidence |
+| `E-02` | Ulrich Marzolph, «The Man Who Made the Nights Immortal: The Tales of the Syrian Maronite Storyteller Ḥannā Diyāb», *Marvels & Tales* 32(1), 2018 ([PDF](https://wwwuser.gwdguser.de/~umarzol/files/115Marzolph_Diyab_Immortal.pdf)) | Ngày `27/5/1709`, tập `11.1`, tên ghi chép nhấn mạnh tài trí Murjāna, chưa có truyền bản Ả Rập sớm hơn được xác nhận. | Đã đối chiếu bảng/mục 12 (tr. 123); chưa đọc nhật ký gốc/lưu Evidence |
+| `E-03` | Duncan B. Macdonald, «Ali Baba and the Forty Thieves in Arabic from a Bodleian MS», *JRAS* 42(2), 1910 ([DOI](https://doi.org/10.1017/S0035869X00039575), [Cambridge](https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/ix-ali-baba-and-the-forty-thieves-in-arabic-from-a-bodleian-ms/E643039A9A2BBA4A6C3F1E64BE6CB4DA)) | Xác nhận công bố văn bản Ả Rập năm 1910; không coi là bằng chứng nguồn độc lập tiền Galland. | Đã kiểm thông tin xuất bản và extract Cambridge; chưa đọc toàn văn/lưu Evidence |
+| `E-04` | Daniel L. Newman, «Wandering Nights: Shahrazad’s Mutations» ([kho Durham](https://durham-repository.worktribe.com/OutputFile/1666290), [bản đọc thay thế](https://www.academia.edu/113788584/Wandering_Nights_Shahraz%C4%81d_s_Mutations)) | Đối chiếu tranh luận Jean Varsy và Muhsin Mahdi (không khẳng định mọi tranh luận đã ngã ngũ). | Đã kiểm đoạn về Varsy/Mahdi qua bản tìm được; chưa đọc toàn bộ/lưu Evidence |
+| `E-05` | Ruth B. Bottigheimer, «East Meets West: Hannā Diyāb and 'The Thousand and One Nights'», *Marvels & Tales* 28(2), 2014 ([trang tạp chí](https://digitalcommons.wayne.edu/marvels/vol28/iss2/5/)) | Bối cảnh giao thoa truyền thống kể chuyện. | Đã kiểm abstract; nguồn bối cảnh, không dùng làm chứng cứ chi tiết; chưa đọc toàn văn/lưu Evidence |
+
+- **Ghi chú fidelity (Rev 2 §4):** Theo Galland 1806, vật đựng dầu là vật chứa lớn bằng da, bản kể dùng `"chum"` theo hình dung phổ biến; `"cái đấu"` là cách gọi diễn ý dụng cụ đong lượng (mesure), không khẳng định hình dáng chính xác; nhật ký gốc chưa kiểm trực tiếp (ngày & nội dung ghi chép dựa vào `E-02`). E-04 cho thấy còn tranh luận về nguồn bản Varsy, nên chỉ quy nhận định cho Mahdi, không tuyên bố tranh luận đã kết thúc.
+
+### C. Publish Pack gợi ý — Audience-first (Chưa khóa, Rev 2 §5)
+- **Tiêu đề A (đề xuất chính):** `Ali Baba và bốn mươi tên cướp — Kể trọn truyện và khám phá nguồn gốc`
+- **Tiêu đề B (góc nhân vật):** `Ali Baba và bốn mươi tên cướp: Ai thực sự cứu Ali Baba?`
+- **Tiêu đề C (góc khám phá):** `Ali Baba và bốn mươi tên cướp: Câu chuyện bạn tưởng mình đã biết`
+- **Cấm dùng:** `"Ali Baba không có trong Nghìn lẻ một đêm"` hoặc `"không có bản gốc"`.
+- **Hướng Thumbnail:** Vách đá mở hé, Ali Baba ở vùng sáng, Morgiana và một chiếc chum bí ẩn ở vùng tối; chữ ngắn tùy chọn `"VỪNG ƠI, MỞ RA!"` hoặc không chữ; không trưng bạo lực.
+- **Mô tả nháp:** Ali Baba tìm được một kho vàng chỉ bằng vài tiếng thần chú. Nhưng điều gì xảy ra khi bốn mươi tên cướp lần ra bí mật của anh? Nghe trọn mạch truyện dân gian qua một bản kể Việt mới, gặp Morgiana và khám phá hành trình câu chuyện từ Hanna Diyab đến bộ Nghìn lẻ một đêm của Antoine Galland. Nguồn kiểm chứng sẽ ghi bên dưới.
+- **Tags định hướng:** Ali Baba, Ali Baba và bốn mươi tên cướp, Nghìn lẻ một đêm, Morgiana, Hanna Diyab, Antoine Galland, kể chuyện dân gian, lịch sử văn học.
 
 ---
 
 ## 3. Rà soát Tiêu chuẩn Cổng QG-5 (Evaluation Matrix)
 
 <!-- REQUIRED: SCRIPT_EVALUATION_CHECKLIST -->
-*Trạng thái hiện tại: `🟡 Draft` — mới chuyển nguyên văn `Script-80-canh-doi-thoai.md` `v9.1` sang định dạng Tầng 5 để owner review và xử lý lỗ hổng nguồn/trùng cảnh.*
+*Trạng thái: 🟡 Draft — text/content pass nội bộ Rev 2.2; đã chạy validator repo (`check_narration.py`, `strip_voice_tags.py --allow=""` trên §4, `0` `BANNED_TAGS` trên §4b, `check_docs.py`: `0` lỗi); QG-5 chưa PASS vì chưa đo đủ VO Rev 2.2/2.3 và chưa có Source Dossier / các tầng upstream.*
 
-- [ ] `[QG5-CRIT-1]` (`[RULE-05-PASS-LOG]`): Đã ghi lịch sử từ `Script-15min` đến `v9.1`; cần ghi lượt Pass C mới sau khi owner review xong bản này.
-- [ ] `[QG5-CRIT-2]` Chưa đo thời lượng giọng thật trên bản `v9.1` (bản cũ `v15` là `739 s` không áp dụng cho cảnh `3, 7, 8` đã sửa); chưa có Tầng 4 `04_STORY_ARCHITECTURE.md`.
-- [ ] `[QG5-CRIT-3]` (`[RULE-05-TAGGING]`, `[RULE-05-LEVEL-FREEZING]`): **Chưa đạt** — toàn bộ dữ kiện lịch sử (`Cảnh 1–5, 8, 78–79`) đang gắn `[CẦN NGUỒN / PB-L3]`, cần lập bảng nguồn riêng (`H-4`) và kiểm lại ngày `27/5/1709`.
-- [x] `[QG5-CRIT-4]` (`[RULE-05-NO-FABRICATION]`): Đã loại bỏ thoại bịa của người thật (`Galland`, `Diyab`) ở bản `v9.1` (`K2`, `PB-L11`); phần thoại nhân vật hư cấu trong truyện truyền miệng giữ đúng khung truyện cổ.
-- [ ] `[QG5-CRIT-5]` (`[RULE-05-PRONUNCIATION]`): Đã lập từ điển phát âm trong `05b §2`; chưa kiểm nghe từng tên riêng trên bộ giọng cuối.
-- [ ] `[QG5-CRIT-6]` Mở bài đang có độ vênh giữa `Pilot-Brief AX-1` (`"Vừng ơi, mở ra..."`) và `v9.1` (`"Paris, đêm 27/5/1709..."`); chờ owner chốt khi review script.
-- [x] `[QG5-CRIT-7]` (`[RULE-05-AI-DELIVERY]`): `108` dòng thoại `T001..T108` trong `05` khớp 1:1 với `05b §3b` và `§4` (`AA-22`), `0` thẻ nội bộ lọt vào văn bản TTS.
-- [ ] `[QG5-CRIT-8]` (`Step 0 Public Evidence & CTA Handoff`): Màn cuối `Production-Standard §8` và bảng nguồn mô tả video chưa lập vì còn thiếu bảng nguồn `PB-L3` (`H-4`).
-- [ ] `[QG5-CRIT-9]` (`[RULE-05-ORAL-SYNTAX]`, Pass C): Cần xử lý 4 cặp cảnh lặp thoại–kể (`63/64`, `69/70`, `72/74`, `73/75`) và kiểm nhịp câu đùa ở cảnh 3.
-- [ ] `[QG5-CRIT-10]` (`[RULE-05-AUDIENCE-ASSUMPTION-AUDIT]`): Đã ghi nhận đủ phát hiện ở `§2b`, gồm 4 mục `High` (`PB-L3` ngày `27/5/1709`, thiếu `02_SOURCE_DOSSIER.md`, lặp `63–75`, lệch `80` cảnh vs `72` ô hình).
-- [ ] `[QG5-CRIT-11]` (`Cold/Expressive Read` & `8` Chiều Nghệ thuật · `D-218`): Đã chạy đọc kiểm & lập bảng 8 chiều ở `§2c`; chờ owner duyệt sửa.
+- [x] `[QG5-CRIT-1]` Pass Log: ghi rõ Rev 2.2, các lượt sửa và giới hạn của kiểm tra.
+- [ ] `[QG5-CRIT-2]` Thời lượng chưa đo; chờ scratch VO và 04_STORY_ARCHITECTURE.md.
+- [ ] `[QG5-CRIT-3]` Đã gắn E-01..E-05, đối chiếu online phần liên quan; chưa lưu bằng chứng đầy đủ hoặc lập 02_SOURCE_DOSSIER.md.
+- [x] `[QG5-CRIT-4]` Không dựng thoại người thật; 6 câu thoại là tái sáng tác truyện dân gian, fidelity ghi rõ.
+- [ ] `[QG5-CRIT-5]` Từ điển phát âm cập nhật; chờ nghe take thật.
+- [x] `[QG5-CRIT-6]` Cold open và lời hứa kép có payoff Cảnh 7/9, không overclaim nguồn gốc.
+- [x] `[QG5-CRIT-7]` Đối chiếu chuẩn hóa đủ T001..T182: lời TTS §3b/§4 khớp content 05; không tag nguồn, cue hoặc markdown trong payload.
+- [ ] `[QG5-CRIT-8]` Đã có câu hỏi cuối và mô tả; chưa khóa nguồn hiển thị / credits.
+- [ ] `[QG5-CRIT-9]` Đã sửa khẩu ngữ, logic và narrator POV; đã chạy `check_narration.py` (`NR-5 PASS`, `6` mục `REVIEW` advisory); chờ nghe scratch VO Rev 2.2/2.3.
+- [ ] `[QG5-CRIT-10]` Audit tập trung §2b, chưa hoàn tất toàn bộ AA và các blocker.
+- [ ] `[QG5-CRIT-11]` Văn bản/diễn xuất theo beat đã review; chưa có bản nghe thử cho 8 chiều.
+
+**Handoff:** Text Rev 2.2 là bản đối chiếu hiện tại; 05b đồng bộ ID và lời. Không tái dùng audio bản cũ cho dòng đã thay lời/cue. Không khóa storyboard/render cho tới khi owner duyệt giọng, đo VO theo cảnh và xử lý bằng chứng/upstream.

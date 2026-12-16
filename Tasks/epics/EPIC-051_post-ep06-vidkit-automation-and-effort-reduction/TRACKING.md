@@ -1,0 +1,57 @@
+# EPIC-051 — Tracking
+
+- **Epic:** [README.md](README.md)
+- **Status:** 🔵 Planned (`A` và `D` ở trạng thái `Ready`)
+- **Target completion:** None — no fixed calendar deadline (Clarify §5.1)
+- **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
+
+---
+
+## 1. Schedule (Gantt)
+
+```mermaid
+gantt
+    title EPIC-051 - Post EP-06 Vidkit QA and Effort Reduction
+    dateFormat  YYYY-MM-DD
+    axisFormat  %d/%m
+    todayMarker stroke-width:2px,stroke:#d33,opacity:0.6
+
+    section Phases
+    EP-06 retrospective and D-234         :done,    s1, 2026-12-16, 1d
+
+    section Work
+    EPIC-051A Design vidkit BP-08 & 1fps  :active,  tA, 2026-12-16, 2d
+    EPIC-051D Prepublish & workflow close :active,  tD, 2026-12-16, 1d
+    EPIC-051B Implement BP-08 lint rules  :         tB, after tA, 2d
+    EPIC-051C Implement draft-fps & grid  :         tC, after tA, 2d
+    EPIC-051E Independent code review     :         tE, after tB, 1d
+    Epic exit milestone                   :milestone, m1, after tE, 0d
+```
+
+---
+
+## 2. Task matrix
+
+| Id | Task | Branch / PR | Risk | Status | Target / Merged |
+| :--- | :--- | :--- | :-: | :--- | :--- |
+| `EPIC-051A` | [Design vidkit `BP-08` lint, `--draft-fps 1` & `safezone`](incomplete/EPIC-051A_design-vidkit-bp08-draftfps-safezone.md) | `main` | 🟡 | 🔵 Planned (`Ready`) | — |
+| `EPIC-051D` | [Prepublish `PP-18` & 1-step close workflow](incomplete/EPIC-051D_streamline-handoff-prepublish-and-video-close.md) | `main` | 🟢 | 🔵 Planned (`Ready`) | — |
+| `EPIC-051B` | [Implement `BP-08` lint rules in `tools/vidkit`](incomplete/EPIC-051B_implement-vidkit-bp08-lint-rules.md) | `main` | 🟡 | 🔵 Planned (`Draft`) | — |
+| `EPIC-051C` | [Implement `--draft-fps 1` and `safezone` overlay](incomplete/EPIC-051C_implement-draft-fps-1-and-safezone-overlay.md) | `main` | 🟡 | 🔵 Planned (`Draft`) | — |
+| `EPIC-051E` | [Independent review of code & workflows](incomplete/EPIC-051E_independent-review-vidkit-and-handoff.md) | `main` | 🟢 | 🔵 Planned (`Draft`) | — |
+
+---
+
+## 3. Log
+
+| Date | Item | Event and outcome |
+| :--- | :--- | :--- |
+| 2026-12-16 | Scaffold | Epic created following `EP-06` post-mortem and [D-234](../../../Docs/Decisions/D-234_thumbnail-cover-ai-prompt-standards-and-ep06-system-epic.md). |
+
+---
+
+## 4. Blockers and dependencies
+
+| Blocker or dependency | Tasks affected | Resolution / owner | Status |
+| :--- | :--- | :--- | :--- |
+| Design lock in `EPIC-051A` | `EPIC-051B`, `EPIC-051C` | Complete `EPIC-051A` design spec & lock options | 🟡 Open |
