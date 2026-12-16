@@ -3,7 +3,8 @@
 - **Video:** Có cả kho vàng, nhưng quên mất mật khẩu (`ali-baba-forty-thieves-2026-trailer-cassim`).
 - **Ngách:** AMN-16_World-Tales-Retold-Vietnamese · Profile A: Short 9:16 — Narrative Trailer.
 - **Ngày sửa:** 2026-12-17.
-- **Rev 3 để duyệt hình và âm.** [MP4 có 14 AX mới và mix Rev 2](preview/rev3/Rev3-art-review-80s.mp4) · [32 trạng thái có tranh](preview/rev3/with-art/Rev3-states.jpg) · [Hồ sơ kiểm ảnh và âm](preview/rev3/Rev3-art-register.json).
+- **Dựng Rev 3 bằng VidKit.** [Timeline JSON](../../produce/VP-046_vi/timeline.json) · [Lệnh dựng Full HD](../../produce/VP-046_vi/README.md).
+- **MP4 đối chiếu trước khi dựng JSON.** [MP4 có 14 AX mới và mix Rev 2](preview/rev3/Rev3-art-review-80s.mp4) · [32 trạng thái có tranh](preview/rev3/with-art/Rev3-states.jpg) · [Hồ sơ kiểm ảnh và âm](preview/rev3/Rev3-art-register.json).
 - **Bản kiểm bố cục ban đầu.** [Animatic 9:16 tắt tiếng](preview/rev3/Rev3-geometry-80s.mp4) · [32 trạng thái](preview/rev3/Rev3-states.jpg) · [Cue hình](preview/rev3/Rev3-layout-cues.json) · [Bộ prompt cho tranh còn thiếu](Image-Prompts-Rev3-Sequential.md).
 - **Bản dựng gốc để đối chiếu:** [MP4 80,70 s](preview/ali-baba-full-22-lines.mp4) · [16 khung tổng quan](preview/comic-page-states-full.jpg) · [Đạo diễn âm thanh](06b_AUDIO_DESIGN.md).
 - **Phạm vi khóa:** T01–T22 theo [05_SCRIPT](05_SCRIPT.md) v3.0; giữ nguyên 22 WAV, 73,76 s tổng WAV, 6,94 s khoảng trống timeline/đuôi giữ, tổng 80,70 s. Không tăng tốc giọng, không cắt câu, không thêm lời bình mới. Owner đã chọn trailer 60–90 s dẫn về Long Ali Baba; 80,70 s là ngoại lệ cụ thể so với mốc 30–45 s ở [bảng rule](../../../../Workflow/Bang-Rule-AMN16-van-tat.md), không tự đổi rule chung.

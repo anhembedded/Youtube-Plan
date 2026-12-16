@@ -1,6 +1,6 @@
 # Số đo Hiệu quả Video (Video Performance Results)
 
-> Các số đo dưới đây thuộc bản Rev 2. [Rev 3](short/vi/06_VISUAL_STORYBOARD.md) là vòng sửa dàn trang đang chờ nghiệm thu.
+> Bản dựng mới nhất là [Rev 3 bằng VidKit](produce/VP-046_vi/README.md), chờ nghiệm thu. Mục 2.0 lưu số đo Rev 2 để đối chiếu.
 
 - **Video:** Có cả kho vàng, nhưng quên mất mật khẩu (`ali-baba-forty-thieves-2026`)
 - **Ngách:** `AMN-16_World-Tales-Retold-Vietnamese`
