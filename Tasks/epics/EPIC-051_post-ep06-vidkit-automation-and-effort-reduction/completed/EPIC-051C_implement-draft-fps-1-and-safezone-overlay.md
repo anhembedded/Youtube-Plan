@@ -44,8 +44,8 @@ Triển khai cơ chế dựng nhanh `1080p @ 1 fps` (`--draft-fps 1`) và ảnh/
 | CR-5 | Vùng an toàn đúng số | Test khẳng định `512/887` ở khung tham chiếu `1920` thành `288/499` điểm ảnh ở `1080x1920` và khung ra có điểm đỏ đúng trong dải | PRB-3 |
 
 ## 3. Acceptance criteria
-- [ ] 1. `--draft-fps N` ở `video-build`, `video-make`, `video-scene` dựng `1080p` ở `N` fps, `N > fps` là lỗi có `fix`, kết hợp với `preview`/`final` là lỗi; thời lượng, phụ đề và âm thanh khớp (`O3, C3`).
-- [ ] 2. `--safe-zone` vẽ dải đỏ theo `lint.safe_zone` trên bản nháp (hậu tố `_zones`, không phải bản giao), kèm `USAGE.md`, `use-vidkit`, `validate-production` và test xanh 100% (`O2, AC3`); phần `16:9` làm cơ chế, chờ số của Owner.
+- [x] 1. `--draft-fps N` ở `video-build`, `video-make`, `video-scene` dựng `1080p` ở `N` fps, `N > fps` là lỗi có `fix`, kết hợp với `preview`/`final` là lỗi; thời lượng, phụ đề và âm thanh khớp (`O3, C3`).
+- [x] 2. `--safe-zone` vẽ dải đỏ theo `lint.safe_zone` trên bản nháp (hậu tố `_zones`, không phải bản giao), kèm `USAGE.md`, `use-vidkit`, `validate-production` và test xanh 100% (`O2, AC3`); phần `16:9` làm cơ chế, chờ số của Owner.
 
 ## 4. Approach
 
@@ -80,10 +80,10 @@ Triển khai cơ chế dựng nhanh `1080p @ 1 fps` (`--draft-fps 1`) và ảnh/
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `run_tests.py --module project --module media`, `tests/integration/test_draft_fps.py` | PASS; `4` khung ở `1 fps`, âm `4 s` | Not done | Not done |
-| 1 | Đo `VP-041_en`: `30 fps` và `--draft-fps 1` | Pha khung + mã hóa `>= 10x`; lệch thời lượng `<= 0,5 s` | Not done | Not done |
-| 2 | `tests/integration/test_safe_zone.py` + contact sheet đã đọc | Điểm đỏ đúng trong dải | Not done | Not done |
-| 1, 2 | `python3 tools/vidkit/run_tests.py --full --jobs 4` và `check_docs.py` | Toàn bộ PASS; `0` findings | Not done | Not done |
+| 1 | `run_tests.py --module project --module media`, `tests/integration/test_draft_fps.py` | PASS; `4` khung ở `1 fps`, âm `4 s` | `tests/integration/test_draft_fps_safe_zone.py`, [thiết kế §4a](../../../../tools/vidkit/docs/DESIGN_BP08_DRAFT1FPS.md) | `PASS`: `run_tests.py --module project media qa` xanh; `tests/integration/test_draft_fps_safe_zone.py` (`10` test) xanh, `1 fps` đúng độ dài |
+| 1 | Đo `VP-041_en`: `30 fps` và `--draft-fps 1` | Pha khung + mã hóa `>= 10x`; lệch thời lượng `<= 0,5 s` | [thiết kế §4a](../../../../tools/vidkit/docs/DESIGN_BP08_DRAFT1FPS.md) | Vẽ khung + mã hóa `24,8x`, độ dài lệch `0,2 s` |
+| 2 | `tests/integration/test_safe_zone.py` + contact sheet đã đọc | Điểm đỏ đúng trong dải | `tools/vidkit/docs/evidence/EPIC-051C_safe-zone_VP-041_en.png` | `tests/integration/test_draft_fps_safe_zone.py` và contact sheet đã đọc (hai lần, tác nhân rà soát) |
+| 1, 2 | `python3 tools/vidkit/run_tests.py --full --jobs 4` và `check_docs.py` | Toàn bộ PASS; `0` findings | rà soát `EPIC-051E` | `--full --jobs 4` xanh (integration `143`, regression `70`; chạy lại bởi rà soát `EPIC-051E`), `check_docs.py` `0` findings |
 
 - **Independent review:** một tác nhân ngữ cảnh mới rà riêng task này, đọc cả contact sheet (D-070, §7 mục 3a), trước khi đóng; `EPIC-051E` rà tổng thể sau cùng.
 

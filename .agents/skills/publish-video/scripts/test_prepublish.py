@@ -21,6 +21,14 @@ def jpeg(path, w, h):
     Path(path).write_bytes(b'\xff\xd8' + app0 + sof + b'\xff\xd9')
 
 
+class TestDraftNames(unittest.TestCase):
+    def test_draft_and_zone_files_are_never_taken_for_a_cut(self):
+        for n in ('v_draft.mkv', 'v_draft1fps.mkv', 'v_draft_1fps.mkv', 'v_draft1fps_zones.mkv', 'v_zones.mkv', 'v_preview.mkv', 'v_SC-2_draft.mp4', 'v_draft_1fps_zones.mkv'):
+            self.assertTrue(pp.DRAFT_NAME.search(n), n)
+        for n in ('video.mkv', 'tanks-and-armored-vehicles-of-vietnam-war_short_en.mp4', 'video_draftsman.mkv'):
+            self.assertFalse(pp.DRAFT_NAME.search(n), n)
+
+
 class TestImageSize(unittest.TestCase):
     def test_png_and_jpeg_sizes_come_from_the_header_without_pillow(self):
         with tempfile.TemporaryDirectory() as t:
