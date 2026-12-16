@@ -29,6 +29,7 @@ class BuildDeliveryFiles(DeliveryFiles):
         self._srt: Path | None = None
         self._expected: list[SubtitleLine] | None = None
         self.track: SubtitleTrack | None = None
+        self._temp: Path | None = None
         self._pending: tuple = ()
 
     @property
@@ -72,23 +73,25 @@ class BuildDeliveryFiles(DeliveryFiles):
             raise VidkitError(f"cannot use --audio-only: {why}", file=str(record), fix="run a full build")
 
     def open(self) -> SubtitleTrack | None:
-        """Write the temporary subtitle file and return the track to mux (`None` without speech)."""
+        """Write the temporary subtitle file and return the track to mux (`None` when burned-in or without speech)."""
         if self.srt is None:
             return None
-        temp = self.srt.with_name(f".{self.srt.stem}.tmp.srt")
-        self._writer.write(self._pending[3], temp, keep_lines=True)
-        self.track = SubtitleTrack(temp, self.plan.language, self.plan.title, self.plan.track_default)
+        self._temp = self.srt.with_name(f".{self.srt.stem}.tmp.srt")
+        self._writer.write(self._pending[3], self._temp, keep_lines=True)
+        self.track = None if self.plan.burned else SubtitleTrack(self._temp, self.plan.language, self.plan.title, self.plan.track_default)
         return self.track
 
     def discard(self) -> None:
+        if self._temp is not None:
+            self._temp.unlink(missing_ok=True)
         if self.track is not None:
             self.track.path.unlink(missing_ok=True)
 
     def commit(self) -> SubtitleTrack | None:
         stale, record, fingerprint, _ = self._pending
         self.invalidate()                      # first: if anything below fails, no record vouches for a picture it does not describe
-        if self.track is not None:
-            os.replace(self.track.path, self.srt)
+        if self._temp is not None and self._temp.exists():
+            os.replace(self._temp, self.srt)
         for path in stale:
             path.unlink(missing_ok=True)
         self._record.write(record, fingerprint)

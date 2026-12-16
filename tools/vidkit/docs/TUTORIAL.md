@@ -67,7 +67,7 @@ Năm bước con in ra lần lượt: kiểm đầu vào, phụ đề (bước d
 - `$P/build/hello-object-2026.mkv`: video 20,9 giây, −14,0 LUFS (kit chuẩn hóa độ lớn theo `loudness` của gói).
 - `$P/build/sheets/`: tờ ghép từng giây để xem lướt cả video.
 - `$P/build-manifest.json`: mã băm của `timeline.json`, `project.json`, giọng và số đo của video.
-Dự án mẫu khổ dọc nên chữ được in lên hình, và `.mkv` có thêm một track phụ đề tắt sẵn cùng tệp `build/hello-object-2026_CC_youtube.srt`. Bảng kiểm có các hàng `PASS`, `INFO`, `REVIEW` (cần người xem) hoặc `FLAG` (ngoài ngưỡng, lệnh thoát 1); `DL-4`, `DL-5` và `VO-1` luôn là `REVIEW`. Thư mục `sounds` của mẫu không vào Git: tạo nó (để trống) nếu `video-check` báo thiếu.
+Dự án mẫu khổ dọc nên chữ được in lên hình; `.mkv` không nhúng track phụ đề (tránh lặp chữ khi phát trên trình phát), còn bản rời nằm tại `build/hello-object-2026_CC_youtube.srt`. Bảng kiểm có các hàng `PASS`, `INFO`, `REVIEW` (cần người xem) hoặc `FLAG` (ngoài ngưỡng, lệnh thoát 1); `DL-4`, `DL-5` và `VO-1` luôn là `REVIEW`. Thư mục `sounds` của mẫu không vào Git: tạo nó (để trống) nếu `video-check` báo thiếu.
 
 > **Mẹo dựng nháp nhanh khi chỉnh cắt:** truyền `--draft-scale 0.5` cho `video-build`, `video-make` hoặc `video-scene` để vẽ ở nửa khổ (`_draft.mkv`, không ghi `build-manifest.json`). Chỉ dựng đủ khổ (`--draft-scale 1.0`, mặc định) khi rà soát chi tiết cuối hoặc trước khi giao. Để chỉ kiểm khung hình, chữ và bố cục, dùng `--quality sample --draft-fps 1` (khổ đủ, mỗi giây một khung, `_draft1fps.mkv`, VK-179) và thêm `--safe-zone` để phủ đỏ các dải nền tảng che (`_zones`, hoặc `_draft1fps_zones` khi dùng cùng `--draft-fps`, VK-182); hai cờ này không cho thấy chuyển động, chuyển cảnh hay phụ đề theo từ.
 

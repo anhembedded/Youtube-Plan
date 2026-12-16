@@ -1,0 +1,234 @@
+{
+  "schema": 1,
+  "project": "VP-046",
+  "name": "ali-baba-forty-thieves-2026-trailer-cassim",
+  "lang": "vi",
+  "built_at": "2026-12-16T19:17:41Z",
+  "inputs": {
+    "script": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/produce/VP-046_vi/timeline.json",
+      "sha256_12": "74d5f7ffde53"
+    },
+    "project": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/produce/VP-046_vi/project.json",
+      "sha256_12": "3d5f71aa8385"
+    },
+    "asset:../../short/vi/images/VA-01_ket-trong-hang.jpg": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/images/VA-01_ket-trong-hang.jpg",
+      "sha256_12": "77f186d37c3e"
+    },
+    "asset:../../short/vi/images/VA-02_co-nho.jpg": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/images/VA-02_co-nho.jpg",
+      "sha256_12": "81c34e18deb3"
+    },
+    "asset:../../short/vi/images/VA-03_tro-lai-vach-da.jpg": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/images/VA-03_tro-lai-vach-da.jpg",
+      "sha256_12": "a4f4ff373b74"
+    },
+    "asset:../../short/vi/images/VA-04_goi-dung.jpg": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/images/VA-04_goi-dung.jpg",
+      "sha256_12": "9b58c2fed670"
+    },
+    "asset:../../short/vi/images/VA-05_cua-khep.jpg": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/images/VA-05_cua-khep.jpg",
+      "sha256_12": "63dde756b7b9"
+    },
+    "asset:../../short/vi/images/VA-06_bao-vang.jpg": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/images/VA-06_bao-vang.jpg",
+      "sha256_12": "ae3ed517c52c"
+    },
+    "asset:../../short/vi/images/VA-07_goi-sai.jpg": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/images/VA-07_goi-sai.jpg",
+      "sha256_12": "fa0bb0ddaede"
+    },
+    "asset:../../short/vi/images/VA-08_cho-cua.jpg": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/images/VA-08_cho-cua.jpg",
+      "sha256_12": "cc00aad2bf40"
+    },
+    "asset:../../short/vi/images/VA-09_thu-lai.jpg": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/images/VA-09_thu-lai.jpg",
+      "sha256_12": "9ec8aa873ddc"
+    },
+    "asset:../../short/vi/images/VA-10_nghe-vo.jpg": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/images/VA-10_nghe-vo.jpg",
+      "sha256_12": "4414d0982929"
+    },
+    "asset:../../short/vi/images/VA-11_bong-ngua.jpg": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/images/VA-11_bong-ngua.jpg",
+      "sha256_12": "33ae5ec88b43"
+    },
+    "asset:../../short/vi/images/VA-12_sau-cua.jpg": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/images/VA-12_sau-cua.jpg",
+      "sha256_12": "084b423f364c"
+    },
+    "asset:../../short/vi/images/VA-13_doan-la-keo-ruong.jpg": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/images/VA-13_doan-la-keo-ruong.jpg",
+      "sha256_12": "e8150fc284e3"
+    },
+    "asset:../../short/vi/images/VA-14_gom-bao-vang.jpg": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/images/VA-14_gom-bao-vang.jpg",
+      "sha256_12": "8fcdb19e039d"
+    },
+    "asset:../../short/vi/images/VA-15_vang-vo-dung.jpg": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/images/VA-15_vang-vo-dung.jpg",
+      "sha256_12": "dd97120c4190"
+    },
+    "asset:../../short/vi/images/VA-16_nguong-cua-nha.jpg": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/images/VA-16_nguong-cua-nha.jpg",
+      "sha256_12": "b56278de4591"
+    },
+    "asset:../../short/vi/voice/T01_narrator_b01.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/voice/T01_narrator_b01.wav",
+      "sha256_12": "e9304fba5b2a"
+    },
+    "asset:../../short/vi/voice/T02_narrator_b01.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/voice/T02_narrator_b01.wav",
+      "sha256_12": "11a619e8ac59"
+    },
+    "asset:../../short/vi/voice/T03_narrator_b01.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/voice/T03_narrator_b01.wav",
+      "sha256_12": "6dff0a6f750b"
+    },
+    "asset:../../short/vi/voice/T04_narrator_b02.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/voice/T04_narrator_b02.wav",
+      "sha256_12": "24d34e261203"
+    },
+    "asset:../../short/vi/voice/T05_narrator_b02.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/voice/T05_narrator_b02.wav",
+      "sha256_12": "ad3b2de26af7"
+    },
+    "asset:../../short/vi/voice/T06_narrator_b02.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/voice/T06_narrator_b02.wav",
+      "sha256_12": "70e1472d2f66"
+    },
+    "asset:../../short/vi/voice/T07_narrator_b03.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/voice/T07_narrator_b03.wav",
+      "sha256_12": "7f6a140da4f3"
+    },
+    "asset:../../short/vi/voice/T08_thoai_b03.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/voice/T08_thoai_b03.wav",
+      "sha256_12": "24a2581bb285"
+    },
+    "asset:../../short/vi/voice/T09_narrator_b03.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/voice/T09_narrator_b03.wav",
+      "sha256_12": "c39281e21ab6"
+    },
+    "asset:../../short/vi/voice/T10_narrator_b04.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/voice/T10_narrator_b04.wav",
+      "sha256_12": "526e3ca4cfcf"
+    },
+    "asset:../../short/vi/voice/T11_narrator_b04.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/voice/T11_narrator_b04.wav",
+      "sha256_12": "c830b72ccab6"
+    },
+    "asset:../../short/vi/voice/T12_thoai_b04.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/voice/T12_thoai_b04.wav",
+      "sha256_12": "74a547c4ca7e"
+    },
+    "asset:../../short/vi/voice/T13_narrator_b05.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/voice/T13_narrator_b05.wav",
+      "sha256_12": "9295b4a5d510"
+    },
+    "asset:../../short/vi/voice/T14_narrator_b05.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/voice/T14_narrator_b05.wav",
+      "sha256_12": "d332f20d6485"
+    },
+    "asset:../../short/vi/voice/T15_narrator_b05.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/voice/T15_narrator_b05.wav",
+      "sha256_12": "5c69d2534a6f"
+    },
+    "asset:../../short/vi/voice/T16_narrator_b05.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/voice/T16_narrator_b05.wav",
+      "sha256_12": "6778a0c6f7e0"
+    },
+    "asset:../../short/vi/voice/T17_narrator_b06.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/voice/T17_narrator_b06.wav",
+      "sha256_12": "638c7c3ec479"
+    },
+    "asset:../../short/vi/voice/T18_narrator_b06.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/voice/T18_narrator_b06.wav",
+      "sha256_12": "ac8b799abbc5"
+    },
+    "asset:../../short/vi/voice/T19_narrator_b06.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/voice/T19_narrator_b06.wav",
+      "sha256_12": "da65be29d67b"
+    },
+    "asset:../../short/vi/voice/T20_narrator_b06.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/voice/T20_narrator_b06.wav",
+      "sha256_12": "db9eda9f0e3f"
+    },
+    "asset:../../short/vi/voice/T21_narrator_b07.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/voice/T21_narrator_b07.wav",
+      "sha256_12": "d45c9da8ec0a"
+    },
+    "asset:../../short/vi/voice/T22_narrator_b07.wav": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/voice/T22_narrator_b07.wav",
+      "sha256_12": "477946234dd9"
+    },
+    "asset:../../../../../../Resources/Audio/SFX/SFX-47_footsteps-path.mp3": {
+      "file": "Docs/Resources/Audio/SFX/SFX-47_footsteps-path.mp3",
+      "sha256_12": "4bab986f4cc8"
+    },
+    "asset:../../../../../../Resources/Audio/SFX/SFX-41_storeroom-door.mp3": {
+      "file": "Docs/Resources/Audio/SFX/SFX-41_storeroom-door.mp3",
+      "sha256_12": "f82784b2587d"
+    },
+    "asset:../../../../../../Resources/Audio/SFX/SFX-35_hooves-bridge.mp3": {
+      "file": "Docs/Resources/Audio/SFX/SFX-35_hooves-bridge.mp3",
+      "sha256_12": "3ef597da2475"
+    },
+    "asset:../../../../../../Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3": {
+      "file": "Docs/Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3",
+      "sha256_12": "144fcd425185"
+    },
+    "asset:../../../../../../Resources/Audio/SFX/SFX-42_mountain-wind.mp3": {
+      "file": "Docs/Resources/Audio/SFX/SFX-42_mountain-wind.mp3",
+      "sha256_12": "5802c7a0954a"
+    },
+    "asset:../../short/vi/sounds/amb-house-night.mp3": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/sounds/amb-house-night.mp3",
+      "sha256_12": "7f30db1dec1f"
+    },
+    "asset:../../short/vi/sounds/bgm-nhac-goc.mp3": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/sounds/bgm-nhac-goc.mp3",
+      "sha256_12": "262eecb5e4f9"
+    },
+    "asset:../../short/vi/sounds/bgm-nohumor-58-80.mp3": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/sounds/bgm-nohumor-58-80.mp3",
+      "sha256_12": "32395a3a44e7"
+    },
+    "register": {
+      "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/05_SCRIPT.md",
+      "sha256_12": "fcf1bed3a292"
+    }
+  },
+  "output": {
+    "file_name": "ali-baba-forty-thieves-2026-trailer-cassim.mkv",
+    "kept_in_repo": false,
+    "size_bytes": 28797054,
+    "duration_s": 80.7,
+    "integrated_lufs": -14.5,
+    "true_peak_db": -1.1,
+    "sha256_12": "a33bde3a7e68",
+    "container": "matroska,webm",
+    "subtitle": {
+      "speech": true,
+      "burned": true,
+      "default": false,
+      "language": "vie",
+      "srt_file": "ali-baba-forty-thieves-2026-trailer-cassim_CC_youtube.srt",
+      "srt_sha256_12": "e03922b41617"
+    }
+  },
+  "checks": {
+    "flag": [],
+    "review": [
+      "AU-4",
+      "TX-2",
+      "DL-4",
+      "DL-5",
+      "VO-1"
+    ]
+  },
+  "sampler": "CvCubicSampler"
+}

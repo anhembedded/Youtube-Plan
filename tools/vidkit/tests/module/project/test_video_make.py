@@ -8,7 +8,7 @@ from unittest import mock
 
 from tests.fakes.doubles import FakeMeter
 from tests.module.project.test_video_project import make
-from vidkit.core import MediaFacts, SubtitleStreamFacts
+from vidkit.core import MediaFacts
 from vidkit.project import main
 from vidkit.qa import Levels, SubtitleLine
 
@@ -17,7 +17,7 @@ SRT = "1\n00:00:00,000 --> 00:00:01,000\nhi there\n"
 
 class FakeProbe:
     def facts(self, path):
-        return MediaFacts(90, 160, 10.0, 5.0, 1, 1, "matroska,webm", (SubtitleStreamFacts("subrip", "eng", False, False),))
+        return MediaFacts(90, 160, 10.0, 5.0, 1, 1, "matroska,webm", ())
 
 
 class FakeExtractor:

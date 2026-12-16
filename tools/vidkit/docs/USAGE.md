@@ -66,7 +66,7 @@ Mọi video công cụ tạo ra là `.mkv`. Định dạng suy từ `composition
 | Dự án | Chữ trên hình | Track trong `.mkv` | SRT giao trong `build/` |
 | :--- | :--- | :--- | :--- |
 | Ngang (Long) | Không in, kể cả khi cảnh có `"subtitles": true` | Một, bật sẵn | `<name><suffix>.srt` |
-| Dọc (Short) | In theo khóa cảnh `subtitles` | Một, tắt sẵn | `<name><suffix>_CC_youtube.srt` |
+| Dọc (Short) | In theo khóa cảnh `subtitles` | Không nhúng trong `.mkv` (chống hiện phụ đề đôi) | `<name><suffix>_CC_youtube.srt` |
 | `"delivery": {"speech": false}` | Không | Không | Không |
 
 Chỉ `lang` `en` và `vi` có mã track. Chữ phụ đề không được chứa `<`, `{\`, `\N`, `\n`, `\h`. `DL-4`, `DL-5` cần người mở bằng trình phát; `VO-1` (giọng so kịch bản) công cụ không kiểm.

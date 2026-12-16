@@ -78,10 +78,11 @@ class TestLayersByFormat(DeliveryCase):
 
 class TestDeliveryFiles(DeliveryCase):
     def test_the_subtitle_file_is_cut_to_the_video_and_named_by_format_and_suffix(self):
-        """VK-104: preview, draft and full builds; a long video's track is on, a short one's off."""
+        """VK-104: preview, draft and full builds; a long video embeds a default track, a short one writes the sidecar with 0 embedded tracks."""
         for suffix in ("", "_preview", "_draft"):
-            short, long_ = deliver(self.short, suffix), None
-            self.assertEqual((short.srt.name, short.track.default, short.expected[-1].end), (f"t{suffix}_CC_youtube.srt", False, 9.0))
+            short = deliver(self.short, suffix)
+            self.assertEqual((short.srt.name, short.track, short.expected[-1].end), (f"t{suffix}_CC_youtube.srt", None, 9.0))
+            self.assertTrue((self.short.output / f"t{suffix}_CC_youtube.srt").is_file())
             long_ = deliver(self.long, suffix)
             self.assertEqual((long_.srt.name, long_.track.default), (f"t{suffix}.srt", True))
             self.assertFalse((self.short.output / f"t{suffix}_CC_youtube.srt").exists())

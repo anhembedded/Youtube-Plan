@@ -101,11 +101,24 @@ class TestCommands(unittest.TestCase):
     def rows(self, doc):
         return {r["id"]: r["verdict"] for r in doc["rows"] if r["id"].startswith(("DL-", "VO-"))}
 
-    def test_a_short_video_is_delivered_and_reviewed_and_its_scene_clip_starts_at_zero(self):
-        """VK-104, VK-105: a preview of the short sample through `video-make`, then one scene alone."""
+    def test_a_short_video_has_no_embedded_subtitle_track_and_writes_youtube_sidecar(self):
+        """VK-104, VK-105: a burned-in short keeps 0 embedded tracks in MKV (video-make and video-scene) while keeping `_CC_youtube.srt`."""
+        _, doc = command("video-make", self.project, "--quality", "preview", "--repo", self.root, "--no-sheets")
+        self.assertEqual(self.rows(doc), {"DL-1": "PASS", "DL-2": "PASS", "DL-3": "INFO", "DL-4": "REVIEW", "DL-5": "REVIEW", "VO-1": "REVIEW"}, doc)
+        self.assertEqual(FfprobeProbe().facts(self.project / "build" / "hello-object-2026_preview.mkv").subtitles, ())
+        self.assertTrue((self.project / "build" / "hello-object-2026_preview_CC_youtube.srt").is_file())
+        code, doc = command("video-scene", self.project, "SC-2", "--quality", "preview", "--repo", self.root)
+        self.assertEqual(code, 0, doc)
+        clip = self.project / "build" / "scenes" / "hello-object-2026_SC-2_preview.mkv"
+        self.assertEqual(FfprobeProbe().facts(clip).subtitles, ())
+        self.assertFalse(list(clip.parent.glob("*.srt")))
+
+    def test_a_long_video_is_delivered_and_reviewed_and_its_scene_clip_starts_at_zero(self):
+        """VK-104, VK-105: a preview of a long video through `video-make` embeds its track, then one scene alone."""
+        self.make_long()
         _, doc = command("video-make", self.project, "--quality", "preview", "--repo", self.root, "--no-sheets")
         self.assertEqual(self.rows(doc), {"DL-1": "PASS", "DL-2": "PASS", "DL-3": "PASS", "DL-4": "REVIEW", "DL-5": "REVIEW", "VO-1": "REVIEW"}, doc)
-        self.assertTrue((self.project / "build" / "hello-object-2026_preview_CC_youtube.srt").is_file())
+        self.assertTrue((self.project / "build" / "hello-object-2026_preview.srt").is_file())
         code, doc = command("video-scene", self.project, "SC-2", "--quality", "preview", "--repo", self.root)
         self.assertEqual(code, 0, doc)
         clip = self.project / "build" / "scenes" / "hello-object-2026_SC-2_preview.mkv"

@@ -167,7 +167,7 @@ sequenceDiagram
 | `DeliveryFiles` | `BuildDeliveryFiles` | Một đối tượng cho một bản dựng: `prepare`, `check_audio_only`, `open`, `commit`, `discard`; SRT chỉ được đặt tên chính thức sau khi video xong; hồ sơ giao bị xóa trước khi video cũ bị ghi đè và ghi lại sau cùng |
 | `ReviewTargetResolver` | `ProjectReviewTargetResolver` | `video-review --project`: tìm kế hoạch và SRT giao theo hậu tố tên tệp |
 
-`ProjectSceneBuilder` tắt lớp phụ đề khi `plan.burned` là sai, nên `video-build`, `video-scene`, `video-frame`, `video-storyboard` và `bench` cho cùng khung hình; `subtitle_setup` đưa kiểu chữ từng cảnh vào dấu vân tay. Test: `tests/module/project/test_delivery_outputs.py`, `test_review_target.py`, `tests/integration/test_mkv_delivery.py`.
+`ProjectSceneBuilder` tắt lớp phụ đề khi `plan.burned` là sai, nên `video-build`, `video-scene`, `video-frame`, `video-storyboard` và `bench` cho cùng khung hình; `subtitle_setup` đưa kiểu chữ từng cảnh vào dấu vân tay. Từ bản sửa 2026-12-17 (D-185 tu chỉnh), khi `plan.burned` là đúng (Short burn-in), `BuildDeliveryFiles.open()` và `VideoSceneCommand._track_of` vẫn xuất tệp rời `<name><suffix>_CC_youtube.srt` nhưng trả `None` để không nhúng track SubRip vào `.mkv` (tránh trình phát Windows Media Player tự bật thêm lớp phụ đề chồng lên chữ burn-in). Test: `tests/module/project/test_delivery_outputs.py`, `test_review_target.py`, `tests/integration/test_mkv_delivery.py`.
 
 ### Mốc lời không tìm thấy (VK-151)
 

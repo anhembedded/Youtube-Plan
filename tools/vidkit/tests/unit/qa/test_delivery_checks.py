@@ -5,6 +5,7 @@ from vidkit.core import DeliveryPlan, MediaFacts, SubtitleStreamFacts, VidkitErr
 from vidkit.qa import DeliveryChecks, SubtitleExtractor, SubtitleLine
 
 LONG = DeliveryPlan(True, False, True, "eng", "English")
+SHORT = DeliveryPlan(True, True, False, "vie", "Ti\u1ebfng Vi\u1ec7t")
 SILENT = DeliveryPlan(False, False, False, "", "")
 WORDS = [SubtitleLine(0.0, 1.0, ("a", "b"))]
 GOOD = SubtitleStreamFacts("subrip", "eng", True, False)
@@ -56,3 +57,8 @@ class TestDeliveryChecks(unittest.TestCase):
     def test_without_a_plan_only_the_container_is_checked(self):
         """VK-105"""
         self.assertEqual(list(verdicts(None, facts(GOOD))), ["DL-1"])
+
+    def test_a_burned_short_forbids_an_embedded_track_and_skips_track_extraction(self):
+        """VK-105: burned-in shorts embed 0 subtitle streams so players cannot render double captions."""
+        self.assertEqual(verdicts(SHORT, facts()), {"DL-1": "PASS", "DL-2": "PASS", "DL-3": "INFO", "DL-4": "REVIEW", "DL-5": "REVIEW", "VO-1": "REVIEW"})
+        self.assertEqual(verdicts(SHORT, facts(SubtitleStreamFacts("subrip", "vie", False, False)))["DL-2"], "FLAG")

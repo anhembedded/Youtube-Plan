@@ -102,8 +102,8 @@ class StandardSceneCommand(SceneCommand):
         self._preparer = motion_preparer or SequentialMotionPreparer(reporter, MonotonicStopwatch())
 
     def _track_of(self, plan: DeliveryPlan, cues: list, temp: Path) -> SubtitleTrack | None:
-        """The track of one clip, written to `temp`; none when it has no cue."""
-        if not cues:
+        """The track of one clip, written to `temp`; none when it has no cue or words are burned in."""
+        if not cues or plan.burned:
             return None
         self._srt_writer.write(cues, temp, keep_lines=True)
         return SubtitleTrack(temp, plan.language, plan.title, plan.track_default)

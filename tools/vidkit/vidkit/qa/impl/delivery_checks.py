@@ -42,17 +42,21 @@ class DeliveryChecks(DeliveryChecker):
             out.append(_verdict("DL-2", "No speech: no subtitle track", f"N/A - no speech, tracks={len(facts.subtitles)}", not facts.subtitles))
             return out + [CheckRow(i, c, "N/A - no speech", "INFO") for i, c in (("DL-3", "Track text and times"), *PEOPLE)]
         out.append(self._track(facts, plan))
-        out.append(self._words(path, facts, expected))
+        out.append(self._words(path, facts, plan, expected))
         return out + [CheckRow(i, c, "needs a person", "REVIEW") for i, c in PEOPLE]
 
     @staticmethod
     def _track(facts: MediaFacts, plan: DeliveryPlan) -> CheckRow:
-        check = f"One SubRip track, language {plan.language}, default={int(plan.track_default)}, forced=0"
         found = "; ".join(f"{s.codec} {s.language} default={int(s.default)} forced={int(s.forced)}" for s in facts.subtitles) or "no track"
+        if plan.burned:
+            return _verdict("DL-2", "Burned-in short: no embedded subtitle track", found, not facts.subtitles)
+        check = f"One SubRip track, language {plan.language}, default={int(plan.track_default)}, forced=0"
         ok = len(facts.subtitles) == 1 and (s := facts.subtitles[0]).codec in ("subrip", "srt") and s.language == plan.language and s.default == plan.track_default and not s.forced
         return _verdict("DL-2", check, found, bool(ok))
 
-    def _words(self, path: Path, facts: MediaFacts, expected: Sequence[SubtitleLine] | None) -> CheckRow:
+    def _words(self, path: Path, facts: MediaFacts, plan: DeliveryPlan, expected: Sequence[SubtitleLine] | None) -> CheckRow:
+        if plan.burned:
+            return CheckRow("DL-3", "Track text and times", "N/A - burned-in short (_CC_youtube.srt sidecar)", "INFO")
         check = "The track holds the cues of the delivery SRT (times in ms and words)"
         if expected is None:
             return CheckRow("DL-3", check, "no delivery SRT given", "REVIEW")

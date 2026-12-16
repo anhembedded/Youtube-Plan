@@ -167,4 +167,4 @@ classDiagram
 
 ## 14. Hàng giao video (VK-105, [D-186](../../../../Docs/Decisions/D-186_vidkit-mkv-subtitle-delivery-design.md))
 
-`DeliveryChecker` / `DeliveryChecks(extractor)`: `DL-1` container, `DL-2` track, `DL-3` track trùng SRT giao; `DL-4`, `DL-5`, `VO-1` luôn cần người (`REVIEW`), không lời thì `INFO`. `video-build` chạy `DL-1` đến `DL-3` và thoát 1 khi `FLAG`. `DL-3` không chứng minh giọng đọc đúng.
+`DeliveryChecker` / `DeliveryChecks(extractor)`: `DL-1` container, `DL-2` track (Long có 1 SubRip track `default=1`; Short burn-in bắt buộc **0** track nhúng trong `.mkv` để tránh chữ đôi, có track nhúng sẽ `FLAG`), `DL-3` track trùng SRT giao (Long kiểm khớp; Short burn-in trả `INFO` trỏ `_CC_youtube.srt`); `DL-4`, `DL-5`, `VO-1` luôn cần người (`REVIEW`), không lời thì `INFO`. `video-build` chạy `DL-1` đến `DL-3` và thoát 1 khi `FLAG`. `DL-3` không chứng minh giọng đọc đúng.
