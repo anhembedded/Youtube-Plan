@@ -1,9 +1,9 @@
 # EPIC-051A — Thiết kế đặc tả cho `vidkit` lint `BP-08`, cờ `--draft-fps 1` và lưới `safezone`
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-16)
 **Task type:** Design
 **Reasoning demand:** High — requires aligning new lint heuristics and 1-fps draft rendering with existing `vidkit` contracts, render adapters, and frame layout checks without breaking legacy scenes
-**Readiness:** Ready — grounded in `EP-06` defect logs (`VD-13..VD-15`) and [D-234](../../../../Docs/Decisions/D-234_thumbnail-cover-ai-prompt-standards-and-ep06-system-epic.md)
+**Readiness:** Ready
 **Source:** Owner post-EP-06 directive, 2026-12-16 (*"còn lại thì pull, sau đó lập epic cho tui, sau đó push và merge"*)
 **Risk:** 🟡 — poorly calibrated lint thresholds could trigger false flags on intentional editorial holds
 **Size:** M — one design spec in `tools/vidkit/docs/` plus unlocking `EPIC-051B` and `EPIC-051C` contracts
@@ -46,8 +46,8 @@ Trong quá trình dựng `EP-06` (`VP-041_en` Short và `VP-042_en` Long), nhi�
 | CR-2 | Tốc độ và độ nét chế độ kiểm khung `1 fps` | Thiết kế `--draft-fps 1` giữ độ phân giải `1080p` (`1920×1080` hoặc `1080×1920`), giảm số khung dựng `30x` so với `30 fps`, cùng tùy chọn vẽ khung `safezone` gỡ lỗi | PRB-3 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Hoàn tất tài liệu thiết kế kiến trúc trong `tools/vidkit/docs/` (hoặc quyết định `D-nnn` nếu cần đổi hợp đồng CLI) phân tích rõ điểm nối code cho `BP-08` lint, `--draft-fps 1` và `safezone` overlay (`O2, O3, AC3, C3`).
-- [ ] 2. Cập nhật và mở khóa `EPIC-051B` và `EPIC-051C` đủ các mục `DoR-1..DoR-7` ở trạng thái `Ready` với danh sách test cụ thể (`AC3, AC5`).
+- [x] 1. Hoàn tất tài liệu thiết kế kiến trúc trong `tools/vidkit/docs/` (hoặc quyết định `D-nnn` nếu cần đổi hợp đồng CLI) phân tích rõ điểm nối code cho `BP-08` lint, `--draft-fps 1` và `safezone` overlay (`O2, O3, AC3, C3`).
+- [x] 2. Cập nhật và mở khóa `EPIC-051B` và `EPIC-051C` đủ các mục `DoR-1..DoR-7` ở trạng thái `Ready` với danh sách test cụ thể (`AC3, AC5`).
 
 ## 4. Approach
 
@@ -76,10 +76,12 @@ Trong quá trình dựng `EP-06` (`VP-041_en` Short và `VP-042_en` Long), nhi�
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `python .github/scripts/check_docs.py` | Tài liệu thiết kế không lỗi liên kết, ID hoặc cấu trúc (`exit 0`) | Not done | Not done |
-| 2 | `python .github/scripts/check_docs.py` | `EPIC-051B` và `EPIC-051C` đạt kiểm định `DoR-1..DoR-7` | Not done | Not done |
+| 1 | `python .github/scripts/check_docs.py` | Tài liệu thiết kế không lỗi liên kết, ID hoặc cấu trúc (`exit 0`) | `check_docs.py` OK; [DESIGN_BP08_DRAFT1FPS.md](../../../../tools/vidkit/docs/DESIGN_BP08_DRAFT1FPS.md) v0.3 | Đạt |
+| 2 | `python .github/scripts/check_docs.py` | `EPIC-051B` và `EPIC-051C` đạt kiểm định `DoR-1..DoR-7` | `EPIC-051B/C` đã `Ready`, đủ §1.3–4.3 và §6; `check_docs.py` OK | Đạt |
 
-- **Independent review:** Chuyển ngữ cảnh độc lập rà thiết kế trước khi chuyển `EPIC-051B`/`C` sang thi công (`D-070`).
+- **Independent review:** Completed — hai vòng, tác nhân ngữ cảnh mới (D-070): vòng 1 *PASS WITH FIXES* (`3` chặn), vòng 2 *PASS WITH FIXES* (`1` chặn: số vùng an toàn sai đơn vị); mọi mục đã sửa ở v0.3, nhật ký ở §10 của thiết kế. Độc lập về ngữ cảnh, không độc lập về mô hình.
 
 ## Notes (written when done)
-Not done.
+- Thiết kế v0.3 ở `tools/vidkit/docs/DESIGN_BP08_DRAFT1FPS.md`; chọn `OPT-A`; mọi luật mới mặc định `warning`; **không đổi** `bed_below_db`/`bed_default_db` (sẽ làm hỏng mọi bản dựng `AMN-13`).
+- Phát hiện cho Owner: (1) `VK-180`, `VK-181` đã bị `EPIC-050C/B` (Done) giữ nhưng `SPEC.md` và mã trên `main` không có hàng/lớp nào, nên vùng an toàn dùng `VK-182`; (2) diễn giải "`15%`" của `BP-08` là giới hạn `7,0 s`, không phải tỉ lệ; (3) `D-234` không cho số `16:9`, nên số góc nhãn thời lượng chưa có (Unknown — hỏi Owner); (4) `DATA_ALLOWLIST` cần Owner duyệt khi `EPIC-051B` thêm dataclass.
+- Đã thêm 5 hàng thuật ngữ vào Vocabulary §4.

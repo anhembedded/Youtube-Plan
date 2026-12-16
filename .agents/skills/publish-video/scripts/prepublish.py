@@ -8,7 +8,7 @@ is looked for in <video>/produce/*/build/ by the name of the variant (e.g. `long
 Prints a Markdown table of PASS/FLAG/REVIEW rows. It checks what a script can check (version lock, unfilled
 placeholders, lengths, links, state drift, facts comment); wording, policy and fit stay with a person (references/checklist.md).
 """
-import argparse, glob, hashlib, json, os, re, subprocess
+import argparse, glob, hashlib, json, os, re, struct, subprocess
 import sys
 if hasattr(sys.stdout, 'reconfigure'): sys.stdout.reconfigure(encoding='utf-8')   # the Vietnamese status line stopped the script on Windows (cp1252) when its output was redirected
 
@@ -17,6 +17,75 @@ def sha12(p):
     with open(p, 'rb') as f:
         for ch in iter(lambda: f.read(1 << 20), b''): h.update(ch)
     return h.hexdigest()[:12]
+
+THUMB_MIN = (1280, 720); COVER_MIN = (1080, 1920); THUMB_MAX_MIB = 2          # D-234; the 2 MiB cap comes from the EPIC-051D contract and is not yet checked against the YouTube Help page (no SRC row)
+
+def image_size(path):
+    """(width, height) of a JPEG or PNG read from its header with the standard library only (no Pillow needed), or None when the file is neither."""
+    with open(path, 'rb') as f: head = f.read(32)
+    if head[:8] == b'\x89PNG\r\n\x1a\n' and head[12:16] == b'IHDR': return struct.unpack('>II', head[16:24])
+    if head[:2] != b'\xff\xd8': return None
+    with open(path, 'rb') as f:
+        f.read(2)
+        while True:
+            b = f.read(1)
+            while b and b != b'\xff': b = f.read(1)
+            while b == b'\xff': b = f.read(1)
+            if not b: return None
+            if b in b'\xc0\xc1\xc2\xc3\xc5\xc6\xc7\xc9\xca\xcb\xcd\xce\xcf':
+                data = f.read(7); return (struct.unpack('>H', data[5:7])[0], struct.unpack('>H', data[3:5])[0]) if len(data) == 7 else None
+            if b in b'\x01\xd0\xd1\xd2\xd3\xd4\xd5\xd6\xd7\xd8': continue
+            size = f.read(2)
+            if len(size) < 2: return None
+            f.seek(struct.unpack('>H', size)[0] - 2, 1)
+
+def cover_check(path, minimum, ratio, size_cap_mib=None):
+    """None when the image meets `minimum` pixels, the `ratio` (width / height, 1 % tolerance) and the size cap; else a short reason. 'unreadable' when the header is not JPEG or PNG."""
+    wh = image_size(path)
+    if wh is None: return 'unreadable %s' % os.path.basename(path)
+    w, h = wh; bad = []
+    if not w or not h: return 'unreadable %s' % os.path.basename(path)
+    if w < minimum[0] or h < minimum[1]: bad.append('%dx%d < %dx%d' % (w, h, minimum[0], minimum[1]))
+    if abs(w / h - ratio) > ratio * 0.01: bad.append('ratio %.3f != %.3f' % (w / h, ratio))
+    mib = os.path.getsize(path) / 2**20
+    if size_cap_mib is not None and mib > size_cap_mib: bad.append('%.2f MiB > %g MiB' % (mib, size_cap_mib))
+    return '%s: %s' % (os.path.basename(path), ', '.join(bad)) if bad else None
+
+def portrait(produce_dir):
+    """True / False from `project.json` of a produce/VP-nnn folder (height > width); None when it cannot be told."""
+    try:
+        with open(os.path.join(produce_dir, 'project.json'), encoding='utf-8') as f: c = json.load(f)['composition']
+        return c['height'] > c['width']
+    except (OSError, ValueError, KeyError, TypeError): return None
+
+def produce_dirs(root, lang, fmt):
+    """The produce/VP-nnn folders of a variant: those of its language, narrowed to the shape of its format (short = portrait, long = landscape) when project.json says so; folders of unknown shape stay."""
+    found = sorted(d for d in glob.glob(os.path.join(root, 'produce', '*_%s' % lang)) if os.path.isdir(d)) or sorted(d for d in glob.glob(os.path.join(root, 'produce', '*')) if os.path.isdir(d) and not re.search(r'_[a-z]{2}$', os.path.basename(d)))    # a folder of another language is never a fallback
+    want = {'short': True, 'long': False}.get(fmt)
+    return [d for d in found if portrait(d) in (want, None)] if want is not None else found     # a folder known to have the other shape is left out, even when nothing else is left
+
+def worktree_roots(root):
+    """Other checkouts of this repository (D-173: `git worktree list`, plus the sibling folders `../<repo>-*`), each as the folder that holds the same video path as `root`. The checkout of `root` itself is left out."""
+    try:
+        top = subprocess.run(['git', 'rev-parse', '--show-toplevel'], capture_output=True, text=True, cwd=root)
+        if top.returncode != 0: return []
+        top = os.path.normpath(top.stdout.strip()); rel = os.path.relpath(root, top)
+        listed = subprocess.run(['git', 'worktree', 'list', '--porcelain'], capture_output=True, text=True, cwd=root).stdout
+    except OSError: return []                                       # no git on this machine: the manifest alone still answers
+    trees = [os.path.normpath(l[9:].strip()) for l in listed.splitlines() if l.startswith('worktree ')]
+    trees += [os.path.normpath(x) for x in glob.glob(os.path.join(os.path.dirname(top), os.path.basename(top) + '-*'))]
+    out = []
+    for t in trees:
+        c = os.path.join(t, rel)
+        if os.path.normcase(t) != os.path.normcase(top) and os.path.isdir(c) and c not in out: out.append(c)
+    return out
+
+def sibling_cut(root, produce_name, cutname, sha):
+    """The built cut in `build/` of another worktree (D-173), only when its sha256 (12 hex) is the one the manifest recorded; else None."""
+    for r in worktree_roots(root):
+        p = os.path.join(r, 'produce', produce_name, 'build', cutname)
+        if os.path.isfile(p) and sha12(p) == sha: return p
+    return None
 
 def blocks(text):
     """(heading, content) of every fenced code block, with the nearest heading above it."""
@@ -44,7 +113,7 @@ def main():
     if variant and not cuts:
         lang = parts[-1]
         fmt_sub = parts[-2] if len(parts) >= 2 else ''
-        cand = videos(root, 'produce', '*_%s' % lang, 'build') or videos(root, 'produce', '*', 'build')
+        cand = [f for pd in produce_dirs(root, lang, fmt_sub) for f in videos(pd, 'build')]    # the folders of this language and of the shape of this format: a short and a long of one video hold the same file name
         if fmt_sub == 'short':
             cand = [c for c in cand if '_short_' in c or '_short.' in c] or cand
         elif fmt_sub == 'long':
@@ -53,7 +122,7 @@ def main():
     cut = a.cut or (cuts[-1] if cuts else None)
     if variant:
         fmt_sub = parts[-2] if len(parts) >= 2 else ''
-        mf_cand = sorted(glob.glob(os.path.join(root, 'produce', '*_%s' % parts[-1], 'build-manifest*.json')) or glob.glob(os.path.join(root, 'produce', '*', 'build-manifest*.json')))
+        mf_cand = sorted(m for pd in produce_dirs(root, parts[-1], fmt_sub) for m in glob.glob(os.path.join(pd, 'build-manifest*.json')))     # no manifest of this language and shape: no cut found, never the manifest of another video shape
         if fmt_sub == 'short':
             mf_cand = [m for m in mf_cand if '_short_' in m] or mf_cand
         elif fmt_sub == 'long':
@@ -69,14 +138,20 @@ def main():
         man = json.load(open(mfs[0], encoding='utf-8')); o = man['output']
         sh = o['sha256_12']; size = o['size_bytes'] / 2**20; c2 = o.get('c2pa_count', 0); cutname = o['file_name']; src = 'from %s (D-056, built locally)' % os.path.basename(mfs[0])
         cut = os.path.join(root, 'produce', os.path.basename(os.path.dirname(mfs[0])), 'build', cutname) if variant else os.path.join(d, 'final', cutname)
+        if variant and not os.path.exists(cut):         # D-173: the cut is built in the worktree of the niche, not on main; use it only if it is the very file the manifest describes
+            alt = sibling_cut(root, os.path.basename(os.path.dirname(mfs[0])), cutname, sh)
+            if alt: cut = alt; c2 = open(alt, 'rb').read().count(b'c2pa'); src += '; file found in worktree %s (sha256 matches)' % os.path.dirname(os.path.dirname(os.path.dirname(alt)))
+    elif variant:   # EPIC-051D: no cut and no manifest of this language and shape: the pack rows still run; the cut rows ask a person
+        sh, size, c2, cutname, src, cut = '', 0.0, None, '', 'none', None
     else:
         print('No cut found in %s/final and no build-manifest*.json' % d); return
     ignored = True if mfs else (subprocess.run(['git', 'check-ignore', '-q', os.path.abspath(cut)], capture_output=True, cwd=os.path.dirname(os.path.abspath(cut)) if os.path.isdir(os.path.dirname(os.path.abspath(cut))) else None).returncode == 0 if cut and os.path.exists(cut) else False)
-    if size > 50 and ignored: row('PP-1', 'Cut file, size <= 50 MiB (D-028) or kept outside the repository (D-056)', '%s, %.1f MiB, sha256 %s, in an ignored build/ folder (%s): not in the repository, so the limit does not apply' % (cutname, size, sh, src), True)
+    if not sh: row('PP-1', 'Cut file, size <= 50 MiB (D-028, D-056)', 'no cut in build/ or final/ and no build-manifest*.json of this language and shape in produce/ (a manifest of another language or of the other format is never used)', False, 'REVIEW')
+    elif size > 50 and ignored: row('PP-1', 'Cut file, size <= 50 MiB (D-028) or kept outside the repository (D-056)', '%s, %.1f MiB, sha256 %s, in an ignored build/ folder (%s): not in the repository, so the limit does not apply' % (cutname, size, sh, src), True)
     else: row('PP-1', 'Cut file, size <= 50 MiB (D-028, D-056)', '%s, %.1f MiB, sha256 %s, %s' % (cutname, size, sh, src), size <= 50)
-    row('PP-2', 'No C2PA signature (CH-9)', str(c2), c2 == 0)
+    if sh: row('PP-2', 'No C2PA signature (CH-9)', str(c2), c2 == 0)
     res = os.path.join(root, 'Results.md'); rt = open(res, encoding='utf-8').read() if os.path.exists(res) else ''
-    row('PP-3', 'Version lock: Results.md logs a review of exactly this file (sha256)', 'found' if sh in rt else 'not found', sh in rt)
+    row('PP-3', 'Version lock: Results.md logs a review of exactly this file (sha256)', 'found' if sh and sh in rt else 'not found', bool(sh) and sh in rt)
     srts = glob.glob(os.path.join(d, 'clips', '*.srt')) + (glob.glob(glob.escape(os.path.splitext(cut)[0]) + '*.srt') if cut else [])
     manifest_srt = (o.get('subtitle', {}).get('srt_file') if isinstance(o, dict) and isinstance(o.get('subtitle'), dict) else None)
     srt_names = [os.path.basename(s) for s in srts] + ([os.path.basename(manifest_srt)] if manifest_srt and not srts else [])
@@ -106,7 +181,7 @@ def main():
             has_tr = ('Image:' in desc and 'Script:' in desc and ('Narration:' in desc or 'AI voice' in desc))
             row('PP-9', 'YouTube description has a transparency/archival disclosure block (D-033)', 'yes' if has_tr else 'missing disclosure lines', has_tr)
         linked = re.findall(r'\]\((final/[^)]+\.(?:mkv|mp4))\)', t)
-        wrong = [l for l in linked if os.path.basename(l) != os.path.basename(cut)]
+        wrong = [l for l in linked if cut is None or os.path.basename(l) != os.path.basename(cut)]
         row('PP-10', 'Every final/ video link in the Pack points to the cut', 'links: %s' % (sorted(set(os.path.basename(l) for l in linked)) or 'none'), not wrong)
         st = re.search(r'\| Trạng thái đăng \| (.*?) \|', t)
         row('PP-11', 'Status of posting in the Pack (state drift: must match what the owner reported)', (st.group(1)[:90] if st else 'no line'), False, 'REVIEW')
@@ -138,6 +213,15 @@ def main():
         thumb_ok = len(ps_thumbs) >= 3 and len(pub_thumbs) >= 3 and set(ps_thumbs) >= set(pub_thumbs) and has_16x9
         row('PP-14', 'Three YouTube 16:9 thumbnail variants produced in photo-set & publish (+ thumbnail_16x9.jpg) (PM-16)',
             'photo-set=%d, publish=%d, 16x9=%s (%s)' % (len(ps_thumbs), len(pub_thumbs), has_16x9, ', '.join(pub_thumbs) or 'none'), thumb_ok)
+    # PP-18: pixel size of the cover images (D-234): 16:9 thumbnails >= 1280x720 and <= 2 MiB, 9:16 covers >= 1080x1920
+    imgs = lambda *pats: sorted({os.path.basename(x): x for folder in (ps, pdir) for pat in pats for x in glob.glob(os.path.join(folder, pat))}.values(), key=lambda x: os.path.basename(x))
+    fmt18 = parts[-2] if variant and len(parts) >= 2 else ''      # the photo-set of a video holds the images of its long and its short: a variant answers for its own
+    thumbs = [] if fmt18 == 'short' else imgs('thumbnail_*.jpg', 'thumbnail_*.png'); covers = [] if fmt18 == 'long' else imgs('cover_9x16*.jpg', 'cover_9x16*.png')
+    bad = [r for x in thumbs for r in [cover_check(x, THUMB_MIN, 16 / 9, THUMB_MAX_MIB)] if r] + [r for x in covers for r in [cover_check(x, COVER_MIN, 9 / 16)] if r]
+    if thumbs or covers:
+        row('PP-18', 'Cover images: 16:9 thumbnails >= %dx%d and <= %d MiB, 9:16 covers >= %dx%d (D-234)' % (THUMB_MIN + (THUMB_MAX_MIB,) + COVER_MIN), '%d thumbnail(s), %d cover(s): %s' % (len(thumbs), len(covers), '; '.join(bad) or 'all meet the size'), not bad)
+    else:
+        row('PP-18', 'Cover images: 16:9 thumbnails >= %dx%d and <= %d MiB, 9:16 covers >= %dx%d (D-234)' % (THUMB_MIN + (THUMB_MAX_MIB,) + COVER_MIN), 'no thumbnail_*.jpg or cover_9x16*.jpg in photo-set/ or publish/', False, 'REVIEW')
     notes_p = os.path.join(pdir, 'Episode-Research-Notes.md')
     if os.path.exists(notes_p):
         nt = open(notes_p, encoding='utf-8').read()

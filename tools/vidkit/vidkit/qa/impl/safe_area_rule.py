@@ -7,12 +7,14 @@ from vidkit.core import Ctx, Rect
 from vidkit.scene import LayerKind, Scene
 
 from ..contracts.checks import LintRule
+from ..contracts.safe_strips import SafeStrips
 from ..models.finding import Finding
+from .reference_safe_strips import REFERENCE_SIDES, ReferenceSafeStrips
 from .timeline import items
 
 __all__ = ["SAFE_AREA_SIDES", "SafeAreaRule"]
 
-SAFE_AREA_SIDES = ("top", "bottom", "left", "right")
+SAFE_AREA_SIDES = REFERENCE_SIDES
 
 
 class SafeAreaRule(LintRule):
@@ -24,31 +26,25 @@ class SafeAreaRule(LintRule):
     'LINT-SAFE-AREA'
     """
 
-    def __init__(self, ctx: Ctx, area: Mapping[str, float], pointers: Mapping[int, str] | None = None, step: float = 0.25) -> None:
+    def __init__(self, ctx: Ctx, area: Mapping[str, float], pointers: Mapping[int, str] | None = None, step: float = 0.25, strips: SafeStrips | None = None) -> None:
         if step <= 0:
             raise ValueError("step must be above 0")
         unknown = set(area) - set(SAFE_AREA_SIDES)
         if unknown or any(v < 0 for v in area.values()):
             raise ValueError(f"safe_area takes {', '.join(SAFE_AREA_SIDES)} as numbers of 0 or more")
         self._ctx, self._area, self._pointers, self._step = ctx, dict(area), pointers or {}, step
+        self._strips = strips or (ReferenceSafeStrips(ctx.theme.reference_width) if ctx is not None else None)
 
     @property
     def code(self) -> str:
         return "LINT-SAFE-AREA"
-
-    def _strips(self, size: tuple[int, int]) -> list[tuple[str, Rect]]:
-        w, h = size
-        k = w / self._ctx.theme.reference_width
-        a = {side: self._area.get(side, 0) * k for side in SAFE_AREA_SIDES}
-        strips = [("top", Rect(0, 0, w, a["top"])), ("bottom", Rect(0, h - a["bottom"], w, h)), ("left", Rect(0, 0, a["left"], h)), ("right", Rect(w - a["right"], 0, w, h))]
-        return [(side, r) for side, r in strips if r.x1 > r.x0 and r.y1 > r.y0]
 
     def check(self, scene: Scene) -> list[Finding]:
         if self._ctx is None or not self._area:
             return []
         total, size = scene.composition.frames / scene.composition.fps, scene.composition.size
         texts = [i for i in items(scene) if (i.layer.kind in (LayerKind.TEXT, LayerKind.SOURCE_LINE) or getattr(i.layer, "fx_id", None) in ("FX-19", "FX-20")) and getattr(i.layer, "fx_id", None) != "FX-14"]
-        strips, found, seen = self._strips(size), [], set()
+        strips, found, seen = self._strips.strips(size, self._area), [], set()
         moments = sorted({n * self._step for n in range(int(total / self._step) + 1)} | {i.start for i in texts if i.start < total})
         for t in moments:
             for i in texts:

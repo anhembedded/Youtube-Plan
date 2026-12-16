@@ -56,6 +56,13 @@ class TestTraceability(unittest.TestCase):
 
 # VK-48: the known defects of video 07 (code rules section 4). A defect maps to its regression test, or to the epic that will add it (None as test).
 KNOWN_DEFECTS = {
+    "a Matroska file of 1 frame a second was read as 2 fps and every `--draft-fps 1` build failed its own FACT-FPS check (EPIC-051C, 2026-12-16)": ("test_regression_probe_fps_mkv_1fps", None),
+    "one VA photo stayed on screen 17 s of an EP-06 Short and no lint saw it (EP-06 VD-13, D-234, 2026-12-16)": ("test_regression_vk178_one_photo_held_for_17_seconds", None),
+    "a photo cut by the cover fit and again by a deep zoom lost the whole scene, unseen by lint (EP-06 MO-13, D-234, 2026-12-16)": ("test_regression_vk178_a_photo_cut_twice", None),
+    "a header badge was drawn into a zooming picture and drifted with the camera, unseen by lint (EP-06 VD-14, D-234, 2026-12-16)": ("test_regression_vk178_a_label_that_drifts_with_the_camera", None),
+    "nearly every picture clip of an EP-06 Short zoomed in, unseen by lint (EP-06 VD-15, D-234, 2026-12-16)": ("test_regression_vk178_every_picture_zooms_in", None),
+    "every join of an EP-06 video was the same crossfade, unseen by lint (D-234, 2026-12-16)": ("test_regression_vk178_one_transition_for_every_join", None),
+    "the music bed sat 15.5 dB under the voice, outside the channel's 8 to 15 dB, unseen by lint (D-234, 2026-12-16)": ("test_regression_vk178_music_too_quiet_under_the_voice", None),
     "the panel-local cover crop had a box offset of -1e-13 from float rounding and a mid-slide inset frame failed to render (EPIC-044E clean-checkout build, 2026-12-09)": ("test_regression_vk175_cover_crop_never_has_a_negative_box_offset", None),
     "reply text touched the torn paper edge and paper width was fixed (EPIC-042E Owner Review 2026-12-05)": ("test_regression_reply_paper_sizes_to_content_with_safe_padding", None),
     "PDF page tree references were one object too high and Poppler could not render the booklet (EPIC-042E Owner Review, 2026-12-05)": ("test_regression_pdf_kids_resolve_to_pages_and_images", None),

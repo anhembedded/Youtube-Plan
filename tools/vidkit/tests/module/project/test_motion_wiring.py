@@ -69,7 +69,7 @@ class TestCommandWiring(unittest.TestCase):
     def build(self, quality):
         self.seen.clear()
         mixer, renderer, probe = self.fakes()
-        encoder = lambda options, profile, reporter=None, subtitle=None, codec=None: self.seen.update(profile=profile.name)
+        encoder = lambda options, profile, reporter=None, subtitle=None, codec=None, zones=(): self.seen.update(profile=profile.name)
         with patch.object(video_build_cli, "compose_video", self.compose), patch.object(video_build_cli, "make_encoder", encoder), patch.object(video_build_cli, "choose_codec", lambda *a, **k: "libx264"):
             StandardBuildCommand(SimpleNamespace(load=lambda _f: self.project), SimpleNamespace(load=lambda _n: None), RecordingReporter(), renderer, probe, mixer,
                                  SimpleNamespace(read=lambda _p: [Cue(0.0, 0.5, "hi")]), FakeSrtWriter(self.seen), lambda _f: self.folder,

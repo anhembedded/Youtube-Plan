@@ -22,7 +22,7 @@ from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
 from .output_mode import add_json_argument
 from .render_adapters import (
-    add_acceleration_argument, add_draft_scale_argument, add_motion_arguments, add_quality_argument, encode_profile, make_sampler, motion_settings, render_profile,
+    add_acceleration_argument, add_draft_fps_argument, add_draft_scale_argument, add_motion_arguments, add_quality_argument, encode_profile, make_sampler, motion_settings, render_profile,
     scaled_project,
 )
 from .sequential_motion_preparer import SequentialMotionPreparer
@@ -45,6 +45,7 @@ def add_scene_arguments(parser: argparse.ArgumentParser) -> None:
     add_encoder_argument(parser)
     add_acceleration_argument(parser)
     add_draft_scale_argument(parser)
+    add_draft_fps_argument(parser)
     parser.add_argument("--workers", type=int, default=None, help="how many frames to draw at once (default: the processor cores this machine offers)")
     parser.add_argument("--out", type=Path, default=None, help="folder for the clips (default: build/scenes in the project)")
     parser.add_argument("--alpha", choices=("png", "prores4444"), default=None, help="export each scene with a transparent background and no sound: a PNG sequence in a folder, or a ProRes 4444 .mov (VK-140)")
@@ -143,8 +144,8 @@ class StandardSceneCommand(SceneCommand):
         """Render each scene asked for to a short clip."""
         try:
             repo = options.repo or self._repo_finder(options.folder)
-            suffix = render_profile(options.quality, options.draft_scale).suffix
-            project = scaled_project(self._project_loader.load(options.folder), options.draft_scale, quality=options.quality)
+            suffix = render_profile(options.quality, options.draft_scale, options.draft_fps).suffix
+            project = scaled_project(self._project_loader.load(options.folder), options.draft_scale, quality=options.quality, draft_fps=options.draft_fps)
             pack = load_pack(project, repo) if hasattr(load_pack, "mock_calls") else self._pack_loader.load(project.niche)
             sampler_name = type(make_sampler(options.accel, quality=options.quality)).__name__
             self._reporter.info(f"sampler: {sampler_name} (quality={options.quality}, size={project.width}x{project.height})")
@@ -194,6 +195,7 @@ def run_video_scene(args: argparse.Namespace, workers: int | None = None, report
         out=getattr(args, "out", None),
         repo=getattr(args, "repo", None),
         draft_scale=getattr(args, "draft_scale", 1.0),
+        draft_fps=getattr(args, "draft_fps", None),
         motion=motion_settings(args),
         alpha=getattr(args, "alpha", None),
     )

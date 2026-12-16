@@ -39,10 +39,21 @@ class FfprobeProbe(MediaProbe):
             raise MediaError("the file has no video stream", file=str(path))
         v = video[0]
         try:
-            return MediaFacts(int(v["width"]), int(v["height"]), float(Fraction(v["r_frame_rate"])), self._duration(v, data),
+            return MediaFacts(int(v["width"]), int(v["height"]), self._fps(v), self._duration(v, data),
                               len(video), len(audio), data["format"].get("format_name", ""), self._subtitles(data["streams"]))
         except (KeyError, ValueError, ZeroDivisionError) as e:
             raise MediaError(f"ffprobe gave unusable facts ({e!r})", file=str(path), fix="check that the file is a complete video") from e
+
+    @staticmethod
+    def _fps(video: dict) -> float:
+        """The frame rate of the picture. `r_frame_rate` is the smallest rate that can show every timestamp: a Matroska file of 1 frame a second reports `2/1`, so when it is at least
+        1.5 times the valid `avg_frame_rate` the average is the real rate (VK-179); otherwise `r_frame_rate` stands, as it always did."""
+        rate = float(Fraction(video["r_frame_rate"]))
+        try:
+            average = float(Fraction(video.get("avg_frame_rate") or "0/0"))
+        except (ValueError, ZeroDivisionError):
+            return rate
+        return average if average > 0 and rate >= 1.5 * average else rate
 
     @staticmethod
     def _duration(video: dict, data: dict) -> float:

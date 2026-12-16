@@ -1,6 +1,6 @@
 # Checklist of publish-video
 
-`prepublish.py` runs the rows PP-1 to PP-13 (file, version lock, placeholders, lengths, links, state). The rows below are read by a person; each cites where the rule lives, none repeats it.
+`prepublish.py` runs the rows PP-1 to PP-18 (file, version lock, placeholders, lengths, links, state). The rows below are read by a person; each cites where the rule lives, none repeats it.
 
 ## 1. Read before the owner uploads (PM)
 | ID | Check | Where the rule lives |
