@@ -98,6 +98,54 @@
 
 ---
 
+## 2a. Asset Register
+
+<!-- REQUIRED: ASSET_REGISTER -->
+
+| ID | Asset & file | Source | Licence |
+| :--- | :--- | :--- | :--- |
+| `VA-01` | Ô 1 tờ S1 · Cassim kẹt trong hang · `images/VA-01_ket-trong-hang.jpg` | AI ImageGen (Minh họa do AI vẽ) | In-house |
+| `VA-02` | Ô 2 tờ S1 · Ngón tay dò khe & cận mặt · `images/VA-02_co-nho.jpg` | AI ImageGen (Minh họa do AI vẽ) | In-house |
+| `VA-03` | Ô 3 tờ S1 · Ngoài vách đá · `images/VA-03_tro-lai-vach-da.jpg` | AI ImageGen (Minh họa do AI vẽ) | In-house |
+| `VA-04` | Ô 4 tờ S1 · Gọi đúng Vừng ơi · `images/VA-04_goi-dung.jpg` | AI ImageGen (Minh họa do AI vẽ) | In-house |
+| `VA-05` | Ô 1 tờ S2 · Bước vào cửa khép · `images/VA-05_cua-khep.jpg` | AI ImageGen (Minh họa do AI vẽ) | In-house |
+| `VA-06` | Ô 2 tờ S2 · Bao vàng & xu lẻ · `images/VA-06_bao-vang.jpg` | AI ImageGen (Minh họa do AI vẽ) | In-house |
+| `VA-07` | Ô 1 tờ S3 · Gọi sai Lúa mạch · `images/VA-07_goi-sai.jpg` | AI ImageGen (Minh họa do AI vẽ) | In-house |
+| `VA-08` | Ô 2 tờ S3 · Khựng chờ cửa · `images/VA-08_cho-cua.jpg` | AI ImageGen (Minh họa do AI vẽ) | In-house |
+| `VA-09` | Ô 3 tờ S3 · Đếm ngón thử lại · `images/VA-09_thu-lai.jpg` | AI ImageGen (Minh họa do AI vẽ) | In-house |
+| `VA-10` | Ô 4 tờ S3 · Áp tai nghe vó · `images/VA-10_nghe-vo.jpg` | AI ImageGen (Minh họa do AI vẽ) | In-house |
+| `VA-11` | Ô 3 tờ S2 · Bóng kỵ mã bên ngoài · `images/VA-11_bong-ngua.jpg` | AI ImageGen (Minh họa do AI vẽ) | In-house |
+| `VA-12` | Ô 4 tờ S2 · Đặt tay sau cửa · `images/VA-12_sau-cua.jpg` | AI ImageGen (Minh họa do AI vẽ) | In-house |
+| `VA-13` | Ô 1 tờ S4 · Đoàn 10 con la kéo rương · `images/VA-13_doan-la-keo-ruong.jpg` | AI ImageGen (Minh họa do AI vẽ) | In-house |
+| `VA-14` | Ô 2 tờ S4 · Kéo bao vàng · `images/VA-14_gom-bao-vang.jpg` | AI ImageGen (Minh họa do AI vẽ) | In-house |
+| `VA-15` | Ô 3 tờ S4 · Vàng bỏ lại vô dụng · `images/VA-15_vang-vo-dung.jpg` | AI ImageGen (Minh họa do AI vẽ) | In-house |
+| `VA-16` | Ô 4 tờ S4 · Ngưỡng cửa nhà Ali Baba · `images/VA-16_nguong-cua-nha.jpg` | AI ImageGen (Minh họa do AI vẽ) | In-house |
+| `VO-01` | Thoại T01 · `voice/T01_narrator_b01.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |
+| `VO-02` | Thoại T02 · `voice/T02_narrator_b01.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |
+| `VO-03` | Thoại T03 · `voice/T03_narrator_b01.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |
+| `VO-04` | Thoại T04 · `voice/T04_narrator_b02.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |
+| `VO-05` | Thoại T05 · `voice/T05_narrator_b02.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |
+| `VO-06` | Thoại T06 · `voice/T06_narrator_b02.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |
+| `VO-07` | Thoại T07 · `voice/T07_narrator_b03.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |
+| `VO-08` | Thoại T08 · `voice/T08_thoai_b03.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |
+| `VO-09` | Thoại T09 · `voice/T09_narrator_b03.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |
+| `VO-10` | Thoại T10 · `voice/T10_narrator_b04.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |
+| `VO-11` | Thoại T11 · `voice/T11_narrator_b04.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |
+| `VO-12` | Thoại T12 · `voice/T12_thoai_b04.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |
+| `VO-13` | Thoại T13 · `voice/T13_narrator_b05.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |
+| `VO-14` | Thoại T14 · `voice/T14_narrator_b05.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |
+| `VO-15` | Thoại T15 · `voice/T15_narrator_b05.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |
+| `VO-16` | Thoại T16 · `voice/T16_narrator_b05.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |
+| `VO-17` | Thoại T17 · `voice/T17_narrator_b06.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |
+| `VO-18` | Thoại T18 · `voice/T18_narrator_b06.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |
+| `VO-19` | Thoại T19 · `voice/T19_narrator_b06.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |
+| `VO-20` | Thoại T20 · `voice/T20_narrator_b06.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |
+| `VO-21` | Thoại T21 · `voice/T21_narrator_b07.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |
+| `VO-22` | Thoại T22 · `voice/T22_narrator_b07.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |
+| `BGM-01` | Nhạc nền gốc 80,70 s · `sounds/bgm-nhac-goc.mp3` | Tổng hợp nội bộ bản thử 22 câu | In-house |
+
+---
+
 ## 2b. Kiểm chứng & liên kết Long (không đọc)
 
 | Mã | Phạm vi | Nguồn / giới hạn |

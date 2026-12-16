@@ -1,0 +1,755 @@
+{
+  "schema": "timeline/1",
+  "comment": "Ali Baba Short 9:16 (VP-046_vi · Rev 2): 22 WAV Trọng Nhân (80,70 s = 2421 frame @ 30 fps), đồng bộ 06 & 06b Rev 2 (S04 VA-13, S05 27,33 s, SIL-01 0,82 s, S13 67,78 s vó trước VA-11, S16 VA-12 -> VA-16 tại cue HOUSE).",
+  "pictures": {
+    "VA-01": {
+      "file": "../../short/vi/images/VA-01_ket-trong-hang.jpg",
+      "subjects": {
+        "cassim": [0.48, 0.14, 0.85, 0.72]
+      }
+    },
+    "VA-02": {
+      "file": "../../short/vi/images/VA-02_co-nho.jpg",
+      "subjects": {
+        "hand": [0.30, 0.14, 0.82, 0.45],
+        "face": [0.22, 0.48, 0.76, 0.78]
+      }
+    },
+    "VA-03": {
+      "file": "../../short/vi/images/VA-03_tro-lai-vach-da.jpg",
+      "subjects": {
+        "cassim": [0.22, 0.16, 0.65, 0.72]
+      }
+    },
+    "VA-04": {
+      "file": "../../short/vi/images/VA-04_goi-dung.jpg",
+      "subjects": {
+        "cassim": [0.25, 0.18, 0.88, 0.74]
+      }
+    },
+    "VA-05": {
+      "file": "../../short/vi/images/VA-05_cua-khep.jpg",
+      "subjects": {
+        "cassim": [0.55, 0.25, 0.88, 0.72]
+      }
+    },
+    "VA-06": {
+      "file": "../../short/vi/images/VA-06_bao-vang.jpg",
+      "subjects": {
+        "hand": [0.22, 0.28, 0.85, 0.72]
+      }
+    },
+    "VA-07": {
+      "file": "../../short/vi/images/VA-07_goi-sai.jpg",
+      "subjects": {
+        "cassim": [0.20, 0.16, 0.86, 0.74]
+      }
+    },
+    "VA-08": {
+      "file": "../../short/vi/images/VA-08_cho-cua.jpg",
+      "subjects": {
+        "cassim": [0.18, 0.16, 0.86, 0.74]
+      }
+    },
+    "VA-09": {
+      "file": "../../short/vi/images/VA-09_thu-lai.jpg",
+      "subjects": {
+        "cassim": [0.18, 0.16, 0.86, 0.74]
+      }
+    },
+    "VA-10": {
+      "file": "../../short/vi/images/VA-10_nghe-vo.jpg",
+      "subjects": {
+        "cassim": [0.18, 0.16, 0.86, 0.74]
+      }
+    },
+    "VA-11": {
+      "file": "../../short/vi/images/VA-11_bong-ngua.jpg",
+      "subjects": {
+        "riders": [0.28, 0.24, 0.76, 0.68]
+      }
+    },
+    "VA-12": {
+      "file": "../../short/vi/images/VA-12_sau-cua.jpg",
+      "subjects": {
+        "cassim": [0.18, 0.18, 0.86, 0.74]
+      }
+    },
+    "VA-13": {
+      "file": "../../short/vi/images/VA-13_doan-la-keo-ruong.jpg",
+      "subjects": {
+        "cassim": [0.50, 0.22, 0.90, 0.74]
+      }
+    },
+    "VA-14": {
+      "file": "../../short/vi/images/VA-14_gom-bao-vang.jpg",
+      "subjects": {
+        "cassim": [0.25, 0.16, 0.88, 0.74]
+      }
+    },
+    "VA-15": {
+      "file": "../../short/vi/images/VA-15_vang-vo-dung.jpg",
+      "subjects": {
+        "cassim": [0.35, 0.16, 0.82, 0.74]
+      }
+    },
+    "VA-16": {
+      "file": "../../short/vi/images/VA-16_nguong-cua-nha.jpg",
+      "subjects": {
+        "door": [0.40, 0.22, 0.92, 0.74]
+      }
+    }
+  },
+  "tracks": [
+    {
+      "name": "voice",
+      "kind": "voice",
+      "clips": [
+        {
+          "id": "T01",
+          "audio": "../../short/vi/voice/T01_narrator_b01.wav",
+          "text": "Cả kho vàng ngay trước mắt, nhưng ông anh này lại không thể ra ngoài.",
+          "start": 0.08
+        },
+        {
+          "id": "T02",
+          "audio": "../../short/vi/voice/T02_narrator_b01.wav",
+          "text": "Để thoát, ông chỉ cần nhớ tên một loại hạt.",
+          "start": { "after": "T01", "plus": 0.0 }
+        },
+        {
+          "id": "T03",
+          "audio": "../../short/vi/voice/T03_narrator_b01.wav",
+          "text": "Và ông quên đúng cái tên đó.",
+          "start": { "after": "T02", "plus": 0.09 }
+        },
+        {
+          "id": "T04",
+          "audio": "../../short/vi/voice/T04_narrator_b02.wav",
+          "text": "Ông là Cassim, anh trai của Ali Baba.",
+          "start": { "after": "T03", "plus": 0.25 }
+        },
+        {
+          "id": "T05",
+          "audio": "../../short/vi/voice/T05_narrator_b02.wav",
+          "text": "Vừa biết em mình có kho báu, ông chuẩn bị hẳn mười con la kéo rương, rồi đi tìm cái hang.",
+          "start": { "after": "T04", "plus": 0.12 }
+        },
+        {
+          "id": "T06",
+          "audio": "../../short/vi/voice/T06_narrator_b02.wav",
+          "text": "Nhìn đội hình vận chuyển, đúng là bá khí.",
+          "start": { "after": "T05", "plus": 0.09 }
+        },
+        {
+          "id": "T07",
+          "audio": "../../short/vi/voice/T07_narrator_b03.wav",
+          "text": "Trước vách đá, Cassim đọc đúng câu thần chú em trai đã nói.",
+          "start": { "after": "T06", "plus": 0.25 }
+        },
+        {
+          "id": "T08",
+          "audio": "../../short/vi/voice/T08_thoai_b03.wav",
+          "text": "Vừng ơi, mở ra!",
+          "start": { "after": "T07", "plus": 0.09 }
+        },
+        {
+          "id": "T09",
+          "audio": "../../short/vi/voice/T09_narrator_b03.wav",
+          "text": "Cửa mở. Ông bước vào, cánh cửa đá khép lại sau lưng.",
+          "start": { "after": "T08", "plus": 0.34 }
+        },
+        {
+          "id": "T10",
+          "audio": "../../short/vi/voice/T10_narrator_b04.wav",
+          "text": "Vàng bạc chất đầy trước mắt. Ông kéo các bao vàng đến cửa, tính xem còn nhét thêm được bao nhiêu.",
+          "start": { "after": "T09", "plus": 0.28 }
+        },
+        {
+          "id": "T11",
+          "audio": "../../short/vi/voice/T11_narrator_b04.wav",
+          "text": "Đầy đủ cả rồi, giờ chỉ việc đăng xuất.",
+          "start": { "after": "T10", "plus": 0.22 }
+        },
+        {
+          "id": "T12",
+          "audio": "../../short/vi/voice/T12_thoai_b04.wav",
+          "text": "Lúa mạch ơi, mở ra!",
+          "start": { "after": "T11", "plus": 0.09 }
+        },
+        {
+          "id": "T13",
+          "audio": "../../short/vi/voice/T13_narrator_b05.wav",
+          "text": "Không có gì xảy ra.",
+          "start": { "after": "T12", "plus": 0.82 }
+        },
+        {
+          "id": "T14",
+          "audio": "../../short/vi/voice/T14_narrator_b05.wav",
+          "text": "Cassim thử lại. Lúa mì. Rồi cả một danh sách ngũ cốc.",
+          "start": { "after": "T13", "plus": 0.18 }
+        },
+        {
+          "id": "T15",
+          "audio": "../../short/vi/voice/T15_narrator_b05.wav",
+          "text": "Dữ liệu không khớp với server gốc. Truy cập bị từ chối.",
+          "start": { "after": "T14", "plus": 0.09 }
+        },
+        {
+          "id": "T16",
+          "audio": "../../short/vi/voice/T16_narrator_b05.wav",
+          "text": "Khổ nỗi, cái hang này lại không có nút quên mật khẩu.",
+          "start": { "after": "T15", "plus": 0.15 }
+        },
+        {
+          "id": "T17",
+          "audio": "../../short/vi/voice/T17_narrator_b06.wav",
+          "text": "Mới phút trước ông còn lo không đủ rương.",
+          "start": { "after": "T16", "plus": 0.38 }
+        },
+        {
+          "id": "T18",
+          "audio": "../../short/vi/voice/T18_narrator_b06.wav",
+          "text": "Giờ cả kho vàng cũng chẳng giúp ông nhớ nổi một từ.",
+          "start": { "after": "T17", "plus": 0.09 }
+        },
+        {
+          "id": "T19",
+          "audio": "../../short/vi/voice/T19_narrator_b06.wav",
+          "text": "Rồi bên kia vách đá vọng lại tiếng vó ngựa.",
+          "start": { "after": "T18", "plus": 0.3 }
+        },
+        {
+          "id": "T20",
+          "audio": "../../short/vi/voice/T20_narrator_b06.wav",
+          "text": "Băng cướp đã trở về.",
+          "start": { "after": "T19", "plus": 0.49 }
+        },
+        {
+          "id": "T21",
+          "audio": "../../short/vi/voice/T21_narrator_b07.wav",
+          "text": "Còn Cassim vẫn đang đứng sau cánh cửa ấy.",
+          "start": { "after": "T20", "plus": 0.3 }
+        },
+        {
+          "id": "T22",
+          "audio": "../../short/vi/voice/T22_narrator_b07.wav",
+          "text": "Và từ đây, vận may của Ali Baba bắt đầu kéo rắc rối về tận cửa nhà.",
+          "start": { "after": "T21", "plus": 0.24 }
+        }
+      ]
+    },
+    {
+      "name": "video",
+      "kind": "video",
+      "clips": [
+        {
+          "id": "S01",
+          "picture": "VA-01",
+          "source": "Minh họa do AI vẽ",
+          "end": { "after": "T01", "plus": 0.0 },
+          "frame": { "zoom": 1.0 },
+          "move": { "zoom": 1.03 }
+        },
+        {
+          "id": "S02",
+          "picture": "VA-01",
+          "source": "Minh họa do AI vẽ",
+          "transition": { "fx": "FX-11", "seconds": 0.04 },
+          "end": { "after": "T03", "plus": 0.25 },
+          "frame": { "zoom": 1.0, "anchor": "left" },
+          "move": { "zoom": 1.02, "anchor": "left" }
+        },
+        {
+          "id": "S03",
+          "picture": "VA-03",
+          "source": "Minh họa do AI vẽ",
+          "transition": { "fx": "FX-13", "seconds": 0.35 },
+          "end": { "after": "T04", "plus": 0.12 },
+          "frame": { "zoom": 1.04, "anchor": "right" },
+          "move": { "zoom": 1.04, "anchor": "left" }
+        },
+        {
+          "id": "S04",
+          "picture": "VA-13",
+          "source": "Minh họa do AI vẽ",
+          "transition": { "fx": "FX-11", "seconds": 0.04 },
+          "end": { "after": "T06", "plus": 0.25 },
+          "frame": { "zoom": 1.0 },
+          "move": { "zoom": 1.04 }
+        },
+        {
+          "id": "S05",
+          "picture": "VA-03",
+          "source": "Minh họa do AI vẽ",
+          "transition": { "fx": "FX-11", "seconds": 0.04 },
+          "end": { "after": "T08", "plus": 0.34 },
+          "frame": { "zoom": 1.02 },
+          "move": { "zoom": 1.0 }
+        },
+        {
+          "id": "S06",
+          "picture": "VA-05",
+          "source": "Minh họa do AI vẽ",
+          "transition": { "fx": "FX-12", "seconds": 0.35 },
+          "end": { "after": "T09", "plus": 0.28 },
+          "frame": { "zoom": 1.05 },
+          "move": { "zoom": 1.0 }
+        },
+        {
+          "id": "S07",
+          "picture": "VA-14",
+          "source": "Minh họa do AI vẽ",
+          "transition": { "fx": "FX-11", "seconds": 0.04 },
+          "end": { "after": "T10", "plus": 0.22 },
+          "frame": { "zoom": 1.0 },
+          "move": { "zoom": 1.03 }
+        },
+        {
+          "id": "S08",
+          "picture": "VA-06",
+          "source": "Minh họa do AI vẽ",
+          "transition": { "fx": "FX-11", "seconds": 0.04 },
+          "end": { "after": "T12", "plus": 0.0 },
+          "frame": { "zoom": 1.0 },
+          "move": { "zoom": 1.02 }
+        },
+        {
+          "id": "S09",
+          "picture": "VA-08",
+          "source": "Minh họa do AI vẽ",
+          "transition": { "fx": "FX-11", "seconds": 0.04 },
+          "end": { "after": "T13", "plus": 0.18 },
+          "frame": { "zoom": 1.0 },
+          "move": { "zoom": 1.0 }
+        },
+        {
+          "id": "S10",
+          "picture": "VA-09",
+          "source": "Minh họa do AI vẽ",
+          "transition": { "fx": "FX-11", "seconds": 0.04 },
+          "end": { "after": "T15", "plus": 0.15 },
+          "frame": { "zoom": 1.0 },
+          "move": { "zoom": 1.02 }
+        },
+        {
+          "id": "S11",
+          "picture": "VA-08",
+          "source": "Minh họa do AI vẽ",
+          "transition": { "fx": "FX-11", "seconds": 0.04 },
+          "end": { "after": "T16", "plus": 0.38 },
+          "frame": { "zoom": 1.02 },
+          "move": { "zoom": 1.0 }
+        },
+        {
+          "id": "S12",
+          "picture": "VA-15",
+          "source": "Minh họa do AI vẽ",
+          "transition": { "fx": "FX-12", "seconds": 0.35 },
+          "end": { "after": "T18", "plus": 0.3 },
+          "frame": { "zoom": 1.0 },
+          "move": { "zoom": 1.02 }
+        },
+        {
+          "id": "S13",
+          "picture": "VA-10",
+          "source": "Minh họa do AI vẽ",
+          "transition": { "fx": "FX-11", "seconds": 0.04 },
+          "end": { "after": "T19", "plus": 0.49 },
+          "frame": { "zoom": 1.0 },
+          "move": { "zoom": 1.03 }
+        },
+        {
+          "id": "S14",
+          "picture": "VA-10",
+          "source": "Minh họa do AI vẽ",
+          "transition": { "fx": "FX-11", "seconds": 0.04 },
+          "end": { "after": "T20", "plus": 0.3 },
+          "frame": { "zoom": 1.0 },
+          "move": { "zoom": 1.0 }
+        },
+        {
+          "id": "S15",
+          "picture": "VA-12",
+          "source": "Minh họa do AI vẽ",
+          "transition": { "fx": "FX-11", "seconds": 0.04 },
+          "end": { "after": "T21", "plus": 0.24 },
+          "frame": { "zoom": 1.0 },
+          "move": { "zoom": 1.015 }
+        },
+        {
+          "id": "S16A",
+          "picture": "VA-12",
+          "source": "Minh họa do AI vẽ",
+          "transition": { "fx": "FX-11", "seconds": 0.04 },
+          "end": { "with": "T22", "plus": 4.0 },
+          "frame": { "zoom": 1.015 },
+          "move": { "zoom": 1.03 }
+        },
+        {
+          "id": "S16B",
+          "picture": "VA-16",
+          "source": "Minh họa do AI vẽ",
+          "transition": { "fx": "FX-13", "seconds": 0.25 },
+          "end": { "after": "T22", "plus": 2.0 },
+          "frame": { "zoom": 1.04 },
+          "move": { "zoom": 1.0 }
+        }
+      ]
+    },
+    {
+      "name": "panels",
+      "kind": "overlay",
+      "clips": [
+        {
+          "id": "OV-S02-HAND",
+          "start": { "with": "S02", "plus": 0.05 },
+          "end": { "after": "S02", "plus": -0.05 },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-02",
+            "polygon": [[0.56, 0.14], [0.95, 0.14], [0.95, 0.42], [0.56, 0.42]],
+            "placement": "panel",
+            "focal": [0.55, 0.35],
+            "zoom": 1.35,
+            "enter_seconds": 0.35,
+            "border_colour": [197, 160, 89],
+            "border_width_ratio": 0.005
+          }
+        },
+        {
+          "id": "OV-S02-FACE",
+          "start": { "with": "T03", "plus": 0.0 },
+          "end": { "after": "S02", "plus": -0.05 },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-02",
+            "polygon": [[0.46, 0.44], [0.95, 0.44], [0.95, 0.78], [0.46, 0.78]],
+            "placement": "panel",
+            "focal": [0.50, 0.62],
+            "zoom": 1.25,
+            "enter_seconds": 0.35,
+            "border_colour": [197, 160, 89],
+            "border_width_ratio": 0.005
+          }
+        },
+        {
+          "id": "OV-S04-DETAIL",
+          "start": { "with": "T06", "plus": 0.0 },
+          "end": { "after": "S04", "plus": -0.05 },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-13",
+            "polygon": [[0.05, 0.13], [0.50, 0.13], [0.50, 0.42], [0.05, 0.42]],
+            "placement": "panel",
+            "focal": [0.36, 0.42],
+            "zoom": 1.55,
+            "enter_seconds": 0.35,
+            "border_colour": [197, 160, 89],
+            "border_width_ratio": 0.005
+          }
+        },
+        {
+          "id": "OV-S05-CALL",
+          "start": { "with": "S05", "plus": 0.05 },
+          "end": { "after": "S05", "plus": -0.05 },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-04",
+            "polygon": [[0.06, 0.42], [0.94, 0.42], [0.94, 0.78], [0.06, 0.78]],
+            "placement": "panel",
+            "focal": [0.50, 0.45],
+            "zoom": 1.05,
+            "enter_seconds": 0.3,
+            "border_colour": [197, 160, 89],
+            "border_width_ratio": 0.005
+          }
+        },
+        {
+          "id": "OV-S07-COIN",
+          "start": { "with": "T10", "plus": 2.28 },
+          "end": { "after": "S07", "plus": -0.05 },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-06",
+            "polygon": [[0.48, 0.44], [0.95, 0.44], [0.95, 0.75], [0.48, 0.75]],
+            "placement": "panel",
+            "focal": [0.55, 0.50],
+            "zoom": 1.15,
+            "enter_seconds": 0.35,
+            "border_colour": [197, 160, 89],
+            "border_width_ratio": 0.005
+          }
+        },
+        {
+          "id": "OV-S08-CALL",
+          "start": { "with": "T12", "plus": 0.0 },
+          "end": { "after": "S08", "plus": -0.02 },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-07",
+            "polygon": [[0.06, 0.42], [0.94, 0.42], [0.94, 0.78], [0.06, 0.78]],
+            "placement": "panel",
+            "focal": [0.50, 0.46],
+            "zoom": 1.05,
+            "enter_seconds": 0.3,
+            "border_colour": [197, 160, 89],
+            "border_width_ratio": 0.005
+          }
+        },
+        {
+          "id": "OV-S10-SLIT",
+          "start": { "with": "T15", "plus": 0.0 },
+          "end": { "after": "S10", "plus": -0.05 },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-08",
+            "polygon": [[0.72, 0.16], [0.95, 0.16], [0.95, 0.76], [0.72, 0.76]],
+            "placement": "panel",
+            "focal": [0.22, 0.48],
+            "zoom": 1.2,
+            "enter_seconds": 0.35,
+            "border_colour": [140, 140, 140],
+            "border_width_ratio": 0.004
+          }
+        },
+        {
+          "id": "OV-S12-GOLD",
+          "start": { "with": "T18", "plus": 0.0 },
+          "end": { "after": "S12", "plus": -0.05 },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-06",
+            "polygon": [[0.50, 0.48], [0.94, 0.48], [0.94, 0.76], [0.50, 0.76]],
+            "placement": "panel",
+            "focal": [0.55, 0.55],
+            "zoom": 1.05,
+            "enter_seconds": 0.35,
+            "border_colour": [110, 110, 110],
+            "border_width_ratio": 0.004
+          }
+        },
+        {
+          "id": "OV-S14-RIDERS",
+          "start": { "with": "S14", "plus": 0.02 },
+          "end": { "after": "S14", "plus": -0.05 },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-11",
+            "polygon": [[0.54, 0.43], [0.96, 0.43], [0.96, 0.72], [0.54, 0.72]],
+            "placement": "panel",
+            "focal": [0.50, 0.50],
+            "zoom": 1.1,
+            "enter_seconds": 0.24,
+            "border_colour": [140, 140, 140],
+            "border_width_ratio": 0.004
+          }
+        }
+      ]
+    },
+    {
+      "name": "mood_and_cards",
+      "kind": "overlay",
+      "clips": [
+        {
+          "id": "OV-S01-HOOK",
+          "start": { "with": "S01", "plus": 0.12 },
+          "end": { "after": "S01", "plus": -0.1 },
+          "layer": {
+            "fx": "FX-22",
+            "name": "CẢ KHO VÀNG",
+            "lines": ["NHƯNG QUÊN MẬT KHẨU"],
+            "at": [0.06, 0.12],
+            "align": "left",
+            "size": 36
+          }
+        },
+        {
+          "id": "OV-S05-SLIT",
+          "start": { "after": "T08", "plus": 0.04 },
+          "end": { "after": "S05", "plus": -0.03 },
+          "layer": {
+            "fx": "effect",
+            "effects": ["glow", "light-sweep"],
+            "strength": 0.3
+          }
+        },
+        {
+          "id": "OV-S09-HOLD",
+          "start": { "with": "S09", "plus": 0.02 },
+          "end": { "with": "T13", "plus": 0.0 },
+          "layer": {
+            "fx": "comic-fx",
+            "kind": "deadpan_hold",
+            "min_silence_seconds": 0.8
+          }
+        },
+        {
+          "id": "OV-S12-NOHUMOR",
+          "start": { "with": "S12", "plus": 0.02 },
+          "end": { "after": "S12", "plus": -0.05 },
+          "layer": {
+            "fx": "adjust",
+            "saturation": 0.84,
+            "contrast": 1.06,
+            "strength": 0.7
+          }
+        },
+        {
+          "id": "OV-S16B-CTA",
+          "start": { "after": "T22", "plus": 0.05 },
+          "end": { "after": "S16B", "plus": -0.05 },
+          "layer": {
+            "fx": "FX-22",
+            "name": "NGHE TRỌN ALI BABA & 40 TÊN CƯỚP",
+            "lines": ["Xem bản đầy đủ qua video liên quan bên dưới"],
+            "top": 0.78,
+            "align": "center",
+            "size": 36
+          }
+        }
+      ]
+    },
+    {
+      "name": "sfx",
+      "kind": "sfx",
+      "clips": [
+        {
+          "id": "FX-STEP",
+          "sound": "../../../../../../Resources/Audio/SFX/SFX-47_footsteps-path.mp3",
+          "start": 22.11,
+          "duration": 1.15,
+          "fade_in": 0.1,
+          "fade_out": 0.25
+        },
+        {
+          "id": "FX-DOOR-OPEN",
+          "sound": "../../../../../../Resources/Audio/SFX/SFX-41_storeroom-door.mp3",
+          "start": { "after": "T08", "plus": 0.04 },
+          "duration": 0.54,
+          "fade_in": 0.05,
+          "fade_out": 0.15
+        },
+        {
+          "id": "FX-DOOR-CLOSE",
+          "sound": "../../../../../../Resources/Audio/SFX/SFX-41_storeroom-door.mp3",
+          "start": 31.64,
+          "duration": 0.81,
+          "fade_in": 0.05,
+          "fade_out": 0.2
+        },
+        {
+          "id": "FX-HOOVES",
+          "sound": "../../../../../../Resources/Audio/SFX/SFX-35_hooves-bridge.mp3",
+          "start": { "after": "T19", "plus": 0.11 },
+          "duration": 3.0,
+          "fade_in": 0.15,
+          "fade_out": 0.45
+        }
+      ]
+    },
+    {
+      "name": "cave_room",
+      "kind": "sfx",
+      "clips": [
+        {
+          "id": "AMB-CAVE-1",
+          "sound": "../../../../../../Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3",
+          "start": 0.0,
+          "end": 9.61,
+          "gain_db": -14.0,
+          "fade_in": 0.2,
+          "fade_out": 0.4
+        },
+        {
+          "id": "AMB-WIND",
+          "sound": "../../../../../../Resources/Audio/SFX/SFX-42_mountain-wind.mp3",
+          "start": 9.36,
+          "end": 27.9,
+          "gain_db": -12.0,
+          "fade_in": 0.35,
+          "fade_out": 0.4
+        },
+        {
+          "id": "AMB-CAVE-2A",
+          "sound": "../../../../../../Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3",
+          "start": 27.71,
+          "end": 35.8,
+          "gain_db": -14.0,
+          "fade_in": 0.35,
+          "fade_out": 0.2
+        },
+        {
+          "id": "AMB-CAVE-2B",
+          "sound": "../../../../../../Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3",
+          "start": 35.6,
+          "end": { "after": "T12", "plus": 0.0 },
+          "gain_db": -14.0,
+          "fade_in": 0.2,
+          "fade_out": 0.15
+        },
+        {
+          "id": "AMB-CAVE-3A",
+          "sound": "../../../../../../Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3",
+          "start": { "with": "T14", "plus": 0.0 },
+          "end": { "with": "T17", "plus": 0.0 },
+          "gain_db": -14.0,
+          "fade_in": 0.2,
+          "fade_out": 0.2
+        },
+        {
+          "id": "AMB-CAVE-3B",
+          "sound": "../../../../../../Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3",
+          "start": { "with": "T17", "plus": 0.0 },
+          "end": { "with": "S14", "plus": 0.0 },
+          "gain_db": -14.0,
+          "fade_in": 0.2,
+          "fade_out": 0.2
+        },
+        {
+          "id": "AMB-WIND-2",
+          "sound": "../../../../../../Resources/Audio/SFX/SFX-42_mountain-wind.mp3",
+          "start": { "with": "S14", "plus": 0.0 },
+          "end": { "after": "S14", "plus": 0.25 },
+          "gain_db": -12.0,
+          "fade_in": 0.15,
+          "fade_out": 0.2
+        },
+        {
+          "id": "AMB-CAVE-4",
+          "sound": "../../../../../../Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3",
+          "start": { "with": "S15", "plus": 0.0 },
+          "duration": "end",
+          "gain_db": -14.0,
+          "fade_in": 0.2,
+          "fade_out": 0.8
+        }
+      ]
+    },
+    {
+      "name": "music",
+      "kind": "bgm",
+      "clips": [
+        {
+          "id": "MUS-PART1",
+          "sound": "../../short/vi/sounds/bgm-nhac-goc.mp3",
+          "start": 0.25,
+          "end": { "after": "T12", "plus": 0.0 },
+          "below_voice_db": 26.0,
+          "fade_in": 0.3,
+          "fade_out": 0.25,
+          "loop": false
+        }
+      ]
+    }
+  ]
+}
