@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Tests of prepublish.py (EPIC-051D): PP-18 sizes, the manifest of the right format, the cut of a sibling worktree (D-173). Run: python3 -m unittest discover -s .agents/skills/publish-video/scripts -p "test_prepublish.py"."""
-import importlib.util, json, os, struct, subprocess, tempfile, unittest, zlib
+import importlib.util, json, os, struct, subprocess, sys, tempfile, unittest, zlib
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -76,10 +76,26 @@ class TestProduceDirs(unittest.TestCase):
             for n in ('VP-001_en', 'VP-002_en'): (Path(t) / 'produce' / n).mkdir(parents=True)
             self.assertEqual(len(pp.produce_dirs(t, 'en', 'short')), 2)
 
+    def test_a_folder_of_another_language_is_never_the_fallback(self):
+        with tempfile.TemporaryDirectory() as t:
+            make_video(t, [('VP-001_en', 1920, 1080, 'aaa', 'v.mkv')])
+            self.assertEqual(pp.produce_dirs(t, 'vi', 'long'), [])
+
+    def test_a_zero_height_header_is_unreadable_not_a_crash(self):
+        with tempfile.TemporaryDirectory() as t:
+            jpeg(Path(t) / 'z.jpg', 100, 0); self.assertIn('unreadable', pp.cover_check(Path(t) / 'z.jpg', pp.THUMB_MIN, 16 / 9))
+
+    def test_without_git_the_sibling_lookup_gives_nothing_instead_of_crashing(self):
+        old = os.environ['PATH']
+        try:
+            os.environ['PATH'] = ''
+            with tempfile.TemporaryDirectory() as t: self.assertEqual(pp.worktree_roots(t), [])
+        finally: os.environ['PATH'] = old
+
 
 class TestEndToEnd(unittest.TestCase):
     def run_pp(self, d):
-        return subprocess.run(['python3', str(HERE / 'prepublish.py'), str(d)], capture_output=True, text=True, encoding='utf-8')
+        return subprocess.run([sys.executable, str(HERE / 'prepublish.py'), str(d)], capture_output=True, text=True, encoding='utf-8')
 
     def video(self, t, fmt, size, w, h):
         v = Path(t) / 'vid'; var = v / fmt / 'en'; (var / 'publish').mkdir(parents=True)
@@ -106,6 +122,14 @@ class TestEndToEnd(unittest.TestCase):
             var = self.video(t, 'short', 0, 1080, 1920); (var / 'publish' / 'cover_9x16.jpg').unlink()
             self.assertRegex(self.run_pp(var).stdout, r'\| PP-18 \|[^\n]*\| REVIEW \|')
 
+    def test_a_variant_with_no_manifest_of_its_shape_keeps_the_pack_rows_and_asks_a_person(self):
+        with tempfile.TemporaryDirectory() as t:
+            v = Path(t) / 'vid'; var = v / 'long' / 'en'; (var / 'publish').mkdir(parents=True)
+            (v / 'Results.md').write_text('x', encoding='utf-8'); (var / 'publish' / 'Publish-Pack.md').write_text('# pack\n', encoding='utf-8')
+            make_video(v, [('VP-001_en', 1080, 1920, 'aaa111bbb222', 'v.mkv')])      # only a portrait project: no manifest for a long
+            out = self.run_pp(var).stdout
+            self.assertRegex(out, r'\| PP-1 \|[^\n]*\| REVIEW \|'); self.assertNotIn('aaa111bbb222', out); self.assertIn('PP-5', out)
+
 
 class TestSiblingWorktree(unittest.TestCase):
     def git(self, cwd, *args): subprocess.run(['git', *args], cwd=cwd, check=True, capture_output=True)
@@ -131,7 +155,7 @@ class TestSiblingWorktree(unittest.TestCase):
             cut_dir = sib / 'video' / 'produce' / 'VP-001_en' / 'build'; cut_dir.mkdir(parents=True); cut = cut_dir / 'v.mkv'; cut.write_bytes(b'frames')
             make_video(main / 'video', [('VP-001_en', 1080, 1920, pp.sha12(cut), 'v.mkv')])
             (var / 'publish' / 'Publish-Pack.md').write_text('# pack\n', encoding='utf-8'); (main / 'video' / 'Results.md').write_text('x', encoding='utf-8')
-            out = subprocess.run(['python3', str(HERE / 'prepublish.py'), str(var)], capture_output=True, text=True, encoding='utf-8').stdout
+            out = subprocess.run([sys.executable, str(HERE / 'prepublish.py'), str(var)], capture_output=True, text=True, encoding='utf-8').stdout
             self.assertIn('found in worktree', out)
 
     def test_outside_a_git_checkout_there_is_no_sibling(self):

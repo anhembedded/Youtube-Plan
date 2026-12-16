@@ -9,7 +9,7 @@
 **Size:** S — one independent verification pass
 **Epic:** [EPIC-051](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-051B](EPIC-051B_implement-vidkit-bp08-lint-rules.md), [EPIC-051C](EPIC-051C_implement-draft-fps-1-and-safezone-overlay.md), [EPIC-051D](EPIC-051D_streamline-handoff-prepublish-and-video-close.md)
+**Depends on:** [EPIC-051B](EPIC-051B_implement-vidkit-bp08-lint-rules.md), [EPIC-051C](EPIC-051C_implement-draft-fps-1-and-safezone-overlay.md), [EPIC-051D](../completed/EPIC-051D_streamline-handoff-prepublish-and-video-close.md)
 
 ---
 
@@ -28,7 +28,7 @@ Mọi thay đổi trong `tools/vidkit/` và công cụ kiểm tra phải đượ
 | :--- | :--- | :--- | :--- |
 | `.agents/rules/vidkit-code-rules.md` | Full file | Authoritative | HEAD |
 | [EPIC-051A](EPIC-051A_design-vidkit-bp08-draftfps-safezone.md) | Design spec & `CR-1..CR-2` | Authoritative | After `EPIC-051A` |
-| [EPIC-051D](EPIC-051D_streamline-handoff-prepublish-and-video-close.md) | `§3` Acceptance criteria `1–2` | Authoritative | `2026-12-16` |
+| [EPIC-051D](../completed/EPIC-051D_streamline-handoff-prepublish-and-video-close.md) | `§3` Acceptance criteria `1–2` | Authoritative | `2026-12-16` |
 
 ### 1.4 Scope
 - **In-scope:** Đọc diff và chạy test độc lập cho toàn bộ mã sửa đổi của `EPIC-051B/C/D`, phân loại lỗi (nếu có) thành lỗi thực thi vs lỗi thiết kế.
