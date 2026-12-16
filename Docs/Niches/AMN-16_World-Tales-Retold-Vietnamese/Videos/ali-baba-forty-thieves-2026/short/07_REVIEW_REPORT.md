@@ -25,6 +25,8 @@
 | `vidkit video-doctor --json` | Môi trường hệ thống (`MSYS2` + `libraqm 0.11.0`, `fribidi`, `harfbuzz`) | **`11/11 PASS`** (`exit_code=0`) |
 | `vidkit video-check VP-046_vi --json` | Cấu trúc dự án & toàn bộ tài nguyên đầu vào | **`ok` · `0` findings** (`exit_code=0`) |
 | `vidkit video-build VP-046_vi --lint-only --json` | Dựng cảnh & kiểm an toàn khung/phụ đề/chủ thể (`1080×1920`) | **`ok` · `0` findings** (`phase scene build: 1.96 s`, `phase lint: 0.58 s`) |
+| `vidkit video-build VP-046_vi --quality sample --draft-fps 1 --encoder cpu --json` | Bản nháp `1080×1920 @ 1 fps` (`81` khung + đủ mix âm & phụ đề) | **`ok` · `10,81 s` · `DL-1..3 PASS`** (`33/33` cues · `_draft1fps.mkv`, `12,9 MiB`) |
+| `vidkit video-sound VP-046_vi --json` | Đo LUFS, peak & khoảng lặng thực theo từng cảnh (`17` cảnh) | **`-14,4 LUFS` · `-1,5 dBFS` peak** · `SIL-01` đúng `43,77–44,58 s`, `0` lặng ngoài ý đồ *(4 cảnh `SOUND-QUIET` nhẹ ở đoạn mở/ngắt/outro `30,5–41,0 dB`)* |
 | `storyboard_html.py ... --check-previews` | Trang duyệt HTML, khớp beat và `16/16` ảnh preview | **`16 shots, 0 missing` · `16/16` frames** |
 | `check_voice_sync.py` | Đồng bộ [05_SCRIPT](vi/05_SCRIPT.md) ↔ [05b_VOICE_PRODUCTION](vi/05b_VOICE_PRODUCTION.md) | **`OK · [SINGLE_STREAM] §3b=0, §4=22, §4b=0, tagged=14 (63.6%)`** |
 | `check_narration.py --lang vi` | Tín hiệu đọc thành tiếng (`27` câu) | `1` hàng advisory `NR-2 REVIEW` (đã giải trình tại `05 §3`), còn lại `PASS` |
@@ -93,7 +95,7 @@
 
 ## 4. Các Điểm Cần Sửa / Theo dõi Tiếp Theo (`Tầng 8`)
 
-1. **Dựng bản Full HD `1080×1920 @ 30 fps` từ `produce/VP-046_vi/timeline.json`:** chạy `vidkit video-build` xuất `.mp4` chính thức (thay cho bản preview `540×960` cũ), kiểm `contact sheet 2–3 fps` (`0` frame đen, `0` hở mép), `vidkit video-sound` (`SIL-01` `43,66–44,48 s` im tuyệt đối, `SFX-35` vào `67,78 s` trước `VA-11`, `cue HOUSE` `77,34 s`), đo `-14..-15 LUFS / ≤ -1,0 dBTP` và lưu `SHA-256`.
+1. **Dựng bản Full HD `1080×1920 @ 30 fps` từ `produce/VP-046_vi/timeline.json`:** đã có trước bản nháp `1 fps` (`_draft1fps.mkv`, `10,81 s`, `DL-1..3 PASS`) và số đo `video-sound` (`-14,4 LUFS`, `-1,5 dBFS` peak, `SIL-01` khớp `43,77–44,58 s`). Sau khi Owner duyệt `🔴 HG-2`, chạy `vidkit video-build` (`30 fps`) xuất `.mp4`/`.mkv` chính thức, soi `contact sheet 2–3 fps` (`0` frame đen, `0` hở mép) và lưu `SHA-256`. *(Ghi chú: `--safe-zone` hiện chưa bật vì `AMN-16/pack.json` chưa khai `lint.safe_zone`).*
 2. **Đóng gói xuất bản (`Publish-Pack.md`) trước `🔴 HG-3`:** chốt kênh phát hành, thiết kế riêng thumbnail dọc `1080×1920` (`Bang-Rule`), gắn `Related Video` nếu bản `long/vi` đã hoàn tất, và đánh dấu khai báo nền tảng (`Altered content = Yes`, `Not Made for Kids` theo `D-222`).
 
 ---

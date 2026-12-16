@@ -49,7 +49,7 @@
 
 ## Resume
 
-- **Fact · Kiểm được.** `VP-046_vi` (`80,70 s`, `22` WAV `Trọng Nhân`, nhạc ElevenLabs `bgm-nohumor-58-80.mp3` & `amb-house-night.mp3`, `16/16` khung xem trước đồng bộ) đã **đạt `🟢 PASS (QG-7)`** (`0` Critical, `0` Major, `1` Minor `ERR-09`) tại [07_REVIEW_REPORT.md](Videos/ali-baba-forty-thieves-2026/short/07_REVIEW_REPORT.md); `vidkit video-doctor 11/11`, `video-check 0 lỗi`, `video-build --lint-only 0 lỗi`.
+- **Fact · Kiểm được.** `VP-046_vi` (`80,70 s`, `22` WAV `Trọng Nhân`, nhạc ElevenLabs `bgm-nohumor-58-80.mp3` & `amb-house-night.mp3`, `16/16` khung xem trước đồng bộ) đã **đạt `🟢 PASS (QG-7)`** (`0` Critical, `0` Major, `1` Minor `ERR-09`) tại [07_REVIEW_REPORT.md](Videos/ali-baba-forty-thieves-2026/short/07_REVIEW_REPORT.md); đã dựng nháp `1080×1920 @ 1 fps` (`_draft1fps.mkv`, `10,81 s`, `DL-1..3 PASS`) và đo `video-sound` **`-14,4 LUFS` / `-1,5 dBFS` peak** (`SIL-01` `43,77–44,58 s`), `vidkit video-doctor 11/11`, `video-check 0 lỗi`, `video-build --lint-only 0 lỗi`.
 - **Open question · Còn mở.** `🔴 HG-2` chờ Owner chốt tại [`07_REVIEW_REPORT.md` (§5)](Videos/ali-baba-forty-thieves-2026/short/07_REVIEW_REPORT.md): ngoại lệ `Bang-Rule` (`80,70 s` & Short trước Long), miễn trừ `459×816` + điều khoản ImageGen, nghe `1×` `ERR-09` (`T05` *"kéo rương"* vs *"thồ rương"*) và tên công cụ tạo `bgm-nhac-goc.mp3`.
 - **Blocker.** Chưa dựng `.mp4` `1080×1920` chính thức và chưa lập `Publish-Pack.md` cho tới khi Owner ký `🔴 HG-2` (và chốt kênh/thumbnail dọc cho `🔴 HG-3`).
 - **Next.** Trình Owner ký duyệt `🔴 HG-2`, sau đó thực hiện `Tầng 8` (`validate-production`) dựng Full HD `1080×1920` từ `produce/VP-046_vi/timeline.json`.
