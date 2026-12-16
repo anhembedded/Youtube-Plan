@@ -19,6 +19,8 @@ Follow Gemma and Cap, pick up five expressions from their conversations, and try
 
 Start with the comic, practice with The Corner Notebook, and replay the story without speech bubbles to focus on listening.
 
+Download your free Corner Notebook (PDF): https://raw.githubusercontent.com/anhembedded/Corner-Stories-English/main/notebooks/ep01-weekend-plans/en/corner-notebook.pdf
+
 00:00 Comic Experience
 3:46 The Corner Notebook
 6:21 Comic Recall
@@ -36,7 +38,7 @@ Narration: AI voice.
 ## Bình luận ghim
 
 ```text
-Download your free Corner Notebook: [insert verified public Notebook URL]
+Download your free Corner Notebook: https://raw.githubusercontent.com/anhembedded/Corner-Stories-English/main/notebooks/ep01-weekend-plans/en/corner-notebook.pdf
 
 A friend texts, “Something came up. Can we take a rain check?” What would you reply? Try one natural sentence in English.
 
@@ -46,5 +48,5 @@ For the meanings and usage of the expressions in this episode, see Cambridge Dic
 ## Chuẩn bị tiếp
 
 - Ảnh bìa ưu tiên giữ đối lập Gemma đang chuẩn bị ra ngoài và Cap mắc lỗi ở laptop. Các phương án còn lại tập trung vào Cap gọi xin dời hẹn và phản ứng của Gemma. [Ba ảnh JPEG và lựa chọn mặc định](Publish-Pack.md).
-- Outro có lời dẫn tới Notebook trong bình luận ghim. Cần gắn URL Notebook thật và kiểm truy cập trước khi dùng bình luận ở trên để đăng. Đây là việc mở của gói đăng, chưa có URL đã xác nhận.
+- Outro dẫn tới Notebook trong bình luận ghim. URL trong phần mô tả và bình luận ghim đã trả HTTP 200 qua lượt kiểm không đăng nhập.
 - Ý định nội dung theo hồ sơ là học tiếng Anh giao tiếp cho A2–B1, nhãn Not made for kids. Việc tải và đặt chế độ hiển thị thực hiện sau khi có bản đã duyệt.

@@ -15,12 +15,12 @@
 | Copy | [Mô tả, chapter, hashtags và bình luận ghim](YouTube-copy-draft.md). Giữ đoạn thông báo minh họa và giọng có hỗ trợ AI. |
 | Thumbnail | [A · Plans Changed](thumbnail_1_weekend-plans.jpg), [B · A Rain Check?](thumbnail_2_rain-check.jpg), [C · What Now?](thumbnail_3_change-of-plans.jpg). Ba JPEG 1920 × 1080. Đề xuất A và dùng cùng ảnh làm [bản mặc định](thumbnail_16x9.jpg). [Xem cả ba ở kích thước nhỏ](../../../owner-review/qg7-audio-revision/thumbnail-draft-phone-size.jpg). |
 | Phụ đề | Chưa khóa SRT cho đúng bản bảy chương. |
-| Notebook | [PDF tải nhẹ 6 trang](../../../booklet/Corner-Notebook-Weekend-Plans.pdf) và [trang xem thử](../../../owner-review/qg7-audio-revision/v240-booklet-pages.jpg). PDF đích khoảng 6,35 MB. URL công khai vẫn chưa có. |
+| Notebook | [PDF công khai 6 trang](https://raw.githubusercontent.com/anhembedded/Corner-Stories-English/main/notebooks/ep01-weekend-plans/en/corner-notebook.pdf) · 6,35 MB, HTTP 200 không đăng nhập và SHA-256 trùng bản nguồn. [Quy ước thư mục](https://github.com/anhembedded/Corner-Stories-English/blob/main/AGENTS.md). |
 | Tags | everyday English, English in context, English listening, English comic, A2 English, B1 English, rain check |
 
 ## 2. CTA và cửa sổ kết
 
-Gemma giới thiệu Notebook miễn phí và chỉ khán giả tới bình luận ghim. Chèn URL PDF đã kiểm ở chế độ đăng xuất vào đúng dòng đầu của bình luận trước khi đăng. Repo dự án là riêng tư, nên link repo chỉ dùng để kiểm nội bộ.
+Gemma giới thiệu Notebook miễn phí và chỉ khán giả tới bình luận ghim. URL PDF công khai đã có trong phần mô tả và dòng đầu bình luận ghim của bản nháp YouTube.
 
 Khoảng từ 12:56,500 đến 13:03,500 dành cho màn hình kết, theo bản v2.35 Owner duyệt. Giữ vùng phải cho phần tử Studio nếu cần. Soi trên điện thoại và kiểm phần tử tương tác không che Notebook hay tranh; xử lý khác biệt với AA-24 trong lượt nghiệm thu.
 
@@ -37,6 +37,6 @@ Các tiêu đề như *A Rainy Day* và *My Busy Weekend Routine in Ireland* m�
 - [ ] Xử lý hai mục Major về nguồn âm và đối chiếu thoại, chốt End Screen, chạy lại QG-7 trên đúng file và ghi nhận HG-1 phạm vi bảy chương cùng HG-2.
 - [ ] Chốt phụ đề tiếng Anh theo lời phát của bản khóa.
 - [ ] Chốt một thumbnail, kiểm artwork và chữ ở kích thước điện thoại.
-- [ ] Điền và thử URL Notebook không cần đăng nhập.
+- [x] Điền và thử URL Notebook không cần đăng nhập.
 - [ ] Owner xem/nghe toàn tập 1× trên điện thoại và chốt HG-3.
 - [ ] Khi có quyết định phát hành, đối chiếu SHA, metadata, chapter, CTA và màn hình kết trên Studio.
