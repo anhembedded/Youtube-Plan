@@ -4,7 +4,7 @@
 - **Branch làm việc:** `main` (commit & push thẳng lên `origin/main` theo yêu cầu Owner khi chuyển sang PC; chưa tách worktree riêng cho `AMN-16` — nếu bước sang dựng hàng loạt nhiều tệp/bản cắt song song, tách worktree theo [D-173](../../Decisions/D-173_per-niche-git-worktree-production.md))
 - **Hai đầu việc đang mở:**
   1. **Ali Baba (`long/vi` · ngoài phạm vi `EPIC-049`):** [`05_SCRIPT.md`](Videos/ali-baba-forty-thieves-2026/long/vi/05_SCRIPT.md) (`Rev 2.5 · 🟡 Draft`) & [`05b_VOICE_PRODUCTION.md`](Videos/ali-baba-forty-thieves-2026/long/vi/05b_VOICE_PRODUCTION.md) (`Rev 2.5 Single-Stream · 🟡 Draft`)
-  2. **Aladdin (`short/vi` · thuộc [`EPIC-049`](../../../Tasks/epics/EPIC-049_derisk-world-tales-vietnamese/README.md)):** [`05_SCRIPT.md`](Videos/aladdin-hanna-diyab-2026/short/vi/05_SCRIPT.md) (`v2.0 · 🟡 Draft`) & [`05b_VOICE_PRODUCTION.md`](Videos/aladdin-hanna-diyab-2026/short/vi/05b_VOICE_PRODUCTION.md) (`v2.0 Single-Stream · 🟡 Draft`)
+  2. **Aladdin (`short/vi` · thuộc [`EPIC-049`](../../../Tasks/epics/EPIC-049_derisk-world-tales-vietnamese/README.md)):** [`05_SCRIPT.md`](Videos/aladdin-hanna-diyab-2026/short/vi/05_SCRIPT.md) (`v2.1 · 🟡 Draft`) & [`05b_VOICE_PRODUCTION.md`](Videos/aladdin-hanna-diyab-2026/short/vi/05b_VOICE_PRODUCTION.md) (`v2.1 Single-Stream · 🟡 Draft`)
 
 ---
 
@@ -26,8 +26,8 @@
 4. **Tài khoản ElevenLabs (sau đợt Rev 2.3):** gói `creator`, đã dùng `29.465 / 131.000` credits (**còn `101.535` credits**).
 
 ### 1b. Video ngắn `aladdin-hanna-diyab-2026` (`short/vi` · De-risk `EPIC-049`)
-- Đã nâng Tầng 5 lên **`v2.0` (`D-237` + Single-Stream)** trên `main`: [`05_SCRIPT.md`](Videos/aladdin-hanna-diyab-2026/short/vi/05_SCRIPT.md) (`428` tiếng, `28` câu `T01..T28`, `NR-5 PASS` `<= 25` tiếng/câu; bổ sung `F-11` du ký Vatican 1993, `F-12` bối cảnh Trung Quốc nhưng Sultan, và góc nhìn người kể) và [`05b_VOICE_PRODUCTION.md`](Videos/aladdin-hanna-diyab-2026/short/vi/05b_VOICE_PRODUCTION.md) (`Single-Stream` `§4` gồm `12/28` câu gắn Audio Tags = `42,9%`, `check_voice_sync.py` `0` lỗi). Ngoại suy thời lượng `v2.0` đạt **`~132–145 s`** (khắc phục ngưỡng `120–150 s` `PB-11`).
-- Bản dựng cũ `v1.0` (`VP-036_vi`, `320` tiếng, `73,65s` thô / `88,10s` gồm nghỉ bằng `giongHaiNgoai`) vẫn được giữ nguyên làm mốc so sánh cho tới khi Owner chốt giữ `VP-036_vi` hay thu/dựng `v2.0`. Xem tiếp tại [`EPIC-049C`](../../../Tasks/epics/EPIC-049_derisk-world-tales-vietnamese/incomplete/EPIC-049C_produce-and-measure.md) và [`Videos/README.md`](Videos/README.md).
+- Đã nâng Tầng 5 lên **`v2.1` (`Discovery, Meme & Attribution Pass` · `D-237` Single-Stream)** trên `main`: [`05_SCRIPT.md`](Videos/aladdin-hanna-diyab-2026/short/vi/05_SCRIPT.md) (`432` tiếng, `28` câu `T01..T28`, `NR-5 PASS` câu dài nhất `19` tiếng `<= 25`; giới hạn đúng phạm vi hook bản thảo cổ, dùng `tháng 3/1709` và `từ 1712` theo đối chiếu bổ sung `TIME`/`Horta`/`John Payne`/`AramcoWorld`/`Guardian`, bổ sung `MF-01/MF-02` và `I-01..I-08`) và [`05b_VOICE_PRODUCTION.md`](Videos/aladdin-hanna-diyab-2026/short/vi/05b_VOICE_PRODUCTION.md) (`Single-Stream` `§4` gồm `18/28` câu gắn Audio Tags = `64,3%`, `check_voice_sync.py` `0` lỗi). Ngoại suy thời lượng `v2.1` ở `194` tiếng/phút ≈ `133,6 s` raw + `~13 s` đệm = **`~146,6 s` (`2:27`)** (lưu ý nếu giữ giọng local cũ `260,7` tiếng/phút sẽ chỉ `~112 s`, có thể dưới `120 s`).
+- Bản dựng cũ `v1.0` (`VP-036_vi`, `320` tiếng, `73,65s` thô / `88,10s` gồm nghỉ bằng `giongHaiNgoai`) vẫn được giữ nguyên làm mốc so sánh cho tới khi Owner chốt giữ `VP-036_vi` hay thu/dựng `v2.1`. Xem tiếp tại [`EPIC-049C`](../../../Tasks/epics/EPIC-049_derisk-world-tales-vietnamese/incomplete/EPIC-049C_produce-and-measure.md) và [`Videos/README.md`](Videos/README.md).
 
 ---
 
@@ -45,7 +45,7 @@
    - Không tự suy diễn `QG-5 PASS` khi thiếu Source Dossier hoặc chưa nghe QC đủ `182` tệp.
 
 ### 2b. Aladdin (`short/vi` · `EPIC-049C`)
-- Theo [`EPIC-049C`](../../../Tasks/epics/EPIC-049_derisk-world-tales-vietnamese/incomplete/EPIC-049C_produce-and-measure.md) và `05/05b v2.0`: Owner chốt một trong hai hướng: (1) giữ bản `v1.0` `VP-036_vi` (`88,10 s`) để đăng test nhanh, hoặc (2) duyệt kịch bản **`v2.0` (`428` tiếng, `~132–145 s`)** và chọn giọng (`giongHaiNgoai` hay `Eleven v4`), sau đó sang Tầng 6–8 (thêm hình `F-11`, nâng cấp `IL-7`/`IL-8` `9:16`, màn cuối `§8`) rồi đo `KPI-1..KPI-7`.
+- Theo [`EPIC-049C`](../../../Tasks/epics/EPIC-049_derisk-world-tales-vietnamese/incomplete/EPIC-049C_produce-and-measure.md) và `05/05b v2.1`: Owner chốt một trong hai hướng: (1) giữ bản `v1.0` `VP-036_vi` (`88,10 s`) để đăng test nhanh, hoặc (2) duyệt kịch bản **`v2.1` (`432` tiếng, ngoại suy `~146,6 s` ở `194` tiếng/phút)** và chọn giọng (`giongHaiNgoai` hay `Eleven v4`), sau đó đồng bộ Tầng 6–8 (`B01/B03/B04/B06` caption, thêm hình `F-11`, nâng cấp `IL-7`/`IL-8` `9:16`, title mới và màn cuối `§8`) rồi đo `KPI-1..KPI-7`.
 
 ---
 
