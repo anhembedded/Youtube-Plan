@@ -23,3 +23,5 @@ Sổ đăng ký chung: [Docs/README.md §7](../../README.md#7-source-register).
 | SRC-560 | YouTube Help, "YouTube channel monetization policies" (inauthentic content, reused content) ([bản lưu](../../Evidence/SRC-560.txt)) | Chính sách YouTube | 2026-12-15 |
 | SRC-561 | YouTube Help, "Frequently asked questions about made for kids" ([bản lưu](../../Evidence/SRC-561.txt)) | Chính sách YouTube | 2026-12-15 |
 | SRC-558 | YouTube, trang kết quả tìm kiếm (`hl=en&gl=US`, 12 truy vấn tiếng Việt về *Nghìn lẻ một đêm*, thần thoại Hy Lạp, Bắc Âu, Ai Cập và truyền thuyết Việt; 20 kết quả đầu mỗi truy vấn), lưu ở [SRC-558.tsv](../../Evidence/SRC-558.tsv) | Số đo thị trường, sơ cấp | 2026-12-15 |
+| SRC-638 | Wikisource tiếng Pháp, Galland 1806 tập VI, *Histoire d’Ali Baba* ([bản lưu](../../Evidence/SRC-638.txt)) | Bản số hóa văn bản gốc tiếng Pháp | 2026-12-16 |
+| SRC-639 | Project Gutenberg #37679, *Ali Baba, or the Forty Thieves* ([bản lưu](../../Evidence/SRC-639.txt)) | Văn bản phạm vi công cộng đối chiếu | 2026-12-16 |

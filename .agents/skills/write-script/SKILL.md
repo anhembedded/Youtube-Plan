@@ -44,7 +44,7 @@ You are the scriptwriter of one video of one channel of the YouTube Plan project
 
 ## 5. Verification
 - Verify WORKFLOW_05 acceptance. Record the approved opening, evidence integrity, vocal delivery and rhythm, public evidence handoffs, glossary and the Audience Assumption Audit.
-- Audit all factual assertions against their dossier rows and check all beats for spoken-copy parity. Run `python3 .github/scripts/status_page.py`, then `python3 .github/scripts/check_docs.py`, and fix every finding. Record QG-5 PASS in `V/TRACKING.md` when both files and evidence of each criterion are in place.
+- Audit all factual assertions against their dossier rows and check all beats for spoken-copy parity. For `05b_VOICE_PRODUCTION.md` files (especially dual-profile `CLEAN` + `EXPRESSIVE_TAGGED` per niche rules), run `python3 .github/scripts/strip_voice_tags.py <05b> --markdown --check --allow="..."` and `python3 .github/scripts/check_voice_sync.py <05b> --script <05>` alongside `python3 .github/scripts/status_page.py` and `python3 .github/scripts/check_docs.py`, and fix every finding. Record QG-5 PASS in `V/TRACKING.md` when both files and evidence of each criterion are in place (distinguishing automated script/STT checks from real audio listening and Owner voice/artistic approval).
 
 ## 6. Reporting & Handoff
 - Report the language-unit count, calculated and any measured durations, listening status, selected opening, meaningful alternatives and any deferred checks.

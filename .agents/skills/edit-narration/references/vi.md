@@ -34,5 +34,5 @@ The "after" of row 2 adds "quân đội Mỹ chụp": that is a claim; keep it o
 ## 4. Nhịp và giọng
 - Đọc to cả cảnh. Câu cần lấy hơi giữa chừng thì tách **ở chỗ ý tách**, không tách ở giữa một quan hệ (ai — làm gì — khi nào).
 - Trộn câu ngắn, câu vừa, câu dài hơn; câu ngắn nhất để dành cho chỗ nhấn hay chỗ lặng.
-- Giọng người kể: hiểu biết, bình tĩnh, tò mò, gần gũi. Không giảng bài, không dùng tiếng lóng, không cảm xúc hoá, không kết luận thay người nghe.
+- Giọng người kể: hiểu biết, bình tĩnh, tò mò, gần gũi. Mặc định không giảng bài, không dùng tiếng lóng, không cảm xúc hoá, không kết luận thay người nghe — trừ khi tài liệu Tầng 0 / `Channel/` của chính ngách đang làm quy định rõ phong cách bình luận và ngôn ngữ văn hóa riêng (ví dụ `AMN-16` [D-237](../../../../Docs/Decisions/D-237_amn16-narrator-meme-voice-acting-and-sync-validation.md); tuyệt đối không áp đặt giọng của một ngách sang các ngách khác).
 - Từ vựng trung tính Bắc và Nam; Hán-Việt theo vi-rules §3.

@@ -677,6 +677,42 @@ def check_task_contracts(target_md=None):
             fail(".github/scripts/test_check_docs.py", "contract unit tests failed:\n" + (run.stdout + run.stderr)[-1500:])
 
 
+def check_voice_sync_files(target_md=None):
+    """Enforce CLEAN <-> EXPRESSIVE_TAGGED <-> 05_SCRIPT parity and tag safety on dual-profile / AMN-16 05b files."""
+    script_dir = os.path.dirname(os.path.abspath(__file__))
+    if script_dir not in sys.path:
+        sys.path.insert(0, script_dir)
+    from check_voice_sync import validate_voice_sync
+
+    vs_test = os.path.join(script_dir, "test_check_voice_sync.py")
+    if os.path.exists(vs_test):
+        run = subprocess.run([sys.executable, vs_test], capture_output=True, text=True, cwd=ROOT)
+        if run.returncode != 0:
+            fail(".github/scripts/test_check_voice_sync.py", "voice sync unit tests failed:\n" + (run.stdout + run.stderr)[-1500:])
+
+    files = md_files("Docs/Niches/*/Videos/**/05b_VOICE_PRODUCTION.md")
+    if target_md is not None:
+        tset = set(target_md)
+        files = [f for f in files if f in tset]
+    for path in files:
+        content = read(path)
+        has_dual = bool(re.search(r"^##\s+4b\.", content, re.MULTILINE))
+        has_3b = bool(re.search(r"^##\s+3b\.", content, re.MULTILINE))
+        is_amn16 = path.startswith("Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/")
+        if not (has_dual or is_amn16):
+            continue
+        script_rel = os.path.join(os.path.dirname(path), "05_SCRIPT.md").replace("\\", "/")
+        script_txt = read(script_rel) if os.path.exists(os.path.join(ROOT, script_rel)) else None
+        errs, _ = validate_voice_sync(
+            content,
+            clean_sec4=True if has_dual else False,
+            max_tag_ratio=0.85 if (has_dual or (is_amn16 and not has_3b)) else None,
+            script_text=script_txt,
+        )
+        for err in errs:
+            fail(path, f"voice sync/tag violation: {err}")
+
+
 def check_python():
     """Every Python script of the skills and the guard compiles: a broken edit script fails here, not at render time."""
     for path in md_files(".agents/**/*.py", ".github/**/*.py"):
@@ -839,6 +875,7 @@ def main():
         (check_skill_sizes, ()),
         (check_resume, ()),
         (check_task_contracts, (target_md if args.diff else None,)),
+        (check_voice_sync_files, (target_md if args.diff else None,)),
         (check_python, ()),
     ]
     if args.jobs == 1:

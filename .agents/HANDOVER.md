@@ -1,3 +1,10 @@
+# Bàn giao mới nhất · AMN-16 Ali Baba Short · 2026-12-17
+
+- [Bản dựng thử 80,70 s](../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/preview/ali-baba-full-22-lines.mp4) giữ đủ 22 câu và mix nhạc gốc, Foley, cửa đá, gió và vó. [Handover AMN-16](../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/HANDOVER.md) giữ các mốc duyệt.
+- Chờ Owner duyệt tranh và nghe trên điện thoại. Visual QA, QG-7, HG-2 và HG-3 còn mở trên worktree AMN-16.
+
+---
+
 # Bàn giao AMN-15 Pilot 01 long/en · 2026-12-14 · v2.41
 
 - Bản duyệt hiện hành `C:/Users/hoang/Videos/AMN-15/Pilot01-v235/qg7-audio-revision/pilot01-v241-1080p-review.mp4`. Video 1080p30, 13:03,5, 23.505 frame, 7 chapter. [Hash và QC](../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/qg7-audio-revision/v241-review-evidence.json).

@@ -1,270 +1,269 @@
-# 05b — Hồ sơ Sản xuất Giọng đọc (Voice Production Dossier — Bản ngắn 9:16)
+# 05b — Hồ sơ Sản xuất Giọng đọc `AMN-16` (Bản ngắn 9:16 · v2.1 Single-Stream)
 
-- **Video:** Aladdin không có trong bản gốc, và người kể bị lãng quên (`aladdin-hanna-diyab-2026`)
+- **Video:** Ai đã đưa Aladdin vào Nghìn lẻ một đêm? (`aladdin-hanna-diyab-2026`)
 - **Định dạng:** Bản ngắn 9:16 (`Profile A: Short 9:16`)
 - **Ngôn ngữ:** Tiếng Việt
-- **Ngách:** AMN-16_World-Tales-Retold-Vietnamese
+- **Ngách:** `AMN-16_World-Tales-Retold-Vietnamese`
 - **Ngày lập:** 2026-12-16
-- **Trạng thái:** 🟡 Draft (chuyển từ [S1](../../S1_aladdin-hanna-diyab.md) & [Voice-Lines.md](../../Voice-Lines.md) sang chuẩn Tầng 5 để owner review)
-- **Phiên bản kịch bản đối chiếu:** [05_SCRIPT.md](05_SCRIPT.md) (`v1.0 Draft`, đồng bộ `1:1` với `22` câu `T01..T22`)
+- **Trạng thái:** 🟡 Draft — `v2.1 Single-Stream` (giữ VP-036_vi v1.0; chờ Owner chốt voice & nghiệm thu v2.1 (chưa đo audio))
+- **Phiên bản kịch bản đối chiếu:** [05_SCRIPT.md](05_SCRIPT.md) (`v2.1`, đồng bộ `1:1` mọi `T-ID` `T01..T28`)
 
 ---
 
-## 1. Phương án & Cấu hình Giọng đọc (Voice Settings & Delivery)
+## 1. Phương án & Cấu hình Giọng đọc (Khóa theo Quyết định của Owner)
 
-### Phương án Giọng đọc:
-- [x] Giọng đọc AI (bản dựng hiện có `VP-036_vi` dùng giọng **`giongHaiNgoai`** mã `9a265c41` trong VoiceStudio chạy cục bộ trên máy owner theo [D-225](../../../../../../Decisions/D-225_amn16-aladdin-video-voice-owner-clone-local.md); phương án thay thế là `ElevenLabs v4` giọng `Trung` theo [D-224](../../../../../../Decisions/D-224_amn16-aladdin-video-voice-trung-no-music-be-vietnam-pro.md)).
-- [ ] Giọng đọc người thật / Owner tự thu trực tiếp (không qua nhân bản AI).
+> **Quy tắc khóa cấu hình:** Bản dựng cũ `VP-036_vi` (`v1.0`, `88,10 s`) đang dùng giọng local `giongHaiNgoai` ([D-225](../../../../../../Decisions/D-225_amn16-aladdin-video-voice-owner-clone-local.md)). Nếu Owner duyệt dựng bản `v2.1` (`432` tiếng, mục tiêu `120–150 s` `PB-11`), cần Owner chốt giữa: (a) thu lại bằng `giongHaiNgoai` (không dùng Audio Tags — rút bản `CLEAN` từ `§4`), hoặc (b) thử giọng `Eleven v4` (như `Trọng Nhân` hoặc `Trung`) với Audio Tags trong `§4`.
 
-### Thông số Kỹ thuật (Theo `D-224` & `D-225`):
-| Thông số | Giá trị cấu hình | Tác dụng cảm xúc & Phong cách |
+| Thông số | Giá trị cấu hình | Vai trò diễn xuất & Giới hạn |
 | :--- | :--- | :--- |
-| **Định danh giọng (Voice Name / ID)** | Hiện hành (`D-225`): `giongHaiNgoai` (`9a265c41`, VoiceStudio local) · Dự phòng (`D-224`): `Trung – Soft, Smooth and Narrative` | Giọng người lớn, trầm, chậm vừa; không dùng chất giọng kể chuyện thiếu nhi (`PB-1`, `R-48`). *(Lưu ý: `D-225` chưa lưu mẫu gốc & giấy phép bằng văn bản.)* |
-| **Engine / Model & Ngôn ngữ** | VoiceStudio local (`D-225`) / hoặc `Eleven v4` nếu chuyển sang `Trung` (`D-224`, dùng chữ sạch `0` tag theo `D-212`, không dùng `<break>` SSML) | Ổn định theo từng câu (`22` tệp riêng `VA-06_L1.wav`..`VA-27_L22.wav`). |
-| **Tốc độ đọc (Speed / WPM)** | Đo thật trên `giongHaiNgoai`: `~260,7` tiếng/phút thô (`73,65 s` / `320` tiếng) | Hơi nhanh so với dự toán `144` tiếng/phút (`125–145 s`); kiểm lại sau khi owner review. |
-| **Stability / Similarity / Style** | Không ghi thông số VoiceStudio trong `D-225`; nếu chuyển ElevenLabs `Trung` cần đo & khóa thông số | Giữ đồng nhất màu giọng giữa 22 tệp rời (`D-212`). |
-| **Sắc thái biểu cảm** | Kể chuyện lịch sử điềm tĩnh, rành mạch, giữ độ tò mò ở câu hỏi và khách quan ở giả thuyết | Tránh phô trương hoặc nhấn nhá kiểu truyện cổ tích thiếu nhi. |
-| **Xử lý âm thanh thô** | Chuẩn `vidkit`: đã chuẩn hóa `VP-036_vi` về `-13,9 LUFS` ([Versions.md](../../Versions.md)) | Sạch tiếng; bản đầu không nhạc nền ([D-224](../../../../../../Decisions/D-224_amn16-aladdin-video-voice-trung-no-music-be-vietnam-pro.md)). |
+| **Kiểu kể (`Style-Menu`)** | `K1` (1 giọng kể người lớn xuyên suốt) | Mạch kể lịch sử văn học liền mạch, không giọng thiếu nhi (`PB-1`, `R-48`). |
+| **Voice Name / ID** | *Lịch sử `v1.0`:* `giongHaiNgoai` (`9a265c41`, local [D-225](../../../../../../Decisions/D-225_amn16-aladdin-video-voice-owner-clone-local.md)) · *Đề xuất nếu chuyển TTS diễn xuất `v2.1`:* `Trung` ([D-224](../../../../../../Decisions/D-224_amn16-aladdin-video-voice-trung-no-music-be-vietnam-pro.md)) hoặc `Trọng Nhân` (`suTVCcP9E3x5q1uX2iMu` — **chưa khóa, chờ Owner**) | Giọng trưởng thành, rành mạch, tỉnh bơ ở câu nhận xét, ấm và nghiêm ở đoạn chứng cứ/giả thuyết. |
+| **Model & Ngôn ngữ** | `VoiceStudio local` (rút `CLEAN` từ `§4` bằng `strip_voice_tags.py --markdown`) hoặc `eleven_v4` (`language_code="vi"`, Audio Tags trong `§4` + Request Stitching) | 1 luồng duy nhất trong `§4` (`D-237`). |
+| **Tốc độ & Thời lượng** | Lịch sử v1.0: 260,7 tiếng/phút, 73,65s raw / 88,10s timeline. Ngoại suy v2.1 (432 tiếng): 133.6s raw tại 194 tiếng/phút, +~13s đệm ≈ 146.6s. Nếu local giữ 260,7 tiếng/phút, ≈ 112s toàn bài. | Không khóa timeline hoặc sửa tốc độ/voice khi chưa nghe scratch thật. |
+| **Tập Audio Tags (nếu dùng `eleven_v4`)** | Chỉ dùng trong tập 15 thẻ đã duyệt của AMN-16; bản này: [conversational], [curious], [dryly], [measured], [sober], [surprised], [thoughtful], [warmly] | 0 tag ngoài allowlist; 18/28 ID (64,3%) được gắn tag. Kết quả STT lịch sử không đảm bảo bản mới. |
 
-### 1b. Bản Mô tả Đạo diễn Giọng & Bối cảnh Âm thanh (`AI Voice & Audio Direction Brief`)
-> Đọc như một người kể chuyện lịch sử trưởng thành đang chia sẻ một phát hiện bất ngờ về nguồn gốc văn học cho người lớn nghe. Giữ nhịp điềm tĩnh, nhấn nhẹ ở câu mở nghịch lý (`T01`) và tách rạch ròi giữa dữ kiện đã ghi (`T05–T10`, `T13–T14`) với phần giả thuyết chưa chứng minh (`T16–T18`). Tuyệt đối tránh giọng nũng nịu, lên xuống quá đà kiểu kể chuyện cho trẻ em; không nhạc nền ở bản thử đầu (`D-224`).
+### 1b. Bản Mô tả Đạo diễn Giọng & Bối cảnh Âm thanh (AI Voice & Audio Direction Brief)
+> Người bạn mê khám phá văn học: tò mò, hài tỉnh bơ ở trớ trêu nghề dịch (T05–06), thiếu ghi công (T12), địa chỉ truyện (T16), kèo không thành (T23). Tách rõ câu bình khỏi dữ kiện; không giễu tôn giáo, không gán động cơ cho người thật. Giọng ấm ở hậu vận (T24–28), callback ánh sáng. T18 phát hiện du ký, T19–22 là phép đối chiếu đời thực và truyện, chốt giả thuyết. Không nhạc nền theo D-224, không laugh track, không SFX meme; sound cues chỉ ngoài TTS.
 
 ---
 
-## 2. Từ điển Phiên âm & Xử lý Phát âm (Pronunciation Glossary)
+## 2. Từ điển Phiên âm & Xử lý Phát âm (`Pronunciation Glossary`)
 
-*(Trong văn bản TTS giữ nguyên tên riêng Latin theo `Voice-Lines.md`, còn số liệu lịch sử đã viết thành chữ tiếng Việt. Cần nghe kiểm trên tệp thật `VA-06..VA-27` vì chưa có bản ghi kiểm phát âm chính thức.)*
+*(Giữ nguyên tên riêng Latin trong văn bản TTS; số năm viết thành chữ tiếng Việt; kiểm nghe kỹ từng tên trên audio thật `v2.1`.)*
 
-| Từ ngữ gốc | Dạng đọc TTS | Hướng dẫn đọc & `/IPA/` cho người | Lưu ý kiểm nghe (`§1` / `§3b` / Tầng 8) |
+| Từ ngữ gốc | Dạng đọc TTS | Hướng dẫn đọc & `/IPA/` | Mốc kiểm nghe (`T-ID`) |
 | :--- | :--- | :--- | :--- |
-| Aladdin | `Aladdin` | `a-la-đin` (`/əˈlædɪn/` hoặc quen miệng tiếng Việt) | Kiểm `T01`, `T08`, `T16` không nuốt âm cuối. |
-| *Nghìn lẻ một đêm* | `Nghìn lẻ một đêm` | Đọc tự nhiên, ngắt nhẹ sau cụm | `T01`. |
-| Antoine Galland | `Antoine Galland` | `ăng-toan ga-lăng` (`/ɑ̃.twan ɡa.lɑ̃/`) | Kiểm `T03`, `T08`, `T09`, `T13`: giọng Việt dễ đọc thành `"ga-lan"`; nghe lại take `VA-08`, `VA-13`, `VA-14`, `VA-18`. |
-| Hanna Diyab | `Hanna Diyab` | `han-na đi-áp` (`/ˈhænə diˈjɑːb/`) | Kiểm `T06`, `T08`, `T10`, `T11`, `T14`, `T15`, `T16`, `T19`: nhất quán giữa các tệp. |
-| Aleppo | `Aleppo` | `a-lép-pô` (`/əˈlɛpoʊ/`) | Kiểm `T05`, `T15`, `T17`, `T19`. |
-| Paul Lucas | `Paul Lucas` | `pôn lu-ca` (`/pɔl ly.ka/`) | Kiểm `T07`: tránh đọc kiểu tiếng Anh `"pôl lu-cớt"` lệch bối cảnh Pháp nếu không thống nhất. |
-| Ali Baba | `Ali Baba` | `a-li ba-ba` | Kiểm `T08`. |
-| Versailles | `Versailles` | `véc-xây` (`/vɛʁ.saj/`) | Kiểm `T17` (`VA-22`): rất dễ bị đọc sai thành `"vơ-sai-lờ"`. |
-| Paulo Lemos Horta | `Paulo Lemos Horta` | `pao-lô lê-mốt ho-ta` | Kiểm `T18` (`VA-23`): rà trôi chảy cụm 3 từ. |
-| 25/3/1709 / đầu 1710s | `hai mươi lăm tháng Ba năm một nghìn bảy trăm lẻ chín` / `đầu những năm một nghìn bảy trăm mười` | Đọc trọn số tiếng Việt đã triển khai | `T05`, `T09`. |
+| Aladdin | `Aladdin` | `a-la-đin` (`/əˈlædɪn/`) | `T01–04, T10, T13, T19–20, T27–28` |
+| Antoine Galland / Galland | `Antoine Galland` / `Galland` | `ăng-toan ga-lăng` (`/ɑ̃.twan ɡa.lɑ̃/`) | `T02, T04, T10, T15, T28` |
+| Hanna Diyab / Diyab | `Hanna Diyab` / `Diyab` | `han-na đi-áp` (`/ˈhænə diˈjɑːb/`) | `T08, T10, T13, T17–18, T20, T24, T27–28` |
+| Aleppo / Paris | `Aleppo` / `Paris` | `a-lép-pô` / `pa-ri` | `T07, T17, T24–25` |
+| Paul Lucas / Lucas | `Paul Lucas` / `Lucas` | `pôn lu-ca` (`/pɔl ly.ka/`) | `T09, T21, T23` |
+| Ali Baba | `Ali Baba` | `a-li ba-ba` | `T10` |
+| Sultan | `Sultan` | `xun-tan` (`/ˈsʌltən/`) | `T16` (kiểm nghe kỹ) |
+| Jérôme Lentin | `Jérôme Lentin` | `giê-rôm lăng-tanh` (`/ʒe.ʁom lɑ̃.tɛ̃/`) | `T18` (bắt buộc kiểm take thật) |
+| Vatican | `Vatican` | `va-ti-căng` (`/ˈvætɪkən/`) | `T18` (kiểm take thật) |
+| Paulo Lemos Horta | `Paulo Lemos Horta` | `pao-lô lê-mốt ho-ta` | `T19` |
+| Versailles | `Versailles` | `véc-xây` (`/vɛʁ.saj/`) | `T21` (tránh đọc `"vơ-sai-lờ"`) |
+| deadline / content / credit | `deadline` / `content` / `credit` | Đọc gọn như giao tiếp Việt, không đánh vần; nghe kiểm TTS | `T06, T12` |
+| Năm 1709 / 1712 / 1993 | Đọc trọn bằng chữ | `một nghìn bảy trăm lẻ chín` / `một nghìn bảy trăm mười hai` / `một nghìn chín trăm chín mươi ba` | `T07, T11, T18` |
 
 ---
 
-## 3. Quy ước Điểm dừng, Nhịp thở & Chia lớp Timeline (`D-212`)
+## 3. Quy ước Ngắt nghỉ & Chỉ đạo Diễn xuất theo Cụm Beat
 
-- **Chuẩn gửi model & Tag Allowlist:** Sử dụng `100%` chữ sạch `0` thẻ `[...]` trong cả `§3b` và `§4` (`--allow=""`). Không dùng `<break>` SSML hay `[nghỉ ngắn]` / `[nghỉ vừa]` bên trong văn bản TTS (khắc phục so với `S1 §2`).
-- **Khoảng lặng tách ngoài tệp thu (`VP-036_vi/timeline.json`):** Tổng khoảng nghỉ đang ghép trên timeline là `14,45 s` (cộng `73,65 s` WAV = `88,10 s` tổng thời lượng video):
-  - `T01`: bắt đầu tại `0.20 s` (`start: 0.2`).
-  - `T02`: sau `T01` cộng `0.60 s` *(S1: nghỉ ngắn)*.
-  - `T03`: sau `T02` cộng `0.85 s` *(đầu cảnh SC-2)*.
-  - `T04`: sau `T03` cộng `0.35 s` *(câu liền)*.
-  - `T05`: sau `T04` cộng `0.85 s` *(đầu cảnh SC-3)*.
-  - `T06`: sau `T05` cộng `0.60 s` *(nghỉ ngắn)*.
-  - `T07`: sau `T06` cộng `0.35 s` *(câu liền)*.
-  - `T08`: sau `T07` cộng `0.85 s` *(đầu cảnh SC-4)*.
-  - `T09`: sau `T08` cộng `0.60 s` *(nghỉ ngắn)*.
-  - `T10`: sau `T09` cộng `0.35 s` *(câu liền)*.
-  - `T11`: sau `T10` cộng `0.85 s` *(đầu cảnh SC-5)*.
-  - `T12`: sau `T11` cộng `1.00 s` *(nghỉ vừa sau câu hỏi)*.
-  - `T13`, `T14`, `T15`: mỗi câu cách câu trước `0.35 s`.
-  - `T16`: sau `T15` cộng `0.85 s` *(đầu cảnh SC-6)*.
-  - `T17`: sau `T16` cộng `0.60 s` *(nghỉ ngắn)*.
-  - `T18`: sau `T17` cộng `1.00 s` *(nghỉ vừa trước chốt giả thuyết)*.
-  - `T19`: sau `T18` cộng `0.85 s` *(đầu cảnh SC-7)*.
-  - `T20`: sau `T19` cộng `0.35 s` *(câu liền)*.
-  - `T21`: sau `T20` cộng `0.85 s` *(đầu cảnh SC-8)*.
-  - `T22`: sau `T21` cộng `0.85 s` *(đầu cảnh SC-9)*; giữ thêm khoảng `~0,79 s` cuối hình trên tổng `88,10 s`.
+- **Single-Stream (D-212 + D-237):** §4 là nguồn TTS duy nhất; local giongHaiNgoai dùng CLEAN từ strip_voice_tags.py --markdown; engine có hỗ trợ tag dùng payload tagged. Không nhúng <break>, [pause], BANNED_TAGS, mã F/H/I hoặc sound cues vào block text.
+- **Sound Descriptors & Anti-Fake-SFX:** không nhạc nền (D-224), không laugh track/âm meme. Giữ Foley hiếm, nhỏ, chỉ khi có hình tương ứng; không che lời. Khoảng lặng tách ngoài WAV/timeline.json, budget ~13s cả khoảng giữa ID/beat và màn nguồn 2,5s; timecode §4 ngoại suy, chưa đo. Gợi ý 0,2–0,4s giữa ID, 0,4–0,6s chuyển beat hoặc cue đặc biệt; không cộng trùng các khoảng nghỉ.
+- **Meme & Cultural Relevance:** 05 §1b ghi MF-01/02; nghiên cứu nguồn công khai sau khi tìm group Facebook bị chặn. Không đưa slang tràn lan; dùng deadpan T05–06/T12/T16, ấm ở T24/T26–27.
+- **Voice Quality:** khi local không hỗ trợ tag vẫn cần thực hiện ý đồ diễn xuất bằng nhịp câu, context stitching nếu có và mix, không xem strip tag là bỏ diễn xuất. Nếu không tự nhiên, đề xuất chỉnh câu cùng 05/05b, không tự đổi engine/giọng.
+
+### 3a. Chỉ đạo Diễn xuất Từng Cụm Beat (5 Yếu tố)
+
+| Beat | Dải T-ID | Ý đồ | Cảm xúc / thái độ | Nhịp & chuyển tông |
+| :---: | :---: | :--- | :--- | :--- |
+| B01 | T01–T03 | Nghịch lý có giới hạn, khơi tò mò chứ không khẳng định Aladdin hoàn toàn vắng mặt trong bộ truyện. | bất ngờ, tỉnh bơ → khách quan | Cue theo T-ID trong §4. |
+| B02 | T04–T06 | Sự cố xuất bản dẫn tới cuộc đi tìm truyện mới, hài theo ngôn ngữ công việc. | trớ trêu, hài khô | Cue theo T-ID trong §4. |
+| B03 | T07–T09 | Giới thiệu đúng nhân vật, giữ mốc tháng và nơi gặp, không biến ngày chưa thống nhất thành dữ kiện cố định. | thân mật, tôn trọng | Cue theo T-ID trong §4. |
+| B04 | T10–T12 | Công lao người kể đối lập việc không được ghi công trong sách; không suy diễn Galland cố ý xóa tên. | châm biếm kín | Cue theo T-ID trong §4. |
+| B05 | T13–T17 | Chuyển sang câu đố nguồn gốc và sự pha trộn địa lý, không biến hai ghi chép thành mâu thuẫn giả. | tò mò, công tâm | Cue theo T-ID trong §4. |
+| B06 | T18–T22 | Du ký là chứng cứ có thật; sự tương đồng đời Diyab và truyện là giả thuyết cần phân biệt. | bất ngờ → nghiêm | Cue theo T-ID trong §4. |
+| B07 | T23–T25 | Lời hứa không thành, Diyab tự xây dựng hậu vận; callback thần đèn không trêu nỗi khó khăn. | đồng cảm, ấm | Cue theo T-ID trong §4. |
+| B08 | T26–T27 | Trả payoff thông qua ẩn dụ người cầm đèn và người đưa truyện ra ánh sáng. | lắng, chân thành | Cue theo T-ID trong §4. |
+| B09 | T28–T28 | Câu hỏi về ghi công gắn trực tiếp với chủ đề, không biến nguồn gốc chưa rõ thành bình chọn tác giả duy nhất. | gợi mở | Cue theo T-ID trong §4. |
 
 ---
 
-## 3b. Danh mục Một tệp mỗi câu (`D-212` — Chữ sạch `0` tag, `T01..T22`)
+## 4. Kịch bản Giọng đọc theo Beat (`D-212` · Single Source + Audio Tags)
 
-| Mã (`L-ID`) | Beat | Người nói | Lời | Tệp | Chỉ dẫn sắc thái (Delivery Cue) |
-| :---: | :---: | :---: | :--- | :--- | :--- |
-| `T01` (`L1`) | `B01` | Narrator | Aladdin không có trong Nghìn lẻ một đêm. | `voice/VA-06_L1.wav` | Mở khẳng định dứt khoát, nhấn nhẹ "không có" |
-| `T02` (`L2`) | `B01` | Narrator | Chưa ai tìm thấy một bản thảo nào của truyện này có trước bản in của người dịch người Pháp. | `voice/VA-07_L2.wav` | Rành mạch, nối giải thích cho câu mở |
-| `T03` (`L3`) | `B02` | Narrator | Người đưa nó vào sách là Antoine Galland, học giả người Pháp. | `voice/VA-08_L3.wav` | Điểm tĩnh, giới thiệu nhân vật lịch sử |
-| `T04` (`L4`) | `B02` | Narrator | Ông dịch bộ truyện từ một bản thảo Ả Rập còn dở dang, và đến một lúc, ông hết truyện để dịch. | `voice/VA-09_L4.wav` | Kể mạch tự nhiên, nhấn nhẹ nút thắt "hết truyện" |
-| `T05` (`L5`) | `B03` | Narrator | Ngày hai mươi lăm tháng Ba năm một nghìn bảy trăm lẻ chín, ở Paris, ông gặp một thanh niên khoảng hai mươi tuổi từ Aleppo. | `voice/VA-10_L5.wav` | Rõ mốc ngày, không đọc dồn |
-| `T06` (`L6`) | `B03` | Narrator | Tên anh là Hanna Diyab. | `voice/VA-11_L6.wav` | Chậm rãi, làm rõ tên riêng |
-| `T07` (`L7`) | `B03` | Narrator | Anh đi cùng nhà du hành người Pháp Paul Lucas, làm bạn đồng hành và thông dịch. | `voice/VA-12_L7.wav` | Đều, cung cấp vai trò bối cảnh |
-| `T08` (`L8`) | `B04` | Narrator | Qua những buổi gặp riêng, Diyab kể cho Galland nhiều truyện, trong đó có Aladdin và Ali Baba. | `voice/VA-13_L8.wav` | Nhịp kể liên tục, nhấn hai tên truyện quen |
-| `T09` (`L9`) | `B04` | Narrator | Galland in chúng vào đầu những năm một nghìn bảy trăm mười. | `voice/VA-14_L9.wav` | Rõ mốc thời gian |
-| `T10` (`L10`) | `B04` | Narrator | Tên Diyab không có trong sách. | `voice/VA-15_L10.wav` | Ngắn gọn, tạo độ chênh lặng lẽ |
-| `T11` (`L11`) | `B05` | Narrator | Diyab lấy câu chuyện từ đâu? | `voice/VA-16_L11.wav` | Câu hỏi tò mò, mở khoảng lặng sau câu |
-| `T12` (`L12`) | `B05` | Narrator | Các học giả chưa biết. | `voice/VA-17_L12.wav` | Thẳng thắn, dứt khoát |
-| `T13` (`L13`) | `B05` | Narrator | Theo nhật ký của Galland, ông nghe Diyab kể. | `voice/VA-18_L13.wav` | Khách quan, tách vế nguồn 1 |
-| `T14` (`L14`) | `B05` | Narrator | Một nguồn khác ghi rằng Diyab đưa cho ông một bản thảo. | `voice/VA-19_L14.wav` | Khách quan, tách vế nguồn 2 |
-| `T15` (`L15`) | `B05` | Narrator | Có thể Diyab ghép truyện từ những người kể ở Aleppo và dọc đường đi Paris, và cũng có thể ông tìm được một bản thảo nay đã mất. | `voice/VA-20_L15.wav` | Suy ngẫm có chừng mực |
-| `T16` (`L16`) | `B06` | Narrator | Một giả thuyết gần đây cho rằng Aladdin mang trải nghiệm của chính Diyab. | `voice/VA-21_L16.wav` | Mở giả thuyết, giữ khoảng cách học thuật |
-| `T17` (`L17`) | `B06` | Narrator | Một chàng trai nghèo ở Aleppo, bị đuổi khỏi nghề buôn vải, rồi đứng trước sự xa hoa của Versailles. | `voice/VA-22_L17.wav` | Gợi tương phản hình ảnh hai thế giới |
-| `T18` (`L18`) | `B06` | Narrator | Đó là giả thuyết của học giả Paulo Lemos Horta, chưa phải điều đã được chứng minh. | `voice/VA-23_L18.wav` | Chốt giới hạn chứng cứ rõ ràng |
-| `T19` (`L19`) | `B07` | Narrator | Diyab sau đó trở về Aleppo. | `voice/VA-24_L19.wav` | Hạ nhịp nhẹ, kết thúc quãng Paris |
-| `T20` (`L20`) | `B07` | Narrator | Một cuộc điều tra dân số cho thấy ông có một trong những ngôi nhà lớn của thành phố. | `voice/VA-25_L20.wav` | Bình thản, khép lại tiểu sử |
-| `T21` (`L21`) | `B08` | Narrator | Lần sau nghe một câu chuyện quen, thử hỏi ai là người kể đầu tiên, và vì sao tên họ không còn. | `voice/VA-26_L21.wav` | Gửi thông điệp suy ngẫm trực tiếp tới người nghe |
-| `T22` (`L22`) | `B09` | Narrator | Có câu chuyện nào bạn thuộc nằm lòng, mà không biết ai kể đầu tiên? | `voice/VA-27_L22.wav` | Câu hỏi mở kết thúc, không thúc giục tương tác |
+*(1 luồng duy nhất dạng section & subsection; giữ tên file dự kiến `voice/T01_narrator_b01.wav`..`voice/T28_narrator_b09.wav` cho đợt dựng `v2.1` để không đè nhầm `VA-06..27.wav` của `VP-036_vi` `v1.0`. Kiểm bằng `check_voice_sync.py <05b> --script <05> --max-tag-ratio 0.85`.)*
+
+### `B01` (`~0:00–0:14` · `40` tiếng) — Phát hiện: Aladdin không có trong bản thảo gốc · `T01–T03`
+- **Diễn xuất:** Nghịch lý có giới hạn, khơi tò mò chứ không khẳng định Aladdin hoàn toàn vắng mặt trong bộ truyện.
+- **Âm thanh / nhịp beat:** Vào lời ở 0,15 s; T01 đọc rõ và nhanh vừa, chừa 0,25 s; T02 deadpan, không SFX meme; nếu có chuyển trang, chỉ tiếng giấy rất nhẹ sau lời. T03 giữ giọng rõ phạm vi chứng cứ.
+
+**`T01`** (`Narrator`) -> `voice/T01_narrator_b01.wav` *(`Bật nghịch lý ngay; rõ Aladdin, không gào.`)*
+```text
+[surprised] Aladdin không có trong bản thảo cổ.
+```
+
+**`T02`** (`Narrator`) -> `voice/T02_narrator_b01.wav` *(`Như mở sách tra thật; tỉnh bơ, nhấn mỏi tay nhẹ, không giả kể trải nghiệm kiểm nguồn tận tay.`)*
+```text
+[dryly] Trong bản thảo Nghìn lẻ một đêm mà Galland dùng, lật tìm Aladdin mỏi tay cũng không thấy.
+```
+
+**`T03`** (`Narrator`) -> `voice/T03_narrator_b01.wav` *(`Chốt phạm vi chứng cứ; không ám chỉ truyện không hề tồn tại trước đó.`)*
+```text
+Đến nay, chưa tìm được bản chép tay Aladdin nào trước bản in tiếng Pháp.
+```
+
+### `B02` (`~0:14–0:31` · `49` tiếng) — Antoine Galland hết truyện để dịch · `T04–T06`
+- **Diễn xuất:** Sự cố xuất bản dẫn tới cuộc đi tìm truyện mới, hài theo ngôn ngữ công việc.
+- **Âm thanh / nhịp beat:** Không nhạc nền theo D-224; T05 ngắt 0,20 s trước Khê rồi; T06 nói như tổng kết deadline, nhấn vế không qua tay người dịch. Một tiếng lật trang thật khẽ lúc đổi hình, không tiếng thông báo điện thoại.
+
+**`T04`** (`Narrator`) -> `voice/T04_narrator_b02.wav` *(`Giới thiệu Galland rõ, kéo sang chuyện xuất bản.`)*
+```text
+Người đưa Aladdin vào bộ truyện là học giả Pháp Antoine Galland.
+```
+
+**`T05`** (`Narrator`) -> `voice/T05_narrator_b02.wav` *(`Nói như đồng cảm deadline, chừa một nhịp rất ngắn trước Khê rồi.`)*
+```text
+[conversational] Ông dịch hết truyện trong bản thảo, độc giả vẫn muốn đọc tiếp. Khê rồi.
+```
+
+**`T06`** (`Narrator`) -> `voice/T06_narrator_b02.wav` *(`Ngữ điệu như báo cáo công việc; không kéo dài deadline hay cười giả.`)*
+```text
+[dryly] Nhà xuất bản tự chèn truyện Thổ Nhĩ Kỳ vào tập tám. Một pha xử lý deadline không qua tay người dịch.
+```
+
+### `B03` (`~0:31–0:45` · `42` tiếng) — Cuộc gặp tại Paris (tháng 3/1709) · `T07–T09`
+- **Diễn xuất:** Giới thiệu đúng nhân vật, giữ mốc tháng và nơi gặp, không biến ngày chưa thống nhất thành dữ kiện cố định.
+- **Âm thanh / nhịp beat:** T07–09 không đệm hài; chừa 0,30 s trước tên Hanna Diyab. Nếu có cut đường phố, nền không gian thưa, tránh tiếng đám đông che tên.
+
+**`T07`** (`Narrator`) -> `voice/T07_narrator_b03.wav` *(`Kể rõ mốc tháng, không khẳng định ngày gặp lần đầu.`)*
+```text
+Tháng Ba năm một nghìn bảy trăm lẻ chín, ông gặp một chàng trai từ Aleppo tại Paris.
+```
+
+**`T08`** (`Narrator`) -> `voice/T08_narrator_b03.wav` *(`Chừa khoảng cho tên ở giữa; tôn trọng người kể trẻ.`)*
+```text
+[warmly] Tên anh là Hanna Diyab. Mới khoảng hai mươi tuổi.
+```
+
+**`T09`** (`Narrator`) -> `voice/T09_narrator_b03.wav` *(`Giới thiệu vai trò tự nhiên.`)*
+```text
+Anh theo nhà du hành Paul Lucas, vừa đồng hành vừa làm thông dịch.
+```
+
+### `B04` (`~0:45–1:00` · `43` tiếng) — Diyab kể truyện, sách in không ghi công · `T10–T12`
+- **Diễn xuất:** Công lao người kể đối lập việc không được ghi công trong sách; không suy diễn Galland cố ý xóa tên.
+- **Âm thanh / nhịp beat:** T10–11 rõ thông tin; T12 chừa 0,25 s trước câu Content có, credit thì không, đọc [dryly] bằng voice trần. Không tiếng lỗi, chuông hay laughter; giữ nhịp sang câu hỏi T13.
+
+**`T10`** (`Narrator`) -> `voice/T10_narrator_b04.wav` *(`Nhịp đến sự bất ngờ, không đọc như danh sách.`)*
+```text
+Diyab kể cho Galland nhiều truyện, trong đó có cả Aladdin và Ali Baba.
+```
+
+**`T11`** (`Narrator`) -> `voice/T11_narrator_b04.wav` *(`Nêu mốc in đầu tiên của nhóm truyện; không gom thời điểm in Ali Baba thành năm 1712.`)*
+```text
+Từ năm một nghìn bảy trăm mười hai, những truyện ấy lần lượt được in.
+```
+
+**`T12`** (`Narrator`) -> `voice/T12_narrator_b04.wav` *(`Nói như nhận xét một bài đăng hiện đại; giữa hai câu ngắt nhẹ, không gán Galland cố tình xóa tên.`)*
+```text
+[dryly] Người kể lại không được ghi công trong sách. Content có, credit thì không.
+```
+
+### `B05` (`~1:00–1:25` · `76` tiếng) — Dấu vết kể miệng và chữ viết & Bối cảnh Trung Quốc (`F-12`) · `T13–T17`
+- **Diễn xuất:** Chuyển sang câu đố nguồn gốc và sự pha trộn địa lý, không biến hai ghi chép thành mâu thuẫn giả.
+- **Âm thanh / nhịp beat:** T13 chừa 0,55–0,65 s lấy câu hỏi; T14–15 rành mạch, T16 [dryly] ở địa chỉ và Sultan như nhận xét văn học, không giễu văn hóa. T17 hạ tông ở có thể. Không nhạc kịch tính.
+
+**`T13`** (`Narrator`) -> `voice/T13_narrator_b05.wav` *(`Mở vòng tò mò thứ hai; chừa khoảng lặng.`)*
+```text
+[curious] Nhưng Diyab lấy Aladdin từ đâu?
+```
+
+**`T14`** (`Narrator`) -> `voice/T14_narrator_b05.wav` *(`Nói thẳng mức độ bất định, không tạo vẻ huyền bí giả.`)*
+```text
+[measured] Đây mới là phần khó: chính giới nghiên cứu cũng chưa biết.
+```
+
+**`T15`** (`Narrator`) -> `voice/T15_narrator_b05.wav` *(`Đọc như đối chiếu hồ sơ, rõ cả kể miệng lẫn viết tay.`)*
+```text
+Nhật ký Galland nhắc cả lời kể miệng lẫn bản viết tay. Bản ấy chưa được tìm thấy.
+```
+
+**`T16`** (`Narrator`) -> `voice/T16_narrator_b05.wav` *(`Tò mò tỉnh bơ ở sự pha trộn địa lý văn học, không giễu tôn giáo hay coi xã hội Hồi giáo ở Trung Quốc là bất khả.`)*
+```text
+[dryly] Truyện ghi địa chỉ Trung Quốc. Mở trang ra lại gặp Sultan và cả một xã hội theo phong tục Hồi giáo.
+```
+
+**`T17`** (`Narrator`) -> `voice/T17_narrator_b05.wav` *(`Nhấn có thể, không chốt đáp án.`)*
+```text
+[thoughtful] Diyab có thể gom truyện trên đường sang Paris, hoặc truyền lại một bản thảo nay đã mất.
+```
+
+### `B06` (`~1:25–1:54` · `90` tiếng) — Du ký Vatican (`F-11`) & Giả thuyết Horta (`H-1`) · `T18–T22`
+- **Diễn xuất:** Du ký là chứng cứ có thật; sự tương đồng đời Diyab và truyện là giả thuyết cần phân biệt.
+- **Âm thanh / nhịp beat:** T18 sáng giọng, tránh effect bùng nổ; T19–21 tăng tò mò nhẹ ở phép đối chiếu tiệm vải và Versailles, chỉ Foley giấy nếu khung có tư liệu. Trước T22 chừa 0,35 s, [sober] nói rõ giới hạn giả thuyết.
+
+**`T18`** (`Narrator`) -> `voice/T18_narrator_b06.wav` *(`Bật bất ngờ ở phát hiện mới; rõ năm và tên, không gào.`)*
+```text
+[surprised] Năm một nghìn chín trăm chín mươi ba, Jérôme Lentin nhận diện du ký Diyab tại thư viện Vatican.
+```
+
+**`T19`** (`Narrator`) -> `voice/T19_narrator_b06.wav` *(`Đặt giả thuyết từ đầu, kể như cùng khán giả đối chiếu.`)*
+```text
+[curious] Học giả Paulo Lemos Horta đặt giả thuyết: Aladdin có mượn một phần đời người kể?
+```
+
+**`T20`** (`Narrator`) -> `voice/T20_narrator_b06.wav` *(`Đối lập hai vế vừa đủ; không kết luận.`)*
+```text
+Trong truyện, Aladdin được hứa cho một tiệm vải. Ngoài đời, Diyab từng mất chỗ học việc ở một nhà buôn vải.
+```
+
+**`T21`** (`Narrator`) -> `voice/T21_narrator_b06.wav` *(`Nói như một liên tưởng từ dữ kiện; giữ giọng tò mò, không xác nhận là nguyên mẫu.`)*
+```text
+Rồi anh cùng Lucas vào cung điện Versailles, khiến ta liên tưởng tới cung điện trong truyện.
+```
+
+**`T22`** (`Narrator`) -> `voice/T22_narrator_b06.wav` *(`Chuyển tông rõ, hai câu dứt khoát.`)*
+```text
+[sober] Nhưng giống nhau chưa có nghĩa là cùng một người. Đó vẫn chỉ là giả thuyết.
+```
+
+### `B07` (`~1:54–2:11` · `51` tiếng) — Lời hứa của Lucas không thành & Diyab về Aleppo · `T23–T25`
+- **Diễn xuất:** Lời hứa không thành, Diyab tự xây dựng hậu vận; callback thần đèn không trêu nỗi khó khăn.
+- **Âm thanh / nhịp beat:** T23 chốt kèo không thành, T24 ấm và chậm vừa ở câu Không có thần đèn nào xuất hiện; T25 chân thành. Không dùng fail SFX, nhạc chiến thắng hay tiếng cười.
+
+**`T23`** (`Narrator`) -> `voice/T23_narrator_b07.wav` *(`Khẩu ngữ nhẹ, không gán Lucas quên hay cố tình lừa.`)*
+```text
+[conversational] Lucas hứa xin cho anh một chân ở thư viện hoàng gia. Kèo ấy không thành.
+```
+
+**`T24`** (`Narrator`) -> `voice/T24_narrator_b07.wav` *(`Callback thần đèn như một ẩn dụ; ấm và trân trọng, không cười.`)*
+```text
+[warmly] Không có thần đèn nào xuất hiện. Diyab trở về Aleppo và làm lại từ đầu.
+```
+
+**`T25`** (`Narrator`) -> `voice/T25_narrator_b07.wav` *(`Ghi nhận hậu vận, không phóng đại hay suy luận giàu lên nhờ truyện.`)*
+```text
+Điều tra dân số sau này ghi nhận ông có một trong những ngôi nhà khá lớn ở Aleppo.
+```
+
+### `B08` (`~2:11–2:20` · `27` tiếng) — Ý mang theo (`PB-10`) · `T26–T27`
+- **Diễn xuất:** Trả payoff thông qua ẩn dụ người cầm đèn và người đưa truyện ra ánh sáng.
+- **Âm thanh / nhịp beat:** T26 lắng, đọc như suy nghĩ vừa chợt thấy; T27 để tên Hanna Diyab rơi rõ, không kéo bi lụy. Khoảng lặng 0,35–0,45 s sang câu hỏi.
+
+**`T26`** (`Narrator`) -> `voice/T26_narrator_b08.wav` *(`Chậm tự nhiên, giọng thật, callback ánh sáng.`)*
+```text
+[thoughtful] Ta nhớ mãi người cầm đèn, nhưng ít khi nhớ người đưa câu chuyện ra ánh sáng.
+```
+
+**`T27`** (`Narrator`) -> `voice/T27_narrator_b08.wav` *(`Nhắc tên rõ, tôn trọng cả vai trò của Galland; không gọi Diyab người đầu tiên trong lịch sử.`)*
+```text
+[warmly] Với Aladdin, người ấy có một cái tên: Hanna Diyab.
+```
+
+### `B09` (`~2:20–2:27` · `14` tiếng) — Câu hỏi kết (`PB-9`) · `T28`
+- **Diễn xuất:** Câu hỏi về ghi công gắn trực tiếp với chủ đề, không biến nguồn gốc chưa rõ thành bình chọn tác giả duy nhất.
+- **Âm thanh / nhịp beat:** T28 gợi mở tự nhiên; sau lời giữ 2,5 s màn nguồn/ghi công không có nhạc. Tổng khoảng đệm là budget ~13 s, khóa lại theo audio.
+
+**`T28`** (`Narrator`) -> `voice/T28_narrator_b09.wav` *(`Hỏi mở về ghi công, không ép lựa chọn hay tương tác.`)*
+```text
+[curious] Nếu đề tên trên bìa Aladdin, bạn sẽ ghi Galland, Diyab, hay cả hai?
+```
 
 ---
 
-## 4. Khối TTS Từng Câu theo Beat (`D-212` · `T01..T22` · `0` tag)
-
-### `B01` / `SC-1` (`S1: 0:00–0:12` · `28` tiếng · `6,32 s` WAV thô)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Vào thẳng phát hiện nghịch lý, không dạo đầu; giữ tông điềm tĩnh nhưng sắc nét ở câu đầu.
-- **Âm thanh nền đi kèm:** Không nhạc (`D-224`); `0,20 s` im lặng trước `T01`, `0,60 s` trước `T02`.
-
-**`T01`** -> `voice/VA-06_L1.wav` *(`1,89 s` đo thật · Nhấn khẳng định mở đầu)*
-```text
-Aladdin không có trong Nghìn lẻ một đêm.
-```
-
-**`T02`** -> `voice/VA-07_L2.wav` *(`4,43 s` đo thật · Giải thích rành mạch)*
-```text
-Chưa ai tìm thấy một bản thảo nào của truyện này có trước bản in của người dịch người Pháp.
-```
-
-### `B02` / `SC-2` (`S1: 0:12–0:26` · `34` tiếng · `7,40 s` WAV thô)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giới thiệu Galland tự nhiên, làm rõ nút thắt "hết truyện để dịch".
-- **Âm thanh nền đi kèm:** Không nhạc; `0,85 s` trước `T03`, `0,35 s` trước `T04`.
-
-**`T03`** -> `voice/VA-08_L3.wav` *(`3,01 s` đo thật · Giới thiệu nhân vật)*
-```text
-Người đưa nó vào sách là Antoine Galland, học giả người Pháp.
-```
-
-**`T04`** -> `voice/VA-09_L4.wav` *(`4,40 s` đo thật · Kể nối tiếp)*
-```text
-Ông dịch bộ truyện từ một bản thảo Ả Rập còn dở dang, và đến một lúc, ông hết truyện để dịch.
-```
-
-### `B03` / `SC-3` (`S1: 0:26–0:46` · `48` tiếng · `11,22 s` WAV thô)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Tách rõ ngày tháng và hai tên riêng `Hanna Diyab`, `Paul Lucas`.
-- **Âm thanh nền đi kèm:** Không nhạc; `0,85 s` trước `T05`, `0,60 s` trước `T06`, `0,35 s` trước `T07`.
-
-**`T05`** -> `voice/VA-10_L5.wav` *(`6,03 s` đo thật · Rõ mốc thời gian & địa điểm)*
-```text
-Ngày hai mươi lăm tháng Ba năm một nghìn bảy trăm lẻ chín, ở Paris, ông gặp một thanh niên khoảng hai mươi tuổi từ Aleppo.
-```
-
-**`T06`** -> `voice/VA-11_L6.wav` *(`1,48 s` đo thật · Chậm rãi, gọi tên)*
-```text
-Tên anh là Hanna Diyab.
-```
-
-**`T07`** -> `voice/VA-12_L7.wav` *(`3,71 s` đo thật · Bổ sung vai trò)*
-```text
-Anh đi cùng nhà du hành người Pháp Paul Lucas, làm bạn đồng hành và thông dịch.
-```
-
-### `B04` / `SC-4` (`S1: 0:46–1:01` · `36` tiếng · `9,14 s` WAV thô)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Chuyển nhẹ từ chuyện kể riêng sang bản in không có tên tác giả kể.
-- **Âm thanh nền đi kèm:** Không nhạc; `0,85 s` trước `T08`, `0,60 s` trước `T09`, `0,35 s` trước `T10`.
-
-**`T08`** -> `voice/VA-13_L8.wav` *(`4,60 s` đo thật · Nhịp kể đều)*
-```text
-Qua những buổi gặp riêng, Diyab kể cho Galland nhiều truyện, trong đó có Aladdin và Ali Baba.
-```
-
-**`T09`** -> `voice/VA-14_L9.wav` *(`2,86 s` đo thật · Rõ thập niên)*
-```text
-Galland in chúng vào đầu những năm một nghìn bảy trăm mười.
-```
-
-**`T10`** -> `voice/VA-15_L10.wav` *(`1,67 s` đo thật · Ngắn, lắng nhẹ)*
-```text
-Tên Diyab không có trong sách.
-```
-
-### `B05` / `SC-5` (`S1: 1:01–1:30` · `61` tiếng · `13,88 s` WAV thô)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Đặt câu hỏi rõ ràng, chừa `1,0 s` nghỉ trước khi trả lời; tách hai nguồn đối lập trung thực.
-- **Âm thanh nền đi kèm:** Không nhạc; `0,85 s` trước `T11`, `1,00 s` trước `T12`, `0,35 s` trước `T13`, `T14`, `T15`.
-
-**`T11`** -> `voice/VA-16_L11.wav` *(`1,54 s` đo thật · Câu hỏi mở)*
-```text
-Diyab lấy câu chuyện từ đâu?
-```
-
-**`T12`** -> `voice/VA-17_L12.wav` *(`1,55 s` đo thật · Thẳng thắn)*
-```text
-Các học giả chưa biết.
-```
-
-**`T13`** -> `voice/VA-18_L13.wav` *(`2,06 s` đo thật · Dẫn nguồn 1)*
-```text
-Theo nhật ký của Galland, ông nghe Diyab kể.
-```
-
-**`T14`** -> `voice/VA-19_L14.wav` *(`2,60 s` đo thật · Dẫn nguồn 2)*
-```text
-Một nguồn khác ghi rằng Diyab đưa cho ông một bản thảo.
-```
-
-**`T15`** -> `voice/VA-20_L15.wav` *(`6,12 s` đo thật · Suy luận mở)*
-```text
-Có thể Diyab ghép truyện từ những người kể ở Aleppo và dọc đường đi Paris, và cũng có thể ông tìm được một bản thảo nay đã mất.
-```
-
-### `B06` / `SC-6` (`S1: 1:30–1:55` · `51` tiếng · `12,38 s` WAV thô)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ ngữ điệu suy xét ở giả thuyết; đọc chuẩn `Versailles` và `Paulo Lemos Horta`.
-- **Âm thanh nền đi kèm:** Không nhạc; `0,85 s` trước `T16`, `0,60 s` trước `T17`, `1,00 s` trước `T18`.
-
-**`T16`** -> `voice/VA-21_L16.wav` *(`3,60 s` đo thật · Mở giả thuyết)*
-```text
-Một giả thuyết gần đây cho rằng Aladdin mang trải nghiệm của chính Diyab.
-```
-
-**`T17`** -> `voice/VA-22_L17.wav` *(`4,84 s` đo thật · Gợi tương phản)*
-```text
-Một chàng trai nghèo ở Aleppo, bị đuổi khỏi nghề buôn vải, rồi đứng trước sự xa hoa của Versailles.
-```
-
-**`T18`** -> `voice/VA-23_L18.wav` *(`3,94 s` đo thật · Giới hạn chứng cứ)*
-```text
-Đó là giả thuyết của học giả Paulo Lemos Horta, chưa phải điều đã được chứng minh.
-```
-
-### `B07` / `SC-7` (`S1: 1:55–2:05` · `25` tiếng · `5,76 s` WAV thô)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Chuyển nhẹ sang kết cục đời thực tại Aleppo.
-- **Âm thanh nền đi kèm:** Không nhạc; `0,85 s` trước `T19`, `0,35 s` trước `T20`.
-
-**`T19`** -> `voice/VA-24_L19.wav` *(`1,69 s` đo thật · Hạ nhịp)*
-```text
-Diyab sau đó trở về Aleppo.
-```
-
-**`T20`** -> `voice/VA-25_L20.wav` *(`4,06 s` đo thật · Bình thản)*
-```text
-Một cuộc điều tra dân số cho thấy ông có một trong những ngôi nhà lớn của thành phố.
-```
-
-### `B08` / `SC-8` (`S1: 2:05–2:14` · `22` tiếng · `4,42 s` WAV thô)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Chậm vừa, hướng trực tiếp về trải nghiệm nghe truyện của người xem.
-- **Âm thanh nền đi kèm:** Không nhạc; `0,85 s` trước `T21`.
-
-**`T21`** -> `voice/VA-26_L21.wav` *(`4,42 s` đo thật · Ý mang theo)*
-```text
-Lần sau nghe một câu chuyện quen, thử hỏi ai là người kể đầu tiên, và vì sao tên họ không còn.
-```
-
-### `B09` / `SC-9` (`S1: 2:14–2:20` · `15` tiếng · `3,14 s` WAV thô)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Khép bằng câu hỏi nhẹ, gợi mở, không lên giọng kiểu kêu gọi tương tác.
-- **Âm thanh nền đi kèm:** Không nhạc; `0,85 s` trước `T22`.
-
-**`T22`** -> `voice/VA-27_L22.wav` *(`3,14 s` đo thật · Câu hỏi kết)*
-```text
-Có câu chuyện nào bạn thuộc nằm lòng, mà không biết ai kể đầu tiên?
-```
-
----
-
-## 5. Thời lượng & Trạng thái Nghe (`AA-23`)
+## 5. Voice Quality Gate & Nhật ký Nghe Thực tế (AA-23)
 
 | Hạng mục | Kết quả / trạng thái | Minh chứng |
 | :--- | :--- | :--- |
-| Thời lượng tính | `125–145 s` (ước tính ban đầu ở `S1`, tốc độ `2,4` tiếng/giây + nghỉ) | [S1_aladdin-hanna-diyab.md](../../S1_aladdin-hanna-diyab.md) (`320` tiếng) |
-| Giọng thử | Đã dùng bản thử trên máy owner ngày `2026-12-15` (`88,1 s` tổng dựng `VP-035_vi` ban đầu) | [EPIC-049C Resume](../../../../../../../Tasks/epics/EPIC-049_derisk-world-tales-vietnamese/incomplete/EPIC-049C_produce-and-measure.md#resume) |
-| Giọng đúng cấu hình | `73,65 s` thoại thô (`22` tệp `.wav` `giongHaiNgoai`, [D-225](../../../../../../Decisions/D-225_amn16-aladdin-video-voice-owner-clone-local.md)); tổng dựng `VP-036_vi` là `88,10 s` (`-13,9 LUFS`) | Đo trực tiếp từ `voice/VA-06..27.wav` & [Versions.md](../../Versions.md) |
-| Nghe kiểm tra | Owner xác nhận giọng `giongHaiNgoai` dùng được ([D-225](../../../../../../Decisions/D-225_amn16-aladdin-video-voice-owner-clone-local.md)); bản B `VP-036_vi` chọn để đăng nhưng chưa ghi lại biên bản nghe trên điện thoại và chưa kiểm riêng từng tên riêng (`§2`) | [Versions.md](../../Versions.md), [EPIC-049C](../../../../../../../Tasks/epics/EPIC-049_derisk-world-tales-vietnamese/incomplete/EPIC-049C_produce-and-measure.md) |
+| Đồng bộ 05 ↔ 05b v2.1 | Local Python: **28/28 ID, 18/28 tagged, 0 tag ngoài allowlist**, lời sạch khớp, 28 file tên không đổi. 28 ID đổi lời, 28 payload đổi. | Đã chạy `check_voice_sync.py` (`OK · [SINGLE_STREAM] §3b=0, §4=28, §4b=0, tagged=18 (64.3%)`) và `strip_voice_tags.py --markdown --check` (`0` tag cấm/ngoài allowlist). |
+| Thời lượng | Lịch sử v1.0 VP-036_vi: 320 tiếng, 73,65s raw / 88,10s timeline local. v2.0: 428 tiếng, chưa thu. v2.1: 432 tiếng, ngoại suy 133.6s raw tại 194 tiếng/phút, +~13s = 146.6s; không phải VO thật. | 05 §1; đo lại sau chốt giọng. |
+| Nghe kiểm tra & Voice Quality Gate | v2.1 chưa thu. Owner quyết định giữ bản dựng v1.0 hay dựng mới; chưa chốt engine/voice, không tự ý dùng credit. | Owner nghiệm thu; QG-5 còn mở. |
 
-**Bàn giao phụ thuộc được phép:**
-- Nếu owner quyết định giữ lời hiện tại: chỉ cần kiểm điện thoại bản `VP-036_vi` (và quyết định có tạo lại `IL-7`, `IL-8` khổ dọc không), xác nhận điều khoản công cụ ảnh, chọn kênh đăng.
-- Nếu owner muốn sửa kịch bản từ bước Tầng 5 này (ví dụ kéo thời lượng lên `120–150 s` theo `PB-11` hoặc điều chỉnh giọng kể): sửa `05_SCRIPT.md` trước, đồng bộ sang `05b_VOICE_PRODUCTION.md`, rồi gen lại các câu thay đổi (`D-212`).
+### 5a. Danh sách Re-render / Tác động nếu nâng cấp từ VP-036_vi (v1.0) lên v2.1
+- Nếu giữ VP-036_vi 88,10s, không gen hay ghi đè audio; kiểm điện thoại và nguồn.
+- Nếu duyệt v2.1, tạo **toàn bộ 28 take mới** T01..T28 theo tên §4; nghe đặc biệt T01–T06 (hook/khê/deadline), T07–T12 (tên, credit), T13–T22 (Sultan, Lentin, Horta, Versailles), T23–T28 (callback/câu hỏi). Kiểm đọc tag thành chữ, sự tự nhiên của slang, nhịp nghỉ và màn nguồn.
+- Đồng bộ visual B01 caption giới hạn bản thảo, B03 tháng 3/1709 không khóa ngày gặp đầu, B04 không ghi công, B06 đối chiếu tiệm vải/Versailles, caption H-1, IL-7/IL-8 khổ dọc; sửa publish title sau Owner duyệt. 
+- Không tự đổi cấu hình giongHaiNgoai/Eleven/voice đã duyệt; nếu local quá nhanh hoặc thời lượng lệch 120–150s, đo lại trước khi quyết định nhịp/nội dung. 

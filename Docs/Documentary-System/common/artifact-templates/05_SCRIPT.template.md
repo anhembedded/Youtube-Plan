@@ -24,11 +24,13 @@
 | **Pass B: Narrative Craft & Niche Voice** | Phát triển giọng đã duyệt bằng chi tiết có nguồn, hình ảnh, câu chuyển, nhịp và cảm xúc phù hợp. Giữ quy nguồn và mức chắc chắn. | [số đếm] | — | {{DATE}} | [ghi chú] |
 | **Pass C: Editorial Refinement & Listening Experience** | Gỡ vướng khi nghe và bỏ lời thừa. Giữ câu đóng góp mạch kể, khả năng quan sát, ý nghĩa con người, không khí, cảm xúc hoặc giọng riêng. Đối chiếu thời lượng với Tầng 4. | [số đếm] | [tốc độ] | {{DATE}} | [ghi chú] |
 
-- **Tổng đơn vị lời bản cuối:** [số đếm, EN từ đọc / VI tiếng phân tách theo cách thực đọc]
-- **Thời lượng tính:** [Giây lời, giây không đọc không trùng nhau, VO khả dụng và cửa sổ từng beat theo `AA-23`. Tình trạng số đo giọng thử, giọng đúng cấu hình, và việc nghe ở `05b` §4.]
-- **Tốc độ tham chiếu:** [Ngôn ngữ, đơn vị/phút, mẫu/nguồn và effective hay articulation.]
-- **Vector độ dài câu từ `check_narration.py` (`Sentence lengths:`):** [Dán kết quả và xử lý các cảnh báo ảnh hưởng cách hiểu hoặc yêu cầu đã duyệt.]
-- **Phương án mở đầu đã chọn:** [Cách thực hiện lời hứa và lý do. Chỉ so sánh phương án nếu còn lựa chọn sáng tạo có ý nghĩa.]
+- **Tổng đơn vị lời bản cuối:** `[số đếm]` đơn vị đọc chuẩn TTS (`đơn vị đọc mở gạch nối` / `[token]` cách trắng) trên **`[N]` câu ngắn (`T01..Tnn`)** — chia từng câu ngắn độc lập, không gộp nhiều câu thành 1 khối TTS (`D-212`).
+- **Thời lượng (`AA-23`):**
+  - *Tính toán:* `[Giây lời]` (`[đơn vị đọc]` @ `[WPM]` `effective`) + `[giây non_vo không trùng nhau]` = **`[Tổng dự kiến] s`**, đối chiếu cửa sổ từng beat ở `04_STORY_ARCHITECTURE.md`.
+  - *Đo take thật (nếu đã gen):* `[N/N]` tệp đạt **`[X] s`** (`[Y] MiB`, `[WPM thực đo] WPM`, `0` lỗi giải mã, `max_zcr`) và trạng thái nghe `1x` ở `05b` §5.
+- **Tốc độ tham chiếu:** `[Ngôn ngữ]` `[Định dạng]` · `[đơn vị/phút]` (`basis=effective`).
+- **Vector độ dài câu từ `check_narration.py` (`Sentence lengths:`):** `[Dán Sentence lengths + Rhythm buckets; đảm bảo câu ngắn mạch lạc, 0 câu quá dài khó nghe và đối khớp 100% AA-22 với 05b §3b & §4.]`
+- **Phương án mở đầu đã chọn:** `[Cách thực hiện lời hứa mở đầu trong 0–3 s (Short) / 0–30 s (Long) và lý do. Chỉ so sánh phương án nếu còn lựa chọn sáng tạo có ý nghĩa.]`
 
 ---
 
@@ -38,13 +40,20 @@
 <!-- RULE: Mọi câu khẳng định dữ kiện phải ghi kèm mã bằng chứng [F-n], nhận định [I-n], giả thuyết [H-n] hoặc giai thoại [U-n]. -->
 <!-- RULE: CẤM TUYỆT ĐỐI BỊA ĐẶT TÂM LÝ [RED-03] (Không tự suy diễn nội tâm hoặc bịa thoại khi không có nhật ký/hồi ký gốc). -->
 
-### Phân đoạn 1: [Mục đích trong cấu trúc đã duyệt]
+<!-- RULE: Mọi câu khẳng định dữ kiện phải ghi kèm mã bằng chứng [F-n], nhận định [I-n], giả thuyết [H-n] hoặc giai thoại [U-n]. -->
+<!-- RULE: CẤM TUYỆT ĐỐI BỊA ĐẶT TÂM LÝ [RED-03] (Không tự suy diễn nội tâm hoặc bịa thoại khi không có nhật ký/hồi ký gốc). -->
+<!-- RULE: CHIA TỪNG CÂU NGẮN (D-212): Tách lời dẫn thành từng câu ngắn độc lập (khuyến nghị <= 15-18 từ/câu với EN hoặc gọn 1 ý trọn vẹn với VI), mỗi câu một dòng > theo đúng thứ tự T01..Tnn để khớp 1:1 với 05b §3b và §4. Không gộp 2-3 câu hoặc câu ghép nhiều mệnh đề vào 1 đơn vị TTS. -->
 
-#### Beat `B01` (0:00 - 0:25) — [Mục đích]
-- **Tín hiệu hình ảnh (Visual Cue):** [Chi tiết có nguồn, hoặc hình mô tả được ghi rõ]
-- **Tín hiệu âm thanh (Audio Cue):** [Âm thanh tư liệu nếu có nguồn, hoặc âm thanh tạo không khí theo kế hoạch dựng]
-- **Lời dẫn (Narration):**
-  > [Lời đọc với mã chứng cứ cho từng khẳng định]
+> **Ghi chú đồng bộ thời lượng & nhịp câu (`QG-5 -> QG-6`):** Mỗi Beat ghi rõ khung giờ, thời lượng khoảng lặng (`non_vo`), ngân sách lời (`VO avail · trần -> viết`) và tách riêng từng câu ngắn trên từng dòng `>` để giữ `1:1` parity với `05b` (`T01..Tnn`) khi căn `timeline.json`.
+
+### Phân đoạn 1 (`SEQ-01`): [Mục đích trong cấu trúc đã duyệt]
+
+#### Beat `B01` (`0:00 - 0:25` · `25s`: `non_vo=3s`, `VO avail=22s` · trần `[N]`, viết `[M]` từ) — [Mục đích]
+- **Tín hiệu hình ảnh (Visual Cue):** `[MÃ CHUYỂN NHỊP]` [Chi tiết có nguồn, ghi rõ nhãn nguồn/tư liệu và vùng an toàn khung hình nếu cần]
+- **Tín hiệu âm thanh / Khoảng lặng (`non_vo`):** [Âm thanh tư liệu nếu có nguồn, hoặc nhạc/khoảng thở `non_vo` theo kế hoạch dựng]
+- **Lời dẫn (Narration)** *(mỗi câu ngắn `1` dòng `>` khớp `1:1` với `T01, T02...` ở `05b`)*:
+  > <Câu ngắn 1 — đúng 1 ý độc lập, không gộp nhiều câu dài thành một khối.> `[F-01]`
+  > <Câu ngắn 2 — tách riêng câu kế tiếp để dễ căn nhịp và khoảng nghỉ.> `[F-02, I-01]`
 
 #### Beat `B02` (0:25 - 0:30) — [Ví dụ: Quan sát vật chứng]
 - **Tín hiệu hình ảnh (Visual Cue):** [Chi tiết và điều người xem có thể quan sát]
