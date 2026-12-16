@@ -123,11 +123,31 @@ def main():
     rows.append(("CR-06", "Picture closely matches narration (check whether it helps)", "; ".join(echo), "Guide §1"))
     rows.append(("CR-07", "Visual Purpose rationale missing", ", ".join(empty), "Guide §1"))
     use = {}
+    seq_sources = []
     for i, n in enumerate(ids):
-        for p in re.findall(r"\[Asset có sẵn(?: theo manifest)?: ([^\]]*)\]", shots[n]["asset"]):
-            for part in p.split(","):
-                use.setdefault(os.path.basename(part.strip()), []).append(sid(i))
-    rows.append(("CR-08", "Same asset in 3 or more shots", "; ".join("%s: %s" % (k, ",".join(x)) for k, x in use.items() if len(x) >= 3), "common practice"))
+        shot_srcs = []
+        blob = "\n".join([shots[n]["asset"], shots[n]["trans"], shots[n]["size"]])
+        specs = re.findall(r"\[Asset có sẵn(?: theo manifest)?: ([^\]]*)\]", blob)
+        if specs:
+            for p in specs:
+                for part in re.split(r"[,/&]+", p):
+                    t = part.strip(" `*_")
+                    m_va = re.search(r"\b(V[AF]-\d+)\b", t, re.I)
+                    key = m_va.group(1).upper() if m_va else os.path.basename(t)
+                    if key and not re.match(r"^(?:PL-\d+.*|)$", key, re.I):
+                        if sid(i) not in use.setdefault(key, []):
+                            use[key].append(sid(i))
+                        if key not in shot_srcs:
+                            shot_srcs.append(key)
+        else:
+            for m_va in re.finditer(r"\b(V[AF]-\d+)\b", blob, re.I):
+                key = m_va.group(1).upper()
+                if sid(i) not in use.setdefault(key, []):
+                    use[key].append(sid(i))
+                if key not in shot_srcs:
+                    shot_srcs.append(key)
+        seq_sources.append((sid(i), du[i], shot_srcs[0] if shot_srcs else ""))
+    rows.append(("CR-08", "Same canonical VA/VF asset in 3 or more shots", "; ".join("%s: %s" % (k, ",".join(x)) for k, x in use.items() if len(x) >= 3), "common practice"))
     first = []
     if du[0] > 5:
         first.append("first shot lasts %d s" % du[0])
@@ -170,13 +190,24 @@ def main():
     clips_dir = os.path.join(v, "clips")
     unused_vf = []
     if os.path.isdir(clips_dir):
-        ref_blob = "\n".join(shots[n]["size"] + "\n" + shots[n]["desc"] + "\n" + shots[n]["asset"] + "\n" + shots[n]["mood"] for n in ids)
+        ref_blob = "\n".join(shots[n]["size"] + "\n" + shots[n]["desc"] + "\n" + shots[n]["asset"] + "\n" + shots[n]["trans"] + "\n" + shots[n]["mood"] for n in ids)
         for fn in sorted(os.listdir(clips_dir)):
             if fn.lower().endswith((".mp4", ".mov", ".mkv", ".webm")) and re.match(r"vf-\d+", fn, re.I):
                 vf_code = re.match(r"(vf-\d+)", fn, re.I).group(1).upper()
                 if fn not in ref_blob and vf_code not in ref_blob.upper():
                     unused_vf.append(fn)
     rows.append(("CR-14", "Archival VF-* video clip(s) on disk unused in storyboard", ", ".join(unused_vf), "Video-First"))
+    dwell_hits = []
+    total_dur = sum(du) or 1.0
+    max_dwell = 7.0 if a.format == "short" else 16.0
+    for i, j in runs(seq_sources, lambda x: x[2] or None, 2):
+        src_k = seq_sources[i][2]
+        span_s = sum(seq_sources[k][1] for k in range(i, j + 1))
+        if span_s > max_dwell or (a.format == "short" and span_s / total_dur > 0.15):
+            dwell_hits.append(f"{rng(i, j)} ({src_k}: {span_s:.1f} s / {100 * span_s / total_dur:.0f}%)")
+    rows.append(("CR-15", f"Same canonical asset held consecutively (> {max_dwell:g} s)", "; ".join(dwell_hits), "Dwell cap"))
+    short_long = [f"{sid(i)} ({du[i]:.1f} s)" for i in range(len(ids)) if a.format == "short" and du[i] > 6.5 and not re.search(r"VF-\d+|footage-clip", shots[ids[i]]["asset"] + shots[ids[i]]["size"] + shots[ids[i]]["desc"], re.I)]
+    rows.append(("CR-16", "Short 9:16 single static/photo shot > 6.5 s (consider splitting/cutting)", ", ".join(short_long), "Guide §3.2"))
 
     flagged = [x for x in rows if x[2]]
     print("| ID | Signal | Found (shots) | Basis | Judgment (PROBLEM or JUSTIFIED, and why) |\n| :--- | :--- | :--- | :--- | :--- |")

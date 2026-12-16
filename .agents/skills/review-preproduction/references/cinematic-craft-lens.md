@@ -25,6 +25,8 @@ Purpose: catch weak film design that no integrity rule catches (monotone cutting
 | CR-12 | Identical light and colour note 4 or more shots in a row | the palette does not follow the arc (guide §4) | a sustained mood named in `03` | change tone at the beat where the emotion changes |
 | CR-13 | Single camera-move family > 45% of moving shots | monotonous motion (e.g. zoom-in slideshow) not motivated by beats | a deliberate signature progression named in `03`/`04` | alternate `PAN_LR`, `PAN_RL`, `TILT_UP`, `TILT_DN`, `ZOOM_OUT`, `SLOW_OUT`, `SLOW_IN`, `ZOOM_IN`, `STILLNESS` |
 | CR-14 | Unused `VF-*` archival video clip(s) on disk | idle `VF-*` footage left in `clips/` while static stills/black slides carry eligible action or bed shots | unusable framing, wrong era/subject, or wrong aspect confirmed in `02` | swap eligible stills/backdrops to `VF-*` footage or darkened `VIDEO CONTEXT` beds |
+| CR-15 | Same canonical `VA`/`VF` asset held consecutively (`> 7 s` Short / `> 16 s` Long) | same source photo wrapped under different `PL-*` crops or consecutive shots stalls visual progression (`>= 15%` of Short) | deliberate multi-stage progressive diagram/reveal on a single reference plate named in `03`/`04` | swap 1–2 shots to distinct cleared PD/CC archival scenes (`BP-08`) |
+| CR-16 | Short `9:16` single photo/static shot `> 6.5 s` | viewer stares at a single photo too long inside a `< 60 s` Short (`03_STYLE_GUIDE.md` `3–5 s` cadence) | progressive animation or real footage motion (`VF-*`) with clear beat shift | cut to a second angle/photo or replace with `VF-*` clip |
 
 ## Manual checks (read the files)
 | ID | Check | Evidence to quote |
