@@ -22,6 +22,9 @@
 ## 2. Số đo Hiệu quả theo Từng Biến thể (Variant Analytics Snapshots)
 
 ### 2.0 Kiểm bản dựng kỹ thuật trước khi đăng (Pre-publish Technical Verification)
+
+- **Rev 3 · 2026-12-17 · `85e1b5f9b33e` · REVISE.** [Review 81 khung, mỗi giây một khung](short/vi/08_REV3_FRAME_REVIEW.md) ghi một lỗi cao ở S04 và hai lỗi thấp ở S07–S08, S14.
+
 - **Bản Short Trailer 9:16 tiếng Việt (`VP-046_vi`):**
   - File: `produce/VP-046_vi/build/ali-baba-forty-thieves-2026-trailer-cassim.mkv` (bản dựng `--quality final`)
   - Độ dài: `80,70 s` (`1:20.70`, `1080×1920` dọc `9:16`, `30 fps`, `2.421` frames)

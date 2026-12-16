@@ -52,7 +52,7 @@
 - **Sửa theo review 2026-12-17.** [AX15](Videos/ali-baba-forty-thieves-2026/short/vi/images/AX15_rev3.jpg) cho thấy rõ một cánh tay nối từ vai đến bàn tay áp đá. Tay còn lại khuất sau thân. Đã cập nhật S15 và đầu S16 trong MP4 duyệt.
 - **Kết quả:** [Rev 3 Full HD](Videos/ali-baba-forty-thieves-2026/produce/VP-046_vi/README.md) đã dựng từ 32 trạng thái của 7 trang trong VidKit, có 2.421 khung và 37 cue âm trùng mốc Rev 2. Lint và kiểm giải mã MKV đã qua.
 - **Còn mở:** Owner duyệt bản MKV có tiếng và độ nét ở Full HD. QG-7, HG-2 và HG-3 của Rev 3 còn mở. [Hồ sơ ảnh](Videos/ali-baba-forty-thieves-2026/short/vi/preview/rev3/Rev3-art-register.json) ghi pixel gốc và hash.
-- **Bước tiếp:** Duyệt các mốc hai anh em, cửa hé/khép, montage thử sai và góc toàn Cassim trước khi dùng tranh cho bản sản xuất.
+- **Bước tiếp:** [Review Rev 3 ở 1 fps](Videos/ali-baba-forty-thieves-2026/short/vi/08_REV3_FRAME_REVIEW.md) đã xem 81 khung. Sửa nhịp mở quy mô S04 trước và kiểm lại S07–S08, S14 trên bản dựng kế tiếp.
 
 ## 3. Hướng Dẫn Nhanh & Kiểm Định Trước Commit
 
