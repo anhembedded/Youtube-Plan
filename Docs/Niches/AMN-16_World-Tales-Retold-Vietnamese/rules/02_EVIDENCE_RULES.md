@@ -24,7 +24,7 @@ Mỗi video `AMN-16` phải có `02_SOURCE_DOSSIER.md` (hoặc bảng nguồn đ
 
 ## 2. Giao thức Nghiên cứu Bắt buộc: Meme & Cultural Relevance Pass (`MF-nn`)
 
-Trước khi khóa `05_SCRIPT.md` và tạo audio `05b_VOICE_PRODUCTION.md`, phải thực hiện và lưu **Nhật ký Nghiên cứu Meme & Văn hóa Gen Z Việt Nam** (`MF-01..MF-nn`) theo mẫu [`Workflow/templates/Meme-Cultural-Research-Log.md`](../Workflow/templates/Meme-Cultural-Research-Log.md):
+Trước khi khóa `05_SCRIPT.md` và tạo audio `05b_VOICE_PRODUCTION.md`, phải thực hiện và lưu **Nhật ký Nghiên cứu Meme & Văn hóa Gen Z Việt Nam** (`MF-01..MF-nn`) — **hoặc** thành tệp riêng theo mẫu [`Workflow/templates/Meme-Cultural-Research-Log.md`](../Workflow/templates/Meme-Cultural-Research-Log.md) **hoặc** ghi trực tiếp thành mục trong `05_SCRIPT.md §1b` khi chưa mở tầng tiền kỳ riêng — miễn đủ thông tin đối chiếu sau:
 
 1. **Phạm vi khảo sát bắt buộc:** Kiểm tra các nguồn phản ánh đời sống ngôn ngữ Gen Z / giới trẻ Việt Nam tại thời điểm sản xuất: cộng đồng Facebook, nhóm meme, TikTok, Threads, báo chí/chuyên mục đời sống giới trẻ Việt Nam.
 2. **Sáu trường bắt buộc cho mỗi mục `MF-nn` được cân nhắc đưa vào kịch bản:**

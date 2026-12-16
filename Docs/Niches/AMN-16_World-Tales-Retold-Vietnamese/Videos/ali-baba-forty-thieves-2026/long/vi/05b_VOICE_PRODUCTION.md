@@ -1,30 +1,30 @@
-# 05b — Hồ sơ Sản xuất Giọng đọc (Voice Production Dossier — Bản dài 16:9 · Rev 2.3 Single-Stream)
+# 05b — Hồ sơ Sản xuất Giọng đọc (Voice Production Dossier — Bản dài 16:9 · Rev 2.5 — Single-Stream Narrator Craft, Meme & Sound Pass)
 
 - **Video:** Ali Baba và bốn mươi tên cướp (`ali-baba-forty-thieves-2026`)
 - **Định dạng:** Bản dài 16:9 (`Profile B: Long 16:9`)
 - **Ngôn ngữ:** Tiếng Việt
 - **Ngách:** AMN-16_World-Tales-Retold-Vietnamese
 - **Ngày lập:** 2026-12-16
-- **Trạng thái:** 🟡 Draft — Single-Stream Audio Tag Pass (giữ nguyên lời Rev 2.2 `2026-12-16`; chờ owner nghe Scratch A/B để chốt Voice ID & `K1`/`K2`)
-- **Phiên bản kịch bản đối chiếu:** [05_SCRIPT.md](05_SCRIPT.md) (`v2.2 Rev 2.2`, đồng bộ `1:1` mọi `T-ID` `T001..T182`)
+- **Trạng thái:** 🟡 Draft — Rev 2.5 Meme & Cultural Relevance + Acting/Sound Pass (chờ nghe lại take bị đổi; không kế thừa PASS từ scratch Rev 2.3)
+- **Phiên bản kịch bản đối chiếu:** [05_SCRIPT.md](05_SCRIPT.md) (`v2.5 Rev 2.5`, đồng bộ lời sau strip tag `1:1` mọi `T-ID` `T001..T182`)
 
 ---
 
 ## 1. Phương án & Cấu hình Giọng đọc (Voice Settings & Delivery)
 
 ### Phương án Giọng đọc (Cần owner chốt trước khi thu hàng loạt):
-- [ ] **Phương án `K1` (1 giọng kể trọn — đề xuất thử trước cho Rev 2.2):** Toàn bộ kịch bản chỉ có `6` câu thoại ngắn nằm gọn trong lời kể (`"— Đã đến lúc chưa?"` ở Cảnh 1 & 7, `"— Vừng ơi, mở ra!"`, `"— Vừng ơi, đóng lại!"`, `"— Lúa mạch ơi, mở ra!"`, `"— Chưa."`); dùng một giọng kể người lớn thống nhất để giữ mạch kể liền và cá tính; không mặc định nhiều giọng hoặc minh họa kiểu thiếu nhi.
+- [ ] **Phương án `K1` (1 giọng kể trọn — đề xuất thử trước cho Rev 2.5):** Toàn bộ kịch bản chỉ có `6` câu thoại ngắn nằm gọn trong lời kể (`"— Đã đến lúc chưa?"` ở Cảnh 1 & 7, `"— Vừng ơi, mở ra!"`, `"— Vừng ơi, đóng lại!"`, `"— Lúa mạch ơi, mở ra!"`, `"— Chưa."`); dùng một giọng kể người lớn thống nhất để giữ mạch kể liền và cá tính; không mặc định nhiều giọng hoặc minh họa kiểu thiếu nhi.
 - [ ] **Phương án `K2` (tách riêng 6 câu thoại ngắn):** Giọng `Narrator` cho phần dẫn + biến tấu nhẹ cho `Morgiana` (`Cảnh 7`), `Chief` (`Cảnh 3`), `Cassim` (`Cảnh 5`) và giọng ẩn trong chum (`Cảnh 1 & 7`).
 - [ ] Giọng đọc người thật / Owner tự thu hoặc giọng nhân bản cục bộ (`D-225`: `giongHaiNgoai`).
 
-### Thông số Kỹ thuật (Theo Rev 2.3 & `Production-Standard v1.2`):
+### Thông số Kỹ thuật (Theo Rev 2.5 & `Production-Standard v1.2`):
 | Thông số | Giá trị cấu hình | Tác dụng cảm xúc & Giới hạn |
 | :--- | :--- | :--- |
 | **Định danh giọng (Voice Name / ID)** | Đang thử Scratch A/B (chưa khóa): `Trọng Nhân - Warm & Deep Storyteller` (`suTVCcP9E3x5q1uX2iMu`, chính) & `Tung Anh - Narration & Entertainment` (`cKxI7IOUsPeiDfNgV1cE`, đối chứng `SC-03`) | Giọng trưởng thành, hóm hỉnh có chừng mực, sắc thái narrator khác câu thoại; không đọc đều. |
 | **Model & Ngôn ngữ** | `eleven_v4` (`language_code="vi"`), Request Stitching (`previous_text`/`next_text` trong cảnh), `mp3_44100_192` → WAV `44.1 kHz` mono 16-bit | 1 luồng duy nhất trong `§4` kèm Audio Tags trực tiếp; rút `CLEAN` tự động bằng `strip_voice_tags.py --markdown` cho phụ đề/fallback. |
-| **Tốc độ đọc (Speed / WPM)** | Giả định ban đầu: `140–150` tiếng/phút. **Đo thật Scratch Rev 2.3 (`127` câu):** Trọng Nhân `194,0` tiếng/phút (`463,28s` / `1.498` tiếng) → ngoại suy full `182` câu ≈ `11,16` phút raw VO; Tung Anh `SC-03`: `205,1` tiếng/phút | Khóa nhịp theo bản nghe thật; không ép tốc độ hay kéo dài vô cớ. |
+| **Tốc độ đọc (Speed / WPM)** | Giả định ban đầu: `140–150` tiếng/phút. **Đo thật Scratch Rev 2.3 (`127` câu):** Trọng Nhân `194,0` tiếng/phút (`463,28s` / `1.498` tiếng) → ngoại suy Rev 2.5 `182` câu ≈ `11.40` phút raw VO (chưa đo take mới); Tung Anh `SC-03`: `205,1` tiếng/phút | Khóa nhịp theo bản nghe thật; không ép tốc độ hay kéo dài vô cớ. |
 | **Thông số giọng** | `stability=0.42`, `similarity_boost=0.78` (`eleven_v4` không dùng `style`/`speed`) | Hạ stability từ `0.55` xuống `0.42` để tăng độ biến hóa mà không lố. |
-| **Tập Audio Tags đã duyệt (`15` thẻ)** | `[chuckles]`, `[confident]`, `[confused]`, `[conversational]`, `[curious]`, `[dryly]`, `[excited]`, `[measured]`, `[mischievously]`, `[sad]`, `[sarcastic]`, `[sober]`, `[surprised]`, `[thoughtful]`, `[warmly]` | **0** thẻ thuộc `BANNED_TAGS` (`[whispers]`→`[measured]`/`[sober]`, `[serious]`→`[sober]`/`[measured]`, `[sighs]`→`[dryly]`, `[annoyed]`→`[conversational]`); `65/182` câu gắn tag; đã sàng Scribe STT `0` tag đọc thành chữ. |
+| **Tập Audio Tags đã duyệt (`15` thẻ)** | `[chuckles]`, `[confident]`, `[confused]`, `[conversational]`, `[curious]`, `[dryly]`, `[excited]`, `[measured]`, `[mischievously]`, `[sad]`, `[sarcastic]`, `[sober]`, `[surprised]`, `[thoughtful]`, `[warmly]` | **0** thẻ thuộc `BANNED_TAGS` (`[whispers]`→`[measured]`/`[sober]`, `[serious]`→`[sober]`/`[measured]`, `[sighs]`→`[dryly]`, `[annoyed]`→`[conversational]`); `68/182` câu gắn tag Rev 2.5; Scribe STT `0` tag đọc thành chữ là kết quả mẫu Rev 2.3, phải test lại take đổi. |
 | **Phụ đề & Nhạc nền** | Phụ đề chữ trơn dễ đọc (cấm hộp nền đen mờ gây sọc dọc); không phủ nhạc liên tục, chừa khoảng trống cho manh mối và `Cảnh 8` (điệu múa trống) | `K1` dùng 1 kiểu phụ đề trơn nhất quán; `K2` đổi màu nhẹ ở 6 câu thoại ngắn. |
 
 ### 1b. Bản Mô tả Đạo diễn Giọng & Bối cảnh Âm thanh (`AI Voice & Audio Direction Brief`)
@@ -51,7 +51,7 @@
 | Muhsin Mahdi | `Muhsin Mahdi` | `mút-xin ma-đi` | `SC-09` (`T174`). |
 | Năm 1709 / 1717 / 1910 | `một nghìn bảy trăm lẻ chín` / `một nghìn bảy trăm mười bảy` / `một nghìn chín trăm mười` | Đọc trọn bằng chữ | `SC-09` (`T169, T171, T173, T175`). |
 | Oxford | `Oxford` | Đọc gần đúng theo tiếng Anh, thử trên giọng đã chọn | `SC-09` (`T173`), cùng đoạn với Bodleian. |
-| flex / team / skin / plot twist / vote | `flex` / `team` / `skin` / `plot twist` / `vote` | Đọc như giao tiếp Việt quen dùng; không đánh vần | `T094, T133, T144, T168, T182`; nếu khó nghe, đề xuất sửa cả `05` và `05b` đồng thời. |
+| server / cabin / vote | `server` / `cabin` / `vote` | Đọc như giao tiếp Việt quen dùng; không đánh vần | `T074, T146, T182`; nếu khó nghe, đề xuất sửa cả `05` và `05b` đồng thời. |
 
 ---
 
@@ -70,15 +70,23 @@
 
 | Cảnh | Dải `T-ID` | Ý đồ diễn xuất | Trạng thái cảm xúc | Thái độ người kể | Ngữ điệu, nhịp & ngắt nghỉ | Chuyển tông / `[NO-HUMOR ZONE]` |
 | :---: | :---: | :--- | :--- | :--- | :--- | :--- |
-| `SC-01` | `T001–T012` | Gài hook bí ẩn chum dầu rồi nháy mắt mở lời hứa truyện + nguồn gốc | Hồi hộp → hóm hỉnh → mời gọi | Bạn kể tinh ý, biết bật aside | `T001–004` nhanh vừa; `T005` thì thầm gần; `T007` deadpan nhẹ | `T012` chuyển sang giọng kể cổ ấm rõ |
+| `SC-01` | `T001–T012` | Gài hook bí ẩn chum dầu rồi nháy mắt mở lời hứa truyện + nguồn gốc | Hồi hộp → hóm hỉnh → mời gọi | Bạn kể tinh ý, biết bật aside | `T001–004` nhanh vừa; `T005` giọng gần, nén; `T007` deadpan nhẹ | `T012` chuyển sang giọng kể cổ ấm rõ |
 | `SC-02` | `T013–T022` | Đối lập hai anh em qua chi tiết thường ngày cho người đi làm đồng cảm | Bình thản → cà khịa nhẹ → tò mò | Mỉa mai duyên ở vận may thiên vị | `T018–019` đối cặp gọn; `T021` gần gũi không la; `T022` kéo sang `SC-03` | — |
 | `SC-03` | `T023–T045` | Tạo không khí nấp cây kỳ ảo, tung running joke bảo mật/tăng ca | Căng nấp → kinh ngạc → hóm hỉnh | Bình luận viên trải nghiệm hang đá | `T023–028` thấp giọng; `T029/035` uy; `T038–040` liền ý; `T043` punchline hạ cuối | `T044–045` hạ cười gài manh mối đồng tiền |
-| `SC-04` | `T046–T064` | Đời thường vợ chồng đếm/đong → bẫy đồng vàng → đối đầu & setup hạt vừng | Duyên nhẹ → kín đáo → căng thẳng | Deadpan chuyện kế toán/hóng chuyện | Dừng nhẹ trước reveal `T056`; `T061–062` nối callback bảo mật; `T064` gọn | `T059` căng thật, không biếm họa Cassim |
+| `SC-04` | `T046–T064` | Đời thường vợ chồng đếm/đong → bẫy đồng vàng → đối đầu & setup hạt vừng | Duyên nhẹ → kín đáo → căng thẳng | Deadpan chuyện kế toán/hóng chuyện | Dừng nhẹ trước reveal `T056`; `T061–063` nối callback bảo mật và bá khí; `T064` gọn | `T059` căng thật, không biếm họa Cassim |
 | `SC-05` | `T065–T092` | Đẩy running joke quên mật khẩu lên đỉnh rồi cắt đột ngột sang bi kịch | Tự tin → bối rối → trầm nghiêm | Đùa khô tình huống rồi nghiêm hẳn | `T068–075` leo thang ngũ cốc; `T077` hạ hẳn giọng | **Từ `T078` `[NO-HUMOR ZONE]`:** cái chết & tang lễ Cassim, thân phận nô lệ Morgiana |
-| `SC-06` | `T093–T109` | Đấu trí vui qua mẹo biến dấu phấn thành đồng phục cả phố | Tò mò → dí dỏm → nguy hiểm | Kể trinh thám có duyên, giữ nhịp căng | `T100–103` tăng nhịp rồi chốt punchline khô | `T104`, `T107` tắt hài hoàn toàn khi do thám bị giết |
-| `SC-07` | `T110–T134` | Lặp lại hook `T005` từ góc nhìn Morgiana, bật reveal 37 chum & triệt hạ gọn | Lén lút → bất ngờ → nghiêm trọng → ấm | Tỉnh táo kiểm soát tình hình | `T117` đồng âm `T005`; `T122` khẽ lạnh; `T125–126` aside gọn | `T127–132` `[NO-HUMOR ZONE]` dầu nóng, cái chết & trả tự do; `T133` nhận xét sau khi an toàn |
-| `SC-08` | `T135–T164` | Bữa tối đời thường đổi thực đơn → nhận diện thủ lĩnh qua kiêng muối & dao | Thân thiện → châm nhẹ → căng tột độ → lắng | Đồng cảm người nấu, thẳng thắn nhận định | `T141–144` đời thường; `T147` hạ giọng; `T153` dừng đột ngột | `T154–157` `[NO-HUMOR ZONE]` trống ngừng/đổ máu; `T158` bình luận sau khi đã hiểu rõ |
-| `SC-09` | `T165–T182` | Trả lời công trạng Morgiana, lật hồ sơ nguồn Galland–Diyab, CTA thân mật | Trò chuyện → hào hứng → điềm tĩnh | Khách quan giữa chứng cứ và giả thuyết | `T167` deadpan; `T168` nhấn plot twist nhan đề; `T169–174` rõ tên/năm | `T175–180` giữ ranh giới bằng chứng; `T181–182` chân thành, mời vote |
+| `SC-06` | `T093–T109` | Đấu trí vui qua mẹo biến dấu phấn thành đồng phục cả phố | Tò mò → dí dỏm → nguy hiểm | Kể trinh thám có duyên, giữ nhịp căng | `T100–103` tăng nhịp rồi chốt punchline khô; `T106` khen mẹo cũ | `T104`, `T107` tắt hài hoàn toàn khi do thám bị giết |
+| `SC-07` | `T110–T134` | Lặp lại hook `T005` từ góc nhìn Morgiana, bật reveal 37 chum & triệt hạ gọn | Lén lút → bất ngờ → nghiêm trọng → ấm | Tỉnh táo kiểm soát tình hình | `T117` giữ màu giọng T005; `T122` khẽ lạnh; `T125–126` aside gọn | `T127–132` `[NO-HUMOR ZONE]` dầu nóng, cái chết & trả tự do; `T133` nhận xét sau khi an toàn |
+| `SC-08` | `T135–T164` | Bữa tối đời thường đổi thực đơn → nhận diện thủ lĩnh qua kiêng muối & dao | Thân thiện → châm nhẹ → căng tột độ → lắng | Đồng cảm người nấu, thẳng thắn nhận định | `T141–144` đời thường; `T146–147` hạ giọng; `T153` dừng đột ngột | `T154–157` `[NO-HUMOR ZONE]` trống ngừng/đổ máu; `T158` bình luận sau khi đã hiểu rõ |
+| `SC-09` | `T165–T182` | Trả lời công trạng Morgiana, lật hồ sơ nguồn Galland–Diyab, CTA thân mật | Trò chuyện → hào hứng → điềm tĩnh | Khách quan giữa chứng cứ và giả thuyết | `T167` deadpan; `T168` nhấn bất ngờ nhan đề; `T169–174` rõ tên/năm | `T175–180` giữ ranh giới bằng chứng; `T181–182` chân thành, mời vote |
+
+
+### 3b. Meme, diễn xuất và âm thanh — Rev 2.5 (review pass)
+- Tham chiếu nhật ký MF-01..MF-06 trong 05 §1b: tìm nhóm FB/TikTok bị chặn, Threads không có bài nhóm kiểm chứng; tham khảo Tuổi Trẻ 14/12, Kênh14 10/12, Thời báo Văn học Nghệ thuật 16/12/2026. Không nhận đã kiểm group trực tiếp.
+- Trọng tâm: hài tỉnh bơ theo tình tiết, narrator có nhận xét riêng; giảm slang cũ không giúp ý, giữ lời thoại nhân vật nguyên bản, không đùa ở các NO-HUMOR ZONE. 
+- **Audio Tags** chỉ nằm trực tiếp trong block TTS, đúng 15 thẻ đã duyệt; dùng [dryly] cho punchline khô, [mischievously] khi châm nhẹ, [thoughtful] khi diễn giải, [warmly]/[sober] khi cần chuyển tông. Không tự bổ sung thẻ, không sửa engine/voice/stability/similarity.
+- **Sound descriptors** nằm ở mục Âm thanh / nhịp cảnh theo T-ID (đồng bộ 05); âm môi trường, EQ nhẹ, nhạc, khoảng lặng là việc mix/timeline, không đẩy vào payload voice. Không dùng reaction SFX/viral sound có bản quyền, không thêm cười giả, không áp quota SFX. Khoảng lặng chỉ là đề xuất cần khóa theo take thật.
+- 05 là lời gốc sạch; 05b duy trì duy nhất một luồng TTS có Audio Tag (§4); rút CLEAN bằng strip_voice_tags.py, không nhân bản danh mục TTS.
 
 ---
 
@@ -86,9 +94,9 @@
 
 *(1 luồng duy nhất dạng section & subsection để review trực tiếp cùng Audio Tags; rút bản `CLEAN` tự động qua `strip_voice_tags.py --markdown` khi làm phụ đề hoặc fallback model không hỗ trợ tag. Chỉ giữ ghi chú `*(...)*` ở câu có lưu ý diễn xuất riêng ngoài `§3a`.)*
 
-### `SC-01` (`00:00–01:01` · `132` tiếng · dự kiến / chờ scratch VO) — Vị khách đến vào buổi tối · `T001–T012`
+### `SC-01` (`00:00–00:50` · `142` tiếng · ngoại suy scratch / chưa đo take mới) — Vị khách đến vào buổi tối · `T001–T012`
 - **Diễn xuất:** Bí ẩn, T007 bật nhẹ phản ứng meme của người kể rồi tiếp tục mạch; không đọc thành quảng cáo.
-- **Âm thanh / nhịp cảnh:** Gieo bí ẩn qua bước chân và tiếng trong chum; T007 nói như phản ứng thật với cảnh, hơi deadpan, rồi nối T008. Không làm sound effect át lời.
+- **Âm thanh / nhịp cảnh:** T001–003: nền sân nhà tối, một tiếng gõ gỗ và chân la xa; T004 giảm ambience, T005 giọng chum khép kín (EQ nhẹ ở mix, không biến thành quái vật), chừa 1,0–1,5 s; T007 gần như chỉ còn voice [dryly], không laugh track; T009 nâng nhạc kỳ ảo thật nhẹ.
 
 **`T001`** (`Narrator`) -> `voice/T001_narrator_sc01.wav` *(`Nhanh vừa, bí ẩn; tựa một cảnh đã xảy ra, không lê thê`)*
 ```text
@@ -110,7 +118,7 @@ Chủ nhà mở cửa, cho đoàn la chở ba mươi tám chiếc chum vào sân
 Từ chiếc chum gần nhất, bỗng có tiếng người thì thầm:
 ```
 
-**`T005`** (`Narrator / Giọng trong chum`) -> `voice/T005_thoai_sc01.wav` *(`Thì thầm gần và gấp; nối âm sắc với T117`)*
+**`T005`** (`Narrator / Giọng trong chum`) -> `voice/T005_thoai_sc01.wav` *(`Giọng thật khẽ, gần và nén; không kéo thì thầm giả. Đồng nhất sắc thái T117.`)*
 ```text
 [measured] Đã đến lúc chưa?
 ```
@@ -120,9 +128,9 @@ Từ chiếc chum gần nhất, bỗng có tiếng người thì thầm:
 Cô đứng sững.
 ```
 
-**`T007`** (`Narrator`) -> `voice/T007_narrator_sc01.wav` *(`Narrator aside — hơi ngạc nhiên, nói như chợt bình luận; nhẹ, không gào`)*
+**`T007`** (`Narrator`) -> `voice/T007_narrator_sc01.wav` *(`Đọc như nhận xét chất lượng dịch vụ rất nghiêm túc; tách câu đầu, hạ đuôi và trở lại T008 ngay.`)*
 ```text
-[mischievously] Chum dầu mà biết nói thì chuyến này hơi sai sai rồi.
+[dryly] Chum dầu biết nói. Tôi mua dầu bao năm mà chưa gặp loại nào chịu tương tác với khách hàng thế này.
 ```
 
 **`T008`** (`Narrator`) -> `voice/T008_narrator_sc01.wav` *(`Ngạc nhiên bị nén; không ngắt thứ tự phản ứng`)*
@@ -150,9 +158,9 @@ Ali Baba không biết mình vừa đón ai vào nhà.
 Hãy trở về một thành phố ở Ba Tư, nơi có hai anh em.
 ```
 
-### `SC-02` (`01:01–02:02` · `139` tiếng · dự kiến / chờ scratch VO) — Hai anh em, hai số phận · `T013–T022`
+### `SC-02` (`00:50–01:35` · `136` tiếng · ngoại suy scratch / chưa đo take mới) — Hai anh em, hai số phận · `T013–T022`
 - **Diễn xuất:** Tương phản hai anh em bằng sự trớ trêu thường ngày; gần gũi người đi làm.
-- **Âm thanh / nhịp cảnh:** Nhịp đời thường; T014, T018–019 và T021 có nụ cười trong giọng. Nhạc/sound vẫn thuộc thế giới truyện, vó ngựa kéo cảnh 3.
+- **Âm thanh / nhịp cảnh:** T013–020: âm thanh đời thường thưa, tiếng tiền/nhát củi theo hình nếu có; T021 rút nhạc một nhịp cho punchline nhiệm vụ hệ thống; T022 tiếng vó ngựa từ xa làm cầu âm sang cảnh 3. Không thêm âm game mặc định.
 
 **`T013`** (`Narrator`) -> `voice/T013_narrator_sc02.wav` *(`Bình thản, đối lập hai số phận qua chi tiết`)*
 ```text
@@ -194,9 +202,9 @@ Một người sáng ra đếm tiền.
 Từ ngày giàu lên, Cassim hầu như chẳng còn coi Ali Baba là em mình.
 ```
 
-**`T021`** (`Narrator`) -> `voice/T021_narrator_sc02.wav` *(`Giọng cà khịa gần gũi với người đi làm; không la`)*
+**`T021`** (`Narrator`) -> `voice/T021_narrator_sc02.wav` *(`Setup nhiệm vụ đời thường, bật nhẹ ý phần thưởng; không báo trước kho vàng.`)*
 ```text
-[mischievously] Thế mà hôm nay Ali Baba sắp có màn đổi đời khiến hội đi làm thuê nghe xong chỉ biết ao ước.
+[mischievously] Nhiệm vụ hệ thống hôm ấy vẫn là đốn củi. Phần thưởng thì hơi vượt mô tả công việc.
 ```
 
 **`T022`** (`Narrator`) -> `voice/T022_narrator_sc02.wav` *(`Nâng nhẹ sức tò mò; câu sau kéo sang Cảnh 3`)*
@@ -204,9 +212,9 @@ Từ ngày giàu lên, Cassim hầu như chẳng còn coi Ali Baba là em mình.
 Hôm ấy, khi đang gom củi, anh nghe tiếng vó ngựa dồn dập.
 ```
 
-### `SC-03` (`02:02–03:58` · `264` tiếng · dự kiến / chờ scratch VO) — Thứ đáng giá hơn cả vàng · `T023–T045`
+### `SC-03` (`01:35–03:05` · `267` tiếng · ngoại suy scratch / chưa đo take mới) — Thứ đáng giá hơn cả vàng · `T023–T045`
 - **Diễn xuất:** Kỳ ảo kết hợp running joke bảo mật, khóa/mật khẩu; giữ chất vật lý cửa đá và kỳ thú kho báu.
-- **Âm thanh / nhịp cảnh:** Cửa đá và khoảng lặng; T038–T040 chuyển từ hồi hộp sang bình luận bảo mật. T043 nói đùa như chuyện công sở, trở lại lời kể T044–045.
+- **Âm thanh / nhịp cảnh:** T023–028: gió lá và vó ngựa thưa, hạ nền trước T029; T030 cửa đá trầm và ma sát ngắn, để room tone sau reveal. T038–040 đọc liền mạch; chừa khoảng 0,3–0,5 s trước vế một sao ấy. T041 nền kỳ ảo tăng nhẹ, T043 deadpan không gắn cười/boing; T045 chuyển sang âm đồng xu.
 
 **`T023`** (`Narrator`) -> `voice/T023_narrator_sc03.wav` *(`Thấp giọng, quan sát từ tán cây; tăng sự chờ đợi`)*
 ```text
@@ -218,9 +226,9 @@ Sợ bị phát hiện, Ali Baba trèo lên một cây lớn, nấp sau tán lá
 Đoàn kỵ sĩ dừng lại gần đó.
 ```
 
-**`T025`** (`Narrator`) -> `voice/T025_narrator_sc03.wav` *(`Đếm thật, rồi aside hóm hỉnh; nhỏ giọng vì đang nấp`)*
+**`T025`** (`Narrator`) -> `voice/T025_narrator_sc03.wav` *(`Nói tỉnh bơ như đúc kết, không cười lớn; giữ tiếng động ngoài rừng thấp.`)*
 ```text
-[mischievously] Anh đếm được bốn mươi người, một quân số đủ để anh quyết định không thắc mắc thành tiếng.
+[dryly] Đếm đến bốn mươi người, Ali Baba bỗng thấy làm người hướng nội cũng có lợi.
 ```
 
 **`T026`** (`Narrator`) -> `voice/T026_narrator_sc03.wav` *(`Thấp giọng, quan sát từ tán cây; tăng sự chờ đợi`)*
@@ -293,9 +301,9 @@ Ali Baba trèo xuống.
 Anh thử lặp lại câu thần chú.
 ```
 
-**`T040`** (`Narrator`) -> `voice/T040_narrator_sc03.wav` *(`Deadpan nhận xét hệ thống bảo mật sau khi cửa mở; quay lại kỳ ảo`)*
+**`T040`** (`Narrator`) -> `voice/T040_narrator_sc03.wav` *(`Chấm điểm như review dịch vụ; ngắt nhẹ giữa ba vế, hạ giọng ở cái cửa đẹp.`)*
 ```text
-[sarcastic] Cửa mở thật; tôi chấm năm sao trải nghiệm người dùng, một sao bảo mật.
+[dryly] Cửa mở thật. Năm sao trải nghiệm, một sao bảo mật. Một sao ấy là tôi cho vì cái cửa đẹp.
 ```
 
 **`T041`** (`Narrator`) -> `voice/T041_narrator_sc03.wav` *(`Thích thú trước kho báu; nụ cười nhẹ ở chi tiết lưng lừa`)*
@@ -308,9 +316,9 @@ Anh thử lặp lại câu thần chú.
 Anh lấy vừa sức ba con lừa, phủ củi lên vàng rồi đóng cửa hang.
 ```
 
-**`T043`** (`Narrator`) -> `voice/T043_narrator_sc03.wav` *(`Punchline người đi làm và ba con lừa tăng ca; hạ giọng ở cuối`)*
+**`T043`** (`Narrator`) -> `voice/T043_narrator_sc03.wav` *(`Đọc deadpan; giữ cú chốt ba con lừa tăng ca, bỏ chuckle để tránh tạo tiếng cười máy.`)*
 ```text
-Sáng đi đốn củi, chiều đã có tiền nghỉ hưu sớm; riêng ba con lừa thì hôm ấy tăng ca. [chuckles]
+[dryly] Sáng đi đốn củi, chiều đã có tiền nghỉ hưu sớm; riêng ba con lừa thì hôm ấy tăng ca.
 ```
 
 **`T044`** (`Narrator`) -> `voice/T044_narrator_sc03.wav` *(`Hạ cười, gài mật khẩu quý hơn vàng`)*
@@ -323,9 +331,9 @@ Sáng đi đốn củi, chiều đã có tiền nghỉ hưu sớm; riêng ba con
 Anh chỉ không ngờ một đồng tiền duy nhất sắp làm lộ cả hai.
 ```
 
-### `SC-04` (`03:58–05:35` · `219` tiếng · dự kiến / chờ scratch VO) — Món đồ mượn của người chị dâu · `T046–T064`
+### `SC-04` (`03:05–04:25` · `240` tiếng · ngoại suy scratch / chưa đo take mới) — Món đồ mượn của người chị dâu · `T046–T064`
 - **Diễn xuất:** Deadpan ở chuyện kế toán, hóng chuyện và một đồng tiền; khâu vận chuyển gài mật khẩu.
-- **Âm thanh / nhịp cảnh:** Đồng tiền chạm nhau, dụng cụ đong; T048, T050, T052 nói vui; im nhẹ trước reveal T056 rồi chốt T057 deadpan. T061–064 gài joke mật khẩu.
+- **Âm thanh / nhịp cảnh:** T046–055: điểm vài tiếng đồng xu, đồ đong, tiếng đặt đấu gỗ; dừng tiếng xu trước T056 (im 0,4–0,7 s); T057 punchline bảo mật để voice trần, không ding gây xao nhãng. T063 bá khí: nhạc giảm, không fanfare; T064 dứt gọn để chuyển hang.
 
 **`T046`** (`Narrator`) -> `voice/T046_narrator_sc04.wav` *(`Đời thường, duyên nhẹ; nhấn đối lập đếm/đong`)*
 ```text
@@ -337,9 +345,9 @@ Ali Baba đóng cửa, trút vàng xuống trước mặt vợ.
 Hai người bắt đầu đếm.
 ```
 
-**`T048`** (`Narrator`) -> `voice/T048_narrator_sc04.wav` *(`Aside kế toán, mỉa mai nhẹ; nối ý câu đếm vàng`)*
+**`T048`** (`Narrator`) -> `voice/T048_narrator_sc04.wav` *(`Châm nhẹ đời công sở; nói liền nửa sau, không kéo giọng.`)*
 ```text
-[mischievously] Cứ đếm thủ công kiểu này chắc phải mở hẳn một phòng kế toán.
+[mischievously] Hai vợ chồng vừa thoát nghèo đã phải làm kế toán, mà không ai được trả lương.
 ```
 
 **`T049`** (`Narrator`) -> `voice/T049_narrator_sc04.wav` *(`Đời thường, duyên nhẹ; nhấn đối lập đếm/đong`)*
@@ -357,9 +365,9 @@ Anh muốn chôn tiền cho kín.
 Bà sang nhà Cassim mượn một cái đấu, thứ dùng để đong thóc gạo.
 ```
 
-**`T052`** (`Narrator`) -> `voice/T052_narrator_sc04.wav` *(`Hóm hỉnh như thấy bạn mình hóng chuyện, chỉ nhấn nhẹ`)*
+**`T052`** (`Narrator`) -> `voice/T052_narrator_sc04.wav` *(`Nói thuật ngữ nghiêm chỉnh với thái độ hóng chuyện; sang câu T053 bằng tò mò.`)*
 ```text
-[mischievously] Nghe vậy, chị dâu bật ngay chế độ hóng chuyện.
+[dryly] Chị dâu nghe xong lập tức chuyển từ cho mượn đồ sang thẩm định tài sản nhà bên.
 ```
 
 **`T053`** (`Narrator`) -> `voice/T053_narrator_sc04.wav` *(`Đời thường, duyên nhẹ; nhấn đối lập đếm/đong`)*
@@ -382,9 +390,9 @@ Bà bôi một lớp mỡ dưới đáy đấu rồi mới đưa cho em dâu.
 [surprised] Một đồng tiền vàng.
 ```
 
-**`T057`** (`Narrator`) -> `voice/T057_narrator_sc04.wav` *(`Deadpan bí mật bay màu; nhấn một đồng, không thêm tiếng cười`)*
+**`T057`** (`Narrator`) -> `voice/T057_narrator_sc04.wav` *(`Callback hang đá, chốt như kết luận kỹ thuật; để đồng xu ngừng rung trước khi nói.`)*
 ```text
-[sarcastic] Giấu vàng kín như bưng, cuối cùng bí mật lại bay màu vì đúng một đồng.
+[dryly] Bí mật trị giá cả kho vàng, bị lộ vì đúng một đồng. Lỗi bảo mật ở khâu người dùng.
 ```
 
 **`T058`** (`Narrator`) -> `voice/T058_narrator_sc04.wav` *(`Từ trớ trêu sang đối đầu; không caricature Cassim`)*
@@ -412,9 +420,9 @@ Ali Baba đành kể chuyện hang đá, mật khẩu, rồi đề nghị chia s
 [mischievously] Ông chuẩn bị hẳn mười con la kéo rương lớn, xác định chơi một chuyến tất tay.
 ```
 
-**`T063`** (`Narrator`) -> `voice/T063_narrator_sc04.wav` *(`Nhịp như tổng kết một kế hoạch rất chuyên nghiệp`)*
+**`T063`** (`Narrator`) -> `voice/T063_narrator_sc04.wav` *(`Khen giả bộ, hơi nâng ở bá khí rồi T064 kéo về chi tiết nhỏ.`)*
 ```text
-Khâu vận chuyển đã xong.
+[mischievously] Nhìn ông anh chuẩn bị xuất phát, đúng là bá khí.
 ```
 
 **`T064`** (`Narrator`) -> `voice/T064_narrator_sc04.wav` *(`Hạt vừng là setup; nói gọn, không ngắt quá lâu`)*
@@ -422,9 +430,9 @@ Khâu vận chuyển đã xong.
 [mischievously] Chỉ cần nhớ một thứ bé tí: tên hạt vừng.
 ```
 
-### `SC-05` (`05:35–07:46` · `296` tiếng · dự kiến / chờ scratch VO) — Một từ biến mất · `T065–T092`
+### `SC-05` (`04:25–06:04` · `294` tiếng · ngoại suy scratch / chưa đo take mới) — Một từ biến mất · `T065–T092`
 - **Diễn xuất:** Mật khẩu sai gây hài vì tình thế; không có nút lấy lại, sau đó ngừng đùa, chuyển mất mát; Morgiana xuất hiện đúng mức trang trọng.
-- **Âm thanh / nhịp cảnh:** Đọc T068 bình thản; T069–075 leo thang ngũ cốc và câu lấy lại mật khẩu. Sau T077 tắt hẳn giọng đùa, tiếng vó ngựa và khoảng lặng. Tang lễ trang trọng.
+- **Âm thanh / nhịp cảnh:** T065–069: room tone hang, tiếng cửa đá rồi khô; T069→T070 im 0,6–1,0 s; T074 thông báo lỗi bằng [dryly], nếu cần chỉ một tiếng click ngắn sau lời, không tiếng máy nói; T075 chốt callback, hạ nền từ T076; T078–092 không meme/SFX hài, chỉ gió xa, nhạc trầm tiết chế và khoảng lặng.
 
 **`T065`** (`Narrator`) -> `voice/T065_narrator_sc05.wav` *(`Tự tin, hào hứng rồi chững lại`)*
 ```text
@@ -471,9 +479,9 @@ Cửa mở rồi khép lại sau lưng ông.
 Rồi cả một danh sách ngũ cốc.
 ```
 
-**`T074`** (`Narrator`) -> `voice/T074_narrator_sc05.wav` *(`Narrator aside — tiếc và hơi bật cười vì nghịch lý`)*
+**`T074`** (`Narrator`) -> `voice/T074_narrator_sc05.wav` *(`Nói như thông báo lỗi hệ thống, không robot hóa giọng; T075 chốt rồi hạ tông.`)*
 ```text
-[sarcastic] Một pha tự hủy chỉ vì không qua nổi bài kiểm tra một câu.
+[dryly] Dữ liệu không khớp với server gốc. Truy cập bị từ chối.
 ```
 
 **`T075`** (`Narrator`) -> `voice/T075_narrator_sc05.wav` *(`Chốt callback mật khẩu, giọng khô, không hype`)*
@@ -491,7 +499,7 @@ Mới phút trước ông còn lo không đủ rương.
 [thoughtful] Giờ thì cả hang vàng chẳng giúp ông nhớ nổi một từ.
 ```
 
-**`T078`** (`Narrator`) -> `voice/T078_narrator_sc05.wav` *(`Dừng hài hoàn toàn, nói nhỏ căng`)*
+**`T078`** (`Narrator`) -> `voice/T078_narrator_sc05.wav` *(`Đột ngột nghiêm túc, ngừng toàn bộ nét đùa.`)*
 ```text
 [sober] Rồi có tiếng động phía sau vách đá.
 ```
@@ -566,18 +574,18 @@ Nhưng khi băng cướp quay về hang, thi thể Cassim đã biến mất.
 Chúng biết còn một người nữa giữ bí mật.
 ```
 
-### `SC-06` (`07:46–09:13` · `198` tiếng · dự kiến / chờ scratch VO) — Một con phố toàn những dấu giống nhau · `T093–T109`
+### `SC-06` (`06:04–07:13` · `205` tiếng · ngoại suy scratch / chưa đo take mới) — Một con phố toàn những dấu giống nhau · `T093–T109`
 - **Diễn xuất:** Đấu trí vui qua cách cô biến dấu thành đồng phục cả phố; không joke tại sự trừng phạt.
-- **Âm thanh / nhịp cảnh:** Nhịp phấn và bước chân; T098 phản ứng đời thường, T100–103 cho thấy trò đánh dấu phản tác dụng; không cười hoặc meme lúc tên do thám chết. T106 một nhịp vui ngắn.
+- **Âm thanh / nhịp cảnh:** T096–103: phấn cọ gỗ từng dấu, ngắt 0,3–0,5 s trước T102; T103 giảm nền cho punchline. T106 nhịp nhẹ giữa hai câu; không nhạc chiến thắng. T104/T107 tuyệt đối tắt cue hài; T108–109 bước chân/hơi gió, chuyển suspense.
 
 **`T093`** (`Narrator`) -> `voice/T093_narrator_sc06.wav` *(`Tò mò, quan sát, không nói trước mẹo, liền mạch`)*
 ```text
 Một tên cướp vào thành dò hỏi.
 ```
 
-**`T094`** (`Narrator`) -> `voice/T094_narrator_sc06.wav` *(`Hóm hỉnh về tật khoe tay nghề, không nhắc cái chết kiểu hài`)*
+**`T094`** (`Narrator`) -> `voice/T094_narrator_sc06.wav` *(`Nhấn nhẹ đối lập; không thêm giọng giễu ở những đoạn bi kịch.`)*
 ```text
-[mischievously] Hắn gặp người thợ giày Baba Mustapha, người đang khá hào hứng flex tay nghề khác thường của mình.
+[dryly] Hắn gặp người thợ giày Baba Mustapha, người có tay nghề tốt và kỹ năng giữ bí mật thì hơi khiêm tốn.
 ```
 
 **`T095`** (`Narrator`) -> `voice/T095_narrator_sc06.wav` *(`Tò mò, quan sát, không nói trước mẹo, liền mạch`)*
@@ -635,9 +643,9 @@ Tên do thám bị giết vì thất bại.
 Một tên khác thử đánh dấu bằng màu khác.
 ```
 
-**`T106`** (`Narrator`) -> `voice/T106_narrator_sc06.wav` *(`Mỉa mai kín ở chi tiết cả phố đổi màu`)*
+**`T106`** (`Narrator`) -> `voice/T106_narrator_sc06.wav` *(`Khen mưu trí, câu thứ hai ngắn tách nhẹ; T107 tắt toàn bộ chất đùa.`)*
 ```text
-Morgiana nhìn thấy và cho cả phố đổi màu theo.
+[mischievously] Morgiana nhìn thấy, lại cho cả phố đổi màu theo. Cổ điển, tôn trọng.
 ```
 
 **`T107`** (`Narrator`) -> `voice/T107_narrator_sc06.wav` *(`Trở lại cảnh nghiêm, không châm chọc cái chết`)*
@@ -655,9 +663,9 @@ Lần thứ ba, thủ lĩnh đích thân tìm đến rồi ghi nhớ ngôi nhà.
 [mischievously] Lần này, chính Ali Baba còn mở cửa mời hắn vào cơ.
 ```
 
-### `SC-07` (`09:13–11:01` · `242` tiếng · dự kiến / chờ scratch VO) — Tiếng người trong chiếc chum · `T110–T134`
-- **Diễn xuất:** Tiếng trong chum, thái độ narrator trước đơn hàng lạ và trùm cuối; kể kết cục không đặc tả, nhận xét gánh team sau khi an toàn.
-- **Âm thanh / nhịp cảnh:** Góc nhìn Morgiana và tiếng trong chum, đồng màu âm T005/T117; T125–126 lời bình ngắn, sau đó giữ nghiêm ở kết cục. T133–134 là câu nhận xét sau khi an toàn, chốt mối nguy.
+### `SC-07` (`07:13–08:36` · `244` tiếng · ngoại suy scratch / chưa đo take mới) — Tiếng người trong chiếc chum · `T110–T134`
+- **Diễn xuất:** Tiếng trong chum, thái độ narrator trước đơn hàng lạ và trùm cuối; kể kết cục không đặc tả, ghi nhận công lao Morgiana sau khi an toàn.
+- **Âm thanh / nhịp cảnh:** T110–116: tiếng sân đêm, đèn tắt, chân bước và tiếng vò gốm nhẹ; T117 tái dùng màu âm T005; T122 chừa khoảng 0,6–1,0 s sau chữ Chưa; T125 voice trần, nhấn con số bằng nhịp diễn xuất, không tiếng chốt đơn. T127–132 tiết chế âm, không minh họa rùng rợn, T133 [warmly] rồi T134 nghiêm.
 
 **`T110`** (`Narrator`) -> `voice/T110_narrator_sc07.wav` *(`Trở lại hook nhưng mở rộng bối cảnh; nhỏ dần theo đèn tắt`)*
 ```text
@@ -694,7 +702,7 @@ Morgiana mang bình xuống sân lấy thêm dầu.
 Từ chiếc chum gần nhất, tiếng thì thầm lại vang lên:
 ```
 
-**`T117`** (`Narrator / Giọng trong chum`) -> `voice/T117_thoai_sc07.wav` *(`Thì thầm đúng âm sắc T005, tái hiện cùng tình huống`)*
+**`T117`** (`Narrator / Giọng trong chum`) -> `voice/T117_thoai_sc07.wav` *(`Đồng màu giọng T005; khoảng ngưng đặt ở timeline.`)*
 ```text
 [measured] Đã đến lúc chưa?
 ```
@@ -719,7 +727,7 @@ Hắn đang chờ hiệu lệnh của đồng bọn.
 Cô trả lời thật khẽ:
 ```
 
-**`T122`** (`Narrator / Morgiana`) -> `voice/T122_thoai_sc07.wav` *(`Khẽ, giả vẻ bình tĩnh như người ra lệnh; ngắn`)*
+**`T122`** (`Narrator / Morgiana`) -> `voice/T122_thoai_sc07.wav` *(`Một chữ ngắn bình tĩnh, kìm sợ; không cười, không gằn.`)*
 ```text
 [measured] Chưa.
 ```
@@ -734,14 +742,14 @@ Từ chiếc chum kế bên lại một giọng nói.
 Rồi những giọng khác.
 ```
 
-**`T125`** (`Narrator`) -> `voice/T125_narrator_sc07.wav` *(`Reveal rõ số lượng, aside đơn hàng; không cười quá đà`)*
+**`T125`** (`Narrator`) -> `voice/T125_narrator_sc07.wav` *(`Đọc như chốt đơn đối soát, ghìm giọng, không thêm tiếng cười; giữ tính nguy hiểm.`)*
 ```text
-[surprised] Một chum dầu, ba mươi bảy chum có người, đúng là đơn hàng chẳng ai muốn nhận.
+[dryly] Một chum dầu, ba mươi bảy chum có người. Tỉ lệ hàng đúng mô tả: một trên ba mươi tám.
 ```
 
-**`T126`** (`Narrator`) -> `voice/T126_narrator_sc07.wav` *(`Trùm cuối — giọng ngạc nhiên pha lo; chuyển nghiêm ngay`)*
+**`T126`** (`Narrator`) -> `voice/T126_narrator_sc07.wav` *(`Câu nhận xét ngắn trước đoạn nguy hiểm; tuyệt đối không thêm laugh track.`)*
 ```text
-[mischievously] Ali Baba vừa mời cả trùm cuối vào ngủ chung mái nhà.
+[dryly] Ali Baba vừa mời cả trùm cuối vào ngủ chung mái nhà.
 ```
 
 **`T127`** (`Narrator`) -> `voice/T127_narrator_sc07.wav` *(`Nghiêm, tiết chế, không hài`)*
@@ -774,19 +782,19 @@ Anh cứ tưởng mình chỉ đón một thương nhân qua đường.
 [warmly] Để đền đáp, Ali Baba trả tự do cho cô.
 ```
 
-**`T133`** (`Narrator`) -> `voice/T133_narrator_sc07.wav` *(`Lời bình sau khi hậu quả đã được kể; gánh team tự nhiên`)*
+**`T133`** (`Narrator`) -> `voice/T133_narrator_sc07.wav` *(`Công nhận Morgiana chân thành, không dùng meme tại đoạn trả tự do.`)*
 ```text
-[mischievously] Tới đây mới thấy ai là người thực sự gánh team trong cái nhà này.
+[warmly] Tới đây mới thấy ai là người thực sự gánh cả gia đình này.
 ```
 
-**`T134`** (`Narrator`) -> `voice/T134_narrator_sc07.wav` *(`Hạ giọng, trùm cuối chưa bỏ cuộc; không game hóa bạo lực`)*
+**`T134`** (`Narrator`) -> `voice/T134_narrator_sc07.wav` *(`Trở lại mối đe dọa, hạ giọng.`)*
 ```text
 [sober] Tiếc là trùm cuối vẫn chưa chịu bỏ cuộc.
 ```
 
-### `SC-08` (`11:01–13:42` · `372` tiếng · dự kiến / chờ scratch VO) — Vị khách không ăn muối · `T135–T164`
-- **Diễn xuất:** Đời thường bếp núc và đổi skin → manh mối muối → căng → hậu truyện, lời bình chọn khách đặt sau reveal.
-- **Âm thanh / nhịp cảnh:** Bữa tối bình thường, T141–142 đồng cảm người nấu; T144 châm nhẹ chuyện đổi diện mạo rồi chuyển nghiêm với muối/dao. Trống dừng ở T153; tránh hiệu ứng hài ở cái chết. T158 bình luận lúc đã hiểu rõ, không pha trò trên thi thể.
+### `SC-08` (`08:36–10:41` · `381` tiếng · ngoại suy scratch / chưa đo take mới) — Vị khách không ăn muối · `T135–T164`
+- **Diễn xuất:** Đời thường bếp núc và cà khịa đổi nghề → manh mối muối → căng → hậu truyện, lời bình chọn khách đặt sau reveal.
+- **Âm thanh / nhịp cảnh:** T135–142: tiếng bát đĩa/bàn ăn, giảm khi T143 nhận mặt; T144 châm nhẹ đổi nghề, không hiệu ứng đổi skin. T145–147 hạ nhạc, T146 [thoughtful] diễn giải. T150–153 trống diegetic rõ và dừng khớp T153; khoảng lặng trước T154. T154–157 nghiêm, không SFX đùa; T158 voice rõ, T164 gài câu hỏi.
 
 **`T135`** (`Narrator`) -> `voice/T135_narrator_sc08.wav` *(`Ấm, tự nhiên như bạn làm ăn; lạ nhẹ ở không ăn muối`)*
 ```text
@@ -833,9 +841,9 @@ Anh bảo Morgiana nấu lại vài món.
 Và khi bưng thức ăn lên, cô nhận ra khuôn mặt quen thuộc.
 ```
 
-**`T144`** (`Narrator`) -> `voice/T144_narrator_sc08.wav` *(`Nhận mặt rồi deadpan đổi skin, không khoe từ trend`)*
+**`T144`** (`Narrator`) -> `voice/T144_narrator_sc08.wav` *(`Nhận ra trước, châm nhẹ sau; chuyển ngay sang manh mối muối.`)*
 ```text
-[mischievously] Hóa ra người buôn dầu đã đổi skin thành người buôn vải.
+[mischievously] Hóa ra người buôn dầu giờ chuyển sang buôn vải. Cơ địa khó thất nghiệp thật.
 ```
 
 **`T145`** (`Narrator`) -> `voice/T145_narrator_sc08.wav` *(`Nhận diện dần; hạ giọng ở chi tiết dao`)*
@@ -843,12 +851,12 @@ Và khi bưng thức ăn lên, cô nhận ra khuôn mặt quen thuộc.
 [thoughtful] Trong thế giới của câu chuyện, cùng ăn muối với chủ nhà là dấu hiệu của sự ràng buộc giữa chủ và khách.
 ```
 
-**`T146`** (`Narrator`) -> `voice/T146_narrator_sc08.wav` *(`Giảm đùa, nhấn không phải khẩu vị`)*
+**`T146`** (`Narrator`) -> `voice/T146_narrator_sc08.wav` *(`Thấp giọng, giải nghĩa ý ngầm; nói tự nhiên, không biến manh mối thành punchline.`)*
 ```text
-Đến đây, chuyện kiêng muối không còn là chuyện khẩu vị nữa.
+[thoughtful] Dịch cabin cho dễ hiểu: hắn muốn ngồi cùng bàn, chứ không muốn bị ràng buộc với chủ nhà.
 ```
 
-**`T147`** (`Narrator`) -> `voice/T147_narrator_sc08.wav` *(`Nhận diện dần; hạ giọng ở chi tiết dao`)*
+**`T147`** (`Narrator`) -> `voice/T147_narrator_sc08.wav` *(`Tiết chế giọng khi nhận ra nguy hiểm.`)*
 ```text
 [sober] Cô còn thấy một con dao giấu dưới áo hắn.
 ```
@@ -878,7 +886,7 @@ Morgiana cầm dao múa theo nhịp trống.
 Vị khách tưởng đây chỉ là một phần của cuộc vui.
 ```
 
-**`T153`** (`Narrator`) -> `voice/T153_narrator_sc08.wav` *(`Dừng, rất gọn; để trống âm thanh`)*
+**`T153`** (`Narrator`) -> `voice/T153_narrator_sc08.wav` *(`Nói chậm vừa, không tag pause; khoảng lặng tạo ở timeline.`)*
 ```text
 [measured] Bất chợt, tiếng trống ngừng lại.
 ```
@@ -903,9 +911,9 @@ Anh tưởng Morgiana vừa giết một vị khách vô tội.
 Chỉ khi cô cho thấy con dao giấu dưới áo hắn và nhắc lại đêm ở sân nhà, anh mới hiểu.
 ```
 
-**`T158`** (`Narrator`) -> `voice/T158_narrator_sc08.wav` *(`Góc nhìn narrator về chọn khách; chỉ nói sau khi thân phận thật rõ`)*
+**`T158`** (`Narrator`) -> `voice/T158_narrator_sc08.wav` *(`Nhận xét sự thiếu cảnh giác của Ali Baba sau reveal, không chế giễu cái chết.`)*
 ```text
-[sarcastic] Ali Baba khá có duyên với kho vàng, nhưng khoản chọn khách thì theo tôi đúng là cần xem lại.
+[dryly] Ali Baba quả có duyên với kho vàng. Riêng việc duyệt khách, theo tôi, nên giao cho Morgiana.
 ```
 
 **`T159`** (`Narrator`) -> `voice/T159_narrator_sc08.wav` *(`Xác nhận vai trò Morgiana ấm và thật; không tung hô bạo lực`)*
@@ -938,9 +946,9 @@ Nếu chỉ quan tâm kho vàng thì đây là một cái kết có hậu rồi.
 [curious] Nhưng tôi còn một thắc mắc: tại sao truyện lại mang tên Ali Baba?
 ```
 
-### `SC-09` (`13:42–15:51` · `303` tiếng · dự kiến / chờ scratch VO) — Người đứng ngoài tên truyện · `T165–T182`
+### `SC-09` (`10:41–12:19` · `302` tiếng · ngoại suy scratch / chưa đo take mới) — Người đứng ngoài tên truyện · `T165–T182`
 - **Diễn xuất:** Trò chuyện có nhận định về vai trò Morgiana, bất ngờ nhan đề, nguồn lịch sử giới hạn đúng; CTA thân mật.
-- **Âm thanh / nhịp cảnh:** Giảm nhạc, giọng tự sự chuyện nhân vật rồi điềm tĩnh về chứng cứ. T168 nhấn plot twist về nhan đề, không gào; T181–182 chân thành và gợi trao đổi.
+- **Âm thanh / nhịp cảnh:** T165–168: nền ấm, giữ khoảng 0,3–0,5 s sau câu bài tập nhóm T167; T169–180 nhạc giảm, tiếng lật giấy chỉ khi có chuyển hình tư liệu, không hiệu ứng lấp lời tên riêng. T181 ấm, chừa 1,0–1,5 s trước T182; kết dành khoảng trống cho nguồn/credits.
 
 **`T165`** (`Narrator`) -> `voice/T165_narrator_sc09.wav` *(`Rủ người nghe tự cộng, giọng cuộc trò chuyện`)*
 ```text
@@ -957,9 +965,9 @@ Ali Baba tìm được hang, còn Morgiana xử lý gần hết những rắc r�
 [mischievously] Nếu đây là bài tập nhóm, Morgiana làm gần hết bài còn Ali Baba được đứng tên đầu tiên.
 ```
 
-**`T168`** (`Narrator`) -> `voice/T168_narrator_sc09.wav` *(`Hào hứng thật vì phát hiện nhan đề; plot twist đọc liền tự nhiên`)*
+**`T168`** (`Narrator`) -> `voice/T168_narrator_sc09.wav` *(`Bật tò mò thật, không hype; T169 đọc rõ lịch sử.`)*
 ```text
-[excited] Và plot twist thú vị là tên cô từng nằm ngay trong nhan đề câu chuyện.
+[surprised] Và điều bất ngờ là Morgiana từng có tên ngay trong nhan đề câu chuyện.
 ```
 
 **`T169`** (`Narrator`) -> `voice/T169_narrator_sc09.wav` *(`Rõ tên, năm, địa danh; trầm mà không đọc như niên biểu`)*
@@ -1037,8 +1045,15 @@ Còn Galland chuyển lời kể đó thành văn bản tiếng Pháp.
 
 | Hạng mục | Kết quả / trạng thái | Minh chứng |
 | :--- | :--- | :--- |
-| Đồng bộ `05` ↔ `05b` & Tag | `check_voice_sync.py` mode `SINGLE_STREAM` (`182/182` ID, `65/182` tagged = `35,7%`, `0` `BANNED_TAGS`) | `strip_voice_tags.py` + `check_voice_sync.py` |
-| Thời lượng tính vs. Đo thật | Văn bản: `2.165` tiếng (`9.666` ký tự sạch). Đo thật `127/182` câu Scratch Rev 2.3 (`Trọng Nhân`, `eleven_v4`, `stability=0.42`): **`463,28s` raw (`194,0` tiếng/phút)** → ngoại suy full `182` câu ≈ **`669,6s` (`11,16` phút raw VO)**; đối chứng `Tung Anh` `SC-03`: `40,96s` / `140` tiếng (`205,1` tiếng/phút). | `long/vi/voice/` (`127` WAV, `38,98 MiB`) |
-| Giọng thử (`Scratch A/B`) | **Đã gen `127/182` câu trong `long/vi/voice/`** (`SC-01, 03(T036..045), 04, 05, 07, 08, 09` giọng `Trọng Nhân`). Còn **`55` câu chưa gen** (`T013..035`, `T083..109`, `T160..164`) chờ Owner chốt giọng. Chi phí đợt Rev 2.3 + STT: `3.710` credits (còn `101.535 / 131.000` credits). | `HANDOVER.md` (1a) |
-| Sàng đọc nhầm tag (Scribe STT) | **Đã test `scribe_v2` trên mẫu 15 thẻ tag** (`T005, T007, T009, T038, T040, T041, T043, T044, T056, T071, T075, T078, T082, T122, T132, T141`): `0` tag bị đọc thành chữ tiếng Anh (lưu ý `T007` STT nghe `"Chân dầu"` thay `"Chum dầu"`). | `scribe_v2` (`language_code="vi"`) |
-| Nghe thử & `Voice Quality Gate` | **Chờ Owner nghe kiểm `1×`** 7 cảnh có sẵn (`long/vi/voice/`) + so `SC-03` (`Trọng Nhân` vs `Tung Anh`) để chốt Voice ID & `K1`/`K2`; lưu ý lập `02_SOURCE_DOSSIER.md` (`E-01..E-05`) & nhật ký `MF-nn` trước khi chấm `QG-5 PASS`. | Chờ Owner nghiệm thu |
+| Đồng bộ 05 ↔ 05b | **Text check local: 182/182 ID, 68/182 tagged (37,4%), 0 tag ngoài allowlist, 6 thoại không đổi**; 9 cảnh khớp lời sau strip, tên file giữ nguyên | Đã chạy `check_voice_sync.py` (`OK · [SINGLE_STREAM] §3b=0, §4=182, §4b=0, tagged=68 (37.4%), script_diff_count=0`) và `strip_voice_tags.py --markdown --check` (`0` thẻ cấm/ngoài allowlist). |
+| Thời lượng | Rev 2.5: 2.211 tiếng, 9.867 ký tự sạch (tổng payload từng ID). Scratch Rev 2.3 do hồ sơ cũ báo cáo 127/182 ID, Trọng Nhân 463,28s / 1.498 tiếng (194,0 tiếng/phút). Ngoại suy Rev 2.5 **683.8s = 11.40 phút raw**, +55s dự kiến dựng ≈ 12:19. Target ~15 phút cần Owner xác nhận; không kéo dài vô cớ. | Mốc ngoại suy; chưa đo take mới. |
+| Scratch lịch sử Rev 2.3 (không phải Rev 2.5) | Hồ sơ cũ báo cáo 127 WAV, 38,98 MiB; còn 55 ID chưa gen: T013..035, T083..109, T160..164. Tung Anh SC-03 40,96s/140 tiếng (205,1 tiếng/phút). Chi phí đợt cũ + STT: 3.710 credits; số dư tại thời điểm báo cáo 101.535/131.000. | Đã xác nhận `127` WAV Rev 2.3 trên đĩa (`long/vi/voice/`); `15` take bị ảnh hưởng trực tiếp bởi Rev 2.5 cần gen lại sau khi Owner chốt giọng. |
+| Sàng đọc nhầm tag (lịch sử) | Rev 2.3 báo cáo Scribe STT mẫu 15 thẻ không đọc thành chữ; T007 nhận dạng “Chân dầu” thay “Chum dầu”. Không suy rộng PASS sang Rev 2.5. | Nghe/stt lại, chú ý T007 và server/cabin. |
+| Voice Quality Gate | **Chưa PASS**. Nghe A/B voice thực, nghe liền cụm, kiểm punchline/callback, chuyển tông, kiểm tên riêng và sound mix, test tag không đọc thành chữ. Chưa khóa Voice ID/K1/K2, không tự ý đổi thông số. | Owner nghiệm thu; nguồn E-01..E-05 & MF-nn. |
+
+### 5a. Danh sách re-render / kiểm lại
+- 17 ID đổi lời: T007, T021, T025, T040, T048, T052, T057, T063, T074, T094, T106, T125, T133, T144, T146, T158, T168.
+- 19 ID có payload đổi (gồm lời hoặc Tag): T007, T021, T025, T040, T043, T048, T052, T057, T063, T074, T094, T106, T125, T126, T133, T144, T146, T158, T168.
+- Theo coverage scratch cũ được báo cáo, 15 take cũ bị ảnh hưởng trực tiếp: T007, T040, T043, T048, T052, T057, T063, T074, T125, T126, T133, T144, T146, T158, T168. Vẫn phải tạo các ID chưa gen; kiểm nghe lại hàng xóm vì Request Stitching (previous/next text). Các ID chỉ đổi cue sản xuất hoặc mix cần nghe trong ngữ cảnh; không mặc định tái dùng file cũ là đạt.
+- Nghe A/B ưu tiên T007–010; T038–043; T052–064; T068–T078; T098–T109; T117–T134; T141–T158; T165–T182. Không tạo VO hàng loạt hoặc sử dụng credit trước Owner chốt.
+- Timecode 9 cảnh là ngoại suy tốc độ scratch cũ + khoảng đệm phân bổ; ưu tiên đo thật và retime sau khi chốt voice. Nếu giữ target 15 phút, xử lý cấu trúc/nội dung có giá trị ở 04/05 trước khi khóa voice, không kéo giãn mặc định.

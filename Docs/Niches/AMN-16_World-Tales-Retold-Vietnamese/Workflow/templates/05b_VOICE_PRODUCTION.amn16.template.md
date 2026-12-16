@@ -39,6 +39,7 @@
 ## 3. Quy ước Ngắt nghỉ & Chỉ đạo Diễn xuất theo Cụm Beat
 
 - **Quy tắc 1 luồng (`D-212` + `D-237`):** `§4` là nguồn chữ duy nhất dưới dạng section/subsection để Owner review trực tiếp cùng Audio Tags. Không lặp lại bảng `CLEAN` hay `TSV`; khi cần chữ sạch cho phụ đề `.srt` hoặc fallback model không hỗ trợ tag, tách tự động bằng `strip_voice_tags.py <file> --markdown`. Không nhúng `<break>`, `[pause]`, thời lượng giây hay tên nhân vật vào khối ```` ```text ````.
+- **Sound Descriptors & Anti-Fake-SFX:** Mô tả âm thanh nền/EQ/nhạc/khoảng lặng theo `T-ID` đặt ở dòng `- **Âm thanh / nhịp cảnh:**` dưới mỗi cảnh để bàn giao mix/timeline; **không** dùng *laugh track*, cười giả hay SFX trend bản quyền; khoảng lặng đề xuất chỉ khóa cứng theo take đo thật.
 - **Khoảng lặng tách ngoài file âm thanh (`video-retime` / `timeline.json`):** Liệt kê các mốc nghỉ `>= 0,5 s` tại đầu/cuối cảnh, sau punchline và trước `[NO-HUMOR ZONE]`.
 
 ### 3a. Chỉ đạo Diễn xuất Từng Cụm Beat (5 Yếu tố Bắt buộc)
@@ -53,8 +54,9 @@
 
 *(Dạng section & subsection để review trực tiếp: mỗi câu là một khối ```` ```text ```` gắn đúng tên file `.wav`; chỉ gắn `[tag]` ở câu thật sự cần sắc thái, chỉ thêm ghi chú `*(`...`)*` ở câu có lưu ý diễn xuất riêng ngoài `§3a`. Kiểm tự động bằng `check_voice_sync.py <05b> --script <05> --max-tag-ratio 0.85`.)*
 
-### `SC-01` (`00:00–01:00` · `[N]` tiếng) — `[Tên cảnh]`
-- **Diễn xuất & nhịp cảnh:** `[Tóm tắt ngắn nhịp nối trong cảnh và điểm dừng chính]`
+### `SC-01` (`00:00–01:00` · `[N]` tiếng) — `[Tên cảnh]` · `T001–T012`
+- **Diễn xuất:** `[Tóm tắt ngắn nhịp nối và sắc thái chính của cảnh]`
+- **Âm thanh / nhịp cảnh:** `[Mô tả ambience/EQ/ducking theo T-ID và đề xuất khoảng lặng; không dùng laugh track hay SFX bản quyền]`
 
 **`T001`** (`Narrator`) -> `voice/T001_narrator_sc01.wav`
 ```text
@@ -77,3 +79,6 @@
 | Nghe thử thực tế `Scratch A/B` | Owner nghe ghép `1×` các cụm đại diện | `[Chờ Owner nghe]` | `[Đường dẫn preview & điểm cần chỉnh]` |
 | `8` tiêu chí Voice Quality Gate (`rules/03`) | Đánh giá sau khi nghe audio thật | `[Chờ audio thật]` | `[Cá tính, hài tình huống, meme hợp thời, nhịp punchline, chuyển nghiêm]` |
 | Tổng thời lượng & chi phí thật | Đo `.wav` thực tế + credit đã dùng | `[Chưa đo]` | `[Số file, giây raw, tiếng/phút]` |
+
+### 5a. Danh sách Re-render / Kiểm lại *(nếu chỉnh sửa sau khi đã có scratch/full WAV)*
+- **ID đổi lời / payload / cue:** `[Liệt kê T-ID đổi lời, T-ID đổi Tag/cue và take cũ bị ảnh hưởng (kèm hàng xóm Request Stitching) — không kế thừa PASS từ bản cũ.]`
