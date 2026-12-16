@@ -82,7 +82,7 @@ Thực hiện phần cài đặt kiểm tự động `BP-08` theo bản thiết 
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | `run_tests.py --module qa project` | Đơn vị + mô-đun mới PASS | `unit/qa` `37`, `unit/project` `44`, `module/project` `400`, `module/qa` `87` OK | Đạt |
-| 2 | `python3 tools/vidkit/run_tests.py --full --jobs 4` | Toàn bộ PASS | FULL_RESULT | Đạt |
+| 2 | `python3 tools/vidkit/run_tests.py --full --jobs 4` | Toàn bộ PASS | `run_tests.py --full --jobs 4` (2026-12-16, mã cuối): unit, module, integration `133`, regression `69` đều OK, `0` lỗi | Đạt |
 | 2 | Chuỗi thật trên `timeline.json` + sổ của `VP-041_en`, `VP-042_en` (`tests/regression/test_regression_bp08.py`) | `0` cảnh báo `BP-08`; sáu lỗi mẫu đều bị bắt | `8` test OK; khung nhìn không rỗng (`11` tấm, `13` lớp phủ, `3` nhạc; `43`, `11`) | Đạt |
 | 1, 2 | `python3 .github/scripts/check_docs.py` | `0` findings | `OK: 1905 Markdown files` | Đạt |
 
