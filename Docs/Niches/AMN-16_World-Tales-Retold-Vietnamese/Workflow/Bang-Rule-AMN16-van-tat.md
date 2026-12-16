@@ -1,0 +1,30 @@
+# BẢNG RULE AMN-16 — SƯỜN RÀNG BUỘC SẢN XUẤT
+
+> Mọi tập đi theo bảng này. QC đối chiếu **từng dòng**, dòng nào không đạt = chưa giao.
+
+| Nhóm | Rule ràng buộc | Kiểm tra |
+|---|---|---|
+| **Kênh** | Hỏi kênh + ngôn ngữ + tên/URL trước khi viết kịch bản; không tự bịa tên kênh | Ghi trong hồ sơ tập |
+| **Kể chuyện** | Video dài 56–72 cảnh, mỗi nhịp truyện một cảnh; kể trong khoảnh khắc, không tóm tắt giai đoạn đời | Đếm cảnh; QC chiều sâu |
+| **Kiến thức** | Đóng khung đầu–cuối tối đa 2+1 cảnh; nhân vật trong truyện không giảng truyền bản; người thật không bịa thoại | Đếm dòng giảng = 0 giữa truyện |
+| **Đạo lý** | Cấm người dẫn rút bài học/đạo lý cuối cảnh | Quét kịch bản |
+| **Đối thoại** | Cảnh quan trọng tối thiểu 3 lượt trao đổi; duyên dáng, hài, trêu chọc trong từng câu, không 1 câu đùa/cảnh | Đếm lượt thoại |
+| **Gay cấn** | Không báo trước kết cục/thân phận; hook có tiếng từ giây đầu, không thẻ tiêu đề câm | Nghe 10s đầu |
+| **Hình ảnh** | Mỗi cảnh ảnh riêng khổ ngang ≥2560×1440, full khung, không bóp/méo/trụ mờ; nhân vật nhất quán, đúng ngữ cảnh, người nói có mặt; thần đèn khói xanh từ đèn, thần nhẫn khói bạc-vàng từ nhẫn, pháp sư người thật không khói | Trích khung đầu/giữa/cao trào/cuối, nét 100% |
+| **Giọng** | Một nhân vật một giọng ghim xuyên tập/loạt, ghi bảng gán giọng + thẻ cá tính; tốc độ tham chiếu 1,5× | Bảng giọng trong hồ sơ 05b |
+| **Diễn xuất** | Thẻ diễn xuất bắt buộc từng dòng: biểu cảm, cường độ 1–3, điểm ngắt, từ nhấn, khoảng lặng; không thẻ không tạo giọng | Hồ sơ giọng 05b từng tập |
+| **Âm thanh** | Đo thời lượng thật từng dòng kể cả hook, khóa hình/phụ đề/karaoke theo giọng; không méo cao độ, không đọc quá nhanh, phát âm tên riêng đúng | QC nghe toàn bộ thoại, kiểm tra mù nhân vật/cảm xúc |
+| **Phụ đề** | Chia dòng theo người nói, màu cố định theo nhân vật, karaoke khớp giọng, nền/ viền đọc rõ, đủ dấu tiếng Việt, không đè tiêu đề/watermark | Trích khung kiểm |
+| **Nhạc** | Nhạc gốc tự soạn, ghi đúng "Nhạc gốc tự soạn", 10–15% đo trong bản trộn thật, cao trào nhích nhẹ, không đè thoại; độ lớn tổng −14 đến −15,5 LUFS, đỉnh ≤−1 | Đo loudness sau dựng |
+| **Watermark** | Tên kênh trôi liên tục, không đứng im rồi nhảy, không che phụ đề | Trích khung nhiều mốc |
+| **Chữ chạy** | Lời mời đăng ký "ướt át" theo truyện, chạy phải→trái ở đầu/giữa/cuối video dài, tốc độ vừa, không đè phụ đề | Trích khung 3 mốc |
+| **Thumbnail** | Nhãn loạt nổi bật + tiêu đề lớn + câu móc; ngang 1280×720 và dọc 1080×1920 thiết kế riêng, không cắt từ nhau, nhân vật không bị cắt, đọc rõ khi thu nhỏ | Xem thu nhỏ |
+| **Shorts** | Bắt buộc kèm video dài, làm **sau** khi bản dài duyệt; 1–3 clip dọc 30–45s, CTA về video dài + đăng ký, mô tả/ghim/related link | Đối chiếu bản dài đã duyệt |
+| **Test trước** | Xuất bản test cấu hình thấp đầy đủ để chủ kênh duyệt mạch/giọng/phụ đề; duyệt mới dựng final Full HD 1920×1080, Shorts 1080×1920, vidkit final (tương đương ghi rõ nếu vidkit không có) | Duyệt test ghi hồ sơ |
+| **QC** | Hai vòng độc lập: (1) kịch bản/logic/lặp/chiều sâu, (2) hình–thoại khớp từng cảnh + nhạc/loudness + nghe diễn xuất; không tự viết tự duyệt, không giao trước khi đạt | Báo cáo QC từng tập |
+| **Đóng gói** | Zip VI+EN sau mỗi bộ xong, chỉ bản duyệt cuối; thư mục từng tập chia dài VI/EN, Shorts VI/EN, thumbnail, tài liệu, nhạc, ảnh gốc; mục lục độ dài/dung lượng/SHA-256 | Kiểm zip + mục lục |
+| **Drive/Telegram** | Drive kho chính tổ chức như trên, không chia sẻ công khai; báo cáo/giao khoảng 08:00 qua Telegram, tệp lớn qua Drive, không tạo loạt link xin phép | Link Drive + mục lục |
+| **Git** | Kéo mới trước sửa, sửa đúng chỗ, kéo lại trước đẩy, không ghi đè file cũ, không Discard/force; đẩy fork VoTaTuan/Youtube-Plan, đồng bộ gốc phía chủ kênh | Đọc lại remote xác minh |
+| **Bản quyền** | Nguồn đọc thật ghi credits, công cụ AI ghi rõ, giọng tổng hợp ghi đúng, không ghi công sai; nhạc khai trung thực nguồn gốc thuật toán khi đăng ký | Hồ sơ bản quyền từng tập |
+
+**Nguyên tắc gốc:** kể chuyện có chiều sâu là chủ đề; kiến thức chỉ đóng khung. Kỹ thuật phục vụ truyện, không thay truyện.
