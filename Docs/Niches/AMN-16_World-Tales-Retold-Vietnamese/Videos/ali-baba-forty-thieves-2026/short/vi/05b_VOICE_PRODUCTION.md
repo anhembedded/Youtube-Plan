@@ -6,8 +6,8 @@
 - **Ngôn ngữ:** Tiếng Việt
 - **Ngách:** AMN-16_World-Tales-Retold-Vietnamese
 - **Ngày lập:** 2026-12-16
-- **Trạng thái:** 🟡 Draft — Story Trailer v3.0, đã có 22 WAV, chờ Owner nghe/duyệt
-- **Phiên bản kịch bản đối chiếu:** 05_SCRIPT.md v3.0; T01..T22, 1:1 sau strip.
+- **Trạng thái:** 🟢 `READY FOR QG-7` — Story Trailer `v3.1`, đã có `22` WAV (`73,76 s` thoại, timeline `80,70 s`), chờ Owner nghe `1×` (`Voice Quality Gate`)
+- **Phiên bản kịch bản đối chiếu:** `05_SCRIPT.md v3.1`; `T01..T22`, `1:1` sau strip.
 
 **Lịch sử & quyết định Owner 16/12/2026:** Owner chọn chuyển hướng Short chủ lực của `AMN-16` từ dạng kiến thức (`Aladdin – Hanna Diyab`) sang **Story Narrative Trailer** cho *Ali Baba* (`ali-baba-forty-thieves-2026/short/vi/`). Toàn bộ thư mục `aladdin-hanna-diyab-2026` (`v1.0`/`v2.1`) được giữ nguyên làm lịch sử, không bị ghi đè. ID `T01..T22` của bản này thuộc trailer mới, không tái sử dụng tự động WAV/asset cũ.
 
@@ -20,7 +20,7 @@
 | :--- | :--- | :--- |
 | Voice / K1 | **Đã khóa (Owner 2026-12-16):** `Trọng Nhân - Warm & Deep Storyteller` (`suTVCcP9E3x5q1uX2iMu`) · `K1` một người kể, biến tấu nhẹ Cassim (`T08`, `T12`). | Không tự đổi sang giọng khác (`Tung Anh` giữ làm ghi nhận tham chiếu cũ). |
 | Model | eleven_v4, language_code=vi, Request Stitching trong beat; stability=0.42, similarity_boost=0.78, theo Long nếu được duyệt. | Không ép speed; nếu dùng local/fallback không tương thích tag, strip §4 tự động. Không phát sinh stream thứ hai. |
-| Tốc độ | Mốc scratch Long Rev 2.3: 194,0 tiếng/phút → 237 tiếng ≈ 73.3s raw + 8s dựng = 81.3s (dự kiến). | Đã đo trên 22 WAV ở §5a. Đo mục tiêu 60–90 s trên bản dựng. |
+| Tốc độ | Tổng `22` WAV đo thực `73,76 s` lời đọc + `6,94 s` khoảng nghỉ & End Card = **`80,70 s`** (khớp khung `CH-1` `60–90 s`). | Đã đo trên `22` WAV ở §5a và `VP-046_vi/timeline.json` (`80,70 s`). |
 | Audio Tags | 14/22 ID; chỉ dùng whitelist 15 tag đã được Long kiểm thử; 0 tag ngoài allowlist trong payload. | Không gắn tag vào mọi câu; không coi lịch sử STT là PASS bản mới. |
 | Phụ đề / nhạc | Voice rõ; phụ đề trơn trong safe zone 9:16. Foley thưa và nhạc nền nếu có được duyệt theo Long, giảm nền ở câu đùa/đỉnh suspense. | Không sử dụng clip/audio meme, laugh track, nhạc nền phủ lời. |
 
@@ -49,9 +49,9 @@
 
 ## 4. Kịch bản Giọng đọc theo Beat (Single Source + Audio Tags)
 
-### `B01` (`0:00–0:11` · 32 tiếng · ngoại suy) — Một kho vàng, một cái tên · T01–T03
-- **Diễn xuất:** Hook tức thì. Tập trung vào Cassim, cửa đá đóng; không gào.
-- **Âm thanh / nhịp beat:** Vào VO trong 0,15s; room tone hang cực nhẹ, giảm nền ở T03; im 0,25s sau câu chốt.
+### `B01` (`0:00–0:09.54` · `32` tiếng · đo WAV `9,12 s` + `0,42 s` nghỉ) — Một kho vàng, một cái tên · `T01–T03`
+- **5 chiều diễn xuất (`Voice-Acting §1`):** *Tông & mục tiêu:* tò mò khơi nghịch lý kẹt hang · *Nhịp & ngắt:* vào nhanh `0,08 s`, dừng `0,09 s` trước `T03` · *Điểm nhấn:* `"một loại hạt"`, `"đúng cái tên đó"` · *Khoảng lặng:* `0,25 s` sau `T03` · *Tránh:* gào kịch tính hoặc cười mỉa sớm.
+- **Âm thanh / nhịp beat:** Room tone `SFX-25`, nhạc `BGM-01` vào `0,25 s`; gió `SFX-42` J-cut ở `09,36 s`.
 
 **`T01`** (`Narrator`) -> `voice/T01_narrator_b01.wav` *(`Hook tức thì. Tập trung vào Cassim, cửa đá đóng; không gào.`)*
 ```text
@@ -69,9 +69,9 @@
 ```
 
 
-### `B02` (`0:11–0:23` · 38 tiếng · ngoại suy) — Ông anh chuẩn bị chuyến lớn · T04–T06
-- **Diễn xuất:** Thông tin tối thiểu, đưa thẳng về hành động.
-- **Âm thanh / nhịp beat:** Tiếng vó la và dây/rương nhẹ; giảm nền để T06 bá khí rơi đúng nhịp, không fanfare.
+### `B02` (`0:09.54–0:21.84` · `38` tiếng · đo WAV `11,84 s` + `0,46 s` nghỉ) — Ông anh chuẩn bị chuyến lớn · `T04–T06`
+- **5 chiều diễn xuất:** *Tông & mục tiêu:* giới thiệu anh trai tự đắc đối lập sự cố nhỏ · *Nhịp & ngắt:* đều nhịp kể `T04–T05`, chững `0,09 s` trước `T06` · *Điểm nhấn:* `"mười con la"`, `"bá khí"` (nói nghiêm tỉnh như thật) · *Khoảng lặng:* `0,25 s` sau `T06` · *Tránh:* cười thành tiếng hay nhấn như TVC.
+- **Âm thanh / nhịp beat:** Gió `SFX-42`; nhường khoảng chữ sạch cho `T06` `"bá khí"`, không fanfare.
 
 **`T04`** (`Narrator`) -> `voice/T04_narrator_b02.wav` *(`Thông tin tối thiểu, đưa thẳng về hành động.`)*
 ```text
@@ -89,9 +89,9 @@ Vừa biết em mình có kho báu, ông chuẩn bị hẳn mười con la kéo 
 ```
 
 
-### `B03` (`0:23–0:33` · 29 tiếng · ngoại suy) — Cánh cửa mở rồi đóng · T07–T09
-- **Diễn xuất:** Tạo setup, chuyển kỳ ảo.
-- **Âm thanh / nhịp beat:** T08 chắc giọng; cửa đá trầm ngắn, khép lại và room tone thay đổi; không át lời.
+### `B03` (`0:21.84–0:32.23` · `29` tiếng · đo WAV `9,68 s` + `0,71 s` nghỉ) — Cánh cửa mở rồi đóng · `T07–T09`
+- **5 chiều diễn xuất:** *Tông & mục tiêu:* chắc chắn, kỳ ảo mà thực · *Nhịp & ngắt:* dứt câu lệnh `T08`, chừa `0,34 s` cho cửa mở trước `T09` · *Điểm nhấn:* `"Vừng ơi, mở ra!"` · *Khoảng lặng:* `0,28 s` sau `T09` · *Tránh:* làm méo giọng nhân vật quá lố.
+- **Âm thanh / nhịp beat:** `SFX-47` bước chân `22,11 s`; cửa đá `SFX-41` mở `27,33 s` và khép `31,64 s` dập gió `SFX-42`.
 
 **`T07`** (`Narrator`) -> `voice/T07_narrator_b03.wav` *(`Tạo setup, chuyển kỳ ảo.`)*
 ```text
@@ -109,9 +109,9 @@ Cửa mở. Ông bước vào, cánh cửa đá khép lại sau lưng.
 ```
 
 
-### `B04` (`0:33–0:45` · 35 tiếng · ngoại suy) — Đến lúc ra về · T10–T12
-- **Diễn xuất:** Cho kho báu hiện ra; nhìn hành động tham lấy thêm, không phán xét dài.
-- **Âm thanh / nhịp beat:** Tiếng bao và xu nhẹ; T11 voice trần. T12 dứt khoát, sau câu im 0,6–0,9s.
+### `B04` (`0:32.23–0:43.66` · `35` tiếng · đo WAV `11,12 s` + `0,31 s` nghỉ) — Đến lúc ra về · `T10–T12`
+- **5 chiều diễn xuất:** *Tông & mục tiêu:* nặng vật chất rồi tự mãn bình thản · *Nhịp & ngắt:* kéo dài nhịp ở `T10`, khô gọn ở `T11`, hô dứt khoát `T12` · *Điểm nhấn:* `"đăng xuất"`, `"Lúa mạch ơi, mở ra!"` · *Khoảng lặng:* **`0,82 s` im tuyệt đối sau `T12`** · *Tránh:* cười cợt trước khi hụt.
+- **Âm thanh / nhịp beat:** `SFX-25` hang; ngắt sạch toàn bộ nhạc/nền tại `43,66 s` (`SIL-01`).
 
 **`T10`** (`Narrator`) -> `voice/T10_narrator_b04.wav` *(`Cho kho báu hiện ra; nhìn hành động tham lấy thêm, không phán xét dài.`)*
 ```text
@@ -129,9 +129,9 @@ Vàng bạc chất đầy trước mắt. Ông kéo các bao vàng đến cửa,
 ```
 
 
-### `B05` (`0:45–0:59` · 41 tiếng · ngoại suy) — Mật khẩu sai · T13–T16
-- **Diễn xuất:** Hụt thật, không nhấn quá lố.
-- **Âm thanh / nhịp beat:** T13 im thật; T14 nhanh nhẹ, T15–16 deadpan không tiếng robot, không laugh track. Chừa 0,3s sau punchline T16.
+### `B05` (`0:43.66–0:57.92` · `41` tiếng · đo WAV `12,64 s` + `1,62 s` nghỉ) — Mật khẩu sai · `T13–T16`
+- **5 chiều diễn xuất:** *Tông & mục tiêu:* trơ hụt → thử dồn → khô bất lực · *Nhịp & ngắt:* `T13` ngắn trần; `T14` nhanh dần qua tên hạt; `T15–16` *deadpan* đều · *Điểm nhấn:* `"Không có gì xảy ra."`, `"server gốc"`, `"quên mật khẩu"` · *Khoảng lặng:* `0,82 s` trước `T13` & `0,38 s` sau `T16` · *Tránh:* tiếng máy giả/robot hay cười phá.
+- **Âm thanh / nhịp beat:** `T13` giọng trần; `SFX-25` cực thấp từ `T14`; không beep/stinger.
 
 **`T13`** (`Narrator`) -> `voice/T13_narrator_b05.wav` *(`Hụt thật, không nhấn quá lố.`)*
 ```text
@@ -154,9 +154,9 @@ Vàng bạc chất đầy trước mắt. Ông kéo các bao vàng đến cửa,
 ```
 
 
-### `B06` (`0:59–1:11` · 36 tiếng · ngoại suy) — Âm thanh phía bên kia · T17–T20
-- **Diễn xuất:** Hạ nhịp từ tò mò sang bế tắc.
-- **Âm thanh / nhịp beat:** T17–18 rút chất hài; T19 tiếng vó ngựa vọng dần sau lời, T20 thấp và dứt. Không nhạc báo tử, không đặc tả bạo lực.
+### `B06` (`0:57.92–1:10.30` · `36` tiếng · đo WAV `11,20 s` + `1,18 s` nghỉ) — Âm thanh phía bên kia · `T17–T20`
+- **5 chiều diễn xuất:** *Tông & mục tiêu:* `[NO-HUMOR ZONE]` nghiêm lại, tỉnh táo nhận nguy cơ · *Nhịp & ngắt:* hạ cao độ, dứt ngắn ở `T20` · *Điểm nhấn:* `"một từ"`, `"vó ngựa"`, `"đã trở về"` · *Khoảng lặng:* `0,49 s` giữa `T19` và `T20` để nghe vó trước hình · *Tránh:* hài tiếp hoặc gào bi lụy.
+- **Âm thanh / nhịp beat:** `BGM-02` (`bgm-nohumor-58-80.mp3`) vào `58,26 s`; vó `SFX-35` vào `67,78 s` trước `VA-11` (`68,16 s`).
 
 **`T17`** (`Narrator`) -> `voice/T17_narrator_b06.wav` *(`Hạ nhịp từ tò mò sang bế tắc.`)*
 ```text
@@ -179,9 +179,9 @@ Mới phút trước ông còn lo không đủ rương.
 ```
 
 
-### `B07` (`1:11–1:21` · 26 tiếng · ngoại suy) — Cliffhanger và cầu sang Long · T21–T22
-- **Diễn xuất:** Chốt nguy hiểm, chừa im ngắn.
-- **Âm thanh / nhịp beat:** Im ngắn sau T21, T22 gợi mở; fade/hold 2s cuối để đọc related video. Không thêm VO dài kêu gọi like/sub.
+### `B07` (`1:10.30–1:20.70` · `26` tiếng · đo WAV `8,16 s` + `2,24 s` nghỉ/CTA) — Cliffhanger và cầu sang Long · `T21–T22`
+- **5 chiều diễn xuất:** *Tông & mục tiêu:* treo câu chuyện sang tập dài, ấm mà bất an · *Nhịp & ngắt:* giữ chậm `T21`, gợi mở `T22` · *Điểm nhấn:* `"sau cánh cửa ấy"`, `"về tận cửa nhà"` · *Khoảng lặng:* `2,00 s` cuối cho End Card chữ · *Tránh:* giọng rao bán hàng/like-sub.
+- **Âm thanh / nhịp beat:** `SFX-25` chuyển sang `AMB-HOUSE` (`amb-house-night.mp3`) quanh `S16B` (`77,34 s`); `BGM-02` fade hết `80,70 s`.
 
 **`T21`** (`Narrator`) -> `voice/T21_narrator_b07.wav` *(`Chốt nguy hiểm, chừa im ngắn.`)*
 ```text
@@ -236,7 +236,7 @@ Còn Cassim vẫn đang đứng sau cánh cửa ấy.
 
 - **Fact · Đo trên các WAV bên dưới (2026-12-16).** Eleven v4, K1, tiếng Việt, stability 0,42 và similarity_boost 0,78. Request Stitching dùng câu liền kề trong cùng beat. Nguồn MP3 44,1 kHz/192 kbps chuyển thành WAV PCM 16-bit, mono, 44,1 kHz. Tổng 22 tệp là **73,76 s**. Đỉnh mẫu của bản nghe thử là **−2,2 dBFS**. T01 vượt −42 dBFS ở **0,088 s** trong tệp WAV.
 - **Fact · Scribe v2 (2026-12-16).** Bản nghe kiểm **79,46 s** ghép 22 WAV, nghỉ 0,20 s giữa các câu trong beat và 0,45 s giữa các beat. Sau khi bỏ dấu câu, phân biệt hoa thường và tag ở văn bản nguồn, 20/22 câu trùng nguyên lời. T04/T22 trùng khi chuẩn hóa cách viết Alibaba thành Ali Baba. Scribe ghi nhận 0 tag bị đọc thành chữ.
-- **Assumption · Thời lượng dựng.** Với khoảng 8 s cho nhịp nghỉ và màn cuối theo §3, dự kiến **81,76 s**. Đo trên bản dựng có hình, tiếng động và màn cuối.
+- **Fact · Thời lượng timeline `VP-046_vi` (`2026-12-17`).** Tổng `73,76 s` WAV (`T01..T22`) + `6,94 s` khoảng nghỉ, `SIL-01` (`0,82 s`), khoảng im cuối & End Card `2,00 s` = **`80,70 s`** (đồng bộ `05_SCRIPT`, `06`, `06b` và `timeline.json`).
 - **Open question · Owner nghe ở 1×.** Xác nhận phát âm Cassim, Ali Baba và server, nhịp gây cười T12–T16, điểm hạ giọng sau T16 và khoảng nghỉ T20–T21.
 
 | Câu | Tệp WAV | Giây | Đối chiếu Scribe |

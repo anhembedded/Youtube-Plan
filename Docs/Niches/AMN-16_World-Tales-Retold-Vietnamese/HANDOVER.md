@@ -1,9 +1,9 @@
 # Handover Ngách `AMN-16` — *World Tales Retold (Tiếng Việt)*
 
-- **Cập nhật 2026-12-17.** Đã đồng bộ main. Owner yêu cầu giữ đủ thoại Short và mix có BGM, SFX. [Bản dựng thử 80,70 s](Videos/ali-baba-forty-thieves-2026/short/vi/preview/ali-baba-full-22-lines.mp4) dùng đủ 22 WAV, gồm “bá khí”, với 16 khung duyệt và 4 tranh mới. [Thiết kế âm thanh](Videos/ali-baba-forty-thieves-2026/short/vi/06b_AUDIO_DESIGN.md) có cue, hai stem và số đo.
+- **Cập nhật 2026-12-17.** Đã đồng bộ `main`, hoàn tất tạo nhạc `[NO-HUMOR ZONE]` (`bgm-nohumor-58-80.mp3`) & ambience nhà (`amb-house-night.mp3`) bằng ElevenLabs, cập nhật `VP-046_vi/timeline.json` cùng `16/16` ảnh preview, và **đạt `🟢 PASS (QG-7)` sau 3 vòng kiểm độc lập** ([07_REVIEW_REPORT.md](Videos/ali-baba-forty-thieves-2026/short/07_REVIEW_REPORT.md)) — **đang chờ Owner ký duyệt `🔴 HG-2`** trước khi dựng Full HD `1080×1920`.
 - **Branch làm việc:** `main` (đã hợp nhất với worktree `codex/amn16-ali-baba-short` theo chỉ đạo trực tiếp của Owner; làm tiếp trên `main` hoặc tách worktree mới theo [D-173](../../Decisions/D-173_per-niche-git-worktree-production.md) khi cần dựng song song)
 - **Các đầu việc đang mở:**
-  1. **Ali Baba Short · `VP-046_vi`:** [Storyboard Rev 2 (`16` shot)](Videos/ali-baba-forty-thieves-2026/short/vi/06_VISUAL_STORYBOARD.md) · [Trang duyệt](Videos/ali-baba-forty-thieves-2026/short/vi/06_VISUAL_STORYBOARD_review.html) · [Thiết kế âm Rev 2](Videos/ali-baba-forty-thieves-2026/short/vi/06b_AUDIO_DESIGN.md) · [Bộ ảnh duyệt](Videos/ali-baba-forty-thieves-2026/short/vi/Image-Prompts-Trailer-Motion-Comic.md) · [`02_SOURCE_DOSSIER.md`](Videos/ali-baba-forty-thieves-2026/02_SOURCE_DOSSIER.md) (`PASS` phạm vi Short).
+  1. **Ali Baba Short · `VP-046_vi`:** **`🟢 PASS (QG-7)` — Chờ Owner `🔴 HG-2`** · [Báo cáo QG-7](Videos/ali-baba-forty-thieves-2026/short/07_REVIEW_REPORT.md) · [Storyboard Rev 2 (`16` shot)](Videos/ali-baba-forty-thieves-2026/short/vi/06_VISUAL_STORYBOARD.md) · [Trang duyệt](Videos/ali-baba-forty-thieves-2026/short/vi/06_VISUAL_STORYBOARD_review.html) · [Thiết kế âm Rev 2](Videos/ali-baba-forty-thieves-2026/short/vi/06b_AUDIO_DESIGN.md) · [`02_SOURCE_DOSSIER.md`](Videos/ali-baba-forty-thieves-2026/02_SOURCE_DOSSIER.md) (`SHORT-ONLY PASS`).
   2. **Ali Baba Long (`long/vi` · làm cùng/kiểm duyệt trước xuất bản Short):** [`05_SCRIPT.md`](Videos/ali-baba-forty-thieves-2026/long/vi/05_SCRIPT.md) (`Rev 2.6 · 🟡 Draft`) & [`05b_VOICE_PRODUCTION.md`](Videos/ali-baba-forty-thieves-2026/long/vi/05b_VOICE_PRODUCTION.md) (`Rev 2.6 Single-Stream · 🟡 Draft`, đã khóa giọng `Trọng Nhân`).
   3. **Aladdin (`short/vi` · lịch sử `EPIC-049`):** [`05_SCRIPT.md`](Videos/aladdin-hanna-diyab-2026/short/vi/05_SCRIPT.md) (`v2.1 · 🟡 Draft`) & `VP-036_vi` (`v1.0`) được giữ nguyên trong thư mục riêng, không bị ghi đè.
 
@@ -34,10 +34,10 @@
 
 ## 2. Việc Cần Làm Tiếp Theo Trên PC (Theo Thứ Tự Gate & Quyền Duyệt của Owner)
 
-### 2a. Ali Baba Short · bước kế tiếp sau hợp nhất
-1. **Owner duyệt & vá Rev 2 (`🟡 REWORK REQUIRED`):** nghe/xem [trang storyboard](Videos/ali-baba-forty-thieves-2026/short/vi/06_VISUAL_STORYBOARD_review.html) và [`ali-baba-full-22-lines.mp4`](Videos/ali-baba-forty-thieves-2026/short/vi/preview/ali-baba-full-22-lines.mp4) (`80,70 s`, đủ `22` câu), sau đó xuất bản dựng mới theo [`06 Rev 2`](Videos/ali-baba-forty-thieves-2026/short/vi/06_VISUAL_STORYBOARD.md) & [`06b Rev 2`](Videos/ali-baba-forty-thieves-2026/short/vi/06b_AUDIO_DESIGN.md): vá khe cửa `27,33 s`, giữ `SIL-01` `0,82 s` im tuyệt đối (`43,66–44,48`), giữ `VA-10` khi vó vào `67,78 s` trước `VA-11` (`68,16 s`), sửa `S04` trọng tâm `VA-13` qua `T06` *"bá khí"*, sửa `S16` giữ `VA-12` đến `cue HOUSE` rồi mới cắt sang `VA-16` + `AMB-HOUSE`.
-2. **Chấm `Visual QA 10 tiêu chí` & dựng thử lớp FX `vidkit` (`CH-8 §6–§7`):** rà mép áo `VA-04`, kiểm độ nét từng panel ở khổ đích `1080×1920`, tích hợp các lớp FX `§2c` vào `VP-046_vi/timeline.json` (`comic-motion`, `light-sweep`/`glow`, `impact_frame`, `deadpan_hold`, `comic-panel inset`, `vignette`), soi contact sheet `2–3 fps`, kiểm `video-sound` (`0` khoảng lặng ngoài ý đồ), đo `-14.0 LUFS / ≤ -1.0 dBTP` và lưu `SHA-256`.
-3. **Sau khi bản dài được duyệt (`Bang-Rule-AMN16-van-tat.md`),** chốt nguồn hình đủ nét, tên và URL kênh, nhạc gốc, CTA và related video; chạy `QG-7` độc lập, trình `🔴 HG-2` rồi dựng bản cuối để Owner kiểm `1×` trên điện thoại (`🔴 HG-3`).
+### 2a. Ali Baba Short · bước kế tiếp (`🔴 HG-2` → Tầng 8)
+1. **Owner ký duyệt `🔴 HG-2` trên [`07_REVIEW_REPORT.md` (§5)](Videos/ali-baba-forty-thieves-2026/short/07_REVIEW_REPORT.md):** xem `16/16` khung [trang storyboard](Videos/ali-baba-forty-thieves-2026/short/vi/06_VISUAL_STORYBOARD_review.html), chốt các ngoại lệ `Bang-Rule` (`80,70 s`, Short trước Long), miễn trừ `459×816 px` + điều khoản ImageGen, nghe `1×` 22 WAV (`ERR-09` `T05` *"kéo rương"* vs *"thồ rương"*, `"server"` `T15`), và xác nhận nguồn công cụ `bgm-nhac-goc.mp3` (`BGM-01`).
+2. **Dựng bản Full HD `1080×1920 @ 30 fps` (Tầng 8 · `validate-production`):** sau khi `🔴 HG-2` được ký (và re-gen `T05` nếu Owner chọn sửa), chạy `vidkit video-build` xuất `.mp4` chính thức từ `produce/VP-046_vi/timeline.json`, soi `contact sheet 2–3 fps`, kiểm `vidkit video-sound` (`SIL-01` `43,66–44,48 s`, `SFX-35` `67,78 s`, `cue HOUSE` `77,34 s`), đo `-14..-15 LUFS / ≤ -1,0 dBTP` và lưu `SHA-256`.
+3. **Đóng gói & Trình `🔴 HG-3`:** lập `Publish-Pack.md`, làm thumbnail dọc `1080×1920` (`Bang-Rule`), chốt kênh phát hành & trình Owner kiểm `1×` trên điện thoại (`🔴 HG-3`).
 
 ### 2b. Ali Baba Long (`long/vi` `Rev 2.6` — Bản dài cần duyệt trước khi sản xuất Short)
 - Dùng **cùng giọng người kể đã khóa (`Trọng Nhân`, `suTVCcP9E3x5q1uX2iMu`)** chốt lại `K1` vs `K2` cho 6 câu thoại ngắn của bản dài, gen các ID thiếu + re-render các ID đổi payload ở `Rev 2.6`; tải lưu `E-02..E-05` vào `Docs/Evidence/` và thiết kế Tầng 6 bản dài theo chuẩn Motion-Comic `CH-8`.
@@ -49,10 +49,10 @@
 
 ## Resume
 
-- **Fact · Kiểm được.** Đủ T01–T22 theo thứ tự, 16 khung, bản dọc 80,70 s. [Cue và số đo](Videos/ali-baba-forty-thieves-2026/short/vi/preview/ali-baba-full-audio-evidence.json) · [thiết kế âm và stem](Videos/ali-baba-forty-thieves-2026/short/vi/06b_AUDIO_DESIGN.md).
-- **Open question · Còn mở.** Owner duyệt trang truyện, nghe trên điện thoại và chốt mức âm. Visual QA Full HD, QG-7, HG-2 và HG-3 còn mở.
-- **Blocker.** Bản phát hành chờ bản dài được duyệt và chốt tên kênh, đích CTA/related video.
-- **Next.** Xử lý ghi chú ở các mốc “bá khí”, cửa không đáp, vó ngựa và màu nhạc trước khi qua cổng dựng.
+- **Fact · Kiểm được.** `VP-046_vi` (`80,70 s`, `22` WAV `Trọng Nhân`, nhạc ElevenLabs `bgm-nohumor-58-80.mp3` & `amb-house-night.mp3`, `16/16` khung xem trước đồng bộ) đã **đạt `🟢 PASS (QG-7)`** (`0` Critical, `0` Major, `1` Minor `ERR-09`) tại [07_REVIEW_REPORT.md](Videos/ali-baba-forty-thieves-2026/short/07_REVIEW_REPORT.md); `vidkit video-doctor 11/11`, `video-check 0 lỗi`, `video-build --lint-only 0 lỗi`.
+- **Open question · Còn mở.** `🔴 HG-2` chờ Owner chốt tại [`07_REVIEW_REPORT.md` (§5)](Videos/ali-baba-forty-thieves-2026/short/07_REVIEW_REPORT.md): ngoại lệ `Bang-Rule` (`80,70 s` & Short trước Long), miễn trừ `459×816` + điều khoản ImageGen, nghe `1×` `ERR-09` (`T05` *"kéo rương"* vs *"thồ rương"*) và tên công cụ tạo `bgm-nhac-goc.mp3`.
+- **Blocker.** Chưa dựng `.mp4` `1080×1920` chính thức và chưa lập `Publish-Pack.md` cho tới khi Owner ký `🔴 HG-2` (và chốt kênh/thumbnail dọc cho `🔴 HG-3`).
+- **Next.** Trình Owner ký duyệt `🔴 HG-2`, sau đó thực hiện `Tầng 8` (`validate-production`) dựng Full HD `1080×1920` từ `produce/VP-046_vi/timeline.json`.
 
 ## 3. Hướng Dẫn Nhanh & Kiểm Định Trước Commit
 

@@ -11,8 +11,8 @@
     "VA-02": {
       "file": "../../short/vi/images/VA-02_co-nho.jpg",
       "subjects": {
-        "hand": [0.30, 0.14, 0.82, 0.45],
-        "face": [0.22, 0.48, 0.76, 0.78]
+        "hand": [0.14, 0.34, 0.50, 0.60],
+        "face": [0.38, 0.10, 0.88, 0.44]
       }
     },
     "VA-03": {
@@ -338,8 +338,8 @@
           "source": "Minh họa do AI vẽ",
           "transition": { "fx": "FX-11", "seconds": 0.04 },
           "end": { "after": "T16", "plus": 0.38 },
-          "frame": { "zoom": 1.02 },
-          "move": { "zoom": 1.0 }
+          "frame": { "zoom": 1.05, "anchor": "top" },
+          "move": { "zoom": 1.07, "anchor": "top" }
         },
         {
           "id": "S12",
@@ -411,8 +411,8 @@
             "picture": "VA-02",
             "polygon": [[0.56, 0.14], [0.95, 0.14], [0.95, 0.42], [0.56, 0.42]],
             "placement": "panel",
-            "focal": [0.55, 0.35],
-            "zoom": 1.35,
+            "focal": [0.28, 0.48],
+            "zoom": 1.5,
             "enter_seconds": 0.35,
             "border_colour": [197, 160, 89],
             "border_width_ratio": 0.005
@@ -428,8 +428,8 @@
             "picture": "VA-02",
             "polygon": [[0.46, 0.44], [0.95, 0.44], [0.95, 0.78], [0.46, 0.78]],
             "placement": "panel",
-            "focal": [0.50, 0.62],
-            "zoom": 1.25,
+            "focal": [0.60, 0.27],
+            "zoom": 1.4,
             "enter_seconds": 0.35,
             "border_colour": [197, 160, 89],
             "border_width_ratio": 0.005
@@ -454,17 +454,17 @@
         },
         {
           "id": "OV-S05-CALL",
-          "start": { "with": "S05", "plus": 0.05 },
+          "start": { "with": "T08", "plus": 0.0 },
           "end": { "after": "S05", "plus": -0.05 },
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
             "picture": "VA-04",
-            "polygon": [[0.06, 0.42], [0.94, 0.42], [0.94, 0.78], [0.06, 0.78]],
+            "polygon": [[0.08, 0.28], [0.92, 0.28], [0.92, 0.76], [0.08, 0.76]],
             "placement": "panel",
-            "focal": [0.50, 0.45],
-            "zoom": 1.05,
-            "enter_seconds": 0.3,
+            "focal": [0.50, 0.33],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
             "border_colour": [197, 160, 89],
             "border_width_ratio": 0.005
           }
@@ -477,7 +477,7 @@
             "fx": "comic-panel",
             "kind": "inset",
             "picture": "VA-06",
-            "polygon": [[0.48, 0.44], [0.95, 0.44], [0.95, 0.75], [0.48, 0.75]],
+            "polygon": [[0.48, 0.44], [0.95, 0.44], [0.95, 0.72], [0.48, 0.72]],
             "placement": "panel",
             "focal": [0.55, 0.50],
             "zoom": 1.15,
@@ -494,10 +494,10 @@
             "fx": "comic-panel",
             "kind": "inset",
             "picture": "VA-07",
-            "polygon": [[0.06, 0.42], [0.94, 0.42], [0.94, 0.78], [0.06, 0.78]],
+            "polygon": [[0.08, 0.28], [0.92, 0.28], [0.92, 0.76], [0.08, 0.76]],
             "placement": "panel",
-            "focal": [0.50, 0.46],
-            "zoom": 1.05,
+            "focal": [0.50, 0.35],
+            "zoom": 1.0,
             "enter_seconds": 0.3,
             "border_colour": [197, 160, 89],
             "border_width_ratio": 0.005
@@ -513,8 +513,8 @@
             "picture": "VA-08",
             "polygon": [[0.72, 0.16], [0.95, 0.16], [0.95, 0.76], [0.72, 0.76]],
             "placement": "panel",
-            "focal": [0.22, 0.48],
-            "zoom": 1.2,
+            "focal": [0.15, 0.18],
+            "zoom": 2.8,
             "enter_seconds": 0.35,
             "border_colour": [140, 140, 140],
             "border_width_ratio": 0.004
@@ -567,7 +567,7 @@
           "layer": {
             "fx": "FX-22",
             "name": "CẢ KHO VÀNG",
-            "lines": ["NHƯNG QUÊN MẬT KHẨU"],
+            "lines": ["QUÊN MẬT KHẨU"],
             "at": [0.06, 0.12],
             "align": "left",
             "size": 36
@@ -599,9 +599,70 @@
           "end": { "after": "S12", "plus": -0.05 },
           "layer": {
             "fx": "adjust",
-            "saturation": 0.84,
+            "brightness": 0.88,
+            "saturation": 0.82,
             "contrast": 1.06,
+            "strength": 0.75
+          }
+        },
+        {
+          "id": "OV-S13-NOHUMOR",
+          "start": { "with": "S13", "plus": 0.02 },
+          "end": { "after": "S13", "plus": -0.05 },
+          "layer": {
+            "fx": "adjust",
+            "brightness": 0.9,
+            "saturation": 0.84,
+            "contrast": 1.05,
             "strength": 0.7
+          }
+        },
+        {
+          "id": "OV-S14-NOHUMOR",
+          "start": { "with": "S14", "plus": 0.02 },
+          "end": { "after": "S14", "plus": -0.05 },
+          "layer": {
+            "fx": "adjust",
+            "brightness": 0.9,
+            "saturation": 0.84,
+            "contrast": 1.05,
+            "strength": 0.7
+          }
+        },
+        {
+          "id": "OV-S15-NOHUMOR",
+          "start": { "with": "S15", "plus": 0.02 },
+          "end": { "after": "S15", "plus": -0.05 },
+          "layer": {
+            "fx": "adjust",
+            "brightness": 0.88,
+            "saturation": 0.82,
+            "contrast": 1.06,
+            "strength": 0.75
+          }
+        },
+        {
+          "id": "OV-S16A-NOHUMOR",
+          "start": { "with": "S16A", "plus": 0.02 },
+          "end": { "after": "S16A", "plus": -0.05 },
+          "layer": {
+            "fx": "adjust",
+            "brightness": 0.88,
+            "saturation": 0.82,
+            "contrast": 1.06,
+            "strength": 0.75
+          }
+        },
+        {
+          "id": "OV-S16B-NOHUMOR",
+          "start": { "with": "S16B", "plus": 0.02 },
+          "end": { "after": "S16B", "plus": -0.05 },
+          "layer": {
+            "fx": "adjust",
+            "brightness": 0.92,
+            "saturation": 0.86,
+            "contrast": 1.05,
+            "strength": 0.65
           }
         },
         {
@@ -610,11 +671,14 @@
           "end": { "after": "S16B", "plus": -0.05 },
           "layer": {
             "fx": "FX-22",
-            "name": "NGHE TRỌN ALI BABA & 40 TÊN CƯỚP",
-            "lines": ["Xem bản đầy đủ qua video liên quan bên dưới"],
-            "top": 0.78,
+            "name": "CÒN TIẾP · ALI BABA & 40 TÊN CƯỚP",
+            "lines": [
+              "Nguồn: Galland (1806) · Gutenberg #37679",
+              "Giọng, ảnh & nhạc: AI (ElevenLabs · ImageGen)"
+            ],
+            "top": 0.76,
             "align": "center",
-            "size": 36
+            "size": 32
           }
         }
       ]
@@ -728,10 +792,19 @@
           "id": "AMB-CAVE-4",
           "sound": "../../../../../../Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3",
           "start": { "with": "S15", "plus": 0.0 },
-          "duration": "end",
+          "end": { "with": "S16B", "plus": 0.1 },
           "gain_db": -14.0,
           "fade_in": 0.2,
-          "fade_out": 0.8
+          "fade_out": 0.2
+        },
+        {
+          "id": "AMB-HOUSE",
+          "sound": "../../short/vi/sounds/amb-house-night.mp3",
+          "start": { "with": "S16B", "plus": -0.15 },
+          "duration": "end",
+          "gain_db": -12.0,
+          "fade_in": 0.2,
+          "fade_out": 0.6
         }
       ]
     },
@@ -747,6 +820,16 @@
           "below_voice_db": 26.0,
           "fade_in": 0.3,
           "fade_out": 0.25,
+          "loop": false
+        },
+        {
+          "id": "MUS-PART2",
+          "sound": "../../short/vi/sounds/bgm-nohumor-58-80.mp3",
+          "start": { "with": "T17", "plus": 0.34 },
+          "duration": "end",
+          "below_voice_db": 26.0,
+          "fade_in": 0.4,
+          "fade_out": 1.2,
           "loop": false
         }
       ]

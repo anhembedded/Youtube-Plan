@@ -8,11 +8,11 @@
 - **Ngôn ngữ:** Tiếng Việt
 - **Ngách:** AMN-16_World-Tales-Retold-Vietnamese
 - **Ngày lập:** 2026-12-16
-- **Trạng thái:** 🟡 Draft — Story Trailer v3.0, chờ Owner nghe/duyệt
+- **Trạng thái:** 🟢 `READY FOR QG-7` — Story Trailer `v3.0`, đã khớp `22` WAV `Trọng Nhân K1` (`73,76 s` thoại, tổng timeline `80,70 s`) và `Asset Register` cho `VP-046_vi`; chờ `🔴 HG-2` & Owner nghe kiểm `1×` (`Voice Quality Gate`).
 - **Vai trò ngôn ngữ:** Ngôn ngữ nguồn (Source Language)
-- **Hồ sơ Giọng kể & Nhịp:** Profile A · Entertainment-first Storytelling · 60–90 giây · một tình huống/cao trào, kết bằng câu chuyện còn dang dở.
-- **Quản lý phiên bản:** ARTIFACT_VERSION: 3.0 (Story Trailer); UPSTREAM: Long 05/05b Rev 2.6, E-01 và log MF trong Long; upstream riêng cho trailer chưa lập; LAST_VALIDATED: 2026-12-16 (đã chạy `check_narration.py`, `check_voice_sync.py`, `strip_voice_tags.py`, `check_docs.py` trên v3.0; chưa đo VO).
-- **Cổng chất lượng:** QG-5 (chưa PASS)
+- **Hồ sơ Giọng kể & Nhịp:** Profile A · Entertainment-first Storytelling · `60–90 giây` (`CH-1`; bản này `80,70 s` theo chỉ đạo giữ đủ `22` câu của Owner `2026-12-17`, ngoại lệ dài hơn mốc `30–45 s` ở `Bang-Rule-AMN16-van-tat.md`).
+- **Quản lý phiên bản:** `ARTIFACT_VERSION: 3.1` (`2026-12-17`); `UPSTREAM`: Long `05/05b Rev 2.6`, `02_SOURCE_DOSSIER` (`SHORT-ONLY PASS`); `LAST_VALIDATED: 2026-12-17` (`check_narration.py`, `check_voice_sync.py`, `strip_voice_tags.py`, `video-check`, `check_docs.py` đã chạy).
+- **Cổng chất lượng:** QG-5 (`PASS` kèm giải trình `NR-2` bên dưới; chờ Owner nghe `1×` `Voice Quality Gate`).
 
 **Lịch sử & quyết định Owner 16/12/2026:** Owner chọn chuyển hướng Short chủ lực của `AMN-16` từ dạng kiến thức (`Aladdin – Hanna Diyab`) sang **Story Narrative Trailer** cho *Ali Baba* dẫn về bản dài `long/vi Rev 2.6`. Tệp đặt riêng tại `ali-baba-forty-thieves-2026/short/vi/`; toàn bộ hồ sơ, project, voice và video `aladdin-hanna-diyab-2026` (`v1.0`/`v2.1`) được giữ nguyên làm lịch sử trong thư mục riêng, không bị ghi đè. ID `T01..T22` của bản này thuộc trailer mới, không ánh xạ với ID cũ của Aladdin và không tái sử dụng tự động WAV/asset cũ.
 
@@ -28,7 +28,7 @@
 | Pass B — Narrator | Hài đến từ đối lập kế hoạch lớn / một từ nhỏ; bá khí, server, quên mật khẩu là motif tử tế từ Long. | Giữ văn nói; giảm meme khi nguy hiểm tới. | 2026-12-16 |
 | Pass C — Voice & QC | Diễn xuất, silence, Foley chọn lọc, đồng bộ §4 05b Single-Stream. | Đã chạy `check_narration.py --lang vi` (`27` câu, dài nhất `21` tiếng, `NR-5 PASS`, `1` `REVIEW`), `check_voice_sync.py` (`0` lỗi), `strip_voice_tags.py`; chưa đo audio. | 2026-12-16 |
 
-- **Thời lượng ngoại suy:** 237 tiếng / 194 tiếng/phút (mốc Trọng Nhân scratch Long Rev 2.3) = 73.3s raw + khoảng 8s dựng/ngắt/màn cuối ≈ **81.3s (1:21)**. Ở 220 tiếng/phút: ~73s. Chưa có take Short; khóa 60–90s bằng đo thật, không mặc định tăng/giảm speed. Không kế thừa PB-11 120–150s của Aladdin.
+- **Thời lượng thực đo (`22` WAV Trọng Nhân `K1`):** `73,76 s` thoại + `6,94 s` giữ khung/chuyển cảnh/CTA = **`80,70 s` (`1:20.70`)** — nằm trong ngưỡng `60–90 s` của `CH-1` (ngoại lệ dài hơn mốc `30–45 s` ở `Bang-Rule` theo yêu cầu giữ trọn `22` câu ngày `2026-12-17`). Khóa đúng timing đo thật của từng WAV, không tăng/giảm speed. Không kế thừa `PB-11 120–150 s` của Aladdin.
 - **Meme & Cultural Relevance:** tham chiếu MF-02/MF-03 của Long 05 §1b, Tuổi Trẻ 14/12/2026 và Kênh14 10/12/2026; “bá khí” mỉa sự tự tin, “dữ liệu không khớp...” mượn làm thông báo lỗi mật khẩu. Không chèn audio meme, catchphrase chỉ trong lời người kể. Không tuyên bố đã đọc bài group trực tiếp. Không thêm kiến thức nguồn gốc vào VO.
 - **Hook 0–3s:** mở thẳng Cassim và hang khóa; người xem thấy nguy cơ trước khi nghe bối cảnh. Cut trước kết cục, cuối chỉ gợi Long qua related video. Không hứa một kết thúc không có trong bản dài.
 
@@ -39,59 +39,59 @@
 <!-- REQUIRED: SCENE_SCRIPT_BLOCKS -->
 <!-- Lời thoại nhân vật là diễn lại truyện dân gian, không trích nguyên văn; lời bình hiện đại là narrator. -->
 
-### Beat `B01` (`0:00–0:11` · `T01–T03` · 32 tiếng) — Một kho vàng, một cái tên
-- **Tín hiệu hình ảnh (Visual Cue):** Cận mặt Cassim và cửa đá; chỉ hé vàng phía sau. Chữ hook tối đa 2 dòng: CẢ KHO VÀNG / QUÊN MẬT KHẨU. Không cho thấy bọn cướp.
-- **Tín hiệu âm thanh (Audio Cue):** Vào VO trong 0,15s; room tone hang cực nhẹ, giảm nền ở T03; im 0,25s sau câu chốt.
+#### Beat B01 (0:00 - 0:09.54) — Một kho vàng, một cái tên
+- **Tín hiệu hình ảnh (Visual Cue):** Cận mặt/lưng Cassim và cửa đá (`VA-01`, `VA-02`); chỉ hé vàng phía sau. Chữ hook: `CẢ KHO VÀNG` / `QUÊN MẬT KHẨU`. Không cho thấy bọn cướp.
+- **Tín hiệu âm thanh (Audio Cue):** Vào VO `0,08 s`; room tone hang `SFX-25`, nhạc `BGM-01` vào `0,25 s`; gió `SFX-42` J-cut ở `09,36 s`.
 - **Lời dẫn (Narration):**
   > Cả kho vàng ngay trước mắt, nhưng ông anh này lại không thể ra ngoài.
   > Để thoát, ông chỉ cần nhớ tên một loại hạt.
   > Và ông quên đúng cái tên đó.
 
-### Beat `B02` (`0:11–0:23` · `T04–T06` · 38 tiếng) — Ông anh chuẩn bị chuyến lớn
-- **Tín hiệu hình ảnh (Visual Cue):** Cut trở lại đoàn la và rương, Ali Baba/Cassim cùng tạo hình với Long. Nhấn tương phản số rương và điều kiện nhỏ.
-- **Tín hiệu âm thanh (Audio Cue):** Tiếng vó la và dây/rương nhẹ; giảm nền để T06 bá khí rơi đúng nhịp, không fanfare.
+#### Beat B02 (0:09.54 - 0:21.84) — Ông anh chuẩn bị chuyến lớn
+- **Tín hiệu hình ảnh (Visual Cue):** Cut `ENV` ra ngoài vách (`VA-03`), rồi đoàn la thồ rương `VA-13` (và inset cận `VA-13` ở `T06`). Nhấn tương phản quy mô rương và một từ khóa nhỏ.
+- **Tín hiệu âm thanh (Audio Cue):** Gió `SFX-42`; nhường sạch khoảng chữ cho `T06` *"bá khí"* rơi tự nhiên, không fanfare/meme SFX.
 - **Lời dẫn (Narration):**
   > Ông là Cassim, anh trai của Ali Baba.
   > Vừa biết em mình có kho báu, ông chuẩn bị hẳn mười con la kéo rương, rồi đi tìm cái hang.
   > Nhìn đội hình vận chuyển, đúng là bá khí.
 
-### Beat `B03` (`0:23–0:33` · `T07–T09` · 29 tiếng) — Cánh cửa mở rồi đóng
-- **Tín hiệu hình ảnh (Visual Cue):** Cửa đá nhìn từ cùng trục máy với Long SC-05, góc Cassim, chưa thấy băng cướp.
-- **Tín hiệu âm thanh (Audio Cue):** T08 chắc giọng; cửa đá trầm ngắn, khép lại và room tone thay đổi; không át lời.
+#### Beat B03 (0:21.84 - 0:32.23) — Cánh cửa mở rồi đóng
+- **Tín hiệu hình ảnh (Visual Cue):** `VA-03` tiếp cận vách (`T07`) → mở ô `VA-04` đúng lúc `T08` (`25,77 s`) đọc mật khẩu → khe sáng `light-sweep` sau dứt lời (`27,33 s`) → cắt vào hang `VA-05` (`T09`).
+- **Tín hiệu âm thanh (Audio Cue):** `SFX-47` bước chân `22,11 s`; `T08` chắc giọng; cửa đá `SFX-41` mở `27,33 s` và khép nặng `31,64 s` dập gió `SFX-42`.
 - **Lời dẫn (Narration):**
   > Trước vách đá, Cassim đọc đúng câu thần chú em trai đã nói.
   > — Vừng ơi, mở ra!
   > Cửa mở. Ông bước vào, cánh cửa đá khép lại sau lưng.
 
-### Beat `B04` (`0:33–0:45` · `T10–T12` · 35 tiếng) — Đến lúc ra về
-- **Tín hiệu hình ảnh (Visual Cue):** Kho vàng, bao vàng chuyển gần cửa, rồi góc Cassim đối diện cửa. Không thay hình hết mỗi từ.
-- **Tín hiệu âm thanh (Audio Cue):** Tiếng bao và xu nhẹ; T11 voice trần. T12 dứt khoát, sau câu im 0,6–0,9s.
+#### Beat B04 (0:32.23 - 0:43.66) — Đến lúc ra về
+- **Tín hiệu hình ảnh (Visual Cue):** `VA-14` kéo bao nặng → inset `VA-06` bàn tay & xu (`34,51 s`) → mở `VA-07` tự tin gọi cửa (`41,74 s`). Không thay hình hết mỗi từ.
+- **Tín hiệu âm thanh (Audio Cue):** `SFX-25` nền hang; `T11` giọng tỉnh khô; `T12` dứt khoát và ngắt toàn bộ nhạc/nền tại `43,66 s` cho khoảng im `0,82 s`.
 - **Lời dẫn (Narration):**
   > Vàng bạc chất đầy trước mắt. Ông kéo các bao vàng đến cửa, tính xem còn nhét thêm được bao nhiêu.
   > Đầy đủ cả rồi, giờ chỉ việc đăng xuất.
   > — Lúa mạch ơi, mở ra!
 
-### Beat `B05` (`0:45–0:59` · `T13–T16` · 41 tiếng) — Mật khẩu sai
-- **Tín hiệu hình ảnh (Visual Cue):** Cửa đá bất động, biểu cảm tự tin chuyển bối rối; có thể chữ từ thử sai bằng graphic tự thiết kế, không meme clip.
-- **Tín hiệu âm thanh (Audio Cue):** T13 im thật; T14 nhanh nhẹ, T15–16 deadpan không tiếng robot, không laugh track. Chừa 0,3s sau punchline T16.
+#### Beat B05 (0:43.66 - 0:57.92) — Mật khẩu sai
+- **Tín hiệu hình ảnh (Visual Cue):** `VA-08` khựng đứng `0,82 s` im tuyệt đối (`SIL-01`) → `VA-09` đếm ngón + khe đá sạch (`OV-S10-SLIT`) → reset `VA-08` (`T16`). Không meme clip.
+- **Tín hiệu âm thanh (Audio Cue):** `SIL-01` `43,66–44,48 s` tắt `100%` nền; `T13` giọng trần; `SFX-25` cực thấp từ `T14`; `T15–16` *deadpan*, không tiếng robot/laugh track; nghỉ `0,38 s` cuối `T16`.
 - **Lời dẫn (Narration):**
   > Không có gì xảy ra.
   > Cassim thử lại. Lúa mì. Rồi cả một danh sách ngũ cốc.
   > Dữ liệu không khớp với server gốc. Truy cập bị từ chối.
   > Khổ nỗi, cái hang này lại không có nút quên mật khẩu.
 
-### Beat `B06` (`0:59–1:11` · `T17–T20` · 36 tiếng) — Âm thanh phía bên kia
-- **Tín hiệu hình ảnh (Visual Cue):** Giữ góc nhìn Cassim; chuyển ngoài cửa bằng silhouette đoàn ngựa từ xa. Không lộ kết cục Cassim.
-- **Tín hiệu âm thanh (Audio Cue):** T17–18 rút chất hài; T19 tiếng vó ngựa vọng dần sau lời, T20 thấp và dứt. Không nhạc báo tử, không đặc tả bạo lực.
+#### Beat B06 (0:57.92 - 1:10.30) — Âm thanh phía bên kia
+- **Tín hiệu hình ảnh (Visual Cue):** `[NO-HUMOR ZONE]` (`T17–T22`): `VA-15` xuống vai + inset `VA-06` hạ sáng (`T18`) → `VA-10` áp tai nghe vó (`T19`, chưa lộ ngựa!) → mở ô `VA-11` kỵ sĩ từ `68,16 s` (`T20`). Không lộ kết cục Cassim.
+- **Tín hiệu âm thanh (Audio Cue):** Nhạc trầm thưa `BGM-02` (`bgm-nohumor-58-80.mp3`) vào từ `58,26 s`; `T19` kết `67,67 s` → vó `SFX-35` vào `67,78 s` (`0,38 s` trước hình `VA-11`). Không nhạc báo tử, không đặc tả bạo lực.
 - **Lời dẫn (Narration):**
   > Mới phút trước ông còn lo không đủ rương.
   > Giờ cả kho vàng cũng chẳng giúp ông nhớ nổi một từ.
   > Rồi bên kia vách đá vọng lại tiếng vó ngựa.
   > Băng cướp đã trở về.
 
-### Beat `B07` (`1:11–1:21` · `T21–T22` · 26 tiếng) — Cliffhanger và cầu sang Long
-- **Tín hiệu hình ảnh (Visual Cue):** Giữ hình Cassim đối diện cửa; sau T22 có thể chớp một khung vị khách và chum ở Long SC-01 nhưng không lộ ai. Màn chữ Nghe trọn truyện — video liên quan; không fake nút.
-- **Tín hiệu âm thanh (Audio Cue):** Im ngắn sau T21, T22 gợi mở; fade/hold 2s cuối để đọc related video. Không thêm VO dài kêu gọi like/sub.
+#### Beat B07 (1:10.30 - 1:20.70) — Cliffhanger và cầu sang Long
+- **Tín hiệu hình ảnh (Visual Cue):** `VA-12` tay tì khe đá (`T21`–đầu `T22` `77,34 s`) → cắt *graphic match* sang ngưỡng cửa gỗ đóng kín `VA-16` tại `77,34 s` (tuyệt đối không lộ chum dầu); `78,70–80,70 s` End Card chữ: `CÒN TIẾP · ALI BABA & 40 TÊN CƯỚP` / `Nguồn: Galland (1806) · Gutenberg #37679 | Giọng & ảnh & nhạc: AI`.
+- **Tín hiệu âm thanh (Audio Cue):** `SFX-25` hang chuyển crossfade `0,2 s` sang `AMB-HOUSE` (`amb-house-night.mp3`) tại `S16B`; `BGM-02` fade êm hết `80,70 s`. Không thêm VO like/sub, không hứa link Long khi chưa xuất bản.
 - **Lời dẫn (Narration):**
   > Còn Cassim vẫn đang đứng sau cánh cửa ấy.
   > Và từ đây, vận may của Ali Baba bắt đầu kéo rắc rối về tận cửa nhà.
@@ -142,7 +142,9 @@
 | `VO-20` | Thoại T20 · `voice/T20_narrator_b06.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |
 | `VO-21` | Thoại T21 · `voice/T21_narrator_b07.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |
 | `VO-22` | Thoại T22 · `voice/T22_narrator_b07.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |
-| `BGM-01` | Nhạc nền gốc 80,70 s · `sounds/bgm-nhac-goc.mp3` | Tổng hợp nội bộ bản thử 22 câu | In-house |
+| `BGM-01` | Nhạc nền gốc phần 1 (0,25–43,66) · `sounds/bgm-nhac-goc.mp3` | Tổng hợp nội bộ bản thử 22 câu | In-house |
+| `BGM-02` | Nhạc trầm `[NO-HUMOR ZONE]` (58,26–80,70) · `sounds/bgm-nohumor-58-80.mp3` | ElevenLabs `music_v2_5` (`25,03 s`, `force_instrumental`) | In-house |
+| `AMB-01` | Ambience sân đêm ngưỡng nhà (`S16B`) · `sounds/amb-house-night.mp3` | ElevenLabs `eleven_text_to_sound_v3` (`6,00 s`) | In-house |
 
 ---
 
@@ -166,12 +168,12 @@
 ## 3. Rà soát QG-5 & Handoff
 
 <!-- REQUIRED: SCRIPT_EVALUATION_CHECKLIST -->
-- [x] Đúng Story Trailer 60–90s; không tóm tắt toàn truyện, không lecture; đoạn cliffhanger giữ kết cục.
-- [x] Text sync 22/22 ID với 05b Single-Stream, evidence/cue ngoài payload.
-- [ ] Đã chạy `check_narration.py` (`NR-5 PASS`, max `21` tiếng) & `check_voice_sync.py` (`0` lỗi); còn thiếu audio thật và đo thời lượng `60–90 s`.
-- [ ] Parent Long được Owner duyệt, khớp tạo hình và giọng; Layer 04/06 mới, Source Dossier lưu E-01.
-- [ ] Publish Pack, thumbnail/frame đầu, related video có thật và ghi công/nguồn.
-- [ ] QG-5 nghệ thuật nghe/nhìn, no humor zone T17–21.
+- [x] Đúng Story Trailer `60–90 s` (`CH-1`; `80,70 s` đo từ `22` WAV thật); không tóm tắt toàn truyện, không lecture; đoạn cliffhanger giữ kết cục.
+- [x] Text sync `22/22` ID với `05b` Single-Stream (`script_diff_count=0`, `0` tag cấm).
+- [x] Đã chạy `check_narration.py` (`NR-5 PASS`, max `21` tiếng, `1` `REVIEW` `NR-2`: cụm câu `8–9` *"Vừng ơi, mở ra! / Cửa mở."* và `14–20` *"Lúa mạch ơi... Không có gì xảy ra... Cassim thử lại. Lúa mì... Dữ liệu không khớp..."* là **JUSTIFIED** — tạo nhịp thử mật khẩu dồn dập tương phản trước `T16`; chờ Owner nghe `1×` kiểm độ rõ `"server"` và tốc độ `T14`).
+- [ ] Parent Long `long/vi` được Owner duyệt, khớp tạo hình và giọng; `02_SOURCE_DOSSIER.md` đạt `SHORT-ONLY PASS`.
+- [ ] `Publish-Pack`, thumbnail dọc `1080×1920`, related video thật sau khi bản dài sẵn sàng.
+- [ ] QG-5 nghệ thuật nghe/nhìn & `[NO-HUMOR ZONE]` `T17–22` trên bản dựng thử `VP-046_vi`.
 
 **Title gợi ý:** Có cả kho vàng, nhưng quên mất mật khẩu | Một pha quên mật khẩu trong Ali Baba | Quên đúng một từ giữa kho vàng (ưu tiên A; không tiết lộ kết cục ở title). 
-**Kết đăng:** không bắt buộc lời CTA; gắn Related Video Long chính thức khi publish, caption “Nghe trọn Ali Baba và bốn mươi tên cướp” trong 2s cuối. Không giả lập link hoặc lời hứa Long nếu chưa sẵn sàng.
+**Kết đăng:** End Card hiện đại trung thực `CÒN TIẾP · ALI BABA & 40 TÊN CƯỚP` kèm ghi công & nguồn (`Production-Standard §8`), không hứa link bản dài khi bản dài chưa xuất bản; khi `long/vi` có URL thật mới gắn Related Video.

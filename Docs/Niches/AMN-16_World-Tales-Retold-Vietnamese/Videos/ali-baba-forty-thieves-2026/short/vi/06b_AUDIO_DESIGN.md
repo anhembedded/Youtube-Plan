@@ -44,28 +44,23 @@ Mốc cue theo timeline hiện có. Cửa sổ là vùng đặt hiệu ứng, m�
 | :--- | :--- | :--- | :--- |
 | 00:00.00–00:09.61 | SFX-25 | SFX-25_room-tone-quiet.mp3 | Nền hang hook đủ nhỏ, fade dưới gió. |
 | 00:09.36–00:27.90 | SFX-42 | SFX-42_mountain-wind.mp3 | J-cut hồi tưởng; wind ngoài giảm khi camera vào hang, không cắt thô. |
-| 00:12.82–00:17.44 | FOLEY-DOAN-LA | Tổng hợp tại chỗ theo báo cáo | Móng và đai rương, không fanfare; fade kết thúc trước 18,39 T06. |
-| 00:22.11–00:23.26 | SFX-47 | SFX-47_footsteps-path.mp3 | Bước đá vụn khi đến vách, cần thấy/hiểu Cassim đang tiến. |
-| **00:27.33–00:27.87** | SFX-41 + FOLEY-DA | SFX-41_storeroom-door.mp3 + ma sát tổng hợp | Cửa đáp đúng sau T08 hết 27,29; mốc cũ 27,25 đến sớm 0,04 s, sửa thành 27,33; đồng bộ khe bắt đầu mở. Nếu mức đá lấn T09, giảm nhanh. |
-| 00:27.71–00:31.64 | SFX-25 / SFX-42 crossfade | Stock theo báo cáo | Ambience chuyển phía trong; khi khe còn mở có thể nghe gió lọt nhẹ, dập hẳn lúc đóng T09. |
-| 00:31.64–00:32.45 | SFX-41 + FOLEY-DA | Stock + ma sát tổng hợp | Khối đá khép nặng, dập gió. Không lấn chữ T09. |
-| 00:32.45–00:43.66 | SFX-25 | SFX-25_room-tone-quiet.mp3 | Nền hang fade về zero trước punchline. |
-| 00:32.78–00:33.15 | FOLEY-BAO | Tổng hợp tại chỗ | Nhịp bao vải, chỉ dùng nếu hình/cử chỉ tương ứng. |
-| 00:33.00–00:33.21 | FOLEY-XU | Tổng hợp tại chỗ | Xu va nhau nhỏ. |
-| 00:34.51–00:34.88 | FOLEY-BAO | Tổng hợp tại chỗ | Nhịp kéo/đặt thứ hai nếu có insert phù hợp. |
-| 00:34.73–00:34.94 | FOLEY-XU | Tổng hợp tại chỗ | Quy mô vàng, không jackpot. |
-| 00:35.76–00:36.13 | FOLEY-BAO | Tổng hợp tại chỗ | Nhịp thứ ba tùy hình; bỏ nếu chỉ lặp static không có hành động mới. |
-| 00:35.98–00:36.19 | FOLEY-XU | Tổng hợp tại chỗ | Theo nhịp bao, giữ thấp dưới VO. |
+| `00:12.82–00:17.44` *(legacy)* | FOLEY-DOAN-LA | Stem tham chiếu cũ `sfx-va-khong-gian.mp3` *(không đưa vào `VP-046_vi/timeline.json`)* | Nhịp móng/vòng đai chỉ tồn tại trên bản dựng thử cũ; `VP-046_vi` giữ gió `SFX-42` + nhạc sạch để câu `T06 "bá khí"` nổi tự nhiên. |
+| `00:22.11–00:23.26` | SFX-47 | `Docs/Resources/Audio/SFX/SFX-47_footsteps-path.mp3` | Bước trên đá vụn khi Cassim đến khe (`timeline.json`: `FX-STEP`). |
+| **`00:27.33–00:27.87`** | SFX-41 | `Docs/Resources/Audio/SFX/SFX-41_storeroom-door.mp3` | Cửa đáp đúng sau `T08` hết `27,29` (`timeline.json`: `FX-DOOR-OPEN`, `0,54 s`). |
+| `00:27.71–00:31.64` | SFX-25 / SFX-42 | `SFX-25` + `SFX-42` | Ambience chuyển phía trong; khi khe còn mở nghe gió lọt nhẹ, dập hẳn lúc đóng `T09`. |
+| `00:31.64–00:32.45` | SFX-41 | `Docs/Resources/Audio/SFX/SFX-41_storeroom-door.mp3` | Khối đá khép nặng, dập gió (`timeline.json`: `FX-DOOR-CLOSE`, `0,81 s`). |
+| `00:32.45–00:43.66` | SFX-25 | `Docs/Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3` | Nền hang fade về zero trước punchline `43,66 s`. |
+| `00:32.78–00:36.19` *(legacy)* | FOLEY-BAO / FOLEY-XU | Stem tham chiếu cũ `sfx-va-khong-gian.mp3` *(không đưa vào `VP-046_vi/timeline.json`)* | Chỉ tồn tại ở stem tham chiếu cũ; `VP-046_vi` giữ sạch nền hang `SFX-25` khi chưa tách tệp Foley độc lập. |
 | **00:43.66–00:44.48** | SIL-01 | Automation toàn bus ngoài VO; VO gap tự nhiên | Im chủ ý 0,82 s sau T12 trước T13. Không crossfade/room tone/nhạc/reverb tail, không cue báo sai. |
 | 00:44.48–00:45.78 | VO-ONLY | T13 + khoảng nghỉ | T13 giọng trần; giữ khung đứng yên trước khi narrator lên tiếng. |
 | 00:45.78–01:08.16 | SFX-25 | SFX-25_room-tone-quiet.mp3 | Nền cực thấp từ T14, T15–16 không sound gag; giữ ambience hang đến ô ngựa. |
 | **01:07.78–01:08.16** | SFX-35-IN | SFX-35_hooves-bridge.mp3 đã lọc | 0,11 s sau T19 kết 67,67, nghe vó qua đá trước nhìn nguồn 0,38 s. Lọc trầm/muffled, không phô stereo; tránh âm thanh giống cầu gỗ nếu địa hình đất đá. |
 | 01:08.16–01:10.30 | SFX-35-OUT + SFX-42 | Vó stock và gió | Mở phổ vó khi thấy ngựa ngoài vách; cho khán giả nhận nguồn, không lấn T20. |
 | 01:10.30–01:10.78 | SFX-35-IN | Cùng source, lọc qua đá | Quay lại trong hang; vó nghẹt lại rồi tắt, tránh continuity đứt đột ngột. |
-| 01:10.30–cue HOUSE | SFX-25 | SFX-25_room-tone-quiet.mp3 | Nền hang đến lúc đổi hình sang nhà. |
-| cue HOUSE–01:20.70 | AMB-HOUSE (mới) | Ambience sân đêm nguồn hợp lệ, cần xác nhận | Bắt đầu đúng match cut ở cụm “về tận cửa nhà” trong T22 (spot WAV thật); crossfade ngắn 0,15–0,25 s quanh điểm cắt; gió đêm/không gian sân thật nhẹ, không thêm tiếng chỉ dấu bí mật trong chum. Fade cuối. |
+| 01:10.30–01:17.34 | SFX-25 | SFX-25_room-tone-quiet.mp3 | Nền hang đến lúc đổi hình sang nhà (`cue HOUSE`). |
+| 01:17.19–01:20.70 | AMB-HOUSE | [amb-house-night.mp3](sounds/amb-house-night.mp3) (`eleven_text_to_sound_v3`, 6,0 s) | Bắt đầu quanh match cut `cue HOUSE` (77,34 s) trong T22; crossfade 0,2 s sang không gian sân đêm thật nhẹ, không tiếng chỉ dấu bí mật trong chum. Fade cuối. |
 
-**Nhạc/ducking:** giữ mốc vào 0,25; duck trước T06 để lời mỉa nổi tự nhiên. T11–12 giữ nhạc cực thấp rồi hoàn toàn im từ 43,66; không bật trở lại trong T13–16. Sau T17 bắt đầu 0,34 s, tức 58,26, mới cho âm trầm vào nhẹ; giữ căng vừa đủ qua T19–21. Fade êm đến 80,70, không dùng nhạc báo tử, không thêm âm sting tại CTA. Fade và gain là cue mục tiêu, cần cập nhật evidence từ mix render.
+**Nhạc/ducking:** giữ mốc vào 0,25 (`bgm-nhac-goc.mp3`); duck trước T06 để lời mỉa nổi tự nhiên. T11–12 giữ nhạc cực thấp rồi hoàn toàn im từ 43,66; không bật trở lại trong T13–16. Sau T17 bắt đầu 0,34 s, tức 58,26, vào [bgm-nohumor-58-80.mp3](sounds/bgm-nohumor-58-80.mp3) (`music_v2_5`, 25,03 s) trầm thưa; giữ căng vừa đủ qua T19–21. Fade êm đến 80,70, không dùng nhạc báo tử, không thêm âm sting tại CTA. Fade và gain đặt qua `VP-046_vi/timeline.json` để đo trên `video-sound`.
 
 ## 3. Toàn bộ cue lời (LOCKED — giữ nguyên bản bàn giao)
 
