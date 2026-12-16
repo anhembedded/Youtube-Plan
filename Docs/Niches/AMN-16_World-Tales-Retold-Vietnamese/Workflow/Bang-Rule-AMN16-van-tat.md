@@ -24,7 +24,7 @@
 | **QC** | Hai vòng độc lập: (1) kịch bản/logic/lặp/chiều sâu, (2) hình–thoại khớp từng cảnh + nhạc/loudness + nghe diễn xuất; không tự viết tự duyệt, không giao trước khi đạt | Báo cáo QC từng tập |
 | **Đóng gói** | Zip VI+EN sau mỗi bộ xong, chỉ bản duyệt cuối; thư mục từng tập chia dài VI/EN, Shorts VI/EN, thumbnail, tài liệu, nhạc, ảnh gốc; mục lục độ dài/dung lượng/SHA-256 | Kiểm zip + mục lục |
 | **Drive/Telegram** | Drive kho chính tổ chức như trên, không chia sẻ công khai; báo cáo/giao khoảng 08:00 qua Telegram, tệp lớn qua Drive, không tạo loạt link xin phép | Link Drive + mục lục |
-| **Git** | Kéo mới trước sửa, sửa đúng chỗ, kéo lại trước đẩy, không ghi đè file cũ, không Discard/force; đẩy fork VoTaTuan/Youtube-Plan, đồng bộ gốc phía chủ kênh | Đọc lại remote xác minh |
+| **Git** | **Tuyệt đối không push thẳng vào `main`** (cả fork `VoTaTuan/Youtube-Plan` lẫn repo gốc `anhembedded/Youtube-Plan`): mọi thay đổi tạo **branch riêng** từ `main` mới nhất, sửa đúng chỗ trên branch đó, mở **pull request** vào `main`, chờ **chủ kênh tự merge**; không tự merge, không Discard/force-push, không ghi đè file cũ từ bản stale | Báo tên branch + link PR; đọc lại remote xác minh branch/PR, `main` không đổi trước khi chủ kênh merge |
 | **Bản quyền** | Nguồn đọc thật ghi credits, công cụ AI ghi rõ, giọng tổng hợp ghi đúng, không ghi công sai; nhạc khai trung thực nguồn gốc thuật toán khi đăng ký | Hồ sơ bản quyền từng tập |
 
 **Nguyên tắc gốc:** kể chuyện có chiều sâu là chủ đề; kiến thức chỉ đóng khung. Kỹ thuật phục vụ truyện, không thay truyện.
