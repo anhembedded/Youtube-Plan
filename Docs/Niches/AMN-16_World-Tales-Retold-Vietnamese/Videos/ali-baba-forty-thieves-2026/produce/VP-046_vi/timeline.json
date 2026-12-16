@@ -96,7 +96,7 @@
     "VA-16": {
       "file": "../../short/vi/images/VA-16_nguong-cua-nha.jpg",
       "subjects": {
-        "door": [0.40, 0.22, 0.92, 0.74]
+        "door": [0.54, 0.22, 0.92, 0.63]
       }
     }
   },
@@ -409,7 +409,7 @@
             "fx": "comic-panel",
             "kind": "inset",
             "picture": "VA-02",
-            "polygon": [[0.56, 0.14], [0.95, 0.14], [0.95, 0.42], [0.56, 0.42]],
+            "polygon": [[0.56, 0.16], [0.95, 0.16], [0.95, 0.41], [0.56, 0.41]],
             "placement": "panel",
             "focal": [0.28, 0.48],
             "zoom": 1.5,
@@ -426,10 +426,10 @@
             "fx": "comic-panel",
             "kind": "inset",
             "picture": "VA-02",
-            "polygon": [[0.46, 0.44], [0.95, 0.44], [0.95, 0.78], [0.46, 0.78]],
+            "polygon": [[0.48, 0.42], [0.95, 0.42], [0.95, 0.65], [0.48, 0.65]],
             "placement": "panel",
             "focal": [0.60, 0.27],
-            "zoom": 1.4,
+            "zoom": 1.3,
             "enter_seconds": 0.35,
             "border_colour": [197, 160, 89],
             "border_width_ratio": 0.005
@@ -443,7 +443,7 @@
             "fx": "comic-panel",
             "kind": "inset",
             "picture": "VA-13",
-            "polygon": [[0.05, 0.13], [0.50, 0.13], [0.50, 0.42], [0.05, 0.42]],
+            "polygon": [[0.05, 0.16], [0.50, 0.16], [0.50, 0.42], [0.05, 0.42]],
             "placement": "panel",
             "focal": [0.36, 0.42],
             "zoom": 1.55,
@@ -460,7 +460,7 @@
             "fx": "comic-panel",
             "kind": "inset",
             "picture": "VA-04",
-            "polygon": [[0.08, 0.28], [0.92, 0.28], [0.92, 0.76], [0.08, 0.76]],
+            "polygon": [[0.12, 0.23], [0.88, 0.23], [0.88, 0.655], [0.12, 0.655]],
             "placement": "panel",
             "focal": [0.50, 0.33],
             "zoom": 1.0,
@@ -477,7 +477,7 @@
             "fx": "comic-panel",
             "kind": "inset",
             "picture": "VA-06",
-            "polygon": [[0.48, 0.44], [0.95, 0.44], [0.95, 0.72], [0.48, 0.72]],
+            "polygon": [[0.48, 0.39], [0.95, 0.39], [0.95, 0.65], [0.48, 0.65]],
             "placement": "panel",
             "focal": [0.55, 0.50],
             "zoom": 1.15,
@@ -494,7 +494,7 @@
             "fx": "comic-panel",
             "kind": "inset",
             "picture": "VA-07",
-            "polygon": [[0.08, 0.28], [0.92, 0.28], [0.92, 0.76], [0.08, 0.76]],
+            "polygon": [[0.12, 0.23], [0.88, 0.23], [0.88, 0.655], [0.12, 0.655]],
             "placement": "panel",
             "focal": [0.50, 0.35],
             "zoom": 1.0,
@@ -511,7 +511,7 @@
             "fx": "comic-panel",
             "kind": "inset",
             "picture": "VA-08",
-            "polygon": [[0.72, 0.16], [0.95, 0.16], [0.95, 0.76], [0.72, 0.76]],
+            "polygon": [[0.72, 0.16], [0.95, 0.16], [0.95, 0.65], [0.72, 0.65]],
             "placement": "panel",
             "focal": [0.15, 0.18],
             "zoom": 2.8,
@@ -528,7 +528,7 @@
             "fx": "comic-panel",
             "kind": "inset",
             "picture": "VA-06",
-            "polygon": [[0.50, 0.48], [0.94, 0.48], [0.94, 0.76], [0.50, 0.76]],
+            "polygon": [[0.50, 0.40], [0.94, 0.40], [0.94, 0.65], [0.50, 0.65]],
             "placement": "panel",
             "focal": [0.55, 0.55],
             "zoom": 1.05,
@@ -545,7 +545,7 @@
             "fx": "comic-panel",
             "kind": "inset",
             "picture": "VA-11",
-            "polygon": [[0.54, 0.43], [0.96, 0.43], [0.96, 0.72], [0.54, 0.72]],
+            "polygon": [[0.54, 0.40], [0.96, 0.40], [0.96, 0.65], [0.54, 0.65]],
             "placement": "panel",
             "focal": [0.50, 0.50],
             "zoom": 1.1,
@@ -568,7 +568,7 @@
             "fx": "FX-22",
             "name": "CẢ KHO VÀNG",
             "lines": ["QUÊN MẬT KHẨU"],
-            "at": [0.06, 0.12],
+            "at": [0.06, 0.17],
             "align": "left",
             "size": 36
           }
@@ -673,12 +673,11 @@
             "fx": "FX-22",
             "name": "CÒN TIẾP · ALI BABA & 40 TÊN CƯỚP",
             "lines": [
-              "Nguồn: Galland (1806) · Gutenberg #37679",
-              "Giọng, ảnh & nhạc: AI (ElevenLabs · ImageGen)"
+              "Nguồn: Galland (1806) · Gutenberg #37679 | Giọng, ảnh & nhạc: AI"
             ],
-            "top": 0.76,
+            "top": 0.635,
             "align": "center",
-            "size": 32
+            "size": 24
           }
         }
       ]

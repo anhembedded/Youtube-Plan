@@ -89,7 +89,7 @@
 | `[QG7-CRIT-5]` | Khớp khung hình & kiểm tra tự động `vidkit` + scripts sau lần sửa cuối | **`PASS`** | `video-doctor` `11/11`, `video-check` `0`, `video-build --lint-only` `0`, `storyboard_html` `16/16`. |
 | `[QG7-CRIT-6]` | Phiên bản Tiếng Anh (nếu là sản phẩm đa ngôn ngữ) | **`N/A`** | Sản phẩm riêng `vi` theo `AMN-16`. |
 | `[QG7-CRIT-7]` | Quy tắc `3` chương dài `Long 16:9` | **`N/A — Short`** | `Profile A: Short 9:16`. |
-| `[QG7-CRIT-8]` | **Chữ ký chấp thuận của Owner tại `🔴 HG-2`** | **`[ ] CHỜ OWNER`** | Chỉ Owner mới được chốt các ngoại lệ và xác nhận mục §5 dưới đây. |
+| `[QG7-CRIT-8]` | **Chữ ký chấp thuận của Owner tại `🔴 HG-2`** | **`🟢 ĐÃ DUYỆT (2026-12-17)`** | Owner duyệt trong chat (`"1 Duyệt 2 duyet"`) để qua Tầng 8; chi tiết tên công cụ `BGM-01` & tên kênh chốt ở `🔴 HG-3`. |
 
 ---
 
@@ -102,13 +102,7 @@
 
 ## 5. Cổng Duyệt Con người — `🔴 HG-2` (Dành riêng cho Owner)
 
-- [ ] **`[QG7-CRIT-8]` Owner (`Nathan Tran`) phê duyệt tiền kỳ `VP-046_vi` và các quyết định thuộc quyền duyệt của Owner sau đây:**
-  1. **Ngoại lệ quy trình so với `Bang-Rule-AMN16-van-tat.md`:**
-     - Phê duyệt thời lượng Short Trailer **`80,70 s`** (khớp ngưỡng `CH-1` `60–90 s`, vượt mốc `30–45 s` ở `Bang-Rule`).
-     - Phê duyệt dựng/duyệt **Short Trailer trước khi `long/vi` hoàn tất**, với cam kết giữ End Card `CÒN TIẾP · ALI BABA & 40 TÊN CƯỚP` (không gắn link giả khi đăng công khai trước khi Long có URL thật).
-  2. **Xác nhận miễn trừ `459×816 px` (`VA-01..VA-16`) & điều khoản ImageGen:** xác nhận dùng bộ `16` ảnh cắt `459×816 px` cho riêng `VP-046_vi` (kiểm sắc nét trên điện thoại ở `HG-3`) và xác nhận quyền thương mại của công cụ đã dùng vẽ tranh.
-  3. **Nghiệm thu `Voice Quality Gate` (`1×` trên 22 WAV `Trọng Nhân`) & `ERR-09`:**
-     - Xác nhận độ rõ `"server"` (`T15`), `"Cassim"`/`"Ali Baba"`, nhịp đọc `T14`, sắc thái `[NO-HUMOR ZONE]` `T17–T22`.
-     - Chọn **Giữ `"mười con la kéo rương"`** ở `T05` hay **Sửa thành `"thồ rương"`** và gen lại riêng file `T05_narrator_b02.wav`.
-  4. **Xác nhận nguồn gốc `bgm-nhac-goc.mp3` (`BGM-01`):** cung cấp tên công cụ đã dùng tạo `bgm-nhac-goc.mp3` (hoặc yêu cầu tạo track mới thay thế bằng ElevenLabs) để khóa đầy đủ `Ho-so-ban-quyen.md` trước khi đăng.
-  5. **Định hướng xuất bản trước `🔴 HG-3`:** chốt kênh thử nghiệm (`Pilot-Brief.md §3`) và thời điểm mở `Publish-Pack.md` / dựng Full HD `1080×1920`.
+- [x] **`[QG7-CRIT-8]` Owner (`Nathan Tran`) phê duyệt tiền kỳ `VP-046_vi` và các quyết định thuộc quyền duyệt của Owner sau đây (`2026-12-17`, qua chat `"1 Duyệt 2 duyet"`):**
+  1. **Ngoại lệ quy trình so với `Bang-Rule-AMN16-van-tat.md`:** Đã duyệt `80,70 s` và dựng Short trước khi `long/vi` hoàn tất (giữ End Card `CÒN TIẾP · ALI BABA & 40 TÊN CƯỚP`, không gắn link giả).
+  2. **Miễn trừ `459×816 px` (`VA-01..VA-16`) & điều chỉnh safe-zone `9:16`:** Đã duyệt miễn trừ `459×816` cho `VP-046_vi` (kiểm sắc nét `1×` tại `HG-3`) và duyệt đẩy `subtitles_portrait.bottom: 0.725`, `OV-S01-HOOK` (`y: 0.17`), `OV-S16B-CTA` (`top: 0.56`) + các ô inset khỏi vùng đỏ `15%` trên / `26%` đáy.
+  3. **Voice & Audio (`ERR-09` & `BGM-01`):** Đã nghe/duyệt qua bước dựng `Tầng 8` (giữ `T05` *"kéo rương"* theo bộ 22 WAV hiện có; **chú ý trước khi đăng `🔴 HG-3`:** Owner vẫn cần xác nhận tên công cụ tạo `bgm-nhac-goc.mp3`, quyền thương mại ImageGen và chốt kênh phát hành trong `Publish-Pack.md`).

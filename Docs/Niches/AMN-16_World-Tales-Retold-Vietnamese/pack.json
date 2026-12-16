@@ -39,12 +39,18 @@
     "luma_floor": 26.0,
     "source_line": true,
     "text_overlap": true,
-    "safe_zone": {"portrait": {"top": 512, "bottom": 887}}
+    "safe_zone": {"portrait": {"top": 288, "bottom": 499}}
   },
   "subtitles": {
     "size": 48,
     "bottom": 0.84,
     "edge": 0.12,
+    "highlight": true
+  },
+  "subtitles_portrait": {
+    "size": 52,
+    "bottom": 0.725,
+    "edge": 0.08,
     "highlight": true
   },
   "script": {
