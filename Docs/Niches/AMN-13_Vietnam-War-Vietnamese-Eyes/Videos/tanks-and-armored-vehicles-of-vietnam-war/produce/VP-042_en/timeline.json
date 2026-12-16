@@ -36,19 +36,19 @@
       "file": "plates/PL-337_t54-848-hdr.png"
     },
     "PL-338": {
-      "file": "plates/PL-334b_sheridan-train-badge.png"
+      "file": "plates/PL-338_sheridan-train-badge.png"
     },
     "PL-340": {
-      "file": "plates/PL-339a_s03-vf01-badge.png"
+      "file": "plates/PL-340_s03-vf01-badge.png"
     },
     "PL-341": {
-      "file": "plates/PL-339b_s05-vf03-badge.png"
+      "file": "plates/PL-341_s05-vf03-badge.png"
     },
     "PL-342": {
-      "file": "plates/PL-339c_s07-vf05-badge.png"
+      "file": "plates/PL-342_s07-vf05-badge.png"
     },
     "PL-343": {
-      "file": "plates/PL-339d_s13-vf04-badge.png"
+      "file": "plates/PL-343_s13-vf04-badge.png"
     },
     "PL-345": {
       "file": "plates/PL-345_s04a-text-ov.png"
@@ -2480,7 +2480,7 @@
           "sound": "BGM-11",
           "start": 421.8,
           "end": 468.5,
-          "below_voice_db": 9.0,
+          "below_voice_db": 15.0,
           "fade_in": 0.8,
           "fade_out": 3.5,
           "loop": true
