@@ -3,77 +3,69 @@
 <!-- SCHEMA: DIRECTORS_BLUEPRINT_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS -->
 - **Video:** When Weekend Plans Fall Through (`pilot01-weekend-plans`)
-- **Định dạng:** Bản ngắn 9:16 <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
+- **Định dạng:** Bản ngắn 9:16
 - **Hồ sơ Đạo diễn (`ACTIVE_DIRECTING_PROFILE`):** `Profile A: Short 9:16`
 - **Ngách:** AMN-15_English-Learning-System
-- **Ngày lập:** 2026-12-03 <!-- FORMAT: YYYY-MM-DD -->
-- **Phiên bản:** v1.2 · 2026-12-15
-- **Cổng chất lượng:** `QG-3` / 🔴 `HG-1`
-- **Trạng thái:** 🟢 Owner đã duyệt (HG-1)
+- **Ngày lập:** 2026-12-16
+- **Phiên bản:** v1.3
+- **Cổng chất lượng:** `QG-3` / `HG-1`
+- **Trạng thái:** 🟡 Chờ Owner duyệt (HG-1)
 
 ## 1. Tuyên ngôn Đạo diễn & Tính khả thi
 
-**Plot twists. Punchlines. English.** Một lần hụt kèo ở bước xỏ giày cuối biến thành màn đối đáp giữa hai người bạn. Gemma nói quá về việc đã ra khỏi cửa. Cap nhận ra một chân vẫn ở trong nhà và bắt bẻ nhẹ. Gemma đáp tỉnh rồi nhận lịch mới. Cú chốt có lý do để xem ngay cả khi khán giả đã biết hai cụm tiếng Anh.
+**Full Glam, Couch Plans.** Gemma đã lên đồ cho tối thứ Sáu. Cap phải dời kế hoạch vì công việc. Người xem mới nhận ra ngay họ sẽ nghe cách hẹn dịp khác. Gemma đồng ý lịch mới, rồi biến buổi tối hụt kèo thành một buổi xem phim trong bộ đồ ngủ, vẫn trang điểm lộng lẫy. Dự kiến 21,5 giây theo [PRO-024 v0.2](../../../../../../Tasks/proposal/PRO-024.md). Chốt nhịp bằng take và animatic.
 
-- **Phạm vi giữ lại:** 17:55 tối thứ Sáu, công việc bất ngờ của Cap, hẹn lại thứ Bảy 10 giờ, 28 giây dự kiến trong khung 9:16. Khán giả hiểu trọn câu chuyện trong Short theo AX-6. Tiếng Anh hội thoại tự nhiên, không có lời dẫn tiếng Việt.
-- **Thay đổi cần duyệt:** hook một chiếc giày đang mang, thông báo cuộc gọi video đến lúc 17:55, cú bắt bẻ ở ngưỡng cửa, tầm nhìn của Cap qua điện thoại và payoff đối đáp có lời, cùng hướng tạo master dọc/reaction mới.
-- **Nguồn:** [Editorial Direction](../01_EDITORIAL_DIRECTION.md), [Source Dossier](../02_SOURCE_DOSSIER.md) và [Hiến chương](../../../rules/00_PROJECT_CONSTITUTION.md). [Architecture v1.3](04_STORY_ARCHITECTURE.md) cụ thể hóa phạm vi tái duyệt theo [Script v1.2](en/05_SCRIPT.md) Owner gửi.
+**Căn cứ:** [D-230](../../../../../Decisions/D-230_amn15-approve-pro024-short-pilot.md) giới hạn thử nghiệm ở Short EN Pilot 01. [Editorial Direction](../01_EDITORIAL_DIRECTION.md) áp dụng nhóm người học A2–B1. [Source Dossier](../02_SOURCE_DOSSIER.md) cấp căn cứ cho CK-04, CK-03 và tình huống hẹn lại. Quyền của Foley và nguồn từng plate phải được đối chiếu theo tài sản dùng thực tế trước HG-2. Các plate mới ở mức dự kiến.
 
 ## 2. Trục Nội dung & Điểm tựa
 
-| Trục | Cách thực hiện | Bằng chứng |
+| Trục | Cách thực hiện | Căn cứ |
 | :--- | :--- | :--- |
-| Entertainment attracts | Suýt ra cửa rồi bị hụt kèo. Chiếc giày thứ hai đặt ra câu hỏi bằng hình và quay lại ở cú chốt. | Tình huống hư cấu của tập. |
-| Characters retain | Gemma nói quá để đùa. Cap xử lý lịch trước rồi nhặt đúng chi tiết mâu thuẫn. Gemma giữ thể diện bằng một câu đáp tỉnh. | [Gemma](../../../Channel/characters/gemma/profile.json), [Cap](../../../Channel/characters/cap/profile.json), [Character Bible](../../../Channel/Zodiac-Universe_Character-Bible.md). |
-| English delivers lasting value | CK-03 gắn với việc gấp phát sinh. CK-04 đi cùng lịch có giờ hẹn thay thế và lời nhận hẹn. | `F-03`, `F-01`, `I-01`, `SF-02`. |
+| Giá trị tức thời | Một câu quen thuộc để nhận ra ý hẹn dịp khác, rồi nghe CK-04. | F-01, I-01, SF-02 |
+| Giải trí và nhân vật | Cùng pose trang điểm đi chơi, đổi túi thành bát popcorn khi lộ sofa. Cap đáp bằng một giờ cụ thể, Gemma tự trào. | [Gemma](../../../Channel/characters/gemma/profile.json) · [Cap](../../../Channel/characters/cap/profile.json) |
+| Học qua trải nghiệm | CK-03 giải thích lý do phát sinh. Việc hẹn lại và chấp nhận lịch cho thấy nghĩa của CK-04. | F-03, F-01, I-01 |
 
-**`[HUM-SCHEMA]`:** Gemma và Cap là hai nhân vật hư cấu đã có canon, tương tác như bạn bè. Giữ giọng `Jessica + Mark` theo cấu hình hiện hành.
+**`[HUM-SCHEMA]`:** Hai người bạn hư cấu. Giữ Jessica và Mark theo [hồ sơ giọng Short](en/05b_VOICE_PRODUCTION.md) và [Character Bible](../../../Channel/Zodiac-Universe_Character-Bible.md).
 
 ## 3. Sáu Module Đạo diễn
 
-### Module 1 — Hướng Sáng tạo, Narrative Engine & Lời hứa Người xem
+### Module 1 — Hướng sáng tạo và lời hứa
 
-Mở ngay lúc Gemma sắp xỏ chiếc giày cuối. Cuộc gọi báo sự cố làm ngắt đà ra cửa và cho hai người đủ khả năng nhìn thấy nhau trong nửa sau. Sau khi Cap đề nghị giờ mới, Gemma nói quá về mức độ sẵn sàng. Cô vô tình cho Cap thấy đủ để nhận ra tình thế ở ngưỡng cửa. Cap hỏi tỉnh, người xem mới thấy một chân ở ngoài, một chân ở trong. Gemma né lời bắt bẻ rồi xác nhận lịch.
+Mở trên Gemma full glam cạnh gương, tay cầm túi đi chơi và hướng nhìn khán giả. Nêu ý định dời hẹn bằng câu tiếng Anh quen thuộc để người học hiểu lời hứa ngay khi câu chuyện bắt đầu. Mẫu CK-04 xuất hiện liền sau. Cuộc gọi của Cap biến mẫu câu thành một đề nghị thật, có lịch mới. Phản ứng của Gemma là động lực của cú chốt.
 
-### Module 2 — Trải nghiệm, Packaging-to-Opening Bridge & Nhịp
+### Module 2 — Packaging và phần mở
 
-Giữ tiêu đề hiện hành *Can We Take a Rain Check? (Real English)* làm ứng viên cho lượt duyệt này. Nội dung đáp lời hứa ngay khi kế hoạch vỡ, rồi thêm một cú kết thuộc về hai nhân vật. Kết trong tối thứ Sáu. Phần điều hướng sang tập dài, nếu có, thuộc gói đăng và nằm ngoài cú chốt.
+Title thử nhấn việc xin hẹn hôm khác bằng tiếng Anh. Bìa ưu tiên Gemma và cảm xúc của cô. Hình và câu nguồn bắt đầu từ frame đầu, CK-04 nghe đủ trong khoảng sáu giây ở dự toán. Chuyển từ nhìn máy sang nhìn điện thoại để phân biệt lời dẫn với cuộc gọi. Điều hướng qua Related Video chỉ khi có đích công khai phù hợp, nằm ngoài cú chốt.
 
-### Module 3 — Trình tự Thông tin, Khả năng hiểu & Tiến triển
+### Module 3 — Tiến triển và dấu hiệu hiểu
 
-| Chặng | Điều người xem theo được | Tín hiệu hỗ trợ |
-| :--- | :--- | :--- |
-| Hụt kèo | Công việc bất ngờ khiến Cap chưa rời đi được. | Đồng hồ, cuộc gọi đến và công việc đang dang dở. `F-03`. |
-| Hẹn lại | Lịch thứ Sáu được đổi sang thứ Bảy 10 giờ. Hai người vẫn muốn gặp. | Cùng một lịch đổi mốc. `F-01`, `I-01`, `SF-02`. |
-| Bắt bẻ và chốt | Gemma nói quá về việc đã ra khỏi cửa. Cap bắt được chi tiết. Cô đáp tỉnh và nhận lịch. | Góc nhìn của Cap, ngưỡng cửa và chân chưa mang giày, rồi xác nhận thứ Bảy 10 giờ. |
+Người xem đi từ một ý định đã quen tới CK-04, rồi thấy lý do bất ngờ, lịch sáng hôm sau và việc nhận lịch. CK-03 làm nền cho động cơ Cap. Ngày và giờ cần đọc được nhanh. Tình huống khép trước khi chuyển sang Gemma trên sofa theo AX-6.
 
-### Module 4 — Bản sắc Hình ảnh, Tư liệu & Visual Payoff
+### Module 4 — Bản sắc hình ảnh và payoff
 
-ZUP-01 v2.0 và cinematic comic tĩnh. Giữ nhận diện, trang phục và dấu sao má của Gemma. Ưu tiên master dọc ở cửa, đường nhìn qua cuộc gọi, reaction và lịch đọc được ở cỡ điện thoại. Cap phải thấy chân Gemma qua góc điện thoại trước khi người xem nhìn rõ ngưỡng cửa. Lịch giữ đề nghị thứ Bảy 10 giờ đến khi Gemma xác nhận. `VA-02` là ứng viên cho bối cảnh hoặc Cap nếu đạt crop và diễn xuất. Master, reaction và graphic mới cần đăng ký theo quy trình tài sản. Dùng static cut và pose rõ, không có skeletal animation.
+Dùng [ZUP-01 v2.0](../../../rules/03_STYLE_GUIDE.md) cùng [Visual References](../../../Channel/visual-references/README.md). Giữ makeup, góc mặt, pose và vị trí đạo cụ đủ gần để match cut đọc rõ. Đổi túi thành bát popcorn, dùng đồ ngủ, sofa và ánh TV để người xem hiểu biến chuyển khi tắt tiếng. Một vùng chữ chính cho mỗi ý, tránh trùng câu mẫu và phụ đề, kiểm crop dọc và vùng giao diện. Dùng static cuts. Đăng ký master và reaction mới theo nguồn thực dùng.
 
-### Module 5 — Bản sắc Âm thanh & Trải nghiệm Nghe
+### Module 5 — Trải nghiệm nghe
 
-Phân biệt báo cuộc gọi, lời thoại và nhịp tĩnh của phản ứng. Cap nói gọn, tự nhiên và tiết chế. Gemma chuyển từ khựng sang tinh nghịch. Lời bắt bẻ ngắn, nối với cú lộ ngưỡng cửa và câu đáp tỉnh. Giữ khoảng thở cho cái liếc và thao tác nhận lời. Cho phép Foley nhẹ khi đã xác minh nguồn. `VA-04` phải khóa đúng tệp dùng cho Short trước HG-2. Animatic có thể dùng khoảng lặng để kiểm nhịp trong lúc chờ.
+Jessica đọc phần mở ấm và rõ, rồi chuyển sang phản ứng tự trào. Mark xin dời chân thành, đưa lịch mới bình thản. Lời và chữ khớp từng cue. Nhãn hook trên hình dành toàn bộ thời gian thoại cho câu nguồn và mẫu. Giữ lời nổi rõ ở cả hai lượt CK-04. Để match cut và reaction có khoảng lặng để đọc; khóa nguồn Foley nếu dùng.
 
-### Module 6 — Góc nhìn Biên tập, Tiếp cận & Storytelling Fuel
+### Module 6 — Tiếp cận và phương án
 
-Gắn CK-03 với nguyên nhân thể hiện trên hình. Dùng lịch thứ Bảy 10 giờ để tránh hiểu CK-04 là từ chối hẳn. Giữ hình mở đọc được một chiếc giày. Chỉ lộ vị trí hai chân qua ngưỡng cửa sau câu của Cap. Cú chốt dựa vào đối đáp, đổi lại phải kiểm vị trí điện thoại, ánh mắt và nhịp cắt để người xem hiểu Cap có đủ thông tin.
+A dùng tương phản pose và đạo cụ. B dùng hai ly cà phê, cần thêm bằng chứng rằng mỗi ly vốn dành cho một người. C dùng thói quen chuẩn bị lịch của Cap, phụ thuộc kích thước và nhịp hiện UI. Dùng A cho lượt thử đầu vì cùng một hình đã gieo túi từ opening và có một chuyển đổi nhìn được ở payoff. Kiểm riêng khả năng hiểu hẹn lại và khả năng đọc cú chốt. So trên cùng mức hoàn thiện theo PRO-024.
 
-## 4. QG-3 & 🔴 HG-1
+## 4. QG-3 & HG-1
 
-| Mã | Đối chiếu trước khi trình Owner |
+| Mã | Bằng chứng ở cấp thiết kế |
 | :--- | :--- |
-| `QG3-CRIT-1` | Hai cụm từ nằm trong dossier. Plate và Foley mới có phạm vi và điều kiện kiểm. Bản này ở cấp đạo diễn. |
-| `QG3-CRIT-2` | Hook 17:55 gắn trực tiếp với hẹn lại và lời hứa tiêu đề. Định vị theo Hiến chương AMN-15. |
-| `QG3-CRIT-3` | Giải trí nhờ hai nhân vật và tình huống. Ý nghĩa học do ngữ cảnh. Diễn xuất dùng canon. |
-| `QG3-CRIT-4` | Bảo vệ CK-03/04 và khoảng thở quanh lời đối đáp cuối. Âm thanh chưa khóa là phụ thuộc trước HG-2. |
-| `QG3-CRIT-5` | Lịch mới và xác nhận đóng mạch. Kiểm khả năng đọc ngưỡng cửa, một chiếc giày và giờ hẹn trong animatic. |
-| `QG3-CRIT-6` | So sánh lựa chọn trong Module 6 và Architecture v1.3. |
-| `QG3-CRIT-7` | Cú chốt có chuyển trạng thái bằng hình và khoảng đọc. Độ rõ, hài và hiểu nghĩa cần kiểm trên bản thử. |
-| `QG3-CRIT-8` | Owner duyệt Blueprint v1.2 ngày 2026-12-15 bằng lời “duyet”. |
+| QG3-CRIT-1 | Phạm vi D-230; F-01/F-03/I-01/SF-02 trong dossier. Plate và Foley có điều kiện kiểm trước tích hợp. |
+| QG3-CRIT-2 | Hook đưa ý định hẹn dịp khác ngay khi Gemma chuẩn bị. Khớp hồ sơ A2–B1 và lời hứa title thử. |
+| QG3-CRIT-3 | Gemma ứng biến, Cap giải quyết thực tế. Cú chốt vẫn đọc được khi người xem đã thuộc CK-04. |
+| QG3-CRIT-4 | Jessica/Mark, vị trí nhãn chữ, ưu tiên lời trong mix và vùng lặng ở payoff đã có hướng kiểm. |
+| QG3-CRIT-5 | Paraphrase, bối cảnh công việc, lịch mới và việc nhận lịch đóng mạch AX-6. |
+| QG3-CRIT-6 | A/B/C có đánh đổi về độ đọc prop và UI. |
+| QG3-CRIT-7 | Cú cắt giữ pose và đổi túi sang popcorn, kiểm trực tiếp bằng animatic dọc. |
+| QG3-CRIT-8 | Chờ Owner duyệt Blueprint v1.3. |
 
-### Khối Ký duyệt Cổng cứng 🔴 HG-1
+**HG-1:** Owner duyệt phạm vi thử PRO-024 ngày 2026-12-16. Bản Blueprint v1.3 được trình riêng. HG-1 v1.2 thuộc bản ngưỡng cửa, lưu trong Git và đối chiếu với MP4 v1.1.
 
-- **Lịch sử:** Owner duyệt `Blueprint v1.0` ngày 2026-12-03, lời duyệt *“Duyet”*. Tiêu đề, cấu trúc và kết của phiên bản đó được ghi lại trong Git.
-- **Bản duyệt lịch sử:** v1.1, lời “duyet” ngày 2026-12-15, hướng croissant. **Bản duyệt v1.2 ngày 2026-12-15:** `REVALIDATION_SCOPE` chỉ gồm Short EN, tầm nhìn cuộc gọi, payoff đối đáp và VO ở BS04–05. Giữ tiêu đề, hai CK, giờ hẹn và tình bạn.
-- **Sau HG-1:** đã kiểm lại [Architecture v1.3](04_STORY_ARCHITECTURE.md). [Script v1.2](en/05_SCRIPT.md) và 05b khớp lời, đã được Owner nghe duyệt và chốt QG-5.
+**REVALIDATION_SCOPE:** Short EN Pilot 01, gồm opening, payoff, nhịp, caption và các đầu ra chịu ảnh hưởng. Sau HG-1, cập nhật 04 và 05 theo thứ tự các cổng, rồi làm thử thoại và animatic. Bản MP4 v1.1 là đối chứng.

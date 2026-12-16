@@ -97,6 +97,8 @@
 
 > Hai phương án dưới đây thuộc lượt duyệt QG-1 lịch sử. Các title Long EN hiện hành dùng [Publish Pack v1.2](long/en/publish/Publish-Pack.md) và [Learner-Centric Packaging](../../rules/01_EDITORIAL_RULES.md#learner-centric-packaging).
 
+**Thử nghiệm Short EN theo D-230.** Người học mới nhận ra nhu cầu xin gặp vào dịp khác ở đầu clip. CK-04 là mục tiêu chính, còn việc công việc phát sinh và lịch mới tạo ngữ cảnh. Gemma tự trào bằng cú match cut sau khi chốt lời hẹn. Fit 9:16 khoảng 21,5 giây là dự toán. Khóa thiết kế và kiểm nhịp trước khi áp dụng. [Blueprint Short v1.3](short/03_DIRECTOR_BLUEPRINT.md).
+
 <!-- REQUIRED: PACKAGING_STRESS_TEST -->
 - **Trạng thái đóng gói:** `PACKAGING-CANDIDATE`
 - **Độ tin cậy dự báo hiệu quả (`Performance Confidence`):** `Unvalidated` (`EDITORIAL ESTIMATE`, chờ kiểm chứng ở `EPIC-038C`)

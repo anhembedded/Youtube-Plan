@@ -29,6 +29,10 @@ Ví dụ giọng riêng: Gemma nói “This is my main character era.” Cap đ�
 
 Khi cập nhật gói đăng cho một câu chuyện đã duyệt, chọn title dựa trên opening và giá trị thực của tập. Ghi ứng viên, giả thuyết và phiên bản bản dựng trong Publish Pack. Owner chốt title trên bản khóa. Sau phát hành, ghi metadata thực tế, impressions, CTR theo nguồn lưu lượng khi có đủ dữ liệu, độ giữ chân 30 giây với Long hoặc chỉ số mở đầu phù hợp với Short, cùng thời lượng xem và kết quả thử nghiệm. So title bằng cùng một bìa khi có thể. Số đo thu hút và xem tiếp cho biết phản ứng khán giả với gói đăng. Đánh giá vận dụng tiếng Anh bằng phản hồi hoặc bài thử người học riêng.
 
+## Thử nghiệm Short Pilot 01
+
+Áp dụng ngoại lệ ED-PRIN-04 cho đúng lượt thử [D-230](../../../Decisions/D-230_amn15-approve-pro024-short-pilot.md). Chọn một ý định giao tiếp quen thuộc và một cụm chính, sau đó dùng cảnh để chứng minh ngữ dụng. Mở bằng câu nguồn kèm hình đang kể chuyện, giới thiệu mẫu nhanh, có hội thoại dùng mẫu và kết bằng payoff hiểu được qua hình. CK-04 là mục tiêu chính của Pilot 01, CK-03 hỗ trợ tình huống. Lời và chữ tiếng Anh, một vùng chữ chính, ZUP-01 v2.0, giữ canon và cấu hình giọng. [Thiết kế thử và cách đo](../../../../Tasks/proposal/PRO-024.md).
+
 ## Tiêu chí theo cổng
 
 | Cổng | Ghi trong hồ sơ | Trả về xử lý khi |

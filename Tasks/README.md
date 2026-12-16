@@ -25,7 +25,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [PRO-015](proposal/PRO-015.md) | Kiến trúc Tập Dài Hoàn chỉnh 8 Phần cho `AMN-15`, Shared Presentation Design System & Bộ Template `TPL-01..TPL-08` (`v2.0`) | ✅ Accepted ([D-214](../Docs/Decisions/D-214_accept-pro014-to-pro017-amn15-complete-pilot01-ecosystem.md)) → [EPIC-042](epics/EPIC-042_amn15-complete-pilot01-ecosystem/README.md) | 2026-12-05 |
 | [PRO-016](proposal/PRO-016.md) | Hệ thống Sổ tay Học tập Đồng hành (*Companion Learning Booklet System — The Corner Notebook*, `BK-01..06`, chung `episode-learning.json`, GitHub Pages miễn phí) | ✅ Accepted ([D-214](../Docs/Decisions/D-214_accept-pro014-to-pro017-amn15-complete-pilot01-ecosystem.md)) → [EPIC-042](epics/EPIC-042_amn15-complete-pilot01-ecosystem/README.md) | 2026-12-05 |
 | [PRO-017](proposal/PRO-017.md) | Video Đồng hành Nghe Thụ động (*Passive Listening Companion*, `~2–3m`, `Mode B Sprite Dialogue`, `1` template `PL-01`, chung `episode-learning.json`) | ✅ Accepted ([D-214](../Docs/Decisions/D-214_accept-pro014-to-pro017-amn15-complete-pilot01-ecosystem.md)) → [EPIC-042](epics/EPIC-042_amn15-complete-pilot01-ecosystem/README.md) | 2026-12-05 |
-| [PRO-024](proposal/PRO-024.md) | AMN-15 Short · thử Learn through Comedy trên Pilot 01 | 🟡 Proposed v0.2 | — |
+| [PRO-024](proposal/PRO-024.md) | AMN-15 Short · thử Learn through Comedy trên Pilot 01 | ✅ Accepted v0.2 ([D-230](../Docs/Decisions/D-230_amn15-approve-pro024-short-pilot.md)) | 2026-12-16 |
 
 ## Epics
 
