@@ -1,0 +1,228 @@
+{
+  "schema": 1,
+  "project": "VP-041",
+  "name": "tanks-and-armored-vehicles-of-vietnam-war",
+  "lang": "en",
+  "built_at": "2026-12-16T05:48:06Z",
+  "inputs": {
+    "script": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/produce/VP-041_en/timeline.json",
+      "sha256_12": "a7880668c669"
+    },
+    "project": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/produce/VP-041_en/project.json",
+      "sha256_12": "543bb821f15b"
+    },
+    "asset:plates/PL-502_ontos-hdr.png": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/produce/VP-041_en/plates/PL-502_ontos-hdr.png",
+      "sha256_12": "0c9327ecc71a"
+    },
+    "asset:plates/PL-513_s01-chrome.png": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/produce/VP-041_en/plates/PL-513_s01-chrome.png",
+      "sha256_12": "99dacd29e16c"
+    },
+    "asset:plates/PL-504_six-guns-label.png": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/produce/VP-041_en/plates/PL-504_six-guns-label.png",
+      "sha256_12": "a99b09c322ab"
+    },
+    "asset:plates/PL-505_paradox-strip.png": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/produce/VP-041_en/plates/PL-505_paradox-strip.png",
+      "sha256_12": "f6a08aec9518"
+    },
+    "asset:plates/PL-512_hughes-caption.png": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/produce/VP-041_en/plates/PL-512_hughes-caption.png",
+      "sha256_12": "db98988197c5"
+    },
+    "asset:plates/PL-511_hue_stage1.png": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/produce/VP-041_en/plates/PL-511_hue_stage1.png",
+      "sha256_12": "b8150fb61a41"
+    },
+    "asset:plates/PL-511_hue_stage2.png": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/produce/VP-041_en/plates/PL-511_hue_stage2.png",
+      "sha256_12": "c6f1bccc9b58"
+    },
+    "asset:plates/PL-511_hue_stage3.png": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/produce/VP-041_en/plates/PL-511_hue_stage3.png",
+      "sha256_12": "9b3b52ba1783"
+    },
+    "asset:plates/PL-514_s05-reduction-ov.png": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/produce/VP-041_en/plates/PL-514_s05-reduction-ov.png",
+      "sha256_12": "378f873871d4"
+    },
+    "asset:plates/PL-515_s07-hue-ov.png": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/produce/VP-041_en/plates/PL-515_s07-hue-ov.png",
+      "sha256_12": "743306e8b73b"
+    },
+    "asset:plates/PL-516_s09-loss-ov.png": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/produce/VP-041_en/plates/PL-516_s09-loss-ov.png",
+      "sha256_12": "2098c8b0be31"
+    },
+    "asset:plates/PL-517_s10-mus-ov.png": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/produce/VP-041_en/plates/PL-517_s10-mus-ov.png",
+      "sha256_12": "6686e17ff3a5"
+    },
+    "asset:plates/PL-518_s11-funnel-ov.png": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/produce/VP-041_en/plates/PL-518_s11-funnel-ov.png",
+      "sha256_12": "4eb3ca4ec9d8"
+    },
+    "asset:plates/PL-401_vf11-vertical.mp4": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/produce/VP-041_en/plates/PL-401_vf11-vertical.mp4",
+      "sha256_12": "3e178a5a91c2"
+    },
+    "asset:plates/PL-402_vf05-vertical.mp4": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/produce/VP-041_en/plates/PL-402_vf05-vertical.mp4",
+      "sha256_12": "ec755a860d14"
+    },
+    "asset:plates/PL-403_vf11-duo-v.mp4": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/produce/VP-041_en/plates/PL-403_vf11-duo-v.mp4",
+      "sha256_12": "40b7ea9f8e95"
+    },
+    "asset:plates/PL-404_vf06-bed-v.mp4": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/produce/VP-041_en/plates/PL-404_vf06-bed-v.mp4",
+      "sha256_12": "b340ea03ad53"
+    },
+    "asset:plates/PL-405_vf03-funnel-bed-v.mp4": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/produce/VP-041_en/plates/PL-405_vf03-funnel-bed-v.mp4",
+      "sha256_12": "6295f0ead429"
+    },
+    "asset:plates/PL-406_cam-map-hue.mp4": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/produce/VP-041_en/plates/PL-406_cam-map-hue.mp4",
+      "sha256_12": "554aa408391e"
+    },
+    "asset:plates/PL-407_cam-s02.mp4": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/produce/VP-041_en/plates/PL-407_cam-s02.mp4",
+      "sha256_12": "5c617af5589b"
+    },
+    "asset:plates/PL-408_cam-s07.mp4": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/produce/VP-041_en/plates/PL-408_cam-s07.mp4",
+      "sha256_12": "ee1d301fea4b"
+    },
+    "asset:plates/PL-409_cam-s08.mp4": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/produce/VP-041_en/plates/PL-409_cam-s08.mp4",
+      "sha256_12": "0520dd838030"
+    },
+    "asset:plates/PL-410_cam-s10.mp4": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/produce/VP-041_en/plates/PL-410_cam-s10.mp4",
+      "sha256_12": "1a22f3b1329d"
+    },
+    "asset:plates/PL-411_cam-s09-crew.mp4": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/produce/VP-041_en/plates/PL-411_cam-s09-crew.mp4",
+      "sha256_12": "199faf009c08"
+    },
+    "asset:../../assets/audio/T01_narrator_stand_out.mp3": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/assets/audio/T01_narrator_stand_out.mp3",
+      "sha256_12": "bdcf32fcefb7"
+    },
+    "asset:../../assets/audio/T02_narrator_m50_ontos.mp3": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/assets/audio/T02_narrator_m50_ontos.mp3",
+      "sha256_12": "d04306f5a6b4"
+    },
+    "asset:../../assets/audio/T03_narrator_antitank_role.mp3": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/assets/audio/T03_narrator_antitank_role.mp3",
+      "sha256_12": "519dbd60d301"
+    },
+    "asset:../../assets/audio/T04_narrator_rarely_tanks.mp3": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/assets/audio/T04_narrator_rarely_tanks.mp3",
+      "sha256_12": "aa6470467e36"
+    },
+    "asset:../../assets/audio/T05_narrator_shrank_companies.mp3": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/assets/audio/T05_narrator_shrank_companies.mp3",
+      "sha256_12": "c2e8f61d11e5"
+    },
+    "asset:../../assets/audio/T06_narrator_why_keep.mp3": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/assets/audio/T06_narrator_why_keep.mp3",
+      "sha256_12": "4d1213bb322d"
+    },
+    "asset:../../assets/audio/T07_narrator_answer_hue.mp3": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/assets/audio/T07_narrator_answer_hue.mp3",
+      "sha256_12": "2c41e2f01d30"
+    },
+    "asset:../../assets/audio/T08_narrator_hue_streets.mp3": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/assets/audio/T08_narrator_hue_streets.mp3",
+      "sha256_12": "3c8c5d4c0bce"
+    },
+    "asset:../../assets/audio/T09_narrator_hughes_walls.mp3": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/assets/audio/T09_narrator_hughes_walls.mp3",
+      "sha256_12": "1a9c385845b4"
+    },
+    "asset:../../assets/audio/T10_narrator_crew_losses.mp3": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/assets/audio/T10_narrator_crew_losses.mp3",
+      "sha256_12": "cf89450557b4"
+    },
+    "asset:../../assets/audio/T11_narrator_reshaped_ground.mp3": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/assets/audio/T11_narrator_reshaped_ground.mp3",
+      "sha256_12": "2d7587aa1660"
+    },
+    "asset:../../assets/audio/T12_narrator_funnel_long.mp3": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/assets/audio/T12_narrator_funnel_long.mp3",
+      "sha256_12": "5001150ac624"
+    },
+    "asset:BGM-24": {
+      "file": "Docs/Resources/Audio/BGM/BGM-24_light-wit-archival-detective.mp3",
+      "sha256_12": "ba1d1d9485e8"
+    },
+    "asset:BGM-22": {
+      "file": "Docs/Resources/Audio/BGM/BGM-22_solemn-cinema-strings.mp3",
+      "sha256_12": "a1f7a7579742"
+    },
+    "asset:BGM-23": {
+      "file": "Docs/Resources/Audio/BGM/BGM-23_curious-historical-adventure.mp3",
+      "sha256_12": "f6280b8f976f"
+    },
+    "asset:SFX-25": {
+      "file": "Docs/Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3",
+      "sha256_12": "144fcd425185"
+    },
+    "asset:SFX-51": {
+      "file": "Docs/Resources/Audio/SFX/SFX-51_archival-shutter-snap.mp3",
+      "sha256_12": "aa15c65b2db2"
+    },
+    "asset:SFX-28": {
+      "file": "Docs/Resources/Audio/SFX/SFX-28_paper-rustle.mp3",
+      "sha256_12": "9f71ab232b8b"
+    },
+    "asset:SFX-04": {
+      "file": "Docs/Resources/Audio/SFX/SFX-04_tick-card.mp3",
+      "sha256_12": "067e230cadc5"
+    },
+    "asset:SFX-48": {
+      "file": "Docs/Resources/Audio/SFX/SFX-48_focus-breath.mp3",
+      "sha256_12": "4cc7db8f8074"
+    },
+    "asset:SFX-05": {
+      "file": "Docs/Resources/Audio/SFX/SFX-05_card-close.mp3",
+      "sha256_12": "2987abc12384"
+    },
+    "register": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/tanks-and-armored-vehicles-of-vietnam-war/produce/VP-041_en/asset-register.md",
+      "sha256_12": "0cf210deffd6"
+    }
+  },
+  "output": {
+    "file_name": "tanks-and-armored-vehicles-of-vietnam-war.mkv",
+    "kept_in_repo": false,
+    "size_bytes": 10830080,
+    "duration_s": 58.8,
+    "integrated_lufs": -14.2,
+    "true_peak_db": -1.1,
+    "sha256_12": "06cb26b68e16",
+    "container": "matroska,webm",
+    "subtitle": {
+      "speech": true,
+      "burned": true,
+      "default": false,
+      "language": "eng",
+      "srt_file": "tanks-and-armored-vehicles-of-vietnam-war_CC_youtube.srt",
+      "srt_sha256_12": "d910e6688a15"
+    }
+  },
+  "checks": {
+    "flag": [],
+    "review": [
+      "DL-4",
+      "DL-5",
+      "VO-1"
+    ]
+  },
+  "sampler": "CvCubicSampler"
+}

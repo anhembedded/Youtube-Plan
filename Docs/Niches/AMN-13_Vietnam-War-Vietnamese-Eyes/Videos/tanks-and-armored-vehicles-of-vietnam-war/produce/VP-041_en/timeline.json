@@ -1,29 +1,18 @@
 {
   "schema": "timeline/1",
-  "comment": "EP-06 Short 9:16 (VP-041_en) v1.3: Pure text-free moving media + dz=0.0 Editorial Overlays, EP-03 Hue radar map, +6dB BGM, 5 video clips, and varied moves/transitions.",
+  "comment": "EP-06 Short 9:16 (VP-041_en) v1.4: Option A Hue Citadel (VA-24) -> Tight Ontos (VA-11) -> Ontos Crew Hue (VA-25), wide-preserved S02/S10, EP-03 Hue radar map, +6dB BGM, borderless overlays.",
   "pictures": {
     "PL-502": {
       "file": "plates/PL-502_ontos-hdr.png"
     },
     "PL-513": {
-      "file": "plates/PL-502a_s01-chrome.png"
+      "file": "plates/PL-513_s01-chrome.png"
     },
     "PL-504": {
       "file": "plates/PL-504_six-guns-label.png"
     },
     "PL-505": {
       "file": "plates/PL-505_paradox-strip.png"
-    },
-    "PL-507": {
-      "file": "plates/PL-507_va11-hue-v.jpg",
-      "subjects": {
-        "hero": [
-          0.48,
-          0.24,
-          0.9,
-          0.56
-        ]
-      }
     },
     "PL-512": {
       "file": "plates/PL-512_hughes-caption.png"
@@ -63,7 +52,8 @@
     "PL-407": "plates/PL-407_cam-s02.mp4",
     "PL-408": "plates/PL-408_cam-s07.mp4",
     "PL-409": "plates/PL-409_cam-s08.mp4",
-    "PL-410": "plates/PL-410_cam-s10.mp4"
+    "PL-410": "plates/PL-410_cam-s10.mp4",
+    "PL-411": "plates/PL-411_cam-s09-crew.mp4"
   },
   "loudness": {
     "lufs": -14,
@@ -283,10 +273,21 @@
           "start": 42.3,
           "end": 48.0,
           "layer": {
-            "fx": "FX-01",
-            "picture": "PL-507",
-            "dz": 0.0,
-            "source": "none"
+            "fx": "footage-clip",
+            "clip": "PL-411",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
           },
           "transition": {
             "fx": "crossfade",

@@ -25,11 +25,11 @@
 | PL-334 | `plates/PL-334_lvtp-1962-badge.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
 | PL-335 | `plates/PL-335_benhet-hdr.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
 | PL-337 | `plates/PL-337_t54-848-hdr.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
-| PL-338 | `plates/PL-334b_sheridan-train-badge.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
-| PL-340 | `plates/PL-339a_s03-vf01-badge.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
-| PL-341 | `plates/PL-339b_s05-vf03-badge.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
-| PL-342 | `plates/PL-339c_s07-vf05-badge.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
-| PL-343 | `plates/PL-339d_s13-vf04-badge.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-338 | `plates/PL-338_sheridan-train-badge.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-340 | `plates/PL-340_s03-vf01-badge.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-341 | `plates/PL-341_s05-vf03-badge.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-342 | `plates/PL-342_s07-vf05-badge.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
+| PL-343 | `plates/PL-343_s13-vf04-badge.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
 | PL-345 | `plates/PL-345_s04a-text-ov.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
 | PL-346 | `plates/PL-346_s04b-title-ov.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |
 | PL-347 | `plates/PL-347_s10-badge.png` | EP-06 Long EP-03-themed exhibition/editorial plate | In-house / Cleared PD & CC | 2026-12-16 |

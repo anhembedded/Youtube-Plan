@@ -2,8 +2,17 @@
 
 - **Video:** The Tanks and Armored Vehicles of the Vietnam War (`tanks-and-armored-vehicles-of-vietnam-war`)
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
-- **Ngày phát hành đầu tiên:** [YYYY-MM-DD]
-- **Tập hợp bản dựng:** `long/en`, `long/vi`, `short/en`, `short/vi`
+- **Ngày phát hành đầu tiên:** Chưa đăng — Chờ Owner kiểm điện thoại & duyệt 🔴 HG-3 (`2026-12-16`)
+- **Tập hợp bản dựng:** `long/en` (`VP-042_en`), `short/en` (`VP-041_en`)
+
+---
+
+## 0. Bản dựng Nghiệm thu Trước Xuất bản (`HG-3` Version Lock — `D-056`)
+
+| Biến thể | Tệp bản dựng (`final`) | `sha256_12` | Thông số kỹ thuật & Trạng thái QC |
+| :--- | :--- | :---: | :--- |
+| **`short/en` (`VP-041_en`)** | `produce/VP-041_en/build/tanks-and-armored-vehicles-of-vietnam-war.mkv` | `06cb26b68e16` | `1080×1920`, `30 fps`, `58.80 s` (`1,764` frames), `10.33 MiB`, `-14.2 LUFS / -1.1 dBTP`, `c2pa = 0`, `24/24` SRT (`d910e6688a15`), **`0` FLAG** ([`short/en/08_FINAL_QC.md`](short/en/08_FINAL_QC.md) — chờ Owner kiểm điện thoại `🔴 HG-3`) |
+| **`long/en` (`VP-042_en`)** | `produce/VP-042_en/build/tanks-and-armored-vehicles-of-vietnam-war.mkv` | `08b76728eb8c` | `1920×1080`, `30 fps`, `468.50 s` (`7:48.50`, `14,055` frames), `109.77 MiB` (ngoài git `D-056`), `-14.5 LUFS / -1.0 dBTP`, `c2pa = 0`, `185/185` SRT (`915ef2e49888`), **chiến thuật `0` lỗi âm thanh/hình ảnh ngoài 0.20s `soft-open` chuyển sang `End Screen`** ([`long/en/08_FINAL_QC.md`](long/en/08_FINAL_QC.md) — chờ Owner kiểm `🔴 HG-3`) |
 
 ---
 

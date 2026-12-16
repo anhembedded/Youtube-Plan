@@ -9,8 +9,8 @@
   - Script & Audio (`QG-5`): [`05_SCRIPT.md`](05_SCRIPT.md) (`v1.0`, `931` từ đọc / `846` token) & [`05b_VOICE_PRODUCTION.md`](05b_VOICE_PRODUCTION.md) (`70/70` take thật `Chuck Miller · eleven_v4` đo được **`384.08 s` (`6:24.08`)**)
   - Kho tư liệu (`QG-2b`): [`assets/MANIFEST.md`](../../assets/MANIFEST.md) (`VA-01..VA-23` ảnh `PD / CC`, `VF-01..VF-11` footage `CC0 / PD`)
   - Blueprint đã khóa (`HG-1`): [`long/03_DIRECTOR_BLUEPRINT.md`](../03_DIRECTOR_BLUEPRINT.md) (`v1.1`)
-- **Ngày cập nhật:** 2026-12-16 (`v1.3`: nâng cấp **3 bản đồ Natural Earth `#0E151E`/`#D2A354` mở dần 3 stage** kiểu `EP-03`; tách `100%` chữ/badge khóa `dz=0.0` tách khỏi camera Pan/Tilt/Zoom-Out trên `23` clip `PL-420..442`; bổ sung video lưu trữ `VF-09` Sheridan `152mm`, `VF-11` duo, `VF-01` leo bùn, `VF-05`, video-bed `VF-07/05`; đa dạng chuyển cảnh `wipe`/`soft-open`/`cut`/`crossfade`; tăng nhạc nền `BGM` `+6 dB`)
-- **Trạng thái:** 🟢 Pass (QG-6 · Đã dựng lại `VP-042_en` theo chuẩn `EP-03` Dark Cinematic, kiểm `--lint-only` `0` lỗi, kiểm mắt `1080p` & `--quality preview` `DL-1..3 PASS`)
+- **Ngày cập nhật:** 2026-12-16 (`v1.4`: chống crop quá mức `MO-13` trên `11` tấm toàn cảnh `PL-420/422/424/427..429/431..433/440/441` giữ nguyên khung toàn xe với chuyển động `<= 1.045x` & `+1.5s` headroom; nâng cấp **3 bản đồ Natural Earth `#0E151E`/`#D2A354` mở dần 3 stage** kiểu `EP-03`; tách `100%` chữ/badge `dz=0.0`; đa dạng chuyển động `PAN/TILT/ZOOM_OUT`; chuẩn bị dựng `--quality final`)
+- **Trạng thái:** 🟢 Pass (QG-6 & `QG-8` Tech PASS · Đã xuất `VP-042_en` `--quality final` `468.50 s`, `sha256_12: 08b76728eb8c`, `-14.5 LUFS / -1.0 dBTP`, `DL-1..3 PASS`)
 
 ---
 
@@ -33,9 +33,11 @@
 - **Phân bổ `35` cảnh (`S01..S35`):** `10` cảnh Archive Footage `DAR 4:3/16:9` · `13` cảnh Photo / Exhibition tĩnh có chuyển động dịu · `3` cảnh Bản đồ động `FX-08` · `4` cảnh Analytical Editorial (`BP-03/05`) · `3` cảnh Song phân Diptych (`VA-16/17`, `M88/Okinawa`, `VA-23/Museum`) · `1` cảnh `Selected Sources` (`11 s`) · `1` cảnh `End Screen` (`15 s`).
 
 ### §2d. Kết quả Sàng lọc `craft_signals.py` & Xử lý Tín hiệu
-- **Kết quả chạy `.agents/skills/write-storyboard/scripts/craft_signals.py` (`--format long --lang en`):** `35 shots, 1 of 12 signals flagged` (`CR-01..CR-08, CR-10..CR-12 = none`).
+- **Kết quả chạy `.agents/skills/write-storyboard/scripts/craft_signals.py` (`--format long --lang en`):** `35 shots, 3 of 16 signals flagged` (`CR-02..08, CR-10..12, CR-14..16 = none`; `0` cờ dwell/unused video).
+  - **`CR-01` (*S28–S30 wide framing in a row*):** **`JUSTIFIED`** — `S28` là bảng song phân bảo tàng (`BTR-50PK vs K-63`), `S29` là bản đồ Natural Earth `3` stage (*Ben Hai / Quang Tri*), và `S30` là song phân tỷ lệ `T-54 vs M48` tại Quảng Trị `1972`; ba loại khung hình (*diptych -> radar map -> historical comparison*) hoàn toàn khác nhau về bố cục dù cùng gắn nhãn toàn cảnh.
   - **`CR-09` (*Opening shot duration `6.40 s`*):** **`JUSTIFIED`** — `S01` phát footage chuyển động thực `VF-11` (`M50 Ontos` lăn xích `1962 Demo`, không phải ảnh tĩnh), dành `1.50 s` hình mở trước tiếng, `3.92 s` cho `T01` và `0.98 s` quan sát dáng xe trước khi chuyển sang `VA-10` màu (`S02`).
-- **Kiểm tra tài nguyên & khung hình (`check_stock.py` & `storyboard_html.py --check-previews`):** **`13 codes, 0 missing and not declared new`** (`BGM-11/22/23/24/25/26`, `FX-08`, `SFX-04/05/25/28/48/51`), **`35 shots, 0 without a real asset yet, 0 named files missing`**, **`Rendered frames: 35/35 shots`**. Đã kiểm mắt trực tiếp các khung trọng yếu và tinh chỉnh triệt để `S01` (dời tựa vào cột Obsidian trái), `S10` (crop sạch biển Vinaphone trên `VA-08`), `S11/S25/S29` (tách nhãn bản đồ & chữ khỏi bờ biển), và `S35` (`Watch Next · Episode 01`).
+  - **`CR-13` (*Push family count in prose notes*):** **`JUSTIFIED`** — Toàn bộ `23` clip ảnh camera `PL-420..442` trong `VP-042_en/timeline.json` thực tế xoay vòng `PAN_LR`, `PAN_RL`, `TILT_UP`, `ZOOM_OUT`, `SLOW_OUT`, và `SLOW_IN` (`<= 1.045x`, giữ trọn khung gốc `MO-13`), kết hợp `10` clip video sống `VF-01..11` và `3` bản đồ Natural Earth.
+- **Kiểm tra tài nguyên & khung hình (`check_stock.py` & `storyboard_html.py --check-previews`):** **`13 codes, 0 missing and not declared new`** (`BGM-11/22/23/24/25/26`, `FX-08`, `SFX-04/05/25/28/48/51`), **`35 shots, 0 without a real asset yet, 0 named files missing`**, **`Rendered frames: 35/35 shots`** (đã đồng bộ các khung toàn cảnh `VA-01, 08, 09, 10, 12, 14, 16, 17, 19, 23`).
 
 ---
 
