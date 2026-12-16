@@ -7,7 +7,7 @@
 
 ---
 
-**Bản duyệt Long EN hiện tại:** v2.41, 13:03,5. [Bằng chứng và trạng thái kiểm](owner-review/qg7-audio-revision/README.md#bản-duyệt-v241--2026-12-14). Chưa phát hành.
+**Bản QC Long EN hiện tại** `pilot01-long-qc.mp4` tái dựng, 13:03,5, SHA-256 `96a77518f0d8778bc48c43902ecdc52814f6792b7bccb55efa116171596dad2d`. Đã kiểm kỹ thuật ở [Final QC](long/en/08_FINAL_QC.md). Chờ phản biện và nghiệm thu đúng bản trước khi phát hành. [Hồ sơ v2.41 lịch sử](owner-review/qg7-audio-revision/README.md#bản-duyệt-v241--2026-12-14).
 
 ## 1. Danh mục Liên kết Xuất bản Công khai (Public URLs)
 

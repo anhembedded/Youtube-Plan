@@ -77,6 +77,8 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 
 ## Resume
 
+- **2026-12-16 · Hoàn thiện gói đăng Long.** [Publish Pack v1.1](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/publish/Publish-Pack.md) đối chiếu mẫu AMN-13, có copy Studio, A/B/C, Notebook đã xác minh và kế hoạch End Screen. Tiếp tục khóa SRT, rà nguồn âm và hai cue trên đúng MP4, phản biện và nghiệm thu trước khi đăng.
+
 - **2026-12-16 · Khôi phục bản Long để kiểm.** MP4 cục bộ `pilot01-long-qc.mp4`, SHA-256 `96a77518f0d8778bc48c43902ecdc52814f6792b7bccb55efa116171596dad2d`. Giải mã đủ 23.505 frame, bảy chương khớp v2.41, đã soi các điểm sửa. Mở [gói đăng Long](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/publish/Publish-Pack.md) để lấy đường dẫn. Tiếp theo khóa phụ đề, kiểm lại nguồn âm và hai cue trên bản tái dựng, thêm URL Notebook công khai và nghiệm thu. Chưa tải lên Studio.
 
 - **2026-12-16 · Thiết kế lại format Short.** [PRO-024](../../../proposal/PRO-024.md) đã có audit, ba prototype, kịch bản thử A và kế hoạch voice/animatic/A2–B1. Chờ Owner duyệt phạm vi và chọn prototype trước khi cập nhật rule upstream, mở lại Short 03–05 và chạy kiểm chứng. Bản Short v1.1 dùng làm đối chứng.

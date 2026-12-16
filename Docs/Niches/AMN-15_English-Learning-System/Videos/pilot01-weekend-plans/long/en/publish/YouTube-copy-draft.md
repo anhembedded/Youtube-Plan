@@ -1,25 +1,24 @@
-# Bản nháp nội dung đăng YouTube · Pilot 01
+# Copy YouTube · Pilot 01 Long EN
 
-> [Quy tắc biên tập AMN-15](../../../../../rules/01_EDITORIAL_RULES.md) · Khi duyệt copy, đặt tình huống Gemma bị đổi kế hoạch và phản ứng của cô ở phần mở. Giữ Notebook và mục học ở phần hướng dẫn xem.
+[Bản đầy đủ và checklist](Publish-Pack.md) · Bản copy này dùng cùng title, mô tả, tags và bình luận ghim với Publish Pack v1.1.
 
-Mốc chapter lấy từ [bản duyệt v2.41 dài 13:03,5](../../../owner-review/qg7-audio-revision/v241-review-evidence.json) và [lời hứa đã khóa](../../../01_EDITORIAL_DIRECTION.md). Bảy chương đủ tối thiểu 10 giây theo [hướng dẫn YouTube](https://support.google.com/youtube/answer/9884579). Đây là bản nháp để chuẩn bị, chờ bản phát hành và các cổng duyệt. Chương cần đo lại nếu sửa thời lượng.
-
-## Tiêu đề
+## Titles
 
 1. When Weekend Plans Fall Through | English in Context
 2. Can We Take a Rain Check? | Everyday English Story
 3. Five English Phrases for When Plans Change
 
-## Mô tả
+## Description · YouTube
 
 ```text
 Gemma’s Friday night is all planned out. Then Cap asks for a rain check. So what do you do with a Friday night that just opened up?
 
 Follow Gemma and Cap, pick up five expressions from their conversations, and try a reply of your own.
 
-Start with the comic, practice with The Corner Notebook, and replay the story without speech bubbles to focus on listening.
+Download your free Corner Notebook (PDF):
+https://raw.githubusercontent.com/anhembedded/Corner-Stories-English/main/notebooks/ep01-weekend-plans/en/corner-notebook.pdf
 
-Download your free Corner Notebook (PDF): https://raw.githubusercontent.com/anhembedded/Corner-Stories-English/main/notebooks/ep01-weekend-plans/en/corner-notebook.pdf
+Start with the comic, practice with the Notebook, then replay the story without speech bubbles to focus on listening.
 
 00:00 Comic Experience
 3:46 The Corner Notebook
@@ -29,24 +28,29 @@ Download your free Corner Notebook (PDF): https://raw.githubusercontent.com/anhe
 12:01 Your Takeaways
 12:39 Gemma’s Signature Outro
 
-This is an original fictional story. The illustrations were created with AI assistance.
-Narration: AI voice.
+Usage reference for “take a rain check”:
+https://dictionary.cambridge.org/dictionary/english/take-a-rain-check-on
 
-#LearnEnglish #EnglishListening #EverydayEnglish
+The Corner Stories is an original comic sitcom with messy plans, sharp comebacks, and the English people actually use.
+
+Image: AI-assisted illustrations.
+Script: An original fictional episode by The Corner Stories.
+Narration: AI-generated voices.
+
+#TheCornerStories #LearnEnglish #EnglishListening
 ```
 
-## Bình luận ghim
+## Tags
 
 ```text
-Download your free Corner Notebook: https://raw.githubusercontent.com/anhembedded/Corner-Stories-English/main/notebooks/ep01-weekend-plans/en/corner-notebook.pdf
-
-A friend texts, “Something came up. Can we take a rain check?” What would you reply? Try one natural sentence in English.
-
-For the meanings and usage of the expressions in this episode, see Cambridge Dictionary: https://dictionary.cambridge.org/
+The Corner Stories, weekend plans, rain check, take a rain check, everyday English, English through stories, English listening practice, English conversation, conversational English, English comic, A2 English, B1 English, English in context, learn English with stories
 ```
 
-## Chuẩn bị tiếp
+## Pinned comment
 
-- Ảnh bìa ưu tiên giữ đối lập Gemma đang chuẩn bị ra ngoài và Cap mắc lỗi ở laptop. Các phương án còn lại tập trung vào Cap gọi xin dời hẹn và phản ứng của Gemma. [Ba ảnh JPEG và lựa chọn mặc định](Publish-Pack.md).
-- Outro dẫn tới Notebook trong bình luận ghim. URL trong phần mô tả và bình luận ghim đã trả HTTP 200 qua lượt kiểm không đăng nhập.
-- Ý định nội dung theo hồ sơ là học tiếng Anh giao tiếp cho A2–B1, nhãn Not made for kids. Việc tải và đặt chế độ hiển thị thực hiện sau khi có bản đã duyệt.
+```text
+Download your free Corner Notebook:
+https://raw.githubusercontent.com/anhembedded/Corner-Stories-English/main/notebooks/ep01-weekend-plans/en/corner-notebook.pdf
+
+A friend texts, “Something came up. Can we take a rain check?” What would you reply? Try one natural sentence in English.
+```
