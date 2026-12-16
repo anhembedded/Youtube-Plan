@@ -11,7 +11,7 @@
 2. **Đạo diễn cut quyết định số lượng artwork:** Kết hợp `HERO_PLATE` (cảnh thiết lập/hook), `ACTING_SHEET` (đổi biểu cảm/tay trên cùng góc máy cho nhịp hài *deadpan* hoặc thử sai), và `COMIC_PAGE` (`1→2→3` panel, `Split-Screen`, `Inset` nguyên nhân–hệ quả) tùy diễn tiến kịch bản; không tái sử dụng cẩu thả hay cắt góc mờ làm vỡ pixel.
 3. Mỗi nhịp hình gắn chặt với hành động, phản ứng, điểm nhìn (`hold` ở câu đinh hoặc cắt nhanh khi cao trào); đổi không gian (`ENV`) đi qua `J/L-cut` âm thanh và điểm neo thị giác.
 4. Tranh sơn dầu tài liệu, màu trầm, người lớn; không dấu hiệu thiếu nhi, không mặt người thật rõ, không chữ/logo trong hình, bạo lực chỉ kể không tả đồ họa (`D-226`).
-5. Hình AI vẽ tái hiện: chú thích `"Minh họa do AI vẽ"` trên màn hình, chọn `Altered content = Yes` khi đăng, Owner xác nhận điều khoản công cụ trước khi đăng công khai.
+5. Hình AI vẽ tái hiện: **cấm chữ overlay `"Minh họa do AI vẽ"` / `"AI illustration"` (mọi biến thể) trên khung hình** ở mọi bản dài, Shorts, test và final. Quy trình dựng **mặc định tắt overlay này** (`ai_caption_overlay = false` hoặc tham số tương đương trong vidkit/công cụ dựng), không bật lại trừ khi Owner yêu cầu rõ; QC trích khung đầu/giữa/cuối xác nhận không còn overlay trước khi giao. Khai AI trong **mô tả video + màn cuối (credits, §8)**, chọn `Altered content = Yes` khi đăng, Owner xác nhận điều khoản công cụ trước khi đăng công khai.
 
 ## 2. Kịch bản (`Pass A → Pass B → Pass C` theo Tầng 5)
 1. **Narrator Personality Pass (`rules/01` §1):** Người kể là một người bạn có cá tính, quan điểm và khiếu hài hước — chủ động bình luận tình huống, *deadpan*, châm biếm nhẹ và liên tưởng bất ngờ; tham khảo tinh thần trò chuyện của *Vui Vẻ* và *Văn Vở*, tự phát triển bản sắc riêng, không sao chép. Dữ kiện nguồn tách khỏi lời bình hiện đại (`[F/I/H/U]`).
@@ -67,3 +67,11 @@ Phân tách rạch ròi ba lớp kiểm tra (chi tiết tại [`rules/01 §3`](.
 
 ## 9. Menu chọn kiểu video
 Mỗi video chọn kiểu kể (lời dẫn trọn, lời dẫn + thoại nhân vật hư cấu, lời dẫn + thoại người thật), định dạng, giọng, hình, phụ đề và nhạc theo [Style-Menu](Style-Menu.md), rồi ghi lựa chọn vào `Pilot-Brief.md` của video trước khi tạo giọng và hình.
+
+
+## Git — branch riêng và pull request (chủ kênh chốt 2026-12-16)
+
+- **Tuyệt đối không push thẳng vào `main`**, áp dụng cả fork `VoTaTuan/Youtube-Plan` và repo gốc `anhembedded/Youtube-Plan`.
+- Mọi thay đổi: kéo/đọc `main` mới nhất trước, tạo **branch riêng** cho việc đó, sửa đúng chỗ trên branch, mở **pull request** vào `main`.
+- **Chủ kênh tự merge** khi duyệt; Muse không tự merge, không Discard, không force-push, không ghi đè cả tệp từ bản cũ.
+- Báo cáo mỗi lần gồm tên branch và link pull request; đọc lại remote xác minh branch/PR và `main` chưa đổi trước khi chủ kênh merge.
