@@ -62,7 +62,7 @@ Thông số dưới đây là chỉ dẫn cho vòng dựng Vidkit theo [catalogu
 | :--- | :--- | :--- |
 | S01 | comic-motion với motion_kind breath, amplitude_ratio 0,008, period_seconds 3,6. Hạt bụi thưa quanh vùng sáng. | Ánh mắt đi từ vàng sang cửa. Giữ mẫu bụi ngoài vùng chữ. |
 | S04–S05 | effect với light-sweep và glow, strength 0,24, nhóm giới hạn ở khe. Thử impact_frame vàng đồng ở cuối T08 trong 0,13 s, opacity 0,18. Thu dải sáng ở S05 lúc đá khép. | Vệt sáng tắt theo cửa, tuyệt đối giữ mặt đọc rõ. |
-| S08 | comic-fx, kind deadpan_hold, min_silence_seconds từ 0,80 s ở bản dựng kế tiếp theo CH-8 §5. Bản đang duyệt giữ 0,70 s. | Máy đứng, nhạc và hạt dừng để xem nét mặt. |
+| S08 | comic-fx, kind deadpan_hold, min_silence_seconds 0,70. | Máy đứng, nhạc và hạt dừng để xem nét mặt. |
 | S09 | Bản so sánh có thể thử comic-manpu kind sweat, pulse_hz 0, nhỏ và màu xám. | Chỉ giữ khi giúp đọc bối rối. Kết thúc trước S10. |
 | S10–S11 | effect vignette nhẹ phía trong hang. Tại S11 dùng comic-panel inset hoặc polygon, giữ VA-10 bên dưới và cho ô ngựa chen lên góc trên phải trong 0,24 s. | Nhìn ra nơi phát tiếng vó nhanh. Vùng nghiêm giữ tông sơn dầu và âm thật. |
 | S12 | effect vignette, strength 0,14. | Tay và mắt còn rõ. CTA trông như chữ trên cảnh, sau khi lời dứt. |
@@ -71,19 +71,13 @@ Thông số dưới đây là chỉ dẫn cho vòng dựng Vidkit theo [catalogu
 
 | Mục | Tài liệu hoặc nguyên liệu | Trạng thái và điểm cần kiểm |
 | :--- | :--- | :--- |
-| Diễn xuất, phục trang, thiết kế cửa | [Bộ ảnh và prompt](Image-Prompts-Trailer-Motion-Comic.md) | Đối chiếu VA-07–VA-10 ở cỡ điện thoại, cùng góc, khe ở trái, trang phục và hướng sáng |
-| Thời lượng và âm | [06b](06b_AUDIO_DESIGN.md) | WAV đã đo. Canh karaoke và kiểm đúng độ dài trên bản dựng. |
+| Diễn xuất, phục trang, thiết kế cửa & Visual QA | [Bộ ảnh và prompt](Image-Prompts-Trailer-Motion-Comic.md) | Đối chiếu VA-07–VA-10 ở cỡ điện thoại, cùng góc, khe ở trái, trang phục và hướng sáng; chấm đủ [`10` tiêu chí Visual QA](../../../../Channel/Visual-Storytelling-Direction.md#6-kiểm-duyệt-ảnh-ai-sau-khi-gen-10-tiêu-chí-visual-qa--kế-thừa-amn-15-zup-01-4) (mép áo `VA-04`, nét `VA-01..12` ở `1080×1920`). |
+| Thời lượng và âm | [06b](06b_AUDIO_DESIGN.md) | 14/22 WAV `Trọng Nhân` đã đo (`39,92 s`). Canh karaoke và kiểm đúng độ dài trên bản dựng. |
 | FX lúc dựng | S01, S04–S05, S08–S12 | Bản duyệt có 12 khung, lời, khoảng giữ, viền trang, ô chen và các lần reset. Các lớp Vidkit ở §2c cần chạy kiểm riêng trước chốt bản dựng. |
 | CTA và nguồn | S12 và mô tả | CTA thử, chờ bản dài đã duyệt, tên/URL kênh, related video và nhận diện được chốt. Ghi nguồn truyện và công cụ tạo ảnh trong mô tả. |
-| Duyệt | QG-6, QG-7, HG-2 | Chờ Owner duyệt storyboard. Kiểm độc lập và nghiệm thu sản xuất còn mở. |
+| Duyệt & QC bản dựng | QG-6, QG-7, HG-2, HG-3 | Chờ Owner duyệt storyboard; kiểm đủ quy trình [`CH-8 §7`](../../../../Channel/Visual-Storytelling-Direction.md#7-quy-trình-qc-chuyển-động-animatic--bản-dựng-cuối-kế-thừa-amn-15-animatic-qc--08_final_qc) (`video-check`, `--lint-only`, `2–3 fps`, `video-sound`, `-14.0 LUFS / ≤ -1.0 dBTP`, `SHA-256`, điện thoại `1×`). |
 
 **CR-01 · JUSTIFIED.** Chuỗi S06–S10 dành cỡ cận cho túi, tay, mặt và thay đổi vai trò của từng ô. Reset S08 là cú hụt, reset S10 cắt toàn bộ chữ nghĩa hài trước khi nghe vó.
-
-### 3a. Kiểm theo CH-8 sau vòng duyệt
-
-- Chạy [Visual QA 10 tiêu chí](../../../../Channel/Visual-Storytelling-Direction.md#6-kiểm-duyệt-ảnh-ai-sau-khi-gen-10-tiêu-chí-visual-qa--kế-thừa-amn-15-zup-01-4) trên ảnh sản xuất, ưu tiên diễn xuất, nhất quán trục và độ nét khi cắt ô. Bộ 12 ảnh và MP4 hiện là bằng chứng duyệt bố cục.
-- Bản chạy thử giữ 0,70 s ở S08. Khi khóa timeline theo [CH-8 §5](../../../../Channel/Visual-Storytelling-Direction.md), canh lại nhịp giữ từ 0,80 s và đo lại thời lượng trước khi dựng. Kiểm phần mắt, tay, phụ đề và điểm nhìn quanh các lần mở ô.
-- Trước bản cuối, chạy [QC chuyển động và bản dựng](../../../../Channel/Visual-Storytelling-Direction.md#7-quy-trình-qc-chuyển-động-animatic--bản-dựng-cuối-kế-thừa-amn-15-animatic-qc--08_final_qc) với lint Vidkit, khung trích 2–3 fps, video-sound, −14 LUFS / ≤ −1 dBTP, SHA-256 và lượt xem 1× trên điện thoại. Các bước sản xuất này còn mở.
 
 ## 4. Tiêu chí QG-6 cần đối chiếu
 
@@ -91,7 +85,8 @@ Thông số dưới đây là chỉ dẫn cho vòng dựng Vidkit theo [catalogu
 
 | Phần kiểm | Bằng chứng đang có | Việc cần chốt |
 | :--- | :--- | :--- |
-| Hình, cắt, bố cục và nguồn | Mạch 12 shot và bảng VA | Đọc mặt, động tác và đường ghép qua S01, S04, S08, S10 và S12 trên điện thoại. |
-| Lời, nhạc, âm không gian, SFX | WAV từng ID và 06b | Kiểm ngắt im S08, vào vó ở S10 và tiếng nói trên loa nhỏ. |
+| Hình, cắt, bố cục và nguồn | Mạch 12 shot và bảng VA (`VA-01..VA-12`) | Chấm `10` tiêu chí Visual QA: đọc mặt, động tác, mép áo `VA-04`, đường ghép qua S01, S04, S08, S10 và S12 trên `1080×1920`. |
+| Lời, nhạc, âm không gian, SFX | WAV từng ID (`Trọng Nhân`) và `06b` | Kiểm ngắt im `S08`, vào vó `L-cut` ở `S10` và tiếng nói trên loa nhỏ. |
 | Phụ đề, nhận diện, dùng khi tắt tiếng | Chữ tách theo hai vai, vùng an toàn trong bảng | Soát karaoke từng từ, chữ dấu, cỡ chữ, watermark và vùng UI. |
-| Tính hấp dẫn và hành động cuối | Hồi đáp động tác hai lần mở cửa, CTA sau cliffhanger | Owner duyệt diễn xuất, nhịp giải trí và điểm dừng. |
+| Chuyển động & QC bản dựng (`CH-8 §7`) | Bản nháp `ali-baba-comic-pages-44s.mp4` (`540×960`, `30 fps`) | Trên bản đích `VP-046_vi`: `video-check`, `--lint-only`, contact sheet `2–3 fps`, `video-sound`, `-14.0 LUFS / ≤ -1.0 dBTP`, `SHA-256` và `1×` điện thoại. |
+| Tính hấp dẫn và hành động cuối | Hồi đáp động tác hai lần mở cửa, CTA sau cliffhanger | Owner duyệt diễn xuất, nhịp giải trí và điểm dừng (`QG-6 → QG-7 → 🔴 HG-2`). |
