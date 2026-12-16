@@ -72,7 +72,7 @@
 | Hạng mục, mã Shot | Trạng thái | Chứng cứ, quyền và đường dẫn/spec | Phương án dự phòng hoặc trạng thái hình xem trước | Phụ trách, khi nào dùng dự phòng và minh chứng cần có |
 | :--- | :---: | :--- | :--- | :--- |
 | `2` tờ `2×4` + `1` `ACTING_SHEET` `2×2` (`VA-01..VA-20`) | Chờ Owner tạo | Spec đầy đủ tại [`Image-Prompts-Trailer-Motion-Comic.md`](Image-Prompts-Trailer-Motion-Comic.md); phân loại `[T8-ILLUSTRATIVE-RECONSTRUCTION]` (`D-226`) | Hiện dùng `18` khung `[Preview: Placeholder]` tại `short/vi/preview/S01..S18_preview.jpg` hiển thị rõ `Inset`, `Split`, `ACTING_SHEET` và safe zone `9:16` | **Owner** tạo `3` tờ ảnh & đặt vào `short/vi/sheets/`; không xuất bản nếu chưa thay khung thật |
-| Voiceover `T01..T22` (`05b_VOICE_PRODUCTION.md`) | Chưa khóa | Chờ Owner chọn giọng (`Trọng Nhân` vs `Tung Anh`) và khung `K1` vs `K2` trước khi chạy `ElevenLabs TTS` | Mốc thời lượng `~81 s` tạm tính theo tốc độ `194 tiếng/phút` | **Owner** chốt giọng -> chạy `22` câu ngắn -> đo thời lượng thật để khóa timeline `VP-046_vi` |
+| Voiceover `T01..T22` (`05b_VOICE_PRODUCTION.md`) | Đã khóa giọng (`Owner 2026-12-16`) | **`Trọng Nhân - Warm & Deep Storyteller`** (`suTVCcP9E3x5q1uX2iMu`, `K1`, `eleven_v4`) · sẵn sàng gen `22` câu ngắn vào `short/vi/voice/` | Mốc thời lượng `~81 s` tạm tính theo tốc độ `194 tiếng/phút` của Trọng Nhân | Chạy `22` câu ngắn -> đo thời lượng thật để khóa timeline `VP-046_vi` |
 | Kho âm thanh `BGM-23`, `BGM-09`, `SFX-04/12/25/35/41/42/48` | Có sẵn | `100%` có tệp gốc tại `Docs/Resources/Audio/{BGM,SFX}/`, xác minh qua `check_stock.py` | Không cần dự phòng âm thanh ngoài | Dùng trực tiếp trong `VP-046_vi` |
 
 ### 3.2. Kiểm tra Đoạn Xem thử Chuyển động 60–90s (`Procedure 6`)
