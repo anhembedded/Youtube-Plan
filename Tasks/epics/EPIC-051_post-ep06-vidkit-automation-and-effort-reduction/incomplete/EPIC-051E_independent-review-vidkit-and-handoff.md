@@ -27,7 +27,7 @@ Mọi thay đổi trong `tools/vidkit/` và công cụ kiểm tra phải đượ
 | Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
 | `.agents/rules/vidkit-code-rules.md` | Full file | Authoritative | HEAD |
-| [EPIC-051A](EPIC-051A_design-vidkit-bp08-draftfps-safezone.md) | Design spec & `CR-1..CR-2` | Authoritative | After `EPIC-051A` |
+| [EPIC-051A](../completed/EPIC-051A_design-vidkit-bp08-draftfps-safezone.md) | Design spec & `CR-1..CR-2` | Authoritative | After `EPIC-051A` |
 | [EPIC-051D](../completed/EPIC-051D_streamline-handoff-prepublish-and-video-close.md) | `§3` Acceptance criteria `1–2` | Authoritative | `2026-12-16` |
 
 ### 1.4 Scope

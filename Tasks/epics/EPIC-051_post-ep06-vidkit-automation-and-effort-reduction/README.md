@@ -1,6 +1,6 @@
 # EPIC-051 — Tự động hóa Kiểm định Hậu kiểm `EP-06` (`BP-08`, `--draft-fps 1`, `safezone`) và Giảm Thao tác Chủ kênh
 
-- **Status:** 🟡 In progress (`1/5`: `EPIC-051D` xong; `EPIC-051A` đang chờ rà soát độc lập vòng 2)
+- **Status:** 🟡 In progress (`2/5`: `EPIC-051A`, `EPIC-051D` xong; `B`, `C` `Ready`)
 - **Origin:** Chỉ đạo của Owner sau nghiệm thu `EP-06` ngày `2026-12-16` (*"còn lại thì pull, sau đó lập epic cho tui, sau đó push và merge"*) và [D-234](../../../Docs/Decisions/D-234_thumbnail-cover-ai-prompt-standards-and-ep06-system-epic.md)
 - **North star:** [D-234](../../../Docs/Decisions/D-234_thumbnail-cover-ai-prompt-standards-and-ep06-system-epic.md), [D-233](../../../Docs/Decisions/D-233_audience-first-packaging-system-standard.md) và [Clarify](../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md) (`O2, O3, AC3, AC5, C3, C5`)
 - **Phases:** `Charter: skipped — phạm vi đã khóa tại D-234 và Clarify (O2, O3, C3) · Discover: skipped — chứng cứ lấy trực tiếp từ lỗi và quyết định thực tế của EP-06 (VD-01..VD-15) · De-risk: skipped — khóa thiết kế vidkit riêng tại EPIC-051A trước khi lập trình · Tracking: TRACKING.md`
@@ -25,10 +25,10 @@
 ## 3. Child tasks, ordered by risk
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
-| [EPIC-051A](incomplete/EPIC-051A_design-vidkit-bp08-draftfps-safezone.md) | Thiết kế kiến trúc cho `vidkit` lint `BP-08`, `--draft-fps 1` (`1080p`) và lưới `safezone` (`Design` · Reasoning: `High`) | None | 🟡 | 🔵 Planned (`Ready`) |
+| [EPIC-051A](completed/EPIC-051A_design-vidkit-bp08-draftfps-safezone.md) | Thiết kế kiến trúc cho `vidkit` lint `BP-08`, `--draft-fps 1` (`1080p`) và lưới `safezone` (`Design` · Reasoning: `High`) | None | 🟡 | ✅ Done (2026-12-16) |
 | [EPIC-051D](completed/EPIC-051D_streamline-handoff-prepublish-and-video-close.md) | Tinh gọn cập nhật hồ sơ hậu `HG-2`, thêm kiểm phân giải bìa `PP-18` & quy trình 1 bước đóng tập (`Execution` · Reasoning: `Low`) | None | 🟢 | ✅ Done (2026-12-16) |
-| [EPIC-051B](incomplete/EPIC-051B_implement-vidkit-bp08-lint-rules.md) | Cài đặt các rule lint `BP-08` trong `tools/vidkit/` kèm unit test (`Execution` · Reasoning: `Medium`) | `EPIC-051A` | 🟡 | 🔵 Planned (`Draft`) |
-| [EPIC-051C](incomplete/EPIC-051C_implement-draft-fps-1-and-safezone-overlay.md) | Cài đặt cờ `--draft-fps 1` (`1080p`) và chế độ lưới kiểm `safezone` trong `tools/vidkit/` (`Execution` · Reasoning: `Medium`) | `EPIC-051A` | 🟡 | 🔵 Planned (`Draft`) |
+| [EPIC-051B](incomplete/EPIC-051B_implement-vidkit-bp08-lint-rules.md) | Cài đặt các rule lint `BP-08` trong `tools/vidkit/` kèm unit test (`Execution` · Reasoning: `Medium`) | `EPIC-051A` | 🟡 | 🔵 Planned (`Ready`) |
+| [EPIC-051C](incomplete/EPIC-051C_implement-draft-fps-1-and-safezone-overlay.md) | Cài đặt cờ `--draft-fps 1` (`1080p`) và chế độ lưới kiểm `safezone` trong `tools/vidkit/` (`Execution` · Reasoning: `Medium`) | `EPIC-051A` | 🟡 | 🔵 Planned (`Ready`) |
 | [EPIC-051E](incomplete/EPIC-051E_independent-review-vidkit-and-handoff.md) | Rà soát độc lập code `tools/vidkit/`, `prepublish.py` và chạy thử hồi quy (`Review` · Reasoning: `High`) | `EPIC-051B`, `EPIC-051C`, `EPIC-051D` | 🟢 | 🔵 Planned (`Draft`) |
 
 **Quy tắc rà soát (Owner, 2026-12-16):** *mỗi* task con có một rà soát độc lập riêng (tác nhân ngữ cảnh mới, không đọc lập luận của người viết) trước khi đóng; `EPIC-051E` là rà soát tổng thể cuối cùng của cả epic, không thay cho rà soát từng task.

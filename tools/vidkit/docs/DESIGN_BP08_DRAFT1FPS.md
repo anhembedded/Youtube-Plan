@@ -1,14 +1,14 @@
 # vidkit — Thiết kế lint `BP-08`, cờ `--draft-fps` và lớp vùng an toàn gỡ lỗi
 
-**Trạng thái:** v0.2 (2026-12-16, sửa theo rà soát độc lập vòng 1, nhật ký ở §10; [EPIC-051A](../../../Tasks/epics/EPIC-051_post-ep06-vidkit-automation-and-effort-reduction/incomplete/EPIC-051A_design-vidkit-bp08-draftfps-safezone.md)); chưa qua rà soát độc lập (D-070). **Thuật ngữ:** [Vocabulary §4](../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit). **Kiến trúc:** [SAD](SAD.md) §4. **Quy tắc mã:** [vidkit-code-rules](../../../.agents/rules/vidkit-code-rules.md). **Hợp đồng chung:** [CONTRACTS](CONTRACTS.md). **Nguồn yêu cầu:** [D-234](../../../Docs/Decisions/D-234_thumbnail-cover-ai-prompt-standards-and-ep06-system-epic.md), chuẩn `BP-08` ở [Best-Practice-Visuals](../../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Channel/Best-Practice-Visuals/README.md).
+**Trạng thái:** v0.3 (2026-12-16, sửa theo rà soát độc lập vòng 1 và vòng 2, nhật ký ở §10; [EPIC-051A](../../../Tasks/epics/EPIC-051_post-ep06-vidkit-automation-and-effort-reduction/completed/EPIC-051A_design-vidkit-bp08-draftfps-safezone.md)); đã qua hai vòng rà soát độc lập (D-070), vòng 2 *PASS WITH FIXES* đã sửa ở v0.3. **Thuật ngữ:** [Vocabulary §4](../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit). **Kiến trúc:** [SAD](SAD.md) §4. **Quy tắc mã:** [vidkit-code-rules](../../../.agents/rules/vidkit-code-rules.md). **Hợp đồng chung:** [CONTRACTS](CONTRACTS.md). **Nguồn yêu cầu:** [D-234](../../../Docs/Decisions/D-234_thumbnail-cover-ai-prompt-standards-and-ep06-system-epic.md), chuẩn `BP-08` ở [Best-Practice-Visuals](../../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Channel/Best-Practice-Visuals/README.md).
 
 ## At a glance
 - **Vấn đề:** ba lỗi lặp lại của `EP-06` chỉ nằm trong chữ của `BP-08`: (1) một ảnh gốc `VA-nn` bị giữ quá lâu hoặc bị cắt hai lần, chữ dính ảnh chạy camera, chuyển động lặp một kiểu; (2) kiểm khung `1080p` phải chọn giữa `480p @ 10 fps` mờ và `1080p @ 30 fps` mất 15 đến 30 phút; (3) không có lớp vẽ vùng an toàn để soi mép chữ trên bản nháp.
 - **Chọn:** `OPT-A` = một cổng mới `TimelineRule` ở `qa` chạy trên dữ liệu `timeline.json` đã giải, nối vào `video-build` ngay sau khi dựng cảnh, dùng **kết quả `analyse` đã có** (không gọi `analyse` lần hai); mọi luật mới mặc định ở mức `warning`; cờ `--draft-fps N` đổi `RenderProfile`; lớp vùng an toàn vẽ bằng bộ lọc `drawbox` của ffmpeg khi mã hóa, bật bằng `--safe-zone`. **`bed_below_db` và `bed_default_db` không đổi** (§3.3).
-- **Giao cho:** [EPIC-051B](../../../Tasks/epics/EPIC-051_post-ep06-vidkit-automation-and-effort-reduction/incomplete/EPIC-051B_implement-vidkit-bp08-lint-rules.md) (`VK-178`), [EPIC-051C](../../../Tasks/epics/EPIC-051_post-ep06-vidkit-automation-and-effort-reduction/incomplete/EPIC-051C_implement-draft-fps-1-and-safezone-overlay.md) (`VK-179`, `VK-180`).
+- **Giao cho:** [EPIC-051B](../../../Tasks/epics/EPIC-051_post-ep06-vidkit-automation-and-effort-reduction/incomplete/EPIC-051B_implement-vidkit-bp08-lint-rules.md) (`VK-178`), [EPIC-051C](../../../Tasks/epics/EPIC-051_post-ep06-vidkit-automation-and-effort-reduction/incomplete/EPIC-051C_implement-draft-fps-1-and-safezone-overlay.md) (`VK-179`, `VK-182`). **Mã yêu cầu:** `VK-180` và `VK-181` đã được [EPIC-050C](../../../Tasks/epics/EPIC-050_video-process-fewer-approvals/completed/EPIC-050C_output-file-lock-check.md) và [EPIC-050B](../../../Tasks/epics/EPIC-050_video-process-fewer-approvals/completed/EPIC-050B_voice-leading-artifact-trim.md) giữ (đã `Done` nhưng `SPEC.md` và mã trên `main` chưa có hàng/lớp tương ứng; việc đó để Owner xử lý, không thuộc epic này), nên vùng an toàn dùng `VK-182`.
 - **Không làm:** thấy chữ đã nướng vào tệp `.mp4` camera dựng sẵn (`PL-407..411`: `vidkit` không đọc điểm ảnh của tấm có sẵn); đổi hợp đồng `timeline.json` hay `pack.json` đã khóa (chỉ thêm khóa tùy chọn, mặc định tắt); dựng lại tập đã phát hành.
 - **Giới hạn đã biết:** quy tắc chỉ thấy cái `timeline.json`, sổ tài sản và gói ngách khai. Hai video `EP-06` dựng camera trong tấm `PL-*` có sẵn, nên các quy tắc camera (`LINT-DOUBLE-CROP`, `LINT-CAMERA-MIX`) chưa bắt được gì ở chúng (xem §6, bảng phủ).
-- **Xong khi:** mỗi `VK-178..VK-180` có test có tên ở đúng tầng; `video-build --lint-only` bắt được cả sáu lỗi mẫu tổng hợp và báo `0` lỗi giả trên `timeline.json` của `VP-041_en` và `VP-042_en`; `video-build --quality sample --draft-fps 1` dựng `VP-041_en` có pha vẽ khung và mã hóa nhanh hơn ít nhất `10` lần bản `30 fps` cùng cỡ khung trên `VP-041_en`; tổng thời gian cũng được đo, kèm sàn cố định của pha dựng cảnh (đo, không ước).
+- **Xong khi:** mỗi `VK-178`, `VK-179`, `VK-182` có test có tên ở đúng tầng; `video-build --lint-only` bắt được cả sáu lỗi mẫu tổng hợp và báo `0` lỗi giả trên `timeline.json` của `VP-041_en` và `VP-042_en`; `video-build --quality sample --draft-fps 1` dựng `VP-041_en` có pha vẽ khung và mã hóa nhanh hơn ít nhất `10` lần bản `30 fps` cùng cỡ khung trên `VP-041_en`; tổng thời gian cũng được đo, kèm sàn cố định của pha dựng cảnh (đo, không ước).
 - **Chờ:** rà soát độc lập của thiết kế này (D-070); Owner duyệt khi `EPIC-051B/C` nâng `Ready`.
 
 ## 1. Bản đồ mã hiện có (đã đọc ngày 2026-12-16, nhánh `main`)
@@ -66,19 +66,23 @@
 | `TimelineRules(ABC)` + `RuleSetTimelineRules` (chạy các luật, giống `Linter`/`RuleLinter`) | `qa/contracts/`, `qa/impl/` | Cổng chạy tập luật |
 | `OriginResolver(ABC)` + `RegisterOriginResolver` (§3.2) | `project/contracts/`, `project/impl/` | Cần sổ tài sản nên ở `project` |
 | `TimelineViewBuilder(ABC)` + `StandardTimelineViewBuilder` | `project/contracts/`, `project/impl/` | Chỉ `project` nối `timeline`, `assets`, `qa` (nút ghép duy nhất, quy tắc §2.3) |
-| Nối vào lệnh: lớp `TimelineLintWiring` | **tệp mới** `project/impl/timeline_lint_wiring.py` | `video_build_cli.py` đã dài `396/400` dòng nên **không thêm dòng đáng kể** vào đó; chỉ thêm tối đa vài dòng gọi `TimelineLintWiring` (nếu vượt `400`, tách thêm một phần cũ ra tệp riêng cùng commit) |
-| Khóa lint của gói ngách | `project/models/niche_pack.py` `LintSettings` + kiểm giá trị ở `json_niche_pack_loader.py` | Trường tùy chọn, mặc định tắt; kiểm giá trị cùng chỗ với `still_seconds` |
-| Lệnh `analyse` chia sẻ | `project/models/video_build.py` `BuiltVideo` thêm trường `plan: object | None = None` | `TimelineVideoBuilder.build` gán `(spec, placed, sizes)` đã có vào `BuiltVideo` (không gọi lại `analyse`); `TimelineLintWiring` đọc nó |
+| Nối vào lệnh: `TimelineLinter(ABC)` (`findings(built, project, pack) -> list[Finding]`) + `StandardTimelineLinter` | `project/contracts/`, `project/impl/standard_timeline_linter.py` (tệp mới) | Vào `StandardBuildCommand` **qua hàm tạo** như tham số tùy chọn `timeline_linter` (cùng kiểu `delivery_checks`, quy tắc §2.2); `test_classes` đòi mọi lớp `impl` kế thừa một lớp trừu tượng |
+| Tách `video_build_cli.py` (`396/400`) | **tệp mới** `project/impl/lint_rule_set.py` | Chuyển hàm `lint_rules` (dòng `139–176`, `38/40` dòng, **không thêm dòng**) sang tệp mới và nhập lại ở `video_build_cli` (tên `lint_rules` giữ, vì `8` test nhập từ đó). `__init__` của `StandardBuildCommand` đã `37/40` dòng: thêm tham số làm vượt `40` thì tách phần gán mặc định ra hàm riêng `_defaults`; đây là việc của `EPIC-051B`, có bước dừng ở §8 |
+| Khóa lint của gói ngách | `project/models/niche_pack.py` `LintSettings` + kiểm giá trị ở `json_niche_pack_loader.py` | Trường tùy chọn, mặc định tắt. `_ranges` đã `33/40` dòng, các kiểm mới (`bp08_level`, thứ tự `bed_db_range`/`crop_zoom_*`, `zoom_in_share` trong `[0,1]`, khóa của `safe_zone`) vào hàm riêng `_lint_ranges` |
+| Danh sách lớp chỉ-cụ-thể | `tests/module/architecture/test_classes.py` `DATA_ALLOWLIST` | Các dataclass `frozen` mới (`TimelineView`, `PictureShot`, `OverlayShot`, `JoinUse`, `BedShot` ở `qa`; thêm bất kỳ cái nào ở `project`) phải thêm vào danh sách; **quy tắc D-072 đòi Owner duyệt phần thêm này** nên `EPIC-051B` nêu danh sách và lý do khi nộp, và xuất lớp mới qua `qa/__init__.py` + `__all__` |
+| Lệnh `analyse` chia sẻ | `project/models/video_build.py` `BuiltVideo` thêm trường `plan: object | None = None` | `TimelineVideoBuilder.build` gán `(spec, placed, sizes)` đã có vào `BuiltVideo` (không gọi lại `analyse`); `StandardTimelineLinter` đọc nó |
 
 `qa` không nhập `timeline` (SAD §4: `qa` phụ thuộc `core`, `scene`, `comic`): `TimelineView` là dữ liệu của `qa`; `project` đổi `EditTimeline` + `placed` + sổ tài sản sang `TimelineView`.
 
 ### 3.2 Giải nguồn gốc và dữ liệu của từng clip
+(Lưu ý: `VP-037..040` dùng cả `picture`/`frame`/`move` ở cấp clip; chỉ `VP-041/042/044/045` dùng thuần `footage-clip` + `micro-push`.)
+
 **Mã tấm (`plate`)** của một clip `video` lấy từ lớp của nó: khóa `layer.clip` (`fx` = `footage-clip`) hoặc `layer.picture` (`fx` = `FX-01`/`micro-push`); clip có khóa cấp clip `picture` (đường thông minh) lấy từ đó. Lớp không có cả hai (nhóm, `adjust`, hiệu ứng `FX-nn` khác) **bị bỏ qua và tính vào số "không rõ"** in một dòng `info` khi dựng, không phải lỗi.
 
 **Nguồn gốc (`origin`)**, dừng ở cái đầu tiên có kết quả:
 1. dòng của `PL-nnn` trong sổ tài sản (`AssetRecord.source`): mã đầu tiên khớp `\b(VA|VF)-\d+\b` (`VP-041_en`: `PL-401` → `VF-11`; `PL-408..411` → `VA-24`, `VA-11`, `VA-12`, `VA-25`);
 2. tên tệp của tấm: mã đầu tiên khớp `(?i)(?<![a-z])(va|vf)-?(\d+)` rồi chuẩn hóa `VA-nn`/`VF-nn` (`VP-042_en`: `PL-401_vf11-16x9.mp4` → `VF-11`);
-3. không giải được: nguồn gốc là chính mã `PL-*` (vẫn bắt tấm lặp liên tiếp). `PL-407` của `VP-041_en` thuộc loại này.
+3. không giải được (không có `VA`/`VF` ở sổ lẫn tên tệp, ví dụ tấm nền mờ tự làm `PL-400` của `VP-044` ghi nguồn `In-house`; `PL-407` của `VP-041_en`): `origin = None`, **không vào `LINT-DWELL`** (rà soát vòng 2: tấm nền chạy liền `23,6 s` ở `VP-044` là dương tính giả) và được đếm vào dòng `info` "không rõ". Mã clip như `VF-04b`, `BG-VF10` đi qua cùng hai biểu thức: chuẩn hóa về `VF-04`, `VF-10` (`VF` không tính, nên vô hại).
 
 Đây là quy ước **đã có** trong sổ và tên tệp của `EP-06`; không thêm khóa vào `timeline.json`.
 
@@ -91,11 +95,11 @@ Mọi ngưỡng là khóa của `LintSettings` trong `pack.json`; mặc định 
 
 | Mã luật | Bắt gì | Áp cho | Khóa gói | Giá trị `AMN-13` |
 | :--- | :--- | :--- | :--- | :--- |
-| `LINT-DWELL` | Tổng giây các clip `video` liền kề có cùng nguồn gốc **loại `VA`** `>` giới hạn (clip `VF-*` là phim sống, không tính) | Khung dọc (`height > width`) | `dwell_seconds`, `dwell_portrait_only` | `7.0`, `true` |
+| `LINT-DWELL` | Tổng giây các clip `video` liền kề (hai clip liên tiếp trên track `video` theo giây đã xếp `placed`, **khe hở giữa chúng ngắt dãy**; mỗi clip tính `end - start`) có cùng nguồn gốc **loại `VA`** (`origin` không `None`) `>` giới hạn (clip `VF-*` là phim sống, không tính) | Khung dọc (`height > width`) | `dwell_seconds`, `dwell_portrait_only` | `7.0`, `true` |
 | `LINT-DOUBLE-CROP` | Clip `picture` có `crop_loss > crop_loss_min` **và** `zoom_end >= crop_zoom_error` (cũng `warning` khi `zoom_end` trong `[crop_zoom_warn, crop_zoom_error)`) | Clip `picture` | `crop_loss_min`, `crop_zoom_warn`, `crop_zoom_error` | `0.10`, `1.05`, `1.12` |
-| `LINT-TEXT-MOTION` | Lớp `micro-push`/`FX-01` ở track `overlay` có `dz != 0` hoặc `transparent` khác `true` (chữ/badge không đứng yên trong lớp riêng). Lớp `overlay` thuộc loại khác (`footage-clip`, nhóm, `adjust`, `FX-19`, `FX-24`) **không bị kiểm** | Track `overlay` | `overlay_static` | `true` |
+| `LINT-TEXT-MOTION` | Lớp `micro-push`/`FX-01` ở track `overlay` có `dz != 0` hoặc `transparent` khác `true`; **khóa vắng được đọc bằng mặc định của mã** (`dz = 0.03`, `transparent = False`, `fx_keys_core.py`) nên vắng khóa là vi phạm (chữ/badge không đứng yên trong lớp riêng). Lớp `overlay` thuộc loại khác (`footage-clip`, nhóm, `adjust`, `FX-19`, `FX-24`) **không bị kiểm** | Track `overlay` | `overlay_static` | `true` |
 | `LINT-CAMERA-MIX` | Với `>= 5` clip `picture`: tỉ lệ zoom-in vượt `zoom_in_share` | Clip `picture` | `zoom_in_share` | `0.45` |
-| `LINT-JOIN-MIX` | Với `>= 3` mối nối giữa clip `video`: tất cả cùng một `fx` chuyển cảnh | Track `video` | `join_mix` | `true` |
+| `LINT-JOIN-MIX` | Với `>= 3` mối nối **có khai `transition`** giữa clip `video`: tất cả cùng một `fx`. Mối nối không khai `transition` (cắt cứng) không tính, nên `VP-037..039`, `VP-044`, `VP-045` (không clip nào khai) không bị cảnh báo | Track `video` | `join_mix` | `true` |
 | `LINT-BED-DB` | `below_voice_db` đã khai của clip `bgm` ngoài khoảng tư vấn (không đo mức thật; mức thật do `video-sound`) | Track `bgm` | `bed_db_range` `[thấp, cao]` | `[8, 15]` |
 
 **Mức nhạc nền: không đổi `bed_below_db` hay `bed_default_db`** (lỗi chặn B1 của rà soát). Khóa `bed_below_db` là **giới hạn cứng**: `json_niche_pack_loader.py` từ chối `bed_default_db` ngoài khoảng, `BelowVoiceBedPlanner` ném `AudioError` ngoài khoảng, và `TL-12` lỗi; gói `AMN-13` có `bed_default_db = 6.0`, ngoài `[8, 15]`, nên đổi khóa này làm hỏng mọi bản dựng của ngách. Vì vậy `BP-08` mục 5 được kiểm bằng khóa tư vấn riêng `lint.bed_db_range` (mức `warning`), không phải bằng khoảng cứng.
@@ -105,44 +109,47 @@ Hai diễn giải cần Owner biết:
 - `CR-13` ghi "Single camera-move family > 45%". Thiết kế đo **họ zoom-in** theo khai báo của clip `picture`; `PAN`, `TILT` không vào luật này.
 
 ### 3.4 Thứ tự chạy, báo lỗi và các chế độ
-`StandardBuildCommand.run`: `render_profile` → `compose_video` (gồm `analyse`, gán `BuiltVideo.plan`) → `linter.run` + `TimelineLintWiring.findings(built, project, pack)` (hai danh sách ghép, in và `record_finding` như hiện nay) → có `error` thì dừng. `analyse` chỉ gọi một lần; test đếm lời gọi (CR-6). Hệ quả: lỗi `BP-08` hiện **sau** pha dựng cảnh như mọi lỗi lint khác (không nhanh hơn); chạy sớm hơn là việc sau, cần tách `analyse` khỏi `build`, không nằm trong phạm vi này.
+`StandardBuildCommand.run`: `render_profile` → `compose_video` (gồm `analyse`, gán `BuiltVideo.plan`) → `linter.run` + `StandardTimelineLinter.findings(built, project, pack)` (hai danh sách ghép, in và `record_finding` như hiện nay) → có `error` thì dừng. `analyse` chỉ gọi một lần; test đếm lời gọi (CR-6). Hệ quả: lỗi `BP-08` hiện **sau** pha dựng cảnh như mọi lỗi lint khác (không nhanh hơn); chạy sớm hơn là việc sau, cần tách `analyse` khỏi `build`, không nằm trong phạm vi này.
 - `--lint-only`: chạy đủ như trên rồi dừng (có kết quả `BP-08`).
 - `--estimate-only`: dựng cảnh khô (`dry`); `BuiltVideo.plan` vẫn có; luật chạy như bình thường (cùng đường, không tốn thêm).
 - `--audio-only`: chạy như bình thường (cảnh vẫn được dựng); lỗi `error` vẫn dừng như mọi lint.
 - `--json`: mỗi `Finding` mang `pointer` = `<timeline.json>#/tracks/<i>/clips/<j>` và `fix` (quy tắc §10 mục 4).
 
 ### 3.5 Điểm vi phạm dự kiến trên các timeline có sẵn của `AMN-13` (rà soát đọc `timeline.json`, 2026-12-16)
-| Video | Luật sẽ cảnh báo (ước theo đọc dữ liệu, `EPIC-051B` đo lại bằng mã) |
+| Video | Luật sẽ cảnh báo (ước theo đọc dữ liệu hai lần, `EPIC-051B` đo lại bằng mã) |
 | :--- | :--- |
-| `VP-041_en`, `VP-042_en` (`EP-06`) | `0` (chuẩn của CR-1); `LINT-DWELL` lớn nhất `6,7 s` (`VF-06`) |
-| `VP-044` (Short) | `LINT-DWELL`: clip `S01` dài `8,2 s` trên `PL-400` |
-| `VP-039` | `LINT-CAMERA-MIX`: `18/24` clip zoom-in |
-| `VP-038` | `LINT-DOUBLE-CROP`: `zoom` khung `1.22..1.32` |
-| `VP-037`, `VP-039`, `VP-040`, `VP-045` | `LINT-BED-DB`: `below_voice_db` `15.5..22` |
+| `VP-041_en`, `VP-042_en` (`EP-06`) | `0` (chuẩn của CR-1); đã kiểm cả `TEXT-MOTION`, `BED`, `CAMERA-MIX`; `LINT-DWELL` không kích hoạt (`VP-042_en` là khung ngang, không `VA` nào liền kề hai lần) |
+| `VP-044` (Short) | Không `LINT-DWELL` (`PL-400` là tấm nền tự làm, `origin = None`); không `LINT-JOIN-MIX` (không khai `transition`) |
+| `VP-039` | `LINT-CAMERA-MIX`: `18/24` clip zoom-in; `LINT-BED-DB` |
+| `VP-038` | `LINT-DOUBLE-CROP`: `zoom` khung `1.22..1.32`; `LINT-CAMERA-MIX`: `7/8` clip zoom-in (`0.88`) |
+| `VP-037`, `VP-045` | `LINT-BED-DB`: `below_voice_db` `15.5..22` |
+| `VP-040` | `LINT-BED-DB`: chỉ giá trị `17` (các giá trị `14`, `13` trong khoảng) |
 Vì mặc định `warning`, những điểm này **không** chặn dựng lại; chúng là đúng thông tin mà `BP-08` muốn người dựng thấy.
 
 ## 4. Thiết kế `--draft-fps` (`VK-179`)
 | Điểm | Quyết định |
 | :--- | :--- |
-| Cờ | `--draft-fps N` (số nguyên `1 <= N`, và `N <= fps` của dự án khi dựng, nếu không thì `VidkitError`) ở `video-build`, `video-make`, `video-scene`, cạnh `--draft-scale` (`add_draft_fps_argument` ở `render_adapters.py`) |
+| Cờ | `--draft-fps N` (số nguyên `1 <= N`; **`scaled_project(project, draft_scale=1.0, quality="sample", draft_fps=None)` ném `VidkitError` khi `N > project.fps`**: `render_profile` không biết `fps` của dự án nên chỉ ghi `N`; hiện `scaled_project` dùng `min()` lặng lẽ, giữ nguyên cho `preview`) ở `video-build`, `video-make`, `video-scene`, cạnh `--draft-scale` (`add_draft_fps_argument` ở `render_adapters.py`) |
 | Chỗ phải đi dây | `project/models/options.py` (ba lớp tùy chọn: dòng ~`43`, `66`, `162`), `video_make_cli.py` (~`126`, `187`, `194`, `207`, `233`), `video_scene_cli.py` (~`146–147`), `video_build_cli.py` (`_cache_limit` ~`232`, `run` ~`274–275`), `render_profile`, `scaled_project` (tính lại hồ sơ bên trong) |
 | Hồ sơ | `render_profile(quality, draft_scale, draft_fps=None, safe_zone=False)` (hai khóa mới); chỉ khi `quality == "sample"`; hậu tố: `_draft` (chỉ `--draft-scale`, như cũ), `_draft{N}fps`, `_draft_{N}fps` (cả hai), nối thêm `_zones` khi `safe_zone`; `delivers` luôn `False` khi hậu tố khác rỗng |
 | Kết hợp | `--draft-fps` với `--quality preview` hay `final` là `VidkitError` có `fix` (như `--draft-scale`) |
 | Khổ | **giữ `1080p`** (`scale = 1.0`): khác `preview` |
-| Hạn chế đã biết ở `1 fps` | (1) `project_scene_builder.py` dựng chỗ nối bằng `Join(round(giây * fps))`: ở `1 fps` các chỗ nối `0,08 s`, `0,35 s`, `0,45 s` thành `0` khung, tức **cắt cứng**; bản `1 fps` **không dùng để xem chuyển cảnh** (dùng `--draft-scale`/`preview` cho việc đó); (2) một cảnh ngắn hơn `1/(2N)` s không dựng được vì khe của bộ lập lịch, không chỉ vì `Composition.frames`; `EPIC-051C` đo trên `VP-041_en` và `VP-042_en` và, nếu lỗi, in `fix` nêu cảnh đó; **cấm lặng lẽ nâng fps** |
+| Hạn chế đã biết ở `1 fps` | (1) `project_scene_builder.py` dựng chỗ nối bằng `Join(round(giây * fps))`: ở `1 fps` các chỗ nối `0,08 s`, `0,35 s`, `0,45 s` thành `0` khung, tức **cắt cứng**; bản `1 fps` **không dùng để xem chuyển cảnh** (dùng `--draft-scale`/`preview` cho việc đó); (2) một cảnh ngắn hơn `1/(2N)` s không dựng được vì khe của bộ lập lịch, không chỉ vì `Composition.frames`; `EPIC-051C` đo trên `VP-041_en` và `VP-042_en` và, nếu lỗi, in `fix` nêu cảnh đó; **cấm lặng lẽ nâng fps**; (3) các luật lint lấy mẫu theo khung (`StillnessRule`...) đọc cảnh đã dựng ở `fps` của bản nháp: `EPIC-051C` chạy lint ở `1 fps` trên `VP-041_en` và ghi luật nào đổi kết quả; (4) bước rà soát của `video-make` (bước 4) đọc tệp nháp nên cũng chịu cùng giới hạn |
+| Đầu dò fps (phạm vi `EPIC-051C`) | Rà soát vòng 2: tệp `.mkv` `1 fps` báo `r_frame_rate=2/1` nhưng `avg_frame_rate=1/1` (ffmpeg `6.1.1`; `.mp4` báo `1/1`), nên `FACT-FPS` sẽ lỗi. Quyết định: `ffprobe_probe.py:42` **ưu tiên `avg_frame_rate`** khi hợp lệ (khác `0/0`), nếu không thì `r_frame_rate`; việc này nằm trong phạm vi `EPIC-051C`, kèm test hồi quy `test_regression_probe_fps_mkv_1fps` (docstring nêu `VK-179`) |
 | Kiểm tệp ra | `ProbeFactsChecker` so với `composition` đã hạ fps **và** `DL-1..DL-3` (`_delivery_findings`, có thể làm `exit 1`) phải được chạy thật ở `1 fps` và ghi kết quả; nếu `DL-*` báo sai vì fps, bản `draft` bỏ các dòng đó và ghi lý do |
 | Mục tiêu `10x` | Đo từng `phase` đã in (`scene build`, `motion render`, `audio mix`, frame + encode). Dựng cảnh có sàn cố định (đo `~32 s` trên `VP-041_en`, chưa lặp lại) nên mục tiêu `>= 10x` áp cho pha vẽ khung + mã hóa; tổng thời gian được ghi kèm |
 
-## 5. Thiết kế lớp vùng an toàn `--safe-zone` (`VK-180`)
+## 5. Thiết kế lớp vùng an toàn `--safe-zone` (`VK-182`)
 | Phương án | Đánh giá |
 | :--- | :--- |
 | **SL-A (chọn):** bộ lọc `drawbox` của ffmpeg đặt **trước** `scale/format` trong chuỗi `-vf` của `FfmpegCommandBuilder`, bốn dải quy theo khổ khung | Không thêm loại `Scene`, không thêm `FX-nn`, không sửa golden; chỉ ở bản nháp |
 | SL-B: lớp `Layer` vẽ dải ở đỉnh cảnh | Cần bọc `Scene` và đăng ký (đòi `FX-nn` + golden, D-078): nặng hơn |
 | SL-C: chỉ `video-frame --safe-zone` | Không phủ cả đoạn video đang rà |
 
-- **Nguồn số liệu:** khóa mới `lint.safe_zone` (cùng dạng `top/bottom/left/right` điểm ảnh của khung tham chiếu), **chỉ để vẽ**; nếu thiếu thì dùng `lint.safe_area`; nếu thiếu cả hai thì `VidkitError` + `fix`. Khai riêng để **không** bật `LINT-SAFE-AREA` (đã có) cho mọi bản dựng của ngách. Giá trị `AMN-13` cho Short `9:16` lấy từ `D-234`: `top` `15%` và `bottom` `26%` của `1920` điểm ảnh trên khung tham chiếu rộng `1080`, tức `top = 288`, `bottom = 499`.
-- **Dùng chung phép quy đổi:** `SafeAreaRule._strips` là phương thức riêng và cần `Ctx`; thay bằng lớp `SafeStrips(ABC)` + `ReferenceSafeStrips` ở `qa` (xuất qua gốc mô-đun), `SafeAreaRule` và `project` cùng dùng; test cũ của `SafeAreaRule` giữ nguyên.
-- **Đường tới bộ dựng lệnh:** `zones` biết theo lần chạy, không theo từng lời gọi, nên **truyền qua hàm tạo**: `FfmpegCommandBuilder(codec, subtitle, zones=())` do `encoder_choice.make_encoder` tạo; cổng `CommandBuilder.build` **không đổi** (không gãy test gọi vị trí ở `tests/unit/media/test_command.py`). Dải tô `red@0.28` đặc, không viền.
+- **Nguồn số liệu:** khóa mới `lint.safe_zone` (cùng dạng `top/bottom/left/right` điểm ảnh của khung tham chiếu), **chỉ để vẽ**; nếu thiếu thì dùng `lint.safe_area`; nếu thiếu cả hai thì `VidkitError` + `fix`. Khai riêng để **không** bật `LINT-SAFE-AREA` (đã có) cho mọi bản dựng của ngách. **Theo hướng khung:** `lint.safe_zone` là `{"portrait": {top,bottom,left,right}, "landscape": {...}}` (hoặc dải phẳng dùng cho mọi hướng); `--safe-zone` chọn theo `height > width`. D-234 chỉ cho số `9:16` (`15%`/`26%`); với `16:9` D-234 chỉ nói "chừa thoáng góc dưới phải" **không có số**, nên `AMN-13` chỉ khai `portrait` và `--safe-zone` trên khung ngang là `VidkitError` có `fix` ("khai `lint.safe_zone.landscape`"), không đoán số. **Unknown — cần hỏi Owner** số góc nhãn thời lượng `16:9` (AC2 của `EPIC-051C` phần `16:9` chờ số này). **Đơn vị là điểm ảnh của khung tham chiếu** (`theme.reference_width`), được quy theo `k = rộng_khung / reference_width` như `SafeAreaRule`. `AMN-13` có `reference_width = 1920`, nên trên Short `1080x1920` (`k = 0,5625`) `D-234` (`top` `15%`, `bottom` `26%` của `1920`) là `top = 512`, `bottom = 887` (cho `288` và `499` điểm ảnh thật; lỗi rà soát vòng 2: viết `288`/`499` sẽ vẽ chỉ `162`/`281`). Test đơn vị khẳng định `ReferenceSafeStrips(reference_width=1920).strips(1080, 1920, {top:512,bottom:887}) == (288, 499)`.
+- **Dùng chung phép quy đổi:** `SafeAreaRule._strips` là phương thức riêng và cần `Ctx`; thay bằng lớp `SafeStrips(ABC)` + `ReferenceSafeStrips` ở `qa` (xuất qua gốc mô-đun, thêm vào `__all__`), nhận `reference_width` và kích thước khung **tường minh** (không cần `Ctx`); `SafeAreaRule` và `project` cùng dùng; test cũ của `SafeAreaRule` giữ nguyên.
+- **Đường tới bộ dựng lệnh:** `zones` biết theo lần chạy, không theo từng lời gọi, nên **truyền qua hàm tạo**: `FfmpegCommandBuilder(codec, subtitle, zones=())` do `encoder_choice.make_encoder(..., zones=())` tạo; cổng `CommandBuilder.build` **không đổi** (không gãy test gọi vị trí ở `tests/unit/media/test_command.py`). Dải tô `red@0.28` đặc, không viền.
+- **Đường tới `make_encoder`:** `_render_or_remux` (`video_build_cli.py:242`) không có `pack`; `StandardBuildCommand.run` (có `pack`) tính `zones` sau `scaled_project` bằng lớp `ZoneProvider(ABC)` + `PackZoneProvider` (`project/contracts`, `project/impl`), kiểu `tuple[tuple[int, int, int, int], ...]` = hình chữ nhật `(x, y, rộng, cao)` **tính bằng điểm ảnh của khung ra** (sau `--draft-scale`), rồi truyền thành tham số mới của `_render_or_remux` tới `make_encoder`. Thiếu khóa `lint.safe_zone`/`lint.safe_area` thì `VidkitError` + `fix` trước khi dựng.
 - Cờ `--safe-zone` ở `video-build`, `video-make`; hậu tố `_zones`; `delivers = False` ép cho mọi bản có dải, kể cả `final`.
 - Phần mắt kiểm mép chữ ở `1080p` tại `t_start/t_mid/t_end` của `BP-08` mục 1 dùng `video-frame` (đã có) trên bản `--safe-zone`; không thêm lệnh.
 
@@ -167,13 +174,13 @@ Vì mặc định `warning`, những điểm này **không** chặn dựng lại
 | `VK-178` | Hồi quy | `tests/regression/test_regression_bp08_defects.py` | Sáu lỗi `EP-06` mỗi lỗi một test `test_regression_<lỗi>` (quy tắc §4); kèm doctest có ví dụ chạy được cho mỗi lớp (VK-40) và một test `--json` có `pointer` + `fix` |
 | `VK-179` | Đơn vị | `tests/unit/project/test_render_profile_draft_fps.py` | Hồ sơ, hậu tố, kết hợp cấm, `fps` không tăng, `N > fps` lỗi |
 | `VK-179` | Tích hợp | `tests/integration/test_draft_fps.py` | Dựng `4 s` khổ `1080x1920` ở `1 fps` bằng ffmpeg thật: `4` khung, khổ đúng, âm thanh `4 s`; thiếu ffmpeg là lỗi |
-| `VK-180` | Đơn vị | `tests/unit/media/test_command_zones.py`, `tests/unit/qa/test_safe_strips.py` | Chuỗi `-vf` có `drawbox` đúng số liệu; `SafeStrips` quy đổi đúng; build không có `zones` cho chuỗi cũ nguyên văn |
-| `VK-180` | Tích hợp | `tests/integration/test_safe_zone.py` | Khung ra có điểm ảnh đỏ trong dải, không có ngoài dải |
+| `VK-182` | Đơn vị | `tests/unit/media/test_command_zones.py`, `tests/unit/qa/test_safe_strips.py` | Chuỗi `-vf` có `drawbox` đúng số liệu; `SafeStrips` quy đổi đúng; build không có `zones` cho chuỗi cũ nguyên văn |
+| `VK-182` | Tích hợp | `tests/integration/test_safe_zone.py` | Khung ra có điểm ảnh đỏ trong dải, không có ngoài dải |
 | Cấu trúc | Mô-đun | `tests/module/architecture` (đã có) | Hướng nhập, kích cỡ tệp/hàm (`video_build_cli.py` không vượt `400`), danh sách lớp chỉ-cụ-thể |
-SPEC: `EPIC-051B` thêm hàng `VK-178`, `EPIC-051C` thêm `VK-179`, `VK-180` (`M4 · B`, như `VK-177`) **cùng commit với test**, vì `test_traceability` fail với hàng `B` chưa có test.
+SPEC: `EPIC-051B` thêm hàng `VK-178`, `EPIC-051C` thêm `VK-179`, `VK-182` (`M4 · B`, như `VK-177`) **cùng commit với test**, vì `test_traceability` fail với hàng `B` chưa có test.
 
 ## 8. Điều kiện dừng và nhánh có điều kiện (chuyển cho `EPIC-051B/C`)
-- Dừng, báo Owner nếu: phải đổi hợp đồng bắt buộc của `timeline.json`/`pack.json` (chỉ thêm khóa tùy chọn); `analyse` bị gọi hai lần mà không tránh được; `ffmpeg` hiện có không dựng `1 fps` kèm âm thanh đúng thời lượng; `video_build_cli.py` vượt `400` dòng và không tách được.
+- Dừng, báo Owner nếu: phải đổi hợp đồng bắt buộc của `timeline.json`/`pack.json` (chỉ thêm khóa tùy chọn); `analyse` bị gọi hai lần mà không tránh được; `ffmpeg` hiện có không dựng `1 fps` kèm âm thanh đúng thời lượng; `video_build_cli.py` vượt `400` dòng hoặc `__init__` vượt `40` dòng sau khi đã tách như §3.1; cần thêm lớp vào `DATA_ALLOWLIST` (chờ Owner duyệt); `ffprobe` báo fps khác nhau giữa các trường và quy tắc ưu tiên `avg_frame_rate` làm sai một tệp đã phát hành.
 - Không đổi `bed_below_db`/`bed_default_db`; không chạm hợp đồng khóa nên không cần `D-nnn` mới.
 
 ## 9. Từ vựng mới (thêm vào Vocabulary §4 cùng task này)
@@ -195,5 +202,22 @@ SPEC: `EPIC-051B` thêm hàng `VK-178`, `EPIC-051C` thêm `VK-179`, `VK-180` (`M
 | N7 cảnh báo giả trên video cũ | Mặc định `warning` + bảng dự kiến (§3.3, §3.5) |
 | Nhỏ | Sửa số `crossfade`, phụ thuộc `comic`, từ vựng (§9) |
 
+**Vòng 2 (2026-12-16, tác nhân ngữ cảnh mới):** *PASS WITH FIXES*, `1` chặn, `10` cần sửa, `5` nhỏ; mọi cam kết khác đã được đối chiếu với mã. Đã xử lý trong v0.3:
+| Mục | Xử lý |
+| :--- | :--- |
+| Chặn: số vùng an toàn sai đơn vị (`288`/`499` vs `reference_width 1920`) | Đổi thành `512`/`887` điểm ảnh khung tham chiếu, test khẳng định `288`/`499` (§5) |
+| `VK-180`, `VK-181` đã bị `EPIC-050B/C` giữ | Vùng an toàn dùng `VK-182`; báo Owner rằng `050B/C` `Done` mà `main` thiếu hàng SPEC và mã (§At a glance) |
+| `.mkv` `1 fps` làm `FACT-FPS` lỗi | Đầu dò ưu tiên `avg_frame_rate`, trong phạm vi `EPIC-051C` (§4) |
+| Bảng §3.5 sai (VP-044, VP-038, VP-040, JOIN-MIX) | Viết lại bảng; định nghĩa mối nối không khai `transition` (§3.3, §3.5) |
+| `LINT-DWELL` mâu thuẫn về `PL-*` chưa giải | `origin = None` thì loại, đếm vào dòng `info` (§3.2) |
+| `TimelineLintWiring` không có lớp trừu tượng; truyền vào `StandardBuildCommand` | `TimelineLinter(ABC)` + hàm tạo (§3.1) |
+| `video_build_cli.py` vượt `400`; `__init__` `37/40` | Chuyển `lint_rules` sang `lint_rule_set.py`, `_defaults` (§3.1) |
+| Đường tới `make_encoder(zones=)` | `ZoneProvider`, kiểu `zones`, tham số mới của `_render_or_remux` (§5) |
+| `DATA_ALLOWLIST`, `__all__` | Liệt kê và yêu cầu Owner duyệt (§3.1) |
+| `_ranges` `33/40` | `_lint_ranges` (§3.1) |
+| `LINT-TEXT-MOTION` mặc định, `N > fps`, `StillnessRule` ở `1 fps`, "liền kề", mã clip, nhận định `picture/frame/move` | §3.3, §4, §3.2 |
+
+Chưa có vòng 3: các sửa của v0.3 là bổ sung quy định, không đổi kiến trúc; `EPIC-051B/C` mỗi task có rà soát độc lập riêng và được yêu cầu đối chiếu lại các điểm này.
+
 ## 11. Bước tiếp theo
-Rà soát độc lập vòng 2 của v0.2 → nâng `EPIC-051B`, `EPIC-051C` lên `Ready` → thi công. Sau khi cài đặt, cập nhật [qa.md](modules/qa.md), [project.md](modules/project.md), [media.md](modules/media.md), [USAGE.md](USAGE.md) cùng commit của từng task.
+Nâng `EPIC-051B`, `EPIC-051C` lên `Ready` (điền DoR) → thi công, mỗi task một rà soát độc lập. Sau khi cài đặt, cập nhật [qa.md](modules/qa.md), [project.md](modules/project.md), [media.md](modules/media.md), [USAGE.md](USAGE.md) cùng commit của từng task.
