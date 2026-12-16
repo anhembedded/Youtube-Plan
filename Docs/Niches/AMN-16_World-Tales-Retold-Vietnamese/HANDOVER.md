@@ -1,6 +1,6 @@
 # Handover Ngách `AMN-16` — *World Tales Retold (Tiếng Việt)*
 
-- **Cập nhật 2026-12-17.** Owner đã duyệt `🔴 HG-2` (`"1 Duyệt 2 duyet"`), vừa vá dứt điểm lỗi ghép đầu đè thân/giày ở `S02` (`S02A` cận tay → `S02B` trọn `VA-02`), bỏ `OV-S08-CALL` (`S08A → S08B`), và sửa `vidkit` (`D-185` tu chỉnh) để `.mkv` Short đã burn-in giữ **0 track phụ đề nhúng** (vẫn xuất `_CC_youtube.srt` rời, hết lỗi hiện phụ đề đôi trên Windows Media Player). **Đã render lại bản chính thức Full HD `1080×1920 @ 30 fps` (`2.421` khung, `27,5 MiB`, `sha256_12: a33bde3a7e68`, `-14,5 LUFS`, `-1,1 dBTP`, `DL-1/DL-2 PASS`), cập nhật [`08_FINAL_QC.md`](Videos/ali-baba-forty-thieves-2026/short/vi/08_FINAL_QC.md) và đẩy/merge các nhánh `rule/*` vào `main`** — **chờ Owner kiểm lại trên thiết bị thật & chốt `🔴 HG-3`**.
+- **Cập nhật 2026-12-17.** Owner giao review Rev 3. [Storyboard bảy trang](Videos/ali-baba-forty-thieves-2026/short/vi/06_VISUAL_STORYBOARD.md) và [animatic kiểm bố cục](Videos/ali-baba-forty-thieves-2026/short/vi/preview/rev3/Rev3-geometry-80s.mp4) dùng 16 shot, 32 trạng thái; bản dựng sản xuất Rev 2 giữ để so.
 - **Branch làm việc:** `main` (đã hợp nhất với worktree `codex/amn16-ali-baba-short` theo chỉ đạo trực tiếp của Owner; làm tiếp trên `main` hoặc tách worktree mới theo [D-173](../../Decisions/D-173_per-niche-git-worktree-production.md) khi cần dựng song song)
 - **Các đầu việc đang mở:**
   1. **Ali Baba Short · `VP-046_vi`:** **`🟢 PASS (QG-7)` / `🟢 ĐÃ DUYỆT HG-2` → Chờ Owner `🔴 HG-3`** · [Báo cáo QC cuối `08_FINAL_QC.md`](Videos/ali-baba-forty-thieves-2026/short/vi/08_FINAL_QC.md) · [Gói xuất bản `Publish-Pack.md`](Videos/ali-baba-forty-thieves-2026/short/vi/publish/Publish-Pack.md) · [Báo cáo QG-7](Videos/ali-baba-forty-thieves-2026/short/07_REVIEW_REPORT.md) · [Trang duyệt](Videos/ali-baba-forty-thieves-2026/short/vi/06_VISUAL_STORYBOARD_review.html).
@@ -49,10 +49,9 @@
 
 ## Resume
 
-- **Fact · Kiểm được.** Đã dựng lại bản chính thức `1080×1920 @ 30 fps` (`Videos/ali-baba-forty-thieves-2026/produce/VP-046_vi/build/ali-baba-forty-thieves-2026-trailer-cassim.mkv`, `27,5 MiB`, `2.421` frames, `sha256_12: a33bde3a7e68`, `nb_streams=2`, `DL-1/DL-2 PASS`, `DL-3 INFO`), đo `video-review` **`-14,5 LUFS` / `-1,1 dBTP`**, sửa triệt để `S02A→S02B` & `S08A→S08B`, hoàn tất [`08_FINAL_QC.md`](Videos/ali-baba-forty-thieves-2026/short/vi/08_FINAL_QC.md).
-- **Open question · Còn mở.** `🔴 HG-3`: Owner kiểm điện thoại thật (`08_FINAL_QC.md` §4–§5), chọn kênh đăng, chọn cặp Tiêu đề/Cover, cung cấp tên công cụ tạo `bgm-nhac-goc.mp3` & xác nhận quyền thương mại công cụ vẽ ảnh trước khi đăng.
-- **Blocker.** Không còn lỗi kỹ thuật dựng; bản phát hành công khai chỉ chờ chữ ký `🔴 HG-3` của Owner.
-- **Next.** Owner xem thử `.mkv` trên điện thoại để chốt `🔴 HG-3` (hoặc báo chỉnh sửa nếu phát hiện trên thiết bị thật).
+- **Kết quả:** Đã đồng bộ main và áp dụng review Rev 3 vào storyboard, 16 khung kiểm và animatic 80,70 s tắt tiếng. Giữ 22 WAV và cue Rev 2.
+- **Còn mở:** Owner duyệt hình học 7 trang, bổ sung tranh còn thiếu theo [bộ prompt](Videos/ali-baba-forty-thieves-2026/short/vi/Image-Prompts-Rev3-Sequential.md), sau đó dựng Full HD, phản biện lại hình và kiểm HG.
+- **Bước tiếp:** Chốt Trang 2, Trang 3, Trang 5, Trang 6 và Trang 7, rồi thay ô chờ tranh theo AX. Kết quả QG-7, HG-2 và mã băm Rev 2 là lịch sử của bản trước.
 
 ## 3. Hướng Dẫn Nhanh & Kiểm Định Trước Commit
 

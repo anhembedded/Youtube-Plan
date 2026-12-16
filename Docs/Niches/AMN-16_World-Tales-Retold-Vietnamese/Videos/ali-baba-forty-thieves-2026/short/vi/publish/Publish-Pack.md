@@ -9,6 +9,8 @@
 
 ---
 
+> **2026-12-17 · Rev 3 đang REWORK.** [Storyboard và animatic bố cục](../06_VISUAL_STORYBOARD.md) thay cách dàn trang. Kết quả, mã băm và cổng duyệt bên dưới chỉ ghi nhận bản trước. Chờ tranh còn thiếu, kiểm lại QG-7 và bản Full HD có âm trước HG-3.
+
 ## 0b. Định vị Audience-First, Bề mặt & Đối chiếu Lời hứa–Payoff (`D-233`)
 
 | Đối tượng khán giả (`Ai / Ngữ cảnh`) | Câu hỏi / nhu cầu tự nhiên | Bề mặt chính & phụ (`Search / Browse / Shorts-Reels`) | Vị trí trả `Payoff` trong kịch bản / bản dựng | Nguồn bằng chứng hay `EDITORIAL HYPOTHESIS / UNMEASURED` |

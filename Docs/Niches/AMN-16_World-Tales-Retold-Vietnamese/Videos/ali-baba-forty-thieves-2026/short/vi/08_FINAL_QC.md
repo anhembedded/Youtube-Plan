@@ -10,12 +10,14 @@
 - **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.0` · `UPSTREAM_VERSIONS: 02, 05 v3.0, 05b, 06 Rev 2, 06b Rev 2, 07 PASS HG-2` · `LAST_VALIDATED: 2026-12-17`
 - **Tệp xuất bản & Mã băm (`D-056`):** `produce/VP-046_vi/build/ali-baba-forty-thieves-2026-trailer-cassim.mkv` (`sha256: a33bde3a7e68a9121eccd17907f2f253ed71f445c20aba7271d1b38ded669c51` · `sha256_12: a33bde3a7e68` · `28.797.054` byte = `27,5 MiB` · `2421` frames · `80,72 s`)
 - **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Owner Physical Mobile Sign-off)**
-- **Kết luận:** **`🟡 Chờ Owner kiểm điện thoại & duyệt (HG-3)`**
+- **Kết luận của bản trước Rev 3:** **`🟡 Chờ Owner kiểm điện thoại & duyệt (HG-3)`**
 
 ---
 
 - **Container/subtitle verification (`D-185`):** Container Matroska (`matroska,webm`), chỉ `2` luồng bên trong `.mkv` (`Stream 0`: video `H.264 High yuv420p` `1080×1920`, `30/1 fps`; `Stream 1`: audio `AAC-LC 48000 Hz stereo` `default=1`), **`0` track phụ đề nhúng bên trong `.mkv`** (tu chỉnh `D-185` 2026-12-17 chống lỗi Windows Media Player hiện double-subtitle); tệp phụ đề rời `produce/VP-046_vi/build/ali-baba-forty-thieves-2026-trailer-cassim_CC_youtube.srt` (`33/33` cues) xuất đúng chuẩn (`DL-1 PASS`, `DL-2 PASS: no track`, `DL-3 INFO`); phụ đề burn-in nằm sạch trên video tại `subtitles_portrait.bottom: 0.725`.
 - **Audio-to-script evidence:** Bộ `22` WAV giọng `Trọng Nhân` (`T01..T22`, `73,76 s` đọc thật, đã duyệt STT Scribe `0` tag đọc thành chữ ở `05b §5a`) + `timeline_voice.wav` (`SHA-256` khóa trong `build/timeline_voice.hash`) phối cùng `MUS-PART1` (`bgm-nhac-goc.mp3`), `MUS-PART2` (`bgm-nohumor-58-80.mp3` tạo bằng ElevenLabs Music API), `AMB-HOUSE` (`amb-house-night.mp3` tạo bằng ElevenLabs Sound Effects) và `SFX-25/35/41/42/47`; đo máy `video-sound` & `probe.py` khớp `100%` mốc lời thoại và `SIL-01` (`43,8–44,6 s`). Phần nghe sắc thái, phát âm `"server"` (`T15`) và `"kéo rương"` (`T05`) qua loa điện thoại giữ mở cho Owner xác nhận tại `🔴 HG-3`.
+
+> **2026-12-17 · Rev 3 đang REWORK.** [Storyboard và animatic bố cục](06_VISUAL_STORYBOARD.md) thay cách dàn trang. Kết quả, mã băm và cổng duyệt bên dưới chỉ ghi nhận bản trước. Chờ tranh còn thiếu, kiểm lại QG-7 và bản Full HD có âm trước HG-3.
 
 ## 1. Bảng Kiểm Kỹ thuật Thị giác, Lint & Contact Sheet (`AI Probe & Contact-Sheet Audit`)
 
