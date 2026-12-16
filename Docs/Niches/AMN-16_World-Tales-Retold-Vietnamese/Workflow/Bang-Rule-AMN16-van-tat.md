@@ -17,6 +17,7 @@
 | **Âm thanh** | Đo thời lượng thật từng dòng kể cả hook, khóa hình/phụ đề/karaoke theo giọng; không méo cao độ, không đọc quá nhanh, phát âm tên riêng đúng | QC nghe toàn bộ thoại, kiểm tra mù nhân vật/cảm xúc |
 | **Phụ đề** | Chia dòng theo người nói, màu cố định theo nhân vật, karaoke khớp giọng, nền/ viền đọc rõ, đủ dấu tiếng Việt, không đè tiêu đề/watermark | Trích khung kiểm |
 | **Nhạc** | Nhạc gốc tự soạn, ghi đúng "Nhạc gốc tự soạn", 10–15% đo trong bản trộn thật, cao trào nhích nhẹ, không đè thoại; độ lớn tổng −14 đến −15,5 LUFS, đỉnh ≤−1 | Đo loudness sau dựng |
+| **Khai AI** | **Cấm chữ overlay "Minh họa do AI vẽ" / "AI illustration" (mọi biến thể) trên khung hình** ở mọi bản dài, Shorts, test và final; quy trình dựng **mặc định tắt overlay này** (`ai_caption_overlay = false` hoặc tương đương), không bật lại trừ khi chủ kênh yêu cầu rõ. Khai AI trong **mô tả video + màn cuối (credits)**, chọn `Altered content = Yes` khi đăng | Trích khung đầu/giữa/cuối không thấy overlay; kiểm cấu hình dựng mặc định tắt; mô tả + credits có khai AI |
 | **Watermark** | Tên kênh trôi liên tục, không đứng im rồi nhảy, không che phụ đề | Trích khung nhiều mốc |
 | **Chữ chạy** | Lời mời đăng ký "ướt át" theo truyện, chạy phải→trái ở đầu/giữa/cuối video dài, tốc độ vừa, không đè phụ đề | Trích khung 3 mốc |
 | **Thumbnail** | Nhãn loạt nổi bật + tiêu đề lớn + câu móc; ngang 1280×720 và dọc 1080×1920 thiết kế riêng, không cắt từ nhau, nhân vật không bị cắt, đọc rõ khi thu nhỏ | Xem thu nhỏ |
