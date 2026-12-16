@@ -1,0 +1,2781 @@
+{
+  "schema": "timeline/1",
+  "comment": "EP-06 Long 16:9 (VP-042_en) v1.3: EP-03 Natural Earth progressive maps, +6dB BGM, varied Pan/Tilt/Zoom-Out moves, Wipe/SoftOpen/Cut/Crossfade transitions, and additional VF footage.",
+  "pictures": {
+    "PL-301": {
+      "file": "plates/PL-301_title-ontos.png"
+    },
+    "PL-303": {
+      "file": "plates/PL-303_ontos-callout.png"
+    },
+    "PL-304": {
+      "file": "plates/PL-304_three-forces-16x9.jpg"
+    },
+    "PL-305": {
+      "file": "plates/PL-305_macov-survey.png"
+    },
+    "PL-313": {
+      "file": "plates/PL-313_le-xuan-kien.png"
+    },
+    "PL-331": {
+      "file": "plates/PL-331_arvn20-hdr.png"
+    },
+    "PL-332": {
+      "file": "plates/PL-332_terrain-1967-badge.png"
+    },
+    "PL-333": {
+      "file": "plates/PL-333_readiness-90-badge.png"
+    },
+    "PL-334": {
+      "file": "plates/PL-334_lvtp-1962-badge.png"
+    },
+    "PL-335": {
+      "file": "plates/PL-335_benhet-hdr.png"
+    },
+    "PL-337": {
+      "file": "plates/PL-337_t54-848-hdr.png"
+    },
+    "PL-338": {
+      "file": "plates/PL-334b_sheridan-train-badge.png"
+    },
+    "PL-340": {
+      "file": "plates/PL-339a_s03-vf01-badge.png"
+    },
+    "PL-341": {
+      "file": "plates/PL-339b_s05-vf03-badge.png"
+    },
+    "PL-342": {
+      "file": "plates/PL-339c_s07-vf05-badge.png"
+    },
+    "PL-343": {
+      "file": "plates/PL-339d_s13-vf04-badge.png"
+    },
+    "PL-345": {
+      "file": "plates/PL-345_s04a-text-ov.png"
+    },
+    "PL-346": {
+      "file": "plates/PL-346_s04b-title-ov.png"
+    },
+    "PL-347": {
+      "file": "plates/PL-347_s10-badge.png"
+    },
+    "PL-348": {
+      "file": "plates/PL-348_s12-badge.png"
+    },
+    "PL-349": {
+      "file": "plates/PL-349_s19-badge.png"
+    },
+    "PL-350": {
+      "file": "plates/PL-350_s20-badge.png"
+    },
+    "PL-351": {
+      "file": "plates/PL-351_s22-badge.png"
+    },
+    "PL-352": {
+      "file": "plates/PL-352_s24-badge.png"
+    },
+    "PL-353": {
+      "file": "plates/PL-353_s26-cia-ov.png"
+    },
+    "PL-354": {
+      "file": "plates/PL-354_s09-ov.png"
+    },
+    "PL-355": {
+      "file": "plates/PL-355_s14-ov.png"
+    },
+    "PL-357": {
+      "file": "plates/PL-357_s28-ov.png"
+    },
+    "PL-358": {
+      "file": "plates/PL-358_s30-ov.png"
+    },
+    "PL-359": {
+      "file": "plates/PL-359_s32a-ov.png"
+    },
+    "PL-360": {
+      "file": "plates/PL-360_s32b-ov.png"
+    },
+    "PL-361": {
+      "file": "plates/PL-361_s33-ov.png"
+    },
+    "PL-362": {
+      "file": "plates/PL-362_s34-sources-ov.png"
+    },
+    "PL-363": {
+      "file": "plates/PL-363_s35-endscreen-ov.png"
+    },
+    "PL-364a": {
+      "file": "plates/PL-364_map202_stage1.png"
+    },
+    "PL-364b": {
+      "file": "plates/PL-364_map202_stage2.png"
+    },
+    "PL-364c": {
+      "file": "plates/PL-364_map202_stage3.png"
+    },
+    "PL-365a": {
+      "file": "plates/PL-365_maplv_stage1.png"
+    },
+    "PL-365b": {
+      "file": "plates/PL-365_maplv_stage2.png"
+    },
+    "PL-365c": {
+      "file": "plates/PL-365_maplv_stage3.png"
+    },
+    "PL-366a": {
+      "file": "plates/PL-366_mapbh_stage1.png"
+    },
+    "PL-366b": {
+      "file": "plates/PL-366_mapbh_stage2.png"
+    },
+    "PL-366c": {
+      "file": "plates/PL-366_mapbh_stage3.png"
+    },
+    "PL-368": {
+      "file": "plates/PL-368_s02b-badge.png"
+    },
+    "PL-369": {
+      "file": "plates/PL-369_s08b-ov.png"
+    },
+    "PL-370": {
+      "file": "plates/PL-370_s18a-m114-ov.png"
+    },
+    "PL-371": {
+      "file": "plates/PL-371_s18b-m113-ov.png"
+    },
+    "PL-372": {
+      "file": "plates/PL-372_s23b-sher-ov.png"
+    }
+  },
+  "clips": {
+    "PL-401": "plates/PL-401_vf11-16x9.mp4",
+    "PL-402": "plates/PL-402_vf01-m113-16x9.mp4",
+    "PL-403": "plates/PL-403_vf03-m48dust-16x9.mp4",
+    "PL-404": "plates/PL-404_vf07-mud-16x9.mp4",
+    "PL-405": "plates/PL-405_vf05-m48-16x9.mp4",
+    "PL-406": "plates/PL-406_vf04-acav-16x9.mp4",
+    "PL-407": "plates/PL-407_vf02-m113logs-16x9.mp4",
+    "PL-408": "plates/PL-408_vf06-m113field-16x9.mp4",
+    "PL-409": "plates/PL-409_vf10-lvtp-16x9.mp4",
+    "PL-410": "plates/PL-410_vf08-sheridan-16x9.mp4",
+    "PL-411": "plates/PL-411_vf11-duo-16x9.mp4",
+    "PL-412": "plates/PL-412_vf05-patton-16x9.mp4",
+    "PL-413": "plates/PL-413_vf01-climb-16x9.mp4",
+    "PL-414": "plates/PL-414_vf09-turret-16x9.mp4",
+    "PL-415": "plates/PL-415_vf07-oki-bed-16x9.mp4",
+    "PL-416": "plates/PL-416_endscreen-bed-16x9.mp4",
+    "PL-417": "plates/PL-417_cam-map-202.mp4",
+    "PL-418": "plates/PL-418_cam-map-lv.mp4",
+    "PL-419": "plates/PL-419_cam-map-bh.mp4",
+    "PL-420": "plates/PL-420_cam-s02a.mp4",
+    "PL-421": "plates/PL-421_cam-s04b.mp4",
+    "PL-422": "plates/PL-422_cam-s08a.mp4",
+    "PL-423": "plates/PL-423_cam-s09.mp4",
+    "PL-424": "plates/PL-424_cam-s10.mp4",
+    "PL-425": "plates/PL-425_cam-s12.mp4",
+    "PL-426": "plates/PL-426_cam-s14.mp4",
+    "PL-427": "plates/PL-427_cam-s17.mp4",
+    "PL-428": "plates/PL-428_cam-s18a.mp4",
+    "PL-429": "plates/PL-429_cam-s19.mp4",
+    "PL-430": "plates/PL-430_cam-s20.mp4",
+    "PL-431": "plates/PL-431_cam-s22.mp4",
+    "PL-432": "plates/PL-432_cam-s24a.mp4",
+    "PL-433": "plates/PL-433_cam-s24b.mp4",
+    "PL-434": "plates/PL-434_cam-s26.mp4",
+    "PL-435": "plates/PL-435_cam-s27.mp4",
+    "PL-436": "plates/PL-436_cam-s28.mp4",
+    "PL-437": "plates/PL-437_cam-s30.mp4",
+    "PL-438": "plates/PL-438_cam-s31.mp4",
+    "PL-439": "plates/PL-439_cam-s32a.mp4",
+    "PL-440": "plates/PL-440_cam-s33a.mp4",
+    "PL-441": "plates/PL-441_cam-s33b.mp4",
+    "PL-442": "plates/PL-442_cam-s34.mp4"
+  },
+  "loudness": {
+    "lufs": -14,
+    "true_peak_db": -1.5
+  },
+  "tracks": [
+    {
+      "name": "Pictures",
+      "kind": "video",
+      "clips": [
+        {
+          "id": "S01",
+          "start": 0.0,
+          "end": 6.4,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-401",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
+          }
+        },
+        {
+          "id": "S02a",
+          "start": 6.4,
+          "end": 13.3,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-420",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "S02b",
+          "start": 13.3,
+          "end": 17.6,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-411",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.08
+          }
+        },
+        {
+          "id": "S03",
+          "start": 17.6,
+          "end": 21.4,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-402",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
+          },
+          "transition": {
+            "fx": "wipe",
+            "seconds": 0.45
+          }
+        },
+        {
+          "id": "S04a",
+          "start": 21.4,
+          "end": 28.5,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-304",
+            "dz": 0.0,
+            "source": "none"
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "S04b",
+          "start": 28.5,
+          "end": 33.1,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-421",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
+          },
+          "transition": {
+            "fx": "soft-open",
+            "seconds": 0.55
+          }
+        },
+        {
+          "id": "S05",
+          "start": 33.1,
+          "end": 41.3,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-403",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
+          },
+          "transition": {
+            "fx": "wipe",
+            "seconds": 0.45
+          }
+        },
+        {
+          "id": "S06",
+          "start": 41.3,
+          "end": 55.6,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-404",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "S07",
+          "start": 55.6,
+          "end": 62.9,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-405",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
+          },
+          "transition": {
+            "fx": "wipe",
+            "seconds": 0.45
+          }
+        },
+        {
+          "id": "S08a",
+          "start": 62.9,
+          "end": 68.0,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-422",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "S08b",
+          "start": 68.0,
+          "end": 78.8,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-412",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "S09",
+          "start": 78.8,
+          "end": 89.8,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-423",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
+          },
+          "transition": {
+            "fx": "wipe",
+            "seconds": 0.45
+          }
+        },
+        {
+          "id": "S10",
+          "start": 89.8,
+          "end": 96.4,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-424",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.08
+          }
+        },
+        {
+          "id": "S11",
+          "start": 96.4,
+          "end": 107.2,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-417",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
+          },
+          "transition": {
+            "fx": "wipe",
+            "seconds": 0.45
+          }
+        },
+        {
+          "id": "S12",
+          "start": 107.2,
+          "end": 112.5,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-425",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "S13",
+          "start": 112.5,
+          "end": 125.1,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-406",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
+          },
+          "transition": {
+            "fx": "soft-open",
+            "seconds": 0.55
+          }
+        },
+        {
+          "id": "S14",
+          "start": 125.1,
+          "end": 139.9,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-426",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "S15",
+          "start": 139.9,
+          "end": 152.9,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-407",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
+          },
+          "transition": {
+            "fx": "wipe",
+            "seconds": 0.45
+          }
+        },
+        {
+          "id": "S16",
+          "start": 152.9,
+          "end": 160.1,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-408",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.08
+          }
+        },
+        {
+          "id": "S17",
+          "start": 160.1,
+          "end": 181.6,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-427",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
+          },
+          "transition": {
+            "fx": "soft-open",
+            "seconds": 0.55
+          }
+        },
+        {
+          "id": "S18a",
+          "start": 181.6,
+          "end": 189.2,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-428",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
+          },
+          "transition": {
+            "fx": "wipe",
+            "seconds": 0.45
+          }
+        },
+        {
+          "id": "S18b",
+          "start": 189.2,
+          "end": 203.8,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-413",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
+          },
+          "transition": {
+            "fx": "wipe",
+            "seconds": 0.45
+          }
+        },
+        {
+          "id": "S19",
+          "start": 203.8,
+          "end": 214.2,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-429",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.08
+          }
+        },
+        {
+          "id": "S20",
+          "start": 214.2,
+          "end": 226.0,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-430",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
+          },
+          "transition": {
+            "fx": "soft-open",
+            "seconds": 0.55
+          }
+        },
+        {
+          "id": "S21",
+          "start": 226.0,
+          "end": 230.6,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-409",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
+          },
+          "transition": {
+            "fx": "wipe",
+            "seconds": 0.45
+          }
+        },
+        {
+          "id": "S22",
+          "start": 230.6,
+          "end": 247.5,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-431",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "S23a",
+          "start": 247.5,
+          "end": 252.0,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-410",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
+          },
+          "transition": {
+            "fx": "wipe",
+            "seconds": 0.45
+          }
+        },
+        {
+          "id": "S23b",
+          "start": 252.0,
+          "end": 259.6,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-414",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.08
+          }
+        },
+        {
+          "id": "S24a",
+          "start": 259.6,
+          "end": 273.3,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-432",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
+          },
+          "transition": {
+            "fx": "soft-open",
+            "seconds": 0.55
+          }
+        },
+        {
+          "id": "S24b",
+          "start": 273.3,
+          "end": 281.4,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-433",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "S25",
+          "start": 281.4,
+          "end": 293.6,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-418",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
+          },
+          "transition": {
+            "fx": "wipe",
+            "seconds": 0.45
+          }
+        },
+        {
+          "id": "S26",
+          "start": 293.6,
+          "end": 311.5,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-434",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "S27",
+          "start": 311.5,
+          "end": 332.5,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-435",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
+          },
+          "transition": {
+            "fx": "soft-open",
+            "seconds": 0.55
+          }
+        },
+        {
+          "id": "S28",
+          "start": 332.5,
+          "end": 342.4,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-436",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
+          },
+          "transition": {
+            "fx": "wipe",
+            "seconds": 0.45
+          }
+        },
+        {
+          "id": "S29",
+          "start": 342.4,
+          "end": 355.0,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-419",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
+          },
+          "transition": {
+            "fx": "wipe",
+            "seconds": 0.45
+          }
+        },
+        {
+          "id": "S30",
+          "start": 355.0,
+          "end": 374.2,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-437",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "S31",
+          "start": 374.2,
+          "end": 397.8,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-438",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
+          },
+          "transition": {
+            "fx": "soft-open",
+            "seconds": 0.55
+          }
+        },
+        {
+          "id": "S32a",
+          "start": 397.8,
+          "end": 409.1,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-439",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
+          },
+          "transition": {
+            "fx": "wipe",
+            "seconds": 0.45
+          }
+        },
+        {
+          "id": "S32b",
+          "start": 409.1,
+          "end": 421.8,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-415",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
+          },
+          "transition": {
+            "fx": "wipe",
+            "seconds": 0.45
+          }
+        },
+        {
+          "id": "S33a",
+          "start": 421.8,
+          "end": 433.8,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-440",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
+          },
+          "transition": {
+            "fx": "soft-open",
+            "seconds": 0.55
+          }
+        },
+        {
+          "id": "S33b",
+          "start": 433.8,
+          "end": 442.5,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-441",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "S34",
+          "start": 442.5,
+          "end": 453.5,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-442",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.1,
+              0.1
+            ]
+          },
+          "transition": {
+            "fx": "soft-open",
+            "seconds": 0.55
+          }
+        },
+        {
+          "id": "S35",
+          "start": 453.5,
+          "end": 468.5,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "PL-416",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.12,
+              0.12
+            ]
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "name": "Editorial Overlay",
+      "kind": "overlay",
+      "clips": [
+        {
+          "id": "hdr-S01",
+          "start": 0.0,
+          "end": 6.4,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-301",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S02a",
+          "start": 6.4,
+          "end": 13.3,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-303",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S02b",
+          "start": 13.3,
+          "end": 17.6,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-368",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S03",
+          "start": 17.6,
+          "end": 21.4,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-340",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S04a",
+          "start": 21.4,
+          "end": 28.5,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-345",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S04b",
+          "start": 28.5,
+          "end": 33.1,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-346",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S05",
+          "start": 33.1,
+          "end": 41.3,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-341",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S06",
+          "start": 41.3,
+          "end": 55.6,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-305",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S07",
+          "start": 55.6,
+          "end": 62.9,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-342",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S08a",
+          "start": 62.9,
+          "end": 68.0,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-331",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S08b",
+          "start": 68.0,
+          "end": 78.8,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-369",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S09",
+          "start": 78.8,
+          "end": 89.8,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-354",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S10",
+          "start": 89.8,
+          "end": 96.4,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-347",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S11-1",
+          "start": 96.4,
+          "end": 107.2,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-364a",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop"
+          }
+        },
+        {
+          "id": "hdr-S11-2",
+          "start": 98.8,
+          "end": 107.2,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-364b",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S11-3",
+          "start": 101.0,
+          "end": 107.2,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-364c",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S12",
+          "start": 107.2,
+          "end": 112.5,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-348",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S13",
+          "start": 112.5,
+          "end": 125.1,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-343",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S14",
+          "start": 125.1,
+          "end": 139.9,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-355",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S15",
+          "start": 139.9,
+          "end": 152.9,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-332",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S16",
+          "start": 152.9,
+          "end": 160.1,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-333",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S17",
+          "start": 160.1,
+          "end": 181.6,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-313",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S18a",
+          "start": 181.6,
+          "end": 189.2,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-370",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S18b",
+          "start": 189.2,
+          "end": 203.8,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-371",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S19",
+          "start": 203.8,
+          "end": 214.2,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-349",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S20",
+          "start": 214.2,
+          "end": 226.0,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-350",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S21",
+          "start": 226.0,
+          "end": 230.6,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-334",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S22",
+          "start": 230.6,
+          "end": 247.5,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-351",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S23a",
+          "start": 247.5,
+          "end": 252.0,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-338",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S23b",
+          "start": 252.0,
+          "end": 259.6,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-372",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S24a",
+          "start": 259.6,
+          "end": 273.3,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-352",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S24b",
+          "start": 273.3,
+          "end": 281.4,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-352",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S25-1",
+          "start": 281.4,
+          "end": 293.6,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-365a",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop"
+          }
+        },
+        {
+          "id": "hdr-S25-2",
+          "start": 283.6,
+          "end": 293.6,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-365b",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S25-3",
+          "start": 286.0,
+          "end": 293.6,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-365c",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S26",
+          "start": 293.6,
+          "end": 311.5,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-353",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S27",
+          "start": 311.5,
+          "end": 332.5,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-335",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S28",
+          "start": 332.5,
+          "end": 342.4,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-357",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S29-1",
+          "start": 342.4,
+          "end": 355.0,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-366a",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop"
+          }
+        },
+        {
+          "id": "hdr-S29-2",
+          "start": 344.6,
+          "end": 355.0,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-366b",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S29-3",
+          "start": 347.2,
+          "end": 355.0,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-366c",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S30",
+          "start": 355.0,
+          "end": 374.2,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-358",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S31",
+          "start": 374.2,
+          "end": 397.8,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-337",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S32a",
+          "start": 397.8,
+          "end": 409.1,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-359",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S32b",
+          "start": 409.1,
+          "end": 421.8,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-360",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S33a",
+          "start": 421.8,
+          "end": 433.8,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-361",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S33b",
+          "start": 433.8,
+          "end": 442.5,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-361",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S34",
+          "start": 442.5,
+          "end": 453.5,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-362",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "hdr-S35",
+          "start": 453.5,
+          "end": 468.5,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-363",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Voice",
+      "kind": "voice",
+      "clips": [
+        {
+          "id": "T01",
+          "audio": "../../assets/audio/T01_narrator_b01_01.mp3",
+          "text": "Well... that's certainly one way to stand out in a parking lot.",
+          "start": 1.5
+        },
+        {
+          "id": "T02",
+          "audio": "../../assets/audio/T02_narrator_b01_02.mp3",
+          "text": "Meet the M50 Ontos — an armored tracked vehicle carrying six heavy recoilless rifles.",
+          "start": 6.8
+        },
+        {
+          "id": "T03",
+          "audio": "../../assets/audio/T03_narrator_b01_03.mp3",
+          "text": "Marines originally fielded it to hunt enemy tanks.",
+          "start": 13.62
+        },
+        {
+          "id": "T04",
+          "audio": "../../assets/audio/T04_narrator_b02_01.mp3",
+          "text": "Yet helicopters and infantry weren't the whole war.",
+          "start": 18.0
+        },
+        {
+          "id": "T05",
+          "audio": "../../assets/audio/T05_narrator_b02_02.mp3",
+          "text": "American, South Vietnamese, and North Vietnamese forces all sent very different armor into the mud.",
+          "start": 21.85
+        },
+        {
+          "id": "T06",
+          "audio": "../../assets/audio/T06_narrator_b02_03.mp3",
+          "text": "So why did early planners doubt tanks belonged here at all?",
+          "start": 28.9
+        },
+        {
+          "id": "T07",
+          "audio": "../../assets/audio/T07_narrator_b03_01.mp3",
+          "text": "Before 1965, American armor schools barely taught Vietnam, leaving early tanks parked behind.",
+          "start": 33.55
+        },
+        {
+          "id": "T08",
+          "audio": "../../assets/audio/T08_narrator_b03_02.mp3",
+          "text": "Then a 1967 survey rated terrain 61% workable dry, and 46% wet — with organic support.",
+          "start": 41.75
+        },
+        {
+          "id": "T09",
+          "audio": "../../assets/audio/T09_narrator_b03_03.mp3",
+          "text": "Fair enough... though the mud disagreed.",
+          "start": 51.05
+        },
+        {
+          "id": "T10",
+          "audio": "../../assets/audio/T10_narrator_b04_01.mp3",
+          "text": "Marine M48 tanks landed at Da Nang in 1965, followed by Army units.",
+          "start": 56.05
+        },
+        {
+          "id": "T11",
+          "audio": "../../assets/audio/T11_narrator_b04_02.mp3",
+          "text": "In 1971, South Vietnam's 20th Armor converted to them.",
+          "start": 63.35
+        },
+        {
+          "id": "T12",
+          "audio": "../../assets/audio/T12_narrator_b04_03.mp3",
+          "text": "American records noted a genuine hurdle: Vietnamese had no ready term for its ballistic computer, briefly translating it as an adding machine.",
+          "start": 68.4
+        },
+        {
+          "id": "T13",
+          "audio": "../../assets/audio/T13_narrator_b05_01.mp3",
+          "text": "Beside the heavy Pattons stood the lighter M41.",
+          "start": 79.25
+        },
+        {
+          "id": "T14",
+          "audio": "../../assets/audio/T14_narrator_b05_02.mp3",
+          "text": "South Vietnam fielded five squadrons by late 1965, from Saigon to Laos.",
+          "start": 83.3
+        },
+        {
+          "id": "T15",
+          "audio": "../../assets/audio/T15_narrator_b05_03.mp3",
+          "text": "Yet North Vietnamese units also captured an M41-A1 to train crews.",
+          "start": 90.25
+        },
+        {
+          "id": "T16",
+          "audio": "../../assets/audio/T16_narrator_b06_01.mp3",
+          "text": "North Vietnam didn't wait for American tanks to land.",
+          "start": 96.85
+        },
+        {
+          "id": "T17",
+          "audio": "../../assets/audio/T17_narrator_b06_02.mp3",
+          "text": "In October 1959, it founded its first tank regiment, the 202.",
+          "start": 100.85
+        },
+        {
+          "id": "T18",
+          "audio": "../../assets/audio/T18_narrator_b06_03.mp3",
+          "text": "That was nearly six years before Marines landed their Pattons at Da Nang.",
+          "start": 107.65
+        },
+        {
+          "id": "T19",
+          "audio": "../../assets/audio/T19_narrator_b07_01.mp3",
+          "text": "Still, heavy tanks couldn't carry infantry across flooded rice fields.",
+          "start": 114.5
+        },
+        {
+          "id": "T20",
+          "audio": "../../assets/audio/T20_narrator_b07_02.mp3",
+          "text": "That job fell to an aluminum carrier: the M113.",
+          "start": 119.75
+        },
+        {
+          "id": "T21",
+          "audio": "../../assets/audio/T21_narrator_b07_03.mp3",
+          "text": "At Ap Bac in early 1963, at least 14 gunners were killed.",
+          "start": 125.55
+        },
+        {
+          "id": "T22",
+          "audio": "../../assets/audio/T22_narrator_b07_04.mp3",
+          "text": "So South Vietnamese regiments added 46 armor shields — creating the design American units later called ACAV.",
+          "start": 131.3
+        },
+        {
+          "id": "T23",
+          "audio": "../../assets/audio/T23_narrator_b08_01.mp3",
+          "text": "Shields weren't the only improvisation.",
+          "start": 140.35
+        },
+        {
+          "id": "T24",
+          "audio": "../../assets/audio/T24_narrator_b08_02.mp3",
+          "text": "Official American histories describe South Vietnamese mechanics between 1963 and 1965 maintaining over 90% readiness.",
+          "start": 143.35
+        },
+        {
+          "id": "T25",
+          "audio": "../../assets/audio/T25_narrator_b08_03.mp3",
+          "text": "Without standard recovery trucks or spare shipments, field ingenuity kept broken metal moving.",
+          "start": 153.35
+        },
+        {
+          "id": "T26",
+          "audio": "../../assets/audio/T26_narrator_b09_01.mp3",
+          "text": "Years later, on a very different front in Laos, North Vietnamese crews faced their own mechanical wall.",
+          "start": 160.55
+        },
+        {
+          "id": "T27",
+          "audio": "../../assets/audio/T27_narrator_b09_02.mp3",
+          "text": "During the 1969 march, severe track and wheel failures crippled nearly the entire unit.",
+          "start": 167.9
+        },
+        {
+          "id": "T28",
+          "audio": "../../assets/audio/T28_narrator_b09_03.mp3",
+          "text": "Yet Vietnamese armor accounts record crews and support trucks still getting 10 of 11 tanks there.",
+          "start": 174.9
+        },
+        {
+          "id": "T29",
+          "audio": "../../assets/audio/T29_narrator_b10_01.mp3",
+          "text": "Not every carrier kept rolling, though.",
+          "start": 182.05
+        },
+        {
+          "id": "T30",
+          "audio": "../../assets/audio/T30_narrator_b10_02.mp3",
+          "text": "While the M113 thrived, the newer M114 scout vehicle bogged down climbing muddy banks.",
+          "start": 185.1
+        },
+        {
+          "id": "T31",
+          "audio": "../../assets/audio/T31_narrator_b10_03.mp3",
+          "text": "South Vietnam replaced theirs in 1964.",
+          "start": 192.7
+        },
+        {
+          "id": "T32",
+          "audio": "../../assets/audio/T32_narrator_b10_04.mp3",
+          "text": "The American Army finally dropped it in 1973. Paperwork took a little longer.",
+          "start": 197.4
+        },
+        {
+          "id": "T33",
+          "audio": "../../assets/audio/T33_narrator_b11_01.mp3",
+          "text": "That returns us to our six-barreled curiosity.",
+          "start": 204.25
+        },
+        {
+          "id": "T34",
+          "audio": "../../assets/audio/T34_narrator_b11_02.mp3",
+          "text": "Built for anti-tank battalions, Marines shrank Ontos units by late 1967.",
+          "start": 208.05
+        },
+        {
+          "id": "T35",
+          "audio": "../../assets/audio/T35_narrator_b11_03.mp3",
+          "text": "Then came Hue in February 1968.",
+          "start": 215.2
+        },
+        {
+          "id": "T36",
+          "audio": "../../assets/audio/T36_narrator_b11_04.mp3",
+          "text": "During intense street battles, Marine leaders counted on it to clear paths through masonry walls.",
+          "start": 219.35
+        },
+        {
+          "id": "T37",
+          "audio": "../../assets/audio/T37_narrator_b12_01.mp3",
+          "text": "Or look at this 45 short-ton Marine landing tractor.",
+          "start": 226.45
+        },
+        {
+          "id": "T38",
+          "audio": "../../assets/audio/T38_narrator_b12_02.mp3",
+          "text": "Notice where those Marines are sitting? Right on the roof.",
+          "start": 231.05
+        },
+        {
+          "id": "T39",
+          "audio": "../../assets/audio/T39_narrator_b12_03.mp3",
+          "text": "A photograph alone can't prove each rider's motive.",
+          "start": 234.8
+        },
+        {
+          "id": "T40",
+          "audio": "../../assets/audio/T40_narrator_b12_04.mp3",
+          "text": "Yet Marine Brigadier General William Weise recalled troops avoided riding inside because fuel tanks ran beneath the floor in mine-heavy terrain.",
+          "start": 238.85
+        },
+        {
+          "id": "T41",
+          "audio": "../../assets/audio/T41_narrator_b13_01.mp3",
+          "text": "Then there was the M551 Sheridan.",
+          "start": 247.95
+        },
+        {
+          "id": "T42",
+          "audio": "../../assets/audio/T42_narrator_b13_02.mp3",
+          "text": "When commanders earlier saw it lacking main ammunition, one called it a $300,000 machine gun platform.",
+          "start": 251.4
+        },
+        {
+          "id": "T43",
+          "audio": "../../assets/audio/T43_narrator_b13_03.mp3",
+          "text": "That procurement joke ended fast in combat.",
+          "start": 261.6
+        },
+        {
+          "id": "T44",
+          "audio": "../../assets/audio/T44_narrator_b13_04.mp3",
+          "text": "On February 15, 1969, its first action triggered a devastating blast from combustible shell casings.",
+          "start": 265.5
+        },
+        {
+          "id": "T45",
+          "audio": "../../assets/audio/T45_narrator_b13_05.mp3",
+          "text": "Other crews later praised its canister firepower, yet that first shock shook unit confidence.",
+          "start": 273.75
+        },
+        {
+          "id": "T46",
+          "audio": "../../assets/audio/T46_narrator_b14_01.mp3",
+          "text": "Meanwhile, heavy steel had already crossed from North Vietnam.",
+          "start": 281.85
+        },
+        {
+          "id": "T47",
+          "audio": "../../assets/audio/T47_narrator_b14_02.mp3",
+          "text": "In 1967, Battalion 198 drove 22 PT-76 tanks south.",
+          "start": 286.45
+        },
+        {
+          "id": "T48",
+          "audio": "../../assets/audio/T48_narrator_b14_03.mp3",
+          "text": "Before Lang Vei in February 1968, local Van Kieu villagers built bamboo rafts and carried shells across the Se Pon River.",
+          "start": 294.05
+        },
+        {
+          "id": "T49",
+          "audio": "../../assets/audio/T49_narrator_b14_04.mp3",
+          "text": "Weeks later, declassified CIA photo analysts spotted those tracks and three tanks.",
+          "start": 304.1
+        },
+        {
+          "id": "T50",
+          "audio": "../../assets/audio/T50_narrator_b15_01.mp3",
+          "text": "A year later came Ben Het, March 1969.",
+          "start": 311.95
+        },
+        {
+          "id": "T51",
+          "audio": "../../assets/audio/T51_narrator_b15_02.mp3",
+          "text": "People often call it the war's only tank-on-tank battle.",
+          "start": 316.7
+        },
+        {
+          "id": "T52",
+          "audio": "../../assets/audio/T52_narrator_b15_03.mp3",
+          "text": "Both American and Vietnamese records confirm losses on both sides, including two American tankers killed.",
+          "start": 321.25
+        },
+        {
+          "id": "T53",
+          "audio": "../../assets/audio/T53_narrator_b15_04.mp3",
+          "text": "It was only the sole clash involving American tanks.",
+          "start": 328.8
+        },
+        {
+          "id": "T54",
+          "audio": "../../assets/audio/T54_narrator_b16_01.mp3",
+          "text": "After 1971, North Vietnam mechanized Regiment 202 with Soviet BTR-50 and Chinese K-63 carriers.",
+          "start": 332.95
+        },
+        {
+          "id": "T55",
+          "audio": "../../assets/audio/T55_narrator_b16_02.mp3",
+          "text": "Like American designs, amphibious steel had real limits.",
+          "start": 342.85
+        },
+        {
+          "id": "T56",
+          "audio": "../../assets/audio/T56_narrator_b16_03.mp3",
+          "text": "Crossing the Ben Hai River in April 1972, many vehicles ran aground and suffered bombing in the open.",
+          "start": 347.55
+        },
+        {
+          "id": "T57",
+          "audio": "../../assets/audio/T57_narrator_b17_01.mp3",
+          "text": "Across Quang Tri that same spring, medium tanks collided.",
+          "start": 355.45
+        },
+        {
+          "id": "T58",
+          "audio": "../../assets/audio/T58_narrator_b17_02.mp3",
+          "text": "North Vietnam's 36-ton T-54 and T-55 tanks met South Vietnamese M48A3s.",
+          "start": 360.35
+        },
+        {
+          "id": "T59",
+          "audio": "../../assets/audio/T59_narrator_b17_03.mp3",
+          "text": "Both sides' records confirm steep losses — far from an infantry-only war.",
+          "start": 368.4
+        },
+        {
+          "id": "T60",
+          "audio": "../../assets/audio/T60_narrator_b18_01.mp3",
+          "text": "By 1975, North Vietnam concentrated over 500 armored vehicles.",
+          "start": 374.65
+        },
+        {
+          "id": "T61",
+          "audio": "../../assets/audio/T61_narrator_b18_02.mp3",
+          "text": "On April 30, tank 390, tank 843, and carrier R15 reached Independence Palace in Saigon.",
+          "start": 381.3
+        },
+        {
+          "id": "T62",
+          "audio": "../../assets/audio/T62_narrator_b18_03.mp3",
+          "text": "Today they stand in museums, leaving one question: what actually kept hundreds of machines running?",
+          "start": 390.05
+        },
+        {
+          "id": "T63",
+          "audio": "../../assets/audio/T63_narrator_b19_01.mp3",
+          "text": "Even America's vast supply chain only met 50 to 60 percent of armor spare demands.",
+          "start": 398.25
+        },
+        {
+          "id": "T64",
+          "audio": "../../assets/audio/T64_narrator_b19_02.mp3",
+          "text": "Mechanics filled the rest by stripping wrecks and scrounging Saigon depots.",
+          "start": 404.35
+        },
+        {
+          "id": "T65",
+          "audio": "../../assets/audio/T65_narrator_b19_03.mp3",
+          "text": "And after the war, auditors opened 26 acres of containers in Okinawa lacking inventory lists.",
+          "start": 409.55
+        },
+        {
+          "id": "T66",
+          "audio": "../../assets/audio/T66_narrator_b19_04.mp3",
+          "text": "The parts were there. The inventory was not.",
+          "start": 417.0
+        },
+        {
+          "id": "T67",
+          "audio": "../../assets/audio/T67_narrator_b20_01.mp3",
+          "text": "In the end, steel never crossed Vietnam by itself.",
+          "start": 422.25
+        },
+        {
+          "id": "T68",
+          "audio": "../../assets/audio/T68_narrator_b20_02.mp3",
+          "text": "From mud-caked American Pattons to mechanics on both Vietnamese sides, human grit kept metal moving.",
+          "start": 426.7
+        },
+        {
+          "id": "T69",
+          "audio": "../../assets/audio/T69_narrator_b20_03.mp3",
+          "text": "A tank looks impressive in a museum. Keeping it alive is another story.",
+          "start": 434.3
+        },
+        {
+          "id": "T70",
+          "audio": "../../assets/audio/T70_narrator_b22_01.mp3",
+          "text": "Next, see what infantry carried beside this armor in our Weapons episode.",
+          "start": 455.5
+        }
+      ]
+    },
+    {
+      "name": "Score",
+      "kind": "bgm",
+      "clips": [
+        {
+          "id": "bgm-01-open",
+          "sound": "BGM-24",
+          "start": 0.0,
+          "end": 55.6,
+          "below_voice_db": 10.0,
+          "fade_in": 0.3,
+          "fade_out": 0.6,
+          "loop": true
+        },
+        {
+          "id": "bgm-02-hist",
+          "sound": "BGM-23",
+          "start": 55.6,
+          "end": 112.5,
+          "below_voice_db": 10.0,
+          "fade_in": 0.6,
+          "fade_out": 1.2,
+          "loop": true
+        },
+        {
+          "id": "bgm-03-apbac",
+          "sound": "BGM-22",
+          "start": 114.2,
+          "end": 160.1,
+          "below_voice_db": 15.0,
+          "fade_in": 0.8,
+          "fade_out": 0.8,
+          "loop": true
+        },
+        {
+          "id": "bgm-04-laos",
+          "sound": "BGM-25",
+          "start": 160.1,
+          "end": 181.6,
+          "below_voice_db": 12.0,
+          "fade_in": 0.6,
+          "fade_out": 0.6,
+          "loop": true
+        },
+        {
+          "id": "bgm-05-m114",
+          "sound": "BGM-24",
+          "start": 181.6,
+          "end": 214.2,
+          "below_voice_db": 10.0,
+          "fade_in": 0.4,
+          "fade_out": 0.8,
+          "loop": true
+        },
+        {
+          "id": "bgm-06-hue-lvtp",
+          "sound": "BGM-22",
+          "start": 215.1,
+          "end": 247.5,
+          "below_voice_db": 15.0,
+          "fade_in": 0.7,
+          "fade_out": 0.6,
+          "loop": true
+        },
+        {
+          "id": "bgm-07-sher-irony",
+          "sound": "BGM-24",
+          "start": 247.5,
+          "end": 259.6,
+          "below_voice_db": 10.0,
+          "fade_in": 0.3,
+          "fade_out": 0.8,
+          "loop": true
+        },
+        {
+          "id": "bgm-08-combat",
+          "sound": "BGM-22",
+          "start": 261.2,
+          "end": 374.2,
+          "below_voice_db": 15.0,
+          "fade_in": 0.9,
+          "fade_out": 0.8,
+          "loop": true
+        },
+        {
+          "id": "bgm-09-1975",
+          "sound": "BGM-26",
+          "start": 374.2,
+          "end": 397.8,
+          "below_voice_db": 11.0,
+          "fade_in": 0.7,
+          "fade_out": 0.6,
+          "loop": true
+        },
+        {
+          "id": "bgm-10-supply",
+          "sound": "BGM-23",
+          "start": 397.8,
+          "end": 421.8,
+          "below_voice_db": 10.0,
+          "fade_in": 0.5,
+          "fade_out": 0.7,
+          "loop": true
+        },
+        {
+          "id": "bgm-11-close",
+          "sound": "BGM-11",
+          "start": 421.8,
+          "end": 468.5,
+          "below_voice_db": 9.0,
+          "fade_in": 0.8,
+          "fade_out": 3.5,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "name": "Spot Effects",
+      "kind": "sfx",
+      "clips": [
+        {
+          "id": "sfx-rt-00",
+          "sound": "SFX-25",
+          "start": 0.0,
+          "end": 15.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-01",
+          "sound": "SFX-25",
+          "start": 15.0,
+          "end": 30.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-02",
+          "sound": "SFX-25",
+          "start": 30.0,
+          "end": 45.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-03",
+          "sound": "SFX-25",
+          "start": 45.0,
+          "end": 60.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-04",
+          "sound": "SFX-25",
+          "start": 60.0,
+          "end": 75.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-05",
+          "sound": "SFX-25",
+          "start": 75.0,
+          "end": 90.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-06",
+          "sound": "SFX-25",
+          "start": 90.0,
+          "end": 105.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-07",
+          "sound": "SFX-25",
+          "start": 105.0,
+          "end": 120.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-08",
+          "sound": "SFX-25",
+          "start": 120.0,
+          "end": 135.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-09",
+          "sound": "SFX-25",
+          "start": 135.0,
+          "end": 150.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-10",
+          "sound": "SFX-25",
+          "start": 150.0,
+          "end": 165.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-11",
+          "sound": "SFX-25",
+          "start": 165.0,
+          "end": 180.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-12",
+          "sound": "SFX-25",
+          "start": 180.0,
+          "end": 195.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-13",
+          "sound": "SFX-25",
+          "start": 195.0,
+          "end": 210.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-14",
+          "sound": "SFX-25",
+          "start": 210.0,
+          "end": 225.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-15",
+          "sound": "SFX-25",
+          "start": 225.0,
+          "end": 240.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-16",
+          "sound": "SFX-25",
+          "start": 240.0,
+          "end": 255.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-17",
+          "sound": "SFX-25",
+          "start": 255.0,
+          "end": 270.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-18",
+          "sound": "SFX-25",
+          "start": 270.0,
+          "end": 285.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-19",
+          "sound": "SFX-25",
+          "start": 285.0,
+          "end": 300.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-20",
+          "sound": "SFX-25",
+          "start": 300.0,
+          "end": 315.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-21",
+          "sound": "SFX-25",
+          "start": 315.0,
+          "end": 330.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-22",
+          "sound": "SFX-25",
+          "start": 330.0,
+          "end": 345.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-23",
+          "sound": "SFX-25",
+          "start": 345.0,
+          "end": 360.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-24",
+          "sound": "SFX-25",
+          "start": 360.0,
+          "end": 375.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-25",
+          "sound": "SFX-25",
+          "start": 375.0,
+          "end": 390.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-26",
+          "sound": "SFX-25",
+          "start": 390.0,
+          "end": 405.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-27",
+          "sound": "SFX-25",
+          "start": 405.0,
+          "end": 420.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-28",
+          "sound": "SFX-25",
+          "start": 420.0,
+          "end": 435.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-29",
+          "sound": "SFX-25",
+          "start": 435.0,
+          "end": 450.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-30",
+          "sound": "SFX-25",
+          "start": 450.0,
+          "end": 465.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-31",
+          "sound": "SFX-25",
+          "start": 465.0,
+          "end": 468.5,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-open",
+          "sound": "SFX-51",
+          "start": 0.05,
+          "gain_db": -16
+        },
+        {
+          "id": "sfx-macov",
+          "sound": "SFX-28",
+          "start": 41.35,
+          "gain_db": -18
+        },
+        {
+          "id": "sfx-m41",
+          "sound": "SFX-51",
+          "start": 78.85,
+          "gain_db": -16
+        },
+        {
+          "id": "sfx-apbac-shift",
+          "sound": "SFX-48",
+          "start": 112.9,
+          "gain_db": -22
+        },
+        {
+          "id": "sfx-m114-tick",
+          "sound": "SFX-04",
+          "start": 197.1,
+          "gain_db": -18
+        },
+        {
+          "id": "sfx-hue-shift",
+          "sound": "SFX-48",
+          "start": 214.4,
+          "gain_db": -22
+        },
+        {
+          "id": "sfx-sher-shift",
+          "sound": "SFX-48",
+          "start": 259.9,
+          "gain_db": -22
+        },
+        {
+          "id": "sfx-cia-paper",
+          "sound": "SFX-28",
+          "start": 303.7,
+          "gain_db": -18
+        },
+        {
+          "id": "sfx-okinawa",
+          "sound": "SFX-04",
+          "start": 416.7,
+          "gain_db": -18
+        },
+        {
+          "id": "sfx-sources",
+          "sound": "SFX-05",
+          "start": 442.6,
+          "gain_db": -16
+        }
+      ]
+    }
+  ]
+}

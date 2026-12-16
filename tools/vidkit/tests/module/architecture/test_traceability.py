@@ -163,6 +163,7 @@ KNOWN_DEFECTS = {
     "the `t` of a layer's `keys` was read as scene seconds while every other time in a layer counts from its clip, so an overlay that starts late in a scene began its motion early (independent review of the vidkit docs, 2026-12-14)": ("test_regression_layer_keys_count_from_the_clip_start", None),
     "a named `look` or pack `ease` was refused on the timeline path because only `particle_presets` of the niche pack reached the scene reader (independent review of the vidkit docs, 2026-12-14)": ("test_regression_a_timeline_uses_the_pack_look_ease_and_default", None),
     "the fix of an unknown layer key named `video-keys`, a command that does not exist (independent review of the vidkit docs, 2026-12-14)": ("test_regression_unknown_layer_key_fix_names_a_command_that_exists", None),
+    "setting scene-level `source: \"none\"` skipped lint yet `_frame_layers` rendered literal \"none\" onto frames (video AMN-13 EP-06 preview review, 2026-12-16)": ("test_regression_scene_source_none_not_rendered", None),
 }
 
 

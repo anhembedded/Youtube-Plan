@@ -1,90 +1,165 @@
-# 03 — Bản Thiết kế Đạo diễn (Director Blueprint)
+# 03 — Bản Thiết kế Đạo diễn (Director Blueprint — Bản dài 16:9)
 
 <!-- SCHEMA: DIRECTORS_BLUEPRINT_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS -->
 - **Video:** The Tanks and Armored Vehicles of the Vietnam War (`tanks-and-armored-vehicles-of-vietnam-war`)
-- **Định dạng:** Bản dài tài liệu (16:9) <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Hồ sơ Đạo diễn (`ACTIVE_DIRECTING_PROFILE`):** [`Profile A: Short 9:16` / `Profile B: Long 16:9`]
+- **Định dạng:** Bản dài 16:9 <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
+- **Hồ sơ Đạo diễn (`ACTIVE_DIRECTING_PROFILE`):** `Profile B: Long 16:9` · **`REALIZATION_PROFILE`:** `Illustrated Military Field Guide` — *Machines with Character* (*Observation-led Discovery × Natural Amused Storyteller*, `T1/T4/T6` theo luật ngách trên nền `Dark Cinematic` linh hoạt [`D-217`](../../../../../Decisions/D-217_amn13-dark-cinematic-baseline-and-anti-container-principles.md) & [`Best-Practice-Visuals`](../../../Channel/Best-Practice-Visuals/README.md) `BP-01..BP-05`; tùy chọn tối đa `1–2` hình `T8` `"Technical reconstruction"` không chặn theo `Q-044` / [`SRC-585`](../../../Sources.md) & [`D-184`](../../../../../Decisions/D-184_ced01-master-look-disclosure-and-phase2-handoff.md))
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
-- **Ngày lập:** 2026-12-12 <!-- FORMAT: YYYY-MM-DD -->
+- **Ngày lập:** 2026-12-15 <!-- FORMAT: YYYY-MM-DD -->
 - **Cổng chất lượng:** `QG-3` / 🔴 `HG-1`
-- **Trạng thái:** 🟡 Draft [`🟡 Draft` / `REVISE` / `HOLD` / `PIVOT` / `BLOCKED` / `🟡 Chờ Owner duyệt (HG-1)` / `🟢 Owner đã duyệt (HG-1)`]
+- **Trạng thái:** 🟢 Owner đã duyệt (HG-1) <!-- ENUM: "🟡 Draft", "REVISE", "HOLD", "PIVOT", "BLOCKED", "🟡 Chờ Owner duyệt (HG-1)", "🟢 Owner đã duyệt (HG-1)" -->
+- **ARTIFACT_VERSION:** `1.1` — **`HG-1 LOCKED`** (`2026-12-15`, [`SRC-634`](../../../Sources.md) — *Directorial Experience & Entertainment Pass*, Revalidated theo `SRC-633`, giữ `Outline B` cải tiến và `VD-06`, đồng bộ `rules/03_STYLE_GUIDE.md` & `MANIFEST.md` `DAR/SAR`, `PACKAGING-LOCKED`).
+
+---
 
 ## 1. Tuyên ngôn Đạo diễn & Tính khả thi
 
-- **Trải nghiệm chủ đạo:** [Tóm tắt hướng đề xuất từ Module 1]
-- **Điều kiện đầu vào:** [Phiên bản `01`, `02`, kết quả QG-1/2, điều kiện còn áp dụng và phạm vi cho phép]
-- **Ràng buộc định dạng & ngách:** [Nguồn, vùng an toàn, thời lượng dự kiến và yêu cầu đã được duyệt]
-- **Phụ thuộc trọng yếu:** [Tham chiếu các hàng Module 4 cần quyết định hoặc `[TECH-REQUEST]`]
+- **Trải nghiệm chủ đạo:** *Entertainment-led Illustrated Field Guide — Machines with Character: Mud, Metal & Human Ingenuity*. Người kể là một người bạn tinh mắt dẫn ta khám phá các cỗ máy từ `U.S. Army`, `USMC`, `ARVN` và `QĐNDVN`, không phải hướng dẫn viên đọc nhãn bảo tàng. Mỗi chương có một điều đáng nhìn, một điều bất ngờ đáng kể và một cảm xúc khác biệt. Trục kết nối là khoảng cách giữa những gì người ta dự định và những gì lịch sử ghi nhận, không biến thành bài luận về địa hình. Tiếng cười đến từ hình dáng, cách gọi, thủ tục và những nghịch lý vô hại; khi chạm mất mát, người kể giữ phẩm giá con người.
+- **Điều kiện đầu vào:**
+  - [`01_EDITORIAL_DIRECTION.md`](../01_EDITORIAL_DIRECTION.md) `v1.1` (`DUAL-SPLIT`, `NO PRIOR MODEL`, §0.1 *Entertainment Contract*, `PACKAGING-CANDIDATE`) — mọi điều kiện `QG-1` đã đóng sạch ở Tầng 2.
+  - [`02_SOURCE_DOSSIER.md`](../02_SOURCE_DOSSIER.md) `v1.1` (`🟢 PASS QG-2` sau tái thẩm định `§8.2`, [`SRC-632`](../../../Sources.md)): `24 F`, `4 I`, `3 H`, `2 U`, `11` nguồn văn bản đọc trực tiếp (`SRC-562, 578, 620..623, 625..629`), **`23` ảnh kiểm mắt** (`16 PD + 7 CC`, tách riêng trạng thái kỹ thuật `17 READY` / `6 CONDITIONAL`), **`11` đoạn phim lưu trữ master** (`10` clip `720×480` + `1` clip `640×360`, `0` proxy `320×240`, `0` lỗi giải mã), `Story Opportunity Ledger`, `3` dàn ý cạnh tranh và mục §8 *Artistic Handoff*.
+  - **Chỉ thị trực tiếp của Owner (`2026-12-15`, [`DECISIONS.md`](../DECISIONS.md) `VD-06` & `VD-07`):** Tuyệt đối **không bao giờ mua tư liệu trả phí (`Tier C`)**, phê duyệt triển khai Tầng 3 theo **Outline B (cải tiến)** cho bản dài và **`M50 Ontos`** cho `Short 9:16`. Do đó, `3` kho `🔴 PERMISSION REQUIRED` (`VN-VFI-DSF`, `LOC-RVN-450`, `TTU-VVA-MI`) được khóa đóng cho tập này; `[VISUAL-GAP]` phim động QĐNDVN giải quyết bằng bộ ảnh thật/bảo tàng sạch bản quyền (`VA-15, 18..22`) + đồ họa/bản đồ `T4` (`CH-12`, `D-147`).
+- **Ràng buộc định dạng & ngách:**
+  - `16:9` (`1920×1080`), vùng an toàn ngang `150–1770 px`; thời lượng tự nhiên tham khảo `~10–14 phút` ([`D-163`](../../../../../Decisions/D-163_remove-long-form-duration-cap-natural-runtime.md), không quota cứng). Khóa `Track EN` (`International-EN`, `Function-First Terminology`, `Toponym Budget <= 3` vùng chính).
+  - **Ngôn ngữ thị giác & Chống đóng hộp ([`03_STYLE_GUIDE.md`](../../../rules/03_STYLE_GUIDE.md) §1.1 & §1.4, [`D-217`](../../../../../Decisions/D-217_amn13-dark-cinematic-baseline-and-anti-container-principles.md), `BP-01..BP-05`, [`SRC-633`](../../../Sources.md)):** *Dark Cinematic* (`#0F1216`, Obsidian Scrim điều tiết linh hoạt tùy cảnh không khóa cứng `75%`, `#F2EEE4`/`#F2EFE6`, `#D6A84E`) là ngôn ngữ biên tập, không phải bộ khung cứng ép mọi tư liệu chui vào. Cấm hộp chữ lặp lời thoại, cấm *skeletal animation*, cấm tự động zoom mọi ảnh tĩnh, cấm thu nhỏ clip `720×480` vào thẻ hộp hay *upscale* giả chi tiết; giữ đúng tỷ lệ hiển thị gốc (`DAR 4:3` / `131:96` / `16:9`), chọn bố cục phù hợp từng nguồn.
+  - **An toàn & Phi thao tác (`[BAN-01]`, `[BAN-06]`, `[RED-03]`):** `0` hình thương tích; `100%` phi thao tác (cấm thông số xuyên giáp, nạp bắn, bảo trì kỹ thuật, cắt xích bằng thuốc nổ hay thao tác vượt sông chi tiết); tuyệt đối giữ `[NO-HUMOR ZONE]` và đặt **một nhịp chuyển trung tính rõ rệt** trước mọi đoạn thương vong, sự cố gây chết người hoặc đau khổ con người.
+- **Phụ thuộc trọng yếu:**
+  1. **Xử lý `[VISUAL-GAP]` nhánh QĐNDVN (không mua `Tier C`):** Dùng `VA-15, 18..22`, tư liệu văn kiện đã dẫn và `T4` khi thực sự giải thích được điều mới. Không coi ảnh bảo tàng là footage chiến trường. Không bù bằng clip Mỹ hoặc nền chuyển động không liên quan. Ưu tiên ảnh lớn, chi tiết có chủ đích và nhịp dựng theo phát hiện; tiếp tục tìm thêm nguồn miễn phí hợp lệ nếu có cơ hội, không hạ chất lượng vì kho có sẵn.
+  2. **Điều kiện kỹ thuật & ghi công từ [`assets/MANIFEST.md`](../assets/MANIFEST.md):** Cắt sạch biên quét/nền thừa ở `6` ảnh `CONDITIONAL` (`VA-01, 03, 08, 11, 22, 23`); ghi công đầy đủ `7` ảnh `CC BY / CC BY-SA` (`VA-11, 12, 14, 15, 19, 20, 21`); gắn nhãn bối cảnh chính xác cho phim huấn luyện/trình diễn Mỹ (`VF-08..11` năm `1962` / thập niên `1960`, cấm gán là chiến trường Việt Nam).
+  3. **Tùy chọn `T8` `"Technical reconstruction"` (`Q-044` / [`SRC-585`](../../../Sources.md), không chặn):** Có thể cân nhắc tối đa `1–2` hình ngoại hình sạch cho `PT-76` hoặc `LVTP-5` nếu Tầng 6 thấy giúp đối chiếu tỷ lệ tốt hơn; tập phim chạy đủ `100%` bằng `VA-01..23` + `VF-01..11` + `T4` mà không phụ thuộc `T8`.
+  4. **`[TECH-REQUEST]` bàn giao Tầng 6 / `vidkit`:** Hình là nhân vật chính. Ưu tiên footage nguyên tỷ lệ `DAR`, ảnh archival lớn, cutout có căn cứ, typography tối giản và đồ họa phát triển theo lời kể. `BP-05` là một lựa chọn, không phải layout mặc định; scrim, viền và đường kẻ chỉ dùng nếu phục vụ khả năng đọc. Bản đồ `CH-12/D-147` dùng định vị địa danh lịch sử ở mức khái quát, không vẽ lại tuyến di chuyển tác chiến. Có thể tạo mới asset UI trang trí bằng AI theo style đã duyệt, không tạo bằng chứng lịch sử giả (`0` `T7`).
+
+---
 
 ## 2. Trục Nội dung & Điểm tựa
 
 | Trục áp dụng (dẫn Layer 0) | Điểm tựa cụ thể | Quan hệ với câu chuyện và mã bằng chứng |
 | :--- | :--- | :--- |
-| [Trục của ngách hoặc N/A có lý do] | [Người, nhóm, hiện vật, cơ chế, thí nghiệm hoặc chi tiết] | [Cách điểm tựa làm rõ chủ đề và bối cảnh cần thiết] |
+| **`[AXIS-MIL]`** — *Military Encyclopedia* ([`00_PROJECT_CONSTITUTION.md`](../../../rules/00_PROJECT_CONSTITUTION.md) §3, `D-215`) | Nhóm khí tài chọn lọc theo **Outline B (cải tiến)** (`KEEP / SUPPORT` từ `02 v1.1` §2.3): `M50 Ontos` (`F-09`), `M48A3` (`F-08, F-15, F-17`), `M41A3/A1` (`F-07`), `M113 / ACAV` (`F-03..05`), `M114` (`F-06`), `LVTP-5` (`F-10`), `M551 Sheridan` (`F-11, F-12`), `PT-76` (`F-14..16`), `T-54 / T-59` (`F-17, F-20`), `K-63 / BTR-50PK` (`F-18, F-19`), xe kéo `M88` & hậu cần (`F-21`). | Neo vào ngoại hình, xuất xứ, vai trò lịch sử và giới hạn thực địa của cả `U.S. Army`, `USMC`, `ARVN` và `QĐNDVN`; tuyệt đối không biến thành danh mục thông số kỹ thuật hay tường thuật toàn bộ trận đánh như `EP-02`. |
+| **`[AXIS-HUM]`** — *Con người trong cỗ máy có căn cứ* (`[ED-PRIN-03]`) | Các xạ thủ `M113` & thợ/kíp xe Trung đoàn `2` và Trung đoàn `20` VNCH (`F-03, F-05, F-08`); lính TQLC & hồi ức Chuẩn tướng Weise (`F-10`); nhân chứng Vân Kiều (`Pả Máng`, `Pả Mo`) bên sông Sê Pôn (`F-14`); Thiếu tướng Lê Xuân Kiện & Đại tá Nguyễn Khắc Nguyệt (`F-15, F-16`); `54 + 147` học viên thiết giáp `E202` (`F-13`) & Chính ủy Bùi Văn Tùng / kíp `390, 843, R15` (`F-20`); lính Mỹ đi *scrounging* ở Sài Gòn & tổ kiểm kê Okinawa (`F-21`). | Giữ cỗ máy không trở thành món đồ vô hồn; tách rạch ròi khoảng hài hành chính/ngôn từ khỏi các đoạn mất mát sinh mạng (`F-03`, `F-10`, `F-12`, `F-15`, `F-19`), không bịa nội tâm (`[RED-03]`). |
 
-**`[HUM-SCHEMA]` (khi nhân vật có tên là trọng tâm):** [Vai trò, sự việc đã trải qua, hành động/quyết định, hệ quả, tiếng nói đã xác minh và mã nguồn. Dùng `UNKNOWN` hoặc `N/A` đúng nghĩa. Với điểm tựa phi nhân vật, ghi lý do áp dụng hoặc không áp dụng hồ sơ.]
+- **`[HUM-SCHEMA]`:** `N/A` cho tiểu sử một nhân vật đơn lẻ theo ngoại lệ Trụ cột 01 (*Encyclopedia* nhiều lực lượng `1955–1975`). Các nhân chứng và quân nhân được nêu tên (`Weise`, `Pả Máng`, `Pả Mo`, `Havermale`, `Lê Xuân Kiện`, `Nguyễn Khắc Nguyệt`, `Bùi Văn Tùng`) chỉ dùng đúng vai trò, hành động và trích dẫn nguyên gốc trong `SRC-562, 620, 623, 626, 628, 629`; phần góc nhìn VNCH qua sử liệu Mỹ phải được quy gán đúng, không tự coi là nguồn VNCH độc lập (`U-01`).
+
+---
 
 ## 3. Sáu Module Đạo diễn
 
 ### Module 1 — Hướng Sáng tạo, Narrative Engine & Lời hứa Người xem
 
-- **Hướng sáng tạo của video:** [Dẫn mục đã duyệt của Layer 0 cho lời hứa, thế giới quan, giọng kể, quan hệ với khán giả, cảm xúc, lối kể, hình, âm, triết lý nhịp và những lối kể ngách tránh. Nêu lựa chọn giữ và điều chỉnh. Ghi chiều chưa có quy định.]
-- **Trình tự khám phá:** [Phân biệt cấu trúc tri thức nội bộ và thứ tự khán giả tiếp cận; khi nào mô hình hình thành và vì sao. Không ép bí ẩn, không chậm thông tin an toàn, không giả vờ khám phá.]
-- **Narrative Engine & câu hỏi trung tâm:** [Kế thừa Tầng 1, liên kết điểm tựa và điều khán giả sẽ hiểu, cảm nhận hoặc có thể tự giải thích]
-- **Hai engine & payoff thưởng thức:** [Knowledge Engine kế thừa; Entertainment Engine phù hợp ngách và nguyên liệu cụ thể; Narrative Engine nối hai phần. Nêu điều thích thú ở hành trình, không lặp khẩu hiệu. Không mặc định người dẫn hài ở ngách khác.]
-- **Kết quả nhận thức (`Supported Payoff / Final Understanding`):** [Giá trị và mã chứng cứ, kể cả câu hỏi vẫn còn bỏ ngỏ có căn cứ]
-- **Hướng đề xuất & đánh đổi:** [So sánh các hướng khả thi khi có đánh đổi trọng yếu về trải nghiệm, bản sắc, chứng cứ, hình và công sức. Nếu chỉ một hướng phù hợp, ghi lý do.]
-- **Dấu ấn & biến thể:** [Kỹ thuật nhận diện cần giữ, lựa chọn riêng của chủ đề, đối chiếu tác phẩm cùng ngách nếu có]
+- **Hướng sáng tạo của video:** Kế thừa trực tiếp [`Niche.md`](../../../Niche.md), [`00_PROJECT_CONSTITUTION.md`](../../../rules/00_PROJECT_CONSTITUTION.md), [`01_EDITORIAL_RULES.md`](../../../rules/01_EDITORIAL_RULES.md) (`[ED-PRIN-01..06]`), [`Editorial-and-Trust.md`](../../../Channel/Editorial-and-Trust.md) `CH-7..CH-12`, [`03_STYLE_GUIDE.md`](../../../rules/03_STYLE_GUIDE.md) và [`Best-Practice-Visuals/README.md`](../../../Channel/Best-Practice-Visuals/README.md) (`BP-01..BP-05`). Giữ chuẩn lịch sử đa chiều (`F/I/H/U`, `Level Freezing`, phi thao tác `[BAN-06]`), đồng thời triển khai trọn vẹn hợp đồng giải trí từ `01 v1.1` §0.1 và `02 v1.1` §8: người dẫn *Natural Amused Storyteller* kể như một dòng suy nghĩ liên tục, tò mò, tinh mắt, tự nhiên dùng *contractions*, *dry wit*, *deadpan* và *everyday idioms / accessible meme phrases* ở những tình huống ngoại hình hoặc hành chính phi bạo lực, và **hạ tông qua nhịp chuyển trung tính rõ rệt** trước khi bước vào `[NO-HUMOR ZONE]`.
+- **Trình tự khám phá:** Giữ `Outline B` cải tiến, nhưng **giải lời hứa ngay trong đoạn đầu thay vì treo `Ontos` đến giữa phim**. Sau hook, đưa một phát hiện nhỏ về hình dáng và vai trò `Ontos`, rồi đặt câu hỏi rộng hơn. Sáu chặng: **`1. The Oddest Machines → 2. Paper vs. Mud → 3. People Before Machines → 4. The Odd Ones Revisited → 5. A Wider War → 6. Keeping Them Running`**. `QĐNDVN` có câu chuyện thực chất trong chặng 2–3 (mốc xây dựng lực lượng `F-13` và trải nghiệm hậu cần `F-16` ở mức khái quát); chặng 5 mở rộng, không bắt đầu kể từ số không. Đặt mốc năm/địa điểm khi đổi thời kỳ; không ghép hình tạo ấn tượng hai xe cùng hiện diện trong một trận.
+- **Narrative Engine & câu hỏi trung tâm:** `Hybrid: Object Discovery × Comparative Discovery × Human Ingenuity` xoay quanh câu hỏi trung tâm của `01 v1.1`:
+  > *What armored vehicles appeared in the Vietnam War, what made them so different, and what do their stories reveal about the people who had to use and maintain them?*
+- **Hai engine & payoff thưởng thức:**
+  - *Knowledge Engine:* Phân biệt bằng mắt và bối cảnh lịch sử các vai trò cốt lõi (xe tăng chiến đấu `M48/M41/T-54`, xe chở quân/lội nước `M113/ACAV/LVTP-5/K-63/BTR-50`, thiết kế đặc thù `Ontos/M114/Sheridan/PT-76`) qua `U.S. Army`, `USMC`, `ARVN` và `QĐNDVN`; hiểu đúng giới hạn khảo sát `MACOV` (`61/46/65%` *with organic support*) và sự thật về các trận đấu tăng (`Bến Hét 1969` chỉ là cuộc đụng độ tăng Mỹ–QĐNDVN được nguồn mô tả là duy nhất trong phạm vi đó, các trận lớn hơn diễn ra giữa `VNCH` và `QĐNDVN`).
+  - *Entertainment Engine:* Tạo tiếng cười bằng **`setup` – hình ảnh cho thấy điều lạ – phản ứng ngắn – khám phá tiếp**. `Ontos` là visual comedy; `M114` là *deadpan* về độ trễ hành chính; `MACOV` và `Okinawa` tạo một *callback* giấy tờ. Không biến mọi hiện vật thành một *punchline*. Dùng nhịp tò mò, ngạc nhiên, thán phục, hóm hỉnh, rồi lắng lại; tránh kéo tông nghiêm trọng suốt phần Việt Nam. Các idiom/meme quốc tế đơn giản chỉ là lựa chọn khi phù hợp hình và bằng chứng, không phải quota. Không giễu cợt kíp xe hay dùng hài trên cảnh chiến đấu.
+- **Kết quả nhận thức (`Supported Payoff / Final Understanding`):** Khán giả nhận ra chiến trường Việt Nam chưa từng chỉ có trực thăng và bộ binh; công nghệ nặng hay thiết kế trên giấy không tự giải quyết địa hình và hậu cần; chính con người giữ xe chạy ngoài thực địa mới làm nên lịch sử của những cỗ máy ấy (`F-01..21, I-01..04`). Những phần thiếu dữ kiện toàn quân hay lưu trữ gốc VNCH giữ nguyên minh bạch theo `U-01, U-02`.
+- **Hướng đề xuất & đánh đổi:** So sánh từ `02 v1.1` §5 cho thấy:
+  - *Outline A (Role-by-Role)* dễ tra cứu nhưng lặp nhịp catalog và dồn mảng Việt Nam về cuối.
+  - *Outline C (Cặp đôi xuyên suốt)* đưa phía Việt Nam sớm nhưng gò bó vào các cặp đối chiếu, dễ tạo ấn tượng trận đấu tay đôi phổ biến hơn thực tế (`[RED-02]`, `I-01`).
+  - **Chọn Outline B (Cải tiến) — Đề xuất duy nhất:** Mượn điểm mạnh đa lực lượng từ ngay Hook của C và mở nhánh Việt Nam thực chất từ Chặng 2–3, giải sớm `Ontos` ở Chặng 1, giữ đúng lời hứa tiêu đề với cả `M48/M41/T-54` lẫn hai nhóm xe chở quân và khí tài dị biệt.
+- **Dấu ấn & biến thể (so sánh với tác phẩm cùng ngách gần nhất — [`EP-01` (`weapons-of-the-vietnam-war-explained`)](../../weapons-of-the-vietnam-war-explained/long/03_DIRECTOR_BLUEPRINT.md)):**
+  - *Kế thừa từ `EP-01`:* Tư thế *Observation-led Discovery* thân thiện, chuẩn *Field Guide* phi thao tác `100%`, bảng màu `Battlefield Bronze` / `Dark Cinematic`, tách bạch `Selected Sources` khỏi `End Screen`, và ghi công chuẩn `CC BY / CC BY-SA`.
+  - *Bước tiến mới phù hợp chủ đề thiết giáp:* Thay vì chia 6 cụm vật phẩm bảo tàng tĩnh như `EP-01`, `EP-06` mở đầu và giữ nhịp bằng **`11` đoạn phim lưu trữ thật `720×480` (`DAR 4:3`/`131:96`) & `640×360` (`D-216`)**, áp dụng triệt để **Anti-Container (`D-217`)**, và nâng độ duyên thoại theo persona **`Natural Amused Storyteller` (`D-218`)** với *callback* hậu cần xuyên suốt tập.
+
+---
 
 ### Module 2 — Trải nghiệm, Packaging-to-Opening Bridge & Nhịp
 
-- **Packaging và cửa mở:** [Phương án, lời hứa có căn cứ, điều hình/âm đầu tiên truyền tải. Giữ `PACKAGING-EVIDENCE-COMPATIBLE` đến khi Owner duyệt và ghi `PACKAGING-LOCKED`.]
-- **Nhịp & cầu nối độc lập:** [Hướng nhịp, bối cảnh học trước khi cần và giới hạn trùng lặp nếu là series]
-- **Kết & hành động sau câu chuyện:** [CTA, cầu nối tập sau hoặc chủ ý bỏ qua, vị trí và lý do]
+- **Packaging và cửa mở (`PACKAGING-EVIDENCE-COMPATIBLE` $\rightarrow$ chờ `HG-1` để khóa `PACKAGING-LOCKED`):**
+  - **Tiêu đề chính đề xuất (Control):** **`The Tanks and Armored Vehicles of the Vietnam War`** (`Title A`, `49` ký tự — đáp ứng trọn vẹn ý định tìm kiếm và phạm vi đa lực lượng; không hứa *"Every"*).
+  - **Tiêu đề challenger giữ lại cho thử nghiệm A/B:** **`Vietnam War Armor: The Strange Stories Behind It`** (`Title C`, `48` ký tự — bám sát trục *Machines with Character*, kích hoạt nếu A/B test ưu tiên Browse giải trí). *(Loại `Title B` vì tập này không thu hẹp thành một luận văn `MACOV`.)*
+  - **Thumbnail CHÍNH đề xuất:** **`Concept 1 — Strange Fleet in the Mud`**. `Ontos` (`VA-10`) là điểm nhìn chính, một hình phụ `M48A3` (`VA-23`/`VA-01`) hoặc `T-54` (`VA-15`) cho thấy phạm vi đa lực lượng. Chọn chữ **`VIETNAM WAR ARMOR`** (bỏ `NOT JUST HUEYS` vì người mới không cần biết tập trực thăng). Bố cục editorial rõ hai nguồn ảnh, không lơ lửng, không giả ảnh cùng cảnh, tránh khung vàng và chữ thừa; kiểm giấy phép và độ đọc ở thumbnail nhỏ.
+  - **Thumbnail challenger:** **`Concept 2 — Odd Silhouette Focus`**, ảnh `Ontos` lớn có nhận diện rõ và chữ **`STRANGE ARMOR`** hoặc thử không chữ. Đề xuất kiểm thumbnail trên cùng `Title A`; thử `Title C` riêng với thumbnail đã chọn nếu Studio cho phép, không coi kết quả là đã đo.
+  - **Cửa mở (`~0–25 s` tham chiếu, không bắt buộc kéo đủ):** Mở bằng `VF-11` (nhãn `U.S. DoD 1962 Demonstration`), narrator vào ngay khi hình đã đủ đọc; phản ứng ngắn về ngoại hình, trả một phần đáp án: đây là xe thiết giáp có vai trò chống tăng ban đầu (`F-09`). Cắt sang `VA-10` thực địa, `VF-01`/`VA-23` và ảnh `PT-76/T-54` có nhãn bảo tàng. Gieo câu hỏi về sự đa dạng của thiết giáp và những người vận hành. Không logo intro dài, không dựng montage hết tên xe rồi lặp lại; tiêu đề xuất hiện khi đã có lý do để xem.
+- **Nhịp & cầu nối độc lập:**
+  - *Nhịp theo cảm xúc & tư liệu:* Wonder/visual joke mở đầu → đối lập giấy tờ và hiện trường → phát hiện con người ở cả VNCH và QĐNDVN → trả payoff `Ontos` và đổi nhịp ở các thiết kế lạ → mở rộng góc nhìn lịch sử Việt Nam → callback hậu cần → kết ấm. **Đừng nối liên tiếp ba biến cố bi thảm như một montage.** Mỗi đoạn nặng phải có khoảng chuyển trung tính và thông tin mới để đổi trạng thái, không dùng câu đùa làm cầu nối trực tiếp.
+  - *Cầu nối độc lập (`Standalone` + Anti-Overlap với `EP-01` & `EP-03`):* Giải thích trong `1–2` câu nhanh bối cảnh chiến sự mở rộng `1965–1975` để người chưa xem `EP-01`/`EP-03` hiểu ngay; chỉ nhắc thoáng tên `B40/B41` hoặc trực thăng tiếp tế khi thật sự cần làm nền cho xe bọc thép, tuyệt đối không kể lại câu chuyện `EP-01` hay `EP-03`.
+- **Kết & hành động sau câu chuyện (`CH-9` & [`03_STYLE_GUIDE.md`](../../../rules/03_STYLE_GUIDE.md) §1.3):**
+  - **Kết có dư âm, không lên lớp:** Callback Okinawa về giấy tờ, rồi trở lại hình người bảo trì (`VA-05/23`) và hiện vật (`VA-15/21`). Kết luận vừa đủ từ `I-03`, không nhắc lại danh sách xe, không ép triết lý. Một câu mời người xem khám phá chiếc xe khiến họ bất ngờ nhất hoặc chọn một tập liên quan; tách CTA khỏi đoạn mất mát. Giữ nhịp ấm áp thay vì trailer hoặc nhạc chiến thắng.
+  - **Tách rạch ròi `2` trạng thái cuối phim dài:** **`~10 s` thẻ `Selected Sources`** chữ thoáng dễ đọc trên điện thoại (liệt kê `CMH Mounted Combat`, `USMC Histories 1965 & 1968`, `CIA/NPIC L-4878`, `Bảo tàng LSQS / Báo Nhân Dân / Thanh Niên`, kèm ghi công `CC BY/CC BY-SA`) $\rightarrow$ **`~15 s` `End Screen` native** riêng biệt giữ chữ thương hiệu `WHERE THEY STOOD` bên trái, chừa vùng phải sạch để trỏ về **`EP-01` (*Weapons*)** hoặc nút Subscribe (không hứa tập chưa công khai).
+
+---
 
 ### Module 3 — Trình tự Thông tin, Khả năng hiểu & Tiến triển
 
 | Chặng | Người xem học gì và vì sao quan trọng | Giá trị, kỳ vọng/cảm xúc & lý do đi tiếp | Bằng chứng và cấp thông tin |
 | :--- | :--- | :--- | :--- |
-| [Chặng chủ đạo] | [Điều đã hiểu, thời điểm cấp bối cảnh] | [Thay đổi kỳ vọng/cảm xúc và chất liệu tạo thưởng thức hoặc payoff khi phù hợp; không buộc mỗi chặng có twist/joke] | [Mã nguồn, thiết yếu / bổ trợ / mở rộng] |
+| **1 · The Oddest Machines** | `Ontos` nhìn khác thường, trả một phần đáp án về vai trò ban đầu; đặt cạnh bức tranh đa lực lượng qua ảnh/footage được ghi nhãn. | Nhìn trước, nhận xét sau; một reaction ngắn rồi chuyển ngay sang câu hỏi rộng hơn. Không bắt người xem chờ nửa phim mới biết `Ontos` là gì. | `F-09`, `I-04`, `H-01`, `VF-11`, `VA-10`, `VF-01`, `VA-23`, `VA-19/15`. Thiết yếu. |
+| **2 · Paper vs. Mud** | Khảo sát `MACOV` làm rõ sự khác nhau giữa nhận định và điều kiện thực địa; `M48/M41` đại diện nhóm xe tăng Mỹ/VNCH. **Mở một nhánh có nội dung về sự hình thành lực lượng tăng QĐNDVN từ `F-13`**, không chỉ chiếu ảnh teaser. | Dùng một con số có ngữ cảnh thay vì đọc toàn bộ bảng; *dry wit* về giấy tờ, không chế giễu người lính. Chuyển ý: phía Việt Nam cũng đang xây dựng khả năng vận hành những cỗ máy này. | `F-01/02/07/08/13`, `VF-03/05/07`, `VA-01/06/07/23/15/19`. Thiết yếu về vai trò; số liệu phụ chuyển ghi chú. |
+| **3 · People Before Machines (`M113/ACAV`, `M114`)** | Sáng kiến từ người lính và thợ VNCH, sự kế thừa lịch sử của Mỹ; **đối chiếu một câu chuyện hậu cần QĐNDVN từ `F-16` ở mức không thao tác**. `M114` làm cameo cho độ trễ phản hồi hành chính. | Tôn trọng mất mát tại Ấp Bắc (`F-03`); tách hẳn đoạn đau thương trước khi chuyển sang thán phục sáng kiến (`F-05`) và nét *deadpan* `M114`. Không biến sửa chữa thành hướng dẫn. Chuyển sang câu hỏi: những thiết kế khác thường khác có tìm được vai trò mới không? | `F-03..06`, `F-16`, `I-03`, `VF-01/02/04/06`, `VA-02..04/09/19`. Thiết yếu `M113/ACAV`, cameo `M114`; chỉ chọn chi tiết không gây trùng với chặng 5. |
+| **4 · The Odd Ones Revisited** | Quay lại `Ontos`, lần này mở rộng câu chuyện vai trò tại Huế; `LVTP-5` và `Sheridan` cho thấy khoảng cách giữa mục đích và trải nghiệm. | `Ontos`: payoff hình dáng đã gieo, không lặp joke. `LVTP-5`: câu hỏi từ ảnh lính trên nóc, nghiêm túc. `Sheridan`: chỉ châm nhẹ lời phê bình mua sắm `$300k` nếu tách độc lập khỏi sự cố chết người; có nhịp trung tính trước khi kể. | `F-09..12`, `VF-08..11`, `VA-10..14/16/17`. Huế và sự cố là `[NO-HUMOR ZONE]`; không mô tả hiệu năng sát thương, cấu tạo điểm yếu hoặc cách sử dụng. |
+| **5 · A Wider War** | Tiếp tục nhánh Việt Nam đã mở: `PT-76`, `T-54/T-59`, `K-63/BTR-50PK`; trình bày bối cảnh Làng Vây, Bến Hét, Quảng Trị và hiện vật năm `1975` ở mức lịch sử khái quát. Không kể lại toàn chiến dịch. | Ba tiểu khám phá khác nhau: hình dáng lội nước, người dân/thợ và vật chứng còn lại. Đối chiếu nguồn có quy gán, không dựng một chuỗi trận đánh. Khán giả được ngạc nhiên/thán phục ở chi tiết phi bạo lực, không cười về thương vong hoặc giả định chiến thắng. | `F-13..20`, `I-01/02`, `U-01`, `SRC-622`, `VA-15/18..22`, `T4` định vị khái quát. Thiết yếu; giữ giới hạn ảnh bảo tàng và khoảng trống footage. |
+| **6 · Keeping Them Running** | Câu chuyện phụ tùng và container không có danh mục kiểm kê ở Okinawa (`F-21`) đáp lại *Paper vs. Mud*; kết bằng công việc người bảo trì từ nhiều phía và hiện vật còn lại. | Một callback về thủ tục, sau đó chuyển sang ấm áp; không tuyên bố toàn bộ phụ tùng thiếu hụt nằm ở Okinawa hoặc mọi cỗ máy có cùng số phận. Không lên lớp, không recap kiểu catalog. | `F-21`, `F-05/16`, `I-03`, `U-01/02`, `VF-02`, `VA-05/23/15/21`. Thiết yếu. |
+
+---
 
 ### Module 4 — Bản sắc Hình ảnh, Tư liệu & Visual Payoff
 
-- **Ngôn ngữ thị giác:** [Khung hình, motif, đồ họa, bảng màu và dụng ý; khám phá bằng hình, visual comedy/callback nếu hợp ngách, không chỉ minh họa lời]
-- **Điểm nhìn thấy được:**
+- **Ngôn ngữ thị giác ([`Best-Practice-Visuals/README.md`](../../../Channel/Best-Practice-Visuals/README.md) `BP-01..BP-05`, [`D-217`](../../../../../Decisions/D-217_amn13-dark-cinematic-baseline-and-anti-container-principles.md), [`03_STYLE_GUIDE.md`](../../../rules/03_STYLE_GUIDE.md) §1.1 & §1.4):**
+  - Luân phiên tự nhiên `6` trải nghiệm (*Full-frame Archive · Cinematic Exhibition · Analytical Editorial · Archival Discovery · Visual Montage · Human Reflection*) mà không ép tỷ lệ cứng.
+  - **Chống Container Addiction:** Không đóng khung ảnh, không dùng dossier giấy vàng hoặc nền grid cho mọi cảnh; không để chữ lặp VO. `BP-05` là phương án cho so sánh cần chú thích, **không bắt buộc scrim `75%` hoặc đường kẻ vàng**. Ưu tiên đọc rõ chủ thể; Dark Cinematic là cách điều tiết sáng/tối, không đồng nghĩa phủ tối tất cả footage. Asset UI mới có thể gen AI theo style kênh, riêng hình archival và trích dẫn giữ xác thực (`0` `T7`).
+  - **Ưu tiên chuyển động có ý nghĩa:** `VF-01..11` là kho nguồn, không quota phải dùng hết. Chọn đoạn phim thực sự cho thấy điều đang kể, giữ nguyên tỷ lệ hiển thị `DAR` (`4:3` cho `VF-03..06, 08..11`; `131:96` cho `VF-01..02`; `16:9` cho `VF-07`); không buộc crop làm mất hiện vật, không giả độ nét. Với ảnh tĩnh, mỗi thay đổi phải hướng mắt đến thông tin mới: toàn cảnh → chi tiết → ảnh đối chứng hoặc văn kiện. Khi câu chuyện cần khoảng nhìn, giữ ảnh có chủ đích. Không pan/zoom vô thức, không background video để giả có chuyển động, không skeletal animation.
+  - **Bản đồ (`CH-12`, [`D-147`](../../../../../Decisions/D-147_amn13-paracel-spratly-allowed-on-maps.md)):** Dùng để định vị vùng lịch sử cần thiết và hiểu bối cảnh ở mức khái quát; không mô phỏng tuyến đường hay diễn biến tác chiến. Giữ giới hạn địa danh (`<= 3` vùng chính), nhãn thời gian và tên biển/quần đảo theo quy định khi vùng bản đồ bao phủ; chuyển động dẫn mắt đến điểm thông tin mới, tự hiểu khi tắt tiếng.
 
 | Khám phá, giải thích hoặc chuyển biến | Hình cần thấy, loại thể hiện và mã claim/asset | Sẵn sàng / quyền / nhãn công khai | Tầng phụ trách, năng lực và phương án dự phòng |
 | :--- | :--- | :--- | :--- |
-| [Payoff] | [Trực tiếp / so sánh / bối cảnh / phục dựng / đồ họa] | [Đã có và đã duyệt / đồ họa dự kiến / năng lực chưa xác minh] | [Bước xác minh, `[TECH-REQUEST]` nếu cần, cách thay thế trung thực] |
+| **1. Hook tương phản & Tease `Ontos`** | `Full-frame Archive` nối chuyển động thật: `VF-11` (`M50 Ontos`), `VF-01` (`M113`), `VA-23` (`M48` bùn), `VA-19/15` (`PT-76/T-54`) [`F-09, I-04`]. | **Đã có (`MANIFEST`):** `VF-11` (`CC0`, `DAR 4:3`), `VF-01` (`PD`, `DAR 131:96`), `VA-23` (`PD`, crop viền mảnh), `VA-19/15` (`CC BY-SA 4.0`). Gắn nhãn rõ `U.S. DoD 1962 Demo` trên `VF-11`. | `Layer 6`: giữ nguyên `DAR`, hiển thị lớn rõ trên nền điều tiết sáng/tối; `0` cần mua `Tier C`. |
+| **2. `Paper vs. Mud` & mở nhánh Việt Nam** | `VF-03/07` + `VA-01/23/06/07`; số liệu `MACOV` xuất hiện đúng lúc giải thích, thêm `VA-15/19` minh họa loại xe phía Việt Nam với nhãn bảo tàng (`F-13`). | **Đã có (`MANIFEST`):** `VF-03` (`CC0`), `VF-07` (`PD`, `640×360`), `VA-01/06/07/23` (`PD`, cắt viền `VA-01/23`), `VA-15/19` (`CC BY-SA 4.0`, nhãn bảo tàng/kiểu loại). | `Layer 6`: không đọc bảng đầy đủ; cho ảnh/footage dẫn dắt, sau đó graphic ngắn trong suốt (`BP-03`), giữ điều kiện *with organic support*. |
+| **3. Sáng kiến `M113 / ACAV` & Cameo `M114`** | `VF-01, 04, 06` + `VA-03/04` (thấy rõ khiên thép `ACAV`) + đối chiếu `VA-09` (`M114`) cạnh `VF-01` + đối chiếu hậu cần VN `F-16` [`F-03..06, F-16`]. | **Đã có (`MANIFEST`):** `PD-USGov` / `CC0` (`VA-03` cắt dải trắng phải; `VA-09` `3000×2310` `READY`); `VA-19` (`CC BY-SA 4.0`). | `Layer 6`: đặt nhịp trung tính trước Ấp Bắc (`F-03`); chọn `BP-05` hoặc bố cục tối giản không ép khung hộp thông số. |
+| **4. Cận cảnh `Ontos`, `LVTP-5` & `Sheridan`** | `VF-11` + `VA-10/11/12` (`Ontos` Huế `1968`); `VF-10` + `VA-13/14` (`LVTP-5` lính ngồi nóc); `VF-08/09` + `VA-16/17` (`Sheridan` rừng `5K` px) [`F-09..12`]. | **Đã có (`MANIFEST`):** `VA-10/13/16/17` (`PD`), `VA-11/14` (`CC BY 2.0`, `VA-11` crop viền), `VA-12` (`CC BY-SA 4.0`). **Nhãn bắt buộc:** `VF-10/11` ghi `1962 Demo`; `VF-08/09` ghi `1960s U.S. Training`. | `Layer 6`: tuyệt đối không dùng `VF-08/09` minh họa sự cố nổ `15/2/1969` (chuyển sang nền tối + ảnh tĩnh thực địa `VA-16/17` tiết chế). |
+| **5. Nhánh QĐNDVN** | `SRC-622` văn kiện `CIA L-4878`, `VA-18` archival (`T1`), `VA-15/19..22` museum/type reference (`T6`); `T4` chỉ định vị bối cảnh. Mỗi tiểu khám phá có hình riêng, thay đổi loại tài liệu thay vì lặp ảnh trên một canvas. | **Đã có (`MANIFEST`):** `VA-18` (`PD` `[NO-HUMOR ZONE]`), `VA-22` (`PD`, crop biển chữ TQ góc phải), `VA-15/19` (`CC BY-SA 4.0`), `VA-20` (`CC BY 2.5`), `VA-21` (`CC BY-SA 3.0`); không gán ảnh museum là ảnh trong trận. | Không mua `Tier C`; tiếp tục tìm thêm nguồn miễn phí hợp lệ nếu có cơ hội. Nếu không có hình mới cho chi tiết phụ, rút gọn cách trình bày hoặc đưa vào research notes, không giả footage. `T8` ngoại hình tùy chọn (`Q-044`), có nhãn `"Technical reconstruction"`, không tái dựng tác chiến. |
+| **6. Hậu cần `Okinawa 26 Acres` & Kết nhân văn** | `VF-02` (`M113` kéo cáp), `VA-05` (`M88` cẩu `M113`), `VA-23` (rửa bùn) + đồ họa chữ `T4` trích dẫn nguyên văn `26 acres` $\rightarrow$ `Human Reflection` (`VA-15` / `VA-21`) [`F-21, I-03`]. | **Đã có (`MANIFEST`):** `VF-02`, `VA-05`, `VA-23` đều `PD-USGov` (crop viền `VA-23`); `VA-15/21` `CC BY-SA`. | `Layer 6`: tách sạch `~10 s Selected Sources` (chữ lớn thoáng) $\rightarrow$ `~15 s End Screen` (`BP-04`). |
+
+---
 
 ### Module 5 — Bản sắc Âm thanh & Trải nghiệm Nghe
 
-- **Thiết kế nghe:** [Giọng, nhạc, môi trường, âm thanh thiết kế theo chặng. Phân biệt tư liệu âm thanh xác thực với minh họa hoặc âm tổng hợp.]
-- **Silence Map:** [Vị trí và chức năng khoảng lặng nếu có, hoặc chủ ý không dùng; anticipation/reveal/reaction nếu hợp ý đồ, không quota. Bàn giao cue và đo âm lượng ở tầng sau.]
+- **Thiết kế nghe (`CH-11`, [`D-100`](../../../../../Decisions/D-100_amn13-sound-self-made.md), [`D-138`](../../../../../Decisions/D-138_all-channels-music-range-12-to-26.md), [`03_STYLE_GUIDE.md`](../../../rules/03_STYLE_GUIDE.md) §3–§4, [`SRC-633`](../../../Sources.md)):**
+  - **Giọng EN:** Giữ cấu hình voice hiện hành (`~148–150 WPM` tham chiếu), không thay preset. Persona *Natural Amused Storyteller*: tò mò thật, nói như một dòng suy nghĩ, *contractions* và câu nối theo nghĩa; thử *dry wit*, *deadpan*, ngạc nhiên, nụ cười nghe được và một *chuckle* ngắn nếu hợp hình. Ví dụ audition ngoài script: *Well... that’s certainly one way to stand out in a parking lot.* Không ép tag cười hoặc quota đùa. Viết lời tự nhiên trước, audition liền mạch cả sequence rồi mới tách `T-ID` theo quy trình; tag chỉ dùng khi hợp lệ (`strip_voice_tags.py`) và nghe đạt. Tông trung tính trước mọi vùng mất mát.
+  - **BGM:** Motif nhận diện tập, không ép một cue lặp dài. Thay đổi density/nhạc cụ theo chức năng: *curious pulse* ở hook, ít nhạc tại reveal hài để hình tự nói, nhạc trung tính trước mất mát, thoáng và tinh tế khi chuyển sang góc nhìn Việt Nam, *reprise* nhẹ ở hậu cần/kết. Không mặc định nhạc buồn cho toàn phần Việt Nam hoặc nhạc chiến thắng cho phần `1975`. Audition cue trong kho trước; nếu không đạt, tạo cue mới theo quy trình. Giữ mục tiêu mastering (`-14.0 LUFS ±1.0`, `True Peak <= -1.0 dBFS`) và dải `12–26 dB` của `D-138`, không coi meter là bằng chứng chất lượng nghệ thuật.
+  - **Designed sound vs tư liệu:** `VF-01..11` đã kiểm chứng là clip câm (`-an`); **mặc định không dựng giả tiếng xích, động cơ, súng hoặc radio đồng bộ như âm gốc**. Chỉ dùng *texture* trừu tượng, nhạc và âm giấy nhẹ khi có hành động hình phù hợp; bỏ nếu không góp nhịp. Không *laugh track*, meme SFX, stinger lặp, tiếng cười nhân tạo chèn ngoài voice. *Natural chuckle* chỉ từ take narrator đã audition, không đặt cạnh cảnh mất mát.
+- **Silence Map (`AX-4`, `AX-5`):** Không quota. Ngoài các điểm dưới đây, thử nửa nhịp cho khán giả nhìn `Ontos` trước *reaction* và cho câu *deadpan* tự rơi; mọi khoảng nghỉ căn theo take/hình (`room tone -36 dB`), không dùng hold để lấp thời lượng:
+  1. **Nhịp chuyển trung tính trước Ấp Bắc (`F-03`):** Ngắt hẳn nhịp *dry wit* của đoạn `MACOV` trước khi nhắc tổn thất `>= 14` xạ thủ.
+  2. **Nhịp chuyển trung tính giữa `$300k` mua sắm (`F-11`) và sự cố `15/2/1969` (`F-12`):** Tách dứt khoát châm biếm hành chính khỏi tai nạn đạn vỏ cháy.
+  3. **Khoảng nhìn cuối trước `Closure` (`I-03` / `VA-15`/`VA-21`):** Cho khán giả giữ lại hình ảnh dấu vết trên thân xe bảo tàng và con người bảo trì trước khi hiện `Selected Sources`.
+
+---
 
 ### Module 6 — Góc nhìn Biên tập, Tiếp cận & Storytelling Fuel
 
-- **Góc nhìn & nguyên liệu:** [Quy tắc ngách, `SF-n` phù hợp, giới hạn và cách ghi nguồn cho người xem]
-- **Audience Contract:** [Kiến thức nền, ngôn ngữ, chức năng thuật ngữ, vùng địa lý xuất hiện dần và tín hiệu hình/âm cần bàn giao]
+- **Góc nhìn, Độc lập Nguồn & `Level Freezing`:**
+  - Kể đa phương thực chất (`[ED-PRIN-05]`): đặt `U.S. Army`, `USMC`, `ARVN` và `QĐNDVN` trong cùng bài toán địa hình–kỹ thuật mà không áp đặt thiện–ác hay gán góc cố vấn Mỹ (`SRC-562`) thành tiếng nói tự thuật của phía VNCH (`U-01`).
+  - Bảo toàn trọn vẹn chỉnh sửa `v1.1`: **không** dùng bản dịch `"The Thing"` cho `Ontos` (`U-02`); giữ nguyên phạm vi `61/46/65%` (*with organic support*), `>90%` (`Ch. II` `1963–65`), `45 short tons` vs `36 tấn` metric, và `26 acres` Okinawa là container thiếu danh mục kiểm kê; sử dụng `Spoken Attribution Alias` ngắn (`02 §2.2`) cho `I-01..04`.
+- **Audience Contract & Bàn giao cho Tầng 4–6 (`[ED-PRIN-06]`):**
+  - *Cold-viewer (`International-EN`, `NO PRIOR MODEL`):* Giới thiệu chức năng bằng ngôn ngữ đời thường trước mã quân sự (`"a compact tracked vehicle carrying six recoilless rifles — the M50 Ontos"`, `"an aluminum troop carrier — the M113"`, `"an amphibious light tank — the PT-76"`).
+  - *Toponym Budget (`<= 3` vùng chính):* Giữ các cụm địa lý (`Mekong Delta / Plain of Reeds`, `Central Highlands / Ben Het`, `Quang Tri – Lang Vei / Khe Sanh` gắn hướng từ *Saigon / Hue*); gọi tên ở mức vừa đủ định vị, không dựng tuyến hành quân/đối đầu chi tiết. Mốc năm phải rõ khi đi qua thời kỳ khác nhau.
+  - *Handoff Tầng 4–6:* Mỗi sequence ghi `viewer question → visible discovery → emotional reaction → answered question → reason to continue`, không ép một template thoại. Tầng 4 phân `CORE / SUPPORT / OPTIONAL` trong phạm vi `Title A`: giữ ít nhất các nhóm cốt lõi và góc nhìn đa lực lượng; chi tiết lặp hoặc số liệu phụ chuyển research notes, không tự bỏ chủ đề chính. Tầng 5 *Cold Read* không tag rồi *Expressive Read* liền sequence; kiểm khả năng nối câu và hài đúng ngữ cảnh. Tầng 6 moving preview `60–90 s` **gồm đoạn giải thích có ảnh tĩnh phía Việt Nam và đoạn chuyển hài sang trung tính**, không chỉ chọn đoạn footage đẹp. Owner đánh giá xem `1x`; nếu hình đứng im nhiều câu mà không cung cấp điều mới, sửa nội dung hình, không chỉ thêm zoom.
+
+---
 
 ## 4. QG-3 & 🔴 HG-1
 
-Dùng bảng ACCEPTANCE gốc trong `Docs/Documentary-System/common/workflows/P2_directing-and-creation/WORKFLOW_03_DOCUMENTARY_DIRECTING.md`. Ghi kết quả và bằng chứng riêng cho mỗi mã. Giữ mục 8 chờ cho đến khi có quyết định thực tế.
-
-| Mã | Kết quả và bằng chứng tại Blueprint |
+| Mã | Kết quả và bằng chứng tại Blueprint `v1.1` (Revalidated `2026-12-15`) |
 | :--- | :--- |
-| `[QG3-CRIT-1]` | [Kết quả, tham chiếu] |
-| `[QG3-CRIT-2]` | [Kết quả, tham chiếu] |
-| `[QG3-CRIT-3]` | [Kết quả, tham chiếu] |
-| `[QG3-CRIT-4]` | [Kết quả, tham chiếu] |
-| `[QG3-CRIT-5]` | [Kết quả, tham chiếu] |
-| `[QG3-CRIT-6]` | [Kết quả, tham chiếu] |
-| `[QG3-CRIT-7]` | [Kết quả, tham chiếu] |
-| `[QG3-CRIT-8]` | ⚪ Pending — chờ quyết định của Owner |
+| `[QG3-CRIT-1]` | **🟢 PASS** — Đã đối chiếu lại toàn bộ `01 v1.1`, `02 v1.1` (`24 F`, `4 I`, `3 H`, `2 U`), `VD-06`/`VD-07` (`0` mua `Tier C`) và `rules/00..03`; giữ sạch Tầng 3 (`0` beat sheet, `0` thoại khóa, `0` timecode, `100%` phi thao tác `[BAN-06]`). |
+| `[QG3-CRIT-2]` | **🟢 PASS** — Đã đồng bộ `rules/01` & `rules/03` (`SRC-633`: Dark Cinematic linh hoạt không khóa scrim `75%`); giải `Ontos` sớm ở Chặng 1, mở nhánh VN thực chất ở Chặng 2–3, nối thẳng cửa mở `VF-11` với `Title A` + `VIETNAM WAR ARMOR` (bỏ `NOT JUST HUEYS`). |
+| `[QG3-CRIT-3]` | **🟢 PASS** — Áp dụng đúng `[AXIS-MIL]` × `[AXIS-HUM]` qua điểm tựa có nguồn, quy gán rõ góc VNCH qua CMH (`U-01`), và đặt nhịp chuyển trung tính trước mọi `[NO-HUMOR ZONE]` (không gộp 3 bi kịch liền nhau). |
+| `[QG3-CRIT-4]` | **🟢 PASS** — Module 5 đồng bộ `03_STYLE_GUIDE.md` §3.2 #1 (`SRC-633`): xác nhận `VF-01..11` đều câm (`-an`), cấm dựng giả tiếng xích/súng/radio đồng bộ như âm gốc; phần audition voice & mix thực tế tiếp tục nghiệm thu ở Tầng 5–8. |
+| `[QG3-CRIT-5]` | **🟢 PASS** — Khóa `Track EN`, `NO PRIOR MODEL`, `Function-First`, `Toponym Budget <= 3`, nhãn năm/ngữ cảnh rõ cho `VF-08..11` & ảnh bảo tàng `T6`. |
+| `[QG3-CRIT-6]` | **🟢 PASS** — Đối chiếu đầy đủ `Outline B cải tiến` (`6` chặng chỉnh lại trình tự `v1.1`) với `Outline A/C`, đồng thời neo dấu ấn kế thừa & đổi mới trực tiếp với [`EP-01` (`weapons-of-the-vietnam-war-explained`)](../../weapons-of-the-vietnam-war-explained/long/03_DIRECTOR_BLUEPRINT.md). |
+| `[QG3-CRIT-7]` | **🟢 PASS** — Đã kiểm `ffprobe` tỷ lệ gốc toàn bộ `VF-01..11` (`DAR 4:3` / `131:96` / `16:9` trong [`MANIFEST.md`](../assets/MANIFEST.md)), khóa `23` ảnh (`16 PD + 7 CC`, `6 CONDITIONAL` crop), tách `Selected Sources` khỏi `End Screen`; bài kiểm `60–90 s` moving preview bàn giao rõ cho Tầng 6. |
+| `[QG3-CRIT-8]` | **🟢 PASS — Đã duyệt tại `HG-1` (`2026-12-15`, [`SRC-634`](../../../Sources.md))**: Owner xác nhận *"Duyệt HG-1. next"*, khóa `PACKAGING-LOCKED` cho `long/03 v1.1` & `short/03 v1.1` và mở đường sang Tầng 4 (`architect-story`). |
 
 ### Khối Ký duyệt Cổng cứng `🔴 HG-1` (Owner Sign-off)
 
-- **Ngày và lời duyệt:** [Chờ Owner]
-- **Hướng được duyệt, phiên bản và điều kiện:** [Chờ Owner]
-- **Packaging và `REVALIDATION_SCOPE` (nếu đổi trọng yếu):** [Lời hứa được duyệt, tầng/biến thể bị tác động]
+- **Ngày và lời duyệt:** `2026-12-15` — Owner trong chat: *"Duyệt HG-1. next"* ([`SRC-634`](../../../Sources.md)).
+- **Hướng được duyệt, phiên bản và điều kiện:** `long/03_DIRECTOR_BLUEPRINT.md` **`v1.1`** (*Outline B cải tiến* `6` chặng `The Oddest Machines -> Paper vs. Mud -> People Before Machines -> The Odd Ones Revisited -> A Wider War -> Keeping Them Running`, giải `Ontos` sớm Chặng 1, nhánh QĐNDVN thực chất từ Chặng 2–3, `0` mua `Tier C`, không giả âm gốc đồng bộ trên clip câm, Dark Cinematic linh hoạt scrim tùy cảnh, tách `Selected Sources` khỏi `End Screen`) và [`../short/03_DIRECTOR_BLUEPRINT.md`](../short/03_DIRECTOR_BLUEPRINT.md) **`v1.1`**.
+- **Packaging và `REVALIDATION_SCOPE` (nếu đổi trọng yếu):** **`PACKAGING-LOCKED`** — **`Title A`** (*The Tanks and Armored Vehicles of the Vietnam War*, `49` ký tự; giữ `Title C` *Vietnam War Armor: The Strange Stories Behind It* `48` ký tự cho A/B test) + **Primary Thumbnail `Concept 1 — Strange Fleet in the Mud` (`VIETNAM WAR ARMOR`)** (giữ `Concept 2` `STRANGE ARMOR` cho A/B test). Mọi thay đổi trọng yếu về lời hứa, đối tượng xe chính hoặc mở lại `Tier C` sẽ mở `REVALIDATION_SCOPE` tương ứng.
+
+### Revision notes — v1.1 / Bàn giao
+
+- Tích hợp trọn vẹn bản chỉnh sửa `03_DIRECTOR_BLUEPRINT_AMN13_EP06_Long_v1.1.md` của Owner (`SRC-633`): giữ schema, sáu Module, tám tiêu chí `QG-3`, quyết định `VD-06` (`0` mua `Tier C`), không viết beat sheet hay script ở Tầng 3.
+- Đã hoàn tất **revalidation thực tế trong repo (`2026-12-15`)**: kiểm `ffprobe` `SAR`/`DAR` cho toàn bộ `VF-01..11` vào [`MANIFEST.md`](../assets/MANIFEST.md), đồng bộ nguyên tắc *Dark Cinematic scrim tùy cảnh* và *không giả âm thanh đồng bộ trên clip câm* vào [`rules/03_STYLE_GUIDE.md`](../../../rules/03_STYLE_GUIDE.md), kiểm đối xứng với `short/03 v1.1` và chạy `status_page.py` + `check_docs.py`.
+- Các ví dụ lời bình chỉ là audition thử, không phải thoại khóa hay trích sử liệu; chất lượng voice audition (`Tầng 5`) và `60–90 s` moving preview (`Tầng 6`) sẽ kiểm thực tế ở `1x` theo đúng lộ trình. `HG-1` giữ **OPEN** chờ Owner duyệt.
