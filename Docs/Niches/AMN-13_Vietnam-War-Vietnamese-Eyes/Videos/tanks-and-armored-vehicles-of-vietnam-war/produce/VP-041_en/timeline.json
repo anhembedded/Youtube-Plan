@@ -1,6 +1,6 @@
 {
   "schema": "timeline/1",
-  "comment": "EP-06 Short 9:16 (VP-041_en) rebuilt on EP-03 Dark Cinematic Theme (#0E1217, 1080px horizontal Obsidian feather, unified S01 opening master frame).",
+  "comment": "EP-06 Short 9:16 (VP-041_en) Dark Cinematic Theme (#0E1217, 1080px full-width, 0 blur bars) + classic S01 (VF-11) -> S02 (VA-10) opening cadence.",
   "pictures": {
     "PL-501": {
       "file": "plates/PL-501_va10-vertical.jpg",
@@ -98,7 +98,7 @@
         {
           "id": "S01",
           "start": 0.0,
-          "end": 7.1,
+          "end": 3.6,
           "layer": {
             "fx": "footage-clip",
             "clip": "PL-401",
@@ -115,6 +115,21 @@
               0.15,
               0.15
             ]
+          }
+        },
+        {
+          "id": "S02",
+          "start": 3.6,
+          "end": 7.1,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-501",
+            "dz": 0.04,
+            "source": "none"
+          },
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.25
           }
         },
         {
@@ -354,20 +369,21 @@
       "kind": "overlay",
       "clips": [
         {
-          "id": "hdr-s01-c",
+          "id": "hdr-s01",
           "start": 0.0,
-          "end": 7.1,
+          "end": 3.6,
           "layer": {
             "fx": "micro-push",
             "picture": "PL-513",
             "dz": 0.0,
             "transparent": true,
-            "source": "backdrop"
+            "source": "backdrop",
+            "enter": "fade"
           }
         },
         {
-          "id": "hdr-s01-t",
-          "start": 3.55,
+          "id": "hdr-s02",
+          "start": 3.6,
           "end": 7.1,
           "layer": {
             "fx": "micro-push",

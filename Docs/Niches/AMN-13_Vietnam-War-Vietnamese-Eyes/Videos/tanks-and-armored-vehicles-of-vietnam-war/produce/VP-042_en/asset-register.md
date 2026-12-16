@@ -4,7 +4,6 @@
 
 | ID | Tệp | Source | Licence | Date |
 | --- | --- | --- | --- | --- |
-| CAM-01 | `plates/CAM-01_s01-triptych.mp4` | Archival 4:3/16:9 NARA/DoD footage plate | Public domain | 2026-12-16 |
 | PL-401 | `plates/PL-401_vf11-16x9.mp4` | Archival 4:3/16:9 NARA/DoD footage plate | Public domain | 2026-12-16 |
 | PL-402 | `plates/PL-402_vf01-m113-16x9.mp4` | Archival 4:3/16:9 NARA/DoD footage plate | Public domain | 2026-12-16 |
 | PL-403 | `plates/PL-403_vf03-m48dust-16x9.mp4` | Archival 4:3/16:9 NARA/DoD footage plate | Public domain | 2026-12-16 |

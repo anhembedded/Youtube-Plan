@@ -1,6 +1,6 @@
 {
   "schema": "timeline/1",
-  "comment": "EP-06 Long 16:9 (VP-042_en) polished EP-03 Dark Cinematic Theme (#0E1217, 0 side-blur, S01 3-column progressive opening + locked dz=0.0 text/badges).",
+  "comment": "EP-06 Long 16:9 (VP-042_en) Dark Cinematic Theme (#0E1217, 0 side-blur) + classic S01 VF-11 Ontos live hook + themed S04b Episode Title screen.",
   "pictures": {
     "PL-301": {
       "file": "plates/PL-301_title-ontos.png"
@@ -193,7 +193,6 @@
     }
   },
   "clips": {
-    "CAM-01": "plates/CAM-01_s01-triptych.mp4",
     "PL-401": "plates/PL-401_vf11-16x9.mp4",
     "PL-402": "plates/PL-402_vf01-m113-16x9.mp4",
     "PL-403": "plates/PL-403_vf03-m48dust-16x9.mp4",
@@ -220,7 +219,7 @@
           "end": 6.4,
           "layer": {
             "fx": "footage-clip",
-            "clip": "CAM-01",
+            "clip": "PL-401",
             "from": 0.0,
             "fit": "contain",
             "rect": [
