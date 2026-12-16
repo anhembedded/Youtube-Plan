@@ -7,6 +7,7 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
+| `vidkit` [EPIC-052](../Tasks/epics/EPIC-052_vidkit-host-utilisation/README.md): `Q-055` lấy mẫu ảnh trên GPU cho bản final, `Q-056` số tiến trình mặc định theo nhân và RAM | Duyệt; hoặc giữ như hiện nay | Duyệt cả hai; `EPIC-052A` và `EPIC-052B` làm được ngay, không cần chờ | 2026-12-16 |
 | AMN-13 EP-01 long/en: nghiệm thu [bốn trích đoạn và bảy mẫu đối chiếu](Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/long/en/art-direction-review/acceptance.html) | Duyệt, hoặc ghi yêu cầu sửa theo shot | Xem đoạn thử ở 1× trước khi tích hợp toàn tập | 2026-12-12 |
 | AMN-16 video Aladdin ([EPIC-049C](../Tasks/epics/EPIC-049_derisk-world-tales-vietnamese/incomplete/EPIC-049C_produce-and-measure.md)): đã chọn giọng, nhạc, phông chữ ([D-224](Decisions/D-224_amn16-aladdin-video-voice-trung-no-music-be-vietnam-pro.md)); còn: có sửa `ENV-3` (libraqm) không, owner tạo giọng sau khi duyệt bố cục khung, kênh đăng và tài khoản | Làm theo thứ tự trong kế hoạch 049C | Xem khung bố cục trước, rồi tạo giọng | 2026-12-15 |
 | `vidkit` EPIC-036: chọn cách sửa thiết kế ([D-200](Decisions/D-200_vidkit-epic-036-design-recheck.md) §5) và quyết các lệch còn lại (§6) | OPT-A vá triệu chứng, OPT-B một biến đổi mỗi lớp và lớp nhóm, OPT-C bộ ghép NumPy | OPT-B, sáu task R đến W | 2026-12-02 |
@@ -21,7 +22,7 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 ## 2. Khoảng cách tới video thử đầu tiên
 1 video thử đã đăng.
 - Epic De-risk trên bảng: [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) (🟡 In progress (video 01 đã đăng YouTube, TikTok)); [EPIC-008](../Tasks/epics/EPIC-008_derisk-software-engineering-thinking/README.md) (⏸ Tạm dừng (D-085, 2026-11-13)); [EPIC-012](../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md) (🟡 In progress); [EPIC-023](../Tasks/epics/EPIC-023_derisk-everything-explained/README.md) (🟡 In progress (EPIC-023B)); [EPIC-038](../Tasks/epics/EPIC-038_derisk-english-learning-system/README.md) (🟡 In progress (`038D/E` Done; `038B` Pilot 01 đang làm)); [EPIC-049](../Tasks/epics/EPIC-049_derisk-world-tales-vietnamese/README.md) (🟡 In progress (2/3))
-- Việc chờ owner: 10 (§1).
+- Việc chờ owner: 11 (§1).
 
 ## 3. Ngách
 Nguồn: [Sổ ngách](Niches/README.md).
@@ -98,6 +99,8 @@ Nguồn: [Docs/README.md §5](README.md#5-open-question-register).
 | Q-034 | (AMN-13 Channel-vi) Đã chọn tên `Hồ Sơ Bằng Tranh: Chiến Tranh Việt Nam` (`@HoSoBangTranh`) & mô tả chuyên biệt Chiến tranh Việt Nam; còn chờ Owner chốt phương án bản đồ (`OPT-A/B/C` từ `EPIC-020`), tạo kênh YouTube VI thật và chọn quy tắc bật nhãn `Altered content` | The owner | Open |
 | Q-036 | (AMN-8) Nếu có kênh YouTube tiếng Việt riêng dùng chung hình với `Objects of Asia`, chính sách nội dung dùng lại và kiếm tiền của YouTube xử lý ra sao ([PRO-010](../Tasks/proposal/PRO-010.md) `CR-4`) | Trợ lý đọc trang chính thức; owner quyết | Open |
 | Q-037 | (`vidkit`) 23 mục `micro-push` có `focus` ở `VP-012_en`, `VP-013_en` không có tác dụng: bỏ khóa khỏi hai tệp, hay làm `micro-push` đẩy về điểm đó (đổi hình đã duyệt)? ([D-178](Decisions/D-178_vidkit-scene-key-catalogue-schema-and-includes.md) §5) | The owner | Open |
+| Q-055 | (`vidkit`) Cho bản `final` phóng và dịch ảnh trên GPU (OpenCL của OpenCV, không thêm gói), hình lệch tối đa 2/255 so với bộ lấy mẫu chuẩn của [D-146](Decisions/D-146_vidkit-reference-sampler-opencv-cubic.md) (khuyến nghị: duyệt, giữ đường lùi CPU; [số đo](../tools/vidkit/docs/benchmarks/2026-12_host-utilisation-audit.md) §1)? | The owner | 🟡 Open |
+| Q-056 | (`vidkit`) Bỏ mức mặc định 4 tiến trình dựng (owner đặt ở commit `5dc2a87e`), thay bằng tính theo số nhân thật và RAM trống (khuyến nghị: duyệt; máy owner sẽ dùng khoảng 8 cho video ngắn, ít hơn cho video dài)? | The owner | 🟡 Open |
 
 ## 6. Epic
 Nguồn: [Bảng công việc](../Tasks/README.md).
@@ -152,4 +155,5 @@ Nguồn: [Bảng công việc](../Tasks/README.md).
 | [EPIC-049](../Tasks/epics/EPIC-049_derisk-world-tales-vietnamese/README.md) | De-risk hẹp AMN-16: video thử SL-01, đo KPI, RPM, nhãn trẻ em | 🟡 In progress (2/3) | 049A, 049B xong; 049C chờ quyết định giọng, nhạc, chữ |
 | [EPIC-050](../Tasks/epics/EPIC-050_video-process-fewer-approvals/README.md) | Kiểm tự động của vidkit để mỗi video chỉ còn ba điểm owner duyệt (PRO-023) | 🔵 Backlog (0/4) | 050A đến 050D còn là bản nháp, chờ chốt phạm vi từng việc |
 | [EPIC-051](../Tasks/epics/EPIC-051_post-ep06-vidkit-automation-and-effort-reduction/README.md) | Tự động hóa kiểm định `BP-08`, `--draft-fps 1` + `safezone` trong `vidkit` và giảm thao tác đóng gói – đóng tập hậu `EP-06` ([D-234](Decisions/D-234_thumbnail-cover-ai-prompt-standards-and-ep06-system-epic.md)) | 🔵 Planned (`0/5`; `A`, `D` `Ready`) | `EPIC-051A` (thiết kế `BP-08` & `1 fps`) + `EPIC-051D` (`prepublish` `PP-18` & quy trình gọn) |
+| [EPIC-052](../Tasks/epics/EPIC-052_vidkit-host-utilisation/README.md) | `vidkit` dựng video tận dụng phần cứng của máy owner: bỏ việc vẽ thừa, đường khung qua bộ nhớ chung, hậu kiểm gọn, lấy mẫu ảnh trên GPU | 🔵 Planned (`0/6`; `A`, `B` `Ready`) | Owner làm sau: bắt đầu từ `EPIC-052A`; chờ trả lời `Q-055`, `Q-056` |
 | [EPIC-048](../Tasks/epics/EPIC-048_discover-world-tales-vietnamese/README.md) | Discover ngách AMN-16: cổ tích và thần thoại thế giới kể bằng tiếng Việt | 🟡 In progress (2/2 task) | Discover xong; Gate 2 PASS (D-223), De-risk hẹp |
