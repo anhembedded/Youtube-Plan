@@ -111,3 +111,23 @@ Ghi kết quả từng cảnh: **đạt / lệch ở đâu / sửa thế nào / 
 ## 8. Hồ sơ lưu mỗi tập
 
 Thẻ nhân vật + bảng tham chiếu đã duyệt, thẻ bối cảnh/đạo cụ, bảng cảnh kèm prompt nguyên văn + khung đầu/cuối, checklist QC từng cảnh, điểm cắt/hòa cảnh, SHA-256 test/final. Lưu cùng thư mục tập (Drive: ảnh/clip gốc trong thư mục ảnh minh họa gốc; tài liệu trong thư mục mô tả–tài liệu).
+
+## Timeline quan sát trực tiếp trong box chat (thời gian test thực tế, chốt 2026-12-17)
+
+Trong thời gian test thực tế, chủ kênh quan sát tiến trình qua **timeline post trực tiếp lên box chat chính**, giống gửi video/hình: mỗi hình ảnh/clip **được tạo, thêm hoặc xử lý** đều post lên box chat để chủ kênh nhìn thấy ngay. Post chỉ để quan sát — **Muse vẫn làm tiếp theo tiến trình, không dừng chờ duyệt từng hình**; chủ kênh thấy sai thì can thiệp, Muse sửa theo can thiệp và ghi vào timeline.
+
+**Định dạng mỗi post timeline (bắt buộc, ngắn gọn):**
+
+```text
+[TIMELINE HH:MM:SS Asia/Saigon] Tập [XX-tên] · Cảnh [C-..] · Tài sản [mã REF-/VP-/TP-/TT-/clip]
+Trạng thái: tạo mới / thêm vào / đang xử lý / QC đạt / QC lệch / đang sửa / đã thay bản sửa
+Liên kết: NV-.. ↔ VP-../TP-../TT-.. · DD-.. · mốc truyện [T] · [hồi tưởng nếu có]
+Ghi chú: [một dòng: vừa làm gì, lệch ở đâu nếu có]
+File: [đính kèm hình/clip trực tiếp trong box chat]
+```
+
+**Nhịp post gần thời gian thực:** tạo theo lô 5–8 cảnh nhưng **chia lô nhỏ để post** — xong tài sản/cảnh nào post ngay cảnh đó (hoặc cụm 2–3 tài sản liên tiếp nếu tạo song song xong cùng lúc), không gom cả lô/cả tập mới post một lần; post theo thứ tự hoàn thành thật, ghi rõ cảnh số mấy để chủ kênh đối chiếu diagram/ba sổ. Bản sửa post lại cùng mã tài sản kèm trạng thái "đã thay bản sửa", không xóa post cũ (giữ dấu vết trước–sau).
+
+**Không dừng quy trình:** timeline không phải cổng duyệt; QC/test/final vẫn theo cổng G0–G7. Chỉ dừng/sửa khi chủ kênh can thiệp rõ hoặc QC lệch theo rule. Nếu box chat không post được file (lỗi/giới hạn dung lượng), post bản thu nhỏ/xem trước kèm ghi chú và lưu file gốc vào source, báo rõ trong post.
+
+**Lưu timeline vào source gốc:** toàn bộ timeline của tập (danh sách post: thời gian, tập/cảnh/mã tài sản, trạng thái, liên kết, file, can thiệp của chủ kênh và cách xử lý) lưu thành `Timeline-quan-sat-tap-XX.md` trong `09-Source-goc/06-Du-lieu-dung-QC`, kèm mục lục SHA-256 khi gửi Drive.
