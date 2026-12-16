@@ -111,3 +111,9 @@ Ghi kết quả từng cảnh: **đạt / lệch ở đâu / sửa thế nào / 
 ## 8. Hồ sơ lưu mỗi tập
 
 Thẻ nhân vật + bảng tham chiếu đã duyệt, thẻ bối cảnh/đạo cụ, bảng cảnh kèm prompt nguyên văn + khung đầu/cuối, checklist QC từng cảnh, điểm cắt/hòa cảnh, SHA-256 test/final. Lưu cùng thư mục tập (Drive: ảnh/clip gốc trong thư mục ảnh minh họa gốc; tài liệu trong thư mục mô tả–tài liệu).
+
+## 9. Checklist source gốc lên Google Drive (bắt buộc, chốt 2026-12-17)
+
+Gửi Drive = gửi **toàn bộ source gốc** cùng video final. Mỗi tập tạo `09-Source-goc` với 7 thư mục con: `01-Kich-ban` (kịch bản VI/EN cuối + thẻ diễn xuất), `02-Prompt-tham-chieu-so-lien-tuc` (prompt nguyên văn từng cảnh, thẻ nhân vật/bảng tham chiếu, thẻ bối cảnh, ba sổ vật phẩm–trang phục–thương tích, bảng mốc hồi tưởng), `03-Anh-clip-canh-goc` (ảnh/clip cảnh độ phân giải gốc, bản cắt khựng, khung đầu/cuối), `04-Giong` (giọng từng câu VI/EN + hồ sơ 05b + thời lượng đo thật), `05-Nhac-phu-de` (nhạc gốc, phụ đề ASS/SRT), `06-Du-lieu-dung-QC` (bảng cảnh/timing, điểm cắt/hòa, cấu hình dựng, loudness, báo cáo QC hai vòng + QC liên tục), `07-Thumbnail-goc-tai-lieu-dang` (thumbnail gốc ngang/dọc VI/EN, tài liệu đăng).
+
+Cổng G7 bổ sung: chưa đủ checklist source gốc + mục lục SHA-256 (từng file: tên, độ dài nếu có, dung lượng, SHA-256, trạng thái) thì chưa coi là giao xong; mục thiếu ghi rõ lý do trong mục lục, không bỏ qua im lặng. Kiểm tra sau upload: đối chiếu số file/dung lượng Drive với mục lục.
