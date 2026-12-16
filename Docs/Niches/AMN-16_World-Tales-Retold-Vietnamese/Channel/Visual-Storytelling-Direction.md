@@ -12,8 +12,8 @@
 1. **Cấm công thức `1 câu / 10–15 s = 1 tranh tĩnh zoom nhẹ rồi mờ dần`:** Người xem không xem slide thuyết trình. Mỗi cảnh phải được **đạo diễn từ ý định nhân vật, hành động, phản ứng, điểm nhìn, chuyển đổi không gian và nhịp hài/hồi hộp** trước khi chia số lượng ảnh cần vẽ.
 2. **Thứ tự thiết kế tại Tầng 6:**
    1. Xác định khán giả cần cảm nhận gì ở từng beat (gài bẫy tự tin, cú hụt im lặng, căng thẳng bên ngoài vs bên trong, chuyển điểm nhìn).
-   2. Chọn bố cục khung (`HERO_PLATE`, `ACTING_SHEET`, `COMIC_PAGE` nhiều ô, `Split-Screen`, `Inset Panel`), quỹ đạo máy, lớp ánh sáng/hạt môi trường và cue âm thanh (`J/L-cut`, khoảng im).
-   3. Chỉ sau khi chốt ý đồ đạo diễn mới xuất prompt tạo các tờ ghép & tờ diễn xuất khớp chính xác nhu cầu từng cut.
+   2. Chọn bố cục từng trạng thái của trang (`HERO_PLATE`, `ACTING_SHEET`, `COMIC_PAGE` nhiều ô, `Split-Screen`, `Inset Panel`), thứ tự điểm nhìn, góc máy, diễn xuất và cue âm thanh (`J/L-cut`, khoảng im).
+   3. Chốt các trạng thái theo §2a rồi đối chiếu tranh sẵn, ghi hình còn thiếu và xuất prompt theo nhu cầu từng ô. Sau đó chọn ánh sáng, môi trường và FX theo cue đã ghi.
 3. **Không *skeletal animation*, không *morph* mặt, không nhại lại *zoom* máy móc:** Toàn bộ diễn xuất hình ảnh thực hiện qua thay trạng thái tư thế (`pose swapping`), mở/đóng panel có chủ đích và chuyển động đa lớp trong `vidkit`.
 
 ---
@@ -29,6 +29,24 @@ Thay vì vẽ tất cả bằng các khung rời rạc không liên kết, mỗi
 | **3. `HERO_PLATE` + Hệ thống FX `vidkit` của ngách truyện (`AMN-15`)** | Do hình nguồn đều là **tranh tĩnh**, `AMN-16` **khuyến khích sử dụng trọn bộ FX dựng truyện của `AMN-15` trong `vidkit`** để tạo sức sống, lực va chạm và nhịp cảm xúc mà không cần vẽ thêm khung hay dùng *skeletal animation*: `comic-motion` (`breath`, `bob`, `slide_in`, `parallax`), `comic-panel` (`inset` scale/trượt, `diagonal_split` có `split_keys`, `panel_breaking`), `comic-fx` (`speed_lines`, `radial_focus_lines`, `gloom_lines`, `directional_lines`, `impact_burst`, `impact_frame`, `color_shift`, `deadpan_hold`), `comic-manpu` (`sweat` lúc lúng túng), `comic-sfx` (chữ nhấn tiết chế), `warp` (rung/uốn nhẹ lửa/khói/áo), `particles` (`dust`, `embers`, `rain`), `effect` (`glow`, `light-sweep`, `vignette`, `film-grain`, `chromatic-offset`) và `adjust`. | Xuyên suốt từ hook `0–3 s`, pha hài *deadpan*, chuyển cảnh cao trào tới vùng tâm lý `[NO-HUMOR ZONE]` để biến tranh tĩnh thành trải nghiệm điện ảnh sống động. |
 
 ---
+
+## 2a. Ngôn ngữ trang truyện và thứ tự điểm nhìn
+
+**Đơn vị đạo diễn là một trang truyện có nhiều trạng thái.** Một trang có thể bắt đầu bằng một khung lớn. Khi tác nhân chen vào, giữ ô cũ để người xem còn thấy trạng thái trước đó. Ô mới chiếm vị trí và kích thước đủ để đổi điểm nhìn. Phản ứng xuất hiện khi nó bổ sung thông tin. Sang nơi, thời gian hoặc mục đích mới thì đóng trang và xác lập khung chủ mới. Phân biệt **tờ tài sản** (dùng để cắt ảnh) với **trang xuất hiện trên màn hình** (bố cục được đạo diễn theo thời gian).
+
+| Mốc Pilot 01 | Điều đã thấy | Áp dụng ở AMN-16 |
+| :--- | :--- | :--- |
+| [The Ping · bản B](../../AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/dynamic-motion-comic/the-ping-b.mp4), 00:00–00:06,34 · [hồ sơ](../../AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/dynamic-motion-comic/README.md) | Ready thiết lập Gemma. Inset điện thoại vào 2,85 s, panel mặt 3,21 s. Ba ô giữ cùng trang vừa đủ đọc trước khi tiếng bàn phím dẫn sang bố cục Cap mới. | Viết rõ khung nào giữ, tác nhân nào chen, phản ứng đến trễ bao lâu và khi nào reset cả trang. |
+| [Outfit Chaos và Perfume](../../AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/motion-direction.md), 4,50–10,47 s và 16,27–22,97 s | Ô phân vân thu về trái, ô hành động lớn lên, ô trả nhịp đến ở trạng thái ba ô. Cú xịt thứ hai giữ hành động và phản ứng cùng trang rồi dừng 1,3 s. | Lớn nhỏ theo tầm quan trọng. Dùng khoảng im để khán giả đọc biểu cảm. Dừng các lớp cạnh tranh lúc giữ. |
+| [Storyboard Pilot 01](../../AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md), mục “Trang truyện phố đến căn hộ v2.20” và S06b–S06c | Mặt tiền chiếm khung lớn hơn, cửa sổ và bước chân theo sau. Trang cuộn lịch bị cắt sạch để Cap nhìn, ngước và hỏi, sau đó Gemma mới chen vào. | Đi từ nơi chốn đến chi tiết và hành động. Reset toàn trang là một dấu chấm câu, dùng khi cách đọc câu chuyện thật sự đổi. |
+
+**Hồ sơ cho mỗi trang ở Tầng 6**
+
+1. Ghi khán giả biết gì ở đầu trang, phải nhận ra điều gì trước lời và thấy phản ứng/hệ quả ở đâu. Viết hành động, hướng mắt, hướng di chuyển, đạo cụ, trục máy và chỗ có khoảng trống để ô mới đi vào.
+2. Vẽ các trạng thái theo timecode. Ghi ô chủ, ô giữ lại, ô chen, tỷ lệ và vị trí, ô nào đổi vai, ô nào rời, lúc tiếng động hoặc thoại dẫn mắt. Chỉ dùng số ô mà câu chuyện cần. Khi nhiều ô cùng hiện, mỗi thời điểm có một điểm nhìn chính. Viền ô có thể lướt qua đá, nền hoặc đạo cụ. Mắt, cằm, động tác tay và chữ phải còn đọc được.
+3. Chọn nguồn hình sau khi thiết kế trang. Dùng ảnh hoàn chỉnh cho mỗi ô. Cắt chi tiết từ master khi cần chung không gian và hướng sáng. Dùng master + controlled edit khi đổi nét mặt trên cùng trục. Viết phương thức, cỡ lớn nhất và ảnh nào dùng lại vì đọc đúng ý đồ. Chỉ lập prompt cho phần tranh còn thiếu.
+4. Sau khi hình và tiếng kể rõ, mới thêm FX có chức năng cụ thể. Ghi vùng, thời điểm vào/rút và cue đồng bộ. Chuyển động viền ô là lựa chọn dàn trang; bụi, ánh sáng và đường nhấn chịu trách nhiệm riêng.
+5. Quay lại đầu vòng nếu xem tắt tiếng không đọc được **việc gì xảy ra → ai nhận ra → chuyện đổi ra sao**. Trình khung trước, lúc ô xuất hiện, khi ổn định và sau reset, kèm bản có tiếng 1× ở cỡ điện thoại. Chuỗi tranh phủ kín thay nhau chỉ đáp ứng cảnh có lý do đạo diễn cho từng lần đổi điểm nhìn. Tờ ghép nguồn, FX, zoom và phụ đề tự chúng chưa chứng minh được trang truyện chuyển động.
 
 ## 3. Ngữ pháp Dựng Cảnh & Chuyển Không gian (`ENV` vs `PANEL` vs `SHOT`)
 

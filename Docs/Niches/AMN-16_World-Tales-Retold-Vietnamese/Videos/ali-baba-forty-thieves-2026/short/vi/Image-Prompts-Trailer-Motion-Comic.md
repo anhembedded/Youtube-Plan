@@ -2,6 +2,7 @@
 
 - **Trạng thái.** Bản thử bố cục 9:16 cho [storyboard 44,44 s](06_VISUAL_STORYBOARD.md). Tạo bằng ImageGen từ hồ sơ mẫu Cassim. Cắt 12 panel riêng, giữ tranh nguồn và khung xem thử.
 - **Quy tắc.** [Bảng rule AMN-16](../../../../Workflow/Bang-Rule-AMN16-van-tat.md) · [CH-8](../../../../Channel/Visual-Storytelling-Direction.md) · [BP-01–03](../../../../Channel/visual-references/README.md).
+- **Dàn trang mới.** Các tờ dưới đây là kho tranh nguồn. [Các trạng thái trang](preview/comic-page-states.jpg) cho thấy ô giữ lại và ô chen từ cùng tranh đã cắt. VA-02 cấp hai crop riêng cho tay và mặt. Không yêu cầu AI vẽ thêm cảnh khi một crop cùng trục đã trả đúng nhịp.
 - **Phạm vi.** Tranh tạo theo cửa sổ Short để duyệt. Tờ nguồn 941 × 1672 px, ảnh cắt 459 × 816 px. Các crop 9:16 chỉnh từ tờ gốc, chừa 4 px mỗi cạnh quanh ranh chia trước khi canh tỷ lệ. Ảnh độ phân giải sản xuất và cổng duyệt bản dài vẫn mở.
 - **Tham chiếu Cassim.** [Tờ mẫu Cassim](sheets/Cassim-reference.png) lần lượt cho thấy nét mặt, dáng và trang phục, cùng tư thế nghe qua đá. Tình huống dựa trên [SRC-638 và SRC-639](../../02_SOURCE_DOSSIER.md). Tạo hình và trang phục là lựa chọn mỹ thuật.
 

@@ -1,6 +1,6 @@
 # Handover Ngách `AMN-16` — *World Tales Retold (Tiếng Việt)*
 
-- **Cập nhật 2026-12-16.** Owner xác nhận storyboard trước chưa duyệt và giao làm lại storyboard cùng bộ ảnh. [Bản mới](Videos/ali-baba-forty-thieves-2026/short/vi/06_VISUAL_STORYBOARD.md) là bản duyệt 9:16, 12 shot, kế hoạch 44,44 s từ 14 WAV. Bộ 22 WAV nguồn còn trong [hồ sơ giọng](Videos/ali-baba-forty-thieves-2026/short/vi/05b_VOICE_PRODUCTION.md).
+- **Cập nhật 2026-12-16.** Owner bác bản nối tranh đơn và yêu cầu học ý đồ đạo diễn của Pilot 01. Đã cập nhật CH-8 và dựng lại bốn trang truyện. [Bản mới](Videos/ali-baba-forty-thieves-2026/short/vi/06_VISUAL_STORYBOARD.md) là bản duyệt 9:16, 12 shot, kế hoạch 44,44 s từ 14 WAV. Bộ 22 WAV nguồn còn trong [hồ sơ giọng](Videos/ali-baba-forty-thieves-2026/short/vi/05b_VOICE_PRODUCTION.md).
 - **Nhánh sản xuất.** Worktree AMN-16 trên nhánh codex/amn16-ali-baba-short theo [D-173](../../Decisions/D-173_per-niche-git-worktree-production.md).
 - **Các đầu việc đang mở:**
   1. **Ali Baba Short · VP-046_vi.** [Storyboard mới](Videos/ali-baba-forty-thieves-2026/short/vi/06_VISUAL_STORYBOARD.md) · [Trang duyệt](Videos/ali-baba-forty-thieves-2026/short/vi/06_VISUAL_STORYBOARD_review.html) · [Thiết kế âm](Videos/ali-baba-forty-thieves-2026/short/vi/06b_AUDIO_DESIGN.md) · [Bộ ảnh duyệt](Videos/ali-baba-forty-thieves-2026/short/vi/Image-Prompts-Trailer-Motion-Comic.md).
@@ -26,9 +26,9 @@
 
 - **Căn cứ.** [Bảng rule AMN-16](Workflow/Bang-Rule-AMN16-van-tat.md) quy định Short 30–45 s, đợi bản dài duyệt trước sản xuất. Lần này chuẩn bị storyboard và ảnh theo yêu cầu Owner.
 - **Thời lượng.** [Storyboard](Videos/ali-baba-forty-thieves-2026/short/vi/06_VISUAL_STORYBOARD.md) lấy 14 WAV nguyên câu, tổng 39,92 s, dự kiến 44,44 s khi thêm nghỉ, nối cảnh và CTA. Giọng Trọng Nhân K1 theo hồ sơ giọng.
-- **FX.** Đã lấy commit c8c73d05 và áp dụng CH-8 mới vào storyboard. Khe sáng có tác động ở lần mở đúng, lần nói sai có deadpan_hold và cú chuyển từ khe sang kỵ mã thử mở bằng diagonal split.
+- **Đạo diễn.** [CH-8 §2a](Channel/Visual-Storytelling-Direction.md#2a-ngôn-ngữ-trang-truyện-và-thứ-tự-điểm-nhìn) ghi cách Pilot 01 dùng ô chủ, ô chen, phản ứng và reset. Ali Baba áp dụng trên bốn trang, giữ điểm nhìn và cue âm trước khi chọn FX.
 - **Mạch mới.** Mở ở cửa hang đã đóng. Hồi tưởng cho thấy cánh cửa từng mở. Trở lại cùng góc ở đoạn gọi sai, cho khán giả đọc nét mặt trong lúc cửa im. Tiếng vó dẫn mắt ra ngoài rồi trở vào chỗ Cassim. Giữ kết cục cho bản dài.
-- **Bản chạy thử.** [MP4 dọc 44,44 s](Videos/ali-baba-forty-thieves-2026/short/vi/preview/ali-baba-storyboard-44s.mp4), 540 × 960, 30 fps, đã giải mã được đủ. Tiếng, phụ đề và chuyển khung dùng để duyệt mạch.
+- **Bản chạy thử.** [MP4 dọc 44,44 s](Videos/ali-baba-forty-thieves-2026/short/vi/preview/ali-baba-comic-pages-44s.mp4), 540 × 960, 30 fps, đã giải mã được đủ. Cùng audio với bản trước. Bố cục mới có ô giữ, ô chen, trạng thái chờ và reset để duyệt.
 - **Hình duyệt.** [Bộ ảnh](Videos/ali-baba-forty-thieves-2026/short/vi/Image-Prompts-Trailer-Motion-Comic.md) có tờ mẫu Cassim, ba tờ truyện, 12 ảnh đã cắt và trang duyệt có khung cho từng shot.
 
 ### 1c. Video ngắn lịch sử `aladdin-hanna-diyab-2026` (`short/vi` · `EPIC-049`)
@@ -54,7 +54,7 @@
 ## Resume
 
 - **Fact · Kết quả đã kiểm.** [Storyboard 12 shot](Videos/ali-baba-forty-thieves-2026/short/vi/06_VISUAL_STORYBOARD.md) đi cùng [bộ ảnh duyệt](Videos/ali-baba-forty-thieves-2026/short/vi/Image-Prompts-Trailer-Motion-Comic.md). Kế hoạch 44,44 s có căn cứ từ 14 WAV đã đo.
-- **Open question · Tiêu chí còn mở.** Owner duyệt bố cục, diễn xuất và mạch. Kiểm độc lập QG-7, chất lượng ảnh full HD, tên kênh, nhạc gốc và đích CTA còn mở.
+- **Open question · Tiêu chí còn mở.** Owner duyệt bố cục và thứ tự nhìn trên bốn trang, diễn xuất và mạch. Kiểm độc lập QG-7, chất lượng ảnh full HD, tên kênh, nhạc gốc và đích CTA còn mở.
 - **Blocker.** Sản xuất bản Short phát hành đợi bản dài được duyệt theo [bảng rule](Workflow/Bang-Rule-AMN16-van-tat.md).
 - **Next.** Xử lý nhận xét theo shot rồi khóa hình, giọng và phụ đề cho bản dựng khi đủ điều kiện.
 

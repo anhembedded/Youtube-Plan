@@ -1,6 +1,6 @@
 # 06b — Âm thanh Ali Baba Short · bản storyboard mới
 
-- **Trạng thái.** Kế hoạch nghe thử 44,44 s cho [storyboard](06_VISUAL_STORYBOARD.md). Mọi mốc là cửa sổ dựng dựa trên số đo WAV tại [05b §5a](05b_VOICE_PRODUCTION.md#5a-đo-wav-và-đối-chiếu-scribe).
+- **Trạng thái.** Kế hoạch nghe thử 44,44 s cho [storyboard](06_VISUAL_STORYBOARD.md). Các ô và mốc reset theo trang I–IV trong storyboard. Mọi mốc là cửa sổ dựng dựa trên số đo WAV tại [05b §5a](05b_VOICE_PRODUCTION.md#5a-đo-wav-và-đối-chiếu-scribe).
 - **Chủ ý nghe.** Từ lời kể vào thẳng tình huống, rồi nghe được hai kết quả trái ngược của cùng một động tác. Ở nhịp cuối, tiếng vó bên kia cửa đến trước hình người cưỡi.
 
 ## 1. Bốn lớp
@@ -23,9 +23,9 @@
 | S05 | T09 | Giữ 0,20 s cho dư âm cửa. |
 | S06 | T11 | Chừa 0,08 s cuối. |
 | S07 | T12 | Chạm liền sang nét mặt chờ ở S08. |
-| S08 | T13 | Giữ 0,70 s trước lời và 0,14 s sau lời. |
+| S08 | T13 | Reset sang một ô ở 27,81, giữ 0,70 s trước lời và 0,14 s sau lời. Không chèn whoosh. |
 | S09 | T14 | Giữ 0,26 s sau câu cuối của nhịp hài. |
-| S10 | T19 | Tiếng vó đi từ sau lời vào khoảng 0,37 s cuối, nối sang S11. |
+| S10 | T19 | Tiếng vó vào khoảng 37,55 qua vách, trước ô ngựa ở 37,92. Nối sang S11. |
 | S11 | T20 | Chừa 0,23 s cuối. |
 | S12 | T21 | Giữ 1,65 s sau lời cho CTA. Âm vó lùi rồi tắt. |
 
