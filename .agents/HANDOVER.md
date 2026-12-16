@@ -1,8 +1,7 @@
 # Bàn giao mới nhất · AMN-16 Ali Baba Short · 2026-12-17
 
-- **Bản duyệt hiện hành.** VP-046_vi có bốn trang truyện, 12 shot và MP4 thử `47,73 s` từ `15/22` WAV (`short/vi/preview/ali-baba-comic-pages-47s.mp4`, đã ghép lại `T06` *"bá khí"* vào `S03`). [Handover AMN-16](../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/HANDOVER.md) ghi đường dẫn storyboard, ảnh và các tiêu chí còn mở.
-- **Quy chuẩn.** [CH-8](../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Channel/Visual-Storytelling-Direction.md) kết hợp dàn trang theo Pilot 01 và Visual QA 10 tiêu chí cùng QC chuyển động từ 0ea26856.
-- **Việc tiếp.** Owner duyệt mạch và hình. Sản xuất trong worktree AMN-16 sau khi duyệt bản dài, theo D-173.
+- [Bản dựng thử 80,70 s](../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/preview/ali-baba-full-22-lines.mp4) giữ đủ 22 câu và mix nhạc gốc, Foley, cửa đá, gió và vó. [Handover AMN-16](../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/HANDOVER.md) giữ các mốc duyệt.
+- Chờ Owner duyệt tranh và nghe trên điện thoại. Visual QA, QG-7, HG-2 và HG-3 còn mở trên worktree AMN-16.
 
 ---
 

@@ -1,6 +1,6 @@
 # Bộ ảnh duyệt storyboard · Ali Baba Short
 
-- **Trạng thái.** Bản thử bố cục 9:16 cho [storyboard 44,44 s](06_VISUAL_STORYBOARD.md). Tạo bằng ImageGen từ hồ sơ mẫu Cassim. Cắt 12 panel riêng, giữ tranh nguồn và khung xem thử.
+- **Trạng thái.** Bản thử bố cục 9:16 cho [storyboard đủ 22 câu](06_VISUAL_STORYBOARD.md). Tạo bằng ImageGen từ hồ sơ mẫu Cassim. Cắt 16 panel riêng, giữ tranh nguồn và khung xem thử.
 - **Quy tắc.** [Bảng rule AMN-16](../../../../Workflow/Bang-Rule-AMN16-van-tat.md) · [CH-8](../../../../Channel/Visual-Storytelling-Direction.md) · [BP-01–03](../../../../Channel/visual-references/README.md).
 - **Dàn trang mới.** Các tờ dưới đây là kho tranh nguồn. [Các trạng thái trang](preview/comic-page-states.jpg) cho thấy ô giữ lại và ô chen từ cùng tranh đã cắt. VA-02 cấp hai crop riêng cho tay và mặt. Không yêu cầu AI vẽ thêm cảnh khi một crop cùng trục đã trả đúng nhịp.
 - **Phạm vi.** Tranh tạo theo cửa sổ Short để duyệt. Tờ nguồn 941 × 1672 px, ảnh cắt 459 × 816 px. Các crop 9:16 chỉnh từ tờ gốc, chừa 4 px mỗi cạnh quanh ranh chia trước khi canh tỷ lệ. Ảnh độ phân giải sản xuất và cổng duyệt bản dài vẫn mở.
@@ -56,4 +56,25 @@ TOP LEFT (VA-07): Cassim chin only slightly raised, mouth open mid confident cal
 TOP RIGHT (VA-08): after calling, mouth now closed, the same lifted hand just freezes in place, eyes fixed on the same unmoving rock, brows nearly unchanged; subtle deadpan.
 BOTTOM LEFT (VA-09): same framing, he starts counting names on two fingertips close to his chest, eyes briefly downwards, he tries to keep dignity. No sketch icons or floating objects.
 BOTTOM RIGHT (VA-10): same exact wall and portrait camera, chin shifts inward and he angles his ear faintly toward the slit, palm resting against wall; tense brows, serious attention, no exaggerated pose or panic.
+```
+
+## Tờ bổ sung S4 · Đủ thoại T01–T22
+
+[Tờ gốc S4](sheets/S4-full-dialogue.png) cấp bốn ô cho [bản dựng 80,70 s](preview/ali-baba-full-22-lines.mp4). Tạo bằng ImageGen với [mẫu Cassim](sheets/Cassim-reference.png) và [tờ S1](sheets/S1-door-and-flashback.png) làm tham chiếu. Tờ nguồn 941 × 1672 px, ảnh cắt 459 × 816 px. Đàn la xa chỉ đọc như một đoàn theo chiều sâu, không dùng hình để kiểm đếm.
+
+| Ảnh | Câu | Vai trò |
+| :--- | :--- | :--- |
+| [VA-13](images/VA-13_doan-la-keo-ruong.jpg) | T05–T06 | Cho thấy đội hình vận chuyển và giữ đúng cảnh cho “bá khí”. |
+| [VA-14](images/VA-14_gom-bao-vang.jpg) | T10 | Thấy trọng lượng bao, Cassim kéo về phía cửa. |
+| [VA-15](images/VA-15_vang-vo-dung.jpg) | T17–T18 | Vàng nằm lại, Cassim xuống vai khi câu chuyện chuyển nghiêm. |
+| [VA-16](images/VA-16_nguong-cua-nha.jpg) | T22 | Lặp hình tượng cửa trong không gian mới, giữ kín kết cục. |
+
+### Prompt tờ S4
+
+```text
+Generate a single 9:16 tall contact sheet made from exactly FOUR independently framed 9:16 adult historical folktale oil paintings, mathematical 2 columns 2 rows, division at exact horizontal and vertical halves, no gutters, no writing. Reference 1 is exact Cassim face, costume and body guide. Reference 2 is the approved matte oil style and story geography. Keep realistic slight brushwork, ash slate rough rock, warm earth ochre, muted indigo, subdued amber. 48-year-old stocky West Asian merchant, broad hooked nose, olive tan, black eyebrows and dark eyes, short squared beard with grey at temples, wrapped matte black low turban, deep indigo robe with thin muted ochre-gold trim, oxblood sash and scuffed leather boots, solid brass signet on right hand. He's proud and earnest; never caricature. Fictional old folktale setting, no modern objects, no visible weapons or violent action. Space for captions in lowest 25%, eyes and hands in middle. ALL characters dark-haired mature adults.
+TOP LEFT: broad layered outdoor daylight scene looking along a long orderly pack mule caravan below limestone cliffs. Cassim on foot in front leading, enough distance to see a long file of mules and their empty strapped wooden chests. Each visible animal distinct, orderly pairs front to back going into mist; rails and tack cloth believable. This illustrates a caravan of ten, two or three farthest may be partly obscured by distance; never place more than ten animals. Frame figures with foreground stone, realistic scale, no crops of foreground heads.
+TOP RIGHT: inside expanded cave near the vertical stone door seam. A three-quarter medium-wide view of Cassim working to drag bulging rough linen sacks of coins to the exit, weight visibly pulling back his shoulders as his two hands hold one sack. Existing chest, vessels and piles of gold behind, big empty seam on left. Adult anatomy, no glamour.
+BOTTOM LEFT: inside SAME cave, large closed stone slab with a vertical seam, Cassim standing near it with shoulders sunk, head angled down, one hand still touching his temple, other hand lowered. A heavy pile of gold sacks sits abandoned at his feet. The man and door dominate, gold less illuminated than in previous cell. He is in quiet fear, restrained disappointment giving way to tense alertness.
+BOTTOM RIGHT: a quiet modest old stone home's shut wooden doorway and unlit courtyard before dawn, seen obliquely from outside, shallow arch and thin sliver of warm lamplight across the dark ground, distant unidentifiable visitor shadow stretches toward threshold, no person visible or identifiable, no jars, no outcome shown. Echo the vertical seam of cave but different textures and space. No text, graphic overlay or glare anywhere.
 ```
