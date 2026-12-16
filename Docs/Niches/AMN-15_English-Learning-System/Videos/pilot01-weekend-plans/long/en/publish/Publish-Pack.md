@@ -3,13 +3,13 @@
 > [Quy tắc biên tập AMN-15](../../../../../rules/01_EDITORIAL_RULES.md) · Tại lượt duyệt gói đăng kế tiếp, kiểm title, thumbnail, copy và bình luận ghim theo ED-PRIN-06.
 
 - **Tập:** When Weekend Plans Fall Through (`pilot01-weekend-plans`) · AMN-15 · 16:9 English A2–B1.
-- **Trạng thái:** Nháp chuẩn bị cho bản duyệt v2.41. QG-7 `REVISE`, phạm vi HG-1 bảy chương và HG-2/HG-3 còn chờ. Chưa tải lên Studio. [Phản biện](../../07_REVIEW_REPORT.md) · [QC](../08_FINAL_QC.md).
+- **Trạng thái:** Nháp. Đã có bản tái dựng để QC. QG-7 `REVISE`, phạm vi HG-1 bảy chương và HG-2/HG-3 còn chờ. Chưa tải lên Studio. [Phản biện](../../07_REVIEW_REPORT.md) · [QC](../08_FINAL_QC.md).
 
 ## 1. Tệp và metadata
 
 | Thành phần | Bản dùng khi duyệt |
 | :--- | :--- |
-| Video | `pilot01-v241-1080p-review.mp4`, 1080p30, 13:03,5, 7 chương. Chưa tìm thấy tệp v2.41 ở đường dẫn bàn giao trong lượt kiểm 2026-12-16. [SHA-256 và mốc chính xác](../../../owner-review/qg7-audio-revision/v241-review-evidence.json). |
+| Video | Tệp QC cục bộ `C:/Users/hoang/Videos/AMN-15/Pilot01-v235/publish-recovery/pilot01-long-recovery-review.mp4`, 1080p30, 13:03,5. Bảy mốc trùng [biên bản v2.41](../../../owner-review/qg7-audio-revision/v241-review-evidence.json). SHA-256 bản tái dựng `cbe50c6c05939228b7ebd631363b39ee730d3493cc40bb1016da399d25f6edb3`. |
 | Tiêu đề ưu tiên | When Weekend Plans Fall Through \| English in Context |
 | Phương án tiêu đề | Can We Take a Rain Check? \| Everyday English Story / Five English Phrases for When Plans Change |
 | Copy | [Mô tả, chapter, hashtags và bình luận ghim](YouTube-copy-draft.md). Giữ đoạn thông báo minh họa và giọng có hỗ trợ AI. |
@@ -32,7 +32,8 @@ Các tiêu đề như *A Rainy Day* và *My Busy Weekend Routine in Ireland* m�
 
 ## 4. Điều kiện khóa gói
 
-- [ ] Khôi phục tệp v2.41 đúng SHA hoặc khóa, kiểm và ghi SHA cho bản thay thế.
+- [x] Tái dựng bản kiểm, kiểm giải mã, đối chiếu bảy mốc chương và ghi SHA-256.
+- [ ] Phản biện và khóa đúng SHA bản đăng.
 - [ ] Xử lý hai mục Major về nguồn âm và đối chiếu thoại, chốt End Screen, chạy lại QG-7 trên đúng file và ghi nhận HG-1 phạm vi bảy chương cùng HG-2.
 - [ ] Chốt phụ đề tiếng Anh theo lời phát của bản khóa.
 - [ ] Chốt một thumbnail, kiểm artwork và chữ ở kích thước điện thoại.
