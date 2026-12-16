@@ -279,13 +279,22 @@
           "move": { "zoom": 1.04 }
         },
         {
-          "id": "S05",
+          "id": "S05A",
           "picture": "VA-03",
           "source": "Minh họa do AI vẽ",
           "transition": { "fx": "FX-11", "seconds": 0.04 },
-          "end": { "after": "T08", "plus": 0.34 },
+          "end": { "with": "T08", "plus": 0.0 },
           "frame": { "zoom": 1.02 },
           "move": { "zoom": 1.0 }
+        },
+        {
+          "id": "S05B",
+          "picture": "VA-04",
+          "source": "Minh họa do AI vẽ",
+          "transition": { "fx": "FX-11", "seconds": 0.04 },
+          "end": { "after": "T08", "plus": 0.34 },
+          "frame": { "zoom": 1.0 },
+          "move": { "zoom": 1.02 }
         },
         {
           "id": "S06",
@@ -409,10 +418,10 @@
             "fx": "comic-panel",
             "kind": "inset",
             "picture": "VA-02",
-            "polygon": [[0.56, 0.16], [0.95, 0.16], [0.95, 0.41], [0.56, 0.41]],
+            "polygon": [[0.48, 0.15], [0.95, 0.15], [0.95, 0.41], [0.48, 0.41]],
             "placement": "panel",
-            "focal": [0.28, 0.48],
-            "zoom": 1.5,
+            "focal": [0.23, 0.45],
+            "zoom": 2.9,
             "enter_seconds": 0.35,
             "border_colour": [197, 160, 89],
             "border_width_ratio": 0.005
@@ -445,26 +454,9 @@
             "picture": "VA-13",
             "polygon": [[0.05, 0.16], [0.50, 0.16], [0.50, 0.42], [0.05, 0.42]],
             "placement": "panel",
-            "focal": [0.36, 0.42],
-            "zoom": 1.55,
+            "focal": [0.30, 0.41],
+            "zoom": 1.75,
             "enter_seconds": 0.35,
-            "border_colour": [197, 160, 89],
-            "border_width_ratio": 0.005
-          }
-        },
-        {
-          "id": "OV-S05-CALL",
-          "start": { "with": "T08", "plus": 0.0 },
-          "end": { "after": "S05", "plus": -0.05 },
-          "layer": {
-            "fx": "comic-panel",
-            "kind": "inset",
-            "picture": "VA-04",
-            "polygon": [[0.12, 0.23], [0.88, 0.23], [0.88, 0.655], [0.12, 0.655]],
-            "placement": "panel",
-            "focal": [0.50, 0.33],
-            "zoom": 1.0,
-            "enter_seconds": 0.25,
             "border_colour": [197, 160, 89],
             "border_width_ratio": 0.005
           }
@@ -576,7 +568,7 @@
         {
           "id": "OV-S05-SLIT",
           "start": { "after": "T08", "plus": 0.04 },
-          "end": { "after": "S05", "plus": -0.03 },
+          "end": { "after": "S05B", "plus": -0.03 },
           "layer": {
             "fx": "effect",
             "effects": ["glow", "light-sweep"],
