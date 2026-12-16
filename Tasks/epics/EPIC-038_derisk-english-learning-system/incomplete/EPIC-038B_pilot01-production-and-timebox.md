@@ -77,6 +77,8 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 
 ## Resume
 
+- **2026-12-16 · Thiết kế lại format Short.** [PRO-024](../../../proposal/PRO-024.md) đã có audit, ba prototype, kịch bản thử A và kế hoạch voice/animatic/A2–B1. Chờ Owner duyệt phạm vi và chọn prototype trước khi cập nhật rule upstream, mở lại Short 03–05 và chạy kiểm chứng. Bản Short v1.1 dùng làm đối chứng.
+
 - **2026-12-16 · Chuẩn bị đăng.** [Long](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/publish/Publish-Pack.md) có ba JPEG 1920 × 1080, copy và bảy chapter đối chiếu từ hồ sơ v2.41, PDF sáu trang. Khôi phục đúng MP4 v2.41 hoặc dựng bản thay thế và kiểm lại, xử lý QG-7, phụ đề, link Notebook công khai và các Human Gate. [Short](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/short/en/publish/Publish-Pack.md) có bìa trích từ MP4 v1.1 tại 0:01 và SRT đúng bản. Chờ HG-2/HG-3.
 
 - **2026-12-15 · Short 9:16.** Đã gen và ghép artwork, dựng lại sau phản biện. [QG-7 PASS](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/short/07_REVIEW_REPORT.md) cho MP4 v1.1, SHA-256 `db0a6383ca9d64bee0d41896a013f4ba9898911843fc25a4a9ddaea8a72ae851`. Chờ Owner HG-2, sau đó kiểm HG-3 trên điện thoại. Nháp gói đăng đã khớp v1.1. One Minor: sàn trong inset và wide khác nhau.
