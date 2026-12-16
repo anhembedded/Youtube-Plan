@@ -64,3 +64,11 @@ Phân tách rạch ròi ba lớp kiểm tra (chi tiết tại [`rules/01 §3`](.
 
 ## 9. Menu chọn kiểu video
 Mỗi video chọn kiểu kể (lời dẫn trọn, lời dẫn + thoại nhân vật hư cấu, lời dẫn + thoại người thật), định dạng, giọng, hình, phụ đề và nhạc theo [Style-Menu](Style-Menu.md), rồi ghi lựa chọn vào `Pilot-Brief.md` của video trước khi tạo giọng và hình.
+
+
+## Git — branch riêng và pull request (chủ kênh chốt 2026-12-16)
+
+- **Tuyệt đối không push thẳng vào `main`**, áp dụng cả fork `VoTaTuan/Youtube-Plan` và repo gốc `anhembedded/Youtube-Plan`.
+- Mọi thay đổi: kéo/đọc `main` mới nhất trước, tạo **branch riêng** cho việc đó, sửa đúng chỗ trên branch, mở **pull request** vào `main`.
+- **Chủ kênh tự merge** khi duyệt; Muse không tự merge, không Discard, không force-push, không ghi đè cả tệp từ bản cũ.
+- Báo cáo mỗi lần gồm tên branch và link pull request; đọc lại remote xác minh branch/PR và `main` chưa đổi trước khi chủ kênh merge.
