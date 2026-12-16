@@ -1,0 +1,281 @@
+{
+  "tool": "ImageGen",
+  "art": {
+    "AX05B": {
+      "file": "../../images/AX05B_rev3.jpg",
+      "generated_size": [
+        1672,
+        941
+      ],
+      "size": [
+        1664,
+        461
+      ],
+      "source_crop": [
+        4,
+        4,
+        1668,
+        465
+      ],
+      "sha256": "8fe2c4e1e32f03de0e7b4a6968b62cc1947412d74c765418b8e12a2df8f2d691",
+      "continuity_sheet": "../../sheets/AX05BC_Rev3-matched.jpg"
+    },
+    "AX05C": {
+      "file": "../../images/AX05C_rev3.jpg",
+      "generated_size": [
+        1672,
+        941
+      ],
+      "size": [
+        1664,
+        462
+      ],
+      "source_crop": [
+        4,
+        475,
+        1668,
+        937
+      ],
+      "sha256": "1cc57563567691afe53ec2d4551c569593f22022ca9a456cf2e308438d405bc0",
+      "continuity_sheet": "../../sheets/AX05BC_Rev3-matched.jpg"
+    },
+    "AX03": {
+      "file": "../../images/AX03_rev3.jpg",
+      "generated_size": [
+        941,
+        1672
+      ],
+      "size": [
+        941,
+        1672
+      ],
+      "source_crop": [
+        0,
+        0,
+        941,
+        1672
+      ],
+      "sha256": "ffae37a559ab0d30a2aee5521abc230fadfe1a9c2df3a9002af42c5c656bb036"
+    },
+    "AX06A": {
+      "file": "../../images/AX06A_rev3.jpg",
+      "generated_size": [
+        1330,
+        1182
+      ],
+      "size": [
+        656,
+        1174
+      ],
+      "source_crop": [
+        4,
+        4,
+        660,
+        1178
+      ],
+      "sha256": "f0b2db0eb2df67a87939b29eb7a67b6a2ca406bc50eea02c621b607a775f8868",
+      "continuity_sheet": "../../sheets/AX06AC_Rev3-matched.jpg"
+    },
+    "AX06C": {
+      "file": "../../images/AX06C_rev3.jpg",
+      "generated_size": [
+        1330,
+        1182
+      ],
+      "size": [
+        656,
+        1174
+      ],
+      "source_crop": [
+        670,
+        4,
+        1326,
+        1178
+      ],
+      "sha256": "3171f12104b4f168277c024cee315a474a8a72ceb1bb9faa85c1876e89f74967",
+      "continuity_sheet": "../../sheets/AX06AC_Rev3-matched.jpg"
+    },
+    "AX07C": {
+      "file": "../../images/AX07C_rev3.jpg",
+      "generated_size": [
+        941,
+        1672
+      ],
+      "size": [
+        941,
+        1672
+      ],
+      "source_crop": [
+        0,
+        0,
+        941,
+        1672
+      ],
+      "sha256": "05f138477af5d32b5bf2d6f53ff951b7bc32658bce004efad688f4d720b22dfd"
+    },
+    "AX10A": {
+      "file": "../../images/AX10A_rev3.jpg",
+      "generated_size": [
+        1923,
+        818
+      ],
+      "size": [
+        1923,
+        818
+      ],
+      "source_crop": [
+        0,
+        0,
+        1923,
+        818
+      ],
+      "sha256": "44a7093e34c33e9d0f95596308ebad10cccaddd4949aaf524543ef73d0c3ff64"
+    },
+    "AX11": {
+      "file": "../../images/AX11_rev3.jpg",
+      "generated_size": [
+        941,
+        1672
+      ],
+      "size": [
+        941,
+        1672
+      ],
+      "source_crop": [
+        0,
+        0,
+        941,
+        1672
+      ],
+      "sha256": "ad7db9057557fa14b4bfd9c7dea6e2bba8e354ddd5f349e2bcfb9a78ff8b7f29"
+    },
+    "AX10C": {
+      "file": "../../images/AX10C_rev3.jpg",
+      "generated_size": [
+        941,
+        1672
+      ],
+      "size": [
+        941,
+        1672
+      ],
+      "source_crop": [
+        0,
+        0,
+        941,
+        1672
+      ],
+      "sha256": "48b1edb0e100c1e0f1fd0d788bd30d56164fb0bc4d7f96b7cd80fd2915db8f5f"
+    },
+    "AX15": {
+      "file": "../../images/AX15_rev3.jpg",
+      "generated_size": [
+        941,
+        1672
+      ],
+      "size": [
+        941,
+        1672
+      ],
+      "source_crop": [
+        0,
+        0,
+        941,
+        1672
+      ],
+      "sha256": "b4e71211f68eefec7e9740680850a591f289b13b87dd1c15ae461d16aed9bfd3"
+    },
+    "AX02A": {
+      "file": "../../images/AX02A_rev3.jpg",
+      "generated_size": [
+        1254,
+        1254
+      ],
+      "size": [
+        1246,
+        618
+      ],
+      "source_crop": [
+        4,
+        4,
+        1250,
+        622
+      ],
+      "sha256": "8ec278afda9eab2a96d7bd808e161b68c894e89916968f12183c24a5e76cfa3c",
+      "continuity_sheet": "../../sheets/AX02AB_Rev3-matched.jpg"
+    },
+    "AX02B": {
+      "file": "../../images/AX02B_rev3.jpg",
+      "generated_size": [
+        1254,
+        1254
+      ],
+      "size": [
+        1246,
+        618
+      ],
+      "source_crop": [
+        4,
+        632,
+        1250,
+        1250
+      ],
+      "sha256": "bf107199e76e1331fe1c00f1a66e71f83eb6875de8629403670b3834ee09b668",
+      "continuity_sheet": "../../sheets/AX02AB_Rev3-matched.jpg"
+    },
+    "AX12A": {
+      "file": "../../images/AX12A_rev3.jpg",
+      "generated_size": [
+        1672,
+        941
+      ],
+      "size": [
+        1664,
+        467
+      ],
+      "source_crop": [
+        4,
+        4,
+        1668,
+        471
+      ],
+      "sha256": "691e3d88030f2079b313632d791836f739a001defe6fa040f64374872db2c1b3",
+      "continuity_sheet": "../../sheets/AX12AB_Rev3-matched.jpg"
+    },
+    "AX12B": {
+      "file": "../../images/AX12B_rev3.jpg",
+      "generated_size": [
+        1672,
+        941
+      ],
+      "size": [
+        1664,
+        456
+      ],
+      "source_crop": [
+        4,
+        481,
+        1668,
+        937
+      ],
+      "sha256": "03d2d5a0ce3764d2732eac9e874caed01dab4d7c565987d0c642074eb2468f3a",
+      "continuity_sheet": "../../sheets/AX12AB_Rev3-matched.jpg"
+    }
+  },
+  "review_video": {
+    "file": "Rev3-art-review-80s.mp4",
+    "width": 540,
+    "height": 960,
+    "video_frames": 2421,
+    "video_duration_s": 80.7,
+    "duration_mux_s": 80.7,
+    "sha256": "9c5a1a88c843862bfc3567f06a4f4adf15ab4cd3884f7f84c60acb6a9427e965",
+    "baseline_audio_stream_sha256": "e73ec60711bff817cb4afd558984eb209d5648c865ec269074df9dbe30a8c67d",
+    "baseline_audio_file_sha256": "a33bde3a7e68a9121eccd17907f2f253ed71f445c20aba7271d1b38ded669c51",
+    "checks": {
+      "non_overlapping_panels": true,
+      "S08_S09_same_visual_state": true,
+      "filled_ax": 14
+    }
+  }
+}

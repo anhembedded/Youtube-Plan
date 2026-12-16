@@ -1,7 +1,7 @@
 # Bàn giao AMN-16 Ali Baba Short · 2026-12-17
 
-- [Storyboard Rev 3](../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/06_VISUAL_STORYBOARD.md) đã dàn lại 7 trang và dựng animatic tắt tiếng 80,70 s. Dùng [Resume AMN-16](../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/HANDOVER.md#resume) để duyệt geometry và bổ sung tranh.
-- Audio 22 WAV và cue Rev 2 giữ để dựng lại. Bản xuất Full HD Rev 2 và các cổng cũ dùng làm mốc lịch sử.
+- [Bản duyệt Rev 3 có 14 tranh mới và mix Rev 2](../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/preview/rev3/Rev3-art-review-80s.mp4) dài 80,70 s. [Resume AMN-16](../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/HANDOVER.md#resume) giữ bước nghiệm thu.
+- Chờ duyệt ảnh có tiếng và kiểm độ nét Full HD. Bản xuất Rev 2 trên main giữ làm mốc đối chiếu.
 
 ---
 

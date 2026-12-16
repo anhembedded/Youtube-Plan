@@ -1,6 +1,6 @@
 # Handover Ngách `AMN-16` — *World Tales Retold (Tiếng Việt)*
 
-- **Cập nhật 2026-12-17.** Owner giao review Rev 3. [Storyboard bảy trang](Videos/ali-baba-forty-thieves-2026/short/vi/06_VISUAL_STORYBOARD.md) và [animatic kiểm bố cục](Videos/ali-baba-forty-thieves-2026/short/vi/preview/rev3/Rev3-geometry-80s.mp4) dùng 16 shot, 32 trạng thái; bản dựng sản xuất Rev 2 giữ để so.
+- **Cập nhật 2026-12-17.** Owner giao tạo tranh còn thiếu. Đã tạo và ghép 14 AX vào [bản duyệt Rev 3 80,70 s](Videos/ali-baba-forty-thieves-2026/short/vi/preview/rev3/Rev3-art-review-80s.mp4). MP4 dùng nguyên mix AAC của Rev 2. Bản dựng cũ vẫn dùng đối chiếu.
 - **Branch làm việc:** `main` (đã hợp nhất với worktree `codex/amn16-ali-baba-short` theo chỉ đạo trực tiếp của Owner; làm tiếp trên `main` hoặc tách worktree mới theo [D-173](../../Decisions/D-173_per-niche-git-worktree-production.md) khi cần dựng song song)
 - **Các đầu việc đang mở:**
   1. **Ali Baba Short · `VP-046_vi`:** **`🟢 PASS (QG-7)` / `🟢 ĐÃ DUYỆT HG-2` → Chờ Owner `🔴 HG-3`** · [Báo cáo QC cuối `08_FINAL_QC.md`](Videos/ali-baba-forty-thieves-2026/short/vi/08_FINAL_QC.md) · [Gói xuất bản `Publish-Pack.md`](Videos/ali-baba-forty-thieves-2026/short/vi/publish/Publish-Pack.md) · [Báo cáo QG-7](Videos/ali-baba-forty-thieves-2026/short/07_REVIEW_REPORT.md) · [Trang duyệt](Videos/ali-baba-forty-thieves-2026/short/vi/06_VISUAL_STORYBOARD_review.html).
@@ -49,9 +49,9 @@
 
 ## Resume
 
-- **Kết quả:** Đã đồng bộ main và áp dụng review Rev 3 vào storyboard, 16 khung kiểm và animatic 80,70 s tắt tiếng. Giữ 22 WAV và cue Rev 2.
-- **Còn mở:** Owner duyệt hình học 7 trang, bổ sung tranh còn thiếu theo [bộ prompt](Videos/ali-baba-forty-thieves-2026/short/vi/Image-Prompts-Rev3-Sequential.md), sau đó dựng Full HD, phản biện lại hình và kiểm HG.
-- **Bước tiếp:** Chốt Trang 2, Trang 3, Trang 5, Trang 6 và Trang 7, rồi thay ô chờ tranh theo AX. Kết quả QG-7, HG-2 và mã băm Rev 2 là lịch sử của bản trước.
+- **Kết quả:** Đã tạo đủ 14 AX, thay vào 32 trạng thái của 7 trang. [Bản duyệt hình + âm](Videos/ali-baba-forty-thieves-2026/short/vi/preview/rev3/Rev3-art-review-80s.mp4) có 2.421 frame, 80,70 s và đúng luồng AAC Rev 2.
+- **Còn mở:** Owner duyệt hình có tiếng và kiểm độ nét ở Full HD. QG-7, HG-2 và HG-3 của Rev 3 còn mở. [Hồ sơ ảnh](Videos/ali-baba-forty-thieves-2026/short/vi/preview/rev3/Rev3-art-register.json) ghi pixel gốc và hash.
+- **Bước tiếp:** Duyệt các mốc hai anh em, cửa hé/khép, montage thử sai và góc toàn Cassim trước khi dùng tranh cho bản sản xuất.
 
 ## 3. Hướng Dẫn Nhanh & Kiểm Định Trước Commit
 
