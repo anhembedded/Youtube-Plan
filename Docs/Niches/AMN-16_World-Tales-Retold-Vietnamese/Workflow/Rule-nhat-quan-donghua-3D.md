@@ -71,3 +71,9 @@ Ví dụ đã duyệt — Ali Baba: áo be, gi-lê nâu, dây thừng chéo ng�
 ## 8. Hồ sơ mỗi tập
 
 Thẻ nhân vật + bảng tham chiếu, thẻ bối cảnh/đạo cụ, danh sách cảnh kèm prompt nguyên văn, điểm cắt khựng/hòa cảnh, báo cáo QC từng cảnh, SHA-256 bản test/final. Lưu cùng thư mục tập trên Drive (ảnh/clip gốc trong thư mục ảnh minh họa gốc).
+
+## 9. Diagram liên kết (bắt buộc)
+
+- Mỗi tập có diagram liên kết theo `Diagram-lien-ket-nhan-vat-donghua.md`: nhân vật ↔ quan hệ gia đình/đồng minh/đối thủ, nhân vật ↔ vật phẩm (sở hữu/cầm/đeo/cất/cho/mất/phá hủy/tìm lại), trang phục phiên bản, thương tích/sẹo/băng bó, địa điểm, vật ↔ nơi cất, sự kiện ↔ cảnh, mốc truyện ↔ hồi tưởng, nhân vật ↔ giọng/màu phụ đề, cảnh ↔ prompt/tham chiếu/STATE LOCK/QC/source Drive.
+- Mã ID cố định liên kết chéo các sổ (`NV-/VP-/TP-/TT-/DD-/SK-/C-/G-`), không tái dùng mã, không xóa hộp trạng thái đã kết thúc (chuyển nét đứt/chấm đỏ cấm xuất hiện).
+- Mọi thay đổi trạng thái trên diagram phải có sự kiện `SK-` gây ra; diagram dựng khi khóa tài sản, cập nhật cùng các sổ khi kịch bản đổi, QC đối chiếu diagram + bảng tra trạng thái từng cảnh; diagram lệch sổ = chưa giao test/final. Lưu cùng hồ sơ tập/source gốc.

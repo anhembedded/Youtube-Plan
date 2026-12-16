@@ -111,3 +111,7 @@ Ghi kết quả từng cảnh: **đạt / lệch ở đâu / sửa thế nào / 
 ## 8. Hồ sơ lưu mỗi tập
 
 Thẻ nhân vật + bảng tham chiếu đã duyệt, thẻ bối cảnh/đạo cụ, bảng cảnh kèm prompt nguyên văn + khung đầu/cuối, checklist QC từng cảnh, điểm cắt/hòa cảnh, SHA-256 test/final. Lưu cùng thư mục tập (Drive: ảnh/clip gốc trong thư mục ảnh minh họa gốc; tài liệu trong thư mục mô tả–tài liệu).
+
+## 9. Diagram liên kết nhân vật–vật phẩm–trạng thái (bắt buộc mỗi tập)
+
+Mỗi tập lập `Diagram-tap-XX.md` theo mẫu `Diagram-lien-ket-nhan-vat-donghua.md` (Mermaid sửa/tái dùng + PNG xem nhanh): bản đồ chính nhân vật ↔ quan hệ/vật phẩm/trang phục/thương tích/địa điểm, vòng đời vật phẩm–trang phục–thương tích–quan hệ, timeline sự kiện gây thay đổi, cảnh ↔ mốc truyện/hồi tưởng, cảnh ↔ prompt/tham chiếu/STATE LOCK/QC/source Drive, nhân vật ↔ giọng/màu phụ đề, dòng sản xuất và thư mục source gốc. Mã ID liên kết chéo các sổ: `NV-` nhân vật, `VP-` vật phẩm, `TP-` trang phục, `TT-` thương tích, `DD-` địa điểm, `SK-` sự kiện, `C-` cảnh, `G-` giọng; nhãn mũi tên ghi quan hệ + cảnh + mốc truyện; nét liền = đang đúng, nét đứt = đã kết thúc/quá khứ, chấm đỏ = cấm xuất hiện. Dựng diagram khi khóa tài sản cùng các sổ liên tục, cập nhật cùng lúc khi kịch bản đổi, QC đối chiếu diagram + bảng tra trạng thái theo cảnh; diagram lệch sổ = chưa qua QC. Lưu diagram cùng hồ sơ tập/source gốc.
