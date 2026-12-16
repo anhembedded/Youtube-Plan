@@ -62,6 +62,7 @@ def main():
     else:
         mfs = sorted(glob.glob(os.path.join(d, 'build-manifest*.json')))
     if variant and cuts: mfs = []     # a cut found in build/ is measured here
+    o = None
     if cut and os.path.exists(cut):
         sh = sha12(cut); size = os.path.getsize(cut) / 2**20; c2 = open(cut, 'rb').read().count(b'c2pa'); cutname = os.path.basename(cut); src = 'file in the repository'
     elif mfs:   # D-056: the cut is built locally and is not in the repository; the manifest carries what was measured at the build
@@ -77,7 +78,7 @@ def main():
     res = os.path.join(root, 'Results.md'); rt = open(res, encoding='utf-8').read() if os.path.exists(res) else ''
     row('PP-3', 'Version lock: Results.md logs a review of exactly this file (sha256)', 'found' if sh in rt else 'not found', sh in rt)
     srts = glob.glob(os.path.join(d, 'clips', '*.srt')) + (glob.glob(glob.escape(os.path.splitext(cut)[0]) + '*.srt') if cut else [])
-    manifest_srt = (o.get('subtitle', {}).get('srt_file') if mfs and isinstance(o.get('subtitle'), dict) else None)
+    manifest_srt = (o.get('subtitle', {}).get('srt_file') if isinstance(o, dict) and isinstance(o.get('subtitle'), dict) else None)
     srt_names = [os.path.basename(s) for s in srts] + ([os.path.basename(manifest_srt)] if manifest_srt and not srts else [])
     row('PP-4', 'Subtitle file exists (SRT)', ', '.join(srt_names) or 'none', bool(srt_names))
     pdir = os.path.join(d, 'publish') if variant else d

@@ -1,13 +1,13 @@
 # Gói Xuất bản Video (Publishing Package — Short 9:16)
 
-**Revision: v1.1 — Audience-First Packaging · 2026-12-16 ([D-233](../../../../../../../Decisions/D-233_audience-first-packaging-system-standard.md)).** Chỉ cập nhật đề xuất packaging công khai; giữ nguyên bản dựng `VP-041_en` (`06cb26b68e16`), `05_SCRIPT.md` (`58.80 s`), phạm vi bằng chứng và thông số QC đã đo tại [`08_FINAL_QC.md`](../08_FINAL_QC.md). Đây là **đề xuất thay thế title cho 🔴 HG-3**, chưa tự mở `PACKAGING-LOCKED` hay đánh dấu HG-3 PASS; Owner duyệt trực tiếp tại `HG-3` trước khi áp dụng. Không có xác nhận upload, quyền tài sản mới, hoặc số liệu CTR/Studio.
+**Revision: v1.1 — Audience-First Packaging · 2026-12-16 ([D-233](../../../../../../../Decisions/D-233_audience-first-packaging-system-standard.md)).** Owner đã duyệt sử dụng phương án packaging `v1.1` trên bản dựng `VP-041_en` (`58.80 s`, `sha256_12: 06cb26b68e16`) ngày `2026-12-16` để tải **Private** và kiểm thực tế trên điện thoại trước khi bật **Public**. Bản dựng `.mkv`, `05_SCRIPT.md`, phạm vi bằng chứng và thông số QC tại [`08_FINAL_QC.md`](../08_FINAL_QC.md) giữ nguyên 100%. Chưa tải lên hoặc chuyển Public.
 
 | Trường | Giá trị |
 | :--- | :--- |
 | **Video** | `AMN-13`, `EP-06` Short — *The Strange Story of the M50 Ontos in Vietnam* (tên nội bộ/kịch bản; public title đề xuất tại §1.1) ([`05_SCRIPT.md`](../05_SCRIPT.md) `v1.0`) |
 | **Kịch bản & Nguồn gốc** | [`05_SCRIPT.md`](../05_SCRIPT.md) (`v1.0`) · [`02_SOURCE_DOSSIER.md`](../../../02_SOURCE_DOSSIER.md) (`v1.1`) · [`08_FINAL_QC.md`](../08_FINAL_QC.md) (`🟡 Chờ Owner kiểm HG-3`) |
 | **Quy chuẩn áp dụng** | [`Platform-Settings.md`](../../../../../Channel/Platform-Settings.md) (`CH-5`), [`Editorial-and-Trust.md`](../../../../../Channel/Editorial-and-Trust.md) (`CH-9`, `CH-10`), `D-012 / D-033 / D-038 / D-046 / D-088 / D-185 / D-233` |
-| Trạng thái đăng | Chưa đăng — Đã dựng `--quality final` `VP-041_en` (`sha256_12: 06cb26b68e16`), chờ Owner kiểm điện thoại ở 🔴 HG-3 rồi tải Private |
+| Trạng thái đăng | Chưa đăng — Owner đã duyệt gói `v1.1` trên `VP-041_en` (`sha256_12: 06cb26b68e16`, `2026-12-16`); sẵn sàng tải **Private** để kiểm `Content ID` & xem trên điện thoại trước khi **Public** |
 | **Bước tiếp theo** | Owner kiểm bản dựng `.mkv` (`9:16`) trên điện thoại, chốt title/cover v1.1 hoặc giữ title đã khóa & duyệt `🔴 HG-3` tại [`08_FINAL_QC.md`](../08_FINAL_QC.md), sau đó tải **Private** lên YouTube Shorts (§1) & Facebook Reels (§2), kiểm quét `Content ID` rồi mới chuyển **Public** và ghi link + số phút (`KPI-7`) vào [`Results.md`](../../../Results.md). |
 
 ## At a glance — Tệp tải lên & Kiểm chứng kỹ thuật (`VP-041_en`)
@@ -190,7 +190,7 @@ Spotted an error? Let us know.
 
 - [x] Xác định `Intent` Search và Shorts Feed riêng; câu hỏi khán giả khớp payoff trong phạm vi gói gốc (`0:00–0:58`).
 - [x] Đề xuất 3 title khác góc thật sự (`43 / 42 / 47` ký tự), Benefit-First Description và Pinned Comment tự nhiên; giữ nguyên nguồn và disclosure.
-- [ ] Owner duyệt thay title/copy v1.1 (hoặc giữ bản v1.0 đã khóa) trên bản dựng `58.80 s` (`sha256_12: 06cb26b68e16`) tại 🔴 `HG-3`.
-- [ ] Kiểm cover/khung chọn trên điện thoại thật; kiểm quyền, nguồn, link `HTTP 200` và setting Studio thực tế; giữ trạng thái chưa đăng cho tới khi `HG-3 PASS`.
+- [x] Owner duyệt thay title/copy v1.1 (hoặc giữ bản v1.0 đã khóa) trên bản dựng `58.80 s` (`sha256_12: 06cb26b68e16`) tại 🔴 `HG-3` *(Owner duyệt trong chat `2026-12-16`)*.
+- [ ] Tải bản **Private**, kiểm quét `Content ID` (`PM-13`), xem cover/chữ trên điện thoại thật (`PM-7`), kiểm link `HTTP 200` và setting Studio thực tế trước khi chuyển **Public**; sau đó ghi link và phút (`KPI-7`) vào [`Results.md`](../../../Results.md).
 
-- **Phạm vi revision v1.1 (`D-233`):** Chỉ cập nhật phương án đóng gói công khai đề xuất cho 🔴 `HG-3`; giữ nguyên bản dựng `VP-041_en` (`sha256_12: 06cb26b68e16`), `05_SCRIPT.md` (`58.80 s`), `02_SOURCE_DOSSIER.md` và thông số QC đã đo tại [`08_FINAL_QC.md`](../08_FINAL_QC.md). Chưa tự mở `PACKAGING-LOCKED` hay đánh dấu `HG-3 PASS`; không có xác nhận upload hoặc số liệu Studio.
+- **Phạm vi revision v1.1 (`D-233`):** Đã ghi nhận Owner duyệt phương án đóng gói `v1.1` trên `VP-041_en` (`sha256_12: 06cb26b68e16`), giữ nguyên `05_SCRIPT.md` (`58.80 s`), `02_SOURCE_DOSSIER.md` và thông số QC tại [`08_FINAL_QC.md`](../08_FINAL_QC.md). Vẫn giữ nguyên các ô kiểm trên điện thoại thật sau khi tải **Private** và trạng thái chưa đăng cho tới khi Owner xác nhận sau upload.

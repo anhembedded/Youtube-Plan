@@ -11,7 +11,7 @@
 - **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.0` · `UPSTREAM_VERSIONS: 01 v1.1, 02 v1.1, 03 v1.1, 04 v1.1, 05 v1.0, 06 v1.4, 07 PASS` · `LAST_VALIDATED: 2026-12-16`
 - **Tệp xuất bản & Mã băm (`D-056`):** `produce/VP-041_en/build/tanks-and-armored-vehicles-of-vietnam-war.mkv` (`sha256_12: 06cb26b68e16`, `1,764` frames, `58.80 s`, `10.33 MiB` / `10,830,080 bytes`, `c2pa = 0`)
 - **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Owner Physical Mobile Sign-off)**
-- **Kết luận:** 🟡 Chờ Owner kiểm điện thoại & duyệt (HG-3) <!-- ENUM: "🟡 Chờ Owner kiểm điện thoại & duyệt (HG-3)", "🟢 Đã nghiệm thu (PASS HG-3 — Sẵn sàng đăng)" -->
+- **Kết luận:** 🟡 Chờ Owner kiểm điện thoại trên bản Private (đã duyệt gói Publish-Pack v1.1 ngày 2026-12-16) <!-- ENUM: "🟡 Chờ Owner kiểm điện thoại & duyệt (HG-3)", "🟢 Đã nghiệm thu (PASS HG-3 — Sẵn sàng đăng)" -->
 
 ---
 
@@ -81,6 +81,6 @@
 
 ### Khối Ký duyệt Cổng cứng `🔴 HG-3` (Owner Final Sign-off)
 - [ ] Đã kiểm tra trên điện thoại thật và phê duyệt bản dựng `.mkv` cùng `Publish-Pack.md` để đăng tải công khai.
-- **Ý kiến chỉ đạo của Owner:** Chờ Owner phản hồi kiểm điện thoại (`HG-3`)
-- **Ngày duyệt:** Chờ duyệt
+- **Ý kiến chỉ đạo của Owner:** Owner đã duyệt thay title/copy `v1.1` trên bản dựng `58.80 s` (`sha256_12: 06cb26b68e16`) ngày `2026-12-16` và yêu cầu cấp đường dẫn file video để tải đăng; phần kiểm điện thoại thực tế sau tải **Private** (`Mục 4`) vẫn để trống chờ Owner xác nhận trước khi bật **Public**.
+- **Ngày duyệt:** 2026-12-16 (duyệt gói `Publish-Pack v1.1`; giữ kiểm ĐT trên bản Private trước `Public`)
 - **Người duyệt:** Nathan Tran

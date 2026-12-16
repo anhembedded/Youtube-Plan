@@ -25,7 +25,7 @@
 | Biến thể | Cổng QG-3 / 🔴 HG-1 (Đạo diễn) | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Bản dài EN (`long/en` — Chủ lực)** | 🟢 `PASS` (`HG-1 LOCKED` `v1.1`, `2026-12-15`) | 🟢 `PASS` (`v1.1`: `10:05`, `1,019` từ) | 🟢 `PASS` (`931` từ / `70` câu · **`384.08 s`** thật) | 🟢 `PASS` (`VP-042_en`: `468.50 s`, `35` shot, `v1.4` toàn cảnh) | 🟢 `PASS` (`0` lỗi mở) | 🟢 Đã duyệt dựng | 🟢 `70/70` TTS & `08b76728eb8c` (`--quality final`) xong | 🟡 Chờ Owner kiểm `🔴 HG-3` |
-| **Bản ngắn EN (`short/en` — Phễu `D-088`)** | 🟢 `PASS` (`HG-1 LOCKED` `v1.1`, `2026-12-15`) | 🟢 `PASS` (`v1.1`: `1:00`, `114` từ) | 🟢 `PASS` (`112` từ / `12` câu · **`47.28 s`** thật) | 🟢 `PASS` (`VP-041_en`: `58.80 s`, `11` shot, `v1.4` `Option A`) | 🟢 `PASS` (`0` lỗi mở) | 🟢 Đã duyệt dựng | 🟢 `12/12` TTS & `06cb26b68e16` (`--quality final`) xong | 🟡 Chờ Owner kiểm `🔴 HG-3` |
+| **Bản ngắn EN (`short/en` — Phễu `D-088`)** | 🟢 `PASS` (`HG-1 LOCKED` `v1.1`, `2026-12-15`) | 🟢 `PASS` (`v1.1`: `1:00`, `114` từ) | 🟢 `PASS` (`112` từ / `12` câu · **`47.28 s`** thật) | 🟢 `PASS` (`VP-041_en`: `58.80 s`, `11` shot, `v1.4` `Option A`) | 🟢 `PASS` (`0` lỗi mở) | 🟢 Đã duyệt dựng | 🟢 `12/12` TTS & `06cb26b68e16` (`--quality final`) xong | 🟡 Đã duyệt `Publish-Pack v1.1` (`2026-12-16`); chờ Owner kiểm Private trên ĐT & bật `Public` (`HG-3`) |
 
 *(Chưa khởi tạo nhánh `vi/` — theo `Channel/` Track EN.)*
 
