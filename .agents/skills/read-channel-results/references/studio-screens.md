@@ -8,7 +8,8 @@ Observed in the owner's YouTube Studio screenshots of 2026-11-10 (SRC-273, SRC-2
 | 1 | Overview, last 28 days | views, watch time, subs, top content, realtime 48 h | channel totals |
 | 2 | Content tab, "How viewers find your Shorts" and "How viewers engaged" | traffic source shares; stayed to watch and swiped away | KPI-1 |
 | 3 | Advanced mode, breakdown Content | per video: views, watch time, subs, impressions, CTR | per-video rows |
-| 4 | Advanced mode, breakdown Traffic source | views and average view duration by source | reach |
+| 4 | Advanced mode, breakdown Traffic source | views and average view duration by source (`Search` vs `Browse` vs `Suggested` vs `Shorts feed`, `D-233`) | reach & surface validation |
+| 4b | Video > Reach > YouTube search terms | actual viewer queries driving impressions/views (`PENDING` if low volume) | search intent validation |
 | 5 | Advanced mode, breakdown Geography, metrics Views, Engaged views (channel and each video) | views and engaged views by country | reach, KPI-1 |
 | 6 | One video, "Audience retention" | the retention curve | per-scene table (Results §3a) |
 | 7 | Audience tab | monthly audience; new, casual, regular; age; gender | KPI-3 context |

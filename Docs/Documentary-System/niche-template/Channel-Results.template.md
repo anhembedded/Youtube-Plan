@@ -7,9 +7,9 @@
 
 ## 1. Tổng quan Số đo Kênh (Channel Level Metrics)
 
-| Thời điểm ghi nhận | Tổng người đăng ký (Subscribers) | Tổng lượt xem (Views) | Tổng giờ xem (Watch Hours) | Tỉ lệ giữ chân trung bình (%) | Doanh thu ước tính (USD) |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| {{DATE}} | 0 | 0 | 0 | — | $0 |
+| Thời điểm ghi nhận | Tổng người đăng ký (Subscribers) | Tổng lượt xem (Views) | Tổng giờ xem (Watch Hours) | Tỉ lệ giữ chân trung bình (%) | Phân tách Bề mặt (`Search / Browse / Shorts` — `D-233`) | Doanh thu ước tính (USD) |
+| :---: | :---: | :---: | :---: | :---: | :--- | :---: |
+| {{DATE}} | 0 | 0 | 0 | — | `PENDING` *(Ghi tách Search terms, Browse impressions/CTR, Shorts viewed/swiped; không gộp đổi tiêu đề tuần tự thành A/B ngẫu nhiên)* | $0 |
 
 ---
 

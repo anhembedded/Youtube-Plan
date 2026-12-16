@@ -42,7 +42,7 @@ Muốn nhanh thì làm gọn việc bên trong một gate, không bỏ qua gate.
 | Đăng ở | Cùng một file lên YouTube Shorts và Facebook Reels (TikTok bỏ ngày 2026-11-10, [D-046](../../../../Decisions/D-046_drop-tiktok-from-validation.md)). File xuất thẳng từ phần mềm dựng, không tải lại từ nền tảng khác: không có watermark hay logo nền tảng (SRC-121, SRC-122). Hình AI trông như thật phải khai báo (SRC-6, SRC-120, SRC-123) |
 | Ghi lại | Mỗi video một dòng số liệu theo §4, ở `Videos/<topic>-<year>/Results.md` của ngách (dòng đầu `**Status:** Draft` hoặc `**Status:** Published`; trang trạng thái đếm video đã đăng theo dòng này), kèm các biến có thể gây nhiễu: ngày và giờ đăng, tuổi tài khoản, thứ tự trong loạt, có lời kêu gọi follow không |
 | So hai ứng viên | Chạy cùng khoảng thời gian, cùng nhịp đăng, cùng cách viết câu mở; dùng tài khoản riêng hay chung: `TODO → De-risk phase` |
-| Chỉ đổi một thứ | Trong một loạt chỉ đổi một biến (câu mở, chủ đề trong ngách, độ dài) để biết cái gì gây ra kết quả |
+| Chỉ đổi một thứ | Trong một loạt chỉ đổi một biến (câu mở, chủ đề trong ngách, độ dài) để biết cái gì gây ra kết quả. Theo [D-233](../../../../Decisions/D-233_audience-first-packaging-system-standard.md), khi đọc kết quả từng video phải tách riêng theo bề mặt (`Search`, `Browse / Suggested`, `Shorts / Reels Feed`, chuyển tiếp phễu), ghi `PENDING` nếu thiếu mẫu, và **không** gộp việc đổi tiêu đề tuần tự thành thử nghiệm A/B ngẫu nhiên |
 
 | Nền tảng | Vai trò trong kiểm chứng |
 | :--- | :--- |

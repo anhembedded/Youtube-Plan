@@ -36,12 +36,12 @@ Nhằm bảo vệ thời gian của Owner và bảo đảm chất lượng tác 
 | Lỗi phân cảnh / tư liệu vi phạm bản quyền / sai tỷ lệ | Tầng 6 | `QG-6` | Đổi phương án thị giác, thay thế ảnh hoặc chỉnh Spec mới. |
 
 - **Quy tắc Reset Trạng thái:** Khi phải quay lui vì đổi câu hỏi, engine, mệnh đề cốt lõi, định dạng, phạm vi, lời hứa packaging, hướng sáng tạo hoặc payoff trọng yếu đã duyệt, mở lại cổng gốc và các cổng bị tác động theo `REVALIDATION_SCOPE`. Chỉnh nhịp nhỏ đúng ý đồ và chỉnh marketing giữ nguyên lời hứa không mở lại HG-1.
-- **Chính sách Chuyển đổi & Tương thích Ngược (`Migration Policy`, [D-161](../../../../Docs/Decisions/D-161_layer1-editorial-direction-upgrade-and-system-sync.md)):** Thay đổi cấu trúc biểu mẫu (`schema/template`) **không đồng nghĩa** với hủy hiệu lực nội dung (`content invalidation`). Không tự động đánh dấu `STALE` các video cũ chỉ vì biểu mẫu có thêm trường phiên bản/siêu dữ liệu:
-  - *`Topic Pool`:* áp dụng quy trình mới.
+- **Chính sách Chuyển đổi & Tương thích Ngược (`Migration Policy`, [D-161](../../../../Docs/Decisions/D-161_layer1-editorial-direction-upgrade-and-system-sync.md), [D-233](../../../../Docs/Decisions/D-233_audience-first-packaging-system-standard.md)):** Thay đổi cấu trúc biểu mẫu (`schema/template`) hoặc chuẩn `Audience-First Packaging` **không đồng nghĩa** với hủy hiệu lực nội dung (`content invalidation`) hay sửa đè hàng loạt các tập đã khóa `HG-1..3` / đã xuất bản. Không tự động đánh dấu `STALE` các video cũ chỉ vì biểu mẫu có thêm trường phiên bản/siêu dữ liệu hoặc tách bề mặt đóng gói:
+  - *`Topic Pool`:* áp dụng quy trình mới ngay từ đầu.
   - *Đang ở Tầng 1–2:* ưu tiên chuyển sang quy trình mới.
   - *Đang ở Tầng 3–5:* đánh giá tác động thực tế trước khi chuyển.
-  - *Đang ở Tầng 6–8:* chỉ mở lại để sửa lỗi thực tế về bằng chứng, bản quyền hoặc độ chính xác lịch sử/kỹ thuật.
-  - *Đã xuất bản:* không tự động chuyển đổi.
+  - *Đang ở Tầng 6–8:* giữ nguyên bản khóa trừ khi cần sửa lỗi thực tế về bằng chứng, bản quyền, độ chính xác, hoặc Owner phê duyệt đề xuất thử `Publish-Pack` mới tại `HG-3` mà không sửa đổi phần cắt/lời đã khóa.
+  - *Đã xuất bản:* không tự động chuyển đổi hàng loạt; chỉ đối chiếu dữ liệu mới trong `Results.md`.
 
 ---
 

@@ -17,7 +17,7 @@ Ví dụ giọng riêng: Gemma nói “This is my main character era.” Cap đ�
 
 ## Learner-Centric Packaging
 
-Áp dụng cho AMN-15 trên cả Long và Shorts. Người xem chính là người học tiếng Anh A2–B1, kể cả người mới gặp The Corner Stories. Khi viết title, xác định họ muốn nói gì, xử lý tình huống nào, luyện kỹ năng gì và có thể hiểu hoặc diễn đạt được gì sau khi xem. Dùng tiếng Anh dễ tiếp cận. Chọn mục tiêu giao tiếp, luyện nghe, hội thoại hoặc mức trình độ phù hợp với nội dung. Tên tập hư cấu, idiom ít quen và tên nhân vật chỉ dùng khi người mới vẫn hiểu ngay giá trị học. [D-229](../../../Decisions/D-229_amn15-learner-centric-packaging.md).
+Áp dụng cho AMN-15 trên cả Long và Shorts theo chuẩn chung [D-233](../../../Decisions/D-233_audience-first-packaging-system-standard.md) và quyết định riêng [D-229](../../../Decisions/D-229_amn15-learner-centric-packaging.md) (tách bề mặt `Search / Browse / Shorts-Reels`, phân biệt quan sát thị trường với `EDITORIAL HYPOTHESIS / UNMEASURED`, và giữ tự do kể chuyện giải trí — **không** ép mọi tập theo khuôn `"How to"`). Người xem chính là người học tiếng Anh A2–B1, kể cả người mới gặp The Corner Stories. Khi viết title, xác định họ muốn nói gì, xử lý tình huống nào, luyện kỹ năng gì và có thể hiểu hoặc diễn đạt được gì sau khi xem. Dùng tiếng Anh dễ tiếp cận. Chọn mục tiêu giao tiếp, luyện nghe, hội thoại hoặc mức trình độ phù hợp với nội dung. Tên tập hư cấu, idiom ít quen và tên nhân vật chỉ dùng khi người mới vẫn hiểu ngay giá trị học.
 
 | Thành phần | Trách nhiệm |
 | :--- | :--- |

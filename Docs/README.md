@@ -483,6 +483,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-230 | Duyệt PRO-024 v0.2 để thử prototype A cho Short EN Pilot 01. [Chi tiết](Decisions/D-230_amn15-approve-pro024-short-pilot.md) | AMN-15, PRO-024 | Accepted (Owner) | 2026-12-16 |
 | D-231 | AMN-15: The Corner Stories là sitcom truyện tranh giải trí dẫn dắt, nhân vật làm trung tâm. Khẩu hiệu *Plot twists. Punchlines. English.* và ràng buộc từ biên tập đến xuất bản — [chi tiết](Decisions/D-231_amn15-entertainment-first-brand-vision.md) | AMN-15, D-204, D-214, EPIC-042 | Accepted ([SRC-636](Niches/AMN-15_English-Learning-System/Sources.md)) | 2026-12-15 |
 | D-232 | AMN-15: thử ZUP-01 Vibrant Urban Pop v2.0, tách vai trò reference và giữ Character Canon — [chi tiết](Decisions/D-232_amn15-zup01-v2-art-direction-trial.md) | AMN-15, D-231, CH-10 | Accepted (Owner duyệt v2.0) | 2026-12-15 |
+| D-233 | Toàn hệ thống: Chuẩn Audience-First Packaging từ Tầng 1 đến sau xuất bản (tách 3 bề mặt `Search / Browse / Shorts`, cầu nối Lời hứa–Payoff, `EDITORIAL HYPOTHESIS / UNMEASURED`, đọc số liệu theo bề mặt, giữ Migration Policy và bản sắc từng ngách) — [chi tiết](Decisions/D-233_audience-first-packaging-system-standard.md) | O2, AC3, C1, C5, D-141, D-161, D-229 | Accepted (Owner 2026-12-16) | 2026-12-16 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.

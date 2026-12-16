@@ -1,12 +1,14 @@
 # Gói Xuất bản Video (Publishing Package — Short 9:16)
 
+**Revision: v1.1 — Audience-First Packaging · 2026-12-16 ([D-233](../../../../../../../Decisions/D-233_audience-first-packaging-system-standard.md)).** Chỉ cập nhật đề xuất packaging công khai; giữ nguyên bản dựng `VP-041_en` (`06cb26b68e16`), `05_SCRIPT.md` (`58.80 s`), phạm vi bằng chứng và thông số QC đã đo tại [`08_FINAL_QC.md`](../08_FINAL_QC.md). Đây là **đề xuất thay thế title cho 🔴 HG-3**, chưa tự mở `PACKAGING-LOCKED` hay đánh dấu HG-3 PASS; Owner duyệt trực tiếp tại `HG-3` trước khi áp dụng. Không có xác nhận upload, quyền tài sản mới, hoặc số liệu CTR/Studio.
+
 | Trường | Giá trị |
 | :--- | :--- |
-| **Video** | `AMN-13`, `EP-06` Short — *The Strange Story of the M50 Ontos in Vietnam* ([`05_SCRIPT.md`](../05_SCRIPT.md) `v1.0`) |
+| **Video** | `AMN-13`, `EP-06` Short — *The Strange Story of the M50 Ontos in Vietnam* (tên nội bộ/kịch bản; public title đề xuất tại §1.1) ([`05_SCRIPT.md`](../05_SCRIPT.md) `v1.0`) |
 | **Kịch bản & Nguồn gốc** | [`05_SCRIPT.md`](../05_SCRIPT.md) (`v1.0`) · [`02_SOURCE_DOSSIER.md`](../../../02_SOURCE_DOSSIER.md) (`v1.1`) · [`08_FINAL_QC.md`](../08_FINAL_QC.md) (`🟡 Chờ Owner kiểm HG-3`) |
-| **Quy chuẩn áp dụng** | [`Platform-Settings.md`](../../../../../Channel/Platform-Settings.md) (`CH-5`), [`Editorial-and-Trust.md`](../../../../../Channel/Editorial-and-Trust.md) (`CH-9`, `CH-10`), `D-012 / D-033 / D-038 / D-046 / D-088 / D-185` |
+| **Quy chuẩn áp dụng** | [`Platform-Settings.md`](../../../../../Channel/Platform-Settings.md) (`CH-5`), [`Editorial-and-Trust.md`](../../../../../Channel/Editorial-and-Trust.md) (`CH-9`, `CH-10`), `D-012 / D-033 / D-038 / D-046 / D-088 / D-185 / D-233` |
 | Trạng thái đăng | Chưa đăng — Đã dựng `--quality final` `VP-041_en` (`sha256_12: 06cb26b68e16`), chờ Owner kiểm điện thoại ở 🔴 HG-3 rồi tải Private |
-| **Bước tiếp theo** | Owner kiểm bản dựng `.mkv` (`9:16`) trên điện thoại & duyệt `🔴 HG-3` tại [`08_FINAL_QC.md`](../08_FINAL_QC.md), sau đó tải **Private** lên YouTube Shorts (§1) & Facebook Reels (§2), kiểm quét `Content ID` rồi mới chuyển **Public** và ghi link + số phút (`KPI-7`) vào [`Results.md`](../../../Results.md). |
+| **Bước tiếp theo** | Owner kiểm bản dựng `.mkv` (`9:16`) trên điện thoại, chốt title/cover v1.1 hoặc giữ title đã khóa & duyệt `🔴 HG-3` tại [`08_FINAL_QC.md`](../08_FINAL_QC.md), sau đó tải **Private** lên YouTube Shorts (§1) & Facebook Reels (§2), kiểm quét `Content ID` rồi mới chuyển **Public** và ghi link + số phút (`KPI-7`) vào [`Results.md`](../../../Results.md). |
 
 ## At a glance — Tệp tải lên & Kiểm chứng kỹ thuật (`VP-041_en`)
 
@@ -20,11 +22,11 @@
 
 ---
 
-## 0. Bảng đối chiếu nội bộ cho bình luận nguồn & Benchmark thị trường (`D-053`, `PM-12`, `PM-15` — KHÔNG copy-paste khối này để đăng)
+## 0. Audience Intent, Bảng đối chiếu nội bộ & Benchmark thị trường (`D-053`, `PM-12`, `PM-15`, `D-233` — KHÔNG copy-paste khối này để đăng)
 
-*Lưu ý (`D-053` / `PM-12`): Đoạn 2 của bình luận ghim bên dưới (`§1.5`, `§2.3`) chỉ dùng tên đầy đủ của sử liệu và lưu trữ công khai — tuyệt đối **không** chứa mã `F-n`, `SRC-n`, `VA-n`, `VF-n` hay URL; đường dẫn Archive.org & Wikimedia Commons (`HTTP 200`) nằm trong Mô tả YouTube (`§1.2`) và [`Episode-Research-Notes.md`](Episode-Research-Notes.md).*
+*Lưu ý (`D-053` / `PM-12`): Phần nguồn của bình luận ghim bên dưới (`§1.5`, `§2.3`) chỉ dùng tên đầy đủ của sử liệu và lưu trữ công khai — tuyệt đối **không** chứa mã `F-n`, `SRC-n`, `VA-n`, `VF-n` hay URL; đường dẫn Archive.org & Wikimedia Commons (`HTTP 200` khi kiểm tại v1.0) nằm trong Mô tả YouTube (`§1.2`) và [`Episode-Research-Notes.md`](Episode-Research-Notes.md).*
 
-| Dòng trong bình luận ghim | `F-n` / `I-n` kịch bản | Nguồn đối chứng & mã nội bộ (`SRC-n`) |
+| Dữ kiện nền từ gói gốc (không nhất thiết trích nguyên văn) | `F-n` / `I-n` kịch bản | Nguồn đối chứng & mã nội bộ (`SRC-n`) |
 | :--- | :---: | :--- |
 | U.S. Marines fielded the six-gun 106mm M50 Ontos in anti-tank battalions before shrinking them to companies in Dec 1967, then relied on Ontos at Hue (Feb 1968) to open routes through masonry walls despite heavy crew casualties | `F-09`, `I-04` | Jack Shulimson et al., *U.S. Marines in Vietnam: The Defining Year, 1968* (HQ USMC, 1997, ch. 10 pp. 187, 190, 202 — `SRC-620`) & *The Landing and the Buildup, 1965* (`SRC-621`) |
 | American units rarely engaged enemy tanks and the Ontos's combat role shifted to close infantry support; the popular `"The Thing"` label is omitted where unconfirmed in cited official Marine histories | `I-04`, `U-02`, `H-03` | Tổng hợp đối chiếu từ `SRC-562`, `SRC-620`, `SRC-621` |
@@ -35,41 +37,57 @@ Dữ kiện F-n có nói trong lời đọc mà không vào bình luận: không
 
 | Truy vấn / Video tiêu biểu (`m50 ontos vietnam war`) | Kênh | Thời lượng | Lượt xem | Nhận xét khác biệt (*Minimum Necessary Differentiation*) |
 | :--- | :--- | :---: | ---: | :--- |
-| *BAZOOKA TANK - M50 Ontos - "The Thing"* (`BnNI5ZE-Cz4`) | `The Fat Electrician` | `7:12` | `2,177,028` | Kể chuyện hài dạng giải trí nhanh `7:12`, gán `"Bazooka Tank"` / `"The Thing"`; không làm Shorts tài liệu kiểm chứng |
-| *The Multi-Gun Beast that Saved Marines from Total Annihilation* (`xTQDWxjDbxs`) | `Dark Docs` | `13:41` | `732,296` | Bản dài `13:41` kịch tính chiến đấu; chưa có bản `9:16` gọn bám sử liệu chính thống |
+| *BAZOOKA TANK - M50 Ontos - "The Thing"* (`BnNI5ZE-Cz4`) | `The Fat Electrician` | `7:12` | `2,177,028` | Video giải trí dài `7:12`, dùng `"Bazooka Tank"` / `"The Thing"`; khác format Short của tập này |
+| *The Multi-Gun Beast that Saved Marines from Total Annihilation* (`xTQDWxjDbxs`) | `Dark Docs` | `13:41` | `732,296` | Bản dài `13:41`, title thiên kịch tính; khác format và lời hứa |
 | *The Most Marine Corps THING Ever \| M50 Ontos* (`X9bVoJQU8kE`) | `Tactically Acquired` | `57:15` | `168,034` | Podcast dài gần 1 giờ; không phù hợp khám phá feed dọc |
 | *M-50 Ontos in Vietnam* (`OUpl4vf5juA`) | `TenRing Gaming` | `1:26` | `132,120` | Tư liệu thô trích đoạn cũ, không tường thuật nguồn hay phụ đề di động |
-| *The Ontos: Vietnam's Most Dangerous Little Tank* (`J_eHmjHnNBw`) | `Pepperbox TV` | `10:51` | `51,742` | Gọi là `"Little Tank"`; định hướng hoàn toàn khác chuẩn chính xác lịch sử của kênh |
+| *The Ontos: Vietnam's Most Dangerous Little Tank* (`J_eHmjHnNBw`) | `Pepperbox TV` | `10:51` | `51,742` | Gọi là `"Little Tank"`; nhấn sức mạnh theo title; khác lời hứa chuyển vai trò |
 
-- **Kết luận định vị (`Search + Shorts Feed`):** Nhóm video về M50 Ontos trên YouTube đa phần dài `7–57` phút và thường lặp lại cách gọi `"Little Tank"` hoặc `"The Thing"`. Tiêu đề **`The Strange Story of the M50 Ontos in Vietnam`** (`46` ký tự, `<= 55` ký tự chuẩn di động) mở tò mò trung thực, giữ đúng cam kết `PACKAGING-LOCKED` và tránh hoàn toàn hai từ cấm.
+### Audience-first positioning — người xem muốn biết gì? (`D-233`)
+
+**Không bắt đầu bằng tên tập nội bộ. Bắt đầu bằng câu hỏi hoặc sự tò mò mà người xem mang theo.** Tên nội bộ vẫn phục vụ quản lý nội dung; không bắt buộc là title công khai.
+
+| Người xem / ngữ cảnh | Câu hỏi tự nhiên trong đầu họ (EN) | Bề mặt chính / phụ | Móc nối với payoff có trong tập (`0:00–0:58`) | Bằng chứng hay `EDITORIAL HYPOTHESIS / UNMEASURED` |
+| :--- | :--- | :---: | :--- | :--- |
+| Người tìm hiểu khí tài Chiến tranh Việt Nam (đã biết tên Ontos) | What was the M50 Ontos used for in Vietnam? | Search | Từ tiểu đoàn chống tăng đến vai trò hỗ trợ bộ binh; trận Huế 2/1968 là ví dụ trung tâm. | `EDITORIAL HYPOTHESIS / UNMEASURED` (cụm từ tham chiếu, chưa đo volume) |
+| Người lướt Shorts Feed / Reels (chưa biết tên Ontos) | Why would a tank hunter end up in a war where it rarely encountered tanks? | Shorts / Reels Feed | Nghịch lý thực tế mở từ 0–3 s, giải thích chuyển vai trò dù chịu tổn thất kíp xe. | `EDITORIAL HYPOTHESIS / UNMEASURED` |
+| Người xem tiếp bản dài (`EP-06 Long`) | What other unusual armored vehicles served in the Vietnam War? | Funnel (Related Video) | Dẫn sang bản dài về xe tăng & thiết giáp sau khi Short đã tự trả lời trọn vẹn câu hỏi chính. | `EDITORIAL HYPOTHESIS / UNMEASURED` |
+
+- **Lời hứa chính:** Hiểu M50 Ontos được dùng để làm gì ở Việt Nam, và vì sao vai trò của nó khác với mục đích chống tăng ban đầu. Không hứa giải thích cơ chế kỹ thuật chọn 6 nòng hay toàn bộ trận Huế vì kịch bản Short không đi sâu vào đó.
+- **Khác biệt có thể kiểm chứng:** Kể câu chuyện chuyển vai trò bằng ảnh/phim lưu trữ và nguồn Marine Corps, ngắn gọn, không cường điệu hay hứa lố `"NO AI"` / `"real footage"`. Các lượt xem benchmark chỉ là ngữ cảnh tham chiếu cạnh tranh, không chứng minh CTR hay search volume.
 
 ---
 
 ## 1. YouTube Shorts (`YouTube Studio > Create > Upload videos`)
 
-### 1.1. Title (Tiêu đề — `<= 55` ký tự chuẩn di động, copy-paste)
+### 1.1. Title (Tiêu đề — mục tiêu di động `<= 55` ký tự, copy-paste)
 
-- **Phương án 1 (Ưu tiên — Bám `PACKAGING-LOCKED`, `46` ký tự):**
+- **Phương án A (Ưu tiên — `Search` intent + payoff rõ, `43` ký tự):**
 ```text
-The Strange Story of the M50 Ontos in Vietnam
+What Was the M50 Ontos Used for in Vietnam?
 ```
+  *Lý do:* Câu hỏi tự nhiên mà người tìm khí tài có thể đặt ra; nêu rõ tên hiện vật, địa bàn và lời hứa hiểu vai trò thực tế.
 
-- **Phương án 2 (Thử A/B — Giới thiệu trực diện, `37` ký tự):**
+- **Phương án B (Discovery — câu chuyện chuyển vai trò, `42` ký tự):**
 ```text
-Vietnam War Armor: Meet the M50 Ontos
+Why the M50 Ontos Changed Roles in Vietnam
 ```
+  *Lý do:* Bám nghịch lý lịch sử, phù hợp cả người đã biết tên lẫn người muốn hiểu lý do chuyển vai trò.
 
-- **Phương án 3 (Thử A/B — Câu hỏi bước ngoặt Huế, `41` ký tự):**
+- **Phương án C (`Shorts Feed` — nghịch lý dễ hiểu, hóm nhẹ, `47` ký tự):**
 ```text
-Why Marines Sent the 6-Gun Ontos Into Hue
+M50 Ontos: A Tank Hunter With Few Tanks to Hunt
 ```
+  *Lý do:* Cho người xem mới một lý do dừng lại ngay ở feed dọc; hài nhẹ từ sự đối lập thực tế, giữ chuẩn không đùa trên thương vong.
 
-### 1.2. Video Description (Mô tả YouTube Shorts — đã gắn khối minh bạch `D-033` & URL `HTTP 200`, copy-paste)
+**Chốt đề xuất:** A (`43` ký tự); B và C là hai hướng dự phòng khác góc hứa, không phải kết quả đã thử nghiệm. Nếu Owner không duyệt đổi title tại `HG-3`, giữ nguyên hướng đã khóa ở v1.0.
+
+### 1.2. Video Description (Mô tả YouTube Shorts — Benefit-First Lead + khối minh bạch `D-033`, copy-paste)
 
 ```text
-Six 106mm recoilless rifles mounted on a small tracked hull—the U.S. Marine Corps built anti-tank battalions around the M50 Ontos. Yet in Vietnam, Marines rarely ran into enemy tanks. How did a specialized tank hunter end up clearing masonry walls beside infantry in Hue during February 1968?
+What was the M50 Ontos used for in the Vietnam War? Built as a tank hunter, this unusual armored vehicle found itself in a very different kind of war. Discover how its role changed, including its place in the Battle of Hue in 1968, through archival film, photographs and Marine Corps historical records.
 
-Watch the companion full documentary on @WhereTheyStood: The Tanks and Armored Vehicles of the Vietnam War.
+Want to discover the other armored vehicles of the Vietnam War? Watch The Tanks and Armored Vehicles of the Vietnam War on @WhereTheyStood.
 
 Image: Archival U.S. DoD / NARA film (ARC 28715, 1962 demonstration; U.S. Army PIN 27007 & PIN 30249, Public Domain), archival USMC photography (Vietnam 1967, Hue Citadel Feb 1968, and NARA ARC 532456, Public Domain; USMC Archives Feb 1968, CC BY 2.0), and museum photography (J. Schierbecker 2023, CC BY-SA 4.0), paired with an editorial map (Natural Earth).
 Script: researched and edited independently by Where They Stood: Vietnam War from official U.S. Marine Corps and U.S. Army historical records.
@@ -85,24 +103,29 @@ Map data: Natural Earth (illustrative orientation only).
 
 Full claim-to-source ledger and evidence limits live in our Episode Research Notes.
 
-#VietnamWar #MilitaryHistory #M50Ontos #ArmoredVehicles #WhereTheyStood #HistoryShorts
+#VietnamWar #M50Ontos #MilitaryHistory #ArmoredVehicles
 ```
 
 ### 1.3. Tags (`Show more > Tags` — copy-paste)
 
 ```text
-M50 Ontos, Ontos tank Vietnam, six gun tank Vietnam, USMC Hue 1968, Battle of Hue armor, Vietnam War tanks, armored vehicles Vietnam War, Stanley Hughes Hue, recoilless rifle tracked vehicle, Where They Stood
+M50 Ontos, M50 Ontos Vietnam, Ontos Vietnam War, Vietnam War armored vehicles, Vietnam War tanks, Battle of Hue 1968, US Marine Corps history, military history, Where They Stood
 ```
+
+### 1.3b. Cover / thumbnail direction — giữ nguyên bản dựng `VP-041_en`
+
+- **Cover hiện có (`cover_9x16.jpg`):** giữ làm bản mặc định (nền ảnh `VA-10` màu 1967, chữ `M50 Ontos / Six 106mm Rifles · Hue 1968`, đáy `28%` thoáng sạch).
+- **Ứng viên bổ trợ theo Title A (tùy chọn cho Owner nếu muốn tái xuất ảnh bìa):** một ảnh Ontos lưu trữ đã kiểm quyền, chủ thể lớn, tương phản rõ, text tối giản `BUILT TO HUNT TANKS` nằm gọn trong vùng `20–65%` chiều cao, không dán khung trang trí hay dùng ảnh AI.
 
 ### 1.4. Các ô chọn nhanh trong YouTube Studio (`Platform-Settings.md` `CH-5`)
 
 | Ô cài đặt | Giá trị chọn |
 | :--- | :--- |
-| **Thumbnail / Shorts Frame** | Chọn ảnh bìa [`cover_9x16.jpg`](cover_9x16.jpg) (hoặc chốt khung `0:05` hiện rõ `M50 Ontos` 6 nòng màu `1967`) |
+| **Thumbnail / Shorts Frame** | Owner chọn cover hiện có [`cover_9x16.jpg`](cover_9x16.jpg) (hoặc chốt khung `0:05` tùy lựa chọn khả dụng trên tài khoản) |
 | **Playlists** | Thêm vào `Where They Stood: Military Encyclopedia` |
 | **Audience** | **No, it's not made for kids** |
 | **Paid promotion** | **Không tích** |
-| **Altered content** | **No** theo `Platform-Settings.md` (`CH-5` — `0` ảnh giả lập giống thật; 100% ảnh/phim lịch sử thật + bản đồ đồ họa phẳng; giọng đọc AI ghi minh bạch trong Mô tả & Research Notes) |
+| **Altered content** | **No** theo `Platform-Settings.md` (`CH-5` — `0` ảnh giả lập giống thật; 100% ảnh/phim lịch sử thật + bản đồ đồ họa phẳng; giọng đọc AI ghi minh bạch trong Mô tả & Research Notes — Owner kiểm lại khi tải lên) |
 | **Language & Captions Certification** | Video language: **English** · Title & description language: **English** · Caption certification: **This content has never aired on television in the U.S.** |
 | **Category / Comments** | **Education** · Comments: **On** · **Hold potentially inappropriate comments for review** |
 | **Video elements > Subtitles** | Bấm **Add** $\rightarrow$ **Upload file** $\rightarrow$ **With timing** $\rightarrow$ tải `produce/VP-041_en/build/tanks-and-armored-vehicles-of-vietnam-war_CC_youtube.srt` |
@@ -111,22 +134,21 @@ M50 Ontos, Ontos tank Vietnam, six gun tank Vietnam, USMC Hue 1968, Battle of Hu
 ### 1.5. Pinned Comment trên YouTube Shorts (`AX-9` + `AX-8` D-053 sạch mã nội bộ, copy-paste)
 
 ```text
-Wait until around 0:31 when the scene shifts from the 1962 demo field to Hue's Citadel walls—did you realize how cramped those urban streets really were for a six-gun anti-tank vehicle?
+A tank hunter with hardly any tanks to hunt. Had you heard of the Ontos before this video?
 
 Sources: Jack Shulimson et al., U.S. Marines in Vietnam: The Defining Year, 1968 (HQ USMC, ch. 10, pp. 187, 190, 202); Jack Shulimson & Maj. Charles M. Johnson, U.S. Marines in Vietnam: The Landing and the Buildup, 1965 (HQ USMC); U.S. DoD / NARA & USMC archival film and photography (Public Domain, CC BY 2.0, CC BY-SA 4.0).
-What the records say: The U.S. Marine Corps organized anti-tank battalions around the six-106mm-gun M50 Ontos, shrank them to companies by late 1967 as tank encounters stayed rare, and relied heavily on the Ontos during the February 1968 street fighting in Hue—where Col. Stanley Hughes noted its role opening routes through masonry walls alongside heavy crew losses. (Opening motion footage is a 1962 U.S. DoD demonstration, labeled on screen separately from Vietnam 1967–1968.)
-What we don't know: Accessible Marine Corps histories document its tactical shift and crew casualties in Hue rather than treating any single design trade-off as the sole reason troops valued or lost it there, and do not substantiate some popular postwar nicknames.
-Spotted an error? Reply here — we correct it and note the change.
+The opening footage is from a 1962 U.S. demonstration, not combat footage from Vietnam. Official records document its role change and heavy crew casualties in Hue without attributing them to a single cause.
+Spotted an error? Let us know.
 ```
 
 ---
 
 ## 2. Facebook Reels (`Page: Where They Stood: Vietnam War > Create Reel`)
 
-### 2.1. Caption / Description (Dòng 1 **`76/90` ký tự** trước `...more` theo `AX-1 / D-029`, copy-paste)
+### 2.1. Caption / Description (Dòng 1 **`64/90` ký tự** trước `...more` theo `AX-1 / D-029`, copy-paste)
 
 ```text
-Why did Marines send a six-gun tank hunter into the street fighting at Hue?
+A tank hunter with hardly any tanks to hunt. Meet the M50 Ontos.
 
 Image: Archival U.S. DoD / NARA film & photography (PD-USGov; USMC Archives Feb 1968, CC BY 2.0; J. Schierbecker 2023, CC BY-SA 4.0) with an editorial map (Natural Earth).
 Script: researched and edited by Where They Stood: Vietnam War (HQ USMC History, 1965 & 1968; U.S. Army CMH Pub 90-17-1).
@@ -146,18 +168,29 @@ Narration: AI voice.
 ### 2.3. Pinned Comment trên Facebook Reels (`AX-9` + `AX-8` sạch mã nội bộ, copy-paste)
 
 ```text
-Wait until around 0:31 when the scene shifts from the 1962 demo field to Hue's Citadel walls—did you realize how cramped those urban streets really were for a six-gun anti-tank vehicle?
+A tank hunter with hardly any tanks to hunt. Had you heard of the Ontos before this video?
 
-Sources: Jack Shulimson et al., U.S. Marines in Vietnam: The Defining Year, 1968 (HQ USMC); Jack Shulimson & Maj. Charles M. Johnson, The Landing and the Buildup, 1965 (HQ USMC); U.S. DoD / NARA & USMC archival film and photography (Public Domain, CC BY 2.0, CC BY-SA 4.0).
-What the records say: Marine anti-tank battalions built around the six-gun M50 Ontos shrank to companies by late 1967, then adapted to infantry support along Hue's masonry streets in Feb 1968 despite heavy crew losses. Opening footage is clearly labeled on screen as a 1962 U.S. demonstration.
-What we don't know: Official records document its role change and losses in Hue rather than attributing its value or casualties to any single engineering flaw.
-Spotted an error? Reply here — we correct it and note the change.
+Sources: Jack Shulimson et al., U.S. Marines in Vietnam: The Defining Year, 1968 (HQ USMC, ch. 10, pp. 187, 190, 202); Jack Shulimson & Maj. Charles M. Johnson, U.S. Marines in Vietnam: The Landing and the Buildup, 1965 (HQ USMC); U.S. DoD / NARA & USMC archival film and photography (Public Domain, CC BY 2.0, CC BY-SA 4.0).
+The opening footage is from a 1962 U.S. demonstration, not combat footage from Vietnam. Official records document its role change and heavy crew casualties in Hue without attributing them to a single cause.
+Spotted an error? Let us know.
 ```
 
 ---
 
-## 3. Lưu ý Nhịp đăng & Đọc số liệu (`D-038`, `Validation-Strategy.md`)
+## 3. Lưu ý Nhịp đăng & Đọc số liệu theo Bề mặt (`D-038`, `D-233`, `Validation-Strategy.md`)
 
 - **Nhịp đăng (`D-038`):** Giữ nhịp ~3 video/tuần, đăng chéo cùng ngày trên YouTube Shorts & Facebook Reels ở cùng khung giờ tối (giờ Việt Nam) để so sánh công bằng `KPI-1..KPI-6`.
 - **Không quảng cáo trả phí (`PM-14`):** Chỉ xem xét sau khi sạch kiểm bản quyền Private và có quyết định ngân sách của Owner.
-- **Đọc số liệu đầu tiên (`read-channel-results`):** Theo dõi mốc `24h`, chốt đọc chính thức ở **7 ngày sau giờ đăng**, ghi link công khai, phút thực hiện (`KPI-7`) và ảnh chụp Content ID vào [`Results.md`](../../../Results.md).
+- **Đọc kết quả tách theo bề mặt (`read-channel-results`):** Theo dõi mốc `24h`, chốt đọc chính thức ở **7 ngày sau giờ đăng** vào [`Results.md`](../../../Results.md):
+  - **Search:** lưu cụm từ tìm kiếm thật, lưu lượng từ Search và AVD/giữ chân tương ứng; không coi lượt xem video đối thủ là search volume.
+  - **Shorts Feed / Reels:** xem `Viewed vs. swiped away`, giữ chân những giây đầu, AVD / `% viewed` và tỷ lệ xem hết.
+  - **Browse / Suggested & Funnel:** đọc impressions/CTR nếu có bề mặt hiển thị thumbnail và đếm chuyển tiếp sang bản dài `VP-042_en`; ghi **`PENDING`** nếu thiếu mẫu và **không** gộp thay đổi tiêu đề tuần tự thành thử nghiệm A/B ngẫu nhiên.
+
+## 4. Checklist Kiểm tra trước HG-3 (`D-233`)
+
+- [x] Xác định `Intent` Search và Shorts Feed riêng; câu hỏi khán giả khớp payoff trong phạm vi gói gốc (`0:00–0:58`).
+- [x] Đề xuất 3 title khác góc thật sự (`43 / 42 / 47` ký tự), Benefit-First Description và Pinned Comment tự nhiên; giữ nguyên nguồn và disclosure.
+- [ ] Owner duyệt thay title/copy v1.1 (hoặc giữ bản v1.0 đã khóa) trên bản dựng `58.80 s` (`sha256_12: 06cb26b68e16`) tại 🔴 `HG-3`.
+- [ ] Kiểm cover/khung chọn trên điện thoại thật; kiểm quyền, nguồn, link `HTTP 200` và setting Studio thực tế; giữ trạng thái chưa đăng cho tới khi `HG-3 PASS`.
+
+- **Phạm vi revision v1.1 (`D-233`):** Chỉ cập nhật phương án đóng gói công khai đề xuất cho 🔴 `HG-3`; giữ nguyên bản dựng `VP-041_en` (`sha256_12: 06cb26b68e16`), `05_SCRIPT.md` (`58.80 s`), `02_SOURCE_DOSSIER.md` và thông số QC đã đo tại [`08_FINAL_QC.md`](../08_FINAL_QC.md). Chưa tự mở `PACKAGING-LOCKED` hay đánh dấu `HG-3 PASS`; không có xác nhận upload hoặc số liệu Studio.

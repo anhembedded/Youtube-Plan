@@ -4,20 +4,36 @@ Reference guide for `.agents/skills/publish-video/SKILL.md` on crafting high-con
 
 ---
 
-## 1. Packaging Strategy — Minimum Necessary Differentiation
+## 1. Packaging Strategy — Audience-First Packaging & Minimum Necessary Differentiation (`D-233`)
 
 > [!IMPORTANT]
-> **Use the simplest truthful packaging that gives the intended audience a compelling reason to click.** Integrate this directly into the existing packaging steps (no extra gate or standalone report):
+> **Principle: The audience's reason to watch comes before the creator's description of the video.** Never treat an internal working title, topic-pool label, or filename slug as the default public title. Integrate this directly into existing layers (no extra gate or standalone report):
 >
-> 1. **Research common audience search queries and existing competing videos.**
-> 2. **Evaluate topic demand, content saturation, competing content quality, and intended discovery surface (`Search`, `Browse`, or `Suggested`).**
-> 3. **Start with the clearest, most natural title and thumbnail.**
+> 1. **Research common audience search queries and existing competing videos.** Separate observed query/competitor evidence from unvalidated assumptions marked **`EDITORIAL HYPOTHESIS / UNMEASURED`**.
+> 2. **Segment by concrete audience need and separate discovery surfaces (`Search`, `Browse / Suggested`, `Shorts / Reels Feed`):** define primary vs secondary surface explicitly instead of collapsing feed browsing into search-intent assumptions.
+> 3. **Start with the clearest, most natural title + thumbnail/`0–3 s` hook as ONE promise pair** tailored to why the viewer clicks or stops scrolling. Generate 2–3 genuinely distinct angles (never word-swapped clones).
 > 4. **If direct packaging already communicates sufficient viewer value, preserve its simplicity.**
-> 5. **Introduce stronger curiosity, contrast, or differentiation only where it improves audience appeal.**
+> 5. **Introduce stronger curiosity, contrast, or differentiation only where it improves authentic appeal.**
 > 6. **Do not assume low competition guarantees high demand.**
-> 7. **Do not manufacture controversy, paradoxes, urgency, or clickbait.**
-> 8. **Preserve the niche's credibility, visual identity, and editorial personality.**
-> 9. **Validate packaging assumptions against actual post-publication analytics when sufficient data becomes available.**
+> 7. **Do not manufacture controversy, paradoxes, urgency, clickbait, or scope/provenance overclaims** (strictly prohibit `"Every"`, `"All"`, `"Complete"`, `"NO AI"`, or `"real footage"` unless 100% strictly verified across the entire cut).
+> 8. **Open the Description with viewer benefit before source credits/disclosures, and write Pinned Comments as natural human conversation (never raw internal claim ledgers).** Preserve each niche's credibility, visual identity, and editorial personality (e.g., `AMN-13` documentary precision vs `AMN-15` A2–B1 storytelling + practical English per `D-229`).
+> 9. **Validate packaging post-publish by surface (`Search`, `Browse`, `Shorts/Reels`, `Funnel`), mark small samples `PENDING`, and never conflate sequential title edits with randomized A/B tests.**
+
+### Three-Surface Differentiation Matrix
+| Surface | Viewer mindset | Packaging pair job | Description lead & opening speed | Primary analytics check |
+| :--- | :--- | :--- | :--- | :--- |
+| **Search** | Active question or specific learning/historical topic | Clear natural phrasing + recognizable visual anchor so searcher confirms exact fit | Benefit-first keywords naturally in lines 1–2; early orientation to exact subject | Search terms, Search traffic share, Search AVD / retention |
+| **Browse / Suggested** | Browsing by curiosity, stakes, conflict, or surprise | Title + Thumbnail create tension/curiosity contrast **without** duplicating identical words | Compelling human framing + story payoff hint; confirm promise in `0–30 s` | Impressions, Browse CTR, 30s hold & AVD |
+| **Shorts / Reels Feed** | Rapid vertical swipe (`0–3 s` make-or-break) | Short mobile-safe Title (`<= 55` chars) + instant visual focus in `0–3 s` cover/opening inside safe zone | Immediate visual/spoken hook in `0–3 s`, fast payoff + optional Related Video funnel | Viewed vs Swiped away, `3 s` hold, AVD / % viewed, Long funnel clicks |
+
+### 7-Point Audience-First Packaging Review Rubric (`PASS / REVISE / FAIL` — No Fake Numeric Scores)
+1. **Audience Intent:** Is the target viewer defined by concrete problem, curiosity, or situation (and natural question) rather than vague demographics alone?
+2. **Value & Positioning:** Does public copy lead with audience benefit/reason to watch instead of internal creator labels?
+3. **Promise–Payoff Alignment:** Do the opening (`0–3 s` / `0–30 s`), body, and ending deliver the exact promise without forced scope inflation or missing beats?
+4. **Surface Fit:** Are Primary vs Secondary surfaces (`Search`, `Browse / Suggested`, `Shorts / Reels Feed`) separated cleanly without contradicting each other?
+5. **Packaging Set / Pair:** Do the 2–3 title options test genuinely distinct angles, and does Title + Thumbnail/Cover add complementary meaning rather than repeating words?
+6. **Trust, Policy & Niche Voice:** Zero fake claims (`"Every"`, `"NO AI"`, `"real footage"`), zero AI cliché templates, zero `[SRC-n]` leaks in copy blocks, natural Pinned Comment, and true niche personality preserved?
+7. **Testability & Hypothesis Honesty:** Are unmeasured assumptions explicitly labeled `EDITORIAL HYPOTHESIS / UNMEASURED` with clear post-publish comparison rules (randomized vs sequential)?
 
 ### The Title & Thumbnail Synergy Rule
 - **The Thumbnail provides clear visual anchor and focal cue:** Max 3 to 4 words (or clean image with 0–3 words when the subject speaks directly). Large, bold, high contrast; use sharper contrast only when step 5 justifies differentiation (never manufactured shock like `IT NEVER HAPPENED.` unless verified).
@@ -97,12 +113,12 @@ Never invent modern neon, glowing greens, or Hollywood-action-movie color gradin
 
 ---
 
-## 5. Pre-Submission Check (`HG-Pack`)
-Before submitting titles and packaging for owner review:
-- [ ] **Minimum Necessary Differentiation & No AI Clichés:** Checked audience search queries, topic demand, saturation, competing quality, and discovery surface (`Search`/`Browse`/`Suggested`, without equating low competition with high demand); started from the clearest, most natural title and thumbnail, kept it simple if sufficient, and added contrast only where justified—zero manufactured controversy, paradoxes, urgency, clickbait, or AI formulas (`A, B, and C: Inside...`, `What X Reveals Beyond Y`, em-dash splits)?
-- [ ] **Logic & Evidence Accurate:** Zero temporal/causal mismatches and zero noun inflation past the source record?
+## 5. Pre-Submission Check (`HG-Pack` / 7-Point Audience-First Audit `D-233`)
+Before submitting titles and packaging for owner review (`PASS / REVISE / FAIL` — no fabricated scores):
+- [ ] **Audience Reason Before Creator Label (`Intent & Surface`):** Defined target viewer need + natural question, separated Primary vs Secondary Surface (`Search` / `Browse` / `Shorts-Reels`), replaced any default internal working title/slug, and labeled unverified demand as `EDITORIAL HYPOTHESIS / UNMEASURED`?
+- [ ] **Promise–Payoff & Distinct Angles (`Minimum Necessary Differentiation`):** 2–3 genuinely distinct angles tested as Title + Thumbnail/`0–3 s` promise pairs (never word-swapped clones), grounded directly in actual opening + payoff timecodes?
+- [ ] **No AI Clichés, No Overpromises:** Zero banned scope/provenance overclaims (`"Every"`, `"All"`, `"NO AI"`, `"real footage"` unless 100% strictly true) and zero AI formulas (`A, B, and C: Inside...`, `What X Reveals Beyond Y`, em-dash splits)?
+- [ ] **Logic, Benefit-First Description & Human Pinned Comment:** Zero causal/noun mismatches; Description opens with viewer benefit before credits/sources; Pinned Comment writes natural human conversation (not a raw F-n ledger dump)?
 - [ ] **No Thumbnail Duplication:** Is the thumbnail text different from the title?
 - [ ] **Mobile Length Target (`<= 55` Shorts / `< 60` Long, justified exceptions allowed):** Can mobile viewers read the whole Shorts title without 45–50 char truncation (`...`), or is any longer wording justified for clarity/precision?
-- [ ] **Public Copy Scrubbed:** Grammar verified and all `[SRC-nnn]` / internal IDs stripped from copy-paste blocks?
-- [ ] **Safe Zone Verified:** Is the 9:16 thumbnail text entirely within the 20%–65% vertical window?
-- [ ] **Brand Palette Checked:** Are colors strictly confined to Aged Paper, Charcoal, Battlefield Bronze, and Archival Red?
+- [ ] **Public Copy Scrubbed & Safe Zones/Palette Verified:** Grammar verified, 100% `[SRC-nnn]` / internal IDs stripped from copy-paste blocks, `9:16` cover text inside `20%–65%` vertical window, and niche visual palette respected?

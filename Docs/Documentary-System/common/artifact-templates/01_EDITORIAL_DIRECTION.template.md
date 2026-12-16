@@ -26,16 +26,18 @@
 | Trường (`Field`) | Khai báo cụ thể cho tập này |
 | :--- | :--- |
 | **`Target Audience` (từ Layer 0)** | [Domestic-VN / International-EN / Bilingual — dẫn chiếu `00_PROJECT_CONSTITUTION.md`] |
-| **`Primary Viewer`** | [Nhóm khán giả ưu tiên nhất của tập cụ thể này] |
+| **`Primary Viewer` (Nhu cầu cụ thể)** | [Xác định theo vấn đề, sự tò mò hoặc tình huống cụ thể của người xem — không chỉ ghi nhân khẩu học chung chung] |
 | **`Channel Familiarity`** | [`New viewer` / `Returning viewer` / `Unknown`] |
 | **`Subject Familiarity`** | [`Beginner` / `General knowledge` / `Specialist` / `Mixed` — *lưu ý: người xem mới (cold viewer) không đồng nghĩa với zero knowledge*] |
 | **`Language Accessibility`** | [`Native speaker` / `International English (ESL-friendly)` / `Mixed` — quy tắc thuật ngữ & tên riêng] |
-| **`Discovery Context`** | [`Home` / `Suggested` / `Search` / `Shorts feed` / `Undetermined`] |
-| **`Viewer Intent`** | [Lý do dự kiến khiến họ muốn bấm xem và theo dõi hết] |
+| **`Primary Discovery Surface`** | [`Search` / `Browse / Suggested` / `Shorts / Reels Feed` / `Undetermined`] |
+| **`Secondary Discovery Surface`** | [`Search` / `Browse / Suggested` / `Shorts / Reels Feed` / `None` — tách riêng với bề mặt chính] |
+| **`Audience Intent & Natural Question`** | [Họ chủ động tìm gì hoặc dừng lướt vì câu hỏi nào bằng ngôn ngữ tự nhiên của chính họ?] |
+| **`Expected Payoff`** | [Câu trả lời, sự rõ ràng, cảm xúc hoặc năng lực áp dụng cụ thể người xem thực sự nhận được khi xem hết] |
 | **`Prior Knowledge Floor & Ceiling`** | **Tối thiểu được phép giả định:** [...] · **Trần chuyên sâu phù hợp:** [...] |
 | **`Cultural Sensitivity / Perspective`** | [Tránh mặc định góc nhìn Mỹ/Âu cho `International-EN` hoặc mặc định biết sẵn mọi bối cảnh cho `Domestic-VN`] |
 | **`Standalone Requirement`** | [Tự hiểu được 100% khi chưa xem tập khác hay không?] |
-| **`Assumption Status`** | [`Verified` / `Plausible` / `Unknown`] |
+| **`Research vs. Hypothesis Status`** | [`AUDIENCE EVIDENCE` (truy vấn/benchmark đã kiểm) hay `EDITORIAL HYPOTHESIS / UNMEASURED` — không bịa số lượng tìm kiếm/CTR] |
 
 ### 1.2. Bảy Câu hỏi Sàng lọc Chủ đề (`Screening Questions`)
 <!-- REQUIRED: SEVEN_SCREENING_QUESTIONS -->
@@ -87,16 +89,16 @@
 
 ---
 
-## 3. Đóng gói Thử nghiệm (`PACKAGING-CANDIDATE` — `RULE-01-PACKAGING-AND-VALUE`)
+## 3. Đóng gói Audience-First Thử nghiệm (`PACKAGING-CANDIDATE` — `RULE-01-PACKAGING-AND-VALUE`, `D-233`)
 
 <!-- REQUIRED: PACKAGING_STRESS_TEST -->
-- **Trạng thái đóng gói:** `PACKAGING-CANDIDATE` *(Chờ Tầng 2 kiểm tương thích bằng chứng → `PACKAGING-EVIDENCE-COMPATIBLE`; khóa phiên bản hiện tại ở Tầng 3/`HG-1` → `PACKAGING-LOCKED`)*
-- **Độ tin cậy dự báo hiệu quả (`Performance Confidence`):** `Unvalidated` *(Mọi nhận định sức hút là `EDITORIAL ESTIMATE` cho tới khi có `AUDIENCE EVIDENCE` / analytics thực tế)*
+- **Trạng thái đóng gói:** `PACKAGING-CANDIDATE` *(Khởi đi từ lý do khán giả xem trước mô tả nội bộ của người làm phim — KHÔNG lấy mặc định tên tập nội bộ/slug làm tiêu đề công khai. Chờ Tầng 2 kiểm tương thích bằng chứng → `PACKAGING-EVIDENCE-COMPATIBLE`; khóa ở Tầng 3/`HG-1` → `PACKAGING-LOCKED`)*
+- **Độ tin cậy dự báo hiệu quả (`Performance Confidence`):** `EDITORIAL HYPOTHESIS / UNMEASURED` *(Tách riêng bằng chứng truy vấn/cạnh tranh đã đo với giả thuyết biên tập; mọi dự đoán sức hút đều chưa kiểm chứng tới khi có số đo thực tế)*
 
-| Phương án Đóng gói | Tiêu đề ứng viên (ưu tiên `≤ 55` ký tự; ghi rõ lý do nếu vượt hoặc giữ thuật ngữ) | Số ký tự | Lời hứa nội dung thực tế (`Factual Promise`) | Ý tưởng Hình ảnh (`Thumbnail 16:9` hoặc `0–3 s Visual Hook 9:16`) | Kiểm tra `[RED-*]` |
-| :--- | :--- | :---: | :--- | :--- | :---: |
-| **Phương án A** | [Candidate Title A] | [n] | [Video thực sự phải chứng minh/giải thích điều gì] | [Khung hình / tương phản thị giác cụ thể] | [Pass / Revise] |
-| **Phương án B** | [Candidate Title B] | [n] | [Lời hứa nội dung cụ thể] | [Khung hình khác biệt] | [Pass / Revise] |
+| Phương án Đóng gói (khác góc tiếp cận, không đảo chữ) | Bề mặt chính (`Search / Browse / Shorts`) | Tiêu đề ứng viên (Short `≤ 55` / Long `< 60`; ghi rõ ngoại lệ nếu vượt) | Số ký tự | Cặp lời hứa (`Factual Promise` + vị trí `Payoff` dự kiến) | Ý tưởng Hình ảnh (`Thumbnail 16:9` hoặc `0–3 s Visual Hook 9:16`) | Kiểm tra `[RED-*]` & Chống hứa lố (`Every / NO AI / real footage`) |
+| :--- | :---: | :--- | :---: | :--- | :--- | :---: |
+| **Phương án A** | [Search / Browse / Shorts] | [Candidate Title A] | [n] | [Khán giả nhận gì + trả ở đâu] | [Khung hình / tương phản bổ trợ tiêu đề] | [Pass / Revise] |
+| **Phương án B** | [Browse / Search / Shorts] | [Candidate Title B] | [n] | [Góc tiếp cận khác biệt thực sự] | [Khung hình khác biệt] | [Pass / Revise] |
 
 ---
 

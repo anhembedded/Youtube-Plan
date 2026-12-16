@@ -51,6 +51,18 @@
 
 ---
 
+## 2b. Số liệu Tách theo Bề mặt Khám phá & Thử nghiệm Đóng gói (`D-233`)
+
+> **Quy tắc đọc công bằng:** Đánh giá theo từng bề mặt (`Search`, `Browse / Suggested`, `Shorts / Reels Feed`). Nếu số mẫu chưa đủ, ghi **`PENDING`** — tuyệt đối không kết luận sớm. **Không** gọi việc đổi tiêu đề/bìa tuần tự trên cùng video là thử nghiệm A/B ngẫu nhiên.
+
+| Biến thể | Bề mặt đọc | Số liệu đo được (Search terms / Impressions & CTR / Viewed vs Swiped / Giữ chân đầu & AVD / Chuyển tiếp phễu) | Loại phép thử (`Chưa thử` / `Đổi tuần tự (có nhiễu)` / `Studio A/B ngẫu nhiên`) | Trạng thái kết luận (`PENDING` / `Confirmed` / `Disconfirmed`) |
+| :--- | :--- | :--- | :--- | :---: |
+| `long/en` | **Search** | Cụm tìm kiếm: `—` · Views Search: `—` · Giữ chân/AVD Search: `—` | [Loại] | `PENDING` |
+| `long/en` | **Browse / Suggested** | Impressions: `—` · CTR: `—` · Giữ chân 30s / AVD: `—` | [Loại] | `PENDING` |
+| `short/en` | **Shorts / Reels Feed** | Viewed vs Swiped: `—` · Giữ chân 3s: `—` · AVD / % xem hết: `—` · Chuyển tiếp sang bản dài: `—` | [Loại] | `PENDING` |
+
+---
+
 ## 3. Đánh giá & Rút kinh nghiệm (Post-Mortem Insights)
 
 - **So sánh hiệu quả giữa các biến thể:** [Bản ngôn ngữ nào hoặc định dạng nào giữ chân người xem tốt hơn? Tại sao?]

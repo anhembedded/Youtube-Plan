@@ -37,7 +37,7 @@
 
 ### Vai 2: Nhà phê bình Giữ chân, Tự sự & Văn nói cho Tai nghe (Retention, Narrative & Ear-Readiness Critic)
 <!-- REQUIRED: NARRATIVE_CRITIC_REPORT -->
-- **Cầu nối Packaging → Mở đầu:** [Dẫn beat/shot cho thấy lời hứa đã duyệt được thực hiện và đủ ngữ cảnh.]
+- **Cầu nối Packaging → Mở đầu & Thẩm định Audience-First 7 điểm (`D-233`):** [Kiểm `PASS / REVISE / FAIL` không chấm điểm giả trên 7 điểm: `1. Audience Intent` · `2. Value & Positioning` · `3. Promise–Payoff Alignment` · `4. Surface Fit (Search/Browse/Shorts)` · `5. Packaging Pair` · `6. Trust / Voice` · `7. Hypothesis Honesty (EDITORIAL HYPOTHESIS / UNMEASURED)` — dẫn beat/shot mở và mốc `Payoff` thực tế.]
 - **Tiến triển và payoff:** [Dẫn beat cho thấy người xem hiểu thêm gì và lý do đi tiếp.]
 - **Giọng kể và nhịp:** [Đối chiếu lời thoại thực tế với giọng ngách và trải nghiệm nghe đã duyệt.]
 - **Phúc kiểm Giả định Khán giả & Chứng cứ (`AA-01`..`AA-24`, [D-160](../../../Decisions/D-160_channel-wide-audience-assumption-audit-aa01-to-aa12.md)) theo `Audience Contract` (`01` §1.1) & `AX`:** [Đánh giá độc lập tách bạch khỏi `AX` / Retention / Editorial, đối chiếu với `Channel/Subject Familiarity` & `Prior Knowledge Floor/Ceiling`; dẫn các dòng `Beat/Câu` (`AA-01..21`), kiểm khớp thời lượng từng Beat (`AA-23`), đối chiếu đúng bản lời trong `05` và `05b` cùng Pass Log (`AA-22`), kiểm `AA-07`/`AA-24` trên `preview/` và kiểm `Mandatory Counter-Evidence` (`01` §5) không bị bỏ sót]
@@ -89,7 +89,7 @@
 
 <!-- REQUIRED: QG7_EVALUATION_CHECKLIST -->
 - [ ] `[QG7-CRIT-1]` (`[RULE-07-INDEPENDENCE]`, `[RULE-07-IDEA-LEVEL]`, `[RULE-07-NO-RUBBER-STAMP]`): Review executed in an independent context at the Idea Stage (`chờ giọng` / `chờ dựng` separated cleanly); all 5 roles cite concrete Beat, Shot, Claim (`F/I/H/U`), and Asset (`VA-n`) IDs plus mechanical tool outputs (`check_narration.py`, `craft_signals.py`, `check_stock.py`, and `preview/Sxx_preview.jpg` inspection).
-- [ ] `[QG7-CRIT-2]`: Actual narration and storyboard fulfil the approved packaging, progression, payoff, creative identity and listening intent. Independently verify D-160 `AA-01`–`AA-24`, including visual checks for AA-07, with zero unresolved High comprehension gaps.
+- [ ] `[QG7-CRIT-2]`: Actual narration and storyboard pass the **7-Point Audience-First Promise–Payoff Audit** (`PASS / REVISE / FAIL`, zero fake scores) and fulfil the approved packaging, progression, payoff, creative identity and listening intent without unverified scope expansion or ungrounded claims (`EDITORIAL HYPOTHESIS / UNMEASURED` preserved). Independently verify D-160 `AA-01`–`AA-24`, including visual checks for AA-07, with zero unresolved High comprehension gaps.
 - [ ] `[QG7-CRIT-3]` (`[RULE-07-DEFECT-SCHEMA]`, `[RULE-07-ZERO-TOLERANCE]`): 100% of findings logged with all 6 fields + severity; `0` unresolved `Critical` or `Major` defects remain.
 - [ ] `[QG7-CRIT-4]` (`[RULE-07-RED-LINES]`): Zero violations of Layer 0 `[RED-*]` or `[BAN-*]` (100% `F/I/H/U` level-freezing intact, `[RED-03]` emotions grounded in `SF-n` quotes, `[I-n]` uses concise Spoken Aliases, `0` `T7` synthetic fakes, and `100%` `T1–T6` — plus `T8` only on authorized illustration tracks — visual/audio rights & Platform Readiness cleared).
 - [ ] `[QG7-CRIT-5]`: Short opening comprehension on mute and UI safe zones verified when applicable. Verify map comprehension on mute, motion where specified, AI disclosure and the visual purpose of held images and card runs.

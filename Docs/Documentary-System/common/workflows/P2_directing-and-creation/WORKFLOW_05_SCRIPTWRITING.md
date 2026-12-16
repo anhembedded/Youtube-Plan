@@ -64,10 +64,10 @@ Rule types: every rule below is a binary `MUST` enforced 1:1 by `ACCEPTANCE (QG-
    - **Niche Voice Boundary:** Respect each niche's approved personality and red lines from Layer 0 / Blueprint. NEVER impose one niche's humor or persona (such as `AMN-13 Military Encyclopedia`'s *Natural Amused Storyteller*) onto unrelated niches. Keep all creative expression bounded by verified evidence and absolute respect for victims, casualties, loss, and wartime suffering.
    - Treat formulaic openings, administrative connectors, isolated blocks, and calques as diagnostic signals. Inspect `check_narration.py` and `Sentence lengths:` for genuine listening difficulties while keeping sentences that perform well within approved limits.
 
-6. **[RULE-05-ALTERNATIVES] DEVELOP THE APPROVED OPENING.**
+6. **[RULE-05-ALTERNATIVES] DEVELOP THE APPROVED OPENING & PROTECT PROMISE–PAYOFF ALIGNMENT ([D-233](../../../../Decisions/D-233_audience-first-packaging-system-standard.md)).**
    Compare treatments only if a meaningful creative choice remains inside the approved direction. Record the selected treatment and rationale even when there is one.
-   - **Short 9:16:** Realize the truthful opening and deliver essential context without avoidable administrative clutter.
-   - **Long 16:9:** Confirm the approved title and thumbnail promise early enough for the declared audience.
+   - **Short 9:16:** Realize the truthful `0–3 s` opening and deliver the core tension, contrast, or takeaway within the runtime without avoidable administrative clutter.
+   - **Long 16:9:** Confirm the approved Title + Thumbnail audience promise early (`0–30 s`) and ensure the full script resolves the promised payoff without drifting into unsupported claims or forcing extra scope.
    - **Evidence Boundary:** Hook lines MUST strictly obey `[RULE-05-LEVEL-FREEZING]` and `[RED-03]` (zero Hook Overclaim).
 
 7. **[RULE-05-PRONUNCIATION] PRONUNCIATION REVIEW.**
@@ -126,7 +126,7 @@ Apply the [system-wide gate framework](../../gates/QUALITY_GATES_QG0_TO_QG8.md).
 - [ ] `[QG5-CRIT-3]` (`[RULE-05-TAGGING]`, `[RULE-05-LEVEL-FREEZING]`): 100% of factual statements carry explicit `[F-n]`, `[I-n]`, `[H-n]`, `[U-n]` tags matching `02_SOURCE_DOSSIER.md` with strict Source Entailment, including event, chronology, scope and certainty. `[I-n]` uses clear concise or beat-level attribution that preserves who says what.
 - [ ] `[QG5-CRIT-4]` (`[RULE-05-NO-FABRICATION]`): Historical conditions, sensory details, emotions, intentions and dialogue stay within the source record. Designed atmosphere stays distinct from historical evidence.
 - [ ] `[QG5-CRIT-5]` (`[RULE-05-PRONUNCIATION]`): Review potentially difficult terms and provide guidance for identified risks. Verify machine syntax against the configured model and record pending audio verification when applicable.
-- [ ] `[QG5-CRIT-6]` The selected opening fulfils the approved promise with cited support. Record its rationale. Compare alternatives only where a meaningful choice remains.
+- [ ] `[QG5-CRIT-6]` (`[RULE-05-ALTERNATIVES]`): The selected opening fulfils the approved Audience-First promise early, the narrative arc delivers the expected payoff without topic drift or scope inflation, and meaningful alternatives (if any) are recorded with rationale.
 - [ ] `[QG5-CRIT-7]` (`[RULE-05-AI-DELIVERY]`): Spoken copy matches the final script after authorized transforms (`AA-22`). Internal tags are excluded, delivery cues are valid and timed silence follows the approved intent.
 - [ ] `[QG5-CRIT-8]` (`Step 0 Public Evidence & CTA Handoff`): Key source labels, Selected Sources card, and draft Research Notes (where required by the niche) are mapped to source passages, and the Blueprint's CTA choice is accurately executed.
 - [ ] `[QG5-CRIT-9]` (`[RULE-05-ORAL-SYNTAX]`, Pass C): Review screening in context. Resolve genuine listening difficulties while preserving niche voice and useful wording, rhythm, atmosphere and emotional weight. Check approved limits and retain wording that earns its place.

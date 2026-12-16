@@ -144,6 +144,14 @@ def main():
         row('PP-15', 'Public Episode-Research-Notes.md has zero internal IDs or [... LINK] placeholders', 'leaks: %s' % (leaks or 'none'), not leaks)
     elif is_long_variant:
         row('PP-15', 'Public Episode-Research-Notes.md present and free of internal IDs', 'missing', False)
+    if os.path.exists(pp):
+        t_pack = open(pp, encoding='utf-8').read()
+        bl_pack = blocks(t_pack)
+        public_copy = '\n'.join(c for _, c in bl_pack)
+        overclaims = sorted(set(re.findall(r'\b(?:NO AI|real footage)\b|Every (?:tank|vehicle|weapon|helicopter|battle|word|phrase)|(?:What .+ Reveals Beyond|A, B, and C:)', public_copy, re.I)))
+        row('PP-16', 'Public titles/copy free of unverified scope/AI overclaims or AI clichés (D-233)', 'found: %s' % (overclaims or 'none'), not overclaims)
+        has_af = bool(re.search(r'(?:Audience[- ]First|Learner[- ]Centric Packaging|Browse|Search|Shorts\s*/?\s*Reels|EDITORIAL HYPOTHESIS)', t_pack, re.I))
+        row('PP-17', 'Publish-Pack declares Audience-First intent, surface separation & hypothesis status (D-233)', 'present' if has_af else 'legacy / missing surface & intent block', has_af, 'REVIEW')
     print('# Pre-publish check of %s\n' % d)
     print('| ID | Check | Measured | Verdict |\n| :--- | :--- | :--- | :--- |')
     for i, c, v, vd in R: print('| %s | %s | %s | %s |' % (i, c, v.replace('|', '/'), vd))

@@ -39,7 +39,7 @@
 
 ### Module 2 — Trải nghiệm, Packaging-to-Opening Bridge & Nhịp
 
-- **Packaging và cửa mở:** [Phương án, lời hứa có căn cứ, điều hình/âm đầu tiên truyền tải. Giữ `PACKAGING-EVIDENCE-COMPATIBLE` đến khi Owner duyệt và ghi `PACKAGING-LOCKED`.]
+- **Packaging và cửa mở (`Audience-First` — `D-233`):** [Phương án theo cặp `Title + Thumbnail/0–3 s` cho bề mặt chính/phụ (`Search / Browse / Shorts`), lời hứa có căn cứ (không dùng tên tập nội bộ/hứa lố `Every / NO AI / real footage`), điều hình/âm đầu tiên truyền tải và mốc `Payoff` tương ứng. Giữ `PACKAGING-EVIDENCE-COMPATIBLE` đến khi Owner duyệt và ghi `PACKAGING-LOCKED`.]
 - **Nhịp & cầu nối độc lập:** [Hướng nhịp, bối cảnh học trước khi cần và giới hạn trùng lặp nếu là series]
 - **Kết & hành động sau câu chuyện:** [CTA, cầu nối tập sau hoặc chủ ý bỏ qua, vị trí và lý do]
 

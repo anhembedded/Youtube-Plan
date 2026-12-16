@@ -21,7 +21,8 @@
 
 ---
 
-## 2. Tiêu chuẩn Câu hỏi Trọng tâm & Cơ chế Dẫn chuyện (`Central Question & Narrative Engine`)
+## 2. Tiêu chuẩn Câu hỏi Trọng tâm, Cơ chế Dẫn chuyện & Đóng gói Audience-First (`Central Question`, `Narrative Engine`, `D-233`)
+- Mọi đóng gói công khai phải xuất phát từ **lý do khán giả muốn xem trước mô tả chủ đề của người làm phim** ([D-233](../../../Decisions/D-233_audience-first-packaging-system-standard.md)): khai báo tách bạch bề mặt chính/phụ (`Search`, `Browse / Suggested`, `Shorts / Reels Feed`), nhu cầu/câu hỏi tự nhiên, vị trí trả payoff trong tập, không dùng mặc định tên tập nội bộ/slug làm tiêu đề công khai, và cấm hứa lố ngoài bằng chứng (`"Every"`, `"All"`, `"NO AI"`, `"real footage"` khi không đúng toàn bộ). Tách bạch bằng chứng đã kiểm với `EDITORIAL HYPOTHESIS / UNMEASURED`.
 - Mỗi đề tài chọn cơ chế dẫn chuyện tự nhiên nhất (`Narrative Engine`: *Cognitive Contradiction*, *Historical Mystery*, *Object Discovery*, *Human Conflict*, *Hidden Mechanism*, v.v. hoặc *Hybrid*) phù hợp với chủ thể và bằng chứng sơ bộ; **không ép tạo nghịch lý giả**.
 - Mở đầu phù hợp định dạng đã khóa (`0–3 s` Short hoặc `0:00–0:30` Long) và trả lời thuyết phục ở phần cao trào, không đánh đố người xem mà không giải đáp.
 
