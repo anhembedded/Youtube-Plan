@@ -56,6 +56,7 @@ class TestTraceability(unittest.TestCase):
 
 # VK-48: the known defects of video 07 (code rules section 4). A defect maps to its regression test, or to the epic that will add it (None as test).
 KNOWN_DEFECTS = {
+    "a Matroska file of 1 frame a second was read as 2 fps and every `--draft-fps 1` build failed its own FACT-FPS check (EPIC-051C, 2026-12-16)": ("test_regression_probe_fps_mkv_1fps", None),
     "one VA photo stayed on screen 17 s of an EP-06 Short and no lint saw it (EP-06 VD-13, D-234, 2026-12-16)": ("test_regression_vk178_one_photo_held_for_17_seconds", None),
     "a photo cut by the cover fit and again by a deep zoom lost the whole scene, unseen by lint (EP-06 MO-13, D-234, 2026-12-16)": ("test_regression_vk178_a_photo_cut_twice", None),
     "a header badge was drawn into a zooming picture and drifted with the camera, unseen by lint (EP-06 VD-14, D-234, 2026-12-16)": ("test_regression_vk178_a_label_that_drifts_with_the_camera", None),

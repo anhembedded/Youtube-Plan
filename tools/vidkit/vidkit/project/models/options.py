@@ -41,6 +41,8 @@ class BuildOptions:
     repo: Path | None = None
     lint_only: bool = False
     draft_scale: float = 1.0
+    draft_fps: int | None = None       # frames a second of a draft build (`--draft-fps`, VK-179)
+    safe_zone: bool = False            # paint the safe-zone strips on the video (`--safe-zone`, VK-182)
     audio_only: bool = False
     estimate_only: bool = False
     motion: MotionSettings = field(default_factory=MotionSettings)
@@ -64,6 +66,8 @@ class MakeOptions:
     longest_pauses: tuple[str, ...] = ()
     repo: Path | None = None
     draft_scale: float = 1.0
+    draft_fps: int | None = None       # frames a second of a draft build (`--draft-fps`, VK-179)
+    safe_zone: bool = False            # paint the safe-zone strips on the video (`--safe-zone`, VK-182)
     audio_only: bool = False
     estimate_only: bool = False
     motion: MotionSettings = field(default_factory=MotionSettings)
@@ -83,6 +87,8 @@ class MakeOptions:
             repo=self.repo,
             lint_only=lint_only,
             draft_scale=self.draft_scale,
+            draft_fps=self.draft_fps,
+            safe_zone=self.safe_zone,
             audio_only=self.audio_only,
             estimate_only=self.estimate_only,
             motion=self.motion,
@@ -160,6 +166,7 @@ class SceneOptions:
     out: Path | None = None
     repo: Path | None = None
     draft_scale: float = 1.0
+    draft_fps: int | None = None       # frames a second of a draft clip (`--draft-fps`, VK-179)
     motion: MotionSettings = field(default_factory=MotionSettings)
     alpha: str | None = None                       # `png` or `prores4444`: export with a transparent background and no sound (VK-140)
 

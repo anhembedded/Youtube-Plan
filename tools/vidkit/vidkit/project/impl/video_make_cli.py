@@ -28,7 +28,7 @@ from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
 from .output_mode import add_json_argument
 from .render_adapters import (
-    add_acceleration_argument, add_draft_scale_argument, add_motion_arguments, add_quality_argument, make_sampler, motion_settings, render_profile, scaled_project,
+    add_acceleration_argument, add_draft_fps_argument, add_draft_scale_argument, add_motion_arguments, add_safe_zone_argument, add_quality_argument, make_sampler, motion_settings, render_profile, scaled_project,
 )
 from .repo_root import find_repo_root
 from .system_clock import SystemClock
@@ -52,6 +52,8 @@ def add_make_arguments(parser: argparse.ArgumentParser) -> None:
     add_encoder_argument(parser)
     add_acceleration_argument(parser)
     add_draft_scale_argument(parser)
+    add_draft_fps_argument(parser)
+    add_safe_zone_argument(parser)
     parser.add_argument("--workers", type=int, default=None, help="how many frames to draw at once (default: the processor cores this machine offers)")
     parser.add_argument("--accept", action="store_true", help="accept subtitles that were noted for a listen")
     parser.add_argument("--no-sheets", action="store_true", help="do not write the contact sheets")
@@ -123,7 +125,7 @@ def _sha_of(path: Path) -> str | None:
 
 def _review_and_record(project, repo: Path, options: MakeOptions, pack, watch: MonotonicStopwatch, t_start: float, reviewer=None, manifest=None, reporter=None) -> int:
     rep = reporter or ConsoleReporter()
-    profile = render_profile(options.quality, options.draft_scale)
+    profile = render_profile(options.quality, options.draft_scale, options.draft_fps, options.safe_zone)
     suffix = profile.suffix
     video, plan, srt = _delivery_of(project, suffix, CompositionDeliveryPolicy())
     review_opts = options.to_review_options(video, out=project.output / f"sheets{suffix}", plan=plan, srt=srt)
@@ -184,14 +186,14 @@ class StandardMakeCommand(MakeCommand):
     def _run_step2(self, project, manifest, options) -> int:
         self._step(2, "subtitles")
         self._reporter.info("the captions are made by the build, from the text of the voice lines of the timeline: nothing to do here")
-        if render_profile(options.quality, options.draft_scale).delivers and not options.audio_only:
+        if render_profile(options.quality, options.draft_scale, options.draft_fps, options.safe_zone).delivers and not options.audio_only:
             (project.folder / manifest.NAME).unlink(missing_ok=True)
         return 0
 
     def _run_step3(self, options, watch, project=None, manifest=None) -> int:
         t3 = watch.seconds()
         self._step(3, "build, lint, render and check the file")
-        replaces = project is not None and options.audio_only and render_profile(options.quality, options.draft_scale).delivers
+        replaces = project is not None and options.audio_only and render_profile(options.quality, options.draft_scale, options.draft_fps, options.safe_zone).delivers
         video = project.output / f"{project.name}.mkv" if replaces else None
         before = _sha_of(video) if replaces else None
         code = self._build_cmd.run(options.to_build_options())
@@ -204,7 +206,7 @@ class StandardMakeCommand(MakeCommand):
     def _run_steps4_5(self, project, repo, options, pack, manifest, watch, t_start) -> int:
         if hasattr(_review_and_record, "mock_calls"):
             return _review_and_record(project, repo, options, pack, watch, t_start)
-        profile = render_profile(options.quality, options.draft_scale)
+        profile = render_profile(options.quality, options.draft_scale, options.draft_fps, options.safe_zone)
         suffix = profile.suffix
         self._step(4, "review the video and draw the sheets")
         t4 = watch.seconds()
@@ -230,7 +232,7 @@ class StandardMakeCommand(MakeCommand):
             watch, t_start = MonotonicStopwatch(), MonotonicStopwatch().seconds()
             repo = options.repo or self._repo_finder(options.folder)
             project = self._project_loader.load(options.folder)
-            scaled_project(project, options.draft_scale, quality=options.quality)
+            scaled_project(project, options.draft_scale, quality=options.quality, draft_fps=options.draft_fps)
             pack = self._pack_loader.load(project.niche)
             if not self._run_step1(project, pack, watch):
                 return 1
@@ -261,6 +263,8 @@ def _options_from_args(args: argparse.Namespace, workers: int | None = None) -> 
         longest_pauses=tuple(getattr(args, "longest_pauses", ())),
         repo=getattr(args, "repo", None),
         draft_scale=getattr(args, "draft_scale", 1.0),
+        draft_fps=getattr(args, "draft_fps", None),
+        safe_zone=getattr(args, "safe_zone", False),
         audio_only=getattr(args, "audio_only", False),
         estimate_only=getattr(args, "estimate_only", False),
         motion=motion_settings(args),

@@ -19,6 +19,7 @@
     "join_mix": true,
     "bed_db_range": [8, 15],
     "bp08_level": "warning",
+    "safe_zone": {"portrait": {"top": 512, "bottom": 887}},
     "sound_max_offset_db": {
       "SFX-25": -27.0,
       "AMB-FIELD": -20.0

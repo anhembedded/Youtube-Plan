@@ -145,6 +145,18 @@ Vì mặc định `warning`, những điểm này **không** chặn dựng lại
 | Kiểm tệp ra | `ProbeFactsChecker` so với `composition` đã hạ fps **và** `DL-1..DL-3` (`_delivery_findings`, có thể làm `exit 1`) phải được chạy thật ở `1 fps` và ghi kết quả; nếu `DL-*` báo sai vì fps, bản `draft` bỏ các dòng đó và ghi lý do |
 | Mục tiêu `10x` | Đo từng `phase` đã in (`scene build`, `motion render`, `audio mix`, frame + encode). Dựng cảnh có sàn cố định (đo `~32 s` trên `VP-041_en`, chưa lặp lại) nên mục tiêu `>= 10x` áp cho pha vẽ khung + mã hóa; tổng thời gian được ghi kèm |
 
+### 4a. Số đo thật của `--draft-fps 1` (`EPIC-051C`, 2026-12-16)
+Đo `video-build` trên `VP-041_en` (AMN-13, Short `1080x1920`, `30 fps`, `58,8 s`), `--quality sample`, máy `4` nhân, `CvCubicSampler`, `libx264`; bản `30 fps` chạy khi máy còn đang chạy thêm các bài test khác (Assumption: số của bản `30 fps` có thể cao hơn khi máy rảnh; một lần đo, chưa lặp lại).
+
+| Pha | `30 fps` | `--draft-fps 1` | Tỉ lệ |
+| :--- | :--- | :--- | :--- |
+| Vẽ khung + mã hóa | `179,83 s` (`1764` khung) | `7,26 s` (`59` khung; lần đầu `7,34 s`) | `24,8x` (mục tiêu `>= 10x` đạt) |
+| Dựng cảnh | `4,60 s` | `4,26 s` | không đổi (sàn cố định; lần đầu nguội `14,32 s`) |
+| Trộn âm | `3,24 s` | `3,31 s` | không đổi |
+| Tổng `video-build` | `188,13 s` | `15,27 s` | `12,3x` |
+
+Kết quả khác: lint chạy ở `1 fps` không thêm cảnh báo hay lỗi (`0` cả hai bản); `DL-1`, `DL-2`, `DL-3` `PASS` và tệp ra "khớp thành phần" (`FACT-FPS` đọc `1,0`); độ dài `59,0 s` so với `58,8 s` (lệch `0,2 s <= 0,5 s`); phụ đề giữ `24/24` cue; không có cảnh nào báo không dựng được ở `1 fps`. Chỉ tính **tổng** thì tỉ lệ là `12x`, vì các pha cố định (dựng cảnh, trộn âm, probe) chiếm `~7,6 s` trong `15,3 s`.
+
 ## 5. Thiết kế lớp vùng an toàn `--safe-zone` (`VK-182`)
 | Phương án | Đánh giá |
 | :--- | :--- |

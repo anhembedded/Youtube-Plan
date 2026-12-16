@@ -22,6 +22,7 @@ from ..contracts.motion_preparer import MotionPreparer
 from ..contracts.run_estimator import RunEstimator
 from ..contracts.run_history import RunHistory
 from ..contracts.timeline_lint import TimelineLinter
+from ..contracts.zone_provider import ZoneProvider
 from ..models.options import BuildOptions
 from ..models.render_profile import MotionSettings
 from .build_delivery_files import BuildDeliveryFiles
@@ -31,8 +32,9 @@ from .json_delivery_record import JsonDeliveryRecord
 from .lint_rule_set import lint_rules
 from .encoder_choice import add_encoder_argument, choose_codec, make_encoder
 from .output_mode import add_json_argument
+from .pack_zone_provider import PackZoneProvider
 from .render_adapters import (
-    add_acceleration_argument, add_draft_scale_argument, add_motion_arguments, add_quality_argument, encode_profile, make_blender, make_sampler, make_warper, motion_settings,
+    add_acceleration_argument, add_draft_fps_argument, add_draft_scale_argument, add_motion_arguments, add_safe_zone_argument, add_quality_argument, encode_profile, make_blender, make_sampler, make_warper, motion_settings,
     render_profile, resolve_gl, scaled_project,
 )
 from .sequential_motion_preparer import SequentialMotionPreparer
@@ -67,6 +69,8 @@ def add_build_arguments(parser: argparse.ArgumentParser) -> None:
     add_encoder_argument(parser)
     add_acceleration_argument(parser)
     add_draft_scale_argument(parser)
+    add_draft_fps_argument(parser)
+    add_safe_zone_argument(parser)
     parser.add_argument("--workers", type=int, default=None, help="how many frames to draw at once (default: the processor cores this machine offers)")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
     parser.add_argument("--lint-only", action="store_true", help="build the scenes and lint them without rendering")
@@ -169,20 +173,19 @@ class StandardBuildCommand(BuildCommand):
         run_estimator: RunEstimator | None = None,
         history_factory: Callable[[Path], RunHistory] | None = None,
         timeline_linter: TimelineLinter | None = None,
+        zone_provider: ZoneProvider | None = None,
     ) -> None:
         self._policy = delivery_policy or CompositionDeliveryPolicy()
         self._clipper = cue_clipper or DeliveryCueClipper()
         self._record = delivery_record or JsonDeliveryRecord()
         self._checks = delivery_checks or DeliveryChecks(FfmpegSubtitleExtractor())
         self._timeline_linter = timeline_linter or StandardTimelineLinter(StandardTimelineViewBuilder(), lambda pack: MarkdownAssetRegister(dropped=pack.script.dropped))
-        self._project_loader = project_loader
-        self._pack_loader = pack_loader
+        self._project_loader, self._pack_loader, self._zones = project_loader, pack_loader, zone_provider or PackZoneProvider()
         self._reporter = reporter
         self._renderer = renderer
         self._probe = probe
         self._sound_mixer = sound_mixer
-        self._srt_reader = srt_reader
-        self._srt_writer = srt_writer
+        self._srt_reader, self._srt_writer = srt_reader, srt_writer
         self._repo_finder = repo_finder
         self._remuxer = remuxer or FfmpegRemuxer()
         self._preparer = motion_preparer or SequentialMotionPreparer(reporter, MonotonicStopwatch())
@@ -192,7 +195,7 @@ class StandardBuildCommand(BuildCommand):
     @staticmethod
     def _cache_limit(options: BuildOptions) -> int | None:
         """Only a full delivery build trims the motion cache: a preview or draft must not throw away the sequences of the delivery build (VK-95)."""
-        if not render_profile(options.quality, options.draft_scale).delivers:
+        if not render_profile(options.quality, options.draft_scale, options.draft_fps, options.safe_zone).delivers:
             return None
         return int(options.motion.cache_gb * 2**30)
 
@@ -203,7 +206,7 @@ class StandardBuildCommand(BuildCommand):
             phases[name] = seconds
 
     def _render_or_remux(self, options: BuildOptions, built, ctx, video: Path, track: Path, watch: MonotonicStopwatch,
-                         subtitle: SubtitleTrack | None = None, phases: dict[str, float] | None = None, codec: str | None = None) -> None:
+                         subtitle: SubtitleTrack | None = None, phases: dict[str, float] | None = None, codec: str | None = None, zones: tuple = ()) -> None:
         t3 = watch.seconds()
         if options.audio_only:
             if not video.exists():
@@ -222,7 +225,7 @@ class StandardBuildCommand(BuildCommand):
         self._preparer.prepare(built, self._cache_limit(options))
         self._phase(phases, "motion render", watch.seconds() - t3)
         t3 = watch.seconds()
-        encoder = make_encoder(options, encode_profile(options.quality), reporter=self._reporter, subtitle=subtitle, codec=codec)
+        encoder = make_encoder(options, encode_profile(options.quality), reporter=self._reporter, subtitle=subtitle, codec=codec, zones=zones)
         renderer_inst = self._renderer(options.workers) if callable(self._renderer) else self._renderer
         renderer_inst = with_scene_cache(options, ctx, renderer_inst, self._reporter)
         renderer_inst.render(built.scene, ctx, encoder, track, video)
@@ -234,11 +237,12 @@ class StandardBuildCommand(BuildCommand):
             watch = MonotonicStopwatch()
             t_start, t0 = watch.seconds(), watch.seconds()
             repo = options.repo or self._repo_finder(options.folder)
-            profile = render_profile(options.quality, options.draft_scale)
-            project = scaled_project(self._project_loader.load(options.folder), options.draft_scale, quality=options.quality)
+            profile = render_profile(options.quality, options.draft_scale, options.draft_fps, options.safe_zone)
+            project = scaled_project(self._project_loader.load(options.folder), options.draft_scale, quality=options.quality, draft_fps=options.draft_fps)
             sampler_name = type(make_sampler(options.accel, quality=options.quality)).__name__
             self._reporter.info(f"sampler: {sampler_name} (quality={options.quality}, size={project.width}x{project.height})")
             pack = self._pack_loader.load(project.niche)
+            zones = self._zones.zones(pack, (project.width, project.height)) if options.safe_zone else ()
             built, ctx, linter = compose_video(project, pack, accel=options.accel, quality=options.quality, motion=options.motion, reporter=self._reporter, **({"dry": True} if options.estimate_only else {}))
             phases: dict[str, float] = {}
             self._phase(phases, "scene build", watch.seconds() - t0)
@@ -254,7 +258,7 @@ class StandardBuildCommand(BuildCommand):
             self._estimate(options, project, built, ctx, codec, phases)
             if options.estimate_only:
                 return 0
-            return self._deliver(options, project, built, ctx, profile.suffix, watch, t_start, phases, codec)
+            return self._deliver(options, project, built, ctx, profile.suffix, watch, t_start, phases, codec, zones)
         except (VidkitError, OSError) as e:
             self._reporter.error(f"ERROR: {e}")
             self._reporter.record_error(str(getattr(e, "message", e)), getattr(e, "file", None), getattr(e, "scene", None), getattr(e, "second", None), getattr(e, "fix", None), getattr(e, "pointer", None))
@@ -280,7 +284,7 @@ class StandardBuildCommand(BuildCommand):
                                                   "frames": composition.frames, "size": size_text(composition), "phases": phases})
 
     def _deliver(self, options: BuildOptions, project, built, ctx, suffix: str, watch: MonotonicStopwatch, t_start: float,
-                 phases: dict[str, float] | None = None, codec: str | None = None) -> int:
+                 phases: dict[str, float] | None = None, codec: str | None = None, zones: tuple = ()) -> int:
         """Mix the sound, make or remux the video with its subtitle track, put the delivery files in place and check the result."""
         out = project.output
         out.mkdir(parents=True, exist_ok=True)
@@ -295,7 +299,7 @@ class StandardBuildCommand(BuildCommand):
         try:
             if not options.audio_only:                     # the old video is overwritten from here on
                 files.invalidate()
-            self._render_or_remux(options, built, ctx, video, track, watch, files.open(), phases, codec)
+            self._render_or_remux(options, built, ctx, video, track, watch, files.open(), phases, codec, zones)
             files.commit()
         finally:
             files.discard()
@@ -349,6 +353,8 @@ def run_video_build(args: argparse.Namespace, workers: int | None = None, report
         repo=repo,
         lint_only=getattr(args, "lint_only", False),
         draft_scale=getattr(args, "draft_scale", 1.0),
+        draft_fps=getattr(args, "draft_fps", None),
+        safe_zone=getattr(args, "safe_zone", False),
         motion=motion_settings(args),
         audio_only=getattr(args, "audio_only", False),
         estimate_only=getattr(args, "estimate_only", False),

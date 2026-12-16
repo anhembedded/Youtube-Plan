@@ -36,12 +36,12 @@ def choose_codec(args: argparse.Namespace, chooser: EncoderChooser | None = None
 
 
 def make_encoder(args: argparse.Namespace, profile: EncodeProfile, chooser: EncoderChooser | None = None, reporter=None,
-                 subtitle: SubtitleTrack | None = None, codec: str | None = None) -> FfmpegEncoder:
-    """The encoder for `args.encoder` (see `choose_codec`), or for `codec` when the caller chose it already (then nothing is printed).
+                 subtitle: SubtitleTrack | None = None, codec: str | None = None, zones: tuple[tuple[int, int, int, int], ...] = ()) -> FfmpegEncoder:
+    """The encoder for `args.encoder` (see `choose_codec`), or for `codec` when the caller chose it already (then nothing is printed). `zones` are painted over the frame (VK-182).
 
     >>> make_encoder(argparse.Namespace(encoder="cpu"), EncodeProfile.sample()).executable
     encoder: libx264
     'ffmpeg'
     """
     codec = codec or choose_codec(args, chooser, reporter)
-    return FfmpegEncoder(profile=profile, builder=FfmpegCommandBuilder(codec, subtitle))
+    return FfmpegEncoder(profile=profile, builder=FfmpegCommandBuilder(codec, subtitle, zones))

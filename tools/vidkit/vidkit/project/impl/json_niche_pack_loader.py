@@ -18,6 +18,18 @@ from ..models.niche_pack import AssetSettings, JoinSettings, LintSettings, MapPo
 __all__ = ["JsonNichePackLoader"]
 
 
+def _zone_ok(zone: dict) -> bool:
+    """Whether `lint.safe_zone` is one set of strips or a set for each orientation, with numbers of 0 or more (VK-182).
+
+    >>> (_zone_ok({"top": 5}), _zone_ok({"portrait": {"top": 5}}), _zone_ok({"top": 5, "portrait": {}}), _zone_ok({"top": -1}))
+    (True, True, False, False)
+    """
+    sides = {"top", "bottom", "left", "right"}
+    if zone and set(zone) <= {"portrait", "landscape"}:
+        return all(isinstance(v, dict) and set(v) <= sides and all(n >= 0 for n in v.values()) for v in zone.values())
+    return set(zone) <= sides and all(isinstance(n, (int, float)) and n >= 0 for n in zone.values())
+
+
 def _valid(value, hint) -> bool:
     """Whether a JSON value has the type a field is declared with: a bool is never a number, a list is a tuple of the declared items, `None` only where it is allowed.
 
@@ -162,7 +174,8 @@ class JsonNichePackLoader(NichePackLoader):
                   (crop[0] is None or crop[1] is None or 1 <= crop[0] <= crop[1], "lint.crop_zoom_warn and lint.crop_zoom_error", "1 or more, warn not above error"),
                   (lint.zoom_in_share is None or 0 <= lint.zoom_in_share < 1, "lint.zoom_in_share", "from 0 up to, not including, 1"),
                   (bed is None or 0 <= bed[0] <= bed[1], "lint.bed_db_range", "two numbers of 0 or more, lowest first"),
-                  (lint.bp08_level in ("warning", "error"), "lint.bp08_level", "'warning' or 'error'"))
+                  (lint.bp08_level in ("warning", "error"), "lint.bp08_level", "'warning' or 'error'"),
+                  (lint.safe_zone is None or _zone_ok(lint.safe_zone), "lint.safe_zone", 'top, bottom, left, right (numbers of 0 or more), or "portrait" and "landscape" each with them'))
         for ok, key, wanted in checks:
             if not ok:
                 raise VidkitError(f"`{key}` must be {wanted}", file=str(file), fix=f"change `{key}` in the pack")

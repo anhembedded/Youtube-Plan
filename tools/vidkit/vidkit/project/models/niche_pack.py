@@ -39,6 +39,7 @@ class LintSettings:
     zoom_in_share: float | None = None        # most picture clips that may zoom in, as a share from 0 to 1; none: no rule (LINT-CAMERA-MIX, VK-178)
     join_mix: bool = False                    # the named joins may not all be one effect (LINT-JOIN-MIX, VK-178)
     bed_db_range: tuple[float, float] | None = None   # advised dB of the music under the voice, lowest then highest; none: no rule; the hard limit stays `bed_below_db` (LINT-BED-DB, VK-178)
+    safe_zone: dict[str, dict[str, float]] | dict[str, float] | None = None   # strips the `--safe-zone` draft paints, only for the eye: `{"portrait": {...}, "landscape": {...}}` or one set of top, bottom, left, right in pixels of the reference frame; none: no overlay (VK-182)
     bp08_level: str = "warning"               # `warning` or `error`: what the BP-08 rules do to a build (VK-178)
 
 

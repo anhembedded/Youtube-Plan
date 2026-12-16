@@ -10,7 +10,7 @@ from vidkit.media import GL_BACKENDS, EncodeProfile
 
 from ..models.render_profile import QUALITIES, MotionSettings, RenderProfile
 
-__all__ = ["ACCEL_CHOICES", "add_acceleration_argument", "add_draft_scale_argument", "add_motion_arguments", "add_quality_argument", "encode_profile", "has_opencv",
+__all__ = ["ACCEL_CHOICES", "add_acceleration_argument", "add_draft_fps_argument", "add_draft_scale_argument", "add_motion_arguments", "add_quality_argument", "encode_profile", "has_opencv",
            "make_blender", "make_sampler", "motion_settings", "render_profile", "resolve_gl", "scaled_project"]
 
 ACCEL_CHOICES = ("auto", "fast", "pillow")
@@ -102,6 +102,25 @@ def add_draft_scale_argument(parser: argparse.ArgumentParser) -> None:
     )
 
 
+def add_draft_fps_argument(parser: argparse.ArgumentParser) -> None:
+    """Adds `--draft-fps`.
+
+    >>> p = argparse.ArgumentParser(); add_draft_fps_argument(p); p.parse_args(["--draft-fps", "1"]).draft_fps
+    1
+    """
+    parser.add_argument("--draft-fps", type=int, default=None, metavar="N",
+                        help="draw N frames a second instead of the project's rate, at full size, for a quick look at frames and text (use with --quality sample); joins become hard cuts when N is low (VK-179)")
+
+
+def add_safe_zone_argument(parser: argparse.ArgumentParser) -> None:
+    """Adds `--safe-zone`.
+
+    >>> p = argparse.ArgumentParser(); add_safe_zone_argument(p); p.parse_args(["--safe-zone"]).safe_zone
+    True
+    """
+    parser.add_argument("--safe-zone", action="store_true", help="paint the strips of the frame the platform covers (`lint.safe_zone` of the niche pack) in red on a draft, for the eye; the file is never a delivery (VK-182)")
+
+
 def _even_dim(value: int) -> int:
     return max(2, (value // 2) * 2)
 
@@ -157,21 +176,28 @@ def resolve_gl(choice: str, platform: str, quality: str = "sample") -> str:
     return "angle" if quality == "preview" and platform in ("win32", "darwin") else "null"
 
 
-def render_profile(quality: str, draft_scale: float = 1.0) -> RenderProfile:
-    """The one place that turns `--quality` and `--draft-scale` into what a build does (VK-94).
+def render_profile(quality: str, draft_scale: float = 1.0, draft_fps: int | None = None, safe_zone: bool = False) -> RenderProfile:
+    """The one place that turns `--quality`, `--draft-scale`, `--draft-fps` and `--safe-zone` into what a build does (VK-94, VK-179, VK-182). `draft_fps` only lowers the rate (a draft
+    never raises it: `scaled_project` refuses a rate above the project's); every file of a profile with a suffix is marked and is never a delivery.
 
     >>> (render_profile("preview").suffix, render_profile("sample", 0.5).suffix, render_profile("final").suffix)
     ('_preview', '_draft', '')
+    >>> (render_profile("sample", draft_fps=1).suffix, render_profile("sample", 0.5, 1).suffix, render_profile("final", safe_zone=True).suffix)
+    ('_draft1fps', '_draft_1fps', '_zones')
     """
     if quality not in QUALITIES:
         raise VidkitError(f"unknown quality {quality!r}", fix=f"use one of: {', '.join(QUALITIES)}")
     if not (0.0 < draft_scale <= 1.0):
         raise VidkitError(f"draft-scale must be between 0 (exclusive) and 1.0, got {draft_scale}", fix="pass e.g. --draft-scale 0.5")
-    if draft_scale < 1.0 and quality != "sample":
-        raise VidkitError(f"draft-scale cannot be combined with --quality {quality}", fix="use --quality sample with --draft-scale, or omit --draft-scale")
+    if draft_fps is not None and (type(draft_fps) is not int or draft_fps < 1):
+        raise VidkitError(f"draft-fps must be a whole number of 1 or more, got {draft_fps}", fix="pass e.g. --draft-fps 1")
+    if (draft_scale < 1.0 or draft_fps is not None) and quality != "sample":
+        raise VidkitError(f"draft-scale and draft-fps cannot be combined with --quality {quality}", fix="use --quality sample with --draft-scale or --draft-fps, or omit them")
+    zones = "_zones" if safe_zone else ""
     if quality == "preview":
-        return RenderProfile(quality, short_side=PREVIEW_SHORT_SIDE, fps=PREVIEW_FPS, suffix="_preview")
-    return RenderProfile(quality, scale=draft_scale, suffix="_draft" if draft_scale < 1.0 else "")
+        return RenderProfile(quality, short_side=PREVIEW_SHORT_SIDE, fps=PREVIEW_FPS, suffix="_preview" + zones)
+    marks = {(False, False): "", (True, False): "_draft", (False, True): f"_draft{draft_fps}fps", (True, True): f"_draft_{draft_fps}fps"}
+    return RenderProfile(quality, scale=draft_scale, fps=draft_fps, suffix=marks[(draft_scale < 1.0, draft_fps is not None)] + zones)
 
 
 def encode_profile(quality: str) -> EncodeProfile:
@@ -183,8 +209,8 @@ def encode_profile(quality: str) -> EncodeProfile:
     return {"preview": EncodeProfile.preview, "final": EncodeProfile.final}.get(quality, EncodeProfile.sample)()
 
 
-def scaled_project(project, draft_scale: float = 1.0, quality: str = "sample"):
-    """`project` as the profile of `quality` and `draft_scale` draws it: a smaller frame (even pixels, never larger) and, for preview, a lower frame rate.
+def scaled_project(project, draft_scale: float = 1.0, quality: str = "sample", draft_fps: int | None = None):
+    """`project` as the profile of `quality` and `draft_scale` draws it: a smaller frame (even pixels, never larger) and, for a preview or a `draft_fps`, a lower frame rate; a `draft_fps` above the project's rate is an error.
 
     >>> from dataclasses import dataclass
     >>> @dataclass
@@ -193,7 +219,9 @@ def scaled_project(project, draft_scale: float = 1.0, quality: str = "sample"):
     >>> (p.width, p.height, p.fps)
     (854, 480, 10)
     """
-    profile = render_profile(quality, draft_scale)
+    if draft_fps is not None and draft_fps > project.fps:
+        raise VidkitError(f"draft-fps {draft_fps} is above the {project.fps} fps of the project", fix=f"pass --draft-fps {project.fps} or less")
+    profile = render_profile(quality, draft_scale, draft_fps)
     scale = profile.scale if profile.short_side is None else min(1.0, profile.short_side / min(project.width, project.height))
     changes = {} if profile.fps is None else {"fps": min(profile.fps, project.fps)}
     if scale < 1.0:

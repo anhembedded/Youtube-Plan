@@ -189,6 +189,7 @@ Thiết kế đầy đủ ở [timeline.md](timeline.md) §4.7; phần này ghi 
 | `OriginResolver` → `RegisterOriginResolver` | `OriginResolver` | tìm `VA-nn`/`VF-nn` của một tấm `PL-*` từ hàng sổ tài sản rồi tên tệp (VK-178) |
 | `TimelineViewBuilder` → `StandardTimelineViewBuilder` | `TimelineViewBuilder` | đổi `EditTimeline` + `placed` + kích thước ảnh sang `TimelineView` của `qa`: tấm, nguồn gốc, zoom, mất do cắt, lớp phủ, chỗ nối, nhạc (VK-178) |
 | `TimelineLinter` → `StandardTimelineLinter` | `TimelineLinter` | chạy các luật `BP-08` mà gói ngách bật trên `BuiltVideo.plan` (kết quả `analyse` đã có, không phân tích lại); nhận vào `StandardBuildCommand` qua hàm tạo (`timeline_linter`); `timeline_rules(lint)` chọn luật theo khóa `lint.*` (VK-178) |
+| `ZoneProvider` → `PackZoneProvider` | `ZoneProvider` | đọc `lint.safe_zone` (thiếu thì `lint.safe_area`) của gói ngách thành `(x, y, rộng, cao)` điểm ảnh của khung đang dựng, theo hướng khung (`portrait` khi cao hơn rộng); `StandardBuildCommand` gọi sau `scaled_project` rồi chuyển qua `_render_or_remux` tới `make_encoder(zones=...)`; thiếu khóa hoặc thiếu hướng là `VidkitError` có `fix` (VK-182) |
 | `HashedVoiceJoiner` | `VoiceJoiner` | ghép các câu thoại thành `build/timeline_voice.wav`, lưu theo băm tệp, giây, mức |
 | `SplitterCaptionPlanner` | `CaptionPlanner` | tách `text` từng câu thành phụ đề bằng bộ tách của kịch bản |
 | `NumericMomentResolver`, `ClipMomentResolver` | `MomentResolver` | giờ là số hoặc `"end"`; giờ của lớp tính từ đầu clip (độ dời) |

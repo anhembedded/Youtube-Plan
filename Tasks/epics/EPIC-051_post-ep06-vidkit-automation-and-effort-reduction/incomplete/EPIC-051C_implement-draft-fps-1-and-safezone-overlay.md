@@ -1,6 +1,6 @@
 # EPIC-051C — Cài đặt cờ `--draft-fps 1` (`1080p`) và lưới `safezone` trong `tools/vidkit/`
 
-**Status:** 🔵 Ready
+**Status:** 🟡 In progress
 **Task type:** Execution
 **Reasoning demand:** Medium — extending `vidkit` render & inspect pipeline for 1-fps 1080p draft builds and platform UI safe-zone visualization
 **Readiness:** Ready — thiết kế khóa ở v0.3 sau hai vòng rà soát độc lập (`2026-12-16`)
@@ -86,6 +86,11 @@ Triển khai cơ chế dựng nhanh `1080p @ 1 fps` (`--draft-fps 1`) và ảnh/
 | 1, 2 | `python3 tools/vidkit/run_tests.py --full --jobs 4` và `check_docs.py` | Toàn bộ PASS; `0` findings | Not done | Not done |
 
 - **Independent review:** một tác nhân ngữ cảnh mới rà riêng task này, đọc cả contact sheet (D-070, §7 mục 3a), trước khi đóng; `EPIC-051E` rà tổng thể sau cùng.
+
+## Resume
+- **Last verified (2026-12-16):** mã `VK-179` và `VK-182` đã cài; `run_tests.py --full --jobs 4` xanh toàn bộ (unit, module `407` project, integration `139`, regression `70`), architecture `26` OK, `check_docs.py` OK. Đo thật `VP-041_en` ở [DESIGN_BP08_DRAFT1FPS](../../../../tools/vidkit/docs/DESIGN_BP08_DRAFT1FPS.md) §4a (vẽ khung + mã hóa `24,8x`, tổng `12,3x`); contact sheet `tools/vidkit/docs/evidence/EPIC-051C_safe-zone_VP-041_en.png`.
+- **Chưa xong:** rà soát độc lập (tác nhân ngữ cảnh mới, phải đọc contact sheet); sửa theo rà soát; chuyển task sang `completed/`; cập nhật README epic, TRACKING, `Tasks/README.md`.
+- **Next action:** mở tác nhân rà soát độc lập, ghi nhật ký vào Notes, sửa điểm chặn, chạy lại test liên quan, đóng task.
 
 ## Notes (written when done)
 Not done.

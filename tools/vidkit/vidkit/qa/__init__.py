@@ -1,5 +1,6 @@
 """qa: lint rules and file checks (SAD section 4); every channel rule is switchable (D-076)."""
 from .contracts.checks import DeliveryChecker, FactsChecker, Linter, LintRule, MediaProbe, SubtitleExtractor
+from .contracts.safe_strips import SafeStrips
 from .contracts.motion_analyzer import MotionAnalyzer
 from .contracts.timeline_rules import TimelineRule, TimelineRules
 from .contracts.review import FrameGrabber, MediaMeter, SheetMaker, VideoChecks
@@ -29,6 +30,7 @@ from .impl.meter_video_checks import MeterVideoChecks
 from .impl.pillow_storyboard_sheet import PillowStoryboardSheet
 from .impl.probe_facts_checker import ProbeFactsChecker
 from .impl.rule_linter import RuleLinter
+from .impl.reference_safe_strips import ReferenceSafeStrips
 from .impl.safe_area_rule import SafeAreaRule
 from .impl.source_line_rule import SourceLineRule
 from .impl.split_attention_rule import SplitAttentionRule
@@ -44,5 +46,5 @@ from .models.review import CheckRow, Levels, ReviewProfile, Sheets, SubtitleLine
 from .models.timeline_item import Item
 
 __all__ = ["DeliveryChecker", "DeliveryChecks", "SubtitleExtractor", "AiDisclosureRule", "AspectRatioRule", "CheckFailed", "CheckRow", "FactsChecker", "Finding", "FootageFitRule", "FrameGrabber", "GridSheetMaker", "Levels", "LintFailed", "LintRule", "Linter", "MapContentRule", "MediaMeter", "MediaProbe", "MeterVideoChecks", "PillowStoryboardSheet", "ReviewProfile", "SheetMaker", "Sheets", "StoryboardSheet", "SubtitleLine", "VideoChecks", "ProbeFactsChecker", "QaError", "RuleLinter",
-           "BandingRule", "ContrastRule", "DefaultMotionAnalyzer", "GlyphRule", "Item", "LookDriftRule", "MaskSubjectRule", "MotionAnalyzer", "SafeAreaRule", "SourceLineRule", "SplitAttentionRule", "StillnessRule", "SubjectRule", "TextOverlapRule", "TrackLostRule", "TransitionFloorRule", "UnknownLayerRule", "ink_rects", "items",
+           "BandingRule", "ContrastRule", "DefaultMotionAnalyzer", "GlyphRule", "Item", "LookDriftRule", "MaskSubjectRule", "MotionAnalyzer", "ReferenceSafeStrips", "SafeAreaRule", "SafeStrips", "SourceLineRule", "SplitAttentionRule", "StillnessRule", "SubjectRule", "TextOverlapRule", "TrackLostRule", "TransitionFloorRule", "UnknownLayerRule", "ink_rects", "items",
            "BedRangeRule", "BedShot", "CameraMixRule", "DoubleCropRule", "JoinMixRule", "JoinUse", "OriginDwellRule", "OverlayMotionRule", "OverlayShot", "PictureShot", "RuleSetTimelineRules", "TimelineRule", "TimelineRules", "TimelineView"]
