@@ -47,6 +47,15 @@ class TestDraftProfile(unittest.TestCase):
         got = parser.parse_args(["--draft-fps", "1", "--safe-zone"])
         self.assertEqual((got.draft_fps, got.safe_zone), (1, True))
 
+    def test_vk179_a_draft_rate_does_not_fail_the_review_on_rows_that_need_every_frame(self):
+        """VK-179: at a draft rate black/frozen/flash rows (VI-1..3) are reported, not failed; any other FLAG still fails."""
+        from types import SimpleNamespace as NS
+        from vidkit.project.impl.video_make_cli import _review_exit
+        rows = (NS(id="VI-1", verdict="FLAG"), NS(id="VI-2", verdict="FLAG"))
+        self.assertEqual(_review_exit(NS(rows=rows, exit_code=1), NS(draft_fps=1), None), 0)
+        self.assertEqual(_review_exit(NS(rows=rows + (NS(id="AU-1", verdict="FLAG"),), exit_code=1), NS(draft_fps=1), None), 1)
+        self.assertEqual(_review_exit(NS(rows=rows, exit_code=1), NS(draft_fps=None), None), 1)
+
 
 @dataclass(frozen=True)
 class _Project:

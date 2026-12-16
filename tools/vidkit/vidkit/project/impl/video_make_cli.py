@@ -133,13 +133,31 @@ def _review_and_record(project, repo: Path, options: MakeOptions, pack, watch: M
     res = rev.review(review_opts)
     if not profile.delivers:
         rep.info(f"{suffix[1:]} build: build-manifest.json not written, so video-next knows the final build is still pending")
-        return res.exit_code
+        return _review_exit(res, options, rep)
     man = manifest or JsonBuildManifest(repo, SystemClock())
     sampler_name = type(make_sampler(options.accel, quality=options.quality)).__name__
     path = man.write(project, video, res.facts, res.levels, res.rows, sampler=sampler_name, delivery=plan, srt=srt)
     rep.info(f"wrote {path}")
     rep.record_output("manifest", path)
     return res.exit_code
+
+
+DRAFT_FPS_VOID_ROWS = ("VI-1", "VI-2", "VI-3")      # black, frozen and flash checks read every frame as lasting 1/fps s: meaningless at a draft rate (VK-179)
+
+
+def _review_exit(res, options: MakeOptions, reporter) -> int:
+    """The exit code of a review; on a `--draft-fps` draft the rows that cannot be valid at that rate are reported but do not fail the run (VK-179).
+
+    >>> from types import SimpleNamespace as NS
+    >>> _review_exit(NS(rows=(NS(id="VI-1", verdict="FLAG"),), exit_code=1), NS(draft_fps=1), None)
+    0
+    """
+    if options.draft_fps is None:
+        return res.exit_code
+    voided = [r.id for r in res.rows if r.verdict == "FLAG" and r.id in DRAFT_FPS_VOID_ROWS]
+    if voided and reporter is not None:
+        reporter.info(f"draft-fps {options.draft_fps}: {', '.join(voided)} are not valid at this rate and do not fail the run; review them on a full-rate build")
+    return 1 if any(r.verdict == "FLAG" and r.id not in DRAFT_FPS_VOID_ROWS for r in res.rows) else 0
 
 
 class StandardMakeCommand(MakeCommand):
@@ -224,7 +242,7 @@ class StandardMakeCommand(MakeCommand):
             self._reporter.info(f"wrote {path} in {watch.seconds() - t5:.2f} s")
             self._reporter.record_output("manifest", path)
         self._reporter.info(f"video-make total: {watch.seconds() - t_start:.2f} s")
-        return res.exit_code
+        return _review_exit(res, options, self._reporter)
 
     def run(self, options: MakeOptions) -> int:
         """Run the 5-step video-make pipeline."""

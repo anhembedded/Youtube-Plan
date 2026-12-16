@@ -9,7 +9,7 @@
 **Size:** S — one independent verification pass
 **Epic:** [EPIC-051](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-051B](../completed/EPIC-051B_implement-vidkit-bp08-lint-rules.md), [EPIC-051C](EPIC-051C_implement-draft-fps-1-and-safezone-overlay.md), [EPIC-051D](../completed/EPIC-051D_streamline-handoff-prepublish-and-video-close.md)
+**Depends on:** [EPIC-051B](../completed/EPIC-051B_implement-vidkit-bp08-lint-rules.md), [EPIC-051C](../completed/EPIC-051C_implement-draft-fps-1-and-safezone-overlay.md), [EPIC-051D](../completed/EPIC-051D_streamline-handoff-prepublish-and-video-close.md)
 
 ---
 

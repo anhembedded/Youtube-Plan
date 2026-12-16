@@ -1,7 +1,7 @@
 # EPIC-051 — Tracking
 
 - **Epic:** [README.md](README.md)
-- **Status:** 🟡 In progress (`3/5`; `A`, `B`, `D` xong)
+- **Status:** 🟡 In progress (`4/5`; `A`, `B`, `C`, `D` xong)
 - **Target completion:** None — no fixed calendar deadline (Clarify §5.1)
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -23,7 +23,7 @@ gantt
     EPIC-051A Design vidkit BP-08 & 1fps  :done,    tA, 2026-12-16, 2d
     EPIC-051D Prepublish & workflow close :done,    tD, 2026-12-16, 1d
     EPIC-051B Implement BP-08 lint rules  :done,    tB, after tA, 2d
-    EPIC-051C Implement draft-fps & grid  :         tC, after tA, 2d
+    EPIC-051C Implement draft-fps & grid  :done,    tC, after tA, 2d
     EPIC-051E Independent code review     :         tE, after tB, 1d
     Epic exit milestone                   :milestone, m1, after tE, 0d
 ```
@@ -37,7 +37,7 @@ gantt
 | `EPIC-051A` | [Design vidkit `BP-08` lint, `--draft-fps 1` & `safezone`](completed/EPIC-051A_design-vidkit-bp08-draftfps-safezone.md) | `main` | 🟡 | ✅ Done | 2026-12-16 |
 | `EPIC-051D` | [Prepublish `PP-18` & 1-step close workflow](completed/EPIC-051D_streamline-handoff-prepublish-and-video-close.md) | `main` | 🟢 | ✅ Done | 2026-12-16 |
 | `EPIC-051B` | [Implement `BP-08` lint rules in `tools/vidkit`](completed/EPIC-051B_implement-vidkit-bp08-lint-rules.md) | `main` | 🟡 | ✅ Done | 2026-12-16 |
-| `EPIC-051C` | [Implement `--draft-fps 1` and `safezone` overlay](incomplete/EPIC-051C_implement-draft-fps-1-and-safezone-overlay.md) | `main` | 🟡 | 🔵 Planned (`Ready`) | — |
+| `EPIC-051C` | [Implement `--draft-fps 1` and `safezone` overlay](completed/EPIC-051C_implement-draft-fps-1-and-safezone-overlay.md) | `main` | 🟡 | 🔵 Planned (`Ready`) | — |
 | `EPIC-051E` | [Independent review of code & workflows](incomplete/EPIC-051E_independent-review-vidkit-and-handoff.md) | `main` | 🟢 | 🔵 Planned (`Draft`) | — |
 
 ---

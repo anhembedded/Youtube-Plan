@@ -153,9 +153,9 @@ Vì mặc định `warning`, những điểm này **không** chặn dựng lại
 | Vẽ khung + mã hóa | `179,83 s` (`1764` khung) | `7,26 s` (`59` khung; lần đầu `7,34 s`) | `24,8x` (mục tiêu `>= 10x` đạt) |
 | Dựng cảnh | `4,60 s` | `4,26 s` | không đổi (sàn cố định; lần đầu nguội `14,32 s`) |
 | Trộn âm | `3,24 s` | `3,31 s` | không đổi |
-| Tổng `video-build` | `188,13 s` | `15,27 s` | `12,3x` |
+| Tổng `video-build` | `188,13 s` | `15,27 s` (lần lặp, cột này lấy từ lần chạy `--safe-zone` có cache nóng; lần chạy đầu nguội `25,14 s`) | `12,3x` nóng; `7,5x` nguội |
 
-Kết quả khác: lint chạy ở `1 fps` không thêm cảnh báo hay lỗi (`0` cả hai bản); `DL-1`, `DL-2`, `DL-3` `PASS` và tệp ra "khớp thành phần" (`FACT-FPS` đọc `1,0`); độ dài `59,0 s` so với `58,8 s` (lệch `0,2 s <= 0,5 s`); phụ đề giữ `24/24` cue; không có cảnh nào báo không dựng được ở `1 fps`. Chỉ tính **tổng** thì tỉ lệ là `12x`, vì các pha cố định (dựng cảnh, trộn âm, probe) chiếm `~7,6 s` trong `15,3 s`.
+Kết quả khác: lint chạy ở `1 fps` không thêm cảnh báo hay lỗi (`0` cả hai bản); `DL-1`, `DL-2`, `DL-3` `PASS` và tệp ra "khớp thành phần" (`FACT-FPS` đọc `1,0`); độ dài `59,0 s` so với `58,8 s` (lệch `0,2 s <= 0,5 s`); phụ đề giữ `24/24` cue; không có cảnh nào báo không dựng được ở `1 fps`. Giới hạn thấy khi rà soát: `video-review` ở `1 fps` báo `VI-1` (9 khoảng đen), `VI-2`, `VI-3`, `MO-8` sai vì mỗi khung kéo dài `1 s`; `video-make` nay bỏ `VI-1..3` khỏi mã thoát khi có `--draft-fps` (`_review_exit`). Chỉ tính **tổng** thì tỉ lệ là `12x`, vì các pha cố định (dựng cảnh, trộn âm, probe) chiếm `~7,6 s` trong `15,3 s`.
 
 ## 5. Thiết kế lớp vùng an toàn `--safe-zone` (`VK-182`)
 | Phương án | Đánh giá |

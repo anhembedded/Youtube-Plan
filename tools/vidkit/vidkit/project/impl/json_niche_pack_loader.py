@@ -25,9 +25,13 @@ def _zone_ok(zone: dict) -> bool:
     (True, True, False, False)
     """
     sides = {"top", "bottom", "left", "right"}
+
+    def strips(v) -> bool:
+        return isinstance(v, dict) and set(v) <= sides and all(isinstance(n, (int, float)) and not isinstance(n, bool) and n >= 0 for n in v.values())
+
     if zone and set(zone) <= {"portrait", "landscape"}:
-        return all(isinstance(v, dict) and set(v) <= sides and all(n >= 0 for n in v.values()) for v in zone.values())
-    return set(zone) <= sides and all(isinstance(n, (int, float)) and n >= 0 for n in zone.values())
+        return all(strips(v) for v in zone.values())
+    return strips(zone)
 
 
 def _valid(value, hint) -> bool:
