@@ -1,0 +1,61 @@
+# Tầng 0D — Quy chuẩn Giọng đọc, Diễn xuất Audio Tags & Phong cách Nghe–Nhìn (`AMN-16`)
+
+- **Mã ngách:** `AMN-16` (`World Tales Retold in Vietnamese`)
+- **Ngày ban hành:** 2026-12-16 ([D-212](../../../Decisions/D-212_voice-split-per-line-for-all-niches.md), [D-228](../../../Decisions/D-228_amn16-production-standard.md), [D-237](../../../Decisions/D-237_amn16-narrator-meme-voice-acting-and-sync-validation.md))
+- **Tài liệu chi tiết:** [`../Channel/Voice-Acting-and-Sound-Direction.md`](../Channel/Voice-Acting-and-Sound-Direction.md) · [`../Workflow/Production-Standard.md`](../Workflow/Production-Standard.md)
+
+---
+
+## 1. Triết lý Diễn xuất Giọng đọc (*Voice Acting = Storytelling*)
+
+Giọng đọc của `AMN-16` là **một phần của nghệ thuật kể chuyện**, không phải máy đọc chữ (`TTS reading`):
+
+1. **Năm yếu tố bắt buộc cho từng đoạn / cụm beat trong `05b_VOICE_PRODUCTION.md`:**
+   - **Ý đồ diễn xuất (`Acting Intent`):** Muốn người nghe cảm nhận hoặc chú ý điều gì ở cụm này (gài bẫy, cà khịa nhẹ, bật mí, lắng sâu)?
+   - **Trạng thái cảm xúc (`Emotional State`):** Hóm hỉnh, tò mò, hồi hộp, thản nhiên (*deadpan*), hay điềm tĩnh/trầm trọng?
+   - **Thái độ người kể (`Narrator Attitude`):** Đồng cảm, châm biếm thân thiện, ngạc nhiên giả bộ, hay khách quan?
+   - **Ngữ điệu, nhịp đọc & khoảng ngắt (`Cadence & Pauses`):** Câu nào đọc liền mạch như trò chuyện, từ nào nhấn nhả deadpan, chỗ nào để timeline chèn khoảng thở (`video-retime`)?
+   - **Điểm chuyển cảm xúc (`Emotional Transition`):** Mốc ranh giới chuyển từ hài sang hồi hộp/nghiêm túc (và tuyệt đối tuân thủ `[NO-HUMOR ZONE]`).
+2. **Cấm tách rời đạo diễn với đầu vào máy:** Không được chỉ viết mô tả diễn xuất đẹp trong bảng ghi chú mà bỏ quên việc chuyển ý đồ đó thành **chỉ dẫn thực thi được cho engine** (Audio Tags tương thích, dấu câu nhịp thở, cài đặt `stability`/`similarity_boost` và khoảng lặng timeline).
+
+---
+
+## 2. Hai Profile Song song (`CLEAN` + `EXPRESSIVE_TAGGED`) & Đồng bộ `D-212`
+
+Mỗi video `AMN-16` xuất giọng theo chuẩn một file mỗi câu [`D-212`](../../../Decisions/D-212_voice-split-per-line-for-all-niches.md) (`T001..Tnn`) và duy trì đồng thời **hai profile trên cùng danh sách mã ID & tên tệp** trong `05b_VOICE_PRODUCTION.md`:
+
+| Thành phần trong `05b` | Vai trò | Quy tắc kỹ thuật |
+| :--- | :--- | :--- |
+| **`§3b` & `§4` — `CLEAN`** | Lời đọc thuần túy làm chuẩn gốc, phụ đề và fallback nếu model/engine không dùng tag. | **`0` thẻ `[...]`**, `0` `<break>` SSML, `0` mã nguồn `[F/E/H/U]`. Giữ bảng chữ sạch 100% theo `strip_voice_tags.py --allow=""`. |
+| **`§4b` — `EXPRESSIVE_TAGGED`** | Payload có Audio Tags diễn xuất gửi trực tiếp vào model hỗ trợ tag (như `Eleven v4`). | Bảng TSV `ID \t payload`. Sau khi bóc toàn bộ `[tag]`, nội dung chữ **phải khớp 100%** với `§3b`/`§4` và đồng bộ nghĩa với `05_SCRIPT.md` (kiểm bằng `check_voice_sync.py`). |
+
+### Quy định sử dụng Audio Tags
+- **Không đóng khung cố định, đối chiếu theo model:** Các tag như `[mischievously]`, `[sarcastic]`, `[curious]`, `[confused]`, `[chuckles]`, `[surprised]`, `[thoughtful]`, `[dryly]`, `[measured]`, `[sober]`, `[warmly]`, `[conversational]`, `[confident]`, `[excited]`, `[sad]` là tập đã thử nghiệm trên `Eleven v4`; với model/engine khác, **bắt buộc đối chiếu tài liệu model và thử âm thanh thật** trước khi đưa vào dùng.
+- **Loại bỏ tuyệt đối `BANNED_TAGS`:** Theo [`strip_voice_tags.py`](../../../../.github/scripts/strip_voice_tags.py), các thẻ làm kịch hóa giả tạo hoặc hụt hơi (`inhales deeply`, `sighs`, `annoyed`, `serious`, `firmly`, `quietly`, `whisper`, `whispers`, `whispering`, `softly`, `hushed`) **bị cấm hoàn toàn**; thay bằng thẻ tự nhiên tiết chế (`[whispers]`/`[quietly]`/`[serious]`/`[firmly]` → `[measured]` hoặc `[sober]`; `[sighs]` → `[dryly]`; `[annoyed]` → `[conversational]`).
+- **Không gắn tag máy móc:** Chỉ gắn Audio Tag ở nơi thật sự cần chuyển sắc thái diễn xuất (tỷ lệ tham khảo trên bản dài thực tế ~25–45% số câu; `check_voice_sync.py --max-tag-ratio 0.85` cảnh báo nếu gắn tràn lan).
+- **Khóa cấu hình giọng của Owner:** Khi Owner đã duyệt `Voice ID`, `model`, `stability`, `similarity_boost` hoặc `K1`/`K2`, **nghiêm cấm** AI tự ý đổi giọng hoặc thông số trong lúc chạy các câu còn lại.
+
+---
+
+## 3. Cổng Chất lượng Giọng đọc (`Voice Quality Gate` — trước khi gen hàng loạt)
+
+Trước khi Owner phê duyệt tạo toàn bộ bộ câu thoại (và trước Tầng 8), bắt buộc chạy mẫu **Scratch A/B** trên các cảnh đại diện (mở đầu, cảnh hài/meme, cảnh chuyển nghiêm, cảnh tên riêng khó) và xác minh đủ `8` điểm sau trên **audio thực tế** (kèm kiểm Scribe STT nếu dùng Audio Tags):
+
+1. Người kể có rõ cá tính và chính kiến của một người bạn kể chuyện không?
+2. Tiếng cười có nảy ra từ tình huống truyện hay đang nhồi tiếng lóng?
+3. Các meme sử dụng có còn hợp văn hóa và thời điểm sản xuất không (đối chiếu `MF-nn`)?
+4. Giọng đọc thật có truyền tải đúng ý đồ diễn xuất của từng cụm beat không?
+5. Nhịp *punchline*, ngắt chữ và độ trễ có vừa tai, không vấp/không nuốt chữ không?
+6. TTS có đọc nhầm tên Audio Tag thành chữ tiếng Anh (hoặc tạo tiếng cười/thở giả) không?
+7. Chuyển đổi từ hài sang nghiêm (`[NO-HUMOR ZONE]`) có tự nhiên, mượt mà không?
+8. `05_SCRIPT.md`, `CLEAN` (`§3b`/`§4`) và `EXPRESSIVE_TAGGED` (`§4b`) có khớp `100%` ID, lời và tên file (`check_voice_sync.py` pass) không?
+
+> **Ranh giới bắt buộc:** Kiểm tra văn bản & STT chỉ chứng minh phần kỹ thuật sạch lỗi; **nghe thử bằng audio thực tế và xác nhận của Owner là bước không thể thay thế**.
+
+---
+
+## 4. Tóm tắt Thị giác, Phụ đề & Nhạc nền (`Production-Standard`)
+
+- **Hình ảnh:** Tờ ghép `2×4 = 8` cảnh sơn dầu tài liệu trầm cho người lớn (`D-226`, `D-228`), không dấu hiệu thiếu nhi, chú thích `"Minh họa do AI vẽ"` với cảnh tái hiện AI và khai `Altered content = Yes`.
+- **Chuyển động & khoảng lặng:** Zoom chậm một chiều, `30 fps`, không lạm dụng chuyển cảnh gây chóng mặt; khoảng lặng từng nhịp đặt ở `timeline.json` (`D-212`), không nướng khoảng lặng dài vào file WAV.
+- **Phụ đề & Màn cuối:** Theo [`Style-Menu.md`](../Workflow/Style-Menu.md) (`P1` chữ trơn cho `K1` hoặc `P2` phân màu không hộp nền đen cho `K2`); màn cuối ghi công & nguồn thật theo [`Production-Standard §8`](../Workflow/Production-Standard.md#8-ghi-công-và-nguồn-ở-màn-cuối-mọi-video-amn-16).

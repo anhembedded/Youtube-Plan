@@ -1,6 +1,6 @@
 # Handover Ngách `AMN-16` — *World Tales Retold (Tiếng Việt)*
 
-- **Ngày cập nhật:** 2026-12-16 (18:05 ICT)
+- **Ngày cập nhật:** 2026-12-16 (19:50 ICT — đã nâng cấp chuẩn cấp Ngách [D-237](../../Decisions/D-237_amn16-narrator-meme-voice-acting-and-sync-validation.md): [`rules/00..03`](rules/00_PROJECT_CONSTITUTION.md), [`Channel/`](Channel/README.md) & `check_voice_sync.py`)
 - **Branch làm việc:** `main` (commit & push thẳng lên `origin/main` theo yêu cầu Owner khi chuyển sang PC; chưa tách worktree riêng cho `AMN-16` — nếu bước sang dựng hàng loạt nhiều tệp/bản cắt song song, tách worktree theo [D-173](../../Decisions/D-173_per-niche-git-worktree-production.md))
 - **Hai đầu việc đang mở:**
   1. **Ali Baba (`long/vi` · ngoài phạm vi `EPIC-049`):** [`05_SCRIPT.md`](Videos/ali-baba-forty-thieves-2026/long/vi/05_SCRIPT.md) (`Rev 2.2 · 🟡 Draft`) & [`05b_VOICE_PRODUCTION.md`](Videos/ali-baba-forty-thieves-2026/long/vi/05b_VOICE_PRODUCTION.md) (`Rev 2.3 · 🟡 Draft`)
@@ -62,9 +62,11 @@ git pull --ff-only origin main
 - **Kiểm định trước mọi lần commit:**
   ```powershell
   python .github/scripts/strip_voice_tags.py Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/long/vi/05b_VOICE_PRODUCTION.md --markdown --check --allow=""
+  python .github/scripts/check_voice_sync.py Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/long/vi/05b_VOICE_PRODUCTION.md --script Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/long/vi/05_SCRIPT.md --require-expressive --clean-sec4 --max-tag-ratio 0.85
   python .github/scripts/status_page.py
   python .github/scripts/check_docs.py
   ```
+- **Ghi chú quy chuẩn mới cấp Ngách (`D-237`):** Đã lập đủ [`rules/00..03`](rules/00_PROJECT_CONSTITUTION.md), [`Channel/README.md`](Channel/README.md), [`Voice-Acting-and-Sound-Direction.md`](Channel/Voice-Acting-and-Sound-Direction.md) và [`Workflow/templates/Meme-Cultural-Research-Log.md`](Workflow/templates/Meme-Cultural-Research-Log.md). Riêng `ali-baba` hiện đã chạy song song `CLEAN` + `EXPRESSIVE_TAGGED` & kiểm `127` WAV; trước khi chấm `🟢 Pass (QG-5)` cho video tương lai hoặc `ali-baba`, bổ sung nhật ký meme (`MF-nn`) theo mẫu mới và hoàn thiện `02_SOURCE_DOSSIER.md`.
 - **Ràng buộc Git:** Kiểm tra `git status` trước khi `add`; giữ dung lượng từng tệp `< 50 MiB` (`D-028`), không commit `build/` hay `.env`.
 
 **Prompt tiếp nối cho AI trên PC:**

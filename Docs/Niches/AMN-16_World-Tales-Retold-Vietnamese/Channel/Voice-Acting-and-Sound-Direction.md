@@ -1,0 +1,63 @@
+# Quy chuẩn Diễn xuất Giọng đọc, Audio Tags & Cổng Giọng đọc (`CH-6`, `CH-7`, `AMN-16`)
+
+- **Hồ sơ cha:** [`Channel/README.md`](README.md) · **Luật gốc:** [`../rules/03_STYLE_GUIDE.md`](../rules/03_STYLE_GUIDE.md)
+
+---
+
+## 1. Giọng đọc là Diễn xuất (5 Yếu tố cho Từng Cụm Beat)
+
+Mọi cụm beat trong `05b_VOICE_PRODUCTION.md` **bắt buộc** khai báo đủ 5 chiều chỉ đạo diễn xuất (không viết chung chung kiểu *"đọc vui vẻ"*) và chuyển trực tiếp thành đầu vào cho TTS (`Audio Tags` hoặc dấu câu + cấu hình giọng + khoảng lặng):
+
+1. **Ý đồ diễn xuất:** Đoạn này dùng để gài bẫy tò mò, tung cú *punchline* công sở, tạo cao trào hay hạ tông lắng?
+2. **Trạng thái cảm xúc:** Tò mò, hóm hỉnh, mỉa mai nhẹ, hồi hộp, hay trầm tĩnh?
+3. **Thái độ người kể:** Nháy mắt cùng người xem, *deadpan* tỉnh bơ, đồng cảm với nhân vật, hay nghiêm túc?
+4. **Ngữ điệu, nhịp & ngắt nghỉ:** Câu dẫn nhịp nhanh gọn như trò chuyện; trước punchline ngắt một nhịp nhỏ; tên riêng phát âm chậm rõ; khoảng lặng `>= 0,5 s` đưa ra ngoài vào `timeline.json` (`video-retime`).
+5. **Điểm chuyển cảm xúc:** Chỉ rõ `T-ID` kết thúc đoạn hài và `T-ID` bắt đầu vùng nghiêm (`[NO-HUMOR ZONE]`) để giữ chuyển tông mượt, tự nhiên.
+
+---
+
+## 2. Hai Profile Song song: `CLEAN` & `EXPRESSIVE_TAGGED` (`D-212`)
+
+Trong mọi hồ sơ `05b_VOICE_PRODUCTION.md` mới của `AMN-16`:
+- **`§3b` (`CLEAN` bảng tra cứu) & `§4` (`CLEAN` khối chữ từng câu):** Lưu văn bản thuần túy `0` thẻ `[...]`, `0` `<break>` SSML. Dùng cho đối chiếu chữ, tạo phụ đề `.srt`, và dự phòng cho giọng local (`G1`) hoặc model không hỗ trợ Audio Tags.
+- **`§4b` (`EXPRESSIVE_TAGGED` bảng TSV):** Lưu payload gửi trực tiếp model hỗ trợ tag (`eleven_v4` hoặc model tương thích).
+- **Quy tắc đồng bộ tuyệt đối:**
+  - `§3b`, `§4` và `§4b` phải giữ **cùng bộ `T001..Tnn`**, **cùng thứ tự**, **cùng đường dẫn file audio (`voice/...`)** và **khớp nghĩa với `05_SCRIPT.md`**.
+  - Khi bóc toàn bộ `[tag]` khỏi `§4b`, văn bản còn lại phải khớp `100%` với `§3b` và `§4`.
+  - Xác minh kỹ thuật bằng:
+    ```powershell
+    python .github/scripts/strip_voice_tags.py <path/to/05b_VOICE_PRODUCTION.md> --markdown --check --allow=""
+    python .github/scripts/check_voice_sync.py <path/to/05b_VOICE_PRODUCTION.md> --script <path/to/05_SCRIPT.md> --require-expressive --clean-sec4 --max-tag-ratio 0.85
+    ```
+
+---
+
+## 3. Chiến lược Audio Tags theo Model & Khóa Giọng của Owner
+
+1. **Đối chiếu khả năng model (không dùng danh sách đóng khung):**
+   - Trước khi đưa một tag mới vào sản xuất, kiểm tra xem `model_id` hiện hành có hiểu tag đó là *delivery inflection* hay đọc thành tiếng Anh.
+   - Trên **`eleven_v4` (`language_code="vi"`)** với `Trọng Nhân` (`suTVCcP9E3x5q1uX2iMu`) và `Tung Anh` (`cKxI7IOUsPeiDfNgV1cE`), tập 15 thẻ sau đã qua kiểm tra thực tế với Scribe STT (`scribe_v2`, `0` lỗi đọc thành chữ): `[chuckles]`, `[confident]`, `[confused]`, `[conversational]`, `[curious]`, `[dryly]`, `[excited]`, `[measured]`, `[mischievously]`, `[sad]`, `[sarcastic]`, `[sober]`, `[surprised]`, `[thoughtful]`, `[warmly]`.
+2. **Thẻ bị cấm (`BANNED_TAGS`) & Phương án thay thế tự nhiên:**
+   - Giữ danh sách cấm của [`strip_voice_tags.py`](../../../../.github/scripts/strip_voice_tags.py) (`inhales deeply`, `sighs`, `annoyed`, `serious`, `firmly`, `quietly`, `whisper`, `whispers`, `whispering`, `softly`, `hushed`) để **chống diễn xuất quá trớn, phô trương hoặc hụt hơi không giống người thật**.
+   - Ánh xạ thay thế chuẩn của `AMN-16`: `[whispers]` / `[quietly]` / `[softly]` / `[hushed]` → `[measured]` hoặc `[sober]`; `[serious]` / `[firmly]` → `[sober]` hoặc `[measured]`; `[sighs]` → `[dryly]` hoặc `[thoughtful]`; `[annoyed]` → `[conversational]`.
+3. **Chống gắn tag máy móc:** Chỉ đặt tag ở câu có bước ngoặt sắc thái hoặc lời bình cần độ nhấn; **tuyệt đối không gắn tag cho mọi câu**. Sử dụng `previous_text`/`next_text` (Request Stitching) trong cùng cảnh để mạch đọc trơn tru.
+4. **Khóa cấu hình Owner duyệt:** Không tự ý đổi `Voice ID`, `model`, `stability`, `similarity_boost` hay chuyển đổi giữa `K1` và `K2` khi Owner chưa yêu cầu hoặc chưa xác nhận lại.
+
+---
+
+## 4. Cổng Chất lượng Giọng đọc (`Voice Quality Gate` — Nghe kiểm thực tế)
+
+Chạy kiểm thử **Scratch A/B** trên các cảnh đại diện trước khi xin phép gen hàng loạt toàn bộ tập:
+
+| # | Tiêu chí kiểm tra | Cách kiểm |
+| :---: | :--- | :--- |
+| 1 | Người kể có cá tính, quan điểm và sự hóm hỉnh tự nhiên không? | Nghe ghép cụm cảnh `1×` (Owner) |
+| 2 | Tiếng cười có đến từ tình huống truyện chứ không phải nhồi slang? | Đối chiếu ngữ cảnh `05_SCRIPT.md` + nghe `1×` |
+| 3 | Các meme dùng có phù hợp văn hóa & thời điểm sản xuất không? | So với bảng `MF-nn` (`Meme-Cultural-Research-Log`) |
+| 4 | Giọng đọc thật có truyền tải đúng ý đồ diễn xuất từng beat? | Nghe đối chiếu `5` yếu tố diễn xuất ở `05b` |
+| 5 | Nhịp *punchline*, khoảng nghỉ, nối câu có tự nhiên không? | Nghe file MP3 nối cụm cảnh (`0,35 s` đệm) |
+| 6 | TTS có đọc nhầm Audio Tag thành lời thoại hoặc phát âm sai tên riêng không? | Scribe STT (`scribe_v2`) + nghe kiểm từ điển phát âm |
+| 7 | Chuyển đổi giữa hài hước, hồi hộp và `[NO-HUMOR ZONE]` có mượt không? | Nghe cụm chuyển cảnh (ví dụ `T075 -> T078`) |
+| 8 | Script, `CLEAN` và `EXPRESSIVE_TAGGED` có đồng bộ `100%`? | `check_voice_sync.py` + `strip_voice_tags.py` exit `0` |
+
+> **Phân công rõ:** Máy chỉ xác nhận được tiêu chí `(6)` (sàng STT) và `(8)`; tiêu chí `(1)–(5)` và `(7)` **bắt buộc do Owner nghe audio thật để nghiệm thu**.

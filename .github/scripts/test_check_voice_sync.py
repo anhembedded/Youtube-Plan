@@ -1,0 +1,100 @@
+#!/usr/bin/env python3
+"""Unit tests for .github/scripts/check_voice_sync.py."""
+
+import os
+import sys
+import unittest
+
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+if SCRIPT_DIR not in sys.path:
+    sys.path.insert(0, SCRIPT_DIR)
+
+from check_voice_sync import validate_voice_sync  # noqa: E402
+
+SAMPLE_SCRIPT = """# 05
+## 2. Kịch bản
+### Cảnh 01
+- **Lời dẫn (Narration):**
+  > Câu một mở đầu. `[E-01]`
+  > Câu hai có nhận xét.
+"""
+
+VALID_DUAL_05B = """# 05b
+## 3b. Danh mục Một tệp mỗi câu
+| Mã | Cảnh | Vai | Lời | Tệp | Cue |
+| :---: | :---: | :---: | :--- | :--- | :--- |
+| `T01` | `SC-01` | Narrator | Câu một mở đầu. | `voice/T01_narrator_sc01.wav` | Mở |
+| `T02` | `SC-01` | Narrator | Câu hai có nhận xét. | `voice/T02_narrator_sc01.wav` | Hài |
+
+## 4. Khối TTS Sạch
+**`T01`** (`SC-01`) -> `voice/T01_narrator_sc01.wav`
+```text
+Câu một mở đầu.
+```
+
+**`T02`** (`SC-01`) -> `voice/T02_narrator_sc01.wav`
+```text
+Câu hai có nhận xét.
+```
+
+## 4b. Bản gắn Audio Tags
+```tsv
+id\ttext
+T01\tCâu một mở đầu.
+T02\t[dryly] Câu hai có nhận xét.
+```
+"""
+
+
+class TestVoiceSync(unittest.TestCase):
+    def test_valid_dual_profile_with_script(self):
+        errs, stats = validate_voice_sync(
+            VALID_DUAL_05B,
+            allow=["dryly", "sarcastic"],
+            require_expressive=True,
+            clean_sec4=True,
+            max_tag_ratio=0.85,
+            script_text=SAMPLE_SCRIPT,
+        )
+        self.assertEqual(errs, [])
+        self.assertEqual(stats["mode"], "DUAL_PROFILE")
+        self.assertEqual(stats["tagged_lines"], 1)
+
+    def test_catches_banned_tag_in_4b(self):
+        bad = VALID_DUAL_05B.replace("[dryly]", "[whispers]")
+        errs, _ = validate_voice_sync(bad, allow=["dryly", "whispers"], require_expressive=True)
+        self.assertTrue(any("banned tag" in e for e in errs), errs)
+
+    def test_catches_unapproved_tag_outside_allowlist(self):
+        bad = VALID_DUAL_05B.replace("[dryly]", "[laughing_out_loud]")
+        errs, _ = validate_voice_sync(bad, allow=["dryly", "sarcastic"], require_expressive=True)
+        self.assertTrue(any("outside allowlist" in e for e in errs), errs)
+
+    def test_catches_wording_drift_between_clean_and_4b(self):
+        bad = VALID_DUAL_05B.replace("[dryly] Câu hai có nhận xét.", "[dryly] Câu hai đã sửa lời.")
+        errs, _ = validate_voice_sync(bad, allow=["dryly"], require_expressive=True)
+        self.assertTrue(any("stripped payload text differs" in e for e in errs), errs)
+
+    def test_catches_filename_mismatch(self):
+        bad = VALID_DUAL_05B.replace("-> `voice/T02_narrator_sc01.wav`", "-> `voice/T02_other.wav`")
+        errs, _ = validate_voice_sync(bad, require_expressive=True)
+        self.assertTrue(any("filename mismatch" in e for e in errs), errs)
+
+    def test_catches_missing_id_in_4b(self):
+        bad = VALID_DUAL_05B.replace("T02\t[dryly] Câu hai có nhận xét.\n", "")
+        errs, _ = validate_voice_sync(bad, require_expressive=True)
+        self.assertTrue(any("mismatch" in e for e in errs), errs)
+
+    def test_catches_over_tagging(self):
+        bad = VALID_DUAL_05B.replace("T01\tCâu một mở đầu.", "T01\t[dryly] Câu một mở đầu.")
+        errs, _ = validate_voice_sync(bad, allow=["dryly"], require_expressive=True, max_tag_ratio=0.85)
+        self.assertTrue(any("Over-tagging" in e for e in errs), errs)
+
+    def test_catches_script_wording_drift(self):
+        bad_script = SAMPLE_SCRIPT.replace("Câu hai có nhận xét.", "Câu hai hoàn toàn khác.")
+        errs, _ = validate_voice_sync(VALID_DUAL_05B, allow=["dryly"], require_expressive=True, script_text=bad_script)
+        self.assertTrue(any("05_SCRIPT vs 05b" in e for e in errs), errs)
+
+
+if __name__ == "__main__":
+    unittest.main()

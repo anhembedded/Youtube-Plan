@@ -2,9 +2,9 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Phiên bản | 1.1 (2026-12-16): §7 đối thoại, phụ đề karaoke, nhạc; §8 ghi công và nguồn ở màn cuối (owner duyệt mẫu trong chat 2026-12-16) |
-| Áp dụng | Mọi video AMN-16 (World Tales Retold in Vietnamese), ngắn và dài |
-| Căn cứ | Video Ali Baba dựng trên web 2026-12-16 (`Videos/ali-baba-forty-thieves-2026/Production-Notes.md`); [D-228](../../../Decisions/D-228_amn16-production-standard.md); quy tắc tờ ghép `Docs/Resources/Images/README.md`; nguyên tắc kịch bản AMN-13 (D-094, D-098, D-099) |
+| Phiên bản | 1.2 (2026-12-16): đồng bộ với [`rules/00..03`](../rules/00_PROJECT_CONSTITUTION.md), [`Channel/`](../Channel/README.md) & [D-237](../../../Decisions/D-237_amn16-narrator-meme-voice-acting-and-sync-validation.md) — Narrator Personality Pass, Meme & Cultural Relevance Pass, Dual-Profile `CLEAN` + `EXPRESSIVE_TAGGED`, Voice Quality Gate & phân tách kiểm định tự động vs. Owner · (v1.1: §7 đối thoại, karaoke, nhạc; §8 ghi công màn cuối) |
+| Áp dụng | Mọi video AMN-16 (World Tales Retold in Vietnamese), ngắn và dài — **không áp đặt sang các ngách khác** |
+| Căn cứ | Video Ali Baba dựng 2026-12-16; [D-228](../../../Decisions/D-228_amn16-production-standard.md); [D-237](../../../Decisions/D-237_amn16-narrator-meme-voice-acting-and-sync-validation.md); quy tắc tờ ghép `Docs/Resources/Images/README.md`; chuẩn 8 tầng ([Documentary-System](../../../Documentary-System/README.md)) |
 
 ## 1. Hình ảnh: tờ ghép 8 cảnh
 1. Tạo hình theo **tờ ghép 2 cột × 4 hàng = 8 cảnh khác nhau trong một tấm**, cắt từng khung ra dùng. Không dùng lại/cắt góc một tranh cho nhiều cảnh.
@@ -13,29 +13,31 @@
 4. Tranh sơn dầu tài liệu, màu trầm, người lớn; không dấu hiệu thiếu nhi, không mặt người thật rõ, không chữ/logo trong hình, bạo lực chỉ kể không tả đồ họa.
 5. Hình AI vẽ tái hiện: chú thích "Minh họa do AI vẽ" trên màn hình, chọn Altered content = Yes khi đăng, owner xác nhận điều khoản công cụ trước khi đăng công khai.
 
-## 2. Kịch bản
-1. **Tiêu chí:** duyên dáng, hài, giải trí; được dùng câu đùa đại chúng/meme vừa phải, không phá dữ kiện và không biến thành nội dung thiếu nhi.
-2. **Văn kể theo AMN-13:** đặt khán giả vào khoảnh khắc mà chưa ai biết điều gì sắp xảy ra (thì hiện tại, hậu kiến dồn về cuối); mở cảnh bằng hình ảnh/con người/nghịch lý; kết cảnh bằng câu gợi; kể bằng cảnh và người, nguồn ở phía sau.
-3. Cấu trúc SEQ + nhịp; mở bằng một hình ảnh/câu hỏi và trở lại đúng nó ở đoạn kết; dữ kiện có thẻ nguồn, điểm tranh luận nói rõ là tranh luận.
-4. **Thoại viết theo cảnh:** mỗi cảnh một đoạn thoại khớp ô hình tương ứng, độ dài cảnh cân nhau để không cảnh nào bị đọc dồn hoặc trống hình.
-5. Giảm câu/cụm lặp và công thức "kể chuyện + chốt meme" ở mọi cảnh; giữ khoảng một nửa số cảnh kết bằng câu đùa, còn lại kết bằng hình ảnh/câu gợi.
+## 2. Kịch bản (`Pass A → Pass B → Pass C` theo Tầng 5)
+1. **Narrator Personality Pass (`rules/01` §1):** Người kể là một người bạn có cá tính, quan điểm và khiếu hài hước — chủ động bình luận tình huống, *deadpan*, châm biếm nhẹ và liên tưởng bất ngờ; tham khảo tinh thần trò chuyện của *Vui Vẻ* và *Văn Vở*, tự phát triển bản sắc riêng, không sao chép. Dữ kiện nguồn tách khỏi lời bình hiện đại (`[F/I/H/U]`).
+2. **Meme & Cultural Relevance Pass (`rules/02` §2):** Trước khi khóa `05_SCRIPT.md` và tạo giọng, bắt buộc khảo sát cộng đồng Facebook, meme groups, TikTok, Threads và văn hóa Gen Z Việt Nam đang thịnh hành (`templates/Meme-Cultural-Research-Log.md`), ghi đủ **nguồn, ngày nghiên cứu, ngữ cảnh, ý nghĩa, đánh giá phù hợp**; nếu nền tảng bị chặn phải báo cáo giới hạn và tìm nguồn mở thay thế (cấm bịa trend). **Không áp quota số lượng meme tối thiểu.**
+3. **Mạch kể & Van điều tiết (`[NO-HUMOR ZONE]`):** Đặt khán giả vào khoảnh khắc truyện (thì hiện tại, hậu kiến nguồn gốc dồn về cuối hoặc điểm hé lộ); bỏ công thức cứng *"mỗi cảnh một câu chốt meme"* hay ép tỷ lệ cảnh đùa; ngắt hài đột ngột khi chạm tới cái chết, tang lễ hoặc thân phận nô lệ (`rules/00 §2`).
+4. **Cấu trúc & Khớp hình:** Triển khai qua cấu trúc 8 tầng ([`rules/01 §2`](../rules/01_EDITORIAL_RULES.md#2-trách-nhiệm-từng-tầng-trong-hệ-thống-8-tầng-cho-amn-16)); mở đầu bằng hình ảnh/nghịch lý đắt nhất và kết trả trọn lời hứa; độ dài cảnh cân bằng, khớp ô hình tờ ghép.
 
-## 3. QC/QA bắt buộc trước khi dựng
-Không tự viết tự duyệt. Trước khi tạo giọng/dựng bản cuối, chạy hai vòng kiểm tra độc lập:
-1. **QC biên tập:** câu/cụm lặp, logic, tiếng Việt, câu đùa gượng/quá lố, nhịp đọc to.
-2. **QC khớp hình và dữ kiện:** từng cảnh thoại đối chiếu hình, thứ tự truyện, dữ kiện nguồn gốc, chi tiết bịa thêm.
-Sửa xong mới dựng. Sau khi dựng, chụp khung hình kiểm tra phụ đề/tiêu đề trước khi gửi/đăng.
+## 3. Kiểm định Tự động, QC Độc lập (`QG-7`) & Duyệt Nghệ thuật của Owner
+Phân tách rạch ròi ba lớp kiểm tra (chi tiết tại [`rules/01 §3`](../rules/01_EDITORIAL_RULES.md#3-phân-biệt-kiểm-định-tự-động-vs-nghiệm-thu-nghệ-thuật-của-owner)):
+1. **Kiểm định kỹ thuật tự động (trước khi gen audio hàng loạt & trước commit):**
+   - `check_narration.py` (nhịp nghe & chiều dài câu);
+   - `strip_voice_tags.py` & `check_voice_sync.py` (đồng bộ 1:1 `05_SCRIPT` ↔ `CLEAN` ↔ `EXPRESSIVE_TAGGED`, `0` `BANNED_TAGS`, `0` SSML/thẻ cấm);
+   - `check_docs.py` (liên kết, quy tắc tài liệu) & sàng STT (`scribe_v2`) trên mẫu audio thử để bắt lỗi đọc nhầm tag.
+2. **Phản biện độc lập 5 vai (`QG-7` · khác phiên viết):** Đối chiếu chứng cứ, cá tính người kể, meme hợp thời điểm vs. nhồi slang, `[NO-HUMOR ZONE]`, khớp hình và bản quyền.
+3. **Nghiệm thu nghệ thuật của Owner:** Nghe thử audio thật (`Voice Quality Gate` tại [`Channel/Voice-Acting-and-Sound-Direction.md §4`](../Channel/Voice-Acting-and-Sound-Direction.md#4-cổng-chất-lượng-giọng-đọc-voice-quality-gate--nghe-kiểm-thực-tế)) trước khi gen hàng loạt, kiểm khung hình phụ đề/tiêu đề và xem bản dựng cuối trước khi xuất bản.
 
 ## 4. Hook mở đầu và chất kênh
 1. **Không để 2–3 giây đầu im lặng.** Câu hook nói ngay giây đầu: chi tiết đắt nhất của truyện + một nghịch lý/câu hỏi chưa giải (ví dụ Ali Baba: "Vừng ơi, mở ra. Nhưng câu chuyện này, không có bản gốc.").
 2. Âm thanh nhận diện cố định của kênh (một tiếng động ngắn lặp lại mọi video) và hình ảnh nhận diện cố định: tranh sơn dầu màu trầm, một font tiêu đề, một màu nhấn, phụ đề một kiểu.
 3. Lời hứa trong 10 giây đầu phải được trả ở cuối video. Khoảng lặng chỉ đặt sau hook, không đặt trước.
 
-## 5. Giọng, hiệu ứng, phụ đề
-1. Giọng kể người lớn, chậm rãi nhưng không lê thê. Mốc tham khảo từ Ali Baba: tốc độ 1,5 lần so với bản đọc chậm đầu tiên là vừa, 2 lần là quá nhanh — đo lại theo từng video/KPI, không chốt cứng.
-2. Hiệu ứng: **zoom chậm một chiều**, không lia qua lại gây chóng mặt; mờ dần chuyển cảnh; viền tối và hạt phim nhẹ; 30fps.
-3. Hiệu ứng điểm nhấn theo nội dung (ánh sáng cửa đá khi hô mật khẩu, lấp lánh kho báu, dấu vết phát sáng, vệt sáng vũ khí) dùng tiết chế, đúng chất truyện người lớn.
-4. Phụ đề: không để dòng tiêu đề nằm sát/chồng phụ đề; tiêu đề chỉ ở đoạn hook mở đầu.
+## 5. Diễn xuất Giọng đọc, Hiệu ứng & Phụ đề
+1. **Diễn xuất Giọng đọc & 2 Profile (`CLEAN` + `EXPRESSIVE_TAGGED`):** Tuân thủ [`rules/03_STYLE_GUIDE.md`](../rules/03_STYLE_GUIDE.md) và [`Channel/Voice-Acting-and-Sound-Direction.md`](../Channel/Voice-Acting-and-Sound-Direction.md) — khai báo đủ 5 yếu tố diễn xuất cho từng cụm beat, chèn Audio Tags tương thích model vào `EXPRESSIVE_TAGGED` (`§4b`) khi dùng model hỗ trợ tag, loại bỏ `BANNED_TAGS`, không gắn tag máy móc, không tự ý đổi `Voice ID`/model/tham số đã Owner duyệt, và **bắt buộc vượt Voice Quality Gate trên audio thử thật** trước khi tạo trọn bộ. Tốc độ đọc giữ tự nhiên theo giọng được Owner duyệt (không ép giả định cứng).
+2. **Hiệu ứng hình:** **zoom chậm một chiều**, không lia qua lại gây chóng mặt; mờ dần chuyển cảnh; viền tối và hạt phim nhẹ; 30fps.
+3. **Hiệu ứng điểm nhấn theo nội dung** (ánh sáng cửa đá khi hô mật khẩu, lấp lánh kho báu, dấu vết phát sáng, vệt sáng vũ khí) dùng tiết chế, đúng chất truyện người lớn.
+4. **Phụ đề:** không để dòng tiêu đề nằm sát/chồng phụ đề; tiêu đề chỉ ở đoạn hook mở đầu; chữ trơn hoặc viền dày đổ bóng (cấm hộp nền đen mờ gây sọc dọc).
 
 ## 6. Đăng và đo
 1. Mỗi video viết lý do "not made for kids"; tránh từ khóa metadata hướng thiếu nhi.
