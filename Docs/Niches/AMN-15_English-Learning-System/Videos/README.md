@@ -3,7 +3,7 @@
 ## At a glance
 - **Vấn đề:** các lần dựng của ngách `AMN-15` cần một chỉ mục `VP-nnn` (D-080).
 - **Mục tiêu:** liệt kê mỗi dự án video và trạng thái.
-- **Chưa làm:** bản ngắn và các bản ngôn ngữ khác của Pilot 01 chưa có dự án `VP`.
+- **Chưa làm:** các bản ngôn ngữ khác của Pilot 01 chưa có dự án `VP`.
 - **Xong khi:** mỗi `produce/VP-nnn_*` của ngách có một hàng.
 - **Tiếp theo:** Owner nghe bản dựng `VP-026_en` (`HG-3` chưa mở).
 
@@ -28,3 +28,4 @@
 | VP-041 | pilot01-weekend-plans | Hook v2.20 1080p30 | [Project](pilot01-weekend-plans/long/en/produce/VP-041_hook-v220-delivery/project.json) | Nguồn đã dựng cho v2.34 |
 | VP-042 | pilot01-weekend-plans | Opening v2.35 · tạo lại hình 00:07–00:23 | [Project](pilot01-weekend-plans/long/en/produce/VP-042_opening-style-revision/project.json) | [Khung kiểm](pilot01-weekend-plans/owner-review/art-style-v235/opening-frames.jpg) |
 | VP-043 | pilot01-weekend-plans | Outro v2.35 · pose Gemma và End Screen 7 s | [Project](pilot01-weekend-plans/long/en/produce/VP-043_signature-outro-expression-revision/project.json) | [Khung kiểm](pilot01-weekend-plans/owner-review/art-style-v235/outro-frames.jpg) |
+| VP-097 | pilot01-weekend-plans | Short EN · cú chốt ngưỡng cửa | [Project](pilot01-weekend-plans/short/en/produce/VP-097_short-en/project.json) | [Bản xem 1080p24](pilot01-weekend-plans/short/en/pilot01-short-v1.1-review.mp4) · 28s, QG-7 PASS, chờ HG-2 |

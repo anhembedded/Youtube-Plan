@@ -1,6 +1,14 @@
 # Banner The Corner Stories · cảnh hội thoại tại Corner Café
 
-Bản duyệt 2026-12-14. Đầu ra [banner 2560 × 1440](Art/banner-2560x1440.jpg) · [bản xem vùng cắt](Art/preview-banner-safezone.jpg) · [ảnh sạch chữ](Art/banner-corner-cafe-ensemble-art.jpg).
+> Các prompt đã chạy dưới đây ghi lại bản artwork lịch sử. Lượt thử mới dùng [ZUP-01 Prompt Kit](ZUP-01_Tactile-Ink-and-Print_Prompt-Kit.md) để gán vai trò reference và chọn ánh sáng theo cảnh.
+
+## Banner hiện hành · 2026-12-15
+
+Ảnh gốc [The Corner Stories ngoài Corner Café](Art/owner-selection-2026-12-15/banner-real-english.png) do Owner chọn, với dòng chữ “Real English. Real chaos. Real fun.”. [JPEG 2560 × 1440](Art/banner-2560x1440.jpg) đặt tranh ở giữa trên nền mờ lấy từ cùng ảnh. [Crop giữa 1544 × 422](Art/banner-mobile-crop.jpg) đã kiểm thấy tên kênh, dòng chữ và sáu gương mặt. [Xem toàn khung và crop điện thoại](Art/preview-banner-safezone.jpg).
+
+## Hồ sơ bản 2026-12-14
+
+[Tranh sạch chữ của bản 2026-12-14](Art/banner-corner-cafe-ensemble-art.jpg).
 
 ## Hồ sơ gắn khi tạo
 
@@ -51,7 +59,7 @@ Vùng crop kiểm là x 508–2052, y 509–931 trên canvas 2560 × 1440. Bố 
 
 Bản đầu đặt Gemma gần, dùng áo rộng và để Cap chống cằm. Kết quả nhìn ngang hàng làm Gemma chiếm nhiều khung hơn dù vóc dáng chuẩn của cô là 164 cm và Cap 182 cm. Lượt sửa dùng ImageGen controlled edit với tranh café làm edit target và các bảng canon đã liệt kê bên trên. Chuyển hai người về cùng độ sâu, thu silhouette áo Gemma, giữ tư thế kể chuyện, mở vai Cap và cho anh ngồi thẳng. Giữ công thức vùng cắt 1544 × 422. Khung QC trực quan cho thấy ánh mắt Cap cao hơn Gemma và đủ sáu gương mặt. Số đo đứng vẫn là đầu vào tạo hình, không suy ra số cm từ khung ngồi.
 
-[Ảnh crop trước và sau](Art/banner-characters-before-after.jpg) · [Khung TV và điện thoại mới](Art/preview-banner-safezone.jpg). Banner mới là JPEG 2560 × 1440, 1.656.946 byte.
+[Ảnh crop trước và sau của bản 2026-12-14](Art/banner-characters-before-after.jpg).
 
 ### Prompt sửa bố cục
 

@@ -1,5 +1,7 @@
 # AMN-15 — English Learning System (Hệ thống học tiếng Anh tự nhiên & lặp lại ngắt quãng)
 
+> **Định vị hiện hành (2026-12-15):** [Hiến chương The Corner Stories](rules/00_PROJECT_CONSTITUTION.md) · [D-231](../../Decisions/D-231_amn15-entertainment-first-brand-vision.md).
+
 | Trường | Giá trị |
 | :--- | :--- |
 | Phiên bản | 1.5 (2026-12-03: duyệt [D-207](../../Decisions/D-207_vidkit-comic-module-and-character-bundles.md) mở [EPIC-040](../../../Tasks/epics/EPIC-040_vidkit-comic-module-and-character-bundles/README.md) xây dựng `vidkit.comic` + `Character Bundles`) · 1.4 ([D-206](../../Decisions/D-206_amn15-cvls-and-15s-remotion-spike.md)) · 1.3 (2026-12-03: [Creative Vision](Research/Creative-Vision-and-Animation-Direction.md)) · 1.2 (2026-12-02: `No Vietnamese Narration`) · 1.1 ([D-204](../../Decisions/D-204_amn15-gate2-pass-sl04-narrow-derisk.md)) · 1.0 · 0.3 · 0.2 · 0.1 |
@@ -9,7 +11,7 @@
 ## At a glance
 | | |
 | :--- | :--- |
-| Ngách & định vị đề xuất | Hệ thống thực hành tiếng Anh giao tiếp tự nhiên cho người học `A2→B1` theo triết lý **`Meaning Through Experience`** (*Comprehensible Input*, *Show, Don't Explain*, **No Vietnamese Narration**): `5` chức năng giáo dục (*Experience, Discover, Reinforce, Participate, Transfer*) trên `4` format (*Situation, Nuance, Stories, Memory Challenge*), phụ đề bản địa hóa là `CC` tùy chọn. |
+| Định vị hiện hành | **The Corner Stories** là sitcom truyện tranh giải trí dẫn dắt với nhân vật làm trung tâm. Người học A2–B1 tiếp thu tiếng Anh hội thoại qua tình huống theo Meaning Through Experience. [Hiến chương](rules/00_PROJECT_CONSTITUTION.md) |
 | Kết quả Discover | Bản `v1.0` đã chứng minh nhu cầu tại VN (`SRC-546.tsv`) và loại nhánh SGK THPT (`SL-01`). Khi chuyển sang **bỏ lời dẫn tiếng Việt (`v1.1`)**, sản phẩm mở thêm thị trường quốc tế nhưng làm phát sinh khoảng trống **chưa đo nhóm đối thủ *Comprehensible Input* quốc tế (`CR-24`, `DA-7`)** và tăng yêu cầu thiết kế cảnh *Show, Don't Explain*. |
 | Điều kiện & rủi ro chính | Giữ khóa sản xuất (`EPIC-038B` chưa mở); kiểm soát gánh nặng thiết kế cảnh đa ngữ cảnh (`R-42`, `A43`) trong trần `35 giờ/tuần` chia `4` ngách (`C3`), độ rõ nghĩa không cần bản dịch (`A38`, `R-44`), và *Inauthentic Content* (`R-43`, `A40`). Phần thoại EN đã test đạt cặp giọng **`Jessica` + `Mark`** (`S-1`). |
 | Cần owner | Chọn bước tiếp: (1) rà nhanh `DA-7` quốc tế (*Comprehensible Input*) & cập nhật quyết định phạm vi thay `D-203`/`D-204` trong lúc vẫn giữ chưa sản xuất, hoặc (2) duyệt test `1` bài kiểm chứng không lời dẫn Việt cho `A38`. |

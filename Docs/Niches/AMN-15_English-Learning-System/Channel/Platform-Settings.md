@@ -1,5 +1,7 @@
 # Cài đặt YouTube Studio và mặc định tải lên · AMN-15
 
+> [Quy tắc biên tập AMN-15](../rules/01_EDITORIAL_RULES.md) · Lời hứa trong title và đoạn mở mô tả áp dụng [Learner-Centric Packaging](../rules/01_EDITORIAL_RULES.md#learner-centric-packaging).
+
 | Trường | Giá trị |
 | :--- | :--- |
 | Phiên bản | 1.0 · 2026-12-14 |
@@ -40,9 +42,11 @@ The Corner Stories, everyday English, English through stories, English comic, En
 Mặc định tải lên áp dụng cho lượt tải bằng trình duyệt. Kiểm lại các trường khi tải qua app hoặc trình dựng. [YouTube Help · Upload defaults](https://support.google.com/youtube/answer/2660027?hl=en) · [YouTube Help · Upload details](https://support.google.com/youtube/answer/57407?hl=en)
 
 ```text
-The Corner Stories brings everyday English to life through original illustrated stories for A2–B1 learners.
+The Corner Stories is an original comic sitcom with messy plans, sharp comebacks, and the English people actually use.
 
-Watch the comic, practice useful expressions, and replay the story to build your listening confidence.
+Enjoy the episode, try an expression with The Corner Notebook, and replay the story to hear how it lands.
+
+Plot twists. Punchlines. English.
 ```
 
 Tập nào có Notebook thì gắn URL đã xác nhận trong copy của tập. [Copy YouTube Pilot 01](../Videos/pilot01-weekend-plans/long/en/publish/YouTube-copy-draft.md)
@@ -54,7 +58,7 @@ Dùng các dòng dưới đây nếu mục `Channel guidelines` khả dụng.
 ```text
 Welcome! Try a line in English and support other learners.
 Keep it kind. Everyone is here to learn.
-Share one natural reply or ask a clear question.
+Share your favorite reaction, reply in character, or try a line from the episode.
 No spam, personal attacks, or ridicule.
 ```
 

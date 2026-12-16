@@ -14,3 +14,5 @@ Nguồn chỉ dùng trong thư mục này. Nguồn dùng chung cả dự án n�
 | `SRC-555` | AMN-15, [S2_cvls-coffee-spill-spike.md](Research/S2_cvls-coffee-spill-spike.md) (`45.57 ms/khung` CPU `1080p`, `~0.98 giờ / 15s`) | Benchmark kỹ thuật | 2026-12-03 |
 | `SRC-556` | Cambridge University Press, *Cambridge Dictionary* (`take a rain check`, `play it by ear`, `something came up`, `end up`, `chill`) | Từ điển chuẩn thứ cấp | 2026-12-03 |
 | `SRC-557` | Freesound.org, bộ lọc giấy phép `CC0` (`coffee shop ambience`, `rain thunder`, `footsteps`, `phone notification` — `DISCOVERED`, chờ tải file cụ thể) | Đầu mối kho âm thanh mở | 2026-12-03 |
+| [SRC-636](../../README.md#7-source-register) | Chỉ đạo trong chat cùng bản *Owner Direction — AMN-15 Brand Vision Revision*. Owner yêu cầu đưa định vị entertainment-first của The Corner Stories lên quy tắc cao nhất của kênh và đồng bộ các quy tắc phụ thuộc. Xem [D-231](../../Decisions/D-231_amn15-entertainment-first-brand-vision.md). | The owner, chỉ đạo nội bộ | 2026-12-15 |
+| [SRC-637](../../README.md#7-source-register) | Owner Directive — ZUP-01 v2.0 Art Direction Migration và tài liệu đính kèm. | The owner | 2026-12-15 |

@@ -1,5 +1,7 @@
 # 07 — Báo cáo Phản biện Độc lập 5 Vai (Five-Role Review Report — Long 16:9)
 
+> [Quy tắc biên tập AMN-15](../../../rules/01_EDITORIAL_RULES.md) · Lượt phản biện tiếp theo áp tiêu chí QG-7 của D-231. Ghi timecode hoặc cue cho nhịp, giọng nhân vật và khả năng suy nghĩa trên đúng bản được kiểm.
+
 <!-- SCHEMA: REVIEW_REPORT_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS, HG2_APPROVAL -->
 - **Video:** When Weekend Plans Fall Through (`pilot01-weekend-plans`)

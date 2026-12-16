@@ -1,10 +1,12 @@
 # Quy chuẩn 9 Cổng Kiểm Định Chất Lượng (Quality Gates QG-0 đến QG-8)
 
-Căn cứ kiến trúc sản xuất phim tài liệu 3 quy trình × 8 tầng ([D-141](../../../../Docs/Decisions/D-141_three-process-8-layer-documentary-system.md), [EPIC-017](../../../../Tasks/epics/EPIC-017_8-layer-documentary-directing-system/README.md)) và các chuẩn mực bất biến của Tầng 0A ([`00_PROJECT_CONSTITUTION.md`](../../../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/rules/00_PROJECT_CONSTITUTION.md)).
+Căn cứ kiến trúc sản xuất phim tài liệu 3 quy trình × 8 tầng ([D-141](../../../../Docs/Decisions/D-141_three-process-8-layer-documentary-system.md), [EPIC-017](../../../../Tasks/epics/EPIC-017_8-layer-documentary-directing-system/README.md)) và các chuẩn mực Tầng 0A của ngách đang sản xuất.
 
 ---
 
 ## 1. Nguyên tắc Vận hành Cổng & Cơ chế Đánh giá
+
+**Ràng buộc riêng AMN-15:** kèm bằng chứng theo [tiêu chí The Corner Stories](../../../Niches/AMN-15_English-Learning-System/rules/01_EDITORIAL_RULES.md#tiêu-chí-theo-cổng) khi duyệt QG-1, QG-5, QG-6, QG-7 và QG-8.
 
 | Trạng thái | Biểu tượng | Điều kiện xác lập | Quyền hạn & Hành động |
 | :--- | :---: | :--- | :--- |

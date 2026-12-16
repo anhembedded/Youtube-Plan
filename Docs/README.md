@@ -149,6 +149,7 @@ AMN-13 đã hoàn tất cả 3 tập bản dài tiếng Anh cho series [The Stra
 | [EPIC-048 — Discover AMN-16](../Tasks/epics/EPIC-048_discover-world-tales-vietnamese/README.md) | 2 Discover (`AMN-16`) | In progress (`2/2` task); Gate 2 PASS (`D-223`) |
 | [AMN-15 English Learning System](Niches/AMN-15_English-Learning-System/Niche.md) | 3 De-risk (`EPIC-038`) | 1.4 Gate 2 PASS (`OPT-A`, [D-204](Decisions/D-204_amn15-gate2-pass-sl04-narrow-derisk.md)); cập nhật `No Vietnamese Narration`, `Creative Vision`, `CVLS v0.1` và mở `Spike S-2` (`15–20s` `Gemma × Cap`, [D-206](Decisions/D-206_amn15-cvls-and-15s-remotion-spike.md)) trước Pilot 01 |
 | [Hồ sơ Kênh AMN-15 (`Channel/`)](Niches/AMN-15_English-Learning-System/Channel/README.md) | 3 De-risk (`AMN-15`) | 1.0 Kích hoạt `CH-1..CH-5`, `AX-1..AX-7` theo `D-204` (`No Vietnamese Narration`); kèm [Character Consistency Bible `v1.1`](Niches/AMN-15_English-Learning-System/Channel/visual-references/Character-Consistency-Bible.md) & `BP-01..BP-28` |
+| [PRO-024 — AMN-15 Short · Learn through Comedy](../Tasks/proposal/PRO-024.md) | 3 De-risk (Pilot 01) | Accepted v0.2 · Thử prototype A; Blueprint v1.3 chờ HG-1 |
 | [Discover AMN-15 English Learning System](Niches/AMN-15_English-Learning-System/Research/Discover.md) | 2 Discover (`EPIC-037`) | 1.1 Hoàn tất `DA-1..DA-10`, `SRC-546.tsv` (`124` dòng VN), cập nhật `Meaning Through Experience` |
 | [Creative Vision & Animation Direction AMN-15](Niches/AMN-15_English-Learning-System/Research/Creative-Vision-and-Animation-Direction.md) | 3 De-risk (`AMN-15`) | 1.0 Tầm nhìn của owner (`2026-12-03`), phân tách `6` lớp & đối chiếu tương thích |
 | [Comic Visual Language System (`CVLS`) AMN-15](Niches/AMN-15_English-Learning-System/Research/Comic-Visual-Language-System_CVLS.md) | 3 De-risk (`AMN-15`, `D-206`) | 0.1 Ngữ pháp thị giác truyện tranh động `6` nhóm + chữ ký `6` nhân vật + `3` rào chắn bắt buộc |
@@ -478,6 +479,10 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-226 | Video Aladdin của AMN-16: thêm hình AI vẽ tái hiện, giữ ảnh thật làm chứng cứ — [chi tiết](Decisions/D-226_amn16-aladdin-video-ai-reenactment-images.md) | D-225, D-223 | Accepted | 2026-12-15 |
 | D-227 | Chấp nhận PRO-023: mỗi video chỉ còn ba điểm owner duyệt, mở epic kiểm tự động — [chi tiết](Decisions/D-227_accept-pro023-three-approval-points.md) | D-226 | Accepted một phần | 2026-12-15 |
 | D-228 | Quy chuẩn sản xuất chung cho AMN-16 (rút từ video Ali Baba): tờ ghép 8 cảnh, QC/QA độc lập trước khi dựng — [chi tiết](Decisions/D-228_amn16-production-standard.md) | D-226, D-223 | Accepted | 2026-12-16 |
+| D-229 | AMN-15 đặt title và câu mở mô tả từ nhu cầu người học A2–B1. Title A của Pilot 01 chờ chốt trên bản khóa. [Chi tiết](Decisions/D-229_amn15-learner-centric-packaging.md) | AMN-15, D-231, Pilot 01 | Accepted (Owner) | 2026-12-16 |
+| D-230 | Duyệt PRO-024 v0.2 để thử prototype A cho Short EN Pilot 01. [Chi tiết](Decisions/D-230_amn15-approve-pro024-short-pilot.md) | AMN-15, PRO-024 | Accepted (Owner) | 2026-12-16 |
+| D-231 | AMN-15: The Corner Stories là sitcom truyện tranh giải trí dẫn dắt, nhân vật làm trung tâm. Khẩu hiệu *Plot twists. Punchlines. English.* và ràng buộc từ biên tập đến xuất bản — [chi tiết](Decisions/D-231_amn15-entertainment-first-brand-vision.md) | AMN-15, D-204, D-214, EPIC-042 | Accepted ([SRC-636](Niches/AMN-15_English-Learning-System/Sources.md)) | 2026-12-15 |
+| D-232 | AMN-15: thử ZUP-01 Vibrant Urban Pop v2.0, tách vai trò reference và giữ Character Canon — [chi tiết](Decisions/D-232_amn15-zup01-v2-art-direction-trial.md) | AMN-15, D-231, CH-10 | Accepted (Owner duyệt v2.0) | 2026-12-15 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.
@@ -898,6 +903,8 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-581 | Europeana API, tìm ấn bản Galland và truyện Aladdin (BnF, Gallica) — https://api.europeana.eu/record/v2/ | Kết quả tìm kiếm và quyền tái sử dụng NoC-OKLR | Kiểm tra 2026-12-15; [bản lưu](Evidence/SRC-581.txt) |
 | SRC-582 | The Metropolitan Museum of Art, Open Access (đối tượng 410109, 726483, 453135) — https://www.metmuseum.org/art/collection/search/726483 | Giấy phép hình (Open Access) và chính sách qua README | Kiểm tra 2026-12-15; [bản lưu](Evidence/SRC-582.txt) |
 | SRC-583 | Cleveland Museum of Art Open Access (1945.383, 1962.279.170.b) — https://openaccess-api.clevelandart.org/ | Giấy phép hình CC0 và chính sách | Kiểm tra 2026-12-15; [bản lưu](Evidence/SRC-583.txt) |
+| SRC-636 | Owner yêu cầu đưa định vị giải trí dẫn dắt của The Corner Stories vào quy tắc cao nhất của AMN-15. [Hồ sơ nguồn](Niches/AMN-15_English-Learning-System/Sources.md) · [D-231](Decisions/D-231_amn15-entertainment-first-brand-vision.md) | The owner | 2026-12-15 |
+| SRC-637 | Owner Directive ngày 2026-12-15, ZUP-01 Material Profile v2.0 đính kèm và phản hồi “good. approve” sau khi nhận bộ thử. [Hồ sơ nguồn](Niches/AMN-15_English-Learning-System/Sources.md) | The owner | 2026-12-15 |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
 Nhật ký các tình huống phân tích đánh đổi chiến lược, quản trị rủi ro chính sách và xử lý bài toán kiến trúc thực tế. Được cấu trúc theo chuẩn STAR (Situation - Task - Action - Result) phục vụ portfolio chuyên môn và phỏng vấn nghề nghiệp (Senior PM / Product Lead).

@@ -19,11 +19,13 @@
 
 ## 2. Ma trận Tiến độ theo Từng Biến thể (Cổng QG-3 đến QG-8)
 
+**2026-12-16 · Short EN:** [PRO-024](../../../../../Tasks/proposal/PRO-024.md) v0.2 đã duyệt thử A *Full Glam, Couch Plans — When You Want to Say*. QG-3 mở lại cho Short EN. [Blueprint v1.3](short/03_DIRECTOR_BLUEPRINT.md) chờ HG-1. Bản v1.1 và các cổng dưới đây thuộc hồ sơ đối chứng cho tới khi bản thử có bằng chứng mới.
+
 *Quy ước luồng cổng: `QG-3` (Đạo diễn / 🔴 **HG-1**) $\rightarrow$ `QG-4` (Cấu trúc) $\rightarrow$ `QG-5` (Kịch bản 3 lượt) $\rightarrow$ `QG-6` (Storyboard & Audio Plan) $\rightarrow$ `QG-7` (Phản biện độc lập 5 vai) $\rightarrow$ 🔴 **HG-2 (Owner duyệt Storyboard + Audio Dry-run)** $\rightarrow$ Sản xuất kỹ thuật $\rightarrow$ 🔴 **HG-3 (QG-8: Owner duyệt bản dựng .mp4)**.*
 
 | Biến thể | Cổng QG-3 / 🔴 HG-1 (Đạo diễn) | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Bản ngắn EN (`short/en`)** | 🟢 PASS (HG-1 2026-12-03) | 🟢 PASS (2026-12-03) | 🟢 PASS (2026-12-03) | 🟢 PASS (2026-12-03) | 🟡 REVISE (`v2.0` 2026-12-03: đóng `ERR-S02..03`, còn `ERR-S01` `VA-04`) | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản ngắn EN (`short/en`)** | 🟡 [HG-1 v1.3 chờ duyệt](short/03_DIRECTOR_BLUEPRINT.md) · v1.2 thuộc bản đối chứng | 🟢 [QG-4 v1.3](short/04_STORY_ARCHITECTURE.md) | 🟢 [QG-5, 6 take](short/en/05_SCRIPT.md) | 🟢 [QG-6 v1.5](short/06_VISUAL_STORYBOARD.md) | 🟢 [QG-7 PASS MP4 v1.1](short/07_REVIEW_REPORT.md) | 🟡 Chờ Owner duyệt bản v1.1 | 🟡 [Bản xem 28s, 1080p24](short/en/pilot01-short-v1.1-review.mp4) | ⚪ Pending · [QC kỹ thuật](short/en/08_FINAL_QC.md) |
 | **Bản ngắn VI (`short/vi`)** | ⚪ N/A (No VI Narration) | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A |
 | **Bản dài EN (`long/en`)** | 🟢 HG-1 cho thiết kế gốc · 🟡 Addendum bảy chương chờ chốt | 🟡 [Mốc thực tế v2.39](long/04_STORY_ARCHITECTURE.md) | 🟡 [Chỉ mục thoại](long/en/05_SCRIPT.md) và [take ORI-06](long/en/05b_VOICE_PRODUCTION.md) · đối soát nguyên văn còn mở | 🟡 [Bản duyệt v2.41](owner-review/qg7-audio-revision/README.md#bản-duyệt-v241--2026-12-14) | 🟡 [REVISE](long/07_REVIEW_REPORT.md) · đã kiểm 162 shot; còn soát nguồn đoạn đầu, nghe cue và AA-22/23/24 | ⚪ Pending | 🟡 [v2.41 · 13:03,5](owner-review/qg7-audio-revision/v241-review-evidence.json) | ⚪ Pending |
 | **Bản dài VI (`long/vi`)** | ⚪ N/A (No VI Narration) | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A |

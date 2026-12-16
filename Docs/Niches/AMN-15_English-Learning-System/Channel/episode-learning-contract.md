@@ -1,5 +1,7 @@
 # Hợp đồng Dữ liệu `episode-learning.json` (`AMN-15`, `D-214`)
 
+> [Quy tắc biên tập AMN-15](../rules/01_EDITORIAL_RULES.md) · Nếu mục Notebook cần phân biệt cách dùng, dùng các trường hiện có `usage_note.register`, `when_to_use`, `watch_out` và `examples` để ghi cụm thông dụng, slang thân mật hay meme phụ thuộc ngữ cảnh. Ghi lời đáp mới cho POV Transfer và theo dõi lần tái xuất của cụm qua tập trong kế hoạch học.
+
 > **Schema chính thức:** [episode-learning.schema.json](episode-learning.schema.json) (`schema: "amn15-episode-learning/1"`).
 > **Nguyên tắc:** Một nguồn sự thật duy nhất (*Single Source of Truth*) cấp dữ liệu cho cả `3` sản phẩm từ [CH-8](README.md). Mọi trường hiển thị công khai không được chứa mã nội bộ (`AMN-15`, `CK-nn`, `MF-nn`, `PRO-nnn`).
 

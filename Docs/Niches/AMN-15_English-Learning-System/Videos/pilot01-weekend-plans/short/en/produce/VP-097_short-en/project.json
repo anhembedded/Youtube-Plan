@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "VP-097",
+  "name": "pilot01-short-doorstep",
+  "niche": "AMN-15",
+  "lang": "en",
+  "composition": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 24
+  },
+  "inputs": {
+    "timeline": "timeline.json",
+    "register": "asset-register.md",
+    "images": "../../artwork",
+    "sounds": "../../../../assets/audio/sfx"
+  },
+  "output": "build"
+}

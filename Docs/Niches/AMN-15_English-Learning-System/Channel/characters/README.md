@@ -4,6 +4,13 @@ Mỗi nhân vật chính (`CHR-01..CHR-06`) có một thư mục riêng theo `id
 
 ---
 
+## Hồ sơ đọc trước khi viết thoại
+
+Đọc mục tương ứng trong [Official Character Bible](../Zodiac-Universe_Character-Bible.md) để lấy mục tiêu, mâu thuẫn, quan hệ và chất hài. Đối chiếu các trường `personality`, `dialogue_voice`, `acting_direction`, `signature_behavior` và `do_not` trong hồ sơ của từng nhân vật có thoại.
+
+- [Gemma](gemma/profile.json) · [Cap](cap/profile.json) · [Rio](rio/profile.json)
+- [Leo](leo/profile.json) · [Archer](archer/profile.json) · [Libby](libby/profile.json)
+
 ## 1. Cấu trúc Thư mục chuẩn của mỗi Nhân vật (`<id>/`)
 
 | Thư mục / Tệp | Mục đích | Quy ước đặt tên tệp |

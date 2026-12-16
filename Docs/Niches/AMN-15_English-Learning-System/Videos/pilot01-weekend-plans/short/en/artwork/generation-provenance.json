@@ -1,0 +1,42 @@
+{
+  "S01": {
+    "asset": "01-gemma-ready.jpg",
+    "generation": "exec-9cf7a9ab-108e-4ad1-8914-36c475578e30",
+    "saved_sha256": "c2ce55289252f8d9f63198a6fb7baf60cbf26c62895ce23d74ab57107183378e"
+  },
+  "S04": {
+    "asset": "04-gemma-out-the-door.jpg",
+    "generation": "exec-f7f49e40-19ee-478e-8bfd-7c14f33a8470",
+    "saved_sha256": "f01f4324e1638930dcdf4b900ee983eed25f8e840f8db5771595b109e59ff129"
+  },
+  "S05A": {
+    "asset": "05a-cap-notices.jpg",
+    "generation": "exec-3cefe34c-5e19-4813-9cf6-f10bda8447fd",
+    "saved_sha256": "69a42d294d013ba37e0fc0d51b3d05e1557a4b85c3c0a5dda51ff3887a539263"
+  },
+  "S05B": {
+    "asset": "05b-gemma-phone-view.jpg",
+    "generation": "exec-ef78c8be-941c-4909-bad4-b3de83cbdbf8",
+    "saved_sha256": "443896515e5c72e3f8ae08fcc16de9d1c43a32e7b4171ec982685f1a67db2b07"
+  },
+  "S06fix": {
+    "asset": "06-threshold-reveal.jpg",
+    "generation": "exec-cb647fa7-952a-4af5-bed3-8b2f002dd812",
+    "saved_sha256": "26b8f9e96c39b96ddfb07164cda965b5f4fef8175f89790f1e15124a880a6887"
+  },
+  "S07": {
+    "asset": "07-gemma-deadpan.jpg",
+    "generation": "exec-d7368a89-bf04-415f-8ed4-f8e95d2c9616",
+    "saved_sha256": "4adc18e00924a138cbad867fa2d88f5e7dc001a4727d5c15a185db9c7bd8150a"
+  },
+  "S04-lower-phone": {
+    "asset": "04b-gemma-lowers-phone.jpg",
+    "generation": "exec-87e80908-122c-4efb-880e-e94ebe48d8e0",
+    "saved_sha256": "8c56d847cf3285121cde409ef81b7e4145552d71624d866be7e68cbac740862e"
+  },
+  "S08-accept-tap": {
+    "asset": "08-gemma-accepts-phone.jpg",
+    "generation": "exec-4c3ec69b-7c30-475e-acf5-af5fe3be3ab7",
+    "saved_sha256": "fbb9a34486b7421a1ccfd09c4d0ba343fe0f2c2c3a99281d2be74428a46a3755"
+  }
+}

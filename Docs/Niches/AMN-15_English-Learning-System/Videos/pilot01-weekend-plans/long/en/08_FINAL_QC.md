@@ -1,5 +1,7 @@
 # 08 — Kiểm định Chất lượng Bản dựng Cuối (Final QC & Deliverables)
 
+> [Quy tắc biên tập AMN-15](../../../../rules/01_EDITORIAL_RULES.md) · Tại QG-8/HG-3, đối chiếu bản cuối trên điện thoại với tình huống và payoff thể hiện trong thumbnail, tiêu đề và mô tả.
+
 <!-- SCHEMA: FINAL_QC_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, LANG, NICHE_NAME, DATE, FINAL_RENDER_PATH, STATUS, HG3_APPROVAL -->
 - **Video:** When Weekend Plans Fall Through (`pilot01-weekend-plans`)
@@ -13,9 +15,16 @@
 - **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Owner Physical Mobile Sign-off)**
 - **Kết luận:** 🟡 Chờ Owner kiểm điện thoại & duyệt (HG-3) <!-- ENUM: "🟡 Chờ Owner kiểm điện thoại & duyệt (HG-3)", "🟢 Đã nghiệm thu (PASS HG-3 — Sẵn sàng đăng)" -->
 
+## Bản tái dựng để QC · 2026-12-16
+
+- **Tệp cục bộ** `C:/Users/hoang/Videos/AMN-15/Pilot01-v235/publish-recovery/pilot01-long-qc.mp4`, SHA-256 `96a77518f0d8778bc48c43902ecdc52814f6792b7bccb55efa116171596dad2d`.
+- Tái dựng từ nền v2.37, các lớp VP-032 và ORI-06, dùng Intel Quick Sync H.264. Năm cửa sổ thay âm trùng mốc mẫu của [recipe v2.39](../../owner-review/qg7-audio-revision/rebuild_v239.py). Dùng lại hai patch Notebook v2.40 ở frame 7056 và 7938, giữ frame trong café qua hai điểm sửa v2.41. Bản tái dựng có mã băm riêng.
+- Đã giải mã hình/tiếng và đối chiếu mã băm luồng hình sau cân tiếng. Gain +1,8 dB và limiter oversampling cho −14,7 LUFS-I và −1,3 dBTP sau mã hóa AAC. Đo 1920×1080, 30 fps, 23.505 frame, 783,5 s; bảy mốc chương trùng biên bản. Đã soi các ô Note 01/02, hai điểm nối café, Takeaways và outro. Tệp đo, bảng ảnh và trích đoạn nghe hai cue nằm cạnh MP4.
+- [QG-7 v2.41](../07_REVIEW_REPORT.md) ghi REVISE. Bản tái dựng cần khóa phụ đề và phản biện đúng SHA, gồm các mục nguồn âm và hai cue còn mở. HG-2/HG-3 và URL Notebook công khai đang chờ.
+
 ## Kiểm kỹ thuật trước nghiệm thu · v2.41
 
-Bản duyệt hiện hành `pilot01-v241-1080p-review.mp4`. Giải mã A/V toàn tập và kiểm 23.505 frame, 1080p30, bảy chapter, 783,5 s. AAC trùng v2.40. [SHA và ảnh đối chiếu cú cắt café](../../owner-review/qg7-audio-revision/README.md#bản-duyệt-v241--2026-12-14). QC xuất bản vẫn chờ QG-7/HG-2/HG-3.
+Bản duyệt hiện hành `pilot01-v241-1080p-review.mp4`. Giải mã A/V toàn tập và kiểm 23.505 frame, 1080p30, bảy chapter, 783,5 s. AAC trùng v2.40. [SHA và ảnh đối chiếu cú cắt café](../../owner-review/qg7-audio-revision/README.md#bản-duyệt-v241--2026-12-14). QC xuất bản vẫn chờ QG-7/HG-2/HG-3. Ngày 2026-12-16, lượt chuẩn bị [gói đăng](publish/Publish-Pack.md) xác nhận ba ảnh bìa, mốc chương theo biên bản và PDF Notebook sáu trang. Chưa tìm thấy tệp MP4 v2.41 tại đường dẫn bàn giao để kiểm lại SHA hoặc khóa phụ đề.
 
 ## Kiểm kỹ thuật trước nghiệm thu · v2.40
 

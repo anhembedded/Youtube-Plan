@@ -1,5 +1,7 @@
 # 01 — Định hướng Biên tập (Editorial Direction)
 
+> [Quy tắc biên tập AMN-15](../../rules/01_EDITORIAL_RULES.md) · Áp dụng D-231 tại lượt duyệt kế tiếp. Rà cách kế hoạch cuối tuần bị đảo lộn, phản ứng riêng của Gemma và Cap, payoff khi hai người kể lại đã làm gì, và cách cảnh tạo cơ hội hiểu cụm từ. Đối chiếu luôn lời hứa của packaging. Kết quả QG-1 bên dưới thuộc lượt duyệt trước D-231.
+
 > **Bản review hiện hành (2026-12-14).** [v2.37](owner-review/qg7-v237/review.html) là bản Long EN 12:55,5 có bảy chương. Mức 4–5 phút trong hồ sơ dưới đây là định mức của phương án ban đầu. Mở rộng format đang chờ đối chiếu [addendum đạo diễn](long/03_DIRECTOR_BLUEPRINT.md) trước quyết định phát hành.
 
 
@@ -92,6 +94,10 @@
 ---
 
 ## 3. Đóng gói Thử nghiệm (`PACKAGING-CANDIDATE` — `RULE-01-PACKAGING-AND-VALUE`)
+
+> Hai phương án dưới đây thuộc lượt duyệt QG-1 lịch sử. Các title Long EN hiện hành dùng [Publish Pack v1.2](long/en/publish/Publish-Pack.md) và [Learner-Centric Packaging](../../rules/01_EDITORIAL_RULES.md#learner-centric-packaging).
+
+**Thử nghiệm Short EN theo D-230.** Người học mới nhận ra nhu cầu xin gặp vào dịp khác ở đầu clip. CK-04 là mục tiêu chính, còn việc công việc phát sinh và lịch mới tạo ngữ cảnh. Gemma tự trào bằng cú match cut sau khi chốt lời hẹn. Fit 9:16 khoảng 21,5 giây là dự toán. Khóa thiết kế và kiểm nhịp trước khi áp dụng. [Blueprint Short v1.3](short/03_DIRECTOR_BLUEPRINT.md).
 
 <!-- REQUIRED: PACKAGING_STRESS_TEST -->
 - **Trạng thái đóng gói:** `PACKAGING-CANDIDATE`

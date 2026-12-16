@@ -1,0 +1,225 @@
+{
+  "schema": "timeline/1",
+  "pictures": {
+    "VA-1101": {
+      "file": "../../artwork/S01-call-composite.jpg"
+    },
+    "VA-1102": {
+      "file": "../../artwork-preflight/cap-work-call-preview.jpg"
+    },
+    "VA-1103": {
+      "file": "../../artwork-preflight/calendar-proposed.jpg"
+    },
+    "VA-1104": {
+      "file": "../../artwork/04-gemma-out-the-door.jpg"
+    },
+    "VA-1105": {
+      "file": "../../artwork/S05-call-composite.jpg"
+    },
+    "VA-1106": {
+      "file": "../../artwork/06-threshold-reveal.jpg"
+    },
+    "VA-1107": {
+      "file": "../../artwork/07-gemma-deadpan.jpg"
+    },
+    "VA-1108": {
+      "file": "../../artwork-preflight/calendar-accepted.jpg"
+    },
+    "VA-1121": {
+      "file": "../../artwork/S01-before-call.jpg"
+    },
+    "VA-1122": {
+      "file": "../../artwork/S02-work-warning.jpg"
+    },
+    "VA-1123": {
+      "file": "../../artwork/S03-calendar-before.jpg"
+    },
+    "VA-1124": {
+      "file": "../../artwork/04b-gemma-lowers-phone.jpg"
+    },
+    "VA-1125": {
+      "file": "../../artwork/S08-accept-tap.jpg"
+    },
+    "VA-1126": {
+      "file": "../../artwork/S08-accepted.jpg"
+    }
+  },
+  "tracks": [
+    {
+      "name": "picture",
+      "kind": "video",
+      "clips": [
+        {
+          "id": "S01a",
+          "picture": "VA-1121",
+          "start": 0,
+          "end": 1.4583333333333333
+        },
+        {
+          "id": "S01b",
+          "picture": "VA-1101",
+          "start": 1.4583333333333333,
+          "end": 3,
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.001
+          }
+        },
+        {
+          "id": "S02",
+          "picture": "VA-1122",
+          "start": 3,
+          "end": 8,
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.001
+          }
+        },
+        {
+          "id": "S03a",
+          "picture": "VA-1123",
+          "start": 8,
+          "end": 10.3333333333,
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.001
+          }
+        },
+        {
+          "id": "S03b",
+          "picture": "VA-1103",
+          "start": 10.3333333333,
+          "end": 14,
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.001
+          }
+        },
+        {
+          "id": "S04a",
+          "picture": "VA-1104",
+          "start": 14,
+          "end": 17.75,
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.001
+          }
+        },
+        {
+          "id": "S04b",
+          "picture": "VA-1124",
+          "start": 17.75,
+          "end": 19,
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.001
+          }
+        },
+        {
+          "id": "S05",
+          "picture": "VA-1105",
+          "start": 19,
+          "end": 22,
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.001
+          }
+        },
+        {
+          "id": "S06",
+          "picture": "VA-1106",
+          "start": 22,
+          "end": 24,
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.001
+          }
+        },
+        {
+          "id": "S07",
+          "picture": "VA-1107",
+          "start": 24,
+          "end": 26,
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.001
+          }
+        },
+        {
+          "id": "S08a",
+          "picture": "VA-1125",
+          "start": 26,
+          "end": 26.625,
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.001
+          }
+        },
+        {
+          "id": "S08b",
+          "picture": "VA-1126",
+          "start": 26.625,
+          "end": 28,
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.001
+          }
+        }
+      ]
+    },
+    {
+      "name": "voice",
+      "kind": "voice",
+      "clips": [
+        {
+          "id": "R01",
+          "audio": "../../voice-review-v12/R01.wav",
+          "start": 3.35,
+          "text": "Sorry, something came up at work."
+        },
+        {
+          "id": "R02",
+          "audio": "../../voice-review-v12/R02.wav",
+          "start": 8.5,
+          "text": "Can we take a rain check?"
+        },
+        {
+          "id": "R03",
+          "audio": "../../voice-review-v12/R03.wav",
+          "start": 10.3,
+          "text": "Tomorrow at ten?"
+        },
+        {
+          "id": "R04",
+          "audio": "../../voice-review-v12/R04.wav",
+          "start": 15.1,
+          "text": "I was already out the door!"
+        },
+        {
+          "id": "R05",
+          "audio": "../../voice-review-v12/R05.wav",
+          "start": 21.1,
+          "text": "Both feet?"
+        },
+        {
+          "id": "R06",
+          "audio": "../../voice-review-v12/R06.wav",
+          "start": 24,
+          "text": "Let's not get technical."
+        }
+      ]
+    },
+    {
+      "name": "short_phone",
+      "kind": "sfx",
+      "clips": [
+        {
+          "id": "phone01",
+          "sound": "../../../../assets/audio/sfx/SFX-02_phone-ping.mp3",
+          "start": 1.45,
+          "gain_db": -3
+        }
+      ]
+    }
+  ]
+}
