@@ -1,4 +1,5 @@
 # 05b — Hồ sơ Sản xuất Giọng đọc (Voice Production Dossier)
+<!-- LAYOUT: SECTIONS — không dùng bảng Markdown; dùng tiểu mục `###` và gạch đầu dòng (D-237, tables_to_sections.py) -->
 
 - **Video:** {{VIDEO_TITLE}} (`{{VIDEO_SLUG}}`)
 - **Định dạng:** {{FORMAT}} (Bản dài 16:9 / Bản ngắn 9:16)
@@ -17,15 +18,35 @@
 - [ ] Giọng đọc người thật / Owner tự thu (theo quyết định D-127).
 
 ### Thông số Kỹ thuật Đề xuất cho AI Voice (ElevenLabs / Công cụ đã duyệt):
-| Thông số | Giá trị cấu hình (hoặc Đề xuất chờ duyệt) | Tác dụng cảm xúc & Ghi chú kỹ thuật |
-| :--- | :--- | :--- |
-| **Định danh giọng (Voice Name / ID)** | `[Tên giọng · voice_id]` *(hoặc `Đề xuất chờ duyệt` nếu chưa khóa)* | [Giọng kể đã duyệt; ghi kèm Flow/take tham chiếu nếu đã audition] |
-| **Engine / Model & Ngôn ngữ** | `Eleven v4` (chính thức theo `D-006`/`D-025`: dùng Audio Tags `§4` thuộc allowlist hoặc chữ sạch `§3b`); **tuyệt đối không dùng `<break>` SSML** | Phân tách `§3b` sạch `0` tag (`D-212`) với `§4` từng câu ngắn cho `Eleven v4` |
-| **Tốc độ đọc (Speed / WPM)** | `Speed [0.95 - 1.00]` · `[~148 WPM]` (`Long 16:9`) / `[~165 WPM]` (`Short 9:16`, `basis=effective`) | Giữ nhịp kể tự nhiên theo hồ sơ định dạng trong `03_STYLE_GUIDE.md` |
-| **Stability / Similarity / Style** | `Stability [0.50]` · `Similarity [0.75]` · `Style [0.10–0.20]` · `Speaker Boost [On]` | Ổn định âm sắc giữa hàng loạt tệp lẻ `D-212` và giữ đúng mức biểu cảm |
-| **Chuẩn xuất & Âm lượng** | `44.1 kHz+` WAV/MP3 mono · `0` lỗi giải mã · master `-14 LUFS` ở Tầng 8 | Đủ dải động cho mix nhạc nền và tránh méo tiếng |
-| **Sắc thái biểu cảm** | [Theo Blueprint & tính chất tập] | [Tác dụng mong muốn, ranh giới tránh kịch tính quá đà] |
-| **Xử lý âm thanh thô** | Lọc ồn, De-ess, EQ cắt trầm `<80Hz`, đích `-14.0 LUFS (±1.0)` | Đảm bảo âm thanh sạch trước khi đưa vào bộ trộn |
+
+<!-- Trường: Thông số · Giá trị cấu hình (hoặc Đề xuất chờ duyệt) · Tác dụng cảm xúc & Ghi chú kỹ thuật -->
+#### Định danh giọng (Voice Name / ID)
+- **Giá trị cấu hình:** `[Tên giọng · voice_id]` *(hoặc `Đề xuất chờ duyệt` nếu chưa khóa)*
+- **Tác dụng cảm xúc & Ghi chú kỹ thuật:** [Giọng kể đã duyệt; ghi kèm Flow/take tham chiếu nếu đã audition]
+
+#### Engine / Model & Ngôn ngữ
+- **Giá trị cấu hình:** `Eleven v4` (chính thức theo `D-006`/`D-025`: dùng Audio Tags `§4` thuộc allowlist hoặc chữ sạch `§3b`); **tuyệt đối không dùng `<break>` SSML**
+- **Tác dụng cảm xúc & Ghi chú kỹ thuật:** Phân tách `§3b` sạch `0` tag (`D-212`) với `§4` từng câu ngắn cho `Eleven v4`
+
+#### Tốc độ đọc (Speed / WPM)
+- **Giá trị cấu hình:** `Speed [0.95 - 1.00]` · `[~148 WPM]` (`Long 16:9`) / `[~165 WPM]` (`Short 9:16`, `basis=effective`)
+- **Tác dụng cảm xúc & Ghi chú kỹ thuật:** Giữ nhịp kể tự nhiên theo hồ sơ định dạng trong `03_STYLE_GUIDE.md`
+
+#### Stability / Similarity / Style
+- **Giá trị cấu hình:** `Stability [0.50]` · `Similarity [0.75]` · `Style [0.10–0.20]` · `Speaker Boost [On]`
+- **Tác dụng cảm xúc & Ghi chú kỹ thuật:** Ổn định âm sắc giữa hàng loạt tệp lẻ `D-212` và giữ đúng mức biểu cảm
+
+#### Chuẩn xuất & Âm lượng
+- **Giá trị cấu hình:** `44.1 kHz+` WAV/MP3 mono · `0` lỗi giải mã · master `-14 LUFS` ở Tầng 8
+- **Tác dụng cảm xúc & Ghi chú kỹ thuật:** Đủ dải động cho mix nhạc nền và tránh méo tiếng
+
+#### Sắc thái biểu cảm
+- **Giá trị cấu hình:** [Theo Blueprint & tính chất tập]
+- **Tác dụng cảm xúc & Ghi chú kỹ thuật:** [Tác dụng mong muốn, ranh giới tránh kịch tính quá đà]
+
+#### Xử lý âm thanh thô
+- **Giá trị cấu hình:** Lọc ồn, De-ess, EQ cắt trầm `<80Hz`, đích `-14.0 LUFS (±1.0)`
+- **Tác dụng cảm xúc & Ghi chú kỹ thuật:** Đảm bảo âm thanh sạch trước khi đưa vào bộ trộn
 
 ### 1b. Bản Mô tả Đạo diễn Giọng & Bối cảnh Âm thanh (`AI Voice & Audio Direction Brief`)
 *(Viết riêng theo đặc thù của từng tập để AI / người thu hiểu đúng vai kể, nhịp đổi tông và ranh giới âm thanh — không sao chép mẫu từ tập khác; không đưa khối này vào văn bản TTS):*
@@ -37,9 +58,11 @@
 
 Rà tên, địa danh, số, mã và thuật ngữ dễ nhầm. Ghi cách đọc cho các trường hợp có rủi ro. Chỉ dùng cú pháp máy đã xác nhận hỗ trợ trong đúng model và ngôn ngữ. Kiểm trên âm thanh khi có bản thu.
 
-| Từ ngữ gốc | Dạng đọc TTS | Hướng dẫn đọc & `/IPA/` cho người | Lưu ý kiểm nghe (`§1` / `§3b` / Tầng 8) |
-| :--- | :--- | :--- | :--- |
-| [Tên, số, mã hoặc thuật ngữ] | [Chữ đọc đã chuẩn hóa trong TTS] | [Cách đọc nhấn âm tiết + `/IPA/`] | [Vị trí beat cần nghe lại khi có take] |
+<!-- Trường: Từ ngữ gốc · Dạng đọc TTS · Hướng dẫn đọc & `/IPA/` cho người · Lưu ý kiểm nghe (`§1` / `§3b` / Tầng 8) -->
+### [Tên, số, mã hoặc thuật ngữ]
+- **Dạng đọc TTS:** [Chữ đọc đã chuẩn hóa trong TTS]
+- **Hướng dẫn đọc & `/IPA/` cho người:** [Cách đọc nhấn âm tiết + `/IPA/`]
+- **Lưu ý kiểm nghe (`§1` / `§3b` / Tầng 8):** [Vị trí beat cần nghe lại khi có take]
 
 ---
 
@@ -62,10 +85,21 @@ Rà tên, địa danh, số, mã và thuật ngữ dễ nhầm. Ghi cách đọc
 - **Quy tắc chia từng câu ngắn bắt buộc:** Tách toàn bộ lời dẫn thành **từng câu ngắn độc lập** (khuyến nghị `<= 15–18` từ/câu với EN hoặc `1` ý trọn vẹn ngắn gọn với VI). Mỗi câu ngắn có một mã câu ổn định (`T01`, `T02`...) và xuất thành **một tệp âm thanh riêng** đặt tên theo mã đó (`T01_narrator_b01_01.mp3`), tuyệt đối **không** nhúng `[ ]` hay `<break>` vào bảng chữ sạch này, và **không gộp 2–3 câu hoặc câu dài nhiều mệnh đề vào chung một mã**.
 - **Khoảng nghỉ đặt ngoài tệp:** Khoảng nghỉ giữa các câu **không** nhúng vào tệp: ghi bằng giây ở storyboard và đặt bằng `start` trên track `voice` của `timeline.json`. Video làm trước `D-212` giữ một tệp giọng liền (`D-211`).
 
-| Mã | Beat | Người nói | Lời | Tệp | Chỉ dẫn sắc thái (Delivery Cue) |
-| :--- | :---: | :---: | :--- | :--- | :--- |
-| `T01` | `B01` | Narrator | <Câu ngắn 1 — đúng 1 ý độc lập, không gộp nhiều câu dài thành một khối.> | `T01_narrator_b01_01.mp3` | [Mở nhịp nhẹ, tò mò tự nhiên] |
-| `T02` | `B01` | Narrator | <Câu ngắn 2 — tách riêng câu kế tiếp để dễ căn nhịp và khoảng nghỉ.> | `T02_narrator_b01_02.mp3` | [Kể mạch lạc, giữ đúng nhấn chữ] |
+<!-- PARSER_CONTRACT (check_voice_sync.py): mỗi câu là một tiểu mục có tiêu đề đúng dạng `### \`T01\`` (mã Tnn trong dấu huyền, không in đậm), theo sau là các gạch đầu dòng. Bắt buộc đúng nhãn `- **Lời:** <chữ sạch>` và `- **Tệp:** \`tên-tệp\``; các nhãn khác (Beat, Người nói, Chỉ dẫn sắc thái) tự do. Bảng cũ vẫn được đọc cho các video đã tạo. -->
+<!-- Trường: Mã · Beat · Người nói · Lời · Tệp · Chỉ dẫn sắc thái (Delivery Cue) -->
+### `T01`
+- **Beat:** `B01`
+- **Người nói:** Narrator
+- **Lời:** <Câu ngắn 1 — đúng 1 ý độc lập, không gộp nhiều câu dài thành một khối.>
+- **Tệp:** `T01_narrator_b01_01.mp3`
+- **Chỉ dẫn sắc thái:** [Mở nhịp nhẹ, tò mò tự nhiên]
+
+### `T02`
+- **Beat:** `B01`
+- **Người nói:** Narrator
+- **Lời:** <Câu ngắn 2 — tách riêng câu kế tiếp để dễ căn nhịp và khoảng nghỉ.>
+- **Tệp:** `T02_narrator_b01_02.mp3`
+- **Chỉ dẫn sắc thái:** [Kể mạch lạc, giữ đúng nhấn chữ]
 
 ---
 
@@ -92,11 +126,23 @@ Rà tên, địa danh, số, mã và thuật ngữ dễ nhầm. Ghi cách đọc
 
 ## 5. Thời lượng & Trạng thái Nghe (`AA-23`)
 
-| Hạng mục | Kết quả / trạng thái | Minh chứng |
-| :--- | :--- | :--- |
-| Thời lượng tính | [Tạm tính theo `05` và `AA-23`] | [Phiên bản, số đơn vị, tốc độ và cửa sổ beat] |
-| Giọng thử | [Chưa đo / số giây đo] | [Giọng, model, tệp và đoạn đo nếu có] |
-| Giọng đúng cấu hình | [Chưa đo / số giây đo] | [Giọng, model, tệp và đoạn đo nếu có] |
-| Nghe kiểm tra | [Chưa nghe / người nghe và kết quả] | [Tệp hoặc take đã nghe và các điểm về phát âm, độ rõ, nhịp, diễn xuất] |
+<!-- Trường: Hạng mục · Kết quả / trạng thái · Minh chứng -->
+### Thời lượng tính
+- **Kết quả / trạng thái:** [Tạm tính theo `05` và `AA-23`]
+- **Minh chứng:** [Phiên bản, số đơn vị, tốc độ và cửa sổ beat]
+
+### Giọng thử
+- **Kết quả / trạng thái:** [Chưa đo / số giây đo]
+- **Minh chứng:** [Giọng, model, tệp và đoạn đo nếu có]
+
+### Giọng đúng cấu hình
+- **Kết quả / trạng thái:** [Chưa đo / số giây đo]
+- **Minh chứng:** [Giọng, model, tệp và đoạn đo nếu có]
+
+### Nghe kiểm tra
+- **Kết quả / trạng thái:** [Chưa nghe / người nghe và kết quả]
+- **Minh chứng:** [Tệp hoặc take đã nghe và các điểm về phát âm, độ rõ, nhịp, diễn xuất]
+
+### Phần còn lại của mục
 
 **Bàn giao phụ thuộc được phép:** [Hạng mục, tầng chịu trách nhiệm, kết quả cần xác minh và cách xử lý nếu không đạt. Giữ các cổng Owner hiện hành.]

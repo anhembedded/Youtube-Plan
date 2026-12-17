@@ -1,4 +1,5 @@
 # Bảng Theo dõi Tiến độ Video (Video Production Tracking)
+<!-- LAYOUT: SECTIONS — không dùng bảng Markdown; dùng tiểu mục `###` và gạch đầu dòng (D-237, tables_to_sections.py) -->
 
 - **Video:** {{VIDEO_TITLE}} (`{{VIDEO_SLUG}}`)
 - **Ngách:** {{NICHE_NAME}}
@@ -9,11 +10,30 @@
 
 ## 1. Tiến độ Cấp Đề tài Dùng chung (Cổng QG-0 đến QG-2)
 
-| Cổng | Tên cổng | Hồ sơ đầu ra | Phụ trách | Trạng thái (`PASS` / `CONDITIONAL PASS` / `REVISE` / `HOLD` / `PIVOT` / `REJECT` / `BLOCKED`) | Ngày hoàn thành | Ghi chú & Biên bản |
-| :---: | :--- | :--- | :---: | :---: | :---: | :--- |
-| **QG-0** | Đề tài & Bản sắc Ngách | `topic-pool/Topic-Pool.md` | Biên tập | 🟢 PASS | {{DATE}} | Đã duyệt đề tài |
-| **QG-1** | Định hướng Biên tập | `01_EDITORIAL_DIRECTION.md` | Biên kịch | ⚪ Pending | — | Chờ lập định hướng (ghi rõ điều kiện nếu `CONDITIONAL PASS`) |
-| **QG-2** | Sổ Bằng chứng & Nguồn | `02_SOURCE_DOSSIER.md` | Nghiên cứu | ⚪ Pending | — | Chờ kiểm tra nguồn & đóng điều kiện `QG-1` (nếu có) |
+<!-- Trường: Cổng · Tên cổng · Hồ sơ đầu ra · Phụ trách · Trạng thái (`PASS` / `CONDITIONAL PASS` / `REVISE` / `HOLD` / `PIVOT` / `REJECT` / `BLOCKED`) · Ngày hoàn thành · Ghi chú & Biên bản -->
+### QG-0
+- **Tên cổng:** Đề tài & Bản sắc Ngách
+- **Hồ sơ đầu ra:** `topic-pool/Topic-Pool.md`
+- **Phụ trách:** Biên tập
+- **Trạng thái (`PASS` / `CONDITIONAL PASS` / `REVISE` / `HOLD` / `PIVOT` / `REJECT` / `BLOCKED`):** 🟢 PASS
+- **Ngày hoàn thành:** {{DATE}}
+- **Ghi chú & Biên bản:** Đã duyệt đề tài
+
+### QG-1
+- **Tên cổng:** Định hướng Biên tập
+- **Hồ sơ đầu ra:** `01_EDITORIAL_DIRECTION.md`
+- **Phụ trách:** Biên kịch
+- **Trạng thái (`PASS` / `CONDITIONAL PASS` / `REVISE` / `HOLD` / `PIVOT` / `REJECT` / `BLOCKED`):** ⚪ Pending
+- **Ngày hoàn thành:** —
+- **Ghi chú & Biên bản:** Chờ lập định hướng (ghi rõ điều kiện nếu `CONDITIONAL PASS`)
+
+### QG-2
+- **Tên cổng:** Sổ Bằng chứng & Nguồn
+- **Hồ sơ đầu ra:** `02_SOURCE_DOSSIER.md`
+- **Phụ trách:** Nghiên cứu
+- **Trạng thái (`PASS` / `CONDITIONAL PASS` / `REVISE` / `HOLD` / `PIVOT` / `REJECT` / `BLOCKED`):** ⚪ Pending
+- **Ngày hoàn thành:** —
+- **Ghi chú & Biên bản:** Chờ kiểm tra nguồn & đóng điều kiện `QG-1` (nếu có)
 
 ---
 
@@ -21,12 +41,54 @@
 
 *Quy ước luồng cổng: `QG-3` (Đạo diễn / 🔴 **HG-1**) $\rightarrow$ `QG-4` (Cấu trúc) $\rightarrow$ `QG-5` (Kịch bản 3 lượt) $\rightarrow$ `QG-6` (Storyboard & Audio Plan) $\rightarrow$ `QG-7` (Phản biện độc lập 5 vai) $\rightarrow$ 🔴 **HG-2 (Owner duyệt Storyboard + Audio Dry-run)** $\rightarrow$ Sản xuất kỹ thuật $\rightarrow$ 🔴 **HG-3 (QG-8: Owner duyệt bản dựng .mp4)**.*
 
-| Biến thể | Cổng QG-3 / 🔴 HG-1 (Đạo diễn) | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Bản ngắn EN (`short/en`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
-| **Bản ngắn VI (`short/vi`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
-| **Bản dài EN (`long/en`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
-| **Bản dài VI (`long/vi`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+<!-- Mỗi cổng một tiểu mục, mỗi biến thể một dòng, để so sánh các biến thể cạnh nhau. Xóa dòng của biến thể không dùng. -->
+### QG-3 / 🔴 HG-1 (Đạo diễn)
+- **short/en:** ⚪ Pending
+- **short/vi:** ⚪ Pending
+- **long/en:** ⚪ Pending
+- **long/vi:** ⚪ Pending
+
+### QG-4 (Cấu trúc)
+- **short/en:** ⚪ Pending
+- **short/vi:** ⚪ Pending
+- **long/en:** ⚪ Pending
+- **long/vi:** ⚪ Pending
+
+### QG-5 (Kịch bản)
+- **short/en:** ⚪ Pending
+- **short/vi:** ⚪ Pending
+- **long/en:** ⚪ Pending
+- **long/vi:** ⚪ Pending
+
+### QG-6 (Storyboard/Âm thanh)
+- **short/en:** ⚪ Pending
+- **short/vi:** ⚪ Pending
+- **long/en:** ⚪ Pending
+- **long/vi:** ⚪ Pending
+
+### QG-7 (Phản biện 5 vai)
+- **short/en:** ⚪ Pending
+- **short/vi:** ⚪ Pending
+- **long/en:** ⚪ Pending
+- **long/vi:** ⚪ Pending
+
+### 🔴 HG-2 (Owner duyệt Gói Tiền kỳ)
+- **short/en:** ⚪ Pending
+- **short/vi:** ⚪ Pending
+- **long/en:** ⚪ Pending
+- **long/vi:** ⚪ Pending
+
+### Dựng vidkit / Thu âm
+- **short/en:** ⚪ Pending
+- **short/vi:** ⚪ Pending
+- **long/en:** ⚪ Pending
+- **long/vi:** ⚪ Pending
+
+### 🔴 HG-3 / QG-8 (QC & Duyệt xuất bản)
+- **short/en:** ⚪ Pending
+- **short/vi:** ⚪ Pending
+- **long/en:** ⚪ Pending
+- **long/vi:** ⚪ Pending
 
 ---
 
@@ -41,14 +103,23 @@
 
 ## 4. Lịch sử Quay lui (Backtrack History)
 
-| Ngày | Biến thể | Từ Cổng | Về Cổng | Lý do quay lui | Hành động khắc phục | Trạng thái sau quay lui |
-| :---: | :---: | :---: | :---: | :--- | :--- | :---: |
-| — | — | — | — | Không có | — | — |
+<!-- Trường: Ngày · Biến thể · Từ Cổng · Về Cổng · Lý do quay lui · Hành động khắc phục · Trạng thái sau quay lui -->
+### Dòng 1
+- **Biến thể:** —
+- **Từ Cổng:** —
+- **Về Cổng:** —
+- **Lý do quay lui:** Không có
+- **Hành động khắc phục:** —
+- **Trạng thái sau quay lui:** —
 
 ---
 
 ## 5. Nhật ký Thời gian Thực tế (Time Tracking)
 
-| Ngày | Biến thể | Khâu công việc | Số giờ | Người thực hiện | Sản phẩm đạt được |
-| :---: | :---: | :--- | :---: | :--- | :--- |
-| {{DATE}} | Chung | Khởi tạo thư mục và nghiên cứu sơ bộ | 1.0 | Biên tập viên | Hồ sơ ban đầu |
+<!-- Trường: Ngày · Biến thể · Khâu công việc · Số giờ · Người thực hiện · Sản phẩm đạt được -->
+### {{DATE}}
+- **Biến thể:** Chung
+- **Khâu công việc:** Khởi tạo thư mục và nghiên cứu sơ bộ
+- **Số giờ:** 1.0
+- **Người thực hiện:** Biên tập viên
+- **Sản phẩm đạt được:** Hồ sơ ban đầu

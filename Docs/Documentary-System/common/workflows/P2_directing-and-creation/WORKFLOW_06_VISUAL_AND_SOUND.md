@@ -14,7 +14,7 @@ You are the Visual Director (cinematographer & information designer) and Sound D
 
 ## MISSION
 - Lock the active **Format Storyboard & Audio Profile** (`Profile A: Short 9:16` vs. `Profile B: Long 16:9`) before designing shots.
-- Translate the Layer 5 script into a 10-field visual storyboard anchored by `Beat & Anchor Cue` (for clean multi-language retiming) and explicit `Visual Purpose` tags (`[HOOK-CONTRAST]`, `[PROOF]`, `[ORIENTATION]`, `[SCALE]`, `[METAPHOR]`, `[BREATH]`).
+- Translate the Layer 5 script into a shot-by-shot visual storyboard (`Shot ID` + nine fields) anchored by `Beat & Anchor Cue` (for clean multi-language retiming) and explicit `Visual Purpose` tags (`[HOOK-CONTRAST]`, `[PROOF]`, `[ORIENTATION]`, `[SCALE]`, `[METAPHOR]`, `[BREATH]`).
 - Choose FX after the treatment. Use the catalog for known techniques and the existing spec, `[TECH-REQUEST]` and `FALLBACK` process for new techniques.
 - Enforce Visual Integrity classification (`T1`–`T6`, plus `T8` only on niche-authorized illustration tracks, with target-language labels) and the absolute ban on AI-generated archival fakes `[RED-04]` (`T7`).
 - Render `preview/Sxx_preview.jpg` frames, build the HTML review page, run the `60–90 s` moving-preview audit (for all Long 16:9 videos), and hand off to Layer 7 (`QG-7`) before 🔴 `HG-2`.
@@ -80,8 +80,8 @@ Declare `ACTIVE_STORYBOARD_PROFILE` at the top of `06_VISUAL_STORYBOARD.md` and 
 
 ## PROCEDURE (Strict Linear Order: Step 0 → Step 7)
 0. **Step 0 — Lock Format Profile & Inventory Stock:** Bind inputs `03`–`05b`, niche requirements and stock. Lock the format. State the audiovisual aim of each sequence and how it connects to the opening, approved payoffs and ending. Choose FX and sound stock after setting that treatment.
-1. **Step 1 — Build the 10-Field Storyboard (`06_VISUAL_STORYBOARD.md`):**
-   Divide the script into shots per the active **Format Profile** and complete all 10 columns (preserving exact parser compatibility with `storyboard_html.py` and `craft_signals.py`):
+1. **Step 1 — Build the Shot-by-Shot Storyboard (`06_VISUAL_STORYBOARD.md`):** *(templates use sections, not tables: one `### Snn` sub-section per shot with the nine `- **Label:** value` bullets in the order of the template's `PARSER_CONTRACT`; videos made before 2026-12-17 keep the 10-column table, and the tools read both)*
+   Divide the script into shots per the active **Format Profile** and complete the heading and all nine fields (item 1 is the `### Snn` heading, items 2–10 are the bullets; preserving exact parser compatibility with `storyboard_html.py` and `craft_signals.py`):
    1. `Shot ID` (`**S01**`, `**S02**`...).
    2. `Beat & Anchor Cue` (`B01 · "<approved language-specific trigger phrase>"` or `B01 · VO=N/A` for a visual-only window. Keep beat IDs stable and map adaptations to their own approved language anchors).
    3. `Target Duration & Window` (`0:00 - 0:04 (~4s)` — start with `m:ss - m:ss` reference timestamps from the baseline track).
@@ -117,7 +117,7 @@ Declare `ACTIVE_STORYBOARD_PROFILE` at the top of `06_VISUAL_STORYBOARD.md` and 
    - Verify all 10 `[QG6-CRIT-1..10]` criteria, update `TRACKING.md`, and hand the package to Layer 7 (`WORKFLOW_07_EDITORIAL_REVIEW.md`) before 🔴 `HG-2`.
 
 ## OUTPUT
-- `[format]/06_VISUAL_STORYBOARD.md` (or in `[format]/[lang]/`): 10-field shot table with `ACTIVE_STORYBOARD_PROFILE`, `Visual Purpose` tags, alternatives table (§2b), open dependency table (§3.1), and `QG-6` checklist.
+- `[format]/06_VISUAL_STORYBOARD.md` (or in `[format]/[lang]/`): shot-by-shot storyboard (one section per shot; older videos keep the table) with `ACTIVE_STORYBOARD_PROFILE`, `Visual Purpose` tags, alternatives table (§2b), open dependency table (§3.1), and `QG-6` checklist.
 - `[format]/06b_AUDIO_DESIGN.md` (or in `[format]/[lang]/`): listening plan with stock and provenance verification and timed silence cues where used.
 - `preview/Sxx_preview.jpg` & `06_VISUAL_STORYBOARD_review.html` (plus `60–90 s` moving preview for Long 16:9).
 

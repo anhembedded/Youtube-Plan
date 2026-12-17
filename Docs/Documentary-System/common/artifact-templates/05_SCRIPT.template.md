@@ -1,4 +1,5 @@
 # 05 — Kịch bản Hoàn chỉnh (Full Script)
+<!-- LAYOUT: SECTIONS — không dùng bảng Markdown; dùng tiểu mục `###` và gạch đầu dòng (D-237, tables_to_sections.py) -->
 
 <!-- SCHEMA: FULL_SCRIPT_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, LANG, LANG_ROLE, NICHE_NAME, DATE, STATUS -->
@@ -18,11 +19,30 @@
 ## 1. Nhật ký Ba Lượt Viết & Sàng lọc Nhịp câu (Pass Log & `check_narration.py` Vector)
 
 <!-- REQUIRED: THREE_PASS_LOG_TABLE -->
-| Lượt viết (Pass) | Mục tiêu trọng tâm | Số đơn vị lời | Đơn vị/phút nếu dùng | Ngày hoàn thành | Ghi chú thay đổi & Kiểm định |
-| :--- | :--- | :---: | :---: | :---: | :--- |
-| **Pass A: Structure, Meaning & Evidence** | Triển khai engine, bối cảnh cần thiết, đối chứng, quan hệ chứng cứ và mốc đã duyệt. Giữ cửa sổ beat và phân công lời/hình. | [số đếm] | — | {{DATE}} | [ghi chú] |
-| **Pass B: Narrative Craft & Niche Voice** | Phát triển giọng đã duyệt bằng chi tiết có nguồn, hình ảnh, câu chuyển, nhịp và cảm xúc phù hợp. Giữ quy nguồn và mức chắc chắn. | [số đếm] | — | {{DATE}} | [ghi chú] |
-| **Pass C: Editorial Refinement & Listening Experience** | Gỡ vướng khi nghe và bỏ lời thừa. Giữ câu đóng góp mạch kể, khả năng quan sát, ý nghĩa con người, không khí, cảm xúc hoặc giọng riêng. Đối chiếu thời lượng với Tầng 4. | [số đếm] | [tốc độ] | {{DATE}} | [ghi chú] |
+
+<!-- Trường: Lượt viết (Pass) · Mục tiêu trọng tâm · Số đơn vị lời · Đơn vị/phút nếu dùng · Ngày hoàn thành · Ghi chú thay đổi & Kiểm định -->
+### Pass A: Structure, Meaning & Evidence
+- **Mục tiêu trọng tâm:** Triển khai engine, bối cảnh cần thiết, đối chứng, quan hệ chứng cứ và mốc đã duyệt. Giữ cửa sổ beat và phân công lời/hình.
+- **Số đơn vị lời:** [số đếm]
+- **Đơn vị/phút nếu dùng:** —
+- **Ngày hoàn thành:** {{DATE}}
+- **Ghi chú thay đổi & Kiểm định:** [ghi chú]
+
+### Pass B: Narrative Craft & Niche Voice
+- **Mục tiêu trọng tâm:** Phát triển giọng đã duyệt bằng chi tiết có nguồn, hình ảnh, câu chuyển, nhịp và cảm xúc phù hợp. Giữ quy nguồn và mức chắc chắn.
+- **Số đơn vị lời:** [số đếm]
+- **Đơn vị/phút nếu dùng:** —
+- **Ngày hoàn thành:** {{DATE}}
+- **Ghi chú thay đổi & Kiểm định:** [ghi chú]
+
+### Pass C: Editorial Refinement & Listening Experience
+- **Mục tiêu trọng tâm:** Gỡ vướng khi nghe và bỏ lời thừa. Giữ câu đóng góp mạch kể, khả năng quan sát, ý nghĩa con người, không khí, cảm xúc hoặc giọng riêng. Đối chiếu thời lượng với Tầng 4.
+- **Số đơn vị lời:** [số đếm]
+- **Đơn vị/phút nếu dùng:** [tốc độ]
+- **Ngày hoàn thành:** {{DATE}}
+- **Ghi chú thay đổi & Kiểm định:** [ghi chú]
+
+### Phần còn lại của mục
 
 - **Tổng đơn vị lời bản cuối:** `[số đếm]` đơn vị đọc chuẩn TTS (`đơn vị đọc mở gạch nối` / `[token]` cách trắng) trên **`[N]` câu ngắn (`T01..Tnn`)** — chia từng câu ngắn độc lập, không gộp nhiều câu thành 1 khối TTS (`D-212`).
 - **Thời lượng (`AA-23`):**
@@ -68,25 +88,58 @@
 
 <!-- RULES: Không đánh dấu PASS/FAIL máy móc; kiểm từ góc nhìn khán giả lần đầu ("Do not assume prior knowledge unless the script explicitly establishes it") và chỉ rõ Beat/Câu cho mọi giả định hoặc sai lệch thời lượng/chứng cứ phát hiện được. -->
 
-| Mã `AA-nn` | Vị trí (`Beat / Câu`) | Phát hiện giả định (Kịch bản đang mặc định gì?) | Mức độ (`High` / `Medium` / `Low`) | Đề xuất & Trạng thái xử lý |
-| :---: | :---: | :--- | :---: | :--- |
-| `AA-03` | `B06` | [Ví dụ: Nhắc tên đế chế/địa danh chưa định vị bối cảnh] | `Medium` | [Đã thêm câu định vị ngắn trước khi dùng / Hoặc ghi chú bàn giao `AA-07` cho Tầng 6] |
+<!-- Trường: Mã `AA-nn` · Vị trí (`Beat / Câu`) · Phát hiện giả định (Kịch bản đang mặc định gì?) · Mức độ (`High` / `Medium` / `Low`) · Đề xuất & Trạng thái xử lý -->
+### `AA-03`
+- **Vị trí (`Beat / Câu`):** `B06`
+- **Phát hiện giả định:** [Ví dụ: Nhắc tên đế chế/địa danh chưa định vị bối cảnh]
+- **Mức độ (`High` / `Medium` / `Low`):** `Medium`
+- **Đề xuất & Trạng thái xử lý:** [Đã thêm câu định vị ngắn trước khi dùng / Hoặc ghi chú bàn giao `AA-07` cho Tầng 6]
 
 ## 2c. Đọc Liên tục & Đánh giá Nghệ thuật Lời dẫn (`Cold Read`, `Expressive Read` & `8` Chiều Nghệ thuật · [D-218](../../../Decisions/D-218_upgrade-layer-5-narrative-connectivity-expressive-scriptwriting-and-qg5.md))
 
 - **Cold Read (đọc liên tục toàn `§3b`, bỏ qua Audio Tags / mã Beat / tên shot / ghi chú kỹ thuật):** [Ghi nhận dòng suy nghĩ có liền mạch tự nhiên từ `T01` tới câu kết không; điểm nào bị đứt hoặc mang dáng văn tài liệu]
 - **Expressive Read (đọc thử khả năng diễn xuất của chính lời thoại trước khi gắn tag):** [Ghi nhận những câu tự mở cơ hội nhấn/hạ giọng, đặt câu hỏi tò mò, ngập ngừng tự nhiên hoặc *dry wit* hợp ngách; điểm nào phẳng/dựa tag]
 
-| Chiều đánh giá | Ghi nhận thực tế & Câu dẫn chứng | Câu / đoạn yếu đã phát hiện & Đề xuất sửa cụ thể | Trạng thái |
-| :--- | :--- | :--- | :---: |
-| 1. Narrative Connectivity | [Semantic bridges / curiosity pull giữa beat] | [Ví dụ `Txx -> Tyy`: trước vs. sau] | [ ] |
-| 2. Natural Spoken Language | [Văn nói, *contractions*, nhịp thở] | [Chỉ rõ câu cứng/hàn lâm & cách sửa] | [ ] |
-| 3. Narrator Personality | [Khớp cá tính ngách đã duyệt] | [Chỉ rõ đoạn mất giọng & cách sửa] | [ ] |
-| 4. Emotional Range | [Chuyển dịch tông tôn trọng – tò mò – suy ngẫm] | [Chỉ rõ chỗ phẳng hoặc lạm dụng/đùa sai chỗ] | [ ] |
-| 5. Entertainment Value | [Sức kéo khán giả nghe tiếp, không giảng bài] | [Đoạn khô & phương án làm sống động] | [ ] |
-| 6. Humor & Wit Opportunities | [Cơ hội *dry wit / observational contrast* đúng phạm vi ngách; N/A nếu ngách nghiêm trang] | [Ví dụ câu chỉnh; giữ 0 đùa cợt trên thương vong/nạn nhân] | [ ] |
-| 7. Setup, Payoff & Callback | [Gieo chi tiết trước & hồi đáp/callback cuối] | [Nêu cặp beat gieo–trả đã nối] | [ ] |
-| 8. Performability | [Khả năng diễn đạt bằng wording tự nhiên theo `D-212`] | [Câu phải viết lại thay vì trông chờ Audio Tags] | [ ] |
+<!-- Trường: Chiều đánh giá · Ghi nhận thực tế & Câu dẫn chứng · Câu / đoạn yếu đã phát hiện & Đề xuất sửa cụ thể · Trạng thái -->
+### 1. Narrative Connectivity
+- **Ghi nhận thực tế & Câu dẫn chứng:** [Semantic bridges / curiosity pull giữa beat]
+- **Câu / đoạn yếu đã phát hiện & Đề xuất sửa cụ thể:** [Ví dụ `Txx -> Tyy`: trước vs. sau]
+- **Trạng thái:** [ ]
+
+### 2. Natural Spoken Language
+- **Ghi nhận thực tế & Câu dẫn chứng:** [Văn nói, *contractions*, nhịp thở]
+- **Câu / đoạn yếu đã phát hiện & Đề xuất sửa cụ thể:** [Chỉ rõ câu cứng/hàn lâm & cách sửa]
+- **Trạng thái:** [ ]
+
+### 3. Narrator Personality
+- **Ghi nhận thực tế & Câu dẫn chứng:** [Khớp cá tính ngách đã duyệt]
+- **Câu / đoạn yếu đã phát hiện & Đề xuất sửa cụ thể:** [Chỉ rõ đoạn mất giọng & cách sửa]
+- **Trạng thái:** [ ]
+
+### 4. Emotional Range
+- **Ghi nhận thực tế & Câu dẫn chứng:** [Chuyển dịch tông tôn trọng – tò mò – suy ngẫm]
+- **Câu / đoạn yếu đã phát hiện & Đề xuất sửa cụ thể:** [Chỉ rõ chỗ phẳng hoặc lạm dụng/đùa sai chỗ]
+- **Trạng thái:** [ ]
+
+### 5. Entertainment Value
+- **Ghi nhận thực tế & Câu dẫn chứng:** [Sức kéo khán giả nghe tiếp, không giảng bài]
+- **Câu / đoạn yếu đã phát hiện & Đề xuất sửa cụ thể:** [Đoạn khô & phương án làm sống động]
+- **Trạng thái:** [ ]
+
+### 6. Humor & Wit Opportunities
+- **Ghi nhận thực tế & Câu dẫn chứng:** [Cơ hội *dry wit / observational contrast* đúng phạm vi ngách; N/A nếu ngách nghiêm trang]
+- **Câu / đoạn yếu đã phát hiện & Đề xuất sửa cụ thể:** [Ví dụ câu chỉnh; giữ 0 đùa cợt trên thương vong/nạn nhân]
+- **Trạng thái:** [ ]
+
+### 7. Setup, Payoff & Callback
+- **Ghi nhận thực tế & Câu dẫn chứng:** [Gieo chi tiết trước & hồi đáp/callback cuối]
+- **Câu / đoạn yếu đã phát hiện & Đề xuất sửa cụ thể:** [Nêu cặp beat gieo–trả đã nối]
+- **Trạng thái:** [ ]
+
+### 8. Performability
+- **Ghi nhận thực tế & Câu dẫn chứng:** [Khả năng diễn đạt bằng wording tự nhiên theo `D-212`]
+- **Câu / đoạn yếu đã phát hiện & Đề xuất sửa cụ thể:** [Câu phải viết lại thay vì trông chờ Audio Tags]
+- **Trạng thái:** [ ]
 
 ## 3. Rà soát Tiêu chuẩn Cổng QG-5 (Evaluation Matrix)
 

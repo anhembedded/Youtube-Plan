@@ -495,5 +495,14 @@ class TestTaskContractValidation(unittest.TestCase):
         self.assertTrue(any("runnable command or deterministic check in backticks" in r for r in res_vague), res_vague)
 
 
+class TestCountTables(unittest.TestCase):
+    def test_counts_tables_outside_code_fences_only(self):
+        doc = "# T\n\n| a | b |\n| :--- | :--- |\n| 1 | 2 |\n\n```text\n| x | y |\n| :-- | :-- |\n```\n\n| c |\n|---|\n| 3 |\n"
+        self.assertEqual(check_docs.count_tables(doc), 2)
+
+    def test_sections_and_bullets_have_no_table(self):
+        self.assertEqual(check_docs.count_tables("### S01\n- **A:** 1 | 2\n- **B:** x\n"), 0)
+
+
 if __name__ == "__main__":
     unittest.main()

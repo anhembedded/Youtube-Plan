@@ -1,4 +1,5 @@
 # 07 — Báo cáo Phản biện Độc lập 5 Vai (Five-Role Review Report)
+<!-- LAYOUT: SECTIONS — không dùng bảng Markdown; dùng tiểu mục `###` và gạch đầu dòng (D-237, tables_to_sections.py) -->
 
 <!-- SCHEMA: REVIEW_REPORT_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS, HG2_APPROVAL -->
@@ -17,11 +18,18 @@
 
 ## 0. Kết quả Sàng lọc Cơ học Trước Phản biện (Mechanical Screening Summary)
 
-| Công cụ / Hạng mục kiểm cơ học | Kết quả chạy thực tế | Bằng chứng / Ghi chú xử lý |
-| :--- | :---: | :--- |
-| `check_narration.py` (Độ dài câu, chuỗi câu đồng độ dài, từ nối công thức, AI opener) | [`0 REVIEW` / `n REVIEW (đã giải trình)`] | `Sentence lengths:` [Dán chuỗi độ dài câu & kiểm tra không quá 3 câu cùng nhóm độ dài liên tiếp] |
-| `craft_signals.py` (Tín hiệu nhịp dựng, chữ trên hình, độ đa dạng hiệu ứng) | [`PASS` / `n cảnh báo đã phân loại PROBLEM / JUSTIFIED`] | [Tóm tắt các mã `CR-nn`] |
-| `check_stock.py` & Khung xem trước `preview/Sxx_preview.jpg` | [`100% shot có frame xem trước, 0 thiếu file`] | [Tổng số shot `S01..Snn` đã mở kiểm bằng mắt] |
+<!-- Trường: Công cụ / Hạng mục kiểm cơ học · Kết quả chạy thực tế · Bằng chứng / Ghi chú xử lý -->
+### `check_narration.py` (Độ dài câu, chuỗi câu đồng độ dài, từ nối công thức, AI opener)
+- **Kết quả chạy thực tế:** [`0 REVIEW` / `n REVIEW (đã giải trình)`]
+- **Bằng chứng / Ghi chú xử lý:** `Sentence lengths:` [Dán chuỗi độ dài câu & kiểm tra không quá 3 câu cùng nhóm độ dài liên tiếp]
+
+### `craft_signals.py` (Tín hiệu nhịp dựng, chữ trên hình, độ đa dạng hiệu ứng)
+- **Kết quả chạy thực tế:** [`PASS` / `n cảnh báo đã phân loại PROBLEM / JUSTIFIED`]
+- **Bằng chứng / Ghi chú xử lý:** [Tóm tắt các mã `CR-nn`]
+
+### `check_stock.py` & Khung xem trước `preview/Sxx_preview.jpg`
+- **Kết quả chạy thực tế:** [`100% shot có frame xem trước, 0 thiếu file`]
+- **Bằng chứng / Ghi chú xử lý:** [Tổng số shot `S01..Snn` đã mở kiểm bằng mắt]
 
 ---
 
@@ -66,9 +74,16 @@
 <!-- REQUIRED: DEFECT_LOG_TABLE -->
 <!-- FIELD_SCHEMA: Error_ID, Location, Reviewer_Role, Severity (Critical/Major/Minor), Defect_And_Mechanism, Consequence, Proposed_Fix, Trade_Off, Status -->
 
-| Mã lỗi | Vị trí (`Beat` / `Shot` / `Line`) | Vai phản biện | Mức độ (`Critical` / `Major` / `Minor`) | Mô tả lỗi & Cơ chế gốc | Hệ quả nếu giữ nguyên | Đề xuất xử lý | Đánh đổi (Trade-off) | Trạng thái |
-| :---: | :---: | :---: | :---: | :--- | :--- | :--- | :--- | :---: |
-| `ERR-01` | [Ví dụ: `B01` / `S01`] | [Role 1–5] | [Critical / Major / Minor] | [Mô tả lỗi & cơ chế gốc] | [Tác động tới giữ chân / độ tin cậy / bản quyền] | [Hướng sửa cụ thể] | [Chi phí / ảnh hưởng dây chuyền] | [`Open` / `🟢 Đã sửa`] |
+<!-- Trường: Mã lỗi · Vị trí (`Beat` / `Shot` / `Line`) · Vai phản biện · Mức độ (`Critical` / `Major` / `Minor`) · Mô tả lỗi & Cơ chế gốc · Hệ quả nếu giữ nguyên · Đề xuất xử lý · Đánh đổi (Trade-off) · Trạng thái -->
+### `ERR-01`
+- **Vị trí (`Beat` / `Shot` / `Line`):** [Ví dụ: `B01` / `S01`]
+- **Vai phản biện:** [Role 1–5]
+- **Mức độ (`Critical` / `Major` / `Minor`):** [Critical / Major / Minor]
+- **Mô tả lỗi & Cơ chế gốc:** [Mô tả lỗi & cơ chế gốc]
+- **Hệ quả nếu giữ nguyên:** [Tác động tới giữ chân / độ tin cậy / bản quyền]
+- **Đề xuất xử lý:** [Hướng sửa cụ thể]
+- **Đánh đổi:** [Chi phí / ảnh hưởng dây chuyền]
+- **Trạng thái:** [`Open` / `🟢 Đã sửa`]
 
 ---
 

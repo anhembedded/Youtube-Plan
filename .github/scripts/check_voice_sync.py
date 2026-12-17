@@ -42,6 +42,11 @@ SEC3B_ROW_RE = re.compile(
     re.MULTILINE,
 )
 
+# §3b as sections (tables_to_sections.py): "#### `T01`" then bullets "- **Lời:** text" and "- **Tệp:** `file.wav`"
+SEC3B_HEAD_RE = re.compile(r"^#{3,6}\s+`(T\d+)`(?:\s*\([^)]+\))?\s*$", re.MULTILINE)
+SEC3B_TEXT_RE = re.compile(r"^-\s+\*\*L\u1eddi:\*\*[ \t]*(.*)$", re.MULTILINE)
+SEC3B_FILE_RE = re.compile(r"^-\s+\*\*T\u1ec7p:\*\*[ \t]*`([^`]+)`", re.MULTILINE)
+
 # §4 clean ```text blocks
 SEC4_BLOCK_RE = re.compile(
     r"\*\*`(T\d+)`\*\*[^\n]*?->\s*`([^`]+)`[^\n]*\n```text\n(.*?)\n```",
@@ -82,6 +87,15 @@ def parse_05b_sections(text: str) -> dict:
             "text": _norm_spaces(m.group(2)),
             "file": m.group(3).strip(),
         })
+    if not sec3b:   # section form: one sub-section per sentence
+        heads = list(SEC3B_HEAD_RE.finditer(sec3b_txt))
+        for k, h in enumerate(heads):
+            end = heads[k + 1].start() if k + 1 < len(heads) else len(sec3b_txt)
+            nxt = re.search(r"^#{1,6}\s", sec3b_txt[h.end():end], re.MULTILINE)
+            block = sec3b_txt[h.end():h.end() + nxt.start()] if nxt else sec3b_txt[h.end():end]
+            mt, mf = SEC3B_TEXT_RE.search(block), SEC3B_FILE_RE.search(block)
+            if mt and mf:
+                sec3b.append({"tid": h.group(1), "text": _norm_spaces(mt.group(1)), "file": mf.group(1).strip()})
 
     sec4 = []
     for m in SEC4_BLOCK_RE.finditer(sec4_txt):

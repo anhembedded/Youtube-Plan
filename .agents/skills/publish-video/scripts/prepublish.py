@@ -186,14 +186,14 @@ def main():
         linked = re.findall(r'\]\((final/[^)]+\.(?:mkv|mp4))\)', t)
         wrong = [l for l in linked if cut is None or os.path.basename(l) != os.path.basename(cut)]
         row('PP-10', 'Every final/ video link in the Pack points to the cut', 'links: %s' % (sorted(set(os.path.basename(l) for l in linked)) or 'none'), not wrong)
-        st = re.search(r'\| Trạng thái đăng \| (.*?) \|', t)
+        st = re.search(r'\| Trạng thái đăng \| (.*?) \|', t) or re.search(r'^\s*-\s+\*\*Trạng thái đăng:\*\*[ \t]*(.+?)\s*$', t, re.M)
         row('PP-11', 'Status of posting in the Pack (state drift: must match what the owner reported)', (st.group(1)[:90] if st else 'no line'), False, 'REVIEW')
     # PP-12, PP-13: facts comment (D-053): the Pack's trace table covers every F-n the script speaks
     if os.path.exists(pp):
         t = open(pp, encoding='utf-8').read()
         m = re.search(r'^## 0\. .*?(?=^## 1\.)', t, re.M | re.S)
         sec = m.group(0) if m else ''
-        cell = [r for r in re.findall(r'^\|[^\n]*\|\s*$', sec, re.M) if re.search(r'F-\d+', r)]
+        cell = [r for r in re.findall(r'^\|[^\n]*\|\s*$', sec, re.M) if re.search(r'F-\d+', r)] + [r for r in re.findall(r'^\s*-\s+\*\*[^\n]*', sec, re.M) if re.search(r'F-\d+', r)]
         traced = set(re.findall(r'F-\d+', ' '.join(cell)))
         row('PP-12', 'Facts comment trace table (section 0 of the Pack) lists F-n for its lines', ', '.join(sorted(traced)) or 'none', bool(traced))
         scripts = sorted(glob.glob(os.path.join(d, '05_SCRIPT.md'))) if variant else sorted(glob.glob(os.path.join(d, 'S*_*.md')))

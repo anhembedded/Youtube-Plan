@@ -40,6 +40,7 @@ Triết lý: *Military History as Entertainment, Discovery and Understanding* ([
 | **08** | [The Military Doctrines of the Vietnam War](military-doctrines-of-the-vietnam-war/TRACKING.md) | 03 · Military Analysis (`10–15 phút`) | `⚪ QG-0 PASS` — Đã khởi tạo, xếp hàng #8 |
 | **09** | [What Soldiers Carried in the Vietnam War](what-soldiers-carried-in-the-vietnam-war/TRACKING.md) | 01 · Military Encyclopedia (`8–12 phút`) | `⚪ QG-0 PASS` — Đã khởi tạo, xếp hàng #9 |
 | **10** | [What Does It Mean to Win a War?](what-does-it-mean-to-win-a-war/TRACKING.md) | 04 · Memory & Philosophy / Analysis (`Theo nội dung`) | `⚪ QG-0 PASS` — Đã khởi tạo, xếp hàng #10 |
+| **11** | [How Landing Zones Became Traps for Helicopters in the Vietnam War](helicopter-landing-zones-as-traps-vietnam-war/TRACKING.md) *(tên làm việc)* | 03 · Military Analysis *(giả thuyết)* (Long gợi ý `7–8 phút` + Short `45–60 s`) · ngoài series `D-215` | `⚪ QG-0 PASS` — Đã khởi tạo theo yêu cầu Owner (`SRC-642`) |
 
 Cách kết và CTA dùng chung cho ba tập nằm ở [định hướng series §0.6](strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md#06-cách-kết-và-dẫn-xem-tiếp).
 

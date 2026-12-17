@@ -24,6 +24,7 @@ Bể chứa chính thức cho **Series 10 Video Ưu tiên Thử nghiệm (`D-215
 | `EP-08` | [**The Military Doctrines of the Vietnam War**](../Videos/military-doctrines-of-the-vietnam-war/TRACKING.md) | **03 · Military Analysis** (`10–15 phút`) | Phân tích học thuyết, hậu cần & mục tiêu chiến lược | ⚪ `QG-0 PASS` — Đã mở thư mục (xếp hàng #8) |
 | `EP-09` | [**What Soldiers Carried in the Vietnam War**](../Videos/what-soldiers-carried-in-the-vietnam-war/TRACKING.md) | **01 · Military Encyclopedia** (`8–12 phút`) | Khám phá quân trang, vật dụng & đời sống người lính | ⚪ `QG-0 PASS` — Đã mở thư mục (xếp hàng #9) |
 | `EP-10` | [**What Does It Mean to Win a War?**](../Videos/what-does-it-mean-to-win-a-war/TRACKING.md) | **04 · Memory & Philosophy / Analysis** (`Theo nội dung`) | Triết lý chiến thắng & quan hệ quân sự – chính trị | ⚪ `QG-0 PASS` — Đã mở thư mục (xếp hàng #10) |
+| `EP-11` | [**How Landing Zones Became Traps for Helicopters in the Vietnam War** *(tên làm việc; tiêu đề công khai chốt ở `QG-1` theo `D-233`)*](../Videos/helicopter-landing-zones-as-traps-vietnam-war/TRACKING.md) | **03 · Military Analysis** *(giả thuyết)* (`7–8 phút` Long gợi ý + Short `45–60 s`, không phải quota theo `D-163`) | Cách lực lượng Việt Nam khai thác bãi đáp dễ đoán và tán rừng để hạn chế trực thăng; chỉ nói điều nguồn kiểm chứng được (`RED-01`, `RED-02`) | ⚪ `QG-0 PASS` — Đã mở thư mục (ngoài series 10 video `D-215`, Owner yêu cầu `SRC-642`; ý tưởng từ gợi ý AI `SRC-643`, chưa kiểm chứng) |
 
 ---
 

@@ -141,6 +141,16 @@ class TestVoiceSync(unittest.TestCase):
         errs, _ = validate_voice_sync(VALID_DUAL_05B, allow=["dryly"], require_expressive=True, script_text=bad_script)
         self.assertTrue(any("05_SCRIPT vs 05b" in e for e in errs), errs)
 
+    def test_section_form_of_3b_reads_like_the_table(self):
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "Docs", "Documentary-System", "scripts"))
+        from tables_to_sections import convert
+        as_sections = convert(VALID_DUAL_05B)
+        self.assertNotEqual(as_sections, VALID_DUAL_05B)
+        want = validate_voice_sync(VALID_DUAL_05B, allow=["dryly"], require_expressive=True, script_text=SAMPLE_SCRIPT)
+        got = validate_voice_sync(as_sections, allow=["dryly"], require_expressive=True, script_text=SAMPLE_SCRIPT)
+        self.assertEqual(want, got)
+        self.assertEqual(got[0], [], got[0])
+
 
 if __name__ == "__main__":
     unittest.main()

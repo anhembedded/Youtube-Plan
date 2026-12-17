@@ -1,4 +1,5 @@
 # Gói Xuất bản Video (Publishing Package)
+<!-- LAYOUT: SECTIONS — không dùng bảng Markdown; dùng tiểu mục `###` và gạch đầu dòng (D-237, tables_to_sections.py) -->
 
 - **Video:** {{VIDEO_TITLE}} (`{{VIDEO_SLUG}}`)
 - **Định dạng:** {{FORMAT}} (Bản dài 16:9 / Bản ngắn 9:16)
@@ -13,9 +14,12 @@
 
 - **Nguyên tắc:** Lý do khán giả bấm xem đi trước mô tả chủ đề của người làm video; không mặc định lấy tên tập nội bộ (`{{VIDEO_SLUG}}`) làm tiêu đề công khai. Nếu bản gốc đã `PACKAGING-LOCKED`, mọi phương án mới phải ghi rõ là **`Đề xuất cho Owner tại HG-3`** (giữ nguyên bản cắt/thoại đã khóa).
 
-| Đối tượng khán giả (`Ai / Ngữ cảnh`) | Câu hỏi / nhu cầu tự nhiên | Bề mặt chính & phụ (`Search / Browse / Shorts-Reels`) | Vị trí trả `Payoff` trong kịch bản / bản dựng | Nguồn bằng chứng hay `EDITORIAL HYPOTHESIS / UNMEASURED` |
-| :--- | :--- | :--- | :--- | :--- |
-| [Ví dụ: Khán giả thích lịch sử quân sự lướt Shorts] | [Câu hỏi tự nhiên đúng ngôn ngữ đích] | Chính: `[Shorts / Browse / Search]` · Phụ: `[...]` | `[B01..Bnn / 0:00–0:58]` | [`AUDIENCE EVIDENCE: ...` hoặc `EDITORIAL HYPOTHESIS / UNMEASURED`] |
+<!-- Trường: Đối tượng khán giả (`Ai / Ngữ cảnh`) · Câu hỏi / nhu cầu tự nhiên · Bề mặt chính & phụ (`Search / Browse / Shorts-Reels`) · Vị trí trả `Payoff` trong kịch bản / bản dựng · Nguồn bằng chứng hay `EDITORIAL HYPOTHESIS / UNMEASURED` -->
+### [Ví dụ: Khán giả thích lịch sử quân sự lướt Shorts]
+- **Câu hỏi / nhu cầu tự nhiên:** [Câu hỏi tự nhiên đúng ngôn ngữ đích]
+- **Bề mặt chính & phụ (`Search / Browse / Shorts-Reels`):** Chính: `[Shorts / Browse / Search]` · Phụ: `[...]`
+- **Vị trí trả `Payoff` trong kịch bản / bản dựng:** `[B01..Bnn / 0:00–0:58]`
+- **Nguồn bằng chứng hay `EDITORIAL HYPOTHESIS / UNMEASURED`:** [`AUDIENCE EVIDENCE: ...` hoặc `EDITORIAL HYPOTHESIS / UNMEASURED`]
 
 ## 1. Tiêu đề & Ảnh bìa Theo Cặp Lời hứa (Title + Thumbnail Candidates — Kế thừa `PACKAGING-LOCKED` từ `03` & `01` §3, `D-233`)
 

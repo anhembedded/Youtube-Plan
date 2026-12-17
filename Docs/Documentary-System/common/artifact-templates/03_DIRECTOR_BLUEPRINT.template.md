@@ -1,4 +1,5 @@
 # 03 — Bản Thiết kế Đạo diễn (Director Blueprint)
+<!-- LAYOUT: SECTIONS — không dùng bảng Markdown; dùng tiểu mục `###` và gạch đầu dòng (D-237, tables_to_sections.py) -->
 
 <!-- SCHEMA: DIRECTORS_BLUEPRINT_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS -->
@@ -19,9 +20,12 @@
 
 ## 2. Trục Nội dung & Điểm tựa
 
-| Trục áp dụng (dẫn Layer 0) | Điểm tựa cụ thể | Quan hệ với câu chuyện và mã bằng chứng |
-| :--- | :--- | :--- |
-| [Trục của ngách hoặc N/A có lý do] | [Người, nhóm, hiện vật, cơ chế, thí nghiệm hoặc chi tiết] | [Cách điểm tựa làm rõ chủ đề và bối cảnh cần thiết] |
+<!-- Trường: Trục áp dụng (dẫn Layer 0) · Điểm tựa cụ thể · Quan hệ với câu chuyện và mã bằng chứng -->
+### [Trục của ngách hoặc N/A có lý do]
+- **Điểm tựa cụ thể:** [Người, nhóm, hiện vật, cơ chế, thí nghiệm hoặc chi tiết]
+- **Quan hệ với câu chuyện và mã bằng chứng:** [Cách điểm tựa làm rõ chủ đề và bối cảnh cần thiết]
+
+### Phần còn lại của mục
 
 **`[HUM-SCHEMA]` (khi nhân vật có tên là trọng tâm):** [Vai trò, sự việc đã trải qua, hành động/quyết định, hệ quả, tiếng nói đã xác minh và mã nguồn. Dùng `UNKNOWN` hoặc `N/A` đúng nghĩa. Với điểm tựa phi nhân vật, ghi lý do áp dụng hoặc không áp dụng hồ sơ.]
 
@@ -45,18 +49,22 @@
 
 ### Module 3 — Trình tự Thông tin, Khả năng hiểu & Tiến triển
 
-| Chặng | Người xem học gì và vì sao quan trọng | Giá trị, kỳ vọng/cảm xúc & lý do đi tiếp | Bằng chứng và cấp thông tin |
-| :--- | :--- | :--- | :--- |
-| [Chặng chủ đạo] | [Điều đã hiểu, thời điểm cấp bối cảnh] | [Thay đổi kỳ vọng/cảm xúc và chất liệu tạo thưởng thức hoặc payoff khi phù hợp; không buộc mỗi chặng có twist/joke] | [Mã nguồn, thiết yếu / bổ trợ / mở rộng] |
+<!-- Trường: Chặng · Người xem học gì và vì sao quan trọng · Giá trị, kỳ vọng/cảm xúc & lý do đi tiếp · Bằng chứng và cấp thông tin -->
+#### [Chặng chủ đạo]
+- **Người xem học gì và vì sao quan trọng:** [Điều đã hiểu, thời điểm cấp bối cảnh]
+- **Giá trị, kỳ vọng/cảm xúc & lý do đi tiếp:** [Thay đổi kỳ vọng/cảm xúc và chất liệu tạo thưởng thức hoặc payoff khi phù hợp; không buộc mỗi chặng có twist/joke]
+- **Bằng chứng và cấp thông tin:** [Mã nguồn, thiết yếu / bổ trợ / mở rộng]
 
 ### Module 4 — Bản sắc Hình ảnh, Tư liệu & Visual Payoff
 
 - **Ngôn ngữ thị giác:** [Khung hình, motif, đồ họa, bảng màu và dụng ý; khám phá bằng hình, visual comedy/callback nếu hợp ngách, không chỉ minh họa lời]
 - **Điểm nhìn thấy được:**
 
-| Khám phá, giải thích hoặc chuyển biến | Hình cần thấy, loại thể hiện và mã claim/asset | Sẵn sàng / quyền / nhãn công khai | Tầng phụ trách, năng lực và phương án dự phòng |
-| :--- | :--- | :--- | :--- |
-| [Payoff] | [Trực tiếp / so sánh / bối cảnh / phục dựng / đồ họa] | [Đã có và đã duyệt / đồ họa dự kiến / năng lực chưa xác minh] | [Bước xác minh, `[TECH-REQUEST]` nếu cần, cách thay thế trung thực] |
+<!-- Trường: Khám phá, giải thích hoặc chuyển biến · Hình cần thấy, loại thể hiện và mã claim/asset · Sẵn sàng / quyền / nhãn công khai · Tầng phụ trách, năng lực và phương án dự phòng -->
+#### [Payoff]
+- **Hình cần thấy, loại thể hiện và mã claim/asset:** [Trực tiếp / so sánh / bối cảnh / phục dựng / đồ họa]
+- **Sẵn sàng / quyền / nhãn công khai:** [Đã có và đã duyệt / đồ họa dự kiến / năng lực chưa xác minh]
+- **Tầng phụ trách, năng lực và phương án dự phòng:** [Bước xác minh, `[TECH-REQUEST]` nếu cần, cách thay thế trung thực]
 
 ### Module 5 — Bản sắc Âm thanh & Trải nghiệm Nghe
 
@@ -72,16 +80,15 @@
 
 Dùng bảng ACCEPTANCE gốc trong `Docs/Documentary-System/common/workflows/P2_directing-and-creation/WORKFLOW_03_DOCUMENTARY_DIRECTING.md`. Ghi kết quả và bằng chứng riêng cho mỗi mã. Giữ mục 8 chờ cho đến khi có quyết định thực tế.
 
-| Mã | Kết quả và bằng chứng tại Blueprint |
-| :--- | :--- |
-| `[QG3-CRIT-1]` | [Kết quả, tham chiếu] |
-| `[QG3-CRIT-2]` | [Kết quả, tham chiếu] |
-| `[QG3-CRIT-3]` | [Kết quả, tham chiếu] |
-| `[QG3-CRIT-4]` | [Kết quả, tham chiếu] |
-| `[QG3-CRIT-5]` | [Kết quả, tham chiếu] |
-| `[QG3-CRIT-6]` | [Kết quả, tham chiếu] |
-| `[QG3-CRIT-7]` | [Kết quả, tham chiếu] |
-| `[QG3-CRIT-8]` | ⚪ Pending — chờ quyết định của Owner |
+<!-- Trường: Mã · Kết quả và bằng chứng tại Blueprint -->
+- **`[QG3-CRIT-1]`:** [Kết quả, tham chiếu]
+- **`[QG3-CRIT-2]`:** [Kết quả, tham chiếu]
+- **`[QG3-CRIT-3]`:** [Kết quả, tham chiếu]
+- **`[QG3-CRIT-4]`:** [Kết quả, tham chiếu]
+- **`[QG3-CRIT-5]`:** [Kết quả, tham chiếu]
+- **`[QG3-CRIT-6]`:** [Kết quả, tham chiếu]
+- **`[QG3-CRIT-7]`:** [Kết quả, tham chiếu]
+- **`[QG3-CRIT-8]`:** ⚪ Pending — chờ quyết định của Owner
 
 ### Khối Ký duyệt Cổng cứng `🔴 HG-1` (Owner Sign-off)
 

@@ -19,8 +19,35 @@ import argparse, glob, html, os, re, sys
 esc = html.escape
 
 
+def section_rows(md):
+    """Items written as sections: (title of the last `## ` heading, heading text, bullet values in order) for every
+    `###`..`######` heading followed by `- **Label:** value` bullets (the form tables_to_sections.py writes)."""
+    out, h2, cur = [], "", None
+    for line in md.split('\n'):
+        if line.startswith("## "):
+            h2, cur = line[3:], None
+            continue
+        m = re.match(r"^#{3,6}\s+(.*?)\s*$", line)
+        if m:
+            cur = (h2, m.group(1), [])
+            out.append(cur)
+            continue
+        m = re.match(r"^-\s+\*\*.+?:\*\*[ \t]*(.*)$", line)
+        if m and cur is not None:
+            cur[2].append(m.group(1).strip())
+    return out
+
+
 def parse_shots(md):
     shots = {}
+    for h2, title, v in section_rows(md):
+        m = re.match(r"\**`?S(\d+)`?\**(?:\s.*)?$", title)       # the ID may be followed by a note: "### `S01` (hook)"
+        if m and "Phương án" not in h2:
+            if len(v) < 9:
+                print("warning: shot S%s has %d fields, needs 9 in the order of the template's PARSER_CONTRACT; it is skipped" % (m.group(1), len(v)), file=sys.stderr)
+                continue
+            shots[int(m.group(1))] = dict(beat_old=v[0], time_old=v[1], size=v[2], desc=v[3], meta=v[4], motion=v[5],
+                                          asset=v[6], mood=v[7], trans=v[8])
     for line in md.split('\n'):
         if re.match(r"^\| \*\*`?S\d+", line):
             # The old template put an unescaped pipe before FALLBACK. Treat it
@@ -37,6 +64,10 @@ def parse_shots(md):
 def parse_alts(md):
     """Rows `| S01 | option | description | trade-off | recommended |` of a section whose heading contains "Phương án" (RULE-06-ALTERNATIVES)."""
     alts, on = {}, False
+    for h2, title, v in section_rows(md):
+        m = re.match(r"\**`?S(\d+)`?\**(?:\s.*)?$", title)
+        if m and "Phương án" in h2 and len(v) >= 4:
+            alts.setdefault(int(m.group(1)), []).append(dict(opt=v[0], desc=v[1], trade=v[2], rec=bool(re.search(r"(?<!không )khuyến nghị|recommend|✓|✅", v[3], re.I))))
     for line in md.split('\n'):
         if line.startswith("## "):
             on = "Phương án" in line
@@ -46,7 +77,7 @@ def parse_alts(md):
             if m:
                 c = [x.strip() for x in m.group(2).split('|')]
                 if len(c) >= 4:
-                    alts.setdefault(int(m.group(1)), []).append(dict(opt=c[0], desc=c[1], trade=c[2], rec=bool(re.search(r"khuyến nghị|recommend|✓|✅", c[3], re.I))))
+                    alts.setdefault(int(m.group(1)), []).append(dict(opt=c[0], desc=c[1], trade=c[2], rec=bool(re.search(r"(?<!không )khuyến nghị|recommend|✓|✅", c[3], re.I))))
     return alts
 
 

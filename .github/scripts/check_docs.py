@@ -86,6 +86,17 @@ def md_files(*patterns):
     return sorted(set(out))
 
 
+def count_tables(text):
+    """Markdown tables outside code fences: a line starting with `|` followed by a separator line like `| :--- |`."""
+    lines, fence, n = text.replace("\r\n", "\n").split("\n"), False, 0
+    for i, ln in enumerate(lines[:-1]):
+        if ln.lstrip().startswith(("```", "~~~")):
+            fence = not fence
+        if not fence and ln.lstrip().startswith("|") and re.match(r"^\s*\|\s*:?-{2,}:?\s*(\|\s*:?-{2,}:?\s*)*\|?\s*$", lines[i + 1]):
+            n += 1
+    return n
+
+
 def fail(path, message):
     findings.append(f"{path}: {message}")
 
@@ -241,6 +252,15 @@ def check_backbone():
             cells = [c.strip() for c in line.strip().strip("|").split("|")]
             if len(cells) >= 3 and re.fullmatch(r"PB-\d+", cells[0]) and not trace_id.search(cells[2]):
                 fail(os.path.relpath(brief, ROOT), f"{cells[0]} cites no ID it answers")
+        # the section form of the video templates: `### PB-1` followed by bullets, or a bullet `- **PB-1:** text`
+        for pm in re.finditer(r"^#{3,6}[ \t]+(PB-\d+)[ \t]*\n((?:(?!#)[^\n]*(?:\n|\Z))*)", btext, re.M):
+            if not trace_id.search(pm.group(2)):
+                fail(os.path.relpath(brief, ROOT), f"{pm.group(1)} cites no ID it answers")
+        for pm in re.finditer(r"^[-*][ \t]+\*\*(PB-\d+):?\*\*([^\n]*)", btext, re.M):
+            if not trace_id.search(pm.group(2)):
+                fail(os.path.relpath(brief, ROOT), f"{pm.group(1)} cites no ID it answers")
+        # a table row `| ID |`, a bullet `- **ID:**` or a sub-heading `### ID` (the section form of the video templates)
+        row_of = lambda oid: r"^(?:\|\s*" + oid + r"\s*\||[-*]\s+\*\*" + oid + r":?\*\*|#{3,6}\s+" + oid + r"\b)"
         # 7b. The brief carries what Discover learned about the viewer: every AX of the niche, and the video's insight.
         niche_discover = os.path.join(ROOT, "Docs/Niches", niche, "Research/Discover.md")
         axs = sorted(set(re.findall(r"^\|\s*(AX-\d+)\s*\|", read(os.path.relpath(niche_discover, ROOT)), re.M))) if os.path.exists(niche_discover) else []
@@ -251,9 +271,9 @@ def check_backbone():
             else:
                 sec = btext[ax_section.end():].split("\n## ", 1)[0]
                 for ax in axs:
-                    if not re.search(r"^\|\s*" + ax + r"\s*\|", sec, re.M):
+                    if not re.search(row_of(ax), sec, re.M):
                         fail(os.path.relpath(brief, ROOT), f"audience-experience section lacks a row for {ax}")
-            if not re.search(r"^\|\s*Insight\s*\|", btext, re.M):
+            if not re.search(row_of("Insight"), btext, re.M):
                 fail(os.path.relpath(brief, ROOT), "no 'Insight' row: say in one sentence what the viewer will notice that they did not before (D-035)")
         # 7d. Any video folder in De-risk that has a rendered final cut (final/*.mkv, or an older final/*.mp4) must also have its Publish-Pack.md,
         #     and Publish-Pack.md is mechanically checked against the Audience Experience (AX) and mobile UI rules.
@@ -361,8 +381,17 @@ def check_backbone():
         else:
             section = btext[m.end():].split("\n## ", 1)[0]
             for oid in clarify_objectives():
-                if not re.search(r"^\|\s*" + oid + r"\s*\|", section, re.M):
+                if not re.search(row_of(oid), section, re.M):
                     fail(os.path.relpath(brief, ROOT), f"objective trace lacks a row for {oid}")
+    # 7e. A video document marked `<!-- LAYOUT: SECTIONS` uses sections and bullets, never a Markdown table (D-237).
+    #     The marker comes from the artifact templates, so documents of older videos (no marker) keep their tables.
+    for vf in sorted(glob.glob(os.path.join(ROOT, "Docs/Niches/*/Videos/**/*.md"), recursive=True)):
+        vrel = os.path.relpath(vf, ROOT)
+        vtext = read(vrel)
+        if "<!-- LAYOUT: SECTIONS" in vtext:
+            ntab = count_tables(vtext)
+            if ntab:
+                fail(vrel, f"{ntab} Markdown table(s) in a document marked 'LAYOUT: SECTIONS': write sections and bullets (Docs/Documentary-System/scripts/tables_to_sections.py converts them, D-237)")
     # 8. Research vs. Official directory separation (document rules 2b):
     #    - Project level: Discover/Frameworks/README.md indexes official frameworks and links back to ../Research/
     #    - Niche level (in De-risk): Docs/Niches/<niche>/Channel/README.md indexes official CH-n / AX-n specs and links back to ../Research/

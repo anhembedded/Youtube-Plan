@@ -1,4 +1,5 @@
 # 08 — Kiểm định Chất lượng Bản dựng Cuối (Final QC & Deliverables)
+<!-- LAYOUT: SECTIONS — không dùng bảng Markdown; dùng tiểu mục `###` và gạch đầu dòng (D-237, tables_to_sections.py) -->
 
 <!-- SCHEMA: FINAL_QC_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, LANG, NICHE_NAME, DATE, FINAL_RENDER_PATH, STATUS, HG3_APPROVAL -->
@@ -21,27 +22,69 @@
 ## 1. Bảng Kiểm Kỹ thuật Thị giác, Lint & Contact Sheet (AI Probe & Contact-Sheet Audit)
 
 <!-- REQUIRED: VISUAL_SPECS_TABLE -->
-| Tiêu chuẩn kiểm tra | Quy chuẩn bắt buộc theo `ACTIVE_PRODUCTION_PROFILE` | Kết quả đo thực tế (`vidkit` probe & `review-video`) | Trạng thái |
-| :--- | :--- | :--- | :---: |
-| **Cổng Lint trước dựng (`Demo-First Gate`)** | `video-check` & `video-build --lint-only`: `0` lỗi, `0` cảnh báo `LINT-FOOTAGE-FIT` / `LINT-SFX-CEILING` / `LINT-MAP-EMPTY` | [Ghi kết quả lệnh lint & dựng thử `video-scene --quality sample`] | 🟢 Đạt |
-| **Độ phân giải & Khung hình (Resolution)** | `1080×1920` (Short `9:16`) hoặc `1920×1080` (Long `16:9`) | [Số đo probe thực tế] | 🟢 Đạt |
-| **Tốc độ khung hình & Codec (FPS / Codec)** | `30 fps` (hoặc `24 fps` nếu dùng profile `CED-01` theo D-183) ổn định, `H.264 / AAC` trong `.mkv`, `0` dropped frames (`MO-0`) | [Số frame & thời lượng thực tế] | 🟢 Đạt |
-| **Kiểm tra Contact Sheet & Bảo toàn Hình khối Chủ thể (`review-video`)** | Soi 100% contact sheet (`0.0s..end`) đối chiếu ảnh gốc: `VI-1..VI-3` PASS, mọi vật thể/khí tài giữ trọn dáng nhận diện (không bị crop thành mảng tường/chi tiết rời mất bối cảnh, không hụt đỉnh/đáy ở ảnh dọc/siêu rộng), đóng 100% mục `chờ dựng` | [Số tấm contact sheet đã mở kiểm; kết quả đối chiếu ảnh gốc & `VI-1..3`] | 🟢 Đạt |
-| **Máy, lint bố cục, âm thanh từng cảnh (`vidkit`)** | `video-doctor` không còn `FLAG`; `video-build --lint-only` không còn `LINT-SUBJECT`, `LINT-SAFE-AREA`, `LINT-CONTRAST`, `LINT-GLYPH`; `video-sound` đã đọc, `SOUND-UNDER` và `SOUND-SILENCE` đã trả lời | [Kết quả ba lệnh; cảnh nào có cảnh báo và cách xử lý] | 🟢 Đạt |
-| **Bản đồ tự hiểu khi tắt tiếng (`RULE-08-MAP-CHECK`)** | Bản đồ làm rõ ý định khi tắt tiếng, nhãn và nguồn đọc được, kiểm chuyển động nếu được duyệt | [Dẫn các shot bản đồ `Sxx` đã kiểm trên contact sheet] | 🟢 Đạt |
-| **Chống lỗi chồng Phụ đề & Thẻ chữ (`RULE-08-SAFE-ZONE`)** | MKV: Long không burn-in, track riêng default on; Short burn-in, **0 track nhúng trong `.mkv`** + file rời `*_CC_youtube.srt`; thử player không chồng chữ; `0` chuỗi thẻ chữ `info-card` lặp lời thoại | [Xác nhận trên frame xuất] | 🟢 Đạt |
+
+<!-- Trường: Tiêu chuẩn kiểm tra · Quy chuẩn bắt buộc theo `ACTIVE_PRODUCTION_PROFILE` · Kết quả đo thực tế (`vidkit` probe & `review-video`) · Trạng thái -->
+### Cổng Lint trước dựng (`Demo-First Gate`)
+- **Quy chuẩn bắt buộc theo `ACTIVE_PRODUCTION_PROFILE`:** `video-check` & `video-build --lint-only`: `0` lỗi, `0` cảnh báo `LINT-FOOTAGE-FIT` / `LINT-SFX-CEILING` / `LINT-MAP-EMPTY`
+- **Kết quả đo thực tế:** [Ghi kết quả lệnh lint & dựng thử `video-scene --quality sample`]
+- **Trạng thái:** 🟢 Đạt
+
+### Độ phân giải & Khung hình (Resolution)
+- **Quy chuẩn bắt buộc theo `ACTIVE_PRODUCTION_PROFILE`:** `1080×1920` (Short `9:16`) hoặc `1920×1080` (Long `16:9`)
+- **Kết quả đo thực tế:** [Số đo probe thực tế]
+- **Trạng thái:** 🟢 Đạt
+
+### Tốc độ khung hình & Codec (FPS / Codec)
+- **Quy chuẩn bắt buộc theo `ACTIVE_PRODUCTION_PROFILE`:** `30 fps` (hoặc `24 fps` nếu dùng profile `CED-01` theo D-183) ổn định, `H.264 / AAC` trong `.mkv`, `0` dropped frames (`MO-0`)
+- **Kết quả đo thực tế:** [Số frame & thời lượng thực tế]
+- **Trạng thái:** 🟢 Đạt
+
+### Kiểm tra Contact Sheet & Bảo toàn Hình khối Chủ thể (`review-video`)
+- **Quy chuẩn bắt buộc theo `ACTIVE_PRODUCTION_PROFILE`:** Soi 100% contact sheet (`0.0s..end`) đối chiếu ảnh gốc: `VI-1..VI-3` PASS, mọi vật thể/khí tài giữ trọn dáng nhận diện (không bị crop thành mảng tường/chi tiết rời mất bối cảnh, không hụt đỉnh/đáy ở ảnh dọc/siêu rộng), đóng 100% mục `chờ dựng`
+- **Kết quả đo thực tế:** [Số tấm contact sheet đã mở kiểm; kết quả đối chiếu ảnh gốc & `VI-1..3`]
+- **Trạng thái:** 🟢 Đạt
+
+### Máy, lint bố cục, âm thanh từng cảnh (`vidkit`)
+- **Quy chuẩn bắt buộc theo `ACTIVE_PRODUCTION_PROFILE`:** `video-doctor` không còn `FLAG`; `video-build --lint-only` không còn `LINT-SUBJECT`, `LINT-SAFE-AREA`, `LINT-CONTRAST`, `LINT-GLYPH`; `video-sound` đã đọc, `SOUND-UNDER` và `SOUND-SILENCE` đã trả lời
+- **Kết quả đo thực tế:** [Kết quả ba lệnh; cảnh nào có cảnh báo và cách xử lý]
+- **Trạng thái:** 🟢 Đạt
+
+### Bản đồ tự hiểu khi tắt tiếng (`RULE-08-MAP-CHECK`)
+- **Quy chuẩn bắt buộc theo `ACTIVE_PRODUCTION_PROFILE`:** Bản đồ làm rõ ý định khi tắt tiếng, nhãn và nguồn đọc được, kiểm chuyển động nếu được duyệt
+- **Kết quả đo thực tế:** [Dẫn các shot bản đồ `Sxx` đã kiểm trên contact sheet]
+- **Trạng thái:** 🟢 Đạt
+
+### Chống lỗi chồng Phụ đề & Thẻ chữ (`RULE-08-SAFE-ZONE`)
+- **Quy chuẩn bắt buộc theo `ACTIVE_PRODUCTION_PROFILE`:** MKV: Long không burn-in, track riêng default on; Short burn-in, **0 track nhúng trong `.mkv`** + file rời `*_CC_youtube.srt`; thử player không chồng chữ; `0` chuỗi thẻ chữ `info-card` lặp lời thoại
+- **Kết quả đo thực tế:** [Xác nhận trên frame xuất]
+- **Trạng thái:** 🟢 Đạt
 
 ---
 
 ## 2. Bảng Kiểm Kỹ thuật Âm thanh (AI Acoustic Probe Audit — `RULE-08-AUDIO-COMPLIANCE`)
 
 <!-- REQUIRED: AUDIO_SPECS_TABLE -->
-| Tiêu chuẩn kiểm tra | Quy chuẩn bắt buộc | Kết quả đo thực tế (`AU-1..AU-5`) | Trạng thái |
-| :--- | :--- | :--- | :---: |
-| **Độ to tổng thể (`AU-1` Integrated Loudness)** | **`-14.0 LUFS (±1.0 LUFS)`** | `[Ví dụ: -14.4 LUFS]` | 🟢 Đạt |
-| **Đỉnh âm lượng thực (`AU-2` True Peak)** | **`≤ -1 dBTP`** | `[Ví dụ: -1.4 dBTP]` | 🟢 Đạt |
-| **Biên độ & Độ sạch (`AU-3` LRA / `AU-4` Clipping)** | Không rè, không clipping (`none`) | `[LRA = ... LU, clipping = none]` | 🟢 Đạt |
-| **Khoảng lặng, Room Tone & Nhịp nhạc (`AU-5`)** | Khớp cue đã duyệt và không có khoảng lặng ngoài ý đồ | [Mốc thực tế và kết quả nghe/đo] | [Chờ kiểm tra] |
+
+<!-- Trường: Tiêu chuẩn kiểm tra · Quy chuẩn bắt buộc · Kết quả đo thực tế (`AU-1..AU-5`) · Trạng thái -->
+### Độ to tổng thể (`AU-1` Integrated Loudness)
+- **Quy chuẩn bắt buộc:** **`-14.0 LUFS (±1.0 LUFS)`**
+- **Kết quả đo thực tế (`AU-1..AU-5`):** `[Ví dụ: -14.4 LUFS]`
+- **Trạng thái:** 🟢 Đạt
+
+### Đỉnh âm lượng thực (`AU-2` True Peak)
+- **Quy chuẩn bắt buộc:** **`≤ -1 dBTP`**
+- **Kết quả đo thực tế (`AU-1..AU-5`):** `[Ví dụ: -1.4 dBTP]`
+- **Trạng thái:** 🟢 Đạt
+
+### Biên độ & Độ sạch (`AU-3` LRA / `AU-4` Clipping)
+- **Quy chuẩn bắt buộc:** Không rè, không clipping (`none`)
+- **Kết quả đo thực tế (`AU-1..AU-5`):** `[LRA = ... LU, clipping = none]`
+- **Trạng thái:** 🟢 Đạt
+
+### Khoảng lặng, Room Tone & Nhịp nhạc (`AU-5`)
+- **Quy chuẩn bắt buộc:** Khớp cue đã duyệt và không có khoảng lặng ngoài ý đồ
+- **Kết quả đo thực tế (`AU-1..AU-5`):** [Mốc thực tế và kết quả nghe/đo]
+- **Trạng thái:** [Chờ kiểm tra]
 
 ---
 
