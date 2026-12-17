@@ -82,3 +82,24 @@ Thẻ nhân vật + bảng tham chiếu, thẻ bối cảnh/đạo cụ, danh s�
 - **STATE LOCK:** mọi prompt cảnh kèm khối trạng thái sinh từ ba sổ (trang phục, vật hiện diện/vật cấm, thương tích, tuổi tại mốc, hồi tưởng); thiếu STATE LOCK = chưa tạo cảnh.
 - **QC liên tục:** kiểm tra từng cảnh đối chiếu ba sổ và cảnh kề; mọi thay đổi trạng thái phải có cảnh gây ra hoặc khoảng thời gian hợp lý. Lệch liên tục tạo lại cảnh như lệch mặt.
 - **Kế thừa xuyên loạt:** thẻ nhân vật, bảng tham chiếu, ba sổ và dấu hiệu hồi tưởng dùng lại tập sau, chỉ thêm phiên bản mới; không vẽ lại nhân vật từ đầu mỗi tập.
+
+## 10. Source gốc trên Google Drive (bắt buộc, chốt 2026-12-17)
+
+Khi gửi kết quả lên Google Drive phải gửi **toàn bộ source gốc**, không chỉ video final. Mỗi tập có thư mục `09-Source-goc` riêng, tổ chức rõ ràng, kèm mục lục SHA-256; thiếu mục nào phải ghi rõ lý do trong mục lục, không im lặng bỏ qua.
+
+Checklist source gốc bắt buộc theo từng tập:
+- [ ] Kịch bản VI/EN bản cuối khớp video (kèm thẻ diễn xuất, mốc thời gian truyện)
+- [ ] Prompt nguyên văn từng cảnh (CHARACTER/SCENE/STATE LOCK, ACTION/CAMERA, khung đầu/cuối)
+- [ ] Thẻ nhân vật + bảng tham chiếu nhiều góc đã duyệt; thẻ bối cảnh/đạo cụ
+- [ ] Ba sổ liên tục: vật phẩm, trang phục, thương tích + bảng mốc hồi tưởng
+- [ ] Ảnh/clip cảnh gốc độ phân giải gốc (không bản nén/thu nhỏ), gồm bản đã cắt khựng đầu và khung nối
+- [ ] Giọng từng câu VI/EN (file từng dòng + bảng gán giọng 05b, thời lượng đo thật)
+- [ ] Nhạc gốc tự soạn (file gốc + thông tin bản quyền/SHA-256)
+- [ ] Phụ đề VI/EN (ASS/SRT karaoke, màu theo nhân vật)
+- [ ] Dữ liệu dựng/timing (bảng cảnh, thời lượng từng dòng, điểm cắt/hòa cảnh, cấu hình dựng, loudness)
+- [ ] Thumbnail gốc ngang/dọc VI/EN (bản thiết kế gốc, không chỉ bản xuất cuối)
+- [ ] Tài liệu đăng (tiêu đề, mô tả, thẻ, chương, ghim bình luận, khai AI) VI/EN
+- [ ] Báo cáo QC/QA hai vòng + QC liên tục từng cảnh
+- [ ] Mục lục tập: từng file source + final, độ dài/dung lượng/SHA-256, trạng thái bản duyệt
+
+Tổ chức: `09-Source-goc/01-Kich-ban`, `02-Prompt-tham-chieu-so-lien-tuc`, `03-Anh-clip-canh-goc`, `04-Giong`, `05-Nhac-phu-de`, `06-Du-lieu-dung-QC`, `07-Thumbnail-goc-tai-lieu-dang`. Video final/test vẫn ở thư mục dài/Shorts như cũ; source gốc không thay final và ngược lại.

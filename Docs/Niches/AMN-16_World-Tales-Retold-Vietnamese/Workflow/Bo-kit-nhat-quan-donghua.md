@@ -191,3 +191,9 @@ Tài sản dùng lại xuyên loạt: thẻ nhân vật, bảng tham chiếu, s�
 - [ ] Mọi thay đổi trạng thái đều có cảnh gây ra (mua, mất, bị thương, chữa, vá) hoặc khoảng thời gian truyện hợp lý ghi trong sổ
 
 Lệch liên tục xử lý như lệch mặt: tạo lại cảnh với STATE LOCK đúng, không che bằng phụ đề/cắt khung; nếu sổ sai thì sửa sổ trước, rồi rà lại mọi cảnh bị ảnh hưởng.
+
+## 12. Checklist source gốc lên Google Drive (bắt buộc, chốt 2026-12-17)
+
+Gửi Drive = gửi **toàn bộ source gốc** cùng video final. Mỗi tập tạo `09-Source-goc` với 7 thư mục con: `01-Kich-ban` (kịch bản VI/EN cuối + thẻ diễn xuất), `02-Prompt-tham-chieu-so-lien-tuc` (prompt nguyên văn từng cảnh, thẻ nhân vật/bảng tham chiếu, thẻ bối cảnh, ba sổ vật phẩm–trang phục–thương tích, bảng mốc hồi tưởng), `03-Anh-clip-canh-goc` (ảnh/clip cảnh độ phân giải gốc, bản cắt khựng, khung đầu/cuối), `04-Giong` (giọng từng câu VI/EN + hồ sơ 05b + thời lượng đo thật), `05-Nhac-phu-de` (nhạc gốc, phụ đề ASS/SRT), `06-Du-lieu-dung-QC` (bảng cảnh/timing, điểm cắt/hòa, cấu hình dựng, loudness, báo cáo QC hai vòng + QC liên tục), `07-Thumbnail-goc-tai-lieu-dang` (thumbnail gốc ngang/dọc VI/EN, tài liệu đăng).
+
+Cổng G7 bổ sung: chưa đủ checklist source gốc + mục lục SHA-256 (từng file: tên, độ dài nếu có, dung lượng, SHA-256, trạng thái) thì chưa coi là giao xong; mục thiếu ghi rõ lý do trong mục lục, không bỏ qua im lặng. Kiểm tra sau upload: đối chiếu số file/dung lượng Drive với mục lục.
