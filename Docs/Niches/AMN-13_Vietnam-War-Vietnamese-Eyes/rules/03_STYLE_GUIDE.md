@@ -2,7 +2,7 @@
 
 - **Mã ngách:** `AMN-13`
 - **Tên ngách:** Where They Stood: Vietnam War (`vietnam-war-vietnamese-eyes`)
-- **Ngày ban hành:** 2026-11-19 (Ghi đè đồng bộ chuẩn hệ thống `V3` ngày 2026-11-25, đồng bộ *Field Guide* `SRC-586`/`SRC-588`, cập nhật [D-217](../../../Decisions/D-217_amn13-dark-cinematic-baseline-and-anti-container-principles.md) `2026-12-14` & [SRC-632](../Sources.md) `2026-12-15` khóa nền **Dark Cinematic** linh hoạt toàn ngách & chống *Container Addiction*, căn cứ [D-141](../../../Decisions/D-141_three-process-8-layer-documentary-system.md), [D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md), [D-151](../../../Decisions/D-151_amn13-editorial-philosophy-option-a-and-dramatic-voice.md))
+- **Ngày ban hành:** 2026-11-19 (Ghi đè đồng bộ chuẩn hệ thống `V3` ngày 2026-11-25, đồng bộ *Field Guide* `SRC-586`/`SRC-588`, cập nhật [D-217](../../../Decisions/D-217_amn13-dark-cinematic-baseline-and-anti-container-principles.md) `2026-12-14` & [SRC-632](../Sources.md) `2026-12-15` khóa nền **Dark Cinematic** linh hoạt toàn ngách & chống *Container Addiction*, `SRC-640`/`SRC-641` `2026-12-17` (CTA ở Short), căn cứ [D-141](../../../Decisions/D-141_three-process-8-layer-documentary-system.md), [D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md), [D-151](../../../Decisions/D-151_amn13-editorial-philosophy-option-a-and-dramatic-voice.md))
 - **Hồ sơ gốc:** [`../Channel/Identity-and-Profile.md`](../Channel/Identity-and-Profile.md), [`../Channel/Editorial-and-Trust.md`](../Channel/Editorial-and-Trust.md), [`../Channel/FX-Catalogue.md`](../Channel/FX-Catalogue.md), [`../Channel/Art/`](../Channel/Art/)
 
 ---
@@ -41,6 +41,7 @@ Hai trục nội dung (*Military History* và *Human Stories*) **dùng chung m�
 - **Bố cục (`SRC-588`):** **Tách bạch 2 trạng thái** cuối phim dài (`~25 s` tổng: `~10 s` thẻ **`Selected Sources`** sạch gọn $\rightarrow$ **`~15 s` End Screen native** riêng biệt, **tuyệt đối không** nhồi nguồn và CTA/nút End Screen trên cùng một khung hình); giữ chữ kênh bên trái, chừa vùng phải sạch cho nút Subscribe và ô xem tiếp; giữ chuyển động nhẹ và nhạc kết giải quyết tự nhiên (không cắt nhạc hay fade đột ngột).
 - **Nhãn danh tính trên khung (`SRC-588`):** Chỉ hiển thị tên mã/hiệu hiện vật khi lời dẫn thực sự gọi tên hoặc giải thích vai trò của nó (không bật nhãn spoil sớm trước `0–3 s` hay khi chưa vào câu).
 - **Điểm đến:** Ưu tiên tập kế tiếp đã công khai $\rightarrow$ playlist công khai phù hợp $\rightarrow$ chỉ đặt nút Subscribe (không đặt chữ giữ chỗ *"coming soon"* chiếm vùng nút).
+- **Ngoại lệ ngoài phim dài — Short `9:16` (`SRC-640`, `A53`):** mặc định chưa có CTA trong thân Short; nối sang phim dài theo `[PLAT-FUNNEL]` ở phần đóng gói. Chỉ thử một dòng chữ `Subscribe` trên hình (không lời đọc) ngắn cuối Short khi owner chọn Short thử, và Short có dòng chữ này được tách khỏi KPI-3 khi so ngách (lời kêu gọi follow đẩy KPI-3, [Validation-Strategy](../../../Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md)): nằm trong vùng an toàn (`bottom >= 28%`, `right >= 15%`), không đè phụ đề, giữ lặng kết sạch (§3.2) và là biến duy nhất khác giữa các Short so sánh.
 
 | Bước | Việc cần bàn giao |
 | :--- | :--- |

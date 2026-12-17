@@ -110,6 +110,9 @@ Mỗi ô là nhận định của trợ lý (một người chấm, chưa kiểm
 | A31 | Tiêu đề khoảng 7 từ trở xuống hiệu quả hơn tiêu đề 10 từ (S-2) | So sánh CTR giữa các video |
 | A32 | Dùng cùng cấu trúc 5 bước cho mọi video có thể bị coi là rập khuôn, R-17 (S-2) | Kết quả xét duyệt kiếm tiền; đa dạng cấu trúc |
 | A44 | Portfolio 4 trụ cột (`D-215`, tỷ trọng đề xuất thử `45%` Encyclopedia / `30%` Battle Timeline / `20%` Military Analysis / `5%` Memory) và các format phân loại/bản đồ kéo được khán giả mới trên kênh `0–1k` sub mà vẫn giữ được giữ chân và chuyển đổi sang sub (`SRC-558`) | Đo `CTR`, giữ chân 30s đầu, `APV` và subscriber conversion qua series 10 video thử nghiệm (`Topic-Pool.md`) |
+| A51 | Với phim dài, tiêu đề neo vào một vật, một con số hoặc một câu hỏi cụ thể có CTR cao hơn tiêu đề khái niệm chung trên bề mặt Browse / Suggested; số đầu tiên chưa phân biệt được (`SRC-640`, cùng họ với A31) | So CTR Browse giữa các phim dài; dùng thử nghiệm ngẫu nhiên của Studio nếu có, nếu không ghi rõ là so sánh không ngẫu nhiên |
+| A52 | Short có ba giây đầu chỉ mang một chi tiết hoặc một câu hỏi giữ tỷ lệ xem trung bình cao hơn Short gộp nhiều ý; số đầu tiên chưa tách được chủ đề khỏi cửa mở (`SRC-640`) | Đọc ngày 7 và 28 trên `e.g.` `5` Short, ghi cửa mở cạnh số |
+| A53 | Cầu nối Short sang phim dài (`Related video`, bình luận ghim) và một chữ `Subscribe` ngắn cuối Short làm tăng sub trên `1.000` lượt xem so với khoảng `1,8` hiện tại (suy ra, `SRC-640`) | Thử từng thay đổi riêng trên các Short khác nhau; Short có chữ `Subscribe` tách khỏi KPI-3 khi so ngách; đọc KPI-3 ngày 28 |
 
 ## 6a2. Rủi ro (ghi ở Approach §7)
 R-32 (quảng cáo bị hạn chế vì cảnh đồ họa), R-33 (một chiều hay sai sự kiện), R-34 (kênh lớn đã phủ), R-35 (giờ làm video dài vượt C3), R-36 (rủi ro cá nhân của owner với chủ đề nhạy cảm), và R-31 (ngưỡng 2027, chung cho dự án), R-9 (người thật).
