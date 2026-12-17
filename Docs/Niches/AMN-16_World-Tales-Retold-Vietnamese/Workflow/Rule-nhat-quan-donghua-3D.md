@@ -72,7 +72,18 @@ Ví dụ đã duyệt — Ali Baba: áo be, gi-lê nâu, dây thừng chéo ng�
 
 Thẻ nhân vật + bảng tham chiếu, thẻ bối cảnh/đạo cụ, danh sách cảnh kèm prompt nguyên văn, điểm cắt khựng/hòa cảnh, báo cáo QC từng cảnh, SHA-256 bản test/final. Lưu cùng thư mục tập trên Drive (ảnh/clip gốc trong thư mục ảnh minh họa gốc).
 
-## 9. Source gốc trên Google Drive (bắt buộc, chốt 2026-12-17)
+## 9. Liên tục vật phẩm, trang phục, thương tích và thời gian (Continuity)
+
+- **Sổ liên tục bắt buộc:** mỗi tập lập ba sổ trước khi tạo cảnh — sổ vật phẩm (mã, chủ sở hữu, trạng thái cầm/cất/mất/phá hủy theo cảnh), sổ trang phục (mã phiên bản, mặc từ cảnh nào, lý do đổi, tình trạng bẩn/rách/vá), sổ thương tích (vị trí chính xác, cảnh gây ra, diễn tiến máu → băng bó → vết đỏ → sẹo/mất hẳn). Chi tiết mẫu sổ: `Bo-kit-nhat-quan-donghua.md` mục 9.
+- **Vật phẩm:** đã mất/bị phá hủy thì cấm xuất hiện lại trừ khi có cảnh tìm thấy/sửa chữa; cất lâu lấy ra dùng phải đúng nguyên hình dáng/màu/vết xước như lần đầu. Prompt cảnh phải cấm rõ vật không được xuất hiện.
+- **Trang phục:** mua/thay bộ mới chỉ đổi từ cảnh thay đồ; áo rách/bẩn/ướt có vị trí và mốc cụ thể, sau khi giặt/vá/thay phải hợp lý theo thời gian truyện, vết vá vẫn hiển thị các cảnh sau, không tự lành/tự sạch giữa hai cảnh nối tiếp.
+- **Thương tích:** không nhảy bên trái/phải, không tự lành cùng ngày truyện, áo rách trùng vị trí vết thương, băng bó là đạo cụ có trạng thái; chữa xong hoặc mất hẳn hoặc thành sẹo cố định ghi vào thẻ nhân vật xuyên loạt.
+- **Mốc thời gian truyện:** mỗi cảnh ghi thứ tự chiếu + mốc thời gian truyện; trạng thái lấy theo mốc truyện. Hồi tưởng dùng ảnh chụp trạng thái quá khứ (trẻ hơn đúng số năm, chưa có vật phẩm/sẹo tương lai), một bộ dấu hiệu hình ảnh cố định toàn loạt, neo mở/đóng rõ, khung trở về hiện tại khớp khung trước hồi tưởng, không rò trạng thái.
+- **STATE LOCK:** mọi prompt cảnh kèm khối trạng thái sinh từ ba sổ (trang phục, vật hiện diện/vật cấm, thương tích, tuổi tại mốc, hồi tưởng); thiếu STATE LOCK = chưa tạo cảnh.
+- **QC liên tục:** kiểm tra từng cảnh đối chiếu ba sổ và cảnh kề; mọi thay đổi trạng thái phải có cảnh gây ra hoặc khoảng thời gian hợp lý. Lệch liên tục tạo lại cảnh như lệch mặt.
+- **Kế thừa xuyên loạt:** thẻ nhân vật, bảng tham chiếu, ba sổ và dấu hiệu hồi tưởng dùng lại tập sau, chỉ thêm phiên bản mới; không vẽ lại nhân vật từ đầu mỗi tập.
+
+## 10. Source gốc trên Google Drive (bắt buộc, chốt 2026-12-17)
 
 Khi gửi kết quả lên Google Drive phải gửi **toàn bộ source gốc**, không chỉ video final. Mỗi tập có thư mục `09-Source-goc` riêng, tổ chức rõ ràng, kèm mục lục SHA-256; thiếu mục nào phải ghi rõ lý do trong mục lục, không im lặng bỏ qua.
 

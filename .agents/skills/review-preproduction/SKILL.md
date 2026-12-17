@@ -37,7 +37,7 @@ flowchart TD
     Start(["Start: QG-6 passed"]) --> Stage["1. Decide the stage: idea or build"]
     Stage --> Roles["2. Five roles read the package in parallel"]
     Roles --> Log["3. Defect log: 6 fields, severity, trade-off"]
-    Log --> SysSystemic defect?
+    Log --> Sys{"Systemic defect?"}
     Sys -- Yes --> Back["4. Backtrack to the layer that caused it; reset later gates"]
     Sys -- No --> Fix["5. Writers fix; reviewer re-verifies each defect"]
     Back --> Fix

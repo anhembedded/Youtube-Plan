@@ -1,103 +1,84 @@
 {
   "schema": "timeline/1",
-  "comment": "Ali Baba Short 9:16 (VP-046_vi · Rev 2): 22 WAV Trọng Nhân (80,70 s = 2421 frame @ 30 fps), đồng bộ 06 & 06b Rev 2 (S04 VA-13, S05 27,33 s, SIL-01 0,82 s, S13 67,78 s vó trước VA-11, S16 VA-12 -> VA-16 tại cue HOUSE).",
+  "comment": "VP-046_vi Rev 3 Final · 7 trang, 31 trạng thái, 2421 khung. S04 cắt thẳng từ chi tiết sang toàn đoàn, AX07C khoe đủ bao và cử chỉ, S14 kỵ mã toàn khung. Giữ 37 cue âm của Rev 2. Nối 0,01 s được VidKit làm tròn thành 0 frame ở 30 fps để cắt cứng.",
   "pictures": {
-    "VA-01": {
-      "file": "../../short/vi/images/VA-01_ket-trong-hang.jpg",
-      "subjects": {
-        "cassim": [0.48, 0.14, 0.85, 0.72]
-      }
+    "AX01": {
+      "file": "../../short/vi/images/VA-01_ket-trong-hang.jpg"
     },
-    "VA-02": {
-      "file": "../../short/vi/images/VA-02_co-nho.jpg",
-      "subjects": {
-        "hand": [0.15, 0.35, 0.39, 0.59],
-        "face": [0.38, 0.10, 0.88, 0.44]
-      }
+    "AX02A": {
+      "file": "../../short/vi/images/AX02A_rev3.jpg"
     },
-    "VA-03": {
-      "file": "../../short/vi/images/VA-03_tro-lai-vach-da.jpg",
-      "subjects": {
-        "cassim": [0.22, 0.16, 0.65, 0.72]
-      }
+    "AX02B": {
+      "file": "../../short/vi/images/AX02B_rev3.jpg"
     },
-    "VA-04": {
-      "file": "../../short/vi/images/VA-04_goi-dung.jpg",
-      "subjects": {
-        "cassim": [0.25, 0.18, 0.88, 0.74]
-      }
+    "AX03": {
+      "file": "../../short/vi/images/AX03_rev3.jpg"
     },
-    "VA-05": {
-      "file": "../../short/vi/images/VA-05_cua-khep.jpg",
-      "subjects": {
-        "cassim": [0.55, 0.25, 0.88, 0.72]
-      }
+    "AX04A": {
+      "file": "../../short/vi/images/VA-13_doan-la-keo-ruong.jpg"
     },
-    "VA-06": {
-      "file": "../../short/vi/images/VA-06_bao-vang.jpg",
-      "subjects": {
-        "hand": [0.22, 0.28, 0.85, 0.72]
-      }
+    "AX04B": {
+      "file": "../../short/vi/images/VA-13_doan-la-keo-ruong.jpg"
     },
-    "VA-07": {
-      "file": "../../short/vi/images/VA-07_goi-sai.jpg",
-      "subjects": {
-        "cassim": [0.20, 0.16, 0.86, 0.74]
-      }
+    "AX05A": {
+      "file": "../../short/vi/images/VA-04_goi-dung.jpg"
     },
-    "VA-08": {
-      "file": "../../short/vi/images/VA-08_cho-cua.jpg",
-      "subjects": {
-        "cassim": [0.18, 0.16, 0.86, 0.74]
-      }
+    "AX05B": {
+      "file": "../../short/vi/images/AX05B_rev3.jpg"
     },
-    "VA-09": {
-      "file": "../../short/vi/images/VA-09_thu-lai.jpg",
-      "subjects": {
-        "cassim": [0.18, 0.16, 0.86, 0.74]
-      }
+    "AX05C": {
+      "file": "../../short/vi/images/AX05C_rev3.jpg"
     },
-    "VA-10": {
-      "file": "../../short/vi/images/VA-10_nghe-vo.jpg",
-      "subjects": {
-        "cassim": [0.18, 0.16, 0.86, 0.74]
-      }
+    "AX06A": {
+      "file": "../../short/vi/images/AX06A_rev3.jpg"
     },
-    "VA-11": {
-      "file": "../../short/vi/images/VA-11_bong-ngua.jpg",
-      "subjects": {
-        "riders": [0.28, 0.24, 0.76, 0.68]
-      }
+    "AX06B": {
+      "file": "../../short/vi/images/AX06A_rev3.jpg"
     },
-    "VA-12": {
-      "file": "../../short/vi/images/VA-12_sau-cua.jpg",
-      "subjects": {
-        "cassim": [0.18, 0.18, 0.86, 0.74]
-      }
+    "AX06C": {
+      "file": "../../short/vi/images/AX06C_rev3.jpg"
     },
-    "VA-13": {
-      "file": "../../short/vi/images/VA-13_doan-la-keo-ruong.jpg",
-      "subjects": {
-        "cassim": [0.50, 0.22, 0.90, 0.74]
-      }
+    "AX07A": {
+      "file": "../../short/vi/images/VA-14_gom-bao-vang.jpg"
     },
-    "VA-14": {
-      "file": "../../short/vi/images/VA-14_gom-bao-vang.jpg",
-      "subjects": {
-        "cassim": [0.25, 0.16, 0.88, 0.74]
-      }
+    "AX07B": {
+      "file": "../../short/vi/images/VA-06_bao-vang.jpg"
     },
-    "VA-15": {
-      "file": "../../short/vi/images/VA-15_vang-vo-dung.jpg",
-      "subjects": {
-        "cassim": [0.35, 0.16, 0.82, 0.74]
-      }
+    "AX07C": {
+      "file": "../../short/vi/images/AX07C_final.jpg"
     },
-    "VA-16": {
-      "file": "../../short/vi/images/VA-16_nguong-cua-nha.jpg",
-      "subjects": {
-        "door": [0.54, 0.22, 0.92, 0.63]
-      }
+    "AX08": {
+      "file": "../../short/vi/images/VA-07_goi-sai.jpg"
+    },
+    "AX10A": {
+      "file": "../../short/vi/images/AX10A_rev3.jpg"
+    },
+    "AX10B": {
+      "file": "../../short/vi/images/VA-09_thu-lai.jpg"
+    },
+    "AX10C": {
+      "file": "../../short/vi/images/AX10C_rev3.jpg"
+    },
+    "AX11": {
+      "file": "../../short/vi/images/AX11_rev3.jpg"
+    },
+    "AX12A": {
+      "file": "../../short/vi/images/AX12A_rev3.jpg"
+    },
+    "AX12B": {
+      "file": "../../short/vi/images/AX12B_rev3.jpg"
+    },
+    "AX13": {
+      "file": "../../short/vi/images/VA-10_nghe-vo.jpg"
+    },
+    "AX14": {
+      "file": "../../short/vi/images/VA-11_bong-ngua.jpg"
+    },
+    "AX15": {
+      "file": "../../short/vi/images/AX15_rev3.jpg"
+    },
+    "AX16": {
+      "file": "../../short/vi/images/VA-16_nguong-cua-nha.jpg"
     }
   },
   "tracks": [
@@ -115,127 +96,190 @@
           "id": "T02",
           "audio": "../../short/vi/voice/T02_narrator_b01.wav",
           "text": "Để thoát, ông chỉ cần nhớ tên một loại hạt.",
-          "start": { "after": "T01", "plus": 0.0 }
+          "start": {
+            "after": "T01",
+            "plus": 0.0
+          }
         },
         {
           "id": "T03",
           "audio": "../../short/vi/voice/T03_narrator_b01.wav",
           "text": "Và ông quên đúng cái tên đó.",
-          "start": { "after": "T02", "plus": 0.09 }
+          "start": {
+            "after": "T02",
+            "plus": 0.09
+          }
         },
         {
           "id": "T04",
           "audio": "../../short/vi/voice/T04_narrator_b02.wav",
           "text": "Ông là Cassim, anh trai của Ali Baba.",
-          "start": { "after": "T03", "plus": 0.25 }
+          "start": {
+            "after": "T03",
+            "plus": 0.25
+          }
         },
         {
           "id": "T05",
           "audio": "../../short/vi/voice/T05_narrator_b02.wav",
           "text": "Vừa biết em mình có kho báu, ông chuẩn bị hẳn mười con la kéo rương, rồi đi tìm cái hang.",
-          "start": { "after": "T04", "plus": 0.12 }
+          "start": {
+            "after": "T04",
+            "plus": 0.12
+          }
         },
         {
           "id": "T06",
           "audio": "../../short/vi/voice/T06_narrator_b02.wav",
           "text": "Nhìn đội hình vận chuyển, đúng là bá khí.",
-          "start": { "after": "T05", "plus": 0.09 }
+          "start": {
+            "after": "T05",
+            "plus": 0.09
+          }
         },
         {
           "id": "T07",
           "audio": "../../short/vi/voice/T07_narrator_b03.wav",
           "text": "Trước vách đá, Cassim đọc đúng câu thần chú em trai đã nói.",
-          "start": { "after": "T06", "plus": 0.25 }
+          "start": {
+            "after": "T06",
+            "plus": 0.25
+          }
         },
         {
           "id": "T08",
           "audio": "../../short/vi/voice/T08_thoai_b03.wav",
           "text": "Vừng ơi, mở ra!",
-          "start": { "after": "T07", "plus": 0.09 }
+          "start": {
+            "after": "T07",
+            "plus": 0.09
+          }
         },
         {
           "id": "T09",
           "audio": "../../short/vi/voice/T09_narrator_b03.wav",
           "text": "Cửa mở. Ông bước vào, cánh cửa đá khép lại sau lưng.",
-          "start": { "after": "T08", "plus": 0.34 }
+          "start": {
+            "after": "T08",
+            "plus": 0.34
+          }
         },
         {
           "id": "T10",
           "audio": "../../short/vi/voice/T10_narrator_b04.wav",
           "text": "Vàng bạc chất đầy trước mắt. Ông kéo các bao vàng đến cửa, tính xem còn nhét thêm được bao nhiêu.",
-          "start": { "after": "T09", "plus": 0.28 }
+          "start": {
+            "after": "T09",
+            "plus": 0.28
+          }
         },
         {
           "id": "T11",
           "audio": "../../short/vi/voice/T11_narrator_b04.wav",
           "text": "Đầy đủ cả rồi, giờ chỉ việc đăng xuất.",
-          "start": { "after": "T10", "plus": 0.22 }
+          "start": {
+            "after": "T10",
+            "plus": 0.22
+          }
         },
         {
           "id": "T12",
           "audio": "../../short/vi/voice/T12_thoai_b04.wav",
           "text": "Lúa mạch ơi, mở ra!",
-          "start": { "after": "T11", "plus": 0.09 }
+          "start": {
+            "after": "T11",
+            "plus": 0.09
+          }
         },
         {
           "id": "T13",
           "audio": "../../short/vi/voice/T13_narrator_b05.wav",
           "text": "Không có gì xảy ra.",
-          "start": { "after": "T12", "plus": 0.82 }
+          "start": {
+            "after": "T12",
+            "plus": 0.82
+          }
         },
         {
           "id": "T14",
           "audio": "../../short/vi/voice/T14_narrator_b05.wav",
           "text": "Cassim thử lại. Lúa mì. Rồi cả một danh sách ngũ cốc.",
-          "start": { "after": "T13", "plus": 0.18 }
+          "start": {
+            "after": "T13",
+            "plus": 0.18
+          }
         },
         {
           "id": "T15",
           "audio": "../../short/vi/voice/T15_narrator_b05.wav",
           "text": "Dữ liệu không khớp với server gốc. Truy cập bị từ chối.",
-          "start": { "after": "T14", "plus": 0.09 }
+          "start": {
+            "after": "T14",
+            "plus": 0.09
+          }
         },
         {
           "id": "T16",
           "audio": "../../short/vi/voice/T16_narrator_b05.wav",
           "text": "Khổ nỗi, cái hang này lại không có nút quên mật khẩu.",
-          "start": { "after": "T15", "plus": 0.15 }
+          "start": {
+            "after": "T15",
+            "plus": 0.15
+          }
         },
         {
           "id": "T17",
           "audio": "../../short/vi/voice/T17_narrator_b06.wav",
           "text": "Mới phút trước ông còn lo không đủ rương.",
-          "start": { "after": "T16", "plus": 0.38 }
+          "start": {
+            "after": "T16",
+            "plus": 0.38
+          }
         },
         {
           "id": "T18",
           "audio": "../../short/vi/voice/T18_narrator_b06.wav",
           "text": "Giờ cả kho vàng cũng chẳng giúp ông nhớ nổi một từ.",
-          "start": { "after": "T17", "plus": 0.09 }
+          "start": {
+            "after": "T17",
+            "plus": 0.09
+          }
         },
         {
           "id": "T19",
           "audio": "../../short/vi/voice/T19_narrator_b06.wav",
           "text": "Rồi bên kia vách đá vọng lại tiếng vó ngựa.",
-          "start": { "after": "T18", "plus": 0.3 }
+          "start": {
+            "after": "T18",
+            "plus": 0.3
+          }
         },
         {
           "id": "T20",
           "audio": "../../short/vi/voice/T20_narrator_b06.wav",
           "text": "Băng cướp đã trở về.",
-          "start": { "after": "T19", "plus": 0.49 }
+          "start": {
+            "after": "T19",
+            "plus": 0.49
+          }
         },
         {
           "id": "T21",
           "audio": "../../short/vi/voice/T21_narrator_b07.wav",
           "text": "Còn Cassim vẫn đang đứng sau cánh cửa ấy.",
-          "start": { "after": "T20", "plus": 0.3 }
+          "start": {
+            "after": "T20",
+            "plus": 0.3
+          }
         },
         {
           "id": "T22",
           "audio": "../../short/vi/voice/T22_narrator_b07.wav",
           "text": "Và từ đây, vận may của Ali Baba bắt đầu kéo rắc rối về tận cửa nhà.",
-          "start": { "after": "T21", "plus": 0.24 }
+          "start": {
+            "after": "T21",
+            "plus": 0.24
+          }
         }
       ]
     },
@@ -244,183 +288,1438 @@
       "kind": "video",
       "clips": [
         {
-          "id": "S01",
-          "picture": "VA-01",
-          "source": "Minh họa do AI vẽ",
-          "end": { "after": "T01", "plus": 0.0 },
-          "frame": { "zoom": 1.0 },
-          "move": { "zoom": 1.03 }
+          "id": "S01-P01",
+          "start": 0.0,
+          "end": 3.7666666666666666,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX01",
+            "polygon": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.0,
+            "keys": [
+              {
+                "t": 0,
+                "scale": 1,
+                "ease": "linear"
+              },
+              {
+                "t": 3.76,
+                "scale": 1.025
+              }
+            ]
+          },
+          "source": "backdrop"
         },
         {
-          "id": "S02A",
-          "picture": "VA-02",
-          "source": "Minh họa do AI vẽ",
-          "transition": { "fx": "FX-11", "seconds": 0.04 },
-          "end": { "after": "T02", "plus": 0.0 },
-          "frame": { "box": [0.03, 0.30, 0.41, 0.68] },
-          "move": { "box": [0.04, 0.30, 0.42, 0.68] }
+          "id": "S02-P02",
+          "start": 3.7666666666666666,
+          "end": 6.666666666666667,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX02A",
+            "polygon": [
+              [
+                0.05,
+                0.12
+              ],
+              [
+                0.95,
+                0.12
+              ],
+              [
+                0.95,
+                0.41
+              ],
+              [
+                0.05,
+                0.41
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.49731679,
+              0.5
+            ],
+            "zoom": 1.0
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.01
+          },
+          "source": "backdrop"
         },
         {
-          "id": "S02B",
-          "picture": "VA-02",
-          "source": "Minh họa do AI vẽ",
-          "transition": { "fx": "FX-11", "seconds": 0.04 },
-          "end": { "after": "T03", "plus": 0.25 },
-          "frame": { "zoom": 1.0 },
-          "move": { "zoom": 1.02 }
+          "id": "S02-P03",
+          "start": 6.666666666666667,
+          "end": 9.533333333333333,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX02A",
+            "polygon": [
+              [
+                0.05,
+                0.12
+              ],
+              [
+                0.95,
+                0.12
+              ],
+              [
+                0.95,
+                0.41
+              ],
+              [
+                0.05,
+                0.41
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.49731679,
+              0.5
+            ],
+            "zoom": 1.0
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.01
+          },
+          "source": "backdrop"
         },
         {
-          "id": "S03",
-          "picture": "VA-03",
-          "source": "Minh họa do AI vẽ",
-          "transition": { "fx": "FX-13", "seconds": 0.35 },
-          "end": { "after": "T04", "plus": 0.12 },
-          "frame": { "zoom": 1.04, "anchor": "right" },
-          "move": { "zoom": 1.04, "anchor": "left" }
+          "id": "S03-P04",
+          "start": 9.533333333333333,
+          "end": 12.533333333333333,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX03",
+            "polygon": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.0,
+            "keys": [
+              {
+                "t": 0,
+                "scale": 1,
+                "ease": "linear"
+              },
+              {
+                "t": 2.95,
+                "scale": 1.02
+              }
+            ]
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.01
+          },
+          "source": "backdrop"
         },
         {
-          "id": "S04",
-          "picture": "VA-13",
-          "source": "Minh họa do AI vẽ",
-          "transition": { "fx": "FX-11", "seconds": 0.04 },
-          "end": { "after": "T06", "plus": 0.25 },
-          "frame": { "zoom": 1.0 },
-          "move": { "zoom": 1.04 }
+          "id": "S04-P05",
+          "start": 12.533333333333333,
+          "end": 15.433333333333334,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX04A",
+            "polygon": [
+              [
+                0.05,
+                0.12
+              ],
+              [
+                0.95,
+                0.12
+              ],
+              [
+                0.95,
+                0.49
+              ],
+              [
+                0.05,
+                0.49
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.28976035,
+              0.48609401
+            ],
+            "zoom": 1.92857143
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.01
+          },
+          "source": "backdrop"
         },
         {
-          "id": "S05A",
-          "picture": "VA-03",
-          "source": "Minh họa do AI vẽ",
-          "transition": { "fx": "FX-11", "seconds": 0.04 },
-          "end": { "with": "T08", "plus": 0.0 },
-          "frame": { "zoom": 1.02 },
-          "move": { "zoom": 1.0 }
+          "id": "S04-P07",
+          "start": 15.433333333333334,
+          "end": 21.833333333333332,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX04B",
+            "polygon": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.0,
+            "keys": [
+              {
+                "t": 0,
+                "scale": 1,
+                "ease": "linear"
+              },
+              {
+                "t": 6.38,
+                "scale": 1.02
+              }
+            ]
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.01
+          },
+          "source": "backdrop"
         },
         {
-          "id": "S05B",
-          "picture": "VA-04",
-          "source": "Minh họa do AI vẽ",
-          "transition": { "fx": "FX-11", "seconds": 0.04 },
-          "end": { "after": "T08", "plus": 0.34 },
-          "frame": { "zoom": 1.0 },
-          "move": { "zoom": 1.02 }
+          "id": "S05-P08",
+          "start": 21.833333333333332,
+          "end": 25.766666666666666,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX05A",
+            "polygon": [
+              [
+                0.05,
+                0.12
+              ],
+              [
+                0.95,
+                0.12
+              ],
+              [
+                0.95,
+                0.41
+              ],
+              [
+                0.05,
+                0.41
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.58496732,
+              0.28023965
+            ],
+            "zoom": 1.20472441,
+            "keys": [
+              {
+                "t": 0,
+                "scale": 1,
+                "ease": "linear"
+              },
+              {
+                "t": 0.3,
+                "scale": 1.012
+              }
+            ]
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.01
+          },
+          "source": "backdrop"
         },
         {
-          "id": "S06",
-          "picture": "VA-05",
-          "source": "Minh họa do AI vẽ",
-          "transition": { "fx": "FX-12", "seconds": 0.35 },
-          "end": { "after": "T09", "plus": 0.28 },
-          "frame": { "zoom": 1.05 },
-          "move": { "zoom": 1.0 }
+          "id": "S05-P09",
+          "start": 25.766666666666666,
+          "end": 27.333333333333332,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX05A",
+            "polygon": [
+              [
+                0.05,
+                0.12
+              ],
+              [
+                0.95,
+                0.12
+              ],
+              [
+                0.95,
+                0.41
+              ],
+              [
+                0.05,
+                0.41
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.58496732,
+              0.28023965
+            ],
+            "zoom": 1.20472441
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.01
+          },
+          "source": "backdrop"
         },
         {
-          "id": "S07",
-          "picture": "VA-14",
-          "source": "Minh họa do AI vẽ",
-          "transition": { "fx": "FX-11", "seconds": 0.04 },
-          "end": { "after": "T10", "plus": 0.22 },
-          "frame": { "zoom": 1.0 },
-          "move": { "zoom": 1.03 }
+          "id": "S05-P10",
+          "start": 27.333333333333332,
+          "end": 27.633333333333333,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX05A",
+            "polygon": [
+              [
+                0.05,
+                0.12
+              ],
+              [
+                0.95,
+                0.12
+              ],
+              [
+                0.95,
+                0.41
+              ],
+              [
+                0.05,
+                0.41
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.58496732,
+              0.28023965
+            ],
+            "zoom": 1.20472441
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.01
+          },
+          "source": "backdrop"
         },
         {
-          "id": "S08A",
-          "picture": "VA-06",
-          "source": "Minh họa do AI vẽ",
-          "transition": { "fx": "FX-11", "seconds": 0.04 },
-          "end": { "after": "T11", "plus": 0.0 },
-          "frame": { "zoom": 1.0 },
-          "move": { "zoom": 1.03 }
+          "id": "S06-P11",
+          "start": 27.633333333333333,
+          "end": 29.166666666666668,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX06A",
+            "polygon": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.5,
+              0.49993375
+            ],
+            "zoom": 1.0
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.01
+          },
+          "source": "backdrop"
         },
         {
-          "id": "S08B",
-          "picture": "VA-07",
-          "source": "Minh họa do AI vẽ",
-          "transition": { "fx": "FX-11", "seconds": 0.04 },
-          "end": { "after": "T12", "plus": 0.0 },
-          "frame": { "zoom": 1.0 },
-          "move": { "zoom": 1.0 }
+          "id": "S06-P12",
+          "start": 29.166666666666668,
+          "end": 31.633333333333333,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX06B",
+            "polygon": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.57884909,
+              0.66524702
+            ],
+            "zoom": 1.62880199,
+            "keys": [
+              {
+                "t": 0,
+                "scale": 1,
+                "ease": "linear"
+              },
+              {
+                "t": 2.46,
+                "scale": 1.02
+              }
+            ]
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.01
+          },
+          "source": "backdrop"
         },
         {
-          "id": "S09",
-          "picture": "VA-08",
-          "source": "Minh họa do AI vẽ",
-          "transition": { "fx": "FX-11", "seconds": 0.04 },
-          "end": { "after": "T13", "plus": 0.18 },
-          "frame": { "zoom": 1.0 },
-          "move": { "zoom": 1.0 }
+          "id": "S06-P13",
+          "start": 31.633333333333333,
+          "end": 32.233333333333334,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX06C",
+            "polygon": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.5,
+              0.49993375
+            ],
+            "zoom": 1.0
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.01
+          },
+          "source": "backdrop"
         },
         {
-          "id": "S10",
-          "picture": "VA-09",
-          "source": "Minh họa do AI vẽ",
-          "transition": { "fx": "FX-11", "seconds": 0.04 },
-          "end": { "after": "T15", "plus": 0.15 },
-          "frame": { "zoom": 1.0 },
-          "move": { "zoom": 1.02 }
+          "id": "S07-P14",
+          "start": 32.233333333333334,
+          "end": 34.5,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX07A",
+            "polygon": [
+              [
+                0.05,
+                0.12
+              ],
+              [
+                0.95,
+                0.12
+              ],
+              [
+                0.95,
+                0.49
+              ],
+              [
+                0.05,
+                0.49
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.5,
+              0.48822222
+            ],
+            "zoom": 1.0,
+            "keys": [
+              {
+                "t": 0,
+                "scale": 1,
+                "ease": "linear"
+              },
+              {
+                "t": 0.22,
+                "scale": 1.012
+              }
+            ]
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.01
+          },
+          "source": "backdrop"
         },
         {
-          "id": "S11",
-          "picture": "VA-08",
-          "source": "Minh họa do AI vẽ",
-          "transition": { "fx": "FX-11", "seconds": 0.04 },
-          "end": { "after": "T16", "plus": 0.38 },
-          "frame": { "zoom": 1.05, "anchor": "top" },
-          "move": { "zoom": 1.07, "anchor": "top" }
+          "id": "S07-P15",
+          "start": 34.5,
+          "end": 38.0,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX07A",
+            "polygon": [
+              [
+                0.05,
+                0.12
+              ],
+              [
+                0.95,
+                0.12
+              ],
+              [
+                0.95,
+                0.49
+              ],
+              [
+                0.05,
+                0.49
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.5,
+              0.48822222
+            ],
+            "zoom": 1.0
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.01
+          },
+          "source": "backdrop"
         },
         {
-          "id": "S12",
-          "picture": "VA-15",
-          "source": "Minh họa do AI vẽ",
-          "transition": { "fx": "FX-12", "seconds": 0.35 },
-          "end": { "after": "T18", "plus": 0.3 },
-          "frame": { "zoom": 1.0 },
-          "move": { "zoom": 1.02 }
+          "id": "S07-P16",
+          "start": 38.0,
+          "end": 38.6,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX07C",
+            "polygon": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.0,
+            "keys": [
+              {
+                "t": 0,
+                "scale": 1,
+                "ease": "linear"
+              },
+              {
+                "t": 0.6,
+                "scale": 1.004
+              }
+            ]
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.01
+          },
+          "source": "backdrop"
         },
         {
-          "id": "S13",
-          "picture": "VA-10",
-          "source": "Minh họa do AI vẽ",
-          "transition": { "fx": "FX-11", "seconds": 0.04 },
-          "end": { "after": "T19", "plus": 0.49 },
-          "frame": { "zoom": 1.0 },
-          "move": { "zoom": 1.03 }
+          "id": "S08-P17",
+          "start": 38.6,
+          "end": 41.733333333333334,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX07C",
+            "polygon": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.0,
+            "keys": [
+              {
+                "t": 0,
+                "scale": 1.004,
+                "ease": "linear"
+              },
+              {
+                "t": 3.13,
+                "scale": 1.021
+              }
+            ]
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.01
+          },
+          "source": "backdrop"
         },
         {
-          "id": "S14",
-          "picture": "VA-10",
-          "source": "Minh họa do AI vẽ",
-          "transition": { "fx": "FX-11", "seconds": 0.04 },
-          "end": { "after": "T20", "plus": 0.3 },
-          "frame": { "zoom": 1.0 },
-          "move": { "zoom": 1.0 }
+          "id": "S08-P18",
+          "start": 41.733333333333334,
+          "end": 43.666666666666664,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX08",
+            "polygon": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.0,
+            "keys": [
+              {
+                "t": 0,
+                "scale": 1.012,
+                "ease": "linear"
+              },
+              {
+                "t": 0.12,
+                "scale": 1
+              }
+            ]
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.01
+          },
+          "source": "backdrop"
         },
         {
-          "id": "S15",
-          "picture": "VA-12",
-          "source": "Minh họa do AI vẽ",
-          "transition": { "fx": "FX-11", "seconds": 0.04 },
-          "end": { "after": "T21", "plus": 0.24 },
-          "frame": { "zoom": 1.0 },
-          "move": { "zoom": 1.015 }
+          "id": "S09-P19",
+          "start": 43.666666666666664,
+          "end": 45.766666666666666,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX08",
+            "polygon": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.0
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.01
+          },
+          "source": "backdrop"
         },
         {
-          "id": "S16A",
-          "picture": "VA-12",
-          "source": "Minh họa do AI vẽ",
-          "transition": { "fx": "FX-11", "seconds": 0.04 },
-          "end": { "with": "T22", "plus": 4.0 },
-          "frame": { "zoom": 1.015 },
-          "move": { "zoom": 1.03 }
+          "id": "S10-P20",
+          "start": 45.766666666666666,
+          "end": 47.266666666666666,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX10A",
+            "polygon": [
+              [
+                0.05,
+                0.12
+              ],
+              [
+                0.95,
+                0.12
+              ],
+              [
+                0.95,
+                0.32
+              ],
+              [
+                0.05,
+                0.32
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.5,
+              0.49501132
+            ],
+            "zoom": 1.0,
+            "keys": [
+              {
+                "t": 0,
+                "scale": 1,
+                "ease": "linear"
+              },
+              {
+                "t": 0.22,
+                "scale": 1.012
+              }
+            ]
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.01
+          },
+          "source": "backdrop"
         },
         {
-          "id": "S16B",
-          "picture": "VA-16",
-          "source": "Minh họa do AI vẽ",
-          "transition": { "fx": "FX-13", "seconds": 0.25 },
-          "end": { "after": "T22", "plus": 2.0 },
-          "frame": { "zoom": 1.04 },
-          "move": { "zoom": 1.0 }
+          "id": "S10-P21",
+          "start": 47.266666666666666,
+          "end": 48.43333333333333,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX10A",
+            "polygon": [
+              [
+                0.05,
+                0.12
+              ],
+              [
+                0.95,
+                0.12
+              ],
+              [
+                0.95,
+                0.32
+              ],
+              [
+                0.05,
+                0.32
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.5,
+              0.49501132
+            ],
+            "zoom": 1.0
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.01
+          },
+          "source": "backdrop"
+        },
+        {
+          "id": "S10-P22",
+          "start": 48.43333333333333,
+          "end": 50.2,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX10A",
+            "polygon": [
+              [
+                0.05,
+                0.12
+              ],
+              [
+                0.95,
+                0.12
+              ],
+              [
+                0.95,
+                0.32
+              ],
+              [
+                0.05,
+                0.32
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.5,
+              0.49501132
+            ],
+            "zoom": 1.0
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.01
+          },
+          "source": "backdrop"
+        },
+        {
+          "id": "S10-P23",
+          "start": 50.2,
+          "end": 54.03333333333333,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX10C",
+            "polygon": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.50001594,
+              0.5
+            ],
+            "zoom": 1.0,
+            "keys": [
+              {
+                "t": 0,
+                "scale": 1,
+                "ease": "linear"
+              },
+              {
+                "t": 3.75,
+                "scale": 1.02
+              }
+            ]
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.01
+          },
+          "source": "backdrop"
+        },
+        {
+          "id": "S11-P24",
+          "start": 54.03333333333333,
+          "end": 57.93333333333333,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX11",
+            "polygon": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.0,
+            "keys": [
+              {
+                "t": 0,
+                "scale": 1.012,
+                "ease": "linear"
+              },
+              {
+                "t": 0.16,
+                "scale": 1
+              }
+            ]
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.01
+          },
+          "source": "backdrop"
+        },
+        {
+          "id": "S12-P25",
+          "start": 57.93333333333333,
+          "end": 60.666666666666664,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX12A",
+            "polygon": [
+              [
+                0.05,
+                0.12
+              ],
+              [
+                0.95,
+                0.12
+              ],
+              [
+                0.95,
+                0.41
+              ],
+              [
+                0.05,
+                0.41
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.48469778,
+              0.5
+            ],
+            "zoom": 1.0
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.01
+          },
+          "source": "backdrop"
+        },
+        {
+          "id": "S12-P26",
+          "start": 60.666666666666664,
+          "end": 64.46666666666667,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX12A",
+            "polygon": [
+              [
+                0.05,
+                0.12
+              ],
+              [
+                0.95,
+                0.12
+              ],
+              [
+                0.95,
+                0.41
+              ],
+              [
+                0.05,
+                0.41
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.48469778,
+              0.5
+            ],
+            "zoom": 1.0
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.01
+          },
+          "source": "backdrop"
+        },
+        {
+          "id": "S13-P27",
+          "start": 64.46666666666667,
+          "end": 68.16666666666667,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX13",
+            "polygon": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.0,
+            "keys": [
+              {
+                "t": 0,
+                "scale": 1,
+                "ease": "linear"
+              },
+              {
+                "t": 3.67,
+                "scale": 1.02
+              }
+            ]
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.01
+          },
+          "source": "backdrop"
+        },
+        {
+          "id": "S14-P28",
+          "start": 68.16666666666667,
+          "end": 70.3,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX14",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1,
+            "keys": [
+              {
+                "t": 0,
+                "scale": 1,
+                "ease": "linear"
+              },
+              {
+                "t": 2.11,
+                "scale": 1.02
+              }
+            ]
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.01
+          },
+          "source": "backdrop"
+        },
+        {
+          "id": "S15-P29",
+          "start": 70.3,
+          "end": 73.33333333333333,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX15",
+            "polygon": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.52497343,
+              0.49999468
+            ],
+            "zoom": 1.06391403,
+            "keys": [
+              {
+                "t": 0,
+                "scale": 1,
+                "ease": "linear"
+              },
+              {
+                "t": 3.03,
+                "scale": 1.013
+              }
+            ]
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.01
+          },
+          "source": "backdrop"
+        },
+        {
+          "id": "S16-P30",
+          "start": 73.33333333333333,
+          "end": 77.33333333333333,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX15",
+            "polygon": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.52497343,
+              0.49999468
+            ],
+            "zoom": 1.06391403,
+            "keys": [
+              {
+                "t": 0,
+                "scale": 1.013,
+                "ease": "linear"
+              },
+              {
+                "t": 3.97,
+                "scale": 1.024
+              }
+            ]
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.01
+          },
+          "source": "backdrop"
+        },
+        {
+          "id": "S16-P31",
+          "start": 77.33333333333333,
+          "end": 78.7,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX16",
+            "polygon": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.0,
+            "keys": [
+              {
+                "t": 0,
+                "scale": 1,
+                "ease": "linear"
+              },
+              {
+                "t": 1.36,
+                "scale": 1.009
+              }
+            ]
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.01
+          },
+          "source": "backdrop"
+        },
+        {
+          "id": "S16-P32",
+          "start": 78.7,
+          "end": 80.7,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX16",
+            "polygon": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.0,
+            "keys": [
+              {
+                "t": 0,
+                "scale": 1.009,
+                "ease": "linear"
+              },
+              {
+                "t": 1.97,
+                "scale": 1.009
+              }
+            ]
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.01
+          },
+          "source": "backdrop"
         }
       ]
     },
@@ -429,214 +1728,412 @@
       "kind": "overlay",
       "clips": [
         {
-          "id": "OV-S04-DETAIL",
-          "start": { "with": "T06", "plus": 0.0 },
-          "end": { "after": "S04", "plus": -0.05 },
+          "id": "S02-P03-AX02B",
+          "start": {
+            "with": "S02-P03"
+          },
+          "end": {
+            "after": "S02-P03"
+          },
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
-            "picture": "VA-13",
-            "polygon": [[0.05, 0.16], [0.50, 0.16], [0.50, 0.42], [0.05, 0.42]],
-            "placement": "panel",
-            "focal": [0.30, 0.41],
-            "zoom": 1.75,
-            "enter_seconds": 0.35,
-            "border_colour": [197, 160, 89],
-            "border_width_ratio": 0.005
-          }
-        },
-        {
-          "id": "OV-S07-COIN",
-          "start": { "with": "T10", "plus": 2.28 },
-          "end": { "after": "S07", "plus": -0.05 },
-          "layer": {
-            "fx": "comic-panel",
-            "kind": "inset",
-            "picture": "VA-06",
-            "polygon": [[0.48, 0.39], [0.95, 0.39], [0.95, 0.65], [0.48, 0.65]],
-            "placement": "panel",
-            "focal": [0.55, 0.50],
-            "zoom": 1.15,
-            "enter_seconds": 0.35,
-            "border_colour": [197, 160, 89],
-            "border_width_ratio": 0.005
-          }
-        },
-        {
-          "id": "OV-S10-SLIT",
-          "start": { "with": "T15", "plus": 0.0 },
-          "end": { "after": "S10", "plus": -0.05 },
-          "layer": {
-            "fx": "comic-panel",
-            "kind": "inset",
-            "picture": "VA-08",
-            "polygon": [[0.72, 0.16], [0.95, 0.16], [0.95, 0.65], [0.72, 0.65]],
-            "placement": "panel",
-            "focal": [0.15, 0.18],
-            "zoom": 2.8,
-            "enter_seconds": 0.35,
-            "border_colour": [140, 140, 140],
-            "border_width_ratio": 0.004
-          }
-        },
-        {
-          "id": "OV-S12-GOLD",
-          "start": { "with": "T18", "plus": 0.0 },
-          "end": { "after": "S12", "plus": -0.05 },
-          "layer": {
-            "fx": "comic-panel",
-            "kind": "inset",
-            "picture": "VA-06",
-            "polygon": [[0.50, 0.40], [0.94, 0.40], [0.94, 0.65], [0.50, 0.65]],
-            "placement": "panel",
-            "focal": [0.55, 0.55],
-            "zoom": 1.05,
-            "enter_seconds": 0.35,
-            "border_colour": [110, 110, 110],
-            "border_width_ratio": 0.004
-          }
-        },
-        {
-          "id": "OV-S14-RIDERS",
-          "start": { "with": "S14", "plus": 0.02 },
-          "end": { "after": "S14", "plus": -0.05 },
-          "layer": {
-            "fx": "comic-panel",
-            "kind": "inset",
-            "picture": "VA-11",
-            "polygon": [[0.54, 0.40], [0.96, 0.40], [0.96, 0.65], [0.54, 0.65]],
-            "placement": "panel",
-            "focal": [0.50, 0.50],
-            "zoom": 1.1,
-            "enter_seconds": 0.24,
-            "border_colour": [140, 140, 140],
-            "border_width_ratio": 0.004
-          }
-        }
-      ]
-    },
-    {
-      "name": "mood_and_cards",
-      "kind": "overlay",
-      "clips": [
-        {
-          "id": "OV-S01-HOOK",
-          "start": { "with": "S01", "plus": 0.12 },
-          "end": { "after": "S01", "plus": -0.1 },
-          "layer": {
-            "fx": "FX-22",
-            "name": "CẢ KHO VÀNG",
-            "lines": ["QUÊN MẬT KHẨU"],
-            "at": [0.06, 0.17],
-            "align": "left",
-            "size": 36
-          }
-        },
-        {
-          "id": "OV-S05-SLIT",
-          "start": { "after": "T08", "plus": 0.04 },
-          "end": { "after": "S05B", "plus": -0.03 },
-          "layer": {
-            "fx": "effect",
-            "effects": ["glow", "light-sweep"],
-            "strength": 0.3
-          }
-        },
-        {
-          "id": "OV-S09-HOLD",
-          "start": { "with": "S09", "plus": 0.02 },
-          "end": { "with": "T13", "plus": 0.0 },
-          "layer": {
-            "fx": "comic-fx",
-            "kind": "deadpan_hold",
-            "min_silence_seconds": 0.8
-          }
-        },
-        {
-          "id": "OV-S12-NOHUMOR",
-          "start": { "with": "S12", "plus": 0.02 },
-          "end": { "after": "S12", "plus": -0.05 },
-          "layer": {
-            "fx": "adjust",
-            "brightness": 0.88,
-            "saturation": 0.82,
-            "contrast": 1.06,
-            "strength": 0.75
-          }
-        },
-        {
-          "id": "OV-S13-NOHUMOR",
-          "start": { "with": "S13", "plus": 0.02 },
-          "end": { "after": "S13", "plus": -0.05 },
-          "layer": {
-            "fx": "adjust",
-            "brightness": 0.9,
-            "saturation": 0.84,
-            "contrast": 1.05,
-            "strength": 0.7
-          }
-        },
-        {
-          "id": "OV-S14-NOHUMOR",
-          "start": { "with": "S14", "plus": 0.02 },
-          "end": { "after": "S14", "plus": -0.05 },
-          "layer": {
-            "fx": "adjust",
-            "brightness": 0.9,
-            "saturation": 0.84,
-            "contrast": 1.05,
-            "strength": 0.7
-          }
-        },
-        {
-          "id": "OV-S15-NOHUMOR",
-          "start": { "with": "S15", "plus": 0.02 },
-          "end": { "after": "S15", "plus": -0.05 },
-          "layer": {
-            "fx": "adjust",
-            "brightness": 0.88,
-            "saturation": 0.82,
-            "contrast": 1.06,
-            "strength": 0.75
-          }
-        },
-        {
-          "id": "OV-S16A-NOHUMOR",
-          "start": { "with": "S16A", "plus": 0.02 },
-          "end": { "after": "S16A", "plus": -0.05 },
-          "layer": {
-            "fx": "adjust",
-            "brightness": 0.88,
-            "saturation": 0.82,
-            "contrast": 1.06,
-            "strength": 0.75
-          }
-        },
-        {
-          "id": "OV-S16B-NOHUMOR",
-          "start": { "with": "S16B", "plus": 0.02 },
-          "end": { "after": "S16B", "plus": -0.05 },
-          "layer": {
-            "fx": "adjust",
-            "brightness": 0.92,
-            "saturation": 0.86,
-            "contrast": 1.05,
-            "strength": 0.65
-          }
-        },
-        {
-          "id": "OV-S16B-CTA",
-          "start": { "after": "T22", "plus": 0.05 },
-          "end": { "after": "S16B", "plus": -0.05 },
-          "layer": {
-            "fx": "FX-22",
-            "name": "CÒN TIẾP · ALI BABA & 40 TÊN CƯỚP",
-            "lines": [
-              "Nguồn: Galland (1806) · Gutenberg #37679 | Giọng, ảnh & nhạc: AI"
+            "picture": "AX02B",
+            "polygon": [
+              [
+                0.05,
+                0.42
+              ],
+              [
+                0.95,
+                0.42
+              ],
+              [
+                0.95,
+                0.64
+              ],
+              [
+                0.05,
+                0.64
+              ]
             ],
-            "top": 0.635,
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.5,
+              0.49380838
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.26666666666666666,
+            "enter_offset": [
+              0,
+              -0.22
+            ],
+            "mask": {
+              "box": [
+                54,
+                806,
+                1026,
+                1229
+              ]
+            }
+          }
+        },
+        {
+          "id": "S05-P09-AX05B",
+          "start": {
+            "with": "S05-P09"
+          },
+          "end": {
+            "after": "S05-P09"
+          },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX05B",
+            "polygon": [
+              [
+                0.05,
+                0.42
+              ],
+              [
+                0.95,
+                0.42
+              ],
+              [
+                0.95,
+                0.64
+              ],
+              [
+                0.05,
+                0.64
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.49637514,
+              0.5
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.26666666666666666,
+            "enter_offset": [
+              0,
+              -0.22
+            ],
+            "mask": {
+              "box": [
+                54,
+                806,
+                1026,
+                1229
+              ]
+            }
+          }
+        },
+        {
+          "id": "S05-P10-AX05C",
+          "start": {
+            "with": "S05-P10"
+          },
+          "end": {
+            "after": "S05-P10"
+          },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX05C",
+            "polygon": [
+              [
+                0.05,
+                0.42
+              ],
+              [
+                0.95,
+                0.42
+              ],
+              [
+                0.95,
+                0.64
+              ],
+              [
+                0.05,
+                0.64
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.49638897,
+              0.5
+            ],
+            "zoom": 1.0
+          }
+        },
+        {
+          "id": "S07-P15-AX07B",
+          "start": {
+            "with": "S07-P15"
+          },
+          "end": {
+            "after": "S07-P15"
+          },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX07B",
+            "polygon": [
+              [
+                0.05,
+                0.5
+              ],
+              [
+                0.95,
+                0.5
+              ],
+              [
+                0.95,
+                0.64
+              ],
+              [
+                0.05,
+                0.64
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.5,
+              0.48311111
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.26666666666666666,
+            "enter_offset": [
+              0,
+              -0.14
+            ],
+            "mask": {
+              "box": [
+                54,
+                960,
+                1026,
+                1229
+              ]
+            }
+          }
+        },
+        {
+          "id": "S10-P21-AX10B",
+          "start": {
+            "with": "S10-P21"
+          },
+          "end": {
+            "after": "S10-P21"
+          },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX10B",
+            "polygon": [
+              [
+                0.05,
+                0.33
+              ],
+              [
+                0.49,
+                0.33
+              ],
+              [
+                0.49,
+                0.64
+              ],
+              [
+                0.05,
+                0.64
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.5,
+              0.45568182
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.26666666666666666,
+            "enter_offset": [
+              0,
+              -0.31
+            ],
+            "mask": {
+              "box": [
+                54,
+                634,
+                529,
+                1229
+              ]
+            }
+          }
+        },
+        {
+          "id": "S10-P22-AX10B",
+          "start": {
+            "with": "S10-P22"
+          },
+          "end": {
+            "after": "S10-P22"
+          },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX10B",
+            "polygon": [
+              [
+                0.05,
+                0.33
+              ],
+              [
+                0.49,
+                0.33
+              ],
+              [
+                0.49,
+                0.64
+              ],
+              [
+                0.05,
+                0.64
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.5,
+              0.45568182
+            ],
+            "zoom": 1.0
+          }
+        },
+        {
+          "id": "S10-P22-AX10C",
+          "start": {
+            "with": "S10-P22"
+          },
+          "end": {
+            "after": "S10-P22"
+          },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX10C",
+            "polygon": [
+              [
+                0.51,
+                0.33
+              ],
+              [
+                0.95,
+                0.33
+              ],
+              [
+                0.95,
+                0.64
+              ],
+              [
+                0.51,
+                0.64
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.5,
+              0.4793444
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.26666666666666666,
+            "enter_offset": [
+              0,
+              -0.31
+            ],
+            "mask": {
+              "box": [
+                551,
+                634,
+                1026,
+                1229
+              ]
+            }
+          }
+        },
+        {
+          "id": "S12-P26-AX12B",
+          "start": {
+            "with": "S12-P26"
+          },
+          "end": {
+            "after": "S12-P26"
+          },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "AX12B",
+            "polygon": [
+              [
+                0.05,
+                0.42
+              ],
+              [
+                0.95,
+                0.42
+              ],
+              [
+                0.95,
+                0.64
+              ],
+              [
+                0.05,
+                0.64
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "focal": [
+              0.496306,
+              0.5
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.26666666666666666,
+            "enter_offset": [
+              0,
+              -0.22
+            ],
+            "mask": {
+              "box": [
+                54,
+                806,
+                1026,
+                1229
+              ]
+            }
+          }
+        },
+        {
+          "id": "CTA",
+          "start": {
+            "with": "S16-P32"
+          },
+          "end": {
+            "after": "S16-P32"
+          },
+          "layer": {
+            "fx": "FX-22",
+            "name": "Nghe trọn truyện Ali Baba",
+            "at": [
+              0.5,
+              0.69
+            ],
             "align": "center",
-            "size": 24
+            "size": 48
           }
         }
       ]
@@ -656,7 +2153,10 @@
         {
           "id": "FX-DOOR-OPEN",
           "sound": "../../../../../../Resources/Audio/SFX/SFX-41_storeroom-door.mp3",
-          "start": { "after": "T08", "plus": 0.04 },
+          "start": {
+            "after": "T08",
+            "plus": 0.04
+          },
           "duration": 0.54,
           "fade_in": 0.05,
           "fade_out": 0.15
@@ -672,7 +2172,10 @@
         {
           "id": "FX-HOOVES",
           "sound": "../../../../../../Resources/Audio/SFX/SFX-35_hooves-bridge.mp3",
-          "start": { "after": "T19", "plus": 0.11 },
+          "start": {
+            "after": "T19",
+            "plus": 0.11
+          },
           "duration": 3.0,
           "fade_in": 0.15,
           "fade_out": 0.45
@@ -714,7 +2217,10 @@
           "id": "AMB-CAVE-2B",
           "sound": "../../../../../../Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3",
           "start": 35.6,
-          "end": { "after": "T12", "plus": 0.0 },
+          "end": {
+            "after": "T12",
+            "plus": 0.0
+          },
           "gain_db": -14.0,
           "fade_in": 0.2,
           "fade_out": 0.15
@@ -722,8 +2228,14 @@
         {
           "id": "AMB-CAVE-3A",
           "sound": "../../../../../../Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3",
-          "start": { "with": "T14", "plus": 0.0 },
-          "end": { "with": "T17", "plus": 0.0 },
+          "start": {
+            "with": "T14",
+            "plus": 0.0
+          },
+          "end": {
+            "with": "T17",
+            "plus": 0.0
+          },
           "gain_db": -14.0,
           "fade_in": 0.2,
           "fade_out": 0.2
@@ -731,8 +2243,11 @@
         {
           "id": "AMB-CAVE-3B",
           "sound": "../../../../../../Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3",
-          "start": { "with": "T17", "plus": 0.0 },
-          "end": { "with": "S14", "plus": 0.0 },
+          "start": {
+            "with": "T17",
+            "plus": 0.0
+          },
+          "end": 68.16,
           "gain_db": -14.0,
           "fade_in": 0.2,
           "fade_out": 0.2
@@ -740,8 +2255,8 @@
         {
           "id": "AMB-WIND-2",
           "sound": "../../../../../../Resources/Audio/SFX/SFX-42_mountain-wind.mp3",
-          "start": { "with": "S14", "plus": 0.0 },
-          "end": { "after": "S14", "plus": 0.25 },
+          "start": 68.16,
+          "end": 70.55,
           "gain_db": -12.0,
           "fade_in": 0.15,
           "fade_out": 0.2
@@ -749,8 +2264,8 @@
         {
           "id": "AMB-CAVE-4",
           "sound": "../../../../../../Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3",
-          "start": { "with": "S15", "plus": 0.0 },
-          "end": { "with": "S16B", "plus": 0.1 },
+          "start": 70.3,
+          "end": 77.44,
           "gain_db": -14.0,
           "fade_in": 0.2,
           "fade_out": 0.2
@@ -758,7 +2273,7 @@
         {
           "id": "AMB-HOUSE",
           "sound": "../../short/vi/sounds/amb-house-night.mp3",
-          "start": { "with": "S16B", "plus": -0.15 },
+          "start": 77.19,
           "duration": "end",
           "gain_db": -12.0,
           "fade_in": 0.2,
@@ -774,7 +2289,10 @@
           "id": "MUS-PART1",
           "sound": "../../short/vi/sounds/bgm-nhac-goc.mp3",
           "start": 0.25,
-          "end": { "after": "T12", "plus": 0.0 },
+          "end": {
+            "after": "T12",
+            "plus": 0.0
+          },
           "below_voice_db": 26.0,
           "fade_in": 0.3,
           "fade_out": 0.25,
@@ -783,7 +2301,10 @@
         {
           "id": "MUS-PART2",
           "sound": "../../short/vi/sounds/bgm-nohumor-58-80.mp3",
-          "start": { "with": "T17", "plus": 0.34 },
+          "start": {
+            "with": "T17",
+            "plus": 0.34
+          },
           "duration": "end",
           "below_voice_db": 26.0,
           "fade_in": 0.4,
