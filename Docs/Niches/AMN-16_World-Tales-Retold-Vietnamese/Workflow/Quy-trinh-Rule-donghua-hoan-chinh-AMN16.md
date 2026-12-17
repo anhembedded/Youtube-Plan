@@ -23,7 +23,7 @@
 
 ---
 
-## 1. Cổng G0 — Kênh, ngôn ngữ và kịch bản chiều sâu 56–72 cảnh
+## 1. Cổng DG0 — Kênh, ngôn ngữ và kịch bản chiều sâu 56–72 cảnh
 
 ### 1.1. Hỏi kênh/ngôn ngữ (bắt buộc, trước khi viết kịch bản)
 
@@ -41,11 +41,11 @@
 - Mỗi cảnh trong kịch bản ghi đủ: số cảnh (thứ tự chiếu), **mốc thời gian truyện** (T0, T−10 năm, T+3 ngày…), địa điểm, nhân vật có mặt, một hành động chính (bắt đầu → diễn → tư thế kết nối cảnh sau), thoại từng dòng + **thẻ diễn xuất** (mục 8.1), sự kiện `SK-` gây thay đổi trạng thái nếu có.
 - Ngôn ngữ truyện tranh khi dựng khung: viết ô chủ → tác nhân chen → phản ứng/hệ quả → reset, hoặc chỉ rõ vì sao giữ toàn khung; chốt điểm nhìn, diễn xuất, bố cục và nhịp âm trước khi chọn ảnh/FX.
 
-**Điều kiện qua G0:** QC vòng 1 (kịch bản/logic/lặp/chiều sâu, mục 9) đạt; đếm cảnh trong 56–72; dòng giảng giữa truyện = 0; hook có tiếng từ giây đầu.
+**Điều kiện qua DG0:** QC vòng 1 (kịch bản/logic/lặp/chiều sâu, mục 9) đạt; đếm cảnh trong 56–72; dòng giảng giữa truyện = 0; hook có tiếng từ giây đầu.
 
 ---
 
-## 2. Cổng G1 — Khóa tài sản: thẻ nhân vật, bảng tham chiếu, bối cảnh
+## 2. Cổng DG1 — Khóa tài sản: thẻ nhân vật, bảng tham chiếu, bối cảnh
 
 ### 2.1. Thẻ nhân vật (Character Card) — điền 1 lần, dùng xuyên loạt
 
@@ -125,20 +125,20 @@ Mã, thương tích/dấu vết, **vị trí chính xác (bên trái/phải)**, 
 
 ### 3.5. Diagram liên kết nhân vật–vật phẩm–trạng thái (bắt buộc mỗi tập)
 
-Mỗi tập lập `Diagram-tap-XX.md` (Mermaid sửa/tái dùng + PNG xem nhanh nếu có) ở cổng G1 cùng ba sổ, cập nhật cùng lúc khi kịch bản đổi:
+Mỗi tập lập `Diagram-tap-XX.md` (Mermaid sửa/tái dùng + PNG xem nhanh nếu có) ở cổng DG1 cùng ba sổ, cập nhật cùng lúc khi kịch bản đổi:
 
-- **Nội dung:** bản đồ chính nhân vật ↔ quan hệ/vật phẩm/trang phục/thương tích/địa điểm; vòng đời vật phẩm–trang phục–thương tích–quan hệ; timeline sự kiện `SK-` gây thay đổi (trạng thái trước → sau); cảnh ↔ mốc truyện/hồi tưởng; cảnh ↔ prompt/tham chiếu/STATE LOCK/QC/source Drive; nhân vật ↔ giọng/màu phụ đề; dòng G0–G7; thư mục `09-Source-goc`; bảng tra trạng thái theo cảnh (đủ 56–72 dòng, gồm bảng cấm tương lai cho hồi tưởng).
+- **Nội dung:** bản đồ chính nhân vật ↔ quan hệ/vật phẩm/trang phục/thương tích/địa điểm; vòng đời vật phẩm–trang phục–thương tích–quan hệ; timeline sự kiện `SK-` gây thay đổi (trạng thái trước → sau); cảnh ↔ mốc truyện/hồi tưởng; cảnh ↔ prompt/tham chiếu/STATE LOCK/QC/source Drive; nhân vật ↔ giọng/màu phụ đề; dòng DG0–DG7; thư mục `09-Source-goc`; bảng tra trạng thái theo cảnh (đủ 56–72 dòng, gồm bảng cấm tương lai cho hồi tưởng).
 - **Mã ID liên kết chéo, không tái dùng, không xóa hộp đã kết thúc:** `NV-` nhân vật, `VP-` vật phẩm, `TP-` trang phục (phiên bản mới thêm hậu tố chữ, ví dụ `TP-01 → TP-01b` sau khi vá), `TT-` thương tích, `DD-` địa điểm, `SK-` sự kiện, `C-` cảnh, `TG-/T` mốc truyện, `G-` giọng, `REF-` bảng tham chiếu, `PRM-` prompt, `QC-` kết quả QC, `SRC-` source Drive.
 - **Nhãn mũi tên** ghi quan hệ + cảnh bắt đầu–kết thúc + mốc truyện (ví dụ `đeo ngón trỏ phải (c.12–c.31, T0)`). **Nét liền** = đang đúng, **nét đứt** = đã kết thúc/quá khứ/hồi tưởng, **chấm đỏ** = cấm xuất hiện, **nét dày** = khóa cứng (nhân vật ↔ giọng, nhân vật ↔ mặt tham chiếu).
 - **Màu hộp chuẩn toàn loạt:** nhân vật chính xanh dương nhạt bo tròn (phụ nhạt hơn), vật phẩm vàng nhạt, trang phục tím nhạt, thương tích đỏ nhạt, địa điểm xanh lá nhạt, sự kiện cam nhạt hình thoi, cảnh xám nhạt, mốc thời gian nâu vàng nhạt bo tròn, giọng/màu phụ đề hồng nhạt, khối sản xuất xám xanh nhạt.
 - Muốn biết trạng thái tại một cảnh: tìm hộp `C-xx` → đi theo mọi mũi tên chạm vào cảnh → đối chiếu STATE LOCK. Muốn biết vì sao vật biến mất: đi ngược mũi tên tới sự kiện `SK-xx`.
 - **Diagram lệch sổ = chưa qua QC.** Lưu diagram vào `09-Source-goc/02-Prompt-tham-chieu-so-lien-tuc` cùng ba sổ. Thực thể kế thừa loạt (sẹo, vật còn giữ, quan hệ) đánh dấu `kế thừa`.
 
-**Điều kiện qua G1:** chủ kênh duyệt tạo hình (thẻ + bảng tham chiếu, gồm khuôn mặt chủ kênh tự thêm nếu có); ba sổ + diagram phủ kín mọi cảnh, mọi vật/trang phục/thương tích trong sổ đều có hộp trong diagram và ngược lại.
+**Điều kiện qua DG1:** chủ kênh duyệt tạo hình (thẻ + bảng tham chiếu, gồm khuôn mặt chủ kênh tự thêm nếu có); ba sổ + diagram phủ kín mọi cảnh, mọi vật/trang phục/thương tích trong sổ đều có hộp trong diagram và ngược lại.
 
 ---
 
-## 4. Cổng G2 — Bảng cảnh và prompt nguyên văn (STATE LOCK)
+## 4. Cổng DG2 — Bảng cảnh và prompt nguyên văn (STATE LOCK)
 
 Mẫu prompt cảnh duy nhất; chỉ sửa `ACTION` + `CAMERA` giữa các cảnh cùng nhân vật/địa điểm:
 
@@ -161,11 +161,11 @@ START FRAME: [mô tả/ảnh khung đầu]  END FRAME: [tư thế kết thúc]
 - Biểu cảm cảnh ghi trong `ACTION` (cơ mặt biến đổi, cấu trúc mặt giữ nguyên).
 - Ghi hồ sơ từng cảnh: prompt nguyên văn, tham chiếu đã đính, số lần tạo lại, điểm cắt khựng. Kịch bản đổi ở bất kỳ cổng nào → sửa sự kiện/sổ/diagram trước, sinh lại STATE LOCK các cảnh bị ảnh hưởng, rà lại cảnh sau điểm đổi.
 
-**Điều kiện qua G2:** rà prompt đủ 56–72 cảnh, không cảnh nào thiếu CHARACTER/SCENE/STATE LOCK nguyên văn; khung đầu/cuối dự kiến nối được.
+**Điều kiện qua DG2:** rà prompt đủ 56–72 cảnh, không cảnh nào thiếu CHARACTER/SCENE/STATE LOCK nguyên văn; khung đầu/cuối dự kiến nối được.
 
 ---
 
-## 5. Cổng G3 — Tạo cảnh song song theo lô, khung đầu–khung cuối
+## 5. Cổng DG3 — Tạo cảnh song song theo lô, khung đầu–khung cuối
 
 - Chia **lô 5–8 cảnh** cùng địa điểm/nhân vật/mốc thời gian; **tạo song song cả lô** (nhiều cảnh cùng lúc, không tuần tự từng cảnh). Hành động phức tạp tách thành 2 cảnh nối khung.
 - **Khung cuối cảnh trước = khung đầu cảnh sau** (cùng địa điểm/thời gian): trích khung cuối đã QC đạt của cảnh trước làm khung đầu cảnh sau — tư thế, hướng nhìn, vị trí đạo cụ, ánh sáng khớp tuyệt đối. Đây là khóa nối cảnh mạnh nhất.
@@ -177,7 +177,7 @@ START FRAME: [mô tả/ảnh khung đầu]  END FRAME: [tư thế kết thúc]
 
 ### 5.1. Timeline quan sát trực tiếp trong box chat (thời gian test thực tế)
 
-- Mỗi hình ảnh/clip **được tạo, thêm hoặc xử lý** đều **post lên box chat chính** giống gửi video/hình để chủ kênh quan sát timeline gần thời gian thực. **Post chỉ để quan sát — Muse vẫn làm tiếp theo tiến trình G0–G7, không dừng chờ duyệt từng hình**; chủ kênh thấy sai thì can thiệp, Muse sửa theo can thiệp và ghi vào timeline.
+- Mỗi hình ảnh/clip **được tạo, thêm hoặc xử lý** đều **post lên box chat chính** giống gửi video/hình để chủ kênh quan sát timeline gần thời gian thực. **Post chỉ để quan sát — Muse vẫn làm tiếp theo tiến trình DG0–DG7, không dừng chờ duyệt từng hình**; chủ kênh thấy sai thì can thiệp, Muse sửa theo can thiệp và ghi vào timeline.
 - **Chia lô nhỏ để post:** tạo theo lô 5–8 cảnh nhưng xong tài sản/cảnh nào post ngay cảnh đó (hoặc cụm 2–3 tài sản liên tiếp nếu tạo song song xong cùng lúc), không gom cả lô/cả tập mới post một lần; post theo thứ tự hoàn thành thật. Bản sửa post lại cùng mã tài sản kèm trạng thái "đã thay bản sửa", không xóa post cũ (giữ dấu vết trước–sau).
 - Định dạng mỗi post (bắt buộc, ngắn gọn):
 
@@ -243,7 +243,7 @@ Ghép hình xong mới gắn âm thanh và lớp chữ theo đúng thứ tự: g
 
 ---
 
-## 9. Cổng G4 + QC hai vòng độc lập (bắt buộc trước khi giao)
+## 9. Cổng DG4 + QC hai vòng độc lập (bắt buộc trước khi giao)
 
 **Hai vòng QC độc lập, không tự viết tự duyệt, không giao trước khi đạt:**
 
@@ -285,14 +285,14 @@ Ghi kết quả từng cảnh: **đạt / lệch ở đâu / sửa thế nào / 
 
 ---
 
-## 10. Cổng G5–G7 — Test thấp trước, final Full HD, Shorts, thumbnail
+## 10. Cổng DG5–DG7 — Test thấp trước, final Full HD, Shorts, thumbnail
 
-### 10.1. G5 ghép test + G6 chủ kênh duyệt test
+### 10.1. DG5 ghép test + DG6 chủ kênh duyệt test
 
 - Xuất **bản test cấu hình thấp đầy đủ** (hòa cảnh 0,35s/hòa âm, giọng ghim + thẻ diễn xuất, phụ đề karaoke, nhạc gốc 10–15%, watermark trôi, ticker; không overlay AI) để chủ kênh duyệt mạch truyện, mặt/trạng thái liên tục, giọng, nối cảnh, hồi tưởng, đồng bộ phụ đề — tránh dựng final đắt đỏ nhiều vòng sửa.
 - **Chủ kênh duyệt test mới dựng final.** Chưa duyệt: sửa theo góp ý, quay lại cổng bị ảnh hưởng (kịch bản/prompt/cảnh), QC lại phần sửa + nối kề.
 
-### 10.2. G7 final Full HD (vidkit/ffmpeg ghi thật)
+### 10.2. DG7 final Full HD (vidkit/ffmpeg ghi thật)
 
 - Final video dài **Full HD 1920×1080, 30fps**, dựng **một lần render** chất lượng cao (CRF 15–17, preset medium trở lên, mục tiêu 4–8 Mbps) bằng **vidkit**; nếu vidkit không có trong môi trường thì dùng **ffmpeg tương đương và ghi rõ thật** trong hồ sơ (không ghi vidkit khi thực tế dùng ffmpeg). Tài liệu phải khớp video thật, đo từ file thật.
 - Trước khi giao: trích khung đầu/giữa/cao trào/cuối/credits kiểm người nói/màu phụ đề/cắt khung/độ nét 100%; **quét giải mã toàn file**; đo và ghi thông số thật (thời lượng, độ phân giải, fps, bitrate, loudness LUFS/đỉnh) + SHA-256.
@@ -343,18 +343,20 @@ Gửi Drive = gửi **toàn bộ source gốc** cùng video final, không chỉ 
 
 ---
 
-## 13. Bảng cổng G0–G7 (tóm tắt vận hành)
+## 13. Bảng cổng DG0–DG7 (tóm tắt vận hành)
+
+*`DG` là mã cổng của quy trình donghua, khác `G` (grey area) của Clarify.*
 
 | Cổng | Việc | Điều kiện qua cổng |
 |---|---|---|
-| G0 Kịch bản | Hỏi kênh/ngôn ngữ/tên/URL; kịch bản 56–72 cảnh, mốc truyện, thoại + thẻ diễn xuất | QC vòng 1 đạt; không giảng giữa truyện; hook có tiếng giây đầu |
-| G1 Khóa tài sản | Thẻ nhân vật + bảng tham chiếu nhiều góc (gồm khuôn mặt chủ kênh tự thêm) + thẻ bối cảnh/đạo cụ + ba sổ liên tục + diagram + bảng hồi tưởng | Chủ kênh duyệt tạo hình; sổ/diagram phủ kín mọi cảnh |
-| G2 Bảng cảnh | Prompt = CHARACTER + SCENE + STATE LOCK nguyên văn, chỉ thay ACTION/CAMERA; khung đầu/cuối dự kiến | Không cảnh nào thiếu STATE LOCK |
-| G3 Tạo theo lô | Lô 5–8 cảnh song song; khung cuối → khung đầu; post timeline box chat từng hình/clip | Clip thô đủ lô; timeline đủ post theo cảnh/tài sản |
-| G4 QC lô | QC mặt + xa–gần 3D sắc nét + liên tục + nối cảnh; lệch tạo lại ngay trong lô | Lô đạt 100% |
-| G5 Ghép test | Cắt khựng 0,8–2s, hòa 0,35s, giọng/phụ đề/nhạc/watermark/ticker, không overlay AI | Bản test thấp đầy đủ |
-| G6 Duyệt test | Chủ kênh xem test: mạch, mặt/liên tục, giọng, nối, hồi tưởng | Chủ kênh duyệt mới dựng final |
-| G7 Final + đóng gói | Final Full HD 30fps (vidkit/ffmpeg ghi thật), Shorts sau duyệt, thumbnail riêng ngang/dọc, zip VI+EN, Drive source gốc `09-Source-goc` + mục lục SHA-256 | QC khung nét 100%, quét giải mã sạch, loudness ~−14 LUFS đo thật |
+| DG0 Kịch bản | Hỏi kênh/ngôn ngữ/tên/URL; kịch bản 56–72 cảnh, mốc truyện, thoại + thẻ diễn xuất | QC vòng 1 đạt; không giảng giữa truyện; hook có tiếng giây đầu |
+| DG1 Khóa tài sản | Thẻ nhân vật + bảng tham chiếu nhiều góc (gồm khuôn mặt chủ kênh tự thêm) + thẻ bối cảnh/đạo cụ + ba sổ liên tục + diagram + bảng hồi tưởng | Chủ kênh duyệt tạo hình; sổ/diagram phủ kín mọi cảnh |
+| DG2 Bảng cảnh | Prompt = CHARACTER + SCENE + STATE LOCK nguyên văn, chỉ thay ACTION/CAMERA; khung đầu/cuối dự kiến | Không cảnh nào thiếu STATE LOCK |
+| DG3 Tạo theo lô | Lô 5–8 cảnh song song; khung cuối → khung đầu; post timeline box chat từng hình/clip | Clip thô đủ lô; timeline đủ post theo cảnh/tài sản |
+| DG4 QC lô | QC mặt + xa–gần 3D sắc nét + liên tục + nối cảnh; lệch tạo lại ngay trong lô | Lô đạt 100% |
+| DG5 Ghép test | Cắt khựng 0,8–2s, hòa 0,35s, giọng/phụ đề/nhạc/watermark/ticker, không overlay AI | Bản test thấp đầy đủ |
+| DG6 Duyệt test | Chủ kênh xem test: mạch, mặt/liên tục, giọng, nối, hồi tưởng | Chủ kênh duyệt mới dựng final |
+| DG7 Final + đóng gói | Final Full HD 30fps (vidkit/ffmpeg ghi thật), Shorts sau duyệt, thumbnail riêng ngang/dọc, zip VI+EN, Drive source gốc `09-Source-goc` + mục lục SHA-256 | QC khung nét 100%, quét giải mã sạch, loudness ~−14 LUFS đo thật |
 
 Tài sản dùng lại xuyên loạt: thẻ nhân vật, bảng tham chiếu, ba sổ, diagram, dấu hiệu hồi tưởng, bảng gán giọng/màu phụ đề **kế thừa tập sau**, chỉ bổ sung phiên bản mới (`TP-03`, `VP-05`, `TT-02`…).
 

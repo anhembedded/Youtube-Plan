@@ -170,14 +170,14 @@ Cấm trong prompt phải liệt kê cả **vật/trạng thái không được 
 
 | Cổng | Việc | Điều kiện qua cổng |
 |---|---|---|
-| G0 Kịch bản | Kịch bản 56–72 cảnh, mỗi cảnh ghi mốc thời gian truyện, hành động, thoại + thẻ diễn xuất | QC chiều sâu đạt; không giảng giữa truyện |
-| G1 Khóa tài sản | Thẻ nhân vật + bảng tham chiếu nhiều góc + thẻ bối cảnh/đạo cụ + ba sổ liên tục (vật phẩm/trang phục/thương tích) + bảng mốc hồi tưởng | Chủ kênh duyệt tạo hình; sổ phủ kín mọi cảnh |
-| G2 Bảng cảnh | Prompt từng cảnh = CHARACTER LOCK + SCENE LOCK + STATE LOCK nguyên văn, chỉ thay ACTION/CAMERA; khung đầu/cuối dự kiến | Rà prompt: không cảnh nào thiếu STATE LOCK |
-| G3 Tạo theo lô | Lô 5–8 cảnh cùng địa điểm/mốc thời gian, tạo song song; cảnh nối dùng khung cuối cảnh trước | Clip thô đủ lô |
-| G4 QC lô | Checklist mục 6 + QC liên tục mục 11; lệch tạo lại ngay trong lô, cập nhật sổ nếu kịch bản đổi | Lô đạt 100% |
-| G5 Ghép test | Cắt khựng 0,8–2s đầu, hòa cảnh 0,35s/hòa âm, giọng ghim + thẻ diễn xuất, phụ đề karaoke, nhạc gốc 10–15%, watermark trôi, chữ chạy; không overlay "Minh họa do AI vẽ" | Bản test đầy đủ cấu hình thấp |
-| G6 Duyệt test | Chủ kênh xem test: mạch truyện, mặt/trạng thái liên tục, giọng, nối cảnh, hồi tưởng | Chủ kênh duyệt mới dựng final |
-| G7 Final + đóng gói | Final Full HD 30fps (vidkit final/tương đương ghi rõ), Shorts sau bản dài duyệt, thumbnail riêng ngang/dọc, zip VI+EN, Drive + mục lục SHA-256, hồ sơ gồm ba sổ + checklist QC | QC khung nét 100%, quét giải mã sạch |
+| DG0 Kịch bản | Kịch bản 56–72 cảnh, mỗi cảnh ghi mốc thời gian truyện, hành động, thoại + thẻ diễn xuất | QC chiều sâu đạt; không giảng giữa truyện |
+| DG1 Khóa tài sản | Thẻ nhân vật + bảng tham chiếu nhiều góc + thẻ bối cảnh/đạo cụ + ba sổ liên tục (vật phẩm/trang phục/thương tích) + bảng mốc hồi tưởng | Chủ kênh duyệt tạo hình; sổ phủ kín mọi cảnh |
+| DG2 Bảng cảnh | Prompt từng cảnh = CHARACTER LOCK + SCENE LOCK + STATE LOCK nguyên văn, chỉ thay ACTION/CAMERA; khung đầu/cuối dự kiến | Rà prompt: không cảnh nào thiếu STATE LOCK |
+| DG3 Tạo theo lô | Lô 5–8 cảnh cùng địa điểm/mốc thời gian, tạo song song; cảnh nối dùng khung cuối cảnh trước | Clip thô đủ lô |
+| DG4 QC lô | Checklist mục 6 + QC liên tục mục 11; lệch tạo lại ngay trong lô, cập nhật sổ nếu kịch bản đổi | Lô đạt 100% |
+| DG5 Ghép test | Cắt khựng 0,8–2s đầu, hòa cảnh 0,35s/hòa âm, giọng ghim + thẻ diễn xuất, phụ đề karaoke, nhạc gốc 10–15%, watermark trôi, chữ chạy; không overlay "Minh họa do AI vẽ" | Bản test đầy đủ cấu hình thấp |
+| DG6 Duyệt test | Chủ kênh xem test: mạch truyện, mặt/trạng thái liên tục, giọng, nối cảnh, hồi tưởng | Chủ kênh duyệt mới dựng final |
+| DG7 Final + đóng gói | Final Full HD 30fps (vidkit final/tương đương ghi rõ), Shorts sau bản dài duyệt, thumbnail riêng ngang/dọc, zip VI+EN, Drive + mục lục SHA-256, hồ sơ gồm ba sổ + checklist QC | QC khung nét 100%, quét giải mã sạch |
 
 Tài sản dùng lại xuyên loạt: thẻ nhân vật, bảng tham chiếu, sổ vật phẩm/trang phục/thương tích và dấu hiệu hồi tưởng **kế thừa tập sau**, chỉ bổ sung phiên bản mới (C-03, P-05, I-02…) — không vẽ lại nhân vật từ đầu mỗi tập. Đổi tạo hình giữa loạt phải chủ kênh duyệt và ghi lý do vào sổ.
 
@@ -196,7 +196,7 @@ Lệch liên tục xử lý như lệch mặt: tạo lại cảnh với STATE LO
 
 Gửi Drive = gửi **toàn bộ source gốc** cùng video final. Mỗi tập tạo `09-Source-goc` với 7 thư mục con: `01-Kich-ban` (kịch bản VI/EN cuối + thẻ diễn xuất), `02-Prompt-tham-chieu-so-lien-tuc` (prompt nguyên văn từng cảnh, thẻ nhân vật/bảng tham chiếu, thẻ bối cảnh, ba sổ vật phẩm–trang phục–thương tích, bảng mốc hồi tưởng), `03-Anh-clip-canh-goc` (ảnh/clip cảnh độ phân giải gốc, bản cắt khựng, khung đầu/cuối), `04-Giong` (giọng từng câu VI/EN + hồ sơ 05b + thời lượng đo thật), `05-Nhac-phu-de` (nhạc gốc, phụ đề ASS/SRT), `06-Du-lieu-dung-QC` (bảng cảnh/timing, điểm cắt/hòa, cấu hình dựng, loudness, báo cáo QC hai vòng + QC liên tục), `07-Thumbnail-goc-tai-lieu-dang` (thumbnail gốc ngang/dọc VI/EN, tài liệu đăng).
 
-Cổng G7 bổ sung: chưa đủ checklist source gốc + mục lục SHA-256 (từng file: tên, độ dài nếu có, dung lượng, SHA-256, trạng thái) thì chưa coi là giao xong; mục thiếu ghi rõ lý do trong mục lục, không bỏ qua im lặng. Kiểm tra sau upload: đối chiếu số file/dung lượng Drive với mục lục.
+Cổng DG7 bổ sung: chưa đủ checklist source gốc + mục lục SHA-256 (từng file: tên, độ dài nếu có, dung lượng, SHA-256, trạng thái) thì chưa coi là giao xong; mục thiếu ghi rõ lý do trong mục lục, không bỏ qua im lặng. Kiểm tra sau upload: đối chiếu số file/dung lượng Drive với mục lục.
 
 ## 13. Diagram liên kết nhân vật–vật phẩm–trạng thái (bắt buộc mỗi tập)
 
@@ -218,6 +218,6 @@ File: [đính kèm hình/clip trực tiếp trong box chat]
 
 **Nhịp post gần thời gian thực:** tạo theo lô 5–8 cảnh nhưng **chia lô nhỏ để post** — xong tài sản/cảnh nào post ngay cảnh đó (hoặc cụm 2–3 tài sản liên tiếp nếu tạo song song xong cùng lúc), không gom cả lô/cả tập mới post một lần; post theo thứ tự hoàn thành thật, ghi rõ cảnh số mấy để chủ kênh đối chiếu diagram/ba sổ. Bản sửa post lại cùng mã tài sản kèm trạng thái "đã thay bản sửa", không xóa post cũ (giữ dấu vết trước–sau).
 
-**Không dừng quy trình:** timeline không phải cổng duyệt; QC/test/final vẫn theo cổng G0–G7. Chỉ dừng/sửa khi chủ kênh can thiệp rõ hoặc QC lệch theo rule. Nếu box chat không post được file (lỗi/giới hạn dung lượng), post bản thu nhỏ/xem trước kèm ghi chú và lưu file gốc vào source, báo rõ trong post.
+**Không dừng quy trình:** timeline không phải cổng duyệt; QC/test/final vẫn theo cổng DG0–DG7. Chỉ dừng/sửa khi chủ kênh can thiệp rõ hoặc QC lệch theo rule. Nếu box chat không post được file (lỗi/giới hạn dung lượng), post bản thu nhỏ/xem trước kèm ghi chú và lưu file gốc vào source, báo rõ trong post.
 
 **Lưu timeline vào source gốc:** toàn bộ timeline của tập (danh sách post: thời gian, tập/cảnh/mã tài sản, trạng thái, liên kết, file, can thiệp của chủ kênh và cách xử lý) lưu thành `Timeline-quan-sat-tap-XX.md` trong `09-Source-goc/06-Du-lieu-dung-QC`, kèm mục lục SHA-256 khi gửi Drive.

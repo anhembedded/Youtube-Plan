@@ -42,7 +42,7 @@
 | `REF-` | Bảng tham chiếu đã duyệt | `REF-NV01` | Hồ sơ tập |
 | `PRM-` | Prompt nguyên văn của cảnh | `PRM-C14` | Bảng cảnh |
 | `QC-` | Kết quả QC của cảnh/lô | `QC-C14` | Báo cáo QC |
-| `SRC-` | Thư mục source gốc Drive | `SRC-09/03-...` | Mục lục SHA-256 |
+| `SRC-` | Thư mục source gốc Drive | `SRC-nn/03-...` | Mục lục SHA-256 |
 
 Quy tắc mã: **không tái dùng mã** cho thực thể khác; phiên bản mới thêm hậu tố chữ (`TP-01 → TP-01b` sau khi vá);
 thực thể bị phá hủy/mất vĩnh viễn giữ mã, trạng thái ghi `kết thúc`, không xóa khỏi diagram (để QC biết mà cấm).
@@ -307,24 +307,24 @@ Một nhân vật một giọng một màu phụ đề; người dẫn một mà
 
 ---
 
-## 6. Dòng sản xuất G0–G7 và vòng sửa lỗi QC
+## 6. Dòng sản xuất DG0–DG7 và vòng sửa lỗi QC
 
 ```mermaid
 flowchart TD
-    G0["G0 Kịch bản 56–72 cảnh<br/>mốc truyện + thẻ diễn xuất"] --> G1["G1 Khóa tài sản<br/>thẻ + tham chiếu + 3 sổ + diagram này"]
-    G1 -->|"chủ kênh duyệt tạo hình"| G2["G2 Bảng cảnh<br/>prompt + STATE LOCK từng cảnh"]
-    G2 --> G3["G3 Tạo theo lô 5–8 cảnh<br/>song song, khung cuối→khung đầu"]
-    G3 --> G4{"G4 QC lô<br/>mặt + liên tục + nối"}
-    G4 -->|"lệch mặt/trạng thái"| FIX["Sửa sổ nếu sổ sai → tạo lại cảnh<br/>QC lại cảnh sửa + 2 nối kề"]
-    FIX --> G4
-    G4 -->|"đạt 100%"| G5["G5 Ghép test thấp<br/>giọng/phụ đề/nhạc/watermark"]
-    G5 --> G6{"G6 Chủ kênh duyệt test"}
-    G6 -->|"chưa duyệt: sửa theo góp ý"| G2
-    G6 -->|"duyệt"| G7["G7 Final Full HD + Shorts + thumbnail<br/>zip VI+EN + Drive source gốc + SHA-256"]
+    DG0["DG0 Kịch bản 56–72 cảnh<br/>mốc truyện + thẻ diễn xuất"] --> DG1["DG1 Khóa tài sản<br/>thẻ + tham chiếu + 3 sổ + diagram này"]
+    DG1 -->|"chủ kênh duyệt tạo hình"| DG2["DG2 Bảng cảnh<br/>prompt + STATE LOCK từng cảnh"]
+    DG2 --> DG3["DG3 Tạo theo lô 5–8 cảnh<br/>song song, khung cuối→khung đầu"]
+    DG3 --> DG4{"DG4 QC lô<br/>mặt + liên tục + nối"}
+    DG4 -->|"lệch mặt/trạng thái"| FIX["Sửa sổ nếu sổ sai → tạo lại cảnh<br/>QC lại cảnh sửa + 2 nối kề"]
+    FIX --> DG4
+    DG4 -->|"đạt 100%"| DG5["DG5 Ghép test thấp<br/>giọng/phụ đề/nhạc/watermark"]
+    DG5 --> DG6{"DG6 Chủ kênh duyệt test"}
+    DG6 -->|"chưa duyệt: sửa theo góp ý"| DG2
+    DG6 -->|"duyệt"| DG7["DG7 Final Full HD + Shorts + thumbnail<br/>zip VI+EN + Drive source gốc + SHA-256"]
 ```
 
-Điểm diagram được cập nhật: **G1** dựng bản đồ chính + timeline sự kiện; **G2** sinh STATE LOCK từ diagram/sổ;
-**G4** QC đối chiếu diagram; kịch bản đổi ở bất kỳ cổng nào → cập nhật sổ + diagram trước, rà cảnh bị ảnh hưởng sau.
+Điểm diagram được cập nhật: **DG1** dựng bản đồ chính + timeline sự kiện; **DG2** sinh STATE LOCK từ diagram/sổ;
+**DG4** QC đối chiếu diagram; kịch bản đổi ở bất kỳ cổng nào → cập nhật sổ + diagram trước, rà cảnh bị ảnh hưởng sau.
 
 ---
 
@@ -418,13 +418,13 @@ Bảng này là bản rút gọn của STATE LOCK toàn tập: QC quét từng d
 
 ## 9. Quy trình cập nhật diagram (ai sửa, sửa khi nào)
 
-1. **G1 khóa tài sản:** dựng bản đồ chính (mục 2) + timeline sự kiện (mục 4.1) từ kịch bản và ba sổ;
+1. **DG1 khóa tài sản:** dựng bản đồ chính (mục 2) + timeline sự kiện (mục 4.1) từ kịch bản và ba sổ;
    mọi vật/trang phục/thương tích trong sổ phải có hộp trong diagram và ngược lại.
 2. **Kịch bản đổi:** thêm/sửa sự kiện `SK-xx` trước → cập nhật sổ → cập nhật mũi tên + bảng tra cảnh →
    rà mọi cảnh sau điểm đổi, sinh lại STATE LOCK các cảnh bị ảnh hưởng.
-3. **QC G4:** đối chiếu khung đầu/giữa/cuối từng cảnh với bảng tra trạng thái; lệch ghi mã thực thể
+3. **QC DG4:** đối chiếu khung đầu/giữa/cuối từng cảnh với bảng tra trạng thái; lệch ghi mã thực thể
    (ví dụ `VP-01 sai tay cầm C-14`) trong báo cáo QC để truy vết nhanh.
-4. **Cuối tập G7:** diagram bản cuối + ba sổ + bảng tra lưu vào source gốc Drive mục 02;
+4. **Cuối tập DG7:** diagram bản cuối + ba sổ + bảng tra lưu vào source gốc Drive mục 02;
    thực thể kế thừa loạt (sẹo, vật còn giữ, quan hệ) đánh dấu `kế thừa` để tập sau mở diagram là nối tiếp được.
 5. **Cấm:** xóa hộp/mũi tên của trạng thái đã kết thúc (chuyển nét đứt/chấm đỏ thay vì xóa);
    đổi mã ID giữa chừng; để diagram và sổ lệch nhau khi giao test/final.

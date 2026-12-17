@@ -112,7 +112,7 @@ Tổ chức: `09-Source-goc/01-Kich-ban`, `02-Prompt-tham-chieu-so-lien-tuc`, `0
 
 ## Timeline quan sát trực tiếp (thời gian test thực tế)
 
-- Mỗi hình ảnh/clip được **tạo, thêm hoặc xử lý** đều **post lên box chat chính** giống gửi video để chủ kênh quan sát timeline gần thời gian thực; post chỉ để quan sát, **không dừng quy trình chờ duyệt từng hình** — Muse làm tiếp theo cổng G0–G7, chủ kênh thấy sai thì can thiệp.
+- Mỗi hình ảnh/clip được **tạo, thêm hoặc xử lý** đều **post lên box chat chính** giống gửi video để chủ kênh quan sát timeline gần thời gian thực; post chỉ để quan sát, **không dừng quy trình chờ duyệt từng hình** — Muse làm tiếp theo cổng DG0–DG7, chủ kênh thấy sai thì can thiệp.
 - Mỗi post ghi đủ: thời gian (Asia/Saigon), tập/cảnh/mã tài sản, trạng thái (`tạo mới / thêm vào / đang xử lý / QC đạt / QC lệch / đang sửa / đã thay bản sửa`), liên kết nhân vật–vật phẩm/trang phục/thương tích/địa điểm/mốc truyện, ghi chú một dòng, file đính kèm trực tiếp.
 - Chia lô nhỏ để post: xong cảnh/tài sản nào post ngay, không gom cả tập mới post; bản sửa post lại cùng mã, giữ post cũ làm dấu vết.
 - Lưu toàn bộ timeline tập vào source gốc `09-Source-goc/06-Du-lieu-dung-QC/Timeline-quan-sat-tap-XX.md` kèm can thiệp của chủ kênh, gửi Drive cùng source.
