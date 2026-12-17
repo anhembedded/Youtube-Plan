@@ -120,6 +120,21 @@
 | `VA-14` | Ô 2 tờ S4 · Kéo bao vàng · `images/VA-14_gom-bao-vang.jpg` | AI ImageGen (Minh họa do AI vẽ) | In-house |
 | `VA-15` | Ô 3 tờ S4 · Vàng bỏ lại vô dụng · `images/VA-15_vang-vo-dung.jpg` | AI ImageGen (Minh họa do AI vẽ) | In-house |
 | `VA-16` | Ô 4 tờ S4 · Ngưỡng cửa nhà Ali Baba · `images/VA-16_nguong-cua-nha.jpg` | AI ImageGen (Minh họa do AI vẽ) | In-house |
+| `VA-17` | Rev 3 · AX02A · Tay dò khe cửa · `images/AX02A_rev3.jpg` | AI ImageGen | In-house |
+| `VA-18` | Rev 3 · AX02B · Cassim ghé mắt nghe · `images/AX02B_rev3.jpg` | AI ImageGen | In-house |
+| `VA-19` | Rev 3 · AX03 · Hai anh em · `images/AX03_rev3.jpg` | AI ImageGen | In-house |
+| `VA-20` | Rev 3 · AX05B · Cửa đóng nhìn từ ngoài · `images/AX05B_rev3.jpg` | AI ImageGen | In-house |
+| `VA-21` | Rev 3 · AX05C · Khe sáng nhìn từ ngoài · `images/AX05C_rev3.jpg` | AI ImageGen | In-house |
+| `VA-22` | Rev 3 · AX06A · Cassim bước qua ngưỡng · `images/AX06A_rev3.jpg` | AI ImageGen | In-house |
+| `VA-23` | Rev 3 · AX06C · Cửa đóng nhìn từ trong · `images/AX06C_rev3.jpg` | AI ImageGen | In-house |
+| `VA-24` | Rev 3 · AX07C · Vàng và bao · `images/AX07C_rev3.jpg` | AI ImageGen | In-house |
+| `VA-25` | Rev 3 · AX10A · Cassim thử lại mật khẩu · `images/AX10A_rev3.jpg` | AI ImageGen | In-house |
+| `VA-26` | Rev 3 · AX10C · Cassim gắng nhớ · `images/AX10C_rev3.jpg` | AI ImageGen | In-house |
+| `VA-27` | Rev 3 · AX11 · Cassim nhỏ trước cửa đá · `images/AX11_rev3.jpg` | AI ImageGen | In-house |
+| `VA-28` | Rev 3 · AX12A · Cassim ngồi sụp · `images/AX12A_rev3.jpg` | AI ImageGen | In-house |
+| `VA-29` | Rev 3 · AX12B · Bao và xu bỏ lại · `images/AX12B_rev3.jpg` | AI ImageGen | In-house |
+| `VA-30` | Rev 3 · AX15 · Cassim áp một tay vào cửa đá · `images/AX15_rev3.jpg` | AI ImageGen | In-house |
+| `VA-31` | Rev 3 Final · AX07C · Cassim phủi tay cạnh đống bao vàng đã chất · `images/AX07C_final.jpg` | AI ImageGen | In-house |
 | `VO-01` | Thoại T01 · `voice/T01_narrator_b01.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |
 | `VO-02` | Thoại T02 · `voice/T02_narrator_b01.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |
 | `VO-03` | Thoại T03 · `voice/T03_narrator_b01.wav` | ElevenLabs Trọng Nhân (K1 · 05b) | In-house |

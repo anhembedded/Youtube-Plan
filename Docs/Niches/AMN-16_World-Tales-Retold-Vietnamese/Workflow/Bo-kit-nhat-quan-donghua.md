@@ -112,6 +112,92 @@ Ghi kết quả từng cảnh: **đạt / lệch ở đâu / sửa thế nào / 
 
 Thẻ nhân vật + bảng tham chiếu đã duyệt, thẻ bối cảnh/đạo cụ, bảng cảnh kèm prompt nguyên văn + khung đầu/cuối, checklist QC từng cảnh, điểm cắt/hòa cảnh, SHA-256 test/final. Lưu cùng thư mục tập (Drive: ảnh/clip gốc trong thư mục ảnh minh họa gốc; tài liệu trong thư mục mô tả–tài liệu).
 
-## 9. Diagram liên kết nhân vật–vật phẩm–trạng thái (bắt buộc mỗi tập)
+## 9. Sổ liên tục (Continuity Bible) — vật phẩm, trang phục, thương tích, thời gian
+
+> Đây là bước các nhà sáng tạo donghua làm tiếp sau thẻ nhân vật/bảng tham chiếu: **khóa trạng thái theo thời gian truyện**. Thẻ nhân vật chốt "người này là ai"; sổ liên tục chốt "ở cảnh này người này đang mặc gì, cầm gì, bị thương ở đâu, đang ở mốc thời gian nào". Không có sổ này, vật phẩm đã mất sẽ tự xuất hiện lại, áo rách tự lành, vết thương nhảy vị trí.
+
+### 9.1. Ba sổ bắt buộc mỗi tập (lập trước khi tạo cảnh, cập nhật mỗi khi kịch bản đổi)
+
+**A. Sổ vật phẩm (Prop Ledger)** — mỗi vật phẩm kể chuyện một mã cố định:
+
+| Mã | Vật phẩm + ảnh tham chiếu | Chủ sở hữu | Trạng thái theo cảnh | Vị trí cất/giữ | Điều kiện xuất hiện lại |
+|---|---|---|---|---|---|
+| P-01 | Ví dụ: đèn thần cũ, đồng thau xỉn, vòi dài | Aladdin | Cầm tay c.14–20 → cất trong nhà c.21–25 → bị pháp sư lấy c.26 | Hộc tủ nhà mẹ | Chỉ xuất hiện khi nhân vật tới lấy/mở tủ, đúng hình dáng P-01 |
+
+Trạng thái hợp lệ duy nhất: `đang cầm / đeo trên người / cất tại [nơi] / cho người khác giữ / bị mất / bị phá hủy / chưa xuất hiện trong truyện`. Vật đã `bị mất/bị phá hủy` **cấm xuất hiện lại** trừ khi kịch bản có cảnh tìm thấy/sửa chữa rõ ràng. Vật cất lâu rồi lấy ra dùng ở cuối truyện phải **đúng nguyên hình dáng, màu, vết xước** như ảnh tham chiếu lần đầu — không tự mới, không đổi kiểu.
+
+**B. Sổ trang phục (Wardrobe Ledger)** — mỗi bộ đồ một mã phiên bản:
+
+| Mã | Bộ trang phục | Mặc từ cảnh → đến cảnh | Lý do đổi | Tình trạng (sạch/bẩn/ướt/rách/vá) |
+|---|---|---|---|---|
+| C-01 | Áo be + gi-lê nâu + dây thừng chéo ngực | c.1 → c.20 | Bộ mặc định | Sạch → bẩn bụi hang c.6–10 |
+| C-02 | Áo lụa xanh + khăn vàng | c.21 → cuối | Mua mới sau khi giàu (cảnh mua/thay đồ phải có trong truyện) | Sạch; rách vai trái c.27, vá chỉ nâu từ c.29 |
+
+Nhân vật mua/thay bộ khác: chỉ đổi từ cảnh thay đồ trở đi; cảnh trước giữ bộ cũ, cảnh sau không tự quay lại bộ cũ trừ khi có lý do (về nhà, cải trang). Áo rách/bẩn/ướt là **trạng thái có mốc**: ghi vị trí rách (vai trái, gấu phải…), mức bẩn; sau khi giặt/vá/thay phải có cảnh hoặc khoảng thời gian hợp lý, và vết vá (đường chỉ khác màu) **vẫn hiển thị** ở các cảnh sau, không tự biến mất.
+
+**C. Sổ trạng thái cơ thể/thương tích (Body & Injury Ledger):**
+
+| Mã | Thương tích/dấu vết | Vị trí chính xác | Gây ra ở cảnh | Diễn tiến bắt buộc | Kết thúc |
+|---|---|---|---|---|---|
+| I-01 | Vết chém nông | Cẳng tay trái, mặt ngoài | c.18 | c.18 máu + áo rách đúng vị trí đó → c.19 băng vải trắng → c.24 tháo băng, vết đỏ nhạt → c.30 sẹo mờ | Sẹo mờ giữ xuyên loạt nếu truyện ghi là sẹo |
+
+Quy tắc: vết thương **không nhảy bên** (trái↔phải), không tự lành trong cùng ngày truyện, không biến mất khi chưa chữa; áo rách phải **trùng vị trí** vết thương; băng bó/thuốc/thay băng là đạo cụ có trạng thái như vật phẩm. Chữa lành xong: hoặc mất hẳn (thương nhẹ + đủ thời gian) hoặc thành sẹo cố định ghi vào thẻ nhân vật — chọn một, ghi sổ, giữ nhất quán các tập sau. Bẩn mặt, ướt tóc, mệt, đói, già đi theo thời gian truyện cũng ghi theo cùng cơ chế.
+
+### 9.2. Mốc thời gian truyện và hồi tưởng (Timeline & Flashback)
+
+Mỗi cảnh có hai tọa độ ghi trong bảng cảnh: **thứ tự chiếu** (cảnh 1, 2, 3… trên video) và **mốc thời gian truyện** (T0 = hiện tại mở đầu, T-10 năm, T+3 ngày…). Trạng thái nhân vật (tuổi, trang phục, vật phẩm, thương tích) lấy theo **mốc thời gian truyện**, không theo thứ tự chiếu.
+
+Cảnh hồi tưởng bắt buộc:
+1. **Neo thời gian rõ:** lời dẫn/thoại hoặc hình ảnh kích hoạt (nhìn vật phẩm, nghe câu nói) mở hồi tưởng; kết thúc quay về đúng khung/trạng thái hiện tại trước đó.
+2. **Ảnh chụp trạng thái quá khứ:** diện mạo trẻ hơn đúng số năm (tóc, râu, dáng), trang phục/vật phẩm của thời đó, **chưa có** vật phẩm/vết thương/sẹo xảy ra sau mốc hồi tưởng; người đã mất còn sống, nhà chưa cháy còn nguyên — mọi thứ theo sổ tại mốc T đó.
+3. **Dấu hiệu hình ảnh nhất quán toàn loạt:** chọn một bộ dấu hiệu cố định (ví dụ: màu ấm ngả vàng + viền mờ nhẹ + âm thanh vang xa) dùng cho mọi hồi tưởng, không đổi mỗi lần; hiện tại giữ màu chuẩn. Không dùng chữ "hồi tưởng" đè khung trừ khi chủ kênh duyệt.
+4. **Không rò trạng thái:** thoát hồi tưởng, nhân vật trở lại đúng trang phục/thương tích/vật phẩm của hiện tại; QC kiểm tra khung đầu tiên sau hồi tưởng so với khung cuối trước hồi tưởng.
+
+### 9.3. Khối STATE LOCK trong prompt cảnh
+
+Mẫu prompt mục 3 bổ sung khối thứ ba, sinh tự động từ ba sổ theo cảnh — không viết tay tự do:
+
+```text
+STATE LOCK (cảnh [số], mốc truyện [T]): Costume [mã + tình trạng];
+Props present: [mã + trạng thái + tay cầm/vị trí]; Props absent/forbidden:
+[mã đã mất/chưa xuất hiện]; Injuries: [mã + vị trí + giai đoạn/băng bó];
+Age/appearance offset: [tuổi tại mốc T]; Flashback: [không/có + dấu hiệu hình ảnh].
+```
+
+Cấm trong prompt phải liệt kê cả **vật/trạng thái không được xuất hiện** (đèn đã bị lấy, áo mới chưa mua, sẹo chưa có) — công cụ tạo hình hay tự thêm đạo cụ quen thuộc nếu không cấm rõ.
+
+## 10. Quy trình hoàn chỉnh đầu–cuối (End-to-End Pipeline)
+
+| Cổng | Việc | Điều kiện qua cổng |
+|---|---|---|
+| G0 Kịch bản | Kịch bản 56–72 cảnh, mỗi cảnh ghi mốc thời gian truyện, hành động, thoại + thẻ diễn xuất | QC chiều sâu đạt; không giảng giữa truyện |
+| G1 Khóa tài sản | Thẻ nhân vật + bảng tham chiếu nhiều góc + thẻ bối cảnh/đạo cụ + ba sổ liên tục (vật phẩm/trang phục/thương tích) + bảng mốc hồi tưởng | Chủ kênh duyệt tạo hình; sổ phủ kín mọi cảnh |
+| G2 Bảng cảnh | Prompt từng cảnh = CHARACTER LOCK + SCENE LOCK + STATE LOCK nguyên văn, chỉ thay ACTION/CAMERA; khung đầu/cuối dự kiến | Rà prompt: không cảnh nào thiếu STATE LOCK |
+| G3 Tạo theo lô | Lô 5–8 cảnh cùng địa điểm/mốc thời gian, tạo song song; cảnh nối dùng khung cuối cảnh trước | Clip thô đủ lô |
+| G4 QC lô | Checklist mục 6 + QC liên tục mục 11; lệch tạo lại ngay trong lô, cập nhật sổ nếu kịch bản đổi | Lô đạt 100% |
+| G5 Ghép test | Cắt khựng 0,8–2s đầu, hòa cảnh 0,35s/hòa âm, giọng ghim + thẻ diễn xuất, phụ đề karaoke, nhạc gốc 10–15%, watermark trôi, chữ chạy; không overlay "Minh họa do AI vẽ" | Bản test đầy đủ cấu hình thấp |
+| G6 Duyệt test | Chủ kênh xem test: mạch truyện, mặt/trạng thái liên tục, giọng, nối cảnh, hồi tưởng | Chủ kênh duyệt mới dựng final |
+| G7 Final + đóng gói | Final Full HD 30fps (vidkit final/tương đương ghi rõ), Shorts sau bản dài duyệt, thumbnail riêng ngang/dọc, zip VI+EN, Drive + mục lục SHA-256, hồ sơ gồm ba sổ + checklist QC | QC khung nét 100%, quét giải mã sạch |
+
+Tài sản dùng lại xuyên loạt: thẻ nhân vật, bảng tham chiếu, sổ vật phẩm/trang phục/thương tích và dấu hiệu hồi tưởng **kế thừa tập sau**, chỉ bổ sung phiên bản mới (C-03, P-05, I-02…) — không vẽ lại nhân vật từ đầu mỗi tập. Đổi tạo hình giữa loạt phải chủ kênh duyệt và ghi lý do vào sổ.
+
+## 11. QC liên tục (bổ sung vào checklist mục 6, từng cảnh)
+
+- [ ] Trang phục đúng mã phiên bản tại mốc truyện; bẩn/rách/vá đúng vị trí và giai đoạn
+- [ ] Vật phẩm hiện diện đúng sổ: đủ món phải có, không món đã mất/chưa xuất hiện; tay cầm/vị trí cất đúng
+- [ ] Thương tích đúng bên, đúng vị trí, đúng giai đoạn (máu/băng/vết đỏ/sẹo); áo rách trùng vị trí thương
+- [ ] Tuổi/diện mạo đúng mốc thời gian truyện; hồi tưởng không rò vật phẩm/sẹo tương lai, dấu hiệu hồi tưởng đúng bộ chuẩn, khung trở về hiện tại khớp khung trước hồi tưởng
+- [ ] So với cảnh kề cùng mốc: không tự đổi đồ, tự lành, tự mất/thêm đạo cụ giữa hai cảnh nối tiếp
+- [ ] Mọi thay đổi trạng thái đều có cảnh gây ra (mua, mất, bị thương, chữa, vá) hoặc khoảng thời gian truyện hợp lý ghi trong sổ
+
+Lệch liên tục xử lý như lệch mặt: tạo lại cảnh với STATE LOCK đúng, không che bằng phụ đề/cắt khung; nếu sổ sai thì sửa sổ trước, rồi rà lại mọi cảnh bị ảnh hưởng.
+
+## 12. Checklist source gốc lên Google Drive (bắt buộc, chốt 2026-12-17)
+
+Gửi Drive = gửi **toàn bộ source gốc** cùng video final. Mỗi tập tạo `09-Source-goc` với 7 thư mục con: `01-Kich-ban` (kịch bản VI/EN cuối + thẻ diễn xuất), `02-Prompt-tham-chieu-so-lien-tuc` (prompt nguyên văn từng cảnh, thẻ nhân vật/bảng tham chiếu, thẻ bối cảnh, ba sổ vật phẩm–trang phục–thương tích, bảng mốc hồi tưởng), `03-Anh-clip-canh-goc` (ảnh/clip cảnh độ phân giải gốc, bản cắt khựng, khung đầu/cuối), `04-Giong` (giọng từng câu VI/EN + hồ sơ 05b + thời lượng đo thật), `05-Nhac-phu-de` (nhạc gốc, phụ đề ASS/SRT), `06-Du-lieu-dung-QC` (bảng cảnh/timing, điểm cắt/hòa, cấu hình dựng, loudness, báo cáo QC hai vòng + QC liên tục), `07-Thumbnail-goc-tai-lieu-dang` (thumbnail gốc ngang/dọc VI/EN, tài liệu đăng).
+
+Cổng G7 bổ sung: chưa đủ checklist source gốc + mục lục SHA-256 (từng file: tên, độ dài nếu có, dung lượng, SHA-256, trạng thái) thì chưa coi là giao xong; mục thiếu ghi rõ lý do trong mục lục, không bỏ qua im lặng. Kiểm tra sau upload: đối chiếu số file/dung lượng Drive với mục lục.
+
+## 13. Diagram liên kết nhân vật–vật phẩm–trạng thái (bắt buộc mỗi tập)
 
 Mỗi tập lập `Diagram-tap-XX.md` theo mẫu `Diagram-lien-ket-nhan-vat-donghua.md` (Mermaid sửa/tái dùng + PNG xem nhanh): bản đồ chính nhân vật ↔ quan hệ/vật phẩm/trang phục/thương tích/địa điểm, vòng đời vật phẩm–trang phục–thương tích–quan hệ, timeline sự kiện gây thay đổi, cảnh ↔ mốc truyện/hồi tưởng, cảnh ↔ prompt/tham chiếu/STATE LOCK/QC/source Drive, nhân vật ↔ giọng/màu phụ đề, dòng sản xuất và thư mục source gốc. Mã ID liên kết chéo các sổ: `NV-` nhân vật, `VP-` vật phẩm, `TP-` trang phục, `TT-` thương tích, `DD-` địa điểm, `SK-` sự kiện, `C-` cảnh, `G-` giọng; nhãn mũi tên ghi quan hệ + cảnh + mốc truyện; nét liền = đang đúng, nét đứt = đã kết thúc/quá khứ, chấm đỏ = cấm xuất hiện. Dựng diagram khi khóa tài sản cùng các sổ liên tục, cập nhật cùng lúc khi kịch bản đổi, QC đối chiếu diagram + bảng tra trạng thái theo cảnh; diagram lệch sổ = chưa qua QC. Lưu diagram cùng hồ sơ tập/source gốc.
