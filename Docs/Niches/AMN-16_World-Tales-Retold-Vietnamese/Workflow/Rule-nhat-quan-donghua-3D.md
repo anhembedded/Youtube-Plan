@@ -103,3 +103,9 @@ Checklist source gốc bắt buộc theo từng tập:
 - [ ] Mục lục tập: từng file source + final, độ dài/dung lượng/SHA-256, trạng thái bản duyệt
 
 Tổ chức: `09-Source-goc/01-Kich-ban`, `02-Prompt-tham-chieu-so-lien-tuc`, `03-Anh-clip-canh-goc`, `04-Giong`, `05-Nhac-phu-de`, `06-Du-lieu-dung-QC`, `07-Thumbnail-goc-tai-lieu-dang`. Video final/test vẫn ở thư mục dài/Shorts như cũ; source gốc không thay final và ngược lại.
+
+## 11. Diagram liên kết (bắt buộc)
+
+- Mỗi tập có diagram liên kết theo `Diagram-lien-ket-nhan-vat-donghua.md`: nhân vật ↔ quan hệ gia đình/đồng minh/đối thủ, nhân vật ↔ vật phẩm (sở hữu/cầm/đeo/cất/cho/mất/phá hủy/tìm lại), trang phục phiên bản, thương tích/sẹo/băng bó, địa điểm, vật ↔ nơi cất, sự kiện ↔ cảnh, mốc truyện ↔ hồi tưởng, nhân vật ↔ giọng/màu phụ đề, cảnh ↔ prompt/tham chiếu/STATE LOCK/QC/source Drive.
+- Mã ID cố định liên kết chéo các sổ (`NV-/VP-/TP-/TT-/DD-/SK-/C-/G-`), không tái dùng mã, không xóa hộp trạng thái đã kết thúc (chuyển nét đứt/chấm đỏ cấm xuất hiện).
+- Mọi thay đổi trạng thái trên diagram phải có sự kiện `SK-` gây ra; diagram dựng khi khóa tài sản, cập nhật cùng các sổ khi kịch bản đổi, QC đối chiếu diagram + bảng tra trạng thái từng cảnh; diagram lệch sổ = chưa giao test/final. Lưu cùng hồ sơ tập/source gốc.
