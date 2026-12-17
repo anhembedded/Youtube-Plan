@@ -8,6 +8,8 @@
 | Trạng thái đăng | Chưa đăng — đã dựng Final MKV (`sha256_12: a33bde3a7e68`), chờ Owner kiểm `🔴 HG-3` trên điện thoại rồi tải `Private` → `Public` |
 | Cổng chất lượng | `QG-8` — 🔴 **HUMAN GATE 3 (Nghiệm thu Xuất bản)** tại [08_FINAL_QC.md](../08_FINAL_QC.md) |
 
+> **Rev 3 đang sửa hình.** Gói bên dưới và bìa trên main tham chiếu bản dựng Rev 2. [Storyboard Rev 3](../06_VISUAL_STORYBOARD.md) và bản duyệt hình mới cần kiểm lại trước khi dùng gói này để xuất bản.
+
 ## At a glance — File cần lấy để tải lên
 
 | Hạng mục | Đường dẫn file | Thông số đã kiểm |

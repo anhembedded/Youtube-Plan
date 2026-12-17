@@ -6,9 +6,11 @@
 - **Hồ sơ phản biện (`ACTIVE_REVIEW_PROFILE`):** `Profile A: Short 9:16` (`80,70 s`, `22` WAV `Trọng Nhân K1`, trong khung `CH-1` `60–90 s`, kèm danh mục miễn trừ trình Owner tại `🔴 HG-2`)
 - **Giai đoạn kiểm định:** `Idea Stage` *(đối chiếu toàn bộ hồ sơ Tầng 2–6, âm thanh thực, `VP-046_vi/timeline.json` và `16/16` khung xem trước tái xuất; chưa dựng file xuất bản cuối `1080×1920`)*
 - **Tính độc lập:** Kết quả Vòng 1, Vòng 2 và Vòng 3 được đọc, soi ảnh `preview/` và kiểm chéo độc lập bởi Subagent Hội đồng Review Tầng 7 (không tự kiểm bản sửa của chính mình).
-- **Trạng thái cổng `QG-7`:** **`🟢 PASS (QG-7)`** — `0` Critical · `0` Major · `1` Minor (`ERR-09`: `T05` *"kéo rương"* vs `VA-13` thồ rương, chuyển Owner nghe `1×` tại `Voice Quality Gate` / `🔴 HG-2`).
+- **Trạng thái cổng QG-7 của bản trước Rev 3:** **`🟢 PASS (QG-7)`** — `0` Critical · `0` Major · `1` Minor (`ERR-09`: `T05` *"kéo rương"* vs `VA-13` thồ rương, chuyển Owner nghe `1×` tại `Voice Quality Gate` / `🔴 HG-2`).
 
 ---
+
+> **2026-12-17 · Rev 3 đang REWORK.** [Storyboard và animatic bố cục](vi/06_VISUAL_STORYBOARD.md) thay cách dàn trang. Kết quả, mã băm và cổng duyệt bên dưới chỉ ghi nhận bản trước. Chờ tranh còn thiếu, kiểm lại QG-7 và bản Full HD có âm trước HG-3.
 
 ## 0. Kết luận Tổng quan (Executive Summary)
 
