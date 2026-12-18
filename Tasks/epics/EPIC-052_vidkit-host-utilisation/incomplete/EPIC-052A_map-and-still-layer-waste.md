@@ -1,6 +1,6 @@
 # EPIC-052A — Cảnh bản đồ và lớp phủ đứng yên không còn vẽ thừa
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Task type:** Execution
 **Reasoning demand:** Medium — cách sửa đã thử và khớp điểm ảnh, nhưng chạm khóa đệm cảnh và ảnh vàng
 **Readiness:** Ready — đủ DoR-1 đến DoR-7; cách sửa đã chạy thử trên `VP-040_en` và `VP-039_en`
@@ -117,6 +117,11 @@ for i in range(7, comp.frames, step):
 ```
 
 - **Independent review:** Pending fresh reviewer context, ở [EPIC-052F](EPIC-052F_independent-review-and-remeasure.md).
+
+## Resume
+- **Last verified (2026-12-18, máy Linux 4 nhân, không GPU):** bốn thay đổi (a) đến (d) đã cài; `fx` `223` test và `assets` `30` test xanh, kiến trúc `26` OK; băm `63/63` khung `VP-040_en` và `30/30` khung `VP-041_en` trùng commit cha; số đo ở [bản soát](../../../../tools/vidkit/docs/benchmarks/2026-12_host-utilisation-audit.md) §7 (`MapPlate` `342 → 228 ms`, `ImageLayer` `29 → 8 ms`).
+- **Chưa xong:** AC1 (`SC-S03` `<= 290 ms` **trên máy owner**) và băm `VP-039_en` (không dựng được ở đây, thiếu ffmpeg `>= 7`); rà soát độc lập; `--full`.
+- **Next action:** rà soát độc lập, chạy `--full`, rồi đo AC1 và băm `VP-039_en` trên máy owner (gộp vào `EPIC-052F`).
 
 ## Notes (written when done)
 Not done.

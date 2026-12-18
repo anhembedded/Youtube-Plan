@@ -79,3 +79,17 @@ So điểm ảnh: 169 khung của hai video, các sửa đổi "trùng" khớp 1
 | 5 | PF-2: bộ lấy mẫu và bộ warp OpenCL, tự lùi về CPU theo D-116 | Có, tối đa 2/255 | Cần owner duyệt vì D-146 chốt bộ lấy mẫu chuẩn của bản final |
 
 Sau cả năm bước GPU vẫn chỉ bận khoảng 20 % vì phần ghép lớp và vẽ chữ dùng Pillow trên CPU. Dùng hết GPU đòi hỏi viết lại việc ghép lớp của toàn bộ hiệu ứng; chưa nên làm trước khi đo lại sau bước 5.
+
+## 7. Đo lại sau `EPIC-052A` (2026-12-18, máy khác máy owner)
+
+- **Máy đo:** Linux, `4` nhân (x86_64), RAM 15 GiB, không có GPU; Python 3.13, Pillow 13.0.0. **Không phải máy của mục đầu**: so được trước/sau trên cùng máy này, không so được với cột "hôm nay" của `EPIC-052` mục 2.
+- **Lệnh:** `python -m vidkit video-bench <VP-040_en> --profile-only --every-k 6` (một tiến trình, `316` khung lấy mẫu), mã ở commit cha và mã sau `EPIC-052A`. Mỗi cấu hình đo một lần.
+
+| Lớp | Trước (ms mỗi lần gọi) | Sau (ms mỗi lần gọi) | Tỉ lệ |
+| :--- | :---: | :---: | :---: |
+| `MapPlate` | 342,3 | 227,7 | 0,67 |
+| `ImageLayer` | 29,4 | 8,2 | 0,28 |
+| Một khung (mọi lớp) | 49,0 | 36,3 | 0,74 |
+
+- **Điểm ảnh:** băm SHA-256 của `63/63` khung của `VP-040_en` (bước `30`) và `30/30` khung của `VP-041_en` (bước `60`) trùng với mã ở commit cha. `VP-039_en` **không dựng được trên máy này** (ffmpeg `6.1.1` không nhận tuỳ chọn `-/filter` mà bước trộn tiếng dùng), nên băm của nó chưa lấy; phải lấy trên máy owner.
+- **Cảnh `SC-S03`:** khung chậm nhất đo `279 ms` sau sửa. Mục tiêu `<= 290 ms` của `EPIC-052A` là số trên máy owner (hôm nay `550 ms`); tỉ lệ ở đây (`MapPlate` `0,67`) chưa bằng tỉ lệ bản thử (`~0,5`). Phần còn lại của `MapPlate` là vẽ đa giác và ghép lớp (`_hatch_land` `~150 ms`, làm mờ `~27 ms`); chưa tối ưu thêm.

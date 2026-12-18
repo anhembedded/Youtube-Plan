@@ -1,10 +1,13 @@
 """A picture fitted into the frame on its own backdrop colour, with a motion (VK-04, VK-07)."""
 from __future__ import annotations
 
+from collections import OrderedDict
+
 from vidkit.core import Affine, Canvas, Crop, Ctx, ImageSampler, Picture, Rect, Span
 from vidkit.scene import Layer, LayerKind
 
 from .drawing import warp_in
+from .ink_cache import cached_layer
 from ..contracts.motion import Motion
 from .micro_push import MicroPush
 
@@ -33,6 +36,7 @@ class ImageLayer(Layer):
         self._picture, self._span, self._source, self._sampler = picture, Span.from_value(span), source, sampler
         self._motion = motion if motion is not None else MicroPush()
         self._transparent = bool(transparent)
+        self._still: OrderedDict = OrderedDict()      # the warped picture of a still overlay, by frame size and scale (EPIC-052A)
 
     @property
     def moving(self) -> bool:
@@ -74,9 +78,15 @@ class ImageLayer(Layer):
         to_frame = (Affine.translate(-iw / 2, -ih / 2).then(Affine.scale(s)).then(Affine.translate(w / 2, h / 2)))
         if not self._transparent:
             canvas.fill(self._picture.backdrop)
-        canvas.composite(warp_in(ctx, to_frame, self._picture.image, (w, h)))
+        warp = lambda: warp_in(ctx, to_frame, self._picture.image, (w, h))
+        canvas.composite(warp() if self.moving else cached_layer(self._still, ((w, h), s), (ctx.theme, ctx.warper), warp, limit=2))
+
+    def __scene_cache_fingerprint__(self) -> dict:
+        """What the layer is made of, without the warped picture it keeps while it draws (so the key of a scene is the same before and after it is drawn)."""
+        return {key: value for key, value in vars(self).items() if key != "_still"}
 
     def clear_cache(self) -> None:
         """Clears transient sampler cache if attached (PRB-5, EPIC-016F)."""
+        self._still.clear()
         if self._sampler is not None:
             self._sampler.clear_cache()
