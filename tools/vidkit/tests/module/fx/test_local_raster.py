@@ -39,6 +39,28 @@ class TestOutlinePolygon(unittest.TestCase):
             for width in (2, 6):
                 self.assertEqual(reference((300, 300), pts, width).tobytes(), local((300, 300), pts, width).tobytes(), (pts[0], width))
 
+    def test_regression_polygon_outline_shifted_in_x_differs_in_pillow(self):
+        """Incident, EPIC-052A review 2026-12-18: a tile cut in x as well as y changed one pixel for this polygon at widths 2 to 5 (Pillow's wide outline is not the same
+        after a shift in x of 47 or more); the band keeps the full width and the pixels are the same."""
+        pts = [(75.25, 187.0), (60.25, 76.5), (110.5, 157.5)]
+        for width in (2, 3, 4, 5, 6):
+            self.assertEqual(reference((300, 200), pts, width).tobytes(), local((300, 200), pts, width).tobytes(), width)
+
+    def test_vk01_points_that_are_not_finite_are_left_to_pillow(self):
+        """VK-01: a NaN or an infinity is drawn (or refused) by Pillow itself, as before, not by a crash in the band."""
+        for bad in (float("nan"), float("inf")):
+            a, b = Image.new("RGBA", (50, 50)), Image.new("RGBA", (50, 50))
+            pts = [(bad, 1.0), (30.0, 4.0), (20.0, 40.0)]
+            outcomes = []
+            for image, draw in ((a, lambda im: ImageDraw.Draw(im).polygon(pts, outline=INK, width=2)), (b, lambda im: outline_polygon(im, pts, INK, 2))):
+                try:
+                    draw(image)
+                    outcomes.append("ok")
+                except Exception as e:  # noqa: BLE001 - the two must fail the same way
+                    outcomes.append(type(e).__name__)
+            self.assertEqual(outcomes[0], outcomes[1])
+            self.assertEqual(a.tobytes(), b.tobytes())
+
     def test_vk01_many_random_polygons_give_the_same_pixels(self):
         """VK-01: 60 random polygons of 3 to 12 points, widths 2 to 8, the frame 400x250."""
         rng = random.Random(52)

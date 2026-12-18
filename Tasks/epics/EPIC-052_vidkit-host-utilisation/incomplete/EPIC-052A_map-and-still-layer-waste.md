@@ -120,6 +120,7 @@ for i in range(7, comp.frames, step):
 
 ## Resume
 - **Last verified (2026-12-18, máy Linux 4 nhân, không GPU):** bốn thay đổi (a) đến (d) đã cài; `fx` `223` test và `assets` `30` test xanh, kiến trúc `26` OK; băm `63/63` khung `VP-040_en` và `30/30` khung `VP-041_en` trùng commit cha; số đo ở [bản soát](../../../../tools/vidkit/docs/benchmarks/2026-12_host-utilisation-audit.md) §7 (`MapPlate` `342 → 228 ms`, `ImageLayer` `29 → 8 ms`).
+- **Rà soát độc lập (2026-12-18):** *PASS WITH FIXES*; đã sửa cắt ô x-y lệch `1` điểm ảnh ở `0,3 %` đa giác (nay cắt dải hàng, `20 000` đa giác khớp, test hồi quy `test_regression_polygon_outline_shifted_in_x_differs_in_pillow`), điểm không hữu hạn trả về cho Pillow. Khóa đệm cảnh của mọi cảnh có `ImageLayer` đổi một lần (đệm cũ trên đĩa mất hiệu lực).
 - **Chưa xong:** AC1 (`SC-S03` `<= 290 ms` **trên máy owner**) và băm `VP-039_en` (không dựng được ở đây, thiếu ffmpeg `>= 7`); rà soát độc lập; `--full`.
 - **Next action:** rà soát độc lập, chạy `--full`, rồi đo AC1 và băm `VP-039_en` trên máy owner (gộp vào `EPIC-052F`).
 

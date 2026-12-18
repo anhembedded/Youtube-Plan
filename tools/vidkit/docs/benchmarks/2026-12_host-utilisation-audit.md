@@ -85,11 +85,13 @@ Sau cả năm bước GPU vẫn chỉ bận khoảng 20 % vì phần ghép lớp
 - **Máy đo:** Linux, `4` nhân (x86_64), RAM 15 GiB, không có GPU; Python 3.13, Pillow 13.0.0. **Không phải máy của mục đầu**: so được trước/sau trên cùng máy này, không so được với cột "hôm nay" của `EPIC-052` mục 2.
 - **Lệnh:** `python -m vidkit video-bench <VP-040_en> --profile-only --every-k 6` (một tiến trình, `316` khung lấy mẫu), mã ở commit cha và mã sau `EPIC-052A`. Mỗi cấu hình đo một lần.
 
-| Lớp | Trước (ms mỗi lần gọi) | Sau (ms mỗi lần gọi) | Tỉ lệ |
+| Lớp | Trước (ms mỗi lần gọi) | Sau, ba lần đo (ms) | Tỉ lệ |
 | :--- | :---: | :---: | :---: |
-| `MapPlate` | 342,3 | 227,7 | 0,67 |
-| `ImageLayer` | 29,4 | 8,2 | 0,28 |
-| Một khung (mọi lớp) | 49,0 | 36,3 | 0,74 |
+| `MapPlate` | 342,3 | 227,7 (bản ô x-y) · 230,9 và 316,4 (bản dải hàng, hai lần chạy liền nhau) | 0,67 đến 0,92 |
+| `ImageLayer` | 29,4 | 8,2 · 7,8 · 10,3 | 0,27 đến 0,35 |
+| Một khung (mọi lớp) | 49,0 | 36,3 · 37,8 · 46,4 | 0,74 đến 0,95 |
 
-- **Điểm ảnh:** băm SHA-256 của `63/63` khung của `VP-040_en` (bước `30`) và `30/30` khung của `VP-041_en` (bước `60`) trùng với mã ở commit cha. `VP-039_en` **không dựng được trên máy này** (ffmpeg `6.1.1` không nhận tuỳ chọn `-/filter` mà bước trộn tiếng dùng), nên băm của nó chưa lấy; phải lấy trên máy owner.
+Máy này dao động `±20 %` giữa hai lần đo liền nhau (`MapPlate` `230,9` và `316,4` cho cùng một mã), nên chỉ `ImageLayer` (giảm gấp `3` lần trở lên) là chắc chắn; phần `MapPlate` giảm khoảng `8 %` đến `33 %`, chưa kết luận hơn được. Rà soát độc lập tìm ra rằng cắt ô theo cả x lẫn y làm lệch một điểm ảnh ở khoảng `0,3 %` đa giác ngẫu nhiên (Pillow vẽ viền dày không giống nhau sau khi dịch theo x từ `47` điểm ảnh); mã nay cắt **dải hàng** đủ bề rộng (`20 000` đa giác ngẫu nhiên khớp byte), rẻ hơn ô nhưng vẫn bỏ được khoảng `3/4` diện tích mặt nạ khung.
+
+- **Điểm ảnh:** băm SHA-256 (cả hai bản ô và dải hàng) của `63/63` khung của `VP-040_en` (bước `30`) và `30/30` khung của `VP-041_en` (bước `60`) trùng với mã ở commit cha. `VP-039_en` **không dựng được trên máy này** (ffmpeg `6.1.1` không nhận tuỳ chọn `-/filter` mà bước trộn tiếng dùng), nên băm của nó chưa lấy; phải lấy trên máy owner.
 - **Cảnh `SC-S03`:** khung chậm nhất đo `279 ms` sau sửa. Mục tiêu `<= 290 ms` của `EPIC-052A` là số trên máy owner (hôm nay `550 ms`); tỉ lệ ở đây (`MapPlate` `0,67`) chưa bằng tỉ lệ bản thử (`~0,5`). Phần còn lại của `MapPlate` là vẽ đa giác và ghép lớp (`_hatch_land` `~150 ms`, làm mờ `~27 ms`); chưa tối ưu thêm.

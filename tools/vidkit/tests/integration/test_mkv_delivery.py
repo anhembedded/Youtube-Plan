@@ -90,7 +90,9 @@ class TestCommands(unittest.TestCase):
         file = self.project / "project.json"
         original = file.read_text(encoding="utf-8")
         self.addCleanup(file.write_text, original, encoding="utf-8")
-        file.write_text(original.replace('"width": 540, "height": 960', '"width": 960, "height": 540'), encoding="utf-8")
+        project = json.loads(original)
+        project["composition"].update(width=960, height=540)               # by key, not by text: the sample file is written over several lines (a text replace did nothing, so the "long" video was a short one)
+        file.write_text(json.dumps(project), encoding="utf-8")
         timeline = self.project / "timeline.json"
         kept = timeline.read_text(encoding="utf-8")
         self.addCleanup(timeline.write_text, kept, encoding="utf-8")
