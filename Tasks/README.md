@@ -121,3 +121,4 @@ AMN-16 · [Ali Baba Short VP-046_vi](../Docs/Niches/AMN-16_World-Tales-Retold-Vi
 | [TASK-027](backlog/TASK-027_amn13-ep01-art-direction.md) | Đã dựng 18 khung và trang so sánh cho EP-01 long/en; chờ Owner chọn hướng mỹ thuật. | P1 | ✅ Done (2026-12-12) |
 | [TASK-028](backlog/TASK-028_amn13-ep01-hybrid-motion-pilot.md) | Đã dựng bốn trích đoạn Vidkit và đối chiếu bảy mẫu Owner gửi. | P1 | ✅ Done (2026-12-12) |
 | [TASK-029](backlog/TASK-029_amn13-ep01-archival-footage-discovery.md) | Hoàn tất `D-216`, `BGM-23..26`/`SFX-51..52` + `T95`, sửa sạch `ERR-01..07` & **`QG-7 🟢 PASS`** (`07_REVIEW_REPORT.md`); trình Owner **`🔴 HG-2`** để dựng trọn tập Tầng 8. | P1 | ✅ Done (2026-12-13) |
+| [TASK-030](backlog/TASK-030_amn17-bn01-discover.md) | [Discover BN-01](../Docs/Niches/AMN-17_Boc-Nghia/Research/BN-01_Discover.md): hai phản ứng, một phản ví dụ và giới hạn của luận điểm tiêu chuẩn kép | P2 | ✅ Done (2026-12-19) |

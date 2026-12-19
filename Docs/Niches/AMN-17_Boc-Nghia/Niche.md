@@ -17,4 +17,4 @@ BÓC NGHĨA có hồ sơ riêng với [AMN-14 · Everything Explained](../AMN-14
 
 ## Câu hỏi cần kiểm chứng
 
-Phân khúc khán giả tiếng Việt 20–35 tuổi, sức hút của người kể và độ phù hợp với video ngắn đều là giả thuyết từ SRC-644. Tập mở màn owner muốn làm là **BN-01** thuộc *Hai Tiêu Chuẩn* (SRC-661). Discover giữ câu hỏi đó ở trung tâm đề xuất Gate 2. [Chiến lược kiểm chứng chung](../../Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md) quy định cách chạy loạt thử khi ngách qua các bước chuẩn bị.
+Phân khúc khán giả tiếng Việt 20–35 tuổi, sức hút của người kể và độ phù hợp với video ngắn đều là giả thuyết từ SRC-644. Tập mở màn owner muốn làm là **BN-01** thuộc *Hai Tiêu Chuẩn* (SRC-661). [Discover riêng của BN-01](Research/BN-01_Discover.md) giữ câu hỏi và thu hẹp luận điểm theo phản chứng. [Chiến lược kiểm chứng chung](../../Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md) quy định cách chạy loạt thử khi ngách qua các bước chuẩn bị.

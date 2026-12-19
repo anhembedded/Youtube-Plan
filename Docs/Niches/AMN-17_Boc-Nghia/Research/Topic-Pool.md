@@ -23,3 +23,5 @@
 | BN-12 | Mình đang sống cho mình hay đang biểu diễn cho người khác xem? | Đạo đức giả và tiêu chuẩn kép |
 
 Theo [DNA biên tập](Channel-DNA.md), BN-01 cần nêu điểm giống và khác giữa hai tình huống, gồm đồng thuận, cưỡng ép và quyền lực. BN-02 đến BN-05 cho thấy các cách áp dụng cùng giọng kể qua tình yêu, giai tầng và công việc. Owner xác nhận BN-01 là chủ đề tập 1 (SRC-661). BN-05 là ứng viên công sở để đối chiếu độ rộng của giọng kể. Lịch xuất bản còn mở.
+
+[Discover riêng BN-01](BN-01_Discover.md) ghi hai phản ứng, một phản ví dụ và giới hạn của luận điểm tiêu chuẩn kép.

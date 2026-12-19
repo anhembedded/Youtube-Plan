@@ -211,3 +211,10 @@ Quan sát khi lưu: tiêu đề hiện tại của SRC-6 là "Disclosing use of 
 | SRC-658 | https://support.google.com/youtube/answer/2797466?hl=en | — | [Ghi chú đọc](SRC-658.txt) | — |
 | SRC-659 | https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/ | — | [Ghi chú đọc](SRC-659.txt) | — |
 | SRC-660 | https://support.google.com/youtube/blog/451804019/updates-to-the-youtube-partner-program-new-earning-opportunities-changes-to-eligibility?hl=en | — | [Ghi chú đọc](SRC-660.txt) | — |
+| SRC-662 | https://vov.vn/xa-hoi/tam-su-dam-nuoc-mat-va-ky-uc-kinh-hoang-cua-nhung-co-gai-ban-dam-459768.vov | — | [Ghi chú đọc](SRC-662.txt) | — |
+| SRC-663 | https://www.ilo.org/sites/default/files/wcmsp5/groups/public/%40asia/%40ro-bangkok/%40ilo-hanoi/documents/publication/wcms_524918.pdf | — | [Ghi chú đọc](SRC-663.txt) | — |
+| SRC-664 | https://ww.viet-studies.com/kinhte/RemiitancesFromSingapore_GlobalNetwork.pdf#page=7 | — | [Ghi chú đọc](SRC-664.txt) | — |
+| SRC-665 | https://www.jstage.jst.go.jp/article/seas/14/3/14_25008/_html/-char/ja | — | [Ghi chú đọc](SRC-665.txt) | — |
+| SRC-666 | https://vnexpress.net/lay-chong-vi-tien-gio-toi-phai-tra-gia-5102543.html | — | [Ghi chú đọc](SRC-666.txt) | — |
+| SRC-667 | https://tiengchuong.chinhphu.vn/loi-dung-chuc-vu-quyen-han-de-bao-ke-mua-ban-dam-se-bi-phat-toi-75-trieu-dong-11325110800402258.htm | — | [Ghi chú đọc](SRC-667.txt) | — |
+| SRC-668 | https://support.google.com/youtube/answer/2802002?hl=en | — | [Ghi chú đọc](SRC-668.txt) | — |

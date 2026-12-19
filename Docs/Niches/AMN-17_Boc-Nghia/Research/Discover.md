@@ -4,10 +4,10 @@
 
 | Mục | Kết quả |
 | :--- | :--- |
-| Phiên | v1.1 · Hiệu chỉnh đề xuất tập mở màn theo phản hồi của owner, dựa trên hồ sơ phiên Discover mỏng đã chạy theo [D-238](../../../Decisions/D-238_amn17-discover-only-cap-exception.md), [EPIC-053](../../../../Tasks/epics/EPIC-053_discover-boc-nghia/README.md) |
+| Phiên | v1.2 · Bổ sung [Discover riêng BN-01](BN-01_Discover.md), dựa trên hồ sơ phiên Discover mỏng đã chạy theo [D-238](../../../Decisions/D-238_amn17-discover-only-cap-exception.md), [EPIC-053](../../../../Tasks/epics/EPIC-053_discover-boc-nghia/README.md) |
 | Khuyến nghị Gate 2 | **Xét BN-01 làm tập mở màn của Hai Tiêu Chuẩn.** Giữ BN-05 trong kho để kiểm độ rộng của giọng kể ở trụ công sở |
 | Bằng chứng mạnh nhất | BN-01 thể hiện trực tiếp lời hứa về tiêu chuẩn kép trong bản ý tưởng của owner (SRC-644). Ví dụ về hẹn hò và công sở trong SRC-645, SRC-646 cho thấy chủ đề kế bên đã có người xem |
-| Điểm yếu | Mẫu tìm kiếm đo chủ đề lân cận, chưa đo cầu riêng với BN-01. Chưa có nguồn cho luận điểm cụ thể của tập, số giờ, kho 50 đề tài, RPM hoặc mẫu Reels tương đương |
+| Điểm yếu | Nguồn BN-01 ghi phản ứng khác nhau và phản ví dụ, chưa so được cùng người dưới hai tình huống tương đương. Mẫu này không đo cầu riêng, số giờ, kho 50 đề tài, RPM hoặc mật độ Reels |
 | Quyết định còn mở | Owner quyết Gate 2 và suất trong danh mục. Một lần tự rà hồ sơ đã thực hiện. Kiểm độc lập tạm dừng theo D-041 |
 
 ## 1. Context
@@ -32,7 +32,7 @@ Gate 1 của dự án đã được duyệt lại theo D-012. AMN-17 đang ở D
 
 ### BN-01 — Câu hỏi cần giữ
 
-Giữ nguyên câu hỏi của owner (SRC-661) về hai thước đo trong cách xã hội đánh giá bán dịch vụ tình dục và kết hôn chủ yếu vì tiền. Đơn vị đối chiếu là **phản ứng đối với động cơ trao đổi lợi ích khi động cơ ấy được nói thẳng hoặc được nhìn qua một thiết chế được xã hội công nhận**. Đây là giả thuyết biên tập. Cần kiểm tra lập luận rằng hai tình huống có thể được đánh giá khác vì những khác biệt có thật, gồm mức độ đồng thuận, quyền lực, nghĩa vụ lâu dài hoặc cưỡng ép. Cũng cần tìm ví dụ ngược, chẳng hạn hôn nhân vì tiền bị lên án. Nếu các khác biệt đó giải thích trọn phản ứng trong ví dụ đã chọn, luận điểm tiêu chuẩn kép cần hẹp lại.
+Giữ nguyên câu hỏi của owner (SRC-661) về hai thước đo trong cách xã hội đánh giá bán dịch vụ tình dục và kết hôn chủ yếu vì tiền. Đơn vị đối chiếu là **phản ứng đối với động cơ trao đổi lợi ích khi động cơ ấy được nói thẳng hoặc được nhìn qua một thiết chế được xã hội công nhận**. Đây là giả thuyết biên tập. Cần kiểm tra lập luận rằng hai tình huống có thể được đánh giá khác vì những khác biệt có thật, gồm mức độ đồng thuận, quyền lực, nghĩa vụ lâu dài hoặc cưỡng ép. Cũng cần tìm ví dụ ngược, chẳng hạn hôn nhân vì tiền bị lên án. Nếu các khác biệt đó giải thích trọn phản ứng trong ví dụ đã chọn, luận điểm tiêu chuẩn kép cần hẹp lại. [Discover riêng BN-01](BN-01_Discover.md) ghi kết quả kiểm trên ba tình huống có nguồn và chỉ ra phần giả thuyết còn mở.
 
 ## 4. Evidence areas
 
@@ -212,16 +212,17 @@ AC2 đã rút. A1–A3, A5 và A7 đã rút. A4 False theo Clarify. Giả địn
 | DS-3 | Tách rủi ro ở cấp video, cấp kênh và quyền tư liệu. BN-01 cần đọc quảng cáo và ngữ cảnh kỹ hơn SL-01 | C1, C5, A55, R-54, R-55 | SRC-650 đến SRC-653, SRC-656, SRC-658, SRC-659 |
 | DS-4 | Có YPP tại Việt Nam. Điều kiện mở chia sẻ doanh thu với người nộp mới từ 01/02/2027 khác điều kiện duy trì chia sẻ Shorts hằng tháng | O1, AC1, C8, A57, R-13, R-57 | SRC-655, SRC-660, SRC-139 |
 | DS-5 | Chưa có số đo giờ, chi phí, khả năng giọng AI tỉnh bơ hoặc phản ứng người xem mới | C3, O2, AC3, A58, R-58 | SRC-644, giới hạn SRC-645 và SRC-646 |
+| DS-6 | BN-01 có ghi nhận cả kỳ thị người bán dâm, tiếp nhận động cơ kinh tế trong hôn nhân và phản ví dụ về hôn nhân di cư bị chê trách. Ba trường hợp chưa so được cùng một người dùng hai chuẩn | G1, O4, A56, R-55, R-56 | [Discover BN-01](BN-01_Discover.md) (SRC-662 đến SRC-665) |
 
 ## 7. Chuyển De-risk
 
-Trước khi trình Gate 2 cho BN-01, hoàn thiện đánh giá hẹp theo chính câu hỏi của tập. Tìm ví dụ có nguồn cho hai phản ứng, tìm phản ví dụ, phân biệt động cơ tài chính với cưỡng ép và đọc đủ chính sách liên quan trên Shorts/Reels. Sau Gate 2 và khi có suất, dùng Short BN-01 để đo **giờ/video, giọng và phần hiểu, lượt ở lại, tỷ lệ xem và khả năng đăng chéo**. Đọc mức quay lại khi có thêm tập. Rà quyền đến cấp tài sản và đánh giá nội dung nhạy cảm trước quyết định đăng. RPM, kho tập 50 và cạnh tranh Reels giữ trạng thái chưa đo.
+[Đánh giá riêng BN-01](BN-01_Discover.md) đã có hai phản ứng, một phản ví dụ và giới hạn về đồng thuận, động cơ và cam kết. Phần chính sách cụ thể của Reels còn mở. Sau Gate 2 và khi có suất, dùng Short BN-01 để đo **giờ/video, giọng và phần hiểu, lượt ở lại, tỷ lệ xem và khả năng đăng chéo**. Đọc mức quay lại khi có thêm tập. Rà quyền đến cấp tài sản và đánh giá nội dung nhạy cảm trước quyết định đăng. RPM, kho tập 50 và cạnh tranh Reels giữ trạng thái chưa đo.
 
 ## 8. Conclusion and Gate 2
 
 **Khuyến nghị:** Xét BN-01 làm tập mở màn của *Hai Tiêu Chuẩn*. Chủ đề kiểm trực tiếp phản ứng của người xem với lời hứa biên tập của BÓC NGHĨA. BN-04 và BN-05 vẫn là các đề tài đối chứng cho giai tầng và công sở nếu cần đo độ rộng. Mẫu hiện tại chưa xác nhận nhu cầu, độ an toàn quảng cáo hoặc khả năng kể trọn BN-01.
 
-**Mốc kế tiếp:** Khoanh nguồn, phản chứng và chính sách riêng cho BN-01 để owner có căn cứ quyết Gate 2. Suất De-risk được xét theo danh mục khi owner quyết đi tiếp. D-238 chỉ duyệt phiên Discover.
+**Mốc kế tiếp:** Owner xem [kết quả Discover BN-01](BN-01_Discover.md) để quyết Gate 2 với góc so sánh hẹp và ghi nhận trạng thái rà Reels. Suất De-risk được xét theo danh mục khi owner quyết đi tiếp. D-238 chỉ duyệt phiên Discover.
 
 ## Sources
 
