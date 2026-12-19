@@ -4,10 +4,10 @@
 
 | Mục | Kết quả |
 | :--- | :--- |
-| Phiên | v1.0 ngày 2026-12-19 · Discover mỏng · tối đa 3 giờ theo [D-238](../../../Decisions/D-238_amn17-discover-only-cap-exception.md), [EPIC-053](../../../../Tasks/epics/EPIC-053_discover-boc-nghia/README.md) |
-| Khuyến nghị Gate 2 | **Chỉnh góc mở đầu rồi giữ trong sổ chờ De-risk.** Xem xét **Dịch Cabin về công sở**, bắt đầu từ BN-05. Giữ BN-01 trong kho đề tài để đánh giá riêng |
-| Bằng chứng mạnh nhất | Có cầu kế bên ngoài chuyện giới tính, và có một nghiên cứu gốc làm điểm tựa cho góc đam mê trong công việc (SRC-645, SRC-648). Mẫu cũng có Short công sở gần góc đề xuất chỉ hiện 1 lượt xem (SRC-646) |
-| Điểm yếu | Chưa thấy nhu cầu dành riêng cho giọng kể và cách dựng của kênh, chưa kiểm chứng được số giờ, kho 50 đề tài, RPM hoặc mật độ đối thủ trên Reels |
+| Phiên | v1.1 · Hiệu chỉnh đề xuất tập mở màn theo phản hồi của owner, dựa trên hồ sơ phiên Discover mỏng đã chạy theo [D-238](../../../Decisions/D-238_amn17-discover-only-cap-exception.md), [EPIC-053](../../../../Tasks/epics/EPIC-053_discover-boc-nghia/README.md) |
+| Khuyến nghị Gate 2 | **Xét BN-01 làm tập mở màn của Hai Tiêu Chuẩn.** Giữ BN-05 trong kho để kiểm độ rộng của giọng kể ở trụ công sở |
+| Bằng chứng mạnh nhất | BN-01 thể hiện trực tiếp lời hứa về tiêu chuẩn kép trong bản ý tưởng của owner (SRC-644). Ví dụ về hẹn hò và công sở trong SRC-645, SRC-646 cho thấy chủ đề kế bên đã có người xem |
+| Điểm yếu | Mẫu tìm kiếm đo chủ đề lân cận, chưa đo cầu riêng với BN-01. Chưa có nguồn cho luận điểm cụ thể của tập, số giờ, kho 50 đề tài, RPM hoặc mẫu Reels tương đương |
 | Quyết định còn mở | Owner quyết Gate 2 và suất trong danh mục. Một lần tự rà hồ sơ đã thực hiện. Kiểm độc lập tạm dừng theo D-041 |
 
 ## 1. Context
@@ -26,15 +26,19 @@ Gate 1 của dự án đã được duyệt lại theo D-012. AMN-17 đang ở D
 
 | Mã | Góc ứng viên | Phán đoán ở Discover |
 | :--- | :--- | :--- |
-| SL-01 | Dịch Cabin về công sở. Một câu nói đẹp, một tình huống, một phép đối chiếu | Ứng viên đầu. BN-05 có nguồn nghiên cứu gốc (SRC-648), vật liệu hình thể hiện được bằng văn bản và đồ vật tự làm. Hiệu quả giọng kể vẫn mở |
+| SL-01 | Dịch Cabin về công sở. Một câu nói đẹp, một tình huống, một phép đối chiếu | Đề tài đối chứng. BN-05 có nguồn nghiên cứu gốc (SRC-648), vật liệu hình thể hiện được bằng văn bản và đồ vật tự làm. Hiệu quả giọng kể vẫn mở |
 | SL-02 | Cùng hành vi, khác thước đo vì giàu nghèo hoặc sĩ diện | Ứng viên đối chứng ngoài chuyện giới tính. BN-04 hoặc BN-09 có cầu kế bên (SRC-645), cần nguồn cho từng khẳng định |
-| SL-03 | Điều kiện ngầm trong hẹn hò và hôn nhân | BN-08 có một ví dụ gần trên Shorts (SRC-646). Riêng BN-01 đặt thêm bài toán ngữ cảnh, đồng thuận và quảng cáo (SRC-650, SRC-656), nên chưa chọn mở màn |
+| SL-03 | Hai Tiêu Chuẩn về tình yêu và tiền | BN-01 là ứng viên mở màn theo phản hồi của owner (SRC-661). BN-08 có một ví dụ gần trên Shorts (SRC-646). Với BN-01 cần kiểm riêng bằng chứng, ngữ cảnh, đồng thuận và cách đóng gói (SRC-650, SRC-656) |
+
+### BN-01 — Câu hỏi cần giữ
+
+Giữ nguyên câu hỏi của owner (SRC-661) về hai thước đo trong cách xã hội đánh giá bán dịch vụ tình dục và kết hôn chủ yếu vì tiền. Đơn vị đối chiếu là **phản ứng đối với động cơ trao đổi lợi ích khi động cơ ấy được nói thẳng hoặc được nhìn qua một thiết chế được xã hội công nhận**. Đây là giả thuyết biên tập. Cần kiểm tra lập luận rằng hai tình huống có thể được đánh giá khác vì những khác biệt có thật, gồm mức độ đồng thuận, quyền lực, nghĩa vụ lâu dài hoặc cưỡng ép. Cũng cần tìm ví dụ ngược, chẳng hạn hôn nhân vì tiền bị lên án. Nếu các khác biệt đó giải thích trọn phản ứng trong ví dụ đã chọn, luận điểm tiêu chuẩn kép cần hẹp lại.
 
 ## 4. Evidence areas
 
 ### DA-1 Định vị và góc
 
-**Quan sát:** 1977 Vlog đã có châm biếm xã hội và lối diễn tỉnh bơ trên nguồn phát hành (SRC-657). Mẫu tìm kiếm có các video công sở, lối sống và hẹn hò thuộc nhiều hình thức (SRC-645, SRC-646). Chất giọng tỉnh bơ và mô-típ hẹn hò như tuyển dụng đều có đối chứng. **Giả thuyết:** lợi thế khả thi của SL-01 nằm ở cách dùng một tình huống có nguồn, rồi kiểm cả hai phía bằng cùng tiêu chuẩn. BÓC NGHĨA giữ lời hứa biên tập riêng với AMN-14 theo SRC-644.
+**Quan sát:** 1977 Vlog đã có châm biếm xã hội và lối diễn tỉnh bơ trên nguồn phát hành (SRC-657). Mẫu tìm kiếm có các video công sở, lối sống và hẹn hò thuộc nhiều hình thức (SRC-645, SRC-646). Chất giọng tỉnh bơ và mô-típ hẹn hò như tuyển dụng đều có đối chứng. **Giả thuyết:** lợi thế của BN-01 nằm ở cách đặt hai phản ứng xã hội cạnh nhau, dùng cùng một tiêu chuẩn để xem điểm nào thực sự lệch. BÓC NGHĨA giữ lời hứa biên tập riêng với AMN-14 theo SRC-644.
 
 ### DA-2 Tâm lý khán giả
 
@@ -93,16 +97,16 @@ CR-32 có bằng chứng cầu kế bên. CR-31 giữ ❔ vì mẫu Shorts nhỏ
 
 | Mục | Bằng chứng | Hệ quả cho AMN-17 |
 | :--- | :--- | :--- |
-| Sắc thái tình dục, hạ nhục, người thật | SRC-650, SRC-656 | Để BN-01 ở trạng thái ứng viên. Nếu xét sau, kiểm cùng lúc title, thumbnail, lời, hình và ngữ cảnh. Không dựng thành quy chụp một giới hoặc chỉ mặt người thật |
+| Sắc thái tình dục, hạ nhục, người thật | SRC-650, SRC-656 | Khi xét BN-01, kiểm cùng lúc tiêu đề, thumbnail, lời, hình và ngữ cảnh. Hướng châm biếm vào hai thước đo đang được dùng và giới hạn kết luận theo tình huống có nguồn |
 | Nguyên bản và thương mại | SRC-651, SRC-653, SRC-658 | Viết và dựng nguyên bản cho từng tình huống, không dùng mẫu lặp thay cho luận điểm hoặc dùng ảnh chụp mạng làm đạo cụ mặc định. Đánh giá nguyên bản và quyền theo hai lớp |
 | Nhãn AI | SRC-652, SRC-659 | Xem các hình, giọng và cảnh thực tế có thể khiến người xem tưởng là người/sự kiện thật. Áp nhãn theo từng nền tảng và theo thành phẩm |
-| Đối tượng và phạm vi nền tảng | SRC-644, SRC-653, C5, D-046 | Hướng BÓC NGHĨA là người trưởng thành. Chưa có thành phẩm để kiểm nhãn độ tuổi. Chưa đọc được chính sách nhạy cảm Meta chi tiết từ đường dẫn Transparency Center trong phiên này. Nếu xét BN-01, phải lấy được văn bản hiện hành trước khi duyệt góc đó |
+| Đối tượng và phạm vi nền tảng | SRC-644, SRC-653, C5, D-046 | Hướng BÓC NGHĨA là người trưởng thành. Chưa có thành phẩm để kiểm nhãn độ tuổi. Chưa đọc được chính sách nhạy cảm Meta chi tiết từ đường dẫn Transparency Center trong phiên này. Đọc văn bản hiện hành khi hoàn thiện đánh giá BN-01 |
 
-Đánh giá Discover chưa thấy SL-01 buộc dựa vào nội dung có rủi ro cao. CR-36 giữ 🟡 vì cách thể hiện, quyền và quyết định nền tảng mới được kiểm ở cấp thành phẩm.
+CR-36 giữ 🟡. Với BN-01, khả năng trình bày dưới dạng bình luận xã hội và mức độ phù hợp quảng cáo phụ thuộc cách thể hiện cụ thể. Rà chính sách ở bước chuẩn bị, rồi đánh giá tiêu đề, hình và lời của thành phẩm.
 
 ### DA-9 Sản xuất và chi phí
 
-Giả thuyết A58 cho SL-01 là giới hạn một tình huống, một phép đối chiếu và hình do kênh dựng, chẳng hạn biểu mẫu hoặc đồ vật nơi làm việc. SRC-645 có ví dụ cùng chủ đề bằng người dẫn và sitcom. SRC-644 đề xuất typography, collage và motion đơn giản, nhưng không có giờ làm hoặc chi phí thực. Khả năng giữ nhịp deadpan bằng giọng AI tiếng Việt, chất lượng khi xem ở 1×, giá thành và giờ owner phải đo trên mẫu thật bằng CR-22 và KPI-7 nếu được duyệt. Tổng C3 là 35 giờ/tuần cho toàn danh mục.
+Giả thuyết A58 cho BN-01 là kể trọn một phép đối chiếu bằng hình nguyên bản và tình huống ghi rõ nguồn hoặc tính chất minh họa. SRC-644 đề xuất typography, collage và motion đơn giản. Khả năng giữ nhịp deadpan bằng giọng AI tiếng Việt, chất lượng khi xem ở 1×, giá thành và giờ owner phải đo trên mẫu thật bằng CR-22 và KPI-7 nếu được duyệt. Tổng C3 là 35 giờ/tuần cho toàn danh mục.
 
 ### DA-10 Hệ thống và phản chứng
 
@@ -146,7 +150,7 @@ Giả thuyết A58 cho SL-01 là giới hạn một tình huống, một phép �
 | P2 | Có ứng viên rõ, ba góc và phạm vi tiếng Việt | G1, G2 ở Gate 2 |
 | P3 | Tách lượt phát, Engaged views và phản hồi về luận điểm | KPI-1 đến KPI-6 khi có video |
 | P4 | AX-4 đề xuất câu hỏi tự soi dùng được ngoài video | Kiểm A6 và A56 |
-| P5 | SL-01 phù hợp để kiểm bằng Short trước theo D-012 | AC6 sau loạt thử |
+| P5 | Lấy BN-01 làm giả thuyết Short đầu theo D-012, còn phải kiểm độ trọn của lập luận | AC6 sau loạt thử |
 | O1 | Chưa có bằng chứng về đường đạt ngưỡng của kênh | A57, Q-024 và KPI-8 |
 | O2 | Phương án hình tự làm và giọng AI mới là giả thuyết | A58, CR-22, KPI-7 |
 | O3 | Mẫu đủ để đối chiếu vài góc, chưa đủ khóa công cụ hoặc tệp | Owner quyết G1/G2, phần còn lại theo cổng |
@@ -156,7 +160,7 @@ Giả thuyết A58 cho SL-01 là giới hạn một tình huống, một phép �
 | DL2 | Có yêu cầu đầu vào về nguồn và cách đánh giá trải nghiệm | Viết quy trình khi De-risk có suất |
 | DL3 | D-238 xác nhận phạm vi khảo sát | Quyết định ứng viên và các lựa chọn còn mở ở cổng tương ứng |
 | DL4 | Hồ sơ đề xuất dùng Results và khung KPI hiện hành khi có loạt thử | AC6 |
-| G1 | Khuyến nghị giữ ứng viên theo SL-01 | Owner quyết Gate 2 |
+| G1 | Khuyến nghị xét BN-01 ở góc SL-03 | Owner quyết Gate 2 |
 | G2 | Tiếng Việt, nhóm 20–35 là giả thuyết | Gate 2 và Analytics khi có đủ dữ liệu |
 | G3 | Dọc 1–3 phút theo D-012 | Độ dài cụ thể ở De-risk |
 | G4 | Chưa cần công cụ mới cho phiên nghiên cứu | Chọn sau bằng số đo |
@@ -190,7 +194,7 @@ AC2 đã rút. A1–A3, A5 và A7 đã rút. A4 False theo Clarify. Giả địn
 | Mã | Giả định | Mức ảnh hưởng / bất định | Cách kiểm |
 | :--- | :--- | :--- | :--- |
 | A54 | Kho tình huống tiếng Việt có nguồn đủ dùng, viết và minh họa được trong C1 | Cao / Cao | Rà nguồn một video và đếm nguồn đủ điều kiện theo CR-23/CR-34 |
-| A55 | SL-01 có thể sản xuất nguyên bản, phù hợp quảng cáo và có nhãn đúng trong cả hai bản đăng | Cao / Vừa | Đọc C5 trên thành phẩm và đối chiếu trạng thái nền tảng. Việc xét duyệt tiền chỉ kiểm được khi đủ điều kiện |
+| A55 | BN-01 có thể được kể nguyên bản, phù hợp quảng cáo và có nhãn đúng trong cả hai bản đăng | Cao / Cao | Đọc C5 trên thành phẩm và đối chiếu trạng thái nền tảng. Việc xét duyệt tiền chỉ kiểm được khi đủ điều kiện |
 | A56 | Giọng tỉnh bơ và phép đối chiếu thu hút được người xem ngoài nhóm tranh cãi giới tính | Cao / Cao | AX-1–AX-4, KPI-1 đến KPI-4, đối chiếu với đề tài ngoài hẹn hò |
 | A57 | Tín hiệu Shorts của ngách tiến dần được tới ngưỡng quảng cáo | Cao / Cao | So KPI-1–KPI-6 với KPI-8 theo cửa sổ 90 ngày, đo RPM thật khi có |
 | A58 | Một Short công sở dùng giọng AI và hình tự làm có thể nằm trong suất giờ owner | Cao / Cao | CR-22, thử nghe, ghi giờ và số vòng sửa bằng KPI-7 |
@@ -211,13 +215,13 @@ AC2 đã rút. A1–A3, A5 và A7 đã rút. A4 False theo Clarify. Giả địn
 
 ## 7. Chuyển De-risk
 
-Chỉ sau Gate 2 và có suất, dùng một Short ở góc SL-01 để đo **giờ/video, giọng và phần hiểu, lượt ở lại, tỷ lệ xem, mức quay lại và khả năng đăng chéo** theo khung dự án. Rà quyền đến cấp tài sản của Short đó. Không chuyển việc kiểm chính sách nhạy cảm của BN-01 thành một phép thử bằng đăng công khai. Đo RPM khi kênh có dữ liệu thật. Kho tập 50 và cạnh tranh Reels chưa đo đủ, nên chưa dùng chúng để xác nhận thị trường hay tính bền vững.
+Trước khi trình Gate 2 cho BN-01, hoàn thiện đánh giá hẹp theo chính câu hỏi của tập. Tìm ví dụ có nguồn cho hai phản ứng, tìm phản ví dụ, phân biệt động cơ tài chính với cưỡng ép và đọc đủ chính sách liên quan trên Shorts/Reels. Sau Gate 2 và khi có suất, dùng Short BN-01 để đo **giờ/video, giọng và phần hiểu, lượt ở lại, tỷ lệ xem và khả năng đăng chéo**. Đọc mức quay lại khi có thêm tập. Rà quyền đến cấp tài sản và đánh giá nội dung nhạy cảm trước quyết định đăng. RPM, kho tập 50 và cạnh tranh Reels giữ trạng thái chưa đo.
 
 ## 8. Conclusion and Gate 2
 
-**Khuyến nghị:** Chọn SL-01 làm hướng ưu tiên, dùng BN-05 để kiểm giọng kể và sự khác biệt ngoài chuyện giới tính. Giữ AMN-17 trong sổ chờ De-risk cho tới khi owner duyệt Gate 2 và có suất. BN-01 còn giá trị như đề tài *Hai Tiêu Chuẩn*, kèm rủi ro cao hơn và phần chính sách cần kiểm bổ sung. Đặt SL-02 làm đối chứng nếu cần biết thương hiệu có đi xa khỏi công sở hay không. Đây là khuyến nghị từ mẫu mỏng, không phải mức độ phù hợp đã được người xem xác nhận.
+**Khuyến nghị:** Xét BN-01 làm tập mở màn của *Hai Tiêu Chuẩn*. Chủ đề kiểm trực tiếp phản ứng của người xem với lời hứa biên tập của BÓC NGHĨA. BN-04 và BN-05 vẫn là các đề tài đối chứng cho giai tầng và công sở nếu cần đo độ rộng. Mẫu hiện tại chưa xác nhận nhu cầu, độ an toàn quảng cáo hoặc khả năng kể trọn BN-01.
 
-**Việc cần owner quyết:** giữ hướng SL-01 trong sổ chờ, ưu tiên bằng cách cấp một suất có thể bố trí, hoặc dừng ứng viên. Chưa có quyết định Gate 2 ở D-238.
+**Mốc kế tiếp:** Khoanh nguồn, phản chứng và chính sách riêng cho BN-01 để owner có căn cứ quyết Gate 2. Suất De-risk được xét theo danh mục khi owner quyết đi tiếp. D-238 chỉ duyệt phiên Discover.
 
 ## Sources
 

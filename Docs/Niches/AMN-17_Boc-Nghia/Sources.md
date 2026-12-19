@@ -19,3 +19,4 @@
 | SRC-658 | [YouTube Help, Copyright on YouTube](https://support.google.com/youtube/answer/2797466?hl=en) | Nguồn sơ cấp hoặc nền tảng · [Bản lưu](../../Evidence/SRC-658.txt) | 2026-12-19 |
 | SRC-659 | [Meta Newsroom, thông báo về nội dung tạo hoặc chỉnh sửa bằng AI](https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/) | Nguồn sơ cấp hoặc nền tảng · [Bản lưu](../../Evidence/SRC-659.txt) | 2026-12-19 |
 | SRC-660 | [TeamYouTube, thay đổi YPP từ 01/02/2027](https://support.google.com/youtube/blog/451804019/updates-to-the-youtube-partner-program-new-earning-opportunities-changes-to-eligibility?hl=en) | Nguồn sơ cấp hoặc nền tảng · [Bản lưu](../../Evidence/SRC-660.txt) | 2026-12-19 |
+| SRC-661 | Owner xác nhận trong chat rằng BN-01, câu hỏi về hai thước đo đối với bán dịch vụ tình dục và kết hôn chủ yếu vì tiền, là chủ đề tập 1 | Ý định biên tập | 2026-12-19 |
