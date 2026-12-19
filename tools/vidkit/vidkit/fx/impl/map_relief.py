@@ -29,6 +29,7 @@ from vidkit.core import (
 from ..contracts.map_style import MapStyle
 from ..models.track import Track
 from .drawing import draw_spaced, measure_spaced
+from .local_raster import blur_over_ink, outline_polygon
 from .map_marks import draw_place, draw_route_label, format_latitude, format_longitude, label_font, tier_spec
 from .track_animation import TrackAnimation
 
@@ -56,13 +57,20 @@ def _land_polygons(map_source: MapSource, window: tuple[float, float, float, flo
     return polys
 
 
+def _composite_blurred(sea: Image.Image, layer: Image.Image, radius: int) -> None:
+    """`layer` blurred and composited on `sea`, the blur worked only over the ink (EPIC-052A)."""
+    cut = blur_over_ink(layer, radius)
+    if cut is not None:
+        sea.alpha_composite(cut[0], dest=cut[1])
+
+
 def _hatch_land(sea: Image.Image, polys: list, mw: int, mh: int, k: float, rw: int) -> None:
     coast_glow, land_layer = Image.new("RGBA", (mw, mh), (0, 0, 0, 0)), Image.new("RGBA", (mw, mh), (0, 0, 0, 0))
-    cgd, lld = ImageDraw.Draw(coast_glow), ImageDraw.Draw(land_layer)
+    lld = ImageDraw.Draw(land_layer)
     for pts in polys:
-        cgd.polygon(pts, outline=(196, 154, 70, 78), width=max(3, round(6 * k)))
+        outline_polygon(coast_glow, pts, (196, 154, 70, 78), max(3, round(6 * k)))
         lld.polygon(pts, fill=(34, 39, 46, 255))
-    sea.alpha_composite(coast_glow.filter(ImageFilter.GaussianBlur(radius=max(2, round(5 * k)))))
+    _composite_blurred(sea, coast_glow, max(2, round(5 * k)))
     sea.alpha_composite(land_layer)
     sd = ImageDraw.Draw(sea)
     for pts in polys:
@@ -95,7 +103,7 @@ def paint_clean_dark_chart(layer: Image.Image, box: tuple[float, float, float, f
     gx, gy, rad = round((fx - lon0) / (lon1 - lon0) * mw), round((lat1 - fy) / (lat1 - lat0) * mh), round(140 * k)
     glow = Image.new("RGBA", (mw, mh), (0, 0, 0, 0))
     ImageDraw.Draw(glow).ellipse((gx - rad, gy - rad, gx + rad, gy + rad), fill=(196, 154, 70, 44))
-    sea.alpha_composite(glow.filter(ImageFilter.GaussianBlur(radius=max(16, round(46 * k)))))
+    _composite_blurred(sea, glow, max(16, round(46 * k)))
     _hatch_land(sea, polys, mw, mh, k, max(1, round(ctx.theme.rule_weight * k)))
     if a < 1.0:
         sea.putalpha(round(255 * a))

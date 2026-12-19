@@ -70,6 +70,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install ffmpeg (the media tests need ffmpeg and ffprobe; the runner image does not ship them)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          ffmpeg -version | head -1
       - name: Install test dependencies
         run: python3 -m pip install Pillow 'opencv-python-headless>=4.9' 'numpy>=2.0'
       - name: Test module selection

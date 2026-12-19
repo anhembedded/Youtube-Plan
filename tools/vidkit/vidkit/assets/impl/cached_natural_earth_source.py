@@ -31,6 +31,11 @@ class CachedNaturalEarthSource(MapSource):
         self._base_url = base_url.rstrip("/") + "/"
         self._timeout = timeout
         self._search_dirs = tuple(Path(d) for d in search_dirs)
+        self._parsed: dict[str, tuple[tuple, list[dict]]] = {}        # path -> (mtime_ns, size), the features read from it (EPIC-052A)
+
+    def __getstate__(self) -> dict:
+        """The parsed files stay in the process that read them: a worker reads its own, so a pickled source is small."""
+        return {**self.__dict__, "_parsed": {}}
 
     @property
     def cache_dir(self) -> Path:
@@ -85,10 +90,20 @@ class CachedNaturalEarthSource(MapSource):
                 self._fetch_dataset(target, name)
         else:
             target = local
+        return self._read(target)
+
+    def _read(self, target: Path) -> list[dict]:
+        """The features of `target`, read again only when its time or size changed; the list is shared, callers must not change it."""
         try:
+            stat = target.stat()
+            version = (stat.st_mtime_ns, stat.st_size)
+            held = self._parsed.get(str(target))
+            if held is not None and held[0] == version:
+                return held[1]
             raw = json.loads(target.read_text(encoding="utf-8"))
         except (OSError, UnicodeDecodeError, json.JSONDecodeError) as exc:
             raise VidkitError(f"cannot read GeoJSON dataset {target}: {exc}", fix="check that the file is valid UTF-8 GeoJSON") from exc
         if not isinstance(raw, dict) or not isinstance(raw.get("features"), list):
             raise VidkitError(f"invalid GeoJSON FeatureCollection in {target}", fix="expected top-level {'type': 'FeatureCollection', 'features': [...]}")
+        self._parsed[str(target)] = (version, raw["features"])
         return raw["features"]
