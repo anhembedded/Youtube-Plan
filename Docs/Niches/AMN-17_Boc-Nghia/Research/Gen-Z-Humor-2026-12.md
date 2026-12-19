@@ -14,3 +14,5 @@ Các ví dụ được ghi nhận trong nguồn Việt Nam năm 2026. Ba bài t�
 **Ví dụ tham khảo cho BN-01.** Có thể thử nhịp đồng ý hờ rồi bỏ tiền ra khỏi tiêu chuẩn, hoặc một câu hỏi về chiếc nhẫn. Cả hai là ví dụ cho tình huống giả định. Dịch cabin có thể dùng khi đổi nhãn để thử cách chấm. Mẫu Facebook của RMIT ghi nhận tiếng lóng, nói lái, phóng đại và cú quay xe, đồng thời cho thấy bình luận có thể hưởng ứng hoặc phản bác định kiến mà meme mang theo. Vì vậy dùng cú đổi nhãn để soi người chấm và cách chấm. [SRC-680](../Sources.md)
 
 Các câu trên là chất liệu tùy chọn. Có thể đổi, viết miếng mới hoặc bỏ hết theo chủ đề và nhịp kể. [Quy chuẩn biên tập](../rules/01_EDITORIAL_RULES.md) quy định cách đưa vào tập.
+
+Sáu quan sát được đưa vào [Meme & Language Archive](MCI/Meme-and-Language-Archive.md). Xem [Humor Mechanics Library](MCI/Humor-Mechanics-Library.md) để chọn cơ chế rồi tự viết theo chủ đề.

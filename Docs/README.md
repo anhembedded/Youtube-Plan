@@ -499,6 +499,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-239 | Gate 2 PASS cho một pilot BN-01 theo góc hẹp, brief và rà Reels ngay, thực thi De-risk chờ suất — [chi tiết](Decisions/D-239_amn17-gate2-bn01-narrow.md) | G1, G2, C3, C5, C7, O5 | Accepted | 2026-12-19 |
 | D-241 | Tên kênh AMN-17, tám DNA và quy chuẩn Tầng 0 chính thức — [chi tiết](Decisions/D-241_amn17-channel-name-and-layer0.md) | AMN-17, D-141, D-239, TASK-033 | Accepted (Owner) | 2026-12-19 |
 | D-242 | AMN-17 cập nhật giọng Nathan, cách tung miếng và phép đảo hệ quy chiếu đạo đức — [chi tiết](Decisions/D-242_amn17-editorial-voice-and-moral-frame.md) | AMN-17, D-239, D-241 | Accepted (Owner) | 2026-12-19 |
+| D-243 | AMN-17 bổ sung quy trình MCI và hai kho chất liệu dài hạn, ngắn hạn — [chi tiết](Decisions/D-243_amn17-mci-workflow.md) | AMN-17, D-241, D-242 | Accepted (Owner) | 2026-12-19 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.

@@ -12,3 +12,5 @@
 - **[ED-PRIN-06] Mỗi phần có mở và đóng.** Mở bằng một câu hỏi hoặc mâu thuẫn cụ thể. Đóng bằng câu trả lời, chi tiết lật cách nhìn hoặc một câu chốt trước khi sang phần sau. Cuối tập trả câu hỏi đầu và để lại một chi tiết ám người xem. Đọc thành tiếng và gọt những câu gắng làm danh ngôn.
 
 Áp [quy chuẩn bằng chứng](02_EVIDENCE_RULES.md) cho tiền đề dùng như dữ kiện và [RL-01 đến RL-07](../Channel/CH-1_Niche-Charter.md#dna-08--ranh-giới-biên-tập) cho mọi câu đùa. [The Contradiction Engine](../Channel/CH-1_Niche-Charter.md#dna-05--kiến-trúc-kể-chuyện) là một cách tổ chức tham khảo. Chọn số phần, thứ tự kể và cách tạo cú lật theo chất liệu từng tập. Yêu cầu mở và đóng từng phần áp dụng cho cấu trúc đã chọn.
+
+Dùng [MCI](../Workflow/MCI.md) khi cần tìm chất liệu từ văn hóa mạng, đối chiếu ngữ cảnh hoặc rà câu đùa. Kho mẫu và các phép kiểm MCI phục vụ từng chất liệu được chọn. Một tập có thể hoàn toàn dùng lời viết riêng. [SRC-682](../Sources.md)

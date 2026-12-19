@@ -125,3 +125,4 @@ AMN-16 · [Ali Baba Short VP-046_vi](../Docs/Niches/AMN-16_World-Tales-Retold-Vi
 | [TASK-031](backlog/TASK-031_amn17-bn01-policy-and-brief.md) | Rà Reels và [brief BN-01](../Docs/Niches/AMN-17_Boc-Nghia/Videos/bn01-hai-thuoc-do-2026/01_EDITORIAL_DIRECTION.md) theo D-239 | P2 | ✅ Done (2026-12-19) |
 | [TASK-033](backlog/TASK-033_amn17-channel-rules-and-bn01-brief.md) | Ban hành tám DNA và Tầng 0 cho AMN-17, rà brief BN-01 v0.2 | P2 | ✅ Done (2026-12-19) |
 | [TASK-034](backlog/TASK-034_amn17-editorial-voice-and-gen-z-humor.md) | Chốt rule biên tập v1.1, khảo sát cách tung miếng Gen Z và rà brief BN-01 v0.3 | P2 | ✅ Done (2026-12-19) |
+| [TASK-035](backlog/TASK-035_amn17-mci-workflow-and-libraries.md) | Đưa MCI và hai kho chất liệu vào quy trình AMN-17 | P2 | ✅ Done (2026-12-19) |

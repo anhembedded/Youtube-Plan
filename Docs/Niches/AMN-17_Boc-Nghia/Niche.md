@@ -8,7 +8,7 @@
 | Tên kênh | **Nathan Không Ngây Thơ - Tỉnh Bơ Cùng Nathan** ([D-241](../../Decisions/D-241_amn17-channel-name-and-layer0.md)). BÓC NGHĨA là tên làm việc trong Discover. |
 | Lời hứa biên tập | Kể một chuyện quen thuộc, đặt lời nói và hành vi cạnh nhau, rồi chỉ ra chỗ hai thứ lệch nhau ([SRC-644](Sources.md)) |
 | Hồ sơ | [Brief tập 1](Videos/bn01-hai-thuoc-do-2026/01_EDITORIAL_DIRECTION.md) · [Discover và khuyến nghị Gate 2](Research/Discover.md) · [Tám DNA](Channel/CH-1_Niche-Charter.md) · [12 đề tài ứng viên](Research/Topic-Pool.md) |
-| Quy chuẩn kênh | [Tầng 0 chính thức và chỉ mục CH-1 đến CH-5](Channel/README.md) |
+| Quy chuẩn kênh | [Tầng 0 chính thức và chỉ mục CH-1 đến CH-6](Channel/README.md) |
 
 ## Ranh giới ngách
 
