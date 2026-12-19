@@ -28,7 +28,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [PRO-022](proposal/PRO-022.md) | Ngách cổ tích và thần thoại thế giới kể lại bằng tiếng Việt (AMN-16), Discover mỏng | ✅ Accepted → [EPIC-048](epics/EPIC-048_discover-world-tales-vietnamese/README.md) ([D-220](../Docs/Decisions/D-220_accept-pro022-amn16-world-tales-vietnamese.md)) | 2026-12-15 |
 | [PRO-023](proposal/PRO-023.md) | Rút gọn các điểm owner phải duyệt mỗi video về ba | ✅ Accepted một phần ([D-227](../Docs/Decisions/D-227_accept-pro023-three-approval-points.md)) → [EPIC-050](epics/EPIC-050_video-process-fewer-approvals/README.md) | 2026-12-15 |
 | [PRO-024](proposal/PRO-024.md) | AMN-15 Short · thử Learn through Comedy trên Pilot 01 | ✅ Accepted v0.2 ([D-230](../Docs/Decisions/D-230_amn15-approve-pro024-short-pilot.md)) | 2026-12-16 |
-| [PRO-025](proposal/PRO-025.md) | AMN-17 BÓC NGHĨA, Discover mỏng cho ngách châm biếm xã hội bằng tiếng Việt | 🟡 Proposed, chờ chọn suất Discover | — |
+| [PRO-025](proposal/PRO-025.md) | AMN-17 BÓC NGHĨA, Discover mỏng cho ngách châm biếm xã hội bằng tiếng Việt | ✅ Accepted B ([D-238](../Docs/Decisions/D-238_amn17-discover-only-cap-exception.md)) | 2026-12-19 |
 
 ## Epics
 
@@ -83,6 +83,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [EPIC-050](epics/EPIC-050_video-process-fewer-approvals/README.md) | Kiểm tự động của vidkit để mỗi video chỉ còn ba điểm owner duyệt (PRO-023) | 🔵 Backlog (0/4) | 050A đến 050D còn là bản nháp, chờ chốt phạm vi từng việc |
 | [EPIC-051](epics/EPIC-051_post-ep06-vidkit-automation-and-effort-reduction/README.md) | Tự động hóa kiểm định `BP-08`, `--draft-fps 1` + `safezone` trong `vidkit` và giảm thao tác đóng gói – đóng tập hậu `EP-06` ([D-234](../Docs/Decisions/D-234_thumbnail-cover-ai-prompt-standards-and-ep06-system-epic.md)) | 🟡 In progress (`5/5` xong) | `EPIC-051A` (thiết kế `BP-08` & `1 fps`) + `EPIC-051D` (`prepublish` `PP-18` & quy trình gọn) |
 | [EPIC-052](epics/EPIC-052_vidkit-host-utilisation/README.md) | `vidkit` dựng video tận dụng phần cứng của máy owner: bỏ việc vẽ thừa, đường khung qua bộ nhớ chung, hậu kiểm gọn, lấy mẫu ảnh trên GPU | 🔵 Planned (`0/6`; `A`, `B` `Ready`) | Owner làm sau: bắt đầu từ `EPIC-052A`; `Q-055`, `Q-056` đã duyệt ([D-235](../Docs/Decisions/D-235_vidkit-gpu-sampling-for-final-builds.md), [D-236](../Docs/Decisions/D-236_vidkit-default-workers-from-cores-and-ram.md)) |
+| [EPIC-053](epics/EPIC-053_discover-boc-nghia/README.md) | Discover mỏng AMN-17 BÓC NGHĨA (D-238) | ✅ Done (2/2, 2026-12-19) | [Hồ sơ Gate 2](../Docs/Niches/AMN-17_Boc-Nghia/Research/Discover.md#8-conclusion-and-gate-2) chờ owner |
 | [EPIC-048](epics/EPIC-048_discover-world-tales-vietnamese/README.md) | Discover ngách AMN-16: cổ tích và thần thoại thế giới kể bằng tiếng Việt | 🟡 In progress (2/2 task) | Discover xong; Gate 2 PASS (D-223), De-risk hẹp |
 
 AMN-16 · [Ali Baba Short VP-046_vi](../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/HANDOVER.md#resume) Rev 3 Final đã sửa S04, S07–S08 và S14. Chờ duyệt MKV Full HD có tiếng.

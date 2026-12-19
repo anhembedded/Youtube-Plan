@@ -1,0 +1,6 @@
+SRC-645 — Kết quả tìm kiếm YouTube, mẫu video thông thường AMN-17
+Ngày thu thập: 2026-12-19, GMT+7
+URL gốc: https://www.youtube.com/results?hl=en&gl=US&search_query=
+Phương pháp: .github/scripts/youtube_search.py trên trang công khai, 8 truy vấn tiếng Việt, tối đa 12 videoRenderer mỗi truy vấn, theo thứ tự trả về. Truy vấn, thứ hạng, tiêu đề, thời lượng, kênh, lượt xem công khai, tuổi đăng và video ID nằm trong SRC-645.tsv.
+Kết quả: 83 dòng và 83 ID riêng. Mỗi dòng truy xuất lại bằng https://www.youtube.com/watch?v= + ID. Số liệu chụp tại thời điểm thu, không chuẩn hóa tuổi video hoặc quy mô kênh.
+Giới hạn: locale hl=en/gl=US của công cụ chuẩn, không đăng nhập. Mẫu từ kết quả tìm kiếm, không phải mẫu phân phối ở Việt Nam. Kết hợp SRC-646 để tránh lấy tầng videoRenderer làm đại diện cho Shorts. Chỉ dùng metadata để đối chiếu chủ đề và định dạng; không suy diễn tỷ lệ xem, cơ cấu khán giả hoặc phản ứng với nội dung.

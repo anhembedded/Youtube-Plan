@@ -195,3 +195,19 @@ Quan sát khi lưu: tiêu đề hiện tại của SRC-6 là "Disclosing use of 
 | SRC-581 | api.europeana.eu (API) | 200 | .txt (đọc 2026-12-15) | — |
 | SRC-582 | collectionapi.metmuseum.org | 200 | .txt (đọc 2026-12-15) | — |
 | SRC-583 | openaccess-api.clevelandart.org | 200 | .txt (đọc 2026-12-15) | — |
+| SRC-645 | https://www.youtube.com/results | — | [Ghi chú đọc](SRC-645.txt) · [TSV](SRC-645.tsv) | — |
+| SRC-646 | https://www.youtube.com/results | — | [Ghi chú đọc](SRC-646.txt) · [TSV](SRC-646.tsv) | — |
+| SRC-647 | https://pubmed.ncbi.nlm.nih.gov/20587696/ | — | [Ghi chú đọc](SRC-647.txt) | — |
+| SRC-648 | https://pubmed.ncbi.nlm.nih.gov/30998042/ | — | [Ghi chú đọc](SRC-648.txt) | — |
+| SRC-649 | https://datareportal.com/reports/digital-2027-vietnam | — | [Ghi chú đọc](SRC-649.txt) | — |
+| SRC-650 | https://support.google.com/youtube/answer/6162278?hl=en | — | [Ghi chú đọc](SRC-650.txt) | — |
+| SRC-651 | https://support.google.com/youtube/answer/1311392?hl=en | — | [Ghi chú đọc](SRC-651.txt) | — |
+| SRC-652 | https://support.google.com/youtube/answer/14328491?hl=en | — | [Ghi chú đọc](SRC-652.txt) | — |
+| SRC-653 | https://about.fb.com/news/2026/03/rewarding-original-creators-on-facebook/ | — | [Ghi chú đọc](SRC-653.txt) | — |
+| SRC-654 | https://support.google.com/youtube/answer/10059070?hl=en | — | [Ghi chú đọc](SRC-654.txt) | — |
+| SRC-655 | https://support.google.com/youtube/answer/7101720?hl=en | — | [Ghi chú đọc](SRC-655.txt) | — |
+| SRC-656 | https://support.google.com/youtube/answer/2802268?hl=en | — | [Ghi chú đọc](SRC-656.txt) | — |
+| SRC-657 | https://vieon.vn/1977-vlog.html | — | [Ghi chú đọc](SRC-657.txt) | — |
+| SRC-658 | https://support.google.com/youtube/answer/2797466?hl=en | — | [Ghi chú đọc](SRC-658.txt) | — |
+| SRC-659 | https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/ | — | [Ghi chú đọc](SRC-659.txt) | — |
+| SRC-660 | https://support.google.com/youtube/blog/451804019/updates-to-the-youtube-partner-program-new-earning-opportunities-changes-to-eligibility?hl=en | — | [Ghi chú đọc](SRC-660.txt) | — |

@@ -1,0 +1,6 @@
+SRC-646 — Kết quả khay Shorts công khai trên YouTube, AMN-17
+Ngày thu thập: 2026-12-19, GMT+7
+URL gốc: https://www.youtube.com/results?hl=en&gl=US&search_query=
+Phương pháp: dùng hàm fetch của .github/scripts/youtube_search.py, lấy tối đa 10 shortsLockupViewModel có ID riêng trong thứ tự trang cho mỗi truy vấn. Lưu chuỗi metadata tiếp cận và ID tại SRC-646.tsv. Đọc lượt xem theo cách giao diện hiển thị, kể cả số làm tròn. Mỗi kết quả có URL https://www.youtube.com/shorts/ + ID.
+Các truy vấn và số dòng: hài công sở sếp nhân viên #shorts (10); sĩ diện sống ảo flex hài #shorts (0); hẹn hò hài phỏng vấn người yêu #shorts (5); châm biếm xã hội Việt Nam #shorts (10). 25 ID riêng, không trùng SRC-645. Kết quả 0 nghĩa là lượt gọi đó không trả khay phù hợp với phương pháp lấy mẫu, không suy ra không có Shorts liên quan.
+Giới hạn: lọc dựa trên metadata; không có mẫu ngẫu nhiên, thời lượng, số xem có tương tác, dữ liệu nhân khẩu hoặc Reels tương đương. Một số tiêu đề được YouTube tự hiển thị bằng tiếng Anh dưới locale trên.

@@ -4,10 +4,10 @@
 
 | Mục | Nội dung |
 | :--- | :--- |
-| Trạng thái | Ứng viên đã ghi danh ngày 2026-12-19, chờ mở Discover (Gate 2) theo [PRO-025](../../../Tasks/proposal/PRO-025.md) |
+| Trạng thái | Discover mỏng hoàn tất trong một phiên theo [D-238](../../Decisions/D-238_amn17-discover-only-cap-exception.md). Chờ owner quyết Gate 2 |
 | Tên làm việc | **BÓC NGHĨA**. Slogan đề xuất *Nghe thì hay. Nghĩ kỹ thì khác.* ([SRC-644](Sources.md)) |
 | Lời hứa đề xuất | Kể một chuyện quen thuộc, đặt lời nói và hành vi cạnh nhau, rồi chỉ ra chỗ hai thứ lệch nhau ([SRC-644](Sources.md)) |
-| Hồ sơ | [DNA biên tập](Research/Channel-DNA.md) · [12 đề tài ứng viên](Research/Topic-Pool.md) |
+| Hồ sơ | [Discover và khuyến nghị Gate 2](Research/Discover.md) · [DNA biên tập](Research/Channel-DNA.md) · [12 đề tài ứng viên](Research/Topic-Pool.md) |
 
 ## Ranh giới ngách
 
@@ -17,4 +17,4 @@ BÓC NGHĨA có hồ sơ riêng với [AMN-14 · Everything Explained](../AMN-14
 
 ## Câu hỏi cần kiểm chứng
 
-Phân khúc khán giả tiếng Việt 20–35 tuổi, sức hút của người kể và độ phù hợp với video ngắn đều là giả thuyết từ SRC-644. [PRO-025](../../../Tasks/proposal/PRO-025.md) nêu phạm vi và điều kiện mở Discover. [Chiến lược kiểm chứng chung](../../Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md) quy định cách chạy loạt thử khi ngách qua các bước chuẩn bị.
+Phân khúc khán giả tiếng Việt 20–35 tuổi, sức hút của người kể và độ phù hợp với video ngắn đều là giả thuyết từ SRC-644. Discover đề xuất góc mở đầu **Dịch Cabin về công sở** với BN-05 và giữ ứng viên trong sổ chờ De-risk. [Chiến lược kiểm chứng chung](../../Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md) quy định cách chạy loạt thử khi ngách qua các bước chuẩn bị.

@@ -1,0 +1,6 @@
+SRC-654 — YouTube Help, Get started creating YouTube Shorts
+URL: https://support.google.com/youtube/answer/10059070?hl=en
+Ngày đọc: 2026-12-19
+Loại bản lưu: ghi chú diễn giải từ trang đã đọc, không phải bản sao toàn văn.
+
+Shorts tối đa 3 phút. Từ 31/03/2025, lượt bắt đầu phát hoặc phát lại được tính vào views công khai. Engaged views giữ phép đo riêng trong Analytics cho người chọn tiếp tục xem và là cơ sở của các phép tính đủ điều kiện được YouTube mô tả. Lượt xem bên ngoài không thay cho retention hoặc KPI-8.

@@ -1,0 +1,6 @@
+SRC-659 — Meta Newsroom, thông báo về nội dung tạo hoặc chỉnh sửa bằng AI
+URL: https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/
+Ngày đọc: 2026-12-19
+Loại bản lưu: ghi chú diễn giải từ trang đã đọc, không phải bản sao toàn văn.
+
+Thông báo và các cập nhật giải thích cách Meta dùng tín hiệu kỹ thuật và lời khai của người đăng để gắn nhãn, cùng yêu cầu khai báo cho video chân thực hoặc âm thanh nghe như thật được tạo/chỉnh sửa bằng kỹ thuật số. Đọc lại biểu mẫu và quy định hiện hành khi có thành phẩm.

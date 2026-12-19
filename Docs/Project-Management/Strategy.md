@@ -12,7 +12,7 @@
 
 ## 1. Danh mục ngách
 Nguồn duy nhất: [Sổ ngách](../Niches/README.md) (thư mục, epic, trạng thái từng ngách). Quy tắc của danh mục:
-- **Tối đa 4 ngách** cùng ở Discover hoặc De-risk (nền tảng ban đầu 2 ngách ở [PRO-002](../../Tasks/proposal/PRO-002.md) / D-015; nới tạm lên 3 ngách ở [D-158](../Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md); tăng `+1` lên **4 ngách** theo [D-202](../Decisions/D-202_open-amn15-english-learning-discover-and-raise-wip-cap.md): hiện `AMN-8`, `AMN-13`, `AMN-14` và `AMN-15` [D-204](../Decisions/D-204_amn15-gate2-pass-sl04-narrow-derisk.md) cùng ở De-risk).
+- **Tối đa 4 ngách** cùng ở Discover hoặc De-risk (nền tảng ban đầu 2 ngách ở [PRO-002](../../Tasks/proposal/PRO-002.md) / D-015; nới tạm lên 3 ngách ở [D-158](../Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md); tăng `+1` lên **4 ngách** theo [D-202](../Decisions/D-202_open-amn15-english-learning-discover-and-raise-wip-cap.md): AMN-16 thế suất AMN-8 theo [D-223](../Decisions/D-223_amn16-gate2-pass-narrow-derisk-pause-amn8.md)).
 - **Gate tính theo từng ngách** ([Approach §5](Initiation-phase/Approach.md#5-gates-and-exit-criteria)).
 - **Tiêu chí bỏ một ngách:** sau hai loạt thử mà người xem vẫn không theo dõi (KPI-3, [Chiến lược kiểm chứng §5](Initiation-phase/Discover/Frameworks/Validation-Strategy.md)), hoặc một giả định rủi ro nhất ra False mà không đổi góc được ([Approach §5](Initiation-phase/Approach.md#5-gates-and-exit-criteria)).
 
@@ -44,6 +44,7 @@ Nguồn duy nhất: [Sổ ngách](../Niches/README.md) (thư mục, epic, trạn
 | 2026-12-02 | Mở ngách ứng viên `AMN-15` (Hệ thống học tiếng Anh tự nhiên & lặp lại ngắt quãng) vào Discover mỏng và tăng trần số ngách active cùng lúc lên `+1` (`4` ngách: `AMN-8`, `AMN-13`, `AMN-14` ở De-risk + `AMN-15` ở Discover) | [D-202](../Decisions/D-202_open-amn15-english-learning-discover-and-raise-wip-cap.md) |
 | 2026-12-02 | Duyệt Gate 2 `AMN-15` (`OPT-A`: vào De-risk hẹp theo góc `SL-04` người lớn/SV, bỏ mũi nhọn SGK THPT; bước 1 chỉ `1` spike giọng AI `S-1` + `1` tập Pilot đo `KPI-7`) | [D-204](../Decisions/D-204_amn15-gate2-pass-sl04-narrow-derisk.md) |
 | 2026-12-15 | Duyệt Gate 2 `AMN-16` vào De-risk hẹp (có bản tiếng Anh), tạm dừng `AMN-8` để giữ trần 4; thử trước, đổi hình thức nếu không ổn | [D-223](../Decisions/D-223_amn16-gate2-pass-narrow-derisk-pause-amn8.md) |
+| 2026-12-19 | Mở một phiên Discover mỏng AMN-17 BÓC NGHĨA theo ngoại lệ danh mục. Trần De-risk giữ 4 | [D-238](../Decisions/D-238_amn17-discover-only-cap-exception.md) |
 
 ## 4. Checklist đổi hướng
 Khi một quyết định bỏ hay đổi một ngách, một định dạng, một nền tảng hoặc đường kiếm tiền, cùng một lần sửa phải:

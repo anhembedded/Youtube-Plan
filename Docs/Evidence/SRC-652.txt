@@ -1,0 +1,6 @@
+SRC-652 — YouTube Help, Disclosing use of GenAI content
+URL: https://support.google.com/youtube/answer/14328491?hl=en
+Ngày đọc: 2026-12-19
+Loại bản lưu: ghi chú diễn giải từ trang đã đọc, không phải bản sao toàn văn.
+
+Đọc yêu cầu khai báo nội dung tạo hoặc chỉnh sửa AI có vẻ chân thực. Ví dụ có cảnh chân thực chưa xảy ra và giọng nhân bản của người khác. Tài liệu có ví dụ đối với chỉnh sửa nhỏ, phi hiện thực và bản sao giọng của chính mình. Đánh giá theo thành phẩm và cách dùng, chưa kết luận nhãn cho kênh.
