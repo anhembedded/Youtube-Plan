@@ -1,8 +1,8 @@
 # Ali Baba Donghua 3D V7 — Final v13
 
 - File: Ali-Baba-Donghua-3D-V7-1080p-v13.mp4
-- Duration: 912.118s (15:12), 1920×1080, 25fps, 931,284,144 bytes, 8,168,102 bps
-- SHA-256: ac2032438b00bf2d7662f743cebd235279067c7f9b30574214e2b3d495323fdf
+- Duration: 912.118s (15:12), 1920×1080, 25fps, 931,271,701 bytes, 8,167,993 bps
+- SHA-256: 6433b9a40df4113866bf1af9b1572fe2c97a9de3ebbc90c9334a3bffb9bdcf79
 - Structure: 10s advertising opening v7 music (no drums, no ting-ting, no whoosh) + body from original 720p pack clips + INS-01–05/CHIEF-01 silent 1080p inserts + 24s behind-the-scenes/credits tail.
 - Audio: new full-episode voice, 100% original/v12 audio removed, one voice layer, self-composed music ducked under voice. Chief shout "Vừng ơi, mở ra! Vào hang!" onset 147.654s, ends 150.326s, fast/decisive.
 - Subtitles: per-speaker colour karaoke locked to real voice timing. QC3 found a 10s subtitle offset in first mux; fixed by shifting ASS to body-relative timing and re-encoding. Meme 5 "Ét ô ét" removed from oil-killing scene (voice muted, subtitle removed) per QC3 seriousness rule. Hook final phrase trimmed to question only.
