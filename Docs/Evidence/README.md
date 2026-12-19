@@ -218,3 +218,7 @@ Quan sát khi lưu: tiêu đề hiện tại của SRC-6 là "Disclosing use of 
 | SRC-666 | https://vnexpress.net/lay-chong-vi-tien-gio-toi-phai-tra-gia-5102543.html | — | [Ghi chú đọc](SRC-666.txt) | — |
 | SRC-667 | https://tiengchuong.chinhphu.vn/loi-dung-chuc-vu-quyen-han-de-bao-ke-mua-ban-dam-se-bi-phat-toi-75-trieu-dong-11325110800402258.htm | — | [Ghi chú đọc](SRC-667.txt) | — |
 | SRC-668 | https://support.google.com/youtube/answer/2802002?hl=en | — | [Ghi chú đọc](SRC-668.txt) | — |
+| SRC-669 | https://transparency.meta.com/policies/community-standards/sexual-solicitation/?locale=en_US | 200 | [Ghi chú đọc](SRC-669.txt) | 2cfe5336c2a63cdd |
+| SRC-670 | https://www.facebook.com/help/1257205004624246?locale=en_US | 200 | [Ghi chú đọc](SRC-670.txt) | 68f81e73aa90b80f |
+| SRC-671 | https://www.facebook.com/business/help/1348682518563619?locale=en_US | 200 | [Ghi chú đọc](SRC-671.txt) | 4d21ea4cf8b8653e |
+| SRC-672 | https://about.fb.com/news/2026/03/creator-fast-track-grow-your-audience-earn-money-on-facebook/ | — | [Ghi chú đọc](SRC-672.txt) | — |

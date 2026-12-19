@@ -33,4 +33,4 @@ Các thanh ngày biểu thị cùng ngày thực hiện, giới hạn phiên tí
 
 ## 3. Điều kiện sau phiên
 
-Owner xem khuyến nghị tại [Discover §8](../../../Docs/Niches/AMN-17_Boc-Nghia/Research/Discover.md#8-conclusion-and-gate-2). Quyết định Gate 2 và bố trí suất là điều kiện vào De-risk.
+Owner đã duyệt phạm vi BN-01, xem [Discover §8](../../../Docs/Niches/AMN-17_Boc-Nghia/Research/Discover.md#8-conclusion-and-gate-2). [D-239](../../../Docs/Decisions/D-239_amn17-gate2-bn01-narrow.md) ghi phạm vi đã duyệt. Thực thi De-risk chờ suất.

@@ -4,10 +4,10 @@
 
 | Mục | Nội dung |
 | :--- | :--- |
-| Trạng thái | Discover mỏng hoàn tất trong một phiên theo [D-238](../../Decisions/D-238_amn17-discover-only-cap-exception.md). Chờ owner quyết Gate 2 |
+| Trạng thái | **Gate 2 PASS cho BN-01** ([D-239](../../Decisions/D-239_amn17-gate2-bn01-narrow.md)). Brief và rà Reels hoàn tất, thực thi De-risk chờ suất |
 | Tên làm việc | **BÓC NGHĨA**. Slogan đề xuất *Nghe thì hay. Nghĩ kỹ thì khác.* ([SRC-644](Sources.md)) |
 | Lời hứa đề xuất | Kể một chuyện quen thuộc, đặt lời nói và hành vi cạnh nhau, rồi chỉ ra chỗ hai thứ lệch nhau ([SRC-644](Sources.md)) |
-| Hồ sơ | [Discover và khuyến nghị Gate 2](Research/Discover.md) · [DNA biên tập](Research/Channel-DNA.md) · [12 đề tài ứng viên](Research/Topic-Pool.md) |
+| Hồ sơ | [Brief tập 1](Videos/bn01-hai-thuoc-do-2026/01_EDITORIAL_DIRECTION.md) · [Discover và khuyến nghị Gate 2](Research/Discover.md) · [DNA biên tập](Research/Channel-DNA.md) · [12 đề tài ứng viên](Research/Topic-Pool.md) |
 
 ## Ranh giới ngách
 

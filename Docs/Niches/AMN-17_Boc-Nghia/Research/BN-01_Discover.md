@@ -8,7 +8,7 @@
 | Kết luận | **Giữ đề tài, thu hẹp luận điểm.** Nguồn ghi được hai phản ứng khác nhau với lợi ích kinh tế và cả hai thái độ trái chiều trong chính hôn nhân. Giả thuyết tiêu chuẩn kép có chỗ để đặt câu hỏi, chưa được xác lập như một quy luật xã hội |
 | So sánh sát nhất | Một phụ nữ kể mình từng bị hùa đánh khi bị gán nhãn nghề (SRC-662). Một người chồng đáp bằng câu đùa khi vợ nêu thẳng mục tiêu hỗ trợ gia đình (SRC-664) |
 | Phản ví dụ | Nghiên cứu tại Tân Lộc ghi lời chê trách nhắm vào gia đình có con gái kết hôn di cư, đồng thời ghi lời một người cha tự hào về tiền con gửi về (SRC-665) |
-| Trạng thái | Rà ba trường hợp và nguồn đối chiếu ngày 2026-12-19 theo yêu cầu của owner. [TASK-030](../../../../Tasks/backlog/TASK-030_amn17-bn01-discover.md) hoàn tất phần nghiên cứu. Gate 2 và suất De-risk còn mở |
+| Trạng thái | Rà ba trường hợp và nguồn đối chiếu ngày 2026-12-19 theo yêu cầu của owner. [TASK-030](../../../../Tasks/backlog/TASK-030_amn17-bn01-discover.md) hoàn tất phần nghiên cứu. Gate 2 đã duyệt theo D-239, suất De-risk còn mở |
 
 ## Phép kiểm
 
@@ -50,7 +50,7 @@
 ## Ranh giới nếu chuyển tiếp
 
 - Ưu tiên lời kể diễn giải có ghi nguồn, ẩn danh cá nhân ở phần thể hiện, và phân biệt người trong cuộc tự nói lý do với lời người ngoài gán động cơ. Không ghép các nhân vật thành một vụ thật hay sao chép tư liệu. (C1, R-54, SRC-658)
-- Dùng hình minh họa nguyên bản. Đặt ngữ cảnh bình luận trong video và rà riêng tiêu đề, thumbnail và nội dung theo quy định cộng đồng và tiêu chuẩn quảng cáo. YouTube xem ngữ cảnh và mục đích, chưa có kết quả cho bản dựng. Trang Meta về sexual solicitation không đọc được trong lượt tra này, vì vậy đánh giá cụ thể của Reels còn mở. (C5, A55, R-55, SRC-650, SRC-656, SRC-668)
+- Dùng hình minh họa nguyên bản. Đặt ngữ cảnh bình luận trong video và rà riêng tiêu đề, thumbnail và nội dung theo quy định cộng đồng và tiêu chuẩn quảng cáo. YouTube xem ngữ cảnh và mục đích, chưa có kết quả cho bản dựng. Lượt Discover ban đầu chưa mở được trang Meta. [Lượt rà dành cho brief](../Videos/bn01-hai-thuoc-do-2026/Reels-Policy-Review.md) đã đọc các trang chính thức. Kết quả đối với thành phẩm còn mở. (C5, A55, R-55, SRC-650, SRC-656, SRC-668)
 - Hồ sơ này tự rà. Kiểm độc lập cho Gate 2 vẫn tạm dừng theo D-041. Đề tài đủ căn cứ để owner xem xét như một tập bình luận có phản chứng. Quyết định Gate 2, suất De-risk và duyệt sản xuất theo [hồ sơ AMN-17](Discover.md#8-conclusion-and-gate-2).
 
 ## Nguồn

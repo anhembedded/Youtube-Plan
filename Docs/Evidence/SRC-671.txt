@@ -1,0 +1,6 @@
+SRC-671 — Meta Business Help Center, Content Monetization Policies
+URL: https://www.facebook.com/business/help/1348682518563619?locale=en_US
+Ngày đọc: 2026-12-19. Đọc văn bản mục Restricted categories trong nội dung HTML do trang chính thức trả về. HTTP 200. SHA-256 tiền tố 4d21ea4cf8b8653e.
+Loại bản lưu: ghi chú diễn giải.
+
+Mục sexual or suggestive activity nêu rằng thể hiện hoặc thảo luận các chủ đề tình dục/gợi dục có thể bị giảm hoặc tắt khả năng kiếm tiền. Một số ví dụ là ảnh khỏa thân, mô tả hoạt động tình dục và ngôn ngữ gợi dục. Chưa có căn cứ để xếp riêng tập BN-01 trước khi có thành phẩm.

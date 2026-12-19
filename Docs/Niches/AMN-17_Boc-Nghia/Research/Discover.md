@@ -4,15 +4,15 @@
 
 | Mục | Kết quả |
 | :--- | :--- |
-| Phiên | v1.2 · Bổ sung [Discover riêng BN-01](BN-01_Discover.md), dựa trên hồ sơ phiên Discover mỏng đã chạy theo [D-238](../../../Decisions/D-238_amn17-discover-only-cap-exception.md), [EPIC-053](../../../../Tasks/epics/EPIC-053_discover-boc-nghia/README.md) |
-| Khuyến nghị Gate 2 | **Xét BN-01 làm tập mở màn của Hai Tiêu Chuẩn.** Giữ BN-05 trong kho để kiểm độ rộng của giọng kể ở trụ công sở |
+| Phiên | v1.3 · Đã ghi quyết định Gate 2 và bổ sung rà Reels cho BN-01. Discover mỏng theo D-238, bổ sung chuyên đề theo TASK-030 |
+| Gate 2 | **PASS cho BN-01 theo góc hẹp Hai Tiêu Chuẩn** ([D-239](../../../Decisions/D-239_amn17-gate2-bn01-narrow.md)). Brief hoàn tất; thực thi De-risk chờ suất |
 | Bằng chứng mạnh nhất | BN-01 thể hiện trực tiếp lời hứa về tiêu chuẩn kép trong bản ý tưởng của owner (SRC-644). Ví dụ về hẹn hò và công sở trong SRC-645, SRC-646 cho thấy chủ đề kế bên đã có người xem |
 | Điểm yếu | Nguồn BN-01 ghi phản ứng khác nhau và phản ví dụ, chưa so được cùng người dưới hai tình huống tương đương. Mẫu này không đo cầu riêng, số giờ, kho 50 đề tài, RPM hoặc mật độ Reels |
-| Quyết định còn mở | Owner quyết Gate 2 và suất trong danh mục. Một lần tự rà hồ sơ đã thực hiện. Kiểm độc lập tạm dừng theo D-041 |
+| Chờ | Suất De-risk và hai điều kiện Tầng 2 tại [brief](../Videos/bn01-hai-thuoc-do-2026/01_EDITORIAL_DIRECTION.md#7-qg-1-và-điều-kiện-bàn-giao). Hồ sơ đã tự rà, kiểm độc lập tạm dừng theo D-041 |
 
 ## 1. Context
 
-Gate 1 của dự án đã được duyệt lại theo D-012. AMN-17 đang ở Discover theo D-238. Câu hỏi của phiên là liệu một Short tiếng Việt dùng câu chuyện quen thuộc, giọng tỉnh bơ và cú đối chiếu hành vi có đủ khác biệt, có đường tìm chất liệu hợp lệ và có thể thử mà vẫn giữ được tiêu chuẩn bằng chứng. Tên, giọng kể và danh sách đề tài là dữ liệu đầu vào của owner (SRC-644).
+Gate 1 của dự án đã được duyệt lại theo D-012. AMN-17 đã thực hiện Discover theo D-238, rồi nhận duyệt Gate 2 theo D-239. Câu hỏi của phiên là liệu một Short tiếng Việt dùng câu chuyện quen thuộc, giọng tỉnh bơ và cú đối chiếu hành vi có đủ khác biệt, có đường tìm chất liệu hợp lệ và có thể thử mà vẫn giữ được tiêu chuẩn bằng chứng. Tên, giọng kể và danh sách đề tài là dữ liệu đầu vào của owner (SRC-644).
 
 ## 2. Problems
 
@@ -100,7 +100,7 @@ CR-32 có bằng chứng cầu kế bên. CR-31 giữ ❔ vì mẫu Shorts nhỏ
 | Sắc thái tình dục, hạ nhục, người thật | SRC-650, SRC-656 | Khi xét BN-01, kiểm cùng lúc tiêu đề, thumbnail, lời, hình và ngữ cảnh. Hướng châm biếm vào hai thước đo đang được dùng và giới hạn kết luận theo tình huống có nguồn |
 | Nguyên bản và thương mại | SRC-651, SRC-653, SRC-658 | Viết và dựng nguyên bản cho từng tình huống, không dùng mẫu lặp thay cho luận điểm hoặc dùng ảnh chụp mạng làm đạo cụ mặc định. Đánh giá nguyên bản và quyền theo hai lớp |
 | Nhãn AI | SRC-652, SRC-659 | Xem các hình, giọng và cảnh thực tế có thể khiến người xem tưởng là người/sự kiện thật. Áp nhãn theo từng nền tảng và theo thành phẩm |
-| Đối tượng và phạm vi nền tảng | SRC-644, SRC-653, C5, D-046 | Hướng BÓC NGHĨA là người trưởng thành. Chưa có thành phẩm để kiểm nhãn độ tuổi. Chưa đọc được chính sách nhạy cảm Meta chi tiết từ đường dẫn Transparency Center trong phiên này. Đọc văn bản hiện hành khi hoàn thiện đánh giá BN-01 |
+| Đối tượng và phạm vi nền tảng | SRC-644, SRC-653, C5, D-046 | Hướng BÓC NGHĨA là người trưởng thành. Chưa có thành phẩm để kiểm nhãn độ tuổi. Đã đọc tiêu chuẩn Meta, hướng dẫn đề xuất và kiếm tiền cho BN-01 (SRC-669 đến SRC-672), tại [rà Reels](../Videos/bn01-hai-thuoc-do-2026/Reels-Policy-Review.md). Tập chưa có thành phẩm |
 
 CR-36 giữ 🟡. Với BN-01, khả năng trình bày dưới dạng bình luận xã hội và mức độ phù hợp quảng cáo phụ thuộc cách thể hiện cụ thể. Rà chính sách ở bước chuẩn bị, rồi đánh giá tiêu đề, hình và lời của thành phẩm.
 
@@ -158,9 +158,9 @@ Giả thuyết A58 cho BN-01 là kể trọn một phép đối chiếu bằng h
 | O5 | Có nhu cầu kế bên ngoài hẹn hò nhưng chưa có người xem quay lại | A56, AC6 |
 | DL1 | Mở tài khoản và YPP ngoài Discover | C7, AC1 |
 | DL2 | Có yêu cầu đầu vào về nguồn và cách đánh giá trải nghiệm | Viết quy trình khi De-risk có suất |
-| DL3 | D-238 xác nhận phạm vi khảo sát | Quyết định ứng viên và các lựa chọn còn mở ở cổng tương ứng |
+| DL3 | D-238 xác nhận phạm vi khảo sát, D-239 duyệt BN-01 ở Gate 2 | Các lựa chọn còn mở theo cổng tương ứng |
 | DL4 | Hồ sơ đề xuất dùng Results và khung KPI hiện hành khi có loạt thử | AC6 |
-| G1 | Khuyến nghị xét BN-01 ở góc SL-03 | Owner quyết Gate 2 |
+| G1 | Owner chọn BN-01 ở góc SL-03 | D-239 |
 | G2 | Tiếng Việt, nhóm 20–35 là giả thuyết | Gate 2 và Analytics khi có đủ dữ liệu |
 | G3 | Dọc 1–3 phút theo D-012 | Độ dài cụ thể ở De-risk |
 | G4 | Chưa cần công cụ mới cho phiên nghiên cứu | Chọn sau bằng số đo |
@@ -173,7 +173,7 @@ Giả thuyết A58 cho BN-01 là kể trọn một phép đối chiếu bằng h
 | C2 | Phiên Discover không phát sinh chi phí | Ghi chi phí video thật nếu được duyệt |
 | C3 | D-238 giới hạn phiên ở 3 giờ. Chưa có suất sản xuất AMN-17 | A58, R-42 |
 | C4 | D-238 quy định điểm dừng nghiên cứu | Dừng phiên với hồ sơ này |
-| C5 | Có đối chiếu quảng cáo, nguyên bản, nhãn AI và quấy rối. Còn kiểm nội dung nhạy cảm Meta | A55, R-55 |
+| C5 | Có đối chiếu quảng cáo, nguyên bản, nhãn AI và quấy rối. Đã rà Meta ở cấp brief, chờ kiểm bản dựng | A55, R-55 |
 | C6 | Hồ sơ nghiên cứu lưu tại repo. Quy cách lưu media nếu sản xuất theo D-028 | Không phát sinh media ở phiên này |
 | C7 | Owner duyệt phạm vi B và là người quyết Gate 2 | Giữ quyết định suất riêng |
 | C8 | SRC-655 xác minh Việt Nam trong danh sách YPP | Chưa có căn cứ đưa tiền từ Reels vào dự báo |
@@ -216,13 +216,13 @@ AC2 đã rút. A1–A3, A5 và A7 đã rút. A4 False theo Clarify. Giả địn
 
 ## 7. Chuyển De-risk
 
-[Đánh giá riêng BN-01](BN-01_Discover.md) đã có hai phản ứng, một phản ví dụ và giới hạn về đồng thuận, động cơ và cam kết. Phần chính sách cụ thể của Reels còn mở. Sau Gate 2 và khi có suất, dùng Short BN-01 để đo **giờ/video, giọng và phần hiểu, lượt ở lại, tỷ lệ xem và khả năng đăng chéo**. Đọc mức quay lại khi có thêm tập. Rà quyền đến cấp tài sản và đánh giá nội dung nhạy cảm trước quyết định đăng. RPM, kho tập 50 và cạnh tranh Reels giữ trạng thái chưa đo.
+[Đánh giá riêng BN-01](BN-01_Discover.md) đã có hai phản ứng, một phản ví dụ và giới hạn về đồng thuận, động cơ và cam kết. [Rà Reels](../Videos/bn01-hai-thuoc-do-2026/Reels-Policy-Review.md) hoàn tất ở cấp brief. Trạng thái trên bản dựng và tài khoản còn mở. Sau Gate 2 và khi có suất, dùng Short BN-01 để đo **giờ/video, giọng và phần hiểu, lượt ở lại, tỷ lệ xem và khả năng đăng chéo**. Đọc mức quay lại khi có thêm tập. Rà quyền đến cấp tài sản và đánh giá nội dung nhạy cảm trước quyết định đăng. RPM, kho tập 50 và cạnh tranh Reels giữ trạng thái chưa đo.
 
 ## 8. Conclusion and Gate 2
 
 **Khuyến nghị:** Xét BN-01 làm tập mở màn của *Hai Tiêu Chuẩn*. Chủ đề kiểm trực tiếp phản ứng của người xem với lời hứa biên tập của BÓC NGHĨA. BN-04 và BN-05 vẫn là các đề tài đối chứng cho giai tầng và công sở nếu cần đo độ rộng. Mẫu hiện tại chưa xác nhận nhu cầu, độ an toàn quảng cáo hoặc khả năng kể trọn BN-01.
 
-**Mốc kế tiếp:** Owner xem [kết quả Discover BN-01](BN-01_Discover.md) để quyết Gate 2 với góc so sánh hẹp và ghi nhận trạng thái rà Reels. Suất De-risk được xét theo danh mục khi owner quyết đi tiếp. D-238 chỉ duyệt phiên Discover.
+**Owner đã duyệt:** Gate 2 cho BN-01 theo [D-239](../../../Decisions/D-239_amn17-gate2-bn01-narrow.md). [Brief](../Videos/bn01-hai-thuoc-do-2026/01_EDITORIAL_DIRECTION.md) và rà Reels đã xong. Mốc tiếp theo là xác nhận suất, rồi giải quyết hai điều kiện Tầng 2 trước Tầng 3.
 
 ## Sources
 

@@ -1,0 +1,6 @@
+SRC-670 — Facebook Help Center, About recommendations on Facebook
+URL: https://www.facebook.com/help/1257205004624246?locale=en_US
+Ngày đọc: 2026-12-19. Mở trang công khai và đọc nội dung sau khi Chrome tải xong. SHA-256 HTML hiển thị, tiền tố 68f81e73aa90b80f.
+Loại bản lưu: ghi chú diễn giải.
+
+Hướng dẫn đề xuất đặt tiêu chuẩn cao hơn tiêu chuẩn cộng đồng. Có loại nội dung được phép tồn tại nhưng có thể không được đề xuất, gồm nội dung mang tính tình dục trực diện hoặc gợi dục. Kiểm chéo phân biệt nội dung được phép với đề xuất ở https://about.fb.com/news/2020/08/recommendation-guidelines/ và bản nộp công khai của Meta https://www.infrastructure.gov.au/sites/default/files/documents/osar-submission-166-meta.pdf#page=58. Chưa có dữ liệu phân phối BN-01.

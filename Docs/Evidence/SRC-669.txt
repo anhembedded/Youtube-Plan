@@ -1,0 +1,6 @@
+SRC-669 — Meta Transparency Center, Adult Sexual Solicitation and Sexually Explicit Language
+URL: https://transparency.meta.com/policies/community-standards/sexual-solicitation/?locale=en_US
+Ngày đọc: 2026-12-19. Mở trang công khai và đọc nội dung sau khi Chrome tải xong. SHA-256 HTML hiển thị, tiền tố 2cfe5336c2a63cdd.
+Loại bản lưu: ghi chú diễn giải.
+
+Đã đọc Policy Rationale, quy định về chào mời và mục giới hạn từ 18 tuổi. Meta cho phép thảo luận về quyền của người bán dâm và quy định liên quan, cấm mời chào, tìm và tạo điều kiện mua bán dịch vụ tình dục. Một số nội dung về thực hành hoặc trải nghiệm tình dục, hay ngôn ngữ trực diện/gợi dục, bị giới hạn tuổi. Ngoại lệ theo ngữ cảnh không bảo đảm một video được đề xuất hoặc kiếm tiền.
