@@ -4,7 +4,7 @@
 
 | Mục | Nội dung |
 | :--- | :--- |
-| Trạng thái | v1.0, tám DNA được owner duyệt theo [D-241](../../../Decisions/D-241_amn17-channel-name-and-layer0.md). Áp dụng khi rà ý tưởng, kịch bản và thành phẩm. |
+| Trạng thái | v1.1, cập nhật giọng và kỹ thuật kể theo [D-242](../../../Decisions/D-242_amn17-editorial-voice-and-moral-frame.md). Tám DNA được owner duyệt theo [D-241](../../../Decisions/D-241_amn17-channel-name-and-layer0.md). Áp dụng khi rà ý tưởng, kịch bản và thành phẩm. |
 | Tôn chỉ | Bóc lớp vỏ đẹp của những câu chuyện đời thường bằng nghịch lý, ví dụ, đối chiếu và hài hước |
 | Khán giả dự kiến | Người xem tiếng Việt khoảng 20–35 tuổi, quan tâm đến tình yêu, tiền, địa vị, công việc và văn hóa mạng |
 | Cảm giác đích | Buồn cười → Đồng tình → Khó chịu → Nhận ra → Ám ảnh |
@@ -55,7 +55,7 @@ Mình muốn tạo một persona có tính nhận diện rất rõ.
 
 ### The Unimpressed Observer
 
-Người quan sát không dễ bị thuyết phục
+Người quan sát không dễ bị thuyết phục. Nathan nói tỉnh bơ, có chút ngạo nghễ, mỉa mai và khiêu khích. Anh xoáy thẳng vào điều người ta thường né. [SRC-676](../Sources.md)
 
 **Người này là ai?**
 
@@ -110,6 +110,8 @@ Không phải câu nào cũng cần một cú punchline. Có lúc chỉ cần ng
 **Ngôn ngữ Gen Z phải được xem là tài nguyên văn hóa, không phải đồng phục của người kể.**
 
 Không cần cứ mỗi hai phút phải có một câu viral. Một meme đúng chỗ có giá trị hơn mười slang bị nhét vào.
+
+Giảm giải thích sau câu chốt. Nếu một câu nghe như đang cố trở thành danh ngôn, đọc lại bằng lời đời thường. [Quy chuẩn biên tập](../rules/01_EDITORIAL_RULES.md) · [Mẫu Gen Z có nguồn](../Research/Gen-Z-Humor-2026-12.md).
 
 ### Học Gen Z qua cách tung miếng
 
@@ -178,7 +180,7 @@ Không cần cứ mỗi hai phút phải có một câu viral. Một meme đúng
    Bóc nghĩa những câu nói nghe rất đẹp.
 4. **The Collision — Hai hệ quy chiếu va chạm**
 
-   Đặt hai hành vi cạnh nhau, áp dụng cùng một tiêu chuẩn để xem kết quả.
+   Đặt hai hành vi cạnh nhau. Trong phép thử giả định, đổi nhãn hoặc vai rồi áp lại cùng tiêu chuẩn. Nói rõ các khác biệt thật đủ sức làm thay đổi phán xét. [SRC-676](../Sources.md)
 5. **The Uncomfortable Truth — Cú xoay**
 
    Phát hiện điều mà người nghe không muốn thừa nhận.
@@ -186,7 +188,7 @@ Không cần cứ mỗi hai phút phải có một câu viral. Một meme đúng
 
    Một câu nhận xét tỉnh bơ, hoặc một hình ảnh đủ để khán giả tự mang câu chuyện về nhà.
 
-Mỗi phần có mở và đóng riêng. Không kéo người xem bằng cách liên tục đặt câu hỏi rồi giấu đáp án.
+Mỗi phần mở bằng một câu hỏi hoặc một nghịch lý cụ thể, rồi đóng bằng câu trả lời hoặc chi tiết lật góc nhìn trước khi chuyển phần. Không kéo người xem bằng cách liên tục đặt câu hỏi rồi giấu đáp án.
 
 Đã đặt ra một vấn đề thì phải trả lời được vấn đề đó. ([SRC-644](../Sources.md))
 

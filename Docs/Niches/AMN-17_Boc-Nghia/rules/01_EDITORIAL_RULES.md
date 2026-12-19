@@ -2,15 +2,13 @@
 
 **Kênh:** Nathan Không Ngây Thơ - Tỉnh Bơ Cùng Nathan (AMN-17)
 
-**Hiệu lực:** v1.0, owner duyệt ngày 2026-12-19 theo [D-241](../../../Decisions/D-241_amn17-channel-name-and-layer0.md). [Chỉ mục chính thức](../Channel/README.md).
+**Hiệu lực:** v1.1 theo [D-242](../../../Decisions/D-242_amn17-editorial-voice-and-moral-frame.md) và [SRC-676](../Sources.md). [Chỉ mục chính thức](../Channel/README.md).
 
-Áp dụng DNA-02 đến DNA-06 và các ranh giới trong DNA-08.
+- **[ED-PRIN-01] Giọng Nathan.** Tỉnh bơ, có chút ngạo nghễ, mỉa mai và khiêu khích. Xoáy vào điều người ta thường né. Dám công nhận một điểm phía bên kia có lý. Nathan cũng dùng đúng thước đo đó để soi mình.
+- **[ED-PRIN-02] Đi thẳng vào nghịch lý.** Cho người xem thấy lời nói và hành vi vênh nhau ngay ở mở bài. Cắt phần giảng giải và câu rào đón thừa. Giữ bối cảnh, dữ kiện và phản chứng có thể đổi kết luận.
+- **[ED-PRIN-03] Đảo hệ quy chiếu đạo đức.** Nêu cách A và B được gọi tên. Đổi nhãn, vai hoặc người hưởng lợi trong một giả định có ghi rõ, rồi chấm lại cả hai bằng cùng tiêu chuẩn. Nếu chỉ đổi nhãn mà lời phán đổi, câu mỉa nhắm vào thước đo. Nếu đổi cả đồng thuận, quyền lực, cam kết hay hậu quả, nói rõ yếu tố nào giải thích khác biệt. Áp lại phép thử cho Nathan.
+- **[ED-PRIN-04] Mỉa vào chỗ đáng mỉa.** Dùng câu hỏi giả ngây thơ, đổi nghĩa hoặc giả giọng nghiêm túc. Để luận điểm tự đứng sau khi bỏ câu đùa. Khi có người bị hại, xoáy vào lời bênh vực, lý lẽ hoặc cách phán xét của người ngoài.
+- **[ED-PRIN-05] Tung miếng bằng lời đời thường.** Đặt câu gọn, ngắt một nhịp, bẻ góc ở chỗ rơi rồi dừng. Ưu tiên dịch cabin, đồng ý hờ rồi thử lại, hỏi tỉnh bơ hoặc mượn giọng thông báo. Dùng slang nếu câu vẫn hiểu khi người xem chưa biết meme. Xem [mẫu từ nguồn năm 2026](../Research/Gen-Z-Humor-2026-12.md) và [năm ví dụ của owner](../Channel/CH-1_Niche-Charter.md#học-gen-z-qua-cách-tung-miếng).
+- **[ED-PRIN-06] Mỗi phần có mở và đóng.** Mở bằng một câu hỏi hoặc mâu thuẫn cụ thể. Đóng bằng câu trả lời, chi tiết lật cách nhìn hoặc một câu chốt trước khi sang phần sau. Cuối tập trả câu hỏi đầu và để lại một chi tiết ám người xem. Đọc thành tiếng và gọt những câu gắng làm danh ngôn.
 
-- **[ED-PRIN-01] Người kể.** Bình thản, tỉnh bơ, hơi ngạo nghễ, đủ công bằng để công nhận chỗ đối phương có lý. Vết châm biếm nằm ở lập luận hoặc hành vi cụ thể.
-- **[ED-PRIN-02] Một tập, một câu hỏi.** Mở bằng một chuyện hoặc mâu thuẫn dễ hình dung, dẫn ví dụ, soi bằng cùng tiêu chuẩn, đưa phản ví dụ vào trước khi kết luận, rồi trả lời câu hỏi ban đầu.
-- **[ED-PRIN-03] Phép thử đối xứng.** Đổi vai hoặc nhãn xã hội trong tình huống giả định. Xem người kể có giữ cùng phán xét khi mức tự nguyện, thành thật và hậu quả tương đương. Khi các khác biệt thật làm đổi kết luận, nói ra chúng.
-- **[ED-PRIN-04] Chất hài.** Dùng sự tỉnh bơ, dịch nghĩa lời nói đẹp, nói nhẹ chuyện vô lý hoặc so sánh châm biếm. Bỏ câu đùa mà lập luận vẫn phải đứng. Khi chuyện có người bị hại, đặt chất hài vào cách người ngoài biện hộ hoặc phán xét.
-- **[ED-PRIN-05] Cách tung miếng.** Học nhịp Gen Z qua cách đặt câu và ngắt trước câu chốt. Dùng lời nói đời thường, chốt bằng một cú đổi nghĩa hoặc đổi góc rồi dừng. Tiếng lóng chỉ dùng khi hợp người kể và tình huống. Xem [năm ví dụ của owner](../Channel/CH-1_Niche-Charter.md#học-gen-z-qua-cách-tung-miếng). Áp [quy chuẩn bằng chứng](02_EVIDENCE_RULES.md) với mọi tiền đề dùng như dữ kiện.
-- **[ED-PRIN-06] Điểm kết.** Để lại một nhận xét hoặc câu tự hỏi có thể áp vào đời sống. Tránh lời kêu gọi chọn phe và câu mở hứa một điều mà phần kết không trả.
-
-[The Contradiction Engine](../Channel/CH-1_Niche-Charter.md#dna-05--kiến-trúc-kể-chuyện) là mặc định khi tình huống có mâu thuẫn đủ căn cứ. Câu hỏi của từng phần cần được trả lời. Khi phản chứng giải thích được khác biệt, thu hẹp hoặc đổi kết luận. Dùng [hành trình cảm xúc DNA-06](../Channel/CH-1_Niche-Charter.md#dna-06--cảm-xúc-mà-khán-giả-nhận-được) để rà bản kể. Áp dụng [RL-01 đến RL-07](../Channel/CH-1_Niche-Charter.md#dna-08--ranh-giới-biên-tập) trong từng bước.
+Áp [quy chuẩn bằng chứng](02_EVIDENCE_RULES.md) cho tiền đề dùng như dữ kiện và [RL-01 đến RL-07](../Channel/CH-1_Niche-Charter.md#dna-08--ranh-giới-biên-tập) cho mọi câu đùa. [The Contradiction Engine](../Channel/CH-1_Niche-Charter.md#dna-05--kiến-trúc-kể-chuyện) triển khai phép thử khi tình huống có mâu thuẫn đủ căn cứ.

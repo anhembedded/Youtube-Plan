@@ -5,7 +5,7 @@
 ## At a glance
 
 - **Video:** BN-01 · *Hai Tiêu Chuẩn* · tập 1 xem độc lập (`short/vi`) của **Nathan Không Ngây Thơ - Tỉnh Bơ Cùng Nathan**.
-- **Phiên bản:** v0.2, 2026-12-19, đã rà theo quy chuẩn kênh [D-241](../../../../Decisions/D-241_amn17-channel-name-and-layer0.md). [D-239](../../../../Decisions/D-239_amn17-gate2-bn01-narrow.md) duyệt góc tập ở Gate 2. Brief gốc lập theo [TASK-031](../../../../../Tasks/backlog/TASK-031_amn17-bn01-policy-and-brief.md).
+- **Phiên bản:** v0.3, 2026-12-19, đã rà theo quy chuẩn v1.1 [D-242](../../../../Decisions/D-242_amn17-editorial-voice-and-moral-frame.md). [D-239](../../../../Decisions/D-239_amn17-gate2-bn01-narrow.md) duyệt góc tập ở Gate 2. Brief gốc lập theo [TASK-031](../../../../../Tasks/backlog/TASK-031_amn17-bn01-policy-and-brief.md).
 - **Câu hỏi trung tâm:** Vì sao người ta có thể phán xét lợi ích kinh tế rất khác khi nói về bán dịch vụ tình dục và một cuộc hôn nhân có động cơ tài chính?
 - **Insight:** Cách người ta gọi khoản lợi ích là mưu sinh, vun vén hay vụ lợi có thể định hướng lời phán xét. Muốn biết có tiêu chuẩn kép hay không, thử áp cùng câu hỏi về sự tự nguyện, sự thành thật và hậu quả lên cả hai tình huống.
 - **Định dạng:** `SHORT-ONLY`, podcast minh họa dọc 9:16, thoại tiếng Việt dẫn mạch và hình thay theo ý kể. Ước tính biên tập 75–105 giây, chốt sau khi cấu trúc và lời đã rõ. Cùng một bản xuất sạch cho YouTube Shorts và Facebook Reels khi được duyệt đăng (D-012, D-046).
@@ -14,7 +14,7 @@
 ## 0. Quy chuẩn kênh áp dụng
 
 - [00 · Phạm vi và lằn ranh](../../rules/00_PROJECT_CONSTITUTION.md). [SCOPE-MAIN] Soi cách gắn nhãn lợi ích tiền bạc. [SCOPE-PRE] Nêu vừa đủ hai bối cảnh và chủ thể phán xét. [SCOPE-OUT] Loại kết luận về cả giới, cả ngành hoặc động cơ người thật thiếu căn cứ. Áp [RED-01] đến [RED-04].
-- [01 · Biên tập](../../rules/01_EDITORIAL_RULES.md). [ED-PRIN-01–06] dùng giọng tỉnh bơ, phép thử đối xứng và đoạn kết tự soi. Nathan dùng cùng tiêu chuẩn cho mình.
+- [01 · Biên tập](../../rules/01_EDITORIAL_RULES.md). [ED-PRIN-01–06] dùng giọng tỉnh bơ, khiêu khích, đi thẳng vào nghịch lý và đóng từng phần. Đảo nhãn rồi chấm lại bằng cùng tiêu chuẩn. Nathan dùng cùng tiêu chuẩn cho mình.
 - [02 · Bằng chứng](../../rules/02_EVIDENCE_RULES.md). Khóa mệnh đề theo F/I/H/U, giữ phản ví dụ có sức thay đổi kết luận.
 - [03 · Hình và âm thanh](../../rules/03_STYLE_GUIDE.md). Hình nguyên bản và phụ đề đi theo lời, ghi rõ hình minh họa.
 
@@ -24,7 +24,7 @@
 - **Bề mặt chính:** Shorts/Reels Feed. **Bề mặt phụ:** Search, theo dõi nếu có dữ liệu. Dự báo mức quan tâm và cách bấm/xem là `EDITORIAL HYPOTHESIS / UNMEASURED` (A56).
 - **Điểm dừng lướt:** Hai người nói tiền quan trọng. Vì sao lời phán xét lại đổi khi bối cảnh thay đổi?
 - **Điều nhận được:** Hiểu đâu là khác biệt có thật về đồng thuận, quyền lực, nghĩa vụ và cam kết. Có một phép thử để nhận ra lúc mình đang chấm nhãn xã hội thay vì xem hành vi gây hại hay không.
-- **Giới hạn ngôn ngữ:** Giọng tỉnh bơ, dùng tiếng Việt đời thường và thuật ngữ trung tính. Mượn nhịp deadpan ở cách đổi cách gọi khi câu chuyện cho phép. Chỗ gây cười là cách người ta biện hộ hoặc phán xét. Giữ phần nhân chứng kể về kỳ thị và bạo lực ở giọng bình tĩnh, không chèn miếng hài.
+- **Giới hạn ngôn ngữ:** Nathan đi thẳng, ngạo nghễ vừa đủ và mỉa cách người ngoài đổi cách gọi. Nhịp tung miếng ưu tiên đồng ý hờ rồi hỏi ngược hoặc hỏi ngây thơ về chiếc nhẫn. [Câu mẫu tham khảo](../../Research/Gen-Z-Humor-2026-12.md#cách-tung-miếng-trên-mạng-việt--2026-12). Chỗ gây cười là cách người ta biện hộ hoặc phán xét. Giữ phần nhân chứng kể về kỳ thị và bạo lực ở giọng bình tĩnh, không chèn miếng hài.
 - **Cơ chế dẫn chuyện:** `Comparative Discovery` vận dụng DNA-05. Mở từ cách hai lời kể nhận phản ứng khác nhau → làm rõ ai nói và trong bối cảnh nào → soi các cách gọi lợi ích bằng cùng câu hỏi về tự nguyện, thành thật và hậu quả → dùng người cha phản đối và phản ví dụ Tân Lộc để thu hẹp kết luận → kết bằng một điểm Nathan và người xem có thể tự soi. Cảm giác dự kiến theo DNA-06 đi từ thấy quen đến nhận ra mình cũng có thể phán xét theo nhãn. Điểm xuất phát khán giả là `NO PRIOR MODEL`; không quy rằng người xem vốn chấp nhận hay kỳ thị bên nào.
 
 ## 2. Bằng chứng sơ bộ và hình ảnh
@@ -79,7 +79,7 @@ Cả hai là `PACKAGING-CANDIDATE`. Giả thuyết cho Shorts/Reels Feed, hiệu
 - **PB-2:** Đưa phản ví dụ vào lập luận và giải thích khác biệt về đồng thuận, cam kết, quyền lực trước khi đề xuất cách nhìn mới. Kiểm trên trình tự phần kể. DS-6, A56, AX-2, AX-3, R-56.
 - **PB-3:** Hình, chữ, giọng và cách kể nguyên bản. Dùng nguồn để chứng minh, diễn giải bằng lời của kênh, không sử dụng clip gốc, ảnh người thật, lời mỉa nguyên văn hoặc minh họa có khả năng nhận diện. Rà sổ nguồn và quyền từng tài sản. C1, C5, A54, R-17, R-54.
 - **PB-4:** Lời, hình, tiêu đề, caption, thumbnail và metadata đều thể hiện bối cảnh phân tích. Không đưa giá, đầu mối liên hệ, lời mời giao dịch, hình hoặc ngôn ngữ tình dục hóa, và không kích động nhắm giới hay người thật. Kiểm [bảng rà Reels](Reels-Policy-Review.md) trên bản dựng 1× và gói đăng. C5, A55, R-55, DS-3.
-- **PB-5:** Câu mở nhận được trong khoảng 3 giây, phần giữa giữ đúng phép so sánh, đoạn kết trả câu hỏi và gợi một câu tự soi. Kiểm nghe với người chưa biết chuyện: họ có thể kể lại luận điểm và phản ví dụ bằng lời của mình. AX-1, AX-2, AX-4, O4, AC5, KPI-1, KPI-2.
+- **PB-5:** Câu mở nhận được trong khoảng 3 giây, phần giữa giữ đúng phép so sánh, đoạn kết trả câu hỏi và để lại một chi tiết tự soi. Kiểm mỗi phần trả điều đã mở. Cắt lời giải thích lặp lại sau câu mỉa. Kiểm nghe với người chưa biết chuyện: họ có thể kể lại luận điểm và phản ví dụ bằng lời của mình. AX-1, AX-2, AX-4, O4, AC5, KPI-1, KPI-2.
 - **PB-6:** Đọc cả hình và giọng AI từng nền tảng trước khi đăng. Chú thích giọng AI vào gói. Dùng công cụ khai báo khi điều kiện nền tảng áp dụng, ghi căn cứ và kết quả. Dùng cùng bản xuất sạch nền tảng, giữ khai báo ở từng gói. C5, A8, A55, R-55, KPI-6. Với hình AI, đối chiếu nhãn “Minh họa AI”, nguồn và ngữ cảnh của từng cảnh cần nhãn.
 - **PB-7:** Ghi giờ theo khâu, vòng sửa và chi phí thật khi có suất. Ghi bề mặt phân phối riêng và chỉ số khả dụng mỗi nền tảng. Nếu Reels thiếu trường hoặc hạn chế, đánh dấu `PENDING` cho phép so chéo liên quan. C2, C3, A58, R-42, R-58, KPI-7, KPI-6.
 - **PB-8:** Dùng Reels để quan sát phân phối và phản hồi. Xét doanh thu theo tình trạng kênh YouTube và dữ liệu thật. Đọc bình luận theo mức hiểu luận điểm, nhầm lẫn hoặc công kích. R-56, R-57, A57, AC1, AC6, KPI-3, KPI-4, KPI-8.
@@ -93,7 +93,11 @@ Mỗi PB có phương pháp kiểm. Hiện tại mới đánh giá định hư�
 - **AX-3:** Biết điều gì do nhân vật kể, điều gì là suy luận và đâu là giới hạn của nguồn. Kiểm bản lời, chú thích và những bình luận sửa dữ kiện (PB-1, PB-3).
 - **AX-4:** Đoạn cuối đưa người xem về một câu tự hỏi: nếu đổi nhãn mà giữ nguyên mức thành thật và hậu quả, mình có còn phán xét như cũ không? Kiểm KPI-3, KPI-4 và phản hồi có lý lẽ (PB-5, PB-8).
 
-**Nhịp dự kiến:** 0–3 giây đặt hai phản ứng cạnh nhau. 3–35 giây làm rõ từng lời kể và chủ thể đang phán xét. Khoảng 35–65 giây đưa Tân Lộc vào để thử giả thuyết. Phần cuối đối chiếu đồng thuận, thành thật và hậu quả rồi trả câu hỏi mở. Mốc này dùng để kiểm mật độ nội dung, chờ Tầng 4 xác định nhịp theo bằng chứng.
+**Nhịp dự kiến:** Ba phần, mỗi phần có mở và đóng. Các mốc là ước tính trên brief.
+
+1. **Đặt hai lời phán cạnh nhau.** Mở ngay bằng nghịch lý nhìn thấy từ hai lời kể (0–3 giây). Đóng phần bằng cách xác định ai phản ứng trong từng trường hợp và lời kể cho ta biết tới đâu.
+2. **Đổi nhãn rồi chấm lại.** Mở bằng một phép thử giả định giữ nguyên hành vi, mức tự nguyện, sự thành thật và hậu quả, chỉ đổi nhãn xã hội. Đóng phần bằng chỗ thước đo có thể dịch chuyển, rồi nêu rõ đó là phép thử cách phán xét của người xem.
+3. **Đưa phản ví dụ và trả câu hỏi mở.** Mở từ lời người cha phản đối và phản ứng trái chiều ở Tân Lộc. Đóng bằng việc chỉ ra khác biệt nào có thể do nhãn, khác biệt nào cần xét qua cam kết, đồng thuận hoặc quyền lực. Kết ngắn ở một điều Nathan cũng phải tự trả lời khi dùng phép thử.
 
 ## 6. Bàn giao nghiên cứu, rủi ro và mục tiêu
 

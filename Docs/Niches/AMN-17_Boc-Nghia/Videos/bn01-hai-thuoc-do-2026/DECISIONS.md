@@ -10,3 +10,5 @@
 ## Rà brief theo quy chuẩn kênh
 
 - [D-241](../../../../Decisions/D-241_amn17-channel-name-and-layer0.md) ban hành tên kênh và Tầng 0. Brief v0.2 chọn thoại làm trục, hình AI minh họa theo từng ý, phản ví dụ vào trước kết và thẻ chữ hỗ trợ nguồn. Hai ứng viên đóng gói vẫn mở. QG-1 giữ CONDITIONAL PASS.
+
+- [D-242](../../../../Decisions/D-242_amn17-editorial-voice-and-moral-frame.md) cập nhật brief v0.3 theo giọng trực diện và phép thử đảo nhãn. Ba phần đều có mở và đóng. Giữ phản chứng và trạng thái QG-1 CONDITIONAL PASS.

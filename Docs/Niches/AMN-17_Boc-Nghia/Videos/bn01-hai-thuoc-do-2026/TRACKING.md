@@ -4,7 +4,7 @@
 ## Trạng thái
 
 - **Gate 2 của ngách:** Owner duyệt BN-01 theo góc hẹp ngày 2026-12-19. [D-239](../../../../Decisions/D-239_amn17-gate2-bn01-narrow.md).
-- **Suất De-risk:** Chờ suất trong danh mục. Đã rà brief v0.2 theo D-241. Phạm vi hiện tại dừng ở tài liệu.
+- **Suất De-risk:** Chờ suất trong danh mục. Đã rà brief v0.3 theo D-242. Phạm vi hiện tại dừng ở tài liệu.
 - **Biến thể:** `short/vi`, chuẩn bị nhằm dùng cho YouTube Shorts và Facebook Reels.
 
 ## Cổng chất lượng video
@@ -25,4 +25,4 @@
 
 ## Mốc tiếp theo
 
-Tạm dừng ở brief v0.2. D-239 và D-241 lưu riêng phạm vi đã duyệt của tập và của kênh.
+Tạm dừng ở brief v0.3. D-239 và D-241 lưu riêng phạm vi đã duyệt của tập và của kênh.
