@@ -11,6 +11,6 @@ Các ví dụ được ghi nhận trong nguồn Việt Nam năm 2026. Ba bài t�
 | **Hỏi ngây thơ, mặt nghiêm** | Đặt một câu hỏi sát nghĩa đến mức cái tên quen thuộc trở nên kỳ quặc. SRC-679. | “Chiếc nhẫn đổi được điều gì? Cam kết, hay cả cách mình gọi khoản tiền?” |
 | **Bảng số đo chế** | Dùng bảng thông số nghiêm chỉnh để đo một chuyện đời thường vô lý. SRC-679. | Thẻ chữ gợi ý cho tập công sở: “Số buổi họp để thống nhất việc giảm họp: đang cập nhật.” |
 
-**Áp dụng vào BN-01.** Ưu tiên nhịp đồng ý hờ rồi thử bỏ tiền ra khỏi tiêu chuẩn, hoặc câu hỏi về chiếc nhẫn. Cả hai là ví dụ cho tình huống giả định. Dịch cabin có thể dùng khi đổi nhãn để thử cách chấm. Mẫu Facebook của RMIT ghi nhận tiếng lóng, nói lái, phóng đại và cú quay xe, đồng thời cho thấy bình luận có thể hưởng ứng hoặc phản bác định kiến mà meme mang theo. Vì vậy dùng cú đổi nhãn để soi người chấm và cách chấm. [SRC-680](../Sources.md)
+**Ví dụ tham khảo cho BN-01.** Có thể thử nhịp đồng ý hờ rồi bỏ tiền ra khỏi tiêu chuẩn, hoặc một câu hỏi về chiếc nhẫn. Cả hai là ví dụ cho tình huống giả định. Dịch cabin có thể dùng khi đổi nhãn để thử cách chấm. Mẫu Facebook của RMIT ghi nhận tiếng lóng, nói lái, phóng đại và cú quay xe, đồng thời cho thấy bình luận có thể hưởng ứng hoặc phản bác định kiến mà meme mang theo. Vì vậy dùng cú đổi nhãn để soi người chấm và cách chấm. [SRC-680](../Sources.md)
 
-Các câu trên là mẫu biên tập để đọc thử. [Quy chuẩn biên tập](../rules/01_EDITORIAL_RULES.md) quy định cách đưa vào tập.
+Các câu trên là chất liệu tùy chọn. Có thể đổi, viết miếng mới hoặc bỏ hết theo chủ đề và nhịp kể. [Quy chuẩn biên tập](../rules/01_EDITORIAL_RULES.md) quy định cách đưa vào tập.

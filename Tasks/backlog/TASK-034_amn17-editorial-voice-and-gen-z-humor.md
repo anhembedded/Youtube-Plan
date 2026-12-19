@@ -68,3 +68,7 @@ Owner chốt mức châm biếm và khiêu khích cần có, yêu cầu đi th�
 | 2 | `python .github/scripts/check_docs.py` và đọc brief §4/§5b/§7 | Có nguồn, phản chứng và cổng thống nhất | brief v0.3, Tracking | Pass |
 
 - **Independent review:** Rà biên tập cấp tài liệu. Trạng thái kiểm độc lập của tập ghi ở Tracking.
+
+## Notes
+
+Theo SRC-681, rule v1.2 và brief v0.4 ghi rõ mẫu câu, meme và thủ pháp là tham khảo. Mỗi tập được chọn cách kể và viết miếng mới theo chủ đề.

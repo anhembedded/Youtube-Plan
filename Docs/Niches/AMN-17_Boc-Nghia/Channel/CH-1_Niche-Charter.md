@@ -4,7 +4,7 @@
 
 | Mục | Nội dung |
 | :--- | :--- |
-| Trạng thái | v1.1, cập nhật giọng và kỹ thuật kể theo [D-242](../../../Decisions/D-242_amn17-editorial-voice-and-moral-frame.md). Tám DNA được owner duyệt theo [D-241](../../../Decisions/D-241_amn17-channel-name-and-layer0.md). Áp dụng khi rà ý tưởng, kịch bản và thành phẩm. |
+| Trạng thái | v1.2, cập nhật giọng và kỹ thuật kể theo [D-242](../../../Decisions/D-242_amn17-editorial-voice-and-moral-frame.md). Tám DNA được owner duyệt theo [D-241](../../../Decisions/D-241_amn17-channel-name-and-layer0.md). Áp dụng khi rà ý tưởng, kịch bản và thành phẩm. |
 | Tôn chỉ | Bóc lớp vỏ đẹp của những câu chuyện đời thường bằng nghịch lý, ví dụ, đối chiếu và hài hước |
 | Khán giả dự kiến | Người xem tiếng Việt khoảng 20–35 tuổi, quan tâm đến tình yêu, tiền, địa vị, công việc và văn hóa mạng |
 | Cảm giác đích | Buồn cười → Đồng tình → Khó chịu → Nhận ra → Ám ảnh |
@@ -107,7 +107,7 @@ Ví dụ về dịch nghĩa
 
 Không phải câu nào cũng cần một cú punchline. Có lúc chỉ cần ngừng một nhịp, cho khán giả tự hiểu.
 
-**Ngôn ngữ Gen Z phải được xem là tài nguyên văn hóa, không phải đồng phục của người kể.**
+**Các cách nói Gen Z, meme và câu mẫu dưới đây là chất liệu tham khảo.** Từng tập có thể viết miếng riêng theo chủ đề hoặc kể bằng lời đời thường xuyên suốt. [SRC-681](../Sources.md)
 
 Không cần cứ mỗi hai phút phải có một câu viral. Một meme đúng chỗ có giá trị hơn mười slang bị nhét vào.
 
@@ -166,6 +166,8 @@ Giảm giải thích sau câu chốt. Nếu một câu nghe như đang cố tr�
 ## DNA-05 — Kiến trúc kể chuyện
 
 ### The Contradiction Engine
+
+Cấu trúc sau là một phương án tham khảo. Số phần và thứ tự kể tùy theo chủ đề và bằng chứng. [SRC-681](../Sources.md)
 
 1. **Cold Open — Đập vào nghịch lý**
 

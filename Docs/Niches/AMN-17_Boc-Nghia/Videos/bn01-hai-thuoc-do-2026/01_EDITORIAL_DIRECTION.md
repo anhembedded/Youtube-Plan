@@ -5,7 +5,7 @@
 ## At a glance
 
 - **Video:** BN-01 · *Hai Tiêu Chuẩn* · tập 1 xem độc lập (`short/vi`) của **Nathan Không Ngây Thơ - Tỉnh Bơ Cùng Nathan**.
-- **Phiên bản:** v0.3, 2026-12-19, đã rà theo quy chuẩn v1.1 [D-242](../../../../Decisions/D-242_amn17-editorial-voice-and-moral-frame.md). [D-239](../../../../Decisions/D-239_amn17-gate2-bn01-narrow.md) duyệt góc tập ở Gate 2. Brief gốc lập theo [TASK-031](../../../../../Tasks/backlog/TASK-031_amn17-bn01-policy-and-brief.md).
+- **Phiên bản:** v0.4, 2026-12-19, đã rà theo quy chuẩn v1.2 [D-242](../../../../Decisions/D-242_amn17-editorial-voice-and-moral-frame.md). [D-239](../../../../Decisions/D-239_amn17-gate2-bn01-narrow.md) duyệt góc tập ở Gate 2. Brief gốc lập theo [TASK-031](../../../../../Tasks/backlog/TASK-031_amn17-bn01-policy-and-brief.md).
 - **Câu hỏi trung tâm:** Vì sao người ta có thể phán xét lợi ích kinh tế rất khác khi nói về bán dịch vụ tình dục và một cuộc hôn nhân có động cơ tài chính?
 - **Insight:** Cách người ta gọi khoản lợi ích là mưu sinh, vun vén hay vụ lợi có thể định hướng lời phán xét. Muốn biết có tiêu chuẩn kép hay không, thử áp cùng câu hỏi về sự tự nguyện, sự thành thật và hậu quả lên cả hai tình huống.
 - **Định dạng:** `SHORT-ONLY`, podcast minh họa dọc 9:16, thoại tiếng Việt dẫn mạch và hình thay theo ý kể. Ước tính biên tập 75–105 giây, chốt sau khi cấu trúc và lời đã rõ. Cùng một bản xuất sạch cho YouTube Shorts và Facebook Reels khi được duyệt đăng (D-012, D-046).
@@ -24,7 +24,7 @@
 - **Bề mặt chính:** Shorts/Reels Feed. **Bề mặt phụ:** Search, theo dõi nếu có dữ liệu. Dự báo mức quan tâm và cách bấm/xem là `EDITORIAL HYPOTHESIS / UNMEASURED` (A56).
 - **Điểm dừng lướt:** Hai người nói tiền quan trọng. Vì sao lời phán xét lại đổi khi bối cảnh thay đổi?
 - **Điều nhận được:** Hiểu đâu là khác biệt có thật về đồng thuận, quyền lực, nghĩa vụ và cam kết. Có một phép thử để nhận ra lúc mình đang chấm nhãn xã hội thay vì xem hành vi gây hại hay không.
-- **Giới hạn ngôn ngữ:** Nathan đi thẳng, ngạo nghễ vừa đủ và mỉa cách người ngoài đổi cách gọi. Nhịp tung miếng ưu tiên đồng ý hờ rồi hỏi ngược hoặc hỏi ngây thơ về chiếc nhẫn. [Câu mẫu tham khảo](../../Research/Gen-Z-Humor-2026-12.md#cách-tung-miếng-trên-mạng-việt--2026-12). Chỗ gây cười là cách người ta biện hộ hoặc phán xét. Giữ phần nhân chứng kể về kỳ thị và bạo lực ở giọng bình tĩnh, không chèn miếng hài.
+- **Giới hạn ngôn ngữ:** Nathan đi thẳng, ngạo nghễ vừa đủ và mỉa cách người ngoài đổi cách gọi. Đồng ý hờ và câu hỏi về chiếc nhẫn là hai ví dụ tham khảo. Chọn, viết mới hoặc bỏ câu đùa theo lời kể và phản chứng của tập. [Câu mẫu tham khảo](../../Research/Gen-Z-Humor-2026-12.md#cách-tung-miếng-trên-mạng-việt--2026-12). Chỗ gây cười là cách người ta biện hộ hoặc phán xét. Giữ phần nhân chứng kể về kỳ thị và bạo lực ở giọng bình tĩnh, không chèn miếng hài.
 - **Cơ chế dẫn chuyện:** `Comparative Discovery` vận dụng DNA-05. Mở từ cách hai lời kể nhận phản ứng khác nhau → làm rõ ai nói và trong bối cảnh nào → soi các cách gọi lợi ích bằng cùng câu hỏi về tự nguyện, thành thật và hậu quả → dùng người cha phản đối và phản ví dụ Tân Lộc để thu hẹp kết luận → kết bằng một điểm Nathan và người xem có thể tự soi. Cảm giác dự kiến theo DNA-06 đi từ thấy quen đến nhận ra mình cũng có thể phán xét theo nhãn. Điểm xuất phát khán giả là `NO PRIOR MODEL`; không quy rằng người xem vốn chấp nhận hay kỳ thị bên nào.
 
 ## 2. Bằng chứng sơ bộ và hình ảnh
@@ -93,7 +93,7 @@ Mỗi PB có phương pháp kiểm. Hiện tại mới đánh giá định hư�
 - **AX-3:** Biết điều gì do nhân vật kể, điều gì là suy luận và đâu là giới hạn của nguồn. Kiểm bản lời, chú thích và những bình luận sửa dữ kiện (PB-1, PB-3).
 - **AX-4:** Đoạn cuối đưa người xem về một câu tự hỏi: nếu đổi nhãn mà giữ nguyên mức thành thật và hậu quả, mình có còn phán xét như cũ không? Kiểm KPI-3, KPI-4 và phản hồi có lý lẽ (PB-5, PB-8).
 
-**Nhịp dự kiến:** Ba phần, mỗi phần có mở và đóng. Các mốc là ước tính trên brief.
+**Nhịp dự kiến:** Ba phần dưới đây là phương án biên tập ở cấp brief. Có thể đổi số phần hoặc thứ tự theo cách kể, với mỗi phần có mở và đóng và phản chứng xuất hiện trước kết luận.
 
 1. **Đặt hai lời phán cạnh nhau.** Mở ngay bằng nghịch lý nhìn thấy từ hai lời kể (0–3 giây). Đóng phần bằng cách xác định ai phản ứng trong từng trường hợp và lời kể cho ta biết tới đâu.
 2. **Đổi nhãn rồi chấm lại.** Mở bằng một phép thử giả định giữ nguyên hành vi, mức tự nguyện, sự thành thật và hậu quả, chỉ đổi nhãn xã hội. Đóng phần bằng chỗ thước đo có thể dịch chuyển, rồi nêu rõ đó là phép thử cách phán xét của người xem.
@@ -141,4 +141,4 @@ Mỗi PB có phương pháp kiểm. Hiện tại mới đánh giá định hư�
 - **Chưa giải quyết:** Quyền từng tài sản và khả năng giữ ngữ cảnh của phương án hình trên điện thoại. **Tầng chịu trách nhiệm:** Tầng 2.
 - **Bằng chứng cần thu:** Danh mục hình tự làm, tài sản dự kiến, đối chiếu chính sách cho cách thể hiện. **Đạt khi:** Thoại và hình đổi cảnh kể đủ hai tình huống cùng phản chứng, nhãn minh họa rõ, quyền rõ và phụ đề đọc được trên điện thoại. **Nếu không đạt:** Thay vật liệu hoặc quay lại QG-1. Trạng thái phân phối và kiếm tiền trên thành phẩm kiểm riêng trước quyết định đăng.
 
-**Tình trạng tiếp theo:** Hai điều kiện Tầng 2 nêu trên còn mở. Sổ nguồn và mẫu thử trước đây vẫn ở trạng thái làm việc. Lượt này dừng ở cập nhật brief theo D-241. Chưa có kiểm độc lập theo D-041.
+**Tình trạng tiếp theo:** Hai điều kiện Tầng 2 nêu trên còn mở. Sổ nguồn và mẫu thử trước đây vẫn ở trạng thái làm việc. Công việc dừng ở cấp brief theo D-241. Chưa có kiểm độc lập theo D-041.
