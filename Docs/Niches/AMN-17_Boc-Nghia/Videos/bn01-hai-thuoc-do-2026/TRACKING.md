@@ -1,28 +1,11 @@
-# Theo dõi BN-01 — Hai thước đo cho chuyện tiền bạc
+# Theo dõi BN-01
 <!-- LAYOUT: SECTIONS -->
 
-## Trạng thái
+- **Kịch bản hiện hành:** [Bản owner nguyên văn ở Tầng 5](long/vi/05_SCRIPT.md), sáu phần, thời lượng đề xuất 6–8 phút. [SRC-685](../../Sources.md).
+- **Hướng tập:** Think Deep – Social Commentary. Nhịp thoại trực diện, ngạo nghễ, mỉa lạnh. Hình minh họa đi theo lời. [Quy trình AMN-17](../../Workflow/Social-Commentary.md).
+- **Tình trạng:** Bản 05 đã đối chiếu từng byte với file owner gửi. Bản viết lại, hồ sơ giọng của bản viết lại và clip thử 44 giây đã rút khỏi đường làm tập.
+- **Bước kế tiếp:** Dùng nguyên văn bản 05 cho bàn đọc và các bước hình, thoại tiếp theo khi làm tập. Tập chưa có bản thu mới.
 
-- **Gate 2 của ngách:** Owner duyệt BN-01 theo góc hẹp ngày 2026-12-19. [D-239](../../../../Decisions/D-239_amn17-gate2-bn01-narrow.md).
-- **Suất De-risk:** Chờ suất trong danh mục. Đã rà brief v0.4 theo D-242. Phạm vi hiện tại dừng ở tài liệu.
-- **Biến thể:** `short/vi`, chuẩn bị nhằm dùng cho YouTube Shorts và Facebook Reels.
+## Hồ sơ trước đó
 
-## Cổng chất lượng video
-
-### QG-0
-
-- **Trạng thái:** Chủ đề được chọn theo D-239.
-
-### QG-1
-
-- **Trạng thái:** 🟡 CONDITIONAL PASS.
-- **Bằng chứng:** [Brief §7](01_EDITORIAL_DIRECTION.md#7-qg-1-và-điều-kiện-bàn-giao), [rà chính sách Reels](Reels-Policy-Review.md).
-- **Hai điều kiện:** Sổ nguồn Tầng 2 cần xác nhận các mệnh đề chính và phản chứng. Phương án podcast minh họa cần xác nhận quyền, nhãn và ngữ cảnh trên điện thoại.
-
-### QG-2
-
-- **Trạng thái:** Đã có sổ nguồn làm việc cục bộ. Chờ xác nhận phạm vi và kiểm độc lập theo D-041.
-
-## Mốc tiếp theo
-
-Tạm dừng ở brief v0.4. D-239 và D-241 lưu riêng phạm vi đã duyệt của tập và của kênh.
+[D-239](../../../../Decisions/D-239_amn17-gate2-bn01-narrow.md) và [brief short v0.4 lưu trữ](Archived-Short-Brief.md) lưu phương án short ở Gate 2. [Discover BN-01](../../Research/BN-01_Discover.md) và [đăng ký nguồn](../../Sources.md) giữ để tra cứu.

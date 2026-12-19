@@ -8,7 +8,7 @@
 | Gate 2 | **PASS cho BN-01 theo góc hẹp Hai Tiêu Chuẩn** ([D-239](../../../Decisions/D-239_amn17-gate2-bn01-narrow.md)). Brief hoàn tất; thực thi De-risk chờ suất |
 | Bằng chứng mạnh nhất | BN-01 thể hiện trực tiếp lời hứa về tiêu chuẩn kép trong bản ý tưởng của owner (SRC-644). Ví dụ về hẹn hò và công sở trong SRC-645, SRC-646 cho thấy chủ đề kế bên đã có người xem |
 | Điểm yếu | Nguồn BN-01 ghi phản ứng khác nhau và phản ví dụ, chưa so được cùng người dưới hai tình huống tương đương. Mẫu này không đo cầu riêng, số giờ, kho 50 đề tài, RPM hoặc mật độ Reels |
-| Chờ | Suất De-risk và hai điều kiện Tầng 2 tại [brief](../Videos/bn01-hai-thuoc-do-2026/01_EDITORIAL_DIRECTION.md#7-qg-1-và-điều-kiện-bàn-giao). Hồ sơ đã tự rà, kiểm độc lập tạm dừng theo D-041 |
+| Chờ | Suất De-risk và hai điều kiện Tầng 2 tại [brief](../Videos/bn01-hai-thuoc-do-2026/Archived-Short-Brief.md#7-qg-1-và-điều-kiện-bàn-giao). Hồ sơ đã tự rà, kiểm độc lập tạm dừng theo D-041 |
 
 ## 1. Context
 

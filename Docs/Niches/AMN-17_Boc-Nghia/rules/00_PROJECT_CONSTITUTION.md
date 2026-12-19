@@ -21,7 +21,7 @@
 | `TARGET_AUDIENCE` | [TARGET_AUDIENCE] Người trưởng thành xem tiếng Việt. Tệp 20–35 tuổi là giả thuyết SRC-644. |
 | `SCOPE_BOUNDARIES` | [SCOPE-MAIN] Châm biếm ngụy biện, tự huyễn hoặc, đạo đức giả và tiêu chuẩn kép trong đời sống. [SCOPE-PRE] Bổ sung bối cảnh đủ để người mới hiểu. [SCOPE-OUT] Quy chụp nhóm, suy đoán động cơ cá nhân và kỳ thị. |
 | `DUAL_AXIS_DEFINITION` | Cách xã hội gọi tên và đánh giá một hành vi ↔ tình huống, người nói và hành vi cụ thể. |
-| `NICHE_HANDOFF_OVERRIDES` | Theo hồ sơ chuẩn. Đối chiếu từng mệnh đề và ghi rõ vai trò của hình minh họa theo quy chuẩn 02 và 03. |
+| `NICHE_HANDOFF_OVERRIDES` | Theo [quy trình bình luận xã hội AMN-17](../Workflow/Social-Commentary.md). Bản lời owner chọn là đầu vào cho tiếng và hình. Kiểm dữ kiện và ghi vai trò hình theo quy chuẩn 02 và 03. |
 
 - [RED-01] Nhắm cách lý giải và hành vi cụ thể. Người kể chịu cùng thước đo theo RL-01 và RL-07.
 - [RED-02] Dùng nguồn cho số liệu, sự kiện và trích dẫn. Động cơ suy ra phải có nhãn theo RL-02 và RL-03.

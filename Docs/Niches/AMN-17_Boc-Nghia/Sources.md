@@ -41,3 +41,7 @@
 | SRC-680 | [RMIT Việt Nam, Giỡn mà thật](https://www.rmit.edu.vn/content/dam/rmit/vn/en/assets-for-production/documents/pdfs/communications/jokingly-serious-e-zine-march-2026-vn.pdf) | Báo cáo nhóm nghiên cứu · mẫu trang cộng đồng Facebook 2024–2025, tr. 3, 17–18, 26 | 2026-12-19 |
 | SRC-681 | Owner yêu cầu sáng tạo theo chủ đề từng video, dùng các thủ pháp và ví dụ làm tham khảo, tránh nhồi nhét | Chỉ thị biên tập · [D-242](../../Decisions/D-242_amn17-editorial-voice-and-moral-frame.md#làm-rõ-cách-áp-dụng) | 2026-12-19 |
 | SRC-682 | Owner gửi review MCI, giao cập nhật quy trình nghiên cứu văn hóa Internet và ngôn ngữ đời sống | Nội dung owner cung cấp · [MCI](Workflow/MCI.md) | 2026-12-19 |
+| SRC-683 | Owner gửi kịch bản BN-01 có sáu phần, đề xuất 6–8 phút và chọn làm bản muốn triển khai | Bản văn do owner cung cấp · [Kịch bản nguyên văn](Videos/bn01-hai-thuoc-do-2026/long/vi/05_SCRIPT.md) | 2026-12-19 |
+| SRC-684 | Owner yêu cầu bỏ bản video thử đầu và dùng kịch bản đã có để làm từ Tầng 5 | Chỉ thị theo tập · [Tracking BN-01](Videos/bn01-hai-thuoc-do-2026/TRACKING.md) | 2026-12-19 |
+| SRC-685 | Owner xác nhận BN-01 theo hướng Think Deep – Social Commentary, yêu cầu dùng đúng kịch bản sáu phần đã gửi | Bản kịch bản và chỉ thị của owner · [05 nguyên văn](Videos/bn01-hai-thuoc-do-2026/long/vi/05_SCRIPT.md) | 2026-12-19 |
+| SRC-686 | Owner yêu cầu xác định và sửa nguyên nhân áp quy trình phim tài liệu vào AMN-17 | Chỉ thị sửa quy trình · [Quy trình bình luận xã hội](Workflow/Social-Commentary.md) | 2026-12-19 |

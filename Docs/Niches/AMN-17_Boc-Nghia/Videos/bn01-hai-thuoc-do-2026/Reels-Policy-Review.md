@@ -6,7 +6,7 @@
 - **Ngày và phạm vi:** 2026-12-19. Facebook Reels cho một tập bình luận xã hội tiếng Việt ở cấp brief.
 - **Kết luận:** Phương án lời kể trung tính và đồ họa nguyên bản có cơ sở để tiếp tục chuẩn bị. Việc nội dung được phép hiển thị, được đề xuất tới người lạ và đủ điều kiện kiếm tiền là ba phép kiểm riêng.
 - **Đã đọc:** Bản trang chính thức hiển thị của Meta Transparency Center, Facebook Help Center và Meta Business Help Center (SRC-669 đến SRC-671). [Sổ nguồn AMN-17](../../Sources.md).
-- **Mốc áp dụng:** Rà lại trên bản dựng và metadata trước khi owner quyết đăng. [Brief, PB-4 và PB-6](01_EDITORIAL_DIRECTION.md#5-yêu-cầu-kiểm-trên-tập).
+- **Mốc áp dụng:** Rà lại trên bản dựng và metadata trước khi owner quyết đăng. [Brief, PB-4 và PB-6](Archived-Short-Brief.md#5-yêu-cầu-kiểm-trên-tập).
 
 ## 1. Nội dung được phép và giới hạn tuổi
 
