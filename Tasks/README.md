@@ -28,6 +28,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [PRO-022](proposal/PRO-022.md) | Ngách cổ tích và thần thoại thế giới kể lại bằng tiếng Việt (AMN-16), Discover mỏng | ✅ Accepted → [EPIC-048](epics/EPIC-048_discover-world-tales-vietnamese/README.md) ([D-220](../Docs/Decisions/D-220_accept-pro022-amn16-world-tales-vietnamese.md)) | 2026-12-15 |
 | [PRO-023](proposal/PRO-023.md) | Rút gọn các điểm owner phải duyệt mỗi video về ba | ✅ Accepted một phần ([D-227](../Docs/Decisions/D-227_accept-pro023-three-approval-points.md)) → [EPIC-050](epics/EPIC-050_video-process-fewer-approvals/README.md) | 2026-12-15 |
 | [PRO-024](proposal/PRO-024.md) | AMN-15 Short · thử Learn through Comedy trên Pilot 01 | ✅ Accepted v0.2 ([D-230](../Docs/Decisions/D-230_amn15-approve-pro024-short-pilot.md)) | 2026-12-16 |
+| [PRO-025](proposal/PRO-025.md) | AMN-17 BÓC NGHĨA, Discover mỏng cho ngách châm biếm xã hội bằng tiếng Việt | 🟡 Proposed, chờ chọn suất Discover | — |
 
 ## Epics
 

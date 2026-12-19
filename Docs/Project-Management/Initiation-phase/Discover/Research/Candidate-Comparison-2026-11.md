@@ -16,6 +16,7 @@
 ## 1. Bảng so sánh, phần 1 (CR-30 đến CR-33)
 | Ứng viên | CR-30 Nhu cầu | CR-31 Cung trống | CR-32 Cầu kế bên | CR-33 Lợi thế owner |
 | :--- | :-: | :-: | :-: | :-: |
+| [AMN-17 BÓC NGHĨA](../../../../Niches/AMN-17_Boc-Nghia/Niche.md) | ❔ | ❔ | ❔ | ❔ |
 | [AMN-11 Tư duy kỹ sư phần mềm thời AI](../../../../Niches/AMN-11_Software-Engineering-Thinking/Niche.md) | 🟡 | 🟡 | 🟡 | 🟡 |
 | [AMN-14 `ConMeoBietBoi` (Công nghệ + Kỹ thuật/Vật lý)](../../../../Niches/AMN-14_Everything-Explained/Niche.md) | 🟡 | 🟡 | ✅ | ✅ |
 | [AMN-15 Tiếng Anh giao tiếp tự nhiên (`SL-04`)](../../../../Niches/AMN-15_English-Learning-System/Niche.md) | ✅ | 🟡 | ✅ | 🟡 |
@@ -39,6 +40,7 @@
 ## 2. Bảng so sánh, phần 2 (CR-34 đến CR-37)
 | Ứng viên | CR-34 Nguồn và quyền | CR-35 Hình | CR-36 Chính sách, người thật | CR-37 Một người, giọng AI |
 | :--- | :-: | :-: | :-: | :-: |
+| [AMN-17 BÓC NGHĨA](../../../../Niches/AMN-17_Boc-Nghia/Niche.md) | ❔ | ❔ | ❔ | ❔ |
 | [AMN-11 Tư duy kỹ sư phần mềm thời AI](../../../../Niches/AMN-11_Software-Engineering-Thinking/Niche.md) | ✅ | 🟡 | 🟡 | 🟡 |
 | [AMN-14 `ConMeoBietBoi`](../../../../Niches/AMN-14_Everything-Explained/Niche.md) | ✅ | ✅ | ✅ | 🟡 |
 | [AMN-15 Tiếng Anh giao tiếp tự nhiên (`SL-04`)](../../../../Niches/AMN-15_English-Learning-System/Niche.md) | ✅ | ✅ | ✅ | 🟡 |
@@ -64,6 +66,7 @@ CR-40 và CR-41 là cổng (lớp 0): một ❌ là loại.
 
 | Ứng viên | CR-38 Doanh thu | CR-39 Lâu bền | CR-40 Remake, không copy | CR-41 Owner kiểm chứng được |
 | :--- | :-: | :-: | :-: | :-: |
+| [AMN-17 BÓC NGHĨA](../../../../Niches/AMN-17_Boc-Nghia/Niche.md) | ❔ | ❔ | ❔ | ❔ |
 | [AMN-11 Tư duy kỹ sư phần mềm thời AI](../../../../Niches/AMN-11_Software-Engineering-Thinking/Niche.md) | ❔ | 🟡 | ✅ (ngoại lệ C1, D-041) | ✅ |
 | [AMN-14 `ConMeoBietBoi`](../../../../Niches/AMN-14_Everything-Explained/Niche.md) | ❔ | 🟡 | ✅ | ✅ |
 | [AMN-15 Tiếng Anh giao tiếp tự nhiên (`SL-04`)](../../../../Niches/AMN-15_English-Learning-System/Niche.md) | ❔ | 🟡 | ✅ | 🟡 |
@@ -94,6 +97,7 @@ CR-42 là cổng (lớp 0). Mọi ô là nhận định, chưa đo; CR-43 đo sa
 
 | Ứng viên | CR-42 Trọn chuyện 1–3 phút | CR-43 Câu mở | CR-44 Nhịp đăng | Qua cổng các phần trước? |
 | :--- | :-: | :-: | :-: | :--- |
+| [AMN-17 BÓC NGHĨA](../../../../Niches/AMN-17_Boc-Nghia/Niche.md) | ❔ | ❔ | ❔ | ❔ |
 | [AMN-11 Tư duy kỹ sư phần mềm thời AI](../../../../Niches/AMN-11_Software-Engineering-Thinking/Niche.md) | 🟡 | 🟡 | 🟡 | Có; Gate 2 PASS có điều kiện (D-041) |
 | [AMN-14 `ConMeoBietBoi`](../../../../Niches/AMN-14_Everything-Explained/Niche.md) | 🟡 (trục `16:9` + Shorts phễu) | 🟡 | 🟡 | Có; Discover xong, chờ Gate 2 & thu xếp WIP (D-157) |
 | [AMN-15 Tiếng Anh giao tiếp tự nhiên (`SL-04`)](../../../../Niches/AMN-15_English-Learning-System/Niche.md) | 🟡 (long-form + Shorts bổ trợ) | 🟡 | 🟡 | Có; Discover xong (`EPIC-037`), chờ Gate 2 & rà tải `C3` (D-202) |
