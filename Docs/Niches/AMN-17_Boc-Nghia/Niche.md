@@ -1,19 +1,20 @@
-# AMN-17 — BÓC NGHĨA
+# AMN-17 — Nathan Không Ngây Thơ - Tỉnh Bơ Cùng Nathan
 
 ## At a glance
 
 | Mục | Nội dung |
 | :--- | :--- |
-| Trạng thái | **Gate 2 PASS cho BN-01** ([D-239](../../Decisions/D-239_amn17-gate2-bn01-narrow.md)). Brief và rà Reels hoàn tất, thực thi De-risk chờ suất |
-| Tên làm việc | **BÓC NGHĨA**. Slogan đề xuất *Nghe thì hay. Nghĩ kỹ thì khác.* ([SRC-644](Sources.md)) |
-| Lời hứa đề xuất | Kể một chuyện quen thuộc, đặt lời nói và hành vi cạnh nhau, rồi chỉ ra chỗ hai thứ lệch nhau ([SRC-644](Sources.md)) |
-| Hồ sơ | [Brief tập 1](Videos/bn01-hai-thuoc-do-2026/01_EDITORIAL_DIRECTION.md) · [Discover và khuyến nghị Gate 2](Research/Discover.md) · [DNA biên tập](Research/Channel-DNA.md) · [12 đề tài ứng viên](Research/Topic-Pool.md) |
+| Trạng thái | **Gate 2 PASS cho BN-01** ([D-239](../../Decisions/D-239_amn17-gate2-bn01-narrow.md)). Đã rà Brief v0.2 theo quy chuẩn mới. Tạm dừng ở tài liệu |
+| Tên kênh | **Nathan Không Ngây Thơ - Tỉnh Bơ Cùng Nathan** ([D-241](../../Decisions/D-241_amn17-channel-name-and-layer0.md)). BÓC NGHĨA là tên làm việc trong Discover. |
+| Lời hứa biên tập | Kể một chuyện quen thuộc, đặt lời nói và hành vi cạnh nhau, rồi chỉ ra chỗ hai thứ lệch nhau ([SRC-644](Sources.md)) |
+| Hồ sơ | [Brief tập 1](Videos/bn01-hai-thuoc-do-2026/01_EDITORIAL_DIRECTION.md) · [Discover và khuyến nghị Gate 2](Research/Discover.md) · [Tám DNA](Channel/CH-1_Niche-Charter.md) · [12 đề tài ứng viên](Research/Topic-Pool.md) |
+| Quy chuẩn kênh | [Tầng 0 chính thức và chỉ mục CH-1 đến CH-5](Channel/README.md) |
 
 ## Ranh giới ngách
 
-Theo bản ý tưởng ([SRC-644](Sources.md)), BÓC NGHĨA là kênh tiếng Việt về châm biếm xã hội và hành vi con người. Người kể bình thản, tỉnh bơ, đôi lúc tự soi mình bằng đúng tiêu chuẩn đang dùng với người khác. Sự đạo đức giả, ngụy biện, tự huyễn hoặc và tiêu chuẩn kép là các đối tượng châm biếm.
+Theo bản ý tưởng ([SRC-644](Sources.md)), AMN-17 là kênh tiếng Việt về châm biếm xã hội và hành vi con người. Người kể bình thản, tỉnh bơ, đôi lúc tự soi mình bằng đúng tiêu chuẩn đang dùng với người khác. Sự đạo đức giả, ngụy biện, tự huyễn hoặc và tiêu chuẩn kép là các đối tượng châm biếm.
 
-BÓC NGHĨA có hồ sơ riêng với [AMN-14 · Everything Explained](../AMN-14_Everything-Explained/Niche.md). Lời hứa của BÓC NGHĨA xoay quanh nghịch lý trong lời nói và hành vi. AMN-14 giải thích cơ chế vận hành của sự vật và hiện tượng. ([SRC-644](Sources.md))
+AMN-17 có hồ sơ riêng với [AMN-14 · Everything Explained](../AMN-14_Everything-Explained/Niche.md). Lời hứa của AMN-17 xoay quanh nghịch lý trong lời nói và hành vi. AMN-14 giải thích cơ chế vận hành của sự vật và hiện tượng. ([SRC-644](Sources.md))
 
 ## Câu hỏi cần kiểm chứng
 

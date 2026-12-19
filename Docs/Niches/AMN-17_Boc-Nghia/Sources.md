@@ -31,3 +31,6 @@
 | SRC-670 | [Facebook Help Center, About recommendations on Facebook](https://www.facebook.com/help/1257205004624246?locale=en_US) | Hướng dẫn đề xuất · [Ghi chú đọc](../../Evidence/SRC-670.txt) | 2026-12-19 |
 | SRC-671 | [Meta Business Help Center, Content Monetization Policies](https://www.facebook.com/business/help/1348682518563619?locale=en_US) | Chính sách kiếm tiền · [Ghi chú đọc](../../Evidence/SRC-671.txt) | 2026-12-19 |
 | SRC-672 | [Meta Newsroom, Creator Fast Track và Facebook Content Monetization](https://about.fb.com/news/2026/03/creator-fast-track-grow-your-audience-earn-money-on-facebook/) | Thông báo chương trình · [Ghi chú đọc](../../Evidence/SRC-672.txt) | 2026-12-19 |
+| SRC-673 | Owner gửi năm ví dụ nói tỉnh bơ và yêu cầu học cách tung miếng từ Gen Z | Chất liệu biên tập · [Ví dụ nguyên văn](Channel/CH-1_Niche-Charter.md#học-gen-z-qua-cách-tung-miếng) | 2026-12-19 |
+| SRC-674 | Owner gửi lại tôn chỉ, nội dung DNA-01 đến DNA-03 và xác nhận Charter có tám DNA | Góp ý biên tập · [Niche Charter cập nhật](Research/Channel-DNA.md) | 2026-12-19 |
+| SRC-675 | Owner duyệt tám DNA, Tầng 0 và tên **Nathan Không Ngây Thơ - Tỉnh Bơ Cùng Nathan**, giao rà brief BN-01 trong workspace hiện tại và giữ sản xuất tạm dừng | Chỉ thị của owner · [D-241](../../Decisions/D-241_amn17-channel-name-and-layer0.md) | 2026-12-19 |
