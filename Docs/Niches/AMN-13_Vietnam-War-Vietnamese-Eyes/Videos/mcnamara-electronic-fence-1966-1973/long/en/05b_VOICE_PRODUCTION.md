@@ -5,7 +5,7 @@
 - **Ngôn ngữ:** Tiếng Anh (`Track EN` · `International-EN`)
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** `2026-12-20`
-- **Trạng thái:** 🟡 Draft (Chưa gen TTS) — Đồng bộ `1:1` với [`05_SCRIPT.md`](05_SCRIPT.md) (`v1.0`, **`3611` từ cách trắng** / **`254` câu `T01..T254`**, ước lượng **`~24:50.1`** thoại thuần ở `145.4 WPM` đo thật từ `EP-06` `Chuck Miller · eleven_v4`).
+- **Trạng thái:** 🟡 Draft (Chưa gen TTS) — Đồng bộ `1:1` với [`05_SCRIPT.md`](05_SCRIPT.md) (`v1.0`, **`3602` từ cách trắng** / **`259` câu `T01..T259`**, ước lượng **`~24:46.4`** thoại thuần ở `145.4 WPM` đo thật từ `EP-06` `Chuck Miller · eleven_v4`).
 - **Lời dẫn gốc:** [05_SCRIPT.md](05_SCRIPT.md) (`ARTIFACT_VERSION: 1.0`, đồng bộ `1:1` với `§3b`/`§4`).
 
 ---
@@ -106,7 +106,7 @@
 | `T45` | `B05` | Narrator | Then came the codenames — Practice Nine, then Illinois City. | `T45_narrator_b05_04.mp3` |
 | `T46` | `B05` | Narrator | Dye Marker for the physical stretch along the D-M-Z. | `T46_narrator_b05_05.mp3` |
 | `T47` | `B05` | Narrator | Muscle Shoals for the stretch over Laos. | `T47_narrator_b05_06.mp3` |
-| `T48` | `B05` | Narrator | If you were trying to keep it secret, changing the label every few months certainly helped confuse the filing cabinet. | `T48_narrator_b05_07.mp3` |
+| `T48` | `B05` | Narrator | Nothing says top secret quite like rebranding the folder every few months — which, if nothing else, kept the filing cabinet guessing. | `T48_narrator_b05_07.mp3` |
 | `T49` | `B05` | Narrator | The name history actually kept was for the tech inside: Igloo White. | `T49_narrator_b05_08.mp3` |
 | `T50` | `B05` | Narrator | The Vietnamese gave it something far simpler — the McNamara Electronic Fence. | `T50_narrator_b05_09.mp3` |
 | `T51` | `B06` | Narrator | To understand how the fence actually worked, just picture three layers. | `T51_narrator_b06_01.mp3` |
@@ -137,182 +137,187 @@
 | `T76` | `B07` | Narrator | The computers calculated where that worm would be minutes later, radioed the coordinates to strike aircraft, and sent bombs down before the convoy even arrived. | `T76_narrator_b07_11.mp3` |
 | `T77` | `B07` | Narrator | One Vietnamese defense history puts the whole loop — from twig snap to bomb run — at roughly five minutes. | `T77_narrator_b07_12.mp3` |
 | `T78` | `B08` | Narrator | In nineteen seventy-one, an Air Force officer summed up the mood to the Armed Forces Journal with one memorable line: "We wired the Ho Chi Minh Trail like a drugstore pinball machine — and we plugged it in every night." Confidence ran so high that engineers tried all sorts of ideas. | `T78_narrator_b08_01.mp3` |
-| `T79` | `B08` | Narrator | American records even note a sensor disguised to look like dog droppings — designed to sit right on the trail and blend in. | `T79_narrator_b08_02.mp3` |
-| `T80` | `B08` | Narrator | The project had to be scrapped once somebody remembered a tiny biological detail. | `T80_narrator_b08_03.mp3` |
-| `T81` | `B08` | Narrator | There weren't any dogs walking the Ho Chi Minh Trail. | `T81_narrator_b08_04.mp3` |
-| `T82` | `B08` | Narrator | Still, back in late nineteen sixty-seven, nobody was laughing. | `T82_narrator_b08_05.mp3` |
-| `T83` | `B08` | Narrator | The machine was plugged in, and its first real test was about to begin. | `T83_narrator_b08_06.mp3` |
-| `T84` | `B09` | Narrator | In the summer of nineteen sixty-seven, U.S. | `T84_narrator_b09_01.mp3` |
-| `T85` | `B09` | Narrator | Marines began clearing earth and stringing wire for Dye Marker along the D-M-Z. | `T85_narrator_b09_02.mp3` |
-| `T86` | `B09` | Narrator | At its western anchor sat Khe Sanh. | `T86_narrator_b09_03.mp3` |
-| `T87` | `B09` | Narrator | When heavy fighting broke out around the base in January nineteen sixty-eight, sensors meant for the barrier were dropped around the perimeter instead. | `T87_narrator_b09_04.mp3` |
-| `T88` | `B09` | Narrator | American accounts later credited them with helping warn defenders during weeks of siege. | `T88_narrator_b09_05.mp3` |
-| `T89` | `B09` | Narrator | The physical wall along the D-M-Z, though, never got finished. | `T89_narrator_b09_06.mp3` |
-| `T90` | `B09` | Narrator | On February twenty-ninth, nineteen sixty-eight, Robert McNamara stepped down as Defense Secretary. | `T90_narrator_b09_07.mp3` |
-| `T91` | `B09` | Narrator | That summer, Marines dismantled and withdrew from Khe Sanh. | `T91_narrator_b09_08.mp3` |
-| `T92` | `B09` | Narrator | In March nineteen sixty-nine, his successor, Melvin Laird, officially shelved the D-M-Z barrier, admitting it hadn't lived up to expectations. | `T92_narrator_b09_09.mp3` |
-| `T93` | `B09` | Narrator | You might think the electronic war died right there. | `T93_narrator_b09_10.mp3` |
-| `T94` | `B09` | Narrator | It didn't. | `T94_narrator_b09_11.mp3` |
-| `T95` | `B09` | Narrator | The half running through Laos actually grew much bigger. | `T95_narrator_b09_12.mp3` |
-| `T96` | `B09` | Narrator | On November first, nineteen sixty-eight, Washington halted bombing over North Vietnam. | `T96_narrator_b09_13.mp3` |
-| `T97` | `B09` | Narrator | Hundreds of aircraft suddenly needed targets, and two weeks later, they pivoted onto the strip of southern Laos where the trail ran. | `T97_narrator_b09_14.mp3` |
-| `T98` | `B09` | Narrator | The new campaign was called Commando Hunt — seven back-to-back phases spanning more than three years, rotating with the monsoon. | `T98_narrator_b09_15.mp3` |
-| `T99` | `B09` | Narrator | Alongside the sensors came gunships like the A-C-one-thirty and A-C-one-nineteen-K, hunting trucks at night with forty-millimeter cannons circling overhead. | `T99_narrator_b09_16.mp3` |
-| `T100` | `B09` | Narrator | By October nineteen sixty-nine, Army Chief of Staff William Westmoreland told a military audience that on the battlefield of the future, enemy forces could be located, tracked, and hit almost instantaneously by data links and automated fire control. | `T100_narrator_b09_17.mp3` |
-| `T101` | `B09` | Narrator | He spoke as if the future had already arrived — right there on the Ho Chi Minh Trail. | `T101_narrator_b09_18.mp3` |
-| `T102` | `B10` | Narrator | Now let's switch seats. | `T102_narrator_b10_01.mp3` |
-| `T103` | `B10` | Narrator | Step out of that air-conditioned command building in Thailand, cross the Mekong River, and drop into the dark jungle along the Truong Son range. | `T103_narrator_b10_02.mp3` |
-| `T104` | `B10` | Narrator | The supply network was born on May nineteenth, nineteen fifty-nine, when Group Five-Fifty-Nine was ordered to open a corridor from North to South. | `T104_narrator_b10_03.mp3` |
-| `T105` | `B10` | Narrator | At first, it was just foot trails and porters. | `T105_narrator_b10_04.mp3` |
-| `T106` | `B10` | Narrator | From nineteen sixty-one on, it shifted west across the ridge into Laos, widening into a sprawling web of truck roads. | `T106_narrator_b10_05.mp3` |
-| `T107` | `B10` | Narrator | Soldiers along the trail lived by a simple rule: walk without leaving tracks, cook without smoke, speak without a sound. | `T107_narrator_b10_06.mp3` |
-| `T108` | `B10` | Narrator | For years, that kept them hidden from eyes in the sky. | `T108_narrator_b10_07.mp3` |
-| `T109` | `B10` | Narrator | Now, though, the sky wasn't just watching. | `T109_narrator_b10_08.mp3` |
-| `T110` | `B10` | Narrator | It was listening. | `T110_narrator_b10_09.mp3` |
-| `T111` | `B11` | Narrator | Picture driving a supply truck loaded with ammunition in early nineteen sixty-eight. | `T111_narrator_b11_01.mp3` |
-| `T112` | `B11` | Narrator | Headlights blacked out. | `T112_narrator_b11_02.mp3` |
-| `T113` | `B11` | Narrator | Only a dim blackout lamp brushing the mud beneath your bumper. | `T113_narrator_b11_03.mp3` |
-| `T114` | `B11` | Narrator | You're trying to clear a choke point before sunrise. | `T114_narrator_b11_04.mp3` |
-| `T115` | `B11` | Narrator | You hear planes, but you can't see them. | `T115_narrator_b11_05.mp3` |
-| `T116` | `B11` | Narrator | What you don't know is that a few dozen meters away, a leafless green stick tucked in the brush just recorded your engine. | `T116_narrator_b11_06.mp3` |
-| `T117` | `B11` | Narrator | Minutes later, bombs drop onto the very stretch of road ahead of you. | `T117_narrator_b11_07.mp3` |
-| `T118` | `B11` | Narrator | According to later recollections by trail veterans in Vietnamese military press, those early months hit hard. | `T118_narrator_b11_08.mp3` |
-| `T119` | `B11` | Narrator | Convoys were struck. | `T119_narrator_b11_09.mp3` |
-| `T120` | `B11` | Narrator | Crews were killed or wounded by an informant nobody could spot. | `T120_narrator_b11_10.mp3` |
-| `T121` | `B11` | Narrator | Because American planes dropped everything — demolition bombs, cluster munitions, delayed-action bombs, magnetic mines, leaflets — a plastic tube sticking out of the dirt barely registered. | `T121_narrator_b11_11.mp3` |
-| `T122` | `B11` | Narrator | It didn't explode. | `T122_narrator_b11_12.mp3` |
-| `T123` | `B11` | Narrator | It didn't burn. | `T123_narrator_b11_13.mp3` |
-| `T124` | `B11` | Narrator | It just stood quietly and listened. | `T124_narrator_b11_14.mp3` |
-| `T125` | `B11` | Narrator | Back in Nakhon Phanom, the glowing worms kept crawling across the screens every night, and every morning the reports grew thicker. | `T125_narrator_b11_15.mp3` |
-| `T126` | `B11` | Narrator | Darkness had always been the trail's greatest ally. | `T126_narrator_b11_16.mp3` |
-| `T127` | `B11` | Narrator | Canopy had always been its camouflage. | `T127_narrator_b11_17.mp3` |
-| `T128` | `B11` | Narrator | Now, it looked like both had been stripped away. | `T128_narrator_b11_18.mp3` |
-| `T129` | `B12` | Narrator | There was just one flaw the scientists of Jason and the officers in Thailand hadn't priced in. | `T129_narrator_b12_01.mp3` |
-| `T130` | `B12` | Narrator | A microphone hears everything. | `T130_narrator_b12_02.mp3` |
-| `T131` | `B12` | Narrator | It cannot tell what is real from what is staged. | `T131_narrator_b12_03.mp3` |
-| `T132` | `B12` | Narrator | And one of the men who proved it was a young engineer raised in Lang Son named Nguyen Ba Tong. | `T132_narrator_b12_04.mp3` |
-| `T133` | `B12` | Narrator | Born in nineteen forty-six, he left school after seventh grade to volunteer for an anti-aircraft unit. | `T133_narrator_b12_05.mp3` |
-| `T134` | `B12` | Narrator | In nineteen sixty-eight, while marching south as infantry, his battalion was reassigned on the trail as the Second Battalion of the Ninety-Eighth Engineering Regiment, Group Five-Fifty-Nine. | `T134_narrator_b12_06.mp3` |
-| `T135` | `B12` | Narrator | Their job was brutal and relentless: cut bypass roads, clear unexploded ordnance, fill craters, haul out the wounded, and guide trucks past choke points after dark. | `T135_narrator_b12_07.mp3` |
-| `T136` | `B12` | Narrator | On April third, nineteen seventy — at a choke point called U Bo — American strike planes and B-fifty-twos hammered the area in three waves. | `T136_narrator_b12_08.mp3` |
-| `T137` | `B12` | Narrator | Around five in the afternoon, two F-four Phantoms swept over and dropped four objects about two hundred meters from his unit's observation post. | `T137_narrator_b12_09.mp3` |
-| `T138` | `B12` | Narrator | No explosion. | `T138_narrator_b12_10.mp3` |
-| `T139` | `B12` | Narrator | Silence. | `T139_narrator_b12_11.mp3` |
-| `T140` | `B12` | Narrator | Their platoon leader ordered a check — with one strict warning: leave every piece of metal behind. | `T140_narrator_b12_12.mp3` |
-| `T141` | `B12` | Narrator | Whatever had just dropped could be a magnetic or delayed-action bomb. | `T141_narrator_b12_13.mp3` |
-| `T142` | `B12` | Narrator | One knife, one iron shovel nearby, and it could blow. | `T142_narrator_b12_14.mp3` |
-| `T143` | `B13` | Narrator | Tong and his squad crept out, following the drop line. | `T143_narrator_b13_01.mp3` |
-| `T144` | `B13` | Narrator | No craters. | `T144_narrator_b13_02.mp3` |
-| `T145` | `B13` | Narrator | No tail fins. | `T145_narrator_b13_03.mp3` |
-| `T146` | `B13` | Narrator | Just shattered trunks from the afternoon raids. | `T146_narrator_b13_04.mp3` |
-| `T147` | `B13` | Narrator | Then he spotted it: a strange, leafless green shaft standing upright, bristling with stiff wires like antennas. | `T147_narrator_b13_05.mp3` |
-| `T148` | `B13` | Narrator | He had no idea what it was — only that no jungle grew one of those. | `T148_narrator_b13_06.mp3` |
-| `T149` | `B13` | Narrator | He sent word back. | `T149_narrator_b13_07.mp3` |
-| `T150` | `B13` | Narrator | The order came fast: those are tropical trees — find every single one and tie the antennas down so they can't pick up sound. | `T150_narrator_b13_08.mp3` |
-| `T151` | `B13` | Narrator | Tong tore his own undershirt into strips and wrapped each antenna cluster tight. | `T151_narrator_b13_09.mp3` |
-| `T152` | `B13` | Narrator | One, two, three, four. | `T152_narrator_b13_10.mp3` |
-| `T153` | `B13` | Narrator | All four devices secured before seven that evening — just as the first truck of the night convoy groaned up the ridge. | `T153_narrator_b13_11.mp3` |
-| `T154` | `B13` | Narrator | The next day, Tong did something daring. | `T154_narrator_b13_12.mp3` |
-| `T155` | `B13` | Narrator | He split one of the tubes open to see what made it tick. | `T155_narrator_b13_13.mp3` |
-| `T156` | `B13` | Narrator | Inside, as he later described it, were three layers of electronics encased in hard resin, a heavy battery pack, and a microphone wired to four antennas — one pointing straight up, three fanned out. | `T156_narrator_b13_14.mp3` |
-| `T157` | `B13` | Narrator | Vietnamese veterans' press later listed that captured unit at roughly one point two meters tall, weighing nearly eight and a half kilos, with a battery good for over two months. | `T157_narrator_b13_15.mp3` |
-| `T158` | `B13` | Narrator | An ear that never slept. | `T158_narrator_b13_16.mp3` |
-| `T159` | `B13` | Narrator | Still... only an ear. | `T159_narrator_b13_17.mp3` |
-| `T160` | `B13` | Narrator | It could hear a noise. | `T160_narrator_b13_18.mp3` |
-| `T161` | `B13` | Narrator | It couldn't see who made it. | `T161_narrator_b13_19.mp3` |
-| `T162` | `B14` | Narrator | And right there, an audacious thought clicked into place. | `T162_narrator_b14_01.mp3` |
-| `T163` | `B14` | Narrator | If this ear only listens... why not tell it a story? | `T163_narrator_b14_02.mp3` |
-| `T164` | `B14` | Narrator | Tong pitched the idea to his commander. | `T164_narrator_b14_03.mp3` |
-| `T165` | `B14` | Narrator | They carried three of the captured sensors back to their original spots, unwound the cloth strips, and set them beside a small portable generator and a transistor radio. | `T165_narrator_b14_04.mp3` |
-| `T166` | `B14` | Narrator | Then they waited. | `T166_narrator_b14_05.mp3` |
-| `T167` | `B14` | Narrator | At seven each evening — right when real convoys started rolling — they fired up the generator and turned the radio on until ten. | `T167_narrator_b14_06.mp3` |
-| `T168` | `B14` | Narrator | Night one. | `T168_narrator_b14_07.mp3` |
-| `T169` | `B14` | Narrator | Night two. | `T169_narrator_b14_08.mp3` |
-| `T170` | `B14` | Narrator | Night three. | `T170_narrator_b14_09.mp3` |
-| `T171` | `B14` | Narrator | While those three American sensors dutifully beamed fake noise back to Thailand, the rest of the unit quietly carved a brand-new bypass road three hundred meters away. | `T171_narrator_b14_10.mp3` |
-| `T172` | `B14` | Narrator | On day five, an O-V-ten spotter plane circled low and fired a smoke rocket right onto the sensors. | `T172_narrator_b14_11.mp3` |
-| `T173` | `B14` | Narrator | Ten minutes later, four F-fours and F-one-oh-fives screamed in. | `T173_narrator_b14_12.mp3` |
-| `T174` | `B14` | Narrator | High-explosive bombs, anti-personnel canisters, defoliation. | `T174_narrator_b14_13.mp3` |
-| `T175` | `B14` | Narrator | Then a second wave. | `T175_narrator_b14_14.mp3` |
-| `T176` | `B14` | Narrator | Then a third. | `T176_narrator_b14_15.mp3` |
-| `T177` | `B14` | Narrator | Three full bombing raids hammered an empty patch of forest. | `T177_narrator_b14_16.mp3` |
-| `T178` | `B14` | Narrator | No trucks. | `T178_narrator_b14_17.mp3` |
-| `T179` | `B14` | Narrator | No soldiers. | `T179_narrator_b14_18.mp3` |
-| `T180` | `B14` | Narrator | That night, the real convoy rolled quietly past, three hundred meters away. | `T180_narrator_b14_19.mp3` |
-| `T181` | `B14` | Narrator | Back in Nakhon Phanom, the glowing worm probably vanished from the screen right on schedule. | `T181_narrator_b14_20.mp3` |
-| `T182` | `B14` | Narrator | Another report probably went into the stack. | `T182_narrator_b14_21.mp3` |
-| `T183` | `B14` | Narrator | Yet in the dirt, they hadn't scratched a single truck. | `T183_narrator_b14_22.mp3` |
-| `T184` | `B14` | Narrator | There's an old Vietnamese saying for a moment like that: using your opponent's own stick to hit them back. | `T184_narrator_b14_23.mp3` |
-| `T185` | `B15` | Narrator | U Bo wasn't the only place it happened. | `T185_narrator_b15_01.mp3` |
-| `T186` | `B15` | Narrator | Once crews across the trail figured out how the tropical tree worked, they started playing the billion-dollar system like an instrument. | `T186_narrator_b15_02.mp3` |
-| `T187` | `B15` | Narrator | Sometimes they planted sensors near anti-aircraft batteries, made noise, and waited for strike planes to dive straight into a prepared trap. | `T187_narrator_b15_03.mp3` |
-| `T188` | `B15` | Narrator | Even better — and this is the detail that makes historians grin — road crews desperately needed crushed rock to reinforce muddy stretches. | `T188_narrator_b15_04.mp3` |
-| `T189` | `B15` | Narrator | In solid stone ridges, all they had were picks and shovels, and blasting charges risked giving away their position. | `T189_narrator_b15_05.mp3` |
-| `T190` | `B15` | Narrator | So engineers simply carried a tropical tree up to the exact rocky cliff they wanted broken, unwrapped the antennas, and tied beside it a small engine, a radio... or sometimes even a live rat kept rustling around. | `T190_narrator_b15_06.mp3` |
-| `T191` | `B15` | Narrator | A few hours later, U.S. bombers did the heavy excavation. | `T191_narrator_b15_07.mp3` |
-| `T192` | `B15` | Narrator | Afterward, engineers and youth volunteers walked out and gathered fresh gravel for the road. | `T192_narrator_b15_08.mp3` |
-| `T193` | `B15` | Narrator | One senior Vietnamese road engineer later joked about it as getting American help with road construction — faster than pickaxes by a mile. | `T193_narrator_b15_09.mp3` |
-| `T194` | `B15` | Narrator | Occasionally, a decoy lured bombs into a stretch of stream, leaving crews to collect stunned fish for dinner. | `T194_narrator_b15_10.mp3` |
-| `T195` | `B15` | Narrator | That is why, bizarre as it sounds, there were afternoons under the bombs when trail crews genuinely hoped the jets would show up. | `T195_narrator_b15_11.mp3` |
-| `T196` | `B15` | Narrator | And when they learned the chemical sniffers hunted ammonia in human urine? | `T196_narrator_b15_12.mp3` |
-| `T197` | `B15` | Narrator | Word spread fast: use bottles and buckets, carry them well away from camp, and leave them in empty clearings, on rock ridges, or near gun pits. | `T197_narrator_b15_13.mp3` |
-| `T198` | `B15` | Narrator | Remarkably, American sources noted the same game. | `T198_narrator_b15_14.mp3` |
-| `T199` | `B15` | Narrator | An Air Force Association article later reported that North Vietnamese forces damaged sensors, spoofed readings, herded wildlife down trails, and even hung buckets of urine in trees to fool the people sniffers. | `T199_narrator_b15_15.mp3` |
-| `T200` | `B15` | Narrator | Two sides. | `T200_narrator_b15_16.mp3` |
-| `T201` | `B15` | Narrator | Two completely separate sets of records. | `T201_narrator_b15_17.mp3` |
-| `T202` | `B15` | Narrator | Telling the exact same story. | `T202_narrator_b15_18.mp3` |
-| `T203` | `B16` | Narrator | So what did the scoreboard look like from the American side? | `T203_narrator_b16_01.mp3` |
-| `T204` | `B16` | Narrator | Honestly... fantastic. | `T204_narrator_b16_02.mp3` |
-| `T205` | `B16` | Narrator | According to Seventh Air Force figures later cited in the Air Force Association journal, the dry season of nineteen sixty-eight to sixty-nine tallied roughly six thousand trucks destroyed or damaged. | `T205_narrator_b16_03.mp3` |
-| `T206` | `B16` | Narrator | The next season jumped to ten thousand. | `T206_narrator_b16_04.mp3` |
-| `T207` | `B16` | Narrator | Nineteen seventy to seventy-one hit twenty thousand. | `T207_narrator_b16_05.mp3` |
-| `T208` | `B16` | Narrator | Every year, a prettier chart. | `T208_narrator_b16_06.mp3` |
-| `T209` | `B16` | Narrator | Yet back in Washington, plenty of people stopped buying it. | `T209_narrator_b16_07.mp3` |
-| `T210` | `B16` | Narrator | Senate investigators routinely knocked thirty percent off the Air Force's count. | `T210_narrator_b16_08.mp3` |
-| `T211` | `B16` | Narrator | C-I-A and Defense Intelligence Agency analysts went much further — slicing off roughly seventy-five percent. | `T211_narrator_b16_09.mp3` |
-| `T212` | `B16` | Narrator | Four trucks claimed; one believed. | `T212_narrator_b16_10.mp3` |
-| `T213` | `B16` | Narrator | Vietnamese military press citing American analyses even pointed to stretches where total trucks claimed destroyed exceeded C-I-A estimates of how many North Vietnam even possessed. | `T213_narrator_b16_11.mp3` |
-| `T214` | `B16` | Narrator | Later historians have argued North Vietnamese truck imports roughly tracked reported losses — though even those summaries admit correlation doesn't prove every tally was real. | `T214_narrator_b16_12.mp3` |
-| `T215` | `B16` | Narrator | Inside Nakhon Phanom, after all, the glowing worm was just a blip of light. | `T215_narrator_b16_13.mp3` |
-| `T216` | `B16` | Narrator | It didn't wear a nametag telling anyone whether it was a convoy carrying shells... or a transistor radio running off a generator. | `T216_narrator_b16_14.mp3` |
-| `T217` | `B17` | Narrator | Meanwhile, out on the ground, the trail didn't shrink. | `T217_narrator_b17_01.mp3` |
-| `T218` | `B17` | Narrator | It multiplied. | `T218_narrator_b17_02.mp3` |
-| `T219` | `B17` | Narrator | American records themselves noted that at the height of the bombing, engineers were opening one to two new miles of road every single day — roughly one point six to over three kilometers. | `T219_narrator_b17_03.mp3` |
-| `T220` | `B17` | Narrator | Bomb one stretch, a bypass appeared. | `T220_narrator_b17_04.mp3` |
-| `T221` | `B17` | Narrator | Expose an old road, a new one was already waiting. | `T221_narrator_b17_05.mp3` |
-| `T222` | `B17` | Narrator | And quietly, Trail Command built something aerial eyes struggled to spot at all: the "closed road" network along the western Truong Son — routes cut completely beneath thick canopy, camouflaged tightly enough for trucks to roll in broad daylight. | `T222_narrator_b17_06.mp3` |
-| `T223` | `B17` | Narrator | Lieutenant General Dong Si Nguyen, who commanded the trail, later recalled how they paired it with deception by nineteen seventy-two. | `T223_narrator_b17_07.mp3` |
-| `T224` | `B17` | Narrator | Supply trucks ran by day under the trees. | `T224_narrator_b17_08.mp3` |
-| `T225` | `B17` | Narrator | Meanwhile, on the exposed old roads at night, crews lined up car batteries wired to dim bulbs, spaced just like convoy blackout lamps. | `T225_narrator_b17_09.mp3` |
-| `T226` | `B17` | Narrator | From above, it looked like a busy column heading south. | `T226_narrator_b17_10.mp3` |
-| `T227` | `B17` | Narrator | Planes duly bombed the batteries. | `T227_narrator_b17_11.mp3` |
-| `T228` | `B18` | Narrator | In March nineteen seventy-two, the last phase of Commando Hunt wrapped up — just as North Vietnam launched its massive nineteen seventy-two offensive across the South. | `T228_narrator_b18_01.mp3` |
-| `T229` | `B18` | Narrator | More than three years of glowing charts hadn't stopped ammunition, fuel, or tens of thousands of troops from reaching the front. | `T229_narrator_b18_02.mp3` |
-| `T230` | `B18` | Narrator | That same year, the smaller successor program replacing Batcat was canceled. | `T230_narrator_b18_03.mp3` |
-| `T231` | `B18` | Narrator | Igloo White faded out over the trail. | `T231_narrator_b18_04.mp3` |
-| `T232` | `B18` | Narrator | After the Paris Peace Accords were signed in early nineteen seventy-three, the McNamara Line officially went dark. | `T232_narrator_b18_05.mp3` |
-| `T233` | `B18` | Narrator | The giant I-B-M mainframes at Nakhon Phanom were unbolted and flown back to the United States. | `T233_narrator_b18_06.mp3` |
-| `T234` | `B18` | Narrator | The building once hailed as the largest in Southeast Asia turned off its lights. | `T234_narrator_b18_07.mp3` |
-| `T235` | `B18` | Narrator | The road outside didn't. | `T235_narrator_b18_08.mp3` |
-| `T236` | `B18` | Narrator | According to Vietnamese military press, across the war the trail absorbed nearly four million tons of bombs — yet still expanded into a network approaching twenty thousand kilometers, moving over a million tons of cargo and hundreds of thousands of troops south. | `T236_narrator_b18_09.mp3` |
-| `T237` | `B19` | Narrator | So back to where we started. | `T237_narrator_b19_01.mp3` |
-| `T238` | `B19` | Narrator | How did a roughly billion-dollar electronic fence end up taking orders from a transistor radio? | `T238_narrator_b19_02.mp3` |
-| `T239` | `B19` | Narrator | Because it was built on a belief that everything in war can be measured, counted, and calculated. | `T239_narrator_b19_03.mp3` |
-| `T240` | `B19` | Narrator | It could measure vibration. | `T240_narrator_b19_04.mp3` |
-| `T241` | `B19` | Narrator | It could count blips. | `T241_narrator_b19_05.mp3` |
-| `T242` | `B19` | Narrator | It could predict where a glowing worm might creep in five minutes. | `T242_narrator_b19_06.mp3` |
-| `T243` | `B19` | Narrator | It couldn't measure an engineer willing to crack open a strange tube in the mud just to understand it. | `T243_narrator_b19_07.mp3` |
-| `T244` | `B19` | Narrator | It couldn't calculate three nights of quiet patience beside a buzzing radio. | `T244_narrator_b19_08.mp3` |
-| `T245` | `B19` | Narrator | And it never saw the new roads opening beneath its own ears. | `T245_narrator_b19_09.mp3` |
-| `T246` | `B19` | Narrator | As for Nguyen Ba Tong — he stayed on the trail. | `T246_narrator_b19_10.mp3` |
-| `T247` | `B19` | Narrator | In March nineteen seventy-one, during the fierce Route Nine–Southern Laos campaign, he hauled a pack of explosives up to blast a burning ammo truck off the road so the convoy behind could get through. | `T247_narrator_b19_11.mp3` |
-| `T248` | `B19` | Narrator | He was named a Hero of the Armed Forces that same year, and later rose to Major General and political commissar of the Twelfth Army Corps — the unit carrying the trail's legacy. | `T248_narrator_b19_12.mp3` |
-| `T249` | `B20` | Narrator | Today, if you walk into the Vietnam Military History Museum or the Ho Chi Minh Trail Museum, you can still see those tropical trees sitting quietly behind glass — just silent green metal tubes with fanned-out wires. | `T249_narrator_b20_01.mp3` |
-| `T250` | `B20` | Narrator | Looking at them, it's hard to picture them as the nervous system of one of the most expensive machines the United States brought to the war. | `T250_narrator_b20_02.mp3` |
-| `T251` | `B20` | Narrator | Next time you see one, picture an afternoon in April nineteen seventy at a choke point called U Bo. | `T251_narrator_b20_03.mp3` |
-| `T252` | `B20` | Narrator | Nearly a billion dollars a year to hear every sound in the jungle... outsmarted by a little fake noise coming off a transistor radio. | `T252_narrator_b20_04.mp3` |
-| `T253` | `B20` | Narrator | So what really decided a duel like that — the machine, or the minds trying to read each other across it? | `T253_narrator_b20_05.mp3` |
-| `T254` | `B20` | Narrator | Let us know in the comments. | `T254_narrator_b20_06.mp3` |
+| `T79` | `B08` | Narrator | Engineers even built a sensor disguised as dog droppings, meant to sit right on the trail and blend in. | `T79_narrator_b08_02.mp3` |
+| `T80` | `B08` | Narrator | Slight catch. | `T80_narrator_b08_03.mp3` |
+| `T81` | `B08` | Narrator | Nobody checked if there were actually any dogs walking the Ho Chi Minh Trail. | `T81_narrator_b08_04.mp3` |
+| `T82` | `B08` | Narrator | There weren't. | `T82_narrator_b08_05.mp3` |
+| `T83` | `B08` | Narrator | Still, back in late nineteen sixty-seven, nobody was laughing. | `T83_narrator_b08_06.mp3` |
+| `T84` | `B08` | Narrator | The machine was plugged in, and its first real test was about to begin. | `T84_narrator_b08_07.mp3` |
+| `T85` | `B09` | Narrator | In the summer of nineteen sixty-seven, U.S. | `T85_narrator_b09_01.mp3` |
+| `T86` | `B09` | Narrator | Marines began clearing earth and stringing wire for Dye Marker along the D-M-Z. | `T86_narrator_b09_02.mp3` |
+| `T87` | `B09` | Narrator | At its western anchor sat Khe Sanh. | `T87_narrator_b09_03.mp3` |
+| `T88` | `B09` | Narrator | When heavy fighting broke out around the base in January nineteen sixty-eight, sensors meant for the barrier were dropped around the perimeter instead. | `T88_narrator_b09_04.mp3` |
+| `T89` | `B09` | Narrator | American accounts later credited them with helping warn defenders during weeks of siege. | `T89_narrator_b09_05.mp3` |
+| `T90` | `B09` | Narrator | The physical wall along the D-M-Z, though, never got finished. | `T90_narrator_b09_06.mp3` |
+| `T91` | `B09` | Narrator | On February twenty-ninth, nineteen sixty-eight, Robert McNamara stepped down as Defense Secretary. | `T91_narrator_b09_07.mp3` |
+| `T92` | `B09` | Narrator | That summer, Marines dismantled and withdrew from Khe Sanh. | `T92_narrator_b09_08.mp3` |
+| `T93` | `B09` | Narrator | In March nineteen sixty-nine, his successor, Melvin Laird, officially shelved the D-M-Z barrier, admitting it hadn't lived up to expectations. | `T93_narrator_b09_09.mp3` |
+| `T94` | `B09` | Narrator | You might think the electronic war died right there. | `T94_narrator_b09_10.mp3` |
+| `T95` | `B09` | Narrator | It didn't. | `T95_narrator_b09_11.mp3` |
+| `T96` | `B09` | Narrator | The half running through Laos actually grew much bigger. | `T96_narrator_b09_12.mp3` |
+| `T97` | `B09` | Narrator | On November first, nineteen sixty-eight, Washington halted bombing over North Vietnam. | `T97_narrator_b09_13.mp3` |
+| `T98` | `B09` | Narrator | Hundreds of aircraft suddenly needed targets, and two weeks later, they pivoted onto the strip of southern Laos where the trail ran. | `T98_narrator_b09_14.mp3` |
+| `T99` | `B09` | Narrator | The new campaign was called Commando Hunt — seven back-to-back phases spanning more than three years, rotating with the monsoon. | `T99_narrator_b09_15.mp3` |
+| `T100` | `B09` | Narrator | Alongside the sensors came gunships like the A-C-one-thirty and A-C-one-nineteen-K, hunting trucks at night with forty-millimeter cannons circling overhead. | `T100_narrator_b09_16.mp3` |
+| `T101` | `B09` | Narrator | By October nineteen sixty-nine, Army Chief of Staff William Westmoreland told a military audience that on the battlefield of the future, enemy forces could be located, tracked, and hit almost instantaneously by data links and automated fire control. | `T101_narrator_b09_17.mp3` |
+| `T102` | `B09` | Narrator | He spoke as if the future had already arrived — right there on the Ho Chi Minh Trail. | `T102_narrator_b09_18.mp3` |
+| `T103` | `B10` | Narrator | Now let's switch seats. | `T103_narrator_b10_01.mp3` |
+| `T104` | `B10` | Narrator | Step out of that air-conditioned command building in Thailand, cross the Mekong River, and drop into the dark jungle along the Truong Son range. | `T104_narrator_b10_02.mp3` |
+| `T105` | `B10` | Narrator | The supply network was born on May nineteenth, nineteen fifty-nine, when Group Five-Fifty-Nine was ordered to open a corridor from North to South. | `T105_narrator_b10_03.mp3` |
+| `T106` | `B10` | Narrator | At first, it was just foot trails and porters. | `T106_narrator_b10_04.mp3` |
+| `T107` | `B10` | Narrator | From nineteen sixty-one on, it shifted west across the ridge into Laos, widening into a sprawling web of truck roads. | `T107_narrator_b10_05.mp3` |
+| `T108` | `B10` | Narrator | Soldiers along the trail lived by a simple rule: walk without leaving tracks, cook without smoke, speak without a sound. | `T108_narrator_b10_06.mp3` |
+| `T109` | `B10` | Narrator | For years, that kept them hidden from eyes in the sky. | `T109_narrator_b10_07.mp3` |
+| `T110` | `B10` | Narrator | Now, though, the sky wasn't just watching. | `T110_narrator_b10_08.mp3` |
+| `T111` | `B10` | Narrator | It was listening. | `T111_narrator_b10_09.mp3` |
+| `T112` | `B11` | Narrator | Picture driving a supply truck loaded with ammunition in early nineteen sixty-eight. | `T112_narrator_b11_01.mp3` |
+| `T113` | `B11` | Narrator | Headlights blacked out. | `T113_narrator_b11_02.mp3` |
+| `T114` | `B11` | Narrator | Only a dim blackout lamp brushing the mud beneath your bumper. | `T114_narrator_b11_03.mp3` |
+| `T115` | `B11` | Narrator | You're trying to clear a choke point before sunrise. | `T115_narrator_b11_04.mp3` |
+| `T116` | `B11` | Narrator | You hear planes, but you can't see them. | `T116_narrator_b11_05.mp3` |
+| `T117` | `B11` | Narrator | What you don't know is that a few dozen meters away, a leafless green stick tucked in the brush just recorded your engine. | `T117_narrator_b11_06.mp3` |
+| `T118` | `B11` | Narrator | Minutes later, bombs drop onto the very stretch of road ahead of you. | `T118_narrator_b11_07.mp3` |
+| `T119` | `B11` | Narrator | According to later recollections by trail veterans in Vietnamese military press, those early months hit hard. | `T119_narrator_b11_08.mp3` |
+| `T120` | `B11` | Narrator | Convoys were struck. | `T120_narrator_b11_09.mp3` |
+| `T121` | `B11` | Narrator | Crews were killed or wounded by an informant nobody could spot. | `T121_narrator_b11_10.mp3` |
+| `T122` | `B11` | Narrator | Because American planes dropped everything — demolition bombs, cluster munitions, delayed-action bombs, magnetic mines, leaflets — a plastic tube sticking out of the dirt barely registered. | `T122_narrator_b11_11.mp3` |
+| `T123` | `B11` | Narrator | It didn't explode. | `T123_narrator_b11_12.mp3` |
+| `T124` | `B11` | Narrator | It didn't burn. | `T124_narrator_b11_13.mp3` |
+| `T125` | `B11` | Narrator | It just stood quietly and listened. | `T125_narrator_b11_14.mp3` |
+| `T126` | `B11` | Narrator | Back in Nakhon Phanom, the glowing worms kept crawling across the screens every night, and every morning the reports grew thicker. | `T126_narrator_b11_15.mp3` |
+| `T127` | `B11` | Narrator | Darkness had always been the trail's greatest ally. | `T127_narrator_b11_16.mp3` |
+| `T128` | `B11` | Narrator | Canopy had always been its camouflage. | `T128_narrator_b11_17.mp3` |
+| `T129` | `B11` | Narrator | Now, it looked like both had been stripped away. | `T129_narrator_b11_18.mp3` |
+| `T130` | `B12` | Narrator | There was just one flaw the scientists of Jason and the officers in Thailand hadn't priced in. | `T130_narrator_b12_01.mp3` |
+| `T131` | `B12` | Narrator | A microphone hears everything. | `T131_narrator_b12_02.mp3` |
+| `T132` | `B12` | Narrator | It cannot tell what is real from what is staged. | `T132_narrator_b12_03.mp3` |
+| `T133` | `B12` | Narrator | And one of the men who proved it was a young engineer raised in Lang Son named Nguyen Ba Tong. | `T133_narrator_b12_04.mp3` |
+| `T134` | `B12` | Narrator | Born in nineteen forty-six, he left school after seventh grade to volunteer for an anti-aircraft unit. | `T134_narrator_b12_05.mp3` |
+| `T135` | `B12` | Narrator | In nineteen sixty-eight, while marching south as infantry, his battalion was reassigned on the trail as the Second Battalion of the Ninety-Eighth Engineering Regiment, Group Five-Fifty-Nine. | `T135_narrator_b12_06.mp3` |
+| `T136` | `B12` | Narrator | Their job was brutal and relentless: cut bypass roads, clear unexploded ordnance, fill craters, haul out the wounded, and guide trucks past choke points after dark. | `T136_narrator_b12_07.mp3` |
+| `T137` | `B12` | Narrator | On April third, nineteen seventy — at a choke point called U Bo — American strike planes and B-fifty-twos hammered the area in three waves. | `T137_narrator_b12_08.mp3` |
+| `T138` | `B12` | Narrator | Around five in the afternoon, two F-four Phantoms swept over and dropped four objects about two hundred meters from his unit's observation post. | `T138_narrator_b12_09.mp3` |
+| `T139` | `B12` | Narrator | No explosion. | `T139_narrator_b12_10.mp3` |
+| `T140` | `B12` | Narrator | Silence. | `T140_narrator_b12_11.mp3` |
+| `T141` | `B12` | Narrator | Their platoon leader ordered a check — with one strict warning: leave every piece of metal behind. | `T141_narrator_b12_12.mp3` |
+| `T142` | `B12` | Narrator | Whatever had just dropped could be a magnetic or delayed-action bomb. | `T142_narrator_b12_13.mp3` |
+| `T143` | `B12` | Narrator | One knife, one iron shovel nearby, and it could blow. | `T143_narrator_b12_14.mp3` |
+| `T144` | `B13` | Narrator | Tong and his squad crept out, following the drop line. | `T144_narrator_b13_01.mp3` |
+| `T145` | `B13` | Narrator | No craters. | `T145_narrator_b13_02.mp3` |
+| `T146` | `B13` | Narrator | No tail fins. | `T146_narrator_b13_03.mp3` |
+| `T147` | `B13` | Narrator | Just shattered trunks from the afternoon raids. | `T147_narrator_b13_04.mp3` |
+| `T148` | `B13` | Narrator | Then he spotted it: a strange, leafless green shaft standing upright, bristling with stiff wires like antennas. | `T148_narrator_b13_05.mp3` |
+| `T149` | `B13` | Narrator | He had no idea what it was — only that no jungle grew one of those. | `T149_narrator_b13_06.mp3` |
+| `T150` | `B13` | Narrator | He sent word back. | `T150_narrator_b13_07.mp3` |
+| `T151` | `B13` | Narrator | The order came fast: those are tropical trees — find every single one and tie the antennas down so they can't pick up sound. | `T151_narrator_b13_08.mp3` |
+| `T152` | `B13` | Narrator | Tong tore his own undershirt into strips and wrapped each antenna cluster tight. | `T152_narrator_b13_09.mp3` |
+| `T153` | `B13` | Narrator | One, two, three, four. | `T153_narrator_b13_10.mp3` |
+| `T154` | `B13` | Narrator | All four devices secured before seven that evening — just as the first truck of the night convoy groaned up the ridge. | `T154_narrator_b13_11.mp3` |
+| `T155` | `B13` | Narrator | The next day, Tong did something daring. | `T155_narrator_b13_12.mp3` |
+| `T156` | `B13` | Narrator | He split one of the tubes open to see what made it tick. | `T156_narrator_b13_13.mp3` |
+| `T157` | `B13` | Narrator | Inside, as he later described it, were three layers of electronics encased in hard resin, a heavy battery pack, and a microphone wired to four antennas — one pointing straight up, three fanned out. | `T157_narrator_b13_14.mp3` |
+| `T158` | `B13` | Narrator | Vietnamese veterans' press later listed that captured unit at roughly one point two meters tall, weighing nearly eight and a half kilos, with a battery good for over two months. | `T158_narrator_b13_15.mp3` |
+| `T159` | `B13` | Narrator | An ear that never slept. | `T159_narrator_b13_16.mp3` |
+| `T160` | `B13` | Narrator | Still... only an ear. | `T160_narrator_b13_17.mp3` |
+| `T161` | `B13` | Narrator | It could hear a noise. | `T161_narrator_b13_18.mp3` |
+| `T162` | `B13` | Narrator | It couldn't see who made it. | `T162_narrator_b13_19.mp3` |
+| `T163` | `B14` | Narrator | And right there, an audacious thought clicked into place. | `T163_narrator_b14_01.mp3` |
+| `T164` | `B14` | Narrator | If this ear only listens... why not tell it a story? | `T164_narrator_b14_02.mp3` |
+| `T165` | `B14` | Narrator | Tong pitched the idea to his commander. | `T165_narrator_b14_03.mp3` |
+| `T166` | `B14` | Narrator | They carried three of the captured sensors back to their original spots, unwound the cloth strips, and set them beside a small portable generator and a transistor radio. | `T166_narrator_b14_04.mp3` |
+| `T167` | `B14` | Narrator | Then they waited. | `T167_narrator_b14_05.mp3` |
+| `T168` | `B14` | Narrator | At seven each evening — right when real convoys started rolling — they fired up the generator and turned the radio on until ten. | `T168_narrator_b14_06.mp3` |
+| `T169` | `B14` | Narrator | Night one. | `T169_narrator_b14_07.mp3` |
+| `T170` | `B14` | Narrator | Night two. | `T170_narrator_b14_08.mp3` |
+| `T171` | `B14` | Narrator | Night three. | `T171_narrator_b14_09.mp3` |
+| `T172` | `B14` | Narrator | While those three American sensors dutifully beamed fake noise back to Thailand, the rest of the unit quietly carved a brand-new bypass road three hundred meters away. | `T172_narrator_b14_10.mp3` |
+| `T173` | `B14` | Narrator | On day five, an O-V-ten spotter plane circled low and fired a smoke rocket right onto the sensors. | `T173_narrator_b14_11.mp3` |
+| `T174` | `B14` | Narrator | Ten minutes later, four F-fours and F-one-oh-fives screamed in. | `T174_narrator_b14_12.mp3` |
+| `T175` | `B14` | Narrator | High-explosive bombs, anti-personnel canisters, defoliation. | `T175_narrator_b14_13.mp3` |
+| `T176` | `B14` | Narrator | Then a second wave. | `T176_narrator_b14_14.mp3` |
+| `T177` | `B14` | Narrator | Then a third. | `T177_narrator_b14_15.mp3` |
+| `T178` | `B14` | Narrator | Three full bombing raids hammered an empty patch of forest. | `T178_narrator_b14_16.mp3` |
+| `T179` | `B14` | Narrator | No trucks. | `T179_narrator_b14_17.mp3` |
+| `T180` | `B14` | Narrator | No soldiers. | `T180_narrator_b14_18.mp3` |
+| `T181` | `B14` | Narrator | That night, the real convoy rolled quietly past, three hundred meters away. | `T181_narrator_b14_19.mp3` |
+| `T182` | `B14` | Narrator | Back in Nakhon Phanom, the glowing worm blinked out right on schedule. | `T182_narrator_b14_20.mp3` |
+| `T183` | `B14` | Narrator | Mission accomplished on paper. | `T183_narrator_b14_21.mp3` |
+| `T184` | `B14` | Narrator | Down in the mud? | `T184_narrator_b14_22.mp3` |
+| `T185` | `B14` | Narrator | They hadn't scratched a single truck. | `T185_narrator_b14_23.mp3` |
+| `T186` | `B14` | Narrator | There's an old Vietnamese saying for a moment like that: using your opponent's own stick to hit them back. | `T186_narrator_b14_24.mp3` |
+| `T187` | `B15` | Narrator | U Bo wasn't the only place it happened. | `T187_narrator_b15_01.mp3` |
+| `T188` | `B15` | Narrator | Once crews across the trail figured out how the tropical tree worked, they started playing the billion-dollar system like an instrument. | `T188_narrator_b15_02.mp3` |
+| `T189` | `B15` | Narrator | Sometimes they planted sensors near anti-aircraft batteries, made noise, and waited for strike planes to dive straight into a prepared trap. | `T189_narrator_b15_03.mp3` |
+| `T190` | `B15` | Narrator | Even better — and this is the detail that makes historians grin — road crews desperately needed crushed rock to reinforce muddy stretches. | `T190_narrator_b15_04.mp3` |
+| `T191` | `B15` | Narrator | In solid stone ridges, all they had were picks and shovels, and blasting charges risked giving away their position. | `T191_narrator_b15_05.mp3` |
+| `T192` | `B15` | Narrator | So engineers simply carried a tropical tree up to the exact rocky cliff they wanted broken, unwrapped the antennas, and tied beside it a small engine, a radio... or sometimes even a live rat kept rustling around. | `T192_narrator_b15_06.mp3` |
+| `T193` | `B15` | Narrator | A few hours later, U.S. bombers did the heavy excavation. | `T193_narrator_b15_07.mp3` |
+| `T194` | `B15` | Narrator | Afterward, engineers and youth volunteers walked out and gathered fresh gravel for the road. | `T194_narrator_b15_08.mp3` |
+| `T195` | `B15` | Narrator | One senior Vietnamese road engineer later joked about it as getting American help with road construction — basically outsourcing the excavation to the U.S. | `T195_narrator_b15_09.mp3` |
+| `T196` | `B15` | Narrator | Air Force. | `T196_narrator_b15_10.mp3` |
+| `T197` | `B15` | Narrator | Occasionally, a decoy lured bombs into a stretch of stream... and crews called the stunned fish dinner. | `T197_narrator_b15_11.mp3` |
+| `T198` | `B15` | Narrator | That is why, bizarre as it sounds, there were afternoons under the bombs when trail crews genuinely hoped the jets would show up. | `T198_narrator_b15_12.mp3` |
+| `T199` | `B15` | Narrator | And when they learned the chemical sniffers hunted ammonia in human urine? | `T199_narrator_b15_13.mp3` |
+| `T200` | `B15` | Narrator | Word spread fast: use bottles and buckets, carry them well away from camp, and leave them in empty clearings, on rock ridges, or near gun pits. | `T200_narrator_b15_14.mp3` |
+| `T201` | `B15` | Narrator | Remarkably, American sources noted the same game. | `T201_narrator_b15_15.mp3` |
+| `T202` | `B15` | Narrator | An Air Force Association article later reported that North Vietnamese forces damaged sensors, spoofed readings, herded wildlife down trails, and even hung buckets of urine in trees to fool the people sniffers. | `T202_narrator_b15_16.mp3` |
+| `T203` | `B15` | Narrator | Two sides. | `T203_narrator_b15_17.mp3` |
+| `T204` | `B15` | Narrator | Two completely separate sets of records. | `T204_narrator_b15_18.mp3` |
+| `T205` | `B15` | Narrator | Telling the exact same story. | `T205_narrator_b15_19.mp3` |
+| `T206` | `B16` | Narrator | So what did the scoreboard look like from the American side? | `T206_narrator_b16_01.mp3` |
+| `T207` | `B16` | Narrator | Honestly... fantastic. | `T207_narrator_b16_02.mp3` |
+| `T208` | `B16` | Narrator | According to Seventh Air Force figures later cited in the Air Force Association journal, the dry season of nineteen sixty-eight to sixty-nine tallied roughly six thousand trucks destroyed or damaged. | `T208_narrator_b16_03.mp3` |
+| `T209` | `B16` | Narrator | The next season jumped to ten thousand. | `T209_narrator_b16_04.mp3` |
+| `T210` | `B16` | Narrator | Nineteen seventy to seventy-one hit twenty thousand. | `T210_narrator_b16_05.mp3` |
+| `T211` | `B16` | Narrator | Every year, a prettier chart. | `T211_narrator_b16_06.mp3` |
+| `T212` | `B16` | Narrator | Reality? | `T212_narrator_b16_07.mp3` |
+| `T213` | `B16` | Narrator | Less cooperative. | `T213_narrator_b16_08.mp3` |
+| `T214` | `B16` | Narrator | Back in Washington, plenty of people stopped buying it. | `T214_narrator_b16_09.mp3` |
+| `T215` | `B16` | Narrator | Senate investigators routinely knocked thirty percent off the Air Force's count. | `T215_narrator_b16_10.mp3` |
+| `T216` | `B16` | Narrator | C-I-A and Defense Intelligence Agency analysts went much further — slicing off roughly seventy-five percent. | `T216_narrator_b16_11.mp3` |
+| `T217` | `B16` | Narrator | Four trucks claimed; one believed. | `T217_narrator_b16_12.mp3` |
+| `T218` | `B16` | Narrator | Vietnamese military press citing American analyses even pointed to stretches where total trucks claimed destroyed exceeded C-I-A estimates of how many North Vietnam even possessed. | `T218_narrator_b16_13.mp3` |
+| `T219` | `B16` | Narrator | Later historians have argued North Vietnamese truck imports roughly tracked reported losses — though even those summaries admit correlation doesn't prove every tally was real. | `T219_narrator_b16_14.mp3` |
+| `T220` | `B16` | Narrator | Inside Nakhon Phanom, after all, the glowing worm was just a blip of light. | `T220_narrator_b16_15.mp3` |
+| `T221` | `B16` | Narrator | It didn't wear a nametag telling anyone whether it was a convoy carrying shells... or a transistor radio running off a generator. | `T221_narrator_b16_16.mp3` |
+| `T222` | `B17` | Narrator | Meanwhile, out on the ground, the trail didn't shrink. | `T222_narrator_b17_01.mp3` |
+| `T223` | `B17` | Narrator | It multiplied. | `T223_narrator_b17_02.mp3` |
+| `T224` | `B17` | Narrator | American records themselves noted that at the height of the bombing, engineers were opening one to two new miles of road every single day — roughly one point six to over three kilometers. | `T224_narrator_b17_03.mp3` |
+| `T225` | `B17` | Narrator | Bomb one stretch, a bypass appeared. | `T225_narrator_b17_04.mp3` |
+| `T226` | `B17` | Narrator | Expose an old road, a new one was already waiting. | `T226_narrator_b17_05.mp3` |
+| `T227` | `B17` | Narrator | And quietly, Trail Command built something aerial eyes struggled to spot at all: the "closed road" network along the western Truong Son — routes cut completely beneath thick canopy, camouflaged tightly enough for trucks to roll in broad daylight. | `T227_narrator_b17_06.mp3` |
+| `T228` | `B17` | Narrator | Lieutenant General Dong Si Nguyen, who commanded the trail, later recalled how they paired it with deception by nineteen seventy-two. | `T228_narrator_b17_07.mp3` |
+| `T229` | `B17` | Narrator | Supply trucks ran by day under the trees. | `T229_narrator_b17_08.mp3` |
+| `T230` | `B17` | Narrator | Meanwhile, on the exposed old roads at night, crews lined up car batteries wired to dim bulbs, spaced just like convoy blackout lamps. | `T230_narrator_b17_09.mp3` |
+| `T231` | `B17` | Narrator | From above, it looked like a busy column heading south. | `T231_narrator_b17_10.mp3` |
+| `T232` | `B17` | Narrator | Planes duly bombed the batteries. | `T232_narrator_b17_11.mp3` |
+| `T233` | `B18` | Narrator | In March nineteen seventy-two, the last phase of Commando Hunt wrapped up — just as North Vietnam launched its massive nineteen seventy-two offensive across the South. | `T233_narrator_b18_01.mp3` |
+| `T234` | `B18` | Narrator | More than three years of glowing charts hadn't stopped ammunition, fuel, or tens of thousands of troops from reaching the front. | `T234_narrator_b18_02.mp3` |
+| `T235` | `B18` | Narrator | That same year, the smaller successor program replacing Batcat was canceled. | `T235_narrator_b18_03.mp3` |
+| `T236` | `B18` | Narrator | Igloo White faded out over the trail. | `T236_narrator_b18_04.mp3` |
+| `T237` | `B18` | Narrator | After the Paris Peace Accords were signed in early nineteen seventy-three, the McNamara Line officially went dark. | `T237_narrator_b18_05.mp3` |
+| `T238` | `B18` | Narrator | The giant I-B-M mainframes at Nakhon Phanom were unbolted and flown back to the United States. | `T238_narrator_b18_06.mp3` |
+| `T239` | `B18` | Narrator | The building once hailed as the largest in Southeast Asia turned off its lights. | `T239_narrator_b18_07.mp3` |
+| `T240` | `B18` | Narrator | The road outside didn't. | `T240_narrator_b18_08.mp3` |
+| `T241` | `B18` | Narrator | According to Vietnamese military press, across the war the trail absorbed nearly four million tons of bombs — yet still expanded into a network approaching twenty thousand kilometers, moving over a million tons of cargo and hundreds of thousands of troops south. | `T241_narrator_b18_09.mp3` |
+| `T242` | `B19` | Narrator | So back to where we started. | `T242_narrator_b19_01.mp3` |
+| `T243` | `B19` | Narrator | How did a roughly billion-dollar electronic fence end up taking orders from a transistor radio? | `T243_narrator_b19_02.mp3` |
+| `T244` | `B19` | Narrator | Because it was built on a belief that everything in war can be measured, counted, and calculated. | `T244_narrator_b19_03.mp3` |
+| `T245` | `B19` | Narrator | It could measure vibration. | `T245_narrator_b19_04.mp3` |
+| `T246` | `B19` | Narrator | It could count blips. | `T246_narrator_b19_05.mp3` |
+| `T247` | `B19` | Narrator | It could predict where a glowing worm might creep in five minutes. | `T247_narrator_b19_06.mp3` |
+| `T248` | `B19` | Narrator | It couldn't measure an engineer willing to crack open a strange tube in the mud just to understand it. | `T248_narrator_b19_07.mp3` |
+| `T249` | `B19` | Narrator | It couldn't calculate three nights of quiet patience beside a buzzing radio. | `T249_narrator_b19_08.mp3` |
+| `T250` | `B19` | Narrator | And it never saw the new roads opening beneath its own ears. | `T250_narrator_b19_09.mp3` |
+| `T251` | `B19` | Narrator | As for Nguyen Ba Tong — he stayed on the trail. | `T251_narrator_b19_10.mp3` |
+| `T252` | `B19` | Narrator | In March nineteen seventy-one, during the fierce Route Nine–Southern Laos campaign, he hauled a pack of explosives up to blast a burning ammo truck off the road so the convoy behind could get through. | `T252_narrator_b19_11.mp3` |
+| `T253` | `B19` | Narrator | He was named a Hero of the Armed Forces that same year, and later rose to Major General and political commissar of the Twelfth Army Corps — the unit carrying the trail's legacy. | `T253_narrator_b19_12.mp3` |
+| `T254` | `B20` | Narrator | Today, if you walk into the Vietnam Military History Museum or the Ho Chi Minh Trail Museum, you can still see those tropical trees sitting quietly behind glass — just silent green metal tubes with fanned-out wires. | `T254_narrator_b20_01.mp3` |
+| `T255` | `B20` | Narrator | Looking at them, it's hard to picture them as the nervous system of one of the most expensive machines the United States brought to the war. | `T255_narrator_b20_02.mp3` |
+| `T256` | `B20` | Narrator | Next time you see one, picture an afternoon in April nineteen seventy at a choke point called U Bo. | `T256_narrator_b20_03.mp3` |
+| `T257` | `B20` | Narrator | Nearly a billion dollars a year to hear every sound in the jungle... outsmarted by a little fake noise coming off a transistor radio. | `T257_narrator_b20_04.mp3` |
+| `T258` | `B20` | Narrator | So what really decided a duel like that — the machine, or the minds trying to read each other across it? | `T258_narrator_b20_05.mp3` |
+| `T259` | `B20` | Narrator | Let us know in the comments. | `T259_narrator_b20_06.mp3` |
 
 ---
 
@@ -565,7 +570,7 @@ Muscle Shoals for the stretch over Laos.
 
 **`T48`** → `T48_narrator_b05_07.mp3`
 ```text
-If you were trying to keep it secret, changing the label every few months certainly helped confuse the filing cabinet.
+Nothing says top secret quite like rebranding the folder every few months — which, if nothing else, kept the filing cabinet guessing.
 ```
 
 **`T49`** → `T49_narrator_b05_08.mp3`
@@ -726,904 +731,929 @@ In nineteen seventy-one, an Air Force officer summed up the mood to the Armed Fo
 
 **`T79`** → `T79_narrator_b08_02.mp3`
 ```text
-American records even note a sensor disguised to look like dog droppings — designed to sit right on the trail and blend in.
+Engineers even built a sensor disguised as dog droppings, meant to sit right on the trail and blend in.
 ```
 
 **`T80`** → `T80_narrator_b08_03.mp3`
 ```text
-The project had to be scrapped once somebody remembered a tiny biological detail.
+Slight catch.
 ```
 
 **`T81`** → `T81_narrator_b08_04.mp3`
 ```text
-There weren't any dogs walking the Ho Chi Minh Trail.
+Nobody checked if there were actually any dogs walking the Ho Chi Minh Trail.
 ```
 
 **`T82`** → `T82_narrator_b08_05.mp3`
 ```text
-Still, back in late nineteen sixty-seven, nobody was laughing.
+There weren't.
 ```
 
 **`T83`** → `T83_narrator_b08_06.mp3`
+```text
+Still, back in late nineteen sixty-seven, nobody was laughing.
+```
+
+**`T84`** → `T84_narrator_b08_07.mp3`
 ```text
 The machine was plugged in, and its first real test was about to begin.
 ```
 
 ### `B09`
 
-**`T84`** → `T84_narrator_b09_01.mp3`
+**`T85`** → `T85_narrator_b09_01.mp3`
 ```text
 In the summer of nineteen sixty-seven, U.S.
 ```
 
-**`T85`** → `T85_narrator_b09_02.mp3`
+**`T86`** → `T86_narrator_b09_02.mp3`
 ```text
 Marines began clearing earth and stringing wire for Dye Marker along the D-M-Z.
 ```
 
-**`T86`** → `T86_narrator_b09_03.mp3`
+**`T87`** → `T87_narrator_b09_03.mp3`
 ```text
 At its western anchor sat Khe Sanh.
 ```
 
-**`T87`** → `T87_narrator_b09_04.mp3`
+**`T88`** → `T88_narrator_b09_04.mp3`
 ```text
 When heavy fighting broke out around the base in January nineteen sixty-eight, sensors meant for the barrier were dropped around the perimeter instead.
 ```
 
-**`T88`** → `T88_narrator_b09_05.mp3`
+**`T89`** → `T89_narrator_b09_05.mp3`
 ```text
 American accounts later credited them with helping warn defenders during weeks of siege.
 ```
 
-**`T89`** → `T89_narrator_b09_06.mp3`
+**`T90`** → `T90_narrator_b09_06.mp3`
 ```text
 The physical wall along the D-M-Z, though, never got finished.
 ```
 
-**`T90`** → `T90_narrator_b09_07.mp3`
+**`T91`** → `T91_narrator_b09_07.mp3`
 ```text
 On February twenty-ninth, nineteen sixty-eight, Robert McNamara stepped down as Defense Secretary.
 ```
 
-**`T91`** → `T91_narrator_b09_08.mp3`
+**`T92`** → `T92_narrator_b09_08.mp3`
 ```text
 That summer, Marines dismantled and withdrew from Khe Sanh.
 ```
 
-**`T92`** → `T92_narrator_b09_09.mp3`
+**`T93`** → `T93_narrator_b09_09.mp3`
 ```text
 In March nineteen sixty-nine, his successor, Melvin Laird, officially shelved the D-M-Z barrier, admitting it hadn't lived up to expectations.
 ```
 
-**`T93`** → `T93_narrator_b09_10.mp3`
+**`T94`** → `T94_narrator_b09_10.mp3`
 ```text
 You might think the electronic war died right there.
 ```
 
-**`T94`** → `T94_narrator_b09_11.mp3`
+**`T95`** → `T95_narrator_b09_11.mp3`
 ```text
 It didn't.
 ```
 
-**`T95`** → `T95_narrator_b09_12.mp3`
+**`T96`** → `T96_narrator_b09_12.mp3`
 ```text
 The half running through Laos actually grew much bigger.
 ```
 
-**`T96`** → `T96_narrator_b09_13.mp3`
+**`T97`** → `T97_narrator_b09_13.mp3`
 ```text
 On November first, nineteen sixty-eight, Washington halted bombing over North Vietnam.
 ```
 
-**`T97`** → `T97_narrator_b09_14.mp3`
+**`T98`** → `T98_narrator_b09_14.mp3`
 ```text
 Hundreds of aircraft suddenly needed targets, and two weeks later, they pivoted onto the strip of southern Laos where the trail ran.
 ```
 
-**`T98`** → `T98_narrator_b09_15.mp3`
+**`T99`** → `T99_narrator_b09_15.mp3`
 ```text
 The new campaign was called Commando Hunt — seven back-to-back phases spanning more than three years, rotating with the monsoon.
 ```
 
-**`T99`** → `T99_narrator_b09_16.mp3`
+**`T100`** → `T100_narrator_b09_16.mp3`
 ```text
 Alongside the sensors came gunships like the A-C-one-thirty and A-C-one-nineteen-K, hunting trucks at night with forty-millimeter cannons circling overhead.
 ```
 
-**`T100`** → `T100_narrator_b09_17.mp3`
+**`T101`** → `T101_narrator_b09_17.mp3`
 ```text
 By October nineteen sixty-nine, Army Chief of Staff William Westmoreland told a military audience that on the battlefield of the future, enemy forces could be located, tracked, and hit almost instantaneously by data links and automated fire control.
 ```
 
-**`T101`** → `T101_narrator_b09_18.mp3`
+**`T102`** → `T102_narrator_b09_18.mp3`
 ```text
 He spoke as if the future had already arrived — right there on the Ho Chi Minh Trail.
 ```
 
 ### `B10`
 
-**`T102`** → `T102_narrator_b10_01.mp3`
+**`T103`** → `T103_narrator_b10_01.mp3`
 ```text
 Now let's switch seats.
 ```
 
-**`T103`** → `T103_narrator_b10_02.mp3`
+**`T104`** → `T104_narrator_b10_02.mp3`
 ```text
 Step out of that air-conditioned command building in Thailand, cross the Mekong River, and drop into the dark jungle along the Truong Son range.
 ```
 
-**`T104`** → `T104_narrator_b10_03.mp3`
+**`T105`** → `T105_narrator_b10_03.mp3`
 ```text
 The supply network was born on May nineteenth, nineteen fifty-nine, when Group Five-Fifty-Nine was ordered to open a corridor from North to South.
 ```
 
-**`T105`** → `T105_narrator_b10_04.mp3`
+**`T106`** → `T106_narrator_b10_04.mp3`
 ```text
 At first, it was just foot trails and porters.
 ```
 
-**`T106`** → `T106_narrator_b10_05.mp3`
+**`T107`** → `T107_narrator_b10_05.mp3`
 ```text
 From nineteen sixty-one on, it shifted west across the ridge into Laos, widening into a sprawling web of truck roads.
 ```
 
-**`T107`** → `T107_narrator_b10_06.mp3`
+**`T108`** → `T108_narrator_b10_06.mp3`
 ```text
 Soldiers along the trail lived by a simple rule: walk without leaving tracks, cook without smoke, speak without a sound.
 ```
 
-**`T108`** → `T108_narrator_b10_07.mp3`
+**`T109`** → `T109_narrator_b10_07.mp3`
 ```text
 For years, that kept them hidden from eyes in the sky.
 ```
 
-**`T109`** → `T109_narrator_b10_08.mp3`
+**`T110`** → `T110_narrator_b10_08.mp3`
 ```text
 Now, though, the sky wasn't just watching.
 ```
 
-**`T110`** → `T110_narrator_b10_09.mp3`
+**`T111`** → `T111_narrator_b10_09.mp3`
 ```text
 It was listening.
 ```
 
 ### `B11`
 
-**`T111`** → `T111_narrator_b11_01.mp3`
+**`T112`** → `T112_narrator_b11_01.mp3`
 ```text
 Picture driving a supply truck loaded with ammunition in early nineteen sixty-eight.
 ```
 
-**`T112`** → `T112_narrator_b11_02.mp3`
+**`T113`** → `T113_narrator_b11_02.mp3`
 ```text
 Headlights blacked out.
 ```
 
-**`T113`** → `T113_narrator_b11_03.mp3`
+**`T114`** → `T114_narrator_b11_03.mp3`
 ```text
 Only a dim blackout lamp brushing the mud beneath your bumper.
 ```
 
-**`T114`** → `T114_narrator_b11_04.mp3`
+**`T115`** → `T115_narrator_b11_04.mp3`
 ```text
 You're trying to clear a choke point before sunrise.
 ```
 
-**`T115`** → `T115_narrator_b11_05.mp3`
+**`T116`** → `T116_narrator_b11_05.mp3`
 ```text
 You hear planes, but you can't see them.
 ```
 
-**`T116`** → `T116_narrator_b11_06.mp3`
+**`T117`** → `T117_narrator_b11_06.mp3`
 ```text
 What you don't know is that a few dozen meters away, a leafless green stick tucked in the brush just recorded your engine.
 ```
 
-**`T117`** → `T117_narrator_b11_07.mp3`
+**`T118`** → `T118_narrator_b11_07.mp3`
 ```text
 Minutes later, bombs drop onto the very stretch of road ahead of you.
 ```
 
-**`T118`** → `T118_narrator_b11_08.mp3`
+**`T119`** → `T119_narrator_b11_08.mp3`
 ```text
 According to later recollections by trail veterans in Vietnamese military press, those early months hit hard.
 ```
 
-**`T119`** → `T119_narrator_b11_09.mp3`
+**`T120`** → `T120_narrator_b11_09.mp3`
 ```text
 Convoys were struck.
 ```
 
-**`T120`** → `T120_narrator_b11_10.mp3`
+**`T121`** → `T121_narrator_b11_10.mp3`
 ```text
 Crews were killed or wounded by an informant nobody could spot.
 ```
 
-**`T121`** → `T121_narrator_b11_11.mp3`
+**`T122`** → `T122_narrator_b11_11.mp3`
 ```text
 Because American planes dropped everything — demolition bombs, cluster munitions, delayed-action bombs, magnetic mines, leaflets — a plastic tube sticking out of the dirt barely registered.
 ```
 
-**`T122`** → `T122_narrator_b11_12.mp3`
+**`T123`** → `T123_narrator_b11_12.mp3`
 ```text
 It didn't explode.
 ```
 
-**`T123`** → `T123_narrator_b11_13.mp3`
+**`T124`** → `T124_narrator_b11_13.mp3`
 ```text
 It didn't burn.
 ```
 
-**`T124`** → `T124_narrator_b11_14.mp3`
+**`T125`** → `T125_narrator_b11_14.mp3`
 ```text
 It just stood quietly and listened.
 ```
 
-**`T125`** → `T125_narrator_b11_15.mp3`
+**`T126`** → `T126_narrator_b11_15.mp3`
 ```text
 Back in Nakhon Phanom, the glowing worms kept crawling across the screens every night, and every morning the reports grew thicker.
 ```
 
-**`T126`** → `T126_narrator_b11_16.mp3`
+**`T127`** → `T127_narrator_b11_16.mp3`
 ```text
 Darkness had always been the trail's greatest ally.
 ```
 
-**`T127`** → `T127_narrator_b11_17.mp3`
+**`T128`** → `T128_narrator_b11_17.mp3`
 ```text
 Canopy had always been its camouflage.
 ```
 
-**`T128`** → `T128_narrator_b11_18.mp3`
+**`T129`** → `T129_narrator_b11_18.mp3`
 ```text
 Now, it looked like both had been stripped away.
 ```
 
 ### `B12`
 
-**`T129`** → `T129_narrator_b12_01.mp3`
+**`T130`** → `T130_narrator_b12_01.mp3`
 ```text
 There was just one flaw the scientists of Jason and the officers in Thailand hadn't priced in.
 ```
 
-**`T130`** → `T130_narrator_b12_02.mp3`
+**`T131`** → `T131_narrator_b12_02.mp3`
 ```text
 A microphone hears everything.
 ```
 
-**`T131`** → `T131_narrator_b12_03.mp3`
+**`T132`** → `T132_narrator_b12_03.mp3`
 ```text
 It cannot tell what is real from what is staged.
 ```
 
-**`T132`** → `T132_narrator_b12_04.mp3`
+**`T133`** → `T133_narrator_b12_04.mp3`
 ```text
 And one of the men who proved it was a young engineer raised in Lang Son named Nguyen Ba Tong.
 ```
 
-**`T133`** → `T133_narrator_b12_05.mp3`
+**`T134`** → `T134_narrator_b12_05.mp3`
 ```text
 Born in nineteen forty-six, he left school after seventh grade to volunteer for an anti-aircraft unit.
 ```
 
-**`T134`** → `T134_narrator_b12_06.mp3`
+**`T135`** → `T135_narrator_b12_06.mp3`
 ```text
 In nineteen sixty-eight, while marching south as infantry, his battalion was reassigned on the trail as the Second Battalion of the Ninety-Eighth Engineering Regiment, Group Five-Fifty-Nine.
 ```
 
-**`T135`** → `T135_narrator_b12_07.mp3`
+**`T136`** → `T136_narrator_b12_07.mp3`
 ```text
 Their job was brutal and relentless: cut bypass roads, clear unexploded ordnance, fill craters, haul out the wounded, and guide trucks past choke points after dark.
 ```
 
-**`T136`** → `T136_narrator_b12_08.mp3`
+**`T137`** → `T137_narrator_b12_08.mp3`
 ```text
 On April third, nineteen seventy — at a choke point called U Bo — American strike planes and B-fifty-twos hammered the area in three waves.
 ```
 
-**`T137`** → `T137_narrator_b12_09.mp3`
+**`T138`** → `T138_narrator_b12_09.mp3`
 ```text
 Around five in the afternoon, two F-four Phantoms swept over and dropped four objects about two hundred meters from his unit's observation post.
 ```
 
-**`T138`** → `T138_narrator_b12_10.mp3`
+**`T139`** → `T139_narrator_b12_10.mp3`
 ```text
 No explosion.
 ```
 
-**`T139`** → `T139_narrator_b12_11.mp3`
+**`T140`** → `T140_narrator_b12_11.mp3`
 ```text
 Silence.
 ```
 
-**`T140`** → `T140_narrator_b12_12.mp3`
+**`T141`** → `T141_narrator_b12_12.mp3`
 ```text
 Their platoon leader ordered a check — with one strict warning: leave every piece of metal behind.
 ```
 
-**`T141`** → `T141_narrator_b12_13.mp3`
+**`T142`** → `T142_narrator_b12_13.mp3`
 ```text
 Whatever had just dropped could be a magnetic or delayed-action bomb.
 ```
 
-**`T142`** → `T142_narrator_b12_14.mp3`
+**`T143`** → `T143_narrator_b12_14.mp3`
 ```text
 One knife, one iron shovel nearby, and it could blow.
 ```
 
 ### `B13`
 
-**`T143`** → `T143_narrator_b13_01.mp3`
+**`T144`** → `T144_narrator_b13_01.mp3`
 ```text
 Tong and his squad crept out, following the drop line.
 ```
 
-**`T144`** → `T144_narrator_b13_02.mp3`
+**`T145`** → `T145_narrator_b13_02.mp3`
 ```text
 No craters.
 ```
 
-**`T145`** → `T145_narrator_b13_03.mp3`
+**`T146`** → `T146_narrator_b13_03.mp3`
 ```text
 No tail fins.
 ```
 
-**`T146`** → `T146_narrator_b13_04.mp3`
+**`T147`** → `T147_narrator_b13_04.mp3`
 ```text
 Just shattered trunks from the afternoon raids.
 ```
 
-**`T147`** → `T147_narrator_b13_05.mp3`
+**`T148`** → `T148_narrator_b13_05.mp3`
 ```text
 Then he spotted it: a strange, leafless green shaft standing upright, bristling with stiff wires like antennas.
 ```
 
-**`T148`** → `T148_narrator_b13_06.mp3`
+**`T149`** → `T149_narrator_b13_06.mp3`
 ```text
 He had no idea what it was — only that no jungle grew one of those.
 ```
 
-**`T149`** → `T149_narrator_b13_07.mp3`
+**`T150`** → `T150_narrator_b13_07.mp3`
 ```text
 He sent word back.
 ```
 
-**`T150`** → `T150_narrator_b13_08.mp3`
+**`T151`** → `T151_narrator_b13_08.mp3`
 ```text
 The order came fast: those are tropical trees — find every single one and tie the antennas down so they can't pick up sound.
 ```
 
-**`T151`** → `T151_narrator_b13_09.mp3`
+**`T152`** → `T152_narrator_b13_09.mp3`
 ```text
 Tong tore his own undershirt into strips and wrapped each antenna cluster tight.
 ```
 
-**`T152`** → `T152_narrator_b13_10.mp3`
+**`T153`** → `T153_narrator_b13_10.mp3`
 ```text
 One, two, three, four.
 ```
 
-**`T153`** → `T153_narrator_b13_11.mp3`
+**`T154`** → `T154_narrator_b13_11.mp3`
 ```text
 All four devices secured before seven that evening — just as the first truck of the night convoy groaned up the ridge.
 ```
 
-**`T154`** → `T154_narrator_b13_12.mp3`
+**`T155`** → `T155_narrator_b13_12.mp3`
 ```text
 The next day, Tong did something daring.
 ```
 
-**`T155`** → `T155_narrator_b13_13.mp3`
+**`T156`** → `T156_narrator_b13_13.mp3`
 ```text
 He split one of the tubes open to see what made it tick.
 ```
 
-**`T156`** → `T156_narrator_b13_14.mp3`
+**`T157`** → `T157_narrator_b13_14.mp3`
 ```text
 Inside, as he later described it, were three layers of electronics encased in hard resin, a heavy battery pack, and a microphone wired to four antennas — one pointing straight up, three fanned out.
 ```
 
-**`T157`** → `T157_narrator_b13_15.mp3`
+**`T158`** → `T158_narrator_b13_15.mp3`
 ```text
 Vietnamese veterans' press later listed that captured unit at roughly one point two meters tall, weighing nearly eight and a half kilos, with a battery good for over two months.
 ```
 
-**`T158`** → `T158_narrator_b13_16.mp3`
+**`T159`** → `T159_narrator_b13_16.mp3`
 ```text
 An ear that never slept.
 ```
 
-**`T159`** → `T159_narrator_b13_17.mp3`
+**`T160`** → `T160_narrator_b13_17.mp3`
 ```text
 Still... only an ear.
 ```
 
-**`T160`** → `T160_narrator_b13_18.mp3`
+**`T161`** → `T161_narrator_b13_18.mp3`
 ```text
 It could hear a noise.
 ```
 
-**`T161`** → `T161_narrator_b13_19.mp3`
+**`T162`** → `T162_narrator_b13_19.mp3`
 ```text
 It couldn't see who made it.
 ```
 
 ### `B14`
 
-**`T162`** → `T162_narrator_b14_01.mp3`
+**`T163`** → `T163_narrator_b14_01.mp3`
 ```text
 And right there, an audacious thought clicked into place.
 ```
 
-**`T163`** → `T163_narrator_b14_02.mp3`
+**`T164`** → `T164_narrator_b14_02.mp3`
 ```text
 If this ear only listens... why not tell it a story?
 ```
 
-**`T164`** → `T164_narrator_b14_03.mp3`
+**`T165`** → `T165_narrator_b14_03.mp3`
 ```text
 Tong pitched the idea to his commander.
 ```
 
-**`T165`** → `T165_narrator_b14_04.mp3`
+**`T166`** → `T166_narrator_b14_04.mp3`
 ```text
 They carried three of the captured sensors back to their original spots, unwound the cloth strips, and set them beside a small portable generator and a transistor radio.
 ```
 
-**`T166`** → `T166_narrator_b14_05.mp3`
+**`T167`** → `T167_narrator_b14_05.mp3`
 ```text
 Then they waited.
 ```
 
-**`T167`** → `T167_narrator_b14_06.mp3`
+**`T168`** → `T168_narrator_b14_06.mp3`
 ```text
 At seven each evening — right when real convoys started rolling — they fired up the generator and turned the radio on until ten.
 ```
 
-**`T168`** → `T168_narrator_b14_07.mp3`
+**`T169`** → `T169_narrator_b14_07.mp3`
 ```text
 Night one.
 ```
 
-**`T169`** → `T169_narrator_b14_08.mp3`
+**`T170`** → `T170_narrator_b14_08.mp3`
 ```text
 Night two.
 ```
 
-**`T170`** → `T170_narrator_b14_09.mp3`
+**`T171`** → `T171_narrator_b14_09.mp3`
 ```text
 Night three.
 ```
 
-**`T171`** → `T171_narrator_b14_10.mp3`
+**`T172`** → `T172_narrator_b14_10.mp3`
 ```text
 While those three American sensors dutifully beamed fake noise back to Thailand, the rest of the unit quietly carved a brand-new bypass road three hundred meters away.
 ```
 
-**`T172`** → `T172_narrator_b14_11.mp3`
+**`T173`** → `T173_narrator_b14_11.mp3`
 ```text
 On day five, an O-V-ten spotter plane circled low and fired a smoke rocket right onto the sensors.
 ```
 
-**`T173`** → `T173_narrator_b14_12.mp3`
+**`T174`** → `T174_narrator_b14_12.mp3`
 ```text
 Ten minutes later, four F-fours and F-one-oh-fives screamed in.
 ```
 
-**`T174`** → `T174_narrator_b14_13.mp3`
+**`T175`** → `T175_narrator_b14_13.mp3`
 ```text
 High-explosive bombs, anti-personnel canisters, defoliation.
 ```
 
-**`T175`** → `T175_narrator_b14_14.mp3`
+**`T176`** → `T176_narrator_b14_14.mp3`
 ```text
 Then a second wave.
 ```
 
-**`T176`** → `T176_narrator_b14_15.mp3`
+**`T177`** → `T177_narrator_b14_15.mp3`
 ```text
 Then a third.
 ```
 
-**`T177`** → `T177_narrator_b14_16.mp3`
+**`T178`** → `T178_narrator_b14_16.mp3`
 ```text
 Three full bombing raids hammered an empty patch of forest.
 ```
 
-**`T178`** → `T178_narrator_b14_17.mp3`
+**`T179`** → `T179_narrator_b14_17.mp3`
 ```text
 No trucks.
 ```
 
-**`T179`** → `T179_narrator_b14_18.mp3`
+**`T180`** → `T180_narrator_b14_18.mp3`
 ```text
 No soldiers.
 ```
 
-**`T180`** → `T180_narrator_b14_19.mp3`
+**`T181`** → `T181_narrator_b14_19.mp3`
 ```text
 That night, the real convoy rolled quietly past, three hundred meters away.
 ```
 
-**`T181`** → `T181_narrator_b14_20.mp3`
+**`T182`** → `T182_narrator_b14_20.mp3`
 ```text
-Back in Nakhon Phanom, the glowing worm probably vanished from the screen right on schedule.
+Back in Nakhon Phanom, the glowing worm blinked out right on schedule.
 ```
 
-**`T182`** → `T182_narrator_b14_21.mp3`
+**`T183`** → `T183_narrator_b14_21.mp3`
 ```text
-Another report probably went into the stack.
+Mission accomplished on paper.
 ```
 
-**`T183`** → `T183_narrator_b14_22.mp3`
+**`T184`** → `T184_narrator_b14_22.mp3`
 ```text
-Yet in the dirt, they hadn't scratched a single truck.
+Down in the mud?
 ```
 
-**`T184`** → `T184_narrator_b14_23.mp3`
+**`T185`** → `T185_narrator_b14_23.mp3`
+```text
+They hadn't scratched a single truck.
+```
+
+**`T186`** → `T186_narrator_b14_24.mp3`
 ```text
 There's an old Vietnamese saying for a moment like that: using your opponent's own stick to hit them back.
 ```
 
 ### `B15`
 
-**`T185`** → `T185_narrator_b15_01.mp3`
+**`T187`** → `T187_narrator_b15_01.mp3`
 ```text
 U Bo wasn't the only place it happened.
 ```
 
-**`T186`** → `T186_narrator_b15_02.mp3`
+**`T188`** → `T188_narrator_b15_02.mp3`
 ```text
 Once crews across the trail figured out how the tropical tree worked, they started playing the billion-dollar system like an instrument.
 ```
 
-**`T187`** → `T187_narrator_b15_03.mp3`
+**`T189`** → `T189_narrator_b15_03.mp3`
 ```text
 Sometimes they planted sensors near anti-aircraft batteries, made noise, and waited for strike planes to dive straight into a prepared trap.
 ```
 
-**`T188`** → `T188_narrator_b15_04.mp3`
+**`T190`** → `T190_narrator_b15_04.mp3`
 ```text
 Even better — and this is the detail that makes historians grin — road crews desperately needed crushed rock to reinforce muddy stretches.
 ```
 
-**`T189`** → `T189_narrator_b15_05.mp3`
+**`T191`** → `T191_narrator_b15_05.mp3`
 ```text
 In solid stone ridges, all they had were picks and shovels, and blasting charges risked giving away their position.
 ```
 
-**`T190`** → `T190_narrator_b15_06.mp3`
+**`T192`** → `T192_narrator_b15_06.mp3`
 ```text
 So engineers simply carried a tropical tree up to the exact rocky cliff they wanted broken, unwrapped the antennas, and tied beside it a small engine, a radio... or sometimes even a live rat kept rustling around.
 ```
 
-**`T191`** → `T191_narrator_b15_07.mp3`
+**`T193`** → `T193_narrator_b15_07.mp3`
 ```text
 A few hours later, U.S. bombers did the heavy excavation.
 ```
 
-**`T192`** → `T192_narrator_b15_08.mp3`
+**`T194`** → `T194_narrator_b15_08.mp3`
 ```text
 Afterward, engineers and youth volunteers walked out and gathered fresh gravel for the road.
 ```
 
-**`T193`** → `T193_narrator_b15_09.mp3`
+**`T195`** → `T195_narrator_b15_09.mp3`
 ```text
-One senior Vietnamese road engineer later joked about it as getting American help with road construction — faster than pickaxes by a mile.
+One senior Vietnamese road engineer later joked about it as getting American help with road construction — basically outsourcing the excavation to the U.S.
 ```
 
-**`T194`** → `T194_narrator_b15_10.mp3`
+**`T196`** → `T196_narrator_b15_10.mp3`
 ```text
-Occasionally, a decoy lured bombs into a stretch of stream, leaving crews to collect stunned fish for dinner.
+Air Force.
 ```
 
-**`T195`** → `T195_narrator_b15_11.mp3`
+**`T197`** → `T197_narrator_b15_11.mp3`
+```text
+Occasionally, a decoy lured bombs into a stretch of stream... and crews called the stunned fish dinner.
+```
+
+**`T198`** → `T198_narrator_b15_12.mp3`
 ```text
 That is why, bizarre as it sounds, there were afternoons under the bombs when trail crews genuinely hoped the jets would show up.
 ```
 
-**`T196`** → `T196_narrator_b15_12.mp3`
+**`T199`** → `T199_narrator_b15_13.mp3`
 ```text
 And when they learned the chemical sniffers hunted ammonia in human urine?
 ```
 
-**`T197`** → `T197_narrator_b15_13.mp3`
+**`T200`** → `T200_narrator_b15_14.mp3`
 ```text
 Word spread fast: use bottles and buckets, carry them well away from camp, and leave them in empty clearings, on rock ridges, or near gun pits.
 ```
 
-**`T198`** → `T198_narrator_b15_14.mp3`
+**`T201`** → `T201_narrator_b15_15.mp3`
 ```text
 Remarkably, American sources noted the same game.
 ```
 
-**`T199`** → `T199_narrator_b15_15.mp3`
+**`T202`** → `T202_narrator_b15_16.mp3`
 ```text
 An Air Force Association article later reported that North Vietnamese forces damaged sensors, spoofed readings, herded wildlife down trails, and even hung buckets of urine in trees to fool the people sniffers.
 ```
 
-**`T200`** → `T200_narrator_b15_16.mp3`
+**`T203`** → `T203_narrator_b15_17.mp3`
 ```text
 Two sides.
 ```
 
-**`T201`** → `T201_narrator_b15_17.mp3`
+**`T204`** → `T204_narrator_b15_18.mp3`
 ```text
 Two completely separate sets of records.
 ```
 
-**`T202`** → `T202_narrator_b15_18.mp3`
+**`T205`** → `T205_narrator_b15_19.mp3`
 ```text
 Telling the exact same story.
 ```
 
 ### `B16`
 
-**`T203`** → `T203_narrator_b16_01.mp3`
+**`T206`** → `T206_narrator_b16_01.mp3`
 ```text
 So what did the scoreboard look like from the American side?
 ```
 
-**`T204`** → `T204_narrator_b16_02.mp3`
+**`T207`** → `T207_narrator_b16_02.mp3`
 ```text
 Honestly... fantastic.
 ```
 
-**`T205`** → `T205_narrator_b16_03.mp3`
+**`T208`** → `T208_narrator_b16_03.mp3`
 ```text
 According to Seventh Air Force figures later cited in the Air Force Association journal, the dry season of nineteen sixty-eight to sixty-nine tallied roughly six thousand trucks destroyed or damaged.
 ```
 
-**`T206`** → `T206_narrator_b16_04.mp3`
+**`T209`** → `T209_narrator_b16_04.mp3`
 ```text
 The next season jumped to ten thousand.
 ```
 
-**`T207`** → `T207_narrator_b16_05.mp3`
+**`T210`** → `T210_narrator_b16_05.mp3`
 ```text
 Nineteen seventy to seventy-one hit twenty thousand.
 ```
 
-**`T208`** → `T208_narrator_b16_06.mp3`
+**`T211`** → `T211_narrator_b16_06.mp3`
 ```text
 Every year, a prettier chart.
 ```
 
-**`T209`** → `T209_narrator_b16_07.mp3`
+**`T212`** → `T212_narrator_b16_07.mp3`
 ```text
-Yet back in Washington, plenty of people stopped buying it.
+Reality?
 ```
 
-**`T210`** → `T210_narrator_b16_08.mp3`
+**`T213`** → `T213_narrator_b16_08.mp3`
+```text
+Less cooperative.
+```
+
+**`T214`** → `T214_narrator_b16_09.mp3`
+```text
+Back in Washington, plenty of people stopped buying it.
+```
+
+**`T215`** → `T215_narrator_b16_10.mp3`
 ```text
 Senate investigators routinely knocked thirty percent off the Air Force's count.
 ```
 
-**`T211`** → `T211_narrator_b16_09.mp3`
+**`T216`** → `T216_narrator_b16_11.mp3`
 ```text
 C-I-A and Defense Intelligence Agency analysts went much further — slicing off roughly seventy-five percent.
 ```
 
-**`T212`** → `T212_narrator_b16_10.mp3`
+**`T217`** → `T217_narrator_b16_12.mp3`
 ```text
 Four trucks claimed; one believed.
 ```
 
-**`T213`** → `T213_narrator_b16_11.mp3`
+**`T218`** → `T218_narrator_b16_13.mp3`
 ```text
 Vietnamese military press citing American analyses even pointed to stretches where total trucks claimed destroyed exceeded C-I-A estimates of how many North Vietnam even possessed.
 ```
 
-**`T214`** → `T214_narrator_b16_12.mp3`
+**`T219`** → `T219_narrator_b16_14.mp3`
 ```text
 Later historians have argued North Vietnamese truck imports roughly tracked reported losses — though even those summaries admit correlation doesn't prove every tally was real.
 ```
 
-**`T215`** → `T215_narrator_b16_13.mp3`
+**`T220`** → `T220_narrator_b16_15.mp3`
 ```text
 Inside Nakhon Phanom, after all, the glowing worm was just a blip of light.
 ```
 
-**`T216`** → `T216_narrator_b16_14.mp3`
+**`T221`** → `T221_narrator_b16_16.mp3`
 ```text
 It didn't wear a nametag telling anyone whether it was a convoy carrying shells... or a transistor radio running off a generator.
 ```
 
 ### `B17`
 
-**`T217`** → `T217_narrator_b17_01.mp3`
+**`T222`** → `T222_narrator_b17_01.mp3`
 ```text
 Meanwhile, out on the ground, the trail didn't shrink.
 ```
 
-**`T218`** → `T218_narrator_b17_02.mp3`
+**`T223`** → `T223_narrator_b17_02.mp3`
 ```text
 It multiplied.
 ```
 
-**`T219`** → `T219_narrator_b17_03.mp3`
+**`T224`** → `T224_narrator_b17_03.mp3`
 ```text
 American records themselves noted that at the height of the bombing, engineers were opening one to two new miles of road every single day — roughly one point six to over three kilometers.
 ```
 
-**`T220`** → `T220_narrator_b17_04.mp3`
+**`T225`** → `T225_narrator_b17_04.mp3`
 ```text
 Bomb one stretch, a bypass appeared.
 ```
 
-**`T221`** → `T221_narrator_b17_05.mp3`
+**`T226`** → `T226_narrator_b17_05.mp3`
 ```text
 Expose an old road, a new one was already waiting.
 ```
 
-**`T222`** → `T222_narrator_b17_06.mp3`
+**`T227`** → `T227_narrator_b17_06.mp3`
 ```text
 And quietly, Trail Command built something aerial eyes struggled to spot at all: the "closed road" network along the western Truong Son — routes cut completely beneath thick canopy, camouflaged tightly enough for trucks to roll in broad daylight.
 ```
 
-**`T223`** → `T223_narrator_b17_07.mp3`
+**`T228`** → `T228_narrator_b17_07.mp3`
 ```text
 Lieutenant General Dong Si Nguyen, who commanded the trail, later recalled how they paired it with deception by nineteen seventy-two.
 ```
 
-**`T224`** → `T224_narrator_b17_08.mp3`
+**`T229`** → `T229_narrator_b17_08.mp3`
 ```text
 Supply trucks ran by day under the trees.
 ```
 
-**`T225`** → `T225_narrator_b17_09.mp3`
+**`T230`** → `T230_narrator_b17_09.mp3`
 ```text
 Meanwhile, on the exposed old roads at night, crews lined up car batteries wired to dim bulbs, spaced just like convoy blackout lamps.
 ```
 
-**`T226`** → `T226_narrator_b17_10.mp3`
+**`T231`** → `T231_narrator_b17_10.mp3`
 ```text
 From above, it looked like a busy column heading south.
 ```
 
-**`T227`** → `T227_narrator_b17_11.mp3`
+**`T232`** → `T232_narrator_b17_11.mp3`
 ```text
 Planes duly bombed the batteries.
 ```
 
 ### `B18`
 
-**`T228`** → `T228_narrator_b18_01.mp3`
+**`T233`** → `T233_narrator_b18_01.mp3`
 ```text
 In March nineteen seventy-two, the last phase of Commando Hunt wrapped up — just as North Vietnam launched its massive nineteen seventy-two offensive across the South.
 ```
 
-**`T229`** → `T229_narrator_b18_02.mp3`
+**`T234`** → `T234_narrator_b18_02.mp3`
 ```text
 More than three years of glowing charts hadn't stopped ammunition, fuel, or tens of thousands of troops from reaching the front.
 ```
 
-**`T230`** → `T230_narrator_b18_03.mp3`
+**`T235`** → `T235_narrator_b18_03.mp3`
 ```text
 That same year, the smaller successor program replacing Batcat was canceled.
 ```
 
-**`T231`** → `T231_narrator_b18_04.mp3`
+**`T236`** → `T236_narrator_b18_04.mp3`
 ```text
 Igloo White faded out over the trail.
 ```
 
-**`T232`** → `T232_narrator_b18_05.mp3`
+**`T237`** → `T237_narrator_b18_05.mp3`
 ```text
 After the Paris Peace Accords were signed in early nineteen seventy-three, the McNamara Line officially went dark.
 ```
 
-**`T233`** → `T233_narrator_b18_06.mp3`
+**`T238`** → `T238_narrator_b18_06.mp3`
 ```text
 The giant I-B-M mainframes at Nakhon Phanom were unbolted and flown back to the United States.
 ```
 
-**`T234`** → `T234_narrator_b18_07.mp3`
+**`T239`** → `T239_narrator_b18_07.mp3`
 ```text
 The building once hailed as the largest in Southeast Asia turned off its lights.
 ```
 
-**`T235`** → `T235_narrator_b18_08.mp3`
+**`T240`** → `T240_narrator_b18_08.mp3`
 ```text
 The road outside didn't.
 ```
 
-**`T236`** → `T236_narrator_b18_09.mp3`
+**`T241`** → `T241_narrator_b18_09.mp3`
 ```text
 According to Vietnamese military press, across the war the trail absorbed nearly four million tons of bombs — yet still expanded into a network approaching twenty thousand kilometers, moving over a million tons of cargo and hundreds of thousands of troops south.
 ```
 
 ### `B19`
 
-**`T237`** → `T237_narrator_b19_01.mp3`
+**`T242`** → `T242_narrator_b19_01.mp3`
 ```text
 So back to where we started.
 ```
 
-**`T238`** → `T238_narrator_b19_02.mp3`
+**`T243`** → `T243_narrator_b19_02.mp3`
 ```text
 How did a roughly billion-dollar electronic fence end up taking orders from a transistor radio?
 ```
 
-**`T239`** → `T239_narrator_b19_03.mp3`
+**`T244`** → `T244_narrator_b19_03.mp3`
 ```text
 Because it was built on a belief that everything in war can be measured, counted, and calculated.
 ```
 
-**`T240`** → `T240_narrator_b19_04.mp3`
+**`T245`** → `T245_narrator_b19_04.mp3`
 ```text
 It could measure vibration.
 ```
 
-**`T241`** → `T241_narrator_b19_05.mp3`
+**`T246`** → `T246_narrator_b19_05.mp3`
 ```text
 It could count blips.
 ```
 
-**`T242`** → `T242_narrator_b19_06.mp3`
+**`T247`** → `T247_narrator_b19_06.mp3`
 ```text
 It could predict where a glowing worm might creep in five minutes.
 ```
 
-**`T243`** → `T243_narrator_b19_07.mp3`
+**`T248`** → `T248_narrator_b19_07.mp3`
 ```text
 It couldn't measure an engineer willing to crack open a strange tube in the mud just to understand it.
 ```
 
-**`T244`** → `T244_narrator_b19_08.mp3`
+**`T249`** → `T249_narrator_b19_08.mp3`
 ```text
 It couldn't calculate three nights of quiet patience beside a buzzing radio.
 ```
 
-**`T245`** → `T245_narrator_b19_09.mp3`
+**`T250`** → `T250_narrator_b19_09.mp3`
 ```text
 And it never saw the new roads opening beneath its own ears.
 ```
 
-**`T246`** → `T246_narrator_b19_10.mp3`
+**`T251`** → `T251_narrator_b19_10.mp3`
 ```text
 As for Nguyen Ba Tong — he stayed on the trail.
 ```
 
-**`T247`** → `T247_narrator_b19_11.mp3`
+**`T252`** → `T252_narrator_b19_11.mp3`
 ```text
 In March nineteen seventy-one, during the fierce Route Nine–Southern Laos campaign, he hauled a pack of explosives up to blast a burning ammo truck off the road so the convoy behind could get through.
 ```
 
-**`T248`** → `T248_narrator_b19_12.mp3`
+**`T253`** → `T253_narrator_b19_12.mp3`
 ```text
 He was named a Hero of the Armed Forces that same year, and later rose to Major General and political commissar of the Twelfth Army Corps — the unit carrying the trail's legacy.
 ```
 
 ### `B20`
 
-**`T249`** → `T249_narrator_b20_01.mp3`
+**`T254`** → `T254_narrator_b20_01.mp3`
 ```text
 Today, if you walk into the Vietnam Military History Museum or the Ho Chi Minh Trail Museum, you can still see those tropical trees sitting quietly behind glass — just silent green metal tubes with fanned-out wires.
 ```
 
-**`T250`** → `T250_narrator_b20_02.mp3`
+**`T255`** → `T255_narrator_b20_02.mp3`
 ```text
 Looking at them, it's hard to picture them as the nervous system of one of the most expensive machines the United States brought to the war.
 ```
 
-**`T251`** → `T251_narrator_b20_03.mp3`
+**`T256`** → `T256_narrator_b20_03.mp3`
 ```text
 Next time you see one, picture an afternoon in April nineteen seventy at a choke point called U Bo.
 ```
 
-**`T252`** → `T252_narrator_b20_04.mp3`
+**`T257`** → `T257_narrator_b20_04.mp3`
 ```text
 Nearly a billion dollars a year to hear every sound in the jungle... outsmarted by a little fake noise coming off a transistor radio.
 ```
 
-**`T253`** → `T253_narrator_b20_05.mp3`
+**`T258`** → `T258_narrator_b20_05.mp3`
 ```text
 So what really decided a duel like that — the machine, or the minds trying to read each other across it?
 ```
 
-**`T254`** → `T254_narrator_b20_06.mp3`
+**`T259`** → `T259_narrator_b20_06.mp3`
 ```text
 Let us know in the comments.
 ```
