@@ -25,16 +25,16 @@
 - **Tác dụng cảm xúc & Ghi chú kỹ thuật:** [Giọng kể đã duyệt; ghi kèm Flow/take tham chiếu nếu đã audition]
 
 #### Engine / Model & Ngôn ngữ
-- **Giá trị cấu hình:** `Eleven v4` (chính thức theo `D-006`/`D-025`: dùng Audio Tags `§4` thuộc allowlist hoặc chữ sạch `§3b`); **tuyệt đối không dùng `<break>` SSML**
-- **Tác dụng cảm xúc & Ghi chú kỹ thuật:** Phân tách `§3b` sạch `0` tag (`D-212`) với `§4` từng câu ngắn cho `Eleven v4`
+- **Giá trị cấu hình:** `Eleven v4` (xác nhận `model_id` thực từ tài liệu/API trước khi gọi; **không** dùng `<break>` SSML; Audio Tags trong `§4` là chỉ đạo diễn xuất tự nhiên tùy chọn — cho phép không tag, tag đầu câu, tag giữa câu, tag nhiều từ/dấu phẩy; **không** đặt quota tag hay allowlist cứng thiếu căn cứ)
+- **Tác dụng cảm xúc & Ghi chú kỹ thuật:** Phân tách `§3b` sạch `0` tag (`D-212`) với `§4` từng câu/nhịp ngắn; tách riêng VO tags với SFX/ambience/BGM của `06b_AUDIO_DESIGN.md`
 
-#### Tốc độ đọc (Speed / WPM)
-- **Giá trị cấu hình:** `Speed [0.95 - 1.00]` · `[~148 WPM]` (`Long 16:9`) / `[~165 WPM]` (`Short 9:16`, `basis=effective`)
-- **Tác dụng cảm xúc & Ghi chú kỹ thuật:** Giữ nhịp kể tự nhiên theo hồ sơ định dạng trong `03_STYLE_GUIDE.md`
+#### Nhịp đọc tham chiếu (WPM) & Tham số Legacy
+- **Giá trị cấu hình:** `[~148 WPM]` (`Long 16:9`) / `[~165 WPM]` (`Short 9:16`, chỉ để ước tính kế hoạch — **thời lượng thực lấy từ audio đã gen**)
+- **Tác dụng cảm xúc & Ghi chú kỹ thuật:** **Model-aware:** không mặc định truyền `Speed`, `Style`, hay `Speaker Boost` từ model cũ sang `Eleven v4` khi chưa xác nhận hỗ trợ
 
-#### Stability / Similarity / Style
-- **Giá trị cấu hình:** `Stability [0.50]` · `Similarity [0.75]` · `Style [0.10–0.20]` · `Speaker Boost [On]`
-- **Tác dụng cảm xúc & Ghi chú kỹ thuật:** Ổn định âm sắc giữa hàng loạt tệp lẻ `D-212` và giữ đúng mức biểu cảm
+#### Stability / Similarity
+- **Giá trị cấu hình:** `Stability [xác nhận theo model/preset Owner duyệt]` · `Similarity [xác nhận theo model/preset Owner duyệt]`
+- **Tác dụng cảm xúc & Ghi chú kỹ thuật:** Giữ ổn định âm sắc giữa các tệp lẻ `D-212`; review mạch diễn xuất theo cụm `3–6` câu liên tục (chỉ dùng `previous_text`/`next_text`/request stitching khi model/API thực tế hỗ trợ; không đưa context vào phần lời được phát âm)
 
 #### Chuẩn xuất & Âm lượng
 - **Giá trị cấu hình:** `44.1 kHz+` WAV/MP3 mono · `0` lỗi giải mã · master `-14 LUFS` ở Tầng 8

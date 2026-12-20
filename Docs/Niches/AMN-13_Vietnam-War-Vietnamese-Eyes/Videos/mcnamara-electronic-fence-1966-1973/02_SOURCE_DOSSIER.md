@@ -45,10 +45,57 @@
 
 ---
 
-## 3. Hàng đợi Tư liệu Hình ảnh & Phim Sạch Bản quyền cho Tầng 6 (`[RED-04]` — CẤM lấy từ video VN gốc)
+## 3. Danh mục Tư liệu Hình ảnh & Phim Lưu trữ (`Archival Footage & Visual Shortlist` — `2026-12-20`)
 
-*(Cần tìm trước khi dựng `vidkit` — ưu tiên `PD-USGov` / `CC0` / `CC BY` trên NARA, Wikimedia Commons, USAF, U.S. Army):*
-1. **Nhân vật & Bối cảnh Mỹ:** Robert McNamara (`PD-USGov`), Roger Fisher / Pentagon, Melvin Laird, William Westmoreland.
-2. **Hệ thống `Igloo White` (`PD-USGov` / Museum):** `ADSID` / "Cây nhiệt đới" (`Acoubuoy`, `People Sniffer XM-2`), `EC-121R Batcat` (NARA/USAF), `IBM 360/65` & phòng điều hành **Task Force Alpha** tại Nakhon Phanom (`PD-USGov` USAF), `OV-10 Bronco`, `F-4 Phantom`, `F-105 Thunderchief`, `AC-130 / AC-119K`.
-3. **Đường Trường Sơn & Chiến trường:** Bản đồ **FX-08** dọc DMZ / Nam Lào (`Hoàng Sa / Trường Sa` `D-147` nếu vào khung!), `Khe Sanh 1968` (`PD-USGov` USMC), footage ném bom/vận tải `PD-USGov`, ảnh bảo tàng Việt Nam chụp `Cây nhiệt đới` (`CC BY / CC BY-SA` hoặc `PD` — kiểm kỹ trước khi dùng).
-4. **Đồ họa `T4-EXPLANATORY` (tự dựng bằng `vidkit`):** Sơ đồ 3 tầng *Ground (ADSID) → Sky (Batcat) → Brain (Nakhon Phanom)*, biểu đồ đối chiếu `6k → 10k → 20k` vs. chiết khấu `30% / 75%`, sơ đồ bố trí giả `U Bò` (đường tránh `300 m` vs đài bán dẫn + `3` cảm biến).
+*(Áp dụng quy tắc mới `AMN-13/rules/02_EVIDENCE_RULES.md §3.2`: **tìm phía Việt Nam trước**, tách rạch ròi nguồn cần xin phép (`Tier C`) khỏi nguồn sạch bản quyền `PD-USGov` / `CC0` / `CC BY` / `CC BY-SA`. Tuyệt đối **cấm** lấy hình/video từ video VN gốc trên YouTube.)*
+
+### 3.1. Ưu tiên 1 — Nhánh Việt Nam (khảo sát đầu tiên · **CẢNH BÁO `Tier C`**)
+- **Bảo tàng Lịch sử Quốc gia (`baotanglichsu.vn`) — hiện vật *"cây nhiệt đới"***
+  - Vai trò: `T6-CONTEMPORARY` / ảnh hiện vật bảo tàng gốc phía Việt Nam (phục vụ `B06`, `B20`).
+  - Quyền: **`🔴 PERMISSION REQUIRED` (`Tier C`)** — chưa có giấy phép thương mại công khai; cần liên hệ bảo tàng hoặc tìm ảnh khách tham quan đăng **`CC BY` / `CC BY-SA`** trên Wikimedia Commons.
+- **Bảo tàng Đường Hồ Chí Minh & Bảo tàng Lịch sử Quân sự Việt Nam**
+  - Vai trò: `T6-CONTEMPORARY` — hiện vật *"cây nhiệt đới"*, xe đạp thồ, tư liệu tuyến đường Trường Sơn (`B10..B11`, `B20`).
+  - Quyền: **`🔴 PERMISSION REQUIRED` (`Tier C`)** nếu dùng ảnh chính thức của bảo tàng; có thể thay thế bằng ảnh `CC0`/`CC BY-SA` đã kiểm trên Commons (xem §3.3).
+- **Viện Phim Việt Nam (`vienphim.org.vn`) & Hãng phim Tài liệu và Khoa học Trung ương**
+  - Vai trò: `T1-ARCHIVE` — phim tài liệu lịch sử phía Việt Nam về đường Trường Sơn, công binh, phòng không (`B10..B15`, `B17..B19`).
+  - Quyền: **`🔴 PERMISSION REQUIRED` (`Tier C`)** — chỉ ghi nhận danh mục kho lưu trữ để xin cấp phép thương mại; **không** tự tải bản đăng lại trên YouTube.
+- **Báo Quân đội Nhân dân (`qdnd.vn`) — hồ sơ Thiếu tướng, Anh hùng LLVTND Nguyễn Bá Tòng**
+  - Vai trò: tài liệu đối chiếu tiểu sử & bối cảnh nhân vật (`B12`, `B19`).
+  - Quyền: **`🔴 PERMISSION REQUIRED` (`Tier C`)** đối với ảnh báo chí đăng kèm.
+
+### 3.2. Ưu tiên 2 — Phim Lưu trữ Động (`assets/clips/` · `Archive.org` / NARA / USAF)
+*(Kiểm `In/Out` trực tiếp & giấy phép từng cuộn trước khi tải vào `assets/clips/`:)*
+- **`yt_EmccA-Zf3kM`** — *US National Archives: The Big Picture — Why Vietnam?* (`archive.org`, `NARA`, bối cảnh `1965–1966` & chính sách Mỹ — `B03/B04`). Quyền: `PD-USGov` *(cần xác nhận metadata từng đoạn)*.
+- **`23384AirstrikesNorth1966`** — *U.S. Air Force Air Strikes in North Vietnam (1966)* (`archive.org`, bối cảnh `Operation Rolling Thunder` — `B03`, `B10`). Quyền: `PD-USGov` *(cần xem kiểm & xác nhận nguồn DoD/USAF)*.
+- **`71232TheU.S.AirForceInVietnam`** — *The U.S. Air Force in Vietnam 1966 "Air Power in Action"* (`archive.org`, bối cảnh không quân `B03/B07/B16`). Quyền: `PD-USGov` *(cần kiểm metadata & loại đoạn không liên quan)*.
+- **`54154366TheGunfighters`** — *366th Fighter Wing: The Gunfighters in Vietnam* (`archive.org`, không quân Mỹ tại Việt Nam — `B07/B16`). Quyền: `PD-USGov` *(cần kiểm `In/Out` & quyền)*.
+- **`coatx-Last_Stand_at_Khe_Sanh_-_The_U.S._Marines_Finest_Hour_in_Vietnam`** — *Khe Sanh 1968* (`archive.org`, `2019` — **cẩn trọng**: là phim tài liệu biên tập lại, **không** dùng trực tiếp; chỉ tham khảo danh mục để tìm cuộn `USMC` gốc). Quyền: **`🔴 UNVERIFIED`**.
+
+### 3.3. Ưu tiên 2 — Ảnh Lưu trữ & Hiện vật Độ phân giải cao (`Wikimedia Commons` — đã kiểm trực tiếp qua API)
+- **Đường Hồ Chí Minh / Trường Sơn (`Category:Ho Chi Minh trail`):**
+  - `26-11-028-bicycle.jpg` — `3072×2100` · **`🟢 CLEARED` (`CC0`)** — xe đạp thồ (`B10`).
+  - `Bike used in the Ho Chi Minh Trail.jpg` — `3024×4032` · **`🟢 CLEARED WITH CONDITIONS` (`CC BY-SA 4.0`)** — hiện vật bảo tàng (`B10/B20`).
+  - `Elephant Counter - Flickr - The Central Intelligence Agency.jpg` — `5616×3744` · **`🟢 CLEARED` (`Public domain` CIA)** — bối cảnh rừng & kiểm soát tuyến (`B10/B15`).
+  - `HoChiMinhTrail002.jpg` (`1242×1029`), `HoChiMinhTrail003.jpg` (`1241×1884`), `HoChiMinhTrial001.jpg` (`1242×1003`), `HoCMT.jpg` (`1260×2068`), `HoTrial001.jpg` (`1000×1323`) — **`🟢 CLEARED` (`Public domain`)** — ảnh lịch sử đường Trường Sơn (`B01/B10/B17`).
+- **Hệ thống `Igloo White` / `EC-121R` / Cảm biến:**
+  - `Lockheed EC-121R 1969.jpg` — **`🟢 CLEARED` (`PD-USGov` USAF)** — máy bay chuyển tiếp tín hiệu (`B07`).
+  - `Korat RTAFB -552d AEWCW EC-121R Batcat.jpg` & `Lockheed EC-121s at Korat RTAFB.jpg` — **`🟢 CLEARED` (`PD-USGov` USAF)** (`B07`).
+  - `Lockheed OP-2E Neptune of VO-67 drops seismic sensor, circa in 1967.jpg` — **`🟢 CLEARED` (`PD-USGov` US Navy)** — máy bay thả cảm biến địa chấn (`B06`).
+  - `IW4.jpg` — **`🟢 CLEARED` (`PD-USGov` USAF)** — nạp ống thả cảm biến (`B06`).
+  - `Khe Sanh Operation Niagara Sensor drop.jpg` — **`🟢 CLEARED` (`PD-USGov`)** — thả cảm biến tại Khe Sanh (`B09`).
+- **Máy tính `IBM System/360 Model 65` (`Category:IBM System/360 Model 65`):**
+  - `Console of IBM System 360 Model 65.jpg` (`3217×4893`), `Console, IBM System 360 Model 65.jpg` (`3876×3648`), `IBM System 360 Model 65 console.jpg` (`3648×5376`) — **`🟢 CLEARED WITH CONDITIONS` (`CC BY-SA 4.0`)** (`B07`).
+  - `IBM System360 main frame.jpg` (`1836×3264`), `IBM System360 main frame internals.jpg` (`1836×3264`) — **`🟢 CLEARED WITH CONDITIONS` (`CC BY 2.0`)** (`B07`).
+  - `IBM360-65-1.corestore.jpg` (`1680×2240`) — **`🟢 CLEARED WITH CONDITIONS` (`CC BY-SA 3.0`)** (`B07`).
+- **Đài bán dẫn thập niên `1960s` (`T2-ILLUSTRATIVE` cho hook `B01` & `B14`):**
+  - `Vintage Kensington Transistor Radio, Model 666-K...jpg` (`4634×2899`, `CC BY-SA 2.0`) — **`🟢 CLEARED WITH CONDITIONS`**.
+  - `Vintage Topps International 6-Transistor Radio...jpg` (`2393×2760`, `CC BY 2.0`) — **`🟢 CLEARED WITH CONDITIONS`**.
+  - `Vintage Orion Transistor Radio, Model TR8...jpg` (`1937×2771`, `CC BY-SA 2.0`) — **`🟢 CLEARED WITH CONDITIONS`**.
+  - `Vintage Webcor 8 Transistor Radio, Model E314...jpg` (`2104×2880`, `CC BY-SA 2.0`) — **`🟢 CLEARED WITH CONDITIONS`**.
+- **Chưa kiểm qua API (bị `HTTP 429` khi gọi liên tiếp — bổ sung lượt sau):** `Category:Robert McNamara`, `Category:Khe Sanh Combat Base`, `Category:Vietnam Military History Museum`, và `ADSID` / ảnh *"cây nhiệt đới"* `CC BY-SA`.
+
+### 3.4. Đồ họa `T4-EXPLANATORY` (tự dựng bằng `vidkit`)
+- Sơ đồ 3 tầng *Ground (ADSID) → Sky (Batcat) → Brain (Nakhon Phanom)*.
+- Biểu đồ đối chiếu `6k → 10k → 20k` vs. chiết khấu `30% / 75%`.
+- Bản đồ **FX-08** dọc DMZ / Nam Lào (*lưu ý quy tắc `D-147` nếu Hoàng Sa/Trường Sa vào khung*).
+- Sơ đồ bối cảnh `U Bò` (`B14`) — ở mức khái quát lịch sử, tuân thủ **`[BAN-06]`**.

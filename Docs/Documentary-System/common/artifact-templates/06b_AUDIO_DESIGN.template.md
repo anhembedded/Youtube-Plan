@@ -18,7 +18,8 @@
 - **Bản sắc và mạch:** [Ghi giọng, nhạc, môi trường, motif âm, nhịp lặng và cách chúng nối các chặng. Chọn theo Blueprint và yêu cầu ngách.]
 - **Cách dùng:** [Ghi mục đích cue, âm duy trì, thiết kế tối giản, khoảng lặng và lớp không dùng. Ghi nhạc và âm theo chức năng, không đổi cue chỉ vì đến mốc thời gian.]
 - **Nguồn:** [Phân biệt bản ghi lịch sử đã xác minh với âm thiết kế, tái tạo hoặc minh họa. Ghi nguồn, quyền và nhãn cần dùng. Âm minh họa không xác nhận điều kiện lịch sử.]
-- **Khoảng lặng:** [Beat/shot, giây, âm được giữ hoặc bỏ và cách thực hiện. Phân biệt khoảng lặng có chủ đích với mất tín hiệu.]
+- **Khoảng lặng:** [Beat/shot, giây, âm được giữ hoặc bỏ và cách thực hiện. Phân biệt khoảng lặng có chủ đích với mất tín hiệu; **không chồng khoảng lặng timeline lên khoảng lặng đã có sẵn ở cuối take VO**.]
+- **Phân tách VO Tags với Audio Design:** [Audio Tags `[...]` trong `05b` chỉ đạo diễn xuất giọng đọc; **SFX, ambience và BGM** được quản lý riêng trong `06b` này — không trộn vào văn bản TTS.]
 
 ---
 

@@ -95,50 +95,61 @@
 - **Mức độ (`High` / `Medium` / `Low`):** `Medium`
 - **Đề xuất & Trạng thái xử lý:** [Đã thêm câu định vị ngắn trước khi dùng / Hoặc ghi chú bàn giao `AA-07` cho Tầng 6]
 
-## 2c. Đọc Liên tục & Đánh giá Nghệ thuật Lời dẫn (`Cold Read`, `Expressive Read` & `8` Chiều Nghệ thuật · [D-218](../../../Decisions/D-218_upgrade-layer-5-narrative-connectivity-expressive-scriptwriting-and-qg5.md))
+## 2c. Đọc Liên tục & Đánh giá Chất lượng `QG-5` (`Cold Read`, `Expressive Read` & `10` Chiều Chất lượng · [D-218](../../../Decisions/D-218_upgrade-layer-5-narrative-connectivity-expressive-scriptwriting-and-qg5.md))
 
+- **Tách bạch trạng thái:** `[Script Review: Đã đọc / Chờ]` · `[Voice Performance Review trên take thật: Đã nghe / Chưa có audio]`.
 - **Cold Read (đọc liên tục toàn `§3b`, bỏ qua Audio Tags / mã Beat / tên shot / ghi chú kỹ thuật):** [Ghi nhận dòng suy nghĩ có liền mạch tự nhiên từ `T01` tới câu kết không; điểm nào bị đứt hoặc mang dáng văn tài liệu]
-- **Expressive Read (đọc thử khả năng diễn xuất của chính lời thoại trước khi gắn tag):** [Ghi nhận những câu tự mở cơ hội nhấn/hạ giọng, đặt câu hỏi tò mò, ngập ngừng tự nhiên hoặc *dry wit* hợp ngách; điểm nào phẳng/dựa tag]
+- **Expressive Read (đánh giá theo cụm `3–6` câu liên tiếp trước khi gắn tag):** [Ghi nhận sự liên kết, trọng âm, nhịp thở, sắc thái và năng lượng xuyên câu; không để mỗi câu nghe như bắt đầu cuộc trò chuyện mới]
 
 <!-- Trường: Chiều đánh giá · Ghi nhận thực tế & Câu dẫn chứng · Câu / đoạn yếu đã phát hiện & Đề xuất sửa cụ thể · Trạng thái -->
-### 1. Narrative Connectivity
-- **Ghi nhận thực tế & Câu dẫn chứng:** [Semantic bridges / curiosity pull giữa beat]
+### 1. Natural spoken English
+- **Ghi nhận thực tế & Câu dẫn chứng:** [Văn nói tự nhiên, *contractions*, nhịp thở, không giọng tài liệu nghiên cứu]
 - **Câu / đoạn yếu đã phát hiện & Đề xuất sửa cụ thể:** [Ví dụ `Txx -> Tyy`: trước vs. sau]
 - **Trạng thái:** [ ]
 
-### 2. Natural Spoken Language
-- **Ghi nhận thực tế & Câu dẫn chứng:** [Văn nói, *contractions*, nhịp thở]
-- **Câu / đoạn yếu đã phát hiện & Đề xuất sửa cụ thể:** [Chỉ rõ câu cứng/hàn lâm & cách sửa]
+### 2. Narrator personality
+- **Ghi nhận thực tế & Câu dẫn chứng:** [Khớp cá tính riêng của ngách (với AMN-13: *Vietnamese Perspective × Natural Amused Storyteller × Entertainment First*)]
+- **Câu / đoạn yếu đã phát hiện & Đề xuất sửa cụ thể:** [Chỉ rõ đoạn mất giọng khi rà fact/safety & cách khôi phục]
 - **Trạng thái:** [ ]
 
-### 3. Narrator Personality
-- **Ghi nhận thực tế & Câu dẫn chứng:** [Khớp cá tính ngách đã duyệt]
-- **Câu / đoạn yếu đã phát hiện & Đề xuất sửa cụ thể:** [Chỉ rõ đoạn mất giọng & cách sửa]
+### 3. Entertainment value
+- **Ghi nhận thực tế & Câu dẫn chứng:** [Sức kéo khán giả nghe tiếp, trải nghiệm khám phá thay vì bài giảng]
+- **Câu / đoạn yếu đã phát hiện & Đề xuất sửa cụ thể:** [Chỉ rõ đoạn khô & phương án làm sống động]
 - **Trạng thái:** [ ]
 
-### 4. Emotional Range
-- **Ghi nhận thực tế & Câu dẫn chứng:** [Chuyển dịch tông tôn trọng – tò mò – suy ngẫm]
-- **Câu / đoạn yếu đã phát hiện & Đề xuất sửa cụ thể:** [Chỉ rõ chỗ phẳng hoặc lạm dụng/đùa sai chỗ]
+### 4. Humor quality
+- **Ghi nhận thực tế & Câu dẫn chứng:** [Hài tự nhiên từ quan sát, *understatement*, *deadpan*, *callback* đúng văn hóa khán giả đích; không giải thích joke, 0 đùa trên bi kịch]
+- **Câu / đoạn yếu đã phát hiện & Đề xuất sửa cụ thể:** [Chỉ rõ chỗ gượng hoặc lạm dụng/đùa sai chỗ]
 - **Trạng thái:** [ ]
 
-### 5. Entertainment Value
-- **Ghi nhận thực tế & Câu dẫn chứng:** [Sức kéo khán giả nghe tiếp, không giảng bài]
-- **Câu / đoạn yếu đã phát hiện & Đề xuất sửa cụ thể:** [Đoạn khô & phương án làm sống động]
+### 5. Emotional variation
+- **Ghi nhận thực tế & Câu dẫn chứng:** [Chuyển dịch tông tôn trọng – tò mò – hóm hỉnh – suy ngẫm; nghiêm túc nhưng không phẳng cảm xúc]
+- **Câu / đoạn yếu đã phát hiện & Đề xuất sửa cụ thể:** [Đoạn đều nhịp hoặc chuyển tông đột ngột]
 - **Trạng thái:** [ ]
 
-### 6. Humor & Wit Opportunities
-- **Ghi nhận thực tế & Câu dẫn chứng:** [Cơ hội *dry wit / observational contrast* đúng phạm vi ngách; N/A nếu ngách nghiêm trang]
-- **Câu / đoạn yếu đã phát hiện & Đề xuất sửa cụ thể:** [Ví dụ câu chỉnh; giữ 0 đùa cợt trên thương vong/nạn nhân]
+### 6. Sentence continuity
+- **Ghi nhận thực tế & Câu dẫn chứng:** [Mạch liên kết xuyên cụm `3–6` câu, callback, chuyển ý tự nhiên (`D-212`)]
+- **Câu / đoạn yếu đã phát hiện & Đề xuất sửa cụ thể:** [Nêu chỗ nghe như mở lại cuộc trò chuyện mới]
 - **Trạng thái:** [ ]
 
-### 7. Setup, Payoff & Callback
-- **Ghi nhận thực tế & Câu dẫn chứng:** [Gieo chi tiết trước & hồi đáp/callback cuối]
-- **Câu / đoạn yếu đã phát hiện & Đề xuất sửa cụ thể:** [Nêu cặp beat gieo–trả đã nối]
+### 7. Cultural accessibility
+- **Ghi nhận thực tế & Câu dẫn chứng:** [Cầu nối ngữ cảnh văn hóa / địa danh / thành ngữ cho khán giả quốc tế (`01_EDITORIAL_RULES.md §7` nếu ngách có quy định)]
+- **Câu / đoạn yếu đã phát hiện & Đề xuất sửa cụ thể:** [Chỗ cần cả nghĩa đen lẫn hàm ý văn hóa mà không biến thành bài giảng]
 - **Trạng thái:** [ ]
 
-### 8. Performability
-- **Ghi nhận thực tế & Câu dẫn chứng:** [Khả năng diễn đạt bằng wording tự nhiên theo `D-212`]
-- **Câu / đoạn yếu đã phát hiện & Đề xuất sửa cụ thể:** [Câu phải viết lại thay vì trông chờ Audio Tags]
+### 8. Hidden audience assumptions
+- **Ghi nhận thực tế & Câu dẫn chứng:** [Các giả định ngầm về lịch sử, địa lý, thuật ngữ, tên riêng, thành ngữ, nguyên nhân–kết quả hoặc câu đùa cần kiến thức nền]
+- **Câu / đoạn yếu đã phát hiện & Đề xuất sửa cụ thể:** [Chỗ cần giải thích ngắn đời thường hoặc phân biệt *claim / recollection / estimate / editorial comment*]
+- **Trạng thái:** [ ]
+
+### 9. Factual integrity
+- **Ghi nhận thực tế & Câu dẫn chứng:** [Ranh giới dữ kiện có nguồn, hồi ức, ước lượng, suy luận và nhận xét biên tập]
+- **Câu / đoạn yếu đã phát hiện & Đề xuất sửa cụ thể:** [Câu nào khẳng định quá mức bằng chứng hoặc làm mất cá tính narrator khi rà fact]
+- **Trạng thái:** [ ]
+
+### 10. Audio performance on real takes (when available)
+- **Ghi nhận thực tế & Câu dẫn chứng:** [Nghe cụm `3–6` câu liên tiếp trên take thật; phát âm tên riêng, nhịp thở, độ tự nhiên của tag và không chồng khoảng lặng]
+- **Câu / đoạn yếu đã phát hiện & Đề xuất sửa cụ thể:** [`Pending — chưa có audio take` nếu chưa gen TTS]
 - **Trạng thái:** [ ]
 
 ## 3. Rà soát Tiêu chuẩn Cổng QG-5 (Evaluation Matrix)
@@ -156,4 +167,4 @@ Ghi minh chứng cho các mục đã đạt và ghi phụ thuộc được phép
 - [ ] `[QG5-CRIT-8]` (`Step 0 Public Evidence & CTA Handoff`): Key source labels, Selected Sources card, and draft Research Notes (where required by the niche) are mapped to source passages, and the Blueprint's CTA choice is accurately executed.
 - [ ] `[QG5-CRIT-9]` (`[RULE-05-ORAL-SYNTAX]`, Pass C): Review screening in context. Resolve genuine listening difficulties while preserving niche voice and useful wording, rhythm, atmosphere and emotional weight. Check approved limits and retain wording that earns its place.
 - [ ] `[QG5-CRIT-10]` (`[RULE-05-AUDIENCE-ASSUMPTION-AUDIT]`): Log `AA-01`..`AA-24` findings by beat or sentence in `05` §2b. Reconcile copy and metrics (`AA-22`) and beat timing (`AA-23`). Resolve material blockers regardless of initial severity and hand `AA-07`/`AA-24` checks to Layers 6–7.
-- [ ] `[QG5-CRIT-11]` (`Cold/Expressive Read` & `8` Chiều Nghệ thuật · `D-218`): Đã thực hiện Cold Read liên tục & Expressive Read trong §2c, chỉ rõ và sửa câu yếu trước khi dùng Audio Tags; không chấm PASS cơ học chỉ vì đủ sử liệu/schema/từ/tag.
+- [ ] `[QG5-CRIT-11]` (`Cold/Expressive Read` & `10` Chiều Chất lượng · `D-218`): Đã thực hiện Cold Read liên tục & Expressive Read (cụm `3–6` câu) trong §2c; tách rõ **Script Review** và **Voice Performance Review** khi chưa có audio thật; không chấm PASS cơ học chỉ vì đủ sử liệu/schema/từ/tag.

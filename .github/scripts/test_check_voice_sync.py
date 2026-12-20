@@ -10,6 +10,7 @@ if SCRIPT_DIR not in sys.path:
     sys.path.insert(0, SCRIPT_DIR)
 
 from check_voice_sync import validate_voice_sync  # noqa: E402
+from strip_voice_tags import parse_allow_arg, strip_all_tags  # noqa: E402
 
 SAMPLE_SCRIPT = """# 05
 ## 2. Kịch bản
@@ -150,6 +151,44 @@ class TestVoiceSync(unittest.TestCase):
         got = validate_voice_sync(as_sections, allow=["dryly"], require_expressive=True, script_text=SAMPLE_SCRIPT)
         self.assertEqual(want, got)
         self.assertEqual(got[0], [], got[0])
+
+    def test_untagged_mid_sentence_and_comma_tags_preserve_punctuation_and_unicode(self):
+        raw = "[lightly amused] Trường Sơn — [deadpan] và bạn không biết, [calm, serious] đúng không?"
+        cleaned, found = strip_all_tags(raw)
+        self.assertEqual(cleaned, "Trường Sơn — và bạn không biết, đúng không?")
+        self.assertEqual(found["calm, serious"], 1)
+        self.assertEqual(parse_allow_arg("calm, serious;deadpan"), ["calm, serious", "deadpan"])
+
+    def test_mid_sentence_and_comma_tag_sync_without_allowlist(self):
+        doc = """# 05b
+## 3b. Danh mục Một tệp mỗi câu
+| Mã | Cảnh | Vai | Lời | Tệp | Cue |
+| :---: | :---: | :---: | :--- | :--- | :--- |
+| `T01` | `SC-01` | Narrator | Back when a computer had its own office — and you didn't. | `voice/T01.mp3` | Wit |
+| `T02` | `SC-01` | Narrator | Trường Sơn, Nguyễn Bá Tòng. | `voice/T02.mp3` | Sober |
+| `T03` | `SC-01` | Narrator | Plain untagged sentence. | `voice/T03.mp3` | Plain |
+
+## 4. Khối TTS Sạch
+**`T01`** -> `voice/T01.mp3`
+```text
+[lightly amused] Back when a computer had its own office — [deadpan] and you didn't.
+```
+
+**`T02`** -> `voice/T02.mp3`
+```text
+[calm, serious] Trường Sơn, Nguyễn Bá Tòng.
+```
+
+**`T03`** -> `voice/T03.mp3`
+```text
+Plain untagged sentence.
+```
+"""
+        errs, stats = validate_voice_sync(doc)
+        self.assertEqual(errs, [], errs)
+        self.assertEqual(stats["tagged_lines"], 2)
+        errs_semi, _ = validate_voice_sync(doc, allow=parse_allow_arg("lightly amused;deadpan;calm, serious"))
+        self.assertEqual(errs_semi, [], errs_semi)
 
 
 if __name__ == "__main__":

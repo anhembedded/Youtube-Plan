@@ -31,7 +31,7 @@ SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 if SCRIPT_DIR not in sys.path:
     sys.path.insert(0, SCRIPT_DIR)
 
-from strip_voice_tags import BANNED_TAGS, strip_tags, tags_outside  # noqa: E402
+from strip_voice_tags import BANNED_TAGS, parse_allow_arg, strip_all_tags, strip_tags, tags_outside  # noqa: E402
 
 FORBIDDEN_SSML = re.compile(r"<\s*break\b|\[(?:pause|nghỉ)[^\]]*\]", re.IGNORECASE)
 TAG_RE = re.compile(r"\[\s*([^\]\n]+?)\s*\]")
@@ -124,7 +124,8 @@ def parse_05b_sections(text: str) -> dict:
 
 
 def _strip_all_square_tags(text: str) -> str:
-    return _norm_spaces(TAG_RE.sub(" ", text))
+    cleaned, _ = strip_all_tags(text)
+    return _norm_spaces(cleaned)
 
 
 def _norm_for_script_compare(text: str) -> str:
@@ -379,7 +380,7 @@ def main(argv: list[str]) -> int:
 
     doc_05b = open(args.file_05b, encoding="utf-8").read()
     script_text = open(args.file_05, encoding="utf-8").read() if args.file_05 else None
-    allow = [x.strip() for x in args.allow.split(",") if x.strip()] if args.allow is not None else None
+    allow = parse_allow_arg(args.allow) if args.allow is not None else None
 
     errors, stats = validate_voice_sync(
         doc_05b,
