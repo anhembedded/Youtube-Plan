@@ -1,120 +1,67 @@
 # 05b — Hồ sơ Sản xuất Giọng đọc · English (Voice Production Dossier — Bản dài 16:9 · Fast-Track)
 
-- **Video:** The Billion-Dollar Electronic Fence That Was Fooled by a Transistor Radio (`mcnamara-electronic-fence-1966-1973`)
+- **Video:** America's Electronic Fence vs. a Transistor Radio (`mcnamara-electronic-fence-1966-1973`)
 - **Định dạng:** Bản dài 16:9 (`Profile B`)
 - **Ngôn ngữ:** Tiếng Anh (`Track EN` · `International-EN`)
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** `2026-12-20`
-- **Trạng thái:** 🟡 Draft v1.6.2 — Eleven v4 Performance & Cultural Clarity Pass + `2` CTA (`T21` Early Soft CTA + `T273` Closing CTA); **`3562` từ tách bằng khoảng trắng / `273` clip `T01..T273`**; `~24:29.8` VO thuần @145.4 WPM (mốc Chuck Miller, chưa đo Michael Tran). QG-5/HG OPEN.
-- **Lời dẫn gốc:** [05_SCRIPT.md](05_SCRIPT.md) (`v1.6` — đã đồng bộ `1:1` từ `05b v1.6` ngày `2026-12-20`; `06/06b/timeline` vẫn chờ đồng bộ, chưa khóa).
+- **Trạng thái:** 🟡 Draft `v1.8` — Re-segmented `1:1` từ [`05_SCRIPT.md`](05_SCRIPT.md) `v1.8` (*Entertainment-First / Preserve Creative Value Pass*); **`2619` từ / `239` clip `T01..T239`** (`52` có tag / `187` không tag, `22%` tag ratio); `~18:00.7` VO thuần @`145.4 WPM` (mốc tạm *Chuck Miller*, chưa đo `Michael Tran`). QG-5/HG OPEN.
+- **Lời dẫn gốc:** [05_SCRIPT.md](05_SCRIPT.md) (`v1.8` — **đủ `2` CTA**: Early Soft CTA trong `B02` + Closing CTA trong `B22`; `B21` bỏ qua để truy vết).
 
 ---
 
-## 0. Hợp đồng Giải trí & Giọng kể — v1.6
-- Entertainment first: GIẢI TRÍ – KHÁM PHÁ – TRẢI NGHIỆM là sản phẩm; câu chuyện lịch sử là phương tiện, không phải bài giảng hay hồ sơ đọc thành tiếng. Mở bằng nghịch lý, cho người xem đồng hành tìm câu trả lời, không đọc đáp án trước. Hài nhẹ nhằm vào giấy tờ, tên gọi, thiết kế lạ, sự tự tin quá mức vào biểu đồ; không giễu người bị thương, chiến đấu, mìn, bom hoặc người lao động. Không dựng kiểu documentary hùng tráng.
-- **Vietnamese Perspective × Natural Amused Storyteller × Entertainment First.** Tiếng nói của kênh xuất phát từ điểm nhìn biên tập Việt Nam, do giọng Michael Tran đã được Owner chọn thể hiện. Trung lập về sự kiện không đồng nghĩa trung tính về bản sắc: có quan sát, nhận xét, sự tò mò, suy ngẫm và văn hóa riêng. Không bịa đời tư hoặc quốc tịch thật của giọng AI; không biến một giai thoại thành tuyên bố về kết quả toàn hệ thống. Giữ nhân tính ở cả hai phía.
-- **Performance-first, tag-second:** mặc định câu văn tự thể hiện sắc thái; thêm tag chỉ nơi nó thay đổi cách nghe có ý đồ. Hướng dẫn ngắn, cụ thể bằng tiếng Anh; không đóng khung mọi câu vào một nhãn. Câu dữ kiện có thể không tag; dùng [calm, serious] hoặc [sober] khi cần chuyển sắc thái ở nội dung nghiêm túc. T52 là ứng viên thử cười nhẹ, T93 mặc định deadpan. Không có quota tag, cười hay meme.
-- Gen từng câu riêng vẫn cần diễn tiến xuyên câu: nghe cụm 3–6 câu liên tục, chỉnh nhịp và intensity bằng take, không reset trọng âm ở mọi điểm cắt. Không ép tiếng cười/nhạc/stinger.
-- Ranh giới thoại: giữ nguyên T01–T272 và tên tệp; từng clip là câu/nhịp nói có chủ ý, không cắt giữa cụm từ hay để cụm sau mất tham chiếu. Cụm fragment cố ý là nhịp nói, không phải lỗi cắt.
-- Voice-only pass không xác minh lịch sử. Các đoạn diễn giải chi tiết cách vận hành/đánh lừa hệ thống và tái hiện tấn công đã chuyển sang mức khái quát lịch sử; bỏ lời khẳng định tuyệt đối, số liệu ngân sách không rõ phạm vi, và câu đùa gắn với hậu quả bom đạn. Title gốc giữ làm tên dự án; phương án thận trọng để Owner duyệt nếu nguồn không chứng minh quan hệ nhân quả toàn hệ thống: “The Billion-Dollar Electronic Fence and the Limits of Its Sensors”. Kiểm title, claim ledger/nguồn, lời dẫn 05 và 06b/timeline trước khóa. Không được đánh dấu AA-22/QG-5 PASS chỉ vì hai bảng trong 05b khớp nhau.
+## 0. Hợp đồng Diễn xuất & Bảo toàn Giá trị Giải trí (`v1.8`)
 
-
-### 0a. Audience Experience & Contemporary Humor Pass — áp dụng trực tiếp vào lời
-
-**11 điểm mù cần tự kiểm bằng tai, ở góc nhìn người mới:** (1) tiền đề hiểu ngay — radio/đường mòn T01–T04; (2) thuật ngữ giải nghĩa lần đầu — sensor T14, division T32, D-M-Z T49, mainframe T85–86, pinball T89; (3) liên kết câu — nối đại từ và nguyên nhân, không đọc danh mục; (4) nhớ nhân vật & nơi chốn — T21, T115–116, T144–146, T264; (5) câu hỏi → phát hiện → payoff — T11 mở vòng, T174–179 trả lời, T255–272 vọng lại; (6) ví dụ đời thường — T56–60; (7) cảm nhận quy mô bằng đời sống — T82–86; (8) đổi góc nhìn có động cơ — B09→B10; (9) phân biệt lời kể/ước lượng/sự kiện đã xác minh — T03–07, T190–196, T226–232; (10) hài cập nhật, không cười vào người chịu hậu quả; (11) kết thúc bằng câu hỏi có liên hệ đời sống, không CTA công thức — T269–272. Đọc lại không hình, rồi kiểm với hình; nếu người mới phải tra từ hoặc hỏi “tại sao lại kể đoạn này?”, sửa câu chứ không tăng lời chú giải máy móc.
-
-**Meme & social vernacular scan (20/12/2026, tiếng Anh):** đọc các tuyển tập bài đăng công khai, ưu tiên ngôn ngữ đúng audience EN thay vì dịch nguyên văn meme Việt. Không xác nhận đã đọc trực tiếp Facebook (không truy cập được); không suy diễn số liệu viral/CTR.
-- [Bored Panda — recent funny office tweets and jokes](https://www.boredpanda.com/funny-office-tweets-jokes/): nghịch lý công sở, lời bình thản về điều vô lý. Áp dụng T51 (filing cabinet / org chart) và T219–220 (beautiful spreadsheet / missing question).
-- [Bored Panda — relatable work tweets / I Am Employed AF](https://www.boredpanda.com/relatable-work-tweets/): hài tự nhận ra tình huống quen thuộc, tiết chế punchline, không giải thích vì sao buồn cười. Áp dụng T83 và T218–220.
-- [Cheezburger — boss memes, 17/09/2026](https://cheezburger.com/46820357/lets-circle-back-never-23-hilarious-boss-memes-for-coping-with-another-day-at-the-office): corporate language bị lật nghĩa bằng một vế ngắn. Áp dụng cách nói ở T51–52; không sao chép caption.
-- [Know Your Meme — Task Failed Successfully](https://knowyourmeme.com/photos/918810-funny-error-messages): cấu trúc nghịch lý quen thuộc nhưng cũ, không gọi là trend mới. Chỉ lấy dạng đối lập nhận được thông tin / chưa biết ý nghĩa ở T58–60; không dùng meme như lời ăn mừng đánh lừa.
-- [Know Your Meme — Where You From Bro? Michael](https://knowyourmeme.com/memes/where-you-from-bro-michael): ví dụ meme phụ thuộc ngữ cảnh; loại bỏ vì không phục vụ câu chuyện.
-
-**Nguyên tắc chuyển hóa:** học nhịp setup → đảo kỳ vọng → im một nhịp, understatement, câu nói tỉnh bơ hoặc callback. Viết punchline mới ăn khớp thời điểm, không nhồi slang/trend hay cắt-dán lời người khác. Hài trong lời và ngữ cảnh trước, tag diễn xuất sau. T52 thử có/không cười nhẹ; T93 dùng deadpan mặc định, chỉ thử cười thêm nếu không phá nhịp chuyển nghiêm túc. T219–220 là ví dụ công sở giả định được báo trước T218, không phải khẳng định về cuộc họp có thật. T91 là bình luận thiết kế, không phải trích lời người thiết kế. Từ T94, B09, B11–15 và các đoạn nguy hiểm, thương vong phải đổi sang giọng trung tính; không laugh track, cartoon SFX hoặc punchline trên hình hậu quả chiến tranh. Chỉ khôi phục chất hài khi đã chuyển sang chủ đề hành chính/biểu đồ tách rõ (B16). Không cấm sự ấm áp, khâm phục có căn cứ, suy ngẫm hay giọng kể giàu nhân tính tại các đoạn nghiêm túc.
-
-**Rule đề xuất cho Gemini / pipeline:** Mỗi lần viết 05 và review 05b, trước hết nghiên cứu cách audience đích nói đùa trên nguồn công khai mới (Facebook/Instagram/TikTok/Reddit hoặc tuyển tập có ngày nếu không truy cập trực tiếp; ghi URL, ngày, cơ chế hài và lý do chọn/bỏ). Không chỉ thêm tag; phải sửa lời đọc thật, thử script 1x không hình, kiểm 11 điểm mù ở trên và soát tính liên tục của từng clip. Chuyển hóa mẫu hài thành câu riêng của narrator; không đặt quota meme, tránh humor vùng bi kịch. Không tự xác nhận nguồn, xu hướng hay số đo. Chốt script 05/05b cùng phiên bản, cue/timeline theo T-ID, giữ voice config và Owner gate.
-
-
-### 0b. Narrator Identity & Personality Review — kế thừa v1.4, giữ trong v1.6
-
-- **Brand promise:** Người Việt Nam kể chuyện cho thế giới nghe bằng tiếng Anh, từ trải nghiệm khám phá và giải trí. Lịch sử là nền tảng của câu chuyện, không phải bài giảng. Không thay đổi bản sắc để đạt điểm kiểm soát văn phong.
-- **Bản sắc phải nằm trong lời kể thực tế, không chỉ voice ID/T21:** T54 tên gọi tiếng Việt; T65 biệt danh cây nhiệt đới; T115–120 Trường Sơn qua ký ức người Việt; T144–173 Nguyễn Bá Tòng như nhân vật trong câu chuyện; T197 thành ngữ có giải nghĩa; T214–216 hai điểm đứng; T262–272 kết về con người và liên hệ hiện tại. Các từ Việt có dấu được giữ trong lời; audition riêng với Michael Tran trước batch, không tự đổi cách đọc nếu chưa nghe.
-- **Tôi có mặt trong lời kể:** T10, T29, T42, T68, T129, T139–140, T167, T187, T193–194, T207, T214, T225, T245, T272 dùng bình luận/quan sát/mời đồng hành tại điểm có động cơ. Đây là nhận xét biên tập, không phải hồi ức cá nhân, suy diễn nhân vật hay trích dẫn nhân chứng.
-- **Hài quốc tế và văn hóa Việt song hành:** giữ các punchline T51/T58–59/T83/T91/T93/T219–220; T52 thử cười nhẹ; T93 ưu tiên tỉnh bơ và không cười mặc định. T197 là lăng kính văn hóa, đọc suy ngẫm, không diễn như ăn mừng hay câu đùa vào hậu quả chiến tranh. Không biến tất cả nhận xét thành punchline.
-- **Review QG-5 bổ sung:** (1) bỏ tên kênh, còn nhận ra góc nhìn Việt Nam? (2) narrator có quan sát và thay đổi điểm nhìn hay chỉ đọc dữ kiện? (3) mỗi thuật ngữ/biểu đạt tiếng Việt có đủ ngữ cảnh để audience quốc tế hiểu? (4) câu có cá tính có bị xóa chỉ vì không thêm sự kiện mới? (5) lời bình có rõ là lời bình, không biến thành claim? (6) nghe liên câu có sự thay đổi biểu cảm tự nhiên? Không tự cho PASS khi chưa nghe bản Michael Tran và đối chiếu 05.
-- **Research continuity:** giữ tham chiếu tìm meme của v1.3 tại §0a, không tuyên bố có đợt khảo sát mạng xã hội mới trong v1.4. Không ép phải có slang, thành ngữ, joke hay “I think” trong mọi beat.
-
-
-### 0c. Cultural Context Bridge — v1.5 → v1.6 (Owner review `2026-12-20`)
-
-- **Triết lý:** *Bản sắc Việt Nam là lợi thế. Cầu nối văn hóa giúp khán giả quốc tế hiểu và cảm nhận được lợi thế đó.* Áp dụng rule mới `AMN-13/rules/01_EDITORIAL_RULES.md` §7.
-- **Các điểm cần giữ và tinh chỉnh (`T-ID` giữ nguyên `T01..T272`):**
-  - `T21`: đổi *"beneath the trees in Vietnam"* → *"along the Ho Chi Minh Trail"* (tránh hiểu nhầm toàn bộ bối cảnh chỉ nằm trong biên giới Việt Nam, khi tuyến đường đi qua cả Lào).
-  - `T54`: giữ tên Việt và nghĩa Anh; không lặp giải thích hàng rào vật lý / mạng cảm biến đã có T53. Kiểm nguồn cho cách gọi.
-  - `T65`: giải nghĩa biệt danh *"cây nhiệt đới"* và nhận xét về hình dáng; không khẳng định nguồn gốc biệt danh nếu chưa có tư liệu xác nhận.
-  - `T115 & T119`: giải thích Trường Sơn là tên dãy núi gắn với mạng đường mòn; chuyển sang ký ức cụ thể của người làm việc tại đó, không đồng nhất chính xác phạm vi địa lý hay nói thay toàn bộ người Việt.
-  - `T144`: giới thiệu rõ *Nguyễn Bá Tòng* là người kỹ sư có hồi ức gắn với chiếc radio ở đầu phim.
-  - `T197`: giữ cả **nghĩa đen** và **nghĩa bóng** của thành ngữ *"gậy ông đập lưng ông"*.
-  - `T206`: chuyển sang ghi nhận sự mỉa mai trong hồi ức, không diễn như punchline hay gán nguyên văn lời nói chưa kiểm chứng.
-  - `T266`: giải thích đây là danh hiệu quân sự của Việt Nam; bỏ xếp hạng chưa được kiểm chứng, vẫn cần đối chiếu danh hiệu, năm và chức vụ với nguồn.
-- **Anti-Generalization:** không dùng *"We Vietnamese all believe…"*, *"Every Vietnamese person knows…"*; giữ rõ ranh giới giữa nhận xét biên tập của người kể và hồi ức lịch sử cụ thể.
+- **Preserve Entertainment Value (`QUALITY_GATES §2b.3`):** Giữ nguyên độ duyên, nhịp đối lập, dry wit (`B05` filing cabinet, `B07` computer office, `B08` pinball/dog droppings, `B13` museum label, `B16` spreadsheet) và góc nhìn Việt Nam xuyên suốt `B02`, `B05`, `B10`, `B12`, `B13`, `B14`, `B17`, `B19`. Không chèn disclaimer lặp trong VO.
+- **Performance-First, Audio Tags Second:** Audio Tags là chỉ đạo diễn xuất tùy chọn (`22%` câu có tag), không phải nhãn cảm xúc bắt buộc. Cho phép câu không tag, tag đầu câu và tag tự nhiên bằng tiếng Anh. `0` `BANNED_TAGS`.
+- **Sentence-Level Production, Paragraph-Level Performance (`D-212`):** Một câu/nhịp chủ ý = một file `.mp3`. Khi gen hoặc nghe duyệt, kiểm cụm `3–6` câu liên tiếp để giữ mạch năng lượng; truyền `previous_text` / `next_text` nếu model/endpoint thực tế hỗ trợ (không nhúng context vào lời nói).
+- **Strict `NO-HUMOR ZONE`:** `B09`, `B11`, `B19` giữ giọng điềm tĩnh, nhân văn (`[calm, measured]`, `[sober]`, `[warmly]`, `[reflective]`).
+- **Lằn ranh chi phí:** Chưa chạy batch TTS; chỉ tiêu credits sau khi Owner duyệt `v1.8` và nghe audition.
 
 ---
 
 ## 1. Phương án & Cấu hình Giọng đọc (Owner chốt `2026-12-20`)
 
-- [x] Giọng đọc AI (Owner đã nghe audition và chốt **`Michael Tran Vietnamese-American Voice` · `Eleven v4`** ngày `2026-12-20`; lưu **`Viet Doan`** làm phương án dự phòng *optional* — *chỉ tạo full batch audio sau khi Owner duyệt v1.6, nghe test T21 và duyệt chi phí credits*).
+- [x] Giọng đọc AI: **`Michael Tran Vietnamese-American Voice` (`EliyIyR0jlrh5WJTn4Vz`) · `Eleven v4`** (chính). Dự phòng: **`Viet Doan` (`tbLKqwAlNrjiwWmLpxI7`)**.
 - [ ] Giọng đọc người thật / Owner tự thu (theo `D-127`).
 
-| Thông số | Giá trị cấu hình đề xuất | Ghi chú |
+| Thông số | Giá trị cấu hình | Ghi chú |
 | :--- | :--- | :--- |
-| **Voice Name / ID (Chính)** | **`Michael Tran Vietnamese-American Voice`** (`EliyIyR0jlrh5WJTn4Vz`) | Nam trung niên, giọng Nam Việt–Mỹ; Owner chọn từ bản audition `01_michael-tran_test1_hook-drywit-chuckles.mp3`. |
-| **Voice Dự phòng (*Optional*)** | `Viet Doan` (`tbLKqwAlNrjiwWmLpxI7`) | Nam 30s, giọng Việt–Anh trầm tĩnh; lưu dự phòng nếu cần đổi tone hoặc thử tập khác. |
-| **Tham chiếu cũ** | `Chuck Miller` (`HIGUfNOdjuWQwwapnTRW`, mốc `EP-06`: `~145.4 WPM`) | Dùng làm mốc tham chiếu tốc độ `WPM` trước khi đo thực tế batch `Michael Tran`. |
-| **Engine / Model** | **`Eleven v4`** (English, từng câu/nhịp = 1 file theo D-212) | Kiểm model ID chính xác từ endpoint/catalog trước khi gọi API; không dùng SSML break. Tag là chỉ đạo diễn xuất tự nhiên, không phải bộ lệnh cố định của engine. |
-| **Nhịp đọc (WPM)** | ~145–148 WPM tham chiếu, chưa đo Michael Tran | Đo take thật; không truyền Speed 0.95–1.0 theo cấu hình model cũ vì tài liệu giao diện v4 không có slider Speed. Không retime để ép runtime. |
-| **Stability / Similarity** | Stability 0.55–0.65 · Similarity 0.75–0.80 (ứng viên kế thừa, không tự đổi preset Owner) | Tài liệu giao diện v4 mô tả Stability và Similarity. Xác nhận backend/model cụ thể trước batch; so A/B nếu cần. Style 0.10–0.20, Speed 0.95–1.0 và Speaker Boost On là tham chiếu cũ; không gửi mặc định khi chưa xác nhận hỗ trợ. Clone Strength chỉ xét nếu đúng loại Professional Voice Clone và giao diện hỗ trợ. |
+| **Voice Name / ID (Chính)** | **`Michael Tran Vietnamese-American Voice`** (`EliyIyR0jlrh5WJTn4Vz`) | Nam Việt–Mỹ, Owner chọn từ bản audition `01_michael-tran_test1_hook-drywit-chuckles.mp3`. |
+| **Voice Dự phòng (*Optional*)** | `Viet Doan` (`tbLKqwAlNrjiwWmLpxI7`) | Nam 30s, Việt–Anh trầm tĩnh. |
+| **Engine / Model** | **`Eleven v4`** (English, 1 file / T-ID theo `D-212`) | Không dùng SSML `<break>`. Không mặc định gửi `Speed`, `Style`, `Speaker Boost` khi chưa xác nhận hỗ trợ trên v4. |
+| **Mốc WPM tham chiếu** | `~145.4 WPM` (*Chuck Miller* `EP-06`) | Thời lượng thật bắt buộc đo từ take `Michael Tran`. |
 | **Mastering đích** | `-14.0 LUFS (±1.0)` · `True Peak <= -1.0 dBTP` | Chuẩn `03_STYLE_GUIDE.md` §3.2. |
 
-### 1b. AI Voice & Audio Direction Brief
-> **Voice & Sonic Identity — Observation-led Discovery × Natural Amused Storyteller (D-218):**
-> Talk to one curious friend, not to a classroom. Let observations carry the discovery. Keep the ordinary American English contractions, vary cadence across connected sentences, and allow a small smile at a low-stakes bureaucratic absurdity. The technology is interesting because people interpreted it differently. Never sound amused by violence, suffering, dangerous deception or the consequences of bombing. Move into sober, unhurried speech before those topics; come back to warmer discovery only after the subject changes. Speak as the channel’s Vietnamese editorial voice, not an anonymous lecturer: say what you find surprising, invite listeners to change perspectives, and let the Vietnamese names and idiom sound like part of the story. Use natural English for international listeners; pause enough for unfamiliar words. No fabricated personal memories or claims about the synthetic voice’s real nationality. Serious does not mean emotionally flat.
-
-- **Sound-first:** 4 lớp Voice / Music / SFX có động cơ / Ambience-room tone; mỗi lớp có quyền im lặng, không ép chạy đồng thời. Giữ chuẩn v-m 12–26 dB (D-138) như quy tắc tham chiếu nội bộ, nghe 1x. SFX thiết kế không giả âm tư liệu chiến tranh. Phần cue đã đổi tại §4 cần đồng bộ lại 06b_AUDIO_DESIGN.md; chưa xác minh kho, quyền asset hoặc mix.
-
 ---
 
-## 2. Từ điển Phiên âm & Xử lý Phát âm (`[RULE-05-PRONUNCIATION]`)
+## 2. Từ điển Phiên âm & Audition Việt ngữ (`[RULE-05-PRONUNCIATION]`)
 
-| Tên gốc | Dạng đọc TTS (`05` / `05b`) | Gợi ý đọc & `/IPA/` | Lưu ý |
+| Tên / Cụm từ | Dạng ghi TTS | Gợi ý đọc / `/IPA/` | Beat |
 | :--- | :--- | :--- | :--- |
-| `McNamara` | `McNamara` | `MAK-nuh-mar-uh` (`/ˈmæknəˌmærə/`) | Gợi ý nội bộ; nghe lại với tên riêng trước batch. |
-| `Igloo White` / `Dye Marker` | `Igloo White` / `Dye Marker` | `IG-loo WYT` / `DY MAR-ker` | Tự nhiên, rõ phụ âm. |
-| `ADSID` | `A-D-S-I-D` | `ay dee es eye dee` | Đọc từng chữ cái rõ gọn (`B06`). |
-| `EC-121` / `Batcat` | `E-C-one-twenty-one` / `Batcat` | `ee see WUN TWEN-tee WUN` / `BAT-kat` | Tránh nuốt âm `t`. |
-| `Nakhon Phanom` | `Nakhon Phanom` | `nah-KAWN pah-NAWM` | Căn cứ không quân Thái Lan (`B07`). |
-| `IBM 360/65` | `I-B-M three-sixty, model sixty-five` | `eye bee em three SIKS-tee, model SIKS-tee FIVE` | Tách rõ `360` và `65` (`B07`). |
-| `Khe Sanh` | `Khe Sanh` | `KAY SAHN` | Không đọc thành `kee san` (`B09`). |
-| `Truong Son` | `Truong Son` | `TROO-awng SUHN` | Nhẹ nhàng, dễ nghe với khán giả EN (`B10`). |
-| `Nguyen Ba Tong` | `Nguyen Ba Tong` | `NWIN bah TAWNG` | Chắc giọng, nhất quán `B12` & `B19`. |
-| `U Bo` | `U Bo` | `OO BAW` | Tên trọng điểm `4/1970` (`B12, B20`). |
-| `Dong Si Nguyen` | `Dong Si Nguyen` | `DAWNG SEE NWIN` | Trung tướng Tư lệnh Trường Sơn (`B17`). |
-| `Melvin Laird` / `Westmoreland` | `Melvin Laird` / `Westmoreland` | `MEL-vin LAIRD` / `WEST-mor-lund` | Tự nhiên chuẩn Mỹ (`B09`). |
-
-
-**Audition từ Việt mới/khôi phục:** hàng rào điện tử McNamara (T54), cây nhiệt đới (T65), Trường Sơn (T115, T119, T238), Nguyễn Bá Tòng / Lạng Sơn (T144, T155, T264), gậy ông đập lưng ông (T197). TTS dùng chữ có dấu như manifest; Michael Tran đọc tự nhiên, không giả giọng hay chèn chỉ dẫn phát âm vào lời. Kiểm bằng tai trước batch.
+| `McNamara` | `McNamara` | `MAK-nuh-mar-uh` (`/ˈmæknəˌmærə/`) | `B02–B05, B09` |
+| `Igloo White` / `Dye Marker` | `Igloo White` / `Dye Marker` | `IG-loo WYT` / `DY MAR-ker` | `B05, B07, B16` |
+| `Nakhon Phanom` | `Nakhon Phanom` | `nah-KAWN pah-NAWM` | `B07` |
+| `IBM System 360 Model 65` | (dùng nguyên lời trong `05`) | Kiểm phát âm số `360 / 65` | `B07` |
+| `Khe Sanh` | `Khe Sanh` | `KAY SAHN` | `B09` |
+| `Commando Hunt` | `Commando Hunt` | chuẩn Anh Mỹ | `B09, B18` |
+| `Trường Sơn` | `Trường Sơn` | audition riêng với `Michael Tran` | `B02, B10, B12, B13, B15, B17, B19, B20` |
+| `Nguyễn Bá Tòng` | `Nguyễn Bá Tòng` | audition riêng với `Michael Tran` | `B01, B11, B12, B14, B19` |
+| `U Bò` | `U Bò` | audition riêng với `Michael Tran` | `B12` |
+| `hàng rào điện tử McNamara` | `hàng rào điện tử McNamara` | audition riêng với `Michael Tran` | `B05` |
+| `cây nhiệt đới` | `cây nhiệt đới` | audition riêng với `Michael Tran` | `B06` |
+| `chiến công` | `chiến công` | audition riêng với `Michael Tran` | `B12` |
+| `gậy ông đập lưng ông` | `gậy ông đập lưng ông` | audition riêng với `Michael Tran` | `B14` |
+| `Đồng Sĩ Nguyên` | `Đồng Sĩ Nguyên` | audition riêng với `Michael Tran` | `B17` |
+| `Cựu chiến binh Việt Nam` | `Cựu chiến binh Việt Nam` | audition riêng với `Michael Tran` | `B14` |
 
 ---
 
-## 3. Quy ước Diễn xuất, Context & Điểm dừng (`D-212`)
+## 3. Quy ước Điểm dừng & Đồng bộ (`D-212`)
 
-- **Model-native vs. project rule:** Eleven v4 hiểu chỉ đạo âm thanh bằng ngôn ngữ tự nhiên trong ngoặc vuông; danh sách dưới đây là bộ cue kiểm soát sản xuất của tập, không phải danh sách chính thức duy nhất của ElevenLabs. Không tuyên bố các tag khác bị model cấm. Cấm tag tạo âm chiến trường giả, giả âm tư liệu, impersonation hoặc SFX gây hiểu nhầm trong track VO này; SFX/ambience độc lập ở 06b.
-- **Cue vocabulary của v1.6 (JSON array):** `["calm, serious", "conversational", "curious", "deadpan", "gently skeptical", "genuinely curious", "genuinely puzzled", "intrigued", "lightly amused", "matter-of-fact", "measured", "observant", "reflective", "sober", "soft chuckle", "storytelling", "thoughtful, unhurried", "thoughtfully", "warm, conversational", "warmly", "with quiet fascination"]`. Cho phép 0 tag, thường 1 tag khi có ý đồ; T83 cố ý có đổi sắc thái giữa câu. Dấu câu và câu văn hỗ trợ diễn xuất. Không dùng tag SSML hay tag mô tả hình, tâm trạng chung kéo dài hoặc chỉ đạo mix.
-- **Điều kiện tích hợp:** chưa sửa `strip_voice_tags.py` thật. Nếu validator cũ yêu cầu một tag ở đầu câu hoặc split allowlist bằng dấu phẩy, Gemini phải cập nhật để chấp nhận 0 tag, inline tag, và chuỗi cue chứa dấu phẩy bằng JSON list (không tách thành hai tag). Chỉ strip các cue được nhận diện, không xóa mọi nội dung ngoặc vuông. Bảo toàn dấu câu, Unicode, T-ID, tên file, thứ tự. Test no-tag, prefix, mid-sentence, cue nhiều từ/dấu phẩy, tag lạ, bracket lỗi và parity 05/05b. Chưa chạy repo validator; không đánh PASS.
-- **Một câu = một file, nhưng một đoạn = một mạch diễn:** khi endpoint/model đã xác nhận hỗ trợ, truyền `previous_text` / `next_text` bằng lời sạch câu liền kề cùng đoạn (không chèn context vào payload nói). Request stitching/IDs chỉ dùng sau khi kiểm tính tương thích với v4 và pipeline; không giả định hỗ trợ hoặc trộn các cơ chế khi API ưu tiên ID. Nếu không có context, audition nối 3–6 clip, chọn lại take bị đứt giọng. Không đổi số file, không gen gộp bắt buộc.
-- **Audition-first:** test T08 (tò mò), T21 (bản sắc), T51→T54 (deadpan/chuckle), T82→T86 (đổi sắc thái nội câu), T91→T95 (chuyển nghiêm túc), T115/T144/T197 (Việt ngữ), T218→T221 (setup/payoff). A/B câu sạch vs cue có tag cùng voice/preset; chọn theo độ tự nhiên, nối câu, rõ lời và đúng nội dung; T52 bỏ tag cười nếu nghe gượng, không ép cười T93. Không tự chạy credits.
-- **Tài liệu ElevenLabs tham chiếu:** [TTS best practices](https://elevenlabs.io/docs/overview/capabilities/text-to-speech/best-practices), [Audio tags](https://elevenlabs.io/blog/elevenlabs-audio-tags-list), [Text to Speech playground](https://elevenlabs.io/docs/eleven-creative/playground/text-to-speech), [Request stitching](https://elevenlabs.io/docs/eleven-api/guides/how-to/text-to-speech/request-stitching), [Convert API](https://elevenlabs.io/docs/api-reference/text-to-speech/convert). Hướng dẫn chung không bảo đảm mọi tag/setting hoạt động giống nhau với Michael Tran; cần nghe thực tế.
-- **Khoảng lặng tách ngoài file TTS (timeline):** cold open tối đa 0.5s; 0.5s trước T08; cuối B02 1.0s; sau T51 tối đa 0.8s nếu take T52 chưa chứa nhịp cười/nghỉ; trước T70 1.5s; sau T83 0.4s tùy take; sau T93 1.0s; đầu B09 1.5s; trước B10 1.5s tùy hình; đầu B11 2.0s; trước T151 và T170 tối đa 1s nếu cần; trước T184 1.2s; sau T226 1.0s; cuối B18 1.5s; trước T264 2.0s; cuối B20 3.0s. Chỉ giữ khi có ý đồ; không chồng pause nội sinh.
+- **Không chồng khoảng lặng:** Mọi hold (`0.8s..3.0s`) đặt ngoài file TTS theo `video-retime` và đồng bộ `06`/`06b` sau khi có take thật.
+- **Bản cũ đã thu hồi:** Mã `T01..T273` và `SIL-01..35` của `v1.6.2` **không còn hiệu lực** cho lời thoại `v1.8`.
+- **Kiểm chứng bắt buộc trước batch:** Chạy `strip_voice_tags.py` + `check_voice_sync.py --script 05_SCRIPT.md --clean-sec4 --require-expressive --max-tag-ratio 0.85`.
 
 ---
 
@@ -122,1742 +69,1774 @@
 
 | Mã | Beat | Người nói | Lời | Tệp |
 | :---: | :---: | :---: | :--- | :--- |
-| `T01` | `B01` | Narrator | What could a little radio possibly have to do with a billion-dollar military project? | `T01_narrator_b01_01.mp3` |
-| `T02` | `B01` | Narrator | Think of an old transistor radio — a little box for news, music, whatever was on the air that day. | `T02_narrator_b01_02.mp3` |
-| `T03` | `B01` | Narrator | Some Vietnamese veterans later told a story that linked a radio like that to an American electronic surveillance project. | `T03_narrator_b01_03.mp3` |
-| `T04` | `B01` | Narrator | It happened along the Ho Chi Minh Trail, a whole network of roads and paths carrying supplies from North to South. | `T04_narrator_b01_04.mp3` |
-| `T05` | `B01` | Narrator | Their account describes an American air strike based on misleading information from the surveillance system. | `T05_narrator_b01_05.mp3` |
-| `T06` | `B01` | Narrator | The information looked convincing. | `T06_narrator_b01_06.mp3` |
-| `T07` | `B01` | Narrator | Yet the account says the intended trucks weren't hit. | `T07_narrator_b01_07.mp3` |
-| `T08` | `B01` | Narrator | Wait. How can a machine give you such a convincing answer to the wrong question? | `T08_narrator_b01_08.mp3` |
-| `T09` | `B01` | Narrator | What America was attempting was extraordinary: making sense of a forest from far away. | `T09_narrator_b01_09.mp3` |
-| `T10` | `B01` | Narrator | Before we get to the radio, I want to show you why a machine like this seemed worth building in the first place. | `T10_narrator_b01_10.mp3` |
-| `T11` | `B01` | Narrator | Keep that little radio somewhere in the back of your mind. We'll need it later. | `T11_narrator_b01_11.mp3` |
-| `T12` | `B02` | Narrator | The man behind this vast experiment was America's Defense Secretary, Robert McNamara. | `T12_narrator_b02_01.mp3` |
-| `T13` | `B02` | Narrator | He backed an enormously expensive electronic barrier project built around thousands of sensors. | `T13_narrator_b02_02.mp3` |
-| `T14` | `B02` | Narrator | A sensor, by the way, is just a device that notices something and reports a reading. | `T14_narrator_b02_03.mp3` |
-| `T15` | `B02` | Narrator | Now imagine trying to read an entire forest that way, even when you can't see what is happening inside it. | `T15_narrator_b02_04.mp3` |
-| `T16` | `B02` | Narrator | The Air Force's reported tally of trucks destroyed or damaged rose dramatically from season to season. | `T16_narrator_b02_05.mp3` |
-| `T17` | `B02` | Narrator | Yet season after season, the trucks kept rolling. | `T17_narrator_b02_06.mp3` |
-| `T18` | `B02` | Narrator | But hold on — a report that a truck was hit and proof that it was hit aren't quite the same thing. | `T18_narrator_b02_07.mp3` |
-| `T19` | `B02` | Narrator | How did those two things get confused? | `T19_narrator_b02_08.mp3` |
-| `T20` | `B02` | Narrator | And there's a second story I don't want us to miss: the men whose job was to keep those roads alive. | `T20_narrator_b02_09.mp3` |
-| `T21` | `B02` | Narrator | I'm telling this story from a Vietnamese perspective, and I want us to step into both worlds — the people reading screens in Thailand, and the people working beneath the trees along the Ho Chi Minh Trail. If you enjoy history told from both sides, subscribe to Where They Stood — you'll be right at home here. | `T21_narrator_b02_10.mp3` |
-| `T22` | `B02` | Narrator | Oddly enough, our way into that story starts with a Harvard law professor. | `T22_narrator_b02_11.mp3` |
-| `T23` | `B03` | Narrator | By early nineteen sixty-six, Operation Rolling Thunder — the bombing campaign against North Vietnam — had been running for almost a year. | `T23_narrator_b03_01.mp3` |
-| `T24` | `B03` | Narrator | Thousands of aircraft missions. | `T24_narrator_b03_02.mp3` |
-| `T25` | `B03` | Narrator | Bridges, depots, and rail yards hit again and again. | `T25_narrator_b03_03.mp3` |
-| `T26` | `B03` | Narrator | Still, men and supplies kept slipping south along the Ho Chi Minh Trail. | `T26_narrator_b03_04.mp3` |
-| `T27` | `B03` | Narrator | At the Pentagon, pressure to find a different approach was growing. | `T27_narrator_b03_05.mp3` |
-| `T28` | `B03` | Narrator | Before joining the government, McNamara had been president of the Ford Motor Company. | `T28_narrator_b03_06.mp3` |
-| `T29` | `B03` | Narrator | To me, that background makes the appeal of a problem that could be measured a little easier to understand. | `T29_narrator_b03_07.mp3` |
-| `T30` | `B04` | Narrator | That January, Harvard law professor Roger Fisher came up with a strikingly literal answer: build a physical barrier across part of the supply network in Vietnam and Laos. | `T30_narrator_b04_01.mp3` |
-| `T31` | `B04` | Narrator | The Joint Chiefs of Staff did the arithmetic. | `T31_narrator_b04_02.mp3` |
-| `T32` | `B04` | Narrator | The military estimate was six or seven entire Army divisions — large formations of soldiers — and perhaps four years of work. | `T32_narrator_b04_03.mp3` |
-| `T33` | `B04` | Narrator | That was a lot of time. | `T33_narrator_b04_04.mp3` |
-| `T34` | `B04` | Narrator | And a lot of money. | `T34_narrator_b04_05.mp3` |
-| `T35` | `B04` | Narrator | So McNamara turned to a group of scientists instead. | `T35_narrator_b04_06.mp3` |
-| `T36` | `B04` | Narrator | That summer, American physicists and other researchers, in a group codenamed Jason, spent weeks looking at the problem. | `T36_narrator_b04_07.mp3` |
-| `T37` | `B04` | Narrator | On August thirtieth, they came back with two conclusions I think are worth hearing together. | `T37_narrator_b04_08.mp3` |
-| `T38` | `B04` | Narrator | First, their assessment was that bombing North Vietnam had no measurable direct effect on its capacity to supply the South. | `T38_narrator_b04_09.mp3` |
-| `T39` | `B04` | Narrator | Second, a different kind of barrier could be ready much sooner. | `T39_narrator_b04_10.mp3` |
-| `T40` | `B04` | Narrator | And this wasn't another enormous wall. | `T40_narrator_b04_11.mp3` |
-| `T41` | `B04` | Narrator | Their proposal emphasized electronic surveillance alongside military measures. | `T41_narrator_b04_12.mp3` |
-| `T42` | `B04` | Narrator | What interests me here is that the problem had changed: how do you make sense of a place you can't see? | `T42_narrator_b04_13.mp3` |
-| `T43` | `B04` | Narrator | That was the beginning of a very expensive experiment. | `T43_narrator_b04_14.mp3` |
-| `T44` | `B05` | Narrator | In September nineteen sixty-six, Lieutenant General Alfred Starbird took charge under the rather plain name of the Defense Communications Planning Group. | `T44_narrator_b05_01.mp3` |
-| `T45` | `B05` | Narrator | A month later, McNamara gave President Johnson an early estimate of roughly a billion dollars for the barrier. | `T45_narrator_b05_02.mp3` |
-| `T46` | `B05` | Narrator | Worth remembering: that was an early estimate sent to the White House, not the final bill. | `T46_narrator_b05_03.mp3` |
-| `T47` | `B05` | Narrator | By January nineteen sixty-seven, a White House national security memorandum had made the project a top priority. | `T47_narrator_b05_04.mp3` |
-| `T48` | `B05` | Narrator | Now for the paperwork: Practice Nine, then Illinois City. | `T48_narrator_b05_05.mp3` |
-| `T49` | `B05` | Narrator | Dye Marker for the physical barrier along the D-M-Z, the demilitarized zone separating North and South Vietnam. | `T49_narrator_b05_06.mp3` |
-| `T50` | `B05` | Narrator | Muscle Shoals for the stretch over Laos. | `T50_narrator_b05_07.mp3` |
-| `T51` | `B05` | Narrator | At this point, even the filing cabinet needed its own organizational chart. | `T51_narrator_b05_08.mp3` |
-| `T52` | `B05` | Narrator | Anyway, one name eventually stuck: Igloo White, for the electronic surveillance program. | `T52_narrator_b05_09.mp3` |
-| `T53` | `B05` | Narrator | Before you picture a giant electric fence, there were actually two things here: a physical barrier and an electronic surveillance network. | `T53_narrator_b05_10.mp3` |
-| `T54` | `B05` | Narrator | In Vietnamese, you'll hear the name hàng rào điện tử McNamara — literally, the McNamara Electronic Fence. | `T54_narrator_b05_11.mp3` |
-| `T55` | `B06` | Narrator | So what does an electronic fence actually have to do with a forest? | `T55_narrator_b06_01.mp3` |
-| `T56` | `B06` | Narrator | Let's put the machinery aside for a second: imagine hearing something outside your bedroom at night. | `T56_narrator_b06_02.mp3` |
-| `T57` | `B06` | Narrator | Was it the wind? A cat? Someone walking past? | `T57_narrator_b06_03.mp3` |
-| `T58` | `B06` | Narrator | Congratulations. You've detected a noise. | `T58_narrator_b06_04.mp3` |
-| `T59` | `B06` | Narrator | As for what made it? Still no idea. | `T59_narrator_b06_05.mp3` |
-| `T60` | `B06` | Narrator | And there's the difference between a sensor and a detective. | `T60_narrator_b06_06.mp3` |
-| `T61` | `B06` | Narrator | The project's devices included sensors for sound and vibration, one of which was called A-D-S-I-D. | `T61_narrator_b06_07.mp3` |
-| `T62` | `B06` | Narrator | Don't worry about the acronym. Look at the object itself. | `T62_narrator_b06_08.mp3` |
-| `T63` | `B06` | Narrator | Not quite what you'd expect an electronic gadget to look like, is it? | `T63_narrator_b06_09.mp3` |
-| `T64` | `B06` | Narrator | Some looked remarkably like plants. | `T64_narrator_b06_10.mp3` |
-| `T65` | `B06` | Narrator | Vietnamese accounts call them cây nhiệt đới — literally, tropical trees. Looking at their plant-like shape, you can see why the nickname fits. | `T65_narrator_b06_11.mp3` |
-| `T66` | `B06` | Narrator | Others were designed to detect chemical traces associated with human activity. | `T66_narrator_b06_12.mp3` |
-| `T67` | `B06` | Narrator | So different devices were telling the system different things. | `T67_narrator_b06_13.mp3` |
-| `T68` | `B06` | Narrator | I think the interesting part is what those readings couldn't tell you. | `T68_narrator_b06_14.mp3` |
-| `T69` | `B06` | Narrator | Who was supposed to turn them into a meaningful picture? | `T69_narrator_b06_15.mp3` |
-| `T70` | `B06` | Narrator | Before we leave the ground, there's a distinction here that really matters. | `T70_narrator_b06_16.mp3` |
-| `T71` | `B06` | Narrator | The war also involved explosive mines. | `T71_narrator_b06_17.mp3` |
-| `T72` | `B06` | Narrator | Mines could leave people with life-changing injuries. | `T72_narrator_b06_18.mp3` |
-| `T73` | `B06` | Narrator | Vietnamese military press later put the price of just one of those tropical trees at roughly two thousand dollars. | `T73_narrator_b06_19.mp3` |
-| `T74` | `B07` | Narrator | Now let's follow the story away from the forest, to the people dealing with all that information. | `T74_narrator_b07_01.mp3` |
-| `T75` | `B07` | Narrator | The device itself was only the beginning. | `T75_narrator_b07_02.mp3` |
-| `T76` | `B07` | Narrator | Aircraft known as Batcats helped relay information to the larger network. | `T76_narrator_b07_03.mp3` |
-| `T77` | `B07` | Narrator | The crews were part of a much larger communications effort. | `T77_narrator_b07_04.mp3` |
-| `T78` | `B07` | Narrator | The program began operating in late nineteen sixty-seven. | `T78_narrator_b07_05.mp3` |
-| `T79` | `B07` | Narrator | Eventually, our attention shifts to Nakhon Phanom Air Base in northeastern Thailand, where the information was interpreted. | `T79_narrator_b07_06.mp3` |
-| `T80` | `B07` | Narrator | Ground broke in July nineteen sixty-seven; before the year ended, it was up and running. | `T80_narrator_b07_07.mp3` |
-| `T81` | `B07` | Narrator | Accounts describe an enormous building, around nineteen thousand square meters according to Vietnamese military press. | `T81_narrator_b07_08.mp3` |
-| `T82` | `B07` | Narrator | And remember, the nineteen sixties had a very different idea of a computer. | `T82_narrator_b07_09.mp3` |
-| `T83` | `B07` | Narrator | Back when a computer had its own office — and you didn't. | `T83_narrator_b07_10.mp3` |
-| `T84` | `B07` | Narrator | Now imagine asking one of those enormous machines to make sense of an entire jungle. | `T84_narrator_b07_11.mp3` |
-| `T85` | `B07` | Narrator | About four hundred people worked in Task Force Alpha's surveillance center, alongside two I-B-M three-sixty, model sixty-five mainframes. | `T85_narrator_b07_12.mp3` |
-| `T86` | `B07` | Narrator | A mainframe was a huge shared computer, and a mark on its display wasn't like watching a live picture of a truck. | `T86_narrator_b07_13.mp3` |
-| `T87` | `B07` | Narrator | Analysts used the incoming information to support military decisions, including air operations. | `T87_narrator_b07_14.mp3` |
-| `T88` | `B07` | Narrator | The ambition, really, was to make sense of information much faster. | `T88_narrator_b07_15.mp3` |
-| `T89` | `B08` | Narrator | In nineteen seventy-one, an Air Force officer compared the network to a pinball machine, the arcade game with flashing lights and a rising score. | `T89_narrator_b08_01.mp3` |
-| `T90` | `B08` | Narrator | And then there's this: accounts also describe devices that looked like dog droppings. | `T90_narrator_b08_02.mp3` |
-| `T91` | `B08` | Narrator | As design briefs go, make it look like poop is not one you tend to forget. | `T91_narrator_b08_03.mp3` |
-| `T92` | `B08` | Narrator | Looking natural and looking like you belong somewhere, though, are two different things. | `T92_narrator_b08_04.mp3` |
-| `T93` | `B08` | Narrator | Minor detail, apparently. | `T93_narrator_b08_05.mp3` |
-| `T94` | `B08` | Narrator | That was an odd bit of design, but the war around it was anything but lighthearted. | `T94_narrator_b08_06.mp3` |
-| `T95` | `B08` | Narrator | For the people living through it, all these little objects had real consequences. | `T95_narrator_b08_07.mp3` |
-| `T96` | `B09` | Narrator | The summer of nineteen sixty-seven saw work begin on the physical barrier. | `T96_narrator_b09_01.mp3` |
-| `T97` | `B09` | Narrator | United States Marines were involved in its construction along the D-M-Z. | `T97_narrator_b09_02.mp3` |
-| `T98` | `B09` | Narrator | Khe Sanh was a U-S Marine combat base in that broader region. | `T98_narrator_b09_03.mp3` |
-| `T99` | `B09` | Narrator | During heavy fighting at Khe Sanh, the sensor program was adapted to the needs of the siege. | `T99_narrator_b09_04.mp3` |
-| `T100` | `B09` | Narrator | American accounts later credited the sensor program with helping warn defenders during weeks of siege. | `T100_narrator_b09_05.mp3` |
-| `T101` | `B09` | Narrator | The physical wall along the D-M-Z, for all that planning, never got finished. | `T101_narrator_b09_06.mp3` |
-| `T102` | `B09` | Narrator | On February twenty-ninth, nineteen sixty-eight, Robert McNamara stepped down as Defense Secretary. | `T102_narrator_b09_07.mp3` |
-| `T103` | `B09` | Narrator | That summer, Marines dismantled and withdrew from Khe Sanh. | `T103_narrator_b09_08.mp3` |
-| `T104` | `B09` | Narrator | In March nineteen sixty-nine, McNamara's successor, Melvin Laird, officially shelved the D-M-Z barrier. | `T104_narrator_b09_09.mp3` |
-| `T105` | `B09` | Narrator | So that was the end of the electronics as well, right? | `T105_narrator_b09_10.mp3` |
-| `T106` | `B09` | Narrator | No. | `T106_narrator_b09_11.mp3` |
-| `T107` | `B09` | Narrator | The electronic surveillance effort in Laos continued to expand. | `T107_narrator_b09_12.mp3` |
-| `T108` | `B09` | Narrator | On November first, nineteen sixty-eight, Washington halted bombing over North Vietnam. | `T108_narrator_b09_13.mp3` |
-| `T109` | `B09` | Narrator | American air operations increasingly turned toward southern Laos. | `T109_narrator_b09_14.mp3` |
-| `T110` | `B09` | Narrator | The new air campaign was called Commando Hunt, with successive phases shaped in part by rainy and dry seasons. | `T110_narrator_b09_15.mp3` |
-| `T111` | `B09` | Narrator | Gunships also became part of the air campaign against the supply network. | `T111_narrator_b09_16.mp3` |
-| `T112` | `B09` | Narrator | In October nineteen sixty-nine, Army Chief of Staff William Westmoreland publicly described a future in which computers and communications networks would make military decisions much faster. | `T112_narrator_b09_17.mp3` |
-| `T113` | `B09` | Narrator | It's a striking vision of the future — especially when you look at the other side of the story. | `T113_narrator_b09_18.mp3` |
-| `T114` | `B10` | Narrator | Let's switch perspectives for a moment. | `T114_narrator_b10_01.mp3` |
-| `T115` | `B10` | Narrator | Leave the computer room in Thailand behind. You'll hear this network called the Ho Chi Minh Trail; in Vietnamese recollections, you'll also hear Trường Sơn, the name of the mountain range associated with it. | `T115_narrator_b10_02.mp3` |
-| `T116` | `B10` | Narrator | In nineteen fifty-nine, Group Five-Fifty-Nine was given responsibility for developing the supply corridor from North to South. | `T116_narrator_b10_03.mp3` |
-| `T117` | `B10` | Narrator | At first, it was just foot trails and porters. | `T117_narrator_b10_04.mp3` |
-| `T118` | `B10` | Narrator | The routes later spread into neighboring Laos, whose territory lies west of Vietnam. | `T118_narrator_b10_05.mp3` |
-| `T119` | `B10` | Narrator | For the people who worked there, Trường Sơn was more than a line on a map. Their recollections bring that world a little closer. | `T119_narrator_b10_06.mp3` |
-| `T120` | `B10` | Narrator | Ordinary work, ordinary people, and the constant need to stay out of danger. | `T120_narrator_b10_07.mp3` |
-| `T121` | `B10` | Narrator | Now think about what happened when another kind of surveillance entered that world. | `T121_narrator_b10_08.mp3` |
-| `T122` | `B10` | Narrator | This time it relied on electronics. | `T122_narrator_b10_09.mp3` |
-| `T123` | `B11` | Narrator | For the engineers who maintained the roads, the technology wasn't just an experiment people discussed far away. | `T123_narrator_b11_01.mp3` |
-| `T124` | `B11` | Narrator | Picture the simplest part of their work: getting a day's road repairs finished. | `T124_narrator_b11_02.mp3` |
-| `T125` | `B11` | Narrator | Now put that ordinary task in the middle of a war. | `T125_narrator_b11_03.mp3` |
-| `T126` | `B11` | Narrator | If a road was damaged, someone still depended on it. | `T126_narrator_b11_04.mp3` |
-| `T127` | `B11` | Narrator | The crews faced dangers that could be difficult to recognize. | `T127_narrator_b11_05.mp3` |
-| `T128` | `B11` | Narrator | Electronic surveillance added another layer of uncertainty. | `T128_narrator_b11_06.mp3` |
-| `T129` | `B11` | Narrator | It is easy to forget, when looking at the machinery, who actually bore the consequences. | `T129_narrator_b11_07.mp3` |
-| `T130` | `B11` | Narrator | According to later recollections by trail veterans in Vietnamese military press, those early months hit hard. | `T130_narrator_b11_08.mp3` |
-| `T131` | `B11` | Narrator | Convoys were struck. | `T131_narrator_b11_09.mp3` |
-| `T132` | `B11` | Narrator | Veterans recalled crews being killed or wounded. | `T132_narrator_b11_10.mp3` |
-| `T133` | `B11` | Narrator | The war left unfamiliar objects that could be difficult to identify. | `T133_narrator_b11_11.mp3` |
-| `T134` | `B11` | Narrator | Not every unfamiliar object was a mine. | `T134_narrator_b11_12.mp3` |
-| `T135` | `B11` | Narrator | Not every object was safe, either. | `T135_narrator_b11_13.mp3` |
-| `T136` | `B11` | Narrator | That distinction mattered enormously to the people there. | `T136_narrator_b11_14.mp3` |
-| `T137` | `B11` | Narrator | Back in Thailand, analysts saw readings; on the Vietnamese side of the story, those readings corresponded to people's lives. | `T137_narrator_b11_15.mp3` |
-| `T138` | `B11` | Narrator | No graph could tell you everything about the lives behind those readings. | `T138_narrator_b11_16.mp3` |
-| `T139` | `B11` | Narrator | That's the difference in perspective I keep coming back to. | `T139_narrator_b11_17.mp3` |
-| `T140` | `B11` | Narrator | And to understand it better, I want to introduce you to one particular engineer. | `T140_narrator_b11_18.mp3` |
-| `T141` | `B12` | Narrator | Remember our mysterious noise outside the bedroom? | `T141_narrator_b12_01.mp3` |
-| `T142` | `B12` | Narrator | You heard something. | `T142_narrator_b12_02.mp3` |
-| `T143` | `B12` | Narrator | Figuring out what it meant was the hard part. | `T143_narrator_b12_03.mp3` |
-| `T144` | `B12` | Narrator | In the Vietnamese accounts, one engineer whose recollection brings us back to that little radio was Nguyễn Bá Tòng, raised in Lạng Sơn. | `T144_narrator_b12_04.mp3` |
-| `T145` | `B12` | Narrator | Born in nineteen forty-six, he left school after seventh grade to volunteer for an anti-aircraft unit. | `T145_narrator_b12_05.mp3` |
-| `T146` | `B12` | Narrator | In nineteen sixty-eight, his battalion was reassigned to an engineering regiment in Group Five-Fifty-Nine — the transport organization we met earlier. | `T146_narrator_b12_06.mp3` |
-| `T147` | `B12` | Narrator | Their work included repairing damaged roads, helping the wounded and dealing with unexploded ordnance — weapons left behind that could still be dangerous. | `T147_narrator_b12_07.mp3` |
-| `T148` | `B12` | Narrator | In nineteen seventy, at a place called U Bo, his unit dealt with unfamiliar devices amid the air campaign. | `T148_narrator_b12_08.mp3` |
-| `T149` | `B12` | Narrator | What the veterans describe didn't look like the debris they'd expected to find. | `T149_narrator_b12_09.mp3` |
-| `T150` | `B12` | Narrator | The objects weren't immediately understood. | `T150_narrator_b12_10.mp3` |
-| `T151` | `B12` | Narrator | Put yourself in the position of someone encountering a piece of equipment without knowing what kind of object it is. | `T151_narrator_b12_11.mp3` |
-| `T152` | `B12` | Narrator | The accounts describe a cautious response. | `T152_narrator_b12_12.mp3` |
-| `T153` | `B12` | Narrator | Unexploded ordnance was a real danger. | `T153_narrator_b12_13.mp3` |
-| `T154` | `B12` | Narrator | In a place like that, not knowing what you're looking at isn't just a puzzle. | `T154_narrator_b12_14.mp3` |
-| `T155` | `B13` | Narrator | Now that we've met Tòng, look again at those strange objects his account describes. | `T155_narrator_b13_01.mp3` |
-| `T156` | `B13` | Narrator | When we see one in a museum today, we have the luxury of a little label. | `T156_narrator_b13_02.mp3` |
-| `T157` | `B13` | Narrator | It gives us a name. | `T157_narrator_b13_03.mp3` |
-| `T158` | `B13` | Narrator | It gives us a story. | `T158_narrator_b13_04.mp3` |
-| `T159` | `B13` | Narrator | Out in that forest, there was no little label. | `T159_narrator_b13_05.mp3` |
-| `T160` | `B13` | Narrator | As he later recalled, it was unlike anything the jungle grew. | `T160_narrator_b13_06.mp3` |
-| `T161` | `B13` | Narrator | The discovery was reported. | `T161_narrator_b13_07.mp3` |
-| `T162` | `B13` | Narrator | The devices were identified as the so-called tropical trees. | `T162_narrator_b13_08.mp3` |
-| `T163` | `B13` | Narrator | Remember the nickname from earlier — the tropical tree? | `T163_narrator_b13_09.mp3` |
-| `T164` | `B13` | Narrator | Knowing what to call it was one thing; understanding what it could tell someone was another. | `T164_narrator_b13_10.mp3` |
-| `T165` | `B13` | Narrator | What did its readings actually mean? | `T165_narrator_b13_11.mp3` |
-| `T166` | `B13` | Narrator | Tòng later recalled taking an interest in the unfamiliar technology. | `T166_narrator_b13_12.mp3` |
-| `T167` | `B13` | Narrator | What matters to me here is the gap between a machine's reading and a person's interpretation. | `T167_narrator_b13_13.mp3` |
-| `T168` | `B13` | Narrator | These were electronic devices intended to detect signals. | `T168_narrator_b13_14.mp3` |
-| `T169` | `B13` | Narrator | Not quite the radio we started with, was it? | `T169_narrator_b13_15.mp3` |
-| `T170` | `B13` | Narrator | An extraordinary sort of ear. | `T170_narrator_b13_16.mp3` |
-| `T171` | `B13` | Narrator | Still, only an ear. | `T171_narrator_b13_17.mp3` |
-| `T172` | `B13` | Narrator | It could hear a noise. | `T172_narrator_b13_18.mp3` |
-| `T173` | `B13` | Narrator | It couldn't see what it was hearing. | `T173_narrator_b13_19.mp3` |
-| `T174` | `B14` | Narrator | And finally, we can bring back that little radio. | `T174_narrator_b14_01.mp3` |
-| `T175` | `B14` | Narrator | How did such an ordinary object end up in this extraordinary story? | `T175_narrator_b14_02.mp3` |
-| `T176` | `B14` | Narrator | Tòng's account describes his unit confronting the problem of electronic surveillance. | `T176_narrator_b14_03.mp3` |
-| `T177` | `B14` | Narrator | Vietnamese accounts describe a transistor radio as part of an attempt to mislead that system. | `T177_narrator_b14_04.mp3` |
-| `T178` | `B14` | Narrator | That's how these two very different pieces of technology meet in the Vietnamese recollections. | `T178_narrator_b14_05.mp3` |
-| `T179` | `B14` | Narrator | I find that contrast fascinating, because the central question was never just about the gadget. | `T179_narrator_b14_06.mp3` |
-| `T180` | `B14` | Narrator | A machine can give you a reading. | `T180_narrator_b14_07.mp3` |
-| `T181` | `B14` | Narrator | Someone still has to decide what it means. | `T181_narrator_b14_08.mp3` |
-| `T182` | `B14` | Narrator | A reading by itself wasn't proof of a particular vehicle. | `T182_narrator_b14_09.mp3` |
-| `T183` | `B14` | Narrator | For the unit on the ground, the war and its work continued. | `T183_narrator_b14_10.mp3` |
-| `T184` | `B14` | Narrator | Vietnamese accounts describe an air attack following the misleading readings. | `T184_narrator_b14_11.mp3` |
-| `T185` | `B14` | Narrator | There was real destruction in the forest. | `T185_narrator_b14_12.mp3` |
-| `T186` | `B14` | Narrator | People working in that forest had to live with the consequences. | `T186_narrator_b14_13.mp3` |
-| `T187` | `B14` | Narrator | This is where I think we have to stop treating it like a clever technological puzzle. | `T187_narrator_b14_14.mp3` |
-| `T188` | `B14` | Narrator | A mistake made far away could have devastating effects for people on the ground. | `T188_narrator_b14_15.mp3` |
-| `T189` | `B14` | Narrator | The account says the attack did not hit the trucks it was meant to target. | `T189_narrator_b14_16.mp3` |
-| `T190` | `B14` | Narrator | That's the story the veterans left behind. | `T190_narrator_b14_17.mp3` |
-| `T191` | `B14` | Narrator | But remember the difference between a report and a confirmed outcome. | `T191_narrator_b14_18.mp3` |
-| `T192` | `B14` | Narrator | The supply network nevertheless continued operating. | `T192_narrator_b14_19.mp3` |
-| `T193` | `B14` | Narrator | I can't tell you exactly what every analyst in Thailand was seeing from this recollection alone. | `T193_narrator_b14_20.mp3` |
-| `T194` | `B14` | Narrator | What I take from it is a vivid illustration of how imperfect information can be. | `T194_narrator_b14_21.mp3` |
-| `T195` | `B14` | Narrator | It can't settle every disputed report. | `T195_narrator_b14_22.mp3` |
-| `T196` | `B14` | Narrator | And one episode can't explain what happened to an entire project. | `T196_narrator_b14_23.mp3` |
-| `T197` | `B14` | Narrator | There's a Vietnamese saying for that irony: gậy ông đập lưng ông. Literally, your own stick comes back to hit you. In other words, what you relied on works against you. | `T197_narrator_b14_24.mp3` |
-| `T198` | `B15` | Narrator | This wasn't the only episode of misleading information described in Vietnamese accounts. | `T198_narrator_b15_01.mp3` |
-| `T199` | `B15` | Narrator | But another thread of the story is about something far more ordinary than electronics. | `T199_narrator_b15_02.mp3` |
-| `T200` | `B15` | Narrator | The difficult and dangerous work of keeping the roads in repair. | `T200_narrator_b15_03.mp3` |
-| `T201` | `B15` | Narrator | Earlier, I promised we'd come back to the engineers who did that work. | `T201_narrator_b15_04.mp3` |
-| `T202` | `B15` | Narrator | They were dealing with damaged roads and a need for repair materials. | `T202_narrator_b15_05.mp3` |
-| `T203` | `B15` | Narrator | Veterans' accounts describe using stone left by the bombing. | `T203_narrator_b15_06.mp3` |
-| `T204` | `B15` | Narrator | There's a grim irony in that recollection. | `T204_narrator_b15_07.mp3` |
-| `T205` | `B15` | Narrator | The road crews still had to carry on amid the destruction. | `T205_narrator_b15_08.mp3` |
-| `T206` | `B15` | Narrator | One engineer later used the ironic language of American help with road construction; he was describing the aftermath of bombing, not actual aid. | `T206_narrator_b15_09.mp3` |
-| `T207` | `B15` | Narrator | What stays with me is the way people could talk about the hardships they had lived through. | `T207_narrator_b15_10.mp3` |
-| `T208` | `B15` | Narrator | So far we've been listening to Vietnamese recollections. | `T208_narrator_b15_11.mp3` |
-| `T209` | `B15` | Narrator | What happens when we look at the American accounts, too? | `T209_narrator_b15_12.mp3` |
-| `T210` | `B15` | Narrator | Remember those devices designed to notice chemical traces? | `T210_narrator_b15_13.mp3` |
-| `T211` | `B15` | Narrator | Vietnamese sources discuss misleading readings there, as well. | `T211_narrator_b15_14.mp3` |
-| `T212` | `B15` | Narrator | American sources acknowledge the broader problem of unreliable readings, too. | `T212_narrator_b15_15.mp3` |
-| `T213` | `B15` | Narrator | An Air Force Association article later reported various forms of interference and misleading sensor readings. | `T213_narrator_b15_16.mp3` |
-| `T214` | `B15` | Narrator | What I find fascinating is how different a story can look, depending on where you're standing. | `T214_narrator_b15_17.mp3` |
-| `T215` | `B15` | Narrator | Same war. Two very different experiences. | `T215_narrator_b15_18.mp3` |
-| `T216` | `B15` | Narrator | And in both accounts, the distance between a signal and reality mattered. | `T216_narrator_b15_19.mp3` |
-| `T217` | `B16` | Narrator | All right, let's look at how the project's results appeared on paper. | `T217_narrator_b16_01.mp3` |
-| `T218` | `B16` | Narrator | Picture a completely ordinary office meeting today. | `T218_narrator_b16_02.mp3` |
-| `T219` | `B16` | Narrator | The spreadsheet looks fantastic. | `T219_narrator_b16_03.mp3` |
-| `T220` | `B16` | Narrator | Nobody's asked where the numbers came from yet. | `T220_narrator_b16_04.mp3` |
-| `T221` | `B16` | Narrator | According to Seventh Air Force figures later cited in the Air Force Association journal, the dry season of nineteen sixty-eight to sixty-nine tallied roughly six thousand trucks destroyed or damaged. | `T221_narrator_b16_05.mp3` |
-| `T222` | `B16` | Narrator | The next season jumped to ten thousand. | `T222_narrator_b16_06.mp3` |
-| `T223` | `B16` | Narrator | Nineteen seventy to seventy-one hit twenty thousand. | `T223_narrator_b16_07.mp3` |
-| `T224` | `B16` | Narrator | That's a very impressive upward line on a chart. | `T224_narrator_b16_08.mp3` |
-| `T225` | `B16` | Narrator | Now here's the question I would want to ask: what exactly was counted? | `T225_narrator_b16_09.mp3` |
-| `T226` | `B16` | Narrator | These were estimates of vehicles destroyed or damaged, not independently confirmed totals. | `T226_narrator_b16_10.mp3` |
-| `T227` | `B16` | Narrator | People in Washington were questioning those numbers, too. | `T227_narrator_b16_11.mp3` |
-| `T228` | `B16` | Narrator | Senate investigators reportedly discounted the Air Force's estimates by thirty percent. | `T228_narrator_b16_12.mp3` |
-| `T229` | `B16` | Narrator | Analysts at the C-I-A and the Defense Intelligence Agency reportedly applied even larger reductions, of roughly seventy-five percent. | `T229_narrator_b16_13.mp3` |
-| `T230` | `B16` | Narrator | And let's not mistake those revisions for an independently verified total, either. | `T230_narrator_b16_14.mp3` |
-| `T231` | `B16` | Narrator | Vietnamese military press citing American analyses even pointed to stretches where total trucks claimed destroyed exceeded C-I-A estimates of how many North Vietnam even possessed. | `T231_narrator_b16_15.mp3` |
-| `T232` | `B16` | Narrator | Later historians have noted that North Vietnamese truck imports roughly tracked reported losses, but that doesn't confirm each reported result. | `T232_narrator_b16_16.mp3` |
-| `T233` | `B16` | Narrator | A line on a graph is much easier to look at than everything happening on the ground. | `T233_narrator_b16_17.mp3` |
-| `T234` | `B16` | Narrator | In a way, we're still having the argument we had about that mysterious noise. | `T234_narrator_b16_18.mp3` |
-| `T235` | `B17` | Narrator | Meanwhile, from the Vietnamese side of this story, something else was happening to that network of roads. | `T235_narrator_b17_01.mp3` |
-| `T236` | `B17` | Narrator | It was growing. | `T236_narrator_b17_02.mp3` |
-| `T237` | `B17` | Narrator | American records themselves noted that at the height of the bombing, engineers were opening one to two new miles of road every single day — roughly one point six to over three kilometers. | `T237_narrator_b17_03.mp3` |
-| `T238` | `B17` | Narrator | Remember what Trường Sơn means in this story — not just one line across a map. | `T238_narrator_b17_04.mp3` |
-| `T239` | `B17` | Narrator | A whole network, kept working by people. | `T239_narrator_b17_05.mp3` |
-| `T240` | `B17` | Narrator | Records describe its continued expansion despite the destruction. | `T240_narrator_b17_06.mp3` |
-| `T241` | `B17` | Narrator | Lieutenant General Dong Si Nguyen, who commanded the trail organization, later recalled its challenges and adaptations. | `T241_narrator_b17_07.mp3` |
-| `T242` | `B17` | Narrator | The accounts describe supply work carrying on. | `T242_narrator_b17_08.mp3` |
-| `T243` | `B17` | Narrator | His account also describes attempts to mislead aerial observation. | `T243_narrator_b17_09.mp3` |
-| `T244` | `B17` | Narrator | What appeared on the screen could never capture everything those people experienced. | `T244_narrator_b17_10.mp3` |
-| `T245` | `B17` | Narrator | And that's a part of the story I don't want us to lose in all the discussion about machines. | `T245_narrator_b17_11.mp3` |
-| `T246` | `B18` | Narrator | In March nineteen seventy-two, the last phase of Commando Hunt wrapped up — just as North Vietnam launched its massive nineteen seventy-two offensive across the South. | `T246_narrator_b18_01.mp3` |
-| `T247` | `B18` | Narrator | Those charts had recorded years of estimates, but the movement of supplies and troops hadn't stopped. | `T247_narrator_b18_02.mp3` |
-| `T248` | `B18` | Narrator | That same year, the smaller successor program replacing Batcat was canceled. | `T248_narrator_b18_03.mp3` |
-| `T249` | `B18` | Narrator | Igloo White was fading out over the trail. | `T249_narrator_b18_04.mp3` |
-| `T250` | `B18` | Narrator | The Paris Peace Accords, the agreement intended to end American involvement in the war, were signed in early nineteen seventy-three. | `T250_narrator_b18_05.mp3` |
-| `T251` | `B18` | Narrator | The giant I-B-M computers at Nakhon Phanom were eventually shipped back to the United States. | `T251_narrator_b18_06.mp3` |
-| `T252` | `B18` | Narrator | The surveillance program had come to an end. | `T252_narrator_b18_07.mp3` |
-| `T253` | `B18` | Narrator | The computers went home; the history of the people who lived and worked along that road did not. | `T253_narrator_b18_08.mp3` |
-| `T254` | `B18` | Narrator | Vietnamese military press describes the immense scale of the bombing, and a road network approaching twenty thousand kilometers over the course of the war. | `T254_narrator_b18_09.mp3` |
-| `T255` | `B19` | Narrator | So here we are again, with our little radio. | `T255_narrator_b19_01.mp3` |
-| `T256` | `B19` | Narrator | Of all the objects we've looked at, how did this ordinary one end up telling such a big story? | `T256_narrator_b19_02.mp3` |
-| `T257` | `B19` | Narrator | Because collecting information and understanding it really are two different things. | `T257_narrator_b19_03.mp3` |
-| `T258` | `B19` | Narrator | The devices produced readings. | `T258_narrator_b19_04.mp3` |
-| `T259` | `B19` | Narrator | The computers processed them. | `T259_narrator_b19_05.mp3` |
-| `T260` | `B19` | Narrator | The analysts faced a picture they could never see in its entirety. | `T260_narrator_b19_06.mp3` |
-| `T261` | `B19` | Narrator | And still, a person had to decide what the information meant. | `T261_narrator_b19_07.mp3` |
-| `T262` | `B19` | Narrator | From the Vietnamese recollections we've been exploring, the people on the ground are much more than dots in somebody else's account of the war. | `T262_narrator_b19_08.mp3` |
-| `T263` | `B19` | Narrator | They were people living through it and adapting to a world changing around them. | `T263_narrator_b19_09.mp3` |
-| `T264` | `B19` | Narrator | Remember Nguyễn Bá Tòng, the engineer whose recollection brought us back to that little radio? | `T264_narrator_b19_10.mp3` |
-| `T265` | `B19` | Narrator | During the nineteen seventy-one Route Nine–Southern Laos campaign, he continued engineering work amid dangerous fighting. | `T265_narrator_b19_11.mp3` |
-| `T266` | `B19` | Narrator | He was awarded the title Hero of the Armed Forces that same year, a Vietnamese military honor, and later rose to Major General and political commissar of the Twelfth Army Corps, the unit carrying the trail's legacy. | `T266_narrator_b19_12.mp3` |
-| `T267` | `B20` | Narrator | Today, Vietnamese museums preserve examples of those strange tropical trees. | `T267_narrator_b20_01.mp3` |
-| `T268` | `B20` | Narrator | Look at one for long enough, and I think you'll start to see something more than an old piece of technology. | `T268_narrator_b20_02.mp3` |
-| `T269` | `B20` | Narrator | Remember the noise outside your bedroom? | `T269_narrator_b20_03.mp3` |
-| `T270` | `B20` | Narrator | You heard something; knowing what it meant was the difficult part. | `T270_narrator_b20_04.mp3` |
-| `T271` | `B20` | Narrator | So next time a very confident app or a beautifully formatted chart gives you an answer, what would you want to check first? | `T271_narrator_b20_05.mp3` |
-| `T272` | `B20` | Narrator | And here we are, still asking a question that began with a little radio in Trường Sơn. | `T272_narrator_b20_06.mp3` |
-| `T273` | `B22` | Narrator | For more history through Vietnamese eyes, subscribe to Where They Stood. See you next time. | `T273_narrator_b22_01.mp3` |
+| `T01` | `B01` | Narrator | A transistor radio. | `T01_narrator_b01_01.mp3` |
+| `T02` | `B01` | Narrator | The kind you bought to listen to the news, catch a song, and annoy everyone else in the house. | `T02_narrator_b01_02.mp3` |
+| `T03` | `B01` | Narrator | And on the other side? | `T03_narrator_b01_03.mp3` |
+| `T04` | `B01` | Narrator | An American military project with an initial price estimate of about a billion dollars. | `T04_narrator_b01_04.mp3` |
+| `T05` | `B01` | Narrator | Those are two very different shopping budgets. | `T05_narrator_b01_05.mp3` |
+| `T06` | `B01` | Narrator | But in a story remembered by Vietnamese engineer Nguyễn Bá Tòng, a little radio became part of an episode in which America's electronic surveillance system was misled. | `T06_narrator_b01_06.mp3` |
+| `T07` | `B01` | Narrator | The bombs fell. | `T07_narrator_b01_07.mp3` |
+| `T08` | `B01` | Narrator | His story says the supply traffic carried on. | `T08_narrator_b01_08.mp3` |
+| `T09` | `B01` | Narrator | I love the sheer absurdity of those two objects being in the same story. | `T09_narrator_b01_09.mp3` |
+| `T10` | `B01` | Narrator | One belongs on a kitchen shelf. | `T10_narrator_b01_10.mp3` |
+| `T11` | `B01` | Narrator | The other belonged to one of the most ambitious military experiments of the nineteen sixties. | `T11_narrator_b01_11.mp3` |
+| `T12` | `B01` | Narrator | So how on earth did they meet in the mountains of Vietnam and Laos? | `T12_narrator_b01_12.mp3` |
+| `T13` | `B01` | Narrator | Well, it starts with a man who had rather a lot of confidence in numbers. | `T13_narrator_b01_13.mp3` |
+| `T14` | `B02` | Narrator | Meet Robert McNamara, America's secretary of defense. | `T14_narrator_b02_01.mp3` |
+| `T15` | `B02` | Narrator | In nineteen sixty-six, he was backing a barrier project that would use electronics to help interrupt the movement of people and supplies from North Vietnam to the South. | `T15_narrator_b02_02.mp3` |
+| `T16` | `B02` | Narrator | The larger proposal came with that eye-watering billion-dollar estimate. | `T16_narrator_b02_03.mp3` |
+| `T17` | `B02` | Narrator | Imagine hearing the pitch. | `T17_narrator_b02_04.mp3` |
+| `T18` | `B02` | Narrator | Instead of simply looking at the forest, what if you could get information about what was happening inside it, from somewhere else entirely? | `T18_narrator_b02_05.mp3` |
+| `T19` | `B02` | Narrator | For the nineteen sixties, that was a striking idea. | `T19_narrator_b02_06.mp3` |
+| `T20` | `B02` | Narrator | And I'm telling this from a Vietnamese perspective, because I want us to see both sides of that experiment: the people reading screens in Thailand, and the people who actually lived and worked beneath the trees of Trường Sơn. | `T20_narrator_b02_07.mp3` |
+| `T21` | `B02` | Narrator | If you enjoy discovering history this way, come along for more. | `T21_narrator_b02_08.mp3` |
+| `T22` | `B02` | Narrator | Subscribe to Where They Stood. | `T22_narrator_b02_09.mp3` |
+| `T23` | `B02` | Narrator | Right. | `T23_narrator_b02_10.mp3` |
+| `T24` | `B02` | Narrator | First, we need to understand why Washington was looking for a new answer in the first place. | `T24_narrator_b02_11.mp3` |
+| `T25` | `B03` | Narrator | By early nineteen sixty-six, Operation Rolling Thunder, the American bombing campaign against North Vietnam, had been going on for almost a year. | `T25_narrator_b03_01.mp3` |
+| `T26` | `B03` | Narrator | Bridges and infrastructure had been hit repeatedly. | `T26_narrator_b03_02.mp3` |
+| `T27` | `B03` | Narrator | Yet supplies were still moving south. | `T27_narrator_b03_03.mp3` |
+| `T28` | `B03` | Narrator | Now, McNamara hadn't always worked at the Pentagon. | `T28_narrator_b03_04.mp3` |
+| `T29` | `B03` | Narrator | Before that, he had been president of the Ford Motor Company. | `T29_narrator_b03_05.mp3` |
+| `T30` | `B03` | Narrator | A man with plenty of experience in a world where measuring performance mattered. | `T30_narrator_b03_06.mp3` |
+| `T31` | `B03` | Narrator | And honestly, I understand the attraction. | `T31_narrator_b03_07.mp3` |
+| `T32` | `B03` | Narrator | If a problem looks enormous, start putting numbers on it. | `T32_narrator_b03_08.mp3` |
+| `T33` | `B03` | Narrator | At least now you have something you can put in a meeting. | `T33_narrator_b03_09.mp3` |
+| `T34` | `B03` | Narrator | The trouble was that a forest doesn't behave like a factory. | `T34_narrator_b03_10.mp3` |
+| `T35` | `B03` | Narrator | It doesn't come with a production dashboard. | `T35_narrator_b03_11.mp3` |
+| `T36` | `B03` | Narrator | Nevertheless, Washington was about to try something remarkably ambitious: turning a vast landscape into something people could read. | `T36_narrator_b03_12.mp3` |
+| `T37` | `B04` | Narrator | One of the people who proposed a barrier was Roger Fisher, a Harvard law professor. | `T37_narrator_b04_01.mp3` |
+| `T38` | `B04` | Narrator | Not quite the profession you might expect to find at the beginning of this particular story. | `T38_narrator_b04_02.mp3` |
+| `T39` | `B04` | Narrator | Look at the map. | `T39_narrator_b04_03.mp3` |
+| `T40` | `B04` | Narrator | Vietnam is long and narrow, but the supply network extends through Laos next door. | `T40_narrator_b04_04.mp3` |
+| `T41` | `B04` | Narrator | That is a lot more geography than the word trail suggests. | `T41_narrator_b04_05.mp3` |
+| `T42` | `B04` | Narrator | McNamara also brought in a group of researchers called JASON. | `T42_narrator_b04_06.mp3` |
+| `T43` | `B04` | Narrator | Physicists and other scientists were now looking at a problem the existing bombing campaign hadn't solved. | `T43_narrator_b04_07.mp3` |
+| `T44` | `B04` | Narrator | In a later assessment, in nineteen sixty-seven, JASON found no measurable effect on Hanoi's ability to support military operations in the South. | `T44_narrator_b04_08.mp3` |
+| `T45` | `B04` | Narrator | All that effort, and the underlying problem was still there. | `T45_narrator_b04_09.mp3` |
+| `T46` | `B04` | Narrator | So let's imagine the shift in thinking. | `T46_narrator_b04_10.mp3` |
+| `T47` | `B04` | Narrator | Not just a barrier across the land, but electronics gathering information about the land. | `T47_narrator_b04_11.mp3` |
+| `T48` | `B04` | Narrator | A whole new layer of technology. | `T48_narrator_b04_12.mp3` |
+| `T49` | `B04` | Narrator | Naturally, the idea needed a name. | `T49_narrator_b04_13.mp3` |
+| `T50` | `B04` | Narrator | Or several. | `T50_narrator_b04_14.mp3` |
+| `T51` | `B05` | Narrator | In September nineteen sixty-six, Lieutenant General Alfred Starbird was put in charge of developing the barrier proposal. | `T51_narrator_b05_01.mp3` |
+| `T52` | `B05` | Narrator | And then came the names. | `T52_narrator_b05_02.mp3` |
+| `T53` | `B05` | Narrator | Practice Nine. | `T53_narrator_b05_03.mp3` |
+| `T54` | `B05` | Narrator | Illinois City. | `T54_narrator_b05_04.mp3` |
+| `T55` | `B05` | Narrator | Dye Marker. | `T55_narrator_b05_05.mp3` |
+| `T56` | `B05` | Narrator | Muscle Shoals. | `T56_narrator_b05_06.mp3` |
+| `T57` | `B05` | Narrator | Apparently, the filing cabinet was having quite a year. | `T57_narrator_b05_07.mp3` |
+| `T58` | `B05` | Narrator | The one to remember is Igloo White, the electronic surveillance program. | `T58_narrator_b05_08.mp3` |
+| `T59` | `B05` | Narrator | The physical barrier and the electronic network were two parts of the broader idea. | `T59_narrator_b05_09.mp3` |
+| `T60` | `B05` | Narrator | In Vietnamese, we often call this hàng rào điện tử McNamara. | `T60_narrator_b05_10.mp3` |
+| `T61` | `B05` | Narrator | Literally, the McNamara electronic fence. | `T61_narrator_b05_11.mp3` |
+| `T62` | `B05` | Narrator | Now, if you've spent the last few minutes picturing a giant electric fence stretching across a mountain range, I hate to disappoint you. | `T62_narrator_b05_12.mp3` |
+| `T63` | `B05` | Narrator | That's not quite what we're looking at. | `T63_narrator_b05_13.mp3` |
+| `T64` | `B05` | Narrator | In fact, one of the peculiar objects at the heart of this story looks less like part of a fence and more like something you'd find growing beside it. | `T64_narrator_b05_14.mp3` |
+| `T65` | `B06` | Narrator | Let's play a little game. | `T65_narrator_b06_01.mp3` |
+| `T66` | `B06` | Narrator | You're in bed. | `T66_narrator_b06_02.mp3` |
+| `T67` | `B06` | Narrator | Something makes a noise outside. | `T67_narrator_b06_03.mp3` |
+| `T68` | `B06` | Narrator | What was that? | `T68_narrator_b06_04.mp3` |
+| `T69` | `B06` | Narrator | A cat? | `T69_narrator_b06_05.mp3` |
+| `T70` | `B06` | Narrator | The wind? | `T70_narrator_b06_06.mp3` |
+| `T71` | `B06` | Narrator | Someone walking past? | `T71_narrator_b06_07.mp3` |
+| `T72` | `B06` | Narrator | You've successfully established that something happened. | `T72_narrator_b06_08.mp3` |
+| `T73` | `B06` | Narrator | Congratulations. | `T73_narrator_b06_09.mp3` |
+| `T74` | `B06` | Narrator | You are now the proud owner of a mystery. | `T74_narrator_b06_10.mp3` |
+| `T75` | `B06` | Narrator | Electronic sensors are devices that detect changes around them. | `T75_narrator_b06_11.mp3` |
+| `T76` | `B06` | Narrator | And some of the ones used in this project didn't look much like the electronics we'd recognize today. | `T76_narrator_b06_12.mp3` |
+| `T77` | `B06` | Narrator | Have a look at this. | `T77_narrator_b06_13.mp3` |
+| `T78` | `B06` | Narrator | Vietnamese veterans called them cây nhiệt đới. | `T78_narrator_b06_14.mp3` |
+| `T79` | `B06` | Narrator | Tropical trees. | `T79_narrator_b06_15.mp3` |
+| `T80` | `B06` | Narrator | A rather poetic name for an object that had absolutely no business growing in a forest. | `T80_narrator_b06_16.mp3` |
+| `T81` | `B06` | Narrator | These weren't the only unusual devices people encountered during the war. | `T81_narrator_b06_17.mp3` |
+| `T82` | `B06` | Narrator | Explosive mines were also a danger, and the distinction mattered enormously to the people on the ground. | `T82_narrator_b06_18.mp3` |
+| `T83` | `B06` | Narrator | But the electronic readings themselves had to go somewhere. | `T83_narrator_b06_19.mp3` |
+| `T84` | `B06` | Narrator | And that is where the scale of the whole experiment gets interesting. | `T84_narrator_b06_20.mp3` |
+| `T85` | `B07` | Narrator | Across the Mekong from Laos, in Nakhon Phanom, Thailand, was the center of Igloo White. | `T85_narrator_b07_01.mp3` |
+| `T86` | `B07` | Narrator | Look at that room. | `T86_narrator_b07_02.mp3` |
+| `T87` | `B07` | Narrator | Task Force Alpha had about four hundred Air Force personnel and two enormous IBM mainframes, the System Three-Sixty Model Sixty-Five. | `T87_narrator_b07_03.mp3` |
+| `T88` | `B07` | Narrator | If your first computer was a laptop, this might take a moment to process. | `T88_narrator_b07_04.mp3` |
+| `T89` | `B07` | Narrator | Back when the computer had an office. | `T89_narrator_b07_05.mp3` |
+| `T90` | `B07` | Narrator | You just hoped for a chair. | `T90_narrator_b07_06.mp3` |
+| `T91` | `B07` | Narrator | Aircraft helped carry information to the network. | `T91_narrator_b07_07.mp3` |
+| `T92` | `B07` | Narrator | The people in the center had their displays and their readings, but they didn't have a live picture of the entire forest. | `T92_narrator_b07_08.mp3` |
+| `T93` | `B07` | Narrator | They were trying to make sense of a distant place through a screen. | `T93_narrator_b07_09.mp3` |
+| `T94` | `B07` | Narrator | To someone in the nineteen sixties, the whole setup must have looked remarkably futuristic. | `T94_narrator_b07_10.mp3` |
+| `T95` | `B07` | Narrator | And there are some wonderfully peculiar ideas hiding in the history of that futuristic project. | `T95_narrator_b07_11.mp3` |
+| `T96` | `B08` | Narrator | An American officer in nineteen seventy-one compared the electronic network to a pinball machine. | `T96_narrator_b08_01.mp3` |
+| `T97` | `B08` | Narrator | You know, the arcade game with flashing lights and a score that keeps going up. | `T97_narrator_b08_02.mp3` |
+| `T98` | `B08` | Narrator | Keep that image of a scoreboard in mind. | `T98_narrator_b08_03.mp3` |
+| `T99` | `B08` | Narrator | We'll come back to it. | `T99_narrator_b08_04.mp3` |
+| `T100` | `B08` | Narrator | And then there's a design proposal that deserves its own little moment. | `T100_narrator_b08_05.mp3` |
+| `T101` | `B08` | Narrator | A later American Air Force magazine article describes an idea for sensors shaped like dog droppings. | `T101_narrator_b08_06.mp3` |
+| `T102` | `B08` | Narrator | Yes. | `T102_narrator_b08_07.mp3` |
+| `T103` | `B08` | Narrator | That's what the engineers were considering. | `T103_narrator_b08_08.mp3` |
+| `T104` | `B08` | Narrator | The proposal was reportedly abandoned when it became clear that the disguise didn't fit the trail. | `T104_narrator_b08_09.mp3` |
+| `T105` | `B08` | Narrator | The article even says there weren't dogs there. | `T105_narrator_b08_10.mp3` |
+| `T106` | `B08` | Narrator | Imagine having to put that in the project cancellation email. | `T106_narrator_b08_11.mp3` |
+| `T107` | `B08` | Narrator | That particular idea went nowhere. | `T107_narrator_b08_12.mp3` |
+| `T108` | `B08` | Narrator | The larger project, however, was moving forward. | `T108_narrator_b08_13.mp3` |
+| `T109` | `B08` | Narrator | And the war was taking a very different turn. | `T109_narrator_b08_14.mp3` |
+| `T110` | `B09` | Narrator | Work on the physical barrier began in nineteen sixty-seven. | `T110_narrator_b09_01.mp3` |
+| `T111` | `B09` | Narrator | Heavy fighting around Khe Sanh complicated the effort, and American accounts describe the surveillance program being used in that broader conflict. | `T111_narrator_b09_02.mp3` |
+| `T112` | `B09` | Narrator | Then, in nineteen sixty-eight, McNamara left office. | `T112_narrator_b09_03.mp3` |
+| `T113` | `B09` | Narrator | The physical barrier along the demilitarized zone, the area separating North and South Vietnam, was never completed as originally envisioned. | `T113_narrator_b09_04.mp3` |
+| `T114` | `B09` | Narrator | By the following year that part of the plan had been shelved. | `T114_narrator_b09_05.mp3` |
+| `T115` | `B09` | Narrator | You might think that's the end of the story. | `T115_narrator_b09_06.mp3` |
+| `T116` | `B09` | Narrator | But no. | `T116_narrator_b09_07.mp3` |
+| `T117` | `B09` | Narrator | The electronics had a life of their own. | `T117_narrator_b09_08.mp3` |
+| `T118` | `B09` | Narrator | The American air campaign Commando Hunt focused on disrupting the supply network in Laos. | `T118_narrator_b09_09.mp3` |
+| `T119` | `B09` | Narrator | Electronic surveillance became part of that effort. | `T119_narrator_b09_10.mp3` |
+| `T120` | `B09` | Narrator | So the fence that never became the wall people originally imagined survived in another form. | `T120_narrator_b09_11.mp3` |
+| `T121` | `B09` | Narrator | We've spent quite a while looking at that world from the American side of the screen. | `T121_narrator_b09_12.mp3` |
+| `T122` | `B09` | Narrator | Let's go somewhere else. | `T122_narrator_b09_13.mp3` |
+| `T123` | `B10` | Narrator | Trường Sơn. | `T123_narrator_b10_01.mp3` |
+| `T124` | `B10` | Narrator | That's the name I want you to remember. | `T124_narrator_b10_02.mp3` |
+| `T125` | `B10` | Narrator | It's the mountain range associated with this whole network, and in Vietnam it carries a meaning far beyond geography. | `T125_narrator_b10_03.mp3` |
+| `T126` | `B10` | Narrator | In English, the Ho Chi Minh Trail sounds like one little path. | `T126_narrator_b10_04.mp3` |
+| `T127` | `B10` | Narrator | Look at this landscape, though. | `T127_narrator_b10_05.mp3` |
+| `T128` | `B10` | Narrator | We're talking about a network of routes across mountains and forests, extending into Laos. | `T128_narrator_b10_06.mp3` |
+| `T129` | `B10` | Narrator | Group Five-Fifty-Nine was established in nineteen fifty-nine to develop the supply corridor. | `T129_narrator_b10_07.mp3` |
+| `T130` | `B10` | Narrator | Over the years, the network grew. | `T130_narrator_b10_08.mp3` |
+| `T131` | `B10` | Narrator | But for Vietnamese people, Trường Sơn brings to mind more than a transport organization. | `T131_narrator_b10_09.mp3` |
+| `T132` | `B10` | Narrator | It also evokes the generations of people who worked there, the roads they maintained, and the memories they brought home. | `T132_narrator_b10_10.mp3` |
+| `T133` | `B10` | Narrator | For a moment, forget the computer room. | `T133_narrator_b10_11.mp3` |
+| `T134` | `B10` | Narrator | Just look at the land. | `T134_narrator_b10_12.mp3` |
+| `T135` | `B11` | Narrator | A road doesn't repair itself. | `T135_narrator_b11_01.mp3` |
+| `T136` | `B11` | Narrator | Somebody has to go out and do the work, and in the middle of a war that very ordinary job becomes anything but ordinary. | `T136_narrator_b11_02.mp3` |
+| `T137` | `B11` | Narrator | Vietnamese veterans describe damaged roads, dangerous conditions, colleagues who were killed or wounded, and unfamiliar objects left in the landscape. | `T137_narrator_b11_03.mp3` |
+| `T138` | `B11` | Narrator | They didn't have the luxury of walking past a problem and waiting for someone else to deal with it. | `T138_narrator_b11_04.mp3` |
+| `T139` | `B11` | Narrator | One of those men was the engineer we met at the beginning of our story. | `T139_narrator_b11_05.mp3` |
+| `T140` | `B11` | Narrator | Nguyễn Bá Tòng. | `T140_narrator_b11_06.mp3` |
+| `T141` | `B11` | Narrator | And it was his recollection of an electronic device that eventually brought us back to our little transistor radio. | `T141_narrator_b11_07.mp3` |
+| `T142` | `B12` | Narrator | Tòng was serving with a Trường Sơn engineering unit in nineteen seventy, at a place called U Bò. | `T142_narrator_b12_01.mp3` |
+| `T143` | `B12` | Narrator | His later recollection describes something rather unexpected among the objects his unit encountered in an area affected by bombing. | `T143_narrator_b12_02.mp3` |
+| `T144` | `B12` | Narrator | It wasn't what they had expected to find. | `T144_narrator_b12_03.mp3` |
+| `T145` | `B12` | Narrator | It looked like a strange object that belonged in the forest, and yet it clearly didn't. | `T145_narrator_b12_04.mp3` |
+| `T146` | `B12` | Narrator | If you grew up reading Vietnamese accounts of the war, you'll recognize the word chiến công, a wartime achievement. | `T146_narrator_b12_05.mp3` |
+| `T147` | `B12` | Narrator | But those accounts often have a smaller, more surprising story somewhere inside them. | `T147_narrator_b12_06.mp3` |
+| `T148` | `B12` | Narrator | Take away the big historical title for a moment, and here are ordinary people confronted with something entirely unfamiliar. | `T148_narrator_b12_07.mp3` |
+| `T149` | `B12` | Narrator | Today, we have the advantage of knowing what we're looking at. | `T149_narrator_b12_08.mp3` |
+| `T150` | `B12` | Narrator | Let's have a closer look. | `T150_narrator_b12_09.mp3` |
+| `T151` | `B13` | Narrator | One thing I appreciate about museums is the little label. | `T151_narrator_b13_01.mp3` |
+| `T152` | `B13` | Narrator | Name. | `T152_narrator_b13_02.mp3` |
+| `T153` | `B13` | Narrator | Date. | `T153_narrator_b13_03.mp3` |
+| `T154` | `B13` | Narrator | What it does. | `T154_narrator_b13_04.mp3` |
+| `T155` | `B13` | Narrator | Somebody has done all the difficult thinking for you. | `T155_narrator_b13_05.mp3` |
+| `T156` | `B13` | Narrator | Excellent service, really. | `T156_narrator_b13_06.mp3` |
+| `T157` | `B13` | Narrator | Now look at this strange-looking object without reading the label. | `T157_narrator_b13_07.mp3` |
+| `T158` | `B13` | Narrator | What would you call it? | `T158_narrator_b13_08.mp3` |
+| `T159` | `B13` | Narrator | The men in Trường Sơn had a name for these devices: tropical trees. | `T159_narrator_b13_09.mp3` |
+| `T160` | `B13` | Narrator | And Tòng's recollection describes his unit encountering one of these unfamiliar pieces of electronic surveillance equipment. | `T160_narrator_b13_10.mp3` |
+| `T161` | `B13` | Narrator | The peculiar appearance, the Vietnamese nickname, the enormous computer network on the other side. | `T161_narrator_b13_11.mp3` |
+| `T162` | `B13` | Narrator | All those pieces from the beginning of our story are finally coming together. | `T162_narrator_b13_12.mp3` |
+| `T163` | `B13` | Narrator | There's just one missing. | `T163_narrator_b13_13.mp3` |
+| `T164` | `B13` | Narrator | And unlike this thing, you wouldn't need a museum label to recognize it. | `T164_narrator_b13_14.mp3` |
+| `T165` | `B14` | Narrator | The radio. | `T165_narrator_b14_01.mp3` |
+| `T166` | `B14` | Narrator | Remember the radio from the beginning? | `T166_narrator_b14_02.mp3` |
+| `T167` | `B14` | Narrator | In the story Tòng later told, which was published by a Vietnamese veterans' publication, an ordinary transistor radio became part of his unit's attempt to mislead the electronic surveillance system. | `T167_narrator_b14_03.mp3` |
+| `T168` | `B14` | Narrator | The result, according to his recollection? | `T168_narrator_b14_04.mp3` |
+| `T169` | `B14` | Narrator | American bombing, while the supply traffic continued elsewhere. | `T169_narrator_b14_05.mp3` |
+| `T170` | `B14` | Narrator | Think back to that room in Thailand. | `T170_narrator_b14_06.mp3` |
+| `T171` | `B14` | Narrator | All those machines, all that ambition. | `T171_narrator_b14_07.mp3` |
+| `T172` | `B14` | Narrator | And here, in the story of a Vietnamese road crew, a little piece of consumer electronics had made its way into the picture. | `T172_narrator_b14_08.mp3` |
+| `T173` | `B14` | Narrator | There's a Vietnamese expression I think fits the irony rather nicely: gậy ông đập lưng ông. | `T173_narrator_b14_09.mp3` |
+| `T174` | `B14` | Narrator | Literally, your own stick hits you in the back. | `T174_narrator_b14_10.mp3` |
+| `T175` | `B14` | Narrator | In English, you'd probably just say your plan backfired. | `T175_narrator_b14_11.mp3` |
+| `T176` | `B14` | Narrator | Of all the things you'd expect to find in the story of a vast electronic surveillance project, who would pick a little radio? | `T176_narrator_b14_12.mp3` |
+| `T177` | `B14` | Narrator | And Vietnamese recollections from the trail have another kind of irony in them. | `T177_narrator_b14_13.mp3` |
+| `T178` | `B14` | Narrator | One that doesn't involve electronics at all. | `T178_narrator_b14_14.mp3` |
+| `T179` | `B15` | Narrator | Some veterans describe road crews making use of stone left behind by the very destruction around them. | `T179_narrator_b15_01.mp3` |
+| `T180` | `B15` | Narrator | In a place where road materials were needed and the roads had to keep functioning, there's a rather grim irony in that. | `T180_narrator_b15_02.mp3` |
+| `T181` | `B15` | Narrator | That's one of the things that strikes me when I read Vietnamese recollections of Trường Sơn. | `T181_narrator_b15_03.mp3` |
+| `T182` | `B15` | Narrator | So much of the story isn't about spectacular machinery. | `T182_narrator_b15_04.mp3` |
+| `T183` | `B15` | Narrator | It's about doing an ordinary job in circumstances that were anything but ordinary. | `T183_narrator_b15_05.mp3` |
+| `T184` | `B15` | Narrator | What's particularly interesting is that we're not only hearing about unreliable information from Vietnam. | `T184_narrator_b15_06.mp3` |
+| `T185` | `B15` | Narrator | An American air-power history also acknowledges that the surveillance network received misleading readings. | `T185_narrator_b15_07.mp3` |
+| `T186` | `B15` | Narrator | So let's return to that pinball machine. | `T186_narrator_b15_08.mp3` |
+| `T187` | `B15` | Narrator | Remember the flashing lights and the score going up? | `T187_narrator_b15_09.mp3` |
+| `T188` | `B15` | Narrator | Well, there's a scoreboard in this story too. | `T188_narrator_b15_10.mp3` |
+| `T189` | `B15` | Narrator | And it's rather impressive. | `T189_narrator_b15_11.mp3` |
+| `T190` | `B16` | Narrator | Six thousand. | `T190_narrator_b16_01.mp3` |
+| `T191` | `B16` | Narrator | Ten thousand. | `T191_narrator_b16_02.mp3` |
+| `T192` | `B16` | Narrator | Twenty thousand. | `T192_narrator_b16_03.mp3` |
+| `T193` | `B16` | Narrator | Those were the successive figures Seventh Air Force reported for trucks destroyed or damaged over three dry seasons. | `T193_narrator_b16_04.mp3` |
+| `T194` | `B16` | Narrator | Not a bad-looking graph, is it? | `T194_narrator_b16_05.mp3` |
+| `T195` | `B16` | Narrator | The sort of graph that gets an approving nod in a meeting before anyone opens the spreadsheet. | `T195_narrator_b16_06.mp3` |
+| `T196` | `B16` | Narrator | But look at the label. | `T196_narrator_b16_07.mp3` |
+| `T197` | `B16` | Narrator | Reported destroyed or damaged. | `T197_narrator_b16_08.mp3` |
+| `T198` | `B16` | Narrator | These were estimates for the broader campaign, not a tally that could simply be credited to Igloo White. | `T198_narrator_b16_09.mp3` |
+| `T199` | `B16` | Narrator | And those reports had their doubters. | `T199_narrator_b16_10.mp3` |
+| `T200` | `B16` | Narrator | A later American air-power history describes congressional staff reducing the claims by around thirty percent, while intelligence analysts applied a much larger reduction of roughly seventy-five percent. | `T200_narrator_b16_11.mp3` |
+| `T201` | `B16` | Narrator | Quite a difference of opinion for people looking at the same war. | `T201_narrator_b16_12.mp3` |
+| `T202` | `B16` | Narrator | None of those figures gives us a perfect count. | `T202_narrator_b16_13.mp3` |
+| `T203` | `B16` | Narrator | But the part that interests me is what's happening beyond the chart. | `T203_narrator_b16_14.mp3` |
+| `T204` | `B16` | Narrator | If we put those numbers aside, what was happening to the network itself? | `T204_narrator_b16_15.mp3` |
+| `T205` | `B17` | Narrator | It was still growing. | `T205_narrator_b17_01.mp3` |
+| `T206` | `B17` | Narrator | Vietnamese commander Đồng Sĩ Nguyên later recalled the extraordinary difficulty of maintaining the network. | `T206_narrator_b17_02.mp3` |
+| `T207` | `B17` | Narrator | The roads kept changing as people tried to keep them functioning. | `T207_narrator_b17_03.mp3` |
+| `T208` | `B17` | Narrator | That's an aspect of Trường Sơn I wish more people outside Vietnam knew about. | `T208_narrator_b17_04.mp3` |
+| `T209` | `B17` | Narrator | When we talk about the trail, we're often talking about a single line on a map. | `T209_narrator_b17_05.mp3` |
+| `T210` | `B17` | Narrator | But a single line leaves out most of the story. | `T210_narrator_b17_06.mp3` |
+| `T211` | `B17` | Narrator | There were people behind every bit of work that kept it going. | `T211_narrator_b17_07.mp3` |
+| `T212` | `B17` | Narrator | The bombing did real damage, and the human cost was real. | `T212_narrator_b17_08.mp3` |
+| `T213` | `B17` | Narrator | Neither of those truths disappears just because the network continued. | `T213_narrator_b17_09.mp3` |
+| `T214` | `B17` | Narrator | The computer room and the road crews were operating in the same war. | `T214_narrator_b17_10.mp3` |
+| `T215` | `B17` | Narrator | The extraordinary thing is how different that war looked depending on which side of the screen you were standing on. | `T215_narrator_b17_11.mp3` |
+| `T216` | `B18` | Narrator | By nineteen seventy-two, Commando Hunt was coming to an end. | `T216_narrator_b18_01.mp3` |
+| `T217` | `B18` | Narrator | The electronic program was also winding down as America's role in the war changed. | `T217_narrator_b18_02.mp3` |
+| `T218` | `B18` | Narrator | Then came January nineteen seventy-three and the Paris Peace Accords. | `T218_narrator_b18_03.mp3` |
+| `T219` | `B18` | Narrator | American military involvement was drawing to a close, although Vietnam's war wasn't over. | `T219_narrator_b18_04.mp3` |
+| `T220` | `B18` | Narrator | The machines eventually fell silent. | `T220_narrator_b18_05.mp3` |
+| `T221` | `B18` | Narrator | But the memories of the people who had encountered them didn't. | `T221_narrator_b18_06.mp3` |
+| `T222` | `B18` | Narrator | And that brings us to a photograph I think is worth looking at. | `T222_narrator_b18_07.mp3` |
+| `T223` | `B19` | Narrator | Here is Nguyễn Bá Tòng beside one of those remarkable objects in a museum. | `T223_narrator_b19_01.mp3` |
+| `T224` | `B19` | Narrator | He went on to receive the title Hero of the People's Armed Forces and later became a major general. | `T224_narrator_b19_02.mp3` |
+| `T225` | `B19` | Narrator | The strange little object beside him is part of the history he lived through. | `T225_narrator_b19_03.mp3` |
+| `T226` | `B19` | Narrator | I find that picture rather moving. | `T226_narrator_b19_04.mp3` |
+| `T227` | `B19` | Narrator | We've spent so much time looking at photographs of equipment, huge computer rooms and impressive charts. | `T227_narrator_b19_05.mp3` |
+| `T228` | `B19` | Narrator | Here, finally, is the human being whose recollection gave us our story. | `T228_narrator_b19_06.mp3` |
+| `T229` | `B19` | Narrator | For me, that's what gives an ordinary object its power. | `T229_narrator_b19_07.mp3` |
+| `T230` | `B19` | Narrator | It can take us somewhere, if we know whose story it belongs to. | `T230_narrator_b19_08.mp3` |
+| `T231` | `B20` | Narrator | So we end up with two objects. | `T231_narrator_b20_01.mp3` |
+| `T232` | `B20` | Narrator | A tropical tree that wasn't a tree. | `T232_narrator_b20_02.mp3` |
+| `T233` | `B20` | Narrator | And a radio that wandered into a rather unexpected chapter of history. | `T233_narrator_b20_03.mp3` |
+| `T234` | `B20` | Narrator | Remember that noise outside your bedroom? | `T234_narrator_b20_04.mp3` |
+| `T235` | `B20` | Narrator | Turns out hearing something and knowing what it means are two very different things. | `T235_narrator_b20_05.mp3` |
+| `T236` | `B20` | Narrator | The next time a beautifully formatted chart assures you everything is going exactly according to plan, spare a thought for that little radio in Trường Sơn. | `T236_narrator_b20_06.mp3` |
+| `T237` | `B20` | Narrator | I know I will. | `T237_narrator_b20_07.mp3` |
+| `T238` | `B22` | Narrator | If you'd like to discover more stories through Vietnamese eyes, subscribe to Where They Stood. | `T238_narrator_b22_01.mp3` |
+| `T239` | `B22` | Narrator | I'll see you in the next one. | `T239_narrator_b22_02.mp3` |
 
 ---
 
-## 4. Khối TTS Từng Câu theo Beat — `Eleven v4` Audio Tags (`D-212` · `T01..T272` · `AA-22`)
+## 4. Khối Chữ Sạch Gửi TTS theo Beat (`Copy-Ready TTS Blocks` · `0` tag)
 
-*(Tham chiếu định dạng `EP-06` `tanks-and-armored-vehicles-of-vietnam-war`: đúng `1` câu hoặc nhịp nói chủ ý = `1` khung `` ```text `` riêng, kèm `Chỉ dẫn giọng AI / Diễn xuất` + `Âm thanh nền đi kèm` ngay đầu mỗi Beat, tag theo §3 của v1.6 (0 tag hợp lệ; cue nội câu hợp lệ), chờ đồng bộ validator/rule.)*
+### Beat `B01` — U Bo — Two Objects, Two Worlds (`SEQ-01`)
+- **Ý đồ:** Một radio đời thường xuất hiện cạnh một dự án khổng lồ; mở nghịch lý và giới thiệu người kể chuyện thực sự ngay trong phút đầu.
+- **Âm thanh / Khoảng lặng (`06b`):** Mở bằng chất âm radio trừu tượng rất ngắn, rồi rút hẳn khi lời vào. Nhạc tò mò tiết chế. Hold ~1s trên hai vật trước câu hỏi; không thêm tiếng bom, động cơ hoặc giọng radio giả lịch sử. Trên cú cắt đối lập radio / quy mô dự án, giữ 0.8–1s trước “Those are two very different shopping budgets.” Radio là hình minh họa, không âm phát thanh gốc.
 
-### `B01` (`169` từ · `~69.7 s` @145.4 WPM)
-- **Chỉ dẫn giọng AI / Diễn xuất:** T01–T04 tò mò như mở chuyện với bạn; T05–T07 sober; T08–T11 bất ngờ tự nhiên, ghi nhớ radio để callback.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** BGM-23 thấp, air texture trừu tượng; VO vào 0.3–0.5s, 0.5s trước T08; không mock radio hay bom.
-
-**`T01`** -> `T01_narrator_b01_01.mp3`
-```text
-[genuinely curious] What could a little radio possibly have to do with a billion-dollar military project?
-```
-
-**`T02`** -> `T02_narrator_b01_02.mp3`
-```text
-[warm, conversational] Think of an old transistor radio — a little box for news, music, whatever was on the air that day.
-```
-
-**`T03`** -> `T03_narrator_b01_03.mp3`
-```text
-Some Vietnamese veterans later told a story that linked a radio like that to an American electronic surveillance project.
-```
-
-**`T04`** -> `T04_narrator_b01_04.mp3`
-```text
-It happened along the Ho Chi Minh Trail, a whole network of roads and paths carrying supplies from North to South.
-```
-
-**`T05`** -> `T05_narrator_b01_05.mp3`
-```text
-[sober] Their account describes an American air strike based on misleading information from the surveillance system.
-```
-
-**`T06`** -> `T06_narrator_b01_06.mp3`
-```text
-The information looked convincing.
-```
-
-**`T07`** -> `T07_narrator_b01_07.mp3`
-```text
-[calm, serious] Yet the account says the intended trucks weren't hit.
-```
-
-**`T08`** -> `T08_narrator_b01_08.mp3`
-```text
-[genuinely puzzled] Wait. How can a machine give you such a convincing answer to the wrong question?
-```
-
-**`T09`** -> `T09_narrator_b01_09.mp3`
+**`T01`** (B01) -> `T01_narrator_b01_01.mp3`
 ```text
-[with quiet fascination] What America was attempting was extraordinary: making sense of a forest from far away.
+A transistor radio.
 ```
 
-**`T10`** -> `T10_narrator_b01_10.mp3`
+**`T02`** (B01) -> `T02_narrator_b01_02.mp3`
 ```text
-Before we get to the radio, I want to show you why a machine like this seemed worth building in the first place.
+The kind you bought to listen to the news, catch a song, and annoy everyone else in the house.
 ```
 
-**`T11`** -> `T11_narrator_b01_11.mp3`
+**`T03`** (B01) -> `T03_narrator_b01_03.mp3`
 ```text
-[warmly] Keep that little radio somewhere in the back of your mind. We'll need it later.
+And on the other side?
 ```
 
-### `B02` (`185` từ · `~76.3 s` @145.4 WPM)
-- **Chỉ dẫn giọng AI / Diễn xuất:** T12–T18 rõ nhưng không lên lớp; T19–T20 mở hai nhánh tò mò; T21 ấm, nói bản sắc của kênh như lời mời chứ không tuyên ngôn; T22 dẫn đến giáo sư.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** BGM-23 dưới VO; tick optional trên graphic trung tính, 1s cuối beat.
-
-**`T12`** -> `T12_narrator_b02_01.mp3`
-```text
-[storytelling] The man behind this vast experiment was America's Defense Secretary, Robert McNamara.
-```
-
-**`T13`** -> `T13_narrator_b02_02.mp3`
-```text
-He backed an enormously expensive electronic barrier project built around thousands of sensors.
-```
-
-**`T14`** -> `T14_narrator_b02_03.mp3`
-```text
-A sensor, by the way, is just a device that notices something and reports a reading.
-```
-
-**`T15`** -> `T15_narrator_b02_04.mp3`
-```text
-Now imagine trying to read an entire forest that way, even when you can't see what is happening inside it.
-```
-
-**`T16`** -> `T16_narrator_b02_05.mp3`
+**`T04`** (B01) -> `T04_narrator_b01_04.mp3`
 ```text
-The Air Force's reported tally of trucks destroyed or damaged rose dramatically from season to season.
+An American military project with an initial price estimate of about a billion dollars.
 ```
 
-**`T17`** -> `T17_narrator_b02_06.mp3`
+**`T05`** (B01) -> `T05_narrator_b01_05.mp3`
 ```text
-[thoughtfully] Yet season after season, the trucks kept rolling.
+Those are two very different shopping budgets.
 ```
 
-**`T18`** -> `T18_narrator_b02_07.mp3`
+**`T06`** (B01) -> `T06_narrator_b01_06.mp3`
 ```text
-[gently skeptical] But hold on — a report that a truck was hit and proof that it was hit aren't quite the same thing.
+But in a story remembered by Vietnamese engineer Nguyễn Bá Tòng, a little radio became part of an episode in which America's electronic surveillance system was misled.
 ```
-
-**`T19`** -> `T19_narrator_b02_08.mp3`
-```text
-[curious] How did those two things get confused?
-```
-
-**`T20`** -> `T20_narrator_b02_09.mp3`
-```text
-[warmly] And there's a second story I don't want us to miss: the men whose job was to keep those roads alive.
-```
-
-**`T21`** -> `T21_narrator_b02_10.mp3`
-```text
-[warm, conversational] I'm telling this story from a Vietnamese perspective, and I want us to step into both worlds — the people reading screens in Thailand, and the people working beneath the trees along the Ho Chi Minh Trail. If you enjoy history told from both sides, subscribe to Where They Stood — you'll be right at home here.
-```
-
-**`T22`** -> `T22_narrator_b02_11.mp3`
-```text
-[intrigued] Oddly enough, our way into that story starts with a Harvard law professor.
-```
-
-### `B03` (`91` từ · `~37.6 s` @145.4 WPM)
-- **Chỉ dẫn giọng AI / Diễn xuất:** T23–T28 giữ bối cảnh nghiêm túc; T29 nhận xét của người kể, không mô phỏng tâm trạng McNamara.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** BGM-24 tiết chế, SFX-27/28 nếu hình có hành động đồ họa rõ.
 
-**`T23`** -> `T23_narrator_b03_01.mp3`
+**`T07`** (B01) -> `T07_narrator_b01_07.mp3`
 ```text
-[calm, serious] By early nineteen sixty-six, Operation Rolling Thunder — the bombing campaign against North Vietnam — had been running for almost a year.
+The bombs fell.
 ```
 
-**`T24`** -> `T24_narrator_b03_02.mp3`
+**`T08`** (B01) -> `T08_narrator_b01_08.mp3`
 ```text
-Thousands of aircraft missions.
+His story says the supply traffic carried on.
 ```
 
-**`T25`** -> `T25_narrator_b03_03.mp3`
+**`T09`** (B01) -> `T09_narrator_b01_09.mp3`
 ```text
-[sober] Bridges, depots, and rail yards hit again and again.
+I love the sheer absurdity of those two objects being in the same story.
 ```
 
-**`T26`** -> `T26_narrator_b03_04.mp3`
+**`T10`** (B01) -> `T10_narrator_b01_10.mp3`
 ```text
-Still, men and supplies kept slipping south along the Ho Chi Minh Trail.
+One belongs on a kitchen shelf.
 ```
 
-**`T27`** -> `T27_narrator_b03_05.mp3`
+**`T11`** (B01) -> `T11_narrator_b01_11.mp3`
 ```text
-At the Pentagon, pressure to find a different approach was growing.
+The other belonged to one of the most ambitious military experiments of the nineteen sixties.
 ```
 
-**`T28`** -> `T28_narrator_b03_06.mp3`
+**`T12`** (B01) -> `T12_narrator_b01_12.mp3`
 ```text
-Before joining the government, McNamara had been president of the Ford Motor Company.
+So how on earth did they meet in the mountains of Vietnam and Laos?
 ```
 
-**`T29`** -> `T29_narrator_b03_07.mp3`
+**`T13`** (B01) -> `T13_narrator_b01_13.mp3`
 ```text
-[thoughtfully] To me, that background makes the appeal of a problem that could be measured a little easier to understand.
+Well, it starts with a man who had rather a lot of confidence in numbers.
 ```
 
-### `B04` (`186` từ · `~76.8 s` @145.4 WPM)
-- **Chỉ dẫn giọng AI / Diễn xuất:** T30–T41 quan sát và giải nghĩa quy mô; T42–T43 tò mò trước sự đổi cách đặt vấn đề, không lên giọng quảng cáo.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** BGM-24 âm editorial nhẹ; không tái tạo trình tự vận hành.
+### Beat `B02` — A Billion-Dollar Proposal — What Was the Bet? (`SEQ-01`)
+- **Ý đồ:** Cung cấp giá trị sớm: giải thích quy mô, thời điểm và lời hứa; thiết lập góc nhìn kênh, CTA nhẹ rồi chuyển sang nguồn gốc.
+- **Âm thanh / Khoảng lặng (`06b`):** Nhạc có nhịp nhẹ, hạ đủ để nghe rõ cụm initial estimate. CTA liền mạch, không sting, không animation subscribe phủ hình. Hold ~0.8s trước khi quay về 1966.
 
-**`T30`** -> `T30_narrator_b04_01.mp3`
+**`T14`** (B02) -> `T14_narrator_b02_01.mp3`
 ```text
-[conversational] That January, Harvard law professor Roger Fisher came up with a strikingly literal answer: build a physical barrier across part of the supply network in Vietnam and Laos.
+Meet Robert McNamara, America's secretary of defense.
 ```
 
-**`T31`** -> `T31_narrator_b04_02.mp3`
+**`T15`** (B02) -> `T15_narrator_b02_02.mp3`
 ```text
-The Joint Chiefs of Staff did the arithmetic.
+In nineteen sixty-six, he was backing a barrier project that would use electronics to help interrupt the movement of people and supplies from North Vietnam to the South.
 ```
 
-**`T32`** -> `T32_narrator_b04_03.mp3`
+**`T16`** (B02) -> `T16_narrator_b02_03.mp3`
 ```text
-The military estimate was six or seven entire Army divisions — large formations of soldiers — and perhaps four years of work.
+The larger proposal came with that eye-watering billion-dollar estimate.
 ```
 
-**`T33`** -> `T33_narrator_b04_04.mp3`
+**`T17`** (B02) -> `T17_narrator_b02_04.mp3`
 ```text
-[matter-of-fact] That was a lot of time.
+Imagine hearing the pitch.
 ```
 
-**`T34`** -> `T34_narrator_b04_05.mp3`
+**`T18`** (B02) -> `T18_narrator_b02_05.mp3`
 ```text
-[matter-of-fact] And a lot of money.
+Instead of simply looking at the forest, what if you could get information about what was happening inside it, from somewhere else entirely?
 ```
 
-**`T35`** -> `T35_narrator_b04_06.mp3`
+**`T19`** (B02) -> `T19_narrator_b02_06.mp3`
 ```text
-So McNamara turned to a group of scientists instead.
+For the nineteen sixties, that was a striking idea.
 ```
 
-**`T36`** -> `T36_narrator_b04_07.mp3`
+**`T20`** (B02) -> `T20_narrator_b02_07.mp3`
 ```text
-That summer, American physicists and other researchers, in a group codenamed Jason, spent weeks looking at the problem.
+And I'm telling this from a Vietnamese perspective, because I want us to see both sides of that experiment: the people reading screens in Thailand, and the people who actually lived and worked beneath the trees of Trường Sơn.
 ```
 
-**`T37`** -> `T37_narrator_b04_08.mp3`
+**`T21`** (B02) -> `T21_narrator_b02_08.mp3`
 ```text
-[curious] On August thirtieth, they came back with two conclusions I think are worth hearing together.
+If you enjoy discovering history this way, come along for more.
 ```
 
-**`T38`** -> `T38_narrator_b04_09.mp3`
+**`T22`** (B02) -> `T22_narrator_b02_09.mp3`
 ```text
-[calm, serious] First, their assessment was that bombing North Vietnam had no measurable direct effect on its capacity to supply the South.
+Subscribe to Where They Stood.
 ```
 
-**`T39`** -> `T39_narrator_b04_10.mp3`
+**`T23`** (B02) -> `T23_narrator_b02_10.mp3`
 ```text
-Second, a different kind of barrier could be ready much sooner.
+Right.
 ```
 
-**`T40`** -> `T40_narrator_b04_11.mp3`
+**`T24`** (B02) -> `T24_narrator_b02_11.mp3`
 ```text
-And this wasn't another enormous wall.
+First, we need to understand why Washington was looking for a new answer in the first place.
 ```
 
-**`T41`** -> `T41_narrator_b04_12.mp3`
-```text
-Their proposal emphasized electronic surveillance alongside military measures.
-```
-
-**`T42`** -> `T42_narrator_b04_13.mp3`
-```text
-[thoughtfully] What interests me here is that the problem had changed: how do you make sense of a place you can't see?
-```
+### Beat `B03` — The Problem That Wouldn't Go Away (`SEQ-02`)
+- **Ý đồ:** Khán giả hiểu tại sao ý tưởng có sức hấp dẫn trước khi phán xét; đưa con người, bối cảnh và giới hạn nhận thức thay vì chế nhạo.
+- **Âm thanh / Khoảng lặng (`06b`):** Nhạc giảm độ bận ở nhắc chiến tranh, không dùng teletype mặc định. Một khoảng nhìn ảnh 1.5s không VO ở cuối.
 
-**`T43`** -> `T43_narrator_b04_14.mp3`
+**`T25`** (B03) -> `T25_narrator_b03_01.mp3`
 ```text
-That was the beginning of a very expensive experiment.
+By early nineteen sixty-six, Operation Rolling Thunder, the American bombing campaign against North Vietnam, had been going on for almost a year.
 ```
-
-### `B05` (`167` từ · `~68.9 s` @145.4 WPM)
-- **Chỉ dẫn giọng AI / Diễn xuất:** T48–T51 setup giấy tờ và deadpan; T52 thử cười thoáng hoặc conversational; T53–T54 chuyển tự nhiên sang tên gọi tiếng Việt.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** BGM-24, SFX-28 optional, 0.8s sau T51; không laugh track.
 
-**`T44`** -> `T44_narrator_b05_01.mp3`
+**`T26`** (B03) -> `T26_narrator_b03_02.mp3`
 ```text
-[conversational] In September nineteen sixty-six, Lieutenant General Alfred Starbird took charge under the rather plain name of the Defense Communications Planning Group.
+Bridges and infrastructure had been hit repeatedly.
 ```
 
-**`T45`** -> `T45_narrator_b05_02.mp3`
+**`T27`** (B03) -> `T27_narrator_b03_03.mp3`
 ```text
-A month later, McNamara gave President Johnson an early estimate of roughly a billion dollars for the barrier.
+Yet supplies were still moving south.
 ```
 
-**`T46`** -> `T46_narrator_b05_03.mp3`
+**`T28`** (B03) -> `T28_narrator_b03_04.mp3`
 ```text
-Worth remembering: that was an early estimate sent to the White House, not the final bill.
+Now, McNamara hadn't always worked at the Pentagon.
 ```
 
-**`T47`** -> `T47_narrator_b05_04.mp3`
+**`T29`** (B03) -> `T29_narrator_b03_05.mp3`
 ```text
-By January nineteen sixty-seven, a White House national security memorandum had made the project a top priority.
+Before that, he had been president of the Ford Motor Company.
 ```
 
-**`T48`** -> `T48_narrator_b05_05.mp3`
+**`T30`** (B03) -> `T30_narrator_b03_06.mp3`
 ```text
-[lightly amused] Now for the paperwork: Practice Nine, then Illinois City.
+A man with plenty of experience in a world where measuring performance mattered.
 ```
 
-**`T49`** -> `T49_narrator_b05_06.mp3`
+**`T31`** (B03) -> `T31_narrator_b03_07.mp3`
 ```text
-Dye Marker for the physical barrier along the D-M-Z, the demilitarized zone separating North and South Vietnam.
+And honestly, I understand the attraction.
 ```
 
-**`T50`** -> `T50_narrator_b05_07.mp3`
+**`T32`** (B03) -> `T32_narrator_b03_08.mp3`
 ```text
-Muscle Shoals for the stretch over Laos.
+If a problem looks enormous, start putting numbers on it.
 ```
 
-**`T51`** -> `T51_narrator_b05_08.mp3`
+**`T33`** (B03) -> `T33_narrator_b03_09.mp3`
 ```text
-[deadpan] At this point, even the filing cabinet needed its own organizational chart.
+At least now you have something you can put in a meeting.
 ```
 
-**`T52`** -> `T52_narrator_b05_09.mp3`
+**`T34`** (B03) -> `T34_narrator_b03_10.mp3`
 ```text
-[soft chuckle] Anyway, one name eventually stuck: Igloo White, for the electronic surveillance program.
+The trouble was that a forest doesn't behave like a factory.
 ```
 
-**`T53`** -> `T53_narrator_b05_10.mp3`
+**`T35`** (B03) -> `T35_narrator_b03_11.mp3`
 ```text
-Before you picture a giant electric fence, there were actually two things here: a physical barrier and an electronic surveillance network.
+It doesn't come with a production dashboard.
 ```
 
-**`T54`** -> `T54_narrator_b05_11.mp3`
+**`T36`** (B03) -> `T36_narrator_b03_12.mp3`
 ```text
-[warm, conversational] In Vietnamese, you'll hear the name hàng rào điện tử McNamara — literally, the McNamara Electronic Fence.
+Nevertheless, Washington was about to try something remarkably ambitious: turning a vast landscape into something people could read.
 ```
 
-### `B06` (`213` từ · `~87.9 s` @145.4 WPM)
-- **Chỉ dẫn giọng AI / Diễn xuất:** T55–T60 ví dụ phòng ngủ, T58–T59 dry wit; T62–T65 người kể chỉ vào hình, đọc biệt danh tiếng Việt ấm; T70–T73 sober.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** BGM-25 nhẹ under VO; hạ nhạc và 1.5s trước T70, không hiệu ứng mìn.
+### Beat `B04` — Scientists Enter the Picture (`SEQ-02`)
+- **Ý đồ:** Chuyển từ vấn đề sang một lựa chọn thực sự, không đọc lịch sử theo kiểu danh sách; làm rõ JASON là nhóm nghiên cứu.
+- **Âm thanh / Khoảng lặng (`06b`):** BGM chuyển sắc tò mò, không tick theo chữ. Hold ngắn ~1s để mắt so sánh hai hình. Sau câu “Naturally, the idea needed a name. Or several.” để cut thẳng sang B05, không chèn transition graphic thừa.
 
-**`T55`** -> `T55_narrator_b06_01.mp3`
+**`T37`** (B04) -> `T37_narrator_b04_01.mp3`
 ```text
-[curious] So what does an electronic fence actually have to do with a forest?
+One of the people who proposed a barrier was Roger Fisher, a Harvard law professor.
 ```
 
-**`T56`** -> `T56_narrator_b06_02.mp3`
+**`T38`** (B04) -> `T38_narrator_b04_02.mp3`
 ```text
-[conversational] Let's put the machinery aside for a second: imagine hearing something outside your bedroom at night.
+Not quite the profession you might expect to find at the beginning of this particular story.
 ```
 
-**`T57`** -> `T57_narrator_b06_03.mp3`
+**`T39`** (B04) -> `T39_narrator_b04_03.mp3`
 ```text
-[genuinely curious] Was it the wind? A cat? Someone walking past?
+Look at the map.
 ```
 
-**`T58`** -> `T58_narrator_b06_04.mp3`
+**`T40`** (B04) -> `T40_narrator_b04_04.mp3`
 ```text
-[deadpan] Congratulations. You've detected a noise.
+Vietnam is long and narrow, but the supply network extends through Laos next door.
 ```
 
-**`T59`** -> `T59_narrator_b06_05.mp3`
+**`T41`** (B04) -> `T41_narrator_b04_05.mp3`
 ```text
-[matter-of-fact] As for what made it? Still no idea.
+That is a lot more geography than the word trail suggests.
 ```
 
-**`T60`** -> `T60_narrator_b06_06.mp3`
+**`T42`** (B04) -> `T42_narrator_b04_06.mp3`
 ```text
-[warmly] And there's the difference between a sensor and a detective.
+McNamara also brought in a group of researchers called JASON.
 ```
 
-**`T61`** -> `T61_narrator_b06_07.mp3`
+**`T43`** (B04) -> `T43_narrator_b04_07.mp3`
 ```text
-The project's devices included sensors for sound and vibration, one of which was called A-D-S-I-D.
+Physicists and other scientists were now looking at a problem the existing bombing campaign hadn't solved.
 ```
 
-**`T62`** -> `T62_narrator_b06_08.mp3`
+**`T44`** (B04) -> `T44_narrator_b04_08.mp3`
 ```text
-Don't worry about the acronym. Look at the object itself.
+In a later assessment, in nineteen sixty-seven, JASON found no measurable effect on Hanoi's ability to support military operations in the South.
 ```
 
-**`T63`** -> `T63_narrator_b06_09.mp3`
+**`T45`** (B04) -> `T45_narrator_b04_09.mp3`
 ```text
-[with quiet fascination] Not quite what you'd expect an electronic gadget to look like, is it?
+All that effort, and the underlying problem was still there.
 ```
 
-**`T64`** -> `T64_narrator_b06_10.mp3`
+**`T46`** (B04) -> `T46_narrator_b04_10.mp3`
 ```text
-Some looked remarkably like plants.
+So let's imagine the shift in thinking.
 ```
 
-**`T65`** -> `T65_narrator_b06_11.mp3`
+**`T47`** (B04) -> `T47_narrator_b04_11.mp3`
 ```text
-[warm, conversational] Vietnamese accounts call them cây nhiệt đới — literally, tropical trees. Looking at their plant-like shape, you can see why the nickname fits.
+Not just a barrier across the land, but electronics gathering information about the land.
 ```
 
-**`T66`** -> `T66_narrator_b06_12.mp3`
+**`T48`** (B04) -> `T48_narrator_b04_12.mp3`
 ```text
-Others were designed to detect chemical traces associated with human activity.
+A whole new layer of technology.
 ```
 
-**`T67`** -> `T67_narrator_b06_13.mp3`
+**`T49`** (B04) -> `T49_narrator_b04_13.mp3`
 ```text
-So different devices were telling the system different things.
+Naturally, the idea needed a name.
 ```
 
-**`T68`** -> `T68_narrator_b06_14.mp3`
+**`T50`** (B04) -> `T50_narrator_b04_14.mp3`
 ```text
-[thoughtfully] I think the interesting part is what those readings couldn't tell you.
+Or several.
 ```
 
-**`T69`** -> `T69_narrator_b06_15.mp3`
-```text
-[curious] Who was supposed to turn them into a meaningful picture?
-```
+### Beat `B05` — A Name for Every Folder (`SEQ-02`)
+- **Ý đồ:** Nhịp vui sau giải thích, nhưng kết thúc bằng orientation quan trọng: physical barrier không đồng nghĩa Igloo White.
+- **Âm thanh / Khoảng lặng (`06b`):** Một nhịp giấy rất khẽ nếu hình có động tác mở hồ sơ, nghỉ 0.8–1s sau joke; nhạc thưa, không laugh track. Cuối beat chỉ cho thấy silhouette/chi tiết một vật, giữ reveal đầy đủ cho B06.
 
-**`T70`** -> `T70_narrator_b06_16.mp3`
+**`T51`** (B05) -> `T51_narrator_b05_01.mp3`
 ```text
-[calm, serious] Before we leave the ground, there's a distinction here that really matters.
+In September nineteen sixty-six, Lieutenant General Alfred Starbird was put in charge of developing the barrier proposal.
 ```
 
-**`T71`** -> `T71_narrator_b06_17.mp3`
+**`T52`** (B05) -> `T52_narrator_b05_02.mp3`
 ```text
-[sober] The war also involved explosive mines.
+And then came the names.
 ```
 
-**`T72`** -> `T72_narrator_b06_18.mp3`
+**`T53`** (B05) -> `T53_narrator_b05_03.mp3`
 ```text
-[sober] Mines could leave people with life-changing injuries.
+Practice Nine.
 ```
 
-**`T73`** -> `T73_narrator_b06_19.mp3`
+**`T54`** (B05) -> `T54_narrator_b05_04.mp3`
 ```text
-[measured] Vietnamese military press later put the price of just one of those tropical trees at roughly two thousand dollars.
+Illinois City.
 ```
-
-### `B07` (`203` từ · `~83.8 s` @145.4 WPM)
-- **Chỉ dẫn giọng AI / Diễn xuất:** T74–T82 cùng khám phá quy mô; T83 setup mỉm cười nhẹ → deadpan ở vế sau, T84–T86 trở lại tò mò, T87–T88 measured.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** BGM-25, SFX-55 hum trừu tượng optional; 0.4s sau T83 nếu cần.
 
-**`T74`** -> `T74_narrator_b07_01.mp3`
+**`T55`** (B05) -> `T55_narrator_b05_05.mp3`
 ```text
-[conversational] Now let's follow the story away from the forest, to the people dealing with all that information.
+Dye Marker.
 ```
 
-**`T75`** -> `T75_narrator_b07_02.mp3`
+**`T56`** (B05) -> `T56_narrator_b05_06.mp3`
 ```text
-The device itself was only the beginning.
+Muscle Shoals.
 ```
 
-**`T76`** -> `T76_narrator_b07_03.mp3`
+**`T57`** (B05) -> `T57_narrator_b05_07.mp3`
 ```text
-Aircraft known as Batcats helped relay information to the larger network.
+Apparently, the filing cabinet was having quite a year.
 ```
 
-**`T77`** -> `T77_narrator_b07_04.mp3`
+**`T58`** (B05) -> `T58_narrator_b05_08.mp3`
 ```text
-The crews were part of a much larger communications effort.
+The one to remember is Igloo White, the electronic surveillance program.
 ```
 
-**`T78`** -> `T78_narrator_b07_05.mp3`
+**`T59`** (B05) -> `T59_narrator_b05_09.mp3`
 ```text
-The program began operating in late nineteen sixty-seven.
+The physical barrier and the electronic network were two parts of the broader idea.
 ```
 
-**`T79`** -> `T79_narrator_b07_06.mp3`
+**`T60`** (B05) -> `T60_narrator_b05_10.mp3`
 ```text
-[storytelling] Eventually, our attention shifts to Nakhon Phanom Air Base in northeastern Thailand, where the information was interpreted.
+In Vietnamese, we often call this hàng rào điện tử McNamara.
 ```
 
-**`T80`** -> `T80_narrator_b07_07.mp3`
+**`T61`** (B05) -> `T61_narrator_b05_11.mp3`
 ```text
-Ground broke in July nineteen sixty-seven; before the year ended, it was up and running.
+Literally, the McNamara electronic fence.
 ```
 
-**`T81`** -> `T81_narrator_b07_08.mp3`
+**`T62`** (B05) -> `T62_narrator_b05_12.mp3`
 ```text
-Accounts describe an enormous building, around nineteen thousand square meters according to Vietnamese military press.
+Now, if you've spent the last few minutes picturing a giant electric fence stretching across a mountain range, I hate to disappoint you.
 ```
 
-**`T82`** -> `T82_narrator_b07_09.mp3`
+**`T63`** (B05) -> `T63_narrator_b05_13.mp3`
 ```text
-[lightly amused] And remember, the nineteen sixties had a very different idea of a computer.
+That's not quite what we're looking at.
 ```
 
-**`T83`** -> `T83_narrator_b07_10.mp3`
+**`T64`** (B05) -> `T64_narrator_b05_14.mp3`
 ```text
-[lightly amused] Back when a computer had its own office — [deadpan] and you didn't.
+In fact, one of the peculiar objects at the heart of this story looks less like part of a fence and more like something you'd find growing beside it.
 ```
 
-**`T84`** -> `T84_narrator_b07_11.mp3`
-```text
-[with quiet fascination] Now imagine asking one of those enormous machines to make sense of an entire jungle.
-```
+### Beat `B06` — The Difference Between Hearing and Seeing (`SEQ-03`)
+- **Ý đồ:** Khán giả tham gia bằng thử nghiệm vô hại, tự phát hiện ý nghĩa của dữ liệu; đưa thuật ngữ dễ hiểu, không kỹ thuật vận hành.
+- **Âm thanh / Khoảng lặng (`06b`):** Dùng một tiếng động gia đình nguyên bản, không nhận dạng được nguồn, rồi chừa ~2s để đoán. Không dùng hiệu ứng nhí nhố khi quay lại chiến tranh; cue nhạc xuống trung tính trước vùng nhạy cảm. Chừa khoảng 2s sau “What was that?”; trước “Have a look at this” cho hiện vật vào khung rồi giữ ~1.5s. Không để joke đè lên phần mìn.
 
-**`T85`** -> `T85_narrator_b07_12.mp3`
+**`T65`** (B06) -> `T65_narrator_b06_01.mp3`
 ```text
-About four hundred people worked in Task Force Alpha's surveillance center, alongside two I-B-M three-sixty, model sixty-five mainframes.
+Let's play a little game.
 ```
 
-**`T86`** -> `T86_narrator_b07_13.mp3`
+**`T66`** (B06) -> `T66_narrator_b06_02.mp3`
 ```text
-[conversational] A mainframe was a huge shared computer, and a mark on its display wasn't like watching a live picture of a truck.
+You're in bed.
 ```
 
-**`T87`** -> `T87_narrator_b07_14.mp3`
+**`T67`** (B06) -> `T67_narrator_b06_03.mp3`
 ```text
-[measured] Analysts used the incoming information to support military decisions, including air operations.
+Something makes a noise outside.
 ```
 
-**`T88`** -> `T88_narrator_b07_15.mp3`
+**`T68`** (B06) -> `T68_narrator_b06_04.mp3`
 ```text
-[thoughtfully] The ambition, really, was to make sense of information much faster.
+What was that?
 ```
 
-### `B08` (`98` từ · `~40.4 s` @145.4 WPM)
-- **Chỉ dẫn giọng AI / Diễn xuất:** T89–T93 quan sát thiết kế lạ, T93 deadpan, không cười mặc định; T94–T95 chuyển sober, tuyệt đối không cười vào hậu quả.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** BGM-24 nhẹ trước T93, 1s sau rồi chuyển trung tính; không tiếng chó/cartoon.
-
-**`T89`** -> `T89_narrator_b08_01.mp3`
+**`T69`** (B06) -> `T69_narrator_b06_05.mp3`
 ```text
-[conversational] In nineteen seventy-one, an Air Force officer compared the network to a pinball machine, the arcade game with flashing lights and a rising score.
+A cat?
 ```
 
-**`T90`** -> `T90_narrator_b08_02.mp3`
+**`T70`** (B06) -> `T70_narrator_b06_06.mp3`
 ```text
-[lightly amused] And then there's this: accounts also describe devices that looked like dog droppings.
+The wind?
 ```
 
-**`T91`** -> `T91_narrator_b08_03.mp3`
+**`T71`** (B06) -> `T71_narrator_b06_07.mp3`
 ```text
-[deadpan] As design briefs go, make it look like poop is not one you tend to forget.
+Someone walking past?
 ```
 
-**`T92`** -> `T92_narrator_b08_04.mp3`
+**`T72`** (B06) -> `T72_narrator_b06_08.mp3`
 ```text
-[matter-of-fact] Looking natural and looking like you belong somewhere, though, are two different things.
+You've successfully established that something happened.
 ```
 
-**`T93`** -> `T93_narrator_b08_05.mp3`
+**`T73`** (B06) -> `T73_narrator_b06_09.mp3`
 ```text
-[deadpan] Minor detail, apparently.
+Congratulations.
 ```
 
-**`T94`** -> `T94_narrator_b08_06.mp3`
+**`T74`** (B06) -> `T74_narrator_b06_10.mp3`
 ```text
-[sober] That was an odd bit of design, but the war around it was anything but lighthearted.
+You are now the proud owner of a mystery.
 ```
 
-**`T95`** -> `T95_narrator_b08_07.mp3`
+**`T75`** (B06) -> `T75_narrator_b06_11.mp3`
 ```text
-[sober] For the people living through it, all these little objects had real consequences.
+Electronic sensors are devices that detect changes around them.
 ```
-
-### `B09` (`230` từ · `~94.9 s` @145.4 WPM)
-- **Chỉ dẫn giọng AI / Diễn xuất:** T96–T113 STRICT NO-HUMOR; T105–T107 lật kỳ vọng về hai chương trình, T113 chiêm nghiệm không mỉa mai.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** BGM-25 tiết chế; 1.5s đầu beat; không SFX chiến sự.
 
-**`T96`** -> `T96_narrator_b09_01.mp3`
+**`T76`** (B06) -> `T76_narrator_b06_12.mp3`
 ```text
-[calm, serious] The summer of nineteen sixty-seven saw work begin on the physical barrier.
+And some of the ones used in this project didn't look much like the electronics we'd recognize today.
 ```
 
-**`T97`** -> `T97_narrator_b09_02.mp3`
+**`T77`** (B06) -> `T77_narrator_b06_13.mp3`
 ```text
-United States Marines were involved in its construction along the D-M-Z.
+Have a look at this.
 ```
 
-**`T98`** -> `T98_narrator_b09_03.mp3`
+**`T78`** (B06) -> `T78_narrator_b06_14.mp3`
 ```text
-Khe Sanh was a U-S Marine combat base in that broader region.
+Vietnamese veterans called them cây nhiệt đới.
 ```
 
-**`T99`** -> `T99_narrator_b09_04.mp3`
+**`T79`** (B06) -> `T79_narrator_b06_15.mp3`
 ```text
-[sober] During heavy fighting at Khe Sanh, the sensor program was adapted to the needs of the siege.
+Tropical trees.
 ```
 
-**`T100`** -> `T100_narrator_b09_05.mp3`
+**`T80`** (B06) -> `T80_narrator_b06_16.mp3`
 ```text
-[calm, serious] American accounts later credited the sensor program with helping warn defenders during weeks of siege.
+A rather poetic name for an object that had absolutely no business growing in a forest.
 ```
 
-**`T101`** -> `T101_narrator_b09_06.mp3`
+**`T81`** (B06) -> `T81_narrator_b06_17.mp3`
 ```text
-The physical wall along the D-M-Z, for all that planning, never got finished.
+These weren't the only unusual devices people encountered during the war.
 ```
 
-**`T102`** -> `T102_narrator_b09_07.mp3`
+**`T82`** (B06) -> `T82_narrator_b06_18.mp3`
 ```text
-On February twenty-ninth, nineteen sixty-eight, Robert McNamara stepped down as Defense Secretary.
+Explosive mines were also a danger, and the distinction mattered enormously to the people on the ground.
 ```
 
-**`T103`** -> `T103_narrator_b09_08.mp3`
+**`T83`** (B06) -> `T83_narrator_b06_19.mp3`
 ```text
-That summer, Marines dismantled and withdrew from Khe Sanh.
+But the electronic readings themselves had to go somewhere.
 ```
 
-**`T104`** -> `T104_narrator_b09_09.mp3`
+**`T84`** (B06) -> `T84_narrator_b06_20.mp3`
 ```text
-In March nineteen sixty-nine, McNamara's successor, Melvin Laird, officially shelved the D-M-Z barrier.
+And that is where the scale of the whole experiment gets interesting.
 ```
 
-**`T105`** -> `T105_narrator_b09_10.mp3`
-```text
-[genuinely curious] So that was the end of the electronics as well, right?
-```
+### Beat `B07` — A Computer With Its Own Building (`SEQ-03`)
+- **Ý đồ:** Đổi tầm nhìn từ vật nhỏ sang một môi trường làm việc khổng lồ; khán giả thấy giới hạn màn hình thời kỳ đó.
+- **Âm thanh / Khoảng lặng (`06b`):** BGM-25 hoặc cue industrial restraint sau audition; âm máy tính tổng hợp nhẹ và mang tính gợi không gian. Cho hình tiết lộ computer room ~1.5s trước punchline. Không giữ hum đều xuyên chương. Trước “Look at that room”, ảnh toàn màn hình phải hiện đủ rõ; sau câu đùa hold ngắn, không cười giả.
 
-**`T106`** -> `T106_narrator_b09_11.mp3`
+**`T85`** (B07) -> `T85_narrator_b07_01.mp3`
 ```text
-[matter-of-fact] No.
+Across the Mekong from Laos, in Nakhon Phanom, Thailand, was the center of Igloo White.
 ```
 
-**`T107`** -> `T107_narrator_b09_12.mp3`
+**`T86`** (B07) -> `T86_narrator_b07_02.mp3`
 ```text
-[measured] The electronic surveillance effort in Laos continued to expand.
+Look at that room.
 ```
 
-**`T108`** -> `T108_narrator_b09_13.mp3`
+**`T87`** (B07) -> `T87_narrator_b07_03.mp3`
 ```text
-On November first, nineteen sixty-eight, Washington halted bombing over North Vietnam.
+Task Force Alpha had about four hundred Air Force personnel and two enormous IBM mainframes, the System Three-Sixty Model Sixty-Five.
 ```
 
-**`T109`** -> `T109_narrator_b09_14.mp3`
+**`T88`** (B07) -> `T88_narrator_b07_04.mp3`
 ```text
-American air operations increasingly turned toward southern Laos.
+If your first computer was a laptop, this might take a moment to process.
 ```
 
-**`T110`** -> `T110_narrator_b09_15.mp3`
+**`T89`** (B07) -> `T89_narrator_b07_05.mp3`
 ```text
-The new air campaign was called Commando Hunt, with successive phases shaped in part by rainy and dry seasons.
+Back when the computer had an office.
 ```
 
-**`T111`** -> `T111_narrator_b09_16.mp3`
+**`T90`** (B07) -> `T90_narrator_b07_06.mp3`
 ```text
-Gunships also became part of the air campaign against the supply network.
+You just hoped for a chair.
 ```
 
-**`T112`** -> `T112_narrator_b09_17.mp3`
+**`T91`** (B07) -> `T91_narrator_b07_07.mp3`
 ```text
-[measured] In October nineteen sixty-nine, Army Chief of Staff William Westmoreland publicly described a future in which computers and communications networks would make military decisions much faster.
+Aircraft helped carry information to the network.
 ```
 
-**`T113`** -> `T113_narrator_b09_18.mp3`
+**`T92`** (B07) -> `T92_narrator_b07_08.mp3`
 ```text
-[thoughtfully] It's a striking vision of the future — especially when you look at the other side of the story.
+The people in the center had their displays and their readings, but they didn't have a live picture of the entire forest.
 ```
-
-### `B10` (`135` từ · `~55.7 s` @145.4 WPM)
-- **Chỉ dẫn giọng AI / Diễn xuất:** T114–T118 chủ động đổi nơi đứng, ấm khi gọi Trường Sơn; T119–T122 hồi ức và đời sống, không diễn quá.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** BGM-09 trung tính; SFX-53 designed nhẹ, 1.5s chuyển cảnh nếu cần.
 
-**`T114`** -> `T114_narrator_b10_01.mp3`
+**`T93`** (B07) -> `T93_narrator_b07_09.mp3`
 ```text
-[warm, conversational] Let's switch perspectives for a moment.
+They were trying to make sense of a distant place through a screen.
 ```
 
-**`T115`** -> `T115_narrator_b10_02.mp3`
+**`T94`** (B07) -> `T94_narrator_b07_10.mp3`
 ```text
-[storytelling] Leave the computer room in Thailand behind. You'll hear this network called the Ho Chi Minh Trail; in Vietnamese recollections, you'll also hear Trường Sơn, the name of the mountain range associated with it.
+To someone in the nineteen sixties, the whole setup must have looked remarkably futuristic.
 ```
 
-**`T116`** -> `T116_narrator_b10_03.mp3`
+**`T95`** (B07) -> `T95_narrator_b07_11.mp3`
 ```text
-In nineteen fifty-nine, Group Five-Fifty-Nine was given responsibility for developing the supply corridor from North to South.
+And there are some wonderfully peculiar ideas hiding in the history of that futuristic project.
 ```
 
-**`T117`** -> `T117_narrator_b10_04.mp3`
-```text
-At first, it was just foot trails and porters.
-```
+### Beat `B08` — Seriously? That Was a Design Proposal? (`SEQ-03`)
+- **Ý đồ:** Một câu chuyện hài tỉnh bơ cho thấy trí tưởng tượng kỹ sư và bối cảnh địa phương; không biến thành giai thoại sai về thiết bị đã triển khai.
+- **Âm thanh / Khoảng lặng (`06b`):** Nhạc nhẹ có thể giảm xuống ngay trước punchline; hold 1s sau câu. Hạ hoàn toàn màu hài trước B09; không shutter, fart, boing hoặc laugh track. Gieo motif pinball bằng hình trò chơi không liên hệ thương vong; không giảng lại sau punchline. Card PROPOSED / ABANDONED giữ rõ tới cuối cảnh.
 
-**`T118`** -> `T118_narrator_b10_05.mp3`
+**`T96`** (B08) -> `T96_narrator_b08_01.mp3`
 ```text
-The routes later spread into neighboring Laos, whose territory lies west of Vietnam.
+An American officer in nineteen seventy-one compared the electronic network to a pinball machine.
 ```
 
-**`T119`** -> `T119_narrator_b10_06.mp3`
+**`T97`** (B08) -> `T97_narrator_b08_02.mp3`
 ```text
-[reflective] For the people who worked there, Trường Sơn was more than a line on a map. Their recollections bring that world a little closer.
+You know, the arcade game with flashing lights and a score that keeps going up.
 ```
 
-**`T120`** -> `T120_narrator_b10_07.mp3`
+**`T98`** (B08) -> `T98_narrator_b08_03.mp3`
 ```text
-[sober] Ordinary work, ordinary people, and the constant need to stay out of danger.
+Keep that image of a scoreboard in mind.
 ```
 
-**`T121`** -> `T121_narrator_b10_08.mp3`
+**`T99`** (B08) -> `T99_narrator_b08_04.mp3`
 ```text
-[thoughtfully] Now think about what happened when another kind of surveillance entered that world.
+We'll come back to it.
 ```
 
-**`T122`** -> `T122_narrator_b10_09.mp3`
+**`T100`** (B08) -> `T100_narrator_b08_05.mp3`
 ```text
-[measured] This time it relied on electronics.
+And then there's a design proposal that deserves its own little moment.
 ```
-
-### `B11` (`196` từ · `~80.9 s` @145.4 WPM)
-- **Chỉ dẫn giọng AI / Diễn xuất:** T123–T140 STRICT NO-HUMOR; vẫn có đồng cảm và quan sát của narrator, T139–T140 dẫn sang một kỹ sư.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** BGM-09 giảm hoặc tắt, ambience thiết kế; 2s đầu nếu hình cần.
 
-**`T123`** -> `T123_narrator_b11_01.mp3`
+**`T101`** (B08) -> `T101_narrator_b08_06.mp3`
 ```text
-[calm, serious] For the engineers who maintained the roads, the technology wasn't just an experiment people discussed far away.
+A later American Air Force magazine article describes an idea for sensors shaped like dog droppings.
 ```
 
-**`T124`** -> `T124_narrator_b11_02.mp3`
+**`T102`** (B08) -> `T102_narrator_b08_07.mp3`
 ```text
-[warmly] Picture the simplest part of their work: getting a day's road repairs finished.
+Yes.
 ```
 
-**`T125`** -> `T125_narrator_b11_03.mp3`
+**`T103`** (B08) -> `T103_narrator_b08_08.mp3`
 ```text
-[calm, serious] Now put that ordinary task in the middle of a war.
+That's what the engineers were considering.
 ```
 
-**`T126`** -> `T126_narrator_b11_04.mp3`
+**`T104`** (B08) -> `T104_narrator_b08_09.mp3`
 ```text
-If a road was damaged, someone still depended on it.
+The proposal was reportedly abandoned when it became clear that the disguise didn't fit the trail.
 ```
 
-**`T127`** -> `T127_narrator_b11_05.mp3`
+**`T105`** (B08) -> `T105_narrator_b08_10.mp3`
 ```text
-The crews faced dangers that could be difficult to recognize.
+The article even says there weren't dogs there.
 ```
 
-**`T128`** -> `T128_narrator_b11_06.mp3`
+**`T106`** (B08) -> `T106_narrator_b08_11.mp3`
 ```text
-Electronic surveillance added another layer of uncertainty.
+Imagine having to put that in the project cancellation email.
 ```
 
-**`T129`** -> `T129_narrator_b11_07.mp3`
+**`T107`** (B08) -> `T107_narrator_b08_12.mp3`
 ```text
-[sober] It is easy to forget, when looking at the machinery, who actually bore the consequences.
+That particular idea went nowhere.
 ```
 
-**`T130`** -> `T130_narrator_b11_08.mp3`
+**`T108`** (B08) -> `T108_narrator_b08_13.mp3`
 ```text
-[calm, serious] According to later recollections by trail veterans in Vietnamese military press, those early months hit hard.
+The larger project, however, was moving forward.
 ```
 
-**`T131`** -> `T131_narrator_b11_09.mp3`
+**`T109`** (B08) -> `T109_narrator_b08_14.mp3`
 ```text
-[sober] Convoys were struck.
+And the war was taking a very different turn.
 ```
 
-**`T132`** -> `T132_narrator_b11_10.mp3`
-```text
-[calm, serious] Veterans recalled crews being killed or wounded.
-```
+### Beat `B09` — The Wall That Didn't Become the Whole Story (`SEQ-03`)
+- **Ý đồ:** Giải quyết số phận phần hàng rào vật lý sớm, chuyển sang điện tử; tránh nhầm thời điểm kết thúc.
+- **Âm thanh / Khoảng lặng (`06b`):** [STRICT NO-HUMOR ZONE] Chuyển nhạc trung tính, không drone dọa nạt hoặc tiếng máy bay giả; 2s hình không VO trước khi kể thay đổi chính sách.
 
-**`T133`** -> `T133_narrator_b11_11.mp3`
+**`T110`** (B09) -> `T110_narrator_b09_01.mp3`
 ```text
-[sober] The war left unfamiliar objects that could be difficult to identify.
+Work on the physical barrier began in nineteen sixty-seven.
 ```
 
-**`T134`** -> `T134_narrator_b11_12.mp3`
+**`T111`** (B09) -> `T111_narrator_b09_02.mp3`
 ```text
-Not every unfamiliar object was a mine.
+Heavy fighting around Khe Sanh complicated the effort, and American accounts describe the surveillance program being used in that broader conflict.
 ```
 
-**`T135`** -> `T135_narrator_b11_13.mp3`
+**`T112`** (B09) -> `T112_narrator_b09_03.mp3`
 ```text
-Not every object was safe, either.
+Then, in nineteen sixty-eight, McNamara left office.
 ```
 
-**`T136`** -> `T136_narrator_b11_14.mp3`
+**`T113`** (B09) -> `T113_narrator_b09_04.mp3`
 ```text
-[sober] That distinction mattered enormously to the people there.
+The physical barrier along the demilitarized zone, the area separating North and South Vietnam, was never completed as originally envisioned.
 ```
 
-**`T137`** -> `T137_narrator_b11_15.mp3`
+**`T114`** (B09) -> `T114_narrator_b09_05.mp3`
 ```text
-[measured] Back in Thailand, analysts saw readings; on the Vietnamese side of the story, those readings corresponded to people's lives.
+By the following year that part of the plan had been shelved.
 ```
 
-**`T138`** -> `T138_narrator_b11_16.mp3`
+**`T115`** (B09) -> `T115_narrator_b09_06.mp3`
 ```text
-[thoughtfully] No graph could tell you everything about the lives behind those readings.
+You might think that's the end of the story.
 ```
 
-**`T139`** -> `T139_narrator_b11_17.mp3`
+**`T116`** (B09) -> `T116_narrator_b09_07.mp3`
 ```text
-That's the difference in perspective I keep coming back to.
+But no.
 ```
 
-**`T140`** -> `T140_narrator_b11_18.mp3`
+**`T117`** (B09) -> `T117_narrator_b09_08.mp3`
 ```text
-[storytelling] And to understand it better, I want to introduce you to one particular engineer.
+The electronics had a life of their own.
 ```
-
-### `B12` (`186` từ · `~76.8 s` @145.4 WPM)
-- **Chỉ dẫn giọng AI / Diễn xuất:** T141–T143 callback ấm; T144–T154 chia sẻ chân dung Nguyễn Bá Tòng, sober khi nói nguy hiểm.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** BGM-23 tiết chế, 1s trước T151 nếu có khoảng nhìn; không mô phỏng thao tác.
 
-**`T141`** -> `T141_narrator_b12_01.mp3`
+**`T118`** (B09) -> `T118_narrator_b09_09.mp3`
 ```text
-[warmly] Remember our mysterious noise outside the bedroom?
+The American air campaign Commando Hunt focused on disrupting the supply network in Laos.
 ```
 
-**`T142`** -> `T142_narrator_b12_02.mp3`
+**`T119`** (B09) -> `T119_narrator_b09_10.mp3`
 ```text
-You heard something.
+Electronic surveillance became part of that effort.
 ```
 
-**`T143`** -> `T143_narrator_b12_03.mp3`
+**`T120`** (B09) -> `T120_narrator_b09_11.mp3`
 ```text
-[thoughtfully] Figuring out what it meant was the hard part.
+So the fence that never became the wall people originally imagined survived in another form.
 ```
 
-**`T144`** -> `T144_narrator_b12_04.mp3`
+**`T121`** (B09) -> `T121_narrator_b09_12.mp3`
 ```text
-[storytelling] In the Vietnamese accounts, one engineer whose recollection brings us back to that little radio was Nguyễn Bá Tòng, raised in Lạng Sơn.
+We've spent quite a while looking at that world from the American side of the screen.
 ```
 
-**`T145`** -> `T145_narrator_b12_05.mp3`
+**`T122`** (B09) -> `T122_narrator_b09_13.mp3`
 ```text
-[measured] Born in nineteen forty-six, he left school after seventh grade to volunteer for an anti-aircraft unit.
+Let's go somewhere else.
 ```
 
-**`T146`** -> `T146_narrator_b12_06.mp3`
-```text
-In nineteen sixty-eight, his battalion was reassigned to an engineering regiment in Group Five-Fifty-Nine — the transport organization we met earlier.
-```
+### Beat `B10` — Across the Mekong — Trường Sơn (`SEQ-04`)
+- **Ý đồ:** Đưa điểm nhìn Việt Nam thành trải nghiệm không gian và con người; mở chương bằng hình và âm thanh thay vì câu hỏi mới.
+- **Âm thanh / Khoảng lặng (`06b`):** 2–3s đoạn không thoại; room tone hoặc ambience rừng được ghi là thiết kế, không radio chiến trường giả. Motif nhạc mở ấm dần, không nhạc chiến thắng. Sau “Just look at the land”, để 3–4s cảnh núi/rừng với âm nhạc và ambience, không đọc thêm.
 
-**`T147`** -> `T147_narrator_b12_07.mp3`
+**`T123`** (B10) -> `T123_narrator_b10_01.mp3`
 ```text
-[sober] Their work included repairing damaged roads, helping the wounded and dealing with unexploded ordnance — weapons left behind that could still be dangerous.
+Trường Sơn.
 ```
 
-**`T148`** -> `T148_narrator_b12_08.mp3`
+**`T124`** (B10) -> `T124_narrator_b10_02.mp3`
 ```text
-[sober] In nineteen seventy, at a place called U Bo, his unit dealt with unfamiliar devices amid the air campaign.
+That's the name I want you to remember.
 ```
 
-**`T149`** -> `T149_narrator_b12_09.mp3`
+**`T125`** (B10) -> `T125_narrator_b10_03.mp3`
 ```text
-What the veterans describe didn't look like the debris they'd expected to find.
+It's the mountain range associated with this whole network, and in Vietnam it carries a meaning far beyond geography.
 ```
 
-**`T150`** -> `T150_narrator_b12_10.mp3`
+**`T126`** (B10) -> `T126_narrator_b10_04.mp3`
 ```text
-The objects weren't immediately understood.
+In English, the Ho Chi Minh Trail sounds like one little path.
 ```
 
-**`T151`** -> `T151_narrator_b12_11.mp3`
+**`T127`** (B10) -> `T127_narrator_b10_05.mp3`
 ```text
-[calm, serious] Put yourself in the position of someone encountering a piece of equipment without knowing what kind of object it is.
+Look at this landscape, though.
 ```
 
-**`T152`** -> `T152_narrator_b12_12.mp3`
+**`T128`** (B10) -> `T128_narrator_b10_06.mp3`
 ```text
-The accounts describe a cautious response.
+We're talking about a network of routes across mountains and forests, extending into Laos.
 ```
 
-**`T153`** -> `T153_narrator_b12_13.mp3`
+**`T129`** (B10) -> `T129_narrator_b10_07.mp3`
 ```text
-[sober] Unexploded ordnance was a real danger.
+Group Five-Fifty-Nine was established in nineteen fifty-nine to develop the supply corridor.
 ```
 
-**`T154`** -> `T154_narrator_b12_14.mp3`
+**`T130`** (B10) -> `T130_narrator_b10_08.mp3`
 ```text
-In a place like that, not knowing what you're looking at isn't just a puzzle.
+Over the years, the network grew.
 ```
 
-### `B13` (`168` từ · `~69.3 s` @145.4 WPM)
-- **Chỉ dẫn giọng AI / Diễn xuất:** T155–T164 liên hệ bảo tàng với góc nhìn người Việt; T165–T173 tò mò về ý nghĩa của dữ liệu, không hướng dẫn thao tác.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** BGM-23 nhẹ, 1s trước T170 nếu cần; không SFX thao tác.
-
-**`T155`** -> `T155_narrator_b13_01.mp3`
+**`T131`** (B10) -> `T131_narrator_b10_09.mp3`
 ```text
-[storytelling] Now that we've met Tòng, look again at those strange objects his account describes.
+But for Vietnamese people, Trường Sơn brings to mind more than a transport organization.
 ```
 
-**`T156`** -> `T156_narrator_b13_02.mp3`
+**`T132`** (B10) -> `T132_narrator_b10_10.mp3`
 ```text
-[conversational] When we see one in a museum today, we have the luxury of a little label.
+It also evokes the generations of people who worked there, the roads they maintained, and the memories they brought home.
 ```
 
-**`T157`** -> `T157_narrator_b13_03.mp3`
+**`T133`** (B10) -> `T133_narrator_b10_11.mp3`
 ```text
-It gives us a name.
+For a moment, forget the computer room.
 ```
 
-**`T158`** -> `T158_narrator_b13_04.mp3`
+**`T134`** (B10) -> `T134_narrator_b10_12.mp3`
 ```text
-[warmly] It gives us a story.
+Just look at the land.
 ```
 
-**`T159`** -> `T159_narrator_b13_05.mp3`
-```text
-[calm, serious] Out in that forest, there was no little label.
-```
+### Beat `B11` — Work That Had to Continue (`SEQ-04`)
+- **Ý đồ:** Khoảng lặng cảm xúc, cho thấy stakes con người; không lặp luận điểm bằng lời giảng.
+- **Âm thanh / Khoảng lặng (`06b`):** [STRICT NO-HUMOR ZONE] Nhạc thưa/rút về room tone khi đề cập mất mát. Hai đoạn không thoại dự kiến ~2s và ~1.5s; không tiếng nổ giả, không nhạc ép bi kịch.
 
-**`T160`** -> `T160_narrator_b13_06.mp3`
+**`T135`** (B11) -> `T135_narrator_b11_01.mp3`
 ```text
-[observant] As he later recalled, it was unlike anything the jungle grew.
+A road doesn't repair itself.
 ```
 
-**`T161`** -> `T161_narrator_b13_07.mp3`
+**`T136`** (B11) -> `T136_narrator_b11_02.mp3`
 ```text
-The discovery was reported.
+Somebody has to go out and do the work, and in the middle of a war that very ordinary job becomes anything but ordinary.
 ```
 
-**`T162`** -> `T162_narrator_b13_08.mp3`
+**`T137`** (B11) -> `T137_narrator_b11_03.mp3`
 ```text
-The devices were identified as the so-called tropical trees.
+Vietnamese veterans describe damaged roads, dangerous conditions, colleagues who were killed or wounded, and unfamiliar objects left in the landscape.
 ```
 
-**`T163`** -> `T163_narrator_b13_09.mp3`
+**`T138`** (B11) -> `T138_narrator_b11_04.mp3`
 ```text
-Remember the nickname from earlier — the tropical tree?
+They didn't have the luxury of walking past a problem and waiting for someone else to deal with it.
 ```
 
-**`T164`** -> `T164_narrator_b13_10.mp3`
+**`T139`** (B11) -> `T139_narrator_b11_05.mp3`
 ```text
-Knowing what to call it was one thing; understanding what it could tell someone was another.
+One of those men was the engineer we met at the beginning of our story.
 ```
 
-**`T165`** -> `T165_narrator_b13_11.mp3`
+**`T140`** (B11) -> `T140_narrator_b11_06.mp3`
 ```text
-What did its readings actually mean?
+Nguyễn Bá Tòng.
 ```
 
-**`T166`** -> `T166_narrator_b13_12.mp3`
+**`T141`** (B11) -> `T141_narrator_b11_07.mp3`
 ```text
-Tòng later recalled taking an interest in the unfamiliar technology.
+And it was his recollection of an electronic device that eventually brought us back to our little transistor radio.
 ```
 
-**`T167`** -> `T167_narrator_b13_13.mp3`
-```text
-[thoughtfully] What matters to me here is the gap between a machine's reading and a person's interpretation.
-```
+### Beat `B12` — Meet Nguyễn Bá Tòng (`SEQ-05`)
+- **Ý đồ:** Trả lại chủ thể đã gieo ở mở đầu; giới thiệu ngắn, rõ vì sao lời kể của ông quan trọng, không hư cấu tâm lý.
+- **Âm thanh / Khoảng lặng (`06b`):** Nhạc discovery trở lại rất nhẹ, không trailer hit. Có khoảng thở 1s trước tên người; nghe kiểm phát âm Nguyễn Bá Tòng và U Bò.
 
-**`T168`** -> `T168_narrator_b13_14.mp3`
+**`T142`** (B12) -> `T142_narrator_b12_01.mp3`
 ```text
-These were electronic devices intended to detect signals.
+Tòng was serving with a Trường Sơn engineering unit in nineteen seventy, at a place called U Bò.
 ```
 
-**`T169`** -> `T169_narrator_b13_15.mp3`
+**`T143`** (B12) -> `T143_narrator_b12_02.mp3`
 ```text
-[curious] Not quite the radio we started with, was it?
+His later recollection describes something rather unexpected among the objects his unit encountered in an area affected by bombing.
 ```
 
-**`T170`** -> `T170_narrator_b13_16.mp3`
+**`T144`** (B12) -> `T144_narrator_b12_03.mp3`
 ```text
-[observant] An extraordinary sort of ear.
+It wasn't what they had expected to find.
 ```
 
-**`T171`** -> `T171_narrator_b13_17.mp3`
+**`T145`** (B12) -> `T145_narrator_b12_04.mp3`
 ```text
-[matter-of-fact] Still, only an ear.
+It looked like a strange object that belonged in the forest, and yet it clearly didn't.
 ```
 
-**`T172`** -> `T172_narrator_b13_18.mp3`
+**`T146`** (B12) -> `T146_narrator_b12_05.mp3`
 ```text
-It could hear a noise.
+If you grew up reading Vietnamese accounts of the war, you'll recognize the word chiến công, a wartime achievement.
 ```
 
-**`T173`** -> `T173_narrator_b13_19.mp3`
+**`T147`** (B12) -> `T147_narrator_b12_06.mp3`
 ```text
-[thoughtfully] It couldn't see what it was hearing.
+But those accounts often have a smaller, more surprising story somewhere inside them.
 ```
 
-### `B14` (`289` từ · `~119.3 s` @145.4 WPM)
-- **Chỉ dẫn giọng AI / Diễn xuất:** T174–T183 quay lại chiếc radio như lời giải lịch sử có nguồn; T184–T196 sober/reflective; T197 đọc thành ngữ Việt như suy ngẫm, không punchline.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** BGM-23 biến thể trung tính, hạ/cắt trước T184 và 1.2s thở; không tái hiện âm sự kiện.
-
-**`T174`** -> `T174_narrator_b14_01.mp3`
+**`T148`** (B12) -> `T148_narrator_b12_07.mp3`
 ```text
-[curious] And finally, we can bring back that little radio.
+Take away the big historical title for a moment, and here are ordinary people confronted with something entirely unfamiliar.
 ```
 
-**`T175`** -> `T175_narrator_b14_02.mp3`
+**`T149`** (B12) -> `T149_narrator_b12_08.mp3`
 ```text
-[curious] How did such an ordinary object end up in this extraordinary story?
+Today, we have the advantage of knowing what we're looking at.
 ```
 
-**`T176`** -> `T176_narrator_b14_03.mp3`
+**`T150`** (B12) -> `T150_narrator_b12_09.mp3`
 ```text
-Tòng's account describes his unit confronting the problem of electronic surveillance.
+Let's have a closer look.
 ```
 
-**`T177`** -> `T177_narrator_b14_04.mp3`
-```text
-[measured] Vietnamese accounts describe a transistor radio as part of an attempt to mislead that system.
-```
+### Beat `B13` — The Museum Label That Wasn't There (`SEQ-05`)
+- **Ý đồ:** Visual reveal: cảm nhận sự khác biệt giữa hiện vật đã có chú thích và sự không chắc chắn khi gặp vật lạ; không kể chi tiết kỹ thuật.
+- **Âm thanh / Khoảng lặng (`06b`):** Để hình tự kể 2s trước lời mở; room tone nhẹ nếu cần, nhạc giữ tò mò. Dứt câu cuối bằng ngắt để cut sang radio. Reveal tên hiện vật sau câu “What would you call it?” và 1.5–2s nhìn; không phơi đáp án trước câu hỏi.
 
-**`T178`** -> `T178_narrator_b14_05.mp3`
+**`T151`** (B13) -> `T151_narrator_b13_01.mp3`
 ```text
-That's how these two very different pieces of technology meet in the Vietnamese recollections.
+One thing I appreciate about museums is the little label.
 ```
 
-**`T179`** -> `T179_narrator_b14_06.mp3`
+**`T152`** (B13) -> `T152_narrator_b13_02.mp3`
 ```text
-[thoughtfully] I find that contrast fascinating, because the central question was never just about the gadget.
+Name.
 ```
 
-**`T180`** -> `T180_narrator_b14_07.mp3`
+**`T153`** (B13) -> `T153_narrator_b13_03.mp3`
 ```text
-A machine can give you a reading.
+Date.
 ```
 
-**`T181`** -> `T181_narrator_b14_08.mp3`
+**`T154`** (B13) -> `T154_narrator_b13_04.mp3`
 ```text
-Someone still has to decide what it means.
+What it does.
 ```
 
-**`T182`** -> `T182_narrator_b14_09.mp3`
+**`T155`** (B13) -> `T155_narrator_b13_05.mp3`
 ```text
-[measured] A reading by itself wasn't proof of a particular vehicle.
+Somebody has done all the difficult thinking for you.
 ```
 
-**`T183`** -> `T183_narrator_b14_10.mp3`
+**`T156`** (B13) -> `T156_narrator_b13_06.mp3`
 ```text
-[sober] For the unit on the ground, the war and its work continued.
+Excellent service, really.
 ```
 
-**`T184`** -> `T184_narrator_b14_11.mp3`
+**`T157`** (B13) -> `T157_narrator_b13_07.mp3`
 ```text
-[sober] Vietnamese accounts describe an air attack following the misleading readings.
+Now look at this strange-looking object without reading the label.
 ```
 
-**`T185`** -> `T185_narrator_b14_12.mp3`
+**`T158`** (B13) -> `T158_narrator_b13_08.mp3`
 ```text
-[sober] There was real destruction in the forest.
+What would you call it?
 ```
 
-**`T186`** -> `T186_narrator_b14_13.mp3`
+**`T159`** (B13) -> `T159_narrator_b13_09.mp3`
 ```text
-People working in that forest had to live with the consequences.
+The men in Trường Sơn had a name for these devices: tropical trees.
 ```
 
-**`T187`** -> `T187_narrator_b14_14.mp3`
+**`T160`** (B13) -> `T160_narrator_b13_10.mp3`
 ```text
-[sober] This is where I think we have to stop treating it like a clever technological puzzle.
+And Tòng's recollection describes his unit encountering one of these unfamiliar pieces of electronic surveillance equipment.
 ```
 
-**`T188`** -> `T188_narrator_b14_15.mp3`
+**`T161`** (B13) -> `T161_narrator_b13_11.mp3`
 ```text
-[sober] A mistake made far away could have devastating effects for people on the ground.
+The peculiar appearance, the Vietnamese nickname, the enormous computer network on the other side.
 ```
 
-**`T189`** -> `T189_narrator_b14_16.mp3`
+**`T162`** (B13) -> `T162_narrator_b13_12.mp3`
 ```text
-[sober] The account says the attack did not hit the trucks it was meant to target.
+All those pieces from the beginning of our story are finally coming together.
 ```
 
-**`T190`** -> `T190_narrator_b14_17.mp3`
+**`T163`** (B13) -> `T163_narrator_b13_13.mp3`
 ```text
-[measured] That's the story the veterans left behind.
+There's just one missing.
 ```
 
-**`T191`** -> `T191_narrator_b14_18.mp3`
+**`T164`** (B13) -> `T164_narrator_b13_14.mp3`
 ```text
-But remember the difference between a report and a confirmed outcome.
+And unlike this thing, you wouldn't need a museum label to recognize it.
 ```
 
-**`T192`** -> `T192_narrator_b14_19.mp3`
-```text
-The supply network nevertheless continued operating.
-```
+### Beat `B14` — The Radio Returns — The Account, Not a Verdict (`SEQ-05`)
+- **Ý đồ:** Payoff chính: đưa giai thoại đúng mức chứng cứ, đủ rõ và có sự tương phản; không giảng lại nguyên lý hay mô phỏng quy trình đánh lừa.
+- **Âm thanh / Khoảng lặng (`06b`):** Âm radio abstract reprise ngắn, rồi rút khi chuyển sang hệ quả. Giữ 1.5–2s sau câu kể kết quả; không fake broadcast, tiếng bom, stinger thắng lợi hay cue hài trong đoạn tổn hại. Cắt về radio đúng câu “The radio.”, sau khoảng nghỉ lấy lại motif ở B01. Tục ngữ giải nghĩa ngắn, không dùng cue triumphant.
 
-**`T193`** -> `T193_narrator_b14_20.mp3`
+**`T165`** (B14) -> `T165_narrator_b14_01.mp3`
 ```text
-[measured] I can't tell you exactly what every analyst in Thailand was seeing from this recollection alone.
+The radio.
 ```
 
-**`T194`** -> `T194_narrator_b14_21.mp3`
+**`T166`** (B14) -> `T166_narrator_b14_02.mp3`
 ```text
-[thoughtfully] What I take from it is a vivid illustration of how imperfect information can be.
+Remember the radio from the beginning?
 ```
 
-**`T195`** -> `T195_narrator_b14_22.mp3`
+**`T167`** (B14) -> `T167_narrator_b14_03.mp3`
 ```text
-It can't settle every disputed report.
+In the story Tòng later told, which was published by a Vietnamese veterans' publication, an ordinary transistor radio became part of his unit's attempt to mislead the electronic surveillance system.
 ```
 
-**`T196`** -> `T196_narrator_b14_23.mp3`
+**`T168`** (B14) -> `T168_narrator_b14_04.mp3`
 ```text
-And one episode can't explain what happened to an entire project.
+The result, according to his recollection?
 ```
 
-**`T197`** -> `T197_narrator_b14_24.mp3`
+**`T169`** (B14) -> `T169_narrator_b14_05.mp3`
 ```text
-[thoughtful, unhurried] There's a Vietnamese saying for that irony: gậy ông đập lưng ông. Literally, your own stick comes back to hit you. In other words, what you relied on works against you.
+American bombing, while the supply traffic continued elsewhere.
 ```
-
-### `B15` (`222` từ · `~91.6 s` @145.4 WPM)
-- **Chỉ dẫn giọng AI / Diễn xuất:** T198–T207 nghiêm túc về đời sống chiến tranh, nghịch lý qua lời hồi ức, không diễn như lời trích; T208–T216 mở góc nhìn Mỹ và kết theo tinh thần Where They Stood.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** BGM-24 biến thể trung tính, ambience nhẹ; không Foley chiến sự.
 
-**`T198`** -> `T198_narrator_b15_01.mp3`
+**`T170`** (B14) -> `T170_narrator_b14_06.mp3`
 ```text
-[measured] This wasn't the only episode of misleading information described in Vietnamese accounts.
+Think back to that room in Thailand.
 ```
 
-**`T199`** -> `T199_narrator_b15_02.mp3`
+**`T171`** (B14) -> `T171_narrator_b14_07.mp3`
 ```text
-[curious] But another thread of the story is about something far more ordinary than electronics.
+All those machines, all that ambition.
 ```
 
-**`T200`** -> `T200_narrator_b15_03.mp3`
+**`T172`** (B14) -> `T172_narrator_b14_08.mp3`
 ```text
-[calm, serious] The difficult and dangerous work of keeping the roads in repair.
+And here, in the story of a Vietnamese road crew, a little piece of consumer electronics had made its way into the picture.
 ```
 
-**`T201`** -> `T201_narrator_b15_04.mp3`
+**`T173`** (B14) -> `T173_narrator_b14_09.mp3`
 ```text
-[storytelling] Earlier, I promised we'd come back to the engineers who did that work.
+There's a Vietnamese expression I think fits the irony rather nicely: gậy ông đập lưng ông.
 ```
 
-**`T202`** -> `T202_narrator_b15_05.mp3`
+**`T174`** (B14) -> `T174_narrator_b14_10.mp3`
 ```text
-They were dealing with damaged roads and a need for repair materials.
+Literally, your own stick hits you in the back.
 ```
 
-**`T203`** -> `T203_narrator_b15_06.mp3`
+**`T175`** (B14) -> `T175_narrator_b14_11.mp3`
 ```text
-Veterans' accounts describe using stone left by the bombing.
+In English, you'd probably just say your plan backfired.
 ```
 
-**`T204`** -> `T204_narrator_b15_07.mp3`
+**`T176`** (B14) -> `T176_narrator_b14_12.mp3`
 ```text
-[reflective] There's a grim irony in that recollection.
+Of all the things you'd expect to find in the story of a vast electronic surveillance project, who would pick a little radio?
 ```
 
-**`T205`** -> `T205_narrator_b15_08.mp3`
+**`T177`** (B14) -> `T177_narrator_b14_13.mp3`
 ```text
-The road crews still had to carry on amid the destruction.
+And Vietnamese recollections from the trail have another kind of irony in them.
 ```
 
-**`T206`** -> `T206_narrator_b15_09.mp3`
+**`T178`** (B14) -> `T178_narrator_b14_14.mp3`
 ```text
-[reflective] One engineer later used the ironic language of American help with road construction; he was describing the aftermath of bombing, not actual aid.
+One that doesn't involve electronics at all.
 ```
 
-**`T207`** -> `T207_narrator_b15_10.mp3`
-```text
-[reflective] What stays with me is the way people could talk about the hardships they had lived through.
-```
+### Beat `B15` — People, Not Just Gadgets (`SEQ-05`)
+- **Ý đồ:** Mở rộng câu chuyện từ nghịch lý radio đến công việc và suy nghĩ của con người; nối hai nguồn thay vì nhồi mẹo chiến trường.
+- **Âm thanh / Khoảng lặng (`06b`):** Nhạc trung tính ấm, không sử dụng SFX nổ hoặc máy phát. ~1.5s cho ảnh đường và người lao động tự kể; không punchline trên hậu quả chiến tranh. Kết bằng motif pinball quay lại, dẫn trực tiếp vào 3 con số B16.
 
-**`T208`** -> `T208_narrator_b15_11.mp3`
+**`T179`** (B15) -> `T179_narrator_b15_01.mp3`
 ```text
-So far we've been listening to Vietnamese recollections.
+Some veterans describe road crews making use of stone left behind by the very destruction around them.
 ```
 
-**`T209`** -> `T209_narrator_b15_12.mp3`
+**`T180`** (B15) -> `T180_narrator_b15_02.mp3`
 ```text
-[curious] What happens when we look at the American accounts, too?
+In a place where road materials were needed and the roads had to keep functioning, there's a rather grim irony in that.
 ```
 
-**`T210`** -> `T210_narrator_b15_13.mp3`
+**`T181`** (B15) -> `T181_narrator_b15_03.mp3`
 ```text
-Remember those devices designed to notice chemical traces?
+That's one of the things that strikes me when I read Vietnamese recollections of Trường Sơn.
 ```
 
-**`T211`** -> `T211_narrator_b15_14.mp3`
+**`T182`** (B15) -> `T182_narrator_b15_04.mp3`
 ```text
-Vietnamese sources discuss misleading readings there, as well.
+So much of the story isn't about spectacular machinery.
 ```
 
-**`T212`** -> `T212_narrator_b15_15.mp3`
+**`T183`** (B15) -> `T183_narrator_b15_05.mp3`
 ```text
-American sources acknowledge the broader problem of unreliable readings, too.
+It's about doing an ordinary job in circumstances that were anything but ordinary.
 ```
 
-**`T213`** -> `T213_narrator_b15_16.mp3`
+**`T184`** (B15) -> `T184_narrator_b15_06.mp3`
 ```text
-[measured] An Air Force Association article later reported various forms of interference and misleading sensor readings.
+What's particularly interesting is that we're not only hearing about unreliable information from Vietnam.
 ```
 
-**`T214`** -> `T214_narrator_b15_17.mp3`
+**`T185`** (B15) -> `T185_narrator_b15_07.mp3`
 ```text
-[reflective] What I find fascinating is how different a story can look, depending on where you're standing.
+An American air-power history also acknowledges that the surveillance network received misleading readings.
 ```
 
-**`T215`** -> `T215_narrator_b15_18.mp3`
+**`T186`** (B15) -> `T186_narrator_b15_08.mp3`
 ```text
-[thoughtful, unhurried] Same war. Two very different experiences.
+So let's return to that pinball machine.
 ```
 
-**`T216`** -> `T216_narrator_b15_19.mp3`
+**`T187`** (B15) -> `T187_narrator_b15_09.mp3`
 ```text
-[thoughtfully] And in both accounts, the distance between a signal and reality mattered.
+Remember the flashing lights and the score going up?
 ```
 
-### `B16` (`234` từ · `~96.6 s` @145.4 WPM)
-- **Chỉ dẫn giọng AI / Diễn xuất:** T217–T220 ví dụ công sở giả định, dry wit; T221–T234 measured, T225 hoài nghi có lý do, callback T234.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** BGM-10 nhẹ, tick optional ở chart; 1s sau T226, không game scoreboard.
-
-**`T217`** -> `T217_narrator_b16_01.mp3`
+**`T188`** (B15) -> `T188_narrator_b15_10.mp3`
 ```text
-[conversational] All right, let's look at how the project's results appeared on paper.
+Well, there's a scoreboard in this story too.
 ```
 
-**`T218`** -> `T218_narrator_b16_02.mp3`
+**`T189`** (B15) -> `T189_narrator_b15_11.mp3`
 ```text
-[lightly amused] Picture a completely ordinary office meeting today.
+And it's rather impressive.
 ```
 
-**`T219`** -> `T219_narrator_b16_03.mp3`
-```text
-[lightly amused] The spreadsheet looks fantastic.
-```
+### Beat `B16` — The Scoreboard on Paper (`SEQ-06`)
+- **Ý đồ:** Payoff tuyến kết quả: để khán giả đọc con số trước, phát hiện khoảng cách giữa reported/verified; dùng joke văn phòng, không châm biếm thương vong.
+- **Âm thanh / Khoảng lặng (`06b`):** BGM thưa, bỏ tick từng số. ~2s cho khán giả nhìn chart trước câu hỏi. Sau câu đùa không SFX; nhạc lắng như một lần phát hiện. Giữ khoảng ngừng sau 3 con số, không đọc label trước khi người xem thấy. Motif scoreboard quay lại vừa đủ để hiểu callback.
 
-**`T220`** -> `T220_narrator_b16_04.mp3`
+**`T190`** (B16) -> `T190_narrator_b16_01.mp3`
 ```text
-[deadpan] Nobody's asked where the numbers came from yet.
+Six thousand.
 ```
 
-**`T221`** -> `T221_narrator_b16_05.mp3`
+**`T191`** (B16) -> `T191_narrator_b16_02.mp3`
 ```text
-[measured] According to Seventh Air Force figures later cited in the Air Force Association journal, the dry season of nineteen sixty-eight to sixty-nine tallied roughly six thousand trucks destroyed or damaged.
+Ten thousand.
 ```
 
-**`T222`** -> `T222_narrator_b16_06.mp3`
+**`T192`** (B16) -> `T192_narrator_b16_03.mp3`
 ```text
-The next season jumped to ten thousand.
+Twenty thousand.
 ```
 
-**`T223`** -> `T223_narrator_b16_07.mp3`
+**`T193`** (B16) -> `T193_narrator_b16_04.mp3`
 ```text
-Nineteen seventy to seventy-one hit twenty thousand.
+Those were the successive figures Seventh Air Force reported for trucks destroyed or damaged over three dry seasons.
 ```
 
-**`T224`** -> `T224_narrator_b16_08.mp3`
+**`T194`** (B16) -> `T194_narrator_b16_05.mp3`
 ```text
-[measured] That's a very impressive upward line on a chart.
+Not a bad-looking graph, is it?
 ```
 
-**`T225`** -> `T225_narrator_b16_09.mp3`
+**`T195`** (B16) -> `T195_narrator_b16_06.mp3`
 ```text
-[gently skeptical] Now here's the question I would want to ask: what exactly was counted?
+The sort of graph that gets an approving nod in a meeting before anyone opens the spreadsheet.
 ```
 
-**`T226`** -> `T226_narrator_b16_10.mp3`
+**`T196`** (B16) -> `T196_narrator_b16_07.mp3`
 ```text
-[measured] These were estimates of vehicles destroyed or damaged, not independently confirmed totals.
+But look at the label.
 ```
 
-**`T227`** -> `T227_narrator_b16_11.mp3`
+**`T197`** (B16) -> `T197_narrator_b16_08.mp3`
 ```text
-People in Washington were questioning those numbers, too.
+Reported destroyed or damaged.
 ```
 
-**`T228`** -> `T228_narrator_b16_12.mp3`
+**`T198`** (B16) -> `T198_narrator_b16_09.mp3`
 ```text
-Senate investigators reportedly discounted the Air Force's estimates by thirty percent.
+These were estimates for the broader campaign, not a tally that could simply be credited to Igloo White.
 ```
 
-**`T229`** -> `T229_narrator_b16_13.mp3`
+**`T199`** (B16) -> `T199_narrator_b16_10.mp3`
 ```text
-Analysts at the C-I-A and the Defense Intelligence Agency reportedly applied even larger reductions, of roughly seventy-five percent.
+And those reports had their doubters.
 ```
 
-**`T230`** -> `T230_narrator_b16_14.mp3`
+**`T200`** (B16) -> `T200_narrator_b16_11.mp3`
 ```text
-[measured] And let's not mistake those revisions for an independently verified total, either.
+A later American air-power history describes congressional staff reducing the claims by around thirty percent, while intelligence analysts applied a much larger reduction of roughly seventy-five percent.
 ```
 
-**`T231`** -> `T231_narrator_b16_15.mp3`
+**`T201`** (B16) -> `T201_narrator_b16_12.mp3`
 ```text
-[measured] Vietnamese military press citing American analyses even pointed to stretches where total trucks claimed destroyed exceeded C-I-A estimates of how many North Vietnam even possessed.
+Quite a difference of opinion for people looking at the same war.
 ```
 
-**`T232`** -> `T232_narrator_b16_16.mp3`
+**`T202`** (B16) -> `T202_narrator_b16_13.mp3`
 ```text
-Later historians have noted that North Vietnamese truck imports roughly tracked reported losses, but that doesn't confirm each reported result.
+None of those figures gives us a perfect count.
 ```
 
-**`T233`** -> `T233_narrator_b16_17.mp3`
+**`T203`** (B16) -> `T203_narrator_b16_14.mp3`
 ```text
-[reflective] A line on a graph is much easier to look at than everything happening on the ground.
+But the part that interests me is what's happening beyond the chart.
 ```
 
-**`T234`** -> `T234_narrator_b16_18.mp3`
+**`T204`** (B16) -> `T204_narrator_b16_15.mp3`
 ```text
-[thoughtfully] In a way, we're still having the argument we had about that mysterious noise.
+If we put those numbers aside, what was happening to the network itself?
 ```
 
-### `B17` (`147` từ · `~60.7 s` @145.4 WPM)
-- **Chỉ dẫn giọng AI / Diễn xuất:** T235–T245 Trường Sơn nhìn từ con người thay vì chỉ từ biểu đồ, restrained; không tô hồng hay hô hào.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** BGM-10 sang BGM-25 nhẹ; ambience thiết kế nếu cần.
-
-**`T235`** -> `T235_narrator_b17_01.mp3`
-```text
-[storytelling] Meanwhile, from the Vietnamese side of this story, something else was happening to that network of roads.
-```
+### Beat `B17` — The Network Beyond the Numbers (`SEQ-06`)
+- **Ý đồ:** Mở rộng từ scoreboard đến lịch sử, không khẳng định phiến diện mọi biện pháp vô hiệu. Trả motif bản đồ và con người.
+- **Âm thanh / Khoảng lặng (`06b`):** Motif Trường Sơn trở lại, dùng phần nhạc có chiều sâu chứ không triumph. 2s non-VO tư liệu người và đường trước chuyển 1972.
 
-**`T236`** -> `T236_narrator_b17_02.mp3`
+**`T205`** (B17) -> `T205_narrator_b17_01.mp3`
 ```text
-[observant] It was growing.
+It was still growing.
 ```
 
-**`T237`** -> `T237_narrator_b17_03.mp3`
+**`T206`** (B17) -> `T206_narrator_b17_02.mp3`
 ```text
-[measured] American records themselves noted that at the height of the bombing, engineers were opening one to two new miles of road every single day — roughly one point six to over three kilometers.
+Vietnamese commander Đồng Sĩ Nguyên later recalled the extraordinary difficulty of maintaining the network.
 ```
 
-**`T238`** -> `T238_narrator_b17_04.mp3`
+**`T207`** (B17) -> `T207_narrator_b17_03.mp3`
 ```text
-[warmly] Remember what Trường Sơn means in this story — not just one line across a map.
+The roads kept changing as people tried to keep them functioning.
 ```
 
-**`T239`** -> `T239_narrator_b17_05.mp3`
+**`T208`** (B17) -> `T208_narrator_b17_04.mp3`
 ```text
-[reflective] A whole network, kept working by people.
+That's an aspect of Trường Sơn I wish more people outside Vietnam knew about.
 ```
 
-**`T240`** -> `T240_narrator_b17_06.mp3`
+**`T209`** (B17) -> `T209_narrator_b17_05.mp3`
 ```text
-Records describe its continued expansion despite the destruction.
+When we talk about the trail, we're often talking about a single line on a map.
 ```
 
-**`T241`** -> `T241_narrator_b17_07.mp3`
+**`T210`** (B17) -> `T210_narrator_b17_06.mp3`
 ```text
-[measured] Lieutenant General Dong Si Nguyen, who commanded the trail organization, later recalled its challenges and adaptations.
+But a single line leaves out most of the story.
 ```
 
-**`T242`** -> `T242_narrator_b17_08.mp3`
+**`T211`** (B17) -> `T211_narrator_b17_07.mp3`
 ```text
-The accounts describe supply work carrying on.
+There were people behind every bit of work that kept it going.
 ```
 
-**`T243`** -> `T243_narrator_b17_09.mp3`
+**`T212`** (B17) -> `T212_narrator_b17_08.mp3`
 ```text
-His account also describes attempts to mislead aerial observation.
+The bombing did real damage, and the human cost was real.
 ```
 
-**`T244`** -> `T244_narrator_b17_10.mp3`
+**`T213`** (B17) -> `T213_narrator_b17_09.mp3`
 ```text
-What appeared on the screen could never capture everything those people experienced.
+Neither of those truths disappears just because the network continued.
 ```
 
-**`T245`** -> `T245_narrator_b17_11.mp3`
+**`T214`** (B17) -> `T214_narrator_b17_10.mp3`
 ```text
-[thoughtfully] And that's a part of the story I don't want us to lose in all the discussion about machines.
+The computer room and the road crews were operating in the same war.
 ```
 
-### `B18` (`146` từ · `~60.2 s` @145.4 WPM)
-- **Chỉ dẫn giọng AI / Diễn xuất:** T246–T254 khép chương bằng cảm nhận về khoảng cách giữa cỗ máy và con người; không đùa.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** BGM-25 giảm thành room tone; 1.5s cuối beat.
-
-**`T246`** -> `T246_narrator_b18_01.mp3`
+**`T215`** (B17) -> `T215_narrator_b17_11.mp3`
 ```text
-[measured] In March nineteen seventy-two, the last phase of Commando Hunt wrapped up — just as North Vietnam launched its massive nineteen seventy-two offensive across the South.
+The extraordinary thing is how different that war looked depending on which side of the screen you were standing on.
 ```
 
-**`T247`** -> `T247_narrator_b18_02.mp3`
-```text
-Those charts had recorded years of estimates, but the movement of supplies and troops hadn't stopped.
-```
+### Beat `B18` — The Machines Go Quiet (`SEQ-06`)
+- **Ý đồ:** Khép tiến trình thời gian, cho cảm xúc chuyển từ ồn ào công nghệ sang lịch sử con người; không đọc thêm danh sách số liệu.
+- **Âm thanh / Khoảng lặng (`06b`):** BGM lắng từ industrial motif về texture thưa; 2s không lời khi thiết bị biến khỏi hình. Không card-close. Từ câu “The machines eventually fell silent”, hạ dần texture công nghiệp, cho nhạc thưa và 2s không lời.
 
-**`T248`** -> `T248_narrator_b18_03.mp3`
+**`T216`** (B18) -> `T216_narrator_b18_01.mp3`
 ```text
-That same year, the smaller successor program replacing Batcat was canceled.
+By nineteen seventy-two, Commando Hunt was coming to an end.
 ```
 
-**`T249`** -> `T249_narrator_b18_04.mp3`
+**`T217`** (B18) -> `T217_narrator_b18_02.mp3`
 ```text
-[reflective] Igloo White was fading out over the trail.
+The electronic program was also winding down as America's role in the war changed.
 ```
 
-**`T250`** -> `T250_narrator_b18_05.mp3`
+**`T218`** (B18) -> `T218_narrator_b18_03.mp3`
 ```text
-[measured] The Paris Peace Accords, the agreement intended to end American involvement in the war, were signed in early nineteen seventy-three.
+Then came January nineteen seventy-three and the Paris Peace Accords.
 ```
 
-**`T251`** -> `T251_narrator_b18_06.mp3`
+**`T219`** (B18) -> `T219_narrator_b18_04.mp3`
 ```text
-The giant I-B-M computers at Nakhon Phanom were eventually shipped back to the United States.
+American military involvement was drawing to a close, although Vietnam's war wasn't over.
 ```
 
-**`T252`** -> `T252_narrator_b18_07.mp3`
+**`T220`** (B18) -> `T220_narrator_b18_05.mp3`
 ```text
-The surveillance program had come to an end.
+The machines eventually fell silent.
 ```
 
-**`T253`** -> `T253_narrator_b18_08.mp3`
+**`T221`** (B18) -> `T221_narrator_b18_06.mp3`
 ```text
-[reflective] The computers went home; the history of the people who lived and worked along that road did not.
+But the memories of the people who had encountered them didn't.
 ```
 
-**`T254`** -> `T254_narrator_b18_09.mp3`
+**`T222`** (B18) -> `T222_narrator_b18_07.mp3`
 ```text
-[calm, serious] Vietnamese military press describes the immense scale of the bombing, and a road network approaching twenty thousand kilometers over the course of the war.
+And that brings us to a photograph I think is worth looking at.
 ```
 
-### `B19` (`175` từ · `~72.2 s` @145.4 WPM)
-- **Chỉ dẫn giọng AI / Diễn xuất:** T255–T263 trả lời hook bằng quan sát của người kể; T264–T266 trở lại Nguyễn Bá Tòng, ấm rồi sober.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** BGM-22 tiết chế; 2s trước T264 nếu có hình phù hợp.
+### Beat `B19` — The Man in the Photograph (`SEQ-07`)
+- **Ý đồ:** Khép tuyến Nguyễn Bá Tòng và định vị nhân văn, không tạo giật gân hoặc suy đoán ngày vinh danh.
+- **Âm thanh / Khoảng lặng (`06b`):** [STRICT NO-HUMOR ZONE] Nhạc ấm trung tính, không epic/hùng tráng; chừa 2s trên ảnh. Không hiệu ứng giả ghi âm nhân vật. Nếu ảnh chưa cleared, không thu các câu phụ thuộc ảnh; thay bằng tư liệu xác minh được và viết lại anchor B18/B19 trước TTS.
 
-**`T255`** -> `T255_narrator_b19_01.mp3`
+**`T223`** (B19) -> `T223_narrator_b19_01.mp3`
 ```text
-So here we are again, with our little radio.
+Here is Nguyễn Bá Tòng beside one of those remarkable objects in a museum.
 ```
 
-**`T256`** -> `T256_narrator_b19_02.mp3`
+**`T224`** (B19) -> `T224_narrator_b19_02.mp3`
 ```text
-[curious] Of all the objects we've looked at, how did this ordinary one end up telling such a big story?
+He went on to receive the title Hero of the People's Armed Forces and later became a major general.
 ```
 
-**`T257`** -> `T257_narrator_b19_03.mp3`
+**`T225`** (B19) -> `T225_narrator_b19_03.mp3`
 ```text
-[thoughtfully] Because collecting information and understanding it really are two different things.
+The strange little object beside him is part of the history he lived through.
 ```
 
-**`T258`** -> `T258_narrator_b19_04.mp3`
+**`T226`** (B19) -> `T226_narrator_b19_04.mp3`
 ```text
-The devices produced readings.
+I find that picture rather moving.
 ```
 
-**`T259`** -> `T259_narrator_b19_05.mp3`
+**`T227`** (B19) -> `T227_narrator_b19_05.mp3`
 ```text
-The computers processed them.
+We've spent so much time looking at photographs of equipment, huge computer rooms and impressive charts.
 ```
 
-**`T260`** -> `T260_narrator_b19_06.mp3`
+**`T228`** (B19) -> `T228_narrator_b19_06.mp3`
 ```text
-The analysts faced a picture they could never see in its entirety.
+Here, finally, is the human being whose recollection gave us our story.
 ```
 
-**`T261`** -> `T261_narrator_b19_07.mp3`
+**`T229`** (B19) -> `T229_narrator_b19_07.mp3`
 ```text
-[thoughtfully] And still, a person had to decide what the information meant.
+For me, that's what gives an ordinary object its power.
 ```
 
-**`T262`** -> `T262_narrator_b19_08.mp3`
+**`T230`** (B19) -> `T230_narrator_b19_08.mp3`
 ```text
-[reflective] From the Vietnamese recollections we've been exploring, the people on the ground are much more than dots in somebody else's account of the war.
+It can take us somewhere, if we know whose story it belongs to.
 ```
 
-**`T263`** -> `T263_narrator_b19_09.mp3`
-```text
-They were people living through it and adapting to a world changing around them.
-```
+### Beat `B20` — One Object, A Different Way to See It (`SEQ-07`)
+- **Ý đồ:** Kết bằng trải nghiệm và một phản chiếu có cá tính, không rao giảng; trả callback tiếng động đời thường một lần, chừa hình kết.
+- **Âm thanh / Khoảng lặng (`06b`):** Nhạc reprise motif mở hơi ấm, nhường khoảng thở sau câu kết. Hold dự kiến ~3s; không shutter, card close hay âm đóng sách mặc định. Dùng tiếng động đời thường rất khẽ từ B06 (nếu phù hợp), callback không lặp đoạn giải thích; kết bằng hình 3s trước CTA.
 
-**`T264`** -> `T264_narrator_b19_10.mp3`
+**`T231`** (B20) -> `T231_narrator_b20_01.mp3`
 ```text
-[warmly] Remember Nguyễn Bá Tòng, the engineer whose recollection brought us back to that little radio?
+So we end up with two objects.
 ```
 
-**`T265`** -> `T265_narrator_b19_11.mp3`
+**`T232`** (B20) -> `T232_narrator_b20_02.mp3`
 ```text
-[calm, serious] During the nineteen seventy-one Route Nine–Southern Laos campaign, he continued engineering work amid dangerous fighting.
+A tropical tree that wasn't a tree.
 ```
 
-**`T266`** -> `T266_narrator_b19_12.mp3`
+**`T233`** (B20) -> `T233_narrator_b20_03.mp3`
 ```text
-[sober] He was awarded the title Hero of the Armed Forces that same year, a Vietnamese military honor, and later rose to Major General and political commissar of the Twelfth Army Corps, the unit carrying the trail's legacy.
+And a radio that wandered into a rather unexpected chapter of history.
 ```
 
-### `B20` (`88` từ · `~36.3 s` @145.4 WPM)
-- **Chỉ dẫn giọng AI / Diễn xuất:** T267–T272 nhìn hiện vật, callback tiếng động phòng ngủ, câu hỏi hiện đại và lời kết vòng lại câu chuyện Trường Sơn; không lên lớp.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** BGM-11 + room tone nhẹ; 3s tail nếu cần end screen.
-
-**`T267`** -> `T267_narrator_b20_01.mp3`
+**`T234`** (B20) -> `T234_narrator_b20_04.mp3`
 ```text
-[warmly] Today, Vietnamese museums preserve examples of those strange tropical trees.
+Remember that noise outside your bedroom?
 ```
 
-**`T268`** -> `T268_narrator_b20_02.mp3`
+**`T235`** (B20) -> `T235_narrator_b20_05.mp3`
 ```text
-[reflective] Look at one for long enough, and I think you'll start to see something more than an old piece of technology.
+Turns out hearing something and knowing what it means are two very different things.
 ```
 
-**`T269`** -> `T269_narrator_b20_03.mp3`
+**`T236`** (B20) -> `T236_narrator_b20_06.mp3`
 ```text
-[warmly] Remember the noise outside your bedroom?
+The next time a beautifully formatted chart assures you everything is going exactly according to plan, spare a thought for that little radio in Trường Sơn.
 ```
 
-**`T270`** -> `T270_narrator_b20_04.mp3`
+**`T237`** (B20) -> `T237_narrator_b20_07.mp3`
 ```text
-[thoughtfully] You heard something; knowing what it meant was the difficult part.
+I know I will.
 ```
 
-**`T271`** -> `T271_narrator_b20_05.mp3`
-```text
-[curious] So next time a very confident app or a beautifully formatted chart gives you an answer, what would you want to check first?
-```
+### Beat `B22` — Closing CTA — Native End Screen (`SEQ-07`)
+- **Ý đồ:** CTA riêng sau kết cảm xúc; nghỉ ngắn trước khi mời theo dõi, không bóp phần kết hoặc kéo dài bằng thoại.
+- **Âm thanh / Khoảng lặng (`06b`):** BGM-11 hoặc reprise đã audition, fade tự nhiên. Không SFX. Giữ phần end screen không thoại theo bản dựng và yêu cầu nền tảng.
 
-**`T272`** -> `T272_narrator_b20_06.mp3`
+**`T238`** (B22) -> `T238_narrator_b22_01.mp3`
 ```text
-[warmly] And here we are, still asking a question that began with a little radio in Trường Sơn.
+If you'd like to discover more stories through Vietnamese eyes, subscribe to Where They Stood.
 ```
-
-### `B22` (`15` từ · `~6.2 s` @145.4 WPM · `Closing CTA — Native End Screen S30`)
-- **Chỉ dẫn giọng AI / Diễn xuất:** T273 ấm áp, gần gũi, củng cố bản sắc người Việt Nam kể lịch sử cho khán giả quốc tế; không giọng quảng cáo.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** BGM-11 dịu dần về `-inf` trong 15s `End Screen S30`, không chen SFX.
 
-**`T273`** -> `T273_narrator_b22_01.mp3`
+**`T239`** (B22) -> `T239_narrator_b22_02.mp3`
 ```text
-[warmly] For more history through Vietnamese eyes, subscribe to Where They Stood. See you next time.
+I'll see you in the next one.
 ```
 
 ---
 
-## 5. Review handoff — v1.6
+## 4b. Hồ sơ Diễn xuất Có Tag (`EXPRESSIVE_TAGGED` · Eleven v4 Performance-First)
 
-- Review toàn bộ 20 beat / 272 clip; giữ nguyên 272 T-ID, tên file và thứ tự. 14 câu/nhịp chỉnh lời để rõ chủ ngữ, giảm lặp, giữ cá tính, giải thích văn hóa và giảm suy diễn. T21 giữ nguyên lời định vị điểm nhìn Việt Nam đã duyệt.
-- 165 clip có cue diễn xuất, 107 clip không tag; T83 có 2 cue với đổi sắc thái giữa câu. Đây là kết quả của pass này, không phải quota. T52 là ứng viên duy nhất có cue cười trong payload mặc định; T93 deadpan. Đoạn nhạy cảm giữ sự nghiêm túc, không dùng tiếng cười để ăn mừng hậu quả.
-- Manifest sạch / payload TTS sau strip cue khớp 1:1 nội bộ; 3528 từ theo whitespace, ~24:15.8 VO thuần @145.4 WPM, chưa gồm pause và chưa đo Michael Tran. Không chạy TTS, chưa tiêu credits, chưa test giọng hay validator repo; QG-5/HG OPEN.
-- Giữ Michael Tran chính, Viet Doan dự phòng; không tự đổi preset đã duyệt. Tách trường legacy khỏi thông số v4 có hỗ trợ đã xác nhận; cần xác nhận model ID, API và audition trước batch.
-- Chưa có 05_SCRIPT.md, 06/06b, timeline, source dossier trong attachment này. Cần đồng bộ 14 T-ID chỉnh lời (T28, T54, T65, T83, T100, T106, T115, T119, T166, T176, T197, T206, T262, T266) sang 05, kiểm lại chữ/nhịp, cập nhật thời lượng dựa trên take thật, kiểm bằng validator đã cập nhật. Không mở lại asset hoặc lịch sử ngoài phạm vi. Giữ gate Owner.
-- Các claim, giai thoại radio, ngân sách/title, biệt danh, tên gọi Việt và danh hiệu vẫn cần đối chiếu nguồn. Cầu nối văn hóa không được coi là chứng cứ mới; lời bình phải tách khỏi dữ kiện. T66/T197/T206 và các đoạn liên quan chiến tranh cần nghe với hình để bảo đảm giọng điệu phù hợp.
+> **Ghi chú:** `52/239` câu (`22%`) gắn chỉ đạo diễn xuất ngắn tự nhiên. Strip toàn bộ `[...]` phải khớp **`1:1`** với `§3b` và `§4`.
+
+```tsv
+id	payload
+T01	[conversational] A transistor radio.
+T02	The kind you bought to listen to the news, catch a song, and annoy everyone else in the house.
+T03	[curious] And on the other side?
+T04	An American military project with an initial price estimate of about a billion dollars.
+T05	Those are two very different shopping budgets.
+T06	But in a story remembered by Vietnamese engineer Nguyễn Bá Tòng, a little radio became part of an episode in which America's electronic surveillance system was misled.
+T07	The bombs fell.
+T08	His story says the supply traffic carried on.
+T09	I love the sheer absurdity of those two objects being in the same story.
+T10	One belongs on a kitchen shelf.
+T11	The other belonged to one of the most ambitious military experiments of the nineteen sixties.
+T12	[curious] So how on earth did they meet in the mountains of Vietnam and Laos?
+T13	[thoughtfully] Well, it starts with a man who had rather a lot of confidence in numbers.
+T14	[conversational] Meet Robert McNamara, America's secretary of defense.
+T15	In nineteen sixty-six, he was backing a barrier project that would use electronics to help interrupt the movement of people and supplies from North Vietnam to the South.
+T16	The larger proposal came with that eye-watering billion-dollar estimate.
+T17	Imagine hearing the pitch.
+T18	[curious] Instead of simply looking at the forest, what if you could get information about what was happening inside it, from somewhere else entirely?
+T19	For the nineteen sixties, that was a striking idea.
+T20	And I'm telling this from a Vietnamese perspective, because I want us to see both sides of that experiment: the people reading screens in Thailand, and the people who actually lived and worked beneath the trees of Trường Sơn.
+T21	If you enjoy discovering history this way, come along for more.
+T22	[warmly] Subscribe to Where They Stood.
+T23	Right.
+T24	First, we need to understand why Washington was looking for a new answer in the first place.
+T25	By early nineteen sixty-six, Operation Rolling Thunder, the American bombing campaign against North Vietnam, had been going on for almost a year.
+T26	Bridges and infrastructure had been hit repeatedly.
+T27	Yet supplies were still moving south.
+T28	Now, McNamara hadn't always worked at the Pentagon.
+T29	Before that, he had been president of the Ford Motor Company.
+T30	A man with plenty of experience in a world where measuring performance mattered.
+T31	And honestly, I understand the attraction.
+T32	If a problem looks enormous, start putting numbers on it.
+T33	At least now you have something you can put in a meeting.
+T34	The trouble was that a forest doesn't behave like a factory.
+T35	It doesn't come with a production dashboard.
+T36	[thoughtfully] Nevertheless, Washington was about to try something remarkably ambitious: turning a vast landscape into something people could read.
+T37	One of the people who proposed a barrier was Roger Fisher, a Harvard law professor.
+T38	Not quite the profession you might expect to find at the beginning of this particular story.
+T39	Look at the map.
+T40	Vietnam is long and narrow, but the supply network extends through Laos next door.
+T41	That is a lot more geography than the word trail suggests.
+T42	McNamara also brought in a group of researchers called JASON.
+T43	Physicists and other scientists were now looking at a problem the existing bombing campaign hadn't solved.
+T44	In a later assessment, in nineteen sixty-seven, JASON found no measurable effect on Hanoi's ability to support military operations in the South.
+T45	All that effort, and the underlying problem was still there.
+T46	So let's imagine the shift in thinking.
+T47	Not just a barrier across the land, but electronics gathering information about the land.
+T48	A whole new layer of technology.
+T49	Naturally, the idea needed a name.
+T50	Or several.
+T51	In September nineteen sixty-six, Lieutenant General Alfred Starbird was put in charge of developing the barrier proposal.
+T52	And then came the names.
+T53	Practice Nine.
+T54	Illinois City.
+T55	Dye Marker.
+T56	Muscle Shoals.
+T57	[lightly amused] Apparently, the filing cabinet was having quite a year.
+T58	The one to remember is Igloo White, the electronic surveillance program.
+T59	The physical barrier and the electronic network were two parts of the broader idea.
+T60	In Vietnamese, we often call this hàng rào điện tử McNamara.
+T61	Literally, the McNamara electronic fence.
+T62	Now, if you've spent the last few minutes picturing a giant electric fence stretching across a mountain range, I hate to disappoint you.
+T63	That's not quite what we're looking at.
+T64	In fact, one of the peculiar objects at the heart of this story looks less like part of a fence and more like something you'd find growing beside it.
+T65	[conversational] Let's play a little game.
+T66	You're in bed.
+T67	Something makes a noise outside.
+T68	[curious] What was that?
+T69	[curious] A cat?
+T70	[curious] The wind?
+T71	[curious] Someone walking past?
+T72	You've successfully established that something happened.
+T73	Congratulations.
+T74	You are now the proud owner of a mystery.
+T75	Electronic sensors are devices that detect changes around them.
+T76	And some of the ones used in this project didn't look much like the electronics we'd recognize today.
+T77	Have a look at this.
+T78	[intrigued] Vietnamese veterans called them cây nhiệt đới.
+T79	[intrigued] Tropical trees.
+T80	A rather poetic name for an object that had absolutely no business growing in a forest.
+T81	These weren't the only unusual devices people encountered during the war.
+T82	Explosive mines were also a danger, and the distinction mattered enormously to the people on the ground.
+T83	But the electronic readings themselves had to go somewhere.
+T84	And that is where the scale of the whole experiment gets interesting.
+T85	Across the Mekong from Laos, in Nakhon Phanom, Thailand, was the center of Igloo White.
+T86	Look at that room.
+T87	Task Force Alpha had about four hundred Air Force personnel and two enormous IBM mainframes, the System Three-Sixty Model Sixty-Five.
+T88	If your first computer was a laptop, this might take a moment to process.
+T89	Back when the computer had an office.
+T90	[lightly amused] You just hoped for a chair.
+T91	Aircraft helped carry information to the network.
+T92	The people in the center had their displays and their readings, but they didn't have a live picture of the entire forest.
+T93	They were trying to make sense of a distant place through a screen.
+T94	To someone in the nineteen sixties, the whole setup must have looked remarkably futuristic.
+T95	And there are some wonderfully peculiar ideas hiding in the history of that futuristic project.
+T96	[curious] An American officer in nineteen seventy-one compared the electronic network to a pinball machine.
+T97	You know, the arcade game with flashing lights and a score that keeps going up.
+T98	Keep that image of a scoreboard in mind.
+T99	We'll come back to it.
+T100	And then there's a design proposal that deserves its own little moment.
+T101	[deadpan] A later American Air Force magazine article describes an idea for sensors shaped like dog droppings.
+T102	Yes.
+T103	That's what the engineers were considering.
+T104	The proposal was reportedly abandoned when it became clear that the disguise didn't fit the trail.
+T105	The article even says there weren't dogs there.
+T106	[deadpan] Imagine having to put that in the project cancellation email.
+T107	That particular idea went nowhere.
+T108	The larger project, however, was moving forward.
+T109	And the war was taking a very different turn.
+T110	[calm, measured] Work on the physical barrier began in nineteen sixty-seven.
+T111	Heavy fighting around Khe Sanh complicated the effort, and American accounts describe the surveillance program being used in that broader conflict.
+T112	Then, in nineteen sixty-eight, McNamara left office.
+T113	The physical barrier along the demilitarized zone, the area separating North and South Vietnam, was never completed as originally envisioned.
+T114	By the following year that part of the plan had been shelved.
+T115	You might think that's the end of the story.
+T116	But no.
+T117	The electronics had a life of their own.
+T118	The American air campaign Commando Hunt focused on disrupting the supply network in Laos.
+T119	Electronic surveillance became part of that effort.
+T120	So the fence that never became the wall people originally imagined survived in another form.
+T121	We've spent quite a while looking at that world from the American side of the screen.
+T122	[reflective] Let's go somewhere else.
+T123	[warm, conversational] Trường Sơn.
+T124	That's the name I want you to remember.
+T125	It's the mountain range associated with this whole network, and in Vietnam it carries a meaning far beyond geography.
+T126	In English, the Ho Chi Minh Trail sounds like one little path.
+T127	Look at this landscape, though.
+T128	We're talking about a network of routes across mountains and forests, extending into Laos.
+T129	Group Five-Fifty-Nine was established in nineteen fifty-nine to develop the supply corridor.
+T130	Over the years, the network grew.
+T131	But for Vietnamese people, Trường Sơn brings to mind more than a transport organization.
+T132	It also evokes the generations of people who worked there, the roads they maintained, and the memories they brought home.
+T133	For a moment, forget the computer room.
+T134	[thoughtfully] Just look at the land.
+T135	[calm, measured] A road doesn't repair itself.
+T136	Somebody has to go out and do the work, and in the middle of a war that very ordinary job becomes anything but ordinary.
+T137	[sober] Vietnamese veterans describe damaged roads, dangerous conditions, colleagues who were killed or wounded, and unfamiliar objects left in the landscape.
+T138	They didn't have the luxury of walking past a problem and waiting for someone else to deal with it.
+T139	One of those men was the engineer we met at the beginning of our story.
+T140	Nguyễn Bá Tòng.
+T141	[reflective] And it was his recollection of an electronic device that eventually brought us back to our little transistor radio.
+T142	[warm, conversational] Tòng was serving with a Trường Sơn engineering unit in nineteen seventy, at a place called U Bò.
+T143	His later recollection describes something rather unexpected among the objects his unit encountered in an area affected by bombing.
+T144	It wasn't what they had expected to find.
+T145	It looked like a strange object that belonged in the forest, and yet it clearly didn't.
+T146	If you grew up reading Vietnamese accounts of the war, you'll recognize the word chiến công, a wartime achievement.
+T147	But those accounts often have a smaller, more surprising story somewhere inside them.
+T148	Take away the big historical title for a moment, and here are ordinary people confronted with something entirely unfamiliar.
+T149	Today, we have the advantage of knowing what we're looking at.
+T150	Let's have a closer look.
+T151	[lightly amused] One thing I appreciate about museums is the little label.
+T152	Name.
+T153	Date.
+T154	What it does.
+T155	Somebody has done all the difficult thinking for you.
+T156	[lightly amused] Excellent service, really.
+T157	Now look at this strange-looking object without reading the label.
+T158	[curious] What would you call it?
+T159	[intrigued] The men in Trường Sơn had a name for these devices: tropical trees.
+T160	And Tòng's recollection describes his unit encountering one of these unfamiliar pieces of electronic surveillance equipment.
+T161	The peculiar appearance, the Vietnamese nickname, the enormous computer network on the other side.
+T162	All those pieces from the beginning of our story are finally coming together.
+T163	There's just one missing.
+T164	[thoughtfully] And unlike this thing, you wouldn't need a museum label to recognize it.
+T165	The radio.
+T166	[curious] Remember the radio from the beginning?
+T167	In the story Tòng later told, which was published by a Vietnamese veterans' publication, an ordinary transistor radio became part of his unit's attempt to mislead the electronic surveillance system.
+T168	[curious] The result, according to his recollection?
+T169	American bombing, while the supply traffic continued elsewhere.
+T170	Think back to that room in Thailand.
+T171	All those machines, all that ambition.
+T172	And here, in the story of a Vietnamese road crew, a little piece of consumer electronics had made its way into the picture.
+T173	[thoughtfully] There's a Vietnamese expression I think fits the irony rather nicely: gậy ông đập lưng ông.
+T174	Literally, your own stick hits you in the back.
+T175	In English, you'd probably just say your plan backfired.
+T176	[curious] Of all the things you'd expect to find in the story of a vast electronic surveillance project, who would pick a little radio?
+T177	And Vietnamese recollections from the trail have another kind of irony in them.
+T178	[thoughtfully] One that doesn't involve electronics at all.
+T179	Some veterans describe road crews making use of stone left behind by the very destruction around them.
+T180	In a place where road materials were needed and the roads had to keep functioning, there's a rather grim irony in that.
+T181	That's one of the things that strikes me when I read Vietnamese recollections of Trường Sơn.
+T182	So much of the story isn't about spectacular machinery.
+T183	It's about doing an ordinary job in circumstances that were anything but ordinary.
+T184	What's particularly interesting is that we're not only hearing about unreliable information from Vietnam.
+T185	An American air-power history also acknowledges that the surveillance network received misleading readings.
+T186	[curious] So let's return to that pinball machine.
+T187	[curious] Remember the flashing lights and the score going up?
+T188	Well, there's a scoreboard in this story too.
+T189	And it's rather impressive.
+T190	[conversational] Six thousand.
+T191	Ten thousand.
+T192	Twenty thousand.
+T193	Those were the successive figures Seventh Air Force reported for trucks destroyed or damaged over three dry seasons.
+T194	[curious] Not a bad-looking graph, is it?
+T195	[dryly] The sort of graph that gets an approving nod in a meeting before anyone opens the spreadsheet.
+T196	But look at the label.
+T197	Reported destroyed or damaged.
+T198	These were estimates for the broader campaign, not a tally that could simply be credited to Igloo White.
+T199	And those reports had their doubters.
+T200	A later American air-power history describes congressional staff reducing the claims by around thirty percent, while intelligence analysts applied a much larger reduction of roughly seventy-five percent.
+T201	Quite a difference of opinion for people looking at the same war.
+T202	None of those figures gives us a perfect count.
+T203	But the part that interests me is what's happening beyond the chart.
+T204	[curious] If we put those numbers aside, what was happening to the network itself?
+T205	It was still growing.
+T206	Vietnamese commander Đồng Sĩ Nguyên later recalled the extraordinary difficulty of maintaining the network.
+T207	The roads kept changing as people tried to keep them functioning.
+T208	That's an aspect of Trường Sơn I wish more people outside Vietnam knew about.
+T209	When we talk about the trail, we're often talking about a single line on a map.
+T210	But a single line leaves out most of the story.
+T211	There were people behind every bit of work that kept it going.
+T212	The bombing did real damage, and the human cost was real.
+T213	Neither of those truths disappears just because the network continued.
+T214	The computer room and the road crews were operating in the same war.
+T215	[thoughtfully] The extraordinary thing is how different that war looked depending on which side of the screen you were standing on.
+T216	By nineteen seventy-two, Commando Hunt was coming to an end.
+T217	The electronic program was also winding down as America's role in the war changed.
+T218	Then came January nineteen seventy-three and the Paris Peace Accords.
+T219	American military involvement was drawing to a close, although Vietnam's war wasn't over.
+T220	The machines eventually fell silent.
+T221	But the memories of the people who had encountered them didn't.
+T222	[thoughtfully] And that brings us to a photograph I think is worth looking at.
+T223	[warmly] Here is Nguyễn Bá Tòng beside one of those remarkable objects in a museum.
+T224	He went on to receive the title Hero of the People's Armed Forces and later became a major general.
+T225	The strange little object beside him is part of the history he lived through.
+T226	I find that picture rather moving.
+T227	We've spent so much time looking at photographs of equipment, huge computer rooms and impressive charts.
+T228	Here, finally, is the human being whose recollection gave us our story.
+T229	For me, that's what gives an ordinary object its power.
+T230	[reflective] It can take us somewhere, if we know whose story it belongs to.
+T231	[conversational] So we end up with two objects.
+T232	A tropical tree that wasn't a tree.
+T233	And a radio that wandered into a rather unexpected chapter of history.
+T234	[conversational] Remember that noise outside your bedroom?
+T235	Turns out hearing something and knowing what it means are two very different things.
+T236	The next time a beautifully formatted chart assures you everything is going exactly according to plan, spare a thought for that little radio in Trường Sơn.
+T237	[warmly] I know I will.
+T238	[warmly] If you'd like to discover more stories through Vietnamese eyes, subscribe to Where They Stood.
+T239	I'll see you in the next one.
+```

@@ -23,8 +23,8 @@ import sys
 import unicodedata
 from collections import Counter
 
-# Project/Owner editorial bans for documentary narration (NOT ElevenLabs engine limits).
-# Add a tag name here only when the Owner rejects it for a specific style/safety reason.
+# Project/Owner editorial bans for standalone documentary narration cues (NOT ElevenLabs engine limits).
+# Compound cues (e.g. "[calm, measured]") should avoid banned standalone names; exact-match only.
 BANNED_TAGS = [
     "inhales deeply",
     "sighs",

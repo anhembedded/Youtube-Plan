@@ -124,20 +124,37 @@ Mọi cổng kiểm duyệt (`QG-1..QG-8`) đánh giá độc lập qua **`7` tr
   - **Tầng 3 (`QG-3`):** ý đồ đạo diễn, hành trình cảm xúc, *audio design sơ bộ* & cơ hội `Silent Storytelling`.
   - **Tầng 4 (`QG-4`):** nhịp chương (`Chapter-Level Engagement & Closure`), khám phá, cao trào & bản đồ khoảng lặng không lời.
   - **Tầng 5 (`QG-5`):** văn nói, cá tính narrator, hài tự nhiên, biểu cảm (`Performance-First`), giả định kiến thức & cầu nối văn hóa.
-  - **Tầng 6 (`QG-6`):** chống slideshow, diễn tiến hình ảnh, `silence map`, *emotional sound design*, *music direction* & **cơ hội CTA** (sau hook nếu tự nhiên, giữa hoặc cuối — không phải quota, không ngắt cảm xúc/câu hỏi treo).
+  - **Tầng 6 (`QG-6`):** chống slideshow, diễn tiến hình ảnh, `silence map`, *emotional sound design*, *music direction* & **cơ hội `0–2` CTA tùy chọn** (*Early Soft CTA* + *Closing CTA*, không phải quota, không ngắt cảm xúc/câu hỏi treo, tùy chỉnh theo từng ngách).
   - **Tầng 7 (`QG-7`):** phản biện độc lập 5 vai dưới góc nhìn khán giả (chủ động phản biện cả brief lẫn giải pháp sáng tạo).
   - **Tầng 8 (`QG-8`):** nghiệm thu trải nghiệm trên video & audio thực tế (tách rõ *Verified / Provisional / Pending Validation / Failed*).
 
 ### 2b.1. Phân tách `4` Cấp Phạm vi Rule (*không trùng lặp, không đồng hóa ngách*)
-- **Global Principles (Toàn Project / `VidKit`):** `QUALITY_GATES_QG0_TO_QG8.md`, [`GUIDE_CREATIVE_STORYTELLING_TOOLKIT.md`](../guides/GUIDE_CREATIVE_STORYTELLING_TOOLKIT.md), `WORKFLOW_04`, `WORKFLOW_05`, `WORKFLOW_06`, `review-rubric-and-modes.md` (`16` câu hỏi trải nghiệm + `9` câu hỏi chương + `6` câu hỏi Toolkit + `15` review pass).
+- **Global Principles (Toàn Project / `VidKit`):** `QUALITY_GATES_QG0_TO_QG8.md`, [`GUIDE_CREATIVE_STORYTELLING_TOOLKIT.md`](../guides/GUIDE_CREATIVE_STORYTELLING_TOOLKIT.md), `WORKFLOW_04`, `WORKFLOW_05`, `WORKFLOW_06`, và khung `Track A/B` + `16` câu hỏi trải nghiệm + `9` câu hỏi chương + `6` câu hỏi Toolkit + `15` review pass (phần đặc thù `AMN-8` trong file tham chiếu bảo tàng chỉ áp dụng cho `AMN-8`).
 - **Niche-Specific Creative Direction:** `Docs/Niches/<niche>/rules/` (`01_EDITORIAL_RULES.md`, `02_EVIDENCE_RULES.md`, `03_STYLE_GUIDE.md` — giữ bản sắc riêng từng ngách).
-- **Channel Identity:** persona, văn hóa, ngôn ngữ và lời hứa riêng của từng kênh (ví dụ `AMN-13`: *Vietnamese Perspective × Natural Amused Storyteller*, `Michael Tran` chính / `Viet Doan` dự phòng).
+- **Channel Identity:** persona, văn hóa, giọng đọc, ngôn ngữ và lời hứa riêng của từng kênh (khai báo tại hồ sơ kênh/tập của ngách đó, không hardcode trong file `common/`).
 - **Episode-Specific Direction:** giải pháp sáng tạo, dữ kiện, giọng đọc, `silence cues`, âm nhạc và asset riêng của từng video (`Docs/Niches/<niche>/Videos/<slug>/`).
 
 ### 2b.2. Vòng lặp Học sau Xuất bản (*Post-Publish Learning Loop*)
 - Đọc kết hợp: `CTR`, `retention`, `AVD`, `watch time`, `traffic sources`, `new vs. returning viewers`, `subscriber conversion`, bình luận, đoạn xem lại/bỏ qua và độ khớp `title/thumbnail ↔ nội dung`.
 - **Không** tối ưu đơn lẻ một chỉ số; **không** mặc định *retention spike* là thành công (kiểm xem người xem có tua lại vì **chưa hiểu** không).
 - Khi A/B test, kiểm soát biến và tránh kết luận vội từ mẫu nhỏ; chỉ nâng bài học lên cấp **Global** khi đã chứng minh phù hợp nhiều ngách/kênh.
+
+### 2b.3. Preserve Entertainment Value & Anti-Overcorrection (*Global Review Rule*)
+> ***"Review is not eliminating every risk by eliminating every trace of personality. Review makes the work better while staying truthful and distinct."***
+
+1. **Phân biệt `5` lớp phát ngôn** (không áp văn phong học thuật cho cả 5):
+   - **`FACT`:** dữ kiện, con số, niên đại, trích dẫn — bắt buộc trung thực theo nguồn.
+   - **`INTERPRETATION`:** góc nhìn/giải thích ý nghĩa từ dữ kiện — rõ là diễn giải, không ngụy tạo thành sự kiện.
+   - **`OPINION`:** nhận xét, chính kiến và cá tính riêng của narrator (trung lập ≠ vô cảm).
+   - **`RHETORICAL DEVICE`:** ẩn dụ, ví von, understatement, hài quan sát, callback — được phép sống động, không biến thành tuyên bố lịch sử sai.
+   - **`ARTISTIC EXPRESSION`:** hình ảnh, âm thanh, nhịp điệu, khoảng lặng, bố cục.
+2. **Evidence Behind the Story:** Hồ sơ hậu trường (`02_SOURCE_DOSSIER.md`, mục nguồn cuối `05_SCRIPT.md`, source cards) giữ đầy đủ provenance, bất đồng nguồn và uncertainty. **Lời thoại (`VO`) chỉ nêu giới hạn chứng cứ khi bỏ qua sẽ khiến khán giả hiểu sai bản chất câu chuyện** — không lặp disclaimer, không ngắt mạch khám phá để đọc phương pháp nghiên cứu, không tự biện hộ liên tục.
+3. **Minimum Necessary Correction (`5` bước trước khi sửa bất kỳ đoạn nào):** *(1)* xác định lỗi thật sự → *(2)* gọi tên giá trị sáng tạo của bản gốc → *(3)* chọn phương án sửa ít tổn thất nhất → *(4)* so sánh trải nghiệm Before/After → *(5)* kiểm dây chuyền hình/âm/timeline liên quan. Không viết lại đoạn hay chỉ vì reviewer thích cách diễn đạt khác.
+4. **Creative Regression Review (bắt buộc sau mỗi revision):** kiểm lại 6 câu hỏi: *(a)* bản mới có thú vị hơn không? *(b)* có làm mất chi tiết đáng nhớ hoặc phá hỏng câu đùa/callback không? *(c)* có làm yếu hook, reveal hoặc payoff không? *(d)* có làm narrator mất cá tính hoặc biến văn nói thành văn học thuật không? *(e)* có giải thích quá mức thay vì để khán giả tự khám phá không? *(f)* có sửa một lỗi nhỏ nhưng tạo lỗi trải nghiệm mới không? Nếu có *creative regression*, sửa lại thay vì cắt mặc định.
+5. **Humor & Persona Protection:** Không xóa câu đùa chỉ vì nó không thêm dữ kiện học thuật. Giữ deadpan, understatement, relatable analogy, callback đúng persona của từng ngách; không giải thích punchline, không ép số lượng câu đùa, tuyệt đối không gây cười từ nạn nhân hoặc bi kịch.
+6. **Ví dụ thực tế (`McNamara v1.7 → v1.8`, `AMN-13`):**
+   - *Before (`v1.7`, overcorrected):* Lặp nhiều caveat ngân sách/chứng cứ và lời bình đạo đức trong VO (`2,919` từ, `~20:05`), làm nặng đoạn payoff và kết.
+   - *After (`v1.8`, entertainment-first):* Giữ phạm vi dự toán bằng một cụm ngắn (*"initial price estimate"* / *"broader proposal"*), đẩy chi tiết nguồn và bất đồng năm `1971/1973` vào `§3` & source card (`2,619` từ, `~18:01`), gieo/trả callback `pinball → scoreboard`, `museum label → "What would you call it?"`, `bedroom noise → ending`. *(Trạng thái: `Pending Validation` — còn chờ take thật `Michael Tran` & cold listen `1x`.)*
 
 ---
 

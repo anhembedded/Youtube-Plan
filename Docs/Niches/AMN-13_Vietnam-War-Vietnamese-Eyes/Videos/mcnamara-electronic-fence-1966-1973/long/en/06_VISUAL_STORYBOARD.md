@@ -15,7 +15,7 @@
 - **Ngày lập:** `2026-12-20` <!-- FORMAT: YYYY-MM-DD -->
 - **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.2` · `UPSTREAM_VERSIONS: 01 v1.0, 02 Fast-Track [PREC-02], 03 v1.0, 04 v1.0, 05 v1.6, 05b v1.6` · `LAST_VALIDATED: 2026-12-20 (desk review nội bộ; chưa chạy parser/render)`
 - **Cổng chất lượng:** `QG-6` (sau khi đạt chuyển sang Hội đồng 5 vai `QG-7` trước khi trình 🔴 **HUMAN GATE 2**)
-- **Trạng thái:** 🟡 Draft (`EP-06 Craft Parity` — v1.2 — Experience, Silence & CTA Pass; chờ gen TTS `Michael Tran` để khóa timecode `0.01 s` & xuất `preview/S01..S30_preview.jpg`)
+- **Trạng thái:** ⏸️ **Needs Re-time vs. `v1.8`** (`05/05b` đã lên **`v1.8`**: `2,619` từ, `239` clip `T01..T239`, `~18:00.7` VO ước tính; mọi neo `T01..T273` / `SIL-01..35` của `v1.6.2` bên dưới **không còn hiệu lực** — chỉ giữ nguyên kho tư liệu `VF-01..VF-07` + `23` ảnh và quy tắc `D-217`, `0` side-blur, `VF-04 mute`, chờ gen take thật `Michael Tran` để căn lại timeline `0.01 s`)
 
 ---
 

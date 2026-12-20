@@ -1,6 +1,6 @@
 # Documentary Script Review — Diagnostic Questions, Rubric, Modes & Output Format
 
-Reference companion to [`.agents/skills/review-preproduction/SKILL.md`](../SKILL.md). Canonical channel philosophy, editorial razor (`D-036`), audience experience principles (`AX-1`..`AX-12`) and trust signals (`D-033`) live in [`Docs/Niches/AMN-8_Museum-Object-Stories/Channel/Editorial-and-Trust.md`](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Channel/Editorial-and-Trust.md) and [`Channel/README.md`](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Channel/README.md); data-quality levels (`L0`–`L3`) live in [`.agents/rules/data-quality.md`](../../../rules/data-quality.md).
+Reference companion to [`.agents/skills/review-preproduction/SKILL.md`](../SKILL.md). **Scope notice:** **`§2` (Two-Track Review, `16` Audience Experience Qs, `9` Chapter Audit Qs, `6` Toolkit Qs, `15` Review Passes, `7`-field Findings, `4` Verification States)** applies **globally across all niches**. Sections referencing `CH-6..CH-10`, `AX-1..AX-12`, `SFX-01..SFX-05` (`-15` to `-27 dB`), `D-054` (banning `"subscribe"`), and `D-064` apply **exclusively to `AMN-8_Museum-Object-Stories`** — never enforce them on `AMN-13`, `AMN-14`, `AMN-15`, or other niches. Data-quality levels (`L0`–`L3`) live in [`.agents/rules/data-quality.md`](../../../rules/data-quality.md).
 
 ---
 
@@ -107,6 +107,11 @@ Every review MUST separate **Track A — Production & Technical Review** (data i
 
 **15 Review Passes (may be merged to avoid duplication while preserving every goal):**
 `1. Cold Audience` · `2. First-time Viewer` · `3. Knowledge Gap & Assumption` · `4. Narrative Progression` · `5. Persona & Spoken Language` · `6. Humor & Cultural Relevance` · `7. Creative Challenge` (challenge the brief & choices, not just compliance!) · `8. Subtraction Review` (cut/simplify/reorder is a valid fix) · `9. Anti-Template` · `10. Visual-only` · `11. Audio-only` · `12. Integrated Playback` · `13. Accessibility` (mobile text, contrast, captions preserved!) · `14. Authenticity & Evidence` · `15. Packaging-to-Content`.
+
+**Anti-Overcorrection & Creative Regression Gate (per `QUALITY_GATES §2b.3`):**
+- Separate `FACT`, `INTERPRETATION`, `OPINION`, `RHETORICAL DEVICE`, and `ARTISTIC EXPRESSION` before flagging a line — never flatten personality or jokes into academic disclaimer prose.
+- Apply **Minimum Necessary Correction** (`real defect → creative value of original → least-destructive fix → before/after check → downstream impact`).
+- After any revision, check for **Creative Regression**: lost memorable detail, broken joke/callback, weakened hook/reveal/payoff, flattened narrator voice, academicized phrasing, or over-explanation. Distinguish simulated AI review from real playback/audition/viewer data.
 
 **Structured Finding Format (`7` fields) & `4` Verification States:**
 - Every material finding logs: *(1) Location / timestamp · (2) Observed issue · (3) Impacted viewer lens · (4) Likely cause · (5) Severity · (6) Proposed fix (cut/simplify/reorder or revise) · (7) Post-fix evidence*.

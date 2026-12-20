@@ -10,7 +10,7 @@
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** `2026-12-20` <!-- FORMAT: YYYY-MM-DD -->
 - **Cổng chất lượng:** `QG-6` (`EP-06 Craft Parity`)
-- **Trạng thái:** 🟡 Draft v1.2 — Experience, Silence & CTA Pass; chưa audition audio, chưa kiểm stock/render/credits, QG-6 OPEN. Giữ Michael Tran và 272 clip gốc; T273 CTA chờ đồng bộ/upstream.
+- **Trạng thái:** ⏸️ **Needs Re-time vs. `v1.8`** (`05/05b` đã lên **`v1.8`**: `2,619` từ, `239` clip `T01..T239`, `~18:00.7` VO ước tính; mọi neo `T01..T273` / `SIL-01..35` của `v1.6.2` bên dưới **không còn hiệu lực** — giữ nguyên kiến trúc `4` lớp âm thanh, `VF-04 mute`, ứng viên `VF-01` archival audio, `NO-HUMOR ZONE` ở `B09/B11/B19`; chờ gen take thật `Michael Tran` và audition nhạc/SFX để căn lại timeline)
 
 ---
 

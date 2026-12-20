@@ -3,7 +3,7 @@
 
 - **Phạm vi:** Toàn Project / `VidKit` (áp dụng linh hoạt cho mọi ngách — **không** áp đặt phong cách của một creator hay một ngách lên ngách khác).
 - **Nguyên tắc cốt lõi:** *Không giới hạn kể chuyện trong khuôn `Hook → Information → Payoff`.* Đây là **bộ đồ nghề tham khảo mở**, **không phải checklist bắt buộc**, **không có quota thủ pháp**. AI được tự do chọn, kết hợp hoặc sáng tạo thủ pháp mới phù hợp với đề tài, khán giả và cá tính riêng của từng ngách.
-- **Tích hợp một nguồn sự thật:** liên kết trực tiếp từ [`QUALITY_GATES_QG0_TO_QG8.md`](../gates/QUALITY_GATES_QG0_TO_QG8.md), [`WORKFLOW_04`](../workflows/P2_directing-and-creation/WORKFLOW_04_STORY_ARCHITECTURE.md) và [`WORKFLOW_07`](../workflows/P3_production-and-qc/WORKFLOW_07_EDITORIAL_REVIEW.md).
+- **Tích hợp một nguồn sự thật:** liên kết trực tiếp từ [`QUALITY_GATES_QG0_TO_QG8.md`](../gates/QUALITY_GATES_QG0_TO_QG8.md), [`WORKFLOW_04`](../workflows/P2_directing-and-creation/WORKFLOW_04_STORY_ARCHITECTURE.md) và [`WORKFLOW_07`](../workflows/P3_production-and-qc/WORKFLOW_07_EDITORIAL_REVIEW.md). *(Các ví dụ minh họa `McNamara` bên dưới tham chiếu tập mẫu [`mcnamara-electronic-fence-1966-1973`](../../../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/mcnamara-electronic-fence-1966-1973/TRACKING.md); `SIL-nn` là ký hiệu khoảng ngừng có chủ đích trong storyboard của tập đó, không phải chuẩn bắt buộc toàn hệ thống.)*
 
 ---
 
