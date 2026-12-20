@@ -4,13 +4,13 @@
 <!-- SCHEMA: AUDIO_DESIGN_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS -->
 - **Video:** America's Electronic Fence vs. a Transistor Radio (`mcnamara-electronic-fence-1966-1973`)
-- **Định dạng:** Bản dài `16:9` (`1920×1080`, `30 fps`, **`18:12.74` dự kiến** · đồng bộ **`1:1`** **`S01..S22`** với [`06_VISUAL_STORYBOARD.md`](06_VISUAL_STORYBOARD.md) `v1.8`)
+- **Định dạng:** Bản dài `16:9` (`1920×1080`, `30 fps`, **`20:46.54` preview đã render** · đồng bộ **`1:1`** với `VP-047_en/timeline.json` & [`06_VISUAL_STORYBOARD.md`](06_VISUAL_STORYBOARD.md) `v1.9`)
 - **Voice khóa:** **`Michael Tran Vietnamese-American Voice` (`EliyIyR0jlrh5WJTn4Vz`, `eleven_v4`)** · dự phòng: `Viet Doan` (`tbLKqwAlNrjiwWmLpxI7`).
-- **Dự toán VO & khoảng không lời:** `2619` từ / **`239` clip `T01..T239`** (`17:20.24` VO thuần @ `145.4 WPM`) + **`33.5 s`** khoảng không lời (`SIL-01..SIL-20`) + `11.0 s` thẻ nguồn (`S21`) + `8.0 s` đuôi End Screen (`S22`) = **`18:12.74`** (*ĐÃ ĐO `ffprobe` 239 clip thật (150.8 WPM); không cộng đúp pause cuối take*).
+- **Thời lượng thực đo (`VP-047_en`):** `2614` từ / **`239` clip `T01..T239`** (`17:20.24` VO thuần @ `150.8 WPM`) + **`91.80 s` khoảng nghỉ đạo diễn `SIL-01..SIL-39`** (`37.60 s` giữa beat + `54.20 s` cuối beat/chuyển chương) + **`95.50 s` nhịp thở tự nhiên giữa các câu** (`0.42 s` câu thường, `0.65 s` câu hỏi / câu `<= 5` từ) + `11.0 s` thẻ nguồn (`S21`) + `8.0 s` đuôi End Screen (`S22`) = **`20:46.54` (`1246.54 s`)**.
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
-- **Ngày lập:** `2026-12-20`
+- **Ngày lập:** `2026-12-20` (cập nhật đồng bộ `VP-047_en` `2026-12-21`)
 - **Cổng chất lượng:** `QG-6`
-- **Trạng thái:** 🟡 Draft **`v1.8`** — Đã đồng bộ **`1:1`** với `05/05b/06 v1.8` (`T01..T239`, `SIL-01..SIL-20`); chờ audition BGM/SFX & gen take thật `Michael Tran` (QG-6 OPEN).
+- **Trạng thái:** 🟡 Draft **`v1.9`** — Đã khôi phục **`SIL-01..SIL-39` (`91.80 s`)** + nhịp thở câu (`95.50 s`), nâng cấp nhạc nền **`BGM-27`/`BGM-28`**, bổ sung **`SFX-57..63`**, đã render bản preview `20:46.54` (`DL-1/DL-2/DL-3 PASS`, `OVERLAPS: 0`). Chờ Owner duyệt nhịp & âm thanh trước khi xuất `final` `1080p @ 30 fps`.
 
 ---
 
@@ -134,3 +134,51 @@
 - **BGM:** BGM-11 hoặc reprise fade tự nhiên dưới End Screen — `0` SFX
 - **SFX / Ambience:** `0` SFX
 - **Nhịp thở & Tông:** `—` (0.0s) — Không có silence cue ngoài tail End Screen
+
+---
+
+## 3. Bản đồ Đồng bộ Thực thi `VP-047_en` `v1.9` (`20:46.54` · `SIL-01..SIL-39`)
+
+> Mục này là **nguồn sự thật hiện hành** khớp `1:1` với `produce/VP-047_en/timeline.json` và bản preview đã render (`mcnamara-electronic-fence-1966-1973_preview.mkv`, `20:46.54`). Các mục `S01..S22` ở §2 giữ làm dấu vết lập kế hoạch `v1.8`.
+
+### 3.1 Nhạc nền chiến trường (`BGM-27` / `BGM-28` · ElevenLabs `music_v2_5`)
+- **`BGM-27_vietnam-battlefield-dark-tension.mp3` (`8.5–9.0 dB` dưới giọng):** dùng cho các beat căng thẳng/chiến trường/công nghệ (`B01, B03, B05, B07, B08, B09, B12, B14, B16`).
+- **`BGM-28_truong-son-night-solemn.mp3` (`8.5–10.0 dB` dưới giọng):** dùng cho các beat đêm rừng/con người/`Trường Sơn`/suy ngẫm (`B02, B04, B06, B10, B11, B13, B15, B17, B18, B19, B20`).
+- **`BGM-11` (`9.0 dB` dưới giọng):** đóng màn tại `S21/S22` (`B22`).
+
+### 3.2 Lớp SFX khí quyển gắn theo từng clip `VF-*` (`SFX-54..SFX-63`)
+- **`SFX-54` (radio dial abstract, `-16 dB`):** `B01` mở đầu & `B14` reprise.
+- **`SFX-55` (mainframe room hum, `-25 dB`):** `B07` (Task Force Alpha / IBM 360).
+- **`SFX-56` (night window ambience, `-20 dB`):** `B06` (ví dụ phòng ngủ).
+- **`SFX-57` (distant Huey rotor, `-19 dB`):** `VF-03`, `VF-04`.
+- **`SFX-58` (distant artillery rumble, `-18 dB`):** `VF-12`.
+- **`SFX-59` (jungle monsoon rain, `-20 dB`):** `VF-10`, `VF-11`, `VF-13`.
+- **`SFX-60` (distant jet flyover, `-19 dB`):** `VF-05`.
+- **`SFX-61` (muddy jungle footsteps, `-19 dB`):** `VF-14` (đội hình hành quân trong rừng `Trường Sơn`).
+- **`SFX-62` (distant bombing horizon, `-18 dB`):** `VF-01`, `VF-09`.
+- **`SFX-63` (military radio relay static, `-20 dB`):** `B05`, `B07`, `B14`.
+
+### 3.3 Toàn bộ `39` Khoảng nghỉ Đạo diễn (`SIL-01..SIL-39` = `91.80 s`) + Nhịp thở câu (`95.50 s`)
+- **Nhịp thở tự nhiên giữa các câu (ngoài danh sách `SIL-*`):** `0.42 s` câu thường, `0.65 s` câu hỏi hoặc câu ngắn `<= 5` từ (`95.50 s` tổng, ghép PCM `44.1 kHz mono → MP3 192k`, không cộng đúp vào điểm `SIL-*`).
+- **Khoảng nghỉ giữa beat (`37.60 s`):**
+  - `SIL-01` **trước `T01`** (`0.6 s`) — Radio dial crackle trước câu mở đầu.
+  - `SIL-02` **sau `T05`** (`1.2 s`) — Nhịp đối lập sau *“two very different shopping budgets”*.
+  - `SIL-03` **sau `T08`** (`2.2 s`) — Giữ kịch tính sau *“supply traffic carried on”*.
+  - `SIL-05` **sau `T19`** (`1.2 s`) — Nghỉ trước câu định vị người kể Việt Nam (`T20`).
+  - `SIL-06` **sau `T22`** (`3.0 s`) — **Chapter Card `CH01`** (`PART I · 1966: The Billion-Dollar Bet`) + `SFX-63` (`-20 dB`) sau Early Soft CTA.
+  - `SIL-09` **sau `T45`** (`1.4 s`) — Để kết luận JASON *“no measurable effect”* lắng xuống.
+  - `SIL-11` **sau `T57`** (`1.2 s`) — Comedy pause sau *“filing cabinet”*.
+  - `SIL-13` **sau `T71`** (`4.5 s`) — **Discovery Pause:** cửa sổ phòng ngủ, khán giả tự đoán.
+  - `SIL-14` **sau `T74`** (`1.5 s`) — Deadpan sau *“proud owner of a mystery”*.
+  - `SIL-16` **sau `T86`** (`1.5 s`) — Reveal quy mô phòng máy sau *“Look at that room”*.
+  - `SIL-17` **sau `T90`** (`1.2 s`) — Comedy pause sau *“hoped for a chair”*.
+  - `SIL-19` **sau `T106`** (`1.8 s`) — Deadpan sau *“project cancellation email”*.
+  - `SIL-21` **sau `T111`** (`1.8 s`) — Nhịp lắng Khe Sanh (`NO-HUMOR ZONE`).
+  - `SIL-24` **sau `T137`** (`3.5 s`) — **Emotional Pause** sau câu nhắc thương vong (`NO-HUMOR ZONE`).
+  - `SIL-27` **sau `T158`** (`3.0 s`) — **Discovery Pause** trên ảnh thật `ADSID/ACOUSID` (`VA-25`) sau *“What would you call it?”*.
+  - `SIL-29` **sau `T169`** (`3.5 s`) — Im lặng sau kết cục giai thoại chiếc radio.
+  - `SIL-30` **sau `T175`** (`3.0 s`) — Dư âm thành ngữ *“gậy ông đập lưng ông”*.
+  - `SIL-32` **sau `T183`** (`2.0 s`) — Suy ngẫm về công việc bình thường giữa chiến tranh.
+  - `SIL-34` **sau `T195`** (`1.5 s`) — Dry-wit sau *“spreadsheet”*.
+- **Khoảng nghỉ cuối beat & chuyển chương lớn (`54.20 s`):**
+  - `SIL-04` **sau `B01`** (`1.8 s`), `SIL-07` **sau `B02`** (`2.5 s`), `SIL-08` **sau `B03`** (`2.5 s`), **`SIL-10` sau `B04`** (`3.0 s` — **Chapter Card `CH02`** + `SFX-63` `-20 dB`), `SIL-12` **sau `B05`** (`2.2 s`), `SIL-15` **sau `B06`** (`2.2 s`), `SIL-18` **sau `B07`** (`1.8 s`), **`SIL-20` sau `B08`** (`3.5 s` — **Chapter Card `CH03`** `NO-HUMOR ZONE` + `SFX-62` `-18 dB`), **`SIL-22` sau `B09`** (`3.5 s` — **Chapter Card `CH04`** `Trường Sơn` + `SFX-59` `-20 dB`), **`SIL-23` sau `B10`** (`5.0 s` — silent storytelling *“Just look at the land.”*), `SIL-25` **sau `B11`** (`2.2 s`), `SIL-26` **sau `B12`** (`2.0 s`), **`SIL-28` sau `B13`** (`3.0 s` — **Chapter Card `CH05`** + `SFX-54` `-16 dB`), `SIL-31` **sau `B14`** (`2.0 s`), `SIL-33` **sau `B15`** (`2.2 s`), `SIL-35` **sau `B16`** (`2.5 s`), **`SIL-36` sau `B17`** (`3.5 s` — **Chapter Card `CH06`** + `SFX-62` `-18 dB`), `SIL-37` **sau `B18`** (`2.8 s`), **`SIL-38` sau `B19`** (`3.5 s`), **`SIL-39` sau `B20`** (`4.5 s` — lắng trước `Selected Sources`).

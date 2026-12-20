@@ -125,8 +125,18 @@
 
 ### `VA-13` — `images/VA-13_cia-elephant-counter.jpg`
 - **Nguồn:** Wikimedia Commons `File:Elephant Counter - Flickr - The Central Intelligence Agency.jpg` (`5616×3744`, `227 KiB`)
-- **Loại / Vai trò:** `T1-ARCHIVE` (`B10`, `B15` — bối cảnh tuyến vận tải / cảm biến rừng)
-- **Giấy phép:** `🟢 CLEARED` (`Public domain` · CIA) · **Kết luận:** `READY`
+- **Loại / Vai trò:** `T1-ARCHIVE` *(CIA **Elephant Counter** — hộp cơ/điện tử đếm số; **KHÔNG PHẢI** `ADSID`/`ACOUSID` *“cây nhiệt đới”* — đã gỡ khỏi `B13`/`B05`/`B19` sau kiểm lỗi `2026-12-21`)*
+- **Giấy phép:** `🟢 CLEARED` (`Public domain` · CIA) · **Kết luận:** `DO NOT USE AS ADSID`
+
+### `VA-25` — `images/VA-25_adsid-acousid-museum-usaf-pd.jpg`
+- **Nguồn:** National Museum of the U.S. Air Force / `media.defense.gov` (`090803-F-1234O-002.JPG`, `1200×798`)
+- **Loại / Vai trò:** `T1-ARCHIVE` (**`B05`, `B13`, `B19`** — trưng bày **`ADSID`, `HELOSID`, `ADSID III Cutaway`, `ACOUSID III Cutaway`, `ADSID III` thật — đúng *“cây nhiệt đới”***)
+- **Giấy phép:** `🟢 CLEARED` (`PD-USGov` · U.S. Air Force) · **Kết luận:** `READY`
+
+### `VA-26` — `images/VA-26_adsid-closeup-usaf-pd.jpg`
+- **Nguồn:** National Museum of the U.S. Air Force / `media.defense.gov` (`050504-F-1234P-006.JPG`)
+- **Loại / Vai trò:** `T1-ARCHIVE` (`B05`/`B13` — cận cảnh đầu nhọn & khung râu ăng-ten `ADSID`)
+- **Giấy phép:** `🟢 CLEARED` (`PD-USGov` · U.S. Air Force) · **Kết luận:** `CONDITIONAL` (ảnh dọc độ phân giải thấp — chỉ dùng khung vừa trên nền tối `#0E1217`)
 
 ### `VA-14` — `images/VA-14_ho-chi-minh-trail-001.jpg`
 - **Nguồn:** Wikimedia Commons `File:HoChiMinhTrial001.jpg` (`1242×1003`, `717 KiB`)

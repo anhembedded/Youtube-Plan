@@ -8,14 +8,14 @@
 - **Hồ sơ Phong cách & Tham chiếu Kênh:** [`03_STYLE_GUIDE.md`](../../../../rules/03_STYLE_GUIDE.md) (*Obsidian `#0E1217` / `#0F1216`, Ivory `#F4F1EA`, Bronze `#D4A34E`, Coral `#D94B34`, **`Subject First — Container Last`** & **`0` side-blur***, [D-217](../../../../../../Decisions/D-217_amn13-dark-cinematic-baseline-and-anti-container-principles.md)) & [`Channel/Best-Practice-Visuals/README.md`](../../../../Channel/Best-Practice-Visuals/README.md).
 - **Tài liệu nguồn đồng bộ:**
   - Script & Voice (`QG-5`): [`05_SCRIPT.md`](05_SCRIPT.md) (`v1.8`, `2619` từ) & [`05b_VOICE_PRODUCTION.md`](05b_VOICE_PRODUCTION.md) (`v1.8`, **`239` clip `T01..T239`**, `17:20.24` VO thuần @ `145.4 WPM` mốc tạm *Chuck Miller* — **ĐÃ ĐO `ffprobe` take thật `Michael Tran` (150.8 WPM)**)
-  - Kho tư liệu (`QG-2b`): [`assets/MANIFEST.md`](assets/MANIFEST.md) (`7` clip `VF-01..VF-07` `PD-USGov` + `23` ảnh `VA-01..VA-22, VA-24` `PD / CC0 / CC BY / CC BY-SA`)
-  - Thiết kế âm thanh (`QG-6b`): [`06b_AUDIO_DESIGN.md`](06b_AUDIO_DESIGN.md) (`S01..S22`, **`20` cue `SIL-01..SIL-20`**, `~33.5 s` khoảng không lời có chủ đích)
+  - Kho tư liệu (`QG-2b`): [`assets/MANIFEST.md`](assets/MANIFEST.md) (**`10` clip `VF-01,03,04,05,09,10,11,12,13,14` `PD-USGov`**, `VA-25/26` thật `ADSID/ACOUSID` *“cây nhiệt đới”*; loại `VF-02/06/07`, `VA-13/15/24`)
+  - Thiết kế âm thanh (`QG-6b`): [`06b_AUDIO_DESIGN.md`](06b_AUDIO_DESIGN.md) (`v1.9`, **`39` cue `SIL-01..SIL-39` = `91.80 s`** + **`95.50 s` nhịp thở câu**, `BGM-27`/`BGM-28`, `SFX-54..63`)
 - **Ngôn ngữ kịch bản gốc (Baseline Language):** Tiếng Anh
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
-- **Ngày lập:** `2026-12-20`
-- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.8` · `UPSTREAM_VERSIONS: 05 v1.8, 05b v1.8` · `PLANNING_WINDOW: 18:12.74` (*ĐÃ ĐO `ffprobe` trên 239 clip thật*)
+- **Ngày lập:** `2026-12-20` (cập nhật đồng bộ `VP-047_en` `2026-12-21`)
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.9` · `UPSTREAM_VERSIONS: 05 v1.8, 05b v1.8, 06b v1.9` · `MEASURED_RUNTIME: 20:46.54` (`1246.54 s` — đã render preview `VP-047_en`)
 - **Cổng chất lượng:** `QG-6` (sau khi đạt chuyển `QG-7` 5 vai trước 🔴 **HG-2**)
-- **Trạng thái:** 🟡 Draft **`v1.8`** — Đã đồng bộ **`1:1`** với `05/05b v1.8` (`T01..T239`, `SIL-01..SIL-20`, `2` CTA ở `S02/B02` và `S22/B22`); chờ duyệt & gen take thật `Michael Tran` để khóa timecode `0.01 s`.
+- **Trạng thái:** 🟡 Draft **`v1.9`** — Đồng bộ **`1:1`** với `VP-047_en/timeline.json` (video-first ~`88%` phim tư liệu `VF-*` đã kiểm khung 5s `OVERLAPS: 0`, duy nhất `VA-25` làm hero artifact photo, `SIL-01..SIL-39` = `91.80 s`, `BGM-27/28`, `SFX-54..63`). Chờ Owner duyệt nhịp & âm thanh trước khi xuất `final` `1080p @ 30 fps`.
 
 ---
 
@@ -272,3 +272,28 @@
 - **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** Nền tối `#0F1216` sạch, motif radio mờ bên trái (`x < 640`), chừa sạch `x > 640` cho native YouTube End Screen · `[T4-EXPLANATORY]`
 - **Ánh sáng, Bảng màu & Cue Âm thanh:** BGM-11 hoặc reprise fade tự nhiên dưới End Screen — `0` SFX · `0` SFX · **Khoảng không lời:** `—` (0.0s) — Không có silence cue ngoài tail End Screen
 - **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.45 s` hoặc Hard Cut theo nhịp ý · Safe Zone phụ đề đáy sạch
+
+---
+
+## 3. Thực thi Hình ảnh Đồng bộ `VP-047_en` `v1.9` (`20:46.54`)
+
+> Mục này là **nguồn sự thật hiện hành** khớp `1:1` với `produce/VP-047_en/timeline.json` và bản preview đã render (`mcnamara-electronic-fence-1966-1973_preview.mkv`, `20:46.54`). Các mục `S01..S22` ở §2 giữ làm dấu vết lập kế hoạch `v1.8`.
+
+### 3.1 Cấu trúc Video-First & Hero Plates
+- **Phim tư liệu thật (`57/65` ≈ `88%` clip):** dùng `10` clip `PD-USGov` đã kiểm khung từng 5 giây (`OVERLAPS: 0`).
+  - **Khoảng lỗi đã loại bỏ hoàn toàn:** `VF-01 @ 14–23s & 34–53s` (talking head), `VF-03 @ 34–43s` (màn xanh camera slate `BEN CAT - LONG THANH`), `VF-09 @ 34–43s` (khung tối), `VF-10 @ 14–28s` (cảnh nhạy cảm), `VF-12 @ 62–90s` (bục phát biểu LBJ), `VF-13 @ 72–90s` (banner Airborne).
+- **Hero artifact photo duy nhất:** `PL_SPLIT_B13_SENSOR` (`BP-11`, dùng ảnh thật **`VA-25`** `ADSID/ACOUSID` *“cây nhiệt đới”* từ National Museum of the U.S. Air Force, `PD-USGov`). Đã loại hẳn `VA-13` (CIA Elephant Counter).
+- **Tấm nền bắt buộc theo `Best-Practice-Visuals`:** `PL_B02_OPENING_TITLE` (`BP-09`), `PL_MAP_OVERVIEW` & `PL_MAP_CORRIDOR` (`BP-10`, dữ liệu thật `Natural Earth ne_50m`, đủ nhãn `HOANG SA` / `TRUONG SA` / `BIEN DONG / EAST SEA` theo `D-147`), biểu đồ `B16` không viền đè trực tiếp trên video, `OV_S21` (`Selected Sources`), `OV_S22` (`BP-12` Native End Screen).
+
+### 3.2 Khoảng nghỉ & Nhịp âm thanh đồng bộ
+- Toàn bộ **`39` khoảng nghỉ đạo diễn `SIL-01..SIL-39` (`95.80 s`)** + **`95.50 s` nhịp thở câu** + nhạc nền **`BGM-27`/`BGM-28`** + **`SFX-54..63`** được liệt kê chi tiết tại [`06b_AUDIO_DESIGN.md §3`](06b_AUDIO_DESIGN.md).
+- **Lưu ý trước bản `final`:** Phụ đề nhúng trong preview hiện là `50` anchor cue; trước khi render `final 1080p @ 30 fps` sẽ sinh lại SRT đầy đủ `239` cue từ `assets/voice/durations.json`.
+
+### 3.3 Bản đồ Chương & Màn hình Chuyển chương Dark Cinematic (`CH01..CH06`)
+- **Mở đầu / Hook (`S01..S02` đến `T22`):** Nghịch lý radio vs. dự án 1 tỷ USD → giới thiệu người kể Việt Nam (`T20`) → Early Soft CTA (`T21–T22`).
+- **`CH01` — `PART I · 1966: The Billion-Dollar Bet`** (`PL_CH01.jpg`, **`3.0 s` ngay sau `T22` CTA**, `SFX-63` `-20 dB`): Washington, Rolling Thunder & JASON (`B02` `T23–T24`, `B03`, `B04`).
+- **`CH02` — `PART II · 1966–1968: Listening to the Forest`** (`PL_CH02.jpg`, **`3.0 s` sau `B04`**, `SFX-63` `-20 dB`): `Igloo White`, ví dụ phòng ngủ, `IBM 360/65`, pinball & đề xuất bị hủy (`B05..B08`).
+- **`CH03` — `PART III · 1967–1969: The Wall Fades`** (`PL_CH03.jpg`, **`3.5 s` sau `B08`**, accent Coral, `SFX-62` `-18 dB`): đổi tông sang `NO-HUMOR ZONE`, Khe Sanh & `Commando Hunt` (`B09`).
+- **`CH04` — `PART IV · TRƯỜNG SƠN: Beneath the Trees`** (`PL_CH04.jpg`, **`3.5 s` sau `B09`**, `SFX-59` `-20 dB`): `Trường Sơn`, đường dây vận tải, Nguyễn Bá Tòng & mở hộp *“cây nhiệt đới”* (`B10..B13`).
+- **`CH05` — `PART V · THE COUNTER-STORY: A Radio and a Scoreboard`** (`PL_CH05.jpg`, **`3.0 s` sau `B13`**, `SFX-54` `-16 dB`): giai thoại radio, *gậy ông đập lưng ông*, bảng điểm `6k/10k/20k` & hai phía màn hình (`B14..B17`).
+- **`CH06` — `PART VI · 1972–1973: When the Machines Fell Silent`** (`PL_CH06.jpg`, **`3.5 s` sau `B17`**, `SFX-62` `-18 dB`): Hiệp định Paris, Nguyễn Bá Tòng & dư âm kết → `S21` (`Selected Sources`) → `S22` (`Closing CTA / End Screen`).

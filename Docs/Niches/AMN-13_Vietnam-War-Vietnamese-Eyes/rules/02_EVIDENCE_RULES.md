@@ -115,6 +115,14 @@ Tuyệt đối cấm AI tạo sinh giả làm ảnh tư liệu lịch sử hoặ
 1. **`🟢 CLEARED` & `🟢 CLEARED WITH CONDITIONS`:** Tư liệu `Public Domain` / `CC0` xác thực từ kho lưu trữ quốc gia (NARA, NHHC, Library of Congress, Wikimedia Commons), `CC BY` kèm điều kiện ghi công, hoặc đồ họa `T4/T5` do kênh tự dựng.
 2. **`🔴 UNVERIFIED` / `🔴 PERMISSION REQUIRED` / `🔴 BLOCKED`:** Ảnh báo chí thương mại (AP, UPI, Magnum...), tư liệu gia đình/bảo tàng có giới hạn quyền hoặc hồ sơ ghi `Use Restriction: Undetermined`. Tách quyền đọc nghiên cứu khỏi quyền dựng phim: gắn cờ đỏ và trình phương án thay thế (`T4/T5` / ảnh mở) hoặc xin Owner quyết định trước `HG-1`.
 
+### 4.3. Kiểm chứng diện mạo hiện vật thật (*Artifact Visual-Identity Gate*, bài học `McNamara 2026-12-21`)
+- **Cấm gắn nhãn hiện vật chỉ theo từ khóa tên tệp:** Khi kịch bản nêu tên hiện vật, vũ khí, khí tài hoặc biệt danh lịch sử cụ thể (ví dụ *“cây nhiệt đới” / `ADSID`/`ACOUSID`*, không được nhầm sang hộp đếm *CIA Elephant Counter* `VA-13`), người tuyển chọn ở Tầng 2/6 và reviewer ở Tầng 6/7 phải **nhìn trực tiếp hình dáng vật lý trong ảnh** và đối chiếu ít nhất `1` chú thích bảo tàng/hồ sơ sơ cấp.
+- **Không dùng thẩm mỹ để che lỗi nhận dạng:** Dù ảnh đã được tách nền/làm đẹp, nếu sai diện mạo hiện vật thì vẫn **`BLOCKED`** ngay tại `QG-6` / `D-119`.
+
+### 4.4. Tuyển chọn & Công khai Âm thanh Lưu trữ Gốc (*Archival Audio Selection Gate*, `McNamara 2026-12-21`)
+- **Tự nghe kiểm lời thoại trước khi chọn hoặc hỏi Owner:** Trước khi đưa âm thanh gốc từ phim `VF-*` vào video (hoặc báo loại bỏ), trợ lý/biên tập viên phải **nghe hoặc chép lời trực tiếp từng ứng viên** (`ffprobe` + audio check) để xác nhận (1) khớp trực tiếp chủ đề beat, (2) giọng khách quan, **không chứa khẩu hiệu tuyên truyền Chiến tranh Lạnh** (vd: loại `VF-04 @ 28s` *"stop the communist enemy"*).
+- **Cách ly sạch khi chèn tư liệu thật:** Khi đã chọn đoạn tư liệu gốc (vd `VF-01` Khe Sanh `65.5–75.0 s` ở đầu `B09`), phải chèn làm cửa sổ độc lập: **tắt VO người dẫn, tắt BGM, không chồng SFX giả**, và gắn nhãn **`ARCHIVAL AUDIO · <SOURCE>`** suốt đoạn.
+
 ---
 
 ## 5. Công khai chứng cứ cho khán giả (CH-9)
