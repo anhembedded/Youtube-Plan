@@ -27,6 +27,8 @@
 > **Voice & Sonic Identity (`McNamara Electronic Fence — Long 16:9`):**
 > Speak like a sharp, curious, slightly amused historian walking a friend through an absurd Cold War duel between billion-dollar electronics and jungle ingenuity. Let dry wit land cleanly on codename soup (`B05`), the drugstore pinball quote and dog-droppings sensor (`B08`), the airmail rock quarry (`B15`), and the inflated scoreboard (`B16`). Whenever the story enters `[STRICT NO-HUMOR ZONE]` (`B06` mines, `B09` Khe Sanh, `B11` early 1968 convoy strikes, `B19` March 1971 Route 9), drop all irony after a quiet breath and speak with calm, dignified restraint.
 
+- **Thiết kế nhạc & hiệu ứng âm thanh đi kèm:** Xem chi tiết `4` lớp âm thanh, bảng phối `BGM/SFX` theo từng `SEQ-01..07` và `4` prompt SFX đặc thù cần tạo mới (`SFX-53..56`: rừng đêm Trường Sơn, đài bán dẫn dò sóng, ù máy tính `IBM 360`, máy phát điện nhỏ) tại [`06b_AUDIO_DESIGN.md`](06b_AUDIO_DESIGN.md).
+
 ---
 
 ## 2. Từ điển Phiên âm & Xử lý Phát âm (`[RULE-05-PRONUNCIATION]`)
