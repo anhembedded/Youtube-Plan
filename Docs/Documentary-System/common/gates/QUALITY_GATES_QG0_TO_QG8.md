@@ -106,21 +106,38 @@ Nhằm bảo vệ thời gian của Owner và bảo đảm chất lượng tác 
 
 ---
 
-## 3. Quy tắc Đánh giá Xuyên tầng — *Experience First & Two-Track Review* (`Owner directive 2026-12-20`)
+## 2b. Hệ thống Chất lượng Xuyên tầng — *Experience First, `7` Trục `A–G` & `4` Cấp Phạm vi* (`Owner directive 2026-12-20`)
 
 > ***"Technical compliance is necessary, but audience experience determines creative quality."***
 
-Mọi cổng kiểm duyệt (`QG-1..QG-8`) bắt buộc giữ **hai trục đánh giá độc lập** (một tài liệu đạt **Technical Review** vẫn có thể **`FAIL` Audience Experience Review**, và **không** được dồn toàn bộ kiểm tra nghệ thuật xuống Tầng 8):
-- **Trục A — Production & Technical Review:** tính toàn vẹn dữ liệu, schema, asset, đồng bộ script/storyboard/audio/timeline, quyền sử dụng tư liệu, điều kiện thực thi kỹ thuật.
-- **Trục B — Audience Experience & Artistic Review:** đứng vai người xem chưa biết gì về đề tài (chi tiết `16` câu hỏi tại `.agents/skills/review-preproduction/references/review-rubric-and-modes.md`); không dùng số lượng scene/asset/SFX/BGM/pause để tự cho điểm cao, và tách bạch rõ *đánh giá thiết kế* với *nghiệm thu trên video/audio thực tế*.
+Mọi cổng kiểm duyệt (`QG-1..QG-8`) đánh giá độc lập qua **`7` trục `A–G`** (**không** dùng điểm kỹ thuật cao để bù cho lỗ hổng trải nghiệm hay trung thực; không dồn toàn bộ kiểm tra nghệ thuật xuống Tầng 8):
+- **`A.` Technical Quality** (schema, asset, sync script/storyboard/audio/timeline, quyền & kỹ thuật).
+- **`B.` Editorial Integrity** (phân biệt `fact / interpretation / hypothesis / analogy / reconstruction / archival evidence`, đúng ngữ cảnh, license & disclosure).
+- **`C.` Audience Comprehension** (*Knowledge Gap Audit*, tải nhận thức `Cognitive Load`, phụ đề cho accessibility — **không** xóa phụ đề máy móc theo *redundancy*).
+- **`D.` Entertainment & Experience** (tò mò, cảm xúc, khoảng lặng có chủ đích vs. *dead air*, giá trị ngoài thông tin).
+- **`E.` Creative Originality** (dùng linh hoạt [`GUIDE_CREATIVE_STORYTELLING_TOOLKIT.md`](../guides/GUIDE_CREATIVE_STORYTELLING_TOOLKIT.md), tránh lặp khuôn/template).
+- **`F.` Narrator & Channel Identity** (persona riêng của từng kênh, *không* sao chép `AMN-13` sang `AMN-8`, `AMN-14`, `AMN-15` hay ngách tương lai).
+- **`G.` Integrated Audiovisual Quality** (nhìn & nghe thật, `4` lớp âm, `J-cut/L-cut`, chữ đọc tốt trên điện thoại).
+
 - **Phân bổ trách nhiệm nghệ thuật sớm theo từng tầng:**
-  - **Tầng 1 (`QG-1`):** trải nghiệm & lời hứa với khán giả.
-  - **Tầng 3 (`QG-3`):** ý đồ đạo diễn, hành trình cảm xúc & cơ hội `Silent Storytelling`.
-  - **Tầng 4 (`QG-4`):** nhịp kể, khám phá, cao trào & bản đồ khoảng lặng không lời (*Conversational / Comedy / Discovery / Anticipation / Emotional / Reflection Pause; Visual-only / Sound-led Sequence*).
+  - **Tầng 1 (`QG-1`):** trải nghiệm, *Search vs. Browse*, lời hứa với khán giả & *Knowledge Gap Audit*.
+  - **Tầng 3 (`QG-3`):** ý đồ đạo diễn, hành trình cảm xúc, *audio design sơ bộ* & cơ hội `Silent Storytelling`.
+  - **Tầng 4 (`QG-4`):** nhịp chương (`Chapter-Level Engagement & Closure`), khám phá, cao trào & bản đồ khoảng lặng không lời.
   - **Tầng 5 (`QG-5`):** văn nói, cá tính narrator, hài tự nhiên, biểu cảm (`Performance-First`), giả định kiến thức & cầu nối văn hóa.
-  - **Tầng 6 (`QG-6`):** chống slideshow, diễn tiến hình ảnh, `silence map`, *emotional sound design*, *music direction* & **cơ hội CTA kép** (*Early Soft CTA* sau hook/giá trị ban đầu + *Closing CTA* sau payoff — **là cơ hội, không phải quota bắt buộc**, không ngắt mạch cảm xúc hay câu hỏi chưa giải, kiểm chứng hiệu quả bằng số liệu retention/conversion thật).
-  - **Tầng 7 (`QG-7`):** phản biện độc lập 5 vai dưới góc nhìn khán giả (không chỉ kiểm kỹ thuật).
-  - **Tầng 8 (`QG-8`):** nghiệm thu trải nghiệm trên thành phẩm video & audio thực tế.
+  - **Tầng 6 (`QG-6`):** chống slideshow, diễn tiến hình ảnh, `silence map`, *emotional sound design*, *music direction* & **cơ hội CTA** (sau hook nếu tự nhiên, giữa hoặc cuối — không phải quota, không ngắt cảm xúc/câu hỏi treo).
+  - **Tầng 7 (`QG-7`):** phản biện độc lập 5 vai dưới góc nhìn khán giả (chủ động phản biện cả brief lẫn giải pháp sáng tạo).
+  - **Tầng 8 (`QG-8`):** nghiệm thu trải nghiệm trên video & audio thực tế (tách rõ *Verified / Provisional / Pending Validation / Failed*).
+
+### 2b.1. Phân tách `4` Cấp Phạm vi Rule (*không trùng lặp, không đồng hóa ngách*)
+- **Global Principles (Toàn Project / `VidKit`):** `QUALITY_GATES_QG0_TO_QG8.md`, [`GUIDE_CREATIVE_STORYTELLING_TOOLKIT.md`](../guides/GUIDE_CREATIVE_STORYTELLING_TOOLKIT.md), `WORKFLOW_04`, `WORKFLOW_05`, `WORKFLOW_06`, `review-rubric-and-modes.md` (`16` câu hỏi trải nghiệm + `9` câu hỏi chương + `6` câu hỏi Toolkit + `15` review pass).
+- **Niche-Specific Creative Direction:** `Docs/Niches/<niche>/rules/` (`01_EDITORIAL_RULES.md`, `02_EVIDENCE_RULES.md`, `03_STYLE_GUIDE.md` — giữ bản sắc riêng từng ngách).
+- **Channel Identity:** persona, văn hóa, ngôn ngữ và lời hứa riêng của từng kênh (ví dụ `AMN-13`: *Vietnamese Perspective × Natural Amused Storyteller*, `Michael Tran` chính / `Viet Doan` dự phòng).
+- **Episode-Specific Direction:** giải pháp sáng tạo, dữ kiện, giọng đọc, `silence cues`, âm nhạc và asset riêng của từng video (`Docs/Niches/<niche>/Videos/<slug>/`).
+
+### 2b.2. Vòng lặp Học sau Xuất bản (*Post-Publish Learning Loop*)
+- Đọc kết hợp: `CTR`, `retention`, `AVD`, `watch time`, `traffic sources`, `new vs. returning viewers`, `subscriber conversion`, bình luận, đoạn xem lại/bỏ qua và độ khớp `title/thumbnail ↔ nội dung`.
+- **Không** tối ưu đơn lẻ một chỉ số; **không** mặc định *retention spike* là thành công (kiểm xem người xem có tua lại vì **chưa hiểu** không).
+- Khi A/B test, kiểm soát biến và tránh kết luận vội từ mẫu nhỏ; chỉ nâng bài học lên cấp **Global** khi đã chứng minh phù hợp nhiều ngách/kênh.
 
 ---
 

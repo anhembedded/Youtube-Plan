@@ -5,7 +5,7 @@
 - **Định dạng:** Bản dài `16:9` · `Profile B` · `Track EN`
 - **Ngày lập:** `2026-12-20`
 - **Tốc độ tham chiếu (`Chuck Miller · eleven_v4`, đo thật ở `EP-06`):** `~145–148 WPM` (`basis=effective`)
-- **Trạng thái:** `🟡 Draft (Fast-Track Reverse-Fill)` — bóc tách trực tiếp từ `long/en/05_SCRIPT.md`
+- **Trạng thái:** `🟡 Draft (Fast-Track Reverse-Fill v1.0)` — *lưu ý đồng bộ: một số chi tiết tóm tắt cũ (`phân chó`, `xé áo lót`, `mồi phòng không`, `đường kín Tây Trường Sơn`) đã được tiết chế/sửa trong bản chuẩn **`en/05_SCRIPT.md` & `en/05b_VOICE_PRODUCTION.md` `v1.6.2` (`T01..T273`, đủ `2` CTA: `T21` Early Soft CTA + `T273` Closing CTA)** và **`en/06_VISUAL_STORYBOARD.md` `v1.2`** (`SIL-01..SIL-35`).*
 
 ---
 

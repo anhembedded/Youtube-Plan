@@ -5,7 +5,7 @@
 - **Ngôn ngữ:** Tiếng Anh (`Track EN` · `International-EN`)
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** `2026-12-20`
-- **Trạng thái:** 🟡 Draft v1.6.1 — Eleven v4 Performance & Cultural Clarity Pass + `T273` Closing CTA; **`3543` từ tách bằng khoảng trắng / `273` clip `T01..T273`**; `~24:22.0` VO thuần @145.4 WPM (mốc Chuck Miller, chưa đo Michael Tran). QG-5/HG OPEN.
+- **Trạng thái:** 🟡 Draft v1.6.2 — Eleven v4 Performance & Cultural Clarity Pass + `2` CTA (`T21` Early Soft CTA + `T273` Closing CTA); **`3562` từ tách bằng khoảng trắng / `273` clip `T01..T273`**; `~24:29.8` VO thuần @145.4 WPM (mốc Chuck Miller, chưa đo Michael Tran). QG-5/HG OPEN.
 - **Lời dẫn gốc:** [05_SCRIPT.md](05_SCRIPT.md) (`v1.6` — đã đồng bộ `1:1` từ `05b v1.6` ngày `2026-12-20`; `06/06b/timeline` vẫn chờ đồng bộ, chưa khóa).
 
 ---
@@ -142,7 +142,7 @@
 | `T18` | `B02` | Narrator | But hold on — a report that a truck was hit and proof that it was hit aren't quite the same thing. | `T18_narrator_b02_07.mp3` |
 | `T19` | `B02` | Narrator | How did those two things get confused? | `T19_narrator_b02_08.mp3` |
 | `T20` | `B02` | Narrator | And there's a second story I don't want us to miss: the men whose job was to keep those roads alive. | `T20_narrator_b02_09.mp3` |
-| `T21` | `B02` | Narrator | I'm telling this story from a Vietnamese perspective, and I want us to step into both worlds — the people reading screens in Thailand, and the people working beneath the trees along the Ho Chi Minh Trail. | `T21_narrator_b02_10.mp3` |
+| `T21` | `B02` | Narrator | I'm telling this story from a Vietnamese perspective, and I want us to step into both worlds — the people reading screens in Thailand, and the people working beneath the trees along the Ho Chi Minh Trail. If you enjoy history told from both sides, subscribe to Where They Stood — you'll be right at home here. | `T21_narrator_b02_10.mp3` |
 | `T22` | `B02` | Narrator | Oddly enough, our way into that story starts with a Harvard law professor. | `T22_narrator_b02_11.mp3` |
 | `T23` | `B03` | Narrator | By early nineteen sixty-six, Operation Rolling Thunder — the bombing campaign against North Vietnam — had been running for almost a year. | `T23_narrator_b03_01.mp3` |
 | `T24` | `B03` | Narrator | Thousands of aircraft missions. | `T24_narrator_b03_02.mp3` |
@@ -512,7 +512,7 @@ The Air Force's reported tally of trucks destroyed or damaged rose dramatically 
 
 **`T21`** -> `T21_narrator_b02_10.mp3`
 ```text
-[warm, conversational] I'm telling this story from a Vietnamese perspective, and I want us to step into both worlds — the people reading screens in Thailand, and the people working beneath the trees along the Ho Chi Minh Trail.
+[warm, conversational] I'm telling this story from a Vietnamese perspective, and I want us to step into both worlds — the people reading screens in Thailand, and the people working beneath the trees along the Ho Chi Minh Trail. If you enjoy history told from both sides, subscribe to Where They Stood — you'll be right at home here.
 ```
 
 **`T22`** -> `T22_narrator_b02_11.mp3`

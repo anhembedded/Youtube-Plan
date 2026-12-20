@@ -86,6 +86,32 @@ Every review MUST separate **Track A — Production & Technical Review** (data i
 15. Do any CTAs (**Early Soft CTA** / **Closing CTA**: timing, wording, delivery, visuals, music continuity) feel natural, reinforce channel identity, and avoid interrupting curiosity or emotion?
 16. After watching, do I have a reason to come back to this channel?
 
+**Chapter-Level Audit (`9` questions — evaluate each `SEQ-n` independently, then review full-video continuity; never PASS because fields look filled):**
+- Why does the viewer want to enter this chapter?
+- What experience does this chapter promise?
+- Is there something fresh to sustain curiosity (*Chapter Hook / Micro Hook*)?
+- Does the viewer earn a payoff worthy of their watch time?
+- Does the chapter contain at least one memorable moment?
+- Does the chapter truly **close** (*Chapter Closure*), or simply stop talking?
+- What motivates moving into the next chapter (*motivated bridge*, not mechanical transition)?
+- Do neighboring chapters repeat the same formula, emotion, or presentation style?
+- Does the whole video fulfill the **Master Hook**'s promise?
+
+**Creative Storytelling Toolkit Audit (`6` questions — reference [`GUIDE_CREATIVE_STORYTELLING_TOOLKIT.md`](../../../../Docs/Documentary-System/common/guides/GUIDE_CREATIVE_STORYTELLING_TOOLKIT.md); reviewers MAY propose fresh approaches outside the toolkit):**
+- Which storytelling/directing devices are actually used (beyond `Hook → Information → Payoff`)?
+- Do they genuinely work for the viewer, or only exist on paper?
+- What creative opportunities are being missed?
+- Is any device overused or turning into a formula?
+- Did the writer pick an easy-to-produce option instead of the strongest artistic choice?
+- Does the video deliver varied experiences, or rely solely on questions and hooks to hold attention?
+
+**15 Review Passes (may be merged to avoid duplication while preserving every goal):**
+`1. Cold Audience` · `2. First-time Viewer` · `3. Knowledge Gap & Assumption` · `4. Narrative Progression` · `5. Persona & Spoken Language` · `6. Humor & Cultural Relevance` · `7. Creative Challenge` (challenge the brief & choices, not just compliance!) · `8. Subtraction Review` (cut/simplify/reorder is a valid fix) · `9. Anti-Template` · `10. Visual-only` · `11. Audio-only` · `12. Integrated Playback` · `13. Accessibility` (mobile text, contrast, captions preserved!) · `14. Authenticity & Evidence` · `15. Packaging-to-Content`.
+
+**Structured Finding Format (`7` fields) & `4` Verification States:**
+- Every material finding logs: *(1) Location / timestamp · (2) Observed issue · (3) Impacted viewer lens · (4) Likely cause · (5) Severity · (6) Proposed fix (cut/simplify/reorder or revise) · (7) Post-fix evidence*.
+- Tag every gate/criterion status honestly as **`Verified`** · **`Provisional`** · **`Pending Validation`** · **`Failed`**. Never mark unrendered/unlistened work `Verified` or `PASS`; label AI-only critiques clearly as *simulated audience judgement, not live viewer testing*.
+
 Scores are **qualitative editorial judgements (`L3` in `data-quality.md`)**, never audience predictions or statistical measurements. Always label them as qualitative. Distinguish **design review scores** from **actual rendered/listened preview acceptance**; mark **`Not assessable (❔)`** rather than guessing.
 
 | # | Dimension | What it evaluates |

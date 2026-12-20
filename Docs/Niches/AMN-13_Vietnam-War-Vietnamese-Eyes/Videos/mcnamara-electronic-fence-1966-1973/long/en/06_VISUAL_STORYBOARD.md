@@ -39,7 +39,7 @@
   ```text
   [warmly] For more history through Vietnamese eyes, subscribe to Where They Stood. See you next time.
   ```
-  Khoảng 6–7s, nằm trong 15s S30, không kéo end screen. Chờ cập nhật 05/05b, AA-22/23, audition và Owner duyệt trước gen. Nếu không duyệt T273, S30 giữ 15s có chữ CTA ngắn và native Subscribe, không tạo VO giả. S05 chỉ định vị kênh qua T21 (không xin subscribe giữa hook); không chant CTA, không nhắc “follow” kiểu mạng xã hội trong video YouTube.
+  Khoảng 6–7s, nằm trong 15s S30, không kéo end screen. **Tổng cộng `2` CTA theo yêu cầu Owner:** **(1) Early Soft CTA** gắn tự nhiên ngay cuối `T21` tại `S05` (*"If you enjoy history told from both sides, subscribe to Where They Stood — you'll be right at home here."*, không cắt mạch câu chuyện, chỉ hiện chữ `SUBSCRIBE` nhỏ tinh tế góc dưới rồi quay thẳng về `T22`); **(2) Closing CTA** tại `T273` (`S30`, giữ nguyên T01–T272, chỉ hiện native End Screen sạch). Chờ audition & Owner duyệt chi phí gen batch TTS trước khi chạy.
 - **Chất lượng trải nghiệm:** bản nháp phải nghe được nhạc chuyển động thật, đoạn nghỉ có cảm giác chứ không chỉ “-dB”, tiếng gốc không bị narration/bgm đè. Kiểm xem 1x không nhìn timecode: có đoạn khán giả tự khám phá, tự cười, tự suy ngẫm? Nếu không, QG-6 chưa đạt.
 
 ## 2. Phân cảnh Chi tiết từng Shot (`9` trường parser · `S01..S30` · `0:00 – 26:33` dự kiến)
