@@ -101,7 +101,7 @@ Bản đồ khi dùng tuân thủ `CH-12` và quy chuẩn đọc hình khi tắt
 ---
 
 ## 5. Bảng Kiểm Tự động cho Kịch bản (`WORKFLOW_05 V3` — Pass/Fail Checklist)
-Mỗi bản kịch bản tại Tầng 5 (`05_SCRIPT.md`) bắt buộc vượt qua 8 câu kiểm tra nhị phân (bổ sung `SRC-588`: đối chiếu tên riêng/ảnh thực tế trước TTS & bàn đọc `1x`):
+Mỗi bản kịch bản tại Tầng 5 (`05_SCRIPT.md`) bắt buộc vượt qua 9 câu kiểm tra nhị phân (bổ sung `SRC-588`: đối chiếu tên riêng/ảnh thực tế trước TTS & bàn đọc `1x`):
 
 - [ ] 1. Mở đầu sớm thực hiện lời hứa Title/Thumbnail, tạo tò mò từ bằng chứng và đủ rõ với khán giả mới?
 - [ ] 2. Mỗi chặng giữ được bản sắc và chức năng hình ảnh riêng (`hero / archival / provenance / gallery / context`), không lặp công thức cứng, không đọc máy móc shortlist hay biến thành bảng thông số/số bom/cỡ đạn?
@@ -111,3 +111,23 @@ Mỗi bản kịch bản tại Tầng 5 (`05_SCRIPT.md`) bắt buộc vượt qu
 - [ ] 6. Khoảng lặng phục vụ ý đồ đã duyệt và có ghi chú `video-retime` riêng khi cần?
 - [ ] 7. Phần kết đáp lại câu hỏi của phim, thể hiện hệ quả có căn cứ và tôn trọng phẩm giá con người?
 - [ ] 8. Kịch bản có đạt kiểm định khán giả mục tiêu (`[ED-PRIN-06]`: 5 cầu nối cho `International-EN`; hoặc tự nhiên, không giải thích thừa bối cảnh phổ thông cho `Domestic-VN` tại `Channel-vi/`) không?
+- [ ] 9. Đã rà soát **`Audience Knowledge Gap`** (§6 bên dưới) trên toàn bài theo triết lý *"Never assume knowledge. Never underestimate intelligence."* — giải thích ngắn bằng tình huống đời thường thay cho định nghĩa Wikipedia và tách rõ *kiến thức nền khán giả* với *dữ kiện lịch sử chưa xác nhận* chưa?
+
+---
+
+## 6. Triết lý "Never Assume Knowledge" & Tiêu chí `Audience Knowledge Gap` (`QG-5`, Owner directive `2026-12-20`)
+
+> ***"Never assume knowledge. Never underestimate intelligence."***
+> *(Đừng giả định khán giả đã có kiến thức, nhưng cũng đừng đánh giá thấp trí thông minh của họ. Không đơn giản hóa hời hợt — mà làm những chủ đề phức tạp trở nên dễ tiếp cận và thú vị.)*
+
+### 6.1. Phân biệt `2` loại giả định
+- **Giả định khán giả đã biết kiến thức nền:** Bổ sung `1–2` câu bối cảnh ngắn hoặc **so sánh đời thường có duyên** thay cho đoạn định nghĩa dài kiểu Wikipedia (*ví dụ: máy tính IBM 1960s "You walked into their room", cảm biến phát hiện tiếng động ngoài phòng ngủ, bảng điểm đẹp như "beautiful spreadsheet"*). Ưu tiên giới thiệu **chức năng trước, tên riêng/mật danh sau**.
+- **Giả định về sự kiện lịch sử chưa được xác nhận:** Dẫn lời có điều kiện, giữ rõ ranh giới giữa *ghi nhận*, *suy luận* và *sự kiện đã xác minh* (ví dụ: một câu chuyện đánh lừa cảm biến không tự chứng minh toàn bộ hệ thống thất bại chỉ vì một chiếc radio).
+
+### 6.2. Sáu câu hỏi rà soát bắt buộc trước khi duyệt mỗi đoạn (`QG-5`)
+1. Khán giả lần đầu nghe chủ đề này có hiểu không?
+2. Có thuật ngữ, mật danh hay thiết bị nào xuất hiện mà chưa được giới thiệu bằng chức năng?
+3. Khán giả có hiểu **tại sao** sự kiện, địa điểm hay con số này quan trọng không?
+4. Khán giả có đủ thông tin để hiểu **câu đùa** không?
+5. Có thể dùng hình ảnh hoặc **tình huống đời thường** thay cho định nghĩa kỹ thuật không?
+6. Có kết luận nào đang được trình bày chắc chắn hơn mức bằng chứng cho phép không?
