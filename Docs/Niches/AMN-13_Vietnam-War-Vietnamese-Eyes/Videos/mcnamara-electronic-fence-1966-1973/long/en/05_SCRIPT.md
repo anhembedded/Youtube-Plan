@@ -9,7 +9,7 @@
 - **Vai trò ngôn ngữ:** Ngôn ngữ nguồn (`Source Language`, `Baseline EN`) <!-- ENUM: "Ngôn ngữ nguồn (Source Language)", "Ngôn ngữ chuyển thể theo D-127" -->
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** `2026-12-20` <!-- FORMAT: YYYY-MM-DD -->
-- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.6` · **Chế độ:** `Fast-Track Reverse-Fill Pilot` (ngoại lệ `[PREC-02]` từ transcript `.m4a` `ElevenLabs Scribe v2` `24:42`; **chưa kiểm chứng độc lập nguồn sơ cấp** — xem [`02_SOURCE_DOSSIER.md`](../../02_SOURCE_DOSSIER.md)) · `LAST_VALIDATED: 2026-12-20`
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.6.1` · **Chế độ:** `Fast-Track Reverse-Fill Pilot` (ngoại lệ `[PREC-02]` từ transcript `.m4a` `ElevenLabs Scribe v2` `24:42`; **chưa kiểm chứng độc lập nguồn sơ cấp** — xem [`02_SOURCE_DOSSIER.md`](../../02_SOURCE_DOSSIER.md)) · `LAST_VALIDATED: 2026-12-20`
 - **Cổng chất lượng:** `QG-5` *(Fast-Track Draft — chờ Owner duyệt đọc trước khi tạo TTS & Tầng 6)*
 - **Trạng thái:** 🟡 Draft <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-5)" -->
 
@@ -19,7 +19,7 @@
 
 - **Cách viết:** Giữ trọn **mạch kịch tính, các phát hiện kỹ thuật và mọi tình tiết đinh** từ bản mẫu `24:42` tiếng Việt, nhưng **viết lại hoàn toàn bằng tiếng Anh nói tự nhiên** theo đúng tinh thần `EP-06`: câu ngắn–dài xen kẽ, *contractions*, *understatement*, *dry wit* đúng lúc (*"paperwork", "dog-droppings sensor", "pinball machine", "quarry by airmail"*), không nhồi câu hỏi tu từ thừa, không xưng hô một chiều (*"ta / bọn Mỹ"*).
 - **Ghi chú chứng cứ (`[PREC-02]`):** Bản Fast-Track này không chèn giả mã `[F-nn]` sơ cấp khi chưa đối chiếu trực tiếp tài liệu gốc; các phát biểu số liệu và góc nhìn lịch sử được quy gán đúng chủ thể ngay trong câu dẫn (*"U.S. Air Force reports..."*, *"CIA and DIA analysts..."*, *"Vietnamese military accounts..."*).
-- **Tốc độ tham chiếu:** `~145.4 WPM` (mốc `Chuck Miller · eleven_v4` ở `EP-06` để ước tính tạm; **chưa đo tốc độ thực của giọng chính `Michael Tran`**). Bản `v1.6` (*Eleven v4 Performance & Cultural Clarity Pass*) đo đúng **`3528` từ cách trắng** / **`272` câu (`T01..T272`)** → ước lượng **`~24:15.8` thoại thuần** (runtime thực cộng khoảng nghỉ `D-212`, chưa đo take TTS; **chưa kiểm voice performance trên take thật**).
+- **Tốc độ tham chiếu:** `~145.4 WPM` (mốc `Chuck Miller · eleven_v4` ở `EP-06` để ước tính tạm; **chưa đo tốc độ thực của giọng chính `Michael Tran`**). Bản `v1.6.1` (*Eleven v4 Performance & Cultural Clarity Pass* + `T273` Closing CTA) đo đúng **`3543` từ cách trắng** / **`273` câu (`T01..T273`)** → ước lượng **`~24:22.0` thoại thuần** (runtime thực cộng khoảng nghỉ `SIL-01..SIL-35`, chưa đo take TTS).
 ightarrow$ ước lượng **`~20:59.0` thoại thuần** (runtime thực cộng khoảng nghỉ `D-212`, chưa đo take TTS; **không** kéo ép tới `24:46` cũ).
 - **Đã lọc bỏ khỏi bản gốc:** lời kêu gọi kênh cũ *Tư Liệu Thép*, đoạn dẫn chéo video Khe Sanh / Đường 9 của kênh cũ, tên riêng chưa chắc chính tả (`Cấn Hoàng Dụ` → *"Vietnamese engineering officers"*), và chi tiết nhạy cảm chưa đối chiếu nguồn (*"đánh bom trúng chính căn cứ Mỹ/VNCH"*).
 
@@ -174,3 +174,9 @@ ightarrow$ ước lượng **`~20:59.0` thoại thuần** (runtime thực cộng
 - **Tín hiệu âm thanh (Audio Cue):** **`BGM-11`** (*reflective end*) + `SFX-25` (*museum room tone*) + `SFX-51` (*shutter* nhẹ) + `SFX-05` (*card close*); giữ nhạc giải quyết tự nhiên qua `Selected Sources` → `End Screen`.
 - **Lời dẫn (Narration):**
   > Today, Vietnamese museums preserve examples of those strange tropical trees. Look at one for long enough, and I think you'll start to see something more than an old piece of technology. Remember the noise outside your bedroom? You heard something; knowing what it meant was the difficult part. So next time a very confident app or a beautifully formatted chart gives you an answer, what would you want to check first? And here we are, still asking a question that began with a little radio in Trường Sơn.
+
+#### Beat `B22` — Closing CTA (`Native End Screen S30`)
+- **Tín hiệu hình ảnh (Visual Cue):** `[END-SCREEN]` Nền tối `#0F1216`, lề trái hiện `WHERE THEY STOOD`, vùng phải `x > 640` trống sạch cho thẻ YouTube.
+- **Tín hiệu âm thanh (Audio Cue):** **`BGM-11`** (*reflective end*) dịu dần về `-inf`, không chèn SFX.
+- **Lời dẫn (Narration):**
+  > For more history through Vietnamese eyes, subscribe to Where They Stood. See you next time.

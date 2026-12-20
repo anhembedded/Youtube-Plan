@@ -5,7 +5,7 @@
 - **Ngôn ngữ:** Tiếng Anh (`Track EN` · `International-EN`)
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** `2026-12-20`
-- **Trạng thái:** 🟡 Draft v1.6 — Eleven v4 Performance & Cultural Clarity Pass; **`3528` từ tách bằng khoảng trắng / `272` clip `T01..T272`**; `~24:15.8` VO thuần @145.4 WPM (mốc Chuck Miller, chưa đo Michael Tran). QG-5/HG OPEN.
+- **Trạng thái:** 🟡 Draft v1.6.1 — Eleven v4 Performance & Cultural Clarity Pass + `T273` Closing CTA; **`3543` từ tách bằng khoảng trắng / `273` clip `T01..T273`**; `~24:22.0` VO thuần @145.4 WPM (mốc Chuck Miller, chưa đo Michael Tran). QG-5/HG OPEN.
 - **Lời dẫn gốc:** [05_SCRIPT.md](05_SCRIPT.md) (`v1.6` — đã đồng bộ `1:1` từ `05b v1.6` ngày `2026-12-20`; `06/06b/timeline` vẫn chờ đồng bộ, chưa khóa).
 
 ---
@@ -394,6 +394,7 @@
 | `T270` | `B20` | Narrator | You heard something; knowing what it meant was the difficult part. | `T270_narrator_b20_04.mp3` |
 | `T271` | `B20` | Narrator | So next time a very confident app or a beautifully formatted chart gives you an answer, what would you want to check first? | `T271_narrator_b20_05.mp3` |
 | `T272` | `B20` | Narrator | And here we are, still asking a question that began with a little radio in Trường Sơn. | `T272_narrator_b20_06.mp3` |
+| `T273` | `B22` | Narrator | For more history through Vietnamese eyes, subscribe to Where They Stood. See you next time. | `T273_narrator_b22_01.mp3` |
 
 ---
 
@@ -1839,6 +1840,15 @@ They were people living through it and adapting to a world changing around them.
 **`T272`** -> `T272_narrator_b20_06.mp3`
 ```text
 [warmly] And here we are, still asking a question that began with a little radio in Trường Sơn.
+```
+
+### `B22` (`15` từ · `~6.2 s` @145.4 WPM · `Closing CTA — Native End Screen S30`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** T273 ấm áp, gần gũi, củng cố bản sắc người Việt Nam kể lịch sử cho khán giả quốc tế; không giọng quảng cáo.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** BGM-11 dịu dần về `-inf` trong 15s `End Screen S30`, không chen SFX.
+
+**`T273`** -> `T273_narrator_b22_01.mp3`
+```text
+[warmly] For more history through Vietnamese eyes, subscribe to Where They Stood. See you next time.
 ```
 
 ---

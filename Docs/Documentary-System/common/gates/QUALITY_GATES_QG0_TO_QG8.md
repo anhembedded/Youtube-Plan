@@ -106,6 +106,24 @@ Nhằm bảo vệ thời gian của Owner và bảo đảm chất lượng tác 
 
 ---
 
+## 3. Quy tắc Đánh giá Xuyên tầng — *Experience First & Two-Track Review* (`Owner directive 2026-12-20`)
+
+> ***"Technical compliance is necessary, but audience experience determines creative quality."***
+
+Mọi cổng kiểm duyệt (`QG-1..QG-8`) bắt buộc giữ **hai trục đánh giá độc lập** (một tài liệu đạt **Technical Review** vẫn có thể **`FAIL` Audience Experience Review**, và **không** được dồn toàn bộ kiểm tra nghệ thuật xuống Tầng 8):
+- **Trục A — Production & Technical Review:** tính toàn vẹn dữ liệu, schema, asset, đồng bộ script/storyboard/audio/timeline, quyền sử dụng tư liệu, điều kiện thực thi kỹ thuật.
+- **Trục B — Audience Experience & Artistic Review:** đứng vai người xem chưa biết gì về đề tài (chi tiết `16` câu hỏi tại `.agents/skills/review-preproduction/references/review-rubric-and-modes.md`); không dùng số lượng scene/asset/SFX/BGM/pause để tự cho điểm cao, và tách bạch rõ *đánh giá thiết kế* với *nghiệm thu trên video/audio thực tế*.
+- **Phân bổ trách nhiệm nghệ thuật sớm theo từng tầng:**
+  - **Tầng 1 (`QG-1`):** trải nghiệm & lời hứa với khán giả.
+  - **Tầng 3 (`QG-3`):** ý đồ đạo diễn, hành trình cảm xúc & cơ hội `Silent Storytelling`.
+  - **Tầng 4 (`QG-4`):** nhịp kể, khám phá, cao trào & bản đồ khoảng lặng không lời (*Conversational / Comedy / Discovery / Anticipation / Emotional / Reflection Pause; Visual-only / Sound-led Sequence*).
+  - **Tầng 5 (`QG-5`):** văn nói, cá tính narrator, hài tự nhiên, biểu cảm (`Performance-First`), giả định kiến thức & cầu nối văn hóa.
+  - **Tầng 6 (`QG-6`):** chống slideshow, diễn tiến hình ảnh, `silence map`, *emotional sound design*, *music direction* & **cơ hội CTA kép** (*Early Soft CTA* sau hook/giá trị ban đầu + *Closing CTA* sau payoff — **là cơ hội, không phải quota bắt buộc**, không ngắt mạch cảm xúc hay câu hỏi chưa giải, kiểm chứng hiệu quả bằng số liệu retention/conversion thật).
+  - **Tầng 7 (`QG-7`):** phản biện độc lập 5 vai dưới góc nhìn khán giả (không chỉ kiểm kỹ thuật).
+  - **Tầng 8 (`QG-8`):** nghiệm thu trải nghiệm trên thành phẩm video & audio thực tế.
+
+---
+
 ### Cổng QG-6: Phân cảnh Hình & Âm (Storyboard & Audio Design)
 - **Tầng sở hữu:** Tầng 6 (Quy trình 2: Đạo diễn & Sáng tác).
 - **Hồ sơ đầu vào:** `05_SCRIPT.md` đã PASS `QG-5`.

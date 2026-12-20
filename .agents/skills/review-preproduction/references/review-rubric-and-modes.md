@@ -64,9 +64,29 @@ Classify material claims into six buckets:
 
 ---
 
-## 2. Qualitative Scoring Rubric (1–10)
+## 2. Two-Track Review & Qualitative Scoring Rubric (1–10)
 
-Scores are **qualitative editorial judgements (`L3` in `data-quality.md`)**, never audience predictions or statistical measurements. Always label them as qualitative. If a dimension cannot be assessed from the supplied files (e.g., no `.mp4` inspected), mark **`Not assessable (❔)`** rather than guessing.
+Every review MUST separate **Track A — Production & Technical Review** (data integrity, schema, assets, script/storyboard/audio/timeline sync, rights, execution readiness) from **Track B — Audience Experience & Artistic Review** (standing in the shoes of a first-time viewer, NOT an engineer). A package that passes Track A can still **`FAIL` Track B**.
+
+**Track B — 16 Mandatory Audience Experience Questions (cite concrete beats/scenes/lines/preview clips; never score up based on scene/asset/SFX/BGM/pause counts alone):**
+1. Do I want to keep watching?
+2. Is the video engaging beyond raw information?
+3. Am I genuinely invited to discover things alongside the narrator?
+4. Does the narrator have a distinct, consistent personality (preserving niche voice & humor)?
+5. Are the jokes/observations natural and charming (setup, visual payoff, deadpan pause, callback — zero forced laughs or humor on tragedy)?
+6. Does the video give me room to think and feel (*Silent Storytelling*: 8 pause types)?
+7. Is the narrator talking too much?
+8. Can the visuals tell the story on their own?
+9. Do any passages feel like a slideshow illustrating narration?
+10. Does the music shape an emotional journey (motif, reprise, energy shift, musical pause, silence)?
+11. Do SFX create experience, or are they habitual decoration (`tick`/`whoosh`/`shutter`)?
+12. Does energy vary meaningfully across the video?
+13. Are there genuinely memorable moments?
+14. Can a new viewer follow terms, geography, context, and cultural meanings (*Cultural Context Bridge*)?
+15. Do any CTAs (**Early Soft CTA** / **Closing CTA**: timing, wording, delivery, visuals, music continuity) feel natural, reinforce channel identity, and avoid interrupting curiosity or emotion?
+16. After watching, do I have a reason to come back to this channel?
+
+Scores are **qualitative editorial judgements (`L3` in `data-quality.md`)**, never audience predictions or statistical measurements. Always label them as qualitative. Distinguish **design review scores** from **actual rendered/listened preview acceptance**; mark **`Not assessable (❔)`** rather than guessing.
 
 | # | Dimension | What it evaluates |
 | :--- | :--- | :--- |
