@@ -13,7 +13,7 @@
 
 | Mã SEQ | Tên chương (gợi ý Chapter YouTube) | Beat | Mục tiêu kể chuyện & cảm xúc |
 | :---: | :--- | :---: | :--- |
-| **`SEQ-01`** | **Three Waves of Bombs, Zero Trucks** | `B01–B02` | Cold open nghịch lý U Bò 4/1970 + giới thiệu *cỗ máy 1 tỷ USD* & treo 2 câu hỏi trung tâm. |
+| **`SEQ-01`** | **Three Waves of Bombs, Zero Trucks** | `B01–B02` | Cold open nghịch lý U Bò 4/1970 + giới thiệu *cỗ máy 1 tỷ USD*, treo 2 câu hỏi trung tâm & **câu định vị người dẫn kể từ Việt Nam (trung lập hai phía)**. |
 | **`SEQ-02`** | **The Numbers Man and the Scientists** | `B03–B05` | Rolling Thunder thất vọng $\rightarrow$ McNamara (cựu Chủ tịch Ford) $\rightarrow$ Roger Fisher $\rightarrow$ JASON $\rightarrow$ `Starbird`, `NSAM 358` & chuỗi mật danh. |
 | **`SEQ-03`** | **Three Layers of Ears** | `B06–B09` | Giải thích trực quan 3 tầng *Ground (`ADSID` + mìn + people sniffer)* $\rightarrow$ *Sky (`EC-121R Batcat`)* $\rightarrow$ *Brain (`Task Force Alpha`, IBM 360/65, 5 phút)* + **dry wit phân chó giả** + `Dye Marker` / Khe Sanh / `Melvin Laird` / `Commando Hunt` / `Westmoreland`. |
 | **`SEQ-04`** | **Switch Seats: Night on the Trail** | `B10–B11` | Đổi điểm nhìn sang Trường Sơn (*đoàn 559*, *"Đi không dấu, nấu không khói, nói không tiếng"*), cảm giác người lái xe bị "cái cây im lặng" chỉ điểm (`[STRICT NO-HUMOR ZONE]`). |

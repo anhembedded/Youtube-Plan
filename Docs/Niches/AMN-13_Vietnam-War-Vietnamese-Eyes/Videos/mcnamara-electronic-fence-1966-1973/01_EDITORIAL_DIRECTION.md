@@ -15,7 +15,9 @@
 
 - **Entertainment first in the experience:** Người xem bấm vào vì nghịch lý *"1 tỷ USD thua một cái đài bán dẫn"*, ở lại vì cuộc đấu trí giữa **hai bộ óc ở hai phía chiến tuyến** (cỗ máy điện tử ở Thái Lan vs. tổ công binh trong rừng Trường Sơn), rồi mới thấm được giới hạn của công nghệ và số liệu trên giấy.
 - **Tư thế kể (`VOICE_PERSONA`):** *Natural Amused Storyteller / Witty Historical Companion* (`D-218`, giống `EP-06`): quan sát tinh mắt, câu nói đời thường (*contractions*, *understatement*, *dry wit*), mỉm cười trước nghịch lý phi bạo lực (*cảm biến giả phân chó*, *máy bắn bi pinball*, *phá núi đá bằng bom Mỹ*, *xếp giấy tờ*), **và bắt buộc chuyển về nhịp trung tính tĩnh lặng trước mọi `[STRICT NO-HUMOR ZONE]`** (đoạn thương vong, mìn sát thương, chiến đấu ở Khe Sanh, trận bom U Bò/Đường 9).
-- **Trung lập `Where They Stood` (`[RED-02]`):** Gỡ toàn bộ xưng hô một chiều của bản gốc VN (*"bộ đội ta / ông bà ta / tên chỉ điểm"*), đổi thành góc nhìn khách quan đối xứng (*North Vietnamese engineers / U.S. analysts / both sides*), giữ sự tôn trọng cho cả người lính công binh trong rừng lẫn viên sĩ quan nhìn màn hình ở Thái Lan.
+- **Trung lập `Where They Stood` + Điểm nhìn Người dẫn Việt Nam (`[RED-02]`):**
+  - **Không** dùng xưng hô tuyên truyền một chiều (*"bộ đội ta / phe ta thắng Mỹ"*), và **không** tự bịa kỷ niệm gia đình (*"cha tôi / ông tôi từng..."*, `[RED-03]`).
+  - **CÓ dùng điểm nhìn biên tập người Việt Nam điềm tĩnh & trung lập:** Sau phần hook mở màn (`B02`), người dẫn chuyện định vị rõ mình kể câu chuyện từ **lăng kính Việt Nam** (*"And telling this from Vietnam, I want to walk you through both sides of that wire..."* — tương thích giọng `Chuck Miller`; nếu đổi sang giọng Việt nói tiếng Anh hoặc giọng thật của Owner thì chuyển sang *"As someone from Vietnam, I want to walk you into this story — not to pick a side..."*), đồng thời lồng ghép tự nhiên **thành ngữ / cách nhìn Việt Nam** (*"gậy ông đập lưng ông"*, *"cây nhiệt đới"*, *"Đi không dấu, nấu không khói, nói không tiếng"*) nhưng **giữ sự tôn trọng và đối xứng** với cả người lính công binh trong rừng lẫn sĩ quan phân tích ở Thái Lan.
 
 ---
 
