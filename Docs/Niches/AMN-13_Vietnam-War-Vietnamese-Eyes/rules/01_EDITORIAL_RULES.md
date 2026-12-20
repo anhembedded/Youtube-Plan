@@ -131,3 +131,23 @@ Mỗi bản kịch bản tại Tầng 5 (`05_SCRIPT.md`) bắt buộc vượt qu
 4. Khán giả có đủ thông tin để hiểu **câu đùa** không?
 5. Có thể dùng hình ảnh hoặc **tình huống đời thường** thay cho định nghĩa kỹ thuật không?
 6. Có kết luận nào đang được trình bày chắc chắn hơn mức bằng chứng cho phép không?
+
+---
+
+## 7. `Cultural Context Bridge` — Cầu nối Ngữ cảnh Văn hóa (`QG-5`, Owner directive `2026-12-20`)
+
+> ***"Bản sắc Việt Nam là lợi thế. Cầu nối văn hóa giúp khán giả quốc tế thực sự hiểu và cảm nhận được lợi thế đó."***
+
+Mỗi khi kịch bản `Track EN` đưa vào một yếu tố đặc trưng Việt Nam (thành ngữ, biệt danh lịch sử, địa danh kép như *Trường Sơn / Ho Chi Minh Trail*, danh hiệu, cách nói mỉa mai trong hồi ức), bắt buộc rà soát `6` câu hỏi sau (ngắn gọn bằng hình ảnh, ví von hoặc một câu bình — **không** biến thành bài giảng):
+
+1. Khán giả quốc tế đã biết khái niệm này chưa?
+2. Họ có hiểu **nghĩa đen** không (ví dụ: *"gậy ông đập lưng ông"* → hình ảnh cây gậy quay lại đập trúng người cầm nó)?
+3. Họ có hiểu **hàm ý văn hóa** đằng sau không?
+4. Họ có hiểu **tại sao** người kể nhắc đến chi tiết này ở đúng thời điểm đó không?
+5. Có nét hài hước, mỉa mai hoặc cảm xúc nào bị mất khi dịch sang tiếng Anh không?
+6. Đây là quan sát biên tập của người kể, ký ức được ghi nhận hay một sự kiện đã được xác minh?
+
+### 7.1. Cấm vơ đũa cả nắm bản sắc (*Anti-Generalization Rule*)
+- Tránh các câu mặc định cả dân tộc có chung một suy nghĩ: *"We Vietnamese all believe…"*, *"Every Vietnamese person knows…"*, *"Vietnamese people think differently because…"*.
+- Thay bằng **góc nhìn biên tập của người kể** (*"I'm telling this from a Vietnamese perspective…"*) hoặc **ghi nhận từ nhóm người/hồi ức cụ thể** (*"In Vietnamese recollections…"*, *"One engineer later joked…"*) và nêu rõ phạm vi địa lý khi câu chuyện vượt ra ngoài lãnh thổ Việt Nam (ví dụ: *along the Ho Chi Minh Trail*, không viết *in Vietnam* nếu bối cảnh gồm cả Lào).
+
