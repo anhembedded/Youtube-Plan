@@ -3,461 +3,272 @@
 
 <!-- SCHEMA: VISUAL_STORYBOARD_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, LANG_ROLE, NICHE_NAME, DATE, STATUS -->
-- **Video:** The Billion-Dollar Electronic Fence That Was Fooled by a Transistor Radio (`mcnamara-electronic-fence-1966-1973`)
-- **Định dạng:** Bản dài `16:9` (`1920×1080`, `30 fps` · tham chiếu chuẩn thực thi [`EP-06` `VP-042_en`](../../../tanks-and-armored-vehicles-of-vietnam-war/long/en/06_VISUAL_STORYBOARD.md))
-- **Hồ sơ Phong cách & Tham chiếu Kênh:** [`03_STYLE_GUIDE.md`](../../../../rules/03_STYLE_GUIDE.md) (*Obsidian `#0E1217` / `#0F1216`, Ivory `#F4F1EA`, Bronze `#D4A34E`, Coral `#D94B34`, chuẩn **`Subject First — Container Last`** & **`0` side-blur***, [D-217](../../../../../../Decisions/D-217_amn13-dark-cinematic-baseline-and-anti-container-principles.md)) & [`Channel/Best-Practice-Visuals/README.md`](../../../../Channel/Best-Practice-Visuals/README.md) (`BP-01..BP-07`).
+- **Video:** America's Electronic Fence vs. a Transistor Radio (`mcnamara-electronic-fence-1966-1973`)
+- **Định dạng:** Bản dài `16:9` (`1920×1080`, `30 fps`, **`S01..S22`** đồng bộ **`1:1`** với [`05_SCRIPT.md`](05_SCRIPT.md) `v1.8` & [`05b_VOICE_PRODUCTION.md`](05b_VOICE_PRODUCTION.md) `v1.8`)
+- **Hồ sơ Phong cách & Tham chiếu Kênh:** [`03_STYLE_GUIDE.md`](../../../../rules/03_STYLE_GUIDE.md) (*Obsidian `#0E1217` / `#0F1216`, Ivory `#F4F1EA`, Bronze `#D4A34E`, Coral `#D94B34`, **`Subject First — Container Last`** & **`0` side-blur***, [D-217](../../../../../../Decisions/D-217_amn13-dark-cinematic-baseline-and-anti-container-principles.md)) & [`Channel/Best-Practice-Visuals/README.md`](../../../../Channel/Best-Practice-Visuals/README.md).
 - **Tài liệu nguồn đồng bộ:**
-  - Script & Audio (`QG-5`): [`05_SCRIPT.md`](05_SCRIPT.md) (`v1.6`, `3,528` từ) & [`05b_VOICE_PRODUCTION.md`](05b_VOICE_PRODUCTION.md) (`v1.6`, `272` clip `T01..T272`, `165` có tag / `107` không tag, `~24:15.8` VO thuần ước tính @`145.4 WPM` mốc tạm *Chuck Miller* — **chưa đo take thật `Michael Tran`**)
-  - Kho tư liệu (`QG-2b`): [`assets/MANIFEST.md`](assets/MANIFEST.md) (`7` clip `VF-01..VF-07` `PD-USGov`, `23` ảnh `VA-01..VA-22, VA-24` `PD / CC0 / CC BY / CC BY-SA`)
-  - Thiết kế âm thanh (`QG-6b`): [`06b_AUDIO_DESIGN.md`](06b_AUDIO_DESIGN.md) (`S01..S30`, đã bỏ SFX nổ/máy bay giả trên footage câm theo kỷ luật `EP-06`)
-- **Ngôn ngữ kịch bản gốc (Baseline Language):** Tiếng Anh <!-- ENUM: "Tiếng Anh", "Tiếng Việt" theo D-127 -->
+  - Script & Voice (`QG-5`): [`05_SCRIPT.md`](05_SCRIPT.md) (`v1.8`, `2619` từ) & [`05b_VOICE_PRODUCTION.md`](05b_VOICE_PRODUCTION.md) (`v1.8`, **`239` clip `T01..T239`**, `17:20.24` VO thuần @ `145.4 WPM` mốc tạm *Chuck Miller* — **ĐÃ ĐO `ffprobe` take thật `Michael Tran` (150.8 WPM)**)
+  - Kho tư liệu (`QG-2b`): [`assets/MANIFEST.md`](assets/MANIFEST.md) (`7` clip `VF-01..VF-07` `PD-USGov` + `23` ảnh `VA-01..VA-22, VA-24` `PD / CC0 / CC BY / CC BY-SA`)
+  - Thiết kế âm thanh (`QG-6b`): [`06b_AUDIO_DESIGN.md`](06b_AUDIO_DESIGN.md) (`S01..S22`, **`20` cue `SIL-01..SIL-20`**, `~33.5 s` khoảng không lời có chủ đích)
+- **Ngôn ngữ kịch bản gốc (Baseline Language):** Tiếng Anh
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
-- **Ngày lập:** `2026-12-20` <!-- FORMAT: YYYY-MM-DD -->
-- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.2` · `UPSTREAM_VERSIONS: 01 v1.0, 02 Fast-Track [PREC-02], 03 v1.0, 04 v1.0, 05 v1.6, 05b v1.6` · `LAST_VALIDATED: 2026-12-20 (desk review nội bộ; chưa chạy parser/render)`
-- **Cổng chất lượng:** `QG-6` (sau khi đạt chuyển sang Hội đồng 5 vai `QG-7` trước khi trình 🔴 **HUMAN GATE 2**)
-- **Trạng thái:** ⏸️ **Needs Re-time vs. `v1.8`** (`05/05b` đã lên **`v1.8`**: `2,619` từ, `239` clip `T01..T239`, `~18:00.7` VO ước tính; mọi neo `T01..T273` / `SIL-01..35` của `v1.6.2` bên dưới **không còn hiệu lực** — chỉ giữ nguyên kho tư liệu `VF-01..VF-07` + `23` ảnh và quy tắc `D-217`, `0` side-blur, `VF-04 mute`, chờ gen take thật `Michael Tran` để căn lại timeline `0.01 s`)
+- **Ngày lập:** `2026-12-20`
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.8` · `UPSTREAM_VERSIONS: 05 v1.8, 05b v1.8` · `PLANNING_WINDOW: 18:12.74` (*ĐÃ ĐO `ffprobe` trên 239 clip thật*)
+- **Cổng chất lượng:** `QG-6` (sau khi đạt chuyển `QG-7` 5 vai trước 🔴 **HG-2**)
+- **Trạng thái:** 🟡 Draft **`v1.8`** — Đã đồng bộ **`1:1`** với `05/05b v1.8` (`T01..T239`, `SIL-01..SIL-20`, `2` CTA ở `S02/B02` và `S22/B22`); chờ duyệt & gen take thật `Michael Tran` để khóa timecode `0.01 s`.
 
 ---
 
-## 1. Nguyên tắc Thị giác & Thực thi (`RULE-06-PRODUCTION-GROUNDING` & `EP-06 Craft Bar`)
+## 1. Nguyên tắc Thị giác & Kỷ luật Thực thi (`v1.8` · `D-217`)
 
-1. **Tỷ lệ khung `VF-01..VF-07` (`320×240`, `4:3`) & `0` Side-Blur:** Toàn bộ `7` clip `PD-USGov` (`~10.5` phút) hiển thị trong cửa sổ lưu trữ đúng tỷ lệ `4:3` trên nền **`#0E1217`** thuần hòa mép ngang mịn (**bỏ `100%` *side-blur***), kèm pill badge **`ARCHIVAL FILM`** khóa lớp `dz=0.0`.
-2. **Đa dạng chuyển động Camera (`MO-13` safe) & Chống đóng hộp:** Xoay vòng **`PAN_LR` / `PAN_RL` / `TILT_UP` / `ZOOM_OUT` / `SLOW_IN` / `STATIC_HOLD`** (`<= 1.045x` với ảnh toàn cảnh để không cắt mất hiện vật); tách `100%` chữ, nhãn nguồn và pill badge ở lớp **`Editorial Overlay` (`dz=0.0`)**. Không đóng hộp card cho từng hiện vật đơn lẻ (`D-217`).
-3. **Bản đồ `T4` định vị lịch sử khái quát & `D-147`:** `S08` (rào vật lý DMZ vs. mạng cảm biến Lào) và `S11` (định vị địa lý rộng `Nakhon Phanom`, không sơ đồ hoạt động) dùng nền **`#0E151E`** / bờ tiết chế **`#D2A354`** / viền `dashed`, mở dần **`3` stage** tách `Editorial Overlay` (`dz=0.0`), luôn giữ **`Hoang Sa (Paracels)` / `Truong Sa (Spratlys)`** sạch chữ.
-4. **Toàn vẹn chứng cứ, `NO-HUMOR ZONE` & Sạch SFX:** `0` ảnh AI giả tư liệu (`T7`). Bản đầu vào báo đã loại `VF-08` (*1957 Georges Bank*). **Chỉ duy nhất `S15` (`VF-01`, `8–12 s`) bật tiếng gốc lịch sử** (`-6 dB` + limiter, nhãn `"Archival Audio · U.S. DoD DIMOC"`); `VF-02..VF-07` **`mute`** (đặc biệt `VF-04` bắt buộc `mute` theo `[BAN-02]`/`[BAN-05]`). **Tuyệt đối `0` SFX súng/nổ/máy bay giả trên footage câm.** Khép tông hài bằng khoảng chuyển trung tính trước `B09`, `B11`, `B15`, `B19`.
-5. **Tách riêng 2 cảnh kết chuẩn `EP-06`:** **`S29` (`Selected Sources`, `11 s`, `VO=N/A`)** trên nền `#0F1216` và **`S30` (`Native End Screen`, `15 s`, CTA T273 đề xuất)** chừa sạch vùng phải `x > 640` cho thẻ YouTube.
-6. **Ghi công & `LOW-RES`:** Mọi ảnh `CC BY` / `CC BY-SA` (`VA-09..VA-12`, `VA-16..VA-20`) hiển thị credit gọn góc dưới; toàn bộ `VF-01..VF-07` được gắn nhãn `CONDITIONAL` để ưu tiên nâng bản master `.mpeg` trước render cuối nếu cần.
-
----
-
-## Experience contract v1.2 — Silence is a scene, not a gap
-
-- **Dự toán đồng bộ:** 3,528 từ / 272 clip VO gốc @145.4 WPM (~24:15.8) + 99.6s khoảng không lời mục tiêu (35 cue SIL-01–SIL-35) + 12s insert không narrator + 11s nguồn + 15s end screen = ~26:33. Đây là cửa sổ planning, không phải runtime đã đo. Silence cue được neo theo T-ID; nếu take đã có khoảng nghỉ đủ thì chỉ thêm phần thiếu, không kéo dài gượng. Không lấy độ dài cảnh làm lý do kéo ảnh đứng im hoặc tăng tốc đọc. Nếu nhịp cần khác, chỉnh sau audition đồng bộ cả 2 file/timeline.
-- **Cảnh không lời thật sự:** SIL-08 (khán giả tự nghe/đoán trong ví dụ phòng ngủ), SIL-16 (chuyển từ máy tính sang ký ức con người), SIL-17 (lắng sau câu nhắc thương vong), SIL-23/SIL-24 (radio callback → nhân văn), SIL-25 (thành ngữ), SIL-27 (hai điểm nhìn), SIL-33/SIL-35 (danh hiệu/kết). Đây là những câu chuyện hình/nhạc tự kể, không phải tĩnh hình để lấp thời lượng. Không narration/caption chép VO, không lấp mọi khoảng im bằng SFX. Trong hold, để footage thật chuyển động hoặc dùng 1–2 shot đối lập có ý đồ, không chuyển động giả do zoom lặp.
-- **Nhịp trong scene:** S01–S30 là cụm cảnh vĩ mô, không phải 30 ảnh giữ suốt 25 phút. Cut theo thay đổi ý câu; thường ~3–8s cho một ảnh/chi tiết nếu không có lý do giữ, footage thật có thể dài hơn nếu diễn tiến tự nhiên; hold SIL-ID là ngoại lệ có ý đồ, không cắt máy móc mỗi 3s. Không thỏa hiệp bằng ảnh/stock sai bối cảnh; nếu thiếu tài sản, tìm/generate minh họa thiết kế rõ nhãn và duyệt; không bịa tài liệu lịch sử.
-- **CTA có lời, không phá payoff:** S30, sau T272 + SIL-35 và nguồn. Đề xuất T273 (B22, Michael Tran, file `T273_narrator_b22_01.mp3`); giữ nguyên T01–T272. Lời copy-ready:
-  ```text
-  [warmly] For more history through Vietnamese eyes, subscribe to Where They Stood. See you next time.
-  ```
-  Khoảng 6–7s, nằm trong 15s S30, không kéo end screen. **Tổng cộng `2` CTA theo yêu cầu Owner:** **(1) Early Soft CTA** gắn tự nhiên ngay cuối `T21` tại `S05` (*"If you enjoy history told from both sides, subscribe to Where They Stood — you'll be right at home here."*, không cắt mạch câu chuyện, chỉ hiện chữ `SUBSCRIBE` nhỏ tinh tế góc dưới rồi quay thẳng về `T22`); **(2) Closing CTA** tại `T273` (`S30`, giữ nguyên T01–T272, chỉ hiện native End Screen sạch). Chờ audition & Owner duyệt chi phí gen batch TTS trước khi chạy.
-- **Chất lượng trải nghiệm:** bản nháp phải nghe được nhạc chuyển động thật, đoạn nghỉ có cảm giác chứ không chỉ “-dB”, tiếng gốc không bị narration/bgm đè. Kiểm xem 1x không nhìn timecode: có đoạn khán giả tự khám phá, tự cười, tự suy ngẫm? Nếu không, QG-6 chưa đạt.
-
-## 2. Phân cảnh Chi tiết từng Shot (`9` trường parser · `S01..S30` · `0:00 – 26:33` dự kiến)
-
-### `S01`
-- **Khớp Beat & Cụm từ neo:** B01 (`T01–T02`) · *"What could a little radio possibly have to do with a billion-dollar military project?"*
-- **Thời lượng (`Window & ~s`):** 0:00 - 0:15 (~14.5s; ước lượng theo VO + khoảng không lời)
-- **Cỡ cảnh & Bố cục:** ECU → CU · `VA-11` lệch trái trên nền `#0E1217`, khoảng thở tối bên phải
-- **Nội dung Hình ảnh & Lớp Chữ trên hình:** Cận chiếc đài bán dẫn `Kensington 1960s` (`VA-11`) · `TEXT: NONE` ở `0–3 s`, sau đó pill `ILLUSTRATIVE OBJECT` + credit `CC BY-SA 2.0` (`dz=0.0`)
-- **Mục đích Thị giác:** `[HOOK-CONTRAST]` Tạo tương phản thị giác giữa vật nhỏ đời thường và dự án tỷ đô
-- **Chuyển động Máy & Đồ họa:** T01 ECU nút xoay → T02 toàn radio; không lặp zoom cùng ảnh. Cắt theo câu và điểm nhìn, không pan/zoom vô cớ; ưu tiên footage thật, cut có ý nghĩa.
-- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `[Asset có sẵn: assets/images/VA-11_vintage-transistor-radio-kensington.jpg]` `[T2-ILLUSTRATIVE]`
-- **Ánh sáng, Bảng màu & Cue Âm thanh:** Obsidian `#0E1217` + Bronze `#D4A34E` · BGM-23 motif A: plucked soft + air, chỉ mở phrase sau T01; không trailer hit. SFX-54 chỉ trên VA-11, ngắn 0.4–0.7s; không giả radio liên lạc. Room tone tùy cần. **Khoảng không lời:** `SIL-01` trước T01 0.5s — ECU nút xoay rồi lộ dáng chiếc radio; không chữ lớn, không thông tin đáp án.
-- **Chuyển cảnh & Kiểm tra Safe Zone:** Hard Cut · Vùng phụ đề đáy sạch
-
-### `S02`
-- **Khớp Beat & Cụm từ neo:** B01 (`T03–T07`) · *"Some Vietnamese veterans later told a story that linked a radio like that to an Ameri"*
-- **Thời lượng (`Window & ~s`):** 0:15 - 0:45 (~30.1s; ước lượng theo VO + khoảng không lời)
-- **Cỡ cảnh & Bố cục:** MS · Cửa sổ `4:3` thuần `VF-01` (`mute`, `0` side-blur) trên `#0E1217` → `VA-07`
-- **Nội dung Hình ảnh & Lớp Chữ trên hình:** Địa hình rừng núi từ `VF-01` (`mute`, loại khung bạo lực) nối ảnh `VA-07` đường Trường Sơn · `TEXT: pill ARCHIVAL FILM · U.S. DoD DIMOC (PD)` (`dz=0.0`)
-- **Mục đích Thị giác:** `[PROOF]` Neo bối cảnh thật của tuyến Trường Sơn ngay phút mở đầu
-- **Chuyển động Máy & Đồ họa:** T03 contextual archival terrain (không nói đây là đúng nơi giai thoại) → T04–T05 đường rừng → T06–T07 ảnh VA-07; ưu tiên in/out có chuyển động thật. Cắt theo câu và điểm nhìn, không pan/zoom vô cớ; ưu tiên footage thật, cut có ý nghĩa.
-- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `[Asset có sẵn: assets/clips/VF-01_khe-sanh-dimoc-20051_excerpt.mp4 (mute) + VA-07]` `[T1-ARCHIVE]`
-- **Ánh sáng, Bảng màu & Cue Âm thanh:** Archival desaturated · BGM-23 A biến thể sparse; hạ ở T05–T07, không nhịp kích động. Không Foley trên footage; optional room tone SFX-25, chỉ nếu nối take cần. **Khoảng không lời:** `SIL-02` sau T07 2s — Cắt từ tư liệu bối cảnh sang đường rừng VA-07; mắt tự đọc không gian.
-- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.45 s` · Safe Zone sạch
-
-### `S03`
-- **Khớp Beat & Cụm từ neo:** B01 (`T08–T11`) · *"Wait. How can a machine give you such a convincing answer to the wrong question?"*
-- **Thời lượng (`Window & ~s`):** 0:45 - 1:15 (~30.1s; ước lượng theo VO + khoảng không lời)
-- **Cỡ cảnh & Bố cục:** CU · `VA-12` lệch phải trên `#0E1217`
-- **Nội dung Hình ảnh & Lớp Chữ trên hình:** Đài bán dẫn `Topps 6-Transistor` (`VA-12`) mở vòng câu hỏi *"keep that little radio in mind"* · `TEXT: credit "CC BY 2.0"` (`dz=0.0`)
-- **Mục đích Thị giác:** `[METAPHOR]` Gieo motif đạo cụ để callback ở `S21` (`B14`) và `S28` (`B20`)
-- **Chuyển động Máy & Đồ họa:** T08 radio, T09–T10 đối chiếu rừng/máy tính qua hai cut, T11 radio trở lại. Không giãn hình theo bài đọc. Cắt theo câu và điểm nhìn, không pan/zoom vô cớ; ưu tiên footage thật, cut có ý nghĩa.
-- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `[Asset có sẵn: assets/images/VA-12_vintage-transistor-radio-topps.jpg]` `[T2-ILLUSTRATIVE]`
-- **Ánh sáng, Bảng màu & Cue Âm thanh:** Warm Bronze spotlight · BGM-23 A thưa, suspend ở SIL-03; hồi phrase sau T09. TBD-Focus-air (optional), một swell trừu tượng tại SIL-03 nếu nhạc chưa đủ. **Khoảng không lời:** `SIL-03` sau T08 2.5s — Giữ chiếc radio VA-12 rồi cắt sang vùng rừng tối; chưa trả lời.
-- **Chuyển cảnh & Kiểm tra Safe Zone:** Dip to `#0E1217` `0.5 s` · Safe Zone sạch
-
-### `S04`
-- **Khớp Beat & Cụm từ neo:** B02 (`T12–T15`) · *"The man behind this vast experiment was America's Defense Secretary, Robert McNamara."*
-- **Thời lượng (`Window & ~s`):** 1:15 - 1:40 (~25.2s; ước lượng theo VO + khoảng không lời)
-- **Cỡ cảnh & Bố cục:** MCU · `VA-04` toàn ngang → cửa sổ `VF-02` (`mute`, `0` side-blur)
-- **Nội dung Hình ảnh & Lớp Chữ trên hình:** Ống nạp cảm biến `Igloo White` (`VA-04`) kèm dòng chữ định nghĩa *Sensor = notices a reading* (`dz=0.0`), nối cảnh nền `VF-02` (`mute`) thay tạm `VA-23` McNamara · `TEXT: pill ARCHIVAL PHOTO · USAF (PD)`
-- **Mục đích Thị giác:** `[ORIENTATION]` Giải thích chức năng cảm biến trước thuật ngữ kỹ thuật
-- **Chuyển động Máy & Đồ họa:** T12 VA-23 chân dung nếu được xác minh; nếu thiếu dùng tên trên nền bối cảnh chứ không dùng người khác như McNamara. T13 VA-04, T14 giải nghĩa, T15 khung cảnh rừng rộng. Cắt theo câu và điểm nhìn, không pan/zoom vô cớ; ưu tiên footage thật, cut có ý nghĩa.
-- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `[Asset có sẵn: assets/images/VA-04_igloo-white-sensor-dispensers.jpg | FALLBACK cho VA-23 McNamara: VF-02 (mute)]` `[T1-ARCHIVE]`
-- **Ánh sáng, Bảng màu & Cue Âm thanh:** Dark olive–bronze · BGM-23 B discovery, nhịp acoustic nhẹ, tránh lặp đoạn mở. SFX-04 một tick tại định nghĩa thật sự hiện lên; không tick từng câu.
-- **Chuyển cảnh & Kiểm tra Safe Zone:** Hard Cut · Chữ không che hiện vật
-
-### `S05`
-- **Khớp Beat & Cụm từ neo:** B02 (`T16–T22`) · *"The Air Force's reported tally of trucks destroyed or damaged rose dramatically from "*
-- **Thời lượng (`Window & ~s`):** 1:40 - 2:35 (~54.7s; ước lượng theo VO + khoảng không lời)
-- **Cỡ cảnh & Bố cục:** Đồ họa full-width → hai cut đối chiếu, không viền vàng
-- **Nội dung Hình ảnh & Lớp Chữ trên hình:** Đồ họa định tính “Reported ≠ confirmed” rồi VA-08 đường rừng và ảnh phòng máy/Thái Lan đã xác minh; T21 điểm nhìn Việt Nam. Không dùng số trước xác minh.
-- **Mục đích Thị giác:** `[ORIENTATION]` Định vị rõ góc nhìn kênh và hai thế giới song song
-- **Chuyển động Máy & Đồ họa:** T16–T18 đồ họa đường báo cáo định tính (chưa dùng số khi chưa kiểm), T19 khoảng suy nghĩ, T20–T21 từng thế giới xuất hiện full-width nối nhau, T22 tên Fisher. Cắt theo câu và điểm nhìn, không pan/zoom vô cớ; ưu tiên footage thật, cut có ý nghĩa.
-- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `[Asset có sẵn: assets/images/VA-08_ho-chi-minh-trail-003.jpg]` `[T4-EXPLANATORY]` + `[T1-ARCHIVE]`
-- **Ánh sáng, Bảng màu & Cue Âm thanh:** Warm shift ở `T21` · BGM-23 B rút nhịp trước câu hỏi; ấm nhẹ T21, không ép cao trào. Không SFX mặc định; tương phản nhạc dừng là cue. **Khoảng không lời:** `SIL-04` sau T19 2.5s — Đường báo cáo đi lên đối chiếu ảnh đường rừng; chữ Reported ≠ confirmed; `SIL-05` sau T22 1s — Cắt khỏi hai điểm nhìn, lộ chương mới.
-- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.5 s` · Safe Zone sạch
-
-### `S06`
-- **Khớp Beat & Cụm từ neo:** B03 (`T23–T29`) · *"By early nineteen sixty-six, Operation Rolling Thunder"*
-- **Thời lượng (`Window & ~s`):** 2:35 - 3:12 (~37.6s; ước lượng theo VO + khoảng không lời)
-- **Cỡ cảnh & Bố cục:** WS · Khung `4:3` thuần `VF-03` + `VF-05` (`0` side-blur)
-- **Nội dung Hình ảnh & Lớp Chữ trên hình:** Montage liên tục `VF-03` (`66-21A`, `mute`) và `VF-05` (`66-27A`, `mute`) cho bối cảnh không quân `1966` · `TEXT: pill ARCHIVAL FILM · 1966 CONTEXT` (`dz=0.0`)
-- **Mục đích Thị giác:** `[ORIENTATION]` Mở `SEQ-02` bằng chuyển động tư liệu lịch sử thật
-- **Chuyển động Máy & Đồ họa:** T23–T25 trích đoạn 1966 đã xác minh đúng bối cảnh → T26 đường rừng → T27–T29 chân dung/typography chức vụ. Không tráo footage để khẳng định một trận cụ thể. Cắt theo câu và điểm nhìn, không pan/zoom vô cớ; ưu tiên footage thật, cut có ý nghĩa.
-- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `[Asset có sẵn: assets/clips/VF-03_staff-film-report-66-21a-dimoc-26972_excerpt.mp4 (mute) + VF-05 (mute)]` `[T2-ILLUSTRATIVE]`
-- **Ánh sáng, Bảng màu & Cue Âm thanh:** Film grain dịu · BGM-25 biến thể neutral/low pulse; không BGM-24 hóm hỉnh trên cảnh chiến tranh. SFX-28 nhẹ chỉ trên cut giấy/timeline nếu có hình minh họa giấy, không trên footage.
-- **Chuyển cảnh & Kiểm tra Safe Zone:** Hard Cut · Không đè nhãn lên mặt người
-
-### `S07`
-- **Khớp Beat & Cụm từ neo:** B04 (`T30–T43`) · *"That January, Harvard law professor Roger Fisher came up with a strikingly literal an"*
-- **Thời lượng (`Window & ~s`):** 3:12 - 4:32 (~79.8s; ước lượng theo VO + khoảng không lời)
-- **Cỡ cảnh & Bố cục:** MS · Trục thời gian mảnh `T4` trên nền `VF-03`/`VF-05` mờ tối `35%`
-- **Nội dung Hình ảnh & Lớp Chữ trên hình:** Dòng thời gian **`Jan 1966 · Roger Fisher → Summer 1966 · JASON Study`** trên nền footage `1966` (`mute`; đã tránh `VF-06`/`VF-07` lệch `BMEWS`/`NATO 1963`) · `TEXT: 3 mốc ngắn` (`dz=0.0`)
-- **Mục đích Thị giác:** `[ORIENTATION]` Giúp khán giả mới theo kịp xuất xứ ý tưởng khoa học gia
-- **Chuyển động Máy & Đồ họa:** T30–T34 dòng thời gian/khái niệm barrier, T35–T37 trang tên nhóm nghiên cứu, T38–T40 từng kết luận, T41–T43 dấu hỏi thông tin. Không dùng một khung timeline suốt cảnh. Cắt theo câu và điểm nhìn, không pan/zoom vô cớ; ưu tiên footage thật, cut có ý nghĩa.
-- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `[Asset có sẵn: VF-03 (mute) + VF-05 (mute)]` `[T4-EXPLANATORY]`
-- **Ánh sáng, Bảng màu & Cue Âm thanh:** Cool neutral + Bronze · BGM-25 neutral analytical, đổi texture tại T35; rút sau T38. TBD-Focus-air hoặc không, một airy transition khi đổi kết luận, không lặp. **Khoảng không lời:** `SIL-06` sau T38 3s — Dừng ở hai kết luận, chỉ hiện tóm tắt đã kiểm nguồn, không chạy thêm chữ.
-- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.45 s` · Safe Zone sạch
-
-### `S08`
-- **Khớp Beat & Cụm từ neo:** B05 (`T44–T54`) · *"In September nineteen sixty-six, Lieutenant General Alfred Starbird took charge under"*
-- **Thời lượng (`Window & ~s`):** 4:32 - 5:42 (~69.7s; ước lượng theo VO + khoảng không lời)
-- **Cỡ cảnh & Bố cục:** WS · Chồng chữ thoáng → Bản đồ **Natural Earth `3`-stage** (`#0E151E`/`#D2A354`)
-- **Nội dung Hình ảnh & Lớp Chữ trên hình:** Mật danh xuất hiện theo cụm; bản đồ vùng Việt Nam/Lào định vị khái quát, không đánh dấu vị trí triển khai. Giữ tên hàng rào điện tử McNamara, giải nghĩa network ≠ wall.
-- **Mục đích Thị giác:** `[METAPHOR]` Khai thác hài công sở `T51–T52` và xóa ngộ nhận về chữ *"fence"*
-- **Chuyển động Máy & Đồ họa:** T44–T47 ngày tháng theo 2 cut; T48–T51 tên gọi xuất hiện theo cụm, không tick từng chữ; T52–T54 bản đồ định vị vùng chung, không vẽ vị trí thiết bị. Giữ chữ Việt chính xác. Cắt theo câu và điểm nhìn, không pan/zoom vô cớ; ưu tiên footage thật, cut có ý nghĩa.
-- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `[Asset Spec mới: Natural Earth Map DMZ vs Laos | FALLBACK: nền mờ VF-05 (mute)]` `[T4-EXPLANATORY]`
-- **Ánh sáng, Bảng màu & Cue Âm thanh:** Natural Earth `#0E151E` / `#D2A354` · BGM-24 dry wit chỉ T48–T52, trước đó dùng BGM-25 neutral; hạ nhạc ở punchline. SFX-28 một tiếng giấy trên typography bàn giấy nếu có chuyển động giấy; mặc định không SFX punchline, không tick liên tục. **Khoảng không lời:** `SIL-07` sau T51 0.8s — Giữ typography mật danh như đống việc bàn giấy; không meme chèn.
-- **Chuyển cảnh & Kiểm tra Safe Zone:** Hard Cut · Kiểm `D-147` nếu bản đồ rộng tới Biển Đông
-
-### `S09`
-- **Khớp Beat & Cụm từ neo:** B06 (`T55–T60`) · *"So what does an electronic fence actually have to do with a forest?"*
-- **Thời lượng (`Window & ~s`):** 5:42 - 6:13 (~31.7s; ước lượng theo VO + khoảng không lời)
-- **Cỡ cảnh & Bố cục:** CU bóng rèm → WS cửa sổ, dark cinematic, full-width.
-- **Nội dung Hình ảnh & Lớp Chữ trên hình:** Plate minh họa cửa sổ phòng ngủ đêm với rèm/bóng cây, không người, không chữ giải thích. Tên asset tạm ILL-NIGHT-WINDOW, gen ảnh AI minh họa nếu thiếu, không gắn nhãn tư liệu. T60 cut trở lại hiện vật.
-- **Mục đích Thị giác:** `[METAPHOR]` Phân biệt *"phát hiện tiếng động"* và *"hiểu ý nghĩa của nó"*
-- **Chuyển động Máy & Đồ họa:** T55–T57 tạo plate minh họa cửa sổ phòng ngủ (ngữ cảnh hiện đại, không tư liệu); T58–T59 cùng hình + thay góc nhìn qua cut, T60 trở lại đài/hiện vật. Không dùng ảnh CIA làm ví dụ phòng ngủ. Cắt theo câu và điểm nhìn, không pan/zoom vô cớ; ưu tiên footage thật, cut có ý nghĩa.
-- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** [Asset Spec mới: ILL-NIGHT-WINDOW — editorial illustration/AI nếu cần; không tư liệu] [T4-EXPLANATORY] · chờ duyệt hình theo schema thực tế, nếu không có dùng graphic abstract không nhận là ảnh lịch sử.
-- **Ánh sáng, Bảng màu & Cue Âm thanh:** Deep Obsidian · BGM-23 sparse mystery, tắt hoàn toàn T56–SIL-09; chỉ trở lại T60. TBD-Night-window (1–2s trong hold 5s) chỉ trên plate hiện đại minh họa sau T57; không tiếng giả chiến trường, không giải đáp nguồn tiếng. **Khoảng không lời:** `SIL-08` sau T57 5s — Minh họa cửa sổ phòng ngủ đêm, bóng cây chuyển nhẹ; người xem tự đoán tiếng gì; `SIL-09` sau T59 1.5s — Giữ cửa sổ thêm một nhịp, không chữ giải thích punchline.
-- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.5 s` · Safe Zone sạch
-
-### `S10`
-- **Khớp Beat & Cụm từ neo:** B06 (`T61–T73`) · *"The project's devices included sensors for sound and vibration, one of which was call"*
-- **Thời lượng (`Window & ~s`):** 6:13 - 7:20 (~67.2s; ước lượng theo VO + khoảng không lời)
-- **Cỡ cảnh & Bố cục:** MS → CU · `VA-03` giữ nguyên khung ngang (`contain`), cắt sang `VA-04`
-- **Nội dung Hình ảnh & Lớp Chữ trên hình:** `OP-2E` thả cảm biến địa chấn (`VA-03`), nối ống nạp cảm biến (`VA-04`), hiện chữ **`Cây nhiệt đới · "Tropical Tree"`** (`T65`) · `TEXT: pill ARCHIVAL PHOTO · U.S. Navy / USAF (PD)` (`dz=0.0`)
-- **Mục đích Thị giác:** `[PROOF]` Cho khán giả thấy hiện vật thật ngay khi giải thích biệt danh VN
-- **Chuyển động Máy & Đồ họa:** T61–T65 hiện vật từ toàn → cận hình dáng, T66–T69 đổi ảnh/nhãn khái niệm, T70–T73 về bối cảnh trung tính; không sơ đồ cấu tạo hoặc triển khai. Cắt theo câu và điểm nhìn, không pan/zoom vô cớ; ưu tiên footage thật, cut có ý nghĩa.
-- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `[Asset có sẵn: VA-03 + VA-04]` `[T1-ARCHIVE]`
-- **Ánh sáng, Bảng màu & Cue Âm thanh:** Archival grain · BGM-23 discovery thưa, tắt pulse trước T70; đoạn hậu quả dùng BGM-09 tối giản hoặc im. TBD-Focus-air rất nhẹ tại reveal hiện vật T65 nếu cần; không cơ khí kích hoạt/âm chiến sự. **Khoảng không lời:** `SIL-10` sau T65 3s — Cận đặc trưng hình dáng của hiện vật, đối chiếu tên Việt/Anh, tránh sơ đồ kỹ thuật; `SIL-11` trước T70 1.5s — Hạ thông tin đồ họa, chuyển sang cảnh bối cảnh trung tính.
-- **Chuyển cảnh & Kiểm tra Safe Zone:** Hard Cut · Không cắt mất cánh `OP-2E`
-
-### `S11`
-- **Khớp Beat & Cụm từ neo:** B07 (`T74–T81`) · *"Now let's follow the story away from the forest, to the people dealing with all that "*
-- **Thời lượng (`Window & ~s`):** 7:20 - 8:02 (~41.3s; ước lượng theo VO + khoảng không lời)
-- **Cỡ cảnh & Bố cục:** WS · `VA-01`/`VA-02`/`VA-21` → Bản đồ **`Natural Earth 3-stage`** (`#0E151E`/`#D2A354`)
-- **Nội dung Hình ảnh & Lớp Chữ trên hình:** Ảnh máy bay và phi hành đoàn làm bối cảnh; map định vị địa lý rộng Nakhon Phanom, không sơ đồ Ground→Sky→Brain hoặc đường truyền tác chiến.
-- **Mục đích Thị giác:** `[ORIENTATION]` Vẽ rõ toàn cảnh đường truyền tín hiệu từ rừng sang Thái Lan
-- **Chuyển động Máy & Đồ họa:** T74–T78 tư liệu máy bay/phi hành đoàn nếu đúng ngữ cảnh; T79–T81 ảnh không gian trung tâm/định vị địa lý chung, không sơ đồ đường truyền hoạt động thực tế. Cắt theo câu và điểm nhìn, không pan/zoom vô cớ; ưu tiên footage thật, cut có ý nghĩa.
-- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `[Asset có sẵn: VA-01 + VA-02 + VA-21]` `[T1-ARCHIVE]` + `[T4-EXPLANATORY]`
-- **Ánh sáng, Bảng màu & Cue Âm thanh:** Cool steel + `#D2A354` · BGM-25 industrial scale, một đoạn khác S06–07, không loop lộ. TBD-Soft-transition một tonal texture trên đồ họa định vị, không tiếng máy bay.
-- **Chuyển cảnh & Kiểm tra Safe Zone:** Wipe `0.45 s` · Kiểm `D-147` nếu bản đồ rộng tới Biển Đông
-
-### `S12`
-- **Khớp Beat & Cụm từ neo:** B07 (`T82–T88`) · *"And remember, the nineteen sixties had a very different idea of a computer."*
-- **Thời lượng (`Window & ~s`):** 8:02 - 8:45 (~43.3s; ước lượng theo VO + khoảng không lời)
-- **Cỡ cảnh & Bố cục:** MS → CU · `VA-09`/`VA-17` (`contain`) → `VA-10`/`VA-18`
-- **Nội dung Hình ảnh & Lớp Chữ trên hình:** Bảng điều khiển `IBM 360/65` giữ khung tĩnh sắc nét đúng nhịp **punchline giữa câu `T83`** (*"office — and you didn't."*), nối ảnh bên trong tủ máy `VA-18` · `TEXT: pill MUSEUM SPECIMEN · CC BY-SA 4.0 / CC BY 2.0` (`dz=0.0`)
-- **Mục đích Thị giác:** `[SCALE]` Giúp khán giả hiện đại cảm nhận quy mô phòng máy `1960s`
-- **Chuyển động Máy & Đồ họa:** T82–T83 ảnh phòng máy để hài thị giác; T84–T86 đổi góc rộng/cận tủ máy; T87–T88 biểu diễn dấu hỏi thông tin, không mô phỏng giao diện hoạt động quân sự. Cắt theo câu và điểm nhìn, không pan/zoom vô cớ; ưu tiên footage thật, cut có ý nghĩa.
-- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `[Asset có sẵn: VA-09 + VA-17 + VA-10 + VA-18]` `[T6-CONTEMPORARY]`
-- **Ánh sáng, Bảng màu & Cue Âm thanh:** Cool steel + Bronze · BGM-24 dry wit riêng T82–T83; sang BGM-25 restrained ở T84–T88. SFX-55 hum thiết kế trên plate máy tính có nhãn minh họa, không biểu diễn máy hoạt động đúng lịch sử; tắt gần punchline. **Khoảng không lời:** `SIL-12` sau T83 0.8s — Hold ảnh máy tính chiếm cả phòng; đừng cắt mất punchline.
-- **Chuyển cảnh & Kiểm tra Safe Zone:** Hard Cut · Credit `CC` rõ góc dưới
-
-### `S13`
-- **Khớp Beat & Cụm từ neo:** B08 (`T89–T95`) · *"In nineteen seventy-one, an Air Force officer compared the network to a pinball machi"*
-- **Thời lượng (`Window & ~s`):** 8:45 - 9:28 (~42.4s; ước lượng theo VO + khoảng không lời)
-- **Cỡ cảnh & Bố cục:** CU · Cận `VA-09` → cắt thẳng `VA-14` đường rừng
-- **Nội dung Hình ảnh & Lớp Chữ trên hình:** Minh họa pinball riêng có nhãn Illustration; tên thiết kế lạ bằng chữ; chuyển sang ảnh con người/đường rừng khi T94, không hình vui trên hậu quả.
-- **Mục đích Thị giác:** `[HOOK-CONTRAST]` Bước chuyển tông dứt khoát từ hài công nghệ sang chiến tranh thật
-- **Chuyển động Máy & Đồ họa:** T89 ví dụ pinball minh họa riêng (không tái dựng màn hình hệ thống); T90–T93 typography đơn giản, T94–T95 cắt về con người/đường rừng, nghiêm túc. Cắt theo câu và điểm nhìn, không pan/zoom vô cớ; ưu tiên footage thật, cut có ý nghĩa.
-- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `[Asset có sẵn: VA-09 + VA-14]` `[T6-CONTEMPORARY]` + `[T1-ARCHIVE]`
-- **Ánh sáng, Bảng màu & Cue Âm thanh:** Ngắt nhạc `1.0 s` trước `T94` + `SFX-48` trầm · BGM-24 understated trước T93; hard musical stop ở SIL-13, T94–T95 không hài. Không SFX động vật, pinball, cartoon, hoặc impact; dùng im lặng làm điểm chuyển. **Khoảng không lời:** `SIL-13` sau T93 2s — Rời hình minh họa thiết kế lạ, về ảnh con người/bối cảnh trung tính.
-- **Chuyển cảnh & Kiểm tra Safe Zone:** Dip `0.45 s` · Safe Zone sạch
-
-### `S14`
-- **Khớp Beat & Cụm từ neo:** B09 (`T96–T100`) · *"The summer of nineteen sixty-seven saw work begin on the physical barrier."*
-- **Thời lượng (`Window & ~s`):** 9:28 - 9:55 (~27.6s; ước lượng theo VO + khoảng không lời)
-- **Cỡ cảnh & Bố cục:** WS · Khung `4:3` thuần `VF-01` (`mute`, `0` side-blur, `NO-HUMOR ZONE`)
-- **Nội dung Hình ảnh & Lớp Chữ trên hình:** Giới thiệu căn cứ `Khe Sanh` & thả cảm biến `VA-05` (`Operation Niagara`) · `TEXT: dateline "1967–1968 · Khe Sanh / DMZ"` (`dz=0.0`)
-- **Mục đích Thị giác:** `[ORIENTATION]` Thiết lập bối cảnh trước khi phát lời chứng gốc `S15`
-- **Chuyển động Máy & Đồ họa:** T96–T98 ảnh bối cảnh công trình và tên nơi; T99–T100 đổi sang footage bối cảnh có xác nhận; không minh họa chi tiết bố trí quân sự. Cắt theo câu và điểm nhìn, không pan/zoom vô cớ; ưu tiên footage thật, cut có ý nghĩa.
-- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `[Asset có sẵn: VF-01 (mute) + VA-05]` `[T1-ARCHIVE]`
-- **Ánh sáng, Bảng màu & Cue Âm thanh:** Desaturated · BGM-09 restrained, không trống chiến tranh, rút ra trước S15. Không SFX, footage mute, không room tone giả hiện trường.
-- **Chuyển cảnh & Kiểm tra Safe Zone:** Hard Cut · Tuân thủ `[BAN-01]`
-
-### `S15`
-- **Khớp Beat & Cụm từ neo:** B09 · **`VF-01` ARCHIVAL AUDIO INSERT (VO=N/A; excerpt bối cảnh kiểm lại)**
-- **Thời lượng (`Window & ~s`):** 9:55 - 10:07 (~12.0s; ước lượng theo VO + khoảng không lời)
-- **Cỡ cảnh & Bố cục:** MS · Cửa sổ `4:3` `VF-01` nổi bật trên nền `#0E1217` (`NO-HUMOR ZONE`)
-- **Nội dung Hình ảnh & Lớp Chữ trên hình:** Giữ 8–12s lời gốc bối cảnh chung trong VF-01 nếu xác minh transcript, quyền và In/Out; không trích nội dung chỉ dẫn/bố trí quân sự. Nhãn Archival Audio · U.S. DoD DIMOC + phụ đề đúng transcript. Fallback 12s tư liệu câm, không VO.
-- **Mục đích Thị giác:** [BREATH] Để tư liệu tự lên tiếng nếu phù hợp; fallback tư liệu câm với khoảng lắng.
-- **Chuyển động Máy & Đồ họa:** Một đoạn tiếng gốc 8–12s nói bối cảnh lịch sử đã đối chiếu; nếu không có trích đoạn phù hợp phi thao tác, giữ 12s tư liệu câm đã xác minh và khoảng gần im, không VO thay thế. Cắt theo câu và điểm nhìn, không pan/zoom vô cớ; ưu tiên footage thật, cut có ý nghĩa.
-- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `[Asset có sẵn: VF-01 (AUDIO ON · -6 dB + limiter)]` `[T1-ARCHIVE]`
-- **Ánh sáng, Bảng màu & Cue Âm thanh:** Obsidian · archival contrast · BGM OFF trong toàn insert; không chèn SFX, chỉ tiếng gốc có xác minh hoặc bản mute fallback. Không SFX, không BGM. VF-01 tiếng gốc độc lập, kiểm nguồn và phụ đề; gain theo tai/meter, không đóng đinh -6 dB.
-- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade audio `0.3 s` · Phụ đề rõ, không che nhãn nguồn
-
-### `S16`
-- **Khớp Beat & Cụm từ neo:** B09 (`T101–T113`) · *"The physical wall along the D-M-Z, for all that planning, never got finished."*
-- **Thời lượng (`Window & ~s`):** 10:07 - 11:19 (~71.8s; ước lượng theo VO + khoảng không lời)
-- **Cỡ cảnh & Bố cục:** MCU · Chân dung `VA-24` (`3000×2002`) lệch trái
-- **Nội dung Hình ảnh & Lớp Chữ trên hình:** Bộ trưởng Quốc phòng `Melvin Laird` (`VA-24`, `PD-USGov`) đánh dấu thời điểm đình chỉ bức tường vật lý tháng `3/1969` · `TEXT: dateline "March 1969 · DMZ Barrier Shelved"` (`dz=0.0`)
-- **Mục đích Thị giác:** `[PROOF]` Chốt mốc chuyển giao lãnh đạo Lầu Năm Góc
-- **Chuyển động Máy & Đồ họa:** T101–T104 ảnh người/mốc quyết định; T105–T107 tách chữ barrier và surveillance; T108–T113 bối cảnh thay đổi qua ảnh mới. Không giữ ảnh Laird cho mọi câu. Cắt theo câu và điểm nhìn, không pan/zoom vô cớ; ưu tiên footage thật, cut có ý nghĩa.
-- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `[Asset có sẵn: assets/images/VA-24_melvin-laird.jpg]` `[T1-ARCHIVE]`
-- **Ánh sáng, Bảng màu & Cue Âm thanh:** Archival bronze · BGM-09 neutral, giữ nốt T105–T106, tan ở SIL-15; không nhạc dâng vào chiến tranh. Không hit. optional SFX-25 nối VO nếu cần. **Khoảng không lời:** `SIL-14` sau T106 1.5s — Mốc dừng hàng rào vật lý biến mất, còn dòng chữ Electronic surveillance continued; `SIL-15` sau T113 3s — Máy tính/ảnh tư liệu chuyển bằng match cut sang đường núi (không lộ địa điểm tác chiến chi tiết).
-- **Chuyển cảnh & Kiểm tra Safe Zone:** Dip `0.5 s` · Safe Zone sạch
-
-### `S17`
-- **Khớp Beat & Cụm từ neo:** B10–B11 (`T114–T128`) · *"Let's switch perspectives for a moment."*
-- **Thời lượng (`Window & ~s`):** 11:19 - 12:50 (~90.8s; ước lượng theo VO + khoảng không lời)
-- **Cỡ cảnh & Bố cục:** WS → MS · Phối ảnh ngang `CC0` (`VA-06`) & dọc `contain` (`VA-15`, `VA-22`)
-- **Nội dung Hình ảnh & Lớp Chữ trên hình:** Chuyển hẳn sang không gian **Trường Sơn**: xe đạp thồ (`VA-06`, `CC0`), hiện vật bảo tàng (`VA-16`, `CC BY-SA 4.0`), `VA-15`, `VA-22` xen `VF-04` (`mute` bắt buộc) · `TEXT: "Ho Chi Minh Trail · Trường Sơn"` (`dz=0.0`)
-- **Mục đích Thị giác:** `[ORIENTATION]` Kết nối tên gọi quốc tế với ký ức con người Việt Nam
-- **Chuyển động Máy & Đồ họa:** T114–T119 mở rộng cảnh quan, định vị Trường Sơn và xe đạp; T120–T122 đổi từ phong cảnh sang dấu vết đời sống; T123–T128 hình người/đường lao động đã đúng bối cảnh. Không lặp một ảnh VA-08. Cắt theo câu và điểm nhìn, không pan/zoom vô cớ; ưu tiên footage thật, cut có ý nghĩa.
-- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `[Asset có sẵn: VA-06 + VA-15 + VA-16 + VA-22 + VF-04 (mute BẮT BUỘC)]` `[T6-CONTEMPORARY]` + `[T1-ARCHIVE]`
-- **Ánh sáng, Bảng màu & Cue Âm thanh:** Forest muted · BGM-23 phiên bản nhân văn/ấm và thưa, hoặc cue mới C nếu audition chưa đạt; bỏ BGM ở SIL-16. SFX-53 ambience rừng chỉ trên plate minh họa riêng có ghi rõ Designed ambience; không gắn lên footage câm. SIL-16 để ambience kể. **Khoảng không lời:** `SIL-16` sau T119 7s — Ảnh đường rừng rộng → xe đạp thồ VA-06; để nhìn đồ vật & con người.
-- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.5 s` · Credit `CC BY-SA 4.0` cho `VA-16`
-
-### `S18`
-- **Khớp Beat & Cụm từ neo:** B11 (`T129–T140`) · *"It is easy to forget, when looking at the machinery, who actually bore the consequenc"*
-- **Thời lượng (`Window & ~s`):** 12:50 - 13:49 (~59.3s; ước lượng theo VO + khoảng không lời)
-- **Cỡ cảnh & Bố cục:** WS · Khung `4:3` `VF-04` (`mute` bắt buộc, `0` side-blur, `NO-HUMOR ZONE`)
-- **Nội dung Hình ảnh & Lớp Chữ trên hình:** `VF-04` (`mute` bắt buộc) xen `VA-07` và `VA-03` (`OP-2E` thả cảm biến) · `TEXT: NONE`
-- **Mục đích Thị giác:** `[BREATH]` Khoảng lắng cho khán giả cảm nhận điều kiện thực địa
-- **Chuyển động Máy & Đồ họa:** T129–T136 tư liệu bối cảnh trung tính, không cảnh thương tích; T137–T140 máy tính/đường rừng nối bằng cut. Khoảng tĩnh không hiệu ứng gây sốc. Cắt theo câu và điểm nhìn, không pan/zoom vô cớ; ưu tiên footage thật, cut có ý nghĩa.
-- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `[Asset có sẵn: VF-04 (mute BẮT BUỘC) + VA-07 + VA-03]` `[T1-ARCHIVE]`
-- **Ánh sáng, Bảng màu & Cue Âm thanh:** Low-key · BGM-09 rất thưa, hoàn toàn off tại SIL-17/SIL-18; không piano buồn thao túng cảm xúc. SIL-17/SIL-18 gần im, không nhạc và sound giả chiến tranh. Nếu dùng SFX-53/42 ngoài hold chỉ trên plate minh họa, không trên tư liệu. **Khoảng không lời:** `SIL-17` sau T132 4s — Ảnh bối cảnh không bạo lực, không chữ thương vong hoặc khuôn mặt không rõ danh tính; tĩnh; `SIL-18` sau T138 2.5s — Máy tính và đường rừng xuất hiện kế tiếp, không so đọ điểm số.
-- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.5 s` · Safe Zone sạch
-
-### `S19`
-- **Khớp Beat & Cụm từ neo:** B12 (`T141–T154`) · *"Remember our mysterious noise outside the bedroom?"*
-- **Thời lượng (`Window & ~s`):** 13:49 - 15:11 (~82.3s; ước lượng theo VO + khoảng không lời)
-- **Cỡ cảnh & Bố cục:** MS · Tư liệu đường rừng thật (`NO-HUMOR ZONE`, `0` chân dung AI)
-- **Nội dung Hình ảnh & Lớp Chữ trên hình:** `VA-14` & `VA-08` kèm nhãn gọn **`Nguyễn Bá Tòng · Engineer (Lạng Sơn)`** (`dz=0.0`) · `TEXT: Callout tên & quê quán`
-- **Mục đích Thị giác:** `[PROOF]` Giới thiệu con người phía sau hồi ức chiếc radio một cách tôn trọng
-- **Chuyển động Máy & Đồ họa:** T141–T143 callback ví dụ ngoài phòng ngủ; T144–T148 tên và tiểu sử Tòng trên ảnh bối cảnh; T149–T154 ảnh hiện vật từ xa và đường rừng. Không gán danh tính nếu chưa xác minh. Cắt theo câu và điểm nhìn, không pan/zoom vô cớ; ưu tiên footage thật, cut có ý nghĩa.
-- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `[Asset có sẵn: VA-14 + VA-08]` `[T1-ARCHIVE]`
-- **Ánh sáng, Bảng màu & Cue Âm thanh:** Warm muted · BGM-23 phiên bản nhân văn không vui, hoặc C; rút khi nhắc hiểm nguy. Không thiết kế âm bom/mìn; optional nền nhạc đơn độc, không giả tiếng địa điểm. **Khoảng không lời:** `SIL-19` sau T144 2.5s — Tên Nguyễn Bá Tòng trên nền đường rừng bối cảnh, không dùng ảnh người khác như chân dung ông; `SIL-20` sau T154 3s — Giữ bối cảnh rừng tối rồi chuyển sang hiện vật bảo tàng (nhãn minh họa).
-- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.5 s` · Safe Zone sạch
-
-### `S20`
-- **Khớp Beat & Cụm từ neo:** B13 (`T155–T173`) · *"Now that we've met Tòng, look again at those strange objects his account describes."*
-- **Thời lượng (`Window & ~s`):** 15:11 - 16:25 (~73.8s; ước lượng theo VO + khoảng không lời)
-- **Cỡ cảnh & Bố cục:** MS · Xen kẽ `VA-04`, `VA-13`, `VF-05` (`mute`)
-- **Nội dung Hình ảnh & Lớp Chữ trên hình:** Mô tả ở mức **khái quát lịch sử** — **cấm** mọi sơ đồ hướng dẫn tháo lắp hay thao tác vũ khí (`[BAN-06]`) · `TEXT: pill ARCHIVAL PHOTO` (`dz=0.0`)
-- **Mục đích Thị giác:** `[ORIENTATION]` Giữ mạch khám phá khoa học an toàn phi thao tác
-- **Chuyển động Máy & Đồ họa:** T155–T159 nhãn bảo tàng → bối cảnh không nhãn; T160–T164 ảnh hiện vật và typography tên; T165–T173 trở lại khái niệm đọc tín hiệu, không chi tiết cơ chế hay quy trình. Cắt theo câu và điểm nhìn, không pan/zoom vô cớ; ưu tiên footage thật, cut có ý nghĩa.
-- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `[Asset có sẵn: VA-04 + VA-13 + VF-05 (mute)]` `[T1-ARCHIVE]`
-- **Ánh sáng, Bảng màu & Cue Âm thanh:** Vintage neutral · BGM-23 sparse discovery, motif A quay lại rất nhỏ cuối cảnh; không nhạc căng thriller. SFX-28 optional nếu có nhãn giấy minh họa chuyển động thật; không âm thao tác. **Khoảng không lời:** `SIL-21` sau T159 2s — Match cut nhãn bảo tàng sang ảnh bối cảnh không nhãn; để mắt thấy sự khác biệt; `SIL-22` sau T173 2.5s — Khép đồ vật, một khung tối mở sang chiếc radio S21.
-- **Chuyển cảnh & Kiểm tra Safe Zone:** Hard Cut · Không zoom vào chữ hướng dẫn trên hiện vật
-
-### `S21`
-- **Khớp Beat & Cụm từ neo:** B14 (`T174–T189`) · *"And finally, we can bring back that little radio."*
-- **Thời lượng (`Window & ~s`):** 16:25 - 17:49 (~83.8s; ước lượng theo VO + khoảng không lời)
-- **Cỡ cảnh & Bố cục:** CU → MS · **Signature Callback** từ `S01` / `S03`
-- **Nội dung Hình ảnh & Lớp Chữ trên hình:** VA-19/VA-20 chỉ là radio minh họa, không gắn danh tính đài thật. T4 ghi Vietnamese recollection, không tái hiện cách đánh lừa hoặc minh họa mối liên hệ thao tác–hậu quả. Bối cảnh không bạo lực, không tự nhận là đúng địa điểm/tấn công.
-- **Mục đích Thị giác:** `[PROOF]` Trả lời vòng câu hỏi mở đầu bằng callback hình ảnh đắt giá
-- **Chuyển động Máy & Đồ họa:** T174–T179 radio minh họa tách riêng ảnh bối cảnh; T180–T182 máy tính/nhận xét thông tin, T183–T189 đường rừng. Không mô phỏng việc gây nhiễu, đồng bộ radio với hậu quả hoặc làm sơ đồ thao tác. Cắt theo câu và điểm nhìn, không pan/zoom vô cớ; ưu tiên footage thật, cut có ý nghĩa.
-- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `[Asset có sẵn: VA-19 + VA-20 + VF-03 (mute)]` `[T2-ILLUSTRATIVE]` + `[T4-EXPLANATORY]`
-- **Ánh sáng, Bảng màu & Cue Âm thanh:** Bronze spotlight · BGM-23 A reprise trung tính T174–T179; T180–T189 BGM-09 restraint hoặc im, tuyệt đối không BGM-24. Không dùng SFX-54 tuning hay SFX-56 máy phát tại callback lịch sử; chỉ motif nhạc, ngắt ở SIL-24. Không tạo chuỗi thao tác. **Khoảng không lời:** `SIL-23` sau T179 3s — Radio minh họa đặt cạnh ảnh máy tính bằng hai cut, không sơ đồ liên kết hoặc tái hiện cách làm; `SIL-24` sau T188 4s — Tư liệu bối cảnh đường rừng không bạo lực; không mô phỏng vụ tấn công.
-- **Chuyển cảnh & Kiểm tra Safe Zone:** Hard Cut · Credit `CC BY-SA 2.0` gọn góc dưới
-
-### `S22`
-- **Khớp Beat & Cụm từ neo:** B14 (`T190–T197`) · *"That's the story the veterans left behind."*
-- **Thời lượng (`Window & ~s`):** 17:49 - 18:35 (~46.5s; ước lượng theo VO + khoảng không lời)
-- **Cỡ cảnh & Bố cục:** WS · Chữ typography đồng sạch trên nền tối `VA-07`
-- **Nội dung Hình ảnh & Lớp Chữ trên hình:** T190–T196 ảnh bối cảnh và nhận xét “One recollection ≠ whole project”; T197 mới hiện “gậy ông đập lưng ông” cùng nghĩa ngắn tiếng Anh, không hình hài bạo lực.
-- **Mục đích Thị giác:** `[METAPHOR]` Cầu nối văn hóa Việt Nam dành cho khán giả quốc tế
-- **Chuyển động Máy & Đồ họa:** T190–T196 dùng ảnh và dòng “One recollection ≠ whole project” (nhận xét biên tập); T197 mới hiện thành ngữ cùng nghĩa Anh. Không giữ typography 30–50s. Cắt theo câu và điểm nhìn, không pan/zoom vô cớ; ưu tiên footage thật, cut có ý nghĩa.
-- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `[Asset có sẵn: assets/images/VA-07_ho-chi-minh-trail-002.jpg]` `[T1-ARCHIVE]`
-- **Ánh sáng, Bảng màu & Cue Âm thanh:** Dark calm · BGM-09 hoặc BGM-22 sparse reflective, không nhạc hài, để câu thành ngữ tự lắng. Không Foley minh họa nghĩa đen; nhạc/im lặng kể. **Khoảng không lời:** `SIL-25` sau T197 4s — Thành ngữ Việt rồi dòng paraphrase Anh ngắn; giữ cho người xem tự suy ngẫm.
-- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.5 s` · Kiểm chuẩn dấu Unicode
-
-### `S23`
-- **Khớp Beat & Cụm từ neo:** B15 (`T198–T216`) · *"This wasn't the only episode of misleading information described in Vietnamese accoun"*
-- **Thời lượng (`Window & ~s`):** 18:35 - 20:16 (~100.6s; ước lượng theo VO + khoảng không lời)
-- **Cỡ cảnh & Bố cục:** Hai khung nối tiếp đối chiếu điểm đứng, không viền (NO-HUMOR ZONE)
-- **Nội dung Hình ảnh & Lớp Chữ trên hình:** Nửa đầu: `VF-01` (`mute`) + `VA-15` + `VA-22`; đoạn kết `B15`: **song song `VA-09` (`IBM 360/65`) vs. `VA-06` (xe đạp thồ Trường Sơn)** · `TEXT: "Two Vantage Points"` (`dz=0.0`)
-- **Mục đích Thị giác:** `[BREATH]` Dừng quan sát hai góc nhìn đối chiếu nhau công tâm
-- **Chuyển động Máy & Đồ họa:** T198–T207 đường rừng & vật dụng lao động, T208–T213 đối chiếu loại nguồn bằng hai khung, T214–T216 hai thế giới đối nhau qua nối hình; không nhạc hài trên hậu quả. Cắt theo câu và điểm nhìn, không pan/zoom vô cớ; ưu tiên footage thật, cut có ý nghĩa.
-- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `[Asset có sẵn: VF-01 (mute) + VA-15 + VA-22 + VA-09 + VA-06]` `[T1-ARCHIVE]` + `[T6-CONTEMPORARY]`
-- **Ánh sáng, Bảng màu & Cue Âm thanh:** Balanced Obsidian · BGM-09 restraint; nửa đối chiếu nguồn trung tính; chỉ đổi BGM-10 sau S23. Không SFX trên tư liệu; có thể một texture gió trừu tượng trên plate riêng, không giả tiếng suối lịch sử. **Khoảng không lời:** `SIL-26` sau T207 3s — Đường rừng và hiện vật lao động; không dùng ảnh hiện đại như bằng chứng ngày cụ thể; `SIL-27` sau T216 6s — Hai thế giới nhìn nối tiếp, không viền vàng, không tranh thắng thua.
-- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.6 s` · Credit `CC BY-SA 4.0` cho `VA-09`
-
-### `S24`
-- **Khớp Beat & Cụm từ neo:** B16 (`T217–T234`) · *"All right, let's look at how the project's results appeared on paper."*
-- **Thời lượng (`Window & ~s`):** 20:16 - 21:57 (~100.6s; ước lượng theo VO + khoảng không lời)
-- **Cỡ cảnh & Bố cục:** WS · Biểu đồ đối chiếu lớn thoáng (`BP-03`), không đóng khung hộp nặng
-- **Nội dung Hình ảnh & Lớp Chữ trên hình:** Ví dụ spreadsheet công sở giả định trước; sau đó hiển thị số liệu báo cáo chỉ khi đã kiểm nguồn/phạm vi và chú thích estimates. Đánh giá của Senate và CIA/DIA đặt riêng, không gọt % nối tiếp hay suy thành số thật. Nếu thiếu nguồn, dùng sơ đồ định tính.
-- **Mục đích Thị giác:** `[SCALE]` Trực quan hóa khoảng cách giữa báo cáo đẹp và đánh giá độc lập
-- **Chuyển động Máy & Đồ họa:** T217–T220 ví dụ văn phòng giả định có nhãn editorial illustration; T221–T226 biểu đồ số có nguồn, T227–T230 đối chiếu riêng các ước tính (không trừ nối tiếp), T231–T234 trở lại câu hỏi dữ liệu. Cắt theo câu và điểm nhìn, không pan/zoom vô cớ; ưu tiên footage thật, cut có ý nghĩa.
-- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `[Asset có sẵn: VA-17 + T4 Chart]` `[T4-EXPLANATORY]` + `[T6-CONTEMPORARY]`
-- **Ánh sáng, Bảng màu & Cue Âm thanh:** Clean analytical · BGM-10 dry office cue, nghỉ ở payoff, trở về neutral analytic T221 trở đi, không tiếng thắng lợi. SFX-04 optional một tick cho đồ họa nguồn đã kiểm; không nhiều tick, không tiếng cười. **Khoảng không lời:** `SIL-28` sau T220 1s — Hold spreadsheet giả định, một ô dấu hỏi; không số liệu lịch sử bịa; `SIL-29` sau T230 3s — Giữ đồ họa phân biệt ước tính và đánh giá lại; không báo số chưa kiểm.
-- **Chuyển cảnh & Kiểm tra Safe Zone:** Hard Cut · Chữ đọc rõ trên điện thoại
-
-### `S25`
-- **Khớp Beat & Cụm từ neo:** B17 (`T235–T245`) · *"Meanwhile, from the Vietnamese side of this story, something else was happening to th"*
-- **Thời lượng (`Window & ~s`):** 21:57 - 23:00 (~63.7s; ước lượng theo VO + khoảng không lời)
-- **Cỡ cảnh & Bố cục:** WS · Montage nhịp vừa kết hợp ảnh ngang/dọc sạch
-- **Nội dung Hình ảnh & Lớp Chữ trên hình:** Đan xen `VA-07`, `VA-08`, `VA-14`, `VA-15`, `VA-22` và `VF-04` (`mute` bắt buộc) · `TEXT: NONE`
-- **Mục đích Thị giác:** `[SCALE]` Phản đề thị giác trực tiếp cho biểu đồ ở `S24`
-- **Chuyển động Máy & Đồ họa:** T235–T239 hình đường và con người qua 3–4 cut, T240–T245 ảnh tư liệu và lời kể, đừng làm montage chiến thắng. Cắt theo câu và điểm nhìn, không pan/zoom vô cớ; ưu tiên footage thật, cut có ý nghĩa.
-- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `[Asset có sẵn: VA-07 + VA-08 + VA-14 + VA-15 + VA-22 + VF-04 (mute BẮT BUỘC)]` `[T1-ARCHIVE]`
-- **Ánh sáng, Bảng màu & Cue Âm thanh:** Neutral film · BGM-22 biến thể reflective, không nhạc khải hoàn; nếu cue quá bi tráng dùng C. Không SFX, nhạc và montage đủ. **Khoảng không lời:** `SIL-30` sau T239 3s — Montage dừng ở xe đạp/đường rừng, chú trọng con người.
-- **Chuyển cảnh & Kiểm tra Safe Zone:** Hard Cut · Safe Zone sạch
-
-### `S26`
-- **Khớp Beat & Cụm từ neo:** B18 (`T246–T254`) · *"In March nineteen seventy-two, the last phase of Commando Hunt wrapped up"*
-- **Thời lượng (`Window & ~s`):** 23:00 - 24:03 (~63.2s; ước lượng theo VO + khoảng không lời)
-- **Cỡ cảnh & Bố cục:** MCU → WS · Tủ máy `IBM 360` hạ sáng dần
-- **Nội dung Hình ảnh & Lớp Chữ trên hình:** `VA-10` & `VA-18` tối dần về khung `VF-03` (`mute`) đánh dấu khép lại dự án năm `1973` · `TEXT: dateline "1973"` (`dz=0.0`)
-- **Mục đích Thị giác:** `[BREATH]` Khép lại tham vọng công nghệ khổng lồ
-- **Chuyển động Máy & Đồ họa:** T246–T250 thay mốc theo câu, T251–T254 tủ máy → đường rừng; không dim một tấm suốt cảnh. Cắt theo câu và điểm nhìn, không pan/zoom vô cớ; ưu tiên footage thật, cut có ý nghĩa.
-- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `[Asset có sẵn: VA-10 + VA-18 + VF-03 (mute)]` `[T6-CONTEMPORARY]` + `[T1-ARCHIVE]`
-- **Ánh sáng, Bảng màu & Cue Âm thanh:** Dim Obsidian · BGM-25 sparse reprise (máy tính) → BGM-22 reflective, dừng ở SIL-31. SFX-55 hum trên plate minh họa máy tính nếu thật sự giúp chuyển, fade theo nhạc; bỏ SFX-05 đóng dự án. **Khoảng không lời:** `SIL-31` sau T253 3s — Tủ máy tối dần, cắt đường rừng rộng; chưa hiện chữ kết.
-- **Chuyển cảnh & Kiểm tra Safe Zone:** Dip `0.6 s` · Safe Zone sạch
-
-### `S27`
-- **Khớp Beat & Cụm từ neo:** B19 (`T255–T266`) · *"So here we are again, with our little radio."*
-- **Thời lượng (`Window & ~s`):** 24:03 - 25:22 (~78.2s; ước lượng theo VO + khoảng không lời)
-- **Cỡ cảnh & Bố cục:** WS → MS · Không gian trang trọng (`NO-HUMOR ZONE`)
-- **Nội dung Hình ảnh & Lớp Chữ trên hình:** Ảnh phòng máy và bối cảnh con người; tên/danh hiệu Nguyễn Bá Tòng chỉ hiện sau kiểm nguồn, không dùng ảnh người khác như chân dung. Không dùng footage khác ngày làm bằng chứng cho sự kiện cụ thể.
-- **Mục đích Thị giác:** `[BREATH]` Tôn vinh con người bền bỉ phía sau chấm sáng màn hình
-- **Chuyển động Máy & Đồ họa:** T255–T261 callback đồ vật và phòng máy, T262–T263 người lao động, T264–T266 tên/danh hiệu trên ảnh bối cảnh xác minh. Dùng nhịp tĩnh đúng chỗ, không giữ một ảnh xuyên cả phút. Cắt theo câu và điểm nhìn, không pan/zoom vô cớ; ưu tiên footage thật, cut có ý nghĩa.
-- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `[Asset có sẵn: VF-01 (mute) + VA-14 + VA-08]` `[T1-ARCHIVE]`
-- **Ánh sáng, Bảng màu & Cue Âm thanh:** Warm muted · BGM-22 trang trọng tiết chế, không sad swell trên danh hiệu hoặc hậu quả. Không hiệu ứng danh hiệu, không shutter, tránh mọi âm gây kịch tính. **Khoảng không lời:** `SIL-32` trước T264 2s — Để mắt nhìn cảnh bối cảnh, rồi mới gọi lại tên người; `SIL-33` sau T266 4s — Hold tên và danh hiệu nếu nguồn xác nhận; không gán nhầm chân dung.
-- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.6 s` · Safe Zone sạch
-
-### `S28`
-- **Khớp Beat & Cụm từ neo:** B20 (`T267–T272`) · *"Today, Vietnamese museums preserve examples of those strange tropical trees."*
-- **Thời lượng (`Window & ~s`):** 25:22 - 26:07 (~45.8s; ước lượng theo VO + khoảng không lời)
-- **Cỡ cảnh & Bố cục:** MS → CU · Hiện vật bảo tàng nối callback đài bán dẫn
-- **Nội dung Hình ảnh & Lớp Chữ trên hình:** `VA-16` (`CC BY-SA 4.0`) nối **callback cuối `VA-11`** (`CC BY-SA 2.0`), khép câu hỏi *"What would you want to check first?"* · `TEXT: credit CC rõ góc dưới` (`dz=0.0`)
-- **Mục đích Thị giác:** `[METAPHOR]` Đóng vòng tròn trọn vẹn từ `S01` → hiện vật → câu hỏi đời sống
-- **Chuyển động Máy & Đồ họa:** T267–T270 bảo tàng → radio → callback cửa sổ; T271 câu hỏi; T272 radio trở lại như S01. Sau 4s kết mới card nguồn. Cắt theo câu và điểm nhìn, không pan/zoom vô cớ; ưu tiên footage thật, cut có ý nghĩa.
-- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `[Asset có sẵn: VA-16 + VA-11]` `[T6-CONTEMPORARY]` + `[T2-ILLUSTRATIVE]`
-- **Ánh sáng, Bảng màu & Cue Âm thanh:** Museum quiet · BGM-11 reflective resolution hòa hợp motif A, space tại T271/T272; kết câu nhạc sau SIL-35. TBD-Soft-radio-motif optional chỉ trên ảnh minh họa VA-11 sau T272 nếu reprise nhạc chưa đủ; mặc định nhạc, bỏ shutter. **Khoảng không lời:** `SIL-34` sau T271 3.5s — Câu hỏi hiện một dòng gọn, mắt nhìn chiếc radio; không CTA chen vào; `SIL-35` sau T272 6s — Để radio trong tối, ánh sáng dịu xuống, không chữ subscribe.
-- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.6 s` · Safe Zone sạch
-
-### `S29`
-- **Khớp Beat & Cụm từ neo:** B21 · VO=N/A (`Selected Sources`)
-- **Thời lượng (`Window & ~s`):** 26:07 - 26:18 (~11.0s; ước lượng theo VO + khoảng không lời)
-- **Cỡ cảnh & Bố cục:** WS · Bảng nguồn `BP-04` trên nền `#0F1216` căn lề `x=150`
-- **Nội dung Hình ảnh & Lớp Chữ trên hình:** Ghi công đầy đủ `NARA / U.S. DoD DIMOC`, `USAF`, `U.S. Navy`, `CIA`, các tác giả **`CC BY / CC BY-SA`** (*`VA-09..12, VA-16..20`*), `0` mã nội bộ · `TEXT: chữ 25–28 pt đọc thoáng` (`dz=0.0`)
-- **Mục đích Thị giác:** `[PROOF]` Minh bạch nguồn gốc và tuân thủ giấy phép `CC`
-- **Chuyển động Máy & Đồ họa:** 11s nguồn đọc được, chia dòng hoặc hai plate nếu cần, không nhồi credits; attribution đầy đủ vẫn còn ở description/research notes. Cắt theo câu và điểm nhìn, không pan/zoom vô cớ; ưu tiên footage thật, cut có ý nghĩa.
-- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `[Asset Spec mới: T4 Selected Sources Card]` `[T4-EXPLANATORY]`
-- **Ánh sáng, Bảng màu & Cue Âm thanh:** Obsidian `#0F1216` + Ivory · BGM-11 khác phrase, hạ nhẹ cho nguồn, không card-close. Không SFX; ưu tiên đọc nguồn.
-- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.5 s` · Vùng `y: 110–745` sạch
-
-### `S30`
-- **Khớp Beat & Cụm từ neo:** B22 · `T273` CTA đề xuất (chờ đồng bộ 05/05b; fallback chữ CTA không VO)
-- **Thời lượng (`Window & ~s`):** 26:18 - 26:33 (~15.0s; ước lượng theo VO + khoảng không lời)
-- **Cỡ cảnh & Bố cục:** WS · Lề trái `WHERE THEY STOOD`, vùng phải `x > 640` trống sạch
-- **Nội dung Hình ảnh & Lớp Chữ trên hình:** Tên Where They Stood lề trái; CTA chữ ngắn “More history through Vietnamese eyes · Subscribe” nếu chưa duyệt VO, hoặc bỏ chữ thừa khi đọc T273. Giữ 2/3 phải cho native video + Subscribe, không vẽ nút giả.
-- **Mục đích Thị giác:** [CTA] Follow/subscribe hữu ích sau payoff, không làm gãy câu kết; dẫn tập tiếp theo.
-- **Chuyển động Máy & Đồ họa:** 15s end screen: 0–1s nhạc nối, T273 CTA ~6–7s sau đó 7–8s không VO. Giữ vùng native end screen sạch, không vẽ nút giả. Cắt theo câu và điểm nhìn, không pan/zoom vô cớ; ưu tiên footage thật, cut có ý nghĩa.
-- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `[Asset có sẵn: nền mờ VA-07]` `[T4-EXPLANATORY]`
-- **Ánh sáng, Bảng màu & Cue Âm thanh:** Obsidian sạch · BGM-11 end phrase, duck tự nhiên dưới T273; nổi nhẹ sau CTA, fade sạch 2s cuối. Không SFX CTA, không ding/subscribe bell; nhạc nâng rồi fade.
-- **Chuyển cảnh & Kiểm tra Safe Zone:** Fade to black `1.0 s` · Vùng `x > 640` `0` đè chữ
+1. **Tỷ lệ khung `VF-01..VF-07` (`320×240`, `4:3`) & `0` Side-Blur:** Hiển thị trong cửa sổ lưu trữ `4:3` trên nền **`#0E1217`** thuần hòa mép ngang mịn (**bỏ `100%` side-blur**), kèm badge `ARCHIVAL FILM` (`dz=0.0`).
+2. **Toàn vẹn chứng cứ & `NO-HUMOR ZONE`:** `0` ảnh AI giả tư liệu. **Chỉ `S09` (`B09`, `VF-01`) là ứng viên bật tiếng gốc lịch sử (`8–12 s`, `-6 dB` + limiter)**; `VF-02..VF-07` **`mute`** (`VF-04` bắt buộc `mute` theo `[BAN-02]`/`[BAN-05]`). `0` SFX nổ/súng/máy bay giả trên footage câm. Hạ sạch tông hài tại **`B09/S09`**, **`B11/S11`**, **`B19/S19`**.
+3. **Hai cảnh kết chuẩn `EP-06`:** **`S21` (`Selected Sources`, `11 s`, `VO=N/A`)** trên nền `#0F1216` và **`S22` (`Native End Screen` / `B22` Closing CTA)** chừa sạch vùng phải `x > 640` cho thẻ YouTube.
+4. **Chống đóng hộp (`Subject First — Container Last`):** Không đóng card viền vàng quanh hiện vật đơn lẻ. Xoay vòng cut/hold theo ý câu; ảnh `CC BY` / `CC BY-SA` (`VA-09..VA-12`, `VA-16..VA-20`) bắt buộc gắn credit gọn góc dưới.
+5. **Cảnh báo `Tier C` còn mở:** Chân dung `Robert McNamara` (`VA-23`), `Nguyễn Bá Tòng` (bài `Cựu chiến binh VN` / `QĐND`) chưa tải — nếu chưa duyệt quyền trước TTS/render, giữ caption trung tính hoặc đổi câu nhắc ảnh ở `B19` theo [`05_SCRIPT.md §3`](05_SCRIPT.md).
 
 ---
 
-## 2b. Phương án xử lý hình ảnh (`RULE-06-ALTERNATIVES`)
+## 2. Phân cảnh Chi tiết (`S01..S22` · Planning Window `18:12.74`)
 
-### `S01` — A
-- **Phương án:** A
-- **Mô tả Ý tưởng Thị giác & Chuyển động:** Mở bằng cận đài bán dẫn `VA-11` trong ánh sáng tối giản rồi mới cắt sang footage Trường Sơn (`S02`).
-- **Đánh đổi:** Đúng nghịch lý `T01`, tạo motif callback mạnh về `S21` & `S28`; ít cảnh chiến trường ngay `0–3 s`.
-- **Khuyến nghị:** Khuyến nghị
+### `S01` — U Bo — Two Objects, Two Worlds
+- **Khớp Beat & Cụm từ neo:** `B01` (`T01–T13`, `13` clip, `150` từ) · *"A transistor radio."*
+- **Thời lượng (`Window & ~s`):** 0:00.00 - 0:59.24 (59.24s; VO thật 58.24s + silence 1.0s)
+- **Cỡ cảnh & Bố cục:** CU → MS → CU · `VA-11` lệch trái `#0E1217`, cắt `VA-07` full-width, `VF-01` `4:3` `0` side-blur
+- **Nội dung Hình ảnh & Lớp Chữ trên hình:** [HOOK-CONTRAST] Radio analog minh họa đơn độc, rồi ảnh/footage thực của trung tâm máy tính; màn hình phân biệt illustration và archive. Reveal tên Nguyễn Bá Tòng trên ảnh xác minh được; không giả ảnh ông thời chiến.
+- **Mục đích Thị giác:** Một radio đời thường xuất hiện cạnh một dự án khổng lồ; mở nghịch lý và giới thiệu người kể chuyện thực sự ngay trong phút đầu.
+- **Chuyển động Máy & Đồ họa:** Cắt theo ý câu (`3–8 s`/ảnh tĩnh), ưu tiên footage thật; `0` side-blur, tách text ở lớp `dz=0.0`
+- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `VA-11` (radio minh họa) + `VA-07` (đường Trường Sơn) + `VF-01` (`mute`, bối cảnh) · `[T2-ILLUSTRATIVE]` + `[T1-ARCHIVE]`
+- **Ánh sáng, Bảng màu & Cue Âm thanh:** BGM-23 motif A (plucked soft + air) — tiết chế, không trailer hit · SFX-54 (radio trừu tượng rất ngắn, chỉ trên `VA-11`, tắt khi lời vào) + room tone nhẹ · **Khoảng không lời:** `SIL-01` (1.0s) — Hold 2 vật (radio minh họa + trung tâm máy tính) trước câu hỏi mở đầu
+- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.45 s` hoặc Hard Cut theo nhịp ý · Safe Zone phụ đề đáy sạch
 
-### `S01` — B
-- **Phương án:** B
-- **Mô tả Ý tưởng Thị giác & Chuyển động:** Mở bằng montage không quân từ `VF-03` trước rồi mới hiện đài bán dẫn.
-- **Đánh đổi:** Bắt mắt kiểu video quân sự đại trà nhưng làm yếu bản sắc khám phá.
-- **Khuyến nghị:**
+### `S02` — A Billion-Dollar Proposal — What Was the Bet?
+- **Khớp Beat & Cụm từ neo:** `B02` (`T14–T24`, `11` clip, `153` từ) · *"Meet Robert McNamara, America's secretary of defense."* · **[CTA #1: Early Soft CTA liền mạch, không sting]**
+- **Thời lượng (`Window & ~s`):** 0:59.24 - 1:57.16 (57.92s; VO thật 57.12s + silence 0.8s)
+- **Cỡ cảnh & Bố cục:** MCU → Bản đồ khái quát VN–Lào–Thái Lan (`D-147`) · `INITIAL ESTIMATE · 1966` (`dz=0.0`)
+- **Nội dung Hình ảnh & Lớp Chữ trên hình:** [ORIENTATION] Chân dung McNamara và bản đồ khái quát Việt Nam–Lào–Thái Lan, không chấm vị trí thiết bị. Mốc $1B ghi INITIAL ESTIMATE · 1966; không dùng tổng chi thực tế. Không hiển thị cả biểu đồ kết quả từ đầu.
+- **Mục đích Thị giác:** Cung cấp giá trị sớm: giải thích quy mô, thời điểm và lời hứa; thiết lập góc nhìn kênh, CTA nhẹ rồi chuyển sang nguồn gốc.
+- **Chuyển động Máy & Đồ họa:** Cắt theo ý câu (`3–8 s`/ảnh tĩnh), ưu tiên footage thật; `0` side-blur, tách text ở lớp `dz=0.0`
+- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `VF-02` (`mute`, nền thay tạm `VA-23` McNamara) + `VA-04` (ống cảm biến) + `VA-08` (đường Trường Sơn) · `[T1-ARCHIVE]` + `[T4-EXPLANATORY]`
+- **Ánh sáng, Bảng màu & Cue Âm thanh:** BGM-23 motif B (discovery) — hạ nhẹ dưới cụm `initial estimate` & Early Soft CTA · `0` SFX sting ở CTA; room tone liền mạch · **Khoảng không lời:** `SIL-02` (0.8s) — Nhịp thở ngắn sau Early Soft CTA trước khi quay về năm 1966
+- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.45 s` hoặc Hard Cut theo nhịp ý · Safe Zone phụ đề đáy sạch
 
-### `S15` — A
-- **Phương án:** A
-- **Mô tả Ý tưởng Thị giác & Chuyển động:** Giữ `8–12 s` **tiếng gốc thật `VF-01`** (bối cảnh lịch sử chung, excerpt chờ xác minh) kèm phụ đề trích nguồn `"Archival Audio · U.S. DoD DIMOC"`.
-- **Đánh đổi:** Có thể tạo chiều sâu lịch sử; cân gain sau nghe/đo, không nhạc đè, chờ xác minh excerpt.
-- **Khuyến nghị:** Khuyến nghị
+### `S03` — The Problem That Wouldn't Go Away
+- **Khớp Beat & Cụm từ neo:** `B03` (`T25–T36`, `12` clip, `131` từ) · *"By early nineteen sixty-six, Operation Rolling Thunder, the American bombing campa..."*
+- **Thời lượng (`Window & ~s`):** 1:57.16 - 2:54.18 (57.02s; VO thật 55.52s + silence 1.5s)
+- **Cỡ cảnh & Bố cục:** WS → MS · Cửa sổ `4:3` `0` side-blur xen kẽ ảnh `VA-14` toàn ngang
+- **Nội dung Hình ảnh & Lớp Chữ trên hình:** [CONTEXT] Tư liệu Rolling Thunder đã duyệt và ảnh McNamara; đổi từ cảnh rộng sang chi tiết báo cáo, rồi bản đồ khái quát nguồn cung. Không đồng nhất ảnh bất kỳ với một sự kiện cụ thể.
+- **Mục đích Thị giác:** Khán giả hiểu tại sao ý tưởng có sức hấp dẫn trước khi phán xét; đưa con người, bối cảnh và giới hạn nhận thức thay vì chế nhạo.
+- **Chuyển động Máy & Đồ họa:** Cắt theo ý câu (`3–8 s`/ảnh tĩnh), ưu tiên footage thật; `0` side-blur, tách text ở lớp `dz=0.0`
+- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `VF-03` (`mute`, 1966) + `VF-05` (`mute`, 1966) + `VA-14` (đường Trường Sơn) · `[T1-ARCHIVE]` + `[T2-ILLUSTRATIVE]`
+- **Ánh sáng, Bảng màu & Cue Âm thanh:** BGM-25 neutral low pulse — giảm độ bận khi nhắc chiến tranh · `0` SFX nổ/máy bay; room tone `SFX-25` (-36 dB) chỉ khi nối take · **Khoảng không lời:** `SIL-03` (1.5s) — Khoảng nhìn ảnh bối cảnh cuối beat — không VO, không SFX
+- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.45 s` hoặc Hard Cut theo nhịp ý · Safe Zone phụ đề đáy sạch
 
-### `S15` — B
-- **Phương án:** B
-- **Mô tả Ý tưởng Thị giác & Chuyển động:** Tắt toàn bộ tiếng gốc `VF-01`, giữ hình câm 12s như một đoạn quan sát, không thêm VO.
-- **Đánh đổi:** Đều âm sắc hơn nhưng mất khoảnh khắc *"lịch sử tự lên tiếng"*.
-- **Khuyến nghị:**
+### `S04` — Scientists Enter the Picture
+- **Khớp Beat & Cụm từ neo:** `B04` (`T37–T50`, `14` clip, `153` từ) · *"One of the people who proposed a barrier was Roger Fisher, a Harvard law professor."*
+- **Thời lượng (`Window & ~s`):** 2:54.18 - 3:58.78 (64.60s; VO thật 63.60s + silence 1.0s)
+- **Cỡ cảnh & Bố cục:** Đồ họa tối giản 2 cách hình dung: hàng rào giấy vs. mạng thông tin (`#0E151E`, `dz=0.0`)
+- **Nội dung Hình ảnh & Lớp Chữ trên hình:** [EXPLAINER] Hai cách hình dung trừu tượng: hàng rào trên giấy và một mạng thông tin. Đồ họa tối giản, không bản thiết kế, không thông số triển khai. Ảnh/tài liệu JASON chỉ dùng nếu xác minh đúng.
+- **Mục đích Thị giác:** Chuyển từ vấn đề sang một lựa chọn thực sự, không đọc lịch sử theo kiểu danh sách; làm rõ JASON là nhóm nghiên cứu.
+- **Chuyển động Máy & Đồ họa:** Cắt theo ý câu (`3–8 s`/ảnh tĩnh), ưu tiên footage thật; `0` side-blur, tách text ở lớp `dz=0.0`
+- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `VF-05` (`mute`) + `VF-06` (`mute`, cắt bỏ intro BMEWS) + đồ họa `T4` hai nhánh · `[T4-EXPLANATORY]` + `[T2-ILLUSTRATIVE]`
+- **Ánh sáng, Bảng màu & Cue Âm thanh:** BGM-25 analytical — chuyển sắc tò mò, không tick theo chữ · `0` tick theo chữ; khoảng thoáng tự nhiên · **Khoảng không lời:** `SIL-04` (1.0s) — Cho mắt so sánh 2 nhánh (hàng rào giấy vs. mạng thông tin)
+- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.45 s` hoặc Hard Cut theo nhịp ý · Safe Zone phụ đề đáy sạch
 
----
+### `S05` — A Name for Every Folder
+- **Khớp Beat & Cụm từ neo:** `B05` (`T51–T64`, `14` clip, `139` từ) · *"In September nineteen sixty-six, Lieutenant General Alfred Starbird was put in cha..."*
+- **Thời lượng (`Window & ~s`):** 3:58.78 - 4:56.40 (57.62s; VO thật 56.72s + silence 0.9s)
+- **Cỡ cảnh & Bố cục:** MS · Nhãn hồ sơ xuất hiện tuần tự, tách 2 nhánh trên canvas `#0E1217` (không đóng hộp đơn lẻ)
+- **Nội dung Hình ảnh & Lớp Chữ trên hình:** [COMIC-TIMING] Tên mã xuất hiện lần lượt như vài nhãn hồ sơ, rồi nhóm lại thành hai nhánh PHYSICAL BARRIER / ELECTRONIC SURVEILLANCE. Không biến thành timeline dài; bản đồ khái quát không chi tiết.
+- **Mục đích Thị giác:** Nhịp vui sau giải thích, nhưng kết thúc bằng orientation quan trọng: physical barrier không đồng nghĩa Igloo White.
+- **Chuyển động Máy & Đồ họa:** Cắt theo ý câu (`3–8 s`/ảnh tĩnh), ưu tiên footage thật; `0` side-blur, tách text ở lớp `dz=0.0`
+- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `VF-07` (`mute`, cắt bỏ intro NATO 1963) + đồ họa nhãn hồ sơ `PHYSICAL BARRIER / ELECTRONIC SURVEILLANCE` · `[T4-EXPLANATORY]` + `[T2-ILLUSTRATIVE]`
+- **Ánh sáng, Bảng màu & Cue Âm thanh:** BGM-24 dry wit (nhẹ) — chỉ quanh joke `filing cabinet`, thưa khi phân nhánh · `SFX-28` tiếng giấy rất khẽ (chỉ nếu có chuyển động hồ sơ); `0` laugh track · **Khoảng không lời:** `SIL-05` (0.9s) — Comedy pause sau joke `filing cabinet` — không laugh track
+- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.45 s` hoặc Hard Cut theo nhịp ý · Safe Zone phụ đề đáy sạch
 
-## 3. Phụ thuộc & Kiểm tra Moving Preview (`Procedure 6`)
+### `S06` — The Difference Between Hearing and Seeing
+- **Khớp Beat & Cụm từ neo:** `B06` (`T65–T84`, `20` clip, `145` từ) · *"Let's play a little game."*
+- **Thời lượng (`Window & ~s`):** 4:56.40 - 5:56.96 (60.56s; VO thật 58.56s + silence 2.0s)
+- **Cỡ cảnh & Bố cục:** Plate minh họa phòng ngủ (dấu hỏi trước đáp án) → cut `VA-03`/`VA-04` (`contain`)
+- **Nội dung Hình ảnh & Lớp Chữ trên hình:** [VIEWER-INFERENCE] Minh họa phòng ngủ trung tính; cho thấy biểu tượng dấu hỏi trước khi hiện đáp án. Sau đó ảnh hiện vật bảo tàng hoặc illustration hình dáng tổng thể, không sơ đồ tháo gỡ/cấu tạo/độ nhạy. Khi nhắc mìn, cắt sang hình tôn trọng con người, không đặc tả.
+- **Mục đích Thị giác:** Khán giả tham gia bằng thử nghiệm vô hại, tự phát hiện ý nghĩa của dữ liệu; đưa thuật ngữ dễ hiểu, không kỹ thuật vận hành.
+- **Chuyển động Máy & Đồ họa:** Cắt theo ý câu (`3–8 s`/ảnh tĩnh), ưu tiên footage thật; `0` side-blur, tách text ở lớp `dz=0.0`
+- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `VA-03` (thả cảm biến `1967`) + `VA-04` (ống thả `Igloo White`) + `VA-13` (bối cảnh cảm biến rừng) · `[T1-ARCHIVE]` + `[T2-ILLUSTRATIVE]`
+- **Ánh sáng, Bảng màu & Cue Âm thanh:** Tắt nhạc hoàn toàn ở ví dụ phòng ngủ (`SIL-06`) → trở lại neutral/restrained cuối beat · `TBD-Night-window` (tiếng động gia đình nguyên bản không nhận dạng nguồn) trước `SIL-06` · **Khoảng không lời:** `SIL-06` (2.0s) — Discovery pause sau tiếng động ngoài phòng ngủ để khán giả tự đoán
+- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.45 s` hoặc Hard Cut theo nhịp ý · Safe Zone phụ đề đáy sạch
 
-### 3.1. Kiểm kê Phụ thuộc (`Dependency Table`)
-#### Footage lưu trữ (`VF-01..VF-07`), `S02, S06, S07, S14, S15, S17, S18, S20, S21, S23, S25..S27`
-- **Trạng thái:** Có sẵn (`CONDITIONAL` do `320×240` `LOW-RES`)
-- **Chứng cứ, quyền và đường dẫn/spec:** `assets/clips/VF-01..VF-07` (`PD-USGov`, `~45.5 MiB`, [`assets/MANIFEST.md`](assets/MANIFEST.md))
-- **Phương án dự phòng hoặc trạng thái hình xem trước:** Cửa sổ `4:3` nền `#0E1217` thuần (`0` side-blur)
-- **Phụ trách, khi nào dùng dự phòng và minh chứng cần có:** Layer 8 ưu tiên tìm bản `.mpeg` master nếu thấy vỡ hạt khi xem `1x`
+### `S07` — A Computer With Its Own Building
+- **Khớp Beat & Cụm từ neo:** `B07` (`T85–T95`, `11` clip, `137` từ) · *"Across the Mekong from Laos, in Nakhon Phanom, Thailand, was the center of Igloo W..."*
+- **Thời lượng (`Window & ~s`):** 5:56.96 - 6:51.82 (54.86s; VO thật 53.36s + silence 1.5s)
+- **Cỡ cảnh & Bố cục:** WS → CU · Bản đồ rộng `Nakhon Phanom` (`D-147`) + ảnh `IBM 360/65` ghi rõ `CC BY-SA 4.0`
+- **Nội dung Hình ảnh & Lớp Chữ trên hình:** [SCALE/REVEAL] Ảnh trung tâm Task Force Alpha và IBM nếu có nguồn đúng; không mô phỏng giao diện nhận dạng, quy trình tác chiến, bản đồ tọa độ hoặc thời gian phản ứng. Trên màn hình minh họa chỉ có một reading và dấu hỏi, ghi rõ illustration.
+- **Mục đích Thị giác:** Đổi tầm nhìn từ vật nhỏ sang một môi trường làm việc khổng lồ; khán giả thấy giới hạn màn hình thời kỳ đó.
+- **Chuyển động Máy & Đồ họa:** Cắt theo ý câu (`3–8 s`/ảnh tĩnh), ưu tiên footage thật; `0` side-blur, tách text ở lớp `dz=0.0`
+- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `VA-09`/`VA-17` (`IBM 360/65`, `CC BY-SA 4.0`) + `VA-10`/`VA-18` (tủ máy `CC BY 2.0`) + `VA-01`/`VA-21` (`EC-121`) · `[T6-CONTEMPORARY]` + `[T1-ARCHIVE]`
+- **Ánh sáng, Bảng màu & Cue Âm thanh:** BGM-25 industrial scale (phiên bản khác B03/B04) — không hum đều xuyên chương · `SFX-55` (hum phòng máy minh họa rất nhẹ trên plate `IBM 360/65`, tắt trước punchline) · **Khoảng không lời:** `SIL-07` (1.5s) — Reveal quy mô phòng máy `IBM 360/65` trước punchline `own office`
+- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.45 s` hoặc Hard Cut theo nhịp ý · Safe Zone phụ đề đáy sạch
 
-#### Chân dung `Robert McNamara` (`VA-23`) & `William Westmoreland` (`VA-25`), `S04, S14`
-- **Trạng thái:** Dự kiến (chưa tải do Commons `HTTP 429`)
-- **Chứng cứ, quyền và đường dẫn/spec:** `PD-USGov` (NARA / DoD)
-- **Phương án dự phòng hoặc trạng thái hình xem trước:** [Preview: Fallback] dùng ảnh bối cảnh với chữ tên, tuyệt đối không dùng người khác làm chân dung.
-- **Phụ trách, khi nào dùng dự phòng và minh chứng cần có:** Tầng 6 bổ sung khi hết rate-limit
+### `S08` — Seriously? That Was a Design Proposal?
+- **Khớp Beat & Cụm từ neo:** `B08` (`T96–T109`, `14` clip, `132` từ) · *"An American officer in nineteen seventy-one compared the electronic network to a p..."*
+- **Thời lượng (`Window & ~s`):** 6:51.82 - 7:44.58 (52.76s; VO thật 51.76s + silence 1.0s)
+- **Cỡ cảnh & Bố cục:** MS · Cắt dứt sang sketch hài dán nhãn `PROPOSED / ABANDONED`, hạ sạch tông hài ở câu cuối
+- **Nội dung Hình ảnh & Lớp Chữ trên hình:** [CONTRAST] Chuyển từ ảnh phòng máy sang sketch hài không có cấu tạo kỹ thuật; nhãn PROPOSED / ABANDONED. Minh họa pinball đời thường, không mô phỏng chiến trường thành game. Kết bằng ảnh yên tĩnh để trả nhịp.
+- **Mục đích Thị giác:** Một câu chuyện hài tỉnh bơ cho thấy trí tưởng tượng kỹ sư và bối cảnh địa phương; không biến thành giai thoại sai về thiết bị đã triển khai.
+- **Chuyển động Máy & Đồ họa:** Cắt theo ý câu (`3–8 s`/ảnh tĩnh), ưu tiên footage thật; `0` side-blur, tách text ở lớp `dz=0.0`
+- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `VA-09` (tạo tương phản từ phòng máy) + sketch minh họa `PROPOSED / ABANDONED` + đồ họa pinball đời thường · `[T2-ILLUSTRATIVE]` + `[T4-EXPLANATORY]`
+- **Ánh sáng, Bảng màu & Cue Âm thanh:** BGM-24 dry wit nhẹ → hạ hoàn toàn trước câu cuối chuyển `B09` · `0` cartoon SFX / boing / shutter / laugh track · **Khoảng không lời:** `SIL-08` (1.0s) — Deadpan pause sau joke email hủy dự án, hạ sạch tông hài trước `B09`
+- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.45 s` hoặc Hard Cut theo nhịp ý · Safe Zone phụ đề đáy sạch
 
-#### Đồ họa `T4` & Bản đồ `Natural Earth 3-stage`, `S05, S07, S08, S11, S24, S29, S30`
-- **Trạng thái:** Dự kiến (dựng bằng `vidkit` theo chuẩn `EP-03`/`EP-06`)
-- **Chứng cứ, quyền và đường dẫn/spec:** Nội bộ, kiểm `D-147`
-- **Phương án dự phòng hoặc trạng thái hình xem trước:** Giữ Anti-Container (`D-217`)
-- **Phụ trách, khi nào dùng dự phòng và minh chứng cần có:** Tầng 8 (`validate-production`)
+### `S09` — The Wall That Didn't Become the Whole Story
+- **Khớp Beat & Cụm từ neo:** `B09` (`T110–T122`, `13` clip, `144` từ) · *"Work on the physical barrier began in nineteen sixty-seven."*
+- **Thời lượng (`Window & ~s`):** 7:44.58 - 8:46.34 (61.76s; VO thật 59.76s + silence 2.0s)
+- **Cỡ cảnh & Bố cục:** WS `4:3` `VF-01` `0` side-blur → 2 nhánh `PHYSICAL BARRIER FADES / ELECTRONIC NETWORK CONTINUES`
+- **Nội dung Hình ảnh & Lớp Chữ trên hình:** [TRANSITION] Tư liệu DMZ và Khe Sanh đã xác minh ở mức bối cảnh, không mô tả vị trí, diễn biến tác chiến hoặc hiệu quả từng đòn; thẻ 1967–1969 chỉ hiện mốc liên quan. Sau đó hai nhánh visual: physical barrier fades / electronic network continues.
+- **Mục đích Thị giác:** Giải quyết số phận phần hàng rào vật lý sớm, chuyển sang điện tử; tránh nhầm thời điểm kết thúc.
+- **Chuyển động Máy & Đồ họa:** Cắt theo ý câu (`3–8 s`/ảnh tĩnh), ưu tiên footage thật; `0` side-blur, tách text ở lớp `dz=0.0`
+- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `VF-01` (**ứng viên archival audio `8–12 s`** Khe Sanh, `-6 dB` + limiter) + `VA-05` (`750×536`, khung vừa) + `VA-24` (Melvin Laird bối cảnh `1968–69`) · `[T1-ARCHIVE]` + `[T4-EXPLANATORY]`
+- **Ánh sáng, Bảng màu & Cue Âm thanh:** NO-HUMOR ZONE: BGM-09 tối giản hoặc im hẳn khi nhắc Khe Sanh, không drone dọa nạt · **Ứng viên `VF-01` archival audio (`8–12 s`, `-6 dB` + limiter, nhãn `Archival Audio · U.S. DoD DIMOC`)**; `0` SFX giả · **Khoảng không lời:** `SIL-09` (2.0s) — NO-HUMOR ZONE — khoảng lặng sau Khe Sanh trước chuyển chính sách
+- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.45 s` hoặc Hard Cut theo nhịp ý · Safe Zone phụ đề đáy sạch
 
-#### Tư liệu phía Việt Nam (`Tier C`), `S10, S17, S19, S28`
-- **Trạng thái:** Chờ xin phép (`🔴 PERMISSION REQUIRED`)
-- **Chứng cứ, quyền và đường dẫn/spec:** [`../../02_SOURCE_DOSSIER.md`](../../02_SOURCE_DOSSIER.md#31-ưu-tiên-1--nhánh-việt-nam-khảo-sát-đầu-tiên--cảnh-báo-tier-c)
-- **Phương án dự phòng hoặc trạng thái hình xem trước:** Bộ `VA-06..08, VA-14..16, VA-22` đã xác minh sạch quyền
-- **Phụ trách, khi nào dùng dự phòng và minh chứng cần có:** Owner quyết định liên hệ Viện Phim VN / bảo tàng
+### `S10` — Across the Mekong — Trường Sơn
+- **Khớp Beat & Cụm từ neo:** `B10` (`T123–T134`, `12` clip, `124` từ) · *"Trường Sơn."*
+- **Thời lượng (`Window & ~s`):** 8:46.34 - 9:38.76 (52.42s; VO thật 49.92s + silence 2.5s)
+- **Cỡ cảnh & Bố cục:** Bản đồ khái quát `Trường Sơn` → montage tĩnh chậm các ảnh đường rừng & xe đạp thồ (`D-217`)
+- **Nội dung Hình ảnh & Lớp Chữ trên hình:** [POV-SHIFT] Bản đồ khu vực rộng, chuyển sang ảnh núi/rừng/đường và chân dung công nhân đường nếu nguồn phù hợp; không truy vết chi tiết tuyến hoặc phương thức vận tải. Cho thấy Trường Sơn là dãy núi gắn với một mạng đường, không chỉ một con đường.
+- **Mục đích Thị giác:** Đưa điểm nhìn Việt Nam thành trải nghiệm không gian và con người; mở chương bằng hình và âm thanh thay vì câu hỏi mới.
+- **Chuyển động Máy & Đồ họa:** Cắt theo ý câu (`3–8 s`/ảnh tĩnh), ưu tiên footage thật; `0` side-blur, tách text ở lớp `dz=0.0`
+- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `VA-07`, `VA-08`, `VA-14`, `VA-15`, `VA-22` (đường Trường Sơn, ảnh dọc `contain`) + `VA-06`/`VA-16` (xe đạp thồ `CC0`/`CC BY-SA 4.0`) · `[T1-ARCHIVE]` + `[T6-CONTEMPORARY]`
+- **Ánh sáng, Bảng màu & Cue Âm thanh:** BGM-10 motif `Trường Sơn` mở ấm dần — không nhạc khải hoàn · Room tone / ambience rừng thiết kế (`-34..-36 dB`, ghi rõ thiết kế, không radio giả) · **Khoảng không lời:** `SIL-10` (2.5s) — Ambient/motif mở sang không gian dãy núi `Trường Sơn` không thoại
+- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.45 s` hoặc Hard Cut theo nhịp ý · Safe Zone phụ đề đáy sạch
 
-### 3.2. Kiểm tra Đoạn Xem thử Chuyển động `60–90 s` (`Procedure 6 — Long 16:9`)
-- **Áp dụng:** Bắt buộc (`Long 16:9`)
-- **Đoạn chọn thử:** **3 đoạn bắt buộc 60–90s mỗi đoạn:** (A) S08–S10, chọn đoạn T51–T65 có deadpan/cảnh cửa sổ; (B) S17–S19, đoạn T119–T144 có chuyển góc nhìn và khoảng im; (C) S21–S22 callback → suy ngẫm. Thêm preview 30–45s đoạn kết S28–S30, kiểm CTA và nhạc. S15 nghe riêng insert..
-- **Đường dẫn & cơ sở giọng:** Chờ gen batch TTS `Michael Tran` (`272` clip).
-- **Trạng thái kiểm tra:** `Pending — chưa render preview`.
+### `S11` — Work That Had to Continue
+- **Khớp Beat & Cụm từ neo:** `B11` (`T135–T141`, `7` clip, `105` từ) · *"A road doesn't repair itself."*
+- **Thời lượng (`Window & ~s`):** 9:38.76 - 10:19.24 (40.48s; VO thật 38.48s + silence 2.0s)
+- **Cỡ cảnh & Bố cục:** MS chậm, tôn trọng con người, giữ ảnh đủ lâu; `0` ảnh thương vong gây sốc
+- **Nội dung Hình ảnh & Lớp Chữ trên hình:** [HUMAN-SCALE] Ảnh lưu trữ đúng bối cảnh người sửa đường, rừng và đường hư hại. Không chọn ảnh thương vong để sốc; không nhầm ảnh minh họa với hình của một nhân vật cụ thể. Giữ ảnh đủ lâu để người xem quan sát người lao động.
+- **Mục đích Thị giác:** Khoảng lặng cảm xúc, cho thấy stakes con người; không lặp luận điểm bằng lời giảng.
+- **Chuyển động Máy & Đồ họa:** Cắt theo ý câu (`3–8 s`/ảnh tĩnh), ưu tiên footage thật; `0` side-blur, tách text ở lớp `dz=0.0`
+- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `VA-08`, `VA-15`, `VA-22` (đường rừng Trường Sơn) + `VF-04` (**BẮT BUỘC `MUTE`** theo `[BAN-02]`/`[BAN-05]`) · `[T1-ARCHIVE]`
+- **Ánh sáng, Bảng màu & Cue Âm thanh:** NO-HUMOR ZONE: BGM-09 thưa, rút về room tone ở câu thương vong · Room tone `SFX-25` (-36 dB); `0` tiếng nổ giả, `VF-04` **bắt buộc `MUTE`** · **Khoảng không lời:** `SIL-11` (2.0s) — Emotional pause (NO-HUMOR ZONE) — nhạc rút về room tone
+- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.45 s` hoặc Hard Cut theo nhịp ý · Safe Zone phụ đề đáy sạch
 
----
+### `S12` — Meet Nguyễn Bá Tòng
+- **Khớp Beat & Cụm từ neo:** `B12` (`T142–T150`, `9` clip, `128` từ) · *"Tòng was serving with a Trường Sơn engineering unit in nineteen seventy, at a plac..."*
+- **Thời lượng (`Window & ~s`):** 10:19.24 - 11:10.32 (51.08s; VO thật 50.08s + silence 1.0s)
+- **Cỡ cảnh & Bố cục:** Placeholder/caption lịch sự tên `Nguyễn Bá Tòng · U Bò 1970` trên nền bối cảnh, không giả ảnh nhân vật
+- **Nội dung Hình ảnh & Lớp Chữ trên hình:** [HUMAN-ANCHOR] Chân dung xác minh được của Nguyễn Bá Tòng, mốc U Bò 1970 trong chữ nhỏ; ảnh minh họa bối cảnh khác gắn nhãn. Không dựng lại hành động nhận dạng/thao tác ngoài thực địa.
+- **Mục đích Thị giác:** Trả lại chủ thể đã gieo ở mở đầu; giới thiệu ngắn, rõ vì sao lời kể của ông quan trọng, không hư cấu tâm lý.
+- **Chuyển động Máy & Đồ họa:** Cắt theo ý câu (`3–8 s`/ảnh tĩnh), ưu tiên footage thật; `0` side-blur, tách text ở lớp `dz=0.0`
+- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `VA-14` + `VA-22` (bối cảnh `U Bò` minh họa có nhãn) · **Lưu ý `Tier C`:** chân dung `Nguyễn Bá Tòng` chưa tải (chờ duyệt quyền) · `[T1-ARCHIVE]` + `[Tier C Pending]`
+- **Ánh sáng, Bảng màu & Cue Âm thanh:** BGM-23 discovery trở lại rất nhẹ — không trailer hit · `0` SFX; ưu tiên nghe rõ phát âm `Nguyễn Bá Tòng` & `U Bò` · **Khoảng không lời:** `SIL-12` (1.0s) — Nhịp thở trước khi nhắc tên `Nguyễn Bá Tòng · U Bò 1970`
+- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.45 s` hoặc Hard Cut theo nhịp ý · Safe Zone phụ đề đáy sạch
 
-## 4. Kiểm tra Trước Cổng QG-6 (Evaluation Matrix)
+### `S13` — The Museum Label That Wasn't There
+- **Khớp Beat & Cụm từ neo:** `B13` (`T151–T164`, `14` clip, `115` từ) · *"One thing I appreciate about museums is the little label."*
+- **Thời lượng (`Window & ~s`):** 11:10.32 - 12:00.16 (49.84s; VO thật 47.84s + silence 2.0s)
+- **Cỡ cảnh & Bố cục:** Full-screen `#0E1217` — để hình tự kể `2 s` trước khi hiện nhãn `cây nhiệt đới` sau câu hỏi
+- **Nội dung Hình ảnh & Lớp Chữ trên hình:** [OBJECT-REVEAL] Ảnh hiện vật cây nhiệt đới đã xác minh, nếu không có dùng illustration đánh dấu. Bố cục full-screen, reveal nhãn tên sau 2s. Không mô tả thu hồi, vô hiệu hóa hoặc mổ thiết bị.
+- **Mục đích Thị giác:** Visual reveal: cảm nhận sự khác biệt giữa hiện vật đã có chú thích và sự không chắc chắn khi gặp vật lạ; không kể chi tiết kỹ thuật.
+- **Chuyển động Máy & Đồ họa:** Cắt theo ý câu (`3–8 s`/ảnh tĩnh), ưu tiên footage thật; `0` side-blur, tách text ở lớp `dz=0.0`
+- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `VA-04` (ống cảm biến) + `VA-13` (hiện vật bảo tàng CIA PD) + khoảng reveal nhãn `2 s` · `[T1-ARCHIVE]`
+- **Ánh sáng, Bảng màu & Cue Âm thanh:** BGM-23 thưa, giữ tò mò, dứt gọn cuối câu cắt sang radio · Room tone nhẹ trong `SIL-13`; `0` âm cơ khí giả · **Khoảng không lời:** `SIL-13` (2.0s) — Discovery pause để khán giả tự nhìn hiện vật trước nhãn `cây nhiệt đới`
+- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.45 s` hoặc Hard Cut theo nhịp ý · Safe Zone phụ đề đáy sạch
 
-- [ ] `[QG6-CRIT-1]`: Đủ `9` trường parser cho `S01..S30` (`B01..B20` + `Selected Sources` + `End Screen`).
-- [ ] `[QG6-CRIT-2]`: `T1–T6` rõ ràng, `0` `T7`, `0` side-blur, loại `VF-08`, `VF-04` `mute` bắt buộc, `0` SFX nổ/máy bay giả trên footage câm.
-- [ ] `[QG6-CRIT-3]`: Căn lại timecode `0.01 s` sau khi có take thật `Michael Tran` (`AA-23`).
-- [ ] `[QG6-CRIT-4]`: Tách `Editorial Overlay` (`dz=0.0`), nhãn `CC`, bản đồ `Natural Earth 3-stage` (`D-147`).
-- [ ] `[QG6-CRIT-5]`: Đồng bộ `1:1` **`S01..S30`** với [`06b_AUDIO_DESIGN.md`](06b_AUDIO_DESIGN.md).
-- [ ] `[QG6-CRIT-6]`: Motif callback đài bán dẫn & đối chiếu `IBM` vs. Trường Sơn + phương án `§2b`.
-- [ ] `[QG6-CRIT-7]`: Xuất `30/30` khung `preview/Snn_preview.jpg` & HTML review sau khi dựng `vidkit`.
-- [ ] `[QG6-CRIT-8]`: Tách riêng `S29 Selected Sources` (`11 s`) và `S30 Native End Screen` (`15 s`).
-- [ ] `[QG6-CRIT-9]`: Render & kiểm `60–90 s` moving preview (`Procedure 6`).
-- [ ] `[QG6-CRIT-10]`: Hoàn tất phụ thuộc (`VA-23`, `VA-25`, master footage) trước `QG-7 → 🔴 HG-2`.
+### `S14` — The Radio Returns — The Account, Not a Verdict
+- **Khớp Beat & Cụm từ neo:** `B14` (`T165–T178`, `14` clip, `165` từ) · *"The radio."*
+- **Thời lượng (`Window & ~s`):** 12:00.16 - 13:07.80 (67.64s; VO thật 65.84s + silence 1.8s)
+- **Cỡ cảnh & Bố cục:** Split/match-cut sạch không viền vàng · thẻ nhỏ `Vietnamese veteran account, published 2022` (`dz=0.0`)
+- **Nội dung Hình ảnh & Lớp Chữ trên hình:** [PAYOFF] Đặt radio và ảnh thiết bị trong hai khung hoặc nối hình bằng match cut. Thẻ nhỏ 'Vietnamese veteran account, published 2022'. Không sơ đồ trận địa, vị trí, khoảng cách, trình tự hành động, loại máy bay/bom, hoặc hình tái dựng trận đánh. Forest archive chỉ làm bối cảnh có nhãn.
+- **Mục đích Thị giác:** Payoff chính: đưa giai thoại đúng mức chứng cứ, đủ rõ và có sự tương phản; không giảng lại nguyên lý hay mô phỏng quy trình đánh lừa.
+- **Chuyển động Máy & Đồ họa:** Cắt theo ý câu (`3–8 s`/ảnh tĩnh), ưu tiên footage thật; `0` side-blur, tách text ở lớp `dz=0.0`
+- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `VA-11`/`VA-12` (đài bán dẫn minh họa `CC BY-SA 2.0` / `CC BY 2.0`) match-cut với `VA-13` + `VA-07` · `[T2-ILLUSTRATIVE]` + `[T1-ARCHIVE]`
+- **Ánh sáng, Bảng màu & Cue Âm thanh:** BGM-23 rút nhịp khi chuyển sang hệ quả; không stinger thắng lợi · `SFX-54` reprise rất ngắn trên `VA-11/12` rồi rút ngay; `0` fake broadcast / tiếng bom · **Khoảng không lời:** `SIL-14` (1.8s) — Giữ hình sau câu kết quả giai thoại, tách rõ trước thành ngữ
+- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.45 s` hoặc Hard Cut theo nhịp ý · Safe Zone phụ đề đáy sạch
 
+### `S15` — People, Not Just Gadgets
+- **Khớp Beat & Cụm từ neo:** `B15` (`T179–T189`, `11` clip, `132` từ) · *"Some veterans describe road crews making use of stone left behind by the very dest..."*
+- **Thời lượng (`Window & ~s`):** 13:07.80 - 14:01.78 (53.98s; VO thật 52.48s + silence 1.5s)
+- **Cỡ cảnh & Bố cục:** MS → Card văn bản tối giản trích dẫn 1 dòng nguồn `2004`, không tái dựng chiến trường
+- **Nội dung Hình ảnh & Lớp Chữ trên hình:** [CONTEXT/CONTRAST] Hình người sửa đường có xuất xứ, đất đá và rừng bị hư hại; chuyển sang ảnh bài Air Force & Space Forces đúng thời kỳ xuất bản, không minh họa kỹ thuật đối phó/giả lập chiến trường.
+- **Mục đích Thị giác:** Mở rộng câu chuyện từ nghịch lý radio đến công việc và suy nghĩ của con người; nối hai nguồn thay vì nhồi mẹo chiến trường.
+- **Chuyển động Máy & Đồ họa:** Cắt theo ý câu (`3–8 s`/ảnh tĩnh), ưu tiên footage thật; `0` side-blur, tách text ở lớp `dz=0.0`
+- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `VA-16` (`CC BY-SA 4.0`) + `VA-06` (`CC0`) + `VA-07` + card trích dẫn hồi cứu `Air Force Association (2004)` · `[T6-CONTEMPORARY]` + `[T1-ARCHIVE]`
+- **Ánh sáng, Bảng màu & Cue Âm thanh:** BGM-10 trung tính ấm — không hiệu ứng chiến trường · `0` SFX nổ hoặc máy phát · **Khoảng không lời:** `SIL-15` (1.5s) — Để ảnh đường & người lao động tự kể, không punchline
+- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.45 s` hoặc Hard Cut theo nhịp ý · Safe Zone phụ đề đáy sạch
 
-## 5. Review handoff v1.2 — kiểm experiential QC trước HG-2
+### `S16` — The Scoreboard on Paper
+- **Khớp Beat & Cụm từ neo:** `B16` (`T190–T204`, `15` clip, `153` từ) · *"Six thousand."*
+- **Thời lượng (`Window & ~s`):** 14:01.78 - 15:05.78 (64.00s; VO thật 62.00s + silence 2.0s)
+- **Cỡ cảnh & Bố cục:** Full-width `#0E151E` · mở dần `3` stage, chữ lớn đọc rõ trên điện thoại, tách biệt `DISPUTED ESTIMATES`
+- **Nội dung Hình ảnh & Lớp Chữ trên hình:** [VIEWER-INFERENCE / DATA] Hiện ba mức báo cáo lần lượt (6,000; 10,000; 20,000), luôn giữ nhãn REPORTED DESTROYED OR DAMAGED, theo mùa khô; không gán toàn bộ cho Igloo White. Sau hold, hiện riêng điều chỉnh Senate và CIA/DIA nếu đã kiểm, nhãn DISPUTED ESTIMATES / NOT VERIFIED TOTALS; không trộn chung đơn vị. Nếu chữ nhỏ, chia hai cảnh.
+- **Mục đích Thị giác:** Payoff tuyến kết quả: để khán giả đọc con số trước, phát hiện khoảng cách giữa reported/verified; dùng joke văn phòng, không châm biếm thương vong.
+- **Chuyển động Máy & Đồ họa:** Cắt theo ý câu (`3–8 s`/ảnh tĩnh), ưu tiên footage thật; `0` side-blur, tách text ở lớp `dz=0.0`
+- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** Đồ họa `T4` ba mức báo cáo (`6,000` / `10,000` / `20,000` — luôn giữ nhãn `REPORTED DESTROYED OR DAMAGED`) + khung riêng điều chỉnh `Senate ~30%` / `CIA/DIA ~75%` · `[T4-EXPLANATORY]`
+- **Ánh sáng, Bảng màu & Cue Âm thanh:** BGM-25 thưa, bỏ tick từng số; lắng xuống sau joke `spreadsheet` · `0` tick từng số; `0` SFX sau câu đùa `spreadsheet` · **Khoảng không lời:** `SIL-16` (2.0s) — Để khán giả tự đọc chart `6k/10k/20k` trước câu hỏi `spreadsheet`
+- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.45 s` hoặc Hard Cut theo nhịp ý · Safe Zone phụ đề đáy sạch
 
-- [ ] Render nháp toàn cảnh, nghe liên tục 1x; đánh dấu đoạn VO dồn, ảnh đứng, nhạc loop, âm lấn thoại. Không QG PASS từ số trường parser.
-- [ ] Kiểm từng SIL-ID tồn tại đúng T-ID, thời gian không narrator đo theo waveform; không nhồi BGM/SFX vào vùng gần im. Nếu thiếu nhịp, sửa hình/nhạc/pause thay vì đọc nhanh.
-- [ ] Kiểm khung hình thật tại từng subcut, cả video trải nghiệm phải có chủ thể mới khi ý mới; không frame slideshow hoặc gold border.
-- [ ] Kiểm quyền, định danh, nguồn hình, biểu đồ và câu hook/title (giai thoại không được biến thành khẳng định nhân quả toàn chương trình); footage khớp bối cảnh, không thay bằng tư liệu lạc đề. ILL-NIGHT-WINDOW tạo như minh họa, không fake archive.
-- [ ] Đồng bộ 05/05b nếu dùng T273, không thay cấu hình voice; xuất bảng cue timing theo take thật, nghe CTA và native end screen.
-- Chỉ desk review hai attachment; chưa kiểm kho tài liệu, file footage, source dossier, parser vidkit, audio thật, hoặc render; QG-6/HG-2 OPEN.
+### `S17` — The Network Beyond the Numbers
+- **Khớp Beat & Cụm từ neo:** `B17` (`T205–T215`, `11` clip, `135` từ) · *"It was still growing."*
+- **Thời lượng (`Window & ~s`):** 15:05.78 - 15:58.50 (52.72s; VO thật 50.72s + silence 2.0s)
+- **Cỡ cảnh & Bố cục:** Callback bản đồ `B02` (đổi nhãn) → ảnh đường rừng Trường Sơn & người lao động
+- **Nội dung Hình ảnh & Lớp Chữ trên hình:** [RECONTEXTUALIZATION] Bản đồ khái quát từ B02 trở lại với nhãn NETWORK CONTINUED; không vẽ chiến thuật, tuyến né, ngụy trang, số liệu đường nếu chưa xác minh. Chuyển người làm đường và phương tiện lưu trữ không gán nhầm địa điểm.
+- **Mục đích Thị giác:** Mở rộng từ scoreboard đến lịch sử, không khẳng định phiến diện mọi biện pháp vô hiệu. Trả motif bản đồ và con người.
+- **Chuyển động Máy & Đồ họa:** Cắt theo ý câu (`3–8 s`/ảnh tĩnh), ưu tiên footage thật; `0` side-blur, tách text ở lớp `dz=0.0`
+- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** Bản đồ khái quát `B02` trở lại (`NETWORK CONTINUED`) + `VA-14` + `VA-08` + `VA-22` · `[T4-EXPLANATORY]` + `[T1-ARCHIVE]`
+- **Ánh sáng, Bảng màu & Cue Âm thanh:** BGM-10 motif `Trường Sơn` reprise có chiều sâu (không triumph) · Room tone nhẹ trong `SIL-17` · **Khoảng không lời:** `SIL-17` (2.0s) — Non-VO tư liệu người và đường Trường Sơn trước khi chuyển `1972`
+- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.45 s` hoặc Hard Cut theo nhịp ý · Safe Zone phụ đề đáy sạch
+
+### `S18` — The Machines Go Quiet
+- **Khớp Beat & Cụm từ neo:** `B18` (`T216–T222`, `7` clip, `76` từ) · *"By nineteen seventy-two, Commando Hunt was coming to an end."*
+- **Thời lượng (`Window & ~s`):** 15:58.50 - 16:33.06 (34.56s; VO thật 32.56s + silence 2.0s)
+- **Cỡ cảnh & Bố cục:** Dissolve chậm từ phòng máy/máy bay sang mốc `1972–1973`, nền `#0E1217` sạch
+- **Nội dung Hình ảnh & Lớp Chữ trên hình:** [RESOLUTION] Mốc 1972–73, ảnh tài liệu Hiệp định Paris đã xác minh; dissolve từ phòng máy lưu trữ đã gắn nhãn sang hiện vật, không tái dựng việc tháo máy cụ thể khi thiếu tư liệu.
+- **Mục đích Thị giác:** Khép tiến trình thời gian, cho cảm xúc chuyển từ ồn ào công nghệ sang lịch sử con người; không đọc thêm danh sách số liệu.
+- **Chuyển động Máy & Đồ họa:** Cắt theo ý câu (`3–8 s`/ảnh tĩnh), ưu tiên footage thật; `0` side-blur, tách text ở lớp `dz=0.0`
+- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `VF-02` (`mute`) + `VA-01` (`EC-121`) + card mốc `1972–1973 · Paris Peace Accords` · `[T1-ARCHIVE]` + `[T4-EXPLANATORY]`
+- **Ánh sáng, Bảng màu & Cue Âm thanh:** BGM-25 lắng dần về texture thưa rồi tan · `0` card-close / shutter · **Khoảng không lời:** `SIL-18` (2.0s) — Nhạc lắng xuống texture thưa khi công nghệ khép lại
+- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.45 s` hoặc Hard Cut theo nhịp ý · Safe Zone phụ đề đáy sạch
+
+### `S19` — The Man in the Photograph
+- **Khớp Beat & Cụm từ neo:** `B19` (`T223–T230`, `8` clip, `104` từ) · *"Here is Nguyễn Bá Tòng beside one of those remarkable objects in a museum."*
+- **Thời lượng (`Window & ~s`):** 16:33.06 - 17:15.54 (42.48s; VO thật 40.48s + silence 2.0s)
+- **Cỡ cảnh & Bố cục:** Tập trung chủ thể, không khung huân chương giả, `NO-HUMOR ZONE`
+- **Nội dung Hình ảnh & Lớp Chữ trên hình:** [HUMAN RESOLUTION] Ảnh Nguyễn Bá Tòng cùng hiện vật chỉ dùng nếu xác minh identity/caption/rights; không dùng ảnh không rõ nguồn. Tập trung chủ thể, tránh khung thưởng huân chương giả.
+- **Mục đích Thị giác:** Khép tuyến Nguyễn Bá Tòng và định vị nhân văn, không tạo giật gân hoặc suy đoán ngày vinh danh.
+- **Chuyển động Máy & Đồ họa:** Cắt theo ý câu (`3–8 s`/ảnh tĩnh), ưu tiên footage thật; `0` side-blur, tách text ở lớp `dz=0.0`
+- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `VA-13` (hiện vật) + `VA-06` (`CC0`) · **Lưu ý `Tier C`:** ảnh ông `Nguyễn Bá Tòng` cùng hiện vật chưa tải — nếu không duyệt quyền sẽ đổi câu dẫn theo `05_SCRIPT §3` · `[T1-ARCHIVE]` + `[Tier C Pending]`
+- **Ánh sáng, Bảng màu & Cue Âm thanh:** NO-HUMOR ZONE: BGM-10 ấm trung tính, không epic · `0` hiệu ứng giả ghi âm nhân vật · **Khoảng không lời:** `SIL-19` (2.0s) — NO-HUMOR ZONE — khoảng lặng nhân văn trên hiện vật/tư liệu
+- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.45 s` hoặc Hard Cut theo nhịp ý · Safe Zone phụ đề đáy sạch
+
+### `S20` — One Object, A Different Way to See It
+- **Khớp Beat & Cụm từ neo:** `B20` (`T231–T237`, `7` clip, `76` từ) · *"So we end up with two objects."*
+- **Thời lượng (`Window & ~s`):** 17:15.54 - 17:47.34 (31.80s; VO thật 28.80s + silence 3.0s)
+- **Cỡ cảnh & Bố cục:** Callback 2 vật (`radio` + `cảm biến`), kết full-width sạch `#0E1217`, không viền vàng
+- **Nội dung Hình ảnh & Lớp Chữ trên hình:** [MOTIF / FINAL IMAGE] Trở lại radio + hiện vật bảo tàng, phân biệt radio minh họa không phải vật gốc. Cắt sang ảnh cuối full width, không viền vàng hoặc montage nhắc lại toàn bộ. Sau 3s chuyển thẻ nguồn gọn khi cần.
+- **Mục đích Thị giác:** Kết bằng trải nghiệm và một phản chiếu có cá tính, không rao giảng; trả callback tiếng động đời thường một lần, chừa hình kết.
+- **Chuyển động Máy & Đồ họa:** Cắt theo ý câu (`3–8 s`/ảnh tĩnh), ưu tiên footage thật; `0` side-blur, tách text ở lớp `dz=0.0`
+- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `VA-12`/`VA-19`/`VA-20` (radio minh họa) + `VA-13` (cảm biến) + `VA-06` (`CC0`) full-width cuối · `[T2-ILLUSTRATIVE]` + `[T1-ARCHIVE]`
+- **Ánh sáng, Bảng màu & Cue Âm thanh:** BGM-22/23 reprise ấm, nhường khoảng thở ở `SIL-20` · Callback tiếng động đời thường cực khẽ từ `B06` (nếu phù hợp sau audition); `0` âm đóng sách · **Khoảng không lời:** `SIL-20` (3.0s) — Final image hold full-width trước thẻ nguồn & End Screen
+- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.45 s` hoặc Hard Cut theo nhịp ý · Safe Zone phụ đề đáy sạch
+
+### `S21` — Selected Sources (`VO=N/A`)
+- **Khớp Beat & Cụm từ neo:** Nguồn chọn lọc (`05_SCRIPT.md §3`, không đọc thành VO)
+- **Thời lượng (`Window & ~s`):** 17:47.34 - 17:58.34 (11.00s)
+- **Cỡ cảnh & Bố cục:** Thẻ chữ tối giản trên nền `#0F1216`, nhóm ngắn dễ đọc trên điện thoại
+- **Nội dung Hình ảnh & Lớp Chữ trên hình:** Nguồn FRUS 1964–68, Air & Space Forces Magazine (2004), Cựu chiến binh VN (2022), QĐND, PD-USGov / CC BY attributions
+- **Mục đích Thị giác:** `[TRANSPARENCY]` Chứng cứ hậu trường (`Evidence Behind the Story`)
+- **Chuyển động Máy & Đồ họa:** `STATIC_HOLD` sạch, không hiệu ứng chạy chữ
+- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** `[T4-EXPLANATORY]`
+- **Ánh sáng, Bảng màu & Cue Âm thanh:** Obsidian `#0F1216` + Ivory `#F4F1EA` · BGM-22/23 fade mỏng, `0` SFX
+- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.5 s` · Chừa sạch biên điện thoại
+
+### `S22` — Closing CTA — Native End Screen
+- **Khớp Beat & Cụm từ neo:** `B22` (`T238–T239`, `2` clip, `22` từ) · *"If you'd like to discover more stories through Vietnamese eyes, subscribe to Where..."* · **[CTA #2: Closing CTA + Native End Screen]**
+- **Thời lượng (`Window & ~s`):** 17:58.34 - 18:12.74 (14.40s; VO thật 6.40s + silence 0.0s + tail 8.0s)
+- **Cỡ cảnh & Bố cục:** End screen sạch, không chữ đè vùng thẻ Subscribe/Playlist thực của Studio
+- **Nội dung Hình ảnh & Lớp Chữ trên hình:** [END-SCREEN] Nền tối sạch, chủ thể/motif nhỏ ở trái chỉ nếu không tranh chấp native end screen. Playlist và subscribe theo vùng safe zone thực của Studio; không mặc định S30 cũ.
+- **Mục đích Thị giác:** CTA riêng sau kết cảm xúc; nghỉ ngắn trước khi mời theo dõi, không bóp phần kết hoặc kéo dài bằng thoại.
+- **Chuyển động Máy & Đồ họa:** Cắt theo ý câu (`3–8 s`/ảnh tĩnh), ưu tiên footage thật; `0` side-blur, tách text ở lớp `dz=0.0`
+- **Tư liệu Nguồn & Phân loại (`T1`–`T6`):** Nền tối `#0F1216` sạch, motif radio mờ bên trái (`x < 640`), chừa sạch `x > 640` cho native YouTube End Screen · `[T4-EXPLANATORY]`
+- **Ánh sáng, Bảng màu & Cue Âm thanh:** BGM-11 hoặc reprise fade tự nhiên dưới End Screen — `0` SFX · `0` SFX · **Khoảng không lời:** `—` (0.0s) — Không có silence cue ngoài tail End Screen
+- **Chuyển cảnh & Kiểm tra Safe Zone:** Crossfade `0.45 s` hoặc Hard Cut theo nhịp ý · Safe Zone phụ đề đáy sạch

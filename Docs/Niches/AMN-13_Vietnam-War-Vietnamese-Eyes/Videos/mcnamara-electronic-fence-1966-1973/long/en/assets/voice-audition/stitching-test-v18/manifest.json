@@ -1,0 +1,48 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "EliyIyR0jlrh5WJTn4Vz",
+  "output_format": "mp3_44100_192",
+  "total_chars": 0,
+  "clips": [
+    {
+      "tid": "T19",
+      "file": "T19_narrator_b02_06.mp3",
+      "bytes": 93456,
+      "chars": 0,
+      "request_id": "xneGtNhWuxVYAbqs1Oav",
+      "has_prev": true,
+      "has_next": true,
+      "text": "For the nineteen sixties, that was a striking idea."
+    },
+    {
+      "tid": "T20",
+      "file": "T20_narrator_b02_07.mp3",
+      "bytes": 262730,
+      "chars": 0,
+      "request_id": "Cqb0SLL3ihwLLOXFVLq1",
+      "has_prev": true,
+      "has_next": true,
+      "text": "[warmly] I'm Vietnamese, and when I tell this story, I want to take you to both sides — the people reading screens in Thailand, and the people living beneath the trees of Trường Sơn."
+    },
+    {
+      "tid": "T21",
+      "file": "T21_narrator_b02_08.mp3",
+      "bytes": 95964,
+      "chars": 0,
+      "request_id": "fQYJiVEaAYRXbYUCI3Kw",
+      "has_prev": true,
+      "has_next": true,
+      "text": "If you enjoy discovering history this way, come along for more."
+    },
+    {
+      "tid": "T22",
+      "file": "T22_narrator_b02_09.mp3",
+      "bytes": 58975,
+      "chars": 0,
+      "request_id": "sCvej8jmNYCp4j6IjZgL",
+      "has_prev": true,
+      "has_next": true,
+      "text": "[warmly] Subscribe to Where They Stood."
+    }
+  ]
+}

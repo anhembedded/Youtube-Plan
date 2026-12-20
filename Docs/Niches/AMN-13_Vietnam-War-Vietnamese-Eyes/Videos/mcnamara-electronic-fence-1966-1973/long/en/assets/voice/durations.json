@@ -1,0 +1,1712 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "EliyIyR0jlrh5WJTn4Vz",
+  "output_format": "mp3_44100_192",
+  "total_clips_expected": 239,
+  "total_clips_measured": 239,
+  "total_vo_seconds": 1040.24,
+  "total_vo_mmss": "17:20.24",
+  "sfx_generated": [
+    "SFX-54_vintage-radio-dial-abstract.mp3",
+    "SFX-55_mainframe-room-hum-subtle.mp3",
+    "SFX-night-window-ambience.mp3"
+  ],
+  "beat_totals_s": {
+    "B01": 58.24,
+    "B02": 57.12,
+    "B03": 55.52,
+    "B04": 63.6,
+    "B05": 56.72,
+    "B06": 58.56,
+    "B07": 53.36,
+    "B08": 51.76,
+    "B09": 59.76,
+    "B10": 49.92,
+    "B11": 38.48,
+    "B12": 50.08,
+    "B13": 47.84,
+    "B14": 65.84,
+    "B15": 52.48,
+    "B16": 62.0,
+    "B17": 50.72,
+    "B18": 32.56,
+    "B19": 40.48,
+    "B20": 28.8,
+    "B22": 6.4
+  },
+  "clips": {
+    "T01": {
+      "file": "T01_narrator_b01_01.mp3",
+      "beat": "B01",
+      "duration_s": 1.36,
+      "bytes": 34524,
+      "request_id": "qQEulrD1nAiImhCeMqLx"
+    },
+    "T02": {
+      "file": "T02_narrator_b01_02.mp3",
+      "beat": "B01",
+      "duration_s": 6.08,
+      "bytes": 147373,
+      "request_id": "nTyJLS3ArG8316rOo2GI"
+    },
+    "T03": {
+      "file": "T03_narrator_b01_03.mp3",
+      "beat": "B01",
+      "duration_s": 1.44,
+      "bytes": 36405,
+      "request_id": "MF5xL3cLSbj0UIXsgexw"
+    },
+    "T04": {
+      "file": "T04_narrator_b01_04.mp3",
+      "beat": "B01",
+      "duration_s": 5.76,
+      "bytes": 139850,
+      "request_id": "wSVZZkAUmgaRvpTeWGoz"
+    },
+    "T05": {
+      "file": "T05_narrator_b01_05.mp3",
+      "beat": "B01",
+      "duration_s": 3.04,
+      "bytes": 74648,
+      "request_id": "Cu9Cy6lBeYfMyuww6pYh"
+    },
+    "T06": {
+      "file": "T06_narrator_b01_06.mp3",
+      "beat": "B01",
+      "duration_s": 11.68,
+      "bytes": 282165,
+      "request_id": "iVfjBAzKbDVMCPfdMOib"
+    },
+    "T07": {
+      "file": "T07_narrator_b01_07.mp3",
+      "beat": "B01",
+      "duration_s": 1.68,
+      "bytes": 42048,
+      "request_id": "NvPvoiMjIZKDHQVsRifi"
+    },
+    "T08": {
+      "file": "T08_narrator_b01_08.mp3",
+      "beat": "B01",
+      "duration_s": 3.6,
+      "bytes": 87814,
+      "request_id": "t3iVNrs4YpV9ckGzI8W8"
+    },
+    "T09": {
+      "file": "T09_narrator_b01_09.mp3",
+      "beat": "B01",
+      "duration_s": 5.2,
+      "bytes": 126684,
+      "request_id": "ozwrvhmPeokqvNgvTnFi"
+    },
+    "T10": {
+      "file": "T10_narrator_b01_10.mp3",
+      "beat": "B01",
+      "duration_s": 2.24,
+      "bytes": 55213,
+      "request_id": "O4uAXDSYIvB96jvIfJYy"
+    },
+    "T11": {
+      "file": "T11_narrator_b01_11.mp3",
+      "beat": "B01",
+      "duration_s": 6.0,
+      "bytes": 145492,
+      "request_id": "W7012Epty1ABTCZrlmKZ"
+    },
+    "T12": {
+      "file": "T12_narrator_b01_12.mp3",
+      "beat": "B01",
+      "duration_s": 4.72,
+      "bytes": 114772,
+      "request_id": "jWcasSOC2VxY6U3JaXxn"
+    },
+    "T13": {
+      "file": "T13_narrator_b01_13.mp3",
+      "beat": "B01",
+      "duration_s": 5.44,
+      "bytes": 132327,
+      "request_id": "VVl47U4yyEJK8m0vzEhZ"
+    },
+    "T14": {
+      "file": "T14_narrator_b02_01.mp3",
+      "beat": "B02",
+      "duration_s": 3.44,
+      "bytes": 84052,
+      "request_id": "SeCgL4Ndis0gDEsipo4s"
+    },
+    "T15": {
+      "file": "T15_narrator_b02_02.mp3",
+      "beat": "B02",
+      "duration_s": 10.8,
+      "bytes": 260849,
+      "request_id": "jSJl2IBOcNsUNqfCUcs4"
+    },
+    "T16": {
+      "file": "T16_narrator_b02_03.mp3",
+      "beat": "B02",
+      "duration_s": 4.64,
+      "bytes": 112892,
+      "request_id": "zk0M7g4GmwfIu8z08zFc"
+    },
+    "T17": {
+      "file": "T17_narrator_b02_04.mp3",
+      "beat": "B02",
+      "duration_s": 2.08,
+      "bytes": 51452,
+      "request_id": "sfRg8rJ5LAvJKcRd23I4"
+    },
+    "T18": {
+      "file": "T18_narrator_b02_05.mp3",
+      "beat": "B02",
+      "duration_s": 8.64,
+      "bytes": 208813,
+      "request_id": "F45AnHp8e2AAD2QMLBBK"
+    },
+    "T19": {
+      "file": "T19_narrator_b02_06.mp3",
+      "beat": "B02",
+      "duration_s": 3.84,
+      "bytes": 93456,
+      "request_id": ""
+    },
+    "T20": {
+      "file": "T20_narrator_b02_07.mp3",
+      "beat": "B02",
+      "duration_s": 10.88,
+      "bytes": 262730,
+      "request_id": ""
+    },
+    "T21": {
+      "file": "T21_narrator_b02_08.mp3",
+      "beat": "B02",
+      "duration_s": 3.92,
+      "bytes": 95964,
+      "request_id": ""
+    },
+    "T22": {
+      "file": "T22_narrator_b02_09.mp3",
+      "beat": "B02",
+      "duration_s": 2.4,
+      "bytes": 58975,
+      "request_id": ""
+    },
+    "T23": {
+      "file": "T23_narrator_b02_10.mp3",
+      "beat": "B02",
+      "duration_s": 0.88,
+      "bytes": 22612,
+      "request_id": "iFF7B0Hg58yCm7putEdL"
+    },
+    "T24": {
+      "file": "T24_narrator_b02_11.mp3",
+      "beat": "B02",
+      "duration_s": 5.6,
+      "bytes": 136088,
+      "request_id": "SfEFaFXb9boxpIOSLr4R"
+    },
+    "T25": {
+      "file": "T25_narrator_b03_01.mp3",
+      "beat": "B03",
+      "duration_s": 9.44,
+      "bytes": 228248,
+      "request_id": "hzla89fF4r2XvNx0Pmnq"
+    },
+    "T26": {
+      "file": "T26_narrator_b03_02.mp3",
+      "beat": "B03",
+      "duration_s": 3.68,
+      "bytes": 89695,
+      "request_id": "cRAWa9lwFaqVYf2a2f2V"
+    },
+    "T27": {
+      "file": "T27_narrator_b03_03.mp3",
+      "beat": "B03",
+      "duration_s": 2.88,
+      "bytes": 70887,
+      "request_id": "RQOaedqLvYgSxVOr0BG8"
+    },
+    "T28": {
+      "file": "T28_narrator_b03_04.mp3",
+      "beat": "B03",
+      "duration_s": 3.76,
+      "bytes": 91576,
+      "request_id": "f1Wnxez6XbLD3CsXKnG2"
+    },
+    "T29": {
+      "file": "T29_narrator_b03_05.mp3",
+      "beat": "B03",
+      "duration_s": 4.08,
+      "bytes": 99726,
+      "request_id": "LS5wRgMeCie4a2gS39AC"
+    },
+    "T30": {
+      "file": "T30_narrator_b03_06.mp3",
+      "beat": "B03",
+      "duration_s": 5.2,
+      "bytes": 126684,
+      "request_id": "2evhQmM56PQQRu3P6kJg"
+    },
+    "T31": {
+      "file": "T31_narrator_b03_07.mp3",
+      "beat": "B03",
+      "duration_s": 3.36,
+      "bytes": 82172,
+      "request_id": "zHAr3vWZjoM1uscqw4DB"
+    },
+    "T32": {
+      "file": "T32_narrator_b03_08.mp3",
+      "beat": "B03",
+      "duration_s": 4.0,
+      "bytes": 97845,
+      "request_id": "stmjG8IDzutr3KDAsMH1"
+    },
+    "T33": {
+      "file": "T33_narrator_b03_09.mp3",
+      "beat": "B03",
+      "duration_s": 3.12,
+      "bytes": 76529,
+      "request_id": "h2WH772oB6OH5QaMrpff"
+    },
+    "T34": {
+      "file": "T34_narrator_b03_10.mp3",
+      "beat": "B03",
+      "duration_s": 3.92,
+      "bytes": 95964,
+      "request_id": "3njTgSEtKN82EZIfIOXE"
+    },
+    "T35": {
+      "file": "T35_narrator_b03_11.mp3",
+      "beat": "B03",
+      "duration_s": 2.8,
+      "bytes": 69006,
+      "request_id": "midrO59K0OEjhN7ooqgO"
+    },
+    "T36": {
+      "file": "T36_narrator_b03_12.mp3",
+      "beat": "B03",
+      "duration_s": 9.28,
+      "bytes": 224487,
+      "request_id": "ni43RAijRSRzQJObvDZH"
+    },
+    "T37": {
+      "file": "T37_narrator_b04_01.mp3",
+      "beat": "B04",
+      "duration_s": 5.36,
+      "bytes": 130446,
+      "request_id": "YqlXCbJgZMkvuZFPRaa3"
+    },
+    "T38": {
+      "file": "T38_narrator_b04_02.mp3",
+      "beat": "B04",
+      "duration_s": 5.2,
+      "bytes": 126684,
+      "request_id": "faJ4p3rtBoPeKnSWjNTa"
+    },
+    "T39": {
+      "file": "T39_narrator_b04_03.mp3",
+      "beat": "B04",
+      "duration_s": 1.36,
+      "bytes": 34524,
+      "request_id": "catU4C1PJjCQFvykWGQW"
+    },
+    "T40": {
+      "file": "T40_narrator_b04_04.mp3",
+      "beat": "B04",
+      "duration_s": 5.92,
+      "bytes": 143612,
+      "request_id": "QpT28MnIk30U9o2khBFd"
+    },
+    "T41": {
+      "file": "T41_narrator_b04_05.mp3",
+      "beat": "B04",
+      "duration_s": 4.08,
+      "bytes": 99726,
+      "request_id": "QBpIInLFqdEDO4w36HO1"
+    },
+    "T42": {
+      "file": "T42_narrator_b04_06.mp3",
+      "beat": "B04",
+      "duration_s": 4.4,
+      "bytes": 107249,
+      "request_id": "s2Ly2J9QprJjeepxgjzl"
+    },
+    "T43": {
+      "file": "T43_narrator_b04_07.mp3",
+      "beat": "B04",
+      "duration_s": 6.8,
+      "bytes": 164928,
+      "request_id": "yBirxARMEGo4WI9YBWF6"
+    },
+    "T44": {
+      "file": "T44_narrator_b04_08.mp3",
+      "beat": "B04",
+      "duration_s": 10.0,
+      "bytes": 241414,
+      "request_id": "1uEyYlMSl2UJv7YGeoZo"
+    },
+    "T45": {
+      "file": "T45_narrator_b04_09.mp3",
+      "beat": "B04",
+      "duration_s": 4.64,
+      "bytes": 112892,
+      "request_id": "l0pxgyHbsKrC4qcRrMF0"
+    },
+    "T46": {
+      "file": "T46_narrator_b04_10.mp3",
+      "beat": "B04",
+      "duration_s": 2.72,
+      "bytes": 67125,
+      "request_id": "F8X8181fTdGSgKp2k0xx"
+    },
+    "T47": {
+      "file": "T47_narrator_b04_11.mp3",
+      "beat": "B04",
+      "duration_s": 6.32,
+      "bytes": 153016,
+      "request_id": "IY6xD1PCSpEqSXYa8YC4"
+    },
+    "T48": {
+      "file": "T48_narrator_b04_12.mp3",
+      "beat": "B04",
+      "duration_s": 2.8,
+      "bytes": 69006,
+      "request_id": "oy6Taa4Zmh2zGAUIk8yq"
+    },
+    "T49": {
+      "file": "T49_narrator_b04_13.mp3",
+      "beat": "B04",
+      "duration_s": 2.96,
+      "bytes": 72768,
+      "request_id": "xAeGeufkUNm3AB7bhrfc"
+    },
+    "T50": {
+      "file": "T50_narrator_b04_14.mp3",
+      "beat": "B04",
+      "duration_s": 1.04,
+      "bytes": 26374,
+      "request_id": "K57z05ekoMvzsVmUHdyE"
+    },
+    "T51": {
+      "file": "T51_narrator_b05_01.mp3",
+      "beat": "B05",
+      "duration_s": 7.6,
+      "bytes": 183736,
+      "request_id": "6m9uZQNT3TA5OMNDc3SI"
+    },
+    "T52": {
+      "file": "T52_narrator_b05_02.mp3",
+      "beat": "B05",
+      "duration_s": 2.0,
+      "bytes": 49571,
+      "request_id": "rS1XwaF2eFbL09B4OU5s"
+    },
+    "T53": {
+      "file": "T53_narrator_b05_03.mp3",
+      "beat": "B05",
+      "duration_s": 1.2,
+      "bytes": 30136,
+      "request_id": "8dOB5fufCSh6DoMfhVZh"
+    },
+    "T54": {
+      "file": "T54_narrator_b05_04.mp3",
+      "beat": "B05",
+      "duration_s": 1.12,
+      "bytes": 28255,
+      "request_id": "dWzFkB31dZxc9U2A4pE2"
+    },
+    "T55": {
+      "file": "T55_narrator_b05_05.mp3",
+      "beat": "B05",
+      "duration_s": 0.96,
+      "bytes": 24493,
+      "request_id": "EdQJBHP9bMQlX3Bof7eb"
+    },
+    "T56": {
+      "file": "T56_narrator_b05_06.mp3",
+      "beat": "B05",
+      "duration_s": 1.6,
+      "bytes": 40167,
+      "request_id": "Rl2tDhB1PgO4RUlj28nk"
+    },
+    "T57": {
+      "file": "T57_narrator_b05_07.mp3",
+      "beat": "B05",
+      "duration_s": 3.44,
+      "bytes": 84052,
+      "request_id": "7Il5OCe0L57GAYoiiBBu"
+    },
+    "T58": {
+      "file": "T58_narrator_b05_08.mp3",
+      "beat": "B05",
+      "duration_s": 4.88,
+      "bytes": 118534,
+      "request_id": "LwnnadkFcRqE6RklA6rl"
+    },
+    "T59": {
+      "file": "T59_narrator_b05_09.mp3",
+      "beat": "B05",
+      "duration_s": 5.28,
+      "bytes": 128565,
+      "request_id": "jQWQ4bHxfPCecOgaOjya"
+    },
+    "T60": {
+      "file": "T60_narrator_b05_10.mp3",
+      "beat": "B05",
+      "duration_s": 4.64,
+      "bytes": 112892,
+      "request_id": "xT1z3I4XreNpNc6aRc2f"
+    },
+    "T61": {
+      "file": "T61_narrator_b05_11.mp3",
+      "beat": "B05",
+      "duration_s": 3.68,
+      "bytes": 89695,
+      "request_id": "quP4woNKxn9PouwQCpXq"
+    },
+    "T62": {
+      "file": "T62_narrator_b05_12.mp3",
+      "beat": "B05",
+      "duration_s": 8.8,
+      "bytes": 212575,
+      "request_id": "Yv8EnUetFosqUDCv9aTJ"
+    },
+    "T63": {
+      "file": "T63_narrator_b05_13.mp3",
+      "beat": "B05",
+      "duration_s": 2.4,
+      "bytes": 58975,
+      "request_id": "3matKxNTdB2YZI5b8fuj"
+    },
+    "T64": {
+      "file": "T64_narrator_b05_14.mp3",
+      "beat": "B05",
+      "duration_s": 9.12,
+      "bytes": 220725,
+      "request_id": "R4oQHZWSwOW2gCDBDJuK"
+    },
+    "T65": {
+      "file": "T65_narrator_b06_01.mp3",
+      "beat": "B06",
+      "duration_s": 1.28,
+      "bytes": 32016,
+      "request_id": "CC2ZhkzTAPFe2JN0OlMy"
+    },
+    "T66": {
+      "file": "T66_narrator_b06_02.mp3",
+      "beat": "B06",
+      "duration_s": 1.36,
+      "bytes": 34524,
+      "request_id": "v4430m4ejHkKuC6EJHSi"
+    },
+    "T67": {
+      "file": "T67_narrator_b06_03.mp3",
+      "beat": "B06",
+      "duration_s": 2.16,
+      "bytes": 53332,
+      "request_id": "nNZzFlaMtPsv6wSgn6os"
+    },
+    "T68": {
+      "file": "T68_narrator_b06_04.mp3",
+      "beat": "B06",
+      "duration_s": 1.04,
+      "bytes": 26374,
+      "request_id": "7aP0bqJmRmHuGqmSsXoU"
+    },
+    "T69": {
+      "file": "T69_narrator_b06_05.mp3",
+      "beat": "B06",
+      "duration_s": 1.04,
+      "bytes": 26374,
+      "request_id": "931g5pMLYMplNOKM8sil"
+    },
+    "T70": {
+      "file": "T70_narrator_b06_06.mp3",
+      "beat": "B06",
+      "duration_s": 0.72,
+      "bytes": 18851,
+      "request_id": "g4b8Fql9FAs3ily4U9Qi"
+    },
+    "T71": {
+      "file": "T71_narrator_b06_07.mp3",
+      "beat": "B06",
+      "duration_s": 1.6,
+      "bytes": 40167,
+      "request_id": "UCWp0KzUtMnoZeJd5Tk9"
+    },
+    "T72": {
+      "file": "T72_narrator_b06_08.mp3",
+      "beat": "B06",
+      "duration_s": 3.12,
+      "bytes": 76529,
+      "request_id": "zErFfNfJ6NRGEpOUkZnR"
+    },
+    "T73": {
+      "file": "T73_narrator_b06_09.mp3",
+      "beat": "B06",
+      "duration_s": 1.44,
+      "bytes": 36405,
+      "request_id": "fz0ZR55YClpBeAO1QJfb"
+    },
+    "T74": {
+      "file": "T74_narrator_b06_10.mp3",
+      "beat": "B06",
+      "duration_s": 3.12,
+      "bytes": 76529,
+      "request_id": "B9kXiar1km4AKBiN2KBz"
+    },
+    "T75": {
+      "file": "T75_narrator_b06_11.mp3",
+      "beat": "B06",
+      "duration_s": 4.32,
+      "bytes": 105368,
+      "request_id": "rSdpEAv934FU0XVTkI3d"
+    },
+    "T76": {
+      "file": "T76_narrator_b06_12.mp3",
+      "beat": "B06",
+      "duration_s": 6.08,
+      "bytes": 147373,
+      "request_id": "I1NewraWG6pKHUIjpKaz"
+    },
+    "T77": {
+      "file": "T77_narrator_b06_13.mp3",
+      "beat": "B06",
+      "duration_s": 1.12,
+      "bytes": 28255,
+      "request_id": "dtOzGcdFsNfwpI6giVlc"
+    },
+    "T78": {
+      "file": "T78_narrator_b06_14.mp3",
+      "beat": "B06",
+      "duration_s": 3.2,
+      "bytes": 78410,
+      "request_id": "PLmdsv4QwoDFR06yqDzZ"
+    },
+    "T79": {
+      "file": "T79_narrator_b06_15.mp3",
+      "beat": "B06",
+      "duration_s": 1.44,
+      "bytes": 36405,
+      "request_id": "HrNnBykCjfcUd8aHGsn7"
+    },
+    "T80": {
+      "file": "T80_narrator_b06_16.mp3",
+      "beat": "B06",
+      "duration_s": 6.16,
+      "bytes": 149254,
+      "request_id": "uOnoeZH6BjSkEhLvYT1n"
+    },
+    "T81": {
+      "file": "T81_narrator_b06_17.mp3",
+      "beat": "B06",
+      "duration_s": 4.72,
+      "bytes": 114772,
+      "request_id": "NgHxriA6BF1Go4aggxMH"
+    },
+    "T82": {
+      "file": "T82_narrator_b06_18.mp3",
+      "beat": "B06",
+      "duration_s": 6.96,
+      "bytes": 168689,
+      "request_id": "0xqlP6hxRf5l5H1nng2u"
+    },
+    "T83": {
+      "file": "T83_narrator_b06_19.mp3",
+      "beat": "B06",
+      "duration_s": 3.52,
+      "bytes": 85933,
+      "request_id": "cYdQgkfzkJlxI0fhW219"
+    },
+    "T84": {
+      "file": "T84_narrator_b06_20.mp3",
+      "beat": "B06",
+      "duration_s": 4.16,
+      "bytes": 101607,
+      "request_id": "fSAvxDyKR0OeyAzCI5V1"
+    },
+    "T85": {
+      "file": "T85_narrator_b07_01.mp3",
+      "beat": "B07",
+      "duration_s": 6.16,
+      "bytes": 149254,
+      "request_id": "19bb78ESUggFpW0PNdZt"
+    },
+    "T86": {
+      "file": "T86_narrator_b07_02.mp3",
+      "beat": "B07",
+      "duration_s": 1.6,
+      "bytes": 40167,
+      "request_id": "RWp2X8q88jruC6GL1g37"
+    },
+    "T87": {
+      "file": "T87_narrator_b07_03.mp3",
+      "beat": "B07",
+      "duration_s": 9.84,
+      "bytes": 237652,
+      "request_id": "KYYnQuPKhEwikc7XI3iw"
+    },
+    "T88": {
+      "file": "T88_narrator_b07_04.mp3",
+      "beat": "B07",
+      "duration_s": 4.8,
+      "bytes": 116653,
+      "request_id": "coNbikofuug2WWO7uujw"
+    },
+    "T89": {
+      "file": "T89_narrator_b07_05.mp3",
+      "beat": "B07",
+      "duration_s": 2.48,
+      "bytes": 60856,
+      "request_id": "BD6xaF78JULl9hzzaerV"
+    },
+    "T90": {
+      "file": "T90_narrator_b07_06.mp3",
+      "beat": "B07",
+      "duration_s": 1.68,
+      "bytes": 42048,
+      "request_id": "SJBMjYqeJDMGPuSs8fPC"
+    },
+    "T91": {
+      "file": "T91_narrator_b07_07.mp3",
+      "beat": "B07",
+      "duration_s": 3.36,
+      "bytes": 82172,
+      "request_id": "iqC8h4N5WsK5RrsE2xYW"
+    },
+    "T92": {
+      "file": "T92_narrator_b07_08.mp3",
+      "beat": "B07",
+      "duration_s": 7.36,
+      "bytes": 178093,
+      "request_id": "BDGEapHCWzWIX0OckptL"
+    },
+    "T93": {
+      "file": "T93_narrator_b07_09.mp3",
+      "beat": "B07",
+      "duration_s": 4.08,
+      "bytes": 99726,
+      "request_id": "YSCRwk7lf4tHTmUUxtbF"
+    },
+    "T94": {
+      "file": "T94_narrator_b07_10.mp3",
+      "beat": "B07",
+      "duration_s": 6.08,
+      "bytes": 147373,
+      "request_id": "PZfwa3lFV7oiGOIZnCXJ"
+    },
+    "T95": {
+      "file": "T95_narrator_b07_11.mp3",
+      "beat": "B07",
+      "duration_s": 5.92,
+      "bytes": 143612,
+      "request_id": "9gyJphXOzHRGF9HOCXxf"
+    },
+    "T96": {
+      "file": "T96_narrator_b08_01.mp3",
+      "beat": "B08",
+      "duration_s": 6.0,
+      "bytes": 145492,
+      "request_id": "nCh3Ex7cSIZpBKaHBJuD"
+    },
+    "T97": {
+      "file": "T97_narrator_b08_02.mp3",
+      "beat": "B08",
+      "duration_s": 4.88,
+      "bytes": 118534,
+      "request_id": "Tdij3ramxLWq3NKVb9pn"
+    },
+    "T98": {
+      "file": "T98_narrator_b08_03.mp3",
+      "beat": "B08",
+      "duration_s": 2.56,
+      "bytes": 62736,
+      "request_id": "bYOEavenIOTd4e2VxSVs"
+    },
+    "T99": {
+      "file": "T99_narrator_b08_04.mp3",
+      "beat": "B08",
+      "duration_s": 1.52,
+      "bytes": 38286,
+      "request_id": "Aa5uap8HaCGJORH5Mk13"
+    },
+    "T100": {
+      "file": "T100_narrator_b08_05.mp3",
+      "beat": "B08",
+      "duration_s": 4.48,
+      "bytes": 109130,
+      "request_id": "Q3NImiKGJOgqazhtdAQd"
+    },
+    "T101": {
+      "file": "T101_narrator_b08_06.mp3",
+      "beat": "B08",
+      "duration_s": 6.88,
+      "bytes": 166808,
+      "request_id": "gRCIxbWnA0K7S925SeFq"
+    },
+    "T102": {
+      "file": "T102_narrator_b08_07.mp3",
+      "beat": "B08",
+      "duration_s": 0.8,
+      "bytes": 20732,
+      "request_id": "AWi4OR4mH1W8C8W96x5O"
+    },
+    "T103": {
+      "file": "T103_narrator_b08_08.mp3",
+      "beat": "B08",
+      "duration_s": 2.24,
+      "bytes": 55213,
+      "request_id": "KLdjzSsGDNIFGfMJp7aj"
+    },
+    "T104": {
+      "file": "T104_narrator_b08_09.mp3",
+      "beat": "B08",
+      "duration_s": 6.24,
+      "bytes": 151135,
+      "request_id": "6TPZcGfhoW64sFtprbLr"
+    },
+    "T105": {
+      "file": "T105_narrator_b08_10.mp3",
+      "beat": "B08",
+      "duration_s": 3.2,
+      "bytes": 78410,
+      "request_id": "pPhfgWnJTeHdNIA8zL9k"
+    },
+    "T106": {
+      "file": "T106_narrator_b08_11.mp3",
+      "beat": "B08",
+      "duration_s": 3.84,
+      "bytes": 93456,
+      "request_id": "UVIgg0fkmC7VByO6Sdgn"
+    },
+    "T107": {
+      "file": "T107_narrator_b08_12.mp3",
+      "beat": "B08",
+      "duration_s": 2.72,
+      "bytes": 67125,
+      "request_id": "hcAVYSxMIB3m1mBg3PGF"
+    },
+    "T108": {
+      "file": "T108_narrator_b08_13.mp3",
+      "beat": "B08",
+      "duration_s": 3.6,
+      "bytes": 87814,
+      "request_id": "daHNobcpVxmSQs6GXfOk"
+    },
+    "T109": {
+      "file": "T109_narrator_b08_14.mp3",
+      "beat": "B08",
+      "duration_s": 2.8,
+      "bytes": 69006,
+      "request_id": "0xlpRUhIte17XUJKAFmm"
+    },
+    "T110": {
+      "file": "T110_narrator_b09_01.mp3",
+      "beat": "B09",
+      "duration_s": 3.68,
+      "bytes": 89695,
+      "request_id": "7UMUs0Sy637R3vw6RbQw"
+    },
+    "T111": {
+      "file": "T111_narrator_b09_02.mp3",
+      "beat": "B09",
+      "duration_s": 9.36,
+      "bytes": 226368,
+      "request_id": "8zPobMuUsCOjXfnkauII"
+    },
+    "T112": {
+      "file": "T112_narrator_b09_03.mp3",
+      "beat": "B09",
+      "duration_s": 4.64,
+      "bytes": 112892,
+      "request_id": "o60zvhCZWzK63b2c8bZd"
+    },
+    "T113": {
+      "file": "T113_narrator_b09_04.mp3",
+      "beat": "B09",
+      "duration_s": 9.28,
+      "bytes": 224487,
+      "request_id": "nNlj8LmVzz2jAH46YQlV"
+    },
+    "T114": {
+      "file": "T114_narrator_b09_05.mp3",
+      "beat": "B09",
+      "duration_s": 4.08,
+      "bytes": 99726,
+      "request_id": "9sfKTkTyz7PSdYlEI40F"
+    },
+    "T115": {
+      "file": "T115_narrator_b09_06.mp3",
+      "beat": "B09",
+      "duration_s": 2.56,
+      "bytes": 62736,
+      "request_id": "h3sO7bcdCtXf80A3q1qN"
+    },
+    "T116": {
+      "file": "T116_narrator_b09_07.mp3",
+      "beat": "B09",
+      "duration_s": 0.88,
+      "bytes": 22612,
+      "request_id": "HOTN3pbPvmwCbI5LCW0A"
+    },
+    "T117": {
+      "file": "T117_narrator_b09_08.mp3",
+      "beat": "B09",
+      "duration_s": 2.8,
+      "bytes": 69006,
+      "request_id": "5OJHnB1D5hGjpzK83jhA"
+    },
+    "T118": {
+      "file": "T118_narrator_b09_09.mp3",
+      "beat": "B09",
+      "duration_s": 6.24,
+      "bytes": 151135,
+      "request_id": "bkGrjZvrBTKbdqimjlsl"
+    },
+    "T119": {
+      "file": "T119_narrator_b09_10.mp3",
+      "beat": "B09",
+      "duration_s": 3.36,
+      "bytes": 82172,
+      "request_id": "DbK9KfNRuLOFLC61sbiS"
+    },
+    "T120": {
+      "file": "T120_narrator_b09_11.mp3",
+      "beat": "B09",
+      "duration_s": 6.24,
+      "bytes": 151135,
+      "request_id": "sLqhSTKF3Nt4QZpZSUqu"
+    },
+    "T121": {
+      "file": "T121_narrator_b09_12.mp3",
+      "beat": "B09",
+      "duration_s": 4.88,
+      "bytes": 118534,
+      "request_id": "O8Lg9St64Ad99UVVLZ35"
+    },
+    "T122": {
+      "file": "T122_narrator_b09_13.mp3",
+      "beat": "B09",
+      "duration_s": 1.76,
+      "bytes": 43928,
+      "request_id": "2p6kVaL6rOA1DwDEzkF2"
+    },
+    "T123": {
+      "file": "T123_narrator_b10_01.mp3",
+      "beat": "B10",
+      "duration_s": 1.04,
+      "bytes": 26374,
+      "request_id": "Fs5gWIpHGubkg5Fscd3G"
+    },
+    "T124": {
+      "file": "T124_narrator_b10_02.mp3",
+      "beat": "B10",
+      "duration_s": 2.16,
+      "bytes": 53332,
+      "request_id": "EnZlrfTNSnDF6NyUQSyW"
+    },
+    "T125": {
+      "file": "T125_narrator_b10_03.mp3",
+      "beat": "B10",
+      "duration_s": 7.6,
+      "bytes": 183736,
+      "request_id": "XP6St0PORikIVSOFOvJ6"
+    },
+    "T126": {
+      "file": "T126_narrator_b10_04.mp3",
+      "beat": "B10",
+      "duration_s": 4.56,
+      "bytes": 111011,
+      "request_id": "Rbv7phecKHpYVxPQl4PF"
+    },
+    "T127": {
+      "file": "T127_narrator_b10_05.mp3",
+      "beat": "B10",
+      "duration_s": 1.92,
+      "bytes": 47690,
+      "request_id": "plKUvfLO8h5yEpljgOLf"
+    },
+    "T128": {
+      "file": "T128_narrator_b10_06.mp3",
+      "beat": "B10",
+      "duration_s": 5.92,
+      "bytes": 143612,
+      "request_id": "5tOdVfHoE8bvAACmNp3k"
+    },
+    "T129": {
+      "file": "T129_narrator_b10_07.mp3",
+      "beat": "B10",
+      "duration_s": 6.16,
+      "bytes": 149254,
+      "request_id": "NaYCDSspoH7Lrgr6DvSm"
+    },
+    "T130": {
+      "file": "T130_narrator_b10_08.mp3",
+      "beat": "B10",
+      "duration_s": 2.4,
+      "bytes": 58975,
+      "request_id": "RsbFLSIZHs17ZlP8EqBv"
+    },
+    "T131": {
+      "file": "T131_narrator_b10_09.mp3",
+      "beat": "B10",
+      "duration_s": 5.84,
+      "bytes": 141731,
+      "request_id": "0Vhx2WKGLEtONgxVTvMT"
+    },
+    "T132": {
+      "file": "T132_narrator_b10_10.mp3",
+      "beat": "B10",
+      "duration_s": 7.68,
+      "bytes": 185616,
+      "request_id": "3hpXyIfQJcZYmbl1RsIR"
+    },
+    "T133": {
+      "file": "T133_narrator_b10_11.mp3",
+      "beat": "B10",
+      "duration_s": 2.88,
+      "bytes": 70887,
+      "request_id": "DA9Wlop4Zu03U1IdNIXc"
+    },
+    "T134": {
+      "file": "T134_narrator_b10_12.mp3",
+      "beat": "B10",
+      "duration_s": 1.76,
+      "bytes": 43928,
+      "request_id": "K3yHYjx5p1blaGpjrF9E"
+    },
+    "T135": {
+      "file": "T135_narrator_b11_01.mp3",
+      "beat": "B11",
+      "duration_s": 2.24,
+      "bytes": 55213,
+      "request_id": "3dWNnigE7NuWTAZMSZSn"
+    },
+    "T136": {
+      "file": "T136_narrator_b11_02.mp3",
+      "beat": "B11",
+      "duration_s": 8.72,
+      "bytes": 210694,
+      "request_id": "SjoIt9ZeA3EnYTyGIptL"
+    },
+    "T137": {
+      "file": "T137_narrator_b11_03.mp3",
+      "beat": "B11",
+      "duration_s": 10.24,
+      "bytes": 247056,
+      "request_id": "RFjRUz880avrRd3i8aA9"
+    },
+    "T138": {
+      "file": "T138_narrator_b11_04.mp3",
+      "beat": "B11",
+      "duration_s": 5.6,
+      "bytes": 136088,
+      "request_id": "1Z6SeNC47mSgiBKnrhef"
+    },
+    "T139": {
+      "file": "T139_narrator_b11_05.mp3",
+      "beat": "B11",
+      "duration_s": 4.24,
+      "bytes": 103488,
+      "request_id": "2aOyoyVbj7gKkYMo3c77"
+    },
+    "T140": {
+      "file": "T140_narrator_b11_06.mp3",
+      "beat": "B11",
+      "duration_s": 1.12,
+      "bytes": 28255,
+      "request_id": "zkhQXtCe62RqBPOQwcn5"
+    },
+    "T141": {
+      "file": "T141_narrator_b11_07.mp3",
+      "beat": "B11",
+      "duration_s": 6.32,
+      "bytes": 153016,
+      "request_id": "PrMc97fmN4fMVKeay2e1"
+    },
+    "T142": {
+      "file": "T142_narrator_b12_01.mp3",
+      "beat": "B12",
+      "duration_s": 5.6,
+      "bytes": 136088,
+      "request_id": "tv2Ve4p5UQW6DFBTljG9"
+    },
+    "T143": {
+      "file": "T143_narrator_b12_02.mp3",
+      "beat": "B12",
+      "duration_s": 8.48,
+      "bytes": 205052,
+      "request_id": "y0eI9cRJFjXMnbmAdoXU"
+    },
+    "T144": {
+      "file": "T144_narrator_b12_03.mp3",
+      "beat": "B12",
+      "duration_s": 2.88,
+      "bytes": 70887,
+      "request_id": "0ggVe3prawjNw3pe6Z9z"
+    },
+    "T145": {
+      "file": "T145_narrator_b12_04.mp3",
+      "beat": "B12",
+      "duration_s": 6.0,
+      "bytes": 145492,
+      "request_id": "w4T5If24Nt7ZNQ0B8Tv9"
+    },
+    "T146": {
+      "file": "T146_narrator_b12_05.mp3",
+      "beat": "B12",
+      "duration_s": 7.44,
+      "bytes": 179974,
+      "request_id": "BWmA48TVuMaQ4qgixAB5"
+    },
+    "T147": {
+      "file": "T147_narrator_b12_06.mp3",
+      "beat": "B12",
+      "duration_s": 5.52,
+      "bytes": 134208,
+      "request_id": "NI2HoAQ3dQBp4fFJl2xk"
+    },
+    "T148": {
+      "file": "T148_narrator_b12_07.mp3",
+      "beat": "B12",
+      "duration_s": 8.64,
+      "bytes": 208813,
+      "request_id": "oEwoM4b63ebJpHIWBf66"
+    },
+    "T149": {
+      "file": "T149_narrator_b12_08.mp3",
+      "beat": "B12",
+      "duration_s": 3.84,
+      "bytes": 93456,
+      "request_id": "JyPRa4K1UthlfEOvVNuf"
+    },
+    "T150": {
+      "file": "T150_narrator_b12_09.mp3",
+      "beat": "B12",
+      "duration_s": 1.68,
+      "bytes": 42048,
+      "request_id": "bIzPp0KplpjVdCfbmEPd"
+    },
+    "T151": {
+      "file": "T151_narrator_b13_01.mp3",
+      "beat": "B13",
+      "duration_s": 3.44,
+      "bytes": 84052,
+      "request_id": "e8fAmHUSFOFq0a200Tgn"
+    },
+    "T152": {
+      "file": "T152_narrator_b13_02.mp3",
+      "beat": "B13",
+      "duration_s": 0.72,
+      "bytes": 18851,
+      "request_id": "kT6x9fDpxX3SHi4ZngOp"
+    },
+    "T153": {
+      "file": "T153_narrator_b13_03.mp3",
+      "beat": "B13",
+      "duration_s": 0.72,
+      "bytes": 18851,
+      "request_id": "V9WXKxmjZSEiFYhh1ZeT"
+    },
+    "T154": {
+      "file": "T154_narrator_b13_04.mp3",
+      "beat": "B13",
+      "duration_s": 1.52,
+      "bytes": 38286,
+      "request_id": "hUB4kzk6nfNe2huOg18v"
+    },
+    "T155": {
+      "file": "T155_narrator_b13_05.mp3",
+      "beat": "B13",
+      "duration_s": 3.36,
+      "bytes": 82172,
+      "request_id": "XV3NeYMoefosRT2zylnw"
+    },
+    "T156": {
+      "file": "T156_narrator_b13_06.mp3",
+      "beat": "B13",
+      "duration_s": 1.84,
+      "bytes": 45809,
+      "request_id": "IZdkWNCteogAZ6MfIgen"
+    },
+    "T157": {
+      "file": "T157_narrator_b13_07.mp3",
+      "beat": "B13",
+      "duration_s": 3.92,
+      "bytes": 95964,
+      "request_id": "ZcSNY2mzmtcywaf9qtQ0"
+    },
+    "T158": {
+      "file": "T158_narrator_b13_08.mp3",
+      "beat": "B13",
+      "duration_s": 1.2,
+      "bytes": 30136,
+      "request_id": "NJfciQzmkVfuXqDgiwwl"
+    },
+    "T159": {
+      "file": "T159_narrator_b13_09.mp3",
+      "beat": "B13",
+      "duration_s": 4.96,
+      "bytes": 120415,
+      "request_id": "eRk4ZLkuWHWRrgLqFJq7"
+    },
+    "T160": {
+      "file": "T160_narrator_b13_10.mp3",
+      "beat": "B13",
+      "duration_s": 7.44,
+      "bytes": 179974,
+      "request_id": "9F6MOCgTXAFvli68UqH8"
+    },
+    "T161": {
+      "file": "T161_narrator_b13_11.mp3",
+      "beat": "B13",
+      "duration_s": 7.2,
+      "bytes": 174332,
+      "request_id": "3vGGRTwsCkx7NfU1kpOp"
+    },
+    "T162": {
+      "file": "T162_narrator_b13_12.mp3",
+      "beat": "B13",
+      "duration_s": 4.64,
+      "bytes": 112892,
+      "request_id": "tZ1Q3lFkxzRx3llpUjvd"
+    },
+    "T163": {
+      "file": "T163_narrator_b13_13.mp3",
+      "beat": "B13",
+      "duration_s": 2.0,
+      "bytes": 49571,
+      "request_id": "2bwxNCpLcigNK9pehGRu"
+    },
+    "T164": {
+      "file": "T164_narrator_b13_14.mp3",
+      "beat": "B13",
+      "duration_s": 4.88,
+      "bytes": 118534,
+      "request_id": "qWsr3bJbMz5bJl6KO23r"
+    },
+    "T165": {
+      "file": "T165_narrator_b14_01.mp3",
+      "beat": "B14",
+      "duration_s": 0.96,
+      "bytes": 24493,
+      "request_id": "NiCbfIQotw7G7rBY56cE"
+    },
+    "T166": {
+      "file": "T166_narrator_b14_02.mp3",
+      "beat": "B14",
+      "duration_s": 1.84,
+      "bytes": 45809,
+      "request_id": "h9TPmFVmCIuRqvTxEkAI"
+    },
+    "T167": {
+      "file": "T167_narrator_b14_03.mp3",
+      "beat": "B14",
+      "duration_s": 12.88,
+      "bytes": 311004,
+      "request_id": "5HavBkTS1UZS2lUNn06o"
+    },
+    "T168": {
+      "file": "T168_narrator_b14_04.mp3",
+      "beat": "B14",
+      "duration_s": 2.56,
+      "bytes": 62736,
+      "request_id": "PxsfGNnI2Pt1gfNujMXD"
+    },
+    "T169": {
+      "file": "T169_narrator_b14_05.mp3",
+      "beat": "B14",
+      "duration_s": 4.08,
+      "bytes": 99726,
+      "request_id": "VOaVa0Vsh2ql4mQ7Sx8K"
+    },
+    "T170": {
+      "file": "T170_narrator_b14_06.mp3",
+      "beat": "B14",
+      "duration_s": 2.4,
+      "bytes": 58975,
+      "request_id": "xsT22bywP81z4jhyYhBK"
+    },
+    "T171": {
+      "file": "T171_narrator_b14_07.mp3",
+      "beat": "B14",
+      "duration_s": 3.28,
+      "bytes": 80291,
+      "request_id": "lRt2nhcORlMlx9f5nfYa"
+    },
+    "T172": {
+      "file": "T172_narrator_b14_08.mp3",
+      "beat": "B14",
+      "duration_s": 8.16,
+      "bytes": 197528,
+      "request_id": "QGgo9Ab2c10khlm8XajN"
+    },
+    "T173": {
+      "file": "T173_narrator_b14_09.mp3",
+      "beat": "B14",
+      "duration_s": 6.48,
+      "bytes": 157404,
+      "request_id": "AfwsWExSnveS8ATXDFhh"
+    },
+    "T174": {
+      "file": "T174_narrator_b14_10.mp3",
+      "beat": "B14",
+      "duration_s": 3.76,
+      "bytes": 91576,
+      "request_id": "w2iDO0UIj46rHFMRAILj"
+    },
+    "T175": {
+      "file": "T175_narrator_b14_11.mp3",
+      "beat": "B14",
+      "duration_s": 4.08,
+      "bytes": 99726,
+      "request_id": "dPU0GLvpIMxevyhLli7v"
+    },
+    "T176": {
+      "file": "T176_narrator_b14_12.mp3",
+      "beat": "B14",
+      "duration_s": 7.44,
+      "bytes": 179974,
+      "request_id": "GoJfIDlvH9EJBgusiKYG"
+    },
+    "T177": {
+      "file": "T177_narrator_b14_13.mp3",
+      "beat": "B14",
+      "duration_s": 4.88,
+      "bytes": 118534,
+      "request_id": "udpLVPZjpKcS2wBaMLRo"
+    },
+    "T178": {
+      "file": "T178_narrator_b14_14.mp3",
+      "beat": "B14",
+      "duration_s": 3.04,
+      "bytes": 74648,
+      "request_id": "0O7qAq3Q0sa0pmPGdnqf"
+    },
+    "T179": {
+      "file": "T179_narrator_b15_01.mp3",
+      "beat": "B15",
+      "duration_s": 6.24,
+      "bytes": 151135,
+      "request_id": "tLaCIKRuctR3KyxVLbFX"
+    },
+    "T180": {
+      "file": "T180_narrator_b15_02.mp3",
+      "beat": "B15",
+      "duration_s": 7.44,
+      "bytes": 179974,
+      "request_id": "gZFV0HnlGySnoilcKmB3"
+    },
+    "T181": {
+      "file": "T181_narrator_b15_03.mp3",
+      "beat": "B15",
+      "duration_s": 5.28,
+      "bytes": 128565,
+      "request_id": "ZvyemDtEKZ5c1M8Dm2d5"
+    },
+    "T182": {
+      "file": "T182_narrator_b15_04.mp3",
+      "beat": "B15",
+      "duration_s": 3.68,
+      "bytes": 89695,
+      "request_id": "ejMmkIi3cEDetvvFeYqM"
+    },
+    "T183": {
+      "file": "T183_narrator_b15_05.mp3",
+      "beat": "B15",
+      "duration_s": 5.84,
+      "bytes": 141731,
+      "request_id": "YwnpH0a2OImphl7VT9n9"
+    },
+    "T184": {
+      "file": "T184_narrator_b15_06.mp3",
+      "beat": "B15",
+      "duration_s": 6.64,
+      "bytes": 161166,
+      "request_id": "AtmOkp9WoiV6ejXx6pwB"
+    },
+    "T185": {
+      "file": "T185_narrator_b15_07.mp3",
+      "beat": "B15",
+      "duration_s": 6.8,
+      "bytes": 164928,
+      "request_id": "w0VABsIFMGRNjh49C0Zv"
+    },
+    "T186": {
+      "file": "T186_narrator_b15_08.mp3",
+      "beat": "B15",
+      "duration_s": 2.72,
+      "bytes": 67125,
+      "request_id": "H5IU7cvEN7ZKAyfPwymg"
+    },
+    "T187": {
+      "file": "T187_narrator_b15_09.mp3",
+      "beat": "B15",
+      "duration_s": 3.04,
+      "bytes": 74648,
+      "request_id": "EKDRB7PlCD9K0aCPulpW"
+    },
+    "T188": {
+      "file": "T188_narrator_b15_10.mp3",
+      "beat": "B15",
+      "duration_s": 3.04,
+      "bytes": 74648,
+      "request_id": "uUG88CDp4BVUNeXInlfD"
+    },
+    "T189": {
+      "file": "T189_narrator_b15_11.mp3",
+      "beat": "B15",
+      "duration_s": 1.76,
+      "bytes": 43928,
+      "request_id": "PpFNbUaVFP5oRJjz1XuW"
+    },
+    "T190": {
+      "file": "T190_narrator_b16_01.mp3",
+      "beat": "B16",
+      "duration_s": 1.44,
+      "bytes": 36405,
+      "request_id": "GcU8FsAb2YNh9W0sqVzU"
+    },
+    "T191": {
+      "file": "T191_narrator_b16_02.mp3",
+      "beat": "B16",
+      "duration_s": 1.6,
+      "bytes": 40167,
+      "request_id": "xj6f2nM0irYgwu7MVMTP"
+    },
+    "T192": {
+      "file": "T192_narrator_b16_03.mp3",
+      "beat": "B16",
+      "duration_s": 1.28,
+      "bytes": 32016,
+      "request_id": "pqCuF9tJOrvqBIyGTH3e"
+    },
+    "T193": {
+      "file": "T193_narrator_b16_04.mp3",
+      "beat": "B16",
+      "duration_s": 7.68,
+      "bytes": 185616,
+      "request_id": "pnqRU6bWynmteaUJ94Vx"
+    },
+    "T194": {
+      "file": "T194_narrator_b16_05.mp3",
+      "beat": "B16",
+      "duration_s": 2.24,
+      "bytes": 55213,
+      "request_id": "K74kaIeRe1mIQRV1exgf"
+    },
+    "T195": {
+      "file": "T195_narrator_b16_06.mp3",
+      "beat": "B16",
+      "duration_s": 5.44,
+      "bytes": 132327,
+      "request_id": "VuPvNELWtTDAGb9rAsuc"
+    },
+    "T196": {
+      "file": "T196_narrator_b16_07.mp3",
+      "beat": "B16",
+      "duration_s": 1.36,
+      "bytes": 34524,
+      "request_id": "vUloOOF72YoTxxNm0iYm"
+    },
+    "T197": {
+      "file": "T197_narrator_b16_08.mp3",
+      "beat": "B16",
+      "duration_s": 2.88,
+      "bytes": 70887,
+      "request_id": "m0QeByPNrWlqiGGNfkC9"
+    },
+    "T198": {
+      "file": "T198_narrator_b16_09.mp3",
+      "beat": "B16",
+      "duration_s": 6.56,
+      "bytes": 159285,
+      "request_id": "jXxj5BOz56PB7tUO9IRd"
+    },
+    "T199": {
+      "file": "T199_narrator_b16_10.mp3",
+      "beat": "B16",
+      "duration_s": 2.48,
+      "bytes": 60856,
+      "request_id": "6RtGZHALcWG3uucaZCgD"
+    },
+    "T200": {
+      "file": "T200_narrator_b16_11.mp3",
+      "beat": "B16",
+      "duration_s": 13.44,
+      "bytes": 324170,
+      "request_id": "x1XJ4DtjGnWVzvct6sEG"
+    },
+    "T201": {
+      "file": "T201_narrator_b16_12.mp3",
+      "beat": "B16",
+      "duration_s": 4.08,
+      "bytes": 99726,
+      "request_id": "7uDeFR5yWSdWQ6HOBxdc"
+    },
+    "T202": {
+      "file": "T202_narrator_b16_13.mp3",
+      "beat": "B16",
+      "duration_s": 3.2,
+      "bytes": 78410,
+      "request_id": "o7pQ9U5T986I9194J0nj"
+    },
+    "T203": {
+      "file": "T203_narrator_b16_14.mp3",
+      "beat": "B16",
+      "duration_s": 4.16,
+      "bytes": 101607,
+      "request_id": "S8nSxOGpGCLnYv1vu3aW"
+    },
+    "T204": {
+      "file": "T204_narrator_b16_15.mp3",
+      "beat": "B16",
+      "duration_s": 4.16,
+      "bytes": 101607,
+      "request_id": "ooLgsQ9YAbX4IOCNaZXG"
+    },
+    "T205": {
+      "file": "T205_narrator_b17_01.mp3",
+      "beat": "B17",
+      "duration_s": 1.6,
+      "bytes": 40167,
+      "request_id": "jsSeNRBYW4I4ddZfHW2H"
+    },
+    "T206": {
+      "file": "T206_narrator_b17_02.mp3",
+      "beat": "B17",
+      "duration_s": 7.36,
+      "bytes": 178093,
+      "request_id": "iCYnTs2P82lU1BdRpXrZ"
+    },
+    "T207": {
+      "file": "T207_narrator_b17_03.mp3",
+      "beat": "B17",
+      "duration_s": 4.08,
+      "bytes": 99726,
+      "request_id": "FpCwUyZMTHftqAAbTcVr"
+    },
+    "T208": {
+      "file": "T208_narrator_b17_04.mp3",
+      "beat": "B17",
+      "duration_s": 4.96,
+      "bytes": 120415,
+      "request_id": "uk0oETphEul0b9UCokQ9"
+    },
+    "T209": {
+      "file": "T209_narrator_b17_05.mp3",
+      "beat": "B17",
+      "duration_s": 5.2,
+      "bytes": 126684,
+      "request_id": "NlXtGbbDKZWFYz9LY7FZ"
+    },
+    "T210": {
+      "file": "T210_narrator_b17_06.mp3",
+      "beat": "B17",
+      "duration_s": 3.44,
+      "bytes": 84052,
+      "request_id": "1Pu1hHLBu4dva3ZRD5uy"
+    },
+    "T211": {
+      "file": "T211_narrator_b17_07.mp3",
+      "beat": "B17",
+      "duration_s": 4.0,
+      "bytes": 97845,
+      "request_id": "OFBBDx5cqi3Q7rP13L9B"
+    },
+    "T212": {
+      "file": "T212_narrator_b17_08.mp3",
+      "beat": "B17",
+      "duration_s": 4.56,
+      "bytes": 111011,
+      "request_id": "pXQhLaONXttp2aGjDc5p"
+    },
+    "T213": {
+      "file": "T213_narrator_b17_09.mp3",
+      "beat": "B17",
+      "duration_s": 4.72,
+      "bytes": 114772,
+      "request_id": "VFqCAfKkjkxqQVIPnd3u"
+    },
+    "T214": {
+      "file": "T214_narrator_b17_10.mp3",
+      "beat": "B17",
+      "duration_s": 4.4,
+      "bytes": 107249,
+      "request_id": "WvPp7eaQa4aaXHQdpSvD"
+    },
+    "T215": {
+      "file": "T215_narrator_b17_11.mp3",
+      "beat": "B17",
+      "duration_s": 6.4,
+      "bytes": 154896,
+      "request_id": "TygQWAjZ2aSkc1IcAIuN"
+    },
+    "T216": {
+      "file": "T216_narrator_b18_01.mp3",
+      "beat": "B18",
+      "duration_s": 4.16,
+      "bytes": 101607,
+      "request_id": "SBx8UuJl3g9TAc1aOVYb"
+    },
+    "T217": {
+      "file": "T217_narrator_b18_02.mp3",
+      "beat": "B18",
+      "duration_s": 5.84,
+      "bytes": 141731,
+      "request_id": "J2WlV1Yzq2wjwahgVx4z"
+    },
+    "T218": {
+      "file": "T218_narrator_b18_03.mp3",
+      "beat": "B18",
+      "duration_s": 5.04,
+      "bytes": 122296,
+      "request_id": "l9LmIdoAEZ364RqhmdhD"
+    },
+    "T219": {
+      "file": "T219_narrator_b18_04.mp3",
+      "beat": "B18",
+      "duration_s": 6.32,
+      "bytes": 153016,
+      "request_id": "6BoNZRo68lX8BcZ8r6c9"
+    },
+    "T220": {
+      "file": "T220_narrator_b18_05.mp3",
+      "beat": "B18",
+      "duration_s": 2.96,
+      "bytes": 72768,
+      "request_id": "knBNvVfkKw5XP7SxTJNQ"
+    },
+    "T221": {
+      "file": "T221_narrator_b18_06.mp3",
+      "beat": "B18",
+      "duration_s": 4.0,
+      "bytes": 97845,
+      "request_id": "Fltak04mxVKYNEczwxAH"
+    },
+    "T222": {
+      "file": "T222_narrator_b18_07.mp3",
+      "beat": "B18",
+      "duration_s": 4.24,
+      "bytes": 103488,
+      "request_id": "fYmsk6JGSKACWLTeUUd2"
+    },
+    "T223": {
+      "file": "T223_narrator_b19_01.mp3",
+      "beat": "B19",
+      "duration_s": 4.72,
+      "bytes": 114772,
+      "request_id": "4qPnh5yDHEiBmAv3fxcL"
+    },
+    "T224": {
+      "file": "T224_narrator_b19_02.mp3",
+      "beat": "B19",
+      "duration_s": 7.04,
+      "bytes": 170570,
+      "request_id": "BbtdP3901bFP0WehPVNl"
+    },
+    "T225": {
+      "file": "T225_narrator_b19_03.mp3",
+      "beat": "B19",
+      "duration_s": 4.8,
+      "bytes": 116653,
+      "request_id": "U4TxzXVURZmeaSBA3hhM"
+    },
+    "T226": {
+      "file": "T226_narrator_b19_04.mp3",
+      "beat": "B19",
+      "duration_s": 2.56,
+      "bytes": 62736,
+      "request_id": "Oa7iBNC68rJkvSWcqCI0"
+    },
+    "T227": {
+      "file": "T227_narrator_b19_05.mp3",
+      "beat": "B19",
+      "duration_s": 7.36,
+      "bytes": 178093,
+      "request_id": "Y9fpj6swJm5Rz4rLgdjU"
+    },
+    "T228": {
+      "file": "T228_narrator_b19_06.mp3",
+      "beat": "B19",
+      "duration_s": 5.52,
+      "bytes": 134208,
+      "request_id": "C7ejsb2m67T9IzzURSKd"
+    },
+    "T229": {
+      "file": "T229_narrator_b19_07.mp3",
+      "beat": "B19",
+      "duration_s": 4.4,
+      "bytes": 107249,
+      "request_id": "hjNkXlj9suZoeQfyFZJ5"
+    },
+    "T230": {
+      "file": "T230_narrator_b19_08.mp3",
+      "beat": "B19",
+      "duration_s": 4.08,
+      "bytes": 99726,
+      "request_id": "GUEeYuAA39EGqrfYTg90"
+    },
+    "T231": {
+      "file": "T231_narrator_b20_01.mp3",
+      "beat": "B20",
+      "duration_s": 2.08,
+      "bytes": 51452,
+      "request_id": "dpO6TfEeS4vEWFcQOpqq"
+    },
+    "T232": {
+      "file": "T232_narrator_b20_02.mp3",
+      "beat": "B20",
+      "duration_s": 2.88,
+      "bytes": 70887,
+      "request_id": "rME2dsh5RNEvF6tbf799"
+    },
+    "T233": {
+      "file": "T233_narrator_b20_03.mp3",
+      "beat": "B20",
+      "duration_s": 4.96,
+      "bytes": 120415,
+      "request_id": "DijFtqEHRSHDHWKiRUV7"
+    },
+    "T234": {
+      "file": "T234_narrator_b20_04.mp3",
+      "beat": "B20",
+      "duration_s": 2.16,
+      "bytes": 53332,
+      "request_id": "3sCQLCNK4gQjvpgYylwb"
+    },
+    "T235": {
+      "file": "T235_narrator_b20_05.mp3",
+      "beat": "B20",
+      "duration_s": 5.52,
+      "bytes": 134208,
+      "request_id": "pEnPE4ubqeIz9rRdURkg"
+    },
+    "T236": {
+      "file": "T236_narrator_b20_06.mp3",
+      "beat": "B20",
+      "duration_s": 9.84,
+      "bytes": 237652,
+      "request_id": "WMtvAlvecLLZuSGukkXT"
+    },
+    "T237": {
+      "file": "T237_narrator_b20_07.mp3",
+      "beat": "B20",
+      "duration_s": 1.36,
+      "bytes": 34524,
+      "request_id": "ODASZyboyAbKIm5LKerK"
+    },
+    "T238": {
+      "file": "T238_narrator_b22_01.mp3",
+      "beat": "B22",
+      "duration_s": 5.04,
+      "bytes": 122296,
+      "request_id": "NmHX43tigHEF9hOb4u9P"
+    },
+    "T239": {
+      "file": "T239_narrator_b22_02.mp3",
+      "beat": "B22",
+      "duration_s": 1.36,
+      "bytes": 34524,
+      "request_id": "ly6cDit2HEQgSrrkhe7f"
+    }
+  }
+}

@@ -5,7 +5,7 @@
 - **Ngôn ngữ:** Tiếng Anh (`Track EN` · `International-EN`)
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** `2026-12-20`
-- **Trạng thái:** 🟡 Draft `v1.8` — Re-segmented `1:1` từ [`05_SCRIPT.md`](05_SCRIPT.md) `v1.8` (*Entertainment-First / Preserve Creative Value Pass*); **`2619` từ / `239` clip `T01..T239`** (`52` có tag / `187` không tag, `22%` tag ratio); `~18:00.7` VO thuần @`145.4 WPM` (mốc tạm *Chuck Miller*, chưa đo `Michael Tran`). QG-5/HG OPEN.
+- **Trạng thái:** 🟡 Draft `v1.8` — Re-segmented `1:1` từ [`05_SCRIPT.md`](05_SCRIPT.md) `v1.8` (*Entertainment-First / Preserve Creative Value Pass*); **`2614` từ / `239` clip `T01..T239`** (`53` có tag / `186` không tag, `22%` tag ratio); `~18:00.7` VO thuần @`145.4 WPM` (mốc tạm *Chuck Miller*, chưa đo `Michael Tran`). QG-5/HG OPEN.
 - **Lời dẫn gốc:** [05_SCRIPT.md](05_SCRIPT.md) (`v1.8` — **đủ `2` CTA**: Early Soft CTA trong `B02` + Closing CTA trong `B22`; `B21` bỏ qua để truy vết).
 
 ---
@@ -88,7 +88,7 @@
 | `T17` | `B02` | Narrator | Imagine hearing the pitch. | `T17_narrator_b02_04.mp3` |
 | `T18` | `B02` | Narrator | Instead of simply looking at the forest, what if you could get information about what was happening inside it, from somewhere else entirely? | `T18_narrator_b02_05.mp3` |
 | `T19` | `B02` | Narrator | For the nineteen sixties, that was a striking idea. | `T19_narrator_b02_06.mp3` |
-| `T20` | `B02` | Narrator | And I'm telling this from a Vietnamese perspective, because I want us to see both sides of that experiment: the people reading screens in Thailand, and the people who actually lived and worked beneath the trees of Trường Sơn. | `T20_narrator_b02_07.mp3` |
+| `T20` | `B02` | Narrator | I'm Vietnamese, and when I tell this story, I want to take you to both sides — the people reading screens in Thailand, and the people living beneath the trees of Trường Sơn. | `T20_narrator_b02_07.mp3` |
 | `T21` | `B02` | Narrator | If you enjoy discovering history this way, come along for more. | `T21_narrator_b02_08.mp3` |
 | `T22` | `B02` | Narrator | Subscribe to Where They Stood. | `T22_narrator_b02_09.mp3` |
 | `T23` | `B02` | Narrator | Right. | `T23_narrator_b02_10.mp3` |
@@ -418,7 +418,7 @@ For the nineteen sixties, that was a striking idea.
 
 **`T20`** (B02) -> `T20_narrator_b02_07.mp3`
 ```text
-And I'm telling this from a Vietnamese perspective, because I want us to see both sides of that experiment: the people reading screens in Thailand, and the people who actually lived and worked beneath the trees of Trường Sơn.
+I'm Vietnamese, and when I tell this story, I want to take you to both sides — the people reading screens in Thailand, and the people living beneath the trees of Trường Sơn.
 ```
 
 **`T21`** (B02) -> `T21_narrator_b02_08.mp3`
@@ -1596,7 +1596,7 @@ I'll see you in the next one.
 
 ## 4b. Hồ sơ Diễn xuất Có Tag (`EXPRESSIVE_TAGGED` · Eleven v4 Performance-First)
 
-> **Ghi chú:** `52/239` câu (`22%`) gắn chỉ đạo diễn xuất ngắn tự nhiên. Strip toàn bộ `[...]` phải khớp **`1:1`** với `§3b` và `§4`.
+> **Ghi chú:** `53/239` câu (`22%`) gắn chỉ đạo diễn xuất ngắn tự nhiên. Strip toàn bộ `[...]` phải khớp **`1:1`** với `§3b` và `§4`.
 
 ```tsv
 id	payload
@@ -1619,7 +1619,7 @@ T16	The larger proposal came with that eye-watering billion-dollar estimate.
 T17	Imagine hearing the pitch.
 T18	[curious] Instead of simply looking at the forest, what if you could get information about what was happening inside it, from somewhere else entirely?
 T19	For the nineteen sixties, that was a striking idea.
-T20	And I'm telling this from a Vietnamese perspective, because I want us to see both sides of that experiment: the people reading screens in Thailand, and the people who actually lived and worked beneath the trees of Trường Sơn.
+T20	[warmly] I'm Vietnamese, and when I tell this story, I want to take you to both sides — the people reading screens in Thailand, and the people living beneath the trees of Trường Sơn.
 T21	If you enjoy discovering history this way, come along for more.
 T22	[warmly] Subscribe to Where They Stood.
 T23	Right.
