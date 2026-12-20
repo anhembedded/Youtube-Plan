@@ -225,6 +225,30 @@ def _check_script_parity(script_text: str, clean_texts: list[str], baseline_labe
     return 0
 
 
+def _check_sec4_beat_cues(doc_05b: str, errors: list[str]) -> int:
+    """Require each spoken Beat heading in §4 to carry voice & background-sound cues."""
+    sec4_txt = _extract_section(doc_05b, r"^##\s+4\.")
+    beat_heads = list(re.finditer(r"^###\s+`(B\d+)`[^\n]*$", sec4_txt, re.MULTILINE))
+    if not beat_heads:
+        errors.append("§4 has 0 `### `Bnn`` Beat headings (`--require-beat-cues`)")
+        return 0
+    checked = 0
+    for idx, bh in enumerate(beat_heads):
+        bid = bh.group(1)
+        end = beat_heads[idx + 1].start() if idx + 1 < len(beat_heads) else len(sec4_txt)
+        body = sec4_txt[bh.end():end]
+        if not SEC4_BLOCK_RE.search(body):
+            continue  # visual-only / VO=N/A beat
+        checked += 1
+        has_voice = bool(re.search(r"^-\s+\*\*Ch\u1ec9 d\u1eabn gi\u1ecdng AI", body, re.MULTILINE))
+        has_audio = bool(re.search(r"^-\s+\*\*\u00c2m thanh n\u1ec1n", body, re.MULTILINE))
+        if not has_voice:
+            errors.append(f"§4 {bid}: missing `- **Chỉ dẫn giọng AI / Diễn xuất:**` cue (`--require-beat-cues`)")
+        if not has_audio:
+            errors.append(f"§4 {bid}: missing `- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):**` cue (`--require-beat-cues`)")
+    return checked
+
+
 def validate_voice_sync(
     doc_05b: str,
     allow: list[str] | None = None,
@@ -232,6 +256,7 @@ def validate_voice_sync(
     clean_sec4: bool | None = None,
     max_tag_ratio: float | None = None,
     script_text: str | None = None,
+    require_beat_cues: bool = False,
 ) -> tuple[list[str], dict]:
     """Run sync, tag, filename, and payload validation on 05b content."""
     errors: list[str] = []
@@ -323,6 +348,10 @@ def validate_voice_sync(
     if script_text is not None and baseline_texts:
         script_diff_count = _check_script_parity(script_text, baseline_texts, baseline_label, errors)
 
+    beat_cues_checked = 0
+    if require_beat_cues:
+        beat_cues_checked = _check_sec4_beat_cues(doc_05b, errors)
+
     stats = {
         "sec3b_count": len(s3b),
         "sec4_count": len(s4),
@@ -332,6 +361,7 @@ def validate_voice_sync(
         "tag_ratio": tag_ratio,
         "script_checked": script_text is not None,
         "script_diff_count": script_diff_count,
+        "beat_cues_checked": beat_cues_checked,
     }
     return errors, stats
 
@@ -344,6 +374,7 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--require-expressive", action="store_true", help="Fail if expressive stream (§4b in dual-profile, or §4 in single-stream) is missing")
     ap.add_argument("--clean-sec4", action="store_true", help="Require §4 ```text``` blocks to have 0 tags (for dual-profile/CLEAN-only files)")
     ap.add_argument("--max-tag-ratio", type=float, default=None, help="Fail if tagged_lines/total_lines > threshold (e.g. 0.85)")
+    ap.add_argument("--require-beat-cues", action="store_true", help="Fail if any spoken Beat in §4 lacks AI voice or background-sound cue lines")
     args = ap.parse_args(argv[1:])
 
     doc_05b = open(args.file_05b, encoding="utf-8").read()
@@ -357,6 +388,7 @@ def main(argv: list[str]) -> int:
         clean_sec4=True if args.clean_sec4 else None,
         max_tag_ratio=args.max_tag_ratio,
         script_text=script_text,
+        require_beat_cues=args.require_beat_cues,
     )
 
     summary = (
