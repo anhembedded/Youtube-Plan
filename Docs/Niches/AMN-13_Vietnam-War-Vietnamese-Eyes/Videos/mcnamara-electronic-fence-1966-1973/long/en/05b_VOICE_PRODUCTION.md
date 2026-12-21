@@ -319,67 +319,67 @@
 
 **`T01`** (B01) -> `T01_narrator_b01_01.mp3`
 ```text
-[conversational, intrigued] A transistor radio.
+A transistor radio.
 ```
 
 **`T02`** (B01) -> `T02_narrator_b01_02.mp3`
 ```text
-[lightly amused] The kind you bought to listen to the news, catch a song, [chuckles] and annoy everyone else in the house.
+The kind you bought to listen to the news, catch a song, and annoy everyone else in the house.
 ```
 
 **`T03`** (B01) -> `T03_narrator_b01_03.mp3`
 ```text
-[curious] And on the other side?
+And on the other side?
 ```
 
 **`T04`** (B01) -> `T04_narrator_b01_04.mp3`
 ```text
-[storytelling] An American military project with an initial price estimate of about a billion dollars.
+An American military project with an initial price estimate of about a billion dollars.
 ```
 
 **`T05`** (B01) -> `T05_narrator_b01_05.mp3`
 ```text
-[dryly, with a slight smile] Those are two very different shopping budgets.
+Those are two very different shopping budgets.
 ```
 
 **`T06`** (B01) -> `T06_narrator_b01_06.mp3`
 ```text
-[thoughtfully, storytelling] But in a story remembered by Vietnamese engineer Nguyễn Bá Tòng, a little radio became part of an episode in which America's electronic surveillance system was misled.
+But in a story remembered by Vietnamese engineer Nguyễn Bá Tòng, a little radio became part of an episode in which America's electronic surveillance system was misled.
 ```
 
 **`T07`** (B01) -> `T07_narrator_b01_07.mp3`
 ```text
-[measured] The bombs fell.
+The bombs fell.
 ```
 
 **`T08`** (B01) -> `T08_narrator_b01_08.mp3`
 ```text
-[curious, restrained] His story says the supply traffic carried on.
+His story says the supply traffic carried on.
 ```
 
 **`T09`** (B01) -> `T09_narrator_b01_09.mp3`
 ```text
-[warmly, lightly amused] I love the sheer absurdity of those two objects being in the same story.
+I love the sheer absurdity of those two objects being in the same story.
 ```
 
 **`T10`** (B01) -> `T10_narrator_b01_10.mp3`
 ```text
-[conversational] One belongs on a kitchen shelf.
+One belongs on a kitchen shelf.
 ```
 
 **`T11`** (B01) -> `T11_narrator_b01_11.mp3`
 ```text
-[with quiet fascination] The other belonged to one of the most ambitious military experiments of the nineteen sixties.
+The other belonged to one of the most ambitious military experiments of the nineteen sixties.
 ```
 
 **`T12`** (B01) -> `T12_narrator_b01_12.mp3`
 ```text
-[genuinely curious] So how on earth did they meet in the mountains of Vietnam and Laos?
+So how on earth did they meet in the mountains of Vietnam and Laos?
 ```
 
 **`T13`** (B01) -> `T13_narrator_b01_13.mp3`
 ```text
-[wryly] Well, it starts with a man who had rather a lot of confidence in numbers.
+Well, it starts with a man who had rather a lot of confidence in numbers.
 ```
 
 ### Beat `B02` — A Billion-Dollar Proposal — What Was the Bet? (`SEQ-01`)
@@ -403,7 +403,7 @@ The larger proposal came with that eye-watering billion-dollar estimate.
 
 **`T17`** (B02) -> `T17_narrator_b02_04.mp3`
 ```text
-[lightly amused] Imagine hearing the pitch.
+Imagine hearing the pitch.
 ```
 
 **`T18`** (B02) -> `T18_narrator_b02_05.mp3`
@@ -413,27 +413,27 @@ Instead of simply looking at the forest, what if you could get information about
 
 **`T19`** (B02) -> `T19_narrator_b02_06.mp3`
 ```text
-[thoughtfully] For the nineteen sixties, that was a striking idea.
+For the nineteen sixties, that was a striking idea.
 ```
 
 **`T20`** (B02) -> `T20_narrator_b02_07.mp3`
 ```text
-[warmly, sincere] I'm Vietnamese, and when I tell this story, I want to take you to both sides — the people reading screens in Thailand, and the people living beneath the trees of Trường Sơn.
+I'm Vietnamese, and when I tell this story, I want to take you to both sides — the people reading screens in Thailand, and the people living beneath the trees of Trường Sơn.
 ```
 
 **`T21`** (B02) -> `T21_narrator_b02_08.mp3`
 ```text
-[warm, conversational] If you enjoy discovering history this way, come along for more.
+If you enjoy discovering history this way, come along for more.
 ```
 
 **`T22`** (B02) -> `T22_narrator_b02_09.mp3`
 ```text
-[warmly] Subscribe to Where They Stood.
+Subscribe to Where They Stood.
 ```
 
 **`T23`** (B02) -> `T23_narrator_b02_10.mp3`
 ```text
-[conversational] Right.
+Right.
 ```
 
 **`T24`** (B02) -> `T24_narrator_b02_11.mp3`
@@ -447,7 +447,7 @@ First, we need to understand why Washington was looking for a new answer in the 
 
 **`T25`** (B03) -> `T25_narrator_b03_01.mp3`
 ```text
-[calm, serious] By early nineteen sixty-six, Operation Rolling Thunder, the American bombing campaign against North Vietnam, had been going on for almost a year.
+By early nineteen sixty-six, Operation Rolling Thunder, the American bombing campaign against North Vietnam, had been going on for almost a year.
 ```
 
 **`T26`** (B03) -> `T26_narrator_b03_02.mp3`
@@ -462,7 +462,7 @@ Yet supplies were still moving south.
 
 **`T28`** (B03) -> `T28_narrator_b03_04.mp3`
 ```text
-[conversational] Now, McNamara hadn't always worked at the Pentagon.
+Now, McNamara hadn't always worked at the Pentagon.
 ```
 
 **`T29`** (B03) -> `T29_narrator_b03_05.mp3`
@@ -477,7 +477,7 @@ A man with plenty of experience in a world where measuring performance mattered.
 
 **`T31`** (B03) -> `T31_narrator_b03_07.mp3`
 ```text
-[warmly, wryly] And honestly, I understand the attraction.
+And honestly, I understand the attraction.
 ```
 
 **`T32`** (B03) -> `T32_narrator_b03_08.mp3`
@@ -487,17 +487,17 @@ If a problem looks enormous, start putting numbers on it.
 
 **`T33`** (B03) -> `T33_narrator_b03_09.mp3`
 ```text
-[dryly] At least now you have something you can put in a meeting.
+At least now you have something you can put in a meeting.
 ```
 
 **`T34`** (B03) -> `T34_narrator_b03_10.mp3`
 ```text
-[lightly amused] The trouble was that a forest doesn't behave like a factory.
+The trouble was that a forest doesn't behave like a factory.
 ```
 
 **`T35`** (B03) -> `T35_narrator_b03_11.mp3`
 ```text
-[deadpan] It doesn't come with a production dashboard.
+It doesn't come with a production dashboard.
 ```
 
 **`T36`** (B03) -> `T36_narrator_b03_12.mp3`
@@ -516,12 +516,12 @@ One of the people who proposed a barrier was Roger Fisher, a Harvard law profess
 
 **`T38`** (B04) -> `T38_narrator_b04_02.mp3`
 ```text
-[lightly amused] Not quite the profession you might expect to find at the beginning of this particular story.
+Not quite the profession you might expect to find at the beginning of this particular story.
 ```
 
 **`T39`** (B04) -> `T39_narrator_b04_03.mp3`
 ```text
-[curious, engaging] Look at the map.
+Look at the map.
 ```
 
 **`T40`** (B04) -> `T40_narrator_b04_04.mp3`
@@ -531,7 +531,7 @@ Vietnam is long and narrow, but the supply network extends through Laos next doo
 
 **`T41`** (B04) -> `T41_narrator_b04_05.mp3`
 ```text
-[observant] That is a lot more geography than the word trail suggests.
+That is a lot more geography than the word trail suggests.
 ```
 
 **`T42`** (B04) -> `T42_narrator_b04_06.mp3`
@@ -571,12 +571,12 @@ A whole new layer of technology.
 
 **`T49`** (B04) -> `T49_narrator_b04_13.mp3`
 ```text
-[conversational] Naturally, the idea needed a name.
+Naturally, the idea needed a name.
 ```
 
 **`T50`** (B04) -> `T50_narrator_b04_14.mp3`
 ```text
-[deadpan] Or several.
+Or several.
 ```
 
 ### Beat `B05` — A Name for Every Folder (`SEQ-02`)
@@ -590,7 +590,7 @@ In September nineteen sixty-six, Lieutenant General Alfred Starbird was put in c
 
 **`T52`** (B05) -> `T52_narrator_b05_02.mp3`
 ```text
-[lightly amused] And then came the names.
+And then came the names.
 ```
 
 **`T53`** (B05) -> `T53_narrator_b05_03.mp3`
@@ -615,12 +615,12 @@ Muscle Shoals.
 
 **`T57`** (B05) -> `T57_narrator_b05_07.mp3`
 ```text
-[chuckles] Apparently, the filing cabinet was having quite a year.
+Apparently, the filing cabinet was having quite a year.
 ```
 
 **`T58`** (B05) -> `T58_narrator_b05_08.mp3`
 ```text
-[soft chuckle] The one to remember is Igloo White, the electronic surveillance program.
+The one to remember is Igloo White, the electronic surveillance program.
 ```
 
 **`T59`** (B05) -> `T59_narrator_b05_09.mp3`
@@ -640,12 +640,12 @@ Literally, the McNamara electronic fence.
 
 **`T62`** (B05) -> `T62_narrator_b05_12.mp3`
 ```text
-[warm, lightly amused] Now, if you've spent the last few minutes picturing a giant electric fence stretching across a mountain range, I hate to disappoint you.
+Now, if you've spent the last few minutes picturing a giant electric fence stretching across a mountain range, I hate to disappoint you.
 ```
 
 **`T63`** (B05) -> `T63_narrator_b05_13.mp3`
 ```text
-[deadpan] That's not quite what we're looking at.
+That's not quite what we're looking at.
 ```
 
 **`T64`** (B05) -> `T64_narrator_b05_14.mp3`
@@ -659,7 +659,7 @@ In fact, one of the peculiar objects at the heart of this story looks less like 
 
 **`T65`** (B06) -> `T65_narrator_b06_01.mp3`
 ```text
-[playful, conversational] Let's play a little game.
+Let's play a little game.
 ```
 
 **`T66`** (B06) -> `T66_narrator_b06_02.mp3`
@@ -674,37 +674,37 @@ Something makes a noise outside.
 
 **`T68`** (B06) -> `T68_narrator_b06_04.mp3`
 ```text
-[curious] What was that?
+What was that?
 ```
 
 **`T69`** (B06) -> `T69_narrator_b06_05.mp3`
 ```text
-[curious] A cat?
+A cat?
 ```
 
 **`T70`** (B06) -> `T70_narrator_b06_06.mp3`
 ```text
-[curious] The wind?
+The wind?
 ```
 
 **`T71`** (B06) -> `T71_narrator_b06_07.mp3`
 ```text
-[curious, lowering energy] Someone walking past?
+Someone walking past?
 ```
 
 **`T72`** (B06) -> `T72_narrator_b06_08.mp3`
 ```text
-[dryly] You've successfully established that something happened.
+You've successfully established that something happened.
 ```
 
 **`T73`** (B06) -> `T73_narrator_b06_09.mp3`
 ```text
-[deadpan, slight chuckle] Congratulations.
+Congratulations.
 ```
 
 **`T74`** (B06) -> `T74_narrator_b06_10.mp3`
 ```text
-[lightly amused] You are now the proud owner of a mystery.
+You are now the proud owner of a mystery.
 ```
 
 **`T75`** (B06) -> `T75_narrator_b06_11.mp3`
@@ -719,7 +719,7 @@ And some of the ones used in this project didn't look much like the electronics 
 
 **`T77`** (B06) -> `T77_narrator_b06_13.mp3`
 ```text
-[intrigued] Have a look at this.
+Have a look at this.
 ```
 
 **`T78`** (B06) -> `T78_narrator_b06_14.mp3`
@@ -734,7 +734,7 @@ Tropical trees.
 
 **`T80`** (B06) -> `T80_narrator_b06_16.mp3`
 ```text
-[warmly, amused] A rather poetic name for an object that had absolutely no business growing in a forest.
+A rather poetic name for an object that had absolutely no business growing in a forest.
 ```
 
 **`T81`** (B06) -> `T81_narrator_b06_17.mp3`
@@ -768,7 +768,7 @@ Across the Mekong from Laos, in Nakhon Phanom, Thailand, was the center of Igloo
 
 **`T86`** (B07) -> `T86_narrator_b07_02.mp3`
 ```text
-[with quiet fascination] Look at that room.
+Look at that room.
 ```
 
 **`T87`** (B07) -> `T87_narrator_b07_03.mp3`
@@ -778,17 +778,17 @@ Task Force Alpha had about four hundred Air Force personnel and two enormous IBM
 
 **`T88`** (B07) -> `T88_narrator_b07_04.mp3`
 ```text
-[lightly amused] If your first computer was a laptop, this might take a moment to process.
+If your first computer was a laptop, this might take a moment to process.
 ```
 
 **`T89`** (B07) -> `T89_narrator_b07_05.mp3`
 ```text
-[dryly] Back when the computer had an office.
+Back when the computer had an office.
 ```
 
 **`T90`** (B07) -> `T90_narrator_b07_06.mp3`
 ```text
-[chuckles] You just hoped for a chair.
+You just hoped for a chair.
 ```
 
 **`T91`** (B07) -> `T91_narrator_b07_07.mp3`
@@ -822,7 +822,7 @@ And there are some wonderfully peculiar ideas hiding in the history of that futu
 
 **`T96`** (B08) -> `T96_narrator_b08_01.mp3`
 ```text
-[curious, storytelling] An American officer in nineteen seventy-one compared the electronic network to a pinball machine.
+An American officer in nineteen seventy-one compared the electronic network to a pinball machine.
 ```
 
 **`T97`** (B08) -> `T97_narrator_b08_02.mp3`
@@ -842,7 +842,7 @@ We'll come back to it.
 
 **`T100`** (B08) -> `T100_narrator_b08_05.mp3`
 ```text
-[lightly amused] And then there's a design proposal that deserves its own little moment.
+And then there's a design proposal that deserves its own little moment.
 ```
 
 **`T101`** (B08) -> `T101_narrator_b08_06.mp3`
@@ -852,12 +852,12 @@ A later American Air Force magazine article describes an idea for sensors shaped
 
 **`T102`** (B08) -> `T102_narrator_b08_07.mp3`
 ```text
-[deadpan] Yes.
+Yes.
 ```
 
 **`T103`** (B08) -> `T103_narrator_b08_08.mp3`
 ```text
-[dryly] That's what the engineers were considering.
+That's what the engineers were considering.
 ```
 
 **`T104`** (B08) -> `T104_narrator_b08_09.mp3`
@@ -867,17 +867,17 @@ The proposal was reportedly abandoned when it became clear that the disguise did
 
 **`T105`** (B08) -> `T105_narrator_b08_10.mp3`
 ```text
-[amused, incredulous] The article even says there weren't dogs there.
+The article even says there weren't dogs there.
 ```
 
 **`T106`** (B08) -> `T106_narrator_b08_11.mp3`
 ```text
-[chuckles, wryly] Imagine having to put that in the project cancellation email.
+Imagine having to put that in the project cancellation email.
 ```
 
 **`T107`** (B08) -> `T107_narrator_b08_12.mp3`
 ```text
-[deadpan] That particular idea went nowhere.
+That particular idea went nowhere.
 ```
 
 **`T108`** (B08) -> `T108_narrator_b08_13.mp3`
@@ -887,7 +887,7 @@ The larger project, however, was moving forward.
 
 **`T109`** (B08) -> `T109_narrator_b08_14.mp3`
 ```text
-[measured, shifting tone] And the war was taking a very different turn.
+And the war was taking a very different turn.
 ```
 
 ### Beat `B09` — The Wall That Didn't Become the Whole Story (`SEQ-03`)
@@ -896,12 +896,12 @@ The larger project, however, was moving forward.
 
 **`T110`** (B09) -> `T110_narrator_b09_01.mp3`
 ```text
-[calm, measured] Work on the physical barrier began in nineteen sixty-seven.
+Work on the physical barrier began in nineteen sixty-seven.
 ```
 
 **`T111`** (B09) -> `T111_narrator_b09_02.mp3`
 ```text
-[sober] Heavy fighting around Khe Sanh complicated the effort, and American accounts describe the surveillance program being used in that broader conflict.
+Heavy fighting around Khe Sanh complicated the effort, and American accounts describe the surveillance program being used in that broader conflict.
 ```
 
 **`T112`** (B09) -> `T112_narrator_b09_03.mp3`
@@ -911,7 +911,7 @@ Then, in nineteen sixty-eight, McNamara left office.
 
 **`T113`** (B09) -> `T113_narrator_b09_04.mp3`
 ```text
-[measured] The physical barrier along the demilitarized zone, the area separating North and South Vietnam, was never completed as originally envisioned.
+The physical barrier along the demilitarized zone, the area separating North and South Vietnam, was never completed as originally envisioned.
 ```
 
 **`T114`** (B09) -> `T114_narrator_b09_05.mp3`
@@ -926,7 +926,7 @@ You might think that's the end of the story.
 
 **`T116`** (B09) -> `T116_narrator_b09_07.mp3`
 ```text
-[calm, measured] But no.
+But no.
 ```
 
 **`T117`** (B09) -> `T117_narrator_b09_08.mp3`
@@ -956,7 +956,7 @@ We've spent quite a while looking at that world from the American side of the sc
 
 **`T122`** (B09) -> `T122_narrator_b09_13.mp3`
 ```text
-[warmly, reflective] Let's go somewhere else.
+Let's go somewhere else.
 ```
 
 ### Beat `B10` — Across the Mekong — Trường Sơn (`SEQ-04`)
@@ -965,12 +965,12 @@ We've spent quite a while looking at that world from the American side of the sc
 
 **`T123`** (B10) -> `T123_narrator_b10_01.mp3`
 ```text
-[warmly, unhurried] Trường Sơn.
+Trường Sơn.
 ```
 
 **`T124`** (B10) -> `T124_narrator_b10_02.mp3`
 ```text
-[warm, conversational] That's the name I want you to remember.
+That's the name I want you to remember.
 ```
 
 **`T125`** (B10) -> `T125_narrator_b10_03.mp3`
@@ -980,7 +980,7 @@ It's the mountain range associated with this whole network, and in Vietnam it ca
 
 **`T126`** (B10) -> `T126_narrator_b10_04.mp3`
 ```text
-[observant] In English, the Ho Chi Minh Trail sounds like one little path.
+In English, the Ho Chi Minh Trail sounds like one little path.
 ```
 
 **`T127`** (B10) -> `T127_narrator_b10_05.mp3`
@@ -1015,12 +1015,12 @@ It also evokes the generations of people who worked there, the roads they mainta
 
 **`T133`** (B10) -> `T133_narrator_b10_11.mp3`
 ```text
-[reflective] For a moment, forget the computer room.
+For a moment, forget the computer room.
 ```
 
 **`T134`** (B10) -> `T134_narrator_b10_12.mp3`
 ```text
-[warmly, unhurried] Just look at the land.
+Just look at the land.
 ```
 
 ### Beat `B11` — Work That Had to Continue (`SEQ-04`)
@@ -1029,7 +1029,7 @@ It also evokes the generations of people who worked there, the roads they mainta
 
 **`T135`** (B11) -> `T135_narrator_b11_01.mp3`
 ```text
-[calm, measured] A road doesn't repair itself.
+A road doesn't repair itself.
 ```
 
 **`T136`** (B11) -> `T136_narrator_b11_02.mp3`
@@ -1039,7 +1039,7 @@ Somebody has to go out and do the work, and in the middle of a war that very ord
 
 **`T137`** (B11) -> `T137_narrator_b11_03.mp3`
 ```text
-[sober, respectful] Vietnamese veterans describe damaged roads, dangerous conditions, colleagues who were killed or wounded, and unfamiliar objects left in the landscape.
+Vietnamese veterans describe damaged roads, dangerous conditions, colleagues who were killed or wounded, and unfamiliar objects left in the landscape.
 ```
 
 **`T138`** (B11) -> `T138_narrator_b11_04.mp3`
@@ -1054,7 +1054,7 @@ One of those men was the engineer we met at the beginning of our story.
 
 **`T140`** (B11) -> `T140_narrator_b11_06.mp3`
 ```text
-[warmly, measured] Nguyễn Bá Tòng.
+Nguyễn Bá Tòng.
 ```
 
 **`T141`** (B11) -> `T141_narrator_b11_07.mp3`
@@ -1117,7 +1117,7 @@ Let's have a closer look.
 
 **`T151`** (B13) -> `T151_narrator_b13_01.mp3`
 ```text
-[lightly amused] One thing I appreciate about museums is the little label.
+One thing I appreciate about museums is the little label.
 ```
 
 **`T152`** (B13) -> `T152_narrator_b13_02.mp3`
@@ -1137,22 +1137,22 @@ What it does.
 
 **`T155`** (B13) -> `T155_narrator_b13_05.mp3`
 ```text
-[dryly] Somebody has done all the difficult thinking for you.
+Somebody has done all the difficult thinking for you.
 ```
 
 **`T156`** (B13) -> `T156_narrator_b13_06.mp3`
 ```text
-[chuckles] Excellent service, really.
+Excellent service, really.
 ```
 
 **`T157`** (B13) -> `T157_narrator_b13_07.mp3`
 ```text
-[curious] Now look at this strange-looking object without reading the label.
+Now look at this strange-looking object without reading the label.
 ```
 
 **`T158`** (B13) -> `T158_narrator_b13_08.mp3`
 ```text
-[genuinely curious] What would you call it?
+What would you call it?
 ```
 
 **`T159`** (B13) -> `T159_narrator_b13_09.mp3`
@@ -1191,12 +1191,12 @@ And unlike this thing, you wouldn't need a museum label to recognize it.
 
 **`T165`** (B14) -> `T165_narrator_b14_01.mp3`
 ```text
-[intrigued] The radio.
+The radio.
 ```
 
 **`T166`** (B14) -> `T166_narrator_b14_02.mp3`
 ```text
-[warm, conversational] Remember the radio from the beginning?
+Remember the radio from the beginning?
 ```
 
 **`T167`** (B14) -> `T167_narrator_b14_03.mp3`
@@ -1231,12 +1231,12 @@ And here, in the story of a Vietnamese road crew, a little piece of consumer ele
 
 **`T173`** (B14) -> `T173_narrator_b14_09.mp3`
 ```text
-[warmly, amused] There's a Vietnamese expression I think fits the irony rather nicely: gậy ông đập lưng ông.
+There's a Vietnamese expression I think fits the irony rather nicely: gậy ông đập lưng ông.
 ```
 
 **`T174`** (B14) -> `T174_narrator_b14_10.mp3`
 ```text
-[lightly amused] Literally, your own stick hits you in the back.
+Literally, your own stick hits you in the back.
 ```
 
 **`T175`** (B14) -> `T175_narrator_b14_11.mp3`
@@ -1246,7 +1246,7 @@ In English, you'd probably just say your plan backfired.
 
 **`T176`** (B14) -> `T176_narrator_b14_12.mp3`
 ```text
-[chuckles, observant] Of all the things you'd expect to find in the story of a vast electronic surveillance project, who would pick a little radio?
+Of all the things you'd expect to find in the story of a vast electronic surveillance project, who would pick a little radio?
 ```
 
 **`T177`** (B14) -> `T177_narrator_b14_13.mp3`
@@ -1324,17 +1324,17 @@ And it's rather impressive.
 
 **`T190`** (B16) -> `T190_narrator_b16_01.mp3`
 ```text
-[measured] Six thousand.
+Six thousand.
 ```
 
 **`T191`** (B16) -> `T191_narrator_b16_02.mp3`
 ```text
-[measured] Ten thousand.
+Ten thousand.
 ```
 
 **`T192`** (B16) -> `T192_narrator_b16_03.mp3`
 ```text
-[measured] Twenty thousand.
+Twenty thousand.
 ```
 
 **`T193`** (B16) -> `T193_narrator_b16_04.mp3`
@@ -1344,12 +1344,12 @@ Those were the successive figures Seventh Air Force reported for trucks destroye
 
 **`T194`** (B16) -> `T194_narrator_b16_05.mp3`
 ```text
-[dryly, slight smile] Not a bad-looking graph, is it?
+Not a bad-looking graph, is it?
 ```
 
 **`T195`** (B16) -> `T195_narrator_b16_06.mp3`
 ```text
-[chuckles, wryly] The sort of graph that gets an approving nod in a meeting before anyone opens the spreadsheet.
+The sort of graph that gets an approving nod in a meeting before anyone opens the spreadsheet.
 ```
 
 **`T196`** (B16) -> `T196_narrator_b16_07.mp3`
@@ -1379,7 +1379,7 @@ A later American air-power history describes congressional staff reducing the cl
 
 **`T201`** (B16) -> `T201_narrator_b16_12.mp3`
 ```text
-[dryly] Quite a difference of opinion for people looking at the same war.
+Quite a difference of opinion for people looking at the same war.
 ```
 
 **`T202`** (B16) -> `T202_narrator_b16_13.mp3`
@@ -1403,7 +1403,7 @@ If we put those numbers aside, what was happening to the network itself?
 
 **`T205`** (B17) -> `T205_narrator_b17_01.mp3`
 ```text
-[observant] It was still growing.
+It was still growing.
 ```
 
 **`T206`** (B17) -> `T206_narrator_b17_02.mp3`
@@ -1472,7 +1472,7 @@ The electronic program was also winding down as America's role in the war change
 
 **`T218`** (B18) -> `T218_narrator_b18_03.mp3`
 ```text
-[sober, measured] Then came January nineteen seventy-three and the Paris Peace Accords.
+Then came January nineteen seventy-three and the Paris Peace Accords.
 ```
 
 **`T219`** (B18) -> `T219_narrator_b18_04.mp3`
@@ -1482,12 +1482,12 @@ American military involvement was drawing to a close, although Vietnam's war was
 
 **`T220`** (B18) -> `T220_narrator_b18_05.mp3`
 ```text
-[reflective] The machines eventually fell silent.
+The machines eventually fell silent.
 ```
 
 **`T221`** (B18) -> `T221_narrator_b18_06.mp3`
 ```text
-[warmly, reflective] But the memories of the people who had encountered them didn't.
+But the memories of the people who had encountered them didn't.
 ```
 
 **`T222`** (B18) -> `T222_narrator_b18_07.mp3`
@@ -1516,7 +1516,7 @@ The strange little object beside him is part of the history he lived through.
 
 **`T226`** (B19) -> `T226_narrator_b19_04.mp3`
 ```text
-[warmly, sincere] I find that picture rather moving.
+I find that picture rather moving.
 ```
 
 **`T227`** (B19) -> `T227_narrator_b19_05.mp3`
@@ -1526,7 +1526,7 @@ We've spent so much time looking at photographs of equipment, huge computer room
 
 **`T228`** (B19) -> `T228_narrator_b19_06.mp3`
 ```text
-[warmly, reflective] Here, finally, is the human being whose recollection gave us our story.
+Here, finally, is the human being whose recollection gave us our story.
 ```
 
 **`T229`** (B19) -> `T229_narrator_b19_07.mp3`
@@ -1536,7 +1536,7 @@ For me, that's what gives an ordinary object its power.
 
 **`T230`** (B19) -> `T230_narrator_b19_08.mp3`
 ```text
-[reflective] It can take us somewhere, if we know whose story it belongs to.
+It can take us somewhere, if we know whose story it belongs to.
 ```
 
 ### Beat `B20` — One Object, A Different Way to See It (`SEQ-07`)
@@ -1560,22 +1560,22 @@ And a radio that wandered into a rather unexpected chapter of history.
 
 **`T234`** (B20) -> `T234_narrator_b20_04.mp3`
 ```text
-[warmly, amused] Remember that noise outside your bedroom?
+Remember that noise outside your bedroom?
 ```
 
 **`T235`** (B20) -> `T235_narrator_b20_05.mp3`
 ```text
-[dryly, with a slight smile] Turns out hearing something and knowing what it means are two very different things.
+Turns out hearing something and knowing what it means are two very different things.
 ```
 
 **`T236`** (B20) -> `T236_narrator_b20_06.mp3`
 ```text
-[lightly amused, reflective] The next time a beautifully formatted chart assures you everything is going exactly according to plan, spare a thought for that little radio in Trường Sơn.
+The next time a beautifully formatted chart assures you everything is going exactly according to plan, spare a thought for that little radio in Trường Sơn.
 ```
 
 **`T237`** (B20) -> `T237_narrator_b20_07.mp3`
 ```text
-[chuckles warmly] I know I will.
+I know I will.
 ```
 
 ### Beat `B22` — Closing CTA — Native End Screen (`SEQ-07`)
@@ -1584,12 +1584,12 @@ And a radio that wandered into a rather unexpected chapter of history.
 
 **`T238`** (B22) -> `T238_narrator_b22_01.mp3`
 ```text
-[warm, conversational] If you'd like to discover more stories through Vietnamese eyes, subscribe to Where They Stood.
+If you'd like to discover more stories through Vietnamese eyes, subscribe to Where They Stood.
 ```
 
 **`T239`** (B22) -> `T239_narrator_b22_02.mp3`
 ```text
-[warmly] I'll see you in the next one.
+I'll see you in the next one.
 ```
 
 ---
