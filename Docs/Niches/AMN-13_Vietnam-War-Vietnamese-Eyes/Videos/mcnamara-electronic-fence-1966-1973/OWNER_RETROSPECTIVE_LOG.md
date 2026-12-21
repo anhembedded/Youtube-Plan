@@ -50,10 +50,10 @@
 
 ---
 
-## 2. Gợi ý Hành động Hệ thống (Sau khi đóng video)
-- [ ] Cập nhật `write-storyboard` / `AMN-13/Channel/Best-Practice-Visuals/` anti-pattern: cấm ảnh catalog/hộp quà làm hook `0:00`.
-- [ ] Thêm kiểm tra tự động trong `vidkit`: cảnh báo khi sửa `video` cắt mới mà `sfx` vẫn trỏ `clip` cũ không tồn tại.
-- [ ] Bổ sung kiểm tra `SRT cue count` vs `05b §3b line count` trong `validate-production`.
+## 2. Gợi ý Hành động Hệ thống (Đã cập nhật `2026-12-21`)
+- [x] **Cập nhật chuẩn `QG-6` (bước storyboard):** thêm kiểm soát ngắn gọn — duyệt contact sheet từng `VF-*` trước khi xếp timeline; hook `0:00–0:15` Dark Cinematic (cấm ảnh catalog/hộp sáng); talking-head `≤ 8 s` trong `0:00–2:00`; nhân vật VN trọng tâm có ảnh sạch quyền hoặc thẻ tiểu sử; `dz=0.0` + `enter` + UI SFX cho plate có chữ; map `BGM` theo `[NO-HUMOR ZONE]` (0 lặp trong 1 tập); kiểm audio `VF-*` trước khi strip `-an`.
+- [x] **Cập nhật chuẩn `QG-8` (bước kiểm bản dựng):** thêm kiểm soát ngắn gọn — đổi cut bắt buộc remap `SFX`/`overlay` theo `clip_id`; kiểm `len(SRT cues) >= len(05b §3b lines)` trước khi giao bản final; `0` plate chữ có `dz > 0`; credit trên khung hình gọn sạch (không lẫn ghi chú nội bộ).
+- [ ] Bổ sung anti-pattern trực quan (`VA-11` vs `VF-15b`) vào `AMN-13/Channel/Best-Practice-Visuals/` sau khi có số liệu retention `7 ngày`.
 - [ ] Xử lý `204` finding cũ của `check_docs.py` (`05b_VOICE_PRODUCTION.md` §3b vs §4 drift từ commit `e2a4a532`).
 
 ### `FB-07` · Zoom hình làm zoom cả text/UI
