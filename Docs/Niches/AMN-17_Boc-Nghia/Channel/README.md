@@ -10,7 +10,7 @@ Hồ sơ chính thức của AMN-17. CH-1 và CH-3 cập nhật theo [D-242](../
 | CH-4 | [02 · Bằng chứng](../rules/02_EVIDENCE_RULES.md) | Nguồn, động cơ, phản chứng và quyền theo DNA-08 |
 | CH-5 | [03 · Hình ảnh, âm thanh và duyệt](../rules/03_STYLE_GUIDE.md) | DNA-04 và DNA-07 |
 | CH-6 | [MCI · Nghiên cứu văn hóa Internet](../Workflow/MCI.md) | Quy trình nghiên cứu và nguồn tham khảo cho DNA-04 |
-| CH-7 | [Quy trình video bình luận xã hội](../Workflow/Social-Commentary.md) | Chọn đúng cách làm theo thể loại và bản lời được giao |
+| CH-7 | [Quy trình video bình luận xã hội](../Workflow/Social-Commentary.md) | Từ bản lời đã chọn đến storyboard và animatic comic animation 2D ([D-246](../../../Decisions/D-246_amn17-comic-animation.md)) |
 | CH-8 | [Brand Identity](BRAND-IDENTITY.md) | Tên, tagline, handle, biểu tượng, màu, chữ và bộ sản xuất |
 | CH-9 | [Gen Z Machiavelli Red](ART-STYLE-SPEC-genz-machiavelli-red.md) | Spec tạo hình Think Deep và [mẫu BP](visual-references/README.md) |
 

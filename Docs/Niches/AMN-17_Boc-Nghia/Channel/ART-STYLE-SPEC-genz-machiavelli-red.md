@@ -242,4 +242,6 @@ Nếu một khung bỏ hết motif hôn nhân mà vẫn còn đỏ–teal–mộ
 
 ## 14. Áp dụng trong quy trình AMN-17
 
+Với artwork comic animation, lấy cỡ cảnh, bố cục trang, thứ tự đọc, pose và lớp cần tách từ [storyboard theo beat](../Workflow/Social-Commentary.md#từ-lời-thoại-đến-comic-animation). Nếu dựng panel động hoặc thay pose, giữ các vùng dùng lại nhất quán giữa các khung. Chọn khoảng giữ và chuyển động khi ráp theo lời.
+
 Đối chiếu [chỉ mục mẫu BP](visual-references/README.md) trước khi chuẩn bị brief ảnh hoặc duyệt. Thêm chữ và nhãn minh họa ở hậu kỳ. Với thumbnail và cover, đối chiếu thêm hợp đồng vùng an toàn và xuất xứ theo [D-234](../../../Decisions/D-234_thumbnail-cover-ai-prompt-standards-and-ep06-system-epic.md).

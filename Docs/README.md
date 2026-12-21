@@ -502,6 +502,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-242 | AMN-17 cập nhật giọng Nathan, cách tung miếng và phép đảo hệ quy chiếu đạo đức — [chi tiết](Decisions/D-242_amn17-editorial-voice-and-moral-frame.md) | AMN-17, D-239, D-241 | Accepted (Owner) | 2026-12-19 |
 | D-243 | AMN-17 bổ sung quy trình MCI và hai kho chất liệu dài hạn, ngắn hạn — [chi tiết](Decisions/D-243_amn17-mci-workflow.md) | AMN-17, D-241, D-242 | Accepted (Owner) | 2026-12-19 |
 | D-245 | [AMN-17: chốt nhận diện Nathan Không Ngây Thơ](Decisions/D-245_amn17-brand-identity.md) | AMN-17, D-046, D-241, TASK-036 | Accepted (Owner) | 2026-12-21 |
+| D-246 | [AMN-17: dùng comic animation 2D cho Think Deep](Decisions/D-246_amn17-comic-animation.md) | AMN-17, D-245, TASK-037 | Accepted (Owner) | 2026-12-21 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.
