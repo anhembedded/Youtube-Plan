@@ -1,14 +1,14 @@
-# AMN-17 — Nathan Không Ngây Thơ - Tỉnh Bơ Cùng Nathan
+# AMN-17 — Nathan Không Ngây Thơ
 
 ## At a glance
 
 | Mục | Nội dung |
 | :--- | :--- |
 | Trạng thái | **Gate 2 PASS cho BN-01** ([D-239](../../Decisions/D-239_amn17-gate2-bn01-narrow.md)). Đã rà Brief v0.2 theo quy chuẩn mới. Tạm dừng ở tài liệu |
-| Tên kênh | **Nathan Không Ngây Thơ - Tỉnh Bơ Cùng Nathan** ([D-241](../../Decisions/D-241_amn17-channel-name-and-layer0.md)). BÓC NGHĨA là tên làm việc trong Discover. |
+| Tên kênh | **Nathan Không Ngây Thơ** ([D-245](../../Decisions/D-245_amn17-brand-identity.md), [CH-8](Channel/BRAND-IDENTITY.md)). BÓC NGHĨA là tên làm việc trong Discover. |
 | Lời hứa biên tập | Kể một chuyện quen thuộc, đặt lời nói và hành vi cạnh nhau, rồi chỉ ra chỗ hai thứ lệch nhau ([SRC-644](Sources.md)) |
 | Hồ sơ | [Quy trình bình luận xã hội](Workflow/Social-Commentary.md) · [Hướng tập 1](Videos/bn01-hai-thuoc-do-2026/01_EDITORIAL_DIRECTION.md) · [Discover và khuyến nghị Gate 2](Research/Discover.md) · [Tám DNA](Channel/CH-1_Niche-Charter.md) · [12 đề tài ứng viên](Research/Topic-Pool.md) |
-| Quy chuẩn kênh | [Tầng 0 chính thức và chỉ mục CH-1 đến CH-7](Channel/README.md) |
+| Quy chuẩn kênh | [Tầng 0 chính thức và chỉ mục CH-1 đến CH-9](Channel/README.md) |
 
 ## Ranh giới ngách
 

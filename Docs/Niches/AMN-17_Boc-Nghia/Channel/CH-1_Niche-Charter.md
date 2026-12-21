@@ -1,4 +1,4 @@
-# CH-1 — Niche Charter · Nathan Không Ngây Thơ - Tỉnh Bơ Cùng Nathan
+# CH-1 — Niche Charter · Nathan Không Ngây Thơ
 
 ## At a glance
 

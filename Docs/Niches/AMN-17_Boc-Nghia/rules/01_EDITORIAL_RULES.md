@@ -1,6 +1,6 @@
 # Tầng 0 · 01 — Quy chuẩn biên tập
 
-**Kênh:** Nathan Không Ngây Thơ - Tỉnh Bơ Cùng Nathan (AMN-17)
+**Kênh:** Nathan Không Ngây Thơ (AMN-17)
 
 **Hiệu lực:** v1.2 theo [D-242](../../../Decisions/D-242_amn17-editorial-voice-and-moral-frame.md) và [SRC-676, SRC-681](../Sources.md). [Chỉ mục chính thức](../Channel/README.md).
 

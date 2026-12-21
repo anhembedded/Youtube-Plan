@@ -1,6 +1,6 @@
 # Tầng 0 · 02 — Quy chuẩn bằng chứng
 
-**Kênh:** Nathan Không Ngây Thơ - Tỉnh Bơ Cùng Nathan (AMN-17)
+**Kênh:** Nathan Không Ngây Thơ (AMN-17)
 
 **Hiệu lực:** v1.0, owner duyệt ngày 2026-12-19 theo [D-241](../../../Decisions/D-241_amn17-channel-name-and-layer0.md). [Chỉ mục chính thức](../Channel/README.md).
 

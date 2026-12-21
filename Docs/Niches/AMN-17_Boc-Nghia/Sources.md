@@ -45,3 +45,7 @@
 | SRC-684 | Owner yêu cầu bỏ bản video thử đầu và dùng kịch bản đã có để làm từ Tầng 5 | Chỉ thị theo tập · [Tracking BN-01](Videos/bn01-hai-thuoc-do-2026/TRACKING.md) | 2026-12-19 |
 | SRC-685 | Owner xác nhận BN-01 theo hướng Think Deep – Social Commentary, yêu cầu dùng đúng kịch bản sáu phần đã gửi | Bản kịch bản và chỉ thị của owner · [05 nguyên văn](Videos/bn01-hai-thuoc-do-2026/long/vi/05_SCRIPT.md) | 2026-12-19 |
 | SRC-686 | Owner yêu cầu xác định và sửa nguyên nhân áp quy trình phim tài liệu vào AMN-17 | Chỉ thị sửa quy trình · [Quy trình bình luận xã hội](Workflow/Social-Commentary.md) | 2026-12-19 |
+| SRC-687 | Owner chốt Brand Identity ngày 2026-12-21, gồm tên, tagline, handle dự kiến, ghi nhận tìm trang công khai ngày 2026-12-19 và bốn ảnh định hướng | Chỉ thị owner · [CH-8](Channel/BRAND-IDENTITY.md) · [BP-01 đến BP-04](Channel/visual-references/README.md) · [D-245](../../Decisions/D-245_amn17-brand-identity.md) | 2026-12-21 |
+| SRC-688 | Art Style Spec Gen Z Machiavelli Red, bản owner gửi trong yêu cầu cập nhật | Tài liệu owner · [CH-9](Channel/ART-STYLE-SPEC-genz-machiavelli-red.md) | 2026-12-19 |
+| SRC-689 | YouTube Help · kích thước banner và vùng an toàn | [Manage your channel branding](https://support.google.com/youtube/answer/10456525?hl=en) | 2026-12-21 |
+| SRC-690 | TikTok Help · bề mặt ảnh hồ sơ | [Thêm ảnh hồ sơ](https://support.tiktok.com/vi/getting-started/setting-up-your-profile/adding-a-profile-photo-or-video) | 2026-12-21 |

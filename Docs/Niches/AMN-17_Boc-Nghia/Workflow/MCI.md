@@ -1,6 +1,6 @@
 # MCI — Meme & Cultural Intelligence
 
-Nghiên cứu văn hóa Internet và ngôn ngữ đời sống cho **Nathan Không Ngây Thơ - Tỉnh Bơ Cùng Nathan**. MCI quan sát cách cộng đồng nói chuyện, trêu nhau, phản ứng với nghịch lý và tạo tiếng cười. Tác giả dùng chất liệu để viết đúng chủ đề và giọng Nathan. [SRC-681 và SRC-682](../Sources.md) · [Quy chuẩn biên tập](../rules/01_EDITORIAL_RULES.md)
+Nghiên cứu văn hóa Internet và ngôn ngữ đời sống cho **Nathan Không Ngây Thơ**. MCI quan sát cách cộng đồng nói chuyện, trêu nhau, phản ứng với nghịch lý và tạo tiếng cười. Tác giả dùng chất liệu để viết đúng chủ đề và giọng Nathan. [SRC-681 và SRC-682](../Sources.md) · [Quy chuẩn biên tập](../rules/01_EDITORIAL_RULES.md)
 
 ## Ba loại chất liệu
 
