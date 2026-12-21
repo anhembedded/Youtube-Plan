@@ -3150,11 +3150,41 @@
       "kind": "bgm",
       "clips": [
         {
-          "id": "bgm-01-b01-04-bgm23",
+          "id": "bgm-01-b01-bgm23",
           "sound": "BGM-23",
           "start": 0.0,
+          "end": 67.8,
+          "below_voice_db": 5.0,
+          "fade_in": 0.8,
+          "fade_out": 1.0,
+          "loop": true
+        },
+        {
+          "id": "bgm-02-b02-bgm33",
+          "sound": "BGM-33",
+          "start": 67.8,
+          "end": 136.07,
+          "below_voice_db": 4.5,
+          "fade_in": 0.8,
+          "fade_out": 1.0,
+          "loop": true
+        },
+        {
+          "id": "bgm-03-b03-bgm34",
+          "sound": "BGM-34",
+          "start": 136.07,
+          "end": 198.71,
+          "below_voice_db": 4.5,
+          "fade_in": 0.8,
+          "fade_out": 1.0,
+          "loop": true
+        },
+        {
+          "id": "bgm-04-b04-bgm27",
+          "sound": "BGM-27",
+          "start": 198.71,
           "end": 273.34,
-          "below_voice_db": 11.0,
+          "below_voice_db": 5.0,
           "fade_in": 0.8,
           "fade_out": 1.0,
           "loop": true
@@ -3164,7 +3194,7 @@
           "sound": "BGM-24",
           "start": 273.34,
           "end": 417.85,
-          "below_voice_db": 11.5,
+          "below_voice_db": 5.5,
           "fade_in": 0.8,
           "fade_out": 1.0,
           "loop": true
@@ -3174,7 +3204,7 @@
           "sound": "BGM-29",
           "start": 417.85,
           "end": 479.71,
-          "below_voice_db": 10.5,
+          "below_voice_db": 4.5,
           "fade_in": 0.8,
           "fade_out": 1.0,
           "loop": true
@@ -3184,7 +3214,7 @@
           "sound": "BGM-25",
           "start": 479.71,
           "end": 543.84,
-          "below_voice_db": 11.0,
+          "below_voice_db": 5.0,
           "fade_in": 0.8,
           "fade_out": 1.0,
           "loop": true
@@ -3194,7 +3224,7 @@
           "sound": "BGM-19",
           "start": 553.34,
           "end": 623.47,
-          "below_voice_db": 11.0,
+          "below_voice_db": 5.0,
           "fade_in": 0.8,
           "fade_out": 1.0,
           "loop": true
@@ -3204,7 +3234,7 @@
           "sound": "BGM-30",
           "start": 623.47,
           "end": 683.31,
-          "below_voice_db": 10.5,
+          "below_voice_db": 4.5,
           "fade_in": 0.8,
           "fade_out": 1.0,
           "loop": true
@@ -3214,7 +3244,7 @@
           "sound": "BGM-28",
           "start": 683.31,
           "end": 729.89,
-          "below_voice_db": 11.0,
+          "below_voice_db": 5.0,
           "fade_in": 0.8,
           "fade_out": 1.0,
           "loop": true
@@ -3224,7 +3254,7 @@
           "sound": "BGM-09",
           "start": 729.89,
           "end": 848.64,
-          "below_voice_db": 11.0,
+          "below_voice_db": 5.0,
           "fade_in": 0.8,
           "fade_out": 1.0,
           "loop": true
@@ -3234,7 +3264,7 @@
           "sound": "BGM-31",
           "start": 848.64,
           "end": 989.85,
-          "below_voice_db": 11.0,
+          "below_voice_db": 5.0,
           "fade_in": 0.8,
           "fade_out": 1.0,
           "loop": true
@@ -3244,7 +3274,7 @@
           "sound": "BGM-14",
           "start": 989.85,
           "end": 1123.48,
-          "below_voice_db": 11.0,
+          "below_voice_db": 5.0,
           "fade_in": 0.8,
           "fade_out": 1.0,
           "loop": true
@@ -3254,7 +3284,7 @@
           "sound": "BGM-22",
           "start": 1123.48,
           "end": 1160.07,
-          "below_voice_db": 11.0,
+          "below_voice_db": 5.0,
           "fade_in": 0.8,
           "fade_out": 1.0,
           "loop": true
@@ -3264,7 +3294,7 @@
           "sound": "BGM-32",
           "start": 1160.07,
           "end": 1206.83,
-          "below_voice_db": 10.5,
+          "below_voice_db": 4.5,
           "fade_in": 0.8,
           "fade_out": 1.0,
           "loop": true
@@ -3274,7 +3304,7 @@
           "sound": "BGM-26",
           "start": 1206.83,
           "end": 1242.8,
-          "below_voice_db": 10.5,
+          "below_voice_db": 4.5,
           "fade_in": 0.8,
           "fade_out": 1.0,
           "loop": true
@@ -3284,7 +3314,7 @@
           "sound": "BGM-11",
           "start": 1242.8,
           "end": 1268.94,
-          "below_voice_db": 10.5,
+          "below_voice_db": 4.5,
           "fade_in": 0.8,
           "fade_out": 1.0,
           "loop": true

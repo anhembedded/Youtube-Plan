@@ -553,20 +553,23 @@ def main() -> None:
         }
 
     new_bgm = [
-        bgm_cue("bgm-01-b01-04-bgm23", "BGM-23",    0.00,  273.34, 11.0),   # Curious Historical Adventure (Hook + Overview)
-        bgm_cue("bgm-02-b05-06-bgm24", "BGM-24",  273.34,  417.85, 11.5),   # Light Wit Archival Detective (Pentagon & sensors)
-        bgm_cue("bgm-03-b07-bgm29",    "BGM-29",  417.85,  479.71, 10.5),   # NEW Cold War Mainframe Pulse (Nakhon Phanom / IBM 360)
-        bgm_cue("bgm-04-b08-bgm25",    "BGM-25",  479.71,  543.84, 11.0),   # Calm Industrial Tension (Fence pivot)
-        bgm_cue("bgm-05-b09-bgm19",    "BGM-19",  553.34,  623.47, 11.0),   # [NO-HUMOR ZONE] Khe Sanh solemn rural tension
-        bgm_cue("bgm-06-b10-bgm30",    "BGM-30",  623.47,  683.31, 10.5),   # NEW Jungle Ingenuity Marimba (Ho Chi Minh Trail & bikes)
-        bgm_cue("bgm-07-b11-bgm28",    "BGM-28",  683.31,  729.89, 11.0),   # [NO-HUMOR ZONE] Human cost (Truong Son night)
-        bgm_cue("bgm-08-b12-13-bgm09", "BGM-09",  729.89,  848.64, 11.0),   # Tense Build (Engineering + ADSID teardown)
-        bgm_cue("bgm-09-b14-15-bgm31", "BGM-31",  848.64,  989.85, 11.0),   # NEW Archive Ledger Waltz (Transistor radio trick & wry inquiry)
-        bgm_cue("bgm-10-b16-17-bgm14", "BGM-14",  989.85, 1123.48, 11.0),   # Wistful Lanterns (Disputed counts & resilience)
-        bgm_cue("bgm-11-b18-bgm22",    "BGM-22", 1123.48, 1160.07, 11.0),   # Solemn Cinema Strings (1973 ending)
-        bgm_cue("bgm-12-b19-bgm32",    "BGM-32", 1160.07, 1206.83, 10.5),   # NEW Quiet Human Horizon (Nguyen Ba Tong memorial)
-        bgm_cue("bgm-13-b20-bgm26",    "BGM-26", 1206.83, 1242.80, 10.5),   # Airborne Wonder Horizon (Legacy)
-        bgm_cue("bgm-14-s21-22-bgm11", "BGM-11", 1242.80, 1268.94, 10.5),   # Reflective End (Sources + End Screen)
+        bgm_cue("bgm-01-b01-bgm23",    "BGM-23",    0.00,   67.80, 5.0),   # Hook: Curious Historical Adventure (+6 dB Owner 2026-12-21)
+        bgm_cue("bgm-02-b02-bgm33",    "BGM-33",   67.80,  136.07, 4.5),   # NEW B02 Opening Discovery Warm (+6 dB)
+        bgm_cue("bgm-03-b03-bgm34",    "BGM-34",  136.07,  198.71, 4.5),   # NEW B03 Ford Numbers & Rolling Thunder (+6 dB)
+        bgm_cue("bgm-04-b04-bgm27",    "BGM-27",  198.71,  273.34, 5.0),   # B04 Animated Map & JASON Dark Tension (+6 dB)
+        bgm_cue("bgm-02-b05-06-bgm24", "BGM-24",  273.34,  417.85, 5.5),   # Light Wit Archival Detective (Pentagon & sensors; +6 dB)
+        bgm_cue("bgm-03-b07-bgm29",    "BGM-29",  417.85,  479.71, 4.5),   # NEW Cold War Mainframe Pulse (Nakhon Phanom / IBM 360; +6 dB)
+        bgm_cue("bgm-04-b08-bgm25",    "BGM-25",  479.71,  543.84, 5.0),   # Calm Industrial Tension (Fence pivot; +6 dB)
+        bgm_cue("bgm-05-b09-bgm19",    "BGM-19",  553.34,  623.47, 5.0),   # [NO-HUMOR ZONE] Khe Sanh solemn rural tension (+6 dB)
+        bgm_cue("bgm-06-b10-bgm30",    "BGM-30",  623.47,  683.31, 4.5),   # NEW Jungle Ingenuity Marimba (Ho Chi Minh Trail & bikes; +6 dB)
+        bgm_cue("bgm-07-b11-bgm28",    "BGM-28",  683.31,  729.89, 5.0),   # [NO-HUMOR ZONE] Human cost (Truong Son night; +6 dB)
+        bgm_cue("bgm-08-b12-13-bgm09", "BGM-09",  729.89,  848.64, 5.0),   # Tense Build (Engineering + ADSID teardown; +6 dB)
+        bgm_cue("bgm-09-b14-15-bgm31", "BGM-31",  848.64,  989.85, 5.0),   # NEW Archive Ledger Waltz (Transistor radio trick & wry inquiry; +6 dB)
+        bgm_cue("bgm-10-b16-17-bgm14", "BGM-14",  989.85, 1123.48, 5.0),   # Wistful Lanterns (Disputed counts & resilience; +6 dB)
+        bgm_cue("bgm-11-b18-bgm22",    "BGM-22", 1123.48, 1160.07, 5.0),   # Solemn Cinema Strings (1973 ending; +6 dB)
+        bgm_cue("bgm-12-b19-bgm32",    "BGM-32", 1160.07, 1206.83, 4.5),   # NEW Quiet Human Horizon (Nguyen Ba Tong memorial; +6 dB)
+        bgm_cue("bgm-13-b20-bgm26",    "BGM-26", 1206.83, 1242.80, 4.5),   # Airborne Wonder Horizon (Legacy; +6 dB)
+        bgm_cue("bgm-14-s21-22-bgm11", "BGM-11", 1242.80, 1268.94, 4.5),   # Reflective End (Sources + End Screen; +6 dB)
     ]
     for t in tl["tracks"]:
         if t["kind"] == "bgm":

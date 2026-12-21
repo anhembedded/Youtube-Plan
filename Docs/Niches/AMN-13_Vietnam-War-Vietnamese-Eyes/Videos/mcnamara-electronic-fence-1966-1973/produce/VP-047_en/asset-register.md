@@ -120,3 +120,5 @@
 | BGM-30 | `repo:Docs/Resources/Audio/BGM/BGM-30` | Shared repo BGM library (Jungle Ingenuity Marimba, ElevenLabs Music v2.5, cleared) | In-house | 2026-12-21 |
 | BGM-31 | `repo:Docs/Resources/Audio/BGM/BGM-31` | Shared repo BGM library (Archive Ledger Waltz, ElevenLabs Music v2.5, cleared) | In-house | 2026-12-21 |
 | BGM-32 | `repo:Docs/Resources/Audio/BGM/BGM-32` | Shared repo BGM library (Quiet Human Horizon, ElevenLabs Music v2.5, cleared) | In-house | 2026-12-21 |
+| BGM-33 | `repo:Docs/Resources/Audio/BGM/BGM-33_opening-discovery-warm.mp3` | ElevenLabs music_v2_5 (opening discovery warm) | In-house / Cleared | 2026-12-21 |
+| BGM-34 | `repo:Docs/Resources/Audio/BGM/BGM-34_ford-numbers-and-bombers.mp3` | ElevenLabs music_v2_5 (1960s industrial pulse) | In-house / Cleared | 2026-12-21 |
