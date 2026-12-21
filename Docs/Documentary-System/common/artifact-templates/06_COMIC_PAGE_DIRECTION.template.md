@@ -26,6 +26,7 @@ Lặp khối dưới cho mỗi trang. Mỗi trang có một master hoàn chỉnh
 - **Bố cục và thứ tự đọc:** [Điểm nhìn đầu tiên, panel chính/phụ, vai trò của mép xiên hoặc ô chồng, khoảng hở, thứ tự mắt đọc và cue tương ứng, vùng chừa chữ hậu kỳ]
 - **Các trạng thái lộ ô:** [Ô/lớp đang thấy lúc vào trang, ô được thêm hoặc mất theo từng cue, lúc cần thấy trang hoàn chỉnh hoặc phóng riêng một ô. Ghi hộp hay đa giác bố cục dự kiến nếu cần.]
 - **Nối trang:** [Trạng thái hình và âm từ trang trước, điểm cắt sang trang tiếp, cue nhạc/ambience tiếp tục, đổi hoặc lặng nếu có]
+- **Cue âm thanh:** [Mã cùng điểm neo trong `06b_AUDIO_DESIGN.md` · âm dẫn, trùng hay theo sau lúc lộ ô · âm nào giữ qua trang]
 
 #### Panel [PG01-A]
 

@@ -95,6 +95,19 @@
 
 ---
 
+### 2c. Cue âm thanh theo trang comic
+
+Dùng khi phân cảnh kể bằng trang comic. Ghi một cue liền cho âm chạy xuyên nhiều trang. Dùng cùng mã trong storyboard và timeline dựng.
+
+#### [AUD-PG01-01 · Mục đích nghe]
+
+- **Điểm neo:** [Trang/panel hoặc shot · mã câu/take, cụm lời, hành động hoặc trạng thái lộ ô]
+- **Lớp âm và vai trò:** [Giọng, nhạc, môi trường, SFX hoặc khoảng lặng · âm này dẫn mắt, đổi điểm nghe hay giữ không gian như thế nào]
+- **Cách vào, giữ và ra:** [Trước / đồng thời / sau hình · mốc hoặc offset đã đo hay tạm · thời gian giữ/fade · ô hoặc trang kế tiếp có nối không]
+- **Âm được giữ hoặc rút:** [Các lớp giữ, lùi, ngắt hoặc tiếp tục trong nhịp lặng. Ghi mức tương đối hoặc đánh dấu chờ phối.]
+- **Nguồn và trạng thái:** [Mã/tệp đã tra hoặc mô tả âm cần có · quyền và loại âm · đủ dùng, chờ thử hoặc chờ duyệt]
+- **Kiểm nghe:** [Đoạn và take kiểm, chi tiết cần nghe hoặc thấy đúng cue, phương án bỏ cue/đổi vị trí nếu có · kết quả hoặc chờ bản ráp]
+
 ## 3. Chuẩn Kỹ thuật Trộn Âm Xuất bản (Mastering Specifications — `RULE-06-AUDIO-STANDARD`)
 
 <!-- REQUIRED: MASTERING_SPECS_TABLE -->

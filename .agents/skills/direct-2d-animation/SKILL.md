@@ -52,6 +52,7 @@ flowchart TD
 
 - Use the [comic page template](../../../Docs/Documentary-System/common/artifact-templates/06_COMIC_PAGE_DIRECTION.template.md) for `06_COMIC_PAGE_DIRECTION.md` alongside the active storyboard and link the two by shot/page ID, or use its sections in the niche's single storyboard. Keep existing shot parsers and format-specific quality checks intact.
 - Check every page's beat, one master prompt or approved master, each panel crop, and the cue for each animated panel or dialogue overlay. Trace every extracted panel to the same master version. Inspect layout and reveal states at the target framing for legibility, eye path and continuity. Record the reference and timing status and report open dependencies.
+- Coordinate the page reveal, dialogue display and holds with [direct-comic-audio](../direct-comic-audio/SKILL.md) before locking cues. Record the corresponding audio cue ID in the page storyboard.
 - Record the director review in the storyboard. Recheck production-dependent findings in the animatic when it exists. Label storyboard judgments and observations from footage separately.
 - Hand prompt jobs to the approved image workflow and the page/motion package to [use-vidkit](../use-vidkit/SKILL.md) for the animatic. Keep preview, independent review and owner gates with their existing owners. Apply the scope already approved for generation or builds.
 
