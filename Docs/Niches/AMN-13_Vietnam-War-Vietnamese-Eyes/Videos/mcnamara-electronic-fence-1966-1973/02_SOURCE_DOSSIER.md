@@ -99,3 +99,21 @@
 - Biểu đồ đối chiếu `6k → 10k → 20k` vs. chiết khấu `30% / 75%`.
 - Bản đồ **FX-08** dọc DMZ / Nam Lào (*lưu ý quy tắc `D-147` nếu Hoàng Sa/Trường Sa vào khung*).
 - Sơ đồ bối cảnh `U Bò` (`B14`) — ở mức khái quát lịch sử, tuân thủ **`[BAN-06]`**.
+
+---
+
+## 4. Xác minh Bổ sung các Mốc Cốt lõi (`DEF-01` — Kiểm tra ngày `2026-12-21`)
+
+- **`F-01` · `NSAM 358` (13/01/1967):** Cấp mức ưu tiên quốc gia cao nhất cho *Project Practice Nine* (tên mã ban đầu của hàng rào chống xâm nhập phía Nam DMZ tại Quảng Trị, sau phát triển thành *Illinois City / Muscle Shoals / Dye Marker*), dưới sự chỉ huy của *Defense Communications Planning Group* (Tướng Alfred Starbird).
+  - Nguồn đối chiếu: *Foreign Relations of the United States (FRUS), Vol. V, Vietnam 1967* (`history.state.gov`) · *Federation of American Scientists* (`fas.org`).
+  - Giới hạn: Không khẳng định tổng chi phí kế toán cuối cùng toàn chương trình; kịch bản giữ cách nói ước lượng *"about a billion dollars"*.
+- **`F-02` · Kiến trúc 3 tầng `Igloo White` (`Nakhon Phanom` / `IBM 360`):** Gồm cảm biến địa chấn/âm thanh thả từ máy bay (`ADSID` / `ACOUSID`), máy bay chuyển tiếp (`EC-121R Batcat` / `QU-22B`), và *Infiltration Surveillance Center (ISC)* của *Task Force Alpha* tại căn cứ *Nakhon Phanom* (Thái Lan), vận hành máy tính mainframe **`IBM 360`** (ban đầu `360/40`, nâng cấp lên `360/65`).
+  - Nguồn đối chiếu: *Air & Space Forces Magazine* (tháng 11/2004, `airandspaceforces.com`) · *U.S. Air Force* (`af.mil`).
+- **`F-03` · Tranh cãi số lượng xe tải bị phá hủy (`CIA/DIA 75%` & `Senate 30%`):** Có sự chênh lệch lớn giữa báo cáo *7th Air Force* trong chiến dịch *Commando Hunt* (con số bị giới phê bình nhận xét có lúc vượt quá tổng số xe tải ước tính ở miền Bắc) và mức chiết khấu của giới tình báo/Quốc hội (*CIA/DIA* chiết khấu **`75%`**, báo cáo tiểu ban Thượng viện ghi nhận mức chiết khấu **`30%`**).
+  - Nguồn đối chiếu: *Air & Space Forces Magazine* (`airandspaceforces.com`).
+  - Giới hạn: Không gán một con số "đúng tuyệt đối"; kịch bản đã quy gán rõ theo từng cơ quan.
+- **`F-04` · Thiếu tướng, Anh hùng LLVTND `Nguyễn Bá Tòng` & sự kiện *"cây nhiệt đới"* tại `U Bò` (1970):** Sinh 1946 tại Hà Nam, nhập ngũ 1965, thuộc Đại đội 6, Tiểu đoàn 2, Trung đoàn 98 công binh (Bộ Tư lệnh Trường Sơn); năm 1970 cùng đồng đội phát hiện và vô hiệu hóa thiết bị trinh sát *"cây nhiệt đới"* tại trọng điểm `U Bò`; phong Anh hùng LLVTND năm 1973; nguyên Phó Tư lệnh Binh đoàn 12; từ trần tháng 12/2019.
+  - Nguồn đối chiếu: *Báo Quân đội Nhân dân* (`qdnd.vn`) · *Báo Cựu Chiến Binh Việt Nam* (`cuuchienbinh.vn`).
+  - Ảnh chân dung `VA-27` (`long/en/assets/images/VA-27_nguyen-ba-tong-cuuchienbinh.jpg`, `340×210`, từ `https://cuuchienbinh.vn/anh-hung-nguyen-ba-tong-va-cay-nhiet-doi-d31380.html`): **Owner đã xác nhận xin phép sử dụng (`Tier C` cleared in chat, `2026-12-21`: *"tải đi tui xin phép r"*)**; dựng thành khung bảo tàng `plates/bg_VA-27_nguyen-ba-tong.jpg` (`1920×1080`) cho `B19_01`.
+  - Giới hạn: Mọi chi tiết kể lại vụ đánh lừa bằng đài bán dẫn trong kịch bản vẫn giữ khung quy gán *"remembered by Vietnamese engineer Nguyễn Bá Tòng / Vietnamese veteran account"*, không bịa thoại nội tâm.
+- **`F-05` · Tư liệu phim lưu trữ `CC0` bổ sung (`2026-12-21`):** Đã xác minh giấy phép `CC0 / Public Domain` từ *NARA / DoD FedFlix* trên Archive.org cho 4 phim mới đưa vào bản dựng v3: *Bugging the Battlefield* (`ARC 4524913`), *Press Conference: Secretary McNamara & Mr. Vance* (`ARC 32268`), *Thailand's Role in the Vietnam War* (`ARC 653174`), và *Operations Along the DMZ, Phu Bai* (`ARC 34325`). *(Đã loại bỏ `ARC 657070` vì ghi chú có nội dung CBS.)*

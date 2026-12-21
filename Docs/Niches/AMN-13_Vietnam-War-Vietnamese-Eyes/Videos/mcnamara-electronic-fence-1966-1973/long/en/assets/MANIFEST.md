@@ -189,3 +189,22 @@
 - **Giấy phép:** `🟢 CLEARED` (`Public domain` · DoD) · **Kết luận:** `READY`
 
 *(Ghi chú thiếu còn cần bổ sung khi hết rate-limit: chân dung chính thức `Robert McNamara` (`VA-23`), `William Westmoreland` (`VA-25`), và ảnh/clip phía Việt Nam đã gắn cờ `🔴 PERMISSION REQUIRED` ở `02_SOURCE_DOSSIER.md`.)*
+
+---
+
+## 3. Cập nhật Bản dựng v3 (`2026-12-21` — Kiểm khung Contact Sheet & Bổ sung `CC0` NARA/DoD)
+
+### Đoạn phim bị loại bỏ / cấm dùng sau kiểm contact sheet
+- **`VF-02`** (*Why Vietnam?*): `DO NOT USE` — phần `0–50 s` chứa cảnh Thế chiến II (Chamberlain, Mussolini, tàn tích châu Âu).
+- **`VF-06` & `VF-07`**: `DO NOT USE` — bom hạt nhân, radar Bắc Cực BMEWS & bản đồ Chiến tranh Lạnh châu Âu.
+- **`VF-09`**: `DO NOT USE` — đổ bộ bãi biển & khung đen không liên quan mở đầu về đài bán dẫn.
+- **`VF-10` (`5–15 s`)**: **`DO NOT USE` (nghiêm trọng)** — cảnh lính kéo/lục soát thi thể người chết từ hầm. Đã gỡ khỏi `B12_03`.
+- **`VF-12` (`0–60 s`, `65–80 s`)**: `DO NOT USE` — chứa title card `"MARINES"`, cảnh bãi biển/hồ bơi và khung tĩnh LBJ.
+- **`VF-13`**: `DO NOT USE` — cảnh trạm xá/trẻ em/lễ hội làng, không khớp `B18–B19`.
+- **`VF-03` (`35–40 s`)**: tránh khoảng title card xanh `"BEN CAT - LONG THANH"`.
+
+### `7` đoạn phim `CC0` NARA/DoD mới tải & sử dụng trong `VP-047_en` v3
+- **`VF-15a..d` (`VF-20..23` trong `asset-register.md`)** — `clips/VF-15a..d_bugging-battlefield-p1..4_4524913.mp4` (`3.32–4.47 MiB` mỗi phần, `320×240`, `180 s`): *Bugging the Battlefield (1969)* (`gov.archives.arc.4524913` / DoD `330-DVIC-65037`, **`CC0`**). Gồm thả cảm biến ADSID từ trực thăng, nạp ống cảm biến F-4, màn hình CRT phòng điều khiển, cận cảnh cảm biến giữa lá rừng, bản đồ DMZ/Trường Sơn, xe tải ngụy trang và đoàn xe đạp thồ Trường Sơn.
+- **`VF-16`** — `clips/VF-16_mcnamara-press-1967_32268.mp4` (`1.62 MiB`, `320×240`, `120 s`): *Press Conference: Secretary McNamara & Mr. Vance (1967)* (`gov.archives.arc.32268`, **`CC0`**). Cảnh màu rõ nét Bộ trưởng Quốc phòng Robert McNamara.
+- **`VF-17`** — `clips/VF-17_thailand-vietnam-1967_653174.mp4` (`6.58 MiB`, `640×480`, `120 s`): *Thailand's Role in the Vietnam War (1967)* (`gov.archives.arc.653174`, **`CC0`**). Bối cảnh không ảnh Thái Lan (`B07`, tránh `0–7 s`).
+- **`VF-19`** — `clips/VF-19_dmz-phu-bai-1971_34325.mp4` (`2.48 MiB`, `320×240`, `120 s`): *Operations Along the Demilitarized Zone, Phu Bai (1971)* (`gov.archives.arc.34325`, **`CC0`**). Tuần tra và đồi sương khói vùng DMZ (`B04`, `B08`, `B18`, `B19`).
