@@ -17,11 +17,11 @@
 
 | Vai | Chất giọng cần chọn | Số câu |
 | :--- | :--- | :--- |
-| NGƯỜI DẪN | nam trầm, kể nhanh tự nhiên, deadpan, lên xuống rõ. Ứng viên: Trọng Nhân (`suTVCcP9E3x5q1uX2iMu`) | 8 |
-| HUYỀN | nữ trẻ, trong, hỏi thật | 1 |
-| MẸ HUYỀN | nữ trung niên, đanh, lễ giáo; khác hẳn giọng Huyền | 1 |
+| NGƯỜI DẪN | **Dam - Narrator** (owner chọn 2026-12-22) | 8 |
+| HUYỀN | **Trinh - Warm, Friendly, Southern Female** (owner chọn) | 1 |
+| MẸ HUYỀN | **Huong - Calm, Soft, Friendly** (owner chọn) | 1 |
 
-Voice ID chưa chốt: chọn xong ghi vào bảng trên.
+Voice ID của ba giọng: ghi vào đây khi tra được trên ElevenLabs.
 
 - `Ai` ở `T03` là đại từ: giữ viết thường “Ai”, **không viết hoa cả từ** vì máy sẽ đọc thành “AI”.
 - `Huyền`, `Quý`: đúng thanh điệu. `khắc rõ` ở `T09`: không đọc lẫn “khác rõ”.
