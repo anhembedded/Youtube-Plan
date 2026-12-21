@@ -6,6 +6,22 @@
 | Trạng thái | **Gate 2 đã duyệt (`D-223`) · De-risk hẹp** (tạm dừng AMN-8 để nhường chỗ); mở song song thử nghiệm `aladdin` (Shorts `EPIC-049`) và `ali-baba` (`long/vi`) |
 | Nối với | [PRO-022](../../../Tasks/proposal/PRO-022.md), [EPIC-048](../../../Tasks/epics/EPIC-048_discover-world-tales-vietnamese/README.md), [EPIC-049](../../../Tasks/epics/EPIC-049_derisk-world-tales-vietnamese/README.md), [Hồ sơ Kênh (`Channel/`)](Channel/README.md), [Luật Tầng 0 (`rules/`)](rules/00_PROJECT_CONSTITUTION.md), [Production-Standard](Workflow/Production-Standard.md) |
 
+## Đọc theo thứ tự này (cửa vào duy nhất)
+
+Khi hai tài liệu lệch nhau, bản mới hơn thắng ([D-244](../../Decisions/D-244_amn16-consolidation-newest-rule-wins.md)). **Sửa vào đúng tệp dưới đây, không tạo tệp luật mới.**
+
+| Thứ tự | Đọc | Trả lời câu hỏi |
+| :---: | :--- | :--- |
+| 1 | [HANDOVER.md](HANDOVER.md) | Đang làm tới đâu |
+| 2 | [rules/00](rules/00_PROJECT_CONSTITUTION.md) | Ranh giới đỏ |
+| 3 | [rules/01](rules/01_EDITORIAL_RULES.md) | Biên tập, **cổng 0–6**, Git, bản địa hóa 3 ngôn ngữ |
+| 4 | [rules/02](rules/02_EVIDENCE_RULES.md), [rules/03](rules/03_STYLE_GUIDE.md) | Chứng cứ; giọng, hình, comic-panel |
+| 5 | [Channel/](Channel/README.md) | Chuẩn kênh `CH-n`, `AX-n` |
+| 6 | [Production-Standard](Workflow/Production-Standard.md) | Cách làm và bảng QC |
+| Chỉ khi được lệnh | [Workflow/donghua/](Workflow/donghua/README.md) | Nhánh donghua 3D |
+
+Thư mục khác: `Research/` (khảo sát, dữ liệu meme; chưa chính thức), `topic-pool/` (đề tài chưa dựng), `Videos/<slug>/` (mỗi video; bản cũ nằm trong `archive/`).
+
 ## At a glance
 | | |
 | :--- | :--- |

@@ -1,8 +1,7 @@
 # QUY TRÌNH + RULE DONGHUA HOÀN CHỈNH — AMN-16 (TÀI LIỆU DUY NHẤT)
 
 > **Kênh/ngách:** Thế Giới Truyện Cổ Tích — AMN-16, truyện cổ thế giới kể lại (tiếng Việt, bản tiếng Anh song song).
-> **Địa vị tài liệu:** Đây là **tài liệu quy trình duy nhất** cho sản xuất donghua 3D của AMN-16. Mọi tập làm theo tài liệu này từ đầu đến cuối; QC đối chiếu từng dòng, dòng nào không đạt = chưa giao.
-> **Nguồn tổng hợp (đã đọc thật khi soạn, 2026-12-17):** `Bo-kit-nhat-quan-donghua.md`, `Rule-nhat-quan-donghua-3D.md`, `Diagram-lien-ket-nhan-vat-donghua.md`, `Bang-Rule-AMN16-van-tat.md`. Khi tài liệu này đã được chủ kênh duyệt/merge, nó là chuẩn áp dụng; các file nguồn giữ vai trò mẫu điền/chi tiết tham khảo, không sửa lệch nhau — sửa Rule thì sửa tại đây trước, rồi đồng bộ các file chi tiết.
+> **Địa vị tài liệu:** quy trình duy nhất cho **nhánh donghua 3D**. Nhánh này **chỉ chạy khi chủ kênh ra lệnh riêng** (mặc định của AMN-16 là ảnh tĩnh comic-panel). Cổng `DG0–DG7` là các bước chi tiết bên trong Cổng 0–6 ở [rules/01 §4](../../rules/01_EDITORIAL_RULES.md): DG0 thuộc Cổng 1; DG1 thuộc Cổng 2; DG2–DG6 thuộc Cổng 3–4; DG4 và QC hai vòng thuộc Cổng 5; DG7 thuộc Cổng 6. Hai bên lệch nhau thì rules/01 §4 thắng.
 > **Chuẩn đã duyệt làm mốc:** bản ghép 5 cảnh Ali Baba (cửa hang mở → vào hang → xúc vàng → dắt lừa ra, cửa khép → đường núi về làng), nhân vật nhất quán, cắt khựng đầu 0,8–2s, hòa cảnh 0,35s.
 > **Nguyên tắc gốc:** kể chuyện có chiều sâu là chủ đề; kiến thức chỉ đóng khung. Kỹ thuật phục vụ truyện, không thay truyện.
 
@@ -117,6 +116,33 @@ Mã, thương tích/dấu vết, **vị trí chính xác (bên trái/phải)**, 
 
 - Diễn tiến một chiều theo thời gian truyện: máu → băng bó/thay băng → tháo băng, vết đỏ nhạt → sẹo mờ **hoặc** mất hẳn (thương nhẹ + đủ thời gian) — chọn một, ghi sổ, giữ nhất quán; sẹo cố định ghi vào thẻ nhân vật xuyên loạt.
 - Vết thương **không nhảy bên**, không tự lành trong cùng ngày truyện, không biến mất khi chưa chữa; **áo rách phải trùng vị trí vết thương**; băng bó/thuốc là đạo cụ có trạng thái như vật phẩm. Bẩn mặt, ướt tóc, mệt, đói, già đi theo thời gian truyện ghi cùng cơ chế.
+
+### 3.3a. Mẫu bảng ba sổ
+
+**A. Sổ vật phẩm (Prop Ledger)** — mỗi vật phẩm kể chuyện một mã cố định:
+
+| Mã | Vật phẩm + ảnh tham chiếu | Chủ sở hữu | Trạng thái theo cảnh | Vị trí cất/giữ | Điều kiện xuất hiện lại |
+|---|---|---|---|---|---|
+| VP-01 | Ví dụ: đèn thần cũ, đồng thau xỉn, vòi dài | Aladdin | Cầm tay c.14–20 → cất trong nhà c.21–25 → bị pháp sư lấy c.26 | Hộc tủ nhà mẹ | Chỉ xuất hiện khi nhân vật tới lấy/mở tủ, đúng hình dáng VP-01 |
+
+Trạng thái hợp lệ duy nhất: `đang cầm / đeo trên người / cất tại [nơi] / cho người khác giữ / bị mất / bị phá hủy / chưa xuất hiện trong truyện`. Vật đã `bị mất/bị phá hủy` **cấm xuất hiện lại** trừ khi kịch bản có cảnh tìm thấy/sửa chữa rõ ràng. Vật cất lâu rồi lấy ra dùng ở cuối truyện phải **đúng nguyên hình dáng, màu, vết xước** như ảnh tham chiếu lần đầu — không tự mới, không đổi kiểu.
+
+**B. Sổ trang phục (Wardrobe Ledger)** — mỗi bộ đồ một mã phiên bản:
+
+| Mã | Bộ trang phục | Mặc từ cảnh → đến cảnh | Lý do đổi | Tình trạng (sạch/bẩn/ướt/rách/vá) |
+|---|---|---|---|---|
+| TP-01 | Áo be + gi-lê nâu + dây thừng chéo ngực | c.1 → c.20 | Bộ mặc định | Sạch → bẩn bụi hang c.6–10 |
+| TP-02 | Áo lụa xanh + khăn vàng | c.21 → cuối | Mua mới sau khi giàu (cảnh mua/thay đồ phải có trong truyện) | Sạch; rách vai trái c.27, vá chỉ nâu từ c.29 |
+
+Nhân vật mua/thay bộ khác: chỉ đổi từ cảnh thay đồ trở đi; cảnh trước giữ bộ cũ, cảnh sau không tự quay lại bộ cũ trừ khi có lý do (về nhà, cải trang). Áo rách/bẩn/ướt là **trạng thái có mốc**: ghi vị trí rách (vai trái, gấu phải…), mức bẩn; sau khi giặt/vá/thay phải có cảnh hoặc khoảng thời gian hợp lý, và vết vá (đường chỉ khác màu) **vẫn hiển thị** ở các cảnh sau, không tự biến mất.
+
+**C. Sổ trạng thái cơ thể/thương tích (Body & Injury Ledger):**
+
+| Mã | Thương tích/dấu vết | Vị trí chính xác | Gây ra ở cảnh | Diễn tiến bắt buộc | Kết thúc |
+|---|---|---|---|---|---|
+| TT-01 | Vết chém nông | Cẳng tay trái, mặt ngoài | c.18 | c.18 máu + áo rách đúng vị trí đó → c.19 băng vải trắng → c.24 tháo băng, vết đỏ nhạt → c.30 sẹo mờ | Sẹo mờ giữ xuyên loạt nếu truyện ghi là sẹo |
+
+Quy tắc: vết thương **không nhảy bên** (trái↔phải), không tự lành trong cùng ngày truyện, không biến mất khi chưa chữa; áo rách phải **trùng vị trí** vết thương; băng bó/thuốc/thay băng là đạo cụ có trạng thái như vật phẩm. Chữa lành xong: hoặc mất hẳn (thương nhẹ + đủ thời gian) hoặc thành sẹo cố định ghi vào thẻ nhân vật — chọn một, ghi sổ, giữ nhất quán các tập sau. Bẩn mặt, ướt tóc, mệt, đói, già đi theo thời gian truyện cũng ghi theo cùng cơ chế.
 
 ### 3.4. Mốc thời gian truyện và hồi tưởng
 
@@ -299,7 +325,7 @@ Ghi kết quả từng cảnh: **đạt / lệch ở đâu / sửa thế nào / 
 
 ### 10.3. Shorts sau khi bản dài duyệt
 
-- Shorts phễu **bắt buộc kèm video dài nhưng chỉ làm sau khi bản dài được duyệt** (bản dài sửa nhiều vòng, Shorts làm sớm sẽ lệch bản cuối). Lấy hook/điểm sáng từ bản đã duyệt: **1–3 clip dọc 1080×1920, 30–45s**, CTA về video dài + đăng ký, mô tả/bình luận ghim + liên kết "related video" tới video dài (video dài đăng trước mới gắn được).
+- Shorts phễu **bắt buộc kèm video dài nhưng chỉ làm sau khi bản dài được duyệt** (bản dài sửa nhiều vòng, Shorts làm sớm sẽ lệch bản cuối). Lấy hook/điểm sáng từ bản đã duyệt: **1–3 clip dọc 1080×1920, Story Narrative Trailer 60–90s**, CTA về video dài + đăng ký, mô tả/bình luận ghim + liên kết "related video" tới video dài (video dài đăng trước mới gắn được).
 
 ### 10.4. Thumbnail riêng ngang/dọc
 
@@ -334,12 +360,9 @@ Gửi Drive = gửi **toàn bộ source gốc** cùng video final, không chỉ 
 
 ---
 
-## 12. Git: branch + PR, không push main/fork
+## 12. Git
 
-- **Tuyệt đối không push thẳng vào `main`** — cả repo gốc `anhembedded/Youtube-Plan` lẫn fork `VoTaTuan/Youtube-Plan`; **không push lên fork nữa**, chỉ làm việc trên repo gốc.
-- Mọi thay đổi tài liệu/Rule: `git pull`/lấy `main` mới nhất trước khi sửa, tạo **branch riêng** từ `main` hiện tại, sửa đúng chỗ trên branch đó (không ghi đè file cũ từ bản stale), mở **pull request** vào `main`, **chờ chủ kênh tự merge**; không tự merge, không Discard/force-push.
-- Tránh chồng chéo PR đang chờ: PR mới chỉ chứa phần việc của nó (file mới hoặc phần thêm mới trên nền `main` hiện tại), không sửa lại các file đang có PR chờ merge nếu không cần; nếu buộc phải sửa, ghi rõ quan hệ với PR đang chờ trong mô tả PR.
-- Báo cáo sau khi mở PR: tên branch, link PR, commit; đọc lại remote xác minh branch/PR tồn tại và `main` không đổi trước khi chủ kênh merge.
+Theo [rules/01 §4](../../rules/01_EDITORIAL_RULES.md), mục Git workflow (bản 2026-12-21).
 
 ---
 
@@ -377,4 +400,4 @@ Tài sản dùng lại xuyên loạt: thẻ nhân vật, bảng tham chiếu, ba
 - [ ] Test thấp chủ kênh duyệt trước final; final Full HD 1920×1080 30fps, vidkit/ffmpeg ghi thật, quét giải mã sạch
 - [ ] Shorts làm sau bản dài duyệt; thumbnail ngang 1280×720 + dọc 1080×1920 thiết kế riêng
 - [ ] Zip VI+EN đúng cấu trúc; Drive đủ `09-Source-goc` 7 mục + mục lục SHA-256 đối chiếu sau upload
-- [ ] Thay đổi Rule/tài liệu đi branch + PR trên repo gốc, không push `main`/fork, chờ chủ kênh merge
+- [ ] Thay đổi Rule/tài liệu đi đúng Git workflow ở rules/01 §4

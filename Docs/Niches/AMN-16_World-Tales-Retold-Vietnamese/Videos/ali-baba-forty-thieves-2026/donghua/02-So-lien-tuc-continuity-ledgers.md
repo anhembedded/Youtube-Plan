@@ -21,7 +21,7 @@ không chờ chủ kênh liệt kê đủ.
 ## Sơ đồ liên kết
 
 Mỗi tập có sơ đồ liên kết chi tiết (nhân vật–đạo cụ–bối cảnh–sự kiện) đi kèm
-sổ; mẫu và bản đã làm: `../Workflow/Diagram-lien-ket-nhan-vat-donghua.md`.
+sổ; mẫu và bản đã làm: `../Workflow/Diagram-mau.md`.
 
 ## Cách dùng khi ghép/QC
 

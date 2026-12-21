@@ -63,7 +63,7 @@ Thay vì vẽ tất cả bằng các khung rời rạc không liên kết, mỗi
 
 - **Chủ trương khuyến khích (`Owner 2026-12-16`):** Vì toàn bộ nguyên liệu hình ảnh của `AMN-16` đều là **tranh tĩnh**, Owner **chủ động khuyến khích dùng hệ thống FX của ngách truyện `AMN-15`** ([`KEYS.md`](../../../../tools/vidkit/docs/fx/KEYS.md) § `comic-*`, `effect`, `particles`, `warp`, `adjust`) để thổi chuyển động, nhịp hài và sức nặng điện ảnh cho từng khung tranh.
 - **Điều tiết đúng tông người lớn (`D-222`, `D-226`):** Chọn bảng màu hiệu ứng trầm hợp sơn dầu (vàng đồng, xám khói, đỏ sẫm, than chì thay vì màu neon sặc sỡ trẻ em); dùng `comic-fx` (`radial_focus_lines`, `gloom_lines`, `directional_lines`, `impact_frame`, `impact_burst`, `color_shift`) ở mức độ vừa phải (`opacity ~0.18–0.35`, tắt hoặc giảm trong `[NO-HUMOR ZONE]` nếu mang sắc thái hài); `comic-manpu` (như `sweat`) và `comic-sfx` dùng đúng chỗ đắt giá và tránh trùng đè lên phụ đề.
-- Mọi khung AI đều giữ nhãn `"Minh họa do AI vẽ"` (`FX-19`) và khai `Altered content = Yes` khi xuất bản.
+- Không overlay nhãn AI trên khung hình; khai ở mô tả, màn cuối và `Altered content = Yes` khi xuất bản.
 
 ---
 

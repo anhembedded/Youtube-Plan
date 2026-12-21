@@ -15,7 +15,7 @@
 
 ## Việc cho Muse AI
 
-### H-1 (Mở): dựng bản v16 của video Ali Baba
+### H-1 (Bị chặn: dựa trên kịch bản 80 cảnh đã được bản dài Rev 2.6 thay thế, 2026-12-21): dựng bản v16 của video Ali Baba
 Thư mục video: `Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/`. Cơ sở: kịch bản `Script-80-canh-doi-thoai.md` v9.1; lựa chọn kiểu video ở `Pilot-Brief.md` mục 1c (owner đã duyệt).
 
 Làm:
@@ -35,7 +35,7 @@ Trước khi push: `python .github/scripts/check_docs.py` và báo kết quả.
 ## Việc cho Claude Code
 | Số | Việc | Trạng thái |
 | :--- | :--- | :--- |
-| H-2 | Đọc báo cáo của Muse AI về v16, cập nhật `Pilot-Brief.md` (trạng thái PB-L6, PB-L9, PB-L10, PB-L11, PB-L12) và đưa lên cả hai repo | Mở, chờ H-1 |
+| H-2 | Đọc báo cáo của Muse AI về v16, cập nhật `Pilot-Brief.md` (trạng thái PB-L6, PB-L9, PB-L10, PB-L11, PB-L12) và đưa lên cả hai repo | Bị chặn (H-1) |
 | H-3 | Đọc điều khoản dùng giọng thư viện Muse và công cụ vẽ hình Muse AI khi owner gửi đường dẫn | Mở, chờ owner |
 | H-4 | Lập bảng nguồn riêng cho các dữ kiện của kịch bản Ali Baba (PB-L3) | Mở |
 

@@ -49,7 +49,7 @@
 5. Mỗi tập một chất riêng: meme tập trước chỉ gợi mức duyên, không thành
    khuôn lặp lại nguyên câu/ nguyên cách đặt cho tập sau.
 6. Kỹ thuật chèn: clip im lặng riêng, một lớp tiếng, giữ thoại gốc —
-   theo `../06-Rule-chong-de-tieng-lip-sync-cuong-do-giong.md`.
+   theo `../../Workflow/donghua/Rule-chong-de-tieng-lip-sync.md`.
 
 ## 5 câu đã dùng ở Ali Baba V7 (đối chiếu trong CSV)
 
@@ -61,4 +61,4 @@
 | 135 | Toang rồi ông giáo ạ | 2019 | 1977 Vlog parody văn học |
 | 181 | Ét ô ét | 2022 | Bà Toạn Vlogs TikTok (“SOS”) |
 
-Câu lồng nguyên văn và vị trí đặt: `../05-Meme-5-va-CHIEF-01-Vao-hang.md`.
+Câu lồng nguyên văn và vị trí đặt: `../../Videos/ali-baba-forty-thieves-2026/donghua/05-Meme-5-va-CHIEF-01-Vao-hang.md`.

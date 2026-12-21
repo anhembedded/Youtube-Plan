@@ -14,7 +14,7 @@ tiếng duy nhất**; thoại gốc sau điểm chèn đẩy lùi nguyên vẹn 
 | 4 | INS-04 | “Toang rồi ông giáo ạ... à nhầm, toang rồi Cassim ạ.” | Cassim hoảng trước vách đá cửa hang đã đóng, vó ngựa đến gần |
 | 5 | INS-05 | “Ét ô ét! Nhà này có biến.” | Morgiana ban đêm phát hiện dấu phấn/chum dầu bất thường; đặt **trước** đoạn dầu nóng, trong dầu sôi không chèn đùa |
 
-Nguồn/gốc từng câu trong dữ liệu meme: xem `Research-Meme/README.md`
+Nguồn/gốc từng câu trong dữ liệu meme: xem `../../../Research/meme/README.md`
 (STT 18, 127, 13, 135, 181).
 
 Hai câu meme chủ kênh duyệt riêng trước đó, giữ trong bản dựng:
@@ -31,7 +31,7 @@ tỉ gói mè?”.
   (file 01), khớp hình trước và sau đoạn.
 - Tiếng: một giọng thủ lĩnh duy nhất, hô lớn uy quyền (không thì thầm/lén lút),
   onset khớp miệng từng cụm; chi tiết đo miệng/onset/gain trong báo cáo
-  builder v12 (`Ali-Baba-V7/BAO-CAO-BUILDER-V12.md`).
+  builder v12 (`BAO-CAO-BUILDER-V12.md`).
 - Rà luôn các câu lệnh cướp khác cùng loại (hô đóng cửa, “Đồ vô dụng!”…):
   câu nào yếu hơn hành động thì thay bằng cùng giọng hô, giữ sub/timing gốc,
   không đè tiếng gốc (bảng chi tiết trong báo cáo v12).

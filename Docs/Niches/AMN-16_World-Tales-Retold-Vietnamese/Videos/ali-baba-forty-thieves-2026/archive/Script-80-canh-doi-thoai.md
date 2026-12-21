@@ -1,6 +1,6 @@
 # Kịch bản Ali Baba v9 — 80 cảnh, đối thoại dài
 
-> **Sửa 2026-12-16 (v9.1):** owner chọn kiểu kể K2 ([Style-Menu](../../Workflow/Style-Menu.md), [Pilot-Brief](Pilot-Brief.md) §1c): thoại trực tiếp của Galland và Diyab ở cảnh 3, 7 và 8 (5 dòng) đã chuyển thành lời dẫn, vì không có nguồn cho lời của người thật. Các dòng này cần tạo lại giọng và dựng lại; thoại nhân vật trong truyện giữ nguyên. Ngày ở cảnh 1 và các dữ kiện về Galland, Diyab vẫn chưa có nguồn đã đọc (PB-L3).
+> **Sửa 2026-12-16 (v9.1):** owner chọn kiểu kể K2 ([Style-Menu](../../../Workflow/Style-Menu.md), [Pilot-Brief](../Pilot-Brief.md) §1c): thoại trực tiếp của Galland và Diyab ở cảnh 3, 7 và 8 (5 dòng) đã chuyển thành lời dẫn, vì không có nguồn cho lời của người thật. Các dòng này cần tạo lại giọng và dựng lại; thoại nhân vật trong truyện giữ nguyên. Ngày ở cảnh 1 và các dữ kiện về Galland, Diyab vẫn chưa có nguồn đã đọc (PB-L3).
 
 ### Cảnh 1
 
