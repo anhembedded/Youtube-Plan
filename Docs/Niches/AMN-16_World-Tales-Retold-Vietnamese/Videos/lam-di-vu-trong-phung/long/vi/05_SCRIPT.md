@@ -13,8 +13,8 @@
 - Tách thoại thành câu ngắn, thêm đối đáp ở các cảnh nút.
 - Giữ số và tên cảnh để khớp bộ hình dọc đã có.
 
-## 2. Cần owner xác nhận
-- **Tuổi nhân vật:** kịch bản ghi Huyền tròn hai mươi từ cảnh 10, theo sheet neo (chặng 2: 20–22 tuổi). Mọi quan hệ yêu đương chỉ xảy ra từ đó; chặng 1 không có nội dung tính dục. Chưa đối chiếu với nguyên tác.
+## 2. Đã chốt và còn mở
+- **Tuổi nhân vật (owner chốt 2026-12-22):** Huyền tròn hai mươi từ cảnh 10, theo sheet neo (chặng 2: 20–22 tuổi). Mọi quan hệ yêu đương chỉ xảy ra từ đó; chặng 1 không có nội dung tính dục. Đây là lựa chọn của bản kể lại; chưa đối chiếu với nguyên tác.
 - **Meme & văn hóa:** chưa chạy lượt nghiên cứu meme (rules/02 §2), nên kịch bản không dùng trend mới. Chưa được coi là đã khóa.
 - **Nhãn loại câu:** `DẪN`, `THOẠI`, `SUY NGHĨ`, `ĐỌC VỞ`; cường độ 1–3 và khoảng nghỉ sau câu là đề xuất.
 
