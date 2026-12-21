@@ -32,7 +32,7 @@ Dùng đỏ cho ánh sáng, nhung hoặc neon. Cấm máu, pastel, tím neon và
 
 Chữ được thêm ở hậu kỳ. Tiêu đề trên ảnh và thumbnail dùng sans đậm, nén, viết hoa, trắng ngà hoặc vàng kim cho 1–2 từ khóa. Giới hạn 4–5 từ. Lockup hai dòng **NATHAN** / **KHÔNG NGÂY THƠ**, dòng hai lớn hơn. Caption dùng sans sạch, trắng, viền đen mỏng, nhấn từ khóa bằng đỏ hoặc vàng. Font cụ thể sẽ chốt khi làm template.
 
-Dùng [Gen Z Machiavelli Red](ART-STYLE-SPEC-genz-machiavelli-red.md) làm mỹ thuật nền. Chọn thanh ghi theo chức năng đoạn:
+Trong tập Think Deep, dùng **comic animation 2D** theo [D-246](../../../Decisions/D-246_amn17-comic-animation.md). [Gen Z Machiavelli Red](ART-STYLE-SPEC-genz-machiavelli-red.md) định hình màu, ánh sáng, chất liệu và biểu tượng của artwork. [CH-7](../Workflow/Social-Commentary.md#từ-lời-thoại-đến-comic-animation) quy định cách đưa artwork lên trang hoặc panel và dựng theo nhịp thoại. Chọn thanh ghi theo chức năng đoạn.
 
 | Thanh ghi | Chức năng |
 | :--- | :--- |

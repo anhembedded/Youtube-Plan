@@ -49,3 +49,4 @@
 | SRC-688 | Art Style Spec Gen Z Machiavelli Red, bản owner gửi trong yêu cầu cập nhật | Tài liệu owner · [CH-9](Channel/ART-STYLE-SPEC-genz-machiavelli-red.md) | 2026-12-19 |
 | SRC-689 | YouTube Help · kích thước banner và vùng an toàn | [Manage your channel branding](https://support.google.com/youtube/answer/10456525?hl=en) | 2026-12-21 |
 | SRC-690 | TikTok Help · bề mặt ảnh hồ sơ | [Thêm ảnh hồ sơ](https://support.tiktok.com/vi/getting-started/setting-up-your-profile/adding-a-profile-photo-or-video) | 2026-12-21 |
+| SRC-691 | Owner xác định comic là dựng theo kiểu comic animation và chỉ định AMN-15 Pilot 01 long làm tham chiếu | Chỉ thị owner · [storyboard Pilot 01](../AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md) · [D-246](../../Decisions/D-246_amn17-comic-animation.md) | 2026-12-21 |
