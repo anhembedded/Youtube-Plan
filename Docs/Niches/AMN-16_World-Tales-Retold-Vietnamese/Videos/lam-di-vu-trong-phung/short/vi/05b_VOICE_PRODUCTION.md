@@ -3,97 +3,137 @@
 - **Ngày lập:** 2026-12-22
 - **Trạng thái:** 🟡 Draft, chưa sinh âm thanh
 - **Kịch bản đối chiếu:** [05_SCRIPT.md](05_SCRIPT.md), đồng bộ 1:1 mọi `T-ID`
+- **Theo:** [diễn xuất giọng của kênh](../../../../Channel/Voice-Acting-and-Sound-Direction.md), [chuẩn giọng cảm xúc](../../../../Channel/Voice-Emotion-Standard.md), [rules/03](../../../../rules/03_STYLE_GUIDE.md)
 
 ## 1. Cách gen trên ElevenLabs
 
-1. Model `eleven_v4`, ngôn ngữ tiếng Việt, `stability` 0.42, `similarity_boost` 0.78. Không đặt style, speed; không chèn SSML.
-2. Mỗi khối chữ dưới đây là **một lần gen, một tệp**. Dán nguyên khối, kể cả thẻ trong ngoặc vuông; thẻ là chỉ dẫn diễn, máy không đọc thành lời.
-3. Lưu đúng tên ghi ở mỗi khối, vào thư mục `short/vi/voice/`.
-4. Gen thử trước `T01`, `T07`, `T09` (ba vai) để chọn giọng, rồi mới gen đủ 10 câu. Mỗi vai giữ một giọng.
-5. Nghe lại: câu nào đọc thẻ thành chữ, sai thanh điệu hoặc phẳng thì gen lại đúng câu đó.
+1. Model `eleven_v4`, ngôn ngữ tiếng Việt, `similarity_boost` 0.78, `stability` 0.42. Câu nào nghe phẳng thì gen lại riêng câu đó với `stability` 0.35.
+2. Không đặt `style`, `speed`; không chèn SSML. `eleven_v4` không nhận tốc độ và cao độ, nên cảm xúc đi bằng thẻ, chữ IN HOA và dấu câu.
+3. Mỗi khối chữ ở mục 4 là **một lần gen, một tệp**. Dán nguyên khối, giữ cả thẻ, chữ hoa, dấu “…” và “—”. Chữ hoa là từ cần nhấn, không phải hét.
+4. Lưu đúng tên ghi ở mỗi khối, vào `short/vi/voice/`.
+5. Gen thử `T03`, `T07`, `T09` trước để chọn giọng ba vai, rồi mới gen đủ 10 câu. Mỗi vai giữ một giọng.
 
 ## 2. Giọng và phát âm
 
 | Vai | Chất giọng cần chọn | Số câu |
 | :--- | :--- | :--- |
-| NGƯỜI DẪN | nam trầm, kể nhanh tự nhiên, deadpan. Ứng viên: Trọng Nhân (`suTVCcP9E3x5q1uX2iMu`) | 8 |
-| HUYỀN | nữ trẻ, trong | 1 |
-| MẸ HUYỀN | nữ trung niên, lễ giáo; không trùng giọng Huyền | 1 |
+| NGƯỜI DẪN | nam trầm, kể nhanh tự nhiên, deadpan, lên xuống rõ. Ứng viên: Trọng Nhân (`suTVCcP9E3x5q1uX2iMu`) | 8 |
+| HUYỀN | nữ trẻ, trong, hỏi thật | 1 |
+| MẸ HUYỀN | nữ trung niên, đanh, lễ giáo; khác hẳn giọng Huyền | 1 |
 
-Voice ID các vai chưa chốt: chọn xong ghi vào bảng trên. Phát âm: `Ai` ở `T03` là đại từ, không đọc như “AI”; `Huyền`, `Quý` đúng thanh điệu.
+Voice ID chưa chốt: chọn xong ghi vào bảng trên.
 
-## 3. Ngắt nghỉ
-Khoảng nghỉ đặt ở `timeline.json`, không nhúng vào tệp giọng. Người dẫn nói nhanh tự nhiên, không chèn lặng thừa (chốt v10).
+- `Ai` ở `T03` là đại từ: giữ viết thường “Ai”, **không viết hoa cả từ** vì máy sẽ đọc thành “AI”.
+- `Huyền`, `Quý`: đúng thanh điệu. `khắc rõ` ở `T09`: không đọc lẫn “khác rõ”.
+
+## 3. Chỉ đạo diễn xuất theo nhịp
+
+Khoảng nghỉ giữa các câu đặt ở `timeline.json`. Người dẫn nói nhanh tự nhiên, không chèn lặng thừa, không rung giọng (chốt v10).
+
+### `B01` — Mở: cánh cửa (`T01–T03`)
+- **Ý đồ:** giật người xem bằng cú rơi từ lớp học xuống nhà thổ, rồi treo câu hỏi.
+- **Cảm xúc:** nhận ra, rồi sững, rồi tò mò.
+- **Thái độ người kể:** bạn kể chuyện biết trước nhưng chưa nói.
+- **Ngữ điệu và nghỉ:** vào ngay, không lấy đà; ngắt trước “nhà thổ” và trước “xuống dốc”.
+- **Điểm chuyển:** cuối `T03` hạ giọng ở “người chứng”, mở sang kể.
+
+### `B02` — Cuốn vở (`T04–T05`)
+- **Ý đồ:** cho biết ai kể và kể từ đâu.
+- **Cảm xúc:** bình thản, hơi trầm.
+- **Thái độ người kể:** người mở sổ, không bình phẩm.
+- **Ngữ điệu và nghỉ:** `T04` chậm hơn mở đầu, để lửng ở cuối; `T05` gọn, rõ như đọc đầu chương.
+- **Điểm chuyển:** sau `T05` chuyển sang giọng hóm.
+
+### `B03` — Nhà Huyền (`T06–T08`)
+- **Ý đồ:** cái nhà giàu mà câu hỏi đơn giản nhất không ai đáp.
+- **Cảm xúc:** hóm khô; Huyền ngây thật.
+- **Thái độ người kể:** tỉnh bơ, nháy mắt với người xem.
+- **Ngữ điệu và nghỉ:** ngắt một nhịp trước “như thước kẻ”; `T08` đọc rõ từng người để sơ đồ hiện theo.
+- **Điểm chuyển:** `T07` đổi hẳn sang giọng con trẻ; `T08` trở lại người dẫn.
+
+### `B04` — Bị gạt (`T09–T10`)
+- **Ý đồ:** người lớn đóng cửa câu hỏi.
+- **Cảm xúc:** mẹ giật mình rồi nạt; người dẫn chua.
+- **Thái độ người kể:** mỉa nhẹ, không giảng.
+- **Ngữ điệu và nghỉ:** mẹ vọt cao ở nửa đầu, dằn ở “khắc rõ”; `T10` chậm lại, ngắt trước “bước vào”.
+- **Điểm chuyển:** câu chốt, không cười.
 
 ## 4. Kịch bản giọng theo nhịp
 
 ### `B01` — Mở: cánh cửa
-- **Chỉ dẫn giọng AI / Diễn xuất:** Gọi tên như nhận ra; hạ giọng ở “nhà thổ”; câu hỏi treo.
+- **Chỉ dẫn giọng AI / Diễn xuất:** xem mục 3, `B01`.
 - **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** nhạc nền mỏng, vào sau câu đầu.
 
-**`T01`** (`NGƯỜI DẪN`) -> `voice/T01_narrator_b01.wav`
+**`T01`** (`NGƯỜI DẪN`) -> `voice/T01_narrator_b01.wav` *(nhận ra, mừng · 3/3 · nhấn “Nàng Thơ” · ngắt sau “trắng”)*
 ```text
-[excited] Huyền! Nàng Thơ áo dài trắng, con nhà ông phán!
+[excited] Huyền! NÀNG THƠ áo dài trắng… con nhà ông phán!
 ```
 
-**`T02`** (`NGƯỜI DẪN`) -> `voice/T02_narrator_b01.wav`
+**`T02`** (`NGƯỜI DẪN`) -> `voice/T02_narrator_b01.wav` *(sững · 3/3 · nhấn “nhà thổ” · ngắt trước đó)*
 ```text
-[surprised] Mười năm sau… cô ở sau cánh cửa nhà thổ!
+[surprised] Mười năm sau… cô ở sau cánh cửa… NHÀ THỔ!
 ```
 
-**`T03`** (`NGƯỜI DẪN`) -> `voice/T03_narrator_b01.wav`
+**`T03`** (`NGƯỜI DẪN`) -> `voice/T03_narrator_b01.wav` *(treo câu hỏi · 2/3 · nhấn “xuống dốc” · hạ ở nửa sau)*
 ```text
-[curious] Ai đã đẩy cô xuống dốc? Quý chỉ là người chứng!
+[curious] Ai đã đẩy cô… XUỐNG DỐC? [sober] Quý chỉ là người chứng.
 ```
 
 ### `B02` — Cuốn vở
-- **Chỉ dẫn giọng AI / Diễn xuất:** Bình thản, rõ; đọc thẻ chặng gọn.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** tiếng lật trang trước T04.
+- **Chỉ dẫn giọng AI / Diễn xuất:** xem mục 3, `B02`.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** tiếng lật trang trước `T04`.
 
-**`T04`** (`NGƯỜI DẪN`) -> `voice/T04_narrator_b02.wav`
+**`T04`** (`NGƯỜI DẪN`) -> `voice/T04_narrator_b02.wav` *(trầm, chậm hơn · 1/3 · nhấn “cuốn vở” · để lửng)*
 ```text
-Tôi, bạn của Quý, mở cuốn vở của Huyền…
+Tôi — bạn của Quý — mở CUỐN VỞ của Huyền…
 ```
 
-**`T05`** (`NGƯỜI DẪN`) -> `voice/T05_narrator_b02.wav`
+**`T05`** (`NGƯỜI DẪN`) -> `voice/T05_narrator_b02.wav` *(đọc đầu chương · 1/3 · nhấn “tuổi dậy thì” · ngắt sau “một”)*
 ```text
-Chặng một: tuổi dậy thì. Bắt đầu từ nhà Huyền.
+Chặng một: TUỔI DẬY THÌ. Bắt đầu từ nhà Huyền.
 ```
 
 ### `B03` — Nhà Huyền
-- **Chỉ dẫn giọng AI / Diễn xuất:** Người dẫn deadpan; Huyền hỏi thật như hỏi bài.
+- **Chỉ dẫn giọng AI / Diễn xuất:** xem mục 3, `B03`.
 - **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** đồng hồ quả lắc; nhạc hạ khi Huyền hỏi.
 
-**`T06`** (`NGƯỜI DẪN`) -> `voice/T06_narrator_b03.wav`
+**`T06`** (`NGƯỜI DẪN`) -> `voice/T06_narrator_b03.wav` *(tỉnh bơ · 2/3 · nhấn “giàu” · ngắt trước “như thước kẻ”)*
 ```text
-[dryly] Nhà Huyền giàu. Cha làm cho Tây, vest thẳng như thước kẻ.
+[dryly] Nhà Huyền GIÀU. Cha làm cho Tây, vest thẳng… như thước kẻ.
 ```
 
-**`T07`** (`HUYỀN`) -> `voice/T07_huyen_b03.wav`
+**`T07`** (`HUYỀN`) -> `voice/T07_huyen_b03.wav` *(hỏi thật · 2/3 · nhấn “hai”, “một” · ngắt sau “Mẹ ơi”)*
 ```text
-[curious] Mẹ ơi, sao cha có hai vợ, còn mẹ chỉ có một chồng?
+[curious] Mẹ ơi… sao cha có HAI vợ, còn mẹ chỉ có MỘT chồng?
 ```
 
-**`T08`** (`NGƯỜI DẪN`) -> `voice/T08_narrator_b03.wav`
+**`T08`** (`NGƯỜI DẪN`) -> `voice/T08_narrator_b03.wav` *(giới thiệu rồi mỉa · 2/3 · nhấn “vợ cả”, “vợ bé” · ngắt trước “và”)*
 ```text
-Hai vợ ấy là vợ cả, mẹ Huyền, lễ giáo nghiêm; và vợ bé, được chiều như khách quý.
+[conversational] Hai vợ ấy là VỢ CẢ, mẹ Huyền, lễ giáo nghiêm; [dryly] và… VỢ BÉ, được chiều như khách quý.
 ```
 
 ### `B04` — Bị gạt
-- **Chỉ dẫn giọng AI / Diễn xuất:** Mẹ giật mình rồi nạt; người dẫn chốt khô.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** chén đặt mạnh trước T09; nhạc tắt dần cuối T10.
+- **Chỉ dẫn giọng AI / Diễn xuất:** xem mục 3, `B04`.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** chén đặt mạnh trước `T09`; nhạc tắt dần cuối `T10`.
 
-**`T09`** (`MẸ HUYỀN`) -> `voice/T09_me_b04.wav`
+**`T09`** (`MẸ HUYỀN`) -> `voice/T09_me_b04.wav` *(giật mình rồi nạt · 3/3 · nhấn “con gái”, “khắc rõ” · ngắt trước “khắc rõ”)*
 ```text
-[surprised] Con gái con đứa! Hỏi những chuyện ấy làm gì? Bao giờ lấy chồng, khắc rõ!
+[surprised] CON GÁI CON ĐỨA! Hỏi những chuyện ấy làm gì? [measured] Bao giờ lấy chồng… KHẮC RÕ!
 ```
 
-**`T10`** (`NGƯỜI DẪN`) -> `voice/T10_narrator_b04.wav`
+**`T10`** (`NGƯỜI DẪN`) -> `voice/T10_narrator_b04.wav` *(mỉa chua, chậm · 2/3 · nhấn “đừng hỏi” · ngắt trước “bước vào”)*
 ```text
-[sarcastic] Lấy chồng sẽ rõ — đừng hỏi, cứ nhắm mắt bước vào!
+[sarcastic] Lấy chồng sẽ rõ — ĐỪNG HỎI, cứ nhắm mắt… bước vào!
 ```
 
 ## 5. Kiểm sau khi gen
-- Đồng bộ chữ: `check_voice_sync.py` (đã chạy khi commit).
-- Nghe và đo thời lượng thật từng tệp: chưa làm.
-- Đường tiếng cũ của `VP-098` trộn sẵn giọng và nhạc; thay giọng thì cần thêm một tệp nhạc riêng.
+
+Nghe từng tệp. Gen lại đúng câu nào dính một trong các lỗi sau:
+
+- Đọc thẻ trong ngoặc vuông thành chữ.
+- Sai thanh điệu, hoặc đọc “Ai” thành “AI”.
+- Phẳng một giọng, hoặc kéo chậm cả câu để giả cảm xúc.
+- Chữ in hoa biến thành hét.
+- Ba giọng nghe giống nhau, nhất là Huyền và mẹ.
+
+Khi dựng, trợ lý làm tiếp: cân âm lượng từng dòng, khử tiếng tách ở đầu và cuối đoạn, đo thời lượng thật rồi khóa lại timeline `VP-098`. Đường tiếng cũ trộn sẵn giọng và nhạc, nên thay giọng thì cần thêm một tệp nhạc riêng.
