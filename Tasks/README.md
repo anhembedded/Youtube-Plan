@@ -123,6 +123,7 @@ AMN-16 · [Ali Baba Short VP-046_vi](../Docs/Niches/AMN-16_World-Tales-Retold-Vi
 | [TASK-029](backlog/TASK-029_amn13-ep01-archival-footage-discovery.md) | Hoàn tất `D-216`, `BGM-23..26`/`SFX-51..52` + `T95`, sửa sạch `ERR-01..07` & **`QG-7 🟢 PASS`** (`07_REVIEW_REPORT.md`); trình Owner **`🔴 HG-2`** để dựng trọn tập Tầng 8. | P1 | ✅ Done (2026-12-13) |
 | [TASK-030](backlog/TASK-030_amn17-bn01-discover.md) | [Discover BN-01](../Docs/Niches/AMN-17_Boc-Nghia/Research/BN-01_Discover.md): hai phản ứng, một phản ví dụ và giới hạn của luận điểm tiêu chuẩn kép | P2 | ✅ Done (2026-12-19) |
 | [TASK-031](backlog/TASK-031_amn17-bn01-policy-and-brief.md) | Rà Reels và [brief BN-01](../Docs/Niches/AMN-17_Boc-Nghia/Videos/bn01-hai-thuoc-do-2026/01_EDITORIAL_DIRECTION.md) theo D-239 | P2 | ✅ Done (2026-12-19) |
+| [TASK-032](backlog/TASK-032_amn17-bn01-evidence-and-podcast-test.md) | BN-01: tạm dừng ở mẫu podcast và sổ nguồn dự thảo, chờ owner xem | P2 | 🟡 Tạm dừng |
 | [TASK-033](backlog/TASK-033_amn17-channel-rules-and-bn01-brief.md) | Ban hành tám DNA và Tầng 0 cho AMN-17, rà brief BN-01 v0.2 | P2 | ✅ Done (2026-12-19) |
 | [TASK-034](backlog/TASK-034_amn17-editorial-voice-and-gen-z-humor.md) | Chốt rule biên tập v1.1, khảo sát cách tung miếng Gen Z và rà brief BN-01 v0.3 | P2 | ✅ Done (2026-12-19) |
 | [TASK-035](backlog/TASK-035_amn17-mci-workflow-and-libraries.md) | Đưa MCI và hai kho chất liệu vào quy trình AMN-17 | P2 | ✅ Done (2026-12-19) |
