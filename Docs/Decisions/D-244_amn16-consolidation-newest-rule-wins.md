@@ -14,6 +14,8 @@
 - 🟢 Owner: khi dọn AMN-16, cái nào xung đột thì lấy cái mới nhất. Owner chỉ nói nguyên tắc này.
 - 🟢 Owner: *"KO chốt độ dài nhé tùy vidoe thui"*. Short của AMN-16 không có mốc độ dài cố định; mỗi video tự chốt. Thay mốc 60–90 s của D-237 và mốc 30–45 s của bảng rule cũ.
 
+- 🟢 Owner: *"chỉnh lại dir giống các ngách khác đi, ko chơi kiểu tải từ driver nữa"*. Video nằm ở `Videos/<slug>/` theo khung chuẩn; source và media nằm trong repo (D-028), không để trên Drive.
+
 Trợ lý áp dụng nguyên tắc như sau, owner chưa xác nhận từng điểm:
 - Cổng duyệt: Cổng 0 đến Cổng 6 (2026-12-21) thay `QG`/`HG` và đứng trên `DG0`–`DG7`.
 - Hình: mặc định ảnh tĩnh comic-panel; donghua 3D chỉ chạy khi chủ kênh ra lệnh riêng.

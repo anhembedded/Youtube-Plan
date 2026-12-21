@@ -18,7 +18,7 @@
 7. **Lệch là tạo lại cảnh đó,** không vá bằng cắt khung/phụ đề/che mặt/thay nhân vật khác.
 8. **Song song theo lô, QC theo lô, hai vòng QC độc lập** trước khi giao (mục 9). Không tự viết tự duyệt.
 9. **Test cấu hình thấp duyệt trước, final Full HD sau;** Shorts chỉ làm sau khi bản dài được duyệt.
-10. **Giao = video + thumbnail + tài liệu đăng + zip VI–EN + toàn bộ source gốc trên Drive kèm mục lục SHA-256.** Thiếu mục nào ghi rõ lý do, không bỏ qua im lặng.
+10. **Giao = video + thumbnail + tài liệu đăng + zip VI–EN + toàn bộ source gốc trong repo kèm mục lục SHA-256.** Thiếu mục nào ghi rõ lý do, không bỏ qua im lặng.
 
 ---
 
@@ -147,8 +147,8 @@ Mã, thương tích/dấu vết, **vị trí chính xác (bên trái/phải)**, 
 
 Mỗi tập lập `Diagram-tap-XX.md` (Mermaid sửa/tái dùng + PNG xem nhanh nếu có) ở cổng DG1 cùng ba sổ, cập nhật cùng lúc khi kịch bản đổi:
 
-- **Nội dung:** bản đồ chính nhân vật ↔ quan hệ/vật phẩm/trang phục/thương tích/địa điểm; vòng đời vật phẩm–trang phục–thương tích–quan hệ; timeline sự kiện `SK-` gây thay đổi (trạng thái trước → sau); cảnh ↔ mốc truyện/hồi tưởng; cảnh ↔ prompt/tham chiếu/STATE LOCK/QC/source Drive; nhân vật ↔ giọng/màu phụ đề; dòng DG0–DG7; thư mục `09-Source-goc`; bảng tra trạng thái theo cảnh (đủ 56–72 dòng, gồm bảng cấm tương lai cho hồi tưởng).
-- **Mã ID liên kết chéo, không tái dùng, không xóa hộp đã kết thúc:** `NV-` nhân vật, `VP-` vật phẩm, `TP-` trang phục (phiên bản mới thêm hậu tố chữ, ví dụ `TP-01 → TP-01b` sau khi vá), `TT-` thương tích, `DD-` địa điểm, `SK-` sự kiện, `C-` cảnh, `TG-/T` mốc truyện, `G-` giọng, `REF-` bảng tham chiếu, `PRM-` prompt, `QC-` kết quả QC, `SRC-` source Drive.
+- **Nội dung:** bản đồ chính nhân vật ↔ quan hệ/vật phẩm/trang phục/thương tích/địa điểm; vòng đời vật phẩm–trang phục–thương tích–quan hệ; timeline sự kiện `SK-` gây thay đổi (trạng thái trước → sau); cảnh ↔ mốc truyện/hồi tưởng; cảnh ↔ prompt/tham chiếu/STATE LOCK/QC/source trong repo; nhân vật ↔ giọng/màu phụ đề; dòng DG0–DG7; thư mục `09-Source-goc`; bảng tra trạng thái theo cảnh (đủ 56–72 dòng, gồm bảng cấm tương lai cho hồi tưởng).
+- **Mã ID liên kết chéo, không tái dùng, không xóa hộp đã kết thúc:** `NV-` nhân vật, `VP-` vật phẩm, `TP-` trang phục (phiên bản mới thêm hậu tố chữ, ví dụ `TP-01 → TP-01b` sau khi vá), `TT-` thương tích, `DD-` địa điểm, `SK-` sự kiện, `C-` cảnh, `TG-/T` mốc truyện, `G-` giọng, `REF-` bảng tham chiếu, `PRM-` prompt, `QC-` kết quả QC, `SRC-` source trong repo.
 - **Nhãn mũi tên** ghi quan hệ + cảnh bắt đầu–kết thúc + mốc truyện (ví dụ `đeo ngón trỏ phải (c.12–c.31, T0)`). **Nét liền** = đang đúng, **nét đứt** = đã kết thúc/quá khứ/hồi tưởng, **chấm đỏ** = cấm xuất hiện, **nét dày** = khóa cứng (nhân vật ↔ giọng, nhân vật ↔ mặt tham chiếu).
 - **Màu hộp chuẩn toàn loạt:** nhân vật chính xanh dương nhạt bo tròn (phụ nhạt hơn), vật phẩm vàng nhạt, trang phục tím nhạt, thương tích đỏ nhạt, địa điểm xanh lá nhạt, sự kiện cam nhạt hình thoi, cảnh xám nhạt, mốc thời gian nâu vàng nhạt bo tròn, giọng/màu phụ đề hồng nhạt, khối sản xuất xám xanh nhạt.
 - Muốn biết trạng thái tại một cảnh: tìm hộp `C-xx` → đi theo mọi mũi tên chạm vào cảnh → đối chiếu STATE LOCK. Muốn biết vì sao vật biến mất: đi ngược mũi tên tới sự kiện `SK-xx`.
@@ -210,7 +210,7 @@ File: [đính kèm hình/clip trực tiếp trong box chat]
 ```
 
 - Nếu box chat không post được file (lỗi/giới hạn dung lượng), post bản thu nhỏ/xem trước kèm ghi chú, lưu file gốc vào source, báo rõ trong post.
-- Toàn bộ timeline của tập lưu thành `Timeline-quan-sat-tap-XX.md` trong `09-Source-goc/06-Du-lieu-dung-QC` (thời gian, tập/cảnh/mã tài sản, trạng thái, liên kết, file, can thiệp của chủ kênh và cách xử lý), kèm mục lục SHA-256 khi gửi Drive.
+- Toàn bộ timeline của tập lưu thành `Timeline-quan-sat-tap-XX.md` trong `09-Source-goc/06-Du-lieu-dung-QC` (thời gian, tập/cảnh/mã tài sản, trạng thái, liên kết, file, can thiệp của chủ kênh và cách xử lý), kèm mục lục SHA-256.
 
 ---
 
@@ -328,16 +328,16 @@ Ghi kết quả từng cảnh: **đạt / lệch ở đâu / sửa thế nào / 
 
 ---
 
-## 11. Đóng gói, Drive source gốc, zip VI–EN
+## 11. Đóng gói, source gốc trong repo, zip VI–EN
 
 ### 11.1. Tổ chức thư mục tập + zip VI–EN
 
 - Sau mỗi bộ xong, **zip cả bản tiếng Việt và tiếng Anh** (video dài, Shorts, thumbnail, tài liệu đăng; chỉ bản duyệt cuối). Gửi file lẻ cũng phải tổ chức rõ, không lộn xộn: **một thư mục mỗi tập mỗi ngày**, chia video dài VI / dài EN / Shorts VI / Shorts EN / thumbnail / mô tả–tài liệu / nhạc / ảnh minh họa gốc; tên file bắt đầu bằng số tập, ngôn ngữ, loại (ví dụ `03-Aladdin-VI-video-dai.mp4`); kèm **mục lục từng file: độ dài, dung lượng, SHA-256**. Zip theo cùng cấu trúc thư mục.
-- Google Drive là kho chính (thư mục riêng tư, không chia sẻ công khai); báo cáo/giao khoảng 08:00 qua Telegram, tệp lớn qua Drive, không tạo loạt link xin phép từng file. GitHub chỉ giữ tài liệu văn bản/script/hồ sơ bản quyền, không giữ video/ảnh lớn.
+- Repo là kho chính: media của video (ảnh, clip, giọng, nhạc, bản cuối) nằm trong thư mục video của repo, mỗi tệp dưới 50 MiB (D-028), không lấy từ Drive. Báo cáo/giao khoảng 08:00 qua Telegram.
 
-### 11.2. Source gốc Drive `09-Source-goc` đầy đủ + SHA (bắt buộc)
+### 11.2. Source gốc `09-Source-goc` đầy đủ + SHA (bắt buộc)
 
-Gửi Drive = gửi **toàn bộ source gốc** cùng video final, không chỉ final. Mỗi tập thư mục `09-Source-goc` với 7 thư mục con:
+Commit **toàn bộ source gốc** cùng video final vào thư mục video của repo, mỗi tệp dưới 50 MiB (D-028). `09-Source-goc` dưới đây là danh mục 7 nhóm phải có; đặt theo khung thư mục video chuẩn (`assets/`, `long/`, `short/`):
 
 | Thư mục | Nội dung bắt buộc |
 |---|---|
@@ -350,7 +350,7 @@ Gửi Drive = gửi **toàn bộ source gốc** cùng video final, không chỉ 
 | `07-Thumbnail-goc-tai-lieu-dang` | Thumbnail gốc ngang/dọc VI/EN (bản thiết kế gốc); tài liệu đăng VI/EN (tiêu đề, mô tả, thẻ, chương, ghim bình luận, khai AI) |
 
 - Kèm **mục lục SHA-256**: từng file source + final (tên, độ dài nếu có, dung lượng, SHA-256, trạng thái bản duyệt). **Mục thiếu ghi rõ lý do trong mục lục, không bỏ qua im lặng.** Chưa đủ checklist source gốc + mục lục thì chưa coi là giao xong.
-- Sau upload: đối chiếu số file/dung lượng trên Drive với mục lục. Video final/test vẫn ở thư mục dài/Shorts như cũ; source gốc không thay final và ngược lại.
+- Sau khi push: đối chiếu số file/dung lượng trong repo với mục lục. Video final/test vẫn ở thư mục dài/Shorts như cũ; source gốc không thay final và ngược lại.
 
 ---
 
@@ -373,7 +373,7 @@ Theo [rules/01 §4](../../rules/01_EDITORIAL_RULES.md), mục Git workflow (bả
 | DG4 QC lô | QC mặt + xa–gần 3D sắc nét + liên tục + nối cảnh; lệch tạo lại ngay trong lô | Lô đạt 100% |
 | DG5 Ghép test | Cắt khựng 0,8–2s, hòa 0,35s, giọng/phụ đề/nhạc/watermark/ticker, không overlay AI | Bản test thấp đầy đủ |
 | DG6 Duyệt test | Chủ kênh xem test: mạch, mặt/liên tục, giọng, nối, hồi tưởng | Chủ kênh duyệt mới dựng final |
-| DG7 Final + đóng gói | Final Full HD 30fps (vidkit/ffmpeg ghi thật), Shorts sau duyệt, thumbnail riêng ngang/dọc, zip VI+EN, Drive source gốc `09-Source-goc` + mục lục SHA-256 | QC khung nét 100%, quét giải mã sạch, loudness ~−14 LUFS đo thật |
+| DG7 Final + đóng gói | Final Full HD 30fps (vidkit/ffmpeg ghi thật), Shorts sau duyệt, thumbnail riêng ngang/dọc, zip VI+EN, source gốc trong repo + mục lục SHA-256 | QC khung nét 100%, quét giải mã sạch, loudness ~−14 LUFS đo thật |
 
 Tài sản dùng lại xuyên loạt: thẻ nhân vật, bảng tham chiếu, ba sổ, diagram, dấu hiệu hồi tưởng, bảng gán giọng/màu phụ đề **kế thừa tập sau**, chỉ bổ sung phiên bản mới (`TP-03`, `VP-05`, `TT-02`…).
 
@@ -393,5 +393,5 @@ Tài sản dùng lại xuyên loạt: thẻ nhân vật, bảng tham chiếu, ba
 - [ ] Watermark trôi liên tục; ticker đầu/giữa/cuối; không overlay "Minh họa do AI vẽ" trên khung
 - [ ] Test thấp chủ kênh duyệt trước final; final Full HD 1920×1080 30fps, vidkit/ffmpeg ghi thật, quét giải mã sạch
 - [ ] Shorts làm sau bản dài duyệt; thumbnail ngang 1280×720 + dọc 1080×1920 thiết kế riêng
-- [ ] Zip VI+EN đúng cấu trúc; Drive đủ `09-Source-goc` 7 mục + mục lục SHA-256 đối chiếu sau upload
+- [ ] Zip VI+EN đúng cấu trúc; Repo đủ 7 nhóm source gốc + mục lục SHA-256 đã đối chiếu
 - [ ] Thay đổi Rule/tài liệu đi đúng Git workflow ở rules/01 §4

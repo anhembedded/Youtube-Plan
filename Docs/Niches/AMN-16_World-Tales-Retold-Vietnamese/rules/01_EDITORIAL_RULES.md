@@ -194,10 +194,10 @@ lại, không dựng lại nguyên tập nếu không cần.
 
 - Giao video + thumbnail + thông tin đăng cùng một gói; file lớn chia sẵn phần MP4
   đánh số kèm gói ghép một chạm trên Windows.
-- Drive là kho chính: gói đầy đủ source gốc (script, prompt nguyên văn, neo nhân
+- Repo là kho chính: gói đầy đủ source gốc (script, prompt nguyên văn, neo nhân
   vật/bối cảnh/inset, ledger liên tục, hình/clip gốc, giọng, nhạc, sub, dữ liệu
-  build/QC, chỉ mục SHA-256; thiếu mục nào ghi rõ). GitHub giữ text/script/rule,
-  không giữ media lớn; dữ liệu để mở xem phải giao trực tiếp/Drive.
+  build/QC, chỉ mục SHA-256; thiếu mục nào ghi rõ) nằm trong thư mục video của
+  repo, mỗi tệp dưới 50 MiB (D-028). Không lấy media từ Drive.
 - Chống nội dung sử dụng lại 3 ngôn ngữ: mỗi ngôn ngữ bản địa hóa thật (script,
   giọng, nhịp, chữ trên hình, thumbnail, tiêu đề/mô tả riêng), đổi 20–30%
   hình/inset/góc, đăng lệch ngày, không cùng tập khác kênh trong cùng tuần.

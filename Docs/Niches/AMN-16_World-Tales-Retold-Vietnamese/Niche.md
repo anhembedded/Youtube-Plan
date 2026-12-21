@@ -20,7 +20,7 @@ Khi hai tài liệu lệch nhau, bản mới hơn thắng ([D-244](../../Decisio
 | 6 | [Production-Standard](Workflow/Production-Standard.md) | Cách làm và bảng QC |
 | Chỉ khi được lệnh | [Workflow/donghua/](Workflow/donghua/README.md) | Nhánh donghua 3D |
 
-Thư mục khác: `Research/` (khảo sát, dữ liệu meme; chưa chính thức), `topic-pool/` (đề tài chưa dựng), `Videos/<slug>/` (mỗi video; bản cũ nằm trong `archive/`).
+Thư mục khác: `Research/` (khảo sát, dữ liệu meme; chưa chính thức), `Videos/<slug>/` (mỗi video; bản cũ nằm trong `archive/`).
 
 ## At a glance
 | | |

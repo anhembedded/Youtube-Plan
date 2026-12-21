@@ -1,6 +1,6 @@
 # Handover Ngách `AMN-16` — *World Tales Retold (Tiếng Việt)*
 
-- **Cập nhật 2026-12-21 (dọn cấu trúc, [D-244](../../Decisions/D-244_amn16-consolidation-newest-rule-wins.md)).** Đọc [Niche.md](Niche.md) trước. Luật gộp về `rules/00..03`, cổng là Cổng 0–6. Series *Làm Đĩ* ở [topic-pool](topic-pool/lam-di-vu-trong-phung/00-MUC-LUC.md) (tiền sản xuất). Các mục bên dưới là trạng thái ngày 2026-12-17, **chưa được kiểm lại**.
+- **Cập nhật 2026-12-21 (dọn cấu trúc, [D-244](../../Decisions/D-244_amn16-consolidation-newest-rule-wins.md)).** Đọc [Niche.md](Niche.md) trước. Luật gộp về `rules/00..03`, cổng là Cổng 0–6. Series *Làm Đĩ* ở [Videos/lam-di-vu-trong-phung](Videos/lam-di-vu-trong-phung/01_EDITORIAL_DIRECTION.md) (tiền sản xuất). Các mục bên dưới là trạng thái ngày 2026-12-17, **chưa được kiểm lại**.
 - **Cập nhật 2026-12-17.** Đã dựng Rev 3 Final Full HD từ [timeline JSON của VP-046_vi](Videos/ali-baba-forty-thieves-2026/produce/VP-046_vi/README.md). [MP4 duyệt 540 × 960](Videos/ali-baba-forty-thieves-2026/short/vi/preview/rev3/Rev3-art-review-80s.mp4) lưu bước đối chiếu trước khi dựng JSON.
 - **Branch làm việc:** `main` (đã hợp nhất với worktree `codex/amn16-ali-baba-short` theo chỉ đạo trực tiếp của Owner; làm tiếp trên `main` hoặc tách worktree mới theo [D-173](../../Decisions/D-173_per-niche-git-worktree-production.md) khi cần dựng song song)
 - **Các đầu việc đang mở:**

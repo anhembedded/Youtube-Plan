@@ -35,8 +35,7 @@
    đã chồng chéo, không ghi đè/méo source gốc.
 8. Không ghi chữ “Minh họa do AI vẽ” lên khung hình; khai báo AI trong mô tả
    và màn hình ghi công cuối.
-9. GitHub chỉ giữ text/script/hồ sơ; media lớn (clip, video, ảnh gốc) ở
-   Drive/source-goc, không đẩy vào repo.
+9. Repo là kho chính: media của video (ảnh, clip, giọng, nhạc, bản cuối) nằm trong thư mục video của repo, mỗi tệp dưới 50 MiB (D-028), không lấy từ Drive.
 10. Git: theo [rules/01 §4](../../rules/01_EDITORIAL_RULES.md), mục Git workflow.
 
 ## Trạng thái Ali Baba Donghua 3D V7 (2026-12-19)

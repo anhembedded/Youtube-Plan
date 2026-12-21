@@ -42,7 +42,7 @@
 | `REF-` | Bảng tham chiếu đã duyệt | `REF-NV01` | Hồ sơ tập |
 | `PRM-` | Prompt nguyên văn của cảnh | `PRM-C14` | Bảng cảnh |
 | `QC-` | Kết quả QC của cảnh/lô | `QC-C14` | Báo cáo QC |
-| `SRC-` | Thư mục source gốc Drive | `SRC-nn/03-...` | Mục lục SHA-256 |
+| `SRC-` | Thư mục source gốc trong repo | `SRC-nn/03-...` | Mục lục SHA-256 |
 
 Quy tắc mã: **không tái dùng mã** cho thực thể khác; phiên bản mới thêm hậu tố chữ (`TP-01 → TP-01b` sau khi vá);
 thực thể bị phá hủy/mất vĩnh viễn giữ mã, trạng thái ghi `kết thúc`, không xóa khỏi diagram (để QC biết mà cấm).
@@ -285,7 +285,7 @@ flowchart TD
     QC -->|"lệch: tạo lại cảnh, QC lại 2 nối kề"| CLIP
     QC -->|"đạt"| TEST["Ghép test → chủ kênh duyệt"]:::qc
     TEST --> FINAL["Final Full HD + Shorts sau duyệt"]:::qc
-    C --> SRC["SRC Drive 09-Source-goc<br/>02 prompt/sổ · 03 clip gốc<br/>04 giọng · 06 QC/timing"]:::sx
+    C --> SRC["SRC repo 09-Source-goc<br/>02 prompt/sổ · 03 clip gốc<br/>04 giọng · 06 QC/timing"]:::sx
     classDef c fill:#f3f4f6,stroke:#6b7280,stroke-width:2px
     classDef sx fill:#e0e7ff,stroke:#4f46e5
     classDef qc fill:#dcfce7,stroke:#16a34a
@@ -320,7 +320,7 @@ flowchart TD
     DG4 -->|"đạt 100%"| DG5["DG5 Ghép test thấp<br/>giọng/phụ đề/nhạc/watermark"]
     DG5 --> DG6{"DG6 Chủ kênh duyệt test"}
     DG6 -->|"chưa duyệt: sửa theo góp ý"| DG2
-    DG6 -->|"duyệt"| DG7["DG7 Final Full HD + Shorts + thumbnail<br/>zip VI+EN + Drive source gốc + SHA-256"]
+    DG6 -->|"duyệt"| DG7["DG7 Final Full HD + Shorts + thumbnail<br/>zip VI+EN + source gốc trong repo + SHA-256"]
 ```
 
 Điểm diagram được cập nhật: **DG1** dựng bản đồ chính + timeline sự kiện; **DG2** sinh STATE LOCK từ diagram/sổ;
@@ -328,11 +328,11 @@ flowchart TD
 
 ---
 
-## 7. Sơ đồ thư mục source gốc Drive (09-Source-goc)
+## 7. Sơ đồ thư mục source gốc trong repo (09-Source-goc)
 
 ```mermaid
 flowchart TD
-    TAP["Thư mục tập trên Drive"]:::root
+    TAP["Thư mục video trong repo"]:::root
     TAP --> F1["01–07 Video dài/Shorts VI-EN<br/>thumbnail · tài liệu · nhạc · ảnh gốc"]:::f
     TAP --> SRC["09-Source-goc<br/>(toàn bộ source, bắt buộc)"]:::src
     SRC --> S1["01-Kich-ban<br/>VI/EN cuối + thẻ diễn xuất"]:::f
@@ -424,7 +424,7 @@ Bảng này là bản rút gọn của STATE LOCK toàn tập: QC quét từng d
    rà mọi cảnh sau điểm đổi, sinh lại STATE LOCK các cảnh bị ảnh hưởng.
 3. **QC DG4:** đối chiếu khung đầu/giữa/cuối từng cảnh với bảng tra trạng thái; lệch ghi mã thực thể
    (ví dụ `VP-01 sai tay cầm C-14`) trong báo cáo QC để truy vết nhanh.
-4. **Cuối tập DG7:** diagram bản cuối + ba sổ + bảng tra lưu vào source gốc Drive mục 02;
+4. **Cuối tập DG7:** diagram bản cuối + ba sổ + bảng tra lưu vào source gốc trong repo mục 02;
    thực thể kế thừa loạt (sẹo, vật còn giữ, quan hệ) đánh dấu `kế thừa` để tập sau mở diagram là nối tiếp được.
 5. **Cấm:** xóa hộp/mũi tên của trạng thái đã kết thúc (chuyển nét đứt/chấm đỏ thay vì xóa);
    đổi mã ID giữa chừng; để diagram và sổ lệch nhau khi giao test/final.

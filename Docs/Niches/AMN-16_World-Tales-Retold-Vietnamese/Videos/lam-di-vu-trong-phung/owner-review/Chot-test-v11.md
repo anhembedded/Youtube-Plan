@@ -34,7 +34,7 @@
 - Bản dọc thiết kế lại nguyên dàn hình từ ảnh gốc, bố cục TikTok riêng, không crop từ bản ngang.
 - Cả hai: 30fps, H.264 High/yuv420p, AAC 48kHz stereo, faststart, decode toàn file không lỗi.
 - Loudness đo máy: −14,01 LUFS, true peak −3,39 dBTP.
-- Media lưu trên Drive thư mục `Lam-Di-Vu-Trong-Phung`; GitHub chỉ lưu tài liệu text.
+- Lúc chốt test (2026-12-21) media ở Drive thư mục `Lam-Di-Vu-Trong-Phung`; từ nay media nằm trong repo (D-244), **chưa được đưa vào**.
 
 ## Giới hạn nói thẳng
 
