@@ -1,13 +1,13 @@
 # Bàn giao AMN-16 Làm Đĩ short · 2026-12-22
 
-**Việc đang dở:** owner nghe duyệt bản 45,6 giây dùng giọng ElevenLabs.
+**Việc đang dở:** owner nghe duyệt bản 45,9 giây (giọng đã sửa theo QC).
 
 ## Resume
 - **Đã xong:** 10 câu đã gen (flow `hTpSkgUhNJOYVtUqTz2K`, 324 credit) ở `short/vi/voice/`; bản đã cân mức ở `long/vi/voice/VO-11..20`; `VP-098` đã dựng lại, −14,1 LUFS.
 - **Chưa làm:** chưa ai nghe duyệt; chưa review độc lập; chưa có Publish-Pack; chưa có bản dọc.
 - **Đang vướng:** không. Claude Code đã đăng nhập ElevenLabs.
 - **Bước tiếp:** gen lại riêng câu owner chê, chép đè đúng tên, rồi dời mốc hình nếu thời lượng đổi.
-- **Nhạc:** `BGM-02` ở mức nhỏ hơn giọng 26 dB, mức to nhất `pack.json` cho phép (26–30 dB). Muốn nghe rõ hơn phải nới số này trong gói ngách, cần owner đồng ý.
+- **Nhạc:** `BGM-02` nhỏ hơn giọng 18 dB (D-135); `pack.json` nới `bed_below_db` thành 10–30 dB theo yêu cầu owner "nâng nhạc lên".
 
 ## Giọng owner đã chọn (2026-12-22)
 - Người dẫn: `Dam - Narrator` (8 câu).

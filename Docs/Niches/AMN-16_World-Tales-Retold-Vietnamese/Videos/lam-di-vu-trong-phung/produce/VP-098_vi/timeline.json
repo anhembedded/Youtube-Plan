@@ -173,7 +173,7 @@
         {
           "id": "S01",
           "start": 0.0,
-          "end": 3.2,
+          "end": 3.7667,
           "source": "backdrop",
           "layer": {
             "fx": "comic-panel",
@@ -217,7 +217,7 @@
                 "ease": "linear"
               },
               {
-                "t": 3.2003,
+                "t": 3.767,
                 "scale": 1.02
               }
             ]
@@ -225,8 +225,8 @@
         },
         {
           "id": "S02",
-          "start": 3.2,
-          "end": 6.6333,
+          "start": 3.7667,
+          "end": 7.9333,
           "source": "backdrop",
           "layer": {
             "fx": "comic-panel",
@@ -270,7 +270,7 @@
                 "ease": "linear"
               },
               {
-                "t": 3.4339,
+                "t": 4.1674,
                 "scale": 1.03
               }
             ]
@@ -282,8 +282,8 @@
         },
         {
           "id": "S03",
-          "start": 6.6333,
-          "end": 11.4333,
+          "start": 7.9333,
+          "end": 12.7333,
           "source": "backdrop",
           "layer": {
             "fx": "comic-panel",
@@ -339,8 +339,8 @@
         },
         {
           "id": "S04",
-          "start": 11.4333,
-          "end": 14.7333,
+          "start": 12.7333,
+          "end": 16.0,
           "source": "backdrop",
           "layer": {
             "fx": "comic-panel",
@@ -384,7 +384,7 @@
                 "ease": "linear"
               },
               {
-                "t": 3.2996,
+                "t": 3.2663,
                 "scale": 1.03
               }
             ]
@@ -396,8 +396,8 @@
         },
         {
           "id": "S05",
-          "start": 14.7333,
-          "end": 18.5667,
+          "start": 16.0,
+          "end": 19.8333,
           "source": "backdrop",
           "layer": {
             "fx": "comic-panel",
@@ -441,7 +441,7 @@
                 "ease": "linear"
               },
               {
-                "t": 3.8328,
+                "t": 3.8327,
                 "scale": 1.03
               }
             ]
@@ -453,8 +453,8 @@
         },
         {
           "id": "S06",
-          "start": 18.5667,
-          "end": 23.6667,
+          "start": 19.8333,
+          "end": 24.9667,
           "source": "backdrop",
           "layer": {
             "fx": "comic-panel",
@@ -498,7 +498,7 @@
                 "ease": "linear"
               },
               {
-                "t": 5.1006,
+                "t": 5.1339,
                 "scale": 1.02
               }
             ]
@@ -510,8 +510,8 @@
         },
         {
           "id": "S07",
-          "start": 23.6667,
-          "end": 28.0667,
+          "start": 24.9667,
+          "end": 29.4333,
           "source": "backdrop",
           "layer": {
             "fx": "comic-panel",
@@ -555,7 +555,7 @@
                 "ease": "linear"
               },
               {
-                "t": 4.3995,
+                "t": 4.4662,
                 "scale": 1.03
               }
             ]
@@ -567,8 +567,8 @@
         },
         {
           "id": "S08",
-          "start": 28.0667,
-          "end": 35.3667,
+          "start": 29.4333,
+          "end": 36.7333,
           "source": "backdrop",
           "layer": {
             "fx": "comic-panel",
@@ -624,8 +624,8 @@
         },
         {
           "id": "S09",
-          "start": 35.3667,
-          "end": 40.8,
+          "start": 36.7333,
+          "end": 41.6,
           "source": "backdrop",
           "layer": {
             "fx": "comic-panel",
@@ -669,7 +669,7 @@
                 "ease": "linear"
               },
               {
-                "t": 5.4329,
+                "t": 4.8663,
                 "scale": 1.03
               }
             ]
@@ -681,8 +681,8 @@
         },
         {
           "id": "S10",
-          "start": 40.8,
-          "end": 45.6,
+          "start": 41.6,
+          "end": 45.8667,
           "source": "backdrop",
           "layer": {
             "fx": "comic-panel",
@@ -726,7 +726,7 @@
                 "ease": "linear"
               },
               {
-                "t": 4.8,
+                "t": 4.2333,
                 "scale": 1.03
               }
             ]
@@ -744,7 +744,7 @@
       "clips": [
         {
           "id": "S01-L01",
-          "start": 0.0863,
+          "start": 0.1016,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -1022,11 +1022,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 3.2
+          "end": 3.7667
         },
         {
           "id": "S02-L01",
-          "start": 3.5758,
+          "start": 4.2227,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -1070,11 +1070,11 @@
             ]
           },
           "source": "backdrop",
-          "end": 6.6333
+          "end": 7.9333
         },
         {
           "id": "S03-L01",
-          "start": 7.1193,
+          "start": 8.4193,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -1118,11 +1118,11 @@
             ]
           },
           "source": "backdrop",
-          "end": 11.4333
+          "end": 12.7333
         },
         {
           "id": "S04-L01",
-          "start": 11.4333,
+          "start": 12.7333,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -1262,11 +1262,11 @@
             ]
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S05-L01",
-          "start": 14.7333,
+          "start": 16.0,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -1406,11 +1406,11 @@
             ]
           },
           "source": "backdrop",
-          "end": 18.5667
+          "end": 19.8333
         },
         {
           "id": "S07-L01",
-          "start": 24.0231,
+          "start": 25.3285,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -1454,11 +1454,11 @@
             ]
           },
           "source": "backdrop",
-          "end": 28.0667
+          "end": 29.4333
         },
         {
           "id": "S08-L01",
-          "start": 29.4949,
+          "start": 30.8615,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -1496,11 +1496,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         },
         {
           "id": "S09-L01",
-          "start": 35.6903,
+          "start": 37.0232,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -1544,11 +1544,11 @@
             ]
           },
           "source": "backdrop",
-          "end": 40.8
+          "end": 41.6
         },
         {
           "id": "S10-L01",
-          "start": 41.1703,
+          "start": 41.9266,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -1592,7 +1592,7 @@
             ]
           },
           "source": "backdrop",
-          "end": 45.6
+          "end": 45.8667
         }
       ]
     },
@@ -1602,7 +1602,7 @@
       "clips": [
         {
           "id": "S01-L02",
-          "start": 0.0863,
+          "start": 0.1016,
           "layer": {
             "fx": "comic-bubble",
             "style": "extracted_overlay",
@@ -1625,11 +1625,11 @@
             "pop_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 3.2
+          "end": 3.7667
         },
         {
           "id": "S02-L02",
-          "start": 3.2,
+          "start": 3.7667,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -1676,17 +1676,17 @@
                 "ease": "linear"
               },
               {
-                "t": 3.4339,
+                "t": 4.1674,
                 "scale": 1.02
               }
             ]
           },
           "source": "backdrop",
-          "end": 6.6333
+          "end": 7.9333
         },
         {
           "id": "S03-L02",
-          "start": 6.6333,
+          "start": 7.9333,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -1739,11 +1739,11 @@
             ]
           },
           "source": "backdrop",
-          "end": 11.4333
+          "end": 12.7333
         },
         {
           "id": "S04-L02",
-          "start": 11.4333,
+          "start": 12.7333,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -1877,11 +1877,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S05-L02",
-          "start": 14.7333,
+          "start": 16.0,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -2015,11 +2015,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 18.5667
+          "end": 19.8333
         },
         {
           "id": "S07-L02",
-          "start": 23.6667,
+          "start": 24.9667,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -2066,17 +2066,17 @@
                 "ease": "linear"
               },
               {
-                "t": 4.3995,
+                "t": 4.4662,
                 "scale": 1.02
               }
             ]
           },
           "source": "backdrop",
-          "end": 28.0667
+          "end": 29.4333
         },
         {
           "id": "S08-L02",
-          "start": 30.6852,
+          "start": 32.0518,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -2114,11 +2114,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         },
         {
           "id": "S09-L02",
-          "start": 35.3667,
+          "start": 36.7333,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -2165,17 +2165,17 @@
                 "ease": "linear"
               },
               {
-                "t": 5.4329,
+                "t": 4.8663,
                 "scale": 1.02
               }
             ]
           },
           "source": "backdrop",
-          "end": 40.8
+          "end": 41.6
         },
         {
           "id": "S10-L02",
-          "start": 40.8,
+          "start": 41.6,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -2222,13 +2222,13 @@
                 "ease": "linear"
               },
               {
-                "t": 4.8,
+                "t": 4.2333,
                 "scale": 1.02
               }
             ]
           },
           "source": "backdrop",
-          "end": 45.6
+          "end": 45.8667
         }
       ]
     },
@@ -2238,7 +2238,7 @@
       "clips": [
         {
           "id": "S01-L03",
-          "start": 0.0863,
+          "start": 0.1016,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -2277,11 +2277,11 @@
             "blend": "screen"
           },
           "source": "backdrop",
-          "end": 3.2
+          "end": 3.7667
         },
         {
           "id": "S02-L03",
-          "start": 3.3114,
+          "start": 3.9019,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -2559,11 +2559,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 6.6333
+          "end": 7.9333
         },
         {
           "id": "S03-L03",
-          "start": 7.3353,
+          "start": 8.6353,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -2607,11 +2607,11 @@
             ]
           },
           "source": "backdrop",
-          "end": 11.4333
+          "end": 12.7333
         },
         {
           "id": "S04-L03",
-          "start": 11.4333,
+          "start": 12.7333,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -2889,11 +2889,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S05-L03",
-          "start": 14.7333,
+          "start": 16.0,
           "layer": {
             "fx": "comic-bubble",
             "style": "extracted_overlay",
@@ -2922,11 +2922,11 @@
             "hold_highlight": true
           },
           "source": "backdrop",
-          "end": 18.5667
+          "end": 19.8333
         },
         {
           "id": "S07-L03",
-          "start": 25.211,
+          "start": 26.5344,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -2970,11 +2970,11 @@
             ]
           },
           "source": "backdrop",
-          "end": 28.0667
+          "end": 29.4333
         },
         {
           "id": "S08-L03",
-          "start": 31.5421,
+          "start": 32.9087,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -3012,11 +3012,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         },
         {
           "id": "S09-L03",
-          "start": 35.87,
+          "start": 37.1841,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -3060,11 +3060,11 @@
             ]
           },
           "source": "backdrop",
-          "end": 40.8
+          "end": 41.6
         },
         {
           "id": "S10-L03",
-          "start": 41.0743,
+          "start": 41.8419,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -3204,7 +3204,7 @@
             ]
           },
           "source": "backdrop",
-          "end": 45.6
+          "end": 45.8667
         }
       ]
     },
@@ -3214,7 +3214,7 @@
       "clips": [
         {
           "id": "S01-L04",
-          "start": 0.2157,
+          "start": 0.2539,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -3436,11 +3436,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 3.2
+          "end": 3.7667
         },
         {
           "id": "S02-L04",
-          "start": 3.3114,
+          "start": 3.9019,
           "layer": {
             "fx": "comic-bubble",
             "style": "extracted_overlay",
@@ -3463,11 +3463,11 @@
             "pop_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 6.6333
+          "end": 7.9333
         },
         {
           "id": "S03-L04",
-          "start": 6.8493,
+          "start": 8.1493,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -3520,11 +3520,11 @@
             ]
           },
           "source": "backdrop",
-          "end": 11.4333
+          "end": 12.7333
         },
         {
           "id": "S04-L04",
-          "start": 11.4333,
+          "start": 12.7333,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -3802,11 +3802,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S05-L04",
-          "start": 14.7333,
+          "start": 16.0,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -3845,11 +3845,11 @@
             "blend": "screen"
           },
           "source": "backdrop",
-          "end": 18.5667
+          "end": 19.8333
         },
         {
           "id": "S07-L04",
-          "start": 24.8546,
+          "start": 26.1726,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -3896,17 +3896,17 @@
                 "ease": "linear"
               },
               {
-                "t": 4.3995,
+                "t": 4.4662,
                 "scale": 1.02
               }
             ]
           },
           "source": "backdrop",
-          "end": 28.0667
+          "end": 29.4333
         },
         {
           "id": "S08-L04",
-          "start": 31.5421,
+          "start": 32.9087,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -3944,11 +3944,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         },
         {
           "id": "S09-L04",
-          "start": 35.5464,
+          "start": 36.8943,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -3995,17 +3995,17 @@
                 "ease": "linear"
               },
               {
-                "t": 5.4329,
+                "t": 4.8663,
                 "scale": 1.02
               }
             ]
           },
           "source": "backdrop",
-          "end": 40.8
+          "end": 41.6
         },
         {
           "id": "S10-L04",
-          "start": 41.0743,
+          "start": 41.8419,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -4140,7 +4140,7 @@
             "enter_scale": 0.85
           },
           "source": "backdrop",
-          "end": 45.6
+          "end": 45.8667
         }
       ]
     },
@@ -4150,7 +4150,7 @@
       "clips": [
         {
           "id": "S02-L05",
-          "start": 3.3114,
+          "start": 3.9019,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -4189,11 +4189,11 @@
             "blend": "screen"
           },
           "source": "backdrop",
-          "end": 6.6333
+          "end": 7.9333
         },
         {
           "id": "S03-L05",
-          "start": 6.7773,
+          "start": 8.0773,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -4471,11 +4471,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 11.4333
+          "end": 12.7333
         },
         {
           "id": "S04-L05",
-          "start": 11.4333,
+          "start": 12.7333,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -4753,11 +4753,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S05-L05",
-          "start": 15.0039,
+          "start": 16.2706,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -4979,11 +4979,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 18.5667
+          "end": 19.8333
         },
         {
           "id": "S08-L05",
-          "start": 31.5421,
+          "start": 32.9087,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -5021,11 +5021,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         },
         {
           "id": "S09-L05",
-          "start": 36.0498,
+          "start": 37.3452,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -5069,11 +5069,11 @@
             ]
           },
           "source": "backdrop",
-          "end": 40.8
+          "end": 41.6
         },
         {
           "id": "S10-L05",
-          "start": 41.28,
+          "start": 42.0233,
           "layer": {
             "fx": "comic-bubble",
             "style": "extracted_overlay",
@@ -5096,13 +5096,13 @@
             "pop_seconds": 0.0,
             "target_phrase": "Lấy chồng sẽ rõ",
             "target_span": [
-              0.48,
+              0.4233,
               "end"
             ],
             "hold_highlight": true
           },
           "source": "backdrop",
-          "end": 45.6
+          "end": 45.8667
         }
       ]
     },
@@ -5112,7 +5112,7 @@
       "clips": [
         {
           "id": "S02-L06",
-          "start": 3.4784,
+          "start": 4.1045,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -5334,11 +5334,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 6.6333
+          "end": 7.9333
         },
         {
           "id": "S03-L06",
-          "start": 6.7773,
+          "start": 8.0773,
           "layer": {
             "fx": "comic-bubble",
             "style": "extracted_overlay",
@@ -5361,11 +5361,11 @@
             "pop_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 11.4333
+          "end": 12.7333
         },
         {
           "id": "S04-L06",
-          "start": 11.4333,
+          "start": 12.7333,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -5643,11 +5643,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S05-L06",
-          "start": 15.0039,
+          "start": 16.2706,
           "layer": {
             "fx": "comic-bubble",
             "style": "extracted_overlay",
@@ -5670,11 +5670,11 @@
             "pop_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 18.5667
+          "end": 19.8333
         },
         {
           "id": "S08-L06",
-          "start": 32.1134,
+          "start": 33.48,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -5712,11 +5712,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         },
         {
           "id": "S09-L06",
-          "start": 35.7262,
+          "start": 37.0553,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -5763,17 +5763,17 @@
                 "ease": "linear"
               },
               {
-                "t": 5.4329,
+                "t": 4.8663,
                 "scale": 1.02
               }
             ]
           },
           "source": "backdrop",
-          "end": 40.8
+          "end": 41.6
         },
         {
           "id": "S10-L06",
-          "start": 41.28,
+          "start": 42.0233,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -5812,7 +5812,7 @@
             "blend": "screen"
           },
           "source": "backdrop",
-          "end": 45.6
+          "end": 45.8667
         }
       ]
     },
@@ -5822,7 +5822,7 @@
       "clips": [
         {
           "id": "S03-L07",
-          "start": 6.7773,
+          "start": 8.0773,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -5861,11 +5861,11 @@
             "blend": "screen"
           },
           "source": "backdrop",
-          "end": 11.4333
+          "end": 12.7333
         },
         {
           "id": "S04-L07",
-          "start": 11.4333,
+          "start": 12.7333,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -6143,11 +6143,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S05-L07",
-          "start": 15.0039,
+          "start": 16.2706,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -6186,11 +6186,11 @@
             "blend": "screen"
           },
           "source": "backdrop",
-          "end": 18.5667
+          "end": 19.8333
         },
         {
           "id": "S08-L07",
-          "start": 32.1134,
+          "start": 33.48,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -6228,11 +6228,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         },
         {
           "id": "S09-L07",
-          "start": 36.8888,
+          "start": 38.0967,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -6276,11 +6276,11 @@
             ]
           },
           "source": "backdrop",
-          "end": 40.8
+          "end": 41.6
         },
         {
           "id": "S10-L07",
-          "start": 41.4857,
+          "start": 42.2047,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -6502,7 +6502,7 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 45.6
+          "end": 45.8667
         }
       ]
     },
@@ -6512,7 +6512,7 @@
       "clips": [
         {
           "id": "S03-L08",
-          "start": 6.9933,
+          "start": 8.2933,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -6734,11 +6734,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 11.4333
+          "end": 12.7333
         },
         {
           "id": "S04-L08",
-          "start": 11.4333,
+          "start": 12.7333,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -7016,11 +7016,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S05-L08",
-          "start": 15.2745,
+          "start": 16.5412,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -7299,11 +7299,11 @@
             "enter_scale": 0.85
           },
           "source": "backdrop",
-          "end": 18.5667
+          "end": 19.8333
         },
         {
           "id": "S08-L08",
-          "start": 28.1143,
+          "start": 29.4809,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -7587,11 +7587,11 @@
             ]
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         },
         {
           "id": "S09-L08",
-          "start": 36.5652,
+          "start": 37.8068,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -7630,11 +7630,11 @@
             "enter_scale": 0.85
           },
           "source": "backdrop",
-          "end": 40.8
+          "end": 41.6
         },
         {
           "id": "S10-L08",
-          "start": 41.8971,
+          "start": 42.5676,
           "layer": {
             "fx": "comic-bubble",
             "style": "extracted_overlay",
@@ -7657,7 +7657,7 @@
             "pop_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 45.6
+          "end": 45.8667
         }
       ]
     },
@@ -7667,7 +7667,7 @@
       "clips": [
         {
           "id": "S04-L09",
-          "start": 11.4333,
+          "start": 12.7333,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -7945,11 +7945,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S05-L09",
-          "start": 15.4098,
+          "start": 16.6765,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -8228,11 +8228,11 @@
             "enter_scale": 0.85
           },
           "source": "backdrop",
-          "end": 18.5667
+          "end": 19.8333
         },
         {
           "id": "S08-L09",
-          "start": 28.1143,
+          "start": 29.4809,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -8815,11 +8815,11 @@
             "enter_scale": 0.85
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         },
         {
           "id": "S10-L09",
-          "start": 41.8971,
+          "start": 42.5676,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -8858,7 +8858,7 @@
             "blend": "screen"
           },
           "source": "backdrop",
-          "end": 45.6
+          "end": 45.8667
         }
       ]
     },
@@ -8868,7 +8868,7 @@
       "clips": [
         {
           "id": "S04-L10",
-          "start": 11.4333,
+          "start": 12.7333,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -9146,11 +9146,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S05-L10",
-          "start": 15.518,
+          "start": 16.7847,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -9429,11 +9429,11 @@
             "enter_scale": 0.85
           },
           "source": "backdrop",
-          "end": 18.5667
+          "end": 19.8333
         },
         {
           "id": "S08-L10",
-          "start": 28.1143,
+          "start": 29.4809,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -9712,11 +9712,11 @@
             "enter_scale": 0.85
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         },
         {
           "id": "S10-L10",
-          "start": 42.4457,
+          "start": 43.0514,
           "layer": {
             "fx": "comic-bubble",
             "style": "extracted_overlay",
@@ -9739,13 +9739,13 @@
             "pop_seconds": 0.0,
             "target_phrase": "Tác giả: Vũ Trọng Phụng",
             "target_span": [
-              1.6457,
+              1.4514,
               "end"
             ],
             "hold_highlight": true
           },
           "source": "backdrop",
-          "end": 45.6
+          "end": 45.8667
         }
       ]
     },
@@ -9755,7 +9755,7 @@
       "clips": [
         {
           "id": "S04-L11",
-          "start": 11.4333,
+          "start": 12.7333,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -10033,11 +10033,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S05-L11",
-          "start": 15.6263,
+          "start": 16.893,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -10316,11 +10316,11 @@
             "enter_scale": 0.85
           },
           "source": "backdrop",
-          "end": 18.5667
+          "end": 19.8333
         },
         {
           "id": "S08-L11",
-          "start": 28.2285,
+          "start": 29.5951,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -10454,11 +10454,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         },
         {
           "id": "S10-L11",
-          "start": 42.4457,
+          "start": 43.0514,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -10497,7 +10497,7 @@
             "blend": "screen"
           },
           "source": "backdrop",
-          "end": 45.6
+          "end": 45.8667
         }
       ]
     },
@@ -10507,7 +10507,7 @@
       "clips": [
         {
           "id": "S04-L12",
-          "start": 11.4333,
+          "start": 12.7333,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -10785,11 +10785,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S08-L12",
-          "start": 28.2285,
+          "start": 29.5951,
           "layer": {
             "fx": "comic-bubble",
             "style": "extracted_overlay",
@@ -10812,7 +10812,7 @@
             "pop_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         }
       ]
     },
@@ -10822,7 +10822,7 @@
       "clips": [
         {
           "id": "S04-L13",
-          "start": 11.4333,
+          "start": 12.7333,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -11100,11 +11100,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S08-L13",
-          "start": 28.2285,
+          "start": 29.5951,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -11143,7 +11143,7 @@
             "blend": "screen"
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         }
       ]
     },
@@ -11153,7 +11153,7 @@
       "clips": [
         {
           "id": "S04-L14",
-          "start": 11.4333,
+          "start": 12.7333,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -11431,11 +11431,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S08-L14",
-          "start": 29.4949,
+          "start": 30.8615,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -11719,7 +11719,7 @@
             ]
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         }
       ]
     },
@@ -11729,7 +11729,7 @@
       "clips": [
         {
           "id": "S04-L15",
-          "start": 11.4333,
+          "start": 12.7333,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -12007,11 +12007,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S08-L15",
-          "start": 29.4949,
+          "start": 30.8615,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -12594,7 +12594,7 @@
             "enter_scale": 0.85
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         }
       ]
     },
@@ -12604,7 +12604,7 @@
       "clips": [
         {
           "id": "S04-L16",
-          "start": 11.4333,
+          "start": 12.7333,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -12882,11 +12882,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S08-L16",
-          "start": 29.4949,
+          "start": 30.8615,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -13165,7 +13165,7 @@
             "enter_scale": 0.85
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         }
       ]
     },
@@ -13175,7 +13175,7 @@
       "clips": [
         {
           "id": "S04-L17",
-          "start": 11.4333,
+          "start": 12.7333,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -13453,11 +13453,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S08-L17",
-          "start": 29.6092,
+          "start": 30.9758,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -13591,7 +13591,7 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         }
       ]
     },
@@ -13601,7 +13601,7 @@
       "clips": [
         {
           "id": "S04-L18",
-          "start": 11.4333,
+          "start": 12.7333,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -13879,11 +13879,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S08-L18",
-          "start": 29.6092,
+          "start": 30.9758,
           "layer": {
             "fx": "comic-bubble",
             "style": "extracted_overlay",
@@ -13906,7 +13906,7 @@
             "pop_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         }
       ]
     },
@@ -13916,7 +13916,7 @@
       "clips": [
         {
           "id": "S04-L19",
-          "start": 11.4333,
+          "start": 12.7333,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -14194,11 +14194,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S08-L19",
-          "start": 29.6092,
+          "start": 30.9758,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -14237,7 +14237,7 @@
             "blend": "screen"
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         }
       ]
     },
@@ -14247,7 +14247,7 @@
       "clips": [
         {
           "id": "S04-L20",
-          "start": 11.8152,
+          "start": 13.1114,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -14291,11 +14291,11 @@
             ]
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S08-L20",
-          "start": 30.6852,
+          "start": 32.0518,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -14579,7 +14579,7 @@
             ]
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         }
       ]
     },
@@ -14589,7 +14589,7 @@
       "clips": [
         {
           "id": "S04-L21",
-          "start": 11.4333,
+          "start": 12.7333,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -14636,17 +14636,17 @@
                 "ease": "linear"
               },
               {
-                "t": 3.2996,
+                "t": 3.2663,
                 "scale": 1.02
               }
             ]
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S08-L21",
-          "start": 30.6852,
+          "start": 32.0518,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -15229,7 +15229,7 @@
             "enter_scale": 0.85
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         }
       ]
     },
@@ -15239,7 +15239,7 @@
       "clips": [
         {
           "id": "S04-L22",
-          "start": 12.3102,
+          "start": 13.6014,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -15283,11 +15283,11 @@
             ]
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S08-L22",
-          "start": 30.6852,
+          "start": 32.0518,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -15566,7 +15566,7 @@
             "enter_scale": 0.85
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         }
       ]
     },
@@ -15576,7 +15576,7 @@
       "clips": [
         {
           "id": "S04-L23",
-          "start": 11.9283,
+          "start": 13.2233,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -15615,11 +15615,11 @@
             "enter_scale": 0.85
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S08-L23",
-          "start": 30.7994,
+          "start": 32.166,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -15753,7 +15753,7 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         }
       ]
     },
@@ -15763,7 +15763,7 @@
       "clips": [
         {
           "id": "S04-L24",
-          "start": 12.4233,
+          "start": 13.7133,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -15807,11 +15807,11 @@
             ]
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S08-L24",
-          "start": 30.7994,
+          "start": 32.166,
           "layer": {
             "fx": "comic-bubble",
             "style": "extracted_overlay",
@@ -15834,7 +15834,7 @@
             "pop_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         }
       ]
     },
@@ -15844,7 +15844,7 @@
       "clips": [
         {
           "id": "S04-L25",
-          "start": 12.4233,
+          "start": 13.7133,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -15883,11 +15883,11 @@
             "enter_scale": 0.85
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S08-L25",
-          "start": 30.7994,
+          "start": 32.166,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -15926,7 +15926,7 @@
             "blend": "screen"
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         }
       ]
     },
@@ -15936,7 +15936,7 @@
       "clips": [
         {
           "id": "S04-L26",
-          "start": 12.6355,
+          "start": 13.9234,
           "layer": {
             "fx": "comic-bubble",
             "style": "extracted_overlay",
@@ -15959,11 +15959,11 @@
             "pop_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S08-L26",
-          "start": 31.5421,
+          "start": 32.9087,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -16247,7 +16247,7 @@
             ]
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         }
       ]
     },
@@ -16257,7 +16257,7 @@
       "clips": [
         {
           "id": "S04-L27",
-          "start": 12.6355,
+          "start": 13.9234,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -16296,11 +16296,11 @@
             "blend": "screen"
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S08-L27",
-          "start": 31.5421,
+          "start": 32.9087,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -16883,7 +16883,7 @@
             "enter_scale": 0.85
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         }
       ]
     },
@@ -16893,7 +16893,7 @@
       "clips": [
         {
           "id": "S04-L28",
-          "start": 11.5465,
+          "start": 12.8454,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -17171,11 +17171,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S08-L28",
-          "start": 31.5421,
+          "start": 32.9087,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -17454,7 +17454,7 @@
             "enter_scale": 0.85
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         }
       ]
     },
@@ -17464,7 +17464,7 @@
       "clips": [
         {
           "id": "S04-L29",
-          "start": 11.5465,
+          "start": 12.8454,
           "layer": {
             "fx": "comic-bubble",
             "style": "extracted_overlay",
@@ -17487,11 +17487,11 @@
             "pop_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S08-L29",
-          "start": 31.6564,
+          "start": 33.023,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -17625,7 +17625,7 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         }
       ]
     },
@@ -17635,7 +17635,7 @@
       "clips": [
         {
           "id": "S04-L30",
-          "start": 11.5465,
+          "start": 12.8454,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -17674,11 +17674,11 @@
             "blend": "screen"
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S08-L30",
-          "start": 31.6564,
+          "start": 33.023,
           "layer": {
             "fx": "comic-bubble",
             "style": "extracted_overlay",
@@ -17701,7 +17701,7 @@
             "pop_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         }
       ]
     },
@@ -17711,7 +17711,7 @@
       "clips": [
         {
           "id": "S04-L31",
-          "start": 11.7162,
+          "start": 13.0134,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -17933,11 +17933,11 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 14.7333
+          "end": 16.0
         },
         {
           "id": "S08-L31",
-          "start": 31.6564,
+          "start": 33.023,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -17976,7 +17976,7 @@
             "blend": "screen"
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         }
       ]
     },
@@ -17986,7 +17986,7 @@
       "clips": [
         {
           "id": "S08-L32",
-          "start": 32.1134,
+          "start": 33.48,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -18270,7 +18270,7 @@
             ]
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         }
       ]
     },
@@ -18280,7 +18280,7 @@
       "clips": [
         {
           "id": "S08-L33",
-          "start": 32.1134,
+          "start": 33.48,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -18863,7 +18863,7 @@
             "enter_scale": 0.85
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         }
       ]
     },
@@ -18873,7 +18873,7 @@
       "clips": [
         {
           "id": "S08-L34",
-          "start": 32.1134,
+          "start": 33.48,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -19152,7 +19152,7 @@
             "enter_scale": 0.85
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         }
       ]
     },
@@ -19162,7 +19162,7 @@
       "clips": [
         {
           "id": "S08-L35",
-          "start": 32.2277,
+          "start": 33.5943,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -19296,7 +19296,7 @@
             "enter_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         }
       ]
     },
@@ -19306,7 +19306,7 @@
       "clips": [
         {
           "id": "S08-L36",
-          "start": 32.2277,
+          "start": 33.5943,
           "layer": {
             "fx": "comic-bubble",
             "style": "extracted_overlay",
@@ -19329,7 +19329,7 @@
             "pop_seconds": 0.0
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         }
       ]
     },
@@ -19339,7 +19339,7 @@
       "clips": [
         {
           "id": "S08-L37",
-          "start": 32.2277,
+          "start": 33.5943,
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -19378,7 +19378,7 @@
             "blend": "screen"
           },
           "source": "backdrop",
-          "end": 35.3667
+          "end": 36.7333
         }
       ]
     },
@@ -19389,10 +19389,10 @@
         {
           "id": "BGM",
           "sound": "../../long/vi/bgm/BGM-02_piano-cello-history-take1.mp3",
-     "loop": true,
-          "start": 3.2,
+          "loop": true,
+          "start": 3.7666666666666666,
           "duration": "end",
-     "below_voice_db": 26,
+          "below_voice_db": 18,
           "fade_in": 1.0,
           "fade_out": 2.0
         }

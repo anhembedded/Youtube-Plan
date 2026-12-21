@@ -1,7 +1,7 @@
 # 05b — Hồ sơ Sản xuất Giọng đọc · Làm Đĩ · Short
 
 - **Ngày lập:** 2026-12-22
-- **Trạng thái:** 🟡 Đã sinh 10 câu (2026-12-22), chờ owner nghe duyệt. Flow ElevenLabs `hTpSkgUhNJOYVtUqTz2K`, 324 credit, mỗi câu một take
+- **Trạng thái:** 🟡 Đã gen lại `T01`, `T02`, `T05`, `T07`, `T09`, `T10` theo QC (2026-12-22), chờ owner nghe duyệt. Flow ElevenLabs `hTpSkgUhNJOYVtUqTz2K`, thêm khoảng 180 credit cho 6 câu gen lại, 324 credit ở lượt đầu, mỗi câu một take
 - **Kịch bản đối chiếu:** [05_SCRIPT.md](05_SCRIPT.md), đồng bộ 1:1 mọi `T-ID`
 - **Theo:** [diễn xuất giọng của kênh](../../../../Channel/Voice-Acting-and-Sound-Direction.md), [chuẩn giọng cảm xúc](../../../../Channel/Voice-Emotion-Standard.md), [rules/03](../../../../rules/03_STYLE_GUIDE.md)
 
@@ -125,10 +125,6 @@ Chặng một: tuổi dậy thì. Bắt đầu từ nhà Huyền.
 ```text
 [dryly] Lấy chồng sẽ rõ — đừng hỏi, cứ nhắm mắt… bước vào.
 ```
-
-## 5a. Cần gen lại (lời chỉ đạo đã đổi theo QC 2026-12-22)
-
-`T01`, `T02`, `T05`, `T07`, `T09`, `T10`. Tệp trong `voice/` còn là take theo chỉ đạo cũ. Gen thử trước: `T01`, `T02`, `T09`.
 
 ## 5. Kiểm sau khi gen
 
