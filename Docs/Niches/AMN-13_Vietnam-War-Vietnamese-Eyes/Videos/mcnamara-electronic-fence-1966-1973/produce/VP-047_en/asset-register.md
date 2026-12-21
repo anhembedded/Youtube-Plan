@@ -108,7 +108,7 @@
 | VF-19 | `../../long/en/assets/clips/VF-19_dmz-phu-bai-1971_34325.mp4` | Archive.org / NARA FedFlix (`CC0`) | Public domain (PD-USGov / CC0) | 2026-12-21 |
 | PL-216 | `plates/bg_VA-20_dark_museum.jpg` | In-house Dark Cinematic composite from VA-20 (CC BY-SA 2.0, Wikimedia Commons) | In-house | 2026-12-21 |
 | PL-217 | `plates/ANIM_B16_CHART.mp4` | In-house animated 1080p data chart (Air & Space Forces 2004 figures) | In-house | 2026-12-21 |
-| VA-27 | `plates/bg_VA-27_nguyen-ba-tong.jpg` | Báo Cựu Chiến Binh Việt Nam (`cuuchienbinh.vn/anh-hung-nguyen-ba-tong-va-cay-nhiet-doi-d31380.html`, owner confirmed Tier C permission 2026-12-21) | In-house | 2026-12-21 |
+| VA-27 | `plates/bg_VA-27_nguyen-ba-tong.jpg` | Báo Cựu Chiến Binh Việt Nam (`cuuchienbinh.vn/anh-hung-nguyen-ba-tong-va-cay-nhiet-doi-d31380.html`, owner approved 2026-12-21) | In-house | 2026-12-21 |
 | BGM-02 | `repo:Docs/Resources/Audio/BGM/BGM-02` | Shared repo BGM library (Piano & Cello History, cleared) | In-house | 2026-12-21 |
 | BGM-09 | `repo:Docs/Resources/Audio/BGM/BGM-09` | Shared repo BGM library (Tense Build, cleared) | In-house | 2026-12-21 |
 | BGM-10 | `repo:Docs/Resources/Audio/BGM/BGM-10` | Shared repo BGM library (Office at Night, cleared) | In-house | 2026-12-21 |

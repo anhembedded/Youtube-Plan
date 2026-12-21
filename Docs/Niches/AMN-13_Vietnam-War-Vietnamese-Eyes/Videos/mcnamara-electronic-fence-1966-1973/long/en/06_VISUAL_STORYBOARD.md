@@ -1,7 +1,7 @@
 # 06 — Phân cảnh & Thiết kế Hình ảnh (Visual Storyboard — Bản dài 16:9)
 <!-- LAYOUT: SECTIONS — không dùng bảng Markdown; dùng tiểu mục `###` và gạch đầu dòng (D-237, tables_to_sections.py) -->
 
-> **Cập nhật đồng bộ v3 (`2026-12-21`, `DEF-02`):** Track hình thực tế trong [`produce/VP-047_en/timeline.json`](../../../produce/VP-047_en/timeline.json) (`81` clips, sinh bởi `rebuild_v2.py`) đã thay thế toàn bộ đoạn phim lệch (`VF-02/06/07/09/13`, `VF-10 5–15 s` có thi thể, `VF-12 0–80 s`) bằng `7` đoạn `CC0` NARA/DoD mới (`VF-15a..d` *Bugging the Battlefield*, `VF-16` McNamara, `VF-17` Thailand, `VF-19` DMZ) + `11` ảnh hiện vật `VA-*` (đài bán dẫn, `ADSID` bảo tàng USAF, `IBM 360/65`, `EC-121R`, `Operation Niagara`, xe đạp thồ/Trường Sơn). Chi tiết kiểm khung ghi tại [`assets/MANIFEST.md`](assets/MANIFEST.md) §3.
+> **Cập nhật đồng bộ v3 (`2026-12-21`, `DEF-02`):** Track hình thực tế trong [`produce/VP-047_en/timeline.json`](../../produce/VP-047_en/timeline.json) (`81` clips, sinh bởi `rebuild_v2.py`) đã thay thế toàn bộ đoạn phim lệch (`VF-02/06/07/09/13`, `VF-10 5–15 s` có thi thể, `VF-12 0–80 s`) bằng `7` đoạn `CC0` NARA/DoD mới (`VF-15a..d` *Bugging the Battlefield*, `VF-16` McNamara, `VF-17` Thailand, `VF-19` DMZ) + `11` ảnh hiện vật `VA-*` (đài bán dẫn, `ADSID` bảo tàng USAF, `IBM 360/65`, `EC-121R`, `Operation Niagara`, xe đạp thồ/Trường Sơn). Chi tiết kiểm khung ghi tại [`assets/MANIFEST.md`](assets/MANIFEST.md) §3.
 
 <!-- SCHEMA: VISUAL_STORYBOARD_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, LANG_ROLE, NICHE_NAME, DATE, STATUS -->
