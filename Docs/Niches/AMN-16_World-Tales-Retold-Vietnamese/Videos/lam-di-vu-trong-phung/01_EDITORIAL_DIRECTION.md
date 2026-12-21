@@ -5,13 +5,16 @@
 - **Ngách:** AMN-16 kể chuyện người lớn entertainment-first + AMN-15 comic-panel/neo nhân vật/mốc tiến độ/thẻ câu hỏi.
 - **Hình thức:** ảnh tĩnh comic-panel, cắt/đổi layout 4–8 giây, master không chữ, vùng sub sạch, một lớp chữ chính.
 - **An toàn:** not made for kids, AI disclosure Yes, kể bằng ám chỉ văn học, không hình gợi dục/trần trụi, thumbnail không câu view nhạy cảm.
-- **Trạng thái:** tiền sản xuất, chưa render, chờ chủ kênh duyệt kịch bản khung + neo + mẫu giọng.
+- **Trạng thái:** đã chốt test v11 và bộ hình dọc; chưa dựng toàn tập. Repo **chưa có** giọng từng câu, nhạc, phụ đề, timeline, script dựng và tranh cảnh không chữ.
 
 ## File
 
 - [Hồ sơ nguồn và bản quyền](02_SOURCE_DOSSIER.md)
 - [Cốt truyện và nhân vật](long/04_STORY_ARCHITECTURE.md)
-- [Kịch bản khung 64 cảnh](long/vi/05_SCRIPT.md)
+- [Kịch bản khung 64 cảnh](long/Khung-64-canh.md)
+- [Kịch bản lời thoại 64 cảnh](long/vi/05_SCRIPT.md), [kịch bản gốc v2](long/vi/Kich-ban-goc-v2.md)
+- [Chốt hình dọc](owner-review/Chot-hinh-doc-sach.md), [mục lục SHA-256 của media](assets/SHA256SUMS.tsv)
+- Đề xuất: [rule inset](proposals/Rule-inset-panel-tien-do.md), [nghiên cứu diễn đạt](proposals/Nghien-cuu-dien-dat-AMN15.md)
 - [Neo nhân vật và vật dụng](assets/Neo-nhan-vat-vat-dung-1930.md)
 - [Khóa giọng](long/vi/Khoa-giong.md)
 - [Chốt test v11](owner-review/Chot-test-v11.md)
