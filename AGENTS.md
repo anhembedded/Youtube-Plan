@@ -6,6 +6,7 @@ The AI rules, skills and templates live in `.agents/` and are shared with other 
 
 @.agents/rules/constitution.md
 @.agents/rules/image-generation.md
+@.agents/rules/elevenlabs-audio.md
 
 ## How the work is organised (accepted in Tasks/proposal/PRO-001.md)
 - **Two levels.** The project lives in `Docs/` (Clarify, Approach, Discover, De-risk, Plan, project decisions; index `Docs/README.md`). The work lives in `Tasks/` (proposals, epics, tasks; board `Tasks/README.md`).

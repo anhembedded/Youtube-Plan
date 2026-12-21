@@ -17,6 +17,7 @@ Welcome to the **YouTube-Plan** workspace. This repository manages the plans, de
 Detailed project rules and guidelines are maintained in [.agents/rules/](.agents/rules):
 - **Constitution**: [constitution.md](.agents/rules/constitution.md)
 - **Image Generation**: [image-generation.md](.agents/rules/image-generation.md) *(Gemini/AI assistants MUST NOT generate images; output prompt + reference image paths for the Owner to generate)*
+- **ElevenLabs Audio**: [elevenlabs-audio.md](.agents/rules/elevenlabs-audio.md) *(`eleven_v4` only, acting-only tags, `eleven_music_v2_5` instrumental, Tier C credits)*
 - **Document Rules**: [document-rules.md](.agents/rules/document-rules.md)
 - **AI Glossary**: [ai-glossary.md](.agents/rules/ai-glossary.md)
 - **Project Context**: [project-context.md](.agents/rules/project-context.md)
