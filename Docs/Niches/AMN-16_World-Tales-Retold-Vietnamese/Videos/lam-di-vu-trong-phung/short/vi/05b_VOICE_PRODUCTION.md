@@ -1,7 +1,7 @@
 # 05b — Hồ sơ Sản xuất Giọng đọc · Làm Đĩ · Short
 
 - **Ngày lập:** 2026-12-22
-- **Trạng thái:** 🟡 Draft, chưa sinh âm thanh
+- **Trạng thái:** 🟡 Đã sinh 10 câu (2026-12-22), chờ owner nghe duyệt. Flow ElevenLabs `hTpSkgUhNJOYVtUqTz2K`, 324 credit, mỗi câu một take
 - **Kịch bản đối chiếu:** [05_SCRIPT.md](05_SCRIPT.md), đồng bộ 1:1 mọi `T-ID`
 - **Theo:** [diễn xuất giọng của kênh](../../../../Channel/Voice-Acting-and-Sound-Direction.md), [chuẩn giọng cảm xúc](../../../../Channel/Voice-Emotion-Standard.md), [rules/03](../../../../rules/03_STYLE_GUIDE.md)
 
@@ -21,7 +21,7 @@
 | HUYỀN | **Trinh - Warm, Friendly, Southern Female** (owner chọn) | 1 |
 | MẸ HUYỀN | **Huong - Calm, Soft, Friendly** (owner chọn) | 1 |
 
-Voice ID của ba giọng: ghi vào đây khi tra được trên ElevenLabs.
+Voice ID: Dam `0goNmsdkNU7fdX3pmaeV` (giọng miền Nam), Trinh `wNIlvivdKWrH2EYecesx` (miền Nam), Huong `IYYlalNyqpU6NoT06HMv` (miền Bắc).
 
 - `Ai` ở `T03` là đại từ: giữ viết thường “Ai”, **không viết hoa cả từ** vì máy sẽ đọc thành “AI”.
 - `Huyền`, `Quý`: đúng thanh điệu. `khắc rõ` ở `T09`: không đọc lẫn “khác rõ”.

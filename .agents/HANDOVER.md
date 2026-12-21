@@ -1,12 +1,13 @@
 # Bàn giao AMN-16 Làm Đĩ short · 2026-12-22
 
-**Việc đang dở:** gen 10 câu giọng cho đoạn 35 giây rồi dựng lại `VP-098` theo giọng mới.
+**Việc đang dở:** owner nghe duyệt bản 45,6 giây dùng giọng ElevenLabs.
 
 ## Resume
-- **Đã kiểm:** `VP-098` dựng được bằng `video-make` (35,5 s, 1920×1080); `check_docs.py` OK; mọi thứ đã trên `main`.
-- **Chưa làm:** chưa gen giọng nào, chưa tốn credit; chưa nghe, chưa review độc lập.
-- **ElevenLabs:** plugin `elevenlabs@elevenlabs` đã cài cho Claude Code và Codex trên máy này; Claude Code đã đăng nhập (2026-12-22). Phiên mở trước đó phải `/reload-plugins` hoặc mở phiên mới.
-- **Bước tiếp:** gen theo [05b](../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/lam-di-vu-trong-phung/short/vi/05b_VOICE_PRODUCTION.md), lưu đúng tên vào `short/vi/voice/`.
+- **Đã xong:** 10 câu đã gen (flow `hTpSkgUhNJOYVtUqTz2K`, 324 credit) ở `short/vi/voice/`; bản đã cân mức ở `long/vi/voice/VO-11..20`; `VP-098` đã dựng lại, −14,1 LUFS.
+- **Chưa làm:** chưa ai nghe duyệt; chưa review độc lập; chưa có Publish-Pack; chưa có bản dọc.
+- **Đang vướng:** không. Claude Code đã đăng nhập ElevenLabs.
+- **Bước tiếp:** gen lại riêng câu owner chê, chép đè đúng tên, rồi dời mốc hình nếu thời lượng đổi.
+- **Nhạc:** `BGM-02` ở mức nhỏ hơn giọng 26 dB, mức to nhất `pack.json` cho phép (26–30 dB). Muốn nghe rõ hơn phải nới số này trong gói ngách, cần owner đồng ý.
 
 ## Giọng owner đã chọn (2026-12-22)
 - Người dẫn: `Dam - Narrator` (8 câu).
@@ -14,14 +15,13 @@
 - Mẹ Huyền: `Huong - Calm, Soft, Friendly` (`T09`).
 - Model `eleven_v4`, `stability` 0.42, `similarity_boost` 0.78, mỗi câu một tệp.
 
-## Khi có giọng, dựng lại VP-098
+## Dựng lại VP-098
 - Dự án: [timeline.json](../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/lam-di-vu-trong-phung/produce/VP-098_vi/timeline.json), [sổ tài sản](../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/lam-di-vu-trong-phung/long/vi/asset-register.md).
 - Lệnh: `PYTHONPATH=tools/vidkit python -m vidkit video-make <thư mục VP-098_vi>` (lệnh `./vidkit` không chạy trên máy này vì không có `python3`).
-- Sổ tài sản nằm ở `long/vi/`; tệp ngoài thư mục đó bị từ chối. Chép take mới vào `long/vi/voice/`, tên bắt đầu bằng mã `VO-nn`, thêm dòng vào sổ.
-- Đổi giọng là đổi thời lượng: clip `voice` tự nối (`after`), nhưng 10 clip `video` (`S01`–`S10`, mỗi cảnh một câu) và các clip `ui..` (`Snn-Lxx`) ghi giây tuyệt đối. Phải dời mốc từng cảnh theo câu của nó.
-- Đường tiếng cũ trộn sẵn giọng và nhạc; bản mới cần một clip `bgm` riêng (kho `Docs/Resources/Audio/BGM/`).
+- Sổ tài sản ở `long/vi/`; mọi tệp giọng, nhạc phải nằm dưới thư mục đó và có một dòng trong sổ.
+- Đổi thời lượng câu nào thì dời mốc clip `video` và `ui..` của cảnh đó (`Snn` ứng với câu `Tnn`); các mốc này ghi giây tuyệt đối.
 - Đừng dùng `group` hay `transition` trong timeline này: đã thử, mỗi cảnh mờ từ đen lên.
-- `build-manifest.json` để trong `build/` (không commit) vì bản này chưa để đăng và chưa có Publish-Pack.
+- Sau `video-make`, chuyển `build-manifest.json` vào `build/` (không commit) vì bản này chưa để đăng và chưa có Publish-Pack.
 
 ## Còn mở
 - Bản dọc 9:16 chưa dàn. Ảnh `canh-doc-*.webp` cháy chữ “Vùng phụ đề”.

@@ -15,6 +15,7 @@
 
 ## Resume (2026-12-22)
 - **Đã kiểm:** `VP-098` dựng được; hồ sơ short 10 câu khớp `05` và `05b`.
-- **Chưa làm:** gen giọng (Dam, Trinh, Huong), dựng lại theo giọng mới, review độc lập, QC, Publish-Pack.
-- **Đang vướng:** chưa có công cụ ElevenLabs trong phiên trợ lý; web chờ đăng nhập.
-- **Bước tiếp:** gen 10 tệp vào `short/vi/voice/`.
+- **Giọng mới:** đã gen 10 câu vào `short/vi/voice/` và dựng lại `VP-098` (45,6 s, nhạc `BGM-02` nhỏ hơn giọng 26 dB, −14,1 LUFS).
+- **Chưa làm:** owner nghe duyệt, review độc lập, QC, Publish-Pack, bản dọc 9:16.
+- **Đang vướng:** không.
+- **Bước tiếp:** owner xem bản 45,6 s, ghi câu nào cần gen lại.

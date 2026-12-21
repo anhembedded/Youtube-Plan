@@ -43,3 +43,14 @@ Giới hạn: giọng và nhạc đã trộn chung nên không sửa riêng đư
 | `VO-08` | Câu T08 (giọng và nhạc đã trộn) · `voice/VO-08_v11.wav` | Đường tiếng của Lam-Di-TEST-v11.mp4 (giọng tổng hợp, nhạc tự soạn theo ghi chú chốt test) | In-house |
 | `VO-09` | Câu T09 (giọng và nhạc đã trộn) · `voice/VO-09_v11.wav` | Đường tiếng của Lam-Di-TEST-v11.mp4 (giọng tổng hợp, nhạc tự soạn theo ghi chú chốt test) | In-house |
 | `VO-10` | Câu T10 (giọng và nhạc đã trộn) · `voice/VO-10_v11.wav` | Đường tiếng của Lam-Di-TEST-v11.mp4 (giọng tổng hợp, nhạc tự soạn theo ghi chú chốt test) | In-house |
+| `VO-11` | Câu T01, giọng riêng, đã cân mức · `voice/VO-11_T01_narrator_b01.wav` | ElevenLabs `eleven_v4`, 2026-12-22, flow `hTpSkgUhNJOYVtUqTz2K`; giọng theo 05b của bản short | In-house |
+| `VO-12` | Câu T02, giọng riêng, đã cân mức · `voice/VO-12_T02_narrator_b01.wav` | ElevenLabs `eleven_v4`, 2026-12-22, flow `hTpSkgUhNJOYVtUqTz2K`; giọng theo 05b của bản short | In-house |
+| `VO-13` | Câu T03, giọng riêng, đã cân mức · `voice/VO-13_T03_narrator_b01.wav` | ElevenLabs `eleven_v4`, 2026-12-22, flow `hTpSkgUhNJOYVtUqTz2K`; giọng theo 05b của bản short | In-house |
+| `VO-14` | Câu T04, giọng riêng, đã cân mức · `voice/VO-14_T04_narrator_b02.wav` | ElevenLabs `eleven_v4`, 2026-12-22, flow `hTpSkgUhNJOYVtUqTz2K`; giọng theo 05b của bản short | In-house |
+| `VO-15` | Câu T05, giọng riêng, đã cân mức · `voice/VO-15_T05_narrator_b02.wav` | ElevenLabs `eleven_v4`, 2026-12-22, flow `hTpSkgUhNJOYVtUqTz2K`; giọng theo 05b của bản short | In-house |
+| `VO-16` | Câu T06, giọng riêng, đã cân mức · `voice/VO-16_T06_narrator_b03.wav` | ElevenLabs `eleven_v4`, 2026-12-22, flow `hTpSkgUhNJOYVtUqTz2K`; giọng theo 05b của bản short | In-house |
+| `VO-17` | Câu T07, giọng riêng, đã cân mức · `voice/VO-17_T07_huyen_b03.wav` | ElevenLabs `eleven_v4`, 2026-12-22, flow `hTpSkgUhNJOYVtUqTz2K`; giọng theo 05b của bản short | In-house |
+| `VO-18` | Câu T08, giọng riêng, đã cân mức · `voice/VO-18_T08_narrator_b03.wav` | ElevenLabs `eleven_v4`, 2026-12-22, flow `hTpSkgUhNJOYVtUqTz2K`; giọng theo 05b của bản short | In-house |
+| `VO-19` | Câu T09, giọng riêng, đã cân mức · `voice/VO-19_T09_me_b04.wav` | ElevenLabs `eleven_v4`, 2026-12-22, flow `hTpSkgUhNJOYVtUqTz2K`; giọng theo 05b của bản short | In-house |
+| `VO-20` | Câu T10, giọng riêng, đã cân mức · `voice/VO-20_T10_narrator_b04.wav` | ElevenLabs `eleven_v4`, 2026-12-22, flow `hTpSkgUhNJOYVtUqTz2K`; giọng theo 05b của bản short | In-house |
+| `BGM-02` | Nhạc nền piano và cello · `bgm/BGM-02_piano-cello-history-take1.mp3` | Kho nhạc chung `Docs/Resources/Audio/BGM/` | In-house |
