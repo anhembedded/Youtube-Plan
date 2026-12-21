@@ -160,6 +160,12 @@
     },
     "VA-26": {
       "file": "plates/bg_VA-26.jpg"
+    },
+    "VA-20_DARK": {
+      "file": "plates/bg_VA-20_dark_museum.jpg"
+    },
+    "VA-27": {
+      "file": "plates/bg_VA-27_nguyen-ba-tong.jpg"
     }
   },
   "clips": {
@@ -176,11 +182,19 @@
     "VF-11": "../../long/en/assets/clips/VF-11_staff-film-report-66-19a_26968_excerpt.mp4",
     "VF-12": "../../long/en/assets/clips/VF-12_marines-65_23436_excerpt.mp4",
     "VF-13": "../../long/en/assets/clips/VF-13_staff-film-report-66-28a_26980_excerpt.mp4",
-    "VF-14": "../../long/en/assets/clips/VF-14_staff-film-report-66-25a_26977_excerpt.mp4"
+    "VF-14": "../../long/en/assets/clips/VF-14_staff-film-report-66-25a_26977_excerpt.mp4",
+    "VF-15a": "../../long/en/assets/clips/VF-15a_bugging-battlefield-p1_4524913.mp4",
+    "VF-15b": "../../long/en/assets/clips/VF-15b_bugging-battlefield-p2_4524913.mp4",
+    "VF-15c": "../../long/en/assets/clips/VF-15c_bugging-battlefield-p3_4524913.mp4",
+    "VF-15d": "../../long/en/assets/clips/VF-15d_bugging-battlefield-p4_4524913.mp4",
+    "VF-16": "../../long/en/assets/clips/VF-16_mcnamara-press-1967_32268.mp4",
+    "VF-17": "../../long/en/assets/clips/VF-17_thailand-vietnam-1967_653174.mp4",
+    "VF-19": "../../long/en/assets/clips/VF-19_dmz-phu-bai-1971_34325.mp4",
+    "ANIM_B16_CHART": "plates/ANIM_B16_CHART.mp4"
   },
   "loudness": {
-    "lufs": -14,
-    "true_peak_db": -1.5
+    "lufs": -14.0,
+    "true_peak_db": -2.5
   },
   "tracks": [
     {
@@ -188,13 +202,13 @@
       "kind": "video",
       "clips": [
         {
-          "id": "B01_01_VF-09",
+          "id": "B01_01_VF-15b_sensordrop",
           "start": 0.0,
-          "end": 16.95,
+          "end": 12.71,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-09",
-            "from": 45.0,
+            "clip": "VF-15b",
+            "from": 0.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -204,18 +218,62 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
         {
-          "id": "B01_02_VF-01",
-          "start": 16.95,
-          "end": 33.9,
+          "id": "B01_02_VF-15c_dials",
+          "start": 12.71,
+          "end": 25.42,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-01",
+            "clip": "VF-15c",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "B01_03_VF-15c_truck",
+          "start": 25.42,
+          "end": 38.14,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-15c",
+            "from": 140.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "B01_04_VF-15a_dmzmap",
+          "start": 38.14,
+          "end": 50.85,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-15a",
             "from": 65.0,
             "fit": "contain",
             "rect": [
@@ -226,76 +284,19 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
         {
-          "id": "B01_03_VF-12",
-          "start": 33.9,
-          "end": 50.85,
-          "layer": {
-            "fx": "footage-clip",
-            "clip": "VF-12",
-            "from": 0.0,
-            "fit": "contain",
-            "rect": [
-              0.0,
-              0.0,
-              1.0,
-              1.0
-            ],
-            "border": false,
-            "fade": [
-              0.2,
-              0.2
-            ]
-          }
-        },
-        {
-          "id": "B01_04_VF-14",
+          "id": "B01_05_VF-15c_f4_canopy",
           "start": 50.85,
-          "end": 67.8,
+          "end": 61.44,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-14",
-            "from": 44.0,
-            "fit": "contain",
-            "rect": [
-              0.0,
-              0.0,
-              1.0,
-              1.0
-            ],
-            "border": false,
-            "fade": [
-              0.2,
-              0.2
-            ]
-          }
-        },
-        {
-          "id": "B02_01_PL_B02_OPENING_TITLE",
-          "start": 67.8,
-          "end": 84.87,
-          "layer": {
-            "fx": "micro-push",
-            "picture": "PL_B02_OPENING_TITLE",
-            "dz": 0.0,
-            "source": "backdrop",
-            "enter": "fade"
-          }
-        },
-        {
-          "id": "B02_02_PL_MAP_OVERVIEW",
-          "start": 84.87,
-          "end": 101.94,
-          "layer": {
-            "fx": "footage-clip",
-            "clip": "MAP_B04",
-            "from": 0.0,
-            "speed": 0.709,
+            "clip": "VF-15c",
+            "from": 60.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -311,13 +312,13 @@
           }
         },
         {
-          "id": "B02_03_VF-03",
-          "start": 101.94,
-          "end": 119.0,
+          "id": "B01_06_VF-16_mcnamara",
+          "start": 61.44,
+          "end": 67.8,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-03",
-            "from": 0.0,
+            "clip": "VF-16",
+            "from": 20.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -327,19 +328,119 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
         {
-          "id": "B02_04_VF-11",
-          "start": 119.0,
+          "id": "B02_01_PL_B02_OPENING_TITLE",
+          "start": 67.8,
+          "end": 74.33,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL_B02_OPENING_TITLE",
+            "dz": 0.0,
+            "source": "In-house graphic plate",
+            "enter": "rise"
+          }
+        },
+        {
+          "id": "B02_02_VF-16_mcnamara",
+          "start": 74.33,
+          "end": 80.85,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-16",
+            "from": 45.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "B02_03_VF-15c_terminal",
+          "start": 80.85,
+          "end": 90.89,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-15c",
+            "from": 110.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "B02_04_VF-15b_f4load",
+          "start": 90.89,
+          "end": 100.93,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-15b",
+            "from": 135.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "B02_05_VF-15a_arrows",
+          "start": 100.93,
+          "end": 118.0,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-15a",
+            "from": 80.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "B02_06_VF-15a_airsys",
+          "start": 118.0,
           "end": 136.07,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-11",
-            "from": 39.0,
+            "clip": "VF-15a",
+            "from": 150.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -349,62 +450,18 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
         {
-          "id": "B03_01_VF-03",
+          "id": "B03_01_VF-04_hueys",
           "start": 136.07,
-          "end": 151.73,
+          "end": 152.24,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-03",
-            "from": 14.0,
-            "fit": "contain",
-            "rect": [
-              0.0,
-              0.0,
-              1.0,
-              1.0
-            ],
-            "border": false,
-            "fade": [
-              0.2,
-              0.2
-            ]
-          }
-        },
-        {
-          "id": "B03_02_VF-05",
-          "start": 151.73,
-          "end": 167.39,
-          "layer": {
-            "fx": "footage-clip",
-            "clip": "VF-05",
-            "from": 10.0,
-            "fit": "contain",
-            "rect": [
-              0.0,
-              0.0,
-              1.0,
-              1.0
-            ],
-            "border": false,
-            "fade": [
-              0.2,
-              0.2
-            ]
-          }
-        },
-        {
-          "id": "B03_03_VF-09",
-          "start": 167.39,
-          "end": 183.05,
-          "layer": {
-            "fx": "footage-clip",
-            "clip": "VF-09",
+            "clip": "VF-04",
             "from": 0.0,
             "fit": "contain",
             "rect": [
@@ -415,18 +472,18 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
         {
-          "id": "B03_04_VF-12",
-          "start": 183.05,
-          "end": 198.71,
+          "id": "B03_02_VF-15a_bombs",
+          "start": 152.24,
+          "end": 168.4,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-12",
+            "clip": "VF-15a",
             "from": 18.0,
             "fit": "contain",
             "rect": [
@@ -437,19 +494,19 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
         {
-          "id": "B04_01_VF-05",
-          "start": 198.71,
-          "end": 209.91,
+          "id": "B03_03_VF-11_jungle",
+          "start": 168.4,
+          "end": 183.56,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-05",
-            "from": 28.0,
+            "clip": "VF-11",
+            "from": 40.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -459,15 +516,59 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "B03_04_VF-03_convoy",
+          "start": 183.56,
+          "end": 198.71,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-03",
+            "from": 50.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "B04_01_VF-19_dmz",
+          "start": 198.71,
+          "end": 215.62,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-19",
+            "from": 50.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.0,
+              0.0
             ]
           }
         },
         {
           "id": "B04_02_MAP_ANIM",
-          "start": 209.91,
-          "end": 222.01,
+          "start": 215.62,
+          "end": 225.57,
           "layer": {
             "fx": "footage-clip",
             "clip": "MAP_B04",
@@ -487,13 +588,13 @@
           }
         },
         {
-          "id": "B04_03_VF-10",
-          "start": 222.01,
-          "end": 268.34,
+          "id": "B04_03_VF-15a_trailmap",
+          "start": 225.57,
+          "end": 248.45,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-10",
-            "from": 30.0,
+            "clip": "VF-15a",
+            "from": 70.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -503,8 +604,30 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "B04_04_VF-15c_recon",
+          "start": 248.45,
+          "end": 268.34,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-15c",
+            "from": 25.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.0,
+              0.0
             ]
           }
         },
@@ -516,18 +639,18 @@
             "fx": "micro-push",
             "picture": "PL_CH02",
             "dz": 0.0,
-            "source": "backdrop",
-            "enter": "fade"
+            "source": "In-house chapter slate",
+            "enter": "slide_right"
           }
         },
         {
-          "id": "B05_01_VF-14",
+          "id": "B05_01_VF-15a_sensors",
           "start": 273.34,
-          "end": 295.79,
+          "end": 295.45,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-14",
-            "from": 15.0,
+            "clip": "VF-15a",
+            "from": 115.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -537,19 +660,19 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
         {
-          "id": "B05_02_VF-04",
-          "start": 295.79,
-          "end": 318.23,
+          "id": "B05_02_VF-15b_f4load",
+          "start": 295.45,
+          "end": 317.56,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-04",
-            "from": 63.0,
+            "clip": "VF-15b",
+            "from": 135.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -559,19 +682,19 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
         {
-          "id": "B05_03_VF-11",
-          "start": 318.23,
+          "id": "B05_03_VF-16_mcnamara",
+          "start": 317.56,
           "end": 340.68,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-11",
-            "from": 0.0,
+            "clip": "VF-16",
+            "from": 75.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -581,19 +704,19 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
         {
-          "id": "B06_01_VF-11",
+          "id": "B06_01_VF-15b_drop",
           "start": 340.68,
-          "end": 366.4,
+          "end": 360.72,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-11",
-            "from": 12.0,
+            "clip": "VF-15b",
+            "from": 2.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -603,18 +726,29 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
         {
-          "id": "B06_02_VF-10",
-          "start": 366.4,
-          "end": 392.13,
+          "id": "B06_02_VA-03_op2e",
+          "start": 360.72,
+          "end": 378.76,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "VA-03",
+            "dz": 0.05,
+            "source": "U.S. Navy VO-67, 1967 (PD)"
+          }
+        },
+        {
+          "id": "B06_03_VF-15b_plant",
+          "start": 378.76,
+          "end": 397.81,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-10",
+            "clip": "VF-15b",
             "from": 30.0,
             "fit": "contain",
             "rect": [
@@ -625,41 +759,30 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
         {
-          "id": "B06_03_VF-14",
-          "start": 392.13,
+          "id": "B06_04_VA-04_dispensers",
+          "start": 397.81,
           "end": 417.85,
           "layer": {
-            "fx": "footage-clip",
-            "clip": "VF-14",
-            "from": 24.0,
-            "fit": "contain",
-            "rect": [
-              0.0,
-              0.0,
-              1.0,
-              1.0
-            ],
-            "border": false,
-            "fade": [
-              0.2,
-              0.2
-            ]
+            "fx": "micro-push",
+            "picture": "VA-04",
+            "dz": 0.05,
+            "source": "U.S. Air Force / Igloo White (PD)"
           }
         },
         {
-          "id": "B07_01_VF-04",
+          "id": "B07_01_VF-15c_relay",
           "start": 417.85,
-          "end": 438.47,
+          "end": 431.82,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-04",
-            "from": 64.0,
+            "clip": "VF-15c",
+            "from": 158.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -669,19 +792,30 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
         {
-          "id": "B07_02_VF-03",
-          "start": 438.47,
-          "end": 459.09,
+          "id": "B07_02_VA-01_ec121r",
+          "start": 431.82,
+          "end": 443.79,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "VA-01",
+            "dz": 0.05,
+            "source": "U.S. Air Force / Wikimedia Commons (PD)"
+          }
+        },
+        {
+          "id": "B07_03_VF-17_thailand",
+          "start": 443.79,
+          "end": 455.76,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-03",
-            "from": 45.0,
+            "clip": "VF-17",
+            "from": 35.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -691,41 +825,52 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
         {
-          "id": "B07_03_VF-01",
-          "start": 459.09,
+          "id": "B07_04_VF-15c_terminal",
+          "start": 455.76,
+          "end": 467.74,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-15c",
+            "from": 110.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "B07_05_VA-09_ibm360",
+          "start": 467.74,
           "end": 479.71,
           "layer": {
-            "fx": "footage-clip",
-            "clip": "VF-01",
-            "from": 62.0,
-            "fit": "contain",
-            "rect": [
-              0.0,
-              0.0,
-              1.0,
-              1.0
-            ],
-            "border": false,
-            "fade": [
-              0.2,
-              0.2
-            ]
+            "fx": "micro-push",
+            "picture": "VA-09",
+            "dz": 0.05,
+            "source": "IBM System/360-65 (CC BY-SA 4.0)"
           }
         },
         {
-          "id": "B08_01_VF-05",
+          "id": "B08_01_VF-19_dmz_smoke",
           "start": 479.71,
-          "end": 499.42,
+          "end": 499.75,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-05",
-            "from": 44.0,
+            "clip": "VF-19",
+            "from": 68.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -735,19 +880,19 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
         {
-          "id": "B08_02_VF-12",
-          "start": 499.42,
-          "end": 519.13,
+          "id": "B08_02_VF-15c_dials",
+          "start": 499.75,
+          "end": 519.8,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-12",
-            "from": 26.0,
+            "clip": "VF-15c",
+            "from": 0.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -757,19 +902,19 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
         {
-          "id": "B08_03_VF-10",
-          "start": 519.13,
+          "id": "B08_03_VF-15a_relaydiag",
+          "start": 519.8,
           "end": 538.84,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-10",
-            "from": 42.0,
+            "clip": "VF-15a",
+            "from": 152.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -779,8 +924,8 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
@@ -792,8 +937,8 @@
             "fx": "micro-push",
             "picture": "PL_CH03",
             "dz": 0.0,
-            "source": "backdrop",
-            "enter": "fade"
+            "source": "In-house chapter slate",
+            "enter": "slide_right"
           }
         },
         {
@@ -803,7 +948,7 @@
           "layer": {
             "fx": "footage-clip",
             "clip": "VF-01",
-            "from": 65.5,
+            "from": 40.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -813,19 +958,19 @@
             ],
             "border": false,
             "fade": [
-              0.25,
-              0.35
+              0.0,
+              0.0
             ]
           }
         },
         {
-          "id": "B09_01_VF-01",
+          "id": "B09_01_VF-01_model",
           "start": 553.34,
-          "end": 575.05,
+          "end": 575.38,
           "layer": {
             "fx": "footage-clip",
             "clip": "VF-01",
-            "from": 62.0,
+            "from": 5.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -835,41 +980,30 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
         {
-          "id": "B09_02_VF-04",
-          "start": 575.05,
-          "end": 596.76,
+          "id": "B09_02_VA-05_niagara",
+          "start": 575.38,
+          "end": 593.42,
           "layer": {
-            "fx": "footage-clip",
-            "clip": "VF-04",
-            "from": 28.0,
-            "fit": "contain",
-            "rect": [
-              0.0,
-              0.0,
-              1.0,
-              1.0
-            ],
-            "border": false,
-            "fade": [
-              0.2,
-              0.2
-            ]
+            "fx": "micro-push",
+            "picture": "VA-05",
+            "dz": 0.05,
+            "source": "U.S. Gov / Operation Niagara (PD)"
           }
         },
         {
-          "id": "B09_03_VF-09",
-          "start": 596.76,
+          "id": "B09_03_VF-01_airstrip",
+          "start": 593.42,
           "end": 618.47,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-09",
-            "from": 55.0,
+            "clip": "VF-01",
+            "from": 60.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -879,8 +1013,8 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
@@ -892,19 +1026,18 @@
             "fx": "micro-push",
             "picture": "PL_CH04",
             "dz": 0.0,
-            "source": "backdrop",
-            "enter": "fade"
+            "source": "In-house chapter slate",
+            "enter": "slide_right"
           }
         },
         {
-          "id": "B10_01_PL_MAP_CORRIDOR",
+          "id": "B10_01_VF-15d_bicycles",
           "start": 623.47,
-          "end": 638.43,
+          "end": 639.43,
           "layer": {
             "fx": "footage-clip",
-            "clip": "MAP_B04",
-            "from": 0.0,
-            "speed": 0.809,
+            "clip": "VF-15d",
+            "from": 88.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -920,13 +1053,13 @@
           }
         },
         {
-          "id": "B10_02_VF-14",
-          "start": 638.43,
-          "end": 653.39,
+          "id": "B10_02_VF-15d_march",
+          "start": 639.43,
+          "end": 654.39,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-14",
-            "from": 5.0,
+            "clip": "VF-15d",
+            "from": 100.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -936,106 +1069,29 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
         {
-          "id": "B10_03_VF-11",
-          "start": 653.39,
+          "id": "B10_03_VA-06_bike",
+          "start": 654.39,
           "end": 668.35,
           "layer": {
-            "fx": "footage-clip",
-            "clip": "VF-11",
-            "from": 24.0,
-            "fit": "contain",
-            "rect": [
-              0.0,
-              0.0,
-              1.0,
-              1.0
-            ],
-            "border": false,
-            "fade": [
-              0.2,
-              0.2
-            ]
+            "fx": "micro-push",
+            "picture": "VA-06",
+            "dz": 0.05,
+            "source": "Wikimedia Commons (CC0)"
           }
         },
         {
-          "id": "B10_04_VF-04",
+          "id": "B10_04_VF-11_river",
           "start": 668.35,
           "end": 683.31,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-04",
-            "from": 42.0,
-            "fit": "contain",
-            "rect": [
-              0.0,
-              0.0,
-              1.0,
-              1.0
-            ],
-            "border": false,
-            "fade": [
-              0.2,
-              0.2
-            ]
-          }
-        },
-        {
-          "id": "B11_01_VF-14",
-          "start": 683.31,
-          "end": 698.84,
-          "layer": {
-            "fx": "footage-clip",
-            "clip": "VF-14",
-            "from": 56.0,
-            "fit": "contain",
-            "rect": [
-              0.0,
-              0.0,
-              1.0,
-              1.0
-            ],
-            "border": false,
-            "fade": [
-              0.2,
-              0.2
-            ]
-          }
-        },
-        {
-          "id": "B11_02_VF-05",
-          "start": 698.84,
-          "end": 714.36,
-          "layer": {
-            "fx": "footage-clip",
-            "clip": "VF-05",
-            "from": 18.0,
-            "fit": "contain",
-            "rect": [
-              0.0,
-              0.0,
-              1.0,
-              1.0
-            ],
-            "border": false,
-            "fade": [
-              0.2,
-              0.2
-            ]
-          }
-        },
-        {
-          "id": "B11_03_VF-01",
-          "start": 714.36,
-          "end": 729.89,
-          "layer": {
-            "fx": "footage-clip",
-            "clip": "VF-01",
+            "clip": "VF-11",
             "from": 55.0,
             "fit": "contain",
             "rect": [
@@ -1046,18 +1102,40 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
         {
-          "id": "B12_01_VF-14",
-          "start": 729.89,
-          "end": 748.37,
+          "id": "B11_01_VF-19_hills_mist",
+          "start": 683.31,
+          "end": 699.51,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-14",
+            "clip": "VF-19",
+            "from": 88.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "B11_02_VF-15a_blast",
+          "start": 699.51,
+          "end": 714.7,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-15a",
             "from": 30.0,
             "fit": "contain",
             "rect": [
@@ -1068,19 +1146,19 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
         {
-          "id": "B12_02_VF-10",
-          "start": 748.37,
-          "end": 766.85,
+          "id": "B11_03_VF-14_jungle",
+          "start": 714.7,
+          "end": 729.89,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-10",
-            "from": 52.0,
+            "clip": "VF-14",
+            "from": 65.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -1090,19 +1168,63 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
         {
-          "id": "B12_03_VF-12",
-          "start": 766.85,
+          "id": "B12_01_VF-15d_camo",
+          "start": 729.89,
+          "end": 749.04,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-15d",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "B12_02_VF-15c_porters",
+          "start": 749.04,
+          "end": 767.19,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-15c",
+            "from": 130.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "B12_03_VF-15c_recon_maps",
+          "start": 767.19,
           "end": 785.33,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-12",
-            "from": 8.0,
+            "clip": "VF-15c",
+            "from": 35.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -1112,31 +1234,30 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
         {
-          "id": "B13_01_PL_SPLIT_B13_SENSOR",
+          "id": "B13_01_VA-25_adsid_museum",
           "start": 785.33,
-          "end": 814.49,
+          "end": 800.41,
           "layer": {
             "fx": "micro-push",
-            "picture": "PL_SPLIT_B13_SENSOR",
-            "dz": 0.0,
-            "source": "backdrop",
-            "enter": "fade"
+            "picture": "VA-25",
+            "dz": 0.06,
+            "source": "Nat. Museum of the USAF (PD-USGov)"
           }
         },
         {
-          "id": "B13_02_VF-05",
-          "start": 814.49,
-          "end": 843.64,
+          "id": "B13_02_VF-15c_sensor_fins",
+          "start": 800.41,
+          "end": 815.49,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-05",
-            "from": 34.0,
+            "clip": "VF-15c",
+            "from": 90.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -1146,8 +1267,52 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "B13_03_VF-15b_tree_anim",
+          "start": 815.49,
+          "end": 829.57,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-15b",
+            "from": 110.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "B13_04_VF-15c_sensor_core",
+          "start": 829.57,
+          "end": 843.64,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-15c",
+            "from": 150.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.0,
+              0.0
             ]
           }
         },
@@ -1159,217 +1324,18 @@
             "fx": "micro-push",
             "picture": "PL_CH05",
             "dz": 0.0,
-            "source": "backdrop",
-            "enter": "fade"
+            "source": "In-house chapter slate",
+            "enter": "slide_right"
           }
         },
         {
-          "id": "B14_01_VF-09",
+          "id": "B14_01_VF-15b_rxbox_open",
           "start": 848.64,
-          "end": 868.77,
+          "end": 864.74,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-09",
-            "from": 10.0,
-            "fit": "contain",
-            "rect": [
-              0.0,
-              0.0,
-              1.0,
-              1.0
-            ],
-            "border": false,
-            "fade": [
-              0.2,
-              0.2
-            ]
-          }
-        },
-        {
-          "id": "B14_02_VF-01",
-          "start": 868.77,
-          "end": 888.9,
-          "layer": {
-            "fx": "footage-clip",
-            "clip": "VF-01",
-            "from": 65.0,
-            "fit": "contain",
-            "rect": [
-              0.0,
-              0.0,
-              1.0,
-              1.0
-            ],
-            "border": false,
-            "fade": [
-              0.2,
-              0.2
-            ]
-          }
-        },
-        {
-          "id": "B14_03_VF-03",
-          "start": 888.9,
-          "end": 909.03,
-          "layer": {
-            "fx": "footage-clip",
-            "clip": "VF-03",
-            "from": 55.0,
-            "fit": "contain",
-            "rect": [
-              0.0,
-              0.0,
-              1.0,
-              1.0
-            ],
-            "border": false,
-            "fade": [
-              0.2,
-              0.2
-            ]
-          }
-        },
-        {
-          "id": "B14_04_VF-04",
-          "start": 909.03,
-          "end": 929.16,
-          "layer": {
-            "fx": "footage-clip",
-            "clip": "VF-04",
-            "from": 6.0,
-            "fit": "contain",
-            "rect": [
-              0.0,
-              0.0,
-              1.0,
-              1.0
-            ],
-            "border": false,
-            "fade": [
-              0.2,
-              0.2
-            ]
-          }
-        },
-        {
-          "id": "B15_01_VF-12",
-          "start": 929.16,
-          "end": 949.39,
-          "layer": {
-            "fx": "footage-clip",
-            "clip": "VF-12",
-            "from": 18.0,
-            "fit": "contain",
-            "rect": [
-              0.0,
-              0.0,
-              1.0,
-              1.0
-            ],
-            "border": false,
-            "fade": [
-              0.2,
-              0.2
-            ]
-          }
-        },
-        {
-          "id": "B15_02_VF-11",
-          "start": 949.39,
-          "end": 969.62,
-          "layer": {
-            "fx": "footage-clip",
-            "clip": "VF-11",
-            "from": 50.0,
-            "fit": "contain",
-            "rect": [
-              0.0,
-              0.0,
-              1.0,
-              1.0
-            ],
-            "border": false,
-            "fade": [
-              0.2,
-              0.2
-            ]
-          }
-        },
-        {
-          "id": "B15_03_VF-14",
-          "start": 969.62,
-          "end": 989.85,
-          "layer": {
-            "fx": "footage-clip",
-            "clip": "VF-14",
-            "from": 64.0,
-            "fit": "contain",
-            "rect": [
-              0.0,
-              0.0,
-              1.0,
-              1.0
-            ],
-            "border": false,
-            "fade": [
-              0.2,
-              0.2
-            ]
-          }
-        },
-        {
-          "id": "B16_01_VF-03",
-          "start": 989.85,
-          "end": 1022.88,
-          "layer": {
-            "fx": "footage-clip",
-            "clip": "VF-03",
-            "from": 48.0,
-            "fit": "contain",
-            "rect": [
-              0.0,
-              0.0,
-              1.0,
-              1.0
-            ],
-            "border": false,
-            "fade": [
-              0.2,
-              0.2
-            ]
-          }
-        },
-        {
-          "id": "B16_02_VF-05",
-          "start": 1022.88,
-          "end": 1063.25,
-          "layer": {
-            "fx": "footage-clip",
-            "clip": "VF-05",
-            "from": 42.0,
-            "fit": "contain",
-            "rect": [
-              0.0,
-              0.0,
-              1.0,
-              1.0
-            ],
-            "border": false,
-            "fade": [
-              0.2,
-              0.2
-            ]
-          }
-        },
-        {
-          "id": "B17_01_PL_MAP_CORRIDOR",
-          "start": 1063.25,
-          "end": 1077.06,
-          "layer": {
-            "fx": "footage-clip",
-            "clip": "MAP_B04",
-            "from": 0.0,
-            "speed": 0.876,
+            "clip": "VF-15b",
+            "from": 96.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -1385,13 +1351,13 @@
           }
         },
         {
-          "id": "B17_02_VF-04",
-          "start": 1077.06,
-          "end": 1090.87,
+          "id": "B14_02_VF-15c_dials",
+          "start": 864.74,
+          "end": 880.85,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-04",
-            "from": 18.0,
+            "clip": "VF-15c",
+            "from": 0.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -1401,19 +1367,261 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
         {
-          "id": "B17_03_VF-14",
+          "id": "B14_03_VF-15d_operator",
+          "start": 880.85,
+          "end": 896.95,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-15d",
+            "from": 110.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "B14_04_VA-09_ibm_callback",
+          "start": 896.95,
+          "end": 913.06,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "VA-09",
+            "dz": 0.04,
+            "source": "IBM System/360-65 (CC BY-SA 4.0)"
+          }
+        },
+        {
+          "id": "B14_05_VF-15c_f4_canopy",
+          "start": 913.06,
+          "end": 929.16,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-15c",
+            "from": 60.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "B15_01_VF-15d_plotmap",
+          "start": 929.16,
+          "end": 949.39,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-15d",
+            "from": 140.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "B15_02_VF-15c_intel",
+          "start": 949.39,
+          "end": 969.62,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-15c",
+            "from": 45.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "B15_03_VF-05_radio_officer",
+          "start": 969.62,
+          "end": 989.85,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-05",
+            "from": 50.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "B16_01_VF-15c_truck",
+          "start": 989.85,
+          "end": 1009.0,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-15c",
+            "from": 140.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "B16_02_ANIM_CHART",
+          "start": 1009.0,
+          "end": 1025.0,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "ANIM_B16_CHART",
+            "from": 0.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "B16_03_VF-16_mcnamara",
+          "start": 1025.0,
+          "end": 1044.2,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-16",
+            "from": 85.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "B16_04_VF-15c_panel",
+          "start": 1044.2,
+          "end": 1063.25,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-15c",
+            "from": 155.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "B17_01_VF-15d_trail_cmd",
+          "start": 1063.25,
+          "end": 1076.07,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-15d",
+            "from": 96.0,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "border": false,
+            "fade": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "B17_02_VA-07_trail002",
+          "start": 1076.07,
+          "end": 1090.87,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "VA-07",
+            "dz": 0.05,
+            "source": "Ho Chi Minh Trail archive (PD)"
+          }
+        },
+        {
+          "id": "B17_03_VF-04_logistics",
           "start": 1090.87,
           "end": 1104.67,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-14",
-            "from": 18.0,
+            "clip": "VF-04",
+            "from": 42.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -1423,19 +1631,19 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
         {
-          "id": "B17_04_VF-09",
+          "id": "B17_04_VF-15d_bicycles",
           "start": 1104.67,
           "end": 1118.48,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-09",
-            "from": 62.0,
+            "clip": "VF-15d",
+            "from": 90.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -1445,8 +1653,8 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
@@ -1458,18 +1666,18 @@
             "fx": "micro-push",
             "picture": "PL_CH06",
             "dz": 0.0,
-            "source": "backdrop",
-            "enter": "fade"
+            "source": "In-house chapter slate",
+            "enter": "slide_right"
           }
         },
         {
-          "id": "B18_01_VF-01",
+          "id": "B18_01_VF-19_dmz_quiet",
           "start": 1123.48,
           "end": 1135.68,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-01",
-            "from": 72.0,
+            "clip": "VF-19",
+            "from": 95.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -1479,19 +1687,19 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
         {
-          "id": "B18_02_VF-12",
+          "id": "B18_02_VF-01_hills",
           "start": 1135.68,
           "end": 1147.87,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-12",
-            "from": 32.0,
+            "clip": "VF-01",
+            "from": 25.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -1501,19 +1709,19 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
         {
-          "id": "B18_03_VF-13",
+          "id": "B18_03_VF-14_mapcheck",
           "start": 1147.87,
           "end": 1160.07,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-13",
-            "from": 10.0,
+            "clip": "VF-14",
+            "from": 74.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -1523,41 +1731,31 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
         {
-          "id": "B19_01_VF-13",
+          "id": "B19_01_VA-27_nguyen_ba_tong",
           "start": 1160.07,
           "end": 1183.45,
           "layer": {
-            "fx": "footage-clip",
-            "clip": "VF-13",
-            "from": 30.0,
-            "fit": "contain",
-            "rect": [
-              0.0,
-              0.0,
-              1.0,
-              1.0
-            ],
-            "border": false,
-            "fade": [
-              0.2,
-              0.2
-            ]
+            "fx": "micro-push",
+            "picture": "VA-27",
+            "dz": 0.015,
+            "source": "Báo Cựu Chiến Binh Việt Nam (owner permission 2026-12-21)",
+            "enter": "fade"
           }
         },
         {
-          "id": "B19_02_VF-11",
+          "id": "B19_02_VF-19_clouds",
           "start": 1183.45,
           "end": 1206.83,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-11",
-            "from": 62.0,
+            "clip": "VF-19",
+            "from": 92.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -1567,19 +1765,19 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
         {
-          "id": "B20_01_VF-14",
+          "id": "B20_01_VF-19_dmz_legacy",
           "start": 1206.83,
           "end": 1218.82,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-14",
-            "from": 20.0,
+            "clip": "VF-19",
+            "from": 98.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -1589,41 +1787,30 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
         {
-          "id": "B20_02_VF-10",
+          "id": "B20_02_VA-25_adsid",
           "start": 1218.82,
           "end": 1230.81,
           "layer": {
-            "fx": "footage-clip",
-            "clip": "VF-10",
-            "from": 35.0,
-            "fit": "contain",
-            "rect": [
-              0.0,
-              0.0,
-              1.0,
-              1.0
-            ],
-            "border": false,
-            "fade": [
-              0.2,
-              0.2
-            ]
+            "fx": "micro-push",
+            "picture": "VA-25",
+            "dz": 0.05,
+            "source": "Nat. Museum of the USAF (PD-USGov)"
           }
         },
         {
-          "id": "B20_03_VF-01",
+          "id": "B20_03_VF-15c_relay",
           "start": 1230.81,
           "end": 1242.8,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-01",
-            "from": 75.0,
+            "clip": "VF-15c",
+            "from": 158.0,
             "fit": "contain",
             "rect": [
               0.0,
@@ -1633,8 +1820,8 @@
             ],
             "border": false,
             "fade": [
-              0.2,
-              0.2
+              0.0,
+              0.0
             ]
           }
         },
@@ -1645,9 +1832,9 @@
           "layer": {
             "fx": "micro-push",
             "picture": "OV_S21",
-            "dz": 0.0,
-            "source": "backdrop",
-            "enter": "fade"
+            "dz": 0.002,
+            "source": "Selected sources · AMN-13",
+            "enter": "rise"
           }
         },
         {
@@ -1657,8 +1844,8 @@
           "layer": {
             "fx": "micro-push",
             "picture": "OV_S22",
-            "dz": 0.0,
-            "source": "backdrop",
+            "dz": 0.002,
+            "source": "Where They Stood · AMN-13",
             "enter": "fade"
           }
         }
@@ -1669,9 +1856,9 @@
       "kind": "overlay",
       "clips": [
         {
-          "id": "badge_B01_01_VF-09",
-          "start": 0.0,
-          "end": 16.95,
+          "id": "badge_B01_01_VF-09_p2_p1_p1",
+          "start": 9.97,
+          "end": 12.71,
           "layer": {
             "fx": "micro-push",
             "picture": "OV_ARCH",
@@ -1682,8 +1869,21 @@
           }
         },
         {
-          "id": "badge_B01_02_VF-01",
-          "start": 16.95,
+          "id": "badge_B01_01_VF-09_p2_p1_p2",
+          "start": 12.71,
+          "end": 13.96,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "OV_ARCH",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "badge_B01_02_VF-01_p2_p2",
+          "start": 25.92,
           "end": 33.9,
           "layer": {
             "fx": "micro-push",
@@ -1695,8 +1895,47 @@
           }
         },
         {
-          "id": "badge_B01_03_VF-12",
+          "id": "badge_B01_03_VF-12_p1",
           "start": 33.9,
+          "end": 37.89,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "OV_ARCH",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "badge_B01_03_VF-12_p2_p1_p1",
+          "start": 37.89,
+          "end": 38.14,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "OV_ARCH",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "badge_B01_03_VF-12_p2_p1_p2",
+          "start": 38.14,
+          "end": 39.88,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "OV_ARCH",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "badge_B01_03_VF-12_p2_p2",
+          "start": 39.88,
           "end": 50.85,
           "layer": {
             "fx": "micro-push",
@@ -1708,8 +1947,34 @@
           }
         },
         {
-          "id": "badge_B01_04_VF-14",
+          "id": "badge_B01_04_VF-14_p1",
           "start": 50.85,
+          "end": 51.85,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "OV_ARCH",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "badge_B01_04_VF-14_p2_p1",
+          "start": 51.85,
+          "end": 61.44,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "OV_ARCH",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "badge_B01_04_VF-14_p2_p2",
+          "start": 61.44,
           "end": 67.8,
           "layer": {
             "fx": "micro-push",
@@ -1721,12 +1986,25 @@
           }
         },
         {
-          "id": "ov_B01",
-          "start": 0.3,
-          "end": 8.5,
+          "id": "ov_B01_p1",
+          "start": 13.01,
+          "end": 25.12,
           "layer": {
             "fx": "micro-push",
             "picture": "OV_B01",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "slide_right"
+          }
+        },
+        {
+          "id": "badge_B02_03_VF-03_p1",
+          "start": 101.94,
+          "end": 118.0,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "OV_ARCH",
             "dz": 0.0,
             "transparent": true,
             "source": "backdrop",
@@ -1734,8 +2012,8 @@
           }
         },
         {
-          "id": "badge_B02_03_VF-03",
-          "start": 101.94,
+          "id": "badge_B02_03_VF-03_p2",
+          "start": 118.0,
           "end": 119.0,
           "layer": {
             "fx": "micro-push",
@@ -1773,8 +2051,21 @@
           }
         },
         {
-          "id": "badge_B03_02_VF-05",
+          "id": "badge_B03_02_VF-05_p1",
           "start": 151.73,
+          "end": 152.24,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "OV_ARCH",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "badge_B03_02_VF-05_p2",
+          "start": 152.24,
           "end": 167.39,
           "layer": {
             "fx": "micro-push",
@@ -1786,8 +2077,21 @@
           }
         },
         {
-          "id": "badge_B03_03_VF-09",
+          "id": "badge_B03_03_VF-09_p1",
           "start": 167.39,
+          "end": 168.4,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "OV_ARCH",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "badge_B03_03_VF-09_p2",
+          "start": 168.4,
           "end": 183.05,
           "layer": {
             "fx": "micro-push",
@@ -1799,8 +2103,21 @@
           }
         },
         {
-          "id": "badge_B03_04_VF-12",
+          "id": "badge_B03_04_VF-12_p1",
           "start": 183.05,
+          "end": 183.56,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "OV_ARCH",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "badge_B03_04_VF-12_p2",
+          "start": 183.56,
           "end": 198.71,
           "layer": {
             "fx": "micro-push",
@@ -1825,8 +2142,60 @@
           }
         },
         {
-          "id": "badge_B04_03_VF-10",
-          "start": 222.01,
+          "id": "badge_B04_03_VF-10_p1_p2",
+          "start": 225.57,
+          "end": 225.96,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "OV_ARCH",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "badge_B04_03_VF-10_p2_p1",
+          "start": 225.96,
+          "end": 226.56,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "OV_ARCH",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "badge_B04_03_VF-10_p2_p2",
+          "start": 226.56,
+          "end": 248.16,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "OV_ARCH",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "badge_B04_03_VF-10_p3_p1",
+          "start": 248.16,
+          "end": 248.45,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "OV_ARCH",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "badge_B04_03_VF-10_p3_p2",
+          "start": 248.45,
           "end": 268.34,
           "layer": {
             "fx": "micro-push",
@@ -1838,8 +2207,21 @@
           }
         },
         {
-          "id": "badge_B05_01_VF-14",
+          "id": "badge_B05_01_VF-14_p1",
           "start": 273.34,
+          "end": 295.45,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "OV_ARCH",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "badge_B05_01_VF-14_p2",
+          "start": 295.45,
           "end": 295.79,
           "layer": {
             "fx": "micro-push",
@@ -1851,8 +2233,21 @@
           }
         },
         {
-          "id": "badge_B05_02_VF-04",
+          "id": "badge_B05_02_VF-04_p1",
           "start": 295.79,
+          "end": 317.56,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "OV_ARCH",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "badge_B05_02_VF-04_p2",
+          "start": 317.56,
           "end": 318.23,
           "layer": {
             "fx": "micro-push",
@@ -1886,13 +2281,13 @@
             "dz": 0.0,
             "transparent": true,
             "source": "backdrop",
-            "enter": "fade"
+            "enter": "slide_right"
           }
         },
         {
-          "id": "badge_B06_01_VF-11",
+          "id": "badge_B06_01_VF-11_p1",
           "start": 340.68,
-          "end": 366.4,
+          "end": 360.72,
           "layer": {
             "fx": "micro-push",
             "picture": "OV_ARCH",
@@ -1903,8 +2298,8 @@
           }
         },
         {
-          "id": "badge_B06_02_VF-10",
-          "start": 366.4,
+          "id": "badge_B06_02_VF-10_p2",
+          "start": 378.76,
           "end": 392.13,
           "layer": {
             "fx": "micro-push",
@@ -1916,9 +2311,9 @@
           }
         },
         {
-          "id": "badge_B06_03_VF-14",
+          "id": "badge_B06_03_VF-14_p1",
           "start": 392.13,
-          "end": 417.85,
+          "end": 397.81,
           "layer": {
             "fx": "micro-push",
             "picture": "OV_ARCH",
@@ -1929,9 +2324,9 @@
           }
         },
         {
-          "id": "badge_B07_01_VF-04",
+          "id": "badge_B07_01_VF-04_p1",
           "start": 417.85,
-          "end": 438.47,
+          "end": 431.82,
           "layer": {
             "fx": "micro-push",
             "picture": "OV_ARCH",
@@ -1942,8 +2337,21 @@
           }
         },
         {
-          "id": "badge_B07_02_VF-03",
-          "start": 438.47,
+          "id": "badge_B07_02_VF-03_p2",
+          "start": 443.79,
+          "end": 455.76,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "OV_ARCH",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "badge_B07_02_VF-03_p3",
+          "start": 455.76,
           "end": 459.09,
           "layer": {
             "fx": "micro-push",
@@ -1955,9 +2363,9 @@
           }
         },
         {
-          "id": "badge_B07_03_VF-01",
+          "id": "badge_B07_03_VF-01_p1",
           "start": 459.09,
-          "end": 479.71,
+          "end": 467.74,
           "layer": {
             "fx": "micro-push",
             "picture": "OV_ARCH",
@@ -1981,8 +2389,21 @@
           }
         },
         {
-          "id": "badge_B08_02_VF-12",
+          "id": "badge_B08_02_VF-12_p1",
           "start": 499.42,
+          "end": 499.75,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "OV_ARCH",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "badge_B08_02_VF-12_p2",
+          "start": 499.75,
           "end": 519.13,
           "layer": {
             "fx": "micro-push",
@@ -1994,8 +2415,21 @@
           }
         },
         {
-          "id": "badge_B08_03_VF-10",
+          "id": "badge_B08_03_VF-10_p1",
           "start": 519.13,
+          "end": 519.8,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "OV_ARCH",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "badge_B08_03_VF-10_p2",
+          "start": 519.8,
           "end": 538.84,
           "layer": {
             "fx": "micro-push",
@@ -2033,8 +2467,21 @@
           }
         },
         {
-          "id": "badge_B09_02_VF-04",
+          "id": "badge_B09_02_VF-04_p1",
           "start": 575.05,
+          "end": 575.38,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "OV_ARCH",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "badge_B09_02_VF-04_p3",
+          "start": 593.42,
           "end": 596.76,
           "layer": {
             "fx": "micro-push",
@@ -2068,12 +2515,25 @@
             "dz": 0.0,
             "transparent": true,
             "source": "backdrop",
+            "enter": "slide_right"
+          }
+        },
+        {
+          "id": "badge_B10_02_VF-14_p1",
+          "start": 638.43,
+          "end": 639.43,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "OV_ARCH",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
             "enter": "fade"
           }
         },
         {
-          "id": "badge_B10_02_VF-14",
-          "start": 638.43,
+          "id": "badge_B10_02_VF-14_p2",
+          "start": 639.43,
           "end": 653.39,
           "layer": {
             "fx": "micro-push",
@@ -2085,9 +2545,9 @@
           }
         },
         {
-          "id": "badge_B10_03_VF-11",
+          "id": "badge_B10_03_VF-11_p1",
           "start": 653.39,
-          "end": 668.35,
+          "end": 654.39,
           "layer": {
             "fx": "micro-push",
             "picture": "OV_ARCH",
@@ -2124,8 +2584,21 @@
           }
         },
         {
-          "id": "badge_B11_02_VF-05",
+          "id": "badge_B11_02_VF-05_p1",
           "start": 698.84,
+          "end": 699.51,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "OV_ARCH",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "badge_B11_02_VF-05_p2",
+          "start": 699.51,
           "end": 714.36,
           "layer": {
             "fx": "micro-push",
@@ -2137,8 +2610,21 @@
           }
         },
         {
-          "id": "badge_B11_03_VF-01",
+          "id": "badge_B11_03_VF-01_p1",
           "start": 714.36,
+          "end": 714.7,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "OV_ARCH",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "badge_B11_03_VF-01_p2",
+          "start": 714.7,
           "end": 729.89,
           "layer": {
             "fx": "micro-push",
@@ -2163,8 +2649,21 @@
           }
         },
         {
-          "id": "badge_B12_02_VF-10",
+          "id": "badge_B12_02_VF-10_p1",
           "start": 748.37,
+          "end": 749.04,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "OV_ARCH",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "badge_B12_02_VF-10_p2",
+          "start": 749.04,
           "end": 766.85,
           "layer": {
             "fx": "micro-push",
@@ -2176,8 +2675,21 @@
           }
         },
         {
-          "id": "badge_B12_03_VF-12",
+          "id": "badge_B12_03_VF-12_p1",
           "start": 766.85,
+          "end": 767.19,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "OV_ARCH",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "badge_B12_03_VF-12_p2",
+          "start": 767.19,
           "end": 785.33,
           "layer": {
             "fx": "micro-push",
@@ -2198,12 +2710,38 @@
             "dz": 0.0,
             "transparent": true,
             "source": "backdrop",
+            "enter": "slide_right"
+          }
+        },
+        {
+          "id": "badge_B13_02_VF-05_p1",
+          "start": 814.49,
+          "end": 815.49,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "OV_ARCH",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
             "enter": "fade"
           }
         },
         {
-          "id": "badge_B13_02_VF-05",
-          "start": 814.49,
+          "id": "badge_B13_02_VF-05_p2",
+          "start": 815.49,
+          "end": 829.57,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "OV_ARCH",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "badge_B13_02_VF-05_p3",
+          "start": 829.57,
           "end": 843.64,
           "layer": {
             "fx": "micro-push",
@@ -2215,8 +2753,8 @@
           }
         },
         {
-          "id": "badge_B14_01_VF-09",
-          "start": 848.64,
+          "id": "badge_B14_01_VF-09_p2",
+          "start": 864.74,
           "end": 868.77,
           "layer": {
             "fx": "micro-push",
@@ -2228,8 +2766,21 @@
           }
         },
         {
-          "id": "badge_B14_02_VF-01",
+          "id": "badge_B14_02_VF-01_p1",
           "start": 868.77,
+          "end": 880.85,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "OV_ARCH",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "badge_B14_02_VF-01_p2",
+          "start": 880.85,
           "end": 888.9,
           "layer": {
             "fx": "micro-push",
@@ -2241,9 +2792,9 @@
           }
         },
         {
-          "id": "badge_B14_03_VF-03",
+          "id": "badge_B14_03_VF-03_p1",
           "start": 888.9,
-          "end": 909.03,
+          "end": 896.95,
           "layer": {
             "fx": "micro-push",
             "picture": "OV_ARCH",
@@ -2254,8 +2805,8 @@
           }
         },
         {
-          "id": "badge_B14_04_VF-04",
-          "start": 909.03,
+          "id": "badge_B14_04_VF-04_p2",
+          "start": 913.06,
           "end": 929.16,
           "layer": {
             "fx": "micro-push",
@@ -2276,7 +2827,7 @@
             "dz": 0.0,
             "transparent": true,
             "source": "backdrop",
-            "enter": "fade"
+            "enter": "slide_right"
           }
         },
         {
@@ -2319,35 +2870,9 @@
           }
         },
         {
-          "id": "ov_B16a",
-          "start": 990.15,
-          "end": 1022.78,
-          "layer": {
-            "fx": "micro-push",
-            "picture": "OV_B16a",
-            "dz": 0.0,
-            "transparent": true,
-            "source": "backdrop",
-            "enter": "fade"
-          }
-        },
-        {
-          "id": "ov_B16b",
-          "start": 1022.98,
-          "end": 1062.95,
-          "layer": {
-            "fx": "micro-push",
-            "picture": "OV_B16b",
-            "dz": 0.0,
-            "transparent": true,
-            "source": "backdrop",
-            "enter": "fade"
-          }
-        },
-        {
-          "id": "badge_B17_02_VF-04",
-          "start": 1077.06,
-          "end": 1090.87,
+          "id": "badge_B17_03_VF-14_p1",
+          "start": 1090.87,
+          "end": 1091.37,
           "layer": {
             "fx": "micro-push",
             "picture": "OV_ARCH",
@@ -2358,8 +2883,8 @@
           }
         },
         {
-          "id": "badge_B17_03_VF-14",
-          "start": 1090.87,
+          "id": "badge_B17_03_VF-14_p2",
+          "start": 1091.37,
           "end": 1104.67,
           "layer": {
             "fx": "micro-push",
@@ -2371,8 +2896,21 @@
           }
         },
         {
-          "id": "badge_B17_04_VF-09",
+          "id": "badge_B17_04_VF-09_p1",
           "start": 1104.67,
+          "end": 1105.43,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "OV_ARCH",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop",
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "badge_B17_04_VF-09_p2",
+          "start": 1105.43,
           "end": 1118.48,
           "layer": {
             "fx": "micro-push",
@@ -2432,52 +2970,13 @@
             "dz": 0.0,
             "transparent": true,
             "source": "backdrop",
-            "enter": "fade"
-          }
-        },
-        {
-          "id": "badge_B19_01_VF-13",
-          "start": 1160.07,
-          "end": 1183.45,
-          "layer": {
-            "fx": "micro-push",
-            "picture": "OV_ARCH",
-            "dz": 0.0,
-            "transparent": true,
-            "source": "backdrop",
-            "enter": "fade"
+            "enter": "slide_right"
           }
         },
         {
           "id": "badge_B19_02_VF-11",
           "start": 1183.45,
           "end": 1206.83,
-          "layer": {
-            "fx": "micro-push",
-            "picture": "OV_ARCH",
-            "dz": 0.0,
-            "transparent": true,
-            "source": "backdrop",
-            "enter": "fade"
-          }
-        },
-        {
-          "id": "badge_B20_01_VF-14",
-          "start": 1206.83,
-          "end": 1218.82,
-          "layer": {
-            "fx": "micro-push",
-            "picture": "OV_ARCH",
-            "dz": 0.0,
-            "transparent": true,
-            "source": "backdrop",
-            "enter": "fade"
-          }
-        },
-        {
-          "id": "badge_B20_02_VF-10",
-          "start": 1218.82,
-          "end": 1230.81,
           "layer": {
             "fx": "micro-push",
             "picture": "OV_ARCH",
@@ -2509,7 +3008,7 @@
             "picture": "PL_CH01",
             "dz": 0.0,
             "source": "backdrop",
-            "enter": "fade"
+            "enter": "slide_right"
           }
         }
       ]
@@ -2651,163 +3150,143 @@
       "kind": "bgm",
       "clips": [
         {
-          "id": "bgm-01-bgm-27",
-          "sound": "BGM-27",
+          "id": "bgm-01-b01-04-bgm23",
+          "sound": "BGM-23",
           "start": 0.0,
-          "end": 67.8,
-          "below_voice_db": 8.5,
-          "fade_in": 0.6,
-          "fade_out": 0.8,
-          "loop": true
-        },
-        {
-          "id": "bgm-02-bgm-28",
-          "sound": "BGM-28",
-          "start": 67.8,
-          "end": 136.07,
-          "below_voice_db": 9.0,
-          "fade_in": 0.6,
-          "fade_out": 0.8,
-          "loop": true
-        },
-        {
-          "id": "bgm-03-bgm-27",
-          "sound": "BGM-27",
-          "start": 136.07,
-          "end": 198.71,
-          "below_voice_db": 8.5,
-          "fade_in": 0.6,
-          "fade_out": 0.8,
-          "loop": true
-        },
-        {
-          "id": "bgm-04-bgm-28",
-          "sound": "BGM-28",
-          "start": 198.71,
           "end": 273.34,
-          "below_voice_db": 9.0,
-          "fade_in": 0.6,
-          "fade_out": 0.8,
+          "below_voice_db": 11.0,
+          "fade_in": 0.8,
+          "fade_out": 1.0,
           "loop": true
         },
         {
-          "id": "bgm-05-bgm-27",
-          "sound": "BGM-27",
+          "id": "bgm-02-b05-06-bgm24",
+          "sound": "BGM-24",
           "start": 273.34,
-          "end": 340.68,
-          "below_voice_db": 9.0,
-          "fade_in": 0.6,
-          "fade_out": 0.8,
-          "loop": true
-        },
-        {
-          "id": "bgm-06-bgm-28",
-          "sound": "BGM-28",
-          "start": 340.68,
           "end": 417.85,
-          "below_voice_db": 10.0,
-          "fade_in": 0.6,
-          "fade_out": 0.8,
+          "below_voice_db": 11.5,
+          "fade_in": 0.8,
+          "fade_out": 1.0,
           "loop": true
         },
         {
-          "id": "bgm-07-bgm-27",
-          "sound": "BGM-27",
+          "id": "bgm-03-b07-bgm29",
+          "sound": "BGM-29",
           "start": 417.85,
-          "end": 543.84,
-          "below_voice_db": 8.5,
-          "fade_in": 0.6,
-          "fade_out": 0.5,
+          "end": 479.71,
+          "below_voice_db": 10.5,
+          "fade_in": 0.8,
+          "fade_out": 1.0,
           "loop": true
         },
         {
-          "id": "bgm-08-bgm-27",
-          "sound": "BGM-27",
+          "id": "bgm-04-b08-bgm25",
+          "sound": "BGM-25",
+          "start": 479.71,
+          "end": 543.84,
+          "below_voice_db": 11.0,
+          "fade_in": 0.8,
+          "fade_out": 1.0,
+          "loop": true
+        },
+        {
+          "id": "bgm-05-b09-bgm19",
+          "sound": "BGM-19",
           "start": 553.34,
           "end": 623.47,
-          "below_voice_db": 8.5,
-          "fade_in": 0.6,
-          "fade_out": 0.8,
+          "below_voice_db": 11.0,
+          "fade_in": 0.8,
+          "fade_out": 1.0,
           "loop": true
         },
         {
-          "id": "bgm-09-bgm-28",
-          "sound": "BGM-28",
+          "id": "bgm-06-b10-bgm30",
+          "sound": "BGM-30",
           "start": 623.47,
+          "end": 683.31,
+          "below_voice_db": 10.5,
+          "fade_in": 0.8,
+          "fade_out": 1.0,
+          "loop": true
+        },
+        {
+          "id": "bgm-07-b11-bgm28",
+          "sound": "BGM-28",
+          "start": 683.31,
           "end": 729.89,
-          "below_voice_db": 8.5,
-          "fade_in": 0.6,
-          "fade_out": 0.8,
+          "below_voice_db": 11.0,
+          "fade_in": 0.8,
+          "fade_out": 1.0,
           "loop": true
         },
         {
-          "id": "bgm-10-bgm-27",
-          "sound": "BGM-27",
+          "id": "bgm-08-b12-13-bgm09",
+          "sound": "BGM-09",
           "start": 729.89,
-          "end": 785.33,
-          "below_voice_db": 9.0,
-          "fade_in": 0.6,
-          "fade_out": 0.8,
-          "loop": true
-        },
-        {
-          "id": "bgm-11-bgm-28",
-          "sound": "BGM-28",
-          "start": 785.33,
           "end": 848.64,
-          "below_voice_db": 9.0,
-          "fade_in": 0.6,
-          "fade_out": 0.8,
+          "below_voice_db": 11.0,
+          "fade_in": 0.8,
+          "fade_out": 1.0,
           "loop": true
         },
         {
-          "id": "bgm-12-bgm-27",
-          "sound": "BGM-27",
+          "id": "bgm-09-b14-15-bgm31",
+          "sound": "BGM-31",
           "start": 848.64,
-          "end": 929.16,
-          "below_voice_db": 8.5,
-          "fade_in": 0.6,
-          "fade_out": 0.8,
-          "loop": true
-        },
-        {
-          "id": "bgm-13-bgm-28",
-          "sound": "BGM-28",
-          "start": 929.16,
           "end": 989.85,
-          "below_voice_db": 8.5,
-          "fade_in": 0.6,
-          "fade_out": 0.8,
+          "below_voice_db": 11.0,
+          "fade_in": 0.8,
+          "fade_out": 1.0,
           "loop": true
         },
         {
-          "id": "bgm-14-bgm-27",
-          "sound": "BGM-27",
+          "id": "bgm-10-b16-17-bgm14",
+          "sound": "BGM-14",
           "start": 989.85,
-          "end": 1063.25,
-          "below_voice_db": 8.5,
-          "fade_in": 0.6,
-          "fade_out": 0.8,
+          "end": 1123.48,
+          "below_voice_db": 11.0,
+          "fade_in": 0.8,
+          "fade_out": 1.0,
           "loop": true
         },
         {
-          "id": "bgm-15-bgm-28",
-          "sound": "BGM-28",
-          "start": 1063.25,
-          "end": 1253.8,
-          "below_voice_db": 8.5,
-          "fade_in": 0.6,
-          "fade_out": 0.8,
+          "id": "bgm-11-b18-bgm22",
+          "sound": "BGM-22",
+          "start": 1123.48,
+          "end": 1160.07,
+          "below_voice_db": 11.0,
+          "fade_in": 0.8,
+          "fade_out": 1.0,
           "loop": true
         },
         {
-          "id": "bgm-16-bgm-11",
+          "id": "bgm-12-b19-bgm32",
+          "sound": "BGM-32",
+          "start": 1160.07,
+          "end": 1206.83,
+          "below_voice_db": 10.5,
+          "fade_in": 0.8,
+          "fade_out": 1.0,
+          "loop": true
+        },
+        {
+          "id": "bgm-13-b20-bgm26",
+          "sound": "BGM-26",
+          "start": 1206.83,
+          "end": 1242.8,
+          "below_voice_db": 10.5,
+          "fade_in": 0.8,
+          "fade_out": 1.0,
+          "loop": true
+        },
+        {
+          "id": "bgm-14-s21-22-bgm11",
           "sound": "BGM-11",
           "start": 1242.8,
           "end": 1268.94,
-          "below_voice_db": 9.0,
-          "fade_in": 0.6,
-          "fade_out": 1.2,
+          "below_voice_db": 10.5,
+          "fade_in": 0.8,
+          "fade_out": 1.0,
           "loop": true
         }
       ]
@@ -2817,448 +3296,400 @@
       "kind": "sfx",
       "clips": [
         {
-          "id": "sfx-b01-radio",
-          "sound": "SFX-54",
-          "start": 0.05,
+          "id": "sfx-b01-heli-drop",
+          "sound": "SFX-57",
+          "start": 0.1,
           "gain_db": -16
         },
         {
-          "id": "sfx-b09-archival-real-audio",
-          "sound": "SFX-67",
-          "start": 543.84,
-          "gain_db": -2
+          "id": "sfx-relay-B01_02_VF-15c_dials",
+          "sound": "SFX-63",
+          "start": 12.91,
+          "gain_db": -19
         },
         {
-          "id": "sfx-ch01-transition",
+          "id": "sfx-ui-enter-ov_B01_p1",
+          "sound": "SFX-04",
+          "start": 13.01,
+          "gain_db": -15
+        },
+        {
+          "id": "sfx-ui-whoosh-ov_B01_p1",
+          "sound": "SFX-01",
+          "start": 13.01,
+          "gain_db": -18
+        },
+        {
+          "id": "sfx-jet-B01_05_VF-15c_f4_canopy",
+          "sound": "SFX-60",
+          "start": 51.05,
+          "gain_db": -16
+        },
+        {
+          "id": "sfx-b02-title-whoosh",
+          "sound": "SFX-01",
+          "start": 67.82,
+          "gain_db": -18
+        },
+        {
+          "id": "sfx-b02-title-swell",
+          "sound": "SFX-64",
+          "start": 67.85,
+          "gain_db": -18
+        },
+        {
+          "id": "sfx-ui-enter-ov_CH01_part1",
+          "sound": "SFX-04",
+          "start": 121.6,
+          "gain_db": -15
+        },
+        {
+          "id": "sfx-ui-whoosh-ov_CH01_part1",
+          "sound": "SFX-01",
+          "start": 121.6,
+          "gain_db": -18
+        },
+        {
+          "id": "sfx-ch-pl-ch01",
           "sound": "SFX-68",
           "start": 121.62,
           "gain_db": -14
         },
         {
-          "id": "sfx-ch02-transition",
+          "id": "sfx-heli-B03_01_VF-04_hueys",
+          "sound": "SFX-57",
+          "start": 136.27,
+          "gain_db": -16
+        },
+        {
+          "id": "sfx-blast-B03_02_VF-15a_bombs",
+          "sound": "SFX-62",
+          "start": 152.54,
+          "gain_db": -16
+        },
+        {
+          "id": "sfx-wind-B03_03_VF-11_jungle",
+          "sound": "SFX-42",
+          "start": 168.6,
+          "gain_db": -21
+        },
+        {
+          "id": "sfx-map-B04_02_MAP_ANIM",
+          "sound": "SFX-65",
+          "start": 215.72,
+          "gain_db": -18
+        },
+        {
+          "id": "sfx-ch-B04_CH_PL_CH02",
           "sound": "SFX-68",
           "start": 268.36,
           "gain_db": -14
         },
         {
-          "id": "sfx-ch03-transition",
+          "id": "sfx-ch-tick-B04_CH_PL_CH02",
+          "sound": "SFX-04",
+          "start": 268.38,
+          "gain_db": -15
+        },
+        {
+          "id": "sfx-ui-enter-ov_B05",
+          "sound": "SFX-04",
+          "start": 273.64,
+          "gain_db": -15
+        },
+        {
+          "id": "sfx-ui-whoosh-ov_B05",
+          "sound": "SFX-01",
+          "start": 273.64,
+          "gain_db": -18
+        },
+        {
+          "id": "sfx-heli-B06_01_VF-15b_drop",
+          "sound": "SFX-57",
+          "start": 340.88,
+          "gain_db": -16
+        },
+        {
+          "id": "sfx-relay-B07_01_VF-15c_relay",
+          "sound": "SFX-63",
+          "start": 418.05,
+          "gain_db": -19
+        },
+        {
+          "id": "sfx-b07-ibm-hum",
+          "sound": "SFX-55",
+          "start": 467.94,
+          "gain_db": -22
+        },
+        {
+          "id": "sfx-artillery-B08_01_VF-19_dmz_smoke",
+          "sound": "SFX-58",
+          "start": 480.01,
+          "gain_db": -16
+        },
+        {
+          "id": "sfx-relay-B08_02_VF-15c_dials",
+          "sound": "SFX-63",
+          "start": 499.95,
+          "gain_db": -19
+        },
+        {
+          "id": "sfx-relay-B08_03_VF-15a_relaydiag",
+          "sound": "SFX-63",
+          "start": 520.0,
+          "gain_db": -19
+        },
+        {
+          "id": "sfx-ch-B08_CH_PL_CH03",
           "sound": "SFX-68",
           "start": 538.86,
           "gain_db": -14
         },
         {
-          "id": "sfx-ch04-transition",
+          "id": "sfx-ch-tick-B08_CH_PL_CH03",
+          "sound": "SFX-04",
+          "start": 538.88,
+          "gain_db": -15
+        },
+        {
+          "id": "sfx-b09-archival-real",
+          "sound": "SFX-67",
+          "start": 543.84,
+          "gain_db": 0
+        },
+        {
+          "id": "sfx-ui-enter-ov_B09",
+          "sound": "SFX-04",
+          "start": 553.64,
+          "gain_db": -15
+        },
+        {
+          "id": "sfx-ui-whoosh-ov_B09",
+          "sound": "SFX-01",
+          "start": 553.64,
+          "gain_db": -18
+        },
+        {
+          "id": "sfx-ch-B09_CH_PL_CH04",
           "sound": "SFX-68",
           "start": 618.49,
           "gain_db": -14
         },
         {
-          "id": "sfx-ch05-transition",
+          "id": "sfx-ch-tick-B09_CH_PL_CH04",
+          "sound": "SFX-04",
+          "start": 618.51,
+          "gain_db": -15
+        },
+        {
+          "id": "sfx-steps-B10_02_VF-15d_march",
+          "sound": "SFX-61",
+          "start": 639.63,
+          "gain_db": -18
+        },
+        {
+          "id": "sfx-wind-B10_04_VF-11_river",
+          "sound": "SFX-42",
+          "start": 668.55,
+          "gain_db": -21
+        },
+        {
+          "id": "sfx-wind-B11_01_VF-19_hills_mist",
+          "sound": "SFX-42",
+          "start": 683.51,
+          "gain_db": -21
+        },
+        {
+          "id": "sfx-blast-B11_02_VF-15a_blast",
+          "sound": "SFX-62",
+          "start": 699.81,
+          "gain_db": -16
+        },
+        {
+          "id": "sfx-wind-B11_03_VF-14_jungle",
+          "sound": "SFX-42",
+          "start": 714.9,
+          "gain_db": -21
+        },
+        {
+          "id": "sfx-ui-enter-ov_B12",
+          "sound": "SFX-04",
+          "start": 730.19,
+          "gain_db": -15
+        },
+        {
+          "id": "sfx-ui-whoosh-ov_B12",
+          "sound": "SFX-01",
+          "start": 730.19,
+          "gain_db": -18
+        },
+        {
+          "id": "sfx-steps-B12_02_VF-15c_porters",
+          "sound": "SFX-61",
+          "start": 749.24,
+          "gain_db": -18
+        },
+        {
+          "id": "sfx-museum-B13_01_VA-25_adsid_museum",
+          "sound": "SFX-66",
+          "start": 785.43,
+          "gain_db": -21
+        },
+        {
+          "id": "sfx-ch-B13_CH_PL_CH05",
           "sound": "SFX-68",
           "start": 843.66,
           "gain_db": -14
         },
         {
-          "id": "sfx-ch06-transition",
+          "id": "sfx-ch-tick-B13_CH_PL_CH05",
+          "sound": "SFX-04",
+          "start": 843.68,
+          "gain_db": -15
+        },
+        {
+          "id": "sfx-relay-B14_01_VF-15b_rxbox_open",
+          "sound": "SFX-63",
+          "start": 848.84,
+          "gain_db": -19
+        },
+        {
+          "id": "sfx-ui-enter-ov_B14",
+          "sound": "SFX-04",
+          "start": 848.94,
+          "gain_db": -15
+        },
+        {
+          "id": "sfx-ui-whoosh-ov_B14",
+          "sound": "SFX-01",
+          "start": 848.94,
+          "gain_db": -18
+        },
+        {
+          "id": "sfx-relay-B14_02_VF-15c_dials",
+          "sound": "SFX-63",
+          "start": 864.94,
+          "gain_db": -19
+        },
+        {
+          "id": "sfx-jet-B14_05_VF-15c_f4_canopy",
+          "sound": "SFX-60",
+          "start": 913.26,
+          "gain_db": -16
+        },
+        {
+          "id": "sfx-ui-b16-open",
+          "sound": "SFX-01",
+          "start": 1009.02,
+          "gain_db": -18
+        },
+        {
+          "id": "sfx-ui-b16-bar1",
+          "sound": "SFX-04",
+          "start": 1009.8,
+          "gain_db": -15
+        },
+        {
+          "id": "sfx-ui-b16-bar2",
+          "sound": "SFX-04",
+          "start": 1011.2,
+          "gain_db": -15
+        },
+        {
+          "id": "sfx-ui-b16-bar3",
+          "sound": "SFX-04",
+          "start": 1012.6,
+          "gain_db": -15
+        },
+        {
+          "id": "sfx-ui-b16-senate",
+          "sound": "SFX-16",
+          "start": 1016.6,
+          "gain_db": -18
+        },
+        {
+          "id": "sfx-ui-b16-cia",
+          "sound": "SFX-16",
+          "start": 1018.0,
+          "gain_db": -18
+        },
+        {
+          "id": "sfx-ch-B17_CH_PL_CH06",
           "sound": "SFX-68",
           "start": 1118.5,
           "gain_db": -14
         },
         {
-          "id": "sfx-b05-relay",
-          "sound": "SFX-63",
-          "start": 274.84,
-          "gain_db": -20
+          "id": "sfx-ch-tick-B17_CH_PL_CH06",
+          "sound": "SFX-04",
+          "start": 1118.52,
+          "gain_db": -15
         },
         {
-          "id": "sfx-b06-night",
-          "sound": "SFX-56",
-          "start": 346.68,
-          "gain_db": -20
-        },
-        {
-          "id": "sfx-b07-ibm",
-          "sound": "SFX-55",
-          "start": 419.85,
-          "gain_db": -25
-        },
-        {
-          "id": "sfx-b07-relay",
-          "sound": "SFX-63",
-          "start": 427.85,
-          "gain_db": -20
-        },
-        {
-          "id": "sfx-b14-radio-reprise",
-          "sound": "SFX-54",
-          "start": 849.64,
-          "gain_db": -16
-        },
-        {
-          "id": "sfx-b14-relay",
-          "sound": "SFX-63",
-          "start": 860.64,
-          "gain_db": -20
-        },
-        {
-          "id": "sfx-vf-00-vf-09",
-          "sound": "SFX-62",
-          "start": 0.25,
-          "gain_db": -18
-        },
-        {
-          "id": "sfx-vf-01-vf-01",
-          "sound": "SFX-62",
-          "start": 17.2,
-          "gain_db": -18
-        },
-        {
-          "id": "sfx-vf-02-vf-12",
-          "sound": "SFX-58",
-          "start": 34.15,
-          "gain_db": -18
-        },
-        {
-          "id": "sfx-vf-03-vf-14",
-          "sound": "SFX-61",
-          "start": 51.1,
-          "gain_db": -19
-        },
-        {
-          "id": "sfx-pl-04-pl_b02_opening_title",
-          "sound": "SFX-64",
-          "start": 67.95,
-          "gain_db": -19
-        },
-        {
-          "id": "sfx-vf-06-vf-03",
-          "sound": "SFX-57",
-          "start": 102.19,
-          "gain_db": -19
-        },
-        {
-          "id": "sfx-vf-07-vf-11",
-          "sound": "SFX-59",
-          "start": 119.25,
-          "gain_db": -20
-        },
-        {
-          "id": "sfx-vf-08-vf-03",
-          "sound": "SFX-57",
-          "start": 136.32,
-          "gain_db": -19
-        },
-        {
-          "id": "sfx-vf-09-vf-05",
-          "sound": "SFX-60",
-          "start": 151.98,
-          "gain_db": -19
-        },
-        {
-          "id": "sfx-vf-10-vf-09",
-          "sound": "SFX-62",
-          "start": 167.64,
-          "gain_db": -18
-        },
-        {
-          "id": "sfx-vf-11-vf-12",
-          "sound": "SFX-58",
-          "start": 183.3,
-          "gain_db": -18
-        },
-        {
-          "id": "sfx-vf-12-vf-05",
-          "sound": "SFX-60",
-          "start": 198.96,
-          "gain_db": -19
-        },
-        {
-          "id": "sfx-b04-anim-map",
-          "sound": "SFX-65",
-          "start": 210.01,
-          "gain_db": -20
-        },
-        {
-          "id": "sfx-vf-14-vf-10",
-          "sound": "SFX-59",
-          "start": 222.26,
-          "gain_db": -20
-        },
-        {
-          "id": "sfx-vf-16-vf-14",
-          "sound": "SFX-61",
-          "start": 273.59,
-          "gain_db": -19
-        },
-        {
-          "id": "sfx-vf-17-vf-04",
-          "sound": "SFX-57",
-          "start": 296.04,
-          "gain_db": -19
-        },
-        {
-          "id": "sfx-vf-18-vf-11",
-          "sound": "SFX-59",
-          "start": 318.48,
-          "gain_db": -20
-        },
-        {
-          "id": "sfx-vf-19-vf-11",
-          "sound": "SFX-59",
-          "start": 340.93,
-          "gain_db": -20
-        },
-        {
-          "id": "sfx-vf-20-vf-10",
-          "sound": "SFX-59",
-          "start": 366.65,
-          "gain_db": -20
-        },
-        {
-          "id": "sfx-vf-21-vf-14",
-          "sound": "SFX-61",
-          "start": 392.38,
-          "gain_db": -19
-        },
-        {
-          "id": "sfx-vf-22-vf-04",
-          "sound": "SFX-57",
-          "start": 418.1,
-          "gain_db": -19
-        },
-        {
-          "id": "sfx-vf-23-vf-03",
-          "sound": "SFX-57",
-          "start": 438.72,
-          "gain_db": -19
-        },
-        {
-          "id": "sfx-vf-24-vf-01",
-          "sound": "SFX-62",
-          "start": 459.34,
-          "gain_db": -18
-        },
-        {
-          "id": "sfx-vf-25-vf-05",
-          "sound": "SFX-60",
-          "start": 479.96,
-          "gain_db": -19
-        },
-        {
-          "id": "sfx-vf-26-vf-12",
-          "sound": "SFX-58",
-          "start": 499.67,
-          "gain_db": -18
-        },
-        {
-          "id": "sfx-vf-27-vf-10",
-          "sound": "SFX-59",
-          "start": 519.38,
-          "gain_db": -20
-        },
-        {
-          "id": "sfx-vf-30-vf-01",
-          "sound": "SFX-62",
-          "start": 553.59,
-          "gain_db": -18
-        },
-        {
-          "id": "sfx-vf-31-vf-04",
-          "sound": "SFX-57",
-          "start": 575.3,
-          "gain_db": -19
-        },
-        {
-          "id": "sfx-vf-32-vf-09",
-          "sound": "SFX-62",
-          "start": 597.01,
-          "gain_db": -18
-        },
-        {
-          "id": "sfx-vf-35-vf-14",
-          "sound": "SFX-61",
-          "start": 638.68,
-          "gain_db": -19
-        },
-        {
-          "id": "sfx-vf-36-vf-11",
-          "sound": "SFX-59",
-          "start": 653.64,
-          "gain_db": -20
-        },
-        {
-          "id": "sfx-vf-37-vf-04",
-          "sound": "SFX-57",
-          "start": 668.6,
-          "gain_db": -19
-        },
-        {
-          "id": "sfx-vf-38-vf-14",
-          "sound": "SFX-61",
-          "start": 683.56,
-          "gain_db": -19
-        },
-        {
-          "id": "sfx-vf-39-vf-05",
-          "sound": "SFX-60",
-          "start": 699.09,
-          "gain_db": -19
-        },
-        {
-          "id": "sfx-vf-40-vf-01",
-          "sound": "SFX-62",
-          "start": 714.61,
-          "gain_db": -18
-        },
-        {
-          "id": "sfx-vf-41-vf-14",
-          "sound": "SFX-61",
-          "start": 730.14,
-          "gain_db": -19
-        },
-        {
-          "id": "sfx-vf-42-vf-10",
-          "sound": "SFX-59",
-          "start": 748.62,
-          "gain_db": -20
-        },
-        {
-          "id": "sfx-vf-43-vf-12",
-          "sound": "SFX-58",
-          "start": 767.1,
-          "gain_db": -18
-        },
-        {
-          "id": "sfx-pl-44-pl_split_b13_sensor",
-          "sound": "SFX-66",
-          "start": 785.48,
+          "id": "sfx-wind-B18_01_VF-19_dmz_quiet",
+          "sound": "SFX-42",
+          "start": 1123.68,
           "gain_db": -21
         },
         {
-          "id": "sfx-vf-45-vf-05",
-          "sound": "SFX-60",
-          "start": 814.74,
-          "gain_db": -19
+          "id": "sfx-ui-enter-ov_B18",
+          "sound": "SFX-04",
+          "start": 1123.78,
+          "gain_db": -15
         },
         {
-          "id": "sfx-vf-47-vf-09",
-          "sound": "SFX-62",
-          "start": 848.89,
+          "id": "sfx-ui-whoosh-ov_B18",
+          "sound": "SFX-01",
+          "start": 1123.78,
           "gain_db": -18
         },
         {
-          "id": "sfx-vf-48-vf-01",
-          "sound": "SFX-62",
-          "start": 869.02,
-          "gain_db": -18
+          "id": "sfx-museum-B19_01_VA-27_nguyen_ba_tong",
+          "sound": "SFX-66",
+          "start": 1160.17,
+          "gain_db": -21
         },
         {
-          "id": "sfx-vf-49-vf-03",
-          "sound": "SFX-57",
-          "start": 889.15,
+          "id": "sfx-wind-B19_02_VF-19_clouds",
+          "sound": "SFX-42",
+          "start": 1183.65,
+          "gain_db": -21
+        },
+        {
+          "id": "sfx-wind-B20_01_VF-19_dmz_legacy",
+          "sound": "SFX-42",
+          "start": 1207.03,
+          "gain_db": -21
+        },
+        {
+          "id": "sfx-museum-B20_02_VA-25_adsid",
+          "sound": "SFX-66",
+          "start": 1218.92,
+          "gain_db": -21
+        },
+        {
+          "id": "sfx-relay-B20_03_VF-15c_relay",
+          "sound": "SFX-63",
+          "start": 1231.01,
           "gain_db": -19
         },
         {
-          "id": "sfx-vf-50-vf-04",
-          "sound": "SFX-57",
-          "start": 909.28,
-          "gain_db": -19
-        },
-        {
-          "id": "sfx-vf-51-vf-12",
-          "sound": "SFX-58",
-          "start": 929.41,
-          "gain_db": -18
-        },
-        {
-          "id": "sfx-vf-52-vf-11",
-          "sound": "SFX-59",
-          "start": 949.64,
+          "id": "sfx-ui-s21-paper",
+          "sound": "SFX-28",
+          "start": 1242.85,
           "gain_db": -20
         },
         {
-          "id": "sfx-vf-53-vf-14",
-          "sound": "SFX-61",
-          "start": 969.87,
-          "gain_db": -19
+          "id": "sfx-ui-s21-tick",
+          "sound": "SFX-04",
+          "start": 1242.85,
+          "gain_db": -15
         },
         {
-          "id": "sfx-vf-54-vf-03",
-          "sound": "SFX-57",
-          "start": 990.1,
-          "gain_db": -19
-        },
-        {
-          "id": "sfx-vf-55-vf-05",
-          "sound": "SFX-60",
-          "start": 1023.13,
-          "gain_db": -19
-        },
-        {
-          "id": "sfx-vf-57-vf-04",
-          "sound": "SFX-57",
-          "start": 1077.31,
-          "gain_db": -19
-        },
-        {
-          "id": "sfx-vf-58-vf-14",
-          "sound": "SFX-61",
-          "start": 1091.12,
-          "gain_db": -19
-        },
-        {
-          "id": "sfx-vf-59-vf-09",
-          "sound": "SFX-62",
-          "start": 1104.92,
-          "gain_db": -18
-        },
-        {
-          "id": "sfx-vf-61-vf-01",
-          "sound": "SFX-62",
-          "start": 1123.73,
-          "gain_db": -18
-        },
-        {
-          "id": "sfx-vf-62-vf-12",
-          "sound": "SFX-58",
-          "start": 1135.93,
-          "gain_db": -18
-        },
-        {
-          "id": "sfx-vf-63-vf-13",
-          "sound": "SFX-59",
-          "start": 1148.12,
-          "gain_db": -20
-        },
-        {
-          "id": "sfx-vf-64-vf-13",
-          "sound": "SFX-59",
-          "start": 1160.32,
-          "gain_db": -20
-        },
-        {
-          "id": "sfx-vf-65-vf-11",
-          "sound": "SFX-59",
-          "start": 1183.7,
-          "gain_db": -20
-        },
-        {
-          "id": "sfx-vf-66-vf-14",
-          "sound": "SFX-61",
-          "start": 1207.08,
-          "gain_db": -19
-        },
-        {
-          "id": "sfx-vf-67-vf-10",
-          "sound": "SFX-59",
-          "start": 1219.07,
-          "gain_db": -20
-        },
-        {
-          "id": "sfx-vf-68-vf-01",
-          "sound": "SFX-62",
-          "start": 1231.06,
-          "gain_db": -18
+          "id": "sfx-ui-s22-tick",
+          "sound": "SFX-04",
+          "start": 1253.85,
+          "gain_db": -15
         }
       ]
     }

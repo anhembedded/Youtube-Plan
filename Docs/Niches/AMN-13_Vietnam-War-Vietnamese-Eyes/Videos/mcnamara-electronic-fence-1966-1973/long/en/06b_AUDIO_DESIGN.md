@@ -182,3 +182,22 @@
   - `SIL-34` **sau `T195`** (`1.5 s`) — Dry-wit sau *“spreadsheet”*.
 - **Khoảng nghỉ cuối beat & chuyển chương lớn (`54.20 s`):**
   - `SIL-04` **sau `B01`** (`1.8 s`), `SIL-07` **sau `B02`** (`2.5 s`), `SIL-08` **sau `B03`** (`2.5 s`), **`SIL-10` sau `B04`** (`3.0 s` — **Chapter Card `CH02`** + `SFX-63` `-20 dB`), `SIL-12` **sau `B05`** (`2.2 s`), `SIL-15` **sau `B06`** (`2.2 s`), `SIL-18` **sau `B07`** (`1.8 s`), **`SIL-20` sau `B08`** (`3.5 s` — **Chapter Card `CH03`** `NO-HUMOR ZONE` + `SFX-62` `-18 dB`), **`SIL-22` sau `B09`** (`3.5 s` — **Chapter Card `CH04`** `Trường Sơn` + `SFX-59` `-20 dB`), **`SIL-23` sau `B10`** (`5.0 s` — silent storytelling *“Just look at the land.”*), `SIL-25` **sau `B11`** (`2.2 s`), `SIL-26` **sau `B12`** (`2.0 s`), **`SIL-28` sau `B13`** (`3.0 s` — **Chapter Card `CH05`** + `SFX-54` `-16 dB`), `SIL-31` **sau `B14`** (`2.0 s`), `SIL-33` **sau `B15`** (`2.2 s`), `SIL-35` **sau `B16`** (`2.5 s`), **`SIL-36` sau `B17`** (`3.5 s` — **Chapter Card `CH06`** + `SFX-62` `-18 dB`), `SIL-37` **sau `B18`** (`2.8 s`), **`SIL-38` sau `B19`** (`3.5 s`), **`SIL-39` sau `B20`** (`4.5 s` — lắng trước `Selected Sources`).
+
+---
+
+## Cập nhật Đồng bộ Bản dựng v3 (`2026-12-21`, `DEF-02` — Đổi lịch `BGM` sáng hơn)
+
+Theo phản hồi Owner (*"nhạc tốt, nhưng tối quá, cần đánh giá lại nhạc"*), lịch nhạc trong `produce/VP-047_en/timeline.json` v3 đã chuyển từ `98%` `BGM-27/28` sang dải *Historical Adventure & Discovery*:
+- **`B01–B04` (`0:00–4:33`):** `BGM-23` (*Curious Historical Adventure*, 96 BPM, `below_voice_db: 11.0`)
+- **`B05–B07` (`4:33–7:59`):** `BGM-24` (*Light Wit & Archival Detective*, 102 BPM, `below_voice_db: 11.5`)
+- **`B08` (`7:59–9:03`):** `BGM-25` (*Industrial Weight & Calm Tension*, 72 BPM, `below_voice_db: 11.0`)
+- **`B09` (`9:13–10:23`, `[NO-HUMOR ZONE]`):** `BGM-28` (*Trường Sơn Night Solemn*, `below_voice_db: 11.0`)
+- **`B10` (`10:23–11:23`):** `BGM-23` (`below_voice_db: 11.0`)
+- **`B11` (`11:23–12:09`, `[NO-HUMOR ZONE]`):** `BGM-28` (`below_voice_db: 11.0`)
+- **`B12–B13` (`12:09–14:08`):** `BGM-23` (`below_voice_db: 11.0`)
+- **`B14–B17` (`14:08–18:43`):** `BGM-24` (`below_voice_db: 11.5`)
+- **`B18` (`18:43–19:20`):** `BGM-25` (`below_voice_db: 11.0`)
+- **`B19` (`19:20–20:06`, `[NO-HUMOR ZONE]`):** `BGM-28` (`below_voice_db: 11.0`)
+- **`B20` (`20:06–20:42`):** `BGM-26` (*Airborne Wonder Horizon*, 84 BPM, `below_voice_db: 10.5`)
+- **`S21–S22` (`20:42–21:09`):** `BGM-11` (*Reflective End*, `below_voice_db: 10.5`)
+- **Trần loudness:** `lufs: -14.0`, `true_peak_db: -2.5` (đo trên preview v3: **`-14.8 LUFS`**, **`-1.2 dBTP`**, `voice_over_music_db: 8.7–16.0 dB`).
