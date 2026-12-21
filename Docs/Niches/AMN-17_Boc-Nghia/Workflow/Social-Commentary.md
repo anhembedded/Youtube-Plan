@@ -17,9 +17,9 @@ Khi làm storyboard Tầng 6 từ bản lời đã chọn, áp dụng `.agents/s
 
 Mở [CH-5](../rules/03_STYLE_GUIDE.md), [CH-8](../Channel/BRAND-IDENTITY.md), [CH-9](../Channel/ART-STYLE-SPEC-genz-machiavelli-red.md) và [BP-05](../Channel/visual-references/README.md#bp-05--comic-animation). Dùng Pilot 01 để tham chiếu cách dàn trang và chuyển động. Dùng Gen Z Machiavelli Red và hướng mỹ thuật đã duyệt của tập nếu có cho prompt.
 
-Ghi trang, prompt tạo hình và chỉ đạo chuyển động trong storyboard hoặc theo [mẫu bàn giao trang truyện](../../../Documentary-System/common/artifact-templates/06_COMIC_PAGE_DIRECTION.template.md). Nếu chưa có take, neo cue vào cụm lời và đánh dấu thời gian tạm. Khi có phạm vi dựng, giao trang, lớp hình và cue sang Vidkit để ráp thử. Giữ nhãn minh họa và kiểm thứ tự đọc, độ rõ phụ đề và nhịp mỉa trên màn hình đích.
+Ghi một prompt và một master đầy đủ cho mỗi trang, rồi cắt từng ô từ master để chuyển động cả ô và đưa chữ thoại vào theo cue. Hình bên trong ô giữ tĩnh. Dùng [mẫu bàn giao trang truyện](../../../Documentary-System/common/artifact-templates/06_COMIC_PAGE_DIRECTION.template.md) để lưu tọa độ crop và trạng thái theo từng cue. Nếu chưa có take, neo cue vào cụm lời và đánh dấu thời gian tạm. Khi có phạm vi dựng, giao trang, lớp hình và cue sang Vidkit để ráp thử. Giữ nhãn minh họa và kiểm thứ tự đọc, độ rõ phụ đề và nhịp mỉa trên màn hình đích.
 
-Ví dụ minh họa cho BN-01. Trang mở bằng ô lớn cho thấy một buổi hẹn. Ô chen để lộ góc hồ sơ dưới bàn tay. Tới “vòng phỏng vấn”, ô hồ sơ mở rộng và người xem nhận ra bố cục giống bàn tuyển dụng. Hai tài sản cần tạo là khung bàn hẹn và hình hồ sơ riêng để điều khiển ô chen.
+Ví dụ minh họa cho BN-01. Trang mở bằng ô lớn cho thấy một buổi hẹn. Ô chen để lộ góc hồ sơ dưới bàn tay. Tới “vòng phỏng vấn”, ô hồ sơ mở rộng và người xem nhận ra bố cục giống bàn tuyển dụng. Cả ba ô được tạo chung trong một master. Crop ô hồ sơ từ master để dựng inset và cue lộ ô riêng.
 
 ## Áp dụng BN-01
 

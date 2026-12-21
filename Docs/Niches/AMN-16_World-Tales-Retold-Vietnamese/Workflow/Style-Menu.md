@@ -30,7 +30,7 @@ Chú thích: K3 chỉ nên dùng với lời thoại có trích dẫn từ ngu�
 ## 2. Định dạng và độ dài
 | Lựa chọn | Mô tả | Nguồn | Ghi chú |
 | :--- | :--- | :--- | :--- |
-| F1. Shorts dọc 9:16 | **Story Narrative Trailer (`60–90 s`, hướng mới):** trích 1 cung cao trào dẫn sang Long (`Ali Baba Cassim Trailer v3.0`) · *Lịch sử:* `120–150 s` (`Aladdin` `EPIC-049`) | `Ali Baba short/vi v3.0` | Trailer không spoil kết cục, gắn Related Video sang Long |
+| F1. Shorts dọc 9:16 | **Story Narrative Trailer (hướng mới, độ dài tùy video):** trích 1 cung cao trào dẫn sang Long (`Ali Baba Cassim Trailer v3.0`) · *Lịch sử:* `120–150 s` (`Aladdin` `EPIC-049`) | `Ali Baba short/vi v3.0` | Trailer không spoil kết cục, gắn Related Video sang Long |
 | F2. Video dài ngang 16:9 | Khoảng 15 phút | Brief Ali Baba | Ngoài cụm Shorts; đo riêng, không trộn KPI |
 
 ## 3. Giọng đọc & Chế độ Diễn xuất (`Single Source` + Audio Tags)
@@ -47,7 +47,7 @@ Tốc độ giọng: giữ nhịp đọc tự nhiên của giọng đã được
 | :--- | :--- | :--- | :--- |
 | H1. Tờ ghép `2×4` & *Motion-Comic* (`HERO` + `ACTING_SHEET` + `COMIC_PAGE`) | Kết hợp tờ ghép 8 cảnh, `ACTING_SHEET` cùng góc máy (`2×2`), mở panel `1→2→3`/`Split`/`Inset` và lớp môi trường `vidkit` (`CH-8`) | [`Visual-Storytelling-Direction`](../Channel/Visual-Storytelling-Direction.md) · [D-226](../../../Decisions/D-226_amn16-aladdin-video-ai-reenactment-images.md) | Bắt buộc cho hình AI thế hệ mới; không dựng slideshow tĩnh đơn điệu |
 | H2. Ảnh tư liệu thật (CC0 hoặc miền công cộng) | Ghi bảo tàng, thư viện và giấy phép | [Aladdin-Source-Rights](../Research/Aladdin-Source-Rights.md) | Nên pha với H1, không chỉ ảnh tĩnh |
-| H3. Hình AI vẽ bằng Muse AI | Chú thích "Minh họa do AI vẽ"; khai nội dung thay đổi | Owner chọn Muse AI (chat 2026-12-16) | Điều khoản của Muse AI chưa đọc |
+| H3. Hình AI vẽ bằng Muse AI | Không overlay trên khung; khai ở mô tả và màn cuối | Owner chọn Muse AI (chat 2026-12-16) | Điều khoản của Muse AI chưa đọc |
 
 ## 5. Phụ đề và chữ
 | Lựa chọn | Mô tả | Nguồn |

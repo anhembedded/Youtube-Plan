@@ -18,7 +18,7 @@ Mỗi video `AMN-16` phải có `02_SOURCE_DOSSIER.md` (hoặc bảng nguồn đ
 2. **Ranh giới lời bình hiện đại vs. dữ kiện cổ:**
    - Lời bình cá nhân của người kể (so sánh xác thực hai lớp, kế toán, đăng xuất, đổi *skin*) **không cần gắn mã `F-n`** vì là góc nhìn bình luận của narrator, **nhưng không được tự ý thêm chi tiết cốt truyện hay con số lịch sử không có trong nguồn `F/I/H/U`**.
    - Quy ước diễn đạt dân gian (như gọi bình da là *"chum"* hay dụng cụ đong là *"cái đấu"*) phải ghi rõ trong mục *Fidelity Notes* của `02_SOURCE_DOSSIER.md` / `05_SCRIPT.md`.
-3. **Bản quyền hình ảnh & âm thanh:** Tờ ghép AI phải ghi chú minh họa AI; ảnh tư liệu bảo tàng phải lưu giấy phép `CC0`/`Public Domain` trước khi dùng (`D-226`). Tuyệt đối không chèn meme clip hoặc nhạc trend có bản quyền.
+3. **Bản quyền hình ảnh & âm thanh:** Hình AI khai trong mô tả và màn cuối (không overlay trên khung hình); ảnh tư liệu bảo tàng phải lưu giấy phép `CC0`/`Public Domain` trước khi dùng (`D-226`). Tuyệt đối không chèn meme clip hoặc nhạc trend có bản quyền.
 
 ---
 

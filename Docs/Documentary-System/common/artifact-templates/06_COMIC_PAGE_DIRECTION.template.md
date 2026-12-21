@@ -16,7 +16,7 @@
 
 ## 2. Trang truyện
 
-Lặp khối dưới cho mỗi trang. Dùng cùng mã trang, panel và hình ở cả phần bố cục, prompt và chuyển động.
+Lặp khối dưới cho mỗi trang. Mỗi trang có một master hoàn chỉnh và một tệp crop từ master cho mỗi panel.
 
 ### Trang [PG01] · [Tên nhịp] · [S01 nếu có]
 
@@ -29,23 +29,22 @@ Lặp khối dưới cho mỗi trang. Dùng cùng mã trang, panel và hình ở
 #### Panel [PG01-A]
 
 - **Vai trò:** [Thiết lập, đối lập, phản ứng, tiết lộ, hệ quả hoặc giữ nhịp]
-- **Dàn cảnh:** [Nội dung nhìn thấy, cỡ cảnh, điểm nhìn, hướng nhìn, hành động/pose đầu và cuối]
+- **Dàn cảnh:** [Hình tĩnh của ô, cỡ cảnh, điểm nhìn, ánh mắt, tư thế và chi tiết kể chuyện]
 - **Đọc và che:** [Vị trí, vùng cần giữ nguyên, chi tiết xuất hiện ngay hoặc để lộ sau]
-- **Hình sử dụng:** [Mã hình bên dưới hoặc hình đã có. Ghi lớp nào độc lập.]
+- **Crop từ master:** [Mã và phiên bản master, rect x/y/w/h hoặc đa giác đo trên ảnh đã nhận, tên tệp crop. Ghi Chưa đo khi mới có bố cục dự kiến. Kiểm nét, mép và ô bên cạnh.]
 
-#### Hình [PG01-ART01]
+#### Master [PG01-MASTER]
 
-- **Đích sản xuất:** [Tên tệp, panel đích và ảnh toàn trang / ảnh một ô / chỉnh pose / nền sạch / lớp hoặc mask rời]
-- **Tham chiếu:** [Phiên bản của ảnh neo, nhân vật, địa điểm hoặc mẫu chất liệu. Chỉ rõ công dụng từng mẫu.]
-- **Ràng buộc:** [Tỷ lệ và crop, continuity, khoảng mở rộng, alpha/mask, vùng chữ hậu kỳ, quy định minh họa nếu có]
-- **Prompt dùng để tạo hình:** [Prompt hoàn chỉnh cho trang hoặc lớp, ghép phần mỹ thuật chung với chỉ đạo riêng của trang nếu có. Với hình đã có, ghi tệp và cách crop/tách cần thiết.]
-- **Crop hoặc mask sau khi có ảnh:** [Tệp và phiên bản, tọa độ trên ảnh thật hoặc mask đã đo, độ nét ở cỡ panel và cỡ toàn màn nếu cần. Ghi Chưa đo khi mới có bố cục dự kiến.]
+- **Đích sản xuất:** [Tên tệp PNG của trang đầy đủ, tỷ lệ và kích thước cần để crop còn rõ ở cỡ dựng.]
+- **Tham chiếu:** [Ảnh neo, nhân vật, địa điểm hoặc mẫu chất liệu và vai trò từng mẫu.]
+- **Prompt dùng để tạo hình:** [Một prompt hoàn chỉnh cho toàn trang, gồm vị trí và nội dung từng ô, hướng đọc, lớp viền, ánh sáng và vùng chữ sẽ thêm ở hậu kỳ.]
+- **Phiên bản và kiểm crop:** [Master đã chọn và số ô đủ, bảng crop đo lại, panel cần sửa hoặc phóng toàn màn.]
 
 #### Chuyển động [PG01-M01]
 
-- **Đối tượng và tài sản:** [Mã panel, hình, lớp hoặc chữ. Ghi quan hệ chồng lớp.]
+- **Đối tượng:** [Crop panel từ master, trang hoàn chỉnh, hoặc lớp thoại/caption. Với thoại, ghi nguyên văn nội dung hiển thị và panel/điểm neo.]
 - **Cue và thời gian:** [Tnn/cụm neo hoặc hành động, offset, thời gian chuyển và thời gian giữ. Ghi rõ mốc đo hoặc tạm.]
-- **Trạng thái đầu → cuối:** [Vị trí/crop/pose, hướng đi hoặc kiểu lộ, phần ở lại và phần bị che]
+- **Trạng thái đầu → cuối:** [Cách ô lộ, đổi cỡ, đứng hoặc chuyển tiêu điểm. Với thoại, ghi cách hiện, giữ và tắt theo cue.]
 - **Ánh xạ khi dựng:** [Thao tác Vidkit đã đối chiếu, hoặc khoảng trống năng lực và cách thay thế giữ cùng dụng ý]
 - **Kiểm khung:** [Đầu, giữa, cuối chuyển động, thứ tự nhìn, vùng chữ và chi tiết cần đọc]
 
@@ -58,6 +57,6 @@ Lặp khối dưới cho mỗi trang. Dùng cùng mã trang, panel và hình ở
 
 ## 4. Bàn giao
 
-- **Cho người tạo hình:** [Mã và tệp cần tạo, phụ thuộc chưa có, prompt nào đã sẵn sàng]
-- **Cho Vidkit:** [Trang, thứ tự panel, lớp cần nhập, các cue cần khoá lại khi có take]
+- **Cho người tạo hình:** [Mỗi trang một tên tệp master và một prompt, kèm ảnh tham chiếu.]
+- **Cho Vidkit:** [Master, các crop xuất từ master, thứ tự lộ ô, lớp chữ thoại và các cue cần khoá lại khi có take.]
 - **Ráp thử và duyệt:** [Chưa ráp / link đoạn ráp thử và trạng thái kiểm. Nếu đoạn trọng điểm đi qua hai trang, xem hai trang liền nhau để kiểm nghĩa và nhịp ở điểm nối.]

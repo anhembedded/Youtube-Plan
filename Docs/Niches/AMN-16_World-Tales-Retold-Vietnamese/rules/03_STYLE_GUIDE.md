@@ -57,7 +57,36 @@ Trước khi Owner phê duyệt tạo toàn bộ bộ câu thoại (và trước
 
 ## 4. Đạo diễn Cảnh truyện Chuyển động (`CH-8`), Visual QA & QC Bản dựng (`Production-Standard`)
 
-- **Hình ảnh & Đạo diễn:** Áp dụng trọn bộ [`Channel/Visual-Storytelling-Direction.md`](../Channel/Visual-Storytelling-Direction.md) (kế thừa từ `AMN-15` `pilot01-weekend-plans` & `ZUP-01 §4` trên chất sơn dầu người lớn `D-226`, `D-228`): **không** dựng slideshow tĩnh đơn điệu; rà `10` phương diện đạo diễn, phối hợp `2×4`, `ACTING_SHEET` (`2×2`), `COMIC_PAGE` (`1→2→3` / `Split` / `Inset`), chú thích `"Minh họa do AI vẽ"` và khai `Altered content = Yes`.
+- **Hình ảnh & Đạo diễn:** Áp dụng trọn bộ [`Channel/Visual-Storytelling-Direction.md`](../Channel/Visual-Storytelling-Direction.md) (kế thừa từ `AMN-15` `pilot01-weekend-plans` & `ZUP-01 §4` trên chất sơn dầu người lớn `D-226`, `D-228`): **không** dựng slideshow tĩnh đơn điệu; rà `10` phương diện đạo diễn, phối hợp `2×4`, `ACTING_SHEET` (`2×2`), `COMIC_PAGE` (`1→2→3` / `Split` / `Inset`), **không** overlay chữ khai AI trên khung hình (khai ở mô tả và màn cuối), khai `Altered content = Yes`.
 - **Chuyển động, hệ FX `AMN-15` & khoảng lặng:** Chủ động tận dụng trọn bộ FX dựng truyện của `AMN-15` trong `vidkit` cho tranh tĩnh (`comic-motion`, `comic-panel` `split_keys`/`inset`, `comic-fx`, `comic-manpu`, `comic-sfx`, `warp`, `particles`, `effect`, `adjust`), `J/L-cut` chuyển `ENV`, chống *split-attention* trên câu đinh; `30 fps`; khoảng lặng đặt ở `timeline.json` (`D-212`).
 - **Visual QA & Motion QC (`§6–§7`):** Mọi ảnh AI qua `10` tiêu chí Visual QA trước khi vào dựng; bản dựng kiểm `video-check` + `--lint-only`, contact sheet `2 fps`, `video-sound` (`0` lặng ngoài ý đồ), `-14.0 LUFS / ≤ -1.0 dBTP`, SHA-256 và duyệt `1×` trên điện thoại.
 - **Phụ đề & Màn cuối:** Theo [`Style-Menu.md`](../Workflow/Style-Menu.md) (`P1` chữ trơn cho `K1` hoặc `P2` phân màu không hộp nền đen cho `K2`); màn cuối ghi công & nguồn thật theo [`Production-Standard §8`](../Workflow/Production-Standard.md#8-ghi-công-và-nguồn-ở-màn-cuối-mọi-video-amn-16).
+
+---
+
+## 5. Hình ảnh tĩnh comic-panel (2026-12-21)
+
+### Nguyên tắc
+Ảnh tĩnh nhưng không slideshow buồn ngủ: chuyển động đến từ cắt cảnh, đổi bố cục, đổi cỡ cảnh và panel kể chuyện.
+
+### Bắt buộc
+1. Xoay bố cục liên tục: full khung → comic 2 panel phản ứng → 3 panel hành động → insert vật phẩm/bàn tay → thẻ chương → thẻ đúc kết.
+2. Panel 3 nhịp cho hành động: gõ cửa → cửa mở → nhân vật phản ứng; không cần animation.
+3. Đổi cỡ cảnh mỗi nhịp: toàn cảnh, trung cảnh thoại, cận mặt, insert vật phép, toàn cảnh sau lưng lúc rời đi/kết.
+4. Cắt hoặc đổi layout mỗi 4–8 giây ở đoạn thoại/hành động; thẻ đúc kết giữ lâu hơn để đọc.
+5. Nhân vật có dấu hiệu nhận diện cố định: dáng tóc, trang phục, màu chủ đạo, một phụ kiện riêng; giữ nguyên 3 ngôn ngữ, chỉ đổi giọng/chữ.
+6. Chừa vùng sub sạch ở 15–20% dưới khung hoặc dải nền bán trong suốt cố định; bong bóng thoại, banner và sub không tranh cùng một vùng.
+7. Một lớp chữ chính tại một thời điểm: sub mang thoại; chữ trên hình chỉ là tên chương, từ phép, mốc tiến độ hoặc câu đúc kết. Không lặp nguyên sub trong bong bóng.
+8. Master hình không chữ đọc được trên biển hiệu/sách/vật phẩm; xuất lớp chữ riêng cho VI/JA/EN, kiểm độ dài dòng từng ngôn ngữ.
+9. Mốc tiến độ trong truyện: “Thử thách 1/3”, “Điều ước thứ hai”, biểu tượng chìa khóa/sao/lông vũ đầy dần.
+10. Thẻ câu hỏi 3–5 giây trước đoạn lộ diện/cao trào để khán giả đoán, rồi mới mở.
+11. Tái dùng hình khóa ở cao trào/tổng kết bằng crop gần hơn, chia panel khác hoặc đổi tông màu; ý nghĩa/framing phải khác lần đầu.
+12. Bảng màu mỗi truyện: nền ấm thống nhất của kênh + một màu nhấn theo bối cảnh (rừng xanh, hoàng cung tím, biển teal, nguy hiểm đỏ).
+13. Kết: thẻ đúc kết sạch + tease hình tập sau 3 giây; logo kênh nhỏ, cố định vị trí.
+14. Chuyển động ảnh tĩnh: zoom một chiều chậm 102–108%, chuyển panel trượt/lật trang, hiệu ứng sáng/lấp lánh cho phép thuật.
+15. Kiểm bản final với caption nền tảng bật, ở kích thước điện thoại; caption không được che chữ khóa/sub cháy.
+
+### Cấm
+- Giữ một trung cảnh lâu chỉ thay sub.
+- Sub cháy + caption + bong bóng chồng nhau.
+- Nhân vật đổi tóc/trang phục/màu giữa các cảnh không có lý do truyện.

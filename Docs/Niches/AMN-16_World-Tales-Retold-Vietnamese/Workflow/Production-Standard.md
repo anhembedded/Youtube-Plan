@@ -17,7 +17,7 @@
 1. **Narrator Personality Pass (`rules/01` §1):** Người kể là một người bạn có cá tính, quan điểm và khiếu hài hước — chủ động bình luận tình huống, *deadpan*, châm biếm nhẹ và liên tưởng bất ngờ; tham khảo tinh thần trò chuyện của *Vui Vẻ* và *Văn Vở*, tự phát triển bản sắc riêng, không sao chép. Dữ kiện nguồn tách khỏi lời bình hiện đại (`[F/I/H/U]`).
 2. **Meme & Cultural Relevance Pass (`rules/02` §2):** Trước khi khóa `05_SCRIPT.md` và tạo giọng, bắt buộc khảo sát cộng đồng Facebook, meme groups, TikTok, Threads và văn hóa Gen Z Việt Nam đang thịnh hành (`templates/Meme-Cultural-Research-Log.md`), ghi đủ **nguồn, ngày nghiên cứu, ngữ cảnh, ý nghĩa, đánh giá phù hợp**; nếu nền tảng bị chặn phải báo cáo giới hạn và tìm nguồn mở thay thế (cấm bịa trend). **Không áp quota số lượng meme tối thiểu.**
 3. **Mạch kể & Van điều tiết (`[NO-HUMOR ZONE]`):** **`AMN-16` là kênh kể chuyện có chiều sâu, không phải kênh kiến thức dùng truyện làm ví dụ.** Đặt khán giả vào khoảnh khắc truyện (thì hiện tại, nhịp căng–thả tự nhiên; khảo cứu văn bản đưa xuống Show Notes/mô tả hoặc chỉ nhắc thật ngắn nếu làm sâu *payoff* nhân vật, không biến phần kết thành bài giảng). Bỏ công thức cứng *"mỗi cảnh một câu chốt meme"* hay ép tỷ lệ cảnh đùa; ngắt hài đột ngột khi chạm tới cái chết, tang lễ hoặc thân phận nô lệ (`rules/00 §2`).
-4. **Cấu trúc & Khớp hình:** Triển khai qua cấu trúc 8 tầng ([`rules/01 §2`](../rules/01_EDITORIAL_RULES.md#2-trách-nhiệm-từng-tầng-trong-hệ-thống-8-tầng-cho-amn-16)); mở đầu bằng tình huống/nghịch lý đắt nhất ngay trong câu chuyện và kết trả trọn *payoff* nhân vật (với Short `60–90 s`, dùng **Story Narrative Trailer** dừng ở *cliffhanger* dẫn về bản dài); độ dài cảnh cân bằng, khớp ô hình tờ ghép.
+4. **Cấu trúc & Khớp hình:** Triển khai qua cấu trúc 8 tầng ([`rules/01 §2`](../rules/01_EDITORIAL_RULES.md#2-trách-nhiệm-từng-tầng-trong-hệ-thống-8-tầng-cho-amn-16)); mở đầu bằng tình huống/nghịch lý đắt nhất ngay trong câu chuyện và kết trả trọn *payoff* nhân vật (với Short (độ dài tùy video), dùng **Story Narrative Trailer** dừng ở *cliffhanger* dẫn về bản dài); độ dài cảnh cân bằng, khớp ô hình tờ ghép.
 
 ## 3. Kiểm định Tự động, QC Độc lập (`QG-7`) & Duyệt Nghệ thuật của Owner
 Phân tách rạch ròi ba lớp kiểm tra (chi tiết tại [`rules/01 §3`](../rules/01_EDITORIAL_RULES.md#3-phân-biệt-kiểm-định-tự-động-vs-nghiệm-thu-nghệ-thuật-của-owner)):
@@ -68,10 +68,38 @@ Phân tách rạch ròi ba lớp kiểm tra (chi tiết tại [`rules/01 §3`](.
 ## 9. Menu chọn kiểu video
 Mỗi video chọn kiểu kể (lời dẫn trọn, lời dẫn + thoại nhân vật hư cấu, lời dẫn + thoại người thật), định dạng, giọng, hình, phụ đề và nhạc theo [Style-Menu](Style-Menu.md), rồi ghi lựa chọn vào `Pilot-Brief.md` của video trước khi tạo giọng và hình.
 
+## 10. Bảng rule vắn tắt (QC đối chiếu từng dòng)
 
-## Git — branch riêng và pull request (chủ kênh chốt 2026-12-16)
+| Nhóm | Rule ràng buộc | Kiểm tra |
+|---|---|---|
+| **Kênh** | Hỏi kênh + ngôn ngữ + tên/URL trước khi viết kịch bản; không tự bịa tên kênh | Ghi trong hồ sơ tập |
+| **Kể chuyện** | Video dài 56–72 cảnh, mỗi nhịp truyện một cảnh; kể trong khoảnh khắc, không tóm tắt giai đoạn đời | Đếm cảnh; QC chiều sâu |
+| **Kiến thức** | Đóng khung đầu–cuối tối đa 2+1 cảnh; nhân vật trong truyện không giảng truyền bản; người thật không bịa thoại | Đếm dòng giảng = 0 giữa truyện |
+| **Lời bình** | Người dẫn được bình, nêu chính kiến và rút ý cuối cảnh: đó là cá tính kênh ([D-244](../../../Decisions/D-244_amn16-consolidation-newest-rule-wins.md)); không gán lời cho người thật | Nghe: bình nảy ra từ tình tiết, không đọc như bài giảng |
+| **Đối thoại** | Cảnh quan trọng tối thiểu 3 lượt trao đổi; duyên dáng, hài, trêu chọc trong từng câu, không 1 câu đùa/cảnh | Đếm lượt thoại |
+| **Gay cấn** | Không báo trước kết cục/thân phận; hook có tiếng từ giây đầu, không thẻ tiêu đề câm | Nghe 10s đầu |
+| **Hình ảnh** | Mỗi cảnh ảnh riêng khổ ngang ≥2560×1440, full khung, không bóp/méo/trụ mờ; nhân vật nhất quán, đúng ngữ cảnh, người nói có mặt; thần đèn khói xanh từ đèn, thần nhẫn khói bạc-vàng từ nhẫn, pháp sư người thật không khói | Trích khung đầu/giữa/cao trào/cuối, nét 100% |
+| **Tầm nhìn hình động** | Chuẩn kênh theo video mẫu chủ kênh duyệt: hình động ghép khung truyện tranh, nhân vật diễn xuất trong khung, chữ nổi bật, nhịp nhanh cuốn hút; không chỉ tranh tĩnh phóng to/thu nhỏ. Mỗi cảnh quan trọng có chuyển động/bố cục khung rõ, điểm nhìn và phản ứng nhân vật đọc được ngay | Xem test tắt tiếng + có tiếng; trích khung đầu/giữa/cao trào; QC đối chiếu video mẫu |
+| **Ngôn ngữ truyện tranh** | Viết ô chủ → tác nhân chen → phản ứng/hệ quả → reset, hoặc chỉ rõ vì sao giữ toàn khung. Chốt điểm nhìn, diễn xuất, bố cục và nhịp âm trước khi chọn ảnh, FX | Xem khung trước/trong/sau khi thêm ô, lượt tắt tiếng và lượt có tiếng 1× trên điện thoại |
+| **Giọng** | Một nhân vật một giọng ghim xuyên tập/loạt, ghi bảng gán giọng + thẻ cá tính; tốc độ tham chiếu 1,5× | Bảng giọng trong hồ sơ 05b |
+| **Diễn xuất** | Thẻ diễn xuất bắt buộc từng dòng: biểu cảm, cường độ 1–3, điểm ngắt, từ nhấn, khoảng lặng; không thẻ không tạo giọng | Hồ sơ giọng 05b từng tập |
+| **Âm thanh** | Đo thời lượng thật từng dòng kể cả hook, khóa hình/phụ đề/karaoke theo giọng; không méo cao độ, không đọc quá nhanh, phát âm tên riêng đúng | QC nghe toàn bộ thoại, kiểm tra mù nhân vật/cảm xúc |
+| **Phụ đề** | Chia dòng theo người nói, màu cố định theo nhân vật, karaoke khớp giọng, nền/ viền đọc rõ, đủ dấu tiếng Việt, không đè tiêu đề/watermark | Trích khung kiểm |
+| **Nhạc** | Nhạc gốc tự soạn, ghi đúng "Nhạc gốc tự soạn", 10–15% đo trong bản trộn thật, cao trào nhích nhẹ, không đè thoại; độ lớn tổng −14 đến −15,5 LUFS, đỉnh ≤−1 | Đo loudness sau dựng |
+| **Khai AI** | **Cấm chữ overlay "Minh họa do AI vẽ" / "AI illustration" (mọi biến thể) trên khung hình** ở mọi bản dài, Shorts, test và final; quy trình dựng **mặc định tắt overlay này** (`ai_caption_overlay = false` hoặc tương đương), không bật lại trừ khi chủ kênh yêu cầu rõ. Khai AI trong **mô tả video + màn cuối (credits)**, chọn `Altered content = Yes` khi đăng | Trích khung đầu/giữa/cuối không thấy overlay; kiểm cấu hình dựng mặc định tắt; mô tả + credits có khai AI |
+| **Watermark** | Tên kênh trôi liên tục, không đứng im rồi nhảy, không che phụ đề | Trích khung nhiều mốc |
+| **Chữ chạy** | Lời mời đăng ký "ướt át" theo truyện, chạy phải→trái ở đầu/giữa/cuối video dài, tốc độ vừa, không đè phụ đề | Trích khung 3 mốc |
+| **Thumbnail** | Nhãn loạt nổi bật + tiêu đề lớn + câu móc; ngang 1280×720 và dọc 1080×1920 thiết kế riêng, không cắt từ nhau, nhân vật không bị cắt, đọc rõ khi thu nhỏ | Xem thu nhỏ |
+| **Shorts** | Bắt buộc kèm video dài, làm **sau** khi bản dài duyệt; 2–3 clip dọc Story Narrative Trailer, độ dài tùy video, CTA về video dài + đăng ký, mô tả/ghim/related link | Đối chiếu bản dài đã duyệt |
+| **Test trước** | Xuất bản test cấu hình thấp đầy đủ để chủ kênh duyệt mạch/giọng/phụ đề; duyệt mới dựng final Full HD 1920×1080, Shorts 1080×1920, vidkit final (tương đương ghi rõ nếu vidkit không có) | Duyệt test ghi hồ sơ |
+| **QC** | Hai vòng độc lập: (1) kịch bản/logic/lặp/chiều sâu, (2) hình–thoại khớp từng cảnh + nhạc/loudness + nghe diễn xuất; không tự viết tự duyệt, không giao trước khi đạt | Báo cáo QC từng tập |
+| **Đóng gói** | Zip VI+EN sau mỗi bộ xong, chỉ bản duyệt cuối; thư mục từng tập chia dài VI/EN, Shorts VI/EN, thumbnail, tài liệu, nhạc, ảnh gốc; mục lục độ dài/dung lượng/SHA-256 | Kiểm zip + mục lục |
+| **Kho và giao** | Repo là kho chính: media của video (ảnh, clip, giọng, nhạc, bản cuối) nằm trong thư mục video của repo, mỗi tệp dưới 50 MiB (D-028), không lấy từ Drive; báo cáo/giao khoảng 08:00 qua Telegram | Tệp có trong repo + mục lục |
+| **Source gốc** | Mỗi video commit **toàn bộ source gốc** vào thư mục video, không chỉ video final: gồm kịch bản VI/EN, prompt nguyên văn, thẻ nhân vật/bảng tham chiếu, ba sổ vật phẩm–trang phục–thương tích + mốc hồi tưởng, ảnh/clip cảnh gốc độ phân giải gốc, giọng từng câu, nhạc gốc, phụ đề, dữ liệu dựng/timing, thumbnail gốc, tài liệu đăng, QC, mục lục SHA-256; mục thiếu ghi rõ lý do, không bỏ qua im lặng. | Đối chiếu checklist source gốc + số file/dung lượng trong repo với mục lục SHA-256 |
+| **Diagram liên kết** | Mỗi tập bắt buộc diagram liên kết nhân vật ↔ quan hệ/vật phẩm (cầm/đeo/cất/cho/mất/phá hủy/tìm lại)/trang phục phiên bản/thương tích-sẹo/địa điểm/nơi cất vật, sự kiện ↔ cảnh, mốc truyện ↔ hồi tưởng, nhân vật ↔ giọng/màu phụ đề, cảnh ↔ prompt/tham chiếu/STATE LOCK/QC/source Drive; mã ID NV-/VP-/TP-/TT-/DD-/SK-/C-/G- liên kết chéo các sổ, nhãn mũi tên ghi quan hệ + cảnh + mốc, nét đứt = đã kết thúc, chấm đỏ = cấm xuất hiện; cập nhật cùng các sổ, lưu cùng hồ sơ/source gốc. Mẫu: donghua/Diagram-mau.md | QC đối chiếu diagram + bảng tra trạng thái từng cảnh; diagram lệch sổ = chưa giao |
+| **Timeline trực tiếp** | Thời gian test thực tế: mỗi hình/clip tạo, thêm, xử lý đều post lên box chat chính giống gửi video để chủ kênh quan sát gần thời gian thực, chia lô nhỏ xong cảnh nào post ngay; post chỉ để quan sát, Muse làm tiếp theo tiến trình không chờ duyệt từng hình, chủ kênh thấy sai thì can thiệp. Mỗi post ghi thời gian, tập/cảnh/mã tài sản, trạng thái tạo mới/thêm/xử lý/QC đạt/lệch/đang sửa/đã thay bản sửa, liên kết NV↔VP/TP/TT/DD/mốc truyện, file đính kèm; lưu timeline vào source gốc mục 06 | Timeline tập đủ post theo cảnh/tài sản, đối chiếu diagram/ba sổ; file timeline trong source Drive |
+| **Bản quyền** | Nguồn đọc thật ghi credits, công cụ AI ghi rõ, giọng tổng hợp ghi đúng, không ghi công sai; nhạc khai trung thực nguồn gốc thuật toán khi đăng ký | Hồ sơ bản quyền từng tập |
 
-- **Tuyệt đối không push thẳng vào `main`**, áp dụng cả fork `VoTaTuan/Youtube-Plan` và repo gốc `anhembedded/Youtube-Plan`.
-- Mọi thay đổi: kéo/đọc `main` mới nhất trước, tạo **branch riêng** cho việc đó, sửa đúng chỗ trên branch, mở **pull request** vào `main`.
-- **Chủ kênh tự merge** khi duyệt; Muse không tự merge, không Discard, không force-push, không ghi đè cả tệp từ bản cũ.
-- Báo cáo mỗi lần gồm tên branch và link pull request; đọc lại remote xác minh branch/PR và `main` chưa đổi trước khi chủ kênh merge.
+## 11. Git
+
+Theo [rules/01 §4](../rules/01_EDITORIAL_RULES.md), mục Git workflow (bản 2026-12-21).
