@@ -119,6 +119,8 @@ Declare `ACTIVE_STORYBOARD_PROFILE` at the top of `06_VISUAL_STORYBOARD.md` and 
    - Verify all 10 `[QG6-CRIT-1..10]` criteria, update `TRACKING.md`, and hand the package to Layer 7 (`WORKFLOW_07_EDITORIAL_REVIEW.md`) before 🔴 `HG-2`.
 
 ## OUTPUT
+
+- Với đoạn được chọn kể bằng trang comic, bàn giao [trang truyện, prompt và chỉ đạo chuyển động](../../artifact-templates/06_COMIC_PAGE_DIRECTION.template.md) trong storyboard đang dùng hoặc tài liệu đi kèm cùng thư mục. Ghi mã trang/panel nối sang shot hiện hành nếu tập có hồ sơ shot riêng.
 - `[format]/06_VISUAL_STORYBOARD.md` (or in `[format]/[lang]/`): shot-by-shot storyboard (one section per shot; older videos keep the table) with `ACTIVE_STORYBOARD_PROFILE`, `Visual Purpose` tags, alternatives table (§2b), open dependency table (§3.1), and `QG-6` checklist.
 - `[format]/06b_AUDIO_DESIGN.md` (or in `[format]/[lang]/`): listening plan with stock and provenance verification and timed silence cues where used.
 - `preview/Sxx_preview.jpg` & `06_VISUAL_STORYBOARD_review.html` (plus `60–90 s` moving preview for Long 16:9).

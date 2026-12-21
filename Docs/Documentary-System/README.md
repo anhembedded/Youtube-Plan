@@ -26,6 +26,8 @@ Tài liệu thiết kế kiến trúc và cây thư mục chuẩn cho quy trình
 | **3. Lean Commentary / Podcast / Comic** | `AMN-17` (hình thức **comic**), ngách nhẹ mới | Luồng gọn theo `rules/` và `Workflow/` của ngách (vd `AMN-17/Workflow/Social-Commentary.md`): `Ý tưởng → Nguồn cốt lõi → Script nói → Voice → Visual / panel comic đơn giản → Review → Đăng`. | Không bắt điền đủ 8 hồ sơ nặng `01..08` nếu ngách chưa cần và Owner chưa yêu cầu; vẫn giữ các cổng `Tier C` của Hiến pháp. |
 | **4. Video AI / Generative Visuals** | `AMN-16` (kết hợp **comic + Video AI**), các ngách Video AI mới | Kiểm soát đồng nhất nhân vật/bối cảnh (`reference images`, prompt sheet), gắn nhãn AI (`AI disclosure`), cổng **Owner duyệt gen/credits** & quy định tạo ảnh/video của dự án, QC chuyển động/biến dạng/nhịp dựng ở `QG-6..QG-8`. | Không gán ảnh/video AI thành tư liệu lịch sử thật; không ép tìm footage lưu trữ/PD-USGov khi kịch bản dùng hình tạo sinh; có thể ghép làm *visual layer* cùng Profile 1/2/3. |
 
+**Đạo diễn truyện 2D animation.** Khi tập chọn kể bằng trang comic, blueprint ghi phạm vi và hướng mỹ thuật. Ở Tầng 6, dùng `.agents/skills/direct-2d-animation/SKILL.md` để bàn giao [trang truyện, prompt tạo hình và chỉ đạo chuyển động](common/artifact-templates/06_COMIC_PAGE_DIRECTION.template.md). Dùng quy chuẩn mỹ thuật của kênh và [chỉ đạo riêng của tập](common/artifact-templates/06_EPISODE_ART_DIRECTION.template.md) khi cần. Hồ sơ dựng và duyệt theo ngách đang làm.
+
 ---
 
 ## 2. Kiến trúc 3 Quy trình × 8 Tầng

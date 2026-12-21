@@ -13,18 +13,14 @@ Tên các tầng dùng để định vị công việc. Tầng 5 là bản lời
 
 ## Từ lời thoại đến comic animation
 
-Tham chiếu cách Pilot 01 của AMN-15 dựng [storyboard comic-first](../../AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md), nhất là quy ước trang/panel, beat sheet và opening. AMN-17 dùng [Gen Z Machiavelli Red](../Channel/ART-STYLE-SPEC-genz-machiavelli-red.md) cho tạo hình và [BP-05](../Channel/visual-references/README.md#bp-05--comic-animation) để đối chiếu chuyển động.
+Khi làm storyboard Tầng 6 từ bản lời đã chọn, áp dụng `.agents/skills/direct-2d-animation/SKILL.md`. Mỗi screen là một trang. Dàn các ô quanh một chuyển biến của bài bình luận, chẳng hạn từ tình huống đời thường đến chỗ lộ tiêu chí ngầm. Lời Nathan đặt điểm rơi, còn thứ tự nhìn và phản ứng do trang truyện kể.
 
-| Bước | Việc làm | Đầu ra |
-| :--- | :--- | :--- |
-| 1 · Bàn đọc và chia beat | Đánh dấu ý kể, đối chiếu, phản ứng, cú lật và khoảng giữ. Gắn cue bằng cụm thoại để cập nhật thời điểm theo bản thu. | Bản lời có ghi chú cue riêng. |
-| 2 · Storyboard hình động | Chọn khung đơn, inset, split hoặc trang nhiều ô theo mục đích của beat. Ghi thứ tự lộ ô, hành động và phản ứng cần thấy, cỡ cảnh, điểm giữ, chuyển sang beat kế và cue âm thanh. | Storyboard Tầng 6 theo beat. |
-| 3 · Tạo và tách hình | Từ storyboard, chọn hình đơn cho khung chủ lực, trang comic khi bố cục nhiều ô là chủ ý, hoặc tạo pose/biểu cảm từ khung neo. Lập prompt theo cỡ cảnh, chủ thể, bối cảnh và vật cần chuyển động. Tách nhân vật, đạo cụ, nền hoặc từng ô khi cần dựng riêng. Giữ continuity giữa các khung và thêm chữ theo cue ở hậu kỳ. | Danh sách hình theo beat và các lớp sẵn để dựng. |
-| 4 · Ráp animatic có tiếng | Ráp hình theo thoại đọc thử, rồi canh lại với take được chọn. Chọn chuyển động chính theo ý kể, như lộ ô, chen inset phản ứng, chuyển pose, đổi cỡ cảnh, parallax hoặc nối cắt theo hành động. Dùng khoảng giữ và hiệu ứng tiếng để đặt nhịp. | Bản ráp thử hình và tiếng để duyệt nhịp. |
-| 5 · Rà bản dựng | Xem ở tốc độ thường trên điện thoại. Kiểm thứ tự đọc ô, hành động và phản ứng, vùng phụ đề, điểm rơi câu đùa, continuity, nguồn và nhãn minh họa. Chuyển động cần dẫn mắt hoặc tiết lộ thông tin. Rà nhịp giữa các ô và cảnh để tránh cảm giác trình chiếu ảnh. | Ghi chú duyệt và các beat cần sửa. |
+Mở [CH-5](../rules/03_STYLE_GUIDE.md), [CH-8](../Channel/BRAND-IDENTITY.md), [CH-9](../Channel/ART-STYLE-SPEC-genz-machiavelli-red.md) và [BP-05](../Channel/visual-references/README.md#bp-05--comic-animation). Dùng Pilot 01 để tham chiếu cách dàn trang và chuyển động. Dùng Gen Z Machiavelli Red và hướng mỹ thuật đã duyệt của tập nếu có cho prompt.
 
-Mẫu một dòng storyboard cho BN-01: **cue** “lọc hồ sơ” · **ý** lộ tiêu chí ngầm · **hình** cận xấp hồ sơ, bàn tay đẩy một bộ ra · **dựng** inset hiện trên từ “lọc”, giữ sau câu · **hình cần có** khung bàn và hai pose tay từ cùng góc máy. Đây là ví dụ điền storyboard, không phải lựa chọn hình đã duyệt.
+Ghi trang, prompt tạo hình và chỉ đạo chuyển động trong storyboard hoặc theo [mẫu bàn giao trang truyện](../../../Documentary-System/common/artifact-templates/06_COMIC_PAGE_DIRECTION.template.md). Nếu chưa có take, neo cue vào cụm lời và đánh dấu thời gian tạm. Khi có phạm vi dựng, giao trang, lớp hình và cue sang Vidkit để ráp thử. Giữ nhãn minh họa và kiểm thứ tự đọc, độ rõ phụ đề và nhịp mỉa trên màn hình đích.
+
+Ví dụ minh họa cho BN-01. Trang mở bằng ô lớn cho thấy một buổi hẹn. Ô chen để lộ góc hồ sơ dưới bàn tay. Tới “vòng phỏng vấn”, ô hồ sơ mở rộng và người xem nhận ra bố cục giống bàn tuyển dụng. Hai tài sản cần tạo là khung bàn hẹn và hình hồ sơ riêng để điều khiển ô chen.
 
 ## Áp dụng BN-01
 
-[Tracking](../Videos/bn01-hai-thuoc-do-2026/TRACKING.md) dẫn đến bản bình luận nguyên văn sáu phần, thời lượng đề xuất 6–8 phút. File đó là đầu vào cho bàn đọc, chia beat và storyboard comic animation. Phương án short và bản thử 44 giây nằm trong lịch sử của tập.
+[Tracking](../Videos/bn01-hai-thuoc-do-2026/TRACKING.md) dẫn đến bản bình luận nguyên văn sáu phần, thời lượng đề xuất 6–8 phút. File đó là đầu vào cho bàn đọc, chia beat và đạo diễn trang comic. Phương án short và bản thử 44 giây nằm trong lịch sử của tập.
