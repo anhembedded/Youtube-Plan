@@ -1,0 +1,1438 @@
+1
+00:00:00,000 --> 00:00:01,600
+A transistor radio.
+
+2
+00:00:02,360 --> 00:00:07,766
+The kind you bought to listen to the news,
+catch a song, and annoy everyone else in
+
+3
+00:00:07,786 --> 00:00:08,586
+the house.
+
+4
+00:00:09,200 --> 00:00:10,480
+And on the other side?
+
+5
+00:00:11,240 --> 00:00:16,589
+An American military project with an
+initial price estimate of about a billion
+
+6
+00:00:16,609 --> 00:00:17,409
+dollars.
+
+7
+00:00:17,920 --> 00:00:21,280
+Those are two very different shopping
+budgets.
+
+8
+00:00:22,040 --> 00:00:27,421
+But in a story remembered by Vietnamese
+engineer Nguyễn Bá Tòng, a little radio
+
+9
+00:00:27,441 --> 00:00:32,821
+became part of an episode in which
+America's electronic surveillance system
+
+10
+00:00:32,841 --> 00:00:33,641
+misled.
+
+11
+00:00:34,080 --> 00:00:35,280
+The bombs fell.
+
+12
+00:00:36,040 --> 00:00:39,640
+His story says the supply traffic carried
+on.
+
+13
+00:00:40,400 --> 00:00:45,600
+I love the sheer absurdity of those two
+objects being in the same story.
+
+14
+00:00:46,360 --> 00:00:48,280
+One belongs on a kitchen shelf.
+
+15
+00:00:49,040 --> 00:00:54,133
+The other belonged to one of the most
+ambitious military experiments of the
+
+16
+00:00:54,153 --> 00:00:54,953
+sixties.
+
+17
+00:00:55,400 --> 00:00:59,800
+So how on earth did they meet in the
+mountains of Vietnam and Laos?
+
+18
+00:01:00,560 --> 00:01:06,000
+Well, it starts with a man who had rather
+a lot of confidence in numbers.
+
+19
+00:01:07,800 --> 00:01:11,240
+Meet Robert McNamara, America's secretary
+of defense.
+
+20
+00:01:12,265 --> 00:01:17,548
+In nineteen sixty-six, he was backing a
+barrier project that would use electronics
+
+21
+00:01:17,568 --> 00:01:22,657
+to help interrupt the movement of people
+and supplies from North Vietnam to the
+
+22
+00:01:22,677 --> 00:01:23,477
+South.
+
+23
+00:01:24,090 --> 00:01:28,730
+The larger proposal came with that eye-
+watering billion-dollar estimate.
+
+24
+00:01:29,755 --> 00:01:31,355
+Imagine hearing the pitch.
+
+25
+00:01:32,380 --> 00:01:37,333
+Instead of simply looking at the forest,
+what if you could get information about
+
+26
+00:01:37,353 --> 00:01:41,020
+what was happening inside it, from
+somewhere else entirely?
+
+27
+00:01:42,045 --> 00:01:45,645
+For the nineteen sixties, that was a
+striking idea.
+
+28
+00:01:46,670 --> 00:01:51,867
+I'm Vietnamese, and when I tell this
+story, I want to take you to both sides —
+
+29
+00:01:51,887 --> 00:01:56,830
+people reading screens in Thailand, and
+the people living beneath the trees of
+
+30
+00:01:56,850 --> 00:01:57,650
+Trường Sơn.
+
+31
+00:01:58,575 --> 00:02:02,015
+If you enjoy discovering history this way,
+come along for more.
+
+32
+00:02:03,040 --> 00:02:05,200
+Subscribe to Where They Stood.
+
+33
+00:02:06,225 --> 00:02:07,025
+Right.
+
+34
+00:02:07,970 --> 00:02:12,812
+First, we need to understand why
+Washington was looking for a new answer in
+
+35
+00:02:12,832 --> 00:02:13,632
+first place.
+
+36
+00:02:16,070 --> 00:02:21,328
+By early nineteen sixty-six, Operation
+Rolling Thunder, the American bombing
+
+37
+00:02:21,348 --> 00:02:26,070
+campaign against North Vietnam, had been
+going on for almost a year.
+
+38
+00:02:26,490 --> 00:02:30,170
+Bridges and infrastructure had been hit
+repeatedly.
+
+39
+00:02:30,590 --> 00:02:33,470
+Yet supplies were still moving south.
+
+40
+00:02:33,890 --> 00:02:37,490
+Now, McNamara hadn't always worked at the
+Pentagon.
+
+41
+00:02:37,910 --> 00:02:41,990
+Before that, he had been president of the
+Ford Motor Company.
+
+42
+00:02:42,410 --> 00:02:47,610
+A man with plenty of experience in a world
+where measuring performance mattered.
+
+43
+00:02:48,030 --> 00:02:51,150
+And honestly, I understand the attraction.
+
+44
+00:02:51,570 --> 00:02:55,570
+If a problem looks enormous, start putting
+numbers on it.
+
+45
+00:02:55,990 --> 00:02:59,190
+At least now you have something you can
+put in a meeting.
+
+46
+00:02:59,610 --> 00:03:03,210
+The trouble was that a forest doesn't
+behave like a factory.
+
+47
+00:03:03,630 --> 00:03:06,510
+It doesn't come with a production
+dashboard.
+
+48
+00:03:06,930 --> 00:03:12,790
+Nevertheless, Washington was about to try
+something remarkably ambitious: turning a
+
+49
+00:03:12,810 --> 00:03:16,210
+vast landscape into something people could
+read.
+
+50
+00:03:18,710 --> 00:03:24,070
+One of the people who proposed a barrier
+was Roger Fisher, a Harvard law professor.
+
+51
+00:03:24,583 --> 00:03:28,662
+Not quite the profession you might expect
+to find at the beginning of this
+
+52
+00:03:28,682 --> 00:03:29,623
+particular story.
+
+53
+00:03:30,136 --> 00:03:31,496
+Look at the map.
+
+54
+00:03:32,009 --> 00:03:37,929
+Vietnam is long and narrow, but the supply
+network extends through Laos next door.
+
+55
+00:03:38,442 --> 00:03:42,202
+That is a lot more geography than the word
+trail suggests.
+
+56
+00:03:42,715 --> 00:03:47,115
+McNamara also brought in a group of
+researchers called JASON.
+
+57
+00:03:47,628 --> 00:03:52,919
+Physicists and other scientists were now
+looking at a problem the existing bombing
+
+58
+00:03:52,939 --> 00:03:54,428
+campaign hadn't solved.
+
+59
+00:03:54,942 --> 00:04:00,726
+In a later assessment, in nineteen sixty-
+seven, JASON found no measurable effect on
+
+60
+00:04:00,746 --> 00:04:04,942
+Hanoi's ability to support military
+operations in the South.
+
+61
+00:04:05,455 --> 00:04:10,095
+All that effort, and the underlying
+problem was still there.
+
+62
+00:04:10,608 --> 00:04:13,328
+So let's imagine the shift in thinking.
+
+63
+00:04:13,841 --> 00:04:19,782
+Not just a barrier across the land, but
+electronics gathering information about
+
+64
+00:04:19,802 --> 00:04:20,602
+land.
+
+65
+00:04:20,674 --> 00:04:23,474
+A whole new layer of technology.
+
+66
+00:04:23,987 --> 00:04:26,627
+Naturally, the idea needed a name.
+
+67
+00:04:27,140 --> 00:04:28,340
+Or several.
+
+68
+00:04:33,340 --> 00:04:38,260
+In September nineteen sixty-six,
+Lieutenant General Alfred Starbird was put
+
+69
+00:04:38,280 --> 00:04:40,940
+charge of developing the barrier proposal.
+
+70
+00:04:41,526 --> 00:04:43,126
+And then came the names.
+
+71
+00:04:43,712 --> 00:04:44,912
+Practice Nine.
+
+72
+00:04:45,498 --> 00:04:46,618
+Illinois City.
+
+73
+00:04:47,205 --> 00:04:48,165
+Dye Marker.
+
+74
+00:04:48,751 --> 00:04:50,351
+Muscle Shoals.
+
+75
+00:04:50,937 --> 00:04:55,417
+Apparently, the filing cabinet was having
+quite a year.
+
+76
+00:04:56,003 --> 00:05:01,443
+The one to remember is Igloo White, the
+electronic surveillance program.
+
+77
+00:05:02,029 --> 00:05:07,309
+The physical barrier and the electronic
+network were two parts of the broader
+
+78
+00:05:07,895 --> 00:05:12,535
+In Vietnamese, we often call this hàng rào
+điện tử McNamara.
+
+79
+00:05:13,122 --> 00:05:16,802
+Literally, the McNamara electronic fence.
+
+80
+00:05:17,388 --> 00:05:22,016
+Now, if you've spent the last few minutes
+picturing a giant electric fence
+
+81
+00:05:22,036 --> 00:05:25,868
+stretching across a mountain range, I hate
+to disappoint you.
+
+82
+00:05:26,454 --> 00:05:28,774
+That's not quite what we're looking at.
+
+83
+00:05:29,360 --> 00:05:34,516
+In fact, one of the peculiar objects at
+the heart of this story looks less like
+
+84
+00:05:34,536 --> 00:05:38,480
+of a fence and more like something you'd
+find growing beside it.
+
+85
+00:05:40,680 --> 00:05:42,040
+Let's play a little game.
+
+86
+00:05:42,841 --> 00:05:44,201
+You're in bed.
+
+87
+00:05:45,001 --> 00:05:47,161
+Something makes a noise outside.
+
+88
+00:05:47,962 --> 00:05:48,922
+What was that?
+
+89
+00:05:49,722 --> 00:05:50,842
+A cat?
+
+90
+00:05:51,643 --> 00:05:52,523
+The wind?
+
+91
+00:05:53,323 --> 00:05:55,323
+Someone walking past?
+
+92
+00:05:56,124 --> 00:05:59,404
+You've successfully established that
+something happened.
+
+93
+00:06:00,204 --> 00:06:02,524
+Congratulations.
+
+94
+00:06:03,325 --> 00:06:05,885
+You are now the proud owner of a mystery.
+
+95
+00:06:06,685 --> 00:06:11,005
+Electronic sensors are devices that detect
+changes around them.
+
+96
+00:06:11,806 --> 00:06:16,893
+And some of the ones used in this project
+didn't look much like the electronics we'd
+
+97
+00:06:16,913 --> 00:06:17,886
+recognize today.
+
+98
+00:06:18,686 --> 00:06:19,886
+Have a look at this.
+
+99
+00:06:20,687 --> 00:06:23,887
+Vietnamese veterans called them cây nhiệt
+đới.
+
+100
+00:06:24,687 --> 00:06:26,127
+Tropical trees.
+
+101
+00:06:26,928 --> 00:06:32,566
+A rather poetic name for an object that
+had absolutely no business growing in a
+
+102
+00:06:32,586 --> 00:06:33,386
+forest.
+
+103
+00:06:33,888 --> 00:06:38,608
+These weren't the only unusual devices
+people encountered during the war.
+
+104
+00:06:39,409 --> 00:06:44,930
+Explosive mines were also a danger, and
+the distinction mattered enormously to the
+
+105
+00:06:44,950 --> 00:06:46,369
+people on the ground.
+
+106
+00:06:47,169 --> 00:06:50,689
+But the electronic readings themselves had
+to go somewhere.
+
+107
+00:06:51,490 --> 00:06:55,650
+And that is where the scale of the whole
+experiment gets interesting.
+
+108
+00:06:57,850 --> 00:07:03,560
+Across the Mekong from Laos, in Nakhon
+Phanom, Thailand, was the center of Igloo
+
+109
+00:07:03,580 --> 00:07:04,380
+White.
+
+110
+00:07:04,616 --> 00:07:05,976
+Look at that room.
+
+111
+00:07:06,582 --> 00:07:12,526
+Task Force Alpha had about four hundred
+Air Force personnel and two enormous IBM
+
+112
+00:07:12,546 --> 00:07:16,422
+mainframes, the System Three-Sixty Model
+Sixty-Five.
+
+113
+00:07:17,028 --> 00:07:21,668
+If your first computer was a laptop, this
+might take a moment to process.
+
+114
+00:07:22,274 --> 00:07:24,914
+Back when the computer had an office.
+
+115
+00:07:25,520 --> 00:07:28,080
+You just hoped for a chair.
+
+116
+00:07:28,686 --> 00:07:32,046
+Aircraft helped carry information to the
+network.
+
+117
+00:07:32,652 --> 00:07:37,784
+The people in the center had their
+displays and their readings, but they
+
+118
+00:07:37,804 --> 00:07:40,012
+a live picture of the entire forest.
+
+119
+00:07:40,618 --> 00:07:44,698
+They were trying to make sense of a
+distant place through a screen.
+
+120
+00:07:45,304 --> 00:07:50,621
+To someone in the nineteen sixties, the
+whole setup must have looked remarkably
+
+121
+00:07:50,641 --> 00:07:51,441
+futuristic.
+
+122
+00:07:51,990 --> 00:07:56,693
+And there are some wonderfully peculiar
+ideas hiding in the history of that
+
+123
+00:07:56,713 --> 00:07:57,910
+futuristic project.
+
+124
+00:07:59,710 --> 00:08:04,957
+An American officer in nineteen seventy-
+one compared the electronic network to a
+
+125
+00:08:04,977 --> 00:08:06,030
+pinball machine.
+
+126
+00:08:06,609 --> 00:08:11,489
+You know, the arcade game with flashing
+lights and a score that keeps going up.
+
+127
+00:08:12,068 --> 00:08:14,628
+Keep that image of a scoreboard in mind.
+
+128
+00:08:15,208 --> 00:08:16,728
+We'll come back to it.
+
+129
+00:08:17,307 --> 00:08:21,067
+And then there's a design proposal that
+deserves its own little moment.
+
+130
+00:08:21,646 --> 00:08:27,186
+A later American Air Force magazine
+article describes an idea for sensors
+
+131
+00:08:27,206 --> 00:08:28,526
+like dog droppings.
+
+132
+00:08:29,105 --> 00:08:29,905
+Yes.
+
+133
+00:08:30,325 --> 00:08:32,645
+That's what the engineers were
+considering.
+
+134
+00:08:33,224 --> 00:08:38,543
+The proposal was reportedly abandoned when
+it became clear that the disguise didn't
+
+135
+00:08:38,563 --> 00:08:39,464
+fit the trail.
+
+136
+00:08:40,043 --> 00:08:43,163
+The article even says there weren't dogs
+there.
+
+137
+00:08:43,742 --> 00:08:48,222
+Imagine having to put that in the project
+cancellation email.
+
+138
+00:08:48,802 --> 00:08:51,362
+That particular idea went nowhere.
+
+139
+00:08:51,941 --> 00:08:55,541
+The larger project, however, was moving
+forward.
+
+140
+00:08:56,120 --> 00:08:58,840
+And the war was taking a very different
+turn.
+
+141
+00:09:13,340 --> 00:09:17,020
+Work on the physical barrier began in
+nineteen sixty-seven.
+
+142
+00:09:17,574 --> 00:09:21,927
+Heavy fighting around Khe Sanh complicated
+the effort, and American accounts
+
+143
+00:09:21,947 --> 00:09:25,974
+describe the surveillance program being
+used in that broader conflict.
+
+144
+00:09:26,528 --> 00:09:31,168
+Then, in nineteen sixty-eight, McNamara
+left office.
+
+145
+00:09:31,722 --> 00:09:37,097
+The physical barrier along the
+demilitarized zone, the area separating
+
+146
+00:09:37,117 --> 00:09:41,162
+South Vietnam, was never completed as
+originally envisioned.
+
+147
+00:09:41,717 --> 00:09:45,797
+By the following year that part of the
+plan had been shelved.
+
+148
+00:09:46,351 --> 00:09:48,911
+You might think that's the end of the
+story.
+
+149
+00:09:49,465 --> 00:09:50,265
+But no.
+
+150
+00:09:50,819 --> 00:09:53,619
+The electronics had a life of their own.
+
+151
+00:09:54,173 --> 00:10:00,039
+The American air campaign Commando Hunt
+focused on disrupting the supply network
+
+152
+00:10:00,059 --> 00:10:00,859
+Laos.
+
+153
+00:10:00,967 --> 00:10:04,327
+Electronic surveillance became part of
+that effort.
+
+154
+00:10:04,882 --> 00:10:10,210
+So the fence that never became the wall
+people originally imagined survived in
+
+155
+00:10:10,230 --> 00:10:11,122
+another form.
+
+156
+00:10:11,676 --> 00:10:16,129
+We've spent quite a while looking at that
+world from the American side of the
+
+157
+00:10:16,149 --> 00:10:16,949
+screen.
+
+158
+00:10:17,110 --> 00:10:18,470
+Let's go somewhere else.
+
+159
+00:10:23,470 --> 00:10:24,430
+Trường Sơn.
+
+160
+00:10:24,892 --> 00:10:27,212
+That's the name I want you to remember.
+
+161
+00:10:27,674 --> 00:10:32,698
+It's the mountain range associated with
+this whole network, and in Vietnam it
+
+162
+00:10:32,718 --> 00:10:35,274
+carries a meaning far beyond geography.
+
+163
+00:10:35,735 --> 00:10:39,735
+In English, the Ho Chi Minh Trail sounds
+like one little path.
+
+164
+00:10:40,197 --> 00:10:42,117
+Look at this landscape, though.
+
+165
+00:10:42,579 --> 00:10:48,147
+We're talking about a network of routes
+across mountains and forests, extending
+
+166
+00:10:48,167 --> 00:10:48,941
+Laos.
+
+167
+00:10:48,961 --> 00:10:54,492
+Group Five-Fifty-Nine was established in
+nineteen fifty-nine to develop the supply
+
+168
+00:10:54,512 --> 00:10:55,312
+corridor.
+
+169
+00:10:55,583 --> 00:10:57,983
+Over the years, the network grew.
+
+170
+00:10:58,445 --> 00:11:03,392
+But for Vietnamese people, Trường Sơn
+brings to mind more than a transport
+
+171
+00:11:03,412 --> 00:11:04,285
+organization.
+
+172
+00:11:04,746 --> 00:11:09,398
+It also evokes the generations of people
+who worked there, the roads they
+
+173
+00:11:09,418 --> 00:11:12,426
+maintained, and the memories they brought
+home.
+
+174
+00:11:12,888 --> 00:11:16,088
+For a moment, forget the computer room.
+
+175
+00:11:16,550 --> 00:11:18,310
+Just look at the land.
+
+176
+00:11:23,310 --> 00:11:25,390
+A road doesn't repair itself.
+
+177
+00:11:26,400 --> 00:11:31,949
+Somebody has to go out and do the work,
+and in the middle of a war that very
+
+178
+00:11:31,969 --> 00:11:35,120
+ordinary job becomes anything but
+ordinary.
+
+179
+00:11:36,130 --> 00:11:41,608
+Vietnamese veterans describe damaged
+roads, dangerous conditions, colleagues
+
+180
+00:11:41,628 --> 00:11:46,370
+were killed or wounded, and unfamiliar
+objects left in the landscape.
+
+181
+00:11:47,380 --> 00:11:52,046
+They didn't have the luxury of walking
+past a problem and waiting for someone
+
+182
+00:11:52,066 --> 00:11:52,980
+to deal with it.
+
+183
+00:11:53,990 --> 00:11:58,230
+One of those men was the engineer we met
+at the beginning of our story.
+
+184
+00:11:59,240 --> 00:12:00,360
+Nguyễn Bá Tòng.
+
+185
+00:12:01,370 --> 00:12:05,951
+And it was his recollection of an
+electronic device that eventually brought
+
+186
+00:12:05,971 --> 00:12:07,690
+to our little transistor radio.
+
+187
+00:12:09,890 --> 00:12:14,763
+Tòng was serving with a Trường Sơn
+engineering unit in nineteen seventy, at a
+
+188
+00:12:14,783 --> 00:12:15,583
+called U Bò.
+
+189
+00:12:15,910 --> 00:12:21,239
+His later recollection describes something
+rather unexpected among the objects his
+
+190
+00:12:21,259 --> 00:12:24,390
+unit encountered in an area affected by
+bombing.
+
+191
+00:12:24,810 --> 00:12:27,690
+It wasn't what they had expected to find.
+
+192
+00:12:28,110 --> 00:12:33,602
+It looked like a strange object that
+belonged in the forest, and yet it clearly
+
+193
+00:12:33,622 --> 00:12:34,422
+didn't.
+
+194
+00:12:34,530 --> 00:12:39,731
+If you grew up reading Vietnamese accounts
+of the war, you'll recognize the word
+
+195
+00:12:39,751 --> 00:12:41,970
+chiến công, a wartime achievement.
+
+196
+00:12:42,390 --> 00:12:47,561
+But those accounts often have a smaller,
+more surprising story somewhere inside
+
+197
+00:12:47,581 --> 00:12:48,310
+them.
+
+198
+00:12:48,330 --> 00:12:53,719
+Take away the big historical title for a
+moment, and here are ordinary people
+
+199
+00:12:53,739 --> 00:12:56,970
+confronted with something entirely
+unfamiliar.
+
+200
+00:12:57,390 --> 00:13:01,230
+Today, we have the advantage of knowing
+what we're looking at.
+
+201
+00:13:01,650 --> 00:13:03,330
+Let's have a closer look.
+
+202
+00:13:05,330 --> 00:13:08,770
+One thing I appreciate about museums is
+the little label.
+
+203
+00:13:09,477 --> 00:13:10,277
+Name.
+
+204
+00:13:10,904 --> 00:13:11,704
+Date.
+
+205
+00:13:12,331 --> 00:13:13,851
+What it does.
+
+206
+00:13:14,558 --> 00:13:18,158
+Somebody has done all the difficult
+thinking for you.
+
+207
+00:13:18,865 --> 00:13:21,905
+Excellent service, really.
+
+208
+00:13:22,612 --> 00:13:26,452
+Now look at this strange-looking object
+without reading the label.
+
+209
+00:13:27,158 --> 00:13:28,278
+What would you call it?
+
+210
+00:13:28,985 --> 00:13:33,945
+The men in Trường Sơn had a name for these
+devices: tropical trees.
+
+211
+00:13:34,652 --> 00:13:39,411
+And Tòng's recollection describes his unit
+encountering one of these unfamiliar
+
+212
+00:13:39,431 --> 00:13:42,092
+pieces of electronic surveillance
+equipment.
+
+213
+00:13:42,799 --> 00:13:48,866
+The peculiar appearance, the Vietnamese
+nickname, the enormous computer network on
+
+214
+00:13:48,886 --> 00:13:49,999
+the other side.
+
+215
+00:13:50,706 --> 00:13:55,346
+All those pieces from the beginning of our
+story are finally coming together.
+
+216
+00:13:56,053 --> 00:13:58,053
+There's just one missing.
+
+217
+00:13:58,760 --> 00:14:03,640
+And unlike this thing, you wouldn't need a
+museum label to recognize it.
+
+218
+00:14:08,640 --> 00:14:09,920
+The radio.
+
+219
+00:14:10,846 --> 00:14:12,686
+Remember the radio from the beginning?
+
+220
+00:14:13,612 --> 00:14:18,521
+In the story Tòng later told, which was
+published by a Vietnamese veterans'
+
+221
+00:14:18,541 --> 00:14:23,647
+publication, an ordinary transistor radio
+became part of his unit's attempt to
+
+222
+00:14:23,667 --> 00:14:26,492
+mislead the electronic surveillance
+system.
+
+223
+00:14:27,418 --> 00:14:29,978
+The result, according to his recollection?
+
+224
+00:14:30,905 --> 00:14:34,985
+American bombing, while the supply traffic
+continued elsewhere.
+
+225
+00:14:35,911 --> 00:14:38,311
+Think back to that room in Thailand.
+
+226
+00:14:39,237 --> 00:14:42,517
+All those machines, all that ambition.
+
+227
+00:14:43,443 --> 00:14:48,506
+And here, in the story of a Vietnamese
+road crew, a little piece of consumer
+
+228
+00:14:48,526 --> 00:14:51,603
+electronics had made its way into the
+picture.
+
+229
+00:14:52,529 --> 00:14:58,485
+There's a Vietnamese expression I think
+fits the irony rather nicely: gậy ông đập
+
+230
+00:14:58,505 --> 00:14:59,305
+lưng ông.
+
+231
+00:15:00,095 --> 00:15:03,135
+Literally, your own stick hits you in the
+back.
+
+232
+00:15:04,062 --> 00:15:08,142
+In English, you'd probably just say your
+plan backfired.
+
+233
+00:15:09,068 --> 00:15:13,879
+Of all the things you'd expect to find in
+the story of a vast electronic
+
+234
+00:15:13,899 --> 00:15:17,388
+surveillance project, who would pick a
+little radio?
+
+235
+00:15:18,314 --> 00:15:23,194
+And Vietnamese recollections from the
+trail have another kind of irony in them.
+
+236
+00:15:24,120 --> 00:15:27,160
+One that doesn't involve electronics at
+all.
+
+237
+00:15:29,160 --> 00:15:33,897
+Some veterans describe road crews making
+use of stone left behind by the very
+
+238
+00:15:33,917 --> 00:15:35,400
+destruction around them.
+
+239
+00:15:36,001 --> 00:15:41,151
+In a place where road materials were
+needed and the roads had to keep
+
+240
+00:15:41,171 --> 00:15:43,441
+there's a rather grim irony in that.
+
+241
+00:15:44,042 --> 00:15:48,664
+That's one of the things that strikes me
+when I read Vietnamese recollections of
+
+242
+00:15:48,684 --> 00:15:49,484
+Trường Sơn.
+
+243
+00:15:49,923 --> 00:15:53,603
+So much of the story isn't about
+spectacular machinery.
+
+244
+00:15:54,204 --> 00:16:00,044
+It's about doing an ordinary job in
+circumstances that were anything but
+
+245
+00:16:00,645 --> 00:16:05,669
+What's particularly interesting is that
+we're not only hearing about unreliable
+
+246
+00:16:05,689 --> 00:16:07,285
+information from Vietnam.
+
+247
+00:16:07,886 --> 00:16:12,806
+An American air-power history also
+acknowledges that the surveillance network
+
+248
+00:16:12,826 --> 00:16:14,686
+received misleading readings.
+
+249
+00:16:15,287 --> 00:16:18,007
+So let's return to that pinball machine.
+
+250
+00:16:18,608 --> 00:16:21,648
+Remember the flashing lights and the score
+going up?
+
+251
+00:16:22,249 --> 00:16:25,289
+Well, there's a scoreboard in this story
+too.
+
+252
+00:16:25,890 --> 00:16:27,650
+And it's rather impressive.
+
+253
+00:16:29,850 --> 00:16:31,290
+Six thousand.
+
+254
+00:16:31,886 --> 00:16:33,246
+Ten thousand.
+
+255
+00:16:33,841 --> 00:16:35,201
+Twenty thousand.
+
+256
+00:16:35,797 --> 00:16:41,387
+Those were the successive figures Seventh
+Air Force reported for trucks destroyed or
+
+257
+00:16:41,407 --> 00:16:43,477
+damaged over three dry seasons.
+
+258
+00:16:44,073 --> 00:16:46,233
+Not a bad-looking graph, is it?
+
+259
+00:16:46,829 --> 00:16:52,383
+The sort of graph that gets an approving
+nod in a meeting before anyone opens the
+
+260
+00:16:52,403 --> 00:16:53,229
+spreadsheet.
+
+261
+00:16:53,824 --> 00:16:55,184
+But look at the label.
+
+262
+00:16:55,780 --> 00:16:58,660
+Reported destroyed or damaged.
+
+263
+00:16:59,256 --> 00:17:04,267
+These were estimates for the broader
+campaign, not a tally that could simply be
+
+264
+00:17:04,287 --> 00:17:05,816
+credited to Igloo White.
+
+265
+00:17:06,411 --> 00:17:08,891
+And those reports had their doubters.
+
+266
+00:17:09,487 --> 00:17:15,084
+A later American air-power history
+describes congressional staff reducing the
+
+267
+00:17:15,104 --> 00:17:20,099
+by around thirty percent, while
+intelligence analysts applied a much
+
+268
+00:17:20,119 --> 00:17:22,927
+reduction of roughly seventy-five percent.
+
+269
+00:17:23,523 --> 00:17:27,443
+Quite a difference of opinion for people
+looking at the same war.
+
+270
+00:17:28,039 --> 00:17:31,239
+None of those figures gives us a perfect
+count.
+
+271
+00:17:31,834 --> 00:17:35,994
+But the part that interests me is what's
+happening beyond the chart.
+
+272
+00:17:36,590 --> 00:17:40,750
+If we put those numbers aside, what was
+happening to the network itself?
+
+273
+00:17:43,250 --> 00:17:44,930
+It was still growing.
+
+274
+00:17:45,373 --> 00:17:51,047
+Vietnamese commander Đồng Sĩ Nguyên later
+recalled the extraordinary difficulty of
+
+275
+00:17:51,067 --> 00:17:52,733
+maintaining the network.
+
+276
+00:17:53,176 --> 00:17:57,256
+The roads kept changing as people tried to
+keep them functioning.
+
+277
+00:17:57,699 --> 00:18:02,659
+That's an aspect of Trường Sơn I wish more
+people outside Vietnam knew about.
+
+278
+00:18:03,102 --> 00:18:08,302
+When we talk about the trail, we're often
+talking about a single line on a map.
+
+279
+00:18:08,745 --> 00:18:12,185
+But a single line leaves out most of the
+story.
+
+280
+00:18:12,628 --> 00:18:16,628
+There were people behind every bit of work
+that kept it going.
+
+281
+00:18:17,071 --> 00:18:21,631
+The bombing did real damage, and the human
+cost was real.
+
+282
+00:18:22,074 --> 00:18:26,794
+Neither of those truths disappears just
+because the network continued.
+
+283
+00:18:27,237 --> 00:18:31,637
+The computer room and the road crews were
+operating in the same war.
+
+284
+00:18:32,080 --> 00:18:36,679
+The extraordinary thing is how different
+that war looked depending on which side of
+
+285
+00:18:36,699 --> 00:18:38,480
+the screen you were standing on.
+
+286
+00:18:43,480 --> 00:18:47,640
+By nineteen seventy-two, Commando Hunt was
+coming to an end.
+
+287
+00:18:48,098 --> 00:18:53,938
+The electronic program was also winding
+down as America's role in the war changed.
+
+288
+00:18:54,397 --> 00:18:59,357
+Then came January nineteen seventy-three
+and the Paris Peace Accords.
+
+289
+00:18:59,815 --> 00:19:05,756
+American military involvement was drawing
+to a close, although Vietnam's war wasn't
+
+290
+00:19:05,776 --> 00:19:06,573
+over.
+
+291
+00:19:06,593 --> 00:19:08,993
+The machines eventually fell silent.
+
+292
+00:19:09,452 --> 00:19:12,572
+But the memories of the people who had
+encountered them didn't.
+
+293
+00:19:13,030 --> 00:19:17,270
+And that brings us to a photograph I think
+is worth looking at.
+
+294
+00:19:20,070 --> 00:19:24,790
+Here is Nguyễn Bá Tòng beside one of those
+remarkable objects in a museum.
+
+295
+00:19:25,210 --> 00:19:31,224
+He went on to receive the title Hero of
+the People's Armed Forces and later became
+
+296
+00:19:31,244 --> 00:19:32,250
+major general.
+
+297
+00:19:32,670 --> 00:19:37,470
+The strange little object beside him is
+part of the history he lived through.
+
+298
+00:19:37,890 --> 00:19:40,450
+I find that picture rather moving.
+
+299
+00:19:40,870 --> 00:19:46,638
+We've spent so much time looking at
+photographs of equipment, huge computer
+
+300
+00:19:46,658 --> 00:19:48,230
+and impressive charts.
+
+301
+00:19:48,650 --> 00:19:54,170
+Here, finally, is the human being whose
+recollection gave us our story.
+
+302
+00:19:54,590 --> 00:19:58,990
+For me, that's what gives an ordinary
+object its power.
+
+303
+00:19:59,410 --> 00:20:03,330
+It can take us somewhere, if we know whose
+story it belongs to.
+
+304
+00:20:06,830 --> 00:20:08,910
+So we end up with two objects.
+
+305
+00:20:09,368 --> 00:20:12,248
+A tropical tree that wasn't a tree.
+
+306
+00:20:12,707 --> 00:20:17,667
+And a radio that wandered into a rather
+unexpected chapter of history.
+
+307
+00:20:18,125 --> 00:20:20,205
+Remember that noise outside your bedroom?
+
+308
+00:20:20,663 --> 00:20:26,343
+Turns out hearing something and knowing
+what it means are two very different
+
+309
+00:20:26,802 --> 00:20:31,956
+The next time a beautifully formatted
+chart assures you everything is going
+
+310
+00:20:31,976 --> 00:20:36,402
+according to plan, spare a thought for
+that little radio in Trường Sơn.
+
+311
+00:20:36,860 --> 00:20:38,300
+I know I will.
+
+312
+00:20:53,800 --> 00:20:58,365
+If you'd like to discover more stories
+through Vietnamese eyes, subscribe to
+
+313
+00:20:58,385 --> 00:20:59,185
+They Stood.
+
+314
+00:20:59,420 --> 00:21:00,940
+I'll see you in the next one.
