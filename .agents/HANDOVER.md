@@ -5,7 +5,7 @@
 ## Resume
 - **Đã kiểm:** `VP-098` dựng được bằng `video-make` (35,5 s, 1920×1080); `check_docs.py` OK; mọi thứ đã trên `main`.
 - **Chưa làm:** chưa gen giọng nào, chưa tốn credit; chưa nghe, chưa review độc lập.
-- **Đang vướng:** phiên Claude không có công cụ ElevenLabs (connector chưa hiện), web ElevenLabs đang chờ đăng nhập. Máy này có plugin ElevenLabs cài cho Codex.
+- **ElevenLabs:** plugin `elevenlabs@elevenlabs` đã cài cho Claude Code và Codex trên máy này; Claude Code đã đăng nhập (2026-12-22). Phiên mở trước đó phải `/reload-plugins` hoặc mở phiên mới.
 - **Bước tiếp:** gen theo [05b](../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/lam-di-vu-trong-phung/short/vi/05b_VOICE_PRODUCTION.md), lưu đúng tên vào `short/vi/voice/`.
 
 ## Giọng owner đã chọn (2026-12-22)
