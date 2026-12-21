@@ -33,22 +33,26 @@ flowchart TD
     Ready -->|Blocking gap| Ask["Report missing input and ask a focused question"]
     Ready -->|Clear for this scope| Pages["Plan a visual change for each story page"]
     Pages --> Panels["Stage panels, reading order and the reveal"]
-    Panels --> Prompts["Specify artwork and write image prompts"]
+    Panels --> Review{"Director review: story and blind spots"}
+    Review -->|Revise| Panels
+    Review -->|Ready| Prompts["Specify artwork and write image prompts"]
     Prompts --> Motion["Set animation states, cue and hold"]
-    Motion --> Check{"Does each page tell its beat?"}
+    Motion --> Check{"Can the reveal be built and verified?"}
     Check -->|Revise| Panels
     Check -->|Ready| Output["Deliver pages, prompts and Vidkit cues"]
 ```
 
 1. **Break the scene into story pages.** State the goal, new information or reaction for each page and the before/after state. Use the approved script as the story source and cue map. Use the comic page rule to choose panel jobs, hierarchy and order.
 2. **Compose a screen.** Specify opening and settled layouts, the reader's path, acting, visual reveal, safe areas and the transition to the next page. Give each panel a new visual contribution. Plan holds and crops in the actual delivery framing.
-3. **Write production-ready prompts.** Assign stable IDs and target filenames. For each new image write the actual prompt with composition, action or pose, framing, continuity, approved art style and the required crop or layer. Use an existing asset reference where it meets the intent. Separate any panel, pose, mask or clean plate that needs to move independently. Keep timed text as an editing layer.
-4. **Write the next build's motion direction.** For each event identify the source panel and asset/layer, cue, start/end state, timing/hold, order and transition. Map to [Vidkit comic operations](../../../tools/vidkit/docs/modules/comic.md) where documented. Preserve story intent through a feasible fallback or mark the capability gap.
+3. **Review as a master comics director.** Apply the [director review](../../rules/comic-page-direction.md#directors-review--blind-spots) before committing image prompts. Read the page with its neighbors, test the opening and payoff from the audience’s perspective, and resolve material findings through concrete changes to panels, staging or timing.
+4. **Write production-ready prompts.** Assign stable IDs and target filenames. For each new image write the actual prompt with composition, action or pose, framing, continuity, approved art style and the required crop or layer. Use an existing asset reference where it meets the intent. Separate any panel, pose, mask or clean plate that needs to move independently. Keep timed text as an editing layer.
+5. **Write the next build's motion direction.** For each event identify the source panel and asset/layer, cue, start/end state, timing/hold, order and transition. Map to [Vidkit comic operations](../../../tools/vidkit/docs/modules/comic.md) where documented. Preserve story intent through a feasible fallback or mark the capability gap.
 
 ## 4. Output and verification
 
 - Use the [comic page template](../../../Docs/Documentary-System/common/artifact-templates/06_COMIC_PAGE_DIRECTION.template.md) for `06_COMIC_PAGE_DIRECTION.md` alongside the active storyboard and link the two by shot/page ID, or use its sections in the niche's single storyboard. Keep existing shot parsers and format-specific quality checks intact.
 - Check every page's beat, panel order, prompt or existing asset mapping, and executable motion handoff. Trace each moving element to a required asset. Inspect layout and reveal states at the target framing for legibility, eye path and continuity. Record the reference and timing status and report open dependencies.
+- Record the director review in the storyboard. Recheck production-dependent findings in the animatic when it exists. Label storyboard judgments and observations from footage separately.
 - Hand prompt jobs to the approved image workflow and the page/motion package to [use-vidkit](../use-vidkit/SKILL.md) for the animatic. Keep preview, independent review and owner gates with their existing owners. Apply the scope already approved for generation or builds.
 
 ## 5. Production reference
