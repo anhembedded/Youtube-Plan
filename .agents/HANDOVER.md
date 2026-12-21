@@ -1,3 +1,38 @@
+# Bàn giao AMN-16 Làm Đĩ short · 2026-12-22
+
+**Việc đang dở:** gen 10 câu giọng cho đoạn 35 giây rồi dựng lại `VP-098` theo giọng mới.
+
+## Resume
+- **Đã kiểm:** `VP-098` dựng được bằng `video-make` (35,5 s, 1920×1080); `check_docs.py` OK; mọi thứ đã trên `main`.
+- **Chưa làm:** chưa gen giọng nào, chưa tốn credit; chưa nghe, chưa review độc lập.
+- **Đang vướng:** phiên Claude không có công cụ ElevenLabs (connector chưa hiện), web ElevenLabs đang chờ đăng nhập. Máy này có plugin ElevenLabs cài cho Codex.
+- **Bước tiếp:** gen theo [05b](../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/lam-di-vu-trong-phung/short/vi/05b_VOICE_PRODUCTION.md), lưu đúng tên vào `short/vi/voice/`.
+
+## Giọng owner đã chọn (2026-12-22)
+- Người dẫn: `Dam - Narrator` (8 câu).
+- Huyền: `Trinh - Warm, Friendly, Southern Female` (`T07`). Giọng miền Nam, trong khi Huyền là gái Hà Nội.
+- Mẹ Huyền: `Huong - Calm, Soft, Friendly` (`T09`).
+- Model `eleven_v4`, `stability` 0.42, `similarity_boost` 0.78, mỗi câu một tệp.
+
+## Khi có giọng, dựng lại VP-098
+- Dự án: [timeline.json](../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/lam-di-vu-trong-phung/produce/VP-098_vi/timeline.json), [sổ tài sản](../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/lam-di-vu-trong-phung/long/vi/asset-register.md).
+- Lệnh: `PYTHONPATH=tools/vidkit python -m vidkit video-make <thư mục VP-098_vi>` (lệnh `./vidkit` không chạy trên máy này vì không có `python3`).
+- Sổ tài sản nằm ở `long/vi/`; tệp ngoài thư mục đó bị từ chối. Chép take mới vào `long/vi/voice/`, tên bắt đầu bằng mã `VO-nn`, thêm dòng vào sổ.
+- Đổi giọng là đổi thời lượng: clip `voice` tự nối (`after`), nhưng 10 clip `video` (`S01`–`S10`, mỗi cảnh một câu) và các clip `ui..` (`Snn-Lxx`) ghi giây tuyệt đối. Phải dời mốc từng cảnh theo câu của nó.
+- Đường tiếng cũ trộn sẵn giọng và nhạc; bản mới cần một clip `bgm` riêng (kho `Docs/Resources/Audio/BGM/`).
+- Đừng dùng `group` hay `transition` trong timeline này: đã thử, mỗi cảnh mờ từ đen lên.
+- `build-manifest.json` để trong `build/` (không commit) vì bản này chưa để đăng và chưa có Publish-Pack.
+
+## Còn mở
+- Bản dọc 9:16 chưa dàn. Ảnh `canh-doc-*.webp` cháy chữ “Vùng phụ đề”.
+- Kịch bản dài [Rev 2](../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/lam-di-vu-trong-phung/long/vi/05_SCRIPT.md) (242 câu) chờ owner duyệt; chưa chạy lượt nghiên cứu meme.
+- [D-244](../Docs/Decisions/D-244_amn16-consolidation-newest-rule-wins.md): Git của AMN-16 trái `CLAUDE.md`, TikTok trái D-046, bảng đổi tên cổng chưa được owner xác nhận.
+- Repo đang công khai; thư mục Drive nguồn đang cho ai có link cũng sửa được.
+- Worktree `Youtube-Plan-amn16-clean` đã gộp hết, xóa được khi owner muốn.
+- Nhánh cục bộ `codex/*`, `wip/amn13`, `claude/epic-52-*` còn commit chưa gộp; thuộc việc khác, không đụng.
+
+---
+
 # Bàn giao AMN-16 Ali Baba Short · 2026-12-17
 
 - [Bản duyệt Rev 3 có 14 tranh mới và mix Rev 2](../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/short/vi/preview/rev3/Rev3-art-review-80s.mp4) dài 80,70 s. [Resume AMN-16](../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/HANDOVER.md#resume) giữ bước nghiệm thu.

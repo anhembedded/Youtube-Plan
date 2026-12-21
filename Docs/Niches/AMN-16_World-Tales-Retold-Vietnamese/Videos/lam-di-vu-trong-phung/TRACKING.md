@@ -12,3 +12,9 @@
 ## Bản dài (16:9)
 - [Kịch bản Rev 2](long/vi/05_SCRIPT.md) và [05b](long/vi/05b_VOICE_PRODUCTION.md): chờ duyệt.
 - Đoạn test v11 đã dựng lại: `VP-098`; hồ sơ short ở trên là của đoạn này.
+
+## Resume (2026-12-22)
+- **Đã kiểm:** `VP-098` dựng được; hồ sơ short 10 câu khớp `05` và `05b`.
+- **Chưa làm:** gen giọng (Dam, Trinh, Huong), dựng lại theo giọng mới, review độc lập, QC, Publish-Pack.
+- **Đang vướng:** chưa có công cụ ElevenLabs trong phiên trợ lý; web chờ đăng nhập.
+- **Bước tiếp:** gen 10 tệp vào `short/vi/voice/`.
