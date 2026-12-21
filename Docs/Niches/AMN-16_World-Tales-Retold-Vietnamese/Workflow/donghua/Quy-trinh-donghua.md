@@ -319,7 +319,7 @@ Ghi kết quả từng cảnh: **đạt / lệch ở đâu / sửa thế nào / 
 
 ### 10.3. Shorts sau khi bản dài duyệt
 
-- Shorts phễu **bắt buộc kèm video dài nhưng chỉ làm sau khi bản dài được duyệt** (bản dài sửa nhiều vòng, Shorts làm sớm sẽ lệch bản cuối). Lấy hook/điểm sáng từ bản đã duyệt: **2–3 clip dọc 1080×1920, Story Narrative Trailer 60–90s**, CTA về video dài + đăng ký, mô tả/bình luận ghim + liên kết "related video" tới video dài (video dài đăng trước mới gắn được).
+- Shorts phễu **bắt buộc kèm video dài nhưng chỉ làm sau khi bản dài được duyệt** (bản dài sửa nhiều vòng, Shorts làm sớm sẽ lệch bản cuối). Lấy hook/điểm sáng từ bản đã duyệt: **2–3 clip dọc 1080×1920, Story Narrative Trailer, độ dài tùy video**, CTA về video dài + đăng ký, mô tả/bình luận ghim + liên kết "related video" tới video dài (video dài đăng trước mới gắn được).
 
 ### 10.4. Thumbnail riêng ngang/dọc
 

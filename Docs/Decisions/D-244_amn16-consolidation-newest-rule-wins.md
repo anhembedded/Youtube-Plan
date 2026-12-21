@@ -12,6 +12,7 @@
 
 ## 2. Decision
 - 🟢 Owner: khi dọn AMN-16, cái nào xung đột thì lấy cái mới nhất. Owner chỉ nói nguyên tắc này.
+- 🟢 Owner: *"KO chốt độ dài nhé tùy vidoe thui"*. Short của AMN-16 không có mốc độ dài cố định; mỗi video tự chốt. Thay mốc 60–90 s của D-237 và mốc 30–45 s của bảng rule cũ.
 
 Trợ lý áp dụng nguyên tắc như sau, owner chưa xác nhận từng điểm:
 - Cổng duyệt: Cổng 0 đến Cổng 6 (2026-12-21) thay `QG`/`HG` và đứng trên `DG0`–`DG7`.
@@ -22,7 +23,6 @@ Trợ lý áp dụng nguyên tắc như sau, owner chưa xác nhận từng đi�
 - Ba tệp `rules/04`–`06` gộp vào `rules/01` và `rules/03`; bảng rule vắn tắt gộp vào Production-Standard; bộ kit và rule donghua gộp vào một tệp quy trình.
 
 ## 4. Chưa giải quyết (cần owner nói riêng)
-- ❔ Độ dài Short: 60–90 s (`28305643`, 2026-12-16 22:37) hay 30–45 s (`d5c71319`, 23:24; chép lại ở `8c7b2877`, 2026-12-17). Mốc 30–45 s vào repo sau, nhưng tài liệu cấp kênh vẫn ghi 60–90 s. Chưa đổi.
 - ❔ Git: tài liệu AMN-16 đòi branch và pull request, `CLAUDE.md` đòi push thẳng `main`. `CLAUDE.md` đang thắng.
 - ❔ Tài liệu 2026-12-21 nhắc TikTok, còn D-046 đã bỏ TikTok. D-046 đang thắng.
 - ❔ Việc giữ nguyên bản tiếng Nhật (hiến pháp, bất biến 6), series *Làm Đĩ*, nhánh donghua và tên kênh trong tài liệu **không** phải là duyệt tạo kênh, đăng công khai hay chi tiền.

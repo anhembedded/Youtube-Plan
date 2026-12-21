@@ -34,7 +34,7 @@ Thư mục khác: `Research/` (khảo sát, dữ liệu meme; chưa chính thứ
 Hồ sơ ngách là bản tóm tắt; số đo và nguồn ở [Research/Discover.md](Research/Discover.md) và [Sources.md](Sources.md).
 
 ## 1. Định vị, tâm lý, xã hội (DA-1, DA-2, DA-3)
-Khán giả là người lớn ([D-222](../../Decisions/D-222_amn16-adult-audience.md)). Định hướng từ `2026-12-16` (`Owner directive`): **kể chuyện có chiều sâu (*Entertainment-first Storytelling*)**, không phải kênh kiến thức dùng truyện làm ví dụ — bản dài (`16:9`) kể trọn mạch truyện nhập vai và payoff nhân vật; bản ngắn (`9:16`, `60–90 s`) là **Story Narrative Trailer** trích một cung tình huống/cao trào dừng trước kết cục để dẫn sang bản dài (thay cho hướng short kiến thức nguồn gốc `Aladdin` trước đó; xem [Discover §4](Research/Discover.md)).
+Khán giả là người lớn ([D-222](../../Decisions/D-222_amn16-adult-audience.md)). Định hướng từ `2026-12-16` (`Owner directive`): **kể chuyện có chiều sâu (*Entertainment-first Storytelling*)**, không phải kênh kiến thức dùng truyện làm ví dụ — bản dài (`16:9`) kể trọn mạch truyện nhập vai và payoff nhân vật; bản ngắn (`9:16`, độ dài tùy video) là **Story Narrative Trailer** trích một cung tình huống/cao trào dừng trước kết cục để dẫn sang bản dài (thay cho hướng short kiến thức nguồn gốc `Aladdin` trước đó; xem [Discover §4](Research/Discover.md)).
 ## 2. Hành vi trên nền tảng và thị trường (DA-4, DA-5)
 Chưa có số đo hành vi; chuyển De-risk. Số đo thị trường ở SRC-558. RPM Việt khoảng $0,136 mỗi 1.000 lượt xem (SRC-571). Xem [Discover §4](Research/Discover.md).
 ## 3. Nguồn và quyền (DA-6)
