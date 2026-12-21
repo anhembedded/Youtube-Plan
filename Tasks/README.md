@@ -131,3 +131,4 @@ AMN-16 · [Ali Baba Short VP-046_vi](../Docs/Niches/AMN-16_World-Tales-Retold-Vi
 | [TASK-037](backlog/TASK-037_amn17-comic-animation.md) | Ghi quy chuẩn comic animation và cập nhật workflow AMN-17 theo D-246 | P2 | ✅ Done (2026-12-21) |
 | [TASK-038](backlog/TASK-038_shared-2d-animation-directing.md) | Đưa quy trình đạo diễn truyện 2D animation thành hướng dẫn dùng chung | P2 | ✅ Done (2026-12-21) |
 | [TASK-039](backlog/TASK-039_comic-page-direction-handoff.md) | Chuẩn hóa trang truyện, prompt và chuyển động để bàn giao cho Vidkit | P2 | ✅ Done (2026-12-21) |
+| [TASK-040](backlog/TASK-040_comic-page-director-review.md) | Thêm lượt phản biện đạo diễn và hoàn thiện mẫu trang truyện từ bản tham chiếu v1.4 | P2 | ✅ Done (2026-12-21) |
