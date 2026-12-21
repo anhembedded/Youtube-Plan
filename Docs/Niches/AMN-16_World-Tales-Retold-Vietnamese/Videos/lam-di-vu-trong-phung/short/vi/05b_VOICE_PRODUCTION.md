@@ -31,8 +31,8 @@ Voice ID: Dam `0goNmsdkNU7fdX3pmaeV` (giọng miền Nam), Trinh `wNIlvivdKWrH2E
 Khoảng nghỉ giữa các câu đặt ở `timeline.json`. Người dẫn nói nhanh tự nhiên, không chèn lặng thừa, không rung giọng (chốt v10).
 
 ### `B01` — Mở: cánh cửa (`T01–T03`)
-- **Ý đồ:** giật người xem bằng cú rơi từ lớp học xuống nhà thổ, rồi treo câu hỏi.
-- **Cảm xúc:** nhận ra, rồi sững, rồi tò mò.
+- **Ý đồ:** người kể nhớ lại cô gái ở lớp học, rồi nói trầm về nơi cô đến mười năm sau, rồi treo câu hỏi.
+- **Cảm xúc:** ấm khi nhớ, rồi trầm, rồi tò mò.
 - **Thái độ người kể:** bạn kể chuyện biết trước nhưng chưa nói.
 - **Ngữ điệu và nghỉ:** vào ngay, không lấy đà; ngắt trước “nhà thổ” và trước “xuống dốc”.
 - **Điểm chuyển:** cuối `T03` hạ giọng ở “người chứng”, mở sang kể.
@@ -64,14 +64,14 @@ Khoảng nghỉ giữa các câu đặt ở `timeline.json`. Người dẫn nói
 - **Chỉ dẫn giọng AI / Diễn xuất:** xem mục 3, `B01`.
 - **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** nhạc nền mỏng, vào sau câu đầu.
 
-**`T01`** (`NGƯỜI DẪN`) -> `voice/T01_narrator_b01.wav` *(nhận ra, mừng · 3/3 · nhấn “Nàng Thơ” · ngắt sau “trắng”)*
+**`T01`** (`NGƯỜI DẪN`) -> `voice/T01_narrator_b01.wav` *(hồi tưởng, ấm · 2/3 · ngắt sau “trắng”)*
 ```text
-[excited] Huyền! NÀNG THƠ áo dài trắng… con nhà ông phán!
+[warmly] Huyền! Nàng Thơ áo dài trắng… con nhà ông phán.
 ```
 
-**`T02`** (`NGƯỜI DẪN`) -> `voice/T02_narrator_b01.wav` *(sững · 3/3 · nhấn “nhà thổ” · ngắt trước đó)*
+**`T02`** (`NGƯỜI DẪN`) -> `voice/T02_narrator_b01.wav` *(trầm, biết trước · 2/3 · ngắt trước “nhà thổ”)*
 ```text
-[surprised] Mười năm sau… cô ở sau cánh cửa… NHÀ THỔ!
+[sober] Mười năm sau… cô ở sau cánh cửa… nhà thổ.
 ```
 
 **`T03`** (`NGƯỜI DẪN`) -> `voice/T03_narrator_b01.wav` *(treo câu hỏi · 2/3 · nhấn “xuống dốc” · hạ ở nửa sau)*
@@ -90,7 +90,7 @@ Tôi — bạn của Quý — mở CUỐN VỞ của Huyền…
 
 **`T05`** (`NGƯỜI DẪN`) -> `voice/T05_narrator_b02.wav` *(đọc đầu chương · 1/3 · nhấn “tuổi dậy thì” · ngắt sau “một”)*
 ```text
-Chặng một: TUỔI DẬY THÌ. Bắt đầu từ nhà Huyền.
+Chặng một: tuổi dậy thì. Bắt đầu từ nhà Huyền.
 ```
 
 ### `B03` — Nhà Huyền
@@ -104,7 +104,7 @@ Chặng một: TUỔI DẬY THÌ. Bắt đầu từ nhà Huyền.
 
 **`T07`** (`HUYỀN`) -> `voice/T07_huyen_b03.wav` *(hỏi thật · 2/3 · nhấn “hai”, “một” · ngắt sau “Mẹ ơi”)*
 ```text
-[curious] Mẹ ơi… sao cha có HAI vợ, còn mẹ chỉ có MỘT chồng?
+[curious] Mẹ ơi… sao cha có hai vợ, còn mẹ chỉ có một chồng?
 ```
 
 **`T08`** (`NGƯỜI DẪN`) -> `voice/T08_narrator_b03.wav` *(giới thiệu rồi mỉa · 2/3 · nhấn “vợ cả”, “vợ bé” · ngắt trước “và”)*
@@ -118,13 +118,17 @@ Chặng một: TUỔI DẬY THÌ. Bắt đầu từ nhà Huyền.
 
 **`T09`** (`MẸ HUYỀN`) -> `voice/T09_me_b04.wav` *(giật mình rồi nạt · 3/3 · nhấn “con gái”, “khắc rõ” · ngắt trước “khắc rõ”)*
 ```text
-[surprised] CON GÁI CON ĐỨA! Hỏi những chuyện ấy làm gì? [measured] Bao giờ lấy chồng… KHẮC RÕ!
+[surprised] Con gái con đứa! Hỏi những chuyện ấy làm gì? [confident] Bao giờ lấy chồng… KHẮC RÕ!
 ```
 
 **`T10`** (`NGƯỜI DẪN`) -> `voice/T10_narrator_b04.wav` *(mỉa chua, chậm · 2/3 · nhấn “đừng hỏi” · ngắt trước “bước vào”)*
 ```text
-[sarcastic] Lấy chồng sẽ rõ — ĐỪNG HỎI, cứ nhắm mắt… bước vào!
+[dryly] Lấy chồng sẽ rõ — đừng hỏi, cứ nhắm mắt… bước vào.
 ```
+
+## 5a. Cần gen lại (lời chỉ đạo đã đổi theo QC 2026-12-22)
+
+`T01`, `T02`, `T05`, `T07`, `T09`, `T10`. Tệp trong `voice/` còn là take theo chỉ đạo cũ. Gen thử trước: `T01`, `T02`, `T09`.
 
 ## 5. Kiểm sau khi gen
 
