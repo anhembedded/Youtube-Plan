@@ -3,6 +3,7 @@
 | Trường | Giá trị |
 | :--- | :--- |
 | Phiên bản | 1.1 (2026-12-16: nâng cấp chuẩn Tầng 0 & Kênh cho Narrator Personality, Meme Văn hóa, Diễn xuất Giọng đọc & Đồng bộ `05`/`05b` theo [D-228](../../Decisions/D-228_amn16-production-standard.md), [D-237](../../Decisions/D-237_amn16-narrator-meme-voice-acting-and-sync-validation.md)) |
+| Genre Profile | **`Profile 2 — Story / Comic / Learning` + `Profile 4 — Video AI / Generative Visuals`** ([`README.md §1.1`](../../Documentary-System/README.md#11-phân-nhánh-theo-loại-ngách-genre-profiles--chống-mỏ-neo)): *Entertainment-first Storytelling*, giọng người bạn kể chuyện có cá tính/hài *deadpan*; hình thức **comic + Video AI** (kiểm đồng nhất nhân vật, prompt sheet, gắn nhãn AI, QC chuyển động ở `QG-6..QG-8`); không biến kịch bản thành bài giảng hay kiểm toán sử học kiểu `AMN-13`. |
 | Trạng thái | **Gate 2 đã duyệt (`D-223`) · De-risk hẹp** (tạm dừng AMN-8 để nhường chỗ); mở song song thử nghiệm `aladdin` (Shorts `EPIC-049`) và `ali-baba` (`long/vi`) |
 | Nối với | [PRO-022](../../../Tasks/proposal/PRO-022.md), [EPIC-048](../../../Tasks/epics/EPIC-048_discover-world-tales-vietnamese/README.md), [EPIC-049](../../../Tasks/epics/EPIC-049_derisk-world-tales-vietnamese/README.md), [Hồ sơ Kênh (`Channel/`)](Channel/README.md), [Luật Tầng 0 (`rules/`)](rules/00_PROJECT_CONSTITUTION.md), [Production-Standard](Workflow/Production-Standard.md) |
 

@@ -6,7 +6,9 @@ Căn cứ kiến trúc sản xuất phim tài liệu 3 quy trình × 8 tầng ([
 
 ## 1. Nguyên tắc Vận hành Cổng & Cơ chế Đánh giá
 
-**Ràng buộc riêng AMN-15:** kèm bằng chứng theo [tiêu chí The Corner Stories](../../../Niches/AMN-15_English-Learning-System/rules/01_EDITORIAL_RULES.md#tiêu-chí-theo-cổng) khi duyệt QG-1, QG-5, QG-6, QG-7 và QG-8.
+**Áp dụng theo *Genre Profile* (`Docs/Documentary-System/README.md §1.1` — chống mỏ neo tên gọi):** `Documentary-System/` là tên di sản kỹ thuật từ `D-141`/`EPIC-017`, không mặc định giọng phim tài liệu lịch sử cho mọi ngách. Ngách **Documentary / History** (`AMN-13` EN, `AMN-8`) chạy đủ `QG-0..QG-8`; ngách **Story / Comic / Learning** (`AMN-15`, `AMN-16`, `AMN-13` VI comic) giản lược kiểm toán sử học dày; ngách **Lean Commentary / Podcast / Comic** (`AMN-17`, ngách nhẹ) dùng luồng gọn theo `rules/` và `Workflow/` riêng của ngách; ngách/lớp hình **Video AI / Generative Visuals** (`AMN-16` comic + Video AI, ngách AI mới) bổ sung kiểm tra đồng nhất nhân vật, prompt sheet, gắn nhãn AI và QC chuyển động ở `QG-6..QG-8` (nếu cổng không áp dụng thì ghi `N/A`, vẫn giữ nguyên các cổng `Tier C` của Hiến pháp). Khi khác biệt với mặc định `common/`, **`rules/` của ngách và các quyết định Owner luôn thắng trong khung `.agents/rules/constitution.md`**.
+
+**Ràng buộc riêng AMN-15:** kèm bằng chứng theo [tiêu chí The Corner Stories](../../../Niches/AMN-15_English-Learning-System/rules/01_EDITORIAL_RULES.md#tiêu-chí-theo-cổng) khi duyệt QG-1, QG-4, QG-5, QG-6, QG-7 và QG-8.
 
 | Trạng thái | Biểu tượng | Điều kiện xác lập | Quyền hạn & Hành động |
 | :--- | :---: | :--- | :--- |
@@ -29,7 +31,7 @@ Nhằm bảo vệ thời gian của Owner và bảo đảm chất lượng tác 
 
 | Lỗ hổng phát hiện | Tầng cần quay lui | Cổng đích | Hành động bắt buộc |
 | :--- | :---: | :---: | :--- |
-| Thiếu dữ kiện / nguồn không độc lập / nghi ngờ ngụy tạo | Tầng 2 | `QG-2` | Cập nhật lại Sổ bằng chứng và tải tài liệu vào `Evidence/`. |
+| Thiếu dữ kiện / nguồn không độc lập / nghi ngờ ngụy tạo | Tầng 2 *(Profile 1)* / cạnh kịch bản *(Profile 3)* | `QG-2` *(Profile 1)* / `N/A` *(Profile 3)* | Profile 1: cập nhật Sổ bằng chứng & tải vào `Evidence/`. Profile 3 (`AMN-17`): ghi chú nguồn/quyền ngay cạnh kịch bản hoặc `Sources.md` theo `Workflow/Social-Commentary.md`. |
 | Xung đột góc nhìn biên tập / cơ chế dẫn chuyện hoặc bằng chứng phản chứng làm đổi hướng | Tầng 1 | `QG-1` | Định nghĩa lại câu hỏi trọng tâm, `Narrative Engine`, `Packaging` và ranh giới In/Out Scope. |
 | Vỡ cảm xúc / hỏng nhịp / thừa beat | Tầng 4 hoặc 3 | `QG-4` / `QG-3` | Tái cấu trúc Sequence Map hoặc thiết kế lại Blueprint. |
 | Thoại lê thê / lệch nhịp hình ảnh / suy diễn tâm lý | Tầng 5 | `QG-5` | Nén từ ngữ, rà soát lại căn cứ tư liệu của cảm xúc. |

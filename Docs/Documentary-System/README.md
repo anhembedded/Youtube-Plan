@@ -15,6 +15,17 @@ Tài liệu thiết kế kiến trúc và cây thư mục chuẩn cho quy trình
 3. **Chấp nhận vòng lặp phản hồi (Backtrack):**
    - Khi phát hiện lỗ hổng bằng chứng hoặc thiếu logic ở các tầng sau, quy trình bắt buộc phải quay lui về tầng chịu trách nhiệm gốc (ví dụ: thiếu dữ kiện phải về Tầng 2 để bổ sung vào sổ bằng chứng), tuyệt đối cấm suy diễn hoặc bịa đặt chi tiết.
 
+### 1.1. Phân nhánh theo Loại Ngách (*Genre Profiles — Chống mỏ neo*)
+
+> **Lưu ý tên gọi:** Đường dẫn `Docs/Documentary-System/` là **tên di sản kỹ thuật** từ `D-141` / `EPIC-017` khi dự án bắt đầu với `AMN-8` và phim tài liệu lịch sử `AMN-13`. Khối `common/` **không** ép mọi ngách phải mang giọng phim tài liệu chậm/học thuật. Trong khung Hiến pháp (`.agents/rules/constitution.md`) và các cổng `Tier C` của Owner, **`rules/` và `Workflow/` của ngách đang làm luôn thắng `common/`** về giọng điệu, mức chứng cứ và độ sâu quy trình:
+
+| Genre Profile | Ngách tiêu biểu | Các tầng / yêu cầu áp dụng | Những gì **không** ép |
+| :--- | :--- | :--- | :--- |
+| **1. Documentary / History** | `AMN-13` (EN `Channel/`; kênh VI `Channel-vi/` dùng **2D Comic AI**), `AMN-8` | Đầy đủ 8 tầng + 9 cổng (`QG-0..QG-8`), `02_SOURCE_DOSSIER.md`, hệ `T1–T8`; `Selected Sources` / `Episode-Research-Notes.md` nếu ngách yêu cầu (vd `AMN-13`). | Giữ tính giải trí tự nhiên, không biến VO thành báo cáo học thuật khô cứng; kênh VI của `AMN-13` dùng ngôn ngữ comic/panel. |
+| **2. Story / Comic / Learning** | `AMN-15`, `AMN-16` | Khung nhân vật/hội thoại, `03_DIRECTOR_BLUEPRINT` gọn, `05_SCRIPT`, bố cục panel/storyboard, review độc lập (`QG-1, QG-3/HG-1, QG-4..QG-8` theo `rules/` của ngách). | Không ép kiểm toán sử học dày, `PD-USGov`, `Selected Sources`, hay bảng màu/giọng của `AMN-13`. |
+| **3. Lean Commentary / Podcast / Comic** | `AMN-17` (hình thức **comic**), ngách nhẹ mới | Luồng gọn theo `rules/` và `Workflow/` của ngách (vd `AMN-17/Workflow/Social-Commentary.md`): `Ý tưởng → Nguồn cốt lõi → Script nói → Voice → Visual / panel comic đơn giản → Review → Đăng`. | Không bắt điền đủ 8 hồ sơ nặng `01..08` nếu ngách chưa cần và Owner chưa yêu cầu; vẫn giữ các cổng `Tier C` của Hiến pháp. |
+| **4. Video AI / Generative Visuals** | `AMN-16` (kết hợp **comic + Video AI**), các ngách Video AI mới | Kiểm soát đồng nhất nhân vật/bối cảnh (`reference images`, prompt sheet), gắn nhãn AI (`AI disclosure`), cổng **Owner duyệt gen/credits** & quy định tạo ảnh/video của dự án, QC chuyển động/biến dạng/nhịp dựng ở `QG-6..QG-8`. | Không gán ảnh/video AI thành tư liệu lịch sử thật; không ép tìm footage lưu trữ/PD-USGov khi kịch bản dùng hình tạo sinh; có thể ghép làm *visual layer* cùng Profile 1/2/3. |
+
 ---
 
 ## 2. Kiến trúc 3 Quy trình × 8 Tầng

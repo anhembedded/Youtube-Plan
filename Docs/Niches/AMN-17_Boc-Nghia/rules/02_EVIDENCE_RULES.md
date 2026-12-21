@@ -1,12 +1,10 @@
-# Tầng 0 · 02 — Quy chuẩn bằng chứng
+# Tầng 0 · 02 — Quy chuẩn bằng chứng (`N/A` cho AMN-17)
 
-**Kênh:** Nathan Không Ngây Thơ (AMN-17)
+**Kênh:** Nathan Không Ngây Thơ (`AMN-17` · **`Profile 3 — Lean Commentary / Podcast / Comic`**)
 
-**Hiệu lực:** v1.0, owner duyệt ngày 2026-12-19 theo [D-241](../../../Decisions/D-241_amn17-channel-name-and-layer0.md). [Chỉ mục chính thức](../Channel/README.md).
+**Trạng thái:** **`N/A` — Không có bộ rule bằng chứng tài liệu riêng (`2026-12-21`).**
 
-Áp dụng các ranh giới về mệnh đề và nguồn trong DNA-08.
+File này được **giữ lại có chủ đích** để các quy trình/biểu mẫu tra cứu `rules/02_EVIDENCE_RULES.md` không bị lỗi thiếu file và **không** tự suy diễn áp quy trình kiểm toán phim tài liệu (`02_SOURCE_DOSSIER.md`, `QG-2`, thư mục `Evidence/`, `PD-USGov`, `Selected Sources`) lên `AMN-17`.
 
-- **Khóa từng mệnh đề:** Dữ kiện có nguồn (`F`), diễn giải (`I`), giả thuyết (`H`) và điều chưa biết (`U`) phải rõ từ hồ sơ tới lời thoại. Với lời kể, ghi người kể đã nói gì, nguồn ghi ở đâu và điều gì chưa có xác nhận độc lập.
-- **Động cơ:** Lời người trong cuộc tự nói và nhận xét người ngoài gán có độ mạnh khác nhau. Sự hiện diện của tiền, địa vị hoặc khác biệt tuổi tác tự nó chưa đủ để kết luận động cơ của một người.
-- **Phản chứng:** Chọn phản ví dụ đủ mạnh để có thể làm hẹp hoặc đổi kết luận. Đặt giới hạn ngay cạnh luận điểm. Mẫu nhỏ và chuyện lẻ không làm đại diện cho cả giới hoặc cả cộng đồng.
-- **Nguồn và quyền:** Ghi đường về nguồn của chuyện. Dùng lời kể và hình do kênh làm theo C1; rà quyền riêng cho tài sản ngoài trước khi đưa vào tập. Tránh chi tiết có thể làm lộ người trong cuộc khi chúng không phục vụ câu hỏi.
+- **Cách làm thực tế của `AMN-17`:** đi theo [quy trình bình luận xã hội](../Workflow/Social-Commentary.md) — nếu có nhận xét về dữ kiện hoặc quyền, ghi ngắn gọn bên cạnh kịch bản hoặc trong [Sources.md](../Sources.md).
+- **Ranh giới chung vẫn giữ hiệu lực:** không bịa dữ kiện, không chụp mũ động cơ cá nhân, rà quyền tài sản ngoài theo [00 · `RED-02..04`](00_PROJECT_CONSTITUTION.md) và [CH-1 · `DNA-08`](../Channel/CH-1_Niche-Charter.md#dna-08--ranh-giới-biên-tập).

@@ -4,12 +4,13 @@
 - **Tên ngách:** {{NICHE_TITLE}} (`{{NICHE_SLUG}}`)
 - **Ngày khởi tạo:** {{DATE}}
 - **Trạng thái:** 🟢 Đang hoạt động / Khảo sát
+- **Genre Profile (bắt buộc chọn — xem [`Docs/Documentary-System/README.md §1.1`](../../Documentary-System/README.md#11-phân-nhánh-theo-loại-ngách-genre-profiles--chống-mỏ-neo)):** `[Chọn 1 hoặc ghép lớp hình: Profile 1 — Documentary / History | Profile 2 — Story / Comic / Learning | Profile 3 — Lean Commentary / Podcast / Comic | Profile 4 — Video AI / Generative Visuals]` *(quyết định độ sâu quy trình, cổng `QG` áp dụng và giọng kể; `rules/` & `Workflow/` của ngách luôn thắng mặc định `common/` trong khung Hiến pháp)*
 
 ---
 
 ## 1. Tóm tắt Định vị Ngách (Executive Summary)
 - **Chủ đề chính:** [Mô tả ngắn gọn về chủ đề của ngách]
-- **Định dạng phát hành:** Video ngắn (Shorts / Reels 9:16) và Video tài liệu dài (Long-form 16:9).
+- **Định dạng phát hành:** Video ngắn (Shorts / Reels 9:16) và Video dài (Long-form 16:9).
 - **Ngôn ngữ:** [Tiếng Anh / Tiếng Việt]
 
 ---
@@ -23,4 +24,4 @@
 - [TRACKING.md](TRACKING.template.md): Tiến độ tổng thể và lịch xuất bản.
 - [DECISIONS.md](DECISIONS.template.md): Sổ quyết định cấp ngách (`D-xxx`).
 - [Channel-Results.md](Channel-Results.template.md): Báo cáo số đo phân tích kênh tổng thể.
-- [Sources.md](Sources.template.md): Danh mục nguồn tài liệu học thuật của ngách.
+- [Sources.md](Sources.template.md): Danh mục nguồn tham chiếu của ngách (theo mức chứng cứ của Genre Profile đã chọn).
