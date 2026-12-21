@@ -34,7 +34,7 @@
 
 - Video dài **56–72 cảnh**, mỗi nhịp truyện một cảnh; kể **trong khoảnh khắc**, không tóm tắt giai đoạn đời. Cảnh quan trọng có chuyển động/bố cục khung rõ, điểm nhìn và phản ứng nhân vật đọc được ngay — chuẩn hình động theo video mẫu chủ kênh duyệt (nhân vật diễn xuất trong khung, chữ nổi bật, nhịp nhanh cuốn hút), không chỉ tranh tĩnh phóng to/thu nhỏ.
 - **Đóng khung kiến thức đầu–cuối tối đa 2+1 cảnh;** nhân vật trong truyện không giảng truyền bản; **người thật không bịa thoại trực tiếp** — không có nguồn thì chuyển thành lời người dẫn. Nguồn đọc thật ghi credits; không ghi ngày tháng/sự kiện không nguồn lên hình/tiếng/phụ đề.
-- **Cấm người dẫn rút bài học/đạo lý cuối cảnh.**
+- **Người dẫn được bình và rút ý cuối cảnh** (cá tính kênh, [D-244](../../../../Decisions/D-244_amn16-consolidation-newest-rule-wins.md)); không gán lời cho người thật.
 - **Đối thoại:** cảnh quan trọng tối thiểu **3 lượt trao đổi**; duyên dáng, hài, trêu chọc/gay cấn trong từng câu (không phải 1 câu đùa/cảnh); thoại dài nhiều lượt được chấp nhận kèm thêm cảnh/thời lượng.
 - **Gay cấn/hook:** không báo trước kết cục/thân phận; **hook có tiếng từ giây đầu**, không thẻ tiêu đề câm.
 - Mỗi cảnh trong kịch bản ghi đủ: số cảnh (thứ tự chiếu), **mốc thời gian truyện** (T0, T−10 năm, T+3 ngày…), địa điểm, nhân vật có mặt, một hành động chính (bắt đầu → diễn → tư thế kết nối cảnh sau), thoại từng dòng + **thẻ diễn xuất** (mục 8.1), sự kiện `SK-` gây thay đổi trạng thái nếu có.
@@ -267,7 +267,7 @@ Ghép hình xong mới gắn âm thanh và lớp chữ theo đúng thứ tự: g
 
 **Từ 2026-12-19 nhánh 3D giao theo [QC 3D 4 vòng](QC-3D-4-vong.md); hai vòng dưới đây là nội dung kiểm tối thiểu nằm trong đó. Không tự viết tự duyệt, không giao trước khi đạt:**
 
-- **Vòng 1 — kịch bản/logic/lặp/chiều sâu:** mạch truyện, logic nhân quả, lặp ý/lặp câu, chiều sâu 56–72 cảnh, đối thoại ≥3 lượt ở cảnh quan trọng, không giảng giữa truyện, không đạo lý cuối cảnh, không báo trước kết cục, hook có tiếng giây đầu, thoại người thật có nguồn, không ngày tháng/sự kiện không nguồn.
+- **Vòng 1 — kịch bản/logic/lặp/chiều sâu:** mạch truyện, logic nhân quả, lặp ý/lặp câu, chiều sâu 56–72 cảnh, đối thoại ≥3 lượt ở cảnh quan trọng, không giảng giữa truyện, lời bình nảy ra từ tình tiết, không báo trước kết cục, hook có tiếng giây đầu, thoại người thật có nguồn, không ngày tháng/sự kiện không nguồn.
 - **Vòng 2 — hình–thoại khớp từng cảnh + âm thanh:** đối chiếu bảng cảnh/thoại với hình thật từng cảnh (đúng nhân vật nói có mặt, đúng ngữ cảnh), nhạc 10–15% + loudness đo thật, nghe diễn xuất toàn bộ thoại (kiểm tra mù nhân vật/cảm xúc), phụ đề karaoke/màu/dấu, watermark/ticker, không overlay AI.
 
 Trong vòng 2, ba lớp kiểm tra hình bắt buộc từng cảnh:

@@ -16,6 +16,8 @@
 
 - 🟢 Owner: *"chỉnh lại dir giống các ngách khác đi, ko chơi kiểu tải từ driver nữa"*. Video nằm ở `Videos/<slug>/` theo khung chuẩn; source và media nằm trong repo (D-028), không để trên Drive.
 
+- 🟢 Owner (2026-12-22): *"cái đó là góc nhìn, cá tính của kênh"*. Người dẫn được bình, nêu chính kiến và rút ý cuối cảnh; bỏ luật cấm của bảng rule cũ.
+
 Trợ lý áp dụng nguyên tắc như sau, owner chưa xác nhận từng điểm:
 - Cổng duyệt: Cổng 0 đến Cổng 6 (2026-12-21) thay `QG`/`HG` và đứng trên `DG0`–`DG7`.
 - Hình: mặc định ảnh tĩnh comic-panel; donghua 3D chỉ chạy khi chủ kênh ra lệnh riêng.

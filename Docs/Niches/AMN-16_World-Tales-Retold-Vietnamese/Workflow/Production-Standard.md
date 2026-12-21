@@ -75,7 +75,7 @@ Mỗi video chọn kiểu kể (lời dẫn trọn, lời dẫn + thoại nhân 
 | **Kênh** | Hỏi kênh + ngôn ngữ + tên/URL trước khi viết kịch bản; không tự bịa tên kênh | Ghi trong hồ sơ tập |
 | **Kể chuyện** | Video dài 56–72 cảnh, mỗi nhịp truyện một cảnh; kể trong khoảnh khắc, không tóm tắt giai đoạn đời | Đếm cảnh; QC chiều sâu |
 | **Kiến thức** | Đóng khung đầu–cuối tối đa 2+1 cảnh; nhân vật trong truyện không giảng truyền bản; người thật không bịa thoại | Đếm dòng giảng = 0 giữa truyện |
-| **Đạo lý** | Cấm người dẫn rút bài học/đạo lý cuối cảnh | Quét kịch bản |
+| **Lời bình** | Người dẫn được bình, nêu chính kiến và rút ý cuối cảnh: đó là cá tính kênh ([D-244](../../../Decisions/D-244_amn16-consolidation-newest-rule-wins.md)); không gán lời cho người thật | Nghe: bình nảy ra từ tình tiết, không đọc như bài giảng |
 | **Đối thoại** | Cảnh quan trọng tối thiểu 3 lượt trao đổi; duyên dáng, hài, trêu chọc trong từng câu, không 1 câu đùa/cảnh | Đếm lượt thoại |
 | **Gay cấn** | Không báo trước kết cục/thân phận; hook có tiếng từ giây đầu, không thẻ tiêu đề câm | Nghe 10s đầu |
 | **Hình ảnh** | Mỗi cảnh ảnh riêng khổ ngang ≥2560×1440, full khung, không bóp/méo/trụ mờ; nhân vật nhất quán, đúng ngữ cảnh, người nói có mặt; thần đèn khói xanh từ đèn, thần nhẫn khói bạc-vàng từ nhẫn, pháp sư người thật không khói | Trích khung đầu/giữa/cao trào/cuối, nét 100% |
