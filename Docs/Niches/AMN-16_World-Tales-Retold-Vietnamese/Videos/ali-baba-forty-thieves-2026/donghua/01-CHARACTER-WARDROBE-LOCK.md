@@ -38,7 +38,7 @@ WARDROBE LOCK — <tên nhân vật>:
    CHIEF-02) và phải ghi vào hồ sơ tập + sổ liên tục để QC không báo lại
    thành lỗi mới, đồng thời không lấy ngoại lệ làm chuẩn cho cảnh khác.
 5. Giọng cũng khóa theo nhân vật (một nhân vật một giọng toàn tập) — xem
-   file 06 và sổ liên tục (file 02).
+   `Rule-chong-de-tieng-lip-sync.md` và sổ liên tục (file 02).
 
 ---
 

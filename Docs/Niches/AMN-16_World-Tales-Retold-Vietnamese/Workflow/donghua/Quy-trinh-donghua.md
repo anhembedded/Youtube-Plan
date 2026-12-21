@@ -119,30 +119,24 @@ Mã, thương tích/dấu vết, **vị trí chính xác (bên trái/phải)**, 
 
 ### 3.3a. Mẫu bảng ba sổ
 
-**A. Sổ vật phẩm (Prop Ledger)** — mỗi vật phẩm kể chuyện một mã cố định:
+**A. Sổ vật phẩm (Prop Ledger)**
 
 | Mã | Vật phẩm + ảnh tham chiếu | Chủ sở hữu | Trạng thái theo cảnh | Vị trí cất/giữ | Điều kiện xuất hiện lại |
 |---|---|---|---|---|---|
 | VP-01 | Ví dụ: đèn thần cũ, đồng thau xỉn, vòi dài | Aladdin | Cầm tay c.14–20 → cất trong nhà c.21–25 → bị pháp sư lấy c.26 | Hộc tủ nhà mẹ | Chỉ xuất hiện khi nhân vật tới lấy/mở tủ, đúng hình dáng VP-01 |
 
-Trạng thái hợp lệ duy nhất: `đang cầm / đeo trên người / cất tại [nơi] / cho người khác giữ / bị mất / bị phá hủy / chưa xuất hiện trong truyện`. Vật đã `bị mất/bị phá hủy` **cấm xuất hiện lại** trừ khi kịch bản có cảnh tìm thấy/sửa chữa rõ ràng. Vật cất lâu rồi lấy ra dùng ở cuối truyện phải **đúng nguyên hình dáng, màu, vết xước** như ảnh tham chiếu lần đầu — không tự mới, không đổi kiểu.
-
-**B. Sổ trang phục (Wardrobe Ledger)** — mỗi bộ đồ một mã phiên bản:
+**B. Sổ trang phục (Wardrobe Ledger)**
 
 | Mã | Bộ trang phục | Mặc từ cảnh → đến cảnh | Lý do đổi | Tình trạng (sạch/bẩn/ướt/rách/vá) |
 |---|---|---|---|---|
 | TP-01 | Áo be + gi-lê nâu + dây thừng chéo ngực | c.1 → c.20 | Bộ mặc định | Sạch → bẩn bụi hang c.6–10 |
 | TP-02 | Áo lụa xanh + khăn vàng | c.21 → cuối | Mua mới sau khi giàu (cảnh mua/thay đồ phải có trong truyện) | Sạch; rách vai trái c.27, vá chỉ nâu từ c.29 |
 
-Nhân vật mua/thay bộ khác: chỉ đổi từ cảnh thay đồ trở đi; cảnh trước giữ bộ cũ, cảnh sau không tự quay lại bộ cũ trừ khi có lý do (về nhà, cải trang). Áo rách/bẩn/ướt là **trạng thái có mốc**: ghi vị trí rách (vai trái, gấu phải…), mức bẩn; sau khi giặt/vá/thay phải có cảnh hoặc khoảng thời gian hợp lý, và vết vá (đường chỉ khác màu) **vẫn hiển thị** ở các cảnh sau, không tự biến mất.
-
 **C. Sổ trạng thái cơ thể/thương tích (Body & Injury Ledger):**
 
 | Mã | Thương tích/dấu vết | Vị trí chính xác | Gây ra ở cảnh | Diễn tiến bắt buộc | Kết thúc |
 |---|---|---|---|---|---|
 | TT-01 | Vết chém nông | Cẳng tay trái, mặt ngoài | c.18 | c.18 máu + áo rách đúng vị trí đó → c.19 băng vải trắng → c.24 tháo băng, vết đỏ nhạt → c.30 sẹo mờ | Sẹo mờ giữ xuyên loạt nếu truyện ghi là sẹo |
-
-Quy tắc: vết thương **không nhảy bên** (trái↔phải), không tự lành trong cùng ngày truyện, không biến mất khi chưa chữa; áo rách phải **trùng vị trí** vết thương; băng bó/thuốc/thay băng là đạo cụ có trạng thái như vật phẩm. Chữa lành xong: hoặc mất hẳn (thương nhẹ + đủ thời gian) hoặc thành sẹo cố định ghi vào thẻ nhân vật — chọn một, ghi sổ, giữ nhất quán các tập sau. Bẩn mặt, ướt tóc, mệt, đói, già đi theo thời gian truyện cũng ghi theo cùng cơ chế.
 
 ### 3.4. Mốc thời gian truyện và hồi tưởng
 
@@ -271,7 +265,7 @@ Ghép hình xong mới gắn âm thanh và lớp chữ theo đúng thứ tự: g
 
 ## 9. Cổng DG4 + QC hai vòng độc lập (bắt buộc trước khi giao)
 
-**Hai vòng QC độc lập, không tự viết tự duyệt, không giao trước khi đạt:**
+**Từ 2026-12-19 nhánh 3D giao theo [QC 3D 4 vòng](QC-3D-4-vong.md); hai vòng dưới đây là nội dung kiểm tối thiểu nằm trong đó. Không tự viết tự duyệt, không giao trước khi đạt:**
 
 - **Vòng 1 — kịch bản/logic/lặp/chiều sâu:** mạch truyện, logic nhân quả, lặp ý/lặp câu, chiều sâu 56–72 cảnh, đối thoại ≥3 lượt ở cảnh quan trọng, không giảng giữa truyện, không đạo lý cuối cảnh, không báo trước kết cục, hook có tiếng giây đầu, thoại người thật có nguồn, không ngày tháng/sự kiện không nguồn.
 - **Vòng 2 — hình–thoại khớp từng cảnh + âm thanh:** đối chiếu bảng cảnh/thoại với hình thật từng cảnh (đúng nhân vật nói có mặt, đúng ngữ cảnh), nhạc 10–15% + loudness đo thật, nghe diễn xuất toàn bộ thoại (kiểm tra mù nhân vật/cảm xúc), phụ đề karaoke/màu/dấu, watermark/ticker, không overlay AI.
@@ -325,7 +319,7 @@ Ghi kết quả từng cảnh: **đạt / lệch ở đâu / sửa thế nào / 
 
 ### 10.3. Shorts sau khi bản dài duyệt
 
-- Shorts phễu **bắt buộc kèm video dài nhưng chỉ làm sau khi bản dài được duyệt** (bản dài sửa nhiều vòng, Shorts làm sớm sẽ lệch bản cuối). Lấy hook/điểm sáng từ bản đã duyệt: **1–3 clip dọc 1080×1920, Story Narrative Trailer 60–90s**, CTA về video dài + đăng ký, mô tả/bình luận ghim + liên kết "related video" tới video dài (video dài đăng trước mới gắn được).
+- Shorts phễu **bắt buộc kèm video dài nhưng chỉ làm sau khi bản dài được duyệt** (bản dài sửa nhiều vòng, Shorts làm sớm sẽ lệch bản cuối). Lấy hook/điểm sáng từ bản đã duyệt: **2–3 clip dọc 1080×1920, Story Narrative Trailer 60–90s**, CTA về video dài + đăng ký, mô tả/bình luận ghim + liên kết "related video" tới video dài (video dài đăng trước mới gắn được).
 
 ### 10.4. Thumbnail riêng ngang/dọc
 

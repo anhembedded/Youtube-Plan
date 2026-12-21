@@ -34,6 +34,8 @@
 > | 4 Test 30 giây | dựng thử | `HG-2` |
 > | 5 QC độc lập | Tầng 7 | `QG-7` |
 > | 6 Toàn tập và final | Tầng 8 | `QG-8`, `HG-3` |
+>
+> Bảng ánh xạ do trợ lý đề xuất, owner chưa xác nhận. Một `PASS` hay `HG` đã ký theo tên cũ không tự thành đã qua Cổng tương ứng.
 
 Không tạo quy trình song song ngoài [Hệ thống 3 Quy trình × 8 Tầng](../../../Documentary-System/README.md); dưới đây là nhiệm vụ cụ thể của `AMN-16` tại từng tầng:
 
@@ -62,6 +64,8 @@ Không tạo quy trình song song ngoài [Hệ thống 3 Quy trình × 8 Tầng]
 ---
 
 ## 4. Pipeline sản xuất: Cổng 0 đến Cổng 6 (chốt 2026-12-21)
+
+> **Chờ owner:** phần Git bên dưới trái `CLAUDE.md` (push thẳng `main`, không pull request) và phần TikTok trái [D-046](../../../Decisions/D-046_drop-tiktok-from-validation.md). Theo thứ tự ưu tiên, `CLAUDE.md` và quyết định D-046 đang thắng cho tới khi owner đổi.
 
 Chủ kênh duyệt khóa pipeline ngày 2026-12-21. Mục đích: mỗi cổng đạt mới đi tiếp,
 tránh sửa vòng vòng, tránh nhân lỗi của đoạn test ra toàn tập. Áp dụng mọi tập,

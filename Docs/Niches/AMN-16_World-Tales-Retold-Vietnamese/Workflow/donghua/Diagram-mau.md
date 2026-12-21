@@ -1,6 +1,6 @@
 # DIAGRAM LIÊN KẾT NHÂN VẬT — VẬT PHẨM — TRẠNG THÁI (DONGHUA NHẤT QUÁN)
 
-> Bản đồ trực quan đi kèm `Quy-trinh-donghua.md` (mục 9–12) và `Quy-trinh-donghua.md`.
+> Bản đồ trực quan đi kèm `Quy-trinh-donghua.md` (mục 3).
 > Mục đích: nhìn một hình là biết **ai liên quan ai, ai cầm vật gì, vật đang ở đâu, đồ/thương tích đang ở giai đoạn nào,
 > cảnh nào gây ra thay đổi, hồi tưởng lấy trạng thái lúc nào, prompt/QC/source của cảnh nằm ở đâu**.
 > Mỗi tập copy file này thành `Diagram-tap-XX.md`, thay ví dụ mẫu bằng nhân vật/vật phẩm thật của tập,

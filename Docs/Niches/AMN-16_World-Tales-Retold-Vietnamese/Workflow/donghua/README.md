@@ -6,6 +6,8 @@
 > AMN-16: cùng truyện, cùng kênh, cùng rule kể chuyện; khác ở lớp hình
 > (clip 3D bán hiện thực chuyển động thay cho tranh tĩnh zoom chậm).
 
+**Từ 2026-12-21:** nhánh này chỉ chạy khi chủ kênh ra lệnh riêng ([rules/01 §4](../../rules/01_EDITORIAL_RULES.md)).
+
 ## Tệp của nhánh
 
 - [Quy trình donghua](Quy-trinh-donghua.md): quy trình và rule duy nhất.

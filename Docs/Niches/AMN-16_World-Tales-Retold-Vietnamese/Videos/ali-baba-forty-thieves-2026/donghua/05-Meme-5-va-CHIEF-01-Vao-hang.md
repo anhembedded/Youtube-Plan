@@ -2,7 +2,7 @@
 
 Chủ kênh duyệt 5 câu meme chèn (lời người dẫn) và câu hô bổ sung của thủ lĩnh.
 Cả 6 đoạn đều dùng clip im lặng riêng (INS-01..05, CHIEF-01) để lồng **một lớp
-tiếng duy nhất**; thoại gốc sau điểm chèn đẩy lùi nguyên vẹn (file 06).
+tiếng duy nhất**; thoại gốc sau điểm chèn đẩy lùi nguyên vẹn (`Rule-chong-de-tieng-lip-sync.md`).
 
 ## 5 meme (người dẫn, nhân vật không nhép miệng)
 

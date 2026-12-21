@@ -16,7 +16,7 @@
 ## Việc cho Muse AI
 
 ### H-1 (Bị chặn: dựa trên kịch bản 80 cảnh đã được bản dài Rev 2.6 thay thế, 2026-12-21): dựng bản v16 của video Ali Baba
-Thư mục video: `Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/`. Cơ sở: kịch bản `Script-80-canh-doi-thoai.md` v9.1; lựa chọn kiểu video ở `Pilot-Brief.md` mục 1c (owner đã duyệt).
+Thư mục video: `Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/ali-baba-forty-thieves-2026/`. Cơ sở: kịch bản `archive/Script-80-canh-doi-thoai.md` v9.1; lựa chọn kiểu video ở `Pilot-Brief.md` mục 1c (owner đã duyệt).
 
 Làm:
 - **A. Tạo lại giọng chỉ cho các dòng đã đổi** (cảnh 3: một dòng Narrator mới; cảnh 7: một dòng Narrator mới; cảnh 8: hai dòng Narrator mới thay ba dòng thoại cũ). Xóa giọng Galland và Diyab khỏi bản dựng. Không đổi giọng các cảnh khác.
