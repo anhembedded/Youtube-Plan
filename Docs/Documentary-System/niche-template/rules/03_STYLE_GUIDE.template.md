@@ -9,6 +9,12 @@
 
 ## 1. Bản sắc Thị giác (Visual Identity)
 
+### Khi kênh dùng trang truyện động
+
+- **Art direction và mẫu đã duyệt:** [Tài liệu phong cách, ảnh neo nhân vật/bối cảnh, cách vẽ và chất liệu, nhịp sáng/màu, vùng chữ]
+- **Biến thể riêng từng tập:** [Ghi trong hồ sơ tập nếu có thay đổi. Có thể dùng `06_EPISODE_ART_DIRECTION.template.md` trong kho mẫu chung.]
+- **Kể bằng trang và panel:** [Hình thức áp dụng, nét riêng của kênh, và quyền lựa chọn bố cục theo từng cảnh. Dùng `06_COMIC_PAGE_DIRECTION.template.md` cho bàn giao Tầng 6.]
+
 ### Bảng màu Chủ đạo (Brand Color Palette)
 *Định hình theo đặc trưng của ngách (ví dụ: Lịch sử dùng gam trầm hoài niệm; Khoa học/Công nghệ dùng xanh thẫm/neon nhẹ; Điều tra dùng gam lạnh tương phản cao):*
 - **Màu nền chủ đạo (Background Main):** `[Mã màu Hex, ví dụ: #111215 hoặc #0A0E17]`

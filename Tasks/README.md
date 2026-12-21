@@ -129,3 +129,4 @@ AMN-16 · [Ali Baba Short VP-046_vi](../Docs/Niches/AMN-16_World-Tales-Retold-Vi
 | [TASK-035](backlog/TASK-035_amn17-mci-workflow-and-libraries.md) | Đưa MCI và hai kho chất liệu vào quy trình AMN-17 | P2 | ✅ Done (2026-12-19) |
 | [TASK-036](backlog/TASK-036_amn17-brand-identity.md) | Chốt hồ sơ nhận diện, spec mỹ thuật và bốn ảnh tham chiếu AMN-17 theo D-245 | P2 | ✅ Done (2026-12-21) |
 | [TASK-038](backlog/TASK-038_shared-2d-animation-directing.md) | Đưa quy trình đạo diễn truyện 2D animation thành hướng dẫn dùng chung | P2 | ✅ Done (2026-12-21) |
+| [TASK-039](backlog/TASK-039_comic-page-direction-handoff.md) | Chuẩn hóa trang truyện, prompt và chuyển động để bàn giao cho Vidkit | P2 | ✅ Done (2026-12-21) |
