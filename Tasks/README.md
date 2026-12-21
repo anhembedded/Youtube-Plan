@@ -133,3 +133,4 @@ AMN-16 · [Ali Baba Short VP-046_vi](../Docs/Niches/AMN-16_World-Tales-Retold-Vi
 | [TASK-039](backlog/TASK-039_comic-page-direction-handoff.md) | Chuẩn hóa trang truyện, prompt và chuyển động để bàn giao cho Vidkit | P2 | ✅ Done (2026-12-21) |
 | [TASK-040](backlog/TASK-040_comic-page-director-review.md) | Thêm lượt phản biện đạo diễn và hoàn thiện mẫu trang truyện từ bản tham chiếu v1.4 | P2 | ✅ Done (2026-12-21) |
 | [TASK-041](backlog/TASK-041_comic-master-and-crops.md) | Chuẩn hóa một master mỗi trang và crop từng ô cho motion comic | P2 | ✅ Done (2026-12-21) |
+| [TASK-042](backlog/TASK-042_comic-layout-and-overlap-check.md) | Thêm cách chọn bố cục theo ý kể và thử ô xiên, ô chồng trên một master | P2 | ✅ Done (2026-12-22) |

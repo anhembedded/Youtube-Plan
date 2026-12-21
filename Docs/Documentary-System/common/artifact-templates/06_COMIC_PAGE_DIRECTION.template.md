@@ -22,7 +22,8 @@ Lặp khối dưới cho mỗi trang. Mỗi trang có một master hoàn chỉnh
 
 - **Chuyển biến:** [Người xem hiểu hoặc cảm thấy gì ở đầu và cuối trang]
 - **Nhịp kịch bản:** [Bnn, cụm lời hoặc hành động neo, khoảng thời gian đo hoặc tạm tính]
-- **Bố cục và thứ tự đọc:** [Mẫu bố cục nếu có, panel chính, các ô phụ, khoảng hở giữa ô, thứ tự xuất hiện và vùng chừa chữ hậu kỳ]
+- **Chọn bố cục vì:** [Ý kể cụ thể cần làm rõ và vì sao ưu tiên toàn cảnh + ô chen, cặp ô xiên, hai mảng đối chiếu có ô nối, lưới đều hoặc toàn trang. Nếu đổi bố cục, người xem hiểu khác ở đâu?]
+- **Bố cục và thứ tự đọc:** [Điểm nhìn đầu tiên, panel chính/phụ, vai trò của mép xiên hoặc ô chồng, khoảng hở, thứ tự mắt đọc và cue tương ứng, vùng chừa chữ hậu kỳ]
 - **Các trạng thái lộ ô:** [Ô/lớp đang thấy lúc vào trang, ô được thêm hoặc mất theo từng cue, lúc cần thấy trang hoàn chỉnh hoặc phóng riêng một ô. Ghi hộp hay đa giác bố cục dự kiến nếu cần.]
 - **Nối trang:** [Trạng thái hình và âm từ trang trước, điểm cắt sang trang tiếp, cue nhạc/ambience tiếp tục, đổi hoặc lặng nếu có]
 
@@ -31,7 +32,8 @@ Lặp khối dưới cho mỗi trang. Mỗi trang có một master hoàn chỉnh
 - **Vai trò:** [Thiết lập, đối lập, phản ứng, tiết lộ, hệ quả hoặc giữ nhịp]
 - **Dàn cảnh:** [Hình tĩnh của ô, cỡ cảnh, điểm nhìn, ánh mắt, tư thế và chi tiết kể chuyện]
 - **Đọc và che:** [Vị trí, vùng cần giữ nguyên, chi tiết xuất hiện ngay hoặc để lộ sau]
-- **Crop từ master:** [Mã và phiên bản master, rect x/y/w/h hoặc đa giác đo trên ảnh đã nhận, tên tệp crop. Ghi Chưa đo khi mới có bố cục dự kiến. Kiểm nét, mép và ô bên cạnh.]
+- **Crop từ master:** [Mã và phiên bản master, rect hoặc các đỉnh đa giác đo trên ảnh đã nhận, tên tệp crop và alpha mask nếu cần. Ghi Chưa đo khi mới có bố cục dự kiến.]
+- **Chồng lớp và vùng khuất:** [Ô nằm trên/dưới theo z-order, phần bị che trong master, không gian trước khi lộ ô trên và trạng thái nào phải giữ mask. Nếu mép xiên/ô chồng mở ra vùng không có pixel nguồn, ghi cách đổi chuyển động hoặc dùng cut.]
 
 #### Master [PG01-MASTER]
 
@@ -46,7 +48,7 @@ Lặp khối dưới cho mỗi trang. Mỗi trang có một master hoàn chỉnh
 - **Cue và thời gian:** [Tnn/cụm neo hoặc hành động, offset, thời gian chuyển và thời gian giữ. Ghi rõ mốc đo hoặc tạm.]
 - **Trạng thái đầu → cuối:** [Cách ô lộ, đổi cỡ, đứng hoặc chuyển tiêu điểm. Với thoại, ghi cách hiện, giữ và tắt theo cue.]
 - **Ánh xạ khi dựng:** [Thao tác Vidkit đã đối chiếu, hoặc khoảng trống năng lực và cách thay thế giữ cùng dụng ý]
-- **Kiểm khung:** [Đầu, giữa, cuối chuyển động, thứ tự nhìn, vùng chữ và chi tiết cần đọc]
+- **Kiểm khung:** [Trước, giữa và sau cue, mép xiên, vùng chồng, điểm chạm giữa hai ô, chữ và chi tiết cần đọc. Đối chiếu trạng thái ghép cuối với master.]
 
 ## 3. Phản biện đạo diễn
 

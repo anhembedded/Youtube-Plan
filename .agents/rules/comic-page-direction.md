@@ -10,6 +10,19 @@ Apply this rule to sequences with an approved page-based motion-comic treatment.
 - Decide what the viewer knows before and after each panel. Use the script for intention, continuity and cues. Assign every panel a visual contribution such as visible evidence, subtext, contrast, reaction or payoff. Check that the page communicates its change when muted, allowing any necessary words to be supplied by the established caption or text layer.
 - Direct the eye with size, contrast, gaze, geography and the reveal order. Record opening and settled layouts, reading order, and what stays visible or becomes occluded. For staged reveals, note the first visible layout, the states gained at each cue, and whether the viewer needs to see the assembled page or a single panel at full size. Keep eye lines, hands, identity and important props continuous. Reserve the text/UI-safe area in the delivery aspect ratio.
 
+## Choose the layout for the story beat
+
+Choose the arrangement that makes the intended change easiest to read. Name the primary panel, the first thing the eye should see, and why each secondary panel has its size, angle or overlap. Use the same approved reading order in the master prompt and the edit.
+
+| Story job | Layout choice | What to protect |
+| :--- | :--- | :--- |
+| Set up a place, then discover or react | A dominant establishing panel with a smaller detail or reaction inset | Keep the subject readable at phone size and hold the inset until its cue. |
+| Reverse perspective or make a sharp contrast | An angled panel pair with a deliberate diagonal cut or gutter | Use the diagonal to lead the eye between viewpoints. Keep the focal subjects and essential crop area away from the slant. |
+| Compare two situations, then connect them | Two distinct panels with an overlapping inset that adds the connecting detail | Establish both sides first. Give the inset its own reading cue and protect the important content it will cover. |
+| Give equal weight to two actions or reserve a complete image for a payoff | An even grid or a full-page panel | Use equal cells for genuinely parallel ideas and the full page when the whole composition is the reveal. |
+
+Apply the shapes and hierarchy in the chosen aspect ratio. For a significant reveal, compare another layout when it would change what the viewer knows or when they know it.
+
 ## Director's review — blind spots
 
 Review the storyboard as a demanding master comics director. Read the page and its neighbors as a first-time viewer before rereading the script or design notes. Preserve the intent and evidence of the scene. For each material problem, identify the panel or cue, what a viewer may infer, and the cut, static staging, layout or timing change that would fix it.
@@ -29,6 +42,8 @@ Record the strongest competing treatment for the opening, main reveal or a dispu
 
 - Give every screen one complete page master in its delivery aspect ratio. Write one prompt for the master, specifying the full panel map, static acting, safe crop, art direction and continuity. Keep a clean master with the entire page assembled and leave timed dialogue and captions for the edit.
 - Cut every panel from that approved master. Record the master file/version, measured crop or polygon on the actual artwork, and the derived filename. Treat planned geometry as provisional. If a panel crop blurs, spills into its neighbor or exposes a reveal, revise the master or the framing and regenerate the affected crops from the revised master.
+- For a slanted or overlapping layout, cut the visible silhouette from the same master with a polygon or alpha mask. Record the stacking order, what each overlap covers, and which regions the master never shows. Keep the occluded region masked or show an intentional page background during the reveal. A foreground panel may enter or hold on its final footprint. When an exit exposes pixels absent from the master, change the motion or cut to the assembled page so the edit uses visible source pixels.
+- Verify the angled edge and overlap just before, during and after the cue. Check that the next panel leaks no pixels, the underlying gutter or intentional blank reads correctly, and the completed state registers against the master.
 - Animate the panel as a whole with reveal, cut, entry, expansion, crop or hold. Animate dialogue display using a bubble, caption or cue-synced highlight as the channel requires. Keep the artwork within each panel static. Use the assembled master when the full page needs to read. Set the cue, starting state, settled state, hold and outgoing transition.
 - Use [documented Vidkit operations](../../tools/vidkit/docs/modules/comic.md) to ground the handoff. For a capability gap, describe the intended effect and a feasible fallback that preserves the same story information. If none is available, report the gap and keep the page open.
 - At review, inspect the page at output size and the start, middle and settled frames of risky moves. Verify the reading order, continuity, legibility, relative cue timing and that the reveal happens at the intended moment.
