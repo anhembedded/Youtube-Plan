@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "VP-098",
+  "name": "lam-di-test-v11-rebuild",
+  "niche": "AMN-16",
+  "lang": "vi",
+  "composition": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30
+  },
+  "inputs": {
+    "timeline": "timeline.json",
+    "register": "../../long/vi/asset-register.md",
+    "images": "../../long/vi/images",
+    "sounds": "../../long/vi/voice"
+  },
+  "output": "build"
+}

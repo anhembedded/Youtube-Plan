@@ -13,6 +13,7 @@
 - [Cốt truyện và nhân vật](long/04_STORY_ARCHITECTURE.md)
 - [Kịch bản khung 64 cảnh](long/Khung-64-canh.md)
 - [Kịch bản lời thoại 64 cảnh](long/vi/05_SCRIPT.md), [kịch bản gốc v2](long/vi/Kich-ban-goc-v2.md)
+- [Sổ tài sản bản dựng lại test v11](long/vi/asset-register.md) (`VP-098`)
 - [Chốt hình dọc](owner-review/Chot-hinh-doc-sach.md), [mục lục SHA-256 của media](assets/SHA256SUMS.tsv)
 - Đề xuất: [rule inset](proposals/Rule-inset-panel-tien-do.md), [nghiên cứu diễn đạt](proposals/Nghien-cuu-dien-dat-AMN15.md)
 - [Neo nhân vật và vật dụng](assets/Neo-nhan-vat-vat-dung-1930.md)
