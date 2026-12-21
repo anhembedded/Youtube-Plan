@@ -34,3 +34,10 @@ Tiếng Việt → tiếng Nhật → tiếng Anh. Bản Nhật luôn kèm bản
 10. Mỗi bản có ít nhất 1 đoạn dẫn hoặc kết riêng theo khán giả ngôn ngữ đó.
 11. Theo dõi analytics từng kênh; bản giữ chân thấp thì sửa hook/nhịp riêng, không nhân bản công thức.
 12. Lưu hồ sơ localize từng tập: kịch bản 3 ngôn ngữ, bảng thoại song song, thumbnail riêng, làm bằng chứng bản địa hoá.
+13. Đổi dàn giọng theo ngôn ngữ; không dùng cùng một chất giọng cho cả 3 bản.
+14. Nhạc nền phối lại nhẹ theo bản (đổi nhạc cụ/nhịp), vẫn là nhạc gốc tự soạn.
+15. Độ dài mỗi bản lệch nhau tự nhiên theo thoại; không ép cùng số phút.
+16. Short/TikTok mỗi ngôn ngữ cắt đoạn hài/hook khác nhau; không dùng cùng một clip.
+17. Mỗi kênh có bài cộng đồng/thăm dò riêng để có đời sống riêng.
+18. Credits từng bản ghi nguồn truyện + điểm sáng tạo riêng của bản đó.
+19. Không đăng lại cùng tập lên kênh khác trong cùng tuần; giãn lịch giữa các ngôn ngữ.
