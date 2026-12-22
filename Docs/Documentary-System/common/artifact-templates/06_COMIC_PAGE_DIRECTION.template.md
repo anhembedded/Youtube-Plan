@@ -51,7 +51,7 @@ Lặp khối dưới cho mỗi trang. Mỗi chuyển cảnh mở bằng một sl
 
 - **Đích sản xuất:** [Tên tệp PNG của trang đầy đủ, tỷ lệ và kích thước cần để crop còn rõ ở cỡ dựng.]
 - **Tham chiếu:** [Ảnh neo, nhân vật, địa điểm hoặc mẫu chất liệu và vai trò từng mẫu.]
-- **Prompt dùng để tạo hình:** [Một prompt hoàn chỉnh cho toàn trang, gồm vị trí và nội dung từng ô, hướng đọc, lớp viền, ánh sáng và vùng chữ sẽ thêm ở hậu kỳ.]
+- **Prompt dùng để tạo hình *(tùy chọn khi công cụ đọc trực tiếp đặc tả đạo diễn)*:** [Một prompt hoàn chỉnh cho toàn trang (nếu công cụ cần), hoặc ghi theo `Panel`/`Bố cục` + `Tham chiếu` bên trên để tránh lặp văn.]
 - **Phiên bản và kiểm crop:** [Master đã chọn và số ô đủ, bảng crop đo lại, panel cần sửa hoặc phóng toàn màn.]
 
 #### Chuyển động [PG01-M01]

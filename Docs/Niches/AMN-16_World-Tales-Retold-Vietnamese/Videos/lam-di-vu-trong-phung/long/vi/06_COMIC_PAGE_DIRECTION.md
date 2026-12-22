@@ -3,215 +3,229 @@
 
 ## 1. Tập và đầu vào
 
-- **Tập, sequence và tỷ lệ xuất:** Làm Đĩ (`lam-di-vu-trong-phung`), spike `SC-01..07` (`PG01–PG07`, `258,91 s` = `4:18,91`), tỷ lệ `1920×1080` (`16:9`), vùng an toàn phụ đề `15%` đáy khung (`y ≥ 0,85`).
-- **Kịch bản hiện hành:** [05_SCRIPT.md](05_SCRIPT.md) (`Rev 3`, `T001–T033` đã chỉnh đạo diễn & đồng bộ).
-- **Hình thức đã chọn:** *Motion-comic* trang truyện `2D` trên nền giấy cũ Hà Nội `1930` ([03_DIRECTOR_BLUEPRINT.md](../03_DIRECTOR_BLUEPRINT.md), `BP-01..BP-04`).
-- **Mỹ thuật hiệu lực:** [03_STYLE_GUIDE.md](../../../../rules/03_STYLE_GUIDE.md) (`§5` comic-panel), [visual-references/README.md](../../../../Channel/visual-references/README.md), [Chot-test-v11.md](../../owner-review/Chot-test-v11.md), [Chot-hinh-doc-sach.md](../../owner-review/Chot-hinh-doc-sach.md).
-- **Nguồn cue:** **`33/33` file `.mp3` đo thật** ([spike_sc01_07_durations.json](voice/spike_sc01_07_durations.json), `Minh Khôi` `228,3` tiếng/phút) + bộ âm thanh Hà Nội `1930` ([06b_AUDIO_DESIGN.md](06b_AUDIO_DESIGN.md), `BGM-35..37`, `SFX-69..73`).
-- **Chuẩn master theo `.agents/rules/comic-page-direction.md`:** Mỗi trang `PG01–PG07` dùng **`1` ảnh master `16:9` sạch (`1920×1080+`, không chữ, không UI, không bong bóng thoại)** lưu tại `images/spike-16x9/` (kèm `1` inset cận tay `PG05_inset_tay-khau.png`), **không** tái sử dụng bộ ảnh dọc `9:16` cũ bị dính chữ/sai bối cảnh.
-- **Trạng thái ảnh:** Chờ Owner đưa `06_COMIC_PAGE_DIRECTION.md` + `assets/images/neo-my-thuat/` cho công cụ gen ảnh đọc và xuất `8` ảnh sạch vào `images/spike-16x9/`.
+- **Tập, sequence và tỷ lệ xuất:** Làm Đĩ (`lam-di-vu-trong-phung`), spike `SC-01..07` (`PG01–PG07`, **`258,91 s` = `4:18,91`** đo thật), tỷ lệ `1920×1080` (`16:9`), `30 fps`.
+- **Chuẩn hiệu lực (`2026-12-22`):** [comic-page-direction.md](../../../../../../../.agents/rules/comic-page-direction.md) (**Đạo diễn cảnh, không minh họa thoại** — `5` câu phân tích → `Supplement / Counterpoint / Withhold` → `establishing slide` → `grid` không đều theo nhiệm vụ → `7` điểm mù) · [image-generation.md](../../../../../../../.agents/rules/image-generation.md) (giải phẫu, tỷ lệ, tuổi trang phục, tiết chế cảm xúc, logic đạo cụ) · [GRID-PLAN.md](images/spike-16x9/GRID-PLAN.md).
+- **Kịch bản & giọng nguồn:** [05_SCRIPT.md](05_SCRIPT.md) (`Rev 3`, `T001–T033`) · [05b_VOICE_PRODUCTION.md](05b_VOICE_PRODUCTION.md) · [spike_sc01_07_durations.json](voice/spike_sc01_07_durations.json) (`33/33` file `.mp3` đo thật).
+- **Âm thanh đồng đạo diễn:** [06b_AUDIO_DESIGN.md](06b_AUDIO_DESIGN.md) (`BGM-35..37`, `SFX-69..73`, đồng bộ `subtext` và khoảng lặng).
+- **Bộ tư liệu thực tế (`14` ảnh `1920×1080` WebP + `1` sơ đồ `v11`):**
+  - Thư mục `images/spike-16x9/`: `PG01..PG07_establishing_16x9.webp` (`7` slide toàn cảnh) + `PG01..PG07_master_16x9.webp` (`7` trang grid, **`19` panel kể chuyện**).
+  - Sơ đồ phả hệ `PG04` (`overlay vidkit`): `../../assets/images/inset-gia-dinh-huong2-line-dung-quan-he-DA-CHOT.webp` (đã chốt `v11`, `dz=0.0`).
+  - **Không** còn dùng ảnh dọc cũ (`canh-doc-01..07.webp`, `the-cau-hoi-01`, `boi-canh-04`, `inset-07`, `inset-06`, v.v.).
+- **Phụ thuộc còn mở (`chờ Owner`):**
+  - **`D-07` (Phụ đề):** [03_DIRECTOR_BLUEPRINT.md](../03_DIRECTOR_BLUEPRINT.md) chọn **soft `.srt` (`D-186`)** cho bản dài YouTube `16:9`, trong khi `AMN-16` [Rule 07](../../../../rules/07_RULE_PHU_DE_PHIA_TREN_TRANH_CHE_UI.md) quy định **phụ đề phía trên** cho video burn-in. Bộ ảnh `PG01–03, 05, 07_master` đang chừa dải tối đáy (`~13–15%`).
+  - **Nghiệm thu ảnh theo khóa mới (`image-generation.md`):** Chấp nhận dùng `14` ảnh cho **spike nội bộ**, nhưng ghi nhận **`3` lỗi nhỏ** cần sửa trước bản phát hành chính thức (chi tiết tại `§3` cuối tài liệu).
 
-### Hành trình qua các trang (`PG01 → PG07`)
-- **Trang `PG01–PG02` (`0:00–0:54`):** *Vào:* tò mò lạnh lẽo phố đêm đèn đỏ → *Đổi:* sững sờ nhận ra Nàng Thơ → *Mang sang:* câu hỏi *“vì sao?”* và cuốn vở sờn gáy.
-- **Trang `PG03` (`0:54–1:42`):** *Vào:* bị kéo ngược về ánh sáng lớp học `1930` → *Đổi:* **đứng hình phá tường thứ 4 (`T011`)** rồi chứng kiến Quý mê một hình bóng không dám lại gần → *Mang sang:* vết chênh giữa Nàng Thơ trên lớp và căn nhà phía sau cổng.
-- **Trang `PG04–PG05` (`1:42–3:10`):** *Vào:* tiếng đồng hồ quả lắc nặng trịch → *Đổi:* thấy bộ mặt *Âu hóa nửa mùa* + mũi kim khâu của mẹ khựng hẳn → *Mang sang:* câu hỏi không ai dám trả lời.
-- **Trang `PG06–PG07` (`3:10–4:19`):** *Vào:* xì xào sân trường tinh nghịch → *Đổi:* rơi xuống đêm đèn dầu tĩnh lặng, thao thức và kiềm chế → *Mang sang:* sự tò mò bị cấm đoán dẫn vào `SC-08`.
-
----
-
-## 2. Trang truyện
-
-### Trang `PG01` · Mở khung — Gặp lại · `S01` (`0,00 → 25,47 s`)
-
-- **Chuyển biến:** Từ đi dạo phố đêm bình thường → sững người dưới ánh đèn đỏ khi mũ rơi và thấy Huyền.
-- **Nhịp kịch bản:** `T001–T004` (`0,00–25,47 s` đo thật).
-- **Chọn bố cục vì:** *Toàn cảnh trái + ô chen chi tiết trượt vào phải* — giấu chiếc mũ rơi cho tới đúng `T002` (`11,81 s`), tránh lộ cú sốc sớm.
-- **Bố cục & thứ tự đọc:** Mắt nhìn (1) ô chính `PG01-A` (`0,05..0,52`, dọc nét trên nền tối ấm), (2) ô chen `PG01-B` (`0,56..0,94`, phải trên) bật đúng `T002`, (3) dồn tiêu điểm tối viền về mặt Huyền ở `T003–T004`. Chừa sạch `y ≥ 0,85` cho phụ đề.
-- **Trạng thái lộ ô:** Vào trang chỉ hiện `PG01-A` + nền phố mờ (`Hà Nội · 1930` góc trái trên `0,5–5,0 s`); `11,81 s` trượt `PG01-B`; `16,30 s` tối viền nhẹ kéo mắt về `PG01-A`.
-- **Nối trang:** Mở từ nền đen `0,3 s`; kết thúc giữ ánh đèn đỏ `0,85 s` chuyển crossfade sang `PG02`.
-- **Cue âm thanh:** `AC-01` (`BGM-35`), `AC-02` (`SFX-69` guốc mộc & xe kéo), `AC-03` (`SFX-41` cửa gỗ hé mở ở `11,81 s`), `AC-04` (`SFX-48` tối viền ở `16,30 s`).
-
-#### Panel `PG01-A` (`T001–T004`)
-- **Vai trò:** Thiết lập bối cảnh & tiết lộ nhân vật Huyền.
-- **Dàn cảnh:** Cửa gỗ mở hé, đèn đỏ hắt bóng; Quý sững, Huyền đứng phía trong, người kể đứng lùi nửa bước phía sau trong bóng tối.
-- **Đọc và che:** Gương mặt Huyền nằm vùng `y = 0,18..0,55` (tránh thẻ `Hà Nội · 1930` góc trái và vùng sub đáy `y ≥ 0,85`).
-- **Nguồn ảnh & crop:** `images/spike-16x9/PG01_master_16x9.png` · vùng trái `x = 0,00..0,60` (từ master `16:9` nguyên trang).
-- **Chồng lớp:** `z=1` nền tối mờ, `z=2` `PG01-A`, không bị `PG01-B` che.
-
-#### Panel `PG01-B` (`T002`)
-- **Vai trò:** Hệ quả / điểm nhấn vật chứng (`cái mũ rơi`).
-- **Dàn cảnh:** Chiếc mũ phớt nằm nghiêng trên gạch hoa ướt phản chiếu ánh đèn đỏ.
-- **Nguồn ảnh & crop:** `images/spike-16x9/PG01_master_16x9.png` · ô dọc phải `x = 0,64..1,00`.
-- **Chồng lớp:** `z=3`, mở che/trượt từ phải đúng `T002` (`11,81 s`).
-
-#### Master `PG01-MASTER`
-- **Đích:** `images/spike-16x9/PG01_master_16x9.png` (`1920×1080+`, `16:9`, sơn dầu pha mực nâu cổ điển Hà Nội `1930`, chừa `15%` đáy sạch, không chữ/UI/bong bóng thoại).
-- **Ảnh mẫu (`assets/images/neo-my-thuat/`):** `neo-my-thuat-Huyen.webp`, `neo-my-thuat-Quy.webp`, `neo-my-thuat-NguoiKe-Toi.webp`.
-- **Bố cục `2` ô trên `1` tờ:** Ô trái (`60%`) cảnh cửa gỗ mở hé dưới đèn lồng đỏ, Huyền đứng trong đối diện Quý sững sờ + người kể lùi nửa bước trong bóng tối; ô phải (`36%`) cận góc thấp chiếc mũ phớt rơi trên gạch hoa ướt phản chiếu ánh đèn đỏ.
-
-#### Chuyển động `PG01-M01`
-- **Ánh xạ Vidkit:** `comic-panel` (`split_keys` / che ô phải trước `11,81 s`), `FX-01` (`micro-push` `1.00 → 1.05`), `effect: vignette`, `FX-20` (`dateline`).
+### Hành trình cảm xúc qua các trang (`PG01 → PG07`)
+- **Đêm gặp lại (`PG01–PG02`, `0:00–0:54`):** *Vào:* phố mưa lạnh & ánh đèn đỏ gợi bất an → *Đổi:* sững sờ nhận ra Nàng Thơ cũ và sự điềm tĩnh ráo đau của cô → *Mang sang:* câu hỏi *"ai đã đẩy cô đến đây?"* và cuốn vở sờn gáy.
+- **Lớp học & phá tường thứ 4 (`PG03`, `0:54–1:42`):** *Vào:* chuyển nhiệt màu đột ngột sang nắng vàng học trò → *Đổi:* đóng băng toàn khung `T011` kéo khán giả ra khỏi ảo giác → *Mang sang:* khoảng cách giữa Nàng Thơ trong tưởng tượng của Quý và con người thật.
+- **Gia đình giả tạo & im lặng (`PG04–PG05`, `1:42–3:09`):** *Vào:* phòng khách *Âu hóa nửa mùa* bóng bẩy nhưng chia rẽ → *Đổi:* mẹ không trả lời bằng lời mà bằng mũi kim khựng & kéo cắt chỉ → *Mang sang:* khoảng trống kiến thức mà người lớn cố tình bỏ mặc.
+- **Đồn đoán & thao thức (`PG06–PG07`, `3:09–4:19`):** *Vào:* rì rào sân trường nắng râm → *Đổi:* thu vào đêm đèn dầu tĩnh lặng, bóng đổ trên vách gỗ → *Mang sang:* sự tò mò cô độc mở vào `SC-08`.
 
 ---
 
-### Trang `PG02` · Thẻ câu hỏi & Cuốn vở · `S02` (`25,47 → 54,28 s`)
+## 2. Phân tích cảnh & Trang truyện (`PG01–PG07`)
 
-- **Chuyển biến:** Từ chất vấn cảm xúc (*“Ai đẩy em?”*) → nhận cuốn vở tự truyện làm nhân chứng duy nhất.
-- **Nhịp kịch bản:** `T005–T009` (`25,47–54,28 s` đo thật).
-- **Chọn bố cục vì:** *Đảo vị trí trọng tâm sang **phải*** (khác `PG01` để tránh lặp lưới!) — đẩy `PG02-A` sang nửa phải (`55%` chiều rộng), dành nửa trái (`41%`) cho cận cuốn vở sờn gáy (`PG02-B`) và khoảng tối trên đầu ô trái để `vidkit` đặt thẻ thông tin `Vũ Trọng Phụng · 1936 / 1939`.
-- **Trạng thái lộ ô:** `25,47 s` mở toàn trang `PG02` (nghiêng tiêu điểm sang `PG02-A` bên phải cho `T005–T007`); `36,98 s` (`T008`) dồn ánh sáng/focus sang `PG02-B` bên trái (cuốn vở); `46,0 s` (`T009`) bật thẻ `Vũ Trọng Phụng · 1936 / 1939` ở vùng tối trên ô trái.
-- **Cue âm thanh:** `AC-01` (`BGM-35` hạ `-4 dB`), `AC-02` (`SFX-69`), `AC-05` (`SFX-28` đặt/mở vở ở `39,80 s`).
+### Trang `PG01` · Cánh cửa đèn đỏ & mũ rơi · `S01` (`0,00 → 25,47 s`)
 
-#### Panel `PG02-A` (`T005–T007`)
-- **Vai trò:** Đối chất cảm xúc giữa Quý và Huyền trong phòng đèn đỏ.
-- **Dàn cảnh:** Huyền ngồi điềm tĩnh nhưng mỏi mệt bên bàn gỗ đặt cuốn vở; Quý đứng gần cửa sững sờ.
-- **Nguồn ảnh & crop:** `images/spike-16x9/PG02_master_16x9.png` · ô phải `x = 0,45..1,00`.
+#### Phân tích cảnh (trước bố cục)
+- **Câu hỏi kịch tính:** Ký ức đẹp về một người có chịu nổi thực tại không?
+- **Muốn và giấu:** Quý muốn tin đây chỉ là nhầm lẫn; Huyền muốn giữ phẩm giá và che sự xấu hổ khi bị người cũ bắt gặp.
+- **Dịch chuyển nhận thức:** Từ *"một cuộc dạo phố đêm bình thường"* → *"người sau cánh cửa là Nàng Thơ năm nào"*.
+- **Điểm chuyển cảm xúc:** Khoảnh khắc `T002` (`11,81 s`) cửa hé mở → `T003` (`16,57 s`) tiếng gọi sững `"Huyền?"`.
+- **Cấm lặp thoại:** Không minh họa *"gió lạnh lùa qua ngõ"* hay *"đôi bạn đi cạnh nhau"* bằng cảnh đi bộ dàn hàng; chỉ giữ không gian hắt sáng đỏ + vật chứng phản ứng (`mũ rơi`).
+- **Chiến lược hình/tiếng:** **Withhold** (giấu mũ rơi tới đúng `T002` và giấu cận mặt Huyền tới `T003`) + **Supplement** (cách đứng lùi trong bóng của người kể tách góc quan sát khỏi cú sốc của Quý). *Mute test:* phố mưa tối → gương mặt mệt mỏi bên cửa đỏ → chiếc mũ nằm lẻ trên gạch ướt → tự hiểu có cuộc chạm mặt bất ngờ gây sững sờ.
 
-#### Panel `PG02-B` (`T008–T009`)
-- **Vai trò:** Vật chứng trung tâm (cuốn vở học trò sờn gáy) + khoảng trống đặt thẻ tác giả `vidkit`.
-- **Dàn cảnh:** Cuốn vở bọc vải cũ trên mặt bàn gỗ bên chén trà mờ và bóng nến ấm, phía trên chừa nền tối sạch (không hộp tím, không chữ in sẵn).
-- **Nguồn ảnh & crop:** `images/spike-16x9/PG02_master_16x9.png` · ô trái `x = 0,00..0,41`.
+#### Slide toàn cảnh `PG01-EST` (`0,00 → 3,60 s`, `T001` mở)
+- **Ảnh:** `images/spike-16x9/PG01_establishing_16x9.webp` (`1920×1080`, `T8-ILLUSTRATIVE-RECONSTRUCTION`) — phố cổ đêm mưa, đèn lồng đỏ, xe kéo xa xa, **không cận người**.
+- **Chuyển động & âm:** `FX-01` push chậm `100% → 104%`; `AC-01` (`BGM-35`) + `AC-02` (`SFX-69` guốc mộc & xe kéo xa).
 
-#### Master `PG02-MASTER`
-- **Đích:** `images/spike-16x9/PG02_master_16x9.png` (`1920×1080+`, `16:9`, không chữ đọc được, không hộp tím, chừa `15%` đáy sạch).
-- **Ảnh mẫu (`assets/images/neo-my-thuat/`):** `neo-my-thuat-Huyen.webp`, `neo-my-thuat-Quy.webp`.
-- **Bố cục `2` ô đảo hướng `PG01`:** Ô phải (`55%`) Huyền ngồi điềm tĩnh mỏi mệt đặt cuốn vở học trò sờn gáy lên bàn gỗ, Quý đứng gần cửa sững sờ; ô trái (`41%`) cận tĩnh vật cuốn vở bọc vải cũ bên chén trà mờ, phần trên chừa nền tối sạch để ghép thẻ tác giả hậu kỳ.
+#### Trang Master `PG01-MASTER` (`3,60 → 25,47 s`, `T001–T004`)
+- **Ảnh:** `images/spike-16x9/PG01_master_16x9.webp` (`1920×1080`, `2` ô bất đối xứng trên dải tối đáy `~15%`, sạch chữ/UI).
+- **Nhiệm vụ từng grid:**
+  - **`PG01-A` (trái, `x = 0,00..0,49`, `y = 0,00..0,85`):** **Turn / Dominant** — cận mặt Huyền mệt mỏi bên trong cửa, phía sau là Quý sững sờ trong bóng tối (`eyeline` Huyền chếch phải dẫn sang mũ rơi).
+  - **`PG01-B` (phải, `x = 0,51..1,00`, `y = 0,00..0,85`):** **Evidence / Withhold** — chiếc mũ phớt rơi nghiêng trên gạch hoa ướt phản chiếu đèn đỏ (*logic đạo cụ: mũ đã rơi, Quý không đội mũ*).
+- **Trạng thái lộ ô:** `3,60–11,81 s` (`T001`) lộ phần cửa và hậu cảnh tối của `PG01-A` (che/mờ `PG01-B`); `11,81 s` (`T002`) mở `PG01-B` (cùng `SFX-41` cửa gỗ hé); `16,30–25,47 s` (`T003–T004`) tối viền nhẹ `effect: vignette` dồn về mặt Huyền (`SFX-48`).
+- **Ghi nhận nghiệm thu (`image-generation.md`):** Mắt Huyền hơi rớm lệ đỏ nhẹ dưới mưa đêm (`giữ cho spike; cân nhắc bản mắt khô hẳn khi phát hành chính thức`).
+- **Nối trang:** Crossfade `0,45 s` từ sắc đỏ lạnh sang ánh đèn dầu ấm hơn bên trong phòng (`PG02-EST`).
+- **Cue âm thanh:** `AC-01`, `AC-02`, `AC-03`, `AC-04`.
 
-#### Chuyển động `PG02-M01`
-- **Ánh xạ Vidkit:** `comic-panel` (`split_keys`), `FX-01` (`micro-push`), `FX-07` (`info-card` góc trên trái cho `Vũ Trọng Phụng · 1936 / 1939`).
+---
+
+### Trang `PG02` · Cuốn vở & đối chất · `S02` (`25,47 → 54,28 s`)
+
+#### Phân tích cảnh (trước bố cục)
+- **Câu hỏi kịch tính:** Cái gì đủ quyền lên tiếng thay cho một đời người — lời chất vấn của Quý hay cuốn vở của Huyền?
+- **Muốn và giấu:** Quý muốn một thủ phạm cụ thể (*"Ai đẩy em?"*); Huyền từ chối đóng vai nạn nhân khóc lóc và đẩy câu trả lời sang cuốn vở.
+- **Dịch chuyển nhận thức:** Từ *"đau lòng, trách móc"* → *"chấp nhận lắng nghe từ vật chứng gốc"*.
+- **Điểm chuyển cảm xúc:** `T006` (`28,72 s`, Huyền đáp bình thản) → `T008` (`36,98 s`, cuốn vở đặt lên bàn).
+- **Cấm lặp thoại:** Không vẽ khung thẻ câu hỏi chữ tím (*"Ai đẩy xuống dốc?"*) lặp lại lời `T005`; không chèn chữ in sẵn trên bìa vở.
+- **Chiến lược hình/tiếng:** **Counterpoint** (ánh sáng đèn dầu yên tĩnh đặt cạnh cơn sững sờ của Quý) + **Supplement** (cận cuốn vở cùng cây bút cho thấy đây là lời tự kể có chủ đích, không phải lời biện hộ vội). *Mute test:* căn phòng tĩnh với cuốn vở trên bàn → Huyền ngước nhìn điềm tĩnh → Quý lặng đau → cận vở và bút.
+
+#### Slide toàn cảnh `PG02-EST` (`25,47 → 28,27 s`, `T005`)
+- **Ảnh:** `images/spike-16x9/PG02_establishing_16x9.webp` (`1920×1080`, `T8`) — bàn gỗ tối, 2 chén trà, đèn dầu, cuốn vở đóng kín, cửa thông ra ngõ đèn đỏ.
+- **Chuyển động & âm:** `FX-01` push chậm `100% → 103%`; `AC-01` (`BGM-35` hạ `-4 dB`), `AC-02` (`SFX-69` xa dần).
+
+#### Trang Master `PG02-MASTER` (`28,27 → 54,28 s`, `T006–T009`)
+- **Ảnh:** `images/spike-16x9/PG02_master_16x9.webp` (`1920×1080`, `3` ô cắt chéo nhẹ, dải tối đáy `~11%`).
+- **Nhiệm vụ từng grid:**
+  - **`PG02-A` (trái lớn, `x = 0,00..0,61`, `y = 0,00..0,89`):** **Dominant / Turn** — Huyền ngồi thẳng, tay đặt nhẹ trên cuốn vở, ánh mắt hướng sang phải trên (`eyeline` dẫn thẳng vào Quý ở `PG02-B`).
+  - **`PG02-B` (phải trên, `x = 0,53..1,00`, `y = 0,00..0,53`):** **React** — Quý sững sờ, ánh mắt hạ xuống như không cãi lại được.
+  - **`PG02-C` (phải dưới, `x = 0,59..1,00`, `y = 0,54..0,89`):** **Evidence** — cận cuốn vở cũ, bút mực và chén trà (*tiết lộ đúng `T008`*).
+- **Trạng thái lộ ô:** `28,27 s` (`T006`) mở `PG02-A` + `PG02-B`; `36,98 s` (`T008`) hé `PG02-C` (`SFX-28` đặt/mở vở); `46,00–53,43 s` (`T009`) hiện thẻ chữ nhỏ góc trên `Vũ Trọng Phụng · 1936 / 1939` (`FX-07`, không dùng hộp tím).
+- **Ghi nhận nghiệm thu:** Mắt Huyền còn hơi ướt (`đồng nhất PG01`), giữ cho spike.
+- **Nối trang:** Crossfade `0,5 s` từ đèn dầu vàng ấm sang nắng sáng sân trường xanh vàng (`PG03-EST`); tắt gọn `BGM-35` & `SFX-69` **trước** `T010`.
+- **Cue âm thanh:** `AC-01`, `AC-02`, `AC-05`.
 
 ---
 
 ### Trang `PG03` · Nàng Thơ & Phá bức tường thứ 4 · `S03` (`54,28 → 101,98 s`)
 
-- **Chuyển biến:** Từ lời dặn `L-cut` → **dừng hình phá tường thứ 4 (`T011`)** → mở lại lớp học trong trẻo, gài hạt giống Quý si mê cái bóng.
-- **Nhịp kịch bản:** `T010–T016` (`54,28–101,98 s` đo thật).
-- **Chọn bố cục vì:** **Toàn khung ngang `full-bleed` (`PG03_master_16x9.png`)** — phá vỡ nhịp `2` ô của `PG01–PG02`, cho phép cú **`T011` đóng băng cả thế giới `1930`** đập thẳng vào mắt khán giả! Sau `T012` giữ toàn khung hoặc crop trung-cận nhẹ vào Huyền/Quý trên chính master `16:9` này (và tùy chọn chen `inset-11-vo-tho-quy-duoi-goi.webp` ở `T015–T016`).
-- **Trạng thái lộ ô:**
-  - `54,28–59,84 s` (`T010` **L-cut**): toàn khung `PG03_master_16x9.png` ấm sáng.
-  - **`59,84–70,29 s` (`T011`):** **đứng hình (`static`)**, `adjust` (`saturation: -0.38`, `brightness: -0.12`), tối viền, **thẻ `1` dòng duy nhất `FX-09`: `Một nửa sự thật ≠ Sự thật`**.
-  - `70,29–85,16 s` (`T012–T014`): trả màu tươi `100%` đúng tiếng lật trang `SFX-28`; đẩy nhẹ vào Huyền ngồi chép bài bên cửa sổ.
-  - `85,16–101,98 s` (`T015–T016`): lia nhẹ sang Quý bàn sau giấu vở thơ (hoặc chen `inset-11-vo-tho-quy-duoi-goi.webp`); **cut cứng ở `101,98 s` sang `PG04`**.
-- **Cue âm thanh:** `AC-06` (`HARD MUTE` + `SFX-25`), `AC-07` (`SFX-04`), `AC-08` (`SFX-28` + `SFX-70` chuông trường + `BGM-36`).
+#### Phân tích cảnh (trước bố cục)
+- **Câu hỏi kịch tính:** Ta đang yêu một con người thật, hay chỉ đang giữ lại phiên bản dễ nhìn nhất của họ?
+- **Muốn và giấu:** Quý muốn đóng khung Huyền mãi ở áo dài trắng; người dẫn muốn bóc trần sự chọn lọc ký ức đó ngay đầu truyện (`T011`).
+- **Dịch chuyển nhận thức:** Từ *"hoài niệm trong trẻo"* → *"giật mình nhận ra ký ức cũng có thể nói dối nửa chừng"* (`T011`) → quay lại ngắm lớp học với cái nhìn tỉnh táo hơn.
+- **Điểm chuyển cảm xúc:** `T010 → T011` (`59,84 s`, `HARD MUTE` + đóng băng) và `T012` (`70,29 s`, trả màu + chuông trường).
+- **Cấm lặp thoại:** Không minh họa chữ *"một nửa sự thật"* bằng hình tượng cân/gương sáo rỗng; dùng chính **căn phòng học trống vắng nắng bị đóng băng, mất màu** để biến khoảng lặng thành cú tát nhẹ.
+- **Chiến lược hình/tiếng:** **Counterpoint (`L-cut` `T010`):** giọng Huyền từ phòng đèn đỏ vang đè lên lớp học trống đầy nắng → **Withhold & Freeze (`T011`):** cắt sạch nhạc, hạ màu `-38%` để lời dẫn đứng trơ sát tai người nghe → rồi mới tách grid sau `T012`. *Mute test:* lớp học yên ắng tràn nắng → bỗng xám lạnh đứng hình → sống lại ấm áp với nữ sinh chép bài và chàng trai nhìn theo từ bàn sau.
 
-#### Panel `PG03-A` (`T010–T016`)
-- **Vai trò:** Toàn cảnh lớp học Hà Nội `1930` (`full-bleed`) — vừa làm nền đóng băng `T011`, vừa đủ chi tiết tiền cảnh Huyền (trái-giữa) và hậu cảnh Quý (phải-sau) để `FX-01` chuyển trọng tâm.
-- **Nguồn ảnh & crop:** `images/spike-16x9/PG03_master_16x9.png` (`x = 0,00..1,00`, giữ sạch `15%` đáy).
+#### Slide toàn cảnh `PG03-EST` (`54,28 → 70,29 s`, `T010–T011` — kiêm nền đóng băng!)
+- **Ảnh:** `images/spike-16x9/PG03_establishing_16x9.webp` (`1920×1080`, `T8`) — lớp học Hà Nội `1930` trống không người, bảng đen sạch chữ, nắng xiên qua cửa chớp nhìn ra tán cây sân trường.
+- **Trạng thái đặc biệt:**
+  - `54,28–59,84 s` (`T010` **L-cut**): ấm sáng `100%`, `FX-01` push rất chậm trong lúc giọng `HUYỀN` nói câu dặn từ phòng đèn đỏ.
+  - **`59,84–70,29 s` (`T011` — PHÁ TƯỜNG THỨ 4):** **đóng băng (`static`)**, `adjust` (`saturation: -0.38`, `brightness: -0.12`), tối viền `vignette`, thẻ `1` dòng duy nhất `FX-09`: **`Một nửa sự thật ≠ Sự thật`** (`AC-06` `HARD MUTE` + `SFX-25`, `AC-07` `SFX-04`).
 
-#### Master `PG03-MASTER`
-- **Đích:** `images/spike-16x9/PG03_master_16x9.png` (`1920×1080+`, `16:9` `full-bleed`, không chia ô, không chữ đọc được, chừa `15%` đáy sạch).
-- **Ảnh mẫu (`assets/images/neo-my-thuat/`):** `neo-my-thuat-Huyen.webp` *(trẻ trung, áo dài trắng kín đáo)*, `neo-my-thuat-Quy.webp`.
-- **Bố cục `full-bleed`:** Lớp học Hà Nội `1930` nắng sáng qua cửa chớp gỗ; tiền cảnh trái-giữa Huyền áo dài trắng cúi chép bài; hậu cảnh phải-sau hai hàng bàn là Quý lặng lẽ nhìn theo, giấu cuốn vở thơ dưới hộc bàn.
-
-#### Chuyển động `PG03-M01`
-- **Ánh xạ Vidkit:** `comic-motion: static` (`T011`), `adjust`, `effect: vignette`, `FX-09`, `FX-01`, `FX-11`.
-
----
-
-### Trang `PG04` · Nhà ông phán · `S04` (`101,98 → 143,54 s`)
-
-- **Chuyển biến:** Từ trường học sáng ấm → phòng khách giàu có lạnh lẽo hai mặt (*vợ cả / vợ bé*, *Âu hóa nửa mùa*).
-- **Nhịp kịch bản:** `T017–T020` (`101,98–143,54 s` đo thật).
-- **Chọn bố cục vì:** **Cảnh phòng khách `16:9` rộng (`PG04_master_16x9.png`) + ô sơ đồ phả hệ `v11` trượt góc phải trên ở `T019`** — giải quyết dứt điểm lỗi cũ Huyền trông nhỏ tuổi ở `canh-doc-04` và đồng bộ ông phán mặc **bộ vét Tây** đúng thoại `T017`.
-- **Trạng thái lộ ô:** `101,98 s` mở `PG04_master_16x9.png`; `109,50 s` (`T018`) hiện `FX-07` góc phải trên (`Ông phán (1930s)`); `117,04 s` (`T019`) trượt ô sơ đồ **`inset-gia-dinh-huong2-line-dung-quan-he-DA-CHOT.webp`** (`dz=0.0`); `131,00 s` (`T020`) đổi thẻ góc sang `Âu hóa nửa mùa`.
-- **Cue âm thanh:** `AC-09` (`SFX-32` đồng hồ quả lắc), `AC-10` (`BGM-37` *accordion* + đàn gảy), `AC-11` (`SFX-04`).
-
-#### Panel `PG04-A` (`T017–T020`)
-- **Vai trò:** Thiết lập gia đình *Âu hóa nửa mùa*: ông phán (vét Tây) ngồi cạnh vợ bé, tách biệt vợ cả (trái) và Huyền (~17–18 tuổi) đứng lặng quan sát ở mép cửa.
-- **Nguồn ảnh & crop:** `images/spike-16x9/PG04_master_16x9.png` (`x = 0,00..1,00`, chừa khoảng tường trên-phải cho thẻ/sơ đồ).
-
-#### Panel `PG04-B` (`T019`)
-- **Vai trò:** Sơ đồ phả hệ đối chiếu vợ cả / vợ bé (`v11` đã chốt).
-- **Nguồn ảnh:** `../../assets/images/inset-gia-dinh-huong2-line-dung-quan-he-DA-CHOT.webp` (`dz=0.0`, không zoom).
-
-#### Master `PG04-MASTER`
-- **Đích:** `images/spike-16x9/PG04_master_16x9.png` (`1920×1080+`, `16:9`, không chữ, chừa tường phải-trên cho thẻ/sơ đồ và `15%` đáy sạch).
-- **Ảnh mẫu (`assets/images/neo-my-thuat/`):** `neo-my-thuat-Cha-Huyen-ong-phan.webp`, `neo-my-thuat-Me-Huyen.webp`, `neo-my-thuat-Vo-be-cua-cha.webp`, `neo-my-thuat-Huyen.webp`.
-- **Bố cục:** Phòng khách nhà giàu *Âu hóa nửa mùa* (đèn chùm Pháp, đồng hồ quả lắc, tủ chè sập gụ): giữa là ông phán mặc **bộ vét Tây** chỉnh chu ngồi cạnh vợ bé áo dài hoa; tách biệt bên trái là mẹ Huyền (vợ cả, áo dài tối, cầm chén trà); mép cửa là Huyền tuổi học trò (`~17–18`) áo dài trắng lặng lẽ quan sát.
-
-#### Chuyển động `PG04-M01`
-- **Ánh xạ Vidkit:** `comic-panel`, `FX-07`, `FX-01` (nền nhẹ), **không zoom trên sơ đồ `dz=0.0`**.
+#### Trang Master `PG03-MASTER` (`70,29 → 101,98 s`, `T012–T016`)
+- **Ảnh:** `images/spike-16x9/PG03_master_16x9.webp` (`1920×1080`, `3` ô, dải tối đáy `~14%`).
+- **Nhiệm vụ từng grid:**
+  - **`PG03-A` (trái, `x = 0,00..0,49`, `y = 0,00..0,86`):** **Establish / Context** — lớp học đông đủ nắng sáng, phân rõ hàng nữ sinh áo dài trắng và nam sinh sơ mi trắng.
+  - **`PG03-B` (phải trên, `x = 0,50..1,00`, `y = 0,00..0,42`):** **Dominant** — Huyền cúi chép bài điềm nhiên (*không biết mình đang bị nhìn*).
+  - **`PG03-C` (phải dưới, `x = 0,50..1,00`, `y = 0,44..0,86`):** **React / Evidence** — Quý cầm xấp vở thơ nhìn lên xa xăm (*chất chứa ngưỡng mộ không dám bước lại*).
+- **Trạng thái lộ ô:** `70,29 s` (`T012`) trả màu tươi cắt sang `PG03-A` (`SFX-28` + `SFX-70` + `BGM-36`); `75,06 s` (`T013`) hé `PG03-B`; `81,27 s` (`T014`) hé `PG03-C`.
+- **Ghi nhận nghiệm thu (`image-generation.md`):** **`PG03-C` lỗi trang phục đã biết:** Quý đang mặc **áo vét tối + cà vạt người lớn** thay vì sơ mi trắng học sinh giống `PG03-A`. Chấp nhận cho spike, **bắt buộc sửa trước bản phát hành chính thức**.
+- **Nối trang:** **Cut cứng ở `101,98 s`** (ngắt `BGM-36` đột ngột) sang tiếng đồng hồ quả lắc nhà ông phán (`PG04-EST`).
+- **Cue âm thanh:** `AC-06`, `AC-07`, `AC-08`.
 
 ---
 
-### Trang `PG05` · Câu hỏi bị gạt (`3` nhịp bàn tay) · `S05` (`143,54 → 189,57 s`)
+### Trang `PG04` · Nhà ông phán (*Âu hóa nửa mùa*) · `S04` (`101,98 → 143,54 s`)
 
-- **Chuyển biến:** Từ nắng êm hỏi mẹ → **mũi kim khựng (`T023`)** → cửa buồng khép lạnh.
-- **Nhịp kịch bản:** `T021–T027` (`143,54–189,57 s` đo thật).
-- **Chọn bố cục vì:** **Đặt mẹ và Huyền ở nửa phải (`x = 0,50..0,94` trên `PG05_master_16x9.png`), chừa khoảng tối yên tĩnh bên trái để bật ô cận tay `PG05-B` (`PG05_inset_tay-khau.png`) đúng `T023`** — người xem bị “giật mình” thị giác đúng lúc mũi kim khâu khựng lại và trước cú kéo cắt chỉ `T027`.
-- **Cue âm thanh:** `AC-10` (`BGM-37` hạ `-6 dB` ở `T023`), `AC-12` (`SFX-25` → **`SFX-71` kéo cắt chỉ “tách” đúng `180,2 s`**).
+#### Phân tích cảnh (trước bố cục)
+- **Câu hỏi kịch tính:** Căn nhà đầy lễ giáo này có thực sự sống theo điều nó dạy con gái không?
+- **Muốn và giấu:** Ông phán muốn khoe quyền thế tân thời; vợ cả muốn giữ thể diện; Huyền lặng lẽ nhìn thấy sự chia đôi trong cùng một mái nhà.
+- **Dịch chuyển nhận thức:** Từ *"gia đình giàu sang bề thế"* → *"mái nhà hai mặt giữa lễ giáo cũ và thói đa thê"*.
+- **Điểm chuyển cảm xúc:** `T017` (`101,98 s`, cut cứng sang đồng hồ quả lắc) → `T019` (`117,04 s`, bộc lộ quan hệ vợ cả / vợ bé qua sơ đồ phả hệ).
+- **Cấm lặp thoại:** Không đặt nhãn chữ kiểu *"ông phán giàu"* đè giữa mặt nhân vật; để **chiếc vét Tây + khăn xếp** tự tạo sự hài hước châm biếm *"Âu hóa nửa mùa"* mà lời chưa cần phân tích dài!
+- **Chiến lược hình/tiếng:** **Counterpoint** (nội thất sang trọng, hoa tươi và ánh sáng đẹp **phản biện** lại khoảng cách lạnh lẽo giữa hai người vợ). *Mute test:* đồng hồ lớn & đèn chùm Tây cạnh bàn thờ cổ → ông chồng vét Tây-khăn xếp nghiêng sang vợ bé → vợ cả ngồi tách ô riêng → Huyền đứng ở ngưỡng cửa nhìn vào.
 
-#### Panel `PG05-A` (`T021–T027`)
-- **Vai trò:** Toàn/trung cảnh mẹ ngồi khâu áo trên hiên nhà nắng chiều, cúi đầu né ánh mắt Huyền; kéo sắt nhỏ đặt trên khay trà.
-- **Nguồn ảnh & crop:** `images/spike-16x9/PG05_master_16x9.png` (`x = 0,00..1,00`).
+#### Slide toàn cảnh `PG04-EST` (`101,98 → 105,50 s`, `T017` mở)
+- **Ảnh:** `images/spike-16x9/PG04_establishing_16x9.webp` (`1920×1080`, `T8`) — phòng khách Đông Dương: đồng hồ quả lắc, đèn chùm Pháp, bàn thờ sơn son thếp vàng, **không người**.
+- **Chuyển động & âm:** `FX-01` lia/push chậm; `AC-09` (`SFX-32` đồng hồ quả lắc) + `AC-10` (`BGM-37` *accordion* Pháp xen đàn gảy Việt).
 
-#### Panel `PG05-B` (`T023` & `T027`)
-- **Vai trò:** Cận bàn tay mẹ khựng lại giữa mũi kim chỉ cạnh chiếc kéo sắt cổ — bật lên ở khoảng tối bên trái (`x = 0,05..0,44`).
-- **Nguồn ảnh:** `images/spike-16x9/PG05_inset_tay-khau.png`.
-
-#### Master `PG05-MASTER` & `PG05-INSET`
-- **Đích Master:** `images/spike-16x9/PG05_master_16x9.png` (`1920×1080+`, `16:9`, chừa `15%` đáy sạch).
-- **Đích Inset:** `images/spike-16x9/PG05_inset_tay-khau.png` (`16:9` hoặc `4:5` crop sạch, không mặt).
-- **Ảnh mẫu (`assets/images/neo-my-thuat/`):** `neo-my-thuat-Me-Huyen.webp`, `neo-my-thuat-Huyen.webp`.
-- **Bố cục Master:** Hiên nhà gỗ nắng xiên qua rèm trúc; bên phải (`x = 0,50..0,94`) mẹ Huyền ngồi ghế thấp **khâu áo bằng kim chỉ**, cúi đầu né ánh mắt con, kéo sắt nhỏ trên khay trà; Huyền ngồi cạnh nhìn lên tò mò; bên trái chừa khoảng tối yên tĩnh để bật ô inset.
-- **Bố cục Inset:** Cận bàn tay mẹ áo dài sẫm màu khựng lại giữa mũi kim và sợi chỉ căng trên nền vải kem, bên cạnh là cây kéo cắt chỉ sắt cổ trên mặt gỗ sơn mài tối.
-
-#### Chuyển động `PG05-M01`
-- **Ánh xạ Vidkit:** `comic-panel` (`inset`, `slide_in`), `adjust` (hạ sáng cạnh khung `T027`), `FX-11` crossfade `0,6 s`.
-
----
-
-### Trang `PG06` · Bạn bè bàn tán · `S06` (`189,57 → 221,64 s`)
-
-- **Chuyển biến:** Từ ngột ngạt trong nhà → rì rào tinh nghịch sân trường dưới tán bàng → chùng nhẹ cuối `T030`.
-- **Nhịp kịch bản:** `T028–T030` (`189,57–221,64 s` đo thật).
-- **Chọn bố cục vì:** **Trang đơn thoáng `16:9` (`PG06_master_16x9.png`)** — thở nhịp sau sự căng cứng của `PG05`, sửa dứt điểm lỗi nền tiệm may cũ bằng đúng sân trường gạch đỏ dưới tán bàng.
-- **Trạng thái lộ ô:** `189,57–213,03 s` ấm sáng (`comic-motion: breath` / `FX-01` nhẹ); `213,03–221,64 s` hạ sáng `-15%` (`adjust`) nối thẳng sang đêm `PG07`.
-- **Cue âm thanh:** `AC-10` (`BGM-37` fade-out `217–221 s`), `AC-13` (`SFX-73` rì rào sân trường xa).
-
-#### Panel `PG06-A` (`T028–T030`)
-- **Vai trò:** Nhóm `3–4` nữ sinh áo dài trắng túm tụm thì thầm dưới tán bàng; Huyền đứng chếch nửa bước lắng nghe đầy tò mò pha bất an.
-- **Nguồn ảnh & crop:** `images/spike-16x9/PG06_master_16x9.png` (`x = 0,00..1,00`).
-
-#### Master `PG06-MASTER`
-- **Đích:** `images/spike-16x9/PG06_master_16x9.png` (`1920×1080+`, `16:9`, không tiệm may/máy khâu, không chữ, chừa `15%` đáy sạch).
-- **Ảnh mẫu (`assets/images/neo-my-thuat/`):** `neo-my-thuat-Huyen.webp`.
-- **Bố cục:** Sân trường gạch đỏ giờ ra chơi dưới tán bàng rộng, hành lang vòm vàng đất; nhóm `3–4` nữ sinh áo dài trắng chụm đầu thì thầm; Huyền đứng chếch nửa bước lắng nghe, mép phải dịu dần sang bóng tối để chuyển sang `PG07`.
+#### Trang Master `PG04-MASTER` (`105,50 → 143,54 s`, `T017–T020`)
+- **Ảnh:** `images/spike-16x9/PG04_master_16x9.webp` (`1920×1080`, `3` ô tràn khung) + overlay sơ đồ `v11`.
+- **Nhiệm vụ từng grid:**
+  - **`PG04-A` (trái, `x = 0,00..0,54`):** **Establish / Satire** — ông phán (vét Tây chỉn chu + khăn xếp cổ truyền) ngồi sát vợ bé cầm quạt.
+  - **`PG04-B` (phải trên, `x = 0,55..1,00`, `y = 0,00..0,49`):** **Contrast / React** — mẹ Huyền (vợ cả) ngồi một mình nâng chén trà, mặt điềm tĩnh nén nhịn.
+  - **`PG04-C` (phải dưới, `x = 0,55..1,00`, `y = 0,50..1,00`):** **Observer / Turn** — Huyền (~17–18 tuổi, áo dài trắng ôm cặp sách) đứng lặng ngay khung cửa (**cửa làm khung trong khung**).
+  - **Overlay `vidkit` (`T019`, `117,04–130,21 s`):** `../../assets/images/inset-gia-dinh-huong2-line-dung-quan-he-DA-CHOT.webp` (`dz=0.0`, đặt vùng **dưới-trái hoặc giữa** sao cho **không đè mặt mẹ Huyền**; giữ đúng `v11`: vợ bé không nối xuống con vợ cả).
+- **Thẻ chữ `FX-07` nhỏ (`AC-11`):** `Ông phán (1930s)` (`109,5–116,0 s`) và `Âu hóa nửa mùa` (`131,0–137,5 s`).
+- **Ghi nhận nghiệm thu:** **Đạt sạch** lỗi tuổi Huyền cũ (`PG04-C` tỷ lệ tự nhiên đúng học sinh trung học). Lưu ý kiểm `overlay` phả hệ không che mặt khi dựng `1080p`.
+- **Nối trang:** Crossfade `0,5 s` theo ánh nắng chiều cùng tông vàng ấm sang ghế khâu (`PG05-EST`).
+- **Cue âm thanh:** `AC-09`, `AC-10`, `AC-11`.
 
 ---
 
-### Trang `PG07` · Đêm đèn dầu thao thức · `S07` (`221,64 → 258,91 s`)
+### Trang `PG05` · Mũi kim khựng & câu hỏi bị gạt · `S05` (`143,54 → 189,57 s`)
 
-- **Chuyển biến:** Từ xì xào ngoài sáng → bóng đèn dầu chao trên vách gỗ, khép lại spike đầy suy tư & **an toàn coming-of-age trước `SC-10`**.
-- **Nhịp kịch bản:** `T031–T033` (`221,64–258,91 s` đo thật).
-- **Chọn bố cục vì:** **Toàn khung đêm đèn dầu `16:9` (`PG07_master_16x9.png`)** — cô lập Huyền trong khoảng tối đêm, bỏ hẳn gương ban ngày cũ (`inset-07`), giữ tuyệt đối tiết chế và kín đáo.
-- **Cue âm thanh:** `AC-14` (`SFX-72` dế đêm + `BGM-35` rất nhỏ `-23 dB`, fade-out `2,0 s`), `AC-15` (`SFX-41` then cửa xa `-32 dB`).
+#### Phân tích cảnh (trước bố cục)
+- **Câu hỏi kịch tính:** Sự im lặng của người mẹ có bảo vệ được con gái, hay chính nó bỏ rơi con trước thế giới?
+- **Muốn và giấu:** Huyền muốn một câu trả lời thật; mẹ muốn tránh né vì bản thân bà cũng đang chịu đựng hệ thống hai vợ và không biết giải thích sao cho đúng lễ giáo.
+- **Dịch chuyển nhận thức:** Từ *"con hỏi mẹ điều bình thường"* → *"một bức tường lịch sự nhưng lạnh lùng được dựng lên"*.
+- **Điểm chuyển cảm xúc:** `T023` (`159,56 s`, mũi kim khựng lại) → `T027` (`180,2 s`, tiếng kéo cắt chỉ *"tách"*).
+- **Cấm lặp thoại:** Không vẽ cảnh mẹ giận dữ quát mắng hay chỉ tay mặt dữ; sự khước từ nằm ở **ánh mắt cúi xuống, mũi kim dừng lại, và sợi chỉ bị cắt đứt**.
+- **Chiến lược hình/tiếng:** **Supplement & Show, Don't Tell** — bàn tay ngừng khâu và cây kéo thép nói thay toàn bộ câu từ chối lạnh lùng mà miệng người mẹ không thốt hết. *Mute test:* mẹ con ngồi cạnh ấm áp → đôi tay khâu bỗng đứng im sát cây kéo → mặt mẹ cúi tránh ánh nhìn con gái.
 
-#### Panel `PG07-A` (`T031–T033`)
-- **Vai trò:** Huyền mặc áo dài ngủ/ở nhà trắng kín đáo, ngồi bên bàn học ánh đèn dầu hắt bóng lên vách gỗ giữa đêm tĩnh lặng.
-- **Nguồn ảnh & crop:** `images/spike-16x9/PG07_master_16x9.png` (`x = 0,00..1,00`).
+#### Slide toàn cảnh `PG05-EST` (`143,54 → 147,00 s`, `T021` mở)
+- **Ảnh:** `images/spike-16x9/PG05_establishing_16x9.webp` (`1920×1080`, `T8`) — ghế mây trống bên cửa sổ nắng chiều, cơi trầu, rổ vải trắng và **chiếc kéo sắt nằm im** (**báo trước vật chứng**).
+- **Chuyển động & âm:** `FX-01` push chậm; `AC-10` (`BGM-37` tiếp tục êm qua cú cắt `PG04 → PG05`).
 
-#### Master `PG07-MASTER`
-- **Đích:** `images/spike-16x9/PG07_master_16x9.png` (`1920×1080+`, `16:9`, không gương, không ban ngày, không hình gợi dục, không chữ, chừa `15%` đáy tối sạch).
-- **Ảnh mẫu (`assets/images/neo-my-thuat/`):** `neo-my-thuat-Huyen.webp`.
-- **Bố cục:** Phòng ngủ đêm khuya tĩnh lặng, đèn dầu thủy tinh trên bàn gỗ hắt bóng lên vách gỗ và sách vở mở; Huyền mặc đồ nhà/áo dài ngủ trắng kín đáo ngồi chống cằm trầm tư thao thức hướng về vách gỗ.
+#### Trang Master `PG05-MASTER` (`147,00 → 189,57 s`, `T021–T027`)
+- **Ảnh:** `images/spike-16x9/PG05_master_16x9.webp` (`1920×1080`, `3` ô, dải tối đáy `~14%`, **tích hợp luôn ô cận bàn tay khâu — không cần file inset rời**).
+- **Nhiệm vụ từng grid:**
+  - **`PG05-A` (phải, `x = 0,48..1,00`, `y = 0,00..0,86`):** **Establish / Warmth** — mẹ và Huyền ngồi cạnh nhau bên khung cửa nắng chiều; Huyền ngước hỏi chân thành, mẹ cúi xuống tấm vải.
+  - **`PG05-B` (trái trên, `x = 0,00..0,47`, `y = 0,00..0,44`):** **Evidence / Turn** — cận bàn tay gân guốc dừng mũi kim trên vải kem, cạnh cây kéo sắt cổ.
+  - **`PG05-C` (trái dưới, `x = 0,00..0,47`, `y = 0,45..0,86`):** **React / Silence** — gương mặt mẹ nén lặng nhìn lệch xuống dưới, tiền cảnh mờ bên trái là bóng mặt Huyền (**tạo chiều sâu & khoảng cách**).
+- **Trạng thái lộ ô:** `147,00–159,56 s` (`T021–T022`) mở `PG05-A`; **`159,56 s` (`T023`)** hé `PG05-B` đồng thời hạ `BGM-37` `-6 dB` (`AC-12` `SFX-25`); `164,65 s` (`T024–T026`) hé `PG05-C`; `175,44–189,57 s` (`T027`) giữ nhẹ toàn trang, đúng `180,2 s` chèn `SFX-71` (*kéo cắt chỉ khô*) rồi tối nhẹ viền.
+- **Ghi nhận nghiệm thu (`image-generation.md`):** Mắt Huyền ở `PG05-A` hơi to hơn tỷ lệ thực so với `PG01`/`PG04` (`ghi chú nhẹ, dùng tốt cho spike`).
+- **Nối trang:** Crossfade `0,6 s` ra ánh sáng ngoài sân trường (`PG06-EST`).
+- **Cue âm thanh:** `AC-10`, `AC-12`.
 
 ---
 
-## 3. Phản biện đạo diễn (`6` điểm mù theo `.agents/rules/comic-page-direction.md`)
+### Trang `PG06` · Sân trường & hội đồng thì thầm · `S06` (`189,57 → 221,64 s`)
 
-- **Lượt xem:** Đọc storyboard & đối chiếu asset có sẵn (chưa xem video ráp animatic `1920×1080`).
-- **6 điểm mù đã rà:**
-  1. **Tranh chỉ lặp lại lời:** Ở `PG01–PG05`, mỗi ô phụ (`PG01-B` mũ rơi, `PG02-B` cuốn vở, sơ đồ `v11`, `PG05-B` tay mẹ khựng bên kéo sắt) đều **mang thêm bằng chứng/tiểu tiết mới**, không lặp lại chữ phụ đề.
-  2. **Đẹp nhưng thiếu diễn xuất:** Đã bổ sung điểm dừng hành động rõ ở `PG03` (`T011` đóng băng) và `PG05` (`T023` cắt bật tay mẹ + lặng `SFX-25` → kéo cắt chỉ `SFX-71`).
-  3. **Lộ bí mật sớm/muộn:** `PG01-B` (mũ rơi) giữ ẩn tới đúng `T002`; `PG03` không tiết lộ kết cục `SC-20/44`; `PG04` sơ đồ phả hệ giữ nguyên không lộ trước `T019`.
-  4. **Thứ tự mắt đọc sai nghĩa:** Đã đảo **trái → phải (`PG01`)** sang **phải → trái (`PG02`)** sang **toàn khung (`PG03`)** sang **nền rộng + sơ đồ (`PG04`)** sang **phải → bật trái (`PG05`)** để mắt không bị lì và giữ đúng quan hệ nhân quả.
-  5. **Mọi trang đều cùng một âm lượng:** Nhờ **nhịp `2` ô → `full-bleed` đứng hình tĩnh (`PG03`) → sơ đồ (`PG04`) → trang đơn thoáng (`PG06`) → tối rộng (`PG07`)** + **`HARD MUTE` `T011`** + **cut cứng đồng hồ `T017`**, biên độ cảm xúc lên xuống rất rõ.
-  6. **Ý tưởng gãy khi dựng thật (`production gap`):** Toàn bộ `PG01–PG07` đã chuyển sang **`1` master `16:9` nguyên trang + `1` inset cận tay `PG05`** tại `images/spike-16x9/`, bỏ hoàn toàn ảnh dọc `9:16` cũ (`canh-doc-01..07`) nên tránh được lỗi dính chữ/UI và lệch tuổi Huyền (`PG04`).
+#### Phân tích cảnh (trước bố cục)
+- **Câu hỏi kịch tính:** Khi người lớn im lặng, ai sẽ lấp đầy khoảng trống tò mò của tuổi trẻ?
+- **Muốn và giấu:** Nhóm bạn muốn ra vẻ sành sỏi qua lời đồn; Huyền muốn hỏi cho ra lẽ nhưng giữ vẻ bình tĩnh đứng ngoài rìa.
+- **Dịch chuyển nhận thức:** Từ *"nhịp cười duyên với lời đồn trẻ con"* → *"nhận ra Huyền càng cô độc hơn giữa đám bạn"*.
+- **Điểm chuyển cảm xúc:** `T030` (`213,03 s`) — tiếng cười lắng xuống, lòng Huyền nặng trĩu.
+- **Cấm lặp thoại:** Không vẽ bong bóng thoại trích lời đồn, không dùng bối cảnh tiệm may cũ.
+- **Chiến lược hình/tiếng:** **Supplement & Negative Space** — khung ngang **chỉ `1` cảnh rộng `full-bleed` thoáng** để khán giả thở sau 2 trang 3 ô đặc (`PG04–PG05`), đồng thời để khoảng sân bóng tối phía phải nuốt dần ánh nắng dẫn sang đêm `PG07`. *Mute test:* ba bạn nữ chụm đầu che miệng cười → Huyền ôm chặt cuốn vở đứng tách nửa bước, mắt nhìn ra ngoài nhóm.
+
+#### Slide toàn cảnh `PG06-EST` (`189,57 → 193,00 s`, `T028` mở)
+- **Ảnh:** `images/spike-16x9/PG06_establishing_16x9.webp` (`1920×1080`, `T8`) — sân trường gạch đỏ nắng xiên, hành lang vòm vàng đất, cây bàng rộng và xe đạp cũ, **không người**.
+- **Chuyển động & âm:** `FX-01` pan ngang nhẹ; `AC-10` (`BGM-37` dịu), `AC-13` (`SFX-73` rì rào sân trường xa).
+
+#### Trang Master `PG06-MASTER` (`193,00 → 221,64 s`, `T028–T030`)
+- **Ảnh:** `images/spike-16x9/PG06_master_16x9.webp` (`1920×1080`, `1` khung rộng không chia ô — *nhịp thở thị giác*).
+- **Nhiệm vụ từng vùng:** Tiền cảnh trái (**Dominant**): Huyền ôm cuốn vở đứng lệch; Trung cảnh (**Context**): `3` bạn nữ chụm đầu thì thầm; Mép phải (**Negative space**): vòm tối xanh mát chuyển nhịp sang đêm.
+- **Chuyển động:** `193,00–213,03 s` push chậm ấm sáng (`comic-motion: breath`); `213,03–221,64 s` (`T030`) hạ sáng `-15%` (`adjust`) nối thẳng sang hành lang đêm `PG07-EST`.
+- **Ghi nhận nghiệm thu (`image-generation.md`):** Mắt Huyền hơi to nhẹ (`đồng nhất PG05-A`, ghi chú cho bản chính thức). Đã xóa hoàn toàn lỗi nhầm tiệm may cũ.
+- **Cue âm thanh:** `AC-10` (fade-out `217–221 s`), `AC-13`.
+
+---
+
+### Trang `PG07` · Đêm đèn dầu & bóng trên vách · `S07` (`221,64 → 258,91 s`)
+
+#### Phân tích cảnh (trước bố cục)
+- **Câu hỏi kịch tính:** Bóng tối bên ngoài hay sự cấm đoán bên trong khiến người ta thao thức?
+- **Muốn và giấu:** Huyền muốn ngủ yên nhưng đầu óc cứ bị hút vào những điều chưa được giải thích; bộ phim cố tình giữ tuyệt đối kín đáo (`coming-of-age`, an toàn `EDSA`).
+- **Dịch chuyển nhận thức:** Từ *"nhộn nhịp sân trường"* → *"cô độc tĩnh lặng trước ngưỡng trưởng thành"*.
+- **Điểm chuyển cảm xúc:** `T031` (`221,64 s`, cánh cửa khép xa) → `T033` (`248,22 s`, câu kết treo mở vào `SC-08`).
+- **Cấm lặp thoại:** Không vẽ gương ban ngày, không vẽ nhân vật khác trong bóng tối, không minh họa bất kỳ hình ảnh gợi dục nào.
+- **Chiến lược hình/tiếng:** **Withhold & Shadow** — chiếc bóng khổng lồ của chính Huyền trên vách gỗ (`cast shadow`) nói lên câu hỏi thầm lặng bên trong cô mà lời dẫn không cần diễn giải. *Mute test:* hành lang đêm vắng có duy nhất 1 khe cửa hắt đèn → Huyền ngồi tĩnh cạnh bóng mình trên vách → bàn tay đặt yên trên trang sách đóng kín cạnh ngọn đèn dầu.
+
+#### Slide toàn cảnh `PG07-EST` (`221,64 → 226,00 s`, `T031` mở)
+- **Ảnh:** `images/spike-16x9/PG07_establishing_16x9.webp` (`1920×1080`, `T8`) — hành lang gỗ đêm khuya, trăng lạnh ngoài cửa sổ, **một vệt nắng đèn vàng ấm duy nhất** lọt qua khe cửa hé (cặp sách đặt sát chân tường).
+- **Chuyển động & âm:** `FX-01` push chậm về khe sáng; `AC-14` (`SFX-72` dế đêm + `BGM-35` rất nhỏ `-23 dB`).
+
+#### Trang Master `PG07-MASTER` (`226,00 → 258,91 s`, `T031–T033`)
+- **Ảnh:** `images/spike-16x9/PG07_master_16x9.webp` (`1920×1080`, `2` ô ít chi tiết giữ sự cô đơn, dải tối đáy `~14%`).
+- **Nhiệm vụ từng grid:**
+  - **`PG07-A` (trái, `x = 0,00..0,60`, `y = 0,00..0,86`):** **Dominant / Silence** — Huyền mặc áo dài trắng kín đáo ngồi tĩnh lặng bên đèn dầu, **bóng đổ lớn trên vách gỗ phía sau**.
+  - **`PG07-B` (phải, `x = 0,61..1,00`, `y = 0,00..0,86`):** **Evidence / Hold** — cận bàn tay đặt yên trên trang vở cũ và cây bút dưới ánh đèn dầu (*khép vòng motif cuốn vở từ `PG02`*).
+- **Trạng thái lộ ô:** `226,00–233,77 s` (`T031`) mở `PG07-A` (che/mờ `PG07-B`, `AC-15` `SFX-41` then cửa xa `-32 dB` ở `229,5 s`); `233,77 s` (`T032`) hé `PG07-B`; `248,22–258,91 s` (`T033`) giữ tĩnh và `fade out 1,2 s` khép spike.
+- **Ghi nhận nghiệm thu:** **Đạt sạch** (`0` gương, `0` ban ngày, `100%` kín đáo `EDSA`, tỷ lệ & mắt Huyền đẹp tự nhiên).
+- **Cue âm thanh:** `AC-14`, `AC-15`.
+
+---
+
+## 3. Phản biện đạo diễn (`7` điểm mù theo `comic-page-direction.md §5`)
+
+- **Lượt xem:** Đọc kịch bản + soi trực tiếp **`14/14` ảnh thật `1920×1080` WebP** (`chưa xem video animatic ráp tiếng`).
+- **`7` điểm mù đã kiểm:**
+  1. **Tranh lặp lại thoại:** Đã loại bỏ hoàn toàn thẻ chữ tím lặp `T005`, bỏ minh họa đi bộ `T001`, bỏ bong bóng lời đồn `T028`, thay bằng mũ rơi (`PG01-B`), lớp học trống mất màu (`PG03-EST`), vét Tây + khăn xếp (`PG04-A`), mũi kim khựng + kéo (`PG05-B`), bóng trên vách (`PG07-A`).
+  2. **Có hình đẹp nhưng thiếu diễn xuất:** `PG01-A` (cửa hé/mắt né), `PG02-A/B` (`eyeline` nối nhau), `PG04-C` (đứng lặng khung cửa), `PG05-B/C` (tay khựng/mặt cúi tránh con) đều có **ý muốn & điều giấu**.
+  3. **Lộ bí mật sớm/muộn:** `PG01-B` giấu tới `T002`; `PG02-C` giấu tới `T008`; `PG04` phả hệ giữ tới `T019`; `PG05-B` giấu tới `T023` (chỉ để kéo nằm im từ xa ở `PG05-EST` báo trước).
+  4. **Thứ tự mắt đọc sai nghĩa:** Xoay vòng cấu trúc `2` ô (`PG01`) → `3` ô chéo (`PG02`) → `full-bleed` + `3` ô (`PG03`) → `3` ô + sơ đồ (`PG04`) → `3` ô đảo trái (`PG05`) → `1` cảnh rộng thoáng (`PG06`) → `2` ô tĩnh (`PG07`).
+  5. **Mọi trang nói cùng một âm lượng:** Xen kẽ mạnh giữa `2/3/1` grid, nhiệt màu (xanh-đỏ → nắng vàng → ấm → râm → đêm xanh), **`HARD MUTE` `T011`**, **cut cứng `T017`**, và **nhịp thở `PG06`**.
+  6. **Đẹp nhưng thiếu tiết chế (`Beauty without restraint`):** Huyền giữ phẩm giá kín đáo suốt `7` trang (`0` khóc lóc sướt mướt). *Ghi nhận lỗi nhỏ còn tồn từ ảnh:* `PG01–PG02_master` mắt Huyền hơi rớm đỏ/ướt dưới mưa đêm (hợp cảnh, nhưng cần Owner xác nhận giữ cho spike hoặc làm khô mắt hơn ở bản chính thức); `PG05–PG06_master` mắt Huyền hơi to nhẹ so với `PG01`/`PG04`.
+  7. **Ý tưởng gãy khi dựng thật (`production gap`):** Toàn bộ `19` panel đều cắt **trực tiếp** từ `7` file `1920×1080` WebP sạch + `7` `establishing` (không còn ghép ảnh dọc `9:16`). **Điểm rủi ro cần kiểm khi dựng `vidkit`:** (a) vị trí `overlay` sơ đồ `v11` trên `PG04` không được che mặt mẹ Huyền/vợ bé; (b) `PG03-C` Quý mặc vét tối người lớn (chấp nhận cho spike, **bắt buộc sửa trước bản phát hành**); (c) tọa độ che/hé `PG01–PG07` phải đo lại chính xác đường viền trắng giữa các ô bằng `video-frame` trước khi chốt bản dựng; (d) **`D-07`** chờ Owner chốt dải phụ đề dưới (`soft .srt D-186`) hay trên (`AMN-16 Rule 07`).
 
 ---
 
 ## 4. Bàn giao
 
-- **Cho người tạo hình (Owner):** đưa [06_COMIC_PAGE_DIRECTION.md](06_COMIC_PAGE_DIRECTION.md) + `assets/images/neo-my-thuat/` cho công cụ gen ảnh đọc để xuất đủ `8` ảnh sạch vào `images/spike-16x9/`.
-- **Cho Vidkit (Tầng 8 — dựng spike `4:18,91`):** sau khi có `8` ảnh trong `images/spike-16x9/`, toàn bộ `7` trang (`PG01–PG07`), `33` file `.mp3` đo thật, `BGM-35..37` và `SFX-69..73` đều sẵn sàng. Khi ráp cần kiểm khung **trước/giữa/sau** `T011` (`1:00`), cut `T016→T017` (`1:42`), và `T023`/`T027` (`2:40`/`3:00`).
+- **Cho Tầng 6 (`06_VISUAL_STORYBOARD.md` + `preview/`):** Đồng bộ `1:1` `S01–S07` sang `14` ảnh `images/spike-16x9/*` + `v11` overlay; sinh `preview/S01..S07_preview.jpg` và `06_VISUAL_STORYBOARD_review.html`.
+- **Cho `QG-7` & Owner:** Chốt `2` ý: (1) chấp nhận `3` lỗi nhỏ trên ảnh spike (`PG03` vét Quý, `PG01–02` mắt rớm lệ, `PG05–06` mắt hơi to); (2) chốt `D-07` (`soft .srt D-186` vs `Rule 07` phụ đề trên).
+- **Cho `vidkit` (Tầng 8):** Dựng `spike_sc01_07` (`4:18,91`, `1920×1080`, `30 fps`), kiểm khung tại `T002` (`11,81 s`), `T011` (`59,84 s`), `T017` (`101,98 s`), `T019` (`117,04 s`), `T023`/`T027` (`159,56 s` / `180,2 s`), và `T031–T033`.

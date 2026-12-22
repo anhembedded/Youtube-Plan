@@ -9,7 +9,7 @@
 Instead of generating an image, prepare a ready-to-run **Image Generation Brief** for the Owner containing:
 1. **Target file:** Exact filename and workspace path where the Owner should drop/save the image (or hand back in chat).
 2. **Reference image(s):** Exact clickable `file:///` path(s) to the master character/style reference sheets (e.g., `BP-01..BP-28`, `Channel/visual-references/samples/...`) so the Owner can attach them as visual references.
-3. **Copy-paste Prompt (English):** Full prompt specifying:
+3. **Copy-paste Prompt (English) — or Directing Spec when the Owner's tool reads the doc directly:** Full prompt (when required by the tool) specifying:
    - Character identity / style (`Zodiac Urban Pop ZUP-01`, `CED-01`, etc., following `Character-Consistency-Bible.md` when applicable)
    - Exact framing, pose, expression, and camera angle
    - Background requirement (`SOLID PURE WHITE #FFFFFF` for character/prop cutouts; `16:9` widescreen with no characters/text for backgrounds)
@@ -40,7 +40,7 @@ When preparing a YouTube `16:9` Thumbnail or `9:16` Shorts/Reels Cover prompt fo
 - **Anatomy:** realistic proportions, about 7–7.5 head-heights for adults and about 7 for teenagers. Natural head, torso, arms, hands, legs and feet. No doll or anime faces, no oversized eyes, no elongated model legs, no tiny heads.
 - **Scale:** every person in one frame shares one human scale; heads are nearly the same size unless true perspective distance explains the difference. A teenager is never drawn as a small child beside adults, and no adult is a giant beside a teenager.
 - **Costume and age continuity:** outfit matches the character's age and story stage in that scene (a schoolboy wears a white school shirt, not an adult suit; a schoolgirl's áo dài stays modest). State the stage explicitly in the prompt.
-- **Beauty standard:** where the channel art direction calls for an idealized heroine, she is strikingly beautiful (luminous skin, large expressive eyes, delicate oval face, soft rose lips, glossy hair) and the material matches the approved style reference. Beauty never becomes doll-like or sexualized, especially for teenage characters.
+- **Beauty standard:** where the channel art direction calls for an idealized heroine, she is strikingly beautiful (luminous skin, expressive naturalistic eyes matching human proportions — never oversized doll/anime eyes — delicate oval face, soft rose lips, glossy hair) and the material matches the approved style reference. Beauty never becomes doll-like or sexualized, especially for teenage characters.
 - **Emotion restraint:** composed dignity is the default. Dry eyes, quiet gaze, silence and props carry sadness; tears are reserved for rare emotional peaks. No sappy crying as a default expression.
 - **Prop logic:** a prop exists once. If a hat has fallen, nobody still wears it; if a notebook was placed down, hands and eyelines agree with that action.
 

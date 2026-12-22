@@ -233,9 +233,10 @@ def main():
         ext = name.rsplit('.', 1)[-1].lower()
         if name in clips:
             return '<figure><video controls preload="metadata" muted src="%s/%s"></video><figcaption>%s</figcaption></figure>' % (rel_clip, esc(name), esc(name))
+        src_url = os.path.relpath(imgs[name], os.path.dirname(out)).replace("\\", "/") if name in imgs else f"{rel_img}/{name}"
         if ext == 'pdf':
-            return '<figure class="pdf"><a href="%s/%s" target="_blank">Mở PDF</a><figcaption>%s</figcaption></figure>' % (rel_img, esc(name), esc(name))
-        return '<figure><a href="%s/%s" target="_blank"><img src="%s/%s" alt=""></a><figcaption>%s</figcaption></figure>' % (rel_img, esc(name), rel_img, esc(name), esc(name))
+            return '<figure class="pdf"><a href="%s" target="_blank">Mở PDF</a><figcaption>%s</figcaption></figure>' % (esc(src_url), esc(name))
+        return '<figure><a href="%s" target="_blank"><img src="%s" alt=""></a><figcaption>%s</figcaption></figure>' % (esc(src_url), esc(src_url), esc(name))
 
     cards, missing, missing_previews, nmiss_spec = {}, [], [], 0
     for n in order:
@@ -243,7 +244,11 @@ def main():
         names, specs = [], re.findall(r"\[Asset Spec mới: ([^\]]*)\]", s['asset'])
         for path in re.findall(r"\[Asset có sẵn(?: theo manifest)?: ([^\]]*)\]", s['asset']):
             for part in path.split(','):
-                b = os.path.basename(part.strip().strip("`"))
+                raw = part.strip().strip("`")
+                b = os.path.basename(raw)
+                cand = os.path.normpath(os.path.join(os.path.dirname(sb_path), raw))
+                if b not in imgs and b not in clips and os.path.isfile(cand):
+                    imgs[b] = cand
                 if b in imgs or b in clips:
                     names.append(b)
                 else:

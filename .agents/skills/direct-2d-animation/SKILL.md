@@ -35,7 +35,7 @@ flowchart TD
     Pages --> Panels["Stage panels, reading order and reveal timing"]
     Panels --> Review{"Director review: mute test and blind spots"}
     Review -->|Revise| Strategy
-    Review -->|Ready| Prompts["Write one prompt per establishing slide and page master"]
+    Review -->|Ready| Prompts["Prepare brief/prompts for establishing slides and page masters"]
     Prompts --> Motion["Specify crops, panel motion and dialogue cues"]
     Motion --> Check{"Can the reveal be built and verified?"}
     Check -->|Revise| Panels
@@ -46,8 +46,8 @@ flowchart TD
 2. **Choose the visual strategy.** Per scene and beat, decide whether image supplements dialogue (distance, averted gaze, stopped hands), counterpoints it, or withholds the decisive face/object until its cue. Apply show-don't-tell and the mute test: muted, the panel sequence must still change what the viewer understands. Never allocate one grid per dialogue line.
 3. **Decide establishing, pages and grids from the analysis.** Every scene change opens with a full-frame establishing slide held about 2–4 seconds. Page count follows emotional turns; grid count follows dramatic jobs (establish, turn, react, evidence, withhold, hold). Cut any grid with no job. Panels are unequal; the emotional panel is largest.
 4. **Compose a screen.** Specify opening and settled layouts, the reader's path, acting, visual reveal, safe areas and the transition to the next page. Give each panel a new visual contribution. Plan holds and crops in the actual delivery framing.
-5. **Review as a master comics director.** Apply the [director review](../../rules/comic-page-direction.md#directors-review--blind-spots) before committing image prompts. Read the page with its neighbors, test the opening and payoff from the audience’s perspective, and resolve material findings through concrete changes to panels, staging or timing.
-6. **Write one prompt per establishing slide and page master.** Specify the full panel layout, static acting, framing, continuity, approved art style, resolution needs and areas reserved for timed dialogue. Bind one establishing filename per scene and one master filename per page. Masters stay clean: no text, UI, badges, tape or watermarks; reserve the subtitle band. Apply the image-generation rule's anatomy, scale, costume-age, beauty and emotion-restraint locks, and inspect returned images against them before delivery.
+5. **Review as a master comics director.** Apply the [director review](../../rules/comic-page-direction.md#5-directors-review--blind-spots) before committing image prompts. Read the page with its neighbors, test the opening and payoff from the audience’s perspective, and resolve material findings through concrete changes to panels, staging or timing.
+6. **Prepare directing brief (and prompt if tool requires it) per establishing slide and page master.** Specify the full panel layout, static acting, framing, continuity, approved art style, resolution needs and areas reserved for timed dialogue. Bind one establishing filename per scene and one master filename per page. Masters stay clean: no text, UI, badges, tape or watermarks; reserve the subtitle band per format/niche rule. Apply the image-generation rule's anatomy, scale, costume-age, beauty and emotion-restraint locks, and inspect returned images against them before delivery.
 7. **Specify the crops and motion cues.** Identify every panel by its source master and crop, with a separate derived file for each panel. Mark coordinates provisional until measured on the returned master. Record one cue and state change for each panel or dialogue overlay. The panel moves as a whole and its interior artwork stays static. Map actions to [Vidkit comic operations](../../../tools/vidkit/docs/modules/comic.md) and use channel rules for the dialogue treatment.
 
 ## 4. Output and verification

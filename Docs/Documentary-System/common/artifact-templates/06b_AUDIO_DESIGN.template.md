@@ -15,6 +15,14 @@
 
 ## 1. Ý đồ Nghe và Diễn tiến Âm thanh
 
+### Phân tích âm thanh (đồng bộ cùng phân tích cảnh trước khi đặt cue)
+- **Bổ sung / phản biện / giấu:** [Âm nào mang ẩn ý (`subtext`) mà thoại và hình không nói ra; âm nào cố tình đi ngược sắc thái hình; âm nào bị giữ lại tới đúng cue mới mở]
+- **Cấm lặp thoại (`Audio Redundancy Ban`):** [Cấm gắn SFX/BGM chỉ để minh họa lại từ khóa vừa đọc; liệt kê các âm đã chủ động cắt bỏ]
+- **Motif & không gian `establishing`:** [Âm nền định vị không gian `2–4 s` trước thoại ở mỗi điểm chuyển cảnh và vật/không gian lặp lại xuyên tập]
+- **Khoảng lặng mạnh nhất:** [Chỗ nào rút sạch nhạc/SFX để giọng hoặc sự im lặng đè nặng nhất]
+
+### Nguyên tắc thực hiện
+
 - **Bản sắc và mạch:** [Ghi giọng, nhạc, môi trường, motif âm, nhịp lặng và cách chúng nối các chặng. Chọn theo Blueprint và yêu cầu ngách.]
 - **Cách dùng:** [Ghi mục đích cue, âm duy trì, thiết kế tối giản, khoảng lặng và lớp không dùng. Ghi nhạc và âm theo chức năng, không đổi cue chỉ vì đến mốc thời gian.]
 - **Nguồn:** [Phân biệt bản ghi lịch sử đã xác minh với âm thiết kế, tái tạo hoặc minh họa. Ghi nguồn, quyền và nhãn cần dùng. Âm minh họa không xác nhận điều kiện lịch sử.]

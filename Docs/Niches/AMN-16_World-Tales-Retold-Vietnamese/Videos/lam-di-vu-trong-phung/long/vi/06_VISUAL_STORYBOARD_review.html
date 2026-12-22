@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Storyboard lam-di-vu-trong-phung — bản xem duyệt</title>
+<style>
+:root{--bg:#f6f4ee;--fg:#1c1b19;--mut:#6b675e;--card:#fff;--line:#d9d4c7;--acc:#8a6a1f;--miss:#b3261e;--ok:#1b6e3c}
+@media(prefers-color-scheme:dark){:root{--bg:#12151a;--fg:#ece8dc;--mut:#9a958a;--card:#1b1f26;--line:#2e343e;--acc:#d6a84e;--miss:#ff8a80;--ok:#7bd88f}}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,Segoe UI,sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:16px}
+h1{font-size:22px} h2{font-size:18px;margin:28px 0 6px} h2 small{color:var(--mut);font-weight:400}
+h2.chap{font-size:20px;border-top:3px solid var(--acc);padding-top:12px;color:var(--acc)}
+.top{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 16px}
+.top ul{margin:6px 0 0 18px;padding:0}
+.bar{position:sticky;top:0;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line);z-index:5;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+button{background:var(--acc);color:#fff;border:0;border-radius:6px;padding:6px 12px;cursor:pointer}
+.shot{background:var(--card);border:1px solid var(--line);border-radius:8px;margin:12px 0;padding:12px}
+.fl.cls{background:#e8eef7;color:#1d3557}.alts{margin:8px 0;padding:8px 12px;border:1px solid #c9b037;background:#fffbe6;color:#1d1d1d;border-radius:6px}.alts li.rec{font-weight:600}.shot header{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.shot h3{margin:0;font-size:18px} .win{color:var(--acc);font-weight:600} .dur{color:var(--mut)}
+.fl{font-size:12px;padding:2px 8px;border-radius:10px;border:1px solid var(--line)}
+.fl.miss{color:var(--miss);border-color:var(--miss)} .fl.long,.fl.chk,.fl.ill{color:var(--acc);border-color:var(--acc)} .fl.sil{color:var(--ok);border-color:var(--ok)}
+.media{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+figure{margin:0;max-width:300px} figure.pv img{border:2px solid var(--acc)} figure img,figure video{width:300px;max-height:220px;object-fit:contain;background:#000;border-radius:4px}
+figcaption{font-size:11px;color:var(--mut);word-break:break-all}
+.ph{width:300px;min-height:120px;border:2px dashed var(--miss);color:var(--miss);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8px;box-sizing:border-box}
+.spec .ph small{color:var(--fg)} .tag{font-size:11px;color:var(--mut);display:block}
+.pdf a{display:block;width:300px;padding:40px 0;text-align:center;border:1px solid var(--line);border-radius:4px}
+.desc{font-weight:600;margin:4px 0} dl{display:grid;grid-template-columns:110px 1fr;gap:2px 10px;margin:6px 0;font-size:13px} dt{color:var(--mut)} dd{margin:0}
+.review{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-start;border-top:1px dashed var(--line);padding-top:8px}
+textarea{flex:1;min-width:220px;min-height:36px;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:4px;padding:6px}
+.vo{background:var(--bg);border-left:3px solid var(--ok);padding:4px 10px;margin:6px 0;font-size:13px}.vo p{margin:2px 0}.vo.none{border-left-color:var(--line);color:var(--mut)}
+.narr{background:var(--card);border-left:3px solid var(--acc);padding:6px 12px;margin:6px 0;font-size:14px} .narr p{margin:4px 0}
+@media(max-width:640px){figure,figure img,figure video,.ph{max-width:100%;width:100%} dl{grid-template-columns:1fr}}
+</style></head><body><div class="wrap">
+<h1>Storyboard lam-di-vu-trong-phung — bản xem duyệt</h1>
+<div class="top"><b>Cách xem:</b> mỗi thẻ là một shot, kèm ảnh/clip thật, lời đọc của beat (bấm mũi tên để mở) và ô duyệt. Khung đỏ nét đứt là chỗ <b>chưa có tư liệu</b>. Chọn Duyệt / Cần sửa / Hỏi lại, ghi chú ngay trên trang (lưu trong trình duyệt này), rồi bấm "Sao chép ghi chú" để dán lại.
+<ul><li>Trang sinh từ <code>06_VISUAL_STORYBOARD.md</code> và <code>05_SCRIPT.md</code>; sửa storyboard thì tạo lại trang, không sửa tay.</li>
+<li>Ảnh có bản quyền của bên thứ ba có thể xuất hiện ở đây: đừng đăng trang này công khai.</li></ul></div>
+<div class="bar"><button id="copy">Sao chép ghi chú</button><button id="clear">Xóa hết</button><span id="stat"></span></div>
+<section class="beat"><h2>Beat B01 · (beat không có trong kịch bản) <small></small></h2><details><summary>Lời đọc của beat (0 câu)</summary><div class="narr"></div></details>
+<article class="shot" id="S01" data-shot="S01">
+  <header><h3>S01</h3><span class="win">0:00 - 0:25 (~25,47 s: `T001` `0,00–11,36`, `T002` `11,81–15,97`, `T003` `16,57–17,53`, `T004` `17,98–24,62`)</span><span class="fl cls">T8-ILLUSTRATIVE-RECONSTRUCTION</span></header>
+  <div class="media"><figure class="pv"><a href="preview/S01_preview.jpg" target="_blank"><img src="preview/S01_preview.jpg" alt=""></a><figcaption>Khung xem trước dựng bằng bộ công cụ (S01_preview.jpg)</figcaption></figure><figure><a href="images/spike-16x9/PG01_establishing_16x9.webp" target="_blank"><img src="images/spike-16x9/PG01_establishing_16x9.webp" alt=""></a><figcaption>PG01_establishing_16x9.webp</figcaption></figure><figure><a href="images/spike-16x9/PG01_master_16x9.webp" target="_blank"><img src="images/spike-16x9/PG01_master_16x9.webp" alt=""></a><figcaption>PG01_master_16x9.webp</figcaption></figure></div>
+  
+  
+  <div class="info"><p class="desc">Phố cổ đêm mưa đèn đỏ → mở cửa hé thấy Huyền điềm tĩnh mệt mỏi, Quý sững sờ đứng sau; `T002` mới mở ô `PG01-B` mũ phớt rơi (không lặp cảnh đi bộ); thẻ góc `Hà Nội · 1930` (`FX-20`, `0,5–5,0 s`).</p>
+    <dl><dt>Beat và lời neo</dt><dd>`B01` · `SC-01` (`PG01`) · `T001–T004` (*&quot;T002 cửa gỗ hé mở → T003 &#x27;Huyền?&#x27;&quot;*)</dd><dt>Cỡ cảnh</dt><dd>`WS` (`PG01-EST` `0,00–3,60 s`) → `2` ô bất đối xứng (`PG01-A` cận Huyền/Quý trái `x=0..0,49`, `PG01-B` mũ rơi phải `x=0,51..1,00`) trên dải tối đáy `15%`.</dd><dt>Chuyển động</dt><dd>`Approach B` · `FX-01` push chậm `100% → 104%` (`PG01-EST`), `comic-panel` che/mở `PG01-B` ở `11,81 s`, `effect: vignette` nhẹ ở `16,30 s` (`T003`).</dd><dt>Mục đích thị giác</dt><dd>`[HOOK-CONTRAST]` `Withhold + Supplement` — giấu mũ rơi tới `T002`, giữ khoảng cách người kể trong bóng tối.</dd><dt>Ánh sáng, âm thanh</dt><dd>Đêm mưa xanh lạnh tương phản đèn lồng đỏ · `AC-01` (`BGM-35`), `AC-02` (`SFX-69`), `AC-03` (`SFX-41` ở `11,81 s`), `AC-04` (`SFX-48` ở `16,30 s`).</dd><dt>Chuyển cảnh</dt><dd>Crossfade `0,45 s` sang `PG02-EST` · Không chữ/UI trong tranh, chừa sạch dải đáy `15%`.</dd></dl></div>
+  <div class="review"><label><input type="radio" name="v1" value="ok"> Duyệt</label>
+    <label><input type="radio" name="v1" value="fix"> Cần sửa</label>
+    <label><input type="radio" name="v1" value="q"> Hỏi lại</label>
+    <textarea placeholder="Ghi chú cho S01"></textarea></div>
+</article></section><section class="beat"><h2>Beat B02 · (beat không có trong kịch bản) <small></small></h2><details><summary>Lời đọc của beat (0 câu)</summary><div class="narr"></div></details>
+<article class="shot" id="S02" data-shot="S02">
+  <header><h3>S02</h3><span class="win">0:25 - 0:54 (~28,81 s: `T005` `25,47–28,27`, `T006` `28,72–33,92`, `T007` `34,37–36,53`, `T008` `36,98–44,34`, `T009` `44,79–53,43`)</span><span class="fl cls">T8-ILLUSTRATIVE-RECONSTRUCTION</span></header>
+  <div class="media"><figure class="pv"><a href="preview/S02_preview.jpg" target="_blank"><img src="preview/S02_preview.jpg" alt=""></a><figcaption>Khung xem trước dựng bằng bộ công cụ (S02_preview.jpg)</figcaption></figure><figure><a href="images/spike-16x9/PG02_establishing_16x9.webp" target="_blank"><img src="images/spike-16x9/PG02_establishing_16x9.webp" alt=""></a><figcaption>PG02_establishing_16x9.webp</figcaption></figure><figure><a href="images/spike-16x9/PG02_master_16x9.webp" target="_blank"><img src="images/spike-16x9/PG02_master_16x9.webp" alt=""></a><figcaption>PG02_master_16x9.webp</figcaption></figure></div>
+  
+  
+  <div class="info"><p class="desc">Bàn gỗ, 2 chén trà, đèn dầu, vở đóng kín → Huyền hướng `eyeline` sang Quý rồi hé cận cuốn vở &amp; bút ở `T008` (bỏ hẳn thẻ tím lặp câu hỏi `T005`); thẻ góc `Vũ Trọng Phụng · 1936 / 1939` (`FX-07`, `46,0–53,2 s`).</p>
+    <dl><dt>Beat và lời neo</dt><dd>`B02` · `SC-02` (`PG02`) · `T005–T009` (*&quot;T006 đáp bình thản → T008 đặt cuốn vở&quot;*)</dd><dt>Cỡ cảnh</dt><dd>`MS` (`PG02-EST` `25,47–28,27 s`) → `3` ô cắt chéo (`PG02-A` Huyền trái lớn, `PG02-B` Quý phải trên, `PG02-C` cận vở phải dưới) trên dải tối đáy `11%`.</dd><dt>Chuyển động</dt><dd>`Approach B` · `FX-01` push chậm (`PG02-EST`), `comic-panel` mở `PG02-A/B` (`28,27 s`) rồi `PG02-C` (`36,98 s`), `FX-07`.</dd><dt>Mục đích thị giác</dt><dd>`[PROOF]` `Counterpoint + Supplement` — cuốn vở tự truyện làm vật chứng gốc thay vì lời biện hộ.</dd><dt>Ánh sáng, âm thanh</dt><dd>Vàng đèn dầu ấm trên gỗ nâu tối · `AC-01` (`BGM-35` hạ `-4 dB`), `AC-02` (`SFX-69` xa dần), `AC-05` (`SFX-28` ở `39,80 s`).</dd><dt>Chuyển cảnh</dt><dd>Tắt gọn `BGM-35`/`SFX-69` trước `T010`, crossfade `0,5 s` sang `PG03-EST` · Không che mặt nhân vật.</dd></dl></div>
+  <div class="review"><label><input type="radio" name="v2" value="ok"> Duyệt</label>
+    <label><input type="radio" name="v2" value="fix"> Cần sửa</label>
+    <label><input type="radio" name="v2" value="q"> Hỏi lại</label>
+    <textarea placeholder="Ghi chú cho S02"></textarea></div>
+</article></section><section class="beat"><h2>Beat B03 · (beat không có trong kịch bản) <small></small></h2><details><summary>Lời đọc của beat (0 câu)</summary><div class="narr"></div></details>
+<article class="shot" id="S03" data-shot="S03">
+  <header><h3>S03</h3><span class="win">0:54 - 1:42 (~47,70 s: `T010` `54,28–59,24`, **`T011` `59,84–69,44`**, `T012–T016` `70,29–101,13`)</span><span class="fl cls">T8-ILLUSTRATIVE-RECONSTRUCTION</span></header>
+  <div class="media"><figure class="pv"><a href="preview/S03_preview.jpg" target="_blank"><img src="preview/S03_preview.jpg" alt=""></a><figcaption>Khung xem trước dựng bằng bộ công cụ (S03_preview.jpg)</figcaption></figure><figure><a href="images/spike-16x9/PG03_establishing_16x9.webp" target="_blank"><img src="images/spike-16x9/PG03_establishing_16x9.webp" alt=""></a><figcaption>PG03_establishing_16x9.webp</figcaption></figure><figure><a href="images/spike-16x9/PG03_master_16x9.webp" target="_blank"><img src="images/spike-16x9/PG03_master_16x9.webp" alt=""></a><figcaption>PG03_master_16x9.webp</figcaption></figure></div>
+  
+  
+  <div class="info"><p class="desc">Lớp học trống nắng sáng (`L-cut` giọng Huyền `T010`) → **`T011` đóng băng, mất màu `-38%`, thẻ `1` dòng `FX-09`: `Một nửa sự thật ≠ Sự thật`** → trả màu tươi `100%` mở lớp đông, cận Huyền chép bài và Quý nhìn xa xăm cầm vở thơ.</p>
+    <dl><dt>Beat và lời neo</dt><dd>`B03` · `SC-03` (`PG03`) · `T010–T016` (*&quot;T010 L-cut → T011 phá tường thứ 4 → T012 chuông trường&quot;*)</dd><dt>Cỡ cảnh</dt><dd>`WS full-bleed` (`PG03-EST` `54,28–70,29 s`, kiêm nền đóng băng `T011`) → `3` ô (`PG03-A` toàn lớp trái, `PG03-B` Huyền phải trên, `PG03-C` Quý phải dưới) trên dải tối đáy `14%`.</dd><dt>Chuyển động</dt><dd>`Approach B` · `FX-01` nhẹ (`T010`), `comic-motion: static` + `adjust` (`saturation: -0.38`, `brightness: -0.12`) + `vignette` + `FX-09` (`T011`), `comic-panel` hé `PG03-A → B → C` sau `T012`.</dd><dt>Mục đích thị giác</dt><dd>`[HOOK-CONTRAST]` `Counterpoint + Withhold` — bóc ảo giác ký ức ngay đầu truyện bằng khoảng lặng đóng băng.</dd><dt>Ánh sáng, âm thanh</dt><dd>Vàng nắng học trò (tạm rút xám lạnh ở `T011`) · `AC-06` (`HARD MUTE` + `SFX-25`), `AC-07` (`SFX-04`), `AC-08` (`SFX-28` + `SFX-70` + `BGM-36`).</dd><dt>Chuyển cảnh</dt><dd>**Cut cứng `101,98 s`** ngắt `BGM-36` sang `S04` · Bảng đen sạch chữ, chừa đáy `14%`.</dd></dl></div>
+  <div class="review"><label><input type="radio" name="v3" value="ok"> Duyệt</label>
+    <label><input type="radio" name="v3" value="fix"> Cần sửa</label>
+    <label><input type="radio" name="v3" value="q"> Hỏi lại</label>
+    <textarea placeholder="Ghi chú cho S03"></textarea></div>
+</article></section><section class="beat"><h2>Beat B04 · (beat không có trong kịch bản) <small></small></h2><details><summary>Lời đọc của beat (0 câu)</summary><div class="narr"></div></details>
+<article class="shot" id="S04" data-shot="S04">
+  <header><h3>S04</h3><span class="win">1:42 - 2:24 (~41,56 s: `T017` `101,98–108,86`, `T018` `109,31–116,59`, `T019` `117,04–129,76`, `T020` `130,21–142,69`)</span><span class="fl cls">T8-ILLUSTRATIVE-RECONSTRUCTION</span></header>
+  <div class="media"><figure class="pv"><a href="preview/S04_preview.jpg" target="_blank"><img src="preview/S04_preview.jpg" alt=""></a><figcaption>Khung xem trước dựng bằng bộ công cụ (S04_preview.jpg)</figcaption></figure><figure><a href="images/spike-16x9/PG04_establishing_16x9.webp" target="_blank"><img src="images/spike-16x9/PG04_establishing_16x9.webp" alt=""></a><figcaption>PG04_establishing_16x9.webp</figcaption></figure><figure><a href="images/spike-16x9/PG04_master_16x9.webp" target="_blank"><img src="images/spike-16x9/PG04_master_16x9.webp" alt=""></a><figcaption>PG04_master_16x9.webp</figcaption></figure><figure><a href="../../assets/images/inset-gia-dinh-huong2-line-dung-quan-he-DA-CHOT.webp" target="_blank"><img src="../../assets/images/inset-gia-dinh-huong2-line-dung-quan-he-DA-CHOT.webp" alt=""></a><figcaption>inset-gia-dinh-huong2-line-dung-quan-he-DA-CHOT.webp</figcaption></figure></div>
+  
+  
+  <div class="info"><p class="desc">Phòng khách Đông Dương giàu có nhưng chia rẽ; vét Tây + khăn xếp tự châm biếm *Âu hóa nửa mùa*; `T019` trượt sơ đồ phả hệ `v11` (`dz=0.0`, đặt vùng trống tránh đè mặt mẹ Huyền/vợ bé); thẻ góc `Ông phán (1930s)` &amp; `Âu hóa nửa mùa` (`FX-07`).</p>
+    <dl><dt>Beat và lời neo</dt><dd>`B04` · `SC-04` (`PG04`) · `T017–T020` (*&quot;T017 ông phán vét Tây → T019 phả hệ vợ cả/vợ bé&quot;*)</dd><dt>Cỡ cảnh</dt><dd>`WS` (`PG04-EST` `101,98–105,50 s`) → `3` ô tràn khung (`PG04-A` ông phán &amp; vợ bé trái, `PG04-B` mẹ Huyền phải trên, `PG04-C` Huyền đứng ngưỡng cửa phải dưới) + overlay sơ đồ `v11`.</dd><dt>Chuyển động</dt><dd>`Approach B` · `FX-01` nhẹ (`PG04-EST`), `comic-panel` + overlay sơ đồ `dz=0.0`, `FX-07` (`109,5–116,0 s` và `131,0–137,5 s`).</dd><dt>Mục đích thị giác</dt><dd>`[ORIENTATION]` `Counterpoint` — nội thất bóng bẩy phản biện lại rạn nứt gia đình đa thê.</dd><dt>Ánh sáng, âm thanh</dt><dd>Vàng đồng cổ điển pha trầm lạnh · `AC-09` (`SFX-32` đồng hồ quả lắc), `AC-10` (`BGM-37` loop mượt), `AC-11` (`SFX-04`).</dd><dt>Chuyển cảnh</dt><dd>Crossfade `0,5 s` cùng tông nắng ấm sang `PG05-EST` · Kiểm vị trí `v11` trên bản dựng `1080p`.</dd></dl></div>
+  <div class="review"><label><input type="radio" name="v4" value="ok"> Duyệt</label>
+    <label><input type="radio" name="v4" value="fix"> Cần sửa</label>
+    <label><input type="radio" name="v4" value="q"> Hỏi lại</label>
+    <textarea placeholder="Ghi chú cho S04"></textarea></div>
+</article></section><section class="beat"><h2>Beat B05 · (beat không có trong kịch bản) <small></small></h2><details><summary>Lời đọc của beat (0 câu)</summary><div class="narr"></div></details>
+<article class="shot" id="S05" data-shot="S05">
+  <header><h3>S05</h3><span class="win">2:24 - 3:10 (~46,03 s: `T021–T022` `143,54–159,11`, **`T023` `159,56–164,20`**, `T024–T027` `164,65–188,72`)</span><span class="fl cls">T8-ILLUSTRATIVE-RECONSTRUCTION</span></header>
+  <div class="media"><figure class="pv"><a href="preview/S05_preview.jpg" target="_blank"><img src="preview/S05_preview.jpg" alt=""></a><figcaption>Khung xem trước dựng bằng bộ công cụ (S05_preview.jpg)</figcaption></figure><figure><a href="images/spike-16x9/PG05_establishing_16x9.webp" target="_blank"><img src="images/spike-16x9/PG05_establishing_16x9.webp" alt=""></a><figcaption>PG05_establishing_16x9.webp</figcaption></figure><figure><a href="images/spike-16x9/PG05_master_16x9.webp" target="_blank"><img src="images/spike-16x9/PG05_master_16x9.webp" alt=""></a><figcaption>PG05_master_16x9.webp</figcaption></figure></div>
+  
+  
+  <div class="info"><p class="desc">Ghế mây trống &amp; **kéo sắt nằm trên rổ vải** báo trước → mẹ con ngồi gần ấm áp → `T023` hé cận đôi tay dừng mũi kim cạnh kéo sắt → mặt mẹ cúi né ánh nhìn Huyền (`TEXT: NONE`).</p>
+    <dl><dt>Beat và lời neo</dt><dd>`B05` · `SC-05` (`PG05`) · `T021–T027` (*&quot;T023 mũi kim khựng → T027 kéo cắt chỉ &#x27;tách&#x27;&quot;*)</dd><dt>Cỡ cảnh</dt><dd>`MS` (`PG05-EST` `143,54–147,00 s`) → `3` ô đảo trái (`PG05-A` mẹ con phải, `PG05-B` cận tay kim khựng trái trên, `PG05-C` mặt mẹ né tránh trái dưới) trên dải tối đáy `14%`.</dd><dt>Chuyển động</dt><dd>`Approach B` · `FX-01` nhẹ (`PG05-EST`), `comic-panel` mở `PG05-A` (`147,0 s`) → `PG05-B` (`159,56 s`) → `PG05-C` (`164,65 s`), tối viền cuối `T027`.</dd><dt>Mục đích thị giác</dt><dd>`[PROOF]` `Supplement / Show, Don&#x27;t Tell` — hành động ngừng khâu &amp; tiếng kéo trả lời lạnh lùng thay lời quát.</dd><dt>Ánh sáng, âm thanh</dt><dd>Nắng chiều nghiêng ấm chuyển lạnh · `AC-10` (`BGM-37` hạ `-6 dB` ở `T023`), `AC-12` (`SFX-25` lặng nén + `SFX-71` đúng `180,2 s`).</dd><dt>Chuyển cảnh</dt><dd>Crossfade `0,6 s` ra sân trường `PG06-EST` · Không che tay kim chỉ.</dd></dl></div>
+  <div class="review"><label><input type="radio" name="v5" value="ok"> Duyệt</label>
+    <label><input type="radio" name="v5" value="fix"> Cần sửa</label>
+    <label><input type="radio" name="v5" value="q"> Hỏi lại</label>
+    <textarea placeholder="Ghi chú cho S05"></textarea></div>
+</article></section><section class="beat"><h2>Beat B06 · (beat không có trong kịch bản) <small></small></h2><details><summary>Lời đọc của beat (0 câu)</summary><div class="narr"></div></details>
+<article class="shot" id="S06" data-shot="S06">
+  <header><h3>S06</h3><span class="win">3:10 - 3:42 (~32,07 s: `T028` `189,57–200,61`, `T029` `201,06–212,58`, `T030` `213,03–220,79`)</span><span class="fl cls">T8-ILLUSTRATIVE-RECONSTRUCTION</span></header>
+  <div class="media"><figure class="pv"><a href="preview/S06_preview.jpg" target="_blank"><img src="preview/S06_preview.jpg" alt=""></a><figcaption>Khung xem trước dựng bằng bộ công cụ (S06_preview.jpg)</figcaption></figure><figure><a href="images/spike-16x9/PG06_establishing_16x9.webp" target="_blank"><img src="images/spike-16x9/PG06_establishing_16x9.webp" alt=""></a><figcaption>PG06_establishing_16x9.webp</figcaption></figure><figure><a href="images/spike-16x9/PG06_master_16x9.webp" target="_blank"><img src="images/spike-16x9/PG06_master_16x9.webp" alt=""></a><figcaption>PG06_master_16x9.webp</figcaption></figure></div>
+  
+  
+  <div class="info"><p class="desc">Sân trường gạch đỏ dưới tán bàng &amp; hành lang vòm vàng đất (xóa sạch lỗi tiệm may cũ) → `3` bạn nữ chụm đầu thì thầm, Huyền ôm vở đứng lệch nửa bước (`TEXT: NONE`).</p>
+    <dl><dt>Beat và lời neo</dt><dd>`B06` · `SC-06` (`PG06`) · `T028–T030` (*&quot;T028 hội đồng bạn học → T030 lòng Huyền nặng trĩu&quot;*)</dd><dt>Cỡ cảnh</dt><dd>`WS` (`PG06-EST` `189,57–193,00 s`) → `1` cảnh rộng thoáng `full-bleed` (`PG06_master_16x9.webp`, Huyền tiền cảnh trái, nhóm bạn giữa, khoảng bóng tối phải).</dd><dt>Chuyển động</dt><dd>`Approach A` · `FX-01` pan ngang nhẹ (`PG06-EST`), `comic-motion: breath`, `adjust` hạ sáng `-15%` nửa sau `T030`.</dd><dt>Mục đích thị giác</dt><dd>`[BREATH]` `Supplement + Negative Space` — nhịp thở thị giác sau 2 trang 3 ô đặc, khoảng râm bên phải nuốt dần ánh sáng vào đêm.</dd><dt>Ánh sáng, âm thanh</dt><dd>Xanh lá/vàng đất râm mát dịu dần sang tối · `AC-10` (`BGM-37` fade-out `217–221 s`), `AC-13` (`SFX-73` rì rào xa).</dd><dt>Chuyển cảnh</dt><dd>Crossfade sang hành lang đêm `PG07-EST` · Không bong bóng thoại, sạch `15%` đáy.</dd></dl></div>
+  <div class="review"><label><input type="radio" name="v6" value="ok"> Duyệt</label>
+    <label><input type="radio" name="v6" value="fix"> Cần sửa</label>
+    <label><input type="radio" name="v6" value="q"> Hỏi lại</label>
+    <textarea placeholder="Ghi chú cho S06"></textarea></div>
+</article></section><section class="beat"><h2>Beat B07 · (beat không có trong kịch bản) <small></small></h2><details><summary>Lời đọc của beat (0 câu)</summary><div class="narr"></div></details>
+<article class="shot" id="S07" data-shot="S07">
+  <header><h3>S07</h3><span class="win">3:42 - 4:19 (~37,27 s: `T031` `221,64–233,32`, `T032` `233,77–247,77`, `T033` `248,22–258,06`)</span><span class="fl cls">T8-ILLUSTRATIVE-RECONSTRUCTION</span></header>
+  <div class="media"><figure class="pv"><a href="preview/S07_preview.jpg" target="_blank"><img src="preview/S07_preview.jpg" alt=""></a><figcaption>Khung xem trước dựng bằng bộ công cụ (S07_preview.jpg)</figcaption></figure><figure><a href="images/spike-16x9/PG07_establishing_16x9.webp" target="_blank"><img src="images/spike-16x9/PG07_establishing_16x9.webp" alt=""></a><figcaption>PG07_establishing_16x9.webp</figcaption></figure><figure><a href="images/spike-16x9/PG07_master_16x9.webp" target="_blank"><img src="images/spike-16x9/PG07_master_16x9.webp" alt=""></a><figcaption>PG07_master_16x9.webp</figcaption></figure></div>
+  
+  
+  <div class="info"><p class="desc">Hành lang đêm hắt sáng qua 1 khe cửa → Huyền mặc đồ nhà trắng kín đáo ngồi yên bên **bóng đổ lớn của chính mình trên vách** → cận tay đặt trên cuốn vở khép vòng motif từ `S02` (`0` gương, `0` ban ngày, `0` hình gợi dục).</p>
+    <dl><dt>Beat và lời neo</dt><dd>`B07` · `SC-07` (`PG07`) · `T031–T033` (*&quot;T031 cánh cửa cài then xa → T033 kết treo mở vào SC-08&quot;*)</dd><dt>Cỡ cảnh</dt><dd>`WS` (`PG07-EST` `221,64–226,00 s`) → `2` ô ít chi tiết (`PG07-A` Huyền &amp; bóng trên vách trái, `PG07-B` cận bàn tay trên vở &amp; đèn dầu phải) trên dải tối đáy `14%`.</dd><dt>Chuyển động</dt><dd>`Approach B` · `FX-01` push chậm về khe sáng (`PG07-EST`), `comic-panel` mở `PG07-A` (`226,0 s`) → `PG07-B` (`233,77 s`), giữ tĩnh &amp; `fade out 1,2 s` cuối.</dd><dt>Mục đích thị giác</dt><dd>`[METAPHOR]` `Withhold + Cast Shadow` — cô độc tĩnh lặng trước ngưỡng trưởng thành, giữ tuyệt đối an toàn `EDSA`.</dd><dt>Ánh sáng, âm thanh</dt><dd>Đêm xanh chàm sẫm điểm vàng đèn dầu · `AC-14` (`SFX-72` dế đêm + `BGM-35` cực nhỏ `-23 dB`), `AC-15` (`SFX-41` then cửa xa `-32 dB` ở `229,5 s`).</dd><dt>Chuyển cảnh</dt><dd>Fade out `1,2 s` khép spike `SC-01..07` · Chừa sạch `14%` đáy.</dd></dl></div>
+  <div class="review"><label><input type="radio" name="v7" value="ok"> Duyệt</label>
+    <label><input type="radio" name="v7" value="fix"> Cần sửa</label>
+    <label><input type="radio" name="v7" value="q"> Hỏi lại</label>
+    <textarea placeholder="Ghi chú cho S07"></textarea></div>
+</article></section>
+</div>
+<script>
+const K='sb-review-'+location.pathname;let st={};
+try{const OLD='tonkin-sb-review-v1';if(!localStorage.getItem(K)&&localStorage.getItem(OLD))localStorage.setItem(K,localStorage.getItem(OLD))}catch(e){}
+try{st=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}stat()};
+function stat(){const v=Object.values(st);document.getElementById('stat').textContent='Duyệt '+v.filter(x=>x.v==='ok').length+' · Cần sửa '+v.filter(x=>x.v==='fix').length+' · Hỏi lại '+v.filter(x=>x.v==='q').length+' / 7'}
+document.querySelectorAll('.shot').forEach(a=>{const id=a.dataset.shot;st[id]=st[id]||{v:'',n:''};
+ a.querySelectorAll('input[type=radio]').forEach(r=>{if(st[id].v===r.value)r.checked=true;r.onchange=()=>{st[id].v=r.value;save()}});
+ const t=a.querySelector('textarea');t.value=st[id].n||'';t.oninput=()=>{st[id].n=t.value;save()}});
+document.getElementById('copy').onclick=()=>{const names={ok:'DUYỆT',fix:'CẦN SỬA',q:'HỎI LẠI','':'(chưa chọn)'};
+ const out=Object.entries(st).filter(([k,x])=>x.v||x.n).map(([k,x])=>k+': '+names[x.v]+(x.n?' — '+x.n:'')).join('\n');
+ navigator.clipboard.writeText(out||'(chưa có ghi chú)').then(()=>alert('Đã sao chép'),()=>prompt('Sao chép thủ công:',out))};
+document.getElementById('clear').onclick=()=>{if(confirm('Xóa toàn bộ lựa chọn và ghi chú?')){st={};save();location.reload()}};
+stat();
+</script></body></html>

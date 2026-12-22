@@ -48,13 +48,13 @@ Người dẫn là bạn học cũ của Quý: hóm, khô, thương người, gi
   - `CV` (`T085`) → TTS **`xi-vi`** (đã nghe `1×` PASS với `Trọng Nhân`) → phụ đề `.srt` hiển thị **`CV`**.
   - `Paris` (`T041`) → TTS **`Pa-ri`** → phụ đề `.srt` hiển thị **`Paris`**.
   - `vest` (`T017`, `T085`) → TTS **`vét`** → phụ đề `.srt` hiển thị **`vest`**.
-- **Kết quả nghe `1×` Scratch A/B cũ (`2026-12-22`, `Trọng Nhân`, Rev 2):** `[dryly]`, `[thoughtful]`, `[warmly]`, `[chuckles]`, `[mischievously]`, `[sarcastic]` **PASS** bằng tai Owner — chỉ tham chiếu màu giọng, **không kế thừa `PASS`** cho `Rev 3`. Cần audition **`10` take mới** cho đúng `4` vai (`Trọng Nhân`, `Ngọc Huyền`, `Hoàng Sơn`, `Ms Quin`).
+- **Kết quả nghe `1×` Scratch A/B cũ (`2026-12-22`, Rev 2):** `[dryly]`, `[thoughtful]`, `[warmly]`, `[chuckles]`, `[mischievously]`, `[sarcastic]` **PASS** bằng tai Owner — chỉ tham chiếu màu giọng, **không kế thừa `PASS`** cho `Rev 3`. Bộ `33` take spike `SC-01..07` hiện đã sinh bằng `4` giọng chốt tại [voices.json](voices.json) (`Minh Khoi – Natural Storyteller`, `Ngọc Huyền`, `Hoàng Sơn`, `Ms Quin`).
 
 ---
 
 ## 3. Ngắt nghỉ và chỉ đạo theo chặng
 Khoảng nghỉ nằm ở `timeline.json`, không nằm trong tệp giọng. Mặc định `0,45 s` giữa câu, `0,85 s` cuối cảnh; riêng các điểm lắng then chốt: `T002` (`0,6 s`), `T010` (`0,6 s`, trước phá tường thứ 4), `T011` (`0,85 s`, sau phá tường thứ 4), `T094` (`1,4 s`), `T096` (`1,6 s`), `T142` (`1,2 s`), `T184` (`1,6 s`), `T217` (`1,5 s`).
-- **Ước lượng thời lượng (`AA-23`, tạm tính — chưa đo take `lam-di`):** `4.229` tiếng, `134,6` s nghỉ; tham chiếu `Trọng Nhân` (`194` tiếng/phút) → **`~24,0` phút** (ở mốc kế hoạch `145` tiếng/phút là **`~31,4` phút**).
+- **Ước lượng thời lượng toàn tập (`AA-23`, quy đổi theo tốc độ đo thật spike `SC-01..07`):** `4.229` tiếng, `134,6` s nghỉ; đo thật `Minh Khôi` (`228,3` tiếng/phút) → **`~20,8` phút** (ở mốc kế hoạch `145` tiếng/phút là **`~31,4` phút**). Riêng spike `SC-01..07` (`T001–T033`) đã đo thật **`258,91 s` = `4:18,91`** (`240,56 s` VO + `18,35 s` nghỉ).
 
 - **Mở khung (cảnh 01–02):** định vị Hà Nội `1930`, `Quý`, `"tôi"`, tác giả Vũ Trọng Phụng (`1936/1939`); gấp rồi hẫng; không spoil; L-cut chuyển sang hồi tưởng ở `T010`.
 - **Chặng 1 (03–09):** phá bức tường thứ 4 ở `T011` (`[measured]`, *close-mic*); ấm và trêu nhẹ Quý (`T014–T015`); giàu hình/âm thanh ở `SC-04..08` (kim khâu khựng, tiếng then cửa lạch cạch, hơi trà nóng, đũa chùng xuống).
