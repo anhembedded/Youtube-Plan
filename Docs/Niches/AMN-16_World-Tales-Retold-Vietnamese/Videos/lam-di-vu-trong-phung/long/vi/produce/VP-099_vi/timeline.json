@@ -1,0 +1,779 @@
+{
+ "schema": "timeline/1",
+ "comment": "Lam Di spike SC-01..07 director-first",
+ "loudness": {
+  "lufs": -16,
+  "true_peak_db": -1.5
+ },
+ "pictures": {
+  "VA-101": {
+   "file": "../../images/spike-16x9/PG01_establishing_16x9.webp"
+  },
+  "VA-102": {
+   "file": "../../images/spike-16x9/PG01_master_16x9.webp"
+  },
+  "VA-103": {
+   "file": "../../images/spike-16x9/PG02_establishing_16x9.webp"
+  },
+  "VA-104": {
+   "file": "../../images/spike-16x9/PG02_master_16x9.webp"
+  },
+  "VA-105": {
+   "file": "../../images/spike-16x9/PG03_establishing_16x9.webp"
+  },
+  "VA-106": {
+   "file": "../../images/spike-16x9/PG03_master_16x9.webp"
+  },
+  "VA-107": {
+   "file": "../../images/spike-16x9/PG04_establishing_16x9.webp"
+  },
+  "VA-108": {
+   "file": "../../images/spike-16x9/PG04_master_16x9.webp"
+  },
+  "VA-109": {
+   "file": "../../images/spike-16x9/PG05_establishing_16x9.webp"
+  },
+  "VA-110": {
+   "file": "../../images/spike-16x9/PG05_master_16x9.webp"
+  },
+  "VA-111": {
+   "file": "../../images/spike-16x9/PG06_establishing_16x9.webp"
+  },
+  "VA-112": {
+   "file": "../../images/spike-16x9/PG06_master_16x9.webp"
+  },
+  "VA-113": {
+   "file": "../../images/spike-16x9/PG07_establishing_16x9.webp"
+  },
+  "VA-114": {
+   "file": "../../images/spike-16x9/PG07_master_16x9.webp"
+  }
+ },
+ "tracks": [
+  {
+   "kind": "video",
+   "clips": [
+    {
+     "id": "SC01-EST",
+     "picture": "VA-101",
+     "duration": 3.0,
+     "frame": {
+      "zoom": 1.0
+     },
+     "move": {
+      "zoom": 1.05
+     },
+     "source": "Tranh AI in-house, spike Làm Đĩ SC-01..07"
+    },
+    {
+     "id": "SC01",
+     "picture": "VA-102",
+     "duration": 25.32,
+     "frame": {
+      "zoom": 1.02
+     },
+     "move": {
+      "zoom": 1.09,
+      "anchor": "right"
+     },
+     "transition": {
+      "fx": "FX-11",
+      "seconds": 0.4
+     },
+     "source": "Tranh AI in-house, spike Làm Đĩ SC-01..07"
+    },
+    {
+     "id": "SC02-EST",
+     "picture": "VA-103",
+     "duration": 3.0,
+     "frame": {
+      "zoom": 1.0
+     },
+     "move": {
+      "zoom": 1.05
+     },
+     "transition": {
+      "fx": "FX-11",
+      "seconds": 0.4
+     },
+     "source": "Tranh AI in-house, spike Làm Đĩ SC-01..07"
+    },
+    {
+     "id": "SC02",
+     "picture": "VA-104",
+     "duration": 28.81,
+     "frame": {
+      "zoom": 1.02
+     },
+     "move": {
+      "zoom": 1.09,
+      "anchor": "right"
+     },
+     "transition": {
+      "fx": "FX-11",
+      "seconds": 0.4
+     },
+     "source": "Tranh AI in-house, spike Làm Đĩ SC-01..07"
+    },
+    {
+     "id": "SC03-EST",
+     "picture": "VA-105",
+     "duration": 3.0,
+     "frame": {
+      "zoom": 1.0
+     },
+     "move": {
+      "zoom": 1.05
+     },
+     "transition": {
+      "fx": "FX-11",
+      "seconds": 0.4
+     },
+     "source": "Tranh AI in-house, spike Làm Đĩ SC-01..07"
+    },
+    {
+     "id": "SC03",
+     "picture": "VA-106",
+     "duration": 47.15,
+     "frame": {
+      "zoom": 1.02
+     },
+     "move": {
+      "zoom": 1.09,
+      "anchor": "right"
+     },
+     "transition": {
+      "fx": "FX-11",
+      "seconds": 0.4
+     },
+     "source": "Tranh AI in-house, spike Làm Đĩ SC-01..07"
+    },
+    {
+     "id": "SC04-EST",
+     "picture": "VA-107",
+     "duration": 3.0,
+     "frame": {
+      "zoom": 1.0
+     },
+     "move": {
+      "zoom": 1.05
+     },
+     "transition": {
+      "fx": "FX-11",
+      "seconds": 0.4
+     },
+     "source": "Tranh AI in-house, spike Làm Đĩ SC-01..07"
+    },
+    {
+     "id": "SC04",
+     "picture": "VA-108",
+     "duration": 41.56,
+     "frame": {
+      "zoom": 1.02
+     },
+     "move": {
+      "zoom": 1.09,
+      "anchor": "right"
+     },
+     "transition": {
+      "fx": "FX-11",
+      "seconds": 0.4
+     },
+     "source": "Tranh AI in-house, spike Làm Đĩ SC-01..07"
+    },
+    {
+     "id": "SC05-EST",
+     "picture": "VA-109",
+     "duration": 3.0,
+     "frame": {
+      "zoom": 1.0
+     },
+     "move": {
+      "zoom": 1.05
+     },
+     "transition": {
+      "fx": "FX-11",
+      "seconds": 0.4
+     },
+     "source": "Tranh AI in-house, spike Làm Đĩ SC-01..07"
+    },
+    {
+     "id": "SC05",
+     "picture": "VA-110",
+     "duration": 46.03,
+     "frame": {
+      "zoom": 1.02
+     },
+     "move": {
+      "zoom": 1.09,
+      "anchor": "right"
+     },
+     "transition": {
+      "fx": "FX-11",
+      "seconds": 0.4
+     },
+     "source": "Tranh AI in-house, spike Làm Đĩ SC-01..07"
+    },
+    {
+     "id": "SC06-EST",
+     "picture": "VA-111",
+     "duration": 3.0,
+     "frame": {
+      "zoom": 1.0
+     },
+     "move": {
+      "zoom": 1.05
+     },
+     "transition": {
+      "fx": "FX-11",
+      "seconds": 0.4
+     },
+     "source": "Tranh AI in-house, spike Làm Đĩ SC-01..07"
+    },
+    {
+     "id": "SC06",
+     "picture": "VA-112",
+     "duration": 32.07,
+     "frame": {
+      "zoom": 1.02
+     },
+     "move": {
+      "zoom": 1.09,
+      "anchor": "right"
+     },
+     "transition": {
+      "fx": "FX-11",
+      "seconds": 0.4
+     },
+     "source": "Tranh AI in-house, spike Làm Đĩ SC-01..07"
+    },
+    {
+     "id": "SC07-EST",
+     "picture": "VA-113",
+     "duration": 3.0,
+     "frame": {
+      "zoom": 1.0
+     },
+     "move": {
+      "zoom": 1.05
+     },
+     "transition": {
+      "fx": "FX-11",
+      "seconds": 0.4
+     },
+     "source": "Tranh AI in-house, spike Làm Đĩ SC-01..07"
+    },
+    {
+     "id": "SC07",
+     "picture": "VA-114",
+     "duration": 37.27,
+     "frame": {
+      "zoom": 1.02
+     },
+     "move": {
+      "zoom": 1.09,
+      "anchor": "right"
+     },
+     "transition": {
+      "fx": "FX-11",
+      "seconds": 0.4
+     },
+     "source": "Tranh AI in-house, spike Làm Đĩ SC-01..07"
+    }
+   ],
+   "name": "video0"
+  },
+  {
+   "kind": "voice",
+   "clips": [
+    {
+     "id": "T001",
+     "audio": "../../voice/T001_narrator_sc01.mp3",
+     "start": 3.0,
+     "text": "Hà Nội những năm một chín ba mươi, thời Pháp thuộc. Đêm ấy trời lạnh, Quý — cậu bạn học cũ hay làm thơ của tôi — cứ nằng nặc rủ tôi đi cho biết cái xóm đèn đỏ mà người tử tế chỉ dám đi ngang."
+    },
+    {
+     "id": "T002",
+     "audio": "../../voice/T002_narrator_sc01.mp3",
+     "start": 14.81,
+     "text": "Cánh cửa gỗ vừa hé mở. Cái mũ trên tay Quý rơi thẳng xuống nền gạch."
+    },
+    {
+     "id": "T003",
+     "audio": "../../voice/T003_quy_sc01.mp3",
+     "start": 19.42,
+     "text": "Huyền?"
+    },
+    {
+     "id": "T004",
+     "audio": "../../voice/T004_narrator_sc01.mp3",
+     "start": 20.83,
+     "text": "Người đứng dưới ánh đèn đỏ trước mặt chúng tôi là Huyền — con gái ông phán, Nàng Thơ của cả trường năm nào."
+    },
+    {
+     "id": "T005",
+     "audio": "../../voice/T005_quy_sc02.mp3",
+     "start": 31.32,
+     "text": "Là em thật sao? Sao em lại ở chỗ này?"
+    },
+    {
+     "id": "T006",
+     "audio": "../../voice/T006_huyen_sc02.mp3",
+     "start": 34.57,
+     "text": "Phấn son dày thế này mà anh còn nhận ra. Ngày xưa anh nhìn em kỹ quá đấy."
+    },
+    {
+     "id": "T007",
+     "audio": "../../voice/T007_quy_sc02.mp3",
+     "start": 40.22,
+     "text": "Ai đã đẩy em ra nông nỗi này?"
+    },
+    {
+     "id": "T008",
+     "audio": "../../voice/T008_narrator_sc02.mp3",
+     "start": 42.83,
+     "text": "Quý hỏi như thể chỉ có một thủ phạm. Huyền không đáp. Cô quay vào trong, đặt lên bàn một cuốn vở học trò đã sờn gáy."
+    },
+    {
+     "id": "T009",
+     "audio": "../../voice/T009_narrator_sc02.mp3",
+     "start": 50.64,
+     "text": "Cả câu chuyện đời cô nằm trong đó — cũng chính là cuốn tiểu thuyết Làm Đĩ mà nhà văn Vũ Trọng Phụng đăng báo năm một chín ba sáu, in sách năm một chín ba chín."
+    },
+    {
+     "id": "T010",
+     "audio": "../../voice/T010_huyen_sc03.mp3",
+     "start": 63.13,
+     "text": "Muốn biết vì sao, thì đọc từ đầu. Đừng cắt lấy đoạn giữa rồi kết tội em."
+    },
+    {
+     "id": "T011",
+     "audio": "../../voice/T011_narrator_sc03.mp3",
+     "start": 68.54,
+     "text": "Này, dừng lại một chút — bạn có thấy câu đó quen không? Bây giờ cũng thế thôi: một nửa sự thật chỉ đủ để ta yên tâm phán xét, chứ chưa bao giờ là sự thật."
+    },
+    {
+     "id": "T012",
+     "audio": "../../voice/T012_narrator_sc03.mp3",
+     "start": 78.59,
+     "text": "Lật trang đầu tiên, chúng tôi gặp lại Huyền của những năm còn mặc áo dài trắng đi học."
+    },
+    {
+     "id": "T013",
+     "audio": "../../voice/T013_narrator_sc03.mp3",
+     "start": 83.36,
+     "text": "Cả lớp năm ấy có một quy luật ngầm: Huyền cứ ngẩng lên là mấy ông bàn sau tự động biến thành thi sĩ."
+    },
+    {
+     "id": "T014",
+     "audio": "../../voice/T014_quy_sc03.mp3",
+     "start": 89.57,
+     "text": "Mày thấy không, tao mới làm tặng cô ấy bài thơ tám khổ."
+    },
+    {
+     "id": "T015",
+     "audio": "../../voice/T015_narrator_sc03.mp3",
+     "start": 93.46,
+     "text": "Bài thơ đó Quý cất kỹ tới tận cuối năm. Nó không dám đưa — sợ đưa rồi vỡ mộng, thà ngồi ngắm từ xa còn đẹp hơn."
+    },
+    {
+     "id": "T016",
+     "audio": "../../voice/T016_narrator_sc03.mp3",
+     "start": 101.67,
+     "text": "Cả trường giữ hình ảnh Huyền y như thế: gọn gàng, sạch sẽ, không một vết xước. Cho tới khi cô tan học và bước chân về nhà."
+    },
+    {
+     "id": "T017",
+     "audio": "../../voice/T017_narrator_sc04.mp3",
+     "start": 113.28,
+     "text": "Mở cửa nhà ra, thứ đầu tiên đập vào mắt không phải sự bình yên — mà là bộ vét thẳng tắp như thước kẻ của cha cô."
+    },
+    {
+     "id": "T018",
+     "audio": "../../voice/T018_narrator_sc04.mp3",
+     "start": 120.61,
+     "text": "Ông là ông phán, viên chức người Việt làm giấy tờ cho sở Pháp, lương cao, đi đâu cũng chỉn chu từ cổ áo tới gót giày."
+    },
+    {
+     "id": "T019",
+     "audio": "../../voice/T019_narrator_sc04.mp3",
+     "start": 128.34,
+     "text": "Chỉ có điều thời ấy, đàn ông có tiền vẫn được cưới thêm vợ lẽ công khai. Nên trong chính ngôi nhà này có tới hai người đàn bà: mẹ Huyền là vợ cả giữ lễ giáo, còn bà hai là vợ bé được ông cưng như khách quý."
+    },
+    {
+     "id": "T020",
+     "audio": "../../voice/T020_narrator_sc04.mp3",
+     "start": 141.51,
+     "text": "Người ta gọi đó là cảnh Âu hóa nửa mùa — ngoài cổng sáng đèn điện, đồ Tây, nhưng sau cánh cửa vẫn nguyên nếp gia trưởng cũ. Lớn lên giữa hai mặt ấy, Huyền bắt đầu thắc mắc, và người đầu tiên cô hỏi là mẹ."
+    },
+    {
+     "id": "T021",
+     "audio": "../../voice/T021_narrator_sc05.mp3",
+     "start": 157.84,
+     "text": "Chiều hôm ấy, nắng nghiêng qua khung cửa gỗ. Mẹ Huyền ngồi cúi đầu khâu áo, mũi kim đều tăm tắp. Huyền ngồi cạnh mẹ, ngập ngừng rồi buột miệng hỏi đúng điều cả nhà luôn né tránh."
+    },
+    {
+     "id": "T022",
+     "audio": "../../voice/T022_huyen_sc05.mp3",
+     "start": 169.41,
+     "text": "Mẹ ơi, sao cha có hai vợ, còn mẹ chỉ có một chồng?"
+    },
+    {
+     "id": "T023",
+     "audio": "../../voice/T023_narrator_sc05.mp3",
+     "start": 173.86,
+     "text": "Mũi kim trên tay bà khựng hẳn lại. Bà vẫn cúi gằm, không ngẩng lên nhìn con."
+    },
+    {
+     "id": "T024",
+     "audio": "../../voice/T024_me_sc05.mp3",
+     "start": 178.95,
+     "text": "Con gái con đứa! Hỏi những chuyện ấy làm gì?"
+    },
+    {
+     "id": "T025",
+     "audio": "../../voice/T025_huyen_sc05.mp3",
+     "start": 182.04,
+     "text": "Con chỉ muốn biết thôi. Thế mẹ có buồn không ạ?"
+    },
+    {
+     "id": "T026",
+     "audio": "../../voice/T026_me_sc05.mp3",
+     "start": 185.93,
+     "text": "Bao giờ lấy chồng khắc rõ. Vào buồng học bài!"
+    },
+    {
+     "id": "T027",
+     "audio": "../../voice/T027_narrator_sc05.mp3",
+     "start": 189.74,
+     "text": "Cánh cửa buồng vừa khép, ngoài phòng khách chỉ còn tiếng kéo cắt chỉ kêu tách một tiếng rồi im bặt. Khắc rõ — nghĩa là cứ đợi tới lúc đó rồi tự hiểu. Không hỏi được ở nhà, sáng hôm sau Huyền mang nguyên câu hỏi ấy ra sân trường."
+    },
+    {
+     "id": "T028",
+     "audio": "../../voice/T028_narrator_sc06.mp3",
+     "start": 206.87,
+     "text": "Sân trường giờ ra chơi, dưới tán bàng râm nắng, mấy cô bạn chụm đầu vào nhau như đang giữ một bí mật động trời. Ở chỗ người lớn im lặng, hội đồng bạn học lập tức lên tiếng."
+    },
+    {
+     "id": "T029",
+     "audio": "../../voice/T029_narrator_sc06.mp3",
+     "start": 218.36,
+     "text": "Đứa thì che miệng cười khúc khích, đứa thì hạ giọng thì thầm chuyện cưới xin, chuyện phòng trong phòng ngoài, chuyện vì sao đàn ông cứ hay nhìn lén đàn bà — đứa nào cũng đỏ ửng tai mà kể chắc như đinh đóng cột."
+    },
+    {
+     "id": "T030",
+     "audio": "../../voice/T030_narrator_sc06.mp3",
+     "start": 230.33,
+     "text": "Trong đó, số đứa biết thật là không đứa nào. Thế nên chiều ấy bước về nhà, lòng Huyền vẫn nặng trĩu những câu hỏi không có tên."
+    },
+    {
+     "id": "T031",
+     "audio": "../../voice/T031_narrator_sc07.mp3",
+     "start": 241.94,
+     "text": "Đêm xuống, ngọn đèn dầu trên bàn chao bóng lên bức vách gỗ. Ngoài hiên có tiếng côn trùng rỉ rả, còn sâu trong dãy buồng bên cạnh, thỉnh thoảng vọng ra tiếng cười khẽ và tiếng cánh cửa cài then lạch cạch."
+    },
+    {
+     "id": "T032",
+     "audio": "../../voice/T032_narrator_sc07.mp3",
+     "start": 254.07,
+     "text": "Huyền ngồi ép sát trang vở, gò má nóng ran mà chẳng hiểu vì sao. Cô lật hết sách giáo khoa trên giá — sách dạy tính diện tích hình thang, chép thuộc sử cũ, còn nỗi rạo rực kỳ lạ đang cựa quậy trong ngực thì không một trang nào gọi tên."
+    },
+    {
+     "id": "T033",
+     "audio": "../../voice/T033_narrator_sc07.mp3",
+     "start": 268.52,
+     "text": "Cấm đoán không làm lòng người ngủ yên; nó chỉ khiến cô bé nằm thao thức nghe từng tiếng động khẽ qua vách nhà, rồi sáng ra lặng lẽ mang ánh mắt dò xét xuống bàn ăn."
+    }
+   ],
+   "name": "voice1"
+  },
+  {
+   "kind": "bgm",
+   "clips": [
+    {
+     "id": "BGM-02",
+     "sound": "../../bgm/BGM-02_piano-cello-history-take1.mp3",
+     "start": 0,
+     "end": 279.21,
+     "loop": true,
+     "below_voice_db": 18,
+     "fade_in": 1.0,
+     "fade_out": 2.0
+    }
+   ],
+   "name": "bgm2"
+  },
+  {
+   "kind": "overlay",
+   "clips": [
+    {
+     "id": "DUST-1",
+     "start": {
+      "with": "SC01",
+      "plus": 0.2
+     },
+     "duration": 24.92,
+     "layer": {
+      "fx": "particles",
+      "preset": "dust",
+      "count": 18,
+      "seed": 41,
+      "region": [
+       0.1,
+       0.1,
+       0.9,
+       0.8
+      ]
+     }
+    },
+    {
+     "id": "VIG-1",
+     "start": {
+      "with": "SC01",
+      "plus": 0
+     },
+     "duration": 25.32,
+     "layer": {
+      "fx": "effect",
+      "strength": 0.4,
+      "effects": [
+       {
+        "name": "vignette",
+        "amount": 0.3
+       }
+      ]
+     }
+    },
+    {
+     "id": "DUST-2",
+     "start": {
+      "with": "SC02",
+      "plus": 0.2
+     },
+     "duration": 28.41,
+     "layer": {
+      "fx": "particles",
+      "preset": "dust",
+      "count": 18,
+      "seed": 42,
+      "region": [
+       0.1,
+       0.1,
+       0.9,
+       0.8
+      ]
+     }
+    },
+    {
+     "id": "VIG-2",
+     "start": {
+      "with": "SC02",
+      "plus": 0
+     },
+     "duration": 28.81,
+     "layer": {
+      "fx": "effect",
+      "strength": 0.4,
+      "effects": [
+       {
+        "name": "vignette",
+        "amount": 0.3
+       }
+      ]
+     }
+    },
+    {
+     "id": "DUST-3",
+     "start": {
+      "with": "SC03",
+      "plus": 0.2
+     },
+     "duration": 46.75,
+     "layer": {
+      "fx": "particles",
+      "preset": "dust",
+      "count": 18,
+      "seed": 43,
+      "region": [
+       0.1,
+       0.1,
+       0.9,
+       0.8
+      ]
+     }
+    },
+    {
+     "id": "VIG-3",
+     "start": {
+      "with": "SC03",
+      "plus": 0
+     },
+     "duration": 47.15,
+     "layer": {
+      "fx": "effect",
+      "strength": 0.4,
+      "effects": [
+       {
+        "name": "vignette",
+        "amount": 0.3
+       }
+      ]
+     }
+    },
+    {
+     "id": "DUST-4",
+     "start": {
+      "with": "SC04",
+      "plus": 0.2
+     },
+     "duration": 41.16,
+     "layer": {
+      "fx": "particles",
+      "preset": "dust",
+      "count": 18,
+      "seed": 44,
+      "region": [
+       0.1,
+       0.1,
+       0.9,
+       0.8
+      ]
+     }
+    },
+    {
+     "id": "VIG-4",
+     "start": {
+      "with": "SC04",
+      "plus": 0
+     },
+     "duration": 41.56,
+     "layer": {
+      "fx": "effect",
+      "strength": 0.4,
+      "effects": [
+       {
+        "name": "vignette",
+        "amount": 0.3
+       }
+      ]
+     }
+    },
+    {
+     "id": "DUST-5",
+     "start": {
+      "with": "SC05",
+      "plus": 0.2
+     },
+     "duration": 45.63,
+     "layer": {
+      "fx": "particles",
+      "preset": "dust",
+      "count": 18,
+      "seed": 45,
+      "region": [
+       0.1,
+       0.1,
+       0.9,
+       0.8
+      ]
+     }
+    },
+    {
+     "id": "VIG-5",
+     "start": {
+      "with": "SC05",
+      "plus": 0
+     },
+     "duration": 46.03,
+     "layer": {
+      "fx": "effect",
+      "strength": 0.4,
+      "effects": [
+       {
+        "name": "vignette",
+        "amount": 0.3
+       }
+      ]
+     }
+    },
+    {
+     "id": "DUST-6",
+     "start": {
+      "with": "SC06",
+      "plus": 0.2
+     },
+     "duration": 31.67,
+     "layer": {
+      "fx": "particles",
+      "preset": "dust",
+      "count": 18,
+      "seed": 46,
+      "region": [
+       0.1,
+       0.1,
+       0.9,
+       0.8
+      ]
+     }
+    },
+    {
+     "id": "VIG-6",
+     "start": {
+      "with": "SC06",
+      "plus": 0
+     },
+     "duration": 32.07,
+     "layer": {
+      "fx": "effect",
+      "strength": 0.4,
+      "effects": [
+       {
+        "name": "vignette",
+        "amount": 0.3
+       }
+      ]
+     }
+    },
+    {
+     "id": "DUST-7",
+     "start": {
+      "with": "SC07",
+      "plus": 0.2
+     },
+     "duration": 36.87,
+     "layer": {
+      "fx": "particles",
+      "preset": "dust",
+      "count": 18,
+      "seed": 47,
+      "region": [
+       0.1,
+       0.1,
+       0.9,
+       0.8
+      ]
+     }
+    },
+    {
+     "id": "VIG-7",
+     "start": {
+      "with": "SC07",
+      "plus": 0
+     },
+     "duration": 37.27,
+     "layer": {
+      "fx": "effect",
+      "strength": 0.4,
+      "effects": [
+       {
+        "name": "vignette",
+        "amount": 0.3
+       }
+      ]
+     }
+    }
+   ],
+   "name": "overlay3"
+  }
+ ]
+}
