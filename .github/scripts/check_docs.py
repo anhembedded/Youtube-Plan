@@ -707,17 +707,19 @@ def check_task_contracts(target_md=None):
 
 
 def check_voice_sync_files(target_md=None):
-    """Enforce CLEAN <-> EXPRESSIVE_TAGGED <-> 05_SCRIPT parity and tag safety on dual-profile / AMN-16 05b files."""
+    """Enforce CLEAN <-> EXPRESSIVE_TAGGED <-> 05_SCRIPT parity and common voice-acting guardrails on dual-profile / AMN-16 05b files."""
     script_dir = os.path.dirname(os.path.abspath(__file__))
     if script_dir not in sys.path:
         sys.path.insert(0, script_dir)
+    from check_voice_acting import audit as audit_voice_acting
     from check_voice_sync import validate_voice_sync
 
-    vs_test = os.path.join(script_dir, "test_check_voice_sync.py")
-    if os.path.exists(vs_test):
-        run = subprocess.run([sys.executable, vs_test], capture_output=True, text=True, cwd=ROOT)
-        if run.returncode != 0:
-            fail(".github/scripts/test_check_voice_sync.py", "voice sync unit tests failed:\n" + (run.stdout + run.stderr)[-1500:])
+    for test_name in ("test_check_voice_sync.py", "test_check_voice_acting.py", "test_gen_elevenlabs_tts.py"):
+        tpath = os.path.join(script_dir, test_name)
+        if os.path.exists(tpath):
+            run = subprocess.run([sys.executable, tpath], capture_output=True, text=True, cwd=ROOT)
+            if run.returncode != 0:
+                fail(f".github/scripts/{test_name}", f"voice script unit tests failed:\n" + (run.stdout + run.stderr)[-1500:])
 
     files = md_files("Docs/Niches/*/Videos/**/05b_VOICE_PRODUCTION.md")
     if target_md is not None:
@@ -731,7 +733,8 @@ def check_voice_sync_files(target_md=None):
         if not (has_dual or is_amn16):
             continue
         script_rel = os.path.join(os.path.dirname(path), "05_SCRIPT.md").replace("\\", "/")
-        script_txt = read(script_rel) if os.path.exists(os.path.join(ROOT, script_rel)) else None
+        script_full = os.path.join(ROOT, script_rel)
+        script_txt = read(script_rel) if os.path.exists(script_full) else None
         errs, _ = validate_voice_sync(
             content,
             clean_sec4=True if has_dual else False,
@@ -740,6 +743,14 @@ def check_voice_sync_files(target_md=None):
         )
         for err in errs:
             fail(path, f"voice sync/tag violation: {err}")
+        va_fails, _, _ = audit_voice_acting(
+            os.path.join(ROOT, path),
+            script_full if os.path.exists(script_full) else None,
+            profile="common",
+        )
+        for vf in va_fails:
+            if not vf.startswith("VA-C00"):
+                fail(path, f"voice acting guardrail: {vf}")
 
 
 def check_python():

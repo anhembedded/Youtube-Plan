@@ -76,11 +76,9 @@
 - Phụ đề vùng trên dưới header, không ở đáy (UI Facebook/TikTok che).
 - Màu theo người nói + karaoke khớp giọng + nền tối, đủ dấu tiếng Việt, không chồng/đôi phụ đề.
 
-### 08_RULE_TU_THAY_THE_NHAY_CAM.md — Bảng từ thay thế nhạy cảm (bản mở rộng tối đa)
-- 60 từ gốc, ~1.712 cách nói: tự tử/chết/giết/máu/dao/bạo lực/tình dục hàm ý/xâm phạm/nghiện/cờ bạc/trộm cướp/buôn người/bệnh tật/chửi thề/ma quỷ/thiên tai/phản bội/nô lệ…
-- Mỗi từ đủ sắc thái: bi kịch/buồn/trang trọng cổ tích/văn học/bi hài/hài meme GenZ (ưu tiên)/rùng rợn/hàm ý + mẫu câu.
-- Nguyên tắc: thay ngay từ kịch bản, không để mute/che hậu kỳ; bi kịch giữ tôn trọng (khớp RED-04), meme hài ở lời người dẫn; không lặp một meme quá 2 lần/tập.
-- Có checklist quét trước thu giọng trong file.
+### `08` *(đã bỏ `2026-12-22`)* → gộp gọn vào `01_EDITORIAL_RULES.md §6`
+- Bảng từ điển "algospeak" `3.344` dòng cũ đã xóa vì trùng `100%` với `01`, không có URL nguồn chính sách và có gợi ý meme cho tự tử.
+- Thay bằng `4` nguyên tắc chính sách YouTube thật (`EDSA`, [`SRC-21`/`SRC-73`](../../../README.md)) tại `01_EDITORIAL_RULES.md §6`.
 
 ## B. Rule nằm ngoài `rules/` — dễ sót
 
@@ -123,7 +121,7 @@
 - [ ] 56–72 cảnh, truyện là chủ đề, kiến thức đóng khung tối đa 2+1 cảnh, không đạo lý (00, 01, Bang-Rule)
 - [ ] Hook có tiếng từ giây đầu, không thẻ tiêu đề câm; không lộ kết/thân phận sớm
 - [ ] Cảnh khóa ≥3 lượt thoại, thoại mượt/đủ ý, hài duyên/meme ở người dẫn (01)
-- [ ] Quét từ nhạy cảm theo 08/01-cuối-file: thay bằng đồng nghĩa/tu từ/meme đúng sắc thái, 0 từ gốc còn sót; bi kịch không meme (RED-04)
+- [ ] Kiểm an toàn nội dung theo chính sách YouTube thật (`01 §6`, `EDSA`): 0 cổ xúy/hướng dẫn tự hại, 0 meme cho tự tử/xâm hại, 0 máu me/phương thức trực diện, sạch tiêu đề/thumbnail/`30` giây đầu (RED-04)
 - [ ] Dữ kiện có nguồn, không bịa tình tiết/thoại/trend (00 RED-02, 02)
 - [ ] Meme đã qua Cultural Relevance Pass có nguồn + ngày tra (02)
 
@@ -143,7 +141,7 @@
 
 ### Cổng 5 — QC độc lập
 - [ ] ≥2 vòng QC độc lập (sửa lỗi 3–6 vòng), không tự viết tự duyệt (06, Bang-Rule)
-- [ ] QC riêng mục từ nhạy cảm + NO-HUMOR ZONE + hình đâm/máu/dao đã che/thay từ script (00, 08)
+- [ ] QC riêng mục an toàn nội dung `01 §6` (`EDSA`) + `NO-HUMOR ZONE` + hình đâm/máu/dao không trực diện (00)
 - [ ] Quét toàn video: neo khớp cảnh, inset đúng dòng, điểm nối, timing, chồng chữ, loudness ~−14 LUFS
 
 ### Cổng 6 — Final/đăng/đóng gói
