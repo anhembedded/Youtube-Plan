@@ -14,7 +14,7 @@
 ## 1. Khóa brief / trục nhân vật (Cổng 0)
 
 - Tác phẩm: **Làm Đĩ — Vũ Trọng Phụng** (đăng dài kỳ 1936, in sách 1939; ghi nguồn ở mô tả khi đăng, không khẳng định một năm duy nhất — theo `01`).
-- Ngôn ngữ: **tiếng Việt**, bản dài. Kênh đích theo hồ sơ hiện có: Truyện Thế Giới (@TruyenTheGioiABC) cho văn học Việt Nam; hồ sơ cũ `00-MUC-LUC.md` ghi Thế Giới Truyện Cổ Tích — **owner xác nhận lại kênh khi duyệt tầng 5 trước khi đăng**, script này không tự đổi kênh.
+- Ngôn ngữ: **tiếng Việt**, bản dài. Kênh đích đã chốt: **Truyện Thế Giới (@TruyenTheGioiABC)** — kênh YouTube mới cho văn học Việt Nam (owner chốt 2026-12-23).
 - **Huyền là trung tâm.** Quý là nhân chứng/khung gặp lại. **Người dẫn là bạn của Quý, không có tên, kể lại từ cuốn vở tự truyện của Huyền** — tuyệt đối không bịa tên người dẫn.
 - Tông: hài châm biếm + bi kịch cuốn hút; người lớn chỉ bằng hàm ý, không chi tiết gợi dục, không giảng đạo lý.
 - Kiến thức đóng khung tối đa 2+1 cảnh (cảnh 58 thẻ đúc kết + 62 hỏi khán giả là khung, không giảng bài); truyện là chủ đề.
@@ -891,7 +891,7 @@ Mỗi cảnh đủ: mục đích/hook, bối cảnh neo, nhân vật + biểu c�
 - **Thoại (VO):**
   - **VO-238 NGƯỜI DẪN** [ấm, mời gọi, không lấn át bi kịch; nhấn *kể lại cho đúng*]: “Câu chuyện khép lại, nhưng series văn học Việt mới bắt đầu.”
   - **VO-239 NGƯỜI DẪN** [ấm, mời gọi, không lấn át bi kịch; nhấn *kể lại cho đúng*]: “Hẹn gặp bạn ở tác phẩm tiếp theo.”
-  - **VO-240 NGƯỜI DẪN** [ấm, mời gọi, không lấn át bi kịch; nhấn *kể lại cho đúng*]: “Nhớ đăng ký kênh Thế Giới Truyện Cổ Tích — nơi những số phận cũ được *kể lại cho đúng*, không tô hồng, không kết tội vội.”
+  - **VO-240 NGƯỜI DẪN** [ấm, mời gọi, không lấn át bi kịch; nhấn *kể lại cho đúng*]: “Nhớ đăng ký kênh Truyện Thế Giới — nơi những số phận cũ được *kể lại cho đúng*, không tô hồng, không kết tội vội.”
 - **Chuyển cảnh/nhịp:** giữ nhịp đều, không intro nhanh rồi đoạn sau chậm; crossfade/đổi panel 4–8 giây theo thời lượng VO thật, sang cảnh 64 — Credits. Hình không chạy trước giọng.
 
 ## Cảnh 64 — Credits
@@ -902,7 +902,7 @@ Mỗi cảnh đủ: mục đích/hook, bối cảnh neo, nhân vật + biểu c�
 - **Inset/hình chèn:** không inset riêng cảnh này (hình chính/thẻ đồ họa đã đủ thông tin; không lặp inset sai ý để đủ số — theo đối chiếu inset 64 cảnh).
 - **Thoại (VO):**
   - **VO-241 NGƯỜI DẪN** [rõ chữ, trung tính; nhấn *Làm Đĩ*, *Vũ Trọng Phụng*]: “*Làm Đĩ* — *Vũ Trọng Phụng*.”
-  - **VO-242 NGƯỜI DẪN** [rõ chữ, trung tính; nhấn *Làm Đĩ*, *Vũ Trọng Phụng*]: “Bản kể của series văn học Việt, Thế Giới Truyện Cổ Tích.”
+  - **VO-242 NGƯỜI DẪN** [rõ chữ, trung tính; nhấn *Làm Đĩ*, *Vũ Trọng Phụng*]: “Bản kể của series văn học Việt, Truyện Thế Giới.”
 - **Chuyển cảnh/nhịp:** thẻ credits tĩnh hai cột, giữ đủ lâu đọc hết; khai AI + giọng tổng hợp tại credits và mô tả, không overlay “Minh họa do AI vẽ” trên khung truyện; tên nhà sản xuất chỉ ghi khi owner xác nhận.
 
 ---
@@ -925,6 +925,6 @@ Mỗi cảnh đủ: mục đích/hook, bối cảnh neo, nhân vật + biểu c�
 | [x] | Inset đúng dòng thoại, không crop/neo dán | Đối chiếu `inset-detail/00-DOI-CHIEU-INSET-64-CANH.md` từng cảnh |
 | [x] | Dừng tầng 5 chờ owner review | Trạng thái đầu file; chưa tầng 6/giọng/render/đăng |
 | [ ] | Owner duyệt tầng 5 | **Chờ owner** — chưa tick thay owner |
-| [ ] | Kênh đích xác nhận lại (Truyện Thế Giới vs hồ sơ cũ) | Mục 1 — chờ owner chốt khi review |
+| [x] | Kênh đích đã chốt Truyện Thế Giới @TruyenTheGioiABC | Mục 1 + VO-240/242 — owner chốt 2026-12-23 |
 
 **Kết luận cổng script tầng 5:** đủ để owner review. Chưa qua cổng giọng: chưa sinh 242 file giọng, chưa đo thời lượng thật, chưa QC nghe tai người.
