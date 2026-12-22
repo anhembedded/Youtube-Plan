@@ -1,0 +1,85 @@
+{
+ "duration_s": 29.138,
+ "lines": [
+  {
+   "idx": 1,
+   "role": "nguoi-dan",
+   "tag": "meme-nhanh-vui",
+   "voice": "avocado_v2:vd2_smoky_teacup",
+   "speed": 168,
+   "pitch": 1.1,
+   "gain_db": 5,
+   "text": "Nhà lão Hạc có hai thành viên: một ông lão nghèo rớt mồng tơi, và một vị cậu bốn chân — ăn cơm chia suất, nằm đúng chỗ, chủ tịch hội đồng quản trị sân nhà!",
+   "tts_text": "Nhà lão Hạc có hai thành viên: một ông lão nghèo rớt mồng tơi, và một vị cậu bốn chân — ăn cơm chia suất, nằm đúng chỗ, CHỦ TỊCH HỘI ĐỒNG QUẢN TRỊ SÂN NHÀ!",
+   "dur_s": 6.455,
+   "file": "01-nguoi-dan-meme-nhanh-vui-s168.wav",
+   "start_s": 0.0,
+   "gap_after_s": 0.25
+  },
+  {
+   "idx": 2,
+   "role": "lao-hac",
+   "tag": "am-ap",
+   "voice": "avocado_v2:magnus",
+   "speed": 128,
+   "pitch": 0.92,
+   "gain_db": 5,
+   "text": "Cậu Vàng ăn đi, phần đầu cá này của cậu. Tôi ăn cơm chan nước mắm là sang rồi!",
+   "tts_text": "Cậu Vàng ăn đi, phần đầu cá này của cậu. Tôi ăn cơm chan nước mắm là SANG RỒI!",
+   "dur_s": 4.426,
+   "file": "02-lao-hac-am-ap-s128.wav",
+   "start_s": 6.705,
+   "gap_after_s": 0.25
+  },
+  {
+   "idx": 3,
+   "role": "nguoi-dan",
+   "tag": "meme-hai",
+   "voice": "avocado_v2:vd2_smoky_teacup",
+   "speed": 168,
+   "pitch": 1.12,
+   "gain_db": 5,
+   "text": "Cậu Vàng không góp một đồng tiền nhà, nhưng góp một trăm phần trăm độ đáng yêu. Lão thì nhịn, cậu thì no, tình thương này kế toán khóc thét!",
+   "tts_text": "Cậu Vàng không góp một đồng tiền nhà, nhưng góp MỘT TRĂM PHẦN TRĂM ĐỘ ĐÁNG YÊU. Lão thì nhịn, cậu thì no, tình thương này KẾ TOÁN KHÓC THÉT!",
+   "dur_s": 5.245,
+   "file": "03-nguoi-dan-meme-hai-s168.wav",
+   "start_s": 11.381,
+   "gap_after_s": 0.55
+  },
+  {
+   "idx": 4,
+   "role": "nguoi-dan",
+   "tag": "tram-xuong",
+   "voice": "avocado_v2:vd2_smoky_teacup",
+   "speed": 122,
+   "pitch": 0.98,
+   "gain_db": 5,
+   "text": "Rồi một ngày, lão phải bán chính vị cậu ấy... và khóc như vừa mất một đứa con.",
+   "tts_text": "Rồi một ngày, lão phải bán chính vị cậu ấy... và khóc như vừa MẤT MỘT ĐỨA CON.",
+   "dur_s": 4.558,
+   "file": "04-nguoi-dan-tram-xuong-s122.wav",
+   "start_s": 17.176,
+   "gap_after_s": 0.45
+  },
+  {
+   "idx": 5,
+   "role": "lao-hac",
+   "tag": "nghen-cham",
+   "voice": "avocado_v2:magnus",
+   "speed": 102,
+   "pitch": 0.86,
+   "gain_db": 6,
+   "text": "Ông giáo ơi... cậu Vàng tin tôi lắm. Tôi dắt nó đi, nó còn vẫy đuôi, tưởng được đi chơi...",
+   "tts_text": "Ông giáo ơi... cậu Vàng TIN TÔI LẮM. Tôi dắt nó đi, nó còn vẫy đuôi, TƯỞNG ĐƯỢC ĐI CHƠI...",
+   "dur_s": 6.254,
+   "file": "05-lao-hac-nghen-cham-s102.wav",
+   "start_s": 22.184,
+   "gap_after_s": 0.7
+  }
+ ],
+ "files": [
+  "/home/hatch/workspace/your_files/Lao-Hac/test-v2-30s-ngang.mp4",
+  "/home/hatch/workspace/your_files/Lao-Hac/test-v2-30s-doc.mp4"
+ ],
+ "note": "Chua QC nghe bang tai nguoi. 03-ong-giao khong dung (mat cuoi, khong hop doan nghen); dong cuoi can mat Lao Hac tu 01-lao-hac."
+}

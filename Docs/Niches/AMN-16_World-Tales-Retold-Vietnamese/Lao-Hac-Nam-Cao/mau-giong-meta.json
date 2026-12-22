@@ -1,0 +1,76 @@
+{
+ "file": "mau-giong.mp3",
+ "duration_s": 30.49,
+ "integrated_lufs": -14.27,
+ "true_peak_dbtp": -1.69,
+ "lra": 1.7,
+ "size_bytes": 733293,
+ "lines": [
+  {
+   "idx": 1,
+   "role": "nguoi-dan",
+   "tag": "hook-giat-nhanh",
+   "voice": "avocado_v2:vd2_smoky_teacup",
+   "speed": 142,
+   "pitch": 1.07,
+   "gain_db": 5,
+   "text": "Một ông lão nghèo, một con chó già, và một lời hứa với đứa con xa quê. Chuyện tưởng nhỏ... mà càng nghe, càng *thắt lòng*!",
+   "tts_text": "Một ông lão nghèo, một con chó già, và một lời hứa với đứa con xa quê. Chuyện tưởng nhỏ... mà càng nghe, càng THẮT LÒNG!",
+   "dur_s": 6.13,
+   "file": "01-nguoi-dan-hook-giat-nhanh.wav"
+  },
+  {
+   "idx": 2,
+   "role": "lao-hac",
+   "tag": "am-ap-voi-cau-vang",
+   "voice": "avocado_v2:magnus",
+   "speed": 112,
+   "pitch": 0.9,
+   "gain_db": 5,
+   "text": "Cậu Vàng ơi, mày ăn đi con. Tao già rồi, nhịn một bữa cũng được. Mày khỏe... mày còn đợi con tao về với tao.",
+   "tts_text": "Cậu Vàng ơi, mày ăn đi con. Tao già rồi, nhịn một bữa cũng được. Mày khỏe... mày còn đợi con tao về với tao.",
+   "dur_s": 6.68,
+   "file": "02-lao-hac-am-ap-voi-cau-vang.wav"
+  },
+  {
+   "idx": 3,
+   "role": "nguoi-dan",
+   "tag": "tram-cham-biem-nhe",
+   "voice": "avocado_v2:vd2_smoky_teacup",
+   "speed": 134,
+   "pitch": 1.04,
+   "gain_db": 5,
+   "text": "Ông nhịn ăn, dành từng đồng giữ mái nhà cho con. Nhưng cơn đói năm ấy... cứ gõ cửa, *không chịu đi*.",
+   "tts_text": "Ông nhịn ăn, dành từng đồng giữ mái nhà cho con. Nhưng cơn đói năm ấy... cứ gõ cửa, KHÔNG CHỊU ĐI.",
+   "dur_s": 5.04,
+   "file": "03-nguoi-dan-tram-cham-biem-nhe.wav"
+  },
+  {
+   "idx": 4,
+   "role": "lao-hac",
+   "tag": "nghen-ngap-ngung",
+   "voice": "avocado_v2:magnus",
+   "speed": 104,
+   "pitch": 0.87,
+   "gain_db": 6,
+   "text": "Tôi... tôi không nỡ đâu, ông giáo ạ. Nó theo tôi bao năm rồi... Bán nó đi, tôi *có lỗi* với nó lắm.",
+   "tts_text": "Tôi... tôi không nỡ đâu, ông giáo ạ. Nó theo tôi bao năm rồi... Bán nó đi, tôi CÓ LỖI với nó lắm.",
+   "dur_s": 6.43,
+   "file": "04-lao-hac-nghen-ngap-ngung.wav"
+  },
+  {
+   "idx": 5,
+   "role": "nguoi-dan",
+   "tag": "hoi-treo-cuoi",
+   "voice": "avocado_v2:vd2_smoky_teacup",
+   "speed": 136,
+   "pitch": 1.05,
+   "gain_db": 5,
+   "text": "Nghe hết chuyện này, bạn sẽ hiểu: có những lời hứa, nghèo đến mấy... người ta cũng *không nỡ bỏ*.",
+   "tts_text": "Nghe hết chuyện này, bạn sẽ hiểu: có những lời hứa, nghèo đến mấy... người ta cũng KHÔNG NỠ BỎ.",
+   "dur_s": 4.81,
+   "file": "05-nguoi-dan-hoi-treo-cuoi.wav"
+  }
+ ],
+ "note": "Chua QC nghe bang tai nguoi; cho chu kenh duyet mau truoc khi nhan toan tap."
+}
