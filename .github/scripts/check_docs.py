@@ -714,7 +714,7 @@ def check_voice_sync_files(target_md=None):
     from check_voice_acting import audit as audit_voice_acting
     from check_voice_sync import validate_voice_sync
 
-    for test_name in ("test_check_voice_sync.py", "test_check_voice_acting.py", "test_gen_elevenlabs_tts.py"):
+    for test_name in ("test_check_voice_sync.py", "test_check_voice_acting.py", "test_gen_elevenlabs_tts.py", "test_check_script_safety.py"):
         tpath = os.path.join(script_dir, test_name)
         if os.path.exists(tpath):
             run = subprocess.run([sys.executable, tpath], capture_output=True, text=True, cwd=ROOT)

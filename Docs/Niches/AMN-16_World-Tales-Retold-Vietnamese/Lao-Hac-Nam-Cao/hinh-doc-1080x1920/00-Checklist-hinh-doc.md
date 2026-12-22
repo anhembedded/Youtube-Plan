@@ -14,12 +14,12 @@ không cắt mép chủ thể (contain trọn), nền blur cùng tranh lấp car
 ## Số lượng
 - [x] Neo nhân vật: 7/7 (Lão Hạc, Cậu Vàng, Ông giáo, Vợ ông giáo, Binh Tư, Con trai, Hàng xóm)
 - [x] Neo bối cảnh: 25/25 (BG01–BG25, phủ 64/64 cảnh)
-- [x] Inset: 13/13 (C05, C08, C21, C22, C28, C32, C33, C40, C42, C45, C50, C59, C63)
+- [x] Inset: 13/13 (SC-05, SC-08, SC-21, SC-22, SC-28, SC-32, SC-33, SC-40, SC-42, SC-45, SC-50, SC-59, SC-63)
 - [x] Tổng 45 hình, tất cả đúng 1080×1920 JPG
 
 ## QC
 - [x] Kiểm kích thước máy: 45/45 = 1080×1920
-- [x] Xem trực quan mẫu 3 loại: neo Lão Hạc, BG08 đêm đèn dầu, inset C63 — nhãn không đè, đáy trống, vùng phụ đề trống
+- [x] Xem trực quan mẫu 3 loại: neo Lão Hạc, BG08 đêm đèn dầu, inset SC-63 — nhãn không đè, đáy trống, vùng phụ đề trống
 - [ ] Chưa QC nghe tai người (hình tĩnh, không áp dụng)
 - [ ] Chờ owner duyệt bộ dọc trước khi nhân toàn tập/dựng video dọc
 
