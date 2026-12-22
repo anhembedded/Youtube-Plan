@@ -20,6 +20,14 @@
 - Kiến thức đóng khung tối đa 2+1 cảnh (cảnh 58 thẻ đúc kết + 62 hỏi khán giả là khung, không giảng bài); truyện là chủ đề.
 - Không dành cho trẻ em + khai AI khi đăng (ghi ở credits cảnh 64 và gói đăng sau này).
 
+### 1b. Chốt phân phối / lộ trình ngôn ngữ (owner chốt 2026-12-23)
+
+- **YouTube:** kênh mới **Truyện Thế Giới (@TruyenTheGioiABC)** — bản dài tiếng Việt đăng tại đây (CTA/credits VO-240/242 đã theo kênh này).
+- **TikTok Việt:** **@thegioitruyencotichvn2** (Thế Giới Truyện Cổ Tích) — bản dọc tiếng Việt.
+- **TikTok Nhật:** **@thegioitruyencotichvn** (世界の童話) — bản dọc tiếng Nhật; **bản Nhật luôn kèm bản tiếng Việt song song** (kịch bản/thoại) để owner duyệt, giao diện cho owner xem giữ tiếng Việt.
+- **Tiếng Anh: chưa vội làm / để sau.** Không sản xuất bản EN ở giai đoạn này; chỉ mở lại khi owner chốt riêng.
+- Thứ tự ưu tiên giữ nguyên: tiếng Việt trước, tiếng Nhật sau, tiếng Anh hoãn. Chưa đăng gì khi owner chưa duyệt tầng 5.
+
 ## 2. Khóa số lượng — đối chiếu 64 cảnh / 242 câu
 
 - **64 cảnh** (01–64), đúng dãy, không thiếu/trùng — đếm máy từ `09-Thoai-64-canh.md`.
@@ -926,5 +934,8 @@ Mỗi cảnh đủ: mục đích/hook, bối cảnh neo, nhân vật + biểu c�
 | [x] | Dừng tầng 5 chờ owner review | Trạng thái đầu file; chưa tầng 6/giọng/render/đăng |
 | [ ] | Owner duyệt tầng 5 | **Chờ owner** — chưa tick thay owner |
 | [x] | Kênh đích đã chốt Truyện Thế Giới @TruyenTheGioiABC | Mục 1 + VO-240/242 — owner chốt 2026-12-23 |
+| [x] | Phân phối: YouTube Truyện Thế Giới, TikTok Việt @thegioitruyencotichvn2, TikTok Nhật @thegioitruyencotichvn | Mục 1b — owner chốt 2026-12-23 |
+| [x] | Bản Nhật kèm tiếng Việt song song để owner duyệt | Mục 1b |
+| [x] | Tiếng Anh chưa vội làm / để sau, không làm EN lúc này | Mục 1b |
 
 **Kết luận cổng script tầng 5:** đủ để owner review. Chưa qua cổng giọng: chưa sinh 242 file giọng, chưa đo thời lượng thật, chưa QC nghe tai người.
