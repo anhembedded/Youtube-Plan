@@ -10,17 +10,28 @@
 - **Nguồn cue:** [Mã take/Tnn đã có, bản đọc tạm hoặc lời/hành động neo khi chưa có tiếng]
 - **Phụ thuộc còn mở:** [Tập tin hoặc quyết định thiếu, trang chịu ảnh hưởng, người hoặc bước xử lý. Ghi điều đã thống nhất riêng với điều cần xác nhận.]
 
+### Phân tích cảnh (bắt buộc trước mọi bố cục)
+
+- **Câu hỏi kịch tính:** [Điều thật sự được đặt cược dưới chủ đề thoại]
+- **Muốn và giấu:** [Mỗi nhân vật muốn gì, giấu hoặc không nói được điều gì]
+- **Dịch chuyển nhận thức:** [Khán giả biết/cảm gì trước cảnh, phải thay đổi gì sau cảnh]
+- **Điểm chuyển cảm xúc:** [Chuyển ở chữ hoặc khoảng lặng nào]
+- **Cấm lặp thoại:** [Điều thoại đã nói đủ, hình và tiếng không được minh họa lại]
+- **Chiến lược hình/tiếng:** [Bổ sung, phản biện, hay giấu thông tin; chỗ show don't tell; bài test tắt tiếng]
+
 ### Hành trình qua các trang
 
 [Dùng cho đoạn có nhiều trang. Ghi chặng và dải trang, câu hỏi hoặc cảm xúc lúc vào, chuyển biến chính và điều người xem mang sang chặng tiếp.]
 
 ## 2. Trang truyện
 
-Lặp khối dưới cho mỗi trang. Mỗi trang có một master hoàn chỉnh và một tệp crop từ master cho mỗi panel.
+Lặp khối dưới cho mỗi trang. Mỗi chuyển cảnh mở bằng một slide toàn cảnh establishing, mỗi trang có một master hoàn chỉnh và một tệp crop từ master cho mỗi panel. Số trang theo chuyển cảm xúc, số grid theo nhiệm vụ kịch tính; không một câu thoại một ô.
 
 ### Trang [PG01] · [Tên nhịp] · [S01 nếu có]
 
+- **Slide toàn cảnh establishing:** [Không gian và nhiệt màu mở cảnh, giữ 2–4 giây, lia/zoom chậm, âm không gian; tái sử dụng bối cảnh đã duyệt nếu hợp]
 - **Chuyển biến:** [Người xem hiểu hoặc cảm thấy gì ở đầu và cuối trang]
+- **Nhiệm vụ từng grid:** [Thiết lập, chuyển, phản ứng, vật chứng, giấu, hoặc giữ lặng; grid không nhiệm vụ thì cắt]
 - **Nhịp kịch bản:** [Bnn, cụm lời hoặc hành động neo, khoảng thời gian đo hoặc tạm tính]
 - **Chọn bố cục vì:** [Ý kể cụ thể cần làm rõ và vì sao ưu tiên toàn cảnh + ô chen, cặp ô xiên, hai mảng đối chiếu có ô nối, lưới đều hoặc toàn trang. Nếu đổi bố cục, người xem hiểu khác ở đâu?]
 - **Bố cục và thứ tự đọc:** [Điểm nhìn đầu tiên, panel chính/phụ, vai trò của mép xiên hoặc ô chồng, khoảng hở, thứ tự mắt đọc và cue tương ứng, vùng chừa chữ hậu kỳ]
