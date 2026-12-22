@@ -50,3 +50,20 @@ Tham khảo chung: liếc xéo (side-eye), mắt cún xin ăn (puppy eyes), nghi
 - [x] Chỉ dùng ở cảnh hài nửa đầu, cắt hẳn từ cảnh 45 trở đi
 - [x] show-meme-cau-vang-quay-bar.mp4 — video show meme kèm nhạc quay bar (1280×720, 11,7 giây, H.264 yuv420p)
 - [ ] Owner duyệt nhạc/show trước khi đưa vào dựng video chính
+
+## Video show phép thuật (làm lại bắt mắt hơn)
+- [x] show-meme-cau-vang-phep-thuat.mp4 — 18 meme, 12,6 giây, 1280×720, 30fps, H.264 High/yuv420p, AAC 192k
+- [x] Hiệu ứng ảo thuật/phép thuật: vòng phép thuật lan tỏa, sparkle sao bay, tia đèn bar xoay, viền glow đổi màu, bóng chromatic hồng/xanh
+- [x] Giật giật theo beat 124 BPM: zoom nảy + rung lắc theo nhịp, xoay thẻ khi vào, flash chuyển cảnh vừa phải
+- [x] Biến hình chuyển cảnh: thẻ co/xoay + crossfade morph sang meme kế
+- [x] Nhạc tự tạo miễn phí tránh bản quyền (nhac-meme-cau-vang-quay-bar.wav), loudness đo -15,30 LUFS / TP -0,71 dB
+- [x] QC: decode scan đạt, trích khung đầu/giữa/cuối xem trực quan (qc-show-phep-thuat.jpg), mặt Cậu Vàng rõ, chữ meme đọc được, không cụt chủ thể
+- [x] Chỉ meme cảnh hài nửa đầu, cắt hẳn từ cảnh 45
+- [ ] Owner duyệt bản phép thuật trước khi đưa vào dựng video chính
+
+## Clip dọc phép thuật + script v3 15 phút (2026-12-23)
+- [x] Clip dọc `show-meme-cau-vang-phep-thuat-doc-1080x1920.mp4`: 18 meme, 12,6 giây, 1080×1920, 30fps, H.264 High/yuv420p, AAC 192k, SHA-256 `74043b0173e9e1da0b83600898642d544984278e585da1bfb785c1e84c82b47b`.
+- [x] Hiệu ứng vòng phép thuật/sparkle/tia đèn bar/glow/chromatic/zoom-rung giật beat/flash; nhạc synth tự tạo 124 BPM tránh bản quyền, đo -15,23 LUFS / TP -0,71 dB.
+- [x] QC decode đạt; khung đầu/giữa/cuối `qc-show-phep-thuat-doc.jpg`: mặt/chữ rõ, thẻ lệch trái né rail phải, đáy trống né caption.
+- [x] Script v3 `05-brief-script-v3-15-phut.md`: 64 cảnh, 3.419 tiếng thoại, ước khoảng 15 phút theo tốc độ bản MP3 cũ; show meme sau cảnh 27, cắt meme từ cảnh 45, quét từ nhạy cảm 0.
+- [ ] Owner duyệt lại v3 trước giọng/ghép/đăng.
