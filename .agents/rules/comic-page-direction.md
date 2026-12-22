@@ -2,6 +2,16 @@
 
 Apply this rule to sequences with an approved page-based motion-comic treatment. Follow the [Constitution](constitution.md), the active channel's editorial and evidence rules, and the art direction bound to the episode.
 
+
+## Scene rhythm: establishing slide, then page (owner direction 2026-12-22)
+
+- Every scene change opens with a full-frame **establishing slide** (no people, or people very distant) held about 2–4 seconds with a slow pan or push-in. It orients the viewer in space and color temperature before any panel appears. Reuse an approved location reference when it fits; generate a new establishing only when the place or light changes materially.
+- Standard scene beat: establishing slide → dominant panel (usually the heroine close-up) → reaction panel → prop/evidence panel → quiet hold → transition to the next establishing by prop, color, or eyeline match.
+- **Grid count follows the story beat, not a fixed template.** Judge by duration, number of emotional turns, and new information: a short breathing scene may be 1–2 panels, a long scene with several turns needs 3 or more. Never hold one static frame for a long scene only because the layout was planned that way. Panels are unequal: the emotional panel is largest.
+- **Smoothness is directed, not decorative.** One page reads as one breath: character eyelines, light direction, and diagonal composition lead the eye in reading order; the next panel answers the previous one. Light stays continuous across panels of one page; color temperature shifts gradually with emotion across scenes.
+- Recurring props carry transitions and change meaning over time (dropped hat → notebook → poem notebook → fan → sewing needle → whisper → oil lamp). Reveal a prop panel only at the cue that names it.
+- Directorial devices to consider per scene: foreground occlusion for depth, cast shadow on a wall, window/door as frame-in-frame, negative space for loneliness, freeze-frame for a fourth-wall break.
+
 ## Design the page
 
 - Treat each screen as a story page. Give it a change the audience can see: a choice, failed expectation, reaction, discovery or consequence. Carry a scene across pages at meaningful changes of attention, action, place or time.
@@ -40,7 +50,7 @@ Record the strongest competing treatment for the opening, main reveal or a dispu
 
 ## Direct assets and motion
 
-- Give every screen one complete page master in its delivery aspect ratio. Write one prompt for the master, specifying the full panel map, static acting, safe crop, art direction and continuity. Keep a clean master with the entire page assembled and leave timed dialogue and captions for the edit.
+- Give every scene an establishing slide plus one complete page master in its delivery aspect ratio. Write one prompt per image, specifying the panel map, static acting, safe crop, art direction and continuity. Keep masters clean (no text, UI, badges, tape, watermarks) and leave timed dialogue, captions, frames and badges for the edit. Reserve the subtitle band in the master; panels must not carry faces, hands, or key props into it.
 - Cut every panel from that approved master. Record the master file/version, measured crop or polygon on the actual artwork, and the derived filename. Treat planned geometry as provisional. If a panel crop blurs, spills into its neighbor or exposes a reveal, revise the master or the framing and regenerate the affected crops from the revised master.
 - For a slanted or overlapping layout, cut the visible silhouette from the same master with a polygon or alpha mask. Record the stacking order, what each overlap covers, and which regions the master never shows. Keep the occluded region masked or show an intentional page background during the reveal. A foreground panel may enter or hold on its final footprint. When an exit exposes pixels absent from the master, change the motion or cut to the assembled page so the edit uses visible source pixels.
 - Verify the angled edge and overlap just before, during and after the cue. Check that the next panel leaks no pixels, the underlying gutter or intentional blank reads correctly, and the completed state registers against the master.
