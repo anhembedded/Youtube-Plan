@@ -31,7 +31,7 @@ Quy tắc: hook giây đầu, người dẫn trục tuyến tính, thoại chỉ
 27. **Chồng đưa vợ ra giao thiệp** — Kim khuyến khích Huyền tiếp Tân. Bố cục: insert vật dụng.
 28. **Vụng trộm bắt đầu** — Cà phê, thư, ánh mắt — ám chỉ. Bố cục: cận mặt.
 29. **Kim khen vợ tân thời** — Châm biếm: rộng đường giao tiếp. Bố cục: thẻ chương/câu hỏi.
-30. **Huyền say men tự do** — Quà, nữ trang, đêm hội. Bố cục: full khung.
+30. **Say men tự do** — Quà, nữ trang, đêm hội. Bố cục: full khung.
 31. **Dấu hiệu bị phát hiện** — Thư lạ, người hầu xì xào. Bố cục: comic 2 panel.
 32. **Kim bắt gặp** — Đối chất 3 lượt thoại, cao trào. Bố cục: comic 3 panel.
 33. **Giáng xuống con sen** — Áo bà ba, xó bếp, mất hết địa vị. Bố cục: insert vật dụng.
@@ -49,7 +49,7 @@ Quy tắc: hook giây đầu, người dẫn trục tuyến tính, thoại chỉ
 45. **Đêm đầu tiên** — Ám chỉ: đèn đỏ, cửa khép, nước mắt sau. Bố cục: insert vật dụng.
 46. **Khách đủ hạng** — Panel khách: quan, thương nhân, học trò. Bố cục: cận mặt.
 47. **Sành sỏi dần** — Huyền học nghề, cười nghề nghiệp. Bố cục: thẻ chương/câu hỏi.
-48. **Tiền và tủi nhục song song** — Đếm tiền, soi gương, lặng. Bố cục: full khung.
+48. **Tiền và tủi nhục** — Đếm tiền, soi gương, lặng. Bố cục: full khung.
 49. **Bệnh và sợ hãi** — Khám bệnh, thuốc, lo âu — tiết chế. Bố cục: comic 2 panel.
 50. **Bạn cũ xa lánh** — Gặp người quen ngoài phố, quay mặt. Bố cục: comic 3 panel.
 51. **Nhớ Nàng Thơ** — Flashback áo dài trắng, đối lập hiện tại. Bố cục: insert vật dụng.
@@ -59,10 +59,10 @@ Quy tắc: hook giây đầu, người dẫn trục tuyến tính, thoại chỉ
 55. **Lời Huyền gửi lại** — Mong chuyện được công bố làm gương. Bố cục: comic 2 panel.
 56. **Quý lặng người** — Nàng Thơ và hiện thực đối diện. Bố cục: comic 3 panel.
 57. **Người kể khép vở** — Câu hỏi xã hội, không giảng đạo. Bố cục: insert vật dụng.
-58. **Thẻ đúc kết** — Bốn chặng đời, một vòng đẩy. Bố cục: cận mặt.
-59. **Hỏi khán giả** — Lỗi ở Huyền, gia đình, hay xã hội?. Bố cục: thẻ chương/câu hỏi.
-60. **Tease series** — Tác phẩm văn học Việt tiếp theo, CTA đăng ký. Bố cục: full khung.
-61. **Đêm mưa phố vắng** — Huyền một mình, đèn đường, quyết định viết vở. Bố cục: comic 2 panel.
-62. **Trang vở cuối** — Chữ run, nước mắt, khép lại đời cũ. Bố cục: comic 3 panel.
-63. **Bình minh Hà Nội** — Phố sáng, người kể cầm vở rời nhà thổ. Bố cục: insert vật dụng.
+58. **Đêm mưa phố vắng** — Phố mưa, cửa đèn đỏ khép, Huyền ở lại bên trong (ảnh dọc `canh-doc-61.webp`). Bố cục: comic 2 panel.
+59. **Trang vở cuối** — Chữ run, nước mắt, khép lại đời cũ (ảnh dọc `canh-doc-62.webp`). Bố cục: comic 3 panel.
+60. **Bình minh Hà Nội** — Phố sáng, người lương thiện đi làm (ảnh dọc `canh-doc-63.webp`). Bố cục: insert vật dụng.
+61. **Thẻ đúc kết** — Bốn chặng đời, một vòng đẩy (ảnh dọc `canh-doc-58.webp`). Bố cục: cận mặt.
+62. **Hỏi khán giả** — Lỗi ở Huyền, gia đình, hay xã hội? (ảnh dọc `canh-doc-59.webp`). Bố cục: thẻ chương/câu hỏi.
+63. **Tease series** — Tác phẩm văn học Việt tiếp theo, CTA đăng ký (ảnh dọc `canh-doc-60.webp`). Bố cục: full khung.
 64. **Credits** — Nguồn, AI disclosure, nhạc gốc, neo nhân vật. Bố cục: cận mặt.

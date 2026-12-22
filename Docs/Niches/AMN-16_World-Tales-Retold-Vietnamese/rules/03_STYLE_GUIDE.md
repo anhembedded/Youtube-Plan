@@ -53,6 +53,21 @@ Trước khi Owner phê duyệt tạo toàn bộ bộ câu thoại (và trước
 
 > **Ranh giới bắt buộc:** Kiểm tra văn bản & STT chỉ chứng minh phần kỹ thuật sạch lỗi; **nghe thử bằng audio thực tế và xác nhận của Owner là bước không thể thay thế**.
 
+### Kiểm tra tự động tầng diễn xuất (`Common` + Profile `AMN-16`)
+
+- **Tầng `Common` (`VA-C01..VA-C06`, dùng chung mọi ngách):** xem nguồn gốc duy nhất tại [`GUIDE_VOICE_ACTING_QA.md`](../../../Documentary-System/common/guides/GUIDE_VOICE_ACTING_QA.md) (nhất quán bảng Vai/Voice ID, sạch `BANNED_TAGS`/SSML/`[pause]`, tách VO–SFX, khớp header tags, báo cáo số liệu không quota cứng, bảo vệ `[NO-HUMOR ZONE]`).
+- **Tầng Ngách `AMN-16` (`--profile amn16`, chỉ áp dụng cho `AMN-16`):**
+
+| Mã | Kiểm tra riêng `AMN-16` | Căn cứ | Mức |
+| :--- | :--- | :--- | :---: |
+| `VA-N16-01` | Đối chiếu tag thực dùng với tập `15` tag đã thử STT trên `eleven_v4` VI (`D-237`; tag mới phải audition & kiểm Scribe STT trước khi khóa) | `Channel/Voice-Acting-and-Sound-Direction.md §3` | `WARN` |
+| `VA-N16-02` | Báo cáo tỷ lệ tag theo dải tham khảo đo từ kho `AMN-16`: **Long** (`≥ 60` câu) ~`25–50%` (thực đo `38.0–38.7%`); **Short** (`< 60` câu) ~`50–85%` (thực đo `63.6–80.0%`) — **chỉ tư vấn, không áp quota cứng** | Đo thực nghiệm 5 tệp `05b` của `AMN-16` (`2026-12-22`) | `WARN` |
+| `VA-N16-03` | Cảnh báo tư vấn khi tag hài (`chuckles`, `sarcastic`, `mischievously`, `excited`) chuyển thẳng sang `[sad]` trong vòng `2` câu mà thiếu đệm (`sober`/`measured`/`thoughtful`/`dryly`) — người duyệt tự cân nhắc bằng tai | Heuristic biên tập `[ED-PRIN-06]` (không phải giới hạn engine) | `WARN` |
+
+```powershell
+python .github/scripts/check_voice_acting.py <path/to/05b_VOICE_PRODUCTION.md> --script <path/to/05_SCRIPT.md> --profile amn16
+```
+
 ---
 
 ## 4. Đạo diễn Cảnh truyện Chuyển động (`CH-8`), Visual QA & QC Bản dựng (`Production-Standard`)

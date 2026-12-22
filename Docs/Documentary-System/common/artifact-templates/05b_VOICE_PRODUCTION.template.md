@@ -34,7 +34,11 @@
 
 #### Stability / Similarity
 - **Giá trị cấu hình:** `Stability [xác nhận theo model/preset Owner duyệt]` · `Similarity [xác nhận theo model/preset Owner duyệt]`
-- **Tác dụng cảm xúc & Ghi chú kỹ thuật:** Giữ ổn định âm sắc giữa các tệp lẻ `D-212`; review mạch diễn xuất theo cụm `3–6` câu liên tục (chỉ dùng `previous_text`/`next_text`/request stitching khi model/API thực tế hỗ trợ; không đưa context vào phần lời được phát âm)
+- **Tác dụng cảm xúc & Ghi chú kỹ thuật:** Giữ ổn định âm sắc giữa các tệp lẻ `D-212`; review mạch diễn xuất theo cụm `3–6` câu liên tục
+
+#### Phương thức sinh audio (`MCP` vs. `Python REST API`)
+- **Giá trị cấu hình:** `Scratch A/B (≤ 10 take): MCP creative_generate_speech` · `Full batch (> 10 câu): Python REST API + Request Stitching (.github/scripts/gen_elevenlabs_tts.py)`
+- **Tác dụng cảm xúc & Ghi chú kỹ thuật:** MCP không hỗ trợ `previous_text`/`next_text`; full batch bắt buộc chạy `--dry-run` trước, chỉ truyền `--execute` sau khi Owner duyệt chi credit (`Tier C`), xuất `manifest.json` + `durations.json`. Với **TTS tiếng Việt (`eleven_v4`)**: không dùng IPA nội tuyến `"/.../"` (`"/pa.ʁi/"` lỗi `2026-12-22`); **từ tiếng Anh / ngoại ngữ / viết tắt luôn dùng phiên âm tiếng Việt** (vd: `CV` → `xi-vi`, `Paris` → `Pa-ri`, `vest` → `vét`), ghi dạng chữ gốc cho phụ đề tại `§2`.
 
 #### Chuẩn xuất & Âm lượng
 - **Giá trị cấu hình:** `44.1 kHz+` WAV/MP3 mono · `0` lỗi giải mã · master `-14 LUFS` ở Tầng 8
@@ -69,6 +73,7 @@ Rà tên, địa danh, số, mã và thuật ngữ dễ nhầm. Ghi cách đọc
 ## 3. Quy ước Điểm dừng, Nhịp thở & Chia lớp Timeline (`SRC-153`, [`GUIDE_VOICEOVER_WRITING.md` §4.3](../guides/GUIDE_VOICEOVER_WRITING.md))
 
 - **Chuẩn gửi model đã cấu hình & Quy tắc Allowlist Tag:**
+  - Kiểm diễn xuất tự động trước khi gen: `python .github/scripts/check_voice_acting.py <05b> --script <05>` (tầng `Common` tại [`GUIDE_VOICE_ACTING_QA.md`](../guides/GUIDE_VOICE_ACTING_QA.md); thêm `--profile <niche>` nếu ngách có profile riêng). Mẫu `Scratch A/B` bắt buộc **phủ đủ mọi nhóm tag thực dùng** (`VA-C07`, kiểm bằng `--audition-ids T01,T02,...` — không bỏ sót `laugh/reaction` hay `humor/wit` nếu tập có dùng), sau đó sàng bằng STT (`Scribe` hoặc Whisper local) rồi Owner nghe `1×`.
   - Nếu gen từng câu sạch (`D-212` `§3b`), giữ `100%` khối văn bản sạch `0` tag `[ ]`; chạy `.github/scripts/strip_voice_tags.py <file> --markdown --check --allow=""` và `.github/scripts/check_voice_sync.py <05b> --script <05>`.
   - Với kênh dùng Audio Tags (`Eleven v4`) ở `§4`, khai báo rõ chuỗi `--allow="..."` đã duyệt trong `03_STYLE_GUIDE.md` và chạy `python3 .github/scripts/check_voice_sync.py <05b> --script <05> --allow="<allowlist>"`.
   - Nếu bật Audio Tags (`Eleven v4`) cho các khối theo Beat ở mục `§4`: giữ **`§3b` (`T01..Tnn`) 100% chữ sạch làm baseline**, khai báo rõ danh sách `--allow="..."` ngay tại đây, **tuyệt đối không dùng** `<break>` SSML, `[pause x.xs]` hay `BANNED_TAGS` trong `strip_voice_tags.py` (`inhales deeply`, `sighs`, `annoyed`, `serious`, `firmly`, `quietly`, `whisper`, `whispers`, `whispering`, `softly`, `hushed` — không dùng thẻ thì thầm hoặc ra lệnh cứng trên giọng documentary; thay `[serious]`/`[quietly]`/`[firmly]` bằng `[sober]`, `[somber]`, `[solemnly]`, `[measured]`, `[conversational]`, `[reflective]` hoặc `[thoughtfully]`), và kiểm đối khớp `AA-22` sau khi bóc tag `[...]` so với `§3b` và `05_SCRIPT.md`. Lưu ý `1` ký tự tag = `1` credit trên `Eleven v4` (`D-006`), lỗi câu nào chỉ gen lại câu đó (`TR-11`).

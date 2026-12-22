@@ -4,7 +4,7 @@
 - **Trạng thái:** 🟡 Draft, chờ owner duyệt (Cổng 1 ở [rules/01 §4](../../../../rules/01_EDITORIAL_RULES.md))
 - **Theo truyện:** *Làm Đĩ* của Vũ Trọng Phụng; kể lại bằng lời mới, không đọc nguyên văn ([hồ sơ nguồn](../../02_SOURCE_DOSSIER.md))
 - **Sản xuất giọng:** [05b_VOICE_PRODUCTION.md](05b_VOICE_PRODUCTION.md)
-- **Số lượng:** 64 cảnh, 242 câu (mỗi câu một tệp giọng), 3075 tiếng. Thời lượng thật chỉ biết khi đo giọng.
+- **Số lượng:** 64 cảnh, 242 câu (mỗi câu một tệp giọng), 3072 tiếng, 138,5 s nghỉ. Tạm tính (`AA-23`): ~`18,1` phút ở `194` tiếng/phút (đo tham chiếu `Trọng Nhân` — `ali-baba`) hoặc ~`23,5` phút ở `145` tiếng/phút; thời lượng thật chỉ biết khi đo giọng.
 
 ## 1. Khác bản trước
 - Tách thoại thành câu ngắn, thêm đối đáp ở các cảnh nút.
@@ -25,7 +25,7 @@
 - **Diễn xuất:** Vào ngay, gấp, rồi hẫng ở chữ “Huyền”.
 - **Lời dẫn `T001` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
   > Đêm ấy, Quý kéo tôi vào một nơi mà người tử tế chỉ dám đi ngang.
-- **Lời dẫn `T002` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
+- **Lời dẫn `T002` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,6 s)
   > Cửa mở. Mũ của nó rơi. Tay nó run.
 - **Lời dẫn `T003` · QUÝ** (`THOẠI` · 3/3 · nghỉ 0,45 s)
   > Huyền?
@@ -50,7 +50,7 @@
 ## Cảnh 03 — Nàng Thơ trường học
 
 - **Bối cảnh:** lớp học, áo dài trắng. **Hình dọc:** `canh-doc-03.webp`
-- **Diễn xuất:** Ấm, hoài niệm, hơi cà khịa chính thằng bạn.
+- **Diễn xuất:** Ấm, hoài niệm, hơi cà khịa chính thằng bạn. (`T010`: **L-cut** từ cuối cảnh 02, giọng Huyền ở phòng nhà thổ đè lên hình lớp học.)
 - **Lời dẫn `T010` · HUYỀN** (`THOẠI` · 1/3 · nghỉ 0,45 s)
   > Muốn kể thì kể từ đầu. Đừng cắt đoạn giữa rồi kết tội em.
 - **Lời dẫn `T011` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
@@ -62,7 +62,7 @@
 - **Lời dẫn `T014` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,45 s)
   > Khổ nỗi, Nàng Thơ chấm mực là để làm toán.
 - **Lời dẫn `T015` · HUYỀN** (`THOẠI` · 2/3 · nghỉ 0,45 s)
-  > Ngày xưa em tưởng đời mình sẽ giống tiểu thuyết. Hóa ra giống thật, chỉ là em đóng vai nhân vật bị tác giả hành cho chết.
+  > Ngày xưa em tưởng đời mình sẽ giống tiểu thuyết. Hóa ra giống thật, chỉ là em đóng vai phụ bị viết cho tả tơi.
 - **Lời dẫn `T016` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
   > Bốn chặng: một đứa trẻ bị bịt mắt. Một thiếu nữ bị thả vào chợ đời không bản đồ.
 - **Lời dẫn `T017` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
@@ -75,7 +75,7 @@
 - **Bối cảnh:** phòng khách nhà ông phán, vợ cả và vợ bé. **Hình dọc:** `canh-doc-04.webp`
 - **Diễn xuất:** Tả nhà như đang dắt khách tham quan, deadpan.
 - **Lời dẫn `T019` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Nhà Huyền giàu. Ông phán làm việc cho Tây, vest thẳng như thước kẻ.
+  > Nhà Huyền giàu. Ông phán làm việc cho Tây, vét thẳng như thước kẻ.
 - **Lời dẫn `T020` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,45 s)
   > Trong nhà có một bà vợ cả giữ lễ giáo, và một bà vợ bé được cưng như khách quý.
 - **Lời dẫn `T021` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,45 s)
@@ -100,7 +100,7 @@
 - **Lời dẫn `T028` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,45 s)
   > Lấy chồng khắc rõ. Câu trả lời dùng được cho mọi câu hỏi, trừ câu hỏi đang hỏi.
 - **Lời dẫn `T029` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Nghĩa là đừng hỏi, cứ nhắm mắt bước vào, ngã thì tự chịu.
+  > Nghĩa là đừng hỏi, cứ nhắm mắt đi tới, ngã thì tự chịu.
 
 ## Cảnh 06 — Bạn bè bàn tán
 
@@ -122,7 +122,7 @@
 - **Lời dẫn `T034` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
   > Sách giáo khoa dạy cô tính diện tích hình thang. Chuyện nhà mình thì không cuốn nào dạy.
 - **Lời dẫn `T035` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,85 s)
-  > Cấm một đứa trẻ đừng hỏi là cách chắc chắn nhất để nó đi tìm câu trả lời ở chỗ khác.
+  > Cấm một đứa trẻ đừng hỏi là cách nhanh nhất để nó đi tìm câu trả lời ở chỗ khác.
 
 ## Cảnh 08 — Hai mặt trong nhà
 
@@ -150,7 +150,7 @@
 - **Lời dẫn `T043` · NGƯỜI DẪN** (`DẪN` · 3/3 · nghỉ 0,45 s)
   > Rồi tân thời ập đến Hà Nội: áo dài ôm eo, giày cao gót, son đỏ, cà phê, khiêu vũ.
 - **Lời dẫn `T044` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Tạp chí Paris truyền tay nhau, giở đến nhàu cả góc.
+  > Tạp chí Pa-ri truyền tay nhau, giở đến nhàu cả góc.
 - **Lời dẫn `T045` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,85 s)
   > Văn minh về đến nơi rồi. Hướng dẫn sử dụng thì chưa kèm theo.
 
@@ -231,7 +231,7 @@
 - **Lời dẫn `T071` · HUYỀN** (`THOẠI` · 2/3 · nghỉ 0,45 s)
   > Thế anh có gì?
 - **Lời dẫn `T072` · LƯU** (`THOẠI` · 1/3 · nghỉ 0,45 s)
-  > Có một điều chắc: tôi không đem cô đổi lấy bất cứ thứ gì.
+  > Có một điều chắc: tôi không đem cô đổi lấy điều gì.
 - **Lời dẫn `T073` · HUYỀN** (`THOẠI` · 1/3 · nghỉ 0,85 s)
   > Vậy là hơn ô tô rồi.
 
@@ -294,7 +294,7 @@
 - **Lời dẫn `T090` · CHA HUYỀN** (`THOẠI` · 2/3 · nghỉ 0,45 s)
   > Cuối tháng này, con về làm dâu nhà cậu Kim.
 - **Lời dẫn `T091` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,45 s)
-  > Cậu Kim nhà giàu, vest Tây, đồng hồ vàng, ô tô riêng. Nói chung là một cái CV biết đi.
+  > Cậu Kim nhà giàu, vét Tây, đồng hồ vàng, ô tô riêng. Nói chung là một cái xi-vi biết đi.
 - **Lời dẫn `T092` · HUYỀN** (`THOẠI` · 3/3 · nghỉ 0,45 s)
   > Cha, con chưa gặp người ta quá hai lần.
 - **Lời dẫn `T093` · CHA HUYỀN** (`THOẠI` · 1/3 · nghỉ 0,45 s)
@@ -316,13 +316,13 @@
 - **Diễn xuất:** [NO-HUMOR] Chậm, thẳng, không tô vẽ.
 - **Lời dẫn `T099` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
   > Huyền viết thư giục Lưu đi ngay trong đêm. Thư đi rồi.
-- **Lời dẫn `T100` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
+- **Lời dẫn `T100` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 1,4 s)
   > Chiều hôm sau, người nhà báo tin: Lưu đã tự kết liễu đời mình.
 - **Lời dẫn `T101` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,45 s)
   > Lá thư của Huyền còn nằm trên bàn anh, chưa bóc.
 - **Lời dẫn `T102` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
   > Xin đừng ai lãng mạn hóa cái chết của một người trẻ.
-- **Lời dẫn `T103` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
+- **Lời dẫn `T103` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 1,6 s)
   > Lưu chết vì tuyệt vọng, vì nghèo, vì bị cả một trật tự xã hội chặn cửa.
 
 ## Cảnh 21 — Tang tóc lặng
@@ -358,7 +358,7 @@
 - **Lời dẫn `T112` · KIM** (`THOẠI` · 2/3 · nghỉ 0,45 s)
   > Cảm ơn các bác. Nhà em là phải chọn người đẹp nhất.
 - **Lời dẫn `T113` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,45 s)
-  > Anh cười như vừa mua được món đẹp nhất chợ.
+  > Anh cười như vừa rước được món đồ ưng nhất chợ.
 - **Lời dẫn `T114` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,85 s)
   > Còn cô dâu, suốt buổi, chỉ nhìn đúng một chỗ trên mặt đất.
 
@@ -386,7 +386,7 @@
 - **Lời dẫn `T121` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,45 s)
   > Anh giới thiệu vợ theo đúng thứ tự anh giới thiệu xe: dáng trước, máy sau.
 - **Lời dẫn `T122` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Huyền được tự do, nhưng là thứ tự do của con chim được sơn vàng rồi thả vào phòng khách cho khách ngắm.
+  > Huyền được tự do, nhưng là thứ tự do của con chim được sơn vàng rồi thả vào phòng khách cho thiên hạ ngắm.
 
 ## Cảnh 26 — Tân xuất hiện
 
@@ -484,7 +484,7 @@
   > Ai bảo tôi ngồi cạnh ông ta? Ai bảo tôi phải cười?
 - **Lời dẫn `T153` · KIM** (`THOẠI` · 1/3 · nghỉ 0,45 s)
   > Tôi bảo cô tiếp khách. Tôi không bảo cô yêu khách.
-- **Lời dẫn `T154` · HUYỀN** (`THOẠI` · 2/3 · nghỉ 0,45 s)
+- **Lời dẫn `T154` · HUYỀN** (`THOẠI` · 2/3 · nghỉ 1,2 s)
   > Anh dặn kỹ quá. Chỉ quên hỏi vợ anh có phải là người không.
 - **Lời dẫn `T155` · KIM** (`THOẠI` · 2/3 · nghỉ 0,45 s)
   > Từ mai cô xuống bếp. Cái nhà này không còn bà chủ nào hết.
@@ -633,7 +633,7 @@
 
 - **Bối cảnh:** phòng nhỏ, đèn đỏ. **Hình dọc:** `canh-doc-45.webp`
 - **Diễn xuất:** [NO-HUMOR] Rất chậm.
-- **Lời dẫn `T196` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
+- **Lời dẫn `T196` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 1,6 s)
   > Đêm đầu tiên, cuốn vở chỉ có một dòng: hôm nay tôi không soi gương.
 
 ## Cảnh 46 — Khách đủ hạng
@@ -641,13 +641,13 @@
 - **Bối cảnh:** bàn trà, khách. **Hình dọc:** `canh-doc-46.webp`
 - **Diễn xuất:** Châm biếm khách, nhịp dồn.
 - **Lời dẫn `T197` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,45 s)
-  > Khách đủ hạng. Ông ban ngày giảng luân lý, ông ban ngày làm thơ về trinh tiết.
+  > Khách đủ hạng. Ông ban ngày giảng luân lý, có ông làm thơ về trinh tiết.
 - **Lời dẫn `T198` · KHÁCH** (`THOẠI` · 2/3 · nghỉ 0,45 s)
   > Cái nhà này là nỗi nhục của phong hóa!
 - **Lời dẫn `T199` · KHÁCH** (`THOẠI` · 1/3 · nghỉ 0,45 s)
   > Cho thêm ấm trà.
 - **Lời dẫn `T200` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,45 s)
-  > Nỗi nhục của phong hóa đóng cửa lúc hai giờ sáng, ông ấy về sau cùng.
+  > “Nỗi nhục của phong hóa” ấy đóng cửa lúc hai giờ sáng, ông ấy về sau cùng.
 - **Lời dẫn `T201` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
   > Ban đêm họ gặp nhau ở đây, và không ai nhận ra ai. Tiện thật.
 
@@ -757,7 +757,7 @@
 
 - **Bối cảnh:** tay người kể giữ vở. **Hình dọc:** `canh-doc-57.webp`
 - **Diễn xuất:** Lặng, nặng.
-- **Lời dẫn `T228` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
+- **Lời dẫn `T228` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 1,5 s)
   > Quý không nhặt mũ. Tôi cầm cuốn vở bằng cả hai tay.
 
 ## Cảnh 58 — Đêm mưa phố vắng

@@ -159,7 +159,7 @@ Rà tên, địa danh, số, mã và thuật ngữ dễ nhầm. Ghi cách đọc
 
 Đối chiếu tài liệu của engine/model và cách triển khai thực tế trước khi dùng thẻ diễn xuất hay cú pháp phát âm. Với ElevenLabs, dùng [TTS Best practices](https://elevenlabs.io/docs/overview/capabilities/text-to-speech/best-practices) và [Pronunciation Dictionaries](https://elevenlabs.io/docs/eleven-creative/products/studio/pronunciation-dictionaries). Nếu chưa xác minh được, dùng chữ sạch và dấu câu, ghi hướng dẫn phát âm riêng và đánh dấu cần nghe. Không coi chỉ dẫn hay từ điển là bằng chứng đã phát âm đúng.
 
-Dùng dấu câu và xuống đoạn cho nhịp tự nhiên. Thẻ diễn xuất chỉ có trong chữ gửi máy khi model xác nhận hỗ trợ và ngách cho phép. Công cụ `strip_voice_tags.py` rà thẻ cấm hoặc thẻ ngoài danh sách cấu hình. Khi ngôn ngữ hoặc model đổi, xác minh lại.
+Dùng dấu câu và xuống đoạn cho nhịp tự nhiên. Thẻ diễn xuất chỉ có trong chữ gửi máy khi model xác nhận hỗ trợ và ngách cho phép. Công cụ `strip_voice_tags.py` rà thẻ cấm hoặc thẻ ngoài danh sách cấu hình; kiểm định diễn xuất tách tầng `Common` vs. `Niche` bằng [`check_voice_acting.py`](../../../../.github/scripts/check_voice_acting.py) theo [`GUIDE_VOICE_ACTING_QA.md`](GUIDE_VOICE_ACTING_QA.md). Khi ngôn ngữ hoặc model đổi, xác minh lại.
 
 #### Nguyên tắc Tách Chữ AI & Khoảng Lặng Dựng (`PAUSE-VS-TIMELINE`):
 1. **Trong khối chữ gửi ElevenLabs:** chỉ giữ văn bản sạch + dấu câu tự nhiên (và thẻ `[ ]` hợp lệ nếu dùng); **tuyệt đối không** để thẻ `[pause 0.8s]`, `[Khoảng lặng 1.5s]`, `<break>` hay ký hiệu `[EMPHASIS]`/`[DROP]` trong text đưa vào TTS.

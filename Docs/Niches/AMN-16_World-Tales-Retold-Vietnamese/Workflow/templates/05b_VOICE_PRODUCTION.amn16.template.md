@@ -19,7 +19,8 @@
 | :--- | :--- | :--- |
 | **Kiểu kể (`Style-Menu`)** | `[K1 (1 giọng kể có biến hóa thoại ngắn) / K2 (nhiều giọng)]` | `[Lý do chọn]` |
 | **Voice Name / ID** | `[Ví dụ: Trọng Nhân - Warm & Deep Storyteller (suTVCcP9E3x5q1uX2iMu) — Chờ chốt / Đã khóa]` | `[Tính cách giọng: bạn kể chuyện hóm hỉnh, ấm nhưng biết lắng xuống]` |
-| **Model & Ngôn ngữ** | `[Ví dụ: eleven_v4 · language_code="vi" · Request Stitching]` | 1 luồng duy nhất trong `§4` (Audio Tags trực tiếp; rút `CLEAN` tự động qua `strip_voice_tags.py --markdown`) |
+| **Model & Ngôn ngữ** | `[Ví dụ: eleven_v4 · language_code="vi" · Request Stitching]` | 1 luồng duy nhất trong `§4` (Audio Tags trực tiếp; rút `CLEAN` tự động qua `strip_voice_tags.py --markdown`). Không nhúng IPA `"/.../"` trong TTS tiếng Việt; từ tiếng Anh/ngoại ngữ luôn dùng phiên âm Việt (`§2`). |
+| **Phương thức sinh audio** | `Scratch A/B (≤ 10 take): MCP` · `Full batch (> 10 câu): .github/scripts/gen_elevenlabs_tts.py` | Full batch dùng Request Stitching (`previous_text`/`next_text`), mặc định `--dry-run`, chỉ `--execute` sau khi Owner duyệt `Tier C`; xuất `manifest.json` + `durations.json` |
 | **Thông số giọng** | `[stability=0.42 · similarity_boost=0.78]` | `[Đủ linh hoạt cho deadpan & hỏi vặn nhưng giữ ổn định màu giọng]` |
 | **Tập Audio Tags đã duyệt** | `[Ví dụ: chuckles,confident,confused,conversational,curious,dryly,excited,measured,mischievously,sad,sarcastic,sober,surprised,thoughtful,warmly]` | **0** thẻ thuộc `BANNED_TAGS`; đã qua audition/STT trên đúng model |
 
@@ -74,9 +75,9 @@
 
 | Kiểm mục | Phương pháp | Kết quả / Trạng thái | Ghi chú thực tế |
 | :--- | :--- | :--- | :--- |
-| Đồng bộ `05` ↔ `05b` & Tag | `check_voice_sync.py` + `strip_voice_tags.py` | `[Chưa chạy / PASS]` | `[Ghi lệnh & output]` |
+| Đồng bộ `05` ↔ `05b` & Diễn xuất | `check_voice_sync.py` + `strip_voice_tags.py` + `check_voice_acting.py --profile amn16` | `[Chưa chạy / PASS]` | `[Ghi lệnh & output]` |
 | Sàng đọc nhầm tag & tên riêng | Scribe STT (`scribe_v2`) trên mẫu đại diện | `[Chưa chạy / 0 tag đọc nhầm]` | `[Liệt kê T-ID đã test]` |
-| Nghe thử thực tế `Scratch A/B` | Owner nghe ghép `1×` các cụm đại diện | `[Chờ Owner nghe]` | `[Đường dẫn preview & điểm cần chỉnh]` |
+| Nghe thử thực tế `Scratch A/B` | Owner nghe ghép `1×` mẫu **phủ đủ mọi nhóm tag (`VA-C07`: `--audition-ids`)** + từ ngoại ngữ | `[Chờ Owner nghe]` | `[Đường dẫn preview, danh sách T-ID đã test & điểm cần chỉnh]` |
 | `8` tiêu chí Voice Quality Gate (`rules/03`) | Đánh giá sau khi nghe audio thật | `[Chờ audio thật]` | `[Cá tính, hài tình huống, meme hợp thời, nhịp punchline, chuyển nghiêm]` |
 | Tổng thời lượng & chi phí thật | Đo `.wav` thực tế + credit đã dùng | `[Chưa đo]` | `[Số file, giây raw, tiếng/phút]` |
 
