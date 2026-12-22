@@ -1,10 +1,9 @@
 # Image Generation Policy — Owner Generates, Assistant Prepares Prompts & References
 
-**Status:** Active (Owner instruction, `2026-12-03`: *"Bạn rule, đưa promt vs image refer cho Owner gen ảnh, gemini ko dc gen"*)
+**Status:** Active (Owner instruction 2026-12-03; delegation updated by Owner 2026-12-22)
 
 ## 1. Hard Rule
-- **The Owner generates images by default.** Assistants prepare the brief and reference files.
-- **Explicit delegation applies to the named batch only.** When the Owner asks an assistant to generate that batch, the assistant follows the same character packet, visual-reference and acceptance rules. Future batches use the default unless the Owner delegates them.
+- **The Owner generates images by default, or delegates a batch to an assistant.** When the Owner delegates generation (for example "gen đi"), the assistant generates that batch directly under the same character packet, visual-reference and acceptance rules, shows the actual images, and reports defects honestly. Delegation covers the named batch and its direct fixes; a new topic needs a new delegation.
 
 ## 2. Assistant Deliverable When an Image Is Needed
 Instead of generating an image, prepare a ready-to-run **Image Generation Brief** for the Owner containing:
@@ -34,6 +33,24 @@ When preparing a YouTube `16:9` Thumbnail or `9:16` Shorts/Reels Cover prompt fo
 3. **Preserve Source Signage & Serials:** When enhancing/relighting real museum or archival photos, instruct *"preserve original museum signage, slogans, and vehicle serial markings verbatim"* (no hallucinated or dropped words).
 4. **Provenance & Disclosure Check:** Require compact honest `ILLUSTRATION` or `MUSEUM PHOTO` badge inside safe zones when stylized/non-archival, and verify niche `Altered content` settings before upload (`Platform-Settings.md`).
 5. **Pre-Publish Acceptance Gate:** Visually inspect returned AI images for exact barrel/feature counts, signage spelling, resolution, and safe-zone clearance; if AI distorts hardware counts or historical signage after retries, composite deterministically in Pillow from raw `VA-*` (§3).
+
+
+### Mandatory anatomy, scale, costume and emotion locks (owner direction 2026-12-22)
+
+- **Anatomy:** realistic proportions, about 7–7.5 head-heights for adults and about 7 for teenagers. Natural head, torso, arms, hands, legs and feet. No doll or anime faces, no oversized eyes, no elongated model legs, no tiny heads.
+- **Scale:** every person in one frame shares one human scale; heads are nearly the same size unless true perspective distance explains the difference. A teenager is never drawn as a small child beside adults, and no adult is a giant beside a teenager.
+- **Costume and age continuity:** outfit matches the character's age and story stage in that scene (a schoolboy wears a white school shirt, not an adult suit; a schoolgirl's áo dài stays modest). State the stage explicitly in the prompt.
+- **Beauty standard:** where the channel art direction calls for an idealized heroine, she is strikingly beautiful (luminous skin, large expressive eyes, delicate oval face, soft rose lips, glossy hair) and the material matches the approved style reference. Beauty never becomes doll-like or sexualized, especially for teenage characters.
+- **Emotion restraint:** composed dignity is the default. Dry eyes, quiet gaze, silence and props carry sadness; tears are reserved for rare emotional peaks. No sappy crying as a default expression.
+- **Prop logic:** a prop exists once. If a hat has fallen, nobody still wears it; if a notebook was placed down, hands and eyelines agree with that action.
+
+### Acceptance gate before delivery
+
+Inspect every generated image at full size before showing or committing it. Check: anatomy and inter-character scale; face identity against anchors; costume age/stage; grid count and reading order; subtitle band clear of faces/hands/key props; no text, letters, numbers, UI, badges or watermarks; prop logic; emotion restraint. Report defects found in the same message as the images. A praised image is not a locked style until the Owner confirms it.
+
+### Binary asset delivery to the repository
+
+The GitHub MCP connector pushes text files only; PNG/WebP binaries are rejected. Plan delivery before generating a batch: commit text (README, plans) by MCP on a branch and merge by PR; deliver images as an optimized WebP set (1920x1080, quality about 90) in a zip for Owner upload into the merged folder, or use an Owner-approved deploy key for direct git push. Never promise a binary push through MCP.
 
 ## 3. Allowed Local Image Processing
 Once the Owner provides the generated image (or when working from existing repository reference assets), the assistant **may** use Python (`Pillow`, `OpenCV`) locally for deterministic post-processing:
