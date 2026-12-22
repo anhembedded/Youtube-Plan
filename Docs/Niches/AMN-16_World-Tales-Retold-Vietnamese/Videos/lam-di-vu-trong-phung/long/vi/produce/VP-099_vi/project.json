@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "VP-099",
+ "name": "lam-di-spike-sc01-07",
+ "niche": "AMN-16",
+ "lang": "vi",
+ "composition": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30
+ },
+ "inputs": {
+  "timeline": "timeline.json",
+  "register": "asset-register.md",
+  "images": "../../images",
+  "sounds": "../../bgm"
+ },
+ "output": "build"
+}
