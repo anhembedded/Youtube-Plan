@@ -10,7 +10,7 @@
 
 1. **Đọc trước khi làm:** trước mỗi tập/video/bài đăng, phải đọc mục lục này + toàn bộ file rule liên quan (mục A + B) trên bản fork mới nhất, ghi ngày/giờ đọc vào hồ sơ tập. Không đọc = chưa được bắt đầu.
 2. **Không bỏ sót vì nhanh:** không được bỏ qua bất kỳ rule nào vì tiến độ, hạn mức hay tiện tay. Thấy rule khó/không áp được thì dừng, báo owner, chờ chốt — không tự ý bỏ.
-3. **Thứ tự ưu tiên khi xung đột:** lệnh mới nhất của owner > Hiến chương `00` (RED-01→06) > rule chuyên đề `01`–`08` > `Workflow/Bang-Rule-AMN16-van-tat.md` > rule ngoài `rules/` ở mục B. Xung đột không tự phân xử được thì hỏi owner, ghi quyết định vào hồ sơ tập.
+3. **Thứ tự ưu tiên khi xung đột:** lệnh mới nhất của owner > Hiến chương `00` (RED-01→06) > rule chuyên đề `01`–`11` > `Workflow/Bang-Rule-AMN16-van-tat.md` > rule ngoài `rules/` ở mục B. Xung đột không tự phân xử được thì hỏi owner, ghi quyết định vào hồ sơ tập.
 4. **Ngoại lệ duy nhất:** chỉ khi owner duyệt rõ ràng cho đúng tập/đúng mục đó, ghi nguyên văn quyết định + ngày vào hồ sơ tập. Ngoại lệ một tập không thành rule cho tập sau.
 5. **Rule mới phát sinh:** viết thành file rule, cập nhật ngay vào mục lục này, push branch fork → PR → tự merge (trừ PR owner dặn không merge); đồng bộ upstream, ghi rõ nếu upstream chưa nhận.
 
@@ -79,6 +79,11 @@
 ### `08` *(đã bỏ `2026-12-22`)* → gộp gọn vào `01_EDITORIAL_RULES.md §6`
 - Bảng từ điển "algospeak" `3.344` dòng cũ đã xóa vì trùng `100%` với `01`, không có URL nguồn chính sách và có gợi ý meme cho tự tử.
 - Thay bằng `4` nguyên tắc chính sách YouTube thật (`EDSA`, [`SRC-21`/`SRC-73`](../../../README.md)) tại `01_EDITORIAL_RULES.md §6`.
+
+### 11_RULE_6_AGENT_TUAN_TU_CHECK_CHEO.md — 6 agent tuần tự check chéo (owner chốt 2026-12-23)
+- Đúng 6 agent, mỗi agent một nhiệm vụ: 1 script tầng 5 → 2 neo/inset/bối cảnh → 3 giọng → 4 storyboard/timeline → 5 dựng test → 6 QC độc lập/đóng gói.
+- Tuần tự tuyệt đối, không song song; agent sau chỉ chạy khi agent trước PASS, phải đọc tài liệu/rule + báo cáo agent trước và check chéo bằng bằng chứng.
+- FAIL là dừng, sửa đúng agent/cổng gây lỗi rồi check lại từ đó; tick kèm bằng chứng; báo tiến độ từng agent; owner duyệt mới đăng.
 
 ## B. Rule nằm ngoài `rules/` — dễ sót
 
