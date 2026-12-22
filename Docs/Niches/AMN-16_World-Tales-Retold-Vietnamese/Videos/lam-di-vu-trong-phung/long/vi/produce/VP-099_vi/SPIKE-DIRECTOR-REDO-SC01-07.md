@@ -61,7 +61,7 @@ Nguyên tắc: đạo diễn cảnh, không minh họa thoại. Mỗi cảnh: ph
 - T006: thêm mỉm cười sắc, bỏ mệt mỏi.
 - T022: trong trẻo hơn, bỏ ngập ngừng thừa.
 - T024: gắt vì sợ, bớt quát.
-Còn lại giữ take hiện có. Chưa gen giọng vì Tier C credit.
+Còn lại giữ take hiện có. Chưa gen giọng vì chờ owner duyệt chi credit.
 
 ## Bổ sung sau review QG-7 (2026-12-22)
 

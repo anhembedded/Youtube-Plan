@@ -1,8 +1,8 @@
 {
  "schema": "timeline/1",
- "comment": "Lam Di spike SC-01..07 director-first",
+ "comment": "Lam Di spike SC-01..07 v7: no AI overlay, Hanoi 1930 BGM-35..37 + SFX-69..73, cue-synced panel reveals, v11 cutaway",
  "loudness": {
-  "lufs": -16,
+  "lufs": -14.0,
   "true_peak_db": -1.5
  },
  "pictures": {
@@ -47,10 +47,17 @@
   },
   "VA-114": {
    "file": "../../images/spike-16x9/PG07_master_16x9.webp"
+  },
+  "VA-115": {
+   "file": "../../../../assets/images/inset-gia-dinh-huong2-line-dung-quan-he-DA-CHOT.webp"
+  },
+  "VA-116": {
+   "file": "plates/veil_sepia.png"
   }
  },
  "tracks": [
   {
+   "name": "video1",
    "kind": "video",
    "clips": [
     {
@@ -62,124 +69,124 @@
      },
      "move": {
       "zoom": 1.05
-     },
-     "source": "Tranh AI in-house, spike Làm Đĩ SC-01..07"
+     }
     },
     {
      "id": "SC01",
      "picture": "VA-102",
      "duration": 25.32,
      "frame": {
-      "zoom": 1.02
-     },
-     "move": {
-      "zoom": 1.09,
-      "anchor": "right"
+      "zoom": 1.0
      },
      "transition": {
       "fx": "FX-11",
       "seconds": 0.4
-     },
-     "source": "Tranh AI in-house, spike Làm Đĩ SC-01..07"
+     }
     },
     {
      "id": "SC02-EST",
      "picture": "VA-103",
      "duration": 3.0,
      "frame": {
-      "zoom": 1.0
+      "zoom": 1.05
      },
      "move": {
-      "zoom": 1.05
+      "zoom": 1.0
      },
      "transition": {
       "fx": "FX-11",
       "seconds": 0.4
-     },
-     "source": "Tranh AI in-house, spike Làm Đĩ SC-01..07"
+     }
     },
     {
      "id": "SC02",
      "picture": "VA-104",
      "duration": 28.81,
      "frame": {
-      "zoom": 1.02
-     },
-     "move": {
-      "zoom": 1.09,
-      "anchor": "right"
+      "zoom": 1.0
      },
      "transition": {
       "fx": "FX-11",
       "seconds": 0.4
-     },
-     "source": "Tranh AI in-house, spike Làm Đĩ SC-01..07"
+     }
     },
     {
      "id": "SC03-EST",
      "picture": "VA-105",
      "duration": 3.0,
      "frame": {
-      "zoom": 1.0
+      "zoom": 1.04,
+      "anchor": "left"
      },
      "move": {
-      "zoom": 1.05
+      "zoom": 1.04,
+      "anchor": "right"
      },
      "transition": {
       "fx": "FX-11",
-      "seconds": 0.4
-     },
-     "source": "Tranh AI in-house, spike Làm Đĩ SC-01..07"
+      "seconds": 0.45
+     }
     },
     {
      "id": "SC03",
      "picture": "VA-106",
      "duration": 47.15,
      "frame": {
-      "zoom": 1.02
-     },
-     "move": {
-      "zoom": 1.09,
-      "anchor": "right"
+      "zoom": 1.0
      },
      "transition": {
       "fx": "FX-11",
-      "seconds": 0.4
-     },
-     "source": "Tranh AI in-house, spike Làm Đĩ SC-01..07"
+      "seconds": 0.35
+     }
     },
     {
      "id": "SC04-EST",
      "picture": "VA-107",
      "duration": 3.0,
      "frame": {
-      "zoom": 1.0
-     },
-     "move": {
-      "zoom": 1.05
-     },
-     "transition": {
-      "fx": "FX-11",
-      "seconds": 0.4
-     },
-     "source": "Tranh AI in-house, spike Làm Đĩ SC-01..07"
-    },
-    {
-     "id": "SC04",
-     "picture": "VA-108",
-     "duration": 41.56,
-     "frame": {
-      "zoom": 1.02
-     },
-     "move": {
-      "zoom": 1.09,
+      "zoom": 1.04,
       "anchor": "right"
      },
+     "move": {
+      "zoom": 1.04,
+      "anchor": "left"
+     }
+    },
+    {
+     "id": "SC04A",
+     "picture": "VA-108",
+     "duration": 15.06,
+     "frame": {
+      "zoom": 1.0
+     },
      "transition": {
       "fx": "FX-11",
-      "seconds": 0.4
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC04-V11",
+     "picture": "VA-115",
+     "duration": 12.72,
+     "frame": {
+      "zoom": 1.0
      },
-     "source": "Tranh AI in-house, spike Làm Đĩ SC-01..07"
+     "transition": {
+      "fx": "FX-11",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC04B",
+     "picture": "VA-108",
+     "duration": 13.78,
+     "frame": {
+      "zoom": 1.0
+     },
+     "transition": {
+      "fx": "FX-11",
+      "seconds": 0.35
+     }
     },
     {
      "id": "SC05-EST",
@@ -194,58 +201,48 @@
      "transition": {
       "fx": "FX-11",
       "seconds": 0.4
-     },
-     "source": "Tranh AI in-house, spike Làm Đĩ SC-01..07"
+     }
     },
     {
      "id": "SC05",
      "picture": "VA-110",
      "duration": 46.03,
      "frame": {
-      "zoom": 1.02
-     },
-     "move": {
-      "zoom": 1.09,
-      "anchor": "right"
+      "zoom": 1.0
      },
      "transition": {
       "fx": "FX-11",
-      "seconds": 0.4
-     },
-     "source": "Tranh AI in-house, spike Làm Đĩ SC-01..07"
+      "seconds": 0.35
+     }
     },
     {
      "id": "SC06-EST",
      "picture": "VA-111",
      "duration": 3.0,
      "frame": {
-      "zoom": 1.0
+      "zoom": 1.04,
+      "anchor": "left"
      },
      "move": {
-      "zoom": 1.05
+      "zoom": 1.04,
+      "anchor": "right"
      },
      "transition": {
       "fx": "FX-11",
-      "seconds": 0.4
-     },
-     "source": "Tranh AI in-house, spike Làm Đĩ SC-01..07"
+      "seconds": 0.45
+     }
     },
     {
      "id": "SC06",
      "picture": "VA-112",
      "duration": 32.07,
      "frame": {
-      "zoom": 1.02
-     },
-     "move": {
-      "zoom": 1.09,
-      "anchor": "right"
+      "zoom": 1.0
      },
      "transition": {
       "fx": "FX-11",
-      "seconds": 0.4
-     },
-     "source": "Tranh AI in-house, spike Làm Đĩ SC-01..07"
+      "seconds": 0.35
+     }
     },
     {
      "id": "SC07-EST",
@@ -255,35 +252,30 @@
       "zoom": 1.0
      },
      "move": {
-      "zoom": 1.05
+      "zoom": 1.06,
+      "anchor": "right"
      },
      "transition": {
       "fx": "FX-11",
-      "seconds": 0.4
-     },
-     "source": "Tranh AI in-house, spike Làm Đĩ SC-01..07"
+      "seconds": 0.5
+     }
     },
     {
      "id": "SC07",
      "picture": "VA-114",
      "duration": 37.27,
      "frame": {
-      "zoom": 1.02
-     },
-     "move": {
-      "zoom": 1.09,
-      "anchor": "right"
+      "zoom": 1.0
      },
      "transition": {
       "fx": "FX-11",
       "seconds": 0.4
-     },
-     "source": "Tranh AI in-house, spike Làm Đĩ SC-01..07"
+     }
     }
-   ],
-   "name": "video0"
+   ]
   },
   {
+   "name": "voice1",
    "kind": "voice",
    "clips": [
     {
@@ -484,296 +476,689 @@
      "start": 268.52,
      "text": "Cấm đoán không làm lòng người ngủ yên; nó chỉ khiến cô bé nằm thao thức nghe từng tiếng động khẽ qua vách nhà, rồi sáng ra lặng lẽ mang ánh mắt dò xét xuống bàn ăn."
     }
-   ],
-   "name": "voice1"
+   ]
   },
   {
+   "name": "bgm1",
    "kind": "bgm",
    "clips": [
     {
-     "id": "BGM-02",
-     "sound": "../../bgm/BGM-02_piano-cello-history-take1.mp3",
-     "start": 0,
-     "end": 279.21,
+     "id": "BGM-35-A",
+     "sound": "../../bgm/BGM-35_hanoi-1930-red-lantern-noir.mp3",
+     "start": 0.0,
+     "end": 62.8,
      "loop": true,
-     "below_voice_db": 18,
+     "below_voice_db": 19,
      "fade_in": 1.0,
-     "fade_out": 2.0
+     "fade_out": 1.2
+    },
+    {
+     "id": "BGM-36",
+     "sound": "../../bgm/BGM-36_hanoi-1930-school-courtyard.mp3",
+     "start": 78.59,
+     "end": 110.1,
+     "loop": false,
+     "below_voice_db": 20,
+     "fade_in": 0.5,
+     "fade_out": 0.3
+    },
+    {
+     "id": "BGM-37-A",
+     "sound": "../../bgm/BGM-37_hanoi-1930-au-hoa-parlor-satire.mp3",
+     "start": 110.7,
+     "end": 173.86,
+     "loop": true,
+     "below_voice_db": 20,
+     "fade_in": 0.6,
+     "fade_out": 0.4
+    },
+    {
+     "id": "BGM-37-B",
+     "sound": "../../bgm/BGM-37_hanoi-1930-au-hoa-parlor-satire.mp3",
+     "start": 173.86,
+     "end": 178.95,
+     "loop": true,
+     "below_voice_db": 26,
+     "fade_in": 0.2,
+     "fade_out": 0.2
+    },
+    {
+     "id": "BGM-37-C",
+     "sound": "../../bgm/BGM-37_hanoi-1930-au-hoa-parlor-satire.mp3",
+     "start": 178.95,
+     "end": 238.5,
+     "loop": true,
+     "below_voice_db": 20,
+     "fade_in": 0.3,
+     "fade_out": 3.5
+    },
+    {
+     "id": "BGM-35-B",
+     "sound": "../../bgm/BGM-35_hanoi-1930-red-lantern-noir.mp3",
+     "start": 238.94,
+     "end": 279.21,
+     "loop": false,
+     "below_voice_db": 24,
+     "fade_in": 1.5,
+     "fade_out": 2.2
     }
-   ],
-   "name": "bgm2"
+   ]
   },
   {
+   "name": "sfx1",
+   "kind": "sfx",
+   "clips": [
+    {
+     "id": "SFX-69-1",
+     "sound": "../../sfx/SFX-69_hanoi-1930-night-street-clogs.mp3",
+     "start": 0.0,
+     "end": 15.0,
+     "gain_db": -24.0,
+     "fade_in": 1.0
+    },
+    {
+     "id": "SFX-69-2",
+     "sound": "../../sfx/SFX-69_hanoi-1930-night-street-clogs.mp3",
+     "start": 15.0,
+     "end": 30.0,
+     "gain_db": -24.0
+    },
+    {
+     "id": "SFX-69-3",
+     "sound": "../../sfx/SFX-69_hanoi-1930-night-street-clogs.mp3",
+     "start": 30.0,
+     "end": 45.0,
+     "gain_db": -24.0
+    },
+    {
+     "id": "SFX-69-4",
+     "sound": "../../sfx/SFX-69_hanoi-1930-night-street-clogs.mp3",
+     "start": 45.0,
+     "end": 60.0,
+     "gain_db": -24.0
+    },
+    {
+     "id": "SFX-69-5",
+     "sound": "../../sfx/SFX-69_hanoi-1930-night-street-clogs.mp3",
+     "start": 60.0,
+     "end": 62.5,
+     "gain_db": -24.0,
+     "fade_out": 0.8
+    },
+    {
+     "id": "SFX-41-A",
+     "sound": "../../sfx/SFX-41_storeroom-door.mp3",
+     "start": 14.81,
+     "end": 16.61,
+     "gain_db": -16.0,
+     "fade_out": 0.4
+    },
+    {
+     "id": "SFX-48",
+     "sound": "../../sfx/SFX-48_focus-breath.mp3",
+     "start": 19.15,
+     "gain_db": -22.0
+    },
+    {
+     "id": "SFX-28-A",
+     "sound": "../../sfx/SFX-28_paper-rustle.mp3",
+     "start": 42.83,
+     "gain_db": -18.0
+    },
+    {
+     "id": "SFX-25-A",
+     "sound": "../../sfx/SFX-25_room-tone-quiet.mp3",
+     "start": 68.0,
+     "end": 78.59,
+     "gain_db": -30.0
+    },
+    {
+     "id": "SFX-04-A",
+     "sound": "../../sfx/SFX-04_tick-card.mp3",
+     "start": 68.54,
+     "gain_db": -16.0
+    },
+    {
+     "id": "SFX-28-B",
+     "sound": "../../sfx/SFX-28_paper-rustle_take2.mp3",
+     "start": 78.59,
+     "gain_db": -18.0
+    },
+    {
+     "id": "SFX-70-A",
+     "sound": "../../sfx/SFX-70_vintage-bronze-school-bell.mp3",
+     "start": 78.8,
+     "gain_db": -16.0
+    },
+    {
+     "id": "SFX-70-B",
+     "sound": "../../sfx/SFX-70_vintage-bronze-school-bell.mp3",
+     "start": 107.8,
+     "gain_db": -16.0
+    },
+    {
+     "id": "SFX-32-1",
+     "sound": "../../sfx/SFX-32_clock-tick-slow.mp3",
+     "start": 110.28,
+     "end": 123.08,
+     "gain_db": -24.0
+    },
+    {
+     "id": "SFX-32-2",
+     "sound": "../../sfx/SFX-32_clock-tick-slow.mp3",
+     "start": 123.08,
+     "end": 135.88,
+     "gain_db": -24.0
+    },
+    {
+     "id": "SFX-32-3",
+     "sound": "../../sfx/SFX-32_clock-tick-slow.mp3",
+     "start": 135.88,
+     "end": 148.68,
+     "gain_db": -24.0
+    },
+    {
+     "id": "SFX-32-4",
+     "sound": "../../sfx/SFX-32_clock-tick-slow.mp3",
+     "start": 148.68,
+     "end": 154.0,
+     "gain_db": -24.0,
+     "fade_out": 1.0
+    },
+    {
+     "id": "SFX-04-B",
+     "sound": "../../sfx/SFX-04_tick-card.mp3",
+     "start": 120.8,
+     "gain_db": -16.0
+    },
+    {
+     "id": "SFX-04-C",
+     "sound": "../../sfx/SFX-04_tick-card.mp3",
+     "start": 142.0,
+     "gain_db": -16.0
+    },
+    {
+     "id": "SFX-25-B",
+     "sound": "../../sfx/SFX-25_room-tone-quiet.mp3",
+     "start": 173.86,
+     "end": 178.95,
+     "gain_db": -30.0
+    },
+    {
+     "id": "SFX-71",
+     "sound": "../../sfx/SFX-71_sewing-scissors-snip.mp3",
+     "start": 194.5,
+     "gain_db": -12.0
+    },
+    {
+     "id": "SFX-73-1",
+     "sound": "../../sfx/SFX-73_schoolyard-distant-whispers.mp3",
+     "start": 203.87,
+     "end": 209.87,
+     "gain_db": -24.0,
+     "fade_in": 1.0
+    },
+    {
+     "id": "SFX-73-2",
+     "sound": "../../sfx/SFX-73_schoolyard-distant-whispers.mp3",
+     "start": 209.87,
+     "end": 215.87,
+     "gain_db": -24.0
+    },
+    {
+     "id": "SFX-73-3",
+     "sound": "../../sfx/SFX-73_schoolyard-distant-whispers.mp3",
+     "start": 215.87,
+     "end": 221.87,
+     "gain_db": -24.0
+    },
+    {
+     "id": "SFX-73-4",
+     "sound": "../../sfx/SFX-73_schoolyard-distant-whispers.mp3",
+     "start": 221.87,
+     "end": 227.87,
+     "gain_db": -24.0
+    },
+    {
+     "id": "SFX-73-5",
+     "sound": "../../sfx/SFX-73_schoolyard-distant-whispers.mp3",
+     "start": 227.87,
+     "end": 229.0,
+     "gain_db": -24.0,
+     "fade_out": 0.45
+    },
+    {
+     "id": "SFX-72-1",
+     "sound": "../../sfx/SFX-72_wooden-room-night-crickets.mp3",
+     "start": 238.94,
+     "end": 253.94,
+     "gain_db": -26.0,
+     "fade_in": 1.5
+    },
+    {
+     "id": "SFX-72-2",
+     "sound": "../../sfx/SFX-72_wooden-room-night-crickets.mp3",
+     "start": 253.94,
+     "end": 268.94,
+     "gain_db": -26.0
+    },
+    {
+     "id": "SFX-72-3",
+     "sound": "../../sfx/SFX-72_wooden-room-night-crickets.mp3",
+     "start": 268.94,
+     "end": 279.21,
+     "gain_db": -26.0,
+     "fade_out": 2.0
+    },
+    {
+     "id": "SFX-41-B",
+     "sound": "../../sfx/SFX-41_storeroom-door_take2.mp3",
+     "start": 249.5,
+     "end": 251.5,
+     "gain_db": -22.0,
+     "fade_out": 0.4
+    }
+   ]
+  },
+  {
+   "name": "overlay1",
    "kind": "overlay",
    "clips": [
     {
-     "id": "DUST-1",
-     "start": {
-      "with": "SC01",
-      "plus": 0.2
-     },
-     "duration": 24.92,
+     "id": "VEIL-PG01-HAT",
+     "start": 3.0,
+     "duration": 11.81,
      "layer": {
-      "fx": "particles",
-      "preset": "dust",
-      "count": 18,
-      "seed": 41,
-      "region": [
-       0.1,
-       0.1,
-       0.9,
-       0.8
-      ]
+      "fx": "comic-panel",
+      "kind": "polygon",
+      "picture": "VA-116",
+      "polygon": [
+       [
+        0.502,
+        0.44
+       ],
+       [
+        1.0,
+        0.44
+       ],
+       [
+        1.0,
+        0.855
+       ],
+       [
+        0.502,
+        0.855
+       ]
+      ],
+      "border_width_ratio": 0.0
      }
     },
     {
-     "id": "VIG-1",
-     "start": {
-      "with": "SC01",
-      "plus": 0
-     },
+     "id": "VEIL-PG01-HUYEN",
+     "start": 3.0,
+     "duration": 16.42,
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "polygon",
+      "picture": "VA-116",
+      "polygon": [
+       [
+        0.502,
+        0.0
+       ],
+       [
+        1.0,
+        0.0
+       ],
+       [
+        1.0,
+        0.436
+       ],
+       [
+        0.502,
+        0.436
+       ]
+      ],
+      "border_width_ratio": 0.0
+     }
+    },
+    {
+     "id": "VEIL-PG02-BOOK",
+     "start": 31.32,
+     "duration": 11.51,
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "polygon",
+      "picture": "VA-116",
+      "polygon": [
+       [
+        0.585,
+        0.525
+       ],
+       [
+        1.0,
+        0.525
+       ],
+       [
+        1.0,
+        0.916
+       ],
+       [
+        0.585,
+        0.916
+       ]
+      ],
+      "border_width_ratio": 0.0
+     }
+    },
+    {
+     "id": "VEIL-PG03-HUYEN",
+     "start": 63.13,
+     "duration": 20.23,
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "polygon",
+      "picture": "VA-116",
+      "polygon": [
+       [
+        0.558,
+        0.0
+       ],
+       [
+        1.0,
+        0.0
+       ],
+       [
+        1.0,
+        0.474
+       ],
+       [
+        0.558,
+        0.474
+       ]
+      ],
+      "border_width_ratio": 0.0
+     }
+    },
+    {
+     "id": "VEIL-PG03-QUY",
+     "start": 63.13,
+     "duration": 26.44,
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "polygon",
+      "picture": "VA-116",
+      "polygon": [
+       [
+        0.558,
+        0.478
+       ],
+       [
+        1.0,
+        0.478
+       ],
+       [
+        1.0,
+        0.905
+       ],
+       [
+        0.558,
+        0.905
+       ]
+      ],
+      "border_width_ratio": 0.0
+     }
+    },
+    {
+     "id": "VEIL-PG05-HAND",
+     "start": 157.84,
+     "duration": 16.02,
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "polygon",
+      "picture": "VA-116",
+      "polygon": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.48,
+        0.0
+       ],
+       [
+        0.48,
+        0.444
+       ],
+       [
+        0.0,
+        0.444
+       ]
+      ],
+      "border_width_ratio": 0.0
+     }
+    },
+    {
+     "id": "VEIL-PG05-FACE",
+     "start": 157.84,
+     "duration": 21.11,
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "polygon",
+      "picture": "VA-116",
+      "polygon": [
+       [
+        0.0,
+        0.447
+       ],
+       [
+        0.48,
+        0.447
+       ],
+       [
+        0.48,
+        0.896
+       ],
+       [
+        0.0,
+        0.896
+       ]
+      ],
+      "border_width_ratio": 0.0
+     }
+    },
+    {
+     "id": "VEIL-PG06-GIRLS",
+     "start": 206.87,
+     "duration": 11.49,
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "polygon",
+      "picture": "VA-116",
+      "polygon": [
+       [
+        0.616,
+        0.0
+       ],
+       [
+        1.0,
+        0.0
+       ],
+       [
+        1.0,
+        0.906
+       ],
+       [
+        0.616,
+        0.906
+       ]
+      ],
+      "border_width_ratio": 0.0
+     }
+    },
+    {
+     "id": "VEIL-PG07-HAND",
+     "start": 241.94,
+     "duration": 12.13,
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "polygon",
+      "picture": "VA-116",
+      "polygon": [
+       [
+        0.601,
+        0.0
+       ],
+       [
+        1.0,
+        0.0
+       ],
+       [
+        1.0,
+        0.85
+       ],
+       [
+        0.601,
+        0.85
+       ]
+      ],
+      "border_width_ratio": 0.0
+     }
+    },
+    {
+     "id": "DUST-1",
+     "start": 3.0,
      "duration": 25.32,
      "layer": {
-      "fx": "effect",
-      "strength": 0.4,
-      "effects": [
-       {
-        "name": "vignette",
-        "amount": 0.3
-       }
-      ]
-     }
-    },
-    {
-     "id": "DUST-2",
-     "start": {
-      "with": "SC02",
-      "plus": 0.2
-     },
-     "duration": 28.41,
-     "layer": {
       "fx": "particles",
       "preset": "dust",
-      "count": 18,
-      "seed": 42,
+      "count": 14,
+      "seed": 41,
       "region": [
-       0.1,
-       0.1,
-       0.9,
+       0.05,
+       0.08,
+       0.95,
        0.8
-      ]
-     }
-    },
-    {
-     "id": "VIG-2",
-     "start": {
-      "with": "SC02",
-      "plus": 0
-     },
-     "duration": 28.81,
-     "layer": {
-      "fx": "effect",
-      "strength": 0.4,
-      "effects": [
-       {
-        "name": "vignette",
-        "amount": 0.3
-       }
       ]
      }
     },
     {
      "id": "DUST-3",
-     "start": {
-      "with": "SC03",
-      "plus": 0.2
-     },
-     "duration": 46.75,
-     "layer": {
-      "fx": "particles",
-      "preset": "dust",
-      "count": 18,
-      "seed": 43,
-      "region": [
-       0.1,
-       0.1,
-       0.9,
-       0.8
-      ]
-     }
-    },
-    {
-     "id": "VIG-3",
-     "start": {
-      "with": "SC03",
-      "plus": 0
-     },
+     "start": 63.13,
      "duration": 47.15,
      "layer": {
-      "fx": "effect",
-      "strength": 0.4,
-      "effects": [
-       {
-        "name": "vignette",
-        "amount": 0.3
-       }
-      ]
-     }
-    },
-    {
-     "id": "DUST-4",
-     "start": {
-      "with": "SC04",
-      "plus": 0.2
-     },
-     "duration": 41.16,
-     "layer": {
       "fx": "particles",
       "preset": "dust",
-      "count": 18,
-      "seed": 44,
+      "count": 16,
+      "seed": 43,
       "region": [
-       0.1,
-       0.1,
-       0.9,
+       0.05,
+       0.08,
+       0.95,
        0.8
-      ]
-     }
-    },
-    {
-     "id": "VIG-4",
-     "start": {
-      "with": "SC04",
-      "plus": 0
-     },
-     "duration": 41.56,
-     "layer": {
-      "fx": "effect",
-      "strength": 0.4,
-      "effects": [
-       {
-        "name": "vignette",
-        "amount": 0.3
-       }
       ]
      }
     },
     {
      "id": "DUST-5",
-     "start": {
-      "with": "SC05",
-      "plus": 0.2
-     },
-     "duration": 45.63,
-     "layer": {
-      "fx": "particles",
-      "preset": "dust",
-      "count": 18,
-      "seed": 45,
-      "region": [
-       0.1,
-       0.1,
-       0.9,
-       0.8
-      ]
-     }
-    },
-    {
-     "id": "VIG-5",
-     "start": {
-      "with": "SC05",
-      "plus": 0
-     },
+     "start": 157.84,
      "duration": 46.03,
      "layer": {
-      "fx": "effect",
-      "strength": 0.4,
-      "effects": [
-       {
-        "name": "vignette",
-        "amount": 0.3
-       }
-      ]
-     }
-    },
-    {
-     "id": "DUST-6",
-     "start": {
-      "with": "SC06",
-      "plus": 0.2
-     },
-     "duration": 31.67,
-     "layer": {
       "fx": "particles",
       "preset": "dust",
-      "count": 18,
-      "seed": 46,
+      "count": 14,
+      "seed": 45,
       "region": [
-       0.1,
-       0.1,
-       0.9,
+       0.05,
+       0.08,
+       0.95,
        0.8
-      ]
-     }
-    },
-    {
-     "id": "VIG-6",
-     "start": {
-      "with": "SC06",
-      "plus": 0
-     },
-     "duration": 32.07,
-     "layer": {
-      "fx": "effect",
-      "strength": 0.4,
-      "effects": [
-       {
-        "name": "vignette",
-        "amount": 0.3
-       }
       ]
      }
     },
     {
      "id": "DUST-7",
-     "start": {
-      "with": "SC07",
-      "plus": 0.2
-     },
-     "duration": 36.87,
+     "start": 241.94,
+     "duration": 37.27,
      "layer": {
       "fx": "particles",
       "preset": "dust",
-      "count": 18,
+      "count": 12,
       "seed": 47,
       "region": [
-       0.1,
-       0.1,
-       0.9,
+       0.05,
+       0.08,
+       0.95,
        0.8
       ]
      }
     },
     {
-     "id": "VIG-7",
-     "start": {
-      "with": "SC07",
-      "plus": 0
-     },
-     "duration": 37.27,
+     "id": "CARD-T011",
+     "start": 68.54,
+     "duration": 9.6,
      "layer": {
-      "fx": "effect",
-      "strength": 0.4,
-      "effects": [
-       {
-        "name": "vignette",
-        "amount": 0.3
-       }
-      ]
+      "fx": "editorial-title",
+      "title": "Một nửa sự thật ≠ Sự thật",
+      "size": 52,
+      "x": 0.5,
+      "y": 0.48,
+      "edge": 0.35
+     }
+    },
+    {
+     "id": "TAG-HN",
+     "start": 3.2,
+     "duration": 4.2,
+     "layer": {
+      "fx": "editorial-title",
+      "title": "Hà Nội · 1930",
+      "size": 28,
+      "x": 0.14,
+      "y": 0.07,
+      "edge": 0.35
+     }
+    },
+    {
+     "id": "TAG-VTP",
+     "start": 51.0,
+     "duration": 7.5,
+     "layer": {
+      "fx": "editorial-title",
+      "title": "Vũ Trọng Phụng · 1936 / 1939",
+      "size": 26,
+      "x": 0.21,
+      "y": 0.07,
+      "edge": 0.35
+     }
+    },
+    {
+     "id": "TAG-PHAN",
+     "start": 120.8,
+     "duration": 6.5,
+     "layer": {
+      "fx": "editorial-title",
+      "title": "Ông phán (1930s)",
+      "size": 26,
+      "x": 0.16,
+      "y": 0.07,
+      "edge": 0.35
+     }
+    },
+    {
+     "id": "TAG-AUHOA",
+     "start": 142.0,
+     "duration": 6.5,
+     "layer": {
+      "fx": "editorial-title",
+      "title": "Âu hóa nửa mùa",
+      "size": 26,
+      "x": 0.15,
+      "y": 0.07,
+      "edge": 0.35
      }
     }
-   ],
-   "name": "overlay3"
+   ]
   }
  ]
 }

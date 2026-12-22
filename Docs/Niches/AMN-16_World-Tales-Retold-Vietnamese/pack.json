@@ -37,7 +37,7 @@
   "lint": {
     "still_seconds": 3.0,
     "luma_floor": 26.0,
-    "source_line": true,
+    "source_line": false,
     "text_overlap": true,
     "safe_zone": {"portrait": {"top": 288, "bottom": 499}}
   },

@@ -21,7 +21,7 @@ Kết luận: **CONDITIONAL (REVISE)** — ý đồ đạo diễn đúng hướn
 | 5 | PG01 v6 | Dải đáy tối đặc, cắt chân nhân vật | Hai người đàn ông bị cắt dưới gối bởi dải nâu đen | Minor | Đọc phụ đề tốt nhưng nặng khung | Giữ nếu vidkit đặt phụ đề trong dải; ghi rõ chủ đích |
 | 6 | PG03 v6 | Eyeline Huyền–Quý chưa nối | Huyền nhìn lên phải, Quý nhìn lên trái nhưng không gặp nhau | Minor | Cảm xúc si mê vẫn đọc được qua vở thơ | Khi crop/motion, lia mắt Huyền sang ô Quý |
 | 7 | Tài liệu âm thanh | Chưa có motif/stock/cue id | Chỉ mô tả ý đồ tiếng từng cảnh | Minor | Chờ dựng được, không chặn idea stage | Bổ sung 06b cue map trước animatic |
-| 8 | Giọng T003,T006,T022,T024 | Take chưa gen lại | Tài liệu ghi chờ owner duyệt credit | Chờ giọng | Không phải defect idea stage | Owner duyệt Tier C rồi nghe kiểm 1× |
+| 8 | Giọng T003,T006,T022,T024 | Take chưa gen lại | Tài liệu ghi chờ owner duyệt credit | Chờ giọng | Không phải defect idea stage | Owner duyệt chi credit rồi nghe kiểm 1× |
 
 ## Điểm đạt
 Đạo diễn cảnh thay minh họa thoại; establishing mỗi chuyển cảnh; grid theo nhiệm vụ 3/3/2; logic mũ rơi đã hết thừa; Huyền đẹp, điềm tĩnh, mắt khô; master sạch chữ/UI.
