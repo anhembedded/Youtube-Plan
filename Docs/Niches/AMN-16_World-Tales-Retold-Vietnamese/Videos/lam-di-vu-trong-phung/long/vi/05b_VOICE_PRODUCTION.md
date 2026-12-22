@@ -1,8 +1,8 @@
 # 05b — Hồ sơ Sản xuất Giọng đọc · Làm Đĩ (Single-Stream · Audio Tags)
 
 - **Video:** Làm Đĩ (`lam-di-vu-trong-phung`), bản dài 16:9, tiếng Việt
-- **Ngày cập nhật:** 2026-12-22 (đồng bộ `05_SCRIPT.md` Rev 3)
-- **Trạng thái:** 🟡 Draft Rev 3. **Chưa sinh âm thanh full batch**; chi tiền tạo giọng cần owner duyệt.
+- **Ngày cập nhật:** 2026-12-22 (đồng bộ `05_SCRIPT.md` Rev 3 + chỉnh đạo diễn `SC-01..08`)
+- **Trạng thái:** 🟡 Draft Rev 3 (đang duyệt `SC-01..08`). **Chưa sinh âm thanh full batch**; chi tiền tạo giọng cần owner duyệt.
 - **Kịch bản đối chiếu:** [05_SCRIPT.md](05_SCRIPT.md) Rev 3, đồng bộ 1:1 mọi `T-ID` (`T001–T232`)
 - **Nhật ký meme:** chưa làm (chờ Owner xác nhận miễn trừ `MF-nn` tại `HG-1`)
 
@@ -12,53 +12,67 @@
 
 - **Kiểu kể:** K2, nhiều giọng, mỗi vai một giọng khóa cho cả tập (rules/01 §4).
 - **Model:** `eleven_v4`, `language_code="vi"`, mỗi câu một tệp (D-212).
-- **Phương thức sinh audio:** `Scratch A/B (≤ 10 take)` → MCP `creative_generate_speech` (đã test `2026-12-22`, flow `Q2XVzYS5jrMydhY4NCl6`). `Full batch (232 câu)` → **Python REST API + Request Stitching** (`previous_text`/`next_text` cùng vai/cùng cảnh) bằng [`.github/scripts/gen_elevenlabs_tts.py`](../../../../../../../.github/scripts/gen_elevenlabs_tts.py) (mặc định `--dry-run`, chỉ `--execute` sau khi Owner chốt Voice ID & duyệt `Tier C`).
+- **Phương thức sinh audio:** `Scratch A/B / Audition (≤ 10 take)` → MCP `creative_generate_speech` (giảm `50%` launch discount). `Spike SC-01..07 (33 câu)` / `Full batch (232 câu)` → **Python REST API + Request Stitching** (`previous_text`/`next_text` cùng vai/cùng cảnh) bằng [`.github/scripts/gen_elevenlabs_tts.py`](../../../../../../../.github/scripts/gen_elevenlabs_tts.py) với `--voice-map` [voices.json](voices.json) (mặc định xuất `mp3_44100_192`; nếu dùng `.wav` trong `§4` thì khai `--output-format` hoặc chuyển đổi `ffmpeg` sang PCM khi dựng).
 - **Thông số đề xuất:** `stability=0.42`, `similarity_boost=0.78`; không gửi `style`, `speed`, SSML.
-- **Audio Tags dùng (14 loại, 98/232 câu = 42.2%):** chuckles, confident, confused, curious, dryly, excited, measured, mischievously, sad, sarcastic, sober, surprised, thoughtful, warmly.
-- **Voice ID:** chưa chốt cho vai nào. Owner chọn sau khi nghe mẫu (lưu ý: bản `short` đã chọn `Dam`, `Trinh`, `Huong` — chờ Owner xác nhận dùng chung hay chọn `Trọng Nhân` làm `NGƯỜI DẪN`).
+- **Audio Tags dùng (14 loại, 105/232 câu = 45.3%):** chuckles, confident, confused, curious, dryly, excited, measured, mischievously, sad, sarcastic, sober, surprised, thoughtful, warmly.
+- **Voice ID:** đã chốt `4` vai cho spike `SC-01..07` (`2026-12-22`, lưu tại [voices.json](voices.json); **`NGƯỜI DẪN` chuyển sang `Minh Khoi – Natural Storyteller`** vì `Trọng Nhân` nghe quá chuyên nghiệp/mất tự nhiên); `8` vai còn lại chờ Owner chọn sau khi duyệt spike.
 
 | Vai | Chất giọng cần tìm | Màu phụ đề | Voice ID |
 | :--- | :--- | :--- | :--- |
-| NGƯỜI DẪN | nam trầm, kể phóng sự, deadpan, nhịp rõ (`128` câu) | trắng, nhấn vàng | Chưa chốt |
-| HUYỀN | nữ, trong trẻo ở đầu, khàn mệt về cuối (`49` câu) | hồng | Chưa chốt |
-| QUÝ | nam, ngập ngừng (`7` câu) | xanh dương | Chưa chốt |
+| NGƯỜI DẪN | nam trẻ Bắc tự nhiên, kể như bạn thân, đúng tuổi bạn Quý (`128` câu) | trắng, nhấn vàng | `dav7nvaxqXX8sgyuguxt` |
+| HUYỀN | nữ, trong trẻo ở đầu, khàn mệt về cuối (`49` câu) | hồng | `SlIbvAdjmZF2ISXRI3SJ` |
+| QUÝ | nam, ngập ngừng (`7` câu) | xanh dương | `iR5k1BKfxyFKNJ628A79` |
 | LƯU | nam trẻ, chân thành, nói nhỏ nhẹ (`6` câu) | xanh lá | Chưa chốt |
 | KIM | nam, tự mãn, lạnh khi giận (`11` câu) | cam | Chưa chốt |
 | TÂN | nam, ngọt, trơn tru (`7` câu) | tím | Chưa chốt |
 | CHA HUYỀN | nam trung niên, gia trưởng (`5` câu) | nâu | Chưa chốt |
-| MẸ HUYỀN | nữ trung niên, lễ giáo (`4` câu) | xám | Chưa chốt |
+| MẸ HUYỀN | nữ trung niên, lễ giáo (`4` câu) | xám | `W1EobEchs73BviCXuqmA` |
 | BÀ CHỦ | nữ, thực dụng, đanh mà ngọt (`5` câu) | đỏ | Chưa chốt |
 | BẠN GÁI | nữ tân thời, lanh (`4` câu) | xanh ngọc | Chưa chốt |
 | KHÁCH | vai phụ (nam trung niên, đạo mạo/rộn ràng) · `T103, T186, T187` | xám nhạt | Chưa chốt |
 | NGƯỜI HẦU | vai phụ (nhỏ nhẹ, rụt rè) · `T136, T147, T169` | xám nhạt | Chưa chốt |
 
+*(Tên giọng đã chốt cho spike `SC-01..07`: `NGƯỜI DẪN` = `Minh Khoi – Natural Storyteller`, `HUYỀN` = `Ngọc Huyền - Warm & Expressive Voice`, `QUÝ` = `Hoàng Sơn - Nhẹ nhàng & Ấm áp`, `MẸ HUYỀN` = `Ms Quin - ceo beauty pro`.)*
+
 ### 1b. Chỉ đạo tổng thể
-Người dẫn là bạn học cũ của Quý: hóm, khô, thương người, giải nghĩa bối cảnh `1930` tự nhiên như đang kể cho bạn nghe chứ không giảng bài. Cười nảy ra từ tình huống giả đạo đức. Cảnh `20, 21, 42, 45, 56` là vùng không đùa (`[NO-HUMOR ZONE]`): giọng thẳng và chậm, không gắn thẻ cười. Nhạc không át lời.
+Người dẫn là bạn học cũ của Quý: hóm, khô, thương người, giải nghĩa bối cảnh `1930` tự nhiên như đang kể cho bạn nghe chứ không giảng bài. Cười nảy ra từ tình huống giả đạo đức. **`T011` (`SC-03`)** là cú **phá bức tường thứ 4** (ngắt nhạc/tạp âm, giọng *close-mic dry*, *freeze frame*). Cảnh `20, 21, 42, 45, 56` là vùng không đùa (`[NO-HUMOR ZONE]`): giọng thẳng và chậm, không gắn thẻ cười. Nhạc không át lời.
 
 ---
 
 ## 2. Phát âm
 - `Huyền`, `Quý`, `Lưu`, `Kim`, `Tân`: tên người, đọc đúng thanh điệu; nghe kiểm `Tân` ở cảnh `26` để không lẫn với “tân thời”.
-- `Vũ Trọng Phụng`: đọc đủ ba tiếng, nghe kiểm ở `T008` và `T232`.
+- `Vũ Trọng Phụng`: đọc đủ ba tiếng, nghe kiểm ở `T009` và `T232`.
 - `Sài Gòn`, `Hà Nội`, `Pháp`: địa danh chuẩn tiếng Việt.
 - `Ai`: là đại từ, không đọc như “AI”.
-- **Quy định phiên âm ngoại ngữ (`Owner chốt 2026-12-22`, `eleven_v4` VI):** không nhúng IPA `"/.../"` (`"/pa.ʁi/"` bị lỗi); mọi từ tiếng Anh, từ mượn và từ viết tắt ngoại ngữ trong TTS tiếng Việt **luôn dùng phiên âm tiếng Việt** (khi xuất phụ đề `.srt` có thể đổi lại dạng chữ hiển thị chuẩn):
-  - `CV` (`T085`) → **`xi-vi`** (đã nghe `1×` PASS với `Trọng Nhân`).
-  - `Paris` (`T041`) → **`Pa-ri`**.
-  - `vest` (`T017`, `T085`) → **`vét`**.
-- **Kết quả nghe `1×` Scratch A/B (`2026-12-22`, `Trọng Nhân`, flow `Q2XVzYS5jrMydhY4NCl6`):** `[dryly]`, `[thoughtful]`, `[warmly]`, `[chuckles]`, `[mischievously]`, `[sarcastic]` **PASS** bằng tai Owner (trên câu Rev 2). Rev 3 đã đổi lời → cần test đại diện lại các câu trọng điểm sau khi Owner chốt Voice ID.
+- **Quy định phiên âm ngoại ngữ (`Owner chốt 2026-12-22`, `eleven_v4` VI):** không nhúng IPA `"/.../"` (`"/pa.ʁi/"` bị lỗi); mọi từ tiếng Anh, từ mượn và từ viết tắt ngoại ngữ trong TTS tiếng Việt **luôn dùng phiên âm tiếng Việt**:
+  - `CV` (`T085`) → TTS **`xi-vi`** (đã nghe `1×` PASS với `Trọng Nhân`) → phụ đề `.srt` hiển thị **`CV`**.
+  - `Paris` (`T041`) → TTS **`Pa-ri`** → phụ đề `.srt` hiển thị **`Paris`**.
+  - `vest` (`T017`, `T085`) → TTS **`vét`** → phụ đề `.srt` hiển thị **`vest`**.
+- **Kết quả nghe `1×` Scratch A/B cũ (`2026-12-22`, `Trọng Nhân`, Rev 2):** `[dryly]`, `[thoughtful]`, `[warmly]`, `[chuckles]`, `[mischievously]`, `[sarcastic]` **PASS** bằng tai Owner — chỉ tham chiếu màu giọng, **không kế thừa `PASS`** cho `Rev 3`. Cần audition **`10` take mới** cho đúng `4` vai (`Trọng Nhân`, `Ngọc Huyền`, `Hoàng Sơn`, `Ms Quin`).
 
 ---
 
 ## 3. Ngắt nghỉ và chỉ đạo theo chặng
-Khoảng nghỉ nằm ở `timeline.json`, không nằm trong tệp giọng. Mặc định `0,45 s` giữa câu, `0,85 s` cuối cảnh; riêng các điểm lắng then chốt mở rộng theo `05_SCRIPT.md`: `T002` (`0,6 s`), `T094` (`1,4 s`), `T096` (`1,6 s`), `T142` (`1,2 s`), `T184` (`1,6 s`), `T217` (`1,5 s`).
-- **Ước lượng thời lượng (`AA-23`, tạm tính — chưa đo take `lam-di`):** `3.936` tiếng, `134,0 s` nghỉ; tham chiếu tốc độ đo thật `Trọng Nhân` (`ali-baba` `194` tiếng/phút) → ~`20,3` phút VO thuần + ~`2,2` phút nghỉ ≈ **`22,5` phút** (ở mốc kế hoạch `145` tiếng/phút là ~`29,4` phút).
+Khoảng nghỉ nằm ở `timeline.json`, không nằm trong tệp giọng. Mặc định `0,45 s` giữa câu, `0,85 s` cuối cảnh; riêng các điểm lắng then chốt: `T002` (`0,6 s`), `T010` (`0,6 s`, trước phá tường thứ 4), `T011` (`0,85 s`, sau phá tường thứ 4), `T094` (`1,4 s`), `T096` (`1,6 s`), `T142` (`1,2 s`), `T184` (`1,6 s`), `T217` (`1,5 s`).
+- **Ước lượng thời lượng (`AA-23`, tạm tính — chưa đo take `lam-di`):** `4.229` tiếng, `134,6` s nghỉ; tham chiếu `Trọng Nhân` (`194` tiếng/phút) → **`~24,0` phút** (ở mốc kế hoạch `145` tiếng/phút là **`~31,4` phút**).
 
-- **Mở khung (cảnh 01–02):** định vị Hà Nội `1930`, `Quý`, `"tôi"`, tác giả Vũ Trọng Phụng (`1936/1939`); gấp rồi hẫng; không spoil; L-cut chuyển sang hồi tưởng ở cảnh `03`.
-- **Chặng 1 (03–09):** ấm, hơi cà khịa; giải nghĩa gọn *ông phán*, *vợ cả/bé*, *Âu hóa nửa mùa*, *khắc rõ*; lắng ở cảnh `07–08`.
+- **Mở khung (cảnh 01–02):** định vị Hà Nội `1930`, `Quý`, `"tôi"`, tác giả Vũ Trọng Phụng (`1936/1939`); gấp rồi hẫng; không spoil; L-cut chuyển sang hồi tưởng ở `T010`.
+- **Chặng 1 (03–09):** phá bức tường thứ 4 ở `T011` (`[measured]`, *close-mic*); ấm và trêu nhẹ Quý (`T014–T015`); giàu hình/âm thanh ở `SC-04..08` (kim khâu khựng, tiếng then cửa lạch cạch, hơi trà nóng, đũa chùng xuống).
 - **Chặng 2 (10–21):** tươi ở `10–12`, ấm chân thành ở `13–14`, âu lo ở `17–18`; ngắt đùa bằng `[sober]` ở `T082`; **`[NO-HUMOR ZONE]` ở `20–21`**.
 - **Chặng 3 (22–41):** mỉa khô với Kim và Tân; dồn ở cảnh `32`; nghiêm từ cảnh `33`; rõ hành trình vào Sài Gòn (`39–41`).
-- **Chặng 4 và kết (42–64):** **`[NO-HUMOR ZONE]` ở `42, 45, 56`**; châm biếm chỉ nhắm khách đạo đức giả ở `46`; nối rõ chuyển về Hà Nội (`47`); `52–59` chậm; `62–64` ấm, rõ.
+- **Chặng 4 và kết (42–64):** **`[NO-HUMOR ZONE]` ở `42, 45, 56`**; châm biếm chỉ nhắm khách đạo đức giả ở `46`; nối rõ chuyển về Hà Nội (`47`); `52–59` chậm; mở khóa `T220` echo `T010`; `62–64` ấm, rõ.
+
+### 3a. Bảng 5 yếu tố diễn xuất (`SC-01..07` Spike — `rules/03_STYLE_GUIDE.md §1`)
+
+| Cụm | Acting Intent | Emotional State | Narrator Attitude | Cadence & Pauses | Emotional Transition |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `SC-01` (`T001–T004`) | Gài cú sững mở màn gặp lại Huyền | Gấp rồi hẫng | Điềm tĩnh, nghiêm | Nhịp nhanh `T001–T002`, lặng `0,6 s` trước `T003`, `[sober]` ở `T004` | Vui dạo phố → hẫng lạnh khi nhận ra Nàng Thơ |
+| `SC-02` (`T005–T009`) | Đặt câu hỏi gốc & giới thiệu tác phẩm | Bàng hoàng / mệt | Tôn trọng nhân vật | Nhịp đối đáp vừa, rõ chữ `Vũ Trọng Phụng` ở `T009` | Căng thẳng phòng đèn đỏ → lắng mở cuốn vở |
+| `SC-03` (`T010–T016`) | Phá tường thứ 4 (`T011`) + gài Quý si mê hình bóng | Ấm, tinh nghịch rồi chùng | Bạn thân cà khịa nhẹ | `T010` `[measured]` + `0,6 s` → `T011` *close-mic* + `0,85 s` → `T014–T015` tươi → `T016` trầm | Hiện tại → dừng thời gian → lớp học → cut đồng hồ quả lắc |
+| `SC-04` (`T017–T020`) | Tả gia đình hai mặt & *Âu hóa nửa mùa* | Tò mò pha chua | Châm biếm khô (`deadpan`) | Đều, nhấn nhẹ `T017`/`T019`/`T020` `[dryly]` | Tĩnh lặng lớp học → nặng nề nhà ông phán |
+| `SC-05` (`T021–T027`) | Khắc họa câu hỏi bị gạt qua bàn tay mẹ | Thật thà / nén lặng | Đồng cảm mẹ & con | Ngắt rõ trước `T023` (kim khựng), gọn sắc ở `T024`/`T026`, `T027` khô | Nắng êm → gắt đột ngột → lạnh sau cánh cửa buồng |
+| `SC-06` (`T028–T030`) | Trêu “hội đồng bạn học” đoán mò | Tinh nghịch, hơi bối rối | Cà khịa nhẹ (`[dryly]`) | Nhanh hơn `SC-05`, **`T030` dùng `[dryly]` tránh rò tiếng cười** | Căng thẳng gia đình → xì xào sân trường → chùng về tối |
+| `SC-07` (`T031–T033`) | Gợi nỗi thao thức cấm đoán (an toàn trước `SC-10`) | Trầm, nặng lòng | Bảo vệ, kiềm chế | Chậm, rõ; **`T031` khóa `[sober]`**, `T033` `[thoughtful]` | Cấm đùa hoàn toàn; giữ tuyệt đối không gợi dục |
 
 ---
 
@@ -85,7 +99,7 @@ Cánh cửa gỗ vừa hé mở. Cái mũ trên tay Quý rơi thẳng xuống n�
 
 **`T004`** (`NGƯỜI DẪN`) -> `voice/T004_narrator_sc01.wav`
 ```text
-[dryly] Người đứng dưới ánh đèn đỏ trước mặt chúng tôi là Huyền — con gái ông phán, Nàng Thơ của cả trường năm nào.
+[sober] Người đứng dưới ánh đèn đỏ trước mặt chúng tôi là Huyền — con gái ông phán, Nàng Thơ của cả trường năm nào.
 ```
 
 ### `SC-02` — Thẻ câu hỏi · `T005–T009`
@@ -109,84 +123,84 @@ Cánh cửa gỗ vừa hé mở. Cái mũ trên tay Quý rơi thẳng xuống n�
 
 **`T008`** (`NGƯỜI DẪN`) -> `voice/T008_narrator_sc02.wav`
 ```text
-Quý hỏi như thể chỉ có một thủ phạm. Huyền không đáp. Cô quay vào trong, đặt lên bàn một cuốn vở học trò đã sờn gáy — câu chuyện mà nhà văn Vũ Trọng Phụng viết thành tiểu thuyết Làm Đĩ, đăng báo năm một chín ba sáu, in sách năm một chín ba chín.
+Quý hỏi như thể chỉ có một thủ phạm. Huyền không đáp. Cô quay vào trong, đặt lên bàn một cuốn vở học trò đã sờn gáy.
 ```
 
 **`T009`** (`NGƯỜI DẪN`) -> `voice/T009_narrator_sc02.wav`
 ```text
-Trang đầu tiên cô mở ra không bắt đầu ở căn phòng đèn đỏ này.
+Cả câu chuyện đời cô nằm trong đó — cũng chính là cuốn tiểu thuyết Làm Đĩ mà nhà văn Vũ Trọng Phụng đăng báo năm một chín ba sáu, in sách năm một chín ba chín.
 ```
 
 ### `SC-03` — Nàng Thơ trường học · `T010–T016`
-- **Diễn xuất:** Ấm, hoài niệm, hơi trêu Quý; không tiết lộ kết cục. (`T010`: **L-cut** từ cuối cảnh 02, giọng Huyền đè lên hình lớp học.)
-- **Âm thanh / nhịp cảnh:** tiếng trống trường xa.
+- **Diễn xuất:** Ấm, hoài niệm, hơi trêu Quý; không tiết lộ kết cục. (`T010`: **L-cut** từ cuối cảnh 02, giọng Huyền đè lên hình lớp học. `T011`: **Phá bức tường thứ 4** — cắt nhạc/tạp âm `1930`, đóng băng khung hình + hạ màu nhẹ, giọng gần khô *close-mic*, hiện thẻ `Một nửa sự thật ≠ Sự thật`; sang `T012` thả tiếng lật trang vở + trả màu. Cuối `T016`: **cut đối lập âm thanh** — tiếng trống tan trường tắt, thay bằng tiếng đồng hồ quả lắc nặng trịch mở `Cảnh 04`.)
+- **Âm thanh / nhịp cảnh:** T010 L-cut; T011 hard mute nhạc/tạp âm 1930, close-mic dry (phá tường thứ 4), nghỉ 0,6 s trước & 0,85 s sau; T012 thả tiếng lật trang + trống trường; cuối T016 cut sang tiếng đồng hồ quả lắc nhà ông phán.
 
 **`T010`** (`HUYỀN`) -> `voice/T010_huyen_sc03.wav`
 ```text
-Muốn biết vì sao, thì đọc từ đầu. Đừng cắt lấy đoạn giữa rồi kết tội em.
+[measured] Muốn biết vì sao, thì đọc từ đầu. Đừng cắt lấy đoạn giữa rồi kết tội em.
 ```
 
 **`T011`** (`NGƯỜI DẪN`) -> `voice/T011_narrator_sc03.wav`
 ```text
-Đoạn đầu của cuốn vở đưa chúng tôi ngược về những năm Huyền còn mặc áo dài trắng đi học.
+[measured] Này, dừng lại một chút — bạn có thấy câu đó quen không? Bây giờ cũng thế thôi: một nửa sự thật chỉ đủ để ta yên tâm phán xét, chứ chưa bao giờ là sự thật.
 ```
 
 **`T012`** (`NGƯỜI DẪN`) -> `voice/T012_narrator_sc03.wav`
 ```text
-Lớp ấy có đúng một Nàng Thơ, và khoảng hai chục ông tự phong mình là nhà thơ. Thằng Quý ngồi bàn sau hăng nhất.
+Lật trang đầu tiên, chúng tôi gặp lại Huyền của những năm còn mặc áo dài trắng đi học.
 ```
 
-**`T013`** (`QUÝ`) -> `voice/T013_quy_sc03.wav`
+**`T013`** (`NGƯỜI DẪN`) -> `voice/T013_narrator_sc03.wav`
 ```text
-[excited] Mày nhìn xem, cô ấy chấm mực thôi cũng ra một khổ thơ.
+Cả lớp năm ấy có một quy luật ngầm: Huyền cứ ngẩng lên là mấy ông bàn sau tự động biến thành thi sĩ.
 ```
 
-**`T014`** (`NGƯỜI DẪN`) -> `voice/T014_narrator_sc03.wav`
+**`T014`** (`QUÝ`) -> `voice/T014_quy_sc03.wav`
 ```text
-[mischievously] Khổ nỗi, Nàng Thơ chấm mực là để làm toán.
+[excited] Mày thấy không, tao mới làm tặng cô ấy bài thơ tám khổ.
 ```
 
 **`T015`** (`NGƯỜI DẪN`) -> `voice/T015_narrator_sc03.wav`
 ```text
-Cuốn vở chia đời cô làm bốn chặng, đi từ cái tuổi chưa hiểu chuyện cho đến đêm mưa hôm nay.
+[mischievously] Bài thơ đó Quý cất kỹ tới tận cuối năm. Nó không dám đưa — sợ đưa rồi vỡ mộng, thà ngồi ngắm từ xa còn đẹp hơn.
 ```
 
 **`T016`** (`NGƯỜI DẪN`) -> `voice/T016_narrator_sc03.wav`
 ```text
-Và tất cả bắt đầu ngay sau cánh cổng sắt nhà Huyền.
+[thoughtful] Cả trường giữ hình ảnh Huyền y như thế: gọn gàng, sạch sẽ, không một vết xước. Cho tới khi cô tan học và bước chân về nhà.
 ```
 
 ### `SC-04` — Nhà ông phán · `T017–T020`
-- **Diễn xuất:** Tả nhà rõ bối cảnh thời Pháp thuộc, deadpan nhẹ.
-- **Âm thanh / nhịp cảnh:** đồng hồ quả lắc.
+- **Diễn xuất:** Tả nhà rõ bối cảnh thời Pháp thuộc, deadpan nhẹ. *(Ghi chú hình `06`: không dừng giọng phá tường thứ 4 lần nữa; hiện `2` thẻ chú thích góc màn hình ngắn `2–3 s` không át sub — `Ông phán (1930s)` ở `T018` và `Âu hóa nửa mùa` ở `T020`.)*
+- **Âm thanh / nhịp cảnh:** đồng hồ quả lắc đều; 2 thẻ chú thích góc ngắn ở T018 (Ông phán) & T020 (Âu hóa nửa mùa).
 
 **`T017`** (`NGƯỜI DẪN`) -> `voice/T017_narrator_sc04.wav`
 ```text
-Cha Huyền là ông phán — viên chức người Việt làm giấy tờ cho sở Pháp, lương cao, ngày nào đi làm cũng mặc bộ vét thẳng như thước kẻ.
+[dryly] Mở cửa nhà ra, thứ đầu tiên đập vào mắt không phải sự bình yên — mà là bộ vét thẳng tắp như thước kẻ của cha cô.
 ```
 
 **`T018`** (`NGƯỜI DẪN`) -> `voice/T018_narrator_sc04.wav`
 ```text
-[dryly] Thời ấy, đàn ông có tiền vẫn được lấy thêm vợ lẽ công khai. Nên trong nhà có hai người đàn bà: mẹ Huyền là vợ cả giữ lễ giáo, còn bà hai là vợ bé được ông cưng như khách quý.
+Ông là ông phán, viên chức người Việt làm giấy tờ cho sở Pháp, lương cao, đi đâu cũng chỉn chu từ cổ áo tới gót giày.
 ```
 
 **`T019`** (`NGƯỜI DẪN`) -> `voice/T019_narrator_sc04.wav`
 ```text
-[sarcastic] Người thời ấy gọi đó là cảnh Âu hóa nửa mùa: ngoài cổng học đòi đèn điện, đồ Tây, nhưng sau cánh cửa vẫn giữ nguyên nếp gia trưởng cũ.
+[dryly] Chỉ có điều thời ấy, đàn ông có tiền vẫn được cưới thêm vợ lẽ công khai. Nên trong chính ngôi nhà này có tới hai người đàn bà: mẹ Huyền là vợ cả giữ lễ giáo, còn bà hai là vợ bé được ông cưng như khách quý.
 ```
 
 **`T020`** (`NGƯỜI DẪN`) -> `voice/T020_narrator_sc04.wav`
 ```text
-Lớn lên giữa hai nếp sống trái ngược ấy, Huyền bắt đầu thắc mắc — và người đầu tiên cô hỏi là mẹ.
+[dryly] Người ta gọi đó là cảnh Âu hóa nửa mùa — ngoài cổng sáng đèn điện, đồ Tây, nhưng sau cánh cửa vẫn nguyên nếp gia trưởng cũ. Lớn lên giữa hai mặt ấy, Huyền bắt đầu thắc mắc, và người đầu tiên cô hỏi là mẹ.
 ```
 
 ### `SC-05` — Câu hỏi bị gạt · `T021–T027`
-- **Diễn xuất:** Huyền hỏi thật thà; mẹ giật mình rồi gạt phắt.
-- **Âm thanh / nhịp cảnh:** tiếng chén đặt mạnh trước câu nạt của mẹ.
+- **Diễn xuất:** Huyền hỏi thật thà; mẹ nén lặng qua động tác tay rồi gạt phắt. *(Ghi chú hình/âm `06`: panel `3` nhịp — kim khâu đều → kim khựng hẳn ở `T023` → cửa buồng khép & tiếng kéo cắt chỉ kêu tách ở `T027`.)*
+- **Âm thanh / nhịp cảnh:** tiếng kim khâu đều → ngắt đúng T023 → cửa buồng khép & tiếng kéo cắt chỉ kêu tách ở T027.
 
 **`T021`** (`NGƯỜI DẪN`) -> `voice/T021_narrator_sc05.wav`
 ```text
-Một buổi chiều, trong lúc mẹ đang khâu áo, Huyền buột miệng hỏi đúng điều cả nhà luôn né tránh.
+Chiều hôm ấy, nắng nghiêng qua khung cửa gỗ. Mẹ Huyền ngồi cúi đầu khâu áo, mũi kim đều tăm tắp. Huyền ngồi cạnh mẹ, ngập ngừng rồi buột miệng hỏi đúng điều cả nhà luôn né tránh.
 ```
 
 **`T022`** (`HUYỀN`) -> `voice/T022_huyen_sc05.wav`
@@ -194,76 +208,76 @@ Một buổi chiều, trong lúc mẹ đang khâu áo, Huyền buột miệng h�
 [curious] Mẹ ơi, sao cha có hai vợ, còn mẹ chỉ có một chồng?
 ```
 
-**`T023`** (`MẸ HUYỀN`) -> `voice/T023_me_sc05.wav`
+**`T023`** (`NGƯỜI DẪN`) -> `voice/T023_narrator_sc05.wav`
+```text
+[measured] Mũi kim trên tay bà khựng hẳn lại. Bà vẫn cúi gằm, không ngẩng lên nhìn con.
+```
+
+**`T024`** (`MẸ HUYỀN`) -> `voice/T024_me_sc05.wav`
 ```text
 [surprised] Con gái con đứa! Hỏi những chuyện ấy làm gì?
 ```
 
-**`T024`** (`HUYỀN`) -> `voice/T024_huyen_sc05.wav`
+**`T025`** (`HUYỀN`) -> `voice/T025_huyen_sc05.wav`
 ```text
 Con chỉ muốn biết thôi. Thế mẹ có buồn không ạ?
 ```
 
-**`T025`** (`MẸ HUYỀN`) -> `voice/T025_me_sc05.wav`
+**`T026`** (`MẸ HUYỀN`) -> `voice/T026_me_sc05.wav`
 ```text
 Bao giờ lấy chồng khắc rõ. Vào buồng học bài!
 ```
 
-**`T026`** (`NGƯỜI DẪN`) -> `voice/T026_narrator_sc05.wav`
-```text
-[dryly] Khắc rõ — tức là cứ đợi tới lúc đó rồi tự hiểu. Một câu trả lời tiện lợi tới mức chặn được mọi câu hỏi mà không cần giải thích chữ nào.
-```
-
 **`T027`** (`NGƯỜI DẪN`) -> `voice/T027_narrator_sc05.wav`
 ```text
-Mẹ không đáp, thế là sáng hôm sau Huyền mang chuyện đó ra sân trường.
+[dryly] Cánh cửa buồng vừa khép, ngoài phòng khách chỉ còn tiếng kéo cắt chỉ kêu tách một tiếng rồi im bặt. Khắc rõ — nghĩa là cứ đợi tới lúc đó rồi tự hiểu. Không hỏi được ở nhà, sáng hôm sau Huyền mang nguyên câu hỏi ấy ra sân trường.
 ```
 
 ### `SC-06` — Bạn bè bàn tán · `T028–T030`
-- **Diễn xuất:** Nhịp nhanh, hơi trêu cái “hội đồng” học trò.
-- **Âm thanh / nhịp cảnh:** tiếng sân trường.
+- **Diễn xuất:** Nhịp nhanh, tinh nghịch, hơi trêu cái “hội đồng” học trò. *(Ghi chú âm/hình `06`: tiếng trống ra chơi → tiếng rì rào thì thầm, bàn tay che miệng cười, gương mặt ửng hồng.)*
+- **Âm thanh / nhịp cảnh:** tiếng trống ra chơi → tiếng rì rào thì thầm, cười khúc khích dưới tán bàng.
 
 **`T028`** (`NGƯỜI DẪN`) -> `voice/T028_narrator_sc06.wav`
 ```text
-[mischievously] Ở chỗ người lớn im lặng, hội đồng bạn học lập tức lên tiếng.
+[mischievously] Sân trường giờ ra chơi, dưới tán bàng râm nắng, mấy cô bạn chụm đầu vào nhau như đang giữ một bí mật động trời. Ở chỗ người lớn im lặng, hội đồng bạn học lập tức lên tiếng.
 ```
 
 **`T029`** (`NGƯỜI DẪN`) -> `voice/T029_narrator_sc06.wav`
 ```text
-Chuyện cưới xin, chuyện vợ cả vợ bé, đứa nào cũng ghé tai kể chắc như đinh đóng cột.
+Đứa thì che miệng cười khúc khích, đứa thì hạ giọng thì thầm chuyện cưới xin, chuyện phòng trong phòng ngoài, chuyện vì sao đàn ông cứ hay nhìn lén đàn bà — đứa nào cũng đỏ ửng tai mà kể chắc như đinh đóng cột.
 ```
 
 **`T030`** (`NGƯỜI DẪN`) -> `voice/T030_narrator_sc06.wav`
 ```text
-[chuckles] Trong đó, số đứa biết thật là không đứa nào — nên tối về, Huyền vẫn phải tự đi tìm.
+[dryly] Trong đó, số đứa biết thật là không đứa nào. Thế nên chiều ấy bước về nhà, lòng Huyền vẫn nặng trĩu những câu hỏi không có tên.
 ```
 
 ### `SC-07` — Cấm đoán càng tò mò · `T031–T033`
-- **Diễn xuất:** Chậm, thương cô bé, không đùa.
-- **Âm thanh / nhịp cảnh:** tiếng lật trang.
+- **Diễn xuất:** Chậm, thương cô bé, không đùa. *(Ghi chú âm/hình `06`: đêm tĩnh, tiếng dế, ngọn đèn dầu chao bóng; vách gỗ phòng bên có tiếng thì thầm và tiếng then cửa lạch cạch rất khẽ — gợi bằng không khí, không gợi dục trực diện.)*
+- **Âm thanh / nhịp cảnh:** đêm tĩnh, tiếng côn trùng; vách gỗ phòng bên có tiếng cười khẽ và tiếng then cửa lạch cạch (chỉ gợi âm thanh).
 
 **`T031`** (`NGƯỜI DẪN`) -> `voice/T031_narrator_sc07.wav`
 ```text
-Đêm xuống, cô lật từng cuốn sách trên giá để kiếm một lời giải cho chuyện của mẹ.
+[sober] Đêm xuống, ngọn đèn dầu trên bàn chao bóng lên bức vách gỗ. Ngoài hiên có tiếng côn trùng rỉ rả, còn sâu trong dãy buồng bên cạnh, thỉnh thoảng vọng ra tiếng cười khẽ và tiếng cánh cửa cài then lạch cạch.
 ```
 
 **`T032`** (`NGƯỜI DẪN`) -> `voice/T032_narrator_sc07.wav`
 ```text
-Sách giáo khoa dạy cô tính diện tích hình thang, chép thuộc sử cũ. Còn những điều đang diễn ra ngay trong nhà thì không một trang nào viết.
+Huyền ngồi ép sát trang vở, gò má nóng ran mà chẳng hiểu vì sao. Cô lật hết sách giáo khoa trên giá — sách dạy tính diện tích hình thang, chép thuộc sử cũ, còn nỗi rạo rực kỳ lạ đang cựa quậy trong ngực thì không một trang nào gọi tên.
 ```
 
 **`T033`** (`NGƯỜI DẪN`) -> `voice/T033_narrator_sc07.wav`
 ```text
-Chẳng ai giải đáp, nên cô đành tự quan sát ngay trên bàn ăn mỗi sáng.
+[thoughtful] Cấm đoán không làm lòng người ngủ yên; nó chỉ khiến cô bé nằm thao thức nghe từng tiếng động khẽ qua vách nhà, rồi sáng ra lặng lẽ mang ánh mắt dò xét xuống bàn ăn.
 ```
 
 ### `SC-08` — Hai mặt trong nhà · `T034–T039`
-- **Diễn xuất:** Cha nghiêm, đều; người dẫn điềm tĩnh, ngắn.
-- **Âm thanh / nhịp cảnh:** tiếng đũa dừng sau câu hỏi của Huyền.
+- **Diễn xuất:** Cha nghiêm, đều; người dẫn điềm tĩnh, ngắn. *(Ghi chú âm/hình `06`: tiếng chén sứ, hơi trà nóng bốc lên giữa cha và bà hai; tiếng đũa chùng hẳn xuống đúng sau `T037`.)*
+- **Âm thanh / nhịp cảnh:** tiếng chén sứ, hơi trà nóng; tiếng đũa chùng hẳn xuống đúng sau T037.
 
 **`T034`** (`NGƯỜI DẪN`) -> `voice/T034_narrator_sc08.wav`
 ```text
-Hôm ấy, ông phán vừa gắp thức ăn cho bà hai, vừa nghiêm giọng dạy con gái.
+Bữa sáng sớm, ánh nắng lùa qua mành tre. Hơi trà nóng còn bay lơ lửng giữa bàn, ông phán vừa dịu dàng gắp miếng ngon cho bà hai — ánh mắt mềm hẳn đi — rồi quay sang con gái, giọng bỗng cứng như thép.
 ```
 
 **`T035`** (`CHA HUYỀN`) -> `voice/T035_cha_sc08.wav`
@@ -283,12 +297,12 @@ Hôm ấy, ông phán vừa gắp thức ăn cho bà hai, vừa nghiêm giọng 
 
 **`T038`** (`NGƯỜI DẪN`) -> `voice/T038_narrator_sc08.wav`
 ```text
-[dryly] Cả bàn cúi xuống ăn. Không ai nhìn mắt cô.
+[dryly] Tiếng đũa chạm bát bỗng chùng hẳn xuống. Bà hai khẽ che miệng cười, mẹ Huyền cúi sát vào chén cơm, không một ai ngẩng lên nhìn mắt cô.
 ```
 
 **`T039`** (`NGƯỜI DẪN`) -> `voice/T039_narrator_sc08.wav`
 ```text
-Từ bữa sáng ấy, Huyền thôi không hỏi người lớn nữa — đúng lúc cả thành phố ngoài cổng cũng đang thay đổi rất nhanh.
+Từ bữa sáng ấy, Huyền không còn hỏi người lớn nữa — đúng lúc ngoài cánh cổng kia, cả thành phố bắt đầu rộn lên những thanh âm mới lạ của thời tân thời.
 ```
 
 ### `SC-09` — Lễ giáo và tân thời va nhau · `T040–T042`
@@ -1070,7 +1084,7 @@ Nhắn với ông Tân là có người từ Hà Nội vào đợi.
 
 **`T169`** (`NGƯỜI HẦU`) -> `voice/T169_nguoihau_sc41.wav`
 ```text
-[dryly] Ông chủ đi vắng ạ.
+[measured] Ông chủ đi vắng ạ.
 ```
 
 **`T170`** (`NGƯỜI DẪN`) -> `voice/T170_narrator_sc41.wav`
@@ -1388,7 +1402,7 @@ Quý đứng lặng, chẳng buồn nhặt chiếc mũ dưới đất. Tôi ôm 
 
 ### `SC-59` — Trang vở cuối · `T219–T220`
 - **Diễn xuất:** Đọc chậm, vang nhẹ lời dặn cuối cùng.
-- **Âm thanh / nhịp cảnh:** lật trang cuối.
+- **Âm thanh / nhịp cảnh:** lật trang cuối; lặp âm sắc khô như T010 để mở khóa bookend.
 
 **`T219`** (`NGƯỜI DẪN`) -> `voice/T219_narrator_sc59.wav`
 ```text
@@ -1486,15 +1500,15 @@ Kể lại theo tiểu thuyết Làm Đĩ của nhà văn Vũ Trọng Phụng �
 
 | Kiểm mục | Phương pháp | Kết quả | Ghi chú |
 | :--- | :--- | :--- | :--- |
-| Đồng bộ `05` ↔ `05b` & thẻ | `check_voice_sync.py`, `strip_voice_tags.py` | **PASS** (`2026-12-22`) | `[SINGLE_STREAM] §3b=0, §4=232, §4b=0, tagged=98 (42.2%)` |
-| Hàng rào diễn xuất (`Common` + `AMN-16`) | `check_voice_acting.py --profile amn16` | **OK (`0` fail, `0` warn)** (`2026-12-22`) | `VA-C01`: `12/12` vai 1:1 · `VA-C06`: sạch `SC-20, 21, 42, 45, 56` · `VA-C07`: `5` nhóm tag (`T003`, `T004`, `T007`, `T030`, `T058`) |
-| An toàn nội dung (`EDSA`) | `check_script_safety.py --lang vi` | **OK (`0` fail, `0` warn)** (`2026-12-22`) | `INFO SS-04`: `T094` (`self_harm`), `T008/T182/T232` (`sexual_adult`) — ngữ cảnh văn học nghiêm túc, cần giữ khi lên hình/packaging |
-| Đọc nhầm thẻ và tên riêng | Scribe STT / Whisper local | Chưa chạy | Chạy sàng sau khi chốt `Voice ID` & gen take đại diện (`$0.20/giờ` batch Scribe hoặc Whisper local miễn phí) |
-| Nghe thử `Scratch A/B` (`Trọng Nhân`) | Owner nghe `1×` (MCP flow `Q2XVzYS5jrMydhY4NCl6`) | **Rev 2 PASS từng phần** (`2026-12-22`) | `12` take cũ (`455` credits) đã PASS `[dryly]`, `[thoughtful]`, `[warmly]`, `[chuckles]`, `[mischievously]`, `[sarcastic]`, `xi-vi`; **cần re-test** câu Rev 3 + **`11` vai `K2` còn lại** (ưu tiên `HUYỀN` `49` câu) |
-| `8` tiêu chí (`rules/03 §3`) | Nghe audio thật | Chờ đủ giọng `K2` | Chưa có audio full batch |
-| Thời lượng và chi phí thật | Đo tệp `.mp3`/`.wav` qua `gen_elevenlabs_tts.py` | Chưa đo (`dry-run`: `17.890` ký tự, `has_prev=105`) | Tạm tính `AA-23`: ~`22,5` phút (@`194` tiếng/phút `Trọng Nhân`) hoặc ~`29,4` phút (@`145` tiếng/phút) |
+| Đồng bộ `05` ↔ `05b` & thẻ | `check_voice_sync.py`, `strip_voice_tags.py` | **PASS** (`2026-12-22`) | `[SINGLE_STREAM] §3b=0, §4=232, §4b=0, tagged=102 (44.0%)` |
+| Hàng rào diễn xuất (`Common` + `AMN-16`) | `check_voice_acting.py --profile amn16` | **OK (`0` fail, `0` warn)** (`2026-12-22`) | `VA-C01`: `12/12` vai · `VA-C06`: sạch `SC-20, 21, 42, 45, 56` · `VA-C07`: `5` nhóm tag (`T003`, `T004`, `T007`, `T016`, `T030` — đều nằm trong spike `SC-01..07`) |
+| An toàn nội dung (`EDSA`) | `check_script_safety.py --lang vi` | **OK (`0` fail, `0` warn)** (`2026-12-22`) | `INFO SS-04`: `T094` (`self_harm`), `T009/T182/T232` (`sexual_adult`) — `SC-06..08` sạch `0` cảnh báo |
+| Đọc nhầm thẻ và tên riêng | Scribe STT / Whisper local | Chưa chạy | Chạy sàng sau khi chốt `Voice ID` & gen take spike |
+| Nghe thử `Scratch A/B` (`4` giọng spike) | Owner nghe `1×` (`10` `.mp3` local tại `voice/audition/`) | **PASS (`2026-12-22`)** | `Minh Khôi`, `Ngọc Huyền`, `Hoàng Sơn`, `Ms Quin` đều đạt; đã gen đủ **`33/33` `.mp3` `SC-01..07`** tại `long/vi/voice/` ([spike_sc01_07_durations.json](voice/spike_sc01_07_durations.json)) |
+| Thời lượng và chi phí thật | `gen_elevenlabs_tts.py` + `ffprobe` (`SC-01..07`) | **Đã đo `33/33` file `.mp3` spike** (`2026-12-22`) | `SC-01..07`: **`240,56 s` VO + `18,35 s` nghỉ = `258,91 s` (`4,32` phút)** · tốc độ đo thật **`Minh Khôi` = `228,3` tiếng/phút** → dự phóng full `232` câu **`~20,8` phút** |
 
-### 5a. Danh sách Re-render / Kiểm lại *(cập nhật `2026-12-22` — Rev 3)*
+### 5a. Danh sách Re-render / Kiểm lại *(cập nhật `2026-12-22` — sau review độc lập `V-01..V-10`)*
 - **Trạng thái kho audio bản dài:** chưa chạy batch `232` câu (`0` take full batch để kế thừa `PASS`).
-- **Thay đổi trọng yếu từ Rev 2 → Rev 3:** toàn bộ `T001–T232` đã được đánh số lại sau khi gộp/thêm cầu nối (Sài Gòn, giải nghĩa `1930`, sửa logic thư Lưu, bổ sung `T192` chuyển ngược ra Hà Nội). **`12` take Scratch A/B cũ của Rev 2 chỉ giữ vai trò tham chiếu màu giọng `Trọng Nhân` & quy tắc phiên âm (`xi-vi`, cấm IPA `"/.../"`), không kế thừa `PASS` cho full batch Rev 3.**
-- **Hồ sơ thiếu trước Layer 6 / Cổng 1:** chưa có `long/vi/06_VISUAL_STORYBOARD.md`, `long/vi/06b_AUDIO_DESIGN.md`; `long/03_DIRECTOR_BLUEPRINT.md` đã lập nháp `🟡 Chờ Owner duyệt (HG-1)`; `05b` hiện dùng ghi chú diễn xuất ngắn 1 dòng mỗi cảnh (chưa bung bảng `§3a` 5 yếu tố).
+- **Voice ID đã chốt cho spike `SC-01..07` (`4/12` vai, lưu ở [voices.json](voices.json)):** `NGƯỜI DẪN` (`Minh Khoi – Natural Storyteller`), `HUYỀN` (`Ngọc Huyền`), `QUÝ` (`Hoàng Sơn`), `MẸ HUYỀN` (`Ms Quin`); `8` vai còn lại chưa chốt. *(Đã loại `Trọng Nhân` ngày `2026-12-22` vì giọng quá chuyên nghiệp/mất tự nhiên.)*
+- **Sửa theo review độc lập (`V-01..V-10`):** `T004` (`[sober]`), `T010` (`[measured]` khớp bookend `T220`), `T020` (`[dryly]`), `T030` (`[dryly]`), `T031` (`[sober]`), `T033` (`[thoughtful]`), `T169` (`[measured]`), bổ sung `§3a` bảng `5` yếu tố (`SC-01..07`), ghi rõ cặp `TTS → Subtitle` ở `§2`, tách `voices.json` cho `--voice-map`.
+- **Hồ sơ thiếu trước Layer 6 / Full Render:** chưa có `long/vi/06_VISUAL_STORYBOARD.md`, `long/vi/06b_AUDIO_DESIGN.md`.

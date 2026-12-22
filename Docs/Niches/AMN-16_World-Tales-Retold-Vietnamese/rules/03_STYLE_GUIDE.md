@@ -34,6 +34,7 @@ Mỗi video `AMN-16` xuất giọng theo chuẩn một file mỗi câu [`D-212`]
 - **Loại bỏ tuyệt đối `BANNED_TAGS`:** Theo [`strip_voice_tags.py`](../../../../.github/scripts/strip_voice_tags.py), các thẻ làm kịch hóa giả tạo hoặc hụt hơi (`inhales deeply`, `sighs`, `annoyed`, `serious`, `firmly`, `quietly`, `whisper`, `whispers`, `whispering`, `softly`, `hushed`) **bị cấm hoàn toàn**; thay bằng thẻ tự nhiên tiết chế (`[whispers]`/`[quietly]`/`[serious]`/`[firmly]` → `[measured]` hoặc `[sober]`; `[sighs]` → `[dryly]`; `[annoyed]` → `[conversational]`).
 - **Không gắn tag máy móc:** Chỉ gắn Audio Tag ở nơi thật sự cần chuyển sắc thái diễn xuất (tỷ lệ tham khảo trên bản dài thực tế ~25–45% số câu; `check_voice_sync.py --max-tag-ratio 0.85` cảnh báo nếu gắn tràn lan).
 - **Sound Descriptors & Cấm SFX giả (`Anti-Fake-SFX`):** Mô tả âm môi trường, EQ nhẹ, hạ nhạc nền hoặc khoảng lặng theo `T-ID` chỉ nằm ở `Audio Cue` (`05`) và `Âm thanh / nhịp cảnh` (`05b`) để bàn giao Tầng 6/timeline — **tuyệt đối không** đẩy vào khối ```` ```text ```` của TTS. Cấm dùng *laugh track*, tiếng cười giả, hiệu ứng *boing/reaction* hay âm thanh trend có bản quyền, và **không** áp quota SFX theo phút. Các khoảng lặng dự kiến chỉ khóa cứng sau khi đo take thật (`D-212`).
+- **Xây dựng Không gian Âm thanh theo Bối cảnh (`Sonic World-Building` — `06b`):** Nhạc nền (`BGM`) và không khí nền (`Ambience`) của mỗi tập **bắt buộc** khớp **thời kỳ, địa lý và văn hóa** của tác phẩm (vd: Hà Nội `1930` phải gợi đêm phố ẩm, tiếng *guốc mộc*, xe kéo, âm sắc *đàn nguyệt / đàn tranh / piano cũ* và sự va chạm *Âu hóa* — **cấm** đắp nhạc bảo tàng, tài liệu chiến tranh hay hồ sơ hiện đại lệch bối cảnh chỉ vì có sẵn trong kho). Khi kho `Docs/Resources/Audio/` chưa có âm sắc khớp, lập đề xuất tạo bộ `BGM/SFX` riêng dùng lại được cho cả tập/series, trình Owner duyệt chi phí, tải file `.mp3` local và đăng ký vào `BGM/README.md` & `SFX/README.md`.
 - **Khóa cấu hình & Vô hiệu hóa take cũ khi sửa lời (`Re-render`):** Khi Owner đã duyệt `Voice ID`, `model`, `stability`, `similarity_boost` hoặc `K1`/`K2`, **nghiêm cấm** AI tự ý đổi giọng hoặc thông số trong lúc chạy các câu còn lại. Ngược lại, bất kỳ lần sửa lời, sửa Audio Tag hay sửa cue diễn xuất nào đều làm mất hiệu lực `PASS` của các take cũ thuộc `T-ID` đó (và các câu kề trong Request Stitching) — bắt buộc ghi rõ danh sách cần gen/nghe lại tại `05b §5a`.
 
 ---
@@ -82,7 +83,7 @@ python .github/scripts/check_voice_acting.py <path/to/05b_VOICE_PRODUCTION.md> -
 ## 5. Hình ảnh tĩnh comic-panel (2026-12-21)
 
 ### Nguyên tắc
-Ảnh tĩnh nhưng không slideshow buồn ngủ: chuyển động đến từ cắt cảnh, đổi bố cục, đổi cỡ cảnh và panel kể chuyện.
+Ảnh tĩnh nhưng không slideshow buồn ngủ: chuyển động đến từ cắt cảnh, đổi bố cục, đổi cỡ cảnh và panel kể chuyện. **Mọi hồ sơ Tầng 6 của `AMN-16`** bắt buộc lập đủ bộ ba: **`06_VISUAL_STORYBOARD.md`**, **`06_COMIC_PAGE_DIRECTION.md`** (theo chuẩn đạo diễn trang truyện `opening → settled`, thứ tự mắt đọc, `crop` truy về ảnh gốc và phản biện `6` điểm mù), và **`06b_AUDIO_DESIGN.md`** (kèm nguyên tắc `Sonic World-Building` đúng thời kỳ/văn hóa) — không giao bản liệt kê tái sử dụng ảnh rời thiếu đạo diễn trang.
 
 ### Bắt buộc
 1. Xoay bố cục liên tục: full khung → comic 2 panel phản ứng → 3 panel hành động → insert vật phẩm/bàn tay → thẻ chương → thẻ đúc kết.

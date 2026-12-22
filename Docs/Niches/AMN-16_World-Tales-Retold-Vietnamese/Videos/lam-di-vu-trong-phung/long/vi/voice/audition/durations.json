@@ -1,0 +1,27 @@
+{
+  "model_id": "eleven_v4",
+  "output_format": "mp3_44100_192",
+  "total_clips_expected": 10,
+  "total_clips_measured": 10,
+  "total_vo_seconds": 62.8,
+  "total_vo_mmss": "01:02.80",
+  "beat_totals_s": {
+    "SC-01": 7.6,
+    "SC-02": 11.44,
+    "SC-03": 22.32,
+    "SC-05": 2.64,
+    "SC-06": 18.8
+  },
+  "clips_s": {
+    "T003": 0.96,
+    "T004": 6.64,
+    "T005": 2.8,
+    "T009": 8.64,
+    "T010": 4.96,
+    "T011": 9.6,
+    "T015": 7.76,
+    "T024": 2.64,
+    "T028": 11.04,
+    "T030": 7.76
+  }
+}

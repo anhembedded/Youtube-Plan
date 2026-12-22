@@ -4,7 +4,7 @@
 - **Trạng thái:** 🟡 Draft Rev 3, chờ owner duyệt (Cổng 1 ở [rules/01 §4](../../../../rules/01_EDITORIAL_RULES.md))
 - **Theo truyện:** *Làm Đĩ* của Vũ Trọng Phụng (đăng dài kỳ `1936`, in sách `1939`); kể lại bằng lời mới, không đọc nguyên văn ([hồ sơ nguồn](../../02_SOURCE_DOSSIER.md))
 - **Sản xuất giọng:** [05b_VOICE_PRODUCTION.md](05b_VOICE_PRODUCTION.md)
-- **Số lượng:** 64 cảnh, 232 câu (mỗi câu một tệp giọng), 3.936 tiếng, 134,0 s nghỉ. Tạm tính (`AA-23`): ~`22,5` phút ở `194` tiếng/phút (đo tham chiếu `Trọng Nhân` — `ali-baba`) hoặc ~`29,4` phút ở `145` tiếng/phút; thời lượng thật chỉ biết khi đo giọng.
+- **Số lượng:** 64 cảnh. 232 câu (mỗi câu một tệp giọng). 4.229 tiếng, 134,6 s nghỉ, Tạm tính (`AA-23`): ~`24,0` phút ở `194` tiếng/phút (đo tham chiếu `Trọng Nhân` — `ali-baba`) hoặc ~`31,4` phút ở `145` tiếng/phút; thời lượng thật chỉ biết khi đo giọng.
 
 ## 1. Khác bản Rev 2
 - **Định vị rõ ngay đầu video (`SC-01..04`):** giới thiệu người kể `"tôi"`, bạn học cũ `Quý`, bối cảnh Hà Nội những năm `1930` thời Pháp thuộc, tác giả **Vũ Trọng Phụng** (`1936/1939`), lý do hai người bước vào quán đèn đỏ, và bỏ câu tiết lộ cốt truyện ở `SC-03`.
@@ -61,82 +61,82 @@
 ## Cảnh 03 — Nàng Thơ trường học
 
 - **Bối cảnh:** lớp học, áo dài trắng. **Hình dọc:** `canh-doc-03.webp`
-- **Diễn xuất:** Ấm, hoài niệm, hơi trêu Quý; không tiết lộ kết cục. (`T010`: **L-cut** từ cuối cảnh 02, giọng Huyền đè lên hình lớp học.)
-- **Lời dẫn `T010` · HUYỀN** (`THOẠI` · 1/3 · nghỉ 0,45 s)
+- **Diễn xuất:** Ấm, hoài niệm, hơi trêu Quý; không tiết lộ kết cục. (`T010`: **L-cut** từ cuối cảnh 02, giọng Huyền đè lên hình lớp học. `T011`: **Phá bức tường thứ 4** — cắt nhạc/tạp âm `1930`, đóng băng khung hình + hạ màu nhẹ, giọng gần khô *close-mic*, hiện thẻ `Một nửa sự thật ≠ Sự thật`; sang `T012` thả tiếng lật trang vở + trả màu. Cuối `T016`: **cut đối lập âm thanh** — tiếng trống tan trường tắt, thay bằng tiếng đồng hồ quả lắc nặng trịch mở `Cảnh 04`.)
+- **Lời dẫn `T010` · HUYỀN** (`THOẠI` · 1/3 · nghỉ 0,6 s)
   > Muốn biết vì sao, thì đọc từ đầu. Đừng cắt lấy đoạn giữa rồi kết tội em.
-- **Lời dẫn `T011` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Lật trang đầu tiên, chúng tôi gặp lại Huyền của những năm còn mặc áo dài trắng đi học.
+- **Lời dẫn `T011` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,85 s)
+  > Này, dừng lại một chút — bạn có thấy câu đó quen không? Bây giờ cũng thế thôi: một nửa sự thật chỉ đủ để ta yên tâm phán xét, chứ chưa bao giờ là sự thật.
 - **Lời dẫn `T012` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Lớp ấy có đúng một Nàng Thơ, và khoảng hai chục ông tự phong mình là nhà thơ. Thằng Quý ngồi bàn sau hăng nhất.
-- **Lời dẫn `T013` · QUÝ** (`THOẠI` · 3/3 · nghỉ 0,45 s)
-  > Mày nhìn xem, cô ấy chấm mực thôi cũng ra một khổ thơ.
-- **Lời dẫn `T014` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,45 s)
-  > Khổ nỗi, Nàng Thơ chấm mực là để làm toán.
-- **Lời dẫn `T015` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Cuốn vở chia đời cô làm bốn chặng, đi từ cái tuổi chưa hiểu chuyện cho đến đêm mưa hôm nay.
+  > Lật trang đầu tiên, chúng tôi gặp lại Huyền của những năm còn mặc áo dài trắng đi học.
+- **Lời dẫn `T013` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
+  > Cả lớp năm ấy có một quy luật ngầm: Huyền cứ ngẩng lên là mấy ông bàn sau tự động biến thành thi sĩ.
+- **Lời dẫn `T014` · QUÝ** (`THOẠI` · 3/3 · nghỉ 0,45 s)
+  > Mày thấy không, tao mới làm tặng cô ấy bài thơ tám khổ.
+- **Lời dẫn `T015` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,45 s)
+  > Bài thơ đó Quý cất kỹ tới tận cuối năm. Nó không dám đưa — sợ đưa rồi vỡ mộng, thà ngồi ngắm từ xa còn đẹp hơn.
 - **Lời dẫn `T016` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Và tất cả bắt đầu ngay sau cánh cổng sắt nhà Huyền.
+  > Cả trường giữ hình ảnh Huyền y như thế: gọn gàng, sạch sẽ, không một vết xước. Cho tới khi cô tan học và bước chân về nhà.
 
 ## Cảnh 04 — Nhà ông phán
 
 - **Bối cảnh:** phòng khách nhà ông phán, vợ cả và vợ bé. **Hình dọc:** `canh-doc-04.webp`
-- **Diễn xuất:** Tả nhà rõ bối cảnh thời Pháp thuộc, deadpan nhẹ.
+- **Diễn xuất:** Tả nhà rõ bối cảnh thời Pháp thuộc, deadpan nhẹ. *(Ghi chú hình `06`: không dừng giọng phá tường thứ 4 lần nữa; hiện `2` thẻ chú thích góc màn hình ngắn `2–3 s` không át sub — `Ông phán (1930s)` ở `T018` và `Âu hóa nửa mùa` ở `T020`.)*
 - **Lời dẫn `T017` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Cha Huyền là ông phán — viên chức người Việt làm giấy tờ cho sở Pháp, lương cao, ngày nào đi làm cũng mặc bộ vét thẳng như thước kẻ.
+  > Mở cửa nhà ra, thứ đầu tiên đập vào mắt không phải sự bình yên — mà là bộ vét thẳng tắp như thước kẻ của cha cô.
 - **Lời dẫn `T018` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,45 s)
-  > Thời ấy, đàn ông có tiền vẫn được lấy thêm vợ lẽ công khai. Nên trong nhà có hai người đàn bà: mẹ Huyền là vợ cả giữ lễ giáo, còn bà hai là vợ bé được ông cưng như khách quý.
+  > Ông là ông phán, viên chức người Việt làm giấy tờ cho sở Pháp, lương cao, đi đâu cũng chỉn chu từ cổ áo tới gót giày.
 - **Lời dẫn `T019` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,45 s)
-  > Người thời ấy gọi đó là cảnh Âu hóa nửa mùa: ngoài cổng học đòi đèn điện, đồ Tây, nhưng sau cánh cửa vẫn giữ nguyên nếp gia trưởng cũ.
+  > Chỉ có điều thời ấy, đàn ông có tiền vẫn được cưới thêm vợ lẽ công khai. Nên trong chính ngôi nhà này có tới hai người đàn bà: mẹ Huyền là vợ cả giữ lễ giáo, còn bà hai là vợ bé được ông cưng như khách quý.
 - **Lời dẫn `T020` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,85 s)
-  > Lớn lên giữa hai nếp sống trái ngược ấy, Huyền bắt đầu thắc mắc — và người đầu tiên cô hỏi là mẹ.
+  > Người ta gọi đó là cảnh Âu hóa nửa mùa — ngoài cổng sáng đèn điện, đồ Tây, nhưng sau cánh cửa vẫn nguyên nếp gia trưởng cũ. Lớn lên giữa hai mặt ấy, Huyền bắt đầu thắc mắc, và người đầu tiên cô hỏi là mẹ.
 
 ## Cảnh 05 — Câu hỏi bị gạt
 
 - **Bối cảnh:** phòng khách, Huyền hỏi mẹ. **Hình dọc:** `canh-doc-05.webp`
-- **Diễn xuất:** Huyền hỏi thật thà; mẹ giật mình rồi gạt phắt.
+- **Diễn xuất:** Huyền hỏi thật thà; mẹ nén lặng qua động tác tay rồi gạt phắt. *(Ghi chú hình/âm `06`: panel `3` nhịp — kim khâu đều → kim khựng hẳn ở `T023` → cửa buồng khép & tiếng kéo cắt chỉ kêu tách ở `T027`.)*
 - **Lời dẫn `T021` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Một buổi chiều, trong lúc mẹ đang khâu áo, Huyền buột miệng hỏi đúng điều cả nhà luôn né tránh.
+  > Chiều hôm ấy, nắng nghiêng qua khung cửa gỗ. Mẹ Huyền ngồi cúi đầu khâu áo, mũi kim đều tăm tắp. Huyền ngồi cạnh mẹ, ngập ngừng rồi buột miệng hỏi đúng điều cả nhà luôn né tránh.
 - **Lời dẫn `T022` · HUYỀN** (`THOẠI` · 2/3 · nghỉ 0,45 s)
   > Mẹ ơi, sao cha có hai vợ, còn mẹ chỉ có một chồng?
-- **Lời dẫn `T023` · MẸ HUYỀN** (`THOẠI` · 3/3 · nghỉ 0,45 s)
+- **Lời dẫn `T023` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
+  > Mũi kim trên tay bà khựng hẳn lại. Bà vẫn cúi gằm, không ngẩng lên nhìn con.
+- **Lời dẫn `T024` · MẸ HUYỀN** (`THOẠI` · 3/3 · nghỉ 0,45 s)
   > Con gái con đứa! Hỏi những chuyện ấy làm gì?
-- **Lời dẫn `T024` · HUYỀN** (`THOẠI` · 1/3 · nghỉ 0,45 s)
+- **Lời dẫn `T025` · HUYỀN** (`THOẠI` · 1/3 · nghỉ 0,45 s)
   > Con chỉ muốn biết thôi. Thế mẹ có buồn không ạ?
-- **Lời dẫn `T025` · MẸ HUYỀN** (`THOẠI` · 1/3 · nghỉ 0,45 s)
+- **Lời dẫn `T026` · MẸ HUYỀN** (`THOẠI` · 1/3 · nghỉ 0,45 s)
   > Bao giờ lấy chồng khắc rõ. Vào buồng học bài!
-- **Lời dẫn `T026` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,45 s)
-  > Khắc rõ — tức là cứ đợi tới lúc đó rồi tự hiểu. Một câu trả lời tiện lợi tới mức chặn được mọi câu hỏi mà không cần giải thích chữ nào.
-- **Lời dẫn `T027` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Mẹ không đáp, thế là sáng hôm sau Huyền mang chuyện đó ra sân trường.
+- **Lời dẫn `T027` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,85 s)
+  > Cánh cửa buồng vừa khép, ngoài phòng khách chỉ còn tiếng kéo cắt chỉ kêu tách một tiếng rồi im bặt. Khắc rõ — nghĩa là cứ đợi tới lúc đó rồi tự hiểu. Không hỏi được ở nhà, sáng hôm sau Huyền mang nguyên câu hỏi ấy ra sân trường.
 
 ## Cảnh 06 — Bạn bè bàn tán
 
 - **Bối cảnh:** sân trường, bạn bè túm tụm. **Hình dọc:** `canh-doc-06.webp`
-- **Diễn xuất:** Nhịp nhanh, hơi trêu cái “hội đồng” học trò.
+- **Diễn xuất:** Nhịp nhanh, tinh nghịch, hơi trêu cái “hội đồng” học trò. *(Ghi chú âm/hình `06`: tiếng trống ra chơi → tiếng rì rào thì thầm, bàn tay che miệng cười, gương mặt ửng hồng.)*
 - **Lời dẫn `T028` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,45 s)
-  > Ở chỗ người lớn im lặng, hội đồng bạn học lập tức lên tiếng.
+  > Sân trường giờ ra chơi, dưới tán bàng râm nắng, mấy cô bạn chụm đầu vào nhau như đang giữ một bí mật động trời. Ở chỗ người lớn im lặng, hội đồng bạn học lập tức lên tiếng.
 - **Lời dẫn `T029` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Chuyện cưới xin, chuyện vợ cả vợ bé, đứa nào cũng ghé tai kể chắc như đinh đóng cột.
+  > Đứa thì che miệng cười khúc khích, đứa thì hạ giọng thì thầm chuyện cưới xin, chuyện phòng trong phòng ngoài, chuyện vì sao đàn ông cứ hay nhìn lén đàn bà — đứa nào cũng đỏ ửng tai mà kể chắc như đinh đóng cột.
 - **Lời dẫn `T030` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,85 s)
-  > Trong đó, số đứa biết thật là không đứa nào — nên tối về, Huyền vẫn phải tự đi tìm.
+  > Trong đó, số đứa biết thật là không đứa nào. Thế nên chiều ấy bước về nhà, lòng Huyền vẫn nặng trĩu những câu hỏi không có tên.
 
 ## Cảnh 07 — Cấm đoán càng tò mò
 
 - **Bối cảnh:** phòng Huyền, đèn dầu, sách. **Hình dọc:** `canh-doc-07.webp`
-- **Diễn xuất:** Chậm, thương cô bé, không đùa.
+- **Diễn xuất:** Chậm, thương cô bé, không đùa. *(Ghi chú âm/hình `06`: đêm tĩnh, tiếng dế, ngọn đèn dầu chao bóng; vách gỗ phòng bên có tiếng thì thầm và tiếng then cửa lạch cạch rất khẽ — gợi bằng không khí, không gợi dục trực diện.)*
 - **Lời dẫn `T031` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Đêm xuống, cô lật từng cuốn sách trên giá để kiếm một lời giải cho chuyện của mẹ.
+  > Đêm xuống, ngọn đèn dầu trên bàn chao bóng lên bức vách gỗ. Ngoài hiên có tiếng côn trùng rỉ rả, còn sâu trong dãy buồng bên cạnh, thỉnh thoảng vọng ra tiếng cười khẽ và tiếng cánh cửa cài then lạch cạch.
 - **Lời dẫn `T032` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Sách giáo khoa dạy cô tính diện tích hình thang, chép thuộc sử cũ. Còn những điều đang diễn ra ngay trong nhà thì không một trang nào viết.
+  > Huyền ngồi ép sát trang vở, gò má nóng ran mà chẳng hiểu vì sao. Cô lật hết sách giáo khoa trên giá — sách dạy tính diện tích hình thang, chép thuộc sử cũ, còn nỗi rạo rực kỳ lạ đang cựa quậy trong ngực thì không một trang nào gọi tên.
 - **Lời dẫn `T033` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Chẳng ai giải đáp, nên cô đành tự quan sát ngay trên bàn ăn mỗi sáng.
+  > Cấm đoán không làm lòng người ngủ yên; nó chỉ khiến cô bé nằm thao thức nghe từng tiếng động khẽ qua vách nhà, rồi sáng ra lặng lẽ mang ánh mắt dò xét xuống bàn ăn.
 
 ## Cảnh 08 — Hai mặt trong nhà
 
 - **Bối cảnh:** bữa sáng, cha ngồi đầu bàn. **Hình dọc:** `canh-doc-08.webp`
-- **Diễn xuất:** Cha nghiêm, đều; người dẫn điềm tĩnh, ngắn.
+- **Diễn xuất:** Cha nghiêm, đều; người dẫn điềm tĩnh, ngắn. *(Ghi chú âm/hình `06`: tiếng chén sứ, hơi trà nóng bốc lên giữa cha và bà hai; tiếng đũa chùng hẳn xuống đúng sau `T037`.)*
 - **Lời dẫn `T034` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Hôm ấy, ông phán vừa gắp thức ăn cho bà hai, vừa nghiêm giọng dạy con gái.
+  > Bữa sáng sớm, ánh nắng lùa qua mành tre. Hơi trà nóng còn bay lơ lửng giữa bàn, ông phán vừa dịu dàng gắp miếng ngon cho bà hai — ánh mắt mềm hẳn đi — rồi quay sang con gái, giọng bỗng cứng như thép.
 - **Lời dẫn `T035` · CHA HUYỀN** (`THOẠI` · 2/3 · nghỉ 0,45 s)
   > Đàn bà con gái quý nhất là biết giữ lễ, biết nhường nhịn.
 - **Lời dẫn `T036` · HUYỀN** (`THOẠI` · 2/3 · nghỉ 0,45 s)
@@ -144,9 +144,9 @@
 - **Lời dẫn `T037` · CHA HUYỀN** (`THOẠI` · 1/3 · nghỉ 0,45 s)
   > Ăn đi.
 - **Lời dẫn `T038` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,45 s)
-  > Cả bàn cúi xuống ăn. Không ai nhìn mắt cô.
+  > Tiếng đũa chạm bát bỗng chùng hẳn xuống. Bà hai khẽ che miệng cười, mẹ Huyền cúi sát vào chén cơm, không một ai ngẩng lên nhìn mắt cô.
 - **Lời dẫn `T039` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Từ bữa sáng ấy, Huyền thôi không hỏi người lớn nữa — đúng lúc cả thành phố ngoài cổng cũng đang thay đổi rất nhanh.
+  > Từ bữa sáng ấy, Huyền không còn hỏi người lớn nữa — đúng lúc ngoài cánh cổng kia, cả thành phố bắt đầu rộn lên những thanh âm mới lạ của thời tân thời.
 
 ## Cảnh 09 — Lễ giáo và tân thời va nhau
 
