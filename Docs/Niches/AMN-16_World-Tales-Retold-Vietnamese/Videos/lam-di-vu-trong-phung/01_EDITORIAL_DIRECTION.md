@@ -10,6 +10,7 @@
 ## File
 
 - [Hồ sơ nguồn và bản quyền](02_SOURCE_DOSSIER.md)
+- [Bản thiết kế đạo diễn bản dài 16:9](long/03_DIRECTOR_BLUEPRINT.md) (`🟡 Chờ Owner duyệt HG-1`)
 - [Cốt truyện và nhân vật](long/04_STORY_ARCHITECTURE.md)
 - [Kịch bản khung 64 cảnh](long/Khung-64-canh.md)
 - [Kịch bản lời thoại 64 cảnh](long/vi/05_SCRIPT.md), [kịch bản gốc v2](long/vi/Kich-ban-goc-v2.md)
