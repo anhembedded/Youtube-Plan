@@ -27,3 +27,26 @@ Tham khảo chung: liếc xéo (side-eye), mắt cún xin ăn (puppy eyes), nghi
 - [x] 10-c27-chill-cung-cau.jpg — Cảnh 27, cằm gác chân chill
 - [x] 00b-mau-bieu-cam-cau-vang.jpg — bảng mẫu biểu cảm 2×2
 - [x] QC: 4/4 đúng neo lông vàng/tai cụp/mũi đen, trọn khung, chữ đủ dấu, cảnh <45
+
+## Đợt 2 (8 meme + 2 bảng mẫu)
+- [x] 11-c06-trong-nhau.jpg — Cảnh 06 trông nhau
+- [x] 12-c11-canh-cong-vuon.jpg — Cảnh 11 canh cổng vườn
+- [x] 13-c12-quet-the.jpg — Cảnh 12 quẹt thẻ
+- [x] 14-c16-luot-ong-kinh.jpg — Cảnh 16 lướt ống kính
+- [x] 15-c18-suat-khong-cat.jpg — Cảnh 18 suất không cắt
+- [x] 16-c19-xet-duyet-khach.jpg — Cảnh 19 xét duyệt khách
+- [x] 17-c20-ngui-chao.jpg — Cảnh 20 ngửi chào
+- [x] 18-c25-co-xanh.jpg — Cảnh 25 cỏ xanh
+- [x] 00c-mau-meme-cau-vang-dot2a.jpg — bảng mẫu đợt 2A
+- [x] 00d-mau-meme-cau-vang-dot2b.jpg — bảng mẫu đợt 2B
+- [x] QC trực quan đã xem 2 sheet đợt 2 đạt: đúng neo lông vàng, tai cụp/dựng đúng cảnh, mũi đen, nhất quán một nhân vật
+- [x] Chỉ hài nửa đầu (cảnh 06, 11, 12, 16, 18, 19, 20, 25), cắt hẳn meme từ cảnh 45
+- [x] Nhãn pill dưới hình không đè mặt/thân, chữ đủ dấu tiếng Việt, lớn đọc rõ điện thoại
+- [ ] Owner duyệt đợt 2 trước khi đưa vào dựng video
+
+## Nhạc meme + video show
+- [x] nhac-meme-cau-vang-quay-bar.wav / .mp3 — nhạc tự tạo (không dùng nhạc có bản quyền), 7,74 giây, 124 BPM, −20,03 LUFS
+- [x] Khi dựng: duck nhạc dưới giọng (nhạc ~10–15% mix, hạ khi có thoại), không lấn lời
+- [x] Chỉ dùng ở cảnh hài nửa đầu, cắt hẳn từ cảnh 45 trở đi
+- [x] show-meme-cau-vang-quay-bar.mp4 — video show meme kèm nhạc quay bar (1280×720, 11,7 giây, H.264 yuv420p)
+- [ ] Owner duyệt nhạc/show trước khi đưa vào dựng video chính
