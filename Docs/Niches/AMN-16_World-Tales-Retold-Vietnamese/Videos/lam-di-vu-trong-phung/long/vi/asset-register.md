@@ -54,3 +54,124 @@ Giới hạn: giọng và nhạc đã trộn chung nên không sửa riêng đư
 | `VO-19` | Câu T09, giọng riêng, đã cân mức · `voice/VO-19_T09_me_b04.wav` | ElevenLabs `eleven_v4`, 2026-12-22, flow `hTpSkgUhNJOYVtUqTz2K`; giọng theo 05b của bản short | In-house |
 | `VO-20` | Câu T10, giọng riêng, đã cân mức · `voice/VO-20_T10_narrator_b04.wav` | ElevenLabs `eleven_v4`, 2026-12-22, flow `hTpSkgUhNJOYVtUqTz2K`; giọng theo 05b của bản short | In-house |
 | `BGM-02` | Nhạc nền piano và cello · `bgm/BGM-02_piano-cello-history-take1.mp3` | Kho nhạc chung `Docs/Resources/Audio/BGM/` | In-house |
+
+## Full masters PG01–PG64 (2026-12-23)
+
+Drive folder: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`) — https://drive.google.com/drive/folders/19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu
+
+Owner duyệt 21 take Major ưu tiên 2 ngày 2026-12-23; canonical PG01–PG64 (69 trang gồm A/B), toàn khung 16:9 2048×1152, không dải phụ đề. Đường dẫn timeline tương đối thư mục `long/vi/` (nơi đặt register này); máy nhận pull main, tải file Drive về đúng `images/PGxx.webp` rồi mới build/lint.
+
+## Masters (69)
+
+| ID | PG | SC | Asset & file | Source | Licence |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `VA-201` | PG01 | SC-01 | master · `images/PG01.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1sE-imeOGlN7YHeT6Q7IIQGTcoghRvDcA`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-202` | PG02 | SC-02 | master take `PG02-v5` · `images/PG02.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1OXTT4hhOkNqvShbcMucyYMsGhLJfIoVw`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-203` | PG03 | SC-03 | master take `PG03-v6` · `images/PG03.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1J4VEM8xdS2NMTeaW1lg8Sr4LworcPpH_`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-204` | PG04 | SC-04 | master · `images/PG04.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1Fy7uVPsJ0rdIKdp36R_v0vtelCuvaUk6`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-205` | PG05 | SC-05 | master · `images/PG05.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1VnIh2uPDkQjl8GG24Y9YJvi1IgYns6L2`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-206` | PG06 | SC-06 | master · `images/PG06.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1RIwOxtce88r4JcGD1ZVlN33jab2Xm-2A`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-207` | PG07 | SC-07 | master · `images/PG07.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1lYuxhSFdrBFreuLoWC_2DeG9qTAxh1IX`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-208` | PG08 | SC-08 | master · `images/PG08.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1u4PNflwQ8WE4P25fbbfixro6CdxiJvEr`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-209` | PG09 | SC-09 | master · `images/PG09.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1vabebAOPy0po-jYy9dfEucV5t6TqpH6a`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-210` | PG10 | SC-10 | master · `images/PG10.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1AsemCxRnkbihXVnuXwW6lrD2DmKzMudt`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-211` | PG11 | SC-11 | master · `images/PG11.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1oXe4CeAtBZ_Utmzmg43RxZzcKbxBrq5P`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-212` | PG12 | SC-12 | master take `PG12-v4` · `images/PG12.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1uKWuCGf4PvTAeFj9dVS18ZUevzhp0SmX`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-213` | PG13 | SC-13 | master take `PG13-v8` · `images/PG13.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1tP9Vs2oQFDFcks9HFZzdw6h6UDxS-Hd9`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-214` | PG14 | SC-14 | master · `images/PG14.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1AUNUkhdpDqkavkcuHDcIRSdSlSrJIA2Y`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-215` | PG15 | SC-15 | master · `images/PG15.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1tlW0lv--fb45-fVy5MpgaIzqrNBUm2GA`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-216` | PG16 | SC-16 | master · `images/PG16.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1_VFAOqOTA4FFkl9aYqSav0Qak_AGjV-N`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-217` | PG17 | SC-17 | master · `images/PG17.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1DCs5A2JZ5JDuoSFkIgQN5Axydbm9b-22`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-218` | PG18 | SC-18 | master · `images/PG18.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1pqvzcrx6zM0aynvKDVlHoZhcGWBM4oGy`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-219` | PG19A | SC-19 | master · `images/PG19A.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1RoIsU97yMmae660p6ylLShjlFOWZghup`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-220` | PG19B | SC-19 | master · `images/PG19B.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1F0lkokQ8o48UxdaLN4hVFu2KbRzMVrBv`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-221` | PG20 | SC-20 | master · `images/PG20.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1ViQm7tV4_mIPpIuTMIBGG2vDW9YYDfTV`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-222` | PG21 | SC-21 | master · `images/PG21.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1TTSN9c7ZcT6C-jgyvPf-71bGp5VZ3Oyf`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-223` | PG22 | SC-22 | master · `images/PG22.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `17hxZ_Qg7dUIijiPavZjrhc626x6C-HFv`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-224` | PG23 | SC-23 | master · `images/PG23.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1XUvNIDZi-5iH_G9KLCMADHPaPSnpAp9m`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-225` | PG24 | SC-24 | master take `PG24-v5` · `images/PG24.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1rlcygZ93hUwPsMsD-lVRwWuwuzynm8aR`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-226` | PG25 | SC-25 | master take `PG25-v4` · `images/PG25.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1izZNoCd-p7NW9vQCugI2I3wwm-51_wo1`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-227` | PG26 | SC-26 | master take `PG26-v9` · `images/PG26.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1qX2wFRE3vOgFKFVkixYnLYZ9nOg3qTwi`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-228` | PG27 | SC-27 | master take `PG27-v9` · `images/PG27.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1t1qZJfu97LNDrFdrCPvEvqzgV9xiZvqx`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-229` | PG28 | SC-28 | master take `PG28-v7` · `images/PG28.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1vqJ0x__uiy7VU1C2HSP4TWFChNKLro_3`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-230` | PG29 | SC-29 | master · `images/PG29.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1-r9VbHGQ9fNT25OJmKPpC6wcfADpeAzp`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-231` | PG30 | SC-30 | master · `images/PG30.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1YGvtIVer1mZfk9vmhEqVsyVBeNwfPHlK`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-232` | PG31A | SC-31 | master · `images/PG31A.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1RyCCvTLJctWIFpZdbgOzmXc1kFjpw1X2`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-233` | PG31B | SC-31 | master · `images/PG31B.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1Q25MJ1P_UKZvEOTF7JdVv8satraRF_Kf`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-234` | PG32A | SC-32 | master take `PG32A-v6` · `images/PG32A.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1I3TaiYxfHCUiKFwOx1xm_Z7HJOuoS-CJ`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-235` | PG32B | SC-32 | master take `PG32B-v8` · `images/PG32B.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1sor50bJ4hWbsKhx-LCHidAy2-FxLzl3U`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-236` | PG33 | SC-33 | master · `images/PG33.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `12dJ-Cs6_ahBD6-0TuI-laCJcqtp66jOe`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-237` | PG34 | SC-34 | master · `images/PG34.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `12hdka1bzrQgFacyD1-wK_nCRykn7isw8`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-238` | PG35 | SC-35 | master · `images/PG35.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1x9SxMluF4z2JFD9Dp6UuYv86Ezg_oAG0`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-239` | PG36 | SC-36 | master · `images/PG36.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1idVdTYlIuIzmPwPFHkXu3sBimXU1ctYy`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-240` | PG37 | SC-37 | master · `images/PG37.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `115Xcwiyg5zcj6o18MtDO0oT4t1Ko3GxZ`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-241` | PG38 | SC-38 | master · `images/PG38.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1hT-MeWYjnsLiljuLWMHnbtkquE6mi2E7`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-242` | PG39 | SC-39 | master · `images/PG39.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1NpBXWFkwrjYwhAxJ0b1WzIYsXWz1m3qf`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-243` | PG40 | SC-40 | master · `images/PG40.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1F5JB8CypZVT4pjgtLGF4_BCXoeQqzWKl`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-244` | PG41 | SC-41 | master · `images/PG41.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1dgu3081MwAhAMbjVTpL7JuuwB4QfFByF`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-245` | PG42 | SC-42 | master · `images/PG42.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `19wkfaNOa7buZXIfeKN5wQoWfhCTORDQP`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-246` | PG43A | SC-43 | master · `images/PG43A.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1q5NoR45WEzbwPa5YwF87o3GtsTfZIpKv`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-247` | PG43B | SC-43 | master take `PG43B-v5` · `images/PG43B.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1um47nHCJaxlDwn3bSNIBvsu_IN4j5PG2`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-248` | PG44A | SC-44 | master · `images/PG44A.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1UwpwubmGsWaVH_e5M8ksTaXoGy-IxJLq`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-249` | PG44B | SC-44 | master · `images/PG44B.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `17xNngEIQzXrUN4y673AvVhQRL7Z_1X2m`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-250` | PG45 | SC-45 | master · `images/PG45.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1_NkiZmQHp3Y2BoITVuiKHyqteoBhpPih`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-251` | PG46 | SC-46 | master take `PG46-v4` · `images/PG46.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1WGmjN6Urx_zSDaDfqTkCqKLJYsBCA4OE`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-252` | PG47 | SC-47 | master take `PG47-v31` · `images/PG47.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1NfsRE-vunwCib746oMfvajJb6t5S4VY7`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-253` | PG48 | SC-48 | master take `PG48-v7` · `images/PG48.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1vkyLEBvQqfnlAL0Tbc8Z2tEW_Cwi-ZtX`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-254` | PG49 | SC-49 | master take `PG49-v9` · `images/PG49.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1ZwvjZ3Bs0_tahQEWs1ei_d4_Uy1N_JcO`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-255` | PG50 | SC-50 | master take `PG50-v14` · `images/PG50.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `103LHGhjt1pDVSnd3_0UB5t6pZPkNg4Ru`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-256` | PG51 | SC-51 | master · `images/PG51.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `17RNqGEHiPFg80ZyHj0tnd7yX-9zgG5V2`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-257` | PG52 | SC-52 | master · `images/PG52.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1IumhliLeHpw_63UMXOK8PFMXlJsHS-sT`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-258` | PG53 | SC-53 | master · `images/PG53.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1k5mSjQwtZbGHW31IgmCdLuLTPzV0av8I`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-259` | PG54 | SC-54 | master take `PG54-v5` · `images/PG54.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1pfyG4yrzDQErBNgz1QHKJtPfnmFiiXb-`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-260` | PG55 | SC-55 | master · `images/PG55.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1MImi88eRTAewX5xdZGr7kFd5-wS87et5`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-261` | PG56 | SC-56 | master take `PG56-v5` · `images/PG56.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1qeHtE-lo22UVFSQLKo4jaTgOa0UBT7Mn`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-262` | PG57 | SC-57 | master · `images/PG57.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1_AzgMnQm_teQKu3ze5MvV04AW5_yHRBj`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-263` | PG58 | SC-58 | master · `images/PG58.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1Ki-S9NE0TmDPukL3FfwLL09K2ld2LUQc`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-264` | PG59 | SC-59 | master · `images/PG59.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1zmFwhvSxgMfdpNQhswDa95yO3VExYuTy`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-265` | PG60 | SC-60 | master · `images/PG60.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1q90e3WwoucnwqBZiAYPaPTyoOfqriybN`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-266` | PG61 | SC-61 | master take `PG61-v3` · `images/PG61.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `18DWevNRR9N7CCJJxWE5MKS8FwOsCqCid`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-267` | PG62 | SC-62 | master take `PG62-v3` · `images/PG62.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1-lMlIyq8zQsYFTwNk6xErNUPDffiMYMI`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-268` | PG63 | SC-63 | master · `images/PG63.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1f3gW0-eZNyDKpbTeye9m2RpMu3osIfIr`; AI-generated in-house 2026-12-23 | In-house |
+| `VA-269` | PG64 | SC-64 | master · `images/PG64.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1jnniWO4AGI7Y4g_jQa43nFFko16_zGNl`; AI-generated in-house 2026-12-23 | In-house |
+
+## Character anchors (reference, không vào timeline)
+
+| ID | Asset & file | Source | Licence |
+| :--- | :--- | :--- | :--- |
+| `VA-301` | anchor · `../../assets/anchors/01-huyen-anchor.png` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1Ar16i018IEr_aFwhDObtoGG19RvKIXvJ`; AI-generated in-house 2026-12-22/23 | In-house |
+| `VA-302` | anchor · `../../assets/anchors/02-quy-anchor.png` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1Nptqm4faPvyACrSl2Qg9xt_zq67ihGMm`; AI-generated in-house 2026-12-22/23 | In-house |
+| `VA-303` | anchor · `../../assets/anchors/03-nguoi-ke-toi-anchor.jpg` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1Z-Jkdgyv5wZjLaV2cgPsKYjCReWOsgbf`; AI-generated in-house 2026-12-22/23 | In-house |
+| `VA-304` | anchor · `../../assets/anchors/04-cha-huyen-ong-phan-anchor.jpg` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1uDRlUDnjGPY-NKkplPgR1cGOFoAOhndL`; AI-generated in-house 2026-12-22/23 | In-house |
+| `VA-305` | anchor · `../../assets/anchors/05-me-huyen-anchor.jpg` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1TXfKMVn61lYiFB0f36a4qezRvnwATHQ-`; AI-generated in-house 2026-12-22/23 | In-house |
+| `VA-306` | anchor · `../../assets/anchors/06-vo-be-cua-cha-anchor.png` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1GBq66TSWOrAZdTTcgvPEOM6YSYfoOsKk`; AI-generated in-house 2026-12-22/23 | In-house |
+| `VA-307` | anchor · `../../assets/anchors/07-kim-anchor.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1_kHezD-fzMitazWMZ6LAOk8_B5XRSFmo`; AI-generated in-house 2026-12-22/23 | In-house |
+| `VA-308` | anchor · `../../assets/anchors/08-tan-anchor.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1vVY-mBaNRh6rcRgueuUSU7B-Ax2IYNwq`; AI-generated in-house 2026-12-22/23 | In-house |
+| `VA-309` | anchor · `../../assets/anchors/09-luu-anchor.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1bZ2El11Pl05NpeO9775fKxXxzx2cxR8X`; AI-generated in-house 2026-12-22/23 | In-house |
+| `VA-310` | anchor · `../../assets/anchors/10-ba-chu-anchor.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1hjZP8DalVdR1PlgwR8Nk4F8B7I2zNhd8`; AI-generated in-house 2026-12-22/23 | In-house |
+| `VA-311` | anchor · `../../assets/anchors/11-kim-huyen-wedding-anchor.png` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1dnOPwr5cbosK1ry4LTQ8wRFQGSY4Gok6`; AI-generated in-house 2026-12-22/23 | In-house |
+| `VA-312` | anchor · `../../assets/anchors/12-huyen-den-do-anchor.png` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1JEGIzf_Fgkpt8Xd6G8Q0e_hwB4htLp38`; AI-generated in-house 2026-12-22/23 | In-house |
+
+## Take map Major ưu tiên 2 (owner duyệt 2026-12-23)
+
+- PG02 ← `PG02-v5.webp` · sha256 `fb9e45ea0922c0b9cd6a9677b0dea4688f878b3fe8348bdf073e66c793ef3be1`
+- PG03 ← `PG03-v6.webp` · sha256 `78a6dea348115caf30531b795efb8f72947ec56b8afa5792922191d19acf36ba`
+- PG12 ← `PG12-v4.webp` · sha256 `4161b4af9c480a98dcfeddb3218ae2b9bb99998d6ac95bc371b8c36cf284e128`
+- PG13 ← `PG13-v8.webp` · sha256 `29f161ea3f66fc0b10a21afd29f87f4cfad70661e3bf33c3b4eaf345489762ed`
+- PG24 ← `PG24-v5.webp` · sha256 `369e566f1351d28711b4068bae2b037a0ea2d3561a377d2e67f178d94d768838`
+- PG25 ← `PG25-v4.webp` · sha256 `5eb145cb75e0542710a8110b6b5aad1f3d912a980aba60da4cb1c6692acb17ba`
+- PG26 ← `PG26-v9.webp` · sha256 `ce36ef10718dc994dce5c9a9378b0b073e61b66262208ab6305ab097cc548c2e`
+- PG27 ← `PG27-v9.webp` · sha256 `4839c20069ef9b0facadcc6e7d233f3480f8be6fe05190b8d068be9db8c8f096`
+- PG28 ← `PG28-v7.webp` · sha256 `c4411568c20d3c904f84a2e791de8846d00f94ee630b833614bdbbaec3b2a6ee`
+- PG32A ← `PG32A-v6.webp` · sha256 `64028db727d22e28cad3d609327b040fb8b5e3d61d3a6b1a921b41a9d5f1396d`
+- PG32B ← `PG32B-v8.webp` · sha256 `586ef37be8a334220145f8410e5d94459e0e1abc69b796b870e9221cc15f3c0b`
+- PG43B ← `PG43B-v5.webp` · sha256 `759f29771e5650cb8ea9f44c23c589d5571ee09a5027c52af94581b43287ba13`
+- PG46 ← `PG46-v4.webp` · sha256 `8040f2253bd668d6401034d519caa9ea1245c4f5e199e2c7fc1e7975ab1abc48`
+- PG47 ← `PG47-v31.webp` · sha256 `0918f5df567cd44eecff10ad73a077e817f1e39e36284cd702b22787fe748e33`
+- PG48 ← `PG48-v7.webp` · sha256 `1da6717ca289debc18b52b4e75fd44c25173274b7b5c3e787589cd3b62ca16b0`
+- PG49 ← `PG49-v9.webp` · sha256 `1ae141fc57c050aca09330d2501ec4c174fc47adb8bfcb5bbfce1d8ad421e96e`
+- PG50 ← `PG50-v14.webp` · sha256 `46a4ec80990d5ed6ebc41ebbf02460890c38c23108d173fc7c4a09e8b020e264`
+- PG54 ← `PG54-v5.webp` · sha256 `185de97c452575b53f441a6499c7f70bd67f92cb11cb50b06b513ccc321519e9`
+- PG56 ← `PG56-v5.webp` · sha256 `db47aed63398707af10a79b6821f281b6d0a76c031263131fd2f9bd762749ff7`
+- PG61 ← `PG61-v3.webp` · sha256 `192ed776ff52c45815750dcc251dbbedfb1bc8780593fdd855e2e94d7524bad4`
+- PG62 ← `PG62-v3.webp` · sha256 `37b84f8e71379097fa52e21a1ee9df9b938bbb8d56b20b23104b058cc01d5a07`
