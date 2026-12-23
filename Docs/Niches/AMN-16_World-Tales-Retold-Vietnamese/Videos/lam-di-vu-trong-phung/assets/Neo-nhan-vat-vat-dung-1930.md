@@ -26,9 +26,9 @@ Bảng màu: nền giấy be ấm + nhấn theo chặng: trắng học trò, h�
 
 ---
 
-## Spec anchor chi tiết + khóa retro 2026-12-23
+## Spec anchor chi tiết + khóa retro 2026-12-23 (cập nhật anchor Lưu owner)
 
-> Ảnh anchor binary chưa đăng ký Drive/asset-register trong lượt text này; tên file dưới đây là anchor local chờ lượt asset. Khóa retro ở cuối thắng mô tả cũ xung đột.
+> Anchor binary ở Drive `AMN-16_lam-di-masters`, đăng ký trong `long/vi/asset-register.md` (VA-301–313). Khóa retro thắng mô tả cũ xung đột. Huyền tóc đen dài qua vai mọi giai đoạn, mặt đúng tuổi; gen phải đính hình cũ/anchor/style refer.
 
 # Character Anchors — Hà Nội 1930s
 
@@ -100,7 +100,8 @@ Người dùng gửi thêm ngày 2026-12-22, cùng phong cách sơn dầu ấm H
 
 - `07-kim-anchor.webp` — Kim tham tá giàu ăn chơi, răng vàng, vét Tây, đồng hồ vàng.
 - `08-tan-anchor.webp` — Tân doanh nhân vét trắng, nhẫn kim cương, hào hoa nhưng mắt tính toán; không làm mặt ngôi sao cạnh tranh Huyền.
-- `09-luu-anchor.webp` — Lưu học trò nghèo, áo the sờn, giày vải, sách sờn gáy.
+- `09-luu-anchor-owner.png` — **anchor Lưu chuẩn owner gửi 2026-12-23, thắng bản 09 cũ**: sinh viên nghèo Hà Nội 1930s, mặt đúng ảnh, gầy hiền lặng, áo dài the đen, quần trắng, gile sờn variant, ôm sách sờn. Mọi cảnh có Lưu bắt buộc đính ảnh này khi gen.
+- `09-luu-anchor.webp` — bản Lưu cũ, chỉ tham chiếu phụ.
 - `10-ba-chu-anchor.webp` — Bà chủ nhà đèn đỏ, sắc sảo từng trải, cầm sổ nợ; trang phục khóa áo đen trong cảnh đèn đỏ, không mặc áo đỏ của Huyền.
 - `11-kim-huyen-wedding-anchor.png` — anchor cưới owner chốt cho mặt Kim chú rể và mặt Huyền; cảnh có Kim/Huyền phải đính kèm.
 - `12-huyen-den-do-anchor.png` — áo đèn đỏ Huyền owner chốt từ PG45: áo dài đỏ sexy mỏng, tay sheer, lưng hở vừa, tóc xõa.
