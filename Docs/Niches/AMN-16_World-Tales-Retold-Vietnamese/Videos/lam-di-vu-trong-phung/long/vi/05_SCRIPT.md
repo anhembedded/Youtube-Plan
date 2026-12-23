@@ -39,7 +39,7 @@
 - **Bối cảnh:** làng chơi, cửa mở, đèn đỏ. **Hình dọc:** `canh-doc-01.webp`
 - **Diễn xuất:** Vào ngay, rõ bối cảnh Hà Nội 1930, gấp rồi hẫng ở chữ “Huyền”.
 - **Lời dẫn `T001` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Đừng kết tội em khi chưa đọc hết. Đó là câu đầu tiên Huyền nói với chúng tôi, trong căn phòng đèn đỏ, áo dài ôm eo, son đỏ, ánh mắt khô và thẳng đến mức Quý đánh rơi cả chiếc mũ.
+  > Đừng kết tội em khi chưa đọc hết. Đó là câu đầu tiên Huyền nói với chúng tôi, trong căn phòng ngập ánh đèn đỏ, áo dài ôm eo, son đỏ, ánh mắt khô và thẳng đến mức Quý đánh rơi cả chiếc mũ.
 - **Lời dẫn `T002` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,6 s)
   > Đây là cuốn vở một cô gái nhà lành viết ở một ngôi nhà trên phố đèn đỏ. Đọc hết, bạn sẽ phải chọn: lỗi ở cô ấy, hay ở tất cả những người từng dạy cô ấy phải ngoan?
 - **Lời dẫn `T003` · QUÝ** (`THOẠI` · 3/3 · nghỉ 0,45 s)
@@ -633,7 +633,7 @@
 - **Bối cảnh:** phòng nhỏ, đèn đỏ. **Hình dọc:** `canh-doc-45.webp`
 - **Diễn xuất:** [NO-HUMOR] Rất chậm.
 - **Lời dẫn `T184` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 1,6 s)
-  > Đêm đầu tiên sau cánh cửa đèn đỏ, Huyền mặc bộ áo dài mới ôm lấy eo thon, môi son đỏ, tóc uốn ôm vai, đứng trước gương mà không dám nhìn thẳng vào mắt mình. Tiếng nhạc vọng từ phòng khách, tiếng ly chạm, tiếng cười đàn ông. Cô mở trang sau của cuốn vở học trò cũ, viết vỏn vẹn một dòng: hôm nay tôi không soi gương.
+  > Đêm đầu tiên dưới ánh đèn đỏ, Huyền mặc bộ áo dài mới ôm lấy eo thon, môi son đỏ, tóc uốn ôm vai, đứng trước gương mà không dám nhìn thẳng vào mắt mình. Tiếng nhạc vọng từ phòng khách, tiếng ly chạm, tiếng cười đàn ông. Cô mở trang sau của cuốn vở học trò cũ, viết vỏn vẹn một dòng: hôm nay tôi không soi gương.
 
 ## Cảnh 46 — Khách đủ hạng
 
@@ -730,7 +730,7 @@
 - **Bối cảnh:** phòng nhỏ, ba người. **Hình dọc:** `canh-doc-54.webp`
 - **Diễn xuất:** Trở lại đêm mở khung, trầm.
 - **Lời dẫn `T210` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Và đó là cuốn vở mà đêm ấy, trong căn phòng đèn đỏ, Huyền đặt thẳng vào tay tôi. Áo dài ôm eo, son đỏ, ánh mắt khô và thẳng như lúc đầu. Tay cô run, nhưng mắt thì không khóc. Quý đứng bên cạnh, mũ cầm trong tay, không nói được câu nào.
+  > Và đó là cuốn vở mà đêm ấy, trong căn phòng ngập ánh đèn đỏ, Huyền đặt thẳng vào tay tôi. Áo dài ôm eo, son đỏ, ánh mắt khô và thẳng như lúc đầu. Tay cô run, nhưng mắt thì không khóc. Quý đứng bên cạnh, mũ cầm trong tay, không nói được câu nào.
 
 ## Cảnh 55 — Lời Huyền gửi lại
 

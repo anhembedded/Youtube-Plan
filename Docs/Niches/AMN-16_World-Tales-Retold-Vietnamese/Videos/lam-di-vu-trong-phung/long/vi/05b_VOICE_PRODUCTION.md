@@ -59,7 +59,7 @@ TTS text khớp script canonical; tag chỉ ở đầu câu khi đổi cách di�
 - **Cấm lặp:** Thoại đã nói nghịch lý; giọng không thêm bi lụy.
 **`T001`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T001_narrator_sc01.wav`
 ```text
-Đừng kết tội em khi chưa đọc hết. Đó là câu đầu tiên Huyền nói với chúng tôi, trong căn phòng đèn đỏ, áo dài ôm eo, son đỏ, ánh mắt khô và thẳng đến mức Quý đánh rơi cả chiếc mũ.
+Đừng kết tội em khi chưa đọc hết. Đó là câu đầu tiên Huyền nói với chúng tôi, trong căn phòng ngập ánh đèn đỏ, áo dài ôm eo, son đỏ, ánh mắt khô và thẳng đến mức Quý đánh rơi cả chiếc mũ.
 ```
 **`T002`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,6 s) -> `voice/T002_narrator_sc01.wav`
 ```text
@@ -983,7 +983,7 @@ Bà chủ chấm mực, viết một cái tên khác, nét bút chậm rãi, m�
 - **Cấm lặp:** Cấm hài, cấm gợi dục trực diện; gợi cảm chỉ trang phục/ánh mắt.
 **`T184`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 1,6 s) -> `voice/T184_narrator_sc45.wav`
 ```text
-[sober] Đêm đầu tiên sau cánh cửa đèn đỏ, Huyền mặc bộ áo dài mới ôm lấy eo thon, môi son đỏ, tóc uốn ôm vai, đứng trước gương mà không dám nhìn thẳng vào mắt mình. Tiếng nhạc vọng từ phòng khách, tiếng ly chạm, tiếng cười đàn ông. Cô mở trang sau của cuốn vở học trò cũ, viết vỏn vẹn một dòng: hôm nay tôi không soi gương.
+[sober] Đêm đầu tiên dưới ánh đèn đỏ, Huyền mặc bộ áo dài mới ôm lấy eo thon, môi son đỏ, tóc uốn ôm vai, đứng trước gương mà không dám nhìn thẳng vào mắt mình. Tiếng nhạc vọng từ phòng khách, tiếng ly chạm, tiếng cười đàn ông. Cô mở trang sau của cuốn vở học trò cũ, viết vỏn vẹn một dòng: hôm nay tôi không soi gương.
 ```
 
 ### `SC-46` — Khách đủ hạng · `T185–T189`
@@ -1123,7 +1123,7 @@ Cô viết liền mười bảy đêm dưới ngọn đèn dầu leo lét, mắt
 - **Cấm lặp:** Không lặp hook bằng cảm xúc thừa.
 **`T210`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T210_narrator_sc54.wav`
 ```text
-[sober] Và đó là cuốn vở mà đêm ấy, trong căn phòng đèn đỏ, Huyền đặt thẳng vào tay tôi. Áo dài ôm eo, son đỏ, ánh mắt khô và thẳng như lúc đầu. Tay cô run, nhưng mắt thì không khóc. Quý đứng bên cạnh, mũ cầm trong tay, không nói được câu nào.
+[sober] Và đó là cuốn vở mà đêm ấy, trong căn phòng ngập ánh đèn đỏ, Huyền đặt thẳng vào tay tôi. Áo dài ôm eo, son đỏ, ánh mắt khô và thẳng như lúc đầu. Tay cô run, nhưng mắt thì không khóc. Quý đứng bên cạnh, mũ cầm trong tay, không nói được câu nào.
 ```
 
 ### `SC-55` — Lời Huyền gửi lại · `T211–T213`

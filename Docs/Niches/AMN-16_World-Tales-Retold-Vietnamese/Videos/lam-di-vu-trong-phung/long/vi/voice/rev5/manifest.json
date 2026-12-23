@@ -4,16 +4,16 @@
     "speaker": "NGƯỜI DẪN",
     "file": "voice/rev5/T001_narrator_sc01.mp3",
     "parts": 1,
-    "duration_s": 12.32,
-    "bytes": 297212
+    "duration_s": 12.88,
+    "bytes": 311004
   },
   {
     "tid": "T002",
     "speaker": "NGƯỜI DẪN",
     "file": "voice/rev5/T002_narrator_sc01.mp3",
     "parts": 1,
-    "duration_s": 10.56,
-    "bytes": 255207
+    "duration_s": 11.92,
+    "bytes": 287808
   },
   {
     "tid": "T003",
@@ -92,8 +92,8 @@
     "speaker": "NGƯỜI DẪN",
     "file": "voice/rev5/T012_narrator_sc03.mp3",
     "parts": 1,
-    "duration_s": 10.8,
-    "bytes": 260849
+    "duration_s": 11.6,
+    "bytes": 280284
   },
   {
     "tid": "T013",
@@ -1564,8 +1564,8 @@
     "speaker": "NGƯỜI DẪN",
     "file": "voice/rev5/T192_narrator_sc47.mp3",
     "parts": 1,
-    "duration_s": 12.8,
-    "bytes": 308496
+    "duration_s": 13.76,
+    "bytes": 331693
   },
   {
     "tid": "T193",
@@ -1708,8 +1708,8 @@
     "speaker": "NGƯỜI DẪN",
     "file": "voice/rev5/T210_narrator_sc54.mp3",
     "parts": 1,
-    "duration_s": 17.04,
-    "bytes": 410688
+    "duration_s": 16.96,
+    "bytes": 408807
   },
   {
     "tid": "T211",
