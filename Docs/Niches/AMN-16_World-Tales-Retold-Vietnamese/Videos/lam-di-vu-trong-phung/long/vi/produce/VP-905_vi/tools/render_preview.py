@@ -44,10 +44,16 @@ def panel_frame(clip, t):
     src = load_pic(lay["picture"])
     # cover-crop source to panel aspect, then zoom window
     sa, ba = src.width / src.height, bw / bh
+    fx0, fy0 = lay.get("focal", [0.5, 0.5])
     if sa > ba:
-        cw = int(src.height * ba); cx = (src.width - cw) // 2; box = (cx, 0, cx + cw, src.height)
+        cw = int(src.height * ba)
+        cx = min(max(int(src.width * fx0 - cw / 2), 0), src.width - cw)
+        box = (cx, 0, cx + cw, src.height)
     else:
-        ch = int(src.width / ba); cy = (src.height - ch) // 2; box = (0, cy, src.width, cy + ch)
+        ch = int(src.width / ba)
+        # focal-aware vertical crop: portrait panels keep head/face (review 1fps)
+        cy = min(max(int(src.height * fy0 - ch / 2), 0), src.height - ch)
+        box = (0, cy, src.width, cy + ch)
     img = src.crop(box)
     zw, zh = int(img.width / zoom), int(img.height / zoom)
     fx, fy = lay.get("focal", [0.5, 0.5])

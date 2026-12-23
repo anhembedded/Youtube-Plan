@@ -15,15 +15,15 @@ SERIF_I = "/usr/share/fonts/truetype/noto/NotoSerif-Italic.ttf"
 
 CHAPTERS = [
     # file stem, kicker, title, quote
-    ("chapter-big-2", "CHƯƠNG HAI · SC08–21", "Người chịu nghe",
+    ("chapter-big-2", "CHƯƠNG HAI", "Người chịu nghe",
      "Người chịu nghe\nlàm Huyền\nmất tất cả."),
-    ("chapter-big-3", "CHƯƠNG BA · SC22–33", "Đám cưới không chú rể",
+    ("chapter-big-3", "CHƯƠNG BA", "Đám cưới không chú rể",
      "Chỉ có người mua\nvà món hàng\nđẹp nhất chợ."),
-    ("chapter-big-4", "CHƯƠNG BỐN · SC34–43", "Đi tìm Tân",
+    ("chapter-big-4", "CHƯƠNG BỐN", "Đi tìm Tân",
      "Hai chiếc nhẫn\ntrả lại —\nmột hóa đơn\ncho cả đời người."),
-    ("chapter-big-5", "CHƯƠNG NĂM · SC44–54", "Ngôi nhà ở phố đèn đỏ",
+    ("chapter-big-5", "CHƯƠNG NĂM", "Ngôi nhà ở phố đèn đỏ",
      "Đàn bà sinh ra\nđã có giá.\nỞ đây,\ncô tự ra giá."),
-    ("chapter-big-6", "CHƯƠNG SÁU · SC55–64", "Đọc hết rồi hãy phán",
+    ("chapter-big-6", "CHƯƠNG SÁU", "Đọc hết rồi hãy phán",
      "Đừng kết tội em\nkhi chưa\nđọc hết."),
 ]
 

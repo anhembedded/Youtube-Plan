@@ -800,3 +800,41 @@
 | `UI-919` | quote-5.png · `assets/ui/quote-5.png` | In-house, generate_plates.py | In-house |
 | `UI-920` | chapter-big-6.png · `assets/ui/chapter-big-6.png` | In-house, generate_plates.py | In-house |
 | `UI-921` | quote-6.png · `assets/ui/quote-6.png` | In-house, generate_plates.py | In-house |
+
+## GEN1080 inset + UI plates — Drive verify 2026-12-23 (VP-905)
+
+8 inset gen1080 mới thay vào timeline VP-905 (VA-2001–VA-2008: SC20 Lưu, SC21 đo áo, SC28 chạm tay, SC41 mặt tiền, SC45 gương, SC50 plain, SC51 rương, SC52 bút) cùng toàn bộ 22 UI plate UI-901–UI-922 (gồm `UI-922` credits.png chưa có trong bảng trên).
+Drive: `AMN-16_lam-di-masters/insets/gen1080/` (folder id `1rYDdFK9XBqFfPic6uOnrUPbqHB6y9Nyd`) cho VA-2001–VA-2008; `AMN-16_lam-di-masters/ui-plates/` (folder id `16ZyhulaXJ-3320v2rOosNojjo4tLb5th`) cho UI-901–UI-922. Upload + verify md5+size khớp local 30/30 (8 GEN1080 + 22 UI plates) ngày 2026-12-23. Plate chương/quote bản hiện tại đã gỡ mã SC khỏi mặt plate (`tools/generate_plates.py` kicker CHƯƠNG HAI–SÁU). Timeline path dưới đây tính từ `produce/VP-905_vi/`.
+
+| ID | File | Timeline path | Drive file id | md5 | Size (bytes) | Source | Licence |
+|---|---|---|---|---|---:|---|---|
+| `VA-2001` | GEN1080-SC20-IN-luu.webp | `assets/img/GEN1080-SC20-IN-luu.webp` | `1IWiQ4SA4HSp-X7JnCxRfjgV2-n_uLfZ9` | `2c01c0f2fdce3cdc76710adc567f5378` | 760466 | AI-generated in-house gen1080 inset 2026-12-23, Drive insets/gen1080 | In-house |
+| `VA-2002` | GEN1080-SC21-IN-measure.webp | `assets/img/GEN1080-SC21-IN-measure.webp` | `1EPSNowgs2T2O54ofPCVilNGntHeiPKZs` | `36c209e4bc95865cb73571bfe233bc03` | 985614 | AI-generated in-house gen1080 inset 2026-12-23, Drive insets/gen1080 | In-house |
+| `VA-2003` | GEN1080-SC28-IN-touch.webp | `assets/img/GEN1080-SC28-IN-touch.webp` | `1_zmSD5SnapdjqoE4zRsvkqR_UY2p-BZJ` | `0ef8a1619d29257f219b8ca41868dd59` | 746702 | AI-generated in-house gen1080 inset 2026-12-23, Drive insets/gen1080 | In-house |
+| `VA-2004` | GEN1080-SC41-IN-facade.webp | `assets/img/GEN1080-SC41-IN-facade.webp` | `1_OwH9Wbv21dMFYgMkNSuuXR4kT_HUMBv` | `c94df973e6601a59c244cc7d7b0c1035` | 1010010 | AI-generated in-house gen1080 inset 2026-12-23, Drive insets/gen1080 | In-house |
+| `VA-2005` | GEN1080-SC45-IN-mirror.webp | `assets/img/GEN1080-SC45-IN-mirror.webp` | `1O9bTDw6ozJhWdU-eP0tNvDVMEpaGbv-i` | `eb1d880ca4e04eb30f78f98afb81ee4b` | 809372 | AI-generated in-house gen1080 inset 2026-12-23, Drive insets/gen1080 | In-house |
+| `VA-2006` | GEN1080-SC50-IN-plain.webp | `assets/img/GEN1080-SC50-IN-plain.webp` | `1YKX-Gg_7DoXPcQbTRd2bduR1WOKN2KYr` | `7700816670ab4e7fbe5b887040cc36eb` | 1117510 | AI-generated in-house gen1080 inset 2026-12-23, Drive insets/gen1080 | In-house |
+| `VA-2007` | GEN1080-SC51-IN-trunk.webp | `assets/img/GEN1080-SC51-IN-trunk.webp` | `10--QR6Ydxim1_xiUF36qynr-qCq9JJ3r` | `612d2a33ea241707963d7a5ac578286c` | 859018 | AI-generated in-house gen1080 inset 2026-12-23, Drive insets/gen1080 | In-house |
+| `VA-2008` | GEN1080-SC52-IN-pen.webp | `assets/img/GEN1080-SC52-IN-pen.webp` | `1Jeo67UrgJ60PrEr00SeARzOpDD1Q5c54` | `c7f81d38f09c4dafe98e0a1f1393c078` | 710866 | AI-generated in-house gen1080 inset 2026-12-23, Drive insets/gen1080 | In-house |
+| `UI-901` | paper.webp | `assets/ui/paper.webp` | `1VL_ZIHsmbdsRZM4AYuD-fQK_TAxrmfkt` | `23edcaf168552f0283cb6898075df468` | 304432 | In-house UI plate (VP-904 pilot/VP-905), Drive ui-plates | In-house |
+| `UI-902` | title.png | `assets/ui/title.png` | `1jwMbhqYUWut6KhZWsLIZzmOtH4T0QocF` | `63f98e8f141e6dce85eb85dfd96650bf` | 41047 | In-house UI plate (VP-904 pilot/VP-905), Drive ui-plates | In-house |
+| `UI-903` | hook.png | `assets/ui/hook.png` | `19UwaiyNc1lHYQSZEQXKjesPH7GWT7IjN` | `80251d382471f934176ba2be209c2500` | 28873 | In-house UI plate (VP-904 pilot/VP-905), Drive ui-plates | In-house |
+| `UI-904` | quote-sc03.png | `assets/ui/quote-sc03.png` | `1fZul2-O6DTVLopl6k5sRiGOlgt1ma9q8` | `979c2e353269467df36e70b3155c16da` | 22209 | In-house UI plate (VP-904 pilot/VP-905), Drive ui-plates | In-house |
+| `UI-905` | chapter-1.png | `assets/ui/chapter-1.png` | `1UO7gJ0oGYRScvrLsX_taLdGgXGZHhBvf` | `6a682a27f1a8e938128e9009b20e68f5` | 21757 | In-house UI plate (VP-904 pilot/VP-905), Drive ui-plates | In-house |
+| `UI-906` | chapter-2.png | `assets/ui/chapter-2.png` | `1sG0ohgC3rMWFm_TvZDFsldh85Q7P7i7F` | `79552df8c59adcdbf6a59e9345a844d5` | 23939 | In-house UI plate (VP-904 pilot/VP-905), Drive ui-plates | In-house |
+| `UI-907` | chapter-3.png | `assets/ui/chapter-3.png` | `13IxNpagJ8UbrrSmYQMEaqDRaXlWmkVXW` | `2e18250c68baa11d0189f42bda360eca` | 25184 | In-house UI plate (VP-904 pilot/VP-905), Drive ui-plates | In-house |
+| `UI-908` | chapter-4.png | `assets/ui/chapter-4.png` | `1kkOxDxOmBgAG7lqJn-s9VO7sLznZNqdn` | `72fd017bfdd25399d94da2d6e2d0183a` | 23098 | In-house UI plate (VP-904 pilot/VP-905), Drive ui-plates | In-house |
+| `UI-909` | chapter-5.png | `assets/ui/chapter-5.png` | `1Ly9aBrzrSzCjF2sJaHa66pl4UjCCl78p` | `d41c669ffe37cf2e81656b276dc096e4` | 23289 | In-house UI plate (VP-904 pilot/VP-905), Drive ui-plates | In-house |
+| `UI-910` | chapter-6.png | `assets/ui/chapter-6.png` | `1P9LXOCPPYTPtu9dsHye0bMhxixKO6i9F` | `ce5fa6a91b5cd9b23dbfffad90b6b3d5` | 23810 | In-house UI plate (VP-904 pilot/VP-905), Drive ui-plates | In-house |
+| `UI-911` | chapter-7.png | `assets/ui/chapter-7.png` | `1J4_-vx1JroV4fHcdlAr8Ol0zeSY4eeth` | `ba3decbc06c190b98c04de0f2fdd6150` | 27116 | In-house UI plate (VP-904 pilot/VP-905), Drive ui-plates | In-house |
+| `UI-912` | chapter-big-2.png | `assets/ui/chapter-big-2.png` | `1Nup8o9zQKi9PQINssvHqbAr9qrlcOYIZ` | `f4902c76caaff3893aa0c9352b42ea90` | 24808 | In-house UI plate, generate_plates.py (chapter/quote, gỡ mã SC), Drive ui-plates | In-house |
+| `UI-913` | quote-2.png | `assets/ui/quote-2.png` | `1Fh07z6eZ4g2etDn5mNFD4xqnG_vr_JNC` | `721f75f3ff86fb4e90b544489062b737` | 35851 | In-house UI plate, generate_plates.py (chapter/quote, gỡ mã SC), Drive ui-plates | In-house |
+| `UI-914` | chapter-big-3.png | `assets/ui/chapter-big-3.png` | `1irP5pGlJ9iRcd-KKmqQgmFxxqe8x-xNb` | `e540f3aa8d2959bc0534db5685314776` | 30356 | In-house UI plate, generate_plates.py (chapter/quote, gỡ mã SC), Drive ui-plates | In-house |
+| `UI-915` | quote-3.png | `assets/ui/quote-3.png` | `10kJNSvQHly_g3i7E5GrLIcAt9L1rBW5w` | `e6f9d0e3a7df4b9b4c745b3e7ef2f4db` | 40591 | In-house UI plate, generate_plates.py (chapter/quote, gỡ mã SC), Drive ui-plates | In-house |
+| `UI-916` | chapter-big-4.png | `assets/ui/chapter-big-4.png` | `11R0jS0hGNl-mp0_9wwGQu6vHVTJM4pI1` | `89a4fc93a05f3b65bdb60ba8924389dd` | 20079 | In-house UI plate, generate_plates.py (chapter/quote, gỡ mã SC), Drive ui-plates | In-house |
+| `UI-917` | quote-4.png | `assets/ui/quote-4.png` | `1z2bNEJtO1b3UanqUoKpzvTQO0uyzUiOB` | `eb9efc32ca22e7cfb027f940aecc1cb7` | 43431 | In-house UI plate, generate_plates.py (chapter/quote, gỡ mã SC), Drive ui-plates | In-house |
+| `UI-918` | chapter-big-5.png | `assets/ui/chapter-big-5.png` | `1aXUWYhIiqONY0p3gSfb6XgFHKnUuiHYM` | `511e73a89fc85d889ed74f97e55ed7a1` | 29179 | In-house UI plate, generate_plates.py (chapter/quote, gỡ mã SC), Drive ui-plates | In-house |
+| `UI-919` | quote-5.png | `assets/ui/quote-5.png` | `1bclVqjcKX7fvX-AMb7FXdfmo5vLnxgRZ` | `54198d68d9c50cb3f20a656f6cafa46c` | 42209 | In-house UI plate, generate_plates.py (chapter/quote, gỡ mã SC), Drive ui-plates | In-house |
+| `UI-920` | chapter-big-6.png | `assets/ui/chapter-big-6.png` | `1vgE798c7xW9AiKLEDpKwIcNFhhyQaHaN` | `26943e881e5aa7486f916b1a4ee2df58` | 28733 | In-house UI plate, generate_plates.py (chapter/quote, gỡ mã SC), Drive ui-plates | In-house |
+| `UI-921` | quote-6.png | `assets/ui/quote-6.png` | `1fIYtLkBwb2hCYkR7R0aC_4CD_cRKgQap` | `53a253cb035c0b9ea94100caf66fac08` | 35891 | In-house UI plate, generate_plates.py (chapter/quote, gỡ mã SC), Drive ui-plates | In-house |
+| `UI-922` | credits.png | `assets/ui/credits.png` | `1HRWk3HSw_peS0zoDi8qvzhwPI3y4b-BS` | `8c454c01b1aad573808dde73c521420d` | 17493 | In-house UI plate (VP-904 pilot/VP-905), Drive ui-plates | In-house |
