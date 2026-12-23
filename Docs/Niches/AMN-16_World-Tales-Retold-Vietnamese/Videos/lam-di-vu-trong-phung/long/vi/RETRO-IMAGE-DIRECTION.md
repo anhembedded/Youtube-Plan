@@ -152,7 +152,7 @@ Panel layout + emotional panel:
 Camera: shot size, angle, position, lens feel
 Blocking + gaze + distance:
 Foreground / midground / background:
-Negative space + subtitle band:
+Negative space (không dải phụ đề đáy; tranh toàn khung, phụ đề overlay hậu kỳ):
 Transition in / out:
 Forbidden: text, UI, wrong character, wrong costume, modern objects, direct crying...
 Reference images: style / identity / state / location / prop
@@ -194,7 +194,7 @@ Không dùng prompt ngắn kiểu “nhân vật + hành động + cinematic” 
 - Trước khi gen hàng loạt, gen pilot đại diện: mỗi giai đoạn trang phục, mỗi địa điểm chính, cảnh đông người, cảnh đêm/mưa, cảnh vật chứng.
 - Owner duyệt pilot và anchor/state trước khi nhân rộng.
 - Gen theo đợt nhỏ, review ngay contact sheet của đợt và so với anchor.
-- Review độc lập theo 5 trục: đúng script/hành động; đúng danh tính; đúng trang phục/ngữ cảnh; điện ảnh; kỹ thuật master/crop/subtitle.
+- Review độc lập theo 5 trục: đúng script/hành động; đúng danh tính; đúng trang phục/ngữ cảnh; điện ảnh; kỹ thuật master/crop.
 - Critical sai người/sai hành động/sai hoàn cảnh: gen lại, không vá prompt mơ hồ.
 - Chỉ đưa vào vidkit khi master, crop và reveal cue khớp nhau.
 
