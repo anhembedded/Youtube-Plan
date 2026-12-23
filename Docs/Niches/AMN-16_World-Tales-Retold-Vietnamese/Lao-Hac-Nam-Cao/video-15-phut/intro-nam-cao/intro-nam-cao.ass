@@ -1,0 +1,15 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,38,&H00FFFFFF,&H0000D7FF,&H00000000,&HAA000000,-1,0,0,0,100,100,0,0,3,2,0,8,60,60,26,1
+Style: Pill,DejaVu Sans,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&HCC1A1208,-1,0,0,0,100,100,0,0,3,2,0,2,40,40,24,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:04.56,Sub,,0,0,0,,Câu chuyện ấy chính là Lão Hạc, truyện ngắn của Nam Cao,\Nđăng báo lần đầu năm 1943.
+Dialogue: 0,0:00:04.91,0:00:09.47,Sub,,0,0,0,,Ông là cây bút hiện thực phê phán, chuyên viết về người nông dân nghèo\Nbị vùi dập mà vẫn giữ nhân phẩm.
+Dialogue: 0,0:00:09.82,0:00:15.60,Sub,,0,0,0,,Qua lời ông giáo: một ông lão nghèo, cậu Vàng,\Nvà lời hứa với con đi xa. Nghe thì hài đấy, càng nghe càng đau.
+Dialogue: 1,0:00:00.00,0:00:16.10,Pill,,0,0,0,,LÃO HẠC — Nam Cao • 1943

@@ -10,7 +10,54 @@
 - Đoạn show meme chèn sau cảnh 27, khi cậu Vàng đang là idol của trẻ con và trước đêm lão không ngủ: ngang dùng `show-meme-cau-vang-phep-thuat.mp4`, dọc dùng `show-meme-cau-vang-phep-thuat-doc-1080x1920.mp4`, cùng 18 meme/12,6 giây. Nhạc synth tự tạo 124 BPM tránh bản quyền, duck dưới lời dẫn; hiệu ứng vòng phép thuật, sparkle, tia đèn bar, glow đổi màu, bóng chromatic, zoom/rung giật theo beat, flash chuyển cảnh. Dọc né rail phải và caption đáy.
 - Từ cảnh 33 hài rút mạnh; từ cảnh 45 cắt hẳn meme/nhạc vui/hiệu ứng giật.
 
+
+## THẺ CẢM XÚC / DIỄN GIỌNG v2 (owner bắt lỗi 2026-12-23: giọng phẳng, không cảm xúc/luyến láy, hài trong script không diễn ra)
+
+### Nguyên nhân gốc của bản cũ
+- Script chỉ có nhãn [MEME], KHÔNG có thẻ cảm xúc từng câu; thẻ `expr` trong lines-voice.json là nhãn chung lặp lại (vd "dẫn hài duyên meme GenZ / 3/5") và KHÔNG được đưa vào TTS — TTS chỉ nhận text viết hoa vài từ.
+- Tốc độ 126–142 + ép tempo về 18,5 ký tự/giây là quá nhanh: punchline bị đọc lướt như câu thường, không còn chỗ ngắt/luyến.
+- Nén compressor + chuẩn hóa loudnorm từng dòng làm phẳng động lực: câu hét và câu thì thầm đều một mức.
+
+### Ký hiệu diễn (bắt buộc đưa vào khâu sinh giọng, không để trên giấy)
+- `[ngắt 0,3–0,5s]` = lặng thật trước punchline/ý đau; dấu `...` trong text TTS = ngắt ngắn trong câu.
+- `[NHẤN: từ]` = kéo dài + lên giọng ở từ đó (tempo chậm riêng mệnh đề chứa từ, pitch +6–14%), không chỉ viết hoa.
+- `[lên]` / `[xuống]` = cao độ mệnh đề so với giọng nền nhân vật; `[nhanh]` setup, `[chậm]` punchline/bi.
+- `[cười trong giọng]` = cười khẩy/tự trào ở đuôi câu, không thêm tiếng cười giả; `[nghẹn]` = chậm, xuống giọng, lặng dài, không rung giọng giả.
+- Mỗi câu thoại tách thành mệnh đề diễn riêng khi sinh giọng: setup nhanh → ngắt → punchline chậm/nhấn. Không sinh cả câu dài một lượt ở một tốc độ.
+- Không compressor mạnh, không loudnorm từng dòng: giữ động lực tự nhiên, chỉ limiter chống vỡ + chuẩn hóa toàn file.
+- Tốc độ nền: ông giáo dẫn hài 108–116, lão Hạc 98–106, đoạn bi 96–104 (thay 126–142 cũ). Hệ quả: toàn tập sẽ dài hơn bản 15:15; owner duyệt mẫu xong mới chốt cắt script hay chấp nhận dài hơn, không ép nhanh lại cho đủ phút.
+
+### Đường cong cảm xúc theo cảnh (thẻ cho từng cảnh)
+- Cảnh 01 [HOOK bi→hài giật]: trầm đau mở đầu [xuống, chậm] → "sai bét" bật [lên, NHẤN] → [ngắt] "CẬU Vàng" kéo nhấn → punch "thiếu gia bốn chân" [chậm, cười trong giọng] → tự trào hạ giọng → punch cuối "check var chính mình" [lên, NHẤN].
+- Cảnh 02–04 [hài duyên tự trào 4/5]: setup [nhanh] → [ngắt] punch meme [chậm, lên, NHẤN từ meme: nghèo bền vững / ví mỏng, ý kiến dày / hộ khẩu tình cảm / xe kéo riêng / ông chủ đích thực].
+- Cảnh 05–06 [ấm hài hiền]: lão Hạc thủ thỉ [chậm, xuống nhẹ, kéo "Cậu Vàng..."], đếm suất rõ nhịp, "sòng phẳng" [NHẤN, cười hiền]; ông giáo dẫn punch "cổ đông bốn chân... cổ tức mỗi bữa" [ngắt trước cổ tức].
+- Cảnh 07–17 [hài duyên + chớm đau]: vợ ông giáo thực tế cau nhẹ [gằn nhẹ cuối câu]; lão kể con trai [trầm dần, ngắt ở "biền biệt"]; meme vẫn ở lời dẫn, không đùa trên câu đau của lão.
+- Cảnh 18–27 [hài mạnh dần, meme/show]: punchline ngắt–nhấn rõ, nhịp nhanh ở setup; show meme sau cảnh 27 lời dẫn phấn khích [lên, nhanh] rồi nối ra hạ giọng.
+- Cảnh 28–32 [hài rút, lo lắng]: giảm meme, ngắt dài hơn, lão Hạc yếu dần [xuống, chậm].
+- Cảnh 33–44 [bi hài thắt lại]: hài chỉ còn cười buồn ở lời dẫn; câu bán cậu Vàng/dắt đi [nghẹn, ngắt dài], khóc kể [bật khóc kìm, cường độ 4–5/5, không hét].
+- Cảnh 45–64 [bi, cắt meme]: trang trọng chậm [96–104], lặng giữa câu, nhấn "không thiếu một đồng / không phiền ai / một người như thế ấy"; câu cuối rất nhẹ, để lặng cuối. Không cười, không meme, không lên giọng hài.
+- Nhân vật: ông giáo dẫn = người kể tự trào, biến hóa nhất; ông giáo thoại = thân tình, tò mò; lão Hạc = hiền ấm, chậm, ít lên giọng, đau thì nghẹn xuống; vợ ông giáo = thực tế, chốt câu; Binh Tư = thật thà, cuối khóc ân hận.
+
+### Thẻ chi tiết cho mẫu duyệt (VO-001/002/004/005/006/008/143)
+- VO-001: "Một ông lão bán con chó của mình... [ngắt] rồi khóc như mất một đứa con." [trầm] | "Mà gọi là con chó thì... SAI BÉT!" [bật lên] | "Nhà lão, nó là CẬU Vàng!" [kéo nhấn] | "Danh xưng sang như... thiếu gia bốn chân." [punch chậm] | "Tôi từng cười lão." [hạ] | "Giờ chỉ muốn tự... check var chính mình!" [punch lên]
+- VO-002: "Hồi ấy tôi cũng nghèo... bền vững." [tự trào, kéo] | setup nhanh | "Vậy mà tôi vẫn đánh giá nhà hàng xóm:" [ngắt 0,45s] | "Ví mỏng... ý kiến dày!" [punch kéo nhấn]
+- VO-004: setup "hộ khẩu tình cảm:" [ngắt] "cậu Vàng." [reveal kéo] | "Vâng... CẬU!" [nhấn mạnh] | "chỉ thiếu... xe kéo riêng." [punch] | "Vibe ông chủ... đích thực!" [punch]
+- VO-005/006 lão Hạc: "Cậu Vàng... ăn đi." [thủ thỉ] | "ngon lắm" [nâng niu kéo] | đếm "cậu một suất, tôi một suất" [rõ nhịp] | "Rõ ràng... sòng phẳng!" [cười hiền nhấn]
+- VO-008: setup nhanh "chia cổ phần công ty" | "Cổ đông bốn chân chỉ góp sự đáng yêu..." [ngắt] "cổ tức nhận đều... mỗi bữa!" [punch]
+- VO-143 bi: "Một người như thế ấy..." [nghẹn, lặng] "Một người như thế ấy!" [bức xúc bật] | liệt kê [dồn nén] | "Vậy mà chúng tôi... gọi lão là gàn." [rơi xuống ân hận]
+- Mẫu sinh từ thẻ này: `giong-cam-xuc-mau/` (bản cũ để so sánh + bản mới + acting-map.json + checklist). Chưa sinh lại toàn tập khi owner chưa duyệt mẫu.
+
 ## SCRIPT 64 CẢNH
+
+### Mở đầu — hook cảnh 01 trước, giới thiệu tác phẩm sau intro (owner chốt 2026-12-23)
+- Cấu trúc: hook thu hút cảnh 01 (0–12,033s) → giới thiệu tác phẩm/tác giả bằng hình minh họa mỹ thuật nhà văn 1940 (12,033–28,133s) → cảnh 02 vào truyện. Kịch bản + nguồn: `video-15-phut/00-Kich-ban-hook-gioi-thieu-tac-pham.md`; bản ghép test v3: `video-15-phut/Lao-Hac-15-phut-test-ngang-v3-hook-gioi-thieu.mp4` (931,58s), checklist `video-15-phut/00-Checklist-hook-gioi-thieu-toan-tap-v3.md`.
+- Ông giáo (dẫn, đoạn giới thiệu): "Câu chuyện ấy chính là Lão Hạc, truyện ngắn của Nam Cao, đăng báo lần đầu năm 1943. Ông là cây bút hiện thực phê phán, chuyên viết về người nông dân nghèo bị vùi dập mà vẫn giữ nhân phẩm. Qua lời ông giáo: một ông lão nghèo, cậu Vàng, và lời hứa với con đi xa. Nghe thì hài đấy, càng nghe càng đau."
+
+### Đoạn giới thiệu tác phẩm bản trước — đã thay bằng cấu trúc hook-trước ở trên (bổ sung 2026-12-23, owner chỉ ra thiếu)
+- Hình: làng quê xưa (SC03) crossfade sang lão Hạc vuốt đầu cậu Vàng (SC01), zoom chậm một chiều, nhãn pill "LÃO HẠC — Nam Cao" góc trên trái thẻ hình, phụ đề vùng trên. Không thẻ tiêu đề im lặng: lời dẫn nói ngay giây đầu, rồi nối thẳng vào hook cảnh 01.
+- Ông giáo (dẫn): "Đây là Lão Hạc, truyện ngắn nổi tiếng của Nam Cao: câu chuyện một ông lão nghèo, một cậu chó tên Cậu Vàng, và một lời hứa với đứa con đi xa. Nghe thì hài đấy, nhưng càng nghe càng đau."
+- Thời lượng giọng đo thật 9,02 giây + 0,4 giây lặng nối; toàn tập dài thêm khoảng 9,1 giây (khoảng 15:25). Giọng khóa cùng Ông giáo VO-001.
+- Bổ sung chi tiết có nguồn (2026-12-23, chờ owner duyệt bản gọn/đầy đủ, chưa sinh giọng lại): "Đây là Lão Hạc, truyện ngắn của Nam Cao đăng báo lần đầu năm 1943 — cây bút hiện thực phê phán chuyên viết về người nông dân nghèo bị vùi dập mà vẫn giữ nhân phẩm. Qua lời ông giáo: một ông lão nghèo, cậu Vàng, và lời hứa với con đi xa. Nghe thì hài đấy, càng nghe càng đau." Nguồn + bản đầy đủ: `gioi-thieu-nam-cao/00-Checklist-gioi-thieu-tac-pham-tac-gia.md`. Không đưa năm sinh (nguồn ghi 1915/1917 không thống nhất).
 
 ### Cảnh 01 — [HOOK] Hai suất cơm
 - Hình: cận mặt lão Hạc mắt đỏ hoe vuốt đầu cậu Vàng.

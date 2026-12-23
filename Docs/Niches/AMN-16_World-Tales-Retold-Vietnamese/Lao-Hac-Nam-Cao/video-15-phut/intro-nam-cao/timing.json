@@ -1,0 +1,23 @@
+{
+ "lines": [
+  "Câu chuyện ấy chính là Lão Hạc, truyện ngắn của Nam Cao, đăng báo lần đầu năm một chín bốn ba.",
+  "Ông là cây bút hiện thực phê phán, chuyên viết về người nông dân nghèo bị vùi dập mà vẫn giữ nhân phẩm.",
+  "Qua lời ông giáo: một ông lão nghèo, cậu Vàng, và lời hứa với con đi xa. Nghe thì hài đấy, càng nghe càng đau."
+ ],
+ "durs_s": [
+  4.555313,
+  4.564896,
+  5.778917
+ ],
+ "starts_s": [
+  0,
+  4.905313,
+  9.820208999999998
+ ],
+ "ends_s": [
+  4.555313,
+  9.470209,
+  15.599125999999998
+ ],
+ "total_s": 16.099125
+}

@@ -1,0 +1,7 @@
+file '/home/hatch/workspace/your_files/Lao-Hac/giong-15-phut/vo/VO-001.wav'
+file '/home/hatch/workspace/your_files/Lao-Hac/giong-15-phut/vo/VO-004.wav'
+file '/home/hatch/workspace/your_files/Lao-Hac/giong-15-phut/vo/VO-005.wav'
+file '/home/hatch/workspace/your_files/Lao-Hac/giong-15-phut/vo/VO-006.wav'
+file '/home/hatch/workspace/your_files/Lao-Hac/giong-15-phut/vo/VO-008.wav'
+file '/home/hatch/workspace/your_files/Lao-Hac/giong-15-phut/vo/VO-002.wav'
+file '/home/hatch/workspace/your_files/Lao-Hac/giong-15-phut/vo/VO-143.wav'
