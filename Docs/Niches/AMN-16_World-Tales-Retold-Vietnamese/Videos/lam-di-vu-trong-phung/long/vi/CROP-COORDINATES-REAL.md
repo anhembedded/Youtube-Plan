@@ -4,7 +4,7 @@
 - Nguồn trang: 18 bản mới `-full*` theo danh sách được giao (PG01-full2, PG04-full6, PG05-full5, PG06-full2, PG07-full2, PG11-full9, PG12-full4, PG14-full8, PG15-full3, PG16-full8, PG17-full6, PG19A-full3, PG19B-full3, PG20-full1, PG22-full4, PG44A-full5, PG53-full1, PG59-full2); 51 trang còn lại dùng canonical `images/PGxx.webp`.
 - Tọa độ `[x_min, y_min, x_max, y_max]` theo **% kích thước trang**, thứ tự đọc G1, G2, … (trái→phải, trên→dưới; panel cao/inset xếp theo góc trên-trái). Crop trừ gutter/lề kem; trang 1 panel ghi `[0, 0, 100, 100]`. Không dùng template provisional (kể cả y=85%).
 - Phương pháp: (1) mask gutter kem ấm (mẫu ~RGB 245,225,180) + tách đệ quy theo dải kem spanning toàn vùng, trim lề kem; (2) trang gutter tối/mảnh không kem: đo seam bằng gradient discontinuity dọc toàn span trong vùng layout quan sát được; (3) kiểm mắt contact sheet overlay cả 69 trang, sửa tay các trang inset/breakout (PG29, PG31A, PG32A).
-- **Promote regen A/B/C 2026-12-23:** đo lại 26 master thay canonical (A: PG08, PG10, PG16, PG17, PG18, PG21, PG23, PG24, PG25, PG30, PG31A, PG31B, PG32A, PG32B, PG33, PG40, PG42, PG43A, PG52; C: PG26, PG27, PG28, PG29, PG35, PG36, PG38) bằng seam gradient theo span panel + band gutter kem thật, kiểm mắt overlay contact sheet 26/26; 98 panel trên 26 trang, PG40 tăng 5→6 panel nên tổng 216→217. PG45/PG51 bị tool chặn gen, giữ canonical cũ và tọa độ cũ. Seam tối/mảnh (PG26, PG27 cột trái, PG33 cột dưới-phải, PG35, PG38 lệch hàng, PG40, PG43A) độ tin cậy trung bình, sai số mép ước ±~0.3–0.5%; còn lại cao ±~0.15%. PG25 panel trên-phải là khách già có ria, không phải Kim — không crop lẻ gán vai Kim (theo REVIEW-REGEN-A).
+- **Promote regen A/B/C 2026-12-23:** đo lại 26 master thay canonical (A: PG08, PG10, PG16, PG17, PG18, PG21, PG23, PG24, PG25, PG30, PG31A, PG31B, PG32A, PG32B, PG33, PG40, PG42, PG43A, PG52; C: PG26, PG27, PG28, PG29, PG35, PG36, PG38) bằng seam gradient theo span panel + band gutter kem thật, kiểm mắt overlay contact sheet 26/26; 98 panel trên 26 trang, PG40 tăng 5→6 panel nên tổng 216→217. PG45/PG51 gen lại riêng và promote 2026-12-23 sau review PASS độc lập (toàn khung 2048×1152, 2 panel/trang, gutter đen mảnh giữa, tổng vẫn 217 panel): PG45 gutter x≈1095–1106px, PG51 gutter x≈1089–1103px, đo cột tối + kiểm mắt overlay/gutter zoom. Seam tối/mảnh (PG26, PG27 cột trái, PG33 cột dưới-phải, PG35, PG38 lệch hàng, PG40, PG43A) độ tin cậy trung bình, sai số mép ước ±~0.3–0.5%; còn lại cao ±~0.15%. PG25 panel trên-phải là khách già có ria, không phải Kim — không crop lẻ gán vai Kim (theo REVIEW-REGEN-A).
 - Overlay mẫu kiểm chứng: `crop-overlays/` (9 trang gen lại đo lại ghi đè/tạo mới overlay PG04, PG07, PG11, PG12, PG14, PG15, PG16, PG17, PG22; các take -full còn lại: PG01-full2, PG05-full5, PG06-full2, PG19A-full3, PG19B-full3, PG44A-full5, PG59-full2; cộng PG03, PG23, PG29, PG31A, PG32A, PG47 từ đợt trước).
 
 ## Bảng tọa độ
@@ -60,13 +60,13 @@
 | PG43B | `images/PG43B.webp` | L2 (2) | 2 | — | cao | G1 [0.88, 2.00, 69.58, 98.09]; G2 [70.51, 1.91, 99.12, 98.00] |
 | PG44A | `images/PG44A-full5.webp` | T3 (3) | 3 | số/topology khớp; hàng dưới chia 43.5/56.5 thay vì 58/42 provisional | trung bình | G1 [0.00, 0.00, 100.00, 48.35]; G2 [0.00, 48.87, 43.46, 100.00]; G3 [43.65, 48.87, 100.00, 100.00] |
 | PG44B | `images/PG44B.webp` | L3 (3) | 6 | 3→6 | cao | G1 [0.20, 0.52, 31.79, 58.59]; G2 [32.42, 0.52, 72.41, 48.70]; G3 [73.10, 0.52, 99.46, 48.70]; G4 [0.34, 59.38, 31.79, 99.48]; G5 [32.47, 49.39, 74.27, 99.48]; G6 [74.90, 49.48, 99.56, 99.39] |
-| PG45 | `images/PG45.webp` | L2 (2) | 2 | — | cao | G1 [0.00, 3.39, 53.12, 96.44]; G2 [54.54, 3.39, 100.00, 96.44] |
+| PG45 | `images/PG45.webp` | L2 (2) | 2 | — | cao | G1 [0.00, 0.00, 53.47, 100.00]; G2 [54.05, 0.00, 100.00, 100.00] |
 | PG46 | `images/PG46.webp` | L3 (3) | 3 | — | cao | G1 [0.93, 1.65, 51.03, 98.18]; G2 [52.10, 1.65, 98.93, 48.87]; G3 [52.10, 50.52, 98.93, 98.18] |
 | PG47 | `images/PG47.webp` | L3 (3) | 3 | — | cao | G1 [0.49, 0.61, 53.32, 99.31]; G2 [53.81, 0.69, 99.56, 49.48]; G3 [53.81, 50.35, 99.56, 99.31] |
 | PG48 | `images/PG48.webp` | L2 (2) | 2 | — | cao | G1 [0.00, 0.00, 66.65, 100.00]; G2 [67.77, 0.00, 100.00, 100.00] |
 | PG49 | `images/PG49.webp` | T3 (3) | 3 | số bằng, topology lệch: T3 → L3 | cao | G1 [0.49, 0.78, 49.61, 98.96]; G2 [50.49, 0.78, 99.51, 49.83]; G3 [50.44, 51.13, 99.51, 98.96] |
 | PG50 | `images/PG50.webp` | L3 (3) | 3 | — | trung bình | G1 [0.00, 0.00, 60.30, 100.00]; G2 [60.45, 0.00, 100.00, 50.26]; G3 [60.45, 50.43, 100.00, 100.00] |
-| PG51 | `images/PG51.webp` | L2 (2) | 2 | — | cao | G1 [0.00, 3.39, 53.12, 96.44]; G2 [54.54, 3.39, 100.00, 96.44] |
+| PG51 | `images/PG51.webp` | L2 (2) | 2 | — | cao | G1 [0.00, 0.00, 53.17, 100.00]; G2 [53.91, 0.00, 100.00, 100.00] |
 | PG52 | `images/PG52.webp` | L2 (2) | 3 | 2→3 (L3) | cao | G1 [0.00, 0.00, 53.51, 100.00]; G2 [53.81, 0.00, 100.00, 51.59]; G3 [53.81, 51.89, 100.00, 100.00] |
 | PG53 | `images/PG53-full1.webp` | T4 (4) | 3 | 4→3 (T3) | trung bình | G1 [0.00, 0.00, 100.00, 48.52]; G2 [0.00, 48.61, 66.55, 100.00]; G3 [66.65, 48.61, 100.00, 100.00] |
 | PG54 | `images/PG54.webp` | L2 (2) | 2 | — | cao | G1 [0.00, 0.00, 65.09, 100.00]; G2 [66.06, 0.00, 100.00, 100.00] |
@@ -125,8 +125,8 @@ G xếp theo **thứ tự đọc/reveal** (chỉ PG11 khác thứ tự góc-trê
 - **PG32A** (cao, regen A): G2 inset dưới-trái chồng G1 (G2 bắt đầu y≈49.22, hàng dưới còn lại y≈57.20); rect G1 chứa vùng inset.
 - **PG23** (cao, regen A): gutter kem ngang dày y≈44.44–47.57 và dọc x≈49.22–50.93, rect đã trừ trọn band kem; panel trên-phải khách ria không gán vai Kim khi crop lẻ.
 - **PG22-full4** (cao): seam dọc x≈65.09–65.28 rõ — 2 panel, khớp L2.
-- **PG45** (cao): hình học khung trùng PG51 (template gen) — đã kiểm overlay riêng.
-- **PG51** (cao): hình học khung trùng PG45 (template gen) — đã kiểm overlay riêng.
+- **PG45** (cao, promote 2026-12-23): toàn khung, gutter đen mảnh x≈1095–1106px (53.47–54.05%), panel phải bắt đầu x=1107px; đo cột tối (dark-frac >0.87 ở x=1095–1105) + kiểm mắt overlay và gutter zoom.
+- **PG51** (cao, promote 2026-12-23): toàn khung, gutter đen mảnh x≈1089–1103px (53.17–53.91%), panel phải bắt đầu x=1104px; đo cột tối (dark-frac >0.85 ở x=1089–1102) + kiểm mắt overlay và gutter zoom.
 - Các trang còn lại: gutter kem/seam rõ, overlay contact sheet khớp gutter — độ tin cậy cao, sai số mép ước ≤0.15% (~3px).
 
 ## Ghi chú thứ tự đọc
