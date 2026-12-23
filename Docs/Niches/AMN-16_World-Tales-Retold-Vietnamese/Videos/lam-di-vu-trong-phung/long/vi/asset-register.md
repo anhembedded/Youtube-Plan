@@ -201,3 +201,18 @@ Owner duyệt 21 take Major ưu tiên 2 ngày 2026-12-23; canonical PG01–PG64 
 - PG44A ← `PG44A-full5.webp` · sha256 `2289ccaec5fd3cf8f9a0a38cce8bc8b239649d2c8676a0d5c82b6ff6d33bbed4` · Drive file id `1UwpwubmGsWaVH_e5M8ksTaXoGy-IxJLq`
 - PG53 ← `PG53-full1.webp` · sha256 `aa1fa25196d215927c59f71644c892d2acbf00d847aa036d18b5454db5d18319` · Drive file id `1k5mSjQwtZbGHW31IgmCdLuLTPzV0av8I`
 - PG59 ← `PG59-full2.webp` · sha256 `be63e141bbbb7e87ffbf4c28f236d45c22e25f9efd8709f6f5d721197c1fa18e` · Drive file id `1zmFwhvSxgMfdpNQhswDa95yO3VExYuTy`
+
+## Inset toàn phim (VA-4xx, owner duyệt push 2026-12-23)
+
+528 hình distinct bản timeline đang dùng (inset gen + crop panel), review độc lập từng chương hết REVISE, gen theo ý đồ điện ảnh, đính refer master/anchor/style. Bytes ở Google Drive `AMN-16_lam-di-masters/insets/<chương>/` (folder insets id `1q6x4Hairt_DITBxH8MnTTvguQSZ7PpzU`), verify 528/528 md5+size khớp local 2026-12-23. Chi tiết từng file (VA id, timeline path, Drive folder/file id, md5, size) ở `insets-manifest.tsv` cạnh register này; máy nhận pull main, đọc manifest, tải Drive về đúng `images/insets/<chương>/<file>` rồi mới dựng timeline.
+
+| ID | Chương | Số hình | Timeline path | Drive folder | Nguồn | Licence |
+|---|---|---:|---|---|---|---|
+| `VA-401`–`VA-470` | inset/crop SC01-07 | 70 | `images/insets/sc01-07/` | Google Drive: `AMN-16_lam-di-masters/insets/sc01-07` (id `177lgJJaA8eQp3YQ4OIHOLUtPRi5F_I2f`), file id từng hình trong `insets-manifest.tsv` | AI-generated in-house 2026-12-23 | In-house |
+| `VA-471`–`VA-640` | inset/crop SC08-21 | 170 | `images/insets/sc08-21/` | Google Drive: `AMN-16_lam-di-masters/insets/sc08-21` (id `1EJBevjaybsyrZ1BVvdMwQrb3x1mtvcdh`), file id từng hình trong `insets-manifest.tsv` | AI-generated in-house 2026-12-23 | In-house |
+| `VA-641`–`VA-740` | inset/crop SC22-33 | 100 | `images/insets/sc22-33/` | Google Drive: `AMN-16_lam-di-masters/insets/sc22-33` (id `1YdKZ8KH4JQ1lRfAPqGSRMtat0bJQHejx`), file id từng hình trong `insets-manifest.tsv` | AI-generated in-house 2026-12-23 | In-house |
+| `VA-741`–`VA-821` | inset/crop SC34-43 | 81 | `images/insets/sc34-43/` | Google Drive: `AMN-16_lam-di-masters/insets/sc34-43` (id `1CV59w5l7TRlSBZpFMy5YH6oCjJ84Kw7o`), file id từng hình trong `insets-manifest.tsv` | AI-generated in-house 2026-12-23 | In-house |
+| `VA-822`–`VA-880` | inset/crop SC44-54 | 59 | `images/insets/sc44-54/` | Google Drive: `AMN-16_lam-di-masters/insets/sc44-54` (id `1bv-dX8V40awR711J-Mb2362h-BW0DdXO`), file id từng hình trong `insets-manifest.tsv` | AI-generated in-house 2026-12-23 | In-house |
+| `VA-881`–`VA-928` | inset/crop SC55-64 | 48 | `images/insets/sc55-64/` | Google Drive: `AMN-16_lam-di-masters/insets/sc55-64` (id `13jEFmPicI7tCkmy7c8HgLP9gpoPYGh_C`), file id từng hình trong `insets-manifest.tsv` | AI-generated in-house 2026-12-23 | In-house |
+
+Beat/job điện ảnh + timeline draft + review từng chương ở `beats/` (BEATS-*.md, REVIEW-*.md, timeline-*.json); contact sheet manifest ở `CONTACT-SHEETS-MANIFEST.md`. Voice SC08–64 chưa có, timeline SC08–64 là draft chờ voice; T002/T012 cần gen lại voice theo câu “phố đèn đỏ”.

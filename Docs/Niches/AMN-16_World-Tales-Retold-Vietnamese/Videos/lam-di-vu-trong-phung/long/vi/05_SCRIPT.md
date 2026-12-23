@@ -11,7 +11,7 @@
 - Gợi cảm tinh tế tiểu thuyết người lớn ở cảnh Huyền trưởng thành, an toàn YouTube; học trò trong trẻo, vùng không đùa giữ nguyên.
 
 ## 1b. Khác bản Rev 2
-- **Định vị rõ ngay đầu video (`SC-01..04`):** giới thiệu người kể `"tôi"`, bạn học cũ `Quý`, bối cảnh Hà Nội những năm `1930` thời Pháp thuộc, tác giả **Vũ Trọng Phụng** (`1936/1939`), lý do hai người bước vào quán đèn đỏ, và bỏ câu tiết lộ cốt truyện ở `SC-03`.
+- **Định vị rõ ngay đầu video (`SC-01..04`):** giới thiệu người kể `"tôi"`, bạn học cũ `Quý`, bối cảnh Hà Nội những năm `1930` thời Pháp thuộc, tác giả **Vũ Trọng Phụng** (`1936/1939`), lý do hai người bước vào ngôi nhà ở phố đèn đỏ, và bỏ câu tiết lộ cốt truyện ở `SC-03`.
 - **Giải nghĩa tự nhiên thuật ngữ thời `1930`:** *ông phán*, *vợ cả / vợ bé*, *Âu hóa nửa mùa*, *khắc rõ*, *nhà nho / áo the*, *con sen*, *của hồi môn / cái kiềng*, *phong hóa*.
 - **Vá 5 lỗ hổng logic & địa lý:**
   1. `SC-19 → SC-20`: Lưu nghe tin đính hôn với Kim trước rồi tuyệt vọng để lại thư tuyệt mệnh; thư giục trốn của Huyền đến muộn, nằm chưa bóc trên bàn.
@@ -41,7 +41,7 @@
 - **Lời dẫn `T001` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
   > Đừng kết tội em khi chưa đọc hết. Đó là câu đầu tiên Huyền nói với chúng tôi, trong căn phòng đèn đỏ, áo dài ôm eo, son đỏ, ánh mắt khô và thẳng đến mức Quý đánh rơi cả chiếc mũ.
 - **Lời dẫn `T002` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,6 s)
-  > Đây là cuốn vở một cô gái nhà lành viết trong nhà đèn đỏ. Đọc hết, bạn sẽ phải chọn: lỗi ở cô ấy, hay ở tất cả những người từng dạy cô ấy phải ngoan?
+  > Đây là cuốn vở một cô gái nhà lành viết ở một ngôi nhà trên phố đèn đỏ. Đọc hết, bạn sẽ phải chọn: lỗi ở cô ấy, hay ở tất cả những người từng dạy cô ấy phải ngoan?
 - **Lời dẫn `T003` · QUÝ** (`THOẠI` · 3/3 · nghỉ 0,45 s)
   > Huyền?
 - **Lời dẫn `T004` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,85 s)
@@ -71,7 +71,7 @@
 - **Lời dẫn `T011` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,85 s)
   > Này, dừng lại một chút — bạn có thấy câu đó quen không? Bây giờ cũng thế thôi: một nửa sự thật chỉ đủ để ta yên tâm phán xét, chứ chưa bao giờ là sự thật.
 - **Lời dẫn `T012` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Câu hỏi mẹ không trả lời năm ấy, mười năm sau bà chủ nhà đèn đỏ sẽ trả lời thay. Nhưng trước hết, lật trang đầu tiên: Huyền của những năm áo dài trắng đi học.
+  > Câu hỏi mẹ không trả lời năm ấy, mười năm sau bà chủ ngôi nhà ở phố đèn đỏ sẽ trả lời thay. Nhưng trước hết, lật trang đầu tiên: Huyền của những năm áo dài trắng đi học.
 - **Lời dẫn `T013` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
   > Cả lớp năm ấy có một quy luật ngầm: Huyền cứ ngẩng lên là mấy ông bàn sau tự động biến thành thi sĩ. Simp từ thời chưa có chữ simp.
 - **Lời dẫn `T014` · QUÝ** (`THOẠI` · 3/3 · nghỉ 0,45 s)
@@ -383,7 +383,7 @@
 - **Lời dẫn `T112` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,45 s)
   > Anh ta giới thiệu vợ theo đúng thứ tự người ta giới thiệu ô tô: dáng trước, máy sau. Huyền đứng cười trong chiếc áo dài ôm lấy eo thon, cổ áo hở vừa đủ để ánh đèn chùm lướt trên làn da trắng, môi đỏ, tóc uốn ôm lấy vai. Cả phòng đàn ông đều nhìn, có người quên cả nâng ly. Cô cầm ly rượu mà ngón tay lạnh ngắt. Được khen đẹp mà như bị đem ra đấu giá. Kim nói vậy thì cứ ok đi, cả phòng gật gù, không ai hỏi Huyền có ok không.
 - **Lời dẫn `T113` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Nhưng giữa đám khách ồn ào ấy, cửa bỗng mở, một người đàn ông bước vào, vét cắt khéo, giày bóng, ánh mắt chậm rãi quét khắp phòng rồi dừng lại ở Huyền lâu hơn mức lịch sự. Kim lập tức hạ giọng cung kính hẳn đi, như học trò gặp thầy.
+  > Nhưng giữa đám khách ồn ào ấy, cửa bỗng mở, một người đàn ông bước vào, vest cắt khéo, giày bóng, ánh mắt chậm rãi quét khắp phòng rồi dừng lại ở Huyền lâu hơn mức lịch sự. Kim lập tức hạ giọng cung kính hẳn đi, như học trò gặp thầy.
 
 ## Cảnh 26 — Tân xuất hiện
 
@@ -659,7 +659,7 @@
 - **Lời dẫn `T191` · HUYỀN** (`THOẠI` · 1/3 · nghỉ 0,45 s)
   > Huyền mỉm cười trong gương, môi đỏ cong lên, mắt long lanh: "Cười thế này được chưa ạ?"
 - **Lời dẫn `T192` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Được đến mức chính cô cũng không phân biệt nổi đâu là giả. Nửa năm sau, món nợ của Huyền bị sang tay cho một nhà đèn đỏ lớn ngoài Hà Nội, cô lại quay về đúng thành phố cũ, chỉ khác cái tên.
+  > Được đến mức chính cô cũng không phân biệt nổi đâu là giả. Nửa năm sau, món nợ của Huyền bị sang tay cho một ngôi nhà lớn ở phố đèn đỏ Hà Nội, cô lại quay về đúng thành phố cũ, chỉ khác cái tên.
 
 ## Cảnh 48 — Tiền và tủi nhục
 

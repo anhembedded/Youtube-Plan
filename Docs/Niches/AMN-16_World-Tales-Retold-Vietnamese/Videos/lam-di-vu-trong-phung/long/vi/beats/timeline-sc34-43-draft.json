@@ -1,0 +1,4712 @@
+{
+ "schema": "timeline/1",
+ "comment": "NHÁP CHỜ VOICE SC34-43: 81 beat = 54 inset ý đồ điện ảnh + 27 crop panel thật, tổng ước tính 386.2s pace 3,05 từ/s, giữ hình 3,5-6,4s/beat (SC42-43 nặng hold dài hơn). Beat chia đều trong cảnh chờ voice khóa cut theo cue T147-T178.",
+ "pictures": {
+  "VA-801": {
+   "file": "assets/PG34-CR1.webp"
+  },
+  "VA-802": {
+   "file": "assets/SC34-IN01-v2.webp"
+  },
+  "VA-803": {
+   "file": "assets/SC34-IN02.webp"
+  },
+  "VA-804": {
+   "file": "assets/PG34-CR2.webp"
+  },
+  "VA-805": {
+   "file": "assets/SC34-IN03.webp"
+  },
+  "VA-806": {
+   "file": "assets/SC34-IN04.webp"
+  },
+  "VA-807": {
+   "file": "assets/SC34-IN05.webp"
+  },
+  "VA-808": {
+   "file": "assets/PG34-CR3.webp"
+  },
+  "VA-809": {
+   "file": "assets/SC35-IN01.webp"
+  },
+  "VA-810": {
+   "file": "assets/SC35-IN02-v2.webp"
+  },
+  "VA-811": {
+   "file": "assets/PG35-CR1.webp"
+  },
+  "VA-812": {
+   "file": "assets/SC35-IN03.webp"
+  },
+  "VA-813": {
+   "file": "assets/PG35-CR2.webp"
+  },
+  "VA-814": {
+   "file": "assets/SC35-IN04.webp"
+  },
+  "VA-815": {
+   "file": "assets/SC36-IN01.webp"
+  },
+  "VA-816": {
+   "file": "assets/SC36-IN02.webp"
+  },
+  "VA-817": {
+   "file": "assets/PG36-CR1.webp"
+  },
+  "VA-818": {
+   "file": "assets/SC36-IN03.webp"
+  },
+  "VA-819": {
+   "file": "assets/SC36-IN04.webp"
+  },
+  "VA-820": {
+   "file": "assets/PG36-CR2.webp"
+  },
+  "VA-821": {
+   "file": "assets/SC36-IN05.webp"
+  },
+  "VA-822": {
+   "file": "assets/PG36-CR3.webp"
+  },
+  "VA-823": {
+   "file": "assets/SC37-IN01.webp"
+  },
+  "VA-824": {
+   "file": "assets/PG37-CR1.webp"
+  },
+  "VA-825": {
+   "file": "assets/SC37-IN02.webp"
+  },
+  "VA-826": {
+   "file": "assets/SC37-IN03.webp"
+  },
+  "VA-827": {
+   "file": "assets/PG37-CR2.webp"
+  },
+  "VA-828": {
+   "file": "assets/SC37-IN04.webp"
+  },
+  "VA-829": {
+   "file": "assets/SC38-IN01.webp"
+  },
+  "VA-830": {
+   "file": "assets/PG38-CR1.webp"
+  },
+  "VA-831": {
+   "file": "assets/SC38-IN02.webp"
+  },
+  "VA-832": {
+   "file": "assets/SC38-IN03.webp"
+  },
+  "VA-833": {
+   "file": "assets/PG38-CR2.webp"
+  },
+  "VA-834": {
+   "file": "assets/SC38-IN04.webp"
+  },
+  "VA-835": {
+   "file": "assets/SC38-IN05.webp"
+  },
+  "VA-836": {
+   "file": "assets/PG38-CR3.webp"
+  },
+  "VA-837": {
+   "file": "assets/SC38-IN06.webp"
+  },
+  "VA-838": {
+   "file": "assets/SC39-IN01.webp"
+  },
+  "VA-839": {
+   "file": "assets/PG39-CR1.webp"
+  },
+  "VA-840": {
+   "file": "assets/SC39-IN02.webp"
+  },
+  "VA-841": {
+   "file": "assets/SC39-IN03.webp"
+  },
+  "VA-842": {
+   "file": "assets/PG39-CR2.webp"
+  },
+  "VA-843": {
+   "file": "assets/SC39-IN04.webp"
+  },
+  "VA-844": {
+   "file": "assets/SC39-IN05.webp"
+  },
+  "VA-845": {
+   "file": "assets/SC39-IN06.webp"
+  },
+  "VA-846": {
+   "file": "assets/PG40-CR1.webp"
+  },
+  "VA-847": {
+   "file": "assets/SC40-IN01.webp"
+  },
+  "VA-848": {
+   "file": "assets/SC40-IN02.webp"
+  },
+  "VA-849": {
+   "file": "assets/PG40-CR2.webp"
+  },
+  "VA-850": {
+   "file": "assets/SC40-IN03-v2.webp"
+  },
+  "VA-851": {
+   "file": "assets/SC40-IN04.webp"
+  },
+  "VA-852": {
+   "file": "assets/PG40-CR3.webp"
+  },
+  "VA-853": {
+   "file": "assets/SC40-IN05.webp"
+  },
+  "VA-854": {
+   "file": "assets/PG41-CR1.webp"
+  },
+  "VA-855": {
+   "file": "assets/SC41-IN01.webp"
+  },
+  "VA-856": {
+   "file": "assets/SC41-IN02.webp"
+  },
+  "VA-857": {
+   "file": "assets/SC41-IN03-v2.webp"
+  },
+  "VA-858": {
+   "file": "assets/SC41-IN04.webp"
+  },
+  "VA-859": {
+   "file": "assets/SC41-IN05.webp"
+  },
+  "VA-860": {
+   "file": "assets/PG41-CR2.webp"
+  },
+  "VA-861": {
+   "file": "assets/SC41-IN06.webp"
+  },
+  "VA-862": {
+   "file": "assets/SC41-IN07-v2.webp"
+  },
+  "VA-863": {
+   "file": "assets/PG41-CR3.webp"
+  },
+  "VA-864": {
+   "file": "assets/SC42-IN01.webp"
+  },
+  "VA-865": {
+   "file": "assets/PG42-CR1.webp"
+  },
+  "VA-866": {
+   "file": "assets/SC42-IN02.webp"
+  },
+  "VA-867": {
+   "file": "assets/SC42-IN03.webp"
+  },
+  "VA-868": {
+   "file": "assets/PG42-CR2.webp"
+  },
+  "VA-869": {
+   "file": "assets/SC42-IN04.webp"
+  },
+  "VA-870": {
+   "file": "assets/SC42-IN05.webp"
+  },
+  "VA-871": {
+   "file": "assets/SC43-IN01.webp"
+  },
+  "VA-872": {
+   "file": "assets/PG43A-CR1.webp"
+  },
+  "VA-873": {
+   "file": "assets/SC43-IN02.webp"
+  },
+  "VA-874": {
+   "file": "assets/SC43-IN03.webp"
+  },
+  "VA-875": {
+   "file": "assets/PG43A-CR2.webp"
+  },
+  "VA-876": {
+   "file": "assets/SC43-IN04.webp"
+  },
+  "VA-877": {
+   "file": "assets/SC43-IN05.webp"
+  },
+  "VA-878": {
+   "file": "assets/PG43B-CR1.webp"
+  },
+  "VA-879": {
+   "file": "assets/SC43-IN06.webp"
+  },
+  "VA-880": {
+   "file": "assets/PG43A-CR3.webp"
+  },
+  "VA-881": {
+   "file": "assets/SC43-IN07.webp"
+  }
+ },
+ "tracks": [
+  {
+   "name": "video",
+   "kind": "video",
+   "clips": [
+    {
+     "id": "SC34-B01",
+     "start": 0.0,
+     "end": 4.17,
+     "cue": "T147–T149",
+     "note": "PG34-CR1.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "crop",
+      "picture": "VA-801",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.17,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC34-B02",
+     "start": 4.17,
+     "end": 8.35,
+     "cue": "T147–T149",
+     "note": "SC34-IN01-v2.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-802",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.17,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC34-B03",
+     "start": 8.35,
+     "end": 12.52,
+     "cue": "T147–T149",
+     "note": "SC34-IN02.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-803",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.17,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC34-B04",
+     "start": 12.52,
+     "end": 16.7,
+     "cue": "T147–T149",
+     "note": "PG34-CR2.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "crop",
+      "picture": "VA-804",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.17,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC34-B05",
+     "start": 16.7,
+     "end": 20.88,
+     "cue": "T147–T149",
+     "note": "SC34-IN03.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-805",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.17,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC34-B06",
+     "start": 20.88,
+     "end": 25.05,
+     "cue": "T147–T149",
+     "note": "SC34-IN04.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-806",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.17,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC34-B07",
+     "start": 25.05,
+     "end": 29.23,
+     "cue": "T147–T149",
+     "note": "SC34-IN05.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-807",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.17,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC34-B08",
+     "start": 29.23,
+     "end": 33.4,
+     "cue": "T147–T149",
+     "note": "PG34-CR3.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "crop",
+      "picture": "VA-808",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.17,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC35-B01",
+     "start": 33.4,
+     "end": 37.93,
+     "cue": "T150–T152",
+     "note": "SC35-IN01.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-809",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.53,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC35-B02",
+     "start": 37.93,
+     "end": 42.47,
+     "cue": "T150–T152",
+     "note": "SC35-IN02-v2.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-810",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.53,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC35-B03",
+     "start": 42.47,
+     "end": 47.0,
+     "cue": "T150–T152",
+     "note": "PG35-CR1.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "crop",
+      "picture": "VA-811",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.53,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC35-B04",
+     "start": 47.0,
+     "end": 51.53,
+     "cue": "T150–T152",
+     "note": "SC35-IN03.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-812",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.53,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC35-B05",
+     "start": 51.53,
+     "end": 56.07,
+     "cue": "T150–T152",
+     "note": "PG35-CR2.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "crop",
+      "picture": "VA-813",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.53,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC35-B06",
+     "start": 56.07,
+     "end": 60.6,
+     "cue": "T150–T152",
+     "note": "SC35-IN04.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-814",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.53,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC36-B01",
+     "start": 60.6,
+     "end": 64.12,
+     "cue": "T153–T156",
+     "note": "SC36-IN01.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-815",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.52,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC36-B02",
+     "start": 64.12,
+     "end": 67.65,
+     "cue": "T153–T156",
+     "note": "SC36-IN02.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-816",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.52,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC36-B03",
+     "start": 67.65,
+     "end": 71.17,
+     "cue": "T153–T156",
+     "note": "PG36-CR1.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "crop",
+      "picture": "VA-817",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.52,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC36-B04",
+     "start": 71.17,
+     "end": 74.7,
+     "cue": "T153–T156",
+     "note": "SC36-IN03.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-818",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.52,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC36-B05",
+     "start": 74.7,
+     "end": 78.23,
+     "cue": "T153–T156",
+     "note": "SC36-IN04.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-819",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.52,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC36-B06",
+     "start": 78.23,
+     "end": 81.75,
+     "cue": "T153–T156",
+     "note": "PG36-CR2.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "crop",
+      "picture": "VA-820",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.52,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC36-B07",
+     "start": 81.75,
+     "end": 85.28,
+     "cue": "T153–T156",
+     "note": "SC36-IN05.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-821",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.52,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC36-B08",
+     "start": 85.28,
+     "end": 88.8,
+     "cue": "T153–T156",
+     "note": "PG36-CR3.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "crop",
+      "picture": "VA-822",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.52,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC37-B01",
+     "start": 88.8,
+     "end": 92.4,
+     "cue": "T157–T158",
+     "note": "SC37-IN01.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-823",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.6,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC37-B02",
+     "start": 92.4,
+     "end": 96.0,
+     "cue": "T157–T158",
+     "note": "PG37-CR1.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "crop",
+      "picture": "VA-824",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.6,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC37-B03",
+     "start": 96.0,
+     "end": 99.6,
+     "cue": "T157–T158",
+     "note": "SC37-IN02.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-825",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.6,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC37-B04",
+     "start": 99.6,
+     "end": 103.2,
+     "cue": "T157–T158",
+     "note": "SC37-IN03.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-826",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.6,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC37-B05",
+     "start": 103.2,
+     "end": 106.8,
+     "cue": "T157–T158",
+     "note": "PG37-CR2.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "crop",
+      "picture": "VA-827",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.6,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC37-B06",
+     "start": 106.8,
+     "end": 110.4,
+     "cue": "T157–T158",
+     "note": "SC37-IN04.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-828",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.6,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC38-B01",
+     "start": 110.4,
+     "end": 115.32,
+     "cue": "T159–T161",
+     "note": "SC38-IN01.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-829",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.92,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC38-B02",
+     "start": 115.32,
+     "end": 120.24,
+     "cue": "T159–T161",
+     "note": "PG38-CR1.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "crop",
+      "picture": "VA-830",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.92,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC38-B03",
+     "start": 120.24,
+     "end": 125.17,
+     "cue": "T159–T161",
+     "note": "SC38-IN02.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-831",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.92,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC38-B04",
+     "start": 125.17,
+     "end": 130.09,
+     "cue": "T159–T161",
+     "note": "SC38-IN03.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-832",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.92,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC38-B05",
+     "start": 130.09,
+     "end": 135.01,
+     "cue": "T159–T161",
+     "note": "PG38-CR2.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "crop",
+      "picture": "VA-833",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.92,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC38-B06",
+     "start": 135.01,
+     "end": 139.93,
+     "cue": "T159–T161",
+     "note": "SC38-IN04.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-834",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.92,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC38-B07",
+     "start": 139.93,
+     "end": 144.86,
+     "cue": "T159–T161",
+     "note": "SC38-IN05.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-835",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.92,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC38-B08",
+     "start": 144.86,
+     "end": 149.78,
+     "cue": "T159–T161",
+     "note": "PG38-CR3.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "crop",
+      "picture": "VA-836",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.92,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC38-B09",
+     "start": 149.78,
+     "end": 154.7,
+     "cue": "T159–T161",
+     "note": "SC38-IN06.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-837",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.92,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC39-B01",
+     "start": 154.7,
+     "end": 159.9,
+     "cue": "T162–T163",
+     "note": "SC39-IN01.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-838",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.2,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC39-B02",
+     "start": 159.9,
+     "end": 165.1,
+     "cue": "T162–T163",
+     "note": "PG39-CR1.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "crop",
+      "picture": "VA-839",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.2,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC39-B03",
+     "start": 165.1,
+     "end": 170.3,
+     "cue": "T162–T163",
+     "note": "SC39-IN02.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-840",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.2,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC39-B04",
+     "start": 170.3,
+     "end": 175.5,
+     "cue": "T162–T163",
+     "note": "SC39-IN03.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-841",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.2,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC39-B05",
+     "start": 175.5,
+     "end": 180.7,
+     "cue": "T162–T163",
+     "note": "PG39-CR2.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "crop",
+      "picture": "VA-842",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.2,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC39-B06",
+     "start": 180.7,
+     "end": 185.9,
+     "cue": "T162–T163",
+     "note": "SC39-IN04.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-843",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.2,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC39-B07",
+     "start": 185.9,
+     "end": 191.1,
+     "cue": "T162–T163",
+     "note": "SC39-IN05.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-844",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.2,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC39-B08",
+     "start": 191.1,
+     "end": 196.3,
+     "cue": "T162–T163",
+     "note": "SC39-IN06.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-845",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.2,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC40-B01",
+     "start": 196.3,
+     "end": 200.07,
+     "cue": "T164–T166",
+     "note": "PG40-CR1.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "crop",
+      "picture": "VA-846",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.77,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC40-B02",
+     "start": 200.07,
+     "end": 203.85,
+     "cue": "T164–T166",
+     "note": "SC40-IN01.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-847",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.77,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC40-B03",
+     "start": 203.85,
+     "end": 207.62,
+     "cue": "T164–T166",
+     "note": "SC40-IN02.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-848",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.77,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC40-B04",
+     "start": 207.62,
+     "end": 211.4,
+     "cue": "T164–T166",
+     "note": "PG40-CR2.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "crop",
+      "picture": "VA-849",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.77,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC40-B05",
+     "start": 211.4,
+     "end": 215.17,
+     "cue": "T164–T166",
+     "note": "SC40-IN03-v2.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-850",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.77,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC40-B06",
+     "start": 215.17,
+     "end": 218.95,
+     "cue": "T164–T166",
+     "note": "SC40-IN04.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-851",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.77,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC40-B07",
+     "start": 218.95,
+     "end": 222.72,
+     "cue": "T164–T166",
+     "note": "PG40-CR3.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "crop",
+      "picture": "VA-852",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.77,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC40-B08",
+     "start": 222.72,
+     "end": 226.5,
+     "cue": "T164–T166",
+     "note": "SC40-IN05.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-853",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.77,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC41-B01",
+     "start": 226.5,
+     "end": 231.09,
+     "cue": "T167–T170",
+     "note": "PG41-CR1.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "crop",
+      "picture": "VA-854",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.59,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC41-B02",
+     "start": 231.09,
+     "end": 235.68,
+     "cue": "T167–T170",
+     "note": "SC41-IN01.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-855",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.59,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC41-B03",
+     "start": 235.68,
+     "end": 240.27,
+     "cue": "T167–T170",
+     "note": "SC41-IN02.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-856",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.59,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC41-B04",
+     "start": 240.27,
+     "end": 244.86,
+     "cue": "T167–T170",
+     "note": "SC41-IN03-v2.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-857",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.59,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC41-B05",
+     "start": 244.86,
+     "end": 249.45,
+     "cue": "T167–T170",
+     "note": "SC41-IN04.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-858",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.59,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC41-B06",
+     "start": 249.45,
+     "end": 254.04,
+     "cue": "T167–T170",
+     "note": "SC41-IN05.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-859",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.59,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC41-B07",
+     "start": 254.04,
+     "end": 258.63,
+     "cue": "T167–T170",
+     "note": "PG41-CR2.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "crop",
+      "picture": "VA-860",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.59,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC41-B08",
+     "start": 258.63,
+     "end": 263.22,
+     "cue": "T167–T170",
+     "note": "SC41-IN06.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-861",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.59,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC41-B09",
+     "start": 263.22,
+     "end": 267.81,
+     "cue": "T167–T170",
+     "note": "SC41-IN07-v2.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-862",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.59,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC41-B10",
+     "start": 267.81,
+     "end": 272.4,
+     "cue": "T167–T170",
+     "note": "PG41-CR3.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "crop",
+      "picture": "VA-863",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.59,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC42-B01",
+     "start": 272.4,
+     "end": 278.77,
+     "cue": "T171–T172",
+     "note": "SC42-IN01.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-864",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 6.37,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC42-B02",
+     "start": 278.77,
+     "end": 285.14,
+     "cue": "T171–T172",
+     "note": "PG42-CR1.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "crop",
+      "picture": "VA-865",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 6.37,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC42-B03",
+     "start": 285.14,
+     "end": 291.51,
+     "cue": "T171–T172",
+     "note": "SC42-IN02.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-866",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 6.37,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC42-B04",
+     "start": 291.51,
+     "end": 297.89,
+     "cue": "T171–T172",
+     "note": "SC42-IN03.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-867",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 6.37,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC42-B05",
+     "start": 297.89,
+     "end": 304.26,
+     "cue": "T171–T172",
+     "note": "PG42-CR2.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "crop",
+      "picture": "VA-868",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 6.37,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC42-B06",
+     "start": 304.26,
+     "end": 310.63,
+     "cue": "T171–T172",
+     "note": "SC42-IN04.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-869",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 6.37,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC42-B07",
+     "start": 310.63,
+     "end": 317.0,
+     "cue": "T171–T172",
+     "note": "SC42-IN05.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-870",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 6.37,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC43-B01",
+     "start": 317.0,
+     "end": 323.29,
+     "cue": "T173–T178",
+     "note": "SC43-IN01.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-871",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 6.29,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC43-B02",
+     "start": 323.29,
+     "end": 329.58,
+     "cue": "T173–T178",
+     "note": "PG43A-CR1.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "crop",
+      "picture": "VA-872",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 6.29,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC43-B03",
+     "start": 329.58,
+     "end": 335.87,
+     "cue": "T173–T178",
+     "note": "SC43-IN02.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-873",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 6.29,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC43-B04",
+     "start": 335.87,
+     "end": 342.16,
+     "cue": "T173–T178",
+     "note": "SC43-IN03.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-874",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 6.29,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC43-B05",
+     "start": 342.16,
+     "end": 348.45,
+     "cue": "T173–T178",
+     "note": "PG43A-CR2.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "crop",
+      "picture": "VA-875",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 6.29,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC43-B06",
+     "start": 348.45,
+     "end": 354.75,
+     "cue": "T173–T178",
+     "note": "SC43-IN04.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-876",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 6.29,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC43-B07",
+     "start": 354.75,
+     "end": 361.04,
+     "cue": "T173–T178",
+     "note": "SC43-IN05.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-877",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 6.29,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC43-B08",
+     "start": 361.04,
+     "end": 367.33,
+     "cue": "T173–T178",
+     "note": "PG43B-CR1.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "crop",
+      "picture": "VA-878",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 6.29,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC43-B09",
+     "start": 367.33,
+     "end": 373.62,
+     "cue": "T173–T178",
+     "note": "SC43-IN06.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-879",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 6.29,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC43-B10",
+     "start": 373.62,
+     "end": 379.91,
+     "cue": "T173–T178",
+     "note": "PG43A-CR3.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "crop",
+      "picture": "VA-880",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 6.29,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC43-B11",
+     "start": 379.91,
+     "end": 386.2,
+     "cue": "T173–T178",
+     "note": "SC43-IN07.webp — job/verdict xem BEATS-SC34-43.md",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-881",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 6.29,
+        "scale": 1.08
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

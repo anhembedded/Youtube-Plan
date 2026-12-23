@@ -4,7 +4,7 @@
 
 ## 0. Trạng thái và cách đọc
 
-- **Stock: đã sẵn sàng đủ `21/21` file (`15` tái dùng + `6` mới `SFX-74..79` đã gen & đăng ký `2026-12-23`, `Docs/Resources/Audio/`) ở §3.** *(Các dòng cue §2 giữ nguyên brief đạo diễn gốc.)*
+- **Stock: pending toàn bộ.** Chưa audition/đăng ký nguồn BGM/SFX/ambience nào cho bản này, nên **không ghi `BGM-nn`/`SFX-nn`**; mỗi cue ghi brief (chất tiếng, góc nghe, độ dài, mục đích) để chọn/thu sau. Cue nào ghi `pending` là chưa sẵn sàng dựng.
 - **Giây là provisional:** hold/lặng neo theo T-ID và khoảng nghỉ khai báo trong script/05B; retime theo take thật khi đo giọng. Gain/LUFS: pending, khóa ở mix; nguyên tắc tạm: thoại luôn rõ, ambience/BGM duck dưới thoại, SFX vật chứng nghe được nhưng không phóng đại.
 - **Quan hệ với hình:** `lead` tiếng đi trước hình/thoại để mở không gian hoặc báo chuyển; `land` rơi đúng hành động/điểm chuyển; `answer` đáp lại câu/hình vừa qua (kể cả đáp bằng im lặng); `cross` vắt qua cắt cảnh/panel. `withhold` = cố ý không có cue ở lớp đó.
 - **Panel/shot:** `EST` = establishing toàn cảnh; `G1/G2/G3/G4…` = grid theo **comic 69 trang/187 grid** (không theo 157 panel ý đồ của 06). Tên cue thống nhất `A##-EST` / `A##-V` / `A##-0/1/2…`; tóm tắt cue trong comic chỉ là liên kết, lệch file này thì file này thắng. SC-22 hình pháo giấy là counterpoint thị giác, tiếng cố ý không pháo/trống chiêng minh họa.
@@ -528,7 +528,7 @@ Tiếng đồng đạo diễn với hình từ cùng một phân tích cảnh (H
 - **Chiến lược:** counterpoint — bàn trà khách tiền cảnh, Huyền vắng/mờ; tương phản T186 hô đạo đức / T187 gọi trà là tiếng cười, không đỡ thêm.
 | Cue | T-ID anchor | Panel | Lớp | Quan hệ | Hold | Stock/brief |
 |---|---|---|---|---|---|---|
-| A46-EST | trước T185 | EST | ambience | lead/cross | 2–3s bàn trà nhà đèn đỏ, chén khẽ, cười khàn xa | pending — phòng khách đêm, giọng mờ |
+| A46-EST | trước T185 | EST | ambience | lead/cross | 2–3s bàn trà ngôi nhà ở phố đèn đỏ, chén khẽ, cười khàn xa | pending — phòng khách đêm, giọng mờ |
 | A46-V | T185–T189 | G1→G3 | giọng | land | lặng 0,5s giữa T186 và T187 | take 05b pending đo |
 | A46-1 | T187 | G2 ấm trà | SFX | land | ấm/chén trà chạm khẽ đúng câu gọi thêm trà | pending — ấm trà sứ, motif ly/chén |
 | A46-2 | T188–T189 | G3 khách ra về | ambience | answer | nền thưa dần tới khuya, "Tiện thật" buông phẳng vào nền mỏng | pending — cùng nền A46-EST |
@@ -561,7 +561,7 @@ Tiếng đồng đạo diễn với hình từ cùng một phân tích cảnh (H
 - **Chiến lược:** supplement nhịp lặp — trang điểm buổi sáng chậm và đều như ca làm không nghỉ; khăn gấp lại là quyết định đứng dậy đi tiếp.
 | Cue | T-ID anchor | Panel | Lớp | Quan hệ | Hold | Stock/brief |
 |---|---|---|---|---|---|---|
-| A49-EST | trước T195 | EST | ambience | lead/cross | 2–3s phòng nhỏ buổi sáng, nhà đèn đỏ yên sau đêm | pending — room tone sáng, phố xa rất thấp |
+| A49-EST | trước T195 | EST | ambience | lead/cross | 2–3s phòng nhỏ buổi sáng, ngôi nhà ở phố đèn đỏ yên sau đêm | pending — room tone sáng, phố xa rất thấp |
 | A49-V | T195–T197 | G1→G2 | giọng | land | lặng 0,6s trước T197 | take 05b pending đo |
 | A49-1 | T195–T196 | G1 gương trang điểm | SFX | land | hộp phấn/lược chạm khẽ, nhịp chậm đều, dừng ở câu hỏi trong gương | pending — đồ trang điểm nhỏ, góc gần |
 | A49-2 | T197 | G2 khăn gấp | SFX | answer/cross | bước chân bà chủ qua cửa không dừng, khăn gấp khẽ, Huyền đứng dậy | pending — bước chân hành lang xa, vải khăn |
@@ -731,39 +731,3 @@ Tiếng đồng đạo diễn với hình từ cùng một phân tích cảnh (H
 - **Stock pending:** toàn bộ ambience/BGM/SFX chưa audition/đăng ký nguồn, không bịa `BGM-nn`/`SFX-nn`; brief từng cue là đầu vào chọn/thu stock. BGM score chỉ SC-09, 63, 64; nhạc khiêu vũ/phòng khách SC-25–27, 33, 34 là diegetic trong ambience.
 - **Chưa khóa:** gain/LUFS, độ dài thật của hold và establishing (retime theo take đo thật), chọn stock và nghe kiểm 1× trên thiết bị đích (thoại rõ, reveal không lộ, seam có đuôi/chồng/cắt có ý). Chưa gen giọng/ảnh, chưa dựng timeline, chưa push — chờ cổng duyệt tiếp theo.
 - **Đồng bộ hình:** không còn nợ đồng bộ SC-34/49/61 (đã sửa ở 06/comic); SC-22 pháo giấy trên hình là counterpoint có chủ đích với tiếng không pháo. Cue neo theo comic 187 grid; 06 chỉ tham chiếu ý đồ.
-
-
----
-
-## 3. Ánh xạ kho Stock có sẵn (`Docs/Resources/Audio/`) & 6 SFX mới đề xuất
-
-*(Cập nhật 2026-12-23: tái dùng tối đa `14` file đã có — `0` credit; chỉ đề xuất gen mới đúng `6` motif vật chứng thiếu, chờ duyệt credit trước khi chạy.)*
-
-### 3a. Stock đã có sẵn (`14` file)
-| Mã stock | File trong `Docs/Resources/Audio/` | Phủ các cue trong §2 | Ghi chú trộn |
-| :--- | :--- | :--- | :--- |
-| `BGM-35` | `BGM-35_hanoi-1930-red-lantern-noir.mp3` | Dự phòng `A09-1` nếu muốn tối hơn | Lọc mỏng, cắt đúng cuối cảnh |
-| `BGM-36` | `BGM-36_hanoi-1930-school-courtyard.mp3` | `A09-1`, `A63-1`, `A64-1` | Ấm mỏng, không dâng |
-| `BGM-37` | `BGM-37_hanoi-1930-au-hoa-parlor-satire.mp3` | `A25-EST`, `A25-1`, `A26-EST`, `A33-2`, `A34-EST` | Low-pass như nhạc vọng sau cửa/rèm |
-| `SFX-69` | `SFX-69_hanoi-1930-night-street-clogs.mp3` | `A01-EST`, `A38-EST`, `A42-EST`, `A58-EST` | Phố đêm Hà Nội `1930`, duck dưới thoại |
-| `SFX-71` | `SFX-71_sewing-scissors-snip.mp3` | `A05-2`, `A20-2`, `A21-EST`, `A21-1` | `0,8 s` tách đơn (`SC-05`), lặp đều lạnh (`SC-21`) |
-| `SFX-72` | `SFX-72_wooden-room-night-crickets.mp3` | `A07-EST` | Rất nhỏ, rút hết trước `T031` |
-| `SFX-73` | `SFX-73_schoolyard-distant-whispers.mp3` | `A06-EST`, `A06-1` | Rì rào xa, không rõ chữ |
-| `SFX-25` | `SFX-25_room-tone-quiet.mp3` | `A02-EST`, `A14-EST`, `A15-EST`, `A20-EST`, `A32-EST`, `A36-EST`, `A37-EST`, `A44-EST`, `A45-EST`, `A47..49`, `A51..57`, `A59`, `A61..62`, `A64` | Nền phòng tĩnh, giữ lặng thật |
-| `SFX-28` | `SFX-28_paper-rustle.mp3` | `A02-1`, `A03-2`, `A13-1`, `A14-1`, `A16-1`, `A17-2`, `A31-3`, `A32-1`, `A43-1`, `A44-1`, `A47-2`, `A52-1`, `A53-2`, `A54-1`, `A57-1`, `A59-1`, `A61-1` | Motif vở/sách/sổ/thư |
-| `SFX-29` | `SFX-29_pen-scratch.mp3` | `A30-2`, `A44-3`, `A45-1`, `A48-2`, `A52-2`, `A53-1` | Motif ngòi bút mực/sổ nợ |
-| `SFX-32` | `SFX-32_clock-tick-slow.mp3` | `A03-3`, `A04-EST`, `A13-EST`, `A17-EST`, `A19-EST`, `A19-1` | Đồng hồ quả lắc nhà ông phán |
-| `SFX-36` | `SFX-36_crowd-far.mp3` | `A09-EST`, `A10-EST`, `A12-2`, `A18-EST`, `A23-EST`, `A27-EST`, `A29-EST`, `A35-EST`, `A41-EST`, `A46-EST`, `A50-EST`, `A60-EST`, `A63-EST` | Phố/tiệc vọng xa sau cửa |
-| `SFX-37` | `SFX-37_silk-flutter.mp3` | `A04-1`, `A12-1`, `A19-2`, `A41-3`, `A51-2` | Motif rèm vải/khăn/quạt |
-| `SFX-41` | `SFX-41_storeroom-door.mp3` | `A18-2`, `A35-1`, `A36-1`, `A39-1`, `A41-2`, `A42-1` | Cửa gỗ / ngăn kéo |
-| `SFX-47` | `SFX-47_footsteps-path.mp3` | `A10-1`, `A11-2`, `A17-1`, `A49-2`, `A50-2`, `A57-2` | Bước chân gạch/hành lang |
-
-### 3b. `6` SFX vật chứng mới (đã gen & đăng ký `2026-12-23`, `48 kHz mono 192k MP3`)
-| Mã dự kiến | Thời lượng | Cue phủ | Prompt ElevenLabs (`eleven_text_to_sound_v3`, `wav_48000` → MP3 `48 kHz mono`) |
-| :--- | :---: | :--- | :--- |
-| `SFX-74` | `1.0 s` | `A01-1` | `Felt fedora hat softly dropping onto vintage tiled floor, single dry muffled thud, close foley, no reverb` |
-| `SFX-75` | `3.0 s` | `A08-EST`, `A08-1`, `A11-1`, `A28-1`, `A34-1`, `A46-1` | `Gentle porcelain teacup and wooden chopsticks clinking softly on a ceramic saucer and wood table, quiet room, natural dry foley` |
-| `SFX-76` | `2.0 s` | `A26-1`, `A27-1` | `Wooden chair leg scraping slowly once across vintage ceramic floor tiles, crisp realistic foley, no reverb` |
-| `SFX-77` | `2.5 s` | `A30-1`, `A37-1`, `A37-2`, `A40-1`, `A48-1` | `Small brass jeweler balance scale and gold ring gently placed and slid once on a wooden counter, quiet dry foley` |
-| `SFX-78` | `1.5 s` | `A58-1` | `Single crisp dry wooden door latch sliding shut on an old hardwood door, close perspective, quiet night, no reverb` |
-| `SFX-79` | `6.0 s` | `A33-EST`, `A33-1`, `A39-EST` | `Slow bamboo broom sweeping softly across a cold stone kitchen floor, quiet sparse distant water drip, lonely mood` |

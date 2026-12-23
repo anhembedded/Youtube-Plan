@@ -1,0 +1,2798 @@
+{
+ "schema": "timeline/1",
+ "comment": "NHÁP CHỜ VOICE SC55-64: 48 inset ý đồ điện ảnh, tổng ước 233s pace 3,05 từ/s + nghỉ script; beat 3-6s, SC56 hai beat lặng dài, SC64 beat cuối hold credits overlay. Chưa render vì thiếu voice T211+.",
+ "pictures": {
+  "VA-901": {
+   "file": "assets/SC55-IN01.webp"
+  },
+  "VA-902": {
+   "file": "assets/SC55-IN02.webp"
+  },
+  "VA-903": {
+   "file": "assets/SC55-IN03.webp"
+  },
+  "VA-904": {
+   "file": "assets/SC55-IN04.webp"
+  },
+  "VA-905": {
+   "file": "assets/SC55-IN05.webp"
+  },
+  "VA-906": {
+   "file": "assets/SC55-IN06.webp"
+  },
+  "VA-907": {
+   "file": "assets/SC56-IN01.webp"
+  },
+  "VA-908": {
+   "file": "assets/SC56-IN02.webp"
+  },
+  "VA-909": {
+   "file": "assets/SC56-IN03.webp"
+  },
+  "VA-910": {
+   "file": "assets/SC56-IN04.webp"
+  },
+  "VA-911": {
+   "file": "assets/SC57-IN01.webp"
+  },
+  "VA-912": {
+   "file": "assets/SC57-IN02.webp"
+  },
+  "VA-913": {
+   "file": "assets/SC57-IN03.webp"
+  },
+  "VA-914": {
+   "file": "assets/SC58-IN01.webp"
+  },
+  "VA-915": {
+   "file": "assets/SC58-IN02.webp"
+  },
+  "VA-916": {
+   "file": "assets/SC58-IN03.webp"
+  },
+  "VA-917": {
+   "file": "assets/SC58-IN04.webp"
+  },
+  "VA-918": {
+   "file": "assets/SC59-IN01.webp"
+  },
+  "VA-919": {
+   "file": "assets/SC59-IN02.webp"
+  },
+  "VA-920": {
+   "file": "assets/SC59-IN03.webp"
+  },
+  "VA-921": {
+   "file": "assets/SC59-IN04.webp"
+  },
+  "VA-922": {
+   "file": "assets/SC59-IN05.webp"
+  },
+  "VA-923": {
+   "file": "assets/SC60-IN01.webp"
+  },
+  "VA-924": {
+   "file": "assets/SC60-IN02.webp"
+  },
+  "VA-925": {
+   "file": "assets/SC60-IN03.webp"
+  },
+  "VA-926": {
+   "file": "assets/SC60-IN04.webp"
+  },
+  "VA-927": {
+   "file": "assets/SC60-IN05.webp"
+  },
+  "VA-928": {
+   "file": "assets/SC61-IN01.webp"
+  },
+  "VA-929": {
+   "file": "assets/SC61-IN02.webp"
+  },
+  "VA-930": {
+   "file": "assets/SC61-IN03.webp"
+  },
+  "VA-931": {
+   "file": "assets/SC61-IN04.webp"
+  },
+  "VA-932": {
+   "file": "assets/SC61-IN05.webp"
+  },
+  "VA-933": {
+   "file": "assets/SC61-IN06.webp"
+  },
+  "VA-934": {
+   "file": "assets/SC61-IN07.webp"
+  },
+  "VA-935": {
+   "file": "assets/SC61-IN08.webp"
+  },
+  "VA-936": {
+   "file": "assets/SC62-IN01.webp"
+  },
+  "VA-937": {
+   "file": "assets/SC62-IN02.webp"
+  },
+  "VA-938": {
+   "file": "assets/SC62-IN03.webp"
+  },
+  "VA-939": {
+   "file": "assets/SC62-IN04.webp"
+  },
+  "VA-940": {
+   "file": "assets/SC62-IN05.webp"
+  },
+  "VA-941": {
+   "file": "assets/SC62-IN06.webp"
+  },
+  "VA-942": {
+   "file": "assets/SC62-IN07.webp"
+  },
+  "VA-943": {
+   "file": "assets/SC63-IN01.webp"
+  },
+  "VA-944": {
+   "file": "assets/SC63-IN02.webp"
+  },
+  "VA-945": {
+   "file": "assets/SC63-IN03.webp"
+  },
+  "VA-946": {
+   "file": "assets/SC64-IN01.webp"
+  },
+  "VA-947": {
+   "file": "assets/SC64-IN02.webp"
+  },
+  "VA-948": {
+   "file": "assets/SC64-IN03.webp"
+  }
+ },
+ "tracks": [
+  {
+   "name": "video",
+   "kind": "video",
+   "clips": [
+    {
+     "id": "SC55-B01",
+     "start": 0.0,
+     "end": 4.06,
+     "cue": "T211/T212/T213",
+     "note": "SC55-IN01.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-901",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.06,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC55-B02",
+     "start": 4.06,
+     "end": 8.12,
+     "cue": "T211/T212/T213",
+     "note": "SC55-IN02.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-902",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.06,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC55-B03",
+     "start": 8.12,
+     "end": 12.19,
+     "cue": "T211/T212/T213",
+     "note": "SC55-IN03.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-903",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.06,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC55-B04",
+     "start": 12.19,
+     "end": 16.25,
+     "cue": "T211/T212/T213",
+     "note": "SC55-IN04.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-904",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.06,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC55-B05",
+     "start": 16.25,
+     "end": 20.31,
+     "cue": "T211/T212/T213",
+     "note": "SC55-IN05.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-905",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.06,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC55-B06",
+     "start": 20.31,
+     "end": 24.37,
+     "cue": "T211/T212/T213",
+     "note": "SC55-IN06.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-906",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.06,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC56-B01",
+     "start": 24.37,
+     "end": 32.56,
+     "cue": "T214/T215/T216",
+     "note": "SC56-IN01.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-907",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 8.19,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC56-B02",
+     "start": 32.56,
+     "end": 39.79,
+     "cue": "T214/T215/T216",
+     "note": "SC56-IN02.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-908",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 7.23,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC56-B03",
+     "start": 39.79,
+     "end": 44.6,
+     "cue": "T214/T215/T216",
+     "note": "SC56-IN03.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-909",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.82,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC56-B04",
+     "start": 44.6,
+     "end": 50.39,
+     "cue": "T214/T215/T216",
+     "note": "SC56-IN04.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-910",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.78,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC57-B01",
+     "start": 50.39,
+     "end": 54.62,
+     "cue": "T217",
+     "note": "SC57-IN01.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-911",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.23,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC57-B02",
+     "start": 54.62,
+     "end": 58.85,
+     "cue": "T217",
+     "note": "SC57-IN02.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-912",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.23,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC57-B03",
+     "start": 58.85,
+     "end": 64.34,
+     "cue": "T217",
+     "note": "SC57-IN03.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-913",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.5,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC58-B01",
+     "start": 64.34,
+     "end": 68.33,
+     "cue": "T218",
+     "note": "SC58-IN01.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-914",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.98,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC58-B02",
+     "start": 68.33,
+     "end": 72.31,
+     "cue": "T218",
+     "note": "SC58-IN02.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-915",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.98,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC58-B03",
+     "start": 72.31,
+     "end": 76.29,
+     "cue": "T218",
+     "note": "SC58-IN03.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-916",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.98,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC58-B04",
+     "start": 76.29,
+     "end": 80.28,
+     "cue": "T218",
+     "note": "SC58-IN04.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-917",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.98,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC59-B01",
+     "start": 80.28,
+     "end": 84.67,
+     "cue": "T219/T220",
+     "note": "SC59-IN01.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-918",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.39,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC59-B02",
+     "start": 84.67,
+     "end": 89.06,
+     "cue": "T219/T220",
+     "note": "SC59-IN02.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-919",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.39,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC59-B03",
+     "start": 89.06,
+     "end": 93.45,
+     "cue": "T219/T220",
+     "note": "SC59-IN03.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-920",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.39,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC59-B04",
+     "start": 93.45,
+     "end": 97.84,
+     "cue": "T219/T220",
+     "note": "SC59-IN04.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-921",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.39,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC59-B05",
+     "start": 97.84,
+     "end": 102.23,
+     "cue": "T219/T220",
+     "note": "SC59-IN05.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-922",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.39,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC60-B01",
+     "start": 102.23,
+     "end": 106.27,
+     "cue": "T221",
+     "note": "SC60-IN01.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-923",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.04,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC60-B02",
+     "start": 106.27,
+     "end": 110.31,
+     "cue": "T221",
+     "note": "SC60-IN02.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-924",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.04,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC60-B03",
+     "start": 110.31,
+     "end": 114.35,
+     "cue": "T221",
+     "note": "SC60-IN03.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-925",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.04,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC60-B04",
+     "start": 114.35,
+     "end": 118.39,
+     "cue": "T221",
+     "note": "SC60-IN04.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-926",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.04,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC60-B05",
+     "start": 118.39,
+     "end": 122.43,
+     "cue": "T221",
+     "note": "SC60-IN05.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-927",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.04,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC61-B01",
+     "start": 122.43,
+     "end": 128.78,
+     "cue": "T222/T223/T224/T225/T226",
+     "note": "SC61-IN01.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-928",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 6.36,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC61-B02",
+     "start": 128.78,
+     "end": 135.14,
+     "cue": "T222/T223/T224/T225/T226",
+     "note": "SC61-IN02.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-929",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 6.36,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC61-B03",
+     "start": 135.14,
+     "end": 141.49,
+     "cue": "T222/T223/T224/T225/T226",
+     "note": "SC61-IN03.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-930",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 6.36,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC61-B04",
+     "start": 141.49,
+     "end": 147.85,
+     "cue": "T222/T223/T224/T225/T226",
+     "note": "SC61-IN04.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-931",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 6.36,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC61-B05",
+     "start": 147.85,
+     "end": 154.21,
+     "cue": "T222/T223/T224/T225/T226",
+     "note": "SC61-IN05.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-932",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 6.36,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC61-B06",
+     "start": 154.21,
+     "end": 160.56,
+     "cue": "T222/T223/T224/T225/T226",
+     "note": "SC61-IN06.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-933",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 6.36,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC61-B07",
+     "start": 160.56,
+     "end": 166.92,
+     "cue": "T222/T223/T224/T225/T226",
+     "note": "SC61-IN07.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-934",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 6.36,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC61-B08",
+     "start": 166.92,
+     "end": 173.27,
+     "cue": "T222/T223/T224/T225/T226",
+     "note": "SC61-IN08.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-935",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 6.36,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC62-B01",
+     "start": 173.27,
+     "end": 178.49,
+     "cue": "T227/T228/T229",
+     "note": "SC62-IN01.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-936",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.21,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC62-B02",
+     "start": 178.49,
+     "end": 183.7,
+     "cue": "T227/T228/T229",
+     "note": "SC62-IN02.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-937",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.21,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC62-B03",
+     "start": 183.7,
+     "end": 188.92,
+     "cue": "T227/T228/T229",
+     "note": "SC62-IN03.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-938",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.21,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC62-B04",
+     "start": 188.92,
+     "end": 194.13,
+     "cue": "T227/T228/T229",
+     "note": "SC62-IN04.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-939",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.21,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC62-B05",
+     "start": 194.13,
+     "end": 199.35,
+     "cue": "T227/T228/T229",
+     "note": "SC62-IN05.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-940",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.21,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC62-B06",
+     "start": 199.35,
+     "end": 204.56,
+     "cue": "T227/T228/T229",
+     "note": "SC62-IN06.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-941",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.21,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC62-B07",
+     "start": 204.56,
+     "end": 209.78,
+     "cue": "T227/T228/T229",
+     "note": "SC62-IN07.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-942",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.21,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC63-B01",
+     "start": 209.78,
+     "end": 213.27,
+     "cue": "T230/T231",
+     "note": "SC63-IN01.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-943",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.49,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC63-B02",
+     "start": 213.27,
+     "end": 216.76,
+     "cue": "T230/T231",
+     "note": "SC63-IN02.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-944",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.49,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC63-B03",
+     "start": 216.76,
+     "end": 220.26,
+     "cue": "T230/T231",
+     "note": "SC63-IN03.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-945",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.49,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC64-B01",
+     "start": 220.26,
+     "end": 223.68,
+     "cue": "T232",
+     "note": "SC64-IN01.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-946",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.42,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC64-B02",
+     "start": 223.68,
+     "end": 227.1,
+     "cue": "T232",
+     "note": "SC64-IN02.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-947",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 3.42,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC64-B03",
+     "start": 227.1,
+     "end": 232.91,
+     "cue": "T232",
+     "note": "SC64-IN03.webp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-948",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.81,
+        "scale": 1.08
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

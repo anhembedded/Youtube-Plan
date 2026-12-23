@@ -1,0 +1,9874 @@
+{
+ "schema": "timeline/1",
+ "comment": "NHÁP CHỜ VOICE SC08-21 (đợt 2 inset ý đồ điện ảnh): 170 beat = 121 cũ + 49 inset mới, tổng ước tính 876s scale pace voice SC01-07; SC08-19 giữ hình 4,28-5,24s/beat, SC20 10,27s, SC21 10,56s. Beat chia đều trong cảnh chờ voice thật khóa cut theo cue. Chưa render vì thiếu voice T034+.",
+ "pictures": {
+  "VA-501": {
+   "file": "assets/SC08-IN01.webp"
+  },
+  "VA-502": {
+   "file": "assets/SC08-IN02.webp"
+  },
+  "VA-503": {
+   "file": "assets/PG08-CR1.webp"
+  },
+  "VA-504": {
+   "file": "assets/SC08-IN03.webp"
+  },
+  "VA-505": {
+   "file": "assets/SC08-IN04.webp"
+  },
+  "VA-506": {
+   "file": "assets/PG08-CR2.webp"
+  },
+  "VA-507": {
+   "file": "assets/SC08-IN05.webp"
+  },
+  "VA-508": {
+   "file": "assets/PG08-CR3.webp"
+  },
+  "VA-509": {
+   "file": "assets/PG08-CR4.webp"
+  },
+  "VA-510": {
+   "file": "assets/SC08-IN06.webp"
+  },
+  "VA-511": {
+   "file": "assets/SC09-IN01.webp"
+  },
+  "VA-512": {
+   "file": "assets/PG09-CR1.webp"
+  },
+  "VA-513": {
+   "file": "assets/SC09-IN02.webp"
+  },
+  "VA-514": {
+   "file": "assets/SC09-IN05.webp"
+  },
+  "VA-515": {
+   "file": "assets/SC09-IN03.webp"
+  },
+  "VA-516": {
+   "file": "assets/PG09-CR2.webp"
+  },
+  "VA-517": {
+   "file": "assets/SC09-IN04.webp"
+  },
+  "VA-518": {
+   "file": "assets/PG09-CR3.webp"
+  },
+  "VA-519": {
+   "file": "assets/SC09-IN06.webp"
+  },
+  "VA-520": {
+   "file": "assets/SC10-IN01.webp"
+  },
+  "VA-521": {
+   "file": "assets/SC10-IN02.webp"
+  },
+  "VA-522": {
+   "file": "assets/PG10-CR1.webp"
+  },
+  "VA-523": {
+   "file": "assets/SC10-IN03.webp"
+  },
+  "VA-524": {
+   "file": "assets/SC10-IN04.webp"
+  },
+  "VA-525": {
+   "file": "assets/SC10-IN05.webp"
+  },
+  "VA-526": {
+   "file": "assets/PG10-CR2.webp"
+  },
+  "VA-527": {
+   "file": "assets/SC10-IN06.webp"
+  },
+  "VA-528": {
+   "file": "assets/SC10-IN07.webp"
+  },
+  "VA-529": {
+   "file": "assets/SC11-IN01.webp"
+  },
+  "VA-530": {
+   "file": "assets/PG11-CR1.webp"
+  },
+  "VA-531": {
+   "file": "assets/SC11-IN02.webp"
+  },
+  "VA-532": {
+   "file": "assets/SC11-IN03.webp"
+  },
+  "VA-533": {
+   "file": "assets/PG11-CR2.webp"
+  },
+  "VA-534": {
+   "file": "assets/SC11-IN04.webp"
+  },
+  "VA-535": {
+   "file": "assets/PG11-CR3.webp"
+  },
+  "VA-536": {
+   "file": "assets/SC11-IN05.webp"
+  },
+  "VA-537": {
+   "file": "assets/SC11-IN06.webp"
+  },
+  "VA-538": {
+   "file": "assets/PG11-CR4.webp"
+  },
+  "VA-539": {
+   "file": "assets/SC12-IN01.webp"
+  },
+  "VA-540": {
+   "file": "assets/PG12-CR1.webp"
+  },
+  "VA-541": {
+   "file": "assets/SC12-IN02.webp"
+  },
+  "VA-542": {
+   "file": "assets/SC12-IN03.webp"
+  },
+  "VA-543": {
+   "file": "assets/SC12-IN04.webp"
+  },
+  "VA-544": {
+   "file": "assets/SC12-IN05.webp"
+  },
+  "VA-545": {
+   "file": "assets/PG12-CR2.webp"
+  },
+  "VA-546": {
+   "file": "assets/PG12-CR3.webp"
+  },
+  "VA-547": {
+   "file": "assets/SC12-IN06.webp"
+  },
+  "VA-548": {
+   "file": "assets/SC13-IN01.webp"
+  },
+  "VA-549": {
+   "file": "assets/SC13-IN02.webp"
+  },
+  "VA-550": {
+   "file": "assets/PG13-CR1.webp"
+  },
+  "VA-551": {
+   "file": "assets/SC13-IN03.webp"
+  },
+  "VA-552": {
+   "file": "assets/SC13-IN04.webp"
+  },
+  "VA-553": {
+   "file": "assets/PG13-CR2.webp"
+  },
+  "VA-554": {
+   "file": "assets/SC13-IN05.webp"
+  },
+  "VA-555": {
+   "file": "assets/PG13-CR3.webp"
+  },
+  "VA-556": {
+   "file": "assets/SC13-IN06.webp"
+  },
+  "VA-557": {
+   "file": "assets/SC14-IN01.webp"
+  },
+  "VA-558": {
+   "file": "assets/PG14-CR1.webp"
+  },
+  "VA-559": {
+   "file": "assets/SC14-IN02.webp"
+  },
+  "VA-560": {
+   "file": "assets/SC14-IN04.webp"
+  },
+  "VA-561": {
+   "file": "assets/PG14-CR2.webp"
+  },
+  "VA-562": {
+   "file": "assets/SC14-IN05.webp"
+  },
+  "VA-563": {
+   "file": "assets/SC14-IN03.webp"
+  },
+  "VA-564": {
+   "file": "assets/PG14-CR3.webp"
+  },
+  "VA-565": {
+   "file": "assets/SC14-IN06.webp"
+  },
+  "VA-566": {
+   "file": "assets/SC15-IN01.webp"
+  },
+  "VA-567": {
+   "file": "assets/PG15-CR1.webp"
+  },
+  "VA-568": {
+   "file": "assets/SC15-IN02.webp"
+  },
+  "VA-569": {
+   "file": "assets/SC15-IN03.webp"
+  },
+  "VA-570": {
+   "file": "assets/SC15-IN04.webp"
+  },
+  "VA-571": {
+   "file": "assets/SC15-IN06.webp"
+  },
+  "VA-572": {
+   "file": "assets/SC15-IN05.webp"
+  },
+  "VA-573": {
+   "file": "assets/PG15-CR2.webp"
+  },
+  "VA-574": {
+   "file": "assets/SC15-IN07.webp"
+  },
+  "VA-575": {
+   "file": "assets/SC16-IN01.webp"
+  },
+  "VA-576": {
+   "file": "assets/PG16-CR1.webp"
+  },
+  "VA-577": {
+   "file": "assets/SC16-IN03.webp"
+  },
+  "VA-578": {
+   "file": "assets/SC16-IN02.webp"
+  },
+  "VA-579": {
+   "file": "assets/PG16-CR2.webp"
+  },
+  "VA-580": {
+   "file": "assets/SC16-IN04.webp"
+  },
+  "VA-581": {
+   "file": "assets/PG16-CR3.webp"
+  },
+  "VA-582": {
+   "file": "assets/SC16-IN05.webp"
+  },
+  "VA-583": {
+   "file": "assets/SC17-IN01.webp"
+  },
+  "VA-584": {
+   "file": "assets/PG17-CR1.webp"
+  },
+  "VA-585": {
+   "file": "assets/SC17-IN02.webp"
+  },
+  "VA-586": {
+   "file": "assets/SC17-IN03.webp"
+  },
+  "VA-587": {
+   "file": "assets/SC17-IN04.webp"
+  },
+  "VA-588": {
+   "file": "assets/PG17-CR2.webp"
+  },
+  "VA-589": {
+   "file": "assets/PG17-CR3.webp"
+  },
+  "VA-590": {
+   "file": "assets/SC17-IN05.webp"
+  },
+  "VA-591": {
+   "file": "assets/SC18-IN01.webp"
+  },
+  "VA-592": {
+   "file": "assets/SC18-IN02.webp"
+  },
+  "VA-593": {
+   "file": "assets/PG18-CR1.webp"
+  },
+  "VA-594": {
+   "file": "assets/SC18-IN03.webp"
+  },
+  "VA-595": {
+   "file": "assets/SC18-IN04.webp"
+  },
+  "VA-596": {
+   "file": "assets/PG18-CR2.webp"
+  },
+  "VA-597": {
+   "file": "assets/SC18-IN05.webp"
+  },
+  "VA-598": {
+   "file": "assets/PG18-CR3.webp"
+  },
+  "VA-599": {
+   "file": "assets/SC18-IN06.webp"
+  },
+  "VA-600": {
+   "file": "assets/SC19-IN01.webp"
+  },
+  "VA-601": {
+   "file": "assets/PG19A-CR1.webp"
+  },
+  "VA-602": {
+   "file": "assets/SC19-IN02.webp"
+  },
+  "VA-603": {
+   "file": "assets/SC19-IN03.webp"
+  },
+  "VA-604": {
+   "file": "assets/PG19A-CR2.webp"
+  },
+  "VA-605": {
+   "file": "assets/PG19A-CR3.webp"
+  },
+  "VA-606": {
+   "file": "assets/SC19-IN04.webp"
+  },
+  "VA-607": {
+   "file": "assets/PG19B-CR1.webp"
+  },
+  "VA-608": {
+   "file": "assets/PG19B-CR2.webp"
+  },
+  "VA-609": {
+   "file": "assets/PG19B-CR3.webp"
+  },
+  "VA-610": {
+   "file": "assets/SC19-IN05.webp"
+  },
+  "VA-611": {
+   "file": "assets/SC20-IN01.webp"
+  },
+  "VA-612": {
+   "file": "assets/PG20-CR1.webp"
+  },
+  "VA-613": {
+   "file": "assets/SC20-IN02.webp"
+  },
+  "VA-614": {
+   "file": "assets/PG20-CR2.webp"
+  },
+  "VA-615": {
+   "file": "assets/SC20-IN03.webp"
+  },
+  "VA-616": {
+   "file": "assets/PG21-CR1.webp"
+  },
+  "VA-617": {
+   "file": "assets/SC21-IN01.webp"
+  },
+  "VA-618": {
+   "file": "assets/SC21-IN02.webp"
+  },
+  "VA-619": {
+   "file": "assets/PG21-CR2.webp"
+  },
+  "VA-620": {
+   "file": "assets/PG21-CR3.webp"
+  },
+  "VA-621": {
+   "file": "assets/SC21-IN03.webp"
+  },
+  "VA-622": {
+   "file": "assets/SC08-IN07.webp"
+  },
+  "VA-623": {
+   "file": "assets/SC08-IN08.webp"
+  },
+  "VA-624": {
+   "file": "assets/SC09-IN07.webp"
+  },
+  "VA-625": {
+   "file": "assets/SC09-IN08.webp"
+  },
+  "VA-626": {
+   "file": "assets/SC09-IN09.webp"
+  },
+  "VA-627": {
+   "file": "assets/SC10-IN08.webp"
+  },
+  "VA-628": {
+   "file": "assets/SC11-IN07.webp"
+  },
+  "VA-629": {
+   "file": "assets/SC11-IN08.webp"
+  },
+  "VA-630": {
+   "file": "assets/SC11-IN09.webp"
+  },
+  "VA-631": {
+   "file": "assets/SC12-IN07.webp"
+  },
+  "VA-632": {
+   "file": "assets/SC12-IN08.webp"
+  },
+  "VA-633": {
+   "file": "assets/SC12-IN09.webp"
+  },
+  "VA-634": {
+   "file": "assets/SC12-IN10.webp"
+  },
+  "VA-635": {
+   "file": "assets/SC12-IN11.webp"
+  },
+  "VA-636": {
+   "file": "assets/SC12-IN12.webp"
+  },
+  "VA-637": {
+   "file": "assets/SC13-IN07.webp"
+  },
+  "VA-638": {
+   "file": "assets/SC13-IN08.webp"
+  },
+  "VA-639": {
+   "file": "assets/SC13-IN09.webp"
+  },
+  "VA-640": {
+   "file": "assets/SC13-IN10.webp"
+  },
+  "VA-641": {
+   "file": "assets/SC13-IN11.webp"
+  },
+  "VA-642": {
+   "file": "assets/SC13-IN12.webp"
+  },
+  "VA-643": {
+   "file": "assets/SC13-IN13.webp"
+  },
+  "VA-644": {
+   "file": "assets/SC14-IN07.webp"
+  },
+  "VA-645": {
+   "file": "assets/SC15-IN08.webp"
+  },
+  "VA-646": {
+   "file": "assets/SC15-IN09.webp"
+  },
+  "VA-647": {
+   "file": "assets/SC15-IN10.webp"
+  },
+  "VA-648": {
+   "file": "assets/SC15-IN11.webp"
+  },
+  "VA-649": {
+   "file": "assets/SC15-IN12.webp"
+  },
+  "VA-650": {
+   "file": "assets/SC15-IN13.webp"
+  },
+  "VA-651": {
+   "file": "assets/SC15-IN14.webp"
+  },
+  "VA-652": {
+   "file": "assets/SC15-IN15.webp"
+  },
+  "VA-653": {
+   "file": "assets/SC16-IN06.webp"
+  },
+  "VA-654": {
+   "file": "assets/SC16-IN07.webp"
+  },
+  "VA-655": {
+   "file": "assets/SC16-IN08.webp"
+  },
+  "VA-656": {
+   "file": "assets/SC17-IN06.webp"
+  },
+  "VA-657": {
+   "file": "assets/SC17-IN07.webp"
+  },
+  "VA-658": {
+   "file": "assets/SC18-IN07.webp"
+  },
+  "VA-659": {
+   "file": "assets/SC18-IN08.webp"
+  },
+  "VA-660": {
+   "file": "assets/SC19-IN06.webp"
+  },
+  "VA-661": {
+   "file": "assets/SC19-IN07.webp"
+  },
+  "VA-662": {
+   "file": "assets/SC19-IN08.webp"
+  },
+  "VA-663": {
+   "file": "assets/SC19-IN09.webp"
+  },
+  "VA-664": {
+   "file": "assets/SC19-IN10.webp"
+  },
+  "VA-665": {
+   "file": "assets/SC19-IN11.webp"
+  },
+  "VA-666": {
+   "file": "assets/SC19-IN12.webp"
+  },
+  "VA-667": {
+   "file": "assets/SC19-IN13.webp"
+  },
+  "VA-668": {
+   "file": "assets/SC20-IN04.webp"
+  },
+  "VA-669": {
+   "file": "assets/SC20-IN05.webp"
+  },
+  "VA-670": {
+   "file": "assets/SC20-IN06.webp"
+  }
+ },
+ "tracks": [
+  {
+   "name": "video",
+   "kind": "video",
+   "clips": [
+    {
+     "id": "SC08-B01",
+     "start": 0.0,
+     "end": 4.39,
+     "cue": "T034 đầu",
+     "note": "Nắng qua mành tre, hơi trà, Huyền áo cánh trắng bên bàn, cha mờ đầu bàn",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-501",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.39,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC08-B02",
+     "start": 4.39,
+     "end": 8.77,
+     "cue": "T034 giữa",
+     "note": "Tay cha gắp miếng ngon vào chén bà hai, hơi trà giữa hai người",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-502",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.39,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC08-B03",
+     "start": 8.77,
+     "end": 13.16,
+     "cue": "T034 cuối–T035 đầu",
+     "note": "Toàn bàn: cha gắp cho bà hai, mẹ cúi, Huyền đối diện",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-503",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.39,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC08-B04",
+     "start": 13.16,
+     "end": 17.55,
+     "cue": "T034 cuối–T035 đầu (đợt2)",
+     "note": "SC08-IN07: Counterpoint quyền lực: chén bà hai đầy bốc hơi tiền cảnh, chén Huyền nguội ở mép khung, tay mẹ mờ giữa hai chén — ai được thương nhìn là biết, không cần thoại lễ giáo.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-622",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.39,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC08-B05",
+     "start": 17.55,
+     "end": 21.93,
+     "cue": "T035",
+     "note": "Cận cha: mềm chuyển cứng, khăn xếp/gile, dạy lễ",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-504",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.39,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC08-B06",
+     "start": 21.93,
+     "end": 26.32,
+     "cue": "T036",
+     "note": "Cận Huyền học trò áo cánh trắng ngẩng hỏi điềm tĩnh",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-505",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.39,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC08-B07",
+     "start": 26.32,
+     "end": 30.71,
+     "cue": "T036 cuối–T037",
+     "note": "Cận Huyền trong master, nghe “Ăn đi” (cha ngoài khung)",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-506",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.39,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC08-B08",
+     "start": 30.71,
+     "end": 35.09,
+     "cue": "T038 đầu",
+     "note": "Đũa chùng trên chén, tay Huyền rút lại, mẹ cúi sau",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-507",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.39,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC08-B09",
+     "start": 35.09,
+     "end": 39.48,
+     "cue": "T038 giữa",
+     "note": "Bà hai che miệng cười hóng",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-508",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.39,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC08-B10",
+     "start": 39.48,
+     "end": 43.87,
+     "cue": "T038 cuối",
+     "note": "Mẹ cúi sát chén cơm né tránh",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-509",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.39,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC08-B11",
+     "start": 43.87,
+     "end": 48.25,
+     "cue": "T038 cuối (đợt2)",
+     "note": "SC08-IN08: Withhold/transition: vệt nắng song cổng cắt ngang bàn ăn tối, Huyền nhỏ ngoài focus nhìn vệt sáng — phố ngoài kia đã vào nhà trước khi cô bước ra.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-623",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.39,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC08-B12",
+     "start": 48.25,
+     "end": 52.64,
+     "cue": "T039",
+     "note": "Sau lưng Huyền tóc dài nhìn cổng hé sáng, tàu điện/phố ngoài cổng",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-510",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.39,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC09-B01",
+     "start": 52.64,
+     "end": 57.23,
+     "cue": "T040 đầu",
+     "note": "Phố Hà Nội, ray tàu điện, dòng áo hồng mờ, Huyền áo dài trắng đứng mép ngược dòng",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-511",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.59,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC09-B02",
+     "start": 57.23,
+     "end": 61.83,
+     "cue": "T040 giữa",
+     "note": "Huyền trắng bên tường, dòng nữ tân thời áo hồng lướt qua",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-512",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.59,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC09-B03",
+     "start": 61.83,
+     "end": 66.42,
+     "cue": "T040 giữa (đợt2)",
+     "note": "SC09-IN07: Supplement: phản chiếu Huyền áo trắng trong kính tiệm may bị mannequin áo hồng che nửa mặt — cái tôi cũ bị hình mẫu mới lấn khung.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-624",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.59,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC09-B04",
+     "start": 66.42,
+     "end": 71.01,
+     "cue": "T040",
+     "note": "Thấp: cao gót + tà áo hồng striding cạnh guốc mộc + tà áo trắng đứng yên",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-513",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.59,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC09-B05",
+     "start": 71.01,
+     "end": 75.6,
+     "cue": "T040 cuối",
+     "note": "Son đỏ + nước hoa không nhãn + lụa hồng sau kính tiệm may, phản chiếu Huyền",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-514",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.59,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC09-B06",
+     "start": 75.6,
+     "end": 80.2,
+     "cue": "T040 cuối (đợt2)",
+     "note": "SC09-IN08: Counterpoint bằng bóng: bóng cao gót sải dài trên vỉa hè bước qua bóng guốc mộc đứng yên, không thấy mặt ai.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-625",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.59,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC09-B07",
+     "start": 80.2,
+     "end": 84.79,
+     "cue": "T041 đầu",
+     "note": "Tạp chí Pa-ri nhàu góc, bìa chỉ hình vẽ người đàn bà mũ đen, không chữ; tay Huyền chạm mép",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-515",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.59,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC09-B08",
+     "start": 84.79,
+     "end": 89.38,
+     "cue": "T041 cuối",
+     "note": "Tay cầm tạp chí trong master",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-516",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.59,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC09-B09",
+     "start": 89.38,
+     "end": 93.97,
+     "cue": "T042 đầu",
+     "note": "Cận Huyền học trò nhìn phố, tò mò lẫn sợ, nắm quai túi",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-517",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.59,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC09-B10",
+     "start": 93.97,
+     "end": 98.57,
+     "cue": "T042 đầu (đợt2)",
+     "note": "SC09-IN09: Withhold: cửa phòng khiêu vũ hắt sáng, Huyền chỉ là bóng ở mép tối chưa bước vào — cám dỗ kể bằng ngưỡng sáng.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-626",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.59,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC09-B11",
+     "start": 98.57,
+     "end": 103.16,
+     "cue": "T042 giữa",
+     "note": "Cận Huyền trong master, dòng hồng sau lưng",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-518",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.59,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC09-B12",
+     "start": 103.16,
+     "end": 107.75,
+     "cue": "T042 cuối",
+     "note": "Huyền trắng đi ngược dòng áo hồng, phố đèn chiều, không biển hiệu",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-519",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.59,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC10-B01",
+     "start": 107.75,
+     "end": 112.03,
+     "cue": "T043 đầu",
+     "note": "Chồng tạp chí nhàu không chữ bên cửa sổ, bóng Huyền trắng qua hậu cảnh (thời gian trôi)",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-520",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.28,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC10-B02",
+     "start": 112.03,
+     "end": 116.3,
+     "cue": "T043",
+     "note": "Cận gương: Huyền tròn 20 áo dài trắng, tóc dài, chưa son đỏ, tự hỏi mình là ai",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-521",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.28,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC10-B03",
+     "start": 116.3,
+     "end": 120.58,
+     "cue": "T043 giữa",
+     "note": "Huyền trước gương, cổng/phố mở bên phải",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-522",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.28,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC10-B04",
+     "start": 120.58,
+     "end": 124.86,
+     "cue": "T043 cuối",
+     "note": "Bóng Huyền sau mành tre, tay kéo mành, nắng cắt qua",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-523",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.28,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC10-B05",
+     "start": 124.86,
+     "end": 129.14,
+     "cue": "T043 cuối–T044 đầu",
+     "note": "Cổng sắt mở, Huyền nhỏ giữa ngưỡng nửa bóng nửa nắng",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-524",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.28,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC10-B06",
+     "start": 129.14,
+     "end": 133.41,
+     "cue": "T044",
+     "note": "Cận guốc mộc bước qua ngưỡng cổng, bóng song sắt trên gạch",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-525",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.28,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC10-B07",
+     "start": 133.41,
+     "end": 137.69,
+     "cue": "T044 giữa",
+     "note": "Chân guốc mộc qua bậc cổng trong master, phố mở",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-526",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.28,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC10-B08",
+     "start": 137.69,
+     "end": 141.97,
+     "cue": "T044 giữa (đợt2)",
+     "note": "SC10-IN08: Vật chứng đổi nghĩa: đôi guốc mộc cũ bỏ lại trong bóng ngưỡng cổng, bóng Huyền đã ở ngoài nắng — đời cũ ở lại sau lưng. [dựng: zoom-fill crop bỏ ~6% mép phải tránh nửa người thứ hai — review đợt2]",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-627",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.44,
+       0.45
+      ],
+      "zoom": 1.08,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.28,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC10-B09",
+     "start": 141.97,
+     "end": 146.24,
+     "cue": "T044",
+     "note": "Cận Huyền 20 ngẩng mặt đón nắng ngoài phố, mắt sâu, môi tự nhiên",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-527",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.28,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC10-B10",
+     "start": 146.24,
+     "end": 150.52,
+     "cue": "T044 cuối",
+     "note": "Qua vai Huyền: xa cuối phố bóng mờ Lưu áo the đen ôm sách sờn, chưa rõ mặt",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-528",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.28,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC11-B01",
+     "start": 150.52,
+     "end": 155.14,
+     "cue": "T045 đầu",
+     "note": "Quán cà phê vỉa hè, Huyền trắng ngồi thẳng, bạn hồng cười nghiêng người",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-529",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.62,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC11-B02",
+     "start": 155.14,
+     "end": 159.76,
+     "cue": "T045–T046",
+     "note": "Hai cô ở bàn tròn trong master, bạn rủ rê",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-530",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.62,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC11-B03",
+     "start": 159.76,
+     "end": 164.38,
+     "cue": "T046/T048",
+     "note": "Cận bạn gái mặt bình thường duyên, môi đỏ, cười giòn rủ đi khiêu vũ; vai Huyền mờ tiền cảnh",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-531",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.62,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC11-B04",
+     "start": 164.38,
+     "end": 169.0,
+     "cue": "T046/T048 (đợt2)",
+     "note": "SC11-IN07: Counterpoint: tách bạn cạn in vết son tiền cảnh, tách Huyền đầy nguội phía sau — một người đã sống, một người chưa dám uống.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-628",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.62,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC11-B05",
+     "start": 169.0,
+     "end": 173.62,
+     "cue": "T047/T049",
+     "note": "Cận Huyền xoay tách cà phê, ngập ngừng sợ mẹ biết",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-532",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.62,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC11-B06",
+     "start": 173.62,
+     "end": 178.24,
+     "cue": "T048–T050",
+     "note": "Cận Huyền cúi xoay tách trong master, nghe bạn nói",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-533",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.62,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC11-B07",
+     "start": 178.24,
+     "end": 182.85,
+     "cue": "T048–T050 (đợt2)",
+     "note": "SC11-IN08: Khoảng cách/quyền lực khung: qua vai bạn mờ lớn, Huyền nhỏ bị khung cửa quán đóng khung — tự do ngồi ngay trước mặt mà vẫn bị nhốt.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-629",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.62,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC11-B08",
+     "start": 182.85,
+     "end": 187.47,
+     "cue": "T051 đầu",
+     "note": "Dưới bàn: cao gót hồng gõ nhịp cạnh guốc mộc, hai thế giới",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-534",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.62,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC11-B09",
+     "start": 187.47,
+     "end": 192.09,
+     "cue": "T051 giữa",
+     "note": "Giày hồng của bạn cạnh guốc mộc Huyền trong master",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-535",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.62,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC11-B10",
+     "start": 192.09,
+     "end": 196.71,
+     "cue": "T051 cuối",
+     "note": "Tay Huyền thả lỏng quai túi trên bàn đá, tách cà phê, vệt nắng quyết định",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-536",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.62,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC11-B11",
+     "start": 196.71,
+     "end": 201.33,
+     "cue": "T052 đầu",
+     "note": "Sau lưng Huyền áo trắng bước chân trần vào tiệm may, guốc để ngoài bậc",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-537",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.62,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC11-B12",
+     "start": 201.33,
+     "end": 205.95,
+     "cue": "T052 đầu (đợt2)",
+     "note": "SC11-IN09: Transition bằng vật: tay thợ may kéo thước trên vải hồng, guốc mộc mờ ngoài cửa kính — quyết định đã thành đường cắt.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-630",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.62,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC11-B13",
+     "start": 205.95,
+     "end": 210.57,
+     "cue": "T052 cuối",
+     "note": "Huyền vào tiệm may, guốc mộc ngoài cửa trong master",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-538",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.62,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC12-B01",
+     "start": 210.57,
+     "end": 215.12,
+     "cue": "T053 đầu",
+     "note": "Rèm tiệm may khép lâu, bóng Huyền kín đáo sau rèm, cuộn lụa hồng, áo trắng gấp trên ghế",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-539",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.55,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC12-B02",
+     "start": 215.12,
+     "end": 219.67,
+     "cue": "T053 giữa",
+     "note": "Huyền áo hồng trước gương chạm cổ áo trong master",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-540",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.55,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC12-B03",
+     "start": 219.67,
+     "end": 224.22,
+     "cue": "T053 giữa (đợt2)",
+     "note": "SC12-IN07: Withhold gương: chỉ lưng, tóc uốn sóng dài và tay chạm cổ áo; mặt trong gương bị vệt nắng che một nửa — đẹp mà chưa dám nhìn thẳng mình.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-631",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.55,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC12-B04",
+     "start": 224.22,
+     "end": 228.78,
+     "cue": "T053",
+     "note": "Cận gương: mặt Huyền son đỏ, tóc uốn sóng dài qua vai, cười tự nhận ra mình đẹp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-541",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.55,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC12-B05",
+     "start": 228.78,
+     "end": 233.33,
+     "cue": "T053 (đợt2)",
+     "note": "SC12-IN08: Vật chứng đổi nghĩa: áo trắng gấp trên ghế bị bóng tà áo hồng phủ lên — con người cũ bị con người mới che bóng.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-632",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.55,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC12-B06",
+     "start": 233.33,
+     "end": 237.88,
+     "cue": "T053 cuối",
+     "note": "Thấp: cao gót + tà áo hồng bước trên gạch nắng, túi xách đung đưa",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-542",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.55,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC12-B07",
+     "start": 237.88,
+     "end": 242.43,
+     "cue": "T053 cuối",
+     "note": "Huyền hồng bước qua phố nhìn thẳng, đàn ông hậu cảnh ngoái đầu mờ",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-543",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.55,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC12-B08",
+     "start": 242.43,
+     "end": 246.98,
+     "cue": "T053 cuối (đợt2)",
+     "note": "SC12-IN09: Counterpoint bằng bóng phố: bóng tà áo hồng dài trên gạch nắng, bóng chân đàn ông dừng lại ngoái theo, không mặt người.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-633",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.55,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC12-B09",
+     "start": 246.98,
+     "end": 251.53,
+     "cue": "T054–T055 đầu",
+     "note": "Quý vest đen mũ phớt nửa người sau cột điện, cầm giấy thơ trắng không chữ, ngẩn ngơ",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-544",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.55,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC12-B10",
+     "start": 251.53,
+     "end": 256.08,
+     "cue": "T054–T055 đầu (đợt2)",
+     "note": "SC12-IN10: Reaction giấu: chỉ bàn tay Quý siết mảnh giấy thơ trắng sau cột điện, mặt ngoài khung — si tình kể bằng tay run.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-634",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.55,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC12-B11",
+     "start": 256.08,
+     "end": 260.63,
+     "cue": "T055",
+     "note": "Quý sau cột trong master",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-545",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.55,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC12-B12",
+     "start": 260.63,
+     "end": 265.19,
+     "cue": "T056 đầu",
+     "note": "Huyền bước qua phố, Quý nhỏ hậu cảnh sau cột, cửa nhà hé sáng",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-546",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.55,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC12-B13",
+     "start": 265.19,
+     "end": 269.74,
+     "cue": "T056 đầu (đợt2)",
+     "note": "SC12-IN11: Khoảng cách: cột điện tiền cảnh chiếm nửa khung, Huyền hồng nhỏ xa cuối phố, Quý vắng mặt — khoảng cách là nhân vật chính.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-635",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.55,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC12-B14",
+     "start": 269.74,
+     "end": 274.29,
+     "cue": "T056 cuối",
+     "note": "Chiều muộn sau lưng Huyền hồng tới cửa nhà sáng đèn, bóng Lưu cầm sách mờ trong cửa",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-547",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.55,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC12-B15",
+     "start": 274.29,
+     "end": 278.84,
+     "cue": "T056 cuối (đợt2)",
+     "note": "SC12-IN12: Transition màu/withhold: vệt hồng tà áo lướt qua cửa nhà tối, trong vệt đèn chỉ mờ tay lạ kẹp sách sờn — người mới chưa lộ mặt.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-636",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.55,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC13-B01",
+     "start": 278.84,
+     "end": 283.36,
+     "cue": "T057 đầu",
+     "note": "Phòng khách đồ Tây bóng, Lưu áo the đen ôm sách nhỏ ở ngưỡng cửa, Huyền hồng quay đầu",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-548",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.52,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC13-B02",
+     "start": 283.36,
+     "end": 287.89,
+     "cue": "T057 đầu (đợt2)",
+     "note": "SC13-IN07: Quyền lực không gian: đồ Tây bóng loáng tiền cảnh quá khổ, Lưu nhỏ chỉ còn phản chiếu trên mặt bàn gỗ — nghèo bị căn phòng nuốt.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-637",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.52,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC13-B03",
+     "start": 287.89,
+     "end": 292.41,
+     "cue": "T057",
+     "note": "Cận sách sờn gáy bìa trống trên tay Lưu, tay áo sờn, giày vải cũ trên sàn gỗ bóng",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-549",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.52,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC13-B04",
+     "start": 292.41,
+     "end": 296.93,
+     "cue": "T057 (đợt2)",
+     "note": "SC13-IN08: Supplement giai cấp: giày vải cũ của Lưu cạnh chân bàn gỗ bóng và chân ghế cha — chênh lệch kể ở mặt sàn.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-638",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.52,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC13-B05",
+     "start": 296.93,
+     "end": 301.46,
+     "cue": "T057 cuối–T058 đầu",
+     "note": "Huyền ngồi nhìn sang, Lưu + cha ở cửa trong master",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-550",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.52,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC13-B06",
+     "start": 301.46,
+     "end": 305.98,
+     "cue": "T058 đầu",
+     "note": "Cận cha chống gậy đánh giá lạnh, Lưu mờ ở cửa sau lưng",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-551",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.52,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC13-B07",
+     "start": 305.98,
+     "end": 310.51,
+     "cue": "T058 đầu (đợt2)",
+     "note": "SC13-IN09: Counterpoint ánh nhìn: bóng cha và đầu gậy tiền cảnh lớn, Huyền–Lưu hai phía xa không nhìn nhau — người phán xét đứng giữa hai người trẻ.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-639",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.52,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC13-B08",
+     "start": 310.51,
+     "end": 315.03,
+     "cue": "T058 cuối–T059 đầu",
+     "note": "Cận Huyền áo dài hồng bên tách trà nhìn Lưu, tò mò dịu",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-552",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.52,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC13-B09",
+     "start": 315.03,
+     "end": 319.55,
+     "cue": "T059",
+     "note": "Cận Lưu ôm sách lễ phép, cha mờ hậu cảnh trong master",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-553",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.52,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC13-B10",
+     "start": 319.55,
+     "end": 324.08,
+     "cue": "T060 đầu",
+     "note": "Bàn trà: tay Huyền rót trà, sách sờn + mảnh giấy trắng kẹp trang không chữ, tay Lưu đặt xa lịch sự",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-554",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.52,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC13-B11",
+     "start": 324.08,
+     "end": 328.6,
+     "cue": "T060 đầu (đợt2)",
+     "note": "SC13-IN10: Vật chứng đổi nghĩa: mảnh giấy trắng thò khỏi sách sờn cạnh tách trà nguội — tình cảm nảy trong vật vô tri.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-640",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.52,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC13-B12",
+     "start": 328.6,
+     "end": 333.12,
+     "cue": "T060 đầu (đợt2)",
+     "note": "SC13-IN11: Reaction giấu: tay Huyền rót trà khựng giữa chừng, mặt ngoài khung trên, tay Lưu đặt xa lịch sự — rung động ở cổ tay.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-641",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.52,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC13-B13",
+     "start": 333.12,
+     "end": 337.65,
+     "cue": "T060 giữa",
+     "note": "Hai người hai đầu bàn trà bên cửa sổ trong master",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-555",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.52,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC13-B14",
+     "start": 337.65,
+     "end": 342.17,
+     "cue": "T060 giữa (đợt2)",
+     "note": "SC13-IN12: Thời gian trôi không người: chiếc ghế quen bên cửa sổ, vệt nắng đã dịch, sách để lại, trà cạn — mùa hè kể bằng nắng.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-642",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.52,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC13-B15",
+     "start": 342.17,
+     "end": 346.7,
+     "cue": "T060 cuối–T061",
+     "note": "Ghế quen bên cửa sổ nắng hè, sách sờn trên ghế, trà nguội, Huyền mờ hậu cảnh chờ tiếng guốc",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-556",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.52,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC13-B16",
+     "start": 346.7,
+     "end": 351.22,
+     "cue": "T060 cuối–T061 (đợt2)",
+     "note": "SC13-IN13: Withhold: sân trống nắng hè, bóng cổng đổ dài, Huyền mờ sau chớp cửa chờ tiếng guốc không tới trong khung.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-643",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.52,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC14-B01",
+     "start": 351.22,
+     "end": 355.83,
+     "cue": "T062 đầu",
+     "note": "Bàn sách đèn dầu, Huyền bà ba hồng + Lưu áo the đen hai phía đèn, hai bóng trên vách gần hơn hai người",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-557",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.61,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC14-B02",
+     "start": 355.83,
+     "end": 360.43,
+     "cue": "T062–T063 đầu",
+     "note": "Hai người hai phía đèn, bóng vách trong master",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-558",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.61,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC14-B03",
+     "start": 360.43,
+     "end": 365.04,
+     "cue": "T063",
+     "note": "Hai tay hai phía sách mở, chưa chạm, ngọn đèn giữa khoảng cách nhỏ",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-559",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.61,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC14-B04",
+     "start": 365.04,
+     "end": 369.64,
+     "cue": "T064",
+     "note": "Cận Huyền bà ba hồng hỏi trốn cùng, mắt khô quyết, đèn một phía mặt",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-560",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.61,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC14-B05",
+     "start": 369.64,
+     "end": 374.25,
+     "cue": "T065",
+     "note": "Cận Lưu tay đặt bàn trong master, nói chuyện nghèo/ô tô",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-561",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.61,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC14-B06",
+     "start": 374.25,
+     "end": 378.86,
+     "cue": "T065 (đợt2)",
+     "note": "SC14-IN07: Counterpoint khoảng cách: sách khép làm biên giới giữa hai tách trà; bóng hai bàn tay trên vách gần nhau, tay thật vẫn xa.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-644",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.61,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC14-B07",
+     "start": 378.86,
+     "end": 383.46,
+     "cue": "T066",
+     "note": "Chỉ hai bóng nghiêng gần trên vách + đèn mờ tiền cảnh, không thân thể",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-562",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.61,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC14-B08",
+     "start": 383.46,
+     "end": 388.07,
+     "cue": "T067",
+     "note": "Cận Lưu nghe/nói thẳng, mắt không né, vai hồng Huyền mờ tiền cảnh",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-563",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.61,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC14-B09",
+     "start": 388.07,
+     "end": 392.67,
+     "cue": "T067 cuối",
+     "note": "Cận Huyền nghe trong master (**áo đỏ** — lệch màu so inset bà ba hồng, xem minor)",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-564",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.61,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC14-B10",
+     "start": 392.67,
+     "end": 397.28,
+     "cue": "T068",
+     "note": "Cận Huyền cười rất nhẹ tin lời hứa, Lưu mờ sau cúi đầu cười ngại, sách khép giữa bàn",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-565",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.61,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC15-B01",
+     "start": 397.28,
+     "end": 402.31,
+     "cue": "T069 đầu",
+     "note": "Mưa mái ngói/hiên, đèn dầu sau chớp cửa, sân ướt — không người",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-566",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.03,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC15-B02",
+     "start": 402.31,
+     "end": 407.34,
+     "cue": "T069 đầu (đợt2)",
+     "note": "SC15-IN08: Nén thời gian: giọt mưa từ hiên rơi cắt vệt đèn dầu phản chiếu sân ướt, không người — đêm dài kể bằng giọt nước.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-645",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.03,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC15-B03",
+     "start": 407.34,
+     "end": 412.38,
+     "cue": "T069 cuối–T070 đầu",
+     "note": "Hành lang trống, trà nguội, Huyền xa cửa tay chạm khung",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-567",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.03,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC15-B04",
+     "start": 412.38,
+     "end": 417.41,
+     "cue": "T069 cuối–T070 đầu (đợt2)",
+     "note": "SC15-IN09: Khoảng cách: hành lang dài, cửa phòng sách nhỏ sáng ở cuối, bóng Huyền trên vách dài hơn người — lễ giáo là chiều dài hành lang.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-646",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.03,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC15-B05",
+     "start": 417.41,
+     "end": 422.44,
+     "cue": "T070",
+     "note": "Huyền áo cánh nhỏ một mình ngoài cửa phòng sách, vệt sáng dưới cửa",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-568",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.03,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC15-B06",
+     "start": 422.44,
+     "end": 427.47,
+     "cue": "T070",
+     "note": "Cận tay áo cánh chạm khung cửa rồi ngập ngừng",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-569",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.03,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC15-B07",
+     "start": 427.47,
+     "end": 432.51,
+     "cue": "T070 (đợt2)",
+     "note": "SC15-IN10: Withhold/reaction giấu: cận then cửa và khe sáng, ngón tay Huyền rút khỏi khung để lại vệt ẩm trên gỗ — do dự ở đầu ngón tay.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-647",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.03,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC15-B08",
+     "start": 432.51,
+     "end": 437.54,
+     "cue": "T070 (đợt2)",
+     "note": "SC15-IN11: Withhold phía Lưu: trang sách dừng lật giữa chừng, bóng bàn tay bất động trên trang, không thấy mặt — người trong phòng cũng không ngủ.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-648",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.03,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC15-B09",
+     "start": 437.54,
+     "end": 442.57,
+     "cue": "T070",
+     "note": "Lưu mở cửa ôm sách, Huyền cách một bước, ngưỡng sáng ở giữa, không chạm",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-570",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.03,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC15-B10",
+     "start": 442.57,
+     "end": 447.6,
+     "cue": "T070 (đợt2)",
+     "note": "SC15-IN12: Ngưỡng cửa từ thấp: guốc Huyền và giày vải Lưu hai phía vệt sáng dưới cửa, không thân thể — một bước chân là cả ranh giới.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-649",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.03,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC15-B11",
+     "start": 447.6,
+     "end": 452.64,
+     "cue": "T070",
+     "note": "Cận hai bàn tay: tay Lưu khẽ gần cổ tay Huyền, cô không rụt",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-571",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.03,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC15-B12",
+     "start": 452.64,
+     "end": 457.67,
+     "cue": "T070 (đợt2)",
+     "note": "SC15-IN13: Gương nước: chậu nước mưa hiên nhà phản chiếu đèn run và hai bóng mờ không rõ nét — cảm xúc chỉ còn là phản chiếu.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-650",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.03,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC15-B13",
+     "start": 457.67,
+     "end": 462.7,
+     "cue": "T070",
+     "note": "Chỉ bóng hai người trên vách, gần mà chưa nhập — ám chỉ thuần",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-572",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.03,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC15-B14",
+     "start": 462.7,
+     "end": 467.73,
+     "cue": "T070 (đợt2)",
+     "note": "SC15-IN14: Vật chứng thời gian: bấc đèn dầu cháy thấp nghiêng theo gió cửa khép, mép hai bóng trên vách vừa chạm nhau — ám chỉ thuần.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-651",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.03,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC15-B15",
+     "start": 467.73,
+     "end": 472.77,
+     "cue": "T070",
+     "note": "Vệt sáng dưới cửa khép + bóng nhập một trên vách",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-573",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.03,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC15-B16",
+     "start": 472.77,
+     "end": 477.8,
+     "cue": "T070 (đợt2)",
+     "note": "SC15-IN15: Sau đêm mưa, không người: áo dài vắt trên ghế còn thấm lạnh cạnh vở trắng, giọt mưa cuối ngoài hiên — chuyện đã xảy ra kể bằng vật còn lại.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-652",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.03,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC15-B17",
+     "start": 477.8,
+     "end": 482.83,
+     "cue": "T070 cuối",
+     "note": "Vở mở trang trắng tinh, bút đặt xuống không viết, đèn thấp, mưa ngoài chớp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-574",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.03,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC16-B01",
+     "start": 482.83,
+     "end": 487.54,
+     "cue": "T071–T072",
+     "note": "Nắng sớm qua khe chớp lên bàn, sách sờn nằm nghiêng, không người",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-575",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.71,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC16-B02",
+     "start": 487.54,
+     "end": 492.25,
+     "cue": "T071",
+     "note": "Huyền bên vở mở hai trang trắng, bút đặt ngang",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-576",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.71,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC16-B03",
+     "start": 492.25,
+     "end": 496.96,
+     "cue": "T071 (đợt2)",
+     "note": "SC16-IN06: Withhold cực cận: nửa trang vở trắng chiếm khung, bóng cây bút đổ lên giấy mà không chạm — im lặng là nội dung.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-653",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.71,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC16-B04",
+     "start": 496.96,
+     "end": 501.67,
+     "cue": "T071 cuối",
+     "note": "Cận tay áo cánh khép vở trắng",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-577",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.71,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC16-B05",
+     "start": 501.67,
+     "end": 506.38,
+     "cue": "T072",
+     "note": "Huyền áo cánh soi gương nhỏ, tóc xõa hơi rối, mặt điềm tĩnh giữ phẩm giá",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-578",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.71,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC16-B06",
+     "start": 506.38,
+     "end": 511.1,
+     "cue": "T072 (đợt2)",
+     "note": "SC16-IN07: Gương chia đôi: chỉ nửa mặt Huyền tóc rối trong gương mờ hơi, nửa khung kia là phố nắng sau mưa — người cũ/người mới cùng một khung.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-654",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.71,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC16-B07",
+     "start": 511.1,
+     "end": 515.81,
+     "cue": "T072",
+     "note": "Huyền ngẩng nhìn nắng ngoài cửa sổ",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-579",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.71,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC16-B08",
+     "start": 515.81,
+     "end": 520.52,
+     "cue": "T072 cuối",
+     "note": "Huyền áo cánh profile bên cửa sổ, phố sau mưa, quyết tâm lặng",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-580",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.71,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC16-B09",
+     "start": 520.52,
+     "end": 525.23,
+     "cue": "T073 đầu",
+     "note": "Cận Huyền quay sang ngoài khung, ánh mắt quyết định",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-581",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.71,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC16-B10",
+     "start": 525.23,
+     "end": 529.94,
+     "cue": "T073 đầu (đợt2)",
+     "note": "SC16-IN08: Transition vật: sách sờn nằm nghiêng bóng dài trên bàn, chân Huyền bước qua vệt nắng ngưỡng cửa, Lưu vắng mặt — bước tiếp kể bằng bước chân.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-655",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.71,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC16-B11",
+     "start": 529.94,
+     "end": 534.65,
+     "cue": "T073",
+     "note": "Huyền nói với Lưu đứng xa ôm sách, nắng ở giữa, không chạm",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-582",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.71,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC17-B01",
+     "start": 534.65,
+     "end": 539.09,
+     "cue": "T074",
+     "note": "Cận phong thư trắng kẹp giữa trang sách, ngón tay đẩy sâu vào",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-583",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.44,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC17-B02",
+     "start": 539.09,
+     "end": 543.53,
+     "cue": "T074",
+     "note": "Huyền bên bàn học, sách mở một trang, tay giữ mép trang",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-584",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.44,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC17-B03",
+     "start": 543.53,
+     "end": 547.97,
+     "cue": "T074",
+     "note": "Huyền–Lưu hai đầu hành lang dài chỉ dám nhìn, khoảng trống ở giữa",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-585",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.44,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC17-B04",
+     "start": 547.97,
+     "end": 552.41,
+     "cue": "T074 (đợt2)",
+     "note": "SC17-IN06: Quyền lực bóng: bóng mẹ dài phủ kín cửa phòng Huyền, trong khe cửa chỉ thấy tay Huyền giữ chặt cuốn sách — giám sát kể bằng bóng.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-656",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.44,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC17-B05",
+     "start": 552.41,
+     "end": 556.86,
+     "cue": "T074 cuối",
+     "note": "Cận guốc + gấu áo đen của mẹ dừng ngoài cửa, vệt sáng dưới cửa",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-586",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.44,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC17-B06",
+     "start": 556.86,
+     "end": 561.3,
+     "cue": "T074–T075",
+     "note": "Huyền áo cánh giả vờ đọc, mặt ửng, tay nắm sách quá chặt",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-587",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.44,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC17-B07",
+     "start": 561.3,
+     "end": 565.74,
+     "cue": "T075",
+     "note": "Mẹ áo đen đứng ở cửa không bước vào",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-588",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.44,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC17-B08",
+     "start": 565.74,
+     "end": 570.18,
+     "cue": "T075 (đợt2)",
+     "note": "SC17-IN07: Vật chứng nguy hiểm: phong thư kẹp giữa trang sách bị bóng guốc mẹ che tối, ngón tay Huyền rút vội khỏi mép trang.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-657",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.44,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC17-B09",
+     "start": 570.18,
+     "end": 574.62,
+     "cue": "T076",
+     "note": "Cận tay Huyền che phong thư trên trang sách",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-589",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.44,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC17-B10",
+     "start": 574.62,
+     "end": 579.06,
+     "cue": "T076 cuối",
+     "note": "Mẹ đi rồi: Huyền tựa cửa ôm sách, nhắm mắt thở ra",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-590",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.44,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC18-B01",
+     "start": 579.06,
+     "end": 583.77,
+     "cue": "T077",
+     "note": "Cận tay đếm tiền ít ỏi trên khăn ren (tiền mờ, không số đọc được)",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-591",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.71,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC18-B02",
+     "start": 583.77,
+     "end": 588.48,
+     "cue": "T077",
+     "note": "Vòng bạc cũ trên khăn ren cạnh mấy đồng xu",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-592",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.71,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC18-B03",
+     "start": 588.48,
+     "end": 593.19,
+     "cue": "T077 (đợt2)",
+     "note": "SC18-IN07: Vật chứng mất mát: khăn tay mở, vệt sáng tròn nơi vòng bạc từng nằm, mấy đồng tiền ít ỏi bên cạnh — tự do mua bằng thứ đã bán.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-658",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.71,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC18-B04",
+     "start": 593.19,
+     "end": 597.9,
+     "cue": "T077–T078",
+     "note": "Huyền mở khăn tiền, tay run mắt sáng",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-593",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.71,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC18-B05",
+     "start": 597.9,
+     "end": 602.61,
+     "cue": "T078",
+     "note": "Phố chiều: Huyền áo dài hồng cầm gói khăn nói kế hoạch, Lưu áo dài the đen + gile ôm sách nghe",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-594",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.71,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC18-B06",
+     "start": 602.61,
+     "end": 607.33,
+     "cue": "T079–T080",
+     "note": "Lưu nhìn gói khăn tiền, cười khô nửa tin nửa lo, Huyền profile tiền cảnh",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-595",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.71,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC18-B07",
+     "start": 607.33,
+     "end": 612.04,
+     "cue": "T079–T081",
+     "note": "Hai mặt gần nhau cười ngắn",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-596",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.71,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC18-B08",
+     "start": 612.04,
+     "end": 616.75,
+     "cue": "T081–T082",
+     "note": "Ga tàu bình minh trong tưởng tượng, hai người nhỏ nhìn tàu xa, không biển chữ",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-597",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.71,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC18-B09",
+     "start": 616.75,
+     "end": 621.46,
+     "cue": "T081–T082 (đợt2)",
+     "note": "SC18-IN08: Hy vọng ngoài khung: bóng bánh sắt/ray tàu mờ lướt qua cửa sổ, tiền cảnh gói khăn và hai tách trà nguội — tương lai chỉ là bóng đi qua.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-659",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.71,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC18-B10",
+     "start": 621.46,
+     "end": 626.17,
+     "cue": "T082",
+     "note": "Giấy trắng + tiền trên bàn, mép khung tối",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-598",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.71,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC18-B11",
+     "start": 626.17,
+     "end": 630.88,
+     "cue": "T082 cuối",
+     "note": "Hai vé tàu trắng trơn + gói khăn, bóng cửa khép bò qua — thứ Năm sắp tới",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-599",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 4.71,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC19-B01",
+     "start": 630.88,
+     "end": 636.12,
+     "cue": "T083",
+     "note": "Cận đũa Huyền áo cánh khựng trên bát cơm, tay cha đặt chén trà xuống",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-600",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.24,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC19-B02",
+     "start": 636.12,
+     "end": 641.36,
+     "cue": "T083 (đợt2)",
+     "note": "SC19-IN06: Mở cao trào bằng vật: chén trà cha đặt xuống tạo vòng sóng, đũa Huyền bất động ở mép khung — phán quyết bắt đầu từ mặt bàn.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-660",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.24,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC19-B03",
+     "start": 641.36,
+     "end": 646.6,
+     "cue": "T083",
+     "note": "Cả nhà quanh bàn cơm, cha đầu bàn, mẹ cúi, bà hai quạt",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-601",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.24,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC19-B04",
+     "start": 646.6,
+     "end": 651.83,
+     "cue": "T083 (đợt2)",
+     "note": "SC19-IN07: Counterpoint vắng mặt: chiếc ghế trống cạnh Huyền bị bóng cha đầu bàn phủ lên — người cô thương không có chỗ trong căn phòng này.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-661",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.24,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC19-B05",
+     "start": 651.83,
+     "end": 657.07,
+     "cue": "T084",
+     "note": "Cha tuyên bố, Huyền **áo cánh** mép bàn chết lặng, mẹ cúi, bà hai áo kem hoa cầm quạt",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-602",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.24,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC19-B06",
+     "start": 657.07,
+     "end": 662.31,
+     "cue": "T085",
+     "note": "Vật chứng Kim không người: chìa khóa, đồng hồ vàng mặt trơn, ly rượu trên bàn phụ",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-603",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.24,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC19-B07",
+     "start": 662.31,
+     "end": 667.55,
+     "cue": "T085 (đợt2)",
+     "note": "SC19-IN08: Vật chứng Kim méo mó: đồng hồ vàng/chìa khóa phản chiếu mặt Huyền biến dạng trong kính tủ — giàu sang nhìn cô như món đồ.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-662",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.24,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC19-B08",
+     "start": 667.55,
+     "end": 672.79,
+     "cue": "T086, T088",
+     "note": "Cận Huyền cầm đũa khựng nghe",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-604",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.24,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC19-B09",
+     "start": 672.79,
+     "end": 678.03,
+     "cue": "T086, T088 (đợt2)",
+     "note": "SC19-IN09: Quyền lực khung: lưng cha tiền cảnh lớn đầu bàn, Huyền nhỏ cuối bàn bị khung cửa đóng khung — đối đáp không cân sức.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-663",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.24,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC19-B10",
+     "start": 678.03,
+     "end": 683.26,
+     "cue": "T087, T089",
+     "note": "Qua vai Huyền: cha đối đáp không nhìn con, mẹ cúi cạnh",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-605",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.24,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC19-B11",
+     "start": 683.26,
+     "end": 688.5,
+     "cue": "T088–T090 đầu",
+     "note": "Huyền áo cánh đứng đối đáp tay nắm gấu áo, cha–mẹ ngồi sau",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-606",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.24,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC19-B12",
+     "start": 688.5,
+     "end": 693.74,
+     "cue": "T090",
+     "note": "Cận Huyền hỏi ngược nhìn mẹ, mẹ quay lưng tiền cảnh",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-607",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.24,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC19-B13",
+     "start": 693.74,
+     "end": 698.98,
+     "cue": "T090 (đợt2)",
+     "note": "SC19-IN10: Reaction giấu của mẹ: dưới gầm bàn tay mẹ siết góc khăn, mặt ngoài khung, quạt bà hai mờ phía trên — câu trả lời nằm dưới bàn.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-664",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.24,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC19-B14",
+     "start": 698.98,
+     "end": 704.22,
+     "cue": "T090 (đợt2)",
+     "note": "SC19-IN11: Supplement: quạt bà hai dừng giữa chừng, bóng nan quạt cắt ngang mặt Huyền xa — cả nhà nín thở trong một cái quạt.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-665",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.24,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC19-B15",
+     "start": 704.22,
+     "end": 709.46,
+     "cue": "T091",
+     "note": "Cận tay mẹ gấp đi gấp lại góc khăn, mặt ngoài khung",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-608",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.24,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC19-B16",
+     "start": 709.46,
+     "end": 714.69,
+     "cue": "T092",
+     "note": "Huyền chết lặng cầm giấy hẹn, cha đập bàn hậu cảnh",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-609",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.24,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC19-B17",
+     "start": 714.69,
+     "end": 719.93,
+     "cue": "T092 (đợt2)",
+     "note": "SC19-IN12: Vật chứng phán quyết: giấy hẹn trắng trên bàn, tay Huyền không chạm tới, bóng bàn tay cha đổ lên giấy — tương lai bị đóng dấu bằng bóng.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-666",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.24,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC19-B18",
+     "start": 719.93,
+     "end": 725.17,
+     "cue": "T092 cuối",
+     "note": "Đêm: bóng người gõ cửa phòng trọ Lưu, Lưu quay lưng xa trong vệt đèn — tin đã lan tới",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-610",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.24,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC19-B19",
+     "start": 725.17,
+     "end": 730.41,
+     "cue": "T092 cuối (đợt2)",
+     "note": "SC19-IN13: Transition đêm/withhold: cửa phòng trọ Lưu xa cuối hẻm, vệt đèn tắt dần, bóng người báo tin rời khỏi khung — tin dữ đi trước hình.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-667",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 5.24,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC20-B01",
+     "start": 730.41,
+     "end": 740.69,
+     "cue": "T093",
+     "note": "Phòng trọ trống: ghế đẩy ra, bàn đèn sắp cạn, áo đen treo tường bất động",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-611",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 10.28,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC20-B02",
+     "start": 740.69,
+     "end": 750.97,
+     "cue": "T093 (đợt2)",
+     "note": "SC20-IN04: Lặng/vắng mặt: ghế trống đẩy lệch cạnh bàn, sách mở, áo đen treo bóng dài trên vách — người vừa rời khung vĩnh viễn.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-668",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 10.28,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC20-B03",
+     "start": 750.97,
+     "end": 761.25,
+     "cue": "T093–T094",
+     "note": "Bàn đèn, giấy, sách trong phòng không người",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-612",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 10.28,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC20-B04",
+     "start": 761.25,
+     "end": 771.54,
+     "cue": "T094",
+     "note": "Sách sờn mở trang cũ + tờ giấy úp mặt xuống, đèn cháy thấp",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-613",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 10.28,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC20-B05",
+     "start": 771.54,
+     "end": 781.82,
+     "cue": "T094 (đợt2)",
+     "note": "SC20-IN05: Vật chứng đến muộn: thư chưa bóc tiền cảnh nét, cửa khép hậu cảnh vệt sáng mỏng đang tắt — chậm một đêm kể bằng độ nét.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-669",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 10.28,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC20-B06",
+     "start": 781.82,
+     "end": 792.1,
+     "cue": "T095",
+     "note": "Thư chưa bóc trên bàn tối, đèn tắt dần",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-614",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 10.28,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC20-B07",
+     "start": 792.1,
+     "end": 802.38,
+     "cue": "T095 (đợt2)",
+     "note": "SC20-IN06: Sáng hôm sau không lãng mạn hóa: đèn dầu cạn còn khói mảnh, chén trà nguội, phòng trống nắng xám — hậu quả trơ trụi.",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-670",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 10.28,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC20-B08",
+     "start": 802.38,
+     "end": 812.66,
+     "cue": "T095–T096",
+     "note": "Sáng hôm sau: cửa phòng trọ khép, không còn vệt sáng, thư trắng chưa bóc tiền cảnh",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-615",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 10.28,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC21-B01",
+     "start": 812.66,
+     "end": 823.22,
+     "cue": "T097",
+     "note": "Vải gấm đỏ rượu + kéo chiếm tiền cảnh, Huyền nhỏ quay lưng bên cửa sổ ôm sách",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-616",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 10.56,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC21-B02",
+     "start": 823.22,
+     "end": 833.77,
+     "cue": "T097",
+     "note": "Cận tay áo cánh ôm chặt cuốn sách của Lưu cạnh hoa cưới, không mặt",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-617",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 10.56,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC21-B03",
+     "start": 833.77,
+     "end": 844.33,
+     "cue": "T097–T098",
+     "note": "Cận tay thợ may cắt vải gấm đỏ rượu đều đều, thước không số",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-618",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 10.56,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC21-B04",
+     "start": 844.33,
+     "end": 854.89,
+     "cue": "T098",
+     "note": "Tay mẹ bên cửa, họ hàng mờ ngoài sáng — sợ người ta nhìn",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-619",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 10.56,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC21-B05",
+     "start": 854.89,
+     "end": 865.44,
+     "cue": "T099",
+     "note": "Huyền giơ vải cho thợ, mặt profile xa nhỏ",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-620",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 10.56,
+        "scale": 1.08
+       }
+      ]
+     }
+    },
+    {
+     "id": "SC21-B06",
+     "start": 865.44,
+     "end": 876.0,
+     "cue": "T099–T100",
+     "note": "Sau lưng Huyền áo cánh giơ tay cho thợ đo, mẹ mờ ở cửa nhìn ra — búp bê biết nghe lời",
+     "source": "backdrop",
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-621",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "placement": "panel",
+      "border_width_ratio": 0.0,
+      "border_colour": [
+       0,
+       0,
+       0
+      ],
+      "focal": [
+       0.5,
+       0.45
+      ],
+      "zoom": 1.0,
+      "enter_seconds": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "scale": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 10.56,
+        "scale": 1.08
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
