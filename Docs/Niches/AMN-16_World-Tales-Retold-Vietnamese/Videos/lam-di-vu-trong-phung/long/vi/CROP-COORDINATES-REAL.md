@@ -1,9 +1,10 @@
 # CROP-COORDINATES-REAL — Làm Đĩ AMN-16 (đo thật trên ảnh)
 
-- Đo ngày 2026-12-23 trên **69 trang** (PG01–PG64 gồm A/B), ảnh nguồn 2048×1152. **Panel thật: 216** so với **187** panel dự kiến trong `06_COMIC_PAGE_DIRECTION.md` (chênh **+29**; sau khi đo lại 9 trang gen lại PG04-full6, PG07-full2, PG11-full9, PG12-full4, PG14-full8, PG15-full3, PG16-full8, PG17-full6, PG22-full4 ngày 2026-12-23).
+- Đo ngày 2026-12-23 trên **69 trang** (PG01–PG64 gồm A/B), ảnh nguồn 2048×1152. **Panel thật: 217** so với **187** panel dự kiến trong `06_COMIC_PAGE_DIRECTION.md` (chênh **+30**; sau khi đo lại 9 trang gen lại PG04-full6, PG07-full2, PG11-full9, PG12-full4, PG14-full8, PG15-full3, PG16-full8, PG17-full6, PG22-full4 ngày 2026-12-23).
 - Nguồn trang: 18 bản mới `-full*` theo danh sách được giao (PG01-full2, PG04-full6, PG05-full5, PG06-full2, PG07-full2, PG11-full9, PG12-full4, PG14-full8, PG15-full3, PG16-full8, PG17-full6, PG19A-full3, PG19B-full3, PG20-full1, PG22-full4, PG44A-full5, PG53-full1, PG59-full2); 51 trang còn lại dùng canonical `images/PGxx.webp`.
 - Tọa độ `[x_min, y_min, x_max, y_max]` theo **% kích thước trang**, thứ tự đọc G1, G2, … (trái→phải, trên→dưới; panel cao/inset xếp theo góc trên-trái). Crop trừ gutter/lề kem; trang 1 panel ghi `[0, 0, 100, 100]`. Không dùng template provisional (kể cả y=85%).
 - Phương pháp: (1) mask gutter kem ấm (mẫu ~RGB 245,225,180) + tách đệ quy theo dải kem spanning toàn vùng, trim lề kem; (2) trang gutter tối/mảnh không kem: đo seam bằng gradient discontinuity dọc toàn span trong vùng layout quan sát được; (3) kiểm mắt contact sheet overlay cả 69 trang, sửa tay các trang inset/breakout (PG29, PG31A, PG32A).
+- **Promote regen A/B/C 2026-12-23:** đo lại 26 master thay canonical (A: PG08, PG10, PG16, PG17, PG18, PG21, PG23, PG24, PG25, PG30, PG31A, PG31B, PG32A, PG32B, PG33, PG40, PG42, PG43A, PG52; C: PG26, PG27, PG28, PG29, PG35, PG36, PG38) bằng seam gradient theo span panel + band gutter kem thật, kiểm mắt overlay contact sheet 26/26; 98 panel trên 26 trang, PG40 tăng 5→6 panel nên tổng 216→217. PG45/PG51 bị tool chặn gen, giữ canonical cũ và tọa độ cũ. Seam tối/mảnh (PG26, PG27 cột trái, PG33 cột dưới-phải, PG35, PG38 lệch hàng, PG40, PG43A) độ tin cậy trung bình, sai số mép ước ±~0.3–0.5%; còn lại cao ±~0.15%. PG25 panel trên-phải là khách già có ria, không phải Kim — không crop lẻ gán vai Kim (theo REVIEW-REGEN-A).
 - Overlay mẫu kiểm chứng: `crop-overlays/` (9 trang gen lại đo lại ghi đè/tạo mới overlay PG04, PG07, PG11, PG12, PG14, PG15, PG16, PG17, PG22; các take -full còn lại: PG01-full2, PG05-full5, PG06-full2, PG19A-full3, PG19B-full3, PG44A-full5, PG59-full2; cộng PG03, PG23, PG29, PG31A, PG32A, PG47 từ đợt trước).
 
 ## Bảng tọa độ
@@ -17,45 +18,45 @@
 | PG05 | `images/PG05-full5.webp` | M3 (3) | 3 | số/topology khớp; G2 cảm xúc không lớn nhất (rộng ~31% so G1/G3 ~34%) | cao | G1 [0.00, 0.00, 34.23, 100.00]; G2 [34.38, 0.00, 65.62, 100.00]; G3 [65.72, 0.00, 100.00, 100.00] |
 | PG06 | `images/PG06-full2.webp` | L2 (2) | 2 | — | cao | G1 [0.00, 0.00, 58.25, 100.00]; G2 [59.23, 0.00, 100.00, 100.00] |
 | PG07 | `images/PG07-full2.webp` | L2 (2) | 2 | — | cao | G1 [0.00, 0.00, 66.55, 100.00]; G2 [67.38, 0.00, 100.00, 100.00] |
-| PG08 | `images/PG08.webp` | T4 (4) | 4 | số bằng, topology lệch: T4 → trái cao + 3 phải | cao | G1 [0.98, 1.91, 64.99, 98.09]; G2 [66.06, 2.00, 98.93, 33.25]; G3 [66.06, 34.98, 98.93, 65.54]; G4 [66.02, 67.36, 98.93, 98.18] |
+| PG08 | `images/PG08.webp` | T4 (4) | 4 | số bằng, topology lệch: T4 → trái cao + 3 phải | cao | G1 [0.00, 0.00, 65.62, 100.00]; G2 [65.92, 0.00, 100.00, 34.31]; G3 [65.92, 34.61, 100.00, 67.56]; G4 [65.92, 67.86, 100.00, 100.00] |
 | PG09 | `images/PG09.webp` | L3 (3) | 3 | — | cao | G1 [0.00, 0.00, 50.05, 100.00]; G2 [50.78, 0.00, 100.00, 50.43]; G3 [50.83, 51.74, 100.00, 100.00] |
-| PG10 | `images/PG10.webp` | L2 (2) | 2 | — | cao | G1 [0.54, 1.65, 60.50, 91.23]; G2 [61.28, 1.65, 99.56, 91.23] |
+| PG10 | `images/PG10.webp` | L2 (2) | 2 | — | cao | G1 [0.00, 0.00, 61.52, 100.00]; G2 [61.82, 0.00, 100.00, 100.00] |
 | PG11 | `images/PG11-full9.webp` | T4 (4) | 4 | số bằng, topology lệch: T4 dự kiến (trên rộng + 3 dưới) → trên-trái + 2 dưới-trái/giữa + phải cao; G xếp theo thứ tự đọc/reveal | cao | G1 [0.00, 0.00, 70.65, 50.35]; G2 [0.00, 51.65, 29.39, 100.00]; G3 [30.22, 51.65, 70.65, 100.00]; G4 [71.48, 0.00, 100.00, 100.00] |
 | PG12 | `images/PG12-full4.webp` | L3 (3) | 3 | — | trung bình | G1 [0.00, 0.00, 49.80, 100.00]; G2 [50.05, 0.00, 100.00, 49.65]; G3 [50.05, 49.83, 100.00, 100.00] |
 | PG13 | `images/PG13-full1.webp` | L3 (3) | 3 | — (gen lại theo anchor Lưu owner 2026-12-23) | cao | G1 [0.00, 0.00, 52.70, 100.00]; G2 [52.85, 0.00, 100.00, 50.10]; G3 [52.85, 50.30, 100.00, 100.00] |
 | PG14 | `images/PG14-full9.webp` | L3 (3) | 3 | — (gen lại theo anchor Lưu owner) | cao | G1 [0.00, 0.00, 54.30, 100.00]; G2 [54.45, 0.00, 100.00, 50.20]; G3 [54.45, 50.40, 100.00, 100.00] |
 | PG15 | `images/PG15-full3.webp` | L2 (2) | 2 | — | cao | G1 [0.00, 0.00, 60.35, 100.00]; G2 [60.50, 0.00, 100.00, 100.00] |
-| PG16 | `images/PG16-full8.webp` | L3 (3) | 3 | — (take trước PG16-full7 chỉ 2 panel; full8 khớp L3) | cao | G1 [0.00, 0.00, 60.50, 100.00]; G2 [60.64, 0.00, 100.00, 49.91]; G3 [60.64, 50.09, 100.00, 100.00] |
-| PG17 | `images/PG17-full6.webp` | L3 (3) | 3 | — | trung bình | G1 [0.00, 0.00, 49.95, 100.00]; G2 [50.10, 0.00, 100.00, 51.04]; G3 [50.10, 51.30, 100.00, 100.00] |
-| PG18 | `images/PG18-full2.webp` | L3 (3) | 3 | — (gen lại theo anchor Lưu owner) | cao | G1 [0.00, 0.00, 50.00, 100.00]; G2 [50.15, 0.00, 100.00, 51.40]; G3 [50.15, 51.60, 100.00, 100.00] |
+| PG16 | `images/PG16.webp` | L3 (3) | 3 | — (regen A promote 2026-12-23) | cao | G1 [0.00, 0.00, 60.40, 100.00]; G2 [60.70, 0.00, 100.00, 49.85]; G3 [60.70, 50.15, 100.00, 100.00] |
+| PG17 | `images/PG17.webp` | L3 (3) | 3 | — (regen A promote 2026-12-23) | cao | G1 [0.00, 0.00, 49.85, 100.00]; G2 [50.15, 0.00, 100.00, 51.07]; G3 [50.15, 51.37, 100.00, 100.00] |
+| PG18 | `images/PG18.webp` | L3 (3) | 3 | — (regen A promote 2026-12-23) | cao | G1 [0.00, 0.00, 49.85, 100.00]; G2 [50.15, 0.00, 100.00, 51.33]; G3 [50.15, 51.63, 100.00, 100.00] |
 | PG19A | `images/PG19A-full3.webp` | T3 (3) | 3 | số/topology khớp; nội dung lệch job: không panel vật chứng Kim (xem Remap) | cao | G1 [0.00, 0.00, 100.00, 51.30]; G2 [0.00, 51.65, 49.85, 100.00]; G3 [50.05, 51.65, 100.00, 100.00] |
 | PG19B | `images/PG19B-full3.webp` | L3 (3) | 3 | — | cao | G1 [0.00, 0.00, 51.51, 100.00]; G2 [51.81, 0.00, 100.00, 49.48]; G3 [51.81, 49.91, 100.00, 100.00] |
 | PG20 | `images/PG20-full1.webp` | L2 (2) | 2 | — | cao | G1 [0.00, 0.00, 62.21, 100.00]; G2 [62.35, 0.00, 100.00, 100.00] |
-| PG21 | `images/PG21.webp` | L3 (3) | 3 | — | cao | G1 [0.00, 0.00, 49.76, 100.00]; G2 [50.20, 0.00, 100.00, 49.65]; G3 [50.20, 50.35, 100.00, 100.00] |
+| PG21 | `images/PG21.webp` | L3 (3) | 3 | — | cao | G1 [0.00, 0.00, 49.71, 100.00]; G2 [50.24, 0.00, 100.00, 49.57]; G3 [50.24, 50.43, 100.00, 100.00] |
 | PG22 | `images/PG22-full4.webp` | L2 (2) | 2 | — | cao | G1 [0.00, 0.00, 65.09, 100.00]; G2 [65.28, 0.00, 100.00, 100.00] |
-| PG23 | `images/PG23.webp` | T3 (3) | 3 | — | trung bình | G1 [0.00, 0.00, 100.00, 44.53]; G2 [0.00, 47.48, 49.27, 95.92]; G3 [50.93, 47.48, 100.00, 95.92] |
-| PG24 | `images/PG24.webp` | L3 (3) | 3 | — | cao | G1 [0.93, 1.65, 51.07, 98.26]; G2 [52.15, 1.65, 98.93, 48.78]; G3 [52.15, 50.61, 98.93, 98.26] |
-| PG25 | `images/PG25.webp` | L3 (3) | 3 | — | cao | G1 [0.00, 0.00, 51.37, 100.00]; G2 [52.15, 0.00, 100.00, 47.74]; G3 [52.20, 49.22, 100.00, 100.00] |
-| PG26 | `images/PG26.webp` | L3 (3) | 3 | — | cao | G1 [0.20, 0.00, 51.61, 100.00]; G2 [52.20, 0.00, 99.76, 50.61]; G3 [52.20, 51.74, 99.71, 100.00] |
-| PG27 | `images/PG27.webp` | T4 (4) | 4 | số bằng, topology lệch: T4 → trái cao + giữa 2 + phải cao | cao | G1 [0.24, 0.61, 41.94, 99.13]; G2 [42.63, 0.61, 74.61, 53.73]; G3 [75.24, 0.61, 99.71, 99.05]; G4 [42.63, 54.77, 74.56, 99.13] |
-| PG28 | `images/PG28.webp` | L3 (3) | 3 | — | cao | G1 [1.03, 1.65, 49.51, 98.18]; G2 [50.49, 1.65, 98.93, 48.78]; G3 [50.49, 50.26, 98.93, 98.18] |
-| PG29 | `images/PG29.webp` | L2 (2) | 3 | 2→3 (T3) + breakout đầu nhân vật vượt khung panel dưới-trái | thấp | G1 [1.22, 2.08, 98.78, 52.52]; G2 [1.22, 54.86, 49.27, 97.74]; G3 [50.68, 54.86, 98.78, 97.66] |
-| PG30 | `images/PG30.webp` | L3 (3) | 3 | — | cao | G1 [0.93, 1.65, 54.59, 97.92]; G2 [55.37, 1.56, 99.07, 50.69]; G3 [55.32, 52.08, 99.12, 97.92] |
-| PG31A | `images/PG31A.webp` | T3 (3) | 5 | 3→5 (thêm inset chồng panel trái + phải chia 3) | trung bình | G1 [1.12, 2.00, 55.71, 98.00]; G2 [56.79, 2.00, 98.78, 31.77]; G3 [56.79, 33.59, 98.83, 64.84]; G4 [16.65, 66.67, 55.71, 98.00]; G5 [56.79, 66.67, 98.88, 97.92] |
-| PG31B | `images/PG31B.webp` | L3 (3) | 5 | 3→5 | cao | G1 [1.12, 2.00, 56.20, 50.43]; G2 [57.47, 2.08, 98.93, 50.43]; G3 [1.03, 52.60, 37.21, 97.66]; G4 [38.48, 52.60, 66.11, 97.66]; G5 [67.38, 52.60, 98.93, 97.66] |
-| PG32A | `images/PG32A.webp` | T4 (4) | 4 | số bằng, topology lệch: T4 → trên rộng + inset dưới-trái chồng lên + 2 dưới | trung bình | G1 [0.00, 0.00, 100.00, 56.42]; G2 [0.00, 49.22, 33.35, 100.00]; G3 [33.84, 57.29, 67.48, 100.00]; G4 [68.02, 57.29, 100.00, 100.00] |
-| PG32B | `images/PG32B.webp` | L3 (3) | 3 | số bằng, topology lệch: L3 → 3 cột dọc | cao | G1 [0.00, 0.00, 49.76, 100.00]; G2 [50.20, 0.00, 72.95, 100.00]; G3 [73.39, 0.00, 100.00, 100.00] |
-| PG33 | `images/PG33.webp` | L3 (3) | 5 | 3→5 | cao | G1 [0.00, 0.00, 65.23, 53.39]; G2 [66.60, 0.00, 100.00, 49.74]; G3 [0.00, 55.73, 48.49, 95.05]; G4 [49.85, 55.73, 65.23, 95.05]; G5 [66.55, 52.08, 100.00, 95.05] |
+| PG23 | `images/PG23.webp` | T3 (3) | 3 | — | cao | G1 [0.00, 0.00, 100.00, 44.44]; G2 [0.00, 47.57, 49.22, 100.00]; G3 [50.93, 47.57, 100.00, 100.00] |
+| PG24 | `images/PG24.webp` | L3 (3) | 3 | — | cao | G1 [0.00, 0.00, 50.92, 100.00]; G2 [51.22, 0.00, 100.00, 48.55]; G3 [51.22, 48.85, 100.00, 100.00] |
+| PG25 | `images/PG25.webp` | L3 (3) | 3 | — | cao | G1 [0.00, 0.00, 51.32, 100.00]; G2 [52.20, 0.00, 100.00, 47.66]; G3 [52.20, 49.22, 100.00, 100.00] |
+| PG26 | `images/PG26.webp` | L3 (3) | 3 | — | trung bình | G1 [0.00, 0.00, 51.51, 100.00]; G2 [51.81, 0.00, 100.00, 50.89]; G3 [51.81, 51.19, 100.00, 100.00] |
+| PG27 | `images/PG27.webp` | T4 (4) | 4 | số bằng, topology lệch: T4 → trái cao + giữa 2 + phải cao | trung bình | G1 [0.00, 0.00, 41.89, 100.00]; G2 [42.19, 0.00, 74.80, 54.28]; G3 [75.10, 0.00, 100.00, 100.00]; G4 [42.19, 54.58, 74.80, 100.00] |
+| PG28 | `images/PG28.webp` | L3 (3) | 3 | — | cao | G1 [0.00, 0.00, 49.90, 100.00]; G2 [50.20, 0.00, 100.00, 49.94]; G3 [50.20, 50.24, 100.00, 100.00] |
+| PG29 | `images/PG29.webp` | L2 (2) | 3 | 2→3 (T3) + breakout đầu nhân vật vượt khung panel dưới-trái | cao | G1 [0.00, 0.00, 100.00, 52.69]; G2 [0.00, 53.12, 49.85, 100.00]; G3 [50.10, 53.12, 100.00, 100.00] |
+| PG30 | `images/PG30.webp` | L3 (3) | 3 | — | cao | G1 [0.00, 0.00, 55.37, 100.00]; G2 [55.67, 0.00, 100.00, 50.54]; G3 [55.67, 50.84, 100.00, 100.00] |
+| PG31A | `images/PG31A.webp` | T3 (3) | 5 | 3→5 (trái chia 2 + phải chia 3) | cao | G1 [0.00, 0.00, 55.61, 64.78]; G2 [55.91, 0.00, 100.00, 33.53]; G3 [55.91, 33.83, 100.00, 64.78]; G4 [0.00, 65.08, 55.61, 100.00]; G5 [55.91, 65.08, 100.00, 100.00] |
+| PG31B | `images/PG31B.webp` | L3 (3) | 5 | 3→5 | cao | G1 [0.00, 0.00, 52.05, 51.33]; G2 [52.35, 0.00, 100.00, 51.33]; G3 [0.00, 51.63, 36.67, 100.00]; G4 [36.97, 51.63, 68.75, 100.00]; G5 [69.05, 51.63, 100.00, 100.00] |
+| PG32A | `images/PG32A.webp` | T4 (4) | 4 | số bằng, topology lệch: T4 → trên rộng + inset dưới-trái chồng lên + 2 dưới | cao | G1 [0.00, 0.00, 100.00, 56.60]; G2 [0.00, 49.22, 33.40, 100.00]; G3 [33.84, 57.20, 67.53, 100.00]; G4 [67.97, 57.20, 100.00, 100.00] |
+| PG32B | `images/PG32B.webp` | L3 (3) | 3 | số bằng, topology lệch: L3 → 3 cột dọc | cao | G1 [0.00, 0.00, 49.76, 100.00]; G2 [50.24, 0.00, 72.90, 100.00]; G3 [73.44, 0.00, 100.00, 100.00] |
+| PG33 | `images/PG33.webp` | L3 (3) | 5 | 3→5 | trung bình | G1 [0.00, 0.00, 66.06, 55.67]; G2 [66.36, 0.00, 100.00, 55.67]; G3 [0.00, 55.97, 57.52, 100.00]; G4 [57.82, 55.97, 80.61, 100.00]; G5 [80.91, 55.97, 100.00, 100.00] |
 | PG34 | `images/PG34.webp` | T3 (3) | 5 | 3→5 | cao | G1 [0.00, 0.00, 54.98, 52.34]; G2 [56.40, 0.00, 100.00, 52.34]; G3 [0.00, 54.95, 41.06, 100.00]; G4 [42.48, 54.95, 73.34, 100.00]; G5 [74.76, 54.95, 100.00, 100.00] |
-| PG35 | `images/PG35.webp` | L3 (3) | 4 | 3→4 | cao | G1 [0.59, 1.13, 49.56, 57.12]; G2 [50.49, 1.13, 99.41, 37.76]; G3 [50.49, 39.24, 99.41, 98.70]; G4 [0.59, 58.59, 49.56, 98.78] |
-| PG36 | `images/PG36.webp` | L3 (3) | 8 | 3→8 (lưới 4+4) | cao | G1 [0.00, 0.00, 21.92, 54.17]; G2 [22.22, 0.00, 49.76, 54.17]; G3 [50.15, 0.00, 81.01, 54.17]; G4 [81.40, 0.00, 100.00, 54.17]; G5 [0.00, 54.86, 19.34, 100.00]; G6 [19.82, 54.86, 49.66, 100.00]; G7 [50.15, 54.86, 75.73, 100.00]; G8 [76.17, 54.86, 100.00, 100.00] |
+| PG35 | `images/PG35.webp` | L3 (3) | 4 | 3→4 | trung bình | G1 [0.00, 0.00, 49.85, 58.01]; G2 [50.15, 0.00, 100.00, 38.83]; G3 [50.15, 39.13, 100.00, 100.00]; G4 [0.00, 58.31, 49.85, 100.00] |
+| PG36 | `images/PG36.webp` | L3 (3) | 8 | 3→8 (lưới 4+4, cột trên/dưới lệch nhau) | cao | G1 [0.00, 0.00, 21.88, 54.25]; G2 [22.17, 0.00, 49.76, 54.25]; G3 [50.10, 0.00, 81.05, 54.25]; G4 [81.35, 0.00, 100.00, 54.25]; G5 [0.00, 54.77, 21.88, 100.00]; G6 [22.17, 54.77, 49.76, 100.00]; G7 [50.10, 54.77, 75.83, 100.00]; G8 [76.12, 54.77, 100.00, 100.00] |
 | PG37 | `images/PG37.webp` | L2 (2) | 3 | 2→3 (3 cột) | cao | G1 [0.00, 0.61, 27.69, 99.05]; G2 [28.27, 0.61, 61.72, 99.05]; G3 [62.30, 0.61, 100.00, 99.13] |
-| PG38 | `images/PG38.webp` | L3 (3) | 4 | 3→4 | cao | G1 [0.29, 0.26, 61.77, 58.25]; G2 [62.01, 0.26, 99.71, 99.48]; G3 [0.24, 58.77, 41.65, 99.39]; G4 [41.99, 58.77, 61.67, 99.48] |
+| PG38 | `images/PG38.webp` | L3 (3) | 4 | 3→4 (2×2 lệch hàng: phải chia ở y≈50, trái ở y≈58) | trung bình | G1 [0.00, 0.00, 61.72, 58.18]; G2 [62.02, 0.00, 100.00, 49.94]; G3 [62.02, 50.24, 100.00, 100.00]; G4 [0.00, 58.48, 61.72, 100.00] |
 | PG39 | `images/PG39.webp` | L2 (2) | 2 | — | cao | G1 [0.78, 2.17, 50.98, 97.83]; G2 [52.25, 2.17, 99.27, 97.83] |
-| PG40 | `images/PG40.webp` | L3 (3) | 5 | 3→5 | cao | G1 [0.00, 0.00, 49.80, 36.63]; G2 [50.59, 0.00, 100.00, 36.63]; G3 [0.00, 37.93, 67.09, 71.01]; G4 [67.82, 37.93, 100.00, 100.00]; G5 [0.00, 72.48, 67.04, 100.00] |
+| PG40 | `images/PG40.webp` | L3 (3) | 6 | 3→6 | trung bình | G1 [0.00, 0.00, 50.44, 37.70]; G2 [50.74, 0.00, 100.00, 37.70]; G3 [0.00, 38.00, 66.99, 71.12]; G4 [67.29, 38.00, 100.00, 100.00]; G5 [0.00, 71.42, 32.17, 100.00]; G6 [32.47, 71.42, 66.99, 100.00] |
 | PG41 | `images/PG41.webp` | L3 (3) | 5 | 3→5 | cao | G1 [0.00, 0.00, 51.42, 46.88]; G2 [52.78, 0.00, 74.46, 46.88]; G3 [75.83, 0.00, 100.00, 46.88]; G4 [0.00, 49.48, 37.50, 100.00]; G5 [38.92, 49.39, 100.00, 100.00] |
-| PG42 | `images/PG42.webp` | L2 (2) | 2 | — | cao | G1 [1.32, 3.56, 49.85, 96.09]; G2 [50.98, 3.47, 99.07, 96.09] |
-| PG43A | `images/PG43A.webp` | L3 (3) | 6 | 3→6 | cao | G1 [0.44, 0.52, 53.66, 46.35]; G2 [54.39, 0.52, 99.56, 46.35]; G3 [0.44, 47.48, 36.67, 99.31]; G4 [37.30, 47.48, 69.78, 71.70]; G5 [70.41, 47.48, 99.56, 71.70]; G6 [37.30, 72.57, 99.56, 99.31] |
+| PG42 | `images/PG42.webp` | L2 (2) | 2 | — | cao | G1 [0.00, 0.00, 49.85, 100.00]; G2 [50.15, 0.00, 100.00, 100.00] |
+| PG43A | `images/PG43A.webp` | L3 (3) | 6 | 3→6 | trung bình | G1 [0.00, 0.00, 53.61, 42.91]; G2 [53.91, 0.00, 100.00, 42.91]; G3 [0.00, 43.21, 37.06, 100.00]; G4 [37.36, 43.21, 70.26, 71.73]; G5 [70.56, 43.21, 100.00, 71.73]; G6 [37.36, 72.03, 100.00, 100.00] |
 | PG43B | `images/PG43B.webp` | L2 (2) | 2 | — | cao | G1 [0.88, 2.00, 69.58, 98.09]; G2 [70.51, 1.91, 99.12, 98.00] |
 | PG44A | `images/PG44A-full5.webp` | T3 (3) | 3 | số/topology khớp; hàng dưới chia 43.5/56.5 thay vì 58/42 provisional | trung bình | G1 [0.00, 0.00, 100.00, 48.35]; G2 [0.00, 48.87, 43.46, 100.00]; G3 [43.65, 48.87, 100.00, 100.00] |
 | PG44B | `images/PG44B.webp` | L3 (3) | 6 | 3→6 | cao | G1 [0.20, 0.52, 31.79, 58.59]; G2 [32.42, 0.52, 72.41, 48.70]; G3 [73.10, 0.52, 99.46, 48.70]; G4 [0.34, 59.38, 31.79, 99.48]; G5 [32.47, 49.39, 74.27, 99.48]; G6 [74.90, 49.48, 99.56, 99.39] |
@@ -66,7 +67,7 @@
 | PG49 | `images/PG49.webp` | T3 (3) | 3 | số bằng, topology lệch: T3 → L3 | cao | G1 [0.49, 0.78, 49.61, 98.96]; G2 [50.49, 0.78, 99.51, 49.83]; G3 [50.44, 51.13, 99.51, 98.96] |
 | PG50 | `images/PG50.webp` | L3 (3) | 3 | — | trung bình | G1 [0.00, 0.00, 60.30, 100.00]; G2 [60.45, 0.00, 100.00, 50.26]; G3 [60.45, 50.43, 100.00, 100.00] |
 | PG51 | `images/PG51.webp` | L2 (2) | 2 | — | cao | G1 [0.00, 3.39, 53.12, 96.44]; G2 [54.54, 3.39, 100.00, 96.44] |
-| PG52 | `images/PG52.webp` | L2 (2) | 3 | 2→3 (L3) | cao | G1 [0.00, 3.39, 53.17, 96.44]; G2 [54.54, 3.39, 100.00, 51.82]; G3 [54.54, 54.25, 100.00, 96.44] |
+| PG52 | `images/PG52.webp` | L2 (2) | 3 | 2→3 (L3) | cao | G1 [0.00, 0.00, 53.51, 100.00]; G2 [53.81, 0.00, 100.00, 51.59]; G3 [53.81, 51.89, 100.00, 100.00] |
 | PG53 | `images/PG53-full1.webp` | T4 (4) | 3 | 4→3 (T3) | trung bình | G1 [0.00, 0.00, 100.00, 48.52]; G2 [0.00, 48.61, 66.55, 100.00]; G3 [66.65, 48.61, 100.00, 100.00] |
 | PG54 | `images/PG54.webp` | L2 (2) | 2 | — | cao | G1 [0.00, 0.00, 65.09, 100.00]; G2 [66.06, 0.00, 100.00, 100.00] |
 | PG55 | `images/PG55.webp` | L2 (2) | 3 | 2→3 (L3) | cao | G1 [0.98, 2.00, 51.03, 97.92]; G2 [52.15, 2.00, 98.93, 48.78]; G3 [52.15, 50.69, 98.93, 97.92] |
@@ -105,14 +106,14 @@ G xếp theo **thứ tự đọc/reveal** (chỉ PG11 khác thứ tự góc-trê
 
 ## Đối chiếu tổng
 
-- Trang đo được: **69/69**. Panel thật: **216**; dự kiến 187; chênh **+29** (PG13 gen lại theo anchor Lưu owner 4→3 panel) (đo lại 9 trang gen lại: PG16 2→3 so take full7, 8 trang còn lại giữ số panel; PG04 vẫn 1 panel so L3 dự kiến).
-- Lệch số panel (20 trang): PG02 (3→4), PG04 (3→1), PG29 (2→3), PG31A (3→5), PG31B (3→5), PG33 (3→5), PG34 (3→5), PG35 (3→4), PG36 (3→8), PG37 (2→3), PG38 (3→4), PG40 (3→5), PG41 (3→5), PG43A (3→6), PG44B (3→6), PG52 (2→3), PG53 (4→3), PG55 (2→3), PG57 (2→4).
+- Trang đo được: **69/69**. Panel thật: **217**; dự kiến 187; chênh **+30** (PG13 gen lại theo anchor Lưu owner 4→3 panel) (đo lại 9 trang gen lại: PG16 2→3 so take full7, 8 trang còn lại giữ số panel; PG04 vẫn 1 panel so L3 dự kiến).
+- Lệch số panel (20 trang): PG02 (3→4), PG04 (3→1), PG29 (2→3), PG31A (3→5), PG31B (3→5), PG33 (3→5), PG34 (3→5), PG35 (3→4), PG36 (3→8), PG37 (2→3), PG38 (3→4), PG40 (3→6), PG41 (3→5), PG43A (3→6), PG44B (3→6), PG52 (2→3), PG53 (4→3), PG55 (2→3), PG57 (2→4).
 - Lệch topology, số panel bằng (10 trang): PG03, PG08, PG11, PG27, PG32A, PG32B, PG49, PG56, PG61, PG62.
 - Khớp layout dự kiến: 39 trang (PG16-full8 nay khớp L3; PG04-full6 vẫn lệch số panel 3→1).
 
 ## Trang chưa đo chắc / cần quyết định khi crop
 
-- **PG29** (thấp): breakout: đầu nhân vật panel dưới-trái vượt lên vùng panel trên, rect theo gutter sẽ cắt đầu; crop sạch cần quyết định riêng.
+- **PG29** (cao, regen C sửa REVISE): hết breakout, đầu Kim nằm trọn panel dưới-trái, gutter kem rõ.
 - **PG12-full4** (trung bình): seam dọc x≈49.9–50.05 trùng mép phải khung gương, không gutter riêng, seam ngang phải bắt đầu ở x≈50.05 — sai số ±~0.25%; seam ngang phải y≈49.65–49.83 rõ hơn (±~0.15%).
 - **PG16-full8** (cao): seam tối dọc x≈60.50–60.64 toàn chiều cao, seam ngang phải y≈49.91–50.09 — 3 panel L3 khớp dự kiến, sai số mép ≤~0.15%.
 - **PG17-full6** (trung bình): seam dọc x≈49.95–50.10 mảnh, gradient tỏa 49.85–50.20; seam ngang phải y≈51.04–51.30 tỏa — sai số ±~0.25%. Đèn dầu mép phải G1 bị seam cắt cụt trong hình gốc.
@@ -121,9 +122,8 @@ G xếp theo **thứ tự đọc/reveal** (chỉ PG11 khác thứ tự góc-trê
 - **PG04-full6** (cao): không gutter/seam panel nào (peak gradient chỉ là khung cửa sổ/cửa/tranh treo) — 1 panel thật, reveal bằng zoom vùng (xem Remap).
 - **PG50** (trung bình): seam dọc yếu (0.16) — ±~0.3%.
 - **PG53** (trung bình): seam dọc hàng dưới yếu (0.24).
-- **PG31A** (trung bình): G4 inset chồng G1; rect G1 chứa vùng inset.
-- **PG32A** (trung bình): G2 inset chồng G1; rect G1 chứa vùng inset, G2 bắt đầu cao hơn hàng dưới.
-- **PG23** (trung bình): panel dưới có lề kem đáy; tóc nhân vật G2 breakout nhẹ vượt mép trên panel vào gutter — rect theo gutter cắt chỏm tóc.
+- **PG32A** (cao, regen A): G2 inset dưới-trái chồng G1 (G2 bắt đầu y≈49.22, hàng dưới còn lại y≈57.20); rect G1 chứa vùng inset.
+- **PG23** (cao, regen A): gutter kem ngang dày y≈44.44–47.57 và dọc x≈49.22–50.93, rect đã trừ trọn band kem; panel trên-phải khách ria không gán vai Kim khi crop lẻ.
 - **PG22-full4** (cao): seam dọc x≈65.09–65.28 rõ — 2 panel, khớp L2.
 - **PG45** (cao): hình học khung trùng PG51 (template gen) — đã kiểm overlay riêng.
 - **PG51** (cao): hình học khung trùng PG45 (template gen) — đã kiểm overlay riêng.
@@ -131,4 +131,4 @@ G xếp theo **thứ tự đọc/reveal** (chỉ PG11 khác thứ tự góc-trê
 
 ## Ghi chú thứ tự đọc
 
-- PG27, PG31A, PG32A, PG40, PG57: có panel cao/inset chồng hàng; thứ tự G xếp theo góc trên-trái của panel, không suy từ reveal cue — khi dựng reveal cần chốt lại thứ tự kể nếu khác. Riêng các take `-full` đo lại (mục Remap, gồm 9 trang gen lại) G xếp theo thứ tự đọc/reveal; PG11 panel phải cao là G4 (tiệm may, T052), không phải G2 theo góc trên-trái.
+- PG27 (phải cao là G3, giữa-dưới G4), PG31A, PG32A, PG35/PG38 (lệch hàng: panel phải-dưới là G3, trái-dưới G4), PG40 (phải cao là G4), PG43A (trái cao dưới là G3), PG57: có panel cao/inset chồng hàng; thứ tự G xếp theo góc trên-trái của panel, không suy từ reveal cue — khi dựng reveal cần chốt lại thứ tự kể nếu khác. Riêng các take `-full` đo lại (mục Remap, gồm 9 trang gen lại) G xếp theo thứ tự đọc/reveal; PG11 panel phải cao là G4 (tiệm may, T052), không phải G2 theo góc trên-trái.

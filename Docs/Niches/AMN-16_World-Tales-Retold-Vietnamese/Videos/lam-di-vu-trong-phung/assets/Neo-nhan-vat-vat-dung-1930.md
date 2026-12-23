@@ -11,14 +11,15 @@ Mỗi nhân vật kể cả phụ: sheet neo sạch nhiều góc (toàn thân ch
 | Tôi (người kể) | vest sáng | sổ tay, bút máy |
 | Quý | vest tối, mũ phớt | đồng hồ quả quýt |
 | Lưu | vest học trò/áo the | sách, thư tuyệt mệnh |
-| Kim | vest Tây tóc bóng | ô tô, đồng hồ đeo tay, ly rượu |
-| Tân | vest trắng | nhẫn lớn, xe hơi, hộp nữ trang |
+| Kim | vest Tây, **không ria/không kính**, mặt bóng rượu, răng vàng nhẹ | ô tô, đồng hồ đeo tay, ly rượu |
+| Tân | vest trắng, mặt thường ~40–45 không tài tử (`08-tan-anchor-plain.webp`, VA-314) | nhẫn kim cương tay trái, xe hơi, hộp nữ trang |
 | Cha Huyền | khăn xếp/vest | gậy, cặp da công sở |
 | Mẹ Huyền | áo dài tối khăn vấn | tràng hạt/quạt nan |
 | Vợ bé | áo dài hoa | hộp phấn, gương tay |
 | Anh trai | vest học trò | sách đèn học |
 | Bà chủ nhà thổ | áo dài nhung | quạt, sổ ghi nợ, chìa khóa |
 | Bạn gái tân thời | áo dài cách tân | tạp chí thời trang, túi xách |
+| Người hầu nhà Kim | ~40 plain, áo cánh nâu, tóc vấn (`14-nguoi-hau-anchor.webp`, VA-315) | khay trà/rượu, chổi |
 
 ## Bối cảnh/vật dụng thời đại
 Phố Hà Nội 1930, xe kéo tay, xe đạp, tramway, đèn dầu/đèn điện vàng, nhà hát lớn, cà phê, ga Hàng Cỏ, tiệm vàng, nhà thổ có giấy phép (biển mờ không chữ), áo dài, khăn xếp, vest, mũ phớt. Master hình không chữ đọc được; chữ Việt/JA/EN xuất lớp riêng.
@@ -114,3 +115,13 @@ Người dùng gửi thêm ngày 2026-12-22, cùng phong cách sơn dầu ấm H
 - Giai đoạn con sen/đi đường và đèn đỏ: tóc Huyền xõa, bỏ trang sức khi sa cơ, trừ cảnh cưới/tiếp khách trang trọng có lý do rõ.
 - Không trực diện mặt khóc; cảm xúc qua vật chứng, bóng, gương, khoảng cách và im lặng.
 - Nhân vật phụ chưa có anchor riêng phải có thẻ khóa tuổi/mặt/trang phục/props trước khi gen; không để model tự biến họ thành nữ chính thứ hai.
+
+## Quyết định nhóm C — promote regen A/B/C (2026-12-23)
+
+Sau review độc lập `REVIEW-REGEN-A.md` / `REVIEW-REGEN-BC.md` và gen sửa hết REVISE (9 master + 6 inset), chốt khóa nhân vật nhóm C, thắng anchor cũ khi xung đột:
+
+- **Tân — `08-tan-anchor-plain.webp`** (anchor mới, thắng `08-tan-anchor.webp` cũ): mặt thường trung niên ~40–45, không tài tử/không mặt ngôi sao cạnh Huyền; vét trắng; nhẫn kim cương rõ ở **tay trái**; mắt tính toán, hào hoa bề ngoài nhưng không đẹp nổi bật. Mọi cảnh có Tân đính anchor plain này.
+- **Kim — không ria, không kính**: mặt bóng rượu (đỏ rượu nhẹ do ăn chơi/rượu), răng vàng **nhẹ** (một răng/ánh vàng nhẹ, không thành hàng vàng); tuổi cưới ~35, các cảnh sau ~40, không già bạc tóc. Anchor cưới `11-kim-huyen-wedding-anchor.png` vẫn là chuẩn mặt Kim/Huyền; khóa không ria/không kính/răng vàng nhẹ này thắng mọi bản gen có ria/kính.
+- **Người hầu — `14-nguoi-hau-anchor.webp`** (anchor mới): ~40 tuổi, mặt plain thường, áo cánh nâu, tóc vấn; không đẹp cạnh Huyền, không sang. Cảnh có người hầu nhà Kim đính anchor này; giữ một type gia nhân nhất quán xuyên cảnh.
+- Huyền giữ khóa cũ: tóc đen dài qua vai mọi giai đoạn/panel, đúng tuổi cảnh, chỉ Huyền đẹp nổi bật; ở nhà áo cánh + quần, sa cơ áo nâu bỏ trang sức.
+- **PG45/PG51 còn treo**: bị tool chặn gen trong đợt regen A/B/C, giữ canonical cũ, chưa promote bản mới; gen lại khi tool mở, theo anchor đèn đỏ `12-huyen-den-do-anchor.png` + khóa Kim/Tân trên nếu có mặt.
