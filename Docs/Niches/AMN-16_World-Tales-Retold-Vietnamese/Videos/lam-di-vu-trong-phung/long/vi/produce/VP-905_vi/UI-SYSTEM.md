@@ -37,3 +37,8 @@ Rules now enforced in timeline + preview renderer:
   wipe/crossfade/zoom grammar and the anti-blank contract.
 - Still missing in vidkit: 3D page flip, ink-spread text reveal, per-word
   subtitle animation, film-grain/vignette at acceptable render cost.
+
+## Plates / gen1080 trên Drive (2026-12-23)
+- Chapter-big/quote plates (CHƯƠNG HAI–SÁU) không còn mã SC trên mặt plate; tái tạo bằng `tools/generate_plates.py`.
+- Toàn bộ 22 UI plate UI-901–UI-922 ở Drive `AMN-16_lam-di-masters/ui-plates/` (folder id `16ZyhulaXJ-3320v2rOosNojjo4tLb5th`), verify md5+size 22/22.
+- 8 inset gen1080 VA-2001–VA-2008 (`assets/img/GEN1080-*.webp`) ở Drive `AMN-16_lam-di-masters/insets/gen1080/` (folder id `1rYDdFK9XBqFfPic6uOnrUPbqHB6y9Nyd`), verify md5+size 8/8. Hash/file id từng file: `asset-register.md` + `../../insets-manifest.tsv`.
