@@ -9,7 +9,7 @@
 - **Đạo diễn, không minh họa thoại:** mỗi cảnh phân tích ngược 5 câu trước khi chia grid; hình supplement/counterpoint/withhold điều thoại không nói, giấu hoặc mâu thuẫn. Không một câu một ô máy móc.
 - **Establishing slide:** mỗi cảnh 1 slide toàn cảnh 2–4 giây (`EST-01`…`EST-64`) định vị không gian/nhiệt màu trước trang grid; slide là asset riêng, không tính vào số trang comic.
 - **Trang/grid:** số trang theo chuyển cảm xúc, số grid theo job `establish / turn / react / evidence / withhold / hold`; grid không job thì cắt. Panel không đều, panel cảm xúc lớn nhất được ghi rõ; eye path ghi từng cảnh.
-- **Master sạch:** 16:9, không text, không UI, không bong bóng thoại, không watermark, không logo/tên kênh; sách/thư/sổ/biển hiệu/tạp chí/vé đều không chữ đọc được. Chừa **15% đáy** cho phụ đề: mặt, tay quyết định và vật chứng nằm trên vùng y≤85%.
+- **Master sạch:** 16:9, không text, không UI, không bong bóng thoại, không watermark, không logo/tên kênh; sách/thư/sổ/biển hiệu/tạp chí/vé đều không chữ đọc được. **Bỏ rule dải phụ đề đáy (owner 2026-12-23): tranh dùng toàn khung 16:9, không chừa/pad/nén tranh vì phụ đề; phụ đề là lớp overlay hậu kỳ.**
 - **Crop provisional:** tọa độ `[x_min, y_min, x_max, y_max]` theo % master, chỉ là provisional cho tới khi đo trên master trả về; mỗi panel một file crop dẫn xuất riêng `SC##-P#-G#`, cắt trừ gutter, panel chuyển động nguyên khối, artwork trong panel tĩnh.
 - **Nhân vật:** tỉ lệ 7–7,5 đầu, cùng thang người trong khung; Huyền luôn đẹp và giữ phẩm giá kể cả áo nâu/mệt mỏi/tiều tụy, mắt khô mặc định, buồn ở ánh mắt/khoảng lặng/vật chứng. Gợi cảm chỉ ở Huyền trưởng thành từ SC-12 (sau đổi áo): áo ôm eo vừa phải, son, cổ tay, ánh mắt, khoảng cách; không hở hang, không tư thế mời gọi, camera không cắt vụn thân thể. Học trò SC-03–09 và chuyển tiếp SC-10–11 (áo trắng/guốc mộc) trong trẻo, chưa gợi cảm.
 - **Trang phục Huyền:** theo bảng duy nhất dưới đây (dùng chung với 06; lệch thì bảng thắng). Không tự đổi mặt/trang phục/props nhận diện của anchor Hà Nội 1930s.
@@ -118,7 +118,7 @@
     - G3 [turn/hold] Lộ mặt Huyền trong khung cửa: áo dài đèn đỏ ôm eo vừa phải, son đỏ, mắt khô thẳng, đẹp và giữ phẩm giá; zoom rất chậm, không cắt thêm. Reveal cue: T004. Crop provisional từ `PG01`: `[56, 40, 100, 85]` → `SC01-P1-G3`.
 - **Eye path:** Cửa hé → mũ rơi → mặt Huyền; vệt đỏ dẫn mắt chéo lên.
 - **Mute test:** Tắt tiếng vẫn thấy hai người bị chặn ở ngưỡng, mũ rơi, rồi nhận ra người quen sau cửa.
-- **Blind spots / director review:** Không biến Huyền thành hình mời gọi; không lộ mặt sớm; mũ không thành gag; mặt/tay không lọt 15% đáy. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Không biến Huyền thành hình mời gọi; không lộ mặt sớm; mũ không thành gag; Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: vệt sáng đỏ. Ra: mũ phớt + cuốn vở sắp xuất hiện ở SC-02.
 - **Audio cue liên kết:** A01-EST phố đêm rất xa, rút gần hết khi cửa hé (land); A01-0 im lặng quanh T003; không nhạc, không tiếng mũ phóng đại.
 - **Trang phục/khóa riêng:** GĐ5 đèn đỏ ôm eo làng chơi, son đỏ, mệt nhưng đẹp/phẩm giá, mắt khô.
@@ -140,7 +140,7 @@
     - G3 [evidence/hold] Cuốn vở học trò sờn gáy trên bàn, tay Huyền rút khỏi bìa, không chữ đọc được. Reveal cue: T008–T009. Crop provisional từ `PG02`: `[56, 40, 100, 85]` → `SC02-P1-G3`.
 - **Eye path:** Mặt Huyền → tay Quý hạ xuống → cuốn vở ở thấp giữa khung.
 - **Mute test:** Tắt tiếng vẫn hiểu: bị hỏi dồn, cô không kể miệng mà trao một cuốn vở.
-- **Blind spots / director review:** Không thẻ chữ trong master; vở không có chữ; không để Quý che Huyền; giữ khoảng trống quyền lực. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Không thẻ chữ trong master; vở không có chữ; không để Quý che Huyền; giữ khoảng trống quyền lực. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: mũ phớt ngoài khung. Ra: bìa vở lấp khung, lật sang lớp học SC-03.
 - **Audio cue liên kết:** A02-EST room tone phòng nhỏ (continue); A02-1 tiếng vở chạm bàn rất khẽ land đúng T008; không nhạc.
 - **Trang phục/khóa riêng:** GĐ5 đèn đỏ ôm eo làng chơi, son đỏ, mệt nhưng đẹp/phẩm giá, mắt khô.
@@ -163,7 +163,7 @@
     - G4 [withhold/hold] Máy lùi: lớp học gọn sạch, Huyền bước về phía cửa lớp, bóng nhà tối chờ ngoài khung. Reveal cue: T016. Crop provisional từ `PG03`: `[72, 46, 100, 85]` → `SC03-P1-G4`.
 - **Eye path:** Huyền ở điểm sáng → các đầu quay → vở thơ của Quý → cửa lớp tối.
 - **Mute test:** Tắt tiếng vẫn thấy cô được ngắm nhưng không được hỏi, Quý giữ thơ, rồi cô rời lớp về nhà.
-- **Blind spots / director review:** Phá tường thứ tư là lớp hậu kỳ, master không chữ/UI; học trò tuyệt đối trong trẻo; không cười nhạo Quý quá tay. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Phá tường thứ tư là lớp hậu kỳ, master không chữ/UI; học trò tuyệt đối trong trẻo; không cười nhạo Quý quá tay. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: trang vở lật. Ra: tiếng trống tắt, đồng hồ quả lắc nhà ông phán SC-04.
 - **Audio cue liên kết:** A03-EST lớp học xa; A03-1 cắt tạp âm ở T011 (withhold), A03-2 lật trang trả màu ở T012; trống tan trường tắt cuối T016.
 - **Trang phục/khóa riêng:** GĐ1 áo dài trắng học trò, tóc dài, trong trẻo tuyệt đối, không nhấn thân thể.
@@ -185,7 +185,7 @@
     - G3 [withhold/hold] Huyền áo trắng ở mép cửa, nửa sáng nửa tối, nhìn vào cấu trúc nhà. Reveal cue: T020. Crop provisional từ `PG04`: `[56, 40, 100, 85]` → `SC04-P1-G3`.
 - **Eye path:** Cha giữa khung → hai phía vợ cả/vợ bé → Huyền ở rìa cửa.
 - **Mute test:** Tắt tiếng vẫn đọc được thứ bậc: một người đàn ông giữa, hai người đàn bà, con gái ngoài rìa.
-- **Blind spots / director review:** Thang người bằng nhau dù vị trí khác; vợ bé không caricature; chú thích thuật ngữ nếu có là hậu kỳ ngoài master. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Thang người bằng nhau dù vị trí khác; vợ bé không caricature; chú thích thuật ngữ nếu có là hậu kỳ ngoài master. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: đồng hồ quả lắc. Ra: ánh mắt Huyền dẫn tới bàn khâu của mẹ SC-05.
 - **Audio cue liên kết:** A04-EST đồng hồ quả lắc + room tone (continue); A04-1 hạ đồng hồ ở T020; không nhạc giải nghĩa.
 - **Trang phục/khóa riêng:** GĐ1 áo dài trắng học trò, tóc dài, trong trẻo tuyệt đối, không nhấn thân thể.
@@ -207,7 +207,7 @@
     - G3 [hold] Cửa buồng khép ở hậu cảnh mờ, kéo cắt chỉ trên bàn, mẹ cúi gằm ngoài trọng tâm. Reveal cue: T027. Crop provisional từ `PG05`: `[76, 0, 100, 85]` → `SC05-P1-G3`.
 - **Eye path:** Hai mẹ con → kim khựng ở giữa → cửa khép/kéo.
 - **Mute test:** Tắt tiếng vẫn thấy câu hỏi làm tay mẹ dừng, rồi cửa đóng thay câu trả lời.
-- **Blind spots / director review:** Không cận nước mắt; tay/kim đúng giải phẫu; cửa không che mặt vào vùng phụ đề. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Không cận nước mắt; tay/kim đúng giải phẫu; cửa không che mặt. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: bàn khâu. Ra: tiếng kéo tách, sân trường sáng SC-06.
 - **Audio cue liên kết:** A05-EST nhà yên; A05-1 kim/chỉ dừng cảm giác ở T023 (withhold), A05-2 kéo cắt chỉ land cuối T027 rồi im.
 - **Trang phục/khóa riêng:** GĐ1 áo dài trắng học trò, tóc dài, trong trẻo tuyệt đối, không nhấn thân thể.
@@ -228,7 +228,7 @@
     - G2 [react/hold] Huyền tiền cảnh ngoài vòng, ôm sách trước ngực, khoảng trống rõ giữa cô và nhóm. Reveal cue: T030. Crop provisional từ `PG06`: `[62, 0, 100, 85]` → `SC06-P1-G2`.
 - **Eye path:** Vòng bạn kín → khoảng trống → Huyền một mình.
 - **Mute test:** Tắt tiếng vẫn thấy tin đồn chạy trong vòng, người cần biết thật đứng ngoài.
-- **Blind spots / director review:** Không gợi dục học trò; không biến bạn bè thành phản diện; sách không chữ. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Không gợi dục học trò; không biến bạn bè thành phản diện; sách không chữ. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: nắng sân trường. Ra: nắng tắt thành đèn dầu SC-07; cặp sách nặng hơn.
 - **Audio cue liên kết:** A06-EST sân trường xa; A06-1 rì rào không rõ chữ hạ dần ở T030; không nhạc tinh nghịch quá tay.
 - **Trang phục/khóa riêng:** GĐ1 áo dài trắng học trò, tóc dài, trong trẻo tuyệt đối, không nhấn thân thể.
@@ -249,7 +249,7 @@
     - G2 [evidence/hold] Tay trên trang vở trắng, sách giáo khoa khép bên cạnh; không chữ đọc được. Reveal cue: T032–T033. Crop provisional từ `PG07`: `[62, 0, 100, 85]` → `SC07-P1-G2`.
 - **Eye path:** Đèn dầu → bóng trên vách → trang trắng.
 - **Mute test:** Tắt tiếng vẫn thấy một cô gái thức với câu hỏi không sách nào trả lời.
-- **Blind spots / director review:** Học trò trong trẻo tuyệt đối; không tiếng/hình gợi dục; bóng không thành ma mị rẻ tiền. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Học trò trong trẻo tuyệt đối; không tiếng/hình gợi dục; bóng không thành ma mị rẻ tiền. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: đèn dầu. Ra: ngọn lửa match-cut sang hơi trà bữa sáng SC-08.
 - **Audio cue liên kết:** A07-EST đêm tĩnh rất xa rồi rút; A07-0 im lặng cố ý tuyệt đối trước T033 theo 06b; không tiếng gỗ cựa, không cười/then cửa minh họa.
 - **Trang phục/khóa riêng:** GĐ1 áo dài trắng học trò, tóc dài, trong trẻo tuyệt đối, không nhấn thân thể.
@@ -272,7 +272,7 @@
     - G4 [evidence/hold] Cổng nhà hé sáng ngoài hậu cảnh, Huyền quay về phía cổng; phố mới chờ. Reveal cue: T039. Crop provisional từ `PG08`: `[72, 46, 100, 85]` → `SC08-P1-G4`.
 - **Eye path:** Cha/vợ bé → mặt Huyền → cả bàn né → cổng sáng.
 - **Mute test:** Tắt tiếng vẫn thấy câu hỏi làm cả bàn đóng băng, rồi cổng phố mở ra lối khác.
-- **Blind spots / director review:** Không làm mẹ/vợ bé thành trò cười; thang người đều; hơi trà không che mặt. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Không làm mẹ/vợ bé thành trò cười; thang người đều; hơi trà không che mặt. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: hơi trà. Ra: cổng mở ra phố tân thời SC-09.
 - **Audio cue liên kết:** A08-EST chén sứ/đũa khẽ; A08-0 dừng hẳn sau T037, im lặng là đáp án; phố xa chỉ vào cuối T039.
 - **Trang phục/khóa riêng:** GĐ1 áo dài trắng học trò, tóc dài, trong trẻo tuyệt đối, không nhấn thân thể.
@@ -294,7 +294,7 @@
     - G3 [react/hold] Cận Huyền nhìn theo dòng người, tay giữ chặt quai túi, quyết tâm lẫn sợ. Reveal cue: T042. Crop provisional từ `PG09`: `[56, 40, 100, 85]` → `SC09-P1-G3`.
 - **Eye path:** Dòng người chéo khung → tạp chí → mặt Huyền đứng yên.
 - **Mute test:** Tắt tiếng vẫn thấy phố đã đổi, cô gái áo trắng chưa được trang bị để bước vào.
-- **Blind spots / director review:** Không phô thân thể dòng người; tạp chí không chữ/logo; Huyền vẫn giai đoạn học trò trong trẻo. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Không phô thân thể dòng người; tạp chí không chữ/logo; Huyền vẫn giai đoạn học trò trong trẻo. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: cổng nhà. Ra: dòng người cuốn qua, Huyền bước theo ở SC-10.
 - **Audio cue liên kết:** A09-EST phố xa + chuông tàu điện một lần; A09-1 nhạc mỏng chỉ vào T042 rồi cắt; không nhạc khiêu vũ minh họa danh sách.
 - **Trang phục/khóa riêng:** GĐ1 áo dài trắng học trò, tóc dài, trong trẻo tuyệt đối, không nhấn thân thể.
@@ -315,7 +315,7 @@
     - G2 [evidence/hold] Bước chân guốc mộc qua ngưỡng cổng, tà áo trắng, phố mở rộng; bóng người cầm sách chỉ mờ rất xa. Reveal cue: T044. Crop provisional từ `PG10`: `[62, 0, 100, 85]` → `SC10-P1-G2`.
 - **Eye path:** Gương/cổng → bước chân → phố mở.
 - **Mute test:** Tắt tiếng vẫn thấy cô rời nhà trong áo trắng/guốc mộc, chưa đổi áo, bước vào đời.
-- **Blind spots / director review:** Chuyển tuổi phải rõ nhưng chưa đổi áo: áo trắng/guốc mộc, gợi cảm tinh tế của Huyền chỉ từ SC-12; không thẻ chữ; không lộ Lưu sớm. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Chuyển tuổi phải rõ nhưng chưa đổi áo: áo trắng/guốc mộc, gợi cảm tinh tế của Huyền chỉ từ SC-12; không thẻ chữ; không lộ Lưu sớm. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: rèm/cổng. Ra: bước chân nối quán cà phê SC-11; cuốn sách sờn gáy chờ.
 - **Audio cue liên kết:** A10-EST phố sáng mở dần; A10-1 nhạc mỏng nâng ở bước chân rồi hạ; không sting chặng.
 - **Trang phục/khóa riêng:** Chuyển tiếp SC-10–11: áo dài trắng ngắn dần, guốc mộc, chưa son đỏ/ôm eo/cao gót; Huyền tròn 20 tuổi, đổi áo ở SC-12.
@@ -338,7 +338,7 @@
     - G4 [hold] Huyền bước vào tiệm may, guốc mộc để lại ngoài cửa như phần đời cũ. Reveal cue: T052. Crop provisional từ `PG11`: `[72, 46, 100, 85]` → `SC11-P1-G4`.
 - **Eye path:** Hai mặt → tay xoay tách → giày/guốc → cửa tiệm may.
 - **Mute test:** Tắt tiếng vẫn thấy lời rủ, do dự, rồi lựa chọn bằng bước chân.
-- **Blind spots / director review:** Gợi cảm chỉ ở vẻ trưởng thành/son/giày, không phô thân; bạn gái không caricature. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Gợi cảm chỉ ở vẻ trưởng thành/son/giày, không phô thân; bạn gái không caricature. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: tách cà phê. Ra: guốc mộc ngoài tiệm may, gương SC-12.
 - **Audio cue liên kết:** A11-EST quán cà phê xa; A11-1 tách chạm khẽ, hạ ở T051; bước chân land T052.
 - **Trang phục/khóa riêng:** SC-11 chuyển tiếp áo trắng/guốc mộc; GĐ2 áo hồng ôm eo + giày cao gót từ SC-12–21; SC-21 vải gấm cưới là vật chứng, Huyền chưa mặc áo cưới.
@@ -360,7 +360,7 @@
     - G3 [evidence/hold] Huyền bước qua phố, Quý nhỏ hậu cảnh; cửa nhà cô xa hé sáng, bóng người cầm sách chưa rõ. Reveal cue: T056. Crop provisional từ `PG12`: `[56, 40, 100, 85]` → `SC12-P1-G3`.
 - **Eye path:** Gương Huyền → Quý sau cột → Huyền đi qua, cửa nhà hé.
 - **Mute test:** Tắt tiếng vẫn thấy cô đổi đời còn Quý vẫn đứng sai chỗ.
-- **Blind spots / director review:** Gợi cảm tinh tế trưởng thành: eo/son/gót đủ, camera không cắt vụn thân thể; Quý hài nhưng không lố. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Gợi cảm tinh tế trưởng thành: eo/son/gót đủ, camera không cắt vụn thân thể; Quý hài nhưng không lố. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: gương tiệm may. Ra: cửa nhà mở, Lưu xuất hiện SC-13.
 - **Audio cue liên kết:** A12-EST tiệm may/phố xa; A12-1 nhạc sáng mỏng ở T053, cắt khô ở T054 để gag Quý rơi phẳng.
 - **Trang phục/khóa riêng:** GĐ2 áo hồng ôm eo tinh tế SC-12–21, giày cao gót từ SC-12; SC-21 vải gấm cưới là vật chứng, Huyền chưa mặc áo cưới.
@@ -382,7 +382,7 @@
     - G3 [evidence/hold] Hai người hai đầu bàn trà, các cắt nhỏ trong cùng ô cho thấy ghế/sách/trà lặp lại và khoảng cách hẹp dần. Reveal cue: T060–T061. Crop provisional từ `PG13`: `[56, 40, 100, 85]` → `SC13-P1-G3`.
 - **Eye path:** Ngưỡng cửa → mặt Lưu → bàn trà thu hẹp khoảng cách.
 - **Mute test:** Tắt tiếng vẫn thấy người lạ nghèo dần thành người quen được chờ.
-- **Blind spots / director review:** Sách không chữ; Lưu không quá đẹp kiểu tài tử; giữ thang người và lễ phép thời đại. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Sách không chữ; Lưu không quá đẹp kiểu tài tử; giữ thang người và lễ phép thời đại. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: sách sờn gáy. Ra: đèn phòng khách thu thành đèn dầu bàn sách SC-14.
 - **Audio cue liên kết:** A13-EST room tone nhà; A13-1 trà/sách khẽ lặp ở T060; không nhạc lãng mạn.
 - **Trang phục/khóa riêng:** GĐ2 áo hồng ôm eo tinh tế SC-12–21, giày cao gót từ SC-12; SC-21 vải gấm cưới là vật chứng, Huyền chưa mặc áo cưới.
@@ -404,7 +404,7 @@
     - G3 [react/hold] Cận Huyền nghe, mắt khô, nụ cười rất nhẹ; đèn ấm một phía mặt. Reveal cue: T068. Crop provisional từ `PG14`: `[56, 40, 100, 85]` → `SC14-P1-G3`.
 - **Eye path:** Bàn/đèn → tay Lưu phẳng → nụ cười Huyền.
 - **Mute test:** Tắt tiếng vẫn thấy khoảng cách thu hẹp và một lời hứa được tin.
-- **Blind spots / director review:** Gợi cảm chỉ ánh đèn/cổ tay/khoảng gần, không thân mật literal; sách không chữ. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Gợi cảm chỉ ánh đèn/cổ tay/khoảng gần, không thân mật literal; sách không chữ. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: đèn dầu/sách. Ra: đèn tắt dần, mưa đêm SC-15.
 - **Audio cue liên kết:** A14-EST phòng yên; A14-0 lặng ngắn trước T068; không nhạc tình cảm dâng.
 - **Trang phục/khóa riêng:** GĐ2 áo hồng ôm eo tinh tế SC-12–21, giày cao gót từ SC-12; SC-21 vải gấm cưới là vật chứng, Huyền chưa mặc áo cưới.
@@ -425,7 +425,7 @@
     - G2 [withhold/hold] Cận vệt sáng dưới cửa khép, bóng chân dừng rồi biến mất; bóng hai người trên vách mờ nhập một, đèn thấp dần. Reveal cue: T070. Crop provisional từ `PG15`: `[62, 0, 100, 85]` → `SC15-P1-G2`.
 - **Eye path:** Hành lang trống → tay rụt → vệt sáng dưới cửa.
 - **Mute test:** Tắt tiếng vẫn hiểu một ngưỡng cửa đã bị bước qua mà không cần phô bày.
-- **Blind spots / director review:** Trưởng thành nhưng tuyệt đối tinh tế: không giường, không cởi áo, không tư thế mời gọi; mưa không thành nhạc buồn. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Trưởng thành nhưng tuyệt đối tinh tế: không giường, không cởi áo, không tư thế mời gọi; mưa không thành nhạc buồn. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: vệt sáng dưới cửa. Ra: vệt sáng thành nắng sớm SC-16; trang trắng.
 - **Audio cue liên kết:** A15-EST mưa rất xa ở EST rồi rút hết; A15-0 im lặng ở T070; không nhạc.
 - **Trang phục/khóa riêng:** GĐ2 áo hồng ôm eo tinh tế SC-12–21, giày cao gót từ SC-12; SC-21 vải gấm cưới là vật chứng, Huyền chưa mặc áo cưới.
@@ -447,7 +447,7 @@
     - G3 [turn/hold] Cận Huyền quay sang Lưu ngoài khung, ánh mắt quyết định. Reveal cue: T073. Crop provisional từ `PG16`: `[56, 40, 100, 85]` → `SC16-P1-G3`.
 - **Eye path:** Trang trắng → mặt Huyền trong nắng → ánh mắt quyết định.
 - **Mute test:** Tắt tiếng vẫn thấy khoảng trống được tôn trọng và cô chọn bước tiếp.
-- **Blind spots / director review:** Không dấu vết gợi dục; tóc/mặt không tiều tụy; trang trắng không chữ. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Không dấu vết gợi dục; tóc/mặt không tiều tụy; trang trắng không chữ. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: trang trắng. Ra: thư gấp trong sách SC-17.
 - **Audio cue liên kết:** A16-EST sáng sớm yên; A16-1 lật trang rất khẽ ở T071; không nhạc hy vọng giả.
 - **Trang phục/khóa riêng:** GĐ2 áo hồng ôm eo tinh tế SC-12–21, giày cao gót từ SC-12; SC-21 vải gấm cưới là vật chứng, Huyền chưa mặc áo cưới.
@@ -469,7 +469,7 @@
     - G3 [evidence/hold] Cận mép lá thư thò khỏi trang sách, tay Huyền che vội nhưng muộn. Reveal cue: T076. Crop provisional từ `PG17`: `[56, 40, 100, 85]` → `SC17-P1-G3`.
 - **Eye path:** Huyền/sách → mẹ ở cửa → mép thư.
 - **Mute test:** Tắt tiếng vẫn thấy bí mật suýt lộ và câu đáp quá ngoan không xóa nghi ngờ.
-- **Blind spots / director review:** Thư không chữ; mẹ không ác quỷ hóa; không tim đập minh họa. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Thư không chữ; mẹ không ác quỷ hóa; không tim đập minh họa. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: thư trong sách. Ra: lật sách sang tiền đếm SC-18.
 - **Audio cue liên kết:** A17-EST nhà yên/đồng hồ xa; A17-1 guốc mẹ dừng trước cửa cuối T074; lặng trước T076.
 - **Trang phục/khóa riêng:** GĐ2 áo hồng ôm eo tinh tế SC-12–21, giày cao gót từ SC-12; SC-21 vải gấm cưới là vật chứng, Huyền chưa mặc áo cưới.
@@ -491,7 +491,7 @@
     - G3 [withhold/hold] Giấy hẹn không chữ cạnh tiền, mép khung tối dần; không hiện thứ Năm. Reveal cue: T082. Crop provisional từ `PG18`: `[56, 40, 100, 85]` → `SC18-P1-G3`.
 - **Eye path:** Khăn tiền → hai mặt cười → giấy hẹn tối dần.
 - **Mute test:** Tắt tiếng vẫn thấy kế hoạch nghèo mà thật, và bóng biến cố phủ lên.
-- **Blind spots / director review:** Tiền không số/chữ; không còi tàu minh họa; hy vọng không sến. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Tiền không số/chữ; không còi tàu minh họa; hy vọng không sến. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: khăn tiền. Ra: cửa phòng khách đóng, tin định hôn SC-19.
 - **Audio cue liên kết:** A18-EST phố xa; A18-1 xu/giấy khẽ khi đếm, dừng hẳn T082; không nhạc hy vọng.
 - **Trang phục/khóa riêng:** GĐ2 áo hồng ôm eo tinh tế SC-12–21, giày cao gót từ SC-12; SC-21 vải gấm cưới là vật chứng, Huyền chưa mặc áo cưới.
@@ -517,7 +517,7 @@
     - G3 [hold] Huyền chết lặng, giấy hẹn thứ Bảy trong tay bị nhà tối nuốt dần; cha đập bàn ngoài trọng tâm. Reveal cue: T092. Crop provisional từ `PG19B`: `[56, 40, 100, 85]` → `SC19-P2-G3`.
 - **Eye path:** Cha giữa → vật chứng Kim → Huyền phản kháng → câu hỏi sang mẹ → tay mẹ → giấy hẹn.
 - **Mute test:** Tắt tiếng vẫn thấy hôn nhân bị tuyên bố, con gái hỏi đúng chỗ đau, mẹ im lặng.
-- **Blind spots / director review:** Không ô tô khoe; không biến cha thành hề; hai trang vì hai chuyển cảm xúc: tuyên bố và câu hỏi về mẹ. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Không ô tô khoe; không biến cha thành hề; hai trang vì hai chuyển cảm xúc: tuyên bố và câu hỏi về mẹ. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: giấy hẹn thứ Bảy. Ra: góc khăn gấp nối lá thư chưa bóc SC-20.
 - **Audio cue liên kết:** A19-EST đồng hồ quả lắc; A19-1 đồng hồ hạ ở lặng sau T090; không tiếng ô tô/nhạc.
 - **Trang phục/khóa riêng:** GĐ2 áo hồng ôm eo tinh tế SC-12–21, giày cao gót từ SC-12; SC-21 vải gấm cưới là vật chứng, Huyền chưa mặc áo cưới.
@@ -538,7 +538,7 @@
     - G2 [evidence/hold] Lá thư Huyền chưa bóc nằm cạnh, phong bì nguyên, đèn tắt dần; giữ lặng dài. Reveal cue: T095–T096. Crop provisional từ `PG20`: `[62, 0, 100, 85]` → `SC20-P1-G2`.
 - **Eye path:** Bàn đèn trống → thư chưa bóc.
 - **Mute test:** Tắt tiếng vẫn hiểu người đã vắng và một lá thư đến muộn không cứu được hẹn.
-- **Blind spots / director review:** Vùng không đùa: không nhạc, không thơ mộng hóa, không chi tiết tự hại; giấy/thư không chữ. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Vùng không đùa: không nhạc, không thơ mộng hóa, không chi tiết tự hại; giấy/thư không chữ. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: thư chưa bóc. Ra: kéo cắt vải lạnh SC-21.
 - **Audio cue liên kết:** A20-0 không nhạc toàn cảnh, chỉ room tone và lặng 1,4s sau T094, 1,6s cuối; tiếng không lộ điều hình giấu.
 - **Trang phục/khóa riêng:** GĐ2 áo hồng ôm eo tinh tế SC-12–21, giày cao gót từ SC-12; SC-21 vải gấm cưới là vật chứng, Huyền chưa mặc áo cưới.
@@ -560,7 +560,7 @@
     - G3 [hold] Cận Huyền mắt khô dần, giơ tay cho thợ đo vải; thợ mờ phía sau vẫn làm. Reveal cue: T099–T100. Crop provisional từ `PG21`: `[56, 40, 100, 85]` → `SC21-P1-G3`.
 - **Eye path:** Vải cưới → mẹ né chạm → tay Huyền giơ đo.
 - **Mute test:** Tắt tiếng vẫn thấy thế giới cưới xin không dừng vì nỗi đau.
-- **Blind spots / director review:** Vùng không đùa; nước mắt tiết chế, không cận sobbing; vải gấm không nuốt mặt vào phụ đề. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Vùng không đùa; nước mắt tiết chế, không cận sobbing; vải gấm không nuốt mặt. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: sách Lưu/vải cưới. Ra: vải thành xe hoa SC-22.
 - **Audio cue liên kết:** A21-EST kéo cắt vải đều; A21-1 kéo tiếp tục qua “Con nín”; không nhạc.
 - **Trang phục/khóa riêng:** GĐ2 áo hồng ôm eo tinh tế SC-12–21, giày cao gót từ SC-12; SC-21 vải gấm cưới là vật chứng, Huyền chưa mặc áo cưới.
@@ -581,7 +581,7 @@
     - G2 [hold] Bánh xe lăn qua vệt nắng, cổng khép lại phía sau, pháo giấy rơi xuống gạch. Reveal cue: T102. Crop provisional từ `PG22`: `[62, 0, 100, 85]` → `SC22-P1-G2`.
 - **Eye path:** Cổng/xe hoa → bánh xe/cổng khép.
 - **Mute test:** Tắt tiếng vẫn thấy lễ lớn đưa một cô dâu im lặng rời nhà.
-- **Blind spots / director review:** Không nhạc cưới vui; không thẻ chữ; áo gấm đẹp nhưng mặt không rạng rỡ giả. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Không nhạc cưới vui; không thẻ chữ; áo gấm đẹp nhưng mặt không rạng rỡ giả. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: vải cưới. Ra: tiếng khách chúc SC-23.
 - **Audio cue liên kết:** A22-EST pháo ngắn xa, tắt trước T102; A22-0 lặng 0,6s trước câu kết.
 - **Trang phục/khóa riêng:** GĐ3 áo gấm đỏ rượu lấy chồng, đẹp điềm tĩnh, gợi cảm tinh tế.
@@ -603,7 +603,7 @@
     - G3 [hold] Cận Huyền mắt khô nhìn đúng một điểm trên sàn, tà gấm quét bụi, khách mờ quanh. Reveal cue: T106. Crop provisional từ `PG23`: `[58, 50, 100, 85]` → `SC23-P1-G3`.
 - **Eye path:** Khách/Kim → tay Kim chỉ → điểm sàn của Huyền.
 - **Mute test:** Tắt tiếng vẫn thấy cô dâu bị trưng bày và tự rút khỏi tiệc.
-- **Blind spots / director review:** Không làm Huyền cười hạnh phúc; răng vàng/ly rượu không caricature; gợi cảm chỉ áo gấm ôm eo tinh tế. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Không làm Huyền cười hạnh phúc; răng vàng/ly rượu không caricature; gợi cảm chỉ áo gấm ôm eo tinh tế. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: ly rượu cưới. Ra: điểm sàn nối sàn nhà Kim trống SC-24.
 - **Audio cue liên kết:** A23-EST chúc tụng/ly chạm xa; A23-1 tiếng tiệc hạ dần tới gần im ở T106.
 - **Trang phục/khóa riêng:** GĐ3 áo gấm đỏ rượu lấy chồng, đẹp điềm tĩnh, gợi cảm tinh tế.
@@ -625,7 +625,7 @@
     - G3 [evidence/hold] Bàn trang điểm và ghế tiếp khách trống ban ngày, đèn hội bật dần phía sau. Reveal cue: T110. Crop provisional từ `PG24`: `[56, 40, 100, 85]` → `SC24-P1-G3`.
 - **Eye path:** Kim ở cửa → mặt Huyền → ghế trống/đèn hội.
 - **Mute test:** Tắt tiếng vẫn thấy “bà hoàng” bị đặt trong phòng trưng bày trống.
-- **Blind spots / director review:** Không biến người hầu thành nền vô danh quá mức; nhà sang nhưng lạnh; trang phục giai đoạn lấy chồng. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Không biến người hầu thành nền vô danh quá mức; nhà sang nhưng lạnh; trang phục giai đoạn lấy chồng. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: ghế trống. Ra: đèn phòng khách SC-25.
 - **Audio cue liên kết:** A24-EST quạt máy đều xuyên cảnh; A24-1 ly khách vọng rất xa cuối T110, không mở hội thật.
 - **Trang phục/khóa riêng:** GĐ3 áo dài phu nhân ôm eo sang tông đỏ rượu/tối tiếp khách (SC-25–32, không mặc lại áo cưới gấm), gợi cảm tinh tế trưởng thành.
@@ -647,7 +647,7 @@
     - G3 [withhold] Bóng người khách mới ở cửa, Kim quay lại hạ giọng, chưa lộ mặt Tân. Reveal cue: T113. Crop provisional từ `PG25`: `[56, 40, 100, 85]` → `SC25-P1-G3`.
 - **Eye path:** Kim/Huyền → mắt khách/tay ly → bóng ở cửa.
 - **Mute test:** Tắt tiếng vẫn thấy vợ bị trưng bày và một quyền lực mới bước vào.
-- **Blind spots / director review:** Gợi cảm tinh tế trưởng thành, không hở hang/tư thế mời; khách không lewd caricature. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Gợi cảm tinh tế trưởng thành, không hở hang/tư thế mời; khách không lewd caricature. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: ly rượu/tay lạnh. Ra: bóng cửa thành Tân SC-26.
 - **Audio cue liên kết:** A25-EST nhạc phòng khách rất nhỏ + ly chạm; A25-1 nhạc hạ một nhịp ở T113, không sting.
 - **Trang phục/khóa riêng:** GĐ3 áo dài phu nhân ôm eo sang tông đỏ rượu/tối tiếp khách (SC-25–32, không mặc lại áo cưới gấm), gợi cảm tinh tế trưởng thành.
@@ -669,7 +669,7 @@
     - G3 [evidence/hold] Cận mắt Tân liếc nhẫn, ly, rồi về Huyền như nhẩm giá; tay Huyền siết ly. Reveal cue: T116. Crop provisional từ `PG26`: `[56, 40, 100, 85]` → `SC26-P1-G3`.
 - **Eye path:** Kim phục vụ Tân → hai ánh mắt → nhẫn/ly/tay siết.
 - **Mute test:** Tắt tiếng vẫn thấy tiền quyền và ham muốn cùng định giá Huyền.
-- **Blind spots / director review:** Tân hào hoa không anh hùng hóa; gợi cảm ở ánh mắt/khoảng cách, không phô thân. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Tân hào hoa không anh hùng hóa; gợi cảm ở ánh mắt/khoảng cách, không phô thân. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: nhẫn kim cương của Tân. Ra: mắt Tân nối ghế bị kéo SC-27.
 - **Audio cue liên kết:** A26-EST nhạc phòng khách tiếp nối, hạ dưới thoại; A26-1 ly chạm khẽ; không nhạc tán tỉnh.
 - **Trang phục/khóa riêng:** GĐ3 áo dài phu nhân ôm eo sang tông đỏ rượu/tối tiếp khách (SC-25–32, không mặc lại áo cưới gấm), gợi cảm tinh tế trưởng thành.
@@ -692,7 +692,7 @@
     - G4 [hold] Kim lùi ra khỏi khung hài lòng, Tân nâng ly cảm ơn như với người phục vụ; ghế ở giữa. Reveal cue: T121. Crop provisional từ `PG27`: `[72, 46, 100, 85]` → `SC27-P1-G4`.
 - **Eye path:** Rèm/khe nhìn → tay Kim trên ghế → ghế kéo sát → Kim lùi.
 - **Mute test:** Tắt tiếng vẫn thấy chồng tự tay đặt vợ cạnh người đàn ông khác.
-- **Blind spots / director review:** Gợi cảm tinh tế: cổ tay/tà áo/khoảng sát, không thân mật; ghế là vật chứng chính. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Gợi cảm tinh tế: cổ tay/tà áo/khoảng sát, không thân mật; ghế là vật chứng chính. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: chiếc ghế. Ra: ghế cạnh Tân nối bàn cà phê SC-28.
 - **Audio cue liên kết:** A27-EST tiệc xa sau rèm; A27-1 chân ghế rít land T120; không nhạc.
 - **Trang phục/khóa riêng:** GĐ3 áo dài phu nhân ôm eo sang tông đỏ rượu/tối tiếp khách (SC-25–32, không mặc lại áo cưới gấm), gợi cảm tinh tế trưởng thành.
@@ -714,7 +714,7 @@
     - G3 [hold/withhold] Cận Huyền nụ cười tắt dần, tách cà phê còn nguyên, rèm ren khép mờ phía sau. Reveal cue: T128. Crop provisional từ `PG28`: `[56, 40, 100, 85]` → `SC28-P1-G3`.
 - **Eye path:** Bàn/tay → hai mặt đối đáp → tách nguội/rèm khép.
 - **Mute test:** Tắt tiếng vẫn thấy tán tỉnh, cô mềm lòng, rồi một cánh rèm khép lại.
-- **Blind spots / director review:** Trưởng thành tinh tế: tay/ánh mắt/rèm, không giường/thân thể; Tân không lãng mạn hóa. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Trưởng thành tinh tế: tay/ánh mắt/rèm, không giường/thân thể; Tân không lãng mạn hóa. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: rèm ren/tách cà phê. Ra: nụ cười thật nối Kim khoe SC-29.
 - **Audio cue liên kết:** A28-EST quán xa/thìa tách; A28-1 âm quán hạ dần ở T128; không nhạc lãng mạn.
 - **Trang phục/khóa riêng:** GĐ3 áo dài phu nhân ôm eo sang tông đỏ rượu/tối tiếp khách (SC-25–32, không mặc lại áo cưới gấm), gợi cảm tinh tế trưởng thành.
@@ -735,7 +735,7 @@
     - G2 [react/hold] Hai bà vợ/khách liếc nhau sau lưng Kim, môi mím; Kim không thấy. Reveal cue: T130–T131. Crop provisional từ `PG29`: `[62, 0, 100, 85]` → `SC29-P1-G2`.
 - **Eye path:** Kim giữa khung → ánh mắt sau lưng.
 - **Mute test:** Tắt tiếng vẫn thấy người khoe là người biết cuối cùng.
-- **Blind spots / director review:** Không cười nhạo Huyền; tin đồn nằm ở ánh mắt, không thì thầm chữ. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Không cười nhạo Huyền; tin đồn nằm ở ánh mắt, không thì thầm chữ. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: ly rượu Kim. Ra: ánh mắt khách nối quà/nữ trang SC-30.
 - **Audio cue liên kết:** A29-EST cười khách/ly chạm; A29-0 cười tắt dần sau T130, “Rộng thật” rơi vào lặng.
 - **Trang phục/khóa riêng:** GĐ3 áo dài phu nhân ôm eo sang tông đỏ rượu/tối tiếp khách (SC-25–32, không mặc lại áo cưới gấm), gợi cảm tinh tế trưởng thành.
@@ -757,7 +757,7 @@
     - G3 [evidence/hold] Dòng lề vở bị gạch mạnh, ngòi bút dừng, giấy rách nhẹ; chữ không đọc được. Reveal cue: T134. Crop provisional từ `PG30`: `[56, 40, 100, 85]` → `SC30-P1-G3`.
 - **Eye path:** Quà/vòng → mặt gương → bút gạch.
 - **Mute test:** Tắt tiếng vẫn thấy hào nhoáng biến thành tự vấn và một dòng bị xóa.
-- **Blind spots / director review:** Gương không gợi dục; chữ vở không đọc; ô tô phanh không minh họa bằng hình xe. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Gương không gợi dục; chữ vở không đọc; ô tô phanh không minh họa bằng hình xe. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: vòng ngọc/lề vở. Ra: ngòi bút dừng nối lá thư SC-31.
 - **Audio cue liên kết:** A30-EST nhạc hội xa tắt dần; A30-0 im lặng trước T133; không phanh xe phóng đại.
 - **Trang phục/khóa riêng:** GĐ3 áo dài phu nhân ôm eo sang tông đỏ rượu/tối tiếp khách (SC-25–32, không mặc lại áo cưới gấm), gợi cảm tinh tế trưởng thành.
@@ -783,7 +783,7 @@
     - G3 [evidence/hold] Kim đọc lại, gấp thư làm tư bỏ túi áo, đứng dậy đi thẳng, giày nện nền gạch hoa. Reveal cue: T138. Crop provisional từ `PG31B`: `[56, 40, 100, 85]` → `SC31-P2-G3`.
 - **Eye path:** Kim gõ bàn → flashback cười/về muộn → lệnh canh thư → phong bì gấp tư.
 - **Mute test:** Tắt tiếng vẫn thấy nghi ngờ tích tụ thành cơ chế canh thư rồi bằng chứng tới tay chồng.
-- **Blind spots / director review:** Flashback khác nhiệt màu nhẹ nhưng cùng master sạch; thư không chữ; không lộ Tân trong flashback; hai trang vì nghi ngờ và bằng chứng. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Flashback khác nhiệt màu nhẹ nhưng cùng master sạch; thư không chữ; không lộ Tân trong flashback; hai trang vì nghi ngờ và bằng chứng. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: lá thư/lề vở bị gạch. Ra: thư gấp tư trong túi nối đối đầu SC-32.
 - **Audio cue liên kết:** A31-EST nhà yên/đồng hồ xa; A31-1 cười quán cà phê rất xa trong T135.1 rồi cắt; A31-2 giấy xé/gấp land T137–T138, không sting.
 - **Trang phục/khóa riêng:** GĐ3 áo dài phu nhân ôm eo sang tông đỏ rượu/tối tiếp khách (SC-25–32, không mặc lại áo cưới gấm), gợi cảm tinh tế trưởng thành.
@@ -810,7 +810,7 @@
     - G3 [hold] Ghế trống và lá thư gấp tư trên bàn trang điểm ở lại, hai người đã tách hai phía. Reveal cue: T144 (giữ cuối). Crop provisional từ `PG32B`: `[56, 40, 100, 85]` → `SC32-P2-G3`.
 - **Eye path:** Thư/gương → ghế trống → mặt Huyền → hold T142.1 → cửa bếp → Huyền một mình.
 - **Mute test:** Tắt tiếng vẫn thấy chồng dùng ghế đặt vợ cạnh khách, nay ghế trống chia hai người và cô bị đẩy xuống bếp.
-- **Blind spots / director review:** T142.1 dài: không cắt vụn, không mưa literal, không phá tường bằng chữ; hai trang vì đối đầu và phán quyết; Kim không bạo lực thể xác. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** T142.1 dài: không cắt vụn, không mưa literal, không phá tường bằng chữ; hai trang vì đối đầu và phán quyết; Kim không bạo lực thể xác. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: thư gấp tư/ghế SC-27. Ra: ánh bếp/chổi tre SC-33.
 - **Audio cue liên kết:** A32-0 không nhạc toàn cảnh; A32-1 lặng 1,2s sau T142, room tone mỏng suốt T142.1; chổi tre rất khẽ cuối T144.
 - **Trang phục/khóa riêng:** GĐ3 áo dài phu nhân ôm eo sang tông đỏ rượu/tối tiếp khách (SC-25–32, không mặc lại áo cưới gấm), gợi cảm tinh tế trưởng thành.
@@ -832,7 +832,7 @@
     - G3 [hold] Cổng nhà mẹ đẻ nhìn qua song, đóng kín; Huyền chỉ là bóng nhỏ ngoài cổng trong tưởng tượng bị cắt nửa khung. Reveal cue: T146 (cuối). Crop provisional từ `PG33`: `[56, 40, 100, 85]` → `SC33-P1-G3`.
 - **Eye path:** Chổi/áo lụa → cửa đóng → cổng đóng.
 - **Mute test:** Tắt tiếng vẫn thấy cô bị giáng xuống bếp và mọi cửa đều khép.
-- **Blind spots / director review:** Áo nâu vẫn đẹp/phẩm giá, không lọ lem caricature; tay phồng tiết chế. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Áo nâu vẫn đẹp/phẩm giá, không lọ lem caricature; tay phồng tiết chế. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: chổi/áo lụa. Ra: tiếng bát canh SC-34.
 - **Audio cue liên kết:** A33-EST room tone bếp/chổi tre; A33-1 nhạc khiêu vũ vọng rất xa sau cửa, không dâng buồn.
 - **Trang phục/khóa riêng:** GĐ4 áo nâu con sen/đi đường, tóc búi gọn, mệt tăng dần nhưng đẹp/phẩm giá.
@@ -854,7 +854,7 @@
     - G3 [evidence/hold] Bát canh nguội dần trên mâm, Huyền quay lưng nhìn cửa bếp hé sáng; quyết định tìm Tân chưa nói thành lời. Reveal cue: T149. Crop provisional từ `PG34`: `[58, 50, 100, 85]` → `SC34-P1-G3`.
 - **Eye path:** Ngày lặp/mệt → bát canh được đẩy về → cửa bếp hé sáng.
 - **Mute test:** Tắt tiếng vẫn thấy nhiều tuần nhẫn nhục, một lòng tốt bị từ chối vì sợ, rồi lối ra duy nhất hé sáng.
-- **Blind spots / director review:** Cảnh 34 cập nhật mệt mỏi: quầng mắt/vai trĩu nhẹ, không bệnh tật, không mất phẩm giá; người hầu không nền. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Cảnh 34 cập nhật mệt mỏi: quầng mắt/vai trĩu nhẹ, không bệnh tật, không mất phẩm giá; người hầu không nền. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: bát canh. Ra: cửa bếp hé sáng nối cửa nhà Tân SC-35.
 - **Audio cue liên kết:** A34-EST bếp lặng/nước nhỏ giọt; A34-1 bát đặt xuống gần và ấm, nhạc phòng khách xa tắt dần ở T149.
 - **Trang phục/khóa riêng:** GĐ4 áo nâu con sen/đi đường, tóc búi gọn, mệt tăng dần nhưng đẹp/phẩm giá.
@@ -876,7 +876,7 @@
     - G3 [hold] Cận mắt Huyền hạ xuống, nhắc lời hứa như đưa bằng chứng; Tân ngoài trọng tâm. Reveal cue: T152. Crop provisional từ `PG35`: `[56, 40, 100, 85]` → `SC35-P1-G3`.
 - **Eye path:** Nhà kín/Huyền nhỏ → khe cửa/tay bám → mắt hạ.
 - **Mute test:** Tắt tiếng vẫn thấy cô cầu cứu và cánh cửa chỉ hé đủ để từ chối.
-- **Blind spots / director review:** Không làm Huyền van xin lố; áo nâu mệt nhưng đẹp; Tân không anh hùng. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Không làm Huyền van xin lố; áo nâu mệt nhưng đẹp; Tân không anh hùng. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: cửa nhà Tân. Ra: im lặng cắt sang phòng khách Tân SC-36.
 - **Audio cue liên kết:** A35-EST phố xa; A35-1 gõ cửa land sau T150, lặng 0,7s không đáp; không nhạc.
 - **Trang phục/khóa riêng:** GĐ4 áo nâu con sen/đi đường, tóc búi gọn, mệt tăng dần nhưng đẹp/phẩm giá.
@@ -898,7 +898,7 @@
     - G3 [react/evidence] Tân nhún vai cười nhẹ, tay mở ngăn kéo lấy hộp nhẫn hé mở. Reveal cue: T155–T156. Crop provisional từ `PG36`: `[56, 40, 100, 85]` → `SC36-P1-G3`.
 - **Eye path:** Hai đầu bàn/vali → mặt Huyền → ngăn kéo/hộp nhẫn.
 - **Mute test:** Tắt tiếng vẫn thấy người tình lùi, cô hỏi thẳng, hắn chuẩn bị trả tiền.
-- **Blind spots / director review:** Không biến Tân thành hề; hộp nhẫn chưa mở để dành SC-37. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Không biến Tân thành hề; hộp nhẫn chưa mở để dành SC-37. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: hộp nhẫn hé. Ra: nhẫn trên bàn SC-37.
 - **Audio cue liên kết:** A36-EST đồng hồ/room tone lạnh; A36-1 ngăn kéo land T156; không nhạc.
 - **Trang phục/khóa riêng:** GĐ4 áo nâu con sen/đi đường, tóc búi gọn, mệt tăng dần nhưng đẹp/phẩm giá.
@@ -919,7 +919,7 @@
     - G2 [turn/hold] Tay Huyền đẩy thẳng hai nhẫn về phía Tân, nhẫn dừng ở mép hắn; mặt cô chỉ một phần rìa khung, mắt khô. Reveal cue: T158. Crop provisional từ `PG37`: `[62, 0, 100, 85]` → `SC37-P1-G2`.
 - **Eye path:** Nhẫn đặt xuống → nhẫn trượt trả.
 - **Mute test:** Tắt tiếng vẫn hiểu một vụ trả giá bị từ chối.
-- **Blind spots / director review:** Nhẫn không thành quảng cáo trang sức; giấy không chữ; tay đúng giải phẫu. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Nhẫn không thành quảng cáo trang sức; giấy không chữ; tay đúng giải phẫu. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: hai nhẫn. Ra: ánh kim cương tắt, mưa đêm SC-38.
 - **Audio cue liên kết:** A37-1 nhẫn chạm gỗ khẽ hai lần: đặt xuống và trượt về; A37-0 không nhạc.
 - **Trang phục/khóa riêng:** GĐ4 áo nâu con sen/đi đường, tóc búi gọn, mệt tăng dần nhưng đẹp/phẩm giá.
@@ -941,7 +941,7 @@
     - G3 [hold] Cổng nhà Kim từ xa, cửa bếp là lối duy nhất sáng yếu. Reveal cue: T161. Crop provisional từ `PG38`: `[56, 40, 100, 85]` → `SC38-P1-G3`.
 - **Eye path:** Ngưỡng cửa → phố mưa → cổng bếp.
 - **Mute test:** Tắt tiếng vẫn thấy kiêu hãnh không mua được nơi trú.
-- **Blind spots / director review:** Mưa không gợi thân thể qua áo ướt; không lãng mạn hóa khổ. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Mưa không gợi thân thể qua áo ướt; không lãng mạn hóa khổ. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: áo ướt/cửa bếp. Ra: xó bếp tối hơn SC-39.
 - **Audio cue liên kết:** A38-EST mưa như không gian ở EST, không dâng theo câu buồn; A38-1 mưa hạ ở T161.
 - **Trang phục/khóa riêng:** GĐ4 áo nâu con sen/đi đường, tóc búi gọn, mệt tăng dần nhưng đẹp/phẩm giá.
@@ -962,7 +962,7 @@
     - G2 [turn/hold] Gương mờ: mặt vẫn đẹp, gầy và buồn hơn, mắt sâu; cô nói với bóng mình, lưng thẳng dần. Reveal cue: T163. Crop provisional từ `PG39`: `[62, 0, 100, 85]` → `SC39-P1-G2`.
 - **Eye path:** Cửa bếp/bóng dài → gương mờ/mặt quyết tâm.
 - **Mute test:** Tắt tiếng vẫn thấy cô từ co ro chuyển sang quyết đi.
-- **Blind spots / director review:** Gương mờ không ma mị; mệt/gầy tiết chế, phẩm giá giữ nguyên. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Gương mờ không ma mị; mệt/gầy tiết chế, phẩm giá giữ nguyên. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: gương mờ. Ra: hộp gỗ hồi môn SC-40.
 - **Audio cue liên kết:** A39-EST nước nhỏ giọt; A39-0 nhỏ giọt dừng cuối T163; không nhạc.
 - **Trang phục/khóa riêng:** GĐ4 áo nâu con sen/đi đường, tóc búi gọn, mệt tăng dần nhưng đẹp/phẩm giá.
@@ -984,7 +984,7 @@
     - G3 [hold] Xấp tiền và vé tàu không chữ trên quầy, kiềng đã nằm phía bên kia cân; cô đếm tiền hai lần cất ngực áo. Reveal cue: T166. Crop provisional từ `PG40`: `[56, 40, 100, 85]` → `SC40-P1-G3`.
 - **Eye path:** Hộp hồi môn → quầy cân → tiền/vé.
 - **Mute test:** Tắt tiếng vẫn thấy quá khứ hôn nhân bị bán lấy đường đi.
-- **Blind spots / director review:** Tiền/vé không số chữ; không biến tiệm vàng thành kho báu. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Tiền/vé không số chữ; không biến tiệm vàng thành kho báu. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: kiềng/vé tàu. Ra: ga Sài Gòn SC-41.
 - **Audio cue liên kết:** A40-EST tiếng cân/phố ngoài cửa; A40-1 cân leng keng land T165; không nhạc quyết liệt.
 - **Trang phục/khóa riêng:** GĐ4 áo nâu con sen/đi đường, tóc búi gọn, mệt tăng dần nhưng đẹp/phẩm giá.
@@ -1006,7 +1006,7 @@
     - G3 [evidence/hold] Ngẩng lên khung cửa sổ gác hai: bàn tay vội kéo sập rèm, Huyền nhỏ dưới phố. Reveal cue: T170. Crop provisional từ `PG41`: `[56, 40, 100, 85]` → `SC41-P1-G3`.
 - **Eye path:** Đám đông/hỏi đường → cửa sơn xanh → rèm gác hai kéo sập.
 - **Mute test:** Tắt tiếng vẫn thấy hành trình dài kết thúc bằng một tấm rèm.
-- **Blind spots / director review:** Không lộ mặt Tân; rèm không chữ/biển hiệu; Huyền mệt nhưng đẹp. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Không lộ mặt Tân; rèm không chữ/biển hiệu; Huyền mệt nhưng đẹp. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: rèm kéo. Ra: phố đêm không lối SC-42.
 - **Audio cue liên kết:** A41-EST ga/phố Sài Gòn xa rút dần; A41-1 rèm vải kéo land T170; không nhạc hành trình.
 - **Trang phục/khóa riêng:** GĐ4 áo nâu con sen/đi đường, tóc búi gọn, mệt tăng dần nhưng đẹp/phẩm giá.
@@ -1027,7 +1027,7 @@
     - G2 [withhold] Bóng người đàn bà chủ nhà trọ ở ngưỡng cửa sáng ấm phía xa, mặt chưa rõ, tay mở cửa. Reveal cue: T172. Crop provisional từ `PG42`: `[62, 0, 100, 85]` → `SC42-P1-G2`.
 - **Eye path:** Phố rộng/Huyền nhỏ → cửa ấm xa.
 - **Mute test:** Tắt tiếng vẫn thấy không còn đường lui và một cửa lạ mở ra.
-- **Blind spots / director review:** Vùng không đùa: không nhạc, không gợi dục, không thẻ chữ; mệt không thành thảm hại. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Vùng không đùa: không nhạc, không gợi dục, không thẻ chữ; mệt không thành thảm hại. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: túi vải rỗng. Ra: bàn cơm nóng SC-43.
 - **Audio cue liên kết:** A42-EST phố đêm thưa; A42-0 lặng trước T171, không nhạc; xe kéo xa dần.
 - **Trang phục/khóa riêng:** GĐ4 áo nâu con sen/đi đường, tóc búi gọn, mệt tăng dần nhưng đẹp/phẩm giá.
@@ -1052,7 +1052,7 @@
     - G2 [withhold/hold] Cận Huyền nhìn bộ áo rất lâu, mưa ngoài mái tôn, đèn trong sáng; chưa chạm áo. Reveal cue: T178 (cuối). Crop provisional từ `PG43B`: `[62, 0, 100, 85]` → `SC43-P2-G2`.
 - **Eye path:** Cơm nóng → sổ nợ → bà chủ đanh lại → áo/son chờ → mắt Huyền.
 - **Mute test:** Tắt tiếng vẫn thấy lòng tốt biến thành nợ và một bộ áo chờ cô bước vào.
-- **Blind spots / director review:** Hai trang vì hai chuyển: cứu giúp thành nợ, nợ thành lựa chọn bị ép; sổ không chữ/số; không gợi dục. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Hai trang vì hai chuyển: cứu giúp thành nợ, nợ thành lựa chọn bị ép; sổ không chữ/số; không gợi dục. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: sổ nợ/áo mới. Ra: ngòi bút ghi sổ SC-44.
 - **Audio cue liên kết:** A43-EST quạt giấy/bát đũa ấm; A43-1 quạt dừng ở T178; mưa mái tôn chỉ nền xa, không nhạc.
 - **Trang phục/khóa riêng:** GĐ4 áo nâu; áo dài mới/son chỉ đặt trước mặt, chưa mặc.
@@ -1078,7 +1078,7 @@
     - G3 [hold] Huyền ngồi thẳng mệt mỏi bên sổ đã khép, đèn đỏ dịu, không khách; giá rõ mà đau. Reveal cue: T183. Crop provisional từ `PG44B`: `[56, 40, 100, 85]` → `SC44-P2-G3`.
 - **Eye path:** Huyền liệt kê → sổ bà chủ → echo mẹ khâu → quyết định tên thật → ngòi bút → sổ khép.
 - **Mute test:** Tắt tiếng vẫn thấy cô bị định giá nhiều lần, mẹ im lặng được bà chủ nói thay, và một tên khác bị ghi.
-- **Blind spots / director review:** Cảnh 44 cập nhật mệt mỏi + T180.1; echo mẹ không thành ma, không chữ trong sổ, không gợi dục/khách; hai trang vì định giá và ghi tên. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Cảnh 44 cập nhật mệt mỏi + T180.1; echo mẹ không thành ma, không chữ trong sổ, không gợi dục/khách; hai trang vì định giá và ghi tên. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: sổ nợ/ngòi bút. Ra: nét bút nối trang vở SC-45.
 - **Audio cue liên kết:** A44-EST room tone/ngòi bút; A44-1 tiếng kim/kéo rất xa chỉ echo ở T180.1 rồi cắt; A44-2 ngòi bút land T182; không nhạc.
 - **Trang phục/khóa riêng:** GĐ5 áo dài đèn đỏ ôm eo làng chơi, phấn son tăng dần SC-47, mệt rõ SC-49, luôn đẹp/phẩm giá.
@@ -1099,7 +1099,7 @@
     - G2 [evidence/hold] Cận tay dừng trên dòng viết không đọc được, khăn phủ gương mờ phía sau; giữ nguyên khung lặng cuối. Reveal cue: T184 (cuối). Crop provisional từ `PG45`: `[62, 0, 100, 85]` → `SC45-P1-G2`.
 - **Eye path:** Phòng/gương phủ → tay viết dừng.
 - **Mute test:** Tắt tiếng vẫn hiểu cô từ chối nhìn mình và chỉ giữ được một dòng thật.
-- **Blind spots / director review:** Vùng không đùa: không nhạc/gợi dục/khách; chữ vở không đọc; đèn đỏ dịu không neon rẻ. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Vùng không đùa: không nhạc/gợi dục/khách; chữ vở không đọc; đèn đỏ dịu không neon rẻ. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: trang vở/gương phủ. Ra: tiếng chén khách xâm nhập SC-46.
 - **Audio cue liên kết:** A45-0 không nhạc; A45-1 ngòi bút dừng, lặng 1,6s bắt buộc; nhạc/ly ngoài phòng chỉ rất xa rồi rút.
 - **Trang phục/khóa riêng:** GĐ5 áo dài đèn đỏ ôm eo làng chơi, phấn son tăng dần SC-47, mệt rõ SC-49, luôn đẹp/phẩm giá.
@@ -1121,7 +1121,7 @@
     - G3 [hold] Khách ngồi lại tới khuya, ra về tránh mắt nhau; Huyền không ở trung tâm khung. Reveal cue: T188–T189. Crop provisional từ `PG46`: `[56, 40, 100, 85]` → `SC46-P1-G3`.
 - **Eye path:** Dãy khách → ông đạo mạo/ấm trà → khách tránh mắt.
 - **Mute test:** Tắt tiếng vẫn thấy đạo đức giả của khách mà không cần phô bày Huyền.
-- **Blind spots / director review:** Châm biếm chỉ nhắm khách; không gợi dục, không cười trên Huyền; đồng hồ không số. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Châm biếm chỉ nhắm khách; không gợi dục, không cười trên Huyền; đồng hồ không số. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: ấm trà. Ra: nụ cười gương SC-47.
 - **Audio cue liên kết:** A46-EST chén/cười khàn xa; A46-1 cười tắt ở T189 “Tiện thật” phẳng; không nhạc hài.
 - **Trang phục/khóa riêng:** GĐ5 áo dài đèn đỏ ôm eo làng chơi, phấn son tăng dần SC-47, mệt rõ SC-49, luôn đẹp/phẩm giá.
@@ -1143,7 +1143,7 @@
     - G3 [evidence/transition] Sổ nợ trao tay ngoài khung, cửa sổ/ga mờ phía sau; Huyền áo đèn đỏ ôm eo mệt mỏi quay về Hà Nội. Reveal cue: T192. Crop provisional từ `PG47`: `[56, 40, 100, 85]` → `SC47-P1-G3`.
 - **Eye path:** Bà chủ/gương → nụ cười mắt không cười → sổ nợ/ga mờ.
 - **Mute test:** Tắt tiếng vẫn thấy mặt nạ nghề khớp và cô bị chuyển về thành phố cũ.
-- **Blind spots / director review:** Gợi cảm tinh tế: cổ áo/son/gương, không hở hang; mệt tăng dần. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Gợi cảm tinh tế: cổ áo/son/gương, không hở hang; mệt tăng dần. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: gương/nụ cười. Ra: ba đồng tiền SC-48.
 - **Audio cue liên kết:** A47-EST nắp hộp phấn; A47-1 hộp phấn đóng, nền ga ngắn cuối T192; không nhạc buồn.
 - **Trang phục/khóa riêng:** GĐ5 áo dài đèn đỏ ôm eo làng chơi, phấn son tăng dần SC-47, mệt rõ SC-49, luôn đẹp/phẩm giá.
@@ -1164,7 +1164,7 @@
     - G2 [hold] Ngòi bút bà chủ biên dòng mới vào sổ, ba đồng nhỏ dần, cửa phòng khép không khóa. Reveal cue: T194. Crop provisional từ `PG48`: `[62, 0, 100, 85]` → `SC48-P1-G2`.
 - **Eye path:** Tay đếm/ba đồng → ngòi bút sổ nợ.
 - **Mute test:** Tắt tiếng vẫn thấy làm bao nhiêu cũng bị nợ nuốt.
-- **Blind spots / director review:** Không áo trễ vai gợi dục; tiền/sổ không số chữ; mệt nhưng đẹp. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Không áo trễ vai gợi dục; tiền/sổ không số chữ; mệt nhưng đẹp. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: ba đồng/sổ nợ. Ra: gương mệt mỏi SC-49.
 - **Audio cue liên kết:** A48-EST tiền đồng khẽ; A48-1 đồng đặt xuống ba lần, ngòi bút khép cảnh; không nhạc.
 - **Trang phục/khóa riêng:** GĐ5 áo dài đèn đỏ ôm eo làng chơi, phấn son tăng dần SC-47, mệt rõ SC-49, luôn đẹp/phẩm giá.
@@ -1186,7 +1186,7 @@
     - G3 [hold] Bà chủ đi qua liếc nhìn không dừng; Huyền gấp khăn đứng dậy, sổ nợ mờ trên bàn. Reveal cue: T197. Crop provisional từ `PG49`: `[58, 50, 100, 85]` → `SC49-P1-G3`.
 - **Eye path:** Đêm–sáng lặp → mặt gương hỏi → bà chủ đi qua/Huyền đứng dậy.
 - **Mute test:** Tắt tiếng vẫn thấy kiệt sức tích tụ và không được phép nghỉ.
-- **Blind spots / director review:** Cảnh 49 là mệt mỏi, không bệnh/thầy thuốc/gói thuốc; quầng mắt/gầy tiết chế, không mất đẹp/phẩm giá. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Cảnh 49 là mệt mỏi, không bệnh/thầy thuốc/gói thuốc; quầng mắt/gầy tiết chế, không mất đẹp/phẩm giá. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: gương/khăn phấn. Ra: phố Hà Nội chạm mặt bạn cũ SC-50.
 - **Audio cue liên kết:** A49-EST room tone đêm chuyển sáng; A49-0 lặng trước T196; A49-1 bước chân bà chủ đi qua không dừng ở T197; không nhạc sướt.
 - **Trang phục/khóa riêng:** GĐ5 áo dài đèn đỏ ôm eo làng chơi, phấn son tăng dần SC-47, mệt rõ SC-49, luôn đẹp/phẩm giá.
@@ -1208,7 +1208,7 @@
     - G3 [hold] Cận Huyền mỉm cười buồn mà đẹp, ôm túi nhỏ, đám đông mờ trôi qua. Reveal cue: T200–T201. Crop provisional từ `PG50`: `[56, 40, 100, 85]` → `SC50-P1-G3`.
 - **Eye path:** Chạm mặt → bạn quay đi → Huyền đứng lại.
 - **Mute test:** Tắt tiếng vẫn thấy tình bạn cũ phủ nhận cô giữa phố.
-- **Blind spots / director review:** Không khóc lóc; bạn gái sợ tiếng hơn ác; Huyền mệt nhưng đẹp. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Không khóc lóc; bạn gái sợ tiếng hơn ác; Huyền mệt nhưng đẹp. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: túi nhỏ/phố. Ra: đáy rương áo trắng SC-51.
 - **Audio cue liên kết:** A50-EST phố đông xa; A50-1 bước chân bạn xa dần, phố hạ ở T201; không nhạc.
 - **Trang phục/khóa riêng:** GĐ5 áo dài đèn đỏ ôm eo làng chơi, phấn son tăng dần SC-47, mệt rõ SC-49, luôn đẹp/phẩm giá.
@@ -1229,7 +1229,7 @@
     - G2 [hold] Cận tay vuốt nếp áo, tự cười đau, gấp lại cẩn thận không vứt. Reveal cue: T203. Crop provisional từ `PG51`: `[62, 0, 100, 85]` → `SC51-P1-G2`.
 - **Eye path:** Rương/áo trắng → tay gấp áo.
 - **Mute test:** Tắt tiếng vẫn thấy quá khứ không mặc vừa nhưng không bỏ được.
-- **Blind spots / director review:** Áo học trò là vật chứng, không mặc lại gợi cảm; nước mắt nhẹ. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Áo học trò là vật chứng, không mặc lại gợi cảm; nước mắt nhẹ. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: áo trắng gấp. Ra: cuốn vở trắng SC-52.
 - **Audio cue liên kết:** A51-EST phòng yên/vải khẽ; A51-0 lặng sau T203; không nhạc hoài niệm dâng.
 - **Trang phục/khóa riêng:** GĐ5 áo dài đèn đỏ ôm eo làng chơi, phấn son tăng dần SC-47, mệt rõ SC-49, luôn đẹp/phẩm giá.
@@ -1250,7 +1250,7 @@
     - G2 [evidence/hold] Cận ngòi bút chạm trang đầu, tay không run nữa; không chữ đọc được. Reveal cue: T205. Crop provisional từ `PG52`: `[62, 0, 100, 85]` → `SC52-P1-G2`.
 - **Eye path:** Đèn dầu/trang trắng → ngòi bút chạm giấy.
 - **Mute test:** Tắt tiếng vẫn thấy cô bắt đầu viết lại đời mình từ đầu.
-- **Blind spots / director review:** Chữ không đọc; mưa không minh họa buồn; mệt nhưng ý chí sáng. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Chữ không đọc; mưa không minh họa buồn; mệt nhưng ý chí sáng. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: ngòi bút/trang trắng. Ra: trang vở đầy dần SC-53.
 - **Audio cue liên kết:** A52-EST mưa mái tôn xa + đèn dầu; A52-1 ngòi bút land T205; không nhạc.
 - **Trang phục/khóa riêng:** GĐ5 áo dài đèn đỏ ôm eo làng chơi, phấn son tăng dần SC-47, mệt rõ SC-49, luôn đẹp/phẩm giá.
@@ -1273,7 +1273,7 @@
     - G4 [counterpoint/hold] Hai cuốn sổ cạnh nhau: vở học trò và sổ nợ; tay Huyền giữ vở, sổ nợ mờ hơn. Reveal cue: T209. Crop provisional từ `PG53`: `[72, 46, 100, 85]` → `SC53-P1-G4`.
 - **Eye path:** Huyền viết → ghế trống cha mẹ → tay/đèn nhiều đêm → hai cuốn sổ.
 - **Mute test:** Tắt tiếng vẫn thấy viết thành hành động cảnh tỉnh chống lại sổ nợ.
-- **Blind spots / director review:** Không chữ đọc; ghế trống không ma mị; mệt viết tiết chế. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Không chữ đọc; ghế trống không ma mị; mệt viết tiết chế. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: hai cuốn sổ. Ra: vở trao tay người kể SC-54.
 - **Audio cue liên kết:** A53-EST ngòi bút/đèn dầu; A53-1 ngòi bút đều qua T208, dừng ở T209; không nhạc dâng.
 - **Trang phục/khóa riêng:** GĐ5 áo dài đèn đỏ ôm eo làng chơi, phấn son tăng dần SC-47, mệt rõ SC-49, luôn đẹp/phẩm giá.
@@ -1294,7 +1294,7 @@
     - G2 [evidence/hold] Cận hai bàn tay trao vở, tay Huyền run nhẹ rồi buông; mắt cô ngoài trọng tâm vẫn khô. Reveal cue: T210 (cuối). Crop provisional từ `PG54`: `[62, 0, 100, 85]` → `SC54-P1-G2`.
 - **Eye path:** Ba người/bàn → tay trao vở.
 - **Mute test:** Tắt tiếng vẫn thấy quyền kể được trao đi.
-- **Blind spots / director review:** Không lặp khung mở máy móc; gợi cảm chỉ áo/son trưởng thành tinh tế. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Không lặp khung mở máy móc; gợi cảm chỉ áo/son trưởng thành tinh tế. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: cuốn vở trao tay. Ra: cận mặt Huyền gửi lời SC-55.
 - **Audio cue liên kết:** A54-EST room tone phòng đèn đỏ; A54-1 vở chạm tay khẽ; không nhạc khép vòng sến.
 - **Trang phục/khóa riêng:** GĐ5 áo dài đèn đỏ ôm eo làng chơi, phấn son tăng dần SC-47, mệt rõ SC-49, luôn đẹp/phẩm giá.
@@ -1315,7 +1315,7 @@
     - G2 [hold] Cuốn vở trong tay người kể, Huyền mờ phía sau vẫn nhìn thẳng. Reveal cue: T213. Crop provisional từ `PG55`: `[62, 0, 100, 85]` → `SC55-P1-G2`.
 - **Eye path:** Mặt Huyền → vở trong tay người kể.
 - **Mute test:** Tắt tiếng vẫn thấy cô đặt điều kiện cho câu chuyện của mình.
-- **Blind spots / director review:** Không nước mắt van xin; mặt không lọt phụ đề; son/áo tinh tế. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Không nước mắt van xin; son/áo tinh tế. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: ánh mắt Huyền. Ra: Quý và mũ dưới đất SC-56.
 - **Audio cue liên kết:** A55-EST room tone; A55-0 lặng ngắn trước T213; không nhạc.
 - **Trang phục/khóa riêng:** GĐ5 áo dài đèn đỏ ôm eo làng chơi, phấn son tăng dần SC-47, mệt rõ SC-49, luôn đẹp/phẩm giá.
@@ -1337,7 +1337,7 @@
     - G3 [hold] Cận Huyền mắt khô dịu lại, khoảng trống giữa hai người, mũ mờ tiền cảnh. Reveal cue: T216. Crop provisional từ `PG56`: `[58, 50, 100, 85]` → `SC56-P1-G3`.
 - **Eye path:** Mũ dưới đất → mặt Quý ngẩng → mặt Huyền/khoảng trống.
 - **Mute test:** Tắt tiếng vẫn thấy người si tình học cách nhìn người thật.
-- **Blind spots / director review:** Vùng không đùa: không gag mũ/cột điện; không ôm lãng mạn. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Vùng không đùa: không gag mũ/cột điện; không ôm lãng mạn. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: mũ dưới đất. Ra: người kể ôm vở SC-57.
 - **Audio cue liên kết:** A56-0 không nhạc; A56-1 room tone và lặng dài sau T216.
 - **Trang phục/khóa riêng:** GĐ5 áo dài đèn đỏ ôm eo làng chơi, phấn son tăng dần SC-47, mệt rõ SC-49, luôn đẹp/phẩm giá.
@@ -1358,7 +1358,7 @@
     - G2 [hold] Toàn cảnh hai người bước ra, mũ ở lại tiền cảnh, cửa khép dần. Reveal cue: T217 (cuối). Crop provisional từ `PG57`: `[62, 0, 100, 85]` → `SC57-P1-G2`.
 - **Eye path:** Tay ôm vở → hai bóng bước ra/mũ ở lại.
 - **Mute test:** Tắt tiếng vẫn thấy họ mang câu chuyện đi, để lại cái bóng si tình.
-- **Blind spots / director review:** Không nhìn lại melodrama; vở không chữ. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Không nhìn lại melodrama; vở không chữ. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: vở/mũ. Ra: cửa đèn đỏ khép phố mưa SC-58.
 - **Audio cue liên kết:** A57-EST bước chân rất khẽ; A57-0 lặng 1,5s cuối; không nhạc.
 - **Trang phục/khóa riêng:** GĐ5 áo dài đèn đỏ ôm eo làng chơi, phấn son tăng dần SC-47, mệt rõ SC-49, luôn đẹp/phẩm giá.
@@ -1378,7 +1378,7 @@
     - G1 [hold/withhold · **panel cảm xúc lớn nhất**] Một panel lớn toàn khung: cửa khép chiếm khung, vệt sáng đỏ kéo về máy, mưa đều; không thấy Huyền, zoom rất chậm vào vệt sáng. Reveal cue: T218. Crop provisional từ `PG58`: `[0, 0, 100, 85]` → `SC58-P1-G1`.
 - **Eye path:** Cửa khép → vệt sáng đỏ trên đường ướt.
 - **Mute test:** Tắt tiếng vẫn thấy một đời bị để lại sau cánh cửa.
-- **Blind spots / director review:** Một grid lớn là giữ lặng có chủ ý; mưa không gợi dục/buồn sướt; vùng phụ đề sạch. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Một grid lớn là giữ lặng có chủ ý; mưa không gợi dục/buồn sướt; toàn khung sạch. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: vệt sáng đỏ. Ra: đèn dầu bàn viết người kể SC-59.
 - **Audio cue liên kết:** A58-EST mưa đều xa; A58-1 then cài khô khốc đầu câu rồi mưa hạ; không nhạc.
 - **Trang phục/khóa riêng:** GĐ5 áo dài đèn đỏ ôm eo làng chơi, phấn son tăng dần SC-47, mệt rõ SC-49, luôn đẹp/phẩm giá.
@@ -1399,7 +1399,7 @@
     - G2 [hold] Cận trang cuối và bàn tay giữ yên, đèn dầu phản chiếu, khoảng tối quanh bàn. Reveal cue: T220. Crop provisional từ `PG59`: `[62, 0, 100, 85]` → `SC59-P1-G2`.
 - **Eye path:** Tay lật bìa sau → trang cuối giữ yên.
 - **Mute test:** Tắt tiếng vẫn thấy lời dặn cuối được đọc chậm và giữ lại.
-- **Blind spots / director review:** Chữ không đọc; không hiện mặt Huyền ma mị. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Chữ không đọc; không hiện mặt Huyền ma mị. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: trang cuối. Ra: bình minh Hà Nội SC-60.
 - **Audio cue liên kết:** A59-EST đèn dầu/room tone; A59-1 lật trang khẽ T219; không nhạc.
 - **Trang phục/khóa riêng:** Huyền vắng mặt hoặc qua vật chứng; giữ bookend vở/áo trắng, không hiện thân thể.
@@ -1419,7 +1419,7 @@
     - G1 [establish/hold · **panel cảm xúc lớn nhất**] Một panel lớn toàn cảnh, máy lia chậm: dòng người bắt đầu ngày mới, Tôi và Quý đi ngược ở mép khung ôm vở; cửa đèn đỏ xa đã tắt. Reveal cue: T221. Crop provisional từ `PG60`: `[0, 0, 100, 85]` → `SC60-P1-G1`.
 - **Eye path:** Phố bình minh rộng → hai người ngược dòng ở mép.
 - **Mute test:** Tắt tiếng vẫn thấy xã hội quay lại bình thường còn câu chuyện chưa xong.
-- **Blind spots / director review:** Một grid lớn giữ chua nhẹ; không postcard du lịch; không chữ biển hiệu. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Một grid lớn giữ chua nhẹ; không postcard du lịch; không chữ biển hiệu. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: vở/bình minh. Ra: mặt bàn vật chứng SC-61.
 - **Audio cue liên kết:** A60-EST phố sáng xa, xe kéo lóc cóc rất nhẹ; A60-1 hạ phố ở cuối câu; không nhạc tươi giả.
 - **Trang phục/khóa riêng:** Huyền vắng mặt hoặc qua vật chứng; giữ bookend vở/áo trắng, không hiện thân thể.
@@ -1442,7 +1442,7 @@
     - G4 [hold] Toàn cảnh bàn và cửa sổ bình minh, vở nhỏ giữa khung lớn, không chữ. Reveal cue: T226. Crop provisional từ `PG61`: `[72, 46, 100, 85]` → `SC61-P1-G4`.
 - **Eye path:** Vật chứng quanh vở → vở một mình → bàn rộng → bình minh.
 - **Mute test:** Tắt tiếng vẫn thấy đời cô khép thành vật chứng và câu hỏi lớn hơn một cá nhân.
-- **Blind spots / director review:** Vật chứng dễ thành liệt kê: giữ quanh vở, không gói thuốc/bệnh, không thẻ chữ. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Vật chứng dễ thành liệt kê: giữ quanh vở, không gói thuốc/bệnh, không thẻ chữ. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: cuốn vở khép. Ra: người kể hỏi khán giả SC-62.
 - **Audio cue liên kết:** A61-EST room tone sáng; A61-1 lặng ngắn trước mỗi cụm hỏi; không nhạc kết luận.
 - **Trang phục/khóa riêng:** Huyền vắng mặt hoặc qua vật chứng; giữ bookend vở/áo trắng, không hiện thân thể.
@@ -1464,7 +1464,7 @@
     - G3 [hold] Cận cuốn vở khép, khoảng trống lớn phía trên cho thẻ câu hỏi hậu kỳ; master sạch chữ/UI. Reveal cue: T229. Crop provisional từ `PG62`: `[58, 50, 100, 85]` → `SC62-P1-G3`.
 - **Eye path:** Người kể → vật chứng lựa chọn → vở/khoảng trống.
 - **Mute test:** Tắt tiếng vẫn thấy câu hỏi được trao cho khán giả mà không có đáp án sẵn.
-- **Blind spots / director review:** Không UI/comment icon trong master; vật chứng không thành quiz show. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Không UI/comment icon trong master; vật chứng không thành quiz show. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: cuốn vở/khoảng trống. Ra: phố sáng/hiệu sách cũ SC-63.
 - **Audio cue liên kết:** A62-EST room tone; A62-0 lặng chờ sau T228; không nhạc mời gọi.
 - **Trang phục/khóa riêng:** Huyền vắng mặt hoặc qua vật chứng; giữ bookend vở/áo trắng, không hiện thân thể.
@@ -1484,7 +1484,7 @@
     - G1 [establish/hold · **panel cảm xúc lớn nhất**] Một panel lớn: phố sáng và hiệu sách cũ mở không gian, vài cuốn sách không chữ trên kệ cửa, không tên kênh/logo/chữ; cuốn vở Huyền không còn trong khung. Reveal cue: T230–T231. Crop provisional từ `PG63`: `[0, 0, 100, 85]` → `SC63-P1-G1`.
 - **Eye path:** Hiệu sách cũ → phố sáng mở rộng.
 - **Mute test:** Tắt tiếng vẫn thấy lời hẹn sang câu chuyện khác mà không thương mại hóa nỗi đau.
-- **Blind spots / director review:** Cảnh 63 đã bỏ tên kênh: cấm logo/tên kênh/thẻ chữ trong master và lớp hậu kỳ của cảnh này. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Cảnh 63 đã bỏ tên kênh: cấm logo/tên kênh/thẻ chữ trong master và lớp hậu kỳ của cảnh này. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: phố sáng. Ra: bìa vở/đèn tắt credits SC-64.
 - **Audio cue liên kết:** A63-EST phố sáng xa; A63-1 nhạc mỏng ấm chỉ ở cuối T231, không jingle kênh.
 - **Trang phục/khóa riêng:** Huyền vắng mặt hoặc qua vật chứng; giữ bookend vở/áo trắng, không hiện thân thể.
@@ -1504,7 +1504,7 @@
     - G1 [hold · **panel cảm xúc lớn nhất**] Một panel tĩnh lớn: bìa vở sờn gáy, đèn dầu tắt, bình minh; khoảng trống cho credits hậu kỳ, master không chữ/logo/watermark. Reveal cue: T232. Crop provisional từ `PG64`: `[0, 0, 100, 85]` → `SC64-P1-G1`.
 - **Eye path:** Bìa vở → đèn tắt → khoảng trống bình minh.
 - **Mute test:** Tắt tiếng vẫn thấy câu chuyện khép lại và nguồn được tôn trọng qua hậu kỳ.
-- **Blind spots / director review:** Credits hậu kỳ không che vở/đèn; không tên kênh/logo trong master. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng, mặt/vật chứng không lọt 15% đáy.
+- **Blind spots / director review:** Credits hậu kỳ không che vở/đèn; không tên kênh/logo trong master. Kiểm thêm: tay/giải phẫu, thang 7–7,5 đầu, chữ trên vật chứng.
 - **Vật chứng nối cảnh:** Vào: bìa vở. Ra: hết; bookend mũ SC-01/SC-56–57 và vở SC-02/SC-52–59 khép vòng.
 - **Audio cue liên kết:** A64-EST room tone sáng; A64-1 nhạc mỏng tắt dần sau T232, không jingle.
 - **Trang phục/khóa riêng:** Huyền vắng mặt hoặc qua vật chứng; giữ bookend vở/áo trắng, không hiện thân thể.
