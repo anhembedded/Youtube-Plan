@@ -29,7 +29,7 @@ Bảng màu: nền giấy be ấm + nhấn theo chặng: trắng học trò, h�
 
 ## Spec anchor chi tiết + khóa retro 2026-12-23 (cập nhật anchor Lưu owner)
 
-> Anchor binary ở Drive `AMN-16_lam-di-masters`, đăng ký trong `long/vi/asset-register.md` (VA-301–313). Khóa retro thắng mô tả cũ xung đột. Huyền tóc đen dài qua vai mọi giai đoạn, mặt đúng tuổi; gen phải đính hình cũ/anchor/style refer.
+> Anchor binary ở Drive `AMN-16_lam-di-masters`, đăng ký trong `long/vi/asset-register.md` (VA-301–315). Khóa retro + quyết định nhóm C ở cuối thắng mô tả cũ xung đột. Huyền tóc đen dài qua vai mọi giai đoạn, mặt đúng tuổi; gen phải đính hình cũ/anchor/style refer.
 
 # Character Anchors — Hà Nội 1930s
 
