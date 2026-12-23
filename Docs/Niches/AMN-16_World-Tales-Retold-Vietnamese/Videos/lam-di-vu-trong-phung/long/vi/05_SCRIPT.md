@@ -344,152 +344,158 @@
 - **Bối cảnh:** đám cưới, thẻ chặng. **Hình dọc:** `canh-doc-22.webp`
 - **Diễn xuất:** Đọc thẻ chương, rõ ràng.
 - **Lời dẫn `T101` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Cuối tháng, đúng ngày ông phán chọn, xe hoa đỗ trước cổng.
+  > Cuối tháng, đúng ngày ông phán chọn, pháo nổ giòn ngoài cổng, trống chiêng rộn cả phố, xe hoa bóng loáng đỗ trước sân gạch. Nhà ông phán mở tiệc lớn, khách ra vào như hội, ai cũng khen ông khéo gả con vào chỗ giàu sang. Chỉ có cô dâu trong áo gấm đỏ rượu đứng lặng sau rèm, nghe tiếng pháo mà như nghe tiếng cửa nhà mình khép lại.
 - **Lời dẫn `T102` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Đám cưới này không có chú rể. Chỉ có người mua, và món hàng đẹp nhất chợ hôm ấy.
+  > Đám cưới này không có chú rể. Chỉ có người mua, và món hàng đẹp nhất chợ hôm ấy. Bạn nghe có quen không? Cưới xin mà người ta bàn tiền, bàn nhà, bàn xe, chỉ không bàn xem cô dâu có muốn hay không.
 
 ## Cảnh 23 — Đám cưới nhà giàu
 
 - **Bối cảnh:** ô tô đón dâu, khách khứa. **Hình dọc:** `canh-doc-23.webp`
 - **Diễn xuất:** Khách rộn ràng đối lập Huyền trống rỗng.
 - **Lời dẫn `T103` · KHÁCH** (`THOẠI` · 3/3 · nghỉ 0,45 s)
-  > Đẹp đôi quá! Cô dâu xinh, chú rể tân thời!
+  > Đẹp đôi quá! Cô dâu xinh như hoa, chú rể tân thời, ô tô riêng, nhất ông phán rồi còn gì!
 - **Lời dẫn `T104` · KIM** (`THOẠI` · 2/3 · nghỉ 0,45 s)
-  > Cảm ơn các bác. Nhà em là phải chọn người đẹp nhất.
+  > Cảm ơn các bác. Nhà em kén lắm, phải chọn người đẹp nhất Hà Nội mới xứng. Các bác cứ uống, hôm nay nhà em bao hết.
 - **Lời dẫn `T105` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,45 s)
-  > Kim cười tươi như vừa rước được món đồ ưng nhất chợ.
+  > Kim cười tươi, răng vàng lóe dưới đèn, tay nâng ly rượu đi khắp bàn, khoe vợ như khoe chiếc ô tô mới. Ai khen cô dâu đẹp, anh ta gật đầu như người ta đang khen tài chọn hàng của mình. Flex vợ như flex xe, cổ điển, tôn trọng.
 - **Lời dẫn `T106` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,85 s)
-  > Còn cô dâu suốt buổi tiệc chỉ nhìn đúng một chỗ trên mặt đất.
+  > Còn cô dâu suốt buổi tiệc chỉ nhìn đúng một chỗ trên mặt đất, nơi tà áo gấm quét qua bụi. Tiếng cười, tiếng ly chạm, tiếng nhạc tân thời, tất cả như vọng từ một căn phòng khác. Huyền ngồi giữa đám cưới của chính mình mà như khách lạ, trong đầu chỉ còn cuốn sách sờn gáy và một cái tên không ai nhắc.
 
 ## Cảnh 24 — Ở riêng như bà hoàng
 
 - **Bối cảnh:** nhà Kim, người hầu. **Hình dọc:** `canh-doc-24.webp`
 - **Diễn xuất:** Mỉa nhẹ kiểu “tự do” do chồng ban.
 - **Lời dẫn `T107` · KIM** (`THOẠI` · 1/3 · nghỉ 0,45 s)
-  > Ở riêng cho tự do. Có người hầu cả rồi, em chẳng phải động tay việc gì.
+  > Nhà mới đây, ở riêng cho tự do. Phòng khách đèn chùm, bàn trang điểm gương lớn, người hầu đã dọn sẵn. Em chẳng phải động tay việc gì, chỉ việc làm bà hoàng của anh.
 - **Lời dẫn `T108` · HUYỀN** (`THOẠI` · 2/3 · nghỉ 0,45 s)
-  > Thế em làm gì cả ngày?
+  > Thế cả ngày em làm gì, ngồi nhìn gương à?
 - **Lời dẫn `T109` · KIM** (`THOẠI` · 2/3 · nghỉ 0,45 s)
-  > Làm đẹp. Tối đi tiếp khách với anh.
+  > Làm đẹp chứ sao. Sáng uốn tóc, chiều thử áo, tối đi tiếp khách với anh. Vợ tham tá thì phải ra dáng phu nhân.
 - **Lời dẫn `T110` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Và tối nào, căn phòng khách nhà Kim cũng sáng đèn như mở hội.
+  > Tham tá thời Pháp thuộc là công chức hành chính hạng trung, kiểu chuyên viên nhà nước thời nay, lương cao, có ô tô, có tiếng nói. Kim tự hào cái chức ấy như tự hào vợ đẹp vậy. Và tối nào, căn phòng khách nhà Kim cũng sáng đèn như mở hội, tiếng ly rượu vang chạm nhau, tiếng nhạc khiêu vũ tràn qua cửa sổ, mùi nước hoa và thuốc lá quyện thành một thứ tự do do chồng ban. Huyền đứng giữa hội mà thấy mình như món đồ trang trí đắt tiền nhất phòng.
 
 ## Cảnh 25 — Kim sùng Âu hóa
 
 - **Bối cảnh:** đèn chùm, rượu vang. **Hình dọc:** `canh-doc-25.webp`
 - **Diễn xuất:** Kim khoe; người dẫn chua nhẹ.
 - **Lời dẫn `T111` · KIM** (`THOẠI` · 3/3 · nghỉ 0,45 s)
-  > Giới thiệu các anh, vợ tôi. Eo thon, nhảy khéo, cười một cái là cả phòng phải nhìn.
+  > Giới thiệu các anh, vợ tôi đây. Eo thon, da trắng, nhảy khéo, cười một cái là cả phòng phải nhìn. Các anh thấy vợ tôi có thua bà Tây nào không?
 - **Lời dẫn `T112` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,45 s)
-  > Anh ta giới thiệu vợ theo đúng thứ tự người ta giới thiệu ô tô: dáng trước, máy sau.
+  > Anh ta giới thiệu vợ theo đúng thứ tự người ta giới thiệu ô tô: dáng trước, máy sau. Huyền đứng cười trong chiếc áo dài ôm lấy eo thon, cổ áo hở vừa đủ để ánh đèn chùm lướt trên làn da trắng, môi đỏ, tóc uốn ôm lấy vai. Cả phòng đàn ông đều nhìn, có người quên cả nâng ly. Cô cầm ly rượu mà ngón tay lạnh ngắt. Được khen đẹp mà như bị đem ra đấu giá. Kim nói vậy thì cứ ok đi, cả phòng gật gù, không ai hỏi Huyền có ok không.
 - **Lời dẫn `T113` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Nhưng giữa đám khách mời ồn ào ấy, có một người khiến Kim bỗng hạ giọng cung kính hẳn đi.
+  > Nhưng giữa đám khách ồn ào ấy, cửa bỗng mở, một người đàn ông bước vào, vest cắt khéo, giày bóng, ánh mắt chậm rãi quét khắp phòng rồi dừng lại ở Huyền lâu hơn mức lịch sự. Kim lập tức hạ giọng cung kính hẳn đi, như học trò gặp thầy.
 
 ## Cảnh 26 — Tân xuất hiện
 
 - **Bối cảnh:** sảnh, vét trắng, nhẫn. **Hình dọc:** `canh-doc-26.webp`
 - **Diễn xuất:** Giới thiệu rõ vai trò của Tân và lý do Kim phải nịnh.
 - **Lời dẫn `T114` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Đó là ông Tân — một tay doanh nhân giàu có, nổi tiếng hào hoa. Kim đang kẹt vốn, rất cần mối làm ăn lớn qua tay ông ta.
+  > Đó là ông Tân, doanh nhân giàu có, vét trắng, nhẫn kim cương lóe sáng, nổi tiếng hào hoa và hào phóng với đàn bà đẹp. Kim đang kẹt vốn, nợ chồng nợ, rất cần mối làm ăn lớn qua tay ông ta. Thế nên Kim nịnh Tân như nịnh thần tài. Tân chưa ngồi, Kim đã kéo ghế. Tân chưa nâng ly, Kim đã rót rượu. Cổ điển, tôn trọng.
 - **Lời dẫn `T115` · TÂN** (`THOẠI` · 1/3 · nghỉ 0,45 s)
-  > Lâu nay nghe tiếng bà Kim, giờ mới được gặp. Người ta kể vẫn còn thiếu.
+  > Lâu nay nghe tiếng bà Kim đẹp nhất Hà Nội, giờ mới được gặp. Người ta kể vẫn còn thiếu, thiếu cái thần thái này.
 - **Lời dẫn `T116` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,85 s)
-  > Miệng ngọt như mía lùi, đôi mắt dừng trên Huyền lâu hơn phép lịch sự, như đang nhẩm xem mối này lời hay lỗ.
+  > Tân nói miệng ngọt như mía lùi, tay nâng ly rượu, đôi mắt dừng trên Huyền lâu hơn phép lịch sự, lướt từ môi đỏ xuống eo thon như đang nhẩm xem mối này lời hay lỗ. Kim đứng bên cạnh cười toe, vợ mình bị nhìn mà anh ta thấy tự hào. Nói vậy thì cứ ok đi. Huyền cảm nhận ánh mắt ấy trên da mình, vừa sợ vừa lạ lẫm một cảm giác được đàn ông thật sự khao khát.
 
 ## Cảnh 27 — Chồng đưa vợ ra giao thiệp
 
-- **Bối cảnh:** nhà Kim, Kim thì thầm với vợ. **Hình dọc:** `canh-doc-27.webp`
-- **Diễn xuất:** Kim tính toán, tỉnh bơ.
+- **Bối cảnh:** nhà Kim, sau tấm rèm phòng khách, tiếng nhạc khiêu vũ và ly rượu vọng vào. **Hình dọc:** `canh-doc-27.webp`
+- **Diễn xuất:** Kim tính toán tỉnh bơ; Huyền hiểu hết nhưng vẫn hỏi để nghe chồng nói thẳng.
 - **Lời dẫn `T117` · KIM** (`THOẠI` · 1/3 · nghỉ 0,45 s)
-  > Em tiếp ông Tân cho chu đáo. Mối làm ăn này anh cần lắm.
+  > Kim kéo Huyền ra sau tấm rèm, tay vẫn cầm ly rượu, giọng hạ xuống như bàn chuyện làm ăn. "Em tiếp ông Tân cho chu đáo vào. Ông ấy thích người đẹp biết chuyện. Mối này mà thành thì nhà mình phất, đừng làm anh mất mặt."
 - **Lời dẫn `T118` · HUYỀN** (`THOẠI` · 2/3 · nghỉ 0,45 s)
-  > Chu đáo là thế nào, anh?
+  > Huyền nhìn qua khe rèm. Ngoài kia, Tân đang nâng ly, mắt vẫn hướng về phía cô, chờ. "Chu đáo là thế nào hả anh? Rót rượu, mỉm cười, hay ngồi yên cho ông ấy ngắm?"
 - **Lời dẫn `T119` · KIM** (`THOẠI` · 2/3 · nghỉ 0,45 s)
-  > Cười nhiều vào. Ngồi sát một chút. Đừng để khách buồn.
+  > "Cả ba. Cười nhiều vào, ngồi sát một chút, ông ấy nói gì cũng gật đầu. Đừng để khách buồn. Vợ tham tá thì phải biết giao thiệp chứ."
 - **Lời dẫn `T120` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Đích thân chồng cô kéo ghế, đẩy cô ngồi cạnh ông Tân.
+  > Dịch cabin cho dễ hiểu nhé: chồng cô vừa giao nhiệm vụ hệ thống, chỉ tiêu là một mối làm ăn, còn công cụ là nụ cười của vợ. Huyền nghe mà lòng lạnh dần, hóa ra trong mắt chồng, cô không phải vợ, cô là một khoản đầu tư. Rồi đích thân Kim kéo chiếc ghế, chân ghế rít một tiếng dài trên nền gạch hoa, đặt Huyền ngồi sát bên Tân đến mức tà áo dài chạm vào ống quần vét trắng. Ánh đèn chùm lướt trên cổ tay trắng của cô khi cô nâng ly, Tân nhìn không chớp mắt. Kim lùi lại một bước, hài lòng như vừa bày xong món đồ quý nhất lên bàn tiệc.
 - **Lời dẫn `T121` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Kim tưởng mình khôn ngoan đang đi một nước cờ. Anh ta không ngờ ông Tân còn sành chơi hơn cả mình.
+  > Kim tưởng mình đang đi một nước cờ cao tay: lấy vợ làm cầu nối, tiền sẽ tự chảy về nhà. Anh ta không ngờ Tân chỉ mỉm cười, nâng ly cảm ơn như cảm ơn người phục vụ. Cờ này Kim tưởng mình cầm quân, hóa ra mình chỉ là người kéo ghế.
 
 ## Cảnh 28 — Vụng trộm bắt đầu
 
 - **Bối cảnh:** quán cà phê, thư tay. **Hình dọc:** `canh-doc-28.webp`
 - **Diễn xuất:** Tân trơn tru; Huyền nửa tin nửa ngờ rồi mềm lòng.
 - **Lời dẫn `T122` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Ít tuần sau, những buổi tiếp khách ở nhà Kim biến thành những buổi hẹn riêng ngoài quán cà phê.
+  > Ít tuần sau, những buổi tiếp khách ở nhà Kim biến thành những buổi hẹn riêng ngoài quán cà phê, góc khuất sau tấm rèm ren, tách cà phê nguội dần mà hai người vẫn chưa muốn đứng dậy.
 - **Lời dẫn `T123` · TÂN** (`THOẠI` · 1/3 · nghỉ 0,45 s)
-  > Ở cạnh tôi, em mới đúng là em. Anh ấy chỉ biết đem em ra khoe, còn tôi biết nhìn em.
+  > "Ở cạnh tôi, em mới đúng là em. Anh ấy chỉ biết đem em ra khoe, còn tôi biết nhìn em." Tân nói khẽ, ngón tay lướt nhẹ qua mu bàn tay Huyền trên mặt bàn, chậm đến mức cô cảm nhận rõ từng nhịp tim mình.
 - **Lời dẫn `T124` · HUYỀN** (`THOẠI` · 2/3 · nghỉ 0,45 s)
-  > Câu này ông nói với mấy người rồi?
+  > Huyền không rụt tay, chỉ mỉm cười, môi đỏ khẽ cong. "Câu này ông nói với mấy người rồi?"
 - **Lời dẫn `T125` · TÂN** (`THOẠI` · 3/3 · nghỉ 0,45 s)
-  > Trời đất, em là người đầu tiên!
+  > "Trời đất, em là người đầu tiên!"
 - **Lời dẫn `T126` · HUYỀN** (`THOẠI` · 2/3 · nghỉ 0,45 s)
-  > Đầu tiên trong tuần này?
+  > "Đầu tiên trong tuần này?"
 - **Lời dẫn `T127` · TÂN** (`THOẠI` · 2/3 · nghỉ 0,45 s)
-  > Đầu tiên mà tôi nói thật lòng. Tin tôi đi.
+  > Tân cười, ghé sát hơn, hơi thở ấm phả bên tai cô. "Đầu tiên mà tôi nói thật lòng. Tin tôi đi."
 - **Lời dẫn `T128` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Huyền biết câu đó nghe quen. Nhưng từ ngày Lưu mất, đã lâu lắm rồi mới có người hỏi cô buồn chuyện gì.
+  > Huyền biết câu đó nghe quen, red flag to đùng mà vẫn thấy lòng mình mềm đi. Nhưng từ ngày Lưu mất, đã lâu lắm rồi mới có người hỏi cô buồn chuyện gì, nhìn cô như một người đàn bà chứ không phải một món đồ. Chiều hôm ấy, tách cà phê còn nguyên trên bàn, còn hai người thì biến mất sau tấm rèm ren. Chuyện gì xảy ra sau tấm rèm ấy, Huyền không ghi vào vở. Nhưng từ hôm đó, cô bắt đầu về nhà muộn hơn, và mỉm cười nhiều hơn.
 
 ## Cảnh 29 — Kim khen vợ tân thời
 
 - **Bối cảnh:** nhà Kim, bạn bè. **Hình dọc:** `canh-doc-29.webp`
 - **Diễn xuất:** Deadpan, để khán giả tự cười.
 - **Lời dẫn `T129` · KIM** (`THOẠI` · 3/3 · nghỉ 0,45 s)
-  > Vợ tôi tân thời lắm, giao thiệp rộng lắm!
+  > Tối hôm ấy phòng khách nhà Kim lại sáng đèn, ly rượu vang chạm nhau leng keng, bạn bè cười nói rộn ràng. Kim nâng ly, răng vàng lóe sáng, giọng đầy tự hào: "Vợ tôi tân thời lắm, giao thiệp rộng lắm, các anh thấy có ai bằng vợ tôi không?"
 - **Lời dẫn `T130` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,45 s)
-  > Rộng thật.
+  > Rộng thật. Rộng đến mức lịch hẹn của Huyền còn kín hơn lịch tiếp khách của chồng.
 - **Lời dẫn `T131` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Rộng đến mức cả phố bắt đầu xì xào trước cả khi Kim kịp nhận ra.
+  > Cả phòng cười, Kim cười theo, chỉ có mấy bà vợ ngồi góc phòng là liếc nhau, môi mím lại. Tin đồn đi nhanh hơn ô tô nhà Kim, cả phố bắt đầu xì xào trước cả khi Kim kịp nhận ra mình vừa flex cái gì.
 
 ## Cảnh 30 — Say men tự do
 
 - **Bối cảnh:** quà, nữ trang, đêm hội. **Hình dọc:** `canh-doc-30.webp`
 - **Diễn xuất:** Nhịp say rồi hụt.
 - **Lời dẫn `T132` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Cô nhận quà, nhận hẹn, và học cách nói dối ngày một trơn tru.
+  > Huyền nhận quà, nhận vòng ngọc, nhận những buổi hẹn sau rèm ren, và học cách nói dối ngày một trơn tru. Áo dài mới ôm eo, môi son đỏ, bước đi giữa đêm hội mà bao ánh mắt đàn ông ngoái theo. Cô thấy mình rực rỡ, thấy mình được khao khát, thấy mình cuối cùng cũng sống.
 - **Lời dẫn `T133` · HUYỀN** (`SUY NGHĨ` · 1/3 · nghỉ 0,45 s)
-  > Mình đang trả thù anh ấy, hay đang tự lừa mình?
+  > Đêm về, ngồi trước gương tháo vòng ngọc, cô bỗng hỏi mình: "Mình đang trả thù anh ấy, hay đang tự lừa mình?"
 - **Lời dẫn `T134` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Cô viết câu ấy vào lề cuốn vở rồi gạch đi. Chưa kịp tự trả lời, thì chuyện đã vỡ lở.
+  > Cô viết câu ấy vào lề cuốn vở rồi gạch đi, gạch mạnh đến rách giấy. Chưa kịp tự trả lời, thì ngoài cổng đã có tiếng ô tô phanh gấp, tiếng Kim quát tháo vọng vào sân. Chuyện vỡ lở rồi.
 
 ## Cảnh 31 — Dấu hiệu bị phát hiện
 
 - **Bối cảnh:** phòng ngủ, người hầu. **Hình dọc:** `canh-doc-31.webp`
 - **Diễn xuất:** Căng dần, giải thích rõ vì sao thư tới tay Kim.
 - **Lời dẫn `T135` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Vì sợ tai tiếng làm hỏng việc làm ăn, Kim đã dặn sẵn gia nhân: hễ có thư lạ gửi bà, phải trình cho ông trước.
+  > Sáng hôm sau, phòng khách còn vương mùi rượu vang đêm trước, ly chưa kịp rửa, ghế còn xô lệch. Kim ngồi một mình, tay gõ nhịp lên mặt bàn. Vì sợ tai tiếng làm hỏng việc làm ăn, anh ta đã dặn sẵn gia nhân: hễ có thư lạ gửi bà, phải trình cho ông trước.
+- **Lời dẫn `T135.1` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
+  > Mấy tuần trước đó, Kim đã nghe loáng thoáng ở quán cà phê người ta nhắc tên vợ mình rồi cười. Về nhà, anh ta để ý thấy Huyền hay về muộn, áo dài thoang thoảng mùi nước hoa lạ, môi son đậm hơn mọi ngày. Hỏi thì cô chỉ nói đi dạo phố. Kim không bắt được tận tay, nhưng lòng đã gợn sóng.
+- **Lời dẫn `T135.2` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
+  > Thế nên anh ta mới dặn gia nhân canh chừng thư từ. Tai tiếng không tự nhiên mà có, nó rỉ ra từng giọt, từ những buổi về muộn, từ nụ cười của người ngoài phố, cho đến sáng hôm ấy thì giọt nước tràn ly.
 - **Lời dẫn `T136` · NGƯỜI HẦU** (`THOẠI` · 1/3 · nghỉ 0,45 s)
-  > Thưa ông, sáng nay có người đưa lá thư này cho bà.
+  > Người hầu bước vào, tay cầm phong bì, giọng run run: "Thưa ông, sáng nay có người đưa lá thư này cho bà."
 - **Lời dẫn `T137` · KIM** (`THOẠI` · 1/3 · nghỉ 0,45 s)
-  > Đưa đây.
+  > "Đưa đây." Kim giật lấy, xé phong bì, mắt quét từng dòng chữ. Mặt anh ta đỏ dần, rồi tái đi, tay cầm thư run lên.
 - **Lời dẫn `T138` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Kim đọc một lượt. Đọc lại lần nữa. Rồi gấp làm tư, bỏ vào túi áo, đi thẳng xuống phòng khách.
+  > Kim đọc một lượt. Đọc lại lần nữa. Rồi gấp làm tư, bỏ vào túi áo, đứng dậy đi thẳng xuống phòng khách, giày nện cộp cộp trên nền gạch hoa.
 
 ## Cảnh 32 — Kim bắt gặp
 
 - **Bối cảnh:** phòng khách nhà Kim. **Hình dọc:** `canh-doc-32.webp`
 - **Diễn xuất:** Đỉnh cao trào. Kim sĩ diện; Huyền bùng.
 - **Lời dẫn `T139` · KIM** (`THOẠI` · 3/3 · nghỉ 0,45 s)
-  > Cô làm nhục tôi trước cả cái đất Hà Nội này!
+  > Huyền đang ngồi trước gương chải tóc thì cửa bật mở. Kim ném lá thư xuống bàn trang điểm, quát: "Cô làm nhục tôi trước cả cái đất Hà Nội này!"
 - **Lời dẫn `T140` · HUYỀN** (`THOẠI` · 2/3 · nghỉ 0,45 s)
-  > Ai bảo tôi ngồi cạnh ông ta? Ai bảo tôi phải cười?
+  > Huyền nhìn lá thư, rồi nhìn chồng qua gương, giọng bình thản đến lạnh người: "Ai bảo tôi ngồi cạnh ông ta? Ai bảo tôi phải cười?"
 - **Lời dẫn `T141` · KIM** (`THOẠI` · 1/3 · nghỉ 0,45 s)
-  > Tôi bảo cô tiếp khách. Tôi không bảo cô yêu khách.
+  > "Tôi bảo cô tiếp khách. Tôi không bảo cô yêu khách."
 - **Lời dẫn `T142` · HUYỀN** (`THOẠI` · 2/3 · nghỉ 1,2 s)
-  > Anh dặn kỹ quá. Chỉ quên hỏi vợ anh có phải là người không.
+  > Huyền đứng dậy, quay lại đối mặt chồng, mắt không chớp: "Anh dặn kỹ quá. Chỉ quên hỏi vợ anh có phải là người không."
+- **Lời dẫn `T142.1` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
+  > Anh em nghe này, phụ nữ là sinh vật của cảm xúc. Đàn ông mình hay nghĩ vợ ở nhà là của mình rồi, không cần hỏi han, không cần nhìn ngó. Nhưng ngoài kia, chỉ cần một thằng đàn ông khác chịu nghe cô ấy nói hết câu, chịu hỏi cô ấy buồn chuyện gì, nhìn cô ấy như một người đàn bà thật sự, thì trái tim cô ấy sẽ tự tìm về phía người ấy. Không phải vì cô ấy hư, mà vì ở nhà cô ấy đã bị đối xử như một món đồ quá lâu. Kim bảo vợ ngồi cạnh Tân, cười với Tân, mà lại cấm cô có cảm xúc. Đó là bảo một người đứng dưới mưa mà không được ướt.
 - **Lời dẫn `T143` · KIM** (`THOẠI` · 2/3 · nghỉ 0,45 s)
-  > Từ mai cô xuống bếp. Cái nhà này không còn bà chủ nào hết.
+  > Kim nghẹn họng, rồi gằn từng tiếng: "Từ mai cô xuống bếp. Cái nhà này không còn bà chủ nào hết."
 - **Lời dẫn `T144` · HUYỀN** (`THOẠI` · 2/3 · nghỉ 0,85 s)
-  > Bà chủ? Tôi chỉ là món đồ anh đem khoe. Đồ hỏng thì anh cất xuống bếp.
+  > Huyền cười, nụ cười đau hơn khóc: "Bà chủ? Tôi chỉ là món đồ anh đem khoe. Đồ hỏng thì anh cất xuống bếp."
 
 ## Cảnh 33 — Giáng xuống con sen
 
 - **Bối cảnh:** xó bếp, áo nâu, chổi. **Hình dọc:** `canh-doc-33.webp`
 - **Diễn xuất:** Tương phản mạnh, không đùa trên nỗi đau.
 - **Lời dẫn `T145` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Người đàn bà từng mặc áo dài lụa đi khiêu vũ, sáng hôm sau mặc áo nâu cầm chổi, làm chẳng khác nào con sen — tức người ở trong nhà.
+  > Người đàn bà từng mặc áo dài lụa đi khiêu vũ, sáng hôm sau mặc áo nâu cầm chổi quét sân, tay phồng rộp vì nước lạnh, làm chẳng khác nào con sen, tức người ở trong nhà. Khách khứa vẫn tới, Kim vẫn cười nói rộn ràng trên phòng khách, chỉ có Huyền là biến mất khỏi mọi bữa tiệc.
 - **Lời dẫn `T146` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Kim không dám đuổi cô đi, sợ thiên hạ đàm tiếu. Còn Huyền cũng không còn đường về nhà mẹ đẻ: cha mẹ cô sợ mang tiếng xấu với họ hàng, đã sớm nhắn không cho cô bước qua cổng.
+  > Kim không dám đuổi cô đi, sợ thiên hạ đàm tiếu. Còn Huyền cũng không còn đường về nhà mẹ đẻ: cha mẹ cô sợ mang tiếng xấu với họ hàng, đã sớm nhắn không cho cô bước qua cổng. Cô ngồi trong xó bếp tối, nghe tiếng nhạc khiêu vũ vọng xuống từ phòng khách, mà thấy đời mình như chiếc ly vỡ, không ai buồn nhặt.
 
 ## Cảnh 34 — Nhẫn nhục chờ tha thứ
 
@@ -507,138 +513,138 @@
 - **Bối cảnh:** cửa nhà Tân, phố. **Hình dọc:** `canh-doc-35.webp`
 - **Diễn xuất:** Run, bám víu.
 - **Lời dẫn `T150` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Một buổi chiều, cô lẻn ra khỏi bếp, gõ đúng cánh cửa nhà ông Tân.
+  > Một buổi chiều, Huyền lẻn ra khỏi bếp, áo nâu còn vương mùi khói, đi dọc phố đến gõ đúng cánh cửa nhà ông Tân. Tay cô run, gõ ba tiếng rồi đứng chờ, tim đập thình thịch.
 - **Lời dẫn `T151` · HUYỀN** (`THOẠI` · 3/3 · nghỉ 0,45 s)
-  > Anh Tân, nhà tôi biết hết rồi. Anh đưa em đi.
+  > Cửa mở, Tân đứng đó trong vét trắng. Huyền bám lấy tay áo hắn: "Anh Tân, nhà tôi biết hết rồi. Anh đưa em đi."
 - **Lời dẫn `T152` · HUYỀN** (`THOẠI` · 2/3 · nghỉ 0,85 s)
-  > Anh từng bảo chưa gặp ai như em mà.
+  > "Anh từng bảo chưa gặp ai như em mà. Anh bảo ở cạnh anh, em mới đúng là em mà."
 
 ## Cảnh 36 — Tân thoái thác
 
 - **Bối cảnh:** phòng khách nhà Tân. **Hình dọc:** `canh-doc-36.webp`
 - **Diễn xuất:** Tân lạnh dần; Huyền sững rồi sắc.
 - **Lời dẫn `T153` · TÂN** (`THOẠI` · 1/3 · nghỉ 0,45 s)
-  > Chuyện này khó lắm em. Anh sắp có chuyến đi Pháp, còn gia đình, còn danh dự nữa.
+  > Tân gỡ tay cô ra, lùi một bước, giọng lạnh dần: "Chuyện này khó lắm em. Anh sắp có chuyến đi Pháp, còn gia đình, còn danh dự nữa."
 - **Lời dẫn `T154` · HUYỀN** (`THOẠI` · 3/3 · nghỉ 0,45 s)
-  > Lúc anh thề, danh dự của anh đi đâu?
+  > Huyền sững lại, rồi mắt sắc lên: "Lúc anh thề, danh dự của anh đi đâu?"
 - **Lời dẫn `T155` · TÂN** (`THOẠI` · 1/3 · nghỉ 0,45 s)
-  > Thật ra anh nói em đừng giận — bên ngoài anh cũng còn dăm bảy cô. Mình vui với nhau là chính.
+  > Tân nhún vai, tỉnh bơ: "Thật ra anh nói em đừng giận, bên ngoài anh cũng còn dăm bảy cô. Mình vui với nhau là chính."
 - **Lời dẫn `T156` · TÂN** (`THOẠI` · 1/3 · nghỉ 0,85 s)
-  > Đừng làm khó nhau. Anh lo cho em một khoản này coi như xong chuyện.
+  > "Đừng làm khó nhau. Anh lo cho em một khoản này coi như xong chuyện."
 
 ## Cảnh 37 — Hai nhẫn kim cương
 
 - **Bối cảnh:** mặt bàn, hai nhẫn. **Hình dọc:** `canh-doc-37.webp`
 - **Diễn xuất:** Lặng trước, rồi trầm.
 - **Lời dẫn `T157` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Hắn đặt lên bàn hai chiếc nhẫn kim cương kèm tờ giấy tiễn, nhẹ tay như người ta thanh toán một bữa ăn.
+  > Hắn đặt lên bàn hai chiếc nhẫn kim cương kèm tờ giấy tiễn, nhẹ tay như người ta thanh toán một bữa ăn. Kim cương lóe sáng dưới đèn, đẹp lạnh lùng.
 - **Lời dẫn `T158` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Huyền nhìn hai chiếc nhẫn rất lâu — rồi đẩy thẳng chúng ngược về phía hắn.
+  > Huyền nhìn hai chiếc nhẫn rất lâu, nhớ những buổi chiều sau rèm ren, nhớ câu "em là người đầu tiên". Rồi cô đẩy thẳng chúng ngược về phía hắn, tay không run nữa.
 
 ## Cảnh 38 — Từ chối và bỏ về
 
 - **Bối cảnh:** phố mưa đêm. **Hình dọc:** `canh-doc-38.webp`
 - **Diễn xuất:** Kiêu hãnh, rõ chữ; rồi người dẫn hạ giọng.
 - **Lời dẫn `T159` · HUYỀN** (`THOẠI` · 2/3 · nghỉ 0,45 s)
-  > Anh cất đi. Em mất nhiều thứ rồi, nhưng không nhận tiền bố thí để anh đi yên thân đâu.
+  > "Anh cất đi. Em mất nhiều thứ rồi, nhưng không nhận tiền bố thí để anh đi yên thân đâu."
 - **Lời dẫn `T160` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,45 s)
-  > Cô bước ra giữa cơn mưa đêm, trong túi còn đúng mấy hào.
+  > Cô bước ra giữa cơn mưa đêm, áo nâu ướt sũng, trong túi còn đúng mấy hào. Phố vắng, đèn đường vàng vọt, tiếng mưa gõ trên mái hiên.
 - **Lời dẫn `T161` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Không nơi nào để đi, đêm ấy cô lại phải lê bước về đúng ngôi nhà vừa nhốt mình dưới bếp.
+  > Không nơi nào để đi, đêm ấy cô lại phải lê bước về đúng ngôi nhà vừa nhốt mình dưới bếp. Anh em thấy không, đàn ông hứa thì hay lắm, đến lúc phải chịu trách nhiệm thì ai cũng bận đi Pháp. Tân red flag to đùng, Huyền thấy mà vẫn đâm đầu, đúng là yêu vào thì ai cũng mù. Còn Kim ở nhà vẫn tưởng mình khôn, vợ mình bị người ta trả lại như món hàng lỗi, anh ta còn không biết.
 
 ## Cảnh 39 — Xó bếp dài ngày
 
 - **Bối cảnh:** xó bếp, gương mờ. **Hình dọc:** `canh-doc-39.webp`
 - **Diễn xuất:** Mệt, chậm, rồi bật lên quyết tâm.
 - **Lời dẫn `T162` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Cửa trước đã khóa, cô vòng vào bằng cửa bếp. Vài hôm sau, cô nghe tin ông Tân đã thu xếp vào Sài Gòn để kịp chuyến tàu sang Pháp.
+  > Cửa trước đã khóa, Huyền vòng vào bằng cửa bếp, áo ướt dính vào người, ngồi co ro bên bếp lửa tàn. Vài hôm sau, qua miệng người hầu, cô nghe tin ông Tân đã thu xếp vào Sài Gòn để kịp chuyến tàu sang Pháp. Hắn chạy nhanh thật, nhanh hơn cả lời hứa của hắn.
 - **Lời dẫn `T163` · HUYỀN** (`SUY NGHĨ` · 1/3 · nghỉ 0,85 s)
-  > Không thể để hắn phủi tay nhẹ thế được. Mình phải vào tận nơi bắt hắn nhìn mặt mình một lần nữa.
+  > Huyền nhìn vào gương mờ, thấy gương mặt mình vẫn đẹp, chỉ gầy đi và buồn hơn, mắt sâu thẳm như hai giếng nước. Cô thì thầm với bóng mình trong gương: "Người ta có thể quên một lời hứa trong một đêm, nhưng người nghe thì mang nó đi suốt cả đời. Mình phải đi, không phải để níu hắn, mà để tự tay khép lại cánh cửa này."
 
 ## Cảnh 40 — Bán nữ trang
 
 - **Bối cảnh:** tiệm vàng. **Hình dọc:** `canh-doc-40.webp`
 - **Diễn xuất:** Quyết liệt, thực tế.
 - **Lời dẫn `T164` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Đồ của hồi môn — tức nữ trang cha mẹ trao cho ngày cưới — nay chỉ còn lại một đôi vòng và cái kiềng đeo cổ.
+  > Sáng hôm sau, Huyền mở hộp gỗ nhỏ, đồ hồi môn cha mẹ trao ngày cưới nay chỉ còn một đôi vòng và cái kiềng đeo cổ. Cô cầm lên, nặng trĩu, rồi gói vào khăn tay, bước ra phố.
 - **Lời dẫn `T165` · HUYỀN** (`THOẠI` · 2/3 · nghỉ 0,45 s)
-  > Ông cân giúp tôi. Tôi bán cả.
+  > Trong tiệm vàng, tiếng cân leng keng, Huyền đặt gói khăn lên mặt quầy: "Ông cân giúp tôi. Tôi bán cả."
 - **Lời dẫn `T166` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Chỗ vàng bạc cuối cùng ấy đổi được một xấp tiền, vừa đủ tấm vé tàu vào thẳng Sài Gòn.
+  > Chỗ vàng bạc cuối cùng ấy đổi được một xấp tiền, vừa đủ tấm vé tàu vào thẳng Sài Gòn. Cô đếm tiền hai lần, rồi cất kỹ vào ngực áo.
 
 ## Cảnh 41 — Đường tìm người
 
 - **Bối cảnh:** ga, nhà trọ, cửa nhà Tân. **Hình dọc:** `canh-doc-41.webp`
 - **Diễn xuất:** Nhịp hành trình cạn dần.
 - **Lời dẫn `T167` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Đặt chân đến đất Sài Gòn xa lạ, cô hỏi qua nhà ga, qua mấy dãy nhà trọ, tiền trong túi vơi đi từng ngày. Mãi mới lần ra được căn nhà ông Tân đang ở tạm.
+  > Tàu vào Sài Gòn, nắng gắt, phố đông, Huyền hỏi qua nhà ga, qua mấy dãy nhà trọ, tiền trong túi vơi đi từng ngày, áo nâu bạc màu mà dáng vẫn thanh, giày mòn gót, người qua đường vẫn ngoái nhìn. Mãi mới lần ra được căn nhà ông Tân đang ở tạm, cửa sơn xanh, rèm cửa sổ gác hai khép hờ.
 - **Lời dẫn `T168` · HUYỀN** (`THOẠI` · 1/3 · nghỉ 0,45 s)
-  > Nhắn với ông Tân là có người từ Hà Nội vào đợi.
+  > Cô gõ cửa, giọng khản đặc: "Nhắn với ông Tân là có người từ Hà Nội vào đợi."
 - **Lời dẫn `T169` · NGƯỜI HẦU** (`THOẠI` · 2/3 · nghỉ 0,45 s)
-  > Ông chủ đi vắng ạ.
+  > Người hầu hé cửa, liếc cô từ đầu đến chân: "Ông chủ đi vắng ạ."
 - **Lời dẫn `T170` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,85 s)
-  > Trên khung cửa sổ gác hai, có bàn tay vừa vội vàng kéo sập tấm rèm lại.
+  > Huyền ngẩng lên. Trên khung cửa sổ gác hai, có bàn tay vừa vội vàng kéo sập tấm rèm lại. Đời là vậy, khi người ta còn muốn, ngàn dặm cũng gần, khi lòng đã nguội, một tấm rèm cũng thành bức tường.
 
 ## Cảnh 42 — Chặng 4 — Trụy lạc
 
 - **Bối cảnh:** phố đêm, thẻ chặng. **Hình dọc:** `canh-doc-42.webp`
 - **Diễn xuất:** [NO-HUMOR] Nặng, ngắt rõ.
 - **Lời dẫn `T171` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Từ đêm nay, tên thật của cô sẽ bị xóa khỏi sổ. Không người thân ở Sài Gòn, không tiền mua vé về Bắc, cha mẹ ở quê thì đã đoạn tuyệt.
+  > Mấy ngày sau đêm mưa ấy, Huyền vẫn lang thang ở Sài Gòn, tiền cạn, không dám quay lại nhà Tân, cũng không còn mặt mũi về Bắc. Phố Sài Gòn về đêm đèn vàng hắt trên mặt đường ướt, tiếng xe kéo lóc cóc xa dần. Không người thân ở Sài Gòn, không tiền mua vé về Bắc, cha mẹ ở quê thì đã đoạn tuyệt. Huyền đứng giữa phố lạ, áo nâu mỏng, tay ôm chiếc túi vải rỗng, đẹp mà lạc lõng như một bông hoa rơi xuống vũng nước.
 - **Lời dẫn `T172` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Hết sạch chỗ trú chân, cô lang thang ngoài phố đêm thì gặp một người đàn bà chủ nhà trọ.
+  > Hết sạch chỗ trú chân, cô lang thang ngoài phố đêm, bụng đói cồn cào, chân mỏi rã rời, thì gặp một người đàn bà chủ nhà trọ đứng dưới mái hiên, mắt nhìn cô từ đầu đến chân, chậm rãi, tính toán.
 
 ## Cảnh 43 — Không còn đường lui
 
 - **Bối cảnh:** nhà trọ, bà chủ. **Hình dọc:** `canh-doc-43.webp`
 - **Diễn xuất:** Bà chủ ngọt mà đanh; giới thiệu rõ bà trước khi thoại.
 - **Lời dẫn `T173` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Bà chủ ấy quen nhìn người cùng đường. Bà đón Huyền vào, dọn cơm nóng tận tay.
+  > Bà chủ ấy quen nhìn người cùng đường, nhất là những cô gái đẹp sa cơ. Bà đón Huyền vào, dọn cơm nóng tận tay, canh còn bốc khói, giọng ngọt như mía lùi.
 - **Lời dẫn `T174` · BÀ CHỦ** (`THOẠI` · 1/3 · nghỉ 0,45 s)
-  > Cháu đói thì ăn đi đã. Tiền nong tính sau.
+  > "Cháu đói thì ăn đi đã. Tiền nong tính sau."
 - **Lời dẫn `T175` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Đúng ba hôm sau, tiền nong được tính thật — cả tiền ăn, tiền ở lẫn tiền thuốc men.
+  > Đúng ba hôm sau, tiền nong được tính thật, cả tiền ăn, tiền ở lẫn tiền thuốc men, ghi rõ từng hào trong cuốn sổ tay của bà chủ. Huyền nhìn con số mà tay lạnh ngắt.
 - **Lời dẫn `T176` · BÀ CHỦ** (`THOẠI` · 2/3 · nghỉ 0,45 s)
-  > Giờ cô lấy gì trả tôi? Thôi, ở lại đây làm. Cơm, áo, giường nằm có cả — đời này ai chẳng bán một thứ gì.
+  > Bà chủ khép sổ, giọng đanh lại: "Giờ cô lấy gì trả tôi? Thôi, ở lại đây làm. Cơm, áo, giường nằm có cả, đời này ai chẳng bán một thứ gì."
 - **Lời dẫn `T177` · BÀ CHỦ** (`THOẠI` · 1/3 · nghỉ 0,45 s)
-  > Người ta bán chữ, bán hàng. Mình bán nụ cười. Khác nhau mỗi cái biển hiệu.
+  > "Người ta bán chữ, bán hàng. Mình bán nụ cười. Khác nhau mỗi cái biển hiệu."
 - **Lời dẫn `T178` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Bà ta chẳng cần lớn tiếng dọa nạt. Chỉ cần một món nợ không trả nổi là đủ khóa cửa.
+  > Bà ta chẳng cần lớn tiếng dọa nạt. Chỉ cần một món nợ không trả nổi là đủ khóa cửa. Huyền ngồi lặng, nghe tiếng mưa gõ trên mái tôn. Bà chủ đặt trước mặt cô một bộ áo dài mới, thơm mùi vải, và một hộp phấn son. Cô nhìn bộ áo rất lâu. Ngoài kia mưa vẫn rơi, trong này đèn vẫn sáng. Bà chủ không giục, chỉ ngồi chờ, như người ta chờ một con cá tự cắn câu.
 
 ## Cảnh 44 — Vào làng chơi
 
 - **Bối cảnh:** cửa làng chơi, sổ nợ. **Hình dọc:** `canh-doc-44.webp`
 - **Diễn xuất:** Huyền cười đắng, tỉnh táo.
 - **Lời dẫn `T179` · HUYỀN** (`THOẠI` · 2/3 · nghỉ 0,45 s)
-  > Cha tôi gả tôi, chồng tôi dùng tôi, người tình trả giá tôi. Giờ đến bà.
+  > Huyền nhìn bộ áo dài mới, rồi ngẩng lên, cười đắng: "Cha tôi gả tôi để lấy tiếng giàu. Chồng tôi dùng tôi để lấy mối làm ăn. Người tình trả giá tôi bằng hai chiếc nhẫn. Giờ đến bà, bà trả giá tôi bằng một món nợ."
 - **Lời dẫn `T180` · BÀ CHỦ** (`THOẠI` · 1/3 · nghỉ 0,45 s)
-  > Ở đây ít ra cô biết rõ giá của mình.
+  > Bà chủ không giận, chỉ mở cuốn sổ nợ, giọng tỉnh bơ: "Ở đây ít ra cô biết rõ giá của mình. Ngoài kia, người ta dùng cô mà còn bắt cô cảm ơn."
 - **Lời dẫn `T181` · HUYỀN** (`THOẠI` · 2/3 · nghỉ 0,45 s)
-  > Bà ghi sổ đi. Đừng ghi tên thật.
+  > Huyền im lặng một lúc, rồi nói rõ từng chữ: "Bà ghi sổ đi. Nhưng đừng ghi tên thật của tôi. Cái tên ấy, cha mẹ tôi đã xóa rồi."
 - **Lời dẫn `T182` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Bà chủ chấm mực, viết một cái tên khác. Từ nét bút ấy, cô con gái ông phán chính thức bước vào làng chơi.
+  > Bà chủ chấm mực, viết một cái tên khác, nét bút chậm rãi, mực đen loang trên giấy trắng. Từ nét bút ấy, cô con gái ông phán chính thức bước vào làng chơi.
 - **Lời dẫn `T183` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Câu nói của bà chủ đau nhất ở chỗ nó đúng một nửa — ngoài kia, người ta dùng cô mà còn chẳng cần sòng phẳng.
+  > Bà chủ nói đúng một nửa, và nửa đúng ấy mới đau. Ngoài kia, cha gả cô, chồng dùng cô, người tình trả giá cô, mà ai cũng nhân danh tình thương, lễ giáo, không ai chịu thừa nhận mình đang mua bán. Ở đây thì khác, giá ghi rõ trong sổ, nợ ghi rõ từng hào. Ít ra ở đây, người ta không giả vờ.
 
 ## Cảnh 45 — Đêm đầu tiên
 
 - **Bối cảnh:** phòng nhỏ, đèn đỏ. **Hình dọc:** `canh-doc-45.webp`
 - **Diễn xuất:** [NO-HUMOR] Rất chậm.
 - **Lời dẫn `T184` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 1,6 s)
-  > Đêm đầu tiên sau cánh cửa đèn đỏ, cô mở trang sau của cuốn vở học trò cũ, viết vỏn vẹn một dòng: hôm nay tôi không soi gương.
+  > Đêm đầu tiên sau cánh cửa đèn đỏ, Huyền mặc bộ áo dài mới ôm lấy eo thon, môi son đỏ, tóc uốn ôm vai, đứng trước gương mà không dám nhìn thẳng vào mắt mình. Tiếng nhạc vọng từ phòng khách, tiếng ly chạm, tiếng cười đàn ông. Cô mở trang sau của cuốn vở học trò cũ, viết vỏn vẹn một dòng: hôm nay tôi không soi gương.
 
 ## Cảnh 46 — Khách đủ hạng
 
 - **Bối cảnh:** bàn trà, khách. **Hình dọc:** `canh-doc-46.webp`
 - **Diễn xuất:** Châm biếm khách, nhịp dồn.
 - **Lời dẫn `T185` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,45 s)
-  > Từ đó, khách tìm tới đủ hạng: có ông ban ngày giảng luân lý, có ông làm thơ ca ngợi sự trinh tiết.
+  > Từ đó, khách tìm tới đủ hạng, ai cũng bị hút bởi vẻ đẹp của Huyền, eo thon, da trắng, ánh mắt buồn mà mê hoặc. Có ông ban ngày giảng luân lý, có ông làm thơ ca ngợi sự trinh tiết.
 - **Lời dẫn `T186` · KHÁCH** (`THOẠI` · 2/3 · nghỉ 0,45 s)
-  > Cái nhà này thật là nỗi nhục của phong hóa!
+  > Một ông khách nâng ly, giọng đạo mạo: "Cái nhà này thật là nỗi nhục của phong hóa!"
 - **Lời dẫn `T187` · KHÁCH** (`THOẠI` · 1/3 · nghỉ 0,45 s)
-  > Cho thêm ấm trà.
+  > Rồi ông ta liếc Huyền, hạ giọng: "Cho thêm ấm trà."
 - **Lời dẫn `T188` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,45 s)
-  > Nói cho dễ hiểu: ông ta vừa chê chỗ này làm hỏng đạo đức xã hội xong, đã ngồi lại tới tận hai giờ sáng — về sau cùng.
+  > Nói cho dễ hiểu, ông ta vừa chê chỗ này làm hỏng đạo đức xã hội xong, đã ngồi lại tới tận hai giờ sáng, về sau cùng.
 - **Lời dẫn `T189` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
   > Ban đêm họ gặp nhau ở đây, và ai cũng giả vờ không nhận ra ai. Tiện thật.
 
@@ -647,167 +653,167 @@
 - **Bối cảnh:** gương, phấn son. **Hình dọc:** `canh-doc-47.webp`
 - **Diễn xuất:** Mệt, đều; cầu nối chuyển ngược về Hà Nội.
 - **Lời dẫn `T190` · BÀ CHỦ** (`THOẠI` · 1/3 · nghỉ 0,45 s)
-  > Cười lên. Mắt cũng phải cười. Đàn ông trả tiền cho cái nhìn ấy đấy.
+  > Bà chủ đứng sau lưng Huyền trước gương, chỉnh lại cổ áo cho hở vừa đủ, giọng đanh: "Cười lên. Mắt cũng phải cười. Đàn ông trả tiền cho cái nhìn ấy đấy."
 - **Lời dẫn `T191` · HUYỀN** (`THOẠI` · 1/3 · nghỉ 0,45 s)
-  > Cười thế này được chưa ạ?
+  > Huyền mỉm cười trong gương, môi đỏ cong lên, mắt long lanh: "Cười thế này được chưa ạ?"
 - **Lời dẫn `T192` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Được đến mức chính cô cũng không phân biệt nổi đâu là giả. Nửa năm sau, món nợ của Huyền bị sang tay cho một nhà đèn đỏ lớn ngoài Hà Nội — cô lại quay về đúng thành phố cũ, chỉ khác cái tên.
+  > Được đến mức chính cô cũng không phân biệt nổi đâu là giả. Nửa năm sau, món nợ của Huyền bị sang tay cho một nhà đèn đỏ lớn ngoài Hà Nội, cô lại quay về đúng thành phố cũ, chỉ khác cái tên.
 
 ## Cảnh 48 — Tiền và tủi nhục
 
 - **Bối cảnh:** phòng nhỏ, gương. **Hình dọc:** `canh-doc-48.webp`
 - **Diễn xuất:** Đều, chua.
 - **Lời dẫn `T193` · HUYỀN** (`SUY NGHĨ` · 1/3 · nghỉ 0,45 s)
-  > Trả bà chủ, trả tiền áo, trả tiền phấn. Còn lại ba đồng.
+  > Đêm về, Huyền ngồi trước gương đếm tiền, áo dài trễ vai, phấn son còn nguyên: "Trả bà chủ, trả tiền áo, trả tiền phấn. Còn lại ba đồng."
 - **Lời dẫn `T194` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Nợ cũ vừa vơi đi một đồng thì bà chủ đã biên thêm món mới vào sổ.
+  > Nợ cũ vừa vơi đi một đồng thì bà chủ đã biên thêm món mới vào sổ. Vòng xoáy ấy không có điểm dừng.
 
 ## Cảnh 49 — Bệnh và sợ hãi
 
 - **Bối cảnh:** phòng khám, thuốc. **Hình dọc:** `canh-doc-49.webp`
 - **Diễn xuất:** Nhỏ, thương.
 - **Lời dẫn `T195` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,45 s)
-  > Rồi cô đổ bệnh. Thầy thuốc bắt mạch xong, kê đơn, nhưng không nhìn thẳng vào mắt cô.
+  > Rồi Huyền đổ bệnh, người gầy đi, da vẫn trắng mà xanh xao, mắt sâu thẳm. Thầy thuốc bắt mạch xong, kê đơn, nhưng không nhìn thẳng vào mắt cô, như sợ lây cái tiếng xấu.
 - **Lời dẫn `T196` · HUYỀN** (`THOẠI` · 2/3 · nghỉ 0,45 s)
-  > Còn chữa được không, thưa thầy?
+  > Huyền cầm tờ đơn, giọng nhỏ: "Còn chữa được không, thưa thầy?"
 - **Lời dẫn `T197` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Ông bảo còn, nếu được nghỉ. Về tới nhà, bà chủ hỏi lại một câu: nghỉ thì ai trả nợ.
+  > Ông bảo còn, nếu được nghỉ. Về tới nhà, bà chủ hỏi lại một câu: nghỉ thì ai trả nợ. Huyền gấp tờ đơn, cất vào túi, không nói gì nữa.
 
 ## Cảnh 50 — Bạn cũ xa lánh
 
 - **Bối cảnh:** phố đông. **Hình dọc:** `canh-doc-50.webp`
 - **Diễn xuất:** Lạnh, ngắn.
 - **Lời dẫn `T198` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Một chiều đi mua thuốc ngoài phố Hà Nội, cô bất ngờ chạm mặt cô bạn thân từng rủ mình đi khiêu vũ năm nào.
+  > Một chiều đi mua thuốc ngoài phố Hà Nội, nắng vàng hắt trên mặt đường, Huyền bất ngờ chạm mặt cô bạn thân từng rủ mình đi khiêu vũ năm nào, nay đã có chồng, áo dài gấm, tay đeo vòng ngọc.
 - **Lời dẫn `T199` · BẠN GÁI** (`THOẠI` · 3/3 · nghỉ 0,45 s)
-  > Huyền? Không, chắc tôi nhầm người.
+  > Cô bạn sững lại, mắt mở to, rồi vội quay đi: "Huyền? Không, chắc tôi nhầm người."
 - **Lời dẫn `T200` · HUYỀN** (`THOẠI` · 1/3 · nghỉ 0,45 s)
-  > Vâng. Chị nhầm.
+  > Huyền mỉm cười, nụ cười buồn mà đẹp: "Vâng. Chị nhầm."
 - **Lời dẫn `T201` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,85 s)
-  > Cô bạn kéo tay chồng rảo bước thật nhanh, như sợ mang tiếng với người đi đường.
+  > Cô bạn kéo tay chồng rảo bước thật nhanh, như sợ mang tiếng với người đi đường. Huyền đứng lại giữa phố, tay cầm gói thuốc, nhìn theo bóng bạn cũ xa dần. Đời là vậy, khi còn sáng, ai cũng muốn đứng gần, khi đã tối, ai cũng sợ bị lây bóng.
 
 ## Cảnh 51 — Nhớ Nàng Thơ
 
 - **Bối cảnh:** hồi tưởng lớp học đối lập phòng nhỏ. **Hình dọc:** `canh-doc-51.webp`
 - **Diễn xuất:** Đau, tự cười.
 - **Lời dẫn `T202` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Trở về căn phòng nhỏ, mở đáy rương ra, vẫn còn chiếc áo dài trắng thời đi học đã ngả màu vàng.
+  > Trở về căn phòng nhỏ, Huyền mở đáy rương ra, vẫn còn chiếc áo dài trắng thời đi học đã ngả màu vàng, thơm mùi long não. Cô áp áo vào ngực, nhớ lớp học, nhớ Quý đứng sau cột điện, nhớ Lưu tay kẹp sách sờn gáy.
 - **Lời dẫn `T203` · HUYỀN** (`THOẠI` · 2/3 · nghỉ 0,85 s)
-  > Mặc không vừa nữa. Vứt thì không nỡ.
+  > Cô tự cười, mắt ướt: "Mặc không vừa nữa. Vứt thì không nỡ."
 
 ## Cảnh 52 — Cuốn vở bắt đầu
 
 - **Bối cảnh:** đèn dầu, mưa, vở học trò. **Hình dọc:** `canh-doc-52.webp`
 - **Diễn xuất:** Chậm, sáng lên một ý chí.
 - **Lời dẫn `T204` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Cũng trong đêm mưa ấy, Huyền gạt sang một bên mấy dòng rời rạc cũ, lật những trang giấy còn trắng tinh ở đầu cuốn vở để viết lại trọn đời mình theo đúng thứ tự.
+  > Đêm mưa ấy, Huyền ngồi bên đèn dầu leo lét, gạt sang một bên mấy dòng rời rạc cũ, lật những trang giấy còn trắng tinh ở đầu cuốn vở để viết lại trọn đời mình theo đúng thứ tự. Ngoài kia mưa gõ trên mái tôn, trong này ngòi bút run run trên giấy.
 - **Lời dẫn `T205` · HUYỀN** (`ĐỌC VỞ` · 1/3 · nghỉ 0,85 s)
-  > Tôi tên là Huyền. Tôi viết tên thật, lần này thôi.
+  > Cô viết dòng đầu tiên, chữ rõ ràng, không run nữa: "Tôi tên là Huyền. Tôi viết tên thật, lần này thôi. Vì ngoài kia, không ai còn gọi tôi bằng cái tên ấy."
 
 ## Cảnh 53 — Viết để cảnh tỉnh
 
 - **Bối cảnh:** trang vở đầy dần. **Hình dọc:** `canh-doc-53.webp`
 - **Diễn xuất:** Đọc chữ viết, miệng không nhép.
 - **Lời dẫn `T206` · HUYỀN** (`ĐỌC VỞ` · 1/3 · nghỉ 0,45 s)
-  > Nếu có cô gái nào đọc đến đây, xin cứ hỏi. Hỏi cho đến khi có người trả lời.
+  > "Nếu có cô gái nào đọc đến đây, xin cứ hỏi. Hỏi cho đến khi có người trả lời. Đừng im lặng như tôi, im lặng là cách người ta dạy con gái tự chôn mình."
 - **Lời dẫn `T207` · HUYỀN** (`ĐỌC VỞ` · 2/3 · nghỉ 0,45 s)
-  > Nếu có bậc cha mẹ nào đọc đến đây, xin nghe con mình nói hết một câu.
+  > "Nếu có bậc cha mẹ nào đọc đến đây, xin nghe con mình nói hết một câu. Chỉ một câu thôi, có khi cứu được cả một đời người."
 - **Lời dẫn `T208` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Cô viết liền mười bảy đêm dưới ngọn đèn dầu leo lét. Đêm nào bà chủ cũng ghi thêm tiền dầu vào sổ.
+  > Cô viết liền mười bảy đêm dưới ngọn đèn dầu leo lét, mắt mờ đi, tay mỏi rã rời. Đêm nào bà chủ cũng ghi thêm tiền dầu vào sổ.
 - **Lời dẫn `T209` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Đúng là mọi thứ đều tính thành nợ — trừ sự thật mà cô giữ được trên từng trang giấy.
+  > Đúng là mọi thứ đều tính thành nợ, trừ sự thật mà cô giữ được trên từng trang giấy. Sự thật ấy không ai mua được, cũng không ai xóa được.
 
 ## Cảnh 54 — Quay lại khung mở
 
 - **Bối cảnh:** phòng nhỏ, ba người. **Hình dọc:** `canh-doc-54.webp`
 - **Diễn xuất:** Trở lại đêm mở khung, trầm.
 - **Lời dẫn `T210` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Và đó là cuốn vở mà đêm ấy, trong căn phòng đèn đỏ, Huyền đặt thẳng vào tay tôi. Tay cô run, nhưng mắt thì khô ráo.
+  > Và đó là cuốn vở mà đêm ấy, trong căn phòng đèn đỏ, Huyền đặt thẳng vào tay tôi. Áo dài ôm eo, son đỏ, ánh mắt khô và thẳng như lúc đầu. Tay cô run, nhưng mắt thì không khóc. Quý đứng bên cạnh, mũ cầm trong tay, không nói được câu nào.
 
 ## Cảnh 55 — Lời Huyền gửi lại
 
 - **Bối cảnh:** cận mặt Huyền. **Hình dọc:** `canh-doc-55.webp`
 - **Diễn xuất:** Khàn, dứt khoát.
 - **Lời dẫn `T211` · HUYỀN** (`THOẠI` · 1/3 · nghỉ 0,45 s)
-  > Anh cầm lấy. Đừng thương hại tôi, thương hại thì ai cho cũng được.
+  > Huyền nhìn thẳng vào tôi, giọng khàn mà dứt khoát: "Anh cầm lấy. Đừng thương hại tôi, thương hại thì ai cho cũng được, rẻ lắm."
 - **Lời dẫn `T212` · HUYỀN** (`THOẠI` · 2/3 · nghỉ 0,45 s)
-  > Chỉ xin kể cho đúng: tôi không sinh ra đã thế này.
+  > "Chỉ xin kể cho đúng: tôi không sinh ra đã thế này. Không ai sinh ra đã thế này cả."
 - **Lời dẫn `T213` · HUYỀN** (`THOẠI` · 1/3 · nghỉ 0,85 s)
-  > Kể cả những chỗ tôi sai. Đừng sửa giúp tôi.
+  > "Kể cả những chỗ tôi sai. Đừng sửa giúp tôi. Sửa giúp là lại một lần nữa người ta dạy tôi phải ngoan."
 
 ## Cảnh 56 — Quý lặng người
 
 - **Bối cảnh:** Quý đứng, mũ dưới đất. **Hình dọc:** `canh-doc-56.webp`
 - **Diễn xuất:** [NO-HUMOR] Nghẹn rồi buông.
 - **Lời dẫn `T214` · QUÝ** (`THOẠI` · 2/3 · nghỉ 0,45 s)
-  > Ngày xưa anh chỉ biết yêu một Nàng Thơ trong thơ của anh.
+  > Quý cúi đầu, giọng nghẹn: "Ngày xưa anh chỉ biết yêu một Nàng Thơ trong thơ của anh. Anh yêu cái bóng của em, không phải em."
 - **Lời dẫn `T215` · QUÝ** (`THOẠI` · 2/3 · nghỉ 0,45 s)
-  > Anh chưa một lần hỏi em đang nghĩ gì.
+  > "Anh chưa một lần hỏi em đang nghĩ gì. Anh làm thơ tám khổ, mà không hỏi nổi một câu."
 - **Lời dẫn `T216` · HUYỀN** (`THOẠI` · 1/3 · nghỉ 0,85 s)
-  > Hôm nay anh hỏi được rồi đấy. Muộn thôi.
+  > Huyền nhìn Quý, ánh mắt dịu lại một chút: "Hôm nay anh hỏi được rồi đấy. Muộn thôi. Muộn còn hơn không bao giờ, anh Quý ạ."
 
 ## Cảnh 57 — Người kể khép vở
 
 - **Bối cảnh:** tay người kể giữ vở. **Hình dọc:** `canh-doc-57.webp`
 - **Diễn xuất:** Lặng, nặng.
 - **Lời dẫn `T217` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 1,5 s)
-  > Quý đứng lặng, chẳng buồn nhặt chiếc mũ dưới đất. Tôi ôm cuốn vở bằng cả hai tay, rồi hai đứa lẳng lặng bước ra.
+  > Quý đứng lặng, chẳng buồn nhặt chiếc mũ dưới đất. Tôi ôm cuốn vở bằng cả hai tay, nặng như ôm cả một đời người, rồi hai đứa lẳng lặng bước ra, không ai nói thêm câu nào.
 
 ## Cảnh 58 — Đêm mưa phố vắng
 
 - **Bối cảnh:** phố mưa, cửa đèn đỏ khép. **Hình dọc:** `canh-doc-61.webp`
 - **Diễn xuất:** Chậm, hình ảnh cuối về Huyền.
 - **Lời dẫn `T218` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,85 s)
-  > Cánh cửa gỗ khép lại sau lưng chúng tôi. Ánh đèn đỏ vẫn hắt ra mặt đường ướt — Huyền ở lại bên trong.
+  > Cánh cửa gỗ khép lại sau lưng chúng tôi, tiếng then cài khô khốc. Ánh đèn đỏ vẫn hắt ra mặt đường ướt, mưa rơi đều đều. Huyền ở lại bên trong, với cuốn vở đã trao đi, và một cái tên không ai gọi nữa.
 
 ## Cảnh 59 — Trang vở cuối
 
 - **Bối cảnh:** trang vở cuối. **Hình dọc:** `canh-doc-62.webp`
 - **Diễn xuất:** Đọc chậm, vang nhẹ lời dặn cuối cùng.
 - **Lời dẫn `T219` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Về đến nhà, tôi mở tới dòng chữ cuối cùng Huyền để lại ở bìa sau.
+  > Về đến nhà, đèn dầu thắp lên, tôi mở tới dòng chữ cuối cùng Huyền để lại ở bìa sau, chữ viết nghiêng, mực đã nhòe một góc.
 - **Lời dẫn `T220` · HUYỀN** (`ĐỌC VỞ` · 1/3 · nghỉ 0,85 s)
-  > Kể từ đầu. Đừng cắt lấy đoạn giữa rồi kết tội tôi.
+  > "Kể từ đầu. Đừng cắt lấy đoạn giữa rồi kết tội tôi. Ai cũng có một đoạn giữa không muốn ai nhìn, khác nhau ở chỗ có người được giấu, có người bị phơi ra."
 
 ## Cảnh 60 — Bình minh Hà Nội
 
 - **Bối cảnh:** phố Hà Nội bình minh. **Hình dọc:** `canh-doc-63.webp`
 - **Diễn xuất:** Sáng, chua nhẹ.
 - **Lời dẫn `T221` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Ngoài phố trời vừa hửng sáng. Xe kéo lại chạy, hàng phở lại mở, bao người lương thiện lại bắt đầu một ngày sạch sẽ và bận rộn — như thể đêm qua chẳng có chuyện gì.
+  > Ngoài phố trời vừa hửng sáng, sương mỏng trên mặt hồ, xe kéo lại chạy lóc cóc, hàng phở bốc khói, bao người lương thiện lại bắt đầu một ngày sạch sẽ và bận rộn, như thể đêm qua chẳng có chuyện gì. Chỉ có tôi và Quý đi ngược dòng người, tay ôm cuốn vở, lòng nặng trĩu.
 
 ## Cảnh 61 — Thẻ đúc kết
 
 - **Bối cảnh:** thẻ tổng kết. **Hình dọc:** `canh-doc-58.webp`
 - **Diễn xuất:** Liệt kê có ngắt, không kết tội.
 - **Lời dẫn `T222` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Bốn chặng đời trong cuốn vở khép lại thành một vòng khép kín: một đứa trẻ hỏi mà không ai đáp, một thiếu nữ ra phố không ai dặn.
+  > Bốn chặng đời trong cuốn vở khép lại thành một vòng tròn: một đứa trẻ hỏi mà không ai đáp, một cô gái được dạy phải ngoan, mà không ai dạy cách sống.
 - **Lời dẫn `T223` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
   > Một người vợ bị chồng đẩy ra tiếp khách, rồi một người đàn bà bị khóa chân bằng cuốn sổ nợ.
 - **Lời dẫn `T224` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,45 s)
-  > Vậy lỗi ở ai? Ở Huyền — người đã tò mò, đã yêu, đã vụng trộm, đã không chịu ngồi im trong lồng?
+  > Vậy lỗi ở ai? Ở Huyền, người đã tò mò, đã yêu, đã vụng trộm, đã không chịu ngồi im trong lồng?
 - **Lời dẫn `T225` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
   > Ở cha mẹ giấu giếm rồi ép gả? Ở Kim đem vợ làm mồi, Tân mua tình bằng nhẫn, bà chủ giữ người bằng nợ?
 - **Lời dẫn `T226` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Hay ở cả một xã hội Âu hóa nửa mùa — miệng hô tự do, tay vẫn giữ nguyên xiềng xích?
+  > Hay ở cả một xã hội Âu hóa nửa mùa, miệng hô tự do, tay vẫn giữ nguyên xiềng xích? Câu hỏi ấy, Huyền để lại cho bạn. Đừng vội trả lời, hãy nhớ câu đầu tiên cô nói: đừng kết tội khi chưa đọc hết.
 
 ## Cảnh 62 — Hỏi khán giả
 
 - **Bối cảnh:** thẻ câu hỏi. **Hình dọc:** `canh-doc-59.webp`
 - **Diễn xuất:** Hỏi thật, chờ câu trả lời.
 - **Lời dẫn `T227` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Tôi không giảng đạo. Vũ Trọng Phụng cũng không. Tôi chỉ hỏi bạn một câu.
+  > Tôi không giảng đạo. Vũ Trọng Phụng cũng không. Ông chỉ kể, rồi để người đọc tự thấy mình trong đó. Tôi chỉ hỏi bạn một câu.
 - **Lời dẫn `T228` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,45 s)
-  > Theo bạn, chỉ cần một người trong câu chuyện này làm khác đi, thì đó là ai — và ở khoảnh khắc nào?
+  > Theo bạn, chỉ cần một người trong câu chuyện này làm khác đi, thì đó là ai, và ở khoảnh khắc nào? Mẹ Huyền trả lời câu hỏi năm ấy? Cha cô không ép gả? Kim không kéo ghế? Hay Huyền không bước qua cánh cửa đêm mưa?
 - **Lời dẫn `T229` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Viết cho tôi ở phần bình luận. Kể cả khi bạn nghĩ lỗi có một phần của Huyền.
+  > Viết cho tôi ở phần bình luận. Kể cả khi bạn nghĩ lỗi có một phần của Huyền. Chỉ xin đừng kết tội khi chưa đọc hết, như cô đã dặn.
 
 ## Cảnh 63 — Tease series
 
 - **Bối cảnh:** phố, thẻ series. **Hình dọc:** `canh-doc-60.webp`
 - **Diễn xuất:** Ấm, mời, không lấn bi kịch.
 - **Lời dẫn `T230` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Hẹn gặp bạn ở tác phẩm văn học Việt tiếp theo, trên kênh Thế Giới Truyện Cổ Tích.
+  > Hẹn gặp bạn ở tác phẩm văn học Việt tiếp theo.
 - **Lời dẫn `T231` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
   > Nơi những số phận cũ được kể lại cho đúng, không tô hồng, không kết tội vội.
 
@@ -816,4 +822,5 @@
 - **Bối cảnh:** thẻ credits. **Hình dọc:** `canh-doc-64.webp`
 - **Diễn xuất:** Trung tính, rõ.
 - **Lời dẫn `T232` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Kể lại theo tiểu thuyết Làm Đĩ của nhà văn Vũ Trọng Phụng — đăng dài kỳ năm một chín ba sáu, in sách năm một chín ba chín.
+  > Kể lại theo tiểu thuyết Làm Đĩ của nhà văn Vũ Trọng Phụng, đăng dài kỳ năm một chín ba sáu, in sách năm một chín ba chín. Cảm ơn bạn đã đọc hết cùng Huyền.
+
