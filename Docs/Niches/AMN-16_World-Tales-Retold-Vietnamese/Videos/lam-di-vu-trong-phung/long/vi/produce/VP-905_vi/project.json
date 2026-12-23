@@ -1,0 +1,11 @@
+{
+ "schema": 1,
+ "id": "VP-905",
+ "name": "lam-di-full-film-ui-giay-muc-do",
+ "niche": "AMN-16",
+ "lang": "vi",
+ "composition": {"width": 1920, "height": 1080, "fps": 30},
+ "inputs": {"timeline": "timeline.json", "register": "asset-register.md",
+            "images": "assets", "sounds": "assets"},
+ "output": "build"
+}
