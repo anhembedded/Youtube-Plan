@@ -1,0 +1,448 @@
+[Script Info]
+; Doc full man hinh 1080x1920 - phu de vung tren ne UI TikTok (tren 150, rail phai 205, caption duoi trong)
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ong-giao-dan,Noto Sans,57,&H004FD5FF,&H00FFFFFF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,14,10,0,8,44,205,244,1
+Style: lao-hac,Noto Sans,57,&H00FFDB7F,&H00FFFFFF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,14,10,0,8,44,205,244,1
+Style: ong-giao,Noto Sans,57,&H009AE98C,&H00FFFFFF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,14,10,0,8,44,205,244,1
+Style: vo-ong-giao,Noto Sans,57,&H00AB8FFF,&H00FFFFFF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,14,10,0,8,44,205,244,1
+Style: binh-tu,Noto Sans,57,&H004DA9FF,&H00FFFFFF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,14,10,0,8,44,205,244,1
+Style: hang-xom,Noto Sans,57,&H00FFA3C5,&H00FFFFFF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,14,10,0,8,44,205,244,1
+Style: header,Noto Sans,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,-1,0,0,0,100,100,2,0,12,8,0,7,40,220,172,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:06:20.18,header,,0,0,0,,LÃO HẠC — NAM CAO
+Dialogue: 1,0:00:00.00,0:00:01.81,ong-giao-dan,,0,0,0,,{\k20}Một {\k20}ông {\k20}lão {\k20}bán {\k20}con\N{\k20}chó {\k20}của {\k25}mình {\k18}rồi
+Dialogue: 1,0:00:01.83,0:00:03.25,ong-giao-dan,,0,0,0,,{\k25}khóc {\k20}như {\k20}mất\N{\k20}một {\k20}đứa {\k39}con.
+Dialogue: 1,0:00:03.27,0:00:05.38,ong-giao-dan,,0,0,0,,{\k15}Mà {\k20}gọi {\k15}là {\k20}con {\k20}chó\N{\k20}thì {\k20}sai {\k32}bét: {\k20}nhà {\k31}lão,
+Dialogue: 1,0:00:05.39,0:00:07.48,ong-giao-dan,,0,0,0,,{\k15}nó {\k15}là {\k20}CẬU {\k37}Vàng, {\k25}danh\N{\k25}xưng {\k25}sang {\k20}như {\k28}thiếu
+Dialogue: 1,0:00:07.50,0:00:09.73,ong-giao-dan,,0,0,0,,{\k20}gia {\k20}bốn {\k45}chân. {\k20}Tôi\N{\k25}từng {\k25}cười {\k32}lão, {\k20}giờ {\k18}chỉ
+Dialogue: 1,0:00:09.75,0:00:11.38,ong-giao-dan,,0,0,0,,{\k25}muốn {\k15}tự {\k30}check\N{\k20}var {\k30}chính {\k43}mình.
+Dialogue: 1,0:00:12.03,0:00:16.59,ong-giao-dan,,0,0,0,,Câu chuyện ấy chính là Lão Hạc,\Ntruyện ngắn của Nam Cao,\Nđăng báo lần đầu năm 1943.
+Dialogue: 1,0:00:16.94,0:00:21.50,ong-giao-dan,,0,0,0,,Ông là cây bút hiện thực phê phán,\Nchuyên viết về người nông dân nghèo\Nbị vùi dập mà vẫn giữ nhân phẩm.
+Dialogue: 1,0:00:21.85,0:00:27.63,ong-giao-dan,,0,0,0,,Qua lời ông giáo: một ông lão nghèo,\Ncậu Vàng, và lời hứa với con đi xa.\NNghe thì hài đấy, càng nghe càng đau.
+Dialogue: 1,0:00:28.13,0:00:30.11,ong-giao-dan,,0,0,0,,{\k20}Tôi {\k15}là {\k20}ông {\k25}giáo {\k37}làng,\N{\k20}nhà {\k25}cạnh {\k20}nhà {\k18}lão
+Dialogue: 1,0:00:30.13,0:00:32.16,ong-giao-dan,,0,0,0,,{\k40}Hạc. {\k20}Hồi {\k15}ấy {\k20}tôi {\k25}cũng\N{\k30}nghèo {\k20}bền {\k35}vững,
+Dialogue: 1,0:00:32.18,0:00:34.18,ong-giao-dan,,0,0,0,,{\k30}lương {\k30}tháng {\k20}nào {\k25}cũng\N{\k15}co {\k20}kéo {\k20}như {\k25}chăn {\k17}mùa
+Dialogue: 1,0:00:34.20,0:00:36.25,ong-giao-dan,,0,0,0,,{\k44}lạnh. {\k20}Vậy {\k15}mà {\k20}tôi {\k20}vẫn\N{\k25}đánh {\k20}giá {\k20}nhà {\k23}hàng
+Dialogue: 1,0:00:36.27,0:00:37.85,ong-giao-dan,,0,0,0,,{\k32}xóm: {\k15}ví {\k37}mỏng, {\k10}ý {\k25}kiến {\k39}dày.
+Dialogue: 1,0:00:38.50,0:00:40.60,ong-giao-dan,,0,0,0,,{\k25}Làng {\k20}tôi {\k25}ngày {\k28}ấy,\N{\k30}không {\k15}có {\k30}ruộng {\k20}thì {\k20}làm
+Dialogue: 1,0:00:40.62,0:00:42.75,ong-giao-dan,,0,0,0,,{\k25}thuê {\k25}theo {\k45}ngày. {\k15}Ốm\N{\k20}nằm {\k20}một {\k25}ngày {\k15}là {\k25}bụng
+Dialogue: 1,0:00:42.77,0:00:44.90,ong-giao-dan,,0,0,0,,{\k30}trống {\k20}một {\k45}ngày. {\k15}Hệ\N{\k30}thống {\k15}an {\k25}sinh {\k20}lúc {\k15}đó
+Dialogue: 1,0:00:44.92,0:00:46.88,ong-giao-dan,,0,0,0,,{\k20}tên {\k15}là {\k25}hàng {\k20}xóm {\k20}tốt\N{\k38}bụng, {\k15}mà {\k25}hàng {\k20}xóm
+Dialogue: 1,0:00:46.90,0:00:48.23,ong-giao-dan,,0,0,0,,{\k20}thì {\k20}hôm {\k33}tốt, {\k20}hôm {\k40}bận.
+Dialogue: 1,0:00:48.88,0:00:50.88,ong-giao-dan,,0,0,0,,{\k20}Lão {\k20}Hạc {\k25}sống {\k20}một {\k25}mình\N{\k20}với {\k20}một {\k30}thành {\k22}viên
+Dialogue: 1,0:00:50.90,0:00:52.98,ong-giao-dan,,0,0,0,,{\k20}nữa {\k30}trong {\k15}hộ {\k25}khẩu\N{\k25}tình {\k32}cảm: {\k20}cậu {\k43}Vàng.
+Dialogue: 1,0:00:53.00,0:00:54.95,ong-giao-dan,,0,0,0,,{\k37}Vâng, {\k32}CẬU, {\k25}nghe\N{\k20}như {\k30}thiếu {\k20}gia {\k20}nhà {\k13}có
+Dialogue: 1,0:00:54.97,0:00:56.61,ong-giao-dan,,0,0,0,,{\k32}của, {\k20}chỉ {\k30}thiếu {\k15}xe {\k20}kéo {\k48}riêng.
+Dialogue: 1,0:00:56.63,0:00:58.82,ong-giao-dan,,0,0,0,,{\k20}Cậu {\k25}ngồi {\k42}thẳng, {\k25}vibe\N{\k20}ông {\k20}chủ {\k25}đích {\k43}thực.
+Dialogue: 1,0:00:59.47,0:01:01.50,lao-hac,,0,0,0,,{\k19}Cậu {\k24}Vàng {\k14}ăn {\k34}đi. {\k19}Hôm\N{\k19}nay {\k14}có {\k14}ít {\k14}cá {\k34}kho,
+Dialogue: 1,0:01:01.52,0:01:03.37,lao-hac,,0,0,0,,{\k19}cậu {\k14}ăn {\k24}phần {\k19}đầu\N{\k14}cá {\k31}này, {\k24}ngon {\k40}lắm.
+Dialogue: 1,0:01:03.65,0:01:05.69,lao-hac,,0,0,0,,{\k15}Ăn {\k15}từ {\k15}từ {\k44}thôi. {\k19}Nhà\N{\k24}mình {\k19}hai {\k29}miệng {\k26}ăn,
+Dialogue: 1,0:01:05.71,0:01:08.32,lao-hac,,0,0,0,,{\k19}cậu {\k19}một {\k36}suất, {\k19}tôi {\k19}một\N{\k36}suất, {\k14}rõ {\k24}ràng {\k24}sòng {\k51}phẳng.
+Dialogue: 1,0:01:08.60,0:01:10.65,lao-hac,,0,0,0,,{\k15}Ăn {\k25}xong {\k15}ra {\k20}sân {\k25}phơi\N{\k37}nắng, {\k30}chiều {\k20}tôi {\k19}làm
+Dialogue: 1,0:01:10.67,0:01:11.96,lao-hac,,0,0,0,,{\k15}về {\k20}lại {\k15}có {\k20}quà {\k20}cho {\k39}cậu.
+Dialogue: 1,0:01:12.34,0:01:14.26,ong-giao-dan,,0,0,0,,{\k25}Chia {\k25}suất {\k20}như {\k25}chia\N{\k15}cổ {\k25}phần {\k25}công {\k34}ty.
+Dialogue: 1,0:01:14.28,0:01:16.37,ong-giao-dan,,0,0,0,,{\k15}Cổ {\k25}đông {\k20}bốn {\k25}chân {\k20}chỉ\N{\k20}góp {\k15}sự {\k25}đáng {\k32}yêu, {\k14}cổ
+Dialogue: 1,0:01:16.40,0:01:17.64,ong-giao-dan,,0,0,0,,{\k20}tức {\k25}nhận {\k20}đều {\k20}mỗi {\k39}bữa.
+Dialogue: 1,0:01:18.29,0:01:20.10,ong-giao,,0,0,0,,{\k14}Cụ {\k19}Hạc {\k19}hôm {\k19}nay\N{\k28}không {\k14}đi {\k19}làm {\k23}thuê {\k26}à?
+Dialogue: 1,0:01:20.48,0:01:22.16,lao-hac,,0,0,0,,{\k29}Người {\k14}ta {\k24}chưa\N{\k31}gọi, {\k19}ông {\k24}giáo {\k30}ạ.
+Dialogue: 1,0:01:22.18,0:01:24.32,lao-hac,,0,0,0,,{\k19}Tôi {\k10}ở {\k19}nhà {\k29}trông {\k19}cậu\N{\k36}Vàng, {\k19}kẻo {\k19}cậu {\k44}buồn.
+Dialogue: 1,0:01:24.70,0:01:26.63,ong-giao,,0,0,0,,{\k14}Cụ {\k28}trông {\k19}cậu {\k36}Vàng,\N{\k19}thế {\k14}ai {\k28}trông {\k34}cụ?
+Dialogue: 1,0:01:27.01,0:01:28.44,lao-hac,,0,0,0,,{\k19}Cậu {\k24}Vàng {\k29}trông {\k19}tôi {\k19}chứ {\k35}ai.
+Dialogue: 1,0:01:28.46,0:01:30.02,lao-hac,,0,0,0,,{\k19}Tôi {\k36}buồn, {\k19}cậu\N{\k19}nằm {\k19}bên {\k46}cạnh.
+Dialogue: 1,0:01:30.04,0:01:31.73,lao-hac,,0,0,0,,{\k19}Nhà {\k19}hai {\k29}người\N{\k29}trông {\k24}nhau {\k15}là {\k35}đủ.
+Dialogue: 1,0:01:32.11,0:01:33.81,ong-giao-dan,,0,0,0,,{\k20}Một {\k25}vòng {\k20}lặp\N{\k25}chăm {\k20}sóc {\k25}khép {\k37}kín.
+Dialogue: 1,0:01:33.83,0:01:35.76,ong-giao-dan,,0,0,0,,{\k20}Tôi {\k25}nghe {\k15}mà {\k25}buồn\N{\k37}cười; {\k20}giờ {\k29}người {\k23}đáng
+Dialogue: 1,0:01:35.78,0:01:36.56,ong-giao-dan,,0,0,0,,{\k25}cười {\k15}là {\k39}tôi.
+Dialogue: 1,0:01:37.21,0:01:38.74,vo-ong-giao,,0,0,0,,{\k20}Nhà {\k25}mình {\k20}còn\N{\k25}đong {\k20}gạo {\k45}chịu.
+Dialogue: 1,0:01:38.77,0:01:41.29,vo-ong-giao,,0,0,0,,{\k20}Ông {\k25}sang {\k25}chơi {\k20}thì {\k38}chơi,\N{\k25}đừng {\k20}hứa {\k25}giúp {\k15}gì {\k40}đấy.
+Dialogue: 1,0:01:41.67,0:01:44.07,ong-giao,,0,0,0,,{\k20}Tôi {\k20}chỉ {\k24}sang {\k20}nói {\k34}chuyện\N{\k20}cho {\k20}lão {\k15}đỡ {\k24}buồn {\k42}thôi.
+Dialogue: 1,0:01:44.45,0:01:46.42,vo-ong-giao,,0,0,0,,{\k20}Nói {\k34}chuyện {\k20}thì {\k44}được.\N{\k20}Ông {\k20}hứa {\k41}miệng,
+Dialogue: 1,0:01:46.44,0:01:48.78,vo-ong-giao,,0,0,0,,{\k30}người {\k15}ta {\k30}trông {\k32}vào,\N{\k20}nhà {\k25}mình {\k20}lấy {\k15}gì {\k15}mà {\k32}đỡ?
+Dialogue: 1,0:01:49.16,0:01:51.11,ong-giao-dan,,0,0,0,,{\k15}Vợ {\k20}tôi {\k15}là {\k25}giám {\k20}đốc\N{\k20}tài {\k42}chính, {\k20}nói {\k20}câu
+Dialogue: 1,0:01:51.13,0:01:53.11,ong-giao-dan,,0,0,0,,{\k20}nào {\k25}chốt {\k15}sổ {\k20}câu {\k35}ấy.\N{\k35}Thương {\k30}người {\k20}thì
+Dialogue: 1,0:01:53.13,0:01:54.69,ong-giao-dan,,0,0,0,,{\k47}thương, {\k30}nhưng\N{\k35}thương {\k25}bằng {\k20}cái
+Dialogue: 1,0:01:54.71,0:01:55.81,ong-giao-dan,,0,0,0,,{\k15}gì {\k25}chưa {\k15}có {\k20}đáp {\k35}án.
+Dialogue: 1,0:01:56.46,0:01:58.88,ong-giao,,0,0,0,,{\k20}Con {\k24}trai {\k15}cụ {\k15}đi {\k15}xa {\k20}lâu\N{\k37}chưa, {\k15}có {\k20}thư {\k15}về {\k46}không?
+Dialogue: 1,0:01:59.26,0:02:01.34,lao-hac,,0,0,0,,{\k16}Nó {\k16}đi {\k21}mấy {\k21}năm {\k34}rồi,\N{\k26}biền {\k26}biệt {\k31}chẳng {\k20}một
+Dialogue: 1,0:02:01.36,0:02:03.42,lao-hac,,0,0,0,,{\k16}lá {\k42}thư. {\k21}Tôi {\k16}để {\k26}dành\N{\k26}tiền {\k16}và {\k21}giữ {\k24}mảnh
+Dialogue: 1,0:02:03.44,0:02:04.48,lao-hac,,0,0,0,,{\k26}vườn {\k21}này {\k21}cho {\k36}nó.
+Dialogue: 1,0:02:04.86,0:02:07.55,ong-giao,,0,0,0,,{\k14}Cụ {\k19}giữ {\k24}tiền {\k19}làm {\k14}gì {\k19}cho {\k31}khổ,\N{\k14}cứ {\k24}tiêu {\k19}cho {\k24}khỏe {\k48}người.
+Dialogue: 1,0:02:07.93,0:02:09.60,lao-hac,,0,0,0,,{\k30}Không {\k44}được.\N{\k25}Tiền {\k15}ấy {\k20}của {\k34}nó.
+Dialogue: 1,0:02:09.62,0:02:11.26,lao-hac,,0,0,0,,{\k15}Nó {\k15}về {\k20}còn {\k25}cưới\N{\k27}vợ, {\k25}dựng {\k39}nhà.
+Dialogue: 1,0:02:11.27,0:02:13.43,lao-hac,,0,0,0,,{\k20}Tôi {\k25}tiêu {\k20}của {\k27}nó, {\k25}nhìn\N{\k20}mặt {\k15}nó {\k20}sao {\k43}đặng.
+Dialogue: 1,0:02:13.81,0:02:15.68,ong-giao-dan,,0,0,0,,{\k20}Tôi {\k20}gật {\k15}gù {\k20}cho {\k32}qua,\N{\k25}chưa {\k25}load {\k25}được {\k8}ý
+Dialogue: 1,0:02:15.70,0:02:17.93,ong-giao-dan,,0,0,0,,{\k49}nghĩa. {\k20}Mãi {\k20}sau {\k20}mới\N{\k37}hiểu, {\k20}lão {\k20}giữ {\k25}tiền {\k13}ấy
+Dialogue: 1,0:02:17.94,0:02:19.37,ong-giao-dan,,0,0,0,,{\k25}bằng {\k15}cả {\k25}phần {\k20}đời {\k20}còn {\k38}lại.
+Dialogue: 1,0:02:20.02,0:02:21.81,ong-giao-dan,,0,0,0,,{\k16}Vợ {\k21}lão {\k16}đã {\k16}ra {\k16}đi\N{\k21}mãi {\k21}mãi {\k16}từ {\k38}lâu.
+Dialogue: 1,0:02:21.83,0:02:23.80,ong-giao-dan,,0,0,0,,{\k21}Con {\k26}trai {\k21}lão {\k36}thương\N{\k21}một {\k16}cô {\k34}gái, {\k24}muốn
+Dialogue: 1,0:02:23.82,0:02:25.66,ong-giao-dan,,0,0,0,,{\k26}cưới {\k16}mà {\k21}nhà\N{\k31}không {\k16}đủ {\k26}tiền {\k16}lo {\k34}lễ.
+Dialogue: 1,0:02:25.68,0:02:27.75,ong-giao-dan,,0,0,0,,{\k26}Hàng {\k21}xóm {\k21}bàn {\k21}tán\N{\k21}như {\k21}xem {\k26}phim {\k21}dài {\k31}tập,
+Dialogue: 1,0:02:27.77,0:02:29.47,ong-giao-dan,,0,0,0,,{\k21}chỉ {\k31}người {\k31}trong\N{\k26}cuộc {\k26}lặng {\k35}im.
+Dialogue: 1,0:02:30.12,0:02:32.12,ong-giao-dan,,0,0,0,,{\k26}Thời {\k16}ấy {\k31}thanh {\k26}niên\N{\k16}bỏ {\k26}làng {\k16}đi {\k21}đồn {\k25}điền
+Dialogue: 1,0:02:32.14,0:02:34.38,ong-giao-dan,,0,0,0,,{\k21}cao {\k16}su {\k16}xa {\k42}lắm. {\k16}Đi\N{\k21}thì {\k21}hứa {\k21}gửi {\k26}tiền {\k26}về,
+Dialogue: 1,0:02:34.40,0:02:36.41,ong-giao-dan,,0,0,0,,{\k31}nhiều {\k21}nhà {\k21}chờ {\k21}năm\N{\k21}này {\k21}qua {\k21}năm {\k26}khác {\k20}chỉ
+Dialogue: 1,0:02:36.43,0:02:38.64,ong-giao-dan,,0,0,0,,{\k26}được {\k16}sự {\k16}im {\k47}lặng. {\k21}Con\N{\k26}trai {\k21}lão {\k26}cũng {\k24}giận
+Dialogue: 1,0:02:38.66,0:02:40.45,ong-giao-dan,,0,0,0,,{\k21}dỗi {\k16}mà {\k29}đi, {\k31}không\N{\k21}hẹn {\k26}ngày {\k35}về.
+Dialogue: 1,0:02:41.10,0:02:43.14,ong-giao-dan,,0,0,0,,{\k15}Từ {\k24}ngày {\k19}con {\k27}đi, {\k19}lão\N{\k19}giữ {\k24}vườn {\k19}như {\k19}giữ {\k21}lời
+Dialogue: 1,0:02:43.16,0:02:45.22,ong-giao-dan,,0,0,0,,{\k39}hứa. {\k24}Vườn {\k24}sạch {\k19}tới\N{\k19}mức {\k19}nhà {\k24}khác {\k19}chỉ {\k21}xin
+Dialogue: 1,0:02:45.24,0:02:47.49,ong-giao-dan,,0,0,0,,{\k43}check-in {\k34}ké. {\k19}Lão {\k36}cười:\N{\k24}vườn {\k19}của {\k19}con {\k33}tôi,
+Dialogue: 1,0:02:47.51,0:02:48.72,ong-giao-dan,,0,0,0,,{\k19}tôi {\k29}trông {\k15}hộ {\k15}nó {\k43}thôi.
+Dialogue: 1,0:02:49.37,0:02:51.46,ong-giao-dan,,0,0,0,,{\k20}Lão {\k20}làm {\k25}thuê {\k25}khắp\N{\k38}làng, {\k25}miễn {\k15}có {\k25}tiền {\k17}ăn
+Dialogue: 1,0:02:51.48,0:02:53.23,ong-giao-dan,,0,0,0,,{\k15}mà {\k31}không {\k25}đụng\N{\k20}món {\k25}tiền {\k20}của {\k42}con.
+Dialogue: 1,0:02:53.25,0:02:55.31,ong-giao-dan,,0,0,0,,{\k20}Cậu {\k25}Vàng {\k25}theo {\k15}ra {\k15}bờ\N{\k30}ruộng {\k20}như {\k20}bảo {\k15}vệ {\k23}tận
+Dialogue: 1,0:02:55.33,0:02:57.59,ong-giao-dan,,0,0,0,,{\k33}tụy, {\k30}lương {\k20}trả {\k25}bằng\N{\k20}cơm {\k15}và {\k25}tình {\k58}thương.
+Dialogue: 1,0:02:58.24,0:03:00.60,ong-giao,,0,0,0,,{\k19}Sao {\k15}cụ {\k19}gọi {\k15}nó {\k15}là {\k19}cậu\N{\k36}Vàng, {\k29}trịnh {\k29}trọng {\k40}thế?
+Dialogue: 1,0:03:00.98,0:03:02.62,lao-hac,,0,0,0,,{\k15}Nó {\k15}là {\k19}của {\k19}con\N{\k24}trai {\k19}tôi {\k15}để {\k39}lại.
+Dialogue: 1,0:03:02.64,0:03:04.44,lao-hac,,0,0,0,,{\k19}Con {\k19}tôi {\k15}đi {\k27}xa, {\k15}nó\N{\k10}ở {\k19}nhà {\k19}với {\k39}tôi.
+Dialogue: 1,0:03:04.46,0:03:06.55,lao-hac,,0,0,0,,{\k19}Tôi {\k19}gọi {\k19}cậu {\k19}cho {\k15}nó\N{\k15}có {\k15}vị {\k19}thế {\k29}trong {\k40}nhà.
+Dialogue: 1,0:03:06.93,0:03:09.02,ong-giao,,0,0,0,,{\k20}Cậu {\k25}Vàng {\k15}có {\k25}biết\N{\k25}mình {\k15}có {\k15}vị {\k20}thế {\k49}không?
+Dialogue: 1,0:03:09.40,0:03:11.67,lao-hac,,0,0,0,,{\k24}Biết {\k38}chứ. {\k19}Tôi {\k35}buồn,\N{\k19}cậu {\k19}nằm {\k14}im {\k19}bên {\k42}cạnh.
+Dialogue: 1,0:03:11.69,0:03:13.25,lao-hac,,0,0,0,,{\k19}Tôi {\k31}vui, {\k19}cậu\N{\k24}chạy {\k28}quanh {\k37}sân.
+Dialogue: 1,0:03:13.27,0:03:15.28,lao-hac,,0,0,0,,{\k14}Nó {\k24}hiểu {\k31}hết, {\k19}chỉ\N{\k28}không {\k19}nói {\k24}được {\k42}thôi.
+Dialogue: 1,0:03:15.66,0:03:17.83,ong-giao-dan,,0,0,0,,{\k14}Hồ {\k14}sơ {\k19}cậu {\k36}Vàng: {\k41}ngoan,\N{\k29}trung {\k41}thành, {\k25}hiểu
+Dialogue: 1,0:03:17.85,0:03:20.23,ong-giao-dan,,0,0,0,,{\k46}chuyện, {\k19}chỉ {\k29}thiếu {\k19}khả\N{\k24}năng {\k19}trả {\k19}lời {\k19}tin {\k44}nhắn.
+Dialogue: 1,0:03:20.88,0:03:22.85,ong-giao-dan,,0,0,0,,{\k30}Chiều {\k20}nào {\k20}lão {\k25}cũng\N{\k20}bắt {\k33}rận, {\k25}chải {\k26}lông
+Dialogue: 1,0:03:22.87,0:03:25.02,ong-giao-dan,,0,0,0,,{\k20}cho {\k40}cậu. {\k20}Cậu {\k25}ngửa\N{\k25}bụng {\k30}hưởng {\k20}thụ {\k20}như {\k17}đi
+Dialogue: 1,0:03:25.04,0:03:27.11,ong-giao-dan,,0,0,0,,{\k20}spa {\k25}hạng {\k38}sang, {\k15}kỹ\N{\k30}thuật {\k25}viên {\k15}là {\k20}ông {\k21}lão
+Dialogue: 1,0:03:27.13,0:03:28.23,ong-giao-dan,,0,0,0,,{\k20}tận {\k20}tâm {\k25}nhất {\k46}làng.
+Dialogue: 1,0:03:28.88,0:03:30.85,lao-hac,,0,0,0,,{\k19}Cậu {\k24}Vàng {\k31}này, {\k19}mai\N{\k19}mốt {\k19}con {\k19}tôi {\k27}về, {\k21}cậu
+Dialogue: 1,0:03:30.87,0:03:32.28,lao-hac,,0,0,0,,{\k24}phải {\k41}ngoan, {\k24}đừng {\k19}sủa {\k35}nó.
+Dialogue: 1,0:03:32.30,0:03:33.55,lao-hac,,0,0,0,,{\k15}Nó {\k15}là {\k19}chủ {\k19}của {\k19}cậu {\k39}đấy.
+Dialogue: 1,0:03:33.83,0:03:35.30,lao-hac,,0,0,0,,{\k15}Nó {\k27}về, {\k19}nhà {\k24}mình {\k24}đông {\k39}vui.
+Dialogue: 1,0:03:35.32,0:03:37.27,lao-hac,,0,0,0,,{\k19}Tôi {\k24}cưới {\k15}vợ {\k19}cho\N{\k27}nó, {\k19}rồi {\k15}có {\k24}cháu {\k35}bế.
+Dialogue: 1,0:03:37.29,0:03:39.38,lao-hac,,0,0,0,,{\k19}Cậu {\k19}tha {\k15}hồ {\k24}chạy {\k29}quanh\N{\k19}sân {\k19}với {\k24}cháu {\k41}tôi.
+Dialogue: 1,0:03:39.66,0:03:41.67,lao-hac,,0,0,0,,{\k24}Nghe {\k14}rõ {\k44}chưa? {\k24}Nghe\N{\k14}rõ {\k19}thì {\k19}vẫy {\k24}đuôi {\k21}một
+Dialogue: 1,0:03:41.69,0:03:42.47,lao-hac,,0,0,0,,{\k19}cái {\k19}xem {\k39}nào.
+Dialogue: 1,0:03:42.85,0:03:44.74,ong-giao-dan,,0,0,0,,{\k20}Cậu {\k20}vẫy {\k25}đuôi {\k20}lia {\k20}lịa\N{\k20}như {\k20}thả {\k20}tim {\k26}liên
+Dialogue: 1,0:03:44.76,0:03:47.02,ong-giao-dan,,0,0,0,,{\k40}tục. {\k20}Tôi {\k25}từng {\k25}nghĩ\N{\k20}lão {\k33}gàn; {\k20}giờ {\k20}chỉ {\k26}thấy
+Dialogue: 1,0:03:47.04,0:03:48.95,ong-giao-dan,,0,0,0,,{\k30}người {\k20}cha {\k15}tự {\k15}ru\N{\k25}mình {\k25}bằng {\k15}hy {\k46}vọng.
+Dialogue: 1,0:03:49.60,0:03:51.35,ong-giao-dan,,0,0,0,,{\k30}Người {\k25}làng {\k25}cười\N{\k20}lão {\k35}thương {\k20}chó {\k22}hơn
+Dialogue: 1,0:03:51.38,0:03:53.41,ong-giao-dan,,0,0,0,,{\k43}người, {\k20}giữ {\k25}tiền {\k20}cho\N{\k20}đứa {\k20}con {\k30}chẳng {\k27}biết
+Dialogue: 1,0:03:53.42,0:03:55.66,ong-giao-dan,,0,0,0,,{\k20}bao {\k20}giờ {\k35}về. {\k20}Đầu {\k20}ngõ\N{\k20}như {\k25}nhóm {\k25}hóng {\k40}biến,
+Dialogue: 1,0:03:55.68,0:03:57.55,ong-giao-dan,,0,0,0,,{\k20}tin {\k25}chưa {\k15}rõ {\k15}đã {\k20}bàn\N{\k25}xong {\k25}phần {\k42}kết.
+Dialogue: 1,0:03:58.20,0:04:00.04,ong-giao-dan,,0,0,0,,{\k20}Tôi {\k25}cũng {\k25}từng {\k37}cười,\N{\k25}cười {\k30}trong {\k24}bụng
+Dialogue: 1,0:04:00.06,0:04:01.55,ong-giao-dan,,0,0,0,,{\k37}thôi, {\k30}nhưng {\k25}cười {\k15}là {\k44}cười.
+Dialogue: 1,0:04:01.57,0:04:03.48,ong-giao-dan,,0,0,0,,{\k25}Thấy {\k15}ai {\k25}sống {\k25}khác\N{\k25}mình {\k15}là {\k20}gắn {\k25}nhãn {\k18}gàn
+Dialogue: 1,0:04:03.50,0:04:05.04,ong-giao-dan,,0,0,0,,{\k27}dở, {\k20}dán {\k30}nhanh\N{\k20}như {\k20}dán {\k39}tem.
+Dialogue: 1,0:04:05.06,0:04:07.66,ong-giao-dan,,0,0,0,,{\k25}Nhãn {\k15}ấy {\k20}dán {\k20}một {\k37}giây,\N{\k30}người {\k15}bị {\k20}dán {\k25}mang {\k15}cả {\k38}đời.
+Dialogue: 1,0:04:08.31,0:04:10.50,ong-giao-dan,,0,0,0,,{\k20}Mùa {\k25}màng {\k25}thất {\k33}bát,\N{\k25}việc {\k25}thuê {\k25}thưa {\k43}dần.
+Dialogue: 1,0:04:10.52,0:04:12.77,ong-giao-dan,,0,0,0,,{\k20}Lão {\k20}chờ {\k15}từ {\k25}sáng {\k20}tới\N{\k38}trưa, {\k30}chẳng {\k15}ai {\k43}gọi.
+Dialogue: 1,0:04:12.79,0:04:14.78,ong-giao-dan,,0,0,0,,{\k15}Về {\k20}nhà {\k20}vẫn {\k20}xới {\k20}cơm\N{\k20}hai {\k38}suất: {\k25}suất {\k23}cậu
+Dialogue: 1,0:04:14.79,0:04:17.03,ong-giao-dan,,0,0,0,,{\k25}Vàng {\k31}không {\k20}bao {\k20}giờ\N{\k15}bị {\k20}cắt {\k25}giảm {\k25}biên {\k43}chế.
+Dialogue: 1,0:04:17.68,0:04:20.04,ong-giao-dan,,0,0,0,,{\k20}Rồi {\k20}lão {\k28}ốm, {\k20}sốt {\k20}mấy\N{\k38}ngày, {\k30}người {\k20}gầy {\k42}rộc.
+Dialogue: 1,0:04:20.06,0:04:21.99,ong-giao-dan,,0,0,0,,{\k20}Cậu {\k25}Vàng {\k20}nằm {\k25}dưới\N{\k25}chân {\k43}chõng, {\k15}ai {\k22}vào
+Dialogue: 1,0:04:22.01,0:04:24.24,ong-giao-dan,,0,0,0,,{\k25}cũng {\k25}nhìn {\k25}chằm {\k25}chằm\N{\k20}như {\k20}xét {\k30}duyệt {\k53}khách.
+Dialogue: 1,0:04:24.89,0:04:26.33,ong-giao,,0,0,0,,{\k15}Cụ {\k15}ốm {\k20}sao\N{\k30}không {\k25}nhắn {\k41}tôi?
+Dialogue: 1,0:04:26.35,0:04:28.54,ong-giao,,0,0,0,,{\k20}Tôi {\k25}mang {\k15}ít {\k25}cháo\N{\k38}sang, {\k15}cụ {\k15}ăn {\k20}cho {\k46}nóng.
+Dialogue: 1,0:04:28.92,0:04:30.49,lao-hac,,0,0,0,,{\k15}Ốm {\k30}xoàng {\k38}thôi, {\k20}ông {\k25}giáo {\k31}ạ.
+Dialogue: 1,0:04:30.51,0:04:32.86,lao-hac,,0,0,0,,{\k20}Ông {\k20}bận {\k20}dạy {\k33}học, {\k20}tôi\N{\k30}không {\k20}dám {\k20}làm {\k51}phiền.
+Dialogue: 1,0:04:33.24,0:04:35.22,ong-giao,,0,0,0,,{\k15}Cụ {\k15}cứ {\k15}ăn {\k35}đi. {\k20}Nhà\N{\k20}tôi {\k20}còn {\k15}ít {\k32}gạo, {\k13}cụ
+Dialogue: 1,0:04:35.24,0:04:36.32,ong-giao,,0,0,0,,{\k30}thiếu {\k15}cứ {\k25}sang {\k39}lấy.
+Dialogue: 1,0:04:36.70,0:04:38.70,lao-hac,,0,0,0,,{\k20}Nhà {\k20}ông {\k26}giáo {\k26}cũng\N{\k31}chẳng {\k15}dư {\k15}dả {\k28}gì, {\k21}tôi
+Dialogue: 1,0:04:38.72,0:04:41.10,lao-hac,,0,0,0,,{\k26}biết {\k41}chứ. {\k20}Tôi {\k15}tự {\k15}lo\N{\k38}được, {\k20}ông {\k20}yên {\k43}tâm.
+Dialogue: 1,0:04:41.48,0:04:43.42,ong-giao-dan,,0,0,0,,{\k20}Nhà {\k20}tôi {\k25}cũng {\k20}chỉ\N{\k20}còn {\k20}gạo {\k20}đáy {\k51}thùng.
+Dialogue: 1,0:04:43.44,0:04:46.03,ong-giao-dan,,0,0,0,,{\k20}Lão {\k20}tay {\k33}run, {\k30}nhưng {\k30}giọng\N{\k20}xin {\k15}xỏ {\k20}thì {\k30}không {\k41}run.
+Dialogue: 1,0:04:46.68,0:04:48.91,ong-giao-dan,,0,0,0,,{\k20}Bát {\k25}cháo {\k28}ấy, {\k20}lão {\k15}ăn\N{\k20}một {\k33}nửa, {\k20}nửa {\k20}còn {\k23}lại
+Dialogue: 1,0:04:48.92,0:04:51.17,ong-giao-dan,,0,0,0,,{\k20}cho {\k20}cậu {\k46}Vàng. {\k20}Tôi {\k20}xịt\N{\k20}keo {\k26}toàn {\k33}tập, {\k22}mọi
+Dialogue: 1,0:04:51.19,0:04:53.44,ong-giao-dan,,0,0,0,,{\k20}câu {\k20}đùa {\k15}tự {\k20}tắt {\k51}nguồn.\N{\k20}Lần {\k20}đầu {\k38}tiên, {\k23}tôi
+Dialogue: 1,0:04:53.46,0:04:54.64,ong-giao-dan,,0,0,0,,{\k31}không {\k25}cười {\k20}nổi {\k41}nữa.
+Dialogue: 1,0:04:55.29,0:04:56.91,ong-giao-dan,,0,0,0,,{\k15}Ốm {\k20}nằm {\k15}là {\k30}không\N{\k15}có {\k25}tiền {\k44}công.
+Dialogue: 1,0:04:56.93,0:04:59.05,ong-giao-dan,,0,0,0,,{\k15}Ăn {\k37}uống, {\k25}chén {\k25}nước\N{\k27}lá, {\k20}thứ {\k15}gì {\k25}cũng {\k25}phải
+Dialogue: 1,0:04:59.07,0:05:01.26,ong-giao-dan,,0,0,0,,{\k40}chi. {\k20}Lão {\k15}ăn {\k20}vào {\k25}tiền\N{\k25}dành {\k20}dụm {\k20}của {\k37}mình,
+Dialogue: 1,0:05:01.28,0:05:03.53,ong-giao-dan,,0,0,0,,{\k25}từng {\k25}đồng {\k40}một. {\k20}Mỗi\N{\k25}đồng {\k25}tiêu {\k27}đi, {\k20}lão {\k20}lại
+Dialogue: 1,0:05:03.55,0:05:04.40,ong-giao-dan,,0,0,0,,{\k25}lặng {\k20}rất {\k40}lâu.
+Dialogue: 1,0:05:05.05,0:05:07.02,ong-giao-dan,,0,0,0,,{\k15}Có {\k31}người {\k15}gạ {\k20}lão {\k20}bán\N{\k26}vườn {\k20}lấy {\k26}tiền {\k26}sống
+Dialogue: 1,0:05:07.04,0:05:09.06,ong-giao-dan,,0,0,0,,{\k46}nhàn. {\k20}Nói {\k26}ngọt {\k20}như\N{\k20}môi {\k26}giới {\k20}bất {\k26}động
+Dialogue: 1,0:05:09.08,0:05:11.23,ong-giao-dan,,0,0,0,,{\k41}sản. {\k20}Lão {\k20}lắc {\k33}đầu: {\k20}bán\N{\k26}vườn {\k15}là {\k20}bán {\k22}mất
+Dialogue: 1,0:05:11.25,0:05:12.27,ong-giao-dan,,0,0,0,,{\k20}chỗ {\k20}con {\k26}quay {\k36}về.
+Dialogue: 1,0:05:12.92,0:05:15.05,lao-hac,,0,0,0,,{\k20}Tôi {\k15}sợ {\k25}nhất {\k15}là {\k15}ăn\N{\k20}hết {\k25}tiền {\k20}của {\k20}con {\k40}tôi.
+Dialogue: 1,0:05:15.07,0:05:16.53,lao-hac,,0,0,0,,{\k25}Tiền {\k20}của {\k28}nó, {\k20}tôi {\k20}giữ {\k35}hộ.
+Dialogue: 1,0:05:16.55,0:05:18.92,lao-hac,,0,0,0,,{\k20}Tôi {\k15}ăn {\k20}vào {\k33}đấy, {\k25}khác\N{\k20}nào {\k20}lấy {\k20}của {\k20}con {\k45}mình.
+Dialogue: 1,0:05:19.30,0:05:21.49,ong-giao,,0,0,0,,{\k21}Con {\k16}cụ {\k16}về {\k26}thấy {\k16}cụ\N{\k26}khỏe {\k16}là {\k26}mừng {\k34}rồi, {\k23}tiền
+Dialogue: 1,0:05:21.51,0:05:22.39,ong-giao,,0,0,0,,{\k26}nong {\k26}tính {\k36}gì.
+Dialogue: 1,0:05:22.77,0:05:24.93,lao-hac,,0,0,0,,{\k15}Nó {\k15}về {\k15}mà {\k25}vườn {\k33}mất,\N{\k25}tiền {\k33}hết, {\k15}nó {\k15}sẽ {\k27}nghĩ
+Dialogue: 1,0:05:24.95,0:05:26.75,lao-hac,,0,0,0,,{\k20}cha {\k15}nó {\k30}không {\k20}giữ\N{\k25}được {\k15}gì {\k20}cho {\k37}nó.
+Dialogue: 1,0:05:26.77,0:05:28.34,lao-hac,,0,0,0,,{\k20}Tôi {\k30}không {\k25}muốn\N{\k15}nó {\k25}nghĩ {\k42}thế.
+Dialogue: 1,0:05:28.72,0:05:29.86,ong-giao,,0,0,0,,{\k19}Thế {\k14}cụ {\k24}định {\k19}thế {\k38}nào?
+Dialogue: 1,0:05:30.24,0:05:31.65,lao-hac,,0,0,0,,{\k20}Tôi {\k25}phải {\k25}tính {\k25}cách {\k47}khác.
+Dialogue: 1,0:05:31.67,0:05:33.75,lao-hac,,0,0,0,,{\k25}Cách {\k20}nào {\k15}để {\k25}tiền {\k20}của\N{\k20}con {\k20}còn {\k48}nguyên, {\k18}mà
+Dialogue: 1,0:05:33.77,0:05:35.15,lao-hac,,0,0,0,,{\k20}tôi {\k30}không {\k30}phiền {\k20}đến {\k37}ai.
+Dialogue: 1,0:05:35.53,0:05:36.81,ong-giao-dan,,0,0,0,,{\k20}Tôi {\k15}an {\k15}ủi {\k30}chung {\k51}chung.
+Dialogue: 1,0:05:36.84,0:05:39.51,ong-giao-dan,,0,0,0,,{\k20}Lão {\k25}bình {\k25}thản {\k20}đến {\k20}mức {\k20}tôi\N{\k30}chẳng {\k25}nghi {\k20}ngờ {\k25}điều {\k37}gì.
+Dialogue: 1,0:05:40.16,0:05:42.20,ong-giao-dan,,0,0,0,,{\k19}Cậu {\k24}Vàng {\k24}cũng {\k19}gầy\N{\k24}theo {\k32}lão, {\k15}cá {\k19}kho {\k30}thành
+Dialogue: 1,0:05:42.22,0:05:44.23,ong-giao-dan,,0,0,0,,{\k34}chuyện {\k24}ngày {\k39}xưa.\N{\k29}Nhưng {\k19}cậu {\k29}không {\k14}bỏ {\k15}đi
+Dialogue: 1,0:05:44.25,0:05:46.24,ong-giao-dan,,0,0,0,,{\k24}kiếm {\k15}ăn {\k19}nhà {\k36}khác,\N{\k24}đúng {\k29}chuẩn {\k15}cờ {\k24}xanh {\k15}di
+Dialogue: 1,0:05:46.26,0:05:48.32,ong-giao-dan,,0,0,0,,{\k44}động. {\k19}Nhà {\k24}túng\N{\k19}đến {\k32}đâu, {\k19}cậu {\k19}vẫn {\k30}ở.
+Dialogue: 1,0:05:48.97,0:05:51.12,lao-hac,,0,0,0,,{\k20}Cậu {\k38}Vàng, {\k25}thôi {\k33}nào,\N{\k15}gà {\k20}nhà {\k30}người {\k15}ta {\k22}lạc
+Dialogue: 1,0:05:51.15,0:05:52.06,lao-hac,,0,0,0,,{\k20}vào {\k25}vườn {\k46}thôi.
+Dialogue: 1,0:05:52.44,0:05:54.55,hang-xom,,0,0,0,,{\k15}Cụ {\k20}giữ {\k20}cậu {\k15}kỹ {\k20}vào {\k33}nhé,\N{\k20}cậu {\k20}sủa {\k20}một {\k30}tiếng
+Dialogue: 1,0:05:54.57,0:05:55.62,hang-xom,,0,0,0,,{\k15}cả {\k20}xóm {\k25}giật {\k45}mình.
+Dialogue: 1,0:05:56.00,0:05:58.06,lao-hac,,0,0,0,,{\k20}Tôi {\k20}xin {\k33}lỗi, {\k20}cậu {\k30}trông\N{\k25}vườn {\k25}quen {\k35}rồi,
+Dialogue: 1,0:05:58.09,0:06:00.57,lao-hac,,0,0,0,,{\k25}thấy {\k15}lạ {\k15}là {\k41}sủa. {\k15}Để {\k20}tôi\N{\k25}đuổi {\k15}gà {\k15}về {\k20}cho {\k43}bác.
+Dialogue: 1,0:06:00.95,0:06:02.28,hang-xom,,0,0,0,,{\k15}Gà {\k15}về {\k15}là {\k25}được {\k20}rồi {\k15}cụ {\k29}ạ.
+Dialogue: 1,0:06:02.30,0:06:04.34,hang-xom,,0,0,0,,{\k15}Mà {\k20}cậu {\k25}Vàng {\k30}trông\N{\k25}vườn {\k25}giỏi {\k37}thật, {\k15}kẻ {\k14}lạ
+Dialogue: 1,0:06:04.36,0:06:05.41,hang-xom,,0,0,0,,{\k20}nào {\k20}dám {\k20}bén {\k45}mảng.
+Dialogue: 1,0:06:05.79,0:06:07.67,ong-giao-dan,,0,0,0,,{\k25}Hàng {\k20}xóm {\k20}vừa {\k25}phàn\N{\k20}nàn {\k20}vừa {\k25}công {\k36}nhận:
+Dialogue: 1,0:06:07.69,0:06:09.48,ong-giao-dan,,0,0,0,,{\k25}nhân {\k25}viên {\k15}an {\k25}ninh\N{\k15}cả {\k20}xóm {\k20}đều {\k34}nể.
+Dialogue: 1,0:06:10.13,0:06:12.26,ong-giao-dan,,0,0,0,,{\k20}Trẻ {\k20}con {\k20}lớp {\k20}tôi {\k20}học\N{\k20}thì {\k28}ít, {\k20}ngó {\k25}sang {\k22}sân
+Dialogue: 1,0:06:12.28,0:06:14.33,ong-giao-dan,,0,0,0,,{\k20}lão {\k20}thì {\k50}nhiều. {\k20}Cậu\N{\k25}Vàng {\k20}nằm {\k25}phơi {\k27}nắng
+Dialogue: 1,0:06:14.35,0:06:16.37,ong-giao-dan,,0,0,0,,{\k25}thôi {\k25}cũng {\k30}thành {\k38}idol,\N{\k20}đứa {\k20}nào {\k25}cũng {\k22}hỏi
+Dialogue: 1,0:06:16.40,0:06:17.89,ong-giao-dan,,0,0,0,,{\k20}bao {\k20}giờ {\k20}cậu {\k25}sang {\k20}lớp {\k47}chơi.
+Dialogue: 1,0:06:17.91,0:06:20.18,ong-giao-dan,,0,0,0,,{\k20}Sức {\k20}hút {\k20}của {\k20}tôi {\k25}thua\N{\k20}một {\k20}cậu {\k20}chó {\k20}nằm {\k42}ngủ.
+Dialogue: 0,0:06:32.78,0:15:31.47,header,,0,0,0,,LÃO HẠC — NAM CAO
+Dialogue: 1,0:06:34.72,0:06:36.17,ong-giao-dan,,0,0,0,,{\k20}Còn {\k20}tôi {\k20}ngủ {\k20}say {\k20}tới {\k48}sáng.
+Dialogue: 1,0:06:36.20,0:06:38.36,ong-giao-dan,,0,0,0,,{\k20}Lão {\k25}ngồi {\k25}tính {\k25}tiền\N{\k28}ăn, {\k25}tiền {\k20}của {\k33}con, {\k18}và
+Dialogue: 1,0:06:38.39,0:06:40.06,ong-giao-dan,,0,0,0,,{\k25}việc {\k20}lão {\k31}không\N{\k25}muốn {\k20}làm {\k47}nhất.
+Dialogue: 1,0:06:40.72,0:06:42.95,ong-giao-dan,,0,0,0,,{\k26}Sáng {\k21}hôm {\k33}sau, {\k21}lão\N{\k21}tắm {\k33}rửa, {\k26}chải {\k26}lông {\k19}cho
+Dialogue: 1,0:06:42.97,0:06:45.11,ong-giao-dan,,0,0,0,,{\k21}cậu {\k15}kỹ {\k21}hơn {\k21}mọi {\k46}ngày.\N{\k21}Cậu {\k31}khoái {\k21}chí {\k19}vẫy
+Dialogue: 1,0:06:45.13,0:06:46.88,ong-giao-dan,,0,0,0,,{\k38}đuôi, {\k31}tưởng {\k21}hôm\N{\k21}nay {\k26}ngày {\k40}hội.
+Dialogue: 1,0:06:46.90,0:06:48.96,ong-giao-dan,,0,0,0,,{\k21}Cậu {\k21}đâu {\k39}biết, {\k31}người\N{\k15}ta {\k21}chỉ {\k26}chăm {\k15}kỹ {\k19}như
+Dialogue: 1,0:06:48.98,0:06:50.27,ong-giao-dan,,0,0,0,,{\k20}thế {\k20}khi {\k20}sắp {\k26}chia {\k42}tay.
+Dialogue: 1,0:06:50.91,0:06:52.89,lao-hac,,0,0,0,,{\k21}Cậu {\k26}Vàng {\k34}này, {\k21}hôm\N{\k21}nay {\k21}tôi {\k21}đưa {\k21}cậu {\k13}đi
+Dialogue: 1,0:06:52.91,0:06:54.10,lao-hac,,0,0,0,,{\k26}chơi {\k16}xa {\k21}một {\k56}chuyến.
+Dialogue: 1,0:06:54.38,0:06:56.54,lao-hac,,0,0,0,,{\k20}Cậu {\k25}phải {\k43}ngoan, {\k25}nghe\N{\k20}lời {\k30}người {\k28}ta, {\k27}đừng
+Dialogue: 1,0:06:56.56,0:06:58.59,lao-hac,,0,0,0,,{\k20}sủa {\k33}bậy, {\k25}đừng {\k20}cắn\N{\k36}ai. {\k20}Cậu {\k31}ngoan {\k21}thì
+Dialogue: 1,0:06:58.61,0:06:59.83,lao-hac,,0,0,0,,{\k30}người {\k15}ta {\k36}thương {\k41}cậu.
+Dialogue: 1,0:07:00.11,0:07:02.13,lao-hac,,0,0,0,,{\k20}Tôi {\k20}già {\k33}rồi, {\k30}không {\k15}lo\N{\k20}cho {\k20}cậu {\k25}được {\k21}như
+Dialogue: 1,0:07:02.15,0:07:04.16,lao-hac,,0,0,0,,{\k30}trước {\k40}nữa. {\k20}Cậu\N{\k25}đừng {\k25}giận {\k20}tôi {\k41}nhé.
+Dialogue: 1,0:07:04.54,0:07:06.53,ong-giao-dan,,0,0,0,,{\k21}Mỗi {\k21}câu {\k21}dặn {\k16}là {\k21}một\N{\k21}lần {\k21}lão {\k16}tự {\k21}làm {\k22}đau
+Dialogue: 1,0:07:06.55,0:07:08.52,ong-giao-dan,,0,0,0,,{\k27}lòng {\k40}mình, {\k21}còn {\k21}cậu\N{\k21}vẫn {\k21}vẫy {\k27}đuôi {\k21}tin
+Dialogue: 1,0:07:08.54,0:07:09.60,ong-giao-dan,,0,0,0,,{\k32}tưởng {\k32}tuyệt {\k42}đối.
+Dialogue: 1,0:07:10.24,0:07:12.41,ong-giao-dan,,0,0,0,,{\k21}Lão {\k26}buộc {\k21}dây {\k33}dắt, {\k21}cậu\N{\k26}nhảy {\k26}nhót {\k26}mừng {\k19}như
+Dialogue: 1,0:07:12.43,0:07:14.62,ong-giao-dan,,0,0,0,,{\k21}sắp {\k15}đi {\k26}chơi {\k15}xa {\k46}thật.\N{\k21}Giá {\k21}lúc {\k15}ấy {\k21}tôi {\k20}hỏi
+Dialogue: 1,0:07:14.65,0:07:16.37,ong-giao-dan,,0,0,0,,{\k39}thêm: {\k15}cụ {\k21}đưa\N{\k21}cậu {\k15}đi {\k21}đâu {\k40}đấy?
+Dialogue: 1,0:07:17.02,0:07:19.16,ong-giao-dan,,0,0,0,,{\k21}Lão {\k21}dắt {\k21}cậu {\k16}đi {\k26}khỏi\N{\k26}làng {\k16}từ {\k26}sáng {\k43}sớm.
+Dialogue: 1,0:07:19.18,0:07:21.38,ong-giao-dan,,0,0,0,,{\k32}Chiều {\k21}hôm {\k29}ấy, {\k21}lão\N{\k21}trở {\k16}về {\k21}một {\k40}mình, {\k21}tay
+Dialogue: 1,0:07:21.40,0:07:23.09,ong-giao-dan,,0,0,0,,{\k21}cầm {\k21}sợi {\k21}dây {\k21}dắt\N{\k32}trống {\k53}không.
+Dialogue: 1,0:07:23.74,0:07:25.77,ong-giao-dan,,0,0,0,,{\k21}Sân {\k21}nhà {\k21}lão {\k32}trống\N{\k21}một {\k26}cách {\k26}đáng {\k37}sợ.
+Dialogue: 1,0:07:25.79,0:07:27.56,ong-giao-dan,,0,0,0,,{\k21}Bát {\k16}ăn {\k21}của {\k21}cậu\N{\k21}vẫn {\k11}ở {\k21}góc {\k47}hiên.
+Dialogue: 1,0:07:27.58,0:07:30.50,ong-giao-dan,,0,0,0,,{\k21}Lão {\k26}nhìn {\k21}rất {\k34}lâu, {\k21}rồi {\k26}mang\N{\k21}vào {\k21}cất {\k21}như {\k21}một {\k16}kỷ {\k43}vật.
+Dialogue: 1,0:07:31.15,0:07:33.13,lao-hac,,0,0,0,,{\k19}Ông {\k24}giáo {\k34}ơi… {\k19}tôi\N{\k19}bán {\k19}cậu {\k24}Vàng {\k40}rồi.
+Dialogue: 1,0:07:33.51,0:07:35.18,ong-giao,,0,0,0,,{\k14}Cụ {\k19}bán {\k23}thật {\k19}rồi\N{\k28}à? {\k19}Sao {\k28}không {\k19}nói
+Dialogue: 1,0:07:35.20,0:07:36.24,ong-giao,,0,0,0,,{\k19}với {\k19}tôi {\k19}một {\k46}tiếng?
+Dialogue: 1,0:07:36.62,0:07:38.03,lao-hac,,0,0,0,,{\k31}Người {\k15}ta {\k21}đưa {\k21}cậu {\k15}đi {\k41}rồi.
+Dialogue: 1,0:07:38.05,0:07:40.22,lao-hac,,0,0,0,,{\k21}Cậu {\k21}tin {\k21}tôi {\k41}lắm. {\k21}Tôi\N{\k21}dắt {\k15}nó {\k28}đi, {\k15}nó {\k14}cứ
+Dialogue: 1,0:07:40.23,0:07:42.31,lao-hac,,0,0,0,,{\k21}vẫy {\k39}đuôi, {\k31}tưởng\N{\k21}tôi {\k21}đưa {\k15}nó {\k15}đi {\k45}chơi.
+Dialogue: 1,0:07:42.69,0:07:44.83,ong-giao,,0,0,0,,{\k15}Cụ {\k26}đừng {\k26}khóc {\k33}nữa,\N{\k15}cụ {\k15}ốm {\k20}mới {\k38}khỏi, {\k27}khóc
+Dialogue: 1,0:07:44.85,0:07:46.18,ong-giao,,0,0,0,,{\k20}thế {\k20}này {\k20}hại {\k31}người {\k42}lắm.
+Dialogue: 1,0:07:46.56,0:07:48.68,lao-hac,,0,0,0,,{\k16}Nó {\k16}có {\k26}biết {\k16}gì {\k42}đâu.\N{\k16}Nó {\k21}tin {\k21}tôi {\k21}như {\k20}tin
+Dialogue: 1,0:07:48.70,0:07:50.99,lao-hac,,0,0,0,,{\k21}một {\k31}người {\k42}cha. {\k21}Vậy\N{\k16}mà {\k21}tôi {\k21}đưa {\k16}nó {\k21}đến {\k20}chỗ
+Dialogue: 1,0:07:51.01,0:07:53.05,lao-hac,,0,0,0,,{\k31}người {\k29}ta, {\k16}để {\k31}người\N{\k16}ta {\k21}đưa {\k16}nó {\k16}đi {\k31}không
+Dialogue: 1,0:07:53.08,0:07:53.97,lao-hac,,0,0,0,,{\k21}còn {\k31}đường {\k37}về.
+Dialogue: 1,0:07:54.35,0:07:55.83,ong-giao-dan,,0,0,0,,{\k21}Lão {\k26}khóc {\k21}như {\k21}một {\k21}đứa {\k41}trẻ.
+Dialogue: 1,0:07:55.85,0:07:58.07,ong-giao-dan,,0,0,0,,{\k21}Tôi {\k26}ngồi {\k34}bên, {\k21}tay {\k26}chân\N{\k26}thừa {\k39}thãi, {\k30}chẳng
+Dialogue: 1,0:07:58.09,0:07:59.49,ong-giao-dan,,0,0,0,,{\k26}biết {\k16}an {\k16}ủi {\k26}bằng {\k21}câu {\k35}gì.
+Dialogue: 1,0:08:00.14,0:08:02.37,ong-giao,,0,0,0,,{\k26}Thôi {\k15}cụ {\k23}ạ, {\k26}hoàn {\k26}cảnh\N{\k15}nó {\k33}thế, {\k15}cụ {\k26}cũng {\k20}đâu
+Dialogue: 1,0:08:02.39,0:08:03.51,ong-giao,,0,0,0,,{\k20}còn {\k25}cách {\k20}nào {\k47}khác.
+Dialogue: 1,0:08:03.89,0:08:06.04,lao-hac,,0,0,0,,{\k21}Tôi {\k26}nghĩ {\k21}mãi {\k42}rồi. {\k16}Ăn\N{\k21}vào {\k26}tiền {\k21}của {\k22}con
+Dialogue: 1,0:08:06.06,0:08:08.36,lao-hac,,0,0,0,,{\k21}thì {\k32}không {\k47}đành. {\k32}Phiền\N{\k26}hàng {\k21}xóm {\k21}thì {\k32}không
+Dialogue: 1,0:08:08.38,0:08:10.66,lao-hac,,0,0,0,,{\k48}muốn. {\k21}Chỉ {\k21}còn {\k21}cậu\N{\k26}Vàng {\k16}là {\k21}của {\k34}tôi, {\k22}bán
+Dialogue: 1,0:08:10.68,0:08:12.73,lao-hac,,0,0,0,,{\k21}cậu {\k16}đi {\k21}thì {\k26}tiền {\k21}của\N{\k21}con {\k21}còn {\k59}nguyên.
+Dialogue: 1,0:08:13.11,0:08:15.25,ong-giao-dan,,0,0,0,,{\k31}Trong {\k21}đầu {\k34}lão, {\k26}vườn\N{\k21}của {\k34}con, {\k26}tiền {\k22}của
+Dialogue: 1,0:08:15.27,0:08:17.33,ong-giao-dan,,0,0,0,,{\k34}con, {\k21}chỉ {\k21}cậu {\k26}Vàng\N{\k16}và {\k32}chính {\k21}lão {\k16}là {\k21}của
+Dialogue: 1,0:08:17.35,0:08:19.45,ong-giao-dan,,0,0,0,,{\k34}lão, {\k26}muốn {\k16}xử {\k21}trí\N{\k21}thế {\k21}nào {\k26}cũng {\k48}được.
+Dialogue: 1,0:08:19.47,0:08:21.50,ong-giao-dan,,0,0,0,,{\k26}Nghe {\k21}đến {\k29}đó, {\k21}tôi\N{\k21}bắt {\k21}đầu {\k26}thấy {\k37}sợ.
+Dialogue: 1,0:08:22.15,0:08:24.15,ong-giao-dan,,0,0,0,,{\k31}Những {\k26}ngày {\k34}sau,\N{\k21}lão {\k21}hay {\k26}ngồi {\k21}nơi {\k22}cậu
+Dialogue: 1,0:08:24.17,0:08:26.22,ong-giao-dan,,0,0,0,,{\k26}Vàng {\k21}vẫn {\k42}nằm. {\k21}Lão\N{\k34}bảo: {\k21}cậu {\k16}mà {\k26}biết
+Dialogue: 1,0:08:26.24,0:08:27.83,ong-giao-dan,,0,0,0,,{\k45}trước, {\k26}chắc {\k21}cậu {\k26}buồn {\k42}lắm.
+Dialogue: 1,0:08:27.85,0:08:29.77,ong-giao-dan,,0,0,0,,{\k21}Lão {\k16}tự {\k31}trách {\k26}mình\N{\k16}vì {\k21}một {\k21}con {\k42}chó.
+Dialogue: 1,0:08:29.79,0:08:32.00,ong-giao-dan,,0,0,0,,{\k31}Chính {\k16}vì {\k34}thế, {\k21}lão {\k26}đáng\N{\k37}thương {\k21}hơn {\k21}bất {\k16}cứ
+Dialogue: 1,0:08:32.02,0:08:33.07,ong-giao-dan,,0,0,0,,{\k16}ai {\k21}tôi {\k26}từng {\k42}gặp.
+Dialogue: 1,0:08:33.72,0:08:35.79,ong-giao-dan,,0,0,0,,{\k16}Từ {\k21}hôm {\k29}ấy, {\k21}mọi {\k21}câu\N{\k21}đùa {\k21}của {\k21}tôi {\k16}về {\k22}nhà
+Dialogue: 1,0:08:35.81,0:08:37.97,ong-giao-dan,,0,0,0,,{\k21}lão {\k21}đều {\k21}hết {\k42}hạn. {\k21}Tất\N{\k16}cả {\k21}hóa {\k32}thành {\k22}nỗi
+Dialogue: 1,0:08:37.99,0:08:40.09,ong-giao-dan,,0,0,0,,{\k42}đau. {\k32}Tiếng {\k26}cười\N{\k21}của {\k21}tôi {\k21}xây {\k26}trên {\k23}nỗi
+Dialogue: 1,0:08:40.11,0:08:42.12,ong-giao-dan,,0,0,0,,{\k26}túng {\k32}thiếu {\k21}tôi\N{\k32}không {\k26}chịu {\k26}nhìn {\k38}kỹ.
+Dialogue: 1,0:08:42.77,0:08:45.06,ong-giao-dan,,0,0,0,,{\k21}Lão {\k16}ăn {\k21}cơm {\k21}một {\k39}mình,\N{\k21}một {\k21}bát {\k34}nhỏ, {\k16}ăn {\k21}rất
+Dialogue: 1,0:08:45.08,0:08:47.31,ong-giao-dan,,0,0,0,,{\k47}chậm. {\k32}Không {\k21}còn {\k16}ai\N{\k21}vẫy {\k26}đuôi {\k21}chờ {\k26}phần {\k16}cá
+Dialogue: 1,0:08:47.33,0:08:49.70,ong-giao-dan,,0,0,0,,{\k42}kho. {\k21}Căn {\k21}nhà {\k21}vốn {\k39}vắng,\N{\k21}nay {\k26}vắng {\k26}thêm {\k22}một
+Dialogue: 1,0:08:49.72,0:08:50.98,ong-giao-dan,,0,0,0,,{\k32}tiếng {\k26}chân {\k21}bên {\k47}hiên.
+Dialogue: 1,0:08:51.63,0:08:53.63,ong-giao-dan,,0,0,0,,{\k16}Dù {\k34}yếu, {\k21}lão {\k21}vẫn {\k16}ra\N{\k26}vườn {\k21}mỗi {\k48}ngày.
+Dialogue: 1,0:08:53.65,0:08:55.90,ong-giao-dan,,0,0,0,,{\k26}Vườn {\k21}của {\k21}con {\k26}phải\N{\k39}xanh, {\k26}phải {\k26}ngay {\k41}ngắn,
+Dialogue: 1,0:08:55.92,0:08:58.39,ong-giao-dan,,0,0,0,,{\k16}để {\k21}con {\k16}về {\k26}thấy {\k21}cha {\k16}đã\N{\k21}giữ {\k21}lời {\k21}hứa {\k21}đến {\k47}cùng.
+Dialogue: 1,0:08:59.04,0:09:01.36,ong-giao,,0,0,0,,{\k25}Tiền {\k20}bán {\k20}cậu {\k37}Vàng, {\k15}cụ\N{\k15}để {\k25}dành {\k15}ăn {\k20}dần {\k39}chứ?
+Dialogue: 1,0:09:01.74,0:09:04.08,lao-hac,,0,0,0,,{\k21}Tôi {\k16}ăn {\k21}dần {\k26}bằng {\k26}tiền\N{\k29}ấy, {\k16}ăn {\k16}dè {\k21}sẻn {\k44}thôi.
+Dialogue: 1,0:09:04.10,0:09:06.82,lao-hac,,0,0,0,,{\k26}Tiền {\k21}của {\k21}con {\k21}tôi {\k16}để {\k44}riêng,\N{\k31}không {\k26}đụng {\k21}một {\k46}đồng.
+Dialogue: 1,0:09:07.20,0:09:09.89,ong-giao,,0,0,0,,{\k15}Ăn {\k15}dè {\k20}sẻn {\k20}thế {\k33}này, {\k31}người\N{\k20}làm {\k20}sao {\k26}khỏe {\k20}lại {\k48}được?
+Dialogue: 1,0:09:10.27,0:09:12.29,lao-hac,,0,0,0,,{\k21}Tôi {\k21}già {\k34}rồi, {\k15}ăn {\k15}ít\N{\k26}cũng {\k31}không {\k41}sao.
+Dialogue: 1,0:09:12.31,0:09:14.56,lao-hac,,0,0,0,,{\k26}Miễn {\k21}khi {\k21}con {\k28}về, {\k26}tiền\N{\k21}của {\k15}nó {\k21}còn {\k48}nguyên,
+Dialogue: 1,0:09:14.58,0:09:15.95,lao-hac,,0,0,0,,{\k26}vườn {\k21}của {\k15}nó {\k21}còn {\k56}nguyên.
+Dialogue: 1,0:09:15.97,0:09:17.21,lao-hac,,0,0,0,,{\k21}Thế {\k16}là {\k21}tôi {\k21}yên {\k45}lòng.
+Dialogue: 1,0:09:17.59,0:09:19.98,ong-giao-dan,,0,0,0,,{\k21}Yên {\k47}lòng. {\k21}Lão {\k21}nói {\k21}hai\N{\k21}chữ {\k16}ấy {\k31}nhiều {\k42}lần.
+Dialogue: 1,0:09:20.00,0:09:22.16,ong-giao-dan,,0,0,0,,{\k16}Về {\k21}sau {\k21}tôi {\k21}mới {\k39}hiểu,\N{\k16}đó {\k16}là {\k26}việc {\k21}lão {\k21}sắp
+Dialogue: 1,0:09:22.18,0:09:24.12,ong-giao-dan,,0,0,0,,{\k21}xếp {\k21}cho {\k26}xong {\k31}trước\N{\k21}khi {\k31}buông {\k43}tay.
+Dialogue: 1,0:09:24.77,0:09:27.05,ong-giao-dan,,0,0,0,,{\k21}Rồi {\k21}lão {\k21}yếu {\k34}dần, {\k26}việc\N{\k26}thuê {\k32}không {\k16}ai {\k34}gọi,
+Dialogue: 1,0:09:27.07,0:09:28.73,ong-giao-dan,,0,0,0,,{\k16}có {\k21}gọi {\k26}cũng\N{\k32}không {\k16}đủ {\k21}sức {\k36}đi.
+Dialogue: 1,0:09:28.75,0:09:30.93,ong-giao-dan,,0,0,0,,{\k21}Nhà {\k21}tôi {\k26}cũng {\k39}túng,\N{\k26}giúp {\k26}được {\k21}bát {\k40}cháo,
+Dialogue: 1,0:09:30.95,0:09:32.05,ong-giao-dan,,0,0,0,,{\k16}củ {\k31}khoai {\k16}là {\k47}cùng.
+Dialogue: 1,0:09:32.70,0:09:34.88,lao-hac,,0,0,0,,{\k21}Ông {\k26}giáo {\k21}cho {\k21}tôi {\k21}xin\N{\k16}ít {\k34}lửa, {\k21}bếp {\k21}nhà {\k18}tôi
+Dialogue: 1,0:09:34.90,0:09:35.73,lao-hac,,0,0,0,,{\k21}tắt {\k21}mất {\k41}rồi.
+Dialogue: 1,0:09:36.11,0:09:38.00,vo-ong-giao,,0,0,0,,{\k15}Cụ {\k25}sang {\k20}xin {\k20}lửa\N{\k38}hoài, {\k20}nhà {\k25}cháu {\k28}cũng
+Dialogue: 1,0:09:38.02,0:09:39.44,vo-ong-giao,,0,0,0,,{\k31}chẳng {\k15}dư {\k15}dả {\k15}gì {\k20}đâu {\k15}cụ {\k32}ạ.
+Dialogue: 1,0:09:39.82,0:09:42.66,ong-giao,,0,0,0,,{\k38}Thôi, {\k25}mình {\k20}lấy {\k20}cho {\k15}cụ {\k15}ít\N{\k20}lửa {\k28}đi, {\k20}nói {\k20}thế {\k15}cụ {\k48}buồn.
+Dialogue: 1,0:09:43.04,0:09:45.36,lao-hac,,0,0,0,,{\k21}Tôi {\k21}xin {\k33}lỗi, {\k21}làm {\k31}phiền\N{\k21}nhà {\k21}ông {\k26}giáo {\k39}quá.
+Dialogue: 1,0:09:45.38,0:09:47.18,lao-hac,,0,0,0,,{\k15}Từ {\k21}mai {\k21}tôi {\k15}cố {\k21}giữ\N{\k33}bếp, {\k31}không {\k25}sang
+Dialogue: 1,0:09:47.20,0:09:48.13,lao-hac,,0,0,0,,{\k31}phiền {\k20}nữa {\k41}đâu.
+Dialogue: 1,0:09:48.51,0:09:50.23,ong-giao-dan,,0,0,0,,{\k21}Một {\k21}câu {\k16}vô {\k34}tâm,\N{\k21}lão {\k21}nhớ {\k40}mãi.
+Dialogue: 1,0:09:50.25,0:09:52.16,ong-giao-dan,,0,0,0,,{\k31}Người {\k16}tự {\k31}trọng {\k26}nghe\N{\k21}câu {\k16}ấy {\k16}sẽ {\k16}tự {\k20}rút
+Dialogue: 1,0:09:52.18,0:09:53.77,ong-giao-dan,,0,0,0,,{\k34}lui, {\k26}lặng {\k16}lẽ {\k16}và {\k31}triệt {\k36}để.
+Dialogue: 1,0:09:54.42,0:09:56.07,ong-giao-dan,,0,0,0,,{\k21}Tôi {\k26}mang {\k16}ít\N{\k31}khoai {\k26}sang {\k47}biếu.
+Dialogue: 1,0:09:56.09,0:09:58.24,ong-giao-dan,,0,0,0,,{\k21}Lão {\k21}cảm {\k16}ơn {\k21}rối {\k34}rít,\N{\k21}rồi {\k26}chia {\k26}phần {\k31}khoai
+Dialogue: 1,0:09:58.26,0:10:00.54,ong-giao-dan,,0,0,0,,{\k16}để {\k26}dành {\k21}mấy {\k42}bữa. {\k21}Tôi\N{\k16}tự {\k21}hứa {\k16}để {\k10}ý {\k21}đến {\k20}lão
+Dialogue: 1,0:10:00.56,0:10:03.39,ong-giao-dan,,0,0,0,,{\k31}nhiều {\k42}hơn. {\k21}Lời {\k21}hứa {\k16}ấy\N{\k21}tôi {\k21}giữ {\k26}được {\k21}rất {\k16}ít {\k47}ngày.
+Dialogue: 1,0:10:04.04,0:10:06.00,ong-giao,,0,0,0,,{\k16}Cụ {\k26}nhận {\k16}ít {\k26}tiền {\k34}này,\N{\k16}ăn {\k26}uống {\k21}cho {\k18}lại
+Dialogue: 1,0:10:06.02,0:10:08.55,ong-giao,,0,0,0,,{\k41}sức. {\k21}Sau {\k21}này {\k21}con {\k15}cụ {\k15}về\N{\k26}tính {\k21}sau {\k26}cũng {\k46}được.
+Dialogue: 1,0:10:08.93,0:10:11.03,lao-hac,,0,0,0,,{\k21}Ông {\k26}giáo {\k21}tốt {\k21}với\N{\k34}tôi, {\k21}tôi {\k21}ghi {\k47}lòng.
+Dialogue: 1,0:10:11.05,0:10:13.07,lao-hac,,0,0,0,,{\k31}Nhưng {\k26}tiền {\k21}này {\k21}tôi\N{\k31}không {\k26}nhận {\k48}được.
+Dialogue: 1,0:10:13.09,0:10:15.98,lao-hac,,0,0,0,,{\k26}Nhận {\k21}rồi {\k26}thêm {\k21}món {\k29}nợ,\N{\k21}tôi {\k21}già {\k21}rồi {\k26}biết {\k21}lấy {\k16}gì {\k41}trả.
+Dialogue: 1,0:10:16.36,0:10:18.14,ong-giao,,0,0,0,,{\k24}Giữa {\k19}tôi {\k19}với {\k27}cụ,\N{\k15}nợ {\k19}nần {\k15}gì {\k39}đâu.
+Dialogue: 1,0:10:18.52,0:10:20.34,lao-hac,,0,0,0,,{\k20}Ông {\k26}nghĩ {\k20}thế {\k15}là\N{\k20}quý {\k20}tôi {\k20}lắm {\k43}rồi.
+Dialogue: 1,0:10:20.36,0:10:22.97,lao-hac,,0,0,0,,{\k31}Nhưng {\k20}tôi {\k15}tự {\k15}lo {\k46}được.\N{\k20}Ông {\k15}cứ {\k20}yên {\k20}tâm {\k15}về {\k44}tôi.
+Dialogue: 1,0:10:23.35,0:10:25.58,ong-giao-dan,,0,0,0,,{\k21}Lại {\k21}câu {\k16}tự {\k16}lo {\k47}được.\N{\k21}Lần {\k21}này {\k21}tôi {\k26}nghe {\k15}mà
+Dialogue: 1,0:10:25.60,0:10:27.77,ong-giao-dan,,0,0,0,,{\k26}lạnh {\k16}cả {\k52}người. {\k31}Người\N{\k21}nói {\k16}đã {\k31}quyết {\k27}xong
+Dialogue: 1,0:10:27.79,0:10:29.65,ong-giao-dan,,0,0,0,,{\k21}mọi {\k50}chuyện, {\k21}chỉ\N{\k21}chờ {\k26}thời {\k47}điểm.
+Dialogue: 1,0:10:30.45,0:10:32.59,lao-hac,,0,0,0,,{\k21}Ông {\k40}giáo, {\k21}hôm {\k21}nay\N{\k21}tôi {\k27}sang {\k21}nhờ {\k21}ông {\k24}một
+Dialogue: 1,0:10:32.61,0:10:33.68,lao-hac,,0,0,0,,{\k27}việc {\k27}quan {\k53}trọng.
+Dialogue: 1,0:10:34.06,0:10:36.52,ong-giao,,0,0,0,,{\k15}Cụ {\k15}cứ {\k33}nói, {\k25}việc {\k15}gì {\k25}giúp\N{\k25}được {\k20}tôi {\k25}giúp {\k48}ngay.
+Dialogue: 1,0:10:36.90,0:10:39.02,lao-hac,,0,0,0,,{\k21}Đây {\k16}là {\k27}tiền {\k21}của {\k21}con\N{\k27}trai {\k21}tôi {\k16}và {\k27}giấy {\k17}tờ
+Dialogue: 1,0:10:39.04,0:10:41.00,lao-hac,,0,0,0,,{\k27}mảnh {\k48}vườn. {\k21}Tôi\N{\k21}gửi {\k21}ông {\k21}giữ {\k39}hộ.
+Dialogue: 1,0:10:41.02,0:10:43.72,lao-hac,,0,0,0,,{\k21}Tôi {\k21}già {\k21}yếu {\k35}rồi, {\k21}giữ {\k32}trong\N{\k21}nhà {\k32}không {\k21}yên {\k45}tâm.
+Dialogue: 1,0:10:44.10,0:10:46.41,ong-giao,,0,0,0,,{\k20}Sao {\k15}cụ {\k20}dặn {\k15}kỹ {\k32}thế, {\k20}như\N{\k20}sắp {\k15}đi {\k20}đâu {\k15}xa {\k38}vậy?
+Dialogue: 1,0:10:46.79,0:10:49.03,lao-hac,,0,0,0,,{\k22}Già {\k22}rồi {\k27}phải {\k16}lo {\k38}xa.\N{\k22}Nhỡ {\k22}tôi {\k16}ốm {\k22}nằm {\k19}một
+Dialogue: 1,0:10:49.05,0:10:51.32,lao-hac,,0,0,0,,{\k35}chỗ, {\k27}tiền {\k16}và {\k27}giấy {\k27}vườn\N{\k11}ở {\k22}nhà {\k22}ông {\k22}thì {\k20}tôi
+Dialogue: 1,0:10:51.34,0:10:52.26,lao-hac,,0,0,0,,{\k22}yên {\k27}lòng {\k43}hơn.
+Dialogue: 1,0:10:52.64,0:10:54.97,ong-giao-dan,,0,0,0,,{\k22}Tôi {\k22}cất {\k17}kỹ {\k22}vào {\k36}hòm,\N{\k33}không {\k28}biết {\k17}đó {\k17}là {\k21}lần
+Dialogue: 1,0:10:54.99,0:10:57.81,ong-giao-dan,,0,0,0,,{\k28}cuối {\k22}lão {\k28}giao {\k22}phó {\k17}cả {\k28}cuộc\N{\k22}đời {\k28}mình {\k22}vào {\k22}tay {\k43}tôi.
+Dialogue: 1,0:10:58.61,0:11:00.54,lao-hac,,0,0,0,,{\k20}Nếu {\k20}con {\k20}tôi {\k28}về,\N{\k20}ông {\k25}trao {\k20}lại {\k25}tiền {\k17}và
+Dialogue: 1,0:11:00.56,0:11:02.77,lao-hac,,0,0,0,,{\k25}giấy {\k25}vườn {\k20}cho {\k28}nó, {\k20}nói\N{\k20}cha {\k15}nó {\k20}giữ {\k50}nguyên,
+Dialogue: 1,0:11:02.79,0:11:04.05,lao-hac,,0,0,0,,{\k30}không {\k30}thiếu {\k20}một {\k47}đồng.
+Dialogue: 1,0:11:04.43,0:11:06.99,ong-giao,,0,0,0,,{\k21}Tôi {\k16}sẽ {\k21}nói {\k16}rõ {\k16}cụ {\k16}đã {\k21}giữ\N{\k21}gìn {\k21}cẩn {\k26}thận {\k21}thế {\k40}nào.
+Dialogue: 1,0:11:07.37,0:11:09.57,lao-hac,,0,0,0,,{\k21}Nói {\k26}thêm {\k21}với {\k29}nó: {\k21}cha\N{\k16}nó {\k37}thương {\k16}nó {\k35}lắm,
+Dialogue: 1,0:11:09.59,0:11:11.27,lao-hac,,0,0,0,,{\k32}không {\k26}giận\N{\k37}chuyện {\k16}bỏ {\k16}đi {\k42}đâu.
+Dialogue: 1,0:11:11.29,0:11:12.67,lao-hac,,0,0,0,,{\k16}Nó {\k16}về {\k16}là {\k21}cha {\k27}mừng {\k42}rồi.
+Dialogue: 1,0:11:13.05,0:11:15.73,ong-giao,,0,0,0,,{\k15}Cụ {\k20}yên {\k32}tâm, {\k20}tôi {\k15}sẽ {\k20}nói\N{\k27}đủ, {\k30}không {\k30}thiếu {\k20}câu {\k40}nào.
+Dialogue: 1,0:11:16.01,0:11:17.99,ong-giao-dan,,0,0,0,,{\k22}Lão {\k22}dặn {\k27}từng {\k22}câu\N{\k22}như {\k32}trước {\k38}chuyến {\k15}đi
+Dialogue: 1,0:11:18.01,0:11:20.29,ong-giao-dan,,0,0,0,,{\k32}không {\k22}hẹn {\k27}ngày {\k38}về.\N{\k22}Tôi {\k22}gật {\k35}đầu, {\k32}trong
+Dialogue: 1,0:11:20.31,0:11:22.32,ong-giao-dan,,0,0,0,,{\k27}lòng {\k22}chỉ {\k27}thấy {\k30}lạ,\N{\k32}không {\k27}thấy {\k38}sợ.
+Dialogue: 1,0:11:22.34,0:11:24.72,ong-giao-dan,,0,0,0,,{\k16}Đó {\k16}là {\k22}cái {\k16}vô {\k22}tâm {\k22}tôi\N{\k27}mang {\k27}theo {\k27}suốt {\k43}đời.
+Dialogue: 1,0:11:25.52,0:11:27.05,lao-hac,,0,0,0,,{\k21}Còn {\k21}nếu {\k21}con {\k21}tôi {\k32}không {\k39}về…
+Dialogue: 1,0:11:27.07,0:11:29.19,lao-hac,,0,0,0,,{\k21}ông {\k16}cứ {\k32}trông {\k21}nom\N{\k27}mảnh {\k27}vườn {\k27}giúp {\k43}tôi.
+Dialogue: 1,0:11:29.21,0:11:31.36,lao-hac,,0,0,0,,{\k27}Tiền {\k29}ấy, {\k21}ông {\k16}lo {\k27}liệu\N{\k21}chu {\k27}toàn {\k21}mọi {\k28}việc
+Dialogue: 1,0:11:31.38,0:11:33.22,lao-hac,,0,0,0,,{\k21}cho {\k35}tôi, {\k27}đừng\N{\k32}phiền {\k27}hàng {\k43}xóm.
+Dialogue: 1,0:11:33.60,0:11:35.65,ong-giao,,0,0,0,,{\k15}Cụ {\k19}nói {\k15}gì {\k15}lạ {\k39}thế. {\k15}Cụ\N{\k19}còn {\k36}khỏe, {\k19}con {\k14}cụ
+Dialogue: 1,0:11:35.67,0:11:37.20,ong-giao,,0,0,0,,{\k19}rồi {\k15}sẽ {\k27}về, {\k24}đừng {\k24}nghĩ {\k44}quẩn.
+Dialogue: 1,0:11:37.58,0:11:38.91,lao-hac,,0,0,0,,{\k21}Tôi {\k21}nói {\k31}phòng {\k16}xa {\k46}thôi.
+Dialogue: 1,0:11:38.93,0:11:41.20,lao-hac,,0,0,0,,{\k16}Lo {\k26}liệu {\k21}chu {\k39}toàn,\N{\k31}không {\k31}phiền {\k29}ai, {\k21}thế {\k15}là
+Dialogue: 1,0:11:41.22,0:11:42.11,lao-hac,,0,0,0,,{\k21}tôi {\k21}yên {\k46}lòng.
+Dialogue: 1,0:11:42.49,0:11:44.51,ong-giao,,0,0,0,,{\k20}Tôi {\k20}hứa {\k20}với {\k35}cụ. {\k30}Nhưng\N{\k15}cụ {\k25}phải {\k20}giữ {\k20}sức
+Dialogue: 1,0:11:44.53,0:11:45.86,ong-giao,,0,0,0,,{\k37}khỏe, {\k20}chờ {\k20}con {\k15}về {\k40}đấy.
+Dialogue: 1,0:11:46.24,0:11:48.51,lao-hac,,0,0,0,,{\k21}Tôi {\k41}hứa. {\k21}Ông {\k21}tốt {\k21}với\N{\k21}tôi {\k33}quá, {\k21}tôi {\k29}không
+Dialogue: 1,0:11:48.53,0:11:49.77,lao-hac,,0,0,0,,{\k26}biết {\k21}lấy {\k16}gì {\k21}đền {\k40}đáp.
+Dialogue: 1,0:11:50.15,0:11:52.35,ong-giao-dan,,0,0,0,,{\k22}Lão {\k27}cười {\k27}hiền {\k16}và\N{\k43}mệt. {\k22}Tôi {\k27}tiễn {\k22}lão {\k16}ra
+Dialogue: 1,0:11:52.36,0:11:54.67,ong-giao-dan,,0,0,0,,{\k41}cổng, {\k27}bóng {\k22}lão {\k22}nhỏ\N{\k22}dần {\k33}trong {\k46}chiều, {\k20}nhỏ
+Dialogue: 1,0:11:54.69,0:11:56.85,ong-giao-dan,,0,0,0,,{\k22}đến {\k22}mức {\k22}gió {\k27}thổi\N{\k22}một {\k22}cái {\k16}là {\k22}bay {\k41}mất.
+Dialogue: 1,0:11:57.65,0:11:60.00,ong-giao-dan,,0,0,0,,{\k22}Đêm {\k16}ấy {\k27}chắc {\k22}lão {\k27}ngồi\N{\k22}rất {\k22}lâu {\k11}ở {\k22}góc {\k46}hiên.
+Dialogue: 1,0:12:00.02,0:12:02.07,ong-giao-dan,,0,0,0,,{\k21}Chỉ {\k21}còn {\k21}một {\k21}ông\N{\k21}lão {\k16}và {\k16}sự {\k27}lặng {\k40}im.
+Dialogue: 1,0:12:02.87,0:12:05.00,ong-giao-dan,,0,0,0,,{\k32}Chiều {\k22}hôm {\k35}sau, {\k22}lão\N{\k27}sang {\k22}nhà {\k27}Binh {\k28}Tư,
+Dialogue: 1,0:12:05.02,0:12:06.99,ong-giao-dan,,0,0,0,,{\k32}người {\k32}trong {\k27}làng\N{\k27}thạo {\k38}chuyện {\k43}chó.
+Dialogue: 1,0:12:07.01,0:12:08.39,ong-giao-dan,,0,0,0,,{\k22}Tôi {\k32}không {\k16}có {\k22}mặt {\k11}ở {\k37}đó.
+Dialogue: 1,0:12:08.41,0:12:11.10,ong-giao-dan,,0,0,0,,{\k38}Chuyện {\k22}này {\k16}về {\k22}sau {\k27}Binh\N{\k16}Tư {\k16}kể {\k22}lại {\k27}từng {\k22}câu {\k41}một.
+Dialogue: 1,0:12:11.90,0:12:14.15,lao-hac,,0,0,0,,{\k21}Anh {\k26}Binh {\k29}Tư, {\k21}tôi\N{\k26}sang {\k21}xin {\k16}ít {\k21}bột {\k46}đắng.
+Dialogue: 1,0:12:14.17,0:12:16.26,lao-hac,,0,0,0,,{\k26}Vườn {\k21}nhà {\k21}tôi {\k16}có {\k21}con\N{\k21}chó {\k16}lạ {\k16}cứ {\k21}vào {\k32}phá,
+Dialogue: 1,0:12:16.28,0:12:17.79,lao-hac,,0,0,0,,{\k21}tôi {\k26}muốn {\k21}trị {\k16}nó {\k21}một {\k46}phen.
+Dialogue: 1,0:12:18.17,0:12:19.59,binh-tu,,0,0,0,,{\k15}Cụ {\k20}Hạc {\k15}mà {\k25}cũng {\k20}trị {\k20}chó {\k29}à?
+Dialogue: 1,0:12:19.61,0:12:21.82,binh-tu,,0,0,0,,{\k20}Cậu {\k25}Vàng {\k32}đâu, {\k20}sao\N{\k30}không {\k15}để {\k20}cậu {\k25}đuổi {\k34}nó?
+Dialogue: 1,0:12:22.20,0:12:24.39,lao-hac,,0,0,0,,{\k21}Cậu {\k26}Vàng {\k21}tôi {\k21}bán {\k41}rồi.\N{\k21}Giờ {\k26}vườn {\k31}không {\k13}ai
+Dialogue: 1,0:12:24.41,0:12:26.60,lao-hac,,0,0,0,,{\k44}trông, {\k21}chó {\k15}lạ {\k15}cứ\N{\k21}phá {\k21}rau {\k21}của {\k21}con {\k40}tôi.
+Dialogue: 1,0:12:26.98,0:12:28.92,binh-tu,,0,0,0,,{\k15}Cụ {\k20}cẩn {\k25}thận {\k33}đấy,\N{\k20}thứ {\k20}bột {\k20}này {\k25}đắng {\k18}và
+Dialogue: 1,0:12:28.94,0:12:31.64,binh-tu,,0,0,0,,{\k25}mạnh {\k33}lắm, {\k15}để {\k15}xa {\k20}trẻ {\k33}con,\N{\k25}đừng {\k20}lẫn {\k20}vào {\k25}thức {\k39}ăn.
+Dialogue: 1,0:12:32.02,0:12:33.53,lao-hac,,0,0,0,,{\k19}Tôi {\k24}biết {\k32}rồi, {\k19}anh {\k19}yên {\k40}tâm.
+Dialogue: 1,0:12:33.55,0:12:35.28,lao-hac,,0,0,0,,{\k19}Tôi {\k19}già {\k32}rồi, {\k19}tôi\N{\k19}cẩn {\k24}thận {\k41}lắm.
+Dialogue: 1,0:12:35.66,0:12:37.99,ong-giao-dan,,0,0,0,,{\k27}Binh {\k16}Tư {\k22}đưa {\k22}gói {\k35}bột,\N{\k27}lòng {\k22}vẫn {\k22}ngờ {\k43}ngợ.
+Dialogue: 1,0:12:38.01,0:12:40.16,ong-giao-dan,,0,0,0,,{\k22}Một {\k22}ông {\k22}lão {\k38}thương\N{\k22}chó {\k22}như {\k22}con {\k27}bỗng {\k20}xin
+Dialogue: 1,0:12:40.18,0:12:41.78,ong-giao-dan,,0,0,0,,{\k22}bột {\k27}đắng {\k22}trị {\k22}chó {\k22}phá {\k47}vườn.
+Dialogue: 1,0:12:41.80,0:12:43.48,ong-giao-dan,,0,0,0,,{\k22}Câu {\k38}chuyện {\k27}nghe\N{\k33}không {\k48}xuôi.
+Dialogue: 1,0:12:44.28,0:12:46.36,ong-giao-dan,,0,0,0,,{\k21}Lão {\k21}cầm {\k21}gói {\k21}bột {\k21}gói\N{\k16}kỹ {\k32}trong {\k40}khăn, {\k17}đi
+Dialogue: 1,0:12:46.38,0:12:48.63,ong-giao-dan,,0,0,0,,{\k27}chậm {\k16}về {\k43}nhà. {\k27}Trên\N{\k45}đường, {\k21}lão {\k21}ghé {\k26}nhìn
+Dialogue: 1,0:12:48.65,0:12:50.01,ong-giao-dan,,0,0,0,,{\k27}mảnh {\k27}vườn {\k21}một {\k21}lúc {\k42}lâu.
+Dialogue: 1,0:12:50.03,0:12:52.06,ong-giao-dan,,0,0,0,,{\k21}Rau {\k21}vẫn {\k40}xanh, {\k27}hàng\N{\k21}rào {\k27}ngay {\k48}ngắn.
+Dialogue: 1,0:12:52.08,0:12:54.11,ong-giao-dan,,0,0,0,,{\k21}Mọi {\k21}thứ {\k37}nguyên\N{\k21}vẹn {\k21}như {\k21}lão {\k16}đã {\k44}hứa.
+Dialogue: 1,0:12:54.91,0:12:57.22,ong-giao-dan,,0,0,0,,{\k22}Đêm {\k16}ấy {\k22}đèn {\k22}nhà {\k22}lão\N{\k22}tắt {\k22}sớm {\k22}hơn {\k22}mọi {\k41}đêm.
+Dialogue: 1,0:12:57.24,0:12:59.79,ong-giao-dan,,0,0,0,,{\k22}Tôi {\k16}đi {\k22}qua {\k27}cánh {\k22}cửa {\k27}đóng\N{\k16}im {\k16}ỉm {\k16}mà {\k33}không {\k38}gõ.
+Dialogue: 1,0:13:00.59,0:13:02.71,ong-giao-dan,,0,0,0,,{\k26}Sáng {\k21}hôm {\k34}sau, {\k32}người\N{\k26}làng {\k21}xôn {\k21}xao {\k33}trước
+Dialogue: 1,0:13:02.73,0:13:04.85,ong-giao-dan,,0,0,0,,{\k26}cổng {\k21}nhà {\k42}lão. {\k21}Cửa\N{\k21}vẫn {\k40}đóng, {\k21}gọi {\k22}mãi
+Dialogue: 1,0:13:04.87,0:13:07.10,ong-giao-dan,,0,0,0,,{\k32}không {\k16}ai {\k48}thưa. {\k21}Tôi\N{\k26}chạy {\k40}sang, {\k21}tim {\k21}đập
+Dialogue: 1,0:13:07.11,0:13:09.71,ong-giao-dan,,0,0,0,,{\k32}thình {\k45}thịch: {\k21}lão {\k21}Hạc\N{\k34}đâu, {\k21}lão {\k21}làm {\k21}sao {\k43}rồi?
+Dialogue: 1,0:13:10.50,0:13:12.91,ong-giao-dan,,0,0,0,,{\k27}Cánh {\k22}cửa {\k16}mở {\k38}ra. {\k22}Bên\N{\k32}trong {\k22}tối {\k16}và {\k48}lặng.
+Dialogue: 1,0:13:12.93,0:13:15.07,ong-giao-dan,,0,0,0,,{\k22}Tôi {\k32}không {\k16}kể {\k27}thêm\N{\k27}điều {\k16}gì {\k32}trong {\k22}căn {\k22}nhà
+Dialogue: 1,0:13:15.09,0:13:17.45,ong-giao-dan,,0,0,0,,{\k38}ấy. {\k22}Chỉ {\k27}biết {\k22}lão {\k16}đã\N{\k27}lặng {\k16}lẽ {\k27}bước {\k16}ra {\k27}khỏi
+Dialogue: 1,0:13:17.47,0:13:19.61,ong-giao-dan,,0,0,0,,{\k27}cuộc {\k35}đời, {\k32}không\N{\k32}phiền {\k30}ai, {\k32}không {\k28}đụng
+Dialogue: 1,0:13:19.63,0:13:21.98,ong-giao-dan,,0,0,0,,{\k27}tiền {\k22}của {\k35}con, {\k32}không\N{\k16}để {\k22}lại {\k22}món {\k16}nợ {\k43}nào.
+Dialogue: 1,0:13:22.78,0:13:25.05,binh-tu,,0,0,0,,{\k22}Ông {\k27}giáo {\k30}ơi, {\k22}hôm {\k22}qua\N{\k16}cụ {\k22}Hạc {\k27}sang {\k22}xin {\k19}tôi
+Dialogue: 1,0:13:25.07,0:13:27.25,binh-tu,,0,0,0,,{\k22}gói {\k22}bột {\k40}đắng, {\k22}nói\N{\k22}trị {\k22}chó {\k22}phá {\k46}vườn.
+Dialogue: 1,0:13:27.63,0:13:28.93,ong-giao,,0,0,0,,{\k20}Anh {\k20}đưa {\k20}cho {\k15}cụ {\k25}thật {\k32}à?
+Dialogue: 1,0:13:28.95,0:13:30.48,ong-giao,,0,0,0,,{\k20}Anh {\k31}không {\k26}nghi\N{\k20}ngờ {\k15}gì {\k41}sao?
+Dialogue: 1,0:13:30.86,0:13:32.97,binh-tu,,0,0,0,,{\k22}Tôi {\k16}có {\k40}nghi, {\k32}nhưng\N{\k16}cụ {\k38}thương {\k22}cậu {\k27}Vàng
+Dialogue: 1,0:13:32.99,0:13:35.37,binh-tu,,0,0,0,,{\k35}thế, {\k22}đời {\k22}nào {\k38}cụ… {\k22}Tôi\N{\k22}đâu {\k22}ngờ {\k16}cụ {\k16}tự {\k25}khép
+Dialogue: 1,0:13:35.39,0:13:37.33,binh-tu,,0,0,0,,{\k22}lại {\k22}câu {\k38}chuyện {\k22}đời\N{\k27}mình {\k22}như {\k41}thế.
+Dialogue: 1,0:13:37.71,0:13:39.11,ong-giao,,0,0,0,,{\k32}Không {\k26}phải {\k21}lỗi {\k21}của {\k42}anh.
+Dialogue: 1,0:13:39.13,0:13:41.34,ong-giao,,0,0,0,,{\k16}Cụ {\k32}quyết {\k16}từ {\k21}lâu {\k34}rồi,\N{\k21}gửi {\k16}cả {\k26}tiền {\k16}và {\k26}giấy
+Dialogue: 1,0:13:41.36,0:13:43.23,ong-giao,,0,0,0,,{\k26}vườn {\k21}cho {\k34}tôi,\N{\k21}dặn {\k16}dò {\k21}chu {\k48}toàn.
+Dialogue: 1,0:13:43.61,0:13:45.86,binh-tu,,0,0,0,,{\k16}Cụ {\k21}khổ {\k42}quá. {\k16}Cả {\k21}đời\N{\k16}lo {\k21}cho {\k34}con, {\k21}đến {\k19}lúc
+Dialogue: 1,0:13:45.88,0:13:47.61,binh-tu,,0,0,0,,{\k16}ra {\k16}đi {\k26}cũng {\k16}lo\N{\k31}không {\k31}phiền {\k37}ai.
+Dialogue: 1,0:13:47.99,0:13:49.82,ong-giao-dan,,0,0,0,,{\k26}Binh {\k16}Tư {\k48}khóc.\N{\k21}Tôi {\k26}cũng {\k48}khóc.
+Dialogue: 1,0:13:49.84,0:13:51.83,ong-giao-dan,,0,0,0,,{\k21}Hai {\k32}người {\k21}đàn {\k21}ông\N{\k26}khóc {\k21}cho {\k21}ông {\k21}lão {\k17}cả
+Dialogue: 1,0:13:51.85,0:13:53.17,ong-giao-dan,,0,0,0,,{\k26}làng {\k26}từng {\k21}gọi {\k16}là {\k43}gàn.
+Dialogue: 1,0:13:53.97,0:13:55.73,ong-giao-dan,,0,0,0,,{\k22}Đến {\k22}lúc {\k17}ấy {\k22}tôi\N{\k22}mới {\k28}hiểu {\k45}hết.
+Dialogue: 1,0:13:55.75,0:13:57.79,ong-giao-dan,,0,0,0,,{\k22}Lão {\k22}bán {\k22}cậu {\k28}Vàng\N{\k17}để {\k28}tiền {\k22}của {\k22}con {\k23}còn
+Dialogue: 1,0:13:57.81,0:13:59.93,ong-giao-dan,,0,0,0,,{\k53}nguyên, {\k22}gửi {\k28}tiền {\k17}và\N{\k28}giấy {\k28}vườn {\k17}để {\k21}mọi
+Dialogue: 1,0:13:59.95,0:14:01.97,ong-giao-dan,,0,0,0,,{\k28}việc {\k22}chu {\k42}toàn, {\k22}rồi\N{\k17}tự {\k28}khép {\k22}lại {\k22}câu
+Dialogue: 1,0:14:01.99,0:14:04.25,ong-giao-dan,,0,0,0,,{\k39}chuyện {\k22}đời {\k28}mình {\k17}để\N{\k33}không {\k17}ăn {\k22}vào {\k28}tiền {\k22}của
+Dialogue: 1,0:14:04.27,0:14:06.02,ong-giao-dan,,0,0,0,,{\k36}con, {\k33}không\N{\k33}phiền {\k28}hàng {\k45}xóm.
+Dialogue: 1,0:14:06.82,0:14:09.05,ong-giao-dan,,0,0,0,,{\k22}Tôi {\k22}nhớ {\k22}lão {\k27}cười {\k22}bên\N{\k22}cậu {\k41}Vàng, {\k22}nhớ {\k25}suất
+Dialogue: 1,0:14:09.07,0:14:11.14,ong-giao-dan,,0,0,0,,{\k22}cơm {\k27}sòng {\k46}phẳng,\N{\k22}nhớ {\k22}câu {\k22}dặn {\k22}cậu {\k26}phải
+Dialogue: 1,0:14:11.16,0:14:13.60,ong-giao-dan,,0,0,0,,{\k54}ngoan. {\k22}Lão {\k33}không\N{\k43}gàn. {\k22}Lão {\k38}thương {\k35}con,
+Dialogue: 1,0:14:13.62,0:14:15.91,ong-giao-dan,,0,0,0,,{\k22}cậu {\k27}Vàng {\k16}và {\k27}danh {\k16}dự\N{\k22}của {\k41}mình, {\k38}thương {\k21}đến
+Dialogue: 1,0:14:15.93,0:14:17.82,ong-giao-dan,,0,0,0,,{\k22}mức {\k33}không {\k22}còn\N{\k22}chỗ {\k22}cho {\k22}bản {\k47}thân.
+Dialogue: 1,0:14:18.62,0:14:20.42,ong-giao-dan,,0,0,0,,{\k26}Vườn {\k21}vẫn {\k47}xanh.\N{\k21}Nhà {\k21}thì {\k45}vắng.
+Dialogue: 1,0:14:20.44,0:14:22.41,ong-giao-dan,,0,0,0,,{\k31}Người {\k26}làng {\k16}đi {\k21}qua\N{\k39}cổng, {\k16}ai {\k26}cũng {\k24}chậm
+Dialogue: 1,0:14:22.43,0:14:23.91,ong-giao-dan,,0,0,0,,{\k34}lại, {\k31}không {\k16}ai {\k26}cười {\k41}nữa.
+Dialogue: 1,0:14:24.71,0:14:26.55,ong-giao-dan,,0,0,0,,{\k22}Túi {\k27}tiền {\k16}và {\k27}giấy\N{\k27}vườn {\k22}tôi {\k22}vẫn {\k23}giữ
+Dialogue: 1,0:14:26.57,0:14:28.90,ong-giao-dan,,0,0,0,,{\k60}nguyên. {\k16}Đó {\k16}là {\k16}cả {\k27}cuộc\N{\k22}đời {\k22}một {\k33}người {\k24}cha
+Dialogue: 1,0:14:28.93,0:14:30.30,ong-giao-dan,,0,0,0,,{\k22}gói {\k22}lại {\k22}gửi {\k22}con {\k49}trai.
+Dialogue: 1,0:14:31.10,0:14:32.64,ong-giao-dan,,0,0,0,,{\k22}Con {\k27}trai {\k22}lão {\k16}có {\k16}về {\k54}không?
+Dialogue: 1,0:14:32.67,0:14:34.97,ong-giao-dan,,0,0,0,,{\k22}Tôi {\k33}không {\k49}biết. {\k22}Chỉ\N{\k27}biết {\k22}nếu {\k22}anh {\k16}ta {\k20}trở
+Dialogue: 1,0:14:34.99,0:14:37.08,ong-giao-dan,,0,0,0,,{\k30}về, {\k16}sẽ {\k27}thấy {\k27}vườn\N{\k22}còn {\k41}xanh, {\k27}tiền {\k21}còn
+Dialogue: 1,0:14:37.10,0:14:39.38,ong-giao-dan,,0,0,0,,{\k51}nguyên, {\k16}và {\k27}nghe {\k16}về\N{\k32}người {\k22}cha {\k22}giữ {\k22}lời {\k22}hứa
+Dialogue: 1,0:14:39.40,0:14:40.92,ong-giao-dan,,0,0,0,,{\k27}bằng {\k27}phần {\k22}đời {\k27}cuối {\k49}cùng.
+Dialogue: 1,0:14:41.72,0:14:44.01,ong-giao-dan,,0,0,0,,{\k21}Tôi {\k16}tự {\k32}trách {\k32}nhiều\N{\k35}năm: {\k16}đã {\k27}cười {\k35}lão, {\k17}đã
+Dialogue: 1,0:14:44.03,0:14:46.07,ong-giao-dan,,0,0,0,,{\k16}đi {\k22}qua {\k27}cánh {\k22}cửa {\k27}đóng\N{\k16}mà {\k32}không {\k30}gõ, {\k15}đã
+Dialogue: 1,0:14:46.09,0:14:48.08,ong-giao-dan,,0,0,0,,{\k38}thương {\k27}chưa {\k16}đủ\N{\k35}sâu, {\k27}chưa {\k16}đủ {\k42}sớm.
+Dialogue: 1,0:14:48.10,0:14:50.26,ong-giao-dan,,0,0,0,,{\k16}Ai {\k27}cũng {\k16}có {\k21}nỗi {\k27}niềm\N{\k32}không {\k21}nói {\k29}ra, {\k28}đáng
+Dialogue: 1,0:14:50.28,0:14:51.94,ong-giao-dan,,0,0,0,,{\k37}thương {\k32}trước\N{\k21}khi {\k27}đáng {\k49}cười.
+Dialogue: 1,0:14:52.74,0:14:55.00,ong-giao-dan,,0,0,0,,{\k21}Một {\k32}người {\k21}như {\k21}thế {\k37}ấy…\N{\k21}một {\k32}người {\k21}như {\k22}thế
+Dialogue: 1,0:14:55.02,0:14:57.38,ong-giao-dan,,0,0,0,,{\k37}ấy! {\k16}Cả {\k21}đời {\k21}giữ {\k40}vườn,\N{\k21}giữ {\k26}tiền {\k21}cho {\k35}con,
+Dialogue: 1,0:14:57.40,0:14:59.63,ong-giao-dan,,0,0,0,,{\k37}thương {\k21}một {\k21}con {\k21}chó\N{\k21}như {\k37}thương {\k34}con, {\k16}ra {\k17}đi
+Dialogue: 1,0:14:59.65,0:15:01.16,ong-giao-dan,,0,0,0,,{\k27}cũng {\k32}không\N{\k27}muốn {\k32}phiền {\k36}ai.
+Dialogue: 1,0:15:01.18,0:15:03.09,ong-giao-dan,,0,0,0,,{\k21}Vậy {\k16}mà {\k32}chúng\N{\k21}tôi {\k21}gọi {\k21}lão {\k16}là {\k43}gàn.
+Dialogue: 1,0:15:03.89,0:15:06.10,ong-giao-dan,,0,0,0,,{\k21}Bạn {\k16}đã {\k27}từng {\k27}cười {\k21}một\N{\k46}người, {\k21}rồi {\k21}sau {\k23}này
+Dialogue: 1,0:15:06.12,0:15:08.25,ong-giao-dan,,0,0,0,,{\k22}mới {\k27}biết {\k16}họ {\k27}đang {\k27}gánh\N{\k22}nỗi {\k22}đau {\k32}không {\k20}nói
+Dialogue: 1,0:15:08.27,0:15:10.53,ong-giao-dan,,0,0,0,,{\k32}thành {\k21}lời {\k48}chưa? {\k27}Theo\N{\k35}bạn, {\k21}lão {\k21}Hạc {\k23}bán
+Dialogue: 1,0:15:10.55,0:15:12.09,ong-giao-dan,,0,0,0,,{\k22}cậu {\k27}Vàng {\k16}là {\k27}đúng {\k22}hay {\k42}sai?
+Dialogue: 1,0:15:12.11,0:15:14.32,ong-giao-dan,,0,0,0,,{\k21}Nếu {\k16}là {\k21}ông {\k40}giáo, {\k21}bạn\N{\k16}có {\k27}nhận {\k16}ra {\k16}để {\k29}ngăn
+Dialogue: 1,0:15:14.34,0:15:16.47,ong-giao-dan,,0,0,0,,{\k22}lão {\k22}lại {\k54}không? {\k22}Hãy\N{\k16}để {\k22}lại {\k22}suy {\k27}nghĩ {\k8}ở
+Dialogue: 1,0:15:16.49,0:15:18.86,ong-giao-dan,,0,0,0,,{\k27}bình {\k48}luận. {\k21}Nếu {\k21}câu\N{\k38}chuyện {\k27}chạm {\k21}đến {\k36}bạn,
+Dialogue: 1,0:15:18.88,0:15:20.85,ong-giao-dan,,0,0,0,,{\k22}hãy {\k27}theo {\k22}dõi {\k38}Truyện\N{\k22}Thế {\k27}Giới {\k16}để {\k25}nghe
+Dialogue: 1,0:15:20.87,0:15:22.73,ong-giao-dan,,0,0,0,,{\k27}thêm {\k21}văn {\k21}học {\k27}Việt\N{\k21}Nam {\k27}được {\k16}kể {\k28}bằng
+Dialogue: 1,0:15:22.75,0:15:23.72,ong-giao-dan,,0,0,0,,{\k16}sự {\k27}trân {\k54}trọng.
+Dialogue: 1,0:15:24.52,0:15:26.72,ong-giao-dan,,0,0,0,,{\k22}Cảm {\k17}ơn {\k22}bạn {\k17}đã {\k11}ở {\k22}lại\N{\k22}đến {\k28}cuối {\k22}câu {\k40}chuyện
+Dialogue: 1,0:15:26.74,0:15:28.28,ong-giao-dan,,0,0,0,,{\k22}của {\k22}lão {\k22}Hạc {\k17}và {\k22}cậu {\k51}Vàng.
+Dialogue: 1,0:15:28.30,0:15:30.47,ong-giao-dan,,0,0,0,,{\k22}Hẹn {\k22}gặp {\k22}bạn {\k11}ở {\k22}câu\N{\k39}chuyện {\k28}tiếp {\k51}theo.
