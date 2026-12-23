@@ -4,7 +4,7 @@
 - **Trạng thái:** 🟡 Draft Rev 4, chờ owner duyệt (Cổng 1 ở [rules/01 §4](../../../../rules/01_EDITORIAL_RULES.md))
 - **Theo truyện:** *Làm Đĩ* của Vũ Trọng Phụng (đăng dài kỳ `1936`, in sách `1939`); kể lại bằng lời mới, không đọc nguyên văn ([hồ sơ nguồn](../../02_SOURCE_DOSSIER.md))
 - **Sản xuất giọng:** [05b_VOICE_PRODUCTION.md](05b_VOICE_PRODUCTION.md)
-- **Số lượng:** 64 cảnh. 232 câu (mỗi câu một tệp giọng). 4.229 tiếng, 134,6 s nghỉ, Tạm tính (`AA-23`): ~`24,0` phút ở `194` tiếng/phút (đo tham chiếu `Trọng Nhân` — `ali-baba`) hoặc ~`31,4` phút ở `145` tiếng/phút; thời lượng thật chỉ biết khi đo giọng.
+- **Số lượng:** 64 cảnh. 236 câu (mỗi câu một tệp giọng). 4.229 tiếng, 134,6 s nghỉ, Tạm tính (`AA-23`): ~`24,0` phút ở `194` tiếng/phút (đo tham chiếu `Trọng Nhân` — `ali-baba`) hoặc ~`31,4` phút ở `145` tiếng/phút; thời lượng thật chỉ biết khi đo giọng.
 
 ## 1. Khác bản Rev 4 — Hook 3 và gợi cảm tinh tế
 - Hook mở đầu: Huyền cầm cuốn vở, đừng kết tội khi chưa đọc hết; lời hứa khán giả phải chọn lỗi ở cô hay ở người dạy cô phải ngoan.
@@ -502,11 +502,11 @@
 - **Bối cảnh:** xó bếp, mâm cơm thừa. **Hình dọc:** `canh-doc-34.webp`
 - **Diễn xuất:** Đều như ngày tháng dài dằng dặc.
 - **Lời dẫn `T147` · NGƯỜI HẦU** (`THOẠI` · 2/3 · nghỉ 0,45 s)
-  > Bà ơi, con để phần bà ít canh nóng nhé?
+  > Nhiều tuần liền, Huyền ở xó bếp, sáng quét sân, trưa rửa bát, tối nghe tiếng nhạc khiêu vũ vọng xuống từ phòng khách. Người hầu lén để phần canh nóng: "Bà ơi, con để phần bà ít canh nóng nhé?"
 - **Lời dẫn `T148` · HUYỀN** (`THOẠI` · 1/3 · nghỉ 0,45 s)
-  > Đừng. Ông ấy thấy thì em mất việc.
+  > Huyền lắc đầu: "Đừng. Ông ấy thấy thì em mất việc."
 - **Lời dẫn `T149` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Bị dồn vào xó bếp nhiều tuần không thấy chồng đổi ý, Huyền đánh liều bám vào người duy nhất còn hứa hẹn với mình.
+  > Cô chờ Kim nguôi giận, chờ một câu tha thứ, chờ đến khi nhận ra chồng mình không giận vì mất vợ, anh ta giận vì mất mặt. Mất mặt thì không tha thứ được. Thế nên cô mới nghĩ đến Tân, người duy nhất từng hứa hẹn với mình.
 
 ## Cảnh 35 — Tìm Tân cầu cứu
 
@@ -619,6 +619,8 @@
   > Huyền nhìn bộ áo dài mới, rồi ngẩng lên, cười đắng: "Cha tôi gả tôi để lấy tiếng giàu. Chồng tôi dùng tôi để lấy mối làm ăn. Người tình trả giá tôi bằng hai chiếc nhẫn. Giờ đến bà, bà trả giá tôi bằng một món nợ."
 - **Lời dẫn `T180` · BÀ CHỦ** (`THOẠI` · 1/3 · nghỉ 0,45 s)
   > Bà chủ không giận, chỉ mở cuốn sổ nợ, giọng tỉnh bơ: "Ở đây ít ra cô biết rõ giá của mình. Ngoài kia, người ta dùng cô mà còn bắt cô cảm ơn."
+- **Lời dẫn `T180.1` · BÀ CHỦ** (`THOẠI` · 1/3 · nghỉ 0,45 s)
+  > Bà chủ nhìn Huyền, giọng đời: "Mẹ cô ngày xưa không dám trả lời, để tôi trả lời thay. Đàn bà sinh ra đã có giá, khác nhau ở chỗ ai là người ra giá. Cha mẹ ra giá bằng lễ giáo, chồng ra giá bằng mối làm ăn, còn ở đây, cô tự ra giá cho mình."
 - **Lời dẫn `T181` · HUYỀN** (`THOẠI` · 2/3 · nghỉ 0,45 s)
   > Huyền im lặng một lúc, rồi nói rõ từng chữ: "Bà ghi sổ đi. Nhưng đừng ghi tên thật của tôi. Cái tên ấy, cha mẹ tôi đã xóa rồi."
 - **Lời dẫn `T182` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
@@ -668,29 +670,29 @@
 - **Lời dẫn `T194` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
   > Nợ cũ vừa vơi đi một đồng thì bà chủ đã biên thêm món mới vào sổ. Vòng xoáy ấy không có điểm dừng.
 
-## Cảnh 49 — Bệnh và sợ hãi
+## Cảnh 49 — Mệt mỏi
 
-- **Bối cảnh:** phòng khám, thuốc. **Hình dọc:** `canh-doc-49.webp`
+- **Bối cảnh:** phòng nhỏ, gương. **Hình dọc:** `canh-doc-49.webp`
 - **Diễn xuất:** Nhỏ, thương.
 - **Lời dẫn `T195` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,45 s)
-  > Rồi Huyền đổ bệnh, người gầy đi, da vẫn trắng mà xanh xao, mắt sâu thẳm. Thầy thuốc bắt mạch xong, kê đơn, nhưng không nhìn thẳng vào mắt cô, như sợ lây cái tiếng xấu.
+  > Rồi Huyền mệt mỏi dần, người gầy đi, da vẫn trắng mà xanh xao, mắt sâu thẳm. Đêm nào cũng thức tới hai giờ sáng, sáng dậy lại trang điểm, cười, tiếp khách.
 - **Lời dẫn `T196` · HUYỀN** (`THOẠI` · 2/3 · nghỉ 0,45 s)
-  > Huyền cầm tờ đơn, giọng nhỏ: "Còn chữa được không, thưa thầy?"
+  > Một buổi sáng, cô nhìn mình trong gương, thì thầm: "Mình còn cười được bao lâu nữa?"
 - **Lời dẫn `T197` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Ông bảo còn, nếu được nghỉ. Về tới nhà, bà chủ hỏi lại một câu: nghỉ thì ai trả nợ. Huyền gấp tờ đơn, cất vào túi, không nói gì nữa.
+  > Bà chủ đi qua, liếc nhìn, chỉ nói một câu: mệt thì nghỉ một hôm, nợ vẫn tính. Huyền gấp khăn, đứng dậy, không nói gì nữa.
 
 ## Cảnh 50 — Bạn cũ xa lánh
 
 - **Bối cảnh:** phố đông. **Hình dọc:** `canh-doc-50.webp`
 - **Diễn xuất:** Lạnh, ngắn.
 - **Lời dẫn `T198` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Một chiều đi mua thuốc ngoài phố Hà Nội, nắng vàng hắt trên mặt đường, Huyền bất ngờ chạm mặt cô bạn thân từng rủ mình đi khiêu vũ năm nào, nay đã có chồng, áo dài gấm, tay đeo vòng ngọc.
+  > Một chiều đi dạo ngoài phố Hà Nội, nắng vàng hắt trên mặt đường, Huyền bất ngờ chạm mặt cô bạn thân từng rủ mình đi khiêu vũ năm nào, nay đã có chồng, áo dài gấm, tay đeo vòng ngọc.
 - **Lời dẫn `T199` · BẠN GÁI** (`THOẠI` · 3/3 · nghỉ 0,45 s)
   > Cô bạn sững lại, mắt mở to, rồi vội quay đi: "Huyền? Không, chắc tôi nhầm người."
 - **Lời dẫn `T200` · HUYỀN** (`THOẠI` · 1/3 · nghỉ 0,45 s)
   > Huyền mỉm cười, nụ cười buồn mà đẹp: "Vâng. Chị nhầm."
 - **Lời dẫn `T201` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,85 s)
-  > Cô bạn kéo tay chồng rảo bước thật nhanh, như sợ mang tiếng với người đi đường. Huyền đứng lại giữa phố, tay cầm gói thuốc, nhìn theo bóng bạn cũ xa dần. Đời là vậy, khi còn sáng, ai cũng muốn đứng gần, khi đã tối, ai cũng sợ bị lây bóng.
+  > Cô bạn kéo tay chồng rảo bước thật nhanh, như sợ mang tiếng với người đi đường. Huyền đứng lại giữa phố, tay ôm chiếc túi nhỏ, nhìn theo bóng bạn cũ xa dần. Đời là vậy, khi còn sáng, ai cũng muốn đứng gần, khi đã tối, ai cũng sợ bị lây bóng.
 
 ## Cảnh 51 — Nhớ Nàng Thơ
 
