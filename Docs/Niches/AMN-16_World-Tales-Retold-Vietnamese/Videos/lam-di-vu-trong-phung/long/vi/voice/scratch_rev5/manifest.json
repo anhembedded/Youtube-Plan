@@ -1,0 +1,123 @@
+[
+  {
+    "tid": "T001",
+    "speaker": "NGƯỜI DẪN",
+    "voice_id": "qLk6yIwQI3GT5JfYLzBU",
+    "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/lam-di-vu-trong-phung/long/vi/voice/scratch_rev5/T001_narrator_sc01.mp3",
+    "chars": 178,
+    "bytes": 297212,
+    "text": "Đừng kết tội em khi chưa đọc hết. Đó là câu đầu tiên Huyền nói với chúng tôi, trong căn phòng đèn đỏ, áo dài ôm eo, son đỏ, ánh mắt khô và thẳng đến mức Quý đánh rơi cả chiếc mũ.",
+    "model_id": "eleven_v4",
+    "language_code": "vi"
+  },
+  {
+    "tid": "T105",
+    "speaker": "NGƯỜI DẪN",
+    "voice_id": "qLk6yIwQI3GT5JfYLzBU",
+    "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/lam-di-vu-trong-phung/long/vi/voice/scratch_rev5/T105_narrator_sc23.mp3",
+    "chars": 232,
+    "bytes": 372444,
+    "text": "[dryly] Kim cười tươi, răng vàng lóe dưới đèn, tay nâng ly rượu đi khắp bàn, khoe vợ như khoe chiếc ô tô mới. Ai khen cô dâu đẹp, anh ta gật đầu như người ta đang khen tài chọn hàng của mình. Flex vợ như flex xe, cổ điển, tôn trọng.",
+    "model_id": "eleven_v4",
+    "language_code": "vi"
+  },
+  {
+    "tid": "T184",
+    "speaker": "NGƯỜI DẪN",
+    "voice_id": "qLk6yIwQI3GT5JfYLzBU",
+    "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/lam-di-vu-trong-phung/long/vi/voice/scratch_rev5/T184_narrator_sc45.mp3",
+    "chars": 323,
+    "bytes": 512252,
+    "text": "[sober] Đêm đầu tiên sau cánh cửa đèn đỏ, Huyền mặc bộ áo dài mới ôm lấy eo thon, môi son đỏ, tóc uốn ôm vai, đứng trước gương mà không dám nhìn thẳng vào mắt mình. Tiếng nhạc vọng từ phòng khách, tiếng ly chạm, tiếng cười đàn ông. Cô mở trang sau của cuốn vở học trò cũ, viết vỏn vẹn một dòng: hôm nay tôi không soi gương.",
+    "model_id": "eleven_v4",
+    "language_code": "vi"
+  },
+  {
+    "tid": "T230",
+    "speaker": "NGƯỜI DẪN",
+    "voice_id": "qLk6yIwQI3GT5JfYLzBU",
+    "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/lam-di-vu-trong-phung/long/vi/voice/scratch_rev5/T230_narrator_sc63.mp3",
+    "chars": 55,
+    "bytes": 65244,
+    "text": "[warmly] Hẹn gặp bạn ở tác phẩm văn học Việt tiếp theo.",
+    "model_id": "eleven_v4",
+    "language_code": "vi"
+  },
+  {
+    "tid": "T142",
+    "speaker": "HUYỀN",
+    "voice_id": "oSjzh2xOXJATIHKQka9H",
+    "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/lam-di-vu-trong-phung/long/vi/voice/scratch_rev5/T142_huyen_sc32.mp3",
+    "chars": 70,
+    "bytes": 114772,
+    "text": "[measured] Anh dặn kỹ quá. Chỉ quên hỏi vợ anh có phải là người không.",
+    "model_id": "eleven_v4",
+    "language_code": "vi"
+  },
+  {
+    "tid": "T005",
+    "speaker": "QUÝ",
+    "voice_id": "iR5k1BKfxyFKNJ628A79",
+    "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/lam-di-vu-trong-phung/long/vi/voice/scratch_rev5/T005_quy_sc02.mp3",
+    "chars": 37,
+    "bytes": 60856,
+    "text": "Là em thật sao? Sao em lại ở chỗ này?",
+    "model_id": "eleven_v4",
+    "language_code": "vi"
+  },
+  {
+    "tid": "T111",
+    "speaker": "KIM",
+    "voice_id": "VkftF4RyfVI5yIYa6wFa",
+    "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/lam-di-vu-trong-phung/long/vi/voice/scratch_rev5/T111_kim_sc25.mp3",
+    "chars": 143,
+    "bytes": 228248,
+    "text": "Giới thiệu các anh, vợ tôi đây. Eo thon, da trắng, nhảy khéo, cười một cái là cả phòng phải nhìn. Các anh thấy vợ tôi có thua bà Tây nào không?",
+    "model_id": "eleven_v4",
+    "language_code": "vi"
+  },
+  {
+    "tid": "T115",
+    "speaker": "TÂN",
+    "voice_id": "K7ewtjKRNtwwt3lKQ6M0",
+    "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/lam-di-vu-trong-phung/long/vi/voice/scratch_rev5/T115_tan_sc26.mp3",
+    "chars": 112,
+    "bytes": 163047,
+    "text": "Lâu nay nghe tiếng bà Kim đẹp nhất Hà Nội, giờ mới được gặp. Người ta kể vẫn còn thiếu, thiếu cái thần thái này.",
+    "model_id": "eleven_v4",
+    "language_code": "vi"
+  },
+  {
+    "tid": "T067",
+    "speaker": "LƯU",
+    "voice_id": "Lsc171NcFs5XTSQSs65p",
+    "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/lam-di-vu-trong-phung/long/vi/voice/scratch_rev5/T067_luu_sc14.mp3",
+    "chars": 128,
+    "bytes": 205052,
+    "text": "Có một điều chắc: tôi thương cô, không phải thương cái nhà này, không phải thương của hồi môn. Tôi không đem cô đổi lấy điều gì.",
+    "model_id": "eleven_v4",
+    "language_code": "vi"
+  },
+  {
+    "tid": "T035",
+    "speaker": "CHA HUYỀN",
+    "voice_id": "Vp4b9bJAJtQ0y5rS5UUQ",
+    "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/lam-di-vu-trong-phung/long/vi/voice/scratch_rev5/T035_cha_sc08.mp3",
+    "chars": 57,
+    "bytes": 99726,
+    "text": "Đàn bà con gái quý nhất là biết giữ lễ, biết nhường nhịn.",
+    "model_id": "eleven_v4",
+    "language_code": "vi"
+  },
+  {
+    "tid": "T177",
+    "speaker": "BÀ CHỦ",
+    "voice_id": "ZHNefcmi8LCMsmvG0wLA",
+    "file": "Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/lam-di-vu-trong-phung/long/vi/voice/scratch_rev5/T177_ba-chu_sc43.mp3",
+    "chars": 76,
+    "bytes": 134208,
+    "text": "\"Người ta bán chữ, bán hàng. Mình bán nụ cười. Khác nhau mỗi cái biển hiệu.\"",
+    "model_id": "eleven_v4",
+    "language_code": "vi"
+  }
+]
