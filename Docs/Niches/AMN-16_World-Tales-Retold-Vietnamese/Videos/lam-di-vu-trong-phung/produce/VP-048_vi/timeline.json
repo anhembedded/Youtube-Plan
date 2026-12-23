@@ -1,0 +1,712 @@
+{
+  "schema": "timeline/1",
+  "comment": "VP-048_vi: Preview SC-01..07 Rev 5 (PG01..PG07, 33 real voice takes, Hanoi 1930 SFX, HARD MUTE T011).",
+  "pictures": {
+    "PG-01": {
+      "file": "../../long/vi/images/PG01.webp"
+    },
+    "PG-02": {
+      "file": "../../long/vi/images/PG02.webp"
+    },
+    "PG-03": {
+      "file": "../../long/vi/images/PG03.webp"
+    },
+    "PG-04": {
+      "file": "../../long/vi/images/PG04.webp"
+    },
+    "PG-05": {
+      "file": "../../long/vi/images/PG05.webp"
+    },
+    "PG-06": {
+      "file": "../../long/vi/images/PG06.webp"
+    },
+    "PG-07": {
+      "file": "../../long/vi/images/PG07.webp"
+    }
+  },
+  "tracks": [
+    {
+      "name": "voice",
+      "kind": "voice",
+      "clips": [
+        {
+          "id": "T001",
+          "audio": "../../long/vi/voice/rev5/T001_narrator_sc01.mp3",
+          "text": "Đừng kết tội em khi chưa đọc hết. Đó là câu đầu tiên Huyền nói với chúng tôi, trong căn phòng đèn đỏ, áo dài ôm eo, son đỏ, ánh mắt khô và thẳng đến mức Quý đánh rơi cả chiếc mũ.",
+          "start": 1.5
+        },
+        {
+          "id": "T002",
+          "audio": "../../long/vi/voice/rev5/T002_narrator_sc01.mp3",
+          "text": "Đây là cuốn vở một cô gái nhà lành viết trong nhà đèn đỏ. Đọc hết, bạn sẽ phải chọn: lỗi ở cô ấy, hay ở tất cả những người từng dạy cô ấy phải ngoan?",
+          "start": 14.27
+        },
+        {
+          "id": "T003",
+          "audio": "../../long/vi/voice/rev5/T003_quy_sc01.mp3",
+          "text": "Huyền?",
+          "start": 25.43
+        },
+        {
+          "id": "T004",
+          "audio": "../../long/vi/voice/rev5/T004_narrator_sc01.mp3",
+          "text": "Người đứng dưới ánh đèn đỏ là Huyền — con gái ông phán, Nàng Thơ của cả trường năm nào. Hà Nội những năm một chín ba mươi, thời Pháp thuộc.",
+          "start": 26.76
+        },
+        {
+          "id": "T005",
+          "audio": "../../long/vi/voice/rev5/T005_quy_sc02.mp3",
+          "text": "Là em thật sao? Sao em lại ở chỗ này?",
+          "start": 37.37
+        },
+        {
+          "id": "T006",
+          "audio": "../../long/vi/voice/rev5/T006_huyen_sc02.mp3",
+          "text": "Phấn son dày thế này mà anh còn nhận ra. Anh nhìn em kỹ thế, ngày xưa cũng vậy.",
+          "start": 40.22
+        },
+        {
+          "id": "T007",
+          "audio": "../../long/vi/voice/rev5/T007_quy_sc02.mp3",
+          "text": "Ai đã đẩy em ra nông nỗi này?",
+          "start": 46.51
+        },
+        {
+          "id": "T008",
+          "audio": "../../long/vi/voice/rev5/T008_narrator_sc02.mp3",
+          "text": "Quý hỏi như thể chỉ có một thủ phạm. Huyền không đáp. Cô quay vào trong, đặt lên bàn một cuốn vở học trò đã sờn gáy.",
+          "start": 48.8
+        },
+        {
+          "id": "T009",
+          "audio": "../../long/vi/voice/rev5/T009_narrator_sc02.mp3",
+          "text": "Cả câu chuyện đời cô nằm trong đó — cũng chính là cuốn tiểu thuyết Làm Đĩ mà nhà văn Vũ Trọng Phụng đăng báo năm một chín ba sáu, in sách năm một chín ba chín.",
+          "start": 57.49
+        },
+        {
+          "id": "T010",
+          "audio": "../../long/vi/voice/rev5/T010_huyen_sc03.mp3",
+          "text": "Muốn biết vì sao, thì đọc từ đầu. Đừng cắt lấy đoạn giữa rồi kết tội em.",
+          "start": 69.06
+        },
+        {
+          "id": "T011",
+          "audio": "../../long/vi/voice/rev5/T011_narrator_sc03.mp3",
+          "text": "Này, dừng lại một chút — bạn có thấy câu đó quen không? Bây giờ cũng thế thôi: một nửa sự thật chỉ đủ để ta yên tâm phán xét, chứ chưa bao giờ là sự thật.",
+          "start": 74.94
+        },
+        {
+          "id": "T012",
+          "audio": "../../long/vi/voice/rev5/T012_narrator_sc03.mp3",
+          "text": "Câu hỏi mẹ không trả lời năm ấy, mười năm sau bà chủ nhà đèn đỏ sẽ trả lời thay. Nhưng trước hết, lật trang đầu tiên: Huyền của những năm áo dài trắng đi học.",
+          "start": 86.03
+        },
+        {
+          "id": "T013",
+          "audio": "../../long/vi/voice/rev5/T013_narrator_sc03.mp3",
+          "text": "Cả lớp năm ấy có một quy luật ngầm: Huyền cứ ngẩng lên là mấy ông bàn sau tự động biến thành thi sĩ. Simp từ thời chưa có chữ simp.",
+          "start": 97.28
+        },
+        {
+          "id": "T014",
+          "audio": "../../long/vi/voice/rev5/T014_quy_sc03.mp3",
+          "text": "Mày thấy không, tao mới làm tặng cô ấy bài thơ tám khổ.",
+          "start": 106.61
+        },
+        {
+          "id": "T015",
+          "audio": "../../long/vi/voice/rev5/T015_narrator_sc03.mp3",
+          "text": "Bài thơ tám khổ đó Quý cất kỹ tới tận cuối năm, không dám đưa. Nó bảo đấy là manifest. Manifest kiểu gì mà người ta còn chưa biết mình tồn tại.",
+          "start": 110.5
+        },
+        {
+          "id": "T016",
+          "audio": "../../long/vi/voice/rev5/T016_narrator_sc03.mp3",
+          "text": "Cả trường giữ hình ảnh Huyền y như thế: gọn gàng, sạch sẽ, không một vết xước. Cho tới khi cô tan học và bước chân về nhà.",
+          "start": 121.43
+        },
+        {
+          "id": "T017",
+          "audio": "../../long/vi/voice/rev5/T017_narrator_sc04.mp3",
+          "text": "Mở cửa nhà ra, thứ đầu tiên đập vào mắt không phải sự bình yên — mà là bộ vét thẳng tắp như thước kẻ của cha cô.",
+          "start": 131.72
+        },
+        {
+          "id": "T018",
+          "audio": "../../long/vi/voice/rev5/T018_narrator_sc04.mp3",
+          "text": "Ông là ông phán, viên chức người Việt làm giấy tờ cho sở Pháp, lương cao, đi đâu cũng chỉn chu từ cổ áo tới gót giày.",
+          "start": 139.77
+        },
+        {
+          "id": "T019",
+          "audio": "../../long/vi/voice/rev5/T019_narrator_sc04.mp3",
+          "text": "Chỉ có điều thời ấy, đàn ông có tiền vẫn được cưới thêm vợ lẽ công khai. Nên trong chính ngôi nhà này có tới hai người đàn bà: mẹ Huyền là vợ cả giữ lễ giáo, còn bà hai là vợ bé được ông cưng như khách quý.",
+          "start": 148.38
+        },
+        {
+          "id": "T020",
+          "audio": "../../long/vi/voice/rev5/T020_narrator_sc04.mp3",
+          "text": "Người ta gọi đó là cảnh Âu hóa nửa mùa — ngoài cổng sáng đèn điện, đồ Tây, nhưng sau cánh cửa vẫn nguyên nếp gia trưởng cũ. Lớn lên giữa hai mặt ấy, Huyền bắt đầu thắc mắc, và người đầu tiên cô hỏi là mẹ.",
+          "start": 163.39
+        },
+        {
+          "id": "T021",
+          "audio": "../../long/vi/voice/rev5/T021_narrator_sc05.mp3",
+          "text": "Chiều hôm ấy, nắng nghiêng qua khung cửa gỗ. Mẹ Huyền ngồi cúi đầu khâu áo, mũi kim đều tăm tắp. Huyền ngồi cạnh mẹ, ngập ngừng rồi buột miệng hỏi đúng điều cả nhà luôn né tránh.",
+          "start": 180.0
+        },
+        {
+          "id": "T022",
+          "audio": "../../long/vi/voice/rev5/T022_huyen_sc05.mp3",
+          "text": "Mẹ ơi, sao cha có hai vợ, còn mẹ chỉ có một chồng?",
+          "start": 193.01
+        },
+        {
+          "id": "T023",
+          "audio": "../../long/vi/voice/rev5/T023_narrator_sc05.mp3",
+          "text": "Mũi kim trên tay bà khựng hẳn lại. Bà vẫn cúi gằm, không ngẩng lên nhìn con.",
+          "start": 197.86
+        },
+        {
+          "id": "T024",
+          "audio": "../../long/vi/voice/rev5/T024_me_sc05.mp3",
+          "text": "Con gái con đứa! Hỏi những chuyện ấy làm gì?",
+          "start": 203.67
+        },
+        {
+          "id": "T025",
+          "audio": "../../long/vi/voice/rev5/T025_huyen_sc05.mp3",
+          "text": "Con chỉ muốn biết thôi. Thế mẹ có buồn không ạ?",
+          "start": 207.16
+        },
+        {
+          "id": "T026",
+          "audio": "../../long/vi/voice/rev5/T026_me_sc05.mp3",
+          "text": "Bao giờ lấy chồng khắc rõ. Vào buồng học bài!",
+          "start": 211.45
+        },
+        {
+          "id": "T027",
+          "audio": "../../long/vi/voice/rev5/T027_narrator_sc05.mp3",
+          "text": "Cánh cửa buồng vừa khép, ngoài phòng khách chỉ còn tiếng kéo cắt chỉ kêu tách một tiếng rồi im bặt. Khắc rõ — nghĩa là cứ đợi tới lúc đó rồi tự hiểu. Không hỏi được ở nhà, sáng hôm sau Huyền mang nguyên câu hỏi ấy ra sân trường.",
+          "start": 215.1
+        },
+        {
+          "id": "T028",
+          "audio": "../../long/vi/voice/rev5/T028_narrator_sc06.mp3",
+          "text": "Sân trường giờ ra chơi, dưới tán bàng râm nắng, mấy cô bạn chụm đầu vào nhau như đang giữ một bí mật động trời. Ở chỗ người lớn im lặng, hội đồng bạn học lập tức lên tiếng.",
+          "start": 232.43
+        },
+        {
+          "id": "T029",
+          "audio": "../../long/vi/voice/rev5/T029_narrator_sc06.mp3",
+          "text": "Đứa thì che miệng cười khúc khích, đứa thì hạ giọng thì thầm chuyện cưới xin, chuyện phòng trong phòng ngoài, chuyện vì sao đàn ông cứ hay nhìn lén đàn bà — đứa nào cũng đỏ ửng tai mà kể chắc như đinh đóng cột.",
+          "start": 244.56
+        },
+        {
+          "id": "T030",
+          "audio": "../../long/vi/voice/rev5/T030_narrator_sc06.mp3",
+          "text": "Trong đó, số đứa biết thật là không đứa nào. Huyền ngồi nghe, cười theo bạn, mà trong lòng càng rối. Người lớn thì im lặng, bạn bè thì nói bừa, còn sự thật thì không ai dạy. Chiều ấy bước về nhà, cô mang theo những câu hỏi không có tên, nặng hơn cả cặp sách.",
+          "start": 258.45
+        },
+        {
+          "id": "T031",
+          "audio": "../../long/vi/voice/rev5/T031_narrator_sc07.mp3",
+          "text": "Đêm xuống, ngọn đèn dầu chao bóng lên bức vách gỗ, bóng Huyền dài ra rồi co lại theo từng nhịp lửa. Ngoài hiên côn trùng rỉ rả. Sâu trong dãy buồng bên cạnh, tiếng cười khẽ bỗng tắt, then cửa cài lại, rồi cả dãy nhà im lặng một cách cố ý.",
+          "start": 278.26
+        },
+        {
+          "id": "T032",
+          "audio": "../../long/vi/voice/rev5/T032_narrator_sc07.mp3",
+          "text": "Huyền ngồi ép sát trang vở, gò má nóng ran, tim đập nhanh mà chẳng hiểu vì sao. Cô lật hết sách trên giá. Sách dạy diện tích hình thang, chép thuộc sử cũ. Còn câu hỏi trong đầu cô thì sách nào cũng giả vờ không thấy, đúng kiểu seen không rep.",
+          "start": 295.99
+        },
+        {
+          "id": "T033",
+          "audio": "../../long/vi/voice/rev5/T033_narrator_sc07.mp3",
+          "text": "Cấm đoán không làm lòng người ngủ yên; nó chỉ khiến cô bé nằm thao thức nghe từng tiếng động khẽ qua vách nhà, rồi sáng ra lặng lẽ mang ánh mắt dò xét xuống bàn ăn.",
+          "start": 312.84
+        }
+      ]
+    },
+    {
+      "name": "video",
+      "kind": "video",
+      "clips": [
+        {
+          "id": "SC-01",
+          "start": 0.0,
+          "end": 36.57,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "PG-01",
+            "polygon": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.0,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 36.57,
+                "scale": 1.035
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC-02",
+          "start": 36.57,
+          "end": 68.26,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "PG-02",
+            "polygon": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.0,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.035,
+                "ease": "linear"
+              },
+              {
+                "t": 31.69,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC-03",
+          "start": 68.26,
+          "end": 130.92,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "PG-03",
+            "polygon": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.0,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 62.66,
+                "scale": 1.035
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC-04",
+          "start": 130.92,
+          "end": 179.2,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "PG-04",
+            "polygon": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.0,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.035,
+                "ease": "linear"
+              },
+              {
+                "t": 48.28,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC-05",
+          "start": 179.2,
+          "end": 231.63,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "PG-05",
+            "polygon": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.0,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 52.43,
+                "scale": 1.035
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC-06",
+          "start": 231.63,
+          "end": 277.46,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "PG-06",
+            "polygon": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.0,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.035,
+                "ease": "linear"
+              },
+              {
+                "t": 45.83,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC-07",
+          "start": 277.46,
+          "end": 324.97,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "PG-07",
+            "polygon": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.0,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 47.51,
+                "scale": 1.035
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "sfx",
+      "kind": "sfx",
+      "clips": [
+        {
+          "id": "A01-EST",
+          "sound": "../../long/vi/sfx/SFX-69_hanoi-1930-night-street-clogs.mp3",
+          "start": 0.0,
+          "fade_in": 0.4,
+          "fade_out": 1.0,
+          "gain_db": -28
+        },
+        {
+          "id": "A01-1",
+          "sound": "../../long/vi/sfx/SFX-74_felt-hat-drop-tile.mp3",
+          "start": 24.73,
+          "gain_db": -24
+        },
+        {
+          "id": "A02-EST",
+          "sound": "../../long/vi/sfx/SFX-25_room-tone-quiet.mp3",
+          "start": 36.57,
+          "fade_in": 0.3,
+          "fade_out": 0.8,
+          "gain_db": -30
+        },
+        {
+          "id": "A02-1",
+          "sound": "../../long/vi/sfx/SFX-28_paper-rustle.mp3",
+          "start": 50.0,
+          "gain_db": -26
+        },
+        {
+          "id": "A03-EST",
+          "sound": "../../long/vi/sfx/SFX-73_schoolyard-distant-whispers.mp3",
+          "start": 68.26,
+          "end": 74.26,
+          "fade_in": 0.3,
+          "fade_out": 0.15,
+          "gain_db": -30
+        },
+        {
+          "id": "A03-2",
+          "sound": "../../long/vi/sfx/SFX-28_paper-rustle.mp3",
+          "start": 86.03,
+          "gain_db": -26
+        },
+        {
+          "id": "A03-3",
+          "sound": "../../long/vi/sfx/SFX-73_schoolyard-distant-whispers.mp3",
+          "start": 85.48,
+          "fade_in": 0.3,
+          "fade_out": 0.8,
+          "gain_db": -30
+        },
+        {
+          "id": "A04-EST",
+          "sound": "../../long/vi/sfx/SFX-32_clock-tick-slow.mp3",
+          "start": 130.92,
+          "fade_in": 0.3,
+          "fade_out": 0.8,
+          "gain_db": -32
+        },
+        {
+          "id": "A04-1",
+          "sound": "../../long/vi/sfx/SFX-37_silk-flutter.mp3",
+          "start": 149.38,
+          "gain_db": -28
+        },
+        {
+          "id": "A05-EST",
+          "sound": "../../long/vi/sfx/SFX-25_room-tone-quiet.mp3",
+          "start": 179.2,
+          "fade_in": 0.3,
+          "fade_out": 0.8,
+          "gain_db": -30
+        },
+        {
+          "id": "A05-2",
+          "sound": "../../long/vi/sfx/SFX-71_sewing-scissors-snip.mp3",
+          "start": 229.98,
+          "gain_db": -24
+        },
+        {
+          "id": "A06-EST",
+          "sound": "../../long/vi/sfx/SFX-73_schoolyard-distant-whispers.mp3",
+          "start": 231.63,
+          "fade_in": 0.3,
+          "fade_out": 0.8,
+          "gain_db": -30
+        },
+        {
+          "id": "A07-EST",
+          "sound": "../../long/vi/sfx/SFX-72_wooden-room-night-crickets.mp3",
+          "start": 277.46,
+          "end": 285.46,
+          "fade_in": 0.3,
+          "fade_out": 2.0,
+          "gain_db": -30
+        }
+      ]
+    }
+  ]
+}

@@ -22,7 +22,7 @@
 - **Consequence:** Gen scratch sai giọng, lãng phí credit, không kiểm được đêm đầu đúng vai.
 - **Proposed fix:** Đổi §5b T184 thành NGƯỜI DẪN; nếu muốn kiểm Huyền ở chặng này, T142/T200 đã phủ.
 - **Trade-off:** Sửa một chữ, không đổi nội dung.
-- **Status:** Open.
+- **Status:** 🟢 Đã sửa (2026-12-23: đổi `§5b T184` về đúng vai `NGƯỜI DẪN`).
 
 ### D2 — Major — Scratch chưa phủ vai chính K2 chưa chốt giọng
 - **Position:** 05B §1 bảng vai và §5b scratch 10 take.
@@ -30,7 +30,7 @@
 - **Consequence:** Batch 188 câu sẽ gen vai chính phụ chưa nghe thử, rủi ro sai màu giọng Kim/Tân/Lưu ở cao trào 27-32, 35-38.
 - **Proposed fix:** Chốt Voice ID các vai này rồi scratch bổ sung/thay take trùng vai người dẫn bằng KIM, TÂN, LƯU; giữ tổng ≤10 hoặc xin owner duyệt vượt.
 - **Trade-off:** Thêm thời gian chọn giọng trước batch, đổi lại tránh gen lại hàng chục câu.
-- **Status:** Open.
+- **Status:** 🟢 Đã sửa (2026-12-23: đã cơ cấu `§5b`, gen `11` take Scratch `voice/scratch_rev5/`; owner đã nghe duyệt `9` vai chính trong `voices.json`, đổi `BÀ CHỦ` sang `Linh - Calm Northern Vietnamese`).
 
 ### D3 — Minor — Header script chưa cập nhật số câu
 - **Position:** 05_SCRIPT.md header còn ghi 232 câu.
@@ -38,7 +38,7 @@
 - **Consequence:** Người đọc sau dễ đếm lệch, 05B đã ghi đúng 236.
 - **Proposed fix:** Cập nhật header script khi push đợt sửa nhỏ, không thuộc 05B.
 - **Trade-off:** Không rủi ro nghệ thuật.
-- **Status:** Open, chờ push script.
+- **Status:** 🟢 Đã sửa (header `05_SCRIPT.md` hiện đã ghi `236` câu).
 
 ## Kết luận
 05B Rev 5 đạo diễn giọng đúng tư duy ngược, đồng bộ script, tiết chế và hài tỉnh bơ đúng chỗ. Sửa D1, D2 rồi re-verify, sau đó owner duyệt HG-2 và Tier C credit trước scratch/gen. Chưa PASS vì còn Major mở.

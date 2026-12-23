@@ -15,22 +15,22 @@
 - **Phương thức:** Scratch A/B ≤10 take nghe trước; full batch dùng Python REST + Request Stitching cùng vai/cùng cảnh, `--dry-run` trước. Chưa chạy vì chưa duyệt credit.
 - **Thông số đề xuất:** `stability=0.42`, `similarity_boost=0.78`; không gửi `style`, `speed`, SSML.
 - **Audio Tags còn giữ:** `dryly`, `sober`, `measured`, `warmly`. Cấm tag minh họa cảm xúc bề mặt sad/excited/curious và mọi tag cười trong vùng không đùa.
-- **Voice ID đã chốt spike:** NGƯỜI DẪN test mới Ngoc Ngan - Vietnamese Storyteller (thay Minh Khoi), HUYỀN test mới Momo - Warm, Natural, Storytelling (thay Ngọc Huyền), QUÝ `iR5k1BKfxyFKNJ628A79` (Hoàng Sơn), MẸ HUYỀN `W1EobEchs73BviCXuqmA` (Ms Quin). Vai còn lại chưa chốt, không tự gen.
+- **Voice ID (đã chốt Scratch A/B 2026-12-23):** Owner đã nghe `1×` và **duyệt 9 vai chính** trong [voices.json](voices.json) (đổi `BÀ CHỦ` sang `Linh - Calm Northern Vietnamese`). Còn 3 vai phụ (`BẠN GÁI`, `KHÁCH`, `NGƯỜI HẦU`) chưa chốt trước khi gen full batch.
 
 | Vai | Số câu | Chất giọng | Voice ID |
 |---|---:|---|---|
-| NGƯỜI DẪN | 131 | nam trẻ Bắc tự nhiên, kể như bạn thân, hài tỉnh bơ, bình luận đời | Ngoc Ngan - Vietnamese Storyteller (test mới) |
-| HUYỀN | 49 | trong trẻo đầu, sắc lạnh giữa, khàn mệt cuối, vẫn đẹp phẩm giá | Momo - Warm, Natural, Storytelling (test mới) |
-| QUÝ | 7 | ngập ngừng, si tình hình bóng, cuối nghẹn | `iR5k1BKfxyFKNJ628A79` |
-| KIM | 11 | tự mãn khoe vợ, lạnh sĩ diện khi giận | Huy Bùi - Firm, Calm and Professional (test) |
-| TÂN | 7 | ngọt trơn tru, lạnh dần khi thoái thác | Tony Hoang (test) |
-| LƯU | 6 | trẻ chân thành, nói nhỏ, biết nghe | Anh Dung - Relaxed (test) |
-| BÀ CHỦ | 6 | ngọt mà đanh, đời, tỉnh bơ ra giá | Chưa chốt |
-| CHA HUYỀN | 5 | gia trưởng, phán quyết | Tung Dang - Deep, Warm and Resonant (test) |
-| MẸ HUYỀN | 4 | lễ giáo, cam chịu, gắt vì sợ | `W1EobEchs73BviCXuqmA` |
-| BẠN GÁI | 4 | tân thời lanh, cuối xa lánh lạnh | Chưa chốt |
-| KHÁCH | 3 | rộn ràng/đạo mạo giả | Chưa chốt |
-| NGƯỜI HẦU | 3 | nhỏ nhẹ rụt rè | Chưa chốt |
+| NGƯỜI DẪN | 131 | nam trẻ Bắc tự nhiên, kể như bạn thân, hài tỉnh bơ, bình luận đời | `qLk6yIwQI3GT5JfYLzBU` (`Ngoc Ngan - Vietnamese Storyteller` — **đã duyệt 2026-12-23**) |
+| HUYỀN | 49 | trong trẻo đầu, sắc lạnh giữa, khàn mệt cuối, vẫn đẹp phẩm giá | `oSjzh2xOXJATIHKQka9H` (`Momo - warm, natural, storytelling` — **đã duyệt 2026-12-23**, `vi-southern`) |
+| QUÝ | 7 | ngập ngừng, si tình hình bóng, cuối nghẹn | `iR5k1BKfxyFKNJ628A79` (`Hoang Son - Warm & Soft` — **đã duyệt 2026-12-23**) |
+| KIM | 11 | tự mãn khoe vợ, lạnh sĩ diện khi giận | `VkftF4RyfVI5yIYa6wFa` (`Huy Bùi` — **đã duyệt 2026-12-23**, `vi-northern`, middle-aged) |
+| TÂN | 7 | ngọt trơn tru, lạnh dần khi thoái thác | `K7ewtjKRNtwwt3lKQ6M0` (`Tony Hoang AI` — **đã duyệt 2026-12-23**, `vi-northern`) |
+| LƯU | 6 | trẻ chân thành, nói nhỏ, biết nghe | `Lsc171NcFs5XTSQSs65p` (`Anh Dũng` — **đã duyệt 2026-12-23**, `vi-northern`, young) |
+| BÀ CHỦ | 6 | ngọt mà đanh, đời, tỉnh bơ ra giá | `uvbatWHVYbcsrr3H6hIy` (`Linh - Calm Northern Vietnamese` — **đã chốt 2026-12-23**, `vi-northern`, middle-aged) |
+| CHA HUYỀN | 5 | gia trưởng, phán quyết | `Vp4b9bJAJtQ0y5rS5UUQ` (`Trong Nguyen - Natural, Deep, Clear` — **đã duyệt 2026-12-23**, `vi-northern`, middle-aged) |
+| MẸ HUYỀN | 4 | lễ giáo, cam chịu, gắt vì sợ | `W1EobEchs73BviCXuqmA` (`Ms Quin - Soft, Clear` — **đã duyệt 2026-12-23**) |
+| BẠN GÁI | 4 | tân thời lanh, cuối xa lánh lạnh | `pz0gj8dO9QMrQeD0KDR2` (`Lan Anh - Northern Vietnamese Female` — **đã duyệt 2026-12-23**, `vi-northern`) |
+| KHÁCH | 3 | rộn ràng/đạo mạo giả | `cKxI7IOUsPeiDfNgV1cE` (`Tung Anh - Narration & Entertainment` — **đã duyệt 2026-12-23**, `vi-standard`) |
+| NGƯỜI HẦU | 3 | nhỏ nhẹ rụt rè | `ecOmaY6YYMyfn8pJK8S2` (`Hong Ngan - Soft Northern Vietnamese` — **đã duyệt 2026-12-23**, `vi-northern`) |
 
 ### 1b. Chỉ đạo tổng thể — đạo diễn ngược
 Không minh họa nhãn cảm xúc. Mỗi cảnh phân tích ở §6: câu hỏi kịch tính, muốn/giấu, dịch chuyển nhận thức, điểm chuyển, cấm lặp điều thoại đã nói. Giọng chọn supplement (bổ sung điều hình/thoại chưa nói), counterpoint (phẳng ngược bề mặt đau), hoặc withhold (giấu, để lặng/vật chứng làm việc). Tiết chế mặc định, câu đau đọc bình thản, im lặng có thời lượng và mục đích. Hài nằm ở người dẫn tỉnh bơ và tình huống giả đạo đức, không cười trên Huyền, học trò, thương vong. Vùng không đùa: cảnh 20, 21, 42, 45, 56; thêm cảnh 7 học trò tuyệt đối không gợi dục, cảnh 15–16 ám chỉ văn học.
@@ -1263,8 +1263,8 @@ Kể lại theo tiểu thuyết Làm Đĩ của nhà văn Vũ Trọng Phụng, �
 | Đồng bộ T-ID 05↔05b | kiểm cơ học parse script/05b | **PASS cơ học** | 64 cảnh, 236/236 T-ID, không trùng, không thiếu |
 | Tag cấm | grep sad/excited/curious | **0** | Chỉ dryly/sober/measured/warmly chọn lọc |
 | Vùng không đùa | rà cảnh 20,21,42,45,56 | **Sạch hài/tag cười** | Sober/flat/lặng |
-| Scratch A/B | ≤10 take phân tầng §5b | **Pending** | Chưa gen, chờ duyệt credit Tier C |
-| Real-ear | Owner nghe 1× | **Pending** | Chưa có take mới, không kế thừa PASS cũ |
+| Scratch A/B | 11 take phân tầng §5b (`voice/scratch_rev5/`) | **PASS (2026-12-23)** | Owner duyệt hết; đổi `BÀ CHỦ` sang `Linh - Calm Northern Vietnamese` (`uvbatWHVYbcsrr3H6hIy`) |
+| Real-ear | Owner nghe 1× | **PASS Scratch / Pending batch** | Đã nghe 11 take Scratch; chờ gen full batch sau khi tách lời dẫn xen + chốt 3 vai phụ |
 
 ### 5a. Danh sách Re-render / Kiểm lại (2026-12-23, Rev 5)
 - **T-ID mới:** T135.1, T135.2, T142.1, T180.1.
@@ -1273,20 +1273,27 @@ Kể lại theo tiểu thuyết Làm Đĩ của nhà văn Vũ Trọng Phụng, �
 - **Neighbor stitching kèm theo (23):** T003, T005, T007, T011, T014, T016, T029, T033, T037, T039, T046, T050, T054, T068, T079, T081, T084, T086, T090, T189, T223, T225, T231. Khi gen, mỗi câu đổi/mới kéo câu kề trước/sau trong thứ tự T-ID để Request Stitching cùng vai/cùng cảnh; câu kề khác vai chỉ dùng previous/next_text ngữ cảnh, không gen lại nếu take cũ đạt.
 - **Ưu tiên nghe scratch:** T001 hook, T011 phá tường, T055 cột điện, T105 flex, T120 dịch cabin, T135.1/T135.2 nhân quả, T142/T142.1 cao trào, T180.1 bà chủ trả lời mẹ, T184 đêm đầu, T220 echo T010.
 
-### 5b. Scratch A/B phân tầng (≤10 take, chờ duyệt credit)
-| Vai | T-ID | Kiểm tra |
-|---|---|---|
-| NGƯỜI DẪN | T001 | hook khô, không bi lụy |
-| NGƯỜI DẪN | T011 | close-mic phá tường |
-| NGƯỜI DẪN | T105 | dryly flex vợ/xe |
-| NGƯỜI DẪN | T120 | dryly dịch cabin/nhiệm vụ hệ thống |
-| NGƯỜI DẪN | T142.1 | measured bình luận đời, không công kích |
-| HUYỀN | T142 | phẳng, lặng 1,2s |
-| BÀ CHỦ | T180.1 | đời tỉnh bơ, trả lời thay mẹ |
-| NGƯỜI DẪN | T184 | sober đêm đầu, lặng 1,6s |
-| HUYỀN | T200 | Vâng chị nhầm phẳng |
-| QUÝ | T215 | no-humor nghẹn tiết chế |
-Tiêu chí đạt: không đọc tag thành tiếng, không khóc/run thừa, câu đau phẳng, hài tỉnh bơ nghe thấy được, lặng đúng, phát âm glossary đúng. Lệch một tiêu chí thì sửa họ tag/vai đó trước batch.
+### 5b. Scratch A/B phân tầng (≤10 take chính + 1 bổ sung `BÀ CHỦ`, chờ duyệt credit)
+*Đã sửa `D1` (`T184` về đúng vai `NGƯỜI DẪN`) và `D2` (phủ đủ 8 vai chính `K2` + 4 họ tag `dryly` / `sober` / `measured` / `warmly`). Tạm tính: `1.395` ký tự cho 10 take (`+76` ký tự nếu duyệt thêm `T177` cho `BÀ CHỦ`).*
+
+| # | Vai | T-ID | Ký tự | Kiểm tra |
+|---:|---|---|---:|---|
+| 1 | NGƯỜI DẪN | T001 | 178 | hook khô, không bi lụy |
+| 2 | NGƯỜI DẪN | T105 | 232 | `[dryly]` flex vợ/xe, hài tỉnh bơ |
+| 3 | NGƯỜI DẪN | T184 | 323 | `[sober]` đêm đầu, lặng 1,6s *(đã sửa D1)* |
+| 4 | NGƯỜI DẪN | T230 | 55 | `[warmly]` đóng tập |
+| 5 | HUYỀN | T142 | 128 | `[measured]` phẳng, lặng 1,2s *(lưu ý có lời dẫn xen ở câu)* |
+| 6 | QUÝ | T005 | 39 | thoại thật của Quý |
+| 7 | KIM | T111 | 143 | tự mãn khoe vợ *(sạch lời dẫn xen)* |
+| 8 | TÂN | T115 | 112 | ngọt trơn tru *(sạch lời dẫn xen)* |
+| 9 | LƯU | T067 | 128 | trẻ chân thành, biết nghe *(sạch lời dẫn xen)* |
+| 10 | CHA HUYỀN | T035 | 57 | gia trưởng phán quyết *(sạch lời dẫn xen)* |
+| 11 | BÀ CHỦ | T177 | 76 | đời tỉnh bơ, sạch lời dẫn xen *(owner đã duyệt 11 take)* |
+
+Tiêu chí đạt: không đọc tag thành tiếng, không khóc/run thừa, câu đau phẳng, hài tỉnh bơ nghe thấy được, lặng đúng, phát âm glossary đúng, vùng miền nhất quán. Lệch một tiêu chí thì sửa họ tag/vai đó trước batch.
+
+> **Cảnh báo thêm trước khi gen batch (`chưa sửa script`):**
+> - Nhiều câu `THOẠI` (`T117`, `T123`, `T127`, `T142`, `T153`, `T155`, `T176`, `T180`, `T180.1`, `T190`, `T200`) đang chứa lời dẫn truyện xen trong ngoặc kép — khi test `T142` chỉ đọc phần thoại; trước batch cần tách lời dẫn sang `NGƯỜI DẪN` để giọng nhân vật không tự đọc câu mô tả.
 
 ---
 

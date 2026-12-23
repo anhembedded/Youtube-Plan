@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "VP-048",
+  "name": "lam-di-rev5-sc01-07-preview",
+  "niche": "AMN-16",
+  "lang": "vi",
+  "composition": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "inputs": {
+    "timeline": "timeline.json",
+    "register": "asset-register.md",
+    "images": "../../long/vi/images",
+    "sounds": "../../long/vi/voice/rev5"
+  },
+  "output": "build"
+}

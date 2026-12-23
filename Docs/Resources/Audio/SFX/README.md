@@ -78,6 +78,12 @@ Mọi video trong bất kỳ ngách nào khi cần gọi hiệu ứng âm thanh 
 | **`SFX-71`** | `'scissors_snip'` | `SFX-71_sewing-scissors-snip.mp3` | **`-24 dB`** | **AMN-16 *Làm Đĩ* (`0,8 s`, `48 kHz mono`):** tiếng kéo cắt chỉ kêu “tách” khô, gần (`T027`, cảnh mẹ Huyền khâu áo) |
 | **`SFX-72`** | `'wooden_room_crickets'` | `SFX-72_wooden-room-night-crickets.mp3` | **`-32 dB`** | **AMN-16 *Làm Đĩ* (`15,0 s` loop, `48 kHz mono`):** đêm tĩnh ngoài cửa chớp gỗ miền Bắc, tiếng dế rỉ rả dịu (`S07` `T031–T033`) |
 | **`SFX-73`** | `'schoolyard_whispers'` | `SFX-73_schoolyard-distant-whispers.mp3` | **`-30 dB`** | **AMN-16 *Làm Đĩ* (`6,0 s`, `48 kHz mono`):** tiếng rì rào thì thầm và cười khẽ xa ở sân trường, không có từ rõ chữ (`S06` `T028–T029`) |
+| **`SFX-74`** | `'felt_hat_drop'` | `SFX-74_felt-hat-drop-tile.mp3` | **`-24 dB`** | **AMN-16 *Làm Đĩ* (`1,0 s`, `48 kHz mono`):** mũ phớt nỉ rơi chạm nền gạch hoa khô (`SC-01` `A01-1`) |
+| **`SFX-75`** | `'teacup_chopsticks'` | `SFX-75_teacup-chopsticks-wood.mp3` | **`-26 dB`** | **AMN-16 *Làm Đĩ* (`3,0 s`, `48 kHz mono`):** chén sứ / đũa / tách trà đặt khẽ trên bàn gỗ (`SC-08, 11, 28, 34, 46`) |
+| **`SFX-76`** | `'chair_scrape_tile'` | `SFX-76_wooden-chair-scrape-tile.mp3` | **`-24 dB`** | **AMN-16 *Làm Đĩ* (`2,0 s`, `48 kHz mono`):** chân ghế gỗ rít chậm một tiếng trên gạch hoa (`SC-26, 27`) |
+| **`SFX-77`** | `'brass_scale_ring'` | `SFX-77_brass-scale-ring-counter.mp3` | **`-26 dB`** | **AMN-16 *Làm Đĩ* (`2,5 s`, `48 kHz mono`):** cân tiểu ly đồng và nhẫn vàng đặt/trượt trên quầy gỗ (`SC-30, 37, 40, 48`) |
+| **`SFX-78`** | `'wooden_latch_dry'` | `SFX-78_wooden-door-latch-dry.mp3` | **`-22 dB`** | **AMN-16 *Làm Đĩ* (`1,5 s`, `48 kHz mono`):** then cửa gỗ cài khô khốc khép vòng (`SC-58` `A58-1`) |
+| **`SFX-79`** | `'bamboo_broom_kitchen'` | `SFX-79_bamboo-broom-stone-kitchen.mp3` | **`-28 dB`** | **AMN-16 *Làm Đĩ* (`6,0 s`, `48 kHz mono`):** chổi tre quét nền bếp đá lạnh kèm giọt nước xa (`SC-33, 39`) |
 
 ---
 

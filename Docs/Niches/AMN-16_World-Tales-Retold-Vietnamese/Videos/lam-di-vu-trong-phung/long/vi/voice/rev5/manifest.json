@@ -1,0 +1,1890 @@
+[
+  {
+    "tid": "T001",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T001_narrator_sc01.mp3",
+    "parts": 1,
+    "duration_s": 12.32,
+    "bytes": 297212
+  },
+  {
+    "tid": "T002",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T002_narrator_sc01.mp3",
+    "parts": 1,
+    "duration_s": 10.56,
+    "bytes": 255207
+  },
+  {
+    "tid": "T003",
+    "speaker": "QUÝ",
+    "file": "voice/rev5/T003_quy_sc01.mp3",
+    "parts": 1,
+    "duration_s": 0.88,
+    "bytes": 22612
+  },
+  {
+    "tid": "T004",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T004_narrator_sc01.mp3",
+    "parts": 1,
+    "duration_s": 8.96,
+    "bytes": 216336
+  },
+  {
+    "tid": "T005",
+    "speaker": "QUÝ",
+    "file": "voice/rev5/T005_quy_sc02.mp3",
+    "parts": 1,
+    "duration_s": 2.4,
+    "bytes": 58975
+  },
+  {
+    "tid": "T006",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T006_huyen_sc02.mp3",
+    "parts": 1,
+    "duration_s": 5.84,
+    "bytes": 141731
+  },
+  {
+    "tid": "T007",
+    "speaker": "QUÝ",
+    "file": "voice/rev5/T007_quy_sc02.mp3",
+    "parts": 1,
+    "duration_s": 1.84,
+    "bytes": 45809
+  },
+  {
+    "tid": "T008",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T008_narrator_sc02.mp3",
+    "parts": 1,
+    "duration_s": 8.24,
+    "bytes": 199409
+  },
+  {
+    "tid": "T009",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T009_narrator_sc02.mp3",
+    "parts": 1,
+    "duration_s": 9.92,
+    "bytes": 239533
+  },
+  {
+    "tid": "T010",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T010_huyen_sc03.mp3",
+    "parts": 1,
+    "duration_s": 5.28,
+    "bytes": 128565
+  },
+  {
+    "tid": "T011",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T011_narrator_sc03.mp3",
+    "parts": 1,
+    "duration_s": 10.24,
+    "bytes": 247056
+  },
+  {
+    "tid": "T012",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T012_narrator_sc03.mp3",
+    "parts": 1,
+    "duration_s": 10.8,
+    "bytes": 260849
+  },
+  {
+    "tid": "T013",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T013_narrator_sc03.mp3",
+    "parts": 1,
+    "duration_s": 8.88,
+    "bytes": 214456
+  },
+  {
+    "tid": "T014",
+    "speaker": "QUÝ",
+    "file": "voice/rev5/T014_quy_sc03.mp3",
+    "parts": 1,
+    "duration_s": 3.44,
+    "bytes": 84052
+  },
+  {
+    "tid": "T015",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T015_narrator_sc03.mp3",
+    "parts": 1,
+    "duration_s": 10.48,
+    "bytes": 253326
+  },
+  {
+    "tid": "T016",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T016_narrator_sc03.mp3",
+    "parts": 1,
+    "duration_s": 8.64,
+    "bytes": 208813
+  },
+  {
+    "tid": "T017",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T017_narrator_sc04.mp3",
+    "parts": 1,
+    "duration_s": 7.6,
+    "bytes": 183736
+  },
+  {
+    "tid": "T018",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T018_narrator_sc04.mp3",
+    "parts": 1,
+    "duration_s": 8.16,
+    "bytes": 197528
+  },
+  {
+    "tid": "T019",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T019_narrator_sc04.mp3",
+    "parts": 1,
+    "duration_s": 14.56,
+    "bytes": 351128
+  },
+  {
+    "tid": "T020",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T020_narrator_sc04.mp3",
+    "parts": 1,
+    "duration_s": 14.96,
+    "bytes": 360532
+  },
+  {
+    "tid": "T021",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T021_narrator_sc05.mp3",
+    "parts": 1,
+    "duration_s": 12.56,
+    "bytes": 302854
+  },
+  {
+    "tid": "T022",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T022_huyen_sc05.mp3",
+    "parts": 1,
+    "duration_s": 4.4,
+    "bytes": 107249
+  },
+  {
+    "tid": "T023",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T023_narrator_sc05.mp3",
+    "parts": 1,
+    "duration_s": 5.36,
+    "bytes": 130446
+  },
+  {
+    "tid": "T024",
+    "speaker": "MẸ HUYỀN",
+    "file": "voice/rev5/T024_me_sc05.mp3",
+    "parts": 1,
+    "duration_s": 3.04,
+    "bytes": 74648
+  },
+  {
+    "tid": "T025",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T025_huyen_sc05.mp3",
+    "parts": 1,
+    "duration_s": 3.84,
+    "bytes": 93456
+  },
+  {
+    "tid": "T026",
+    "speaker": "MẸ HUYỀN",
+    "file": "voice/rev5/T026_me_sc05.mp3",
+    "parts": 1,
+    "duration_s": 3.2,
+    "bytes": 78410
+  },
+  {
+    "tid": "T027",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T027_narrator_sc05.mp3",
+    "parts": 1,
+    "duration_s": 15.68,
+    "bytes": 378087
+  },
+  {
+    "tid": "T028",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T028_narrator_sc06.mp3",
+    "parts": 1,
+    "duration_s": 11.68,
+    "bytes": 282165
+  },
+  {
+    "tid": "T029",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T029_narrator_sc06.mp3",
+    "parts": 1,
+    "duration_s": 13.44,
+    "bytes": 324170
+  },
+  {
+    "tid": "T030",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T030_narrator_sc06.mp3",
+    "parts": 1,
+    "duration_s": 18.16,
+    "bytes": 437646
+  },
+  {
+    "tid": "T031",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T031_narrator_sc07.mp3",
+    "parts": 1,
+    "duration_s": 17.28,
+    "bytes": 416330
+  },
+  {
+    "tid": "T032",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T032_narrator_sc07.mp3",
+    "parts": 1,
+    "duration_s": 16.4,
+    "bytes": 395014
+  },
+  {
+    "tid": "T033",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T033_narrator_sc07.mp3",
+    "parts": 1,
+    "duration_s": 11.28,
+    "bytes": 272134
+  },
+  {
+    "tid": "T034",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T034_narrator_sc08.mp3",
+    "parts": 1,
+    "duration_s": 14.4,
+    "bytes": 347367
+  },
+  {
+    "tid": "T035",
+    "speaker": "CHA HUYỀN",
+    "file": "voice/rev5/T035_cha_sc08.mp3",
+    "parts": 1,
+    "duration_s": 3.52,
+    "bytes": 85933
+  },
+  {
+    "tid": "T036",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T036_huyen_sc08.mp3",
+    "parts": 1,
+    "duration_s": 3.44,
+    "bytes": 84052
+  },
+  {
+    "tid": "T037",
+    "speaker": "CHA HUYỀN",
+    "file": "voice/rev5/T037_cha_sc08.mp3",
+    "parts": 1,
+    "duration_s": 0.64,
+    "bytes": 16970
+  },
+  {
+    "tid": "T038",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T038_narrator_sc08.mp3",
+    "parts": 1,
+    "duration_s": 16.32,
+    "bytes": 393133
+  },
+  {
+    "tid": "T039",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T039_narrator_sc08.mp3",
+    "parts": 1,
+    "duration_s": 9.36,
+    "bytes": 226368
+  },
+  {
+    "tid": "T040",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T040_narrator_sc09.mp3",
+    "parts": 1,
+    "duration_s": 21.52,
+    "bytes": 517894
+  },
+  {
+    "tid": "T041",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T041_narrator_sc09.mp3",
+    "parts": 1,
+    "duration_s": 11.68,
+    "bytes": 282165
+  },
+  {
+    "tid": "T042",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T042_narrator_sc09.mp3",
+    "parts": 1,
+    "duration_s": 16.96,
+    "bytes": 408807
+  },
+  {
+    "tid": "T043",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T043_narrator_sc10.mp3",
+    "parts": 1,
+    "duration_s": 23.52,
+    "bytes": 566168
+  },
+  {
+    "tid": "T044",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T044_narrator_sc10.mp3",
+    "parts": 1,
+    "duration_s": 18.32,
+    "bytes": 441408
+  },
+  {
+    "tid": "T045",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T045_narrator_sc11.mp3",
+    "parts": 1,
+    "duration_s": 16.64,
+    "bytes": 400656
+  },
+  {
+    "tid": "T046",
+    "speaker": "BẠN GÁI",
+    "file": "voice/rev5/T046_ban-gai_sc11.mp3",
+    "parts": 1,
+    "duration_s": 3.76,
+    "bytes": 91576
+  },
+  {
+    "tid": "T047",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T047_huyen_sc11.mp3",
+    "parts": 1,
+    "duration_s": 1.6,
+    "bytes": 40167
+  },
+  {
+    "tid": "T048",
+    "speaker": "BẠN GÁI",
+    "file": "voice/rev5/T048_ban-gai_sc11.mp3",
+    "parts": 1,
+    "duration_s": 3.76,
+    "bytes": 91576
+  },
+  {
+    "tid": "T049",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T049_huyen_sc11.mp3",
+    "parts": 1,
+    "duration_s": 1.12,
+    "bytes": 28255
+  },
+  {
+    "tid": "T050",
+    "speaker": "BẠN GÁI",
+    "file": "voice/rev5/T050_ban-gai_sc11.mp3",
+    "parts": 1,
+    "duration_s": 2.48,
+    "bytes": 60856
+  },
+  {
+    "tid": "T051",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T051_narrator_sc11.mp3",
+    "parts": 1,
+    "duration_s": 13.52,
+    "bytes": 326051
+  },
+  {
+    "tid": "T052",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T052_narrator_sc11.mp3",
+    "parts": 1,
+    "duration_s": 10.72,
+    "bytes": 258968
+  },
+  {
+    "tid": "T053",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T053_narrator_sc12.mp3",
+    "parts": 1,
+    "duration_s": 33.68,
+    "bytes": 810048
+  },
+  {
+    "tid": "T054",
+    "speaker": "QUÝ",
+    "file": "voice/rev5/T054_quy_sc12.mp3",
+    "parts": 1,
+    "duration_s": 2.24,
+    "bytes": 55213
+  },
+  {
+    "tid": "T055",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T055_narrator_sc12.mp3",
+    "parts": 1,
+    "duration_s": 7.6,
+    "bytes": 183736
+  },
+  {
+    "tid": "T056",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T056_narrator_sc12.mp3",
+    "parts": 1,
+    "duration_s": 20.72,
+    "bytes": 499086
+  },
+  {
+    "tid": "T057",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T057_narrator_sc13.mp3",
+    "parts": 1,
+    "duration_s": 16.16,
+    "bytes": 389372
+  },
+  {
+    "tid": "T058",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T058_narrator_sc13.mp3",
+    "parts": 1,
+    "duration_s": 10.64,
+    "bytes": 257088
+  },
+  {
+    "tid": "T059",
+    "speaker": "LƯU",
+    "file": "voice/rev5/T059_luu_sc13.mp3",
+    "parts": 1,
+    "duration_s": 4.0,
+    "bytes": 97845
+  },
+  {
+    "tid": "T060",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T060_narrator_sc13.mp3",
+    "parts": 1,
+    "duration_s": 23.44,
+    "bytes": 564288
+  },
+  {
+    "tid": "T061",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T061_narrator_sc13.mp3",
+    "parts": 1,
+    "duration_s": 13.84,
+    "bytes": 333574
+  },
+  {
+    "tid": "T062",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T062_narrator_sc14.mp3",
+    "parts": 1,
+    "duration_s": 10.8,
+    "bytes": 260849
+  },
+  {
+    "tid": "T063",
+    "speaker": "LƯU",
+    "file": "voice/rev5/T063_luu_sc14.mp3",
+    "parts": 1,
+    "duration_s": 4.32,
+    "bytes": 105368
+  },
+  {
+    "tid": "T064",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T064_huyen_sc14.mp3",
+    "parts": 1,
+    "duration_s": 3.92,
+    "bytes": 95964
+  },
+  {
+    "tid": "T065",
+    "speaker": "LƯU",
+    "file": "voice/rev5/T065_luu_sc14.mp3",
+    "parts": 1,
+    "duration_s": 7.6,
+    "bytes": 183736
+  },
+  {
+    "tid": "T066",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T066_huyen_sc14.mp3",
+    "parts": 1,
+    "duration_s": 4.32,
+    "bytes": 105368
+  },
+  {
+    "tid": "T067",
+    "speaker": "LƯU",
+    "file": "voice/rev5/T067_luu_sc14.mp3",
+    "parts": 1,
+    "duration_s": 8.08,
+    "bytes": 195648
+  },
+  {
+    "tid": "T068",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T068_huyen_sc14.mp3",
+    "parts": 1,
+    "duration_s": 1.68,
+    "bytes": 42048
+  },
+  {
+    "tid": "T069",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T069_narrator_sc15.mp3",
+    "parts": 1,
+    "duration_s": 15.2,
+    "bytes": 366175
+  },
+  {
+    "tid": "T070",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T070_narrator_sc15.mp3",
+    "parts": 1,
+    "duration_s": 71.36,
+    "bytes": 1714093
+  },
+  {
+    "tid": "T071",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T071_narrator_sc16.mp3",
+    "parts": 1,
+    "duration_s": 14.08,
+    "bytes": 339216
+  },
+  {
+    "tid": "T072",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T072_narrator_sc16.mp3",
+    "parts": 1,
+    "duration_s": 26.0,
+    "bytes": 625728
+  },
+  {
+    "tid": "T073",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T073_huyen_sc16.mp3",
+    "parts": 1,
+    "duration_s": 9.2,
+    "bytes": 222606
+  },
+  {
+    "tid": "T074",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T074_narrator_sc17.mp3",
+    "parts": 1,
+    "duration_s": 29.44,
+    "bytes": 707856
+  },
+  {
+    "tid": "T075",
+    "speaker": "MẸ HUYỀN",
+    "file": "voice/rev5/T075_me_sc17.mp3",
+    "parts": 1,
+    "duration_s": 4.88,
+    "bytes": 118534
+  },
+  {
+    "tid": "T076",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T076_huyen_sc17.mp3",
+    "parts": 1,
+    "duration_s": 6.08,
+    "bytes": 147373
+  },
+  {
+    "tid": "T077",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T077_narrator_sc18.mp3",
+    "parts": 1,
+    "duration_s": 21.28,
+    "bytes": 512252
+  },
+  {
+    "tid": "T078",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T078_huyen_sc18.mp3",
+    "parts": 1,
+    "duration_s": 9.84,
+    "bytes": 237652
+  },
+  {
+    "tid": "T079",
+    "speaker": "LƯU",
+    "file": "voice/rev5/T079_luu_sc18.mp3",
+    "parts": 1,
+    "duration_s": 3.12,
+    "bytes": 76529
+  },
+  {
+    "tid": "T080",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T080_huyen_sc18.mp3",
+    "parts": 1,
+    "duration_s": 2.08,
+    "bytes": 51452
+  },
+  {
+    "tid": "T081",
+    "speaker": "LƯU",
+    "file": "voice/rev5/T081_luu_sc18.mp3",
+    "parts": 1,
+    "duration_s": 2.24,
+    "bytes": 55213
+  },
+  {
+    "tid": "T082",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T082_narrator_sc18.mp3",
+    "parts": 1,
+    "duration_s": 10.56,
+    "bytes": 255207
+  },
+  {
+    "tid": "T083",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T083_narrator_sc19.mp3",
+    "parts": 1,
+    "duration_s": 19.28,
+    "bytes": 464604
+  },
+  {
+    "tid": "T084",
+    "speaker": "CHA HUYỀN",
+    "file": "voice/rev5/T084_cha_sc19.mp3",
+    "parts": 1,
+    "duration_s": 2.56,
+    "bytes": 62736
+  },
+  {
+    "tid": "T085",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T085_narrator_sc19.mp3",
+    "parts": 1,
+    "duration_s": 25.04,
+    "bytes": 602531
+  },
+  {
+    "tid": "T086",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T086_huyen_sc19.mp3",
+    "parts": 1,
+    "duration_s": 2.88,
+    "bytes": 70887
+  },
+  {
+    "tid": "T087",
+    "speaker": "CHA HUYỀN",
+    "file": "voice/rev5/T087_cha_sc19.mp3",
+    "parts": 1,
+    "duration_s": 3.92,
+    "bytes": 95964
+  },
+  {
+    "tid": "T088",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T088_huyen_sc19.mp3",
+    "parts": 1,
+    "duration_s": 2.0,
+    "bytes": 49571
+  },
+  {
+    "tid": "T089",
+    "speaker": "CHA HUYỀN",
+    "file": "voice/rev5/T089_cha_sc19.mp3",
+    "parts": 1,
+    "duration_s": 4.56,
+    "bytes": 111011
+  },
+  {
+    "tid": "T090",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T090_huyen_sc19.mp3",
+    "parts": 1,
+    "duration_s": 2.88,
+    "bytes": 70887
+  },
+  {
+    "tid": "T091",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T091_narrator_sc19.mp3",
+    "parts": 1,
+    "duration_s": 14.08,
+    "bytes": 339216
+  },
+  {
+    "tid": "T092",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T092_narrator_sc19.mp3",
+    "parts": 1,
+    "duration_s": 16.32,
+    "bytes": 393133
+  },
+  {
+    "tid": "T093",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T093_narrator_sc20.mp3",
+    "parts": 1,
+    "duration_s": 29.92,
+    "bytes": 719768
+  },
+  {
+    "tid": "T094",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T094_narrator_sc20.mp3",
+    "parts": 1,
+    "duration_s": 11.44,
+    "bytes": 275896
+  },
+  {
+    "tid": "T095",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T095_narrator_sc20.mp3",
+    "parts": 1,
+    "duration_s": 14.08,
+    "bytes": 339216
+  },
+  {
+    "tid": "T096",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T096_narrator_sc20.mp3",
+    "parts": 1,
+    "duration_s": 20.0,
+    "bytes": 481532
+  },
+  {
+    "tid": "T097",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T097_narrator_sc21.mp3",
+    "parts": 1,
+    "duration_s": 21.6,
+    "bytes": 519775
+  },
+  {
+    "tid": "T098",
+    "speaker": "MẸ HUYỀN",
+    "file": "voice/rev5/T098_me_sc21.mp3",
+    "parts": 1,
+    "duration_s": 7.12,
+    "bytes": 172451
+  },
+  {
+    "tid": "T099",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T099_huyen_sc21.mp3",
+    "parts": 1,
+    "duration_s": 9.68,
+    "bytes": 233891
+  },
+  {
+    "tid": "T100",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T100_narrator_sc21.mp3",
+    "parts": 1,
+    "duration_s": 23.44,
+    "bytes": 564288
+  },
+  {
+    "tid": "T101",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T101_narrator_sc22.mp3",
+    "parts": 1,
+    "duration_s": 22.8,
+    "bytes": 548614
+  },
+  {
+    "tid": "T102",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T102_narrator_sc22.mp3",
+    "parts": 1,
+    "duration_s": 13.52,
+    "bytes": 326051
+  },
+  {
+    "tid": "T103",
+    "speaker": "KHÁCH",
+    "file": "voice/rev5/T103_khach_sc23.mp3",
+    "parts": 1,
+    "duration_s": 6.32,
+    "bytes": 153016
+  },
+  {
+    "tid": "T104",
+    "speaker": "KIM",
+    "file": "voice/rev5/T104_kim_sc23.mp3",
+    "parts": 1,
+    "duration_s": 7.44,
+    "bytes": 179974
+  },
+  {
+    "tid": "T105",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T105_narrator_sc23.mp3",
+    "parts": 1,
+    "duration_s": 15.52,
+    "bytes": 374325
+  },
+  {
+    "tid": "T106",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T106_narrator_sc23.mp3",
+    "parts": 1,
+    "duration_s": 19.68,
+    "bytes": 474008
+  },
+  {
+    "tid": "T107",
+    "speaker": "KIM",
+    "file": "voice/rev5/T107_kim_sc24.mp3",
+    "parts": 1,
+    "duration_s": 10.56,
+    "bytes": 255207
+  },
+  {
+    "tid": "T108",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T108_huyen_sc24.mp3",
+    "parts": 1,
+    "duration_s": 2.88,
+    "bytes": 70887
+  },
+  {
+    "tid": "T109",
+    "speaker": "KIM",
+    "file": "voice/rev5/T109_kim_sc24.mp3",
+    "parts": 1,
+    "duration_s": 7.44,
+    "bytes": 179974
+  },
+  {
+    "tid": "T110",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T110_narrator_sc24.mp3",
+    "parts": 1,
+    "duration_s": 28.48,
+    "bytes": 685287
+  },
+  {
+    "tid": "T111",
+    "speaker": "KIM",
+    "file": "voice/rev5/T111_kim_sc25.mp3",
+    "parts": 1,
+    "duration_s": 9.36,
+    "bytes": 226368
+  },
+  {
+    "tid": "T112",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T112_narrator_sc25.mp3",
+    "parts": 1,
+    "duration_s": 29.28,
+    "bytes": 704095
+  },
+  {
+    "tid": "T113",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T113_narrator_sc25.mp3",
+    "parts": 1,
+    "duration_s": 15.76,
+    "bytes": 379968
+  },
+  {
+    "tid": "T114",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T114_narrator_sc26.mp3",
+    "parts": 1,
+    "duration_s": 21.52,
+    "bytes": 517894
+  },
+  {
+    "tid": "T115",
+    "speaker": "TÂN",
+    "file": "voice/rev5/T115_tan_sc26.mp3",
+    "parts": 1,
+    "duration_s": 6.56,
+    "bytes": 159285
+  },
+  {
+    "tid": "T116",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T116_narrator_sc26.mp3",
+    "parts": 1,
+    "duration_s": 24.48,
+    "bytes": 589365
+  },
+  {
+    "tid": "T117",
+    "speaker": "KIM",
+    "file": "voice/rev5/T117_kim_sc27.mp3",
+    "parts": 2,
+    "duration_s": 13.54,
+    "bytes": 326678
+  },
+  {
+    "tid": "T118",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T118_huyen_sc27.mp3",
+    "parts": 2,
+    "duration_s": 12.1,
+    "bytes": 292196
+  },
+  {
+    "tid": "T119",
+    "speaker": "KIM",
+    "file": "voice/rev5/T119_kim_sc27.mp3",
+    "parts": 1,
+    "duration_s": 8.64,
+    "bytes": 208813
+  },
+  {
+    "tid": "T120",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T120_narrator_sc27.mp3",
+    "parts": 1,
+    "duration_s": 35.84,
+    "bytes": 861456
+  },
+  {
+    "tid": "T121",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T121_narrator_sc27.mp3",
+    "parts": 1,
+    "duration_s": 16.4,
+    "bytes": 395014
+  },
+  {
+    "tid": "T122",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T122_narrator_sc28.mp3",
+    "parts": 1,
+    "duration_s": 11.28,
+    "bytes": 272134
+  },
+  {
+    "tid": "T123",
+    "speaker": "TÂN",
+    "file": "voice/rev5/T123_tan_sc28.mp3",
+    "parts": 2,
+    "duration_s": 14.02,
+    "bytes": 337963
+  },
+  {
+    "tid": "T124",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T124_huyen_sc28.mp3",
+    "parts": 2,
+    "duration_s": 6.26,
+    "bytes": 151762
+  },
+  {
+    "tid": "T125",
+    "speaker": "TÂN",
+    "file": "voice/rev5/T125_tan_sc28.mp3",
+    "parts": 1,
+    "duration_s": 2.0,
+    "bytes": 49571
+  },
+  {
+    "tid": "T126",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T126_huyen_sc28.mp3",
+    "parts": 1,
+    "duration_s": 1.44,
+    "bytes": 36405
+  },
+  {
+    "tid": "T127",
+    "speaker": "TÂN",
+    "file": "voice/rev5/T127_tan_sc28.mp3",
+    "parts": 2,
+    "duration_s": 7.38,
+    "bytes": 178720
+  },
+  {
+    "tid": "T128",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T128_narrator_sc28.mp3",
+    "parts": 1,
+    "duration_s": 28.16,
+    "bytes": 677136
+  },
+  {
+    "tid": "T129",
+    "speaker": "KIM",
+    "file": "voice/rev5/T129_kim_sc29.mp3",
+    "parts": 2,
+    "duration_s": 16.981,
+    "bytes": 409434
+  },
+  {
+    "tid": "T130",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T130_narrator_sc29.mp3",
+    "parts": 1,
+    "duration_s": 5.04,
+    "bytes": 122296
+  },
+  {
+    "tid": "T131",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T131_narrator_sc29.mp3",
+    "parts": 1,
+    "duration_s": 13.52,
+    "bytes": 326051
+  },
+  {
+    "tid": "T132",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T132_narrator_sc30.mp3",
+    "parts": 1,
+    "duration_s": 18.48,
+    "bytes": 445169
+  },
+  {
+    "tid": "T133",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T133_huyen_sc30.mp3",
+    "parts": 2,
+    "duration_s": 7.54,
+    "bytes": 182482
+  },
+  {
+    "tid": "T134",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T134_narrator_sc30.mp3",
+    "parts": 1,
+    "duration_s": 13.04,
+    "bytes": 314766
+  },
+  {
+    "tid": "T135",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T135_narrator_sc31.mp3",
+    "parts": 1,
+    "duration_s": 17.28,
+    "bytes": 416330
+  },
+  {
+    "tid": "T135.1",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T135.1_narrator_sc31.mp3",
+    "parts": 1,
+    "duration_s": 19.68,
+    "bytes": 474008
+  },
+  {
+    "tid": "T135.2",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T135.2_narrator_sc31.mp3",
+    "parts": 1,
+    "duration_s": 14.72,
+    "bytes": 354890
+  },
+  {
+    "tid": "T136",
+    "speaker": "NGƯỜI HẦU",
+    "file": "voice/rev5/T136_nguoi-hau_sc31.mp3",
+    "parts": 2,
+    "duration_s": 7.54,
+    "bytes": 182482
+  },
+  {
+    "tid": "T137",
+    "speaker": "KIM",
+    "file": "voice/rev5/T137_kim_sc31.mp3",
+    "parts": 2,
+    "duration_s": 9.14,
+    "bytes": 220725
+  },
+  {
+    "tid": "T138",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T138_narrator_sc31.mp3",
+    "parts": 1,
+    "duration_s": 10.0,
+    "bytes": 241414
+  },
+  {
+    "tid": "T139",
+    "speaker": "KIM",
+    "file": "voice/rev5/T139_kim_sc32.mp3",
+    "parts": 2,
+    "duration_s": 8.26,
+    "bytes": 200036
+  },
+  {
+    "tid": "T140",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T140_huyen_sc32.mp3",
+    "parts": 2,
+    "duration_s": 8.34,
+    "bytes": 201917
+  },
+  {
+    "tid": "T141",
+    "speaker": "KIM",
+    "file": "voice/rev5/T141_kim_sc32.mp3",
+    "parts": 1,
+    "duration_s": 3.28,
+    "bytes": 80291
+  },
+  {
+    "tid": "T142",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T142_huyen_sc32.mp3",
+    "parts": 2,
+    "duration_s": 8.021,
+    "bytes": 194394
+  },
+  {
+    "tid": "T142.1",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T142.1_narrator_sc32.mp3",
+    "parts": 1,
+    "duration_s": 34.32,
+    "bytes": 825094
+  },
+  {
+    "tid": "T143",
+    "speaker": "KIM",
+    "file": "voice/rev5/T143_kim_sc32.mp3",
+    "parts": 2,
+    "duration_s": 6.42,
+    "bytes": 155523
+  },
+  {
+    "tid": "T144",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T144_huyen_sc32.mp3",
+    "parts": 2,
+    "duration_s": 8.021,
+    "bytes": 194394
+  },
+  {
+    "tid": "T145",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T145_narrator_sc33.mp3",
+    "parts": 1,
+    "duration_s": 18.56,
+    "bytes": 447050
+  },
+  {
+    "tid": "T146",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T146_narrator_sc33.mp3",
+    "parts": 1,
+    "duration_s": 19.6,
+    "bytes": 472128
+  },
+  {
+    "tid": "T147",
+    "speaker": "NGƯỜI HẦU",
+    "file": "voice/rev5/T147_nguoi-hau_sc34.mp3",
+    "parts": 2,
+    "duration_s": 12.5,
+    "bytes": 301600
+  },
+  {
+    "tid": "T148",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T148_huyen_sc34.mp3",
+    "parts": 2,
+    "duration_s": 3.7,
+    "bytes": 90322
+  },
+  {
+    "tid": "T149",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T149_narrator_sc34.mp3",
+    "parts": 1,
+    "duration_s": 15.44,
+    "bytes": 372444
+  },
+  {
+    "tid": "T150",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T150_narrator_sc35.mp3",
+    "parts": 1,
+    "duration_s": 12.8,
+    "bytes": 308496
+  },
+  {
+    "tid": "T151",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T151_huyen_sc35.mp3",
+    "parts": 2,
+    "duration_s": 8.18,
+    "bytes": 198155
+  },
+  {
+    "tid": "T152",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T152_huyen_sc35.mp3",
+    "parts": 1,
+    "duration_s": 6.08,
+    "bytes": 147373
+  },
+  {
+    "tid": "T153",
+    "speaker": "TÂN",
+    "file": "voice/rev5/T153_tan_sc36.mp3",
+    "parts": 2,
+    "duration_s": 8.82,
+    "bytes": 213202
+  },
+  {
+    "tid": "T154",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T154_huyen_sc36.mp3",
+    "parts": 2,
+    "duration_s": 5.22,
+    "bytes": 126684
+  },
+  {
+    "tid": "T155",
+    "speaker": "TÂN",
+    "file": "voice/rev5/T155_tan_sc36.mp3",
+    "parts": 2,
+    "duration_s": 7.7,
+    "bytes": 186243
+  },
+  {
+    "tid": "T156",
+    "speaker": "TÂN",
+    "file": "voice/rev5/T156_tan_sc36.mp3",
+    "parts": 1,
+    "duration_s": 3.6,
+    "bytes": 87814
+  },
+  {
+    "tid": "T157",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T157_narrator_sc37.mp3",
+    "parts": 1,
+    "duration_s": 9.92,
+    "bytes": 239533
+  },
+  {
+    "tid": "T158",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T158_narrator_sc37.mp3",
+    "parts": 1,
+    "duration_s": 11.04,
+    "bytes": 266492
+  },
+  {
+    "tid": "T159",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T159_huyen_sc38.mp3",
+    "parts": 1,
+    "duration_s": 5.76,
+    "bytes": 139850
+  },
+  {
+    "tid": "T160",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T160_narrator_sc38.mp3",
+    "parts": 1,
+    "duration_s": 9.92,
+    "bytes": 239533
+  },
+  {
+    "tid": "T161",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T161_narrator_sc38.mp3",
+    "parts": 1,
+    "duration_s": 24.4,
+    "bytes": 587484
+  },
+  {
+    "tid": "T162",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T162_narrator_sc39.mp3",
+    "parts": 1,
+    "duration_s": 17.68,
+    "bytes": 425734
+  },
+  {
+    "tid": "T163",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T163_huyen_sc39.mp3",
+    "parts": 2,
+    "duration_s": 21.46,
+    "bytes": 516640
+  },
+  {
+    "tid": "T164",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T164_narrator_sc40.mp3",
+    "parts": 1,
+    "duration_s": 13.12,
+    "bytes": 316647
+  },
+  {
+    "tid": "T165",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T165_huyen_sc40.mp3",
+    "parts": 2,
+    "duration_s": 6.58,
+    "bytes": 159285
+  },
+  {
+    "tid": "T166",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T166_narrator_sc40.mp3",
+    "parts": 1,
+    "duration_s": 9.44,
+    "bytes": 228248
+  },
+  {
+    "tid": "T167",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T167_narrator_sc41.mp3",
+    "parts": 1,
+    "duration_s": 20.32,
+    "bytes": 489055
+  },
+  {
+    "tid": "T168",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T168_huyen_sc41.mp3",
+    "parts": 2,
+    "duration_s": 5.06,
+    "bytes": 122923
+  },
+  {
+    "tid": "T169",
+    "speaker": "NGƯỜI HẦU",
+    "file": "voice/rev5/T169_nguoi-hau_sc41.mp3",
+    "parts": 2,
+    "duration_s": 4.74,
+    "bytes": 115399
+  },
+  {
+    "tid": "T170",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T170_narrator_sc41.mp3",
+    "parts": 1,
+    "duration_s": 14.4,
+    "bytes": 347367
+  },
+  {
+    "tid": "T171",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T171_narrator_sc42.mp3",
+    "parts": 1,
+    "duration_s": 27.92,
+    "bytes": 671494
+  },
+  {
+    "tid": "T172",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T172_narrator_sc42.mp3",
+    "parts": 1,
+    "duration_s": 13.44,
+    "bytes": 324170
+  },
+  {
+    "tid": "T173",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T173_narrator_sc43.mp3",
+    "parts": 1,
+    "duration_s": 10.88,
+    "bytes": 262730
+  },
+  {
+    "tid": "T174",
+    "speaker": "BÀ CHỦ",
+    "file": "voice/rev5/T174_ba-chu_sc43.mp3",
+    "parts": 1,
+    "duration_s": 3.28,
+    "bytes": 80291
+  },
+  {
+    "tid": "T175",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T175_narrator_sc43.mp3",
+    "parts": 1,
+    "duration_s": 11.36,
+    "bytes": 274015
+  },
+  {
+    "tid": "T176",
+    "speaker": "BÀ CHỦ",
+    "file": "voice/rev5/T176_ba-chu_sc43.mp3",
+    "parts": 2,
+    "duration_s": 10.98,
+    "bytes": 265238
+  },
+  {
+    "tid": "T177",
+    "speaker": "BÀ CHỦ",
+    "file": "voice/rev5/T177_ba-chu_sc43.mp3",
+    "parts": 1,
+    "duration_s": 5.76,
+    "bytes": 139850
+  },
+  {
+    "tid": "T178",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T178_narrator_sc43.mp3",
+    "parts": 1,
+    "duration_s": 27.2,
+    "bytes": 654567
+  },
+  {
+    "tid": "T179",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T179_huyen_sc44.mp3",
+    "parts": 2,
+    "duration_s": 15.86,
+    "bytes": 382475
+  },
+  {
+    "tid": "T180",
+    "speaker": "BÀ CHỦ",
+    "file": "voice/rev5/T180_ba-chu_sc44.mp3",
+    "parts": 2,
+    "duration_s": 10.34,
+    "bytes": 249564
+  },
+  {
+    "tid": "T180.1",
+    "speaker": "BÀ CHỦ",
+    "file": "voice/rev5/T180.1_ba-chu_sc44.mp3",
+    "parts": 2,
+    "duration_s": 18.261,
+    "bytes": 440154
+  },
+  {
+    "tid": "T181",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T181_huyen_sc44.mp3",
+    "parts": 2,
+    "duration_s": 9.54,
+    "bytes": 230756
+  },
+  {
+    "tid": "T182",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T182_narrator_sc44.mp3",
+    "parts": 1,
+    "duration_s": 10.72,
+    "bytes": 258968
+  },
+  {
+    "tid": "T183",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T183_narrator_sc44.mp3",
+    "parts": 1,
+    "duration_s": 21.84,
+    "bytes": 526044
+  },
+  {
+    "tid": "T184",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T184_narrator_sc45.mp3",
+    "parts": 1,
+    "duration_s": 21.6,
+    "bytes": 519775
+  },
+  {
+    "tid": "T185",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T185_narrator_sc46.mp3",
+    "parts": 1,
+    "duration_s": 13.12,
+    "bytes": 316647
+  },
+  {
+    "tid": "T186",
+    "speaker": "KHÁCH",
+    "file": "voice/rev5/T186_khach_sc46.mp3",
+    "parts": 2,
+    "duration_s": 4.9,
+    "bytes": 119161
+  },
+  {
+    "tid": "T187",
+    "speaker": "KHÁCH",
+    "file": "voice/rev5/T187_khach_sc46.mp3",
+    "parts": 2,
+    "duration_s": 3.86,
+    "bytes": 94083
+  },
+  {
+    "tid": "T188",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T188_narrator_sc46.mp3",
+    "parts": 1,
+    "duration_s": 7.84,
+    "bytes": 190005
+  },
+  {
+    "tid": "T189",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T189_narrator_sc46.mp3",
+    "parts": 1,
+    "duration_s": 5.44,
+    "bytes": 132327
+  },
+  {
+    "tid": "T190",
+    "speaker": "BÀ CHỦ",
+    "file": "voice/rev5/T190_ba-chu_sc47.mp3",
+    "parts": 2,
+    "duration_s": 10.26,
+    "bytes": 247683
+  },
+  {
+    "tid": "T191",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T191_huyen_sc47.mp3",
+    "parts": 2,
+    "duration_s": 5.78,
+    "bytes": 140477
+  },
+  {
+    "tid": "T192",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T192_narrator_sc47.mp3",
+    "parts": 1,
+    "duration_s": 12.8,
+    "bytes": 308496
+  },
+  {
+    "tid": "T193",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T193_huyen_sc48.mp3",
+    "parts": 2,
+    "duration_s": 10.34,
+    "bytes": 249564
+  },
+  {
+    "tid": "T194",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T194_narrator_sc48.mp3",
+    "parts": 1,
+    "duration_s": 6.88,
+    "bytes": 166808
+  },
+  {
+    "tid": "T195",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T195_narrator_sc49.mp3",
+    "parts": 1,
+    "duration_s": 12.16,
+    "bytes": 293450
+  },
+  {
+    "tid": "T196",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T196_huyen_sc49.mp3",
+    "parts": 2,
+    "duration_s": 5.3,
+    "bytes": 128565
+  },
+  {
+    "tid": "T197",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T197_narrator_sc49.mp3",
+    "parts": 1,
+    "duration_s": 9.36,
+    "bytes": 226368
+  },
+  {
+    "tid": "T198",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T198_narrator_sc50.mp3",
+    "parts": 1,
+    "duration_s": 11.84,
+    "bytes": 285927
+  },
+  {
+    "tid": "T199",
+    "speaker": "BẠN GÁI",
+    "file": "voice/rev5/T199_ban-gai_sc50.mp3",
+    "parts": 2,
+    "duration_s": 6.26,
+    "bytes": 151762
+  },
+  {
+    "tid": "T200",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T200_huyen_sc50.mp3",
+    "parts": 2,
+    "duration_s": 4.58,
+    "bytes": 111638
+  },
+  {
+    "tid": "T201",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T201_narrator_sc50.mp3",
+    "parts": 1,
+    "duration_s": 16.88,
+    "bytes": 406926
+  },
+  {
+    "tid": "T202",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T202_narrator_sc51.mp3",
+    "parts": 1,
+    "duration_s": 15.28,
+    "bytes": 368056
+  },
+  {
+    "tid": "T203",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T203_huyen_sc51.mp3",
+    "parts": 2,
+    "duration_s": 5.22,
+    "bytes": 126684
+  },
+  {
+    "tid": "T204",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T204_narrator_sc52.mp3",
+    "parts": 1,
+    "duration_s": 17.36,
+    "bytes": 418211
+  },
+  {
+    "tid": "T205",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T205_huyen_sc52.mp3",
+    "parts": 2,
+    "duration_s": 11.3,
+    "bytes": 272761
+  },
+  {
+    "tid": "T206",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T206_huyen_sc53.mp3",
+    "parts": 1,
+    "duration_s": 10.96,
+    "bytes": 264611
+  },
+  {
+    "tid": "T207",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T207_huyen_sc53.mp3",
+    "parts": 1,
+    "duration_s": 9.2,
+    "bytes": 222606
+  },
+  {
+    "tid": "T208",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T208_narrator_sc53.mp3",
+    "parts": 1,
+    "duration_s": 9.28,
+    "bytes": 224487
+  },
+  {
+    "tid": "T209",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T209_narrator_sc53.mp3",
+    "parts": 1,
+    "duration_s": 9.28,
+    "bytes": 224487
+  },
+  {
+    "tid": "T210",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T210_narrator_sc54.mp3",
+    "parts": 1,
+    "duration_s": 17.04,
+    "bytes": 410688
+  },
+  {
+    "tid": "T211",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T211_huyen_sc55.mp3",
+    "parts": 2,
+    "duration_s": 9.14,
+    "bytes": 220725
+  },
+  {
+    "tid": "T212",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T212_huyen_sc55.mp3",
+    "parts": 1,
+    "duration_s": 6.24,
+    "bytes": 151135
+  },
+  {
+    "tid": "T213",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T213_huyen_sc55.mp3",
+    "parts": 1,
+    "duration_s": 7.04,
+    "bytes": 170570
+  },
+  {
+    "tid": "T214",
+    "speaker": "QUÝ",
+    "file": "voice/rev5/T214_quy_sc56.mp3",
+    "parts": 2,
+    "duration_s": 8.66,
+    "bytes": 209440
+  },
+  {
+    "tid": "T215",
+    "speaker": "QUÝ",
+    "file": "voice/rev5/T215_quy_sc56.mp3",
+    "parts": 1,
+    "duration_s": 6.24,
+    "bytes": 151135
+  },
+  {
+    "tid": "T216",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T216_huyen_sc56.mp3",
+    "parts": 2,
+    "duration_s": 8.58,
+    "bytes": 207559
+  },
+  {
+    "tid": "T217",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T217_narrator_sc57.mp3",
+    "parts": 1,
+    "duration_s": 11.52,
+    "bytes": 277776
+  },
+  {
+    "tid": "T218",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T218_narrator_sc58.mp3",
+    "parts": 1,
+    "duration_s": 14.08,
+    "bytes": 339216
+  },
+  {
+    "tid": "T219",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T219_narrator_sc59.mp3",
+    "parts": 1,
+    "duration_s": 8.64,
+    "bytes": 208813
+  },
+  {
+    "tid": "T220",
+    "speaker": "HUYỀN",
+    "file": "voice/rev5/T220_huyen_sc59.mp3",
+    "parts": 1,
+    "duration_s": 10.88,
+    "bytes": 262730
+  },
+  {
+    "tid": "T221",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T221_narrator_sc60.mp3",
+    "parts": 1,
+    "duration_s": 18.96,
+    "bytes": 456454
+  },
+  {
+    "tid": "T222",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T222_narrator_sc61.mp3",
+    "parts": 1,
+    "duration_s": 10.08,
+    "bytes": 243295
+  },
+  {
+    "tid": "T223",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T223_narrator_sc61.mp3",
+    "parts": 1,
+    "duration_s": 5.68,
+    "bytes": 137969
+  },
+  {
+    "tid": "T224",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T224_narrator_sc61.mp3",
+    "parts": 1,
+    "duration_s": 7.28,
+    "bytes": 176212
+  },
+  {
+    "tid": "T225",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T225_narrator_sc61.mp3",
+    "parts": 1,
+    "duration_s": 7.76,
+    "bytes": 188124
+  },
+  {
+    "tid": "T226",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T226_narrator_sc61.mp3",
+    "parts": 1,
+    "duration_s": 13.92,
+    "bytes": 335455
+  },
+  {
+    "tid": "T227",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T227_narrator_sc62.mp3",
+    "parts": 1,
+    "duration_s": 8.48,
+    "bytes": 205052
+  },
+  {
+    "tid": "T228",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T228_narrator_sc62.mp3",
+    "parts": 1,
+    "duration_s": 14.72,
+    "bytes": 354890
+  },
+  {
+    "tid": "T229",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T229_narrator_sc62.mp3",
+    "parts": 1,
+    "duration_s": 8.56,
+    "bytes": 206932
+  },
+  {
+    "tid": "T230",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T230_narrator_sc63.mp3",
+    "parts": 1,
+    "duration_s": 2.48,
+    "bytes": 60856
+  },
+  {
+    "tid": "T231",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T231_narrator_sc63.mp3",
+    "parts": 1,
+    "duration_s": 5.04,
+    "bytes": 122296
+  },
+  {
+    "tid": "T232",
+    "speaker": "NGƯỜI DẪN",
+    "file": "voice/rev5/T232_narrator_sc64.mp3",
+    "parts": 1,
+    "duration_s": 10.32,
+    "bytes": 249564
+  }
+]
