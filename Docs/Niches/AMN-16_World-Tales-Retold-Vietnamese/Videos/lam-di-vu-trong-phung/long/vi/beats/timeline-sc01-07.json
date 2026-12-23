@@ -1,0 +1,4256 @@
+{
+  "schema": "timeline/1",
+  "comment": "Pilot SC01-07 v2: take canonical moi PG01(G1/G3, giu CR05 cu)/PG04 zoom cha-me/Huyen/PG05/PG06/PG07 panel crop + inset sua SC03-IN03-v2,SC03-IN06-v2,SC05-IN03-v6,SC06-IN01-v4,SC06-IN04-v2,SC06-IN06-v2,SC06-IN07-v2,SC07-IN08-v2; voice/SFX/BGM nhu v1.",
+  "pictures": {
+    "IN-01": {
+      "file": "assets/IN01-establishing.webp"
+    },
+    "IN-02": {
+      "file": "assets/IN02-huyen-face.webp"
+    },
+    "IN-03": {
+      "file": "assets/IN03-vo.webp"
+    },
+    "IN-04": {
+      "file": "assets/IN04-quy.webp"
+    },
+    "IN-05": {
+      "file": "assets/IN05-mu-roi.webp"
+    },
+    "IN-06": {
+      "file": "assets/IN06-tay-rut.webp"
+    },
+    "IN-07": {
+      "file": "assets/IN07-nguoi-ke.webp"
+    },
+    "CR-01": {
+      "file": "assets/CR01-pho-cua.webp"
+    },
+    "CR-03": {
+      "file": "assets/CR03-huyen-cua.webp"
+    },
+    "CR-05": {
+      "file": "assets/CR05-quy-sung.webp"
+    },
+    "VA-401": {
+      "file": "assets/PG02-CR1.webp"
+    },
+    "VA-402": {
+      "file": "assets/SC02-IN01.webp"
+    },
+    "VA-403": {
+      "file": "assets/PG02-CR2.webp"
+    },
+    "VA-404": {
+      "file": "assets/SC02-IN03.webp"
+    },
+    "VA-405": {
+      "file": "assets/PG02-CR4.webp"
+    },
+    "VA-406": {
+      "file": "assets/SC02-IN04.webp"
+    },
+    "VA-407": {
+      "file": "assets/SC02-IN05.webp"
+    },
+    "VA-408": {
+      "file": "assets/SC02-IN06.webp"
+    },
+    "VA-409": {
+      "file": "assets/SC03-IN01.webp"
+    },
+    "VA-410": {
+      "file": "assets/PG03-CR1.webp"
+    },
+    "VA-411": {
+      "file": "assets/SC03-IN02.webp"
+    },
+    "VA-412": {
+      "file": "assets/PG03-CR2.webp"
+    },
+    "VA-413": {
+      "file": "assets/SC03-IN03-v2.webp"
+    },
+    "VA-414": {
+      "file": "assets/PG03-CR3.webp"
+    },
+    "VA-415": {
+      "file": "assets/SC03-IN04.webp"
+    },
+    "VA-416": {
+      "file": "assets/SC03-IN05.webp"
+    },
+    "VA-417": {
+      "file": "assets/PG03-CR4.webp"
+    },
+    "VA-418": {
+      "file": "assets/SC03-IN06-v2.webp"
+    },
+    "VA-419": {
+      "file": "assets/SC03-IN07.webp"
+    },
+    "VA-420": {
+      "file": "assets/SC03-IN08.webp"
+    },
+    "VA-421": {
+      "file": "assets/SC04-IN01.webp"
+    },
+    "VA-422": {
+      "file": "assets/PG04-CR1.webp"
+    },
+    "VA-423": {
+      "file": "assets/SC04-IN02.webp"
+    },
+    "VA-424": {
+      "file": "assets/PG04-CR2.webp"
+    },
+    "VA-425": {
+      "file": "assets/SC04-IN03.webp"
+    },
+    "VA-426": {
+      "file": "assets/SC04-IN04.webp"
+    },
+    "VA-427": {
+      "file": "assets/PG04-CR3.webp"
+    },
+    "VA-428": {
+      "file": "assets/SC04-IN05.webp"
+    },
+    "VA-429": {
+      "file": "assets/SC04-IN06.webp"
+    },
+    "VA-430": {
+      "file": "assets/SC04-IN07.webp"
+    },
+    "VA-431": {
+      "file": "assets/SC05-IN01.webp"
+    },
+    "VA-432": {
+      "file": "assets/PG05-CR1.webp"
+    },
+    "VA-433": {
+      "file": "assets/SC05-IN02.webp"
+    },
+    "VA-434": {
+      "file": "assets/SC05-IN03-v6.webp"
+    },
+    "VA-435": {
+      "file": "assets/PG05-CR2.webp"
+    },
+    "VA-436": {
+      "file": "assets/SC05-IN04.webp"
+    },
+    "VA-437": {
+      "file": "assets/SC05-IN05.webp"
+    },
+    "VA-438": {
+      "file": "assets/PG05-CR3.webp"
+    },
+    "VA-439": {
+      "file": "assets/SC05-IN06.webp"
+    },
+    "VA-440": {
+      "file": "assets/SC05-IN07.webp"
+    },
+    "VA-441": {
+      "file": "assets/SC05-IN08.webp"
+    },
+    "VA-442": {
+      "file": "assets/SC06-IN01-v4.webp"
+    },
+    "VA-443": {
+      "file": "assets/PG06-CR1.webp"
+    },
+    "VA-444": {
+      "file": "assets/SC06-IN02.webp"
+    },
+    "VA-445": {
+      "file": "assets/SC06-IN03.webp"
+    },
+    "VA-446": {
+      "file": "assets/SC06-IN04-v2.webp"
+    },
+    "VA-447": {
+      "file": "assets/PG06-CR2.webp"
+    },
+    "VA-448": {
+      "file": "assets/SC06-IN05.webp"
+    },
+    "VA-449": {
+      "file": "assets/SC06-IN06-v2.webp"
+    },
+    "VA-450": {
+      "file": "assets/SC06-IN07-v2.webp"
+    },
+    "VA-451": {
+      "file": "assets/SC07-IN01.webp"
+    },
+    "VA-452": {
+      "file": "assets/PG07-CR1.webp"
+    },
+    "VA-453": {
+      "file": "assets/SC07-IN02.webp"
+    },
+    "VA-454": {
+      "file": "assets/SC07-IN03.webp"
+    },
+    "VA-455": {
+      "file": "assets/SC07-IN04.webp"
+    },
+    "VA-456": {
+      "file": "assets/PG07-CR2.webp"
+    },
+    "VA-457": {
+      "file": "assets/SC07-IN05.webp"
+    },
+    "VA-458": {
+      "file": "assets/SC07-IN06.webp"
+    },
+    "VA-459": {
+      "file": "assets/SC07-IN07.webp"
+    },
+    "VA-460": {
+      "file": "assets/SC07-IN08-v2.webp"
+    }
+  },
+  "tracks": [
+    {
+      "name": "voice",
+      "kind": "voice",
+      "clips": [
+        {
+          "id": "T001",
+          "audio": "assets/T001_narrator_sc01.mp3",
+          "text": "Đừng kết tội em khi chưa đọc hết. Đó là câu đầu tiên Huyền nói với chúng tôi, trong căn phòng đèn đỏ, áo dài ôm eo, son đỏ, ánh mắt khô và thẳng đến mức Quý đánh rơi cả chiếc mũ.",
+          "start": 1.5
+        },
+        {
+          "id": "T002",
+          "audio": "assets/T002_narrator_sc01.mp3",
+          "text": "Đây là cuốn vở một cô gái nhà lành viết trong nhà đèn đỏ. Đọc hết, bạn sẽ phải chọn: lỗi ở cô ấy, hay ở tất cả những người từng dạy cô ấy phải ngoan?",
+          "start": 14.27
+        },
+        {
+          "id": "T003",
+          "audio": "assets/T003_quy_sc01.mp3",
+          "text": "Huyền?",
+          "start": 25.43
+        },
+        {
+          "id": "T004",
+          "audio": "assets/T004_narrator_sc01.mp3",
+          "text": "Người đứng dưới ánh đèn đỏ là Huyền — con gái ông phán, Nàng Thơ của cả trường năm nào. Hà Nội những năm một chín ba mươi, thời Pháp thuộc.",
+          "start": 26.76
+        },
+        {
+          "id": "T005",
+          "audio": "assets/T005_quy_sc02.mp3",
+          "text": "Là em thật sao? Sao em lại ở chỗ này?",
+          "start": 37.37
+        },
+        {
+          "id": "T006",
+          "audio": "assets/T006_huyen_sc02.mp3",
+          "text": "Phấn son dày thế này mà anh còn nhận ra. Anh nhìn em kỹ thế, ngày xưa cũng vậy.",
+          "start": 40.22
+        },
+        {
+          "id": "T007",
+          "audio": "assets/T007_quy_sc02.mp3",
+          "text": "Ai đã đẩy em ra nông nỗi này?",
+          "start": 46.51
+        },
+        {
+          "id": "T008",
+          "audio": "assets/T008_narrator_sc02.mp3",
+          "text": "Quý hỏi như thể chỉ có một thủ phạm. Huyền không đáp. Cô quay vào trong, đặt lên bàn một cuốn vở học trò đã sờn gáy.",
+          "start": 48.8
+        },
+        {
+          "id": "T009",
+          "audio": "assets/T009_narrator_sc02.mp3",
+          "text": "Cả câu chuyện đời cô nằm trong đó — cũng chính là cuốn tiểu thuyết Làm Đĩ mà nhà văn Vũ Trọng Phụng đăng báo năm một chín ba sáu, in sách năm một chín ba chín.",
+          "start": 57.49
+        },
+        {
+          "id": "T010",
+          "audio": "assets/T010_huyen_sc03.mp3",
+          "text": "Muốn biết vì sao, thì đọc từ đầu. Đừng cắt lấy đoạn giữa rồi kết tội em.",
+          "start": 69.06
+        },
+        {
+          "id": "T011",
+          "audio": "assets/T011_narrator_sc03.mp3",
+          "text": "Này, dừng lại một chút — bạn có thấy câu đó quen không? Bây giờ cũng thế thôi: một nửa sự thật chỉ đủ để ta yên tâm phán xét, chứ chưa bao giờ là sự thật.",
+          "start": 74.94
+        },
+        {
+          "id": "T012",
+          "audio": "assets/T012_narrator_sc03.mp3",
+          "text": "Câu hỏi mẹ không trả lời năm ấy, mười năm sau bà chủ nhà đèn đỏ sẽ trả lời thay. Nhưng trước hết, lật trang đầu tiên: Huyền của những năm áo dài trắng đi học.",
+          "start": 86.03
+        },
+        {
+          "id": "T013",
+          "audio": "assets/T013_narrator_sc03.mp3",
+          "text": "Cả lớp năm ấy có một quy luật ngầm: Huyền cứ ngẩng lên là mấy ông bàn sau tự động biến thành thi sĩ. Simp từ thời chưa có chữ simp.",
+          "start": 97.28
+        },
+        {
+          "id": "T014",
+          "audio": "assets/T014_quy_sc03.mp3",
+          "text": "Mày thấy không, tao mới làm tặng cô ấy bài thơ tám khổ.",
+          "start": 106.61
+        },
+        {
+          "id": "T015",
+          "audio": "assets/T015_narrator_sc03.mp3",
+          "text": "Bài thơ tám khổ đó Quý cất kỹ tới tận cuối năm, không dám đưa. Nó bảo đấy là manifest. Manifest kiểu gì mà người ta còn chưa biết mình tồn tại.",
+          "start": 110.5
+        },
+        {
+          "id": "T016",
+          "audio": "assets/T016_narrator_sc03.mp3",
+          "text": "Cả trường giữ hình ảnh Huyền y như thế: gọn gàng, sạch sẽ, không một vết xước. Cho tới khi cô tan học và bước chân về nhà.",
+          "start": 121.43
+        },
+        {
+          "id": "T017",
+          "audio": "assets/T017_narrator_sc04.mp3",
+          "text": "Mở cửa nhà ra, thứ đầu tiên đập vào mắt không phải sự bình yên — mà là bộ vét thẳng tắp như thước kẻ của cha cô.",
+          "start": 131.72
+        },
+        {
+          "id": "T018",
+          "audio": "assets/T018_narrator_sc04.mp3",
+          "text": "Ông là ông phán, viên chức người Việt làm giấy tờ cho sở Pháp, lương cao, đi đâu cũng chỉn chu từ cổ áo tới gót giày.",
+          "start": 139.77
+        },
+        {
+          "id": "T019",
+          "audio": "assets/T019_narrator_sc04.mp3",
+          "text": "Chỉ có điều thời ấy, đàn ông có tiền vẫn được cưới thêm vợ lẽ công khai. Nên trong chính ngôi nhà này có tới hai người đàn bà: mẹ Huyền là vợ cả giữ lễ giáo, còn bà hai là vợ bé được ông cưng như khách quý.",
+          "start": 148.38
+        },
+        {
+          "id": "T020",
+          "audio": "assets/T020_narrator_sc04.mp3",
+          "text": "Người ta gọi đó là cảnh Âu hóa nửa mùa — ngoài cổng sáng đèn điện, đồ Tây, nhưng sau cánh cửa vẫn nguyên nếp gia trưởng cũ. Lớn lên giữa hai mặt ấy, Huyền bắt đầu thắc mắc, và người đầu tiên cô hỏi là mẹ.",
+          "start": 163.39
+        },
+        {
+          "id": "T021",
+          "audio": "assets/T021_narrator_sc05.mp3",
+          "text": "Chiều hôm ấy, nắng nghiêng qua khung cửa gỗ. Mẹ Huyền ngồi cúi đầu khâu áo, mũi kim đều tăm tắp. Huyền ngồi cạnh mẹ, ngập ngừng rồi buột miệng hỏi đúng điều cả nhà luôn né tránh.",
+          "start": 180.0
+        },
+        {
+          "id": "T022",
+          "audio": "assets/T022_huyen_sc05.mp3",
+          "text": "Mẹ ơi, sao cha có hai vợ, còn mẹ chỉ có một chồng?",
+          "start": 193.01
+        },
+        {
+          "id": "T023",
+          "audio": "assets/T023_narrator_sc05.mp3",
+          "text": "Mũi kim trên tay bà khựng hẳn lại. Bà vẫn cúi gằm, không ngẩng lên nhìn con.",
+          "start": 197.86
+        },
+        {
+          "id": "T024",
+          "audio": "assets/T024_me_sc05.mp3",
+          "text": "Con gái con đứa! Hỏi những chuyện ấy làm gì?",
+          "start": 203.67
+        },
+        {
+          "id": "T025",
+          "audio": "assets/T025_huyen_sc05.mp3",
+          "text": "Con chỉ muốn biết thôi. Thế mẹ có buồn không ạ?",
+          "start": 207.16
+        },
+        {
+          "id": "T026",
+          "audio": "assets/T026_me_sc05.mp3",
+          "text": "Bao giờ lấy chồng khắc rõ. Vào buồng học bài!",
+          "start": 211.45
+        },
+        {
+          "id": "T027",
+          "audio": "assets/T027_narrator_sc05.mp3",
+          "text": "Cánh cửa buồng vừa khép, ngoài phòng khách chỉ còn tiếng kéo cắt chỉ kêu tách một tiếng rồi im bặt. Khắc rõ — nghĩa là cứ đợi tới lúc đó rồi tự hiểu. Không hỏi được ở nhà, sáng hôm sau Huyền mang nguyên câu hỏi ấy ra sân trường.",
+          "start": 215.1
+        },
+        {
+          "id": "T028",
+          "audio": "assets/T028_narrator_sc06.mp3",
+          "text": "Sân trường giờ ra chơi, dưới tán bàng râm nắng, mấy cô bạn chụm đầu vào nhau như đang giữ một bí mật động trời. Ở chỗ người lớn im lặng, hội đồng bạn học lập tức lên tiếng.",
+          "start": 232.43
+        },
+        {
+          "id": "T029",
+          "audio": "assets/T029_narrator_sc06.mp3",
+          "text": "Đứa thì che miệng cười khúc khích, đứa thì hạ giọng thì thầm chuyện cưới xin, chuyện phòng trong phòng ngoài, chuyện vì sao đàn ông cứ hay nhìn lén đàn bà — đứa nào cũng đỏ ửng tai mà kể chắc như đinh đóng cột.",
+          "start": 244.56
+        },
+        {
+          "id": "T030",
+          "audio": "assets/T030_narrator_sc06.mp3",
+          "text": "Trong đó, số đứa biết thật là không đứa nào. Huyền ngồi nghe, cười theo bạn, mà trong lòng càng rối. Người lớn thì im lặng, bạn bè thì nói bừa, còn sự thật thì không ai dạy. Chiều ấy bước về nhà, cô mang theo những câu hỏi không có tên, nặng hơn cả cặp sách.",
+          "start": 258.45
+        },
+        {
+          "id": "T031",
+          "audio": "assets/T031_narrator_sc07.mp3",
+          "text": "Đêm xuống, ngọn đèn dầu chao bóng lên bức vách gỗ, bóng Huyền dài ra rồi co lại theo từng nhịp lửa. Ngoài hiên côn trùng rỉ rả. Sâu trong dãy buồng bên cạnh, tiếng cười khẽ bỗng tắt, then cửa cài lại, rồi cả dãy nhà im lặng một cách cố ý.",
+          "start": 278.26
+        },
+        {
+          "id": "T032",
+          "audio": "assets/T032_narrator_sc07.mp3",
+          "text": "Huyền ngồi ép sát trang vở, gò má nóng ran, tim đập nhanh mà chẳng hiểu vì sao. Cô lật hết sách trên giá. Sách dạy diện tích hình thang, chép thuộc sử cũ. Còn câu hỏi trong đầu cô thì sách nào cũng giả vờ không thấy, đúng kiểu seen không rep.",
+          "start": 295.99
+        },
+        {
+          "id": "T033",
+          "audio": "assets/T033_narrator_sc07.mp3",
+          "text": "Cấm đoán không làm lòng người ngủ yên; nó chỉ khiến cô bé nằm thao thức nghe từng tiếng động khẽ qua vách nhà, rồi sáng ra lặng lẽ mang ánh mắt dò xét xuống bàn ăn.",
+          "start": 312.84
+        }
+      ]
+    },
+    {
+      "name": "video",
+      "kind": "video",
+      "clips": [
+        {
+          "id": "B01",
+          "start": 0,
+          "end": 3.6,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "IN-01",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 3.6,
+                "scale": 1.08
+              }
+            ]
+          }
+        },
+        {
+          "id": "B02",
+          "start": 3.6,
+          "end": 7.2,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "CR-03",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.65,
+              0.4
+            ],
+            "zoom": 1.05,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.05,
+                "ease": "linear"
+              },
+              {
+                "t": 3.6,
+                "scale": 1.15
+              }
+            ]
+          }
+        },
+        {
+          "id": "B03",
+          "start": 7.2,
+          "end": 10.8,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "IN-02",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.55,
+              0.42
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 3.6,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "B04",
+          "start": 10.8,
+          "end": 14.27,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "CR-05",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.62,
+              0.45
+            ],
+            "zoom": 1.02,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.02,
+                "ease": "linear"
+              },
+              {
+                "t": 3.47,
+                "scale": 1.12
+              }
+            ]
+          }
+        },
+        {
+          "id": "B05",
+          "start": 14.27,
+          "end": 18.0,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "IN-03",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.55
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 3.73,
+                "scale": 1.08
+              }
+            ]
+          }
+        },
+        {
+          "id": "B06",
+          "start": 18.0,
+          "end": 21.7,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "IN-06",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.55,
+              0.55
+            ],
+            "zoom": 1.06,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.06,
+                "ease": "linear"
+              },
+              {
+                "t": 3.7,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "B07",
+          "start": 21.7,
+          "end": 25.43,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "IN-04",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 3.73,
+                "scale": 1.1
+              }
+            ]
+          }
+        },
+        {
+          "id": "B08",
+          "start": 25.43,
+          "end": 29.0,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "IN-05",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.5
+            ],
+            "zoom": 1.08,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.08,
+                "ease": "linear"
+              },
+              {
+                "t": 3.57,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "B09",
+          "start": 29.0,
+          "end": 32.8,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "IN-07",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.45,
+              0.42
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 3.8,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "B10",
+          "start": 32.8,
+          "end": 36.57,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "CR-01",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.32
+            ],
+            "zoom": 1.12,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.12,
+                "ease": "linear"
+              },
+              {
+                "t": 3.77,
+                "scale": 1.02
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC02-B01",
+          "start": 36.57,
+          "end": 40.53,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-401",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 3.96,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC02-B02",
+          "start": 40.53,
+          "end": 44.49,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-402",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.62,
+              0.4
+            ],
+            "zoom": 1.1,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.1,
+                "ease": "linear"
+              },
+              {
+                "t": 3.96,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC02-B03",
+          "start": 44.49,
+          "end": 48.45,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-403",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.38,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 3.96,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC02-B04",
+          "start": 48.45,
+          "end": 52.42,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-404",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.55,
+              0.55
+            ],
+            "zoom": 1.1,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.1,
+                "ease": "linear"
+              },
+              {
+                "t": 3.97,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC02-B05",
+          "start": 52.42,
+          "end": 56.38,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-405",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 3.96,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC02-B06",
+          "start": 56.38,
+          "end": 60.34,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-406",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.62,
+              0.4
+            ],
+            "zoom": 1.1,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.1,
+                "ease": "linear"
+              },
+              {
+                "t": 3.96,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC02-B07",
+          "start": 60.34,
+          "end": 64.3,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-407",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.38,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 3.96,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC02-B08",
+          "start": 64.3,
+          "end": 68.26,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-408",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.55,
+              0.55
+            ],
+            "zoom": 1.1,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.1,
+                "ease": "linear"
+              },
+              {
+                "t": 3.96,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC03-B01",
+          "start": 68.26,
+          "end": 73.48,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-409",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 5.22,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC03-B02",
+          "start": 73.48,
+          "end": 78.7,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-410",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.62,
+              0.4
+            ],
+            "zoom": 1.1,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.1,
+                "ease": "linear"
+              },
+              {
+                "t": 5.22,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC03-B03",
+          "start": 78.7,
+          "end": 83.92,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-411",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.38,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 5.22,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC03-B04",
+          "start": 83.92,
+          "end": 89.15,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-412",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.55,
+              0.55
+            ],
+            "zoom": 1.1,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.1,
+                "ease": "linear"
+              },
+              {
+                "t": 5.23,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC03-B05",
+          "start": 89.15,
+          "end": 94.37,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-413",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 5.22,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC03-B06",
+          "start": 94.37,
+          "end": 99.59,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-414",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.62,
+              0.4
+            ],
+            "zoom": 1.1,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.1,
+                "ease": "linear"
+              },
+              {
+                "t": 5.22,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC03-B07",
+          "start": 99.59,
+          "end": 104.81,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-415",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.38,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 5.22,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC03-B08",
+          "start": 104.81,
+          "end": 110.03,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-416",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.55,
+              0.55
+            ],
+            "zoom": 1.1,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.1,
+                "ease": "linear"
+              },
+              {
+                "t": 5.22,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC03-B09",
+          "start": 110.03,
+          "end": 115.25,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-417",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 5.22,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC03-B10",
+          "start": 115.25,
+          "end": 120.48,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-418",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.62,
+              0.4
+            ],
+            "zoom": 1.1,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.1,
+                "ease": "linear"
+              },
+              {
+                "t": 5.23,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC03-B11",
+          "start": 120.48,
+          "end": 125.7,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-419",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.38,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 5.22,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC03-B12",
+          "start": 125.7,
+          "end": 130.92,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-420",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.55,
+              0.55
+            ],
+            "zoom": 1.1,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.1,
+                "ease": "linear"
+              },
+              {
+                "t": 5.22,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC04-B01",
+          "start": 130.92,
+          "end": 135.75,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-421",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 4.83,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC04-B02",
+          "start": 135.75,
+          "end": 140.58,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-422",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.2
+            ],
+            "zoom": 1.1,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.1,
+                "ease": "linear"
+              },
+              {
+                "t": 4.83,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC04-B03",
+          "start": 140.58,
+          "end": 145.4,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-423",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.38,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 4.82,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC04-B04",
+          "start": 145.4,
+          "end": 150.23,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-424",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.3
+            ],
+            "zoom": 1.1,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.1,
+                "ease": "linear"
+              },
+              {
+                "t": 4.83,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC04-B05",
+          "start": 150.23,
+          "end": 155.06,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-425",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 4.83,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC04-B06",
+          "start": 155.06,
+          "end": 159.89,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-426",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.62,
+              0.4
+            ],
+            "zoom": 1.1,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.1,
+                "ease": "linear"
+              },
+              {
+                "t": 4.83,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC04-B07",
+          "start": 159.89,
+          "end": 164.72,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-427",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.28
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 4.83,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC04-B08",
+          "start": 164.72,
+          "end": 169.54,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-428",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.55,
+              0.55
+            ],
+            "zoom": 1.1,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.1,
+                "ease": "linear"
+              },
+              {
+                "t": 4.82,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC04-B09",
+          "start": 169.54,
+          "end": 174.37,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-429",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 4.83,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC04-B10",
+          "start": 174.37,
+          "end": 179.2,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-430",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.62,
+              0.4
+            ],
+            "zoom": 1.1,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.1,
+                "ease": "linear"
+              },
+              {
+                "t": 4.83,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC05-B01",
+          "start": 179.2,
+          "end": 183.97,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-431",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 4.77,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC05-B02",
+          "start": 183.97,
+          "end": 188.73,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-432",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.62,
+              0.4
+            ],
+            "zoom": 1.1,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.1,
+                "ease": "linear"
+              },
+              {
+                "t": 4.76,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC05-B03",
+          "start": 188.73,
+          "end": 193.5,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-433",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.38,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 4.77,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC05-B04",
+          "start": 193.5,
+          "end": 198.27,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-434",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.55,
+              0.55
+            ],
+            "zoom": 1.1,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.1,
+                "ease": "linear"
+              },
+              {
+                "t": 4.77,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC05-B05",
+          "start": 198.27,
+          "end": 203.03,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-435",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 4.76,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC05-B06",
+          "start": 203.03,
+          "end": 207.8,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-436",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.62,
+              0.4
+            ],
+            "zoom": 1.1,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.1,
+                "ease": "linear"
+              },
+              {
+                "t": 4.77,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC05-B07",
+          "start": 207.8,
+          "end": 212.56,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-437",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.38,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 4.76,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC05-B08",
+          "start": 212.56,
+          "end": 217.33,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-438",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.38
+            ],
+            "zoom": 1.1,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.1,
+                "ease": "linear"
+              },
+              {
+                "t": 4.77,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC05-B09",
+          "start": 217.33,
+          "end": 222.1,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-439",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 4.77,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC05-B10",
+          "start": 222.1,
+          "end": 226.86,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-440",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.62,
+              0.4
+            ],
+            "zoom": 1.1,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.1,
+                "ease": "linear"
+              },
+              {
+                "t": 4.76,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC05-B11",
+          "start": 226.86,
+          "end": 231.63,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-441",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.38,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 4.77,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC06-B01",
+          "start": 231.63,
+          "end": 236.72,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-442",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 5.09,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC06-B02",
+          "start": 236.72,
+          "end": 241.81,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-443",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.52
+            ],
+            "zoom": 1.1,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.1,
+                "ease": "linear"
+              },
+              {
+                "t": 5.09,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC06-B03",
+          "start": 241.81,
+          "end": 246.91,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-444",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.38,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 5.1,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC06-B04",
+          "start": 246.91,
+          "end": 252.0,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-445",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.55,
+              0.55
+            ],
+            "zoom": 1.1,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.1,
+                "ease": "linear"
+              },
+              {
+                "t": 5.09,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC06-B05",
+          "start": 252.0,
+          "end": 257.09,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-446",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 5.09,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC06-B06",
+          "start": 257.09,
+          "end": 262.18,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-447",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.62,
+              0.4
+            ],
+            "zoom": 1.1,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.1,
+                "ease": "linear"
+              },
+              {
+                "t": 5.09,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC06-B07",
+          "start": 262.18,
+          "end": 267.28,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-448",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.38,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 5.1,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC06-B08",
+          "start": 267.28,
+          "end": 272.37,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-449",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.55,
+              0.55
+            ],
+            "zoom": 1.1,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.1,
+                "ease": "linear"
+              },
+              {
+                "t": 5.09,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC06-B09",
+          "start": 272.37,
+          "end": 277.46,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-450",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 5.09,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC07-B01",
+          "start": 277.46,
+          "end": 282.21,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-451",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 4.75,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC07-B02",
+          "start": 282.21,
+          "end": 286.96,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-452",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.42,
+              0.62
+            ],
+            "zoom": 1.1,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.1,
+                "ease": "linear"
+              },
+              {
+                "t": 4.75,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC07-B03",
+          "start": 286.96,
+          "end": 291.71,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-453",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.38,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 4.75,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC07-B04",
+          "start": 291.71,
+          "end": 296.46,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-454",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.55,
+              0.55
+            ],
+            "zoom": 1.1,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.1,
+                "ease": "linear"
+              },
+              {
+                "t": 4.75,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC07-B05",
+          "start": 296.46,
+          "end": 301.22,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-455",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 4.76,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC07-B06",
+          "start": 301.22,
+          "end": 305.97,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-456",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.45
+            ],
+            "zoom": 1.1,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.1,
+                "ease": "linear"
+              },
+              {
+                "t": 4.75,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC07-B07",
+          "start": 305.97,
+          "end": 310.72,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-457",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.38,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 4.75,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC07-B08",
+          "start": 310.72,
+          "end": 315.47,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-458",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.55,
+              0.55
+            ],
+            "zoom": 1.1,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.1,
+                "ease": "linear"
+              },
+              {
+                "t": 4.75,
+                "scale": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC07-B09",
+          "start": 315.47,
+          "end": 320.22,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-459",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.5,
+              0.45
+            ],
+            "zoom": 1.0,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.0,
+                "ease": "linear"
+              },
+              {
+                "t": 4.75,
+                "scale": 1.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "SC07-B10",
+          "start": 320.22,
+          "end": 324.97,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "VA-460",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0.0,
+            "border_colour": [
+              0,
+              0,
+              0
+            ],
+            "focal": [
+              0.62,
+              0.4
+            ],
+            "zoom": 1.1,
+            "enter_seconds": 0.25,
+            "keys": [
+              {
+                "t": 0.0,
+                "scale": 1.1,
+                "ease": "linear"
+              },
+              {
+                "t": 4.75,
+                "scale": 1.0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "sfx",
+      "kind": "sfx",
+      "clips": [
+        {
+          "id": "A01-EST",
+          "sound": "assets/SFX-69_hanoi-1930-night-street-clogs.mp3",
+          "start": 0.0,
+          "fade_in": 0.4,
+          "fade_out": 1.0,
+          "gain_db": -28
+        },
+        {
+          "id": "A01-1",
+          "sound": "assets/SFX-74_felt-hat-drop-tile.mp3",
+          "start": 24.73,
+          "gain_db": -24
+        },
+        {
+          "id": "A02-EST",
+          "sound": "assets/SFX-25_room-tone-quiet.mp3",
+          "start": 36.57,
+          "fade_in": 0.3,
+          "fade_out": 0.8,
+          "gain_db": -30
+        },
+        {
+          "id": "A02-1",
+          "sound": "assets/SFX-28_paper-rustle.mp3",
+          "start": 50.0,
+          "gain_db": -26
+        },
+        {
+          "id": "A03-EST",
+          "sound": "assets/SFX-73_schoolyard-distant-whispers.mp3",
+          "start": 68.26,
+          "end": 74.26,
+          "fade_in": 0.3,
+          "fade_out": 0.15,
+          "gain_db": -30
+        },
+        {
+          "id": "A03-2",
+          "sound": "assets/SFX-28_paper-rustle.mp3",
+          "start": 86.03,
+          "gain_db": -26
+        },
+        {
+          "id": "A03-3",
+          "sound": "assets/SFX-73_schoolyard-distant-whispers.mp3",
+          "start": 85.48,
+          "fade_in": 0.3,
+          "fade_out": 0.8,
+          "gain_db": -30
+        },
+        {
+          "id": "A04-EST",
+          "sound": "assets/SFX-32_clock-tick-slow.mp3",
+          "start": 130.92,
+          "fade_in": 0.3,
+          "fade_out": 0.8,
+          "gain_db": -32
+        },
+        {
+          "id": "A04-1",
+          "sound": "assets/SFX-37_silk-flutter.mp3",
+          "start": 149.38,
+          "gain_db": -28
+        },
+        {
+          "id": "A05-EST",
+          "sound": "assets/SFX-25_room-tone-quiet.mp3",
+          "start": 179.2,
+          "fade_in": 0.3,
+          "fade_out": 0.8,
+          "gain_db": -30
+        },
+        {
+          "id": "A05-2",
+          "sound": "assets/SFX-71_sewing-scissors-snip.mp3",
+          "start": 229.98,
+          "gain_db": -24
+        },
+        {
+          "id": "A06-EST",
+          "sound": "assets/SFX-73_schoolyard-distant-whispers.mp3",
+          "start": 231.63,
+          "fade_in": 0.3,
+          "fade_out": 0.8,
+          "gain_db": -30
+        },
+        {
+          "id": "A07-EST",
+          "sound": "assets/SFX-72_wooden-room-night-crickets.mp3",
+          "start": 277.46,
+          "end": 285.46,
+          "fade_in": 0.3,
+          "fade_out": 2.0,
+          "gain_db": -30
+        }
+      ]
+    },
+    {
+      "name": "bgm",
+      "kind": "bgm",
+      "clips": [
+        {
+          "id": "BGM-02",
+          "sound": "assets/BGM-02.mp3",
+          "start": 0.0,
+          "end": 324.97,
+          "fade_in": 1.0,
+          "fade_out": 3.0,
+          "below_voice_db": 18,
+          "loop": true
+        }
+      ]
+    }
+  ]
+}

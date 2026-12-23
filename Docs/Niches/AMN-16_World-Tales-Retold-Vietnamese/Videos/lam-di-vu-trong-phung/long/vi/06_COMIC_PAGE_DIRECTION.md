@@ -1113,7 +1113,7 @@
   4. Điểm chuyển cảm xúc: Ông khách chê phong hóa rồi xin thêm ấm trà và ngồi lại
   5. Thoại đã nói rõ nên hình cấm lặp: Thoại đã châm biếm — hình phán xét khách, không phô bày Huyền
 - **Chiến lược hình:** counterpoint khách tiền cảnh bàn trà, Huyền chỉ bóng xa/mờ hoặc vắng mặt.
-- **Establishing slide EST-46 (toàn cảnh):** EST 3s: bàn trà nhà đèn đỏ, khách nam đạo mạo, ấm trà, đồng hồ khuya không số rõ.
+- **Establishing slide EST-46 (toàn cảnh):** EST 3s: bàn trà ngôi nhà ở phố đèn đỏ, khách nam đạo mạo, ấm trà, đồng hồ khuya không số rõ.
 - **Trang/grid:** 1 trang, 3 grid — chia theo chuyển cảm xúc/job, không theo số câu thoại.
   - **Trang 1 · master `PG46` · layout L3** (panel không đều, G1 lớn nhất):
     - G1 [establish · **panel cảm xúc lớn nhất**] Dãy khách đủ hạng quanh bàn, Huyền chỉ là bóng phục vụ xa mờ. Reveal cue: T185. Crop provisional từ `PG46`: `[0, 0, 56, 85]` → `SC46-P1-G1`.
