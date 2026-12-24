@@ -341,3 +341,28 @@ verify độc lập.*
   dầu lẫn vệt nắng, IMG-340 kệ thờ thêm khuôn mặt nhỏ, IMG-427 sàn họa
   tiết hơi giống thảm loang; credits.png còn 854×480, chốt phụ đề
   native/burn ASS vẫn mở.
+
+
+---
+
+## Cập nhật 2026-12-24 — Ending epilogue đã vào timeline
+
+- Timeline VP-905 nay dài **2909,975s**: phim chính tới 2866,875s + đoạn kết
+  lật ngược chân dung `END-B01…B10` 43,1s. Overlay credits UI-922 đã gỡ,
+  credits chỉ ở khung đen cuối `END-B10`. Ý đồ/bảng dựng: `05_SCRIPT.md`
+  mục Đoạn kết + `ENDING.md` cùng thư mục này.
+- PC pull main mới nhất, tải Drive `AMN-16_lam-di-masters/ending/`
+  (folder `1Ua8y-IkfwzHbXkWdfbi9-MUpG4fnJ0-M`, 25 file VA-2009…2027 +
+  UI-923…928, verify md5/size trong `asset-register.md` mục Ending và
+  `insets-manifest.tsv` dòng chapter=ending) về
+  `produce/VP-905_vi/assets/ending/` đúng tên `END-*.jpg/png`.
+- Copy nhạc/SFX PC đã có trong repo: `long/vi/bgm/BGM-38_*.mp3` →
+  `assets/bgm/`, `long/vi/sfx/SFX-80…85_*.mp3` → `assets/sfx/`.
+  BGM-38 45,024s/−17,29 LUFS, timeline trim 43,1s + fade_out 4,2s.
+- Render 1080p: `python -m vidkit video-make <...>/produce/VP-905_vi
+  --quality final` từ `tools/vidkit` (asset img/ui/voice/sfx/bgm dựng theo
+  các mục trên; ending thêm `assets/ending/`). Kiểm frame ở 2870s (hiện
+  tại), 2877s (đèn đỏ), 2895s (tân thời), 2902s (áo trắng), 2908s (màn đen
+  credits) và nghe điểm nối 2866,875s.
+- Còn thiếu ngoài đoạn kết: file `SFX-75…79` timeline trỏ tới chưa có trong
+  repo/register — PC bổ sung file thật vào `long/vi/sfx/` trước final.

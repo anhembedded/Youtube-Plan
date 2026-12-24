@@ -1394,3 +1394,42 @@ dòng manifest inset gốc VA-401… — bảng này mới là map đúng tên t
 | `VA-2007` | GEN1080-SC51-IN-trunk.webp · `assets/img/GEN1080-SC51-IN-trunk.webp` | Google Drive `gen1080`, file id `10--QR6Ydxim1_xiUF36qynr-qCq9JJ3r`, md5 `612d2a33ea241707963d7a5ac578286c` | In-house |
 | `VA-2008` | GEN1080-SC52-IN-pen.webp · `assets/img/GEN1080-SC52-IN-pen.webp` | Google Drive `gen1080`, file id `1Jeo67UrgJ60PrEr00SeARzOpDD1Q5c54`, md5 `c7f81d38f09c4dafe98e0a1f1393c078` | In-house |
 | `UI-922` | credits.png · `assets/ui/credits.png` | Google Drive `ui-plates`, file id `1HRWk3HSw_peS0zoDi8qvzhwPI3y4b-BS`, md5 `8c454c01b1aad573808dde73c521420d` | In-house |
+
+## Ending epilogue (VA-2009..2027, UI-923..928, BGM-38, SFX-80..85)
+
+Drive `AMN-16_lam-di-masters/ending/` folder `1Ua8y-IkfwzHbXkWdfbi9-MUpG4fnJ0-M`, verify md5/size 25/25. Timeline dung VA-2019..2027 + UI-923..928; VA-2009..2018 la chan dung/boi canh goc de dung lai stage still bang tools/build_ending.py. Spec: ENDING.md.
+
+| ID | Asset & file | Source | Licence |
+| :--- | :--- | :--- | :--- |
+| `VA-2009` | END-portrait-present.jpg · `assets/ending/END-portrait-present.jpg` | Google Drive `ending`, file id `1vSluBNaBeqOKDkQtzNeWv0vaMLcu-uKK`, md5 `56a3771c9c89a6a810be7968728da445`, 448651 bytes | In-house |
+| `VA-2010` | END-portrait-red.jpg · `assets/ending/END-portrait-red.jpg` | Google Drive `ending`, file id `1434AypYi8Cl580BIaddQcf8P4tU8rnK_`, md5 `9903228f9c555d4ef9183e161bef5f20`, 143175 bytes | In-house |
+| `VA-2011` | END-portrait-bride.jpg · `assets/ending/END-portrait-bride.jpg` | Google Drive `ending`, file id `10p2tiwaRPZVRMV5ULoCGSy9yS7Vr5uEL`, md5 `0814d0159f2a0795be8c1d23645c23a5`, 152232 bytes | In-house |
+| `VA-2012` | END-portrait-modern.jpg · `assets/ending/END-portrait-modern.jpg` | Google Drive `ending`, file id `1IHYHnDVijT8hIRWca317xEsgryar4nw3`, md5 `428fd791c4eed76839d897f195bbb39d`, 144656 bytes | In-house |
+| `VA-2013` | END-portrait-school.jpg · `assets/ending/END-portrait-school.jpg` | Google Drive `ending`, file id `1NQ4iDGs08xR-NY-eKnZvNVe9hLsqJJq0`, md5 `88d81d65e28e52436f76d5989c5ef40b`, 157749 bytes | In-house |
+| `VA-2014` | END-bg-present.jpg · `assets/ending/END-bg-present.jpg` | Google Drive `ending`, file id `1rQvsycIzltk2QyqZvPPgL0Qy94GWkMSa`, md5 `4e6b095fae78712af7f11b3a0485e6aa`, 144743 bytes | In-house |
+| `VA-2015` | END-bg-red.jpg · `assets/ending/END-bg-red.jpg` | Google Drive `ending`, file id `1KY0Zp_2II7tnNADX1IH3sn9bwv1Ij_lv`, md5 `365dd33a18f75a3f15da93848dd14d42`, 112162 bytes | In-house |
+| `VA-2016` | END-bg-bride.jpg · `assets/ending/END-bg-bride.jpg` | Google Drive `ending`, file id `1XtWjm5hIVxgdEtNOEpw7iOc3M65IP88U`, md5 `f4f69766f7bcbad1d3987175acd51213`, 111863 bytes | In-house |
+| `VA-2017` | END-bg-modern.jpg · `assets/ending/END-bg-modern.jpg` | Google Drive `ending`, file id `1Is_NXso_UafYBx02Dysdjp7L6FErPNhj`, md5 `7a84318cb2923549b6fc85f8ddd4cef7`, 151408 bytes | In-house |
+| `VA-2018` | END-bg-school.jpg · `assets/ending/END-bg-school.jpg` | Google Drive `ending`, file id `13yr3Ahqcs4_I1HeKzokhZ3YtM69_Yqi_`, md5 `4fb630c8a5856da652615aa3bfe85f14`, 169356 bytes | In-house |
+| `VA-2019` | END-insert-diary.jpg · `assets/ending/END-insert-diary.jpg` | Google Drive `ending`, file id `1lHREfqoUy4nj5Huut7OMVO_IgBnUX7OM`, md5 `d0ff21dce70b45cd755d2419b90f12b3`, 69388 bytes | In-house |
+| `VA-2020` | END-insert-ledger.jpg · `assets/ending/END-insert-ledger.jpg` | Google Drive `ending`, file id `1gPyS1bJbk8GQdFc3VhHB8b5bvjnVtNe5`, md5 `ee1ab42bb7ad5795273794fb8d4efa65`, 99167 bytes | In-house |
+| `VA-2021` | END-insert-ring.jpg · `assets/ending/END-insert-ring.jpg` | Google Drive `ending`, file id `18syBkqIA7OnrEuWrKdFClNb4TDsVSIKA`, md5 `6f7835897b63a5f3e81fcaf7160c0c82`, 87824 bytes | In-house |
+| `VA-2022` | END-insert-chair.jpg · `assets/ending/END-insert-chair.jpg` | Google Drive `ending`, file id `1vXLZruuzzl6SUvEsuuitwYaBwzanpNVX`, md5 `291bbfe60fc8a8e24cf67fe8e3440c8e`, 115758 bytes | In-house |
+| `VA-2023` | END-stage-present.jpg · `assets/ending/END-stage-present.jpg` | Google Drive `ending`, file id `116Z59Ly9IA-5JdzEOz9k0ZGnQquNBOhE`, md5 `dbfbf078bf9956ac66726e97d463f531`, 408749 bytes | In-house |
+| `VA-2024` | END-stage-red.jpg · `assets/ending/END-stage-red.jpg` | Google Drive `ending`, file id `1beKkHB6N5tYi-DQ5x9_Rdrr1oTpGQXV8`, md5 `62e626d6a28a2ef48281ad3deaec9866`, 257741 bytes | In-house |
+| `VA-2025` | END-stage-bride.jpg · `assets/ending/END-stage-bride.jpg` | Google Drive `ending`, file id `1mRVWXwQ0oBpWvRVkqMd_vWdZAXG6ompm`, md5 `5472f06ecb89b93c84329cebf6d2203d`, 268226 bytes | In-house |
+| `VA-2026` | END-stage-modern.jpg · `assets/ending/END-stage-modern.jpg` | Google Drive `ending`, file id `1LyF_bAoiA5DvoqMSjBOlwfCLr0zM1bdB`, md5 `047e83609df7e8388348967a5669fef5`, 297781 bytes | In-house |
+| `VA-2027` | END-stage-school.jpg · `assets/ending/END-stage-school.jpg` | Google Drive `ending`, file id `1m6X5lvOG_2Fmj2hm3gLNDd-ub9AmyL3n`, md5 `2e3281c454c85854248aaf44207036a4`, 313036 bytes | In-house |
+| `UI-923` | END-text-present.png · `assets/ending/END-text-present.png` | Google Drive `ending`, file id `1Tc4eARWgS3veY8CdPhk6PS3NXhLa1VmK`, md5 `578d597867cdc6c5b29aaeb75704866d`, 31232 bytes | In-house |
+| `UI-924` | END-text-red.png · `assets/ending/END-text-red.png` | Google Drive `ending`, file id `1n9yqiCfAYe413uLzIJp3N0P8ZwSYVJz8`, md5 `00f3f0527554f5678e30b4ba30c94683`, 32487 bytes | In-house |
+| `UI-925` | END-text-bride.png · `assets/ending/END-text-bride.png` | Google Drive `ending`, file id `1IvFHGov37SdJM3R0JyVuolbdgxNq9Zln`, md5 `a10b1e9aecf1904605eff1e45b6c5593`, 35560 bytes | In-house |
+| `UI-926` | END-text-modern.png · `assets/ending/END-text-modern.png` | Google Drive `ending`, file id `1FbF281imgbz4_b2wgI2GUYWO7HVnlhYX`, md5 `490c75878b09a46b3df43353aed5e43a`, 31949 bytes | In-house |
+| `UI-927` | END-text-school.png · `assets/ending/END-text-school.png` | Google Drive `ending`, file id `1xQI8FxeMBhXFk1ppfJn5lruqaD0DARYh`, md5 `21325a119817ac0bc4c0d7ccc818f0d3`, 35562 bytes | In-house |
+| `UI-928` | END-final-card.png · `assets/ending/END-final-card.png` | Google Drive `ending`, file id `10pLCLPBW5Xo3n4AeVKqjkK1VYg3LPARJ`, md5 `43d0ca327a9cd37a8bac90090614733f`, 39888 bytes | In-house |
+| `BGM-38` | BGM-38_hanoi-1930-reverse-memory-ending.mp3 · `assets/bgm/BGM-38_hanoi-1930-reverse-memory-ending.mp3` | Repo `long/vi/bgm/BGM-38_hanoi-1930-reverse-memory-ending.mp3` (PC ElevenLabs, commit 3153f05), md5 `91fd6a7e8d30c8bdcebd98a0baf342ce`, 1080620 bytes | In-house / ElevenLabs licence cua PC |
+| `SFX-80` | SFX-80_diary-pages-turn-close.mp3 · `assets/sfx/SFX-80_diary-pages-turn-close.mp3` | Repo `long/vi/sfx/SFX-80_diary-pages-turn-close.mp3` (PC ElevenLabs, commit 3153f05), md5 `1fee4e4a97741c1c990ada94cc5d2d3f`, 73394 bytes | In-house / ElevenLabs licence cua PC |
+| `SFX-81` | SFX-81_hanoi-1930-red-light-street-night.mp3 · `assets/sfx/SFX-81_hanoi-1930-red-light-street-night.mp3` | Repo `long/vi/sfx/SFX-81_hanoi-1930-red-light-street-night.mp3` (PC ElevenLabs, commit 3153f05), md5 `275b28e144f33ae7ec6cc315b1dabb07`, 145492 bytes | In-house / ElevenLabs licence cua PC |
+| `SFX-82` | SFX-82_fountain-pen-debt-ledger-turn.mp3 · `assets/sfx/SFX-82_fountain-pen-debt-ledger-turn.mp3` | Repo `long/vi/sfx/SFX-82_fountain-pen-debt-ledger-turn.mp3` (PC ElevenLabs, commit 3153f05), md5 `0fc65a10e2895e88e597b8c1b3b8555f`, 73394 bytes | In-house / ElevenLabs licence cua PC |
+| `SFX-83` | SFX-83_vintage-wedding-room-quiet.mp3 · `assets/sfx/SFX-83_vintage-wedding-room-quiet.mp3` | Repo `long/vi/sfx/SFX-83_vintage-wedding-room-quiet.mp3` (PC ElevenLabs, commit 3153f05), md5 `47b0434845b687d9eb18994de55f4750`, 121669 bytes | In-house / ElevenLabs licence cua PC |
+| `SFX-84` | SFX-84_hanoi-1930-cafe-after-rain-tram.mp3 · `assets/sfx/SFX-84_hanoi-1930-cafe-after-rain-tram.mp3` | Repo `long/vi/sfx/SFX-84_hanoi-1930-cafe-after-rain-tram.mp3` (PC ElevenLabs, commit 3153f05), md5 `34304211c7dbcbaaa7781ca5b30cdfc7`, 145492 bytes | In-house / ElevenLabs licence cua PC |
+| `SFX-85` | SFX-85_hanoi-1930-morning-schoolyard-bell.mp3 · `assets/sfx/SFX-85_hanoi-1930-morning-schoolyard-bell.mp3` | Repo `long/vi/sfx/SFX-85_hanoi-1930-morning-schoolyard-bell.mp3` (PC ElevenLabs, commit 3153f05), md5 `aadb822d30a73cb7b79d95f9c45e4880`, 169316 bytes | In-house / ElevenLabs licence cua PC |
