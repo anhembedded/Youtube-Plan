@@ -891,3 +891,16 @@ Drive `AMN-16_lam-di-masters/ending/` folder `1Ua8y-IkfwzHbXkWdfbi9-MUpG4fnJ0-M`
 ## Regen mặt/tay mịn 2026-12-24 (31 IMG)
 
 Owner chốt gen lại tấm nguồn mặt sần đắp vữa, không sửa renderer. Audit 368 hình used VP-906, gen lại 31 tấm có refer gốc+anchor+style PG46, giữ composition/identity/trang phục, da mặt/tay mịn sáng, impasto chỉ vải/rèm/nền. Drive `insets/vp905-img` update tại chỗ giữ file id, verify md5/size 31/31. File: IMG-013.webp, IMG-026.webp, IMG-043.webp, IMG-046.webp, IMG-047.webp, IMG-058.webp, IMG-073.webp, IMG-075.webp, IMG-077.webp, IMG-079.webp, IMG-127.webp, IMG-193.webp, IMG-223.webp, IMG-258.webp, IMG-274.webp, IMG-291.webp, IMG-292.webp, IMG-295.webp, IMG-311.webp, IMG-313.webp, IMG-318.webp, IMG-319.webp, IMG-345.webp, IMG-351.webp, IMG-371.webp, IMG-373.webp, IMG-383.webp, IMG-389.webp, IMG-415.webp, IMG-436.webp, IMG-437.webp.
+
+## Minor-fix mặt 2026-12-24 (6 IMG, owner duyệt merge)
+
+Sau đợt regen 31 IMG, owner soi sheet và chốt sửa 6 minor, rồi trực tiếp bảo merge: IMG-274 Kim bỏ ria/không kính, IMG-077 Huyền matte hết glossy/doll, IMG-058 Huyền đúng tuổi + bạn học plain, IMG-311 Kim bớt trẻ/đẹp, IMG-415 bà chủ plain cuối 40 áo đen không cạnh Huyền, IMG-223 gen lại v2 Huyền trẻ đầu 20 đọc thư (bỏ bản minor già bị bác). Drive `insets/vp905-img` update tại chỗ giữ nguyên tên/file id, verify md5/size 6/6 khớp local. PC phải tải lại 6 IMG này, không dùng bản 31-regen cũ trên máy.
+
+| File | md5 | size_bytes |
+| :--- | :--- | ---: |
+| IMG-058.webp | `56ce3bf7b790acfcc7c2421a78ee68a0` | 958982 |
+| IMG-077.webp | `4518874d8096aac30897cb5d59fe8289` | 1147882 |
+| IMG-223.webp | `40c28e94e8180fce16f133dea5014e1f` | 1074520 |
+| IMG-274.webp | `6d455bb55fc2e9fb1718c25792e893cc` | 1159940 |
+| IMG-311.webp | `43cffdbc86e526d964ff2b94d09d24de` | 1183044 |
+| IMG-415.webp | `9b689890864da800279f50038cc436d3` | 889154 |
