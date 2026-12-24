@@ -108,4 +108,4 @@ theo vidkit; đừng burn thêm lớp phụ đề thứ hai.
   Đổi voice file thì đo lại LUFS và cập nhật `gain_db` clip đó.
 
 
-> Cập nhật 2026-12-24: 31 IMG mặt/tay sần đã gen lại và update Drive tại chỗ (md5 mới trong insets-manifest.tsv). PC pull main mới nhất và tải lại các IMG này từ Drive trước render final; không dùng bản img cũ trên máy.
+> Cập nhật 2026-12-24: 31 IMG mặt/tay sần đã gen lại và update Drive tại chỗ (md5 mới trong insets-manifest.tsv). Sau đó 6 minor IMG-058, IMG-077, IMG-223 (bản v2 trẻ đầu 20), IMG-274, IMG-311, IMG-415 đã sửa tiếp và update Drive tại chỗ, verify md5/size 6/6. PC pull main mới nhất và tải lại 31 IMG + đặc biệt 6 IMG minor này từ Drive trước render final; không dùng bản img cũ trên máy, kể cả bản 31-regen trước minor-fix.
