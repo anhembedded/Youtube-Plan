@@ -963,3 +963,25 @@ Bảng này sinh cơ học từ `05_SCRIPT.md` đối chiếu cue panel ở trê
 - Chưa làm theo bản này: gen ảnh, gen giọng, animatic, push. Chờ owner duyệt storyboard (cổng HG-2 sau review độc lập).
 
 > **Rule trang phục ngữ cảnh (owner 2026-12-23):** Ở nhà phụ nữ mặc áo cánh/bà ba quần lụa tóc vấn; áo dài chỉ ra phố, tiếp khách, lễ cưới, sân khấu đèn đỏ. Huyền tân thời ra phố áo dài ôm eo, ở nhà áo cánh trừ vừa đi phố về.
+
+---
+
+## Phụ lục — Đoạn kết / Epilogue sau Cảnh 64 (không tính vào 64 cảnh/236 câu)
+
+Đặc tả đầy đủ: `05_SCRIPT.md` mục "Đoạn kết (Epilogue)" và
+`produce/VP-905_vi/ENDING.md`. Tóm tắt khóa hình cho người dựng:
+
+- 43,1s, full-bleed, lật ngược hiện tại → phố đèn đỏ → lấy chồng → tân thời →
+  áo trắng; insert vật chứng 1,5s xen giữa (nhật ký, sổ nợ, nhẫn + hoa héo,
+  tay vịn ghế); áo trắng giữ 7,5s; fade đen 1,4s; chữ kết + credits trên đen.
+- Năm chân dung VA-2009…2013 căn đồng bộ landmark mắt/cằm/đỉnh đầu về cùng
+  đường mắt, cùng chiều cao đầu, cùng tâm mặt; push/pull neo điểm mắt, drift
+  tối đa ±5px ở 854×480 (tỉ lệ theo chiều rộng khung khi render 1080p).
+  Chỉ crop/scale/align, không gen lại mặt.
+- Chân dung feather-blend trên bối cảnh cùng giai đoạn VA-2014…2018, parallax
+  hai lớp ngược hướng, tiền cảnh mờ riêng từng thời kỳ, grain/vignette nhẹ,
+  letterbox vào/ra mềm. Không panel giấy kem, không khung viền, không split.
+- Chữ nguyên văn từng giai đoạn ở `05_SCRIPT.md`; serif nghiêng mảnh góc dưới
+  trái vùng tối, không plate, không che mặt.
+- Thẻ credits UI-922 của Cảnh 64 bị gỡ khỏi timeline khi gắn đoạn kết để
+  credits chỉ xuất hiện một lần ở màn đen cuối.

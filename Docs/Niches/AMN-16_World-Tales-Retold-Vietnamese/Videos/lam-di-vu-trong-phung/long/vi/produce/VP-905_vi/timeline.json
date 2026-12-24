@@ -1,6 +1,6 @@
 {
   "schema": "timeline/1",
-  "comment": "VP-905 full-film UI giay kem/muc/do den: 575 beat SC01-64 tren nen VP-903 (voice ffd644d, BGM/SFX 06b), layout VP-904 nhan toan phim, the chuong lon SC08/22/34/44/55 + quote plate. Anti-blank: frame 0 co title+tranh, transition overlap tranh cu, khong ho giay trong >0.3s. | Review 1fps 2026-12-23: image-voice swaps, hook timing, focal crop, quote spoil removed.",
+  "comment": "VP-905 full-film UI giay kem/muc/do den: 575 beat SC01-64 tren nen VP-903 (voice ffd644d, BGM/SFX 06b), layout VP-904 nhan toan phim, the chuong lon SC08/22/34/44/55 + quote plate. Anti-blank: frame 0 co title+tranh, transition overlap tranh cu, khong ho giay trong >0.3s. | Review 1fps 2026-12-23: image-voice swaps, hook timing, focal crop, quote spoil removed. | Epilogue END-B01..B10 sau SC64 (2866.875-2909.975s): 5 chan dung can dong bo duong mat, chu nguyen van, BGM-38 + SFX-80..85 PC; UI-922 credits overlay da go, credits chi o END-B10. Spec: ENDING.md + 05_SCRIPT epilogue.",
   "pictures": {
     "VA-1001": {
       "file": "assets/img/IMG-001.webp"
@@ -1675,6 +1675,51 @@
     },
     "VA-2008": {
       "file": "assets/img/GEN1080-SC52-IN-pen.webp"
+    },
+    "VA-2019": {
+      "file": "assets/ending/END-insert-diary.jpg"
+    },
+    "VA-2020": {
+      "file": "assets/ending/END-insert-ledger.jpg"
+    },
+    "VA-2021": {
+      "file": "assets/ending/END-insert-ring.jpg"
+    },
+    "VA-2022": {
+      "file": "assets/ending/END-insert-chair.jpg"
+    },
+    "VA-2023": {
+      "file": "assets/ending/END-stage-present.jpg"
+    },
+    "VA-2024": {
+      "file": "assets/ending/END-stage-red.jpg"
+    },
+    "VA-2025": {
+      "file": "assets/ending/END-stage-bride.jpg"
+    },
+    "VA-2026": {
+      "file": "assets/ending/END-stage-modern.jpg"
+    },
+    "VA-2027": {
+      "file": "assets/ending/END-stage-school.jpg"
+    },
+    "UI-923": {
+      "file": "assets/ending/END-text-present.png"
+    },
+    "UI-924": {
+      "file": "assets/ending/END-text-red.png"
+    },
+    "UI-925": {
+      "file": "assets/ending/END-text-bride.png"
+    },
+    "UI-926": {
+      "file": "assets/ending/END-text-modern.png"
+    },
+    "UI-927": {
+      "file": "assets/ending/END-text-school.png"
+    },
+    "UI-928": {
+      "file": "assets/ending/END-final-card.png"
     }
   },
   "tracks": [
@@ -59449,6 +59494,576 @@
             "fx": "FX-11",
             "seconds": 0.25
           }
+        },
+        {
+          "id": "END-B01",
+          "start": 2866.875,
+          "end": 2872.875,
+          "source": "backdrop",
+          "layer": {
+            "fx": "group",
+            "layers": [
+              {
+                "fx": "comic-panel",
+                "kind": "inset",
+                "picture": "VA-2023",
+                "polygon": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                "placement": "panel",
+                "border_width_ratio": 0,
+                "focal": [
+                  0.615,
+                  0.412
+                ],
+                "zoom": 1.0,
+                "enter_seconds": 0.01,
+                "keys": [
+                  {
+                    "t": 0.0,
+                    "scale": 1.0,
+                    "ease": "linear"
+                  },
+                  {
+                    "t": 6.0,
+                    "scale": 1.045
+                  }
+                ]
+              }
+            ]
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.8
+          }
+        },
+        {
+          "id": "END-B02",
+          "start": 2872.875,
+          "end": 2874.375,
+          "source": "backdrop",
+          "layer": {
+            "fx": "group",
+            "layers": [
+              {
+                "fx": "comic-panel",
+                "kind": "inset",
+                "picture": "VA-2019",
+                "polygon": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                "placement": "panel",
+                "border_width_ratio": 0,
+                "focal": [
+                  0.5,
+                  0.5
+                ],
+                "zoom": 1.0,
+                "enter_seconds": 0.01,
+                "keys": [
+                  {
+                    "t": 0.0,
+                    "scale": 1.06,
+                    "ease": "linear"
+                  },
+                  {
+                    "t": 1.5,
+                    "scale": 1.0
+                  }
+                ]
+              }
+            ]
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.55
+          }
+        },
+        {
+          "id": "END-B03",
+          "start": 2874.375,
+          "end": 2880.375,
+          "source": "backdrop",
+          "layer": {
+            "fx": "group",
+            "layers": [
+              {
+                "fx": "comic-panel",
+                "kind": "inset",
+                "picture": "VA-2024",
+                "polygon": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                "placement": "panel",
+                "border_width_ratio": 0,
+                "focal": [
+                  0.615,
+                  0.412
+                ],
+                "zoom": 1.0,
+                "enter_seconds": 0.01,
+                "keys": [
+                  {
+                    "t": 0.0,
+                    "scale": 1.04,
+                    "ease": "linear"
+                  },
+                  {
+                    "t": 6.0,
+                    "scale": 1.0
+                  }
+                ]
+              }
+            ]
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.55
+          }
+        },
+        {
+          "id": "END-B04",
+          "start": 2880.375,
+          "end": 2881.875,
+          "source": "backdrop",
+          "layer": {
+            "fx": "group",
+            "layers": [
+              {
+                "fx": "comic-panel",
+                "kind": "inset",
+                "picture": "VA-2020",
+                "polygon": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                "placement": "panel",
+                "border_width_ratio": 0,
+                "focal": [
+                  0.5,
+                  0.5
+                ],
+                "zoom": 1.0,
+                "enter_seconds": 0.01,
+                "keys": [
+                  {
+                    "t": 0.0,
+                    "scale": 1.06,
+                    "ease": "linear"
+                  },
+                  {
+                    "t": 1.5,
+                    "scale": 1.0
+                  }
+                ]
+              }
+            ]
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.55
+          }
+        },
+        {
+          "id": "END-B05",
+          "start": 2881.875,
+          "end": 2887.875,
+          "source": "backdrop",
+          "layer": {
+            "fx": "group",
+            "layers": [
+              {
+                "fx": "comic-panel",
+                "kind": "inset",
+                "picture": "VA-2025",
+                "polygon": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                "placement": "panel",
+                "border_width_ratio": 0,
+                "focal": [
+                  0.615,
+                  0.412
+                ],
+                "zoom": 1.0,
+                "enter_seconds": 0.01,
+                "keys": [
+                  {
+                    "t": 0.0,
+                    "scale": 1.0,
+                    "ease": "linear"
+                  },
+                  {
+                    "t": 6.0,
+                    "scale": 1.045
+                  }
+                ]
+              }
+            ]
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.55
+          }
+        },
+        {
+          "id": "END-B06",
+          "start": 2887.875,
+          "end": 2889.375,
+          "source": "backdrop",
+          "layer": {
+            "fx": "group",
+            "layers": [
+              {
+                "fx": "comic-panel",
+                "kind": "inset",
+                "picture": "VA-2021",
+                "polygon": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                "placement": "panel",
+                "border_width_ratio": 0,
+                "focal": [
+                  0.5,
+                  0.5
+                ],
+                "zoom": 1.0,
+                "enter_seconds": 0.01,
+                "keys": [
+                  {
+                    "t": 0.0,
+                    "scale": 1.03,
+                    "ease": "linear"
+                  },
+                  {
+                    "t": 1.5,
+                    "scale": 1.0
+                  }
+                ]
+              }
+            ]
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.55
+          }
+        },
+        {
+          "id": "END-B07",
+          "start": 2889.375,
+          "end": 2895.375,
+          "source": "backdrop",
+          "layer": {
+            "fx": "group",
+            "layers": [
+              {
+                "fx": "comic-panel",
+                "kind": "inset",
+                "picture": "VA-2026",
+                "polygon": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                "placement": "panel",
+                "border_width_ratio": 0,
+                "focal": [
+                  0.615,
+                  0.412
+                ],
+                "zoom": 1.0,
+                "enter_seconds": 0.01,
+                "keys": [
+                  {
+                    "t": 0.0,
+                    "scale": 1.04,
+                    "ease": "linear"
+                  },
+                  {
+                    "t": 6.0,
+                    "scale": 1.0
+                  }
+                ]
+              }
+            ]
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.55
+          }
+        },
+        {
+          "id": "END-B08",
+          "start": 2895.375,
+          "end": 2896.875,
+          "source": "backdrop",
+          "layer": {
+            "fx": "group",
+            "layers": [
+              {
+                "fx": "comic-panel",
+                "kind": "inset",
+                "picture": "VA-2022",
+                "polygon": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                "placement": "panel",
+                "border_width_ratio": 0,
+                "focal": [
+                  0.5,
+                  0.5
+                ],
+                "zoom": 1.0,
+                "enter_seconds": 0.01,
+                "keys": [
+                  {
+                    "t": 0.0,
+                    "scale": 1.06,
+                    "ease": "linear"
+                  },
+                  {
+                    "t": 1.5,
+                    "scale": 1.0
+                  }
+                ]
+              }
+            ]
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.55
+          }
+        },
+        {
+          "id": "END-B09",
+          "start": 2896.875,
+          "end": 2904.375,
+          "source": "backdrop",
+          "layer": {
+            "fx": "group",
+            "layers": [
+              {
+                "fx": "comic-panel",
+                "kind": "inset",
+                "picture": "VA-2027",
+                "polygon": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                "placement": "panel",
+                "border_width_ratio": 0,
+                "focal": [
+                  0.615,
+                  0.412
+                ],
+                "zoom": 1.0,
+                "enter_seconds": 0.01,
+                "keys": [
+                  {
+                    "t": 0.0,
+                    "scale": 1.0,
+                    "ease": "linear"
+                  },
+                  {
+                    "t": 7.5,
+                    "scale": 1.03
+                  }
+                ]
+              }
+            ]
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.55
+          }
+        },
+        {
+          "id": "END-B10",
+          "start": 2904.375,
+          "end": 2909.975,
+          "source": "backdrop",
+          "layer": {
+            "fx": "group",
+            "layers": [
+              {
+                "fx": "comic-panel",
+                "kind": "inset",
+                "picture": "UI-928",
+                "polygon": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                "placement": "panel",
+                "border_width_ratio": 0,
+                "focal": [
+                  0.5,
+                  0.5
+                ],
+                "zoom": 1.0,
+                "enter_seconds": 0.01,
+                "keys": [
+                  {
+                    "t": 0.0,
+                    "scale": 1.0,
+                    "ease": "linear"
+                  },
+                  {
+                    "t": 5.6,
+                    "scale": 1.0
+                  }
+                ]
+              }
+            ]
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 1.4
+          }
         }
       ]
     },
@@ -60086,14 +60701,14 @@
           }
         },
         {
-          "id": "UI-CREDITS-P1",
-          "start": 2856.809,
-          "end": 2860.413,
+          "id": "END-TEXT-1",
+          "start": 2866.875,
+          "end": 2872.875,
           "source": "backdrop",
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
-            "picture": "UI-922",
+            "picture": "UI-923",
             "polygon": [
               [
                 0,
@@ -60117,20 +60732,20 @@
             "enter_seconds": 0.6,
             "enter_offset": [
               0,
-              0
+              0.015
             ],
             "enter_scale": 0.98
           }
         },
         {
-          "id": "UI-CREDITS-P2",
-          "start": 2860.413,
-          "end": 2864.913,
+          "id": "END-TEXT-2",
+          "start": 2874.375,
+          "end": 2880.375,
           "source": "backdrop",
           "layer": {
             "fx": "comic-panel",
             "kind": "inset",
-            "picture": "UI-922",
+            "picture": "UI-924",
             "polygon": [
               [
                 0,
@@ -60151,10 +60766,121 @@
             ],
             "placement": "panel",
             "border_width_ratio": 0,
-            "enter_seconds": 0.0,
+            "enter_seconds": 0.6,
             "enter_offset": [
               0,
-              0
+              0.015
+            ],
+            "enter_scale": 0.98
+          }
+        },
+        {
+          "id": "END-TEXT-3",
+          "start": 2881.875,
+          "end": 2887.875,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "UI-925",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "enter_seconds": 0.6,
+            "enter_offset": [
+              0,
+              0.015
+            ],
+            "enter_scale": 0.98
+          }
+        },
+        {
+          "id": "END-TEXT-4",
+          "start": 2889.375,
+          "end": 2895.375,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "UI-926",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "enter_seconds": 0.6,
+            "enter_offset": [
+              0,
+              0.015
+            ],
+            "enter_scale": 0.98
+          }
+        },
+        {
+          "id": "END-TEXT-5",
+          "start": 2896.875,
+          "end": 2904.375,
+          "source": "backdrop",
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "UI-927",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "placement": "panel",
+            "border_width_ratio": 0,
+            "enter_seconds": 0.6,
+            "enter_offset": [
+              0,
+              0.015
             ],
             "enter_scale": 0.98
           }
@@ -61528,6 +62254,66 @@
           "start": 2031.194,
           "end": 2037.189,
           "gain_db": -28
+        },
+        {
+          "id": "SFX80-ENDING",
+          "sound": "assets/sfx/SFX-80_diary-pages-turn-close.mp3",
+          "start": 2872.075,
+          "end": 2875.075,
+          "fade_in": 0.3,
+          "fade_out": 0.5,
+          "gain_db": -16,
+          "comment": "Ending epilogue SFX PC ElevenLabs, duoi nhac BGM-38"
+        },
+        {
+          "id": "SFX81-ENDING",
+          "sound": "assets/sfx/SFX-81_hanoi-1930-red-light-street-night.mp3",
+          "start": 2874.375,
+          "end": 2880.375,
+          "fade_in": 0.3,
+          "fade_out": 0.5,
+          "gain_db": -20,
+          "comment": "Ending epilogue SFX PC ElevenLabs, duoi nhac BGM-38"
+        },
+        {
+          "id": "SFX82-ENDING",
+          "sound": "assets/sfx/SFX-82_fountain-pen-debt-ledger-turn.mp3",
+          "start": 2879.675,
+          "end": 2882.675,
+          "fade_in": 0.3,
+          "fade_out": 0.5,
+          "gain_db": -16,
+          "comment": "Ending epilogue SFX PC ElevenLabs, duoi nhac BGM-38"
+        },
+        {
+          "id": "SFX83-ENDING",
+          "sound": "assets/sfx/SFX-83_vintage-wedding-room-quiet.mp3",
+          "start": 2882.375,
+          "end": 2887.375,
+          "fade_in": 0.3,
+          "fade_out": 0.5,
+          "gain_db": -18,
+          "comment": "Ending epilogue SFX PC ElevenLabs, duoi nhac BGM-38"
+        },
+        {
+          "id": "SFX84-ENDING",
+          "sound": "assets/sfx/SFX-84_hanoi-1930-cafe-after-rain-tram.mp3",
+          "start": 2889.375,
+          "end": 2895.375,
+          "fade_in": 0.3,
+          "fade_out": 0.5,
+          "gain_db": -20,
+          "comment": "Ending epilogue SFX PC ElevenLabs, duoi nhac BGM-38"
+        },
+        {
+          "id": "SFX85-ENDING",
+          "sound": "assets/sfx/SFX-85_hanoi-1930-morning-schoolyard-bell.mp3",
+          "start": 2896.875,
+          "end": 2903.875,
+          "fade_in": 0.3,
+          "fade_out": 0.5,
+          "gain_db": -20,
+          "comment": "Ending epilogue SFX PC ElevenLabs, duoi nhac BGM-38"
         }
       ]
     },
@@ -61684,6 +62470,16 @@
           "below_voice_db": 19,
           "fade_in": 1.0,
           "fade_out": 2.5
+        },
+        {
+          "id": "BGM-ENDING",
+          "sound": "assets/bgm/BGM-38_hanoi-1930-reverse-memory-ending.mp3",
+          "start": 2866.875,
+          "end": 2909.975,
+          "below_voice_db": 12,
+          "fade_in": 0.8,
+          "fade_out": 4.2,
+          "comment": "PC ElevenLabs BGM-38 (45.024s, -17.29 LUFS) trim con 43.1s trong clip, fade_out 4.2s de man den cuoi im lang; khong loop"
         }
       ]
     }

@@ -731,3 +731,24 @@ Tiếng đồng đạo diễn với hình từ cùng một phân tích cảnh (H
 - **Stock pending:** toàn bộ ambience/BGM/SFX chưa audition/đăng ký nguồn, không bịa `BGM-nn`/`SFX-nn`; brief từng cue là đầu vào chọn/thu stock. BGM score chỉ SC-09, 63, 64; nhạc khiêu vũ/phòng khách SC-25–27, 33, 34 là diegetic trong ambience.
 - **Chưa khóa:** gain/LUFS, độ dài thật của hold và establishing (retime theo take đo thật), chọn stock và nghe kiểm 1× trên thiết bị đích (thoại rõ, reveal không lộ, seam có đuôi/chồng/cắt có ý). Chưa gen giọng/ảnh, chưa dựng timeline, chưa push — chờ cổng duyệt tiếp theo.
 - **Đồng bộ hình:** không còn nợ đồng bộ SC-34/49/61 (đã sửa ở 06/comic); SC-22 pháo giấy trên hình là counterpoint có chủ đích với tiếng không pháo. Cue neo theo comic 187 grid; 06 chỉ tham chiếu ý đồ.
+
+---
+
+## Phụ lục — Âm thanh đoạn kết / Epilogue sau Cảnh 64
+
+Đặc tả + prompt ElevenLabs đầy đủ: `produce/VP-905_vi/ENDING.md`.
+
+- Không lời thoại. Motif gốc A–F–D–E, 43,1s, lớp rút dần: hiện tại
+  piano/cello/pad → phố đèn đỏ reed jazz xa + brush pulse → lấy chồng dây đàn
+  → tân thời pulse piano nhanh dần → áo trắng piano + chuông trường, treo nốt
+  E, cắt im lặng từ 38,6s, màn đen im lặng tuyệt đối.
+- File nhạc thật PC (commit 3153f05):
+  `assets/bgm/BGM-38_hanoi-1930-reverse-memory-ending.mp3`, 45,024s,
+  −17,29 LUFS; timeline clip BGM-ENDING trim 43,1s, fade_out 4,2s.
+- SFX thật PC `assets/sfx/SFX-80…85_*.mp3`: đóng nhật ký 5,2s; phố đèn đỏ
+  xa 7,5s; bút sổ nợ 12,8s; phòng cưới yên 15,5s; quán cà phê + tàu điện
+  xa 22,5s; sân trường chuông/gió/lá 30,0s. Insert tay vịn ghế không SFX
+  riêng. Tất cả nằm dưới nhạc, không minh họa lời vì đoạn kết không có lời.
+  Prompt gốc + gain từng cue: ENDING.md mục 5–6.
+- BGM cảnh 63–64 rút hết ở cuối Cảnh 64 trước khi motif đoạn kết vào; không
+  chồng hai lớp nhạc ở điểm nối.
