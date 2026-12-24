@@ -4,6 +4,13 @@
 - **Trạng thái:** 🟡 Draft Rev 4, chờ owner duyệt (Cổng 1 ở [rules/01 §4](../../../../rules/01_EDITORIAL_RULES.md))
 - **Theo truyện:** *Làm Đĩ* của Vũ Trọng Phụng (đăng dài kỳ `1936`, in sách `1939`); kể lại bằng lời mới, không đọc nguyên văn ([hồ sơ nguồn](../../02_SOURCE_DOSSIER.md))
 - **Sản xuất giọng:** [05b_VOICE_PRODUCTION.md](05b_VOICE_PRODUCTION.md)
+- **Bản dựng chốt (owner 2026-12-24):** trình bày điện ảnh **VP-906**
+  (`produce/VP-906_vi/`): full-bleed, camera theo job từng beat, tiền cảnh
+  mờ/parallax, ánh sáng sống, dissolve/fade-black, typography chương tối
+  giản, phụ đề soft — thay hệ UI giấy kem/panel truyện tranh của VP-905
+  (giữ làm fallback). Thoại/voice/BGM/SFX/ending theo bản PC; chi tiết hệ
+  dựng + lệnh render final: `produce/VP-906_vi/README-CINEMATIC-VP906.md` +
+  `PC-RENDER-CHECKLIST.md` cùng thư mục.
 - **Số lượng:** 64 cảnh. 236 câu (mỗi câu một tệp giọng). 4.229 tiếng, 134,6 s nghỉ, Tạm tính (`AA-23`): ~`24,0` phút ở `194` tiếng/phút (đo tham chiếu `Trọng Nhân` — `ali-baba`) hoặc ~`31,4` phút ở `145` tiếng/phút; thời lượng thật chỉ biết khi đo giọng.
 
 ## 1. Khác bản Rev 4 — Hook 3 và gợi cảm tinh tế
@@ -833,8 +840,10 @@
 
 > Đoạn kết không có lời thoại mới, không thêm tình tiết ngoài tác phẩm. Nó bắt đầu
 > ngay sau câu credits `T232` của Cảnh 64 và thay thẻ credits hình cũ (UI-922):
-> credits chỉ xuất hiện một lần, ở màn đen cuối đoạn kết. Thời lượng 43,1 giây.
-> Đặc tả dựng đầy đủ, asset và prompt nhạc/SFX: `produce/VP-905_vi/ENDING.md`.
+> credits chỉ xuất hiện một lần, ở màn đen cuối đoạn kết. Thời lượng 60 giây
+> theo nhạc PC BGM-39 timelapse (giây 50 của nhạc = chuyển màn đen).
+> Đặc tả dựng đầy đủ, asset và prompt nhạc/SFX: `produce/VP-905_vi/ENDING.md`;
+> hệ trình bày điện ảnh toàn phim: `produce/VP-906_vi/README-CINEMATIC-VP906.md`.
 
 ### Ý đồ đạo diễn
 
@@ -853,7 +862,7 @@ Ba khóa hình ảnh, sai một khóa là đoạn kết hỏng:
    mép mờ trên bối cảnh cùng thời kỳ, hai lớp parallax ngược hướng, tiền cảnh
    mờ riêng từng thời kỳ (bụi sáng cửa sổ, bokeh đèn lồng nhấp nháy, bokeh nến
    cưới, bokeh quán, vệt nắng lá), grain và vignette nhẹ, letterbox vào/ra mềm.
-   Giữa các chân dung xen insert vật chứng 1,5 giây làm nhịp thở: tay đóng nhật
+   Giữa các chân dung xen insert vật chứng 2 giây làm nhịp thở: tay đóng nhật
    ký, sổ nợ, nhẫn + hoa héo, tay vịn ghế.
 2. **Căn đồng bộ vị trí nhân vật.** Năm chân dung gốc có góc đứng và tỉ lệ đầu
    lệch nhau (khung hiện tại mặt nhỏ hơn hẳn). Khi dựng phải căn theo landmark
@@ -867,27 +876,28 @@ Ba khóa hình ảnh, sai một khóa là đoạn kết hỏng:
    không khung viền, không che mặt. Chữ không giải thích cảm xúc; nó gọi tên
    vật chứng của chặng đời đó rồi để hình tự nói.
 
-Nhạc là motif bốn nốt **A–F–D–E** không giải quyết, lớp nhạc rút dần theo
-chiều lật ngược: hiện tại piano/cello/pad trầm, phố đèn đỏ thêm reed jazz xa +
-brush pulse bồn chồn, lấy chồng dây đàn, tân thời pulse piano nhanh dần, áo
-trắng chỉ còn piano + chuông trường, treo nốt E rồi **cắt im lặng** trước câu
-chữ cuối. Cái bồn chồn nằm ở hợp âm treo và khoảng lặng, không nằm ở nhạc to.
+Nhạc phát hành là **BGM-39 timelapse** của PC (60,03s, ElevenLabs): một mạch
+timelapse vấn vương chạy suốt đoạn kết, giây 50 chuyển sang màn đen câu kết.
+SFX PC SFX-80…85 nằm dưới nhạc theo từng chặng (đóng nhật ký, phố đèn đỏ,
+bút sổ nợ, phòng cưới, quán/tàu điện, sân trường). Cái bồn chồn nằm ở nhịp
+timelapse không giải quyết và khoảng lặng màn đen, không nằm ở nhạc to.
+Prompt gốc motif A–F–D–E lưu provenance trong `ENDING.md`.
 
-### Bảng dựng từng giai đoạn (43,1 giây)
+### Bảng dựng từng giai đoạn (60 giây, mốc tương đối từ 2866,875s)
 
 | Mốc | Hình ảnh | Camera / chuyển cảnh | Chữ trên hình (nguyên văn) | Nhạc / SFX |
 |---|---|---|---|---|
-| 0,0–6,0s | **Hiện tại.** Huyền áo sẫm ôm nhật ký, chân dung hòa trên phố bình minh mờ, bụi sáng tiền cảnh | Push-in chậm neo điểm mắt; vào từ cảnh 64 bằng crossfade 0,8s | `HIỆN TẠI` / “Cuốn nhật ký còn ở đây.” | Piano + cello + pad trầm, motif A–F–D–E lần đầu; SFX phòng yên rất nhỏ |
-| 6,0–7,5s | Insert: tay đóng cuốn nhật ký | Pan chậm, dissolve 0,55s hai đầu | — | Tiếng bìa/gáy nhật ký khép, giấy sột soạt |
-| 7,5–13,5s | **Phố đèn đỏ.** Cận mặt áo đỏ, nền phố đèn lồng, bokeh đỏ tiền cảnh, sáng nhấp nháy | Pull-back chậm neo điểm mắt; nhiệt màu đỏ ấm | `PHỐ ĐÈN ĐỎ` / “Tên thật nằm trong sổ nợ.” | Reed jazz xa + brush pulse bồn chồn dưới motif; phố đêm xa, guốc gỗ, nhạc phòng khách bị rèm chặn |
-| 13,5–15,0s | Insert: sổ nợ | Pan ngược hướng insert trước | — | Ngòi bút cào giấy sổ, trang giấy lật |
-| 15,0–21,0s | **Lấy chồng.** Áo gấm đỏ rượu, dây chuyền vàng, nền cổng cưới, bokeh nến | Push-in chậm; flicker nến nhẹ | `LẤY CHỒNG` / “Đám cưới không chú rể.” | Dây đàn + piano thưa, motif chậm lại; nến/voan, phòng cưới xa, không pháo, không chúc tụng |
-| 21,0–22,5s | Insert: nhẫn cưới cạnh hoa héo | Tĩnh, zoom rất chậm | — | Im lặng gần như tuyệt đối, một tiếng kim loại rất nhỏ khi nhẫn chạm mặt bàn (tùy chọn, giữ dưới nhạc) |
-| 22,5–28,5s | **Tân thời.** Áo hồng, nền phố mưa/quán, bokeh quán tiền cảnh | Pull-back chậm; nhiệt màu ấm hồng | `TÂN THỜI` / “Người chịu nghe đã đến.” | Pulse piano nhanh dần, motif sáng hơn nhưng chưa giải quyết; quán cà phê xa, tách thìa, tàu điện xa một lần |
-| 28,5–30,0s | Insert: tay vịn ghế | Pan chậm | — | Im lặng dưới nhạc (không SFX ghế riêng) |
-| 30,0–37,5s | **Áo trắng.** Học trò áo trắng ôm sách, nền sân trường nắng, vệt nắng lá tiền cảnh. Giữ lâu nhất đoạn kết | Push-in chậm nhất, gần như tĩnh ở cuối; sáng trong | `ÁO TRẮNG` / “Câu hỏi mẹ không trả lời.” | Chỉ piano + chuông trường xa, motif lần cuối, treo nốt E; gió lá sân trường |
-| 37,5–38,9s | Fade đen từ khuôn mặt áo trắng | Fade 1,4s, letterbox rút dần | — | Nhạc cắt hết, im lặng |
-| 38,9–43,1s | Màn đen | Tĩnh | “Đừng kết tội em khi chưa đọc hết.” rồi credits nhỏ `LÀM ĐĨ · Vũ Trọng Phụng · 1936–1939` | Im lặng tuyệt đối |
+| 0,0–8,0s | **Hiện tại.** Huyền áo sẫm ôm nhật ký, chân dung hòa trên phố bình minh mờ, bụi sáng tiền cảnh | Push-in chậm neo điểm mắt; vào từ cảnh 64 bằng crossfade 0,8s | `HIỆN TẠI` / “Cuốn nhật ký còn ở đây.” | Piano + cello + pad trầm, motif A–F–D–E lần đầu; SFX phòng yên rất nhỏ |
+| 8,0–10,0s | Insert: tay đóng cuốn nhật ký | Pan chậm, dissolve 0,55s hai đầu | — | Tiếng bìa/gáy nhật ký khép, giấy sột soạt |
+| 10,0–19,5s | **Phố đèn đỏ.** Cận mặt áo đỏ, nền phố đèn lồng, bokeh đỏ tiền cảnh, sáng nhấp nháy | Pull-back chậm neo điểm mắt; nhiệt màu đỏ ấm | `PHỐ ĐÈN ĐỎ` / “Tên thật nằm trong sổ nợ.” | Reed jazz xa + brush pulse bồn chồn dưới motif; phố đêm xa, guốc gỗ, nhạc phòng khách bị rèm chặn |
+| 19,5–21,5s | Insert: sổ nợ | Pan ngược hướng insert trước | — | Ngòi bút cào giấy sổ, trang giấy lật |
+| 21,5–29,0s | **Lấy chồng.** Áo gấm đỏ rượu, dây chuyền vàng, nền cổng cưới, bokeh nến | Push-in chậm; flicker nến nhẹ | `LẤY CHỒNG` / “Đám cưới không chú rể.” | Dây đàn + piano thưa, motif chậm lại; nến/voan, phòng cưới xa, không pháo, không chúc tụng |
+| 29,0–31,0s | Insert: nhẫn cưới cạnh hoa héo | Tĩnh, zoom rất chậm | — | Im lặng gần như tuyệt đối, một tiếng kim loại rất nhỏ khi nhẫn chạm mặt bàn (tùy chọn, giữ dưới nhạc) |
+| 31,0–38,5s | **Tân thời.** Áo hồng, nền phố mưa/quán, bokeh quán tiền cảnh | Pull-back chậm; nhiệt màu ấm hồng | `TÂN THỜI` / “Người chịu nghe đã đến.” | Pulse piano nhanh dần, motif sáng hơn nhưng chưa giải quyết; quán cà phê xa, tách thìa, tàu điện xa một lần |
+| 38,5–40,5s | Insert: tay vịn ghế | Pan chậm | — | Im lặng dưới nhạc (không SFX ghế riêng) |
+| 40,5–50,0s | **Áo trắng.** Học trò áo trắng ôm sách, nền sân trường nắng, vệt nắng lá tiền cảnh. Giữ lâu nhất đoạn kết | Push-in chậm nhất, gần như tĩnh ở cuối; sáng trong | `ÁO TRẮNG` / “Câu hỏi mẹ không trả lời.” | Chỉ piano + chuông trường xa, motif lần cuối, treo nốt E; gió lá sân trường |
+| 50,0s | Chuyển màn đen từ khuôn mặt áo trắng (giây 50 của BGM-39) | Dissolve vào khung đen END-B10 | — | Nhạc timelapse vào đoạn kết của nó, fade_out 2s cuối clip |
+| 50,0–60,0s | Màn đen | Tĩnh | “Đừng kết tội em khi chưa đọc hết.” rồi credits nhỏ `LÀM ĐĨ · Vũ Trọng Phụng · 1936–1939` | Im lặng tuyệt đối |
 
 ### Điều cấm
 

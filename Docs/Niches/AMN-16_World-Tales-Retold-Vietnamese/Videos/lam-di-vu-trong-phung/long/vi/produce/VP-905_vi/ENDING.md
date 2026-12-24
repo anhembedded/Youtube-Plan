@@ -2,8 +2,14 @@
 
 Nguồn ý đồ: `../../05_SCRIPT.md` mục "Đoạn kết (Epilogue)". File này là đặc tả
 dựng lại cho PC: asset, căn hình, chữ, nhạc/SFX prompt ElevenLabs, cách gắn vào
-timeline VP-905 và render 1080p. Người khác chỉ đọc `05_SCRIPT.md` + file này
+timeline và render 1080p. Người khác chỉ đọc `05_SCRIPT.md` + file này
 phải dựng lại được đoạn kết đúng ý đồ.
+
+> **Cập nhật 2026-12-24:** bản trình bày chốt toàn phim là **VP-906 điện ảnh**
+> (`../VP-906_vi/`), VP-905 giấy kem là fallback. Ending trong cả hai timeline
+> đã theo nhạc PC **BGM-39 timelapse 60s** (tổng phim 2926,875s), thay bản
+> BGM-38/43,1s ghi ở các mục dưới nếu còn sót số cũ. Render final + checklist:
+> `../VP-906_vi/PC-RENDER-CHECKLIST.md`.
 
 ## 1. Vị trí trong phim
 
@@ -11,7 +17,7 @@ phải dựng lại được đoạn kết đúng ý đồ.
 - Đoạn kết đã gắn thẳng vào timeline VP-905: clip video `END-B01…B10` +
   overlay chữ `END-TEXT-1…5` + `BGM-ENDING` + `SFX80…85-ENDING`, bắt đầu
   2866,875s, transition crossfade 0,8s vào khung hiện tại. Tổng thời lượng
-  timeline mới: **2909,975s (48:29,975)**. PC pull về render vidkit là có
+  timeline mới: **2926,875s (48:46,875)**. PC pull về render vidkit là có
   đoạn kết, không cần nối segment thủ công.
 - Năm khung giai đoạn trong timeline là stage still 1920×1080
   VA-2023…2027 (chân dung đã căn đồng bộ, feather-blend trên bối cảnh, tiền
@@ -74,17 +80,17 @@ khung), để dissolve không nhảy vị trí/kích thước mặt.
 
 | Mốc | Hình | Chữ trên hình |
 |---|---|---|
-| 0,0–6,0s | Hiện tại: VA-2009 trên VA-2014, bụi sáng, push-in | `HIỆN TẠI` / “Cuốn nhật ký còn ở đây.” |
-| 6,0–7,5s | Insert VA-2019 tay đóng nhật ký | — |
-| 7,5–13,5s | Phố đèn đỏ: VA-2010 trên VA-2015, bokeh đèn lồng + flicker, pull-back | `PHỐ ĐÈN ĐỎ` / “Tên thật nằm trong sổ nợ.” |
-| 13,5–15,0s | Insert VA-2020 sổ nợ | — |
-| 15,0–21,0s | Lấy chồng: VA-2011 trên VA-2016, bokeh nến + flicker, push-in | `LẤY CHỒNG` / “Đám cưới không chú rể.” |
-| 21,0–22,5s | Insert VA-2021 nhẫn + hoa héo | — |
-| 22,5–28,5s | Tân thời: VA-2012 trên VA-2017, bokeh quán, pull-back | `TÂN THỜI` / “Người chịu nghe đã đến.” |
-| 28,5–30,0s | Insert VA-2022 tay vịn ghế | — |
-| 30,0–37,5s | Áo trắng: VA-2013 trên VA-2018, vệt nắng lá, push-in chậm nhất, giữ lâu | `ÁO TRẮNG` / “Câu hỏi mẹ không trả lời.” |
-| 37,5–38,9s | Fade đen 1,4s | — |
-| 38,9–43,1s | Màn đen | “Đừng kết tội em khi chưa đọc hết.” + `LÀM ĐĨ · Vũ Trọng Phụng · 1936–1939` |
+| 0,0–8,0s | Hiện tại: VA-2009 trên VA-2014, bụi sáng, push-in | `HIỆN TẠI` / “Cuốn nhật ký còn ở đây.” |
+| 8,0–10,0s | Insert VA-2019 tay đóng nhật ký | — |
+| 10,0–19,5s | Phố đèn đỏ: VA-2010 trên VA-2015, bokeh đèn lồng + flicker, pull-back | `PHỐ ĐÈN ĐỎ` / “Tên thật nằm trong sổ nợ.” |
+| 19,5–21,5s | Insert VA-2020 sổ nợ | — |
+| 21,5–29,0s | Lấy chồng: VA-2011 trên VA-2016, bokeh nến + flicker, push-in | `LẤY CHỒNG` / “Đám cưới không chú rể.” |
+| 29,0–31,0s | Insert VA-2021 nhẫn + hoa héo | — |
+| 31,0–38,5s | Tân thời: VA-2012 trên VA-2017, bokeh quán, pull-back | `TÂN THỜI` / “Người chịu nghe đã đến.” |
+| 38,5–40,5s | Insert VA-2022 tay vịn ghế | — |
+| 40,5–50,0s | Áo trắng: VA-2013 trên VA-2018, vệt nắng lá, push-in chậm nhất, giữ lâu | `ÁO TRẮNG` / “Câu hỏi mẹ không trả lời.” |
+| 50,0s | Giây 50 BGM-39: chuyển màn đen END-B10 | — |
+| 50,0–60,0s | Màn đen | “Đừng kết tội em khi chưa đọc hết.” + `LÀM ĐĨ · Vũ Trọng Phụng · 1936–1939` |
 
 Typography: tiêu đề sans bold chữ hoa mảnh + gạch đỏ ngắn, câu serif italic,
 góc dưới trái vùng tối có scrim mờ, hiện mờ dần, không plate/khung viền,
@@ -93,17 +99,17 @@ không che mặt. Dissolve giữa các đoạn 0,55s. Grain + vignette nhẹ, le
 
 ## 5. Nhạc — prompt ElevenLabs cho PC
 
-File thật PC đã push (commit `3153f05`):
-`Docs/Resources/Audio/BGM/BGM-38_hanoi-1930-reverse-memory-ending.mp3` — 45,024s,
-−17,29 LUFS, true peak −1,26dB. Timeline clip `BGM-ENDING` trỏ
-`assets/bgm/BGM-38_hanoi-1930-reverse-memory-ending.mp3` (PC copy từ
-`Docs/Resources/Audio/BGM/` vào `produce/VP-905_vi/assets/bgm/`), start 2866,875s,
-end 2909,975s: nhạc bị trim còn 43,1s đầu, fade_in 0,8s, fade_out 4,2s để
-màn đen chữ kết im lặng (đuôi file gốc 43,1–45,0s vốn đã rất nhỏ). Không
-loop, không atempo trong timeline. Segment preview riêng mix cùng file bằng
-atempo 1,04464 + fade 38,0–38,9s, đo −15,75 LUFS / TP −1,13dB.
+File phát hành hiện tại là nhạc PC **BGM-39 timelapse** (commit `8460f40`,
+đăng ký `e9b036b`, dời về thư mục trung tâm `b575d6b`):
+`Docs/Resources/Audio/BGM/BGM-39_hanoi-1930-timelapse-memory-ending.mp3` —
+60,03s, mean −16,6dB / max −0,8dB. Timeline clip `BGM-ENDING` trỏ
+`assets/bgm/BGM-39_hanoi-1930-timelapse-memory-ending.mp3`, start 2866,875s,
+end 2926,875s, fade_in 0,25s, fade_out 2,0s, below_voice_db 12; giây 50,0
+của nhạc = chuyển sang màn đen `END-B10`. Ending đã retime 43,1s → 60s
+theo file này, SFX-80…85 dời theo (mục 6). BGM-38 (45,024s, commit
+`3153f05`) là bản nhạc trước, giữ trong thư mục BGM trung tâm làm dự phòng.
 
-Prompt gốc đã dùng để gen (lưu provenance, gen lại khi cần):
+Prompt gốc bản BGM-38 đã dùng để gen (lưu provenance, gen lại khi cần):
 
 ```text
 43-second instrumental film epilogue, no vocals, no lyrics. A fragile
@@ -139,39 +145,38 @@ tên file thật PC ở cột đầu đã sửa theo repo).
 
 | File đích | Mốc | Prompt (ElevenLabs Sound Effects, dán nguyên văn) |
 |---|---|---|
-| `SFX-80_diary-pages-turn-close.mp3` (5,2s, gain −16) | 6,0s, 2s | `Close-up sound of an old cloth-bound diary being gently closed on a wooden desk, soft paper rustle, one muted thud, quiet room, no music, no voices` |
-| `SFX-81_hanoi-1930-red-light-street-night.mp3` (7,5s, gain −20) | 7,5s, 6s | `Distant 1930s Hanoi red-light street at night heard through a curtain, muffled wooden clogs on wet stone, faint faraway parlor music, soft rain, no voices, no traffic` |
-| `SFX-82_fountain-pen-debt-ledger-turn.mp3` (12,8s, gain −16) | 13,5s, 2s | `Fountain pen nib scratching slowly on thick ledger paper, one page turned, close and dry, quiet room, no music, no voices` |
-| `SFX-83_vintage-wedding-room-quiet.mp3` (15,5s, gain −18) | 15,0s, 6s | `Quiet old wedding room ambience, candle flame flickering softly, silk veil fabric moving gently, distant muffled celebration behind a wall, no firecrackers, no voices, no music` |
-| `SFX-84_hanoi-1930-cafe-after-rain-tram.mp3` (22,5s, gain −20) | 22,5s, 6s | `1930s Hanoi cafe ambience far away, porcelain cups and spoons, rain on awning, one distant electric tram bell passing once, no voices, no music` |
-| `SFX-85_hanoi-1930-morning-schoolyard-bell.mp3` (30,0s, gain −20) | 30,0s, 7s | `Peaceful old schoolyard morning, gentle wind through leaves, one distant bronze school bell, faint birds, warm sunlight feeling, no children shouting, no voices, no music` |
+| `SFX-80_diary-pages-turn-close.mp3` (7,2s, gain −16) | 8,0s, 2s | `Close-up sound of an old cloth-bound diary being gently closed on a wooden desk, soft paper rustle, one muted thud, quiet room, no music, no voices` |
+| `SFX-81_hanoi-1930-red-light-street-night.mp3` (10,5s, gain −20) | 10,0s, 9,5s | `Distant 1930s Hanoi red-light street at night heard through a curtain, muffled wooden clogs on wet stone, faint faraway parlor music, soft rain, no voices, no traffic` |
+| `SFX-82_fountain-pen-debt-ledger-turn.mp3` (18,8s, gain −16) | 19,5s, 2s | `Fountain pen nib scratching slowly on thick ledger paper, one page turned, close and dry, quiet room, no music, no voices` |
+| `SFX-83_vintage-wedding-room-quiet.mp3` (22,0s, gain −18) | 21,5s, 7,5s | `Quiet old wedding room ambience, candle flame flickering softly, silk veil fabric moving gently, distant muffled celebration behind a wall, no firecrackers, no voices, no music` |
+| `SFX-84_hanoi-1930-cafe-after-rain-tram.mp3` (31,5s, gain −20) | 31,0s, 7,5s | `1930s Hanoi cafe ambience far away, porcelain cups and spoons, rain on awning, one distant electric tram bell passing once, no voices, no music` |
+| `SFX-85_hanoi-1930-morning-schoolyard-bell.mp3` (41,0s, gain −20) | 40,5s, 9,5s | `Peaceful old schoolyard morning, gentle wind through leaves, one distant bronze school bell, faint birds, warm sunlight feeling, no children shouting, no voices, no music` |
 
-Register mục Ending đã ghi md5/size file thật. Không SFX nào sau 37,5s
-(SFX-85 kết thúc đúng 37,0s của segment).
+Register mục Ending đã ghi md5/size file thật. Không SFX nào sau mốc 50,0s
+màn đen (SFX-85 kết thúc 48,0s của segment).
 
 ## 7. Dựng lại / render
 
 ```text
 # 1. Tải 25 ảnh Drive mục 2 (+ stage still/text plate trong register)
 #    về produce/VP-905_vi/assets/ending/ đúng tên END-*.jpg/png
-# 2. Copy nhạc/SFX PC vào project:
-#    Docs/Resources/Audio/BGM/BGM-38_*.mp3 (hoặc BGM-39) -> produce/VP-905_vi/assets/bgm/
-#    long/vi/sfx/SFX-80..85_*.mp3 -> produce/VP-905_vi/assets/sfx/
-# 3. Render toàn phim bằng vidkit như PC-RENDER-CHECKLIST.md.
-#    Timeline đã gồm đoạn kết 2866,875-2909,975s, không nối tay.
+# 2. Nhạc/SFX PC đã trong repo: BGM-39 ở Docs/Resources/Audio/BGM/,
+#    SFX-80..85 ở long/vi/sfx/ (renderer VP-906 tự resolve, hoặc copy vào assets/).
+# 3. Render final bản chốt VP-906 điện ảnh theo ../VP-906_vi/PC-RENDER-CHECKLIST.md
+#    (tools/build_vp906.py 1920x1080; vidkit chưa biểu diễn đủ lớp cinematic).
+#    Timeline đã gồm đoạn kết 2866,875-2926,875s, không nối tay.
 #    Phụ đề soft/SRT giữ nguyên, đoạn kết không có cue phụ đề mới.
 # (Tham chiếu) Dựng lại stage still/segment preview động:
 ENDING_W=1920 ENDING_H=1080 ENDING_FPS=30 python produce/VP-905_vi/tools/build_ending.py
 ```
 
 Font cần khi dựng lại still/plate: Noto Serif Italic + Noto Sans Bold
-(tiếng Việt). Nhạc/SFX phát hành là file PC BGM-38/SFX-80…85 trong timeline;
+(tiếng Việt). Nhạc/SFX phát hành là file PC BGM-39/SFX-80…85 trong timeline;
 nhạc synth trong script chỉ còn là fallback khi thiếu file.
 
 ## 8. Lưu ý asset còn thiếu ngoài đoạn kết
 
-Timeline PC trỏ `SFX-75…79` (12 clip) nhưng file chưa có trong repo
-(`long/vi/sfx/` chỉ tới SFX-74) và chưa có trong register. Preview phía Muse
-dùng synth stand-in cùng tên để render được; PC cần bổ sung file thật vào
-`long/vi/sfx/` + register, hoặc xác nhận stand-in. Không liên quan đoạn kết
-nhưng chặn render final khớp 100% trên máy sạch.
+Đã đóng 2026-12-24: PC sync file thật `SFX-75…79` vào `long/vi/sfx/`
+(commit `8460f40`), 12 clip trong timeline nay đủ file trên máy sạch.
+Kiểm bằng `produce/VP-906_vi/tools/build_vp906.py --check-assets`
+(missing 0 khi asset hình Drive đã assemble).

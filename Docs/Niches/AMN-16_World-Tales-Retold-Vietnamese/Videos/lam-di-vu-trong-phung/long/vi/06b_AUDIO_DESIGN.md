@@ -738,16 +738,18 @@ Tiếng đồng đạo diễn với hình từ cùng một phân tích cảnh (H
 
 Đặc tả + prompt ElevenLabs đầy đủ: `produce/VP-905_vi/ENDING.md`.
 
-- Không lời thoại. Motif gốc A–F–D–E, 43,1s, lớp rút dần: hiện tại
-  piano/cello/pad → phố đèn đỏ reed jazz xa + brush pulse → lấy chồng dây đàn
-  → tân thời pulse piano nhanh dần → áo trắng piano + chuông trường, treo nốt
-  E, cắt im lặng từ 38,6s, màn đen im lặng tuyệt đối.
-- File nhạc thật PC (commit 3153f05):
-  `assets/bgm/BGM-38_hanoi-1930-reverse-memory-ending.mp3`, 45,024s,
-  −17,29 LUFS; timeline clip BGM-ENDING trim 43,1s, fade_out 4,2s.
-- SFX thật PC `assets/sfx/SFX-80…85_*.mp3`: đóng nhật ký 5,2s; phố đèn đỏ
-  xa 7,5s; bút sổ nợ 12,8s; phòng cưới yên 15,5s; quán cà phê + tàu điện
-  xa 22,5s; sân trường chuông/gió/lá 30,0s. Insert tay vịn ghế không SFX
+- Không lời thoại. Nhạc phát hành là **BGM-39 timelapse** của PC, 60,03s,
+  chạy suốt đoạn kết 60s; giây 50 của nhạc = chuyển màn đen câu kết,
+  fade_out 2s cuối clip. (Motif A–F–D–E/BGM-38 là bản trước, prompt lưu
+  provenance trong ENDING.md.)
+- File nhạc thật PC: `Docs/Resources/Audio/BGM/BGM-39_hanoi-1930-timelapse-memory-ending.mp3`
+  (timeline trỏ `assets/bgm/BGM-39_…mp3`, renderer/checklist copy hoặc
+  resolve từ thư mục BGM trung tâm); clip BGM-ENDING 2866,875–2926,875s,
+  fade_in 0,25s, fade_out 2,0s, below_voice_db 12.
+- SFX thật PC `assets/sfx/SFX-80…85_*.mp3` (mốc tương đối đoạn kết): đóng
+  nhật ký 7,2s; phố đèn đỏ xa 10,5s; bút sổ nợ 18,8s; phòng cưới yên 22,0s;
+  quán cà phê + tàu điện xa 31,5s; sân trường chuông/gió/lá 41,0s. Insert
+  tay vịn ghế không SFX
   riêng. Tất cả nằm dưới nhạc, không minh họa lời vì đoạn kết không có lời.
   Prompt gốc + gain từng cue: ENDING.md mục 5–6.
 - BGM cảnh 63–64 rút hết ở cuối Cảnh 64 trước khi motif đoạn kết vào; không
