@@ -886,3 +886,8 @@ Drive `AMN-16_lam-di-masters/ending/` folder `1Ua8y-IkfwzHbXkWdfbi9-MUpG4fnJ0-M`
 | `VO-902` | T135.2_narrator_sc31.mp3 · `assets/voice/T135.2_narrator_sc31.mp3` | Repo long/vi voice canonical rev5 | In-house |
 | `VO-903` | T142.1_narrator_sc32.mp3 · `assets/voice/T142.1_narrator_sc32.mp3` | Repo long/vi voice canonical rev5 | In-house |
 | `VO-904` | T180.1_ba-chu_sc44.mp3 · `assets/voice/T180.1_ba-chu_sc44.mp3` | Repo long/vi voice canonical rev5 | In-house |
+
+
+## Regen mặt/tay mịn 2026-12-24 (31 IMG)
+
+Owner chốt gen lại tấm nguồn mặt sần đắp vữa, không sửa renderer. Audit 368 hình used VP-906, gen lại 31 tấm có refer gốc+anchor+style PG46, giữ composition/identity/trang phục, da mặt/tay mịn sáng, impasto chỉ vải/rèm/nền. Drive `insets/vp905-img` update tại chỗ giữ file id, verify md5/size 31/31. File: IMG-013.webp, IMG-026.webp, IMG-043.webp, IMG-046.webp, IMG-047.webp, IMG-058.webp, IMG-073.webp, IMG-075.webp, IMG-077.webp, IMG-079.webp, IMG-127.webp, IMG-193.webp, IMG-223.webp, IMG-258.webp, IMG-274.webp, IMG-291.webp, IMG-292.webp, IMG-295.webp, IMG-311.webp, IMG-313.webp, IMG-318.webp, IMG-319.webp, IMG-345.webp, IMG-351.webp, IMG-371.webp, IMG-373.webp, IMG-383.webp, IMG-389.webp, IMG-415.webp, IMG-436.webp, IMG-437.webp.

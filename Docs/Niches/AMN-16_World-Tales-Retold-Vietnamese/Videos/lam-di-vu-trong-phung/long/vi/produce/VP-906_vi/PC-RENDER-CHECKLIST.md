@@ -106,3 +106,6 @@ theo vidkit; đừng burn thêm lớp phụ đề thứ hai.
 - Sửa nội dung/thoại/nhạc sau này: sửa script/asset PC trước, transform lại
   presentation sang VP-906 theo clip id, đừng sửa lệch hai timeline.
   Đổi voice file thì đo lại LUFS và cập nhật `gain_db` clip đó.
+
+
+> Cập nhật 2026-12-24: 31 IMG mặt/tay sần đã gen lại và update Drive tại chỗ (md5 mới trong insets-manifest.tsv). PC pull main mới nhất và tải lại các IMG này từ Drive trước render final; không dùng bản img cũ trên máy.
