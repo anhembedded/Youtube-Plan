@@ -15,7 +15,8 @@ except ImportError:
 from ..contracts.image_sampler import ImageSampler
 from ..models.camera import Crop
 from ..models.patch import ImagePatch
-from ..models.types import Frame, Picture
+from ..contracts.picture_reference import PictureReference
+from ..models.types import Colour, Picture
 from .padded_lanczos_sampler import MAX_REDUCE, PaddedLanczosSampler
 
 __all__ = ["CvCubicSampler", "CvLanczos4Sampler"]
@@ -38,10 +39,10 @@ class CvCubicSampler(ImageSampler):
         if max_cached < 1:
             raise ValueError("the sampler cache must hold at least one copy")
         self._max = max_cached
-        self._cache: OrderedDict[tuple, tuple[Picture, object]] = OrderedDict()
+        self._cache: OrderedDict[tuple, tuple[Picture | PictureReference, object]] = OrderedDict()
         self._fallback = PaddedLanczosSampler(max_cached) if cv2 is None or np is None else None
 
-    def _cached(self, picture: Picture, key: tuple, make) -> object:
+    def _cached(self, picture: Picture | PictureReference, key: tuple, make):
         full = (id(picture),) + key
         hit = self._cache.get(full)
         if hit is not None and hit[0] is picture:
@@ -59,19 +60,25 @@ class CvCubicSampler(ImageSampler):
         if self._fallback is not None:
             self._fallback.clear_cache()
 
-    def _array_of(self, picture: Picture, cache: bool = True) -> object:
-        if picture.array is not None:
-            return picture.array
+    def _array_and_backdrop(self, picture: Picture | PictureReference, cache: bool) -> tuple[object, Colour]:
+        if isinstance(picture, Picture) and picture.array is not None:
+            return picture.array, picture.backdrop
+
         def _make():
-            rgba = picture.image if picture.image.mode == "RGBA" else picture.image.convert("RGBA")
+            source = picture.resolve() if isinstance(picture, PictureReference) else picture
+            if source.array is not None:
+                return source.array, source.backdrop
+            image, backdrop = source.image, source.backdrop
+            rgba = image if image.mode == "RGBA" else image.convert("RGBA")
             if rgba.getchannel("A").getextrema()[0] == 255:
-                return np.asarray(rgba)
-            base = Image.new("RGBA", rgba.size, picture.backdrop + (255,))
+                return np.asarray(rgba), backdrop
+            base = Image.new("RGBA", rgba.size, backdrop + (255,))
             base.alpha_composite(rgba)
-            return np.asarray(base)
+            return np.asarray(base), backdrop
+
         return self._cached(picture, ("arr",), _make) if cache else _make()
 
-    def _sample_with(self, picture: Picture, crop: Crop, frame_size: tuple[int, int], cache: bool) -> ImagePatch:
+    def _sample_with(self, picture: Picture | PictureReference, crop: Crop, frame_size: tuple[int, int], cache: bool) -> ImagePatch:
         if cv2 is None or np is None or self._fallback is not None:
             if self._fallback is None:
                 self._fallback = PaddedLanczosSampler(self._max)
@@ -80,7 +87,7 @@ class CvCubicSampler(ImageSampler):
         k = 1
         while k < MAX_REDUCE and crop.width / w >= 3 * k:
             k *= 2
-        arr = self._array_of(picture, cache=cache)
+        arr, backdrop = self._array_and_backdrop(picture, cache)
         if k > 1 and min(arr.shape[1] // k, arr.shape[0] // k) >= 1:
             make_red = lambda: cv2.resize(arr, (arr.shape[1] // k, arr.shape[0] // k), interpolation=cv2.INTER_AREA)
             arr = self._cached(picture, ("red", k), make_red) if cache else make_red()
@@ -92,15 +99,15 @@ class CvCubicSampler(ImageSampler):
         matrix = np.array([[sx, 0.0, -(crop.left / k) * sx], [0.0, sy, -(crop.top / k) * sy]], dtype=np.float32)
         flags = cv2.INTER_CUBIC if self._fast else cv2.INTER_LANCZOS4
         res = cv2.warpAffine(arr, matrix, (w, h), flags=flags,
-                             borderMode=cv2.BORDER_CONSTANT, borderValue=picture.backdrop + (255,))
+                             borderMode=cv2.BORDER_CONSTANT, borderValue=backdrop + (255,))
         res[:, :, 3] = 255
         im = Image.fromarray(res, "RGBA")
         return ImagePatch(im, (0, 0), opaque=True, full_size=frame_size)
 
-    def sample(self, picture: Picture, crop: Crop, frame_size: tuple[int, int]) -> ImagePatch:
+    def sample(self, picture: Picture | PictureReference, crop: Crop, frame_size: tuple[int, int]) -> ImagePatch:
         return self._sample_with(picture, crop, frame_size, cache=True)
 
-    def sample_uncached(self, picture: Picture, crop: Crop, frame_size: tuple[int, int]) -> ImagePatch:
+    def sample_uncached(self, picture: Picture | PictureReference, crop: Crop, frame_size: tuple[int, int]) -> ImagePatch:
         return self._sample_with(picture, crop, frame_size, cache=False)
 
 

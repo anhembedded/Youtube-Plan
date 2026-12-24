@@ -9,7 +9,7 @@ from PIL import Image
 
 from vidkit.assets import ImageStore
 from vidkit.audio import SceneSpan
-from vidkit.core import Ctx, PillowCanvasFactory, Theme, VidkitError
+from vidkit.core import Crop, Ctx, CvCubicSampler, PaddedLanczosSampler, PillowCanvasFactory, Theme, VidkitError
 from vidkit.project.impl.file_picture import BoundedPictureCache, FilePicture
 from vidkit.project.impl.image_picture_sizer import ImagePictureSizer
 from vidkit.project.impl.numeric_moment_resolver import NumericMomentResolver
@@ -86,6 +86,25 @@ class TestTimelinePictures(unittest.TestCase):
             proj = project(Path(tmp))
             ref = FilePicture(proj.images / "a.png", (64, 64), BoundedPictureCache(ImageStore(), 1))
             self.assertIs(ref.resolve(), ref.resolve())
+
+    def test_regression_samplers_reuse_prepared_pixels_after_source_cache_eviction(self):
+        """VP-905 review: two overlapping video plates can exceed the decoded-image budget."""
+        with tempfile.TemporaryDirectory() as tmp:
+            proj = project(Path(tmp))
+            first_path, second_path = proj.images / "a.png", proj.images / "b.png"
+            Image.new("RGBA", (64, 64), (20, 40, 60, 160)).save(second_path)
+            for sampler in (CvCubicSampler(), PaddedLanczosSampler()):
+                with self.subTest(sampler=type(sampler).__name__):
+                    cache = BoundedPictureCache(ImageStore(), 64 * 64 * 4)
+                    refs = [FilePicture(path, (64, 64), cache) for path in (first_path, second_path)]
+                    for ref in refs:
+                        sampler.sample(ref, Crop(0, 0, 64), (32, 32))
+                    crop = Crop(-10, -10, 84)
+                    with patch("PIL.PngImagePlugin.PngImageFile.load", side_effect=AssertionError("pixel decode")):
+                        rendered = [sampler.sample(ref, crop, (32, 32)).tobytes() for ref in refs]
+                    expected = [sampler.sample_uncached(ImageStore().load(path), crop, (32, 32)).tobytes()
+                                for path in (first_path, second_path)]
+                    self.assertEqual(rendered, expected)
 
     def test_file_with_a_new_size_is_rejected_before_compositing(self):
         with tempfile.TemporaryDirectory() as tmp:

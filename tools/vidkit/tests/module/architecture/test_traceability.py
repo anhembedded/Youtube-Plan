@@ -56,6 +56,7 @@ class TestTraceability(unittest.TestCase):
 
 # VK-48: the known defects of video 07 (code rules section 4). A defect maps to its regression test, or to the epic that will add it (None as test).
 KNOWN_DEFECTS = {
+    "overlapping timeline plates were decoded again even when the sampler still held their prepared pixels (VP-905 review)": ("test_regression_samplers_reuse_prepared_pixels_after_source_cache_eviction", None),
     "VP-905 exhausted memory when the timeline inflated every picture before rendering and transported raster data to workers": ("test_regression_timeline_workers_draw_the_same_pixels_without_preloading", None),
     "a Matroska file of 1 frame a second was read as 2 fps and every `--draft-fps 1` build failed its own FACT-FPS check (EPIC-051C, 2026-12-16)": ("test_regression_probe_fps_mkv_1fps", None),
     "a polygon outline drawn on a tile cut in x as well as y differed by a pixel from Pillow's whole-frame outline (EPIC-052A review, 2026-12-18)": ("test_regression_polygon_outline_shifted_in_x_differs_in_pillow", None),

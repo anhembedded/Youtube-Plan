@@ -6,6 +6,7 @@ from abc import ABC, abstractmethod
 from ..models.camera import Crop
 from ..models.patch import ImagePatch
 from ..models.types import Picture
+from .picture_reference import PictureReference
 
 __all__ = ["ImageSampler"]
 
@@ -18,11 +19,11 @@ class ImageSampler(ABC):
     """
 
     @abstractmethod
-    def sample(self, picture: Picture, crop: Crop, frame_size: tuple[int, int]) -> ImagePatch:
+    def sample(self, picture: Picture | PictureReference, crop: Crop, frame_size: tuple[int, int]) -> ImagePatch:
         """An opaque ImagePatch of frame_size at (0, 0) with opaque=True. A picture with transparency is laid on its backdrop colour; what lies outside the picture is the
         backdrop colour. The result depends only on the arguments, never on earlier calls (VK-01)."""
 
-    def sample_uncached(self, picture: Picture, crop: Crop, frame_size: tuple[int, int]) -> ImagePatch:
+    def sample_uncached(self, picture: Picture | PictureReference, crop: Crop, frame_size: tuple[int, int]) -> ImagePatch:
         """Like `sample`, without inserting transient frames (e.g. FX-17) into the sampler's cache (PRB-15, EPIC-016I)."""
         return self.sample(picture, crop, frame_size)
 
