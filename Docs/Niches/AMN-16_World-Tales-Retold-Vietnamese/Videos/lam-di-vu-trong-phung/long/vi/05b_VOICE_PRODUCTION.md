@@ -63,7 +63,7 @@ TTS text khớp script canonical; tag chỉ ở đầu câu khi đổi cách di�
 ```
 **`T002`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,6 s) -> `voice/T002_narrator_sc01.wav`
 ```text
-[measured] Đây là cuốn vở một cô gái nhà lành viết ở một ngôi nhà trên phố đèn đỏ. Đọc hết, bạn sẽ phải chọn: lỗi ở cô ấy, hay ở tất cả những người từng dạy cô ấy phải ngoan?
+[measured] Đây là cuốn nhật ký một cô gái nhà lành viết ở một ngôi nhà trên phố đèn đỏ. Đọc hết, bạn sẽ phải chọn: lỗi ở cô ấy, hay ở tất cả những người từng dạy cô ấy phải ngoan?
 ```
 **`T003`** (`QUÝ` · THOẠI · 3/3 · nghỉ 0,45 s) -> `voice/T003_quy_sc01.wav`
 ```text
@@ -91,7 +91,7 @@ Ai đã đẩy em ra nông nỗi này?
 ```
 **`T008`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T008_narrator_sc02.wav`
 ```text
-Quý hỏi như thể chỉ có một thủ phạm. Huyền không đáp. Cô quay vào trong, đặt lên bàn một cuốn vở học trò đã sờn gáy.
+Quý hỏi như thể chỉ có một thủ phạm. Huyền không đáp. Cô quay vào trong, đặt lên bàn một cuốn nhật ký đã sờn gáy.
 ```
 **`T009`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T009_narrator_sc02.wav`
 ```text
@@ -111,7 +111,7 @@ Cả câu chuyện đời cô nằm trong đó — cũng chính là cuốn tiể
 ```
 **`T012`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T012_narrator_sc03.wav`
 ```text
-[measured] Câu hỏi mẹ không trả lời năm ấy, mười năm sau bà chủ ngôi nhà ở phố đèn đỏ sẽ trả lời thay. Nhưng trước hết, lật trang đầu tiên: Huyền của những năm áo dài trắng đi học.
+[measured] Vậy thì đừng đọc từ đoạn giữa nữa. Lật lại trang đầu tiên — Huyền của những năm áo dài trắng đi học.
 ```
 **`T013`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T013_narrator_sc03.wav`
 ```text
@@ -391,7 +391,7 @@ Này, bạn nghe có quen không? Thời nay người ta cũng vậy thôi, hỏ
 ```
 **`T070`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T070_narrator_sc15.wav`
 ```text
-Một đêm mưa, cả nhà đi vắng. Mưa gõ lên mái ngói như ai gõ cửa không ngừng, hành lang tối chỉ còn ánh đèn dầu hắt ra từ phòng sách, vàng và run. Huyền đứng ngoài cửa rất lâu, áo dài mỏng thấm hơi lạnh, tay chạm vào khung cửa rồi lại rụt về. Bên trong, tiếng lật sách bỗng dừng. Lưu cũng không ngủ được. Anh mở cửa, hai người đứng nhìn nhau qua ngưỡng cửa, khoảng cách chỉ một bước chân mà như cả lễ giáo đứng giữa. Họ nói những câu không đầu không cuối, càng nói càng nhỏ. Tay Lưu khẽ chạm vào cổ tay Huyền, chỗ mạch đập nhanh đến mức anh cảm nhận được. Cô không rụt lại. Hơi ấm từ bàn tay anh lan chậm, đối lập với hơi lạnh mưa ngoài hiên. Huyền ngẩng lên, môi son còn nguyên từ buổi chiều, ánh đèn dầu lướt trên cổ cô, trên đường cong eo thon dưới lớp áo mỏng. Lưu nhìn cô như nhìn một trang sách mình không dám lật, mà cũng không nỡ gấp lại. Ngoài kia mưa lớn hơn, đèn cháy thấp dần, bóng hai người trên vách chậm rãi nhập làm một. Rồi trong cuốn vở của Huyền, chỗ ấy bỏ trống. Không một chữ nào được ghi tiếp.
+Một đêm mưa, cả nhà đi vắng. Mưa gõ lên mái ngói như ai gõ cửa không ngừng, hành lang tối chỉ còn ánh đèn dầu hắt ra từ phòng sách, vàng và run. Huyền đứng ngoài cửa rất lâu, áo dài mỏng thấm hơi lạnh, tay chạm vào khung cửa rồi lại rụt về. Bên trong, tiếng lật sách bỗng dừng. Lưu cũng không ngủ được. Anh mở cửa, hai người đứng nhìn nhau qua ngưỡng cửa, khoảng cách chỉ một bước chân mà như cả lễ giáo đứng giữa. Họ nói những câu không đầu không cuối, càng nói càng nhỏ. Tay Lưu khẽ chạm vào cổ tay Huyền, chỗ mạch đập nhanh đến mức anh cảm nhận được. Cô không rụt lại. Hơi ấm từ bàn tay anh lan chậm, đối lập với hơi lạnh mưa ngoài hiên. Huyền ngẩng lên, môi son còn nguyên từ buổi chiều, ánh đèn dầu lướt trên cổ cô, trên đường cong eo thon dưới lớp áo mỏng. Lưu nhìn cô như nhìn một trang sách mình không dám lật, mà cũng không nỡ gấp lại. Ngoài kia mưa lớn hơn, đèn cháy thấp dần, bóng hai người trên vách chậm rãi nhập làm một. Rồi trong cuốn nhật ký của Huyền, chỗ ấy bỏ trống. Không một chữ nào được ghi tiếp.
 ```
 
 ### `SC-16` — Vượt ranh giới · `T071–T073`
@@ -399,7 +399,7 @@ Một đêm mưa, cả nhà đi vắng. Mưa gõ lên mái ngói như ai gõ c�
 - **Cấm lặp:** Không đọc như thắng lợi hay sa ngã.
 **`T071`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T071_narrator_sc16.wav`
 ```text
-Trong cuốn vở, Huyền bỏ trống nửa trang cho đêm ấy. Nửa trang trắng, không một chữ. Chuyện của hai người, cô không viết chi tiết, và tôi cũng không kể thêm. Có những đêm, sự im lặng là cách kể trung thực nhất.
+Trong cuốn nhật ký, Huyền bỏ trống nửa trang cho đêm ấy. Nửa trang trắng, không một chữ. Chuyện của hai người, cô không viết chi tiết, và tôi cũng không kể thêm. Có những đêm, sự im lặng là cách kể trung thực nhất.
 ```
 **`T072`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T072_narrator_sc16.wav`
 ```text
@@ -707,7 +707,7 @@ Huyền nhận quà, nhận vòng ngọc, nhận những buổi hẹn sau rèm r
 ```
 **`T134`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T134_narrator_sc30.wav`
 ```text
-Cô viết câu ấy vào lề cuốn vở rồi gạch đi, gạch mạnh đến rách giấy. Chưa kịp tự trả lời, thì ngoài cổng đã có tiếng ô tô phanh gấp, tiếng Kim quát tháo vọng vào sân. Chuyện vỡ lở rồi.
+Cô viết câu ấy vào lề cuốn nhật ký rồi gạch đi, gạch mạnh đến rách giấy. Chưa kịp tự trả lời, thì ngoài cổng đã có tiếng ô tô phanh gấp, tiếng Kim quát tháo vọng vào sân. Chuyện vỡ lở rồi.
 ```
 
 ### `SC-31` — Dấu hiệu bị phát hiện · `T135–T138`
@@ -983,7 +983,7 @@ Bà chủ chấm mực, viết một cái tên khác, nét bút chậm rãi, m�
 - **Cấm lặp:** Cấm hài, cấm gợi dục trực diện; gợi cảm chỉ trang phục/ánh mắt.
 **`T184`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 1,6 s) -> `voice/T184_narrator_sc45.wav`
 ```text
-[sober] Đêm đầu tiên dưới ánh đèn đỏ, Huyền mặc bộ áo dài mới ôm lấy eo thon, môi son đỏ, tóc uốn ôm vai, đứng trước gương mà không dám nhìn thẳng vào mắt mình. Tiếng nhạc vọng từ phòng khách, tiếng ly chạm, tiếng cười đàn ông. Cô mở trang sau của cuốn vở học trò cũ, viết vỏn vẹn một dòng: hôm nay tôi không soi gương.
+[sober] Đêm đầu tiên dưới ánh đèn đỏ, Huyền mặc bộ áo dài mới ôm lấy eo thon, môi son đỏ, tóc uốn ôm vai, đứng trước gương mà không dám nhìn thẳng vào mắt mình. Tiếng nhạc vọng từ phòng khách, tiếng ly chạm, tiếng cười đàn ông. Cô mở trang sau của cuốn nhật ký cũ, viết vỏn vẹn một dòng: hôm nay tôi không soi gương.
 ```
 
 ### `SC-46` — Khách đủ hạng · `T185–T189`
@@ -1086,12 +1086,12 @@ Trở về căn phòng nhỏ, Huyền mở đáy rương ra, vẫn còn chiếc 
 Cô tự cười, mắt ướt: "Mặc không vừa nữa. Vứt thì không nỡ."
 ```
 
-### `SC-52` — Cuốn vở bắt đầu · `T204–T205`
+### `SC-52` — Cuốn nhật ký bắt đầu · `T204–T205`
 - **Đạo diễn giọng:** Chậm; T205 measured, chữ rõ không run.
 - **Cấm lặp:** Không đọc như tuyên ngôn lớn; ý chí sáng lên nhỏ.
 **`T204`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T204_narrator_sc52.wav`
 ```text
-Đêm mưa ấy, Huyền ngồi bên đèn dầu leo lét, gạt sang một bên mấy dòng rời rạc cũ, lật những trang giấy còn trắng tinh ở đầu cuốn vở để viết lại trọn đời mình theo đúng thứ tự. Ngoài kia mưa gõ trên mái tôn, trong này ngòi bút run run trên giấy.
+Đêm mưa ấy, Huyền ngồi bên đèn dầu leo lét, gạt sang một bên mấy dòng rời rạc cũ, lật những trang giấy còn trắng tinh ở đầu cuốn nhật ký để viết lại trọn đời mình theo đúng thứ tự. Ngoài kia mưa gõ trên mái tôn, trong này ngòi bút run run trên giấy.
 ```
 **`T205`** (`HUYỀN` · ĐỌC VỞ · 1/3 · nghỉ 0,85 s) -> `voice/T205_huyen_sc52.wav`
 ```text
@@ -1123,7 +1123,7 @@ Cô viết liền mười bảy đêm dưới ngọn đèn dầu leo lét, mắt
 - **Cấm lặp:** Không lặp hook bằng cảm xúc thừa.
 **`T210`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T210_narrator_sc54.wav`
 ```text
-[sober] Và đó là cuốn vở mà đêm ấy, trong căn phòng ngập ánh đèn đỏ, Huyền đặt thẳng vào tay tôi. Áo dài ôm eo, son đỏ, ánh mắt khô và thẳng như lúc đầu. Tay cô run, nhưng mắt thì không khóc. Quý đứng bên cạnh, mũ cầm trong tay, không nói được câu nào.
+[sober] Và đó là cuốn nhật ký mà đêm ấy, trong căn phòng ngập ánh đèn đỏ, Huyền đặt thẳng vào tay tôi. Áo dài ôm eo, son đỏ, ánh mắt khô và thẳng như lúc đầu. Tay cô run, nhưng mắt thì không khóc. Quý đứng bên cạnh, mũ cầm trong tay, không nói được câu nào.
 ```
 
 ### `SC-55` — Lời Huyền gửi lại · `T211–T213`
@@ -1163,7 +1163,7 @@ Cô viết liền mười bảy đêm dưới ngọn đèn dầu leo lét, mắt
 - **Cấm lặp:** Im lặng 1,5s là diễn xuất.
 **`T217`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 1,5 s) -> `voice/T217_narrator_sc57.wav`
 ```text
-[sober] Quý đứng lặng, chẳng buồn nhặt chiếc mũ dưới đất. Tôi ôm cuốn vở bằng cả hai tay, nặng như ôm cả một đời người, rồi hai đứa lẳng lặng bước ra, không ai nói thêm câu nào.
+[sober] Quý đứng lặng, chẳng buồn nhặt chiếc mũ dưới đất. Tôi ôm cuốn nhật ký bằng cả hai tay, nặng như ôm cả một đời người, rồi hai đứa lẳng lặng bước ra, không ai nói thêm câu nào.
 ```
 
 ### `SC-58` — Đêm mưa phố vắng · `T218`
@@ -1171,10 +1171,10 @@ Cô viết liền mười bảy đêm dưới ngọn đèn dầu leo lét, mắt
 - **Cấm lặp:** Không kết tội bằng hình ảnh.
 **`T218`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,85 s) -> `voice/T218_narrator_sc58.wav`
 ```text
-[sober] Cánh cửa gỗ khép lại sau lưng chúng tôi, tiếng then cài khô khốc. Ánh đèn đỏ vẫn hắt ra mặt đường ướt, mưa rơi đều đều. Huyền ở lại bên trong, với cuốn vở đã trao đi, và một cái tên không ai gọi nữa.
+[sober] Cánh cửa gỗ khép lại sau lưng chúng tôi, tiếng then cài khô khốc. Ánh đèn đỏ vẫn hắt ra mặt đường ướt, mưa rơi đều đều. Huyền ở lại bên trong, với cuốn nhật ký đã trao đi, và một cái tên không ai gọi nữa.
 ```
 
-### `SC-59` — Trang vở cuối · `T219–T220`
+### `SC-59` — Trang nhật ký cuối · `T219–T220`
 - **Đạo diễn giọng:** Measured đọc vở; mực nhòe chỉ hình, giọng rõ.
 - **Cấm lặp:** Cùng tông T010 nhưng chậm hơn, thức tỉnh.
 **`T219`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T219_narrator_sc59.wav`
@@ -1191,7 +1191,7 @@ Về đến nhà, đèn dầu thắp lên, tôi mở tới dòng chữ cuối c�
 - **Cấm lặp:** Chua nhẹ, không mỉa quá.
 **`T221`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T221_narrator_sc60.wav`
 ```text
-Ngoài phố trời vừa hửng sáng, sương mỏng trên mặt hồ, xe kéo lại chạy lóc cóc, hàng phở bốc khói, bao người lương thiện lại bắt đầu một ngày sạch sẽ và bận rộn, như thể đêm qua chẳng có chuyện gì. Chỉ có tôi và Quý đi ngược dòng người, tay ôm cuốn vở, lòng nặng trĩu.
+Ngoài phố trời vừa hửng sáng, sương mỏng trên mặt hồ, xe kéo lại chạy lóc cóc, hàng phở bốc khói, bao người lương thiện lại bắt đầu một ngày sạch sẽ và bận rộn, như thể đêm qua chẳng có chuyện gì. Chỉ có tôi và Quý đi ngược dòng người, tay ôm cuốn nhật ký, lòng nặng trĩu.
 ```
 
 ### `SC-61` — Thẻ đúc kết · `T222–T226`
@@ -1199,7 +1199,7 @@ Ngoài phố trời vừa hửng sáng, sương mỏng trên mặt hồ, xe kéo
 - **Cấm lặp:** Liệt kê ngắt rõ; không trả lời thay khán giả.
 **`T222`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T222_narrator_sc61.wav`
 ```text
-[measured] Bốn chặng đời trong cuốn vở khép lại thành một vòng tròn: một đứa trẻ hỏi mà không ai đáp, một cô gái được dạy phải ngoan, mà không ai dạy cách sống.
+[measured] Bốn chặng đời trong cuốn nhật ký khép lại thành một vòng tròn: một đứa trẻ hỏi mà không ai đáp, một cô gái được dạy phải ngoan, mà không ai dạy cách sống.
 ```
 **`T223`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T223_narrator_sc61.wav`
 ```text

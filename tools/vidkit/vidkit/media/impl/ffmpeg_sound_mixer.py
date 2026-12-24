@@ -60,8 +60,22 @@ class FfmpegSoundMixer(SoundMixer):
             return subprocess.run(cmd, capture_output=True, text=True)
         idx, script = cmd.index("-filter_complex"), out.with_suffix(".fc")
         script.write_text(cmd[idx + 1], encoding="utf-8")
+        head = list(cmd[:idx])
+        # Windows CreateProcess caps argv at ~32k chars: shorten -i paths via common cwd
+        cwd = None
+        i_idxs = [i + 1 for i in range(len(head) - 1) if head[i] == "-i" and head[i + 1] != "anullsrc=" + head[i + 1].split("=", 1)[-1] and not head[i + 1].startswith("anullsrc=")]
+        resolved = [Path(head[idx]).resolve() for idx in i_idxs]
+        if resolved:
+            import os
+            common = Path(os.path.commonpath([str(p.parent) for p in resolved]))
+            for j, rp in zip(i_idxs, resolved):
+                head[j] = Path(os.path.relpath(rp, common)).as_posix()
+            cwd = str(common)
+        tail = list(cmd[idx + 2:])
+        if tail:
+            tail[-1] = out.resolve().as_posix()
         try:
-            return subprocess.run(cmd[:idx] + ["-/filter_complex", script.as_posix()] + cmd[idx + 2:], capture_output=True, text=True)
+            return subprocess.run(head + ["-/filter_complex", script.resolve().as_posix()] + tail, cwd=cwd, capture_output=True, text=True)
         finally:
             script.unlink(missing_ok=True)
 

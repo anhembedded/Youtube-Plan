@@ -41,7 +41,7 @@
 - **Lời dẫn `T001` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
   > Đừng kết tội em khi chưa đọc hết. Đó là câu đầu tiên Huyền nói với chúng tôi, trong căn phòng ngập ánh đèn đỏ, áo dài ôm eo, son đỏ, ánh mắt khô và thẳng đến mức Quý đánh rơi cả chiếc mũ.
 - **Lời dẫn `T002` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,6 s)
-  > Đây là cuốn vở một cô gái nhà lành viết ở một ngôi nhà trên phố đèn đỏ. Đọc hết, bạn sẽ phải chọn: lỗi ở cô ấy, hay ở tất cả những người từng dạy cô ấy phải ngoan?
+  > Đây là cuốn nhật ký một cô gái nhà lành viết ở một ngôi nhà trên phố đèn đỏ. Đọc hết, bạn sẽ phải chọn: lỗi ở cô ấy, hay ở tất cả những người từng dạy cô ấy phải ngoan?
 - **Lời dẫn `T003` · QUÝ** (`THOẠI` · 3/3 · nghỉ 0,45 s)
   > Huyền?
 - **Lời dẫn `T004` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,85 s)
@@ -58,7 +58,7 @@
 - **Lời dẫn `T007` · QUÝ** (`THOẠI` · 2/3 · nghỉ 0,45 s)
   > Ai đã đẩy em ra nông nỗi này?
 - **Lời dẫn `T008` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Quý hỏi như thể chỉ có một thủ phạm. Huyền không đáp. Cô quay vào trong, đặt lên bàn một cuốn vở học trò đã sờn gáy.
+  > Quý hỏi như thể chỉ có một thủ phạm. Huyền không đáp. Cô quay vào trong, đặt lên bàn một cuốn nhật ký đã sờn gáy.
 - **Lời dẫn `T009` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
   > Cả câu chuyện đời cô nằm trong đó — cũng chính là cuốn tiểu thuyết Làm Đĩ mà nhà văn Vũ Trọng Phụng đăng báo năm một chín ba sáu, in sách năm một chín ba chín.
 
@@ -71,7 +71,7 @@
 - **Lời dẫn `T011` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,85 s)
   > Này, dừng lại một chút — bạn có thấy câu đó quen không? Bây giờ cũng thế thôi: một nửa sự thật chỉ đủ để ta yên tâm phán xét, chứ chưa bao giờ là sự thật.
 - **Lời dẫn `T012` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Câu hỏi mẹ không trả lời năm ấy, mười năm sau bà chủ ngôi nhà ở phố đèn đỏ sẽ trả lời thay. Nhưng trước hết, lật trang đầu tiên: Huyền của những năm áo dài trắng đi học.
+  > Vậy thì đừng đọc từ đoạn giữa nữa. Lật lại trang đầu tiên — Huyền của những năm áo dài trắng đi học.
 - **Lời dẫn `T013` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
   > Cả lớp năm ấy có một quy luật ngầm: Huyền cứ ngẩng lên là mấy ông bàn sau tự động biến thành thi sĩ. Simp từ thời chưa có chữ simp.
 - **Lời dẫn `T014` · QUÝ** (`THOẠI` · 3/3 · nghỉ 0,45 s)
@@ -247,14 +247,14 @@
 - **Lời dẫn `T069` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
   > Này, bạn nghe có quen không? Thời nay người ta cũng vậy thôi, hỏi nhà đâu, xe đâu, lương bao nhiêu, hỏi xong mới nhớ chưa hỏi có thương nhau không. Còn họ, họ tưởng tình cảm chân thành là đủ để bước qua mọi rào cản.
 - **Lời dẫn `T070` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Một đêm mưa, cả nhà đi vắng. Mưa gõ lên mái ngói như ai gõ cửa không ngừng, hành lang tối chỉ còn ánh đèn dầu hắt ra từ phòng sách, vàng và run. Huyền đứng ngoài cửa rất lâu, áo dài mỏng thấm hơi lạnh, tay chạm vào khung cửa rồi lại rụt về. Bên trong, tiếng lật sách bỗng dừng. Lưu cũng không ngủ được. Anh mở cửa, hai người đứng nhìn nhau qua ngưỡng cửa, khoảng cách chỉ một bước chân mà như cả lễ giáo đứng giữa. Họ nói những câu không đầu không cuối, càng nói càng nhỏ. Tay Lưu khẽ chạm vào cổ tay Huyền, chỗ mạch đập nhanh đến mức anh cảm nhận được. Cô không rụt lại. Hơi ấm từ bàn tay anh lan chậm, đối lập với hơi lạnh mưa ngoài hiên. Huyền ngẩng lên, môi son còn nguyên từ buổi chiều, ánh đèn dầu lướt trên cổ cô, trên đường cong eo thon dưới lớp áo mỏng. Lưu nhìn cô như nhìn một trang sách mình không dám lật, mà cũng không nỡ gấp lại. Ngoài kia mưa lớn hơn, đèn cháy thấp dần, bóng hai người trên vách chậm rãi nhập làm một. Rồi trong cuốn vở của Huyền, chỗ ấy bỏ trống. Không một chữ nào được ghi tiếp.
+  > Một đêm mưa, cả nhà đi vắng. Mưa gõ lên mái ngói như ai gõ cửa không ngừng, hành lang tối chỉ còn ánh đèn dầu hắt ra từ phòng sách, vàng và run. Huyền đứng ngoài cửa rất lâu, áo dài mỏng thấm hơi lạnh, tay chạm vào khung cửa rồi lại rụt về. Bên trong, tiếng lật sách bỗng dừng. Lưu cũng không ngủ được. Anh mở cửa, hai người đứng nhìn nhau qua ngưỡng cửa, khoảng cách chỉ một bước chân mà như cả lễ giáo đứng giữa. Họ nói những câu không đầu không cuối, càng nói càng nhỏ. Tay Lưu khẽ chạm vào cổ tay Huyền, chỗ mạch đập nhanh đến mức anh cảm nhận được. Cô không rụt lại. Hơi ấm từ bàn tay anh lan chậm, đối lập với hơi lạnh mưa ngoài hiên. Huyền ngẩng lên, môi son còn nguyên từ buổi chiều, ánh đèn dầu lướt trên cổ cô, trên đường cong eo thon dưới lớp áo mỏng. Lưu nhìn cô như nhìn một trang sách mình không dám lật, mà cũng không nỡ gấp lại. Ngoài kia mưa lớn hơn, đèn cháy thấp dần, bóng hai người trên vách chậm rãi nhập làm một. Rồi trong cuốn nhật ký của Huyền, chỗ ấy bỏ trống. Không một chữ nào được ghi tiếp.
 
 ## Cảnh 16 — Vượt ranh giới
 
 - **Bối cảnh:** cửa khép, rồi nắng sớm. **Hình dọc:** `canh-doc-16.webp`
 - **Diễn xuất:** Điềm tĩnh, tôn trọng nhân vật.
 - **Lời dẫn `T071` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Trong cuốn vở, Huyền bỏ trống nửa trang cho đêm ấy. Nửa trang trắng, không một chữ. Chuyện của hai người, cô không viết chi tiết, và tôi cũng không kể thêm. Có những đêm, sự im lặng là cách kể trung thực nhất.
+  > Trong cuốn nhật ký, Huyền bỏ trống nửa trang cho đêm ấy. Nửa trang trắng, không một chữ. Chuyện của hai người, cô không viết chi tiết, và tôi cũng không kể thêm. Có những đêm, sự im lặng là cách kể trung thực nhất.
 - **Lời dẫn `T072` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
   > Chỉ biết sáng hôm sau, mưa tạnh, ánh nắng chiếu qua khe cửa lên vai Huyền, lên mái tóc còn rối, lên cuốn sách sờn gáy nằm nghiêng trên bàn. Cô soi gương, vẫn gương mặt ấy, vẫn đôi mắt ấy, mà như có một cánh cửa trong lòng đã khép lại sau lưng, và một cánh cửa khác vừa mở ra trước mặt. Nắng vẫn như mọi ngày, chỉ có cô gái nhìn nắng là không còn là cô gái hôm qua nữa.
 - **Lời dẫn `T073` · HUYỀN** (`THOẠI` · 1/3 · nghỉ 0,85 s)
@@ -383,7 +383,7 @@
 - **Lời dẫn `T112` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,45 s)
   > Anh ta giới thiệu vợ theo đúng thứ tự người ta giới thiệu ô tô: dáng trước, máy sau. Huyền đứng cười trong chiếc áo dài ôm lấy eo thon, cổ áo hở vừa đủ để ánh đèn chùm lướt trên làn da trắng, môi đỏ, tóc uốn ôm lấy vai. Cả phòng đàn ông đều nhìn, có người quên cả nâng ly. Cô cầm ly rượu mà ngón tay lạnh ngắt. Được khen đẹp mà như bị đem ra đấu giá. Kim nói vậy thì cứ ok đi, cả phòng gật gù, không ai hỏi Huyền có ok không.
 - **Lời dẫn `T113` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Nhưng giữa đám khách ồn ào ấy, cửa bỗng mở, một người đàn ông bước vào, vest cắt khéo, giày bóng, ánh mắt chậm rãi quét khắp phòng rồi dừng lại ở Huyền lâu hơn mức lịch sự. Kim lập tức hạ giọng cung kính hẳn đi, như học trò gặp thầy.
+  > Nhưng giữa đám khách ồn ào ấy, cửa bỗng mở, một người đàn ông bước vào, vét cắt khéo, giày bóng, ánh mắt chậm rãi quét khắp phòng rồi dừng lại ở Huyền lâu hơn mức lịch sự. Kim lập tức hạ giọng cung kính hẳn đi, như học trò gặp thầy.
 
 ## Cảnh 26 — Tân xuất hiện
 
@@ -450,7 +450,7 @@
 - **Lời dẫn `T133` · HUYỀN** (`SUY NGHĨ` · 1/3 · nghỉ 0,45 s)
   > Đêm về, ngồi trước gương tháo vòng ngọc, cô bỗng hỏi mình: "Mình đang trả thù anh ấy, hay đang tự lừa mình?"
 - **Lời dẫn `T134` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Cô viết câu ấy vào lề cuốn vở rồi gạch đi, gạch mạnh đến rách giấy. Chưa kịp tự trả lời, thì ngoài cổng đã có tiếng ô tô phanh gấp, tiếng Kim quát tháo vọng vào sân. Chuyện vỡ lở rồi.
+  > Cô viết câu ấy vào lề cuốn nhật ký rồi gạch đi, gạch mạnh đến rách giấy. Chưa kịp tự trả lời, thì ngoài cổng đã có tiếng ô tô phanh gấp, tiếng Kim quát tháo vọng vào sân. Chuyện vỡ lở rồi.
 
 ## Cảnh 31 — Dấu hiệu bị phát hiện
 
@@ -633,7 +633,7 @@
 - **Bối cảnh:** phòng nhỏ, đèn đỏ. **Hình dọc:** `canh-doc-45.webp`
 - **Diễn xuất:** [NO-HUMOR] Rất chậm.
 - **Lời dẫn `T184` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 1,6 s)
-  > Đêm đầu tiên dưới ánh đèn đỏ, Huyền mặc bộ áo dài mới ôm lấy eo thon, môi son đỏ, tóc uốn ôm vai, đứng trước gương mà không dám nhìn thẳng vào mắt mình. Tiếng nhạc vọng từ phòng khách, tiếng ly chạm, tiếng cười đàn ông. Cô mở trang sau của cuốn vở học trò cũ, viết vỏn vẹn một dòng: hôm nay tôi không soi gương.
+  > Đêm đầu tiên dưới ánh đèn đỏ, Huyền mặc bộ áo dài mới ôm lấy eo thon, môi son đỏ, tóc uốn ôm vai, đứng trước gương mà không dám nhìn thẳng vào mắt mình. Tiếng nhạc vọng từ phòng khách, tiếng ly chạm, tiếng cười đàn ông. Cô mở trang sau của cuốn nhật ký cũ, viết vỏn vẹn một dòng: hôm nay tôi không soi gương.
 
 ## Cảnh 46 — Khách đủ hạng
 
@@ -703,12 +703,12 @@
 - **Lời dẫn `T203` · HUYỀN** (`THOẠI` · 2/3 · nghỉ 0,85 s)
   > Cô tự cười, mắt ướt: "Mặc không vừa nữa. Vứt thì không nỡ."
 
-## Cảnh 52 — Cuốn vở bắt đầu
+## Cảnh 52 — Cuốn nhật ký bắt đầu
 
 - **Bối cảnh:** đèn dầu, mưa, vở học trò. **Hình dọc:** `canh-doc-52.webp`
 - **Diễn xuất:** Chậm, sáng lên một ý chí.
 - **Lời dẫn `T204` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Đêm mưa ấy, Huyền ngồi bên đèn dầu leo lét, gạt sang một bên mấy dòng rời rạc cũ, lật những trang giấy còn trắng tinh ở đầu cuốn vở để viết lại trọn đời mình theo đúng thứ tự. Ngoài kia mưa gõ trên mái tôn, trong này ngòi bút run run trên giấy.
+  > Đêm mưa ấy, Huyền ngồi bên đèn dầu leo lét, gạt sang một bên mấy dòng rời rạc cũ, lật những trang giấy còn trắng tinh ở đầu cuốn nhật ký để viết lại trọn đời mình theo đúng thứ tự. Ngoài kia mưa gõ trên mái tôn, trong này ngòi bút run run trên giấy.
 - **Lời dẫn `T205` · HUYỀN** (`ĐỌC VỞ` · 1/3 · nghỉ 0,85 s)
   > Cô viết dòng đầu tiên, chữ rõ ràng, không run nữa: "Tôi tên là Huyền. Tôi viết tên thật, lần này thôi. Vì ngoài kia, không ai còn gọi tôi bằng cái tên ấy."
 
@@ -730,7 +730,7 @@
 - **Bối cảnh:** phòng nhỏ, ba người. **Hình dọc:** `canh-doc-54.webp`
 - **Diễn xuất:** Trở lại đêm mở khung, trầm.
 - **Lời dẫn `T210` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Và đó là cuốn vở mà đêm ấy, trong căn phòng ngập ánh đèn đỏ, Huyền đặt thẳng vào tay tôi. Áo dài ôm eo, son đỏ, ánh mắt khô và thẳng như lúc đầu. Tay cô run, nhưng mắt thì không khóc. Quý đứng bên cạnh, mũ cầm trong tay, không nói được câu nào.
+  > Và đó là cuốn nhật ký mà đêm ấy, trong căn phòng ngập ánh đèn đỏ, Huyền đặt thẳng vào tay tôi. Áo dài ôm eo, son đỏ, ánh mắt khô và thẳng như lúc đầu. Tay cô run, nhưng mắt thì không khóc. Quý đứng bên cạnh, mũ cầm trong tay, không nói được câu nào.
 
 ## Cảnh 55 — Lời Huyền gửi lại
 
@@ -759,16 +759,16 @@
 - **Bối cảnh:** tay người kể giữ vở. **Hình dọc:** `canh-doc-57.webp`
 - **Diễn xuất:** Lặng, nặng.
 - **Lời dẫn `T217` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 1,5 s)
-  > Quý đứng lặng, chẳng buồn nhặt chiếc mũ dưới đất. Tôi ôm cuốn vở bằng cả hai tay, nặng như ôm cả một đời người, rồi hai đứa lẳng lặng bước ra, không ai nói thêm câu nào.
+  > Quý đứng lặng, chẳng buồn nhặt chiếc mũ dưới đất. Tôi ôm cuốn nhật ký bằng cả hai tay, nặng như ôm cả một đời người, rồi hai đứa lẳng lặng bước ra, không ai nói thêm câu nào.
 
 ## Cảnh 58 — Đêm mưa phố vắng
 
 - **Bối cảnh:** phố mưa, cửa đèn đỏ khép. **Hình dọc:** `canh-doc-61.webp`
 - **Diễn xuất:** Chậm, hình ảnh cuối về Huyền.
 - **Lời dẫn `T218` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,85 s)
-  > Cánh cửa gỗ khép lại sau lưng chúng tôi, tiếng then cài khô khốc. Ánh đèn đỏ vẫn hắt ra mặt đường ướt, mưa rơi đều đều. Huyền ở lại bên trong, với cuốn vở đã trao đi, và một cái tên không ai gọi nữa.
+  > Cánh cửa gỗ khép lại sau lưng chúng tôi, tiếng then cài khô khốc. Ánh đèn đỏ vẫn hắt ra mặt đường ướt, mưa rơi đều đều. Huyền ở lại bên trong, với cuốn nhật ký đã trao đi, và một cái tên không ai gọi nữa.
 
-## Cảnh 59 — Trang vở cuối
+## Cảnh 59 — Trang nhật ký cuối
 
 - **Bối cảnh:** trang vở cuối. **Hình dọc:** `canh-doc-62.webp`
 - **Diễn xuất:** Đọc chậm, vang nhẹ lời dặn cuối cùng.
@@ -782,14 +782,14 @@
 - **Bối cảnh:** phố Hà Nội bình minh. **Hình dọc:** `canh-doc-63.webp`
 - **Diễn xuất:** Sáng, chua nhẹ.
 - **Lời dẫn `T221` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,85 s)
-  > Ngoài phố trời vừa hửng sáng, sương mỏng trên mặt hồ, xe kéo lại chạy lóc cóc, hàng phở bốc khói, bao người lương thiện lại bắt đầu một ngày sạch sẽ và bận rộn, như thể đêm qua chẳng có chuyện gì. Chỉ có tôi và Quý đi ngược dòng người, tay ôm cuốn vở, lòng nặng trĩu.
+  > Ngoài phố trời vừa hửng sáng, sương mỏng trên mặt hồ, xe kéo lại chạy lóc cóc, hàng phở bốc khói, bao người lương thiện lại bắt đầu một ngày sạch sẽ và bận rộn, như thể đêm qua chẳng có chuyện gì. Chỉ có tôi và Quý đi ngược dòng người, tay ôm cuốn nhật ký, lòng nặng trĩu.
 
 ## Cảnh 61 — Thẻ đúc kết
 
 - **Bối cảnh:** thẻ tổng kết. **Hình dọc:** `canh-doc-58.webp`
 - **Diễn xuất:** Liệt kê có ngắt, không kết tội.
 - **Lời dẫn `T222` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
-  > Bốn chặng đời trong cuốn vở khép lại thành một vòng tròn: một đứa trẻ hỏi mà không ai đáp, một cô gái được dạy phải ngoan, mà không ai dạy cách sống.
+  > Bốn chặng đời trong cuốn nhật ký khép lại thành một vòng tròn: một đứa trẻ hỏi mà không ai đáp, một cô gái được dạy phải ngoan, mà không ai dạy cách sống.
 - **Lời dẫn `T223` · NGƯỜI DẪN** (`DẪN` · 1/3 · nghỉ 0,45 s)
   > Một người vợ bị chồng đẩy ra tiếp khách, rồi một người đàn bà bị khóa chân bằng cuốn sổ nợ.
 - **Lời dẫn `T224` · NGƯỜI DẪN** (`DẪN` · 2/3 · nghỉ 0,45 s)

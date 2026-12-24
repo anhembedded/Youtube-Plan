@@ -1380,3 +1380,17 @@ dòng manifest inset gốc VA-401… — bảng này mới là map đúng tên t
 | `VA-1526` | IMG-526.webp | `assets/img/IMG-526.webp` | `1Kc7M6-pYA5WhPuKVFwgr87cB6x34JUGP` | `4d20812abeabe8db18811c2e8ecfd02b` | 697386 | AI-generated in-house inset/crop VP-905, Drive insets/vp905-img | In-house |
 | `VA-1527` | IMG-527.webp | `assets/img/IMG-527.webp` | `1WLdTgeKEnRb0hF7NOMHXtGEaXEISjqbM` | `e2802138eb27326a0292cd7dadc0bfa8` | 944798 | AI-generated in-house inset/crop VP-905, Drive insets/vp905-img | In-house |
 | `VA-1528` | IMG-528.webp | `assets/img/IMG-528.webp` | `1RBkR1USAZZiwx6ngpaKK4P7iBHWFUGEc` | `b51aa3c676453ad3ce839482c33da793` | 1105868 | AI-generated in-house inset/crop VP-905, Drive insets/vp905-img | In-house |
+
+## GEN1080 & UI-922 (4-column register rows for vidkit)
+
+| ID | Asset & file | Source | Licence |
+| :--- | :--- | :--- | :--- |
+| `VA-2001` | GEN1080-SC20-IN-luu.webp · `assets/img/GEN1080-SC20-IN-luu.webp` | Google Drive `gen1080`, file id `1IWiQ4SA4HSp-X7JnCxRfjgV2-n_uLfZ9`, md5 `2c01c0f2fdce3cdc76710adc567f5378` | In-house |
+| `VA-2002` | GEN1080-SC21-IN-measure.webp · `assets/img/GEN1080-SC21-IN-measure.webp` | Google Drive `gen1080`, file id `1EPSNowgs2T2O54ofPCVilNGntHeiPKZs`, md5 `36c209e4bc95865cb73571bfe233bc03` | In-house |
+| `VA-2003` | GEN1080-SC28-IN-touch.webp · `assets/img/GEN1080-SC28-IN-touch.webp` | Google Drive `gen1080`, file id `1_zmSD5SnapdjqoE4zRsvkqR_UY2p-BZJ`, md5 `0ef8a1619d29257f219b8ca41868dd59` | In-house |
+| `VA-2004` | GEN1080-SC41-IN-facade.webp · `assets/img/GEN1080-SC41-IN-facade.webp` | Google Drive `gen1080`, file id `1_OwH9Wbv21dMFYgMkNSuuXR4kT_HUMBv`, md5 `c94df973e6601a59c244cc7d7b0c1035` | In-house |
+| `VA-2005` | GEN1080-SC45-IN-mirror.webp · `assets/img/GEN1080-SC45-IN-mirror.webp` | Google Drive `gen1080`, file id `1O9bTDw6ozJhWdU-eP0tNvDVMEpaGbv-i`, md5 `eb1d880ca4e04eb30f78f98afb81ee4b` | In-house |
+| `VA-2006` | GEN1080-SC50-IN-plain.webp · `assets/img/GEN1080-SC50-IN-plain.webp` | Google Drive `gen1080`, file id `1YKX-Gg_7DoXPcQbTRd2bduR1WOKN2KYr`, md5 `7700816670ab4e7fbe5b887040cc36eb` | In-house |
+| `VA-2007` | GEN1080-SC51-IN-trunk.webp · `assets/img/GEN1080-SC51-IN-trunk.webp` | Google Drive `gen1080`, file id `10--QR6Ydxim1_xiUF36qynr-qCq9JJ3r`, md5 `612d2a33ea241707963d7a5ac578286c` | In-house |
+| `VA-2008` | GEN1080-SC52-IN-pen.webp · `assets/img/GEN1080-SC52-IN-pen.webp` | Google Drive `gen1080`, file id `1Jeo67UrgJ60PrEr00SeARzOpDD1Q5c54`, md5 `c7f81d38f09c4dafe98e0a1f1393c078` | In-house |
+| `UI-922` | credits.png · `assets/ui/credits.png` | Google Drive `ui-plates`, file id `1HRWk3HSw_peS0zoDi8qvzhwPI3y4b-BS`, md5 `8c454c01b1aad573808dde73c521420d` | In-house |
