@@ -315,3 +315,29 @@ python -m vidkit video-review <đường-dẫn>\produce\VP-905_vi
 Drive" dựa trên manifest local 558 dòng vừa được agent upload song song
 ghi lúc 23:51 VN (md5 khớp file local 30/30); chưa tải ngược từ Drive để
 verify độc lập.*
+
+---
+
+## CẬP NHẬT 2026-12-24 — PC thoại/BGM + regen 28 ảnh style/Lưu
+
+- Main PC `c04ea52` là canonical cho thoại/BGM/timeline/audio: script đổi
+  "cuốn vở" → "cuốn nhật ký", siết hook T012, regen 13 voice rev5
+  (T002/T008/T012/T070/T071/T134/T184/T204/T210/T217/T218/T221/T222),
+  timeline VP-905 thêm track BGM 15 clip BGM-02/35/36/37 theo chặng cảnh
+  (vẫn chừa khoảng lặng quanh SC20–21/42/45/56), sửa vidkit
+  `ffmpeg_sound_mixer` WinError 206 trên Windows. Tổng VO 2730,284s;
+  timeline kết thúc 2866,875s. Preview v4 local render trước commit PC nên
+  lệch bản PC ở 13 câu thoại/voice trên + toàn bộ BGM blanket mới; hình
+  28 tấm regen thì khớp.
+- 28 IMG regen lệch phong cách + sai nét Lưu (IMG-004/020/337/215/265/427/
+  231/488/323/162/174/340/490/107/312/515/509/495/233/120/153/156/203/149/
+  141/158/186/202) đã owner duyệt, update Drive tại chỗ giữ nguyên file id
+  trong `insets/vp905-img`, verify md5+size 28/28. `insets-manifest.tsv`
+  VA tương ứng + `asset-register.md` đã cập nhật md5/bytes mới; timeline
+  không đổi tham chiếu `assets/img/IMG-###.webp` nên PC pull main + tải
+  Drive theo manifest là render 1080p khớp hình preview v4 + thoại/BGM PC.
+- Minor chưa xử lý: Lưu hơi trẻ/đẹp hơn anchor một nấc (~21–23), IMG-107
+  bạn gái chưa plain hẳn, IMG-202 gói khăn không lộ tờ tiền, IMG-233 đèn
+  dầu lẫn vệt nắng, IMG-340 kệ thờ thêm khuôn mặt nhỏ, IMG-427 sàn họa
+  tiết hơi giống thảm loang; credits.png còn 854×480, chốt phụ đề
+  native/burn ASS vẫn mở.
