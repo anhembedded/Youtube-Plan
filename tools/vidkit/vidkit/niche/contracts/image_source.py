@@ -19,3 +19,7 @@ class ImageSource(ABC):
     @abstractmethod
     def load(self, path: Path) -> Picture:
         """The picture at `path`; raises VidkitError naming the file when it cannot be used."""
+
+    def size(self, path: Path) -> tuple[int, int]:
+        """The source dimensions. File adapters can read them without decoding pixels."""
+        return self.load(path).image.size

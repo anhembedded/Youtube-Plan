@@ -1,7 +1,6 @@
 """The factories that make the layers of a scene from its file: one class per effect."""
 from __future__ import annotations
 
-import dataclasses
 from typing import Any
 
 from vidkit.core import DictRegistry, MapSource, Registry, Theme, VidkitError
@@ -43,7 +42,7 @@ class PushFactory(LayerFactory):
             raise VidkitError("the FX-01 entry has no `picture`", scene=scope.name, fix="add `picture` to the entry")
         picture = lookup(scope.pictures, spec.picture, "picture", scope)
         if spec.backdrop is not None:
-            picture = dataclasses.replace(picture, backdrop=spec.backdrop)
+            picture = picture.with_backdrop(spec.backdrop)
         return ImageLayer(picture, span_of(spec, scope), scope.source, MicroPush(spec.dz, max_zoom=spec.max_zoom),
                           scope.sampler, transparent=bool(spec.extra.get("transparent", False)), subjects=subjects_of(scope, spec.picture))
 
@@ -61,7 +60,7 @@ class PanFactory(LayerFactory):
         camera = lookup(scope.cameras, spec.camera, "camera", scope)
         picture = lookup(scope.pictures, spec.picture, "picture", scope)
         if spec.backdrop is not None:
-            picture = dataclasses.replace(picture, backdrop=spec.backdrop)
+            picture = picture.with_backdrop(spec.backdrop)
         return PanTiltReveal(picture, camera, scope.sampler, scope.source, span_of(spec, scope),
                              transparent=bool(spec.extra.get("transparent", False)), subjects=subjects_of(scope, spec.picture))
 

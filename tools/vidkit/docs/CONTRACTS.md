@@ -133,7 +133,8 @@ Quy tắc:
 | `Stopwatch` | `render` | `seconds` | `MonotonicStopwatch`; `FakeStopwatch` | VK-32 |
 | `MediaProbe` | `qa` | `facts` | `media.FfprobeProbe`, `FfmpegInfoProbe`, `FallbackProbe`; `FixedProbe` | VK-51 |
 | `LintRule`, `Linter`, `FactsChecker` | `qa` | `code`/`check`, `run`, `check` | `SourceLineRule`, `RuleLinter`, `ProbeFactsChecker` | VK-16, VK-28 |
-| `ImageSource` | `niche` | `load` | `assets.ImageStore`; `FakeImageSource` | VK-07, VK-19 |
+| `ImageSource` | `niche` | `load`, `size` | `assets.ImageStore`; `FakeImageSource` | VK-07, VK-19, VK-164 |
+| `PictureReference` | `core` | `size`, `resolve`, `with_backdrop` | `project.FilePicture` | VK-164, VK-168 |
 | `UseCase` | `niche` | `build` | `SingleObjectUseCase` | VK-37 |
 | `TrackWriter` | `audio` | `silence` | `WaveTrackWriter` | VK-21 |
 | `Clock`, `ManifestWriter`, `ClipBuilder` | `project` | `now_iso`, `write`, `build` | `SystemClock`, `JsonManifestWriter`, `StandardClipBuilder`; `FixedClock` | VK-31 |
@@ -195,6 +196,7 @@ Tiền điều kiện là điều bên gọi bảo đảm; hậu điều kiện 
 | `SubtitleExtractor.extract(video)`, `DeliveryChecker.rows(path, facts, plan=None, expected=None)` | — | dòng phụ đề của track đầu; hàng `DL-n`, `VO-1` (không `plan`: chỉ `DL-1`) | `MediaError` |
 | `DeliveryRecord`, `DeliveryFiles`, `ReviewTargetResolver` | xem [modules/project](modules/project.md) | dấu vân tay; tệp giao của một bản dựng; tùy chọn rà đã điền | `VidkitError` |
 | `ImageSource.load(path)` | — | `Picture` RGBA kèm màu nền | lớp con của `VidkitError` nêu tệp (`assets`: `AssetError`, `ImageTooLarge`) |
+| `ImageSource.size(path)` | — | kích thước nguồn trước tông. `ImageStore` đọc kích thước mà không giải mã raster | như `load` với các lỗi có thể phát hiện khi đọc kích thước |
 | `UseCase.build(request)` | `request` hợp lệ | `Scene` có lớp từ dưới lên, lớp ảnh đầu tiên | — |
 | `TrackWriter.silence(path, seconds)` | `seconds > 0` | tệp WAV đơn kênh 16 bit đúng độ dài, trả `path` | — |
 | `Clock.now_iso()` | — | giờ UTC dạng `YYYY-MM-DDTHH:MM:SSZ` | — |

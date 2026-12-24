@@ -7,7 +7,7 @@
 - **Không làm:** quyết định giấy phép nào chấp nhận được (người kiểm quyết); tải tài nguyên từ mạng; xử lý ảnh (cắt, đổi cỡ) cho cảnh (`core` lấy mẫu).
 - **Phụ thuộc:** `core` (`FontSource`, `Picture`, `VidkitError`), `niche` (nhập `ImageSource` để cài đặt, D-072), thư viện chuẩn và Pillow. Chỉ `project` nhập `assets`.
 - **Yêu cầu phục vụ:** VK-18, VK-19, VK-20, VK-42; D-076.
-- **Giới hạn:** `ImageStore` chưa giữ ảnh đã nạp trong một lần dựng (VK-19 vế sau); sổ tài sản chỉ đọc bảng Markdown, chưa đọc tệp dữ liệu; không kiểm giấy phép có hợp lệ, chỉ kiểm có ghi.
+- **Giới hạn:** `ImageStore` đọc tệp theo yêu cầu. Bộ dựng timeline giữ ảnh trong bộ đệm riêng của [project](project.md). Sổ tài sản chỉ đọc Markdown và kiểm có ghi giấy phép.
 - **Xong khi:** mọi hợp đồng có test bốn tầng; sổ tài sản của video 07 đọc và kiểm sạch (đã có).
 - **Chờ:** rà soát độc lập chung của nhóm Q; owner xem ở EPIC-009L.
 - **Tiếp theo:** nối kiểm sổ tài sản vào `project` (EPIC-009U).
@@ -47,7 +47,7 @@ flowchart LR
 | :--- | :--- | :--- | :--- |
 | `FileFontSource(family, roots, folder, fonts, niche_dir)` | `load(size, bold)`, `load_role(role, size)` | tìm font theo vai trò (`sans`, `sans_bold`, `serif`, `serif_semibold`, `serif_italic`, `display`) trong `niche_dir` hoặc `folder` (mặc định `Docs/Resources/Fonts`) dưới từng gốc; từ thư mục làm việc nào cũng thấy (VK-18, VK-68, D-174); đệm phông theo (vai trò, cỡ) trong thể hiện, nên một tệp `.ttf` chỉ đọc một lần mỗi cỡ (EPIC-014A, D-116) | `FontNotFound` nêu mọi đường dẫn đã thử |
 | `CachedNaturalEarthSource(cache_dir=None, search_dirs=())` (`MapSource`, VK-72, VK-89) | `features(dataset)` | nạp tập hợp GeoJSON bản đồ: ưu tiên đọc tệp `.geojson` cục bộ trong `search_dirs` (ví dụ thư mục dự án và `tools/vidkit/cache/natural_earth/`) hoặc đường dẫn tệp hợp lệ mà không cần mạng (`VK-89`), sau đó mới đọc/tải về `cache_dir` từ Natural Earth | `VidkitError` nếu không đọc hoặc tải được |
-| `ImageStore(max_bytes=None)` | `load(path)` | ảnh RGBA và màu nền; không trần mặc định (D-076) | `AssetError` (không có tệp, không đọc được), `ImageTooLarge` |
+| `ImageStore(max_bytes=None)` | `load(path)`, `size(path)` | `load` giải mã ảnh RGBA và đo màu nền. `size` lấy kích thước qua Pillow mà không giải mã pixel. Hai đường dùng cùng giới hạn dung lượng tệp (D-076) | `AssetError` (không có tệp, không đọc được), `ImageTooLarge` |
 | `AssetRecord` | `id`, `files`, `source`, `licence`, `dropped` | giá trị bất biến, `files` là đường dẫn viết trong ô | — |
 | `AssetIssue` | `id`, `message`, `file` | một vấn đề, nêu mã tài sản | — |
 | `AssetRegister` (cổng) | `read(script)`, `check(records, root)` | `read` trả các hàng theo thứ tự; `check` trả mọi vấn đề, hàng "bỏ" không bao giờ là vấn đề | `AssetError` khi không có sổ |

@@ -2,6 +2,7 @@ import shutil
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 from PIL import Image
 
@@ -31,6 +32,14 @@ class TestFonts(unittest.TestCase):
 
 
 class TestImages(unittest.TestCase):
+    def test_size_reads_dimensions_without_decoding_pixels(self):
+        """VK-07, VK-164: probing image sizes never loads the PNG raster."""
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "picture.png"
+            Image.new("RGBA", (17, 29)).save(path)
+            with patch("PIL.PngImagePlugin.PngImageFile.load", side_effect=AssertionError("pixel decode")):
+                self.assertEqual(ImageStore().size(path), (17, 29))
+
     def test_image_backdrop_colour_measured(self):
         """VK-07: the backdrop is the mean of the four corners."""
         with tempfile.TemporaryDirectory() as tmp:

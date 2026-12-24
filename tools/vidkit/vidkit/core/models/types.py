@@ -5,7 +5,7 @@ frame `i` is at `t = i / fps`.
 """
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 
 from PIL import Image
@@ -60,6 +60,13 @@ class Picture:
     backdrop: Colour
     array: object | None = None
     path: str = ""
+
+    @property
+    def size(self) -> tuple[int, int]:
+        return self.image.size
+
+    def with_backdrop(self, colour: Colour) -> Picture:
+        return replace(self, backdrop=colour)
 
 
 @dataclass(frozen=True)

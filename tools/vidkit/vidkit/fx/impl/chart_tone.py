@@ -52,15 +52,38 @@ class ChartTone(PictureTone):
             return Image.merge("RGBA", (*rgb.split(), img.getchannel("A")))
         return img
 
+    def _crop_box(self, size: tuple[int, int]) -> tuple[int, int, int, int]:
+        w, h = size
+        if self._crop is None:
+            return 0, 0, w, h
+        x0, y0, x1, y1 = self._crop
+        box = round(x0 * w), round(y0 * h), round(x1 * w), round(y1 * h)
+        if box[2] <= box[0] or box[3] <= box[1]:
+            raise VidkitError("the crop rounds to an empty picture", fix="widen or heighten the crop")
+        return box
+
+    def output_size(self, size: tuple[int, int]) -> tuple[int, int]:
+        x0, y0, x1, y1 = self._crop_box(size)
+        result = x1 - x0, y1 - y0
+        self._cover_boxes(result)
+        return result
+
+    def _cover_boxes(self, size: tuple[int, int]) -> tuple[tuple[int, int, int, int], ...]:
+        w, h = size
+        boxes = tuple((round(x0 * w), round(y0 * h), round(x1 * w) - 1, round(y1 * h) - 1)
+                      for x0, y0, x1, y1 in self._cover)
+        if any(x1 < x0 or y1 < y0 for x0, y0, x1, y1 in boxes):
+            raise VidkitError("a cover rounds to an empty rectangle", fix="widen or heighten the cover")
+        return boxes
+
     def apply(self, picture: Picture) -> Picture:
         img = picture.image.convert("RGBA")
         if self._crop:
-            w, h = img.size
-            img = img.crop((round(self._crop[0] * w), round(self._crop[1] * h), round(self._crop[2] * w), round(self._crop[3] * h)))
+            img = img.crop(self._crop_box(img.size))
         img = self._tone(img)
-        w, h = img.size
         d = ImageDraw.Draw(img)
-        for x0, y0, x1, y1 in self._cover:
-            d.rectangle((round(x0 * w), round(y0 * h), round(x1 * w) - 1, round(y1 * h) - 1), fill=self._glass + (255,))
+        for box in self._cover_boxes(img.size):
+            d.rectangle(box, fill=self._glass + (255,))
+        w, h = img.size
         corners = [img.getpixel(p)[:3] for p in ((0, 0), (w - 1, 0), (0, h - 1), (w - 1, h - 1))]
         return Picture(img, tuple(round(sum(c[i] for c in corners) / 4) for i in range(3)), path=picture.path)

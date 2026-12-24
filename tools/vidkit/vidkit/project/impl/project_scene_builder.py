@@ -8,7 +8,7 @@ from pathlib import Path
 from vidkit.audio import Cue, EnvelopeAnalyst, SceneSpan, WaveEnvelopeAnalyst
 from vidkit.core import (
     CameraBox, CameraFactory, CameraKey, Composition, FootageSource, FrameBlender,
-    ImageSampler, LinearEasing, MotionCache, Picture, Registry, SmoothStep, VidkitError,
+    ImageSampler, LinearEasing, MotionCache, Picture, PictureReference, Registry, SmoothStep, VidkitError,
 )
 from vidkit.fx import ArtilleryFlash, ChartTone, NightGrade, SourceLineLayer, SubtitleLayer, TextLayer
 from vidkit.niche import ImageSource
@@ -29,7 +29,8 @@ from .composition_delivery_policy import CompositionDeliveryPolicy
 from .envelope_motion import LazyEnvelope
 from .entry_source_lines import entry_source, entry_source_lines
 from .motion_bridge import MAP_MOTION_COMPONENTS, resolve_project_motions
-from .picture_tones import toned_picture
+from .file_picture import BoundedPictureCache, FilePicture
+from .picture_tones import picture_tone, toned_picture
 from .scene_file_guard import guarded
 
 __all__ = ["ProjectSceneBuilder", "fade_of"]
@@ -65,20 +66,26 @@ class ProjectSceneBuilder(SceneGraphBuilder):
     def _toned(va: str, picture: Picture, tones: dict, file: str) -> Picture:
         return toned_picture(va, picture, tones, file)
 
-    def _pictures(self, files: dict[str, str], tones: dict, project: VideoProject, name: str) -> dict[str, Picture]:
+    def _pictures(self, files: dict[str, str], tones: dict, project: VideoProject, name: str,
+                  sizes: dict[str, tuple[int, int]] | None) -> dict[str, Picture | PictureReference]:
         """The pictures of a video by VA id, each loaded from the images folder and toned as `tones` says."""
-        pictures = {va: self._images.load(project.images / n) for va, n in files.items()}
         for va in tones:
-            if va not in pictures:
+            if va not in files:
                 raise VidkitError(f"picture_tones names {va!r}, which is not in `pictures`", file=name, fix="use a VA id of the `pictures` table")
+        if sizes is not None:
+            # Per process. Several full-size images fit during overlapping shots without retaining the film.
+            cache = BoundedPictureCache(self._images, 96 * 2**20)
+            return {va: FilePicture((project.images / n).resolve(), sizes[va], cache, picture_tone(va, tones, name)) for va, n in files.items()}
+        pictures = {va: self._images.load(project.images / n) for va, n in files.items()}
         return {va: self._toned(va, pic, tones, name) for va, pic in pictures.items()}
 
     def build_scene(self, spec: SceneFileSpec, project: VideoProject, spans: dict[str, SceneSpan],
-                    resolver: MomentResolver, cues: list[Cue], origins: dict[int, LayerOrigin] | None = None) -> tuple[SequentialScene, float]:
+                    resolver: MomentResolver, cues: list[Cue], origins: dict[int, LayerOrigin] | None = None,
+                    picture_sizes: dict[str, tuple[int, int]] | None = None) -> tuple[SequentialScene, float]:
         name = str(project.scenes or project.folder / "scenes.json")
         if not self._delivery.plan(project).burned:             # a long video, or one without speech: no words are drawn into the picture (VK-104)
             spec = dataclasses.replace(spec, scenes=tuple(dataclasses.replace(s, subtitles=False) for s in spec.scenes))
-        pictures = self._pictures(spec.pictures, spec.picture_tones, project, name)
+        pictures = self._pictures(spec.pictures, spec.picture_tones, project, name, picture_sizes)
         clips = {va: self._clip_path(project.images / rel, va, name) for va, rel in spec.clips.items()}
         size, fps = (project.width, project.height), project.fps
 
@@ -136,7 +143,7 @@ class ProjectSceneBuilder(SceneGraphBuilder):
         return Join(round(sec * fps), transition.make({"fx": fx, "seconds": sec}, self._blender))
 
     def _scene(self, spec: SceneSpec, span: SceneSpan, frames: int, size: tuple[int, int], fps: int,
-               pictures: dict[str, Picture], resolver: MomentResolver, cues: list[Cue],
+               pictures: dict[str, Picture | PictureReference], resolver: MomentResolver, cues: list[Cue],
                lang: str | None = None, clips: dict[str, Path] | None = None, source_size: int = 30,
                motions: dict[str, dict] | None = None, origins: dict[int, LayerOrigin] | None = None, subjects: dict | None = None, envelopes: dict | None = None, folder: Path | None = None) -> Scene:
         seconds = span.end - span.start
@@ -218,7 +225,7 @@ class ProjectSceneBuilder(SceneGraphBuilder):
         picture = scope.pictures[pic_id]
         ratio = scope.size[1] / scope.size[0]
         units = spec.units if not isinstance(spec, dict) else spec.get("units", "px")
-        iw, ih = picture.image.size
+        iw, ih = picture.size if isinstance(picture, PictureReference) else picture.image.size
         raw_keys = spec.keys if not isinstance(spec, dict) else spec["keys"]
         keys = []
         for k in raw_keys:
@@ -245,7 +252,7 @@ class ProjectSceneBuilder(SceneGraphBuilder):
         word = self._ease(name, ease_val, scope)
         if units == "ratio" and word == "curve":
             raise VidkitError(f"camera {name} cannot use curve with ratio units yet", scene=scope.name, fix="use smooth or linear, or keep pixel units")
-        return self._cameras.build(keys, picture.image.size, scope.size, LinearEasing() if word == "linear" else None, curve=word == "curve")
+        return self._cameras.build(keys, (iw, ih), scope.size, LinearEasing() if word == "linear" else None, curve=word == "curve")
 
     @staticmethod
     def _carry_on(keys: list, extra: float) -> list:

@@ -30,9 +30,9 @@ class AspectRatioRule(LintRule):
             if item.layer.kind != LayerKind.IMAGE:
                 continue
             pic = getattr(item.layer, "picture", None)
-            if pic is None or not hasattr(pic, "image"):
+            if pic is None or not hasattr(pic, "size"):
                 continue
-            iw, ih = pic.image.size
+            iw, ih = pic.size
             if iw < ih:
                 found.append(Finding(
                     self.code,

@@ -6,7 +6,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import TYPE_CHECKING
 
-from vidkit.core import Camera, CameraFactory, FootageSource, FrameBlender, ImageSampler, Loudness, MotionCache, Picture, SoundCue
+from vidkit.core import Camera, CameraFactory, FootageSource, FrameBlender, ImageSampler, Loudness, MotionCache, Picture, PictureReference, SoundCue
 from vidkit.scene import Scene
 
 from .frame_info import LayerOrigin
@@ -51,7 +51,7 @@ class SceneScope:
     source: str
     seconds: float
     size: tuple[int, int]
-    pictures: Mapping[str, Picture]
+    pictures: Mapping[str, Picture | PictureReference]
     cameras: Mapping[str, Camera]
     sampler: ImageSampler
     blender: FrameBlender

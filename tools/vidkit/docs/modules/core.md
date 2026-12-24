@@ -32,6 +32,7 @@ Quy ước chung (tọa độ, alpha, thời gian) ở CONTRACTS §1. Mọi hợ
 | `Colour`, `Frame` | bộ ba số nguyên; ảnh RGBA Pillow | 0..255 mỗi kênh; điểm ảnh | như CONTRACTS §1 | VK-05; hiện có |
 | `ImagePatch` | `image` (Pillow Image), `position` (`tuple[int, int]`), `opaque` (`bool`), `ink_bounds` (`Rect \| None`), `full_size` (`tuple[int, int] \| None`) | điểm ảnh | bất biến; `composite_onto(target, opacity)`, `to_image()`; tương thích Pillow qua `.im`, `.mode`, `.getbbox()` (EPIC-016E) | VK-05, PRB-4; hiện có |
 | `Composition`, `Picture`, `Theme`, `MediaFacts`, `Ctx` | như CONTRACTS §2, §3 | như CONTRACTS | như CONTRACTS | VK-03, VK-07; hiện có |
+| `PictureReference` | `size`, `resolve()`, `with_backdrop(colour)` | kích thước sẵn cho camera; giải mã qua bộ cài đặt được tiêm khi lớp hỏi ảnh hoặc màu nền; phép đổi màu nền giữ khả năng đọc trễ | lỗi từ bộ cài đặt | VK-164, VK-168 |
 | `Span` | `start`, `end` | giây, thời gian cảnh | `start < end`, vi phạm là `VidkitError` có cách sửa (dữ liệu có thể từ mốc phụ đề); `duration`; `contains(t)` nửa mở | VK-01 |
 | `Rect` | `x0`, `y0`, `x1`, `y1` | điểm ảnh, số thực | `x1 >= x0`, `y1 >= y0` (vi phạm: `ValueError`); `width`, `height`; `intersects` chặt (chỉ chạm cạnh thì không giao, như phép kiểm cũ `a[0] < r[2] and a[2] > r[0]`); `intersection(other) -> Rect \| None`; `clip(bounds: Rect) -> Rect \| None` | VK-08 |
 | `CameraBox` | `cx`, `cy`, `height` | điểm ảnh của ảnh **thật** | `height > 0` (vi phạm: `ValueError`); `box_scale` do người gọi quy đổi (mục 9) | VK-06 |

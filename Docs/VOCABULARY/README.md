@@ -88,6 +88,7 @@ Bộ công cụ nằm ở [`tools/vidkit/`](../../tools/vidkit/docs/README.md) (
 | **Dữ liệu của khung (`FrameInfo`, `LayerInfo`)** | Những gì có trên khung ở một giây, dưới dạng dữ liệu: cảnh, các lớp đang hiện kèm chữ, hộp điểm ảnh, gốc, và phụ đề; khóa `frames` của `video-frame --info` (D-191 §3.2, VK-107). |
 | **Dải khung (`video-frame --from/--scene/--join`)** | Cách chọn nhiều giây trong một lệnh: khoảng và bước, cảnh, hay chỗ nối hai cảnh; `--sheet` ghép chúng thành một tờ có nhãn giây và cảnh, trần `--max-frames` chặn lệnh gõ nhầm (D-191 §3.1, VK-106). |
 | **vidkit** | Bộ công cụ Python dựng video của dự án (Pillow và ffmpeg), khổ và độ dài bất kỳ, dùng được cho mọi ngách; không có giả định cứng của kênh (D-067, D-076). |
+| **Tham chiếu ảnh (`PictureReference`)** | Kích thước có sẵn cho camera và lớp. Bộ cài đặt `FilePicture` đọc pixel từ tệp lúc dùng, qua bộ đệm ảnh có giới hạn `PictureCache` của tiến trình dựng (VK-164, VK-168). |
 | **Gói ngách** (niche pack) | Một mô-đun riêng gom mọi thứ của một ngách (hồ sơ, hồ sơ mã hóa, bộ quy tắc kiểm định, tình huống mẫu), đăng ký theo tên và cắm vào bộ dựng mà không sửa lõi (D-077). Gói đầu tiên là AMN-8. |
 | **Dự án video** (video project) | Một bản dựng có số `VP-nnn` của một video bằng một ngôn ngữ: thư mục `produce/VP-nnn_<tên>/` trong thư mục của video, có `project.json` (đầu vào, khổ khung, nơi ra) và `README.md` theo dõi tiến độ chuyển cảnh (D-079, D-080). |
 | **Thư mục dựng** (`produce/`) | Thư mục trong thư mục của mỗi video, chứa các dự án video của nó (D-080). |

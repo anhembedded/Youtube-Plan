@@ -211,13 +211,20 @@ class TestBuildKeepsThePlan(unittest.TestCase):
         plan, calls = built_plan(data), []
         analyst = SimpleNamespace(analyse=lambda project: calls.append(1) or (plan[0], {}, plan[2], plan[1], ()))
         compiled = SimpleNamespace(voice=[("a.mp3", 0.0, "T", None)], seconds=2.0, lines=[], times=[], spans=[])
-        scenes = SimpleNamespace(build_scene=lambda *a: ("scene", 2.0), subtitle_setup=lambda *a: ())
+        scene_sizes = []
+
+        def build_scene(*args, picture_sizes):
+            scene_sizes.append(picture_sizes)
+            return "scene", 2.0
+
+        scenes = SimpleNamespace(build_scene=build_scene, subtitle_setup=lambda *a: ())
         audio = SimpleNamespace(plan_sounds=lambda *a: (), plan_loudness=lambda spec: None)
         builder = TimelineVideoBuilder(analyst, SimpleNamespace(compile=lambda *a: compiled), scenes, audio, SimpleNamespace(read_data=lambda *a: _Spec()), None,
                                        SimpleNamespace(cues=lambda lines: []), None, None, dry=True)
         with patch.object(timeline_video_builder, "scene_data", lambda *a: {}):
             built = builder.build(_Project())
         self.assertEqual((len(calls), built.plan), (1, plan))
+        self.assertEqual(scene_sizes, [plan[2]])
 
 
 class _Recording(RecordingReporter):

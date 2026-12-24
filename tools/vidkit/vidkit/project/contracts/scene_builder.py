@@ -23,5 +23,6 @@ class SceneGraphBuilder(ABC):
 
     @abstractmethod
     def build_scene(self, spec: SceneFileSpec, project: VideoProject, spans: dict[str, SceneSpan],
-                    resolver: MomentResolver, cues: list[Cue], origins: dict[int, LayerOrigin] | None = None) -> tuple[SequentialScene, float]:
+                    resolver: MomentResolver, cues: list[Cue], origins: dict[int, LayerOrigin] | None = None,
+                    picture_sizes: dict[str, tuple[int, int]] | None = None) -> tuple[SequentialScene, float]:
         """Builds the visual composition and calculates total duration in seconds; when `origins` is given, writes into it `id(layer) -> LayerOrigin` for every layer made from the scene file."""

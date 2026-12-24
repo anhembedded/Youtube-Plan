@@ -63,13 +63,13 @@ class ImageLayer(Layer):
         Rect(x0=0.0, y0=4.0, x1=16.0, y1=12.0)
         """
         w, h = size
-        iw, ih = self._picture.image.size
+        iw, ih = self._picture.size
         s = min(w / iw, h / ih) * self._motion.scale_at(t - self._span[0])
         return tuple(Rect((r.x0 - iw / 2) * s + w / 2, (r.y0 - ih / 2) * s + h / 2, (r.x1 - iw / 2) * s + w / 2, (r.y1 - ih / 2) * s + h / 2) for r in self._subjects)
 
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         w, h = canvas.size
-        iw, ih = self._picture.image.size
+        iw, ih = self._picture.size
         s = min(w / iw, h / ih) * self._motion.scale_at(t - self._span[0])
         if self._sampler is not None and not self._transparent:
             cw = w / s
