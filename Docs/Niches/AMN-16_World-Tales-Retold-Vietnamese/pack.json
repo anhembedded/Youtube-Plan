@@ -1,11 +1,14 @@
 {
   "schema": 1,
   "name": "AMN-16",
-  "comment": "Niche pack of AMN-16 for vidkit (D-223, D-224): dark ink ground, warm cream text, muted gold accent; Be Vietnam Pro only, no music; adult documentary look, no children's-book cues (R-48).",
+  "comment": "Niche pack of AMN-16 for vidkit (D-223, D-224): dark ink ground, warm cream text, muted gold accent; Be Vietnam Pro sans + SourceSerif4 serif for cinematic typography; fade-black joins are owner-approved (VP-906, 2026-12-24) so luma_floor is 0; BGM beds duck under voice in the mixer; adult documentary look, no children's-book cues (R-48).",
   "font_family": "BeVietnamPro",
   "fonts": {
     "sans": "BeVietnamPro-Regular.ttf",
-    "sans_bold": "BeVietnamPro-Bold.ttf"
+    "sans_bold": "BeVietnamPro-Bold.ttf",
+    "serif": "SourceSerif4-Regular.ttf",
+    "serif_semibold": "SourceSerif4-Semibold.ttf",
+    "serif_italic": "SourceSerif4-It.ttf"
   },
   "theme": {
     "background": [
@@ -36,7 +39,7 @@
   },
   "lint": {
     "still_seconds": 3.0,
-    "luma_floor": 26.0,
+    "luma_floor": 0.0,
     "source_line": false,
     "text_overlap": true,
     "safe_zone": {"portrait": {"top": 288, "bottom": 499}}

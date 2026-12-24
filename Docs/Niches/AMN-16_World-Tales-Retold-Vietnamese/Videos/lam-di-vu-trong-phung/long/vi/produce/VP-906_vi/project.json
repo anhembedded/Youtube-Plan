@@ -11,10 +11,10 @@
  },
  "inputs": {
   "timeline": "timeline.json",
-  "register": "../VP-905_vi/asset-register.md",
+  "register": "asset-register.md",
   "images": "assets",
   "sounds": "assets"
  },
  "output": "build",
- "note": "Ban trinh bay dien anh owner chot 2026-12-24, transform tren VP-905 main b575d6b (thoai/voice/BGM/SFX/ending BGM-39 60s cua PC). VP-905 giay kem la fallback. Render final bang tools/build_vp906.py; vidkit chua bieu dien du lop cinematic."
+ "note": "Ban trinh bay dien anh owner chot 2026-12-24, noi dung/thoai/voice/BGM/SFX/ending BGM-39 60s cua PC giu nguyen. Render bang vidkit native cinematic-fullbleed/title-typography/chapter-typography (khong build Python/PIL; tools/build_vp906.py la legacy deprecated). Preview: python -m vidkit video-make <VP-906_vi> --quality preview --workers 2. Final 1920x1080: --quality final --workers 1. Assemble asset Drive/repo vao assets/{img,ui,ending,voice,sfx,bgm} dung path timeline truoc khi build."
 }

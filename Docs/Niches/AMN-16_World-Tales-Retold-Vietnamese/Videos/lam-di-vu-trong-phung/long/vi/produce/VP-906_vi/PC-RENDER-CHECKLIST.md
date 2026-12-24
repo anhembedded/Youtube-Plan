@@ -1,93 +1,108 @@
-# PC render checklist — VP-906 điện ảnh (bản chốt phát hành)
+# PC render checklist — VP-906 điện ảnh (vidkit native, bản chốt phát hành)
 
-Owner chốt gu điện ảnh 2026-12-24. VP-906 thay hệ trình bày UI giấy kem của
-VP-905 (VP-905 giữ làm fallback). Nội dung/thoại/voice/BGM/SFX/ending là
-bản PC main `b575d6b` trở đi: ending 60s nhạc BGM-39 timelapse, SFX-75…85
-đủ file trong repo. Tổng **2926,875s (48:46,875)**, 1920×1080@30.
+Owner chốt gu điện ảnh 2026-12-24, rồi bác build Python/PIL + mặt sần texture:
+**build bằng vidkit thật**. Vidkit đã có lớp native `cinematic-fullbleed` /
+`title-typography` / `chapter-typography`, transition `dissolve`/`fade-black`,
+overlay title/chapter chạy qua nhiều beat, và mixer ducking BGM dưới thoại.
+`tools/build_vp906.py` chỉ còn là legacy deprecated để đối chiếu, không dùng
+để render preview/final nữa. VP-905 giấy kem giữ làm fallback.
 
-Vidkit chưa biểu diễn đủ lớp cinematic (tiền cảnh procedural, flicker,
-grade/grain/vignette/letterbox, typography, fade-black theo beat) nên render
-final bằng renderer trong repo `tools/build_vp906.py` (PIL/ffmpeg), hoặc mở
-rộng vidkit theo spec `layer.camera/foreground/flicker/grade` trong
-`timeline.json` rồi render vidkit. Đừng render VP-905 rồi gọi là bản chốt.
+Nội dung/thoại/ending là bản PC: ending 60s nhạc BGM-39 timelapse,
+SFX-75…85 đủ file trong repo. Tổng **2926,875s (48:46,875)**, 1920×1080@30.
 
-## 1. Pull + assemble asset hình (Drive)
+## Chuẩn da mịn (khóa trong vidkit, timeline không phá được)
+
+Mặt/tay mịn sáng phát quang, impasto chỉ ở vải/rèm/nền. Renderer cũ làm mặt
+sần vì cộng noise temporal `noise=alls=5` + contrast/saturation/colorbalance
+mạnh + crop/zoom cận mặt 1.09–1.16 phóng impasto nguồn. Lớp native khóa cứng:
+
+- grain timeline `0.01`, trần `0.015` (giá trị legacy `5` cũng bị cap);
+- zoom trần theo move: mặt/cảnh thường ≤1.06, quiet-hold ≤1.04,
+  ending ≤1.05, macro vật chứng ≤1.12; pan trần ±0.03/±0.02;
+- grade hổ phách–teal gần trung tính (saturation 1.02, contrast 1.01,
+  lift đen nhẹ), không sharpen/clarity/local-contrast, không beauty-filter;
+- letterbox mềm 48px/1080, vignette soft, tiền cảnh bokeh/bụi/mưa alpha thấp,
+  flicker ≤0.8%.
+
+Ảnh nguồn tự impasto mặt thì renderer không làm nặng thêm; không gen lại hình
+trong khâu render.
+
+## Mix âm thanh (2026-12-24)
+
+- Voice: đo LUFS/true-peak từng clip, `gain_db` trong timeline chuẩn hóa
+  median từng vai về người dẫn −19,8 LUFS (offset vai đủ + deviation clip
+  50% giữ diễn xuất, headroom −3dB, trần true-peak −1,0 trước loudnorm).
+  Trước: Huyền −22,5 / Lưu −28,3 / Mẹ −27,5 / Kim −17,2 / Tân −17,1 /
+  Khách −11,9 LUFS median. Sau: mọi vai median ≈ −19,8 LUFS.
+- BGM: `below_voice_db` 18–21 → **14–16** (ending BGM-39: 12 → **10**),
+  mixer sidechain-duck ~6dB khi có thoại (threshold −30dB, ratio 3,
+  attack 25ms, release 400ms) nên nhạc rõ ở khoảng lặng/ending mà lời vẫn
+  trên. Khoảng trống BGM vùng lặng SC20/21/42/45/56 giữ nguyên theo PC/06b.
+- Loudnorm cuối theo pack AMN-16: −14 LUFS, true peak −1,5 dBTP.
+
+## 1. Pull + assemble asset vào `VP-906_vi/assets/`
 
 ```bash
 git pull origin main
 cd Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/lam-di-vu-trong-phung/long/vi/produce/VP-906_vi
 ```
 
-Tải hình từ Drive `AMN-16_lam-di-masters` theo `../../insets-manifest.tsv` +
-`../VP-905_vi/asset-register.md` (md5/size từng file) về đúng cấu trúc:
+Vidkit resolve đúng path timeline, không fallback ngầm. Assemble đủ:
 
 ```text
-assets/img/IMG-001.webp … IMG-528.webp   (Drive insets/vp905-img)
-assets/ending/END-*.jpg|png              (Drive ending/, 25 file VA-2009…2027 + UI-923…928)
-assets/ui/…                              (chỉ cần nếu render lại VP-905 fallback)
+assets/img/IMG-001.webp … IMG-528.webp + GEN1080-*.webp  (Drive insets/vp905-img + insets/gen1080)
+assets/ending/END-*.jpg|png                              (Drive ending/, VA-2019…2027 + UI-923…928 dùng thật)
+assets/ui/…                                              (plate khai trong timeline)
+assets/voice/T*.mp3                                      (copy/symlink từ ../../voice/rev5, bản PC mới nhất)
+assets/sfx/SFX-*.mp3                                     (copy/symlink từ ../../sfx, gồm SFX-75…85)
+assets/bgm/BGM-*.mp3                                     (COPY THẬT từ Docs/Resources/Audio/BGM: BGM-02/35/36/37/38/39;
+                                                          symlink ra ngoài thư mục video bị PROJECT-ASSET chặn)
 ```
 
-Nếu `../VP-905_vi/assets/` đã assemble sẵn trên máy này thì renderer tự
-fallback sang đó cho hình, khỏi copy trùng. Audio không cần copy tay:
-renderer tự resolve voice → `long/vi/voice/rev5/`, sfx → `long/vi/sfx/`
-(gồm SFX-75…85), bgm → `Docs/Resources/Audio/BGM/` (BGM-02/35/36/37/39).
-Muốn tự chứa thì copy các file đó vào `assets/voice|sfx|bgm/` — assets
-được ưu tiên trước fallback repo.
+`asset-register.md` của VP-906 (cạnh timeline) là register vidkit kiểm;
+bảng Drive md5/size chi tiết giữ ở `../VP-905_vi/asset-register.md`.
+`assets/` + `build/` đã gitignore trong thư mục này.
 
-## 2. Kiểm asset trước khi render (bắt buộc)
+## 2. Kiểm + render bằng vidkit (từ `tools/vidkit`)
 
 ```bash
-python tools/build_vp906.py --check-assets
-# kỳ vọng: used pictures 373, missing 0 / audio clips 398, missing 0
+cd <repo>/tools/vidkit
+P=../../Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/lam-di-vu-trong-phung/long/vi/produce/VP-906_vi
+
+# kiểm timeline/register/asset trước khi render
+python -m vidkit video-check "$P"
+python -m vidkit video-frame "$P" --at 2 334 324 2870 2920 --scale 0.4444 --out /tmp/vp906-frames
+
+# FULL preview toàn phim 854×480@10fps
+python -m vidkit video-make "$P" --quality preview --workers 2
+
+# FINAL phát hành 1920×1080@30fps
+python -m vidkit video-make "$P" --quality final --workers 1
 ```
 
-Thiếu file nào script liệt kê đúng id + đường dẫn; tải/copy bổ sung rồi
-chạy lại. Không render khi còn missing.
+Máy RAM ít giữ `--workers 1–2` (585 beat, ảnh full-size; vidkit đã bound
+memory ảnh timeline). Đầu ra trong `VP-906_vi/build/` kèm phụ đề/manifest
+theo vidkit; đừng burn thêm lớp phụ đề thứ hai.
 
-## 3. Render
+## 3. QC sau render
 
-Preview nhanh kiểm gu/timing (854×480@10fps):
-
-```bash
-python tools/build_vp906.py --width 854 --height 480 --fps 10 \
-  --out build/lam-di-cinematic-vp906-preview.mp4
-```
-
-Final phát hành 1920×1080@30fps:
-
-```bash
-python tools/build_vp906.py --width 1920 --height 1080 --fps 30 \
-  --out build/lam-di-cinematic-vp906-final.mp4
-```
-
-Cần: Python ≥3.12 + Pillow + numpy, ffmpeg. Font chữ chương: script tự tìm
-Noto Serif/DejaVu (Linux) hoặc Georgia/Times (Windows); ép font khác bằng
-biến môi trường `VP906_FONT=<path .ttf>`. Đầu ra kèm `.srt` rời (phụ đề
-soft mov_text đã mux trong mp4) và `.build-report.json` (skipped_audio phải
-rỗng). Render 1080p30 toàn phim bằng PIL tốn CPU/RAM hơn vidkit: đóng ứng
-dụng nặng, chừa đĩa cho file trung gian `.video-only.mp4` cạnh file đích.
-
-## 4. QC sau render
-
-- `ffprobe`: 1920×1080, 30fps, duration ≈ 2926,9s, có audio + subtitle vie.
-- Loudness: đo `ffmpeg -i final.mp4 -af loudnorm=print_format=json -f null -`;
-  mục tiêu khoảng −16 LUFS integrated cho YouTube, true peak ≤ −1 dBTP.
-  Lệch nhiều thì loudnorm hai-pass rồi mux lại, giữ nguyên hình/phụ đề.
-- Soi frame: 2s title, SC08/SC22/SC34/SC44/SC55 thẻ chương lower-third,
-  một cảnh đêm (bokeh không che mặt), SC45 quiet-hold lặng phẩm giá,
-  ending 2870s hiện tại / 2882s đèn đỏ / 2892s lấy chồng / 2901s tân thời /
-  2912s áo trắng / 2922s màn đen credits. Nghe điểm nối 2866,875s vào
-  ending và giây 2916,875s (BGM-39 giây 50) chuyển màn đen.
+- `ffprobe`: preview 854×480@10 / final 1920×1080@30, duration ≈ 2926,9s,
+  có audio + phụ đề.
+- Loudness: `ffmpeg -i <file> -af loudnorm=print_format=json -f null -`;
+  kỳ vọng ≈ −14 LUFS integrated, true peak ≤ −1,5 dBTP. Nghe thoại Huyền/
+  Lưu/Mẹ ngang người dẫn, BGM rõ ở khoảng lặng + ending nhưng không át lời.
+- Soi frame: 2s title, ~05:34 (334s) bữa cơm mặt mịn không sần,
+  SC08/SC22/SC34/SC44/SC55 thẻ chương lower-third, cảnh đêm bokeh không che
+  mặt, SC45 quiet-hold, ending 2870/2882/2892/2901/2912/2922s; nghe điểm
+  nối 2866,875s vào ending và 2916,875s chuyển màn đen.
 - Blank/paper-only frame = 0 ngoài fade-black chủ ý (chương/vùng lặng/kết).
 
-## 5. Còn thiếu / lưu ý
+## 4. Lưu ý
 
-- `credits.png` 854×480 của VP-905 không còn dùng trong VP-906 (credits ở
-  màn đen ending END-B10); blocker cũ đó chỉ còn ý nghĩa với fallback.
-- Phụ đề: soft mov_text + SRT rời. Muốn burn ASS 1080p thì dùng SRT đầu ra
-  làm nguồn, đừng burn cả hai lớp.
+- Không render bằng `tools/build_vp906.py` nữa (legacy deprecated; grain/
+  grade/zoom của nó là nguyên nhân mặt sần owner đã bác).
 - 200 picture khai thừa trong timeline (573 khai / 373 dùng) giữ nguyên để
   khớp VP-905; prune là việc riêng, không chặn render.
-- Sửa nội dung/thoại/nhạc sau này: sửa ở VP-905/script/asset PC trước, rồi
-  transform lại presentation sang VP-906 (giữ layer cinematic theo clip id),
-  đừng sửa lệch hai timeline.
+- Sửa nội dung/thoại/nhạc sau này: sửa script/asset PC trước, transform lại
+  presentation sang VP-906 theo clip id, đừng sửa lệch hai timeline.
+  Đổi voice file thì đo lại LUFS và cập nhật `gain_db` clip đó.

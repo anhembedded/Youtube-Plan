@@ -18,4 +18,5 @@ FX_NAMES: tuple[tuple[str, str], ...] = (
 
 # Words that already name something in the `fx` key of a layer; no effect may take one.
 NAME_CLASH: tuple[str, ...] = ("group", "adjust", "effect", "warp", "particles", "null",
-                               "comic-panel", "comic-motion", "comic-bubble", "comic-sfx", "comic-manpu", "comic-fx")
+                               "comic-panel", "comic-motion", "comic-bubble", "comic-sfx", "comic-manpu", "comic-fx",
+                               "cinematic-fullbleed", "title-typography", "chapter-typography")

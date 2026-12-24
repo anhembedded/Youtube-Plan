@@ -29,7 +29,7 @@ class ProjectAudioPlanner(AudioPlanner):
                     resolver: MomentResolver, file: str) -> tuple[SoundCue, ...]:
         levels = spec.sound_levels
         voice_db = spec.voice_mean_db if spec.voice_mean_db is not None else self._mean(project.voice, None, file)
-        cues: list[SoundCue] = [SoundCue(project.voice, 0.0, 0.0), *self._bed(project, spec, voice_db, file)]
+        cues: list[SoundCue] = [SoundCue(project.voice, 0.0, 0.0, kind="voice"), *self._bed(project, spec, voice_db, file)]
         active_music: dict[str, int] = {}
         for s in spec.scenes:
             with guarded(file, s.name):
@@ -62,7 +62,7 @@ class ProjectAudioPlanner(AudioPlanner):
             return []
         planner = BelowVoiceBedPlanner(*self._pack.bed_below_db)
         below = spec.music_below_db if spec.music_below_db is not None else self._pack.bed_default_db
-        return [planner.cue(project.music, voice_db, self._mean(project.music, None, file), below)]
+        return [dataclasses.replace(planner.cue(project.music, voice_db, self._mean(project.music, None, file), below), kind="bgm")]
 
     def _sfx_cue(self, project: VideoProject, levels: dict, scene: SceneSpec, sfx: SfxSpec,
                  span: SceneSpan, resolver: MomentResolver, voice_db: float, file: str,
@@ -98,7 +98,7 @@ class ProjectAudioPlanner(AudioPlanner):
         if seconds is not None and seconds <= 0:
             raise VidkitError(f"sound {sfx.id} would play for {seconds:g} s", file=file, scene=scene.name, fix="make `until` later than `at`, or `seconds` above 0")
         try:
-            return SoundCue(files[0], at, target_db, sfx.loop, seconds=seconds, fade_in=sfx.fade[0], fade_out=sfx.fade[1])
+            return SoundCue(files[0], at, target_db, sfx.loop, seconds=seconds, fade_in=sfx.fade[0], fade_out=sfx.fade[1], kind="sfx")
         except ValueError as e:
             raise VidkitError(f"sound {sfx.id}: {e}", file=file, scene=scene.name, fix="give the sound `until` or `seconds` when it fades, and keep the fades shorter than it") from e
 
@@ -156,6 +156,6 @@ class ProjectAudioPlanner(AudioPlanner):
         if end <= start:
             raise VidkitError(f"the music of {scene.name} would play for {end - start:g} s", file=file, scene=scene.name, fix="make `until` later than `from`")
         try:
-            return dataclasses.replace(cue, start=start, seconds=end - start + (0.0 if is_last else m.fade[1]), fade_in=m.fade[0], fade_out=m.fade[1])
+            return dataclasses.replace(cue, start=start, seconds=end - start + (0.0 if is_last else m.fade[1]), fade_in=m.fade[0], fade_out=m.fade[1], kind="bgm")
         except ValueError as e:
             raise VidkitError(f"the music of {scene.name}: {e}", file=file, scene=scene.name, fix="shorten `fade` or lengthen the scene") from e

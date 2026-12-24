@@ -86,13 +86,31 @@ def audio_too_long(spec: EditTimeline, at: Mapping[str, PlacedClip], lengths: Ma
 
 
 def overlay_across_cut(spec: EditTimeline, at: Mapping[str, PlacedClip]) -> list[EditIssue]:
-    """`TL-06`: an overlay that starts and ends inside the video but not inside one `video` clip."""
+    """`TL-06`: an overlay not fully covered by `video` clips.
+
+    An overlay may run across a cut (a title or chapter card over several
+    beats): the compiler cuts it at each cut and the fade follows the
+    overlay's own clock. What stays a fault is an overlay hanging over a
+    gap with no picture under part of it.
+    """
     videos = [p for _, _, p in _sorted(spec, at, "video")]
     end = max((p.end for p in videos), default=0.0)
     out = []
     for pointer, track, clip in located(spec):
         p = at[clip.id]
-        if track.kind == "overlay" and p.end <= end + EPS and not any(v.start - EPS <= p.start and p.end <= v.end + EPS for v in videos):
-            out.append(EditIssue("TL-06", f"overlay {clip.id} runs from {p.start:.3f} s to {p.end:.3f} s across a cut between two video clips", pointer,
-                                 "split the overlay at the cut, or stretch the video clip so it holds the overlay"))
+        if track.kind != "overlay" or p.end > end + EPS:
+            continue
+        covered, cursor = True, p.start
+        for v in videos:
+            if v.end <= cursor + EPS:
+                continue
+            if v.start > cursor + EPS:
+                covered = False
+                break
+            cursor = max(cursor, v.end)
+            if cursor >= p.end - EPS:
+                break
+        if not covered or cursor < p.end - EPS:
+            out.append(EditIssue("TL-06", f"overlay {clip.id} runs from {p.start:.3f} s to {p.end:.3f} s over a gap with no `video` clip under part of it", pointer,
+                                 "move the overlay onto picture, or fill the gap with a `video` clip"))
     return out

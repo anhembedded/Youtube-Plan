@@ -50,18 +50,24 @@ bằng nhau, pictures bằng nhau.
 - `timeline.json` — VP-906 (585 video clip gồm ending, 11 overlay,
   236 voice, 146 sfx, 16 bgm, 573 picture khai báo / 373 dùng thật).
 - `project.json` — 1920×1080@30.
-- `tools/build_vp906.py` — renderer PIL/ffmpeg chạy từ repo (xem checklist).
+- `asset-register.md` — register riêng VP-906 (path resolve từ thư mục này; chi tiết Drive ở VP-905).
+- `tools/build_vp906.py` — renderer PIL/ffmpeg cũ, **legacy deprecated**, không render nữa.
 - `PC-RENDER-CHECKLIST.md` — assemble asset + lệnh render final 1080p + QC.
 - Ý đồ/khóa hình: `../../05_SCRIPT.md` mục Đoạn kết + `../VP-905_vi/ENDING.md`
   (asset ending Drive, prompt ElevenLabs provenance).
 
-## Giới hạn kỹ thuật — nói thẳng
+## Render: vidkit native (owner chốt 2026-12-24, bác build Python)
 
-Vidkit hiện biểu diễn được full-bleed picture + zoom keys theo focal +
-crossfade; **chưa** biểu diễn được tiền cảnh procedural (bokeh/mưa/bụi),
-flicker, grade/grain/vignette/letterbox stack, typography vẽ chữ,
-fade-black theo beat. Vì vậy render final đi bằng `tools/build_vp906.py`
-(PIL/ffmpeg) ở 1920×1080, hoặc mở rộng vidkit theo spec layer trong
-timeline rồi render vidkit. Preview thử gu 854×480@10fps owner đã duyệt
-2026-12-24 (render trên nền `ccb484c`, ending còn BGM-38/43,1s; bản merge
-này đã đồng bộ ending/nhạc PC mới nên tổng dài hơn preview 16,9s).
+Vidkit đã biểu diễn đủ lớp cinematic: `cinematic-fullbleed` (full-bleed,
+camera push/pull/pan/profile-drift/macro/quiet-hold theo focal, tiền cảnh
+bokeh/mưa/bụi procedural, flicker, grade hổ phách–teal, vignette, grain,
+letterbox mềm), `title-typography`/`chapter-typography` lower-third chạy qua
+nhiều beat, transition `dissolve`/`fade-black` theo beat. Lệnh preview/final
++ assemble asset + QC ở `PC-RENDER-CHECKLIST.md`.
+
+Chuẩn da mịn khóa trong lớp native: grain trần 0.015, zoom mặt/cảnh thường
+trần 1.06 (quiet 1.04, ending 1.05, macro vật chứng 1.12), grade gần trung
+tính, không sharpen/clarity — mặt/tay mịn sáng, impasto chỉ ở vải/rèm/nền.
+Mix: voice từng clip chuẩn hóa median vai về người dẫn −19,8 LUFS bằng
+`gain_db`; BGM 14–16dB dưới voice (ending 10dB) + sidechain ducking dưới
+thoại trong mixer; loudnorm cuối −14 LUFS / −1,5 dBTP theo pack.

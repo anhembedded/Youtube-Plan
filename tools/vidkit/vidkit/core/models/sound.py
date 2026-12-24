@@ -26,6 +26,7 @@ class SoundCue:
     seconds: float | None = None
     fade_in: float = 0.0
     fade_out: float = 0.0
+    kind: str = ""          # "voice", "bgm" or "sfx" when the planner knows; the mixer ducks bgm under voice
 
     def __post_init__(self) -> None:
         if self.start < 0:
@@ -36,6 +37,8 @@ class SoundCue:
             raise ValueError("a clip needs 0 <= from < to")
         if self.seconds is not None and self.seconds <= 0:
             raise ValueError("a cue that plays for a time needs seconds above 0")
+        if self.kind not in ("", "voice", "bgm", "sfx"):
+            raise ValueError("a sound kind is voice, bgm, sfx or empty")
         if min(self.fade_in, self.fade_out) < 0 or (max(self.fade_in, self.fade_out) > 0 and self.seconds is None) or (self.seconds is not None and self.fade_in + self.fade_out > self.seconds):
             raise ValueError("fades need 0 or more seconds, a fade needs `seconds` to fit in, and both fades must fit in `seconds`")
 

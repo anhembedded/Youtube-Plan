@@ -1,5 +1,12 @@
 #!/usr/bin/env python3
-"""VP-906 cinematic renderer for Lam Di (owner-approved presentation, 2026-12-24).
+"""DEPRECATED legacy renderer — do not render VP-906 with this file.
+
+Owner rejected the Python/PIL build and its skin texture (temporal noise +
+strong grade + magnified face crops) on 2026-12-24. VP-906 renders with
+vidkit native cinematic layers; see ../PC-RENDER-CHECKLIST.md. This file is
+kept only to diff against the approved-look prototype.
+
+VP-906 cinematic renderer for Lam Di (owner-approved presentation, 2026-12-24).
 
 Reads produce/VP-906_vi/timeline.json (cinematic transform on VP-905 main
 b575d6b: PC dialogue/voice/BGM/SFX/ending BGM-39 60s are canonical) and renders
@@ -14,8 +21,8 @@ Usage (from produce/VP-906_vi, assets assembled per PC-RENDER-CHECKLIST.md):
 Audio resolves from --assets first, then repo fallbacks: voice ->
 long/vi/voice/rev5, sfx -> long/vi/sfx, bgm -> Docs/Resources/Audio/BGM.
 Pictures resolve from --assets, then ../VP-905_vi/assets (Drive-assembled).
-vidkit cannot express procedural foreground/flicker/grade stack yet, so this
-PIL/ffmpeg renderer is the final-render path until vidkit grows those layers.
+vidkit now expresses the full cinematic stack natively; this renderer is
+deprecated and must not be the preview/final path.
 """
 import argparse, json, math, os, re, subprocess, sys
 from pathlib import Path
