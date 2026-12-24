@@ -94,10 +94,10 @@ không che mặt. Dissolve giữa các đoạn 0,55s. Grain + vignette nhẹ, le
 ## 5. Nhạc — prompt ElevenLabs cho PC
 
 File thật PC đã push (commit `3153f05`):
-`long/vi/bgm/BGM-38_hanoi-1930-reverse-memory-ending.mp3` — 45,024s,
+`Docs/Resources/Audio/BGM/BGM-38_hanoi-1930-reverse-memory-ending.mp3` — 45,024s,
 −17,29 LUFS, true peak −1,26dB. Timeline clip `BGM-ENDING` trỏ
 `assets/bgm/BGM-38_hanoi-1930-reverse-memory-ending.mp3` (PC copy từ
-`long/vi/bgm/` vào `produce/VP-905_vi/assets/bgm/`), start 2866,875s,
+`Docs/Resources/Audio/BGM/` vào `produce/VP-905_vi/assets/bgm/`), start 2866,875s,
 end 2909,975s: nhạc bị trim còn 43,1s đầu, fade_in 0,8s, fade_out 4,2s để
 màn đen chữ kết im lặng (đuôi file gốc 43,1–45,0s vốn đã rất nhỏ). Không
 loop, không atempo trong timeline. Segment preview riêng mix cùng file bằng
@@ -155,7 +155,7 @@ Register mục Ending đã ghi md5/size file thật. Không SFX nào sau 37,5s
 # 1. Tải 25 ảnh Drive mục 2 (+ stage still/text plate trong register)
 #    về produce/VP-905_vi/assets/ending/ đúng tên END-*.jpg/png
 # 2. Copy nhạc/SFX PC vào project:
-#    long/vi/bgm/BGM-38_*.mp3  -> produce/VP-905_vi/assets/bgm/
+#    Docs/Resources/Audio/BGM/BGM-38_*.mp3 (hoặc BGM-39) -> produce/VP-905_vi/assets/bgm/
 #    long/vi/sfx/SFX-80..85_*.mp3 -> produce/VP-905_vi/assets/sfx/
 # 3. Render toàn phim bằng vidkit như PC-RENDER-CHECKLIST.md.
 #    Timeline đã gồm đoạn kết 2866,875-2909,975s, không nối tay.

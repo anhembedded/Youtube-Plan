@@ -356,7 +356,7 @@ verify độc lập.*
   UI-923…928, verify md5/size trong `asset-register.md` mục Ending và
   `insets-manifest.tsv` dòng chapter=ending) về
   `produce/VP-905_vi/assets/ending/` đúng tên `END-*.jpg/png`.
-- Copy nhạc/SFX PC đã có trong repo: `long/vi/bgm/BGM-38_*.mp3` →
+- Copy nhạc/SFX PC đã có trong repo: `Docs/Resources/Audio/BGM/BGM-39_*.mp3` (hoặc `BGM-38`) →
   `assets/bgm/`, `long/vi/sfx/SFX-80…85_*.mp3` → `assets/sfx/`.
   BGM-38 45,024s/−17,29 LUFS, timeline trim 43,1s + fade_out 4,2s.
 - Render 1080p: `python -m vidkit video-make <...>/produce/VP-905_vi

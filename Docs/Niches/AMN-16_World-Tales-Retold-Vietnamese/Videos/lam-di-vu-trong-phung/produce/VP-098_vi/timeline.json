@@ -19388,7 +19388,7 @@
       "clips": [
         {
           "id": "BGM",
-          "sound": "../../long/vi/bgm/BGM-02_piano-cello-history-take1.mp3",
+          "sound": "../../../../../../Resources/Audio/BGM/BGM-02_piano-cello-history-take1.mp3",
           "loop": true,
           "start": 3.7666666666666666,
           "duration": "end",
