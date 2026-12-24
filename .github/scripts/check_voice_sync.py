@@ -32,24 +32,25 @@ if SCRIPT_DIR not in sys.path:
     sys.path.insert(0, SCRIPT_DIR)
 
 from strip_voice_tags import BANNED_TAGS, parse_allow_arg, strip_all_tags, strip_tags, tags_outside  # noqa: E402
+from voice_line_ids import VOICE_LINE_ID  # noqa: E402
 
 FORBIDDEN_SSML = re.compile(r"<\s*break\b|\[(?:pause|nghỉ)[^\]]*\]", re.IGNORECASE)
 TAG_RE = re.compile(r"\[\s*([^\]\n]+?)\s*\]")
 
 # §3b table rows: | `T01` ... | beat | speaker | clean text | `file.wav` | cue |
 SEC3B_ROW_RE = re.compile(
-    r"^\|\s*`(T\d+)`(?:\s*\([^)]+\))?\s*\|[^|]*\|[^|]*\|([^|]+)\|\s*`([^`]+)`\s*\|",
+    rf"^\|\s*`({VOICE_LINE_ID})`(?:\s*\([^)]+\))?\s*\|[^|]*\|[^|]*\|([^|]+)\|\s*`([^`]+)`\s*\|",
     re.MULTILINE,
 )
 
 # §3b as sections (tables_to_sections.py): "#### `T01`" then bullets "- **Lời:** text" and "- **Tệp:** `file.wav`"
-SEC3B_HEAD_RE = re.compile(r"^#{3,6}\s+`(T\d+)`(?:\s*\([^)]+\))?\s*$", re.MULTILINE)
+SEC3B_HEAD_RE = re.compile(rf"^#{{3,6}}\s+`({VOICE_LINE_ID})`(?:\s*\([^)]+\))?\s*$", re.MULTILINE)
 SEC3B_TEXT_RE = re.compile(r"^-\s+\*\*L\u1eddi:\*\*[ \t]*(.*)$", re.MULTILINE)
 SEC3B_FILE_RE = re.compile(r"^-\s+\*\*T\u1ec7p:\*\*[ \t]*`([^`]+)`", re.MULTILINE)
 
 # §4 clean ```text blocks
 SEC4_BLOCK_RE = re.compile(
-    r"\*\*`(T\d+)`\*\*[^\n]*?->\s*`([^`]+)`[^\n]*\n```text\n(.*?)\n```",
+    rf"\*\*`({VOICE_LINE_ID})`\*\*[^\n]*?->\s*`([^`]+)`[^\n]*\n```text\n(.*?)\n```",
     re.DOTALL,
 )
 
@@ -114,7 +115,7 @@ def parse_05b_sections(text: str) -> dict:
             if "\t" in line:
                 tid, payload = line.split("\t", 1)
                 tid = tid.strip()
-                if re.fullmatch(r"T\d+", tid):
+                if re.fullmatch(VOICE_LINE_ID, tid):
                     sec4b.append({
                         "tid": tid,
                         "text": _norm_spaces(payload),

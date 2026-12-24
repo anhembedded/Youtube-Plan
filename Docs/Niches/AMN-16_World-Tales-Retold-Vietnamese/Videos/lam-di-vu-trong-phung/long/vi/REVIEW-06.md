@@ -1,6 +1,6 @@
 # REVIEW-06 — Review độc lập 06 / 06b / Comic · Làm Đĩ (AMN-16)
 
-- **Skill:** `review-preproduction` (QG-7, độc lập trong context, không độc lập model; reviewer không viết/sửa các file được review).
+- **Lượt rà soát:** QG-7, ngữ cảnh riêng, cùng loại mô hình. Người rà soát không viết hoặc sửa tài liệu được kiểm.
 - **Package:** `05_SCRIPT.md`, `06_VISUAL_STORYBOARD.md`, `06b_AUDIO_DESIGN.md`, `06_COMIC_PAGE_DIRECTION.md`.
 - **Stage:** Idea stage, Profile B Long 16:9. Chưa gen ảnh/giọng nên crop thật, tỉ lệ trên master thật, stock, gain/LUFS, timing theo take là **chờ dựng / chờ giọng**, không tính defect.
 - **Không làm:** không sửa file gốc, không gen ảnh/giọng, không push.

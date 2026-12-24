@@ -3,7 +3,7 @@
 
 - **Video:** America's Electronic Fence vs. a Transistor Radio (`mcnamara-electronic-fence-1966-1973`)
 - **Định dạng:** Bản dài `16:9` (`1920×1080 @ 30 fps`, **`21:08.94`**, `498.9 MiB`, `h264_nvenc` + `aac 192k` + nhúng sẵn phụ đề **`239` cue**)
-- **File khóa (`sha256`):** [`../../../produce/VP-047_en/build/mcnamara-electronic-fence-1966-1973.mkv`](../../../produce/VP-047_en/build/mcnamara-electronic-fence-1966-1973.mkv) — **`B039CCCAECD958CC641585F52EF78DF1FB5C17052A861EE2A1D0B13350DF54B8`**
+- **File khóa (`sha256`):** `../../../produce/VP-047_en/build/mcnamara-electronic-fence-1966-1973.mkv` (đầu ra dựng cục bộ của [VP-047_en](../../../produce/VP-047_en/project.json)) — **`B039CCCAECD958CC641585F52EF78DF1FB5C17052A861EE2A1D0B13350DF54B8`**
 - **File phụ đề rời (dự phòng upload Studio):** [`../../../produce/VP-047_en/mcnamara-electronic-fence-1966-1973_full_239.srt`](../../../produce/VP-047_en/mcnamara-electronic-fence-1966-1973_full_239.srt) (`239` câu)
 - **Bộ 3 Thumbnail `1920×1080` đã dựng:**
   - Slot 1 (mặc định): [`thumbnail_1_billion-vs-radio.jpg`](thumbnail_1_billion-vs-radio.jpg) (copy chuẩn: [`thumbnail_16x9.jpg`](thumbnail_16x9.jpg))

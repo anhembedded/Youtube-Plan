@@ -27,6 +27,8 @@ import re
 import sys
 from pathlib import Path
 
+from voice_line_ids import VOICE_LINE_ID
+
 SELFHARM_TOPIC_RE = re.compile(
     r"tự\s*tử|tự\s*kết\s*liễu|tự\s*vẫn|tự\s*hại|suicide|self[\s-]harm|kill\s+(?:him|her|my|them)self",
     re.IGNORECASE,
@@ -60,11 +62,11 @@ INVENTORY_PATS = {
 }
 
 SCRIPT_LINE_RE = re.compile(
-    r"^- \*\*(?:Lời dẫn|Narration)\s*`(T\d+)`[^\n]*\n\s*> (.+)$",
+    rf"^- \*\*(?:Lời dẫn|Narration)\s*`({VOICE_LINE_ID})`[^\n]*\n\s*> (.+)$",
     re.MULTILINE,
 )
 VOICE_BLOCK_RE = re.compile(
-    r"^\*\*`(T\d+)`\*\*[^\n]*\n```text\s*\n(.*?)\n```",
+    rf"^\*\*`({VOICE_LINE_ID})`\*\*[^\n]*\n```text\s*\n(.*?)\n```",
     re.MULTILINE | re.DOTALL,
 )
 

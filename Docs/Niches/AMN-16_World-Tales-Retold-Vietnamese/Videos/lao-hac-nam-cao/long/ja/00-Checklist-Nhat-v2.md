@@ -1,6 +1,6 @@
-# Checklist Lão Hạc Nhật v2 — bám rule/skill, chưa đăng
+# Checklist Lão Hạc Nhật v2 — đối chiếu quy chuẩn sản xuất, chưa đăng
 
-Log đọc: skill `narrated_story_video_production`, checklist rà skill/inset QC bản Việt, kịch bản Nhật–Việt song song 146 dòng, gói đăng Nhật–Việt, timeline/overlay bản Việt (chỉ để map inset đúng dòng thoại, không clone timeline).
+Đã đối chiếu quy trình `narrated_story_video_production`, checklist kiểm inset của bản Việt, kịch bản Nhật–Việt song song 146 dòng, gói đăng Nhật–Việt, timeline/overlay bản Việt (chỉ để map inset đúng dòng thoại, không clone timeline).
 
 ## Khác biệt bản địa hóa chống trùng nội dung (so bản Việt)
 - [x] Kịch bản Nhật bản địa hóa riêng: meme/hài Nhật (ツッコミ, 財務大臣, 歩く青信号…), không dịch từng chữ; cột Việt song song đủ 146/146 dòng cho owner duyệt (`01-Kich-ban-Nhat-Viet-song-song.md`).

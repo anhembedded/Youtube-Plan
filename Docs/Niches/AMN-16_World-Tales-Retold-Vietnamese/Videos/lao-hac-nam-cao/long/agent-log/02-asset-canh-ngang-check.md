@@ -179,7 +179,7 @@ Phương pháp khóa cho toàn bộ 64: mỗi cảnh 1 hình riêng full-frame 2
 ## 6. Checklist tick bằng chứng (cổng 2 — phần hình cảnh ngang)
 | Tick | Mục | Bằng chứng |
 |---|---|---|
-| [x] | Đọc rule/skill/checklist mẫu + log Agent 1 | mục 1 log này |
+| [x] | Đối chiếu quy trình sản xuất, checklist mẫu và nhật ký đầu vào | mục 1 log này |
 | [x] | Check chéo Agent 1 đủ 64 cảnh nhân vật/BG/inset | mục 2 |
 | [x] | Asset đã duyệt đủ số lượng/kích thước | mục 3, kiểm máy 7/25/13+4/25/64 |
 | [x] | SC01–SC64 riêng từng cảnh, full-frame 2560×1440, đúng neo/BG, không chữ/badge cháy, safe zone trên/dưới | mục 4 + contact sheet |

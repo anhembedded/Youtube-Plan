@@ -767,7 +767,7 @@
 | `VO-231` | T231_narrator_sc63.mp3 · `assets/voice/T231_narrator_sc63.mp3` | Repo long/vi voice canonical rev5 / sfx / bgm | In-house |
 | `VO-232` | T232_narrator_sc64.mp3 · `assets/voice/T232_narrator_sc64.mp3` | Repo long/vi voice canonical rev5 / sfx / bgm | In-house |
 | `SFX-69` | SFX-69_hanoi-1930-night-street-clogs.mp3 · `assets/sfx/SFX-69_hanoi-1930-night-street-clogs.mp3` | Repo long/vi voice canonical rev5 / sfx / bgm | In-house |
-| `SFX-74` | SFX-74_felt-hat-drop-tile.mp3 · `assets/sfx/SFX-74_felt-hat-drop-tile.mp3` | Repo long/vi voice canonical rev5 / sfx / bgm | In-house |
+| `SFX-74` | Tiếng mũ nỉ rơi xuống nền gạch · `assets/sfx/SFX-74_felt-hat-drop-tile.mp3` | Repo long/vi voice canonical rev5 / sfx / bgm | In-house |
 | `SFX-25` | SFX-25_room-tone-quiet.mp3 · `assets/sfx/SFX-25_room-tone-quiet.mp3` | Repo long/vi voice canonical rev5 / sfx / bgm | In-house |
 | `SFX-28` | SFX-28_paper-rustle.mp3 · `assets/sfx/SFX-28_paper-rustle.mp3` | Repo long/vi voice canonical rev5 / sfx / bgm | In-house |
 | `SFX-73` | SFX-73_schoolyard-distant-whispers.mp3 · `assets/sfx/SFX-73_schoolyard-distant-whispers.mp3` | Repo long/vi voice canonical rev5 / sfx / bgm | In-house |

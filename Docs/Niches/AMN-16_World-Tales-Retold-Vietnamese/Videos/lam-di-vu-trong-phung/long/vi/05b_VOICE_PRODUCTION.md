@@ -1,8 +1,8 @@
 # 05b — Hồ sơ Sản xuất Giọng đọc · Làm Đĩ (Single-Stream · Audio Tags)
 
 - **Video:** Làm Đĩ (`lam-di-vu-trong-phung`), bản dài 16:9, tiếng Việt
-- **Ngày cập nhật:** 2026-12-23 (đồng bộ lại toàn bộ theo script owner duyệt cảnh 22–64, skill `direct-voice-acting`)
-- **Trạng thái:** 🟡 Rev 5 đồng bộ SC-01..64, chờ owner duyệt 05B. **Chưa gen giọng, chưa push**; Tier C credit và real-ear gate pending.
+- **Ngày cập nhật:** 2026-12-23 (đồng bộ lại toàn bộ theo script owner duyệt cảnh 22–64)
+- **Trạng thái:** 🟡 Rev 5 đồng bộ SC-01..64, chờ owner duyệt 05B. **Chưa gen giọng, chưa push**; chờ owner duyệt chi phí và nghe mẫu.
 - **Kịch bản đối chiếu:** [05_SCRIPT.md](05_SCRIPT.md), 64 cảnh, **236 câu** (`T001–T232` + `T135.1`, `T135.2`, `T142.1`, `T180.1`), đồng bộ 1:1 T-ID.
 - **Thay đổi đợt này:** hài tỉnh bơ người dẫn, gợi cảm tinh tế cảnh trưởng thành, T135.1/T135.2 nhân quả tai tiếng, T142.1 bình luận đời, T180.1 bà chủ trả lời thay mẹ, cảnh 34 viết lại, cảnh 49 bỏ bệnh thành mệt mỏi, bỏ tên kênh cảnh 63.
 
@@ -1263,7 +1263,7 @@ Kể lại theo tiểu thuyết Làm Đĩ của nhà văn Vũ Trọng Phụng, �
 | Đồng bộ T-ID 05↔05b | kiểm cơ học parse script/05b | **PASS cơ học** | 64 cảnh, 236/236 T-ID, không trùng, không thiếu |
 | Tag cấm | grep sad/excited/curious | **0** | Chỉ dryly/sober/measured/warmly chọn lọc |
 | Vùng không đùa | rà cảnh 20,21,42,45,56 | **Sạch hài/tag cười** | Sober/flat/lặng |
-| Scratch A/B | ≤10 take phân tầng §5b | **Pending** | Chưa gen, chờ duyệt credit Tier C |
+| Scratch A/B | ≤10 take phân tầng §5b | **Pending** | Chưa gen, chờ duyệt chi phí tạo giọng |
 | Real-ear | Owner nghe 1× | **Pending** | Chưa có take mới, không kế thừa PASS cũ |
 
 ### 5a. Danh sách Re-render / Kiểm lại (2026-12-23, Rev 5)
@@ -1805,4 +1805,4 @@ Tiêu chí đạt: không đọc tag thành tiếng, không khóc/run thừa, c�
 - **Giọng supplement/counterpoint/withhold:** Đều, rõ; lặng cuối đủ dài.
 
 ---
-**Handoff:** 05B Rev 5 chờ owner duyệt. Chưa gen giọng, chưa push, Tier C credit pending, real-ear pending.
+**Handoff:** 05B Rev 5 chờ owner duyệt. Chưa gen giọng, chưa push, chờ owner duyệt chi phí và nghe mẫu.

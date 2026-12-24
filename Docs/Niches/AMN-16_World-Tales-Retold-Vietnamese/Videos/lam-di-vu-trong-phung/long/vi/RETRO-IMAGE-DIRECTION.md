@@ -220,4 +220,4 @@ Bổ sung đúng hướng là biến đạo diễn hình ảnh thành quy trình
 
 **đọc toàn bộ script → lập visual bible → khóa anchor/state → viết scene packet → đạo diễn điện ảnh → gen pilot → review gate → nhân rộng.**
 
-Đó là chuẩn cần đưa vào skill đạo diễn hình ảnh và dùng cho các video sau, không chỉ sửa riêng Làm Đĩ.
+Đó là chuẩn cần đưa vào quy trình đạo diễn hình ảnh và dùng cho các video sau, không chỉ sửa riêng Làm Đĩ.

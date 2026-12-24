@@ -25,7 +25,7 @@
 |---|---|---|
 | [x] | Đọc log Agent 1 (64 cảnh, VO-001..VO-229, 5.418 tiếng, meme 01–32 cắt từ 45, quét nhạy cảm 0) | `agent-log/01-script-rule-check.md`; đếm máy lại: 229 VO, 5.418 tiếng, 23.529 ký tự, 0 dòng thiếu người nói/biểu cảm |
 | [x] | Đọc log Agent 2 hình ngang 64/64 ĐẠT | `agent-log/02-asset-canh-ngang-check.md` |
-| [x] | Đọc skill sản xuất + checklist mẫu + test v4 meta | `narrated_story_video_production/SKILL.md`, `Checklist-bam-rule-mau.md`, `test-v4-meta.json` (30.896s, Ông giáo vd2_smoky_teacup, lão Hạc magnus) |
+| [x] | Đọc quy trình sản xuất + checklist mẫu + test v4 meta | `narrated_story_video_production/SKILL.md`, `Checklist-bam-rule-mau.md`, `test-v4-meta.json` (30.896s, Ông giáo vd2_smoky_teacup, lão Hạc magnus) |
 | [x] | Không bịa tên kênh/nhà sản xuất; credits ghi giọng thật ở trên, tên nhà sản xuất để trống chờ owner | log Agent 1 mục 2 |
 
 ## Cổng 3 — Giọng

@@ -2,7 +2,7 @@
 
 - **Verdict:** 🟡 **REVISE** — không Critical, 2 Major cần sửa trước scratch/gen; còn lại PASS.
 - **Stage:** Idea stage, chờ giọng. Chưa có take mới, real-ear pending, không tuyên bố sounds good.
-- **Independence:** Reviewer độc lập trong context riêng, không phải người viết 05B; độc lập về context, không độc lập về model, theo skill review-preproduction.
+- **Independence:** Lượt rà soát sử dụng ngữ cảnh riêng và cùng loại mô hình. Người rà soát không viết hồ sơ 05B.
 - **File review:** `05_SCRIPT.md` và `05b_VOICE_PRODUCTION.md` cùng thư mục. Không sửa 05B, không gen giọng, không push.
 
 ## Kiểm chứng cơ học
@@ -41,4 +41,4 @@
 - **Status:** 🟢 Đã sửa (header `05_SCRIPT.md` hiện đã ghi `236` câu).
 
 ## Kết luận
-05B Rev 5 đạo diễn giọng đúng tư duy ngược, đồng bộ script, tiết chế và hài tỉnh bơ đúng chỗ. Sửa D1, D2 rồi re-verify, sau đó owner duyệt HG-2 và Tier C credit trước scratch/gen. Chưa PASS vì còn Major mở.
+05B Rev 5 đạo diễn giọng đúng tư duy ngược, đồng bộ script, tiết chế và hài tỉnh bơ đúng chỗ. Sửa D1, D2 rồi re-verify, sau đó owner duyệt HG-2 và chi phí tạo giọng trước scratch/gen. Chưa PASS vì còn Major mở.

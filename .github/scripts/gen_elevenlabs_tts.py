@@ -42,6 +42,7 @@ if SCRIPT_DIR not in sys.path:
     sys.path.insert(0, SCRIPT_DIR)
 
 from strip_voice_tags import BANNED_TAGS, strip_all_tags  # noqa: E402
+from voice_line_ids import VOICE_LINE_ID  # noqa: E402
 
 API_BASE = "https://api.elevenlabs.io/v1/text-to-speech"
 TAG_RE = re.compile(r"\[([^\[\]\n]+)\]")
@@ -50,11 +51,11 @@ INLINE_IPA_RE = re.compile(r'"/[^"\n]+/"')
 
 SEC_HEAD_RE = re.compile(r"^###\s+(?:Beat\s+)?`?((?:SC|B)-?\d+)`?(?:[^\n]*)$", re.MULTILINE | re.IGNORECASE)
 SEC4_LINE_RE = re.compile(
-    r"^\*\*`(T\d+)`\*\*(?:\s*\(`([^`]+)`\))?[^\n]*?->\s*`([^`]+)`[^\n]*\n```text\s*\n(.*?)\n```",
+    rf"^\*\*`({VOICE_LINE_ID})`\*\*(?:\s*\(`([^`]+)`\))?[^\n]*?->\s*`([^`]+)`[^\n]*\n```text\s*\n(.*?)\n```",
     re.MULTILINE | re.DOTALL,
 )
 SEC3B_ROW_RE = re.compile(
-    r"^\|\s*`(T\d+)`\s*\|\s*`?((?:SC|B)-?\d+)`?\s*\|\s*([^|]+?)\s*\|[^|]*\|\s*`([^`]+)`\s*\|",
+    rf"^\|\s*`({VOICE_LINE_ID})`\s*\|\s*`?((?:SC|B)-?\d+)`?\s*\|\s*([^|]+?)\s*\|[^|]*\|\s*`([^`]+)`\s*\|",
     re.MULTILINE | re.IGNORECASE,
 )
 TSV_BLOCK_RE = re.compile(r"```tsv\s*\n(.*?)\n```", re.DOTALL)
@@ -97,7 +98,7 @@ def parse_05b_items(path_05b: str) -> tuple[str, list[dict]]:
                     continue
                 tid, payload = ln.split("\t", 1)
                 tid = tid.strip()
-                if not re.fullmatch(r"T\d+", tid):
+                if not re.fullmatch(VOICE_LINE_ID, tid):
                     continue
                 unit, speaker, fname = meta.get(tid, ("ALL", "NARRATOR", f"{tid}.mp3"))
                 items.append({

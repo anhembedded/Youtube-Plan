@@ -37,6 +37,7 @@ if SCRIPT_DIR not in sys.path:
     sys.path.insert(0, SCRIPT_DIR)
 
 from strip_voice_tags import BANNED_TAGS  # noqa: E402
+from voice_line_ids import VOICE_LINE_ID  # noqa: E402
 
 HUMOR_TAGS = {
     "chuckles",
@@ -84,11 +85,11 @@ SSML_OR_PAUSE_PAT = re.compile(r"<\s*break\b|\[(?:pause|long\s+pause|short\s+pau
 TAG_RE = re.compile(r"\[([^\[\]\n]+)\]")
 
 SEC_HEAD_RE = re.compile(r"^###\s+(?:Beat\s+)?`?((?:SC|B)-?\d+)`?(?:[^\n]*)$", re.MULTILINE | re.IGNORECASE)
-SEC3B_TABLE_MAP_RE = re.compile(r"^\|\s*`(T\d+)`\s*\|\s*`?((?:SC|B)-?\d+)`?\s*\|", re.MULTILINE | re.IGNORECASE)
-SEC3B_HEAD_MAP_RE = re.compile(r"^#{3,6}\s+`(T\d+)`\s*$", re.MULTILINE)
+SEC3B_TABLE_MAP_RE = re.compile(rf"^\|\s*`({VOICE_LINE_ID})`\s*\|\s*`?((?:SC|B)-?\d+)`?\s*\|", re.MULTILINE | re.IGNORECASE)
+SEC3B_HEAD_MAP_RE = re.compile(rf"^#{{3,6}}\s+`({VOICE_LINE_ID})`\s*$", re.MULTILINE)
 SEC3B_BEAT_BULLET_RE = re.compile(r"^-\s+\*\*Beat:\*\*\s*`?((?:SC|B)-?\d+)`?", re.MULTILINE | re.IGNORECASE)
 SEC4_LINE_RE = re.compile(
-    r"^\*\*`(T\d+)`\*\*(?:\s*\(`([^`]+)`\))?[^\n]*?->\s*`([^`]+)`[^\n]*\n```text\s*\n(.*?)\n```",
+    rf"^\*\*`({VOICE_LINE_ID})`\*\*(?:\s*\(`([^`]+)`\))?[^\n]*?->\s*`([^`]+)`[^\n]*\n```text\s*\n(.*?)\n```",
     re.MULTILINE | re.DOTALL,
 )
 TSV_BLOCK_RE = re.compile(r"```tsv\s*\n(.*?)\n```", re.DOTALL)
@@ -245,7 +246,7 @@ def _parse_lines_in_body(ukey: str, body: str, is_tsv: bool) -> list[dict]:
                     continue
                 tid, payload = ln.split("\t", 1)
                 tid = tid.strip()
-                if re.fullmatch(r"T\d+", tid):
+                if re.fullmatch(VOICE_LINE_ID, tid):
                     tags = [t.strip().lower() for t in TAG_RE.findall(payload)]
                     lines.append({"unit": ukey, "tid": tid, "spk": "", "tags": tags, "raw": payload})
     else:
