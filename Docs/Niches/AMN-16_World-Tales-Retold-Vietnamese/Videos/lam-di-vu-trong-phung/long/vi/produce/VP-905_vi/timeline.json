@@ -62259,7 +62259,7 @@
           "id": "SFX80-ENDING",
           "sound": "assets/sfx/SFX-80_diary-pages-turn-close.mp3",
           "start": 2874.075,
-          "end": 2877.075,
+          "end": 2877.065,
           "fade_in": 0.3,
           "fade_out": 0.5,
           "gain_db": -16,
@@ -62269,7 +62269,7 @@
           "id": "SFX81-ENDING",
           "sound": "assets/sfx/SFX-81_hanoi-1930-red-light-street-night.mp3",
           "start": 2877.375,
-          "end": 2886.375,
+          "end": 2883.365,
           "fade_in": 0.3,
           "fade_out": 0.5,
           "gain_db": -20,
@@ -62279,7 +62279,7 @@
           "id": "SFX82-ENDING",
           "sound": "assets/sfx/SFX-82_fountain-pen-debt-ledger-turn.mp3",
           "start": 2885.675,
-          "end": 2888.675,
+          "end": 2888.665,
           "fade_in": 0.3,
           "fade_out": 0.5,
           "gain_db": -16,
@@ -62289,7 +62289,7 @@
           "id": "SFX83-ENDING",
           "sound": "assets/sfx/SFX-83_vintage-wedding-room-quiet.mp3",
           "start": 2888.875,
-          "end": 2895.375,
+          "end": 2893.865,
           "fade_in": 0.3,
           "fade_out": 0.5,
           "gain_db": -18,
@@ -62299,7 +62299,7 @@
           "id": "SFX84-ENDING",
           "sound": "assets/sfx/SFX-84_hanoi-1930-cafe-after-rain-tram.mp3",
           "start": 2898.375,
-          "end": 2904.875,
+          "end": 2904.365,
           "fade_in": 0.3,
           "fade_out": 0.5,
           "gain_db": -20,
@@ -62309,7 +62309,7 @@
           "id": "SFX85-ENDING",
           "sound": "assets/sfx/SFX-85_hanoi-1930-morning-schoolyard-bell.mp3",
           "start": 2907.875,
-          "end": 2915.875,
+          "end": 2914.865,
           "fade_in": 0.3,
           "fade_out": 0.5,
           "gain_db": -20,
@@ -62479,7 +62479,7 @@
           "fade_in": 0.25,
           "fade_out": 2.0,
           "comment": "BGM-39 timelapse (60.03s, -16.6 dB mean / -0.8 dB max). Giay 50.0s = chuyen sang END-B10 ('Dung ket toi em khi chua doc het'). Full cinema level (khong loi thoai).",
-          "gain_db": 0.0
+          "below_voice_db": 12
         }
       ]
     }
