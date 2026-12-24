@@ -364,5 +364,5 @@ verify độc lập.*
   các mục trên; ending thêm `assets/ending/`). Kiểm frame ở 2870s (hiện
   tại), 2877s (đèn đỏ), 2895s (tân thời), 2902s (áo trắng), 2908s (màn đen
   credits) và nghe điểm nối 2866,875s.
-- Còn thiếu ngoài đoạn kết: file `SFX-75…79` timeline trỏ tới chưa có trong
-  repo/register — PC bổ sung file thật vào `long/vi/sfx/` trước final.
+- `SFX-75…79` đã có file thật trong `Docs/Resources/Audio/SFX/` và đã copy
+  đủ vào `long/vi/sfx/` + `VP-905_vi/assets/sfx/` (đồng bộ 2026-12-24).

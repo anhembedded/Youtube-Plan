@@ -59498,7 +59498,7 @@
         {
           "id": "END-B01",
           "start": 2866.875,
-          "end": 2872.875,
+          "end": 2874.875,
           "source": "backdrop",
           "layer": {
             "fx": "group",
@@ -59540,7 +59540,7 @@
                     "ease": "linear"
                   },
                   {
-                    "t": 6.0,
+                    "t": 8.0,
                     "scale": 1.045
                   }
                 ]
@@ -59554,8 +59554,8 @@
         },
         {
           "id": "END-B02",
-          "start": 2872.875,
-          "end": 2874.375,
+          "start": 2874.875,
+          "end": 2876.875,
           "source": "backdrop",
           "layer": {
             "fx": "group",
@@ -59597,7 +59597,7 @@
                     "ease": "linear"
                   },
                   {
-                    "t": 1.5,
+                    "t": 2.0,
                     "scale": 1.0
                   }
                 ]
@@ -59611,8 +59611,8 @@
         },
         {
           "id": "END-B03",
-          "start": 2874.375,
-          "end": 2880.375,
+          "start": 2876.875,
+          "end": 2886.375,
           "source": "backdrop",
           "layer": {
             "fx": "group",
@@ -59654,7 +59654,7 @@
                     "ease": "linear"
                   },
                   {
-                    "t": 6.0,
+                    "t": 9.5,
                     "scale": 1.0
                   }
                 ]
@@ -59668,8 +59668,8 @@
         },
         {
           "id": "END-B04",
-          "start": 2880.375,
-          "end": 2881.875,
+          "start": 2886.375,
+          "end": 2888.375,
           "source": "backdrop",
           "layer": {
             "fx": "group",
@@ -59711,7 +59711,7 @@
                     "ease": "linear"
                   },
                   {
-                    "t": 1.5,
+                    "t": 2.0,
                     "scale": 1.0
                   }
                 ]
@@ -59725,8 +59725,8 @@
         },
         {
           "id": "END-B05",
-          "start": 2881.875,
-          "end": 2887.875,
+          "start": 2888.375,
+          "end": 2895.875,
           "source": "backdrop",
           "layer": {
             "fx": "group",
@@ -59768,7 +59768,7 @@
                     "ease": "linear"
                   },
                   {
-                    "t": 6.0,
+                    "t": 7.5,
                     "scale": 1.045
                   }
                 ]
@@ -59782,8 +59782,8 @@
         },
         {
           "id": "END-B06",
-          "start": 2887.875,
-          "end": 2889.375,
+          "start": 2895.875,
+          "end": 2897.875,
           "source": "backdrop",
           "layer": {
             "fx": "group",
@@ -59825,7 +59825,7 @@
                     "ease": "linear"
                   },
                   {
-                    "t": 1.5,
+                    "t": 2.0,
                     "scale": 1.0
                   }
                 ]
@@ -59839,8 +59839,8 @@
         },
         {
           "id": "END-B07",
-          "start": 2889.375,
-          "end": 2895.375,
+          "start": 2897.875,
+          "end": 2905.375,
           "source": "backdrop",
           "layer": {
             "fx": "group",
@@ -59882,7 +59882,7 @@
                     "ease": "linear"
                   },
                   {
-                    "t": 6.0,
+                    "t": 7.5,
                     "scale": 1.0
                   }
                 ]
@@ -59896,8 +59896,8 @@
         },
         {
           "id": "END-B08",
-          "start": 2895.375,
-          "end": 2896.875,
+          "start": 2905.375,
+          "end": 2907.375,
           "source": "backdrop",
           "layer": {
             "fx": "group",
@@ -59939,7 +59939,7 @@
                     "ease": "linear"
                   },
                   {
-                    "t": 1.5,
+                    "t": 2.0,
                     "scale": 1.0
                   }
                 ]
@@ -59953,8 +59953,8 @@
         },
         {
           "id": "END-B09",
-          "start": 2896.875,
-          "end": 2904.375,
+          "start": 2907.375,
+          "end": 2916.875,
           "source": "backdrop",
           "layer": {
             "fx": "group",
@@ -59996,7 +59996,7 @@
                     "ease": "linear"
                   },
                   {
-                    "t": 7.5,
+                    "t": 9.5,
                     "scale": 1.03
                   }
                 ]
@@ -60010,8 +60010,8 @@
         },
         {
           "id": "END-B10",
-          "start": 2904.375,
-          "end": 2909.975,
+          "start": 2916.875,
+          "end": 2926.875,
           "source": "backdrop",
           "layer": {
             "fx": "group",
@@ -60053,7 +60053,7 @@
                     "ease": "linear"
                   },
                   {
-                    "t": 5.6,
+                    "t": 10.0,
                     "scale": 1.0
                   }
                 ]
@@ -60703,7 +60703,7 @@
         {
           "id": "END-TEXT-1",
           "start": 2866.875,
-          "end": 2872.875,
+          "end": 2874.875,
           "source": "backdrop",
           "layer": {
             "fx": "comic-panel",
@@ -60739,8 +60739,8 @@
         },
         {
           "id": "END-TEXT-2",
-          "start": 2874.375,
-          "end": 2880.375,
+          "start": 2876.875,
+          "end": 2886.375,
           "source": "backdrop",
           "layer": {
             "fx": "comic-panel",
@@ -60776,8 +60776,8 @@
         },
         {
           "id": "END-TEXT-3",
-          "start": 2881.875,
-          "end": 2887.875,
+          "start": 2888.375,
+          "end": 2895.875,
           "source": "backdrop",
           "layer": {
             "fx": "comic-panel",
@@ -60813,8 +60813,8 @@
         },
         {
           "id": "END-TEXT-4",
-          "start": 2889.375,
-          "end": 2895.375,
+          "start": 2897.875,
+          "end": 2905.375,
           "source": "backdrop",
           "layer": {
             "fx": "comic-panel",
@@ -60850,8 +60850,8 @@
         },
         {
           "id": "END-TEXT-5",
-          "start": 2896.875,
-          "end": 2904.375,
+          "start": 2907.375,
+          "end": 2916.875,
           "source": "backdrop",
           "layer": {
             "fx": "comic-panel",
@@ -62258,8 +62258,8 @@
         {
           "id": "SFX80-ENDING",
           "sound": "assets/sfx/SFX-80_diary-pages-turn-close.mp3",
-          "start": 2872.075,
-          "end": 2875.075,
+          "start": 2874.075,
+          "end": 2877.075,
           "fade_in": 0.3,
           "fade_out": 0.5,
           "gain_db": -16,
@@ -62268,8 +62268,8 @@
         {
           "id": "SFX81-ENDING",
           "sound": "assets/sfx/SFX-81_hanoi-1930-red-light-street-night.mp3",
-          "start": 2874.375,
-          "end": 2880.375,
+          "start": 2877.375,
+          "end": 2886.375,
           "fade_in": 0.3,
           "fade_out": 0.5,
           "gain_db": -20,
@@ -62278,8 +62278,8 @@
         {
           "id": "SFX82-ENDING",
           "sound": "assets/sfx/SFX-82_fountain-pen-debt-ledger-turn.mp3",
-          "start": 2879.675,
-          "end": 2882.675,
+          "start": 2885.675,
+          "end": 2888.675,
           "fade_in": 0.3,
           "fade_out": 0.5,
           "gain_db": -16,
@@ -62288,8 +62288,8 @@
         {
           "id": "SFX83-ENDING",
           "sound": "assets/sfx/SFX-83_vintage-wedding-room-quiet.mp3",
-          "start": 2882.375,
-          "end": 2887.375,
+          "start": 2888.875,
+          "end": 2895.375,
           "fade_in": 0.3,
           "fade_out": 0.5,
           "gain_db": -18,
@@ -62298,8 +62298,8 @@
         {
           "id": "SFX84-ENDING",
           "sound": "assets/sfx/SFX-84_hanoi-1930-cafe-after-rain-tram.mp3",
-          "start": 2889.375,
-          "end": 2895.375,
+          "start": 2898.375,
+          "end": 2904.875,
           "fade_in": 0.3,
           "fade_out": 0.5,
           "gain_db": -20,
@@ -62308,8 +62308,8 @@
         {
           "id": "SFX85-ENDING",
           "sound": "assets/sfx/SFX-85_hanoi-1930-morning-schoolyard-bell.mp3",
-          "start": 2896.875,
-          "end": 2903.875,
+          "start": 2907.875,
+          "end": 2915.875,
           "fade_in": 0.3,
           "fade_out": 0.5,
           "gain_db": -20,
@@ -62473,13 +62473,13 @@
         },
         {
           "id": "BGM-ENDING",
-          "sound": "assets/bgm/BGM-38_hanoi-1930-reverse-memory-ending.mp3",
+          "sound": "assets/bgm/BGM-39_hanoi-1930-timelapse-memory-ending.mp3",
           "start": 2866.875,
-          "end": 2909.975,
-          "below_voice_db": 12,
-          "fade_in": 0.8,
-          "fade_out": 4.2,
-          "comment": "PC ElevenLabs BGM-38 (45.024s, -17.29 LUFS) trim con 43.1s trong clip, fade_out 4.2s de man den cuoi im lang; khong loop"
+          "end": 2926.875,
+          "fade_in": 0.25,
+          "fade_out": 2.0,
+          "comment": "BGM-39 timelapse (60.03s, -16.6 dB mean / -0.8 dB max). Giay 50.0s = chuyen sang END-B10 ('Dung ket toi em khi chua doc het'). Full cinema level (khong loi thoai).",
+          "gain_db": 0.0
         }
       ]
     }
