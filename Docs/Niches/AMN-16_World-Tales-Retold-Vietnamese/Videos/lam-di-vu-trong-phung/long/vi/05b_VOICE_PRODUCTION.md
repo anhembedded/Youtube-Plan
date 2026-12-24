@@ -1,1808 +1,6238 @@
-# 05b — Hồ sơ Sản xuất Giọng đọc · Làm Đĩ (Single-Stream · Audio Tags)
+# 05b — Hồ sơ Sản xuất Giọng đọc · Làm Đĩ (K2 · Single-Stream · Audio Tags)
 
 - **Video:** Làm Đĩ (`lam-di-vu-trong-phung`), bản dài 16:9, tiếng Việt
-- **Ngày cập nhật:** 2026-12-23 (đồng bộ lại toàn bộ theo script owner duyệt cảnh 22–64)
-- **Trạng thái:** 🟡 Rev 5 đồng bộ SC-01..64, chờ owner duyệt 05B. **Chưa gen giọng, chưa push**; chờ owner duyệt chi phí và nghe mẫu.
-- **Kịch bản đối chiếu:** [05_SCRIPT.md](05_SCRIPT.md), 64 cảnh, **236 câu** (`T001–T232` + `T135.1`, `T135.2`, `T142.1`, `T180.1`), đồng bộ 1:1 T-ID.
-- **Thay đổi đợt này:** hài tỉnh bơ người dẫn, gợi cảm tinh tế cảnh trưởng thành, T135.1/T135.2 nhân quả tai tiếng, T142.1 bình luận đời, T180.1 bà chủ trả lời thay mẹ, cảnh 34 viết lại, cảnh 49 bỏ bệnh thành mệt mỏi, bỏ tên kênh cảnh 63.
+- **Ngách:** AMN-16 World Tales Retold — Vietnamese
+- **Ngày lập:** 2026-12-24
+- **Trạng thái:** 🟡 Draft production từ script khóa; chưa gen voice bản khóa, chưa nghe Scratch A/B, chưa Tier C credit approval.
+- **Cảnh báo canonical:** `05_SCRIPT.md` trong repo **chưa** canonical bản khóa (vẫn 64 cảnh/236 câu cũ). PC gen voice theo **05b này + `SCRIPT-REVISION-2026-12-24.md` khóa cùng thư mục + `voice-manifest/` baseline khóa**, gen mới đủ **348/348 T**, không reuse voice cũ, tuyệt đối không gen theo `05_SCRIPT.md` cũ. Không sửa `05_SCRIPT.md` trong đợt này; canonical hóa script khóa là cổng owner riêng.
+- **Kịch bản đối chiếu:** `SCRIPT-REVISION-2026-12-24.md` (cùng thư mục với 05b này; `05_SCRIPT.md` cũ chưa được ghi đè/canonical hóa) bản khóa 22 cảnh/T001–T348, 12.636 từ, nghỉ 237,85s, runtime ước tính 88:12 ở 150 từ/phút.
+- **Script SHA-256:** `e3945394230b6d287e453f12dd9024dd8e288fff1618413f2eb14e78243ecf15`.
+- **Voice manifest:** `voice-manifest/voice-manifest-baseline.json` + `voice-manifest/voice-manifest-baseline.csv` (cùng thư mục cha với 05b này); diff tại mốc khóa `unchanged=348, text_changed=0, speaker_changed=0, added=0, removed=0, pause_only_changed=0, needs_regen=0`.
+- **Quy ước đọc:** chỉ gen block VOICE dưới mã `Txxx` trong §4; không đọc mã T, speaker, pause_seconds, block `[HÌNH/ÂM — KHÔNG ĐỌC]`, chỉ dẫn diễn xuất hay âm nền ngoài khung text.
+- **Nguồn format đã đọc:** skill `direct-voice-acting`, template `05b_VOICE_PRODUCTION.template.md`, bản AMN-16 cũ trong chính file này trước khi ghi đè (Rev 5, 64 cảnh/236 câu, target `Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/lam-di-vu-trong-phung/long/vi/05b_VOICE_PRODUCTION.md`) và bản Rev 3 ở working tree đối chiếu, `voices.json`, `Khoa-giong.md`, `01_EDITORIAL_DIRECTION.md`, `03_DIRECTOR_BLUEPRINT.md`, `04_STORY_ARCHITECTURE.md`, `TRACKING.md`, `06_VISUAL_STORYBOARD.md`, `06b_AUDIO_DESIGN.md`, rule `elevenlabs-audio.md`, `GUIDE_VOICE_ACTING_QA.md`, `GUIDE_VOICEOVER_WRITING.md`.
+- **Missing/deviation:** không tìm thấy `rules/01_EDITORIAL_RULES.md` và `rules/03_STYLE_GUIDE.md` riêng trong thư mục AMN-16 hiện tại; blueprint cũ còn nhắc cuốn vở/64 cảnh/232 câu và một số giả định đã bị script khóa 22 cảnh/348T thay thế. Ưu tiên script khóa + owner direction mới nhất; blueprint chỉ dùng cho tone K2/deadpan/NO-HUMOR và trạng thái voice spike cũ.
+- **Deviation D-212 (quan trọng):** template/skill muốn một câu ngắn ≤15–18 từ = một file, nhưng script khóa lấy **1 T = 1 đơn vị sản xuất/file** và nhiều T người dẫn dài nhiều câu. Baseline này **không tự tách, không renumber, không đổi manifest**. T dài được đánh dấu ở §3b/§5 để Scratch/QC đặc biệt và dùng Request Stitching previous/next cùng vai/cùng cảnh. Nếu PC/owner muốn sub-split T dài, phải duyệt riêng, cập nhật manifest + §5a + production map trước khi gen full.
 
 ---
 
 ## 1. Cấu hình giọng
 
-- **Kiểu kể:** K2, nhiều giọng, mỗi vai một giọng khóa cho cả tập.
-- **Model:** `eleven_v4`, `language_code="vi"`, mỗi câu một tệp, khoảng nghỉ nằm ở timeline ngoài TTS.
-- **Phương thức:** Scratch A/B ≤10 take nghe trước; full batch dùng Python REST + Request Stitching cùng vai/cùng cảnh, `--dry-run` trước. Chưa chạy vì chưa duyệt credit.
-- **Thông số đề xuất:** `stability=0.42`, `similarity_boost=0.78`; không gửi `style`, `speed`, SSML.
-- **Audio Tags còn giữ:** `dryly`, `sober`, `measured`, `warmly`. Cấm tag minh họa cảm xúc bề mặt sad/excited/curious và mọi tag cười trong vùng không đùa.
-- **Voice ID đã chốt spike:** NGƯỜI DẪN test mới Ngoc Ngan - Vietnamese Storyteller (thay Minh Khoi), HUYỀN test mới Momo - Warm, Natural, Storytelling (thay Ngọc Huyền), QUÝ `iR5k1BKfxyFKNJ628A79` (Hoàng Sơn), MẸ HUYỀN `W1EobEchs73BviCXuqmA` (Ms Quin). Vai còn lại chưa chốt, không tự gen.
+- **Kiểu kể:** K2 nhiều vai, mỗi vai một giọng cố định toàn phim; `HUYỀN · ĐỌC NHẬT KÝ` là nhãn diễn của cùng voice Huyền, không cast người khác nếu owner không chốt riêng.
+- **Model:** `eleven_v4`, `language_code="vi"`. Chỉ gửi `stability` + `similarity_boost`; không gửi `style`, `speed`, `speaker_boost`, SSML `<break>`, `[pause]`.
+- **Thông số đề xuất chờ owner duyệt cho bản khóa mới:** `stability=0.42`, `similarity_boost=0.78` kế thừa bản AMN-16 cũ. PASS spike cũ không tự kế thừa cho 348T.
+- **Scratch A/B:** ≤10 take qua MCP `creative_generate_speech`, phủ tag family/vai chính/phát âm/chuyển tông theo §5. MCP không có Request Stitching.
+- **Full batch:** >10 T dùng Python REST API `gen_elevenlabs_tts.py` + Request Stitching `previous_text`/`next_text`/`previous_request_ids` cùng vai/cùng cảnh; bắt buộc `--dry-run` trước, Tier C owner duyệt credit mới `--execute`.
+- **Output convention:** `voice/locked-2026-12-24/<SPEAKER_SLUG>/<expected_voice_file>`; tên file đúng manifest `Txxx_SPEAKER_voicehash.wav`, không đổi tên tự ý. Master voice đề xuất WAV PCM mono 44.1kHz/16-bit tối thiểu, ưu tiên 48kHz/24-bit nếu pipeline PC/vidkit xác nhận; không dùng MP3 làm master. Nếu API chỉ trả MP3 theo format đã duyệt, giữ file API gốc trong thư mục raw và chuyển WAV PCM cho timeline, ghi rõ trong manifest bàn giao; không nén MP3 nhiều lần.
+- **Loudness handoff:** đo từng clip/vai; chuẩn hóa diễn viên về median người dẫn khoảng −19,8 LUFS, giữ khoảng 50% deviation từng clip để không giết thì thầm/hét; true peak an toàn. Master phim −14 LUFS ở mix, BGM/diegetic duck dưới thoại. Không bắt diễn viên đọc to hơn để sửa loudness.
+- **Audio Tags allowlist bản này:** `dryly`, `thoughtful`, `sober`, `measured`, `confident`. Tag chỉ cho delivery shift, không tag mọi câu, không tag surface emotion mặc định. Banned: `inhales deeply`, `sighs`, `annoyed`, `serious`, `firmly`, `quietly`, `whisper`, `whispers`, `whispering`, `softly`, `hushed`, `[pause]`, `<break>`, tag SFX/ambience, tag gợi dục/rên/thở, laugh track.
+- **Tag density dự kiến:** 74/348 T có tag (21.3%); còn lại để prose/pause/hình/âm mang nhịp. Tag tính credit theo ký tự nên tiết chế.
 
-| Vai | Số câu | Chất giọng | Voice ID |
-|---|---:|---|---|
-| NGƯỜI DẪN | 131 | nam trẻ Bắc tự nhiên, kể như bạn thân, hài tỉnh bơ, bình luận đời | Ngoc Ngan - Vietnamese Storyteller (test mới) |
-| HUYỀN | 49 | trong trẻo đầu, sắc lạnh giữa, khàn mệt cuối, vẫn đẹp phẩm giá | Momo - Warm, Natural, Storytelling (test mới) |
-| QUÝ | 7 | ngập ngừng, si tình hình bóng, cuối nghẹn | `iR5k1BKfxyFKNJ628A79` |
-| KIM | 11 | tự mãn khoe vợ, lạnh sĩ diện khi giận | Huy Bùi - Firm, Calm and Professional (test) |
-| TÂN | 7 | ngọt trơn tru, lạnh dần khi thoái thác | Tony Hoang (test) |
-| LƯU | 6 | trẻ chân thành, nói nhỏ, biết nghe | Anh Dung - Relaxed (test) |
-| BÀ CHỦ | 6 | ngọt mà đanh, đời, tỉnh bơ ra giá | Chưa chốt |
-| CHA HUYỀN | 5 | gia trưởng, phán quyết | Tung Dang - Deep, Warm and Resonant (test) |
-| MẸ HUYỀN | 4 | lễ giáo, cam chịu, gắt vì sợ | `W1EobEchs73BviCXuqmA` |
-| BẠN GÁI | 4 | tân thời lanh, cuối xa lánh lạnh | Chưa chốt |
-| KHÁCH | 3 | rộn ràng/đạo mạo giả | Chưa chốt |
-| NGƯỜI HẦU | 3 | nhỏ nhẹ rụt rè | Chưa chốt |
+### Voice map K2 — kế thừa có điều kiện và vai chưa chốt
 
-### 1b. Chỉ đạo tổng thể — đạo diễn ngược
-Không minh họa nhãn cảm xúc. Mỗi cảnh phân tích ở §6: câu hỏi kịch tính, muốn/giấu, dịch chuyển nhận thức, điểm chuyển, cấm lặp điều thoại đã nói. Giọng chọn supplement (bổ sung điều hình/thoại chưa nói), counterpoint (phẳng ngược bề mặt đau), hoặc withhold (giấu, để lặng/vật chứng làm việc). Tiết chế mặc định, câu đau đọc bình thản, im lặng có thời lượng và mục đích. Hài nằm ở người dẫn tỉnh bơ và tình huống giả đạo đức, không cười trên Huyền, học trò, thương vong. Vùng không đùa: cảnh 20, 21, 42, 45, 56; thêm cảnh 7 học trò tuyệt đối không gợi dục, cảnh 15–16 ám chỉ văn học.
+Bốn Voice ID dưới đây đã kiểm chứng trong `voices.json` (NGƯỜI DẪN Minh Khoi `dav7nvaxqXX8sgyuguxt`, HUYỀN Ngọc Huyền `SlIbvAdjmZF2ISXRI3SJ`, QUÝ Hoàng Sơn `iR5k1BKfxyFKNJ628A79`, MẸ HUYỀN Ms Quin `W1EobEchs73BviCXuqmA`). **Xung đột cần owner chốt ở cổng Scratch:** 05b Rev 5 cũ ghi NGƯỜI DẪN test mới “Ngoc Ngan - Vietnamese Storyteller” (thay Minh Khoi) và HUYỀN test mới “Momo - Warm, Natural, Storytelling” (thay Ngọc Huyền) nhưng không ghi Voice ID; KIM/TÂN/LƯU/CHA cũng chỉ có tên test, chưa có ID. Baseline này giữ 4 ID `voices.json` làm ứng viên kế thừa có điều kiện, không tự tuyên bố Ngoc Ngan/Momo đã chốt. Cần Scratch A/B trên text mới + owner 1× Voice Quality Gate, không kế thừa PASS cũ. Vai còn lại `unassigned`, mỗi vai một giọng, owner duyệt cast/model/settings trước full batch.
+
+| Vai | Số T | Số từ | Voice ID / trạng thái cast |
+|---|---:|---:|---|
+| HUYỀN | 100 | 2098 | Ngọc Huyền `SlIbvAdjmZF2ISXRI3SJ` (ứng viên; Rev5 test Momo chưa ID) |
+| NGƯỜI DẪN | 104 | 6691 | Minh Khoi `dav7nvaxqXX8sgyuguxt` (ứng viên; Rev5 test Ngoc Ngan chưa ID) |
+| QUÝ | 6 | 99 | Hoàng Sơn `iR5k1BKfxyFKNJ628A79` |
+| VỢ NGƯỜI KỂ | 1 | 13 | unassigned |
+| BẠN GÁI | 5 | 97 | unassigned |
+| MẸ HUYỀN | 15 | 205 | Ms Quin `W1EobEchs73BviCXuqmA` |
+| CHA HUYỀN | 13 | 271 | unassigned |
+| BÀ HAI | 3 | 84 | unassigned |
+| LƯU | 23 | 492 | unassigned |
+| BẠN TRỌ | 1 | 30 | unassigned |
+| KIM | 20 | 691 | unassigned |
+| KHÁCH | 2 | 42 | unassigned |
+| TÂN | 11 | 364 | unassigned |
+| NGƯỜI HẦU | 1 | 25 | unassigned |
+| BÀ CHỦ SÀI GÒN | 15 | 605 | unassigned |
+| KHÁCH GIẢNG LUÂN LÝ | 2 | 50 | unassigned |
+| KHÁCH LÀM THƠ | 1 | 26 | unassigned |
+| BÀ CHỦ HÀ NỘI | 10 | 280 | unassigned |
+| KHÁCH HÀ NỘI | 1 | 17 | unassigned |
+| DUYÊN | 7 | 123 | unassigned |
+| THẦY THUỐC | 1 | 21 | unassigned |
+| BẠN GÁI CŨ | 1 | 6 | unassigned |
+| HUYỀN · ĐỌC NHẬT KÝ | 5 | 306 | Cùng voice Huyền, settings riêng chờ duyệt |
+
+
+#### NGƯỜI DẪN
+- **Số lượng:** 104 T · 6.691 từ · ~46:15 gồm pause khóa.
+- **Tuổi/giới/vùng:** Nam ~25–27, Bắc tự nhiên.
+- **Tính cách:** Bạn học cũ của Quý, nghề văn; tự thú, châm biếm khô, thương người không giảng đạo.
+- **Nhịp/cảm xúc:** Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Điều cấm diễn:** Không MC chuyên nghiệp, không thuyết minh lịch sử, không kết luận thay khán giả.
+- **Màu phụ đề đề xuất:** trắng, nhấn vàng (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
+- **Cast/model/settings:** Minh Khoi – Natural Storyteller · `dav7nvaxqXX8sgyuguxt` · eleven_v4/vi · stability 0.42/similarity 0.78 chờ duyệt.
+- **Nghe thử ưu tiên:** T002, T007, T149, T347.
+
+#### HUYỀN
+- **Số lượng:** 100 T · 2.098 từ · ~14:56 gồm pause khóa.
+- **Tuổi/giới/vùng:** Nữ 16→22, Bắc.
+- **Tính cách:** Trong trẻo tò mò → tân thời → vụng yêu Lưu → tủi cưới → tự biện hộ với Tân → cay đắng nhà chứa → phẩm giá khung cuối.
+- **Nhịp/cảm xúc:** Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Điều cấm diễn:** Không sexy hóa tuổi 16, không rên/thở gợi dục, không diễn nạn nhân sạch bong.
+- **Màu phụ đề đề xuất:** hồng (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
+- **Cast/model/settings:** Ngọc Huyền - Warm & Expressive Voice · `SlIbvAdjmZF2ISXRI3SJ` · eleven_v4/vi · stability 0.42/similarity 0.78 chờ duyệt.
+- **Nghe thử ưu tiên:** T001, T101, T199, T265, T341.
+
+#### HUYỀN · ĐỌC NHẬT KÝ
+- **Số lượng:** 5 T · 306 từ · ~2:08 gồm pause khóa.
+- **Tuổi/giới/vùng:** Nữ ~22, cùng voice Huyền.
+- **Tính cách:** Giành quyền kể, ráo mắt, tỉnh táo; đọc như viết cho người sau, không diễn giả.
+- **Nhịp/cảm xúc:** Chậm, rõ, nghỉ theo dấu câu; nhấn tên thật/kể từ đầu.
+- **Điều cấm diễn:** Không khóc, không giảng đạo, không đổi voice khác Huyền.
+- **Màu phụ đề đề xuất:** hồng đậm (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
+- **Cast/model/settings:** Cùng Ngọc Huyền, settings riêng chờ duyệt · `SlIbvAdjmZF2ISXRI3SJ (kế thừa có điều kiện, cùng vai Huyền)` · eleven_v4/vi · stability 0.42/similarity 0.78 chờ duyệt.
+- **Nghe thử ưu tiên:** T319, T326, T345.
+
+#### LƯU
+- **Số lượng:** 23 T · 492 từ · ~3:29 gồm pause khóa.
+- **Tuổi/giới/vùng:** Nam ~24, Bắc sinh viên nghèo.
+- **Tính cách:** Hiền lặng, tự trọng nghèo, vụng, tự giễu; nghe hết câu.
+- **Nhịp/cảm xúc:** Nói nhỏ vừa, ngập ngừng/sửa lời; hài khô ở trà.
+- **Điều cấm diễn:** Không thánh mẫu, không đẹp trai cạnh tranh bằng giọng, không yếu đuối lãng mạn hóa.
+- **Màu phụ đề đề xuất:** xanh lá (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
+- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
+- **Nghe thử ưu tiên:** T057, T084, T101 đối đáp, T147.
+
+#### QUÝ
+- **Số lượng:** 6 T · 99 từ · ~0:44 gồm pause khóa.
+- **Tuổi/giới/vùng:** Nam 19→25, Bắc thầy giáo.
+- **Tính cách:** Mô phạm đạo đức giả, si tình hình bóng, ngập ngừng khi gặp lại.
+- **Nhịp/cảm xúc:** Nghiêm trang quá mức ở hài; khung cuối nghẹn, ít chữ.
+- **Điều cấm diễn:** Không hề hề, không già, không biến thành người hùng thức tỉnh hoàn hảo.
+- **Màu phụ đề đề xuất:** xanh dương (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
+- **Cast/model/settings:** Hoàng Sơn - Nhẹ nhàng & Ấm áp · `iR5k1BKfxyFKNJ628A79` · eleven_v4/vi · stability 0.42/similarity 0.78 chờ duyệt.
+- **Nghe thử ưu tiên:** T004, T010, T337.
+
+#### KIM
+- **Số lượng:** 20 T · 691 từ · ~4:48 gồm pause khóa.
+- **Tuổi/giới/vùng:** Nam ~35→40, Bắc giàu Âu hóa.
+- **Tính cách:** Sĩ diện, khoe vợ/mối làm ăn, chăm vợ vụng, lạnh/đau khi bị lừa.
+- **Nhịp/cảm xúc:** Tự tin, câu lệnh; hài trớ trêu đọc nghiêm túc; đối chất đứt đoạn.
+- **Điều cấm diễn:** Không ác quỷ một chiều, không hét liên tục, không rửa tội.
+- **Màu phụ đề đề xuất:** cam (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
+- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
+- **Nghe thử ưu tiên:** T156, T177 đối chiếu narrator, T200, T231.
+
+#### TÂN
+- **Số lượng:** 11 T · 364 từ · ~2:33 gồm pause khóa.
+- **Tuổi/giới/vùng:** Nam 40–45, Bắc hào hoa.
+- **Tính cách:** Ngọt trơn, triết lý hôn nhân, biết tạo niềm tin rồi thoái thác.
+- **Nhịp/cảm xúc:** Êm, chậm, chắc; lời hứa nghe thật, ga tránh né.
+- **Điều cấm diễn:** Không tài tử quyến rũ quá mức, không villain lộ liễu.
+- **Màu phụ đề đề xuất:** tím (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
+- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
+- **Nghe thử ưu tiên:** T183, T203/T204, T219, T242 đối đáp.
+
+#### CHA HUYỀN
+- **Số lượng:** 13 T · 271 từ · ~1:55 gồm pause khóa.
+- **Tuổi/giới/vùng:** Nam trung niên/lớn tuổi, Bắc gia trưởng.
+- **Tính cách:** Uy quyền lễ giáo/thể thống, ít nghe con.
+- **Nhịp/cảm xúc:** Ngắn, phán quyết; đập bàn bằng nhịp, không gào mọi câu.
+- **Điều cấm diễn:** Không ông già caricature.
+- **Màu phụ đề đề xuất:** nâu (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
+- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
+- **Nghe thử ưu tiên:** T031, T135, T160.
+
+#### MẸ HUYỀN
+- **Số lượng:** 15 T · 205 từ · ~1:30 gồm pause khóa.
+- **Tuổi/giới/vùng:** Nữ ~48, Bắc.
+- **Tính cách:** Hiền buồn cam chịu, tránh câu hỏi, thương con trong giới hạn lễ giáo.
+- **Nhịp/cảm xúc:** Nhỏ, nén, câu cụt; khóc sau cửa không sướt.
+- **Điều cấm diễn:** Không ác, không già yếu quá, không giảng đạo đức.
+- **Màu phụ đề đề xuất:** xám (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
+- **Cast/model/settings:** Ms Quin - ceo beauty pro · `W1EobEchs73BviCXuqmA` · eleven_v4/vi · stability 0.42/similarity 0.78 chờ duyệt.
+- **Nghe thử ưu tiên:** T026, T071, T153 đối chiếu, T164.
+
+#### BÀ HAI
+- **Số lượng:** 3 T · 84 từ · ~0:35 gồm pause khóa.
+- **Tuổi/giới/vùng:** Nữ ~28, Bắc.
+- **Tính cách:** Trẻ sắc sảo, được cưng, châm chọc nhẹ.
+- **Nhịp/cảm xúc:** Nhanh, ngọt sắc; không the thé.
+- **Điều cấm diễn:** Không đẹp cạnh Huyền bằng giọng, không villain lố.
+- **Màu phụ đề đề xuất:** hồng phấn nhạt (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
+- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
+- **Nghe thử ưu tiên:** T034, T137.
+
+#### BÀ CHỦ SÀI GÒN
+- **Số lượng:** 15 T · 605 từ · ~4:11 gồm pause khóa.
+- **Tuổi/giới/vùng:** Nữ ~45, giọng Bắc rõ khi nói với Huyền.
+- **Tính cách:** Lạnh, tính toán, sòng phẳng bề mặt, bóc lột bằng sổ nợ.
+- **Nhịp/cảm xúc:** Đều, chắc, hài đen khô; không dọa nạt lớn tiếng.
+- **Điều cấm diễn:** Không mẹ hiền, không ác quỷ hét, không triết gia cứu rỗi.
+- **Màu phụ đề đề xuất:** đỏ (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
+- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
+- **Nghe thử ưu tiên:** T249, T252, T263, T283.
+
+#### BÀ CHỦ HÀ NỘI
+- **Số lượng:** 10 T · 280 từ · ~1:58 gồm pause khóa.
+- **Tuổi/giới/vùng:** Nữ ~45, Bắc.
+- **Tính cách:** Giữ sổ kỹ, nhắc nợ/địa chỉ, cười bằng mắt là lao động.
+- **Nhịp/cảm xúc:** Đều, lạnh, câu mệnh lệnh ngắn.
+- **Điều cấm diễn:** Không trùng voice bà chủ Sài Gòn, không hét.
+- **Màu phụ đề đề xuất:** đỏ sẫm (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
+- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
+- **Nghe thử ưu tiên:** T282, T290 đối chiếu, T315, T329.
+
+#### DUYÊN
+- **Số lượng:** 7 T · 123 từ · ~0:53 gồm pause khóa.
+- **Tuổi/giới/vùng:** Nữ trẻ gái mới, Bắc.
+- **Tính cách:** Sợ, khóc, được Huyền bảo vệ; hỏi thật.
+- **Nhịp/cảm xúc:** Nhỏ, run vừa; cảnh chè chân thành.
+- **Điều cấm diễn:** Không hài, không sexy, không đẹp cạnh Huyền.
+- **Màu phụ đề đề xuất:** hồng nhạt (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
+- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
+- **Nghe thử ưu tiên:** T291, T327.
+
+#### BẠN GÁI
+- **Số lượng:** 5 T · 97 từ · ~0:41 gồm pause khóa.
+- **Tuổi/giới/vùng:** Nữ 16–19, Bắc.
+- **Tính cách:** Bạn học/tân thời lanh, trêu đời thường.
+- **Nhịp/cảm xúc:** Nhanh, tinh nghịch; giày cao gót hài thể chất.
+- **Điều cấm diễn:** Không tuyên ngôn nữ quyền hiện đại, không sexy hóa học trò.
+- **Màu phụ đề đề xuất:** xanh ngọc (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
+- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
+- **Nghe thử ưu tiên:** T017, T051.
+
+#### BẠN GÁI CŨ
+- **Số lượng:** 1 T · 6 từ · ~0:03 gồm pause khóa.
+- **Tuổi/giới/vùng:** Nữ ~22, Bắc tân thời.
+- **Tính cách:** Nhận ra Huyền rồi tự sửa thành nhầm người.
+- **Nhịp/cảm xúc:** Sững, rút lui lịch sự lạnh.
+- **Điều cấm diễn:** Không ác ý phô trương.
+- **Màu phụ đề đề xuất:** xanh ngọc nhạt (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
+- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
+- **Nghe thử ưu tiên:** T302.
+
+#### KHÁCH
+- **Số lượng:** 2 T · 42 từ · ~0:18 gồm pause khóa.
+- **Tuổi/giới/vùng:** Nam trung niên.
+- **Tính cách:** Khách cưới/khách quen đạo mạo, khen xã giao.
+- **Nhịp/cảm xúc:** Rộn ràng bề mặt.
+- **Điều cấm diễn:** Không lấn vai chính.
+- **Màu phụ đề đề xuất:** xám nhạt (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
+- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
+- **Nghe thử ưu tiên:** T159, T167.
+
+#### KHÁCH GIẢNG LUÂN LÝ
+- **Số lượng:** 2 T · 50 từ · ~0:21 gồm pause khóa.
+- **Tuổi/giới/vùng:** Nam trung niên đạo mạo.
+- **Tính cách:** Giảng phong hóa trong nhà chứa, tự lộ đạo đức giả.
+- **Nhịp/cảm xúc:** Nghiêm trang, tự mãn; punchline để Huyền đáp.
+- **Điều cấm diễn:** Không cười hộ, không caricature quá lố.
+- **Màu phụ đề đề xuất:** xám vàng (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
+- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
+- **Nghe thử ưu tiên:** T264, T266.
+
+#### KHÁCH LÀM THƠ
+- **Số lượng:** 1 T · 26 từ · ~0:11 gồm pause khóa.
+- **Tuổi/giới/vùng:** Nam trung niên mơ mộng.
+- **Tính cách:** Ca ngợi trinh tiết trong nhà chứa.
+- **Nhịp/cảm xúc:** Say thơ, tự mãn nhẹ.
+- **Điều cấm diễn:** Không lãng mạn hóa mua bán.
+- **Màu phụ đề đề xuất:** xám tím nhạt (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
+- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
+- **Nghe thử ưu tiên:** T268.
+
+#### KHÁCH HÀ NỘI
+- **Số lượng:** 1 T · 17 từ · ~0:07 gồm pause khóa.
+- **Tuổi/giới/vùng:** Nam khách quen.
+- **Tính cách:** Khen cô Hồng giọng Bắc, quen thuộc chiếm hữu nhẹ.
+- **Nhịp/cảm xúc:** Ngọt xã giao.
+- **Điều cấm diễn:** Không gợi dục.
+- **Màu phụ đề đề xuất:** xám nhạt (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
+- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
+- **Nghe thử ưu tiên:** T287.
+
+#### VỢ NGƯỜI KỂ
+- **Số lượng:** 1 T · 13 từ · ~0:06 gồm pause khóa.
+- **Tuổi/giới/vùng:** Nữ trưởng thành, Bắc.
+- **Tính cách:** Vợ người kể dưới bếp, thực tế, hẹn mười giờ.
+- **Nhịp/cảm xúc:** Ngắn, rõ, đời thường.
+- **Điều cấm diễn:** Không the thé/ghen tuông caricature.
+- **Màu phụ đề đề xuất:** be (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
+- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
+- **Nghe thử ưu tiên:** T006.
+
+#### NGƯỜI HẦU
+- **Số lượng:** 1 T · 25 từ · ~0:10 gồm pause khóa.
+- **Tuổi/giới/vùng:** Nữ ~40.
+- **Tính cách:** Người hầu nhà Kim làm đúng lệnh trình thư, rụt rè.
+- **Nhịp/cảm xúc:** Nhỏ, rõ, sợ chủ.
+- **Điều cấm diễn:** Không hài, không đẹp cạnh Huyền.
+- **Màu phụ đề đề xuất:** nâu nhạt (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
+- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
+- **Nghe thử ưu tiên:** T223.
+
+#### BẠN TRỌ
+- **Số lượng:** 1 T · 30 từ · ~0:13 gồm pause khóa.
+- **Tuổi/giới/vùng:** Nam sinh viên nghèo.
+- **Tính cách:** Báo tin cổng/sính lễ, khuyên Lưu tìm thầy cũ.
+- **Nhịp/cảm xúc:** Lo lắng, thực tế.
+- **Điều cấm diễn:** Không giảng bi kịch thay Lưu.
+- **Màu phụ đề đề xuất:** xanh lá nhạt (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
+- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
+- **Nghe thử ưu tiên:** T148.
+
+#### THẦY THUỐC
+- **Số lượng:** 1 T · 21 từ · ~0:09 gồm pause khóa.
+- **Tuổi/giới/vùng:** Nam trung niên.
+- **Tính cách:** Kê đơn, tránh nhìn mắt Huyền, nói bệnh phải kiêng.
+- **Nhịp/cảm xúc:** Chuyên môn lạnh, né tránh.
+- **Điều cấm diễn:** Không kết luận y khoa/trừng phạt, không ác ý lộ.
+- **Màu phụ đề đề xuất:** xám xanh (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
+- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
+- **Nghe thử ưu tiên:** T299.
+
+### 1b. Director brief
+
+> Voice-driven narrator là nhân vật tự thú: miệng nói xem trình độ mãi dâm, chân tìm thú nguyệt hoa; châm biếm khô nhắm đạo đức giả/lễ giáo/trưởng giả/Âu hóa/tiền định nghĩa đạo đức và chính mình, không giảng đạo, không cười hộ. Hài để nhân vật tự đáp nghiêm túc với điều vô lý của họ. Huyền phân tầng 16 tò mò, 19 tân thời, yêu Lưu vụng, cưới tủi, Tân tự biện hộ, nhà chứa cay đắng, nhật ký giành quyền kể. Lưu tự trọng nghèo, vụng và tự giễu; Kim sĩ diện/Âu hóa nhưng chăm vợ vụng; Tân ngọt trơn; Quý mô phạm đạo đức giả; bà chủ lạnh tính toán. [NO-HUMOR ZONE] cảnh 06 gần gũi, 08 bi kịch Lưu, 12 đối chất, 13 ga, 14 mắc nợ, 17 chè Duyên, 18 bệnh, 20–22 kết: restraint, silence có mục đích, không tag cười. Cảnh 06 gợi tình tinh tế, không rên/thở gợi dục; cảnh 08 tự hại sober/measured, không lãng mạn hóa; T347 sắc lạnh thức tỉnh, hỏi khán giả chứ không bài giảng.
 
 ---
 
-## 2. Phát âm
-- Tên người `Huyền`, `Quý`, `Lưu`, `Kim`, `Tân` đọc đúng thanh; kiểm `Tân` cảnh 26 không lẫn `tân thời`.
-- `Vũ Trọng Phụng` đọc đủ ba tiếng, kiểm T009/T232. `Sài Gòn`, `Hà Nội`, `Pháp`, `Pa-ri` chuẩn.
-- Ngoại ngữ/meme trong TTS dùng phiên âm Việt, phụ đề giữ dạng gốc khi cần: `Paris`→TTS `Pa-ri`; `CV`→TTS `xi-vi`; `vest`→TTS `vét` (script đã viết `vét`, riêng T113 `vest cắt` chuẩn hóa TTS thành `vét cắt`). `flex`, `simp`, `manifest`, `red flag`, `ok`, `dịch cabin`, `nhiệm vụ hệ thống` đọc tự nhiên như Gen Z Việt, không nhấn Anh hóa.
-- Cấm inline IPA trong TTS tiếng Việt.
-- Scratch cũ PASS chỉ tham chiếu màu giọng, không kế thừa PASS cho Rev 5.
+## 2. Từ điển phát âm và phiên âm
+
+Quy tắc eleven_v4 VI: không IPA inline `"/.../"`; từ ngoại ngữ/viết tắt dùng phiên âm Việt trong payload TTS, phụ đề hiển thị dạng gốc khi cần. §3b giữ lời sạch nguyên văn script khóa; §4 chỉ được thay dạng đọc ngoại ngữ đã khai ở đây, sau khi bóc tag/phiên âm phải khớp AA-22. Nếu PC thấy TTS đọc đúng dạng gốc ổn định hơn, báo owner trước khi đổi glossary.
+
+### Vũ Trọng Phụng
+- **Dạng đọc TTS:** Vũ Trọng Phụng
+- **Hướng dẫn/kiểm nghe:** Đọc đủ ba tiếng, rõ thanh; T015/T348 nghe kiểm. Phụ đề giữ nguyên.
+
+### Huyền / Hồng / Duyên
+- **Dạng đọc TTS:** Huyền / Hồng / Duyên
+- **Hướng dẫn/kiểm nghe:** Phân biệt tên thật Huyền, alias sổ nợ Hồng, gái mới Duyên; không đọc lẫn.
+
+### Quý / Lưu / Kim / Tân
+- **Dạng đọc TTS:** Quý / Lưu / Kim / Tân
+- **Hướng dẫn/kiểm nghe:** Tân là tên người, không nhấn như “tân thời”; Lưu thanh ngang rõ.
+
+### Hà Nội / Sài Gòn / Hải Phòng
+- **Dạng đọc TTS:** Hà Nội / Sài Gòn / Hải Phòng
+- **Hướng dẫn/kiểm nghe:** Địa danh chuẩn; Sài Gòn trong bối cảnh 1930s giữ nguyên.
+
+### Hàng Cỏ
+- **Dạng đọc TTS:** Hàng Cỏ
+- **Hướng dẫn/kiểm nghe:** Ga Hàng Cỏ; đọc rõ “Cỏ”, không thành Hàng Có. T219/T242 nghe kiểm.
+
+### Tam Thanh / Lạng Sơn
+- **Dạng đọc TTS:** Tam Thanh / Lạng Sơn
+- **Hướng dẫn/kiểm nghe:** Địa danh chuyến picnic; đọc rõ, không nuốt âm cuối.
+
+### thượng du
+- **Dạng đọc TTS:** thượng du
+- **Hướng dẫn/kiểm nghe:** Nơi Quý dạy học; đọc liền, không nhấn như thuật ngữ hiện đại.
+
+### tham tá
+- **Dạng đọc TTS:** tham tá
+- **Hướng dẫn/kiểm nghe:** Chức Kim; đọc rõ, phụ đề giữ nguyên; không đọc “thăm tá”.
+
+### phong tình
+- **Dạng đọc TTS:** phong tình
+- **Hướng dẫn/kiểm nghe:** Bệnh Kim/Huyền chỉ ám chỉ; đọc plain, không nhấn giật gân.
+
+### thể thống
+- **Dạng đọc TTS:** thể thống
+- **Hướng dẫn/kiểm nghe:** Motif lễ giáo; nhấn nhẹ khi cha/Kim nói, narrator khô.
+
+### nguyệt hoa
+- **Dạng đọc TTS:** nguyệt hoa
+- **Hướng dẫn/kiểm nghe:** Thú nguyệt hoa; đọc văn chương vừa đủ, không phô.
+
+### mô phạm
+- **Dạng đọc TTS:** mô phạm
+- **Hướng dẫn/kiểm nghe:** Nhà mô phạm Quý; hài từ sự nghiêm trang, không kéo dài.
+
+### ông phán
+- **Dạng đọc TTS:** ông phán
+- **Hướng dẫn/kiểm nghe:** Chức cha Huyền; chữ thường trong thoại, phụ đề theo script.
+
+### đồng / hào
+- **Dạng đọc TTS:** đồng / hào
+- **Hướng dẫn/kiểm nghe:** Số tiền đọc rõ: ba mươi tám đồng, ba mươi bảy đồng rưỡi, ba đồng tiền riêng, mấy hào. Không đổi số.
+
+### mười giờ / năm giờ sáng / ngày mười lăm
+- **Dạng đọc TTS:** mười giờ / năm giờ sáng / ngày mười lăm
+- **Hướng dẫn/kiểm nghe:** Mốc thời gian motif; đọc rõ, pause sau mốc nếu câu dài.
+
+### một chín ba sáu / một chín ba chín
+- **Dạng đọc TTS:** một chín ba sáu / một chín ba chín
+- **Hướng dẫn/kiểm nghe:** Nếu text khóa ghi 1936/1939, TTS đọc từng số như bản cũ; phụ đề hiển thị 1936/1939. Kiểm T015/T348.
+
+### vest
+- **Dạng đọc TTS:** vét
+- **Hướng dẫn/kiểm nghe:** Chỉ khi payload có vest; phụ đề hiển thị vest. Script khóa chủ yếu dùng “vét” sẵn.
+
+### Paris
+- **Dạng đọc TTS:** Pa-ri
+- **Hướng dẫn/kiểm nghe:** Chỉ nếu xuất hiện ở bản sửa sau; phụ đề Paris. Không tự thêm vào text khóa.
+
+### Tu es devenue très femme du monde
+- **Dạng đọc TTS:** Tuy e đơ-vơ-nuy tre pham đuy mông-đờ (phiên âm Việt gần đúng, chờ Scratch nghe kiểm)
+- **Hướng dẫn/kiểm nghe:** Câu Pháp của Kim T202; đọc vừa đủ Âu hóa, không phô phát âm Pháp hoàn hảo. Phụ đề giữ nguyên câu Pháp. Nếu TTS đọc méo, owner duyệt dạng phiên âm khác trước full batch; không sửa §3b.
+
+### Ai
+- **Dạng đọc TTS:** Ai
+- **Hướng dẫn/kiểm nghe:** Đại từ “ai” đọc như tiếng Việt, không đọc AI tiếng Anh.
+
+### dấu ba chấm / câu cụt
+- **Dạng đọc TTS:** Giữ nguyên dấu câu trong payload
+- **Hướng dẫn/kiểm nghe:** Ngập ngừng bằng nhịp và pause ngoài file; không đọc tên dấu, không thêm [pause].
 
 ---
 
-## 3. Ngắt nghỉ và thời lượng
-Khoảng nghỉ theo script, nằm ở timeline: mặc định 0,45s, cuối cảnh 0,85s; điểm lắng T002 0,6s, T010 0,6s, T011 0,85s, T094/T096 dài, T142 1,2s, T184 1,6s, T217 1,5s. Tổng 8862 tiếng, tổng nghỉ khai báo 136.3s. Thời lượng thật chỉ biết khi đo take; không tuyên bố sounds good khi chưa nghe.
+## 3. Pause, scene direction và Audio Tags
+
+- Pause nằm ngoài TTS text: dùng đúng `pause_seconds` script khóa/manifest cho timeline; không nhúng `[pause]`, `<break>`, SSML vào §4.
+- Restraint là mặc định: câu đau đọc plain, im lặng trước/sau câu có mục đích; tag chỉ khi delivery shift thật sự cần, kiểm flow cụm 3–6 T liên tục.
+- Hài giữ dry/deadpan, nhân vật nghiêm túc bảo vệ điều vô lý; narrator không cười hộ, không laugh track. Tag hài chỉ `dryly` chọn lọc trong baseline này; `sarcastic/mischievously/warmly/curious` không dùng để Scratch ≤10 phủ đủ VA-C07.
+- NO-HUMOR ZONE: cảnh 06, 08, 12, 13, 14, 17, 18, 20–22. Chỉ `sober/measured/thoughtful` rất chọn lọc hoặc không tag.
+- Cảnh nóng: không tag gợi dục, không `whisper/softly/hushed/sighs`, không rên/thở. Tự hại: `sober/measured` hoặc không tag.
+- Request Stitching full batch: previous/next cùng vai/cùng cảnh; khi đổi một T, neighbors cùng vai/cảnh trong §5a phải nghe lại vì năng lượng có thể lệch.
+
+### Shared scene analysis theo cảnh
+
+#### Cảnh 01 — Hai người đàn ông tử tế · T001–T015
+- **Dramatic question:** Hai người đàn ông tử tế có dám nghe hết không?
+- **Want/conceal:** Huyền muốn được đọc từ đầu; người kể/Quý muốn thú vui mà vẫn giữ nhãn tử tế
+- **Knowledge shift:** Nhật ký là nguồn, câu hỏi chọn một bên là sai
+- **Emotional turn:** Hài xin phép → hẫng gặp Huyền → trao nhật ký
+- **Redundancy ban / restraint:** Không narrator cười hộ; hook sạch; thoại đã nói thì voice không giảng lại, để pause/hình/âm làm phần còn lại.
+
+#### Cảnh 02 — Câu hỏi không ai trả lời · T016–T029
+- **Dramatic question:** Điều người lớn giấu sau cửa buồng là gì?
+- **Want/conceal:** Huyền muốn hiểu; mẹ/Quý giấu sợ hãi/tình cảm
+- **Knowledge shift:** Thơ tám khổ và câu hỏi mẹ buồn được gieo
+- **Emotional turn:** Tò mò trong trẻo → bị gạt
+- **Redundancy ban / restraint:** Huyền 16 không sexy; Quý không tỏ tình thành công; thoại đã nói thì voice không giảng lại, để pause/hình/âm làm phần còn lại.
+
+#### Cảnh 03 — Đôi đũa của mẹ · T030–T042
+- **Dramatic question:** Ai được ngồi đâu và ai phải nhường?
+- **Want/conceal:** Cha giữ thể thống; mẹ giấu buồn; Huyền đòi nửa còn lại lễ nghĩa
+- **Knowledge shift:** Đôi đũa cho thấy quyền lực
+- **Emotional turn:** Hài lễ giáo → cửa phòng trong khép
+- **Redundancy ban / restraint:** Không giảng motif ba lớp; thoại đã nói thì voice không giảng lại, để pause/hình/âm làm phần còn lại.
+
+#### Cảnh 04 — Đôi giày đầu tiên · T043–T068
+- **Dramatic question:** Giày mới có làm Huyền hư không, ai nghe cô?
+- **Want/conceal:** Huyền muốn tự chọn; Lưu muốn nghe mà không phán xét
+- **Knowledge shift:** Lưu nghe ra mẹ buồn
+- **Emotional turn:** Hài giày → rung động vì được nghe
+- **Redundancy ban / restraint:** Không tuyên ngôn tự do quá sớm; thoại đã nói thì voice không giảng lại, để pause/hình/âm làm phần còn lại.
+
+#### Cảnh 05 — Những câu hỏi kẹp trong sách · T069–T091
+- **Dramatic question:** Muốn được thương mà chưa muốn lấy chồng có hư không?
+- **Want/conceal:** Huyền thử lòng; Lưu muốn gần nhưng sợ mang tiếng/lợi dụng
+- **Knowledge shift:** Đồng thuận vụng, Kim sắp tới, giấy bị mẹ nhặt
+- **Emotional turn:** Hài trà → âu lo
+- **Redundancy ban / restraint:** Lưu không diễn thuyết đồng thuận hiện đại; thoại đã nói thì voice không giảng lại, để pause/hình/âm làm phần còn lại.
+
+#### Cảnh 06 — Cánh cửa Huyền tự mở · T092–T112
+- **Dramatic question:** Huyền tự bước qua cửa vì sợ gả hay vì muốn ở lại?
+- **Want/conceal:** Cả hai muốn gần và sợ hậu quả; Huyền chọn
+- **Knowledge shift:** Đồng thuận và trang nhật ký bỏ trống
+- **Emotional turn:** Mưa/ngập ngừng → gần gũi tinh tế → sáng phẩm giá
+- **Redundancy ban / restraint:** NO-HUMOR; không rên/thở gợi dục; thoại đã nói thì voice không giảng lại, để pause/hình/âm làm phần còn lại.
+
+#### Cảnh 07 — Giấu giếm và bàn trốn · T113–T132
+- **Dramatic question:** Trốn bằng tiền ai và ai quyết thay ai?
+- **Want/conceal:** Huyền muốn thoát đời mẹ; Lưu tự trọng tiền ít, quyết kế hoạch
+- **Knowledge shift:** Khăn tay Huyền phần lớn + dành dụm Lưu; cha tuyên bố gả
+- **Emotional turn:** Hài giấu giếm → cửa nhà đóng
+- **Redundancy ban / restraint:** Không biến Lưu hoàn hảo; thoại đã nói thì voice không giảng lại, để pause/hình/âm làm phần còn lại.
+
+#### Cảnh 08 — Thứ Bảy không đến · T133–T155
+- **Dramatic question:** Vì sao thứ Bảy không đến?
+- **Want/conceal:** Huyền muốn trốn; Lưu muốn cứu mà tự trọng/không nguồn lực; mẹ sợ
+- **Knowledge shift:** Nhiều cửa đóng, thư muộn, sách mẹ trao
+- **Emotional turn:** Phản kháng nghẹn → im lặng tang tóc
+- **Redundancy ban / restraint:** NO-HUMOR; tự hại sober, không phương thức/lãng mạn hóa; thoại đã nói thì voice không giảng lại, để pause/hình/âm làm phần còn lại.
+
+#### Cảnh 09 — Đám cưới không chú rể · T156–T181
+- **Dramatic question:** Hôn nhân tử tế trên giấy thiếu điều gì?
+- **Want/conceal:** Kim muốn mặt mũi; Huyền muốn được hỏi/thấy; cha duyệt hồ sơ
+- **Knowledge shift:** Bệnh phong tình, cháo hành, nhẫn rộng
+- **Emotional turn:** Hài cưới trưởng giả → phòng ngủ lạnh
+- **Redundancy ban / restraint:** Không cười bệnh/Huyền; Kim đa chiều; thoại đã nói thì voice không giảng lại, để pause/hình/âm làm phần còn lại.
+
+#### Cảnh 10 — Tiếp đãi mặn mà hơn nữa · T182–T211
+- **Dramatic question:** Kim cấp phép tự do đến đâu?
+- **Want/conceal:** Kim muốn mối làm ăn; Huyền muốn được nhìn như đàn bà; Tân tạo niềm tin
+- **Knowledge shift:** Sex-appeal nói sơ, Tân trả sách không mở
+- **Emotional turn:** Hài Âu hóa → nguy hiểm ngọt
+- **Redundancy ban / restraint:** Tân không tài tử; không sheer focal trong voice/hình; thoại đã nói thì voice không giảng lại, để pause/hình/âm làm phần còn lại.
+
+#### Cảnh 11 — Picnic đồi cỏ và chiếc xe bên cánh đồng · T212–T222
+- **Dramatic question:** Lời hứa trong xe tối có thật ngoài ga sáng?
+- **Want/conceal:** Huyền muốn được muốn đến cùng; Tân hứa cụ thể
+- **Knowledge shift:** Ngày 15/5 giờ/ga Hàng Cỏ/vòng ngọc
+- **Emotional turn:** Picnic nhẹ → xe cánh đồng → hook thư
+- **Redundancy ban / restraint:** NO-HUMOR gợi tình; reach-safe; thoại đã nói thì voice không giảng lại, để pause/hình/âm làm phần còn lại.
+
+#### Cảnh 12 — Lá thư trình lên buổi sáng · T223–T241
+- **Dramatic question:** Ai mở cửa, ai bước qua, ai bỏ mặc?
+- **Want/conceal:** Kim đau mất mặt/bị lừa; Huyền nhận phần mình; Tân vắng mặt
+- **Knowledge shift:** Thư bị đọc, rương đáy, giáng bếp
+- **Emotional turn:** Đối chất khô, không punchline
+- **Redundancy ban / restraint:** NO-HUMOR; trách nhiệm không chia đều nhưng đọc plain; thoại đã nói thì voice không giảng lại, để pause/hình/âm làm phần còn lại.
+
+#### Cảnh 13 — Ngày mười lăm và chuyến tàu vào Nam · T242–T247
+- **Dramatic question:** Lời hứa ga đáng giá bao nhiêu?
+- **Want/conceal:** Huyền muốn đối chất, không níu; Tân thoái thác; cha mẹ đóng cổng
+- **Knowledge shift:** Một vé, phòng đợi cả ngày, bán hồi môn, giữ vòng ngọc
+- **Emotional turn:** Ga lạnh → cổng đóng → tàu Nam
+- **Redundancy ban / restraint:** NO-HUMOR; montage rõ timeline; thoại đã nói thì voice không giảng lại, để pause/hình/âm làm phần còn lại.
+
+#### Cảnh 14 — Mười ngày ở Sài Gòn và cuốn sổ nợ tên Hồng · T248–T263
+- **Dramatic question:** Sổ nợ tên Hồng khóa người thế nào?
+- **Want/conceal:** Huyền hết tiền/sốt; bà chủ ứng nợ và bán nụ cười
+- **Knowledge shift:** 38 đồng có cơ cấu, alias Hồng, đêm đầu một dòng
+- **Emotional turn:** Mười ngày cạn tiền → lạnh sổ nợ
+- **Redundancy ban / restraint:** NO-HUMOR mắc nợ; bà chủ không cứu rỗi; thoại đã nói thì voice không giảng lại, để pause/hình/âm làm phần còn lại.
+
+#### Cảnh 15 — Cô Hồng ngoan lắm · T264–T275
+- **Dramatic question:** Ai đạo đức giả trong phòng khách đèn đỏ?
+- **Want/conceal:** Khách muốn giảng và được phục vụ; Huyền học luật cười
+- **Knowledge shift:** Tên Hồng được gọi ngọt, nợ khóa bằng địa chỉ/vòng
+- **Emotional turn:** Hài đen khách → cơ chế khóa người
+- **Redundancy ban / restraint:** Hài chỉ khách có quyền; thoại đã nói thì voice không giảng lại, để pause/hình/âm làm phần còn lại.
+
+#### Cảnh 16 — Cười lên, mắt cũng phải cười · T276–T286
+- **Dramatic question:** Nụ cười nào là thật sau nửa năm?
+- **Want/conceal:** Bà chủ dạy cười mắt; Huyền giữ tên thật trong nhật ký
+- **Knowledge shift:** Nợ 35 đồng sang tay Hà Nội
+- **Emotional turn:** Montage cười → tàu về Hà Nội
+- **Redundancy ban / restraint:** Không điểm danh vật chứng; thoại đã nói thì voice không giảng lại, để pause/hình/âm làm phần còn lại.
+
+#### Cảnh 17 — Ba đồng và bát chè của Duyên · T287–T297
+- **Dramatic question:** Còn điều gì không ghi vào sổ?
+- **Want/conceal:** Duyên khóc; Huyền dùng tiền riêng cuối bảo vệ người khác
+- **Knowledge shift:** Ba đồng tiền riêng, nợ hơn ba mươi
+- **Emotional turn:** Phòng khách cười → bát chè chân thành
+- **Redundancy ban / restraint:** NO-HUMOR bát chè; thoại đã nói thì voice không giảng lại, để pause/hình/âm làm phần còn lại.
+
+#### Cảnh 18 — Thầy thuốc không nhìn thẳng mắt · T298–T308
+- **Dramatic question:** Bệnh và kỳ thị làm Huyền quyết định gì?
+- **Want/conceal:** Huyền sốt, bạn cũ quay đi, bà chủ tính nợ
+- **Knowledge shift:** Bệnh ám chỉ đạo đức xã hội; viết để không bị cắt đoạn giữa
+- **Emotional turn:** Phòng bệnh/phố → gương tập cười
+- **Redundancy ban / restraint:** NO-HUMOR; không kết luận lây truyền; thoại đã nói thì voice không giảng lại, để pause/hình/âm làm phần còn lại.
+
+#### Cảnh 19 — Áo trắng ngả vàng · T309–T318
+- **Dramatic question:** Vật chứng nào còn giữ tên thật?
+- **Want/conceal:** Duyên hỏi; bà chủ cộng nợ; Huyền giữ áo/sách/giày
+- **Knowledge shift:** Nợ 34 đồng, trang trống mở ra
+- **Emotional turn:** Sau nửa đêm lặng → quyết viết
+- **Redundancy ban / restraint:** Không inventory motif; thoại đã nói thì voice không giảng lại, để pause/hình/âm làm phần còn lại.
+
+#### Cảnh 20 — Mười bảy đêm viết tên thật · T319–T331
+- **Dramatic question:** Ai sẽ đọc hết đời Huyền?
+- **Want/conceal:** Huyền viết mười bảy đêm, Duyên hỏi gửi ai, bà chủ tính tiền dầu
+- **Knowledge shift:** Nhật ký tên thật, đêm mưa bỏ trống, lời dặn kể từ đầu
+- **Emotional turn:** Đèn dầu/montage → bình minh ra phòng khách
+- **Redundancy ban / restraint:** NO-HUMOR; không diễn giả; thoại đã nói thì voice không giảng lại, để pause/hình/âm làm phần còn lại.
+
+#### Cảnh 21 — Người đàn ông tử tế quá mười giờ · T332–T342
+- **Dramatic question:** Hai người đàn ông đến muộn nhận ra gì?
+- **Want/conceal:** Huyền không xin thương/sửa; Quý thơ sổ tay; người kể tự thú
+- **Knowledge shift:** Mũ không nhặt, quá mười giờ, tên Huyền
+- **Emotional turn:** Khung cuối ráo mắt
+- **Redundancy ban / restraint:** Không hài phá dư âm; thoại đã nói thì voice không giảng lại, để pause/hình/âm làm phần còn lại.
+
+#### Cảnh 22 — Bình minh người lương thiện · T343–T348
+- **Dramatic question:** Khán giả từng im lặng/quay lưng ở khoảnh khắc nào?
+- **Want/conceal:** Người kể đọc trang cuối; thành phố lương thiện tiếp tục
+- **Knowledge shift:** Epilogue sổ nợ Hồng, T347 nhìn Huyền như con người
+- **Emotional turn:** Bình minh lạnh → câu hỏi → màn đen/credits
+- **Redundancy ban / restraint:** T347 sắc lạnh, không bài giảng; thoại đã nói thì voice không giảng lại, để pause/hình/âm làm phần còn lại.
 
 ---
 
-## 4. Kịch bản giọng theo cảnh
-TTS text khớp script canonical; tag chỉ ở đầu câu khi đổi cách diễn. Câu không tag là lựa chọn withhold/prose tự mang giọng.
+## 3b. Clean text baseline — 1 T khóa = 1 file (deviation D-212)
 
-### `SC-01` — Mở khung — gặp lại · `T001–T004`
-- **Đạo diễn giọng:** Vào thẳng, khô, mắt thẳng trong giọng; lặng trước T003 để mũ rơi làm việc.
-- **Cấm lặp:** Thoại đã nói nghịch lý; giọng không thêm bi lụy.
-**`T001`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T001_narrator_sc01.wav`
+- Mỗi T là một mục parser-friendly: tiêu đề `### \`Txxx\``, **Lời** nguyên văn VOICE sạch 0 tag, **Tệp** đúng `expected_voice_file` manifest.
+- T dài >45 từ hoặc >20 giây ước tính được ghi **LONG-T** trong Chỉ dẫn/QC. Không tự sub-split baseline khóa.
+- Pause ghi ngoài Lời; direction/QC không đưa vào TTS.
+
+### Cảnh 01 — Hai người đàn ông tử tế · T001–T015
+
+### `T001`
+- **Beat:** `SC01-VB001` · Cảnh 01
+- **Người nói:** HUYỀN
+- **Lời:** Đừng kết tội em khi chưa đọc hết.
+- **Tệp:** `T001_HUYEN_43fb58f006a6.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài xin phép → hẫng gặp Huyền → trao nhật ký; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T002`
+- **Beat:** `SC01-VB001` · Cảnh 01
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Đó là câu Huyền nói khi đặt nhật ký lên bàn trong phòng đèn đỏ. Tôi chưa đọc hết ngay đêm ấy; chuyện này kể sau khi tôi đọc trọn nhật ký. Đời cô bắt đầu từ câu hỏi trẻ con về điều người lớn giấu sau cánh cửa buồng. Họ không trả lời, chỉ mắng, dạy cô xấu hổ vì tò mò. Lúc ấy tôi cứ tưởng đọc hết là chọn được một bên để kết tội: Huyền, hay những người chỉ dạy cô sợ hãi mà không dạy cô hiểu, kể cả hai người đàn ông trước mặt cô. Muốn biết vì sao câu hỏi ấy sai, phải kể từ đầu.
+- **Tệp:** `T002_NGUOI_DAN_8722ff8a5aee.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài xin phép → hẫng gặp Huyền → trao nhật ký; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-A; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T003`
+- **Beat:** `SC01-VB002` · Cảnh 01
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Chừng một giờ trước, khoảng tám giờ tối, Quý còn ngồi trong nhà tôi, thở dài như một nhà mô phạm bị đời bắt nạt. Vợ tôi ở dưới bếp. Tôi rủ anh đi chơi. Đi chơi nhé? Tửu, sắc, yên, đổ. Quý trợn mắt nhìn tôi như tôi vừa đề nghị đốt trường học.
+- **Tệp:** `T003_NGUOI_DAN_1754a6f81d80.wav`
+- **Pause sau T:** 0,75 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài xin phép → hẫng gặp Huyền → trao nhật ký; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T004`
+- **Beat:** `SC01-VB003` · Cảnh 01
+- **Người nói:** QUÝ
+- **Lời:** Tối bất khả! Mày phải biết chứ, tao bây giờ ít ra cũng là một nhà mô phạm hẳn hoi rồi.
+- **Tệp:** `T004_QUY_bcfd46f3e81b.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài xin phép → hẫng gặp Huyền → trao nhật ký; Nghiêm trang quá mức ở hài; khung cuối nghẹn, ít chữ.
+- **Priority/QC:** TEST-RESERVE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T005`
+- **Beat:** `SC01-VB004` · Cảnh 01
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Tôi đáp ngay: ông ghét nhất những quân đạo đức giả. Quý im một lúc, rồi xuống bếp xin phép vợ tôi cho hai đứa đi chơi phiếm. Anh rất có nguyên tắc: trước khi làm một việc không đứng đắn, nhất thiết phải xin phép cho đứng đắn đã.
+- **Tệp:** `T005_NGUOI_DAN_fbbcbd2dda2c.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài xin phép → hẫng gặp Huyền → trao nhật ký; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T006`
+- **Beat:** `SC01-VB005` · Cảnh 01
+- **Người nói:** VỢ NGƯỜI KỂ
+- **Lời:** Đi thì đi, nhưng mười giờ phải về đấy. Đừng có la cà.
+- **Tệp:** `T006_VO_NGUOI_KE_737028acbcdc.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài xin phép → hẫng gặp Huyền → trao nhật ký; Ngắn, rõ, đời thường.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T007`
+- **Beat:** `SC01-VB006` · Cảnh 01
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Quý vâng ngay: “Mười giờ thì mười giờ. Đi chơi phiếm chứ có đi làm điều gì thất đức đâu!” Đạo đức anh rất nghiêm: vợ tôi bảo mười giờ thì nhớ, vợ con ở thượng du thì tạm quên. Tôi bỏ học sớm, lăn vào nghề văn, đã có vợ. Quý hơn Huyền ba tuổi, học sư phạm, dạy ở thượng du, bị cha bắt lấy vợ, có hai con gái; đợt này về Hà Nội ít hôm. Miệng mô phạm, chân theo tôi xem Hà Nội văn minh. Nói sang là quan sát xã hội; nói thật là xem trình độ mãi dâm.
+- **Tệp:** `T007_NGUOI_DAN_10368895f713.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài xin phép → hẫng gặp Huyền → trao nhật ký; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-A; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T008`
+- **Beat:** `SC01-VB007` · Cảnh 01
+- **Người nói:** QUÝ
+- **Lời:** Hay thôi mày ạ. Vợ tao mà biết tao vào đây thì chết.
+- **Tệp:** `T008_QUY_46e685a55c13.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài xin phép → hẫng gặp Huyền → trao nhật ký; Nghiêm trang quá mức ở hài; khung cuối nghẹn, ít chữ.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T009`
+- **Beat:** `SC01-VB008` · Cảnh 01
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Tôi bảo vợ mày ở thượng du. Vợ tao mới là người hẹn mười giờ. Rồi tôi đẩy cửa bước vào, chủ động xin bà chủ cho gặp một cô. Quý đi sau, mặt nghiêm như sắp dự hội đồng kỷ luật. Đừng rửa chúng tôi thành hai nhà quan sát vô tội. Chúng tôi đến đây vì muốn đến. Chỉ khác nhau ở chỗ tôi dám nhận, còn Quý thì cần một cái nhãn đạo đức để che mặt.
+- **Tệp:** `T009_NGUOI_DAN_3933fb3826fb.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài xin phép → hẫng gặp Huyền → trao nhật ký; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T010`
+- **Beat:** `SC01-VB009` · Cảnh 01
+- **Người nói:** QUÝ
+- **Lời:** Huyền?
+- **Tệp:** `T010_QUY_7fa242ea3fbf.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài xin phép → hẫng gặp Huyền → trao nhật ký; Nghiêm trang quá mức ở hài; khung cuối nghẹn, ít chữ.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T011`
+- **Beat:** `SC01-VB009` · Cảnh 01
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Quý gọi tên cô như gọi một người đã chết. Gần sáu năm sau sân trường, Huyền hai mươi hai tuổi, Quý hai mươi lăm. Ngày ấy anh học lớp trên, hơn cô ba tuổi; giờ anh là thầy giáo có vợ con, đang đứng trong căn phòng này, nên không dám cúi xuống nhặt chiếc mũ của mình. Nhặt mũ thì phải thừa nhận mình đang ở đây.
+- **Tệp:** `T011_NGUOI_DAN_833c027bb89c.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài xin phép → hẫng gặp Huyền → trao nhật ký; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T012`
+- **Beat:** `SC01-VB010` · Cảnh 01
+- **Người nói:** HUYỀN
+- **Lời:** Bà chủ bảo anh viết báo. Anh vẫn tin đàn bà chỉ đáng trọng khi không ai biết cô ta đã từng muốn gì, phải không?
+- **Tệp:** `T012_HUYEN_0b9b611231c7.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài xin phép → hẫng gặp Huyền → trao nhật ký; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T013`
+- **Beat:** `SC01-VB011` · Cảnh 01
+- **Người nói:** HUYỀN
+- **Lời:** Anh Quý biết em ngày xưa, nên càng dễ kết tội em hôm nay.
+- **Tệp:** `T013_HUYEN_d4e67224d4bf.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài xin phép → hẫng gặp Huyền → trao nhật ký; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T014`
+- **Beat:** `SC01-VB012` · Cảnh 01
+- **Người nói:** HUYỀN
+- **Lời:** Anh cầm lấy, đọc từ đầu. Em không xin anh thương. Em chỉ không để anh viết về một người đàn bà như thể cô ta sinh ra chỉ để được tha thứ.
+- **Tệp:** `T014_HUYEN_7f20bb76f7f4.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài xin phép → hẫng gặp Huyền → trao nhật ký; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T015`
+- **Beat:** `SC01-VB013` · Cảnh 01
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Trong phòng đêm ấy không có tiểu thuyết nào, chỉ có nhật ký một người đàn bà tự viết lại đời mình. Nhật ký là của Huyền. Những điều cô không tận mắt thấy, tôi dựng lại từ lời những người còn sống kể sau này. Có những khoảng trống, ngay cả nhật ký cũng không lấp được. Đó là *Làm Đĩ* của Vũ Trọng Phụng, đăng báo năm 1936, in sách năm 1939. Tôi mở trang đầu.
+- **Tệp:** `T015_NGUOI_DAN_ffa6f565007f.wav`
+- **Pause sau T:** 1,4 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài xin phép → hẫng gặp Huyền → trao nhật ký; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### Cảnh 02 — Câu hỏi không ai trả lời · T016–T029
+
+### `T016`
+- **Beat:** `SC02-VB014` · Cảnh 02
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Trang nhật ký mở ra một sân trường. Huyền mười sáu tuổi, áo dài trắng, tóc đen dài xõa xuống lưng, cặp sách ôm trước ngực như một tấm khiên. Ở trường, thầy dạy lễ nghĩa rất kỹ: con gái phải ngoan, phải nhường, phải xấu hổ đúng chỗ. Chỉ có một điều không sách nào dạy: sau cánh cửa buồng, khi đèn đã tắt, người lớn làm gì với nhau.
+- **Tệp:** `T016_NGUOI_DAN_52455be69fdb.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Tò mò trong trẻo → bị gạt; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T017`
+- **Beat:** `SC02-VB015` · Cảnh 02
+- **Người nói:** BẠN GÁI
+- **Lời:** Nghe nói chị lớp trên sắp lấy chồng rồi đấy. Đêm tân hôn người ta làm gì, mày biết không?
+- **Tệp:** `T017_BAN_GAI_7531bc468b62.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Tò mò trong trẻo → bị gạt; Nhanh, tinh nghịch; giày cao gót hài thể chất.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T018`
+- **Beat:** `SC02-VB016` · Cảnh 02
+- **Người nói:** HUYỀN
+- **Lời:** Làm gì là làm gì?
+- **Tệp:** `T018_HUYEN_d018258839bb.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Tò mò trong trẻo → bị gạt; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T019`
+- **Beat:** `SC02-VB016` · Cảnh 02
+- **Người nói:** BẠN GÁI
+- **Lời:** Chuyện người lớn. Hỏi nữa là hư đấy.
+- **Tệp:** `T019_BAN_GAI_85308f5d45ad.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Tò mò trong trẻo → bị gạt; Nhanh, tinh nghịch; giày cao gót hài thể chất.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T020`
+- **Beat:** `SC02-VB017` · Cảnh 02
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Quý học lớp trên, hơn Huyền ba tuổi. Anh viết một bài thơ tám khổ tặng cô trong cuốn sổ tay nhỏ vẫn mang theo, sửa từng chữ, rồi gấp lại kẹp ở trang cuối, chưa dám đưa. Sau này đổi sổ, anh lại kẹp bài thơ sang cuốn mới. Tám khổ thơ mà không đủ can đảm đưa một khổ.
+- **Tệp:** `T020_NGUOI_DAN_3cbbab34f1bc.wav`
+- **Pause sau T:** 0,75 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Tò mò trong trẻo → bị gạt; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T021`
+- **Beat:** `SC02-VB018` · Cảnh 02
+- **Người nói:** HUYỀN
+- **Lời:** Quý ơi, cho tớ mượn thước kẻ một lát.
+- **Tệp:** `T021_HUYEN_830c81ae5058.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Tò mò trong trẻo → bị gạt; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T022`
+- **Beat:** `SC02-VB018` · Cảnh 02
+- **Người nói:** QUÝ
+- **Lời:** Thước... thước tớ để ở nhà rồi.
+- **Tệp:** `T022_QUY_1d857ffeb654.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Tò mò trong trẻo → bị gạt; Nghiêm trang quá mức ở hài; khung cuối nghẹn, ít chữ.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T023`
+- **Beat:** `SC02-VB019` · Cảnh 02
+- **Người nói:** HUYỀN
+- **Lời:** Thế cái cậu đang cầm là gì?
+- **Tệp:** `T023_HUYEN_fd97c8268529.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Tò mò trong trẻo → bị gạt; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T024`
+- **Beat:** `SC02-VB019` · Cảnh 02
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Trống vào lớp cứu Quý khỏi phải trả lời. Chiều hôm ấy Huyền về nhà, mẹ ngồi khâu áo bên cửa sổ, trong buồng bà hai cười khẽ, cha chưa về. Câu hỏi ở trường theo cô về tận nhà.
+- **Tệp:** `T024_NGUOI_DAN_dcb6d0b91296.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Tò mò trong trẻo → bị gạt; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T025`
+- **Beat:** `SC02-VB020` · Cảnh 02
+- **Người nói:** HUYỀN
+- **Lời:** Mẹ ơi, sao cha có hai vợ, còn mẹ chỉ có một chồng?
+- **Tệp:** `T025_HUYEN_55aee6e2bd24.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Tò mò trong trẻo → bị gạt; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T026`
+- **Beat:** `SC02-VB020` · Cảnh 02
+- **Người nói:** MẸ HUYỀN
+- **Lời:** Con gái con đứa! Hỏi những chuyện ấy làm gì?
+- **Tệp:** `T026_ME_HUYEN_ddac003db9eb.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Tò mò trong trẻo → bị gạt; Nhỏ, nén, câu cụt; khóc sau cửa không sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T027`
+- **Beat:** `SC02-VB021` · Cảnh 02
+- **Người nói:** HUYỀN
+- **Lời:** Con chỉ muốn biết vì sao cha được, còn mẹ thì không. Mẹ có buồn không?
+- **Tệp:** `T027_HUYEN_adc7f560cfcb.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Tò mò trong trẻo → bị gạt; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T028`
+- **Beat:** `SC02-VB022` · Cảnh 02
+- **Người nói:** MẸ HUYỀN
+- **Lời:** Bao giờ lấy chồng khắc rõ. Vào buồng học bài đi.
+- **Tệp:** `T028_ME_HUYEN_455eb483e0e8.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Tò mò trong trẻo → bị gạt; Nhỏ, nén, câu cụt; khóc sau cửa không sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T029`
+- **Beat:** `SC02-VB022` · Cảnh 02
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** “Khắc rõ” nghĩa là đợi đi, rồi tự hiểu, đừng hỏi nữa. Tối hôm ấy, câu trả lời ngồi ngay trước mắt Huyền ở bàn ăn: cha ở đầu bàn, mẹ một bên, bà hai một bên. Chỉ có Huyền là không được hỏi vì sao.
+- **Tệp:** `T029_NGUOI_DAN_5cea1dfd7aff.wav`
+- **Pause sau T:** 1,2 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Tò mò trong trẻo → bị gạt; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### Cảnh 03 — Đôi đũa của mẹ · T030–T042
+
+### `T030`
+- **Beat:** `SC03-VB023` · Cảnh 03
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Bữa cơm nhà ông phán bắt đầu bằng thứ tự chén cơm. Chén đầu cho cha. Chén thứ hai cho bà hai. Chén thứ ba cho Huyền. Chén cuối cùng mới đến mẹ. Đũa của mẹ định gắp miếng thịt ngon cho cha, dừng giữa chừng, rồi tự gắp rau cho mình. Không ai nói gì. Trong nhà này, trật tự không cần tuyên bố. Nó nằm ngay trên mặt bàn.
+- **Tệp:** `T030_NGUOI_DAN_a64ee3a8a3d7.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài lễ giáo → cửa phòng trong khép; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T031`
+- **Beat:** `SC03-VB024` · Cảnh 03
+- **Người nói:** CHA HUYỀN
+- **Lời:** Hôm nay quan Tây khen giấy tờ của tôi làm rất sạch. Ông ấy bảo nhà mình có nền nếp, con cái biết lễ nghĩa.
+- **Tệp:** `T031_CHA_HUYEN_ea42472babc7.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài lễ giáo → cửa phòng trong khép; Ngắn, phán quyết; đập bàn bằng nhịp, không gào mọi câu.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T032`
+- **Beat:** `SC03-VB025` · Cảnh 03
+- **Người nói:** MẸ HUYỀN
+- **Lời:** Canh hôm nay hơi nhạt. Mai tôi bảo con sen nêm kỹ hơn.
+- **Tệp:** `T032_ME_HUYEN_fe8f03e3aa47.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài lễ giáo → cửa phòng trong khép; Nhỏ, nén, câu cụt; khóc sau cửa không sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T033`
+- **Beat:** `SC03-VB026` · Cảnh 03
+- **Người nói:** CHA HUYỀN
+- **Lời:** Ừ, bảo nó nêm kỹ vào. Nhà có khách mà canh nhạt thì mất mặt.
+- **Tệp:** `T033_CHA_HUYEN_b6afd870469b.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài lễ giáo → cửa phòng trong khép; Ngắn, phán quyết; đập bàn bằng nhịp, không gào mọi câu.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T034`
+- **Beat:** `SC03-VB027` · Cảnh 03
+- **Người nói:** BÀ HAI
+- **Lời:** Hôm nay em đi qua phố Hàng Gai, thấy người ta mặc áo dài ôm eo, đi giày cao gót, trông cũng tân thời lắm. Con gái nhà ai cũng uốn tóc, tô son, đi phố như Tây.
+- **Tệp:** `T034_BA_HAI_08fabb77e9fc.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài lễ giáo → cửa phòng trong khép; Nhanh, ngọt sắc; không the thé.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T035`
+- **Beat:** `SC03-VB028` · Cảnh 03
+- **Người nói:** CHA HUYỀN
+- **Lời:** Đàn bà phô trương như thế là mất thể thống. Nhà mình không theo cái thói ấy.
+- **Tệp:** `T035_CHA_HUYEN_ab535695ae4c.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài lễ giáo → cửa phòng trong khép; Ngắn, phán quyết; đập bàn bằng nhịp, không gào mọi câu.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T036`
+- **Beat:** `SC03-VB029` · Cảnh 03
+- **Người nói:** BÀ HAI
+- **Lời:** Em chỉ xem thôi, có dám mặc đâu. Ông yên tâm.
+- **Tệp:** `T036_BA_HAI_a96378242b26.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài lễ giáo → cửa phòng trong khép; Nhanh, ngọt sắc; không the thé.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T037`
+- **Beat:** `SC03-VB030` · Cảnh 03
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Huyền nhìn ba đôi đũa trên bàn. Đũa của cha chỉ đâu, đũa của bà hai theo đó. Đũa của mẹ luôn dừng giữa chừng, như một câu hỏi không dám đi hết đường. Cô mười sáu tuổi, chưa biết gọi tên điều mình thấy. Cô chỉ biết trong bữa cơm này, ai cũng có chỗ ngồi, trừ câu hỏi của cô.
+- **Tệp:** `T037_NGUOI_DAN_546d35dd6c30.wav`
+- **Pause sau T:** 0,75 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài lễ giáo → cửa phòng trong khép; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T038`
+- **Beat:** `SC03-VB031` · Cảnh 03
+- **Người nói:** CHA HUYỀN
+- **Lời:** Huyền, con nhớ lấy: đàn bà quý nhất là biết nhường nhịn. Sau này lấy chồng, nhà chồng mới trọng.
+- **Tệp:** `T038_CHA_HUYEN_940283b591d0.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài lễ giáo → cửa phòng trong khép; Ngắn, phán quyết; đập bàn bằng nhịp, không gào mọi câu.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T039`
+- **Beat:** `SC03-VB032` · Cảnh 03
+- **Người nói:** HUYỀN
+- **Lời:** Thưa cha, thế đàn ông quý nhất là gì ạ?
+- **Tệp:** `T039_HUYEN_c0fb359554a0.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài lễ giáo → cửa phòng trong khép; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T040`
+- **Beat:** `SC03-VB032` · Cảnh 03
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Câu hỏi ấy không hỗn. Nó chỉ đòi một nửa còn lại của bài học lễ nghĩa. Mẹ ngẩng lên. Bà hai che miệng. Cha nhìn Huyền như nhìn một lỗi chính tả trong giấy tờ quan Tây vừa khen.
+- **Tệp:** `T040_NGUOI_DAN_4591593f90d2.wav`
+- **Pause sau T:** 0,75 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài lễ giáo → cửa phòng trong khép; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T041`
+- **Beat:** `SC03-VB033` · Cảnh 03
+- **Người nói:** CHA HUYỀN
+- **Lời:** Ăn đi.
+- **Tệp:** `T041_CHA_HUYEN_6f0ac4ef2de3.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài lễ giáo → cửa phòng trong khép; Ngắn, phán quyết; đập bàn bằng nhịp, không gào mọi câu.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T042`
+- **Beat:** `SC03-VB033` · Cảnh 03
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Cha gắp cho bà hai miếng ngon. Bà hai gắp thịt cho Huyền. Mẹ đưa đũa lên rồi rút về, gắp rau cho mình. Lễ giáo nhà ông phán rất công bằng: ai cũng phải nhường, trừ người ngồi đầu bàn. Bữa cơm tan, bà hai theo cha vào phòng trong, cửa khép trước mặt Huyền. Ngoài cổng vọng nhạc khiêu vũ và tiếng giày trên phố. Huyền đứng giữa sân tối, nhìn phòng trong đã khép, rồi nhìn cổng ngoài. Trong nhà dạy cô nhường nhịn; ngoài phố, Hà Nội đang dạy đàn bà bước ra ánh sáng.
+- **Tệp:** `T042_NGUOI_DAN_de1aa9a8c4b8.wav`
+- **Pause sau T:** 1,4 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài lễ giáo → cửa phòng trong khép; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### Cảnh 04 — Đôi giày đầu tiên · T043–T068
+
+### `T043`
+- **Beat:** `SC04-VB034` · Cảnh 04
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Ba năm sau, Huyền mười chín tuổi và nói dối lần đầu tiên. Không phải vì một người đàn ông. Vì một đôi giày cao gót. Người yêu còn giấu được, chứ giày cao gót đi tới đâu, nó gõ cộp cộp báo cáo vị trí tới đó.
+- **Tệp:** `T043_NGUOI_DAN_51be1908d4b1.wav`
+- **Pause sau T:** 0,75 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giày → rung động vì được nghe; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T044`
+- **Beat:** `SC04-VB035` · Cảnh 04
+- **Người nói:** BẠN GÁI
+- **Lời:** Đứng nhìn nữa là đôi giày nó tự đi mất đấy. Vào thử đi, Huyền.
+- **Tệp:** `T044_BAN_GAI_cedaf9555540.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giày → rung động vì được nghe; Nhanh, tinh nghịch; giày cao gót hài thể chất.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T045`
+- **Beat:** `SC04-VB036` · Cảnh 04
+- **Người nói:** HUYỀN
+- **Lời:** Cha em mà biết thì chết. Ông bảo đàn bà ra phố phô trương là mất thể thống.
+- **Tệp:** `T045_HUYEN_1e7cb09d29b8.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giày → rung động vì được nghe; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T046`
+- **Beat:** `SC04-VB037` · Cảnh 04
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** “Thể thống” là bộ mặt nhà ông phán treo ngoài cổng. Con gái đi giày cao gót thì mất thể thống. Cha lấy hai vợ, mẹ ngồi cuối bàn, bà hai ngồi cạnh cha thì thể thống vẫn còn nguyên.
+- **Tệp:** `T046_NGUOI_DAN_1e84a66752d2.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giày → rung động vì được nghe; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T047`
+- **Beat:** `SC04-VB038` · Cảnh 04
+- **Người nói:** BẠN GÁI
+- **Lời:** Cha mày cấm mày, chứ có cấm bà hai ngắm giày đâu. Vào thử đi. Cùng lắm về nhà mày xách tay, đi như ăn trộm ấy.
+- **Tệp:** `T047_BAN_GAI_cf13bebcb86f.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giày → rung động vì được nghe; Nhanh, tinh nghịch; giày cao gót hài thể chất.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T048`
+- **Beat:** `SC04-VB039` · Cảnh 04
+- **Người nói:** HUYỀN
+- **Lời:** Tiền mừng tuổi em để dành ba năm đấy. Mày đừng cười nếu em đi loạng choạng nhé.
+- **Tệp:** `T048_HUYEN_8c15f24ffddb.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giày → rung động vì được nghe; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T049`
+- **Beat:** `SC04-VB040` · Cảnh 04
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Trong tiệm may, kéo cắt vải lách cách, phấn may vạch lên lụa hồng, bạn gái uốn mái tóc đen dài của Huyền thành sóng và chấm son đỏ lên môi cô. Không ai hỏi cha cô có cho phép không. Lần đầu tiên, cơ thể Huyền không bị đem ra bàn như một món đồ của nhà ông phán; nó chỉ được đo để vừa với chính cô.
+- **Tệp:** `T049_NGUOI_DAN_0ea35ce39414.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giày → rung động vì được nghe; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T050`
+- **Beat:** `SC04-VB041` · Cảnh 04
+- **Người nói:** HUYỀN
+- **Lời:** Trông em có hư không?
+- **Tệp:** `T050_HUYEN_8af6fa9346ca.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giày → rung động vì được nghe; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T051`
+- **Beat:** `SC04-VB041` · Cảnh 04
+- **Người nói:** BẠN GÁI
+- **Lời:** Hư chỗ nào? Chỉ là lần đầu người ta nhìn thấy mày thôi. Đi chậm thôi, giày mới mà mày bước như cha đang đuổi sau lưng.
+- **Tệp:** `T051_BAN_GAI_8eabf7a68ecb.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giày → rung động vì được nghe; Nhanh, tinh nghịch; giày cao gót hài thể chất.
+- **Priority/QC:** TEST-RESERVE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T052`
+- **Beat:** `SC04-VB042` · Cảnh 04
+- **Người nói:** HUYỀN
+- **Lời:** Cha chưa đuổi. Giày đuổi trước. Ở nhà hỏi gì cha cũng bảo “ăn đi”. Gương còn chịu nhìn em một lúc.
+- **Tệp:** `T052_HUYEN_da601afac0e8.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giày → rung động vì được nghe; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T053`
+- **Beat:** `SC04-VB043` · Cảnh 04
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Ra phố, đàn ông ngoái lại. Quý nép sau cột điện, ôm sổ tay nhỏ, bài thơ tám khổ kẹp trang cuối chưa dám đưa. Huyền bước nhanh, vừa thích vừa sợ gặp người quen. Anh đã viết đủ tám khổ về đôi mắt cô, nhưng đến lúc cô đi ngang thì chỉ biết nhìn đôi giày.
+- **Tệp:** `T053_NGUOI_DAN_58593b16d0b7.wav`
+- **Pause sau T:** 0,75 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giày → rung động vì được nghe; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T054`
+- **Beat:** `SC04-VB044` · Cảnh 04
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Trước cổng nhà, Huyền tháo đôi giày cao gót, xách trong tay rồi mới bước vào sân. Nhưng cô không lau son, cũng không thay áo. Cô chỉ đi chậm lại, như người vừa học một cách bước đi mới mà chưa muốn ai trong nhà nghe thấy.
+- **Tệp:** `T054_NGUOI_DAN_efadcaac2ab1.wav`
+- **Pause sau T:** 0,75 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giày → rung động vì được nghe; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T055`
+- **Beat:** `SC04-VB045` · Cảnh 04
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Trong phòng khách có một người đàn ông lạ, khoảng hai mươi bốn tuổi, áo dài the đen đã sờn, quần trắng, ôm cuốn sách cũ. Anh ngẩng lên, thấy áo hồng thì vội nhìn xuống sách, làm mất dấu trang.
+- **Tệp:** `T055_NGUOI_DAN_1ed1ba5249ea.wav`
+- **Pause sau T:** 0,75 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giày → rung động vì được nghe; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T056`
+- **Beat:** `SC04-VB046` · Cảnh 04
+- **Người nói:** MẸ HUYỀN
+- **Lời:** Huyền về rồi à? Đây là Lưu, anh họ xa nhà mình. Anh ấy lên Hà Nội ôn thi, cha con cho ở trọ trong nhà một thời gian, phòng cạnh phòng học.
+- **Tệp:** `T056_ME_HUYEN_64f3f609f0b4.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giày → rung động vì được nghe; Nhỏ, nén, câu cụt; khóc sau cửa không sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T057`
+- **Beat:** `SC04-VB047` · Cảnh 04
+- **Người nói:** LƯU
+- **Lời:** Cô mới đi phố về, giày mới chắc đau chân. Cô ngồi nghỉ một lát đã.
+- **Tệp:** `T057_LUU_b667b4d3bda3.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giày → rung động vì được nghe; Nói nhỏ vừa, ngập ngừng/sửa lời; hài khô ở trà.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T058`
+- **Beat:** `SC04-VB048` · Cảnh 04
+- **Người nói:** HUYỀN
+- **Lời:** Anh không hỏi em đi đâu à? Cha em bảo đàn bà tô son, đi giày cao gót là mất thể thống. Anh thấy em có hư không?
+- **Tệp:** `T058_HUYEN_eec8698e7a88.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giày → rung động vì được nghe; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T059`
+- **Beat:** `SC04-VB049` · Cảnh 04
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Huyền hỏi như ném một viên đá xuống nước, chỉ để xem mặt nước có nổi sóng không. Cô đã chuẩn bị sẵn một câu nói dối, chỉ chờ có người mắng. Lưu nhìn đôi giày trên tay cô, không nhìn vào áo cô.
+- **Tệp:** `T059_NGUOI_DAN_c94d0dc00337.wav`
+- **Pause sau T:** 0,75 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giày → rung động vì được nghe; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T060`
+- **Beat:** `SC04-VB050` · Cảnh 04
+- **Người nói:** LƯU
+- **Lời:** Giày mới đi đau chân thật. Còn hư hay không... tôi không biết. Chắc một đôi giày chưa nói được chuyện ấy.
+- **Tệp:** `T060_LUU_1dab34af2244.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giày → rung động vì được nghe; Nói nhỏ vừa, ngập ngừng/sửa lời; hài khô ở trà.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T061`
+- **Beat:** `SC04-VB051` · Cảnh 04
+- **Người nói:** HUYỀN
+- **Lời:** Mẹ em cũng không nói thế. Hồi em mười sáu tuổi, em hỏi mẹ sao cha có hai vợ, còn mẹ chỉ có một chồng. Mẹ bảo bao giờ lấy chồng khắc rõ.
+- **Tệp:** `T061_HUYEN_3bd20c477a84.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giày → rung động vì được nghe; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T062`
+- **Beat:** `SC04-VB052` · Cảnh 04
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Nói xong Huyền giật mình, muốn rút câu hỏi lại như người trẻ lỡ gửi một tin nhắn quá thật. Ai từng hỏi bố mẹ điều rất thật rồi nhận câu “lớn lên khắc rõ” sẽ hiểu. Cô không cần người hùng, chỉ cần một người đừng đổi chủ đề.
+- **Tệp:** `T062_NGUOI_DAN_d9b38d6a58a2.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giày → rung động vì được nghe; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T063`
+- **Beat:** `SC04-VB053` · Cảnh 04
+- **Người nói:** LƯU
+- **Lời:** Cô hỏi cha cô... hay hỏi mẹ cô? Tôi nghe câu sau rõ hơn.
+- **Tệp:** `T063_LUU_bc887f658f7d.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giày → rung động vì được nghe; Nói nhỏ vừa, ngập ngừng/sửa lời; hài khô ở trà.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T064`
+- **Beat:** `SC04-VB053` · Cảnh 04
+- **Người nói:** HUYỀN
+- **Lời:** Em hỏi cả hai. Nhưng mẹ chỉ nghe câu đầu.
+- **Tệp:** `T064_HUYEN_4c46811806a0.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giày → rung động vì được nghe; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T065`
+- **Beat:** `SC04-VB054` · Cảnh 04
+- **Người nói:** LƯU
+- **Lời:** Mẹ cô... chắc có buồn. Buồn mà không được nói thì vẫn là buồn thôi.
+- **Tệp:** `T065_LUU_13b0a1d1ece6.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giày → rung động vì được nghe; Nói nhỏ vừa, ngập ngừng/sửa lời; hài khô ở trà.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T066`
+- **Beat:** `SC04-VB055` · Cảnh 04
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Huyền nhìn Lưu rất lâu, hơi sợ vì anh nghe ra điều cô giấu. Cả phố hôm ấy khen cô đẹp, nhưng chưa ai hỏi mẹ cô có buồn không.
+- **Tệp:** `T066_NGUOI_DAN_7aba782151ef.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giày → rung động vì được nghe; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T067`
+- **Beat:** `SC04-VB056` · Cảnh 04
+- **Người nói:** HUYỀN
+- **Lời:** Thế anh có nghĩ bao giờ lấy chồng, em sẽ rõ không?
+- **Tệp:** `T067_HUYEN_f19cc805ac7d.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giày → rung động vì được nghe; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T068`
+- **Beat:** `SC04-VB056` · Cảnh 04
+- **Người nói:** LƯU
+- **Lời:** Tôi không biết hết đâu. Cô hỏi thì tôi cố trả lời. Không biết, tôi nói không biết. Đừng... đừng sợ tôi bảo cô im.
+- **Tệp:** `T068_LUU_f11b2b078a2c.wav`
+- **Pause sau T:** 1,2 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giày → rung động vì được nghe; Nói nhỏ vừa, ngập ngừng/sửa lời; hài khô ở trà.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### Cảnh 05 — Những câu hỏi kẹp trong sách · T069–T091
+
+### `T069`
+- **Beat:** `SC05-VB057` · Cảnh 05
+- **Người nói:** HUYỀN
+- **Lời:** Anh đọc xong thì xé đi.
+- **Tệp:** `T069_HUYEN_9130912f9275.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài trà → âu lo; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T070`
+- **Beat:** `SC05-VB057` · Cảnh 05
+- **Người nói:** LƯU
+- **Lời:** Cô viết gì mà phải xé?
+- **Tệp:** `T070_LUU_9782c92a8974.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài trà → âu lo; Nói nhỏ vừa, ngập ngừng/sửa lời; hài khô ở trà.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T071`
+- **Beat:** `SC05-VB057` · Cảnh 05
+- **Người nói:** HUYỀN
+- **Lời:** Mẹ mà đọc được thì chết em. Anh xé hộ đi.
+- **Tệp:** `T071_HUYEN_e81617722b11.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài trà → âu lo; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T072`
+- **Beat:** `SC05-VB058` · Cảnh 05
+- **Người nói:** MẸ HUYỀN
+- **Lời:** Huyền, con ở trong ấy à?
+- **Tệp:** `T072_ME_HUYEN_9e1cc0ea0bba.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài trà → âu lo; Nhỏ, nén, câu cụt; khóc sau cửa không sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T073`
+- **Beat:** `SC05-VB058` · Cảnh 05
+- **Người nói:** HUYỀN
+- **Lời:** Con trả sách cho anh Lưu thôi mẹ.
+- **Tệp:** `T073_HUYEN_fba2586c32bc.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài trà → âu lo; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T074`
+- **Beat:** `SC05-VB059` · Cảnh 05
+- **Người nói:** LƯU
+- **Lời:** “Nếu một người đàn bà muốn được thương, nhưng chưa muốn lấy chồng, thế có hư không?”
+- **Tệp:** `T074_LUU_31e006c11549.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài trà → âu lo; Nói nhỏ vừa, ngập ngừng/sửa lời; hài khô ở trà.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T075`
+- **Beat:** `SC05-VB060` · Cảnh 05
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Ai từng gửi một tin nhắn rất thật rồi ngồi nhìn màn hình, sợ người kia đã đọc mà không trả lời, sẽ hiểu mấy giây ấy dài thế nào. Huyền không có điện thoại. Cô chỉ có một mảnh giấy, và một người đàn ông đang đọc nó ngay trước mặt mình.
+- **Tệp:** `T075_NGUOI_DAN_f44376a09c09.wav`
+- **Pause sau T:** 0,75 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài trà → âu lo; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T076`
+- **Beat:** `SC05-VB061` · Cảnh 05
+- **Người nói:** LƯU
+- **Lời:** Không hư. Muốn có người thương mình, ai chẳng muốn. Chỉ đừng coi nhau như của đem đổi chác... tôi nói thế có vụng không?
+- **Tệp:** `T076_LUU_a0e2193992c7.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài trà → âu lo; Nói nhỏ vừa, ngập ngừng/sửa lời; hài khô ở trà.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T077`
+- **Beat:** `SC05-VB062` · Cảnh 05
+- **Người nói:** HUYỀN
+- **Lời:** Thế còn chuyện sau cánh cửa buồng? Người lớn bảo em bao giờ lấy chồng khắc rõ. Nếu chưa lấy chồng mà đã muốn biết, có phải em hư không?
+- **Tệp:** `T077_HUYEN_d960223ff036.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài trà → âu lo; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T078`
+- **Beat:** `SC05-VB063` · Cảnh 05
+- **Người nói:** LƯU
+- **Lời:** Một người chị họ tôi lấy chồng năm mười bảy, về nhà mẹ khóc bảo chẳng ai nói trước điều gì, chỉ dặn phải ngoan. Tôi nghe rồi nhớ mãi. Muốn biết không phải hư. Chuyện ấy... nếu một người không muốn, người kia phải thôi. Tôi chỉ biết đến thế.
+- **Tệp:** `T078_LUU_5aafacfc1b2b.wav`
+- **Pause sau T:** 0,75 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài trà → âu lo; Nói nhỏ vừa, ngập ngừng/sửa lời; hài khô ở trà. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T079`
+- **Beat:** `SC05-VB064` · Cảnh 05
+- **Người nói:** HUYỀN
+- **Lời:** Anh nói nhỏ thôi. Cha em nghe được lại bảo anh dạy hư em.
+- **Tệp:** `T079_HUYEN_f76291737acf.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài trà → âu lo; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T080`
+- **Beat:** `SC05-VB065` · Cảnh 05
+- **Người nói:** LƯU
+- **Lời:** Tôi không... tôi cũng muốn gần cô, nói dối thì hèn. Nhưng cô không muốn thì cứ đóng cửa. Tôi ở ngoài. Tôi không giận đâu — có buồn, nhưng không giận.
+- **Tệp:** `T080_LUU_735310af217f.wav`
+- **Pause sau T:** 0,75 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài trà → âu lo; Nói nhỏ vừa, ngập ngừng/sửa lời; hài khô ở trà.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T081`
+- **Beat:** `SC05-VB066` · Cảnh 05
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Lưu nói xong tự thấy mình vụng, cúi xuống gấp mảnh giấy làm tư rồi lại mở ra. Huyền nhìn cửa phòng mình. Lần đầu cô nghĩ cánh cửa ấy có thể khép vì cô muốn, không phải vì cha bảo.
+- **Tệp:** `T081_NGUOI_DAN_3ef367102226.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài trà → âu lo; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T082`
+- **Beat:** `SC05-VB067` · Cảnh 05
+- **Người nói:** MẸ HUYỀN
+- **Lời:** Dạo này con chăm pha trà thế? Khách ở nhà mình cũng lâu rồi, con gái con đứa phải giữ ý một chút.
+- **Tệp:** `T082_ME_HUYEN_22506e50bbff.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài trà → âu lo; Nhỏ, nén, câu cụt; khóc sau cửa không sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T083`
+- **Beat:** `SC05-VB068` · Cảnh 05
+- **Người nói:** HUYỀN
+- **Lời:** Con pha thử thôi mẹ. Trà này chát lắm, anh Lưu uống được thì uống. Uống hết em pha thêm.
+- **Tệp:** `T083_HUYEN_a5ff03cde7d9.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài trà → âu lo; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T084`
+- **Beat:** `SC05-VB069` · Cảnh 05
+- **Người nói:** LƯU
+- **Lời:** Thôi... khổ cũng phải có chừng mực.
+- **Tệp:** `T084_LUU_c789b6a70e25.wav`
+- **Pause sau T:** 0,75 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài trà → âu lo; Nói nhỏ vừa, ngập ngừng/sửa lời; hài khô ở trà.
+- **Priority/QC:** TEST-A; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T085`
+- **Beat:** `SC05-VB069` · Cảnh 05
+- **Người nói:** HUYỀN
+- **Lời:** Anh Lưu này, nếu cha em gả em cho một người giàu, anh có bảo em cứ lấy đi cho sướng không?
+- **Tệp:** `T085_HUYEN_0a538fd932b8.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài trà → âu lo; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T086`
+- **Beat:** `SC05-VB070` · Cảnh 05
+- **Người nói:** LƯU
+- **Lời:** Cậu Kim có ô tô, có nhà. Tôi nghe cha cô nói mà khó chịu lắm, nói thật. Tôi không có những thứ ấy, cũng không dám hứa thắng được cha cô. Nhưng cô không thương cậu ấy thì đừng nhắm mắt lấy. Tôi nghèo, nhưng không muốn người ta bảo tôi xúi cô bỏ nhà giàu để theo mình.
+- **Tệp:** `T086_LUU_3ba0264055aa.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài trà → âu lo; Nói nhỏ vừa, ngập ngừng/sửa lời; hài khô ở trà. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T087`
+- **Beat:** `SC05-VB071` · Cảnh 05
+- **Người nói:** HUYỀN
+- **Lời:** Thế anh có gì?
+- **Tệp:** `T087_HUYEN_c13e525e3e59.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài trà → âu lo; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T088`
+- **Beat:** `SC05-VB071` · Cảnh 05
+- **Người nói:** LƯU
+- **Lời:** Có ít tiền dành dụm. Với... tôi thương cô. Không phải cái nhà này, không phải hồi môn. Cô nói, tôi nghe. Nghe hết.
+- **Tệp:** `T088_LUU_5bae5dcf525f.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài trà → âu lo; Nói nhỏ vừa, ngập ngừng/sửa lời; hài khô ở trà.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T089`
+- **Beat:** `SC05-VB072` · Cảnh 05
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Huyền chưa biết mình yêu Lưu, hay chỉ quý những buổi trà chát và mảnh giấy kẹp trong sách. Cô chỉ sợ một hôm cha đuổi anh đi, hành lang lại yên như trước.
+- **Tệp:** `T089_NGUOI_DAN_e2c209685020.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài trà → âu lo; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T090`
+- **Beat:** `SC05-VB073` · Cảnh 05
+- **Người nói:** CHA HUYỀN
+- **Lời:** Cuối tuần này nhà cậu Kim sang chơi. Cậu ấy là tham tá, nhà giàu, có ô tô riêng. Huyền chuẩn bị áo xống cho tử tế, đừng làm mất thể thống nhà này.
+- **Tệp:** `T090_CHA_HUYEN_65970dfe1259.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài trà → âu lo; Ngắn, phán quyết; đập bàn bằng nhịp, không gào mọi câu.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T091`
+- **Beat:** `SC05-VB074` · Cảnh 05
+- **Người nói:** MẸ HUYỀN
+- **Lời:** Giấy gì đây, Huyền?
+- **Tệp:** `T091_ME_HUYEN_f38fadfee977.wav`
+- **Pause sau T:** 1,2 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài trà → âu lo; Nhỏ, nén, câu cụt; khóc sau cửa không sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### Cảnh 06 — Cánh cửa Huyền tự mở · T092–T112
+
+### `T092`
+- **Beat:** `SC06-VB075` · Cảnh 06
+- **Người nói:** LƯU
+- **Lời:** Ai đấy?
+- **Tệp:** `T092_LUU_5ad0ef9deff9.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mưa/ngập ngừng → gần gũi tinh tế → sáng phẩm giá; Nói nhỏ vừa, ngập ngừng/sửa lời; hài khô ở trà.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T093`
+- **Beat:** `SC06-VB075` · Cảnh 06
+- **Người nói:** HUYỀN
+- **Lời:** Em. Mẹ nhặt được mảnh giấy rồi.
+- **Tệp:** `T093_HUYEN_ef3e2b089629.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mưa/ngập ngừng → gần gũi tinh tế → sáng phẩm giá; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T094`
+- **Beat:** `SC06-VB075` · Cảnh 06
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Mưa gõ mái ngói không ngừng. Hành lang tối chỉ còn ánh đèn dầu từ phòng Lưu, đủ thấy Huyền ngoài ngưỡng cửa: giày cao gót cầm tay, chân trần trên gạch lạnh, gấu áo hồng thấm mưa, tóc đen dài vài sợi dính vào má, son phai một nửa. Cô vẫn đẹp đến mức Lưu phải nhìn đi chỗ khác, sợ nhìn lâu sẽ không giữ được lời hứa không bước qua nếu cô không muốn.
+- **Tệp:** `T094_NGUOI_DAN_68274fc0d501.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mưa/ngập ngừng → gần gũi tinh tế → sáng phẩm giá; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T095`
+- **Beat:** `SC06-VB076` · Cảnh 06
+- **Người nói:** LƯU
+- **Lời:** Mẹ cô đọc mảnh giấy chưa?
+- **Tệp:** `T095_LUU_66e3790c1036.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mưa/ngập ngừng → gần gũi tinh tế → sáng phẩm giá; Nói nhỏ vừa, ngập ngừng/sửa lời; hài khô ở trà.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T096`
+- **Beat:** `SC06-VB076` · Cảnh 06
+- **Người nói:** HUYỀN
+- **Lời:** Em không biết. Cha bảo cuối tuần này nhà cậu Kim sang chơi. Cậu ấy là tham tá, nhà giàu, có ô tô riêng.
+- **Tệp:** `T096_HUYEN_c9e6ba1696be.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mưa/ngập ngừng → gần gũi tinh tế → sáng phẩm giá; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T097`
+- **Beat:** `SC06-VB077` · Cảnh 06
+- **Người nói:** LƯU
+- **Lời:** Cô về phòng đi. Mẹ cô mà thấy cô ở đây, tôi bị đuổi là một chuyện, cô bị gả ngay là chuyện khác.
+- **Tệp:** `T097_LUU_e59cc751456d.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mưa/ngập ngừng → gần gũi tinh tế → sáng phẩm giá; Nói nhỏ vừa, ngập ngừng/sửa lời; hài khô ở trà.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T098`
+- **Beat:** `SC06-VB078` · Cảnh 06
+- **Người nói:** HUYỀN
+- **Lời:** Anh bảo nếu em không muốn thì cứ đóng cửa lại. Bây giờ em đang đứng ngoài cửa phòng anh. Anh có đóng lại không?
+- **Tệp:** `T098_HUYEN_e0e4947d4a53.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mưa/ngập ngừng → gần gũi tinh tế → sáng phẩm giá; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T099`
+- **Beat:** `SC06-VB079` · Cảnh 06
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Hai người đứng qua ngưỡng cửa, chỉ một bước chân mà như cả lễ giáo đứng giữa. Huyền kể chuyện cậu Kim, ô tô, cha đã nhận lời người ta, mắt không rời bàn tay Lưu giữ mép cửa. Lưu hỏi mẹ có đọc mảnh giấy không, tai chỉ nghe mưa nhỏ giọt từ gấu áo cô xuống gạch, đều như tiếng tim đang cố tỏ ra bình tĩnh.
+- **Tệp:** `T099_NGUOI_DAN_35f347ba0697.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mưa/ngập ngừng → gần gũi tinh tế → sáng phẩm giá; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T100`
+- **Beat:** `SC06-VB080` · Cảnh 06
+- **Người nói:** LƯU
+- **Lời:** Tôi hỏi cô một câu thôi. Cô tới đây vì sợ bị gả cho Kim, hay vì cô thật sự muốn ở lại?
+- **Tệp:** `T100_LUU_a611c69e10a8.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mưa/ngập ngừng → gần gũi tinh tế → sáng phẩm giá; Nói nhỏ vừa, ngập ngừng/sửa lời; hài khô ở trà.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T101`
+- **Beat:** `SC06-VB081` · Cảnh 06
+- **Người nói:** HUYỀN
+- **Lời:** Cả hai. Em sợ bị gả. Nhưng em cũng muốn ở lại. Anh đừng bắt em phải nói cho thật đẹp mới được chọn.
+- **Tệp:** `T101_HUYEN_342fd92d3b66.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mưa/ngập ngừng → gần gũi tinh tế → sáng phẩm giá; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-A; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T102`
+- **Beat:** `SC06-VB082` · Cảnh 06
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Người trẻ thường bị hỏi một câu rất oan: “Mày yêu thật hay chỉ đang nổi loạn?” Huyền không phân biệt được. Cô chỉ biết lần đầu tiên trong đời, cánh cửa trước mặt không phải do cha mở, mẹ mở hay lễ giáo mở. Cô tự bước qua.
+- **Tệp:** `T102_NGUOI_DAN_0087d2864f5b.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mưa/ngập ngừng → gần gũi tinh tế → sáng phẩm giá; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T103`
+- **Beat:** `SC06-VB083` · Cảnh 06
+- **Người nói:** LƯU
+- **Lời:** Tay cô lạnh quá.
+- **Tệp:** `T103_LUU_920571c43f78.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mưa/ngập ngừng → gần gũi tinh tế → sáng phẩm giá; Nói nhỏ vừa, ngập ngừng/sửa lời; hài khô ở trà.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T104`
+- **Beat:** `SC06-VB083` · Cảnh 06
+- **Người nói:** HUYỀN
+- **Lời:** Anh làm ấm đi.
+- **Tệp:** `T104_HUYEN_1c2c3c246982.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mưa/ngập ngừng → gần gũi tinh tế → sáng phẩm giá; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T105`
+- **Beat:** `SC06-VB083` · Cảnh 06
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Lưu giữ cổ tay Huyền như giữ một trang sách mỏng sợ gió thổi rách, ngón tay chạm chỗ mạch đập nhanh. Hơi ấm tay anh đối lập cái lạnh mưa trên da cô. Ánh đèn dầu hắt qua áo hồng mỏng thấm hơi mưa, chạy trên cổ, bờ vai vừa lộ khi tóc đen dài trượt xuống một bên, ôm đường cong từ eo thon xuống hông và tà áo ướt dính nhẹ vào đùi khi cô bước thêm nửa bước. Son phai một nửa, hơi thở nóng và gần. Lưu nhìn Huyền như quyển sách không dám mở, cũng chẳng muốn đóng: mở sợ rách những trang đầu đời cô, đóng thì cả đời không biết trong ấy viết gì.
+- **Tệp:** `T105_NGUOI_DAN_b87fb4e9b8ce.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mưa/ngập ngừng → gần gũi tinh tế → sáng phẩm giá; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T106`
+- **Beat:** `SC06-VB084` · Cảnh 06
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Huyền biết anh đang nhìn. Lần đầu cô không cúi đầu, không kéo tà áo che lại, không xin lỗi vì mình đẹp. Cô đứng trong vệt sáng đèn dầu, đỏ mặt xấu hổ nhưng vẫn bước gần hơn, để mùi tóc ướt mưa, son phai và trà nguội quyện vào nhau. Trán cô chạm cằm Lưu; tay cô đặt lên ngực áo the đen nghe tim anh đập mạnh. Tay Lưu trượt từ cổ tay xuống eo, dừng trên lớp áo mỏng, cảm hơi ấm thân thể cô qua vải ướt. Ngón tay anh run, định rút về. Huyền giữ tay anh lại.
+- **Tệp:** `T106_NGUOI_DAN_8c4f1567835f.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mưa/ngập ngừng → gần gũi tinh tế → sáng phẩm giá; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T107`
+- **Beat:** `SC06-VB085` · Cảnh 06
+- **Người nói:** HUYỀN
+- **Lời:** Anh đừng nhìn em như nhìn một quyển sách nữa. Em không phải sách. Em đang ở đây.
+- **Tệp:** `T107_HUYEN_c3ff852d86db.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mưa/ngập ngừng → gần gũi tinh tế → sáng phẩm giá; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T108`
+- **Beat:** `SC06-VB086` · Cảnh 06
+- **Người nói:** LƯU
+- **Lời:** Được không?
+- **Tệp:** `T108_LUU_9d3376be1690.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mưa/ngập ngừng → gần gũi tinh tế → sáng phẩm giá; Nói nhỏ vừa, ngập ngừng/sửa lời; hài khô ở trà.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T109`
+- **Beat:** `SC06-VB086` · Cảnh 06
+- **Người nói:** HUYỀN
+- **Lời:** Em biết anh sẽ hỏi câu ấy nên em mới dám ở lại.
+- **Tệp:** `T109_HUYEN_83e4923a8543.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mưa/ngập ngừng → gần gũi tinh tế → sáng phẩm giá; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T110`
+- **Beat:** `SC06-VB087` · Cảnh 06
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Đèn dầu nghiêng theo hơi thở, bóng Huyền lớn hơn người thật trên vách: tóc dài xõa lưng, đường cong eo thon trong vòng tay Lưu, tà áo hồng mỏng bay nhẹ rồi yên. Mưa lớn hơn, che tiếng thở không còn đều, để cả nhà ông phán không nghe thấy một cô gái lần đầu được nhìn như đàn bà và tự chọn người đàn ông nhìn mình như thế. Đèn cháy thấp, bóng hai người nhập làm một. Trong nhật ký, chỗ ấy Huyền bỏ trống, không phải vì xấu hổ, mà vì có điều thuộc về riêng cô, chưa muốn ai đọc, kể cả người đang kể chuyện này.
+- **Tệp:** `T110_NGUOI_DAN_0253a6af2c2f.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mưa/ngập ngừng → gần gũi tinh tế → sáng phẩm giá; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T111`
+- **Beat:** `SC06-VB088` · Cảnh 06
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Sáng hôm sau mưa tạnh. Nắng lên vai Huyền, mái tóc rối, vệt son đỏ còn trên cổ áo the đen của Lưu. Huyền soi gương: son phai, tóc chưa chải, nhưng cô không thấy người đàn bà hư như cha dọa. Cô không muốn quay lại làm cô gái cúi đầu nghe “ăn đi”.
+- **Tệp:** `T111_NGUOI_DAN_e3d9bc0069d3.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mưa/ngập ngừng → gần gũi tinh tế → sáng phẩm giá; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T112`
+- **Beat:** `SC06-VB089` · Cảnh 06
+- **Người nói:** HUYỀN
+- **Lời:** Anh Lưu này, đêm qua... em không quay lại như trước được nữa. Anh đừng để em một mình nghĩ cách. Mình tính với nhau, trước khi nhà em biết.
+- **Tệp:** `T112_HUYEN_5932b9fc6290.wav`
+- **Pause sau T:** 1,4 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mưa/ngập ngừng → gần gũi tinh tế → sáng phẩm giá; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### Cảnh 07 — Giấu giếm và bàn trốn · T113–T132
+
+### `T113`
+- **Beat:** `SC07-VB090` · Cảnh 07
+- **Người nói:** MẸ HUYỀN
+- **Lời:** Giấy của con đây.
+- **Tệp:** `T113_ME_HUYEN_26c84167f2d8.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giấu giếm → cửa nhà đóng; Nhỏ, nén, câu cụt; khóc sau cửa không sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T114`
+- **Beat:** `SC07-VB090` · Cảnh 07
+- **Người nói:** HUYỀN
+- **Lời:** Mẹ không đọc à?
+- **Tệp:** `T114_HUYEN_cf41482f4adb.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giấu giếm → cửa nhà đóng; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T115`
+- **Beat:** `SC07-VB090` · Cảnh 07
+- **Người nói:** MẸ HUYỀN
+- **Lời:** Mẹ không đọc. Nhưng cuối tuần nhà cậu Kim sang, cha con đã nhận lời người ta rồi. Con đừng làm mẹ khó xử.
+- **Tệp:** `T115_ME_HUYEN_1007c39541f3.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giấu giếm → cửa nhà đóng; Nhỏ, nén, câu cụt; khóc sau cửa không sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T116`
+- **Beat:** `SC07-VB091` · Cảnh 07
+- **Người nói:** HUYỀN
+- **Lời:** Mẹ ơi, nếu con không thương cậu Kim thì sao?
+- **Tệp:** `T116_HUYEN_d906ffd3fa2b.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giấu giếm → cửa nhà đóng; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T117`
+- **Beat:** `SC07-VB091` · Cảnh 07
+- **Người nói:** MẸ HUYỀN
+- **Lời:** Bao giờ lấy chồng khắc rõ, con ạ.
+- **Tệp:** `T117_ME_HUYEN_5bdedc71288e.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giấu giếm → cửa nhà đóng; Nhỏ, nén, câu cụt; khóc sau cửa không sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T118`
+- **Beat:** `SC07-VB092` · Cảnh 07
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Mẹ Huyền không ác. Bà trả lại mảnh giấy chưa đọc, nhưng không trả quyền chọn chồng. “Bao giờ lấy chồng khắc rõ” là cách bà tránh nhìn thẳng vào câu hỏi của con gái, như năm mười sáu tuổi bà cũng từng tránh câu hỏi của chính mình.
+- **Tệp:** `T118_NGUOI_DAN_8c6a0f226a6d.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giấu giếm → cửa nhà đóng; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T119`
+- **Beat:** `SC07-VB093` · Cảnh 07
+- **Người nói:** MẸ HUYỀN
+- **Lời:** Sách gì mà con đọc mãi một trang, mặt đỏ cả lên thế? Đưa mẹ xem nào.
+- **Tệp:** `T119_ME_HUYEN_2380c000ce71.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giấu giếm → cửa nhà đóng; Nhỏ, nén, câu cụt; khóc sau cửa không sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T120`
+- **Beat:** `SC07-VB094` · Cảnh 07
+- **Người nói:** HUYỀN
+- **Lời:** Dạ, trang này khó ạ. Con đọc mãi chưa hiểu. Mẹ đừng lo, con tự đọc được.
+- **Tệp:** `T120_HUYEN_820837a2eec1.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giấu giếm → cửa nhà đóng; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T121`
+- **Beat:** `SC07-VB095` · Cảnh 07
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Mẹ nhìn sách, rồi cổ áo the đen của Lưu, nơi vệt son đỏ đêm mưa vẫn còn như dấu tay không phai. Huyền đưa tách trà, ngón tay chạm tay anh lâu hơn cần thiết; Lưu kéo cổ áo, mặt đỏ tận tai. Yêu lén thời nay là giấu story, tắt định vị, đổi tên người yêu thành “anh họ”. Huyền có anh họ thật, chỉ tiếc anh họ ấy để son của cô trên cổ áo. Lễ giáo canh con gái rất kỹ, nhưng quên dạy đàn ông giặt áo.
+- **Tệp:** `T121_NGUOI_DAN_0b3c20b38397.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giấu giếm → cửa nhà đóng; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T122`
+- **Beat:** `SC07-VB096` · Cảnh 07
+- **Người nói:** HUYỀN
+- **Lời:** Em đếm rồi. Khăn tay tiền mừng tuổi của em là phần lớn; cộng khoản anh dành dụm riêng thì đủ hai vé tàu vào Nam, thuê một gian phòng nhỏ, và ăn được một tháng. Anh giữ tiền của anh, em giữ khăn tay này, thứ Bảy mình góp lại ở ga. Anh dạy học, em may vá. Mình sống được.
+- **Tệp:** `T122_HUYEN_eacf0dae13de.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giấu giếm → cửa nhà đóng; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T123`
+- **Beat:** `SC07-VB097` · Cảnh 07
+- **Người nói:** LƯU
+- **Lời:** Tiền của anh ít thế này, người ta lại bảo anh dụ con gái nhà ông phán, ăn theo tiền mừng tuổi của em.
+- **Tệp:** `T123_LUU_8632de2ba8a1.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giấu giếm → cửa nhà đóng; Nói nhỏ vừa, ngập ngừng/sửa lời; hài khô ở trà.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T124`
+- **Beat:** `SC07-VB098` · Cảnh 07
+- **Người nói:** HUYỀN
+- **Lời:** Anh ăn ít một chút là đủ cả hai. Người ta bảo gì mặc người ta.
+- **Tệp:** `T124_HUYEN_9300b7788f3a.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giấu giếm → cửa nhà đóng; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T125`
+- **Beat:** `SC07-VB099` · Cảnh 07
+- **Người nói:** LƯU
+- **Lời:** Anh đã tính rồi: thứ Bảy chuyến sớm nhất, vào Nam, anh xin dạy học, em may vá. Anh nghèo thật, không ô tô, không nhà lầu. Có khi cha mẹ từ mặt em. Anh nói hết rồi đấy — em còn muốn đi không?
+- **Tệp:** `T125_LUU_34ad40f726a1.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giấu giếm → cửa nhà đóng; Nói nhỏ vừa, ngập ngừng/sửa lời; hài khô ở trà.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T126`
+- **Beat:** `SC07-VB100` · Cảnh 07
+- **Người nói:** HUYỀN
+- **Lời:** Em sợ nghèo. Sợ đói nữa. Sợ sau này anh nhìn em rồi hối hận. Nhưng ở nhà... mẹ ngồi cuối bàn, gắp rau, rồi lại bảo em lấy chồng khắc rõ. Em không muốn thế. Anh ăn ít một chút, em may vá, mình thử sống xem.
+- **Tệp:** `T126_HUYEN_3eb4ebd18066.wav`
+- **Pause sau T:** 0,75 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giấu giếm → cửa nhà đóng; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T127`
+- **Beat:** `SC07-VB101` · Cảnh 07
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Huyền đã đếm tiền, tính phòng, tính cả bữa ăn. Cha cô tính chuyện gả vào nhà giàu, mẹ tính sao cho yên nhà. Chẳng ai hỏi cô muốn sống với ai.
+- **Tệp:** `T127_NGUOI_DAN_6182784c05bd.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giấu giếm → cửa nhà đóng; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T128`
+- **Beat:** `SC07-VB102` · Cảnh 07
+- **Người nói:** LƯU
+- **Lời:** Thứ Bảy nhé. Chuyến sớm nhất, anh đã hỏi giờ tàu rồi. Anh ra ga trước, tiền của anh giữ chỗ; em mang khăn tay tới góp phần còn lại. Ít áo thôi. Đôi giày kia... để lại đi, chạy không kịp.
+- **Tệp:** `T128_LUU_eb72b16fccde.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giấu giếm → cửa nhà đóng; Nói nhỏ vừa, ngập ngừng/sửa lời; hài khô ở trà.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T129`
+- **Beat:** `SC07-VB103` · Cảnh 07
+- **Người nói:** HUYỀN
+- **Lời:** Em mang theo chứ. Đôi giày ấy là thứ đầu tiên em tự chọn. Anh không được bỏ nó lại.
+- **Tệp:** `T129_HUYEN_cb9650ae57a6.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giấu giếm → cửa nhà đóng; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T130`
+- **Beat:** `SC07-VB104` · Cảnh 07
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Hai vé tàu, một gian phòng nhỏ, một tháng ăn ít, một đôi giày không nỡ bỏ lại. Họ chỉ còn chờ qua thứ Năm, thứ Sáu. Nhưng cha Huyền đã chọn ngày trước họ.
+- **Tệp:** `T130_NGUOI_DAN_4f0862c04e84.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giấu giếm → cửa nhà đóng; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T131`
+- **Beat:** `SC07-VB105` · Cảnh 07
+- **Người nói:** CHA HUYỀN
+- **Lời:** Cuối tháng này, con về làm dâu nhà cậu Kim. Việc đã định rồi, không bàn nữa.
+- **Tệp:** `T131_CHA_HUYEN_b5aedba64438.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giấu giếm → cửa nhà đóng; Ngắn, phán quyết; đập bàn bằng nhịp, không gào mọi câu.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T132`
+- **Beat:** `SC07-VB106` · Cảnh 07
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Đũa Huyền rơi xuống bàn. Mẹ cúi xuống, bà hai che miệng. Ngoài hành lang, Lưu nhặt mảnh giấy “Thứ Bảy”, gấp lại rồi đứng yên. Anh muốn bước vào nói một câu, lại sợ người ta bảo kẻ ở trọ nghèo dụ dỗ con gái chủ nhà. Câu ấy nghẹn lại.
+- **Tệp:** `T132_NGUOI_DAN_ebf6ff09da58.wav`
+- **Pause sau T:** 1,4 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài giấu giếm → cửa nhà đóng; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### Cảnh 08 — Thứ Bảy không đến · T133–T155
+
+### `T133`
+- **Beat:** `SC08-VB107` · Cảnh 08
+- **Người nói:** HUYỀN
+- **Lời:** Con không lấy cậu Kim.
+- **Tệp:** `T133_HUYEN_bfb2ccc1f80a.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phản kháng nghẹn → im lặng tang tóc; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T134`
+- **Beat:** `SC08-VB107` · Cảnh 08
+- **Người nói:** CHA HUYỀN
+- **Lời:** Mày nói lại xem?
+- **Tệp:** `T134_CHA_HUYEN_bf9bbfa956fa.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phản kháng nghẹn → im lặng tang tóc; Ngắn, phán quyết; đập bàn bằng nhịp, không gào mọi câu.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T135`
+- **Beat:** `SC08-VB107` · Cảnh 08
+- **Người nói:** HUYỀN
+- **Lời:** Con không thương cậu ấy. Cha chưa hỏi con một câu nào, sao cha đã nhận lời người ta?
+- **Tệp:** `T135_HUYEN_c60cf4c8d3c1.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phản kháng nghẹn → im lặng tang tóc; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T136`
+- **Beat:** `SC08-VB108` · Cảnh 08
+- **Người nói:** CHA HUYỀN
+- **Lời:** Con gái nhà này không cần thương trước. Lấy chồng rồi khắc thương. Nhà cậu Kim là tham tá, có ô tô, có của ăn của để. Mày định làm mất thể thống nhà này đến bao giờ?
+- **Tệp:** `T136_CHA_HUYEN_d7e70987384d.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phản kháng nghẹn → im lặng tang tóc; Ngắn, phán quyết; đập bàn bằng nhịp, không gào mọi câu.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T137`
+- **Beat:** `SC08-VB109` · Cảnh 08
+- **Người nói:** BÀ HAI
+- **Lời:** Chị cả nói với cháu đi. Con gái lớn rồi, kén chọn quá người ta lại bảo nhà mình không biết dạy. Cậu Kim giàu thế, bao nhiêu nhà muốn gả con mà không được.
+- **Tệp:** `T137_BA_HAI_df7f1c1b6192.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phản kháng nghẹn → im lặng tang tóc; Nhanh, ngọt sắc; không the thé.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T138`
+- **Beat:** `SC08-VB110` · Cảnh 08
+- **Người nói:** HUYỀN
+- **Lời:** Dì... dì thích nhà giàu thì dì... Con không nói nữa. Con chỉ xin cha mẹ hỏi con một câu thôi. Con có muốn không? Sao không ai hỏi con?
+- **Tệp:** `T138_HUYEN_2d81071e1269.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phản kháng nghẹn → im lặng tang tóc; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T139`
+- **Beat:** `SC08-VB111` · Cảnh 08
+- **Người nói:** CHA HUYỀN
+- **Lời:** Láo! Từ hôm nay mày ở trong phòng, không ra phố, không tiếp khách, không đọc sách vớ vẩn nữa. Cuối tháng này cưới. Ai còn dung túng cho nó, đừng trách tao.
+- **Tệp:** `T139_CHA_HUYEN_8bb42832b18e.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phản kháng nghẹn → im lặng tang tóc; Ngắn, phán quyết; đập bàn bằng nhịp, không gào mọi câu.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T140`
+- **Beat:** `SC08-VB112` · Cảnh 08
+- **Người nói:** CHA HUYỀN
+- **Lời:** Còn cậu Lưu, nhà tôi không tiện giữ khách nữa. Sáng mai cậu thu xếp đi nơi khác ôn thi.
+- **Tệp:** `T140_CHA_HUYEN_ec3538c2398c.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phản kháng nghẹn → im lặng tang tóc; Ngắn, phán quyết; đập bàn bằng nhịp, không gào mọi câu.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T141`
+- **Beat:** `SC08-VB113` · Cảnh 08
+- **Người nói:** HUYỀN
+- **Lời:** Cha đuổi anh ấy vì anh ấy nghèo phải không? Anh ấy chỉ... anh ấy chịu nghe con nói thôi mà.
+- **Tệp:** `T141_HUYEN_ba152f42f3eb.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phản kháng nghẹn → im lặng tang tóc; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T142`
+- **Beat:** `SC08-VB114` · Cảnh 08
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Huyền chỉ nói được một câu: “Con không lấy.” Mẹ cô cúi xuống chén cơm. Bà chưa từng được nói câu ấy với ai.
+- **Tệp:** `T142_NGUOI_DAN_da991f635ea0.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phản kháng nghẹn → im lặng tang tóc; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T143`
+- **Beat:** `SC08-VB115` · Cảnh 08
+- **Người nói:** HUYỀN
+- **Lời:** Mẹ ơi, con xin mẹ một lần thôi. Mẹ đưa mảnh giấy này cho anh Lưu. Mẹ không đọc cũng được. Mẹ chỉ đưa thôi.
+- **Tệp:** `T143_HUYEN_e700b498c07a.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phản kháng nghẹn → im lặng tang tóc; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T144`
+- **Beat:** `SC08-VB116` · Cảnh 08
+- **Người nói:** MẸ HUYỀN
+- **Lời:** Sáng mai mẹ đưa. Đêm nay cha con còn thức. Con ngủ đi, đừng làm mẹ khó xử nữa.
+- **Tệp:** `T144_ME_HUYEN_a94c481da48c.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phản kháng nghẹn → im lặng tang tóc; Nhỏ, nén, câu cụt; khóc sau cửa không sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T145`
+- **Beat:** `SC08-VB117` · Cảnh 08
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Huyền ngồi bên cánh cửa gỗ lạnh, ôm khăn tay tiền. Mưa gõ mái ngói, nhưng phòng đối diện không còn tiếng lật sách. Lá thư đến muộn không vì người viết chậm, mà vì người cầm thư sợ: mẹ sợ cha, sợ mất thể thống, sợ con khổ, sợ điều mình không dám làm năm mười sáu tuổi. Bà giữ giấy trong tay áo suốt đêm, tự nhủ sáng mai đưa cũng chưa muộn.
+- **Tệp:** `T145_NGUOI_DAN_e4c372fd6387.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phản kháng nghẹn → im lặng tang tóc; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T146`
+- **Beat:** `SC08-VB118` · Cảnh 08
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Cùng đêm ấy, trong phòng trọ gần ga, đèn dầu cháy cạn bên sách sờn gáy. Chiều tối Lưu đã quay lại cổng nhà ông phán; cổng đóng, người gác bảo nhà có việc cưới xin, khách trọ cũ không được vào. Bạn trọ báo nhà Kim đã đưa sính lễ, Huyền bị nhốt, áo cưới đã đặt may. Lưu nhớ tiếng cô cười, khăn tay tiền cô vẫn giữ, câu “cả hai, nếu anh ăn ít”, vệt son trên cổ áo mình. Anh không có tiền chuộc, không quen ai mở được cổng ấy, quê xa, chỗ trọ học vừa bị đuổi.
+- **Tệp:** `T146_NGUOI_DAN_b73647cd8403.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phản kháng nghẹn → im lặng tang tóc; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T147`
+- **Beat:** `SC08-VB119` · Cảnh 08
+- **Người nói:** LƯU
+- **Lời:** Cô ấy có nhắn gì không?
+- **Tệp:** `T147_LUU_db76004db8d5.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phản kháng nghẹn → im lặng tang tóc; Nói nhỏ vừa, ngập ngừng/sửa lời; hài khô ở trà.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T148`
+- **Beat:** `SC08-VB119` · Cảnh 08
+- **Người nói:** BẠN TRỌ
+- **Lời:** Không. Cổng nhà ông phán đóng từ tối, có người canh. Sính lễ đưa rồi, người ta bảo cuối tháng cưới. Anh đừng quay lại cổng nữa, họ đuổi đấy.
+- **Tệp:** `T148_BAN_TRO_a7e87ea70ed8.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phản kháng nghẹn → im lặng tang tóc; Lo lắng, thực tế.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T149`
+- **Beat:** `SC08-VB120` · Cảnh 08
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Lưu nhìn mảnh giấy “Thứ Bảy” trong sách, đếm tiền dành dụm của mình, rồi nhìn chỗ Huyền sẽ đặt khăn tay tiền. Bạn trọ bảo sang nhờ thầy cũ nói một câu. Lưu lắc đầu: người ta sẽ bảo kẻ ở trọ nghèo dụ con gái ông phán bỏ nhà, anh không muốn Huyền mang tiếng vì mình. Anh biết cô bị nhốt, bị ép cưới, không phải đổi ý. Thứ Bảy chưa tới, nhưng sính lễ đã đưa, cổng có người canh, thư không tới. Lưu mở cuốn sổ, nhìn địa chỉ nhà thầy cũ đã ghi từ ngày mới lên Hà Nội. Anh gấp sổ lại. Chuyện học hành, anh từng dám xin thầy giúp. Chuyện này, anh không dám. Anh ngồi nghe còi tàu xa, không nghĩ ra nếu không trốn được thì học tiếp để làm gì.
+- **Tệp:** `T149_NGUOI_DAN_90f01a7b575c.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phản kháng nghẹn → im lặng tang tóc; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-A; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T150`
+- **Beat:** `SC08-VB121` · Cảnh 08
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Đừng lãng mạn hóa sự ra đi của một người trẻ. Không phải một lá thư muộn giết Lưu, cũng không phải Huyền im lặng đồng ý. Anh bị đuổi, cổng có người canh, sính lễ chạy trước thứ Bảy, tiền và quan hệ đều không có, quê xa, chỗ trọ học và kỳ thi sụp xuống, thư bị giữ trong tay áo mẹ Huyền. Tự trọng lại khiến anh không chịu gõ cửa nhà thầy cũ xin giúp. Nếu thư đến kịp, nếu anh chịu xin một người giữ mình lại một đêm, có lẽ đã khác.
+- **Tệp:** `T150_NGUOI_DAN_50687ca89855.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phản kháng nghẹn → im lặng tang tóc; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T151`
+- **Beat:** `SC08-VB122` · Cảnh 08
+- **Người nói:** MẸ HUYỀN
+- **Lời:** Tôi đến muộn mất rồi.
+- **Tệp:** `T151_ME_HUYEN_49265076a9c2.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phản kháng nghẹn → im lặng tang tóc; Nhỏ, nén, câu cụt; khóc sau cửa không sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T152`
+- **Beat:** `SC08-VB122` · Cảnh 08
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Phòng trọ vẫn mùi dầu đèn, sách mở trang cũ như anh chỉ vừa bước ra ngoài. Mẹ đặt mảnh giấy Huyền lên bàn cạnh sách, vẫn gấp nguyên chưa ai bóc: “Đêm nay. Ga tàu. Em sẽ tới. Anh đừng đi một mình.” Rồi bà cầm cuốn sách sờn gáy của Lưu lên, mảnh giấy hẹn “Thứ Bảy” vẫn kẹp giữa những trang sách, mang về nhà ông phán. Chỉ chậm một đêm. Đời người đôi khi chỉ chậm một đêm là không còn đường quay lại.
+- **Tệp:** `T152_NGUOI_DAN_32c73371e9fc.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phản kháng nghẹn → im lặng tang tóc; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T153`
+- **Beat:** `SC08-VB123` · Cảnh 08
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Về nhà, mẹ đặt cuốn sách sờn gáy của Lưu vào tay Huyền, mảnh giấy “Thứ Bảy” vẫn nằm giữa trang. Trong phòng khách, thợ may trải gấm đỏ rượu đo áo cưới, kéo cắt đều đều như không ai vừa ra đi. Hoa cưới ngọt đến ngạt. Huyền ôm sách, mắt sưng không còn khóc, như ngồi giữa đám tang không ai thừa nhận. Người ta đo áo cho cô, không ai đo nỗi đau của cô. Lễ giáo chỉ cần cô ngoan, không cần cô sống.
+- **Tệp:** `T153_NGUOI_DAN_4999c54df404.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phản kháng nghẹn → im lặng tang tóc; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T154`
+- **Beat:** `SC08-VB124` · Cảnh 08
+- **Người nói:** CHA HUYỀN
+- **Lời:** Khóc xong rồi thì chuẩn bị cưới. Nhà người ta không chờ được đâu. Đừng làm mất thể thống nữa.
+- **Tệp:** `T154_CHA_HUYEN_d1340f960df9.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phản kháng nghẹn → im lặng tang tóc; Ngắn, phán quyết; đập bàn bằng nhịp, không gào mọi câu.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T155`
+- **Beat:** `SC08-VB125` · Cảnh 08
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Thứ Bảy không đến. Hai vé tàu không ai mua. Giày cao gót Huyền không nỡ bỏ nằm góc phòng cạnh khăn tay tiền buộc chặt. Đám cưới cậu Kim vẫn đến đúng hẹn, đủ sính lễ, đủ thể thống, chỉ thiếu một điều: cô dâu có muốn lấy chồng không. Huyền không khóc nữa. Im lặng của cô đáng sợ hơn tiếng khóc.
+- **Tệp:** `T155_NGUOI_DAN_7aead1016a2a.wav`
+- **Pause sau T:** 2,5 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phản kháng nghẹn → im lặng tang tóc; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### Cảnh 09 — Đám cưới không chú rể · T156–T181
+
+### `T156`
+- **Beat:** `SC09-VB126` · Cảnh 09
+- **Người nói:** KIM
+- **Lời:** Em cười lên. Người ta đang nhìn vợ anh đấy.
+- **Tệp:** `T156_KIM_75c87a9bd90d.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài cưới trưởng giả → phòng ngủ lạnh; Tự tin, câu lệnh; hài trớ trêu đọc nghiêm túc; đối chất đứt đoạn.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T157`
+- **Beat:** `SC09-VB126` · Cảnh 09
+- **Người nói:** HUYỀN
+- **Lời:** Họ nhìn em... hay nhìn cái áo, cái nhẫn anh vừa khoe? Em cười không nổi.
+- **Tệp:** `T157_HUYEN_a72b4715c8c6.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài cưới trưởng giả → phòng ngủ lạnh; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T158`
+- **Beat:** `SC09-VB127` · Cảnh 09
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Khách cười, tưởng cô dâu đùa. Huyền cũng cười gượng, tay nắm chặt chiếc nhẫn rộng. Kim vẫn giữ cổ tay cô, quay sang nâng ly với khách. Áo gấm đỏ, tóc xõa, cả phòng nhìn cô; cô chỉ muốn ngồi xuống đâu đó khuất mắt.
+- **Tệp:** `T158_NGUOI_DAN_55c5c80fd618.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài cưới trưởng giả → phòng ngủ lạnh; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T159`
+- **Beat:** `SC09-VB128` · Cảnh 09
+- **Người nói:** KHÁCH
+- **Lời:** Đẹp đôi quá! Cô dâu xinh, chú rể tham tá, có ô tô riêng, nhà riêng, răng vàng sáng cả bàn tiệc. Ông phán gả con vào chỗ tử tế rồi.
+- **Tệp:** `T159_KHACH_df3763737f01.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài cưới trưởng giả → phòng ngủ lạnh; Rộn ràng bề mặt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T160`
+- **Beat:** `SC09-VB129` · Cảnh 09
+- **Người nói:** CHA HUYỀN
+- **Lời:** Nhà tôi gả con là phải chọn chỗ tử tế. Cậu Kim có chức, có xe, có nhà, sau này con Huyền chỉ việc hưởng phúc.
+- **Tệp:** `T160_CHA_HUYEN_8e5cba11e145.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài cưới trưởng giả → phòng ngủ lạnh; Ngắn, phán quyết; đập bàn bằng nhịp, không gào mọi câu.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T161`
+- **Beat:** `SC09-VB130` · Cảnh 09
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Cha Huyền đã xem kỹ chức, xe và nhà của Kim. Ông chỉ không hỏi con gái mình một câu: con có muốn không?
+- **Tệp:** `T161_NGUOI_DAN_2c364bb1af14.wav`
+- **Pause sau T:** 0,75 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài cưới trưởng giả → phòng ngủ lạnh; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T162`
+- **Beat:** `SC09-VB131` · Cảnh 09
+- **Người nói:** MẸ HUYỀN
+- **Lời:** Nắm tay lại kẻo nhẫn rơi con ạ. Về nhà chồng, cái gì không vừa cũng phải nhẫn nhịn cho vừa.
+- **Tệp:** `T162_ME_HUYEN_083df6cf3960.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài cưới trưởng giả → phòng ngủ lạnh; Nhỏ, nén, câu cụt; khóc sau cửa không sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T163`
+- **Beat:** `SC09-VB132` · Cảnh 09
+- **Người nói:** HUYỀN
+- **Lời:** Mẹ ơi, ngày cưới cha, mẹ có cười không?
+- **Tệp:** `T163_HUYEN_522693ba499a.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài cưới trưởng giả → phòng ngủ lạnh; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T164`
+- **Beat:** `SC09-VB132` · Cảnh 09
+- **Người nói:** MẸ HUYỀN
+- **Lời:** Mẹ không nhớ nữa. Lâu quá rồi.
+- **Tệp:** `T164_ME_HUYEN_c1a3db891431.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài cưới trưởng giả → phòng ngủ lạnh; Nhỏ, nén, câu cụt; khóc sau cửa không sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T165`
+- **Beat:** `SC09-VB133` · Cảnh 09
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Người ta đã đo áo gấm, sính lễ và thể thống. Chỉ chiếc nhẫn trên tay Huyền là không ai đo cho vừa. Một sơ suất nhỏ trong cuộc hôn nhân được tính toán rất kỹ.
+- **Tệp:** `T165_NGUOI_DAN_310469bb693e.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài cưới trưởng giả → phòng ngủ lạnh; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T166`
+- **Beat:** `SC09-VB134` · Cảnh 09
+- **Người nói:** KIM
+- **Lời:** Vợ tôi là người đẹp nhất Hà Nội đấy. Tân thời, biết giao thiệp, đi đâu cũng nở mặt chồng. Sau này các ông cứ nhìn vợ tôi mà biết nhà tôi ra sao.
+- **Tệp:** `T166_KIM_a0c58c4f2e32.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài cưới trưởng giả → phòng ngủ lạnh; Tự tin, câu lệnh; hài trớ trêu đọc nghiêm túc; đối chất đứt đoạn.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T167`
+- **Beat:** `SC09-VB135` · Cảnh 09
+- **Người nói:** KHÁCH
+- **Lời:** Mang đi đâu cũng thắng! Cậu Kim chọn vợ khéo thật.
+- **Tệp:** `T167_KHACH_cab8e97a130e.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài cưới trưởng giả → phòng ngủ lạnh; Rộn ràng bề mặt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T168`
+- **Beat:** `SC09-VB135` · Cảnh 09
+- **Người nói:** HUYỀN
+- **Lời:** Anh Kim này, anh biết em thích gì không?
+- **Tệp:** `T168_HUYEN_0b1a1b5a3b67.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài cưới trưởng giả → phòng ngủ lạnh; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T169`
+- **Beat:** `SC09-VB136` · Cảnh 09
+- **Người nói:** KIM
+- **Lời:** Em thích làm đẹp chứ gì. Sáng uốn tóc, chiều thử áo, tối tiếp khách. Vợ tham tá phải ra dáng phu nhân, thế là sướng nhất rồi còn gì.
+- **Tệp:** `T169_KIM_6fc153ffb062.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài cưới trưởng giả → phòng ngủ lạnh; Tự tin, câu lệnh; hài trớ trêu đọc nghiêm túc; đối chất đứt đoạn.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T170`
+- **Beat:** `SC09-VB137` · Cảnh 09
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Kim biết áo nào làm vợ đẹp, cười sao khách vui. Cô thích gì, anh chưa hỏi.
+- **Tệp:** `T170_NGUOI_DAN_50a04bc52e1e.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài cưới trưởng giả → phòng ngủ lạnh; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T171`
+- **Beat:** `SC09-VB138` · Cảnh 09
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Đêm tân hôn, Huyền tháo trang sức trước gương. Đáy rương mẹ gấp áo trắng thơm mùi long não, đặt cạnh đôi vòng và cái kiềng hồi môn cha mẹ trao ngày cưới. Huyền giấu sách của Lưu và cuốn nhật ký xuống dưới. Kim chưa từng nhìn thấy mấy thứ ấy.
+- **Tệp:** `T171_NGUOI_DAN_2709dda4f60e.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài cưới trưởng giả → phòng ngủ lạnh; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T172`
+- **Beat:** `SC09-VB139` · Cảnh 09
+- **Người nói:** KIM
+- **Lời:** Sao em tháo nhẫn ra rồi? Mai họ hàng sang chơi, em đeo vào cho người ta thấy. Vợ anh mà tay không, người ta lại tưởng nhà anh keo kiệt.
+- **Tệp:** `T172_KIM_9b95a7da7c89.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài cưới trưởng giả → phòng ngủ lạnh; Tự tin, câu lệnh; hài trớ trêu đọc nghiêm túc; đối chất đứt đoạn.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T173`
+- **Beat:** `SC09-VB140` · Cảnh 09
+- **Người nói:** HUYỀN
+- **Lời:** Nhẫn rộng lắm. Em đeo vào cứ sợ rơi.
+- **Tệp:** `T173_HUYEN_70ceba9016d9.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài cưới trưởng giả → phòng ngủ lạnh; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T174`
+- **Beat:** `SC09-VB140` · Cảnh 09
+- **Người nói:** KIM
+- **Lời:** Rộng thì mai anh bảo thợ sửa. Còn đêm nay... anh không động vào em đâu. Em đừng sợ.
+- **Tệp:** `T174_KIM_3a61e6e95f13.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài cưới trưởng giả → phòng ngủ lạnh; Tự tin, câu lệnh; hài trớ trêu đọc nghiêm túc; đối chất đứt đoạn.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T175`
+- **Beat:** `SC09-VB141` · Cảnh 09
+- **Người nói:** HUYỀN
+- **Lời:** Anh... tôn trọng em à?
+- **Tệp:** `T175_HUYEN_3836ff546952.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài cưới trưởng giả → phòng ngủ lạnh; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T176`
+- **Beat:** `SC09-VB141` · Cảnh 09
+- **Người nói:** KIM
+- **Lời:** Bác sĩ dặn anh phải kiêng một thời gian. Anh đang chữa bệnh phong tình. Đàn ông bây giờ mắc bệnh ấy là chuyện thường, người ta còn năm lần bảy lượt. Anh thế này là ngoan lắm rồi, mợ biết chưa?
+- **Tệp:** `T176_KIM_f9623454e0e0.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài cưới trưởng giả → phòng ngủ lạnh; Tự tin, câu lệnh; hài trớ trêu đọc nghiêm túc; đối chất đứt đoạn.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T177`
+- **Beat:** `SC09-VB142` · Cảnh 09
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Cha Huyền duyệt kỹ chức, xe và nhà của Kim, chỉ quên sức khỏe chú rể. Kim tự hào vì bác sĩ dặn kiêng thì kiêng. Trong đầu anh, đàn ông mắc bệnh mà chịu nghe lời bác sĩ đã là người chồng có đạo đức. Huyền lấy chồng mới biết đạo đức cũng có loại cần đơn thuốc.
+- **Tệp:** `T177_NGUOI_DAN_47aa92ed01d9.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài cưới trưởng giả → phòng ngủ lạnh; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T178`
+- **Beat:** `SC09-VB143` · Cảnh 09
+- **Người nói:** KIM
+- **Lời:** Nhưng anh nhớ vợ anh lắm. Kiêng thì kiêng, ôm một lát chắc không sao.
+- **Tệp:** `T178_KIM_7344f5c1d322.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài cưới trưởng giả → phòng ngủ lạnh; Tự tin, câu lệnh; hài trớ trêu đọc nghiêm túc; đối chất đứt đoạn.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T179`
+- **Beat:** `SC09-VB144` · Cảnh 09
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Rồi đêm nào cũng thế. Kim ôm Huyền, khêu dậy ham muốn của vợ, nhớ bác sĩ dặn kiêng bệnh phong tình, rồi quay lưng ngáy. Huyền vừa ghê mùi rượu, bệnh tật, vừa xấu hổ vì cơ thể vẫn muốn được ôm tiếp. Cô không xấu hổ vì ham muốn, mà vì nó bị người mình không yêu đánh thức rồi bỏ mặc giữa chừng, như món đồ hứng lên nghịch một lát rồi chán. Lễ giáo dạy cô khao khát là hư. Nằm nghe chồng ngáy, cô tự hỏi: vậy kẻ khêu dậy nó rồi bỏ mặc sao lại là chồng tử tế?
+- **Tệp:** `T179_NGUOI_DAN_86f36ea649d9.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài cưới trưởng giả → phòng ngủ lạnh; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T180`
+- **Beat:** `SC09-VB145` · Cảnh 09
+- **Người nói:** HUYỀN
+- **Lời:** Anh Kim, nếu em không đẹp nữa, anh còn cưới em không?
+- **Tệp:** `T180_HUYEN_f5c0c099f1f5.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài cưới trưởng giả → phòng ngủ lạnh; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T181`
+- **Beat:** `SC09-VB145` · Cảnh 09
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Không ai trả lời Huyền. Mấy hôm sau cô đau đầu, bỏ cơm. Kim sai nấu cháo hành, tự bưng lên, đắp chăn vụng đến che cả mặt; Huyền bật cười, lòng mềm đi một lúc. Sáng sau anh lại giao việc: tối tiếp khách quan trọng, mặc áo ôm eo, cười nhiều, người này gật đầu thì mối làm ăn thành. Cô không biết nên nhớ bát cháo hay câu dặn ấy. Vị khách sắp tới là Tân.
+- **Tệp:** `T181_NGUOI_DAN_c34185aea7a4.wav`
+- **Pause sau T:** 1,4 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài cưới trưởng giả → phòng ngủ lạnh; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### Cảnh 10 — Tiếp đãi mặn mà hơn nữa · T182–T211
+
+### `T182`
+- **Beat:** `SC10-VB146` · Cảnh 10
+- **Người nói:** KIM
+- **Lời:** Huyền, đây là anh Tân, bạn học cũ của anh. Con ông tổng đốc, du học Pháp về, nhà ở Hà Nội hai mươi nóc cho thuê, chẳng phải làm việc cho Tây, chẳng bận vợ con. Người sung sướng nhất đời đấy.
+- **Tệp:** `T182_KIM_66992fe58cca.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài Âu hóa → nguy hiểm ngọt; Tự tin, câu lệnh; hài trớ trêu đọc nghiêm túc; đối chất đứt đoạn.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T183`
+- **Beat:** `SC10-VB147` · Cảnh 10
+- **Người nói:** TÂN
+- **Lời:** Anh Kim khen quá lời. Tôi chỉ là người không có việc gì làm, nên phải tự tìm việc vui thôi. Chị nhà hôm nay đẹp hơn cả trường đua này.
+- **Tệp:** `T183_TAN_f216560b7c78.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài Âu hóa → nguy hiểm ngọt; Êm, chậm, chắc; lời hứa nghe thật, ga tránh né.
+- **Priority/QC:** TEST-A; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T184`
+- **Beat:** `SC10-VB148` · Cảnh 10
+- **Người nói:** HUYỀN
+- **Lời:** Anh Tân nói thế, chồng em lại tưởng anh đang khen ngựa của anh ấy.
+- **Tệp:** `T184_HUYEN_0282e8f31c37.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài Âu hóa → nguy hiểm ngọt; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T185`
+- **Beat:** `SC10-VB149` · Cảnh 10
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Huyền nghe kỹ một mục trong lời giới thiệu: Tân lấy vợ năm mười tám tuổi, đã bỏ vợ, sống một mình hưởng lạc thú. Kim gọi thế là sung sướng. Huyền, người bị chồng khêu dậy rồi bỏ mặc mỗi đêm, nghe khác hẳn.
+- **Tệp:** `T185_NGUOI_DAN_a5396f208224.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài Âu hóa → nguy hiểm ngọt; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T186`
+- **Beat:** `SC10-VB150` · Cảnh 10
+- **Người nói:** HUYỀN
+- **Lời:** Ngồi nhờ xe anh Tân mà về đến nhà mới biết mình còn sống đây.
+- **Tệp:** `T186_HUYEN_86c69ce8af52.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài Âu hóa → nguy hiểm ngọt; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T187`
+- **Beat:** `SC10-VB151` · Cảnh 10
+- **Người nói:** TÂN
+- **Lời:** Nếu không để đi nhanh thì dùng xe hơi làm gì, thưa chị? Tuy vậy tôi luôn rất cẩn thận. Nhất là khi trên xe có người đẹp.
+- **Tệp:** `T187_TAN_b4b14d2ca531.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài Âu hóa → nguy hiểm ngọt; Êm, chậm, chắc; lời hứa nghe thật, ga tránh né.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T188`
+- **Beat:** `SC10-VB152` · Cảnh 10
+- **Người nói:** KIM
+- **Lời:** Anh vào chơi một lát đã. Bạn cũ với nhau, sao lại thế? Huyền, pha chè, lấy thuốc mời anh Tân đi. Tiếp khách cho ra dáng phu nhân vào.
+- **Tệp:** `T188_KIM_e135938199e9.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài Âu hóa → nguy hiểm ngọt; Tự tin, câu lệnh; hài trớ trêu đọc nghiêm túc; đối chất đứt đoạn.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T189`
+- **Beat:** `SC10-VB153` · Cảnh 10
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Đêm hôm ấy, Kim lại khêu dậy rồi bỏ mặc vợ. Huyền nằm cạnh chồng mà tưởng tượng đó là Tân, xấu hổ vì ý nghĩ ấy, nhưng không xua nó đi được.
+- **Tệp:** `T189_NGUOI_DAN_ec71812d14ac.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài Âu hóa → nguy hiểm ngọt; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T190`
+- **Beat:** `SC10-VB154` · Cảnh 10
+- **Người nói:** HUYỀN
+- **Lời:** Mình hỏng thật rồi sao?
+- **Tệp:** `T190_HUYEN_2e09f292c0e6.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài Âu hóa → nguy hiểm ngọt; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T191`
+- **Beat:** `SC10-VB154` · Cảnh 10
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Chủ nhật sau, Kim về quê. Tân đem xe đến đón hai vợ chồng, không biết Kim vắng nhà, bắt gặp Huyền trước tủ gương trong áo cánh mỏng, tóc xõa xuống lưng. Cô biết hắn nhìn, cố tình dềnh dàng vài giây. Ở nhà, Kim chỉ nhìn xem vợ có làm anh nở mặt không. Tân nhìn lâu đến mức cô phải quay đi trước.
+- **Tệp:** `T191_NGUOI_DAN_f2b69a9ad67c.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài Âu hóa → nguy hiểm ngọt; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T192`
+- **Beat:** `SC10-VB155` · Cảnh 10
+- **Người nói:** TÂN
+- **Lời:** Bẩm... thế ra anh Kim không có nhà?
+- **Tệp:** `T192_TAN_50f11d93199c.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài Âu hóa → nguy hiểm ngọt; Êm, chậm, chắc; lời hứa nghe thật, ga tránh né.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T193`
+- **Beat:** `SC10-VB155` · Cảnh 10
+- **Người nói:** HUYỀN
+- **Lời:** Vâng, nhà em có việc vội về quê, bảo em xin lỗi anh. Anh ngồi chơi xơi nước đã.
+- **Tệp:** `T193_HUYEN_4f0d111f496d.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài Âu hóa → nguy hiểm ngọt; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T194`
+- **Beat:** `SC10-VB156` · Cảnh 10
+- **Người nói:** TÂN
+- **Lời:** Thôi, chị cho phép... Tôi đi một mình vậy.
+- **Tệp:** `T194_TAN_b2e484233655.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài Âu hóa → nguy hiểm ngọt; Êm, chậm, chắc; lời hứa nghe thật, ga tránh né.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T195`
+- **Beat:** `SC10-VB156` · Cảnh 10
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Tân đi rồi, Huyền vừa vui vừa xấu hổ. Chiều ấy cô soi gương hai lần, tự mắng mình, rồi lại nhớ ánh mắt hắn ở ngưỡng cửa.
+- **Tệp:** `T195_NGUOI_DAN_29a2d16cbb99.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài Âu hóa → nguy hiểm ngọt; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T196`
+- **Beat:** `SC10-VB157` · Cảnh 10
+- **Người nói:** KIM
+- **Lời:** Mợ như thế thì khỉ thật. Người ta lịch sự, đem xe hơi đến đón tôi, tôi đã nhận lời trước, mà mợ tiếp đãi nhạt nhẽo thế à? Chó cũng không nhịn được.
+- **Tệp:** `T196_KIM_58a607c6a404.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài Âu hóa → nguy hiểm ngọt; Tự tin, câu lệnh; hài trớ trêu đọc nghiêm túc; đối chất đứt đoạn.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T197`
+- **Beat:** `SC10-VB158` · Cảnh 10
+- **Người nói:** HUYỀN
+- **Lời:** Anh không có nhà thì em làm thế nào? Người ta chưa thân, em giữ ý là phải chứ.
+- **Tệp:** `T197_HUYEN_585a1f354f3f.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài Âu hóa → nguy hiểm ngọt; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T198`
+- **Beat:** `SC10-VB159` · Cảnh 10
+- **Người nói:** KIM
+- **Lời:** Thì mợ cứ tiếp người ta mặn mà hơn nữa thì đã sao? Mợ là nhà quê đấy à? Mợ ngu đần xưa nay à? Bạn học cũ của tôi, mợ nghe ra chưa? Sống đời mới, Âu hóa, mà không biết tiếp bạn chồng cho lịch sự thì phí cả hai tiếng tân thời.
+- **Tệp:** `T198_KIM_4b53392d1b79.wav`
+- **Pause sau T:** 0,75 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài Âu hóa → nguy hiểm ngọt; Tự tin, câu lệnh; hài trớ trêu đọc nghiêm túc; đối chất đứt đoạn. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T199`
+- **Beat:** `SC10-VB160` · Cảnh 10
+- **Người nói:** HUYỀN
+- **Lời:** Em tiếp mặn mà hơn, nhỡ người ta hiểu lầm thì sao?
+- **Tệp:** `T199_HUYEN_68febe8e8d4f.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài Âu hóa → nguy hiểm ngọt; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T200`
+- **Beat:** `SC10-VB160` · Cảnh 10
+- **Người nói:** KIM
+- **Lời:** Ai hiểu lầm? Tôi là chồng mợ, tôi còn không hiểu lầm, thiên hạ lấy quyền gì mà hiểu lầm? Đến đâu là việc của mợ. Đừng làm anh mất mặt. Tân là thần tài của nhà này, mối làm ăn của anh nằm trong tay anh ấy. Mợ tiếp cho chu đáo, nhà mình mới phất lên được.
+- **Tệp:** `T200_KIM_bdbfee37bb1c.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài Âu hóa → nguy hiểm ngọt; Tự tin, câu lệnh; hài trớ trêu đọc nghiêm túc; đối chất đứt đoạn. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-A; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T201`
+- **Beat:** `SC10-VB161` · Cảnh 10
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Huyền cúi mặt, trong bụng nhẹ hẳn. Từ lần sau Tân đến, cô tiếp hắn thân mật hơn, chồng còn khen văn minh. Một buổi, Kim sai người hầu dọn đáy rương lấy chỗ để áo mới; sách sờn gáy của Lưu và cuốn nhật ký bị mang xuống phòng khách, Kim bảo đồ cũ thì bỏ đi. Tân cúi nhặt, không mở một trang, đặt lại vào tay Huyền: “Đồ của chị nhà, giữ lâu thế chắc quý.” Kim cười, tưởng bạn lịch sự. Huyền ôm sách, nhớ mãi hắn không lật trang nào. Tân ra về, không đòi cô cảm ơn, không hẹn gặp riêng.
+- **Tệp:** `T201_NGUOI_DAN_281328234e31.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài Âu hóa → nguy hiểm ngọt; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T202`
+- **Beat:** `SC10-VB162` · Cảnh 10
+- **Người nói:** KIM
+- **Lời:** Tốt lắm, thế mới phải. Tu es devenue très femme du monde. Vợ anh giờ ra dáng phu nhân tân thời rồi.
+- **Tệp:** `T202_KIM_5abd5e7c3efd.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài Âu hóa → nguy hiểm ngọt; Tự tin, câu lệnh; hài trớ trêu đọc nghiêm túc; đối chất đứt đoạn.
+- **Priority/QC:** TEST-RESERVE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T203`
+- **Beat:** `SC10-VB163` · Cảnh 10
+- **Người nói:** TÂN
+- **Lời:** Chị xét đoán tôi nhầm cả. Tôi chưa lấy vợ nữa vì quan niệm ái tình khác thiên hạ. Mục đích của ái tình không phải hôn sự. Bao nhiêu người say mê nhau, cưới nhau rồi chán nhau. Hôn nhân làm hại ái tình. Thà không lấy nhau, cứ mãi khổ vì nhau, nghĩa là yêu nhau.
+- **Tệp:** `T203_TAN_39fca5a52c5e.wav`
+- **Pause sau T:** 0,75 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài Âu hóa → nguy hiểm ngọt; Êm, chậm, chắc; lời hứa nghe thật, ga tránh né. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T204`
+- **Beat:** `SC10-VB164` · Cảnh 10
+- **Người nói:** HUYỀN
+- **Lời:** Anh nghĩ thế thì còn ai dám yêu anh nữa? Mà hôm ấy... sao anh không mở sách của em?
+- **Tệp:** `T204_HUYEN_d1e5efc59ae9.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài Âu hóa → nguy hiểm ngọt; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T205`
+- **Beat:** `SC10-VB165` · Cảnh 10
+- **Người nói:** TÂN
+- **Lời:** Vì nó không phải của tôi. Còn lấy vợ... tôi có tiền, gia thế, học thức mà chẳng vui. Cái thiếu là lòng yêu. Người mình muốn yêu lại không được yêu mình. Hiểu nhau đâu dễ như thiên hạ tưởng.
+- **Tệp:** `T205_TAN_28aed1f0c510.wav`
+- **Pause sau T:** 0,75 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài Âu hóa → nguy hiểm ngọt; Êm, chậm, chắc; lời hứa nghe thật, ga tránh né.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T206`
+- **Beat:** `SC10-VB166` · Cảnh 10
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Sau buổi ấy Tân đến luôn, mời tiệc luôn. Kim chỉ thấy vợ tiếp bạn thân mật và mối làm ăn đang đẹp dần.
+- **Tệp:** `T206_NGUOI_DAN_dfb99b5df993.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài Âu hóa → nguy hiểm ngọt; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T207`
+- **Beat:** `SC10-VB167` · Cảnh 10
+- **Người nói:** TÂN
+- **Lời:** Anh Kim này, bà Hội là vợ một người bạn quá cố của tôi, góa chồng mấy năm nay, muốn tôi dùng xe đưa đi thăm động Tam Thanh. Tôi mời chị nhà đi cùng, hai người đàn bà có bạn đường cho vui, tôi cũng khỏi mang tiếng thị phi.
+- **Tệp:** `T207_TAN_f9a1dcbe30d4.wav`
+- **Pause sau T:** 0,75 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài Âu hóa → nguy hiểm ngọt; Êm, chậm, chắc; lời hứa nghe thật, ga tránh né. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T208`
+- **Beat:** `SC10-VB168` · Cảnh 10
+- **Người nói:** HUYỀN
+- **Lời:** Đi xa thế, lại không có anh Kim, em thấy bất tiện lắm.
+- **Tệp:** `T208_HUYEN_1d31a986ee3d.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài Âu hóa → nguy hiểm ngọt; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T209`
+- **Beat:** `SC10-VB169` · Cảnh 10
+- **Người nói:** KIM
+- **Lời:** Bất tiện cái gì? Ba người đi với nhau, có bà Hội làm chứng, ai nói được gì? Mợ đừng hủ bại nữa. Sống đời mới, Âu hóa, mà cứ nghi ngờ như người cổ thì còn gì là lịch sự. Tôi giao vợ tôi cho anh Tân, anh nhớ lái cẩn thận, đường Lạng Sơn rừng núi, đừng phóng bạt mạng.
+- **Tệp:** `T209_KIM_deb2798ee9de.wav`
+- **Pause sau T:** 0,75 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài Âu hóa → nguy hiểm ngọt; Tự tin, câu lệnh; hài trớ trêu đọc nghiêm túc; đối chất đứt đoạn. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T210`
+- **Beat:** `SC10-VB170` · Cảnh 10
+- **Người nói:** TÂN
+- **Lời:** Anh yên tâm. Sáng mai bảy giờ tôi đánh xe đến, chị nhà sửa soạn sẵn, mời bà Hội uống chén nước rồi đi ngay. Chiều tối mai đã về Hà Nội rồi.
+- **Tệp:** `T210_TAN_46fc36ebb62d.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài Âu hóa → nguy hiểm ngọt; Êm, chậm, chắc; lời hứa nghe thật, ga tránh né.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T211`
+- **Beat:** `SC10-VB171` · Cảnh 10
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Huyền cãi một câu cho phải phép, trong bụng sướng mê tơi. Sáng mai ô tô ấy đưa vợ lên Tam Thanh, bà Hội ngủ gật dưới gốc cây, Tân cầm tay cô nói: tôi yêu Huyền mất rồi.
+- **Tệp:** `T211_NGUOI_DAN_6945add9257b.wav`
+- **Pause sau T:** 1,4 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài Âu hóa → nguy hiểm ngọt; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### Cảnh 11 — Picnic đồi cỏ và chiếc xe bên cánh đồng · T212–T222
+
+### `T212`
+- **Beat:** `SC11-VB172` · Cảnh 11
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Sáng hôm sau, Tân lái xe đưa Huyền và bà Hội đi Tam Thanh. Bà Hội ngủ gật trên xe, tới đồi cỏ lại nằm ngủ dưới gốc cây sau bữa picnic. Có mặt để Kim yên tâm, rồi ngủ để hai người kia được riêng.
+- **Tệp:** `T212_NGUOI_DAN_9468e0572df0.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Picnic nhẹ → xe cánh đồng → hook thư; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T213`
+- **Beat:** `SC11-VB173` · Cảnh 11
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Huyền và Tân đi riêng tới một hòn đá nhìn xuống thung lũng. Hắn cầm tay cô, hôn cô rất lâu. Huyền biết thế là sai với Kim, nhưng vẫn không rút tay lại.
+- **Tệp:** `T213_NGUOI_DAN_9406f49af664.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Picnic nhẹ → xe cánh đồng → hook thư; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T214`
+- **Beat:** `SC11-VB174` · Cảnh 11
+- **Người nói:** HUYỀN
+- **Lời:** Anh Tân, mình đang làm gì thế này?
+- **Tệp:** `T214_HUYEN_bf2b1bcbdafd.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Picnic nhẹ → xe cánh đồng → hook thư; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T215`
+- **Beat:** `SC11-VB174` · Cảnh 11
+- **Người nói:** TÂN
+- **Lời:** Làm điều Kim không biết làm với em. Nhìn em như một người đàn bà, và muốn em như một người đàn bà.
+- **Tệp:** `T215_TAN_cbd22cb0134d.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Picnic nhẹ → xe cánh đồng → hook thư; Êm, chậm, chắc; lời hứa nghe thật, ga tránh né.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T216`
+- **Beat:** `SC11-VB175` · Cảnh 11
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Sau chuyến Lạng Sơn, ô tô của Tân thành căn phòng kín đáo nhất Hà Nội. Nhiều đêm hắn đỗ bên vệ đường thuộc địa, cánh đồng mênh mông, cây gạo đứng lặng dưới trăng, đèn nhỏ xanh mờ, kính phủ hơi nước. Ánh đèn lướt trên cổ Huyền, tóc đen trượt xuống một bên, áo dài mỏng đã nới cổ; son cô lem lên cổ áo vét trắng, vòng tay qua cổ hắn, hơi thở quyện mùi da ghế và cỏ đêm. Chuyện trong xe không còn dừng ở nụ hôn. Huyền biết mình phản bội chồng, cũng biết lần đầu sau Lưu có người muốn cô đến cùng, không khêu dậy rồi quay lưng như Kim.
+- **Tệp:** `T216_NGUOI_DAN_822a68a75a2e.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Picnic nhẹ → xe cánh đồng → hook thư; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T217`
+- **Beat:** `SC11-VB176` · Cảnh 11
+- **Người nói:** TÂN
+- **Lời:** Ngày mười lăm này, năm giờ sáng, em ra ga Hàng Cỏ. Anh lấy hai vé vào Sài Gòn, từ đó mình sang Pháp. Đeo vòng ngọc anh tặng, anh sẽ nhận ra em giữa sân ga.
+- **Tệp:** `T217_TAN_e92c271d42dd.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Picnic nhẹ → xe cánh đồng → hook thư; Êm, chậm, chắc; lời hứa nghe thật, ga tránh né.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T218`
+- **Beat:** `SC11-VB177` · Cảnh 11
+- **Người nói:** HUYỀN
+- **Lời:** Anh hứa thật không? Hôm anh trả sách, anh không mở một trang, em tin anh vì thế. Nhưng hứa trong xe tối thì khác.
+- **Tệp:** `T218_HUYEN_cb5d34a1fc8a.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Picnic nhẹ → xe cánh đồng → hook thư; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T219`
+- **Beat:** `SC11-VB178` · Cảnh 11
+- **Người nói:** TÂN
+- **Lời:** Anh sẽ viết thư, ghi rõ ngày, ga, giờ. Anh đã dặn người quen ở Hải Phòng giữ một phòng đêm mười lăm, xuống tàu có chỗ nghỉ rồi mới tính vé Sài Gòn. Vòng ngọc để anh nhận ra em. Thế đủ thật chưa?
+- **Tệp:** `T219_TAN_aba45bfeccd1.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Picnic nhẹ → xe cánh đồng → hook thư; Êm, chậm, chắc; lời hứa nghe thật, ga tránh né.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T220`
+- **Beat:** `SC11-VB179` · Cảnh 11
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Xe về Hà Nội, Huyền tóc rối, son phai một nửa, tay nắm vòng ngọc lạnh. Cô biết Tân trăng hoa, đã bỏ vợ, nói hôn nhân hại ái tình. Nhưng hắn từng trả sách không mở một trang, nay hứa có ngày, ga, giờ, cả phòng nghỉ ở Hải Phòng. Cô tự nhủ với người khác hắn thế, với mình chắc khác. Tân chưa hỏi cô buồn như Lưu; được giữ bí mật và được muốn đến cùng, cô dễ nhầm với được yêu.
+- **Tệp:** `T220_NGUOI_DAN_5df6642efd1c.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Picnic nhẹ → xe cánh đồng → hook thư; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T221`
+- **Beat:** `SC11-VB180` · Cảnh 11
+- **Người nói:** KIM
+- **Lời:** Ngần ấy việc mà đi chóng nhỉ. Nói chứ có xe cũng tiện thật.
+- **Tệp:** `T221_KIM_d9da0e26fab6.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Picnic nhẹ → xe cánh đồng → hook thư; Tự tin, câu lệnh; hài trớ trêu đọc nghiêm túc; đối chất đứt đoạn.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T222`
+- **Beat:** `SC11-VB181` · Cảnh 11
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Kim không biết chiếc xe ấy vừa đưa vợ mình đi đâu. Anh ta chỉ biết từ hôm ấy, người ta ở quán cà phê bắt đầu nhắc tên Huyền rồi cười. Và anh ta dặn người hầu một câu: thư lạ gửi cho bà, phải trình ông trước.
+- **Tệp:** `T222_NGUOI_DAN_6ea30fedae7b.wav`
+- **Pause sau T:** 1,4 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Picnic nhẹ → xe cánh đồng → hook thư; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### Cảnh 12 — Lá thư trình lên buổi sáng · T223–T241
+
+### `T223`
+- **Beat:** `SC12-VB182` · Cảnh 12
+- **Người nói:** NGƯỜI HẦU
+- **Lời:** Thưa ông, người của ông Tân đưa thư cho bà. Ông dặn thư lạ gửi bà phải trình ông trước, nên con đem lên ngay.
+- **Tệp:** `T223_NGUOI_HAU_5c01e4c777be.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đối chất khô, không punchline; Nhỏ, rõ, sợ chủ.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T224`
+- **Beat:** `SC12-VB183` · Cảnh 12
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Kim đọc thư lần đầu ngay buổi sáng ấy. Thư Tân ghi ngày mười lăm, năm giờ sáng, ga Hàng Cỏ, hai vé vào Sài Gòn nối chuyến sang Pháp, người quen ở Hải Phòng đã giữ phòng một đêm, dặn Huyền mang áo trắng, nhật ký, đeo vòng ngọc để hắn nhận ra, đừng để Kim biết. Chỉ một lá thư, một người hầu làm đúng lệnh, và người chồng đọc lời hẹn trước khi vợ chạm vào phong bì.
+- **Tệp:** `T224_NGUOI_DAN_3dd03ebe20ad.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đối chất khô, không punchline; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T225`
+- **Beat:** `SC12-VB184` · Cảnh 12
+- **Người nói:** HUYỀN
+- **Lời:** Anh đọc thư của em à?
+- **Tệp:** `T225_HUYEN_cbda8782f7a6.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đối chất khô, không punchline; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T226`
+- **Beat:** `SC12-VB184` · Cảnh 12
+- **Người nói:** KIM
+- **Lời:** Thư của Tân hẹn vợ tôi ngày mười lăm ra ga Hàng Cỏ, đeo vòng ngọc để hắn nhận ra. Vòng đâu?
+- **Tệp:** `T226_KIM_f0130aa3d55c.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đối chất khô, không punchline; Tự tin, câu lệnh; hài trớ trêu đọc nghiêm túc; đối chất đứt đoạn.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T227`
+- **Beat:** `SC12-VB185` · Cảnh 12
+- **Người nói:** HUYỀN
+- **Lời:** Đây. Em không chối.
+- **Tệp:** `T227_HUYEN_55026ed34cd7.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đối chất khô, không punchline; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T228`
+- **Beat:** `SC12-VB185` · Cảnh 12
+- **Người nói:** KIM
+- **Lời:** Tôi bảo mợ tiếp bạn tôi cho chu đáo. Tôi không bảo mợ nhận vòng, nhận thư, hẹn ngày bỏ trốn với hắn.
+- **Tệp:** `T228_KIM_0c1d29e117b4.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đối chất khô, không punchline; Tự tin, câu lệnh; hài trớ trêu đọc nghiêm túc; đối chất đứt đoạn.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T229`
+- **Beat:** `SC12-VB186` · Cảnh 12
+- **Người nói:** HUYỀN
+- **Lời:** Anh bảo em tiếp anh ấy cho chu đáo... em nghe lời anh, rồi em... không, phần sau là em. Em biết anh Tân không phải người chỉ có mình em. Câu anh ấy nói em là người đầu tiên, em cũng nửa tin nửa không. Vậy mà em vẫn giữ hẹn. Em không đổ hết cho anh được.
+- **Tệp:** `T229_HUYEN_a7a50d92dbc0.wav`
+- **Pause sau T:** 0,75 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đối chất khô, không punchline; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T230`
+- **Beat:** `SC12-VB187` · Cảnh 12
+- **Người nói:** HUYỀN
+- **Lời:** Ở nhà, anh chỉ nhìn xem em có làm anh nở mặt không. Anh Tân nhìn em... khác. Em muốn có người muốn em thật. Em cũng giận anh, muốn anh mất mặt một lần xem sao. Rồi em tự bảo ra ga là còn đường đi. Em nói thế thôi, chứ lúc ấy em có hiểu hết mình đâu.
+- **Tệp:** `T230_HUYEN_baeb6b2721bc.wav`
+- **Pause sau T:** 0,75 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đối chất khô, không punchline; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T231`
+- **Beat:** `SC12-VB188` · Cảnh 12
+- **Người nói:** KIM
+- **Lời:** Mợ tưởng tôi chỉ giận mất mặt à? Khoe vợ, nịnh Tân vì mối làm ăn, tôi có làm. Nhưng tôi cũng tưởng cưới rồi vợ sẽ ở lại. Đêm mợ đau đầu bỏ cơm, tôi bưng cháo hành lên, đắp chăn vụng che cả mặt, mợ còn cười. Tôi nghĩ nhà này, xe này, tôi kiêng bệnh ngoan thế là đủ tốt rồi. Giờ hắn hẹn mợ ra ga, cả phố cười, mối làm ăn tan. Vợ không thương tôi, tôi còn chịu được. Bị vợ với bạn cùng lừa thì không.
+- **Tệp:** `T231_KIM_1431614e2e1e.wav`
+- **Pause sau T:** 0,75 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đối chất khô, không punchline; Tự tin, câu lệnh; hài trớ trêu đọc nghiêm túc; đối chất đứt đoạn. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T232`
+- **Beat:** `SC12-VB189` · Cảnh 12
+- **Người nói:** HUYỀN
+- **Lời:** Anh giận vì mất em... hay vì người ta sắp cười anh? Đêm em đau đầu, anh bưng cháo lên, em nhớ chứ. Nhưng anh cũng bảo em tiếp anh ấy mặn mà hơn nữa. Anh nói thật đi.
+- **Tệp:** `T232_HUYEN_592486ca295e.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đối chất khô, không punchline; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T233`
+- **Beat:** `SC12-VB190` · Cảnh 12
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Kim không nói được. Anh đã mở cửa, bảo vợ tiếp bạn cho chu đáo; Huyền biết Tân trăng hoa vẫn giữ hẹn; Tân trả sách không đọc, hứa có ngày giờ, phòng nghỉ, rồi để cô đeo vòng ngọc tự chịu trận. Không ai vô tội, nhưng tội không chia đều.
+- **Tệp:** `T233_NGUOI_DAN_1b49d5997ad4.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đối chất khô, không punchline; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T234`
+- **Beat:** `SC12-VB191` · Cảnh 12
+- **Người nói:** KIM
+- **Lời:** Từ hôm nay mợ xuống bếp ở. Áo gấm, trang sức, phòng lầu, tôi thu lại hết. Tôi chưa đuổi mợ đi vì không muốn thiên hạ cười thêm. Nhưng nhà này không còn bà tham tá nữa.
+- **Tệp:** `T234_KIM_d008bcf99187.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đối chất khô, không punchline; Tự tin, câu lệnh; hài trớ trêu đọc nghiêm túc; đối chất đứt đoạn.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T235`
+- **Beat:** `SC12-VB192` · Cảnh 12
+- **Người nói:** HUYỀN
+- **Lời:** Nhẫn này từ ngày cưới đã không vừa. Anh giữ mà sửa cho người sau. Nhớ đo kỹ hơn.
+- **Tệp:** `T235_HUYEN_f75ffe25805c.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đối chất khô, không punchline; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T236`
+- **Beat:** `SC12-VB193` · Cảnh 12
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Trên phòng lầu, Huyền để áo gấm và trang sức cưới riêng một bên, mở đáy rương. Kim bảo rương phải ở lại, xuống bếp thì tay không.
+- **Tệp:** `T236_NGUOI_DAN_aee3a23e8518.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đối chất khô, không punchline; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T237`
+- **Beat:** `SC12-VB194` · Cảnh 12
+- **Người nói:** HUYỀN
+- **Lời:** Áo trắng mẹ gói, đôi vòng cái kiềng hồi môn của cha mẹ cho em, giày đầu tiên em tự mua, khăn tay tiền mừng tuổi, sách của em trước khi vào nhà anh, nhật ký của em. Anh mua đám cưới, áo gấm, tiếng cười trước khách. Mấy thứ đáy rương này anh chưa từng mua.
+- **Tệp:** `T237_HUYEN_e6eb9534b116.wav`
+- **Pause sau T:** 0,75 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đối chất khô, không punchline; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T238`
+- **Beat:** `SC12-VB195` · Cảnh 12
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Huyền tháo vòng ngọc, gói cùng số tiền còn lại, đặt vào rương rồi khóa lại. Cô tự kéo rương qua mặt Kim xuống bếp, không nhờ người hầu, không khóc. Trên lầu, Kim cầm lá thư và chiếc nhẫn cưới rộng.
+- **Tệp:** `T238_NGUOI_DAN_09d7644f5db5.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đối chất khô, không punchline; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T239`
+- **Beat:** `SC12-VB196` · Cảnh 12
+- **Người nói:** KIM
+- **Lời:** Ngày mười lăm mà mợ ra ga thì đừng mong quay lại nhà này nữa.
+- **Tệp:** `T239_KIM_97e34fdde19e.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đối chất khô, không punchline; Tự tin, câu lệnh; hài trớ trêu đọc nghiêm túc; đối chất đứt đoạn.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T240`
+- **Beat:** `SC12-VB197` · Cảnh 12
+- **Người nói:** HUYỀN
+- **Lời:** Em biết. Vì thế em phải tự quyết mình ra ga để làm gì.
+- **Tệp:** `T240_HUYEN_028f8841b4f2.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đối chất khô, không punchline; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T241`
+- **Beat:** `SC12-VB198` · Cảnh 12
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Ngày mười lăm còn ba ngày. Thư đã bị đọc, Huyền đã bị giáng xuống bếp. Cô chưa biết mình sẽ ra ga để đi cùng Tân, hay để hỏi hắn lời hứa ấy đáng giá bao nhiêu.
+- **Tệp:** `T241_NGUOI_DAN_8e7597b0d487.wav`
+- **Pause sau T:** 1,6 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đối chất khô, không punchline; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### Cảnh 13 — Ngày mười lăm và chuyến tàu vào Nam · T242–T247
+
+### `T242`
+- **Beat:** `SC13-VB199` · Cảnh 13
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Ngày mười lăm, năm giờ sáng, Huyền kéo rương ra ga Hàng Cỏ, vòng ngọc lạnh trên cổ tay. Tân tới muộn, hành lý chất sẵn, chỉ một vé đi Hải Phòng kẹp trong tay. Huyền hỏi: “Vé của em đâu? Phòng ở Hải Phòng anh nói giữ cho hai đứa mà?” Hắn tránh mắt cô: “Anh đi trước thu xếp. Em về tạm nhà Kim ít hôm.” Cô nhắc thư hắn viết hai vé, ngày, ga, giờ rõ ràng. Tân cười gượng, nói say tình nên hứa bừa, hôn nhân làm hại ái tình, hắn lúc nào cũng có dăm bảy nhân tình. Rồi hắn đặt hai nhẫn kim cương lên bàn, nhẹ như trả tiền một bữa ăn.
+- **Tệp:** `T242_NGUOI_DAN_7b9e19f50358.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Ga lạnh → cổng đóng → tàu Nam; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T243`
+- **Beat:** `SC13-VB200` · Cảnh 13
+- **Người nói:** HUYỀN
+- **Lời:** Anh cất đi. Em không lấy tiền để anh đi cho yên. Hôm ấy anh trả sách em, không mở một trang, em tưởng mình khác. Phòng Hải Phòng anh giữ cho một mình anh. Ra sân ga, anh cũng chỉ còn một vé.
+- **Tệp:** `T243_HUYEN_515799cc5d06.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Ga lạnh → cổng đóng → tàu Nam; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T244`
+- **Beat:** `SC13-VB201` · Cảnh 13
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Cả ngày Huyền ngồi phòng đợi ga, rương dưới chân, nhìn hết chuyến tàu này đến chuyến khác rời bến. Về nhà Kim ban ngày, cả phố sẽ thấy vợ tham tá kéo rương theo bạn chồng rồi bị bỏ lại; về nhà cha, cổng chưa chắc mở. Cô đợi đêm mưa, túi còn mấy hào, mới vòng cửa bếp vào nhà Kim, bị ép ký thú tội đem tiền chồng tiêu hoang với nhân tình, để hắn giữ mặt và mối làm ăn. Sáng sau cô kéo rương tới cổng nhà cha. Gọi một tiếng “mẹ ơi” rồi thôi. Sau khe cửa, mẹ khóc: “Huyền đấy à? Cha con còn giận...” Then cổng không mở. Tiếng khóc nhỏ dần. Cô tự kéo rương đi. Ở phòng trọ gần ga, tiền khăn tay vơi dần. Cô mang vòng ngọc đi cầm lấy tiền phòng; chủ tiệm bảo không giấy tờ, không chắc ngọc thật, chỉ trả mấy đồng. Cô đeo lại: bán rẻ đi, Tân càng dễ chối lời hứa ở ga.
+- **Tệp:** `T244_NGUOI_DAN_d44baa36c09f.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Ga lạnh → cổng đóng → tàu Nam; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T245`
+- **Beat:** `SC13-VB202` · Cảnh 13
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Ít lâu sau, báo đăng ảnh Tân chấm thi hoa hậu ở Sài Gòn, được tung hô là nhà đạo đức trọng phụ nữ. Hóa ra hắn chưa sang Pháp. Huyền gấp tờ báo làm tư, nhét vào rương, không khóc.
+- **Tệp:** `T245_NGUOI_DAN_9b85cc12496f.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Ga lạnh → cổng đóng → tàu Nam; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T246`
+- **Beat:** `SC13-VB203` · Cảnh 13
+- **Người nói:** HUYỀN
+- **Lời:** Anh chưa đi. Anh còn ngồi chấm hoa hậu, để người ta khen anh trọng phụ nữ. Được. Em vào Sài Gòn hỏi anh trước mặt người ta: lời hứa ở ga, anh trả bằng hai chiếc nhẫn này thật à? Em không níu anh đâu.
+- **Tệp:** `T246_HUYEN_de74d7a21d1f.wav`
+- **Pause sau T:** 0,75 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Ga lạnh → cổng đóng → tàu Nam; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T247`
+- **Beat:** `SC13-VB204` · Cảnh 13
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Ở tiệm cầm đồ, chủ tiệm đặt đôi vòng và cái kiềng hồi môn lên cân, trả giá thấp hơn Huyền tưởng. Cô giữ tay trên chiếc kiềng mẹ gói ngày cưới một nhịp, rồi buông ra: “Bán.” Tiền đủ vé vào Sài Gòn, mười ngày phòng trọ rẻ và cơm dè sẻn nếu không ốm, không bị lừa. Khăn tay từng đựng phần lớn tiền trốn với Lưu, nay rỗng, cô gấp lại cất vào rương. Tàu chuyển bánh lúc trời chưa sáng. Mười ngày ngắn hơn lời hứa ở ga, tiền trong túi cạn nhanh hơn cô tưởng.
+- **Tệp:** `T247_NGUOI_DAN_425580c236b8.wav`
+- **Pause sau T:** 1,4 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Ga lạnh → cổng đóng → tàu Nam; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### Cảnh 14 — Mười ngày ở Sài Gòn và cuốn sổ nợ tên Hồng · T248–T263
+
+### `T248`
+- **Beat:** `SC14-VB205` · Cảnh 14
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Vào Sài Gòn, Huyền hỏi khách sạn ban giám khảo hoa hậu, người ta bảo ông Tân rời đi hôm qua; đến tòa báo, ảnh đã chụp mấy hôm, không ai biết hắn đi đâu. Một buổi chiều cô lần ra nhà Tân ở tạm, nhắn có người từ Hà Nội vào đợi. Người hầu nói ông chủ đi vắng; trên cửa sổ gác hai, một bàn tay vội kéo sập rèm. Mười ngày tiền phòng và cơm dè sẻn cạn nhanh: ngày thứ ba còn một nửa, ngày thứ sáu chỉ đủ cháo, ngày thứ tám chủ trọ đòi tiền trước, ngày thứ mười Huyền sốt trong phòng trọ thường, túi không còn đồng trả tiền buồng. Chủ trọ dọa sáng mai dọn rương ra sân. Dãy phòng sau sân cùng khu là chỗ một bà chủ thuê cho gái tiếp khách; nghe chủ trọ chửi, bà sang xem.
+- **Tệp:** `T248_NGUOI_DAN_1805eb55d63c.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mười ngày cạn tiền → lạnh sổ nợ; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T249`
+- **Beat:** `SC14-VB206` · Cảnh 14
+- **Người nói:** BÀ CHỦ SÀI GÒN
+- **Lời:** Cháu đói thì ăn đi đã. Tôi vừa ứng tiền buồng cũ cho chủ trọ, bát cơm với thuốc này tôi cũng ứng, tiền tính sau. Tôi thuê dãy phòng sau sân cho các cô tiếp khách; cháu chưa phải vào đó ngay, nhưng nợ thì phải có cách trả.
+- **Tệp:** `T249_BA_CHU_SAI_GON_eba8830924e3.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mười ngày cạn tiền → lạnh sổ nợ; Đều, chắc, hài đen khô; không dọa nạt lớn tiếng. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T250`
+- **Beat:** `SC14-VB207` · Cảnh 14
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Huyền ăn rất nhanh rồi xấu hổ chậm lại. Cơm nóng ngon vì cô đói và sốt ba hôm; bà chủ để cháo nóng bên giường, nhớ cô hay đau đầu khi mưa. Tình người có thật, nhưng luôn nằm trong sổ tính toán. Khi sốt hạ, bà tính thật: tiền buồng cũ ứng trả chủ trọ, ba hôm phòng dãy sau, cơm cháo, thuốc men, áo dài mới, phấn son, giày cao gót. Tổng ba mươi tám đồng ghi bút chì vào sổ nợ. Bà là chủ dãy sau: cơm nóng thật, sổ nợ cũng thật. Mỗi ngày cộng phòng và cơm; khách trả bao nhiêu bà giữ phần lớn, trừ nợ một phần nhỏ.
+- **Tệp:** `T250_NGUOI_DAN_9ed33dd5795a.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mười ngày cạn tiền → lạnh sổ nợ; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T251`
+- **Beat:** `SC14-VB208` · Cảnh 14
+- **Người nói:** BÀ CHỦ SÀI GÒN
+- **Lời:** Giờ cô lấy gì trả tôi? Chồng đóng cổng, cha mẹ đóng cổng, túi không còn đồng nào. Thôi, chuyển sang dãy sau ở với các cô. Cơm, áo, giường nằm có cả. Cô tiếp một khách, tôi trừ nợ một phần. Cô không tiếp, mỗi ngày tiền phòng, tiền cơm, tiền thuốc lại cộng vào sổ. Nợ ứng trước không tự nhỏ đi đâu, cô ạ.
+- **Tệp:** `T251_BA_CHU_SAI_GON_da48a1055d0c.wav`
+- **Pause sau T:** 0,75 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mười ngày cạn tiền → lạnh sổ nợ; Đều, chắc, hài đen khô; không dọa nạt lớn tiếng. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T252`
+- **Beat:** `SC14-VB209` · Cảnh 14
+- **Người nói:** BÀ CHỦ SÀI GÒN
+- **Lời:** Đời này ai chẳng bán một thứ gì. Người ta bán chữ, bán hàng. Mình bán nụ cười. Khác nhau mỗi cái biển hiệu. Mà biển hiệu của tôi ít ra còn ghi đúng nghề.
+- **Tệp:** `T252_BA_CHU_SAI_GON_22623e6c262c.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mười ngày cạn tiền → lạnh sổ nợ; Đều, chắc, hài đen khô; không dọa nạt lớn tiếng.
+- **Priority/QC:** TEST-A; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T253`
+- **Beat:** `SC14-VB210` · Cảnh 14
+- **Người nói:** HUYỀN
+- **Lời:** Cha tôi gả tôi, chồng tôi dùng tôi, người tình trả giá tôi. Giờ đến bà.
+- **Tệp:** `T253_HUYEN_68f03d0e7f20.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mười ngày cạn tiền → lạnh sổ nợ; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T254`
+- **Beat:** `SC14-VB211` · Cảnh 14
+- **Người nói:** BÀ CHỦ SÀI GÒN
+- **Lời:** Ở đây ít ra cô biết rõ giá của mình.
+- **Tệp:** `T254_BA_CHU_SAI_GON_2f14ca1f45ee.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mười ngày cạn tiền → lạnh sổ nợ; Đều, chắc, hài đen khô; không dọa nạt lớn tiếng.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T255`
+- **Beat:** `SC14-VB211` · Cảnh 14
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Câu nói của bà chủ đau nhất ở chỗ nó đúng một nửa. Ngoài kia, người ta dùng Huyền mà còn chẳng cần sòng phẳng. Bà ta chẳng cần lớn tiếng dọa nạt. Chỉ cần một món nợ ứng trước không trả nổi là đủ giữ cô ở lại.
+- **Tệp:** `T255_NGUOI_DAN_e1ab2d5bccea.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mười ngày cạn tiền → lạnh sổ nợ; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T256`
+- **Beat:** `SC14-VB212` · Cảnh 14
+- **Người nói:** BÀ CHỦ SÀI GÒN
+- **Lời:** Tên cô là gì để tôi ghi sổ? Tên thật thì khách hỏi, người quen ở Hà Nội nghe được lại phiền cho cô.
+- **Tệp:** `T256_BA_CHU_SAI_GON_b66ad4a13831.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mười ngày cạn tiền → lạnh sổ nợ; Đều, chắc, hài đen khô; không dọa nạt lớn tiếng.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T257`
+- **Beat:** `SC14-VB213` · Cảnh 14
+- **Người nói:** HUYỀN
+- **Lời:** Bà ghi sổ đi. Đừng ghi tên thật. Ghi là Hồng.
+- **Tệp:** `T257_HUYEN_87a22be5118d.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mười ngày cạn tiền → lạnh sổ nợ; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T258`
+- **Beat:** `SC14-VB214` · Cảnh 14
+- **Người nói:** BÀ CHỦ SÀI GÒN
+- **Lời:** Vòng ngọc này tôi giữ làm tin. Bán ra ngoài chẳng được bao nhiêu, giữ trong hộp của tôi thì cô còn nhớ mình nợ ai. Khi nào cô trả hết ba mươi tám đồng, tôi trả lại. Còn rương của cô tôi không lấy, trong ấy chẳng có gì đáng tiền.
+- **Tệp:** `T258_BA_CHU_SAI_GON_12b0d7f24855.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mười ngày cạn tiền → lạnh sổ nợ; Đều, chắc, hài đen khô; không dọa nạt lớn tiếng. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T259`
+- **Beat:** `SC14-VB215` · Cảnh 14
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Từ đêm ấy, trong sổ chỉ còn cô Hồng, ba mươi tám đồng, mỗi ngày cộng phòng và cơm. Nợ ghi bút chì, tẩy đi viết lại rất dễ; đời Huyền thì không tẩy được. Bà chủ không biết câu hỏi thời thơ ấu của cô với mẹ, cũng không cần biết. Huyền nhớ mẹ từng bảo bao giờ lấy chồng khắc rõ. Nay điều rõ nhất là sổ nợ ghi tên người khác, còn nhật ký giấu trong rương vẫn ghi tên cô.
+- **Tệp:** `T259_NGUOI_DAN_02c76773cf2c.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mười ngày cạn tiền → lạnh sổ nợ; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T260`
+- **Beat:** `SC14-VB216` · Cảnh 14
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Đêm đầu tiên ở dãy phòng sau sân, Huyền mở cuốn nhật ký, viết vỏn vẹn một dòng: hôm nay tôi không soi gương.
+- **Tệp:** `T260_NGUOI_DAN_b32ae42744cc.wav`
+- **Pause sau T:** 2,5 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mười ngày cạn tiền → lạnh sổ nợ; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T261`
+- **Beat:** `SC14-VB217` · Cảnh 14
+- **Người nói:** BÀ CHỦ SÀI GÒN
+- **Lời:** Đêm qua khách khen cô Hồng đẹp, biết nói chuyện. Tôi trừ cho cô hai đồng. Nhưng hôm nay tiền phòng và tiền cơm cộng thêm một đồng rưỡi. Nợ còn ba mươi bảy đồng rưỡi. Cô nghỉ một lát, tối nay có khách khác hỏi cô rồi.
+- **Tệp:** `T261_BA_CHU_SAI_GON_1c51f07969f8.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mười ngày cạn tiền → lạnh sổ nợ; Đều, chắc, hài đen khô; không dọa nạt lớn tiếng. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T262`
+- **Beat:** `SC14-VB218` · Cảnh 14
+- **Người nói:** HUYỀN
+- **Lời:** Tiếp khách cả đêm chỉ trừ được nửa đồng sao?
+- **Tệp:** `T262_HUYEN_d783f7af466e.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mười ngày cạn tiền → lạnh sổ nợ; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T263`
+- **Beat:** `SC14-VB218` · Cảnh 14
+- **Người nói:** BÀ CHỦ SÀI GÒN
+- **Lời:** Cô tưởng khách trả tiền là tiền của cô hết à? Phòng này của tôi, áo phấn của tôi, khách do tôi kiếm. Cô chỉ có cái mặt đẹp và món nợ hơn ba mươi bảy đồng. Muốn hết nợ thì phải ở lại mà trả dần. Muốn bỏ đi thì tay không mà đi, rương của cô cũng không đáng mười đồng đâu.
+- **Tệp:** `T263_BA_CHU_SAI_GON_4b0e8c80e067.wav`
+- **Pause sau T:** 1,2 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Mười ngày cạn tiền → lạnh sổ nợ; Đều, chắc, hài đen khô; không dọa nạt lớn tiếng. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### Cảnh 15 — Cô Hồng ngoan lắm · T264–T275
+
+### `T264`
+- **Beat:** `SC15-VB219` · Cảnh 15
+- **Người nói:** KHÁCH GIẢNG LUÂN LÝ
+- **Lời:** Cái nhà này thật là nỗi nhục của phong hóa! Đàn bà con gái thời nay hư hỏng hết, lễ giáo còn đâu nữa?
+- **Tệp:** `T264_KHACH_GIANG_LUAN_LY_0da887c8712b.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài đen khách → cơ chế khóa người; Nghiêm trang, tự mãn; punchline để Huyền đáp.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T265`
+- **Beat:** `SC15-VB220` · Cảnh 15
+- **Người nói:** HUYỀN
+- **Lời:** Dạ, ông nói phải. Ông giảng luân lý đến mấy giờ ạ? Ông uống thêm chén trà cho ấm giọng rồi giảng tiếp ạ.
+- **Tệp:** `T265_HUYEN_41623f722785.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài đen khách → cơ chế khóa người; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-RESERVE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T266`
+- **Beat:** `SC15-VB221` · Cảnh 15
+- **Người nói:** KHÁCH GIẢNG LUÂN LÝ
+- **Lời:** Còn tùy cô tiếp tôi đến mấy giờ. Cho thêm ấm trà. Cô Hồng này ngoan, biết nghe. Khác hẳn bọn gái làng chơi ngoài kia.
+- **Tệp:** `T266_KHACH_GIANG_LUAN_LY_607441fdf65c.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài đen khách → cơ chế khóa người; Nghiêm trang, tự mãn; punchline để Huyền đáp.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T267`
+- **Beat:** `SC15-VB222` · Cảnh 15
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Huyền rót trà: “Thế luân lý đêm nay chắc dài lắm.” Ông ngồi tới hai giờ sáng, về sau cùng. Ông thích gọi Huyền là Hồng vì Hồng ngoan, biết nghe, không làm ông phải nhớ mình đang ở đâu.
+- **Tệp:** `T267_NGUOI_DAN_3afd10f22e57.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài đen khách → cơ chế khóa người; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T268`
+- **Beat:** `SC15-VB223` · Cảnh 15
+- **Người nói:** KHÁCH LÀM THƠ
+- **Lời:** Cô Hồng, tôi làm bài thơ ca ngợi người đàn bà trinh tiết, cô nghe xem có hay không. “Trinh tiết là ngọc quý trên đời…”
+- **Tệp:** `T268_KHACH_LAM_THO_9cd59926ce2e.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài đen khách → cơ chế khóa người; Say thơ, tự mãn nhẹ.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T269`
+- **Beat:** `SC15-VB224` · Cảnh 15
+- **Người nói:** HUYỀN
+- **Lời:** Thơ ông hay lắm. Ngọc quý thì phải giữ kỹ, đừng đem ra chỗ đông người kẻo rơi mất ạ.
+- **Tệp:** `T269_HUYEN_8b7c02b92088.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài đen khách → cơ chế khóa người; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T270`
+- **Beat:** `SC15-VB225` · Cảnh 15
+- **Người nói:** BÀ CHỦ SÀI GÒN
+- **Lời:** Cô Hồng nhà tôi biết nói chuyện lắm. Ông thương thì ở lại uống thêm ấm trà, tiền phòng tôi tính rẻ cho khách quen.
+- **Tệp:** `T270_BA_CHU_SAI_GON_3a0a82d92392.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài đen khách → cơ chế khóa người; Đều, chắc, hài đen khô; không dọa nạt lớn tiếng.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T271`
+- **Beat:** `SC15-VB226` · Cảnh 15
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Ban đêm họ gặp nhau ở đây, ban ngày ra phố giả vờ không nhận ra ai. Tiện thật. Huyền học nhanh luật lệ: khách say rót trà loãng, khách khóc kể vợ thì ngồi nghe, khách thích thơ khen thơ hay, khách hỏi tên thật cười bảo em là Hồng. Cô không còn khóc sau mỗi đêm; đếm tiền, trừ nợ, ngủ ngày để tối lại cười.
+- **Tệp:** `T271_NGUOI_DAN_025714bbd5ec.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài đen khách → cơ chế khóa người; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T272`
+- **Beat:** `SC15-VB227` · Cảnh 15
+- **Người nói:** BÀ CHỦ SÀI GÒN
+- **Lời:** Sau nhiều đêm như thế, đêm qua khách tip nhiều, tôi trừ nợ cho cô ba đồng. Nhưng tiền áo, tiền phấn, tiền phòng hôm nay cộng hai đồng rưỡi. Nợ còn ba mươi bảy đồng. Cô Hồng ngoan thế này, trả dần rồi cũng hết.
+- **Tệp:** `T272_BA_CHU_SAI_GON_4fbed2415fd5.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài đen khách → cơ chế khóa người; Đều, chắc, hài đen khô; không dọa nạt lớn tiếng. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T273`
+- **Beat:** `SC15-VB228` · Cảnh 15
+- **Người nói:** HUYỀN
+- **Lời:** Bà tính tiền phấn hai lần rồi. Hôm qua bà ghi một đồng, hôm nay lại ghi một đồng nữa, phấn trong hộp còn đầy.
+- **Tệp:** `T273_HUYEN_3fc1be270b52.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài đen khách → cơ chế khóa người; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T274`
+- **Beat:** `SC15-VB229` · Cảnh 15
+- **Người nói:** BÀ CHỦ SÀI GÒN
+- **Lời:** Cô sành rồi đấy. Thôi, tôi tẩy bớt nửa đồng. Nhưng vòng ngọc tôi vẫn giữ làm tin, địa chỉ nhà cha cô và nhà chồng cô tôi cũng ghi trong sổ rồi. Cô bỏ đi thì tôi cho người ra Hà Nội hỏi thăm, xem ông phán với cậu Kim có muốn nhận lại cô Hồng không.
+- **Tệp:** `T274_BA_CHU_SAI_GON_ee04c27456d4.wav`
+- **Pause sau T:** 0,75 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài đen khách → cơ chế khóa người; Đều, chắc, hài đen khô; không dọa nạt lớn tiếng. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T275`
+- **Beat:** `SC15-VB230` · Cảnh 15
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Ban ngày phố vẫn đông, tàu về Hà Nội vẫn chạy. Huyền không đi được vì túi rỗng, người yếu, vòng ngọc bị giữ, địa chỉ nhà cha và nhà chồng nằm trong sổ nợ. Bà chủ chẳng cần xích cô.
+- **Tệp:** `T275_NGUOI_DAN_8c191b1ddeba.wav`
+- **Pause sau T:** 1,4 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Hài đen khách → cơ chế khóa người; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### Cảnh 16 — Cười lên, mắt cũng phải cười · T276–T286
+
+### `T276`
+- **Beat:** `SC16-VB231` · Cảnh 16
+- **Người nói:** BÀ CHỦ SÀI GÒN
+- **Lời:** Cười lên. Mắt cũng phải cười.
+- **Tệp:** `T276_BA_CHU_SAI_GON_fe6f6d008038.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Montage cười → tàu về Hà Nội; Đều, chắc, hài đen khô; không dọa nạt lớn tiếng.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T277`
+- **Beat:** `SC16-VB231` · Cảnh 16
+- **Người nói:** HUYỀN
+- **Lời:** Cười thế này được chưa ạ?
+- **Tệp:** `T277_HUYEN_d062cad55d76.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Montage cười → tàu về Hà Nội; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T278`
+- **Beat:** `SC16-VB232` · Cảnh 16
+- **Người nói:** BÀ CHỦ SÀI GÒN
+- **Lời:** Được. Khách thích cô Hồng cười như thế. Buồn thì để sau bếp, ra phòng khách là phải vui.
+- **Tệp:** `T278_BA_CHU_SAI_GON_2c9faf5c450b.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Montage cười → tàu về Hà Nội; Đều, chắc, hài đen khô; không dọa nạt lớn tiếng.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T279`
+- **Beat:** `SC16-VB233` · Cảnh 16
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Được đến mức chính Huyền cũng không phân biệt nổi đâu là giả. Ở nhà cha, cô bị dạy nhường nhịn. Ở nhà Kim, cô bị dạy cười tiếp khách cho chồng nở mặt. Ở nhà chứa, bà chủ dạy cười bằng cả mắt. Ba nơi đều cần nụ cười của cô. Nhà cha thu bằng thể thống, nhà chồng thu bằng danh dự, nhà chứa thu bằng đồng bạc. Ít ra ở đây còn có sổ ghi rõ.
+- **Tệp:** `T279_NGUOI_DAN_9c7d722819ed.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Montage cười → tàu về Hà Nội; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T280`
+- **Beat:** `SC16-VB234` · Cảnh 16
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Nửa năm ở Sài Gòn, nợ vơi rất chậm. Có đêm khách tip nhiều bà chủ trừ ba đồng, sáng sau cộng phòng, cơm, áo, phấn, nợ lại gần như cũ. Huyền học mặc cả nửa đồng tiền phấn, tránh khách say, nghe đàn ông khóc kể vợ mà không khóc theo. Chỉ nụ cười ngày càng giống thật.
+- **Tệp:** `T280_NGUOI_DAN_9153cbadd764.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Montage cười → tàu về Hà Nội; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T281`
+- **Beat:** `SC16-VB235` · Cảnh 16
+- **Người nói:** BÀ CHỦ SÀI GÒN
+- **Lời:** Cô Hồng này đẹp, ngoan, biết nói chuyện, nợ còn ba mươi lăm đồng, vòng ngọc tôi giữ làm tin, địa chỉ nhà cha và nhà chồng ở Hà Nội ghi đủ trong sổ. Bà mua món nợ này, đưa cô ấy về Hà Nội, khách ngoài ấy thích gái Hà Nội nói giọng Bắc, giá cao hơn Sài Gòn.
+- **Tệp:** `T281_BA_CHU_SAI_GON_18c0fcdc410a.wav`
+- **Pause sau T:** 0,75 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Montage cười → tàu về Hà Nội; Đều, chắc, hài đen khô; không dọa nạt lớn tiếng. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T282`
+- **Beat:** `SC16-VB236` · Cảnh 16
+- **Người nói:** BÀ CHỦ HÀ NỘI
+- **Lời:** Ba mươi lăm đồng nợ, mặt đẹp, biết cười bằng mắt, lại có vòng ngọc làm tin. Tôi mua. Nhưng cô ấy có bỏ trốn không?
+- **Tệp:** `T282_BA_CHU_HA_NOI_85e54c90b9ca.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Montage cười → tàu về Hà Nội; Đều, lạnh, câu mệnh lệnh ngắn.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T283`
+- **Beat:** `SC16-VB237` · Cảnh 16
+- **Người nói:** BÀ CHỦ SÀI GÒN
+- **Lời:** Không tiền, không nơi đi, cha mẹ đóng cổng, chồng đóng cổng, sổ nợ ghi tên Hồng, vòng ngọc trong tay bà. Cô ấy chạy đi đâu? Về Hà Nội càng tốt, càng sợ người quen nhận ra, càng phải ngoan.
+- **Tệp:** `T283_BA_CHU_SAI_GON_4254b1b5a4c0.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Montage cười → tàu về Hà Nội; Đều, chắc, hài đen khô; không dọa nạt lớn tiếng.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T284`
+- **Beat:** `SC16-VB238` · Cảnh 16
+- **Người nói:** HUYỀN
+- **Lời:** Bà bán tôi về Hà Nội à?
+- **Tệp:** `T284_HUYEN_9add383a657d.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Montage cười → tàu về Hà Nội; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T285`
+- **Beat:** `SC16-VB238` · Cảnh 16
+- **Người nói:** BÀ CHỦ HÀ NỘI
+- **Lời:** Tôi mua nợ của cô, không mua cô. Nghe cho sang tai một chút. Về Hà Nội, cô vẫn là Hồng, vẫn cười bằng mắt, vẫn trả dần. Khác mỗi thành phố thôi.
+- **Tệp:** `T285_BA_CHU_HA_NOI_e05490bc67f2.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Montage cười → tàu về Hà Nội; Đều, lạnh, câu mệnh lệnh ngắn.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T286`
+- **Beat:** `SC16-VB239` · Cảnh 16
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Huyền về Hà Nội bằng chuyến tàu từng mơ đi cùng Tân, nhưng không có hai vé hay lời hứa sang Pháp. Bà chủ mới cầm sổ nợ ba mươi lăm đồng và địa chỉ nhà cha, nhà chồng. Bước xuống ga, không ai gọi cô bằng tên thật nữa.
+- **Tệp:** `T286_NGUOI_DAN_a015692fc63a.wav`
+- **Pause sau T:** 1,6 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Montage cười → tàu về Hà Nội; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### Cảnh 17 — Ba đồng và bát chè của Duyên · T287–T297
+
+### `T287`
+- **Beat:** `SC17-VB240` · Cảnh 17
+- **Người nói:** KHÁCH HÀ NỘI
+- **Lời:** Cô Hồng giọng Bắc nghe êm thật. Ở Sài Gòn lâu chưa mà nói chuyện khéo thế?
+- **Tệp:** `T287_KHACH_HA_NOI_3abe6fa3e2f1.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phòng khách cười → bát chè chân thành; Ngọt xã giao.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T288`
+- **Beat:** `SC17-VB241` · Cảnh 17
+- **Người nói:** HUYỀN
+- **Lời:** Dạ, em ở đâu cũng phải học nói cho khách vui thôi ạ. Ông uống thêm chén trà, đêm nay trời lạnh.
+- **Tệp:** `T288_HUYEN_9d28cddb27aa.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phòng khách cười → bát chè chân thành; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T289`
+- **Beat:** `SC17-VB242` · Cảnh 17
+- **Người nói:** BÀ CHỦ HÀ NỘI
+- **Lời:** Cô Hồng nhà tôi ngoan lắm, khách quen ai cũng thương. Ông ở lại thêm ấm trà, tôi tính giá người nhà.
+- **Tệp:** `T289_BA_CHU_HA_NOI_2470f35865e4.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phòng khách cười → bát chè chân thành; Đều, lạnh, câu mệnh lệnh ngắn.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T290`
+- **Beat:** `SC17-VB243` · Cảnh 17
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Ở Hà Nội, Huyền sợ nhất gặp người quen. Cô cúi mặt khi khách mới vào, nghe giọng trước khi ngẩng lên, cười bằng mắt nhưng không nhìn thẳng quá lâu. Bà chủ Hà Nội giữ sổ kỹ, nhắc địa chỉ nhà ông phán và nhà Kim mỗi khi cô mệt muốn nghỉ. Nợ vẫn hơn ba mươi đồng, vơi rất chậm: bà giữ phần lớn tiền khách, trừ áo, phấn, phòng xong, thỉnh thoảng khách cho riêng mới cho Huyền cầm ít tiền lẻ. Gom nhiều tuần, cô mới có ba đồng tiền riêng cuối cùng.
+- **Tệp:** `T290_NGUOI_DAN_08eb9d81d620.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phòng khách cười → bát chè chân thành; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T291`
+- **Beat:** `SC17-VB244` · Cảnh 17
+- **Người nói:** DUYÊN
+- **Lời:** Chị Hồng, em không uống được rượu nữa. Khách cứ ép, bà chủ bảo phải cười, em cười không nổi.
+- **Tệp:** `T291_DUYEN_4af29250647b.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phòng khách cười → bát chè chân thành; Nhỏ, run vừa; cảnh chè chân thành.
+- **Priority/QC:** TEST-RESERVE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T292`
+- **Beat:** `SC17-VB245` · Cảnh 17
+- **Người nói:** HUYỀN
+- **Lời:** Ăn đi em. Chè đậu xanh còn nóng. Ở đây mình bán nụ cười thôi. Đừng bán thêm nước mắt, không ai trả tiền cho nước mắt đâu.
+- **Tệp:** `T292_HUYEN_affb6784173b.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phòng khách cười → bát chè chân thành; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T293`
+- **Beat:** `SC17-VB246` · Cảnh 17
+- **Người nói:** DUYÊN
+- **Lời:** Chị chỉ còn ba đồng tiền riêng, sao mua chè cho em? Chị để dành trả nợ không tốt hơn à?
+- **Tệp:** `T293_DUYEN_cbdc7380bd6b.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phòng khách cười → bát chè chân thành; Nhỏ, run vừa; cảnh chè chân thành.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T294`
+- **Beat:** `SC17-VB247` · Cảnh 17
+- **Người nói:** HUYỀN
+- **Lời:** Ba đồng tiền riêng ấy không mua được vé tàu về nhà, không chuộc được vòng ngọc, không làm món nợ hơn ba mươi đồng nhỏ đi bao nhiêu. Vét mấy hào trong ấy mua bát chè cho em khóc xong còn sức cười tiếp, thế là đáng nhất.
+- **Tệp:** `T294_HUYEN_f261552971ad.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phòng khách cười → bát chè chân thành; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T295`
+- **Beat:** `SC17-VB248` · Cảnh 17
+- **Người nói:** BÀ CHỦ HÀ NỘI
+- **Lời:** Hồng đâu? Khách quen hỏi cô Hồng kìa. Cười lên, mắt cũng phải cười, đừng để khách chờ.
+- **Tệp:** `T295_BA_CHU_HA_NOI_1a1a0cec18c9.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phòng khách cười → bát chè chân thành; Đều, lạnh, câu mệnh lệnh ngắn.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T296`
+- **Beat:** `SC17-VB249` · Cảnh 17
+- **Người nói:** HUYỀN
+- **Lời:** Dạ, em ra ngay. Duyên, ăn hết bát chè rồi rửa mặt. Son lem thì dặm lại ít thôi, đừng tô đỏ quá, khách say lại tưởng em dễ dãi.
+- **Tệp:** `T296_HUYEN_c59ea08199e1.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phòng khách cười → bát chè chân thành; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T297`
+- **Beat:** `SC17-VB250` · Cảnh 17
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Huyền ra phòng khách, cười bằng mắt như bà chủ dạy. Sau bếp, Duyên ăn nốt bát chè mua bằng mấy hào vét từ ba đồng tiền riêng cuối cùng.
+- **Tệp:** `T297_NGUOI_DAN_2d99d5dbae54.wav`
+- **Pause sau T:** 1,4 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phòng khách cười → bát chè chân thành; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### Cảnh 18 — Thầy thuốc không nhìn thẳng mắt · T298–T308
+
+### `T298`
+- **Beat:** `SC18-VB251` · Cảnh 18
+- **Người nói:** HUYỀN
+- **Lời:** Còn chữa được không, thưa thầy?
+- **Tệp:** `T298_HUYEN_e4a5cf221fd5.wav`
+- **Pause sau T:** 0,35 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phòng bệnh/phố → gương tập cười; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T299`
+- **Beat:** `SC18-VB251` · Cảnh 18
+- **Người nói:** THẦY THUỐC
+- **Lời:** Uống thuốc đều, nghỉ ngơi ít hôm, đừng tiếp khách khuya quá. Bệnh này phải kiêng, không kiêng thì khó khỏi.
+- **Tệp:** `T299_THAY_THUOC_63ed72b78b1c.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phòng bệnh/phố → gương tập cười; Chuyên môn lạnh, né tránh.
+- **Priority/QC:** TEST-RESERVE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T300`
+- **Beat:** `SC18-VB252` · Cảnh 18
+- **Người nói:** BÀ CHỦ HÀ NỘI
+- **Lời:** Nghỉ thì ai trả nợ? Tiền thuốc tôi ứng trước, tiền phòng hôm nay vẫn cộng vào sổ. Cô Hồng khách quen đang hỏi, nghỉ một đêm là mất bao nhiêu tiền, thầy có biết không?
+- **Tệp:** `T300_BA_CHU_HA_NOI_bdf4d61ca577.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phòng bệnh/phố → gương tập cười; Đều, lạnh, câu mệnh lệnh ngắn.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T301`
+- **Beat:** `SC18-VB253` · Cảnh 18
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Thầy thuốc kê đơn xong, không nhìn thẳng vào mắt Huyền. Cô chợt nhớ Kim ngày cưới cũng bệnh phong tình, phải kiêng, vậy mà hắn tự hào mình ngoan vì chưa năm lần bảy lượt như thiên hạ. Đàn ông bệnh thì được gọi là chuyện thường, còn được cưới vợ đẹp về khoe. Đàn bà bệnh trong nhà chứa thì thầy thuốc cũng không dám nhìn mặt, bà chủ chỉ hỏi nghỉ thì ai trả nợ.
+- **Tệp:** `T301_NGUOI_DAN_1ceef1d00b00.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phòng bệnh/phố → gương tập cười; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T302`
+- **Beat:** `SC18-VB254` · Cảnh 18
+- **Người nói:** BẠN GÁI CŨ
+- **Lời:** Huyền? Không... chắc tôi nhầm người.
+- **Tệp:** `T302_BAN_GAI_CU_6d82fa317406.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phòng bệnh/phố → gương tập cười; Sững, rút lui lịch sự lạnh.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T303`
+- **Beat:** `SC18-VB254` · Cảnh 18
+- **Người nói:** HUYỀN
+- **Lời:** Vâng. Chị nhầm.
+- **Tệp:** `T303_HUYEN_4a6300ee8e51.wav`
+- **Pause sau T:** 2,5 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phòng bệnh/phố → gương tập cười; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T304`
+- **Beat:** `SC18-VB255` · Cảnh 18
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Bạn cũ từng cùng Huyền vào tiệm may, chấm son cho nhau, cười khi cô tập đi đôi giày đầu tiên. Nay nhận ra cô giữa phố, bạn tự sửa thành nhầm người cho sạch mắt. Huyền giúp bạn nhầm cho trọn.
+- **Tệp:** `T304_NGUOI_DAN_b85db9fd7a11.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phòng bệnh/phố → gương tập cười; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T305`
+- **Beat:** `SC18-VB256` · Cảnh 18
+- **Người nói:** BÀ CHỦ HÀ NỘI
+- **Lời:** Hồng, uống thuốc xong chưa? Khách quen tới rồi, cười lên, mắt cũng phải cười. Bệnh thì bệnh, nợ vẫn phải trả.
+- **Tệp:** `T305_BA_CHU_HA_NOI_933f76a29952.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phòng bệnh/phố → gương tập cười; Đều, lạnh, câu mệnh lệnh ngắn.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T306`
+- **Beat:** `SC18-VB257` · Cảnh 18
+- **Người nói:** HUYỀN
+- **Lời:** Dạ, em ra ngay. Bà cho em một phút dặm lại son.
+- **Tệp:** `T306_HUYEN_41a47b618829.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phòng bệnh/phố → gương tập cười; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T307`
+- **Beat:** `SC18-VB257` · Cảnh 18
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Huyền dặm son lên gương mặt còn sốt, tập cười bằng mắt trong gương. Nụ cười được, mắt vẫn mệt. Cô đứng dậy mở cửa ra phòng khách.
+- **Tệp:** `T307_NGUOI_DAN_741f77dee262.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phòng bệnh/phố → gương tập cười; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T308`
+- **Beat:** `SC18-VB258` · Cảnh 18
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Đêm ấy khách quen khen cô Hồng ngoan, biết nghe, cười đẹp. Không ai biết cô vừa sốt, vừa bị bạn cũ nhận ra rồi sửa thành nhầm người. Tan khách, Huyền lấy giấy bút ra. Cô sẽ viết hết đời mình, kể từ đầu, không cắt đoạn giữa rồi kết tội.
+- **Tệp:** `T308_NGUOI_DAN_9d0044a519df.wav`
+- **Pause sau T:** 1,6 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Phòng bệnh/phố → gương tập cười; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### Cảnh 19 — Áo trắng ngả vàng · T309–T318
+
+### `T309`
+- **Beat:** `SC19-VB259` · Cảnh 19
+- **Người nói:** DUYÊN
+- **Lời:** Chị Hồng, áo trắng này ngả vàng rồi, sao chị còn giữ? Mặc đi tiếp khách cũng không được, bán cũng chẳng ai mua.
+- **Tệp:** `T309_DUYEN_1be77d5201ea.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Sau nửa đêm lặng → quyết viết; Nhỏ, run vừa; cảnh chè chân thành.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T310`
+- **Beat:** `SC19-VB260` · Cảnh 19
+- **Người nói:** HUYỀN
+- **Lời:** Áo này mẹ chị gói cho ngày cưới. Trước đó chị mặc đi học. Có lần chị mơ mặc nó hôm trốn đi với anh Lưu. Giờ mặc không vừa nữa. Vứt thì không nỡ.
+- **Tệp:** `T310_HUYEN_4a38c9d188b5.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Sau nửa đêm lặng → quyết viết; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T311`
+- **Beat:** `SC19-VB261` · Cảnh 19
+- **Người nói:** DUYÊN
+- **Lời:** Anh Lưu là ai? Người trong cuốn sách mốc này à?
+- **Tệp:** `T311_DUYEN_041c0ccc97a7.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Sau nửa đêm lặng → quyết viết; Nhỏ, run vừa; cảnh chè chân thành.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T312`
+- **Beat:** `SC19-VB261` · Cảnh 19
+- **Người nói:** HUYỀN
+- **Lời:** Ừ. Anh ấy nghèo, ở trọ nhà chị để ôn thi. Chị hỏi vì sao cha có hai vợ, mẹ chỉ có một chồng, mẹ có buồn không. Mẹ bảo bao giờ lấy chồng khắc rõ. Anh Lưu là người đầu tiên hỏi lại: thế mẹ chị có buồn không?
+- **Tệp:** `T312_HUYEN_c549644a8e0a.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Sau nửa đêm lặng → quyết viết; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T313`
+- **Beat:** `SC19-VB262` · Cảnh 19
+- **Người nói:** DUYÊN
+- **Lời:** Thế bây giờ chị rõ chưa?
+- **Tệp:** `T313_DUYEN_e98e70126aed.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Sau nửa đêm lặng → quyết viết; Nhỏ, run vừa; cảnh chè chân thành.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T314`
+- **Beat:** `SC19-VB262` · Cảnh 19
+- **Người nói:** HUYỀN
+- **Lời:** Rõ rồi. Mẹ buồn, nhưng không được phép nói ra. Chị cũng buồn, nên mới phải viết ra. Không viết, người ta chỉ nhớ cô Hồng trong sổ nợ thôi.
+- **Tệp:** `T314_HUYEN_d934bf643ba0.wav`
+- **Pause sau T:** 1,2 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Sau nửa đêm lặng → quyết viết; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T315`
+- **Beat:** `SC19-VB263` · Cảnh 19
+- **Người nói:** BÀ CHỦ HÀ NỘI
+- **Lời:** Hồng, đêm nay tiền phòng, tiền cơm, tiền dầu đèn cộng thêm một đồng rưỡi. Nợ còn ba mươi bốn đồng. Vòng ngọc tôi vẫn giữ làm tin, khi nào hết nợ tôi trả.
+- **Tệp:** `T315_BA_CHU_HA_NOI_98b96737fccb.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Sau nửa đêm lặng → quyết viết; Đều, lạnh, câu mệnh lệnh ngắn.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T316`
+- **Beat:** `SC19-VB264` · Cảnh 19
+- **Người nói:** HUYỀN
+- **Lời:** Bà cứ ghi vào sổ. Đôi giày dưới gầm giường mòn gót rồi, tôi vẫn không bỏ. Nó là thứ đầu tiên tôi tự chọn.
+- **Tệp:** `T316_HUYEN_b104804679a5.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Sau nửa đêm lặng → quyết viết; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T317`
+- **Beat:** `SC19-VB265` · Cảnh 19
+- **Người nói:** BÀ CHỦ HÀ NỘI
+- **Lời:** Nhớ tên thật thì tốt, nhưng ra phòng khách vẫn là Hồng. Khách quen mai lại hỏi cô Hồng ngoan, biết nghe, cười bằng mắt. Cô ngủ sớm đi, mai còn tiếp khách.
+- **Tệp:** `T317_BA_CHU_HA_NOI_21e8fcc8c1f1.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Sau nửa đêm lặng → quyết viết; Đều, lạnh, câu mệnh lệnh ngắn.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T318`
+- **Beat:** `SC19-VB266` · Cảnh 19
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Trong sổ nợ, cô là Hồng, nợ ba mươi bốn đồng. Trong rương, cuốn nhật ký vẫn ghi tên Huyền. Đêm ấy, sau khi khách về hết, cô mở những trang còn trống và bắt đầu viết kể từ đầu.
+- **Tệp:** `T318_NGUOI_DAN_3f32703c0a9f.wav`
+- **Pause sau T:** 1,6 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Sau nửa đêm lặng → quyết viết; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### Cảnh 20 — Mười bảy đêm viết tên thật · T319–T331
+
+### `T319`
+- **Beat:** `SC20-VB267` · Cảnh 20
+- **Người nói:** HUYỀN · ĐỌC NHẬT KÝ
+- **Lời:** Tôi tên là Huyền. Tôi viết tên thật, lần này thôi. Trong sổ nợ người ta gọi tôi là Hồng. Ngoài phố, bạn cũ gặp tôi cũng tự sửa thành nhầm người. Nếu cuốn nhật ký này cũng ghi tên Hồng, đời tôi sẽ không còn chỗ nào là thật nữa.
+- **Tệp:** `T319_HUYEN_DOC_NHAT_KY_91673166f3a1.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đèn dầu/montage → bình minh ra phòng khách; Chậm, rõ, nghỉ theo dấu câu; nhấn tên thật/kể từ đầu. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T320`
+- **Beat:** `SC20-VB268` · Cảnh 20
+- **Người nói:** HUYỀN · ĐỌC NHẬT KÝ
+- **Lời:** Đêm mưa với anh Lưu, tôi bỏ trống một trang. Chuyện ấy thuộc về riêng tôi, tôi không viết chi tiết, cũng không xin ai tha thứ. Đêm đầu tiên ở nhà chứa, tôi viết một dòng: hôm nay tôi không soi gương. Bây giờ tôi viết lại theo thứ tự, từ câu hỏi trẻ con về điều người lớn giấu sau cánh cửa buồng, từ đôi đũa của mẹ dừng giữa chừng, từ câu cha bảo ăn đi.
+- **Tệp:** `T320_HUYEN_DOC_NHAT_KY_fc48da337539.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đèn dầu/montage → bình minh ra phòng khách; Chậm, rõ, nghỉ theo dấu câu; nhấn tên thật/kể từ đầu. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T321`
+- **Beat:** `SC20-VB269` · Cảnh 20
+- **Người nói:** BÀ CHỦ HÀ NỘI
+- **Lời:** Hồng viết gì mà đêm nào cũng đốt dầu thế? Tiền dầu tôi ghi vào sổ rồi đấy. Viết ít thôi, mai khách quen hỏi cô Hồng, mắt thâm là khách chê.
+- **Tệp:** `T321_BA_CHU_HA_NOI_652a068508a4.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đèn dầu/montage → bình minh ra phòng khách; Đều, lạnh, câu mệnh lệnh ngắn.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T322`
+- **Beat:** `SC20-VB270` · Cảnh 20
+- **Người nói:** HUYỀN
+- **Lời:** Bà cứ ghi tiền dầu vào sổ. Tôi viết mười bảy đêm, nợ thêm mười bảy lần tiền dầu. Nhưng nếu không viết, đời tôi chỉ còn ba mươi mấy đồng nợ và một cái tên giả. Tôi muốn có một nơi ghi đúng tên mình, đúng chuyện mình, kể cả những chỗ tôi sai.
+- **Tệp:** `T322_HUYEN_0bc1d2f07a82.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đèn dầu/montage → bình minh ra phòng khách; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T323`
+- **Beat:** `SC20-VB271` · Cảnh 20
+- **Người nói:** DUYÊN
+- **Lời:** Chị viết cho ai đọc? Ở đây ai cũng chỉ gọi chị là Hồng. Ai chịu đọc hết đời chị nữa?
+- **Tệp:** `T323_DUYEN_c74b7f795bbf.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đèn dầu/montage → bình minh ra phòng khách; Nhỏ, run vừa; cảnh chè chân thành.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T324`
+- **Beat:** `SC20-VB272` · Cảnh 20
+- **Người nói:** HUYỀN
+- **Lời:** Chị viết cho người nào sau này gặp một đứa con gái hỏi câu thật mà bị bảo lớn lên khắc rõ. Chị viết cho mẹ chị, người buồn cả đời mà không được phép nói ra. Chị viết cho chính chị, để nhớ mình không sinh ra với cái tên Hồng.
+- **Tệp:** `T324_HUYEN_573e8bee4d9e.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đèn dầu/montage → bình minh ra phòng khách; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T325`
+- **Beat:** `SC20-VB273` · Cảnh 20
+- **Người nói:** HUYỀN · ĐỌC NHẬT KÝ
+- **Lời:** Xin cứ hỏi. Xin nghe con mình nói hết một câu. Đừng dạy con gái phải xấu hổ vì tò mò, rồi bỏ mặc nó tự đoán điều người lớn giấu sau cánh cửa buồng. Đừng gả nó cho một người đàn ông chỉ biết khoe nó đẹp, khêu dậy ham muốn rồi quay lưng bỏ mặc. Đừng gọi nó là hư khi nó đi tìm một người chịu nhìn nó như đàn bà, rồi kết tội nó một mình khi người ấy bỏ nó giữa sân ga.
+- **Tệp:** `T325_HUYEN_DOC_NHAT_KY_b375dccd1019.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đèn dầu/montage → bình minh ra phòng khách; Chậm, rõ, nghỉ theo dấu câu; nhấn tên thật/kể từ đầu. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T326`
+- **Beat:** `SC20-VB274` · Cảnh 20
+- **Người nói:** HUYỀN · ĐỌC NHẬT KÝ
+- **Lời:** Tôi không xin thương hại. Kể cả những chỗ tôi sai, đừng sửa giúp tôi. Tôi đã tự chọn, tự bước qua, tự đứng trước tủ gương để Tân nhìn, tự kéo rương ra ga, tự bán hồi môn vào Sài Gòn, tự ghi tên Hồng vào sổ nợ. Tôi sai nhiều chỗ. Nhưng tôi không sinh ra để người ta cắt lấy đoạn giữa rồi kết tội. Muốn hiểu tôi, hãy đọc kể từ đầu.
+- **Tệp:** `T326_HUYEN_DOC_NHAT_KY_42e5e3d680f5.wav`
+- **Pause sau T:** 1,2 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đèn dầu/montage → bình minh ra phòng khách; Chậm, rõ, nghỉ theo dấu câu; nhấn tên thật/kể từ đầu. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-A; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T327`
+- **Beat:** `SC20-VB275` · Cảnh 20
+- **Người nói:** DUYÊN
+- **Lời:** Chị viết xong rồi, chị đưa cho ai? Bà chủ có cho chị gửi đi không? Ai chịu đọc hết?
+- **Tệp:** `T327_DUYEN_46281c9ff92f.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đèn dầu/montage → bình minh ra phòng khách; Nhỏ, run vừa; cảnh chè chân thành.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T328`
+- **Beat:** `SC20-VB276` · Cảnh 20
+- **Người nói:** HUYỀN
+- **Lời:** Chị chưa biết. Có thể một người đàn ông tử tế nào đó bước vào đây, miệng nói đi xem trình độ mãi dâm, chân thì tìm thú nguyệt hoa. Nếu anh ta còn biết xấu hổ, chị sẽ đặt cuốn nhật ký trước mặt anh ta và nói: đừng kết tội em khi chưa đọc hết.
+- **Tệp:** `T328_HUYEN_ea3e7bf72ea5.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đèn dầu/montage → bình minh ra phòng khách; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T329`
+- **Beat:** `SC20-VB277` · Cảnh 20
+- **Người nói:** BÀ CHỦ HÀ NỘI
+- **Lời:** Hồng đâu? Khách quen tới rồi. Cười lên, mắt cũng phải cười. Đêm qua viết lách gì thì để sau, ra tiếp khách đã.
+- **Tệp:** `T329_BA_CHU_HA_NOI_5f0b41f9fe59.wav`
+- **Pause sau T:** 0,45 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đèn dầu/montage → bình minh ra phòng khách; Đều, lạnh, câu mệnh lệnh ngắn.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T330`
+- **Beat:** `SC20-VB278` · Cảnh 20
+- **Người nói:** HUYỀN
+- **Lời:** Dạ, em ra ngay. Bà ghi tiền dầu đêm qua vào sổ chưa? Ghi đủ mười bảy đêm nhé, đừng thiếu. Cuốn nhật ký này đắt lắm, nó tốn của em mười bảy đêm tiền dầu và cả một đời tên thật.
+- **Tệp:** `T330_HUYEN_f6cc8c4d8a0a.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đèn dầu/montage → bình minh ra phòng khách; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T331`
+- **Beat:** `SC20-VB279` · Cảnh 20
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Huyền bước ra phòng khách, cười bằng mắt như bà chủ dạy, khách quen khen cô Hồng ngoan, biết nghe. Không ai biết trong rương dưới gầm giường, cuốn nhật ký đã viết xong mười bảy đêm, bắt đầu bằng tên thật và kết bằng một lời dặn: kể từ đầu, đừng cắt lấy đoạn giữa rồi kết tội tôi. Chỉ còn chờ một người đàn ông tử tế bước vào đây, đủ xấu hổ để cầm lấy cuốn nhật ký ấy và đọc hết.
+- **Tệp:** `T331_NGUOI_DAN_1d39cd5b80eb.wav`
+- **Pause sau T:** 1,6 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Đèn dầu/montage → bình minh ra phòng khách; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-SCENE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### Cảnh 21 — Người đàn ông tử tế quá mười giờ · T332–T342
+
+### `T332`
+- **Beat:** `SC21-VB280` · Cảnh 21
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Đó là cuốn nhật ký đêm ấy Huyền đặt thẳng vào tay tôi. Tay cô run, nhưng mắt thì khô ráo. Quý đứng lặng bên cạnh, chiếc mũ vẫn nằm dưới đất từ lúc anh nhận ra cô. Đồng hồ trên tường đã quá mười giờ, giờ vợ tôi dặn phải về, giờ Quý đã vâng ngay từ đầu buổi tối.
+- **Tệp:** `T332_NGUOI_DAN_6df13b0c4b89.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Khung cuối ráo mắt; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T333`
+- **Beat:** `SC21-VB281` · Cảnh 21
+- **Người nói:** HUYỀN
+- **Lời:** Anh cầm lấy. Đừng thương hại tôi, thương hại thì ai cho cũng được.
+- **Tệp:** `T333_HUYEN_e30b92095409.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Khung cuối ráo mắt; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T334`
+- **Beat:** `SC21-VB282` · Cảnh 21
+- **Người nói:** HUYỀN
+- **Lời:** Chỉ xin kể cho đúng: tôi không sinh ra đã thế này.
+- **Tệp:** `T334_HUYEN_7445f31c5d65.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Khung cuối ráo mắt; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T335`
+- **Beat:** `SC21-VB282` · Cảnh 21
+- **Người nói:** HUYỀN
+- **Lời:** Kể cả những chỗ tôi sai. Đừng sửa giúp tôi.
+- **Tệp:** `T335_HUYEN_4d3a059070c9.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Khung cuối ráo mắt; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T336`
+- **Beat:** `SC21-VB283` · Cảnh 21
+- **Người nói:** QUÝ
+- **Lời:** Huyền... bài thơ tám khổ ngày xưa anh viết tặng em. Anh vẫn kẹp trong sổ tay, đổi mấy cuốn sổ lại kẹp sang cuốn mới. Anh chưa dám đưa, sợ đưa rồi vỡ mộng.
+- **Tệp:** `T336_QUY_964dd2bc811a.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Khung cuối ráo mắt; Nghiêm trang quá mức ở hài; khung cuối nghẹn, ít chữ.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T337`
+- **Beat:** `SC21-VB284` · Cảnh 21
+- **Người nói:** QUÝ
+- **Lời:** Ngày xưa anh chỉ biết yêu một Nàng Thơ trong thơ của anh. Anh chưa một lần hỏi em đang nghĩ gì.
+- **Tệp:** `T337_QUY_d047f9dc16db.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Khung cuối ráo mắt; Nghiêm trang quá mức ở hài; khung cuối nghẹn, ít chữ.
+- **Priority/QC:** TEST-RESERVE; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T338`
+- **Beat:** `SC21-VB285` · Cảnh 21
+- **Người nói:** HUYỀN
+- **Lời:** Hôm nay anh hỏi được rồi đấy. Muộn thôi.
+- **Tệp:** `T338_HUYEN_9d28fd19a602.wav`
+- **Pause sau T:** 1,2 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Khung cuối ráo mắt; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T339`
+- **Beat:** `SC21-VB285` · Cảnh 21
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Còn tôi, miệng nói rủ Quý đi xem trình độ mãi dâm của Hà Nội văn minh, chân thì tìm thú nguyệt hoa. Vợ tôi ở nhà dặn mười giờ về, tôi ngồi quá mười giờ trong phòng đèn đỏ, cầm nhật ký của một người đàn bà mà cả nhà, cả chồng, cả nhân tình chưa từng hỏi cô muốn gì. Hai người đàn ông tử tế chúng tôi, một người yêu Nàng Thơ trong thơ, một người yêu câu chuyện hay để viết, đều đến muộn theo cách của mình.
+- **Tệp:** `T339_NGUOI_DAN_ef50fb99c5b6.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Khung cuối ráo mắt; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T340`
+- **Beat:** `SC21-VB286` · Cảnh 21
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Huyền, đọc hết cuốn nhật ký này, tôi phải chọn lỗi ở em, hay ở những người chỉ dạy em sợ hãi mà không dạy em hiểu?
+- **Tệp:** `T340_NGUOI_DAN_3e90e7b1d9ad.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Khung cuối ráo mắt; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T341`
+- **Beat:** `SC21-VB287` · Cảnh 21
+- **Người nói:** HUYỀN
+- **Lời:** Anh đừng chọn một người cho dễ kết tội. Đọc hết rồi tự hỏi ai đã không nghe ai, ai đã dùng ai, ai đã bỏ ai giữa sân ga, ai đã ghi tên ai vào sổ nợ. Em sai phần của em. Nhưng em không sinh ra là cô Hồng. Em tên là Huyền.
+- **Tệp:** `T341_HUYEN_086e80ce6a66.wav`
+- **Pause sau T:** 1,2 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Khung cuối ráo mắt; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T342`
+- **Beat:** `SC21-VB288` · Cảnh 21
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Quý gấp bài thơ tám khổ lại, kẹp vào trang cuối sổ tay, vẫn không nhặt chiếc mũ dưới đất. Tôi ôm cuốn nhật ký bằng cả hai tay. Huyền đứng trong ánh đèn đỏ, đẹp, mệt, mắt khô, không xin thương hại, không xin sửa giúp những chỗ sai. Cô chỉ dặn một điều ở trang cuối, điều mà cả đời cô chưa từng được ai làm cho mình: nghe hết câu, đọc hết chuyện, rồi hãy kết tội.
+- **Tệp:** `T342_NGUOI_DAN_4a5b037764c1.wav`
+- **Pause sau T:** 1,6 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Khung cuối ráo mắt; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### Cảnh 22 — Bình minh người lương thiện · T343–T348
+
+### `T343`
+- **Beat:** `SC22-VB289` · Cảnh 22
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Cánh cửa gỗ khép lại sau lưng chúng tôi. Ánh đèn đỏ vẫn hắt ra mặt đường ướt. Huyền ở lại bên trong.
+- **Tệp:** `T343_NGUOI_DAN_4a3736725959.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Bình minh lạnh → câu hỏi → màn đen/credits; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T344`
+- **Beat:** `SC22-VB290` · Cảnh 22
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Về đến nhà, vợ tôi đã ngủ. Tôi mở tới dòng chữ cuối cùng Huyền để lại ở trang sau cuốn nhật ký.
+- **Tệp:** `T344_NGUOI_DAN_6095480c73a5.wav`
+- **Pause sau T:** 0,65 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Bình minh lạnh → câu hỏi → màn đen/credits; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T345`
+- **Beat:** `SC22-VB291` · Cảnh 22
+- **Người nói:** HUYỀN · ĐỌC NHẬT KÝ
+- **Lời:** Kể từ đầu. Đừng cắt lấy đoạn giữa rồi kết tội tôi.
+- **Tệp:** `T345_HUYEN_DOC_NHAT_KY_b6b9018ea142.wav`
+- **Pause sau T:** 1,6 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Bình minh lạnh → câu hỏi → màn đen/credits; Chậm, rõ, nghỉ theo dấu câu; nhấn tên thật/kể từ đầu.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T346`
+- **Beat:** `SC22-VB292` · Cảnh 22
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Ngoài phố trời vừa hửng sáng. Xe kéo lại chạy, hàng phở lại mở. Những người lương thiện trở về với công việc lương thiện, những người đạo đức giả trở về với lời giảng đạo đức. Hà Nội bắt đầu một ngày sạch sẽ, như thể đêm qua chẳng có chuyện gì.
+- **Tệp:** `T346_NGUOI_DAN_d2815ac78f6c.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Bình minh lạnh → câu hỏi → màn đen/credits; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T347`
+- **Beat:** `SC22-VB293` · Cảnh 22
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Tôi chỉ hỏi bạn một câu, và xin đừng vội trả lời là Huyền. Trong câu chuyện này, chỉ cần một người làm khác đi: mẹ trả lời con gái thay vì bảo lớn lên khắc rõ; cha hỏi con có muốn lấy chồng không thay vì bảo ăn đi; Kim nhìn vợ như một người đàn bà thay vì mặt mũi của mình; Tân giữ lời hứa ngoài sân ga sáng rõ thay vì chỉ yêu trong xe tối; Quý hỏi Huyền đang nghĩ gì thay vì yêu Nàng Thơ trong thơ; hay tôi, khi bước vào căn phòng ấy, chịu nhìn Huyền như một con người thay vì chỉ nhìn thấy một câu chuyện đáng đem về viết. Bạn chọn khoảnh khắc nào? Và quan trọng hơn: ngoài đời, bạn đã từng đứng ở khoảnh khắc ấy chưa, rồi cũng im lặng, cũng quay lưng, cũng bảo người ta lớn lên khắc rõ? Viết cho tôi ở phần bình luận. Kể cả khi bạn nghĩ lỗi có một phần của Huyền. Nhưng trước khi kết tội cô ấy, hãy kể từ đầu, và kể cả phần của chính mình.
+- **Tệp:** `T347_NGUOI_DAN_15aaf903e7e3.wav`
+- **Pause sau T:** 2,0 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Bình minh lạnh → câu hỏi → màn đen/credits; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm. LONG-T: Scratch/QC đặc biệt, kiểm stitching/refresh hình.
+- **Priority/QC:** TEST-A; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+### `T348`
+- **Beat:** `SC22-VB294` · Cảnh 22
+- **Người nói:** NGƯỜI DẪN
+- **Lời:** Kể lại theo tiểu thuyết *Làm Đĩ* của nhà văn Vũ Trọng Phụng, đăng dài kỳ năm một chín ba sáu, in sách năm một chín ba chín. Nathan Không Ngây Thơ. Không ngây thơ về con người.
+- **Tệp:** `T348_NGUOI_DAN_722b50d5e95e.wav`
+- **Pause sau T:** 0,85 s (ngoài TTS text)
+- **Chỉ dẫn sắc thái:** Bình minh lạnh → câu hỏi → màn đen/credits; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **Priority/QC:** FULL; đúng text/speaker/hash, nghe phát âm/nhịp, không đọc chỉ dẫn.
+
+---
+
+## 4. Khối TTS theo cảnh/beat — Eleven v4 Audio Tags
+
+- Mỗi T một khung `text` riêng, dòng trên khung ghi **basename** đúng `expected_voice_file` manifest (thư mục đích theo output convention §1: `voice/locked-2026-12-24/<SPEAKER_SLUG>/`). Tag nếu có nằm đầu khung và thuộc allowlist §1; bóc tag + hoàn phiên âm §2 phải khớp §3b/script khóa AA-22.
+- Chỉ dẫn diễn xuất/âm nền nằm ngoài khung. Không SFX, stage cue, pause tag, SSML trong khung.
+- Câu Pháp được phiên âm Việt trong payload theo §2; §3b và phụ đề giữ dạng gốc.
+
+### Cảnh 01 — Hai người đàn ông tử tế · T001–T015 · 679 từ · ~4:42 @150wpm+pause
+- **Chỉ dẫn giọng AI / Diễn xuất:** Hai người đàn ông tử tế có dám nghe hết không? Hài xin phép → hẫng gặp Huyền → trao nhật ký. Không narrator cười hộ; hook sạch.
+- **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-91 room tone nhà tối; SFX-96 jazz/hát muffled phố đèn đỏ; diegetic: Jazz/hát muffled qua vách phố đèn đỏ (SFX-96); score: Score rất mỏng, rút khi Huyền xuất hiện.
+
+#### Beat `SC01-VB001`
+
+**`T001`** (HUYỀN) -> `T001_HUYEN_43fb58f006a6.wav` *([sober])* 
 ```text
-Đừng kết tội em khi chưa đọc hết. Đó là câu đầu tiên Huyền nói với chúng tôi, trong căn phòng ngập ánh đèn đỏ, áo dài ôm eo, son đỏ, ánh mắt khô và thẳng đến mức Quý đánh rơi cả chiếc mũ.
+[sober] Đừng kết tội em khi chưa đọc hết.
 ```
-**`T002`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,6 s) -> `voice/T002_narrator_sc01.wav`
+
+**`T002`** (NGƯỜI DẪN) -> `T002_NGUOI_DAN_8722ff8a5aee.wav` *([thoughtful])* 
 ```text
-[measured] Đây là cuốn nhật ký một cô gái nhà lành viết ở một ngôi nhà trên phố đèn đỏ. Đọc hết, bạn sẽ phải chọn: lỗi ở cô ấy, hay ở tất cả những người từng dạy cô ấy phải ngoan?
+[thoughtful] Đó là câu Huyền nói khi đặt nhật ký lên bàn trong phòng đèn đỏ. Tôi chưa đọc hết ngay đêm ấy; chuyện này kể sau khi tôi đọc trọn nhật ký. Đời cô bắt đầu từ câu hỏi trẻ con về điều người lớn giấu sau cánh cửa buồng. Họ không trả lời, chỉ mắng, dạy cô xấu hổ vì tò mò. Lúc ấy tôi cứ tưởng đọc hết là chọn được một bên để kết tội: Huyền, hay những người chỉ dạy cô sợ hãi mà không dạy cô hiểu, kể cả hai người đàn ông trước mặt cô. Muốn biết vì sao câu hỏi ấy sai, phải kể từ đầu.
 ```
-**`T003`** (`QUÝ` · THOẠI · 3/3 · nghỉ 0,45 s) -> `voice/T003_quy_sc01.wav`
+
+#### Beat `SC01-VB002`
+
+**`T003`** (NGƯỜI DẪN) -> `T003_NGUOI_DAN_1754a6f81d80.wav` *([dryly])* 
+```text
+[dryly] Chừng một giờ trước, khoảng tám giờ tối, Quý còn ngồi trong nhà tôi, thở dài như một nhà mô phạm bị đời bắt nạt. Vợ tôi ở dưới bếp. Tôi rủ anh đi chơi. Đi chơi nhé? Tửu, sắc, yên, đổ. Quý trợn mắt nhìn tôi như tôi vừa đề nghị đốt trường học.
+```
+
+#### Beat `SC01-VB003`
+
+**`T004`** (QUÝ) -> `T004_QUY_bcfd46f3e81b.wav` *([measured])* 
+```text
+[measured] Tối bất khả! Mày phải biết chứ, tao bây giờ ít ra cũng là một nhà mô phạm hẳn hoi rồi.
+```
+
+#### Beat `SC01-VB004`
+
+**`T005`** (NGƯỜI DẪN) -> `T005_NGUOI_DAN_fbbcbd2dda2c.wav`
+```text
+Tôi đáp ngay: ông ghét nhất những quân đạo đức giả. Quý im một lúc, rồi xuống bếp xin phép vợ tôi cho hai đứa đi chơi phiếm. Anh rất có nguyên tắc: trước khi làm một việc không đứng đắn, nhất thiết phải xin phép cho đứng đắn đã.
+```
+
+#### Beat `SC01-VB005`
+
+**`T006`** (VỢ NGƯỜI KỂ) -> `T006_VO_NGUOI_KE_737028acbcdc.wav`
+```text
+Đi thì đi, nhưng mười giờ phải về đấy. Đừng có la cà.
+```
+
+#### Beat `SC01-VB006`
+
+**`T007`** (NGƯỜI DẪN) -> `T007_NGUOI_DAN_10368895f713.wav` *([dryly])* 
+```text
+[dryly] Quý vâng ngay: “Mười giờ thì mười giờ. Đi chơi phiếm chứ có đi làm điều gì thất đức đâu!” Đạo đức anh rất nghiêm: vợ tôi bảo mười giờ thì nhớ, vợ con ở thượng du thì tạm quên. Tôi bỏ học sớm, lăn vào nghề văn, đã có vợ. Quý hơn Huyền ba tuổi, học sư phạm, dạy ở thượng du, bị cha bắt lấy vợ, có hai con gái; đợt này về Hà Nội ít hôm. Miệng mô phạm, chân theo tôi xem Hà Nội văn minh. Nói sang là quan sát xã hội; nói thật là xem trình độ mãi dâm.
+```
+
+#### Beat `SC01-VB007`
+
+**`T008`** (QUÝ) -> `T008_QUY_46e685a55c13.wav`
+```text
+Hay thôi mày ạ. Vợ tao mà biết tao vào đây thì chết.
+```
+
+#### Beat `SC01-VB008`
+
+**`T009`** (NGƯỜI DẪN) -> `T009_NGUOI_DAN_3933fb3826fb.wav` *([dryly])* 
+```text
+[dryly] Tôi bảo vợ mày ở thượng du. Vợ tao mới là người hẹn mười giờ. Rồi tôi đẩy cửa bước vào, chủ động xin bà chủ cho gặp một cô. Quý đi sau, mặt nghiêm như sắp dự hội đồng kỷ luật. Đừng rửa chúng tôi thành hai nhà quan sát vô tội. Chúng tôi đến đây vì muốn đến. Chỉ khác nhau ở chỗ tôi dám nhận, còn Quý thì cần một cái nhãn đạo đức để che mặt.
+```
+
+#### Beat `SC01-VB009`
+
+**`T010`** (QUÝ) -> `T010_QUY_7fa242ea3fbf.wav`
 ```text
 Huyền?
 ```
-**`T004`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,85 s) -> `voice/T004_narrator_sc01.wav`
+
+**`T011`** (NGƯỜI DẪN) -> `T011_NGUOI_DAN_833c027bb89c.wav`
 ```text
-[sober] Người đứng dưới ánh đèn đỏ là Huyền — con gái ông phán, Nàng Thơ của cả trường năm nào. Hà Nội những năm một chín ba mươi, thời Pháp thuộc.
+Quý gọi tên cô như gọi một người đã chết. Gần sáu năm sau sân trường, Huyền hai mươi hai tuổi, Quý hai mươi lăm. Ngày ấy anh học lớp trên, hơn cô ba tuổi; giờ anh là thầy giáo có vợ con, đang đứng trong căn phòng này, nên không dám cúi xuống nhặt chiếc mũ của mình. Nhặt mũ thì phải thừa nhận mình đang ở đây.
 ```
 
-### `SC-02` — Thẻ câu hỏi · `T005–T009`
-- **Đạo diễn giọng:** Đối đáp ngắn, người dẫn hạ nhịp ở T009.
-- **Cấm lặp:** Không diễn mệt bằng thở dài; tên tác phẩm đọc như dữ kiện.
-**`T005`** (`QUÝ` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T005_quy_sc02.wav`
+#### Beat `SC01-VB010`
+
+**`T012`** (HUYỀN) -> `T012_HUYEN_0b9b611231c7.wav`
 ```text
-Là em thật sao? Sao em lại ở chỗ này?
-```
-**`T006`** (`HUYỀN` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T006_huyen_sc02.wav`
-```text
-Phấn son dày thế này mà anh còn nhận ra. Anh nhìn em kỹ thế, ngày xưa cũng vậy.
-```
-**`T007`** (`QUÝ` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T007_quy_sc02.wav`
-```text
-Ai đã đẩy em ra nông nỗi này?
-```
-**`T008`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T008_narrator_sc02.wav`
-```text
-Quý hỏi như thể chỉ có một thủ phạm. Huyền không đáp. Cô quay vào trong, đặt lên bàn một cuốn nhật ký đã sờn gáy.
-```
-**`T009`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T009_narrator_sc02.wav`
-```text
-Cả câu chuyện đời cô nằm trong đó — cũng chính là cuốn tiểu thuyết Làm Đĩ mà nhà văn Vũ Trọng Phụng đăng báo năm một chín ba sáu, in sách năm một chín ba chín.
+Bà chủ bảo anh viết báo. Anh vẫn tin đàn bà chỉ đáng trọng khi không ai biết cô ta đã từng muốn gì, phải không?
 ```
 
-### `SC-03` — Nàng Thơ trường học · `T010–T016`
-- **Đạo diễn giọng:** Ấm, trêu Quý tỉnh bơ; T011 close-mic khô, T012 hứa bà chủ trả lời thay mẹ.
-- **Cấm lặp:** Hài ở người dẫn, không cười vào Huyền học trò.
-**`T010`** (`HUYỀN` · THOẠI · 1/3 · nghỉ 0,6 s) -> `voice/T010_huyen_sc03.wav`
+#### Beat `SC01-VB011`
+
+**`T013`** (HUYỀN) -> `T013_HUYEN_d4e67224d4bf.wav`
 ```text
-[measured] Muốn biết vì sao, thì đọc từ đầu. Đừng cắt lấy đoạn giữa rồi kết tội em.
-```
-**`T011`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,85 s) -> `voice/T011_narrator_sc03.wav`
-```text
-[measured] Này, dừng lại một chút — bạn có thấy câu đó quen không? Bây giờ cũng thế thôi: một nửa sự thật chỉ đủ để ta yên tâm phán xét, chứ chưa bao giờ là sự thật.
-```
-**`T012`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T012_narrator_sc03.wav`
-```text
-[measured] Vậy thì đừng đọc từ đoạn giữa nữa. Lật lại trang đầu tiên — Huyền của những năm áo dài trắng đi học.
-```
-**`T013`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T013_narrator_sc03.wav`
-```text
-[dryly] Cả lớp năm ấy có một quy luật ngầm: Huyền cứ ngẩng lên là mấy ông bàn sau tự động biến thành thi sĩ. Simp từ thời chưa có chữ simp.
-```
-**`T014`** (`QUÝ` · THOẠI · 3/3 · nghỉ 0,45 s) -> `voice/T014_quy_sc03.wav`
-```text
-Mày thấy không, tao mới làm tặng cô ấy bài thơ tám khổ.
-```
-**`T015`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,45 s) -> `voice/T015_narrator_sc03.wav`
-```text
-[dryly] Bài thơ tám khổ đó Quý cất kỹ tới tận cuối năm, không dám đưa. Nó bảo đấy là manifest. Manifest kiểu gì mà người ta còn chưa biết mình tồn tại.
-```
-**`T016`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T016_narrator_sc03.wav`
-```text
-Cả trường giữ hình ảnh Huyền y như thế: gọn gàng, sạch sẽ, không một vết xước. Cho tới khi cô tan học và bước chân về nhà.
+Anh Quý biết em ngày xưa, nên càng dễ kết tội em hôm nay.
 ```
 
-### `SC-04` — Nhà ông phán · `T017–T020`
-- **Đạo diễn giọng:** Deadpan nhẹ, nhấn vật chứng hơn tính từ.
-- **Cấm lặp:** Không giảng thuật ngữ; để chi tiết tự tố.
-**`T017`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T017_narrator_sc04.wav`
+#### Beat `SC01-VB012`
+
+**`T014`** (HUYỀN) -> `T014_HUYEN_7f20bb76f7f4.wav`
 ```text
-Mở cửa nhà ra, thứ đầu tiên đập vào mắt không phải sự bình yên — mà là bộ vét thẳng tắp như thước kẻ của cha cô.
-```
-**`T018`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,45 s) -> `voice/T018_narrator_sc04.wav`
-```text
-Ông là ông phán, viên chức người Việt làm giấy tờ cho sở Pháp, lương cao, đi đâu cũng chỉn chu từ cổ áo tới gót giày.
-```
-**`T019`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,45 s) -> `voice/T019_narrator_sc04.wav`
-```text
-Chỉ có điều thời ấy, đàn ông có tiền vẫn được cưới thêm vợ lẽ công khai. Nên trong chính ngôi nhà này có tới hai người đàn bà: mẹ Huyền là vợ cả giữ lễ giáo, còn bà hai là vợ bé được ông cưng như khách quý.
-```
-**`T020`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,85 s) -> `voice/T020_narrator_sc04.wav`
-```text
-Người ta gọi đó là cảnh Âu hóa nửa mùa — ngoài cổng sáng đèn điện, đồ Tây, nhưng sau cánh cửa vẫn nguyên nếp gia trưởng cũ. Lớn lên giữa hai mặt ấy, Huyền bắt đầu thắc mắc, và người đầu tiên cô hỏi là mẹ.
+Anh cầm lấy, đọc từ đầu. Em không xin anh thương. Em chỉ không để anh viết về một người đàn bà như thể cô ta sinh ra chỉ để được tha thứ.
 ```
 
-### `SC-05` — Câu hỏi bị gạt · `T021–T027`
-- **Đạo diễn giọng:** Huyền trong trẻo; mẹ nén, câu gạt cụt và lạnh.
-- **Cấm lặp:** Không diễn mẹ ác; sợ nằm trong tay, không trong quát.
-**`T021`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T021_narrator_sc05.wav`
+#### Beat `SC01-VB013`
+
+**`T015`** (NGƯỜI DẪN) -> `T015_NGUOI_DAN_ffa6f565007f.wav` *([dryly])* 
 ```text
-Chiều hôm ấy, nắng nghiêng qua khung cửa gỗ. Mẹ Huyền ngồi cúi đầu khâu áo, mũi kim đều tăm tắp. Huyền ngồi cạnh mẹ, ngập ngừng rồi buột miệng hỏi đúng điều cả nhà luôn né tránh.
+[dryly] Trong phòng đêm ấy không có tiểu thuyết nào, chỉ có nhật ký một người đàn bà tự viết lại đời mình. Nhật ký là của Huyền. Những điều cô không tận mắt thấy, tôi dựng lại từ lời những người còn sống kể sau này. Có những khoảng trống, ngay cả nhật ký cũng không lấp được. Đó là *Làm Đĩ* của Vũ Trọng Phụng, đăng báo năm 1936, in sách năm 1939. Tôi mở trang đầu.
 ```
-**`T022`** (`HUYỀN` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T022_huyen_sc05.wav`
+
+### Cảnh 02 — Câu hỏi không ai trả lời · T016–T029 · 324 từ · ~2:17 @150wpm+pause
+- **Chỉ dẫn giọng AI / Diễn xuất:** Điều người lớn giấu sau cửa buồng là gì? Tò mò trong trẻo → bị gạt. Huyền 16 không sexy; Quý không tỏ tình thành công.
+- **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-95 sân trường/lớp học; SFX-91 room tone nhà; diegetic: Không nhạc diegetic; chuông trường xa nếu có asset sẵn; score: Score sáng mỏng, tắt ở câu hỏi mẹ.
+
+#### Beat `SC02-VB014`
+
+**`T016`** (NGƯỜI DẪN) -> `T016_NGUOI_DAN_52455be69fdb.wav` *([thoughtful])* 
+```text
+[thoughtful] Trang nhật ký mở ra một sân trường. Huyền mười sáu tuổi, áo dài trắng, tóc đen dài xõa xuống lưng, cặp sách ôm trước ngực như một tấm khiên. Ở trường, thầy dạy lễ nghĩa rất kỹ: con gái phải ngoan, phải nhường, phải xấu hổ đúng chỗ. Chỉ có một điều không sách nào dạy: sau cánh cửa buồng, khi đèn đã tắt, người lớn làm gì với nhau.
+```
+
+#### Beat `SC02-VB015`
+
+**`T017`** (BẠN GÁI) -> `T017_BAN_GAI_7531bc468b62.wav`
+```text
+Nghe nói chị lớp trên sắp lấy chồng rồi đấy. Đêm tân hôn người ta làm gì, mày biết không?
+```
+
+#### Beat `SC02-VB016`
+
+**`T018`** (HUYỀN) -> `T018_HUYEN_d018258839bb.wav`
+```text
+Làm gì là làm gì?
+```
+
+**`T019`** (BẠN GÁI) -> `T019_BAN_GAI_85308f5d45ad.wav`
+```text
+Chuyện người lớn. Hỏi nữa là hư đấy.
+```
+
+#### Beat `SC02-VB017`
+
+**`T020`** (NGƯỜI DẪN) -> `T020_NGUOI_DAN_3cbbab34f1bc.wav` *([thoughtful])* 
+```text
+[thoughtful] Quý học lớp trên, hơn Huyền ba tuổi. Anh viết một bài thơ tám khổ tặng cô trong cuốn sổ tay nhỏ vẫn mang theo, sửa từng chữ, rồi gấp lại kẹp ở trang cuối, chưa dám đưa. Sau này đổi sổ, anh lại kẹp bài thơ sang cuốn mới. Tám khổ thơ mà không đủ can đảm đưa một khổ.
+```
+
+#### Beat `SC02-VB018`
+
+**`T021`** (HUYỀN) -> `T021_HUYEN_830c81ae5058.wav`
+```text
+Quý ơi, cho tớ mượn thước kẻ một lát.
+```
+
+**`T022`** (QUÝ) -> `T022_QUY_1d857ffeb654.wav`
+```text
+Thước... thước tớ để ở nhà rồi.
+```
+
+#### Beat `SC02-VB019`
+
+**`T023`** (HUYỀN) -> `T023_HUYEN_fd97c8268529.wav`
+```text
+Thế cái cậu đang cầm là gì?
+```
+
+**`T024`** (NGƯỜI DẪN) -> `T024_NGUOI_DAN_dcb6d0b91296.wav` *([thoughtful])* 
+```text
+[thoughtful] Trống vào lớp cứu Quý khỏi phải trả lời. Chiều hôm ấy Huyền về nhà, mẹ ngồi khâu áo bên cửa sổ, trong buồng bà hai cười khẽ, cha chưa về. Câu hỏi ở trường theo cô về tận nhà.
+```
+
+#### Beat `SC02-VB020`
+
+**`T025`** (HUYỀN) -> `T025_HUYEN_55aee6e2bd24.wav`
 ```text
 Mẹ ơi, sao cha có hai vợ, còn mẹ chỉ có một chồng?
 ```
-**`T023`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T023_narrator_sc05.wav`
-```text
-Mũi kim trên tay bà khựng hẳn lại. Bà vẫn cúi gằm, không ngẩng lên nhìn con.
-```
-**`T024`** (`MẸ HUYỀN` · THOẠI · 3/3 · nghỉ 0,45 s) -> `voice/T024_me_sc05.wav`
+
+**`T026`** (MẸ HUYỀN) -> `T026_ME_HUYEN_ddac003db9eb.wav`
 ```text
 Con gái con đứa! Hỏi những chuyện ấy làm gì?
 ```
-**`T025`** (`HUYỀN` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T025_huyen_sc05.wav`
+
+#### Beat `SC02-VB021`
+
+**`T027`** (HUYỀN) -> `T027_HUYEN_adc7f560cfcb.wav`
 ```text
-Con chỉ muốn biết thôi. Thế mẹ có buồn không ạ?
-```
-**`T026`** (`MẸ HUYỀN` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T026_me_sc05.wav`
-```text
-Bao giờ lấy chồng khắc rõ. Vào buồng học bài!
-```
-**`T027`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,85 s) -> `voice/T027_narrator_sc05.wav`
-```text
-Cánh cửa buồng vừa khép, ngoài phòng khách chỉ còn tiếng kéo cắt chỉ kêu tách một tiếng rồi im bặt. Khắc rõ — nghĩa là cứ đợi tới lúc đó rồi tự hiểu. Không hỏi được ở nhà, sáng hôm sau Huyền mang nguyên câu hỏi ấy ra sân trường.
+Con chỉ muốn biết vì sao cha được, còn mẹ thì không. Mẹ có buồn không?
 ```
 
-### `SC-06` — Bạn bè bàn tán · `T028–T030`
-- **Đạo diễn giọng:** Nhanh, rì rầm; punchline phẳng, không cười hộ khán giả.
-- **Cấm lặp:** Hài không biến tò mò thành gợi dục.
-**`T028`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,45 s) -> `voice/T028_narrator_sc06.wav`
+#### Beat `SC02-VB022`
+
+**`T028`** (MẸ HUYỀN) -> `T028_ME_HUYEN_455eb483e0e8.wav`
 ```text
-Sân trường giờ ra chơi, dưới tán bàng râm nắng, mấy cô bạn chụm đầu vào nhau như đang giữ một bí mật động trời. Ở chỗ người lớn im lặng, hội đồng bạn học lập tức lên tiếng.
-```
-**`T029`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T029_narrator_sc06.wav`
-```text
-Đứa thì che miệng cười khúc khích, đứa thì hạ giọng thì thầm chuyện cưới xin, chuyện phòng trong phòng ngoài, chuyện vì sao đàn ông cứ hay nhìn lén đàn bà — đứa nào cũng đỏ ửng tai mà kể chắc như đinh đóng cột.
-```
-**`T030`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,85 s) -> `voice/T030_narrator_sc06.wav`
-```text
-[dryly] Trong đó, số đứa biết thật là không đứa nào. Huyền ngồi nghe, cười theo bạn, mà trong lòng càng rối. Người lớn thì im lặng, bạn bè thì nói bừa, còn sự thật thì không ai dạy. Chiều ấy bước về nhà, cô mang theo những câu hỏi không có tên, nặng hơn cả cặp sách.
+Bao giờ lấy chồng khắc rõ. Vào buồng học bài đi.
 ```
 
-### `SC-07` — Cấm đoán càng tò mò · `T031–T033`
-- **Đạo diễn giọng:** Chậm, sober; khoảng lặng sau then cửa là diễn xuất.
-- **Cấm lặp:** Tuyệt đối không gợi dục học trò, không thì thầm tình dục.
-**`T031`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T031_narrator_sc07.wav`
+**`T029`** (NGƯỜI DẪN) -> `T029_NGUOI_DAN_5cea1dfd7aff.wav`
 ```text
-[sober] Đêm xuống, ngọn đèn dầu chao bóng lên bức vách gỗ, bóng Huyền dài ra rồi co lại theo từng nhịp lửa. Ngoài hiên côn trùng rỉ rả. Sâu trong dãy buồng bên cạnh, tiếng cười khẽ bỗng tắt, then cửa cài lại, rồi cả dãy nhà im lặng một cách cố ý.
-```
-**`T032`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T032_narrator_sc07.wav`
-```text
-Huyền ngồi ép sát trang vở, gò má nóng ran, tim đập nhanh mà chẳng hiểu vì sao. Cô lật hết sách trên giá. Sách dạy diện tích hình thang, chép thuộc sử cũ. Còn câu hỏi trong đầu cô thì sách nào cũng giả vờ không thấy, đúng kiểu seen không rep.
-```
-**`T033`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T033_narrator_sc07.wav`
-```text
-Cấm đoán không làm lòng người ngủ yên; nó chỉ khiến cô bé nằm thao thức nghe từng tiếng động khẽ qua vách nhà, rồi sáng ra lặng lẽ mang ánh mắt dò xét xuống bàn ăn.
+“Khắc rõ” nghĩa là đợi đi, rồi tự hiểu, đừng hỏi nữa. Tối hôm ấy, câu trả lời ngồi ngay trước mắt Huyền ở bàn ăn: cha ở đầu bàn, mẹ một bên, bà hai một bên. Chỉ có Huyền là không được hỏi vì sao.
 ```
 
-### `SC-08` — Hai mặt trong nhà · `T034–T039`
-- **Đạo diễn giọng:** Cha phẳng như phán quyết; lặng cho đũa chùng.
-- **Cấm lặp:** Thoại đã nói lễ/nhường; cha không giảng đạo.
-**`T034`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T034_narrator_sc08.wav`
+### Cảnh 03 — Đôi đũa của mẹ · T030–T042 · 423 từ · ~2:57 @150wpm+pause
+- **Chỉ dẫn giọng AI / Diễn xuất:** Ai được ngồi đâu và ai phải nhường? Hài lễ giáo → cửa phòng trong khép. Không giảng motif ba lớp.
+- **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-91 room tone; đồng hồ quả lắc; nhạc khiêu vũ/giày cao gót rất xa ngoài cổng; diegetic: Khiêu vũ muffled xa ngoài phố (P1 BGM-44 hạ rất xa nếu dùng); score: Score rút ở tiếng đũa dừng/đồng hồ.
+
+#### Beat `SC03-VB023`
+
+**`T030`** (NGƯỜI DẪN) -> `T030_NGUOI_DAN_a64ee3a8a3d7.wav` *([dryly])* 
 ```text
-Bữa sáng sớm, ánh nắng lùa qua mành tre. Hơi trà nóng còn bay lơ lửng giữa bàn, ông phán vừa dịu dàng gắp miếng ngon cho bà hai — ánh mắt mềm hẳn đi — rồi quay sang con gái, giọng bỗng cứng như thép.
+[dryly] Bữa cơm nhà ông phán bắt đầu bằng thứ tự chén cơm. Chén đầu cho cha. Chén thứ hai cho bà hai. Chén thứ ba cho Huyền. Chén cuối cùng mới đến mẹ. Đũa của mẹ định gắp miếng thịt ngon cho cha, dừng giữa chừng, rồi tự gắp rau cho mình. Không ai nói gì. Trong nhà này, trật tự không cần tuyên bố. Nó nằm ngay trên mặt bàn.
 ```
-**`T035`** (`CHA HUYỀN` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T035_cha_sc08.wav`
+
+#### Beat `SC03-VB024`
+
+**`T031`** (CHA HUYỀN) -> `T031_CHA_HUYEN_ea42472babc7.wav`
 ```text
-Đàn bà con gái quý nhất là biết giữ lễ, biết nhường nhịn.
+Hôm nay quan Tây khen giấy tờ của tôi làm rất sạch. Ông ấy bảo nhà mình có nền nếp, con cái biết lễ nghĩa.
 ```
-**`T036`** (`HUYỀN` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T036_huyen_sc08.wav`
+
+#### Beat `SC03-VB025`
+
+**`T032`** (MẸ HUYỀN) -> `T032_ME_HUYEN_fe8f03e3aa47.wav`
 ```text
-Thưa cha, thế đàn ông thì quý nhất là gì ạ?
+Canh hôm nay hơi nhạt. Mai tôi bảo con sen nêm kỹ hơn.
 ```
-**`T037`** (`CHA HUYỀN` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T037_cha_sc08.wav`
+
+#### Beat `SC03-VB026`
+
+**`T033`** (CHA HUYỀN) -> `T033_CHA_HUYEN_b6afd870469b.wav`
+```text
+Ừ, bảo nó nêm kỹ vào. Nhà có khách mà canh nhạt thì mất mặt.
+```
+
+#### Beat `SC03-VB027`
+
+**`T034`** (BÀ HAI) -> `T034_BA_HAI_08fabb77e9fc.wav`
+```text
+Hôm nay em đi qua phố Hàng Gai, thấy người ta mặc áo dài ôm eo, đi giày cao gót, trông cũng tân thời lắm. Con gái nhà ai cũng uốn tóc, tô son, đi phố như Tây.
+```
+
+#### Beat `SC03-VB028`
+
+**`T035`** (CHA HUYỀN) -> `T035_CHA_HUYEN_ab535695ae4c.wav`
+```text
+Đàn bà phô trương như thế là mất thể thống. Nhà mình không theo cái thói ấy.
+```
+
+#### Beat `SC03-VB029`
+
+**`T036`** (BÀ HAI) -> `T036_BA_HAI_a96378242b26.wav`
+```text
+Em chỉ xem thôi, có dám mặc đâu. Ông yên tâm.
+```
+
+#### Beat `SC03-VB030`
+
+**`T037`** (NGƯỜI DẪN) -> `T037_NGUOI_DAN_546d35dd6c30.wav`
+```text
+Huyền nhìn ba đôi đũa trên bàn. Đũa của cha chỉ đâu, đũa của bà hai theo đó. Đũa của mẹ luôn dừng giữa chừng, như một câu hỏi không dám đi hết đường. Cô mười sáu tuổi, chưa biết gọi tên điều mình thấy. Cô chỉ biết trong bữa cơm này, ai cũng có chỗ ngồi, trừ câu hỏi của cô.
+```
+
+#### Beat `SC03-VB031`
+
+**`T038`** (CHA HUYỀN) -> `T038_CHA_HUYEN_940283b591d0.wav`
+```text
+Huyền, con nhớ lấy: đàn bà quý nhất là biết nhường nhịn. Sau này lấy chồng, nhà chồng mới trọng.
+```
+
+#### Beat `SC03-VB032`
+
+**`T039`** (HUYỀN) -> `T039_HUYEN_c0fb359554a0.wav`
+```text
+Thưa cha, thế đàn ông quý nhất là gì ạ?
+```
+
+**`T040`** (NGƯỜI DẪN) -> `T040_NGUOI_DAN_4591593f90d2.wav`
+```text
+Câu hỏi ấy không hỗn. Nó chỉ đòi một nửa còn lại của bài học lễ nghĩa. Mẹ ngẩng lên. Bà hai che miệng. Cha nhìn Huyền như nhìn một lỗi chính tả trong giấy tờ quan Tây vừa khen.
+```
+
+#### Beat `SC03-VB033`
+
+**`T041`** (CHA HUYỀN) -> `T041_CHA_HUYEN_6f0ac4ef2de3.wav`
 ```text
 Ăn đi.
 ```
-**`T038`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,45 s) -> `voice/T038_narrator_sc08.wav`
+
+**`T042`** (NGƯỜI DẪN) -> `T042_NGUOI_DAN_de1aa9a8c4b8.wav` *([dryly])* 
 ```text
-Huyền hỏi đúng một câu, cả nhà chuyển sang chế độ máy bay. Cha thì cổ điển, tôn trọng. Mẹ thì cúi sát vào chén cơm như cơm hôm nay ngon lắm. Bà hai che miệng cười, ngồi hóng drama. Còn Huyền, hỏi một câu mà bị cả nhà cho ra đảo.
-```
-**`T039`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T039_narrator_sc08.wav`
-```text
-Từ bữa sáng ấy, Huyền không còn hỏi người lớn nữa — đúng lúc ngoài cánh cổng kia, cả thành phố bắt đầu rộn lên những thanh âm mới lạ của thời tân thời.
+[dryly] Cha gắp cho bà hai miếng ngon. Bà hai gắp thịt cho Huyền. Mẹ đưa đũa lên rồi rút về, gắp rau cho mình. Lễ giáo nhà ông phán rất công bằng: ai cũng phải nhường, trừ người ngồi đầu bàn. Bữa cơm tan, bà hai theo cha vào phòng trong, cửa khép trước mặt Huyền. Ngoài cổng vọng nhạc khiêu vũ và tiếng giày trên phố. Huyền đứng giữa sân tối, nhìn phòng trong đã khép, rồi nhìn cổng ngoài. Trong nhà dạy cô nhường nhịn; ngoài phố, Hà Nội đang dạy đàn bà bước ra ánh sáng.
 ```
 
-### `SC-09` — Lễ giáo và tân thời va nhau · `T040–T042`
-- **Đạo diễn giọng:** Nhịp phố dồn rồi chùng ở câu cuối.
-- **Cấm lặp:** Không đọc như quảng cáo thời trang.
-**`T040`** (`NGƯỜI DẪN` · DẪN · 3/3 · nghỉ 0,45 s) -> `voice/T040_narrator_sc09.wav`
+### Cảnh 04 — Đôi giày đầu tiên · T043–T068 · 767 từ · ~5:23 @150wpm+pause
+- **Chỉ dẫn giọng AI / Diễn xuất:** Giày mới có làm Huyền hư không, ai nghe cô? Hài giày → rung động vì được nghe. Không tuyên ngôn tự do quá sớm.
+- **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-93 phố/tàu điện; SFX-91 sân nhà tối; diegetic: Phố sống, không nhạc diegetic bắt buộc; score: Score tươi mỏng, lắng khi Lưu nghe.
+
+#### Beat `SC04-VB034`
+
+**`T043`** (NGƯỜI DẪN) -> `T043_NGUOI_DAN_51be1908d4b1.wav`
 ```text
-Làn sóng tân thời ập tới Hà Nội như một cơn sốt đẹp: áo dài ôm lấy eo thon, tà áo lướt qua mắt cá, giày cao gót gõ nhịp trên vỉa hè, son đỏ, nước hoa thoảng qua quán cà phê, nhạc khiêu vũ tràn ra cửa kính. Lần đầu đàn bà được phép đẹp một cách công khai, và đàn ông Hà Nội bỗng học được cách ngoái đầu.
-```
-**`T041`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T041_narrator_sc09.wav`
-```text
-Tạp chí thời trang từ Pa-ri truyền tay nhau trong phố, giở đến nhàu cả góc. Trang nào cũng có một người đàn bà nhìn thẳng vào máy ảnh, như thể nàng biết mình đẹp và không xin phép ai.
-```
-**`T042`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,85 s) -> `voice/T042_narrator_sc09.wav`
-```text
-Phố xá thì đã đổi mới, tiệm may mọc lên, phòng khiêu vũ sáng đèn, mà những cô gái như Huyền vẫn bước ra đường với một cái đầu đầy cấm đoán và một trái tim chưa từng được dạy cách tự giữ mình. Tân thời cho cô đôi giày cao gót, lễ giáo không cho cô bản đồ.
+Ba năm sau, Huyền mười chín tuổi và nói dối lần đầu tiên. Không phải vì một người đàn ông. Vì một đôi giày cao gót. Người yêu còn giấu được, chứ giày cao gót đi tới đâu, nó gõ cộp cộp báo cáo vị trí tới đó.
 ```
 
-### `SC-10` — Chặng 2 — Ra đời · `T043–T044`
-- **Đạo diễn giọng:** Measured, thẻ chương rõ; hài ra đảo khô, không phá vùng nghiêm.
-- **Cấm lặp:** Không spoil Lưu; hook giữ bằng nhân quả.
-**`T043`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T043_narrator_sc10.wav`
+#### Beat `SC04-VB035`
+
+**`T044`** (BẠN GÁI) -> `T044_BAN_GAI_cedaf9555540.wav`
 ```text
-Tạp chí Pa-ri nhàu dần, mùa này qua mùa khác, tà áo trắng của Huyền ngắn dần theo năm tháng, tóc dài hơn, mắt sâu hơn, câu hỏi năm nào vẫn chưa có ai trả lời. Đến một buổi sáng, cô gái sau bức rèm đã tròn hai mươi tuổi. Cô đứng trước gương, tự hỏi mình là ai ngoài hai chữ gái ngoan. Và bức rèm không còn giữ nổi cô nữa.
-```
-**`T044`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T044_narrator_sc10.wav`
-```text
-[measured] Lần đầu bước chân ra phố, cô gặp một người đàn ông tay kẹp cuốn sách sờn gáy, biết lắng nghe. Ở nhà, hỏi một câu bị cho ra đảo. Ngoài phố, nói hết câu có người gật đầu. Lễ giáo dạy cô im lặng hai mươi năm, một người chịu nghe là đủ làm cô mất tất cả.
+Đứng nhìn nữa là đôi giày nó tự đi mất đấy. Vào thử đi, Huyền.
 ```
 
-### `SC-11` — Bạn gái tân thời · `T045–T052`
-- **Đạo diễn giọng:** Bạn gái lanh; Huyền rụt rè thật, người dẫn supplement nội tâm.
-- **Cấm lặp:** Không diễn Huyền hư; đây là tự chủ đầu tiên.
-**`T045`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T045_narrator_sc11.wav`
+#### Beat `SC04-VB036`
+
+**`T045`** (HUYỀN) -> `T045_HUYEN_1e7cb09d29b8.wav`
 ```text
-Người kéo cô hòa vào nhịp phố ấy là cô bạn học cũ, nay đã thành một người đàn bà tân thời hẳn hoi: tóc uốn, môi đỏ, giày cao gót gõ nhịp tự tin, cười giòn như thể cả phố này là của mình. Huyền đứng cạnh bạn mà thấy mình như bức thư chưa bóc.
-```
-**`T046`** (`BẠN GÁI` · THOẠI · 3/3 · nghỉ 0,45 s) -> `voice/T046_ban-gai_sc11.wav`
-```text
-Huyền ơi, thời nay khác rồi! Đi khiêu vũ với tớ.
-```
-**`T047`** (`HUYỀN` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T047_huyen_sc11.wav`
-```text
-Mẹ tớ mà biết thì sao?
-```
-**`T048`** (`BẠN GÁI` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T048_ban-gai_sc11.wav`
-```text
-Thì đừng để biết. Cậu định ngồi nhà đến lúc thành bà cụ non à?
-```
-**`T049`** (`HUYỀN` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T049_huyen_sc11.wav`
-```text
-Tớ không biết nhảy.
-```
-**`T050`** (`BẠN GÁI` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T050_ban-gai_sc11.wav`
-```text
-Ai sinh ra đã biết. Cứ đi đã.
-```
-**`T051`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T051_narrator_sc11.wav`
-```text
-Huyền nhìn đôi giày cao gót của bạn, rồi nhìn xuống đôi guốc mộc của mình. Trong đầu cô, giọng mẹ và tiếng nhạc khiêu vũ giành nhau. Một bên là gái ngoan nhà người ta, một bên là sống cho mình một lần.
-```
-**`T052`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T052_narrator_sc11.wav`
-```text
-Chiều hôm ấy, lần đầu tiên trong đời, Huyền chọn sống cho mình. Cô gật đầu, bước vào tiệm may, để lại đôi guốc mộc ngoài cửa như để lại một phần đời cũ.
+Cha em mà biết thì chết. Ông bảo đàn bà ra phố phô trương là mất thể thống.
 ```
 
-### `SC-12` — Đổi áo, đổi đời · `T053–T056`
-- **Đạo diễn giọng:** Sáng, vui; punchline cột điện tỉnh bơ, câu chốt Lưu chậm lại.
-- **Cấm lặp:** Hài Quý không cười vào Huyền.
-**`T053`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T053_narrator_sc12.wav`
+#### Beat `SC04-VB037`
+
+**`T046`** (NGƯỜI DẪN) -> `T046_NGUOI_DAN_1e84a66752d2.wav`
 ```text
-Trong tiệm may, tấm rèm khép lại rất lâu. Khi nó mở ra, Huyền bước tới trước gương trong chiếc áo dài mới ôm lấy eo thon, tà áo lướt nhẹ qua mắt cá, tóc uốn gọn ôm lấy cổ, son đỏ làm môi cô như vừa được đánh thức. Cô xoay nhẹ một vòng, ngắm mình từ vai xuống gót giày cao gót, và lần đầu thấy mình đẹp theo cách của chính mình. Ngoài phố, đàn ông ngoái đầu. Trong gương, Huyền mỉm cười. Chiều ấy cô bước ra phố trong bộ áo mới, đi ngang qua Quý đang đứng ngẩn ngơ ngoài phố.
-```
-**`T054`** (`QUÝ` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T054_quy_sc12.wav`
-```text
-Cô ấy vừa đi qua mà không nhìn tao.
-```
-**`T055`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,45 s) -> `voice/T055_narrator_sc12.wav`
-```text
-[dryly] Quý ạ, mày đứng sau cái cột điện, nửa người khuất sau cột thì ai mà thấy. Simp thì cũng phải đứng chỗ người ta nhìn thấy chứ.
-```
-**`T056`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T056_narrator_sc12.wav`
-```text
-Quý còn đứng ngoài phố làm thơ về một người không nhìn thấy mình, thơ tám khổ, tình một phía, bền bỉ như lễ giáo. Còn Huyền, tối ấy về nhà, vừa bước vào phòng khách đã thấy một người đàn ông lạ ngồi đợi, tay kẹp cuốn sách, ngẩng lên nhìn cô. Thơ của Quý thì còn lâu mới thắng nổi một cái ngẩng đầu đúng lúc.
+“Thể thống” là bộ mặt nhà ông phán treo ngoài cổng. Con gái đi giày cao gót thì mất thể thống. Cha lấy hai vợ, mẹ ngồi cuối bàn, bà hai ngồi cạnh cha thì thể thống vẫn còn nguyên.
 ```
 
-### `SC-13` — Lưu xuất hiện · `T057–T061`
-- **Đạo diễn giọng:** Ấm, đều; trà nhạt/chát đọc như đời thường.
-- **Cấm lặp:** Không sến; sách sờn gáy là vật chứng, không cần nhấn lãng mạn.
-**`T057`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T057_narrator_sc13.wav`
+#### Beat `SC04-VB038`
+
+**`T047`** (BẠN GÁI) -> `T047_BAN_GAI_cf13bebcb86f.wav`
 ```text
-Cuốn sách trên tay anh ta đã sờn gáy, áo the mỏng màu sẫm, giày vải cũ. Giữa phòng khách nhà ông phán toàn đồ Tây bóng loáng, Lưu ngồi như một câu chữ Nho lạc vào tờ báo tân thời. Anh họ xa của Huyền, xin ở nhờ ít bữa ôn thi.
-```
-**`T058`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,45 s) -> `voice/T058_narrator_sc13.wav`
-```text
-Anh nghèo, nhà nho cũ, ăn nói nhỏ nhẹ. Cha Huyền nhìn anh như nhìn một món đồ không có giá. Huyền nhìn anh như lần đầu thấy một người không cần khoe gì cả.
-```
-**`T059`** (`LƯU` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T059_luu_sc13.wav`
-```text
-Chào cô. Tôi ngồi đợi anh ấy một lát thôi, cô cứ tự nhiên.
-```
-**`T060`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,45 s) -> `voice/T060_narrator_sc13.wav`
-```text
-[warmly] Một lát ấy kéo sang buổi chiều. Rồi tuần sau anh lại tới, vẫn cuốn sách sờn gáy ấy, vẫn ngồi đúng chiếc ghế ấy. Anh cho cô mượn sách, cô trả sách kèm một mảnh giấy kẹp giữa trang. Cô pha trà, anh uống cạn, lần nào cũng khen ngon dù trà khi nhạt khi chát. Hết cả mùa hè, chiếc ghế như đã thành của anh, và Huyền bắt đầu mong tiếng guốc ngoài sân.
-```
-**`T061`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T061_narrator_sc13.wav`
-```text
-[measured] Trong ngôi nhà giàu chuộng bề ngoài ấy, ai cũng vội phán xét. Chỉ có Lưu không vội. Anh để cô nói, để cô im, để cô tự tìm chữ. Lần đầu tiên, sự im lặng của Huyền không bị ai lấp mất.
+Cha mày cấm mày, chứ có cấm bà hai ngắm giày đâu. Vào thử đi. Cùng lắm về nhà mày xách tay, đi như ăn trộm ấy.
 ```
 
-### `SC-14` — Gần gũi · `T062–T068`
-- **Đạo diễn giọng:** Ngập ngừng thật; câu chốt Huyền nhẹ, không tuyên ngôn.
-- **Cấm lặp:** Người dẫn nghị luận đời nay không lấn thoại hai người.
-**`T062`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T062_narrator_sc14.wav`
+#### Beat `SC04-VB039`
+
+**`T048`** (HUYỀN) -> `T048_HUYEN_8c15f24ffddb.wav`
 ```text
-Ban đầu họ chỉ bàn chuyện sách vở dưới ngọn đèn dầu, hai cái bóng trên vách ngồi gần nhau hơn hai người. Dần dần, câu chuyện rẽ sang nỗi sợ lớn nhất của Huyền.
-```
-**`T063`** (`LƯU` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T063_luu_sc14.wav`
-```text
-Cô sợ nhất điều gì? Nếu nhà bắt cô lấy một người cô không thương thì sao?
-```
-**`T064`** (`HUYỀN` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T064_huyen_sc14.wav`
-```text
-Tôi trốn. Đi thật xa. Anh có đi cùng tôi không?
-```
-**`T065`** (`LƯU` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T065_luu_sc14.wav`
-```text
-Tôi muốn đi cùng cô. Nhưng tôi không có ô tô, không có nhà lầu. Cha cô đời nào chịu gả con gái cho một thằng nghèo.
-```
-**`T066`** (`HUYỀN` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T066_huyen_sc14.wav`
-```text
-Em không hỏi cha em. Em hỏi anh. Thế anh có gì?
-```
-**`T067`** (`LƯU` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T067_luu_sc14.wav`
-```text
-Có một điều chắc: tôi thương cô, không phải thương cái nhà này, không phải thương của hồi môn. Tôi không đem cô đổi lấy điều gì.
-```
-**`T068`** (`HUYỀN` · THOẠI · 1/3 · nghỉ 0,85 s) -> `voice/T068_huyen_sc14.wav`
-```text
-Vậy là hơn ô tô rồi.
+Tiền mừng tuổi em để dành ba năm đấy. Mày đừng cười nếu em đi loạng choạng nhé.
 ```
 
-### `SC-15` — Đêm không ngủ · `T069–T070`
-- **Đạo diễn giọng:** Rất chậm, tiết chế; mưa và lặng supplement, câu cuối phẳng.
-- **Cấm lặp:** Không gợi dục trực diện, không thở gấp minh họa.
-**`T069`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T069_narrator_sc15.wav`
+#### Beat `SC04-VB040`
+
+**`T049`** (NGƯỜI DẪN) -> `T049_NGUOI_DAN_0ea35ce39414.wav`
 ```text
-Này, bạn nghe có quen không? Thời nay người ta cũng vậy thôi, hỏi nhà đâu, xe đâu, lương bao nhiêu, hỏi xong mới nhớ chưa hỏi có thương nhau không. Còn họ, họ tưởng tình cảm chân thành là đủ để bước qua mọi rào cản.
-```
-**`T070`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T070_narrator_sc15.wav`
-```text
-Một đêm mưa, cả nhà đi vắng. Mưa gõ lên mái ngói như ai gõ cửa không ngừng, hành lang tối chỉ còn ánh đèn dầu hắt ra từ phòng sách, vàng và run. Huyền đứng ngoài cửa rất lâu, áo dài mỏng thấm hơi lạnh, tay chạm vào khung cửa rồi lại rụt về. Bên trong, tiếng lật sách bỗng dừng. Lưu cũng không ngủ được. Anh mở cửa, hai người đứng nhìn nhau qua ngưỡng cửa, khoảng cách chỉ một bước chân mà như cả lễ giáo đứng giữa. Họ nói những câu không đầu không cuối, càng nói càng nhỏ. Tay Lưu khẽ chạm vào cổ tay Huyền, chỗ mạch đập nhanh đến mức anh cảm nhận được. Cô không rụt lại. Hơi ấm từ bàn tay anh lan chậm, đối lập với hơi lạnh mưa ngoài hiên. Huyền ngẩng lên, môi son còn nguyên từ buổi chiều, ánh đèn dầu lướt trên cổ cô, trên đường cong eo thon dưới lớp áo mỏng. Lưu nhìn cô như nhìn một trang sách mình không dám lật, mà cũng không nỡ gấp lại. Ngoài kia mưa lớn hơn, đèn cháy thấp dần, bóng hai người trên vách chậm rãi nhập làm một. Rồi trong cuốn nhật ký của Huyền, chỗ ấy bỏ trống. Không một chữ nào được ghi tiếp.
+Trong tiệm may, kéo cắt vải lách cách, phấn may vạch lên lụa hồng, bạn gái uốn mái tóc đen dài của Huyền thành sóng và chấm son đỏ lên môi cô. Không ai hỏi cha cô có cho phép không. Lần đầu tiên, cơ thể Huyền không bị đem ra bàn như một món đồ của nhà ông phán; nó chỉ được đo để vừa với chính cô.
 ```
 
-### `SC-16` — Vượt ranh giới · `T071–T073`
-- **Đạo diễn giọng:** Điềm tĩnh; nắng trong giọng chỉ ấm nhẹ.
-- **Cấm lặp:** Không đọc như thắng lợi hay sa ngã.
-**`T071`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T071_narrator_sc16.wav`
+#### Beat `SC04-VB041`
+
+**`T050`** (HUYỀN) -> `T050_HUYEN_8af6fa9346ca.wav`
 ```text
-Trong cuốn nhật ký, Huyền bỏ trống nửa trang cho đêm ấy. Nửa trang trắng, không một chữ. Chuyện của hai người, cô không viết chi tiết, và tôi cũng không kể thêm. Có những đêm, sự im lặng là cách kể trung thực nhất.
-```
-**`T072`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T072_narrator_sc16.wav`
-```text
-Chỉ biết sáng hôm sau, mưa tạnh, ánh nắng chiếu qua khe cửa lên vai Huyền, lên mái tóc còn rối, lên cuốn sách sờn gáy nằm nghiêng trên bàn. Cô soi gương, vẫn gương mặt ấy, vẫn đôi mắt ấy, mà như có một cánh cửa trong lòng đã khép lại sau lưng, và một cánh cửa khác vừa mở ra trước mặt. Nắng vẫn như mọi ngày, chỉ có cô gái nhìn nắng là không còn là cô gái hôm qua nữa.
-```
-**`T073`** (`HUYỀN` · THOẠI · 1/3 · nghỉ 0,85 s) -> `voice/T073_huyen_sc16.wav`
-```text
-Anh Lưu này, đêm qua em đã bước qua một cánh cửa không quay lại được nữa. Giờ mình phải tìm cách bước tiếp cùng nhau, trước khi nhà em biết.
+Trông em có hư không?
 ```
 
-### `SC-17` — Giấu giếm · `T074–T076`
-- **Đạo diễn giọng:** Căng câu ngắn; đoạn bạn bè tỉnh bơ rồi hạ giọng ở câu cuối.
-- **Cấm lặp:** Hài người dẫn dừng trước hậu quả hỏng đời.
-**`T074`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T074_narrator_sc17.wav`
+**`T051`** (BẠN GÁI) -> `T051_BAN_GAI_8eabf7a68ecb.wav` *([dryly])* 
 ```text
-Từ hôm đó, họ yêu nhau như ăn trộm hạnh phúc của chính mình. Thư tình kẹp giữa trang sách, hẹn nhau chỉ dám đứng xa nhìn, nghe tiếng guốc mẹ ngoài hành lang là tim Huyền như trống trận. Yêu mà phải nín thở, sớm muộn cũng ngạt. Bạn nhớ hồi đi học yêu lén không? Giấu thư trong ngăn bàn, nghe tiếng dép mẹ là úp mặt vào sách giả vờ học bài ấy. Huyền cũng vậy thôi. Chỉ khác là mình bị phát hiện thì bị mắng, còn cô ấy bị phát hiện là hỏng cả một đời.
+[dryly] Hư chỗ nào? Chỉ là lần đầu người ta nhìn thấy mày thôi. Đi chậm thôi, giày mới mà mày bước như cha đang đuổi sau lưng.
 ```
-**`T075`** (`MẸ HUYỀN` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T075_me_sc17.wav`
+
+#### Beat `SC04-VB042`
+
+**`T052`** (HUYỀN) -> `T052_HUYEN_da601afac0e8.wav`
+```text
+Cha chưa đuổi. Giày đuổi trước. Ở nhà hỏi gì cha cũng bảo “ăn đi”. Gương còn chịu nhìn em một lúc.
+```
+
+#### Beat `SC04-VB043`
+
+**`T053`** (NGƯỜI DẪN) -> `T053_NGUOI_DAN_58593b16d0b7.wav`
+```text
+Ra phố, đàn ông ngoái lại. Quý nép sau cột điện, ôm sổ tay nhỏ, bài thơ tám khổ kẹp trang cuối chưa dám đưa. Huyền bước nhanh, vừa thích vừa sợ gặp người quen. Anh đã viết đủ tám khổ về đôi mắt cô, nhưng đến lúc cô đi ngang thì chỉ biết nhìn đôi giày.
+```
+
+#### Beat `SC04-VB044`
+
+**`T054`** (NGƯỜI DẪN) -> `T054_NGUOI_DAN_efadcaac2ab1.wav` *([dryly])* 
+```text
+[dryly] Trước cổng nhà, Huyền tháo đôi giày cao gót, xách trong tay rồi mới bước vào sân. Nhưng cô không lau son, cũng không thay áo. Cô chỉ đi chậm lại, như người vừa học một cách bước đi mới mà chưa muốn ai trong nhà nghe thấy.
+```
+
+#### Beat `SC04-VB045`
+
+**`T055`** (NGƯỜI DẪN) -> `T055_NGUOI_DAN_1ed1ba5249ea.wav`
+```text
+Trong phòng khách có một người đàn ông lạ, khoảng hai mươi bốn tuổi, áo dài the đen đã sờn, quần trắng, ôm cuốn sách cũ. Anh ngẩng lên, thấy áo hồng thì vội nhìn xuống sách, làm mất dấu trang.
+```
+
+#### Beat `SC04-VB046`
+
+**`T056`** (MẸ HUYỀN) -> `T056_ME_HUYEN_64f3f609f0b4.wav`
+```text
+Huyền về rồi à? Đây là Lưu, anh họ xa nhà mình. Anh ấy lên Hà Nội ôn thi, cha con cho ở trọ trong nhà một thời gian, phòng cạnh phòng học.
+```
+
+#### Beat `SC04-VB047`
+
+**`T057`** (LƯU) -> `T057_LUU_b667b4d3bda3.wav`
+```text
+Cô mới đi phố về, giày mới chắc đau chân. Cô ngồi nghỉ một lát đã.
+```
+
+#### Beat `SC04-VB048`
+
+**`T058`** (HUYỀN) -> `T058_HUYEN_eec8698e7a88.wav`
+```text
+Anh không hỏi em đi đâu à? Cha em bảo đàn bà tô son, đi giày cao gót là mất thể thống. Anh thấy em có hư không?
+```
+
+#### Beat `SC04-VB049`
+
+**`T059`** (NGƯỜI DẪN) -> `T059_NGUOI_DAN_c94d0dc00337.wav`
+```text
+Huyền hỏi như ném một viên đá xuống nước, chỉ để xem mặt nước có nổi sóng không. Cô đã chuẩn bị sẵn một câu nói dối, chỉ chờ có người mắng. Lưu nhìn đôi giày trên tay cô, không nhìn vào áo cô.
+```
+
+#### Beat `SC04-VB050`
+
+**`T060`** (LƯU) -> `T060_LUU_1dab34af2244.wav` *([measured])* 
+```text
+[measured] Giày mới đi đau chân thật. Còn hư hay không... tôi không biết. Chắc một đôi giày chưa nói được chuyện ấy.
+```
+
+#### Beat `SC04-VB051`
+
+**`T061`** (HUYỀN) -> `T061_HUYEN_3bd20c477a84.wav`
+```text
+Mẹ em cũng không nói thế. Hồi em mười sáu tuổi, em hỏi mẹ sao cha có hai vợ, còn mẹ chỉ có một chồng. Mẹ bảo bao giờ lấy chồng khắc rõ.
+```
+
+#### Beat `SC04-VB052`
+
+**`T062`** (NGƯỜI DẪN) -> `T062_NGUOI_DAN_d9b38d6a58a2.wav`
+```text
+Nói xong Huyền giật mình, muốn rút câu hỏi lại như người trẻ lỡ gửi một tin nhắn quá thật. Ai từng hỏi bố mẹ điều rất thật rồi nhận câu “lớn lên khắc rõ” sẽ hiểu. Cô không cần người hùng, chỉ cần một người đừng đổi chủ đề.
+```
+
+#### Beat `SC04-VB053`
+
+**`T063`** (LƯU) -> `T063_LUU_bc887f658f7d.wav`
+```text
+Cô hỏi cha cô... hay hỏi mẹ cô? Tôi nghe câu sau rõ hơn.
+```
+
+**`T064`** (HUYỀN) -> `T064_HUYEN_4c46811806a0.wav`
+```text
+Em hỏi cả hai. Nhưng mẹ chỉ nghe câu đầu.
+```
+
+#### Beat `SC04-VB054`
+
+**`T065`** (LƯU) -> `T065_LUU_13b0a1d1ece6.wav`
+```text
+Mẹ cô... chắc có buồn. Buồn mà không được nói thì vẫn là buồn thôi.
+```
+
+#### Beat `SC04-VB055`
+
+**`T066`** (NGƯỜI DẪN) -> `T066_NGUOI_DAN_7aba782151ef.wav` *([dryly])* 
+```text
+[dryly] Huyền nhìn Lưu rất lâu, hơi sợ vì anh nghe ra điều cô giấu. Cả phố hôm ấy khen cô đẹp, nhưng chưa ai hỏi mẹ cô có buồn không.
+```
+
+#### Beat `SC04-VB056`
+
+**`T067`** (HUYỀN) -> `T067_HUYEN_f19cc805ac7d.wav`
+```text
+Thế anh có nghĩ bao giờ lấy chồng, em sẽ rõ không?
+```
+
+**`T068`** (LƯU) -> `T068_LUU_f11b2b078a2c.wav`
+```text
+Tôi không biết hết đâu. Cô hỏi thì tôi cố trả lời. Không biết, tôi nói không biết. Đừng... đừng sợ tôi bảo cô im.
+```
+
+### Cảnh 05 — Những câu hỏi kẹp trong sách · T069–T091 · 532 từ · ~3:46 @150wpm+pause
+- **Chỉ dẫn giọng AI / Diễn xuất:** Muốn được thương mà chưa muốn lấy chồng có hư không? Hài trà → âu lo. Lưu không diễn thuyết đồng thuận hiện đại.
+- **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-91 room tone nhà; guốc mẹ hành lang; diegetic: Không nhạc diegetic; score: Score ấm rất mỏng, rút ở mảnh giấy.
+
+#### Beat `SC05-VB057`
+
+**`T069`** (HUYỀN) -> `T069_HUYEN_9130912f9275.wav`
+```text
+Anh đọc xong thì xé đi.
+```
+
+**`T070`** (LƯU) -> `T070_LUU_9782c92a8974.wav`
+```text
+Cô viết gì mà phải xé?
+```
+
+**`T071`** (HUYỀN) -> `T071_HUYEN_e81617722b11.wav`
+```text
+Mẹ mà đọc được thì chết em. Anh xé hộ đi.
+```
+
+#### Beat `SC05-VB058`
+
+**`T072`** (MẸ HUYỀN) -> `T072_ME_HUYEN_9e1cc0ea0bba.wav`
+```text
+Huyền, con ở trong ấy à?
+```
+
+**`T073`** (HUYỀN) -> `T073_HUYEN_fba2586c32bc.wav`
+```text
+Con trả sách cho anh Lưu thôi mẹ.
+```
+
+#### Beat `SC05-VB059`
+
+**`T074`** (LƯU) -> `T074_LUU_31e006c11549.wav`
+```text
+“Nếu một người đàn bà muốn được thương, nhưng chưa muốn lấy chồng, thế có hư không?”
+```
+
+#### Beat `SC05-VB060`
+
+**`T075`** (NGƯỜI DẪN) -> `T075_NGUOI_DAN_f44376a09c09.wav`
+```text
+Ai từng gửi một tin nhắn rất thật rồi ngồi nhìn màn hình, sợ người kia đã đọc mà không trả lời, sẽ hiểu mấy giây ấy dài thế nào. Huyền không có điện thoại. Cô chỉ có một mảnh giấy, và một người đàn ông đang đọc nó ngay trước mặt mình.
+```
+
+#### Beat `SC05-VB061`
+
+**`T076`** (LƯU) -> `T076_LUU_a0e2193992c7.wav`
+```text
+Không hư. Muốn có người thương mình, ai chẳng muốn. Chỉ đừng coi nhau như của đem đổi chác... tôi nói thế có vụng không?
+```
+
+#### Beat `SC05-VB062`
+
+**`T077`** (HUYỀN) -> `T077_HUYEN_d960223ff036.wav`
+```text
+Thế còn chuyện sau cánh cửa buồng? Người lớn bảo em bao giờ lấy chồng khắc rõ. Nếu chưa lấy chồng mà đã muốn biết, có phải em hư không?
+```
+
+#### Beat `SC05-VB063`
+
+**`T078`** (LƯU) -> `T078_LUU_5aafacfc1b2b.wav` *([measured])* 
+```text
+[measured] Một người chị họ tôi lấy chồng năm mười bảy, về nhà mẹ khóc bảo chẳng ai nói trước điều gì, chỉ dặn phải ngoan. Tôi nghe rồi nhớ mãi. Muốn biết không phải hư. Chuyện ấy... nếu một người không muốn, người kia phải thôi. Tôi chỉ biết đến thế.
+```
+
+#### Beat `SC05-VB064`
+
+**`T079`** (HUYỀN) -> `T079_HUYEN_f76291737acf.wav`
+```text
+Anh nói nhỏ thôi. Cha em nghe được lại bảo anh dạy hư em.
+```
+
+#### Beat `SC05-VB065`
+
+**`T080`** (LƯU) -> `T080_LUU_735310af217f.wav`
+```text
+Tôi không... tôi cũng muốn gần cô, nói dối thì hèn. Nhưng cô không muốn thì cứ đóng cửa. Tôi ở ngoài. Tôi không giận đâu — có buồn, nhưng không giận.
+```
+
+#### Beat `SC05-VB066`
+
+**`T081`** (NGƯỜI DẪN) -> `T081_NGUOI_DAN_3ef367102226.wav`
+```text
+Lưu nói xong tự thấy mình vụng, cúi xuống gấp mảnh giấy làm tư rồi lại mở ra. Huyền nhìn cửa phòng mình. Lần đầu cô nghĩ cánh cửa ấy có thể khép vì cô muốn, không phải vì cha bảo.
+```
+
+#### Beat `SC05-VB067`
+
+**`T082`** (MẸ HUYỀN) -> `T082_ME_HUYEN_22506e50bbff.wav`
+```text
+Dạo này con chăm pha trà thế? Khách ở nhà mình cũng lâu rồi, con gái con đứa phải giữ ý một chút.
+```
+
+#### Beat `SC05-VB068`
+
+**`T083`** (HUYỀN) -> `T083_HUYEN_a5ff03cde7d9.wav`
+```text
+Con pha thử thôi mẹ. Trà này chát lắm, anh Lưu uống được thì uống. Uống hết em pha thêm.
+```
+
+#### Beat `SC05-VB069`
+
+**`T084`** (LƯU) -> `T084_LUU_c789b6a70e25.wav` *([dryly])* 
+```text
+[dryly] Thôi... khổ cũng phải có chừng mực.
+```
+
+**`T085`** (HUYỀN) -> `T085_HUYEN_0a538fd932b8.wav`
+```text
+Anh Lưu này, nếu cha em gả em cho một người giàu, anh có bảo em cứ lấy đi cho sướng không?
+```
+
+#### Beat `SC05-VB070`
+
+**`T086`** (LƯU) -> `T086_LUU_3ba0264055aa.wav`
+```text
+Cậu Kim có ô tô, có nhà. Tôi nghe cha cô nói mà khó chịu lắm, nói thật. Tôi không có những thứ ấy, cũng không dám hứa thắng được cha cô. Nhưng cô không thương cậu ấy thì đừng nhắm mắt lấy. Tôi nghèo, nhưng không muốn người ta bảo tôi xúi cô bỏ nhà giàu để theo mình.
+```
+
+#### Beat `SC05-VB071`
+
+**`T087`** (HUYỀN) -> `T087_HUYEN_c13e525e3e59.wav`
+```text
+Thế anh có gì?
+```
+
+**`T088`** (LƯU) -> `T088_LUU_5bae5dcf525f.wav`
+```text
+Có ít tiền dành dụm. Với... tôi thương cô. Không phải cái nhà này, không phải hồi môn. Cô nói, tôi nghe. Nghe hết.
+```
+
+#### Beat `SC05-VB072`
+
+**`T089`** (NGƯỜI DẪN) -> `T089_NGUOI_DAN_e2c209685020.wav`
+```text
+Huyền chưa biết mình yêu Lưu, hay chỉ quý những buổi trà chát và mảnh giấy kẹp trong sách. Cô chỉ sợ một hôm cha đuổi anh đi, hành lang lại yên như trước.
+```
+
+#### Beat `SC05-VB073`
+
+**`T090`** (CHA HUYỀN) -> `T090_CHA_HUYEN_65970dfe1259.wav`
+```text
+Cuối tuần này nhà cậu Kim sang chơi. Cậu ấy là tham tá, nhà giàu, có ô tô riêng. Huyền chuẩn bị áo xống cho tử tế, đừng làm mất thể thống nhà này.
+```
+
+#### Beat `SC05-VB074`
+
+**`T091`** (MẸ HUYỀN) -> `T091_ME_HUYEN_f38fadfee977.wav`
+```text
+Giấy gì đây, Huyền?
+```
+
+### Cảnh 06 — Cánh cửa Huyền tự mở · T092–T112 · 794 từ · [NO-HUMOR ZONE] · ~5:31 @150wpm+pause
+- **Chỉ dẫn giọng AI / Diễn xuất:** Huyền tự bước qua cửa vì sợ gả hay vì muốn ở lại? Mưa/ngập ngừng → gần gũi tinh tế → sáng phẩm giá. NO-HUMOR; không rên/thở gợi dục.
+- **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-86 mưa mái ngói + SFX-87 mưa cửa sổ/giọt hiên; SFX-89 sấm xa tiết chế; diegetic: Không nhạc diegetic; mưa là nhạc của cảnh; score: Score rút sâu, chỉ motif ấm sau đồng thuận/sáng hôm sau.
+
+#### Beat `SC06-VB075`
+
+**`T092`** (LƯU) -> `T092_LUU_5ad0ef9deff9.wav`
+```text
+Ai đấy?
+```
+
+**`T093`** (HUYỀN) -> `T093_HUYEN_ef3e2b089629.wav`
+```text
+Em. Mẹ nhặt được mảnh giấy rồi.
+```
+
+**`T094`** (NGƯỜI DẪN) -> `T094_NGUOI_DAN_68274fc0d501.wav`
+```text
+Mưa gõ mái ngói không ngừng. Hành lang tối chỉ còn ánh đèn dầu từ phòng Lưu, đủ thấy Huyền ngoài ngưỡng cửa: giày cao gót cầm tay, chân trần trên gạch lạnh, gấu áo hồng thấm mưa, tóc đen dài vài sợi dính vào má, son phai một nửa. Cô vẫn đẹp đến mức Lưu phải nhìn đi chỗ khác, sợ nhìn lâu sẽ không giữ được lời hứa không bước qua nếu cô không muốn.
+```
+
+#### Beat `SC06-VB076`
+
+**`T095`** (LƯU) -> `T095_LUU_66e3790c1036.wav`
+```text
+Mẹ cô đọc mảnh giấy chưa?
+```
+
+**`T096`** (HUYỀN) -> `T096_HUYEN_c9e6ba1696be.wav` *([measured])* 
+```text
+[measured] Em không biết. Cha bảo cuối tuần này nhà cậu Kim sang chơi. Cậu ấy là tham tá, nhà giàu, có ô tô riêng.
+```
+
+#### Beat `SC06-VB077`
+
+**`T097`** (LƯU) -> `T097_LUU_e59cc751456d.wav`
+```text
+Cô về phòng đi. Mẹ cô mà thấy cô ở đây, tôi bị đuổi là một chuyện, cô bị gả ngay là chuyện khác.
+```
+
+#### Beat `SC06-VB078`
+
+**`T098`** (HUYỀN) -> `T098_HUYEN_e0e4947d4a53.wav`
+```text
+Anh bảo nếu em không muốn thì cứ đóng cửa lại. Bây giờ em đang đứng ngoài cửa phòng anh. Anh có đóng lại không?
+```
+
+#### Beat `SC06-VB079`
+
+**`T099`** (NGƯỜI DẪN) -> `T099_NGUOI_DAN_35f347ba0697.wav` *([sober])* 
+```text
+[sober] Hai người đứng qua ngưỡng cửa, chỉ một bước chân mà như cả lễ giáo đứng giữa. Huyền kể chuyện cậu Kim, ô tô, cha đã nhận lời người ta, mắt không rời bàn tay Lưu giữ mép cửa. Lưu hỏi mẹ có đọc mảnh giấy không, tai chỉ nghe mưa nhỏ giọt từ gấu áo cô xuống gạch, đều như tiếng tim đang cố tỏ ra bình tĩnh.
+```
+
+#### Beat `SC06-VB080`
+
+**`T100`** (LƯU) -> `T100_LUU_a611c69e10a8.wav`
+```text
+Tôi hỏi cô một câu thôi. Cô tới đây vì sợ bị gả cho Kim, hay vì cô thật sự muốn ở lại?
+```
+
+#### Beat `SC06-VB081`
+
+**`T101`** (HUYỀN) -> `T101_HUYEN_342fd92d3b66.wav` *([measured])* 
+```text
+[measured] Cả hai. Em sợ bị gả. Nhưng em cũng muốn ở lại. Anh đừng bắt em phải nói cho thật đẹp mới được chọn.
+```
+
+#### Beat `SC06-VB082`
+
+**`T102`** (NGƯỜI DẪN) -> `T102_NGUOI_DAN_0087d2864f5b.wav` *([sober])* 
+```text
+[sober] Người trẻ thường bị hỏi một câu rất oan: “Mày yêu thật hay chỉ đang nổi loạn?” Huyền không phân biệt được. Cô chỉ biết lần đầu tiên trong đời, cánh cửa trước mặt không phải do cha mở, mẹ mở hay lễ giáo mở. Cô tự bước qua.
+```
+
+#### Beat `SC06-VB083`
+
+**`T103`** (LƯU) -> `T103_LUU_920571c43f78.wav`
+```text
+Tay cô lạnh quá.
+```
+
+**`T104`** (HUYỀN) -> `T104_HUYEN_1c2c3c246982.wav` *([measured])* 
+```text
+[measured] Anh làm ấm đi.
+```
+
+**`T105`** (NGƯỜI DẪN) -> `T105_NGUOI_DAN_b87fb4e9b8ce.wav` *([sober])* 
+```text
+[sober] Lưu giữ cổ tay Huyền như giữ một trang sách mỏng sợ gió thổi rách, ngón tay chạm chỗ mạch đập nhanh. Hơi ấm tay anh đối lập cái lạnh mưa trên da cô. Ánh đèn dầu hắt qua áo hồng mỏng thấm hơi mưa, chạy trên cổ, bờ vai vừa lộ khi tóc đen dài trượt xuống một bên, ôm đường cong từ eo thon xuống hông và tà áo ướt dính nhẹ vào đùi khi cô bước thêm nửa bước. Son phai một nửa, hơi thở nóng và gần. Lưu nhìn Huyền như quyển sách không dám mở, cũng chẳng muốn đóng: mở sợ rách những trang đầu đời cô, đóng thì cả đời không biết trong ấy viết gì.
+```
+
+#### Beat `SC06-VB084`
+
+**`T106`** (NGƯỜI DẪN) -> `T106_NGUOI_DAN_8c4f1567835f.wav`
+```text
+Huyền biết anh đang nhìn. Lần đầu cô không cúi đầu, không kéo tà áo che lại, không xin lỗi vì mình đẹp. Cô đứng trong vệt sáng đèn dầu, đỏ mặt xấu hổ nhưng vẫn bước gần hơn, để mùi tóc ướt mưa, son phai và trà nguội quyện vào nhau. Trán cô chạm cằm Lưu; tay cô đặt lên ngực áo the đen nghe tim anh đập mạnh. Tay Lưu trượt từ cổ tay xuống eo, dừng trên lớp áo mỏng, cảm hơi ấm thân thể cô qua vải ướt. Ngón tay anh run, định rút về. Huyền giữ tay anh lại.
+```
+
+#### Beat `SC06-VB085`
+
+**`T107`** (HUYỀN) -> `T107_HUYEN_c3ff852d86db.wav`
+```text
+Anh đừng nhìn em như nhìn một quyển sách nữa. Em không phải sách. Em đang ở đây.
+```
+
+#### Beat `SC06-VB086`
+
+**`T108`** (LƯU) -> `T108_LUU_9d3376be1690.wav`
+```text
+Được không?
+```
+
+**`T109`** (HUYỀN) -> `T109_HUYEN_83e4923a8543.wav`
+```text
+Em biết anh sẽ hỏi câu ấy nên em mới dám ở lại.
+```
+
+#### Beat `SC06-VB087`
+
+**`T110`** (NGƯỜI DẪN) -> `T110_NGUOI_DAN_0253a6af2c2f.wav`
+```text
+Đèn dầu nghiêng theo hơi thở, bóng Huyền lớn hơn người thật trên vách: tóc dài xõa lưng, đường cong eo thon trong vòng tay Lưu, tà áo hồng mỏng bay nhẹ rồi yên. Mưa lớn hơn, che tiếng thở không còn đều, để cả nhà ông phán không nghe thấy một cô gái lần đầu được nhìn như đàn bà và tự chọn người đàn ông nhìn mình như thế. Đèn cháy thấp, bóng hai người nhập làm một. Trong nhật ký, chỗ ấy Huyền bỏ trống, không phải vì xấu hổ, mà vì có điều thuộc về riêng cô, chưa muốn ai đọc, kể cả người đang kể chuyện này.
+```
+
+#### Beat `SC06-VB088`
+
+**`T111`** (NGƯỜI DẪN) -> `T111_NGUOI_DAN_e3d9bc0069d3.wav` *([sober])* 
+```text
+[sober] Sáng hôm sau mưa tạnh. Nắng lên vai Huyền, mái tóc rối, vệt son đỏ còn trên cổ áo the đen của Lưu. Huyền soi gương: son phai, tóc chưa chải, nhưng cô không thấy người đàn bà hư như cha dọa. Cô không muốn quay lại làm cô gái cúi đầu nghe “ăn đi”.
+```
+
+#### Beat `SC06-VB089`
+
+**`T112`** (HUYỀN) -> `T112_HUYEN_5932b9fc6290.wav` *([measured])* 
+```text
+[measured] Anh Lưu này, đêm qua... em không quay lại như trước được nữa. Anh đừng để em một mình nghĩ cách. Mình tính với nhau, trước khi nhà em biết.
+```
+
+### Cảnh 07 — Giấu giếm và bàn trốn · T113–T132 · 618 từ · ~4:19 @150wpm+pause
+- **Chỉ dẫn giọng AI / Diễn xuất:** Trốn bằng tiền ai và ai quyết thay ai? Hài giấu giếm → cửa nhà đóng. Không biến Lưu hoàn hảo.
+- **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-91 room tone; guốc mẹ, sách/trà; phố xa; diegetic: Không nhạc diegetic; score: Score nhẹ khi giấu giếm, tắt ở tuyên bố gả.
+
+#### Beat `SC07-VB090`
+
+**`T113`** (MẸ HUYỀN) -> `T113_ME_HUYEN_26c84167f2d8.wav`
+```text
+Giấy của con đây.
+```
+
+**`T114`** (HUYỀN) -> `T114_HUYEN_cf41482f4adb.wav`
+```text
+Mẹ không đọc à?
+```
+
+**`T115`** (MẸ HUYỀN) -> `T115_ME_HUYEN_1007c39541f3.wav`
+```text
+Mẹ không đọc. Nhưng cuối tuần nhà cậu Kim sang, cha con đã nhận lời người ta rồi. Con đừng làm mẹ khó xử.
+```
+
+#### Beat `SC07-VB091`
+
+**`T116`** (HUYỀN) -> `T116_HUYEN_d906ffd3fa2b.wav`
+```text
+Mẹ ơi, nếu con không thương cậu Kim thì sao?
+```
+
+**`T117`** (MẸ HUYỀN) -> `T117_ME_HUYEN_5bdedc71288e.wav`
+```text
+Bao giờ lấy chồng khắc rõ, con ạ.
+```
+
+#### Beat `SC07-VB092`
+
+**`T118`** (NGƯỜI DẪN) -> `T118_NGUOI_DAN_8c6a0f226a6d.wav`
+```text
+Mẹ Huyền không ác. Bà trả lại mảnh giấy chưa đọc, nhưng không trả quyền chọn chồng. “Bao giờ lấy chồng khắc rõ” là cách bà tránh nhìn thẳng vào câu hỏi của con gái, như năm mười sáu tuổi bà cũng từng tránh câu hỏi của chính mình.
+```
+
+#### Beat `SC07-VB093`
+
+**`T119`** (MẸ HUYỀN) -> `T119_ME_HUYEN_2380c000ce71.wav`
 ```text
 Sách gì mà con đọc mãi một trang, mặt đỏ cả lên thế? Đưa mẹ xem nào.
 ```
-**`T076`** (`HUYỀN` · THOẠI · 1/3 · nghỉ 0,85 s) -> `voice/T076_huyen_sc17.wav`
+
+#### Beat `SC07-VB094`
+
+**`T120`** (HUYỀN) -> `T120_HUYEN_820837a2eec1.wav`
 ```text
 Dạ, trang này khó ạ. Con đọc mãi chưa hiểu. Mẹ đừng lo, con tự đọc được.
 ```
 
-### `SC-18` — Bàn trốn · `T077–T082`
-- **Đạo diễn giọng:** Hạ giọng bàn việc; hy vọng ngây thơ trong nhịp, không nhạc sướt.
-- **Cấm lặp:** Hài ăn ít không biến nghèo thành trò cười.
-**`T077`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T077_narrator_sc18.wav`
+#### Beat `SC07-VB095`
+
+**`T121`** (NGƯỜI DẪN) -> `T121_NGUOI_DAN_0b3c20b38397.wav`
 ```text
-Giấu mãi không được. Đêm nào Huyền cũng nằm nghe tiếng guốc mẹ ngoài hành lang, sợ một ngày cánh cửa phòng mình bị mở tung. Một buổi chiều, cô gom hết tiền dành dụm, tiền mừng tuổi, tiền bán chiếc vòng bạc cũ, gói trong khăn tay mang ra gặp Lưu. Tay cô run vì sợ, mà mắt thì sáng vì lần đầu thấy một lối thoát.
-```
-**`T078`** (`HUYỀN` · THOẠI · 3/3 · nghỉ 0,45 s) -> `voice/T078_huyen_sc18.wav`
-```text
-Em đếm đi đếm lại rồi. Đủ hai vé tàu vào Nam, thuê một gian phòng nhỏ, và ăn được một tháng. Anh dạy học, em may vá, mình sống được.
-```
-**`T079`** (`LƯU` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T079_luu_sc18.wav`
-```text
-Em ăn một tháng, hay cả hai đứa ăn một tháng?
-```
-**`T080`** (`HUYỀN` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T080_huyen_sc18.wav`
-```text
-Cả hai, nếu anh ăn ít.
-```
-**`T081`** (`LƯU` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T081_luu_sc18.wav`
-```text
-Vậy thứ Bảy, chuyến sớm nhất.
-```
-**`T082`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T082_narrator_sc18.wav`
-```text
-Kế hoạch của hai người trẻ giản dị đến tội, giản dị như thể đời chỉ cần tình yêu và hai vé tàu. Nhưng chưa đợi tới thứ Bảy, thứ Năm đã có chuyện.
+Mẹ nhìn sách, rồi cổ áo the đen của Lưu, nơi vệt son đỏ đêm mưa vẫn còn như dấu tay không phai. Huyền đưa tách trà, ngón tay chạm tay anh lâu hơn cần thiết; Lưu kéo cổ áo, mặt đỏ tận tai. Yêu lén thời nay là giấu story, tắt định vị, đổi tên người yêu thành “anh họ”. Huyền có anh họ thật, chỉ tiếc anh họ ấy để son của cô trên cổ áo. Lễ giáo canh con gái rất kỹ, nhưng quên dạy đàn ông giặt áo.
 ```
 
-### `SC-19` — Tin định hôn · `T083–T092`
-- **Đạo diễn giọng:** Cha gắt có kiểm soát; người dẫn dryly ở xi-vi, mẹ im lặng supplement.
-- **Cấm lặp:** Trào phúng nhắm cha/Kim, không nhắm Huyền.
-**`T083`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T083_narrator_sc19.wav`
+#### Beat `SC07-VB096`
+
+**`T122`** (HUYỀN) -> `T122_HUYEN_eacf0dae13de.wav`
 ```text
-Tối thứ Năm, bữa cơm nhà ông phán bỗng im lặng khác thường. Cha ngồi đầu bàn, mẹ cúi mặt, bà hai phe phẩy quạt. Huyền linh cảm có chuyện, tay cầm đũa mà không gắp nổi. Ông phán đặt chén trà xuống, gọi cả nhà ra phòng khách, tuyên bố một việc ông đã tự quyết xong từ trước.
-```
-**`T084`** (`CHA HUYỀN` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T084_cha_sc19.wav`
-```text
-Cuối tháng này, con về làm dâu nhà cậu Kim.
-```
-**`T085`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,45 s) -> `voice/T085_narrator_sc19.wav`
-```text
-[dryly] Cậu Kim là tham tá, con nhà giàu khét tiếng ăn chơi, vét Tây, đồng hồ vàng, ô tô riêng, mặt bóng vì rượu và tự mãn, cười khoe răng vàng. Trong mắt ông phán, chừng ấy thứ gom lại thành một cái xi-vi biết đi quá hoàn hảo. Trong mắt Huyền, đó là một người lạ sắp thành chồng. Thời nay gọi là xem xi-vi rồi chốt, không cần phỏng vấn. Thời ấy còn tệ hơn, xi-vi do cha duyệt.
-```
-**`T086`** (`HUYỀN` · THOẠI · 3/3 · nghỉ 0,45 s) -> `voice/T086_huyen_sc19.wav`
-```text
-Cha, con chưa gặp người ta quá hai lần.
-```
-**`T087`** (`CHA HUYỀN` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T087_cha_sc19.wav`
-```text
-Nhà người ta giàu sang, có ô tô. Mày còn kén chọn cái gì?
-```
-**`T088`** (`HUYỀN` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T088_huyen_sc19.wav`
-```text
-Nhưng con không thương anh ấy.
-```
-**`T089`** (`CHA HUYỀN` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T089_cha_sc19.wav`
-```text
-Lấy nhau rồi khắc thương. Mẹ mày ngày xưa cũng thế, có sao đâu.
-```
-**`T090`** (`HUYỀN` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T090_huyen_sc19.wav`
-```text
-Mẹ con có sao không, cha đã hỏi mẹ chưa?
-```
-**`T091`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T091_narrator_sc19.wav`
-```text
-Cả nhà im phăng phắc. Bà mẹ cúi xuống, gấp đi gấp lại một góc khăn. Bà hiểu con gái hỏi đúng, mà cả đời bà chưa từng dám hỏi câu ấy. Im lặng không phải là đồng ý mà là thói quen chịu đựng.
-```
-**`T092`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T092_narrator_sc19.wav`
-```text
-Im lặng không lay chuyển được ông phán. Ông đập tay xuống bàn, chốt một câu: việc đã định, không bàn nữa. Huyền đứng chết lặng, kế hoạch thứ Bảy vỡ ngay tối thứ Năm. Ngay đêm ấy, chuyện cô sắp lấy nhà giàu đã lan đến tận phòng trọ của Lưu.
+Em đếm rồi. Khăn tay tiền mừng tuổi của em là phần lớn; cộng khoản anh dành dụm riêng thì đủ hai vé tàu vào Nam, thuê một gian phòng nhỏ, và ăn được một tháng. Anh giữ tiền của anh, em giữ khăn tay này, thứ Bảy mình góp lại ở ga. Anh dạy học, em may vá. Mình sống được.
 ```
 
-### `SC-20` — Lưu tuyệt vọng · `T093–T096`
-- **Đạo diễn giọng:** Sober, phẳng, chậm; lặng dài sau T096.
-- **Cấm lặp:** Cấm hài, cấm khóc/run, cấm chi tiết phương thức.
-**`T093`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T093_narrator_sc20.wav`
+#### Beat `SC07-VB097`
+
+**`T123`** (LƯU) -> `T123_LUU_8632de2ba8a1.wav`
 ```text
-[sober] Đêm ấy, trong phòng trọ chật, ngọn đèn dầu cháy cạn dần bên cuốn sách sờn gáy. Lưu nghe người nhà báo tin đính hôn trước, tưởng mọi đường đã tắt, tưởng Huyền bị ép gả thật rồi. Anh ngồi rất lâu trước trang giấy trắng, nhớ lại tiếng Huyền cười, nhớ gói tiền trong khăn tay, nhớ câu cả hai nếu anh ăn ít. Anh tự hỏi mình có gì để giữ cô lại, ngoài một cuốn sách sờn gáy và hai bàn tay trắng. Rồi anh chỉ để lại mấy dòng tuyệt mệnh ngắn ngủi.
-```
-**`T094`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 1,4 s) -> `voice/T094_narrator_sc20.wav`
-```text
-[sober] Chiều hôm sau, người nhà báo tin: Lưu đã tự kết liễu đời mình. Phòng trọ vẫn nguyên mùi dầu đèn, cuốn sách vẫn mở ở trang cũ, như anh chỉ vừa bước ra ngoài một lát.
-```
-**`T095`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,45 s) -> `voice/T095_narrator_sc20.wav`
-```text
-[sober] Còn lá thư Huyền viết vội ngay trong đêm, giục anh giữ hẹn sáng thứ Bảy, mãi sáng hôm sau mới tới nơi, nằm ngay trên bàn chưa kịp bóc. Chỉ chậm một đêm. Đời người đôi khi chỉ chậm một đêm là không còn đường quay lại.
-```
-**`T096`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 1,6 s) -> `voice/T096_narrator_sc20.wav`
-```text
-[sober] Xin đừng ai lãng mạn hóa sự ra đi của một người trẻ. Lưu không ra đi vì tình yêu đẹp, anh ra đi vì tuyệt vọng, vì nghèo, vì người lớn khép cả hai cánh cửa cùng lúc mà không để lại một khe sáng nào. Nếu đêm ấy có một người chịu nghe anh nói hết câu, như anh từng nghe Huyền, có lẽ đã khác.
+Tiền của anh ít thế này, người ta lại bảo anh dụ con gái nhà ông phán, ăn theo tiền mừng tuổi của em.
 ```
 
-### `SC-21` — Tang tóc lặng · `T097–T100`
-- **Đạo diễn giọng:** Lạnh, đều; kéo cắt vải supplement, giọng không run.
-- **Cấm lặp:** Cấm hài, cấm sướt mướt.
-**`T097`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T097_narrator_sc21.wav`
+#### Beat `SC07-VB098`
+
+**`T124`** (HUYỀN) -> `T124_HUYEN_9300b7788f3a.wav`
 ```text
-[sober] Huyền khóc đến khản đặc cả giọng, mắt sưng, tay ôm cuốn sách Lưu để lại. Vậy mà ngay ngoài phòng khách, thợ may vẫn trải vải gấm đỏ rượu đo áo cưới, tiếng kéo cắt vải đều đều như không có ai vừa ra đi. Hoa cưới đã đặt đầy phòng khách, mùi hoa ngọt đến ngạt, Huyền ngồi giữa hoa mà như ngồi giữa một đám tang không ai thừa nhận.
-```
-**`T098`** (`MẸ HUYỀN` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T098_me_sc21.wav`
-```text
-Nín đi con. Họ hàng người ta đang nhìn, người ta cười cho. Chuyện đã rồi, khóc cũng không đổi được gì.
-```
-**`T099`** (`HUYỀN` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T099_huyen_sc21.wav`
-```text
-Vâng. Con nín. Con nín cho họ hàng nhìn, cho cha mẹ yên tâm, cho đám cưới được trọn vẹn. Chỉ có con là không trọn vẹn nữa thôi.
-```
-**`T100`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T100_narrator_sc21.wav`
-```text
-[sober] Cô nín thật, nước mắt khô dần, mặt lạnh dần. Rồi cô ngồi im, giơ tay cho thợ may đo áo cưới, như một con búp bê biết nghe lời. Trong lòng cô, một phần đã ra đi cùng Lưu, phần còn lại học cách im lặng. Người ta đo áo cho cô, mà không ai đo nỗi đau của cô. Lễ giáo chỉ cần cô ngoan, không cần cô sống.
+Anh ăn ít một chút là đủ cả hai. Người ta bảo gì mặc người ta.
 ```
 
-### `SC-22` — Chặng 3 — Lấy chồng · `T101–T102`
-- **Đạo diễn giọng:** Pháo/trống trong nhịp câu dài; câu hook measured, lặng cuối cảnh.
-- **Cấm lặp:** Không đọc thẻ như tuyên bố rỗng.
-**`T101`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T101_narrator_sc22.wav`
+#### Beat `SC07-VB099`
+
+**`T125`** (LƯU) -> `T125_LUU_34ad40f726a1.wav`
 ```text
-Cuối tháng, đúng ngày ông phán chọn, pháo nổ giòn ngoài cổng, trống chiêng rộn cả phố, xe hoa bóng loáng đỗ trước sân gạch. Nhà ông phán mở tiệc lớn, khách ra vào như hội, ai cũng khen ông khéo gả con vào chỗ giàu sang. Chỉ có cô dâu trong áo gấm đỏ rượu đứng lặng sau rèm, nghe tiếng pháo mà như nghe tiếng cửa nhà mình khép lại.
-```
-**`T102`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T102_narrator_sc22.wav`
-```text
-Đám cưới này không có chú rể. Chỉ có người mua, và món hàng đẹp nhất chợ hôm ấy. Bạn nghe có quen không? Cưới xin mà người ta bàn tiền, bàn nhà, bàn xe, chỉ không bàn xem cô dâu có muốn hay không.
+Anh đã tính rồi: thứ Bảy chuyến sớm nhất, vào Nam, anh xin dạy học, em may vá. Anh nghèo thật, không ô tô, không nhà lầu. Có khi cha mẹ từ mặt em. Anh nói hết rồi đấy — em còn muốn đi không?
 ```
 
-### `SC-23` — Đám cưới nhà giàu · `T103–T106`
-- **Đạo diễn giọng:** Khách rộn, Kim tự mãn; T105 dryly, T106 hạ xuống trống rỗng.
-- **Cấm lặp:** Hài tỉnh bơ nhắm Kim, không cười cô dâu.
-**`T103`** (`KHÁCH` · THOẠI · 3/3 · nghỉ 0,45 s) -> `voice/T103_khach_sc23.wav`
+#### Beat `SC07-VB100`
+
+**`T126`** (HUYỀN) -> `T126_HUYEN_3eb4ebd18066.wav`
 ```text
-Đẹp đôi quá! Cô dâu xinh như hoa, chú rể tân thời, ô tô riêng, nhất ông phán rồi còn gì!
-```
-**`T104`** (`KIM` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T104_kim_sc23.wav`
-```text
-Cảm ơn các bác. Nhà em kén lắm, phải chọn người đẹp nhất Hà Nội mới xứng. Các bác cứ uống, hôm nay nhà em bao hết.
-```
-**`T105`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,45 s) -> `voice/T105_narrator_sc23.wav`
-```text
-[dryly] Kim cười tươi, răng vàng lóe dưới đèn, tay nâng ly rượu đi khắp bàn, khoe vợ như khoe chiếc ô tô mới. Ai khen cô dâu đẹp, anh ta gật đầu như người ta đang khen tài chọn hàng của mình. Flex vợ như flex xe, cổ điển, tôn trọng.
-```
-**`T106`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,85 s) -> `voice/T106_narrator_sc23.wav`
-```text
-Còn cô dâu suốt buổi tiệc chỉ nhìn đúng một chỗ trên mặt đất, nơi tà áo gấm quét qua bụi. Tiếng cười, tiếng ly chạm, tiếng nhạc tân thời, tất cả như vọng từ một căn phòng khác. Huyền ngồi giữa đám cưới của chính mình mà như khách lạ, trong đầu chỉ còn cuốn sách sờn gáy và một cái tên không ai nhắc.
+Em sợ nghèo. Sợ đói nữa. Sợ sau này anh nhìn em rồi hối hận. Nhưng ở nhà... mẹ ngồi cuối bàn, gắp rau, rồi lại bảo em lấy chồng khắc rõ. Em không muốn thế. Anh ăn ít một chút, em may vá, mình thử sống xem.
 ```
 
-### `SC-24` — Ở riêng như bà hoàng · `T107–T110`
-- **Đạo diễn giọng:** Kim khoe đều; người dẫn mỉa nhẹ, không chua quá.
-- **Cấm lặp:** Giải thích tham tá không giảng bài.
-**`T107`** (`KIM` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T107_kim_sc24.wav`
+#### Beat `SC07-VB101`
+
+**`T127`** (NGƯỜI DẪN) -> `T127_NGUOI_DAN_6182784c05bd.wav`
 ```text
-Nhà mới đây, ở riêng cho tự do. Phòng khách đèn chùm, bàn trang điểm gương lớn, người hầu đã dọn sẵn. Em chẳng phải động tay việc gì, chỉ việc làm bà hoàng của anh.
-```
-**`T108`** (`HUYỀN` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T108_huyen_sc24.wav`
-```text
-Thế cả ngày em làm gì, ngồi nhìn gương à?
-```
-**`T109`** (`KIM` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T109_kim_sc24.wav`
-```text
-Làm đẹp chứ sao. Sáng uốn tóc, chiều thử áo, tối đi tiếp khách với anh. Vợ tham tá thì phải ra dáng phu nhân.
-```
-**`T110`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T110_narrator_sc24.wav`
-```text
-Tham tá thời Pháp thuộc là công chức hành chính hạng trung, kiểu chuyên viên nhà nước thời nay, lương cao, có ô tô, có tiếng nói. Kim tự hào cái chức ấy như tự hào vợ đẹp vậy. Và tối nào, căn phòng khách nhà Kim cũng sáng đèn như mở hội, tiếng ly rượu vang chạm nhau, tiếng nhạc khiêu vũ tràn qua cửa sổ, mùi nước hoa và thuốc lá quyện thành một thứ tự do do chồng ban. Huyền đứng giữa hội mà thấy mình như món đồ trang trí đắt tiền nhất phòng.
+Huyền đã đếm tiền, tính phòng, tính cả bữa ăn. Cha cô tính chuyện gả vào nhà giàu, mẹ tính sao cho yên nhà. Chẳng ai hỏi cô muốn sống với ai.
 ```
 
-### `SC-25` — Kim sùng Âu hóa · `T111–T113`
-- **Đạo diễn giọng:** Kim khoe; người dẫn dryly, câu ok phẳng để khán giả tự cười.
-- **Cấm lặp:** Gợi cảm ở ánh mắt khách, giọng Huyền không mời gọi.
-**`T111`** (`KIM` · THOẠI · 3/3 · nghỉ 0,45 s) -> `voice/T111_kim_sc25.wav`
+#### Beat `SC07-VB102`
+
+**`T128`** (LƯU) -> `T128_LUU_eb72b16fccde.wav`
 ```text
-Giới thiệu các anh, vợ tôi đây. Eo thon, da trắng, nhảy khéo, cười một cái là cả phòng phải nhìn. Các anh thấy vợ tôi có thua bà Tây nào không?
-```
-**`T112`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,45 s) -> `voice/T112_narrator_sc25.wav`
-```text
-[dryly] Anh ta giới thiệu vợ theo đúng thứ tự người ta giới thiệu ô tô: dáng trước, máy sau. Huyền đứng cười trong chiếc áo dài ôm lấy eo thon, cổ áo hở vừa đủ để ánh đèn chùm lướt trên làn da trắng, môi đỏ, tóc uốn ôm lấy vai. Cả phòng đàn ông đều nhìn, có người quên cả nâng ly. Cô cầm ly rượu mà ngón tay lạnh ngắt. Được khen đẹp mà như bị đem ra đấu giá. Kim nói vậy thì cứ ok đi, cả phòng gật gù, không ai hỏi Huyền có ok không.
-```
-**`T113`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T113_narrator_sc25.wav`
-```text
-Nhưng giữa đám khách ồn ào ấy, cửa bỗng mở, một người đàn ông bước vào, vét cắt khéo, giày bóng, ánh mắt chậm rãi quét khắp phòng rồi dừng lại ở Huyền lâu hơn mức lịch sự. Kim lập tức hạ giọng cung kính hẳn đi, như học trò gặp thầy.
+Thứ Bảy nhé. Chuyến sớm nhất, anh đã hỏi giờ tàu rồi. Anh ra ga trước, tiền của anh giữ chỗ; em mang khăn tay tới góp phần còn lại. Ít áo thôi. Đôi giày kia... để lại đi, chạy không kịp.
 ```
 
-### `SC-26` — Tân xuất hiện · `T114–T116`
-- **Đạo diễn giọng:** Tân ngọt chậm; người dẫn dryly ở nịnh, rồi nghiêm ở cảm nhận Huyền.
-- **Cấm lặp:** Hài nhắm Kim nịnh, không biến ánh mắt Tân thành lãng mạn sạch.
-**`T114`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T114_narrator_sc26.wav`
+#### Beat `SC07-VB103`
+
+**`T129`** (HUYỀN) -> `T129_HUYEN_cb9650ae57a6.wav`
 ```text
-[dryly] Đó là ông Tân, doanh nhân giàu có, vét trắng, nhẫn kim cương lóe sáng, nổi tiếng hào hoa và hào phóng với đàn bà đẹp. Kim đang kẹt vốn, nợ chồng nợ, rất cần mối làm ăn lớn qua tay ông ta. Thế nên Kim nịnh Tân như nịnh thần tài. Tân chưa ngồi, Kim đã kéo ghế. Tân chưa nâng ly, Kim đã rót rượu. Cổ điển, tôn trọng.
-```
-**`T115`** (`TÂN` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T115_tan_sc26.wav`
-```text
-Lâu nay nghe tiếng bà Kim đẹp nhất Hà Nội, giờ mới được gặp. Người ta kể vẫn còn thiếu, thiếu cái thần thái này.
-```
-**`T116`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,85 s) -> `voice/T116_narrator_sc26.wav`
-```text
-[dryly] Tân nói miệng ngọt như mía lùi, tay nâng ly rượu, đôi mắt dừng trên Huyền lâu hơn phép lịch sự, lướt từ môi đỏ xuống eo thon như đang nhẩm xem mối này lời hay lỗ. Kim đứng bên cạnh cười toe, vợ mình bị nhìn mà anh ta thấy tự hào. Nói vậy thì cứ ok đi. Huyền cảm nhận ánh mắt ấy trên da mình, vừa sợ vừa lạ lẫm một cảm giác được đàn ông thật sự khao khát.
+Em mang theo chứ. Đôi giày ấy là thứ đầu tiên em tự chọn. Anh không được bỏ nó lại.
 ```
 
-### `SC-27` — Chồng đưa vợ ra giao thiệp · `T117–T121`
-- **Đạo diễn giọng:** Kim tỉnh bơ tính toán; Huyền sắc lạnh; T120 dryly, T121 hạ nhịp.
-- **Cấm lặp:** Không lặp nhiệm vụ bằng giọng giảng; hài dịch cabin khô.
-**`T117`** (`KIM` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T117_kim_sc27.wav`
+#### Beat `SC07-VB104`
+
+**`T130`** (NGƯỜI DẪN) -> `T130_NGUOI_DAN_4f0862c04e84.wav`
 ```text
-Kim kéo Huyền ra sau tấm rèm, tay vẫn cầm ly rượu, giọng hạ xuống như bàn chuyện làm ăn. "Em tiếp ông Tân cho chu đáo vào. Ông ấy thích người đẹp biết chuyện. Mối này mà thành thì nhà mình phất, đừng làm anh mất mặt."
-```
-**`T118`** (`HUYỀN` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T118_huyen_sc27.wav`
-```text
-Huyền nhìn qua khe rèm. Ngoài kia, Tân đang nâng ly, mắt vẫn hướng về phía cô, chờ. "Chu đáo là thế nào hả anh? Rót rượu, mỉm cười, hay ngồi yên cho ông ấy ngắm?"
-```
-**`T119`** (`KIM` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T119_kim_sc27.wav`
-```text
-"Cả ba. Cười nhiều vào, ngồi sát một chút, ông ấy nói gì cũng gật đầu. Đừng để khách buồn. Vợ tham tá thì phải biết giao thiệp chứ."
-```
-**`T120`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T120_narrator_sc27.wav`
-```text
-[dryly] Dịch cabin cho dễ hiểu nhé: chồng cô vừa giao nhiệm vụ hệ thống, chỉ tiêu là một mối làm ăn, còn công cụ là nụ cười của vợ. Huyền nghe mà lòng lạnh dần, hóa ra trong mắt chồng, cô không phải vợ, cô là một khoản đầu tư. Rồi đích thân Kim kéo chiếc ghế, chân ghế rít một tiếng dài trên nền gạch hoa, đặt Huyền ngồi sát bên Tân đến mức tà áo dài chạm vào ống quần vét trắng. Ánh đèn chùm lướt trên cổ tay trắng của cô khi cô nâng ly, Tân nhìn không chớp mắt. Kim lùi lại một bước, hài lòng như vừa bày xong món đồ quý nhất lên bàn tiệc.
-```
-**`T121`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T121_narrator_sc27.wav`
-```text
-Kim tưởng mình đang đi một nước cờ cao tay: lấy vợ làm cầu nối, tiền sẽ tự chảy về nhà. Anh ta không ngờ Tân chỉ mỉm cười, nâng ly cảm ơn như cảm ơn người phục vụ. Cờ này Kim tưởng mình cầm quân, hóa ra mình chỉ là người kéo ghế.
+Hai vé tàu, một gian phòng nhỏ, một tháng ăn ít, một đôi giày không nỡ bỏ lại. Họ chỉ còn chờ qua thứ Năm, thứ Sáu. Nhưng cha Huyền đã chọn ngày trước họ.
 ```
 
-### `SC-28` — Vụng trộm bắt đầu · `T122–T128`
-- **Đạo diễn giọng:** Tân trơn tru; Huyền nửa tin, câu đầu tiên trong tuần sắc mà mềm.
-- **Cấm lặp:** Không tả vụng trộm trực diện; kết mở bằng vật chứng tách cà phê.
-**`T122`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T122_narrator_sc28.wav`
+#### Beat `SC07-VB105`
+
+**`T131`** (CHA HUYỀN) -> `T131_CHA_HUYEN_b5aedba64438.wav`
 ```text
-Ít tuần sau, những buổi tiếp khách ở nhà Kim biến thành những buổi hẹn riêng ngoài quán cà phê, góc khuất sau tấm rèm ren, tách cà phê nguội dần mà hai người vẫn chưa muốn đứng dậy.
-```
-**`T123`** (`TÂN` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T123_tan_sc28.wav`
-```text
-"Ở cạnh tôi, em mới đúng là em. Anh ấy chỉ biết đem em ra khoe, còn tôi biết nhìn em." Tân nói khẽ, ngón tay lướt nhẹ qua mu bàn tay Huyền trên mặt bàn, chậm đến mức cô cảm nhận rõ từng nhịp tim mình.
-```
-**`T124`** (`HUYỀN` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T124_huyen_sc28.wav`
-```text
-Huyền không rụt tay, chỉ mỉm cười, môi đỏ khẽ cong. "Câu này ông nói với mấy người rồi?"
-```
-**`T125`** (`TÂN` · THOẠI · 3/3 · nghỉ 0,45 s) -> `voice/T125_tan_sc28.wav`
-```text
-"Trời đất, em là người đầu tiên!"
-```
-**`T126`** (`HUYỀN` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T126_huyen_sc28.wav`
-```text
-"Đầu tiên trong tuần này?"
-```
-**`T127`** (`TÂN` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T127_tan_sc28.wav`
-```text
-Tân cười, ghé sát hơn, hơi thở ấm phả bên tai cô. "Đầu tiên mà tôi nói thật lòng. Tin tôi đi."
-```
-**`T128`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T128_narrator_sc28.wav`
-```text
-Huyền biết câu đó nghe quen, red flag to đùng mà vẫn thấy lòng mình mềm đi. Nhưng từ ngày Lưu mất, đã lâu lắm rồi mới có người hỏi cô buồn chuyện gì, nhìn cô như một người đàn bà chứ không phải một món đồ. Chiều hôm ấy, tách cà phê còn nguyên trên bàn, còn hai người thì biến mất sau tấm rèm ren. Chuyện gì xảy ra sau tấm rèm ấy, Huyền không ghi vào vở. Nhưng từ hôm đó, cô bắt đầu về nhà muộn hơn, và mỉm cười nhiều hơn.
+Cuối tháng này, con về làm dâu nhà cậu Kim. Việc đã định rồi, không bàn nữa.
 ```
 
-### `SC-29` — Kim khen vợ tân thời · `T129–T131`
-- **Đạo diễn giọng:** T129 tự hào; T130 dryly phẳng, T131 tin đồn nhanh hơn ô tô.
-- **Cấm lặp:** Deadpan, không giải thích punchline.
-**`T129`** (`KIM` · THOẠI · 3/3 · nghỉ 0,45 s) -> `voice/T129_kim_sc29.wav`
+#### Beat `SC07-VB106`
+
+**`T132`** (NGƯỜI DẪN) -> `T132_NGUOI_DAN_ebf6ff09da58.wav`
 ```text
-Tối hôm ấy phòng khách nhà Kim lại sáng đèn, ly rượu vang chạm nhau leng keng, bạn bè cười nói rộn ràng. Kim nâng ly, răng vàng lóe sáng, giọng đầy tự hào: "Vợ tôi tân thời lắm, giao thiệp rộng lắm, các anh thấy có ai bằng vợ tôi không?"
-```
-**`T130`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,45 s) -> `voice/T130_narrator_sc29.wav`
-```text
-[dryly] Rộng thật. Rộng đến mức lịch hẹn của Huyền còn kín hơn lịch tiếp khách của chồng.
-```
-**`T131`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T131_narrator_sc29.wav`
-```text
-[dryly] Cả phòng cười, Kim cười theo, chỉ có mấy bà vợ ngồi góc phòng là liếc nhau, môi mím lại. Tin đồn đi nhanh hơn ô tô nhà Kim, cả phố bắt đầu xì xào trước cả khi Kim kịp nhận ra mình vừa flex cái gì.
+Đũa Huyền rơi xuống bàn. Mẹ cúi xuống, bà hai che miệng. Ngoài hành lang, Lưu nhặt mảnh giấy “Thứ Bảy”, gấp lại rồi đứng yên. Anh muốn bước vào nói một câu, lại sợ người ta bảo kẻ ở trọ nghèo dụ dỗ con gái chủ nhà. Câu ấy nghẹn lại.
 ```
 
-### `SC-30` — Say men tự do · `T132–T134`
-- **Đạo diễn giọng:** Nhịp say sáng rồi hụt; T133 nhỏ, T134 gấp mà rõ.
-- **Cấm lặp:** Không đùa trên tự vấn; hài dừng ở flex cảnh trước.
-**`T132`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T132_narrator_sc30.wav`
+### Cảnh 08 — Thứ Bảy không đến · T133–T155 · 992 từ · [NO-HUMOR ZONE] · ~6:53 @150wpm+pause
+- **Chỉ dẫn giọng AI / Diễn xuất:** Vì sao thứ Bảy không đến? Phản kháng nghẹn → im lặng tang tóc. NO-HUMOR; tự hại sober, không phương thức/lãng mạn hóa.
+- **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-92 phòng đêm; SFX-100 ga xa; SFX-91 nhà ban ngày; diegetic: Không nhạc diegetic; im lặng có room tone; score: Score tối thiểu/rút hẳn ở phòng trọ Lưu và sách trao.
+
+#### Beat `SC08-VB107`
+
+**`T133`** (HUYỀN) -> `T133_HUYEN_bfb2ccc1f80a.wav`
 ```text
-Huyền nhận quà, nhận vòng ngọc, nhận những buổi hẹn sau rèm ren, và học cách nói dối ngày một trơn tru. Áo dài mới ôm eo, môi son đỏ, bước đi giữa đêm hội mà bao ánh mắt đàn ông ngoái theo. Cô thấy mình rực rỡ, thấy mình được khao khát, thấy mình cuối cùng cũng sống.
-```
-**`T133`** (`HUYỀN` · SUY NGHĨ · 1/3 · nghỉ 0,45 s) -> `voice/T133_huyen_sc30.wav`
-```text
-Đêm về, ngồi trước gương tháo vòng ngọc, cô bỗng hỏi mình: "Mình đang trả thù anh ấy, hay đang tự lừa mình?"
-```
-**`T134`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T134_narrator_sc30.wav`
-```text
-Cô viết câu ấy vào lề cuốn nhật ký rồi gạch đi, gạch mạnh đến rách giấy. Chưa kịp tự trả lời, thì ngoài cổng đã có tiếng ô tô phanh gấp, tiếng Kim quát tháo vọng vào sân. Chuyện vỡ lở rồi.
+Con không lấy cậu Kim.
 ```
 
-### `SC-31` — Dấu hiệu bị phát hiện · `T135–T138`
-- **Đạo diễn giọng:** Căng dần; người hầu run nhẹ, Kim cụt, lặng trước đọc lại thư.
-- **Cấm lặp:** Không nhảy cóc tai tiếng; T135.1/T135.2 là nhân quả, đọc như tích tụ.
-**`T135`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T135_narrator_sc31.wav`
+**`T134`** (CHA HUYỀN) -> `T134_CHA_HUYEN_bf9bbfa956fa.wav`
 ```text
-Sáng hôm sau, phòng khách còn vương mùi rượu vang đêm trước, ly chưa kịp rửa, ghế còn xô lệch. Kim ngồi một mình, tay gõ nhịp lên mặt bàn. Vì sợ tai tiếng làm hỏng việc làm ăn, anh ta đã dặn sẵn gia nhân: hễ có thư lạ gửi bà, phải trình cho ông trước.
-```
-**`T135.1`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T135.1_narrator_sc31.wav`
-```text
-Mấy tuần trước đó, Kim đã nghe loáng thoáng ở quán cà phê người ta nhắc tên vợ mình rồi cười. Về nhà, anh ta để ý thấy Huyền hay về muộn, áo dài thoang thoảng mùi nước hoa lạ, môi son đậm hơn mọi ngày. Hỏi thì cô chỉ nói đi dạo phố. Kim không bắt được tận tay, nhưng lòng đã gợn sóng.
-```
-**`T135.2`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T135.2_narrator_sc31.wav`
-```text
-Thế nên anh ta mới dặn gia nhân canh chừng thư từ. Tai tiếng không tự nhiên mà có, nó rỉ ra từng giọt, từ những buổi về muộn, từ nụ cười của người ngoài phố, cho đến sáng hôm ấy thì giọt nước tràn ly.
-```
-**`T136`** (`NGƯỜI HẦU` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T136_nguoi-hau_sc31.wav`
-```text
-Người hầu bước vào, tay cầm phong bì, giọng run run: "Thưa ông, sáng nay có người đưa lá thư này cho bà."
-```
-**`T137`** (`KIM` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T137_kim_sc31.wav`
-```text
-"Đưa đây." Kim giật lấy, xé phong bì, mắt quét từng dòng chữ. Mặt anh ta đỏ dần, rồi tái đi, tay cầm thư run lên.
-```
-**`T138`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T138_narrator_sc31.wav`
-```text
-Kim đọc một lượt. Đọc lại lần nữa. Rồi gấp làm tư, bỏ vào túi áo, đứng dậy đi thẳng xuống phòng khách, giày nện cộp cộp trên nền gạch hoa.
+Mày nói lại xem?
 ```
 
-### `SC-32` — Kim bắt gặp · `T139–T144`
-- **Đạo diễn giọng:** Kim quát có kiểm soát; Huyền lạnh; T142 measured lặng 1,2s, T142.1 như đàn ông từng trải nói với anh em.
-- **Cấm lặp:** Câu đau phẳng; bình luận người dẫn không công kích đàn ông, nói đời.
-**`T139`** (`KIM` · THOẠI · 3/3 · nghỉ 0,45 s) -> `voice/T139_kim_sc32.wav`
+**`T135`** (HUYỀN) -> `T135_HUYEN_c60cf4c8d3c1.wav`
 ```text
-Huyền đang ngồi trước gương chải tóc thì cửa bật mở. Kim ném lá thư xuống bàn trang điểm, quát: "Cô làm nhục tôi trước cả cái đất Hà Nội này!"
-```
-**`T140`** (`HUYỀN` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T140_huyen_sc32.wav`
-```text
-Huyền nhìn lá thư, rồi nhìn chồng qua gương, giọng bình thản đến lạnh người: "Ai bảo tôi ngồi cạnh ông ta? Ai bảo tôi phải cười?"
-```
-**`T141`** (`KIM` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T141_kim_sc32.wav`
-```text
-"Tôi bảo cô tiếp khách. Tôi không bảo cô yêu khách."
-```
-**`T142`** (`HUYỀN` · THOẠI · 2/3 · nghỉ 1,2 s) -> `voice/T142_huyen_sc32.wav`
-```text
-[measured] Huyền đứng dậy, quay lại đối mặt chồng, mắt không chớp: "Anh dặn kỹ quá. Chỉ quên hỏi vợ anh có phải là người không."
-```
-**`T142.1`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T142.1_narrator_sc32.wav`
-```text
-[measured] Anh em nghe này, phụ nữ là sinh vật của cảm xúc. Đàn ông mình hay nghĩ vợ ở nhà là của mình rồi, không cần hỏi han, không cần nhìn ngó. Nhưng ngoài kia, chỉ cần một thằng đàn ông khác chịu nghe cô ấy nói hết câu, chịu hỏi cô ấy buồn chuyện gì, nhìn cô ấy như một người đàn bà thật sự, thì trái tim cô ấy sẽ tự tìm về phía người ấy. Không phải vì cô ấy hư, mà vì ở nhà cô ấy đã bị đối xử như một món đồ quá lâu. Kim bảo vợ ngồi cạnh Tân, cười với Tân, mà lại cấm cô có cảm xúc. Đó là bảo một người đứng dưới mưa mà không được ướt.
-```
-**`T143`** (`KIM` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T143_kim_sc32.wav`
-```text
-Kim nghẹn họng, rồi gằn từng tiếng: "Từ mai cô xuống bếp. Cái nhà này không còn bà chủ nào hết."
-```
-**`T144`** (`HUYỀN` · THOẠI · 2/3 · nghỉ 0,85 s) -> `voice/T144_huyen_sc32.wav`
-```text
-Huyền cười, nụ cười đau hơn khóc: "Bà chủ? Tôi chỉ là món đồ anh đem khoe. Đồ hỏng thì anh cất xuống bếp."
+Con không thương cậu ấy. Cha chưa hỏi con một câu nào, sao cha đã nhận lời người ta?
 ```
 
-### `SC-33` — Giáng xuống con sen · `T145–T146`
-- **Đạo diễn giọng:** Sober, tương phản phòng khách/bếp bằng nhịp chậm.
-- **Cấm lặp:** Không đùa trên nỗi đau, không khóc.
-**`T145`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T145_narrator_sc33.wav`
+#### Beat `SC08-VB108`
+
+**`T136`** (CHA HUYỀN) -> `T136_CHA_HUYEN_d7e70987384d.wav`
 ```text
-[sober] Người đàn bà từng mặc áo dài lụa đi khiêu vũ, sáng hôm sau mặc áo nâu cầm chổi quét sân, tay phồng rộp vì nước lạnh, làm chẳng khác nào con sen, tức người ở trong nhà. Khách khứa vẫn tới, Kim vẫn cười nói rộn ràng trên phòng khách, chỉ có Huyền là biến mất khỏi mọi bữa tiệc.
-```
-**`T146`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T146_narrator_sc33.wav`
-```text
-[sober] Kim không dám đuổi cô đi, sợ thiên hạ đàm tiếu. Còn Huyền cũng không còn đường về nhà mẹ đẻ: cha mẹ cô sợ mang tiếng xấu với họ hàng, đã sớm nhắn không cho cô bước qua cổng. Cô ngồi trong xó bếp tối, nghe tiếng nhạc khiêu vũ vọng xuống từ phòng khách, mà thấy đời mình như chiếc ly vỡ, không ai buồn nhặt.
+Con gái nhà này không cần thương trước. Lấy chồng rồi khắc thương. Nhà cậu Kim là tham tá, có ô tô, có của ăn của để. Mày định làm mất thể thống nhà này đến bao giờ?
 ```
 
-### `SC-34` — Nhẫn nhục chờ tha thứ · `T147–T149`
-- **Đạo diễn giọng:** Đều dài ngày; canh nóng nhỏ, câu kết phẳng như tự hiểu.
-- **Cấm lặp:** Không lặp cảnh 33; cảnh này là nhận thức, không chỉ khổ.
-**`T147`** (`NGƯỜI HẦU` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T147_nguoi-hau_sc34.wav`
+#### Beat `SC08-VB109`
+
+**`T137`** (BÀ HAI) -> `T137_BA_HAI_df7f1c1b6192.wav`
 ```text
-Nhiều tuần liền, Huyền ở xó bếp, sáng quét sân, trưa rửa bát, tối nghe tiếng nhạc khiêu vũ vọng xuống từ phòng khách. Người hầu lén để phần canh nóng: "Bà ơi, con để phần bà ít canh nóng nhé?"
-```
-**`T148`** (`HUYỀN` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T148_huyen_sc34.wav`
-```text
-Huyền lắc đầu: "Đừng. Ông ấy thấy thì em mất việc."
-```
-**`T149`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T149_narrator_sc34.wav`
-```text
-Cô chờ Kim nguôi giận, chờ một câu tha thứ, chờ đến khi nhận ra chồng mình không giận vì mất vợ, anh ta giận vì mất mặt. Mất mặt thì không tha thứ được. Thế nên cô mới nghĩ đến Tân, người duy nhất từng hứa hẹn với mình.
+Chị cả nói với cháu đi. Con gái lớn rồi, kén chọn quá người ta lại bảo nhà mình không biết dạy. Cậu Kim giàu thế, bao nhiêu nhà muốn gả con mà không được.
 ```
 
-### `SC-35` — Tìm Tân cầu cứu · `T150–T152`
-- **Đạo diễn giọng:** Run nhẹ, rõ chữ; câu nhắc lời hứa chậm.
-- **Cấm lặp:** Không diễn run quá; bám víu nằm ở lặp lời hứa.
-**`T150`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T150_narrator_sc35.wav`
+#### Beat `SC08-VB110`
+
+**`T138`** (HUYỀN) -> `T138_HUYEN_2d81071e1269.wav`
 ```text
-Một buổi chiều, Huyền lẻn ra khỏi bếp, áo nâu còn vương mùi khói, đi dọc phố đến gõ đúng cánh cửa nhà ông Tân. Tay cô run, gõ ba tiếng rồi đứng chờ, tim đập thình thịch.
-```
-**`T151`** (`HUYỀN` · THOẠI · 3/3 · nghỉ 0,45 s) -> `voice/T151_huyen_sc35.wav`
-```text
-Cửa mở, Tân đứng đó trong vét trắng. Huyền bám lấy tay áo hắn: "Anh Tân, nhà tôi biết hết rồi. Anh đưa em đi."
-```
-**`T152`** (`HUYỀN` · THOẠI · 2/3 · nghỉ 0,85 s) -> `voice/T152_huyen_sc35.wav`
-```text
-"Anh từng bảo chưa gặp ai như em mà. Anh bảo ở cạnh anh, em mới đúng là em mà."
+Dì... dì thích nhà giàu thì dì... Con không nói nữa. Con chỉ xin cha mẹ hỏi con một câu thôi. Con có muốn không? Sao không ai hỏi con?
 ```
 
-### `SC-36` — Tân thoái thác · `T153–T156`
-- **Đạo diễn giọng:** Tân lạnh dần tỉnh bơ; Huyền sững rồi sắc.
-- **Cấm lặp:** Không quát; sắc lạnh hơn khóc.
-**`T153`** (`TÂN` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T153_tan_sc36.wav`
+#### Beat `SC08-VB111`
+
+**`T139`** (CHA HUYỀN) -> `T139_CHA_HUYEN_8bb42832b18e.wav`
 ```text
-Tân gỡ tay cô ra, lùi một bước, giọng lạnh dần: "Chuyện này khó lắm em. Anh sắp có chuyến đi Pháp, còn gia đình, còn danh dự nữa."
-```
-**`T154`** (`HUYỀN` · THOẠI · 3/3 · nghỉ 0,45 s) -> `voice/T154_huyen_sc36.wav`
-```text
-Huyền sững lại, rồi mắt sắc lên: "Lúc anh thề, danh dự của anh đi đâu?"
-```
-**`T155`** (`TÂN` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T155_tan_sc36.wav`
-```text
-Tân nhún vai, tỉnh bơ: "Thật ra anh nói em đừng giận, bên ngoài anh cũng còn dăm bảy cô. Mình vui với nhau là chính."
-```
-**`T156`** (`TÂN` · THOẠI · 1/3 · nghỉ 0,85 s) -> `voice/T156_tan_sc36.wav`
-```text
-"Đừng làm khó nhau. Anh lo cho em một khoản này coi như xong chuyện."
+Láo! Từ hôm nay mày ở trong phòng, không ra phố, không tiếp khách, không đọc sách vớ vẩn nữa. Cuối tháng này cưới. Ai còn dung túng cho nó, đừng trách tao.
 ```
 
-### `SC-37` — Hai nhẫn kim cương · `T157–T158`
-- **Đạo diễn giọng:** Lặng, trầm; kim cương lóe đọc lạnh.
-- **Cấm lặp:** Im lặng trước hành động; không nhạc sướt.
-**`T157`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T157_narrator_sc37.wav`
+#### Beat `SC08-VB112`
+
+**`T140`** (CHA HUYỀN) -> `T140_CHA_HUYEN_ec3538c2398c.wav`
 ```text
-Hắn đặt lên bàn hai chiếc nhẫn kim cương kèm tờ giấy tiễn, nhẹ tay như người ta thanh toán một bữa ăn. Kim cương lóe sáng dưới đèn, đẹp lạnh lùng.
-```
-**`T158`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T158_narrator_sc37.wav`
-```text
-Huyền nhìn hai chiếc nhẫn rất lâu, nhớ những buổi chiều sau rèm ren, nhớ câu "em là người đầu tiên". Rồi cô đẩy thẳng chúng ngược về phía hắn, tay không run nữa.
+Còn cậu Lưu, nhà tôi không tiện giữ khách nữa. Sáng mai cậu thu xếp đi nơi khác ôn thi.
 ```
 
-### `SC-38` — Từ chối và bỏ về · `T159–T161`
-- **Đạo diễn giọng:** Huyền rõ chữ; người dẫn hạ giọng rồi dryly ở câu đời.
-- **Cấm lặp:** Trào phúng người dẫn sau kiêu hãnh, không cười Huyền.
-**`T159`** (`HUYỀN` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T159_huyen_sc38.wav`
+#### Beat `SC08-VB113`
+
+**`T141`** (HUYỀN) -> `T141_HUYEN_ba152f42f3eb.wav`
 ```text
-"Anh cất đi. Em mất nhiều thứ rồi, nhưng không nhận tiền bố thí để anh đi yên thân đâu."
-```
-**`T160`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,45 s) -> `voice/T160_narrator_sc38.wav`
-```text
-Cô bước ra giữa cơn mưa đêm, áo nâu ướt sũng, trong túi còn đúng mấy hào. Phố vắng, đèn đường vàng vọt, tiếng mưa gõ trên mái hiên.
-```
-**`T161`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T161_narrator_sc38.wav`
-```text
-[dryly] Không nơi nào để đi, đêm ấy cô lại phải lê bước về đúng ngôi nhà vừa nhốt mình dưới bếp. Anh em thấy không, đàn ông hứa thì hay lắm, đến lúc phải chịu trách nhiệm thì ai cũng bận đi Pháp. Tân red flag to đùng, Huyền thấy mà vẫn đâm đầu, đúng là yêu vào thì ai cũng mù. Còn Kim ở nhà vẫn tưởng mình khôn, vợ mình bị người ta trả lại như món hàng lỗi, anh ta còn không biết.
+Cha đuổi anh ấy vì anh ấy nghèo phải không? Anh ấy chỉ... anh ấy chịu nghe con nói thôi mà.
 ```
 
-### `SC-39` — Xó bếp dài ngày · `T162–T163`
-- **Đạo diễn giọng:** Chậm rồi bật quyết tâm; câu gương văn học, không nông.
-- **Cấm lặp:** Huyền không xấu đi; mệt nằm ở mắt sâu, không hốc hác diễn.
-**`T162`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T162_narrator_sc39.wav`
+#### Beat `SC08-VB114`
+
+**`T142`** (NGƯỜI DẪN) -> `T142_NGUOI_DAN_da991f635ea0.wav`
 ```text
-Cửa trước đã khóa, Huyền vòng vào bằng cửa bếp, áo ướt dính vào người, ngồi co ro bên bếp lửa tàn. Vài hôm sau, qua miệng người hầu, cô nghe tin ông Tân đã thu xếp vào Sài Gòn để kịp chuyến tàu sang Pháp. Hắn chạy nhanh thật, nhanh hơn cả lời hứa của hắn.
-```
-**`T163`** (`HUYỀN` · SUY NGHĨ · 1/3 · nghỉ 0,85 s) -> `voice/T163_huyen_sc39.wav`
-```text
-Huyền nhìn vào gương mờ, thấy gương mặt mình vẫn đẹp, chỉ gầy đi và buồn hơn, mắt sâu thẳm như hai giếng nước. Cô thì thầm với bóng mình trong gương: "Người ta có thể quên một lời hứa trong một đêm, nhưng người nghe thì mang nó đi suốt cả đời. Mình phải đi, không phải để níu hắn, mà để tự tay khép lại cánh cửa này."
+Huyền chỉ nói được một câu: “Con không lấy.” Mẹ cô cúi xuống chén cơm. Bà chưa từng được nói câu ấy với ai.
 ```
 
-### `SC-40` — Bán nữ trang · `T164–T166`
-- **Đạo diễn giọng:** Tiếng cân supplement; Huyền cụt, đếm tiền hai lần nhịp rõ.
-- **Cấm lặp:** Không bi lụy cân vàng; quyết liệt thực tế.
-**`T164`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T164_narrator_sc40.wav`
+#### Beat `SC08-VB115`
+
+**`T143`** (HUYỀN) -> `T143_HUYEN_e700b498c07a.wav`
 ```text
-Sáng hôm sau, Huyền mở hộp gỗ nhỏ, đồ hồi môn cha mẹ trao ngày cưới nay chỉ còn một đôi vòng và cái kiềng đeo cổ. Cô cầm lên, nặng trĩu, rồi gói vào khăn tay, bước ra phố.
-```
-**`T165`** (`HUYỀN` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T165_huyen_sc40.wav`
-```text
-Trong tiệm vàng, tiếng cân leng keng, Huyền đặt gói khăn lên mặt quầy: "Ông cân giúp tôi. Tôi bán cả."
-```
-**`T166`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T166_narrator_sc40.wav`
-```text
-Chỗ vàng bạc cuối cùng ấy đổi được một xấp tiền, vừa đủ tấm vé tàu vào thẳng Sài Gòn. Cô đếm tiền hai lần, rồi cất kỹ vào ngực áo.
+Mẹ ơi, con xin mẹ một lần thôi. Mẹ đưa mảnh giấy này cho anh Lưu. Mẹ không đọc cũng được. Mẹ chỉ đưa thôi.
 ```
 
-### `SC-41` — Đường tìm người · `T167–T170`
-- **Đạo diễn giọng:** Hành trình cạn dần; câu cuối measured, lặng sau rèm.
-- **Cấm lặp:** Không công kích đàn ông; nói đời về lòng nguội.
-**`T167`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T167_narrator_sc41.wav`
+#### Beat `SC08-VB116`
+
+**`T144`** (MẸ HUYỀN) -> `T144_ME_HUYEN_a94c481da48c.wav`
 ```text
-Tàu vào Sài Gòn, nắng gắt, phố đông, Huyền hỏi qua nhà ga, qua mấy dãy nhà trọ, tiền trong túi vơi đi từng ngày, áo nâu bạc màu mà dáng vẫn thanh, giày mòn gót, người qua đường vẫn ngoái nhìn. Mãi mới lần ra được căn nhà ông Tân đang ở tạm, cửa sơn xanh, rèm cửa sổ gác hai khép hờ.
-```
-**`T168`** (`HUYỀN` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T168_huyen_sc41.wav`
-```text
-Cô gõ cửa, giọng khản đặc: "Nhắn với ông Tân là có người từ Hà Nội vào đợi."
-```
-**`T169`** (`NGƯỜI HẦU` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T169_nguoi-hau_sc41.wav`
-```text
-Người hầu hé cửa, liếc cô từ đầu đến chân: "Ông chủ đi vắng ạ."
-```
-**`T170`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,85 s) -> `voice/T170_narrator_sc41.wav`
-```text
-Huyền ngẩng lên. Trên khung cửa sổ gác hai, có bàn tay vừa vội vàng kéo sập tấm rèm lại. Đời là vậy, khi người ta còn muốn, ngàn dặm cũng gần, khi lòng đã nguội, một tấm rèm cũng thành bức tường.
+Sáng mai mẹ đưa. Đêm nay cha con còn thức. Con ngủ đi, đừng làm mẹ khó xử nữa.
 ```
 
-### `SC-42` — Chặng 4 — Trụy lạc · `T171–T172`
-- **Đạo diễn giọng:** Sober, nặng ngắt rõ; xe kéo xa dần supplement.
-- **Cấm lặp:** Cấm hài; không dùng hook tên bị xóa nhảy cóc.
-**`T171`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T171_narrator_sc42.wav`
+#### Beat `SC08-VB117`
+
+**`T145`** (NGƯỜI DẪN) -> `T145_NGUOI_DAN_e4c372fd6387.wav`
 ```text
-[sober] Mấy ngày sau đêm mưa ấy, Huyền vẫn lang thang ở Sài Gòn, tiền cạn, không dám quay lại nhà Tân, cũng không còn mặt mũi về Bắc. Phố Sài Gòn về đêm đèn vàng hắt trên mặt đường ướt, tiếng xe kéo lóc cóc xa dần. Không người thân ở Sài Gòn, không tiền mua vé về Bắc, cha mẹ ở quê thì đã đoạn tuyệt. Huyền đứng giữa phố lạ, áo nâu mỏng, tay ôm chiếc túi vải rỗng, đẹp mà lạc lõng như một bông hoa rơi xuống vũng nước.
-```
-**`T172`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T172_narrator_sc42.wav`
-```text
-[sober] Hết sạch chỗ trú chân, cô lang thang ngoài phố đêm, bụng đói cồn cào, chân mỏi rã rời, thì gặp một người đàn bà chủ nhà trọ đứng dưới mái hiên, mắt nhìn cô từ đầu đến chân, chậm rãi, tính toán.
+Huyền ngồi bên cánh cửa gỗ lạnh, ôm khăn tay tiền. Mưa gõ mái ngói, nhưng phòng đối diện không còn tiếng lật sách. Lá thư đến muộn không vì người viết chậm, mà vì người cầm thư sợ: mẹ sợ cha, sợ mất thể thống, sợ con khổ, sợ điều mình không dám làm năm mười sáu tuổi. Bà giữ giấy trong tay áo suốt đêm, tự nhủ sáng mai đưa cũng chưa muộn.
 ```
 
-### `SC-43` — Không còn đường lui · `T173–T178`
-- **Đạo diễn giọng:** Giọng bà chủ ngọt đầu, đanh sau; áo mới/phấn son lặng, không chọn đi ở giả.
-- **Cấm lặp:** Bà chủ ngọt mà đanh, không diễn ác lố.
-**`T173`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T173_narrator_sc43.wav`
+#### Beat `SC08-VB118`
+
+**`T146`** (NGƯỜI DẪN) -> `T146_NGUOI_DAN_b73647cd8403.wav`
 ```text
-Bà chủ ấy quen nhìn người cùng đường, nhất là những cô gái đẹp sa cơ. Bà đón Huyền vào, dọn cơm nóng tận tay, canh còn bốc khói, giọng ngọt như mía lùi.
-```
-**`T174`** (`BÀ CHỦ` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T174_ba-chu_sc43.wav`
-```text
-"Cháu đói thì ăn đi đã. Tiền nong tính sau."
-```
-**`T175`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T175_narrator_sc43.wav`
-```text
-Đúng ba hôm sau, tiền nong được tính thật, cả tiền ăn, tiền ở lẫn tiền thuốc men, ghi rõ từng hào trong cuốn sổ tay của bà chủ. Huyền nhìn con số mà tay lạnh ngắt.
-```
-**`T176`** (`BÀ CHỦ` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T176_ba-chu_sc43.wav`
-```text
-Bà chủ khép sổ, giọng đanh lại: "Giờ cô lấy gì trả tôi? Thôi, ở lại đây làm. Cơm, áo, giường nằm có cả, đời này ai chẳng bán một thứ gì."
-```
-**`T177`** (`BÀ CHỦ` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T177_ba-chu_sc43.wav`
-```text
-"Người ta bán chữ, bán hàng. Mình bán nụ cười. Khác nhau mỗi cái biển hiệu."
-```
-**`T178`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T178_narrator_sc43.wav`
-```text
-Bà ta chẳng cần lớn tiếng dọa nạt. Chỉ cần một món nợ không trả nổi là đủ khóa cửa. Huyền ngồi lặng, nghe tiếng mưa gõ trên mái tôn. Bà chủ đặt trước mặt cô một bộ áo dài mới, thơm mùi vải, và một hộp phấn son. Cô nhìn bộ áo rất lâu. Ngoài kia mưa vẫn rơi, trong này đèn vẫn sáng. Bà chủ không giục, chỉ ngồi chờ, như người ta chờ một con cá tự cắn câu.
+Cùng đêm ấy, trong phòng trọ gần ga, đèn dầu cháy cạn bên sách sờn gáy. Chiều tối Lưu đã quay lại cổng nhà ông phán; cổng đóng, người gác bảo nhà có việc cưới xin, khách trọ cũ không được vào. Bạn trọ báo nhà Kim đã đưa sính lễ, Huyền bị nhốt, áo cưới đã đặt may. Lưu nhớ tiếng cô cười, khăn tay tiền cô vẫn giữ, câu “cả hai, nếu anh ăn ít”, vệt son trên cổ áo mình. Anh không có tiền chuộc, không quen ai mở được cổng ấy, quê xa, chỗ trọ học vừa bị đuổi.
 ```
 
-### `SC-44` — Vào làng chơi · `T179–T183`
-- **Đạo diễn giọng:** Huyền cười đắng tỉnh táo; bà chủ tỉnh bơ đời; T183 measured.
-- **Cấm lặp:** Câu bà chủ đúng một nửa phải rõ: ngoài kia giả vờ tình thương/lễ giáo.
-**`T179`** (`HUYỀN` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T179_huyen_sc44.wav`
+#### Beat `SC08-VB119`
+
+**`T147`** (LƯU) -> `T147_LUU_db76004db8d5.wav`
 ```text
-Huyền nhìn bộ áo dài mới, rồi ngẩng lên, cười đắng: "Cha tôi gả tôi để lấy tiếng giàu. Chồng tôi dùng tôi để lấy mối làm ăn. Người tình trả giá tôi bằng hai chiếc nhẫn. Giờ đến bà, bà trả giá tôi bằng một món nợ."
-```
-**`T180`** (`BÀ CHỦ` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T180_ba-chu_sc44.wav`
-```text
-Bà chủ không giận, chỉ mở cuốn sổ nợ, giọng tỉnh bơ: "Ở đây ít ra cô biết rõ giá của mình. Ngoài kia, người ta dùng cô mà còn bắt cô cảm ơn."
-```
-**`T180.1`** (`BÀ CHỦ` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T180.1_ba-chu_sc44.wav`
-```text
-Bà chủ nhìn Huyền, giọng đời: "Mẹ cô ngày xưa không dám trả lời, để tôi trả lời thay. Đàn bà sinh ra đã có giá, khác nhau ở chỗ ai là người ra giá. Cha mẹ ra giá bằng lễ giáo, chồng ra giá bằng mối làm ăn, còn ở đây, cô tự ra giá cho mình."
-```
-**`T181`** (`HUYỀN` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T181_huyen_sc44.wav`
-```text
-Huyền im lặng một lúc, rồi nói rõ từng chữ: "Bà ghi sổ đi. Nhưng đừng ghi tên thật của tôi. Cái tên ấy, cha mẹ tôi đã xóa rồi."
-```
-**`T182`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T182_narrator_sc44.wav`
-```text
-Bà chủ chấm mực, viết một cái tên khác, nét bút chậm rãi, mực đen loang trên giấy trắng. Từ nét bút ấy, cô con gái ông phán chính thức bước vào làng chơi.
-```
-**`T183`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T183_narrator_sc44.wav`
-```text
-[measured] Bà chủ nói đúng một nửa, và nửa đúng ấy mới đau. Ngoài kia, cha gả cô, chồng dùng cô, người tình trả giá cô, mà ai cũng nhân danh tình thương, lễ giáo, không ai chịu thừa nhận mình đang mua bán. Ở đây thì khác, giá ghi rõ trong sổ, nợ ghi rõ từng hào. Ít ra ở đây, người ta không giả vờ.
+Cô ấy có nhắn gì không?
 ```
 
-### `SC-45` — Đêm đầu tiên · `T184`
-- **Đạo diễn giọng:** Sober rất chậm, lặng 1,6s; câu vở phẳng.
-- **Cấm lặp:** Cấm hài, cấm gợi dục trực diện; gợi cảm chỉ trang phục/ánh mắt.
-**`T184`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 1,6 s) -> `voice/T184_narrator_sc45.wav`
+**`T148`** (BẠN TRỌ) -> `T148_BAN_TRO_a7e87ea70ed8.wav`
 ```text
-[sober] Đêm đầu tiên dưới ánh đèn đỏ, Huyền mặc bộ áo dài mới ôm lấy eo thon, môi son đỏ, tóc uốn ôm vai, đứng trước gương mà không dám nhìn thẳng vào mắt mình. Tiếng nhạc vọng từ phòng khách, tiếng ly chạm, tiếng cười đàn ông. Cô mở trang sau của cuốn nhật ký cũ, viết vỏn vẹn một dòng: hôm nay tôi không soi gương.
+Không. Cổng nhà ông phán đóng từ tối, có người canh. Sính lễ đưa rồi, người ta bảo cuối tháng cưới. Anh đừng quay lại cổng nữa, họ đuổi đấy.
 ```
 
-### `SC-46` — Khách đủ hạng · `T185–T189`
-- **Đạo diễn giọng:** Nhịp dồn; khách đạo mạo rồi hạ giọng, người dẫn dryly.
-- **Cấm lặp:** Châm biếm khách, không châm biếm Huyền.
-**`T185`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,45 s) -> `voice/T185_narrator_sc46.wav`
+#### Beat `SC08-VB120`
+
+**`T149`** (NGƯỜI DẪN) -> `T149_NGUOI_DAN_90f01a7b575c.wav` *([sober])* 
 ```text
-[dryly] Từ đó, khách tìm tới đủ hạng, ai cũng bị hút bởi vẻ đẹp của Huyền, eo thon, da trắng, ánh mắt buồn mà mê hoặc. Có ông ban ngày giảng luân lý, có ông làm thơ ca ngợi sự trinh tiết.
-```
-**`T186`** (`KHÁCH` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T186_khach_sc46.wav`
-```text
-Một ông khách nâng ly, giọng đạo mạo: "Cái nhà này thật là nỗi nhục của phong hóa!"
-```
-**`T187`** (`KHÁCH` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T187_khach_sc46.wav`
-```text
-Rồi ông ta liếc Huyền, hạ giọng: "Cho thêm ấm trà."
-```
-**`T188`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,45 s) -> `voice/T188_narrator_sc46.wav`
-```text
-[dryly] Nói cho dễ hiểu, ông ta vừa chê chỗ này làm hỏng đạo đức xã hội xong, đã ngồi lại tới tận hai giờ sáng, về sau cùng.
-```
-**`T189`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T189_narrator_sc46.wav`
-```text
-[dryly] Ban đêm họ gặp nhau ở đây, và ai cũng giả vờ không nhận ra ai. Tiện thật.
+[sober] Lưu nhìn mảnh giấy “Thứ Bảy” trong sách, đếm tiền dành dụm của mình, rồi nhìn chỗ Huyền sẽ đặt khăn tay tiền. Bạn trọ bảo sang nhờ thầy cũ nói một câu. Lưu lắc đầu: người ta sẽ bảo kẻ ở trọ nghèo dụ con gái ông phán bỏ nhà, anh không muốn Huyền mang tiếng vì mình. Anh biết cô bị nhốt, bị ép cưới, không phải đổi ý. Thứ Bảy chưa tới, nhưng sính lễ đã đưa, cổng có người canh, thư không tới. Lưu mở cuốn sổ, nhìn địa chỉ nhà thầy cũ đã ghi từ ngày mới lên Hà Nội. Anh gấp sổ lại. Chuyện học hành, anh từng dám xin thầy giúp. Chuyện này, anh không dám. Anh ngồi nghe còi tàu xa, không nghĩ ra nếu không trốn được thì học tiếp để làm gì.
 ```
 
-### `SC-47` — Sành sỏi dần · `T190–T192`
-- **Đạo diễn giọng:** Bà chủ đanh; Huyền cười trong giọng mà rỗng, cầu nối rõ địa lý.
-- **Cấm lặp:** Không diễn mời gọi; mệt đều là chính.
-**`T190`** (`BÀ CHỦ` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T190_ba-chu_sc47.wav`
+#### Beat `SC08-VB121`
+
+**`T150`** (NGƯỜI DẪN) -> `T150_NGUOI_DAN_50687ca89855.wav` *([sober])* 
 ```text
-Bà chủ đứng sau lưng Huyền trước gương, chỉnh lại cổ áo cho hở vừa đủ, giọng đanh: "Cười lên. Mắt cũng phải cười. Đàn ông trả tiền cho cái nhìn ấy đấy."
-```
-**`T191`** (`HUYỀN` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T191_huyen_sc47.wav`
-```text
-Huyền mỉm cười trong gương, môi đỏ cong lên, mắt long lanh: "Cười thế này được chưa ạ?"
-```
-**`T192`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T192_narrator_sc47.wav`
-```text
-Được đến mức chính cô cũng không phân biệt nổi đâu là giả. Nửa năm sau, món nợ của Huyền bị sang tay cho một ngôi nhà lớn ở phố đèn đỏ Hà Nội, cô lại quay về đúng thành phố cũ, chỉ khác cái tên.
+[sober] Đừng lãng mạn hóa sự ra đi của một người trẻ. Không phải một lá thư muộn giết Lưu, cũng không phải Huyền im lặng đồng ý. Anh bị đuổi, cổng có người canh, sính lễ chạy trước thứ Bảy, tiền và quan hệ đều không có, quê xa, chỗ trọ học và kỳ thi sụp xuống, thư bị giữ trong tay áo mẹ Huyền. Tự trọng lại khiến anh không chịu gõ cửa nhà thầy cũ xin giúp. Nếu thư đến kịp, nếu anh chịu xin một người giữ mình lại một đêm, có lẽ đã khác.
 ```
 
-### `SC-48` — Tiền và tủi nhục · `T193–T194`
-- **Đạo diễn giọng:** Đếm tiền nhịp khô; áo trễ vai/phấn son chỉ hình, giọng không gợi.
-- **Cấm lặp:** Không chua quá; đều và mệt.
-**`T193`** (`HUYỀN` · SUY NGHĨ · 1/3 · nghỉ 0,45 s) -> `voice/T193_huyen_sc48.wav`
+#### Beat `SC08-VB122`
+
+**`T151`** (MẸ HUYỀN) -> `T151_ME_HUYEN_49265076a9c2.wav`
 ```text
-Đêm về, Huyền ngồi trước gương đếm tiền, áo dài trễ vai, phấn son còn nguyên: "Trả bà chủ, trả tiền áo, trả tiền phấn. Còn lại ba đồng."
-```
-**`T194`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T194_narrator_sc48.wav`
-```text
-Nợ cũ vừa vơi đi một đồng thì bà chủ đã biên thêm món mới vào sổ. Vòng xoáy ấy không có điểm dừng.
+Tôi đến muộn mất rồi.
 ```
 
-### `SC-49` — Mệt mỏi · `T195–T197`
-- **Đạo diễn giọng:** Nhỏ, thương; câu gương thì thầm, bà chủ phẳng.
-- **Cấm lặp:** Bỏ bệnh; không diễn ốm, Huyền vẫn đẹp xanh xao.
-**`T195`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,45 s) -> `voice/T195_narrator_sc49.wav`
+**`T152`** (NGƯỜI DẪN) -> `T152_NGUOI_DAN_32c73371e9fc.wav`
 ```text
-Rồi Huyền mệt mỏi dần, người gầy đi, da vẫn trắng mà xanh xao, mắt sâu thẳm. Đêm nào cũng thức tới hai giờ sáng, sáng dậy lại trang điểm, cười, tiếp khách.
-```
-**`T196`** (`HUYỀN` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T196_huyen_sc49.wav`
-```text
-Một buổi sáng, cô nhìn mình trong gương, thì thầm: "Mình còn cười được bao lâu nữa?"
-```
-**`T197`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T197_narrator_sc49.wav`
-```text
-Bà chủ đi qua, liếc nhìn, chỉ nói một câu: mệt thì nghỉ một hôm, nợ vẫn tính. Huyền gấp khăn, đứng dậy, không nói gì nữa.
+Phòng trọ vẫn mùi dầu đèn, sách mở trang cũ như anh chỉ vừa bước ra ngoài. Mẹ đặt mảnh giấy Huyền lên bàn cạnh sách, vẫn gấp nguyên chưa ai bóc: “Đêm nay. Ga tàu. Em sẽ tới. Anh đừng đi một mình.” Rồi bà cầm cuốn sách sờn gáy của Lưu lên, mảnh giấy hẹn “Thứ Bảy” vẫn kẹp giữa những trang sách, mang về nhà ông phán. Chỉ chậm một đêm. Đời người đôi khi chỉ chậm một đêm là không còn đường quay lại.
 ```
 
-### `SC-50` — Bạn cũ xa lánh · `T198–T201`
-- **Đạo diễn giọng:** Bạn gái vội; Huyền mỉm cười buồn đẹp, người dẫn đời chậm.
-- **Cấm lặp:** Câu đau phẳng nhất; không khóc.
-**`T198`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T198_narrator_sc50.wav`
+#### Beat `SC08-VB123`
+
+**`T153`** (NGƯỜI DẪN) -> `T153_NGUOI_DAN_4999c54df404.wav` *([sober])* 
 ```text
-Một chiều đi dạo ngoài phố Hà Nội, nắng vàng hắt trên mặt đường, Huyền bất ngờ chạm mặt cô bạn thân từng rủ mình đi khiêu vũ năm nào, nay đã có chồng, áo dài gấm, tay đeo vòng ngọc.
-```
-**`T199`** (`BẠN GÁI` · THOẠI · 3/3 · nghỉ 0,45 s) -> `voice/T199_ban-gai_sc50.wav`
-```text
-Cô bạn sững lại, mắt mở to, rồi vội quay đi: "Huyền? Không, chắc tôi nhầm người."
-```
-**`T200`** (`HUYỀN` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T200_huyen_sc50.wav`
-```text
-Huyền mỉm cười, nụ cười buồn mà đẹp: "Vâng. Chị nhầm."
-```
-**`T201`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,85 s) -> `voice/T201_narrator_sc50.wav`
-```text
-Cô bạn kéo tay chồng rảo bước thật nhanh, như sợ mang tiếng với người đi đường. Huyền đứng lại giữa phố, tay ôm chiếc túi nhỏ, nhìn theo bóng bạn cũ xa dần. Đời là vậy, khi còn sáng, ai cũng muốn đứng gần, khi đã tối, ai cũng sợ bị lây bóng.
+[sober] Về nhà, mẹ đặt cuốn sách sờn gáy của Lưu vào tay Huyền, mảnh giấy “Thứ Bảy” vẫn nằm giữa trang. Trong phòng khách, thợ may trải gấm đỏ rượu đo áo cưới, kéo cắt đều đều như không ai vừa ra đi. Hoa cưới ngọt đến ngạt. Huyền ôm sách, mắt sưng không còn khóc, như ngồi giữa đám tang không ai thừa nhận. Người ta đo áo cho cô, không ai đo nỗi đau của cô. Lễ giáo chỉ cần cô ngoan, không cần cô sống.
 ```
 
-### `SC-51` — Nhớ Nàng Thơ · `T202–T203`
-- **Đạo diễn giọng:** Áp áo vào ngực supplement; câu cuối nhẹ như tự trêu.
-- **Cấm lặp:** Đau tự cười, không sướt.
-**`T202`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T202_narrator_sc51.wav`
+#### Beat `SC08-VB124`
+
+**`T154`** (CHA HUYỀN) -> `T154_CHA_HUYEN_d1340f960df9.wav`
 ```text
-Trở về căn phòng nhỏ, Huyền mở đáy rương ra, vẫn còn chiếc áo dài trắng thời đi học đã ngả màu vàng, thơm mùi long não. Cô áp áo vào ngực, nhớ lớp học, nhớ Quý đứng sau cột điện, nhớ Lưu tay kẹp sách sờn gáy.
-```
-**`T203`** (`HUYỀN` · THOẠI · 2/3 · nghỉ 0,85 s) -> `voice/T203_huyen_sc51.wav`
-```text
-Cô tự cười, mắt ướt: "Mặc không vừa nữa. Vứt thì không nỡ."
+Khóc xong rồi thì chuẩn bị cưới. Nhà người ta không chờ được đâu. Đừng làm mất thể thống nữa.
 ```
 
-### `SC-52` — Cuốn nhật ký bắt đầu · `T204–T205`
-- **Đạo diễn giọng:** Chậm; T205 measured, chữ rõ không run.
-- **Cấm lặp:** Không đọc như tuyên ngôn lớn; ý chí sáng lên nhỏ.
-**`T204`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T204_narrator_sc52.wav`
+#### Beat `SC08-VB125`
+
+**`T155`** (NGƯỜI DẪN) -> `T155_NGUOI_DAN_7aead1016a2a.wav`
 ```text
-Đêm mưa ấy, Huyền ngồi bên đèn dầu leo lét, gạt sang một bên mấy dòng rời rạc cũ, lật những trang giấy còn trắng tinh ở đầu cuốn nhật ký để viết lại trọn đời mình theo đúng thứ tự. Ngoài kia mưa gõ trên mái tôn, trong này ngòi bút run run trên giấy.
-```
-**`T205`** (`HUYỀN` · ĐỌC VỞ · 1/3 · nghỉ 0,85 s) -> `voice/T205_huyen_sc52.wav`
-```text
-[measured] Cô viết dòng đầu tiên, chữ rõ ràng, không run nữa: "Tôi tên là Huyền. Tôi viết tên thật, lần này thôi. Vì ngoài kia, không ai còn gọi tôi bằng cái tên ấy."
+Thứ Bảy không đến. Hai vé tàu không ai mua. Giày cao gót Huyền không nỡ bỏ nằm góc phòng cạnh khăn tay tiền buộc chặt. Đám cưới cậu Kim vẫn đến đúng hẹn, đủ sính lễ, đủ thể thống, chỉ thiếu một điều: cô dâu có muốn lấy chồng không. Huyền không khóc nữa. Im lặng của cô đáng sợ hơn tiếng khóc.
 ```
 
-### `SC-53` — Viết để cảnh tỉnh · `T206–T209`
-- **Đạo diễn giọng:** Giọng đọc vở gần, rõ; người dẫn supplement nợ dầu.
-- **Cấm lặp:** Đọc vở miệng không nhép; sắc lạnh thức tỉnh, không giảng đạo.
-**`T206`** (`HUYỀN` · ĐỌC VỞ · 1/3 · nghỉ 0,45 s) -> `voice/T206_huyen_sc53.wav`
+### Cảnh 09 — Đám cưới không chú rể · T156–T181 · 755 từ · ~5:18 @150wpm+pause
+- **Chỉ dẫn giọng AI / Diễn xuất:** Hôn nhân tử tế trên giấy thiếu điều gì? Hài cưới trưởng giả → phòng ngủ lạnh. Không cười bệnh/Huyền; Kim đa chiều.
+- **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-90 khách cưới/ly tách; SFX-92 phòng ngủ đêm; diegetic: BGM-43 nhạc cưới diegetic buồn trống + khách cưới; score: Score rút dưới nhạc cưới; phòng ngủ gần như chỉ room tone/nhẫn.
+
+#### Beat `SC09-VB126`
+
+**`T156`** (KIM) -> `T156_KIM_75c87a9bd90d.wav` *([confident])* 
 ```text
-[measured] "Nếu có cô gái nào đọc đến đây, xin cứ hỏi. Hỏi cho đến khi có người trả lời. Đừng im lặng như tôi, im lặng là cách người ta dạy con gái tự chôn mình."
-```
-**`T207`** (`HUYỀN` · ĐỌC VỞ · 2/3 · nghỉ 0,45 s) -> `voice/T207_huyen_sc53.wav`
-```text
-[measured] "Nếu có bậc cha mẹ nào đọc đến đây, xin nghe con mình nói hết một câu. Chỉ một câu thôi, có khi cứu được cả một đời người."
-```
-**`T208`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T208_narrator_sc53.wav`
-```text
-Cô viết liền mười bảy đêm dưới ngọn đèn dầu leo lét, mắt mờ đi, tay mỏi rã rời. Đêm nào bà chủ cũng ghi thêm tiền dầu vào sổ.
-```
-**`T209`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T209_narrator_sc53.wav`
-```text
-Đúng là mọi thứ đều tính thành nợ, trừ sự thật mà cô giữ được trên từng trang giấy. Sự thật ấy không ai mua được, cũng không ai xóa được.
+[confident] Em cười lên. Người ta đang nhìn vợ anh đấy.
 ```
 
-### `SC-54` — Quay lại khung mở · `T210`
-- **Đạo diễn giọng:** Sober trầm; mũ Quý lặng supplement.
-- **Cấm lặp:** Không lặp hook bằng cảm xúc thừa.
-**`T210`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T210_narrator_sc54.wav`
+**`T157`** (HUYỀN) -> `T157_HUYEN_a72b4715c8c6.wav`
 ```text
-[sober] Và đó là cuốn nhật ký mà đêm ấy, trong căn phòng ngập ánh đèn đỏ, Huyền đặt thẳng vào tay tôi. Áo dài ôm eo, son đỏ, ánh mắt khô và thẳng như lúc đầu. Tay cô run, nhưng mắt thì không khóc. Quý đứng bên cạnh, mũ cầm trong tay, không nói được câu nào.
+Họ nhìn em... hay nhìn cái áo, cái nhẫn anh vừa khoe? Em cười không nổi.
 ```
 
-### `SC-55` — Lời Huyền gửi lại · `T211–T213`
-- **Đạo diễn giọng:** Measured; nhấn rẻ lắm và không ai, lặng cuối.
-- **Cấm lặp:** Dứt khoát không khàn lố; câu đau phẳng.
-**`T211`** (`HUYỀN` · THOẠI · 1/3 · nghỉ 0,45 s) -> `voice/T211_huyen_sc55.wav`
+#### Beat `SC09-VB127`
+
+**`T158`** (NGƯỜI DẪN) -> `T158_NGUOI_DAN_55c5c80fd618.wav`
 ```text
-[measured] Huyền nhìn thẳng vào tôi, giọng khàn mà dứt khoát: "Anh cầm lấy. Đừng thương hại tôi, thương hại thì ai cho cũng được, rẻ lắm."
-```
-**`T212`** (`HUYỀN` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T212_huyen_sc55.wav`
-```text
-[measured] "Chỉ xin kể cho đúng: tôi không sinh ra đã thế này. Không ai sinh ra đã thế này cả."
-```
-**`T213`** (`HUYỀN` · THOẠI · 1/3 · nghỉ 0,85 s) -> `voice/T213_huyen_sc55.wav`
-```text
-[measured] "Kể cả những chỗ tôi sai. Đừng sửa giúp tôi. Sửa giúp là lại một lần nữa người ta dạy tôi phải ngoan."
+Khách cười, tưởng cô dâu đùa. Huyền cũng cười gượng, tay nắm chặt chiếc nhẫn rộng. Kim vẫn giữ cổ tay cô, quay sang nâng ly với khách. Áo gấm đỏ, tóc xõa, cả phòng nhìn cô; cô chỉ muốn ngồi xuống đâu đó khuất mắt.
 ```
 
-### `SC-56` — Quý lặng người · `T214–T216`
-- **Đạo diễn giọng:** Sober; Quý thấp, Huyền dịu một chút warmly.
-- **Cấm lặp:** Cấm hài; nghẹn rồi buông, không khóc.
-**`T214`** (`QUÝ` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T214_quy_sc56.wav`
+#### Beat `SC09-VB128`
+
+**`T159`** (KHÁCH) -> `T159_KHACH_df3763737f01.wav`
 ```text
-[sober] Quý cúi đầu, giọng nghẹn: "Ngày xưa anh chỉ biết yêu một Nàng Thơ trong thơ của anh. Anh yêu cái bóng của em, không phải em."
-```
-**`T215`** (`QUÝ` · THOẠI · 2/3 · nghỉ 0,45 s) -> `voice/T215_quy_sc56.wav`
-```text
-[sober] "Anh chưa một lần hỏi em đang nghĩ gì. Anh làm thơ tám khổ, mà không hỏi nổi một câu."
-```
-**`T216`** (`HUYỀN` · THOẠI · 1/3 · nghỉ 0,85 s) -> `voice/T216_huyen_sc56.wav`
-```text
-[warmly] Huyền nhìn Quý, ánh mắt dịu lại một chút: "Hôm nay anh hỏi được rồi đấy. Muộn thôi. Muộn còn hơn không bao giờ, anh Quý ạ."
+Đẹp đôi quá! Cô dâu xinh, chú rể tham tá, có ô tô riêng, nhà riêng, răng vàng sáng cả bàn tiệc. Ông phán gả con vào chỗ tử tế rồi.
 ```
 
-### `SC-57` — Người kể khép vở · `T217`
-- **Đạo diễn giọng:** Lặng nặng, câu dài chậm, không nhạc sướt trong giọng.
-- **Cấm lặp:** Im lặng 1,5s là diễn xuất.
-**`T217`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 1,5 s) -> `voice/T217_narrator_sc57.wav`
+#### Beat `SC09-VB129`
+
+**`T160`** (CHA HUYỀN) -> `T160_CHA_HUYEN_8e5cba11e145.wav`
 ```text
-[sober] Quý đứng lặng, chẳng buồn nhặt chiếc mũ dưới đất. Tôi ôm cuốn nhật ký bằng cả hai tay, nặng như ôm cả một đời người, rồi hai đứa lẳng lặng bước ra, không ai nói thêm câu nào.
+Nhà tôi gả con là phải chọn chỗ tử tế. Cậu Kim có chức, có xe, có nhà, sau này con Huyền chỉ việc hưởng phúc.
 ```
 
-### `SC-58` — Đêm mưa phố vắng · `T218`
-- **Đạo diễn giọng:** Sober chậm; mưa supplement.
-- **Cấm lặp:** Không kết tội bằng hình ảnh.
-**`T218`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,85 s) -> `voice/T218_narrator_sc58.wav`
+#### Beat `SC09-VB130`
+
+**`T161`** (NGƯỜI DẪN) -> `T161_NGUOI_DAN_2c364bb1af14.wav`
 ```text
-[sober] Cánh cửa gỗ khép lại sau lưng chúng tôi, tiếng then cài khô khốc. Ánh đèn đỏ vẫn hắt ra mặt đường ướt, mưa rơi đều đều. Huyền ở lại bên trong, với cuốn nhật ký đã trao đi, và một cái tên không ai gọi nữa.
+Cha Huyền đã xem kỹ chức, xe và nhà của Kim. Ông chỉ không hỏi con gái mình một câu: con có muốn không?
 ```
 
-### `SC-59` — Trang nhật ký cuối · `T219–T220`
-- **Đạo diễn giọng:** Measured đọc vở; mực nhòe chỉ hình, giọng rõ.
-- **Cấm lặp:** Cùng tông T010 nhưng chậm hơn, thức tỉnh.
-**`T219`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T219_narrator_sc59.wav`
+#### Beat `SC09-VB131`
+
+**`T162`** (MẸ HUYỀN) -> `T162_ME_HUYEN_083df6cf3960.wav`
 ```text
-Về đến nhà, đèn dầu thắp lên, tôi mở tới dòng chữ cuối cùng Huyền để lại ở bìa sau, chữ viết nghiêng, mực đã nhòe một góc.
-```
-**`T220`** (`HUYỀN` · ĐỌC VỞ · 1/3 · nghỉ 0,85 s) -> `voice/T220_huyen_sc59.wav`
-```text
-[measured] "Kể từ đầu. Đừng cắt lấy đoạn giữa rồi kết tội tôi. Ai cũng có một đoạn giữa không muốn ai nhìn, khác nhau ở chỗ có người được giấu, có người bị phơi ra."
+Nắm tay lại kẻo nhẫn rơi con ạ. Về nhà chồng, cái gì không vừa cũng phải nhẫn nhịn cho vừa.
 ```
 
-### `SC-60` — Bình minh Hà Nội · `T221`
-- **Đạo diễn giọng:** Sáng mà nặng; nhịp phố đều, câu cuối chùng.
-- **Cấm lặp:** Chua nhẹ, không mỉa quá.
-**`T221`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T221_narrator_sc60.wav`
+#### Beat `SC09-VB132`
+
+**`T163`** (HUYỀN) -> `T163_HUYEN_522693ba499a.wav`
 ```text
-Ngoài phố trời vừa hửng sáng, sương mỏng trên mặt hồ, xe kéo lại chạy lóc cóc, hàng phở bốc khói, bao người lương thiện lại bắt đầu một ngày sạch sẽ và bận rộn, như thể đêm qua chẳng có chuyện gì. Chỉ có tôi và Quý đi ngược dòng người, tay ôm cuốn nhật ký, lòng nặng trĩu.
+Mẹ ơi, ngày cưới cha, mẹ có cười không?
 ```
 
-### `SC-61` — Thẻ đúc kết · `T222–T226`
-- **Đạo diễn giọng:** Measured; câu hỏi treo, lặng sau mỗi lựa chọn.
-- **Cấm lặp:** Liệt kê ngắt rõ; không trả lời thay khán giả.
-**`T222`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T222_narrator_sc61.wav`
+**`T164`** (MẸ HUYỀN) -> `T164_ME_HUYEN_c1a3db891431.wav`
 ```text
-[measured] Bốn chặng đời trong cuốn nhật ký khép lại thành một vòng tròn: một đứa trẻ hỏi mà không ai đáp, một cô gái được dạy phải ngoan, mà không ai dạy cách sống.
-```
-**`T223`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T223_narrator_sc61.wav`
-```text
-Một người vợ bị chồng đẩy ra tiếp khách, rồi một người đàn bà bị khóa chân bằng cuốn sổ nợ.
-```
-**`T224`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,45 s) -> `voice/T224_narrator_sc61.wav`
-```text
-Vậy lỗi ở ai? Ở Huyền, người đã tò mò, đã yêu, đã vụng trộm, đã không chịu ngồi im trong lồng?
-```
-**`T225`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T225_narrator_sc61.wav`
-```text
-Ở cha mẹ giấu giếm rồi ép gả? Ở Kim đem vợ làm mồi, Tân mua tình bằng nhẫn, bà chủ giữ người bằng nợ?
-```
-**`T226`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T226_narrator_sc61.wav`
-```text
-[measured] Hay ở cả một xã hội Âu hóa nửa mùa, miệng hô tự do, tay vẫn giữ nguyên xiềng xích? Câu hỏi ấy, Huyền để lại cho bạn. Đừng vội trả lời, hãy nhớ câu đầu tiên cô nói: đừng kết tội khi chưa đọc hết.
+Mẹ không nhớ nữa. Lâu quá rồi.
 ```
 
-### `SC-62` — Hỏi khán giả · `T227–T229`
-- **Đạo diễn giọng:** Ấm, rõ; liệt kê khoảnh khắc như mở cửa cho khán giả.
-- **Cấm lặp:** Hỏi thật, không giảng đạo; Vũ Trọng Phụng chỉ kể.
-**`T227`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T227_narrator_sc62.wav`
+#### Beat `SC09-VB133`
+
+**`T165`** (NGƯỜI DẪN) -> `T165_NGUOI_DAN_310469bb693e.wav` *([dryly])* 
 ```text
-Tôi không giảng đạo. Vũ Trọng Phụng cũng không. Ông chỉ kể, rồi để người đọc tự thấy mình trong đó. Tôi chỉ hỏi bạn một câu.
-```
-**`T228`** (`NGƯỜI DẪN` · DẪN · 2/3 · nghỉ 0,45 s) -> `voice/T228_narrator_sc62.wav`
-```text
-[measured] Theo bạn, chỉ cần một người trong câu chuyện này làm khác đi, thì đó là ai, và ở khoảnh khắc nào? Mẹ Huyền trả lời câu hỏi năm ấy? Cha cô không ép gả? Kim không kéo ghế? Hay Huyền không bước qua cánh cửa đêm mưa?
-```
-**`T229`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T229_narrator_sc62.wav`
-```text
-Viết cho tôi ở phần bình luận. Kể cả khi bạn nghĩ lỗi có một phần của Huyền. Chỉ xin đừng kết tội khi chưa đọc hết, như cô đã dặn.
+[dryly] Người ta đã đo áo gấm, sính lễ và thể thống. Chỉ chiếc nhẫn trên tay Huyền là không ai đo cho vừa. Một sơ suất nhỏ trong cuộc hôn nhân được tính toán rất kỹ.
 ```
 
-### `SC-63` — Tease series · `T230–T231`
-- **Đạo diễn giọng:** Warmly nhẹ, ngắn.
-- **Cấm lặp:** Bỏ tên kênh theo owner; không bán hàng ồn.
-**`T230`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,45 s) -> `voice/T230_narrator_sc63.wav`
+#### Beat `SC09-VB134`
+
+**`T166`** (KIM) -> `T166_KIM_a0c58c4f2e32.wav`
 ```text
-[warmly] Hẹn gặp bạn ở tác phẩm văn học Việt tiếp theo.
-```
-**`T231`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T231_narrator_sc63.wav`
-```text
-[warmly] Nơi những số phận cũ được kể lại cho đúng, không tô hồng, không kết tội vội.
+Vợ tôi là người đẹp nhất Hà Nội đấy. Tân thời, biết giao thiệp, đi đâu cũng nở mặt chồng. Sau này các ông cứ nhìn vợ tôi mà biết nhà tôi ra sao.
 ```
 
-### `SC-64` — Credits · `T232`
-- **Đạo diễn giọng:** Đều, rõ; lặng cuối đủ dài.
-- **Cấm lặp:** Trung tính rõ tên tác giả/mốc năm.
-**`T232`** (`NGƯỜI DẪN` · DẪN · 1/3 · nghỉ 0,85 s) -> `voice/T232_narrator_sc64.wav`
+#### Beat `SC09-VB135`
+
+**`T167`** (KHÁCH) -> `T167_KHACH_cab8e97a130e.wav`
 ```text
-Kể lại theo tiểu thuyết Làm Đĩ của nhà văn Vũ Trọng Phụng, đăng dài kỳ năm một chín ba sáu, in sách năm một chín ba chín. Cảm ơn bạn đã đọc hết cùng Huyền.
+Mang đi đâu cũng thắng! Cậu Kim chọn vợ khéo thật.
+```
+
+**`T168`** (HUYỀN) -> `T168_HUYEN_0b1a1b5a3b67.wav`
+```text
+Anh Kim này, anh biết em thích gì không?
+```
+
+#### Beat `SC09-VB136`
+
+**`T169`** (KIM) -> `T169_KIM_6fc153ffb062.wav`
+```text
+Em thích làm đẹp chứ gì. Sáng uốn tóc, chiều thử áo, tối tiếp khách. Vợ tham tá phải ra dáng phu nhân, thế là sướng nhất rồi còn gì.
+```
+
+#### Beat `SC09-VB137`
+
+**`T170`** (NGƯỜI DẪN) -> `T170_NGUOI_DAN_50a04bc52e1e.wav`
+```text
+Kim biết áo nào làm vợ đẹp, cười sao khách vui. Cô thích gì, anh chưa hỏi.
+```
+
+#### Beat `SC09-VB138`
+
+**`T171`** (NGƯỜI DẪN) -> `T171_NGUOI_DAN_2709dda4f60e.wav` *([dryly])* 
+```text
+[dryly] Đêm tân hôn, Huyền tháo trang sức trước gương. Đáy rương mẹ gấp áo trắng thơm mùi long não, đặt cạnh đôi vòng và cái kiềng hồi môn cha mẹ trao ngày cưới. Huyền giấu sách của Lưu và cuốn nhật ký xuống dưới. Kim chưa từng nhìn thấy mấy thứ ấy.
+```
+
+#### Beat `SC09-VB139`
+
+**`T172`** (KIM) -> `T172_KIM_9b95a7da7c89.wav`
+```text
+Sao em tháo nhẫn ra rồi? Mai họ hàng sang chơi, em đeo vào cho người ta thấy. Vợ anh mà tay không, người ta lại tưởng nhà anh keo kiệt.
+```
+
+#### Beat `SC09-VB140`
+
+**`T173`** (HUYỀN) -> `T173_HUYEN_70ceba9016d9.wav`
+```text
+Nhẫn rộng lắm. Em đeo vào cứ sợ rơi.
+```
+
+**`T174`** (KIM) -> `T174_KIM_3a61e6e95f13.wav` *([confident])* 
+```text
+[confident] Rộng thì mai anh bảo thợ sửa. Còn đêm nay... anh không động vào em đâu. Em đừng sợ.
+```
+
+#### Beat `SC09-VB141`
+
+**`T175`** (HUYỀN) -> `T175_HUYEN_3836ff546952.wav`
+```text
+Anh... tôn trọng em à?
+```
+
+**`T176`** (KIM) -> `T176_KIM_f9623454e0e0.wav`
+```text
+Bác sĩ dặn anh phải kiêng một thời gian. Anh đang chữa bệnh phong tình. Đàn ông bây giờ mắc bệnh ấy là chuyện thường, người ta còn năm lần bảy lượt. Anh thế này là ngoan lắm rồi, mợ biết chưa?
+```
+
+#### Beat `SC09-VB142`
+
+**`T177`** (NGƯỜI DẪN) -> `T177_NGUOI_DAN_47aa92ed01d9.wav` *([dryly])* 
+```text
+[dryly] Cha Huyền duyệt kỹ chức, xe và nhà của Kim, chỉ quên sức khỏe chú rể. Kim tự hào vì bác sĩ dặn kiêng thì kiêng. Trong đầu anh, đàn ông mắc bệnh mà chịu nghe lời bác sĩ đã là người chồng có đạo đức. Huyền lấy chồng mới biết đạo đức cũng có loại cần đơn thuốc.
+```
+
+#### Beat `SC09-VB143`
+
+**`T178`** (KIM) -> `T178_KIM_7344f5c1d322.wav`
+```text
+Nhưng anh nhớ vợ anh lắm. Kiêng thì kiêng, ôm một lát chắc không sao.
+```
+
+#### Beat `SC09-VB144`
+
+**`T179`** (NGƯỜI DẪN) -> `T179_NGUOI_DAN_86f36ea649d9.wav`
+```text
+Rồi đêm nào cũng thế. Kim ôm Huyền, khêu dậy ham muốn của vợ, nhớ bác sĩ dặn kiêng bệnh phong tình, rồi quay lưng ngáy. Huyền vừa ghê mùi rượu, bệnh tật, vừa xấu hổ vì cơ thể vẫn muốn được ôm tiếp. Cô không xấu hổ vì ham muốn, mà vì nó bị người mình không yêu đánh thức rồi bỏ mặc giữa chừng, như món đồ hứng lên nghịch một lát rồi chán. Lễ giáo dạy cô khao khát là hư. Nằm nghe chồng ngáy, cô tự hỏi: vậy kẻ khêu dậy nó rồi bỏ mặc sao lại là chồng tử tế?
+```
+
+#### Beat `SC09-VB145`
+
+**`T180`** (HUYỀN) -> `T180_HUYEN_f5c0c099f1f5.wav`
+```text
+Anh Kim, nếu em không đẹp nữa, anh còn cưới em không?
+```
+
+**`T181`** (NGƯỜI DẪN) -> `T181_NGUOI_DAN_c34185aea7a4.wav`
+```text
+Không ai trả lời Huyền. Mấy hôm sau cô đau đầu, bỏ cơm. Kim sai nấu cháo hành, tự bưng lên, đắp chăn vụng đến che cả mặt; Huyền bật cười, lòng mềm đi một lúc. Sáng sau anh lại giao việc: tối tiếp khách quan trọng, mặc áo ôm eo, cười nhiều, người này gật đầu thì mối làm ăn thành. Cô không biết nên nhớ bát cháo hay câu dặn ấy. Vị khách sắp tới là Tân.
+```
+
+### Cảnh 10 — Tiếp đãi mặn mà hơn nữa · T182–T211 · 1024 từ · ~7:09 @150wpm+pause
+- **Chỉ dẫn giọng AI / Diễn xuất:** Kim cấp phép tự do đến đâu? Hài Âu hóa → nguy hiểm ngọt. Tân không tài tử; không sheer focal trong voice/hình.
+- **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-93 phố/trường đua xa; SFX-97 parlor khách/ly rượu; diegetic: BGM-44 khiêu vũ/parlor muffled khi tiệc; ô tô 1930s; score: Score châm biếm mỏng, rút ở tủ gương/trả sách.
+
+#### Beat `SC10-VB146`
+
+**`T182`** (KIM) -> `T182_KIM_66992fe58cca.wav`
+```text
+Huyền, đây là anh Tân, bạn học cũ của anh. Con ông tổng đốc, du học Pháp về, nhà ở Hà Nội hai mươi nóc cho thuê, chẳng phải làm việc cho Tây, chẳng bận vợ con. Người sung sướng nhất đời đấy.
+```
+
+#### Beat `SC10-VB147`
+
+**`T183`** (TÂN) -> `T183_TAN_f216560b7c78.wav` *([confident])* 
+```text
+[confident] Anh Kim khen quá lời. Tôi chỉ là người không có việc gì làm, nên phải tự tìm việc vui thôi. Chị nhà hôm nay đẹp hơn cả trường đua này.
+```
+
+#### Beat `SC10-VB148`
+
+**`T184`** (HUYỀN) -> `T184_HUYEN_0282e8f31c37.wav`
+```text
+Anh Tân nói thế, chồng em lại tưởng anh đang khen ngựa của anh ấy.
+```
+
+#### Beat `SC10-VB149`
+
+**`T185`** (NGƯỜI DẪN) -> `T185_NGUOI_DAN_a5396f208224.wav`
+```text
+Huyền nghe kỹ một mục trong lời giới thiệu: Tân lấy vợ năm mười tám tuổi, đã bỏ vợ, sống một mình hưởng lạc thú. Kim gọi thế là sung sướng. Huyền, người bị chồng khêu dậy rồi bỏ mặc mỗi đêm, nghe khác hẳn.
+```
+
+#### Beat `SC10-VB150`
+
+**`T186`** (HUYỀN) -> `T186_HUYEN_86c69ce8af52.wav`
+```text
+Ngồi nhờ xe anh Tân mà về đến nhà mới biết mình còn sống đây.
+```
+
+#### Beat `SC10-VB151`
+
+**`T187`** (TÂN) -> `T187_TAN_b4b14d2ca531.wav`
+```text
+Nếu không để đi nhanh thì dùng xe hơi làm gì, thưa chị? Tuy vậy tôi luôn rất cẩn thận. Nhất là khi trên xe có người đẹp.
+```
+
+#### Beat `SC10-VB152`
+
+**`T188`** (KIM) -> `T188_KIM_e135938199e9.wav`
+```text
+Anh vào chơi một lát đã. Bạn cũ với nhau, sao lại thế? Huyền, pha chè, lấy thuốc mời anh Tân đi. Tiếp khách cho ra dáng phu nhân vào.
+```
+
+#### Beat `SC10-VB153`
+
+**`T189`** (NGƯỜI DẪN) -> `T189_NGUOI_DAN_ec71812d14ac.wav` *([dryly])* 
+```text
+[dryly] Đêm hôm ấy, Kim lại khêu dậy rồi bỏ mặc vợ. Huyền nằm cạnh chồng mà tưởng tượng đó là Tân, xấu hổ vì ý nghĩ ấy, nhưng không xua nó đi được.
+```
+
+#### Beat `SC10-VB154`
+
+**`T190`** (HUYỀN) -> `T190_HUYEN_2e09f292c0e6.wav`
+```text
+Mình hỏng thật rồi sao?
+```
+
+**`T191`** (NGƯỜI DẪN) -> `T191_NGUOI_DAN_f2b69a9ad67c.wav`
+```text
+Chủ nhật sau, Kim về quê. Tân đem xe đến đón hai vợ chồng, không biết Kim vắng nhà, bắt gặp Huyền trước tủ gương trong áo cánh mỏng, tóc xõa xuống lưng. Cô biết hắn nhìn, cố tình dềnh dàng vài giây. Ở nhà, Kim chỉ nhìn xem vợ có làm anh nở mặt không. Tân nhìn lâu đến mức cô phải quay đi trước.
+```
+
+#### Beat `SC10-VB155`
+
+**`T192`** (TÂN) -> `T192_TAN_50f11d93199c.wav` *([confident])* 
+```text
+[confident] Bẩm... thế ra anh Kim không có nhà?
+```
+
+**`T193`** (HUYỀN) -> `T193_HUYEN_4f0d111f496d.wav`
+```text
+Vâng, nhà em có việc vội về quê, bảo em xin lỗi anh. Anh ngồi chơi xơi nước đã.
+```
+
+#### Beat `SC10-VB156`
+
+**`T194`** (TÂN) -> `T194_TAN_b2e484233655.wav`
+```text
+Thôi, chị cho phép... Tôi đi một mình vậy.
+```
+
+**`T195`** (NGƯỜI DẪN) -> `T195_NGUOI_DAN_29a2d16cbb99.wav` *([dryly])* 
+```text
+[dryly] Tân đi rồi, Huyền vừa vui vừa xấu hổ. Chiều ấy cô soi gương hai lần, tự mắng mình, rồi lại nhớ ánh mắt hắn ở ngưỡng cửa.
+```
+
+#### Beat `SC10-VB157`
+
+**`T196`** (KIM) -> `T196_KIM_58a607c6a404.wav`
+```text
+Mợ như thế thì khỉ thật. Người ta lịch sự, đem xe hơi đến đón tôi, tôi đã nhận lời trước, mà mợ tiếp đãi nhạt nhẽo thế à? Chó cũng không nhịn được.
+```
+
+#### Beat `SC10-VB158`
+
+**`T197`** (HUYỀN) -> `T197_HUYEN_585a1f354f3f.wav`
+```text
+Anh không có nhà thì em làm thế nào? Người ta chưa thân, em giữ ý là phải chứ.
+```
+
+#### Beat `SC10-VB159`
+
+**`T198`** (KIM) -> `T198_KIM_4b53392d1b79.wav` *([confident])* 
+```text
+[confident] Thì mợ cứ tiếp người ta mặn mà hơn nữa thì đã sao? Mợ là nhà quê đấy à? Mợ ngu đần xưa nay à? Bạn học cũ của tôi, mợ nghe ra chưa? Sống đời mới, Âu hóa, mà không biết tiếp bạn chồng cho lịch sự thì phí cả hai tiếng tân thời.
+```
+
+#### Beat `SC10-VB160`
+
+**`T199`** (HUYỀN) -> `T199_HUYEN_68febe8e8d4f.wav` *([measured])* 
+```text
+[measured] Em tiếp mặn mà hơn, nhỡ người ta hiểu lầm thì sao?
+```
+
+**`T200`** (KIM) -> `T200_KIM_bdbfee37bb1c.wav` *([confident])* 
+```text
+[confident] Ai hiểu lầm? Tôi là chồng mợ, tôi còn không hiểu lầm, thiên hạ lấy quyền gì mà hiểu lầm? Đến đâu là việc của mợ. Đừng làm anh mất mặt. Tân là thần tài của nhà này, mối làm ăn của anh nằm trong tay anh ấy. Mợ tiếp cho chu đáo, nhà mình mới phất lên được.
+```
+
+#### Beat `SC10-VB161`
+
+**`T201`** (NGƯỜI DẪN) -> `T201_NGUOI_DAN_281328234e31.wav` *([dryly])* 
+```text
+[dryly] Huyền cúi mặt, trong bụng nhẹ hẳn. Từ lần sau Tân đến, cô tiếp hắn thân mật hơn, chồng còn khen văn minh. Một buổi, Kim sai người hầu dọn đáy rương lấy chỗ để áo mới; sách sờn gáy của Lưu và cuốn nhật ký bị mang xuống phòng khách, Kim bảo đồ cũ thì bỏ đi. Tân cúi nhặt, không mở một trang, đặt lại vào tay Huyền: “Đồ của chị nhà, giữ lâu thế chắc quý.” Kim cười, tưởng bạn lịch sự. Huyền ôm sách, nhớ mãi hắn không lật trang nào. Tân ra về, không đòi cô cảm ơn, không hẹn gặp riêng.
+```
+
+#### Beat `SC10-VB162`
+
+**`T202`** (KIM) -> `T202_KIM_5abd5e7c3efd.wav`
+```text
+Tốt lắm, thế mới phải. Tuy e đơ-vơ-nuy tre pham đuy mông-đờ. Vợ anh giờ ra dáng phu nhân tân thời rồi.
+```
+
+#### Beat `SC10-VB163`
+
+**`T203`** (TÂN) -> `T203_TAN_39fca5a52c5e.wav`
+```text
+Chị xét đoán tôi nhầm cả. Tôi chưa lấy vợ nữa vì quan niệm ái tình khác thiên hạ. Mục đích của ái tình không phải hôn sự. Bao nhiêu người say mê nhau, cưới nhau rồi chán nhau. Hôn nhân làm hại ái tình. Thà không lấy nhau, cứ mãi khổ vì nhau, nghĩa là yêu nhau.
+```
+
+#### Beat `SC10-VB164`
+
+**`T204`** (HUYỀN) -> `T204_HUYEN_d1e5efc59ae9.wav`
+```text
+Anh nghĩ thế thì còn ai dám yêu anh nữa? Mà hôm ấy... sao anh không mở sách của em?
+```
+
+#### Beat `SC10-VB165`
+
+**`T205`** (TÂN) -> `T205_TAN_28aed1f0c510.wav`
+```text
+Vì nó không phải của tôi. Còn lấy vợ... tôi có tiền, gia thế, học thức mà chẳng vui. Cái thiếu là lòng yêu. Người mình muốn yêu lại không được yêu mình. Hiểu nhau đâu dễ như thiên hạ tưởng.
+```
+
+#### Beat `SC10-VB166`
+
+**`T206`** (NGƯỜI DẪN) -> `T206_NGUOI_DAN_dfb99b5df993.wav`
+```text
+Sau buổi ấy Tân đến luôn, mời tiệc luôn. Kim chỉ thấy vợ tiếp bạn thân mật và mối làm ăn đang đẹp dần.
+```
+
+#### Beat `SC10-VB167`
+
+**`T207`** (TÂN) -> `T207_TAN_f9a1dcbe30d4.wav` *([confident])* 
+```text
+[confident] Anh Kim này, bà Hội là vợ một người bạn quá cố của tôi, góa chồng mấy năm nay, muốn tôi dùng xe đưa đi thăm động Tam Thanh. Tôi mời chị nhà đi cùng, hai người đàn bà có bạn đường cho vui, tôi cũng khỏi mang tiếng thị phi.
+```
+
+#### Beat `SC10-VB168`
+
+**`T208`** (HUYỀN) -> `T208_HUYEN_1d31a986ee3d.wav`
+```text
+Đi xa thế, lại không có anh Kim, em thấy bất tiện lắm.
+```
+
+#### Beat `SC10-VB169`
+
+**`T209`** (KIM) -> `T209_KIM_deb2798ee9de.wav`
+```text
+Bất tiện cái gì? Ba người đi với nhau, có bà Hội làm chứng, ai nói được gì? Mợ đừng hủ bại nữa. Sống đời mới, Âu hóa, mà cứ nghi ngờ như người cổ thì còn gì là lịch sự. Tôi giao vợ tôi cho anh Tân, anh nhớ lái cẩn thận, đường Lạng Sơn rừng núi, đừng phóng bạt mạng.
+```
+
+#### Beat `SC10-VB170`
+
+**`T210`** (TÂN) -> `T210_TAN_46fc36ebb62d.wav` *([confident])* 
+```text
+[confident] Anh yên tâm. Sáng mai bảy giờ tôi đánh xe đến, chị nhà sửa soạn sẵn, mời bà Hội uống chén nước rồi đi ngay. Chiều tối mai đã về Hà Nội rồi.
+```
+
+#### Beat `SC10-VB171`
+
+**`T211`** (NGƯỜI DẪN) -> `T211_NGUOI_DAN_6945add9257b.wav`
+```text
+Huyền cãi một câu cho phải phép, trong bụng sướng mê tơi. Sáng mai ô tô ấy đưa vợ lên Tam Thanh, bà Hội ngủ gật dưới gốc cây, Tân cầm tay cô nói: tôi yêu Huyền mất rồi.
+```
+
+### Cảnh 11 — Picnic đồi cỏ và chiếc xe bên cánh đồng · T212–T222 · 484 từ · ~3:22 @150wpm+pause
+- **Chỉ dẫn giọng AI / Diễn xuất:** Lời hứa trong xe tối có thật ngoài ga sáng? Picnic nhẹ → xe cánh đồng → hook thư. NO-HUMOR gợi tình; reach-safe.
+- **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** Gió đồi/chim/suối xa; đêm cánh đồng côn trùng, động cơ nguội; diegetic: Không nhạc diegetic; radio/nhạc xe chỉ nếu packet chốt, ưu tiên gió/động cơ; score: Score lãng mạn mỏng nhưng lạnh dần ở lời hứa.
+
+#### Beat `SC11-VB172`
+
+**`T212`** (NGƯỜI DẪN) -> `T212_NGUOI_DAN_9468e0572df0.wav`
+```text
+Sáng hôm sau, Tân lái xe đưa Huyền và bà Hội đi Tam Thanh. Bà Hội ngủ gật trên xe, tới đồi cỏ lại nằm ngủ dưới gốc cây sau bữa picnic. Có mặt để Kim yên tâm, rồi ngủ để hai người kia được riêng.
+```
+
+#### Beat `SC11-VB173`
+
+**`T213`** (NGƯỜI DẪN) -> `T213_NGUOI_DAN_9406f49af664.wav`
+```text
+Huyền và Tân đi riêng tới một hòn đá nhìn xuống thung lũng. Hắn cầm tay cô, hôn cô rất lâu. Huyền biết thế là sai với Kim, nhưng vẫn không rút tay lại.
+```
+
+#### Beat `SC11-VB174`
+
+**`T214`** (HUYỀN) -> `T214_HUYEN_bf2b1bcbdafd.wav`
+```text
+Anh Tân, mình đang làm gì thế này?
+```
+
+**`T215`** (TÂN) -> `T215_TAN_cbd22cb0134d.wav`
+```text
+Làm điều Kim không biết làm với em. Nhìn em như một người đàn bà, và muốn em như một người đàn bà.
+```
+
+#### Beat `SC11-VB175`
+
+**`T216`** (NGƯỜI DẪN) -> `T216_NGUOI_DAN_822a68a75a2e.wav`
+```text
+Sau chuyến Lạng Sơn, ô tô của Tân thành căn phòng kín đáo nhất Hà Nội. Nhiều đêm hắn đỗ bên vệ đường thuộc địa, cánh đồng mênh mông, cây gạo đứng lặng dưới trăng, đèn nhỏ xanh mờ, kính phủ hơi nước. Ánh đèn lướt trên cổ Huyền, tóc đen trượt xuống một bên, áo dài mỏng đã nới cổ; son cô lem lên cổ áo vét trắng, vòng tay qua cổ hắn, hơi thở quyện mùi da ghế và cỏ đêm. Chuyện trong xe không còn dừng ở nụ hôn. Huyền biết mình phản bội chồng, cũng biết lần đầu sau Lưu có người muốn cô đến cùng, không khêu dậy rồi quay lưng như Kim.
+```
+
+#### Beat `SC11-VB176`
+
+**`T217`** (TÂN) -> `T217_TAN_e92c271d42dd.wav`
+```text
+Ngày mười lăm này, năm giờ sáng, em ra ga Hàng Cỏ. Anh lấy hai vé vào Sài Gòn, từ đó mình sang Pháp. Đeo vòng ngọc anh tặng, anh sẽ nhận ra em giữa sân ga.
+```
+
+#### Beat `SC11-VB177`
+
+**`T218`** (HUYỀN) -> `T218_HUYEN_cb5d34a1fc8a.wav`
+```text
+Anh hứa thật không? Hôm anh trả sách, anh không mở một trang, em tin anh vì thế. Nhưng hứa trong xe tối thì khác.
+```
+
+#### Beat `SC11-VB178`
+
+**`T219`** (TÂN) -> `T219_TAN_aba45bfeccd1.wav` *([confident])* 
+```text
+[confident] Anh sẽ viết thư, ghi rõ ngày, ga, giờ. Anh đã dặn người quen ở Hải Phòng giữ một phòng đêm mười lăm, xuống tàu có chỗ nghỉ rồi mới tính vé Sài Gòn. Vòng ngọc để anh nhận ra em. Thế đủ thật chưa?
+```
+
+#### Beat `SC11-VB179`
+
+**`T220`** (NGƯỜI DẪN) -> `T220_NGUOI_DAN_5df6642efd1c.wav`
+```text
+Xe về Hà Nội, Huyền tóc rối, son phai một nửa, tay nắm vòng ngọc lạnh. Cô biết Tân trăng hoa, đã bỏ vợ, nói hôn nhân hại ái tình. Nhưng hắn từng trả sách không mở một trang, nay hứa có ngày, ga, giờ, cả phòng nghỉ ở Hải Phòng. Cô tự nhủ với người khác hắn thế, với mình chắc khác. Tân chưa hỏi cô buồn như Lưu; được giữ bí mật và được muốn đến cùng, cô dễ nhầm với được yêu.
+```
+
+#### Beat `SC11-VB180`
+
+**`T221`** (KIM) -> `T221_KIM_d9da0e26fab6.wav`
+```text
+Ngần ấy việc mà đi chóng nhỉ. Nói chứ có xe cũng tiện thật.
+```
+
+#### Beat `SC11-VB181`
+
+**`T222`** (NGƯỜI DẪN) -> `T222_NGUOI_DAN_6ea30fedae7b.wav`
+```text
+Kim không biết chiếc xe ấy vừa đưa vợ mình đi đâu. Anh ta chỉ biết từ hôm ấy, người ta ở quán cà phê bắt đầu nhắc tên Huyền rồi cười. Và anh ta dặn người hầu một câu: thư lạ gửi cho bà, phải trình ông trước.
+```
+
+### Cảnh 12 — Lá thư trình lên buổi sáng · T223–T241 · 715 từ · [NO-HUMOR ZONE] · ~4:59 @150wpm+pause
+- **Chỉ dẫn giọng AI / Diễn xuất:** Ai mở cửa, ai bước qua, ai bỏ mặc? Đối chất khô, không punchline. NO-HUMOR; trách nhiệm không chia đều nhưng đọc plain.
+- **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-91 room tone nhà giàu; bếp xa; diegetic: Không nhạc diegetic; score: Score rút ở đối chất, chỉ motif nhẫn/thư.
+
+#### Beat `SC12-VB182`
+
+**`T223`** (NGƯỜI HẦU) -> `T223_NGUOI_HAU_5c01e4c777be.wav`
+```text
+Thưa ông, người của ông Tân đưa thư cho bà. Ông dặn thư lạ gửi bà phải trình ông trước, nên con đem lên ngay.
+```
+
+#### Beat `SC12-VB183`
+
+**`T224`** (NGƯỜI DẪN) -> `T224_NGUOI_DAN_3dd03ebe20ad.wav`
+```text
+Kim đọc thư lần đầu ngay buổi sáng ấy. Thư Tân ghi ngày mười lăm, năm giờ sáng, ga Hàng Cỏ, hai vé vào Sài Gòn nối chuyến sang Pháp, người quen ở Hải Phòng đã giữ phòng một đêm, dặn Huyền mang áo trắng, nhật ký, đeo vòng ngọc để hắn nhận ra, đừng để Kim biết. Chỉ một lá thư, một người hầu làm đúng lệnh, và người chồng đọc lời hẹn trước khi vợ chạm vào phong bì.
+```
+
+#### Beat `SC12-VB184`
+
+**`T225`** (HUYỀN) -> `T225_HUYEN_cbda8782f7a6.wav`
+```text
+Anh đọc thư của em à?
+```
+
+**`T226`** (KIM) -> `T226_KIM_f0130aa3d55c.wav`
+```text
+Thư của Tân hẹn vợ tôi ngày mười lăm ra ga Hàng Cỏ, đeo vòng ngọc để hắn nhận ra. Vòng đâu?
+```
+
+#### Beat `SC12-VB185`
+
+**`T227`** (HUYỀN) -> `T227_HUYEN_55026ed34cd7.wav`
+```text
+Đây. Em không chối.
+```
+
+**`T228`** (KIM) -> `T228_KIM_0c1d29e117b4.wav`
+```text
+Tôi bảo mợ tiếp bạn tôi cho chu đáo. Tôi không bảo mợ nhận vòng, nhận thư, hẹn ngày bỏ trốn với hắn.
+```
+
+#### Beat `SC12-VB186`
+
+**`T229`** (HUYỀN) -> `T229_HUYEN_a7a50d92dbc0.wav`
+```text
+Anh bảo em tiếp anh ấy cho chu đáo... em nghe lời anh, rồi em... không, phần sau là em. Em biết anh Tân không phải người chỉ có mình em. Câu anh ấy nói em là người đầu tiên, em cũng nửa tin nửa không. Vậy mà em vẫn giữ hẹn. Em không đổ hết cho anh được.
+```
+
+#### Beat `SC12-VB187`
+
+**`T230`** (HUYỀN) -> `T230_HUYEN_baeb6b2721bc.wav`
+```text
+Ở nhà, anh chỉ nhìn xem em có làm anh nở mặt không. Anh Tân nhìn em... khác. Em muốn có người muốn em thật. Em cũng giận anh, muốn anh mất mặt một lần xem sao. Rồi em tự bảo ra ga là còn đường đi. Em nói thế thôi, chứ lúc ấy em có hiểu hết mình đâu.
+```
+
+#### Beat `SC12-VB188`
+
+**`T231`** (KIM) -> `T231_KIM_1431614e2e1e.wav`
+```text
+Mợ tưởng tôi chỉ giận mất mặt à? Khoe vợ, nịnh Tân vì mối làm ăn, tôi có làm. Nhưng tôi cũng tưởng cưới rồi vợ sẽ ở lại. Đêm mợ đau đầu bỏ cơm, tôi bưng cháo hành lên, đắp chăn vụng che cả mặt, mợ còn cười. Tôi nghĩ nhà này, xe này, tôi kiêng bệnh ngoan thế là đủ tốt rồi. Giờ hắn hẹn mợ ra ga, cả phố cười, mối làm ăn tan. Vợ không thương tôi, tôi còn chịu được. Bị vợ với bạn cùng lừa thì không.
+```
+
+#### Beat `SC12-VB189`
+
+**`T232`** (HUYỀN) -> `T232_HUYEN_592486ca295e.wav` *([measured])* 
+```text
+[measured] Anh giận vì mất em... hay vì người ta sắp cười anh? Đêm em đau đầu, anh bưng cháo lên, em nhớ chứ. Nhưng anh cũng bảo em tiếp anh ấy mặn mà hơn nữa. Anh nói thật đi.
+```
+
+#### Beat `SC12-VB190`
+
+**`T233`** (NGƯỜI DẪN) -> `T233_NGUOI_DAN_1b49d5997ad4.wav`
+```text
+Kim không nói được. Anh đã mở cửa, bảo vợ tiếp bạn cho chu đáo; Huyền biết Tân trăng hoa vẫn giữ hẹn; Tân trả sách không đọc, hứa có ngày giờ, phòng nghỉ, rồi để cô đeo vòng ngọc tự chịu trận. Không ai vô tội, nhưng tội không chia đều.
+```
+
+#### Beat `SC12-VB191`
+
+**`T234`** (KIM) -> `T234_KIM_d008bcf99187.wav`
+```text
+Từ hôm nay mợ xuống bếp ở. Áo gấm, trang sức, phòng lầu, tôi thu lại hết. Tôi chưa đuổi mợ đi vì không muốn thiên hạ cười thêm. Nhưng nhà này không còn bà tham tá nữa.
+```
+
+#### Beat `SC12-VB192`
+
+**`T235`** (HUYỀN) -> `T235_HUYEN_f75ffe25805c.wav`
+```text
+Nhẫn này từ ngày cưới đã không vừa. Anh giữ mà sửa cho người sau. Nhớ đo kỹ hơn.
+```
+
+#### Beat `SC12-VB193`
+
+**`T236`** (NGƯỜI DẪN) -> `T236_NGUOI_DAN_aee3a23e8518.wav`
+```text
+Trên phòng lầu, Huyền để áo gấm và trang sức cưới riêng một bên, mở đáy rương. Kim bảo rương phải ở lại, xuống bếp thì tay không.
+```
+
+#### Beat `SC12-VB194`
+
+**`T237`** (HUYỀN) -> `T237_HUYEN_e6eb9534b116.wav`
+```text
+Áo trắng mẹ gói, đôi vòng cái kiềng hồi môn của cha mẹ cho em, giày đầu tiên em tự mua, khăn tay tiền mừng tuổi, sách của em trước khi vào nhà anh, nhật ký của em. Anh mua đám cưới, áo gấm, tiếng cười trước khách. Mấy thứ đáy rương này anh chưa từng mua.
+```
+
+#### Beat `SC12-VB195`
+
+**`T238`** (NGƯỜI DẪN) -> `T238_NGUOI_DAN_09d7644f5db5.wav`
+```text
+Huyền tháo vòng ngọc, gói cùng số tiền còn lại, đặt vào rương rồi khóa lại. Cô tự kéo rương qua mặt Kim xuống bếp, không nhờ người hầu, không khóc. Trên lầu, Kim cầm lá thư và chiếc nhẫn cưới rộng.
+```
+
+#### Beat `SC12-VB196`
+
+**`T239`** (KIM) -> `T239_KIM_97e34fdde19e.wav`
+```text
+Ngày mười lăm mà mợ ra ga thì đừng mong quay lại nhà này nữa.
+```
+
+#### Beat `SC12-VB197`
+
+**`T240`** (HUYỀN) -> `T240_HUYEN_028f8841b4f2.wav` *([measured])* 
+```text
+[measured] Em biết. Vì thế em phải tự quyết mình ra ga để làm gì.
+```
+
+#### Beat `SC12-VB198`
+
+**`T241`** (NGƯỜI DẪN) -> `T241_NGUOI_DAN_8e7597b0d487.wav`
+```text
+Ngày mười lăm còn ba ngày. Thư đã bị đọc, Huyền đã bị giáng xuống bếp. Cô chưa biết mình sẽ ra ga để đi cùng Tân, hay để hỏi hắn lời hứa ấy đáng giá bao nhiêu.
+```
+
+### Cảnh 13 — Ngày mười lăm và chuyến tàu vào Nam · T242–T247 · 523 từ · [NO-HUMOR ZONE] · ~3:35 @150wpm+pause
+- **Chỉ dẫn giọng AI / Diễn xuất:** Lời hứa ga đáng giá bao nhiêu? Ga lạnh → cổng đóng → tàu Nam. NO-HUMOR; montage rõ timeline.
+- **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-100 ga; SFX-88 mưa phố ướt; SFX-91 phòng trọ/tiệm; diegetic: Còi tàu/ga là diegetic chính; score: Score rút ở ga/cổng, motif tàu rời ga.
+
+#### Beat `SC13-VB199`
+
+**`T242`** (NGƯỜI DẪN) -> `T242_NGUOI_DAN_7b9e19f50358.wav`
+```text
+Ngày mười lăm, năm giờ sáng, Huyền kéo rương ra ga Hàng Cỏ, vòng ngọc lạnh trên cổ tay. Tân tới muộn, hành lý chất sẵn, chỉ một vé đi Hải Phòng kẹp trong tay. Huyền hỏi: “Vé của em đâu? Phòng ở Hải Phòng anh nói giữ cho hai đứa mà?” Hắn tránh mắt cô: “Anh đi trước thu xếp. Em về tạm nhà Kim ít hôm.” Cô nhắc thư hắn viết hai vé, ngày, ga, giờ rõ ràng. Tân cười gượng, nói say tình nên hứa bừa, hôn nhân làm hại ái tình, hắn lúc nào cũng có dăm bảy nhân tình. Rồi hắn đặt hai nhẫn kim cương lên bàn, nhẹ như trả tiền một bữa ăn.
+```
+
+#### Beat `SC13-VB200`
+
+**`T243`** (HUYỀN) -> `T243_HUYEN_515799cc5d06.wav`
+```text
+Anh cất đi. Em không lấy tiền để anh đi cho yên. Hôm ấy anh trả sách em, không mở một trang, em tưởng mình khác. Phòng Hải Phòng anh giữ cho một mình anh. Ra sân ga, anh cũng chỉ còn một vé.
+```
+
+#### Beat `SC13-VB201`
+
+**`T244`** (NGƯỜI DẪN) -> `T244_NGUOI_DAN_d44baa36c09f.wav`
+```text
+Cả ngày Huyền ngồi phòng đợi ga, rương dưới chân, nhìn hết chuyến tàu này đến chuyến khác rời bến. Về nhà Kim ban ngày, cả phố sẽ thấy vợ tham tá kéo rương theo bạn chồng rồi bị bỏ lại; về nhà cha, cổng chưa chắc mở. Cô đợi đêm mưa, túi còn mấy hào, mới vòng cửa bếp vào nhà Kim, bị ép ký thú tội đem tiền chồng tiêu hoang với nhân tình, để hắn giữ mặt và mối làm ăn. Sáng sau cô kéo rương tới cổng nhà cha. Gọi một tiếng “mẹ ơi” rồi thôi. Sau khe cửa, mẹ khóc: “Huyền đấy à? Cha con còn giận...” Then cổng không mở. Tiếng khóc nhỏ dần. Cô tự kéo rương đi. Ở phòng trọ gần ga, tiền khăn tay vơi dần. Cô mang vòng ngọc đi cầm lấy tiền phòng; chủ tiệm bảo không giấy tờ, không chắc ngọc thật, chỉ trả mấy đồng. Cô đeo lại: bán rẻ đi, Tân càng dễ chối lời hứa ở ga.
+```
+
+#### Beat `SC13-VB202`
+
+**`T245`** (NGƯỜI DẪN) -> `T245_NGUOI_DAN_9b85cc12496f.wav`
+```text
+Ít lâu sau, báo đăng ảnh Tân chấm thi hoa hậu ở Sài Gòn, được tung hô là nhà đạo đức trọng phụ nữ. Hóa ra hắn chưa sang Pháp. Huyền gấp tờ báo làm tư, nhét vào rương, không khóc.
+```
+
+#### Beat `SC13-VB203`
+
+**`T246`** (HUYỀN) -> `T246_HUYEN_de74d7a21d1f.wav`
+```text
+Anh chưa đi. Anh còn ngồi chấm hoa hậu, để người ta khen anh trọng phụ nữ. Được. Em vào Sài Gòn hỏi anh trước mặt người ta: lời hứa ở ga, anh trả bằng hai chiếc nhẫn này thật à? Em không níu anh đâu.
+```
+
+#### Beat `SC13-VB204`
+
+**`T247`** (NGƯỜI DẪN) -> `T247_NGUOI_DAN_425580c236b8.wav`
+```text
+Ở tiệm cầm đồ, chủ tiệm đặt đôi vòng và cái kiềng hồi môn lên cân, trả giá thấp hơn Huyền tưởng. Cô giữ tay trên chiếc kiềng mẹ gói ngày cưới một nhịp, rồi buông ra: “Bán.” Tiền đủ vé vào Sài Gòn, mười ngày phòng trọ rẻ và cơm dè sẻn nếu không ốm, không bị lừa. Khăn tay từng đựng phần lớn tiền trốn với Lưu, nay rỗng, cô gấp lại cất vào rương. Tàu chuyển bánh lúc trời chưa sáng. Mười ngày ngắn hơn lời hứa ở ga, tiền trong túi cạn nhanh hơn cô tưởng.
+```
+
+### Cảnh 14 — Mười ngày ở Sài Gòn và cuốn sổ nợ tên Hồng · T248–T263 · 810 từ · [NO-HUMOR ZONE] · ~5:36 @150wpm+pause
+- **Chỉ dẫn giọng AI / Diễn xuất:** Sổ nợ tên Hồng khóa người thế nào? Mười ngày cạn tiền → lạnh sổ nợ. NO-HUMOR mắc nợ; bà chủ không cứu rỗi.
+- **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-93 phố Sài Gòn; SFX-96 jazz muffled xa; SFX-92 phòng sốt/đêm; diegetic: Jazz muffled nhà chứa xa dần khi vào phòng nhỏ; score: Score lạnh mỏng, tắt ở dòng nhật ký.
+
+#### Beat `SC14-VB205`
+
+**`T248`** (NGƯỜI DẪN) -> `T248_NGUOI_DAN_1805eb55d63c.wav`
+```text
+Vào Sài Gòn, Huyền hỏi khách sạn ban giám khảo hoa hậu, người ta bảo ông Tân rời đi hôm qua; đến tòa báo, ảnh đã chụp mấy hôm, không ai biết hắn đi đâu. Một buổi chiều cô lần ra nhà Tân ở tạm, nhắn có người từ Hà Nội vào đợi. Người hầu nói ông chủ đi vắng; trên cửa sổ gác hai, một bàn tay vội kéo sập rèm. Mười ngày tiền phòng và cơm dè sẻn cạn nhanh: ngày thứ ba còn một nửa, ngày thứ sáu chỉ đủ cháo, ngày thứ tám chủ trọ đòi tiền trước, ngày thứ mười Huyền sốt trong phòng trọ thường, túi không còn đồng trả tiền buồng. Chủ trọ dọa sáng mai dọn rương ra sân. Dãy phòng sau sân cùng khu là chỗ một bà chủ thuê cho gái tiếp khách; nghe chủ trọ chửi, bà sang xem.
+```
+
+#### Beat `SC14-VB206`
+
+**`T249`** (BÀ CHỦ SÀI GÒN) -> `T249_BA_CHU_SAI_GON_eba8830924e3.wav`
+```text
+Cháu đói thì ăn đi đã. Tôi vừa ứng tiền buồng cũ cho chủ trọ, bát cơm với thuốc này tôi cũng ứng, tiền tính sau. Tôi thuê dãy phòng sau sân cho các cô tiếp khách; cháu chưa phải vào đó ngay, nhưng nợ thì phải có cách trả.
+```
+
+#### Beat `SC14-VB207`
+
+**`T250`** (NGƯỜI DẪN) -> `T250_NGUOI_DAN_9ed33dd5795a.wav`
+```text
+Huyền ăn rất nhanh rồi xấu hổ chậm lại. Cơm nóng ngon vì cô đói và sốt ba hôm; bà chủ để cháo nóng bên giường, nhớ cô hay đau đầu khi mưa. Tình người có thật, nhưng luôn nằm trong sổ tính toán. Khi sốt hạ, bà tính thật: tiền buồng cũ ứng trả chủ trọ, ba hôm phòng dãy sau, cơm cháo, thuốc men, áo dài mới, phấn son, giày cao gót. Tổng ba mươi tám đồng ghi bút chì vào sổ nợ. Bà là chủ dãy sau: cơm nóng thật, sổ nợ cũng thật. Mỗi ngày cộng phòng và cơm; khách trả bao nhiêu bà giữ phần lớn, trừ nợ một phần nhỏ.
+```
+
+#### Beat `SC14-VB208`
+
+**`T251`** (BÀ CHỦ SÀI GÒN) -> `T251_BA_CHU_SAI_GON_da48a1055d0c.wav`
+```text
+Giờ cô lấy gì trả tôi? Chồng đóng cổng, cha mẹ đóng cổng, túi không còn đồng nào. Thôi, chuyển sang dãy sau ở với các cô. Cơm, áo, giường nằm có cả. Cô tiếp một khách, tôi trừ nợ một phần. Cô không tiếp, mỗi ngày tiền phòng, tiền cơm, tiền thuốc lại cộng vào sổ. Nợ ứng trước không tự nhỏ đi đâu, cô ạ.
+```
+
+#### Beat `SC14-VB209`
+
+**`T252`** (BÀ CHỦ SÀI GÒN) -> `T252_BA_CHU_SAI_GON_22623e6c262c.wav` *([dryly])* 
+```text
+[dryly] Đời này ai chẳng bán một thứ gì. Người ta bán chữ, bán hàng. Mình bán nụ cười. Khác nhau mỗi cái biển hiệu. Mà biển hiệu của tôi ít ra còn ghi đúng nghề.
+```
+
+#### Beat `SC14-VB210`
+
+**`T253`** (HUYỀN) -> `T253_HUYEN_68f03d0e7f20.wav`
+```text
+Cha tôi gả tôi, chồng tôi dùng tôi, người tình trả giá tôi. Giờ đến bà.
+```
+
+#### Beat `SC14-VB211`
+
+**`T254`** (BÀ CHỦ SÀI GÒN) -> `T254_BA_CHU_SAI_GON_2f14ca1f45ee.wav`
+```text
+Ở đây ít ra cô biết rõ giá của mình.
+```
+
+**`T255`** (NGƯỜI DẪN) -> `T255_NGUOI_DAN_e1ab2d5bccea.wav` *([sober])* 
+```text
+[sober] Câu nói của bà chủ đau nhất ở chỗ nó đúng một nửa. Ngoài kia, người ta dùng Huyền mà còn chẳng cần sòng phẳng. Bà ta chẳng cần lớn tiếng dọa nạt. Chỉ cần một món nợ ứng trước không trả nổi là đủ giữ cô ở lại.
+```
+
+#### Beat `SC14-VB212`
+
+**`T256`** (BÀ CHỦ SÀI GÒN) -> `T256_BA_CHU_SAI_GON_b66ad4a13831.wav`
+```text
+Tên cô là gì để tôi ghi sổ? Tên thật thì khách hỏi, người quen ở Hà Nội nghe được lại phiền cho cô.
+```
+
+#### Beat `SC14-VB213`
+
+**`T257`** (HUYỀN) -> `T257_HUYEN_87a22be5118d.wav`
+```text
+Bà ghi sổ đi. Đừng ghi tên thật. Ghi là Hồng.
+```
+
+#### Beat `SC14-VB214`
+
+**`T258`** (BÀ CHỦ SÀI GÒN) -> `T258_BA_CHU_SAI_GON_12b0d7f24855.wav`
+```text
+Vòng ngọc này tôi giữ làm tin. Bán ra ngoài chẳng được bao nhiêu, giữ trong hộp của tôi thì cô còn nhớ mình nợ ai. Khi nào cô trả hết ba mươi tám đồng, tôi trả lại. Còn rương của cô tôi không lấy, trong ấy chẳng có gì đáng tiền.
+```
+
+#### Beat `SC14-VB215`
+
+**`T259`** (NGƯỜI DẪN) -> `T259_NGUOI_DAN_02c76773cf2c.wav`
+```text
+Từ đêm ấy, trong sổ chỉ còn cô Hồng, ba mươi tám đồng, mỗi ngày cộng phòng và cơm. Nợ ghi bút chì, tẩy đi viết lại rất dễ; đời Huyền thì không tẩy được. Bà chủ không biết câu hỏi thời thơ ấu của cô với mẹ, cũng không cần biết. Huyền nhớ mẹ từng bảo bao giờ lấy chồng khắc rõ. Nay điều rõ nhất là sổ nợ ghi tên người khác, còn nhật ký giấu trong rương vẫn ghi tên cô.
+```
+
+#### Beat `SC14-VB216`
+
+**`T260`** (NGƯỜI DẪN) -> `T260_NGUOI_DAN_b32ae42744cc.wav`
+```text
+Đêm đầu tiên ở dãy phòng sau sân, Huyền mở cuốn nhật ký, viết vỏn vẹn một dòng: hôm nay tôi không soi gương.
+```
+
+#### Beat `SC14-VB217`
+
+**`T261`** (BÀ CHỦ SÀI GÒN) -> `T261_BA_CHU_SAI_GON_1c51f07969f8.wav`
+```text
+Đêm qua khách khen cô Hồng đẹp, biết nói chuyện. Tôi trừ cho cô hai đồng. Nhưng hôm nay tiền phòng và tiền cơm cộng thêm một đồng rưỡi. Nợ còn ba mươi bảy đồng rưỡi. Cô nghỉ một lát, tối nay có khách khác hỏi cô rồi.
+```
+
+#### Beat `SC14-VB218`
+
+**`T262`** (HUYỀN) -> `T262_HUYEN_d783f7af466e.wav`
+```text
+Tiếp khách cả đêm chỉ trừ được nửa đồng sao?
+```
+
+**`T263`** (BÀ CHỦ SÀI GÒN) -> `T263_BA_CHU_SAI_GON_4b0e8c80e067.wav`
+```text
+Cô tưởng khách trả tiền là tiền của cô hết à? Phòng này của tôi, áo phấn của tôi, khách do tôi kiếm. Cô chỉ có cái mặt đẹp và món nợ hơn ba mươi bảy đồng. Muốn hết nợ thì phải ở lại mà trả dần. Muốn bỏ đi thì tay không mà đi, rương của cô cũng không đáng mười đồng đâu.
+```
+
+### Cảnh 15 — Cô Hồng ngoan lắm · T264–T275 · 423 từ · ~2:57 @150wpm+pause
+- **Chỉ dẫn giọng AI / Diễn xuất:** Ai đạo đức giả trong phòng khách đèn đỏ? Hài đen khách → cơ chế khóa người. Hài chỉ khách có quyền.
+- **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-96 jazz muffled; SFX-97 bàn trà khách; diegetic: Jazz muffled + hát xa qua vách; score: Score châm biếm rất mỏng, không cười hộ.
+
+#### Beat `SC15-VB219`
+
+**`T264`** (KHÁCH GIẢNG LUÂN LÝ) -> `T264_KHACH_GIANG_LUAN_LY_0da887c8712b.wav` *([confident])* 
+```text
+[confident] Cái nhà này thật là nỗi nhục của phong hóa! Đàn bà con gái thời nay hư hỏng hết, lễ giáo còn đâu nữa?
+```
+
+#### Beat `SC15-VB220`
+
+**`T265`** (HUYỀN) -> `T265_HUYEN_41623f722785.wav` *([dryly])* 
+```text
+[dryly] Dạ, ông nói phải. Ông giảng luân lý đến mấy giờ ạ? Ông uống thêm chén trà cho ấm giọng rồi giảng tiếp ạ.
+```
+
+#### Beat `SC15-VB221`
+
+**`T266`** (KHÁCH GIẢNG LUÂN LÝ) -> `T266_KHACH_GIANG_LUAN_LY_607441fdf65c.wav` *([confident])* 
+```text
+[confident] Còn tùy cô tiếp tôi đến mấy giờ. Cho thêm ấm trà. Cô Hồng này ngoan, biết nghe. Khác hẳn bọn gái làng chơi ngoài kia.
+```
+
+#### Beat `SC15-VB222`
+
+**`T267`** (NGƯỜI DẪN) -> `T267_NGUOI_DAN_3afd10f22e57.wav` *([dryly])* 
+```text
+[dryly] Huyền rót trà: “Thế luân lý đêm nay chắc dài lắm.” Ông ngồi tới hai giờ sáng, về sau cùng. Ông thích gọi Huyền là Hồng vì Hồng ngoan, biết nghe, không làm ông phải nhớ mình đang ở đâu.
+```
+
+#### Beat `SC15-VB223`
+
+**`T268`** (KHÁCH LÀM THƠ) -> `T268_KHACH_LAM_THO_9cd59926ce2e.wav` *([confident])* 
+```text
+[confident] Cô Hồng, tôi làm bài thơ ca ngợi người đàn bà trinh tiết, cô nghe xem có hay không. “Trinh tiết là ngọc quý trên đời…”
+```
+
+#### Beat `SC15-VB224`
+
+**`T269`** (HUYỀN) -> `T269_HUYEN_8b7c02b92088.wav`
+```text
+Thơ ông hay lắm. Ngọc quý thì phải giữ kỹ, đừng đem ra chỗ đông người kẻo rơi mất ạ.
+```
+
+#### Beat `SC15-VB225`
+
+**`T270`** (BÀ CHỦ SÀI GÒN) -> `T270_BA_CHU_SAI_GON_3a0a82d92392.wav` *([dryly])* 
+```text
+[dryly] Cô Hồng nhà tôi biết nói chuyện lắm. Ông thương thì ở lại uống thêm ấm trà, tiền phòng tôi tính rẻ cho khách quen.
+```
+
+#### Beat `SC15-VB226`
+
+**`T271`** (NGƯỜI DẪN) -> `T271_NGUOI_DAN_025714bbd5ec.wav`
+```text
+Ban đêm họ gặp nhau ở đây, ban ngày ra phố giả vờ không nhận ra ai. Tiện thật. Huyền học nhanh luật lệ: khách say rót trà loãng, khách khóc kể vợ thì ngồi nghe, khách thích thơ khen thơ hay, khách hỏi tên thật cười bảo em là Hồng. Cô không còn khóc sau mỗi đêm; đếm tiền, trừ nợ, ngủ ngày để tối lại cười.
+```
+
+#### Beat `SC15-VB227`
+
+**`T272`** (BÀ CHỦ SÀI GÒN) -> `T272_BA_CHU_SAI_GON_4fbed2415fd5.wav` *([dryly])* 
+```text
+[dryly] Sau nhiều đêm như thế, đêm qua khách tip nhiều, tôi trừ nợ cho cô ba đồng. Nhưng tiền áo, tiền phấn, tiền phòng hôm nay cộng hai đồng rưỡi. Nợ còn ba mươi bảy đồng. Cô Hồng ngoan thế này, trả dần rồi cũng hết.
+```
+
+#### Beat `SC15-VB228`
+
+**`T273`** (HUYỀN) -> `T273_HUYEN_3fc1be270b52.wav`
+```text
+Bà tính tiền phấn hai lần rồi. Hôm qua bà ghi một đồng, hôm nay lại ghi một đồng nữa, phấn trong hộp còn đầy.
+```
+
+#### Beat `SC15-VB229`
+
+**`T274`** (BÀ CHỦ SÀI GÒN) -> `T274_BA_CHU_SAI_GON_ee04c27456d4.wav` *([dryly])* 
+```text
+[dryly] Cô sành rồi đấy. Thôi, tôi tẩy bớt nửa đồng. Nhưng vòng ngọc tôi vẫn giữ làm tin, địa chỉ nhà cha cô và nhà chồng cô tôi cũng ghi trong sổ rồi. Cô bỏ đi thì tôi cho người ra Hà Nội hỏi thăm, xem ông phán với cậu Kim có muốn nhận lại cô Hồng không.
+```
+
+#### Beat `SC15-VB230`
+
+**`T275`** (NGƯỜI DẪN) -> `T275_NGUOI_DAN_8c191b1ddeba.wav`
+```text
+Ban ngày phố vẫn đông, tàu về Hà Nội vẫn chạy. Huyền không đi được vì túi rỗng, người yếu, vòng ngọc bị giữ, địa chỉ nhà cha và nhà chồng nằm trong sổ nợ. Bà chủ chẳng cần xích cô.
+```
+
+### Cảnh 16 — Cười lên, mắt cũng phải cười · T276–T286 · 386 từ · ~2:42 @150wpm+pause
+- **Chỉ dẫn giọng AI / Diễn xuất:** Nụ cười nào là thật sau nửa năm? Montage cười → tàu về Hà Nội. Không điểm danh vật chứng.
+- **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-96 jazz muffled; SFX-100 ga/tàu; SFX-92 phòng nhỏ; diegetic: Jazz muffled xuyên montage, tàu diegetic cuối cảnh; score: Motif nụ cười/sổ nợ, duck dưới thoại.
+
+#### Beat `SC16-VB231`
+
+**`T276`** (BÀ CHỦ SÀI GÒN) -> `T276_BA_CHU_SAI_GON_fe6f6d008038.wav` *([dryly])* 
+```text
+[dryly] Cười lên. Mắt cũng phải cười.
+```
+
+**`T277`** (HUYỀN) -> `T277_HUYEN_d062cad55d76.wav`
+```text
+Cười thế này được chưa ạ?
+```
+
+#### Beat `SC16-VB232`
+
+**`T278`** (BÀ CHỦ SÀI GÒN) -> `T278_BA_CHU_SAI_GON_2c9faf5c450b.wav` *([dryly])* 
+```text
+[dryly] Được. Khách thích cô Hồng cười như thế. Buồn thì để sau bếp, ra phòng khách là phải vui.
+```
+
+#### Beat `SC16-VB233`
+
+**`T279`** (NGƯỜI DẪN) -> `T279_NGUOI_DAN_9c7d722819ed.wav` *([dryly])* 
+```text
+[dryly] Được đến mức chính Huyền cũng không phân biệt nổi đâu là giả. Ở nhà cha, cô bị dạy nhường nhịn. Ở nhà Kim, cô bị dạy cười tiếp khách cho chồng nở mặt. Ở nhà chứa, bà chủ dạy cười bằng cả mắt. Ba nơi đều cần nụ cười của cô. Nhà cha thu bằng thể thống, nhà chồng thu bằng danh dự, nhà chứa thu bằng đồng bạc. Ít ra ở đây còn có sổ ghi rõ.
+```
+
+#### Beat `SC16-VB234`
+
+**`T280`** (NGƯỜI DẪN) -> `T280_NGUOI_DAN_9153cbadd764.wav`
+```text
+Nửa năm ở Sài Gòn, nợ vơi rất chậm. Có đêm khách tip nhiều bà chủ trừ ba đồng, sáng sau cộng phòng, cơm, áo, phấn, nợ lại gần như cũ. Huyền học mặc cả nửa đồng tiền phấn, tránh khách say, nghe đàn ông khóc kể vợ mà không khóc theo. Chỉ nụ cười ngày càng giống thật.
+```
+
+#### Beat `SC16-VB235`
+
+**`T281`** (BÀ CHỦ SÀI GÒN) -> `T281_BA_CHU_SAI_GON_18c0fcdc410a.wav`
+```text
+Cô Hồng này đẹp, ngoan, biết nói chuyện, nợ còn ba mươi lăm đồng, vòng ngọc tôi giữ làm tin, địa chỉ nhà cha và nhà chồng ở Hà Nội ghi đủ trong sổ. Bà mua món nợ này, đưa cô ấy về Hà Nội, khách ngoài ấy thích gái Hà Nội nói giọng Bắc, giá cao hơn Sài Gòn.
+```
+
+#### Beat `SC16-VB236`
+
+**`T282`** (BÀ CHỦ HÀ NỘI) -> `T282_BA_CHU_HA_NOI_85e54c90b9ca.wav` *([dryly])* 
+```text
+[dryly] Ba mươi lăm đồng nợ, mặt đẹp, biết cười bằng mắt, lại có vòng ngọc làm tin. Tôi mua. Nhưng cô ấy có bỏ trốn không?
+```
+
+#### Beat `SC16-VB237`
+
+**`T283`** (BÀ CHỦ SÀI GÒN) -> `T283_BA_CHU_SAI_GON_4254b1b5a4c0.wav`
+```text
+Không tiền, không nơi đi, cha mẹ đóng cổng, chồng đóng cổng, sổ nợ ghi tên Hồng, vòng ngọc trong tay bà. Cô ấy chạy đi đâu? Về Hà Nội càng tốt, càng sợ người quen nhận ra, càng phải ngoan.
+```
+
+#### Beat `SC16-VB238`
+
+**`T284`** (HUYỀN) -> `T284_HUYEN_9add383a657d.wav`
+```text
+Bà bán tôi về Hà Nội à?
+```
+
+**`T285`** (BÀ CHỦ HÀ NỘI) -> `T285_BA_CHU_HA_NOI_e05490bc67f2.wav`
+```text
+Tôi mua nợ của cô, không mua cô. Nghe cho sang tai một chút. Về Hà Nội, cô vẫn là Hồng, vẫn cười bằng mắt, vẫn trả dần. Khác mỗi thành phố thôi.
+```
+
+#### Beat `SC16-VB239`
+
+**`T286`** (NGƯỜI DẪN) -> `T286_NGUOI_DAN_a015692fc63a.wav`
+```text
+Huyền về Hà Nội bằng chuyến tàu từng mơ đi cùng Tân, nhưng không có hai vé hay lời hứa sang Pháp. Bà chủ mới cầm sổ nợ ba mươi lăm đồng và địa chỉ nhà cha, nhà chồng. Bước xuống ga, không ai gọi cô bằng tên thật nữa.
+```
+
+### Cảnh 17 — Ba đồng và bát chè của Duyên · T287–T297 · 354 từ · [NO-HUMOR ZONE] · ~2:29 @150wpm+pause
+- **Chỉ dẫn giọng AI / Diễn xuất:** Còn điều gì không ghi vào sổ? Phòng khách cười → bát chè chân thành. NO-HUMOR bát chè.
+- **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-96 jazz muffled; bếp/room tone sau nhà; diegetic: Jazz muffled phòng khách, sau bếp gần như tắt; score: Score ấm rất mỏng ở bát chè, không hài.
+
+#### Beat `SC17-VB240`
+
+**`T287`** (KHÁCH HÀ NỘI) -> `T287_KHACH_HA_NOI_3abe6fa3e2f1.wav`
+```text
+Cô Hồng giọng Bắc nghe êm thật. Ở Sài Gòn lâu chưa mà nói chuyện khéo thế?
+```
+
+#### Beat `SC17-VB241`
+
+**`T288`** (HUYỀN) -> `T288_HUYEN_9d28cddb27aa.wav` *([measured])* 
+```text
+[measured] Dạ, em ở đâu cũng phải học nói cho khách vui thôi ạ. Ông uống thêm chén trà, đêm nay trời lạnh.
+```
+
+#### Beat `SC17-VB242`
+
+**`T289`** (BÀ CHỦ HÀ NỘI) -> `T289_BA_CHU_HA_NOI_2470f35865e4.wav`
+```text
+Cô Hồng nhà tôi ngoan lắm, khách quen ai cũng thương. Ông ở lại thêm ấm trà, tôi tính giá người nhà.
+```
+
+#### Beat `SC17-VB243`
+
+**`T290`** (NGƯỜI DẪN) -> `T290_NGUOI_DAN_08eb9d81d620.wav`
+```text
+Ở Hà Nội, Huyền sợ nhất gặp người quen. Cô cúi mặt khi khách mới vào, nghe giọng trước khi ngẩng lên, cười bằng mắt nhưng không nhìn thẳng quá lâu. Bà chủ Hà Nội giữ sổ kỹ, nhắc địa chỉ nhà ông phán và nhà Kim mỗi khi cô mệt muốn nghỉ. Nợ vẫn hơn ba mươi đồng, vơi rất chậm: bà giữ phần lớn tiền khách, trừ áo, phấn, phòng xong, thỉnh thoảng khách cho riêng mới cho Huyền cầm ít tiền lẻ. Gom nhiều tuần, cô mới có ba đồng tiền riêng cuối cùng.
+```
+
+#### Beat `SC17-VB244`
+
+**`T291`** (DUYÊN) -> `T291_DUYEN_4af29250647b.wav`
+```text
+Chị Hồng, em không uống được rượu nữa. Khách cứ ép, bà chủ bảo phải cười, em cười không nổi.
+```
+
+#### Beat `SC17-VB245`
+
+**`T292`** (HUYỀN) -> `T292_HUYEN_affb6784173b.wav` *([measured])* 
+```text
+[measured] Ăn đi em. Chè đậu xanh còn nóng. Ở đây mình bán nụ cười thôi. Đừng bán thêm nước mắt, không ai trả tiền cho nước mắt đâu.
+```
+
+#### Beat `SC17-VB246`
+
+**`T293`** (DUYÊN) -> `T293_DUYEN_cbdc7380bd6b.wav`
+```text
+Chị chỉ còn ba đồng tiền riêng, sao mua chè cho em? Chị để dành trả nợ không tốt hơn à?
+```
+
+#### Beat `SC17-VB247`
+
+**`T294`** (HUYỀN) -> `T294_HUYEN_f261552971ad.wav`
+```text
+Ba đồng tiền riêng ấy không mua được vé tàu về nhà, không chuộc được vòng ngọc, không làm món nợ hơn ba mươi đồng nhỏ đi bao nhiêu. Vét mấy hào trong ấy mua bát chè cho em khóc xong còn sức cười tiếp, thế là đáng nhất.
+```
+
+#### Beat `SC17-VB248`
+
+**`T295`** (BÀ CHỦ HÀ NỘI) -> `T295_BA_CHU_HA_NOI_1a1a0cec18c9.wav`
+```text
+Hồng đâu? Khách quen hỏi cô Hồng kìa. Cười lên, mắt cũng phải cười, đừng để khách chờ.
+```
+
+#### Beat `SC17-VB249`
+
+**`T296`** (HUYỀN) -> `T296_HUYEN_c59ea08199e1.wav` *([measured])* 
+```text
+[measured] Dạ, em ra ngay. Duyên, ăn hết bát chè rồi rửa mặt. Son lem thì dặm lại ít thôi, đừng tô đỏ quá, khách say lại tưởng em dễ dãi.
+```
+
+#### Beat `SC17-VB250`
+
+**`T297`** (NGƯỜI DẪN) -> `T297_NGUOI_DAN_2d99d5dbae54.wav` *([sober])* 
+```text
+[sober] Huyền ra phòng khách, cười bằng mắt như bà chủ dạy. Sau bếp, Duyên ăn nốt bát chè mua bằng mấy hào vét từ ba đồng tiền riêng cuối cùng.
+```
+
+### Cảnh 18 — Thầy thuốc không nhìn thẳng mắt · T298–T308 · 306 từ · [NO-HUMOR ZONE] · ~2:12 @150wpm+pause
+- **Chỉ dẫn giọng AI / Diễn xuất:** Bệnh và kỳ thị làm Huyền quyết định gì? Phòng bệnh/phố → gương tập cười. NO-HUMOR; không kết luận lây truyền.
+- **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-92 phòng bệnh; SFX-93 phố đông; diegetic: Phố/tàu điện diegetic khi ra phố; score: Score rút, room tone bệnh/phố đối lập.
+
+#### Beat `SC18-VB251`
+
+**`T298`** (HUYỀN) -> `T298_HUYEN_e4a5cf221fd5.wav`
+```text
+Còn chữa được không, thưa thầy?
+```
+
+**`T299`** (THẦY THUỐC) -> `T299_THAY_THUOC_63ed72b78b1c.wav`
+```text
+Uống thuốc đều, nghỉ ngơi ít hôm, đừng tiếp khách khuya quá. Bệnh này phải kiêng, không kiêng thì khó khỏi.
+```
+
+#### Beat `SC18-VB252`
+
+**`T300`** (BÀ CHỦ HÀ NỘI) -> `T300_BA_CHU_HA_NOI_bdf4d61ca577.wav`
+```text
+Nghỉ thì ai trả nợ? Tiền thuốc tôi ứng trước, tiền phòng hôm nay vẫn cộng vào sổ. Cô Hồng khách quen đang hỏi, nghỉ một đêm là mất bao nhiêu tiền, thầy có biết không?
+```
+
+#### Beat `SC18-VB253`
+
+**`T301`** (NGƯỜI DẪN) -> `T301_NGUOI_DAN_1ceef1d00b00.wav`
+```text
+Thầy thuốc kê đơn xong, không nhìn thẳng vào mắt Huyền. Cô chợt nhớ Kim ngày cưới cũng bệnh phong tình, phải kiêng, vậy mà hắn tự hào mình ngoan vì chưa năm lần bảy lượt như thiên hạ. Đàn ông bệnh thì được gọi là chuyện thường, còn được cưới vợ đẹp về khoe. Đàn bà bệnh trong nhà chứa thì thầy thuốc cũng không dám nhìn mặt, bà chủ chỉ hỏi nghỉ thì ai trả nợ.
+```
+
+#### Beat `SC18-VB254`
+
+**`T302`** (BẠN GÁI CŨ) -> `T302_BAN_GAI_CU_6d82fa317406.wav`
+```text
+Huyền? Không... chắc tôi nhầm người.
+```
+
+**`T303`** (HUYỀN) -> `T303_HUYEN_4a6300ee8e51.wav`
+```text
+Vâng. Chị nhầm.
+```
+
+#### Beat `SC18-VB255`
+
+**`T304`** (NGƯỜI DẪN) -> `T304_NGUOI_DAN_b85db9fd7a11.wav`
+```text
+Bạn cũ từng cùng Huyền vào tiệm may, chấm son cho nhau, cười khi cô tập đi đôi giày đầu tiên. Nay nhận ra cô giữa phố, bạn tự sửa thành nhầm người cho sạch mắt. Huyền giúp bạn nhầm cho trọn.
+```
+
+#### Beat `SC18-VB256`
+
+**`T305`** (BÀ CHỦ HÀ NỘI) -> `T305_BA_CHU_HA_NOI_933f76a29952.wav`
+```text
+Hồng, uống thuốc xong chưa? Khách quen tới rồi, cười lên, mắt cũng phải cười. Bệnh thì bệnh, nợ vẫn phải trả.
+```
+
+#### Beat `SC18-VB257`
+
+**`T306`** (HUYỀN) -> `T306_HUYEN_41a47b618829.wav`
+```text
+Dạ, em ra ngay. Bà cho em một phút dặm lại son.
+```
+
+**`T307`** (NGƯỜI DẪN) -> `T307_NGUOI_DAN_741f77dee262.wav`
+```text
+Huyền dặm son lên gương mặt còn sốt, tập cười bằng mắt trong gương. Nụ cười được, mắt vẫn mệt. Cô đứng dậy mở cửa ra phòng khách.
+```
+
+#### Beat `SC18-VB258`
+
+**`T308`** (NGƯỜI DẪN) -> `T308_NGUOI_DAN_9d0044a519df.wav`
+```text
+Đêm ấy khách quen khen cô Hồng ngoan, biết nghe, cười đẹp. Không ai biết cô vừa sốt, vừa bị bạn cũ nhận ra rồi sửa thành nhầm người. Tan khách, Huyền lấy giấy bút ra. Cô sẽ viết hết đời mình, kể từ đầu, không cắt đoạn giữa rồi kết tội.
+```
+
+### Cảnh 19 — Áo trắng ngả vàng · T309–T318 · 288 từ · ~2:03 @150wpm+pause
+- **Chỉ dẫn giọng AI / Diễn xuất:** Vật chứng nào còn giữ tên thật? Sau nửa đêm lặng → quyết viết. Không inventory motif.
+- **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-92 phòng đêm; jazz cực xa tắt dần; diegetic: Jazz muffled cực xa đầu cảnh rồi rút; score: Motif nhật ký rất mỏng.
+
+#### Beat `SC19-VB259`
+
+**`T309`** (DUYÊN) -> `T309_DUYEN_1be77d5201ea.wav`
+```text
+Chị Hồng, áo trắng này ngả vàng rồi, sao chị còn giữ? Mặc đi tiếp khách cũng không được, bán cũng chẳng ai mua.
+```
+
+#### Beat `SC19-VB260`
+
+**`T310`** (HUYỀN) -> `T310_HUYEN_4a38c9d188b5.wav`
+```text
+Áo này mẹ chị gói cho ngày cưới. Trước đó chị mặc đi học. Có lần chị mơ mặc nó hôm trốn đi với anh Lưu. Giờ mặc không vừa nữa. Vứt thì không nỡ.
+```
+
+#### Beat `SC19-VB261`
+
+**`T311`** (DUYÊN) -> `T311_DUYEN_041c0ccc97a7.wav`
+```text
+Anh Lưu là ai? Người trong cuốn sách mốc này à?
+```
+
+**`T312`** (HUYỀN) -> `T312_HUYEN_c549644a8e0a.wav`
+```text
+Ừ. Anh ấy nghèo, ở trọ nhà chị để ôn thi. Chị hỏi vì sao cha có hai vợ, mẹ chỉ có một chồng, mẹ có buồn không. Mẹ bảo bao giờ lấy chồng khắc rõ. Anh Lưu là người đầu tiên hỏi lại: thế mẹ chị có buồn không?
+```
+
+#### Beat `SC19-VB262`
+
+**`T313`** (DUYÊN) -> `T313_DUYEN_e98e70126aed.wav`
+```text
+Thế bây giờ chị rõ chưa?
+```
+
+**`T314`** (HUYỀN) -> `T314_HUYEN_d934bf643ba0.wav`
+```text
+Rõ rồi. Mẹ buồn, nhưng không được phép nói ra. Chị cũng buồn, nên mới phải viết ra. Không viết, người ta chỉ nhớ cô Hồng trong sổ nợ thôi.
+```
+
+#### Beat `SC19-VB263`
+
+**`T315`** (BÀ CHỦ HÀ NỘI) -> `T315_BA_CHU_HA_NOI_98b96737fccb.wav`
+```text
+Hồng, đêm nay tiền phòng, tiền cơm, tiền dầu đèn cộng thêm một đồng rưỡi. Nợ còn ba mươi bốn đồng. Vòng ngọc tôi vẫn giữ làm tin, khi nào hết nợ tôi trả.
+```
+
+#### Beat `SC19-VB264`
+
+**`T316`** (HUYỀN) -> `T316_HUYEN_b104804679a5.wav`
+```text
+Bà cứ ghi vào sổ. Đôi giày dưới gầm giường mòn gót rồi, tôi vẫn không bỏ. Nó là thứ đầu tiên tôi tự chọn.
+```
+
+#### Beat `SC19-VB265`
+
+**`T317`** (BÀ CHỦ HÀ NỘI) -> `T317_BA_CHU_HA_NOI_21e8fcc8c1f1.wav`
+```text
+Nhớ tên thật thì tốt, nhưng ra phòng khách vẫn là Hồng. Khách quen mai lại hỏi cô Hồng ngoan, biết nghe, cười bằng mắt. Cô ngủ sớm đi, mai còn tiếp khách.
+```
+
+#### Beat `SC19-VB266`
+
+**`T318`** (NGƯỜI DẪN) -> `T318_NGUOI_DAN_3f32703c0a9f.wav`
+```text
+Trong sổ nợ, cô là Hồng, nợ ba mươi bốn đồng. Trong rương, cuốn nhật ký vẫn ghi tên Huyền. Đêm ấy, sau khi khách về hết, cô mở những trang còn trống và bắt đầu viết kể từ đầu.
+```
+
+### Cảnh 20 — Mười bảy đêm viết tên thật · T319–T331 · 682 từ · [NO-HUMOR ZONE] · ~4:43 @150wpm+pause
+- **Chỉ dẫn giọng AI / Diễn xuất:** Ai sẽ đọc hết đời Huyền? Đèn dầu/montage → bình minh ra phòng khách. NO-HUMOR; không diễn giả.
+- **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-92 phòng đêm; khách gọi xa/Jazz muffled rất xa; diegetic: Jazz/hát muffled xa, tắt khi đọc nhật ký; score: Motif piano/cello mỏng nếu score hiện tại mỏng (P2 BGM-45 candidate).
+
+#### Beat `SC20-VB267`
+
+**`T319`** (HUYỀN · ĐỌC NHẬT KÝ) -> `T319_HUYEN_DOC_NHAT_KY_91673166f3a1.wav`
+```text
+Tôi tên là Huyền. Tôi viết tên thật, lần này thôi. Trong sổ nợ người ta gọi tôi là Hồng. Ngoài phố, bạn cũ gặp tôi cũng tự sửa thành nhầm người. Nếu cuốn nhật ký này cũng ghi tên Hồng, đời tôi sẽ không còn chỗ nào là thật nữa.
+```
+
+#### Beat `SC20-VB268`
+
+**`T320`** (HUYỀN · ĐỌC NHẬT KÝ) -> `T320_HUYEN_DOC_NHAT_KY_fc48da337539.wav` *([measured])* 
+```text
+[measured] Đêm mưa với anh Lưu, tôi bỏ trống một trang. Chuyện ấy thuộc về riêng tôi, tôi không viết chi tiết, cũng không xin ai tha thứ. Đêm đầu tiên ở nhà chứa, tôi viết một dòng: hôm nay tôi không soi gương. Bây giờ tôi viết lại theo thứ tự, từ câu hỏi trẻ con về điều người lớn giấu sau cánh cửa buồng, từ đôi đũa của mẹ dừng giữa chừng, từ câu cha bảo ăn đi.
+```
+
+#### Beat `SC20-VB269`
+
+**`T321`** (BÀ CHỦ HÀ NỘI) -> `T321_BA_CHU_HA_NOI_652a068508a4.wav`
+```text
+Hồng viết gì mà đêm nào cũng đốt dầu thế? Tiền dầu tôi ghi vào sổ rồi đấy. Viết ít thôi, mai khách quen hỏi cô Hồng, mắt thâm là khách chê.
+```
+
+#### Beat `SC20-VB270`
+
+**`T322`** (HUYỀN) -> `T322_HUYEN_0bc1d2f07a82.wav`
+```text
+Bà cứ ghi tiền dầu vào sổ. Tôi viết mười bảy đêm, nợ thêm mười bảy lần tiền dầu. Nhưng nếu không viết, đời tôi chỉ còn ba mươi mấy đồng nợ và một cái tên giả. Tôi muốn có một nơi ghi đúng tên mình, đúng chuyện mình, kể cả những chỗ tôi sai.
+```
+
+#### Beat `SC20-VB271`
+
+**`T323`** (DUYÊN) -> `T323_DUYEN_c74b7f795bbf.wav`
+```text
+Chị viết cho ai đọc? Ở đây ai cũng chỉ gọi chị là Hồng. Ai chịu đọc hết đời chị nữa?
+```
+
+#### Beat `SC20-VB272`
+
+**`T324`** (HUYỀN) -> `T324_HUYEN_573e8bee4d9e.wav` *([measured])* 
+```text
+[measured] Chị viết cho người nào sau này gặp một đứa con gái hỏi câu thật mà bị bảo lớn lên khắc rõ. Chị viết cho mẹ chị, người buồn cả đời mà không được phép nói ra. Chị viết cho chính chị, để nhớ mình không sinh ra với cái tên Hồng.
+```
+
+#### Beat `SC20-VB273`
+
+**`T325`** (HUYỀN · ĐỌC NHẬT KÝ) -> `T325_HUYEN_DOC_NHAT_KY_b375dccd1019.wav`
+```text
+Xin cứ hỏi. Xin nghe con mình nói hết một câu. Đừng dạy con gái phải xấu hổ vì tò mò, rồi bỏ mặc nó tự đoán điều người lớn giấu sau cánh cửa buồng. Đừng gả nó cho một người đàn ông chỉ biết khoe nó đẹp, khêu dậy ham muốn rồi quay lưng bỏ mặc. Đừng gọi nó là hư khi nó đi tìm một người chịu nhìn nó như đàn bà, rồi kết tội nó một mình khi người ấy bỏ nó giữa sân ga.
+```
+
+#### Beat `SC20-VB274`
+
+**`T326`** (HUYỀN · ĐỌC NHẬT KÝ) -> `T326_HUYEN_DOC_NHAT_KY_42e5e3d680f5.wav` *([thoughtful])* 
+```text
+[thoughtful] Tôi không xin thương hại. Kể cả những chỗ tôi sai, đừng sửa giúp tôi. Tôi đã tự chọn, tự bước qua, tự đứng trước tủ gương để Tân nhìn, tự kéo rương ra ga, tự bán hồi môn vào Sài Gòn, tự ghi tên Hồng vào sổ nợ. Tôi sai nhiều chỗ. Nhưng tôi không sinh ra để người ta cắt lấy đoạn giữa rồi kết tội. Muốn hiểu tôi, hãy đọc kể từ đầu.
+```
+
+#### Beat `SC20-VB275`
+
+**`T327`** (DUYÊN) -> `T327_DUYEN_46281c9ff92f.wav`
+```text
+Chị viết xong rồi, chị đưa cho ai? Bà chủ có cho chị gửi đi không? Ai chịu đọc hết?
+```
+
+#### Beat `SC20-VB276`
+
+**`T328`** (HUYỀN) -> `T328_HUYEN_ea3e7bf72ea5.wav` *([measured])* 
+```text
+[measured] Chị chưa biết. Có thể một người đàn ông tử tế nào đó bước vào đây, miệng nói đi xem trình độ mãi dâm, chân thì tìm thú nguyệt hoa. Nếu anh ta còn biết xấu hổ, chị sẽ đặt cuốn nhật ký trước mặt anh ta và nói: đừng kết tội em khi chưa đọc hết.
+```
+
+#### Beat `SC20-VB277`
+
+**`T329`** (BÀ CHỦ HÀ NỘI) -> `T329_BA_CHU_HA_NOI_5f0b41f9fe59.wav`
+```text
+Hồng đâu? Khách quen tới rồi. Cười lên, mắt cũng phải cười. Đêm qua viết lách gì thì để sau, ra tiếp khách đã.
+```
+
+#### Beat `SC20-VB278`
+
+**`T330`** (HUYỀN) -> `T330_HUYEN_f6cc8c4d8a0a.wav`
+```text
+Dạ, em ra ngay. Bà ghi tiền dầu đêm qua vào sổ chưa? Ghi đủ mười bảy đêm nhé, đừng thiếu. Cuốn nhật ký này đắt lắm, nó tốn của em mười bảy đêm tiền dầu và cả một đời tên thật.
+```
+
+#### Beat `SC20-VB279`
+
+**`T331`** (NGƯỜI DẪN) -> `T331_NGUOI_DAN_1d39cd5b80eb.wav`
+```text
+Huyền bước ra phòng khách, cười bằng mắt như bà chủ dạy, khách quen khen cô Hồng ngoan, biết nghe. Không ai biết trong rương dưới gầm giường, cuốn nhật ký đã viết xong mười bảy đêm, bắt đầu bằng tên thật và kết bằng một lời dặn: kể từ đầu, đừng cắt lấy đoạn giữa rồi kết tội tôi. Chỉ còn chờ một người đàn ông tử tế bước vào đây, đủ xấu hổ để cầm lấy cuốn nhật ký ấy và đọc hết.
+```
+
+### Cảnh 21 — Người đàn ông tử tế quá mười giờ · T332–T342 · 417 từ · [NO-HUMOR ZONE] · ~2:57 @150wpm+pause
+- **Chỉ dẫn giọng AI / Diễn xuất:** Hai người đàn ông đến muộn nhận ra gì? Khung cuối ráo mắt. Không hài phá dư âm.
+- **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-96 jazz muffled xa; room tone phòng; diegetic: Jazz muffled xa, rút ở lời Huyền; score: Score rút, motif khung mở trở lại mỏng.
+
+#### Beat `SC21-VB280`
+
+**`T332`** (NGƯỜI DẪN) -> `T332_NGUOI_DAN_6df13b0c4b89.wav`
+```text
+Đó là cuốn nhật ký đêm ấy Huyền đặt thẳng vào tay tôi. Tay cô run, nhưng mắt thì khô ráo. Quý đứng lặng bên cạnh, chiếc mũ vẫn nằm dưới đất từ lúc anh nhận ra cô. Đồng hồ trên tường đã quá mười giờ, giờ vợ tôi dặn phải về, giờ Quý đã vâng ngay từ đầu buổi tối.
+```
+
+#### Beat `SC21-VB281`
+
+**`T333`** (HUYỀN) -> `T333_HUYEN_e30b92095409.wav`
+```text
+Anh cầm lấy. Đừng thương hại tôi, thương hại thì ai cho cũng được.
+```
+
+#### Beat `SC21-VB282`
+
+**`T334`** (HUYỀN) -> `T334_HUYEN_7445f31c5d65.wav`
+```text
+Chỉ xin kể cho đúng: tôi không sinh ra đã thế này.
+```
+
+**`T335`** (HUYỀN) -> `T335_HUYEN_4d3a059070c9.wav`
+```text
+Kể cả những chỗ tôi sai. Đừng sửa giúp tôi.
+```
+
+#### Beat `SC21-VB283`
+
+**`T336`** (QUÝ) -> `T336_QUY_964dd2bc811a.wav`
+```text
+Huyền... bài thơ tám khổ ngày xưa anh viết tặng em. Anh vẫn kẹp trong sổ tay, đổi mấy cuốn sổ lại kẹp sang cuốn mới. Anh chưa dám đưa, sợ đưa rồi vỡ mộng.
+```
+
+#### Beat `SC21-VB284`
+
+**`T337`** (QUÝ) -> `T337_QUY_d047f9dc16db.wav`
+```text
+Ngày xưa anh chỉ biết yêu một Nàng Thơ trong thơ của anh. Anh chưa một lần hỏi em đang nghĩ gì.
+```
+
+#### Beat `SC21-VB285`
+
+**`T338`** (HUYỀN) -> `T338_HUYEN_9d28fd19a602.wav`
+```text
+Hôm nay anh hỏi được rồi đấy. Muộn thôi.
+```
+
+**`T339`** (NGƯỜI DẪN) -> `T339_NGUOI_DAN_ef50fb99c5b6.wav` *([sober])* 
+```text
+[sober] Còn tôi, miệng nói rủ Quý đi xem trình độ mãi dâm của Hà Nội văn minh, chân thì tìm thú nguyệt hoa. Vợ tôi ở nhà dặn mười giờ về, tôi ngồi quá mười giờ trong phòng đèn đỏ, cầm nhật ký của một người đàn bà mà cả nhà, cả chồng, cả nhân tình chưa từng hỏi cô muốn gì. Hai người đàn ông tử tế chúng tôi, một người yêu Nàng Thơ trong thơ, một người yêu câu chuyện hay để viết, đều đến muộn theo cách của mình.
+```
+
+#### Beat `SC21-VB286`
+
+**`T340`** (NGƯỜI DẪN) -> `T340_NGUOI_DAN_3e90e7b1d9ad.wav`
+```text
+Huyền, đọc hết cuốn nhật ký này, tôi phải chọn lỗi ở em, hay ở những người chỉ dạy em sợ hãi mà không dạy em hiểu?
+```
+
+#### Beat `SC21-VB287`
+
+**`T341`** (HUYỀN) -> `T341_HUYEN_086e80ce6a66.wav`
+```text
+Anh đừng chọn một người cho dễ kết tội. Đọc hết rồi tự hỏi ai đã không nghe ai, ai đã dùng ai, ai đã bỏ ai giữa sân ga, ai đã ghi tên ai vào sổ nợ. Em sai phần của em. Nhưng em không sinh ra là cô Hồng. Em tên là Huyền.
+```
+
+#### Beat `SC21-VB288`
+
+**`T342`** (NGƯỜI DẪN) -> `T342_NGUOI_DAN_4a5b037764c1.wav` *([sober])* 
+```text
+[sober] Quý gấp bài thơ tám khổ lại, kẹp vào trang cuối sổ tay, vẫn không nhặt chiếc mũ dưới đất. Tôi ôm cuốn nhật ký bằng cả hai tay. Huyền đứng trong ánh đèn đỏ, đẹp, mệt, mắt khô, không xin thương hại, không xin sửa giúp những chỗ sai. Cô chỉ dặn một điều ở trang cuối, điều mà cả đời cô chưa từng được ai làm cho mình: nghe hết câu, đọc hết chuyện, rồi hãy kết tội.
+```
+
+### Cảnh 22 — Bình minh người lương thiện · T343–T348 · 340 từ · [NO-HUMOR ZONE] · ~2:23 @150wpm+pause
+- **Chỉ dẫn giọng AI / Diễn xuất:** Khán giả từng im lặng/quay lưng ở khoảnh khắc nào? Bình minh lạnh → câu hỏi → màn đen/credits. T347 sắc lạnh, không bài giảng.
+- **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-88 phố ướt xa; SFX-92 phòng gần sáng; SFX-99 bình minh/chim/tàu điện xa; diegetic: Phố bình minh diegetic; ending score nổi; score: BGM ending/motif nhật ký, màn đen im ngắn.
+
+#### Beat `SC22-VB289`
+
+**`T343`** (NGƯỜI DẪN) -> `T343_NGUOI_DAN_4a3736725959.wav`
+```text
+Cánh cửa gỗ khép lại sau lưng chúng tôi. Ánh đèn đỏ vẫn hắt ra mặt đường ướt. Huyền ở lại bên trong.
+```
+
+#### Beat `SC22-VB290`
+
+**`T344`** (NGƯỜI DẪN) -> `T344_NGUOI_DAN_6095480c73a5.wav`
+```text
+Về đến nhà, vợ tôi đã ngủ. Tôi mở tới dòng chữ cuối cùng Huyền để lại ở trang sau cuốn nhật ký.
+```
+
+#### Beat `SC22-VB291`
+
+**`T345`** (HUYỀN · ĐỌC NHẬT KÝ) -> `T345_HUYEN_DOC_NHAT_KY_b6b9018ea142.wav`
+```text
+Kể từ đầu. Đừng cắt lấy đoạn giữa rồi kết tội tôi.
+```
+
+#### Beat `SC22-VB292`
+
+**`T346`** (NGƯỜI DẪN) -> `T346_NGUOI_DAN_d2815ac78f6c.wav` *([sober])* 
+```text
+[sober] Ngoài phố trời vừa hửng sáng. Xe kéo lại chạy, hàng phở lại mở. Những người lương thiện trở về với công việc lương thiện, những người đạo đức giả trở về với lời giảng đạo đức. Hà Nội bắt đầu một ngày sạch sẽ, như thể đêm qua chẳng có chuyện gì.
+```
+
+#### Beat `SC22-VB293`
+
+**`T347`** (NGƯỜI DẪN) -> `T347_NGUOI_DAN_15aaf903e7e3.wav` *([measured])* 
+```text
+[measured] Tôi chỉ hỏi bạn một câu, và xin đừng vội trả lời là Huyền. Trong câu chuyện này, chỉ cần một người làm khác đi: mẹ trả lời con gái thay vì bảo lớn lên khắc rõ; cha hỏi con có muốn lấy chồng không thay vì bảo ăn đi; Kim nhìn vợ như một người đàn bà thay vì mặt mũi của mình; Tân giữ lời hứa ngoài sân ga sáng rõ thay vì chỉ yêu trong xe tối; Quý hỏi Huyền đang nghĩ gì thay vì yêu Nàng Thơ trong thơ; hay tôi, khi bước vào căn phòng ấy, chịu nhìn Huyền như một con người thay vì chỉ nhìn thấy một câu chuyện đáng đem về viết. Bạn chọn khoảnh khắc nào? Và quan trọng hơn: ngoài đời, bạn đã từng đứng ở khoảnh khắc ấy chưa, rồi cũng im lặng, cũng quay lưng, cũng bảo người ta lớn lên khắc rõ? Viết cho tôi ở phần bình luận. Kể cả khi bạn nghĩ lỗi có một phần của Huyền. Nhưng trước khi kết tội cô ấy, hãy kể từ đầu, và kể cả phần của chính mình.
+```
+
+#### Beat `SC22-VB294`
+
+**`T348`** (NGƯỜI DẪN) -> `T348_NGUOI_DAN_722b50d5e95e.wav` *([dryly])* 
+```text
+[dryly] Kể lại theo tiểu thuyết *Làm Đĩ* của nhà văn Vũ Trọng Phụng, đăng dài kỳ năm một chín ba sáu, in sách năm một chín ba chín. Nathan Không Ngây Thơ. Không ngây thơ về con người.
 ```
 
 ---
 
-## 5. Voice Quality Gate
+## 5. Thời lượng, Scratch A/B, credit và trạng thái nghe
 
-| Kiểm mục | Phương pháp | Kết quả | Ghi chú |
+### Thời lượng tính
+- **Kết quả / trạng thái:** 348 T · 12.636 từ · pause khóa 237,85s · ước tính **88:12** ở 150 từ/phút. Thời lượng thật lấy từ audio gen + durations.json, không khóa timeline theo ước tính.
+- **LONG-T:** 101 T >45 từ hoặc >20s ước tính: T002, T003, T005, T007, T009, T011, T015, T016, T020, T029, T030, T037, T042, T043, T049, T053, T054, T062, T075, T078, T086, T094, T099, T102, T105, T106, T110, T111, T118, T121, T122, T126, T132, T145, T146, T149, T150, T152, T153, T155, T158, T171, T177, T179, T181, T191, T198, T200, T201, T203, T207, T209, T212, T216, T220, T222, T224, T229, T230, T231, T233, T237, T242, T244, T246, T247, T248, T249, T250, T251, T255, T258, T259, T261, T263, T271, T272, T274, T279, T280, T281, T286, T290, T294, T301, T308, T312, T319, T320, T322, T324, T325, T326, T328, T331, T332, T339, T341, T342, T346, T347.
+- **Credit estimate sơ bộ:** clean text 55.388 ký tự; payload §4 gồm tag/phiên âm khoảng 56.104 ký tự. Eleven v4 tính credit theo ký tự/tag theo rule hiện hành; con số tiền/credit chính thức chỉ lấy từ `--dry-run`/`estimate_only` của PC trước Tier C. không tự chốt ở đây.
+
+### Scratch A/B stratified ≤10 take (chưa gen, chưa nghe)
+
+Thứ tự này phủ tag family thực dùng (`dryly`, `thoughtful`, `sober`, `measured`, `confident`), vai chính narrator/Huyền/Lưu/Kim/Tân/bà chủ, phát âm tên/địa danh, chuyển tông hài→bi, cảnh 01/05/06/08/10/15/16/20/T347. Quý/bạn gái/khách/thầy thuốc/Duyên và câu Pháp nằm reserve vì giới hạn ≤10 take; owner duyệt vòng audition bổ sung trước full batch nếu cast các vai đó chưa chắc.
+
+- **`T002`** · NGƯỜI DẪN · tag `thoughtful` · 113 từ · file `T002_NGUOI_DAN_8722ff8a5aee.wav` — kiểm: Hài xin phép → hẫng gặp Huyền → trao nhật ký; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **`T007`** · NGƯỜI DẪN · tag `dryly` · 105 từ · file `T007_NGUOI_DAN_10368895f713.wav` — kiểm: Hài xin phép → hẫng gặp Huyền → trao nhật ký; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **`T084`** · LƯU · tag `dryly` · 7 từ · file `T084_LUU_c789b6a70e25.wav` — kiểm: Hài trà → âu lo; Nói nhỏ vừa, ngập ngừng/sửa lời; hài khô ở trà.
+- **`T101`** · HUYỀN · tag `measured` · 24 từ · file `T101_HUYEN_342fd92d3b66.wav` — kiểm: Mưa/ngập ngừng → gần gũi tinh tế → sáng phẩm giá; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
+- **`T149`** · NGƯỜI DẪN · tag `sober` · 142 từ · file `T149_NGUOI_DAN_90f01a7b575c.wav` — kiểm: Phản kháng nghẹn → im lặng tang tóc; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+- **`T183`** · TÂN · tag `confident` · 31 từ · file `T183_TAN_f216560b7c78.wav` — kiểm: Hài Âu hóa → nguy hiểm ngọt; Êm, chậm, chắc; lời hứa nghe thật, ga tránh né.
+- **`T200`** · KIM · tag `confident` · 59 từ · file `T200_KIM_bdbfee37bb1c.wav` — kiểm: Hài Âu hóa → nguy hiểm ngọt; Tự tin, câu lệnh; hài trớ trêu đọc nghiêm túc; đối chất đứt đoạn.
+- **`T252`** · BÀ CHỦ SÀI GÒN · tag `dryly` · 35 từ · file `T252_BA_CHU_SAI_GON_22623e6c262c.wav` — kiểm: Mười ngày cạn tiền → lạnh sổ nợ; Đều, chắc, hài đen khô; không dọa nạt lớn tiếng.
+- **`T326`** · HUYỀN · ĐỌC NHẬT KÝ · tag `thoughtful` · 76 từ · file `T326_HUYEN_DOC_NHAT_KY_42e5e3d680f5.wav` — kiểm: Đèn dầu/montage → bình minh ra phòng khách; Chậm, rõ, nghỉ theo dấu câu; nhấn tên thật/kể từ đầu.
+- **`T347`** · NGƯỜI DẪN · tag `measured` · 191 từ · file `T347_NGUOI_DAN_15aaf903e7e3.wav` — kiểm: Bình minh lạnh → câu hỏi → màn đen/credits; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+
+### Reserve audition sau Scratch A/B, trước full batch
+
+- **`T004`** · QUÝ · tag `measured` — cast/phát âm/chuyển tông bổ sung; câu Pháp kiểm ở T202.
+- **`T051`** · BẠN GÁI · tag `dryly` — cast/phát âm/chuyển tông bổ sung; câu Pháp kiểm ở T202.
+- **`T202`** · KIM · tag `none` — cast/phát âm/chuyển tông bổ sung; câu Pháp kiểm ở T202.
+- **`T265`** · HUYỀN · tag `dryly` — cast/phát âm/chuyển tông bổ sung; câu Pháp kiểm ở T202.
+- **`T291`** · DUYÊN · tag `none` — cast/phát âm/chuyển tông bổ sung; câu Pháp kiểm ở T202.
+- **`T299`** · THẦY THUỐC · tag `none` — cast/phát âm/chuyển tông bổ sung; câu Pháp kiểm ở T202.
+- **`T337`** · QUÝ · tag `none` — cast/phát âm/chuyển tông bổ sung; câu Pháp kiểm ở T202.
+
+### Reuse audit voice cũ 236 câu → script khóa 348T (audit tham khảo; owner chốt gen mới đủ 348)
+
+Đối chiếu manifest khóa 348T với 05b cũ 236 câu trước khi ghi đè (exact text + speaker tương thích): **chỉ 6/348 T trùng nguyên văn**, tổng khoảng 60/12.636 từ = **0,47%**.
+
+| T mới (script khóa) | Vai | T cũ (05b 236 câu) | Text trùng nguyên văn |
 |---|---|---|---|
-| Đồng bộ T-ID 05↔05b | kiểm cơ học parse script/05b | **PASS cơ học** | 64 cảnh, 236/236 T-ID, không trùng, không thiếu |
-| Tag cấm | grep sad/excited/curious | **0** | Chỉ dryly/sober/measured/warmly chọn lọc |
-| Vùng không đùa | rà cảnh 20,21,42,45,56 | **Sạch hài/tag cười** | Sober/flat/lặng |
-| Scratch A/B | ≤10 take phân tầng §5b | **Pending** | Chưa gen, chờ duyệt chi phí tạo giọng |
-| Real-ear | Owner nghe 1× | **Pending** | Chưa có take mới, không kế thừa PASS cũ |
+| T010 | QUÝ | Old T003 | “Huyền?” |
+| T025 | HUYỀN | Old T022 | “Mẹ ơi, sao cha có hai vợ, còn mẹ chỉ có một chồng?” |
+| T026 | MẸ HUYỀN | Old T024 | “Con gái con đứa! Hỏi những chuyện ấy làm gì?” |
+| T041 | CHA HUYỀN | Old T037 | “Ăn đi.” |
+| T119 | MẸ HUYỀN | Old T075 | “Sách gì mà con đọc mãi một trang, mặt đỏ cả lên thế? Đưa mẹ xem nào.” |
+| T120 | HUYỀN | Old T076 | “Dạ, trang này khó ạ. Con đọc mãi chưa hiểu. Mẹ đừng lo, con tự đọc được.” |
 
-### 5a. Danh sách Re-render / Kiểm lại (2026-12-23, Rev 5)
-- **T-ID mới:** T135.1, T135.2, T142.1, T180.1.
-- **T-ID lời đổi so với 05B cũ (184):** T001, T002, T004, T006, T012, T013, T015, T030, T031, T032, T038, T040, T041, T042, T043, T044, T045, T051, T052, T053, T055, T056, T057, T058, T059, T060, T061, T062, T063, T064, T065, T066, T067, T069, T070, T071, T072, T073, T074, T075, T076, T077, T078, T082, T083, T085, T091, T092, T093, T094, T095, T096, T097, T098, T099, T100, T101, T102, T103, T104, T105, T106, T107, T108, T109, T110, T111, T112, T113, T114, T115, T116, T117, T118, T119, T120, T121, T122, T123, T124, T125, T126, T127, T128, T129, T130, T131, T132, T133, T134, T135, T136, T137, T138, T139, T140, T141, T142, T143, T144, T145, T146, T147, T148, T149, T150, T151, T152, T153, T154, T155, T156, T157, T158, T159, T160, T161, T162, T163, T164, T165, T166, T167, T168, T169, T170, T171, T172, T173, T174, T175, T176, T177, T178, T179, T180, T181, T182, T183, T184, T185, T186, T187, T188, T190, T191, T192, T193, T194, T195, T196, T197, T198, T199, T200, T201, T202, T203, T204, T205, T206, T207, T208, T209, T210, T211, T212, T213, T214, T215, T216, T217, T218, T219, T220, T221, T222, T224, T226, T227, T228, T229, T230, T232.
-- **Tổng cần gen/kiểm lại:** 188 câu đổi/mới. Không thừa hưởng PASS cũ.
-- **Neighbor stitching kèm theo (23):** T003, T005, T007, T011, T014, T016, T029, T033, T037, T039, T046, T050, T054, T068, T079, T081, T084, T086, T090, T189, T223, T225, T231. Khi gen, mỗi câu đổi/mới kéo câu kề trước/sau trong thứ tự T-ID để Request Stitching cùng vai/cùng cảnh; câu kề khác vai chỉ dùng previous/next_text ngữ cảnh, không gen lại nếu take cũ đạt.
-- **Ưu tiên nghe scratch:** T001 hook, T011 phá tường, T055 cột điện, T105 flex, T120 dịch cabin, T135.1/T135.2 nhân quả, T142/T142.1 cao trào, T180.1 bà chủ trả lời mẹ, T184 đêm đầu, T220 echo T010.
+- **Owner chốt 2026-12-24: không thử dùng lại 6 câu exact, gen mới đủ 348/348 T** theo script khóa/manifest, không reuse file voice cũ, không A/B reuse. Sáu exact trên chỉ ghi audit tham khảo; vẫn gen mới để đồng nhất cast/settings/Request Stitching/loudness toàn phim. Near-match T028 (giống 0,966) và T039 (0,949) khác chữ cũng không dùng; fuzzy ≥0,9 chỉ 8 (6 exact + 2 near), ≥0,6 chỉ 20, phần còn lại đã viết lại/đổi cấu trúc.
+- Toàn bộ 236 file voice cũ chỉ tham chiếu tông giọng/audition, **không đưa vào timeline bản khóa**, không copy/rename sang expected filename hash mới.
+- Credit estimate/dry-run tính trên đủ 348 T; con số chính thức chỉ từ `--dry-run`/`estimate_only` trước Tier C, không trừ reuse.
+- Số gen mới theo vai = đủ số T bảng §1: NGƯỜI DẪN 104, HUYỀN 100, LƯU 23, KIM 20, MẸ HUYỀN 15, BÀ CHỦ SÀI GÒN 15, CHA HUYỀN 13, TÂN 11, BÀ CHỦ HÀ NỘI 10, DUYÊN 7, QUÝ 6, BẠN GÁI 5, HUYỀN · ĐỌC NHẬT KÝ 5, BÀ HAI 3, KHÁCH 2, KHÁCH GIẢNG LUÂN LÝ 2, còn lại mỗi vai 1 (VỢ NGƯỜI KỂ, KHÁCH LÀM THƠ, KHÁCH HÀ NỘI, NGƯỜI HẦU, BẠN TRỌ, THẦY THUỐC, BẠN GÁI CŨ).
 
-### 5b. Scratch A/B phân tầng (≤10 take, chờ duyệt credit)
-| Vai | T-ID | Kiểm tra |
-|---|---|---|
-| NGƯỜI DẪN | T001 | hook khô, không bi lụy |
-| NGƯỜI DẪN | T011 | close-mic phá tường |
-| NGƯỜI DẪN | T105 | dryly flex vợ/xe |
-| NGƯỜI DẪN | T120 | dryly dịch cabin/nhiệm vụ hệ thống |
-| NGƯỜI DẪN | T142.1 | measured bình luận đời, không công kích |
-| HUYỀN | T142 | phẳng, lặng 1,2s |
-| BÀ CHỦ | T180.1 | đời tỉnh bơ, trả lời thay mẹ |
-| NGƯỜI DẪN | T184 | sober đêm đầu, lặng 1,6s |
-| HUYỀN | T200 | Vâng chị nhầm phẳng |
-| QUÝ | T215 | no-humor nghẹn tiết chế |
-Tiêu chí đạt: không đọc tag thành tiếng, không khóc/run thừa, câu đau phẳng, hài tỉnh bơ nghe thấy được, lặng đúng, phát âm glossary đúng. Lệch một tiêu chí thì sửa họ tag/vai đó trước batch.
+### Quy trình PC gen và cổng duyệt
+1. PC chạy guardrail + `gen_elevenlabs_tts.py --dry-run` trên 05b này, báo parser compatibility, số T nhận diện, voice map thiếu, credit estimate, output format. Không `--execute` khi chưa Tier C.
+2. Scratch A/B ≤10 take MCP theo danh sách trên → STT screen Scribe/Whisper cho tag/tên riêng/câu Pháp → owner nghe 1×, duyệt cast/settings/tag family. PASS cũ không kế thừa.
+3. Owner duyệt Tier C credit + voice map đầy đủ mọi speaker → PC gen mới đủ 348 T bằng Python REST + Request Stitching cùng vai/cùng cảnh, theo cảnh/vai, đặt tên đúng expected_voice_file. Không reuse file voice cũ, không A/B reuse (owner chốt); Scratch A/B ở bước 2 là cổng cast/tag/phát âm/chuyển tông, không phải thử reuse.
+4. Chuẩn hóa loudness diễn viên ngang narrator median ~−19,8 LUFS, giữ 50% deviation, true peak an toàn; master −14 LUFS ở mix sau.
+5. QC đúng text/speaker/pause/file, duration từng file, STT screen, nghe mẫu hài/gợi tình/tự hại/nhật ký/T347 và cụm 3–6 T quanh điểm chuyển tông.
+6. Owner 1× Voice Quality Gate trên bản voice full/preview. Sửa script sau khóa phải diff manifest; chỉ gen lại T text_changed/speaker_changed/manual_regen + neighbors stitching §5a.
+
+### Checklist bàn giao PC
+- Đủ 348 WAV master gen mới 348/348, filename unique khớp manifest, không thừa/thiếu, đúng thư mục speaker; không file voice cũ nào trong timeline bản khóa.
+- `manifest.json` + `durations.json` từ batch, duration từng file, sample rate/bit depth, model/settings/voice ID từng vai.
+- Loudness report từng vai/clip trước–sau normalize, true peak, danh sách T gen lại/lý do.
+- STT screen report cho tag/tên riêng/câu Pháp; danh sách file lỗi/thiếu/đọc nhầm tag.
+- Không tự đổi text/cast/settings/tag sau owner duyệt; mọi đổi ghi §5a.
+
+### Trạng thái nghe
+- **Chưa gen, chưa nghe bản khóa 348T.** Scratch/spike cũ chỉ tham chiếu màu giọng. Không tuyên bố “nghe hay” trước audio thật và owner 1×.
 
 ---
 
-## 6. Phân tích cảnh và đạo diễn giọng SC-01..64
-
-### SC-01 Mở khung — gặp lại (T001–T004)
-- **Câu hỏi kịch tính:** Ai đứng sau đèn đỏ và vì sao khán giả chưa được phán xét?
-- **Muốn/giấu:** Huyền muốn được đọc hết, giấu toàn bộ quá khứ sau cuốn vở; Quý muốn xác nhận, giấu sững sờ.
-- **Dịch chuyển nhận thức:** Từ tò mò sang lời hứa chọn lỗi.
-- **Điểm chuyển cảm xúc:** T001 câu cấm kết tội.
-- **Cấm lặp:** Thoại đã nói nghịch lý; giọng không thêm bi lụy.
-- **Giọng supplement/counterpoint/withhold:** Vào thẳng, khô, mắt thẳng trong giọng; lặng trước T003 để mũ rơi làm việc.
-
-### SC-02 Thẻ câu hỏi (T005–T009)
-- **Câu hỏi kịch tính:** Thủ phạm là một người hay cả hệ thống?
-- **Muốn/giấu:** Quý muốn một đáp án gọn; Huyền muốn kể từ đầu, giấu đau sau sắc lạnh.
-- **Dịch chuyển nhận thức:** Câu hỏi đơn lẻ vỡ thành câu hỏi xã hội.
-- **Điểm chuyển cảm xúc:** T008 vở đặt xuống.
-- **Cấm lặp:** Không diễn mệt bằng thở dài; tên tác phẩm đọc như dữ kiện.
-- **Giọng supplement/counterpoint/withhold:** Đối đáp ngắn, người dẫn hạ nhịp ở T009.
-
-### SC-03 Nàng Thơ trường học (T010–T016)
-- **Câu hỏi kịch tính:** Cô gái ngoan ấy từng được nhìn thế nào?
-- **Muốn/giấu:** Quý muốn được thấy; Huyền chưa biết mình bị biến thành Nàng Thơ.
-- **Dịch chuyển nhận thức:** Khán giả hiểu hình bóng thay người thật.
-- **Điểm chuyển cảm xúc:** T011 phá tường thứ tư.
-- **Cấm lặp:** Hài ở người dẫn, không cười vào Huyền học trò.
-- **Giọng supplement/counterpoint/withhold:** Ấm, trêu Quý tỉnh bơ; T011 close-mic khô, T012 hứa bà chủ trả lời thay mẹ.
-
-### SC-04 Nhà ông phán (T017–T020)
-- **Câu hỏi kịch tính:** Nhà lễ giáo vận hành bằng hai mặt nào?
-- **Muốn/giấu:** Cha muốn uy, giấu thiên vị; mẹ muốn yên nhà, giấu cam chịu.
-- **Dịch chuyển nhận thức:** Bề ngoài Âu hóa, bên trong phong kiến.
-- **Điểm chuyển cảm xúc:** T020 Âu hóa nửa mùa.
-- **Cấm lặp:** Không giảng thuật ngữ; để chi tiết tự tố.
-- **Giọng supplement/counterpoint/withhold:** Deadpan nhẹ, nhấn vật chứng hơn tính từ.
-
-### SC-05 Câu hỏi bị gạt (T021–T027)
-- **Câu hỏi kịch tính:** Câu hỏi thật thà bị dập ra sao?
-- **Muốn/giấu:** Huyền muốn biết; mẹ muốn bảo vệ con bằng im lặng, giấu sợ.
-- **Dịch chuyển nhận thức:** Im lặng thành bài học đầu đời.
-- **Điểm chuyển cảm xúc:** Kim khâu khựng trước lời gạt.
-- **Cấm lặp:** Không diễn mẹ ác; sợ nằm trong tay, không trong quát.
-- **Giọng supplement/counterpoint/withhold:** Huyền trong trẻo; mẹ nén, câu gạt cụt và lạnh.
-
-### SC-06 Bạn bè bàn tán (T028–T030)
-- **Câu hỏi kịch tính:** Không ai dạy thì trẻ học từ đâu?
-- **Muốn/giấu:** Bạn bè muốn tỏ ra biết, giấu dốt; Huyền muốn sự thật.
-- **Dịch chuyển nhận thức:** Tin đồn thay giáo dục.
-- **Điểm chuyển cảm xúc:** T030 không đứa nào biết thật.
-- **Cấm lặp:** Hài không biến tò mò thành gợi dục.
-- **Giọng supplement/counterpoint/withhold:** Nhanh, rì rầm; punchline phẳng, không cười hộ khán giả.
-
-### SC-07 Cấm đoán càng tò mò (T031–T033)
-- **Câu hỏi kịch tính:** Cấm đoán nuôi tò mò thế nào?
-- **Muốn/giấu:** Huyền muốn hiểu, giấu câu hỏi; người lớn giấu bằng then cửa.
-- **Dịch chuyển nhận thức:** Im lặng cố ý thành ám ảnh.
-- **Điểm chuyển cảm xúc:** Tiếng cười tắt, then cài.
-- **Cấm lặp:** Tuyệt đối không gợi dục học trò, không thì thầm tình dục.
-- **Giọng supplement/counterpoint/withhold:** Chậm, sober; khoảng lặng sau then cửa là diễn xuất.
-
-### SC-08 Hai mặt trong nhà (T034–T039)
-- **Câu hỏi kịch tính:** Lễ giáo áp lên ai, ai được miễn?
-- **Muốn/giấu:** Cha muốn uy, giấu thiên vị; Huyền muốn công bằng, giấu sợ.
-- **Dịch chuyển nhận thức:** Câu hỏi đúng bị dập bằng hai chữ.
-- **Điểm chuyển cảm xúc:** T037 Ăn đi.
-- **Cấm lặp:** Thoại đã nói lễ/nhường; cha không giảng đạo.
-- **Giọng supplement/counterpoint/withhold:** Cha phẳng như phán quyết; lặng cho đũa chùng.
-
-### SC-09 Lễ giáo và tân thời va nhau (T040–T042)
-- **Câu hỏi kịch tính:** Tân thời cho tự do hay chỉ cho hình thức?
-- **Muốn/giấu:** Huyền muốn đẹp và được nhìn; lễ giáo muốn giữ cô trong khuôn.
-- **Dịch chuyển nhận thức:** Đẹp công khai nhưng không có bản đồ sống.
-- **Điểm chuyển cảm xúc:** T042 giày cao gót/không bản đồ.
-- **Cấm lặp:** Không đọc như quảng cáo thời trang.
-- **Giọng supplement/counterpoint/withhold:** Nhịp phố dồn rồi chùng ở câu cuối.
-
-### SC-10 Chặng 2 — Ra đời (T043–T044)
-- **Câu hỏi kịch tính:** Ai nghe cô nói hết câu đầu tiên?
-- **Muốn/giấu:** Huyền muốn là người, giấu đói được lắng nghe.
-- **Dịch chuyển nhận thức:** Một người chịu nghe đủ phá hai mươi năm im lặng.
-- **Điểm chuyển cảm xúc:** T044 người chịu nghe.
-- **Cấm lặp:** Không spoil Lưu; hook giữ bằng nhân quả.
-- **Giọng supplement/counterpoint/withhold:** Measured, thẻ chương rõ; hài ra đảo khô, không phá vùng nghiêm.
-
-### SC-11 Bạn gái tân thời (T045–T052)
-- **Câu hỏi kịch tính:** Sống cho mình bắt đầu bằng lựa chọn nào?
-- **Muốn/giấu:** Bạn gái muốn kéo Huyền ra phố; Huyền muốn mà sợ mẹ.
-- **Dịch chuyển nhận thức:** Guốc mộc bị để lại ngoài tiệm.
-- **Điểm chuyển cảm xúc:** T052 chọn sống cho mình.
-- **Cấm lặp:** Không diễn Huyền hư; đây là tự chủ đầu tiên.
-- **Giọng supplement/counterpoint/withhold:** Bạn gái lanh; Huyền rụt rè thật, người dẫn supplement nội tâm.
-
-### SC-12 Đổi áo, đổi đời (T053–T056)
-- **Câu hỏi kịch tính:** Đổi áo có đổi được đời?
-- **Muốn/giấu:** Huyền muốn thấy mình đẹp; Quý muốn được thấy mà đứng sai chỗ.
-- **Dịch chuyển nhận thức:** Cô bước ra phố, Quý vẫn sau cột điện.
-- **Điểm chuyển cảm xúc:** T055 cột điện; T056 ngẩng đầu đúng lúc.
-- **Cấm lặp:** Hài Quý không cười vào Huyền.
-- **Giọng supplement/counterpoint/withhold:** Sáng, vui; punchline cột điện tỉnh bơ, câu chốt Lưu chậm lại.
-
-### SC-13 Lưu xuất hiện (T057–T061)
-- **Câu hỏi kịch tính:** Vì sao Lưu khác mọi đàn ông trong nhà?
-- **Muốn/giấu:** Lưu muốn nghe, giấu nghèo; Huyền muốn được im mà không bị lấp.
-- **Dịch chuyển nhận thức:** Im lặng lần đầu được tôn trọng.
-- **Điểm chuyển cảm xúc:** T061 im lặng không bị lấp.
-- **Cấm lặp:** Không sến; sách sờn gáy là vật chứng, không cần nhấn lãng mạn.
-- **Giọng supplement/counterpoint/withhold:** Ấm, đều; trà nhạt/chát đọc như đời thường.
-
-### SC-14 Gần gũi (T062–T068)
-- **Câu hỏi kịch tính:** Tình yêu có gì ngoài nhà và xe?
-- **Muốn/giấu:** Huyền muốn trốn và được chọn; Lưu muốn đi mà giấu tự ti nghèo.
-- **Dịch chuyển nhận thức:** Câu hỏi vật chất thua câu hỏi thương nhau.
-- **Điểm chuyển cảm xúc:** T068 hơn ô tô.
-- **Cấm lặp:** Người dẫn nghị luận đời nay không lấn thoại hai người.
-- **Giọng supplement/counterpoint/withhold:** Ngập ngừng thật; câu chốt Huyền nhẹ, không tuyên ngôn.
-
-### SC-15 Đêm không ngủ (T069–T070)
-- **Câu hỏi kịch tính:** Ngưỡng cửa nào bị bước qua?
-- **Muốn/giấu:** Cả hai muốn gần, giấu sợ lễ giáo.
-- **Dịch chuyển nhận thức:** Bóng nhập một, vở bỏ trống.
-- **Điểm chuyển cảm xúc:** T070 chỗ ấy bỏ trống.
-- **Cấm lặp:** Không gợi dục trực diện, không thở gấp minh họa.
-- **Giọng supplement/counterpoint/withhold:** Rất chậm, tiết chế; mưa và lặng supplement, câu cuối phẳng.
-
-### SC-16 Vượt ranh giới (T071–T073)
-- **Câu hỏi kịch tính:** Sáng hôm sau cô là ai?
-- **Muốn/giấu:** Huyền muốn bước tiếp cùng Lưu, giấu hoảng.
-- **Dịch chuyển nhận thức:** Nửa trang trắng thành trung thực nhất.
-- **Điểm chuyển cảm xúc:** T073 thư bước tiếp.
-- **Cấm lặp:** Không đọc như thắng lợi hay sa ngã.
-- **Giọng supplement/counterpoint/withhold:** Điềm tĩnh; nắng trong giọng chỉ ấm nhẹ.
-
-### SC-17 Giấu giếm (T074–T076)
-- **Câu hỏi kịch tính:** Yêu lén dạy nói dối thế nào?
-- **Muốn/giấu:** Huyền muốn giữ tình yêu, giấu mẹ; mẹ muốn kiểm soát.
-- **Dịch chuyển nhận thức:** Thư kẹp sách thành đời sống hai mặt.
-- **Điểm chuyển cảm xúc:** Người dẫn so yêu lén học đường.
-- **Cấm lặp:** Hài người dẫn dừng trước hậu quả hỏng đời.
-- **Giọng supplement/counterpoint/withhold:** Căng câu ngắn; đoạn bạn bè tỉnh bơ rồi hạ giọng ở câu cuối.
-
-### SC-18 Bàn trốn (T077–T082)
-- **Câu hỏi kịch tính:** Kế hoạch trốn mong manh ở đâu?
-- **Muốn/giấu:** Hai người muốn hai vé tàu và đời giản dị, giấu sợ bị phát hiện.
-- **Dịch chuyển nhận thức:** Hy vọng cụ thể làm mất mát đau hơn.
-- **Điểm chuyển cảm xúc:** Thứ Bảy/thứ Năm.
-- **Cấm lặp:** Hài ăn ít không biến nghèo thành trò cười.
-- **Giọng supplement/counterpoint/withhold:** Hạ giọng bàn việc; hy vọng ngây thơ trong nhịp, không nhạc sướt.
-
-### SC-19 Tin định hôn (T083–T092)
-- **Câu hỏi kịch tính:** Cha bán con bằng xi-vi nào?
-- **Muốn/giấu:** Cha muốn giàu sang, giấu coi con là món hàng; Huyền muốn từ chối.
-- **Dịch chuyển nhận thức:** Kế hoạch thứ Bảy vỡ tối thứ Năm.
-- **Điểm chuyển cảm xúc:** T092 việc đã định.
-- **Cấm lặp:** Trào phúng nhắm cha/Kim, không nhắm Huyền.
-- **Giọng supplement/counterpoint/withhold:** Cha gắt có kiểm soát; người dẫn dryly ở xi-vi, mẹ im lặng supplement.
-
-### SC-20 Lưu tuyệt vọng (T093–T096)
-- **Câu hỏi kịch tính:** Tuyệt vọng bị khép cửa ra sao? [NO-HUMOR]
-- **Muốn/giấu:** Lưu muốn giữ Huyền, giấu tuyệt vọng; thư đến muộn một đêm.
-- **Dịch chuyển nhận thức:** Không lãng mạn hóa ra đi.
-- **Điểm chuyển cảm xúc:** T096 xin đừng lãng mạn hóa.
-- **Cấm lặp:** Cấm hài, cấm khóc/run, cấm chi tiết phương thức.
-- **Giọng supplement/counterpoint/withhold:** Sober, phẳng, chậm; lặng dài sau T096.
-
-### SC-21 Tang tóc lặng (T097–T100)
-- **Câu hỏi kịch tính:** Đám cưới bắt đầu bằng tang tóc nào? [NO-HUMOR]
-- **Muốn/giấu:** Huyền muốn khóc cho Lưu, phải nín cho họ hàng; mẹ muốn yên chuyện.
-- **Dịch chuyển nhận thức:** Nước mắt khô thành búp bê nghe lời.
-- **Điểm chuyển cảm xúc:** Đo áo không đo nỗi đau.
-- **Cấm lặp:** Cấm hài, cấm sướt mướt.
-- **Giọng supplement/counterpoint/withhold:** Lạnh, đều; kéo cắt vải supplement, giọng không run.
-
-### SC-22 Chặng 3 — Lấy chồng (T101–T102)
-- **Câu hỏi kịch tính:** Đám cưới này ai mua, ai bị bán?
-- **Muốn/giấu:** Khách muốn khen giàu; Huyền giấu trống rỗng sau rèm.
-- **Dịch chuyển nhận thức:** Hook người mua/món hàng.
-- **Điểm chuyển cảm xúc:** T102 người mua.
-- **Cấm lặp:** Không đọc thẻ như tuyên bố rỗng.
-- **Giọng supplement/counterpoint/withhold:** Pháo/trống trong nhịp câu dài; câu hook measured, lặng cuối cảnh.
-
-### SC-23 Đám cưới nhà giàu (T103–T106)
-- **Câu hỏi kịch tính:** Flex vợ khác flex xe ở đâu?
-- **Muốn/giấu:** Kim muốn khoe chọn hàng giỏi; Huyền muốn biến mất giữa tiệc.
-- **Dịch chuyển nhận thức:** Khách khen đẹp thành khen tài chọn hàng.
-- **Điểm chuyển cảm xúc:** T105 flex vợ như flex xe.
-- **Cấm lặp:** Hài tỉnh bơ nhắm Kim, không cười cô dâu.
-- **Giọng supplement/counterpoint/withhold:** Khách rộn, Kim tự mãn; T105 dryly, T106 hạ xuống trống rỗng.
-
-### SC-24 Ở riêng như bà hoàng (T107–T110)
-- **Câu hỏi kịch tính:** Tự do do chồng ban là tự do gì?
-- **Muốn/giấu:** Kim muốn vợ làm phu nhân trang trí; Huyền muốn việc thật để sống.
-- **Dịch chuyển nhận thức:** Tham tá được giải nghĩa bằng đời nay.
-- **Điểm chuyển cảm xúc:** T110 món đồ trang trí đắt nhất.
-- **Cấm lặp:** Giải thích tham tá không giảng bài.
-- **Giọng supplement/counterpoint/withhold:** Kim khoe đều; người dẫn mỉa nhẹ, không chua quá.
-
-### SC-25 Kim sùng Âu hóa (T111–T113)
-- **Câu hỏi kịch tính:** Được khen đẹp mà bị đấu giá thế nào?
-- **Muốn/giấu:** Kim muốn chứng minh vợ không thua bà Tây; Huyền giấu lạnh tay.
-- **Dịch chuyển nhận thức:** Cả phòng nhìn, không ai hỏi Huyền ok không.
-- **Điểm chuyển cảm xúc:** T112 nói vậy thì cứ ok đi.
-- **Cấm lặp:** Gợi cảm ở ánh mắt khách, giọng Huyền không mời gọi.
-- **Giọng supplement/counterpoint/withhold:** Kim khoe; người dẫn dryly, câu ok phẳng để khán giả tự cười.
-
-### SC-26 Tân xuất hiện (T114–T116)
-- **Câu hỏi kịch tính:** Tân nhìn Huyền như người hay mối lời lỗ?
-- **Muốn/giấu:** Kim muốn nịnh thần tài; Tân muốn chiếm hữu, giấu tính toán; Huyền sợ mà lạ lẫm được khao khát.
-- **Dịch chuyển nhận thức:** Ghế kéo, rượu rót trước khi Tân ngồi.
-- **Điểm chuyển cảm xúc:** T114 cổ điển tôn trọng.
-- **Cấm lặp:** Hài nhắm Kim nịnh, không biến ánh mắt Tân thành lãng mạn sạch.
-- **Giọng supplement/counterpoint/withhold:** Tân ngọt chậm; người dẫn dryly ở nịnh, rồi nghiêm ở cảm nhận Huyền.
-
-### SC-27 Chồng đưa vợ ra giao thiệp (T117–T121)
-- **Câu hỏi kịch tính:** Chồng giao nhiệm vụ hệ thống gì cho vợ?
-- **Muốn/giấu:** Kim muốn mối làm ăn, giấu coi vợ là công cụ; Huyền hiểu hết, hỏi để nghe nói thẳng.
-- **Dịch chuyển nhận thức:** Ghế rít, tà áo chạm vét trắng, Kim thành người kéo ghế.
-- **Điểm chuyển cảm xúc:** T120 dịch cabin/nhiệm vụ hệ thống; T121 người kéo ghế.
-- **Cấm lặp:** Không lặp nhiệm vụ bằng giọng giảng; hài dịch cabin khô.
-- **Giọng supplement/counterpoint/withhold:** Kim tỉnh bơ tính toán; Huyền sắc lạnh; T120 dryly, T121 hạ nhịp.
-
-### SC-28 Vụng trộm bắt đầu (T122–T128)
-- **Câu hỏi kịch tính:** Red flag mà lòng vẫn mềm vì sao?
-- **Muốn/giấu:** Tân muốn chinh phục bằng lời quen; Huyền muốn được hỏi buồn chuyện gì.
-- **Dịch chuyển nhận thức:** Rèm ren khép, về muộn và mỉm cười nhiều hơn.
-- **Điểm chuyển cảm xúc:** T128 sau tấm rèm.
-- **Cấm lặp:** Không tả vụng trộm trực diện; kết mở bằng vật chứng tách cà phê.
-- **Giọng supplement/counterpoint/withhold:** Tân trơn tru; Huyền nửa tin, câu đầu tiên trong tuần sắc mà mềm.
-
-### SC-29 Kim khen vợ tân thời (T129–T131)
-- **Câu hỏi kịch tính:** Giao thiệp rộng rộng tới đâu?
-- **Muốn/giấu:** Kim muốn flex vợ tân thời; mấy bà vợ biết tin đồn.
-- **Dịch chuyển nhận thức:** Lịch hẹn kín hơn lịch tiếp khách chồng.
-- **Điểm chuyển cảm xúc:** T130 rộng thật.
-- **Cấm lặp:** Deadpan, không giải thích punchline.
-- **Giọng supplement/counterpoint/withhold:** T129 tự hào; T130 dryly phẳng, T131 tin đồn nhanh hơn ô tô.
-
-### SC-30 Say men tự do (T132–T134)
-- **Câu hỏi kịch tính:** Say tự do hay tự lừa mình?
-- **Muốn/giấu:** Huyền muốn rực rỡ được khao khát, giấu hỏi trả thù hay tự lừa.
-- **Dịch chuyển nhận thức:** Vòng ngọc tháo, câu hỏi gạch rách giấy, ô tô phanh gấp.
-- **Điểm chuyển cảm xúc:** T134 chuyện vỡ lở.
-- **Cấm lặp:** Không đùa trên tự vấn; hài dừng ở flex cảnh trước.
-- **Giọng supplement/counterpoint/withhold:** Nhịp say sáng rồi hụt; T133 nhỏ, T134 gấp mà rõ.
-
-### SC-31 Dấu hiệu bị phát hiện (T135–T138)
-- **Câu hỏi kịch tính:** Tai tiếng rỉ ra từng giọt thế nào?
-- **Muốn/giấu:** Kim muốn bắt tận tay, giấu ghen/sĩ diện; gia nhân sợ.
-- **Dịch chuyển nhận thức:** Thư lạ trình ông trước, mặt đỏ rồi tái.
-- **Điểm chuyển cảm xúc:** T135.2 giọt nước tràn ly; T138 giày nện gạch.
-- **Cấm lặp:** Không nhảy cóc tai tiếng; T135.1/T135.2 là nhân quả, đọc như tích tụ.
-- **Giọng supplement/counterpoint/withhold:** Căng dần; người hầu run nhẹ, Kim cụt, lặng trước đọc lại thư.
-
-### SC-32 Kim bắt gặp (T139–T144)
-- **Câu hỏi kịch tính:** Ai bảo cô ngồi cạnh ông ta?
-- **Muốn/giấu:** Kim muốn giữ mặt, giấu mình đẩy vợ ra; Huyền muốn nói sự thật.
-- **Dịch chuyển nhận thức:** Phụ nữ cảm xúc bị bảo đứng dưới mưa không được ướt.
-- **Điểm chuyển cảm xúc:** T142 quên hỏi vợ có phải người không; T142.1 bình luận đời.
-- **Cấm lặp:** Câu đau phẳng; bình luận người dẫn không công kích đàn ông, nói đời.
-- **Giọng supplement/counterpoint/withhold:** Kim quát có kiểm soát; Huyền lạnh; T142 measured lặng 1,2s, T142.1 như đàn ông từng trải nói với anh em.
-
-### SC-33 Giáng xuống con sen (T145–T146)
-- **Câu hỏi kịch tính:** Món đồ hỏng bị cất xuống bếp ra sao?
-- **Muốn/giấu:** Kim muốn trừng phạt mà sợ đàm tiếu; Huyền không còn đường về mẹ.
-- **Dịch chuyển nhận thức:** Nhạc khiêu vũ vọng xuống xó bếp.
-- **Điểm chuyển cảm xúc:** T146 ly vỡ không ai nhặt.
-- **Cấm lặp:** Không đùa trên nỗi đau, không khóc.
-- **Giọng supplement/counterpoint/withhold:** Sober, tương phản phòng khách/bếp bằng nhịp chậm.
-
-### SC-34 Nhẫn nhục chờ tha thứ (T147–T149)
-- **Câu hỏi kịch tính:** Chờ tha thứ chờ điều không thể nào?
-- **Muốn/giấu:** Huyền muốn chồng nguôi, giấu hy vọng; người hầu muốn thương mà sợ mất việc.
-- **Dịch chuyển nhận thức:** Kim giận mất mặt, không giận mất vợ.
-- **Điểm chuyển cảm xúc:** T149 mất mặt thì không tha thứ được.
-- **Cấm lặp:** Không lặp cảnh 33; cảnh này là nhận thức, không chỉ khổ.
-- **Giọng supplement/counterpoint/withhold:** Đều dài ngày; canh nóng nhỏ, câu kết phẳng như tự hiểu.
-
-### SC-35 Tìm Tân cầu cứu (T150–T152)
-- **Câu hỏi kịch tính:** Bám víu vào lời hứa nào?
-- **Muốn/giấu:** Huyền muốn Tân đưa đi; Tân chưa lộ mặt thật.
-- **Dịch chuyển nhận thức:** Áo nâu mùi khói gõ cửa vét trắng.
-- **Điểm chuyển cảm xúc:** T152 ở cạnh anh em mới đúng là em.
-- **Cấm lặp:** Không diễn run quá; bám víu nằm ở lặp lời hứa.
-- **Giọng supplement/counterpoint/withhold:** Run nhẹ, rõ chữ; câu nhắc lời hứa chậm.
-
-### SC-36 Tân thoái thác (T153–T156)
-- **Câu hỏi kịch tính:** Danh dự của Tân đi đâu lúc thề?
-- **Muốn/giấu:** Tân muốn thoát, giấu dăm bảy cô; Huyền muốn hắn chịu trách nhiệm.
-- **Dịch chuyển nhận thức:** Ngọt thành lạnh, vui là chính.
-- **Điểm chuyển cảm xúc:** T154 danh dự đi đâu; T155 dăm bảy cô.
-- **Cấm lặp:** Không quát; sắc lạnh hơn khóc.
-- **Giọng supplement/counterpoint/withhold:** Tân lạnh dần tỉnh bơ; Huyền sững rồi sắc.
-
-### SC-37 Hai nhẫn kim cương (T157–T158)
-- **Câu hỏi kịch tính:** Hai nhẫn kim cương định giá tình yêu thế nào?
-- **Muốn/giấu:** Tân muốn thanh toán; Huyền muốn giữ phẩm giá.
-- **Dịch chuyển nhận thức:** Nhẫn đẩy ngược, tay không run nữa.
-- **Điểm chuyển cảm xúc:** T158 đẩy nhẫn.
-- **Cấm lặp:** Im lặng trước hành động; không nhạc sướt.
-- **Giọng supplement/counterpoint/withhold:** Lặng, trầm; kim cương lóe đọc lạnh.
-
-### SC-38 Từ chối và bỏ về (T159–T161)
-- **Câu hỏi kịch tính:** Không nhận bố thí thì đi đâu?
-- **Muốn/giấu:** Huyền muốn kiêu hãnh; mưa đêm và mấy hào nói sự thật.
-- **Dịch chuyển nhận thức:** Trả lại nhà nhốt mình dưới bếp.
-- **Điểm chuyển cảm xúc:** T161 ai cũng bận đi Pháp/red flag.
-- **Cấm lặp:** Trào phúng người dẫn sau kiêu hãnh, không cười Huyền.
-- **Giọng supplement/counterpoint/withhold:** Huyền rõ chữ; người dẫn hạ giọng rồi dryly ở câu đời.
-
-### SC-39 Xó bếp dài ngày (T162–T163)
-- **Câu hỏi kịch tính:** Khép cánh cửa này bằng cách nào?
-- **Muốn/giấu:** Huyền muốn tự tay kết thúc, không níu Tân; gương vẫn đẹp chỉ buồn hơn.
-- **Dịch chuyển nhận thức:** Lời hứa quên một đêm, người nghe mang cả đời.
-- **Điểm chuyển cảm xúc:** T163 tự tay khép cửa.
-- **Cấm lặp:** Huyền không xấu đi; mệt nằm ở mắt sâu, không hốc hác diễn.
-- **Giọng supplement/counterpoint/withhold:** Chậm rồi bật quyết tâm; câu gương văn học, không nông.
-
-### SC-40 Bán nữ trang (T164–T166)
-- **Câu hỏi kịch tính:** Hồi môn cuối cùng đổi lấy gì?
-- **Muốn/giấu:** Huyền muốn đi Sài Gòn, giấu đau khi bán vòng/kiềng.
-- **Dịch chuyển nhận thức:** Xấp tiền vừa đủ vé tàu.
-- **Điểm chuyển cảm xúc:** T165 bán cả.
-- **Cấm lặp:** Không bi lụy cân vàng; quyết liệt thực tế.
-- **Giọng supplement/counterpoint/withhold:** Tiếng cân supplement; Huyền cụt, đếm tiền hai lần nhịp rõ.
-
-### SC-41 Đường tìm người (T167–T170)
-- **Câu hỏi kịch tính:** Ngàn dặm gần, tấm rèm thành tường thế nào?
-- **Muốn/giấu:** Huyền muốn gặp mặt lần nữa; Tân giấu sau rèm gác hai.
-- **Dịch chuyển nhận thức:** Người hầu nói đi vắng, tay kéo rèm.
-- **Điểm chuyển cảm xúc:** T170 rèm thành bức tường.
-- **Cấm lặp:** Không công kích đàn ông; nói đời về lòng nguội.
-- **Giọng supplement/counterpoint/withhold:** Hành trình cạn dần; câu cuối measured, lặng sau rèm.
-
-### SC-42 Chặng 4 — Trụy lạc (T171–T172)
-- **Câu hỏi kịch tính:** Không còn chỗ trú chân thì phố đêm nuốt người ra sao? [NO-HUMOR]
-- **Muốn/giấu:** Huyền muốn sống sót, giấu lạc lõng; bà chủ tính toán.
-- **Dịch chuyển nhận thức:** Mấy ngày lang thang sau nhà Tân, tiền cạn.
-- **Điểm chuyển cảm xúc:** T171 bông hoa rơi vũng nước.
-- **Cấm lặp:** Cấm hài; không dùng hook tên bị xóa nhảy cóc.
-- **Giọng supplement/counterpoint/withhold:** Sober, nặng ngắt rõ; xe kéo xa dần supplement.
-
-### SC-43 Không còn đường lui (T173–T178)
-- **Câu hỏi kịch tính:** Món nợ khóa cửa không cần dọa nạt thế nào?
-- **Muốn/giấu:** Bà chủ muốn giữ người đẹp sa cơ; Huyền muốn ăn và trú, giấu sợ.
-- **Dịch chuyển nhận thức:** Cơm nóng ba hôm thành sổ nợ từng hào.
-- **Điểm chuyển cảm xúc:** T178 cá tự cắn câu.
-- **Cấm lặp:** Bà chủ ngọt mà đanh, không diễn ác lố.
-- **Giọng supplement/counterpoint/withhold:** Giọng bà chủ ngọt đầu, đanh sau; áo mới/phấn son lặng, không chọn đi ở giả.
-
-### SC-44 Vào làng chơi (T179–T183)
-- **Câu hỏi kịch tính:** Ai ra giá cho đàn bà?
-- **Muốn/giấu:** Huyền muốn giữ tên thật; bà chủ muốn ghi sổ và trả lời thay mẹ.
-- **Dịch chuyển nhận thức:** Cha/chồng/người tình/bà chủ đều ra giá, ở đây ghi rõ sổ.
-- **Điểm chuyển cảm xúc:** T180.1 mẹ không dám trả lời; T181 đừng ghi tên thật.
-- **Cấm lặp:** Câu bà chủ đúng một nửa phải rõ: ngoài kia giả vờ tình thương/lễ giáo.
-- **Giọng supplement/counterpoint/withhold:** Huyền cười đắng tỉnh táo; bà chủ tỉnh bơ đời; T183 measured.
-
-### SC-45 Đêm đầu tiên (T184)
-- **Câu hỏi kịch tính:** Đêm đầu tiên không soi gương nghĩa là gì? [NO-HUMOR]
-- **Muốn/giấu:** Huyền muốn giữ một dòng thật trong vở, giấu không dám nhìn mình.
-- **Dịch chuyển nhận thức:** Áo dài ôm eo/son đỏ đối lập mắt không dám thẳng.
-- **Điểm chuyển cảm xúc:** T184 hôm nay tôi không soi gương.
-- **Cấm lặp:** Cấm hài, cấm gợi dục trực diện; gợi cảm chỉ trang phục/ánh mắt.
-- **Giọng supplement/counterpoint/withhold:** Sober rất chậm, lặng 1,6s; câu vở phẳng.
-
-### SC-46 Khách đủ hạng (T185–T189)
-- **Câu hỏi kịch tính:** Khách đạo đức giả tiện ở đâu?
-- **Muốn/giấu:** Khách muốn vừa giảng luân lý vừa ở tới hai giờ sáng; Huyền bị nhìn như hàng đẹp.
-- **Dịch chuyển nhận thức:** Ai cũng giả vờ không nhận ra ai.
-- **Điểm chuyển cảm xúc:** T186 nỗi nhục phong hóa/T187 thêm trà.
-- **Cấm lặp:** Châm biếm khách, không châm biếm Huyền.
-- **Giọng supplement/counterpoint/withhold:** Nhịp dồn; khách đạo mạo rồi hạ giọng, người dẫn dryly.
-
-### SC-47 Sành sỏi dần (T190–T192)
-- **Câu hỏi kịch tính:** Cười giả thành nghề thế nào?
-- **Muốn/giấu:** Bà chủ muốn mắt cũng cười để bán cái nhìn; Huyền học sành sỏi, giấu mệt.
-- **Dịch chuyển nhận thức:** Nợ sang tay về Hà Nội, chỉ khác cái tên.
-- **Điểm chuyển cảm xúc:** T191 cười thế này được chưa.
-- **Cấm lặp:** Không diễn mời gọi; mệt đều là chính.
-- **Giọng supplement/counterpoint/withhold:** Bà chủ đanh; Huyền cười trong giọng mà rỗng, cầu nối rõ địa lý.
-
-### SC-48 Tiền và tủi nhục (T193–T194)
-- **Câu hỏi kịch tính:** Ba đồng còn lại nói vòng xoáy nào?
-- **Muốn/giấu:** Huyền muốn trả hết nợ; bà chủ biên món mới.
-- **Dịch chuyển nhận thức:** Nợ vơi một đồng, sổ thêm món mới.
-- **Điểm chuyển cảm xúc:** T194 vòng xoáy không điểm dừng.
-- **Cấm lặp:** Không chua quá; đều và mệt.
-- **Giọng supplement/counterpoint/withhold:** Đếm tiền nhịp khô; áo trễ vai/phấn son chỉ hình, giọng không gợi.
-
-### SC-49 Mệt mỏi (T195–T197)
-- **Câu hỏi kịch tính:** Mệt mỏi bào mòn nụ cười thế nào?
-- **Muốn/giấu:** Huyền muốn nghỉ; bà chủ muốn nợ vẫn tính.
-- **Dịch chuyển nhận thức:** Không bệnh, chỉ thức hai giờ sáng và trang điểm lại.
-- **Điểm chuyển cảm xúc:** T196 còn cười được bao lâu.
-- **Cấm lặp:** Bỏ bệnh; không diễn ốm, Huyền vẫn đẹp xanh xao.
-- **Giọng supplement/counterpoint/withhold:** Nhỏ, thương; câu gương thì thầm, bà chủ phẳng.
-
-### SC-50 Bạn cũ xa lánh (T198–T201)
-- **Câu hỏi kịch tính:** Bạn cũ sợ lây bóng tối ra sao?
-- **Muốn/giấu:** Bạn gái muốn giữ tiếng; Huyền muốn được nhận ra mà phải nhận nhầm.
-- **Dịch chuyển nhận thức:** Áo gấm/vòng ngọc rảo bước, Huyền ôm túi đứng lại.
-- **Điểm chuyển cảm xúc:** T200 Vâng chị nhầm.
-- **Cấm lặp:** Câu đau phẳng nhất; không khóc.
-- **Giọng supplement/counterpoint/withhold:** Bạn gái vội; Huyền mỉm cười buồn đẹp, người dẫn đời chậm.
-
-### SC-51 Nhớ Nàng Thơ (T202–T203)
-- **Câu hỏi kịch tính:** Áo dài trắng còn vừa với ai?
-- **Muốn/giấu:** Huyền muốn giữ Nàng Thơ; thực tại không mặc vừa nữa.
-- **Dịch chuyển nhận thức:** Quý cột điện và Lưu sách sờn gáy cùng trở lại.
-- **Điểm chuyển cảm xúc:** T203 mặc không vừa, vứt không nỡ.
-- **Cấm lặp:** Đau tự cười, không sướt.
-- **Giọng supplement/counterpoint/withhold:** Áp áo vào ngực supplement; câu cuối nhẹ như tự trêu.
-
-### SC-52 Cuốn vở bắt đầu (T204–T205)
-- **Câu hỏi kịch tính:** Viết tên thật lần này thôi vì sao?
-- **Muốn/giấu:** Huyền muốn kể đúng thứ tự, giấu run tay.
-- **Dịch chuyển nhận thức:** Đèn dầu/mưa, trang trắng đầu vở.
-- **Điểm chuyển cảm xúc:** T205 tôi tên là Huyền.
-- **Cấm lặp:** Không đọc như tuyên ngôn lớn; ý chí sáng lên nhỏ.
-- **Giọng supplement/counterpoint/withhold:** Chậm; T205 measured, chữ rõ không run.
-
-### SC-53 Viết để cảnh tỉnh (T206–T209)
-- **Câu hỏi kịch tính:** Viết để ai thức tỉnh?
-- **Muốn/giấu:** Huyền muốn cô gái hỏi, cha mẹ nghe hết một câu.
-- **Dịch chuyển nhận thức:** Mười bảy đêm, tiền dầu ghi sổ, sự thật không ai xóa.
-- **Điểm chuyển cảm xúc:** T206 im lặng tự chôn mình; T207 một câu cứu đời.
-- **Cấm lặp:** Đọc vở miệng không nhép; sắc lạnh thức tỉnh, không giảng đạo.
-- **Giọng supplement/counterpoint/withhold:** Giọng đọc vở gần, rõ; người dẫn supplement nợ dầu.
-
-### SC-54 Quay lại khung mở (T210)
-- **Câu hỏi kịch tính:** Vở trao tay khép vòng mở thế nào?
-- **Muốn/giấu:** Huyền muốn kể đúng; Quý không nói được.
-- **Dịch chuyển nhận thức:** Áo dài/son đỏ/mắt khô như cảnh 1.
-- **Điểm chuyển cảm xúc:** T210 tay run mắt không khóc.
-- **Cấm lặp:** Không lặp hook bằng cảm xúc thừa.
-- **Giọng supplement/counterpoint/withhold:** Sober trầm; mũ Quý lặng supplement.
-
-### SC-55 Lời Huyền gửi lại (T211–T213)
-- **Câu hỏi kịch tính:** Đừng thương hại, đừng sửa giúp nghĩa là gì?
-- **Muốn/giấu:** Huyền muốn sự thật nguyên vẹn, giấu khàn mệt.
-- **Dịch chuyển nhận thức:** Không ai sinh ra đã thế này; sửa giúp là dạy ngoan lần nữa.
-- **Điểm chuyển cảm xúc:** T213 sửa giúp.
-- **Cấm lặp:** Dứt khoát không khàn lố; câu đau phẳng.
-- **Giọng supplement/counterpoint/withhold:** Measured; nhấn rẻ lắm và không ai, lặng cuối.
-
-### SC-56 Quý lặng người (T214–T216)
-- **Câu hỏi kịch tính:** Quý yêu bóng hay yêu người? [NO-HUMOR]
-- **Muốn/giấu:** Quý muốn xin lỗi, giấu muộn màng; Huyền muốn được hỏi thật.
-- **Dịch chuyển nhận thức:** Thơ tám khổ không hỏi nổi một câu.
-- **Điểm chuyển cảm xúc:** T216 muộn còn hơn không bao giờ.
-- **Cấm lặp:** Cấm hài; nghẹn rồi buông, không khóc.
-- **Giọng supplement/counterpoint/withhold:** Sober; Quý thấp, Huyền dịu một chút warmly.
-
-### SC-57 Người kể khép vở (T217)
-- **Câu hỏi kịch tính:** Cuốn vở nặng thế nào?
-- **Muốn/giấu:** Người kể muốn giữ đời Huyền; Quý muốn ở lại mà phải bước ra.
-- **Dịch chuyển nhận thức:** Mũ dưới đất không nhặt.
-- **Điểm chuyển cảm xúc:** T217 ôm cả một đời người.
-- **Cấm lặp:** Im lặng 1,5s là diễn xuất.
-- **Giọng supplement/counterpoint/withhold:** Lặng nặng, câu dài chậm, không nhạc sướt trong giọng.
-
-### SC-58 Đêm mưa phố vắng (T218)
-- **Câu hỏi kịch tính:** Cửa đèn đỏ khép lại ai ở trong?
-- **Muốn/giấu:** Huyền ở lại với tên không ai gọi; hai người bạn ra phố mưa.
-- **Dịch chuyển nhận thức:** Then cài khô, đèn đỏ hắt đường ướt.
-- **Điểm chuyển cảm xúc:** T218 tên không ai gọi nữa.
-- **Cấm lặp:** Không kết tội bằng hình ảnh.
-- **Giọng supplement/counterpoint/withhold:** Sober chậm; mưa supplement.
-
-### SC-59 Trang vở cuối (T219–T220)
-- **Câu hỏi kịch tính:** Đoạn giữa của ai được giấu, ai bị phơi?
-- **Muốn/giấu:** Huyền dặn kể từ đầu; người kể đọc bìa sau.
-- **Dịch chuyển nhận thức:** Echo T010 đừng cắt đoạn giữa.
-- **Điểm chuyển cảm xúc:** T220 ai cũng có đoạn giữa.
-- **Cấm lặp:** Cùng tông T010 nhưng chậm hơn, thức tỉnh.
-- **Giọng supplement/counterpoint/withhold:** Measured đọc vở; mực nhòe chỉ hình, giọng rõ.
-
-### SC-60 Bình minh Hà Nội (T221)
-- **Câu hỏi kịch tính:** Bình minh lương thiện quên đêm qua thế nào?
-- **Muốn/giấu:** Phố muốn ngày sạch sẽ; tôi và Quý đi ngược dòng.
-- **Dịch chuyển nhận thức:** Sương hồ, xe kéo, phở khói đối lập vở nặng.
-- **Điểm chuyển cảm xúc:** T221 như thể đêm qua chẳng có chuyện gì.
-- **Cấm lặp:** Chua nhẹ, không mỉa quá.
-- **Giọng supplement/counterpoint/withhold:** Sáng mà nặng; nhịp phố đều, câu cuối chùng.
-
-### SC-61 Thẻ đúc kết (T222–T226)
-- **Câu hỏi kịch tính:** Lỗi ở ai sau bốn chặng?
-- **Muốn/giấu:** Người dẫn muốn khán giả tự chọn, không kết tội.
-- **Dịch chuyển nhận thức:** Đứa trẻ hỏi không đáp, cô gái dạy ngoan không dạy sống, vợ bị đẩy, đàn bà sổ nợ.
-- **Điểm chuyển cảm xúc:** T226 đừng kết tội khi chưa đọc hết.
-- **Cấm lặp:** Liệt kê ngắt rõ; không trả lời thay khán giả.
-- **Giọng supplement/counterpoint/withhold:** Measured; câu hỏi treo, lặng sau mỗi lựa chọn.
-
-### SC-62 Hỏi khán giả (T227–T229)
-- **Câu hỏi kịch tính:** Một người làm khác đi ở khoảnh khắc nào?
-- **Muốn/giấu:** Người dẫn muốn bình luận thật, kể cả lỗi một phần Huyền.
-- **Dịch chuyển nhận thức:** Mẹ trả lời, cha không ép, Kim không kéo ghế, Huyền không qua cửa mưa.
-- **Điểm chuyển cảm xúc:** T228 bốn khoảnh khắc.
-- **Cấm lặp:** Hỏi thật, không giảng đạo; Vũ Trọng Phụng chỉ kể.
-- **Giọng supplement/counterpoint/withhold:** Ấm, rõ; liệt kê khoảnh khắc như mở cửa cho khán giả.
-
-### SC-63 Tease series (T230–T231)
-- **Câu hỏi kịch tính:** Mời series mà không lấn bi kịch thế nào?
-- **Muốn/giấu:** Người dẫn muốn hẹn tác phẩm tiếp, giữ dư âm Huyền.
-- **Dịch chuyển nhận thức:** Không tô hồng, không kết tội vội.
-- **Điểm chuyển cảm xúc:** T231 kể lại cho đúng.
-- **Cấm lặp:** Bỏ tên kênh theo owner; không bán hàng ồn.
-- **Giọng supplement/counterpoint/withhold:** Warmly nhẹ, ngắn.
-
-### SC-64 Credits (T232)
-- **Câu hỏi kịch tính:** Credits khép bằng sự thật xuất bản nào?
-- **Muốn/giấu:** Người dẫn muốn cảm ơn đọc hết cùng Huyền.
-- **Dịch chuyển nhận thức:** Làm Đĩ 1936/1939.
-- **Điểm chuyển cảm xúc:** T232 cảm ơn đọc hết.
-- **Cấm lặp:** Trung tính rõ tên tác giả/mốc năm.
-- **Giọng supplement/counterpoint/withhold:** Đều, rõ; lặng cuối đủ dài.
-
----
-**Handoff:** 05B Rev 5 chờ owner duyệt. Chưa gen giọng, chưa push, chờ owner duyệt chi phí và nghe mẫu.
+## 5a. Invalidations / Re-render sau khóa
+
+- Hiện tại: **chưa có invalidation sau baseline khóa**; manifest diff `unchanged=348, needs_regen=0`.
+- Reuse audit baseline (tham khảo): chỉ 6/348 exact với voice cũ 236 câu (T010/T025/T026/T041/T119/T120), near-match T028/T039 khác chữ. Owner chốt không thử reuse: gen mới đủ 348/348, 236 file cũ chỉ tham chiếu tông/audition. Nếu sau này owner đổi ý muốn reuse bất kỳ file nào, đó là thay đổi production phải duyệt riêng + A/B trong cụm + ghi nguồn old T/file ở §5a trước khi đưa vào timeline.
+- Khi sửa bất kỳ T nào sau khóa: ghi T đổi text/speaker/tag/cast/settings, lý do, owner duyệt, manifest diff, và **Request Stitching neighbors** là T kề trước/sau cùng vai + cùng cảnh (nếu không có cùng vai/cảnh thì ghi rõ không neighbor). PASS cũ của T đổi và neighbors không kế thừa.
+- Đổi pause/block hình-âm không tự bắt gen lại voice, nhưng phải cập nhật timeline/production map và nghe lại cụm nếu nhịp cảm xúc đổi.
+- Sub-split LONG-T nếu owner duyệt sau này là thay đổi production unit: phải tạo manifest/05b revision mới, không ghi đè baseline khóa âm thầm.
