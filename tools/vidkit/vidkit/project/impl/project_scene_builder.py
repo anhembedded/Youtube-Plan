@@ -140,7 +140,8 @@ class ProjectSceneBuilder(SceneGraphBuilder):
         fx = spec.fx if spec else self._pack.join.fx
         sec = spec.seconds if spec else self._pack.join.seconds
         transition = self._transitions.get(fx)()
-        return Join(round(sec * fps), transition.make({"fx": fx, "seconds": sec}, self._blender))
+        extra = {"floor": list(spec.floor)} if spec is not None and spec.floor else {}
+        return Join(round(sec * fps), transition.make({"fx": fx, "seconds": sec, **extra}, self._blender))
 
     def _scene(self, spec: SceneSpec, span: SceneSpan, frames: int, size: tuple[int, int], fps: int,
                pictures: dict[str, Picture | PictureReference], resolver: MomentResolver, cues: list[Cue],

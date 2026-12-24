@@ -16,6 +16,7 @@ from .card_factory import CardFactory
 from .footage_factory import FootageFactory
 from .caption_factories import DatelineFactory, EndCardFactory, MiniMapFactory, ObjectCaptionFactory, SourceTagFactory
 from .entry_source_lines import paired_sources
+from .cinematic_factory import ChapterTypographyFactory, CinematicFullbleedFactory, TitleTypographyFactory
 from .comic_factories import (ComicBubbleFactory, ComicFxFactory, ComicManpuFactory, ComicMotionFactory, ComicPanelFactory, ComicSfxFactory)
 from .gap_factories import CellGridFactory, EditorialTitleFactory, NightGradeFactory, SonarRingsFactory, options_of
 from .plate_options import map_style_named, plate_options
@@ -363,6 +364,9 @@ def standard_layer_registry(theme: Theme | None = None, map_source: MapSource | 
     for word, comic_factory in (("comic-panel", ComicPanelFactory), ("comic-motion", ComicMotionFactory), ("comic-bubble", ComicBubbleFactory),
                                 ("comic-sfx", ComicSfxFactory), ("comic-manpu", ComicManpuFactory), ("comic-fx", ComicFxFactory)):
         registry.register(word, comic_factory)
+    for word, cine_factory in (("cinematic-fullbleed", CinematicFullbleedFactory), ("title-typography", TitleTypographyFactory),
+                               ("chapter-typography", ChapterTypographyFactory)):
+        registry.register(word, cine_factory)
     registry.register("FX-19", lambda s=card_style: SourceTagFactory(style=s))
     registry.register("FX-20", lambda s=card_style: DatelineFactory(style=s))
     for fx_id, card in CARDS:

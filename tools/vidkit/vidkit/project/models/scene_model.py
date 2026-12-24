@@ -300,9 +300,10 @@ class SceneMusicSpec:
 
 @dataclass(frozen=True)
 class JoinSpec:
-    """Transition between scenes."""
+    """Transition between scenes; `floor` is the colour a soft-open falls to (fade-black writes black)."""
     fx: str
     seconds: float
+    floor: tuple[int, int, int] | None = None
 
 
 @dataclass(frozen=True)

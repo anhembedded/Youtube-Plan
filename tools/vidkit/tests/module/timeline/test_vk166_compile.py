@@ -66,11 +66,18 @@ class TestVk166Compile(unittest.TestCase):
         self.assertEqual(layers[2]["span"], [0.2, "end"])
         self.assertEqual(layers[2]["source"], "src")
 
-    def test_vk166_overlay_across_a_cut_is_tl06(self):
-        """VK-166, TL-06: an overlay that runs over two `video` clips cannot be put in one scene."""
-        over = ("overlay", [{"id": "O1", "start": 1.5, "end": 2.5, "layer": {"fx": "FX-22"}}])
+    def test_vk166_overlay_across_a_cut_is_split_with_its_own_clock(self):
+        """VK-166: an overlay over two `video` clips (a title/chapter card) is cut at the cut; each part keeps span_offset/total_seconds so its fade never restarts. TL-06 stays for an overlay over no picture at all."""
+        over = ("overlay", [{"id": "O1", "start": 1.5, "end": 2.5, "layer": {"fx": "chapter-typography", "title": "x"}}])
+        _, _, out = compile_data(timeline([video("A", layer={"fx": "FX-22"}, duration=2.0), video("B", layer={"fx": "FX-22"}, duration=2.0)], o=over))
+        parts = [s["layers"][-1] for s in out.scenes]
+        self.assertEqual([p["span"] for p in parts], [[0.0, 0.5], [0.0, 0.5]])
+        self.assertEqual([p["span_offset"] for p in parts], [0.0, 0.5])
+        self.assertEqual([p["total_seconds"] for p in parts], [1.0, 1.0])
+        gap = ("overlay", [{"id": "O2", "start": 2.2, "end": 2.8, "layer": {"fx": "FX-22"}}])
         with self.assertRaises(TimelineError) as ctx:
-            compile_data(timeline([video("A", layer={"fx": "FX-22"}, duration=2.0), video("B", layer={"fx": "FX-22"}, duration=2.0)], o=over))
+            compile_data(timeline([video("A", layer={"fx": "FX-22"}, duration=2.0),
+                                   video("B", layer={"fx": "FX-22"}, start=3.0, duration=2.0)], o=gap))
         self.assertEqual(ctx.exception.code, "TL-06")
 
     def test_vk166_voice_sounds_and_lines(self):

@@ -354,7 +354,7 @@ class SceneFileReader(SceneReader):
         return out
 
     def _parse_join(self, spec: dict | None, file: str, diags: list[Diagnostic]) -> JoinSpec | None:
-        return JoinSpec(canonical_fx(spec["fx"]), float(spec["seconds"])) if spec and "fx" in spec else None
+        return JoinSpec(canonical_fx(spec["fx"]), float(spec["seconds"]), tuple(int(v) for v in spec["floor"]) if spec.get("floor") else None) if spec and "fx" in spec else None
 
     def _parse_loudness(self, spec: dict | None, file: str, diags: list[Diagnostic]) -> LoudnessSpec | None:
         if not spec or "lufs" not in spec:

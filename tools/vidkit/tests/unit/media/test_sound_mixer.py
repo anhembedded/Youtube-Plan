@@ -80,3 +80,26 @@ class TestTimedCues(unittest.TestCase):
             with self.subTest(kw):
                 with self.assertRaises(ValueError):
                     SoundCue(Path("a.mp3"), 0.0, **kw)
+
+
+class TestMusicDucking(unittest.TestCase):
+    def test_bgm_ducks_under_the_voice_and_sfx_stays_plain(self):
+        cues = [SoundCue(Path("voice.wav"), 0.0, 0.0, kind="voice"),
+                SoundCue(Path("bed.mp3"), 0.0, -12.0, seconds=9.0, kind="bgm"),
+                SoundCue(Path("bed2.mp3"), 9.0, -12.0, seconds=9.0, kind="bgm"),
+                SoundCue(Path("hit.mp3"), 1.0, -20.0, kind="sfx")]
+        cmd = FfmpegSoundMixer.command("ffmpeg", cues, 18.0, Path("o.wav"))
+        graph = cmd[cmd.index("-filter_complex") + 1]
+        self.assertIn("asplit=3[c1][vs0][vs1]", graph)
+        self.assertEqual(graph.count("sidechaincompress=threshold=0.03:ratio=3"), 2)
+        self.assertIn("[b2][vs0]sidechaincompress", graph)
+        self.assertIn("adelay=1000|1000[c4]", graph)  # sfx not ducked
+
+    def test_without_a_voice_cue_nothing_is_ducked(self):
+        cues = [SoundCue(Path("bed.mp3"), 0.0, -12.0, seconds=9.0, kind="bgm")]
+        graph = FfmpegSoundMixer.command("ffmpeg", cues, 9.0, Path("o.wav"))[-3]
+        self.assertNotIn("sidechaincompress", graph)
+
+    def test_an_unknown_kind_is_refused(self):
+        with self.assertRaises(ValueError):
+            SoundCue(Path("a.mp3"), 0.0, kind="music")

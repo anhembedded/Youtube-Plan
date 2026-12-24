@@ -107,3 +107,10 @@ Các lớp không có mã `FX-nn` (khóa của từng lớp ở [KEYS.md](KEYS.m
 | `comic-sfx` | chữ tượng thanh (`text`, `anchor_ratio`, `tilt_deg`, `scale`, `burst_style`) | VK-158 |
 | `comic-manpu` | biểu tượng cảm xúc manga (ví dụ `sweat`) neo theo đầu nhân vật, đơn vị `U` | VK-159 |
 | `comic-fx` | nét hiệu ứng `kind`: `speed_lines`, `radial_focus_lines`, `gloom_lines`, `directional_lines`, `impact_burst`, `impact_frame`, `color_shift`, `deadpan_hold` | VK-159, VK-171 |
+| `cinematic-fullbleed` | ảnh tĩnh toàn khung điện ảnh: `picture`, `focal`, `camera` {`move`: establishing-push/profile-drift/pan/memory-pull/pull-back/macro-push/quiet-hold/ending-hold, `zoom_from`, `zoom_to`, `pan_x`, `pan_y`}, `foreground` (none/warm-bokeh/candle-bokeh/dust/sun-dust/rain), `flicker`, `grade` (amber-teal/none), `grain`, `vignette`, `letterbox_ratio`. Khóa da mịn trong lớp: zoom mặt/cảnh thường trần 1.06 (quiet 1.04, ending 1.05, macro vật chứng 1.12), grain trần 0.015 (giá trị legacy >1 kiểu ffmpeg noise bị cap), grade gần trung tính, không sharpen/clarity | VP-906 |
+| `title-typography` | chữ mở đầu lower-third serif (`title`, `subtitle`), fade theo đồng hồ overlay, chạy qua nhiều beat được | VP-906 |
+| `chapter-typography` | thẻ chương lower-third serif (`kicker`, `title`), fade theo đồng hồ overlay, chạy qua nhiều beat được | VP-906 |
+
+Transition timeline viết bằng chữ: `dissolve`/`crossfade` = FX-11, `fade-black` = FX-12 với `floor` đen, `soft-open` = FX-12. Overlay (title/chapter) chạy qua cut được: compiler cắt theo từng video clip và giữ `span_offset`/`total_seconds` để fade không khởi động lại ở cut; overlay hở trên gap không hình vẫn là TL-06.
+
+Âm thanh timeline: voice clip khai `gain_db` từng câu (chuẩn hóa vai diễn ngang người dẫn theo LUFS đo được); BGM khai `below_voice_db` và mixer sidechain-duck nhạc dưới voice (~6 dB khi có thoại, threshold −30 dB, ratio 3, attack 25 ms, release 400 ms) nên nhạc nâng được ở khoảng lặng/ending mà không át lời.

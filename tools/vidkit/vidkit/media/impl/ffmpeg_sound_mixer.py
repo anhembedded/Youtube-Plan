@@ -30,6 +30,9 @@ class FfmpegSoundMixer(SoundMixer):
         """The ffmpeg argument list (pure; paths are written with `/`)."""
         cmd = [exe, "-y", "-loglevel", "error", "-f", "lavfi", "-t", f"{seconds:g}", "-i", f"anullsrc=r={rate}:cl=stereo"]
         parts = []
+        voice_k = next((k for k, c in enumerate(cues, 1) if c.kind == "voice"), None)
+        bgm_ks = [k for k, c in enumerate(cues, 1) if c.kind == "bgm"]
+        duck = voice_k is not None and bool(bgm_ks)   # music rides up in pauses, ducks under speech
         for k, cue in enumerate(cues, 1):
             cmd += ["-i", cue.path.as_posix()]
             ms = round(cue.start * 1000)
@@ -37,7 +40,16 @@ class FfmpegSoundMixer(SoundMixer):
             cut = f"atrim=start={cue.clip[0]:g}:end={cue.clip[1]:g},asetpts=PTS-STARTPTS," if cue.clip else ""
             tempo = f"atempo={cue.speed:g}," if cue.speed != 1.0 else ""
             fit = FfmpegSoundMixer.fit(cue)
-            parts.append(f"[{k}:a]aformat=sample_rates={rate}:channel_layouts=stereo,{cut}{tempo}{loop}{fit}volume={cue.gain_db:g}dB,adelay={ms}|{ms}[c{k}]")
+            out_label = f"v{voice_k}" if duck and k == voice_k else f"b{k}" if duck and cue.kind == "bgm" else f"c{k}"
+            parts.append(f"[{k}:a]aformat=sample_rates={rate}:channel_layouts=stereo,{cut}{tempo}{loop}{fit}volume={cue.gain_db:g}dB,adelay={ms}|{ms}[{out_label}]")
+        if duck:
+            splits = "".join(f"[vs{n}]" for n in range(len(bgm_ks)))
+            parts.append(f"[v{voice_k}]asplit={len(bgm_ks) + 1}[c{voice_k}]{splits}")
+            for n, k in enumerate(bgm_ks):
+                # ~6 dB of ducking at narration level (RMS about -20 dBFS over a
+                # -30 dB threshold at ratio 3); full level returns in pauses and
+                # over a voiceless ending, where the bed is meant to be heard.
+                parts.append(f"[b{k}][vs{n}]sidechaincompress=threshold=0.03:ratio=3:attack=25:release=400:makeup=1:detection=rms[c{k}]")
         labels = "[0:a]" + "".join(f"[c{k}]" for k in range(1, len(cues) + 1))
         parts.append(f"{labels}amix=inputs={len(cues) + 1}:normalize=0:duration=first" + ("[m]" if loudness is None else "[x]"))
         if loudness is not None:

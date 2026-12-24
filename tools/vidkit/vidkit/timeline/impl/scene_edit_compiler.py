@@ -14,6 +14,10 @@ EPS = 1e-6
 CURVES = ("smooth", "linear")
 BACKGROUND_FX = "FX-02"      # the layer that draws a camera (the key catalogue of `FX-02`); the one effect name this module knows
 CAMERA = "main"
+# Timeline words for joins, beside the catalogue codes: a dissolve is the
+# crossfade (FX-11); a fade-black is the soft-open (FX-12) falling to black.
+JOIN_ALIASES = (("dissolve", ("FX-11", None)), ("crossfade", ("FX-11", None)),
+                ("fade-black", ("FX-12", (0, 0, 0))), ("soft-open", ("FX-12", None)))
 
 
 class SceneEditCompiler(EditCompiler):
@@ -51,34 +55,47 @@ class SceneEditCompiler(EditCompiler):
                             voice_lines(clips, at), sound_lines(clips, at, defaults), subtitle_lines(clips, at), at[videos[-1].id].end, placed)
 
     @staticmethod
-    def _join(clip: EditClip, index: int, defaults: EditDefaults) -> tuple[str, float] | None:
-        """The transition into the scene of `clip` as `(fx, seconds)`; none for the first clip."""
+    def _join(clip: EditClip, index: int, defaults: EditDefaults) -> dict | None:
+        """The transition into the scene of `clip` as a join dict; none for the first clip.
+
+        A clip may write a catalogue code (`FX-11`), a timeline word
+        (`dissolve`, `fade-black`) or a pack name. `fade-black` carries a
+        black `floor` so the soft-open falls to black, not to its default.
+        """
         t = clip.transition
         if index == 0:
             if t is not None:
                 raise TimelineError(f"the first clip {clip.id} has a transition, there is no scene before it", code="TL-13", pointer=f"{clip.pointer}/transition", fix="remove `transition`")
             return None
         if t is None:
-            return defaults.join_fx, defaults.join_seconds
+            return {"fx": defaults.join_fx, "seconds": defaults.join_seconds}
         if isinstance(t, tuple):
-            return t
+            fx, seconds = t
+            aliases = dict(JOIN_ALIASES)
+            if fx in aliases:
+                code, floor = aliases[fx]
+                join = {"fx": code, "seconds": seconds}
+                if floor is not None:
+                    join["floor"] = list(floor)
+                return join
+            return {"fx": fx, "seconds": seconds}
         named = defaults.transition(t)
         if named is None:
             raise TimelineError(f"transition `{t}` is not in the niche pack ({', '.join(n for n, _ in defaults.transitions) or 'none'})", code="TL-13",
                                 pointer=f"{clip.pointer}/transition", fix='use a name of the pack, or write {"fx": ..., "seconds": ...}')
-        return named
+        return {"fx": named[0], "seconds": named[1]}
 
     def _scene(self, i: int, clip: EditClip, p: PlacedClip, spec: EditTimeline, sizes: Mapping[str, tuple[int, int]], frame_size: tuple[int, int],
-               defaults: EditDefaults, joins: list[tuple[str, float] | None]) -> dict:
+               defaults: EditDefaults, joins: list[dict | None]) -> dict:
         scene: dict = {"name": f"SC-{clip.id}"}
         if clip.source:
             scene["source"] = clip.source
         if joins[i] is not None:
-            scene["join"] = {"fx": joins[i][0], "seconds": joins[i][1]}
+            scene["join"] = dict(joins[i])
         if clip.layer is not None:
             scene["layers"] = [clip.layer_dict()]
             return scene
-        through = joins[i + 1][1] if i + 1 < len(joins) and joins[i + 1] else 0.0
+        through = joins[i + 1]["seconds"] if i + 1 < len(joins) and joins[i + 1] else 0.0
         scene["cameras"] = {CAMERA: self._camera(clip, spec, sizes, frame_size, defaults, through)}
         scene["layers"] = [{"fx": BACKGROUND_FX, "picture": clip.picture, "camera": CAMERA}]
         return scene
@@ -107,16 +124,34 @@ class SceneEditCompiler(EditCompiler):
 
     @staticmethod
     def _overlay(clip: EditClip, p: PlacedClip, videos: list[EditClip], at: dict[str, PlacedClip], scenes: list[dict], times: list[list[tuple[int, float, float]]]) -> None:
-        """Puts the overlay into the scene that holds it, with its offset and length in the clip's own seconds (design 4.6)."""
+        """Puts the overlay into every scene it overlaps, cut at each cut.
+
+        A title or chapter card runs across several video beats: each scene
+        gets the part of the overlay inside it, with `span` on the clip clock
+        of that part and `span_offset`/`total_seconds` naming where the part
+        sits in the whole overlay, so a fade follows the overlay's own clock
+        and never restarts at a cut. An overlay inside one clip is the
+        one-part case and keeps its written span.
+        """
+        total = p.end - p.start
+        parts = 0
         for i, v in enumerate(videos):
-            if at[v.id].start - EPS <= p.start and p.end <= at[v.id].end + EPS:
-                layer = clip.layer_dict()
-                length = p.end - p.start
+            start, end = max(p.start, at[v.id].start), min(p.end, at[v.id].end)
+            if end - start <= EPS:
+                continue
+            layer = clip.layer_dict()
+            length = end - start
+            if parts or end < p.end - EPS or start > p.start + EPS:
+                layer["span"] = [0.0, length]
+                layer["span_offset"] = start - p.start
+                layer["total_seconds"] = total
+            else:
                 layer.setdefault("span", [0.0, length])
-                if clip.source:
-                    layer.setdefault("source", clip.source)
-                scenes[i].setdefault("layers", []).append(layer)
-                times[i].append((len(scenes[i]["layers"]) - 1, p.start - at[v.id].start, length))
-                return
-        raise TimelineError(f"overlay {clip.id} runs from {p.start:.2f} s to {p.end:.2f} s and is not inside one `video` clip", code="TL-06", pointer=clip.pointer,
-                            fix="split the overlay at the cut, or make the `video` clip longer")
+            if clip.source:
+                layer.setdefault("source", clip.source)
+            scenes[i].setdefault("layers", []).append(layer)
+            times[i].append((len(scenes[i]["layers"]) - 1, start - at[v.id].start, length))
+            parts += 1
+        if not parts:
+            raise TimelineError(f"overlay {clip.id} runs from {p.start:.2f} s to {p.end:.2f} s and overlaps no `video` clip", code="TL-06", pointer=clip.pointer,
+                                fix="move the overlay onto a `video` clip")
