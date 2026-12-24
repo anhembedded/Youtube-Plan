@@ -1,0 +1,20 @@
+{
+ "schema": 1,
+ "id": "VP-906",
+ "name": "lam-di-full-film-cinematic",
+ "niche": "AMN-16",
+ "lang": "vi",
+ "composition": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30
+ },
+ "inputs": {
+  "timeline": "timeline.json",
+  "register": "../VP-905_vi/asset-register.md",
+  "images": "assets",
+  "sounds": "assets"
+ },
+ "output": "build",
+ "note": "Ban trinh bay dien anh owner chot 2026-12-24, transform tren VP-905 main b575d6b (thoai/voice/BGM/SFX/ending BGM-39 60s cua PC). VP-905 giay kem la fallback. Render final bang tools/build_vp906.py; vidkit chua bieu dien du lop cinematic."
+}

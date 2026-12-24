@@ -971,9 +971,10 @@ Bảng này sinh cơ học từ `05_SCRIPT.md` đối chiếu cue panel ở trê
 Đặc tả đầy đủ: `05_SCRIPT.md` mục "Đoạn kết (Epilogue)" và
 `produce/VP-905_vi/ENDING.md`. Tóm tắt khóa hình cho người dựng:
 
-- 43,1s, full-bleed, lật ngược hiện tại → phố đèn đỏ → lấy chồng → tân thời →
-  áo trắng; insert vật chứng 1,5s xen giữa (nhật ký, sổ nợ, nhẫn + hoa héo,
-  tay vịn ghế); áo trắng giữ 7,5s; fade đen 1,4s; chữ kết + credits trên đen.
+- 60s theo nhạc PC BGM-39, full-bleed, lật ngược hiện tại → phố đèn đỏ →
+  lấy chồng → tân thời → áo trắng; insert vật chứng 2s xen giữa (nhật ký,
+  sổ nợ, nhẫn + hoa héo, tay vịn ghế); áo trắng giữ 9,5s; giây 50 của nhạc
+  chuyển màn đen 10s; chữ kết + credits trên đen.
 - Năm chân dung VA-2009…2013 căn đồng bộ landmark mắt/cằm/đỉnh đầu về cùng
   đường mắt, cùng chiều cao đầu, cùng tâm mặt; push/pull neo điểm mắt, drift
   tối đa ±5px ở 854×480 (tỉ lệ theo chiều rộng khung khi render 1080p).
@@ -985,3 +986,10 @@ Bảng này sinh cơ học từ `05_SCRIPT.md` đối chiếu cue panel ở trê
   trái vùng tối, không plate, không che mặt.
 - Thẻ credits UI-922 của Cảnh 64 bị gỡ khỏi timeline khi gắn đoạn kết để
   credits chỉ xuất hiện một lần ở màn đen cuối.
+- **Hệ trình bày toàn phim (owner chốt 2026-12-24): VP-906 điện ảnh** —
+  full-bleed, camera theo job từng beat, tiền cảnh mờ/parallax theo địa
+  điểm, flicker ánh sáng, grade hổ phách–teal/grain/vignette/letterbox,
+  dissolve/fade-black, typography chương tối giản, phụ đề soft; vùng lặng
+  SC20/21/42/45/56 quiet-hold. Hệ UI giấy kem/panel truyện tranh của VP-905
+  là fallback. Storyboard này vẫn là ý đồ panel tham chiếu; presentation
+  phát hành theo `produce/VP-906_vi/README-CINEMATIC-VP906.md`.
