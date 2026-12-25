@@ -254,7 +254,7 @@ Chạy từ `tools/vidkit`: `python -m vidkit.project.impl.video_presentation_cl
 
 ### Camera liên tục của cinematic-fullbleed
 
-Đặt `camera.easing` là `linear` để zoom và pan chạy đều trong một clip. Khi nối hai clip cùng ảnh, đặt zoom, focal và vận tốc khớp nhau ở biên. Với pan, focal là tâm đường đi nên hai clip có cùng pan cần focal khác nhau để điểm cuối clip trước bằng điểm đầu clip sau. Camera có thể bị giới hạn tại mép ảnh, cần kiểm khung thực tế. Mặc định `smooth` giữ easing trước đây. Giá trị khác được báo lỗi.
+Đặt `camera.easing` là `linear` để zoom và pan chạy đều trong một clip, `through` để giữ khoảng 65% vận tốc ở hai biên clip (chuỗi clip cùng hướng không push-stop-pull-stop, vẫn không đảo hướng), hoặc `smooth` (mặc định) để chậm dần ở biên. Khi nối hai clip cùng ảnh, đặt zoom, focal và vận tốc khớp nhau ở biên. Với pan, focal là tâm đường đi nên hai clip có cùng pan cần focal khác nhau để điểm cuối clip trước bằng điểm đầu clip sau. `focal_from`/`focal_to` reframe trong một master (mặt → tay/vật chứng → khoảng trống) mà không cần cắt crop gần giống nhau; focal vẫn bị clamp trong khung nguồn. `grade` theo địa điểm: `amber-teal`, `warm-home`, `redlight-teal`, `rain-teal`, `wedding-amber`, `wedding-night`, `dawn`, `none` — gần trung tính, không saturation/contrast stack lên da. Camera có thể bị giới hạn tại mép ảnh, cần kiểm khung thực tế. Giá trị easing/grade khác được báo lỗi.
 
 ### Mặt nạ thủ công cho ảnh cùng tọa độ
 

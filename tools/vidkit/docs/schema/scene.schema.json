@@ -5954,6 +5954,62 @@
                   ],
                   "description": "Tâm đường camera theo tỷ lệ khung nguồn."
                 },
+                "focal_from": {
+                  "anyOf": [
+                    {
+                      "items": {
+                        "type": "number"
+                      },
+                      "maxItems": 2,
+                      "minItems": 2,
+                      "type": "array"
+                    },
+                    {
+                      "type": "object"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "$lang": {
+                          "type": "object"
+                        }
+                      },
+                      "required": [
+                        "$lang"
+                      ],
+                      "type": "object"
+                    }
+                  ],
+                  "description": "Điểm focal đầu của reframe trong một master, theo tỷ lệ khung nguồn."
+                },
+                "focal_to": {
+                  "anyOf": [
+                    {
+                      "items": {
+                        "type": "number"
+                      },
+                      "maxItems": 2,
+                      "minItems": 2,
+                      "type": "array"
+                    },
+                    {
+                      "type": "object"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "$lang": {
+                          "type": "object"
+                        }
+                      },
+                      "required": [
+                        "$lang"
+                      ],
+                      "type": "object"
+                    }
+                  ],
+                  "description": "Điểm focal cuối của reframe trong một master, theo tỷ lệ khung nguồn."
+                },
                 "foreground": {
                   "anyOf": [
                     {
@@ -5992,7 +6048,7 @@
                       "type": "object"
                     }
                   ],
-                  "description": "Tông màu cinematic."
+                  "description": "Tông màu cinematic theo địa điểm: amber-teal, warm-home, redlight-teal, rain-teal, wedding-amber, wedding-night, dawn hoặc none."
                 },
                 "grain": {
                   "anyOf": [

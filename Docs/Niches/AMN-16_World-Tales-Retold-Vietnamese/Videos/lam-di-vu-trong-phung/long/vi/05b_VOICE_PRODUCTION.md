@@ -2,291 +2,292 @@
 
 - **Video:** Làm Đĩ (`lam-di-vu-trong-phung`), bản dài 16:9, tiếng Việt
 - **Ngách:** AMN-16 World Tales Retold — Vietnamese
-- **Ngày lập:** 2026-12-24
-- **Trạng thái:** 🟡 Draft production từ script khóa; chưa gen voice bản khóa, chưa nghe Scratch A/B, chưa Tier C credit approval.
-- **Cảnh báo canonical:** `05_SCRIPT.md` trong repo **chưa** canonical bản khóa (vẫn 64 cảnh/236 câu cũ). PC gen voice theo **05b này + `SCRIPT-REVISION-2026-12-24.md` khóa cùng thư mục + `voice-manifest/` baseline khóa**, gen mới đủ **348/348 T**, không reuse voice cũ, tuyệt đối không gen theo `05_SCRIPT.md` cũ. Không sửa `05_SCRIPT.md` trong đợt này; canonical hóa script khóa là cổng owner riêng.
-- **Kịch bản đối chiếu:** `SCRIPT-REVISION-2026-12-24.md` (cùng thư mục với 05b này; `05_SCRIPT.md` cũ chưa được ghi đè/canonical hóa) bản khóa 22 cảnh/T001–T348, 12.636 từ, nghỉ 237,85s, runtime ước tính 88:12 ở 150 từ/phút.
+- **Ngày lập:** 2026-12-24 · **Fix hậu-gen theo skill `direct-voice-acting`:** 2026-12-25 (chỉ sửa metadata/trạng thái/cast/duration/handoff; không đổi payload §3b/§4 đã gen)
+- **Trạng thái:** 🟡 **Full batch đã gen 348/348** (`eleven_v4`, manifest-run trên main `0a3ad60`) — **real-ear Voice Quality Gate: PENDING owner nghe 1×**; STT screen và loudness report: **PENDING** (chưa có file chứng minh trong repo). Không tuyên bố Scratch PASS/Tier C approval/owner nghe PASS khi chưa có bằng chứng ghi trong repo.
+- **Cảnh báo canonical:** `05_SCRIPT.md` trong repo **chưa** canonical bản khóa (vẫn 64 cảnh/236 câu cũ). PC **đã gen mới đủ 348/348 T** theo **05b này + `SCRIPT-REVISION-2026-12-24.md` khóa cùng thư mục + `voice-manifest/` baseline khóa**, không reuse voice cũ, không gen theo `05_SCRIPT.md` cũ. Không sửa `05_SCRIPT.md` trong đợt này; canonical hóa script khóa là cổng owner riêng.
+- **Kịch bản đối chiếu:** `SCRIPT-REVISION-2026-12-24.md` (cùng thư mục với 05b này; `05_SCRIPT.md` cũ chưa được ghi đè/canonical hóa) bản khóa 22 cảnh/T001–T348, 12.636 từ, nghỉ 237,85s, runtime ước tính cũ 88:12 ở 150 từ/phút; **duration thật: VO 66:22 + pause khóa 237,85s = 70:20** (xem §5).
 - **Script SHA-256:** `e3945394230b6d287e453f12dd9024dd8e288fff1618413f2eb14e78243ecf15`.
-- **Voice manifest:** `voice-manifest/voice-manifest-baseline.json` + `voice-manifest/voice-manifest-baseline.csv` (cùng thư mục cha với 05b này); diff tại mốc khóa `unchanged=348, text_changed=0, speaker_changed=0, added=0, removed=0, pause_only_changed=0, needs_regen=0`.
+- **Voice manifest:** `voice-manifest/voice-manifest-baseline.json` + `voice-manifest/voice-manifest-baseline.csv`; diff tại mốc khóa `unchanged=348, text_changed=0, speaker_changed=0, added=0, removed=0, pause_only_changed=0, needs_regen=0`.
+- **Voice run đã gen (main `0a3ad60`):** `voices.json` (24 key/23 role speaker thực dùng + key generic `BÀ CHỦ`), `voice/locked-2026-12-24/manifest-run.json` (348 entry, hash/expected filename khớp baseline 348/348, 348 request_id, tổng 56.107 ký tự payload khai, 351.218.376 bytes ≈351MB), `voice/locked-2026-12-24/durations.json` (`count=348`, `total_vo_s=3981.76`). **WAV 348/348 đã nằm trong repo** từ commit `14ed9f9`, đúng đường dẫn `voice/locked-2026-12-24/<SPEAKER_SLUG>/<expected_voice_file>` khai trong manifest-run; BGM-43..45 + SFX-86..112 đã trên main từ `0b39aae`.
 - **Quy ước đọc:** chỉ gen block VOICE dưới mã `Txxx` trong §4; không đọc mã T, speaker, pause_seconds, block `[HÌNH/ÂM — KHÔNG ĐỌC]`, chỉ dẫn diễn xuất hay âm nền ngoài khung text.
 - **Nguồn format đã đọc:** skill `direct-voice-acting`, template `05b_VOICE_PRODUCTION.template.md`, bản AMN-16 cũ trong chính file này trước khi ghi đè (Rev 5, 64 cảnh/236 câu, target `Docs/Niches/AMN-16_World-Tales-Retold-Vietnamese/Videos/lam-di-vu-trong-phung/long/vi/05b_VOICE_PRODUCTION.md`) và bản Rev 3 ở working tree đối chiếu, `voices.json`, `Khoa-giong.md`, `01_EDITORIAL_DIRECTION.md`, `03_DIRECTOR_BLUEPRINT.md`, `04_STORY_ARCHITECTURE.md`, `TRACKING.md`, `06_VISUAL_STORYBOARD.md`, `06b_AUDIO_DESIGN.md`, rule `elevenlabs-audio.md`, `GUIDE_VOICE_ACTING_QA.md`, `GUIDE_VOICEOVER_WRITING.md`.
 - **Missing/deviation:** không tìm thấy `rules/01_EDITORIAL_RULES.md` và `rules/03_STYLE_GUIDE.md` riêng trong thư mục AMN-16 hiện tại; blueprint cũ còn nhắc cuốn vở/64 cảnh/232 câu và một số giả định đã bị script khóa 22 cảnh/348T thay thế. Ưu tiên script khóa + owner direction mới nhất; blueprint chỉ dùng cho tone K2/deadpan/NO-HUMOR và trạng thái voice spike cũ.
-- **Deviation D-212 (quan trọng):** template/skill muốn một câu ngắn ≤15–18 từ = một file, nhưng script khóa lấy **1 T = 1 đơn vị sản xuất/file** và nhiều T người dẫn dài nhiều câu. Baseline này **không tự tách, không renumber, không đổi manifest**. T dài được đánh dấu ở §3b/§5 để Scratch/QC đặc biệt và dùng Request Stitching previous/next cùng vai/cùng cảnh. Nếu PC/owner muốn sub-split T dài, phải duyệt riêng, cập nhật manifest + §5a + production map trước khi gen full.
+- **Deviation D-212 (quan trọng):** template/skill muốn một câu ngắn ≤15–18 từ = một file, nhưng script khóa lấy **1 T = 1 đơn vị sản xuất/file** và nhiều T người dẫn dài nhiều câu. Baseline này **không tự tách, không renumber, không đổi manifest**. T dài đã gen nguyên 1 T = 1 file; duration thật dài nhất T347 57,44s, 49 clip >20s, 20 clip >30s (xem §5). Sub-split nếu owner muốn sau real-ear QC là thay đổi production unit: phải duyệt riêng, cập nhật manifest + §5a + production map và regen T liên quan + neighbors, không ghi đè baseline âm thầm. Handoff hình cho clip dài: refresh mắt mỗi 3–5s, master điện ảnh sống 8–12s bằng camera/inset/focal, không giữ ảnh tĩnh quá 12s — đây là rule hình/timeline, không phải Audio Tag.
 
 ---
 
 ## 1. Cấu hình giọng
 
-- **Kiểu kể:** K2 nhiều vai, mỗi vai một giọng cố định toàn phim; `HUYỀN · ĐỌC NHẬT KÝ` là nhãn diễn của cùng voice Huyền, không cast người khác nếu owner không chốt riêng.
-- **Model:** `eleven_v4`, `language_code="vi"`. Chỉ gửi `stability` + `similarity_boost`; không gửi `style`, `speed`, `speaker_boost`, SSML `<break>`, `[pause]`.
-- **Thông số đề xuất chờ owner duyệt cho bản khóa mới:** `stability=0.42`, `similarity_boost=0.78` kế thừa bản AMN-16 cũ. PASS spike cũ không tự kế thừa cho 348T.
-- **Scratch A/B:** ≤10 take qua MCP `creative_generate_speech`, phủ tag family/vai chính/phát âm/chuyển tông theo §5. MCP không có Request Stitching.
-- **Full batch:** >10 T dùng Python REST API `gen_elevenlabs_tts.py` + Request Stitching `previous_text`/`next_text`/`previous_request_ids` cùng vai/cùng cảnh; bắt buộc `--dry-run` trước, Tier C owner duyệt credit mới `--execute`.
-- **Output convention:** `voice/locked-2026-12-24/<SPEAKER_SLUG>/<expected_voice_file>`; tên file đúng manifest `Txxx_SPEAKER_voicehash.wav`, không đổi tên tự ý. Master voice đề xuất WAV PCM mono 44.1kHz/16-bit tối thiểu, ưu tiên 48kHz/24-bit nếu pipeline PC/vidkit xác nhận; không dùng MP3 làm master. Nếu API chỉ trả MP3 theo format đã duyệt, giữ file API gốc trong thư mục raw và chuyển WAV PCM cho timeline, ghi rõ trong manifest bàn giao; không nén MP3 nhiều lần.
-- **Loudness handoff:** đo từng clip/vai; chuẩn hóa diễn viên về median người dẫn khoảng −19,8 LUFS, giữ khoảng 50% deviation từng clip để không giết thì thầm/hét; true peak an toàn. Master phim −14 LUFS ở mix, BGM/diegetic duck dưới thoại. Không bắt diễn viên đọc to hơn để sửa loudness.
-- **Audio Tags allowlist bản này:** `dryly`, `thoughtful`, `sober`, `measured`, `confident`. Tag chỉ cho delivery shift, không tag mọi câu, không tag surface emotion mặc định. Banned: `inhales deeply`, `sighs`, `annoyed`, `serious`, `firmly`, `quietly`, `whisper`, `whispers`, `whispering`, `softly`, `hushed`, `[pause]`, `<break>`, tag SFX/ambience, tag gợi dục/rên/thở, laugh track.
-- **Tag density dự kiến:** 74/348 T có tag (21.3%); còn lại để prose/pause/hình/âm mang nhịp. Tag tính credit theo ký tự nên tiết chế.
+- **Kiểu kể:** K2 nhiều vai; speaker thực dùng 23 role trong manifest-run. `HUYỀN · ĐỌC NHẬT KÝ` là nhãn diễn của cùng voice Huyền (cùng Voice ID, đúng chủ đích). Một số vai phụ **dùng chung Voice ID** theo `voices.json` thực tế đã gen — ghi rõ ở voice map dưới đây, không tự đổi cast sau khi đã gen; tách giọng = regen các T liên quan + neighbors theo §5a, cần owner chốt sau real-ear QC.
+- **Model đã gen:** `eleven_v4` cho 348/348 clip theo manifest-run, `language_code="vi"` theo cấu hình 05b. Chỉ gửi `stability` + `similarity_boost` theo rule; không `style`/`speed`/`speaker_boost`/SSML `<break>`/`[pause]`.
+- **Stability/similarity thực tế:** **manifest-run không ghi** hai thông số này. Giá trị `stability=0.42`, `similarity_boost=0.78` trong bản trước chỉ là đề xuất kế thừa AMN-16 cũ, **không được ghi như thông số đã dùng** cho tới khi PC bổ sung bằng chứng (lệnh gen/config/log). Mọi regen sau này phải dùng đúng settings thực tế PC xác nhận, nếu không sẽ lệch năng lượng với câu kề.
+- **Kênh gen đã thực hiện:** full batch 348 T (>10) thuộc kênh Python REST API + Request Stitching theo skill/rule; manifest-run có request_id riêng từng T. Repo **không có** bằng chứng Scratch A/B, dry-run/credit estimate hay Tier C approval cho đợt gen này — trạng thái ghi là **evidence pending**, không suy diễn đã duyệt. Scratch list cũ nay chuyển thành **real-ear QC list hậu-gen** ở §5.
+- **Output thực tế:** WAV theo đường dẫn manifest-run `voice/locked-2026-12-24/<SPEAKER_SLUG>/Txxx_SPEAKER_voicehash.wav`, filename khớp expected baseline 348/348. Bytes/duration ≈88.201–88.339 B/s, tương thích WAV PCM mono 44,1kHz/16-bit (88.200 B/s + header) — **suy từ số liệu manifest, PC xác nhận header/sample rate/bit depth khi bàn giao WAV**; manifest-run không ghi sample rate/bit depth/loudness; WAV thật đã trong repo từ `14ed9f9`, PC/timeline đọc header trực tiếp khi QC.
+- **Loudness handoff (chưa đo):** chưa có loudness report trong repo. Khi mix: đo từng clip/vai, chuẩn hóa diễn viên về median người dẫn khoảng −19,8 LUFS, giữ khoảng 50% deviation từng clip để không giết thì thầm/hét, true peak an toàn; master phim −14 LUFS, BGM/diegetic duck dưới thoại. Không bắt diễn viên đọc to hơn để sửa loudness; vai nào đo lệch thì flag ở handoff mix.
+- **Audio Tags allowlist đã gen:** `dryly`, `thoughtful`, `sober`, `measured`, `confident` — 74/348 T có tag (21,3%). Tag chỉ cho delivery shift, không tag mọi câu, không tag surface emotion mặc định. Banned giữ nguyên: `inhales deeply`, `sighs`, `annoyed`, `serious`, `firmly`, `quietly`, `whisper`, `whispers`, `whispering`, `softly`, `hushed`, `[pause]`, `<break>`, tag SFX/ambience, tag gợi dục/rên/thở, laugh track. **Không tăng tag máy móc** để đuổi advisory ratio 25–50% của profile amn16 sau khi audio đã gen; tag nào owner nghe thấy sai thì ghi §5a và regen đúng T + neighbors.
+- **Tốc độ thật:** 12.636 từ / VO 3.981,76s ≈ **190 từ/phút**; gồm pause khóa 237,85s ≈ **180 từ/phút**, runtime **70:20**. Nhanh hơn hẳn mốc kế hoạch 150 từ/phút (88:12) — timeline/hình/nhạc phải dựng theo duration thật từng T, không theo ước tính cũ.
 
-### Voice map K2 — kế thừa có điều kiện và vai chưa chốt
+### Voice map K2 — cast thực tế đã gen theo `voices.json` + manifest-run
 
-Bốn Voice ID dưới đây đã kiểm chứng trong `voices.json` (NGƯỜI DẪN Minh Khoi `dav7nvaxqXX8sgyuguxt`, HUYỀN Ngọc Huyền `SlIbvAdjmZF2ISXRI3SJ`, QUÝ Hoàng Sơn `iR5k1BKfxyFKNJ628A79`, MẸ HUYỀN Ms Quin `W1EobEchs73BviCXuqmA`). **Xung đột cần owner chốt ở cổng Scratch:** 05b Rev 5 cũ ghi NGƯỜI DẪN test mới “Ngoc Ngan - Vietnamese Storyteller” (thay Minh Khoi) và HUYỀN test mới “Momo - Warm, Natural, Storytelling” (thay Ngọc Huyền) nhưng không ghi Voice ID; KIM/TÂN/LƯU/CHA cũng chỉ có tên test, chưa có ID. Baseline này giữ 4 ID `voices.json` làm ứng viên kế thừa có điều kiện, không tự tuyên bố Ngoc Ngan/Momo đã chốt. Cần Scratch A/B trên text mới + owner 1× Voice Quality Gate, không kế thừa PASS cũ. Vai còn lại `unassigned`, mỗi vai một giọng, owner duyệt cast/model/settings trước full batch.
+Cast dưới đây là **thực tế đã gen** trên main `0a3ad60`, thay cho trạng thái “kế thừa có điều kiện / unassigned / xung đột Ngoc Ngan–Momo” của bản trước. Người dẫn và Huyền đã gen bằng Voice ID mới (`qLk6yIwQI3GT5JfYLzBU` / `oSjzh2xOXJATIHKQka9H`); tên voice của hai ID này **không ghi trong `voices.json`** — PC bổ sung tên voice khi bàn giao, không tự gán tên Minh Khoi/Ngọc Huyền/Ngoc Ngan/Momo cho ID mới. Quý giữ `iR5k1BKfxyFKNJ628A79`, Mẹ Huyền giữ `W1EobEchs73BviCXuqmA`. Key generic `BÀ CHỦ` (`uvbatWHVYbcsrr3H6hIy`) trong `voices.json` không có speaker riêng trong manifest-run; nó trùng ID BÀ CHỦ HÀ NỘI — coi là alias, không phải vai thứ 24 thực dùng.
 
-| Vai | Số T | Số từ | Voice ID / trạng thái cast |
-|---|---:|---:|---|
-| HUYỀN | 100 | 2098 | Ngọc Huyền `SlIbvAdjmZF2ISXRI3SJ` (ứng viên; Rev5 test Momo chưa ID) |
-| NGƯỜI DẪN | 104 | 6691 | Minh Khoi `dav7nvaxqXX8sgyuguxt` (ứng viên; Rev5 test Ngoc Ngan chưa ID) |
-| QUÝ | 6 | 99 | Hoàng Sơn `iR5k1BKfxyFKNJ628A79` |
-| VỢ NGƯỜI KỂ | 1 | 13 | unassigned |
-| BẠN GÁI | 5 | 97 | unassigned |
-| MẸ HUYỀN | 15 | 205 | Ms Quin `W1EobEchs73BviCXuqmA` |
-| CHA HUYỀN | 13 | 271 | unassigned |
-| BÀ HAI | 3 | 84 | unassigned |
-| LƯU | 23 | 492 | unassigned |
-| BẠN TRỌ | 1 | 30 | unassigned |
-| KIM | 20 | 691 | unassigned |
-| KHÁCH | 2 | 42 | unassigned |
-| TÂN | 11 | 364 | unassigned |
-| NGƯỜI HẦU | 1 | 25 | unassigned |
-| BÀ CHỦ SÀI GÒN | 15 | 605 | unassigned |
-| KHÁCH GIẢNG LUÂN LÝ | 2 | 50 | unassigned |
-| KHÁCH LÀM THƠ | 1 | 26 | unassigned |
-| BÀ CHỦ HÀ NỘI | 10 | 280 | unassigned |
-| KHÁCH HÀ NỘI | 1 | 17 | unassigned |
-| DUYÊN | 7 | 123 | unassigned |
-| THẦY THUỐC | 1 | 21 | unassigned |
-| BẠN GÁI CŨ | 1 | 6 | unassigned |
-| HUYỀN · ĐỌC NHẬT KÝ | 5 | 306 | Cùng voice Huyền, settings riêng chờ duyệt |
+Rủi ro nhận diện do dùng chung ID (không tự đổi sau gen, owner nghe rồi chốt ở §5a): **BÀ HAI dùng ID voice Ngọc Huyền cũ** trong khi Huyền nay giọng khác; **BẠN TRỌ dùng ID Minh Khoi cũ** trong khi người dẫn nay giọng khác; **KHÁCH LÀM THƠ = THẦY THUỐC** cùng ID hai nhân vật; KHÁCH = KHÁCH HÀ NỘI; BẠN GÁI = BẠN GÁI CŨ (cùng nhân vật, ít rủi ro hơn); HUYỀN = HUYỀN · ĐỌC NHẬT KÝ (chủ đích). Skill yêu cầu mỗi speaker một dòng role riêng (VA-C01) — bảng dưới giữ 23 dòng riêng kể cả khi trùng ID, không gộp vai.
 
+| Vai | Số T | Số từ | VO thật | Voice ID đã gen | Dùng chung ID / lưu ý |
+|---|---:|---:|---:|---|---|
+| NGƯỜI DẪN | 104 | 6691 | 35:48.24 | `qLk6yIwQI3GT5JfYLzBU` | — |
+| HUYỀN | 100 | 2098 | 11:10.88 | `oSjzh2xOXJATIHKQka9H` | cùng ID với HUYỀN · ĐỌC NHẬT KÝ (chủ đích) |
+| KIM | 20 | 691 | 3:24.40 | `VkftF4RyfVI5yIYa6wFa` | — |
+| BÀ CHỦ SÀI GÒN | 15 | 605 | 3:02.00 | `ZHNefcmi8LCMsmvG0wLA` | khác ID bà chủ Hà Nội |
+| LƯU | 23 | 492 | 2:37.36 | `Lsc171NcFs5XTSQSs65p` | — |
+| HUYỀN · ĐỌC NHẬT KÝ | 5 | 306 | 1:38.56 | `oSjzh2xOXJATIHKQka9H` | cùng ID với HUYỀN (chủ đích) |
+| BÀ CHỦ HÀ NỘI | 10 | 280 | 1:36.56 | `uvbatWHVYbcsrr3H6hIy` | cùng ID key generic `BÀ CHỦ`; khác ID bà chủ Sài Gòn (đúng tách hai bà chủ) |
+| TÂN | 11 | 364 | 1:32.96 | `K7ewtjKRNtwwt3lKQ6M0` | — |
+| CHA HUYỀN | 13 | 271 | 1:16.40 | `Vp4b9bJAJtQ0y5rS5UUQ` | — |
+| MẸ HUYỀN | 15 | 205 | 1:02.40 | `W1EobEchs73BviCXuqmA` | — |
+| DUYÊN | 7 | 123 | 0:38.00 | `wNIlvivdKWrH2EYecesx` | — |
+| QUÝ | 6 | 99 | 0:30.88 | `iR5k1BKfxyFKNJ628A79` | — |
+| BẠN GÁI | 5 | 97 | 0:27.68 | `pz0gj8dO9QMrQeD0KDR2` | cùng ID BẠN GÁI CŨ (cùng nhân vật lớn tuổi hơn — hợp lý nếu nghe không trẻ quá) |
+| BÀ HAI | 3 | 84 | 0:24.08 | `SlIbvAdjmZF2ISXRI3SJ` | ⚠ ID này là voice Ngọc Huyền ứng viên Huyền bản cũ — nguy cơ khán giả nhận diện lẫn Huyền; real-ear QC bắt buộc |
+| KHÁCH GIẢNG LUÂN LÝ | 2 | 50 | 0:14.08 | `suTVCcP9E3x5q1uX2iMu` | — |
+| KHÁCH | 2 | 42 | 0:12.64 | `cKxI7IOUsPeiDfNgV1cE` | cùng ID KHÁCH HÀ NỘI |
+| BẠN TRỌ | 1 | 30 | 0:08.88 | `dav7nvaxqXX8sgyuguxt` | ⚠ ID này là voice Minh Khoi ứng viên người dẫn bản cũ — 1 câu, kiểm lẫn giọng người dẫn |
+| THẦY THUỐC | 1 | 21 | 0:08.32 | `TSQmL8GUTyX83rgaewuP` | ⚠ cùng ID KHÁCH LÀM THƠ (hai nhân vật khác nhau) |
+| KHÁCH LÀM THƠ | 1 | 26 | 0:07.92 | `TSQmL8GUTyX83rgaewuP` | ⚠ cùng ID THẦY THUỐC (hai nhân vật khác nhau) |
+| NGƯỜI HẦU | 1 | 25 | 0:07.20 | `ecOmaY6YYMyfn8pJK8S2` | — |
+| KHÁCH HÀ NỘI | 1 | 17 | 0:04.96 | `cKxI7IOUsPeiDfNgV1cE` | cùng ID KHÁCH |
+| VỢ NGƯỜI KỂ | 1 | 13 | 0:04.08 | `IYYlalNyqpU6NoT06HMv` | — |
+| BẠN GÁI CŨ | 1 | 6 | 0:03.28 | `pz0gj8dO9QMrQeD0KDR2` | cùng ID BẠN GÁI (cùng nhân vật — kiểm tuổi giọng ở T302) |
 
 #### NGƯỜI DẪN
-- **Số lượng:** 104 T · 6.691 từ · ~46:15 gồm pause khóa.
+- **Số lượng:** 104 T · 6.691 từ · VO thật 35:48.24 + pause 98.35s = 37:26.59.
 - **Tuổi/giới/vùng:** Nam ~25–27, Bắc tự nhiên.
 - **Tính cách:** Bạn học cũ của Quý, nghề văn; tự thú, châm biếm khô, thương người không giảng đạo.
 - **Nhịp/cảm xúc:** Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
 - **Điều cấm diễn:** Không MC chuyên nghiệp, không thuyết minh lịch sử, không kết luận thay khán giả.
 - **Màu phụ đề đề xuất:** trắng, nhấn vàng (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
-- **Cast/model/settings:** Minh Khoi – Natural Storyteller · `dav7nvaxqXX8sgyuguxt` · eleven_v4/vi · stability 0.42/similarity 0.78 chờ duyệt.
-- **Nghe thử ưu tiên:** T002, T007, T149, T347.
+- **Cast/model/settings:** Voice ID `qLk6yIwQI3GT5JfYLzBU` đã gen · eleven_v4/vi · stability/similarity thực tế chưa ghi trong manifest-run (PC bổ sung)
+- **Real-ear QC ưu tiên (hậu-gen):** T002, T007, T149, T347.
 
 #### HUYỀN
-- **Số lượng:** 100 T · 2.098 từ · ~14:56 gồm pause khóa.
+- **Số lượng:** 100 T · 2.098 từ · VO thật 11:10.88 + pause 56.55s = 12:07.43.
 - **Tuổi/giới/vùng:** Nữ 16→22, Bắc.
 - **Tính cách:** Trong trẻo tò mò → tân thời → vụng yêu Lưu → tủi cưới → tự biện hộ với Tân → cay đắng nhà chứa → phẩm giá khung cuối.
 - **Nhịp/cảm xúc:** Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
 - **Điều cấm diễn:** Không sexy hóa tuổi 16, không rên/thở gợi dục, không diễn nạn nhân sạch bong.
 - **Màu phụ đề đề xuất:** hồng (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
-- **Cast/model/settings:** Ngọc Huyền - Warm & Expressive Voice · `SlIbvAdjmZF2ISXRI3SJ` · eleven_v4/vi · stability 0.42/similarity 0.78 chờ duyệt.
-- **Nghe thử ưu tiên:** T001, T101, T199, T265, T341.
+- **Cast/model/settings:** Voice ID `oSjzh2xOXJATIHKQka9H` đã gen · eleven_v4/vi · stability/similarity thực tế chưa ghi trong manifest-run (PC bổ sung) · cùng ID với HUYỀN · ĐỌC NHẬT KÝ (chủ đích)
+- **Real-ear QC ưu tiên (hậu-gen):** T001, T101, T199, T265, T341.
 
 #### HUYỀN · ĐỌC NHẬT KÝ
-- **Số lượng:** 5 T · 306 từ · ~2:08 gồm pause khóa.
+- **Số lượng:** 5 T · 306 từ · VO thật 1:38.56 + pause 5.15s = 1:43.71.
 - **Tuổi/giới/vùng:** Nữ ~22, cùng voice Huyền.
 - **Tính cách:** Giành quyền kể, ráo mắt, tỉnh táo; đọc như viết cho người sau, không diễn giả.
 - **Nhịp/cảm xúc:** Chậm, rõ, nghỉ theo dấu câu; nhấn tên thật/kể từ đầu.
 - **Điều cấm diễn:** Không khóc, không giảng đạo, không đổi voice khác Huyền.
 - **Màu phụ đề đề xuất:** hồng đậm (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
-- **Cast/model/settings:** Cùng Ngọc Huyền, settings riêng chờ duyệt · `SlIbvAdjmZF2ISXRI3SJ (kế thừa có điều kiện, cùng vai Huyền)` · eleven_v4/vi · stability 0.42/similarity 0.78 chờ duyệt.
-- **Nghe thử ưu tiên:** T319, T326, T345.
+- **Cast/model/settings:** Voice ID `oSjzh2xOXJATIHKQka9H` đã gen · eleven_v4/vi · stability/similarity thực tế chưa ghi trong manifest-run (PC bổ sung) · cùng ID với HUYỀN (chủ đích)
+- **Real-ear QC ưu tiên (hậu-gen):** T319, T326, T345.
 
 #### LƯU
-- **Số lượng:** 23 T · 492 từ · ~3:29 gồm pause khóa.
+- **Số lượng:** 23 T · 492 từ · VO thật 2:37.36 + pause 12.60s = 2:49.96.
 - **Tuổi/giới/vùng:** Nam ~24, Bắc sinh viên nghèo.
 - **Tính cách:** Hiền lặng, tự trọng nghèo, vụng, tự giễu; nghe hết câu.
 - **Nhịp/cảm xúc:** Nói nhỏ vừa, ngập ngừng/sửa lời; hài khô ở trà.
 - **Điều cấm diễn:** Không thánh mẫu, không đẹp trai cạnh tranh bằng giọng, không yếu đuối lãng mạn hóa.
 - **Màu phụ đề đề xuất:** xanh lá (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
-- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
-- **Nghe thử ưu tiên:** T057, T084, T101 đối đáp, T147.
+- **Cast/model/settings:** Voice ID `Lsc171NcFs5XTSQSs65p` đã gen · eleven_v4/vi · stability/similarity thực tế chưa ghi trong manifest-run (PC bổ sung)
+- **Real-ear QC ưu tiên (hậu-gen):** T057, T084, T101 đối đáp, T147.
 
 #### QUÝ
-- **Số lượng:** 6 T · 99 từ · ~0:44 gồm pause khóa.
+- **Số lượng:** 6 T · 99 từ · VO thật 0:30.88 + pause 4.00s = 0:34.88.
 - **Tuổi/giới/vùng:** Nam 19→25, Bắc thầy giáo.
 - **Tính cách:** Mô phạm đạo đức giả, si tình hình bóng, ngập ngừng khi gặp lại.
 - **Nhịp/cảm xúc:** Nghiêm trang quá mức ở hài; khung cuối nghẹn, ít chữ.
 - **Điều cấm diễn:** Không hề hề, không già, không biến thành người hùng thức tỉnh hoàn hảo.
 - **Màu phụ đề đề xuất:** xanh dương (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
-- **Cast/model/settings:** Hoàng Sơn - Nhẹ nhàng & Ấm áp · `iR5k1BKfxyFKNJ628A79` · eleven_v4/vi · stability 0.42/similarity 0.78 chờ duyệt.
-- **Nghe thử ưu tiên:** T004, T010, T337.
+- **Cast/model/settings:** Voice ID `iR5k1BKfxyFKNJ628A79` đã gen · eleven_v4/vi · stability/similarity thực tế chưa ghi trong manifest-run (PC bổ sung)
+- **Real-ear QC ưu tiên (hậu-gen):** T004, T010, T337.
 
 #### KIM
-- **Số lượng:** 20 T · 691 từ · ~4:48 gồm pause khóa.
+- **Số lượng:** 20 T · 691 từ · VO thật 3:24.40 + pause 11.90s = 3:36.30.
 - **Tuổi/giới/vùng:** Nam ~35→40, Bắc giàu Âu hóa.
 - **Tính cách:** Sĩ diện, khoe vợ/mối làm ăn, chăm vợ vụng, lạnh/đau khi bị lừa.
 - **Nhịp/cảm xúc:** Tự tin, câu lệnh; hài trớ trêu đọc nghiêm túc; đối chất đứt đoạn.
 - **Điều cấm diễn:** Không ác quỷ một chiều, không hét liên tục, không rửa tội.
 - **Màu phụ đề đề xuất:** cam (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
-- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
-- **Nghe thử ưu tiên:** T156, T177 đối chiếu narrator, T200, T231.
+- **Cast/model/settings:** Voice ID `VkftF4RyfVI5yIYa6wFa` đã gen · eleven_v4/vi · stability/similarity thực tế chưa ghi trong manifest-run (PC bổ sung)
+- **Real-ear QC ưu tiên (hậu-gen):** T156, T177 đối chiếu narrator, T200, T231.
 
 #### TÂN
-- **Số lượng:** 11 T · 364 từ · ~2:33 gồm pause khóa.
+- **Số lượng:** 11 T · 364 từ · VO thật 1:32.96 + pause 6.95s = 1:39.91.
 - **Tuổi/giới/vùng:** Nam 40–45, Bắc hào hoa.
 - **Tính cách:** Ngọt trơn, triết lý hôn nhân, biết tạo niềm tin rồi thoái thác.
 - **Nhịp/cảm xúc:** Êm, chậm, chắc; lời hứa nghe thật, ga tránh né.
 - **Điều cấm diễn:** Không tài tử quyến rũ quá mức, không villain lộ liễu.
 - **Màu phụ đề đề xuất:** tím (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
-- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
-- **Nghe thử ưu tiên:** T183, T203/T204, T219, T242 đối đáp.
+- **Cast/model/settings:** Voice ID `K7ewtjKRNtwwt3lKQ6M0` đã gen · eleven_v4/vi · stability/similarity thực tế chưa ghi trong manifest-run (PC bổ sung)
+- **Real-ear QC ưu tiên (hậu-gen):** T183, T203/T204, T219, T242 đối đáp.
 
 #### CHA HUYỀN
-- **Số lượng:** 13 T · 271 từ · ~1:55 gồm pause khóa.
+- **Số lượng:** 13 T · 271 từ · VO thật 1:16.40 + pause 6.65s = 1:23.05.
 - **Tuổi/giới/vùng:** Nam trung niên/lớn tuổi, Bắc gia trưởng.
 - **Tính cách:** Uy quyền lễ giáo/thể thống, ít nghe con.
 - **Nhịp/cảm xúc:** Ngắn, phán quyết; đập bàn bằng nhịp, không gào mọi câu.
 - **Điều cấm diễn:** Không ông già caricature.
 - **Màu phụ đề đề xuất:** nâu (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
-- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
-- **Nghe thử ưu tiên:** T031, T135, T160.
+- **Cast/model/settings:** Voice ID `Vp4b9bJAJtQ0y5rS5UUQ` đã gen · eleven_v4/vi · stability/similarity thực tế chưa ghi trong manifest-run (PC bổ sung)
+- **Real-ear QC ưu tiên (hậu-gen):** T031, T135, T160.
 
 #### MẸ HUYỀN
-- **Số lượng:** 15 T · 205 từ · ~1:30 gồm pause khóa.
+- **Số lượng:** 15 T · 205 từ · VO thật 1:02.40 + pause 7.50s = 1:09.90.
 - **Tuổi/giới/vùng:** Nữ ~48, Bắc.
 - **Tính cách:** Hiền buồn cam chịu, tránh câu hỏi, thương con trong giới hạn lễ giáo.
 - **Nhịp/cảm xúc:** Nhỏ, nén, câu cụt; khóc sau cửa không sướt.
 - **Điều cấm diễn:** Không ác, không già yếu quá, không giảng đạo đức.
 - **Màu phụ đề đề xuất:** xám (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
-- **Cast/model/settings:** Ms Quin - ceo beauty pro · `W1EobEchs73BviCXuqmA` · eleven_v4/vi · stability 0.42/similarity 0.78 chờ duyệt.
-- **Nghe thử ưu tiên:** T026, T071, T153 đối chiếu, T164.
+- **Cast/model/settings:** Voice ID `W1EobEchs73BviCXuqmA` đã gen · eleven_v4/vi · stability/similarity thực tế chưa ghi trong manifest-run (PC bổ sung)
+- **Real-ear QC ưu tiên (hậu-gen):** T026, T071, T153 đối chiếu, T164.
 
 #### BÀ HAI
-- **Số lượng:** 3 T · 84 từ · ~0:35 gồm pause khóa.
+- **Số lượng:** 3 T · 84 từ · VO thật 0:24.08 + pause 1.75s = 0:25.83.
 - **Tuổi/giới/vùng:** Nữ ~28, Bắc.
 - **Tính cách:** Trẻ sắc sảo, được cưng, châm chọc nhẹ.
 - **Nhịp/cảm xúc:** Nhanh, ngọt sắc; không the thé.
 - **Điều cấm diễn:** Không đẹp cạnh Huyền bằng giọng, không villain lố.
 - **Màu phụ đề đề xuất:** hồng phấn nhạt (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
-- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
-- **Nghe thử ưu tiên:** T034, T137.
+- **Cast/model/settings:** Voice ID `SlIbvAdjmZF2ISXRI3SJ` đã gen · eleven_v4/vi · stability/similarity thực tế chưa ghi trong manifest-run (PC bổ sung) · ⚠ ID này là voice Ngọc Huyền ứng viên Huyền bản cũ — nguy cơ khán giả nhận diện lẫn Huyền; real-ear QC bắt buộc
+- **Real-ear QC ưu tiên (hậu-gen):** T034, T137.
 
 #### BÀ CHỦ SÀI GÒN
-- **Số lượng:** 15 T · 605 từ · ~4:11 gồm pause khóa.
+- **Số lượng:** 15 T · 605 từ · VO thật 3:02.00 + pause 9.30s = 3:11.30.
 - **Tuổi/giới/vùng:** Nữ ~45, giọng Bắc rõ khi nói với Huyền.
 - **Tính cách:** Lạnh, tính toán, sòng phẳng bề mặt, bóc lột bằng sổ nợ.
 - **Nhịp/cảm xúc:** Đều, chắc, hài đen khô; không dọa nạt lớn tiếng.
 - **Điều cấm diễn:** Không mẹ hiền, không ác quỷ hét, không triết gia cứu rỗi.
 - **Màu phụ đề đề xuất:** đỏ (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
-- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
-- **Nghe thử ưu tiên:** T249, T252, T263, T283.
+- **Cast/model/settings:** Voice ID `ZHNefcmi8LCMsmvG0wLA` đã gen · eleven_v4/vi · stability/similarity thực tế chưa ghi trong manifest-run (PC bổ sung) · khác ID bà chủ Hà Nội
+- **Real-ear QC ưu tiên (hậu-gen):** T249, T252, T263, T283.
 
 #### BÀ CHỦ HÀ NỘI
-- **Số lượng:** 10 T · 280 từ · ~1:58 gồm pause khóa.
+- **Số lượng:** 10 T · 280 từ · VO thật 1:36.56 + pause 5.50s = 1:42.06.
 - **Tuổi/giới/vùng:** Nữ ~45, Bắc.
 - **Tính cách:** Giữ sổ kỹ, nhắc nợ/địa chỉ, cười bằng mắt là lao động.
 - **Nhịp/cảm xúc:** Đều, lạnh, câu mệnh lệnh ngắn.
-- **Điều cấm diễn:** Không trùng voice bà chủ Sài Gòn, không hét.
+- **Điều cấm diễn:** Không hét. Thực tế đã gen khác ID bà chủ Sài Gòn — giữ tách hai bà chủ khi regen.
 - **Màu phụ đề đề xuất:** đỏ sẫm (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
-- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
-- **Nghe thử ưu tiên:** T282, T290 đối chiếu, T315, T329.
+- **Cast/model/settings:** Voice ID `uvbatWHVYbcsrr3H6hIy` đã gen · eleven_v4/vi · stability/similarity thực tế chưa ghi trong manifest-run (PC bổ sung) · cùng ID key generic `BÀ CHỦ`; khác ID bà chủ Sài Gòn (đúng tách hai bà chủ)
+- **Real-ear QC ưu tiên (hậu-gen):** T282, T290 đối chiếu, T315, T329.
 
 #### DUYÊN
-- **Số lượng:** 7 T · 123 từ · ~0:53 gồm pause khóa.
+- **Số lượng:** 7 T · 123 từ · VO thật 0:38.00 + pause 3.35s = 0:41.35.
 - **Tuổi/giới/vùng:** Nữ trẻ gái mới, Bắc.
 - **Tính cách:** Sợ, khóc, được Huyền bảo vệ; hỏi thật.
 - **Nhịp/cảm xúc:** Nhỏ, run vừa; cảnh chè chân thành.
 - **Điều cấm diễn:** Không hài, không sexy, không đẹp cạnh Huyền.
 - **Màu phụ đề đề xuất:** hồng nhạt (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
-- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
-- **Nghe thử ưu tiên:** T291, T327.
+- **Cast/model/settings:** Voice ID `wNIlvivdKWrH2EYecesx` đã gen · eleven_v4/vi · stability/similarity thực tế chưa ghi trong manifest-run (PC bổ sung)
+- **Real-ear QC ưu tiên (hậu-gen):** T291, T327.
 
 #### BẠN GÁI
-- **Số lượng:** 5 T · 97 từ · ~0:41 gồm pause khóa.
+- **Số lượng:** 5 T · 97 từ · VO thật 0:27.68 + pause 2.15s = 0:29.83.
 - **Tuổi/giới/vùng:** Nữ 16–19, Bắc.
 - **Tính cách:** Bạn học/tân thời lanh, trêu đời thường.
 - **Nhịp/cảm xúc:** Nhanh, tinh nghịch; giày cao gót hài thể chất.
 - **Điều cấm diễn:** Không tuyên ngôn nữ quyền hiện đại, không sexy hóa học trò.
 - **Màu phụ đề đề xuất:** xanh ngọc (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
-- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
-- **Nghe thử ưu tiên:** T017, T051.
+- **Cast/model/settings:** Voice ID `pz0gj8dO9QMrQeD0KDR2` đã gen · eleven_v4/vi · stability/similarity thực tế chưa ghi trong manifest-run (PC bổ sung) · cùng ID BẠN GÁI CŨ (cùng nhân vật lớn tuổi hơn — hợp lý nếu nghe không trẻ quá)
+- **Real-ear QC ưu tiên (hậu-gen):** T017, T051.
 
 #### BẠN GÁI CŨ
-- **Số lượng:** 1 T · 6 từ · ~0:03 gồm pause khóa.
+- **Số lượng:** 1 T · 6 từ · VO thật 0:03.28 + pause 0.85s = 0:04.13.
 - **Tuổi/giới/vùng:** Nữ ~22, Bắc tân thời.
 - **Tính cách:** Nhận ra Huyền rồi tự sửa thành nhầm người.
 - **Nhịp/cảm xúc:** Sững, rút lui lịch sự lạnh.
 - **Điều cấm diễn:** Không ác ý phô trương.
 - **Màu phụ đề đề xuất:** xanh ngọc nhạt (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
-- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
-- **Nghe thử ưu tiên:** T302.
+- **Cast/model/settings:** Voice ID `pz0gj8dO9QMrQeD0KDR2` đã gen · eleven_v4/vi · stability/similarity thực tế chưa ghi trong manifest-run (PC bổ sung) · cùng ID BẠN GÁI (cùng nhân vật — kiểm tuổi giọng ở T302)
+- **Real-ear QC ưu tiên (hậu-gen):** T302.
 
 #### KHÁCH
-- **Số lượng:** 2 T · 42 từ · ~0:18 gồm pause khóa.
+- **Số lượng:** 2 T · 42 từ · VO thật 0:12.64 + pause 1.10s = 0:13.74.
 - **Tuổi/giới/vùng:** Nam trung niên.
 - **Tính cách:** Khách cưới/khách quen đạo mạo, khen xã giao.
 - **Nhịp/cảm xúc:** Rộn ràng bề mặt.
 - **Điều cấm diễn:** Không lấn vai chính.
 - **Màu phụ đề đề xuất:** xám nhạt (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
-- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
-- **Nghe thử ưu tiên:** T159, T167.
+- **Cast/model/settings:** Voice ID `cKxI7IOUsPeiDfNgV1cE` đã gen · eleven_v4/vi · stability/similarity thực tế chưa ghi trong manifest-run (PC bổ sung) · cùng ID KHÁCH HÀ NỘI
+- **Real-ear QC ưu tiên (hậu-gen):** T159, T167.
 
 #### KHÁCH GIẢNG LUÂN LÝ
-- **Số lượng:** 2 T · 50 từ · ~0:21 gồm pause khóa.
+- **Số lượng:** 2 T · 50 từ · VO thật 0:14.08 + pause 0.90s = 0:14.98.
 - **Tuổi/giới/vùng:** Nam trung niên đạo mạo.
 - **Tính cách:** Giảng phong hóa trong nhà chứa, tự lộ đạo đức giả.
 - **Nhịp/cảm xúc:** Nghiêm trang, tự mãn; punchline để Huyền đáp.
 - **Điều cấm diễn:** Không cười hộ, không caricature quá lố.
 - **Màu phụ đề đề xuất:** xám vàng (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
-- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
-- **Nghe thử ưu tiên:** T264, T266.
+- **Cast/model/settings:** Voice ID `suTVCcP9E3x5q1uX2iMu` đã gen · eleven_v4/vi · stability/similarity thực tế chưa ghi trong manifest-run (PC bổ sung)
+- **Real-ear QC ưu tiên (hậu-gen):** T264, T266.
 
 #### KHÁCH LÀM THƠ
-- **Số lượng:** 1 T · 26 từ · ~0:11 gồm pause khóa.
+- **Số lượng:** 1 T · 26 từ · VO thật 0:07.92 + pause 0.65s = 0:08.57.
 - **Tuổi/giới/vùng:** Nam trung niên mơ mộng.
 - **Tính cách:** Ca ngợi trinh tiết trong nhà chứa.
 - **Nhịp/cảm xúc:** Say thơ, tự mãn nhẹ.
 - **Điều cấm diễn:** Không lãng mạn hóa mua bán.
 - **Màu phụ đề đề xuất:** xám tím nhạt (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
-- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
-- **Nghe thử ưu tiên:** T268.
+- **Cast/model/settings:** Voice ID `TSQmL8GUTyX83rgaewuP` đã gen · eleven_v4/vi · stability/similarity thực tế chưa ghi trong manifest-run (PC bổ sung) · ⚠ cùng ID THẦY THUỐC (hai nhân vật khác nhau)
+- **Real-ear QC ưu tiên (hậu-gen):** T268.
 
 #### KHÁCH HÀ NỘI
-- **Số lượng:** 1 T · 17 từ · ~0:07 gồm pause khóa.
+- **Số lượng:** 1 T · 17 từ · VO thật 0:04.96 + pause 0.45s = 0:05.41.
 - **Tuổi/giới/vùng:** Nam khách quen.
 - **Tính cách:** Khen cô Hồng giọng Bắc, quen thuộc chiếm hữu nhẹ.
 - **Nhịp/cảm xúc:** Ngọt xã giao.
 - **Điều cấm diễn:** Không gợi dục.
 - **Màu phụ đề đề xuất:** xám nhạt (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
-- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
-- **Nghe thử ưu tiên:** T287.
+- **Cast/model/settings:** Voice ID `cKxI7IOUsPeiDfNgV1cE` đã gen · eleven_v4/vi · stability/similarity thực tế chưa ghi trong manifest-run (PC bổ sung) · cùng ID KHÁCH
+- **Real-ear QC ưu tiên (hậu-gen):** T287.
 
 #### VỢ NGƯỜI KỂ
-- **Số lượng:** 1 T · 13 từ · ~0:06 gồm pause khóa.
+- **Số lượng:** 1 T · 13 từ · VO thật 0:04.08 + pause 0.45s = 0:04.53.
 - **Tuổi/giới/vùng:** Nữ trưởng thành, Bắc.
 - **Tính cách:** Vợ người kể dưới bếp, thực tế, hẹn mười giờ.
 - **Nhịp/cảm xúc:** Ngắn, rõ, đời thường.
 - **Điều cấm diễn:** Không the thé/ghen tuông caricature.
 - **Màu phụ đề đề xuất:** be (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
-- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
-- **Nghe thử ưu tiên:** T006.
+- **Cast/model/settings:** Voice ID `IYYlalNyqpU6NoT06HMv` đã gen · eleven_v4/vi · stability/similarity thực tế chưa ghi trong manifest-run (PC bổ sung)
+- **Real-ear QC ưu tiên (hậu-gen):** T006.
 
 #### NGƯỜI HẦU
-- **Số lượng:** 1 T · 25 từ · ~0:10 gồm pause khóa.
+- **Số lượng:** 1 T · 25 từ · VO thật 0:07.20 + pause 0.45s = 0:07.65.
 - **Tuổi/giới/vùng:** Nữ ~40.
 - **Tính cách:** Người hầu nhà Kim làm đúng lệnh trình thư, rụt rè.
 - **Nhịp/cảm xúc:** Nhỏ, rõ, sợ chủ.
 - **Điều cấm diễn:** Không hài, không đẹp cạnh Huyền.
 - **Màu phụ đề đề xuất:** nâu nhạt (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
-- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
-- **Nghe thử ưu tiên:** T223.
+- **Cast/model/settings:** Voice ID `ecOmaY6YYMyfn8pJK8S2` đã gen · eleven_v4/vi · stability/similarity thực tế chưa ghi trong manifest-run (PC bổ sung)
+- **Real-ear QC ưu tiên (hậu-gen):** T223.
 
 #### BẠN TRỌ
-- **Số lượng:** 1 T · 30 từ · ~0:13 gồm pause khóa.
+- **Số lượng:** 1 T · 30 từ · VO thật 0:08.88 + pause 0.65s = 0:09.53.
 - **Tuổi/giới/vùng:** Nam sinh viên nghèo.
 - **Tính cách:** Báo tin cổng/sính lễ, khuyên Lưu tìm thầy cũ.
 - **Nhịp/cảm xúc:** Lo lắng, thực tế.
 - **Điều cấm diễn:** Không giảng bi kịch thay Lưu.
 - **Màu phụ đề đề xuất:** xanh lá nhạt (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
-- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
-- **Nghe thử ưu tiên:** T148.
+- **Cast/model/settings:** Voice ID `dav7nvaxqXX8sgyuguxt` đã gen · eleven_v4/vi · stability/similarity thực tế chưa ghi trong manifest-run (PC bổ sung) · ⚠ ID này là voice Minh Khoi ứng viên người dẫn bản cũ — 1 câu, kiểm lẫn giọng người dẫn
+- **Real-ear QC ưu tiên (hậu-gen):** T148.
 
 #### THẦY THUỐC
-- **Số lượng:** 1 T · 21 từ · ~0:09 gồm pause khóa.
+- **Số lượng:** 1 T · 21 từ · VO thật 0:08.32 + pause 0.65s = 0:08.97.
 - **Tuổi/giới/vùng:** Nam trung niên.
 - **Tính cách:** Kê đơn, tránh nhìn mắt Huyền, nói bệnh phải kiêng.
 - **Nhịp/cảm xúc:** Chuyên môn lạnh, né tránh.
 - **Điều cấm diễn:** Không kết luận y khoa/trừng phạt, không ác ý lộ.
 - **Màu phụ đề đề xuất:** xám xanh (overlay, không burn-in mặc định; kiểm tương phản/điện thoại).
-- **Cast/model/settings:** `unassigned` · eleven_v4/vi · stability/similarity chờ owner duyệt sau Scratch.
-- **Nghe thử ưu tiên:** T299.
+- **Cast/model/settings:** Voice ID `TSQmL8GUTyX83rgaewuP` đã gen · eleven_v4/vi · stability/similarity thực tế chưa ghi trong manifest-run (PC bổ sung) · ⚠ cùng ID KHÁCH LÀM THƠ (hai nhân vật khác nhau)
+- **Real-ear QC ưu tiên (hậu-gen):** T299.
 
 ### 1b. Director brief
 
@@ -371,8 +372,8 @@ Quy tắc eleven_v4 VI: không IPA inline `"/.../"`; từ ngoại ngữ/viết t
 - **Hướng dẫn/kiểm nghe:** Chỉ nếu xuất hiện ở bản sửa sau; phụ đề Paris. Không tự thêm vào text khóa.
 
 ### Tu es devenue très femme du monde
-- **Dạng đọc TTS:** Tuy e đơ-vơ-nuy tre pham đuy mông-đờ (phiên âm Việt gần đúng, chờ Scratch nghe kiểm)
-- **Hướng dẫn/kiểm nghe:** Câu Pháp của Kim T202; đọc vừa đủ Âu hóa, không phô phát âm Pháp hoàn hảo. Phụ đề giữ nguyên câu Pháp. Nếu TTS đọc méo, owner duyệt dạng phiên âm khác trước full batch; không sửa §3b.
+- **Dạng đọc TTS đã gen:** Tuy e đơ-vơ-nuy tre pham đuy mông-đờ (phiên âm Việt gần đúng trong payload §4 T202; §3b giữ câu Pháp gốc cho phụ đề/AA-22)
+- **Hướng dẫn/kiểm nghe:** Câu Pháp của Kim T202 đã gen 8,24s, file `T202_KIM_5abd5e7c3efd.wav`, voice_hash khớp baseline. `check_voice_sync.py` báo “T202 text drift §3b↔§4” vì checker so chữ trực tiếp và **không hoàn nguyên glossary phiên âm §2** — đây là drift có chủ đích theo rule phiên âm Việt, không phải lỗi sync thật. Real-ear QC T202 bắt buộc: nếu nghe méo/không ra vẻ Âu hóa của Kim, ghi §5a đề xuất phiên âm khác + regen T202 + neighbors Kim cùng cảnh T200/T209, owner duyệt mới đổi payload; không sửa §3b.
 
 ### Ai
 - **Dạng đọc TTS:** Ai
@@ -391,7 +392,8 @@ Quy tắc eleven_v4 VI: không IPA inline `"/.../"`; từ ngoại ngữ/viết t
 - Hài giữ dry/deadpan, nhân vật nghiêm túc bảo vệ điều vô lý; narrator không cười hộ, không laugh track. Tag hài chỉ `dryly` chọn lọc trong baseline này; `sarcastic/mischievously/warmly/curious` không dùng để Scratch ≤10 phủ đủ VA-C07.
 - NO-HUMOR ZONE: cảnh 06, 08, 12, 13, 14, 17, 18, 20–22. Chỉ `sober/measured/thoughtful` rất chọn lọc hoặc không tag.
 - Cảnh nóng: không tag gợi dục, không `whisper/softly/hushed/sighs`, không rên/thở. Tự hại: `sober/measured` hoặc không tag.
-- Request Stitching full batch: previous/next cùng vai/cùng cảnh; khi đổi một T, neighbors cùng vai/cảnh trong §5a phải nghe lại vì năng lượng có thể lệch.
+- Request Stitching full batch: previous/next cùng vai/cùng cảnh; khi đổi một T, neighbors cùng vai/cảnh trong §5a phải nghe lại vì năng lượng có thể lệch. Manifest-run không ghi previous/next/request stitching settings — PC bổ sung bằng chứng kênh gen nếu cần truy vết regen.
+- **Hậu-gen (fix 2026-12-25):** direction §1b/§3 giữ nguyên làm chuẩn nghe QC, không viết lại payload đã gen. Restraint/no-humor/hài deadpan chỉ kết luận được bằng tai owner trên audio thật + STT screen; máy/guardrail không thay Voice Quality Gate. Clip dài duration thật (49 clip >20s) là rủi ro nhịp thở/năng lượng tụt giữa câu — real-ear QC nghe trọn các clip >30s, hình refresh 3–5s/master 8–12s ở timeline.
 
 ### Shared scene analysis theo cảnh
 
@@ -554,7 +556,7 @@ Quy tắc eleven_v4 VI: không IPA inline `"/.../"`; từ ngoại ngữ/viết t
 ## 3b. Clean text baseline — 1 T khóa = 1 file (deviation D-212)
 
 - Mỗi T là một mục parser-friendly: tiêu đề `### \`Txxx\``, **Lời** nguyên văn VOICE sạch 0 tag, **Tệp** đúng `expected_voice_file` manifest.
-- T dài >45 từ hoặc >20 giây ước tính được ghi **LONG-T** trong Chỉ dẫn/QC. Không tự sub-split baseline khóa.
+- Nhãn **LONG-T** trong Chỉ dẫn/QC là dấu QC từ mốc ước tính trước gen (>45 từ hoặc >20s ước tính, 101 T); duration thật hậu-gen: 49 clip >20s, 20 clip >30s — nghe QC theo duration thật ở §5/`durations.json`. Không tự sub-split baseline khóa.
 - Pause ghi ngoài Lời; direction/QC không đưa vào TTS.
 
 ### Cảnh 01 — Hai người đàn ông tử tế · T001–T015
@@ -3741,7 +3743,7 @@ Quy tắc eleven_v4 VI: không IPA inline `"/.../"`; từ ngoại ngữ/viết t
 - Chỉ dẫn diễn xuất/âm nền nằm ngoài khung. Không SFX, stage cue, pause tag, SSML trong khung.
 - Câu Pháp được phiên âm Việt trong payload theo §2; §3b và phụ đề giữ dạng gốc.
 
-### Cảnh 01 — Hai người đàn ông tử tế · T001–T015 · 679 từ · ~4:42 @150wpm+pause
+### Cảnh 01 — Hai người đàn ông tử tế · T001–T015 · 679 từ · VO thật 3:31.36 + pause 10.80s = 3:42.16
 - **Chỉ dẫn giọng AI / Diễn xuất:** Hai người đàn ông tử tế có dám nghe hết không? Hài xin phép → hẫng gặp Huyền → trao nhật ký. Không narrator cười hộ; hook sạch.
 - **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-91 room tone nhà tối; SFX-96 jazz/hát muffled phố đèn đỏ; diegetic: Jazz/hát muffled qua vách phố đèn đỏ (SFX-96); score: Score rất mỏng, rút khi Huyền xuất hiện.
 
@@ -3846,7 +3848,7 @@ Anh cầm lấy, đọc từ đầu. Em không xin anh thương. Em chỉ không
 [dryly] Trong phòng đêm ấy không có tiểu thuyết nào, chỉ có nhật ký một người đàn bà tự viết lại đời mình. Nhật ký là của Huyền. Những điều cô không tận mắt thấy, tôi dựng lại từ lời những người còn sống kể sau này. Có những khoảng trống, ngay cả nhật ký cũng không lấp được. Đó là *Làm Đĩ* của Vũ Trọng Phụng, đăng báo năm 1936, in sách năm 1939. Tôi mở trang đầu.
 ```
 
-### Cảnh 02 — Câu hỏi không ai trả lời · T016–T029 · 324 từ · ~2:17 @150wpm+pause
+### Cảnh 02 — Câu hỏi không ai trả lời · T016–T029 · 324 từ · VO thật 1:41.52 + pause 7.75s = 1:49.27
 - **Chỉ dẫn giọng AI / Diễn xuất:** Điều người lớn giấu sau cửa buồng là gì? Tò mò trong trẻo → bị gạt. Huyền 16 không sexy; Quý không tỏ tình thành công.
 - **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-95 sân trường/lớp học; SFX-91 room tone nhà; diegetic: Không nhạc diegetic; chuông trường xa nếu có asset sẵn; score: Score sáng mỏng, tắt ở câu hỏi mẹ.
 
@@ -3938,7 +3940,7 @@ Bao giờ lấy chồng khắc rõ. Vào buồng học bài đi.
 “Khắc rõ” nghĩa là đợi đi, rồi tự hiểu, đừng hỏi nữa. Tối hôm ấy, câu trả lời ngồi ngay trước mắt Huyền ở bàn ăn: cha ở đầu bàn, mẹ một bên, bà hai một bên. Chỉ có Huyền là không được hỏi vì sao.
 ```
 
-### Cảnh 03 — Đôi đũa của mẹ · T030–T042 · 423 từ · ~2:57 @150wpm+pause
+### Cảnh 03 — Đôi đũa của mẹ · T030–T042 · 423 từ · VO thật 2:15.20 + pause 7.90s = 2:23.10
 - **Chỉ dẫn giọng AI / Diễn xuất:** Ai được ngồi đâu và ai phải nhường? Hài lễ giáo → cửa phòng trong khép. Không giảng motif ba lớp.
 - **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-91 room tone; đồng hồ quả lắc; nhạc khiêu vũ/giày cao gót rất xa ngoài cổng; diegetic: Khiêu vũ muffled xa ngoài phố (P1 BGM-44 hạ rất xa nếu dùng); score: Score rút ở tiếng đũa dừng/đồng hồ.
 
@@ -4029,7 +4031,7 @@ Câu hỏi ấy không hỗn. Nó chỉ đòi một nửa còn lại của bài 
 [dryly] Cha gắp cho bà hai miếng ngon. Bà hai gắp thịt cho Huyền. Mẹ đưa đũa lên rồi rút về, gắp rau cho mình. Lễ giáo nhà ông phán rất công bằng: ai cũng phải nhường, trừ người ngồi đầu bàn. Bữa cơm tan, bà hai theo cha vào phòng trong, cửa khép trước mặt Huyền. Ngoài cổng vọng nhạc khiêu vũ và tiếng giày trên phố. Huyền đứng giữa sân tối, nhìn phòng trong đã khép, rồi nhìn cổng ngoài. Trong nhà dạy cô nhường nhịn; ngoài phố, Hà Nội đang dạy đàn bà bước ra ánh sáng.
 ```
 
-### Cảnh 04 — Đôi giày đầu tiên · T043–T068 · 767 từ · ~5:23 @150wpm+pause
+### Cảnh 04 — Đôi giày đầu tiên · T043–T068 · 767 từ · VO thật 3:58.72 + pause 16.25s = 4:14.97
 - **Chỉ dẫn giọng AI / Diễn xuất:** Giày mới có làm Huyền hư không, ai nghe cô? Hài giày → rung động vì được nghe. Không tuyên ngôn tự do quá sớm.
 - **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-93 phố/tàu điện; SFX-91 sân nhà tối; diegetic: Phố sống, không nhạc diegetic bắt buộc; score: Score tươi mỏng, lắng khi Lưu nghe.
 
@@ -4209,7 +4211,7 @@ Thế anh có nghĩ bao giờ lấy chồng, em sẽ rõ không?
 Tôi không biết hết đâu. Cô hỏi thì tôi cố trả lời. Không biết, tôi nói không biết. Đừng... đừng sợ tôi bảo cô im.
 ```
 
-### Cảnh 05 — Những câu hỏi kẹp trong sách · T069–T091 · 532 từ · ~3:46 @150wpm+pause
+### Cảnh 05 — Những câu hỏi kẹp trong sách · T069–T091 · 532 từ · VO thật 2:46.96 + pause 13.60s = 3:00.56
 - **Chỉ dẫn giọng AI / Diễn xuất:** Muốn được thương mà chưa muốn lấy chồng có hư không? Hài trà → âu lo. Lưu không diễn thuyết đồng thuận hiện đại.
 - **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-91 room tone nhà; guốc mẹ hành lang; diegetic: Không nhạc diegetic; score: Score ấm rất mỏng, rút ở mảnh giấy.
 
@@ -4364,7 +4366,7 @@ Cuối tuần này nhà cậu Kim sang chơi. Cậu ấy là tham tá, nhà già
 Giấy gì đây, Huyền?
 ```
 
-### Cảnh 06 — Cánh cửa Huyền tự mở · T092–T112 · 794 từ · [NO-HUMOR ZONE] · ~5:31 @150wpm+pause
+### Cảnh 06 — Cánh cửa Huyền tự mở · T092–T112 · 794 từ · [NO-HUMOR ZONE] · VO thật 4:11.36 + pause 13.50s = 4:24.86
 - **Chỉ dẫn giọng AI / Diễn xuất:** Huyền tự bước qua cửa vì sợ gả hay vì muốn ở lại? Mưa/ngập ngừng → gần gũi tinh tế → sáng phẩm giá. NO-HUMOR; không rên/thở gợi dục.
 - **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-86 mưa mái ngói + SFX-87 mưa cửa sổ/giọt hiên; SFX-89 sấm xa tiết chế; diegetic: Không nhạc diegetic; mưa là nhạc của cảnh; score: Score rút sâu, chỉ motif ấm sau đồng thuận/sáng hôm sau.
 
@@ -4503,7 +4505,7 @@ Em biết anh sẽ hỏi câu ấy nên em mới dám ở lại.
 [measured] Anh Lưu này, đêm qua... em không quay lại như trước được nữa. Anh đừng để em một mình nghĩ cách. Mình tính với nhau, trước khi nhà em biết.
 ```
 
-### Cảnh 07 — Giấu giếm và bàn trốn · T113–T132 · 618 từ · ~4:19 @150wpm+pause
+### Cảnh 07 — Giấu giếm và bàn trốn · T113–T132 · 618 từ · VO thật 3:18.48 + pause 11.85s = 3:30.33
 - **Chỉ dẫn giọng AI / Diễn xuất:** Trốn bằng tiền ai và ai quyết thay ai? Hài giấu giếm → cửa nhà đóng. Không biến Lưu hoàn hảo.
 - **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-91 room tone; guốc mẹ, sách/trà; phố xa; diegetic: Không nhạc diegetic; score: Score nhẹ khi giấu giếm, tắt ở tuyên bố gả.
 
@@ -4641,7 +4643,7 @@ Cuối tháng này, con về làm dâu nhà cậu Kim. Việc đã định rồi
 Đũa Huyền rơi xuống bàn. Mẹ cúi xuống, bà hai che miệng. Ngoài hành lang, Lưu nhặt mảnh giấy “Thứ Bảy”, gấp lại rồi đứng yên. Anh muốn bước vào nói một câu, lại sợ người ta bảo kẻ ở trọ nghèo dụ dỗ con gái chủ nhà. Câu ấy nghẹn lại.
 ```
 
-### Cảnh 08 — Thứ Bảy không đến · T133–T155 · 992 từ · [NO-HUMOR ZONE] · ~6:53 @150wpm+pause
+### Cảnh 08 — Thứ Bảy không đến · T133–T155 · 992 từ · [NO-HUMOR ZONE] · VO thật 5:12.40 + pause 15.90s = 5:28.30
 - **Chỉ dẫn giọng AI / Diễn xuất:** Vì sao thứ Bảy không đến? Phản kháng nghẹn → im lặng tang tóc. NO-HUMOR; tự hại sober, không phương thức/lãng mạn hóa.
 - **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-92 phòng đêm; SFX-100 ga xa; SFX-91 nhà ban ngày; diegetic: Không nhạc diegetic; im lặng có room tone; score: Score tối thiểu/rút hẳn ở phòng trọ Lưu và sách trao.
 
@@ -4798,7 +4800,7 @@ Khóc xong rồi thì chuẩn bị cưới. Nhà người ta không chờ đư�
 Thứ Bảy không đến. Hai vé tàu không ai mua. Giày cao gót Huyền không nỡ bỏ nằm góc phòng cạnh khăn tay tiền buộc chặt. Đám cưới cậu Kim vẫn đến đúng hẹn, đủ sính lễ, đủ thể thống, chỉ thiếu một điều: cô dâu có muốn lấy chồng không. Huyền không khóc nữa. Im lặng của cô đáng sợ hơn tiếng khóc.
 ```
 
-### Cảnh 09 — Đám cưới không chú rể · T156–T181 · 755 từ · ~5:18 @150wpm+pause
+### Cảnh 09 — Đám cưới không chú rể · T156–T181 · 755 từ · VO thật 4:01.12 + pause 15.95s = 4:17.07
 - **Chỉ dẫn giọng AI / Diễn xuất:** Hôn nhân tử tế trên giấy thiếu điều gì? Hài cưới trưởng giả → phòng ngủ lạnh. Không cười bệnh/Huyền; Kim đa chiều.
 - **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-90 khách cưới/ly tách; SFX-92 phòng ngủ đêm; diegetic: BGM-43 nhạc cưới diegetic buồn trống + khách cưới; score: Score rút dưới nhạc cưới; phòng ngủ gần như chỉ room tone/nhẫn.
 
@@ -4972,7 +4974,7 @@ Anh Kim, nếu em không đẹp nữa, anh còn cưới em không?
 Không ai trả lời Huyền. Mấy hôm sau cô đau đầu, bỏ cơm. Kim sai nấu cháo hành, tự bưng lên, đắp chăn vụng đến che cả mặt; Huyền bật cười, lòng mềm đi một lúc. Sáng sau anh lại giao việc: tối tiếp khách quan trọng, mặc áo ôm eo, cười nhiều, người này gật đầu thì mối làm ăn thành. Cô không biết nên nhớ bát cháo hay câu dặn ấy. Vị khách sắp tới là Tân.
 ```
 
-### Cảnh 10 — Tiếp đãi mặn mà hơn nữa · T182–T211 · 1024 từ · ~7:09 @150wpm+pause
+### Cảnh 10 — Tiếp đãi mặn mà hơn nữa · T182–T211 · 1024 từ · VO thật 5:00.64 + pause 19.35s = 5:19.99
 - **Chỉ dẫn giọng AI / Diễn xuất:** Kim cấp phép tự do đến đâu? Hài Âu hóa → nguy hiểm ngọt. Tân không tài tử; không sheer focal trong voice/hình.
 - **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-93 phố/trường đua xa; SFX-97 parlor khách/ly rượu; diegetic: BGM-44 khiêu vũ/parlor muffled khi tiệc; ô tô 1930s; score: Score châm biếm mỏng, rút ở tủ gương/trả sách.
 
@@ -5178,7 +5180,7 @@ Bất tiện cái gì? Ba người đi với nhau, có bà Hội làm chứng, a
 Huyền cãi một câu cho phải phép, trong bụng sướng mê tơi. Sáng mai ô tô ấy đưa vợ lên Tam Thanh, bà Hội ngủ gật dưới gốc cây, Tân cầm tay cô nói: tôi yêu Huyền mất rồi.
 ```
 
-### Cảnh 11 — Picnic đồi cỏ và chiếc xe bên cánh đồng · T212–T222 · 484 từ · ~3:22 @150wpm+pause
+### Cảnh 11 — Picnic đồi cỏ và chiếc xe bên cánh đồng · T212–T222 · 484 từ · VO thật 2:30.16 + pause 8.20s = 2:38.36
 - **Chỉ dẫn giọng AI / Diễn xuất:** Lời hứa trong xe tối có thật ngoài ga sáng? Picnic nhẹ → xe cánh đồng → hook thư. NO-HUMOR gợi tình; reach-safe.
 - **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** Gió đồi/chim/suối xa; đêm cánh đồng côn trùng, động cơ nguội; diegetic: Không nhạc diegetic; radio/nhạc xe chỉ nếu packet chốt, ưu tiên gió/động cơ; score: Score lãng mạn mỏng nhưng lạnh dần ở lời hứa.
 
@@ -5257,7 +5259,7 @@ Ngần ấy việc mà đi chóng nhỉ. Nói chứ có xe cũng tiện thật.
 Kim không biết chiếc xe ấy vừa đưa vợ mình đi đâu. Anh ta chỉ biết từ hôm ấy, người ta ở quán cà phê bắt đầu nhắc tên Huyền rồi cười. Và anh ta dặn người hầu một câu: thư lạ gửi cho bà, phải trình ông trước.
 ```
 
-### Cảnh 12 — Lá thư trình lên buổi sáng · T223–T241 · 715 từ · [NO-HUMOR ZONE] · ~4:59 @150wpm+pause
+### Cảnh 12 — Lá thư trình lên buổi sáng · T223–T241 · 715 từ · [NO-HUMOR ZONE] · VO thật 3:51.68 + pause 12.70s = 4:04.38
 - **Chỉ dẫn giọng AI / Diễn xuất:** Ai mở cửa, ai bước qua, ai bỏ mặc? Đối chất khô, không punchline. NO-HUMOR; trách nhiệm không chia đều nhưng đọc plain.
 - **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-91 room tone nhà giàu; bếp xa; diegetic: Không nhạc diegetic; score: Score rút ở đối chất, chỉ motif nhẫn/thư.
 
@@ -5390,7 +5392,7 @@ Ngày mười lăm mà mợ ra ga thì đừng mong quay lại nhà này nữa.
 Ngày mười lăm còn ba ngày. Thư đã bị đọc, Huyền đã bị giáng xuống bếp. Cô chưa biết mình sẽ ra ga để đi cùng Tân, hay để hỏi hắn lời hứa ấy đáng giá bao nhiêu.
 ```
 
-### Cảnh 13 — Ngày mười lăm và chuyến tàu vào Nam · T242–T247 · 523 từ · [NO-HUMOR ZONE] · ~3:35 @150wpm+pause
+### Cảnh 13 — Ngày mười lăm và chuyến tàu vào Nam · T242–T247 · 523 từ · [NO-HUMOR ZONE] · VO thật 2:47.20 + pause 5.35s = 2:52.55
 - **Chỉ dẫn giọng AI / Diễn xuất:** Lời hứa ga đáng giá bao nhiêu? Ga lạnh → cổng đóng → tàu Nam. NO-HUMOR; montage rõ timeline.
 - **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-100 ga; SFX-88 mưa phố ướt; SFX-91 phòng trọ/tiệm; diegetic: Còi tàu/ga là diegetic chính; score: Score rút ở ga/cổng, motif tàu rời ga.
 
@@ -5436,7 +5438,7 @@ Anh chưa đi. Anh còn ngồi chấm hoa hậu, để người ta khen anh tr�
 Ở tiệm cầm đồ, chủ tiệm đặt đôi vòng và cái kiềng hồi môn lên cân, trả giá thấp hơn Huyền tưởng. Cô giữ tay trên chiếc kiềng mẹ gói ngày cưới một nhịp, rồi buông ra: “Bán.” Tiền đủ vé vào Sài Gòn, mười ngày phòng trọ rẻ và cơm dè sẻn nếu không ốm, không bị lừa. Khăn tay từng đựng phần lớn tiền trốn với Lưu, nay rỗng, cô gấp lại cất vào rương. Tàu chuyển bánh lúc trời chưa sáng. Mười ngày ngắn hơn lời hứa ở ga, tiền trong túi cạn nhanh hơn cô tưởng.
 ```
 
-### Cảnh 14 — Mười ngày ở Sài Gòn và cuốn sổ nợ tên Hồng · T248–T263 · 810 từ · [NO-HUMOR ZONE] · ~5:36 @150wpm+pause
+### Cảnh 14 — Mười ngày ở Sài Gòn và cuốn sổ nợ tên Hồng · T248–T263 · 810 từ · [NO-HUMOR ZONE] · VO thật 4:13.04 + pause 12.50s = 4:25.54
 - **Chỉ dẫn giọng AI / Diễn xuất:** Sổ nợ tên Hồng khóa người thế nào? Mười ngày cạn tiền → lạnh sổ nợ. NO-HUMOR mắc nợ; bà chủ không cứu rỗi.
 - **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-93 phố Sài Gòn; SFX-96 jazz muffled xa; SFX-92 phòng sốt/đêm; diegetic: Jazz muffled nhà chứa xa dần khi vào phòng nhỏ; score: Score lạnh mỏng, tắt ở dòng nhật ký.
 
@@ -5548,7 +5550,7 @@ Tiếp khách cả đêm chỉ trừ được nửa đồng sao?
 Cô tưởng khách trả tiền là tiền của cô hết à? Phòng này của tôi, áo phấn của tôi, khách do tôi kiếm. Cô chỉ có cái mặt đẹp và món nợ hơn ba mươi bảy đồng. Muốn hết nợ thì phải ở lại mà trả dần. Muốn bỏ đi thì tay không mà đi, rương của cô cũng không đáng mười đồng đâu.
 ```
 
-### Cảnh 15 — Cô Hồng ngoan lắm · T264–T275 · 423 từ · ~2:57 @150wpm+pause
+### Cảnh 15 — Cô Hồng ngoan lắm · T264–T275 · 423 từ · VO thật 2:09.12 + pause 7.45s = 2:16.57
 - **Chỉ dẫn giọng AI / Diễn xuất:** Ai đạo đức giả trong phòng khách đèn đỏ? Hài đen khách → cơ chế khóa người. Hài chỉ khách có quyền.
 - **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-96 jazz muffled; SFX-97 bàn trà khách; diegetic: Jazz muffled + hát xa qua vách; score: Score châm biếm rất mỏng, không cười hộ.
 
@@ -5636,7 +5638,7 @@ Bà tính tiền phấn hai lần rồi. Hôm qua bà ghi một đồng, hôm na
 Ban ngày phố vẫn đông, tàu về Hà Nội vẫn chạy. Huyền không đi được vì túi rỗng, người yếu, vòng ngọc bị giữ, địa chỉ nhà cha và nhà chồng nằm trong sổ nợ. Bà chủ chẳng cần xích cô.
 ```
 
-### Cảnh 16 — Cười lên, mắt cũng phải cười · T276–T286 · 386 từ · ~2:42 @150wpm+pause
+### Cảnh 16 — Cười lên, mắt cũng phải cười · T276–T286 · 386 từ · VO thật 2:04.08 + pause 7.30s = 2:11.38
 - **Chỉ dẫn giọng AI / Diễn xuất:** Nụ cười nào là thật sau nửa năm? Montage cười → tàu về Hà Nội. Không điểm danh vật chứng.
 - **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-96 jazz muffled; SFX-100 ga/tàu; SFX-92 phòng nhỏ; diegetic: Jazz muffled xuyên montage, tàu diegetic cuối cảnh; score: Motif nụ cười/sổ nợ, duck dưới thoại.
 
@@ -5713,7 +5715,7 @@ Tôi mua nợ của cô, không mua cô. Nghe cho sang tai một chút. Về Hà
 Huyền về Hà Nội bằng chuyến tàu từng mơ đi cùng Tân, nhưng không có hai vé hay lời hứa sang Pháp. Bà chủ mới cầm sổ nợ ba mươi lăm đồng và địa chỉ nhà cha, nhà chồng. Bước xuống ga, không ai gọi cô bằng tên thật nữa.
 ```
 
-### Cảnh 17 — Ba đồng và bát chè của Duyên · T287–T297 · 354 từ · [NO-HUMOR ZONE] · ~2:29 @150wpm+pause
+### Cảnh 17 — Ba đồng và bát chè của Duyên · T287–T297 · 354 từ · [NO-HUMOR ZONE] · VO thật 1:51.60 + pause 7.10s = 1:58.70
 - **Chỉ dẫn giọng AI / Diễn xuất:** Còn điều gì không ghi vào sổ? Phòng khách cười → bát chè chân thành. NO-HUMOR bát chè.
 - **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-96 jazz muffled; bếp/room tone sau nhà; diegetic: Jazz muffled phòng khách, sau bếp gần như tắt; score: Score ấm rất mỏng ở bát chè, không hài.
 
@@ -5794,7 +5796,7 @@ Hồng đâu? Khách quen hỏi cô Hồng kìa. Cười lên, mắt cũng phả
 [sober] Huyền ra phòng khách, cười bằng mắt như bà chủ dạy. Sau bếp, Duyên ăn nốt bát chè mua bằng mấy hào vét từ ba đồng tiền riêng cuối cùng.
 ```
 
-### Cảnh 18 — Thầy thuốc không nhìn thẳng mắt · T298–T308 · 306 từ · [NO-HUMOR ZONE] · ~2:12 @150wpm+pause
+### Cảnh 18 — Thầy thuốc không nhìn thẳng mắt · T298–T308 · 306 từ · [NO-HUMOR ZONE] · VO thật 1:44.72 + pause 10.05s = 1:54.77
 - **Chỉ dẫn giọng AI / Diễn xuất:** Bệnh và kỳ thị làm Huyền quyết định gì? Phòng bệnh/phố → gương tập cười. NO-HUMOR; không kết luận lây truyền.
 - **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-92 phòng bệnh; SFX-93 phố đông; diegetic: Phố/tàu điện diegetic khi ra phố; score: Score rút, room tone bệnh/phố đối lập.
 
@@ -5869,7 +5871,7 @@ Huyền dặm son lên gương mặt còn sốt, tập cười bằng mắt tron
 Đêm ấy khách quen khen cô Hồng ngoan, biết nghe, cười đẹp. Không ai biết cô vừa sốt, vừa bị bạn cũ nhận ra rồi sửa thành nhầm người. Tan khách, Huyền lấy giấy bút ra. Cô sẽ viết hết đời mình, kể từ đầu, không cắt đoạn giữa rồi kết tội.
 ```
 
-### Cảnh 19 — Áo trắng ngả vàng · T309–T318 · 288 từ · ~2:03 @150wpm+pause
+### Cảnh 19 — Áo trắng ngả vàng · T309–T318 · 288 từ · VO thật 1:38.88 + pause 7.40s = 1:46.28
 - **Chỉ dẫn giọng AI / Diễn xuất:** Vật chứng nào còn giữ tên thật? Sau nửa đêm lặng → quyết viết. Không inventory motif.
 - **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-92 phòng đêm; jazz cực xa tắt dần; diegetic: Jazz muffled cực xa đầu cảnh rồi rút; score: Motif nhật ký rất mỏng.
 
@@ -5939,7 +5941,7 @@ Nhớ tên thật thì tốt, nhưng ra phòng khách vẫn là Hồng. Khách q
 Trong sổ nợ, cô là Hồng, nợ ba mươi bốn đồng. Trong rương, cuốn nhật ký vẫn ghi tên Huyền. Đêm ấy, sau khi khách về hết, cô mở những trang còn trống và bắt đầu viết kể từ đầu.
 ```
 
-### Cảnh 20 — Mười bảy đêm viết tên thật · T319–T331 · 682 từ · [NO-HUMOR ZONE] · ~4:43 @150wpm+pause
+### Cảnh 20 — Mười bảy đêm viết tên thật · T319–T331 · 682 từ · [NO-HUMOR ZONE] · VO thật 3:35.52 + pause 9.95s = 3:45.47
 - **Chỉ dẫn giọng AI / Diễn xuất:** Ai sẽ đọc hết đời Huyền? Đèn dầu/montage → bình minh ra phòng khách. NO-HUMOR; không diễn giả.
 - **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-92 phòng đêm; khách gọi xa/Jazz muffled rất xa; diegetic: Jazz/hát muffled xa, tắt khi đọc nhật ký; score: Motif piano/cello mỏng nếu score hiện tại mỏng (P2 BGM-45 candidate).
 
@@ -6034,7 +6036,7 @@ Dạ, em ra ngay. Bà ghi tiền dầu đêm qua vào sổ chưa? Ghi đủ mư�
 Huyền bước ra phòng khách, cười bằng mắt như bà chủ dạy, khách quen khen cô Hồng ngoan, biết nghe. Không ai biết trong rương dưới gầm giường, cuốn nhật ký đã viết xong mười bảy đêm, bắt đầu bằng tên thật và kết bằng một lời dặn: kể từ đầu, đừng cắt lấy đoạn giữa rồi kết tội tôi. Chỉ còn chờ một người đàn ông tử tế bước vào đây, đủ xấu hổ để cầm lấy cuốn nhật ký ấy và đọc hết.
 ```
 
-### Cảnh 21 — Người đàn ông tử tế quá mười giờ · T332–T342 · 417 từ · [NO-HUMOR ZONE] · ~2:57 @150wpm+pause
+### Cảnh 21 — Người đàn ông tử tế quá mười giờ · T332–T342 · 417 từ · [NO-HUMOR ZONE] · VO thật 2:13.04 + pause 10.20s = 2:23.24
 - **Chỉ dẫn giọng AI / Diễn xuất:** Hai người đàn ông đến muộn nhận ra gì? Khung cuối ráo mắt. Không hài phá dư âm.
 - **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-96 jazz muffled xa; room tone phòng; diegetic: Jazz muffled xa, rút ở lời Huyền; score: Score rút, motif khung mở trở lại mỏng.
 
@@ -6111,7 +6113,7 @@ Anh đừng chọn một người cho dễ kết tội. Đọc hết rồi tự 
 [sober] Quý gấp bài thơ tám khổ lại, kẹp vào trang cuối sổ tay, vẫn không nhặt chiếc mũ dưới đất. Tôi ôm cuốn nhật ký bằng cả hai tay. Huyền đứng trong ánh đèn đỏ, đẹp, mệt, mắt khô, không xin thương hại, không xin sửa giúp những chỗ sai. Cô chỉ dặn một điều ở trang cuối, điều mà cả đời cô chưa từng được ai làm cho mình: nghe hết câu, đọc hết chuyện, rồi hãy kết tội.
 ```
 
-### Cảnh 22 — Bình minh người lương thiện · T343–T348 · 340 từ · [NO-HUMOR ZONE] · ~2:23 @150wpm+pause
+### Cảnh 22 — Bình minh người lương thiện · T343–T348 · 340 từ · [NO-HUMOR ZONE] · VO thật 1:44.96 + pause 6.80s = 1:51.76
 - **Chỉ dẫn giọng AI / Diễn xuất:** Khán giả từng im lặng/quay lưng ở khoảnh khắc nào? Bình minh lạnh → câu hỏi → màn đen/credits. T347 sắc lạnh, không bài giảng.
 - **Âm thanh nền đi kèm (ngoài TTS, 06b/production map):** SFX-88 phố ướt xa; SFX-92 phòng gần sáng; SFX-99 bình minh/chim/tàu điện xa; diegetic: Phố bình minh diegetic; ending score nổi; score: BGM ending/motif nhật ký, màn đen im ngắn.
 
@@ -6159,80 +6161,132 @@ Kể từ đầu. Đừng cắt lấy đoạn giữa rồi kết tội tôi.
 
 ---
 
-## 5. Thời lượng, Scratch A/B, credit và trạng thái nghe
+## 5. Thời lượng thật, trạng thái gen và real-ear QC
 
-### Thời lượng tính
-- **Kết quả / trạng thái:** 348 T · 12.636 từ · pause khóa 237,85s · ước tính **88:12** ở 150 từ/phút. Thời lượng thật lấy từ audio gen + durations.json, không khóa timeline theo ước tính.
-- **LONG-T:** 101 T >45 từ hoặc >20s ước tính: T002, T003, T005, T007, T009, T011, T015, T016, T020, T029, T030, T037, T042, T043, T049, T053, T054, T062, T075, T078, T086, T094, T099, T102, T105, T106, T110, T111, T118, T121, T122, T126, T132, T145, T146, T149, T150, T152, T153, T155, T158, T171, T177, T179, T181, T191, T198, T200, T201, T203, T207, T209, T212, T216, T220, T222, T224, T229, T230, T231, T233, T237, T242, T244, T246, T247, T248, T249, T250, T251, T255, T258, T259, T261, T263, T271, T272, T274, T279, T280, T281, T286, T290, T294, T301, T308, T312, T319, T320, T322, T324, T325, T326, T328, T331, T332, T339, T341, T342, T346, T347.
-- **Credit estimate sơ bộ:** clean text 55.388 ký tự; payload §4 gồm tag/phiên âm khoảng 56.104 ký tự. Eleven v4 tính credit theo ký tự/tag theo rule hiện hành; con số tiền/credit chính thức chỉ lấy từ `--dry-run`/`estimate_only` của PC trước Tier C. không tự chốt ở đây.
+### Thời lượng thật (manifest-run + durations.json, main `0a3ad60`)
 
-### Scratch A/B stratified ≤10 take (chưa gen, chưa nghe)
+- **Đã gen 348/348 T**, `eleven_v4`, hash/expected filename khớp baseline 348/348, 348 request_id riêng, payload khai 56.107 ký tự, WAV khai 351.218.376 bytes (≈351MB; 348 WAV đã vào repo ở `14ed9f9`).
+- **Tổng VO 3.981,76s = 66:22**; pause khóa ngoài file 237,85s; **runtime voice+pause = 4.219,61s = 70:20**. Chưa gồm nhạc mở/kết, khoảng hình không thoại ngoài pause khóa, màn đen giữ hình.
+- **Tốc độ thật ≈190 từ/phút VO, ≈180 từ/phút gồm pause** — nhanh hơn mốc kế hoạch 150 từ/phút/88:12. Mọi timeline/storyboard/nhạc dựng theo duration thật từng T trong `durations.json`, không theo ước tính cũ.
+- **Clip dài:** median 8,68s; 49 clip >20s, 34 clip >25s, 20 clip >30s, 4 clip >40s. Dài nhất: T347 57,44s, T244 55,52s, T248 45,52s, T149 44,24s, T250 39,76s, T105 38,48s, T216 37,84s, T242 37,20s, T201 36,40s, T110 36,16s. Đây là hệ quả deviation D-212 (1 T khóa = 1 file, không sub-split); hình phải refresh 3–5s/master 8–12s, voice nghe QC trọn clip dài kiểm tụt năng lượng/nuốt chữ cuối câu.
+- **LONG-T cũ:** 101 T >45 từ hoặc >20s ước tính ở bản trước nay thay bằng duration thật ở trên; danh sách T dài theo giây lấy từ `durations.json`, không giữ danh sách ước tính làm chuẩn timeline.
 
-Thứ tự này phủ tag family thực dùng (`dryly`, `thoughtful`, `sober`, `measured`, `confident`), vai chính narrator/Huyền/Lưu/Kim/Tân/bà chủ, phát âm tên/địa danh, chuyển tông hài→bi, cảnh 01/05/06/08/10/15/16/20/T347. Quý/bạn gái/khách/thầy thuốc/Duyên và câu Pháp nằm reserve vì giới hạn ≤10 take; owner duyệt vòng audition bổ sung trước full batch nếu cast các vai đó chưa chắc.
+### Duration theo cảnh (VO thật + pause khóa; mốc cộng dồn chưa gồm nhạc/khoảng hình ngoài pause)
 
-- **`T002`** · NGƯỜI DẪN · tag `thoughtful` · 113 từ · file `T002_NGUOI_DAN_8722ff8a5aee.wav` — kiểm: Hài xin phép → hẫng gặp Huyền → trao nhật ký; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
-- **`T007`** · NGƯỜI DẪN · tag `dryly` · 105 từ · file `T007_NGUOI_DAN_10368895f713.wav` — kiểm: Hài xin phép → hẫng gặp Huyền → trao nhật ký; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
-- **`T084`** · LƯU · tag `dryly` · 7 từ · file `T084_LUU_c789b6a70e25.wav` — kiểm: Hài trà → âu lo; Nói nhỏ vừa, ngập ngừng/sửa lời; hài khô ở trà.
-- **`T101`** · HUYỀN · tag `measured` · 24 từ · file `T101_HUYEN_342fd92d3b66.wav` — kiểm: Mưa/ngập ngừng → gần gũi tinh tế → sáng phẩm giá; Câu cụt/ngập ngừng khi trẻ; nhà chứa tỉnh, khô; không khóc sướt.
-- **`T149`** · NGƯỜI DẪN · tag `sober` · 142 từ · file `T149_NGUOI_DAN_90f01a7b575c.wav` — kiểm: Phản kháng nghẹn → im lặng tang tóc; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
-- **`T183`** · TÂN · tag `confident` · 31 từ · file `T183_TAN_f216560b7c78.wav` — kiểm: Hài Âu hóa → nguy hiểm ngọt; Êm, chậm, chắc; lời hứa nghe thật, ga tránh né.
-- **`T200`** · KIM · tag `confident` · 59 từ · file `T200_KIM_bdbfee37bb1c.wav` — kiểm: Hài Âu hóa → nguy hiểm ngọt; Tự tin, câu lệnh; hài trớ trêu đọc nghiêm túc; đối chất đứt đoạn.
-- **`T252`** · BÀ CHỦ SÀI GÒN · tag `dryly` · 35 từ · file `T252_BA_CHU_SAI_GON_22623e6c262c.wav` — kiểm: Mười ngày cạn tiền → lạnh sổ nợ; Đều, chắc, hài đen khô; không dọa nạt lớn tiếng.
-- **`T326`** · HUYỀN · ĐỌC NHẬT KÝ · tag `thoughtful` · 76 từ · file `T326_HUYEN_DOC_NHAT_KY_42e5e3d680f5.wav` — kiểm: Đèn dầu/montage → bình minh ra phòng khách; Chậm, rõ, nghỉ theo dấu câu; nhấn tên thật/kể từ đầu.
-- **`T347`** · NGƯỜI DẪN · tag `measured` · 191 từ · file `T347_NGUOI_DAN_15aaf903e7e3.wav` — kiểm: Bình minh lạnh → câu hỏi → màn đen/credits; Nhịp kể rõ, punchline deadpan, không cười hộ; đoạn đau đọc plain/chậm.
+| Cảnh | T | Từ | VO | Pause | Tổng | Mốc |
+|---|---:|---:|---:|---:|---:|---|
+| 01 Hai người đàn ông tử tế | 15 | 679 | 3:31.36 | 10.80s | 3:42.16 | 0:00–3:42 |
+| 02 Câu hỏi không ai trả lời | 14 | 324 | 1:41.52 | 7.75s | 1:49.27 | 3:42–5:31 |
+| 03 Đôi đũa của mẹ | 13 | 423 | 2:15.20 | 7.90s | 2:23.10 | 5:31–7:55 |
+| 04 Đôi giày đầu tiên | 26 | 767 | 3:58.72 | 16.25s | 4:14.97 | 7:55–12:10 |
+| 05 Những câu hỏi kẹp trong sách | 23 | 532 | 2:46.96 | 13.60s | 3:00.56 | 12:10–15:10 |
+| 06 Cánh cửa Huyền tự mở | 21 | 794 | 4:11.36 | 13.50s | 4:24.86 | 15:10–19:35 |
+| 07 Giấu giếm và bàn trốn | 20 | 618 | 3:18.48 | 11.85s | 3:30.33 | 19:35–23:05 |
+| 08 Thứ Bảy không đến | 23 | 992 | 5:12.40 | 15.90s | 5:28.30 | 23:05–28:34 |
+| 09 Đám cưới không chú rể | 26 | 755 | 4:01.12 | 15.95s | 4:17.07 | 28:34–32:51 |
+| 10 Tiếp đãi mặn mà hơn nữa | 30 | 1024 | 5:00.64 | 19.35s | 5:19.99 | 32:51–38:11 |
+| 11 Picnic đồi cỏ và chiếc xe bên cánh đồng | 11 | 484 | 2:30.16 | 8.20s | 2:38.36 | 38:11–40:49 |
+| 12 Lá thư trình lên buổi sáng | 19 | 715 | 3:51.68 | 12.70s | 4:04.38 | 40:49–44:53 |
+| 13 Ngày mười lăm và chuyến tàu vào Nam | 6 | 523 | 2:47.20 | 5.35s | 2:52.55 | 44:53–47:46 |
+| 14 Mười ngày ở Sài Gòn và cuốn sổ nợ tên Hồng | 16 | 810 | 4:13.04 | 12.50s | 4:25.54 | 47:46–52:11 |
+| 15 Cô Hồng ngoan lắm | 12 | 423 | 2:09.12 | 7.45s | 2:16.57 | 52:11–54:28 |
+| 16 Cười lên, mắt cũng phải cười | 11 | 386 | 2:04.08 | 7.30s | 2:11.38 | 54:28–56:39 |
+| 17 Ba đồng và bát chè của Duyên | 11 | 354 | 1:51.60 | 7.10s | 1:58.70 | 56:39–58:38 |
+| 18 Thầy thuốc không nhìn thẳng mắt | 11 | 306 | 1:44.72 | 10.05s | 1:54.77 | 58:38–60:33 |
+| 19 Áo trắng ngả vàng | 10 | 288 | 1:38.88 | 7.40s | 1:46.28 | 60:33–62:19 |
+| 20 Mười bảy đêm viết tên thật | 13 | 682 | 3:35.52 | 9.95s | 3:45.47 | 62:19–66:05 |
+| 21 Người đàn ông tử tế quá mười giờ | 11 | 417 | 2:13.04 | 10.20s | 2:23.24 | 66:05–68:28 |
+| 22 Bình minh người lương thiện | 6 | 340 | 1:44.96 | 6.80s | 1:51.76 | 68:28–70:20 |
 
-### Reserve audition sau Scratch A/B, trước full batch
+### Duration theo vai (VO thật + pause khóa)
 
-- **`T004`** · QUÝ · tag `measured` — cast/phát âm/chuyển tông bổ sung; câu Pháp kiểm ở T202.
-- **`T051`** · BẠN GÁI · tag `dryly` — cast/phát âm/chuyển tông bổ sung; câu Pháp kiểm ở T202.
-- **`T202`** · KIM · tag `none` — cast/phát âm/chuyển tông bổ sung; câu Pháp kiểm ở T202.
-- **`T265`** · HUYỀN · tag `dryly` — cast/phát âm/chuyển tông bổ sung; câu Pháp kiểm ở T202.
-- **`T291`** · DUYÊN · tag `none` — cast/phát âm/chuyển tông bổ sung; câu Pháp kiểm ở T202.
-- **`T299`** · THẦY THUỐC · tag `none` — cast/phát âm/chuyển tông bổ sung; câu Pháp kiểm ở T202.
-- **`T337`** · QUÝ · tag `none` — cast/phát âm/chuyển tông bổ sung; câu Pháp kiểm ở T202.
+| Vai | T | Từ | VO | Pause | Tổng | Voice ID |
+|---|---:|---:|---:|---:|---:|---|
+| NGƯỜI DẪN | 104 | 6691 | 35:48.24 | 98.35s | 37:26.59 | `qLk6yIwQI3GT5JfYLzBU` |
+| HUYỀN | 100 | 2098 | 11:10.88 | 56.55s | 12:07.43 | `oSjzh2xOXJATIHKQka9H` |
+| KIM | 20 | 691 | 3:24.40 | 11.90s | 3:36.30 | `VkftF4RyfVI5yIYa6wFa` |
+| BÀ CHỦ SÀI GÒN | 15 | 605 | 3:02.00 | 9.30s | 3:11.30 | `ZHNefcmi8LCMsmvG0wLA` |
+| LƯU | 23 | 492 | 2:37.36 | 12.60s | 2:49.96 | `Lsc171NcFs5XTSQSs65p` |
+| HUYỀN · ĐỌC NHẬT KÝ | 5 | 306 | 1:38.56 | 5.15s | 1:43.71 | `oSjzh2xOXJATIHKQka9H` |
+| BÀ CHỦ HÀ NỘI | 10 | 280 | 1:36.56 | 5.50s | 1:42.06 | `uvbatWHVYbcsrr3H6hIy` |
+| TÂN | 11 | 364 | 1:32.96 | 6.95s | 1:39.91 | `K7ewtjKRNtwwt3lKQ6M0` |
+| CHA HUYỀN | 13 | 271 | 1:16.40 | 6.65s | 1:23.05 | `Vp4b9bJAJtQ0y5rS5UUQ` |
+| MẸ HUYỀN | 15 | 205 | 1:02.40 | 7.50s | 1:09.90 | `W1EobEchs73BviCXuqmA` |
+| DUYÊN | 7 | 123 | 0:38.00 | 3.35s | 0:41.35 | `wNIlvivdKWrH2EYecesx` |
+| QUÝ | 6 | 99 | 0:30.88 | 4.00s | 0:34.88 | `iR5k1BKfxyFKNJ628A79` |
+| BẠN GÁI | 5 | 97 | 0:27.68 | 2.15s | 0:29.83 | `pz0gj8dO9QMrQeD0KDR2` |
+| BÀ HAI | 3 | 84 | 0:24.08 | 1.75s | 0:25.83 | `SlIbvAdjmZF2ISXRI3SJ` |
+| KHÁCH GIẢNG LUÂN LÝ | 2 | 50 | 0:14.08 | 0.90s | 0:14.98 | `suTVCcP9E3x5q1uX2iMu` |
+| KHÁCH | 2 | 42 | 0:12.64 | 1.10s | 0:13.74 | `cKxI7IOUsPeiDfNgV1cE` |
+| BẠN TRỌ | 1 | 30 | 0:08.88 | 0.65s | 0:09.53 | `dav7nvaxqXX8sgyuguxt` |
+| THẦY THUỐC | 1 | 21 | 0:08.32 | 0.65s | 0:08.97 | `TSQmL8GUTyX83rgaewuP` |
+| KHÁCH LÀM THƠ | 1 | 26 | 0:07.92 | 0.65s | 0:08.57 | `TSQmL8GUTyX83rgaewuP` |
+| NGƯỜI HẦU | 1 | 25 | 0:07.20 | 0.45s | 0:07.65 | `ecOmaY6YYMyfn8pJK8S2` |
+| KHÁCH HÀ NỘI | 1 | 17 | 0:04.96 | 0.45s | 0:05.41 | `cKxI7IOUsPeiDfNgV1cE` |
+| VỢ NGƯỜI KỂ | 1 | 13 | 0:04.08 | 0.45s | 0:04.53 | `IYYlalNyqpU6NoT06HMv` |
+| BẠN GÁI CŨ | 1 | 6 | 0:03.28 | 0.85s | 0:04.13 | `pz0gj8dO9QMrQeD0KDR2` |
 
-### Reuse audit voice cũ 236 câu → script khóa 348T (audit tham khảo; owner chốt gen mới đủ 348)
+### Real-ear QC list hậu-gen (thay Scratch A/B list cũ — audio đã gen, chưa owner nghe PASS)
 
-Đối chiếu manifest khóa 348T với 05b cũ 236 câu trước khi ghi đè (exact text + speaker tương thích): **chỉ 6/348 T trùng nguyên văn**, tổng khoảng 60/12.636 từ = **0,47%**.
+Nghe cụm 3–6 T liên tục quanh mỗi điểm dưới đây, không nghe câu lẻ rồi kết luận. Phủ đủ tag family thực dùng (`dryly` humor/wit, `thoughtful` warm/reflective, `sober`+`measured` somber/measured, `confident` curiosity/energy theo checker VA-C07), vai chính, phát âm, chuyển tông hài→bi, NO-HUMOR ZONE.
 
-| T mới (script khóa) | Vai | T cũ (05b 236 câu) | Text trùng nguyên văn |
-|---|---|---|---|
-| T010 | QUÝ | Old T003 | “Huyền?” |
-| T025 | HUYỀN | Old T022 | “Mẹ ơi, sao cha có hai vợ, còn mẹ chỉ có một chồng?” |
-| T026 | MẸ HUYỀN | Old T024 | “Con gái con đứa! Hỏi những chuyện ấy làm gì?” |
-| T041 | CHA HUYỀN | Old T037 | “Ăn đi.” |
-| T119 | MẸ HUYỀN | Old T075 | “Sách gì mà con đọc mãi một trang, mặt đỏ cả lên thế? Đưa mẹ xem nào.” |
-| T120 | HUYỀN | Old T076 | “Dạ, trang này khó ạ. Con đọc mãi chưa hiểu. Mẹ đừng lo, con tự đọc được.” |
+- **`T002`** · NGƯỜI DẪN · cảnh 01 · VO thật 32.72s · file `T002_NGUOI_DAN_8722ff8a5aee.wav` — narrator thoughtful, câu dài 32,72s: khóa khung kể, không giảng đạo, cuối câu không tụt hơi.
+- **`T007`** · NGƯỜI DẪN · cảnh 01 · VO thật 33.84s · file `T007_NGUOI_DAN_10368895f713.wav` — narrator dryly, 33,84s: hài xin phép/mười giờ deadpan, không cười hộ.
+- **`T084`** · LƯU · cảnh 05 · VO thật 2.64s · file `T084_LUU_c789b6a70e25.wav` — Lưu dryly “khổ cũng phải có chừng mực”: punchline trà đáp bằng nhân vật, narrator không giảng hộ.
+- **`T101`** · HUYỀN · cảnh 06 · VO thật 7.60s · file `T101_HUYEN_342fd92d3b66.wav` — Huyền measured cảnh 06 NO-HUMOR: gần gũi tinh tế, không rên/thở gợi dục, không sexy hóa.
+- **`T149`** · NGƯỜI DẪN · cảnh 08 · VO thật 44.24s · file `T149_NGUOI_DAN_90f01a7b575c.wav` — narrator sober cảnh 08, 44,24s: bi kịch Lưu plain/chậm, không lãng mạn hóa tự hại, nghe trọn kiểm nuốt chữ.
+- **`T183`** · TÂN · cảnh 10 · VO thật 7.44s · file `T183_TAN_f216560b7c78.wav` — Tân confident: ngọt trơn tạo niềm tin, không tài tử/villain lộ.
+- **`T200`** · KIM · cảnh 10 · VO thật 15.44s · file `T200_KIM_bdbfee37bb1c.wav` — Kim confident: “tôi còn không hiểu lầm” nghiêm túc vô lý, hài tự đáp.
+- **`T252`** · BÀ CHỦ SÀI GÒN · cảnh 14 · VO thật 11.60s · file `T252_BA_CHU_SAI_GON_22623e6c262c.wav` — Bà chủ Sài Gòn dryly: biển hiệu ghi đúng nghề, lạnh tính toán, không triết gia cứu rỗi.
+- **`T326`** · HUYỀN · ĐỌC NHẬT KÝ · cảnh 20 · VO thật 24.88s · file `T326_HUYEN_DOC_NHAT_KY_42e5e3d680f5.wav` — Huyền đọc nhật ký thoughtful, 24,88s: cùng voice Huyền, giành quyền kể, không khóc/giảng đạo.
+- **`T347`** · NGƯỜI DẪN · cảnh 22 · VO thật 57.44s · file `T347_NGUOI_DAN_15aaf903e7e3.wav` — narrator measured, 57,44s dài nhất phim: câu hỏi khán giả sắc lạnh, nghe trọn kiểm nhịp thở/năng lượng cuối và pause màn đen sau câu.
 
-- **Owner chốt 2026-12-24: không thử dùng lại 6 câu exact, gen mới đủ 348/348 T** theo script khóa/manifest, không reuse file voice cũ, không A/B reuse. Sáu exact trên chỉ ghi audit tham khảo; vẫn gen mới để đồng nhất cast/settings/Request Stitching/loudness toàn phim. Near-match T028 (giống 0,966) và T039 (0,949) khác chữ cũng không dùng; fuzzy ≥0,9 chỉ 8 (6 exact + 2 near), ≥0,6 chỉ 20, phần còn lại đã viết lại/đổi cấu trúc.
-- Toàn bộ 236 file voice cũ chỉ tham chiếu tông giọng/audition, **không đưa vào timeline bản khóa**, không copy/rename sang expected filename hash mới.
-- Credit estimate/dry-run tính trên đủ 348 T; con số chính thức chỉ từ `--dry-run`/`estimate_only` trước Tier C, không trừ reuse.
-- Số gen mới theo vai = đủ số T bảng §1: NGƯỜI DẪN 104, HUYỀN 100, LƯU 23, KIM 20, MẸ HUYỀN 15, BÀ CHỦ SÀI GÒN 15, CHA HUYỀN 13, TÂN 11, BÀ CHỦ HÀ NỘI 10, DUYÊN 7, QUÝ 6, BẠN GÁI 5, HUYỀN · ĐỌC NHẬT KÝ 5, BÀ HAI 3, KHÁCH 2, KHÁCH GIẢNG LUÂN LÝ 2, còn lại mỗi vai 1 (VỢ NGƯỜI KỂ, KHÁCH LÀM THƠ, KHÁCH HÀ NỘI, NGƯỜI HẦU, BẠN TRỌ, THẦY THUỐC, BẠN GÁI CŨ).
+### Reserve real-ear QC (vai phụ / phát âm / dùng chung ID)
 
-### Quy trình PC gen và cổng duyệt
-1. PC chạy guardrail + `gen_elevenlabs_tts.py --dry-run` trên 05b này, báo parser compatibility, số T nhận diện, voice map thiếu, credit estimate, output format. Không `--execute` khi chưa Tier C.
-2. Scratch A/B ≤10 take MCP theo danh sách trên → STT screen Scribe/Whisper cho tag/tên riêng/câu Pháp → owner nghe 1×, duyệt cast/settings/tag family. PASS cũ không kế thừa.
-3. Owner duyệt Tier C credit + voice map đầy đủ mọi speaker → PC gen mới đủ 348 T bằng Python REST + Request Stitching cùng vai/cùng cảnh, theo cảnh/vai, đặt tên đúng expected_voice_file. Không reuse file voice cũ, không A/B reuse (owner chốt); Scratch A/B ở bước 2 là cổng cast/tag/phát âm/chuyển tông, không phải thử reuse.
-4. Chuẩn hóa loudness diễn viên ngang narrator median ~−19,8 LUFS, giữ 50% deviation, true peak an toàn; master −14 LUFS ở mix sau.
-5. QC đúng text/speaker/pause/file, duration từng file, STT screen, nghe mẫu hài/gợi tình/tự hại/nhật ký/T347 và cụm 3–6 T quanh điểm chuyển tông.
-6. Owner 1× Voice Quality Gate trên bản voice full/preview. Sửa script sau khóa phải diff manifest; chỉ gen lại T text_changed/speaker_changed/manual_regen + neighbors stitching §5a.
+- **`T004`** · QUÝ · cảnh 01 · VO thật 6.00s · file `T004_QUY_bcfd46f3e81b.wav` — Quý measured: mô phạm “tối bất khả”, không già/hề.
+- **`T051`** · BẠN GÁI · cảnh 04 · VO thật 7.28s · file `T051_BAN_GAI_8eabf7a68ecb.wav` — Bạn gái dryly: hài giày cao gót đời thường, không tuyên ngôn hiện đại.
+- **`T202`** · KIM · cảnh 10 · VO thật 8.24s · file `T202_KIM_5abd5e7c3efd.wav` — Kim câu Pháp phiên âm Việt: nghe có ra Âu hóa khoe mẽ không, có méo chữ không; phụ đề giữ câu Pháp gốc.
+- **`T265`** · HUYỀN · cảnh 15 · VO thật 7.04s · file `T265_HUYEN_41623f722785.wav` — Huyền dryly khách giảng luân lý: “luân lý đêm nay chắc dài lắm” khô, không cười hộ.
+- **`T291`** · DUYÊN · cảnh 17 · VO thật 6.72s · file `T291_DUYEN_4af29250647b.wav` — Duyên cảnh 17 NO-HUMOR: chè chân thành, nhỏ/run vừa, không hài/sexy.
+- **`T299`** · THẦY THUỐC · cảnh 18 · VO thật 8.32s · file `T299_THAY_THUOC_63ed72b78b1c.wav` — Thầy thuốc: lạnh né tránh; đồng thời so giọng với T268 khách làm thơ vì cùng Voice ID.
+- **`T337`** · QUÝ · cảnh 21 · VO thật 6.56s · file `T337_QUY_d047f9dc16db.wav` — Quý khung cuối: nghẹn ít chữ, thơ tám khổ payoff, không anh hùng thức tỉnh hoàn hảo.
+- **Kiểm dùng chung ID:** BÀ HAI T034/T036/T137 so với Huyền T001/T101 (ID Ngọc Huyền cũ); BẠN TRỌ T148 so với người dẫn T146/T149 (ID Minh Khoi cũ); KHÁCH LÀM THƠ T268 so với THẦY THUỐC T299; KHÁCH T159/T167 so với KHÁCH HÀ NỘI T287; BẠN GÁI T051 so với BẠN GÁI CŨ T302 (tuổi giọng); BÀ CHỦ SÀI GÒN T252 so với BÀ CHỦ HÀ NỘI T315 (phải phân biệt được hai bà chủ). Lẫn nhận diện gây hại mạch truyện thì ghi §5a tách giọng/regen, owner chốt.
+- **Kiểm clip dài >30s (20 clip):** nghe trọn, đặc biệt T347/T244/T248/T149/T250/T105/T216/T242/T201/T110 — tụt năng lượng, nuốt âm cuối, tag carry-forward kéo sắc thái quá đà, pause nội câu có đủ thở không.
 
-### Checklist bàn giao PC
-- Đủ 348 WAV master gen mới 348/348, filename unique khớp manifest, không thừa/thiếu, đúng thư mục speaker; không file voice cũ nào trong timeline bản khóa.
-- `manifest.json` + `durations.json` từ batch, duration từng file, sample rate/bit depth, model/settings/voice ID từng vai.
-- Loudness report từng vai/clip trước–sau normalize, true peak, danh sách T gen lại/lý do.
-- STT screen report cho tag/tên riêng/câu Pháp; danh sách file lỗi/thiếu/đọc nhầm tag.
-- Không tự đổi text/cast/settings/tag sau owner duyệt; mọi đổi ghi §5a.
+### Reuse audit voice cũ (đã thực hiện: gen mới đủ 348, không reuse)
 
-### Trạng thái nghe
-- **Chưa gen, chưa nghe bản khóa 348T.** Scratch/spike cũ chỉ tham chiếu màu giọng. Không tuyên bố “nghe hay” trước audio thật và owner 1×.
+- Đối chiếu trước gen: chỉ 6/348 T trùng nguyên văn voice cũ 236 câu (T010/T025/T026/T041/T119/T120, ~0,47% số từ); near-match T028/T039 khác chữ. Owner chốt không thử reuse.
+- **Thực tế manifest-run: 348/348 file gen mới theo hash baseline, không copy/rename file cũ.** Voice cũ chỉ còn giá trị tham chiếu tông; hai ID cũ tái xuất hiện ở vai phụ (Bà hai/Bạn trọ) là cast thực tế đã gen, không phải reuse file.
+
+### Trạng thái cổng duyệt — ghi đúng bằng chứng
+
+- **Full batch:** ĐÃ GEN 348/348 theo manifest-run/durations trên main `0a3ad60`; WAV 348/348 đã vào repo ở `14ed9f9`, BGM-43..45 + SFX-86..112 ở `0b39aae`. PC xác nhận sample rate/bit depth/settings thực tế khi QC timeline.
+- **Scratch A/B:** không có bằng chứng trong repo cho đợt bản khóa này (không file/report audition). Không ghi PASS. Real-ear QC list trên thay thế vai trò nghe kiểm hậu-gen.
+- **Tier C / credit:** không có dry-run/estimate/approval evidence trong repo. Không ghi đã duyệt credit; PC bổ sung log/estimate thực tế nếu cần truy vết chi phí. Mọi regen phát sinh sau này vẫn là chi credit mới, cần owner duyệt trước khi gọi API.
+- **STT screen:** PENDING — chưa có report Scribe/Whisper trong repo. Cần sàng tag bị đọc thành tiếng, nuốt chữ clip dài, tên riêng/địa danh, câu Pháp T202, số tiền/mốc giờ. STT chỉ là sàng kỹ thuật, không thay tai owner.
+- **Loudness:** PENDING — chưa có report LUFS/true peak từng clip/vai. Handoff mix ở §1.
+- **Owner 1× Voice Quality Gate:** **PENDING**. Chưa kết luận “nghe hay/đúng diễn xuất” trước khi owner nghe audio thật, tối thiểu real-ear QC list + reserve + cụm chuyển tông + clip dài >30s, lý tưởng nghe preview full 70:20.
+
+### Checklist bàn giao PC còn thiếu
+
+- WAV 348 file đúng đường dẫn/filename manifest-run, không thừa/thiếu; xác nhận header sample rate/bit depth/kênh.
+- Settings thực tế đã dùng: stability/similarity_boost từng vai/batch, kênh gen + Request Stitching previous/next có dùng hay không, output format API.
+- Tên voice của Voice ID người dẫn/Huyền và các vai mới nếu PC có; không để 05b tự gán tên.
+- STT screen report + danh sách T nghi đọc nhầm tag/tên riêng/số.
+- Loudness report từng vai/clip trước–sau normalize, true peak.
+- Credit thực tế đã chi + dry-run/estimate nếu còn log, để đóng evidence Tier C truy vết.
 
 ---
 
 ## 5a. Invalidations / Re-render sau khóa
 
-- Hiện tại: **chưa có invalidation sau baseline khóa**; manifest diff `unchanged=348, needs_regen=0`.
-- Reuse audit baseline (tham khảo): chỉ 6/348 exact với voice cũ 236 câu (T010/T025/T026/T041/T119/T120), near-match T028/T039 khác chữ. Owner chốt không thử reuse: gen mới đủ 348/348, 236 file cũ chỉ tham chiếu tông/audition. Nếu sau này owner đổi ý muốn reuse bất kỳ file nào, đó là thay đổi production phải duyệt riêng + A/B trong cụm + ghi nguồn old T/file ở §5a trước khi đưa vào timeline.
-- Khi sửa bất kỳ T nào sau khóa: ghi T đổi text/speaker/tag/cast/settings, lý do, owner duyệt, manifest diff, và **Request Stitching neighbors** là T kề trước/sau cùng vai + cùng cảnh (nếu không có cùng vai/cảnh thì ghi rõ không neighbor). PASS cũ của T đổi và neighbors không kế thừa.
-- Đổi pause/block hình-âm không tự bắt gen lại voice, nhưng phải cập nhật timeline/production map và nghe lại cụm nếu nhịp cảm xúc đổi.
-- Sub-split LONG-T nếu owner duyệt sau này là thay đổi production unit: phải tạo manifest/05b revision mới, không ghi đè baseline khóa âm thầm.
+- **Baseline đã gen:** script khóa SHA `e3945394230b6d287e453f12dd9024dd8e288fff1618413f2eb14e78243ecf15`, manifest diff `unchanged=348, needs_regen=0`, full batch gen mới 348/348 không reuse (main `0a3ad60`). Fix 05b ngày 2026-12-25 **không đổi** text §3b, Audio Tag payload §4, speaker, pause hay expected filename — chỉ sửa metadata/trạng thái/cast/duration/handoff cho khớp audio đã gen. Vì vậy fix này tự nó **không tạo invalidation, không bắt regen**.
+- **Guardrail tại fix:** `check_voice_acting.py --profile amn16 --audition-ids T002,T007,T084,T101,T149,T183,T200,T252,T326,T347` = WARN (0 fail, 1 warn VA-N16-02 tag ratio 21,3% dưới reference advisory 25–50%; VA-C07 audition/QC list phủ đủ 4 tag family; VA-C01/VA-C06 INFO do parser không nhận voice-map section/NO-HUMOR unit của layout này). Không tăng tag máy móc sau gen để đuổi advisory — guide/template đều nói không quota tag cứng. `check_voice_sync.py` còn 2 finding parser đã giải thích: T202 drift phiên âm Pháp có chủ đích theo §2, và script khóa `SCRIPT-REVISION-2026-12-24.md` không có block `Lời dẫn` theo format parser `05_SCRIPT.md` cũ (0 block) nên checker không đối chiếu được script↔05b; đối chiếu thật làm bằng manifest hash/text 348/348. Thêm `--require-expressive` sẽ báo thiếu §4b TSV vì file này là SINGLE_STREAM §4, không phải DUAL — không áp cờ đó cho layout này.
+- **Đề xuất sửa payload — CHƯA thực hiện, chờ real-ear QC + owner duyệt regen (chi credit mới):**
+  1. **T202 phiên âm Pháp** — chỉ sửa nếu owner nghe thấy méo/không đạt vẻ Âu hóa. T sửa: T202; neighbors Kim cùng cảnh 10: T200 (trước), T209 (sau) nghe lại/regen theo mức lệch năng lượng. §3b giữ câu Pháp gốc, chỉ đổi dạng đọc §4 + §2.
+  2. **Tách giọng dùng chung ID nếu lẫn nhận diện:** BÀ HAI T034/T036/T137 (neighbors cùng vai/cảnh: T034↔T036 cảnh 03, T137 cảnh 08 không neighbor cùng vai); BẠN TRỌ T148 (không neighbor cùng vai/cảnh); KHÁCH LÀM THƠ T268 hoặc THẦY THUỐC T299 (mỗi vai 1 T, không neighbor cùng vai); KHÁCH T159/T167 hoặc KHÁCH HÀ NỘI T287; BẠN GÁI CŨ T302 nếu giọng trẻ như bạn gái 16–19. Ưu tiên nghe trước, chỉ regen vai gây lẫn thật; đổi cast một vai thì regen đủ T của vai đó + neighbors stitching từng T.
+  3. **Clip dài >30s (20 clip)** — chỉ sub-split/regen nếu owner nghe thấy tụt hơi/nuốt chữ làm hỏng mạch. Sub-split là đổi production unit: tạo manifest/05b revision, T con + filename/hash mới, production map/timeline cập nhật; không cắt WAV cũ bằng tay rồi gọi là baseline khóa.
+  4. **Tag diễn xuất sai** — tag nào owner nghe thấy lố/sai tông thì sửa đúng T đó + neighbors cùng vai/cảnh; không sửa hàng loạt theo tỷ lệ tag.
+- Khi sửa bất kỳ T nào sau khóa: ghi T đổi text/speaker/tag/cast/settings, lý do nghe thật/STT, owner duyệt, manifest diff, credit estimate, và **Request Stitching neighbors** là T kề trước/sau cùng vai + cùng cảnh (không có thì ghi rõ). PASS cũ của T đổi và neighbors không kế thừa; STT + owner nghe lại cụm 3–6 T.
+- Đổi pause/block hình-âm không tự bắt gen lại voice, nhưng cập nhật timeline/production map và nghe lại cụm nếu nhịp cảm xúc đổi. Runtime chuẩn hiện tại 70:20 theo duration thật; đổi pause là đổi runtime, ghi rõ.
+- Mọi regen dùng đúng model `eleven_v4`/vi, Voice ID và settings thực tế PC xác nhận; settings chưa rõ thì dừng hỏi PC/owner trước khi chi credit, không đoán stability/similarity.

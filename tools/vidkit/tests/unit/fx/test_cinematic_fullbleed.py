@@ -1,6 +1,7 @@
 import unittest
 
 from vidkit.fx import CinematicFullbleed, CinematicTypography, effective_grain, zoom_cap
+from vidkit.fx.impl.cinematic_fullbleed import GRADES, camera_ease
 
 
 class FakePicture:
@@ -58,6 +59,39 @@ class TestContinuousCamera(unittest.TestCase):
         after = zoom(second, 4.1) - zoom(second, 4.0)
         self.assertAlmostEqual(before, after, places=8)
         self.assertAlmostEqual(zoom(first, 1.0), 1.005, places=8)
+
+    def test_through_ease_keeps_velocity_at_joins_and_never_reverses(self):
+        xs = [camera_ease(i / 100) for i in range(101)]
+        self.assertTrue(all(b > a for a, b in zip(xs, xs[1:])))
+        first_step = xs[1] - xs[0]
+        mid_step = xs[51] - xs[50]
+        self.assertGreater(first_step, 0.004)  # ~65% of linear, not smoothstep's stop
+        self.assertGreater(mid_step, first_step)
+        item = CinematicFullbleed(FakePicture(), (0.0, 4.0), "", FakeSampler(),
+                                  camera={"move": "pan", "zoom_from": 1.0, "zoom_to": 1.04,
+                                          "easing": "through"})
+        self.assertGreater(item.camera_progress(0.1), 0.0)
+        self.assertLess(item.camera_progress(0.1), 0.025)  # eased, not linear
+
+    def test_focal_path_reframes_inside_one_master(self):
+        item = CinematicFullbleed(FakePicture(), (0.0, 10.0), "", FakeSampler(),
+                                  focal=(0.5, 0.5), focal_from=(0.35, 0.4), focal_to=(0.65, 0.6),
+                                  camera={"move": "profile-drift", "zoom_from": 1.03,
+                                          "zoom_to": 1.03, "easing": "linear"})
+        start = item.crop_at(0.0, (854, 480))
+        mid = item.crop_at(5.0, (854, 480))
+        end = item.crop_at(10.0, (854, 480))
+        self.assertLess(start.left, mid.left)
+        self.assertLess(mid.left, end.left)
+        self.assertLess(start.top, end.top)
+
+    def test_location_grades_are_known_and_unknown_grade_is_rejected(self):
+        for grade in (*GRADES, "none"):
+            item = CinematicFullbleed(FakePicture(), (0.0, 4.0), "", FakeSampler(), grade=grade)
+            self.assertIn(f"grade={grade}", item.detail)
+        from vidkit.core import VidkitError
+        with self.assertRaises(VidkitError):
+            CinematicFullbleed(FakePicture(), (0.0, 4.0), "", FakeSampler(), grade="teal-orange")
 
     def test_unknown_easing_is_rejected(self):
         from vidkit.core import VidkitError

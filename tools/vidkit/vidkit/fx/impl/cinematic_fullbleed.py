@@ -23,11 +23,24 @@ from .cinematic_particles import default_particle_options, legacy_foreground_spr
 from .cinematic_options import validate_particle_options, validate_light_options
 from .surface_texture import apply_grain, grain_tile, vignette_mask
 
-__all__ = ["CinematicFullbleed", "CinematicTypography", "effective_grain", "zoom_cap"]
+__all__ = ["CinematicFullbleed", "CinematicTypography", "camera_ease", "effective_grain", "zoom_cap"]
 
 ZOOM_CAPS = (("establishing-push", 1.06), ("profile-drift", 1.06), ("pan", 1.06), ("memory-pull", 1.06), ("pull-back", 1.06), ("quiet-hold", 1.04), ("ending-hold", 1.05), ("macro-push", 1.12))
 MAX_GRAIN = 0.015          # sigma ~= 1 grey level: film feel, not skin texture
 FOREGROUNDS = ("none", "warm-bokeh", "candle-bokeh", "dust", "sun-dust", "rain", "mist", "red-glow")
+# Location grades ported from the pre-EPIC-054 local driver.  They stay
+# near-neutral and skin-safe: (lift, slope, highlight RGB, shadow RGB,
+# saturation, brightness).  Places separate by light, never by a
+# saturation/contrast stack that would texture oil-painting skin.
+GRADES = {
+    "amber-teal": (0.018, 0.972, (0.018, 0.004, -0.020), (-0.004, 0.003, 0.010), 1.0, 1.0),
+    "warm-home": (0.020, 0.968, (0.030, 0.008, -0.026), (0.004, 0.001, -0.006), 1.03, 1.01),
+    "redlight-teal": (0.014, 0.978, (0.026, -0.004, -0.018), (-0.010, 0.004, 0.018), 1.05, 1.0),
+    "rain-teal": (0.020, 0.966, (-0.010, 0.002, 0.014), (-0.012, 0.004, 0.020), 1.0, 1.0),
+    "wedding-amber": (0.016, 0.976, (0.034, 0.010, -0.028), (0.002, 0.001, -0.004), 1.06, 1.02),
+    "wedding-night": (0.014, 0.972, (0.018, 0.002, -0.016), (-0.008, 0.003, 0.014), 0.99, 1.0),
+    "dawn": (0.026, 0.962, (0.022, 0.008, -0.010), (-0.006, 0.002, 0.012), 1.0, 1.02),
+}
 
 
 def zoom_cap(move: str) -> float:
@@ -37,6 +50,20 @@ def zoom_cap(move: str) -> float:
     (1.06, 1.12, 1.06)
     """
     return dict(ZOOM_CAPS).get(move, 1.06)
+
+
+def camera_ease(u: float) -> float:
+    """Ease that keeps 65% velocity at both clip joins (``easing="through"``).
+
+    Plain smoothstep stops dead at every boundary, so chained segments read
+    as push-stop-pull-stop.  ``u - 0.35*sin(2*pi*u)/(2*pi)`` has derivative
+    0.65 at the joins and 1.35 mid-move: continuous travel, no reversal.
+
+    >>> round(camera_ease(0.0), 3), round(camera_ease(0.5), 3), round(camera_ease(1.0), 3)
+    (0.0, 0.5, 1.0)
+    """
+    u = max(0.0, min(1.0, u))
+    return u - 0.35 * math.sin(2.0 * math.pi * u) / (2.0 * math.pi)
 
 
 def effective_grain(value: float) -> float:
@@ -52,34 +79,27 @@ def effective_grain(value: float) -> float:
     return max(0.0, min(MAX_GRAIN, float(value)))
 
 
-def _grade_lut() -> list[int]:
-    """Gentle amber highlights / teal shadows with lifted blacks.
-
-    Contrast is intentionally almost neutral.  There is no S-curve strong
-    enough to carve pores or impasto ridges out of a face.
-    """
+def _grade_lut(grade: str = "amber-teal") -> list[int]:
+    """Location grade LUT with lifted blacks and near-neutral contrast."""
+    lift, slope, highlight, shadow, _sat, _bright = GRADES[grade]
     lut: list[int] = []
     for channel in range(3):
         for v in range(256):
             x = v / 255.0
-            lifted = 0.018 + 0.972 * x                    # blacks never crush to mud
-            warm = (x - 0.5) * (0.018 if channel == 0 else -0.020 if channel == 2 else 0.004)
-            teal_shadow = (1.0 - x) * (0.010 if channel == 2 else -0.004 if channel == 0 else 0.003)
-            lut.append(max(0, min(255, round((lifted + warm + teal_shadow) * 255))))
+            lifted = lift + slope * x
+            warm = (x - 0.5) * highlight[channel]
+            cool_shadow = (1.0 - x) * shadow[channel]
+            lut.append(max(0, min(255, round((lifted + warm + cool_shadow) * 255))))
     return lut
 
 
-@functools.lru_cache(maxsize=16)
-def _lut_for(flicker_factor: float) -> tuple[int, ...]:
-    """The grade LUT with living-light brightness folded in (one point pass).
-
-    Quantised to 0.2% steps so a long film reuses a handful of tables.
-    """
+@functools.lru_cache(maxsize=64)
+def _lut_for(flicker_factor: float, grade: str = "amber-teal") -> tuple[int, ...]:
+    """Grade LUT with living-light brightness folded in (one point pass)."""
     step = round((flicker_factor - 1.0) / 0.002)
     factor = 1.0 + step * 0.002
-    base = _grade_lut()
+    base = _grade_lut(grade)
     return tuple(base if step == 0 else [max(0, min(255, round(v * factor))) for v in base])
-
 
 
 
@@ -97,15 +117,17 @@ class CinematicFullbleed(Layer):
                  sampler: ImageSampler, focal: tuple[float, float] = (0.5, 0.38),
                  camera: Mapping | None = None, foreground: str = "none", flicker: bool = False,
                  grade: str = "amber-teal", grain: float = 0.01, vignette: str | float = "soft",
-                 letterbox_ratio: float = 0.0444, camera_seconds: float | None = None, depth: tuple = (), master_id: str = "", particle_options: Mapping | None = None, light_options: Mapping | None = None, particle_index: int | None = None, legacy_particles: bool = False) -> None:
+                 letterbox_ratio: float = 0.0444, camera_seconds: float | None = None, depth: tuple = (), master_id: str = "", particle_options: Mapping | None = None, light_options: Mapping | None = None, particle_index: int | None = None, legacy_particles: bool = False,
+                 focal_from: tuple[float, float] | None = None, focal_to: tuple[float, float] | None = None) -> None:
         if foreground not in FOREGROUNDS:
             raise VidkitError(f"cinematic-fullbleed foreground {foreground!r} is not known",
                               fix=f"use one of {', '.join(FOREGROUNDS)}")
-        if grade not in ("amber-teal", "none"):
-            raise VidkitError(f"cinematic-fullbleed grade {grade!r} is not known", fix='use "amber-teal" or "none"')
+        if grade not in (*GRADES, "none"):
+            raise VidkitError(f"cinematic-fullbleed grade {grade!r} is not known",
+                              fix=f"use one of {', '.join((*GRADES, 'none'))}")
         cam = dict(camera or {})
         self._picture, self._span, self._source, self._sampler = picture, Span.from_value(span), source, sampler
-        self._setup_camera(cam, focal, camera_seconds)
+        self._setup_camera(cam, focal, camera_seconds, focal_from, focal_to)
         self._light_options = validate_light_options(light_options)
         self._particle_options = validate_particle_options(particle_options)
         self._legacy_particles = bool(legacy_particles)
@@ -123,18 +145,25 @@ class CinematicFullbleed(Layer):
         self._black_cache: dict[tuple[int, int], Image.Image] = {}
         self._bar_cache: dict[tuple[int, int], tuple[Image.Image, Image.Image]] = {}
 
-    def _setup_camera(self, cam, focal, camera_seconds):
+    def _setup_camera(self, cam, focal, camera_seconds, focal_from=None, focal_to=None):
         self._camera_seconds = camera_seconds
         self.continuity = cam.get("continuity", "")
         if not isinstance(self.continuity, str):
             raise VidkitError("camera.continuity must be a group name")
         self.picture_identity = self._picture
-        self._focal = (min(1.0, max(0.0, float(focal[0]))), min(1.0, max(0.0, float(focal[1]))))
+        def _clamp_focal(value):
+            return (min(1.0, max(0.0, float(value[0]))), min(1.0, max(0.0, float(value[1]))))
+        self._focal = _clamp_focal(focal)
+        # A focal path lets one master live 8-12s as a motivated reframe
+        # (face -> hands/evidence -> negative space) instead of dissolving
+        # between near-identical crops every few seconds.
+        self._focal_from = _clamp_focal(focal_from or focal)
+        self._focal_to = _clamp_focal(focal_to or focal)
         self._move = str(cam.get("move", "quiet-hold"))
         self._easing = cam.get("easing", "smooth")
-        if self._easing not in ("smooth", "linear"):
+        if self._easing not in ("smooth", "linear", "through"):
             raise VidkitError(f"unknown cinematic camera easing {self._easing!r}",
-                              fix='use "smooth" or "linear"')
+                              fix='use "smooth", "linear" or "through"')
         self._zoom = self.zoom_range(self._move, float(cam.get("zoom_from", 1.0)), float(cam.get("zoom_to", 1.03)))
         # Pan is also capped: a travelling crop magnifies one side of a face
         # and makes a still feel like a slide being dragged.
@@ -166,7 +195,7 @@ class CinematicFullbleed(Layer):
     def camera_progress(self, t: float) -> float:
         duration = max(0.01, self._camera_seconds or (self._span[1] - self._span[0]))
         progress = max(0.0, min(1.0, (t - self._span[0]) / duration))
-        return progress if self._easing == "linear" else ease(progress)
+        return progress if self._easing == "linear" else camera_ease(progress) if self._easing == "through" else ease(progress)
 
     def depth_progress_at(self, t: float) -> float:
         """Unclamped relative zoom/pan travel mapped to [-1, 1] without focal-offset pinning."""
@@ -206,8 +235,10 @@ class CinematicFullbleed(Layer):
         zoom = self._zoom[0] + (self._zoom[1] - self._zoom[0]) * u
         crop_w = base_w / zoom
         crop_h = crop_w / aspect
-        cx = (self._focal[0] + self._pan[0] * (u - 0.5)) * iw
-        cy = (self._focal[1] + self._pan[1] * (u - 0.5)) * ih
+        fx = self._focal_from[0] + (self._focal_to[0] - self._focal_from[0]) * u
+        fy = self._focal_from[1] + (self._focal_to[1] - self._focal_from[1]) * u
+        cx = (fx + self._pan[0] * (u - 0.5)) * iw
+        cy = (fy + self._pan[1] * (u - 0.5)) * ih
         left = min(max(cx - crop_w / 2, 0.0), max(0.0, iw - crop_w))
         top = min(max(cy - crop_h / 2, 0.0), max(0.0, ih - crop_h))
         return Crop(left, top, crop_w)
@@ -225,8 +256,13 @@ class CinematicFullbleed(Layer):
         # The LUT warms highlights, cools shadows, lifts crushed blacks, and
         # carries the sub-one-percent living-light flicker when asked.
         factor = 1.0 + 0.008 * math.sin(t * 7.3) * math.sin(t * 2.9 + 1.7) if self._flicker else 1.0
-        if self._grade == "amber-teal":
-            frame = frame.point(list(_lut_for(factor)))
+        if self._grade != "none":
+            frame = frame.point(list(_lut_for(factor, self._grade)))
+            _lift, _slope, _hi, _shadow, saturation, brightness = GRADES[self._grade]
+            if saturation != 1.0:
+                frame = ImageEnhance.Color(frame).enhance(saturation)
+            if brightness != 1.0:
+                frame = ImageEnhance.Brightness(frame).enhance(brightness)
         elif self._flicker:
             frame = ImageEnhance.Brightness(frame).enhance(factor)
         if self._light_options is not None:

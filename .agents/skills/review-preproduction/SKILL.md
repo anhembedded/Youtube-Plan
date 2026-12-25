@@ -67,3 +67,8 @@ flowchart TD
 ## 7. Reporting & Handoff
 - Lead with the conclusion (`Section A` of the rubric: verdict, stage boundary, Audience-First status `PASS / REVISE / FAIL`, zero fabricated numeric scores), then `B` to `K` from [references/review-rubric-and-modes.md](references/review-rubric-and-modes.md) or the subset of the selected mode. Default response language: Vietnamese (keep English script quotes in English).
 - After `QG-7` PASS the owner decides `HG-2` through the review page and the report; the next layer is `validate-production`.
+
+
+## 8. Cinematic + timeline-realization hard fails (owner-locked 2026-12-25)
+
+Judge against [cinematic-presentation](../direct-2d-animation/references/cinematic-presentation.md) §8: block PASS on paper-UI where full-bleed is selected, crusty skin, wrong age/costume, album staging, cap breaks, typography over faces, voices off narrator median, visible sound source inaudible, adapter-hardcoded camera (one move >~60%, macro on faces, pan >~75% one-sided, reversal/boundary jump), particle/light everywhere without source, depth without hero count/seconds, Foley one-shots over silent close actions. Require motion audit + 45–60s proof + `CINEMATIC-CHECKLIST.md`; 1fps stills cannot pass camera grammar. Approval ≠ merge instruction.

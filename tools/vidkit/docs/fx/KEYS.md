@@ -522,13 +522,15 @@ Chỉ hai nhóm bảng áp dụng cho `timeline.json` (D-213): **Khóa chung c�
 |---|---|---|---|
 | `picture` | `string` | — | Ảnh master. |
 | `focal` | `point` | — | Tâm đường camera theo tỷ lệ khung nguồn. |
+| `focal_from` | `point` | — | Điểm focal đầu của reframe trong một master, theo tỷ lệ khung nguồn. |
+| `focal_to` | `point` | — | Điểm focal cuối của reframe trong một master, theo tỷ lệ khung nguồn. |
 | `camera` | `object` | — | Cấu hình chuyển động camera. |
 | `depth_stack` | `list` | — | Các plate có cùng hệ tọa độ, nền nằm dưới. |
 | `foreground` | `string` | — | Preset hạt. |
 | `particle_between` | `string` | — | Vị trí hạt trong stack hoặc trên cùng. |
 | `particle_options` | `object` | — | Cấu hình hạt, đơn vị theo 720p. |
 | `light_options` | `object` | — | Cấu hình quầng sáng. |
-| `grade` | `string` | — | Tông màu cinematic. |
+| `grade` | `string` | — | Tông màu cinematic theo địa điểm: amber-teal, warm-home, redlight-teal, rain-teal, wedding-amber, wedding-night, dawn hoặc none. |
 | `flicker` | `bool` | — | Bật dao động đèn. |
 | `grain` | `number` | — | Lượng grain. |
 | `vignette` | `any` | — | Cường độ vignette hoặc soft. |
