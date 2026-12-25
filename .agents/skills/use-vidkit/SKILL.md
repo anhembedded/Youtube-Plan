@@ -70,3 +70,7 @@ Before choosing a command, layer, key, or answering "can vidkit do X?", read [re
 ## Mask thủ công cùng tọa độ
 
 Dùng `video-cutout <master> --out <thư mục> --manual-mask <mask.png>` khi đã có mask grayscale cùng kích thước. Kiểm sheet trước khi dùng layer; xem `tools/vidkit/docs/USAGE.md`.
+
+## Depth Stack (`depth_stack` — EPIC-056)
+
+Mỗi phần tử trong `depth_stack` hỗ trợ: `picture`, `role` (thứ tự bắt buộc `background+ → subject+ → foreground*`), `parallax_px` (`|v| ≤ 24` cho `background`/`subject`, `≤ 36` cho `foreground`, là quãng dịch thực `@ 720p` chạy theo cùng đồng hồ `u` với scale), `blur_px` (đơn vị chuẩn `720p`), `opacity`, `blend`, `scale_from`/`scale_to` (`0.85..1.25`), và `scale_anchor` (`[x, y]` trong `0..1`). Profile dựng gợi ý: `smoke360p5`, `preview480p10`, `pilot720p15`, `final1080p24`.

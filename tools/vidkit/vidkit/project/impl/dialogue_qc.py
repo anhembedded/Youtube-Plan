@@ -1,9 +1,10 @@
 """Pure dialogue-first QC helpers extracted from video_sound_cli (EPIC-055E)."""
 from __future__ import annotations
 
+import csv
 from pathlib import Path
 
-__all__ = ["dialogue_windows", "peak_findings", "summarize_dialogue"]
+__all__ = ["dialogue_windows", "peak_findings", "summarize_dialogue", "worst_windows", "write_dialogue_qc_csv"]
 
 
 def dialogue_windows(meter, voice: Path, background: Path, seconds: float,
@@ -47,3 +48,21 @@ def peak_findings(peak_dbtp: float | None, ceiling: float = -1.0) -> list[tuple]
     msg = f"master true peak {peak_dbtp:.2f} dBTP exceeds {ceiling:.1f} dBTP ceiling"
     return [("SOUND-PEAK", msg, "", 0.0,
              "lower gain or enable oversampled alimiter ceiling <= -1.5 dBTP")]
+
+
+def worst_windows(windows: list[dict], limit: int = 20) -> list[dict]:
+    """Return up to ``limit`` dialogue windows sorted by smallest voice-over-BGM margin (VK-AUD-01)."""
+    scored = [w for w in windows if w.get("voice_over_bgm_db") is not None]
+    return sorted(scored, key=lambda w: w["voice_over_bgm_db"])[:max(1, limit)]
+
+
+def write_dialogue_qc_csv(path: Path, windows: list[dict]) -> Path:
+    """Write machine-readable dialogue QC rows to CSV (VK-AUD-01)."""
+    cols = ("start", "end", "voice_lufs", "voice_mean_db", "bgm_mean_db",
+            "sfx_mean_db", "voice_over_bgm_db", "voice_over_sfx_db")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w", newline="", encoding="utf-8") as handle:
+        writer = csv.DictWriter(handle, fieldnames=cols, extrasaction="ignore")
+        writer.writeheader()
+        writer.writerows(windows)
+    return path

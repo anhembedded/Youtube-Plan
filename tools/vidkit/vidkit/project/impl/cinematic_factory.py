@@ -29,11 +29,35 @@ def _extra(spec) -> dict:
     return dict(getattr(spec, "extra", {}) or {})
 
 
+def _validate_role_order(roles: list[str], scope) -> None:
+    """Enforce background+ -> subject+ -> foreground* order (VK-DEPTH-05)."""
+    rank = {"background": 0, "subject": 1, "foreground": 2}
+    if not roles or roles[0] != "background":
+        raise VidkitError("the first depth layer must be background", scene=scope.name)
+    if "subject" not in roles:
+        raise VidkitError("depth_stack requires at least one subject layer", scene=scope.name)
+    last = 0
+    for role in roles:
+        cur = rank[role]
+        if cur < last:
+            raise VidkitError("depth roles must be ordered background -> subject -> foreground", scene=scope.name)
+        last = cur
+
+
 def _depth_params(item, role, scope):
     parallax, opacity = float(item.get("parallax_px", 0)), float(item.get("opacity", 1))
     blur = float(item.get("blur_px", 0))
     scale_from = float(item.get("scale_from", 1.0))
     scale_to = float(item.get("scale_to", scale_from))
+    raw_anchor = item.get("scale_anchor")
+    anchor = None
+    if raw_anchor is not None:
+        if not isinstance(raw_anchor, (list, tuple)) or len(raw_anchor) != 2:
+            raise VidkitError("depth scale_anchor must be [x, y] in 0..1", scene=scope.name)
+        ax, ay = float(raw_anchor[0]), float(raw_anchor[1])
+        if not (0.0 <= ax <= 1.0 and 0.0 <= ay <= 1.0):
+            raise VidkitError("depth scale_anchor must be [x, y] in 0..1", scene=scope.name)
+        anchor = (ax, ay)
     cap = 36 if role == "foreground" else 24
     if not math.isfinite(blur) or not 0 <= blur <= 24:
         raise VidkitError("depth blur_px must be between 0 and 24", scene=scope.name)
@@ -42,7 +66,7 @@ def _depth_params(item, role, scope):
         raise VidkitError("invalid depth parallax, opacity or blend", scene=scope.name)
     if not all(math.isfinite(s) and 0.85 <= s <= 1.25 for s in (scale_from, scale_to)):
         raise VidkitError("depth scale_from/scale_to must be between 0.85 and 1.25", scene=scope.name)
-    return parallax, blur, opacity, blend, scale_from, scale_to
+    return parallax, blur, opacity, blend, scale_from, scale_to, anchor
 
 
 def _depth_layers(extra, picture, scope):
@@ -51,18 +75,18 @@ def _depth_layers(extra, picture, scope):
         return ()
     if not isinstance(raw, list) or len(raw) < 2:
         raise VidkitError("depth needs at least two layers", scene=scope.name, fix="add background and subject layers")
-    layers = []
+    allowed = {"picture", "role", "parallax_px", "opacity", "blend", "blur_px", "scale_from", "scale_to", "scale_anchor"}
+    layers, roles = [], []
     for index, item in enumerate(raw):
         if not isinstance(item, dict) or not isinstance(item.get("picture"), str):
             raise VidkitError("each depth layer needs a picture", scene=scope.name)
-        unknown = set(item) - {"picture", "role", "parallax_px", "opacity", "blend", "blur_px", "scale_from", "scale_to"}
+        unknown = set(item) - allowed
         if unknown:
             raise VidkitError(f"unsupported depth keys: {sorted(unknown)}", scene=scope.name)
         role = item.get("role", "background" if index == 0 else "subject")
         if role not in ("background", "subject", "foreground"):
             raise VidkitError(f"invalid depth role {role!r}", scene=scope.name)
-        if index == 0 and role != "background":
-            raise VidkitError("the first depth layer must be background", scene=scope.name)
+        roles.append(role)
         plate = lookup(scope.pictures, item["picture"], "picture", scope)
         if plate.size != picture.size:
             raise VidkitError("depth layer size must match master", scene=scope.name)
@@ -70,9 +94,12 @@ def _depth_layers(extra, picture, scope):
         if index and resolved.image.mode != "RGBA":
             raise VidkitError("depth subject and foreground need RGBA", scene=scope.name,
                               fix="export the layer as an RGBA PNG")
-        parallax, blur, opacity, blend, scale_from, scale_to = _depth_params(item, role, scope)
-        plate = Picture(resolved.image.convert("RGBa").filter(ImageFilter.GaussianBlur(blur)).convert("RGBA"), resolved.backdrop) if blur else resolved
-        layers.append((plate, parallax, opacity, blend, scale_from, scale_to))
+        parallax, blur, opacity, blend, s_from, s_to, anchor = _depth_params(item, role, scope)
+        # VK-DEPTH-08: blur_px is specified in 720p reference units and scaled to plate height.
+        eff_blur = blur * (resolved.image.size[1] / 720.0)
+        plate = Picture(resolved.image.convert("RGBa").filter(ImageFilter.GaussianBlur(eff_blur)).convert("RGBA"), resolved.backdrop) if eff_blur else resolved
+        layers.append((plate, parallax, opacity, blend, s_from, s_to, anchor))
+    _validate_role_order(roles, scope)
     _validate_background(layers[0], scope)
     return tuple(layers)
 

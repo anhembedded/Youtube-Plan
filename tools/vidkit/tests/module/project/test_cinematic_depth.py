@@ -67,7 +67,7 @@ class TestCinematicDepthFactory(unittest.TestCase):
                 ]}
         layer = CinematicFullbleedFactory().make(item, sc)
         self.assertEqual(layer._depth[2][1], 30.0)
-        self.assertEqual(layer._depth[2][4:], (1.0, 1.10))
+        self.assertEqual(layer._depth[2][4:6], (1.0, 1.10))
         item["depth_stack"][1]["parallax_px"] = 30
         with self.assertRaises(VidkitError):
             CinematicFullbleedFactory().make(item, sc)

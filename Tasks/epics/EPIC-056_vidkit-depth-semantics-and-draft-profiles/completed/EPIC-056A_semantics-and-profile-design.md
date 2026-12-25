@@ -1,6 +1,6 @@
 # EPIC-056A — Chốt hợp đồng ngữ nghĩa depth, anchor/coverage, named profiles & design seams
 
-**Status:** 🔵 Backlog  
+**Status:** ✅ Done (2026-12-25)  
 **Task type:** Design  
 **Reasoning demand:** High  
 **Readiness:** Ready — Đã đối chiếu toàn bộ mục Critical/High tại [Bug-Report-Evaluation.md](../../../../Docs/Evidence/EPIC-056/Bug-Report-Evaluation.md).  
@@ -36,6 +36,6 @@ Khóa hợp đồng trước khi sửa runtime để tránh chắp vá (`VK-DEPT
 
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Đối chiếu `Design.md` với `Bug-Report-Evaluation.md` và `test_dependencies.py`/`test_classes.py`. | Đủ seam mở rộng, không xung đột ràng buộc. | Not done | Not done |
+| 1 | Đối chiếu `Design.md` với `Bug-Report-Evaluation.md` và `test_dependencies.py`/`test_classes.py`. | Đủ seam mở rộng, không xung đột ràng buộc. | [Pattern-Review.md](../../../../Docs/Evidence/EPIC-056/Pattern-Review.md) | PASS (`26/26` kiến trúc + `21/21` chức năng xanh) |
 
 - **Independent review:** Chờ rà độc lập khi có đầu ra.

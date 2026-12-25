@@ -267,3 +267,11 @@ Dùng cùng tên nhóm trong `camera.continuity` trên hai clip kề nhau và đ
 `cinematic-fullbleed` nhận `depth_stack` là mảng plate theo thứ tự nền, chủ thể, tiền cảnh. Mỗi plate khai `picture` và có thể khai `role`, `parallax_px`, `blur_px`, `opacity`, `blend`. Nền phải phủ kín, subject và foreground cần RGBA cùng kích thước ảnh master. Đặt `particle_between` thành `subject-foreground` để tiền cảnh che hạt. Dùng `particle_options` để đặt seed, số hạt, tốc độ, kích cỡ, blur và vùng loại trừ. `light_options` chỉnh ngưỡng, bán kính và cường độ glow.
 
 Thêm `--background-fill blur-fill`, `--background-fill opencv-inpaint` hoặc `--background-fill clone-mirror` để xuất thêm `<master>-bg.png` cùng kích thước, kèm phương pháp và hash trong report. `opencv-inpaint` cần nhóm `motion`; `clone-mirror` từ chối nếu vùng phản chiếu vẫn bị mask. Kiểm nền bằng mắt ở biên chuyển động vì blur/inpaint không bảo đảm xóa bóng chủ thể.
+
+### Hợp đồng `depth_stack` & Named Profiles (`EPIC-056`)
+
+- **Ngữ nghĩa `parallax_px` (`VK-DEPTH-01/02`):** tổng quãng dịch có dấu từ đầu (`u=0`) đến cuối (`u=1`) clip theo chuẩn `720p`, chạy cùng đồng hồ `u` với `scale_from`/`scale_to`. Trần an toàn: `|parallax_px| ≤ 24` cho `background`/`subject`, `≤ 36` cho `foreground`.
+- **Tham số mới của `depth_stack[]`:** `scale_from`/`scale_to` (`0.85..1.25`), `scale_anchor` (`[x, y]` trong `0..1`, mặc định tâm crop), `blur_px` (đơn vị chuẩn `720p`, tự scale theo chiều cao plate).
+- **Thứ tự role & clamp 2 trục (`VK-DEPTH-04/05`):** bắt buộc `background+ → subject+ → foreground*`; background clamp cả `tx` lẫn `ty`.
+- **Named profiles (`vidkit.project.impl.render_profiles`):** `smoke360p5` (`640×360@5`), `preview480p10` (`854×480@10`), `pilot720p15` (`1280×720@15`), `final1080p24` (`1920×1080@24`).
+- **Tiện ích mới:** `prepare_depth_package()` (`vidkit.assets.impl.depth_prep`) xuất đủ `bg`/`subject`/`fg`/`mask`/sheet tối+checker/report JSON; `dialogue_qc.worst_windows()` + `write_dialogue_qc_csv()` xuất top-20 cửa sổ thoại tệ nhất.

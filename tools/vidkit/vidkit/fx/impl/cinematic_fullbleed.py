@@ -186,8 +186,8 @@ class CinematicFullbleed(Layer):
                 (crop.top + ch / 2) / ih, self.depth_progress_at(t), self.master_id)
 
     def depth_offsets(self, t: float, size: tuple[int, int]) -> tuple[float, ...]:
-        """Actual per-plate horizontal offsets in output pixels."""
-        progress = self.depth_progress_at(t) if self._depth else 0.0
+        """Actual per-plate horizontal offsets in output pixels matching composite_depth (VK-DEPTH-01/02)."""
+        progress = self.camera_progress(t) - 0.5
         offsets = [layer[1] * size[1] / REFERENCE_HEIGHT * progress for layer in self._depth]
         if offsets:
             crop = self.crop_at(t, size)
