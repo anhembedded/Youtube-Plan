@@ -172,18 +172,30 @@ class StandardFrameCommand(FrameCommand):
         return image
 
     def _sheet(self, options: FrameOptions, built, ctx, times: list[float], out: Path) -> dict[float, str]:
-        """Write the frames as contact sheets: a tile is the frame times `scale`, 4 columns for a tall frame, 3 for a wide one, one row for a join; all on one page."""
+        """Write contact sheets streaming at most 60 frames per page (bounds RAM, VK-PERF-08)."""
+        if not times:
+            return {}
         fps = built.scene.composition.fps
-        frames = [(t, self._draw(options, built, ctx, t)) for t in times]
         precision = 1 if len({f"{t:.1f}" for t in times}) == len(times) else 2
-        labelled = [(label_for(t, scene_at(built.scene, t, fps), precision), image) for t, image in frames]
-        width, height = frames[0][1].size if frames else (1, 1)
-        columns = len(frames) if options.join else (4 if height > width else 3)
-        maker = GridSheetMaker(None, tile=width, columns=max(1, columns), per_sheet=max(1, len(frames)), reporter=self._reporter)
-        pages = maker.tile(labelled, out).pages
-        for page in pages:
+        per_page = len(times) if options.join else 60
+        mapping: dict[float, str] = {}
+        total_pages = (len(times) + per_page - 1) // per_page
+        for page_idx, offset in enumerate(range(0, len(times), per_page), 1):
+            chunk = times[offset:offset + per_page]
+            frames = [(t, self._draw(options, built, ctx, t)) for t in chunk]
+            width, height = frames[0][1].size
+            columns = len(frames) if options.join else (4 if height > width else 3)
+            labelled = [(label_for(t, scene_at(built.scene, t, fps), precision), img) for t, img in frames]
+            maker = GridSheetMaker(None, tile=width, columns=max(1, columns), per_sheet=max(1, len(frames)), reporter=self._reporter)
+            page = out / f"sheet_{page_idx:02d}.png"
+            maker._page(labelled).save(page)
+            self._reporter.info(f"contact sheet {page_idx}/{total_pages} saved: {page.name}")
             self._reporter.record_output("sheet", page)
-        return {t: pages[0].resolve().as_posix() for t in times} if pages else {}
+            page_str = page.resolve().as_posix()
+            for t in chunk:
+                mapping[t] = page_str
+            del frames, labelled
+        return mapping
 
 
 def run_video_frame(args: argparse.Namespace, reporter: Reporter | None = None) -> int:

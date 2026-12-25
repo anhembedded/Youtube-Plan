@@ -52,3 +52,23 @@ class TestLazyAudioFlags(unittest.TestCase):
             compose_video(project, pack, dry=True)
             m_planner.assert_not_called()
             m_meter.assert_not_called()
+
+    def test_video_frame_sheet_streams_60_frames_per_page(self):
+        import tempfile
+        from pathlib import Path
+        from types import SimpleNamespace
+        from PIL import Image
+        recorded = []
+        reporter = SimpleNamespace(info=lambda *a: None, record_output=lambda k, p: recorded.append(p.name))
+        cmd = StandardFrameCommand(None, None, reporter)
+        fake_img = Image.new("RGB", (8, 8), (20, 40, 60))
+        built = SimpleNamespace(scene=SimpleNamespace(composition=SimpleNamespace(fps=10), slots=(), scenes=()))
+        times = [float(i) for i in range(125)]
+        with tempfile.TemporaryDirectory() as tmp, \
+             mock.patch.object(StandardFrameCommand, "_draw", return_value=fake_img), \
+             mock.patch("vidkit.project.impl.video_frame_cli.scene_at", return_value="SC-1"):
+            mapping = cmd._sheet(FrameOptions(folder=Path("p"), sheet=True), built, None, times, Path(tmp))
+        self.assertEqual(recorded, ["sheet_01.png", "sheet_02.png", "sheet_03.png"])
+        self.assertTrue(mapping[0.0].endswith("sheet_01.png"))
+        self.assertTrue(mapping[60.0].endswith("sheet_02.png"))
+        self.assertTrue(mapping[124.0].endswith("sheet_03.png"))
