@@ -149,7 +149,7 @@ class StandardSceneCommand(SceneCommand):
             pack = load_pack(project, repo) if hasattr(load_pack, "mock_calls") else self._pack_loader.load(project.niche)
             sampler_name = type(make_sampler(options.accel, quality=options.quality)).__name__
             self._reporter.info(f"sampler: {sampler_name} (quality={options.quality}, size={project.width}x{project.height})")
-            built, ctx, linter = compose_video(project, pack, accel=options.accel, quality=options.quality, motion=options.motion, reporter=self._reporter)
+            built, ctx, linter = compose_video(project, pack, accel=options.accel, quality=options.quality, motion=options.motion, reporter=self._reporter, dry=False)
             findings = linter.run(built.scene)
             for f in findings:
                 self._reporter.info(f"{f.severity.upper()} {f.code} {f.scene} {f.second if f.second is None else format(f.second, '.1f')} s: {f.message}")

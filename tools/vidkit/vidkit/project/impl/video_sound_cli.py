@@ -107,7 +107,7 @@ class StandardSoundCommand(SoundCommand):
         try:
             project = self._project_loader.load(options.folder)
             pack = self._pack_loader.load(project.niche)
-            built, _, _ = compose_video(project, pack, reporter=self._reporter)
+            built, _, _ = compose_video(project, pack, reporter=self._reporter, dry=False)
             spec = built.scene_file
             rows = [(cue, kind, cue_row(cue, kind, built.seconds, self._length(cue))) for cue in built.cues for kind in [classify(cue, project, spec)]]
             mixes = self._mix(built, rows, project.output / "sound", project.name)

@@ -72,3 +72,22 @@ class TestLazyAudioFlags(unittest.TestCase):
         self.assertTrue(mapping[0.0].endswith("sheet_01.png"))
         self.assertTrue(mapping[60.0].endswith("sheet_02.png"))
         self.assertTrue(mapping[124.0].endswith("sheet_03.png"))
+
+    def test_compose_video_defaults_dry_true_and_grid_sheet_maker_streams(self):
+        import inspect
+        import tempfile
+        from pathlib import Path
+        from PIL import Image
+        from vidkit.qa import GridSheetMaker
+        self.assertTrue(inspect.signature(compose_video).parameters["dry"].default)
+        calls = []
+        class FakeGrabber:
+            def grab_many(self, path, times, width):
+                calls.append(len(times))
+                return [None if t == 2.0 else Image.new("RGB", (8, 8), (10, 20, 30)) for t in times]
+        with tempfile.TemporaryDirectory() as tmp:
+            sheets = GridSheetMaker(FakeGrabber(), tile=8, columns=2, per_sheet=2).make(
+                Path("v.mkv"), [0.0, 1.0, 2.0, 3.0, 4.0], Path(tmp))
+        self.assertEqual(calls, [2, 2, 1])
+        self.assertEqual(len(sheets.pages), 3)
+        self.assertEqual(sheets.skipped, (2.0,))

@@ -123,7 +123,7 @@ def script_readers(pack) -> tuple[MarkdownScriptVoiceReader, MarkdownPauseMarkRe
     return MarkdownScriptVoiceReader(s.heading, s.name_pattern, s.column), MarkdownPauseMarkReader(s.heading, s.name_pattern, s.column)
 
 
-def compose_video(project, pack, accel: str = "auto", quality: str = "sample", motion: MotionSettings | None = None, reporter=None, audio_planner=None, dry: bool = False):
+def compose_video(project, pack, accel: str = "auto", quality: str = "sample", motion: MotionSettings | None = None, reporter=None, audio_planner=None, dry: bool = True):
     """Wire the builder and the context for a project from the pack of its niche; returns `(built video, ctx, linter)`. The pack decides the look, the font, the cap on
     a picture file, the focus of the camera, the join, the subtitle style, the loudness and which lint rules run with which limits (VK-36).
 
@@ -248,7 +248,7 @@ class StandardBuildCommand(BuildCommand):
             zones = self._zones.zones(pack, (project.width, project.height)) if options.safe_zone else ()
             if options.audio_only and options.no_audio:
                 raise VidkitError("cannot combine --audio-only with --no-audio/--images-only", fix="choose one mode")
-            extra = {"dry": True} if options.estimate_only else ({"audio_planner": SilentAudioPlanner()} if options.no_audio else {})
+            extra = {"dry": True} if options.estimate_only else ({"dry": False, "audio_planner": SilentAudioPlanner()} if options.no_audio else {"dry": False})
             built, ctx, linter = compose_video(project, pack, accel=options.accel, quality=options.quality, motion=options.motion, reporter=self._reporter, **extra)
             phases: dict[str, float] = {}
             self._phase(phases, "scene build", watch.seconds() - t0)
