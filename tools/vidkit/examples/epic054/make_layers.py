@@ -50,12 +50,28 @@ def main() -> None:
               ("wedding", (73, 43, 32), (232, 176, 85)))
     report = {name: create_scene(name, bg, light, args.output) for name, bg, light in scenes}
     (args.output / "layer-report.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
-    sheet = Image.new("RGB", (640, 300), (30, 30, 30))
+    def checker(w: int, h: int, cell: int = 8) -> Image.Image:
+        tile = Image.new("RGB", (w, h), (196, 196, 196))
+        draw = ImageDraw.Draw(tile)
+        for y in range(0, h, cell):
+            for x in range(0, w, cell):
+                if ((x // cell) + (y // cell)) % 2:
+                    draw.rectangle((x, y, x + cell - 1, y + cell - 1), fill=(128, 128, 128))
+        return tile
+
+    cols = ("master", "bg", "subject", "subject-checker", "fg", "fg-checker")
+    sheet = Image.new("RGB", (160 * len(cols), 300), (30, 30, 30))
     for row, (name, _, _) in enumerate(scenes):
-        for col, role in enumerate(("master", "bg", "subject", "fg")):
+        for col, label in enumerate(cols):
+            role = label.split("-")[0]
             image = Image.open(args.output / f"{name}-{role}.png").convert("RGBA")
             image.thumbnail((160, 90))
-            sheet.paste(image, (col * 160, row * 100), image)
+            if label.endswith("-checker"):
+                bg_tile = checker(*image.size)
+                bg_tile.paste(image, (0, 0), image)
+                sheet.paste(bg_tile, (col * 160, row * 100))
+            else:
+                sheet.paste(image, (col * 160, row * 100), image)
     sheet.save(args.output / "layer-sheet.png")
 
 

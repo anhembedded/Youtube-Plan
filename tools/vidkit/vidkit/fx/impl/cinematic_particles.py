@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 import random
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
 
 def particle_tile(kind: str, size: tuple[int, int], count: int, seed: int, radius: tuple[float, float], blur: float) -> Image.Image:
@@ -11,7 +11,16 @@ def particle_tile(kind: str, size: tuple[int, int], count: int, seed: int, radiu
     overlay = Image.new("RGBA", (w, h))
     draw = ImageDraw.Draw(overlay)
     rng = random.Random(seed)
-    colour = (255, 95, 50) if kind == "red-glow" else (205, 225, 235) if kind == "rain" else (255, 200, 120)
+    colours = {
+        "red-glow": (255, 95, 50),
+        "rain": (205, 225, 235),
+        "mist": (215, 222, 228),
+        "candle-bokeh": (255, 205, 130),
+        "sun-dust": (255, 236, 198),
+        "dust": (238, 220, 185),
+        "warm-bokeh": (255, 182, 102),
+    }
+    colour = colours.get(kind, (255, 200, 120))
     for _ in range(count):
         x, y = rng.uniform(0, w), rng.uniform(0, h)
         r = rng.uniform(*radius)
@@ -59,9 +68,13 @@ def particle_frame(tile: Image.Image, t: float, speed: tuple[float, float], stre
     frame = tiled.transform((w, h), Image.Transform.AFFINE,
         (1, 0, ox, 0, 1, oy), Image.Resampling.BICUBIC).convert("RGBA")
     alpha = frame.getchannel("A").point(lambda a: round(a * strength))
-    mask = ImageDraw.Draw(alpha)
-    for left, top, right, bottom in exclusions:
-        mask.rectangle((round(left*w), round(top*h), round(right*w), round(bottom*h)), fill=0)
+    if exclusions:
+        cutout = Image.new("L", (w, h), 255)
+        mask = ImageDraw.Draw(cutout)
+        for left, top, right, bottom in exclusions:
+            mask.rectangle((round(left*w), round(top*h), round(right*w), round(bottom*h)), fill=0)
+        soft = cutout.filter(ImageFilter.GaussianBlur(max(1.0, min(w, h) * 0.015)))
+        alpha = ImageChops.multiply(alpha, soft)
     rgb = Image.new("RGB", (w, h))
     rgb.paste(frame.convert("RGB"), (0, 0), alpha)
     return rgb
@@ -74,5 +87,4 @@ def practical_light(frame: Image.Image, threshold: int, radius: float, strength:
     glow = Image.new("RGB", rgb.size)
     glow.paste(rgb, (0, 0), mask)
     glow = glow.filter(ImageFilter.GaussianBlur(radius)).point(lambda value: round(value * strength))
-    from PIL import ImageChops
     return ImageChops.screen(rgb, glow)

@@ -14,8 +14,8 @@ def depth_phase(crop: Crop, size: tuple[int, int], source_size: tuple[int, int])
     """Map the rendered crop to bounded parallax on a shared master clock."""
     width, height = source_size
     neutral_width = min(width, height * size[0] / size[1])
-    zoom = (neutral_width / crop.width - 1) / 0.04
-    pan = ((crop.left + crop.width / 2) / width - 0.5) / 0.03
+    zoom = (neutral_width / crop.width - 1) / 0.12
+    pan = ((crop.left + crop.width / 2) / width - 0.5) / 0.10
     return max(-1.0, min(1.0, zoom + pan))
 
 

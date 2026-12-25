@@ -36,6 +36,25 @@ def _difference(after, before):
     return tuple(a - b for a, b in zip(after, before))
 
 
+def _same_master(left, right):
+    return (left.master_id == right.master_id if left.master_id and right.master_id
+            else left.picture_identity is right.picture_identity)
+
+
+def _mid_clip_reversals(camera, duration, size, samples=5):
+    if samples < 2 or duration <= 0:
+        return ()
+    pts = [_transform(camera, duration * i / samples, size) for i in range(samples + 1)]
+    hits = []
+    for axis, name in enumerate(("zoom", "focal_x", "focal_y")):
+        diffs = [pts[i + 1][axis] - pts[i][axis] for i in range(samples)]
+        pos = any(d > 1e-6 for d in diffs)
+        neg = any(d < -1e-6 for d in diffs)
+        if pos and neg:
+            hits.append(name)
+    return tuple(hits)
+
+
 def _problems(left, right, boundary, right_duration, size, step):
     end = _transform(left, boundary, size)
     start = _transform(right, 0.0, size)
@@ -47,17 +66,92 @@ def _problems(left, right, boundary, right_duration, size, step):
     travel_right = _difference(_transform(right, right_duration, size), start)
     if any(a * b < 0 and min(abs(a), abs(b)) > 1e-6 for a, b in zip(travel_left, travel_right)):
         yield "camera reverses at the cut"
+    mid = _mid_clip_reversals(right, right_duration, size)
+    if mid:
+        yield f"camera reverses mid-clip on {', '.join(mid)}"
     depth_end = left.depth_offsets(boundary, size)
     depth_start = right.depth_offsets(0.0, size)
     if len(depth_end) != len(depth_start) or any(abs(x) > size[0] * 0.001
                                                 for x in _difference(depth_start, depth_end)):
         yield "depth plate position jumps at the cut"
+    elif depth_end:
+        d_before = _difference(depth_end, left.depth_offsets(boundary - step, size))
+        d_after = _difference(right.depth_offsets(step, size), depth_start)
+        if any(a * b < 0 and min(abs(a), abs(b)) > 1e-4 for a, b in zip(d_before, d_after)):
+            yield "depth parallax reverses at the cut"
     if any(abs(x) / step > 0.005 for x in _difference(after, before)):
         yield "camera speed changes by more than 0.005 per second"
 
 
+def _sample_transforms(video: SequentialScene, cameras) -> list[dict]:
+    fps, size = video.composition.fps, video.composition.size
+    samples = []
+    for index, camera in enumerate(cameras):
+        if camera is None:
+            continue
+        slot = video.slots[index]
+        dur = slot.frames / fps
+        for frac in (0.0, 0.5, 1.0):
+            t_local = dur * frac
+            z, fx, fy = _transform(camera, t_local, size)
+            samples.append({
+                "scene": video.scenes[index].name, "time": round(slot.start / fps + t_local, 4),
+                "scale": round(z, 6), "focal_x": round(fx, 6), "focal_y": round(fy, 6),
+                "depth_offsets": [round(v, 3) for v in camera.depth_offsets(t_local, size)],
+            })
+    return samples
+
+
+def _boundary_issues(video: SequentialScene, cameras) -> tuple[list[dict], int, int, float]:
+    fps, size = video.composition.fps, video.composition.size
+    issues, reversals, boundary_jumps, max_jump = [], 0, 0, 0.0
+    for index, camera in enumerate(cameras):
+        if camera is None:
+            continue
+        slot = video.slots[index]
+        mid = _mid_clip_reversals(camera, slot.frames / fps, size)
+        if mid:
+            reversals += 1
+            issues.append({"scene": video.scenes[index].name, "second": round(slot.start / fps, 4),
+                           "declared": bool(camera.continuity), "problems": [f"camera reverses mid-clip on {', '.join(mid)}"]})
+    for index, (left, right) in enumerate(zip(cameras, cameras[1:])):
+        if not left or not right:
+            continue
+        declared = bool(left.continuity and left.continuity == right.continuity)
+        same = _same_master(left, right)
+        if not declared and not same:
+            continue
+        slot, boundary = video.slots[index], video.slots[index].frames / fps
+        if declared and not same:
+            problems = ["the continuation changes its master picture"]
+        elif declared and video.joins[index].frames:
+            problems = ["the continuation uses an overlapping transition"]
+        else:
+            problems = list(_problems(left, right, boundary, video.slots[index + 1].frames / fps, size, 1 / fps))
+            if same:
+                max_jump = max(max_jump, max(abs(x) for x in _difference(_transform(right, 0.0, size), _transform(left, boundary, size))))
+        if problems:
+            reversals += int(any("reverses" in p for p in problems))
+            boundary_jumps += int(any("jumps" in p for p in problems))
+            issues.append({"scene": video.scenes[index + 1].name, "second": round((slot.start + slot.frames) / fps, 4),
+                           "declared": declared, "problems": problems})
+    return issues, reversals, boundary_jumps, round(max_jump, 6)
+
+
+def continuity_report(video: SequentialScene) -> dict:
+    """Return structured transform/depth continuity samples and violation counts."""
+    cameras = [_camera(scene) for scene in video.scenes]
+    issues, reversals, boundary_jumps, max_jump = _boundary_issues(video, cameras)
+    return {"samples": _sample_transforms(video, cameras), "issues": issues,
+            "reversals": reversals, "boundary_jumps": boundary_jumps, "max_jump": max_jump}
+
+
 def check_cinematic_continuity(video: SequentialScene) -> None:
-    """Reject mismatched direct cuts within an explicitly declared group."""
+    """Reject mismatched direct cuts within explicitly declared continuity groups.
+
+    Legacy timelines without `camera.continuity` remain buildable; use
+    `continuity_report()` to audit undeclared same-master pairs and mid-clip reversals.
+    """
     cameras = [_camera(scene) for scene in video.scenes]
     fps = video.composition.fps
     for index, (left, right) in enumerate(zip(cameras, cameras[1:])):
@@ -65,9 +159,7 @@ def check_cinematic_continuity(video: SequentialScene) -> None:
             continue
         slot = video.slots[index]
         boundary = slot.frames / fps
-        same_master = (left.master_id == right.master_id if left.master_id and right.master_id
-                       else left.picture_identity is right.picture_identity)
-        if not same_master:
+        if not _same_master(left, right):
             problems = ["the continuation changes its master picture"]
         elif video.joins[index].frames:
             problems = ["the continuation uses an overlapping transition"]

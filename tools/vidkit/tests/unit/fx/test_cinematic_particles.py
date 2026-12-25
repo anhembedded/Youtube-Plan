@@ -25,3 +25,11 @@ class TestCinematicParticles(unittest.TestCase):
         result = practical_light(frame, 180, 3, 0.4)
         self.assertGreater(result.getpixel((28, 32))[0], 10)
         self.assertEqual(result.getpixel((0, 0)), (10, 10, 10))
+
+    def test_preset_colours_differ_between_warm_and_rain(self):
+        warm = particle_tile("warm-bokeh", (64, 64), 12, 3, (4, 6), 0)
+        rain = particle_tile("rain", (64, 64), 12, 3, (4, 6), 0)
+        warm_px = next(p for p in warm.getdata() if p[3] > 0)
+        rain_px = next(p for p in rain.getdata() if p[3] > 0)
+        self.assertGreater(warm_px[0], warm_px[2])
+        self.assertGreater(rain_px[2], rain_px[0])

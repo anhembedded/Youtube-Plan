@@ -50,6 +50,7 @@ gantt
 | 2026-12-25 | Scaffold | Đã lập 10 task từ phân tích spec. A là bước tiếp theo. |
 | 2026-12-25 | Handover + Bug report §11 | Nhận bàn giao mã nguồn dở dang; bổ sung `BUG-25D-01`, `BUG-CAM-01`, `BUG-FX-01`, `BUG-AUD-01`, `BUG-QC-01` từ SRC-692 §11 vào epic và commit mốc WIP lên `main` (`f67990eb`). |
 | 2026-12-25 | Independent reviews A–G + blocker fixes | Chạy 4 subagent rà độc lập (`A–B`, `C–D`, `E–F`, `G`); đóng `EPIC-054A`/`054B` (`2/10`) sau khi vá `Baseline.md`/`Design.md`; sửa các blocker `FilePicture.resolve()`, `depth_stack: null`, unwrap `_inner`, `RGBa` particle blur, `BICUBIC` seam, `alimiter <= -1.5 dBTP`, `:.6f`, `background_fill` dilate/`__all__`, và giới hạn 40 dòng `make()` (`126/126` test xanh). |
+| 2026-12-25 | Wave 2 fixes + benchmark + Round-2 review | Bổ sung `continuity_report()`, `_mid_clip_reversals`, màu preset + feathered exclusion, `_sfx.wav`/`voice_over_bgm_db`/`SOUND-PEAK`, `layer-sheet.png` nền tối + checkerboard, [Benchmark-and-Test150.md](../../../Docs/Evidence/EPIC-054/Benchmark-and-Test150.md) (`−14.0 LUFS` / `−2.0 dBTP`); rà độc lập lượt 2 bắt hồi quy 96 cặp `VP-906_vi` và đã sửa + thêm test regression (`29/29` xanh). |
 
 ## 4. Blockers and dependencies
 

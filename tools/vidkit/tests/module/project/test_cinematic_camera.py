@@ -4,7 +4,7 @@ import unittest
 from tests.fakes.doubles import make_ctx
 from tests.module.project.test_comic_factories import scope
 from vidkit.core import Composition, LinearEasing, PillowFrameBlender, VidkitError
-from vidkit.project.impl.cinematic_continuity import check_cinematic_continuity
+from vidkit.project.impl.cinematic_continuity import check_cinematic_continuity, continuity_report
 from vidkit.project.impl.cinematic_factory import CinematicFullbleedFactory
 from vidkit.scene import Crossfade, Join, LayeredScene, SequentialScene, Slot
 
@@ -48,3 +48,14 @@ class TestCinematicCamera(unittest.TestCase):
         second = make_layer(1.05, 1.04, focal=0.5, pan=0.02, group="master")
         with self.assertRaisesRegex(VidkitError, "crop jumps.*reverses"):
             check_cinematic_continuity(sequence(first, second))
+
+    def test_legacy_undeclared_same_master_dissolve_allowed_but_reported(self):
+        first = make_layer(1.06, 1.015, focal=0.5, pan=0.0, group="")
+        second = make_layer(1.0, 1.055, focal=0.5, pan=0.0, group="")
+        video = sequence(first, second, Join(15, Crossfade(PillowFrameBlender())))
+        # Legacy invariant: undeclared dissolves on VP-906 must still build without raising.
+        check_cinematic_continuity(video)
+        report = continuity_report(video)
+        self.assertGreaterEqual(report["reversals"], 1)
+        self.assertGreaterEqual(report["boundary_jumps"], 1)
+        self.assertGreater(report["max_jump"], 0.01)
