@@ -45,6 +45,7 @@ def add_frame_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--sheet", action="store_true", help="write contact sheets (sheet_01.png ...) instead of one PNG per frame; each tile shows its second and scene")
     parser.add_argument("--info", action="store_true", help="also give, for each second, the scene, the layers shown with box, text and place in the scene file, and the subtitle (JSON key `frames`)")
     parser.add_argument("--no-image", dest="no_image", action="store_true", help="with --info: draw no PNG, only the data")
+    parser.add_argument("--with-audio", dest="with_audio", action="store_true", help="plan/measure audio cues (default: skipped for fast image review)")
     parser.add_argument("--max-frames", dest="max_frames", type=int, default=60, help="most frames one command draws (default 60; a guard against a mistyped step)")
     add_acceleration_argument(parser)
     add_motion_arguments(parser, trims=False)
@@ -85,7 +86,7 @@ class StandardFrameCommand(FrameCommand):
     def _build(self, options: FrameOptions, project, repo: Path):
         """The built video and its context for `project`; footage is drawn as still pictures."""
         pack = load_pack(project, repo) if hasattr(load_pack, "mock_calls") else self._pack_loader.load(project.niche)
-        built, ctx, _ = compose_video(project, pack, accel=options.accel, motion=options.motion, reporter=self._reporter)
+        built, ctx, _ = compose_video(project, pack, accel=options.accel, motion=options.motion, reporter=self._reporter, dry=not options.with_audio)
         for placed in built.scene.placed_layers():
             for clip in placed.layer.footage_clips():
                 if hasattr(clip, "still_only"):
@@ -206,6 +207,7 @@ def run_video_frame(args: argparse.Namespace, reporter: Reporter | None = None) 
         max_frames=getattr(args, "max_frames", 60),
         info=getattr(args, "info", False),
         no_image=getattr(args, "no_image", False),
+        with_audio=getattr(args, "with_audio", False),
         out=getattr(args, "out", None),
         repo=getattr(args, "repo", None),
         accel=getattr(args, "accel", "auto"),

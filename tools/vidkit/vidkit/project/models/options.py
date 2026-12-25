@@ -44,6 +44,7 @@ class BuildOptions:
     draft_fps: int | None = None       # frames a second of a draft build (`--draft-fps`, VK-179)
     safe_zone: bool = False            # paint the safe-zone strips on the video (`--safe-zone`, VK-182)
     audio_only: bool = False
+    no_audio: bool = False
     estimate_only: bool = False
     motion: MotionSettings = field(default_factory=MotionSettings)
     scene_cache: str = "off"
@@ -154,6 +155,7 @@ class FrameOptions:
     max_frames: int = 60
     info: bool = False
     no_image: bool = False
+    with_audio: bool = False
 
 
 @dataclass(frozen=True)

@@ -38,6 +38,7 @@ from .render_adapters import (
     render_profile, resolve_gl, scaled_project,
 )
 from .sequential_motion_preparer import SequentialMotionPreparer
+from .silent_audio_planner import SilentAudioPlanner
 from .json_niche_pack_loader import JsonNichePackLoader
 from .jsonl_run_history import JsonlRunHistory
 from .json_project_loader import JsonProjectLoader
@@ -76,6 +77,7 @@ def add_build_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
     parser.add_argument("--lint-only", action="store_true", help="build the scenes and lint them without rendering")
     parser.add_argument("--audio-only", action="store_true", help="re-mix audio and remux it, with the subtitle track, onto the existing MKV without re-rendering video frames")
+    parser.add_argument("--no-audio", "--images-only", dest="no_audio", action="store_true", help="skip audio planning and mixing for fast draft/image review")
     parser.add_argument("--estimate-only", action="store_true", help="print how long the build would take and stop: no motion is rendered and no file is written")
     parser.add_argument("--scene-cache", choices=("off", "on"), default="off", help="draw only the scenes that changed and read the others from build/cache/scenes (D-205)")
     parser.add_argument("--scene-cache-gb", type=positive_gb, default=8.0, help="the most the scene cache may hold, in GiB (the oldest segments go first)")
@@ -134,11 +136,11 @@ def compose_video(project, pack, accel: str = "auto", quality: str = "sample", m
     scenes = ProjectSceneBuilder(ImageStore(pack.assets.max_image_bytes), standard_layer_registry(pack.theme, _map_source(project)), standard_transition_registry(), make_sampler(accel, quality=quality),
                                  make_blender(accel), PlannedCameraFactory(FocusCropPlanner(pack.focus_height, project.height), SmoothStep()), CumulativeBoundary(), pack,
                                  PolicyMapChecker(pack.map), FfmpegFootageSource(Path(project.folder) / "build" / "footage"), cache)
-    planner = ProjectAudioPlanner(FfmpegLevelMeter(), pack)
+    planner = SilentAudioPlanner() if (dry and audio_planner is None) else (audio_planner or ProjectAudioPlanner(FfmpegLevelMeter(), pack))
     if not project.timeline:
         raise VidkitError(f"the project {project.folder} has no `timeline.json`: the `scenes.json` path was removed (D-213)", file=str(project.folder / "project.json"),
                           fix="write `inputs.timeline` in project.json and build from a timeline (docs/TUTORIAL.md §5c); the last version that built `scenes.json` is commit f1d9635")
-    built = timeline_builder(scenes, audio_planner or planner, pack, dry, portrait=getattr(project, "height", 0) > getattr(project, "width", 0)).build(project)
+    built = timeline_builder(scenes, planner, pack, dry, portrait=getattr(project, "height", 0) > getattr(project, "width", 0)).build(project)
     return replace(built, motion_cache=cache), ctx, RuleLinter(lint_rules(pack, ctx, built.origins, built.motion_texts))
 
 
@@ -244,7 +246,10 @@ class StandardBuildCommand(BuildCommand):
             self._reporter.info(f"sampler: {sampler_name} (quality={options.quality}, size={project.width}x{project.height})")
             pack = self._pack_loader.load(project.niche)
             zones = self._zones.zones(pack, (project.width, project.height)) if options.safe_zone else ()
-            built, ctx, linter = compose_video(project, pack, accel=options.accel, quality=options.quality, motion=options.motion, reporter=self._reporter, **({"dry": True} if options.estimate_only else {}))
+            if options.audio_only and options.no_audio:
+                raise VidkitError("cannot combine --audio-only with --no-audio/--images-only", fix="choose one mode")
+            extra = {"dry": True} if options.estimate_only else ({"audio_planner": SilentAudioPlanner()} if options.no_audio else {})
+            built, ctx, linter = compose_video(project, pack, accel=options.accel, quality=options.quality, motion=options.motion, reporter=self._reporter, **extra)
             phases: dict[str, float] = {}
             self._phase(phases, "scene build", watch.seconds() - t0)
             t1 = watch.seconds()
@@ -295,8 +300,12 @@ class StandardBuildCommand(BuildCommand):
         if options.audio_only:
             files.check_audio_only(video)
         t2 = watch.seconds()
-        track = self._sound_mixer.mix(built.cues, built.seconds, out / f"{project.name}{suffix}_mix.wav", built.loudness)
-        self._phase(phases, "audio mix", watch.seconds() - t2)
+        if options.no_audio:
+            track = None
+            self._reporter.info("phase audio mix: skipped (--no-audio)")
+        else:
+            track = self._sound_mixer.mix(built.cues, built.seconds, out / f"{project.name}{suffix}_mix.wav", built.loudness)
+            self._phase(phases, "audio mix", watch.seconds() - t2)
         try:
             if not options.audio_only:                     # the old video is overwritten from here on
                 files.invalidate()
@@ -308,7 +317,7 @@ class StandardBuildCommand(BuildCommand):
             self._reporter.info("subtitles: N/A - no speech")
         else:
             self._reporter.record_output("subtitles", files.srt)
-        code = self._check_output(video, built.scene.composition, watch.seconds(), t_start, watch, files, phases)
+        code = self._check_output(video, built.scene.composition, watch.seconds(), t_start, watch, files, phases, expect_audio=not options.no_audio)
         try:
             self._remember(options, project, built, codec, phases or {})
         except OSError as e:                        # the video is built and checked: a history that cannot be written does not fail it
@@ -323,8 +332,8 @@ class StandardBuildCommand(BuildCommand):
             self._reporter.record_row(r.id, r.check, r.value, r.verdict)
         return any(r.verdict == "FLAG" for r in rows)
 
-    def _check_output(self, video: Path, comp, t4: float, t_start: float, watch: MonotonicStopwatch, files: BuildDeliveryFiles, phases: dict[str, float] | None = None) -> int:
-        problems = ProbeFactsChecker(self._probe).check(video, comp)
+    def _check_output(self, video: Path, comp, t4: float, t_start: float, watch: MonotonicStopwatch, files: BuildDeliveryFiles, phases: dict[str, float] | None = None, expect_audio: bool = True) -> int:
+        problems = ProbeFactsChecker(self._probe, expect_audio=expect_audio).check(video, comp)
         failed = self._delivery_findings(video, files)
         self._phase(phases, "file probe checks", watch.seconds() - t4)
         self._reporter.info(f"video-build total: {watch.seconds() - t_start:.2f} s")
@@ -373,6 +382,7 @@ def run_video_build(args: argparse.Namespace, workers: int | None = None, report
         safe_zone=getattr(args, "safe_zone", False),
         motion=motion_settings(args),
         audio_only=getattr(args, "audio_only", False),
+        no_audio=getattr(args, "no_audio", False),
         estimate_only=getattr(args, "estimate_only", False),
         scene_cache=getattr(args, "scene_cache", "off"),
         scene_cache_gb=getattr(args, "scene_cache_gb", 8.0),
