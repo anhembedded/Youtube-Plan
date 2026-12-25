@@ -139,7 +139,7 @@ class TestTimelineProject(unittest.TestCase):
             root = Path(tmp) / "sample"
             folder = make_project(root)
             project = JsonProjectLoader(root).load(folder)
-            built, _, _ = compose_video(project, JsonNichePackLoader(root).load(project.niche), quality="preview")
+            built, _, _ = compose_video(project, JsonNichePackLoader(root).load(project.niche), quality="preview", dry=False)
             self.assertEqual(built.scene.scene_names, ("SC-V1", "SC-V2"))
             self.assertEqual(built.voice.name, "timeline_voice.wav")
             self.assertEqual(len(built.cues) >= 1 and built.cues[0].path, built.voice)
@@ -176,13 +176,13 @@ class TestTimelineProject(unittest.TestCase):
             project.subtitles.write_text("old", encoding="utf-8")
             pack = JsonNichePackLoader(root).load(project.niche)
             with self.assertRaises(VidkitError) as cm:
-                compose_video(project, pack, quality="preview")
+                compose_video(project, pack, quality="preview", dry=False)
             self.assertTrue(cm.exception.fix)
             self.assertFalse(project.subtitles.exists())
             data["tracks"] = [t for t in data["tracks"] if t["kind"] != "voice"]
             (folder / "timeline.json").write_text(json.dumps(data), encoding="utf-8")
             with self.assertRaises(VidkitError) as cm:
-                compose_video(project, pack, quality="preview")
+                compose_video(project, pack, quality="preview", dry=False)
             self.assertIn("voice", str(cm.exception))
 
 

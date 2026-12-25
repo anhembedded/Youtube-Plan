@@ -89,5 +89,5 @@ class TestLazyAudioFlags(unittest.TestCase):
             sheets = GridSheetMaker(FakeGrabber(), tile=8, columns=2, per_sheet=2).make(
                 Path("v.mkv"), [0.0, 1.0, 2.0, 3.0, 4.0], Path(tmp))
         self.assertEqual(calls, [2, 2, 1])
-        self.assertEqual(len(sheets.pages), 3)
+        self.assertEqual(len(sheets.pages), 2)
         self.assertEqual(sheets.skipped, (2.0,))

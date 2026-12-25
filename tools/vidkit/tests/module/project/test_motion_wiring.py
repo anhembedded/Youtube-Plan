@@ -55,7 +55,7 @@ class TestCommandWiring(unittest.TestCase):
         self.project = _Project(self.folder)
         self.seen, self.preparer = {}, _Preparer()
 
-    def compose(self, project, _pack, accel="auto", quality="sample", motion=None, reporter=None):
+    def compose(self, project, _pack, accel="auto", quality="sample", motion=None, reporter=None, **kw):
         built = SimpleNamespace(scene=SimpleNamespace(composition=Composition(project.width, project.height, project.fps, 1.0)), cues=(), seconds=1.0, loudness=None, subtitle_setup=())
         return built, SimpleNamespace(), SimpleNamespace(run=lambda _s: ())
 

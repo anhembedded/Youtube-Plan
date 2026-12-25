@@ -16,9 +16,9 @@ class TestOptionsForwarding(unittest.TestCase):
         build_fields = {f.name: f.type for f in dataclasses.fields(BuildOptions)}
         make_fields = {f.name: f.type for f in dataclasses.fields(MakeOptions)}
 
-        # Every field in BuildOptions except command-specific 'lint_only' must exist on MakeOptions
+        # Every field in BuildOptions except command-specific 'lint_only'/'no_audio' must exist on MakeOptions
         for name in build_fields:
-            if name == "lint_only":
+            if name in ("lint_only", "no_audio"):
                 continue
             self.assertIn(name, make_fields, f"MakeOptions is missing field '{name}' from BuildOptions")
 

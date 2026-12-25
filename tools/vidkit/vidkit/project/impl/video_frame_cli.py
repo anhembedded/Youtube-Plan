@@ -187,8 +187,14 @@ class StandardFrameCommand(FrameCommand):
             columns = len(frames) if options.join else (4 if height > width else 3)
             labelled = [(label_for(t, scene_at(built.scene, t, fps), precision), img) for t, img in frames]
             maker = GridSheetMaker(None, tile=width, columns=max(1, columns), per_sheet=max(1, len(frames)), reporter=self._reporter)
-            page = out / f"sheet_{page_idx:02d}.png"
-            maker._page(labelled).save(page)
+            pages = maker.tile(labelled, out).pages
+            if not pages:
+                continue
+            page = pages[0]
+            if page_idx > 1:
+                target = out / f"sheet_{page_idx:02d}.png"
+                page.replace(target)
+                page = target
             self._reporter.info(f"contact sheet {page_idx}/{total_pages} saved: {page.name}")
             self._reporter.record_output("sheet", page)
             page_str = page.resolve().as_posix()

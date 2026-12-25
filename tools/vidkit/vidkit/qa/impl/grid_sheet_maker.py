@@ -28,25 +28,29 @@ class GridSheetMaker(SheetMaker):
         self._grabber, self.tile_width, self.columns, self.per_sheet, self._reporter = grabber, tile, columns, per_sheet, reporter
 
     def make(self, path: Path, times: Sequence[float], out: Path) -> Sheets:
-        """Grab and write frames ``per_sheet`` at a time so RAM stays bounded."""
+        """Grab and write frames ``per_sheet`` valid tiles at a time so RAM stays bounded."""
         out = Path(out)
         out.mkdir(parents=True, exist_ok=True)
-        pages, skipped = [], []
-        total_pages = (len(times) + self.per_sheet - 1) // self.per_sheet if times else 0
-        page_idx = 0
+        pages, skipped, buffer = [], [], []
+        def flush() -> None:
+            page_idx = len(pages) + 1
+            page = out / f"sheet_{page_idx:02d}.png"
+            self._page(buffer).save(page)
+            pages.append(page)
+            buffer.clear()
+            if self._reporter:
+                self._reporter.info(f"contact sheet {page_idx} saved: {page.name}")
         for k in range(0, len(times), self.per_sheet):
             chunk = times[k:k + self.per_sheet]
-            grabbed = list(zip(chunk, self._grabber.grab_many(path, chunk, self.tile_width)))
-            labelled = [(f"{t:.1f}s", image) for t, image in grabbed if image is not None]
-            skipped.extend(t for t, image in grabbed if image is None)
-            if not labelled:
-                continue
-            page_idx += 1
-            page = out / f"sheet_{page_idx:02d}.png"
-            self._page(labelled).save(page)
-            pages.append(page)
-            if self._reporter:
-                self._reporter.info(f"contact sheet {page_idx}/{total_pages} saved: {page.name}")
+            for t, image in zip(chunk, self._grabber.grab_many(path, chunk, self.tile_width)):
+                if image is None:
+                    skipped.append(t)
+                    continue
+                buffer.append((f"{t:.1f}s", image))
+                if len(buffer) >= self.per_sheet:
+                    flush()
+        if buffer:
+            flush()
         return Sheets(tuple(pages), tuple(skipped))
 
     def tile(self, frames: Sequence[tuple[str, Image.Image]], out: Path) -> Sheets:
