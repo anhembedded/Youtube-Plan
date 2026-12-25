@@ -124,6 +124,7 @@ class SoundOptions:
     repo: Path | None = None
     under_margin_db: float | None = None
     stems: bool = False
+    dialogue_qc: bool = False
 
 
 @dataclass(frozen=True)

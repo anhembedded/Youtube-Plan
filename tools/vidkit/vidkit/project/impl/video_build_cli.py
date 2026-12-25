@@ -70,6 +70,7 @@ def add_build_arguments(parser: argparse.ArgumentParser) -> None:
     add_acceleration_argument(parser)
     add_draft_scale_argument(parser)
     add_draft_fps_argument(parser)
+    parser.add_argument("--profile", choices=("smoke360p5", "preview480p10", "pilot720p15", "final1080p24"), default=None, help="named render profile overriding size, fps and encoder preset together")
     add_safe_zone_argument(parser)
     parser.add_argument("--workers", type=int, default=None, help="how many frames to draw at once (default: the processor cores this machine offers)")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
@@ -335,6 +336,20 @@ class StandardBuildCommand(BuildCommand):
         return 1 if failed or any(p.severity == "error" for p in problems) else 0
 
 
+def _apply_profile(args: argparse.Namespace) -> tuple[str, float, int | None]:
+    quality = getattr(args, "quality", "sample")
+    draft_scale = getattr(args, "draft_scale", 1.0)
+    draft_fps = getattr(args, "draft_fps", None)
+    profile_name = getattr(args, "profile", None)
+    if not profile_name:
+        return quality, draft_scale, draft_fps
+    from .render_profiles import resolve_render_profile
+    prof = resolve_render_profile(profile_name)
+    if prof["preset"] == "medium":
+        return "final", 1.0, None
+    return "sample", prof["size"][1] / (360.0 * 3.0), prof["fps"]
+
+
 def run_video_build(args: argparse.Namespace, workers: int | None = None, reporter=None) -> int:
     """Build the video of the project, lint it, render it with its sound and check the file; return the exit code.
 
@@ -344,16 +359,17 @@ def run_video_build(args: argparse.Namespace, workers: int | None = None, report
     from .command_wiring import CommandWiring
     from ..models.options import BuildOptions
     repo = getattr(args, "repo", None)
+    quality, draft_scale, draft_fps = _apply_profile(args)
     opts = BuildOptions(
         folder=args.folder,
-        quality=getattr(args, "quality", "sample"),
+        quality=quality,
         encoder=getattr(args, "encoder", "auto"),
         accel=getattr(args, "accel", "auto"),
         workers=workers if workers is not None else getattr(args, "workers", None),
         repo=repo,
         lint_only=getattr(args, "lint_only", False),
-        draft_scale=getattr(args, "draft_scale", 1.0),
-        draft_fps=getattr(args, "draft_fps", None),
+        draft_scale=draft_scale,
+        draft_fps=draft_fps,
         safe_zone=getattr(args, "safe_zone", False),
         motion=motion_settings(args),
         audio_only=getattr(args, "audio_only", False),

@@ -56,7 +56,11 @@ def _suggested_stack(stem: str, has_fg: bool) -> list[dict]:
 
 def prepare_depth_package(master_path: Path, mask_path: Path, out_dir: Path,
                           fill_method: str = "blur-fill", fg_mask_path: Path | None = None) -> dict:
-    """Emit aligned bg/subject/fg PNGs, mask, dark+checker sheet, report and suggested depth_stack."""
+    """Emit aligned bg/subject/fg PNGs, mask, dark+checker sheet, report and suggested depth_stack.
+
+    >>> prepare_depth_package.__name__
+    'prepare_depth_package'
+    """
     out_dir.mkdir(parents=True, exist_ok=True)
     stem = master_path.stem
     master = Image.open(master_path).convert("RGB")

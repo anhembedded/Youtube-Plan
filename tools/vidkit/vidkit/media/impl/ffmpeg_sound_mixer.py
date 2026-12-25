@@ -26,44 +26,60 @@ class FfmpegSoundMixer(SoundMixer):
         self.executable, self._rate = ffmpeg, rate
 
     @staticmethod
-    def command(exe: str, cues: Sequence[SoundCue], seconds: float, out: Path, rate: int = 48000, loudness: Loudness | None = None, include_voice: bool = True, sidechain: tuple[float, float, int, int] = (0.03, 3.0, 25, 400)) -> list[str]:
-        """The ffmpeg argument list (pure; paths are written with `/`)."""
-        cmd = [exe, "-y", "-loglevel", "error", "-f", "lavfi", "-t", f"{seconds:.6f}", "-i", f"anullsrc=r={rate}:cl=stereo"]
-        parts = []
-        voice_ks = [k for k, c in enumerate(cues, 1) if c.kind == "voice"]
-        bgm_ks = [k for k, c in enumerate(cues, 1) if c.kind == "bgm"]
-        duck = bool(voice_ks) and bool(bgm_ks)   # music rides up in pauses, ducks under speech
+    def _cue_chain(cues: Sequence[SoundCue], rate: int, duck: bool) -> tuple[list[str], list[str]]:
+        inputs, parts = [], []
         for k, cue in enumerate(cues, 1):
-            cmd += ["-i", cue.path.as_posix()]
+            inputs += ["-i", cue.path.as_posix()]
             ms = round(cue.start * 1000)
             loop = "aloop=loop=-1:size=2147483647," if cue.loop else ""
             cut = f"atrim=start={cue.clip[0]:.6f}:end={cue.clip[1]:.6f},asetpts=PTS-STARTPTS," if cue.clip else ""
             tempo = f"atempo={cue.speed:g}," if cue.speed != 1.0 else ""
             fit = FfmpegSoundMixer.fit(cue)
-            out_label = f"v{k}" if duck and cue.kind == "voice" else f"b{k}" if duck and cue.kind == "bgm" else f"c{k}"
-            parts.append(f"[{k}:a]aformat=sample_rates={rate}:channel_layouts=stereo,{cut}{tempo}{loop}{fit}volume={cue.gain_db:g}dB,adelay={ms}|{ms}[{out_label}]")
+            label = f"v{k}" if duck and cue.kind == "voice" else f"b{k}" if duck and cue.kind == "bgm" else f"c{k}"
+            parts.append(f"[{k}:a]aformat=sample_rates={rate}:channel_layouts=stereo,{cut}{tempo}{loop}{fit}volume={cue.gain_db:g}dB,adelay={ms}|{ms}[{label}]")
+        return inputs, parts
+
+    @staticmethod
+    def _duck_chain(voice_ks: list[int], bgm_ks: list[int], seconds: float, sidechain: tuple[float, float, int, int]) -> list[str]:
+        parts = [f"[v{k}]asplit=2[c{k}][control{k}]" for k in voice_ks]
+        voices = "".join(f"[control{k}]" for k in voice_ks)
+        splits = "".join(f"[vs{n}]" for n in range(len(bgm_ks)))
+        parts.append(f"{voices}amix=inputs={len(voice_ks)}:normalize=0:duration=longest,"
+                     f"apad=whole_dur={seconds:.6f},asplit={len(bgm_ks)}{splits}")
+        thr, ratio, attack, release = sidechain
+        for n, k in enumerate(bgm_ks):
+            parts.append(f"[b{k}][vs{n}]sidechaincompress=threshold={thr:g}:ratio={ratio:g}:attack={attack}:release={release}:makeup=1:detection=rms[c{k}]")
+        return parts
+
+    @staticmethod
+    def _loudnorm_chain(loudness: Loudness, rate: int, measured: dict | None = None) -> str:
+        ceiling_db = min(loudness.true_peak_db, -1.5)
+        limit = 10.0 ** (ceiling_db / 20.0)
+        ln = f"loudnorm=I={loudness.lufs:g}:TP={ceiling_db:g}:LRA=11"
+        if measured:
+            ln += (f":measured_I={measured['input_i']}:measured_TP={measured['input_tp']}"
+                   f":measured_LRA={measured['input_lra']}:measured_thresh={measured['input_thresh']}"
+                   f":offset={measured['target_offset']}:linear=true")
+        # Run alimiter before downsampling (192 kHz oversampled) to cap inter-sample true peak.
+        return f"[x]{ln},alimiter=limit={limit:.4f}:level=disabled,aresample={rate}[m]"
+
+    @staticmethod
+    def command(exe: str, cues: Sequence[SoundCue], seconds: float, out: Path, rate: int = 48000, loudness: Loudness | None = None, include_voice: bool = True, sidechain: tuple[float, float, int, int] = (0.03, 3.0, 25, 400), measured: dict | None = None) -> list[str]:
+        """The ffmpeg argument list (pure; paths are written with `/`)."""
+        voice_ks = [k for k, c in enumerate(cues, 1) if c.kind == "voice"]
+        bgm_ks = [k for k, c in enumerate(cues, 1) if c.kind == "bgm"]
+        duck = bool(voice_ks) and bool(bgm_ks)
+        inputs, parts = FfmpegSoundMixer._cue_chain(cues, rate, duck)
+        cmd = [exe, "-y", "-loglevel", "error", "-f", "lavfi", "-t", f"{seconds:.6f}", "-i", f"anullsrc=r={rate}:cl=stereo"] + inputs
         if duck:
-            for k in voice_ks:
-                parts.append(f"[v{k}]asplit=2[c{k}][control{k}]")
-            voices = "".join(f"[control{k}]" for k in voice_ks)
-            splits = "".join(f"[vs{n}]" for n in range(len(bgm_ks)))
-            parts.append(f"{voices}amix=inputs={len(voice_ks)}:normalize=0:duration=longest,"
-                         f"apad=whole_dur={seconds:.6f},asplit={len(bgm_ks)}{splits}")
-            thr, ratio, attack, release = sidechain
-            for n, k in enumerate(bgm_ks):
-                # Default ~6 dB ducking at narration level (RMS -20 dBFS over
-                # -30 dB threshold at ratio 3); configurable via `sidechain`.
-                parts.append(f"[b{k}][vs{n}]sidechaincompress=threshold={thr:g}:ratio={ratio:g}:attack={attack}:release={release}:makeup=1:detection=rms[c{k}]")
+            parts.extend(FfmpegSoundMixer._duck_chain(voice_ks, bgm_ks, seconds, sidechain))
         output_ks = [k for k, cue in enumerate(cues, 1) if include_voice or cue.kind != "voice"]
         if not include_voice:
             parts.extend(f"[c{k}]anullsink" for k in voice_ks)
         labels = "[0:a]" + "".join(f"[c{k}]" for k in output_ks)
         parts.append(f"{labels}amix=inputs={len(output_ks) + 1}:normalize=0:duration=first" + ("[m]" if loudness is None else "[x]"))
         if loudness is not None:
-            ceiling_db = min(loudness.true_peak_db, -1.5)
-            limit = 10.0 ** (ceiling_db / 20.0)
-            # Run alimiter before downsampling (192 kHz oversampled) to cap inter-sample true peak.
-            parts.append(f"[x]loudnorm=I={loudness.lufs:g}:TP={ceiling_db:g}:LRA=11,alimiter=limit={limit:.4f}:level=disabled,aresample={rate}[m]")
+            parts.append(FfmpegSoundMixer._loudnorm_chain(loudness, rate, measured))
         return cmd + ["-filter_complex", ";".join(parts), "-map", "[m]", "-t", f"{seconds:.6f}", "-c:a", "pcm_s16le", out.as_posix()]
 
     def mix_ducked_background(self, cues: Sequence[SoundCue], seconds: float, out: Path) -> Path:

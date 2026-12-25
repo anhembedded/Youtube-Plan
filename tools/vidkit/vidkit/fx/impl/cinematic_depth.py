@@ -3,11 +3,38 @@ from __future__ import annotations
 
 from PIL import Image, ImageChops
 
-from vidkit.core import Affine, Crop, Ctx, Picture, PictureReference
+from vidkit.core import Affine, Crop, Ctx, Picture, PictureReference, VidkitError
 
 from .drawing import warp_in
 
 REFERENCE_HEIGHT = 720
+
+
+def depth_plate_spec(picture: Picture | PictureReference, parallax_px: float,
+                     opacity: float = 1.0, blend: str = "normal",
+                     scale_from: float = 1.0, scale_to: float | None = None,
+                     anchor: tuple[float, float] | None = None) -> tuple:
+    """Build a normalised 7-tuple depth plate spec (keeps fx/impl VK-49 compliant).
+
+    >>> depth_plate_spec("p", 12)[1:4]
+    (12, 1.0, 'normal')
+    """
+    return (picture, parallax_px, opacity, blend, scale_from,
+            scale_from if scale_to is None else scale_to, anchor)
+
+
+def as_plate_spec(entry: tuple) -> tuple:
+    """Normalise a 4..7-element tuple into a canonical 7-tuple depth plate spec.
+
+    >>> as_plate_spec(("p", 12, 0.8, "screen"))[4:]
+    (1.0, 1.0, None)
+    """
+    if len(entry) < 4:
+        raise VidkitError("depth plate tuple must have at least 4 elements (picture, parallax_px, opacity, blend)")
+    scale_from = entry[4] if len(entry) >= 5 else 1.0
+    return (entry[0], entry[1], entry[2], entry[3], scale_from,
+            entry[5] if len(entry) >= 6 else scale_from,
+            entry[6] if len(entry) >= 7 else None)
 
 
 def resolve_plate(picture: Picture | PictureReference) -> Picture:
@@ -63,10 +90,7 @@ def _cached_plate(picture, size: tuple[int, int], plate_cache: dict | None) -> t
 
 def _layer_transform(entry: tuple, crop: Crop, size: tuple[int, int], u: float,
                      coord_scale: float, is_bg: bool, pic_size: tuple[int, int]) -> Affine:
-    parallax_px = entry[1]
-    scale_from = entry[4] if len(entry) >= 5 else 1.0
-    scale_to = entry[5] if len(entry) >= 6 else scale_from
-    anchor = entry[6] if len(entry) >= 7 else None
+    _, parallax_px, _, _, scale_from, scale_to, anchor = as_plate_spec(entry)
     base_scale = size[0] / crop.width
     layer_scale = base_scale * (scale_from + (scale_to - scale_from) * u)
     # VK-DEPTH-01/02: exact signed travel from u=0 (-0.5) to u=1 (+0.5) at 720p.
@@ -90,10 +114,7 @@ def depth_motion_report(layers: tuple, size: tuple[int, int]) -> list[dict]:
     """Machine-readable report of declared vs actual depth travel @ 720p (VK-QC-01)."""
     rows = []
     for index, entry in enumerate(layers):
-        pic, parallax_px, opacity, blend = entry[:4]
-        scale_from = entry[4] if len(entry) >= 5 else 1.0
-        scale_to = entry[5] if len(entry) >= 6 else scale_from
-        anchor = entry[6] if len(entry) >= 7 else None
+        _, parallax_px, opacity, blend, scale_from, scale_to, anchor = as_plate_spec(entry)
         rows.append({
             "index": index, "parallax_px": parallax_px,
             "shift_start_720": round(-0.5 * parallax_px, 3),
@@ -114,11 +135,12 @@ def composite_depth(base: Image.Image, layers: tuple, crop: Crop,
     result = base.convert("RGBA")
     clock = u if u is not None else max(0.0, min(1.0, (progress + 1.0) / 2.0))
     for index, entry in enumerate(layers):
-        picture, _, opacity, blend = entry[:4]
+        spec = as_plate_spec(entry)
+        picture, _, opacity, blend = spec[:4]
         if index == particle_index and particle is not None:
             result = ImageChops.screen(result.convert("RGB"), particle).convert("RGBA")
         img, coord_scale = _cached_plate(picture, size, plate_cache)
-        transform = _layer_transform(entry, crop, size, clock, coord_scale, index == 0, picture.size)
+        transform = _layer_transform(spec, crop, size, clock, coord_scale, index == 0, picture.size)
         plate = warp_in(ctx, transform, img, size)
         result = _blend_plate(result, plate, opacity, blend)
     return result.convert("RGB")

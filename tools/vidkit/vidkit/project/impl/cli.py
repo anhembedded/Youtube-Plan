@@ -38,6 +38,7 @@ from .video_track_cli import add_track_arguments, run_video_track
 from .video_proxy_cli import add_proxy_arguments, run_video_proxy
 from .video_bench_cli import add_bench_arguments, run_video_bench
 from .video_cutout_cli import add_cutout_arguments, run_video_cutout
+from .video_depth_prep_cli import add_depth_prep_arguments, run_video_depth_prep
 from .fx_demo_cli import add_fx_demo_arguments, run_fx_demos
 from .system_clock import SystemClock
 
@@ -85,6 +86,7 @@ def _add_video_commands(sub) -> None:
     add_storyboard_arguments(sub.add_parser("video-storyboard", help="draw storyboard frames and contact sheets without needing voice or sounds"))
     add_describe_arguments(sub.add_parser("video-describe", help="print layer key docs or regenerate schemas and KEYS.md"))
     add_cutout_arguments(sub.add_parser("video-cutout", help="cut museum objects out of their photographs (needs the optional matting packages)"))
+    add_depth_prep_arguments(sub.add_parser("video-depth-prep", help="emit aligned bg/subject/fg PNGs, mask, sheet and suggested depth_stack JSON"))
     add_track_arguments(sub.add_parser("video-track", help="follow a region through a clip and write its path to track.json (needs vidkit[motion])"))
     add_proxy_arguments(sub.add_parser("video-proxy", help="make small all-intra proxies of footage files to look at and seek quickly"))
     add_timeline_arguments(sub.add_parser("video-timeline", help="the seconds of every clip of timeline.json and the broken rules TL-nn, without drawing a frame"))
@@ -95,7 +97,7 @@ def _add_video_commands(sub) -> None:
 def _run_video_command(args: argparse.Namespace, reporter=None) -> int | None:
     """Run the command of a project or a rendered file and return its exit code; `None` when the command is another one."""
     active = reporter or ConsoleReporter()
-    runs = {"fx-demos": lambda: _fx_demos(args), "video-cutout": lambda: run_video_cutout(args, reporter=active), "video-check": lambda: run_video_check(args, reporter=active), "video-doctor": lambda: run_video_doctor(args, reporter=active), "video-sound": lambda: run_video_sound(args, reporter=active), "video-motion": lambda: run_video_motion(args, reporter=active), "video-frame": lambda: run_video_frame(args, reporter=active), "video-scene": lambda: run_video_scene(args, workers_for(available_cores(), args.workers), reporter=active),
+    runs = {"fx-demos": lambda: _fx_demos(args), "video-cutout": lambda: run_video_cutout(args, reporter=active), "video-depth-prep": lambda: run_video_depth_prep(args, reporter=active), "video-check": lambda: run_video_check(args, reporter=active), "video-doctor": lambda: run_video_doctor(args, reporter=active), "video-sound": lambda: run_video_sound(args, reporter=active), "video-motion": lambda: run_video_motion(args, reporter=active), "video-frame": lambda: run_video_frame(args, reporter=active), "video-scene": lambda: run_video_scene(args, workers_for(available_cores(), args.workers), reporter=active),
             "video-review": lambda: run_video_review(args, reporter=active), "video-storyboard": lambda: run_video_storyboard(args, reporter=active), "video-describe": lambda: run_video_describe(args, reporter=active), "video-next": lambda: run_video_next(args), "video-make": lambda: run_video_make(args, workers_for(available_cores(), args.workers), reporter=active), "video-build": lambda: run_video_build(args, workers_for(available_cores(), args.workers), reporter=active),
             "video-track": lambda: run_video_track(args, reporter=active),
             "video-proxy": lambda: run_video_proxy(args, reporter=active),

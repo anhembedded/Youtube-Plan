@@ -2,9 +2,12 @@
 from __future__ import annotations
 
 import csv
+import re
+import shutil
+import subprocess
 from pathlib import Path
 
-__all__ = ["dialogue_windows", "peak_findings", "summarize_dialogue", "worst_windows", "write_dialogue_qc_csv"]
+__all__ = ["dialogue_windows", "peak_findings", "phone_band_margin_db", "summarize_dialogue", "worst_windows", "write_dialogue_qc_csv"]
 
 
 def dialogue_windows(meter, voice: Path, background: Path, seconds: float,
@@ -66,3 +69,31 @@ def write_dialogue_qc_csv(path: Path, windows: list[dict]) -> Path:
         writer.writeheader()
         writer.writerows(windows)
     return path
+
+
+def _band_mean_db(path: Path, runner=None) -> float | None:
+    cmd = ["ffmpeg", "-hide_banner", "-nostats", "-i", path.as_posix(),
+           "-af", "pan=mono|c0=0.5*c0+0.5*c1,highpass=f=300,lowpass=f=3400,volumedetect",
+           "-f", "null", "-"]
+    if runner is not None:
+        done = runner.run(cmd)
+        if not done or done[0] != 0:
+            return None
+        text = done[2] if len(done) > 2 else done[1]
+    else:
+        exe = shutil.which("ffmpeg")
+        if exe is None:
+            return None
+        proc = subprocess.run([exe, *cmd[1:]], capture_output=True, text=True)
+        if proc.returncode != 0:
+            return None
+        text = proc.stderr
+    match = re.search(r"mean_volume:\s*(-?\d+(?:\.\d+)?)\s*dB", text or "")
+    return float(match.group(1)) if match else None
+
+
+def phone_band_margin_db(voice: Path, background: Path, runner=None) -> float | None:
+    """Measure mono 300-3400 Hz phone-speaker voice-over-background margin in dB."""
+    v_db = _band_mean_db(voice, runner)
+    b_db = _band_mean_db(background, runner)
+    return round(v_db - b_db, 2) if v_db is not None and b_db is not None else None

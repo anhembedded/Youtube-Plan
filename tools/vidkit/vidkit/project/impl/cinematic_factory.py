@@ -14,7 +14,7 @@ import math
 from PIL import ImageFilter
 
 from vidkit.core import Picture, Span, VidkitError
-from vidkit.fx import CinematicFullbleed, CinematicTypography
+from vidkit.fx import CinematicFullbleed, CinematicTypography, depth_plate_spec
 from vidkit.scene import Layer
 
 from ..contracts.video_builder import LayerFactory
@@ -98,7 +98,7 @@ def _depth_layers(extra, picture, scope):
         # VK-DEPTH-08: blur_px is specified in 720p reference units and scaled to plate height.
         eff_blur = blur * (resolved.image.size[1] / 720.0)
         plate = Picture(resolved.image.convert("RGBa").filter(ImageFilter.GaussianBlur(eff_blur)).convert("RGBA"), resolved.backdrop) if eff_blur else resolved
-        layers.append((plate, parallax, opacity, blend, s_from, s_to, anchor))
+        layers.append(depth_plate_spec(plate, parallax, opacity, blend, s_from, s_to, anchor))
     _validate_role_order(roles, scope)
     _validate_background(layers[0], scope)
     return tuple(layers)

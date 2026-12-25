@@ -79,3 +79,32 @@ class TestEpic056(unittest.TestCase):
             self.assertTrue((root / "out" / report["files"]["sheet"]).is_file())
             self.assertGreater(report["subject_coverage"], 0.1)
             self.assertEqual(report["suggested_depth_stack"][0]["role"], "background")
+
+    def test_cli_wiring_depth_plate_spec_and_twopass_loudnorm(self):
+        import argparse
+        from vidkit.core import Loudness, SoundCue
+        from vidkit.fx import as_plate_spec
+        from vidkit.media.impl.ffmpeg_sound_mixer import FfmpegSoundMixer
+        from vidkit.project.impl.dialogue_qc import phone_band_margin_db
+        from vidkit.project.impl.video_build_cli import add_build_arguments
+        from vidkit.project.impl.video_depth_prep_cli import add_depth_prep_arguments
+        from vidkit.project.impl.video_sound_cli import add_sound_arguments
+        pic = Picture(Image.new("RGBA", (8, 8), (0, 0, 0, 255)), (0, 0, 0))
+        spec = as_plate_spec((pic, 12, 0.9, "screen"))
+        self.assertEqual(spec[1:], (12, 0.9, "screen", 1.0, 1.0, None))
+        pb = argparse.ArgumentParser(); add_build_arguments(pb)
+        self.assertEqual(pb.parse_args(["proj", "--profile", "pilot720p15"]).profile, "pilot720p15")
+        ps = argparse.ArgumentParser(); add_sound_arguments(ps)
+        self.assertTrue(ps.parse_args(["proj", "--dialogue-qc"]).dialogue_qc)
+        pd = argparse.ArgumentParser(); add_depth_prep_arguments(pd)
+        self.assertEqual(pd.parse_args(["m.png", "--mask", "k.png", "--out", "o"]).background_fill, "blur-fill")
+        class FakeRunner:
+            def __init__(self): self.i = 0
+            def run(self, cmd):
+                self.i += 1
+                return (0, "", "mean_volume: -18.0 dB" if self.i == 1 else "mean_volume: -42.0 dB")
+        self.assertEqual(phone_band_margin_db(Path("v.wav"), Path("b.wav"), FakeRunner()), 24.0)
+        measured = {"input_i": "-20.1", "input_tp": "-3.2", "input_lra": "5.0", "input_thresh": "-30.5", "target_offset": "0.1"}
+        cmd = " ".join(FfmpegSoundMixer.command("ffmpeg", [SoundCue(Path("a.wav"), 0.0)], 3.0, Path("o.wav"), loudness=Loudness(-14.0, -1.0), measured=measured))
+        self.assertIn("linear=true", cmd)
+        self.assertIn("measured_I=-20.1", cmd)

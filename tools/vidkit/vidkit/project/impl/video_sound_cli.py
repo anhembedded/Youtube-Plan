@@ -18,7 +18,7 @@ from .output_mode import add_json_argument
 from .repo_root import find_repo_root, repo_or_report
 from .subprocess_tool_runner import SubprocessToolRunner
 from .scene_sound_report import DEFAULT_UNDER_MARGIN_DB, classify, cue_row, measure_scenes, sound_findings, table_lines
-from .dialogue_qc import dialogue_windows, peak_findings, summarize_dialogue
+from .dialogue_qc import dialogue_windows, peak_findings, phone_band_margin_db, summarize_dialogue, worst_windows, write_dialogue_qc_csv
 from .video_build_cli import compose_video
 
 __all__ = ["StandardSoundCommand", "add_sound_arguments", "run_video_sound"]
@@ -34,6 +34,7 @@ def add_sound_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--under-margin", dest="under_margin", type=float, default=None, help=f"dB of slack below the niche pack's lower bed limit before SOUND-UNDER (default {DEFAULT_UNDER_MARGIN_DB:g}: the mean level of a scene moves a few dB)")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
     parser.add_argument("--stems", action="store_true", help="export post-duck BGM and separate effects WAVs")
+    parser.add_argument("--dialogue-qc", dest="dialogue_qc", action="store_true", help="write dialogue QC CSV, worst-20 windows and mono 300-3400 Hz margin (implies --stems)")
     add_json_argument(parser)
 
 
@@ -80,15 +81,21 @@ class StandardSoundCommand(SoundCommand):
     def _dialogue_metrics(self, voice: Path, background: Path, seconds: float, sfx: Path | None = None, noise_db: float = -45.0) -> list[dict]:
         return dialogue_windows(self._meter, voice, background, seconds, sfx, noise_db)
 
-    def _record_dialogue(self, mixes, background, sfx, seconds: float, noise_db: float, whole) -> None:
+    def _record_dialogue(self, mixes, background, sfx, seconds: float, noise_db: float, whole, dialogue_qc: bool = False, out_csv: Path | None = None) -> None:
         if background is None or sfx is None:
             return
         windows = self._dialogue_metrics(mixes["voice"], background, seconds, sfx, noise_db)
-        self._reporter.record_data("sound_dialogue", {
+        data = {
             "windows": windows, "dialogue_gated_lufs": summarize_dialogue(windows),
             "stem_level": "before master normalization",
             "master_lra_lu": whole.range, "master_true_peak_dbtp": whole.peak,
-        })
+        }
+        if dialogue_qc:
+            data["worst_20"] = worst_windows(windows, 20)
+            data["phone_band_margin_db"] = phone_band_margin_db(mixes["voice"], background)
+            if out_csv is not None:
+                self._reporter.record_output("sound-dialogue-qc-csv", write_dialogue_qc_csv(out_csv, windows))
+        self._reporter.record_data("sound_dialogue", data)
 
     def _emit_findings(self, scenes, pack, margin: float, whole) -> None:
         for code, message, scene, second, fix in (*sound_findings(scenes, pack.review.silence_noise_db, *pack.bed_below_db, margin), *peak_findings(whole.peak)):
@@ -104,10 +111,11 @@ class StandardSoundCommand(SoundCommand):
             spec = built.scene_file
             rows = [(cue, kind, cue_row(cue, kind, built.seconds, self._length(cue))) for cue in built.cues for kind in [classify(cue, project, spec)]]
             mixes = self._mix(built, rows, project.output / "sound", project.name)
-            background, sfx = self._export_stems(rows, built.seconds, project.output / "sound", project.name) if options.stems else (None, None)
+            want_stems = options.stems or options.dialogue_qc
+            background, sfx = self._export_stems(rows, built.seconds, project.output / "sound", project.name) if want_stems else (None, None)
             scenes = measure_scenes(self._meter, mixes, built.scene_spans, rows, built.seconds, pack.review.silence_seconds, pack.review.silence_noise_db)
             whole = self._meter.levels(mixes["full"])
-            self._record_dialogue(mixes, background, sfx, built.seconds, pack.review.silence_noise_db, whole)
+            self._record_dialogue(mixes, background, sfx, built.seconds, pack.review.silence_noise_db, whole, options.dialogue_qc, project.output / "sound" / f"{project.name}_dialogue_qc.csv")
             margin = DEFAULT_UNDER_MARGIN_DB if options.under_margin_db is None else options.under_margin_db
             for line in table_lines(scenes, (whole.integrated, whole.peak)):
                 self._reporter.info(line)
@@ -126,7 +134,7 @@ def run_video_sound(args: argparse.Namespace, reporter=None) -> int:
     >>> run_video_sound.__name__
     'run_video_sound'
     """
-    options = SoundOptions(args.folder, getattr(args, "repo", None), getattr(args, "under_margin", None), getattr(args, "stems", False))
+    options = SoundOptions(args.folder, getattr(args, "repo", None), getattr(args, "under_margin", None), getattr(args, "stems", False), getattr(args, "dialogue_qc", False))
     reporter = reporter or ConsoleReporter()
     repo = repo_or_report(options.repo, options.folder, reporter)
     if repo is None:
