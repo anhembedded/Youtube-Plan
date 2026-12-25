@@ -3,11 +3,11 @@
 **Status:** 🔵 Backlog  
 **Task type:** Execution  
 **Reasoning demand:** Medium  
-**Readiness:** Blocked — Chờ [EPIC-055A](EPIC-055A_redesign-contracts.md), [EPIC-055B](EPIC-055B_plate-cache-rgba-sampler.md).  
+**Readiness:** Blocked — Chờ [EPIC-055A](../completed/EPIC-055A_redesign-contracts.md), [EPIC-055B](EPIC-055B_plate-cache-rgba-sampler.md).  
 **Risk:** 🟡  
 **Size:** M  
 **Epic:** [EPIC-055](../README.md)  
-**Depends on:** [EPIC-055A](EPIC-055A_redesign-contracts.md), [EPIC-055B](EPIC-055B_plate-cache-rgba-sampler.md)
+**Depends on:** [EPIC-055A](../completed/EPIC-055A_redesign-contracts.md), [EPIC-055B](EPIC-055B_plate-cache-rgba-sampler.md)
 
 ## 1. Context and problem
 

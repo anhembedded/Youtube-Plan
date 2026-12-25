@@ -1,6 +1,6 @@
 # EPIC-055A — Chốt thiết kế `PlateCache`, `CameraState`, `ParticlePipeline` và `AudioTwoPass`
 
-**Status:** 🔵 Backlog  
+**Status:** ✅ Done (2026-12-25)  
 **Task type:** Design  
 **Reasoning demand:** High  
 **Readiness:** Ready — Đã có đủ bằng chứng code thật từ `EPIC-054` (`9a9f1bb5`).  
@@ -36,12 +36,12 @@ Bốn điểm chắp vá được phát hiện trực tiếp qua 2 lượt rà �
 
 ## 3. Acceptance criteria
 
-- [ ] 1. `Docs/Evidence/EPIC-055/Contracts.md` khóa đủ 4 contract (`PlateCache`, `CameraState`, `ParticlePipeline`, `AudioTwoPass` + `DialogueQC`), kèm tiêu chí không phá `VP-905`/`VP-906` và ma trận test mở khóa `055B..055E`.
+- [x] 1. `Docs/Evidence/EPIC-055/Contracts.md` khóa đủ 4 contract (`PlateCache`, `CameraState`, `ParticlePipeline`, `AudioTwoPass` + `DialogueQC`), kèm tiêu chí không phá `VP-905`/`VP-906` và ma trận test mở khóa `055B..055E`.
 
 ## 6. Verification
 
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Đối chiếu `Contracts.md` với chữ ký hàm hiện hành và `test_classes.py`. | Đủ 4 contract rõ ràng, sẵn sàng chuyển `055B..E` sang `Ready`. | Not done | Not done |
+| 1 | Đối chiếu `Contracts.md` với chữ ký hàm hiện hành và `test_classes.py`. | Đủ 4 contract rõ ràng, sẵn sàng chuyển `055B..E` sang `Ready`. | [`Contracts.md`](../../../../Docs/Evidence/EPIC-055/Contracts.md) | Đã vá đủ mọi ràng buộc từ rà độc lập (`PURE fx`, `DATA_ALLOWLIST`, `399/400` dòng, `192 kHz` `alimiter`, `target_lufs - input_i`, `_voice-norm.wav`) |
 
-- **Independent review:** Chờ rà độc lập khi có đầu ra.
+- **Independent review:** Lượt 1 `REVISE` — đã xử lý toàn bộ 4 mục (`PlateCache`/`RGBA`, `depth_progress` & `DATA_ALLOWLIST`, module-level tuple & 400-line cap, `loudnorm`/`alimiter` & stem naming).

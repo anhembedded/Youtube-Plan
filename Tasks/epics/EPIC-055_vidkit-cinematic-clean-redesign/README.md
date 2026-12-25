@@ -1,6 +1,6 @@
 # EPIC-055 — Vidkit Cinematic Clean Redesign (hậu EPIC-054)
 
-- **Status:** 🔵 Planned (0/6)
+- **Status:** 🟡 In progress (1/6)
 - **Origin:** Kết luận rà kiến trúc hậu [EPIC-054](../EPIC-054_vidkit-cinematic-25d/README.md) (owner chốt mở epic redesign ngày `2026-12-25`, thay vì tiếp tục chắp vá).
 - **North star:** [Design.md của EPIC-054](../../../Docs/Evidence/EPIC-054/Design.md), [Benchmark-and-Test150.md](../../../Docs/Evidence/EPIC-054/Benchmark-and-Test150.md), [SRC-692](../../../Docs/Evidence/SRC-692.txt)
 - **Phases:** Charter skipped (phạm vi kế thừa trực tiếp từ kết quả review kỹ thuật `EPIC-054` và owner chỉ đạo trong chat `2026-12-25`). Discover skipped (bốn điểm chắp vá đã tái lập trực tiếp trong code). De-risk skipped (không thêm công cụ/provider mới, chỉ tái cấu trúc nội bộ giữ tương thích ngược). Tracking: [TRACKING.md](TRACKING.md).
@@ -23,7 +23,7 @@ Loại bỏ 4 điểm chắp vá phát sinh từ `EPIC-054` bằng kiến trúc 
 
 | Id | Kết quả và phân loại | Phụ thuộc | Rủi ro | Trạng thái |
 | :--- | :--- | :--- | :-: | :--- |
-| [EPIC-055A](incomplete/EPIC-055A_redesign-contracts.md) | Chốt thiết kế `PlateCache`, `CameraState`, `ParticlePipeline`, `AudioTwoPass` · Design · High | — | 🔴 | 🔵 Backlog · Ready |
+| [EPIC-055A](completed/EPIC-055A_redesign-contracts.md) | Chốt thiết kế `PlateCache`, `CameraState`, `ParticlePipeline`, `AudioTwoPass` · Design · High | — | 🔴 | ✅ Done |
 | [EPIC-055B](incomplete/EPIC-055B_plate-cache-rgba-sampler.md) | Triển khai `PlateCache` / `sample_rgba()` & bỏ sample `master` thừa · Execution · High | A | 🔴 | 🔵 Backlog · Blocked |
 | [EPIC-055C](incomplete/EPIC-055C_unified-camera-state.md) | Gom `CameraState(t)` cho renderer, depth và validator `strict \| report` · Execution · High | A, B | 🔴 | 🔵 Backlog · Blocked |
 | [EPIC-055D](incomplete/EPIC-055D_particle-pipeline-quarter-halation.md) | Thống nhất 1 đường hạt `particle_tile` & halation `1/4 resolution` · Execution · Medium | A, B | 🟡 | 🔵 Backlog · Blocked |

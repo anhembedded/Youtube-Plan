@@ -3,11 +3,11 @@
 **Status:** 🔵 Backlog  
 **Task type:** Execution  
 **Reasoning demand:** High  
-**Readiness:** Blocked — Chờ [EPIC-055A](EPIC-055A_redesign-contracts.md).  
+**Readiness:** Blocked — Chờ [EPIC-055A](../completed/EPIC-055A_redesign-contracts.md).  
 **Risk:** 🔴  
 **Size:** M  
 **Epic:** [EPIC-055](../README.md)  
-**Depends on:** [EPIC-055A](EPIC-055A_redesign-contracts.md)
+**Depends on:** [EPIC-055A](../completed/EPIC-055A_redesign-contracts.md)
 
 ## 1. Context and problem
 
