@@ -21,24 +21,30 @@ def depth_phase(crop: Crop, size: tuple[int, int], source_size: tuple[int, int])
 
 def composite_depth(base: Image.Image, layers: tuple, crop: Crop,
                     size: tuple[int, int], progress: float, ctx: Ctx,
-                    particle: Image.Image | None = None, particle_index: int | None = None) -> Image.Image:
+                    particle: Image.Image | None = None, particle_index: int | None = None,
+                    u: float = 0.0) -> Image.Image:
     """Composite ordered plates on an RGB frame, keeping float parallax at 720p.
 
-    Each layer is (picture, parallax_px, opacity, blend). Pictures share master
-    coordinates. Background coverage must be checked by the caller.
+    Each layer is (picture, parallax_px, opacity, blend) or
+    (picture, parallax_px, opacity, blend, scale_from, scale_to).
     """
     result = base.convert("RGBA")
     scale = size[0] / crop.width
-    for index, (picture, parallax_px, opacity, blend) in enumerate(layers):
+    cx, cy = crop.left + crop.width / 2, crop.top + crop.width * size[1] / size[0] / 2
+    for index, entry in enumerate(layers):
+        picture, parallax_px, opacity, blend = entry[:4]
+        scale_from = entry[4] if len(entry) >= 5 else 1.0
+        scale_to = entry[5] if len(entry) >= 6 else scale_from
         if index == particle_index and particle is not None:
             result = ImageChops.screen(result.convert("RGB"), particle).convert("RGBA")
         shift = parallax_px * size[1] / REFERENCE_HEIGHT * progress
+        layer_scale = scale * (scale_from + (scale_to - scale_from) * u)
+        tx = size[0] / 2 - cx * layer_scale + shift
+        ty = size[1] / 2 - cy * layer_scale
         if index == 0:
-            min_shift = (crop.left + crop.width - picture.size[0]) * scale
-            max_shift = crop.left * scale
-            shift = max(min_shift, min(max_shift, shift))
-        transform = Affine(scale, 0, -crop.left * scale + shift,
-                           0, scale, -crop.top * scale)
+            min_tx = size[0] - picture.size[0] * layer_scale
+            tx = max(min_tx, min(0.0, tx))
+        transform = Affine(layer_scale, 0, tx, 0, layer_scale, ty)
         plate_pic = picture.resolve() if hasattr(picture, "resolve") else picture
         plate = warp_in(ctx, transform, plate_pic.image, size)
         if opacity != 1:

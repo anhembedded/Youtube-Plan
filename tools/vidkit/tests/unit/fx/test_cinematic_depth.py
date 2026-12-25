@@ -52,3 +52,18 @@ class TestCinematicDepth(unittest.TestCase):
         )
         self.assertEqual(out.getpixel((1, 1)), (40, 120, 200))
         self.assertEqual(out.getpixel((4, 4)), (220, 50, 30))
+
+    def test_per_layer_scale_from_to_diverges_from_center(self):
+        base = Image.new("RGB", (20, 20), (0, 0, 0))
+        bg = Picture(Image.new("RGBA", (20, 20), (10, 20, 30, 255)), (0, 0, 0))
+        subject_img = Image.new("RGBA", (20, 20), (0, 0, 0, 0))
+        # Centered ring from x=6..13; scaling up at u=1 expands it outward.
+        for x in range(6, 14):
+            subject_img.putpixel((x, 10), (240, 200, 40, 255))
+        subject = Picture(subject_img, (0, 0, 0))
+        start = composite_depth(base, ((bg, 0, 1, "normal", 1.0, 1.0), (subject, 0, 1, "normal", 1.0, 1.25)),
+                                Crop(0, 0, 20), (20, 20), 0, make_ctx(), u=0.0)
+        end = composite_depth(base, ((bg, 0, 1, "normal", 1.0, 1.0), (subject, 0, 1, "normal", 1.0, 1.25)),
+                              Crop(0, 0, 20), (20, 20), 0, make_ctx(), u=1.0)
+        self.assertEqual(start.getpixel((5, 10)), (10, 20, 30))
+        self.assertGreater(end.getpixel((5, 10))[0], 100)

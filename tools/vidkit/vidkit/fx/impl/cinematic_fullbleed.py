@@ -202,7 +202,8 @@ class CinematicFullbleed(Layer):
             progress = depth_phase(self.crop_at(t, canvas.size), canvas.size, self._picture.size)
             particle = self._foreground_layer(canvas.size, t) if self._particle_index is not None and self._foreground != "none" else None
             frame = composite_depth(frame, self._depth, self.crop_at(t, canvas.size),
-                                    canvas.size, progress, ctx, particle, self._particle_index)
+                                    canvas.size, progress, ctx, particle, self._particle_index,
+                                    u=self.camera_progress(t))
         # One point pass only: no saturation/contrast/sharpen stack on skin.
         # The LUT warms highlights, cools shadows, lifts crushed blacks, and
         # carries the sub-one-percent living-light flicker when asked.

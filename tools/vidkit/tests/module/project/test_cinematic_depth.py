@@ -51,3 +51,27 @@ class TestCinematicDepthFactory(unittest.TestCase):
         settings["particle_options"]["strength"] = 3
         with self.assertRaises(VidkitError):
             CinematicFullbleedFactory().make(settings, scope())
+
+    def test_fg30_parallax_allowed_only_for_foreground_and_scale_validated(self):
+        size = (64, 64)
+        master = Picture(Image.new("RGB", size, (10, 20, 30)), (0, 0, 0))
+        bg = Picture(Image.new("RGBA", size, (20, 30, 40, 255)), (0, 0, 0))
+        subj = Picture(Image.new("RGBA", size, (200, 100, 50, 255)), (0, 0, 0))
+        fg = Picture(Image.new("RGBA", size, (10, 10, 10, 120)), (0, 0, 0))
+        sc = replace(scope(), pictures={"master": master, "bg": bg, "subj": subj, "fg": fg})
+        item = {"fx": "cinematic-fullbleed", "picture": "master",
+                "depth_stack": [
+                    {"picture": "bg", "role": "background", "parallax_px": 5, "scale_from": 1.0, "scale_to": 1.02},
+                    {"picture": "subj", "role": "subject", "parallax_px": 12, "scale_from": 1.0, "scale_to": 1.05},
+                    {"picture": "fg", "role": "foreground", "parallax_px": 30, "scale_from": 1.0, "scale_to": 1.10},
+                ]}
+        layer = CinematicFullbleedFactory().make(item, sc)
+        self.assertEqual(layer._depth[2][1], 30.0)
+        self.assertEqual(layer._depth[2][4:], (1.0, 1.10))
+        item["depth_stack"][1]["parallax_px"] = 30
+        with self.assertRaises(VidkitError):
+            CinematicFullbleedFactory().make(item, sc)
+        item["depth_stack"][1]["parallax_px"] = 12
+        item["depth_stack"][2]["scale_to"] = 1.5
+        with self.assertRaises(VidkitError):
+            CinematicFullbleedFactory().make(item, sc)

@@ -29,6 +29,22 @@ def _extra(spec) -> dict:
     return dict(getattr(spec, "extra", {}) or {})
 
 
+def _depth_params(item, role, scope):
+    parallax, opacity = float(item.get("parallax_px", 0)), float(item.get("opacity", 1))
+    blur = float(item.get("blur_px", 0))
+    scale_from = float(item.get("scale_from", 1.0))
+    scale_to = float(item.get("scale_to", scale_from))
+    cap = 36 if role == "foreground" else 24
+    if not math.isfinite(blur) or not 0 <= blur <= 24:
+        raise VidkitError("depth blur_px must be between 0 and 24", scene=scope.name)
+    blend = item.get("blend", "normal")
+    if not math.isfinite(parallax) or abs(parallax) > cap or not math.isfinite(opacity) or not 0 <= opacity <= 1 or blend not in ("normal", "screen"):
+        raise VidkitError("invalid depth parallax, opacity or blend", scene=scope.name)
+    if not all(math.isfinite(s) and 0.85 <= s <= 1.25 for s in (scale_from, scale_to)):
+        raise VidkitError("depth scale_from/scale_to must be between 0.85 and 1.25", scene=scope.name)
+    return parallax, blur, opacity, blend, scale_from, scale_to
+
+
 def _depth_layers(extra, picture, scope):
     raw = extra.get("depth_stack")
     if raw is None:
@@ -39,7 +55,7 @@ def _depth_layers(extra, picture, scope):
     for index, item in enumerate(raw):
         if not isinstance(item, dict) or not isinstance(item.get("picture"), str):
             raise VidkitError("each depth layer needs a picture", scene=scope.name)
-        unknown = set(item) - {"picture", "role", "parallax_px", "opacity", "blend", "blur_px"}
+        unknown = set(item) - {"picture", "role", "parallax_px", "opacity", "blend", "blur_px", "scale_from", "scale_to"}
         if unknown:
             raise VidkitError(f"unsupported depth keys: {sorted(unknown)}", scene=scope.name)
         role = item.get("role", "background" if index == 0 else "subject")
@@ -54,25 +70,15 @@ def _depth_layers(extra, picture, scope):
         if index and resolved.image.mode != "RGBA":
             raise VidkitError("depth subject and foreground need RGBA", scene=scope.name,
                               fix="export the layer as an RGBA PNG")
-        parallax, opacity = float(item.get("parallax_px", 0)), float(item.get("opacity", 1))
-        blur = float(item.get("blur_px", 0))
-        if not math.isfinite(blur) or not 0 <= blur <= 24:
-            raise VidkitError("depth blur_px must be between 0 and 24", scene=scope.name)
-        if blur:
-            blurred = resolved.image.convert("RGBa").filter(ImageFilter.GaussianBlur(blur)).convert("RGBA")
-            plate = Picture(blurred, resolved.backdrop)
-        else:
-            plate = resolved
-        blend = item.get("blend", "normal")
-        if not math.isfinite(parallax) or abs(parallax) > 24 or not math.isfinite(opacity) or not 0 <= opacity <= 1 or blend not in ("normal", "screen"):
-            raise VidkitError("invalid depth parallax, opacity or blend", scene=scope.name)
-        layers.append((plate, parallax, opacity, blend))
+        parallax, blur, opacity, blend, scale_from, scale_to = _depth_params(item, role, scope)
+        plate = Picture(resolved.image.convert("RGBa").filter(ImageFilter.GaussianBlur(blur)).convert("RGBA"), resolved.backdrop) if blur else resolved
+        layers.append((plate, parallax, opacity, blend, scale_from, scale_to))
     _validate_background(layers[0], scope)
     return tuple(layers)
 
 
 def _validate_background(layer, scope):
-    background, shift, opacity, blend = layer
+    background, shift, opacity, blend = layer[:4]
     if opacity != 1 or blend != "normal":
         raise VidkitError("depth background must be opaque and normal blend", scene=scope.name,
                           fix="use an opaque filled background plate")
