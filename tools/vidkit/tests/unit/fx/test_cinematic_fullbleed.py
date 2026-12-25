@@ -41,6 +41,31 @@ class TestSkinSafeCaps(unittest.TestCase):
         self.assertGreaterEqual(crop.left + crop.width, 0.5 * 2048)
 
 
+class TestContinuousCamera(unittest.TestCase):
+    def test_linear_camera_has_constant_speed_at_clip_boundary(self):
+        def make(span, start, end):
+            return CinematicFullbleed(FakePicture(), span, "", FakeSampler(),
+                                      camera={"move": "pan", "zoom_from": start,
+                                              "zoom_to": end, "easing": "linear"})
+
+        first = make((0.0, 4.0), 1.0, 1.02)
+        second = make((4.0, 8.0), 1.02, 1.04)
+        def zoom(camera, time):
+            return 2048 / camera.crop_at(time, (2048, 1152)).width
+
+        self.assertAlmostEqual(zoom(first, 4.0), zoom(second, 4.0), places=8)
+        before = zoom(first, 4.0) - zoom(first, 3.9)
+        after = zoom(second, 4.1) - zoom(second, 4.0)
+        self.assertAlmostEqual(before, after, places=8)
+        self.assertAlmostEqual(zoom(first, 1.0), 1.005, places=8)
+
+    def test_unknown_easing_is_rejected(self):
+        from vidkit.core import VidkitError
+        with self.assertRaises(VidkitError):
+            CinematicFullbleed(FakePicture(), (0, 1), "", FakeSampler(),
+                               camera={"easing": "typo"})
+
+
 class TestTypographyClock(unittest.TestCase):
     def test_a_split_part_fades_on_the_overlay_clock_not_the_scene_clock(self):
         whole = CinematicTypography((0.0, 4.0), "CHƯƠNG HAI", kicker="x")

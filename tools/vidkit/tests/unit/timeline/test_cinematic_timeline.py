@@ -35,6 +35,10 @@ class TestCinematicJoins(unittest.TestCase):
         self.assertEqual(out.scenes[1]["join"], {"fx": "FX-11", "seconds": 0.35})
         self.assertEqual(out.scenes[2]["join"], {"fx": "FX-12", "seconds": 0.7, "floor": [0, 0, 0]})
 
+    def test_cut_compiles_as_zero_overlap(self):
+        out = compile_timeline([beat("A", 0, 2), beat("B", 2, 4, "cut")])
+        self.assertEqual(out.scenes[1]["join"]["seconds"], 0.0)
+
     def test_a_chapter_card_across_cuts_is_cut_with_its_own_clock(self):
         overlay = {"id": "CH", "start": 1.0, "end": 5.0,
                    "layer": {"fx": "chapter-typography", "kicker": "CHƯƠNG HAI", "title": "Người chịu nghe"}}

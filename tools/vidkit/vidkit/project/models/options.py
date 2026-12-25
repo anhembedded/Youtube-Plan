@@ -123,6 +123,7 @@ class SoundOptions:
     folder: Path
     repo: Path | None = None
     under_margin_db: float | None = None
+    stems: bool = False
 
 
 @dataclass(frozen=True)
@@ -241,6 +242,8 @@ class CutoutOptions:
     sheet: Path | None = None
     background: tuple[int, int, int] = (24, 28, 44)
     force: bool = False
+    manual_mask: Path | None = None
+    background_fill: str | None = None
 
 
 @dataclass(frozen=True)

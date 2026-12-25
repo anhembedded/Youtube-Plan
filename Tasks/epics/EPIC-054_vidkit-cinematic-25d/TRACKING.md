@@ -1,0 +1,60 @@
+# EPIC-054 — Tracking
+
+- **Epic:** [EPIC-054](README.md)
+- **Status:** 🟡 In progress
+- **Target completion:** Chưa chốt ngày. Gantt minh họa thứ tự và thời lượng dự kiến theo ngày làm việc.
+
+## 1. Schedule
+
+```mermaid
+gantt
+    title EPIC-054 - Vidkit Cinematic 2.5D
+    dateFormat YYYY-MM-DD
+    axisFormat %d/%m
+    section Gates
+    Design ready        :milestone, g1, after b, 0d
+    Test150 ready       :milestone, g2, after i, 0d
+    Owner review       :milestone, g3, after j, 0d
+    section Work
+    EPIC-054A baseline-audit :active, a, 2026-12-25, 2d
+    EPIC-054B design-contract :b, 2026-12-25, 2d
+    EPIC-054C camera-continuity :active, c, after b, 2d
+    EPIC-054D depth-compositor :d, after b, 3d
+    EPIC-054E hero-layer-prep :e, after b d, 3d
+    EPIC-054F practical-light-particles :f, after b d, 2d
+    EPIC-054G dialogue-first-audio :g, after b, 3d
+    EPIC-054H render-profile :h, after c d e f g, 2d
+    EPIC-054I test150-integration :i, after c d e f g h, 2d
+    EPIC-054J independent-review :j, after i, 1d
+```
+
+## 2. Task matrix
+
+| Id | Kết quả | Phụ thuộc | Trạng thái | Bằng chứng |
+| :--- | :--- | :--- | :--- | :--- |
+| EPIC-054A | [Khóa baseline VP-906, 348T và xác minh patch](incomplete/EPIC-054A_baseline-audit.md) | — | In progress | Đã ghi hash baseline trong Resume |
+| EPIC-054B | [Chốt hợp đồng renderer, QA và mix](incomplete/EPIC-054B_design-contract.md) | — | Ready | Fixture tổng hợp |
+| EPIC-054C | [Validator camera dựa trên transform khi render](incomplete/EPIC-054C_camera-continuity.md) | B | In progress | Linear prototype, validator còn thiếu |
+| EPIC-054D | [Depth stack 2.5D có golden và đường dựng legacy](incomplete/EPIC-054D_depth-compositor.md) | B | Blocked | Chưa thực thi |
+| EPIC-054E | [Tạo và kiểm ba bộ layer hero](incomplete/EPIC-054E_hero-layer-prep.md) | B, D | Blocked | Chưa thực thi |
+| EPIC-054F | [Hiệu chỉnh hạt và practical light sau encode](incomplete/EPIC-054F_practical-light-particles.md) | B, D | Blocked | Chưa thực thi |
+| EPIC-054G | [Mix ưu tiên thoại, stem và QC mono](incomplete/EPIC-054G_dialogue-first-audio.md) | B | Blocked | Chưa thực thi |
+| EPIC-054H | [Đo bộ nhớ, cache và thời gian dựng](incomplete/EPIC-054H_render-profile.md) | C, D, E, F, G | Blocked | Chưa thực thi |
+| EPIC-054I | [Dựng Test150 và đóng gói bằng chứng](incomplete/EPIC-054I_test150-integration.md) | C, D, E, F, G, H | Blocked | Chưa thực thi |
+| EPIC-054J | [Rà độc lập và trình duyệt Test150](incomplete/EPIC-054J_independent-review.md) | I | Blocked | Chưa thực thi |
+
+## 3. Log
+
+| Ngày | Mục | Kết quả |
+| :--- | :--- | :--- |
+| 2026-12-25 | Scaffold | Đã lập 10 task từ phân tích spec. A là bước tiếp theo. |
+| 2026-12-25 | Handover + Bug report §11 | Nhận bàn giao mã nguồn dở dang; bổ sung `BUG-25D-01`, `BUG-CAM-01`, `BUG-FX-01`, `BUG-AUD-01`, `BUG-QC-01` từ SRC-692 §11 vào epic và commit mốc WIP lên `main`. |
+
+## 4. Blockers and dependencies
+
+| Điều kiện | Task | Khi nào gỡ |
+| :--- | :--- | :--- |
+| Định vị patch và khóa phiên bản VP-906/348T | A, B | A ghi git ref, nguồn, hash hoặc nêu rõ quyền truy cập còn thiếu |
+| Chốt hợp đồng và fixture | C–I | B và các task phụ thuộc giao đủ tài liệu, script verify và dữ liệu |
+| Video Test150 qua rà độc lập | J | Có đúng file/hash và QC trước khi trình owner |
+

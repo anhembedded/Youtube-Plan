@@ -156,3 +156,7 @@ Nhập `core` qua gói gốc (`Composition`, `MediaFacts`, `VidkitError`), `rend
 
 ## 14. Kho đoạn cảnh ffv1 (VK-147, VK-148, [D-205](../../../../Docs/Decisions/D-205_vidkit-scene-cache-syntax-infra.md))
 `Ffv1SegmentStore` cài `SegmentStore` của `render`: mỗi cảnh một tệp `<khóa>.mkv` không mất dữ liệu; ghi qua ffmpeg ở dạng `.part` rồi đổi tên, đọc lại thành byte RGB thô, `delete` xóa đoạn hỏng, `read` cập nhật thời điểm dùng, `prune` bỏ tệp lâu không dùng nhất trước, `clear` xóa hết. `LocalFileFingerprintReader` cài cổng fingerprint của `scene`, băm nội dung tệp và cây thư mục có thứ tự ổn định. Test: `tests/integration/test_scene_cache.py` và `tests/module/media/test_local_file_fingerprint_reader.py`.
+
+### Voice sidechain
+
+`FfmpegSoundMixer` cộng tín hiệu của mọi cue voice vào một sidechain, kéo dài bằng im lặng tới cuối bản mix và chia cho từng cue BGM. Các cue voice vẫn đi nguyên vào bản mix. Trường hợp nhiều giọng và nhiều nền được kiểm trong `TestMusicDucking`.

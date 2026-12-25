@@ -24,10 +24,12 @@ def classify(cue: SoundCue, project: VideoProject, spec: SceneFileSpec) -> str:
     >>> classify.__name__
     'classify'
     """
-    if cue.path == project.voice:
+    if cue.kind == "voice" or cue.path == project.voice:
         return "voice"
-    if project.music is not None and cue.path == project.music:
+    if cue.kind == "bgm" or (project.music is not None and cue.path == project.music):
         return "music"
+    if cue.kind == "sfx":
+        return "sfx"
     name = cue.path.name
     if any(names_cue(m.id, cue.path) for s in spec.scenes for m in s.music):
         return "music"

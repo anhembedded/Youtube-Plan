@@ -70,4 +70,4 @@ class EditDefaults:
         >>> EditDefaults("FX-11", 0.5, (), "smooth", (12.0, 30.0), 22.0).transition("x") is None
         True
         """
-        return dict(self.transitions).get(name)
+        return (self.join_fx, 0.0) if name == "cut" else dict(self.transitions).get(name)

@@ -81,10 +81,10 @@ class TestVk165Time(unittest.TestCase):
         """VK-165 TL-05: a reference to an existing clip resolves and gives no issue."""
         self.assertEqual(codes(timeline([video("V", duration=3)], v=("voice", [{"id": "T1", "audio": "a", "start": {"with": "V", "plus": 0.5}}])), {"T1": 1.0}), [])
 
-    def test_vk165_tl06_overlay_across_a_cut_fails(self):
-        """VK-165 TL-06: an overlay over two video clips."""
+    def test_vk165_tl06_overlay_across_contiguous_clips_passes(self):
+        """VK-165 TL-06: an overlay may span a cut without a gap."""
         over = ("overlay", [{"id": "O", "start": 0.5, "end": 1.5, "layer": {"fx": "FX-22"}}])
-        self.assertEqual(codes(timeline([video("A", duration=1), video("B", duration=1)], o=over)), ["TL-06"])
+        self.assertEqual(codes(timeline([video("A", duration=1), video("B", duration=1)], o=over)), [])
 
     def test_vk165_tl06_overlay_inside_one_clip_passes(self):
         """VK-165 TL-06: an overlay inside one clip."""

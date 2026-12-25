@@ -35,7 +35,9 @@ class LocalFileFingerprintReader(FileFingerprintReader):
         stat = path.stat()
         cached = self._file_cache.get(path)
         identity = (stat.st_size, stat.st_mtime_ns, stat.st_ctime_ns, getattr(stat, "st_ino", 0))
-        if cached is None or cached[:4] != identity:
+        # On Windows st_ctime is creation time. Rewritten bytes can have the
+        # same size and restored mtime without changing that value or the inode.
+        if os.name == "nt" or cached is None or cached[:4] != identity:
             content = hashlib.sha256()
             with path.open("rb") as stream:
                 for chunk in iter(lambda: stream.read(1024 * 1024), b""):

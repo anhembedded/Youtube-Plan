@@ -19,16 +19,16 @@ from vidkit.core import Canvas, Crop, Ctx, ImagePatch, ImageSampler, Picture, Pi
 from vidkit.scene import Layer, LayerKind
 
 from .drawing import ease, fade
+from .cinematic_depth import composite_depth, depth_phase, REFERENCE_HEIGHT
+from .cinematic_particles import particle_tile, particle_frame, practical_light, repeat_particle_tile
+from .cinematic_options import validate_particle_options, validate_light_options
 from .surface_texture import apply_grain, grain_tile, vignette_mask
 
 __all__ = ["CinematicFullbleed", "CinematicTypography", "effective_grain", "zoom_cap"]
 
-# A face/profile shot is not a macro shot.  The caps keep a still from being
-# magnified until the source impasto becomes the subject; object inserts are
-# the only beats allowed a little more travel.
 ZOOM_CAPS = (("establishing-push", 1.06), ("profile-drift", 1.06), ("pan", 1.06), ("memory-pull", 1.06), ("pull-back", 1.06), ("quiet-hold", 1.04), ("ending-hold", 1.05), ("macro-push", 1.12))
 MAX_GRAIN = 0.015          # sigma ~= 1 grey level: film feel, not skin texture
-FOREGROUNDS = ("none", "warm-bokeh", "candle-bokeh", "dust", "sun-dust", "rain")
+FOREGROUNDS = ("none", "warm-bokeh", "candle-bokeh", "dust", "sun-dust", "rain", "mist", "red-glow")
 
 
 def zoom_cap(move: str) -> float:
@@ -82,6 +82,8 @@ def _lut_for(flicker_factor: float) -> tuple[int, ...]:
     return tuple(base if step == 0 else [max(0, min(255, round(v * factor))) for v in base])
 
 
+
+
 class CinematicFullbleed(Layer):
     """A full-frame still with restrained camera, living light and grade.
 
@@ -96,7 +98,7 @@ class CinematicFullbleed(Layer):
                  sampler: ImageSampler, focal: tuple[float, float] = (0.5, 0.38),
                  camera: Mapping | None = None, foreground: str = "none", flicker: bool = False,
                  grade: str = "amber-teal", grain: float = 0.01, vignette: str | float = "soft",
-                 letterbox_ratio: float = 0.0444) -> None:
+                 letterbox_ratio: float = 0.0444, camera_seconds: float | None = None, depth: tuple = (), master_id: str = "", particle_options: Mapping | None = None, light_options: Mapping | None = None, particle_index: int | None = None) -> None:
         if foreground not in FOREGROUNDS:
             raise VidkitError(f"cinematic-fullbleed foreground {foreground!r} is not known",
                               fix=f"use one of {', '.join(FOREGROUNDS)}")
@@ -104,13 +106,14 @@ class CinematicFullbleed(Layer):
             raise VidkitError(f"cinematic-fullbleed grade {grade!r} is not known", fix='use "amber-teal" or "none"')
         cam = dict(camera or {})
         self._picture, self._span, self._source, self._sampler = picture, Span.from_value(span), source, sampler
-        self._focal = (min(1.0, max(0.0, float(focal[0]))), min(1.0, max(0.0, float(focal[1]))))
-        self._move = str(cam.get("move", "quiet-hold"))
-        self._zoom = self.zoom_range(self._move, float(cam.get("zoom_from", 1.0)), float(cam.get("zoom_to", 1.03)))
-        # Pan is also capped: a travelling crop magnifies one side of a face
-        # and makes a still feel like a slide being dragged.
-        self._pan = (max(-0.03, min(0.03, float(cam.get("pan_x", 0.0)))),
-                     max(-0.02, min(0.02, float(cam.get("pan_y", 0.0)))))
+        self._setup_camera(cam, focal, camera_seconds)
+        self._light_options = validate_light_options(light_options)
+        self._particle_options = validate_particle_options(particle_options)
+        if foreground in ("mist", "red-glow") and self._particle_options is None:
+            raise VidkitError("mist and red-glow need particle_options", fix="set particle_options to an object")
+        self._particle_index = particle_index
+        self._depth = tuple(depth)
+        self.master_id = master_id
         self._foreground, self._flicker, self._grade = foreground, bool(flicker), grade
         self._grain = effective_grain(grain)
         self._grain_tile = grain_tile(self._grain, 906) if self._grain > 0 else None
@@ -120,6 +123,24 @@ class CinematicFullbleed(Layer):
         self._vig_cache: dict[tuple[int, int], Image.Image] = {}
         self._black_cache: dict[tuple[int, int], Image.Image] = {}
         self._bar_cache: dict[tuple[int, int], tuple[Image.Image, Image.Image]] = {}
+
+    def _setup_camera(self, cam, focal, camera_seconds):
+        self._camera_seconds = camera_seconds
+        self.continuity = cam.get("continuity", "")
+        if not isinstance(self.continuity, str):
+            raise VidkitError("camera.continuity must be a group name")
+        self.picture_identity = self._picture
+        self._focal = (min(1.0, max(0.0, float(focal[0]))), min(1.0, max(0.0, float(focal[1]))))
+        self._move = str(cam.get("move", "quiet-hold"))
+        self._easing = cam.get("easing", "smooth")
+        if self._easing not in ("smooth", "linear"):
+            raise VidkitError(f"unknown cinematic camera easing {self._easing!r}",
+                              fix='use "smooth" or "linear"')
+        self._zoom = self.zoom_range(self._move, float(cam.get("zoom_from", 1.0)), float(cam.get("zoom_to", 1.03)))
+        # Pan is also capped: a travelling crop magnifies one side of a face
+        # and makes a still feel like a slide being dragged.
+        self._pan = (max(-0.03, min(0.03, float(cam.get("pan_x", 0.0)))),
+                     max(-0.02, min(0.02, float(cam.get("pan_y", 0.0)))))
 
     @staticmethod
     def zoom_range(move: str, zoom_from: float, zoom_to: float) -> tuple[float, float]:
@@ -143,14 +164,29 @@ class CinematicFullbleed(Layer):
         return (f"cinematic-fullbleed move={self._move} zoom={self._zoom[0]:g}->{self._zoom[1]:g} "
                 f"foreground={self._foreground} grain={self._grain:g} grade={self._grade}")
 
+    def camera_progress(self, t: float) -> float:
+        duration = max(0.01, self._camera_seconds or (self._span[1] - self._span[0]))
+        progress = max(0.0, min(1.0, (t - self._span[0]) / duration))
+        return progress if self._easing == "linear" else ease(progress)
+
+    def depth_offsets(self, t: float, size: tuple[int, int]) -> tuple[float, ...]:
+        """Actual per-plate horizontal offsets in output pixels."""
+        progress = depth_phase(self.crop_at(t, size), size, self._picture.size) if self._depth else 0.0
+        offsets = [layer[1] * size[1] / REFERENCE_HEIGHT * progress for layer in self._depth]
+        if offsets:
+            crop = self.crop_at(t, size)
+            scale = size[0] / crop.width
+            offsets[0] = max((crop.left + crop.width - self._depth[0][0].size[0]) * scale,
+                             min(crop.left * scale, offsets[0]))
+        return tuple(offsets)
+
     def crop_at(self, t: float, frame_size: tuple[int, int]) -> Crop:
         """The focal-aware cover crop at scene time ``t`` (zoom already capped)."""
         iw, ih = self._picture.size
         w, h = frame_size
         aspect = w / h
         base_w = min(float(iw), ih * aspect)
-        duration = max(0.01, self._span[1] - self._span[0])
-        u = ease((t - self._span[0]) / duration)
+        u = self.camera_progress(t)
         zoom = self._zoom[0] + (self._zoom[1] - self._zoom[0]) * u
         crop_w = base_w / zoom
         crop_h = crop_w / aspect
@@ -162,6 +198,11 @@ class CinematicFullbleed(Layer):
 
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         frame = self._sampler.sample(self._picture, self.crop_at(t, canvas.size), canvas.size).image.convert("RGB")
+        if self._depth:
+            progress = depth_phase(self.crop_at(t, canvas.size), canvas.size, self._picture.size)
+            particle = self._foreground_layer(canvas.size, t) if self._particle_index is not None and self._foreground != "none" else None
+            frame = composite_depth(frame, self._depth, self.crop_at(t, canvas.size),
+                                    canvas.size, progress, ctx, particle, self._particle_index)
         # One point pass only: no saturation/contrast/sharpen stack on skin.
         # The LUT warms highlights, cools shadows, lifts crushed blacks, and
         # carries the sub-one-percent living-light flicker when asked.
@@ -169,8 +210,11 @@ class CinematicFullbleed(Layer):
         if self._grade == "amber-teal":
             frame = frame.point(list(_lut_for(factor)))
         elif self._flicker:
-            frame = frame.point(list(_lut_for(factor))) if False else ImageEnhance.Brightness(frame).enhance(factor)
-        if self._foreground != "none":
+            frame = ImageEnhance.Brightness(frame).enhance(factor)
+        if self._light_options is not None:
+            threshold, radius, strength = self._light_options
+            frame = practical_light(frame, threshold, radius * canvas.size[1] / REFERENCE_HEIGHT, strength)
+        if self._foreground != "none" and self._particle_index is None:
             frame = ImageChops.screen(frame, self._foreground_layer(canvas.size, t))
         if self._vignette > 0:
             mask = self._vig_cache.get(canvas.size)
@@ -190,6 +234,18 @@ class CinematicFullbleed(Layer):
     def _foreground_layer(self, size: tuple[int, int], t: float) -> Image.Image:
         """Very soft procedural foreground; alpha is capped so faces stay clean."""
         w, h = size
+        if self._particle_options is not None:
+            options = self._particle_options
+            key = (self._foreground, w, h)
+            tile = self._fg_cache.get(key)
+            if tile is None:
+                scale = h / REFERENCE_HEIGHT
+                tile = particle_tile(self._foreground, size, options["count"], options["seed"],
+                    (options["radius"][0] * scale, options["radius"][1] * scale), options["blur"] * scale)
+                tile = repeat_particle_tile(tile)
+                self._fg_cache = {key: tile}
+            speed = tuple(v * h / REFERENCE_HEIGHT for v in options["speed"])
+            return particle_frame(tile, t, speed, options["strength"], options["exclusions"], size)
         key = (self._foreground, w, h)
         sprite = self._fg_cache.get(key)
         if sprite is None:

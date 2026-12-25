@@ -69,6 +69,9 @@ class SceneScope:
     subjects: Mapping[str, tuple] = field(default_factory=dict)    # VA id -> boxes `(x0, y0, x1, y1)` of the main subject in picture pixels (VK-108)
     origin: tuple[str, str, bool] | None = None
 
+    render_seconds: float | None = None
+    slot_seconds: float | None = None
+
     def at(self, moment: object) -> float:
         """Scene seconds of a time written in the scene file."""
         return self.moment.at(self.name, moment)

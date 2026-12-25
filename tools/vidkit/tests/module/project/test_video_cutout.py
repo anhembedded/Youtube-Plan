@@ -52,6 +52,79 @@ class TestVideoCutout(unittest.TestCase):
     def report(self):
         return json.loads((self.root / "out" / "cutout-report.json").read_text(encoding="utf-8"))
 
+    def test_manual_mask_preserves_alignment_and_existing_alpha(self):
+        source = self.photos / "manual.png"
+        Image.new("RGBA", (40, 30), (80, 40, 20, 128)).save(source)
+        mask = self.root / "mask.png"
+        Image.new("L", (40, 30), 128).save(mask)
+        code, _ = self.run_command(inputs=(source,), manual_mask=mask)
+        self.assertEqual(code, 0)
+        with Image.open(self.root / "out" / "manual-cutout.png") as image:
+            self.assertEqual(image.size, (40, 30))
+            self.assertEqual(image.getpixel((5, 5)), (80, 40, 20, 64))
+        self.assertEqual(self.report()["items"]["manual.png"]["method"], "manual-mask")
+
+    def test_manual_mask_wrong_size_reports_failure(self):
+        mask = self.root / "mask.png"
+        Image.new("L", (5, 5), 255).save(mask)
+        code, _ = self.run_command(inputs=(self.photos / "VA-2.png",), manual_mask=mask)
+        self.assertEqual(code, 1)
+
+    def test_manual_mask_exports_filled_background_with_hash(self):
+        source = self.photos / "VA-2.png"
+        mask = self.root / "mask.png"
+        Image.new("L", (40, 30), 0).save(mask)
+        code, _ = self.run_command(inputs=(source,), manual_mask=mask, background_fill="blur-fill")
+        self.assertEqual(code, 0)
+        entry = self.report()["items"]["VA-2.png"]
+        self.assertEqual(entry["background_fill"], "blur-fill")
+        self.assertTrue((self.root / "out" / entry["background"]).is_file())
+        self.assertEqual(len(entry["background_sha256"]), 64)
+
+    def test_force_background_publish_failure_restores_previous_pair(self):
+        source = self.photos / "VA-2.png"
+        mask = self.root / "mask.png"
+        Image.new("L", (40, 30), 128).save(mask)
+        options = dict(inputs=(source,), manual_mask=mask, background_fill="blur-fill")
+        self.assertEqual(self.run_command(**options)[0], 0)
+        out = self.root / "out"
+        cut, bg = out / "VA-2-cutout.png", out / "VA-2-bg.png"
+        before = (cut.read_bytes(), bg.read_bytes(), self.report()["items"][source.name])
+        Image.new("L", (40, 30), 64).save(mask)
+        original_replace = Path.replace
+
+        def fail_background(path, destination):
+            if path.name == "VA-2-bg.png.part":
+                raise OSError("simulated background publication failure")
+            return original_replace(path, destination)
+
+        with patch.object(Path, "replace", fail_background):
+            self.assertEqual(self.run_command(force=True, **options)[0], 1)
+        self.assertEqual((cut.read_bytes(), bg.read_bytes()), before[:2])
+        self.assertEqual(self.report()["items"][source.name], before[2])
+        self.assertFalse(list(out.glob("*.part")))
+
+    def test_force_background_stage_failure_preserves_previous_pair(self):
+        source, mask = self.photos / "VA-2.png", self.root / "mask.png"
+        Image.new("L", (40, 30), 128).save(mask)
+        options = dict(inputs=(source,), manual_mask=mask, background_fill="blur-fill")
+        self.assertEqual(self.run_command(**options)[0], 0)
+        out = self.root / "out"
+        cut, bg = out / "VA-2-cutout.png", out / "VA-2-bg.png"
+        before = (cut.read_bytes(), bg.read_bytes(), self.report()["items"][source.name])
+        original_save = Image.Image.save
+
+        def fail_background(image, path, *args, **kwargs):
+            if Path(path).name == "VA-2-bg.png.part":
+                raise OSError("simulated background staging failure")
+            return original_save(image, path, *args, **kwargs)
+
+        with patch.object(Image.Image, "save", fail_background):
+            self.assertEqual(self.run_command(force=True, **options)[0], 1)
+        self.assertEqual((cut.read_bytes(), bg.read_bytes()), before[:2])
+        self.assertEqual(self.report()["items"][source.name], before[2])
+        self.assertFalse(list(out.glob("*.part")))
+
     def test_regression_no_photograph_is_ever_overwritten_and_the_report_keeps_earlier_runs(self):
         """VK-93: incident of the 2026-11-29 review: a rerun emptied the report, and --force or --contact-sheet could replace a photograph."""
         out = self.root / "out"

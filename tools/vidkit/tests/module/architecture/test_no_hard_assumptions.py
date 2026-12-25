@@ -13,6 +13,7 @@ CAP = 50 * 1024 * 1024
 
 # (file relative to vidkit/, value) -> reason
 EXCEPTIONS = {
+    ("fx/impl/cinematic_depth.py", 720): "Cinematic authoring unit from SRC-692, scaled to every output height",
     ("core/models/types.py", 1080): "Theme default reference width: a value of the profile, overridable",
     ("core/models/types.py", 1920): "Theme default reference height: a value of the profile, overridable",
     ("project/impl/cli.py", 1080): "demo command default width; --width overrides it",

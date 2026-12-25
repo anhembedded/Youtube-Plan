@@ -90,10 +90,32 @@ class TestMusicDucking(unittest.TestCase):
                 SoundCue(Path("hit.mp3"), 1.0, -20.0, kind="sfx")]
         cmd = FfmpegSoundMixer.command("ffmpeg", cues, 18.0, Path("o.wav"))
         graph = cmd[cmd.index("-filter_complex") + 1]
-        self.assertIn("asplit=3[c1][vs0][vs1]", graph)
+        self.assertIn("[v1]asplit=2[c1][control1]", graph)
+        self.assertIn("asplit=2[vs0][vs1]", graph)
         self.assertEqual(graph.count("sidechaincompress=threshold=0.03:ratio=3"), 2)
         self.assertIn("[b2][vs0]sidechaincompress", graph)
         self.assertIn("adelay=1000|1000[c4]", graph)  # sfx not ducked
+
+    def test_all_voice_cues_drive_ducking_and_sidechain_is_padded(self):
+        cues = [SoundCue(Path("first.wav"), 0.0, kind="voice"),
+                SoundCue(Path("second.wav"), 4.0, kind="voice"),
+                SoundCue(Path("bed.wav"), 0.0, kind="bgm")]
+        cmd = FfmpegSoundMixer.command("ffmpeg", cues, 10.0, Path("o.wav"))
+        graph = cmd[cmd.index("-filter_complex") + 1]
+        self.assertIn("[v1]asplit=2[c1][control1]", graph)
+        self.assertIn("[v2]asplit=2[c2][control2]", graph)
+        self.assertIn("[control1][control2]amix=inputs=2:normalize=0:duration=longest", graph)
+        self.assertIn("apad=whole_dur=10", graph)
+        self.assertIn("[b3][vs0]sidechaincompress", graph)
+
+    def test_ducked_background_uses_voice_only_as_control(self):
+        cues = [SoundCue(Path("voice.wav"), 0.0, kind="voice"),
+                SoundCue(Path("bed.wav"), 0.0, kind="bgm")]
+        cmd = FfmpegSoundMixer.command("ffmpeg", cues, 8.0, Path("o.wav"), include_voice=False)
+        graph = cmd[cmd.index("-filter_complex") + 1]
+        self.assertIn("[c1]anullsink", graph)
+        self.assertIn("[0:a][c2]amix=inputs=2", graph)
+        self.assertIn("[b2][vs0]sidechaincompress", graph)
 
     def test_without_a_voice_cue_nothing_is_ducked(self):
         cues = [SoundCue(Path("bed.mp3"), 0.0, -12.0, seconds=9.0, kind="bgm")]

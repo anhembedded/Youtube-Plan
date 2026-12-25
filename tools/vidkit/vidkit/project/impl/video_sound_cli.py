@@ -32,6 +32,7 @@ def add_sound_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("folder", type=Path, help="the project folder")
     parser.add_argument("--under-margin", dest="under_margin", type=float, default=None, help=f"dB of slack below the niche pack's lower bed limit before SOUND-UNDER (default {DEFAULT_UNDER_MARGIN_DB:g}: the mean level of a scene moves a few dB)")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
+    parser.add_argument("--stems", action="store_true", help="export post-duck BGM and separate effects WAVs")
     add_json_argument(parser)
 
 
@@ -65,6 +66,31 @@ class StandardSoundCommand(SoundCommand):
                 self._reporter.record_output(f"sound-{kind}", path)
         return mixes
 
+    def _export_stems(self, rows, seconds: float, folder: Path, name: str) -> Path:
+        voice_and_music = [cue for cue, kind, _ in rows if kind in ("voice", "music")]
+        effects = [cue for cue, kind, _ in rows if kind == "sfx"]
+        background = self._mixer.mix_ducked_background(
+            voice_and_music, seconds, folder / f"{name}_bgm-ducked.wav")
+        sfx = self._mixer.mix(effects, seconds, folder / f"{name}_sfx.wav")
+        self._reporter.record_output("sound-bgm-ducked", background)
+        self._reporter.record_output("sound-sfx", sfx)
+        return background
+
+    def _dialogue_metrics(self, voice: Path, background: Path, seconds: float) -> list[dict]:
+        # Clip the detected gaps and measure the remaining windows on both stems.
+        quiet = self._meter.silence(voice, 0.25, -45.0)
+        windows = []
+        cursor = 0.0
+        for start, end in (*quiet, (seconds, seconds)):
+            start = min(seconds, start)
+            if start - cursor >= 0.1:
+                levels = self._meter.levels_between(voice, cursor, start)
+                windows.append({"start": cursor, "end": start, "voice_lufs": levels.integrated if start - cursor >= 0.4 else None,
+                                "voice_mean_db": self._meter.mean_between(voice, cursor, start),
+                                "bgm_mean_db": self._meter.mean_between(background, cursor, start)})
+            cursor = max(cursor, seconds if end is None else end)
+        return windows
+
     def run(self, options: SoundOptions) -> int:
         """Mix, measure, print the table, record the `sound` key and the findings; returns 0 unless an error stops it."""
         try:
@@ -75,8 +101,17 @@ class StandardSoundCommand(SoundCommand):
             spec = built.scene_file
             rows = [(cue, kind, cue_row(cue, kind, built.seconds, self._length(cue))) for cue in built.cues for kind in [classify(cue, project, spec)]]
             mixes = self._mix(built, rows, project.output / "sound", project.name)
+            background = None
+            if options.stems:
+                background = self._export_stems(rows, built.seconds, project.output / "sound", project.name)
             scenes = measure_scenes(self._meter, mixes, built.scene_spans, rows, built.seconds, pack.review.silence_seconds, pack.review.silence_noise_db)
             whole = self._meter.levels(mixes["full"])
+            if background is not None:
+                self._reporter.record_data("sound_dialogue", {
+                    "windows": self._dialogue_metrics(mixes["voice"], background, built.seconds),
+                    "stem_level": "before master normalization",
+                    "master_lra_lu": whole.range, "master_true_peak_dbtp": whole.peak,
+                })
             margin = DEFAULT_UNDER_MARGIN_DB if options.under_margin_db is None else options.under_margin_db
             for line in table_lines(scenes, (whole.integrated, whole.peak)):
                 self._reporter.info(line)
@@ -97,7 +132,7 @@ def run_video_sound(args: argparse.Namespace, reporter=None) -> int:
     >>> run_video_sound.__name__
     'run_video_sound'
     """
-    options = SoundOptions(args.folder, getattr(args, "repo", None), getattr(args, "under_margin", None))
+    options = SoundOptions(args.folder, getattr(args, "repo", None), getattr(args, "under_margin", None), getattr(args, "stems", False))
     reporter = reporter or ConsoleReporter()
     repo = repo_or_report(options.repo, options.folder, reporter)
     if repo is None:

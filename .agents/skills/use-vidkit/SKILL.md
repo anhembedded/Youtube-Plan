@@ -66,3 +66,7 @@ flowchart TD
 
 ## 5. Capabilities Index
 Before choosing a command, layer, key, or answering "can vidkit do X?", read [references/capabilities.md](references/capabilities.md). Do not invent keys: unknown keys fail validation.
+
+## Mask thủ công cùng tọa độ
+
+Dùng `video-cutout <master> --out <thư mục> --manual-mask <mask.png>` khi đã có mask grayscale cùng kích thước. Kiểm sheet trước khi dùng layer; xem `tools/vidkit/docs/USAGE.md`.

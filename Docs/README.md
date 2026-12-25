@@ -149,6 +149,7 @@ AMN-13 đã hoàn tất cả 3 tập bản dài tiếng Anh cho series [The Stra
 | [Discover AMN-16 World Tales Retold in Vietnamese](Niches/AMN-16_World-Tales-Retold-Vietnamese/Research/Discover.md) | 2 Discover (`EPIC-048`) | 1.0 `DA-1..DA-10`, `DS-1..DS-11`, chấm 4 lớp |
 | [EPIC-049 — De-risk AMN-16](../Tasks/epics/EPIC-049_derisk-world-tales-vietnamese/README.md) | 3 De-risk (`AMN-16`) | In progress (`2/3`); 049A, 049B xong; 049C chờ owner |
 | [EPIC-052 — `vidkit` tận dụng phần cứng của máy owner](../Tasks/epics/EPIC-052_vidkit-host-utilisation/README.md) | Quy trình sản xuất (vidkit) | Planned (`0/6`); `A`, `B` Ready; `Q-055`, `Q-056` đã duyệt |
+| [EPIC-054 — Vidkit Cinematic 2.5D](../Tasks/epics/EPIC-054_vidkit-cinematic-25d/README.md) | Quy trình sản xuất (Vidkit) | Planned (0/10). [Đánh giá spec](Project-Management/Initiation-phase/De-risk/Vidkit-Cinematic-25D-Spec-Assessment.md) |
 | [EPIC-050 — Kiểm tự động để mỗi video ba điểm duyệt](../Tasks/epics/EPIC-050_video-process-fewer-approvals/README.md) | Quy trình sản xuất (vidkit) | Backlog (`0/4`); bản nháp |
 | [EPIC-048 — Discover AMN-16](../Tasks/epics/EPIC-048_discover-world-tales-vietnamese/README.md) | 2 Discover (`AMN-16`) | In progress (`2/2` task); Gate 2 PASS (`D-223`) |
 | [AMN-15 English Learning System](Niches/AMN-15_English-Learning-System/Niche.md) | 3 De-risk (`EPIC-038`) | 1.4 Gate 2 PASS (`OPT-A`, [D-204](Decisions/D-204_amn15-gate2-pass-sl04-narrow-derisk.md)); cập nhật `No Vietnamese Narration`, `Creative Vision`, `CVLS v0.1` và mở `Spike S-2` (`15–20s` `Gemma × Cap`, [D-206](Decisions/D-206_amn15-cvls-and-15s-remotion-spike.md)) trước Pilot 01 |
@@ -646,6 +647,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | ID | Nguồn dữ liệu (Source) | Loại nguồn | Ngày kiểm tra |
 | :--- | :--- | :--- | :--- |
 | SRC-1 | Câu trả lời của owner trong chat: ý tưởng dự án, remake không copy, phê duyệt, ngân sách, thời gian, deadline, kết thúc dự án, dịch thuật, channel mới | The owner | 2026-10-29 |
+| SRC-692 | Spec Vidkit Cinematic 2.5D Layer/Cutout, Camera Continuity và Dialogue-First Audio do owner gửi. [Bản gốc](Evidence/SRC-692.txt) | Yêu cầu của owner và số đo pilot cần tái lập | Nhận 2026-12-25 |
 | SRC-2 | Owner trong chat: *"Owner chưa biết nên tối ưu thuật toán youtube như nào, hoặc công thức thành công như nào"* | The owner | 2026-10-30 |
 | SRC-3 | YouTube Help, "YouTube Partner Program overview & eligibility" — https://support.google.com/youtube/answer/72851 | YouTube policy | Kiểm tra 2026-10-30 |
 | SRC-4 | YouTube Official Blog, "YouTube Partner Program updates for 2027" (đăng ngày 2026-08-10) — https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/ | YouTube announcement | Kiểm tra 2026-10-30 |

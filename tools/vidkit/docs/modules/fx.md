@@ -199,3 +199,7 @@ Nhập `core` (`Effect`, `Camera`, `ImageSampler`, `Picture`, `Canvas`, `Ctx`, `
 ## 12. FX-17 ở EPIC-025 (VK-95, VK-97)
 - `FootageLayer.footage_clips()` trả đoạn khung của lớp để pha chuyển động chuẩn bị.
 - Khung đục, đúng khổ, khung cắt trùng toàn khung được ghi thẳng (không lấy mẫu); test so byte `tests/module/fx/test_footage_fast_path.py`.
+
+### Cinematic camera easing
+
+`CinematicFullbleed` dùng `camera.easing` tùy chọn `smooth` (mặc định) hoặc `linear`. Cả zoom và pan dùng cùng đồng hồ và giới hạn camera đã có. Với `linear`, các đoạn cùng ảnh và cùng vận tốc có thể nối liên tục. Test `TestContinuousCamera` kiểm tra vận tốc và đầu vào sai.

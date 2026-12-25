@@ -9,7 +9,11 @@ magnified impasto / temporal-noise texture the owner rejected.
 """
 from __future__ import annotations
 
-from vidkit.core import VidkitError
+import math
+
+from PIL import ImageFilter
+
+from vidkit.core import Picture, Span, VidkitError
 from vidkit.fx import CinematicFullbleed, CinematicTypography
 from vidkit.scene import Layer
 
@@ -25,11 +29,59 @@ def _extra(spec) -> dict:
     return dict(getattr(spec, "extra", {}) or {})
 
 
+def _depth_layers(extra, picture, scope):
+    raw = extra.get("depth_stack")
+    if raw is None:
+        return ()
+    if not isinstance(raw, list) or len(raw) < 2:
+        raise VidkitError("depth needs at least two layers", scene=scope.name, fix="add background and subject layers")
+    layers = []
+    for index, item in enumerate(raw):
+        if not isinstance(item, dict) or not isinstance(item.get("picture"), str):
+            raise VidkitError("each depth layer needs a picture", scene=scope.name)
+        unknown = set(item) - {"picture", "role", "parallax_px", "opacity", "blend", "blur_px"}
+        if unknown:
+            raise VidkitError(f"unsupported depth keys: {sorted(unknown)}", scene=scope.name)
+        role = item.get("role", "background" if index == 0 else "subject")
+        if role not in ("background", "subject", "foreground"):
+            raise VidkitError(f"invalid depth role {role!r}", scene=scope.name)
+        if index == 0 and role != "background":
+            raise VidkitError("the first depth layer must be background", scene=scope.name)
+        plate = lookup(scope.pictures, item["picture"], "picture", scope)
+        if plate.size != picture.size:
+            raise VidkitError("depth layer size must match master", scene=scope.name)
+        if index and plate.image.mode != "RGBA":
+            raise VidkitError("depth subject and foreground need RGBA", scene=scope.name,
+                              fix="export the layer as an RGBA PNG")
+        parallax, opacity = float(item.get("parallax_px", 0)), float(item.get("opacity", 1))
+        blur = float(item.get("blur_px", 0))
+        if not math.isfinite(blur) or not 0 <= blur <= 24:
+            raise VidkitError("depth blur_px must be between 0 and 24", scene=scope.name)
+        if blur:
+            blurred = plate.image.convert("RGBa").filter(ImageFilter.GaussianBlur(blur)).convert("RGBA")
+            plate = Picture(blurred, plate.backdrop)
+        blend = item.get("blend", "normal")
+        if not math.isfinite(parallax) or abs(parallax) > 24 or not math.isfinite(opacity) or not 0 <= opacity <= 1 or blend not in ("normal", "screen"):
+            raise VidkitError("invalid depth parallax, opacity or blend", scene=scope.name)
+        layers.append((plate, parallax, opacity, blend))
+    _validate_background(layers[0], scope)
+    return tuple(layers)
+
+
+def _validate_background(layer, scope):
+    background, shift, opacity, blend = layer
+    if opacity != 1 or blend != "normal":
+        raise VidkitError("depth background must be opaque and normal blend", scene=scope.name,
+                          fix="use an opaque filled background plate")
+    if background.image.convert("RGBA").getchannel("A").getextrema() != (255, 255):
+        raise VidkitError("depth background has transparent pixels", scene=scope.name,
+                          fix="supply an opaque filled background plate")
+
 class CinematicFullbleedFactory(LayerFactory):
     """`cinematic-fullbleed`: one still, full frame, restrained camera.
 
     Keys: `picture` (required), `focal` [x, y] ratios, `camera`
-    {move, zoom_from, zoom_to, pan_x, pan_y}, `foreground`
+    {move, zoom_from, zoom_to, pan_x, pan_y, easing}, `foreground`
     (none/warm-bokeh/candle-bokeh/dust/sun-dust/rain), `flicker`,
     `grade` (amber-teal/none), `grain` (0..1 amount; legacy values above
     1 are read as ffmpeg noise strength and capped), `vignette`
@@ -47,10 +99,30 @@ class CinematicFullbleedFactory(LayerFactory):
                               fix="add `picture` naming a picture of the scene")
         picture = lookup(scope.pictures, picture_name, "picture", scope)
         focal = extra.get("focal") or (0.5, 0.38)
+        camera = extra.get("camera") or {}
+        span = span_of(spec, scope)
+        camera_seconds = None
+        if camera.get("easing") == "linear" and spec.span is None:
+            camera_seconds = scope.slot_seconds or scope.seconds
+            if scope.render_seconds is not None:
+                span = Span(0.0, scope.render_seconds)
+        particle_between = extra.get("particle_between", "top")
+        if particle_between not in ("top", "subject-foreground"):
+            raise VidkitError("invalid particle_between", scene=scope.name)
+        particle_index = None
+        if particle_between == "subject-foreground":
+            stack = extra.get("depth_stack", [])
+            roles = [item.get("role", "background" if i == 0 else "subject") for i, item in enumerate(stack)]
+            if "subject" not in roles or "foreground" not in roles or roles.index("foreground") <= max(i for i, role in enumerate(roles) if role == "subject"):
+                raise VidkitError("particle_between needs subject then foreground depth roles", scene=scope.name)
+            particle_index = roles.index("foreground")
         return CinematicFullbleed(
-            picture, span_of(spec, scope), scope.source, scope.sampler,
+            picture, span, scope.source, scope.sampler,
             focal=(float(focal[0]), float(focal[1])),
-            camera=extra.get("camera") or {},
+            camera=camera, camera_seconds=camera_seconds,
+            depth=_depth_layers(extra, picture, scope), master_id=picture_name,
+            particle_options=extra.get("particle_options"), light_options=extra.get("light_options"),
+            particle_index=particle_index,
             foreground=str(extra.get("foreground", "none")),
             flicker=bool(extra.get("flicker", False)),
             grade=str(extra.get("grade", "amber-teal")),

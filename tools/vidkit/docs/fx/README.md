@@ -114,3 +114,5 @@ Các lớp không có mã `FX-nn` (khóa của từng lớp ở [KEYS.md](KEYS.m
 Transition timeline viết bằng chữ: `dissolve`/`crossfade` = FX-11, `fade-black` = FX-12 với `floor` đen, `soft-open` = FX-12. Overlay (title/chapter) chạy qua cut được: compiler cắt theo từng video clip và giữ `span_offset`/`total_seconds` để fade không khởi động lại ở cut; overlay hở trên gap không hình vẫn là TL-06.
 
 Âm thanh timeline: voice clip khai `gain_db` từng câu (chuẩn hóa vai diễn ngang người dẫn theo LUFS đo được); BGM khai `below_voice_db` và mixer sidechain-duck nhạc dưới voice (~6 dB khi có thoại, threshold −30 dB, ratio 3, attack 25 ms, release 400 ms) nên nhạc nâng được ở khoảng lặng/ending mà không át lời.
+
+`cinematic-fullbleed` hỗ trợ `particle_options` bật chế độ hạt lặp liền mép, dịch dưới pixel. Các khóa gồm `count`, `seed`, `radius_px` `[min,max]`, `blur_px`, `speed` `[x,y]`, `strength` từ 0 đến 1 và `exclude` gồm các hộp `[left,top,right,bottom]` theo tỷ lệ khung. Kích thước và vận tốc quy chiếu 720p. Preset thêm `mist` và `red-glow` cần khai báo `particle_options`. Không khai báo object này giữ hành vi cũ.

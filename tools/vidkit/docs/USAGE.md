@@ -251,3 +251,19 @@ Camera `units: ratio` hiện dùng `smooth` hoặc `linear`; `curve` và `shots.
 Chạy từ `tools/vidkit`: `python -m vidkit.project.impl.video_presentation_cli <presentation-input.json> --assets-root <Channel> --out-dir <output>`. Đây là entry point riêng, chưa đăng ký trong dispatcher `vidkit`. Kết quả là JSON gồm video PNG, sáu booklet PNG, PDF và reader HTML. `--video-size`, `--booklet-size`, `--fonts-root`, `--chrome-path` chọn viewport/font/browser; `--debug-fallback` chỉ dành fixture, không dùng để nghiệm thu production.
 
 `presentation-input.json` là render view ghép từ episode canonical và art bindings có sẵn (xem ví dụ Pilot dưới `owner-review/epic042e/`); chữ lấy từ canonical fields, đường dẫn tương đối theo `--assets-root`. Production kiểm ảnh note, environment, hai sprite, paper surface và bìa booklet; thiếu file dừng bằng lỗi nêu khóa. Thời lượng mặc định của plate chưa thay phép đo audio/timeline; preview có tiếng phải dùng cue và thời lượng nguồn đo thật. Booklet giữ toàn bộ tranh bằng `contain`, PDF nhúng RGB lossless ở `150 dpi`.
+
+### Camera liên tục của cinematic-fullbleed
+
+Đặt `camera.easing` là `linear` để zoom và pan chạy đều trong một clip. Khi nối hai clip cùng ảnh, đặt zoom, focal và vận tốc khớp nhau ở biên. Với pan, focal là tâm đường đi nên hai clip có cùng pan cần focal khác nhau để điểm cuối clip trước bằng điểm đầu clip sau. Camera có thể bị giới hạn tại mép ảnh, cần kiểm khung thực tế. Mặc định `smooth` giữ easing trước đây. Giá trị khác được báo lỗi.
+
+### Mặt nạ thủ công cho ảnh cùng tọa độ
+
+`video-cutout <master> --out <thư mục> --manual-mask <mask.png>` nhận một master và một mask grayscale 8-bit cùng kích thước, trắng giữ chủ thể và đen cho trong suốt. Alpha sẵn có được nhân với mask. Đầu ra giữ kích thước master và ghi phương pháp, đường dẫn mask vào report. Không dùng `--crop-margin` với tùy chọn này.
+
+Dùng cùng tên nhóm trong `camera.continuity` trên hai clip kề nhau và đặt `"transition": "cut"` ở clip sau. Vidkit kiểm tra master, crop, chiều chuyển động và tốc độ thực tế tại biên. Chuyển cảnh dissolve vẫn có thể giữ khung cuối của clip tuyến tính khi không dùng nhóm nối.
+
+`video-sound --stems` xuất thêm WAV BGM sau ducking và WAV hiệu ứng, cùng LRA, true peak và mức thoại/BGM trong các khoảng có tiếng thoại trong JSON. Các stem giữ mức trước khi chuẩn hóa toàn bản mix.
+
+`cinematic-fullbleed` nhận `depth_stack` là mảng plate theo thứ tự nền, chủ thể, tiền cảnh. Mỗi plate khai `picture` và có thể khai `role`, `parallax_px`, `blur_px`, `opacity`, `blend`. Nền phải phủ kín, subject và foreground cần RGBA cùng kích thước ảnh master. Đặt `particle_between` thành `subject-foreground` để tiền cảnh che hạt. Dùng `particle_options` để đặt seed, số hạt, tốc độ, kích cỡ, blur và vùng loại trừ. `light_options` chỉnh ngưỡng, bán kính và cường độ glow.
+
+Thêm `--background-fill blur-fill`, `--background-fill opencv-inpaint` hoặc `--background-fill clone-mirror` để xuất thêm `<master>-bg.png` cùng kích thước, kèm phương pháp và hash trong report. `opencv-inpaint` cần nhóm `motion`; `clone-mirror` từ chối nếu vùng phản chiếu vẫn bị mask. Kiểm nền bằng mắt ở biên chuyển động vì blur/inpaint không bảo đảm xóa bóng chủ thể.

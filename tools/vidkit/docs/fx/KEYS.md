@@ -516,6 +516,25 @@ Chỉ hai nhóm bảng áp dụng cho `timeline.json` (D-213): **Khóa chung c�
 | `tint_amount` | `number` | — | Mức phủ màu từ 0 đến 1. |
 | `strength` | `number` | — | Mức áp chung từ 0 đến 1 (1 = đủ). |
 
+## Hiệu ứng `cinematic-fullbleed`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `picture` | `string` | — | Ảnh master. |
+| `focal` | `point` | — | Tâm đường camera theo tỷ lệ khung nguồn. |
+| `camera` | `object` | — | Cấu hình chuyển động camera. |
+| `depth_stack` | `list` | — | Các plate có cùng hệ tọa độ, nền nằm dưới. |
+| `foreground` | `string` | — | Preset hạt. |
+| `particle_between` | `string` | — | Vị trí hạt trong stack hoặc trên cùng. |
+| `particle_options` | `object` | — | Cấu hình hạt, đơn vị theo 720p. |
+| `light_options` | `object` | — | Cấu hình quầng sáng. |
+| `grade` | `string` | — | Tông màu cinematic. |
+| `flicker` | `bool` | — | Bật dao động đèn. |
+| `grain` | `number` | — | Lượng grain. |
+| `vignette` | `any` | — | Cường độ vignette hoặc soft. |
+| `letterbox_ratio` | `number` | — | Tỷ lệ thanh đen trên chiều cao. |
+| `letterbox_px_1080` | `number` | — | Chiều cao thanh đen tính ở 1080p. |
+
 ## Hiệu ứng `comic-bubble`
 
 | Khóa | Kiểu | Mặc định | Mô tả |

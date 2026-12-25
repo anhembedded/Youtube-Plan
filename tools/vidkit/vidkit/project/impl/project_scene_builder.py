@@ -24,6 +24,7 @@ from ..models.scene_model import CameraSpec, JoinSpec, SceneFileSpec, SceneSpec
 from ..models.video_build import SceneScope
 from ..models.video_project import VideoProject
 
+from .cinematic_continuity import check_cinematic_continuity
 from .clip_moment_resolver import ClipMomentResolver
 from .composition_delivery_policy import CompositionDeliveryPolicy
 from .envelope_motion import LazyEnvelope
@@ -102,10 +103,11 @@ class ProjectSceneBuilder(SceneGraphBuilder):
         for k, s in enumerate(spec.scenes):
             f_count = slots[k].frames + (joins[k].frames if k < len(slots) - 1 else 0)
             with guarded(name, s.name):
-                scenes.append(self._scene(s, spans[s.name], f_count, size, fps, pictures, resolver, cues, project.lang, clips, spec.source_size or 30, motions, origins, spec.subjects, envelopes, project.folder))
+                scenes.append(self._scene(s, spans[s.name], f_count, size, fps, pictures, resolver, cues, project.lang, clips, spec.source_size or 30, motions, origins, spec.subjects, envelopes, project.folder, slots[k].frames / fps))
 
         total = slots[-1].start + slots[-1].frames
         video = SequentialScene(project.name, Composition(*size, fps, total / fps), scenes, slots, joins, SmoothStep())
+        check_cinematic_continuity(video)
         return video, total / fps
 
     def subtitle_setup(self, spec: SceneFileSpec, project: VideoProject) -> tuple:
@@ -139,6 +141,8 @@ class ProjectSceneBuilder(SceneGraphBuilder):
     def _join(self, spec: JoinSpec | None, fps: int) -> Join:
         fx = spec.fx if spec else self._pack.join.fx
         sec = spec.seconds if spec else self._pack.join.seconds
+        if sec == 0:
+            return Join(0)
         transition = self._transitions.get(fx)()
         extra = {"floor": list(spec.floor)} if spec is not None and spec.floor else {}
         return Join(round(sec * fps), transition.make({"fx": fx, "seconds": sec, **extra}, self._blender))
@@ -146,12 +150,14 @@ class ProjectSceneBuilder(SceneGraphBuilder):
     def _scene(self, spec: SceneSpec, span: SceneSpan, frames: int, size: tuple[int, int], fps: int,
                pictures: dict[str, Picture | PictureReference], resolver: MomentResolver, cues: list[Cue],
                lang: str | None = None, clips: dict[str, Path] | None = None, source_size: int = 30,
-               motions: dict[str, dict] | None = None, origins: dict[int, LayerOrigin] | None = None, subjects: dict | None = None, envelopes: dict | None = None, folder: Path | None = None) -> Scene:
+               motions: dict[str, dict] | None = None, origins: dict[int, LayerOrigin] | None = None, subjects: dict | None = None, envelopes: dict | None = None, folder: Path | None = None, slot_seconds: float | None = None) -> Scene:
         seconds = span.end - span.start
         scope = SceneScope(span.name, spec.source, seconds, size, pictures, {}, self._sampler, self._blender, self._cameras, resolver, clips or {}, self._footage, fps, source_size, motions or {}, self._motion_cache, subjects=subjects or {}, envelopes=envelopes or {}, sound_start=span.start, folder=folder)
         cameras = {n: self._camera(n, c, scope) for n, c in spec.cameras.items()}
         scope = SceneScope(span.name, scope.source, seconds, size, pictures, cameras, self._sampler, self._blender, self._cameras, resolver, clips or {}, self._footage, fps, source_size, motions or {}, self._motion_cache, subjects=subjects or {}, envelopes=envelopes or {}, sound_start=span.start, folder=folder)
         self._check_maps(spec, span.name, lang)
+        scope = dataclasses.replace(scope, render_seconds=frames / fps,
+                                    slot_seconds=slot_seconds)
         layers = self._entry_layers(spec, scope, origins) + self._frame_layers(spec, scope, span, cues, origins)
         return LayeredScene(span.name, Composition(*size, fps, max(frames, 1) / fps), tuple(layers))
 

@@ -26,13 +26,13 @@ class FfmpegSoundMixer(SoundMixer):
         self.executable, self._rate = ffmpeg, rate
 
     @staticmethod
-    def command(exe: str, cues: Sequence[SoundCue], seconds: float, out: Path, rate: int = 48000, loudness: Loudness | None = None) -> list[str]:
+    def command(exe: str, cues: Sequence[SoundCue], seconds: float, out: Path, rate: int = 48000, loudness: Loudness | None = None, include_voice: bool = True) -> list[str]:
         """The ffmpeg argument list (pure; paths are written with `/`)."""
         cmd = [exe, "-y", "-loglevel", "error", "-f", "lavfi", "-t", f"{seconds:g}", "-i", f"anullsrc=r={rate}:cl=stereo"]
         parts = []
-        voice_k = next((k for k, c in enumerate(cues, 1) if c.kind == "voice"), None)
+        voice_ks = [k for k, c in enumerate(cues, 1) if c.kind == "voice"]
         bgm_ks = [k for k, c in enumerate(cues, 1) if c.kind == "bgm"]
-        duck = voice_k is not None and bool(bgm_ks)   # music rides up in pauses, ducks under speech
+        duck = bool(voice_ks) and bool(bgm_ks)   # music rides up in pauses, ducks under speech
         for k, cue in enumerate(cues, 1):
             cmd += ["-i", cue.path.as_posix()]
             ms = round(cue.start * 1000)
@@ -40,21 +40,40 @@ class FfmpegSoundMixer(SoundMixer):
             cut = f"atrim=start={cue.clip[0]:g}:end={cue.clip[1]:g},asetpts=PTS-STARTPTS," if cue.clip else ""
             tempo = f"atempo={cue.speed:g}," if cue.speed != 1.0 else ""
             fit = FfmpegSoundMixer.fit(cue)
-            out_label = f"v{voice_k}" if duck and k == voice_k else f"b{k}" if duck and cue.kind == "bgm" else f"c{k}"
+            out_label = f"v{k}" if duck and cue.kind == "voice" else f"b{k}" if duck and cue.kind == "bgm" else f"c{k}"
             parts.append(f"[{k}:a]aformat=sample_rates={rate}:channel_layouts=stereo,{cut}{tempo}{loop}{fit}volume={cue.gain_db:g}dB,adelay={ms}|{ms}[{out_label}]")
         if duck:
+            for k in voice_ks:
+                parts.append(f"[v{k}]asplit=2[c{k}][control{k}]")
+            voices = "".join(f"[control{k}]" for k in voice_ks)
             splits = "".join(f"[vs{n}]" for n in range(len(bgm_ks)))
-            parts.append(f"[v{voice_k}]asplit={len(bgm_ks) + 1}[c{voice_k}]{splits}")
+            parts.append(f"{voices}amix=inputs={len(voice_ks)}:normalize=0:duration=longest,"
+                         f"apad=whole_dur={seconds:g},asplit={len(bgm_ks)}{splits}")
             for n, k in enumerate(bgm_ks):
                 # ~6 dB of ducking at narration level (RMS about -20 dBFS over a
                 # -30 dB threshold at ratio 3); full level returns in pauses and
                 # over a voiceless ending, where the bed is meant to be heard.
                 parts.append(f"[b{k}][vs{n}]sidechaincompress=threshold=0.03:ratio=3:attack=25:release=400:makeup=1:detection=rms[c{k}]")
-        labels = "[0:a]" + "".join(f"[c{k}]" for k in range(1, len(cues) + 1))
-        parts.append(f"{labels}amix=inputs={len(cues) + 1}:normalize=0:duration=first" + ("[m]" if loudness is None else "[x]"))
+        output_ks = [k for k, cue in enumerate(cues, 1) if include_voice or cue.kind != "voice"]
+        if not include_voice:
+            parts.extend(f"[c{k}]anullsink" for k in voice_ks)
+        labels = "[0:a]" + "".join(f"[c{k}]" for k in output_ks)
+        parts.append(f"{labels}amix=inputs={len(output_ks) + 1}:normalize=0:duration=first" + ("[m]" if loudness is None else "[x]"))
         if loudness is not None:
             parts.append(f"[x]loudnorm=I={loudness.lufs:g}:TP={loudness.true_peak_db:g}:LRA=11,aresample={rate}[m]")   # LRA 11 LU is the filter's own default target range
         return cmd + ["-filter_complex", ";".join(parts), "-map", "[m]", "-t", f"{seconds:g}", "-c:a", "pcm_s16le", out.as_posix()]
+
+    def mix_ducked_background(self, cues: Sequence[SoundCue], seconds: float, out: Path) -> Path:
+        """Render the post-duck background while keeping voice as a control signal."""
+        exe = shutil.which(self.executable)
+        if exe is None:
+            raise ToolNotFound("ffmpeg was not found on PATH", fix="install ffmpeg")
+        cmd = self.command(exe, cues, seconds, Path(out), self._rate, include_voice=False)
+        run = self._run_cmd(cmd, Path(out))
+        if run.returncode != 0:
+            Path(out).unlink(missing_ok=True)
+            raise MediaError("ffmpeg could not mix the background: " + run.stderr.strip(), file=str(out))
+        return Path(out)
 
     @staticmethod
     def fit(cue: SoundCue) -> str:

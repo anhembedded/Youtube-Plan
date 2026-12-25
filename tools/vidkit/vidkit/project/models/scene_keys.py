@@ -169,7 +169,26 @@ FX_KEYS_MOTION: tuple[tuple[str, tuple[KeySpec, ...]], ...] = (
     )),
 )
 
-FX_KEYS: tuple[tuple[str, tuple[KeySpec, ...]], ...] = FX_KEYS_CORE + FX_KEYS_RICH + FX_KEYS_MOTION + FX_KEYS_COMIC
+FX_KEYS_CINEMATIC = (
+    ("cinematic-fullbleed", (
+        KeySpec("picture", "string", "Ảnh master.", converted=True),
+        KeySpec("focal", "point", "Tâm đường camera theo tỷ lệ khung nguồn.", converted=True),
+        KeySpec("camera", "object", "Cấu hình chuyển động camera.", converted=True),
+        KeySpec("depth_stack", "list", "Các plate có cùng hệ tọa độ, nền nằm dưới.", converted=True),
+        KeySpec("foreground", "string", "Preset hạt."),
+        KeySpec("particle_between", "string", "Vị trí hạt trong stack hoặc trên cùng.", converted=True),
+        KeySpec("particle_options", "object", "Cấu hình hạt, đơn vị theo 720p.", converted=True),
+        KeySpec("light_options", "object", "Cấu hình quầng sáng.", converted=True),
+        KeySpec("grade", "string", "Tông màu cinematic."),
+        KeySpec("flicker", "bool", "Bật dao động đèn."),
+        KeySpec("grain", "number", "Lượng grain."),
+        KeySpec("vignette", "any", "Cường độ vignette hoặc soft."),
+        KeySpec("letterbox_ratio", "number", "Tỷ lệ thanh đen trên chiều cao."),
+        KeySpec("letterbox_px_1080", "number", "Chiều cao thanh đen tính ở 1080p."),
+    )),
+)
+
+FX_KEYS: tuple[tuple[str, tuple[KeySpec, ...]], ...] = FX_KEYS_CORE + FX_KEYS_RICH + FX_KEYS_MOTION + FX_KEYS_COMIC + FX_KEYS_CINEMATIC
 
 
 def fx_keys(fx: str) -> tuple[KeySpec, ...]:

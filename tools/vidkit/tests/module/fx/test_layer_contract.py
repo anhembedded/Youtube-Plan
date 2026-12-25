@@ -7,7 +7,7 @@ from tests.contracts import check_samples
 from tests.fakes.doubles import FakeCamera, FakeMapSource, flat_footage, make_ctx, make_picture
 from vidkit.core import PillowCanvas
 from vidkit.core import CameraBox, CameraKey, FocusCropPlanner, PaddedLanczosSampler, PlannedCameraFactory
-from vidkit.fx import (DepthLayer, WarpLayer, BendField, ParticleField, ParticlePreset, EffectLayer, Glow, Vignette, AnchoredShapeLayer, AnimatedTextLayer, ArtilleryFlash, CellGrid, NightGrade, ParallaxLayer, SonarRings, Dateline, DocumentHighlight, EditorialTitle, EndCard, MiniMap, ObjectCaption, DetailGrid, FootageLayer, GridCell, HighlightMark, ImageLayer, InfoCard, Loupe, MapJourney, MapPlate, PanTiltReveal, QuestionCard, RulerTimeline, ScaleBracket, SourceLineLayer, SourceTag, SplitCompare, Spotlight, SubtitleLayer,
+from vidkit.fx import (CinematicFullbleed, CinematicTypography, DepthLayer, WarpLayer, BendField, ParticleField, ParticlePreset, EffectLayer, Glow, Vignette, AnchoredShapeLayer, AnimatedTextLayer, ArtilleryFlash, CellGrid, NightGrade, ParallaxLayer, SonarRings, Dateline, DocumentHighlight, EditorialTitle, EndCard, MiniMap, ObjectCaption, DetailGrid, FootageLayer, GridCell, HighlightMark, ImageLayer, InfoCard, Loupe, MapJourney, MapPlate, PanTiltReveal, QuestionCard, RulerTimeline, ScaleBracket, SourceLineLayer, SourceTag, SplitCompare, Spotlight, SubtitleLayer,
                        TextLayer, Timeline, TwoLayerCard, Track, TrackAnimation)
 from vidkit.comic import (
     ColorShiftLayer,
@@ -45,7 +45,9 @@ BOX = (120, 120, 280, 180)
 _COMIC_POLY = (PolygonPoint(0.1, 0.1), PolygonPoint(0.9, 0.1), PolygonPoint(0.9, 0.9), PolygonPoint(0.1, 0.9))
 _COMIC_SPEC = PanelSpec(kind="inset", polygon=_COMIC_POLY)
 
-SAMPLES = {ImageLayer: lambda: ImageLayer(make_picture(), SPAN, "The Met"), TextLayer: lambda: TextLayer("Hello", SPAN),
+SAMPLES = {CinematicFullbleed: lambda: CinematicFullbleed(PIC, SPAN, "synthetic", PaddedLanczosSampler()),
+           CinematicTypography: lambda: CinematicTypography(SPAN, "Sample"),
+           ImageLayer: lambda: ImageLayer(make_picture(), SPAN, "The Met"), TextLayer: lambda: TextLayer("Hello", SPAN),
            SourceLineLayer: lambda: SourceLineLayer("The Met", SPAN),
            DissolveLayer: lambda: DissolveLayer(TextLayer("A", SPAN), TextLayer("B", SPAN), 0.5, 1.0, Crossfade(PillowFrameBlender()), SmoothStep()),
            PanTiltReveal: lambda: PanTiltReveal(PIC, CAMERA, PaddedLanczosSampler(), "The Met", SPAN),

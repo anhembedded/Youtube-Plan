@@ -1,0 +1,357 @@
+# SPEC — Vidkit Cinematic 2.5D Layer/Cutout + Camera Continuity + Dialogue-First Audio
+
+## 0. Bối cảnh và mục tiêu
+
+Dự án: *Làm Đĩ* AMN-16, video truyện tranh/sơn dầu điện ảnh 16:9, script khóa 348T, runtime 70:20.
+
+Bản cinematic cũ VP-906 được owner đánh giá tốt: bố cục có chiều sâu, đèn glow, hạt sáng/bokeh thấy được, camera giữ lâu và đi chậm một hướng, ending timelapse + BGM-39 + SFX cũ rất tốt.
+
+Bản pilot mới bị owner bác vì:
+- Gọi là cinematic+ nhưng hình phẳng hơn bản cũ.
+- Hạt ánh sáng/bokeh/dust/rain gần như không nhìn thấy.
+- Ảnh giật tới–lùi: đo được 36 lần đảo hướng zoom và 47 biên cùng tranh nhảy scale/focal trong pilot 14:16.
+- Voice quá nhỏ/chìm dưới BGM/SFX dù integrated loudness khoảng −14,9 LUFS; true peak +0,1 dBFS.
+- `cinematic-fullbleed` hiện chỉ nhận một picture, cộng foreground procedural và parallax giả trên một plate; chưa có depth layer stack thật.
+
+Mục tiêu: nâng vidkit để dựng được **cinematic 2.5D thật ở hero shot** bằng layer/cutout, đồng thời khóa camera continuity, hạt sáng nhìn thấy được và audio dialogue-first. Không phát minh lại grammar đã tốt của VP-906; bản cũ là chuẩn tối thiểu phải đạt hoặc vượt.
+
+Không mục tiêu:
+- Không ép cutout/2.5D cho mọi shot/toàn phim.
+- Không làm lại ending timelapse + BGM-39 + SFX cũ.
+- Không thay script khóa, voice 348T, storyboard canonical nếu chưa có lệnh owner.
+- Không push/merge khi owner chưa trực tiếp bảo merge.
+
+Trước khi code, kiểm tra git diff local hiện tại của `cinematic_fullbleed.py`, `cinematic_factory.py`, test liên quan và `DIAGNOSIS-AND-FIX-TEST150.md`. Patch local đã có thử nghiệm `depth` cơ bản, camera easing, foreground subpixel/tileable và hạt sáng mạnh hơn. Audit patch đó: giữ phần đúng, sửa/thay phần chưa production-grade, không duplicate mù.
+
+---
+
+## 1. P0 — Depth layer stack trong cinematic-fullbleed
+
+### 1.1 Timeline schema
+
+Mở rộng layer `cinematic-fullbleed` để nhận depth stack tùy chọn, tương thích ngược project cũ chỉ có `picture`.
+
+Ví dụ đề xuất:
+
+```json
+{
+  "fx": "cinematic-fullbleed",
+  "picture": "VA-1001",
+  "camera": {"move": "establishing-push", "zoom_from": 1.0, "zoom_to": 1.05},
+  "focal_from": [0.52, 0.40],
+  "focal_to": [0.48, 0.44],
+  "foreground": "warm-bokeh",
+  "grade": "redlight-teal",
+  "halation": 0.04,
+  "depth": [
+    {"picture": "DP-VA-1001-bg", "role": "background", "parallax_px": 3, "blur_px": 2.0, "opacity": 1.0, "blend": "normal"},
+    {"picture": "DP-VA-1001-subject", "role": "subject", "parallax_px": 6, "blur_px": 0.0, "opacity": 1.0, "blend": "normal"},
+    {"picture": "DP-VA-1001-fg", "role": "foreground", "parallax_px": 16, "blur_px": 4.0, "opacity": 0.92, "blend": "normal"}
+  ],
+  "particle_between": "subject-foreground"
+}
+```
+
+Yêu cầu:
+- `depth` nhận N layer theo thứ tự vẽ background → subject → foreground; tối thiểu 2, khuyến nghị 3.
+- Mỗi layer có `picture`, `role`, `parallax_px`, `blur_px`, `opacity`, `blend` (`normal`/`screen`), tùy chọn `grade` override và `feather_px`.
+- `parallax_px` chuẩn hóa theo chiều cao 720p rồi scale theo output; cap an toàn mặc định 24px@720p, lint cảnh báo nếu vượt.
+- Hỗ trợ RGBA straight alpha đúng contract vidkit; không premultiply sai làm viền đen/trắng.
+- Overscan tự động đủ cho parallax + camera crop, không lộ mép trong suốt/mép tranh.
+- Dịch layer bằng affine subpixel float, không offset nguyên pixel gây bước 1px.
+- Blur theo depth: foreground/background mờ có kiểm soát; subject/mặt/tay/nhẫn giữ nét.
+- Particle foreground chèn được giữa subject và foreground occluder, hoặc trên cùng nếu timeline khai rõ.
+- Grade/halation/grain/vignette/letterbox áp nhất quán lên composite; foreground occluder không bị grade hai lần.
+- Cache layer đã resize/blur theo `(picture hash, size, blur, grade)`; không resize/blur lại mỗi frame nếu không đổi.
+- Nếu thiếu layer/alpha sai/kích thước không khớp: lỗi lint rõ file/key/cách sửa, không render âm thầm thành tranh phẳng.
+
+### 1.2 Chất lượng composite
+
+- Không halo sáng/tối quanh tóc, tay, áo dài, rèm/voan.
+- Không lộ background plate cũ thành “bóng ma” nhân vật khi parallax.
+- Không rách tóc dài, không mất ngón tay/nhẫn/props nhỏ.
+- Foreground occluder mờ nhưng vẫn đọc được vật thể: vai người kể, rèm, khung cửa, đèn lồng/bokeh.
+- Parallax nhỏ, một hướng, velocity liên tục; foreground dịch nhiều nhất, subject ít, background ít nhất.
+- Gợi ý biên độ toàn shot 8–12 giây ở 720p: foreground 12–20px, subject 4–8px, background 2–4px.
+
+---
+
+## 2. P0 — Cutout / layer decomposition pipeline
+
+Vidkit đã có `video-cutout` dùng rembg + pymatting cho hiện vật. Cần biến nó thành pipeline dùng được cho hero shot điện ảnh, không chỉ tách vật thể bảo tàng.
+
+### 2.1 Input/output
+
+Input: một master picture 16:9, tùy chọn subject hint/box/point, foreground hint/box, output folder.
+
+Output tối thiểu:
+- `<id>-bg.png`: background plate đã lấp vùng sau subject/foreground.
+- `<id>-subject.png`: subject RGBA.
+- `<id>-fg.png`: foreground occluder RGBA, nếu có.
+- `<id>-mask.png`: mask subject.
+- `layer-report.json`: model, mask coverage, alpha stats, edge warnings, background-fill method, hash input/output.
+- `layer-sheet.jpg`: original / mask overlay / bg / subject / fg trên nền tối và checker.
+
+### 2.2 Segmentation/matting
+
+- Dùng rembg model cấu hình được, mặc định `birefnet-general` nếu máy đủ RAM; fallback model nhẹ hơn khi thiếu RAM.
+- Hỗ trợ nhiều subject trong cùng shot, ví dụ Huyền + Lưu ở cảnh mưa; có thể gộp một subject layer hoặc tách hai layer cùng depth.
+- Hỗ trợ foreground occluder riêng: vai lưng người kể, rèm, khung cửa, đèn lồng, bàn/vật tiền cảnh.
+- Matting/defringe bằng pymatting hoặc tương đương; giữ sợi tóc, voan/rèm bán trong suốt ở mức khả thi.
+- Mask cleanup: loại mảnh rời nhỏ, lấp lỗ trong subject, erode/dilate/feather cấu hình được, không ăn mất ngón tay/nhẫn.
+- Cảnh báo tự động: mask chạm mép bất thường, coverage quá lớn/nhỏ, nhiều mảnh rời, alpha bán trong suốt quá nhiều, subject bị cắt đầu/tay.
+- Deterministic theo input/model/settings; cache theo hash, không chạy rembg lại nếu asset không đổi.
+- Thiếu package matting thì báo lệnh cài rõ ràng; các lệnh vidkit khác vẫn chạy.
+
+### 2.3 Background plate / inpaint
+
+Cần ít nhất ba chế độ, chọn theo shot và ghi vào report:
+1. `blur-fill`: làm mờ mạnh vùng subject trên bản sao background; chỉ dùng khi parallax rất nhỏ và không lộ bóng ma.
+2. `opencv-inpaint`: Telea/NS inpaint theo mask giãn nở; dùng cho tường, rèm, sàn, hành lang.
+3. `clone-mirror`: lấy vùng đối xứng/lân cận lấp nền kiến trúc/rèm/bàn tiệc.
+
+Tùy chọn P1: adapter AI inpaint ngoài, nhưng không bắt buộc và không tự gửi ảnh lên dịch vụ ngoài khi chưa có phép owner.
+
+Tiêu chí background plate:
+- Khi subject dịch tối đa theo parallax cap, không thấy silhouette/bóng ma nhân vật cũ.
+- Không vệt smear cắt ngang mặt/đèn/vật chứng quan trọng.
+- Background có thể blur nhẹ theo depth để che inpaint, nhưng vẫn giữ địa điểm/ánh sáng/continuity.
+
+### 2.4 Foreground occluder
+
+- Tách hoặc dựng foreground từ crop/mask của tranh gốc; không dùng bokeh dots giả thay hoàn toàn occluder thật ở hero shot.
+- Foreground có alpha mềm, blur depth, opacity cấu hình.
+- Bokeh/đèn tiền cảnh có thể là layer procedural riêng, nhưng phải hòa với đèn thực cảnh, không thành confetti/chấm trắng giả.
+
+---
+
+## 3. P0 — Camera continuity, chống giật tới–lùi
+
+Đây là lỗi owner bắt trực tiếp: ảnh cứ giật tới giật lui. Validator phải chặn trước render.
+
+### 3.1 Grammar
+
+- Một master/cùng một tranh = **một chuyển động một hướng** trong 8–12 giây: push-in chậm, pull-back chậm, drift/pan một hướng, hoặc quiet/ending-hold gần tĩnh.
+- Cấm cycle template establishing → macro tiến → profile lùi → pan tiến → pull-back trên cùng tranh theo segment 4–5 giây.
+- Refresh mắt 3–5 giây bằng cut sang shot/inset/góc khác hoặc focal shift rất nhẹ cùng hướng; không đảo zoom/pan để giả refresh.
+- Macro chỉ vào vật chứng thật như nhật ký/nhẫn/tay; macro xong cut sang shot khác, không tự lùi về framing cũ.
+- Zoom mặt thường cap 1.06, quiet-hold 1.04, ending 1.05, macro vật chứng 1.12; depth hero shot ưu tiên scale đơn điệu tối đa 1.03–1.05.
+- Focal path dùng spline/easing đơn điệu; vận tốc không dừng chết ở biên clip nếu clip sau nối tiếp cùng tranh.
+- Segment cùng tranh phải gộp thành một clip; nếu buộc chia chunk ≤12 giây thì biên phải khớp tuyệt đối scale + focal x/y + vận tốc, transition `none` seamless.
+- Đổi shot bằng dissolve khoảng 0,6 giây kiểu VP-906; hard cut chỉ vào inset/vật chứng hoặc cú cắt có động cơ; fade-black mở cảnh/chuyển chương.
+- Parallax foreground/depth cùng pha camera, không đi ngược gây rung tranh.
+- Rack-focus nếu dùng chỉ một lần có động cơ, resolve trong phần đầu beat, không làm toàn frame nhòe rồi nét lặp lại.
+
+### 3.2 Validator bắt buộc
+
+Xuất chuỗi theo thời gian: `scale`, `focal_x`, `focal_y`, layer parallax offset, transition type.
+
+Validator fail khi:
+- Zoom đổi dấu đạo hàm trong cùng master mà không khai `intentional_reverse` có lý do.
+- Pan/focal đảo hướng trong cùng master không chủ đích.
+- Biên cùng tranh nhảy scale > 0,001 hoặc focal > 0,001 bề ngang/cao khung.
+- Vận tốc camera nhảy đột ngột ở biên nối tiếp cùng tranh.
+- Hard cut/dissolve trên cùng tranh làm pop scale/focal.
+- Parallax layer đảo hướng hoặc vượt cap.
+
+Báo cáo validator gồm số reversal, số boundary jump, max jump, timestamp lỗi và plot scale/focal trước–sau.
+
+Mục tiêu test150: **0 đảo hướng không chủ đích + 0 nhảy biên cùng tranh**.
+
+---
+
+## 4. P0 — Hạt sáng, ánh sáng và grade nhìn thấy được
+
+Pilot lỗi khai foreground nhưng hạt bị alpha thấp/blur/premultiply/CRF nuốt mất. Cần calibrate bằng frame thật ở 854×480 và 1280×720, không chỉ khai thông số.
+
+### 4.1 Particle foreground
+
+Hỗ trợ preset: `warm-bokeh`, `candle-bokeh`, `dust`, `sun-dust`, `rain`, `mist`, `red-glow`, `none`.
+
+Mỗi preset cấu hình được:
+- `count`, `radius_px` min/max, `alpha` min/max, `blur_px`, `speed`, `direction`, `depth_distribution`, `blend=screen`, `seed`.
+- Tileable seamless, offset affine subpixel, không wrap-jump, không bước 1px.
+- Hạt có kích thước/alpha/blur khác nhau theo depth; hạt gần lớn/mờ hơn, hạt xa nhỏ/nét hơn.
+- Rain là vệt mưa/hơi nước đọc được, không phải nhiễu trắng; bokeh có rim/glow ấm, không chấm confetti.
+- Không che mặt, mắt, nhẫn, typography, phụ đề.
+
+Tiêu chí nhìn thấy:
+- Ở frame 854×480 sau encode CRF28 và 1280×720 CRF23, hạt vẫn nhận ra bằng mắt ở vùng đèn/tiền cảnh.
+- Có metric kiểm tra phụ: max/percentile độ sáng cộng thêm và diện tích pixel vượt ngưỡng trong vùng foreground; metric không thay review mắt.
+- Contact sheet frame thật phải cho thấy hạt ở hook/mưa/cưới; nếu chỉ thấy trong layer alpha riêng mà composite không thấy thì fail.
+
+### 4.2 Practical light / halation / flicker
+
+- Halation/bloom quanh đèn dầu, đèn lồng, cửa sổ mưa, đèn tiệc; threshold/strength cấu hình, cap chống cháy highlight.
+- Flicker đèn tần số thấp khoảng 0,9–1,7Hz, biên độ nhỏ; không alias ở 10/15/24fps thành bước sáng.
+- Grade preset theo địa điểm: redlight-teal, rain-teal, wedding-amber, wedding-night, warm-home, dawn; saturation/brightness không thấp hơn chuẩn VP-906 nếu không có lý do cảnh.
+- Bảo vệ da/mặt: mặt/tay mịn matte, grain cap 0,015, không sharpen/clarity/local contrast làm mặt sần đắp vữa.
+- Letterbox mềm, vignette, grain cấu hình được; không ăn tóc/tay/props/typography.
+
+---
+
+## 5. P0 — Audio dialogue-first
+
+Owner nghe voice quá nhỏ. Integrated LUFS đạt không đủ; thoại phải nổi trên loa điện thoại.
+
+### 5.1 Bus và gain staging
+
+Tách bus rõ: `voice`, `bgm`, `ambience`, `foley`, `diegetic`, `master`.
+
+- Voice là lớp chính. Đo LUFS từng clip, chuẩn hóa median vai về mốc người dẫn, giữ một phần dynamic thì thầm/hét; cap gain để không nâng noise.
+- BGM/ambience/Foley đặt theo mức hiệu dụng dưới dialogue, không chỉ `below_voice_db` cảm tính.
+- Sidechain duck BGM/ambience dưới voice: threshold/ratio/attack/release cấu hình, duck nghe thật nhưng không pumping.
+- Ambience bed loop crossfade liền mạch qua cut; không stack nhiều bed chồng nhau gây masking.
+- Foley vật chứng rõ nhưng peak không chiếm headroom của voice.
+- SFX/BGM mới chỉ lấp gap thật như mưa/cưới; giữ hệ SFX cũ và ending timelapse + BGM-39 nguyên trạng.
+- Limiter/true-peak ceiling −1 đến −1,5 dBTP; loudnorm hai pass nếu cần.
+- Export stem voice/bgm/ambience/foley/master để QC và mux lại nhạc ending mà không render hình.
+
+### 5.2 Đo kiểm audio
+
+Báo cáo bắt buộc:
+- Integrated LUFS, LRA, true peak.
+- Dialogue-gated/short-term LUFS trong đoạn có thoại.
+- Mức BGM/ambience/Foley trung bình và peak dưới dialogue.
+- Kiểm mono/phone-speaker intelligibility bằng bản fold-down và nghe thật.
+- Timestamp đoạn voice chìm, peak gây limiter, duck pumping nếu có.
+
+Mục tiêu test150:
+- Integrated khoảng −14 LUFS.
+- True peak ≤ −1 dBTP.
+- Voice rõ trên loa điện thoại ở hook/mưa/cưới/epilogue.
+- BGM cưới và mưa tạo không khí nhưng không che phụ âm/đuôi câu.
+- Epilogue giữ timelapse + BGM-39 + SFX cũ; nếu thay nhạc laptop nhanh hơn thì chỉ mux stem, không render lại hình.
+
+---
+
+## 6. P1 — Hiệu năng, cache và render
+
+Máy hiện tại thấy 4 vCPU, quota chia sẻ khoảng 1,5 CPU, RAM khoảng 6GB. Render 854×480@10fps trước đây khoảng 8–9 frame/giây khi chưa depth; depth layer/720p sẽ nặng hơn.
+
+Yêu cầu:
+- Cache mask/layer/background plate/particle tile/grade LUT/layer resize-blur theo hash.
+- Precompute asset tĩnh một lần; mỗi frame chỉ affine/composite/grade/grain/encode.
+- Dùng numpy/OpenCV khi có, fallback Pillow; không bắt buộc GPU.
+- Multiprocessing deterministic, giới hạn worker theo CPU/RAM, không OOM khi rembg chạy.
+- Encoder libx264 fallback; tùy chọn NVENC/AMF/QSV nếu máy có, nhưng không đổi màu/alpha/quality âm thầm.
+- Progress log: frame hiện tại/tổng, fps vẽ, ETA, phase scene build/audio mix/encode/QC.
+- Resume/cache invalidation theo hash timeline/asset/driver version; sửa audio không render lại hình, sửa một shot không render lại toàn phim.
+- Benchmark bắt buộc: 854×480@10, 1280×720@15, 1920×1080@24 trên máy hiện tại; ghi frame/giây, RAM peak, thời gian test150.
+- Mục tiêu thực dụng: test150 draft 720p15 render + QC trong khoảng 10 phút trên VM hiện tại nếu khả thi; nếu không đạt, báo bottleneck và đề xuất draft 480p15/720p10 cho vòng duyệt, final 1080p24 để PC render.
+
+---
+
+## 7. Schema, lint, docs và tương thích ngược
+
+- Cập nhật JSON schema, FX keys docs, usage docs, ví dụ timeline depth hero shot.
+- Project cũ VP-905/VP-906 vẫn build được, không đổi hình/âm nếu không khai key mới.
+- Lint lỗi rõ ràng cho: depth layer thiếu file, alpha không hợp lệ, parallax vượt cap, blur quá lớn, particle che mặt nếu khai vùng cấm, camera reversal, boundary jump, audio bus thiếu limiter.
+- Mọi key mới có default an toàn và cap trong driver, không tin timeline tuyệt đối.
+- Ghi driver version/hash vào build report để biết video render bằng bản nào.
+- Không đưa model rembg khoảng 1GB vào Git; cache model ngoài repo, tài liệu ghi cách cài nhóm `[matting]`.
+
+---
+
+## 8. Test bắt buộc
+
+### Unit test
+- Depth stack vẽ đúng thứ tự background → subject → foreground.
+- Alpha straight, opacity, blend normal/screen đúng.
+- Parallax cap, một hướng, subpixel, không lộ mép ở đầu/cuối shot.
+- Blur depth không làm subject mờ.
+- Particle tile seamless, offset subpixel, không wrap-jump; hạt đạt metric nhìn thấy ở 480p/720p.
+- Camera easing đơn điệu, vận tốc biên không dừng chết khi nối clip.
+- Validator bắt reversal, boundary jump, focal jump, parallax đảo hướng.
+- Audio duck giảm BGM dưới voice, limiter giữ true peak, stem export đúng duration.
+- Tương thích ngược timeline không có `depth`.
+
+### Golden/integration test
+- Frame hook/mưa/cưới/epilogue so với VP-906: grade/glow/hạt sáng ít nhất bằng bản cũ.
+- Chuỗi frame quanh camera move/cut: không tới-lui, không pop scale/focal, không double image/halo.
+- Layer sheet 3 hero shot: mask tóc/tay/áo, background plate không bóng ma, foreground occluder đọc được.
+- Test150 integration: hook 37,1s + mưa 53,6s + cưới 39,0s + epilogue 20,4s = 150,1s, voice/BGM/SFX/subtitle thật.
+- Regression VP-906 excerpt: không đổi grammar/ending timelapse/BGM-39/SFX cũ ngoài ý muốn.
+
+---
+
+## 9. Acceptance gate để owner duyệt
+
+Chỉ trình owner khi tự QC đạt tất cả:
+1. Video test 150 giây, draft 1280×720@15fps hoặc ghi rõ nếu hạ draft để rút thời gian.
+2. Camera validator: 0 đảo hướng không chủ đích, 0 nhảy biên cùng tranh.
+3. Hạt sáng/bokeh/mưa nhìn thấy rõ trên frame composite sau encode, không che mặt.
+4. Depth 2.5D thấy được ở hero shot hook/mưa/cưới: foreground/subject/background dịch khác nhau nhẹ, không cắt dán, không halo/rách tóc/double image.
+5. Grade/glow ít nhất sống bằng VP-906; mặt mịn, không tối/bệt.
+6. Voice nổi, rõ trên loa điện thoại; integrated khoảng −14 LUFS, true peak ≤ −1 dBTP, dialogue measurement kèm theo.
+7. Epilogue giữ timelapse + BGM-39 + SFX cũ, hoặc mux nhạc laptop mới bằng stem nếu owner cung cấp.
+8. Kèm layer sheet, frame sequence quanh move/cut, motion plot, audio report, benchmark render.
+9. Chưa merge/push/Drive/render pilot full khi owner chưa duyệt test150.
+
+Nếu cutout hero shot nào fail mask/background plate, fallback shot đó về grammar VP-906 một plate + hạt sáng + camera một hướng và báo rõ; không trình cutout lỗi như bản đạt.
+
+---
+
+## 10. Deliverables cho AI build
+
+- Code vidkit: depth stack, cutout/layer pipeline, camera validator, particle/light calibration, audio bus/duck/limiter/stem, cache/benchmark.
+- Unit/integration test chạy được, ghi lệnh và kết quả.
+- Docs/schema/example timeline cập nhật.
+- Asset layer mẫu cho 3 hero shot hook/mưa/cưới + layer sheet/report.
+- Video test150 + frame QC + motion plot + audio report + benchmark.
+- Ghi rõ phần nào đã có trong patch local, phần nào sửa/thay, giới hạn còn lại.
+- Không push/merge khi owner chưa trực tiếp bảo merge.
+
+
+---
+
+## 11. Bug/regression đã gặp — bắt buộc sửa và khóa bằng test
+
+### BUG-25D-01 — Depth layer đen khung vì alpha bị sampler làm đục
+
+Hiện tượng: test150 render hai lần, hero shot hook/mưa/cưới đen gần hết khung; chỉ còn mép foreground/occluder và bokeh. Epilogue không depth bình thường. QC frame tại t=5s, 79s, 110s đều fail.
+
+Nguyên nhân gốc cần xác minh/sửa trong code: `ImageSampler.sample()` theo contract hiện tại trả `ImagePatch` đục, ảnh alpha được trải lên màu nền. Patch depth thử nghiệm gọi sampler rồi mới `convert("RGBA")`, nên vùng trong suốt của subject/foreground đã thành đen/nền đục trước khi composite; foreground occluder vì vậy che đen khung. Đây là lỗi tích hợp depth layer dùng sai đường sampler, đồng thời là thiếu API sampler giữ alpha trong vidkit cho layer RGBA.
+
+Yêu cầu sửa:
+- Depth layer RGBA phải bypass sampler đục hoặc dùng sampler mới giữ straight alpha từ file gốc tới composite.
+- Không `convert("RGBA")` sau khi alpha đã bị flatten để giả vờ khôi phục trong suốt.
+- Unit test regression: PNG subject/foreground có pixel alpha=0; sau sample/transform/composite, pixel đó vẫn trong suốt và background bên dưới hiện ra, không thành đen đục.
+- Golden frame hook/mưa/cưới: không đen khung, subject/foreground đúng alpha, không halo/double image.
+- Trước render150 phải render proof 1 frame + clip 5 giây mỗi hero shot và QC mắt; fail alpha thì dừng, không render full lặp lại.
+- Build QC tự động cảnh báo frame đen bất thường: tỉ lệ pixel gần đen và độ sáng trung bình theo shot, trừ fade-black/chuyển cảnh có chủ đích.
+
+### BUG-CAM-01 — Camera template gây giật tới–lùi, thiếu validator
+
+Hiện tượng: pilot 14:16 có 36 lần đảo hướng zoom, 47 biên cùng tranh nhảy scale/focal; owner thấy ảnh giật tới–lùi liên tục.
+
+Nguyên nhân: timeline gán cycle move theo segment trên cùng tranh, focal/scale reset ở biên, easing vận tốc bằng 0 ở hai đầu clip, parallax ngược pan, foreground offset nguyên pixel/wrap-jump, flicker alias ở fps thấp.
+
+Yêu cầu sửa: áp mục 3; validator camera là cổng bắt buộc trước render, test150 phải 0 đảo hướng không chủ đích + 0 nhảy biên cùng tranh.
+
+### BUG-FX-01 — Foreground hạt sáng khai trong spec nhưng composite không thấy
+
+Hiện tượng: bokeh/dust/rain/red-glow/mist gần như biến mất sau encode 480p CRF28; halation đèn yếu, grade tối/bệt hơn VP-906.
+
+Nguyên nhân: alpha hạt quá thấp, bán kính dưới pixel, blur quá mạnh, premultiply hệ số thấp, offset nguyên/wrap, grade saturation/brightness thấp.
+
+Yêu cầu sửa: áp mục 4; calibrate bằng frame composite sau encode ở 480p/720p, metric phụ + review mắt; hạt không thấy trên frame thật là fail dù layer alpha riêng có hạt.
+
+### BUG-AUD-01 — Integrated LUFS đạt nhưng voice chìm, true peak vượt
+
+Hiện tượng: storyboard excerpt integrated −14,9 LUFS nhưng owner nghe voice nhỏ; true peak +0,1 dBFS.
+
+Nguyên nhân: gain staging/BGM-ambience-Foley masking, sidechain duck chưa đủ, peak SFX/BGM chiếm headroom, thiếu dialogue-gated measurement và limiter/true-peak ceiling trong QC.
+
+Yêu cầu sửa: áp mục 5; báo dialogue LUFS, mức bus dưới thoại, phone mono intelligibility, integrated/LRA/true peak; voice rõ là cổng đạt, không chỉ integrated LUFS.
+
+### BUG-QC-01 — Báo PASS bằng spec/validator trong khi frame thật fail
+
+Hiện tượng: pilot/storyboard từng được báo validator/spec PASS nhưng owner xem thấy hình phẳng, hạt sáng không có, camera tới-lui, voice nhỏ; test depth render hai lần đen khung mới bị QC frame bắt.
+
+Nguyên nhân: chưa coi frame composite/nghe thật là điều kiện bắt buộc trước khi trình owner.
+
+Yêu cầu sửa: acceptance gate mục 9 là bắt buộc. Mọi tuyên bố PASS phải kèm frame composite thật, chuỗi frame quanh move/cut, motion plot, audio dialogue report và file video mở được. Validator số học không thay review mắt/tai.
+- Video test150 + frame QC + motion plot + audio report + benchmark.
+- Ghi rõ phần nào đã có trong patch local, phần nào sửa/thay, giới hạn còn lại.
+- Không push/merge khi owner chưa trực tiếp bảo merge.

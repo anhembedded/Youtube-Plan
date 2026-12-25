@@ -2,6 +2,7 @@ import os
 import subprocess
 import tempfile
 import unittest
+import wave
 from pathlib import Path
 
 from tests.fakes.voices import rms, seconds_of, write_voice
@@ -89,6 +90,27 @@ class TestRetimeAndSubtitles(unittest.TestCase):
 
 
 class TestMusicBedMix(unittest.TestCase):
+    def test_ducked_stem_follows_two_voice_cues_and_recovers_at_end(self):
+        """Measure the post-duck background at both cues and after release."""
+        from vidkit.core import SoundCue
+        from vidkit.media import FfmpegSoundMixer
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            voice, bed = root / "voice.wav", root / "bed.wav"
+            write_voice(voice, [(1.0, 12000)], gap=0.0, lead=0.0, tail=0.0)
+            write_voice(bed, [(6.0, 4000)], gap=0.0, lead=0.0, tail=0.0)
+            cues = [SoundCue(voice, 0.5, kind="voice"),
+                    SoundCue(voice, 2.5, kind="voice"),
+                    SoundCue(bed, 0.0, kind="bgm")]
+            mixer = FfmpegSoundMixer()
+            ducked = mixer.mix_ducked_background(cues, 6.0, root / "ducked.wav")
+            plain = mixer.mix(cues[-1:], 6.0, root / "plain.wav")
+            for start, end in ((0.75, 1.3), (2.75, 3.3)):
+                self.assertLess(rms(ducked, start, end), 0.7 * rms(plain, start, end))
+            self.assertAlmostEqual(rms(ducked, 5.0, 5.8) / rms(plain, 5.0, 5.8), 1.0, delta=0.01)
+            with wave.open(str(ducked)) as track:
+                self.assertEqual(track.getnframes(), 6 * track.getframerate())
+
     def test_a_looped_bed_ends_up_about_28_db_under_the_voice_in_the_mixed_track(self):
         """VK-23 (CH-11): a 1 s bed looped under a 2 s voice tone over 6 s, planned 28 dB below the voice from measured mean levels, is 28 dB under the voice in the mix
         (the level of the part with only the bed against the part with the voice, within 1.5 dB) and keeps playing after the voice ends (it is looped)."""
