@@ -25,6 +25,7 @@ from ..contracts.timeline_lint import TimelineLinter
 from ..contracts.zone_provider import ZoneProvider
 from ..models.options import BuildOptions
 from ..models.render_profile import MotionSettings
+from .audio_mix_cache import cached_mix
 from .build_delivery_files import BuildDeliveryFiles
 from .composition_delivery_policy import CompositionDeliveryPolicy
 from .console_reporter import ConsoleReporter
@@ -304,7 +305,7 @@ class StandardBuildCommand(BuildCommand):
             track = None
             self._reporter.info("phase audio mix: skipped (--no-audio)")
         else:
-            track = self._sound_mixer.mix(built.cues, built.seconds, out / f"{project.name}{suffix}_mix.wav", built.loudness)
+            track, _ = cached_mix(self._sound_mixer, built.cues, built.seconds, out / f"{project.name}{suffix}_mix.wav", built.loudness, self._reporter)
             self._phase(phases, "audio mix", watch.seconds() - t2)
         try:
             if not options.audio_only:                     # the old video is overwritten from here on
