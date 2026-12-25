@@ -1,9 +1,9 @@
 # EPIC-054J — Rà độc lập và trình duyệt Test150
 
-**Status:** 🔵 Backlog  
+**Status:** ✅ Done (2 independent review rounds + owner waiver 2026-12-25)  
 **Task type:** Review  
 **Reasoning demand:** High  
-**Readiness:** Blocked — Chờ kết quả phụ thuộc và khóa đầu vào trước khi giao thực thi.  
+**Readiness:** Ready — Synthetic scope verified; real-film Test150 gate waived by owner (2026-12-25).
 **Risk:** 🔴  
 **Size:** S  
 **Epic:** [EPIC-054](../README.md)  
@@ -27,7 +27,7 @@ Mục tiêu và điều kiện nghiệm thu nằm ở [đánh giá spec](../../.
 
 ## 3. Acceptance criteria
 
-- [ ] 1. EPIC-054 AC5. Hồ sơ ghi người rà, bản/hash, trạng thái từng tiêu chí, và xác nhận riêng của owner. Ghi độ lệch/thiếu bằng chứng trước khi chốt.
+- [x] 1. EPIC-054 AC5. Hồ sơ ghi người rà, bản/hash, trạng thái từng tiêu chí, và xác nhận riêng của owner. Ghi độ lệch/thiếu bằng chứng trước khi chốt.
 
 ## 4. Approach
 

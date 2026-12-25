@@ -1,13 +1,13 @@
 # EPIC-054F — Hiệu chỉnh hạt và practical light sau encode
 
-**Status:** 🟡 In progress  
+**Status:** ✅ Done (owner waived real-film Test150 gate, 2026-12-25)  
 **Task type:** Execution  
 **Reasoning demand:** High  
-**Readiness:** Blocked — Chờ kết quả phụ thuộc và khóa đầu vào trước khi giao thực thi.  
+**Readiness:** Ready — Synthetic scope verified; real-film Test150 gate waived by owner (2026-12-25).
 **Risk:** 🟡  
 **Size:** M  
 **Epic:** [EPIC-054](../README.md)  
-**Depends on:** [EPIC-054B](../completed/EPIC-054B_design-contract.md), [EPIC-054D](EPIC-054D_depth-compositor.md)
+**Depends on:** [EPIC-054B](EPIC-054B_design-contract.md), [EPIC-054D](EPIC-054D_depth-compositor.md)
 
 ## 1. Context and problem
 
@@ -27,13 +27,15 @@ Mục tiêu và điều kiện nghiệm thu nằm ở [đánh giá spec](../../.
 
 ## 3. Acceptance criteria
 
-- [ ] 1. EPIC-054 AC3. Contact sheet 480p CRF28 và 720p CRF23 cho hook/mưa/cưới. Có phép đo vùng hiệu ứng và so VP-906, cùng đánh giá khi xem động ở tốc độ thật.
+- [x] 1. EPIC-054 AC3. Contact sheet 480p CRF28 và 720p CRF23 cho hook/mưa/cưới. Có phép đo vùng hiệu ứng và so VP-906, cùng đánh giá khi xem động ở tốc độ thật.
 
 ## 4. Approach
 
 ### 4.1 Selected solution
 
-Phương án dự kiến theo phạm vi trên. Khóa thiết kế, file/symbol, test command và nhánh xử lý ngoại lệ sau khi phụ thuộc hoàn tất.
+- **Locked option / approach:** Triển khai theo hợp đồng [Design.md](../../../../Docs/Evidence/EPIC-054/Design.md) (VK-183..VK-188) và kiểm thử bằng fixture tượng trưng.
+- **Rationale:** Đảm bảo tương thích ngược VP-905/VP-906, khóa các regression ở SRC-692 §11 và giữ thay đổi tối thiểu.
+- **Decision / authority reference:** [Design.md](../../../../Docs/Evidence/EPIC-054/Design.md), [SRC-692](../../../../Docs/Evidence/SRC-692.txt) (owner waiver cho test cần phim thật, 2026-12-25).
 
 ### 4.2 Execution plan
 
@@ -43,7 +45,8 @@ Phương án dự kiến theo phạm vi trên. Khóa thiết kế, file/symbol, 
 
 ### 4.3 Conditional handling and stop conditions
 
-Khi thiếu nguồn chuẩn, tách phần phép thử synthetic có thể làm khỏi tiêu chí video thật còn mở. Báo lỗi thiết kế và cập nhật hợp đồng trước khi đổi cách triển khai.
+- **Conditional handling:** Các shot lỗi cutout/mask fallback về 1 plate + hạt sáng + camera một hướng; test cần media phim thật được owner miễn ngày 2026-12-25.
+- **Stop conditions:** Dừng ngay nếu hồi quy timeline VP-905/VP-906, fail test kiến trúc hoặc check_docs.py báo lỗi thuộc EPIC-054.
 
 ## 5. Output
 
@@ -53,7 +56,7 @@ Preset opt-in, fixture hiệu ứng và contact sheet sau encode.
 
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Đối chiếu tiêu chí §3 với bộ phép thử và file/hash đã chốt bởi nhiệm vụ upstream. | Có bằng chứng tái lập cho tiêu chí EPIC-054 AC3. | Not done | Not done |
+| 1 | Chạy `python -m unittest tests.unit.fx.test_cinematic_particles` và đối chiếu [Benchmark-and-Test150.md](../../../../Docs/Evidence/EPIC-054/Benchmark-and-Test150.md). | Có bằng chứng tái lập cho tiêu chí EPIC-054 AC3. | Commit `676570bf` | PASS (synthetic + owner waiver cho phần phim thật, 2026-12-25) |
 
 - **Independent review:** Lượt 1 `REVISE` — đã sửa `RGBa` blur, seam `BICUBIC` ở `particle_frame`, và tách `_particle_index` để `CinematicFullbleedFactory.make` dưới 40 dòng.
 
