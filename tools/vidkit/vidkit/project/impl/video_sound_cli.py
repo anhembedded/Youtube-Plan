@@ -18,6 +18,7 @@ from .output_mode import add_json_argument
 from .repo_root import find_repo_root, repo_or_report
 from .subprocess_tool_runner import SubprocessToolRunner
 from .scene_sound_report import DEFAULT_UNDER_MARGIN_DB, classify, cue_row, measure_scenes, sound_findings, table_lines
+from .dialogue_qc import dialogue_windows, peak_findings, summarize_dialogue
 from .video_build_cli import compose_video
 
 __all__ = ["StandardSoundCommand", "add_sound_arguments", "run_video_sound"]
@@ -77,61 +78,40 @@ class StandardSoundCommand(SoundCommand):
         return background, sfx
 
     def _dialogue_metrics(self, voice: Path, background: Path, seconds: float, sfx: Path | None = None, noise_db: float = -45.0) -> list[dict]:
-        # Clip the detected gaps and measure the remaining windows across voice, BGM and SFX stems.
-        quiet = self._meter.silence(voice, 0.25, noise_db)
-        windows = []
-        cursor = 0.0
-        for start, end in (*quiet, (seconds, seconds)):
-            start = min(seconds, start)
-            if start - cursor >= 0.1:
-                levels = self._meter.levels_between(voice, cursor, start)
-                voice_mean = self._meter.mean_between(voice, cursor, start)
-                bgm_mean = self._meter.mean_between(background, cursor, start)
-                sfx_mean = self._meter.mean_between(sfx, cursor, start) if sfx is not None else None
-                windows.append({
-                    "start": cursor, "end": start,
-                    "voice_lufs": levels.integrated if start - cursor >= 0.4 else None,
-                    "voice_mean_db": voice_mean,
-                    "bgm_mean_db": bgm_mean,
-                    "sfx_mean_db": sfx_mean,
-                    "voice_over_bgm_db": round(voice_mean - bgm_mean, 2) if voice_mean is not None and bgm_mean is not None else None,
-                    "voice_over_sfx_db": round(voice_mean - sfx_mean, 2) if voice_mean is not None and sfx_mean is not None else None,
-                })
-            cursor = max(cursor, seconds if end is None else end)
-        return windows
+        return dialogue_windows(self._meter, voice, background, seconds, sfx, noise_db)
+
+    def _record_dialogue(self, mixes, background, sfx, seconds: float, noise_db: float, whole) -> None:
+        if background is None or sfx is None:
+            return
+        windows = self._dialogue_metrics(mixes["voice"], background, seconds, sfx, noise_db)
+        self._reporter.record_data("sound_dialogue", {
+            "windows": windows, "dialogue_gated_lufs": summarize_dialogue(windows),
+            "stem_level": "before master normalization",
+            "master_lra_lu": whole.range, "master_true_peak_dbtp": whole.peak,
+        })
+
+    def _emit_findings(self, scenes, pack, margin: float, whole) -> None:
+        for code, message, scene, second, fix in (*sound_findings(scenes, pack.review.silence_noise_db, *pack.bed_below_db, margin), *peak_findings(whole.peak)):
+            self._reporter.info(f"WARNING {code} {scene} {second:.1f} s: {message}")
+            self._reporter.record_finding(code, "warning", message, scene, second, None, fix)
 
     def run(self, options: SoundOptions) -> int:
         """Mix, measure, print the table, record the `sound` key and the findings; returns 0 unless an error stops it."""
         try:
-            repo = options.repo or self._repo_finder(options.folder)
             project = self._project_loader.load(options.folder)
             pack = self._pack_loader.load(project.niche)
             built, _, _ = compose_video(project, pack, reporter=self._reporter)
             spec = built.scene_file
             rows = [(cue, kind, cue_row(cue, kind, built.seconds, self._length(cue))) for cue in built.cues for kind in [classify(cue, project, spec)]]
             mixes = self._mix(built, rows, project.output / "sound", project.name)
-            background = sfx = None
-            if options.stems:
-                background, sfx = self._export_stems(rows, built.seconds, project.output / "sound", project.name)
+            background, sfx = self._export_stems(rows, built.seconds, project.output / "sound", project.name) if options.stems else (None, None)
             scenes = measure_scenes(self._meter, mixes, built.scene_spans, rows, built.seconds, pack.review.silence_seconds, pack.review.silence_noise_db)
             whole = self._meter.levels(mixes["full"])
-            if background is not None and sfx is not None:
-                windows = self._dialogue_metrics(mixes["voice"], background, built.seconds, sfx, pack.review.silence_noise_db)
-                self._reporter.record_data("sound_dialogue", {
-                    "windows": windows,
-                    "stem_level": "before master normalization",
-                    "master_lra_lu": whole.range, "master_true_peak_dbtp": whole.peak,
-                })
-            if whole.peak is not None and whole.peak > -1.0:
-                msg = f"master true peak {whole.peak:.2f} dBTP exceeds -1.0 dBTP ceiling"
-                self._reporter.info(f"WARNING SOUND-PEAK master: {msg}")
-                self._reporter.record_finding("SOUND-PEAK", "warning", msg, "", 0.0, None, "lower gain or enable alimiter ceiling <= -1.5 dBTP")
+            self._record_dialogue(mixes, background, sfx, built.seconds, pack.review.silence_noise_db, whole)
             margin = DEFAULT_UNDER_MARGIN_DB if options.under_margin_db is None else options.under_margin_db
             for line in table_lines(scenes, (whole.integrated, whole.peak)):
                 self._reporter.info(line)
-            for code, message, scene, second, fix in sound_findings(scenes, pack.review.silence_noise_db, *pack.bed_below_db, margin):
-                self._reporter.info(f"WARNING {code} {scene} {second:.1f} s: {message}")
-                self._reporter.record_finding(code, "warning", message, scene, second, None, fix)
+            self._emit_findings(scenes, pack, margin, whole)
             self._reporter.record_data("sound", {"scenes": [s.to_dict() for s in scenes], "whole": {"lufs": whole.integrated, "peak_dbfs": whole.peak}})
             return 0
         except (VidkitError, OSError) as e:

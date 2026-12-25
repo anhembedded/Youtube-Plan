@@ -75,3 +75,20 @@ class TestCinematicDepthFactory(unittest.TestCase):
         item["depth_stack"][2]["scale_to"] = 1.5
         with self.assertRaises(VidkitError):
             CinematicFullbleedFactory().make(item, sc)
+
+    def test_depth_stack_skips_redundant_master_sampling(self):
+        class CountingSampler:
+            def __init__(self): self.calls = 0
+            def sample(self, *a, **k): self.calls += 1; raise AssertionError("master must not be sampled")
+            def clear_cache(self): pass
+        size = (64, 64)
+        master = Picture(Image.new("RGB", size, (10, 20, 30)), (0, 0, 0))
+        bg = Picture(Image.new("RGBA", size, (20, 40, 80, 255)), (0, 0, 0))
+        subj = Picture(Image.new("RGBA", size, (200, 100, 50, 128)), (0, 0, 0))
+        sampler = CountingSampler()
+        sc = replace(scope(), sampler=sampler, pictures={"master": master, "bg": bg, "subj": subj})
+        item = {"fx": "cinematic-fullbleed", "picture": "master", "grade": "none", "grain": 0, "vignette": 0,
+                "letterbox_ratio": 0, "depth_stack": [{"picture": "bg"}, {"picture": "subj"}]}
+        layer = CinematicFullbleedFactory().make(item, sc)
+        layer.draw(PillowCanvas(size), 0, make_ctx())
+        self.assertEqual(sampler.calls, 0)

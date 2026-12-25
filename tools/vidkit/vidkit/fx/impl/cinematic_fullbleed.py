@@ -10,17 +10,16 @@ from __future__ import annotations
 
 import functools
 import math
-import random
 from collections.abc import Mapping
 
-from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter
+from PIL import Image, ImageChops, ImageEnhance
 
 from vidkit.core import Canvas, Crop, Ctx, ImagePatch, ImageSampler, Picture, PictureReference, Span, TextStyle, VidkitError
 from vidkit.scene import Layer, LayerKind
 
 from .drawing import ease, fade
-from .cinematic_depth import composite_depth, depth_phase, REFERENCE_HEIGHT
-from .cinematic_particles import particle_tile, particle_frame, practical_light, repeat_particle_tile
+from .cinematic_depth import composite_depth, REFERENCE_HEIGHT
+from .cinematic_particles import default_particle_options, legacy_foreground_sprite, particle_tile, particle_frame, practical_light, repeat_particle_tile
 from .cinematic_options import validate_particle_options, validate_light_options
 from .surface_texture import apply_grain, grain_tile, vignette_mask
 
@@ -98,7 +97,7 @@ class CinematicFullbleed(Layer):
                  sampler: ImageSampler, focal: tuple[float, float] = (0.5, 0.38),
                  camera: Mapping | None = None, foreground: str = "none", flicker: bool = False,
                  grade: str = "amber-teal", grain: float = 0.01, vignette: str | float = "soft",
-                 letterbox_ratio: float = 0.0444, camera_seconds: float | None = None, depth: tuple = (), master_id: str = "", particle_options: Mapping | None = None, light_options: Mapping | None = None, particle_index: int | None = None) -> None:
+                 letterbox_ratio: float = 0.0444, camera_seconds: float | None = None, depth: tuple = (), master_id: str = "", particle_options: Mapping | None = None, light_options: Mapping | None = None, particle_index: int | None = None, legacy_particles: bool = False) -> None:
         if foreground not in FOREGROUNDS:
             raise VidkitError(f"cinematic-fullbleed foreground {foreground!r} is not known",
                               fix=f"use one of {', '.join(FOREGROUNDS)}")
@@ -109,8 +108,7 @@ class CinematicFullbleed(Layer):
         self._setup_camera(cam, focal, camera_seconds)
         self._light_options = validate_light_options(light_options)
         self._particle_options = validate_particle_options(particle_options)
-        if foreground in ("mist", "red-glow") and self._particle_options is None:
-            raise VidkitError("mist and red-glow need particle_options", fix="set particle_options to an object")
+        self._legacy_particles = bool(legacy_particles)
         self._particle_index = particle_index
         self._depth = tuple(depth)
         self.master_id = master_id
@@ -120,6 +118,7 @@ class CinematicFullbleed(Layer):
         self._vignette = 0.16 if vignette == "soft" else max(0.0, min(0.25, float(vignette)))
         self._letterbox = max(0.0, min(0.0704, float(letterbox_ratio)))  # share of frame height; cap keeps picture dominant
         self._fg_cache: dict[tuple[str, int, int], Image.Image] = {}
+        self._plate_cache: dict = {}
         self._vig_cache: dict[tuple[int, int], Image.Image] = {}
         self._black_cache: dict[tuple[int, int], Image.Image] = {}
         self._bar_cache: dict[tuple[int, int], tuple[Image.Image, Image.Image]] = {}
@@ -169,9 +168,26 @@ class CinematicFullbleed(Layer):
         progress = max(0.0, min(1.0, (t - self._span[0]) / duration))
         return progress if self._easing == "linear" else ease(progress)
 
+    def depth_progress_at(self, t: float) -> float:
+        """Unclamped relative zoom/pan travel mapped to [-1, 1] without focal-offset pinning."""
+        u = self.camera_progress(t)
+        zoom = self._zoom[0] + (self._zoom[1] - self._zoom[0]) * u
+        pan = self._pan[0] * (u - 0.5)
+        return max(-1.0, min(1.0, (zoom - 1.0) / 0.12 + pan / 0.06))
+
+    def camera_state_at(self, t: float, frame_size: tuple[int, int]) -> tuple:
+        """Single immutable tuple of camera state for renderer, depth and validator."""
+        u = self.camera_progress(t)
+        zoom = self._zoom[0] + (self._zoom[1] - self._zoom[0]) * u
+        crop = self.crop_at(t, frame_size)
+        iw, ih = self._picture.size
+        ch = crop.width * frame_size[1] / frame_size[0]
+        return (t, u, zoom, crop, (crop.left + crop.width / 2) / iw,
+                (crop.top + ch / 2) / ih, self.depth_progress_at(t), self.master_id)
+
     def depth_offsets(self, t: float, size: tuple[int, int]) -> tuple[float, ...]:
         """Actual per-plate horizontal offsets in output pixels."""
-        progress = depth_phase(self.crop_at(t, size), size, self._picture.size) if self._depth else 0.0
+        progress = self.depth_progress_at(t) if self._depth else 0.0
         offsets = [layer[1] * size[1] / REFERENCE_HEIGHT * progress for layer in self._depth]
         if offsets:
             crop = self.crop_at(t, size)
@@ -197,13 +213,14 @@ class CinematicFullbleed(Layer):
         return Crop(left, top, crop_w)
 
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
-        frame = self._sampler.sample(self._picture, self.crop_at(t, canvas.size), canvas.size).image.convert("RGB")
         if self._depth:
-            progress = depth_phase(self.crop_at(t, canvas.size), canvas.size, self._picture.size)
+            _, u, _, crop, _, _, progress, _ = self.camera_state_at(t, canvas.size)
             particle = self._foreground_layer(canvas.size, t) if self._particle_index is not None and self._foreground != "none" else None
-            frame = composite_depth(frame, self._depth, self.crop_at(t, canvas.size),
+            frame = composite_depth(Image.new("RGB", canvas.size, (0, 0, 0)), self._depth, crop,
                                     canvas.size, progress, ctx, particle, self._particle_index,
-                                    u=self.camera_progress(t))
+                                    u=u, plate_cache=self._plate_cache)
+        else:
+            frame = self._sampler.sample(self._picture, self.crop_at(t, canvas.size), canvas.size).image.convert("RGB")
         # One point pass only: no saturation/contrast/sharpen stack on skin.
         # The LUT warms highlights, cools shadows, lifts crushed blacks, and
         # carries the sub-one-percent living-light flicker when asked.
@@ -233,10 +250,10 @@ class CinematicFullbleed(Layer):
         self._draw_letterbox(canvas)
 
     def _foreground_layer(self, size: tuple[int, int], t: float) -> Image.Image:
-        """Very soft procedural foreground; alpha is capped so faces stay clean."""
+        """Unified subpixel periodic foreground (legacy sprite kept opt-in only)."""
         w, h = size
-        if self._particle_options is not None:
-            options = self._particle_options
+        if not self._legacy_particles:
+            options = self._particle_options or default_particle_options(self._foreground)
             key = (self._foreground, w, h)
             tile = self._fg_cache.get(key)
             if tile is None:
@@ -250,49 +267,13 @@ class CinematicFullbleed(Layer):
         key = (self._foreground, w, h)
         sprite = self._fg_cache.get(key)
         if sprite is None:
-            sprite = self._build_foreground_sprite(w, h)
+            sprite = legacy_foreground_sprite(self._foreground, w, h)
             self._fg_cache = {key: sprite}
         scale = max(0.5, w / 854.0)
         pad_x, pad_y = round(120 * scale), round(64 * scale)
         speed = (22 if self._foreground == "rain" else 5) * scale
-        ox = int((t * speed * 0.6) % pad_x)
-        oy = int((t * speed) % pad_y)
+        ox, oy = int((t * speed * 0.6) % pad_x), int((t * speed) % pad_y)
         return sprite.crop((pad_x - ox, pad_y - oy, pad_x - ox + w, pad_y - oy + h))
-
-    def _build_foreground_sprite(self, w: int, h: int) -> Image.Image:
-        if True:
-            scale = max(0.5, w / 854.0)
-            pad_x, pad_y = round(120 * scale), round(64 * scale)
-            ov = Image.new("RGBA", (w + pad_x, h + pad_y), (0, 0, 0, 0))
-            draw = ImageDraw.Draw(ov)
-            rng = random.Random(906 + sum(ord(c) for c in self._foreground))
-            if self._foreground in ("warm-bokeh", "candle-bokeh"):
-                for _ in range(18):
-                    x, y = rng.uniform(0, ov.width), rng.uniform(0, ov.height)
-                    r = rng.uniform(18, 58) * scale
-                    alpha = rng.randint(7, 20)
-                    colour = (255, 176, 92, alpha) if self._foreground == "warm-bokeh" else (255, 205, 130, alpha)
-                    draw.ellipse((x - r, y - r, x + r, y + r), fill=colour)
-                ov = ov.filter(ImageFilter.GaussianBlur(14 * scale))
-            elif self._foreground in ("dust", "sun-dust"):
-                for _ in range(64):
-                    x, y = rng.uniform(0, ov.width), rng.uniform(0, ov.height)
-                    r = rng.uniform(0.7, 2.0) * scale
-                    alpha = rng.randint(10, 30) if self._foreground == "sun-dust" else rng.randint(7, 20)
-                    draw.ellipse((x - r, y - r, x + r, y + r), fill=(255, 232, 190, alpha))
-                ov = ov.filter(ImageFilter.GaussianBlur(1.4 * scale))
-            elif self._foreground == "rain":
-                for _ in range(110):
-                    x, y = rng.uniform(0, ov.width), rng.uniform(0, ov.height)
-                    length = rng.uniform(14, 32) * scale
-                    draw.line((x, y, x - length * 0.22, y + length),
-                              fill=(205, 225, 235, rng.randint(18, 42)), width=max(1, round(scale)))
-                ov = ov.filter(ImageFilter.GaussianBlur(0.7 * scale))
-            # Screen-blend sprite: premultiply by alpha once, at low strength.
-            raw = ov.convert("RGBA")
-            rgb = Image.new("RGB", raw.size, (0, 0, 0))
-            rgb.paste(raw.convert("RGB"), (0, 0), raw.getchannel("A").point(lambda a: round(a * 0.55)))
-            return rgb
 
     def _draw_letterbox(self, canvas: Canvas) -> None:
         if self._letterbox <= 0:
@@ -317,6 +298,7 @@ class CinematicFullbleed(Layer):
 
     def clear_cache(self) -> None:
         self._fg_cache.clear()
+        self._plate_cache.clear()
         self._vig_cache.clear()
         self._black_cache.clear()
         self._bar_cache.clear()

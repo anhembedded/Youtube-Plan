@@ -59,3 +59,13 @@ class TestCinematicCamera(unittest.TestCase):
         self.assertGreaterEqual(report["reversals"], 1)
         self.assertGreaterEqual(report["boundary_jumps"], 1)
         self.assertGreater(report["max_jump"], 0.01)
+
+    def test_offcenter_macro_push_depth_progress_stays_monotonic(self):
+        item = {"fx": "cinematic-fullbleed", "picture": "VA-01", "focal": [0.8, 0.5],
+                "camera": {"move": "macro-push", "zoom_from": 1.0, "zoom_to": 1.12, "pan_x": 0.02, "easing": "linear"}}
+        layer = CinematicFullbleedFactory().make(item, replace(scope(), slot_seconds=4.0, render_seconds=4.0))
+        p_start = layer.camera_state_at(0.0, (320, 180))[6]
+        p_mid = layer.camera_state_at(2.0, (320, 180))[6]
+        p_end = layer.camera_state_at(4.0, (320, 180))[6]
+        self.assertLess(p_start, p_mid)
+        self.assertLess(p_mid, p_end)

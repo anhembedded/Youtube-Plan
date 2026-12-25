@@ -26,7 +26,7 @@ class FfmpegSoundMixer(SoundMixer):
         self.executable, self._rate = ffmpeg, rate
 
     @staticmethod
-    def command(exe: str, cues: Sequence[SoundCue], seconds: float, out: Path, rate: int = 48000, loudness: Loudness | None = None, include_voice: bool = True) -> list[str]:
+    def command(exe: str, cues: Sequence[SoundCue], seconds: float, out: Path, rate: int = 48000, loudness: Loudness | None = None, include_voice: bool = True, sidechain: tuple[float, float, int, int] = (0.03, 3.0, 25, 400)) -> list[str]:
         """The ffmpeg argument list (pure; paths are written with `/`)."""
         cmd = [exe, "-y", "-loglevel", "error", "-f", "lavfi", "-t", f"{seconds:.6f}", "-i", f"anullsrc=r={rate}:cl=stereo"]
         parts = []
@@ -49,11 +49,11 @@ class FfmpegSoundMixer(SoundMixer):
             splits = "".join(f"[vs{n}]" for n in range(len(bgm_ks)))
             parts.append(f"{voices}amix=inputs={len(voice_ks)}:normalize=0:duration=longest,"
                          f"apad=whole_dur={seconds:.6f},asplit={len(bgm_ks)}{splits}")
+            thr, ratio, attack, release = sidechain
             for n, k in enumerate(bgm_ks):
-                # ~6 dB of ducking at narration level (RMS about -20 dBFS over a
-                # -30 dB threshold at ratio 3); full level returns in pauses and
-                # over a voiceless ending, where the bed is meant to be heard.
-                parts.append(f"[b{k}][vs{n}]sidechaincompress=threshold=0.03:ratio=3:attack=25:release=400:makeup=1:detection=rms[c{k}]")
+                # Default ~6 dB ducking at narration level (RMS -20 dBFS over
+                # -30 dB threshold at ratio 3); configurable via `sidechain`.
+                parts.append(f"[b{k}][vs{n}]sidechaincompress=threshold={thr:g}:ratio={ratio:g}:attack={attack}:release={release}:makeup=1:detection=rms[c{k}]")
         output_ks = [k for k, cue in enumerate(cues, 1) if include_voice or cue.kind != "voice"]
         if not include_voice:
             parts.extend(f"[c{k}]anullsink" for k in voice_ks)
@@ -62,7 +62,8 @@ class FfmpegSoundMixer(SoundMixer):
         if loudness is not None:
             ceiling_db = min(loudness.true_peak_db, -1.5)
             limit = 10.0 ** (ceiling_db / 20.0)
-            parts.append(f"[x]loudnorm=I={loudness.lufs:g}:TP={ceiling_db:g}:LRA=11,aresample={rate},alimiter=limit={limit:.4f}:level=disabled[m]")   # LRA 11 LU is the filter's own default target range
+            # Run alimiter before downsampling (192 kHz oversampled) to cap inter-sample true peak.
+            parts.append(f"[x]loudnorm=I={loudness.lufs:g}:TP={ceiling_db:g}:LRA=11,alimiter=limit={limit:.4f}:level=disabled,aresample={rate}[m]")
         return cmd + ["-filter_complex", ";".join(parts), "-map", "[m]", "-t", f"{seconds:.6f}", "-c:a", "pcm_s16le", out.as_posix()]
 
     def mix_ducked_background(self, cues: Sequence[SoundCue], seconds: float, out: Path) -> Path:

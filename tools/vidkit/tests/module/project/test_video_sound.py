@@ -134,6 +134,18 @@ class TestCommand(unittest.TestCase):
         report = command._dialogue_metrics(Path("v.wav"), Path("b.wav"), 3.0)
         self.assertEqual([(row["start"], row["end"]) for row in report], [(0.0, 1.0)])
 
+    def test_peak_findings_match_five_tuple_and_threshold(self):
+        from vidkit.project.impl.dialogue_qc import peak_findings, summarize_dialogue
+        self.assertEqual(peak_findings(-1.5), [])
+        code, message, scene, second, fix = peak_findings(-0.5)[0]
+        self.assertEqual(code, "SOUND-PEAK")
+        self.assertIn("-0.50 dBTP", message)
+        self.assertEqual(scene, "")
+        self.assertEqual(second, 0.0)
+        self.assertTrue(fix)
+        self.assertEqual(summarize_dialogue([{"start": 0.0, "end": 1.0, "voice_lufs": -14.0},
+                                             {"start": 1.0, "end": 3.0, "voice_lufs": -17.0}]), -16.0)
+
     def _run(self, tmp: Path, means, under_margin=None, runner=None, sfx_seconds=0.5):
         folder = make(tmp)
         (folder / "scenes.json").write_text(json.dumps(SCENES), encoding="utf-8")

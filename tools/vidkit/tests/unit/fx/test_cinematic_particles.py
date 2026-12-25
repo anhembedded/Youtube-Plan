@@ -33,3 +33,10 @@ class TestCinematicParticles(unittest.TestCase):
         rain_px = next(p for p in rain.getdata() if p[3] > 0)
         self.assertGreater(warm_px[0], warm_px[2])
         self.assertGreater(rain_px[2], rain_px[0])
+
+    def test_default_presets_cover_mist_and_red_glow(self):
+        from vidkit.fx.impl.cinematic_particles import default_particle_options
+        for kind in ("warm-bokeh", "candle-bokeh", "dust", "sun-dust", "rain", "mist", "red-glow"):
+            opts = default_particle_options(kind)
+            self.assertGreater(opts["count"], 0)
+            self.assertGreater(opts["strength"], 0)
