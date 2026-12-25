@@ -129,10 +129,13 @@ def _particle_index(particle_between, extra, scope):
 class CinematicFullbleedFactory(LayerFactory):
     """`cinematic-fullbleed`: one still, full frame, restrained camera.
 
-    Keys: `picture` (required), `focal` [x, y] ratios, `camera`
-    {move, zoom_from, zoom_to, pan_x, pan_y, easing}, `foreground`
-    (none/warm-bokeh/candle-bokeh/dust/sun-dust/rain), `flicker`,
-    `grade` (amber-teal/none), `grain` (0..1 amount; legacy values above
+    Keys: `picture` (required), `focal`/`focal_from`/`focal_to` [x, y]
+    ratios (focal path = motivated reframe inside one master), `camera`
+    {move, zoom_from, zoom_to, pan_x, pan_y, easing smooth/linear/through},
+    `foreground` (none/warm-bokeh/candle-bokeh/dust/sun-dust/rain/mist/
+    red-glow), `particle_options`, `light_options`, `depth_stack`, `flicker`,
+    `grade` (amber-teal/warm-home/redlight-teal/rain-teal/wedding-amber/
+    wedding-night/dawn/none), `grain` (0..1 amount; legacy values above
     1 are read as ffmpeg noise strength and capped), `vignette`
     (`soft` or 0..0.25), `letterbox_ratio` (share of frame height; legacy `letterbox_px_1080` still read).
     """
@@ -164,6 +167,8 @@ class CinematicFullbleedFactory(LayerFactory):
             depth=depth, master_id=picture_name,
             particle_options=extra.get("particle_options"), light_options=extra.get("light_options"),
             particle_index=particle_index,
+            focal_from=tuple(extra["focal_from"]) if extra.get("focal_from") else None,
+            focal_to=tuple(extra["focal_to"]) if extra.get("focal_to") else None,
             foreground=str(extra.get("foreground", "none")),
             flicker=bool(extra.get("flicker", False)),
             grade=str(extra.get("grade", "amber-teal")),
