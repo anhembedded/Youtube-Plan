@@ -10,6 +10,16 @@
 
 ---
 
+## 0. Nguyên tắc mở rộng & thay thế hạ tầng (Design Seams)
+
+Mỗi hợp đồng dưới đây được thiết kế theo giả định tính năng sẽ **mở rộng**, **đổi hạ tầng** (ví dụ CPU → OpenCV/GPU, `ffmpeg` → backend khác, thêm preset/máy mới) và cần **bảo trì lâu dài** mà không phá caller hiện hành:
+- **`PlateCache` / `resolve_plate()`:** tách lớp cung cấp plate (in-process dict hôm nay → LRU/shared-memory/GPU texture sau này) khỏi logic `composite_depth`.
+- **`CameraState`:** dùng hàm thuần trả tuple/NamedTuple bất biến; đổi easing/path solver mới (spline, keyframe) không phải sửa compositor hay validator.
+- **`ParticlePipeline`:** preset đi qua `default_particle_options(kind)` (Strategy/table-driven); thêm loại hạt mới hoặc thay engine vẽ chỉ cần bổ sung entry/implementation.
+- **`AudioTwoPass` & `DialogueQC`:** tách bước đo pass 1, áp gain tuyến tính, và kiểm thoại/mono thành hàm/module độc lập — đổi filter/limiter hay thêm bus mới (`ambience`/`foley`) không làm phình `StandardSoundCommand.run()`.
+
+---
+
 ## 1. `PlateCache` / `sample_rgba()` (`EPIC-055B`)
 
 | Thành phần | Hợp đồng |

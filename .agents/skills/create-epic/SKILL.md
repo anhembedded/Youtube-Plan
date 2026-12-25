@@ -94,6 +94,7 @@ The order is Charter → Discover → De-risk → decision records → child tas
    - **Executable Task Contracts (DoR-1..7):** before marking an `Execution` task `Ready`, fill all 7 DoR gates in `task.md` (`references/task-contract.md` §3): `1.3 Required inputs` (path, scope, `Authoritative`/`Reference`, baseline), `1.4 Scope` (`In-scope`, `Out-of-scope`, `Invariants to preserve`), `4.1 Selected solution`, `4.2 Execution plan`, `4.3 Conditional handling and stop conditions`, and `6. Verification` (5-column matrix with backticked checks + `Independent review`).
    - **Never mark `Ready` with open decisions:** if a task depends on an unfinished `Research`/`Design` task, open `Q-nnn`, unapproved Tier C choice, or unlocked option, keep `Readiness: Draft` or `Blocked`. Add a row to the README table and a Gantt bar.
    - **Final redesign / pattern review (mandatory):** end every epic with a `Review` task (`EPIC-{nnn}{LastLetter}_redesign-pattern-review.md`) inspecting the full diff for redesign or design-pattern needs (`Keep` / `Refactor` / `Follow-up`).
+   - **Design for extensibility & swappable infra:** every `Design` task assumes future expansion, backend swaps (e.g. CPU→GPU, tool/library swap) and maintenance — define narrow seams/contracts so implementations can be replaced without breaking callers.
 7. **Board:** add the epic's row to `Tasks/README.md`, and add the epic to the document map in `Docs/README.md`; each decision record gets a row in its decision log (§4).
 
 ## 7. Lifecycle Tracking & Maintenance
