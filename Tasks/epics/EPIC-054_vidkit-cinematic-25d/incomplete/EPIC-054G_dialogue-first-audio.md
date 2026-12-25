@@ -7,7 +7,7 @@
 **Risk:** 🔴  
 **Size:** L  
 **Epic:** [EPIC-054](../README.md)  
-**Depends on:** [EPIC-054B](EPIC-054B_design-contract.md)
+**Depends on:** [EPIC-054B](../completed/EPIC-054B_design-contract.md)
 
 ## 1. Context and problem
 
@@ -60,6 +60,6 @@ Audio mixer, report, stems và bằng chứng audio-only.
 
 ## Resume
 
-- **Đã làm:** sửa mixer dùng tất cả cue voice làm sidechain, đệm im lặng đến cuối video. Unit test đồ thị và mix FFmpeg thực tế hai cue voice với một cue BGM thành công.
-- **Còn thiếu:** so sánh mức duck bằng cửa sổ thoại, các bus/stem và báo cáo intelligibility theo spec, rà độc lập và integration test đầy đủ.
-- **Bước tiếp:** hoàn thiện test với nhiều cue và hai nền, kiểm tín hiệu sau câu cuối, rồi thực hiện các mục còn lại.
+- **Đã làm:** multi-cue sidechain ducking, `--stems`; rà độc lập lượt 1 (`REVISE`), đã thêm `alimiter` trần `<= -1.5 dBTP` sau `aresample` (fix lỗi `-0.9 dBFS`) và đổi `:g` sang `:.6f` (fix trôi mẫu trên video 70:20). `36/36` audio test xanh.
+- **Còn thiếu (từ rà độc lập G):** đo aggregate dialogue-gated LUFS dùng `pack.review.silence_noise_db`, đưa `_sfx.wav` vào cửa sổ thoại, hai-pass linear `loudnorm` để stem khớp master, tham số sidechain cấu hình được và QC mono/phone fold-down.
+- **Bước tiếp:** bổ sung các phép đo & QC mono vào `video_sound_cli.py`, thêm regression test `BUG-AUD-01`, rồi chạy rà độc lập lượt 2.

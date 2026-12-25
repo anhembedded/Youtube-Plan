@@ -39,7 +39,8 @@ def composite_depth(base: Image.Image, layers: tuple, crop: Crop,
             shift = max(min_shift, min(max_shift, shift))
         transform = Affine(scale, 0, -crop.left * scale + shift,
                            0, scale, -crop.top * scale)
-        plate = warp_in(ctx, transform, picture.image, size)
+        plate_pic = picture.resolve() if hasattr(picture, "resolve") else picture
+        plate = warp_in(ctx, transform, plate_pic.image, size)
         if opacity != 1:
             plate.putalpha(plate.getchannel("A").point(lambda a: round(a * opacity)))
         if blend == "screen":

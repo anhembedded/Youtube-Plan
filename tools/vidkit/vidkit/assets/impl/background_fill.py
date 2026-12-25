@@ -5,6 +5,8 @@ from PIL import Image, ImageFilter, ImageOps
 
 from vidkit.core import VidkitError
 
+__all__ = ["fill_background"]
+
 
 def fill_background(master: Image.Image, mask: Image.Image, method: str) -> Image.Image:
     """Fill a masked region using an explicitly selected local method.
@@ -33,7 +35,8 @@ def fill_background(master: Image.Image, mask: Image.Image, method: str) -> Imag
             import numpy as np
         except ImportError as exc:
             raise VidkitError("OpenCV inpaint requires the optional motion dependencies", fix="install the vidkit motion extra") from exc
-        filled = Image.fromarray(cv2.inpaint(np.asarray(rgb), np.asarray(selection), 3, cv2.INPAINT_TELEA))
+        dilated = selection.filter(ImageFilter.MaxFilter(5))
+        filled = Image.fromarray(cv2.inpaint(np.asarray(rgb), np.asarray(dilated), 5, cv2.INPAINT_TELEA))
     else:
         raise VidkitError(f"unknown background fill method {method!r}")
     return Image.composite(filled, rgb, selection)

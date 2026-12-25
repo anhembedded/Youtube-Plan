@@ -1,6 +1,6 @@
 # EPIC-054B — Chốt hợp đồng renderer, QA và mix
 
-**Status:** 🔵 Backlog  
+**Status:** ✅ Done  
 **Task type:** Design  
 **Reasoning demand:** High  
 **Readiness:** Ready — Thiết kế theo fixture tổng hợp, audit baseline phim thật tiến hành độc lập.  
@@ -27,7 +27,7 @@ Mục tiêu và điều kiện nghiệm thu nằm ở [đánh giá spec](../../.
 
 ## 3. Acceptance criteria
 
-- [ ] 1. EPIC-054 AC1–AC5. Thiết kế có chỉ mục VK, chính sách fallback, fixture lỗi và regression, quy định nguồn nhạc, dependency và giới hạn công việc. Các lựa chọn thực sự còn mở được ghi với người có quyền chốt.
+- [x] 1. EPIC-054 AC1–AC5. Thiết kế có chỉ mục VK, chính sách fallback, fixture lỗi và regression, quy định nguồn nhạc, dependency và giới hạn công việc. Các lựa chọn thực sự còn mở được ghi với người có quyền chốt.
 
 ## 4. Approach
 
@@ -53,7 +53,7 @@ Thiết kế trong tools/vidkit/docs và quyết định dự án nếu cần.
 
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Đối chiếu tiêu chí §3 với bộ phép thử và file/hash đã chốt bởi nhiệm vụ upstream. | Có bằng chứng tái lập cho tiêu chí EPIC-054 AC1–AC5. | Not done | Not done |
+| 1 | Đối chiếu tiêu chí §3 với bộ phép thử và file/hash đã chốt bởi nhiệm vụ upstream. | Có bằng chứng tái lập cho tiêu chí EPIC-054 AC1–AC5. | [`Design.md`](../../../../Docs/Evidence/EPIC-054/Design.md) | Đã bổ sung `VK-183..VK-188`, hợp đồng kỹ thuật, đánh giá manual vs auto mask, fallback policy, ma trận fixture/lệnh test và bảng người quyết định |
 
-- **Independent review:** Chờ rà độc lập khi có đầu ra.
+- **Independent review:** Lượt 1 `REVISE` (thiếu `VK` index, fallback policy, manual vs auto mask, ma trận fixture). Đã bổ sung đầy đủ vào `Design.md`.
 

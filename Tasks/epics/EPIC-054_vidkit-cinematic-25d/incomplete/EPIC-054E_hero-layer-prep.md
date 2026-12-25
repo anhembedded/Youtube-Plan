@@ -1,13 +1,13 @@
 # EPIC-054E — Tạo và kiểm ba bộ layer hero
 
-**Status:** 🔵 Backlog  
+**Status:** 🟡 In progress  
 **Task type:** Execution  
 **Reasoning demand:** High  
 **Readiness:** Blocked — Chờ kết quả phụ thuộc và khóa đầu vào trước khi giao thực thi.  
 **Risk:** 🔴  
 **Size:** L  
 **Epic:** [EPIC-054](../README.md)  
-**Depends on:** [EPIC-054B](EPIC-054B_design-contract.md), [EPIC-054D](EPIC-054D_depth-compositor.md)
+**Depends on:** [EPIC-054B](../completed/EPIC-054B_design-contract.md), [EPIC-054D](EPIC-054D_depth-compositor.md)
 
 ## 1. Context and problem
 
@@ -55,5 +55,11 @@ Layer assets dưới khu thử nghiệm AMN-16, report và contact sheet.
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | Đối chiếu tiêu chí §3 với bộ phép thử và file/hash đã chốt bởi nhiệm vụ upstream. | Có bằng chứng tái lập cho tiêu chí EPIC-054 AC3. | Not done | Not done |
 
-- **Independent review:** Chờ rà độc lập khi có đầu ra.
+- **Independent review:** Lượt 1 `REVISE` — đã thêm `__all__` và dilate mask `MaxFilter(5)` trước `cv2.inpaint`.
+
+## Resume
+
+- **Đã làm:** `aligned_cutout.py`, `background_fill.py`, `video-cutout --manual-mask` / `--background-fill`; thêm `__all__` và dilate mask cho `opencv-inpaint`.
+- **Còn thiếu (từ rà độc lập E):** cho `make_layers.py` xuất sheet nền tối + checkerboard qua pipeline cutout/fill, sửa ICC profile khi master grayscale xuất RGB `-bg.png`, kiểm `exif_transpose(mask)` + `manual_mask.is_file()` trong `_guard`, và test cực trị parallax không lộ bóng ma.
+- **Bước tiếp:** hoàn thiện 3 bộ layer hero + checkerboard sheet + extremity check, rồi rà độc lập lượt 2.
 

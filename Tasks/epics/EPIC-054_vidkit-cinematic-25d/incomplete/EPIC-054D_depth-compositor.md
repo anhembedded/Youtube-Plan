@@ -1,13 +1,13 @@
 # EPIC-054D — Depth stack 2.5D có golden và đường dựng legacy
 
-**Status:** 🔵 Backlog  
+**Status:** 🟡 In progress  
 **Task type:** Execution  
 **Reasoning demand:** High  
 **Readiness:** Blocked — Chờ kết quả phụ thuộc và khóa đầu vào trước khi giao thực thi.  
 **Risk:** 🔴  
 **Size:** L  
 **Epic:** [EPIC-054](../README.md)  
-**Depends on:** [EPIC-054B](EPIC-054B_design-contract.md)
+**Depends on:** [EPIC-054B](../completed/EPIC-054B_design-contract.md)
 
 ## 1. Context and problem
 
@@ -55,5 +55,11 @@ Schema/catalogue, compositor, fixture synthetic và golden.
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | Đối chiếu tiêu chí §3 với bộ phép thử và file/hash đã chốt bởi nhiệm vụ upstream. | Có bằng chứng tái lập cho tiêu chí EPIC-054 AC2–AC3. | Not done | Not done |
 
-- **Independent review:** Chờ rà độc lập khi có đầu ra.
+- **Independent review:** Lượt 1 `REVISE` — đã sửa `FilePicture.resolve()` (blocker), `depth_stack: null`.
+
+## Resume
+
+- **Đã làm:** `composite_depth` bypass `ImageSampler.sample()` đục (`BUG-25D-01`), regression `test_bug_25d_01_transparent_subject_and_fg_reveal_background`; sửa `FilePicture.resolve()` và `depth_stack: null`.
+- **Còn thiếu (từ rà độc lập D):** đổi `depth_phase` sang theo tiến độ shot (tránh bão hòa `[-1,1]` khi `focal` lệch tâm/zoom `>1.04`), bỏ sample master `base` khi có `depth_stack`, cache plate theo `(fingerprint, size, blur)`, và bổ sung test `FilePicture`/edge/hair.
+- **Bước tiếp:** hoàn thiện `depth_phase` + cache + test, rồi rà độc lập lượt 2.
 

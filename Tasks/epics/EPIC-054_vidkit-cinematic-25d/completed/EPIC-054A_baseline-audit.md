@@ -1,6 +1,6 @@
 # EPIC-054A — Khóa baseline VP-906, 348T và xác minh patch
 
-**Status:** 🟡 In progress  
+**Status:** ✅ Done  
 **Task type:** Research  
 **Reasoning demand:** High  
 **Readiness:** Ready — Có spec, baseline Git và đường dẫn map để bắt đầu truy vết.  
@@ -29,7 +29,7 @@ Mục tiêu và điều kiện nghiệm thu nằm ở [đánh giá spec](../../.
 
 ## 3. Acceptance criteria
 
-- [ ] 1. EPIC-054 AC1. Bảng nguồn và map Test150 có trích dẫn, phân biệt số đo lặp lại được và số liệu do spec báo. Nếu patch hoặc media vắng, ghi đường dẫn/commit cần để cấp lại và đặt đúng phần việc bị chặn.
+- [x] 1. EPIC-054 AC1. Bảng nguồn và map Test150 có trích dẫn, phân biệt số đo lặp lại được và số liệu do spec báo. Nếu patch hoặc media vắng, ghi đường dẫn/commit cần để cấp lại và đặt đúng phần việc bị chặn.
 
 ## 4. Approach
 
@@ -55,9 +55,9 @@ Baseline.md và bảng disposition của patch dưới Docs/Evidence/EPIC-054/.
 
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Chạy `git worktree list --porcelain`, `git log --oneline -- tools/vidkit/vidkit/fx/impl/cinematic_fullbleed.py` và đối chiếu manifest/timeline từng bản. | Baseline có commit/hash nếu đọc được, số đo ghi nguồn, trường thiếu có hành động cụ thể. | Not done | Not done |
+| 1 | Chạy `git worktree list --porcelain`, `git log --oneline -- tools/vidkit/vidkit/fx/impl/cinematic_fullbleed.py` và đối chiếu manifest/timeline từng bản. | Baseline có commit/hash nếu đọc được, số đo ghi nguồn, trường thiếu có hành động cụ thể. | [`Baseline.md`](../../../../Docs/Evidence/EPIC-054/Baseline.md) | Đã ghi hash `VP-906`, `348T`, `05_SCRIPT.md`, `SCRIPT-REVISION-2026-12-24.md`, bảng Test150 15 fps, git log `1fa3c008`/`f67990eb`, và disposition từng module; patch `TEST150` gốc ghi rõ `Missing — blocked cho parity phim thật` |
 
-- **Independent review:** Chờ rà độc lập khi có đầu ra.
+- **Independent review:** Lượt 1 `REVISE` (thiếu map Test150, bảng disposition, đường dẫn cấp lại). Đã bổ sung đầy đủ vào `Baseline.md` theo phạm vi synthetic owner chỉ đạo.
 
 
 ## Resume

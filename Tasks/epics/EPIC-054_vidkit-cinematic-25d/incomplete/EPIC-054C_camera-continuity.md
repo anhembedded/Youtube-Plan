@@ -7,7 +7,7 @@
 **Risk:** 🔴  
 **Size:** M  
 **Epic:** [EPIC-054](../README.md)  
-**Depends on:** [EPIC-054B](EPIC-054B_design-contract.md)
+**Depends on:** [EPIC-054B](../completed/EPIC-054B_design-contract.md)
 
 ## 1. Context and problem
 
@@ -60,6 +60,6 @@ project/core/qa và báo cáo camera có plot.
 
 ## Resume
 
-- **Đã làm:** `cinematic-fullbleed` nhận `camera.easing` tùy chọn `linear`, mặc định `smooth`; test unit kiểm tra nối 2 đoạn cùng vận tốc và từ chối easing sai. Clip thử tổng hợp 8 giây nằm tại `C:/Users/hoang/AppData/Local/Temp/vidkit-epic054-camera-demo/camera-linear.mp4`.
-- **Còn thiếu:** validator danh tính master, đảo hướng, nhảy biên và focal/parallax; đo video tích hợp, tài liệu hợp đồng đầy đủ và rà độc lập. Linear chỉ giữ vận tốc liên tục khi các đoạn được khai báo khớp.
-- **Tiếp theo:** hoàn thiện hợp đồng EPIC-054B và validator theo transform thực tế, sau đó chạy fixture liên tục và fixture lỗi.
+- **Đã làm:** `camera.easing: linear`, `cinematic_continuity.py`; rà độc lập lượt 1 (`REVISE`), đã sửa unwrap `_inner` cho layer bị decorator bọc. `126/126` test liên quan xanh.
+- **Còn thiếu (từ rà độc lập C):** tự động gom nhóm theo `master_id` kể cả khi không khai `camera.continuity`, kiểm đảo hướng giữa clip khi chạm biên, đồng nhất `camera_seconds` cho `smooth`, kiểm vận tốc parallax, tích hợp lint + xuất motion plot và fixture PASS/FAIL timestamp.
+- **Tiếp theo:** mở rộng `cinematic_continuity.py` + motion plot, chạy rà độc lập lượt 2.

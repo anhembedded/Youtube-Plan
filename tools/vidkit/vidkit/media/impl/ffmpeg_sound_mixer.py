@@ -28,7 +28,7 @@ class FfmpegSoundMixer(SoundMixer):
     @staticmethod
     def command(exe: str, cues: Sequence[SoundCue], seconds: float, out: Path, rate: int = 48000, loudness: Loudness | None = None, include_voice: bool = True) -> list[str]:
         """The ffmpeg argument list (pure; paths are written with `/`)."""
-        cmd = [exe, "-y", "-loglevel", "error", "-f", "lavfi", "-t", f"{seconds:g}", "-i", f"anullsrc=r={rate}:cl=stereo"]
+        cmd = [exe, "-y", "-loglevel", "error", "-f", "lavfi", "-t", f"{seconds:.6f}", "-i", f"anullsrc=r={rate}:cl=stereo"]
         parts = []
         voice_ks = [k for k, c in enumerate(cues, 1) if c.kind == "voice"]
         bgm_ks = [k for k, c in enumerate(cues, 1) if c.kind == "bgm"]
@@ -37,7 +37,7 @@ class FfmpegSoundMixer(SoundMixer):
             cmd += ["-i", cue.path.as_posix()]
             ms = round(cue.start * 1000)
             loop = "aloop=loop=-1:size=2147483647," if cue.loop else ""
-            cut = f"atrim=start={cue.clip[0]:g}:end={cue.clip[1]:g},asetpts=PTS-STARTPTS," if cue.clip else ""
+            cut = f"atrim=start={cue.clip[0]:.6f}:end={cue.clip[1]:.6f},asetpts=PTS-STARTPTS," if cue.clip else ""
             tempo = f"atempo={cue.speed:g}," if cue.speed != 1.0 else ""
             fit = FfmpegSoundMixer.fit(cue)
             out_label = f"v{k}" if duck and cue.kind == "voice" else f"b{k}" if duck and cue.kind == "bgm" else f"c{k}"
@@ -48,7 +48,7 @@ class FfmpegSoundMixer(SoundMixer):
             voices = "".join(f"[control{k}]" for k in voice_ks)
             splits = "".join(f"[vs{n}]" for n in range(len(bgm_ks)))
             parts.append(f"{voices}amix=inputs={len(voice_ks)}:normalize=0:duration=longest,"
-                         f"apad=whole_dur={seconds:g},asplit={len(bgm_ks)}{splits}")
+                         f"apad=whole_dur={seconds:.6f},asplit={len(bgm_ks)}{splits}")
             for n, k in enumerate(bgm_ks):
                 # ~6 dB of ducking at narration level (RMS about -20 dBFS over a
                 # -30 dB threshold at ratio 3); full level returns in pauses and
@@ -60,8 +60,10 @@ class FfmpegSoundMixer(SoundMixer):
         labels = "[0:a]" + "".join(f"[c{k}]" for k in output_ks)
         parts.append(f"{labels}amix=inputs={len(output_ks) + 1}:normalize=0:duration=first" + ("[m]" if loudness is None else "[x]"))
         if loudness is not None:
-            parts.append(f"[x]loudnorm=I={loudness.lufs:g}:TP={loudness.true_peak_db:g}:LRA=11,aresample={rate}[m]")   # LRA 11 LU is the filter's own default target range
-        return cmd + ["-filter_complex", ";".join(parts), "-map", "[m]", "-t", f"{seconds:g}", "-c:a", "pcm_s16le", out.as_posix()]
+            ceiling_db = min(loudness.true_peak_db, -1.5)
+            limit = 10.0 ** (ceiling_db / 20.0)
+            parts.append(f"[x]loudnorm=I={loudness.lufs:g}:TP={ceiling_db:g}:LRA=11,aresample={rate},alimiter=limit={limit:.4f}:level=disabled[m]")   # LRA 11 LU is the filter's own default target range
+        return cmd + ["-filter_complex", ";".join(parts), "-map", "[m]", "-t", f"{seconds:.6f}", "-c:a", "pcm_s16le", out.as_posix()]
 
     def mix_ducked_background(self, cues: Sequence[SoundCue], seconds: float, out: Path) -> Path:
         """Render the post-duck background while keeping voice as a control signal."""

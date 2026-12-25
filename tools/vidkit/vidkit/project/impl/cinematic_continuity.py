@@ -4,9 +4,23 @@ from vidkit.fx import CinematicFullbleed
 from vidkit.scene import SequentialScene
 
 
+def _unwrap(layer):
+    seen = set()
+    current = layer
+    while current is not None and id(current) not in seen:
+        seen.add(id(current))
+        if isinstance(current, CinematicFullbleed):
+            return current
+        current = getattr(current, "_inner", None)
+    return None
+
+
 def _camera(scene):
-    return next((item.layer for item in scene.placed_layers()
-                 if isinstance(item.layer, CinematicFullbleed)), None)
+    for item in scene.placed_layers():
+        cam = _unwrap(item.layer)
+        if cam is not None:
+            return cam
+    return None
 
 
 def _transform(camera, time, size):

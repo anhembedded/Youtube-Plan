@@ -50,7 +50,8 @@ def _depth_layers(extra, picture, scope):
         plate = lookup(scope.pictures, item["picture"], "picture", scope)
         if plate.size != picture.size:
             raise VidkitError("depth layer size must match master", scene=scope.name)
-        if index and plate.image.mode != "RGBA":
+        resolved = plate.resolve() if hasattr(plate, "resolve") else plate
+        if index and resolved.image.mode != "RGBA":
             raise VidkitError("depth subject and foreground need RGBA", scene=scope.name,
                               fix="export the layer as an RGBA PNG")
         parallax, opacity = float(item.get("parallax_px", 0)), float(item.get("opacity", 1))
@@ -58,8 +59,10 @@ def _depth_layers(extra, picture, scope):
         if not math.isfinite(blur) or not 0 <= blur <= 24:
             raise VidkitError("depth blur_px must be between 0 and 24", scene=scope.name)
         if blur:
-            blurred = plate.image.convert("RGBa").filter(ImageFilter.GaussianBlur(blur)).convert("RGBA")
-            plate = Picture(blurred, plate.backdrop)
+            blurred = resolved.image.convert("RGBa").filter(ImageFilter.GaussianBlur(blur)).convert("RGBA")
+            plate = Picture(blurred, resolved.backdrop)
+        else:
+            plate = resolved
         blend = item.get("blend", "normal")
         if not math.isfinite(parallax) or abs(parallax) > 24 or not math.isfinite(opacity) or not 0 <= opacity <= 1 or blend not in ("normal", "screen"):
             raise VidkitError("invalid depth parallax, opacity or blend", scene=scope.name)
@@ -73,9 +76,22 @@ def _validate_background(layer, scope):
     if opacity != 1 or blend != "normal":
         raise VidkitError("depth background must be opaque and normal blend", scene=scope.name,
                           fix="use an opaque filled background plate")
-    if background.image.convert("RGBA").getchannel("A").getextrema() != (255, 255):
+    resolved_bg = background.resolve() if hasattr(background, "resolve") else background
+    if resolved_bg.image.convert("RGBA").getchannel("A").getextrema() != (255, 255):
         raise VidkitError("depth background has transparent pixels", scene=scope.name,
                           fix="supply an opaque filled background plate")
+
+def _particle_index(particle_between, extra, scope):
+    if particle_between not in ("top", "subject-foreground"):
+        raise VidkitError("invalid particle_between", scene=scope.name)
+    if particle_between != "subject-foreground":
+        return None
+    stack = extra.get("depth_stack") or []
+    roles = [item.get("role", "background" if i == 0 else "subject") for i, item in enumerate(stack)]
+    if "subject" not in roles or "foreground" not in roles or roles.index("foreground") <= max(i for i, role in enumerate(roles) if role == "subject"):
+        raise VidkitError("particle_between needs subject then foreground depth roles", scene=scope.name)
+    return roles.index("foreground")
+
 
 class CinematicFullbleedFactory(LayerFactory):
     """`cinematic-fullbleed`: one still, full frame, restrained camera.
@@ -106,21 +122,13 @@ class CinematicFullbleedFactory(LayerFactory):
             camera_seconds = scope.slot_seconds or scope.seconds
             if scope.render_seconds is not None:
                 span = Span(0.0, scope.render_seconds)
-        particle_between = extra.get("particle_between", "top")
-        if particle_between not in ("top", "subject-foreground"):
-            raise VidkitError("invalid particle_between", scene=scope.name)
-        particle_index = None
-        if particle_between == "subject-foreground":
-            stack = extra.get("depth_stack", [])
-            roles = [item.get("role", "background" if i == 0 else "subject") for i, item in enumerate(stack)]
-            if "subject" not in roles or "foreground" not in roles or roles.index("foreground") <= max(i for i, role in enumerate(roles) if role == "subject"):
-                raise VidkitError("particle_between needs subject then foreground depth roles", scene=scope.name)
-            particle_index = roles.index("foreground")
+        depth = _depth_layers(extra, picture, scope)
+        particle_index = _particle_index(extra.get("particle_between", "top"), extra, scope)
         return CinematicFullbleed(
             picture, span, scope.source, scope.sampler,
             focal=(float(focal[0]), float(focal[1])),
             camera=camera, camera_seconds=camera_seconds,
-            depth=_depth_layers(extra, picture, scope), master_id=picture_name,
+            depth=depth, master_id=picture_name,
             particle_options=extra.get("particle_options"), light_options=extra.get("light_options"),
             particle_index=particle_index,
             foreground=str(extra.get("foreground", "none")),

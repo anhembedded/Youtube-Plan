@@ -32,13 +32,13 @@ gantt
 
 | Id | Kết quả | Phụ thuộc | Trạng thái | Bằng chứng |
 | :--- | :--- | :--- | :--- | :--- |
-| EPIC-054A | [Khóa baseline VP-906, 348T và xác minh patch](incomplete/EPIC-054A_baseline-audit.md) | — | In progress | Đã ghi hash baseline trong Resume |
-| EPIC-054B | [Chốt hợp đồng renderer, QA và mix](incomplete/EPIC-054B_design-contract.md) | — | Ready | Fixture tổng hợp |
-| EPIC-054C | [Validator camera dựa trên transform khi render](incomplete/EPIC-054C_camera-continuity.md) | B | In progress | Linear prototype, validator còn thiếu |
-| EPIC-054D | [Depth stack 2.5D có golden và đường dựng legacy](incomplete/EPIC-054D_depth-compositor.md) | B | Blocked | Chưa thực thi |
-| EPIC-054E | [Tạo và kiểm ba bộ layer hero](incomplete/EPIC-054E_hero-layer-prep.md) | B, D | Blocked | Chưa thực thi |
-| EPIC-054F | [Hiệu chỉnh hạt và practical light sau encode](incomplete/EPIC-054F_practical-light-particles.md) | B, D | Blocked | Chưa thực thi |
-| EPIC-054G | [Mix ưu tiên thoại, stem và QC mono](incomplete/EPIC-054G_dialogue-first-audio.md) | B | Blocked | Chưa thực thi |
+| EPIC-054A | [Khóa baseline VP-906, 348T và xác minh patch](completed/EPIC-054A_baseline-audit.md) | — | Done | [`Baseline.md`](../../../Docs/Evidence/EPIC-054/Baseline.md) (đã rà độc lập lượt 1 & vá) |
+| EPIC-054B | [Chốt hợp đồng renderer, QA và mix](completed/EPIC-054B_design-contract.md) | — | Done | [`Design.md`](../../../Docs/Evidence/EPIC-054/Design.md) (đã rà độc lập lượt 1 & vá) |
+| EPIC-054C | [Validator camera dựa trên transform khi render](incomplete/EPIC-054C_camera-continuity.md) | B | In progress | Đã rà độc lập (`REVISE`), đã sửa unwrap `_inner` |
+| EPIC-054D | [Depth stack 2.5D có golden và đường dựng legacy](incomplete/EPIC-054D_depth-compositor.md) | B | In progress | Đã rà độc lập (`REVISE`), đã sửa `FilePicture.resolve()` & `depth_stack: null` |
+| EPIC-054E | [Tạo và kiểm ba bộ layer hero](incomplete/EPIC-054E_hero-layer-prep.md) | B, D | In progress | Đã rà độc lập (`REVISE`), đã thêm `__all__` & dilate `opencv-inpaint` |
+| EPIC-054F | [Hiệu chỉnh hạt và practical light sau encode](incomplete/EPIC-054F_practical-light-particles.md) | B, D | In progress | Đã rà độc lập (`REVISE`), đã sửa `RGBa` blur, seam `BICUBIC` & `<40` dòng `make()` |
+| EPIC-054G | [Mix ưu tiên thoại, stem và QC mono](incomplete/EPIC-054G_dialogue-first-audio.md) | B | In progress | Đã rà độc lập (`REVISE`), đã thêm `alimiter <= -1.5 dBTP` & `:.6f` |
 | EPIC-054H | [Đo bộ nhớ, cache và thời gian dựng](incomplete/EPIC-054H_render-profile.md) | C, D, E, F, G | Blocked | Chưa thực thi |
 | EPIC-054I | [Dựng Test150 và đóng gói bằng chứng](incomplete/EPIC-054I_test150-integration.md) | C, D, E, F, G, H | Blocked | Chưa thực thi |
 | EPIC-054J | [Rà độc lập và trình duyệt Test150](incomplete/EPIC-054J_independent-review.md) | I | Blocked | Chưa thực thi |
@@ -48,7 +48,8 @@ gantt
 | Ngày | Mục | Kết quả |
 | :--- | :--- | :--- |
 | 2026-12-25 | Scaffold | Đã lập 10 task từ phân tích spec. A là bước tiếp theo. |
-| 2026-12-25 | Handover + Bug report §11 | Nhận bàn giao mã nguồn dở dang; bổ sung `BUG-25D-01`, `BUG-CAM-01`, `BUG-FX-01`, `BUG-AUD-01`, `BUG-QC-01` từ SRC-692 §11 vào epic và commit mốc WIP lên `main`. |
+| 2026-12-25 | Handover + Bug report §11 | Nhận bàn giao mã nguồn dở dang; bổ sung `BUG-25D-01`, `BUG-CAM-01`, `BUG-FX-01`, `BUG-AUD-01`, `BUG-QC-01` từ SRC-692 §11 vào epic và commit mốc WIP lên `main` (`f67990eb`). |
+| 2026-12-25 | Independent reviews A–G + blocker fixes | Chạy 4 subagent rà độc lập (`A–B`, `C–D`, `E–F`, `G`); đóng `EPIC-054A`/`054B` (`2/10`) sau khi vá `Baseline.md`/`Design.md`; sửa các blocker `FilePicture.resolve()`, `depth_stack: null`, unwrap `_inner`, `RGBa` particle blur, `BICUBIC` seam, `alimiter <= -1.5 dBTP`, `:.6f`, `background_fill` dilate/`__all__`, và giới hạn 40 dòng `make()` (`126/126` test xanh). |
 
 ## 4. Blockers and dependencies
 

@@ -1,6 +1,6 @@
 # EPIC-054 — Vidkit Cinematic 2.5D và mix ưu tiên thoại
 
-- **Status:** 🟡 In progress (0/10)
+- **Status:** 🟡 In progress (2/10)
 - **Origin:** Owner yêu cầu đánh giá spec và mở epic phát triển Vidkit. [SRC-692](../../../Docs/Evidence/SRC-692.txt)
 - **North star:** [Đánh giá spec 2.5D](../../../Docs/Project-Management/Initiation-phase/De-risk/Vidkit-Cinematic-25D-Spec-Assessment.md)
 - **Phases:** Charter dùng phạm vi owner gửi trong SRC-692. Discover và De-risk nằm ở task A/B và phép thử Test150. Ghi quyết định khi chốt phương án.
@@ -24,13 +24,13 @@ Phát triển và kiểm thử Vidkit bằng fixture và video ngắn tượng t
 
 | Id | Kết quả và phân loại | Phụ thuộc | Rủi ro | Trạng thái |
 | :--- | :--- | :--- | :-: | :--- |
-| [EPIC-054A](incomplete/EPIC-054A_baseline-audit.md) | Khóa baseline VP-906, 348T và xác minh patch · Research · High | — | 🔴 | 🟡 In progress · Ready |
-| [EPIC-054B](incomplete/EPIC-054B_design-contract.md) | Chốt hợp đồng renderer, QA và mix · Design · High | — | 🔴 | 🔵 Backlog · Ready |
-| [EPIC-054C](incomplete/EPIC-054C_camera-continuity.md) | Validator camera dựa trên transform khi render · Execution · High | B | 🔴 | 🟡 In progress · Blocked |
-| [EPIC-054D](incomplete/EPIC-054D_depth-compositor.md) | Depth stack 2.5D có golden và đường dựng legacy · Execution · High | B | 🔴 | 🔵 Backlog · Blocked |
-| [EPIC-054E](incomplete/EPIC-054E_hero-layer-prep.md) | Tạo và kiểm ba bộ layer hero · Execution · High | B, D | 🔴 | 🔵 Backlog · Blocked |
-| [EPIC-054F](incomplete/EPIC-054F_practical-light-particles.md) | Hiệu chỉnh hạt và practical light sau encode · Execution · High | B, D | 🟡 | 🔵 Backlog · Blocked |
-| [EPIC-054G](incomplete/EPIC-054G_dialogue-first-audio.md) | Mix ưu tiên thoại, stem và QC mono · Execution · High | B | 🔴 | 🔵 Backlog · Blocked |
+| [EPIC-054A](completed/EPIC-054A_baseline-audit.md) | Khóa baseline VP-906, 348T và xác minh patch · Research · High | — | 🔴 | ✅ Done |
+| [EPIC-054B](completed/EPIC-054B_design-contract.md) | Chốt hợp đồng renderer, QA và mix · Design · High | — | 🔴 | ✅ Done |
+| [EPIC-054C](incomplete/EPIC-054C_camera-continuity.md) | Validator camera dựa trên transform khi render · Execution · High | B | 🔴 | 🟡 In progress · Ready |
+| [EPIC-054D](incomplete/EPIC-054D_depth-compositor.md) | Depth stack 2.5D có golden và đường dựng legacy · Execution · High | B | 🔴 | 🟡 In progress · Ready |
+| [EPIC-054E](incomplete/EPIC-054E_hero-layer-prep.md) | Tạo và kiểm ba bộ layer hero · Execution · High | B, D | 🔴 | 🟡 In progress · Ready |
+| [EPIC-054F](incomplete/EPIC-054F_practical-light-particles.md) | Hiệu chỉnh hạt và practical light sau encode · Execution · High | B, D | 🟡 | 🟡 In progress · Ready |
+| [EPIC-054G](incomplete/EPIC-054G_dialogue-first-audio.md) | Mix ưu tiên thoại, stem và QC mono · Execution · High | B | 🔴 | 🟡 In progress · Ready |
 | [EPIC-054H](incomplete/EPIC-054H_render-profile.md) | Đo bộ nhớ, cache và thời gian dựng · Execution · High | C, D, E, F, G | 🟡 | 🔵 Backlog · Blocked |
 | [EPIC-054I](incomplete/EPIC-054I_test150-integration.md) | Dựng Test150 và đóng gói bằng chứng · Execution · High | C, D, E, F, G, H | 🔴 | 🔵 Backlog · Blocked |
 | [EPIC-054J](incomplete/EPIC-054J_independent-review.md) | Rà độc lập và trình duyệt Test150 · Review · High | I | 🔴 | 🔵 Backlog · Blocked |

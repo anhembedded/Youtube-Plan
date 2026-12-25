@@ -1,13 +1,13 @@
 # EPIC-054F — Hiệu chỉnh hạt và practical light sau encode
 
-**Status:** 🔵 Backlog  
+**Status:** 🟡 In progress  
 **Task type:** Execution  
 **Reasoning demand:** High  
 **Readiness:** Blocked — Chờ kết quả phụ thuộc và khóa đầu vào trước khi giao thực thi.  
 **Risk:** 🟡  
 **Size:** M  
 **Epic:** [EPIC-054](../README.md)  
-**Depends on:** [EPIC-054B](EPIC-054B_design-contract.md), [EPIC-054D](EPIC-054D_depth-compositor.md)
+**Depends on:** [EPIC-054B](../completed/EPIC-054B_design-contract.md), [EPIC-054D](EPIC-054D_depth-compositor.md)
 
 ## 1. Context and problem
 
@@ -55,5 +55,11 @@ Preset opt-in, fixture hiệu ứng và contact sheet sau encode.
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | Đối chiếu tiêu chí §3 với bộ phép thử và file/hash đã chốt bởi nhiệm vụ upstream. | Có bằng chứng tái lập cho tiêu chí EPIC-054 AC3. | Not done | Not done |
 
-- **Independent review:** Chờ rà độc lập khi có đầu ra.
+- **Independent review:** Lượt 1 `REVISE` — đã sửa `RGBa` blur, seam `BICUBIC` ở `particle_frame`, và tách `_particle_index` để `CinematicFullbleedFactory.make` dưới 40 dòng.
+
+## Resume
+
+- **Đã làm:** sửa mất sáng `f^2` (`RGBa` blur) và seam biên `BICUBIC` ở `cinematic_particles.py`; `test_classes.py` và `test_scene_key_catalogue.py` đều xanh.
+- **Còn thiếu (từ rà độc lập F):** định tuyến mọi `FOREGROUNDS` mặc định qua `particle_tile`/`particle_frame` (bỏ sprite cũ mờ `max RGB=6..11`), phân biệt preset `warm-bokeh`/`candle-bokeh`/`dust`/`mist`, làm mềm mép `exclusions`, và tạo contact sheet sau encode `480p CRF28` + `720p CRF23` kèm metric vùng hiệu ứng.
+- **Bước tiếp:** calibrate default presets + render contact sheet 480p/720p, rồi rà độc lập lượt 2.
 

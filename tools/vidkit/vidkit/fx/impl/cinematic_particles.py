@@ -29,7 +29,7 @@ def particle_tile(kind: str, size: tuple[int, int], count: int, seed: int, radiu
         for x in range(3):
             for y in range(3):
                 tiled.paste(overlay, (x*w, y*h))
-        overlay = tiled.filter(ImageFilter.GaussianBlur(blur)).crop((w, h, 2*w, 2*h))
+        overlay = tiled.convert("RGBa").filter(ImageFilter.GaussianBlur(blur)).convert("RGBA").crop((w, h, 2*w, 2*h))
     return overlay
 
 
@@ -48,10 +48,16 @@ def particle_frame(tile: Image.Image, t: float, speed: tuple[float, float], stre
                    size: tuple[int, int] | None = None) -> Image.Image:
     """Subpixel periodic screen layer with normalized protected rectangles."""
     w, h = size or tile.size
-    tiled = tile if size is not None else repeat_particle_tile(tile)
+    tiled = tile if size is not None and tile.size == (3 * w, 3 * h) else repeat_particle_tile(tile)
     dx, dy = (t * speed[0]) % w, (t * speed[1]) % h
+    ox = w - dx
+    oy = h - dy
+    if ox < 2:
+        ox += w
+    if oy < 2:
+        oy += h
     frame = tiled.transform((w, h), Image.Transform.AFFINE,
-        (1, 0, w-dx, 0, 1, h-dy), Image.Resampling.BICUBIC).convert("RGBA")
+        (1, 0, ox, 0, 1, oy), Image.Resampling.BICUBIC).convert("RGBA")
     alpha = frame.getchannel("A").point(lambda a: round(a * strength))
     mask = ImageDraw.Draw(alpha)
     for left, top, right, bottom in exclusions:

@@ -14,7 +14,7 @@ class TestMixCommand(unittest.TestCase):
         self.assertIn("volume=-19dB,adelay=1250|1250", graph)
         self.assertIn("volume=-22dB,adelay=0|0", graph)
         self.assertIn("amix=inputs=3:normalize=0", graph)
-        self.assertEqual((cmd[cmd.index("-t") + 1], cmd[-1], cmd[cmd.index("-c:a") + 1]), ("4", "o.wav", "pcm_s16le"))
+        self.assertEqual((cmd[cmd.index("-t") + 1], cmd[-1], cmd[cmd.index("-c:a") + 1]), ("4.000000", "o.wav", "pcm_s16le"))
 
     def test_cue_rejects_a_negative_start(self):
         with self.assertRaises(ValueError):
@@ -49,7 +49,7 @@ class TestClipAndSpeed(unittest.TestCase):
     def test_a_clip_and_a_speed_become_atrim_and_atempo_before_the_gain_and_the_delay(self):
         """VK-25: a cue with clip 1.0 to 2.5 s and speed 1.5 gets `atrim` with a zeroed clock and `atempo=1.5` ahead of its `volume` and `adelay`; a plain cue gets neither."""
         graph = self.graph(SoundCue(Path("a.wav"), 1.0, -6.0, clip=(1.0, 2.5), speed=1.5))
-        self.assertIn("atrim=start=1:end=2.5,asetpts=PTS-STARTPTS,atempo=1.5,volume=-6dB,adelay=1000|1000", graph)
+        self.assertIn("atrim=start=1.000000:end=2.500000,asetpts=PTS-STARTPTS,atempo=1.5,volume=-6dB,adelay=1000|1000", graph)
         plain = self.graph(SoundCue(Path("a.wav"), 1.0, -6.0))
         self.assertNotIn("atrim", plain)
         self.assertNotIn("atempo", plain)
