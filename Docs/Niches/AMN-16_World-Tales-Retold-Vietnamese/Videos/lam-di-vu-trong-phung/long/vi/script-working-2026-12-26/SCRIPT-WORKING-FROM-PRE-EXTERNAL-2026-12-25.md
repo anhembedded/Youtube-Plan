@@ -816,130 +816,157 @@
 
 ---
 
-## Cảnh 09 — Đám cưới không chú rể
+## Cảnh 09 — Cô dâu để tang
 
-[HÌNH/ÂM — KHÔNG ĐỌC: Tiệc cưới nhà Kim, Huyền áo gấm đỏ rượu tóc đen dài xõa, Kim nắm cổ tay cô giữa khách, nhẫn cưới rộng trượt trên ngón tay | AMB: tiệc cưới, khách nâng ly, phố ngoài cổng, ô tô đỗ trước nhà | FOLEY: ly rượu chạm nhau, nhẫn trượt qua khớp ngón tay, ghế tiệc dịch | NHẠC DIEGETIC: nhạc cưới trong tiệc, duck dưới thoại]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 6 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Xe hoa dừng trước nhà Kim, pháo nổ, khách cười nói, Huyền áo gấm đỏ rượu tóc đen dài xõa bước xuống, mặt đẹp mà mắt trống, Kim nắm cổ tay cô giữa khách | AMB: tiệc cưới, pháo xa, khách nâng ly, ô tô đỗ trước nhà | FOLEY: pháo nổ, ly rượu chạm nhau, ghế tiệc dịch | NHẠC DIEGETIC: nhạc cưới trong tiệc, duck dưới thoại]
 
-- **T156 · KIM · nghỉ 0,45 s**
+- **T154 · NGƯỜI DẪN · [Chuyển cảnh] · nghỉ 0,65 s**
+  > Ngày cưới, Huyền bước lên xe hoa. Ngoài mặt là cô dâu nhà ông phán gả cho cậu Kim tham tá. Trong lòng, cô vẫn để tang một người không ai trong tiệc cưới dám nhắc tên.
+- **T155 · NGƯỜI DẪN · [Để tang] · nghỉ 0,65 s**
+  > Cô không khóc nữa. Nước mắt đã khô sau cánh cửa cài then. Chỉ còn im lặng, và một điều gì đó đổi khác mà chưa ai biết.
+- **T156 · KIM · [Nhắc cười] · nghỉ 0,45 s**
   > Em cười lên. Người ta đang nhìn vợ anh đấy.
-- **T157 · HUYỀN · nghỉ 0,45 s**
-  > Họ nhìn em, hay kiểm tra hàng mới mua có xước không?
-- **T158 · NGƯỜI DẪN · nghỉ 0,85 s**
-  > Đám cưới đủ pháo, trống chiêng, ô tô và khách khứa. Chú rể đứng cạnh cô dâu như chủ showroom đứng cạnh sản phẩm đắt tiền, chờ thiên hạ khen mình chọn hàng khéo. Huyền áo gấm đỏ rượu, tóc đen dài xõa xuống lưng, đẹp đến mức cả phòng ngoái nhìn. Cô ngồi ở vị trí đẹp nhất tiệc cưới, nhiệm vụ duy nhất là không tự ý lên tiếng.
-- **T159 · KHÁCH · nghỉ 0,65 s**
-  > Đẹp đôi quá! Cô dâu xinh, chú rể tham tá, có ô tô riêng, nhà riêng, răng vàng sáng cả bàn tiệc. Ông phán gả con vào chỗ tử tế rồi.
-- **T160 · CHA HUYỀN · nghỉ 0,65 s**
+- **T157 · HUYỀN · [Sắc, lạnh] · nghỉ 0,45 s**
+  > Em cười rồi đấy. Anh xem có vừa ý khách không?
+- **T158 · NGƯỜI DẪN · [Tiệc cưới] · nghỉ 0,65 s**
+  > Đám cưới đủ pháo, trống chiêng, ô tô và khách khứa.
+- **T158.01 · NGƯỜI DẪN · [Showroom] · nghỉ 0,65 s**
+  > Chú rể đứng cạnh cô dâu như chủ showroom đứng cạnh sản phẩm đắt tiền, chờ thiên hạ khen mình chọn hàng khéo.
+- **T158.02 · NGƯỜI DẪN · [Đẹp] · nghỉ 0,65 s**
+  > Huyền áo gấm đỏ rượu ôm eo, tóc đen dài xõa xuống lưng, cổ trắng, mắt ướt mà nhìn thẳng không né ai. Cô đẹp kiểu mong manh khiến đàn ông muốn che chở, lại kiêu đến mức ai cũng muốn chinh phục. Cả phòng ngoái nhìn, còn cô chỉ cười nhẹ như biết rõ mình đang làm họ mất tập trung.
+- **T158.03 · NGƯỜI DẪN · [Nhiệm vụ] · nghỉ 0,75 s**
+  > Cô ngồi ở vị trí đẹp nhất tiệc cưới, nhiệm vụ duy nhất là không tự ý lên tiếng.
+- **T159 · KHÁCH · [Khen] · nghỉ 0,65 s**
+  > Đẹp đôi quá trời! Cô dâu xinh thế này, chú rể lại tham tá, có ô tô riêng nữa. Ông phán gả con vào chỗ tử tế rồi còn gì.
+- **T160 · CHA HUYỀN · [Tử tế] · nghỉ 0,65 s**
   > Nhà tôi gả con là phải chọn chỗ tử tế. Cậu Kim có chức, có xe, có nhà, sau này con Huyền chỉ việc hưởng phúc.
-- **T161 · NGƯỜI DẪN · nghỉ 0,75 s**
-  > “Tử tế” gồm có chức, có xe, có nhà. Tính cách xét sau, bảo hành hết hạn khi cưới xong. Cha Huyền duyệt hồ sơ của Kim như duyệt hồ sơ vay vốn: kiểm cả ô tô, kiểm cả răng vàng, chỉ quên phỏng vấn con gái mình một câu: con có muốn không?
+- **T161 · NGƯỜI DẪN · [Tử tế] · nghỉ 0,65 s**
+  > “Tử tế” gồm có chức, có xe, có nhà. Tính cách xét sau, bảo hành hết hạn khi cưới xong. Nói theo Gen Z bây giờ, hôn nhân này đúng kiểu dự án ma: brochure đẹp, pháp lý mơ hồ, chủ đầu tư là cha cô dâu.
+- **T161.01 · NGƯỜI DẪN · [Hồ sơ] · nghỉ 0,75 s**
+  > Cha Huyền duyệt hồ sơ của Kim như duyệt hồ sơ vay vốn: kiểm cả ô tô, kiểm cả răng vàng, chỉ quên phỏng vấn con gái mình một câu: con có muốn không?
 
-[HÌNH/ÂM — KHÔNG ĐỌC: Cận nhẫn cưới rộng trượt trên ngón tay Huyền, mẹ nắm tay cô giữ nhẫn | AMB: tiệc cưới xa dần, khách cười nói | FOLEY: nhẫn chạm thành ly, vải áo gấm sột soạt]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 6 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Đêm tân hôn, Huyền ngồi trước gương tháo trang sức, áo gấm đỏ rượu nới cổ, tóc xõa | AMB: room tone phòng ngủ nhà Kim, tiệc cưới xa dần ngoài phố, đồng hồ phòng khách vọng vào | FOLEY: trang sức đặt lên bàn từng món]
 
-- **T162 · MẸ HUYỀN · nghỉ 0,45 s**
-  > Nắm tay lại kẻo nhẫn rơi con ạ. Về nhà chồng, cái gì không vừa cũng phải nhẫn nhịn cho vừa.
-- **T163 · HUYỀN · nghỉ 0,45 s**
-  > Mẹ ơi, ngày cưới cha, mẹ có cười không?
-- **T164 · MẸ HUYỀN · nghỉ 0,35 s**
-  > Mẹ không nhớ nữa. Lâu quá rồi.
-- **T165 · NGƯỜI DẪN · nghỉ 0,65 s**
-  > Nhẫn cưới rộng vì không ai đo xem đời sống này có vừa với Huyền không. Người ta đo áo gấm, đo sính lễ, đo thể thống, đo độ bóng của ô tô. Chỉ ngón tay cô dâu là không nằm trong biên bản bàn giao.
+- **T171 · NGƯỜI DẪN · [Đêm tân hôn] · nghỉ 0,65 s**
+  > Đêm tân hôn, tiệc cưới ngoài phố đã tan, phòng ngủ nhà Kim chỉ còn tiếng đồng hồ và mùi rượu sót lại. Huyền ngồi trước gương, tháo từng món trang sức đặt xuống bàn, áo gấm đỏ rượu vẫn nặng trên vai, tóc đen dài xõa xuống lưng.
+- **T171.01 · NGƯỜI DẪN · [Gương] · nghỉ 0,75 s**
+  > Mặt trong gương vẫn đẹp, mắt vẫn sưng nhẹ. Cô nhìn mình như nhìn một người vừa được bàn giao sang nhà khác, kèm sính lễ và áo gấm.
+- **T172 · KIM · [Say, lịch sự] · nghỉ 0,55 s**
+  > Em tháo trang sức đi, mệt cả ngày rồi. Anh ngồi đây thôi, không làm gì em đâu.
+- **T173 · HUYỀN · [Ngạc nhiên] · nghỉ 0,45 s**
+  > Anh nói thật à? Đêm tân hôn mà anh để em yên thế này sao?
+- **T174 · KIM · [Cười gượng] · nghỉ 0,55 s**
+  > Anh cũng muốn gần vợ lắm chứ. Nhưng bác sĩ dặn phải kiêng một thời gian.
+- **T175 · HUYỀN · [Lo] · nghỉ 0,45 s**
+  > Anh ốm à? Sao phải kiêng?
+- **T176 · KIM · [Bệnh, tự hào] · nghỉ 0,65 s**
+  > Anh đang chữa bệnh phong tình. Đàn ông bây giờ mắc bệnh ấy là chuyện thường, người ta còn năm lần bảy lượt. Anh mới lần đầu, thế là ngoan lắm rồi, mợ biết chưa?
 
-[HÌNH/ÂM — KHÔNG ĐỌC: Kim nâng ly giới thiệu Huyền trước khách, tay đặt sau lưng cô như giới thiệu một món đồ quý | AMB: tiệc cưới, khách vỗ tay thưa, nhạc cưới diegetic | FOLEY: ly nâng lên, ghế dịch, tiếng cười khách]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 5 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Huyền đứng sững trước gương; Kim nói rất tự hào như vừa khoe một đức tính | AMB: room tone, đồng hồ xa gõ một tiếng | FOLEY: ghế trang điểm dịch khẽ | LẶNG: giữ room tone sau câu của Kim]
 
-- **T166 · KIM · nghỉ 0,65 s**
-  > Vợ tôi là người đẹp nhất Hà Nội đấy. Tân thời, biết giao thiệp, đi đâu cũng nở mặt chồng. Sau này các ông cứ nhìn vợ tôi mà biết nhà tôi ra sao.
-- **T167 · KHÁCH · nghỉ 0,45 s**
-  > Mang đi đâu cũng thắng! Cậu Kim chọn vợ khéo thật.
-- **T168 · HUYỀN · nghỉ 0,45 s**
-  > Anh Kim này, anh biết em thích gì không?
+- **T176.01 · NGƯỜI DẪN · [Châm biếm] · nghỉ 0,65 s**
+  > Huyền đứng sững trước gương. Kim nói rất tự hào, như vừa khoe một đức tính.
+- **T177 · NGƯỜI DẪN · [Plot twist] · nghỉ 0,65 s**
+  > Plot twist đêm tân hôn là đây.
+- **T177.01 · NGƯỜI DẪN · [Profile] · nghỉ 0,65 s**
+  > Cha Huyền duyệt profile Kim rất kỹ: tham tá, ô tô riêng, nhà riêng, răng vàng sáng bàn tiệc. Ông chỉ quên mục sức khỏe chú rể.
+- **T177.02 · NGƯỜI DẪN · [Xe sang] · nghỉ 0,55 s**
+  > Xe sang giấy tờ đẹp, nội thất bóng loáng.
+- **T177.03 · NGƯỜI DẪN · [Niêm phong] · nghỉ 0,55 s**
+  > Nhưng máy niêm phong bảo trì, hãng dặn tạm không được lái.
+- **T177.04 · NGƯỜI DẪN · [Ngoan] · nghỉ 0,55 s**
+  > Kim còn tự hào mình ngoan vì bệnh phong tình mới lần đầu, chưa năm lần bảy lượt như thiên hạ.
+- **T177.05 · NGƯỜI DẪN · [Cổ điển] · nghỉ 0,55 s**
+  > Cổ điển, tôn trọng.
+- **T177.06 · NGƯỜI DẪN · [Tự tin] · nghỉ 0,75 s**
+  > Tôn trọng ở đây là tôn trọng sự tự tin của anh.
 
-[HÌNH/ÂM — KHÔNG ĐỌC: Khách cười tưởng Huyền đùa, Kim cười theo rồi đáp rất nhanh | AMB: tiệc cưới, nhạc cưới duck dưới thoại | FOLEY: ly rượu đặt xuống, tiếng cười khách tắt dần]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 5 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Kim bước lại sau lưng Huyền, đặt tay lên vai cô, cúi gần tai; Huyền cứng người trước gương | AMB: room tone phòng ngủ, tiếng thở Kim nặng mùi rượu | FOLEY: vải vét cọ áo gấm, ghế trang điểm kêu khẽ]
 
-- **T169 · KIM · nghỉ 0,65 s**
-  > Em thích làm đẹp chứ gì. Sáng uốn tóc, chiều thử áo, tối tiếp khách. Vợ tham tá phải ra dáng phu nhân, thế là sướng nhất rồi còn gì.
-- **T170 · NGƯỜI DẪN · nghỉ 0,85 s**
-  > Kim giới thiệu vợ như giới thiệu ô tô đời mới: dáng đẹp, nội thất sang, option đầy đủ, chỉ thiếu nút tắt tiếng khi vợ hỏi câu khó. Anh biết áo cô mặc, nụ cười cô dùng, người cô ngồi cạnh có thể thành mối làm ăn. Anh không biết cô thích gì, vì sở thích của cô dâu thuộc phụ lục không ai đọc.
+- **T179 · NGƯỜI DẪN · [Đêm đầu] · nghỉ 0,65 s**
+  > Đêm đầu tiên, Huyền tưởng mình được tôn trọng.
+- **T179.01 · NGƯỜI DẪN · [Đêm sau] · nghỉ 0,65 s**
+  > Đêm sau, Kim ôm cô rất lâu, tay vuốt lưng, hơi thở nặng mùi rượu phả vào cổ.
+- **T179.02 · NGƯỜI DẪN · [Khêu dậy] · nghỉ 0,65 s**
+  > Cơ thể Huyền nóng lên, tim đập nhanh, cô vừa sợ vừa chờ một điều gì đó trọn vẹn.
+- **T179.03 · NGƯỜI DẪN · [Quay lưng] · nghỉ 0,65 s**
+  > Rồi Kim chợt nhớ bác sĩ dặn kiêng, buông cô ra, quay lưng đi ngáy.
+- **T179.04 · NGƯỜI DẪN · [Bóng tối] · nghỉ 0,75 s**
+  > Huyền nằm trong bóng tối, người còn run, lòng vừa ghê mùi rượu bệnh tật của chồng, vừa xấu hổ vì mình vẫn khao khát được ôm tiếp.
+- **T179.05 · NGƯỜI DẪN · [Hỏi] · nghỉ 0,85 s**
+  > Lễ giáo dạy cô xấu hổ vì khao khát. Nhưng nằm nghe chồng ngáy, cô tự hỏi: nếu khao khát là hư, vì sao kẻ khêu dậy nó rồi bỏ mặc lại được gọi là chồng tử tế?
 
-[HÌNH/ÂM — KHÔNG ĐỌC: Đêm tân hôn, Huyền ngồi trước gương tháo trang sức, áo gấm đỏ rượu nới cổ, tóc xõa; đáy rương mở hé: áo trắng gấp, đôi vòng và kiềng hồi môn, giày cao gót mòn gót, khăn tay tiền, sách của Lưu, nhật ký | AMB: room tone phòng ngủ nhà Kim, tiệc cưới xa dần ngoài phố, đồng hồ phòng khách vọng vào | FOLEY: trang sức đặt lên bàn từng món, nhẫn cưới rộng chạm mặt gỗ, nắp rương mở khẽ, vải áo trắng sột soạt]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 6 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Kim áo ngủ lụa quay lưng ngáy đều; Huyền áo ngủ mỏng tóc rối nhẹ, son phai một nửa, tay nắm chặt mép bàn trang điểm | AMB: room tone phòng ngủ, tiếng ngáy Kim, xe kéo xa ngoài phố | FOLEY: nệm giường lún xuống, vải áo sột soạt | LẶNG: không nhạc]
 
-- **T171 · NGƯỜI DẪN · nghỉ 0,85 s**
-  > Đêm tân hôn, Huyền tháo trang sức trước gương. Đáy rương mẹ gấp áo trắng thơm mùi long não, đặt cạnh đôi vòng và cái kiềng hồi môn cha mẹ trao ngày cưới. Huyền giấu thêm giày cao gót đầu tiên đã mòn gót, khăn tay tiền mừng tuổi, sách của Lưu và cuốn nhật ký. Kim thu áo gấm, trang sức cưới và tiếng cười trước khách. Mấy thứ dưới đáy rương này, hắn chưa từng mua, cũng chưa từng nhìn thấy.
-- **T172 · KIM · nghỉ 0,65 s**
-  > Sao em tháo nhẫn ra rồi? Mai họ hàng sang chơi, em đeo vào cho người ta thấy. Vợ anh mà tay không, người ta lại tưởng nhà anh keo kiệt.
-- **T173 · HUYỀN · nghỉ 0,45 s**
-  > Nhẫn rộng lắm. Em đeo vào cứ sợ rơi.
-- **T174 · KIM · nghỉ 0,45 s**
-  > Rộng thì mai anh bảo thợ sửa. Còn đêm nay... anh không động vào em đâu. Em đừng sợ.
+- **T181.001 · NGƯỜI DẪN · [Chuyển cảnh] · nghỉ 0,65 s**
+  > Sáng hôm sau, tiếng ly tiệc cưới còn leng keng dưới nhà, người hầu dọn bàn, còi ô tô Kim bóp ngoài cổng. Huyền áo dài ôm eo, tóc uốn sóng, đứng trước gương tập cười như tập một vai diễn.
+- **T181.01 · NGƯỜI DẪN · [KPI] · nghỉ 0,65 s**
+  > Kim giao việc rất rõ: tối nay tiếp khách quan trọng, em mặc đẹp, cười nhiều, người này gật đầu là mối làm ăn thành.
+- **T181.02 · NGƯỜI DẪN · [Logo] · nghỉ 0,65 s**
+  > Huyền mới lấy chồng đã phải học vai phu nhân: cười đúng lúc, đẹp đúng chỗ, tiếp khách chu đáo để chồng chốt mối.
+- **T181.025 · NGƯỜI DẪN · [Chuyển] · nghỉ 0,65 s**
+  > Từ hôm ấy, Kim bắt đầu đưa Huyền đi khắp nơi: tiệc tùng, chợ phiên, trường đua, phòng trà. Đi đâu anh cũng giới thiệu vợ mình trước, cười rất hãnh diện.
+- **T181.03 · NGƯỜI DẪN · [Hook Tân] · nghỉ 1,20 s**
+  > Kim đem vợ đẹp đi tiếp khách, tưởng là khôn. Anh ta không biết mình vừa đưa mồi tới trước mặt bạn.
 
-[HÌNH/ÂM — KHÔNG ĐỌC: Huyền ngẩng lên nhìn Kim qua gương, ngạc nhiên, ánh mắt mềm lại lần đầu từ ngày cưới | AMB: room tone phòng ngủ, phố đêm xa | FOLEY: ghế trang điểm dịch khẽ, vải gấm sột soạt]
-
-- **T175 · HUYỀN · nghỉ 0,35 s**
-  > Anh... tôn trọng em à?
-- **T176 · KIM · nghỉ 0,65 s**
-  > Bác sĩ dặn anh phải kiêng một thời gian. Anh đang chữa bệnh phong tình. Đàn ông bây giờ mắc bệnh ấy là chuyện thường, người ta còn năm lần bảy lượt. Anh thế này là ngoan lắm rồi, mợ biết chưa?
-
-[HÌNH/ÂM — KHÔNG ĐỌC: Huyền đứng sững trước gương, tay cầm nhẫn rộng; Kim nói rất tự hào như vừa khoe một đức tính | AMB: room tone, đồng hồ xa gõ một tiếng | FOLEY: nhẫn cưới chạm mặt bàn trang điểm | LẶNG: giữ room tone sau câu của Kim]
-
-- **T177 · NGƯỜI DẪN · nghỉ 0,65 s**
-  > Plot twist đêm tân hôn là đây. Cha Huyền duyệt profile Kim rất kỹ: tham tá, ô tô riêng, nhà riêng, răng vàng sáng bàn tiệc. Ông chỉ quên mục sức khỏe chú rể. Xe sang giấy tờ đẹp, nội thất bóng loáng, nhưng máy niêm phong bảo trì, hãng dặn tạm không được lái. Kim còn tự hào mình ngoan vì bệnh phong tình mới lần đầu, chưa năm lần bảy lượt như thiên hạ.
-
-[HÌNH/ÂM — KHÔNG ĐỌC: Kim bước lại sau lưng Huyền, đặt tay lên vai cô, cúi gần tai; Huyền cứng người trước gương | AMB: room tone phòng ngủ, tiếng thở Kim nặng mùi rượu | FOLEY: vải vét cọ áo gấm, ghế trang điểm kêu khẽ]
-
-- **T178 · KIM · nghỉ 0,45 s**
-  > Nhưng anh nhớ vợ anh lắm. Kiêng thì kiêng, ôm một lát chắc không sao.
-- **T179 · NGƯỜI DẪN · nghỉ 0,85 s**
-  > Rồi đêm nào cũng thế. Kim ôm Huyền, khêu dậy ham muốn của vợ, rồi nhớ bác sĩ dặn kiêng bệnh phong tình, quay lưng đi ngáy. Huyền nằm trong bóng tối, vừa ghê mùi rượu và bệnh tật của chồng, vừa xấu hổ vì cơ thể vẫn khao khát được ôm tiếp. Cô xấu hổ không phải vì có ham muốn, mà vì ham muốn bị người mình không yêu đánh thức rồi bỏ mặc giữa chừng. Điều tủi nhục không phải không được chạm vào, mà là được chạm như món đồ người ta hứng lên nghịch một lát, chán rồi quay lưng ngủ. Hôn nhân của cô thiếu cả tình yêu để muốn trao thân lẫn sự trọn vẹn để không thấy thân thể bị dùng dở dang. Lễ giáo dạy cô xấu hổ vì khao khát. Nhưng nằm nghe chồng ngáy, cô tự hỏi: nếu khao khát là hư, vì sao kẻ khêu dậy nó rồi bỏ mặc lại được gọi là chồng tử tế?
-
-[HÌNH/ÂM — KHÔNG ĐỌC: Kim nằm quay lưng ngáy đều; Huyền ngồi trước gương tóc rối nhẹ, son phai một nửa, tay nắm chặt nhẫn rộng | AMB: room tone phòng ngủ, tiếng ngáy Kim, xe kéo xa ngoài phố | FOLEY: nệm giường lún xuống, nhẫn trượt qua khớp ngón tay, rương hồi môn khép lại rất khẽ | LẶNG: không nhạc]
-
-- **T180 · HUYỀN · nghỉ 0,45 s**
-  > Anh Kim, nếu em không đẹp nữa, anh còn cưới em không?
-- **T181 · NGƯỜI DẪN · nghỉ 1,40 s**
-  > Không ai trả lời Huyền. Sáng hôm sau Kim giao việc: tối tiếp khách quan trọng, mặc áo ôm eo, uốn tóc, cười nhiều, người này gật đầu mối làm ăn thành. Huyền mới lấy chồng một đêm đã nhận KPI cười đúng lúc, đẹp đúng chỗ, tiếp khách chu đáo để chồng chốt mối. Kim cần logo biết đi, gương mặt đẹp mở cửa làm ăn. Anh ta không biết vị khách sắp bước vào sẽ nhìn Huyền không như mặt mũi chồng, mà như người đàn bà có thể bị cướp đi. Chỉ tiếc hắn cũng không định trả cô về cho chính cô.
-
-[HÌNH/ÂM — KHÔNG ĐỌC: Sáng nhà Kim, người hầu dọn ly tiệc cưới, Huyền trước gương chỉnh tóc, Kim mặc vét chuẩn bị ra phố; còi ô tô ngoài cổng | AMB: nhà Kim buổi sáng, phố Hà Nội, người hầu đi lại | FOLEY: ly chạm nhau khi dọn, gương đặt xuống, còi ô tô xa | J/L-CUT: còi ô tô kéo sang trường đua cảnh 10]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 5 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Sáng nhà Kim, người hầu dọn ly tiệc cưới, Huyền áo dài ôm eo tóc uốn sóng chỉnh tóc, Kim vét xám chuẩn bị ra phố; còi ô tô ngoài cổng | AMB: nhà Kim buổi sáng, phố Hà Nội, người hầu đi lại | FOLEY: ly chạm nhau khi dọn, gương đặt xuống, còi ô tô xa | J/L-CUT: còi ô tô kéo sang trường đua cảnh 10]
 
 ---
 
 ## Cảnh 10 — Tiếp đãi mặn mà hơn nữa
 
-[HÌNH/ÂM — KHÔNG ĐỌC: Trường đua cá ngựa Hà Nội, Kim cười toe, Huyền áo dài ôm eo tóc uốn sóng son đỏ, Tân vét trắng nhẫn kim cương tay trái đứng cạnh ô tô | AMB: trường đua, đám đông reo hò, ngựa chạy xa, phố ngoài cổng | FOLEY: vé cá ngựa xé, ly rượu chạm nhau, động cơ ô tô nổ máy | NHẠC DIEGETIC: nhạc khiêu vũ xa từ phòng trà gần trường đua, duck dưới thoại]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 6 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trường đua cá ngựa Hà Nội nắng gắt, Kim vét xám cười toe, Huyền áo dài ôm eo tóc uốn sóng son đỏ, Tân vét trắng đứng cạnh ô tô bóng loáng | AMB: trường đua, đám đông reo hò, ngựa chạy xa, phố ngoài cổng | FOLEY: vé cá ngựa xé, ly rượu chạm nhau, động cơ ô tô nổ máy]
 
+- **T181.04 · NGƯỜI DẪN · [Chuyển cảnh] · nghỉ 0,65 s**
+  > Chiều chủ nhật, tiếng ngựa phi và đám đông reo hò ở trường đua cá ngựa át cả tiếng còi ô tô ngoài cổng. Kim vét xám cười toe, dắt Huyền áo dài ôm eo, tóc uốn sóng, son đỏ vào giới ăn chơi của mình. Anh ta dừng trước một người đàn ông vét trắng, đứng cạnh chiếc ô tô bóng loáng, dáng vẻ nhàn nhã như cả Hà Nội này chỉ là sân chơi của hắn.
 - **T182 · KIM · nghỉ 0,65 s**
   > Huyền, đây là anh Tân, bạn học cũ của anh. Con ông tổng đốc, du học Pháp về, nhà ở Hà Nội hai mươi nóc cho thuê, chẳng phải làm việc cho Tây, chẳng bận vợ con. Người sung sướng nhất đời đấy.
+- **T182.01 · NGƯỜI DẪN · [Giải thích] · nghỉ 0,65 s**
+  > Tổng đốc thời ấy là quan đứng đầu một tỉnh lớn, quyền dân sự lẫn quân sự, con nhà ấy sinh ra đã ở chiếu trên. Nói nôm na bây giờ, Tân là thiếu gia chính hiệu, không cần đi làm cũng có nhà cho thuê nuôi cả đời ăn chơi.
 - **T183 · TÂN · nghỉ 0,65 s**
   > Anh Kim khen quá lời. Tôi chỉ là người không có việc gì làm, nên phải tự tìm việc vui thôi. Chị nhà hôm nay đẹp hơn cả trường đua này.
 - **T184 · HUYỀN · nghỉ 0,45 s**
   > Anh Tân nói thế, chồng em lại tưởng anh đang khen ngựa của anh ấy.
 
-[HÌNH/ÂM — KHÔNG ĐỌC: Kim cười lớn vỗ vai Tân; Tân nhìn Huyền lâu hơn phép lịch sự, mắt dừng ở nhẫn cưới rộng trên tay cô | AMB: đám đông trường đua reo khi ngựa về đích | FOLEY: vỗ tay, vé cá ngựa vẫy trong gió, ly rượu nâng lên]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 5 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Kim vét xám cười lớn vỗ vai Tân vét trắng; Tân nhìn Huyền áo dài ôm eo lâu hơn phép lịch sự, mắt dừng ở eo và đôi môi son đỏ | AMB: đám đông trường đua reo khi ngựa về đích | FOLEY: vỗ tay, vé cá ngựa vẫy trong gió, ly rượu nâng lên]
 
-- **T185 · NGƯỜI DẪN · nghỉ 0,65 s**
-  > Kim giới thiệu Tân như một chiếc ô tô đời mới: gia thế, học thức, tiền bạc, tự do đủ đường. Anh ta không biết vợ đang nghe kỹ một mục: Tân lấy vợ năm mười tám tuổi, đã bỏ vợ, sang Pháp rồi về, sống một mình hưởng lạc thú. Với Kim đó là sung sướng. Với Huyền, người bị chồng khêu dậy mỗi đêm rồi bỏ mặc vì bệnh phong tình, đó là cánh cửa hé ra ngoài trường đua.
+- **T184.01 · NGƯỜI DẪN · [Ánh mắt] · nghỉ 0,65 s**
+  > Kim cười lớn, vỗ vai bạn. Tân cũng cười, nhưng mắt hắn ở lại trên eo áo dài và đôi môi son đỏ của Huyền lâu hơn phép lịch sự cho phép. Huyền biết. Cô không né.
 
-[HÌNH/ÂM — KHÔNG ĐỌC: Ô tô Tân phóng nhanh trong thành phố, Huyền ngồi sau nắm chặt tay vịn tóc bay, Kim ngồi cạnh cười khoái chí | AMB: động cơ ô tô, còi xe, phố Hà Nội, tàu điện leng keng | FOLEY: bánh xe rít nhẹ khi vào cua, vải áo dài bay trong gió, Huyền thở gấp rồi bật cười]
+- **T185 · NGƯỜI DẪN · [Nghe kỹ] · nghỉ 0,65 s**
+  > Kim giới thiệu Tân như khoe một chiếc ô tô đời mới: gia thế, học thức, tiền bạc, tự do đủ đường.
+- **T185.01 · NGƯỜI DẪN · [Một mục] · nghỉ 0,65 s**
+  > Huyền chỉ nghe kỹ một mục: Tân từng lấy vợ năm mười tám tuổi, đã bỏ vợ, sang Pháp rồi về, sống một mình hưởng lạc thú.
+- **T185.02 · NGƯỜI DẪN · [Chưa đổi] · nghỉ 0,75 s**
+  > Huyền cười, đáp lại rất đúng phép. Chỉ có điều, tối hôm ấy về nhà, cô nhớ ánh mắt Tân lâu hơn là nhớ tiếng ngựa về đích.
 
-- **T186 · HUYỀN · nghỉ 0,45 s**
-  > Ngồi nhờ xe anh Tân mà về đến nhà mới biết mình còn sống đây.
-- **T187 · TÂN · nghỉ 0,65 s**
-  > Nếu không để đi nhanh thì dùng xe hơi làm gì, thưa chị? Tuy vậy tôi luôn rất cẩn thận. Nhất là khi trên xe có người đẹp.
-- **T188 · KIM · nghỉ 0,65 s**
-  > Anh vào chơi một lát đã. Bạn cũ với nhau, sao lại thế? Huyền, pha chè, lấy thuốc mời anh Tân đi. Tiếp khách cho ra dáng phu nhân vào.
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 6 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Ô tô Tân phóng nhanh phố Hà Nội, Huyền áo dài ôm eo ngồi sau nắm chặt tay vịn tóc bay, Kim vét xám cười khoái chí; rồi phòng khách nhà Kim Huyền pha chè sen đưa Tân | AMB: động cơ ô tô, còi xe, tàu điện leng keng chuyển room tone nhà Kim | FOLEY: bánh xe rít, vải áo dài bay, tách chè chạm đĩa]
 
-[HÌNH/ÂM — KHÔNG ĐỌC: Phòng khách nhà Kim, Huyền pha chè sen tay hơi run khi đưa tách cho Tân, Kim bàn cá ngựa không nhìn vợ | AMB: room tone nhà Kim, phố ngoài cổng, ô tô Tân nguội máy | FOLEY: tách chè chạm đĩa, bao diêm mở, thuốc lá rút ra]
+- **T185.03 · NGƯỜI DẪN · [Tóm] · nghỉ 0,75 s**
+  > Tân lái xe đưa hai vợ chồng về, phóng nhanh đến mức Huyền vừa sợ vừa bật cười. Kim mời bạn vào nhà, sai vợ pha chè tiếp khách cho ra dáng phu nhân. Huyền đưa tách chè, tay hơi run. Tân nhận lấy, mắt vẫn không rời cô.
 
-- **T189 · NGƯỜI DẪN · nghỉ 0,85 s**
-  > Đêm hôm ấy, Kim lại khêu dậy rồi bỏ mặc vợ như mọi đêm. Huyền nằm trong vòng tay chồng mà tưởng tượng đó là Tân, rồi tự gọi mình là kẻ ngoại tình bằng tinh thần. Cô xấu hổ, nhưng cũng lần đầu dám thừa nhận mình muốn một người đàn ông khác.
+- **T188.02 · NGƯỜI DẪN · [Chuyển đêm] · nghỉ 0,65 s**
+  > Tối hôm ấy Tân về, nhà Kim lại yên như cũ. Chỉ có Huyền là không yên.
+- **T189 · NGƯỜI DẪN · [Tưởng tượng] · nghỉ 0,65 s**
+  > Đêm ấy Kim lại ôm vợ, thắp lửa rồi bỏ mặc ngọn lửa ấy cháy một mình, quay lưng ngáy. Huyền nằm trong vòng tay chồng, mà trong đầu lại là ánh mắt Tân ở trường đua, bàn tay Tân nhận tách chè.
+- **T189.01 · NGƯỜI DẪN · [Xấu hổ] · nghỉ 0,65 s**
+  > Cô giật mình xấu hổ. Chưa ai chạm vào ai, chưa một lời hẹn hò, vậy mà cô đã phản bội chồng trong tưởng tượng.
+- **T189.02 · NGƯỜI DẪN · [Thừa nhận] · nghỉ 0,75 s**
+  > Điều làm cô sợ hơn là cảm giác ấy không biến mất khi cô tự mắng mình. Nó ở lại, ấm và rõ, như lần đầu cô dám thừa nhận: mình muốn ngọn lửa trong người được một bàn tay khác giữ lấy, không thắp lên rồi bỏ mặc cháy một mình nữa.
 
-[HÌNH/ÂM — KHÔNG ĐỌC: Phòng ngủ tối, Kim ngáy quay lưng, Huyền mở mắt nhìn trần nhà, tay nắm nhẫn rộng | AMB: room tone phòng ngủ, đồng hồ gõ mười hai tiếng xa, phố đêm | FOLEY: tiếng ngáy Kim, chăn kéo lên, nhẫn chạm thành giường khẽ | LẶNG: giữ room tone sau tiếng đồng hồ]
+[HÌNH/ÂM — KHÔNG ĐỌC: Phòng ngủ tối, Kim ngáy quay lưng, Huyền mở mắt nhìn trần nhà, tay nắm chặt mép chăn | AMB: room tone phòng ngủ, đồng hồ gõ mười hai tiếng xa, phố đêm | FOLEY: tiếng ngáy Kim, chăn kéo lên, chăn sột soạt | LẶNG: giữ room tone sau tiếng đồng hồ]
 
-- **T190 · HUYỀN · nghỉ 0,35 s**
-  > Mình hỏng thật rồi sao?
-- **T191 · NGƯỜI DẪN · nghỉ 0,85 s**
-  > Chủ nhật sau, Kim về quê. Tân hẹn đem xe đến đón hai vợ chồng đi chơi, không biết Kim vắng nhà. Hắn bắt gặp Huyền trước tủ gương trong áo cánh mỏng, tóc đen dài xõa xuống lưng. Cô biết hắn đang nhìn, và cố tình dềnh dàng thêm vài giây. Không cần nói nhiều: Huyền muốn thử xem cơ thể bị chồng đem khoe rồi bỏ mặc này, trong mắt một người đàn ông khác, còn đáng khao khát không.
+- **T191 · NGƯỜI DẪN · [Chủ nhật] · nghỉ 0,65 s**
+  > Chủ nhật sau, Kim về quê từ sớm, để lại căn nhà trống và một lời hẹn quên báo. Ngoài cổng, còi ô tô Tân bóp một tiếng dài. Trong nhà, chỉ còn Huyền và tiếng tim mình đập nhanh hơn tiếng còi.
+- **T191.01 · NGƯỜI DẪN · [Tủ gương] · nghỉ 0,65 s**
+  > Hắn bước vào, bắt gặp Huyền trước tủ gương, áo cánh mỏng ôm sát người, tóc đen dài xõa xuống lưng trần, cổ trắng, eo thon, mắt còn ngái ngủ mà đã sắc như dao.
+- **T191.02 · NGƯỜI DẪN · [Dềnh dàng] · nghỉ 0,75 s**
+  > Huyền biết hắn đang nhìn. Cô không giật mình che chắn, chỉ chậm rãi khoác áo dài lên vai, dềnh dàng thêm vài giây như cố tình để ánh mắt ấy cháy lâu hơn. Trong gương, cô thấy mình vừa mong manh vừa nguy hiểm, và lần đầu hiểu chỉ một ánh mắt của mình cũng đủ làm lòng Tân dậy sóng.
 
 [HÌNH/ÂM — KHÔNG ĐỌC: Phòng ngủ sáng chủ nhật, tủ gương mở, Huyền quay lưng phía cửa áo cánh mỏng tóc xõa, Tân đứng sững ở ngưỡng cửa mũ cầm trong tay | AMB: nhà Kim buổi sáng, chim ngoài sân, ô tô Tân nổ máy xa ngoài cổng | FOLEY: cửa tủ gương mở khẽ, vải áo dài rút khỏi móc, bước chân Tân dừng trên gạch hoa]
 
+- **T191.03 · NGƯỜI DẪN · [Ngưỡng cửa] · nghỉ 0,65 s**
+  > Tân vét trắng đứng sững ở ngưỡng cửa phòng ngủ, mũ cầm trong tay, nắng chủ nhật rọi qua rèm làm áo cánh mỏng của Huyền gần như trong suốt. Hắn nuốt khan, mắt không biết đặt vào đâu cho phải phép.
 - **T192 · TÂN · nghỉ 0,35 s**
   > Bẩm... thế ra anh Kim không có nhà?
 - **T193 · HUYỀN · nghỉ 0,45 s**
@@ -947,7 +974,10 @@
 - **T194 · TÂN · nghỉ 0,45 s**
   > Thôi, chị cho phép... Tôi đi một mình vậy.
 
-[HÌNH/ÂM — KHÔNG ĐỌC: Tân lùi ra cửa mắt vẫn không rời Huyền; Huyền khoác áo dài lên vai chậm, quay lại son đỏ mắt sáng | AMB: room tone, ô tô ngoài cổng | FOLEY: vải áo dài sột soạt, cửa phòng khép, động cơ ô tô xa dần]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 5 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Tân vét trắng lùi ra cửa mắt vẫn không rời Huyền áo dài ôm eo khoác chậm lên vai, quay lại son đỏ mắt sáng | AMB: room tone, ô tô ngoài cổng | FOLEY: vải áo dài sột soạt, cửa phòng khép, động cơ ô tô xa dần]
+
+- **T194.01 · NGƯỜI DẪN · [Lùi cửa] · nghỉ 0,65 s**
+  > Tân lùi ra cửa, mắt vẫn không rời Huyền. Huyền khoác áo dài lên vai chậm, quay lại, son đỏ, mắt sáng như vừa thắng một ván cờ không ai biết.
 
 - **T195 · NGƯỜI DẪN · nghỉ 0,85 s**
   > Tân đi rồi, Huyền sung sướng vì đã làm một người đàn ông ham muốn mình. Nhưng niềm ấy rất ngắn, sau đó là khoảng trống lạnh hơn: Lưu từng nghe cô nói hết câu, Tân mới nhìn cô như cơ thể đẹp. Huyền biết khác biệt ấy, vẫn muốn được nhìn tiếp. Chiều hôm ấy Kim về, mắng vợ tiếp bạn quá nhạt nhẽo.
@@ -965,13 +995,24 @@
 - **T200 · KIM · nghỉ 0,65 s**
   > Đến đâu là việc của mợ. Đừng làm anh mất mặt. Tân là thần tài của nhà này, mối làm ăn của anh nằm trong tay anh ấy. Mợ tiếp cho chu đáo, nhà mình mới phất lên được.
 
-[HÌNH/ÂM — KHÔNG ĐỌC: Huyền cúi xuống chén cơm giấu nụ cười rất nhỏ, Kim vẫn ăn không thấy vợ vừa được chồng cấp phép tự do | AMB: room tone phòng ăn, đồng hồ xa | FOLEY: đũa gắp rau, chén chạm đĩa, tiếng thở dài của Huyền rất khẽ]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 5 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Huyền áo dài ôm eo cúi xuống chén cơm giấu nụ cười rất nhỏ, Kim vét xám vẫn ăn không thấy vợ | AMB: room tone phòng ăn, đồng hồ xa | FOLEY: đũa gắp rau, chén chạm đĩa, tiếng thở dài của Huyền rất khẽ]
 
-- **T201 · NGƯỜI DẪN · nghỉ 0,85 s**
-  > Kim mắng vợ rất Âu hóa: chồng vắng nhà, vợ phải tiếp bạn chồng mặn mà hơn, không nghi ngờ, không cổ hủ, không làm mất mặt. Huyền nghe mà sướng thầm. Từ lần sau, Tân đến cô sẽ tự do đủ đường mà chồng không nghi. Chỉ cần gian ngoan một chút, lễ giáo cũng tự mở cửa cho ngoại tình, miễn cánh cửa mang nhãn văn minh.
+- **T200.01 · NGƯỜI DẪN · [Giấu cười] · nghỉ 0,65 s**
+  > Huyền cúi xuống chén cơm, giấu một nụ cười rất nhỏ. Kim vẫn ăn, không thấy vợ vừa được chính chồng cấp phép tự do.
 
-[HÌNH/ÂM — KHÔNG ĐỌC: Montage nhiều buổi chiều phòng khách nhà Kim, Tân đến ăn cơm mời tiệc, Huyền tiếp thân mật, Kim cười hài lòng khen vợ trước khách, hôn kêu lên má cô như thưởng | AMB: phòng khách tiếp khách, ly rượu, nhạc khiêu vũ xa, phố ngoài cổng | FOLEY: tách chè, ly rượu nâng lên, ghế kéo, tiếng cười khách, ly chạm nhau]
+- **T201 · NGƯỜI DẪN · [Âu hóa] · nghỉ 0,55 s**
+  > Kim mắng vợ rất Âu hóa: chồng vắng nhà, vợ phải tiếp bạn chồng mặn mà hơn.
+- **T201.01 · NGƯỜI DẪN · [Văn minh] · nghỉ 0,55 s**
+  > Không nghi ngờ. Không cổ hủ. Không làm mất mặt chồng.
+- **T201.02 · NGƯỜI DẪN · [Sướng thầm] · nghỉ 0,65 s**
+  > Huyền nghe mà sướng thầm. Từ lần sau, Tân đến, cô tự do đủ đường mà chồng không nghi.
+- **T201.03 · NGƯỜI DẪN · [Mở cửa] · nghỉ 0,75 s**
+  > Hóa ra lễ giáo không khóa cửa ngoại tình. Nó chỉ đòi cánh cửa phải mang nhãn văn minh.
 
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 8 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Montage nhiều buổi chiều phòng khách nhà Kim, Tân vét trắng đến ăn cơm mời tiệc, Huyền áo dài ôm eo tiếp thân mật, Kim vét xám cười hài lòng hôn kêu lên má vợ | AMB: phòng khách tiếp khách, ly rượu, nhạc khiêu vũ xa, phố ngoài cổng | FOLEY: tách chè, ly rượu nâng lên, ghế kéo, tiếng cười khách, ly chạm nhau]
+
+- **T201.05 · NGƯỜI DẪN · [Chuyển] · nghỉ 0,65 s**
+  > Từ hôm ấy, Tân đến nhà Kim thường hơn cả họ hàng ngày giỗ. Huyền tiếp mặn mà hơn: rót rượu, gắp thức ăn, cười đúng lúc, ngồi gần vừa đủ để Kim thấy văn minh, Tân thấy dậy sóng. Kim hài lòng lắm, tưởng vợ mình vừa tốt nghiệp khóa phu nhân tân thời.
 - **T202 · KIM · nghỉ 0,45 s**
   > Tốt lắm, thế mới phải. Tu es devenue très femme du monde. Vợ anh giờ ra dáng phu nhân tân thời rồi.
 - **T203 · TÂN · nghỉ 0,75 s**
@@ -983,11 +1024,21 @@
 
 [HÌNH/ÂM — KHÔNG ĐỌC: Tân bắt tay Huyền cáo lui, giữ tay cô lâu hơn phép lịch sự, Huyền không rút lại mắt nhìn xuống mũi giày | AMB: room tone phòng khách, ô tô Tân ngoài cổng nổ máy | FOLEY: vải áo lụa sột soạt, cửa mở, động cơ xe ran lên]
 
-- **T206 · NGƯỜI DẪN · nghỉ 0,85 s**
-  > Mỗi lần Tân đến hay ra đi, động cơ ô tô nổ ran ngoài cổng như tim Huyền hồi hộp trong ngực. Kim sung sướng vì vợ biết tiếp bạn thân mật, đáng mặt phụ nữ tân thời. Anh ta không thấy ngụy trang đã rành rành: Tân ăn cơm luôn, mời tiệc luôn, vắng nhau thì nhớ nhau, chỉ chưa ai ngỏ rõ. Người chồng hoàn toàn trong mắt Huyền lúc ấy phải vô tâm, hết sức tin vợ, mù cả hai mắt, điếc cả hai tai. Kim có đủ, lại kín đáo rất mỹ thuật.
+- **T206 · NGƯỜI DẪN · [Còi xe] · nghỉ 0,55 s**
+  > Mỗi lần Tân đến hay ra đi, động cơ ô tô nổ ran ngoài cổng như tim Huyền hồi hộp trong ngực.
+- **T206.01 · NGƯỜI DẪN · [Sung sướng] · nghỉ 0,55 s**
+  > Kim sung sướng vì vợ biết tiếp bạn thân mật, đáng mặt phụ nữ tân thời.
+- **T206.02 · NGƯỜI DẪN · [Ngụy trang] · nghỉ 0,65 s**
+  > Anh ta không thấy ngụy trang đã rành rành: Tân ăn cơm luôn, mời tiệc luôn, vắng nhau thì nhớ nhau, chỉ chưa ai ngỏ rõ.
+- **T206.03 · NGƯỜI DẪN · [Chồng hoàn toàn] · nghỉ 0,65 s**
+  > Người chồng hoàn toàn trong mắt Huyền lúc ấy phải vô tâm, hết sức tin vợ, mù cả hai mắt, điếc cả hai tai.
+- **T206.04 · NGƯỜI DẪN · [Mỹ thuật] · nghỉ 0,75 s**
+  > Kim có đủ, lại kín đáo rất mỹ thuật.
 
 [HÌNH/ÂM — KHÔNG ĐỌC: Phòng khách nhà Kim một buổi chiều, Tân đứng cạnh ghế, Kim rót rượu, Huyền áo dài ôm eo ngồi nghe, ô tô Tân đỗ ngoài cổng | AMB: room tone nhà Kim, phố ngoài cổng, người hầu đi lại xa | FOLEY: ly rượu chạm nhau, ghế dịch trên gạch hoa, chìa khóa ô tô xoay trong tay Tân]
 
+- **T206.05 · NGƯỜI DẪN · [Chuyển] · nghỉ 0,65 s**
+  > Một buổi chiều, Tân đến nhà Kim, không ăn cơm, không mời tiệc, chỉ ngồi xoay chìa khóa ô tô trong tay, cười như người vừa nghĩ ra một kế hoạch rất đứng đắn.
 - **T207 · TÂN · nghỉ 0,75 s**
   > Anh Kim này, bà Hội là vợ một người bạn quá cố của tôi, góa chồng mấy năm nay, muốn tôi dùng xe đưa đi thăm động Tam Thanh. Tôi mời chị nhà đi cùng, hai người đàn bà có bạn đường cho vui, tôi cũng khỏi mang tiếng thị phi.
 - **T208 · HUYỀN · nghỉ 0,45 s**
@@ -996,8 +1047,12 @@
   > Bất tiện cái gì? Ba người đi với nhau, có bà Hội làm chứng, ai nói được gì? Mợ đừng hủ bại nữa. Sống đời mới, Âu hóa, mà cứ nghi ngờ như người cổ thì còn gì là lịch sự. Tôi giao vợ tôi cho anh Tân, anh nhớ lái cẩn thận, đường Lạng Sơn rừng núi, đừng phóng bạt mạng.
 - **T210 · TÂN · nghỉ 0,65 s**
   > Anh yên tâm. Sáng mai bảy giờ tôi đánh xe đến, chị nhà sửa soạn sẵn, mời bà Hội uống chén nước rồi đi ngay. Chiều tối mai đã về Hà Nội rồi.
-- **T211 · NGƯỜI DẪN · nghỉ 1,40 s**
-  > Huyền cãi chồng một câu cho phải phép, trong bụng sướng mê tơi. Kim tưởng mình văn minh, tin vợ, tin bạn, không ghen cổ hủ. Anh ta không biết sáng mai ô tô ấy đưa vợ lên đồi cỏ Tam Thanh, nơi bà Hội ngủ gật dưới gốc cây, còn Tân cầm tay Huyền nói câu chồng cô chưa từng nói trọn trong đêm tân hôn: tôi yêu Huyền mất rồi.
+- **T211 · NGƯỜI DẪN · [Phải phép] · nghỉ 0,55 s**
+  > Huyền cãi chồng một câu cho phải phép, trong bụng sướng mê tơi.
+- **T211.01 · NGƯỜI DẪN · [Văn minh] · nghỉ 0,55 s**
+  > Kim tưởng mình văn minh: tin vợ, tin bạn, không ghen cổ hủ.
+- **T211.02 · NGƯỜI DẪN · [Hook] · nghỉ 0,75 s**
+  > Anh ta không biết sáng mai, chiếc ô tô mình vừa giao vợ cho bạn lái sẽ đưa Huyền lên đồi cỏ Tam Thanh, nơi bà Hội ngủ gật dưới gốc cây, còn Tân thì thức rất tỉnh.
 
 [HÌNH/ÂM — KHÔNG ĐỌC: Huyền nhìn Kim rồi nhìn Tân, Kim cười tự hào, ô tô ngoài cổng nổ máy J-cut sang đường Lạng Sơn | AMB: room tone nhà Kim chuyển sang động cơ ô tô và gió đường rừng | FOLEY: ly rượu đặt xuống, then cổng mở, bánh xe lăn trên đường]
 
@@ -1005,12 +1060,24 @@
 
 ## Cảnh 11 — Picnic đồi cỏ và chiếc xe bên cánh đồng
 
-[HÌNH/ÂM — KHÔNG ĐỌC: Ô tô Tân trên đường Lạng Sơn, bà Hội ngủ gật cạnh Huyền, rồi picnic đồi cỏ Tam Thanh: khăn trải cỏ, đồ hộp, chai rượu đỏ, bà Hội nằm nghiêng ngủ dưới gốc cây | AMB: gió đồi cỏ, chim xa, động cơ ô tô nguội dần, suối xa | FOLEY: ly rượu chạm nhau, vải khăn picnic lay trong gió, giày cao gót bước trên cỏ mềm]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 8 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Ô tô Tân trên đường Lạng Sơn, bà Hội áo dài nâu ngủ gật cạnh Huyền áo dài lụa xanh ngọc ôm eo tóc uốn sóng son đỏ, Tân vét trắng lái xe; picnic đồi cỏ Tam Thanh khăn trải cỏ, đồ hộp, chai rượu đỏ, bà Hội nằm nghiêng ngủ dưới gốc cây | AMB: gió đồi cỏ, chim xa, động cơ ô tô nguội dần, suối xa | FOLEY: ly rượu chạm nhau, vải khăn picnic lay trong gió, giày cao gót bước trên cỏ mềm]
 
-- **T212 · NGƯỜI DẪN · nghỉ 0,85 s**
-  > Sáng hôm sau, Tân lái xe đưa Huyền và bà Hội đi Tam Thanh. Trên xe, bà Hội ngủ gật cạnh Huyền như một tấm bình phong biết ngáy. Tới đồi cỏ, khăn picnic trải ra, đồ hộp và rượu đỏ bày lên, bà Hội mệt nằm ngủ dưới gốc cây. Bình phong xã giao đã hoàn thành nhiệm vụ: có mặt để Kim yên tâm, rồi ngủ để hai người kia được riêng.
-- **T213 · NGƯỜI DẪN · nghỉ 0,85 s**
-  > Huyền và Tân đi riêng tới một hòn đá nhìn xuống thung lũng. Hắn cầm tay cô, hôn cô rất lâu. Huyền không rút lại. Đó không còn là nụ hôn xã giao của vợ bạn. Đó là chữ ký đầu tiên của một cuộc ngoại tình.
+- **T212 · NGƯỜI DẪN · [Đường Lạng Sơn] · nghỉ 0,65 s**
+  > Sáng hôm sau, ô tô Tân rời Hà Nội, đường Lạng Sơn mở ra rừng núi xanh ngắt, gió thổi tung tóc Huyền áo dài lụa xanh ngọc. Bà Hội áo dài nâu ngồi cạnh ngủ gật, đầu gật theo nhịp xe như một tấm bình phong biết ngáy.
+- **T212.01 · NGƯỜI DẪN · [Đồi cỏ] · nghỉ 0,65 s**
+  > Tới đồi cỏ Tam Thanh, khăn picnic trải ra, đồ hộp và rượu đỏ bày lên, bà Hội mệt nằm ngủ dưới gốc cây. Nói thật, bình phong này làm việc rất có tâm: có mặt để Kim yên tâm, rồi ngủ để hai người kia được riêng.
+- **T213 · NGƯỜI DẪN · [Đi xa] · nghỉ 0,65 s**
+  > Bà Hội ngủ say dưới gốc cây. Huyền và Tân lặng lẽ đi xa khỏi khăn picnic, tới một hòn đá nhìn xuống thung lũng.
+- **T213.001 · NGƯỜI DẪN · [Gió núi] · nghỉ 0,65 s**
+  > Gió núi làm tà áo dài xanh ngọc ôm sát eo Huyền, tóc đen dài bay qua vai, son đỏ nổi bật giữa nắng. Cô đứng cạnh Tân, gần đến mức nghe rõ hơi thở của hắn.
+- **T213.002 · NGƯỜI DẪN · [Không quay lại] · nghỉ 0,65 s**
+  > Lòng Huyền dậy sóng, mặt nóng lên, tay lạnh đi. Cô biết chỉ cần quay lại chỗ bà Hội là mọi chuyện còn dừng được. Cô không quay lại.
+- **T213.003 · NGƯỜI DẪN · [Tân] · nghỉ 0,65 s**
+  > Tân cũng không còn cười đùa như ở trường đua. Hắn nhìn Huyền lâu, bàn tay đưa ra chậm, chạm nhẹ vào tay cô như hỏi một câu không dám nói thành lời.
+- **T213.01 · NGƯỜI DẪN · [Nụ hôn] · nghỉ 0,75 s**
+  > Huyền không rút tay lại. Tân kéo cô lại gần, hôn rất lâu, tay cô bấu nhẹ vào ve áo vét trắng của hắn.
+- **T213.02 · NGƯỜI DẪN · [Lời bình] · nghỉ 0,75 s**
+  > Đó không còn là nụ hôn xã giao của vợ bạn. Đó là chữ ký đầu tiên của một cuộc ngoại tình, ký bằng môi son đỏ.
 
 [HÌNH/ÂM — KHÔNG ĐỌC: Bóng hai người trên hòn đá, bà Hội vẫn ngủ xa dưới gốc cây, ô tô đỗ bên đường thuộc địa | AMB: gió rừng, suối xa, chim gọi nhau | FOLEY: vải áo cọ nhau, hơi thở gần, cỏ mềm dưới giày]
 
@@ -1019,98 +1086,107 @@
 - **T215 · TÂN · nghỉ 0,65 s**
   > Làm điều Kim không biết làm với em. Nhìn em như một người đàn bà, và muốn em như một người đàn bà.
 
+- **T215.01 · NGƯỜI DẪN · [Đóng chuyến đi] · nghỉ 0,65 s**
+  > Tiếng bà Hội ho khẽ dưới gốc cây làm hai người giật mình tách ra. Huyền vuốt lại tà áo dài xanh ngọc, son đỏ đã lem một góc, Tân chỉnh lại ve áo vét trắng, cả hai quay về khăn picnic như chưa có gì xảy ra.
+- **T215.02 · NGƯỜI DẪN · [Payoff] · nghỉ 0,75 s**
+  > Chiều ấy ô tô về Hà Nội, bà Hội vẫn ngủ, Tân lái xe im lặng, Huyền nhìn ra cửa kính. Chuyến đi kết thúc đúng lịch trình. Chỉ có một thứ không về đúng chỗ cũ nữa: lòng Huyền.
 [HÌNH/ÂM — KHÔNG ĐỌC: Montage nhiều đêm ô tô đỗ bên vệ đường thuộc địa cách Hà Nội năm cây số, cánh đồng mênh mông, cây gạo đứng lặng dưới trăng, trong xe đèn nhỏ xanh mờ, cửa kính phủ hơi nước, bóng hai người gần lại sau kính mờ, không tả trực diện | AMB: cánh đồng đêm, dế kêu, gió qua lúa, ô tô xa rất thưa | FOLEY: cửa xe khép khẽ, da ghế cọ nhau, vải lụa sột soạt, hơi thở gần | LẶNG: giữ tiếng dế và gió đồng sau lời dẫn]
 
-- **T216 · NGƯỜI DẪN · nghỉ 0,85 s**
-  > Sau chuyến Lạng Sơn, ô tô của Tân thành căn phòng kín đáo nhất Hà Nội. Nhiều đêm hắn lái ra đường thuộc địa cách thành phố năm cây số, đỗ bên vệ đường vắng giữa cánh đồng mênh mông, cây gạo hoặc cây xoan đứng lặng dưới trăng. Hắn tắt máy, mở đèn nhỏ xanh mờ. Ánh đèn lướt trên cổ Huyền, bờ vai vừa lộ khi tóc đen dài trượt xuống một bên, đường cong dưới áo dài mỏng đã nới cổ. Tân kéo cô lại gần, son cô lem lên cổ áo vét trắng, vòng tay cô qua cổ hắn, hơi thở quyện mùi da ghế, rượu đỏ và cỏ đêm ngoài kính mờ hơi nước. Chuyện trong xe không còn dừng ở nụ hôn. Huyền biết mình phản bội chồng, cũng biết lần đầu sau Lưu có người đàn ông muốn cô đến cùng, không khêu dậy rồi quay lưng bỏ mặc như Kim.
-- **T217 · TÂN · nghỉ 0,65 s**
-  > Ngày mười lăm này, năm giờ sáng, em ra ga Hàng Cỏ. Anh lấy hai vé vào Sài Gòn, từ đó mình sang Pháp. Đeo vòng ngọc anh tặng, anh sẽ nhận ra em giữa sân ga.
-- **T218 · HUYỀN · nghỉ 0,65 s**
+- **T216 · NGƯỜI DẪN · [Căn phòng] · nghỉ 0,55 s**
+  > Sau chuyến Lạng Sơn, ô tô của Tân thành căn phòng kín đáo nhất Hà Nội.
+- **T216.001 · NGƯỜI DẪN · [Cánh đồng] · nghỉ 0,65 s**
+  > Nhiều đêm hắn lái ra đường thuộc địa cách thành phố năm cây số, đỗ bên vệ đường vắng giữa cánh đồng mênh mông, cây gạo đứng lặng dưới trăng.
+- **T216.002 · NGƯỜI DẪN · [Đèn xanh] · nghỉ 0,65 s**
+  > Hắn tắt máy, mở đèn nhỏ xanh mờ. Ánh đèn lướt trên cổ Huyền, bờ vai vừa lộ khi tóc đen dài trượt xuống một bên, đường cong dưới áo dài mỏng đã nới cổ.
+- **T216.003 · NGƯỜI DẪN · [Trong xe] · nghỉ 0,65 s**
+  > Tân kéo cô lại gần, son cô lem lên cổ áo vét trắng, vòng tay cô qua cổ hắn, hơi thở quyện mùi da ghế, rượu đỏ và cỏ đêm ngoài kính mờ hơi nước.
+- **T216.004 · NGƯỜI DẪN · [Đến cùng] · nghỉ 0,75 s**
+  > Chuyện trong xe không còn dừng ở nụ hôn. Huyền biết mình phản bội chồng, cũng biết lần đầu sau Lưu có người đàn ông muốn cô đến cùng, không thắp lửa rồi quay lưng bỏ mặc như Kim.
+- **T216.01 · NGƯỜI DẪN · [Công bằng] · nghỉ 0,55 s**
+  > Nói cho công bằng, Huyền sai.
+- **T216.02 · NGƯỜI DẪN · [Ngoại tình] · nghỉ 0,55 s**
+  > Ngoại tình là ngoại tình, không có cách gọi nào làm nó thành đúng.
+- **T216.03 · NGƯỜI DẪN · [Từng trải] · nghỉ 0,65 s**
+  > Nhưng đàn ông từng trải sẽ hiểu một điều: khi một người vợ bị chồng đem khoe, thắp lửa rồi bỏ mặc, lại bị chính chồng đẩy tới ngồi cạnh một người đàn ông biết nhìn cô ấy như đàn bà, thì trái tim cô ấy dậy sóng không phải chuyện lạ.
+- **T216.04 · NGƯỜI DẪN · [Mưa] · nghỉ 0,75 s**
+  > Kim bảo vợ cười với Tân, mà lại mong cô không có cảm xúc. Đó là bảo một người đứng dưới mưa mà không được ướt.
+- **T217 · TÂN · [Hứa] · nghỉ 0,65 s**
+  > Anh sắp sang Pháp. Em chờ anh, anh sẽ viết thư, rồi mình đi cùng nhau.
+- **T218 · HUYỀN · [Thử] · nghỉ 0,55 s**
   > Anh hứa thật không? Hay anh chỉ hứa trong chiếc xe này, khi trời tối và không ai nhìn thấy?
-- **T219 · TÂN · nghỉ 0,65 s**
-  > Anh sẽ viết thư cho em. Ghi rõ ngày, rõ ga, rõ giờ. Thế đã đủ thật chưa?
+- **T219 · TÂN · [Thư] · nghỉ 0,65 s**
+  > Anh sẽ viết thư cho em. Ghi rõ ngày, rõ nơi, rõ giờ. Thế đã đủ thật chưa?
 
-[HÌNH/ÂM — KHÔNG ĐỌC: Tân đeo vòng ngọc vào cổ tay Huyền trong ánh đèn xanh mờ, vòng ngọc lạnh trên cổ tay đang nóng, son đỏ còn lem trên cổ áo hắn | AMB: cánh đồng đêm, dế kêu, gió qua cây gạo | FOLEY: vòng ngọc chạm khẽ vào đồng hồ tay Tân, khóa cửa xe bấm lại, động cơ nổ máy]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 5 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trong xe đèn xanh mờ, Huyền áo dài mỏng tóc rối son lem, Tân vét trắng nắm tay cô, kính mờ hơi nước | AMB: cánh đồng đêm, dế kêu, gió qua cây gạo | FOLEY: khóa cửa xe bấm lại, động cơ nổ máy]
 
 - **T220 · NGƯỜI DẪN · nghỉ 0,85 s**
-  > Xe quay về Hà Nội, Huyền ngồi im, tóc rối, son phai một nửa, tay nắm vòng ngọc lạnh. Cô vừa thỏa mãn, vừa sợ, vừa tự lừa đó là tình yêu. Sâu trong lòng, cô biết Tân chưa từng hỏi cô buồn chuyện gì như Lưu; hắn chỉ làm cô quên buồn trong xe tối. Nhưng với người đàn bà bị chồng bỏ mặc mỗi đêm, quên buồn cũng đủ giống được yêu, ít nhất vài tháng đầu.
+  > Xe quay về Hà Nội, Huyền ngồi im, tóc rối, son phai một nửa, tay nắm chặt mép áo. Người thì thỏa mãn mệt rã, lòng thì rối như tơ. Cô tự nhủ đó là tình yêu, dù sâu trong lòng cô biết Tân chưa từng hỏi cô buồn chuyện gì như Lưu. Hắn chỉ ôm cô thật chặt, làm cô tạm quên đời mình đang rối thế nào. Mà với người đàn bà bị chồng thắp lửa rồi bỏ mặc mỗi đêm, tạm quên một lúc cũng đủ giống được yêu.
 
 [HÌNH/ÂM — KHÔNG ĐỌC: Ô tô đỗ trước cổng nhà Kim, Kim đứng ở cửa cười nhìn đồng hồ, Huyền bước xuống chỉnh tà áo, Tân ngồi sau tay lái gật đầu chào | AMB: phố Hà Nội về đêm, cổng nhà Kim, người hầu đi lại xa | FOLEY: cửa xe đóng, giày cao gót chạm gạch, then cổng mở]
 
 - **T221 · KIM · nghỉ 0,45 s**
-  > Ngần ấy việc mà đi chóng nhỉ. Nói chứ có xe cũng tiện thật.
+  > Về rồi à? Anh Tân lái nhanh thật, mới đó đã tới nhà.
 - **T222 · NGƯỜI DẪN · nghỉ 1,40 s**
-  > Kim không biết chiếc xe ấy vừa đưa vợ mình đi đâu. Anh ta chỉ biết từ hôm ấy, người ta ở quán cà phê bắt đầu nhắc tên Huyền rồi cười. Và anh ta dặn người hầu một câu: thư lạ gửi cho bà, phải trình ông trước.
+  > Kim không biết chiếc xe ấy vừa đưa vợ mình đi đâu. Anh ta chỉ biết ít lâu sau, tin đồn bắt đầu len vào nhà: người ta nhắc tên Huyền rồi cười. Kim chưa có bằng chứng, nhưng bắt đầu nghi. Anh ta dặn người hầu một câu: thư lạ gửi cho bà, phải trình ông trước.
 
-[HÌNH/ÂM — KHÔNG ĐỌC: Cổng nhà Kim đóng, ô tô Tân xa dần, Huyền vào nhà tay chạm vòng ngọc dưới tay áo; cắt sang buổi sáng người hầu cầm thư | AMB: phố đêm chuyển J-cut sang room tone nhà Kim buổi sáng | FOLEY: then cổng cài, giày cao gót xa dần, phong thư sột soạt]
+[HÌNH/ÂM — KHÔNG ĐỌC: Cổng nhà Kim đóng, ô tô Tân xa dần, Huyền vào nhà tay chạm mép áo; cắt sang buổi sáng người hầu cầm thư | AMB: phố đêm chuyển J-cut sang room tone nhà Kim buổi sáng | FOLEY: then cổng cài, giày cao gót xa dần, phong thư sột soạt]
 
 ---
 
 ## Cảnh 12 — Lá thư trình lên buổi sáng
 
-[HÌNH/ÂM — KHÔNG ĐỌC: Phòng khách nhà Kim buổi sáng, người hầu trình phong thư lên bàn trước mặt Kim, Huyền chưa xuống | AMB: room tone nhà Kim buổi sáng, phố ngoài cổng, người hầu đi lại xa | FOLEY: phong thư đặt lên bàn, tách trà chạm đĩa, ghế Kim dịch]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 6 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Phòng khách nhà Kim buổi sáng, người hầu trình phong thư lên bàn trước Kim vét xám, Huyền áo dài ôm eo bước vào thấy thư mở | AMB: room tone nhà Kim buổi sáng, phố ngoài cổng | FOLEY: phong thư đặt lên bàn, tách trà chạm đĩa, giày cao gót dừng trên gạch hoa]
 
-- **T223 · NGƯỜI HẦU · nghỉ 0,45 s**
-  > Thưa ông, người của ông Tân đưa thư cho bà. Ông dặn thư lạ gửi bà phải trình ông trước, nên con đem lên ngay.
-- **T224 · NGƯỜI DẪN · nghỉ 0,85 s**
-  > Kim đọc thư lần đầu ngay buổi sáng ấy. Thư Tân ghi ngày mười lăm, năm giờ sáng, ga Hàng Cỏ, hai vé vào Sài Gòn nối chuyến sang Pháp, dặn Huyền mang áo trắng và nhật ký, đeo vòng ngọc để hắn nhận ra, đừng để Kim biết. Không có vỡ lở đêm trước rồi hôm sau mới đọc. Chỉ một lá thư, một người hầu làm đúng lệnh, và người chồng đọc lời hẹn bỏ trốn trước khi vợ chạm vào phong bì.
+- **T222.01 · NGƯỜI DẪN · [Chuyển cảnh] · nghỉ 0,65 s**
+  > Một buổi sáng, người hầu trình lên một lá thư gửi cho bà. Kim mở ra đọc trước khi Huyền kịp chạm vào phong bì.
+- **T223 · NGƯỜI DẪN · [Thư Tân] · nghỉ 0,65 s**
+  > Thư của Tân hẹn ngày, hẹn nơi, hẹn giờ bỏ trốn sang Pháp, dặn Huyền đừng để Kim biết.
+- **T224 · NGƯỜI DẪN · [Đối mặt] · nghỉ 0,65 s**
+  > Huyền bước vào phòng khách, thấy lá thư mở trên bàn và mặt chồng đã đổi màu. Cô không chối.
 
-[HÌNH/ÂM — KHÔNG ĐỌC: Huyền bước vào phòng khách, thấy thư mở trên bàn và mặt Kim; tay cô chạm tay áo nơi vòng ngọc giấu dưới vải | AMB: room tone phòng khách lặng, đồng hồ xa | FOLEY: giày cao gót dừng trên gạch hoa, giấy thư bị Kim nắm chặt]
+- **T228 · KIM · [Giận] · nghỉ 0,45 s**
+  > Mợ nói đi. Thư này là sao?
+- **T229 · HUYỀN · [Không chối] · nghỉ 0,55 s**
+  > Anh đọc rồi còn hỏi em làm gì. Em có hẹn với anh Tân.
+- **T229.01 · KIM · [Sững] · nghỉ 0,45 s**
+  > Mợ dám nhận à?
+- **T230 · HUYỀN · [Thật] · nghỉ 0,65 s**
+  > Em dám làm thì dám nhận. Anh bảo em tiếp anh ấy cho mặn mà, em tiếp. Rồi em thương anh ấy lúc nào không hay.
 
-- **T225 · HUYỀN · nghỉ 0,35 s**
-  > Anh đọc thư của em à?
-- **T226 · KIM · nghỉ 0,65 s**
-  > Thư của Tân hẹn vợ tôi ngày mười lăm ra ga Hàng Cỏ, đeo vòng ngọc để hắn nhận ra. Vòng đâu?
-
-[HÌNH/ÂM — KHÔNG ĐỌC: Huyền kéo tay áo lộ vòng ngọc trên cổ tay, không giấu nữa | AMB: room tone phòng khách | FOLEY: vải tay áo sột soạt, vòng ngọc chạm mép bàn rất khẽ]
-
-- **T227 · HUYỀN · nghỉ 0,35 s**
-  > Đây. Em không chối.
-- **T228 · KIM · nghỉ 0,45 s**
-  > Tôi bảo mợ tiếp bạn tôi cho chu đáo. Tôi không bảo mợ nhận vòng, nhận thư, hẹn ngày bỏ trốn với hắn.
-- **T229 · HUYỀN · nghỉ 0,75 s**
-  > Anh kéo ghế đặt em sát Tân, dặn em cười, rót rượu, đừng làm anh mất mặt. Nhưng người bước qua giới hạn là em. Em biết Tân trăng hoa. Em biết câu “em là người đầu tiên” đáng ngờ. Em vẫn giữ hẹn. Phần ấy em không đổ cho anh được.
-- **T230 · HUYỀN · nghỉ 0,75 s**
-  > Anh nhìn em như mặt mũi của anh. Tân nhìn em như một người đàn bà. Em muốn được khao khát. Em cũng muốn trả thù anh, xem món đồ anh đem khoe tự bỏ đi thì anh còn cười trước thiên hạ được không. Và em muốn tin mình còn một lối ra. Ba điều ấy không đẹp, nhưng đều là của em.
-
-[HÌNH/ÂM — KHÔNG ĐỌC: Kim đứng dậy, thư và nhẫn cưới rộng trên bàn, Huyền đứng đối diện không cúi đầu | AMB: room tone phòng khách, phố ngoài cổng xa | FOLEY: ghế đẩy ra sau, giấy thư đặt xuống bàn]
+- **T230.01 · NGƯỜI DẪN · [Trào phúng] · nghỉ 0,65 s**
+  > Kim bảo tiếp mặn mà, vợ tiếp mặn thật. Giờ mặn quá, anh ta lại kêu cay. Đúng là giao việc không ghi rõ giới hạn, nhân viên làm vượt KPI.
+[HÌNH/ÂM — KHÔNG ĐỌC: Kim đứng dậy, lá thư trên bàn, Huyền đứng đối diện không cúi đầu | AMB: room tone phòng khách, phố ngoài cổng xa | FOLEY: ghế đẩy ra sau, giấy thư đặt xuống bàn]
 
 - **T231 · KIM · nghỉ 0,75 s**
   > Mợ tưởng tôi chỉ giận vì mất mặt à? Tôi khoe vợ khắp Hà Nội, nịnh Tân như thần tài vì mối làm ăn trong tay hắn. Giờ hắn hẹn vợ tôi ra ga, cả phố cười vào mặt tôi, mối làm ăn cũng tan. Tôi chịu được vợ không thương tôi. Tôi không chịu được bị vợ và bạn làm ăn cùng lừa một lúc.
 - **T232 · HUYỀN · nghỉ 0,45 s**
   > Anh đau vì mất em, hay vì mất món hàng đẹp nhất và mối làm ăn lớn nhất trong cùng một buổi sáng?
 - **T233 · NGƯỜI DẪN · nghỉ 0,85 s**
-  > Không ai trong phòng vô tội hoàn toàn. Kim mở cửa, kéo ghế, dùng vợ làm cầu nối mối làm ăn. Huyền biết Tân không đáng tin vẫn bước qua giới hạn. Tân hẹn ngày, ga, giờ rồi để người đàn bà đeo vòng ngọc tự chịu trận. Ba người cùng dựng bẫy, mỗi người chỉ nhìn thấy phần bẫy của người khác.
+  > Ba người, ba cái sai. Kim đem vợ làm mồi câu. Huyền biết sai vẫn đi tiếp. Tân thì không có mặt, chỉ có lá thư của hắn nằm trên bàn. Hai vợ chồng nhìn nhau, ai cũng thấy mình là nạn nhân.
 
 [HÌNH/ÂM — KHÔNG ĐỌC: Kim chỉ tay về phía cầu thang xuống bếp, người hầu đứng lặng ngoài cửa | AMB: room tone nhà Kim, bếp xa dưới nhà | FOLEY: chìa khóa phòng lầu đặt lên bàn, ghế dịch]
 
 - **T234 · KIM · nghỉ 0,65 s**
   > Từ hôm nay mợ xuống bếp ở. Áo gấm, trang sức, phòng lầu, tôi thu lại hết. Tôi chưa đuổi mợ đi vì không muốn thiên hạ cười thêm. Nhưng nhà này không còn bà tham tá nữa.
 
-[HÌNH/ÂM — KHÔNG ĐỌC: Huyền tháo nhẫn cưới rộng đặt cạnh lá thư trên bàn | AMB: room tone phòng khách lặng | FOLEY: nhẫn chạm mặt bàn gỗ, giấy thư sột soạt]
 
-- **T235 · HUYỀN · nghỉ 0,45 s**
-  > Nhẫn này từ ngày cưới đã không vừa. Anh giữ mà sửa cho người sau. Nhớ đo kỹ hơn.
-
+- **T234.01 · NGƯỜI DẪN · [Con sen] · nghỉ 0,65 s**
+  > Từ bà tham tá, Huyền thành con sen trong chính nhà mình. Kim không đuổi, chỉ giáng chức.
 [HÌNH/ÂM — KHÔNG ĐỌC: Phòng lầu, áo gấm và trang sức để riêng một bên, Huyền mở đáy rương lấy áo trắng, đôi vòng và kiềng hồi môn, giày cao gót mòn gót, khăn tay tiền, sách của Lưu, nhật ký; Kim đứng ở cửa | AMB: room tone phòng lầu, phố ngoài cửa sổ xa | FOLEY: nắp rương mở, vải áo trắng sột soạt, vòng hồi môn chạm nhau, sách đặt vào rương]
 
 - **T236 · NGƯỜI DẪN · nghỉ 0,85 s**
-  > Trên phòng lầu, Huyền để áo gấm và trang sức cưới riêng một bên. Cô chỉ lấy những thứ dưới đáy rương: áo trắng mẹ gấp, đôi vòng và cái kiềng hồi môn, giày cao gót đầu tiên đã mòn gót, khăn tay tiền mừng tuổi, sách của Lưu và cuốn nhật ký. Kim nhìn chiếc rương rồi nói rương phải ở lại, xuống bếp thì tay không mà xuống.
+  > Trên phòng lầu, Huyền để áo gấm và trang sức cưới riêng một bên. Cô chỉ lấy những thứ dưới đáy rương: đôi vòng và cái kiềng hồi môn, cuốn nhật ký. Kim nhìn chiếc rương rồi nói rương phải ở lại, xuống bếp thì tay không mà xuống.
 - **T237 · HUYỀN · nghỉ 0,75 s**
-  > Áo trắng mẹ gói, đôi vòng cái kiềng hồi môn của cha mẹ cho em, giày đầu tiên em tự mua, khăn tay tiền mừng tuổi, sách của em trước khi vào nhà anh, nhật ký của em. Anh mua đám cưới, áo gấm, tiếng cười trước khách. Mấy thứ đáy rương này anh chưa từng mua.
+  > Đôi vòng cái kiềng hồi môn của cha mẹ cho em, nhật ký của em. Anh mua đám cưới, áo gấm, tiếng cười trước khách. Mấy thứ đáy rương này anh chưa từng mua.
 
-[HÌNH/ÂM — KHÔNG ĐỌC: Huyền tháo vòng ngọc gói vào khăn tay đặt vào rương, khóa rương, tự kéo rương qua mặt Kim xuống cầu thang bếp | AMB: room tone nhà Kim, bếp dưới nhà, phố xa | FOLEY: vòng ngọc chạm khăn tay, khóa rương bấm, bánh rương lăn trên gạch, cầu thang gỗ kêu]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 6 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Huyền áo dài ôm eo khóa rương, tự kéo rương qua mặt Kim vét xám xuống cầu thang bếp | AMB: room tone nhà Kim, bếp dưới nhà, phố xa | FOLEY: khóa rương bấm, bánh rương lăn trên gạch, cầu thang gỗ kêu]
 
 - **T238 · NGƯỜI DẪN · nghỉ 0,85 s**
-  > Huyền tháo vòng ngọc, gói vào khăn tay cùng số tiền còn lại, đặt vào rương rồi khóa lại. Cô tự kéo rương qua mặt Kim, xuống bếp, không nhờ người hầu, không khóc. Trên lầu, Kim cầm lá thư và chiếc nhẫn cưới rộng. Dưới bếp, Huyền ngồi cạnh chiếc rương chứa toàn những thứ không ai mua được của cô.
-- **T239 · KIM · nghỉ 0,45 s**
-  > Ngày mười lăm mà mợ ra ga thì đừng mong quay lại nhà này nữa.
-- **T240 · HUYỀN · nghỉ 0,45 s**
-  > Em biết. Vì thế em phải tự quyết mình ra ga để làm gì.
+  > Huyền khóa rương, tự kéo qua mặt Kim, xuống bếp, không nhờ người hầu, không khóc. Trên lầu, Kim cầm lá thư. Dưới bếp, Huyền ngồi cạnh chiếc rương chứa hồi môn và nhật ký.
 - **T241 · NGƯỜI DẪN · nghỉ 1,60 s**
-  > Ngày mười lăm còn ba ngày. Thư đã bị đọc, vòng ngọc đã nằm trong đáy rương, Huyền đã bị giáng xuống bếp. Cô chưa biết mình sẽ ra ga Hàng Cỏ để đi cùng Tân, hay để hỏi hắn trước thiên hạ lời hứa ấy đáng giá bao nhiêu.
+  > Thư đã bị đọc, Huyền đã bị giáng xuống bếp, Kim giữ lá thư như giữ bằng chứng. Chỉ còn một người chưa lên tiếng: Tân, người viết thư hẹn bỏ trốn. Hắn sẽ đến đón cô, hay để cô tự chịu trận dưới bếp nhà chồng?
 
-[HÌNH/ÂM — KHÔNG ĐỌC: Xó bếp tối, Huyền ngồi cạnh rương khóa, trên lầu tiếng Kim đi lại xa; cắt sang ga Hàng Cỏ năm giờ sáng ba ngày sau | AMB: room tone bếp đêm chuyển J-cut sang ga tàu buổi sớm, còi xa, hành khách | FOLEY: khóa rương chạm tay, bánh rương lăn xa dần]
+[HÌNH/ÂM — KHÔNG ĐỌC: Xó bếp tối, Huyền ngồi cạnh rương khóa, trên lầu tiếng Kim đi lại xa; cắt sang buổi sáng hôm sau | AMB: room tone bếp đêm chuyển J-cut sang ga tàu buổi sớm, còi xa, hành khách | FOLEY: khóa rương chạm tay, bánh rương lăn xa dần]
 
 ---
 
