@@ -24,3 +24,6 @@
 - Giữ một trung cảnh lâu chỉ thay sub.
 - Sub cháy + caption + bong bóng chồng nhau.
 - Nhân vật đổi tóc/trang phục/màu giữa các cảnh không có lý do truyện.
+
+## Ý đồ điện ảnh (bổ sung owner chốt 2026-12-23)
+Mỗi cảnh phải được nghĩ như một shot điện ảnh có ý đồ/subtext riêng theo `12_RULE_PROMPT_HINH_Y_DO_DIEN_ANH.md`: hình kể thêm cảm xúc/thông tin ngoài lời kể, không minh họa nguyên văn câu thoại, không để nhân vật đứng diễn lại câu và không lặp góc/bố cục máy móc. Panel/inset chỉ là nhịp nhấn thị giác, không thay thế shot chính.
