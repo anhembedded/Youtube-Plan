@@ -1,0 +1,4 @@
+# LH-MP3-14 log — 2026-12-27
+Đã đọc: SKILL narrated_story_video_production (bản cập nhật Youtube-Plan), mục lục 00, rule 03 style/voice, rule 13 script 05/voice (snapshot VoTaTuan). Nguyên tắc kể chuyện bằng lời dẫn 27/12. Mỗi file có mã LH-MP3-14.
+Brief: mẫu ~5 phút, một giọng kể ông giáo trích thoại (không phân vai). Chất: ông giáo tri thức nho nhã biểu cảm (Đức Đạo 114, owner phán giọng hợp ở LH-MP3-11; lỗi robot sửa bằng gen từng mệnh đề theo dấu câu + lặng thật + đổi sắc thái), Lão Hạc trích trầm/chậm/ấm (0.92), Binh Tư nhanh/láu (1.10, đoạn nuốt khan chùng 0.99), vợ tỉnh bơ, ông giáo tự trích sáng/nhanh hơn lời kể. Giới thiệu "Lão Hạc của Nam Cao" đưa lên ngay sau hook (VO-014 sau VO-007). Quét nhạy cảm: kịch bản mẫu đã duyệt, không từ cấm rõ; "chết/bả chó" là tình tiết gốc, giữ trang trọng theo RED-04, không hài ở đoạn chết.
+Chưa QC tai người; chờ owner nghe phán chất + biểu cảm.
