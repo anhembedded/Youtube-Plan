@@ -1,0 +1,5376 @@
+[
+  {
+    "code": "LH-VI-HINH-51-SC01-SHOT01",
+    "scene": 1,
+    "shot": 1,
+    "vo": [
+      "VO-001"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 35,
+    "est_sec": 10.44,
+    "dialogue": "Sáng hôm ấy, tôi đang cầm chén trà còn nóng thì cổng nhà bỗng bị đập dồn dập. Tôi còn chưa kịp hỏi ai đấy thì Binh Tư đã xông vào rồi, mặt tái mét,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ chồng dissolve"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC01-SHOT02",
+    "scene": 1,
+    "shot": 2,
+    "vo": [
+      "VO-001",
+      "VO-002",
+      "VO-003"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Binh Tư (245)"
+    ],
+    "words": 34,
+    "est_sec": 10.14,
+    "dialogue": "cứ như người vừa nhìn thấy điều không nên nhìn vậy. Ông giáo ơi! Cụ Hạc... cụ Hạc không còn nữa rồi ông ạ! Chén trà trên tay tôi chao đi. Tôi hỏi dồn:",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "gạt theo eyeline smoothleft/right"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC01-SHOT03",
+    "scene": 1,
+    "shot": 3,
+    "vo": [
+      "VO-003",
+      "VO-004",
+      "VO-005"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Binh Tư (245)"
+    ],
+    "words": 42,
+    "est_sec": 12.53,
+    "dialogue": "đêm qua cụ còn sang nhà tôi cơ mà, còn ngồi nói chuyện hẳn hoi, sao sáng nay lại đã thành ra thế này chứ? Cụ xin gói bột đắng của tôi... rồi cụ ăn mất rồi. Cả sân im phăng phắc.",
+    "shot_type": "CHI TIẾT ĐẠO CỤ / MOTIF",
+    "transition_in": "phóng xuyên CrossZoom/zoomin"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC01-SHOT04",
+    "scene": 1,
+    "shot": 4,
+    "vo": [
+      "VO-005"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 41,
+    "est_sec": 12.23,
+    "dialogue": "Tôi vốn là thầy giáo cả làng, quen giảng giải mọi điều, vậy mà lúc ấy lại không nói nổi một chữ nào. Trà thì còn nóng, còn người hàng xóm thì đã thành người của buổi sáng hôm qua rồi.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "gạt chéo diagtl/diagbr"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC02-SHOT01",
+    "scene": 2,
+    "shot": 1,
+    "vo": [
+      "VO-006"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "Muốn hiểu vì sao một ông lão hiền lành như thế lại chọn cách ra đi dữ dội đến vậy, thì phải quay lại cái ngày tôi còn cười lão. Hôm ấy nắng ấm, sân nhà lão vàng như mật,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "khép/mở vòng circleopen (chỉ khi có trăng/đèn/cửa/motif tròn, nếu không đổi dissolve)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC02-SHOT02",
+    "scene": 2,
+    "shot": 2,
+    "vo": [
+      "VO-006",
+      "VO-007"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "còn tôi thì buột miệng trêu một câu rất vô tâm. Tôi bảo: cậu gì mà cậu, chó thôi mà. Lão Hạc ngẩng lên, khẽ nói: ông giáo gọi thế thì cậu nghe thấy đấy, cậu buồn đấy ông ạ.",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "cắt khớp đạo cụ match-cut"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC02-SHOT03",
+    "scene": 2,
+    "shot": 3,
+    "vo": [
+      "VO-008",
+      "VO-010"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 37,
+    "est_sec": 11.04,
+    "dialogue": "Tôi bật cười, hỏi lại: cậu buồn thật à, hay là cụ buồn thay cho cậu thế? Lão đáp tỉnh bơ một câu mà tôi còn nhớ mãi. Cậu Vàng ngước mắt nhìn tôi, đúng cái kiểu:",
+    "shot_type": "CHI TIẾT ĐẠO CỤ / MOTIF",
+    "transition_in": "trượt ô truyện slideleft"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC02-SHOT04",
+    "scene": 2,
+    "shot": 4,
+    "vo": [
+      "VO-010",
+      "VO-011"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "thầy giáo mà ăn nói thế à, hết cứu rồi. Tôi im luôn. Bị một cậu chó nhìn cho quê như thế, đấy là lần đầu tiên trong đời dạy học của tôi. Đó là Lão Hạc của Nam Cao,",
+    "shot_type": "CẬN NGƯỜI NÓI",
+    "transition_in": "tối dần fadeblack (đoạn bi)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC02-SHOT05",
+    "scene": 2,
+    "shot": 5,
+    "vo": [
+      "VO-011"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 44,
+    "est_sec": 13.13,
+    "dialogue": "còn tôi thì là ông giáo hàng xóm của lão. Nhà tôi sát vách, sáng nào cũng nghe cậu Vàng sủa chào mặt trời. Vậy mà điều quan trọng nhất về lão thì tôi lại biết sau cùng, biết khi đã quá muộn rồi.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ dần fade"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC03-SHOT01",
+    "scene": 3,
+    "shot": 1,
+    "vo": [
+      "VO-012"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 45,
+    "est_sec": 13.43,
+    "dialogue": "Nhà lão có hai suất cơm, sòng phẳng đến mức tôi phải bật cười. Hai cái bát đặt cạnh nhau trên chõng, một bát thì có đầu cá, còn một bát thì chỉ có muối vừng thôi. Nhìn thôi đã thấy ai mới là nhân",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "cắt lát WindowSlice/hlslice (đoạn hài/chia khung)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC03-SHOT02",
+    "scene": 3,
+    "shot": 2,
+    "vo": [
+      "VO-012",
+      "VO-013"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 43,
+    "est_sec": 12.83,
+    "dialogue": "vật chính trong nhà này rồi. Tôi hỏi: sao cậu lại được phần ngon hơn cụ thế? Lão bảo: cậu thì trông nhà cả ngày, còn lão thì chỉ đi làm thuê thôi. Tôi hỏi tiếp: thế cụ làm gì cả ngày ạ?",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ chồng dissolve"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC03-SHOT03",
+    "scene": 3,
+    "shot": 3,
+    "vo": [
+      "VO-013",
+      "VO-015"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 43,
+    "est_sec": 12.83,
+    "dialogue": "Lão nói: tôi thì trông cậu, phân công rõ ràng mà. Cậu ngước nhìn tôi như hỏi: thế ông giáo có suất không? Không đâu. Ở nhà lão, khách quý đến mấy cũng không chen được vào biên chế hai miệng ăn đâu.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "gạt theo eyeline smoothleft/right"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC04-SHOT01",
+    "scene": 4,
+    "shot": 1,
+    "vo": [
+      "VO-016"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 33,
+    "est_sec": 9.85,
+    "dialogue": "Tôi vẫn thắc mắc vì sao lão lại gọi con chó là Cậu Vàng, trịnh trọng như gọi một người trong họ vậy. Lão bảo: nó là của con trai lão để lại,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "phóng xuyên CrossZoom/zoomin"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC04-SHOT02",
+    "scene": 4,
+    "shot": 2,
+    "vo": [
+      "VO-016",
+      "VO-017"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 38,
+    "est_sec": 11.34,
+    "dialogue": "nên gọi cậu cho phải phép. Tôi hỏi: phép với ai ạ? Lão đáp: với cậu chứ còn ai nữa, tỉnh bơ như chuyện hiển nhiên vậy. Tôi gật theo ngay, sợ mình lại thất lễ với cậu.",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "gạt chéo diagtl/diagbr"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC04-SHOT03",
+    "scene": 4,
+    "shot": 3,
+    "vo": [
+      "VO-018"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 34,
+    "est_sec": 10.14,
+    "dialogue": "Sau này tôi mới hiểu, chữ cậu lão gọi không phải để đùa đâu. Đó là cách một người cha gọi phần còn lại của con mình, cho căn nhà đỡ trống mà thôi.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "khép/mở vòng circleopen (chỉ khi có trăng/đèn/cửa/motif tròn, nếu không đổi dissolve)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC05-SHOT01",
+    "scene": 5,
+    "shot": 1,
+    "vo": [
+      "VO-019"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 41,
+    "est_sec": 12.23,
+    "dialogue": "Ở nhà tôi thì lại khác. Vợ tôi chỉ cần nhìn mặt là biết tôi sắp sang nhà lão, và ngân sách nhà sắp thủng một lỗ vì lòng thương rồi. Bà hỏi: ông lại sang nhà lão Hạc đấy à?",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "cắt khớp đạo cụ match-cut"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC05-SHOT02",
+    "scene": 5,
+    "shot": 2,
+    "vo": [
+      "VO-019",
+      "VO-021"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 41,
+    "est_sec": 12.23,
+    "dialogue": "Tôi chống chế: tôi sang khuyên lão thôi mà. Tôi kêu: mặt tôi viết chữ à? Vợ tôi bảo: viết còn rõ hơn cả chữ ông dạy trên bảng ấy chứ. Ở nhà, người chấm bài cho tôi là vợ tôi,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "trượt ô truyện slideleft"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC05-SHOT03",
+    "scene": 5,
+    "shot": 3,
+    "vo": [
+      "VO-021",
+      "VO-022"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 44,
+    "est_sec": 13.13,
+    "dialogue": "mà bà chấm thì gắt hơn cả tôi chấm học trò. Vợ hỏi: thế mai ông có sang nữa không? Tôi đáp: sang chứ, mặt tôi hứa rồi mà. Bà chẳng cần xem sổ sách đâu, chỉ xem mặt tôi thôi là đủ rồi.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "tối dần fadeblack (đoạn bi)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC06-SHOT01",
+    "scene": 6,
+    "shot": 1,
+    "vo": [
+      "VO-023"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 48,
+    "est_sec": 14.32,
+    "dialogue": "Có lần tôi hỏi: cụ trông cậu Vàng, thế ai trông cụ ạ? Lão cười: cậu trông tôi chứ còn ai nữa. Tôi buồn thì cậu nằm cạnh, tôi vui thì cậu chạy quanh sân, tôi ốm thì cậu nằm im, nhà cần yên thì cậu biết ngay.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ dần fade"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC06-SHOT02",
+    "scene": 6,
+    "shot": 2,
+    "vo": [
+      "VO-024"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 46,
+    "est_sec": 13.73,
+    "dialogue": "Nghe lão phân công, tôi bỗng thấy nhà mình mới là nơi thiếu tổ chức. Ở nhà lão, đến nỗi buồn cũng có người trực ca cơ mà. Còn nhà tôi thì một người phân công, một người nghe, mà người nghe ấy lại là tôi.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "cắt lát WindowSlice/hlslice (đoạn hài/chia khung)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC07-SHOT01",
+    "scene": 7,
+    "shot": 1,
+    "vo": [
+      "VO-025"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "Lớp học của tôi nằm sát sân nhà lão, nên cậu Vàng thành bạn học bất đắc dĩ của cả lớp. Tôi giảng bài, trẻ con nghe được nửa câu, còn nửa câu còn lại thì chúng ngó sang sân,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ chồng dissolve"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC07-SHOT02",
+    "scene": 7,
+    "shot": 2,
+    "vo": [
+      "VO-025",
+      "VO-026"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 35,
+    "est_sec": 10.44,
+    "dialogue": "nơi cậu nằm phơi nắng, tai vểnh lên như đang nghe giảng thật vậy. Tôi hỏi cả lớp: ai thuộc bài rồi nào? Cả lớp im. Chỉ có cậu sủa một tiếng, rõ ràng nhất.",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "gạt theo eyeline smoothleft/right"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC07-SHOT03",
+    "scene": 7,
+    "shot": 3,
+    "vo": [
+      "VO-026",
+      "VO-027",
+      "VO-028"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Học trò (238)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "Đứa hay hỏi nhất lớp hỏi: cậu có phải học bài không thầy? Cậu có phải học bài không hả thầy? Tôi đáp: cậu thuộc rồi, các em lo học đi. Sức hút của thầy giáo mà thua một",
+    "shot_type": "CHI TIẾT ĐẠO CỤ / MOTIF",
+    "transition_in": "phóng xuyên CrossZoom/zoomin"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC07-SHOT04",
+    "scene": 7,
+    "shot": 4,
+    "vo": [
+      "VO-028"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "cậu chó nằm ngủ thì đúng là toang, không cần cãi nữa. Cả lớp học bài, cậu thì học cách nằm yên, ấy thế mà đứa được thầy khen hôm ấy lại là đứa không cầm bút cơ đấy.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "gạt chéo diagtl/diagbr"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC08-SHOT01",
+    "scene": 8,
+    "shot": 1,
+    "vo": [
+      "VO-029",
+      "VO-030"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Người bán cá (229)"
+    ],
+    "words": 44,
+    "est_sec": 13.13,
+    "dialogue": "Chợ sớm hôm ấy, lão đếm tiền trong lòng bàn tay, đếm đi rồi lại đếm lại. Người bán cá nhìn lão, rồi nhìn cậu Vàng ngồi ngoan bên sạp, cười mà hỏi. Cụ Hạc đấy à! Cụ lấy đầu cá này không ạ?",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "khép/mở vòng circleopen (chỉ khi có trăng/đèn/cửa/motif tròn, nếu không đổi dissolve)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC08-SHOT02",
+    "scene": 8,
+    "shot": 2,
+    "vo": [
+      "VO-030",
+      "VO-031",
+      "VO-032"
+    ],
+    "speakers": [
+      "Người bán cá (229)",
+      "Lão Hạc (224)"
+    ],
+    "words": 42,
+    "est_sec": 12.53,
+    "dialogue": "Hôm nay tôi để rẻ cho cụ đấy nhé! Ừ... để tôi đếm lại đã nhé. Bấy nhiêu này... đã đủ chưa hả chú? Đủ rồi cụ ạ, đủ rồi! Mà cụ mua cho cậu, hay là mua cho cụ thế ạ?",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "cắt khớp đạo cụ match-cut"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC08-SHOT03",
+    "scene": 8,
+    "shot": 3,
+    "vo": [
+      "VO-033",
+      "VO-034",
+      "VO-036"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "Người bán cá (229)"
+    ],
+    "words": 47,
+    "est_sec": 14.02,
+    "dialogue": "Mua cho cả nhà mà. Nhà tôi có hai miệng ăn cơ mà. Hai miệng ăn mà chỉ có một đầu cá thôi à? Thế thì chia sao hả cụ? Thế thì để tôi gói kỹ vào lá chuối cho cậu nhé! Cụ cầm chắc tay vào,",
+    "shot_type": "CHI TIẾT ĐẠO CỤ / MOTIF",
+    "transition_in": "trượt ô truyện slideleft"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC08-SHOT04",
+    "scene": 8,
+    "shot": 4,
+    "vo": [
+      "VO-036",
+      "VO-037",
+      "VO-038"
+    ],
+    "speakers": [
+      "Người bán cá (229)",
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 45,
+    "est_sec": 13.43,
+    "dialogue": "mang về kẻo cậu ở nhà chờ lâu đấy! Ừ, cảm ơn chú nhé. Cậu mà thấy gói lá chuối thì mừng lắm đấy. Người bán buộc sợi lạt thật chặt, gói kỹ như gói quà cưới vậy, rồi mới đưa tận tay cho lão.",
+    "shot_type": "CẬN NGƯỜI NÓI",
+    "transition_in": "tối dần fadeblack (đoạn bi)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC08-SHOT05",
+    "scene": 8,
+    "shot": 5,
+    "vo": [
+      "VO-039"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 43,
+    "est_sec": 12.83,
+    "dialogue": "Hai miệng ăn, một người một cậu, nghe thì như chuyện đùa vậy thôi. Chỉ có lão mới biết đó là cách lão giữ mình không cô độc. Ở chợ nghèo, sự tử tế thường được buộc bằng một sợi lạt rất chặt.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ dần fade"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC09-SHOT01",
+    "scene": 9,
+    "shot": 1,
+    "vo": [
+      "VO-040"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 44,
+    "est_sec": 13.13,
+    "dialogue": "Tối hôm ấy, vợ tôi nấu canh rồi múc riêng ra một bát, để ngay ngắn trên mâm. Tôi còn chưa kịp nói gì thì bà đã bảo: bát ấy là của nhà bên kia đấy, ông đừng có giả vờ không biết nhé.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "cắt lát WindowSlice/hlslice (đoạn hài/chia khung)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC09-SHOT02",
+    "scene": 9,
+    "shot": 2,
+    "vo": [
+      "VO-041",
+      "VO-042"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Vợ ông giáo (128)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "Tôi hỏi: sao bà biết tôi định sang nhà lão thế? Bà đáp tỉnh bơ: mặt ông lại hứa rồi chứ còn gì nữa, giấu ai được đâu. Ông sang thì sang đi, nhưng bưng cho khéo vào nhé.",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ chồng dissolve"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC09-SHOT03",
+    "scene": 9,
+    "shot": 3,
+    "vo": [
+      "VO-042",
+      "VO-043"
+    ],
+    "speakers": [
+      "Vợ ông giáo (128)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 43,
+    "est_sec": 12.83,
+    "dialogue": "Đổ ra đường là tôi không nấu lại đâu đấy. Hóa ra người hứa giúp đâu chỉ có mình tôi. Vợ tôi thì miệng cứng như đá, vậy mà tay vẫn múc thêm canh, còn gắp thêm mấy miếng rau non nữa cơ.",
+    "shot_type": "CHI TIẾT ĐẠO CỤ / MOTIF",
+    "transition_in": "gạt theo eyeline smoothleft/right"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC09-SHOT04",
+    "scene": 9,
+    "shot": 4,
+    "vo": [
+      "VO-044"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "Bát canh ấy chưa sang đến nhà lão, nhưng lòng vợ tôi thì đã sang trước rồi. Ở nhà tôi, ngân sách có thủng thì thủng, chứ bát canh của nhà bên kia thì chưa bao giờ bị cắt đâu.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "phóng xuyên CrossZoom/zoomin"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC10-SHOT01",
+    "scene": 10,
+    "shot": 1,
+    "vo": [
+      "VO-045"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 41,
+    "est_sec": 12.23,
+    "dialogue": "Có hôm lão mời tôi ở lại ăn cơm, bảo là ăn với tôi và cậu cho vui. Tôi ngồi xuống chõng thì cậu Vàng cũng ngồi đúng chỗ của cậu, thẳng lưng, nghiêm trang như chủ nhà tiếp khách vậy.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "gạt chéo diagtl/diagbr"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC10-SHOT02",
+    "scene": 10,
+    "shot": 2,
+    "vo": [
+      "VO-046",
+      "VO-047"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Lão Hạc (224)"
+    ],
+    "words": 41,
+    "est_sec": 12.23,
+    "dialogue": "Tôi hỏi: tôi ngồi đây có phạm phép của cậu không ạ? Lão đáp: ông là khách, còn cậu là chủ nhà, không sao đâu ông giáo ạ. Ông cứ ăn đi nhé. Cậu nó không giành chỗ của khách đâu,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "khép/mở vòng circleopen (chỉ khi có trăng/đèn/cửa/motif tròn, nếu không đổi dissolve)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC10-SHOT03",
+    "scene": 10,
+    "shot": 3,
+    "vo": [
+      "VO-047",
+      "VO-048"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "nó chỉ giữ chỗ của nó thôi. Không ai giành chỗ của ai, trật tự còn hơn lớp học của tôi nữa cơ. Lão gắp rau cho tôi trước, rồi mới gắp phần cho cậu, chậm rãi mà công bằng,",
+    "shot_type": "CHI TIẾT ĐẠO CỤ / MOTIF",
+    "transition_in": "cắt khớp đạo cụ match-cut"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC10-SHOT04",
+    "scene": 10,
+    "shot": 4,
+    "vo": [
+      "VO-048",
+      "VO-049"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "như sợ ai trong nhà phải tủi thân vậy. Bữa cơm nghèo hôm ấy tôi nhớ mãi, không phải vì món gì ngon đâu. Tôi nhớ vì trong bữa cơm ấy, không một miệng ăn nào bị bỏ quên cả.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "trượt ô truyện slideleft"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC11-SHOT01",
+    "scene": 11,
+    "shot": 1,
+    "vo": [
+      "VO-050",
+      "VO-051"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Lão Hạc (224)"
+    ],
+    "words": 37,
+    "est_sec": 11.04,
+    "dialogue": "Tôi hỏi khẽ: con cụ đi xa lâu chưa, dạo này có thư về không ạ? Lão nhìn ra cổng một lúc rồi mới đáp, giọng trầm hẳn xuống. Nó đi đồn điền cao su cũng năm",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "tối dần fadeblack (đoạn bi)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC11-SHOT02",
+    "scene": 11,
+    "shot": 2,
+    "vo": [
+      "VO-051",
+      "VO-052"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 42,
+    "est_sec": 12.53,
+    "dialogue": "sáu năm rồi ông ạ. Trước thì còn có thư, nó xin ở lại làm thêm một hạn nữa. Tôi hỏi tiếp: thế còn bây giờ thì sao hả cụ? Lão bảo: khoảng một năm nay thì bặt giấy má hẳn rồi,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ dần fade"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC11-SHOT03",
+    "scene": 11,
+    "shot": 3,
+    "vo": [
+      "VO-052",
+      "VO-053"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 36,
+    "est_sec": 10.74,
+    "dialogue": "nên tôi lo lắm, đêm nào cũng lo. Tôi hỏi: cụ lo nó ốm, hay lo nó quên nhà quên cha? Lão đáp: lo cả hai ông ạ, lo cái nào cũng không ngủ được đâu.",
+    "shot_type": "CHI TIẾT ĐẠO CỤ / MOTIF",
+    "transition_in": "cắt lát WindowSlice/hlslice (đoạn hài/chia khung)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC11-SHOT04",
+    "scene": 11,
+    "shot": 4,
+    "vo": [
+      "VO-054",
+      "VO-055"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "Cậu Vàng là của nó để lại, vườn ba sào cũng là của nó. Tôi thì chỉ giữ cả hai thôi, chờ ngày nó quay về mà nhận lại. Tôi hỏi: nếu nó không về thì sao hả cụ?",
+    "shot_type": "CẬN NGƯỜI NÓI",
+    "transition_in": "mờ chồng dissolve"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC11-SHOT05",
+    "scene": 11,
+    "shot": 5,
+    "vo": [
+      "VO-055"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 36,
+    "est_sec": 10.74,
+    "dialogue": "Lão đáp: thì tôi chờ đến khi không chờ được nữa chứ biết làm sao. Cánh cổng trống mỗi sáng, với lão, là một lá thư không chữ mà lão vẫn đọc bằng mắt mỗi ngày.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "gạt theo eyeline smoothleft/right"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC12-SHOT01",
+    "scene": 12,
+    "shot": 1,
+    "vo": [
+      "VO-056"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 43,
+    "est_sec": 12.83,
+    "dialogue": "Lão kể rằng con trai lão thương một cô gái trong làng, nhưng nhà gái thách cưới nặng quá. Nó muốn bán vườn lấy tiền cưới vợ, còn lão thì ngăn lại, vì vườn là của để dành cho chính nó sau này.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "phóng xuyên CrossZoom/zoomin"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC12-SHOT02",
+    "scene": 12,
+    "shot": 2,
+    "vo": [
+      "VO-057",
+      "VO-058"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 47,
+    "est_sec": 14.02,
+    "dialogue": "Tôi hỏi: sao cụ không bán đi, cưới vợ chẳng phải việc lớn lắm sao? Lão bảo: bán vườn rồi thì lấy gì mà sống, cưới xong hai đứa lại trắng tay à ông giáo? Hôm ấy, cô gái bên bếp lặng lẽ gói chiếc khăn lại,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "gạt chéo diagtl/diagbr"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC12-SHOT03",
+    "scene": 12,
+    "shot": 3,
+    "vo": [
+      "VO-058",
+      "VO-059"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 50,
+    "est_sec": 14.92,
+    "dialogue": "đặt xuống rồi không ngẩng lên nữa. Chàng trai nhìn gói khăn rất lâu, lâu đến mức tôi nghe kể mà cũng thấy nặng trong ngực. Rồi nó giận cha, bỏ làng đi đồn điền cao su từ ngày ấy. Cô gái sau này ra sao thì lão không kể,",
+    "shot_type": "CHI TIẾT ĐẠO CỤ / MOTIF",
+    "transition_in": "khép/mở vòng circleopen (chỉ khi có trăng/đèn/cửa/motif tròn, nếu không đổi dissolve)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC12-SHOT04",
+    "scene": 12,
+    "shot": 4,
+    "vo": [
+      "VO-059",
+      "VO-060"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 44,
+    "est_sec": 13.13,
+    "dialogue": "còn tôi thì cũng không dám hỏi thêm đâu. Một đám cưới hụt, vậy mà đổi lấy mấy năm chờ đợi của một người cha. Gói khăn đặt xuống nhẹ lắm, thế mà mấy năm sau, cả nhà lão vẫn chưa nhấc lên nổi.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "cắt khớp đạo cụ match-cut"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC13-SHOT01",
+    "scene": 13,
+    "shot": 1,
+    "vo": [
+      "VO-061"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 43,
+    "est_sec": 12.83,
+    "dialogue": "Tôi hỏi: giữ vườn, giữ tiền cho đứa con bặt tin như thế, thì cụ sống bằng gì hả cụ? Rồi tôi khuyên rất nhanh, rất vô tâm: cụ giữ tiền làm gì cho khổ, cứ tiêu đi cho khỏe người đã chứ.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "trượt ô truyện slideleft"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC13-SHOT02",
+    "scene": 13,
+    "shot": 2,
+    "vo": [
+      "VO-062",
+      "VO-063"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "Không được đâu ông giáo ạ. Tiền ấy là của nó, tôi chỉ giữ hộ thôi, sao tôi tiêu của nó cho đặng. Tôi hỏi: nó về lúc nào còn chưa biết cơ mà, cụ giữ mãi thế sao được?",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "tối dần fadeblack (đoạn bi)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC13-SHOT03",
+    "scene": 13,
+    "shot": 3,
+    "vo": [
+      "VO-063",
+      "VO-064",
+      "VO-065"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Lão Hạc (224)"
+    ],
+    "words": 42,
+    "est_sec": 12.53,
+    "dialogue": "Lão đáp: nó về còn phải cưới vợ, dựng nhà, lo tương lai nữa chứ ông. Tôi sống bằng tay tôi thôi. Tay còn làm được thì tôi còn tự lo được, ông yên tâm nhé. Tôi gật gù cho qua chuyện,",
+    "shot_type": "CHI TIẾT ĐẠO CỤ / MOTIF",
+    "transition_in": "mờ dần fade"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC13-SHOT04",
+    "scene": 13,
+    "shot": 4,
+    "vo": [
+      "VO-065"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "vì lúc ấy tôi nghĩ lão gàn. Mãi sau này tôi mới hiểu, câu khuyên của tôi nghe hợp lý lắm, nhưng là hợp lý theo kiểu người chưa từng phải giữ hộ tương lai cho ai bao giờ.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "cắt lát WindowSlice/hlslice (đoạn hài/chia khung)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC14-SHOT01",
+    "scene": 14,
+    "shot": 1,
+    "vo": [
+      "VO-066"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 34,
+    "est_sec": 10.14,
+    "dialogue": "Ai khen vườn đẹp thì lão cũng cười mà bảo: vườn của con tôi đấy, tôi chỉ trông hộ thôi. Tôi hỏi: trông hộ mà sao cụ chăm kỹ hơn vườn của mình thế?",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ chồng dissolve"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC14-SHOT02",
+    "scene": 14,
+    "shot": 2,
+    "vo": [
+      "VO-067",
+      "VO-068"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 41,
+    "est_sec": 12.23,
+    "dialogue": "Của nó nên càng phải chăm kỹ hơn ông ạ. Nó về mà thấy vườn hoang thì nó buồn, tôi không đành đâu. Luống rau thì thẳng, bờ cỏ thì sạch, cây nào cũng được lão chăm đến nơi đến chốn.",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "gạt theo eyeline smoothleft/right"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC14-SHOT03",
+    "scene": 14,
+    "shot": 3,
+    "vo": [
+      "VO-068",
+      "VO-069",
+      "VO-070"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Lão Hạc (224)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "Tôi hỏi: cụ mệt không, nghỉ tay một lúc đi đã? Nghỉ thì cỏ nó lên mất ông ạ. Tôi làm chậm thôi, nhưng ngày nào cũng làm, thế là vườn nó xanh. Ba sào vườn xanh tốt dần lên,",
+    "shot_type": "CHI TIẾT ĐẠO CỤ / MOTIF",
+    "transition_in": "phóng xuyên CrossZoom/zoomin"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC14-SHOT04",
+    "scene": 14,
+    "shot": 4,
+    "vo": [
+      "VO-070"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 34,
+    "est_sec": 10.14,
+    "dialogue": "còn người trông vườn thì gầy đi từng mùa. Lúc ấy tôi còn nghĩ lão gàn, vậy mà cả làng đều biết: trông hộ mà chăm hơn của mình, chỉ có lão Hạc thôi.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "gạt chéo diagtl/diagbr"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC15-SHOT01",
+    "scene": 15,
+    "shot": 1,
+    "vo": [
+      "VO-071",
+      "VO-072"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 36,
+    "est_sec": 10.74,
+    "dialogue": "Mùa gặt, chủ ruộng đãi thợ bữa cơm có cá kho. Lão ăn một nửa, còn một nửa thì gói vào lá chuối, cất kỹ trong tay nải như cất của quý vậy. Người ta trêu:",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "khép/mở vòng circleopen (chỉ khi có trăng/đèn/cửa/motif tròn, nếu không đổi dissolve)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC15-SHOT02",
+    "scene": 15,
+    "shot": 2,
+    "vo": [
+      "VO-072",
+      "VO-073"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 38,
+    "est_sec": 11.34,
+    "dialogue": "cụ để dành cho ai mà kỹ thế hả cụ? Lão cười: để dành cho cậu ở nhà chứ ai, cậu trông nhà cả ngày cơ mà. Tôi hỏi: cậu trông nhà thế có lương không hả cụ?",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "cắt khớp đạo cụ match-cut"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC15-SHOT03",
+    "scene": 15,
+    "shot": 3,
+    "vo": [
+      "VO-073",
+      "VO-074"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Lão Hạc (224)"
+    ],
+    "words": 35,
+    "est_sec": 10.44,
+    "dialogue": "Lão đáp tỉnh bơ: lương trả bằng cơm ông ạ, không thiếu một bữa nào đâu. Cậu nó làm việc của cậu, tôi làm việc của tôi. Thế là sòng phẳng rồi, ông giáo nhỉ?",
+    "shot_type": "CHI TIẾT ĐẠO CỤ / MOTIF",
+    "transition_in": "trượt ô truyện slideleft"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC15-SHOT04",
+    "scene": 15,
+    "shot": 4,
+    "vo": [
+      "VO-075"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 36,
+    "est_sec": 10.74,
+    "dialogue": "Cả sân cười, tôi cũng cười theo mà chưa hiểu gì cả. Lá chuối xanh, đầu cá nhỏ, cậu Vàng chờ ở cổng: hạnh phúc của nhà lão, gói lại chỉ vừa một bàn tay thôi.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "tối dần fadeblack (đoạn bi)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC16-SHOT01",
+    "scene": 16,
+    "shot": 1,
+    "vo": [
+      "VO-076"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "Đêm trăng sáng, lão ngồi ngoài sân kể chuyện cho cậu nghe. Chuyện con trai hồi nhỏ, chuyện vườn ba sào, rồi chuyện mai mốt cưới vợ cho nó, kể chậm rãi như kể cho một người bạn già vậy.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ dần fade"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC16-SHOT02",
+    "scene": 16,
+    "shot": 2,
+    "vo": [
+      "VO-077",
+      "VO-078"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Lão Hạc (224)"
+    ],
+    "words": 44,
+    "est_sec": 13.13,
+    "dialogue": "Cậu nằm nghe, tai vểnh lên, mắt nhìn lão không chớp. Tôi nghe qua hàng rào mà không dám lên tiếng, sợ làm vỡ buổi trò chuyện của hai người bạn già ấy. Mai mốt nó về, cậu còn nhớ nó không hả cậu?",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "cắt lát WindowSlice/hlslice (đoạn hài/chia khung)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC16-SHOT03",
+    "scene": 16,
+    "shot": 3,
+    "vo": [
+      "VO-078",
+      "VO-079"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 44,
+    "est_sec": 13.13,
+    "dialogue": "Cậu phải ngoan nhé, đừng sủa nó đấy. Cậu vẫy đuôi, thế là lão cười như vừa được trả lời thật vậy. Đêm trăng, một người một cậu ngồi cạnh nhau, không ai nói gì nhiều mà như đã kể hết chuyện đời rồi.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC17-SHOT01",
+    "scene": 17,
+    "shot": 1,
+    "vo": [
+      "VO-080"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 37,
+    "est_sec": 11.04,
+    "dialogue": "Hàng xóm sang nhờ: cụ cho cậu trông nhà hộ cháu một buổi được không ạ? Cậu nghe thế thì nhìn lão ngay, chờ lão gật đầu rồi mới đứng dậy, chứ không tự ý đi đâu.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "gạt theo eyeline smoothleft/right"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC17-SHOT02",
+    "scene": 17,
+    "shot": 2,
+    "vo": [
+      "VO-081",
+      "VO-082"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 35,
+    "est_sec": 10.44,
+    "dialogue": "Sang trông nhà người ta thì phải ngoan nhé cậu. Trông cho kỹ vào, đừng để ai lấy mất thứ gì đấy. Tôi hỏi: cậu đi làm thuê cũng phải xin phép nữa à cụ?",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "phóng xuyên CrossZoom/zoomin"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC17-SHOT03",
+    "scene": 17,
+    "shot": 3,
+    "vo": [
+      "VO-082",
+      "VO-083"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Hàng xóm (nam đại diện, chờ cast)"
+    ],
+    "words": 38,
+    "est_sec": 11.34,
+    "dialogue": "Lão đáp: cậu có chủ cơ mà, đi đâu cũng phải thưa chứ ông giáo. Cụ ơi, mai cậu có sang trông nữa không ạ? Nhà cháu quen có cậu rồi, vắng cậu là không yên tâm đâu.",
+    "shot_type": "CHI TIẾT ĐẠO CỤ / MOTIF",
+    "transition_in": "gạt chéo diagtl/diagbr"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC17-SHOT04",
+    "scene": 17,
+    "shot": 4,
+    "vo": [
+      "VO-084"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 35,
+    "est_sec": 10.44,
+    "dialogue": "Lão bảo: phải hỏi cậu đã, cậu gật thì mới đi được. Tối cậu về, được thưởng miếng cá kho, đúng kiểu nhân viên an ninh nhận lương, cả xóm đều công nhận hẳn hoi.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "khép/mở vòng circleopen (chỉ khi có trăng/đèn/cửa/motif tròn, nếu không đổi dissolve)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC18-SHOT01",
+    "scene": 18,
+    "shot": 1,
+    "vo": [
+      "VO-085"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "Binh Tư ở cuối xóm, người to khỏe, tiếng nói vang như chuông. Làng đồn anh ta hay lấy vặt của người ta, nên lão Hạc không ưa, còn cậu Vàng thì xét duyệt anh ta kỹ nhất xóm.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "cắt khớp đạo cụ match-cut"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC18-SHOT02",
+    "scene": 18,
+    "shot": 2,
+    "vo": [
+      "VO-086",
+      "VO-087"
+    ],
+    "speakers": [
+      "Binh Tư (245)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 46,
+    "est_sec": 13.73,
+    "dialogue": "Cậu nhà cụ xét duyệt khách kỹ thật đấy! Tôi đứng đây từ nãy mà cậu vẫn chưa cho qua cổng ông giáo ạ. Lão đáp nhạt: cậu trông nhà quen rồi, anh thông cảm nhé. Binh Tư hỏi: thế cụ không cho tôi vào à?",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "trượt ô truyện slideleft"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC18-SHOT03",
+    "scene": 18,
+    "shot": 3,
+    "vo": [
+      "VO-087",
+      "VO-088"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "Lão bảo: anh cứ vào, còn cậu sủa là việc của cậu cơ mà. Sau tôi hỏi lão: sao cụ không ưa anh Binh Tư thế? Lão đáp: anh ta hay lấy vặt của người ta, tay chân không sạch,",
+    "shot_type": "CHI TIẾT ĐẠO CỤ / MOTIF",
+    "transition_in": "tối dần fadeblack (đoạn bi)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC18-SHOT04",
+    "scene": 18,
+    "shot": 4,
+    "vo": [
+      "VO-088",
+      "VO-089"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 45,
+    "est_sec": 13.43,
+    "dialogue": "cậu sủa là cậu ngửi thấy điều không ngay đấy. Hai người hai nếp sống, khó mà thân nhau được. Gặp cậu Vàng, người láu cá đến mấy cũng phải đi đứng cho đàng hoàng, không thì bị xét duyệt từ đầu đến chân ngay.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ dần fade"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC19-SHOT01",
+    "scene": 19,
+    "shot": 1,
+    "vo": [
+      "VO-090",
+      "VO-091"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Hàng xóm (nam đại diện, chờ cast)"
+    ],
+    "words": 41,
+    "est_sec": 12.23,
+    "dialogue": "Sáng ấy gà nhà ai lạc vào vườn, cậu Vàng sủa vang cả xóm. Lão chạy ra dỗ: thôi nào cậu, gà người ta lạc vào thôi mà, đừng làm cả xóm giật mình chứ. Cụ giữ cậu kỹ vào nhé,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "cắt lát WindowSlice/hlslice (đoạn hài/chia khung)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC19-SHOT02",
+    "scene": 19,
+    "shot": 2,
+    "vo": [
+      "VO-091",
+      "VO-092"
+    ],
+    "speakers": [
+      "Hàng xóm (nam đại diện, chờ cast)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "cả xóm giật mình hết cả rồi! Mà nói thật, cậu trông vườn giỏi thật đấy cụ ạ. Tôi hỏi: giỏi thế sao các bác còn kêu? Hàng xóm đáp: kêu vì giật mình, còn khen vì yên tâm,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ chồng dissolve"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC19-SHOT03",
+    "scene": 19,
+    "shot": 3,
+    "vo": [
+      "VO-092",
+      "VO-093"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 45,
+    "est_sec": 13.43,
+    "dialogue": "hai việc khác nhau mà ông giáo. Vừa phàn nàn vừa công nhận, nhân viên an ninh của xóm được cả xóm nể như thế đấy. Cậu không chỉ trông một nhà đâu, cậu trông luôn giấc ngủ của mấy nhà bên cạnh cơ mà.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "gạt theo eyeline smoothleft/right"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC20-SHOT01",
+    "scene": 20,
+    "shot": 1,
+    "vo": [
+      "VO-094"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "Đầu ngõ, người làng bàn tán: thương cậu hơn người, giữ tiền cho đứa con xa tít, không biết còn hay mất ra sao mà giữ làm gì. Lão đi qua nghe hết, vậy mà không cãi một câu,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "phóng xuyên CrossZoom/zoomin"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC20-SHOT02",
+    "scene": 20,
+    "shot": 2,
+    "vo": [
+      "VO-094",
+      "VO-095",
+      "VO-096"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 41,
+    "est_sec": 12.23,
+    "dialogue": "chỉ dắt cậu đi thẳng. Tôi hỏi khẽ: cụ không giận à? Lão đáp: giận thì cậu buồn theo sau, thôi ông giáo ạ, giận làm gì cho mệt. Cuối đám bàn tán, người gạ mua vườn đứng nghe từ nãy,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "gạt chéo diagtl/diagbr"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC20-SHOT03",
+    "scene": 20,
+    "shot": 3,
+    "vo": [
+      "VO-096",
+      "VO-097"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Người gạ mua vườn (nam, chờ cast)"
+    ],
+    "words": 41,
+    "est_sec": 12.23,
+    "dialogue": "mắt cứ nhìn về phía vườn nhà lão. Hắn hỏi nhỏ một câu mà lúc ấy không ai để ý. Vườn nhà cụ ấy mấy sào nhỉ các bác? Đất ấy mà bán đi thì cũng được khối tiền đấy chứ.",
+    "shot_type": "CHI TIẾT ĐẠO CỤ / MOTIF",
+    "transition_in": "khép/mở vòng circleopen (chỉ khi có trăng/đèn/cửa/motif tròn, nếu không đổi dissolve)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC20-SHOT04",
+    "scene": 20,
+    "shot": 4,
+    "vo": [
+      "VO-098"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 44,
+    "est_sec": 13.13,
+    "dialogue": "Không ai trả lời hắn cả. Lão dắt cậu đi thẳng, không ngoái lại lần nào. Đầu ngõ người ta bàn tán nhanh hơn gió, chỉ có lão là chậm, chậm đến mức không nghe thấy mình đã thành câu chuyện của cả làng.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "cắt khớp đạo cụ match-cut"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC21-SHOT01",
+    "scene": 21,
+    "shot": 1,
+    "vo": [
+      "VO-099",
+      "VO-100"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Vợ ông giáo (128)"
+    ],
+    "words": 37,
+    "est_sec": 11.04,
+    "dialogue": "Vợ tôi hỏi: ông cười lão như thế, ông đã hiểu lão chưa? Tôi đáp: tôi cười trong bụng thôi, có nói ra đâu mà bà lo. Học trò trêu bạn khác mình thì ông mắng ngay.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "trượt ô truyện slideleft"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC21-SHOT02",
+    "scene": 21,
+    "shot": 2,
+    "vo": [
+      "VO-100",
+      "VO-101"
+    ],
+    "speakers": [
+      "Vợ ông giáo (128)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "Vậy mà về nhà, ông lại cười lão khác mình, ông thấy có được không? Tôi im luôn, câu ấy tôi không trả lời được đâu. Tôi cũng từng cười lão, cười rất duyên, rất thầy giáo nữa cơ.",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "tối dần fadeblack (đoạn bi)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC21-SHOT03",
+    "scene": 21,
+    "shot": 3,
+    "vo": [
+      "VO-102"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 35,
+    "est_sec": 10.44,
+    "dialogue": "Sau này nhớ lại, cái duyên ấy mới là thứ làm tôi xấu hổ nhất. Người ta khác mình một chút là mình cười, vậy mà mình lại tưởng mình hiểu đời hơn người ta.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ dần fade"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC22-SHOT01",
+    "scene": 22,
+    "shot": 1,
+    "vo": [
+      "VO-103",
+      "VO-104"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Lão Hạc (224)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "Chiều nào lão cũng chải lông, bắt rận cho cậu, chải kỹ như chải cho một đứa trẻ. Cậu ngửa bụng lim dim như khách quý, còn lão thì thủ thỉ dặn dò đủ điều. Mai mốt con tôi về,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "cắt lát WindowSlice/hlslice (đoạn hài/chia khung)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC22-SHOT02",
+    "scene": 22,
+    "shot": 2,
+    "vo": [
+      "VO-104",
+      "VO-105"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 41,
+    "est_sec": 12.23,
+    "dialogue": "cậu phải ngoan nhé. Đừng sủa nó, nó là chủ của cậu đấy, cậu nhớ chưa? Lão bảo: nó về thì nhà mình đông vui, tôi cưới vợ cho nó, rồi có cháu bế, cậu trông cháu, phân công rõ ràng.",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ chồng dissolve"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC22-SHOT03",
+    "scene": 22,
+    "shot": 3,
+    "vo": [
+      "VO-105",
+      "VO-106"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "Trong tưởng tượng của lão, cổng mở ra, bóng con trai đứng xa xa ngoài ngõ. Bên bếp, cô gái năm ấy lại gói khăn, lần này thì ngẩng lên cười. Nhưng tưởng tượng đẹp đến đâu thì sân",
+    "shot_type": "CHI TIẾT ĐẠO CỤ / MOTIF",
+    "transition_in": "gạt theo eyeline smoothleft/right"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC22-SHOT04",
+    "scene": 22,
+    "shot": 4,
+    "vo": [
+      "VO-106",
+      "VO-107"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 41,
+    "est_sec": 12.23,
+    "dialogue": "nhà lão vẫn chỉ có lão và cậu thôi, không có ai khác đâu. Tôi từng nghĩ lão gàn. Giờ nghĩ lại, tôi chỉ thấy một người cha đang tự ru mình bằng những điều chưa biết có đến hay không.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "phóng xuyên CrossZoom/zoomin"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC23-SHOT01",
+    "scene": 23,
+    "shot": 1,
+    "vo": [
+      "VO-108"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "Ngày giỗ vợ, lão làm mâm cơm đơn sơ, thắp nén hương rồi ngồi lặng rất lâu. Cậu Vàng nằm dưới hiên, hôm ấy không sủa một tiếng nào, như cũng biết nhà đang có người vắng mặt vậy.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "gạt chéo diagtl/diagbr"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC23-SHOT02",
+    "scene": 23,
+    "shot": 2,
+    "vo": [
+      "VO-109",
+      "VO-110"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "Tôi sang thắp hương, hỏi khẽ: cụ nhớ bà lắm à? Lão đáp: nhớ chứ ông giáo, nhà vắng từ ngày bà ấy đi cơ mà. Tôi hỏi: rồi con cụ đi nữa, nhà càng vắng thêm phải không ạ?",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "khép/mở vòng circleopen (chỉ khi có trăng/đèn/cửa/motif tròn, nếu không đổi dissolve)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC23-SHOT03",
+    "scene": 23,
+    "shot": 3,
+    "vo": [
+      "VO-110",
+      "VO-111"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 45,
+    "est_sec": 13.43,
+    "dialogue": "Lão bảo: may mà còn cậu, cậu giữ nhà, giữ cả tôi nữa đấy. Có những nỗi nhớ, hỏi thêm chỉ làm người ta đau thêm thôi. Hôm ấy tôi ngồi cạnh lão một lúc, không khuyên gì cả, chỉ ngồi yên như cậu vậy.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "cắt khớp đạo cụ match-cut"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC24-SHOT01",
+    "scene": 24,
+    "shot": 1,
+    "vo": [
+      "VO-112",
+      "VO-113"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 45,
+    "est_sec": 13.43,
+    "dialogue": "Lão hỏi người đưa thư: hôm nay có thư của con tôi không hả chú? Người đưa thư lắc đầu rồi đi tiếp sang nhà khác, còn lão thì vẫn ngồi lại đầu ngõ với cậu. Cậu ngồi cạnh lão, cũng ngóng theo con đường,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "trượt ô truyện slideleft"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC24-SHOT02",
+    "scene": 24,
+    "shot": 2,
+    "vo": [
+      "VO-113",
+      "VO-114"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 41,
+    "est_sec": 12.23,
+    "dialogue": "tai vểnh lên như đang chờ thật vậy. Lão cười trừ: chắc thư lạc đường thôi, mai nó đến ấy mà. Tôi hỏi: mai nào hả cụ, mai nào thì thư đến? Lão đáp: mai nào cũng được ông giáo ạ,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "tối dần fadeblack (đoạn bi)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC24-SHOT03",
+    "scene": 24,
+    "shot": 3,
+    "vo": [
+      "VO-114",
+      "VO-115"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "miễn là nó đến thôi. Một năm bặt tin, chữ mai ấy nặng dần lên từng ngày. Ngóng thư đầu ngõ, lão nhìn con đường dài hơn nhìn bát cơm, mà đường thì vẫn trống, còn cơm thì nguội dần.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ dần fade"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC25-SHOT01",
+    "scene": 25,
+    "shot": 1,
+    "vo": [
+      "VO-116",
+      "VO-117"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Vợ ông giáo (128)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "Tối về tôi kể vợ nghe chuyện cậu Vàng cả xóm đều nể. Vợ tôi cười một lúc, rồi bỗng trầm xuống, hỏi một câu làm tôi khựng lại. Nhà lão túng dần như thế, ông không thấy sao?",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "cắt lát WindowSlice/hlslice (đoạn hài/chia khung)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC25-SHOT02",
+    "scene": 25,
+    "shot": 2,
+    "vo": [
+      "VO-117",
+      "VO-118"
+    ],
+    "speakers": [
+      "Vợ ông giáo (128)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 43,
+    "est_sec": 12.83,
+    "dialogue": "Cậu giỏi thế thì lão càng không nỡ xa cậu đâu, ông ạ. Tôi hỏi: xa gì, lão với cậu ở với nhau mãi cơ mà? Bà đáp: túng đến mức phải chọn đấy ông, không phải cứ thương là giữ được đâu.",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ chồng dissolve"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC25-SHOT03",
+    "scene": 25,
+    "shot": 3,
+    "vo": [
+      "VO-119"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 37,
+    "est_sec": 11.04,
+    "dialogue": "Tôi hỏi: túng đến mức nào hả bà? Bà bảo: ông chờ mà xem, đừng cười lão nữa. Tôi im luôn, vì vợ tôi nhìn xa hơn tôi nhiều, xa đến mức tôi không dám nhìn theo.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "gạt theo eyeline smoothleft/right"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC26-SHOT01",
+    "scene": 26,
+    "shot": 1,
+    "vo": [
+      "VO-120",
+      "VO-121"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Lão Hạc (224)"
+    ],
+    "words": 37,
+    "est_sec": 11.04,
+    "dialogue": "Mưa dầm mấy ngày, vườn ngập, đường làng lầy lội. Lão đội nón rách ra khơi rãnh nước cho luống rau, còn cậu Vàng thì đứng dưới hiên nhìn, không dám xuống bùn đâu. Cậu sợ bẩn,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "phóng xuyên CrossZoom/zoomin"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC26-SHOT02",
+    "scene": 26,
+    "shot": 2,
+    "vo": [
+      "VO-121",
+      "VO-122"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 43,
+    "est_sec": 12.83,
+    "dialogue": "còn tôi thì sợ vườn hỏng. Mỗi người sợ một thứ, thế là huề nhé cậu. Tôi hỏi: cụ ướt hết rồi, vào nhà đi đã chứ? Lão đáp: vườn của con tôi, hỏng một luống tôi cũng xót lắm ông giáo ạ.",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "gạt chéo diagtl/diagbr"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC26-SHOT03",
+    "scene": 26,
+    "shot": 3,
+    "vo": [
+      "VO-123"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 35,
+    "est_sec": 10.44,
+    "dialogue": "Mái nhà dột, lão lấy chậu hứng nước, vậy mà vẫn lo vườn trước, lo cậu ướt trước khi lo mình lạnh. Thứ tự ưu tiên trong nhà ấy, chưa bao giờ thay đổi cả.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "khép/mở vòng circleopen (chỉ khi có trăng/đèn/cửa/motif tròn, nếu không đổi dissolve)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC27-SHOT01",
+    "scene": 27,
+    "shot": 1,
+    "vo": [
+      "VO-124",
+      "VO-125"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 45,
+    "est_sec": 13.43,
+    "dialogue": "Mùa màng thất bát, việc thuê thưa dần theo mưa nắng. Lão chờ cả buổi đầu làng mà chẳng ai gọi, người ta đi qua chỉ gật đầu chào rồi đi tiếp thôi. Tôi hỏi: hôm nay không có việc à cụ? Lão cười hiền:",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "cắt khớp đạo cụ match-cut"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC27-SHOT02",
+    "scene": 27,
+    "shot": 2,
+    "vo": [
+      "VO-125",
+      "VO-126"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 44,
+    "est_sec": 13.13,
+    "dialogue": "không việc thì về trông cậu, cậu lại trông tôi, phân công rõ ràng mà ông giáo. Về nhà, lão vẫn xới hai suất cơm như mọi ngày, không bớt đi suất nào cả. Suất của cậu Vàng thì không bao giờ bị cắt,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "trượt ô truyện slideleft"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC27-SHOT03",
+    "scene": 27,
+    "shot": 3,
+    "vo": [
+      "VO-126",
+      "VO-127"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "dù việc thuê có thưa đến đâu đi nữa. Việc thuê thưa dần, tiếng gọi lão ngoài ngõ cũng thưa theo. Chỉ có hai suất cơm trong nhà lão là vẫn đủ, đủ một cách bướng bỉnh đến xót lòng.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "tối dần fadeblack (đoạn bi)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC28-SHOT01",
+    "scene": 28,
+    "shot": 1,
+    "vo": [
+      "VO-128",
+      "VO-129"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 41,
+    "est_sec": 12.23,
+    "dialogue": "Nhà tôi cũng túng, gạo chỉ còn ở đáy thùng thôi. Vợ tôi vét gạo nấu cháo loãng cho hai vợ chồng, tiếng muỗng cạo nghe khô khốc đến khó chịu. Tôi nói: mai tôi sang khuyên lão tiêu bớt tiền",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ dần fade"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC28-SHOT02",
+    "scene": 28,
+    "shot": 2,
+    "vo": [
+      "VO-129",
+      "VO-130"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Vợ ông giáo (128)"
+    ],
+    "words": 38,
+    "est_sec": 11.34,
+    "dialogue": "dành dụm đi, giữ mãi thế khổ lắm. Vợ tôi đáp ngay: ông khuyên người ta, thế nhà mình đã lo xong chưa hả ông? Ông sang thì mang bát cháo sang nhé. Đừng mang lời khuyên suông,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "cắt lát WindowSlice/hlslice (đoạn hài/chia khung)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC28-SHOT03",
+    "scene": 28,
+    "shot": 3,
+    "vo": [
+      "VO-130",
+      "VO-131"
+    ],
+    "speakers": [
+      "Vợ ông giáo (128)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 45,
+    "est_sec": 13.43,
+    "dialogue": "lời khuyên không ăn được đâu ông ạ. Câu hỏi ấy theo tôi sang tận nhà lão, theo cả vào giấc ngủ. Gạo chạm đáy thùng rồi mà lão vẫn chia phần cho cậu trước, như một thói quen không được phép nghèo theo vậy.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC29-SHOT01",
+    "scene": 29,
+    "shot": 1,
+    "vo": [
+      "VO-132",
+      "VO-133"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 46,
+    "est_sec": 13.73,
+    "dialogue": "Tôi sang nhà lão, nói một hơi: cụ cứ tiêu tiền của con đi, con cụ về thấy cụ khỏe là mừng rồi, tiền bạc tính sau cũng được cơ mà. Tôi nói nhanh lắm, nhanh như sợ lão kịp từ chối vậy. Lão không cãi,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "gạt theo eyeline smoothleft/right"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC29-SHOT02",
+    "scene": 29,
+    "shot": 2,
+    "vo": [
+      "VO-133",
+      "VO-134",
+      "VO-135"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 45,
+    "est_sec": 13.43,
+    "dialogue": "chỉ vuốt đầu cậu Vàng chậm rãi. Rồi lão đáp khẽ: ông giáo nói nghe dễ lắm. Tôi hỏi: dễ ở chỗ nào hả cụ? Lão bảo: dễ vì tiền ấy không phải của ông, nên ông nói mới nhẹ như thế. Tôi về nhà,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "phóng xuyên CrossZoom/zoomin"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC29-SHOT03",
+    "scene": 29,
+    "shot": 3,
+    "vo": [
+      "VO-135"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 48,
+    "est_sec": 14.32,
+    "dialogue": "câu ấy vướng trong đầu cả tối không gỡ ra được. Vợ hỏi: lão nói gì mà ông im thế? Tôi đáp: lão nói tiền không phải của tôi, bà ạ. Lời khuyên của tôi lúc ấy đúng hết, chỉ thiếu mỗi cái hiểu người đối diện thôi.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "gạt chéo diagtl/diagbr"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC30-SHOT01",
+    "scene": 30,
+    "shot": 1,
+    "vo": [
+      "VO-136",
+      "VO-137"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Vợ ông giáo (128)"
+    ],
+    "words": 43,
+    "est_sec": 12.83,
+    "dialogue": "Vợ hỏi: ông khuyên lão tiêu tiền của con thật à? Tôi gật đầu, bà lắc đầu ngay: tiền ấy là lời hứa của lão đấy ông ạ, không phải tiền tiêu đâu. Bắt lão tiêu là bắt lão thất hứa với con.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "khép/mở vòng circleopen (chỉ khi có trăng/đèn/cửa/motif tròn, nếu không đổi dissolve)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC30-SHOT02",
+    "scene": 30,
+    "shot": 2,
+    "vo": [
+      "VO-137",
+      "VO-138"
+    ],
+    "speakers": [
+      "Vợ ông giáo (128)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 35,
+    "est_sec": 10.44,
+    "dialogue": "Khổ mà giữ được lời hứa thì lão còn chỗ bấu víu, ông hiểu không? Tôi cãi yếu ớt: nhưng lão khổ quá bà ạ. Bà đáp: mất chỗ bấu víu thì lão ngã mất,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "cắt khớp đạo cụ match-cut"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC30-SHOT03",
+    "scene": 30,
+    "shot": 3,
+    "vo": [
+      "VO-138",
+      "VO-139"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 41,
+    "est_sec": 12.23,
+    "dialogue": "ông đừng đẩy lão nữa nhé. Tiền ấy không phải tiền đâu. Đó là lời hứa lão tự ký với con mình, mỗi ngày đói là một lần lão không xé bỏ chữ ký ấy, dù đói đến đâu đi nữa.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "trượt ô truyện slideleft"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC31-SHOT01",
+    "scene": 31,
+    "shot": 1,
+    "vo": [
+      "VO-140",
+      "VO-141"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 44,
+    "est_sec": 13.13,
+    "dialogue": "Rồi lão ốm, sốt mấy ngày liền, người gầy rộc đi. Tôi đẩy cửa vào, hỏi: cậu sao thế, hôm nay không sủa à? Cậu dưới chõng nhìn tôi như xét duyệt, rồi lại nằm xuống, tai cụp hẳn. Tôi sờ trán lão, hỏi:",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "tối dần fadeblack (đoạn bi)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC31-SHOT02",
+    "scene": 31,
+    "shot": 2,
+    "vo": [
+      "VO-141",
+      "VO-142"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 42,
+    "est_sec": 12.53,
+    "dialogue": "cụ sốt từ bao giờ thế hả cụ? Lão yếu quá, chỉ lắc đầu không nói nổi, còn cậu thì nằm im không vẫy đuôi nữa. Phân công mới trong nhà lão là thế này: cậu giữ yên, còn lão giữ sức.",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ dần fade"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC31-SHOT03",
+    "scene": 31,
+    "shot": 3,
+    "vo": [
+      "VO-142",
+      "VO-143"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 47,
+    "est_sec": 14.02,
+    "dialogue": "Nhà yên đến mức nghe rõ tiếng gió qua hàng rào, yên một cách đáng lo lắm. Lão ốm, cậu nằm im giữ yên cả căn nhà. Tôi đứng ở cửa nhìn vào mà không dám bước mạnh, sợ tiếng chân mình cũng làm lão mệt thêm.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "cắt lát WindowSlice/hlslice (đoạn hài/chia khung)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC32-SHOT01",
+    "scene": 32,
+    "shot": 1,
+    "vo": [
+      "VO-144",
+      "VO-145"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Lão Hạc (224)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "Tôi bưng cháo sang thăm, hỏi: cụ ốm sao không nhắn tôi một tiếng? Ăn ít cháo cho nóng đi cụ, cháo vợ tôi nấu đấy, bà dặn tôi đi khéo kẻo đổ. Ốm xoàng thôi ông giáo ạ,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ chồng dissolve"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC32-SHOT02",
+    "scene": 32,
+    "shot": 2,
+    "vo": [
+      "VO-145",
+      "VO-146",
+      "VO-147"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 44,
+    "est_sec": 13.13,
+    "dialogue": "tôi không dám làm phiền ông bà đâu. Nhà ông cũng chẳng dư dả gì cơ mà. Tôi bảo: cụ cứ ăn đi, thiếu thì sang lấy thêm nhé, đừng ngại. Lão đáp: tôi tự lo được, ông yên tâm đi. Tay lão run,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "gạt theo eyeline smoothleft/right"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC32-SHOT03",
+    "scene": 32,
+    "shot": 3,
+    "vo": [
+      "VO-147"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 45,
+    "est_sec": 13.43,
+    "dialogue": "bát cháo sóng sánh mãi không yên. Vậy mà giọng nói tự lo được thì không run chút nào, cứng đến mức tôi nghe mà lạnh cả người. Tiền thì vơi, người thì ốm, tôi tự hỏi lão sẽ cắt suất của ai trước đây.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "phóng xuyên CrossZoom/zoomin"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC33-SHOT01",
+    "scene": 33,
+    "shot": 1,
+    "vo": [
+      "VO-148"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 44,
+    "est_sec": 13.13,
+    "dialogue": "Hàng xóm mang thuốc lá sang, dặn: cụ sắc uống cho khỏe nhé, cậu còn chờ cụ xới cơm, cụ ốm lâu cậu buồn đấy. Người từng bàn tán đầu ngõ, nay lại mang thuốc sang, lòng tốt của làng vụng về mà thật.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "gạt chéo diagtl/diagbr"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC33-SHOT02",
+    "scene": 33,
+    "shot": 2,
+    "vo": [
+      "VO-149",
+      "VO-150"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Lão Hạc (224)"
+    ],
+    "words": 47,
+    "est_sec": 14.02,
+    "dialogue": "Lão sắc thuốc, mùi đắng lan khắp gian nhà nhỏ. Cậu nằm cạnh bếp hắt hơi vì mùi thuốc, lão cười yếu ớt mà trêu cậu. Cậu cũng ốm theo tôi à? Thôi nằm yên đi nhé, tôi sắc xong rồi xới cơm cho cậu ngay đây.",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "khép/mở vòng circleopen (chỉ khi có trăng/đèn/cửa/motif tròn, nếu không đổi dissolve)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC33-SHOT03",
+    "scene": 33,
+    "shot": 3,
+    "vo": [
+      "VO-151"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 45,
+    "est_sec": 13.43,
+    "dialogue": "Tôi hỏi: cụ uống thuốc chưa hả cụ? Lão đáp: uống rồi ông ạ, giờ xới cơm cho cậu trước đã. Người ốm thì lo cho cậu ăn, còn cậu thì lo cho người ốm ngủ yên, phân công vẫn rõ ràng như ngày nào.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "cắt khớp đạo cụ match-cut"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC34-SHOT01",
+    "scene": 34,
+    "shot": 1,
+    "vo": [
+      "VO-152",
+      "VO-153"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 44,
+    "est_sec": 13.13,
+    "dialogue": "Bát cháo ấy, lão ăn một nửa, còn một nửa thì cho cậu Vàng. Lão trút chậm lắm, như sợ phần của cậu vơi đi một thìa vậy. Tôi hỏi: cụ ăn nửa bát thế này thì lấy sức đâu mà khỏe hả cụ?",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "trượt ô truyện slideleft"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC34-SHOT02",
+    "scene": 34,
+    "shot": 2,
+    "vo": [
+      "VO-153",
+      "VO-154"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "Lão đáp: cậu ăn nửa thì cậu mới trông nhà được ông ạ, cậu đói thì nhà ai trông. Cậu ăn chậm, thỉnh thoảng lại ngước lên nhìn lão, như kiểm tra xem lão có ăn phần của mình không.",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "tối dần fadeblack (đoạn bi)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC34-SHOT03",
+    "scene": 34,
+    "shot": 3,
+    "vo": [
+      "VO-154",
+      "VO-155"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 47,
+    "est_sec": 14.02,
+    "dialogue": "Mọi câu đùa trong đầu tôi tự tắt hết, tắt không cần ai bảo cả. Hai suất sòng phẳng, đến lúc ốm vẫn sòng phẳng như thế đấy. Bát cháo chia đôi, phần nào cũng ít, nhưng cách lão chia thì chưa bao giờ ít đi đâu.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ dần fade"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC35-SHOT01",
+    "scene": 35,
+    "shot": 1,
+    "vo": [
+      "VO-156",
+      "VO-157"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Người gạ mua vườn (nam, chờ cast)"
+    ],
+    "words": 45,
+    "est_sec": 13.43,
+    "dialogue": "Hàng xóm sang thăm, người mang củ khoai, người mang mớ rau. Vậy mà cuối hiên, người gạ vườn cũng đứng đó, tay không, rồi buông một câu nghe rất thực tế. Cụ bán bớt vườn đi mà dưỡng bệnh chứ. Giữ vườn làm gì,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "cắt lát WindowSlice/hlslice (đoạn hài/chia khung)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC35-SHOT02",
+    "scene": 35,
+    "shot": 2,
+    "vo": [
+      "VO-157",
+      "VO-158",
+      "VO-159"
+    ],
+    "speakers": [
+      "Người gạ mua vườn (nam, chờ cast)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 46,
+    "est_sec": 13.73,
+    "dialogue": "sức khỏe mới là quan trọng, cụ nhỉ? Hàng xóm nhìn nhau, không ai nói thêm câu nào. Lão lắc đầu ngay: vườn của con tôi, không bán được đâu anh ạ. Con cụ có về đâu mà giữ hả cụ? Nó đi mấy năm rồi,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ chồng dissolve"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC35-SHOT03",
+    "scene": 35,
+    "shot": 3,
+    "vo": [
+      "VO-159",
+      "VO-160"
+    ],
+    "speakers": [
+      "Người gạ mua vườn (nam, chờ cast)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 43,
+    "est_sec": 12.83,
+    "dialogue": "thư cũng bặt luôn rồi còn gì nữa. Lão đáp: nó về hay không thì vườn vẫn là của nó, anh ạ. Mọi người về hết, bệnh ở lại, mà lời hứa cũng ở lại, ở lại dai hơn cả bệnh nữa cơ.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "gạt theo eyeline smoothleft/right"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC36-SHOT01",
+    "scene": 36,
+    "shot": 1,
+    "vo": [
+      "VO-161",
+      "VO-162"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Lão Hạc (224)"
+    ],
+    "words": 45,
+    "est_sec": 13.43,
+    "dialogue": "Có người gạ mua vườn, nói ngọt như môi giới. Hắn bảo: bán vườn đi sống nhàn, tuổi cụ còn lo gì nữa, tôi trả cao hơn hôm qua, cụ nghĩ lại đi nhé. Bán vườn rồi thì con tôi về ở đâu hả anh?",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "phóng xuyên CrossZoom/zoomin"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC36-SHOT02",
+    "scene": 36,
+    "shot": 2,
+    "vo": [
+      "VO-162",
+      "VO-163",
+      "VO-164"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "Người gạ mua vườn (nam, chờ cast)"
+    ],
+    "words": 43,
+    "est_sec": 12.83,
+    "dialogue": "Anh nói tôi nghe xem nào. Lúc ấy tính sau cụ ạ, cụ cứ sướng trước đã chứ. Tiền cầm trong tay mới chắc, vườn để đó có ăn được đâu. Bán vườn là bán chỗ con tôi quay về đấy anh ạ.",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "gạt chéo diagtl/diagbr"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC36-SHOT03",
+    "scene": 36,
+    "shot": 3,
+    "vo": [
+      "VO-164",
+      "VO-165"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 44,
+    "est_sec": 13.13,
+    "dialogue": "Tôi không bán đâu, anh về đi nhé. Cậu Vàng đứng cạnh lão, cùng nhìn ra cổng, không sủa một tiếng nào. Người gạ về tay không, cổng nhà lão đóng lại yên tĩnh, yên như đóng một cánh cửa trong lòng mình vậy.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "khép/mở vòng circleopen (chỉ khi có trăng/đèn/cửa/motif tròn, nếu không đổi dissolve)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC37-SHOT01",
+    "scene": 37,
+    "shot": 1,
+    "vo": [
+      "VO-166",
+      "VO-167"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 43,
+    "est_sec": 12.83,
+    "dialogue": "Ốm nằm là không có tiền công, mà thứ gì cũng phải chi cả: thuốc men, gạo muối, dầu đèn, đồng nào cũng phải tính. Lão ăn vào tiền dành dụm của mình, từng đồng một, chậm rãi đến xót lòng. Tôi hỏi:",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "cắt khớp đạo cụ match-cut"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC37-SHOT02",
+    "scene": 37,
+    "shot": 2,
+    "vo": [
+      "VO-167",
+      "VO-168"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 50,
+    "est_sec": 14.92,
+    "dialogue": "tiền dành dụm còn nhiều không hả cụ? Lão đáp: còn đủ tính ông ạ, ông đừng lo cho tôi nhé. Mỗi đồng tiêu đi, lão lặng rất lâu, lặng như vừa tiễn một ngày sống của mình ra khỏi nhà. Còn tiền của con thì ở riêng một góc,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "trượt ô truyện slideleft"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC37-SHOT03",
+    "scene": 37,
+    "shot": 3,
+    "vo": [
+      "VO-168",
+      "VO-169"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 45,
+    "est_sec": 13.43,
+    "dialogue": "không ai được chạm vào, kể cả chính lão. Từng đồng một, lão gom như gom từng ngày còn lại. Tôi nhìn túi tiền vơi dần mà không dám hỏi thêm, vì hỏi nữa chỉ làm lão phải nói dối cho tôi yên tâm thôi.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "tối dần fadeblack (đoạn bi)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC38-SHOT01",
+    "scene": 38,
+    "shot": 1,
+    "vo": [
+      "VO-170",
+      "VO-171"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 46,
+    "est_sec": 13.73,
+    "dialogue": "Đêm ấy lão đếm xu dưới đèn dầu, tiếng xu chạm nhau khẽ lắm. Lão tính tiền ăn, tính tiền của con, rồi tính cả việc không muốn làm nhất, tính đi tính lại đến khuya. Cậu Vàng ngủ dưới chân lão, chẳng biết gì cả,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ dần fade"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC38-SHOT02",
+    "scene": 38,
+    "shot": 2,
+    "vo": [
+      "VO-171",
+      "VO-172"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 48,
+    "est_sec": 14.32,
+    "dialogue": "thỉnh thoảng còn vẫy đuôi trong mơ. Đếm xong, lão ngồi lặng, tay đặt lên đầu cậu rất lâu. Còn tôi thì ngủ say tới sáng, không biết đêm ấy lão đã quyết điều gì. Đêm tính toán ấy, lão quyết một điều mà tôi không ngờ tới,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "cắt lát WindowSlice/hlslice (đoạn hài/chia khung)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC38-SHOT03",
+    "scene": 38,
+    "shot": 3,
+    "vo": [
+      "VO-172",
+      "VO-173"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 43,
+    "est_sec": 12.83,
+    "dialogue": "quyết trong im lặng như mọi việc lão vẫn làm. Tiếng kim loại nhỏ xíu mà nghe như tiếng thời gian gõ cửa vậy. Lão đếm tiền, còn tôi nghĩ lão đang đếm sức mình, đếm xem còn đủ bao nhiêu ngày nữa.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC39-SHOT01",
+    "scene": 39,
+    "shot": 1,
+    "vo": [
+      "VO-174",
+      "VO-175"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "Tôi sợ nhất là ăn hết tiền của con ông giáo ạ. Tiền của nó, tôi chỉ giữ hộ thôi, không phải của tôi đâu. Tôi an ủi rất chung chung: con cụ về thấy cụ khỏe là mừng rồi,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "gạt theo eyeline smoothleft/right"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC39-SHOT02",
+    "scene": 39,
+    "shot": 2,
+    "vo": [
+      "VO-175",
+      "VO-176"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 38,
+    "est_sec": 11.34,
+    "dialogue": "tiền bạc có là bao đâu ạ. Lão đáp: nó về mà vườn mất, tiền hết, thì tôi không muốn thế đâu. Tôi hỏi: thế cụ định thế nào hả cụ? Lão bảo: tôi tính cách khác rồi,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "phóng xuyên CrossZoom/zoomin"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC39-SHOT03",
+    "scene": 39,
+    "shot": 3,
+    "vo": [
+      "VO-176",
+      "VO-177"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 32,
+    "est_sec": 9.55,
+    "dialogue": "để không phiền ai cả, ông yên tâm nhé. Tôi gật đầu, tưởng lão nghĩ ra cách làm thuê mới nào đó. Tôi hỏi: cách ấy có cần tôi giúp không ạ?",
+    "shot_type": "CHI TIẾT ĐẠO CỤ / MOTIF",
+    "transition_in": "gạt chéo diagtl/diagbr"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC39-SHOT04",
+    "scene": 39,
+    "shot": 4,
+    "vo": [
+      "VO-177"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 34,
+    "est_sec": 10.14,
+    "dialogue": "Lão đáp: không đâu, việc của tôi thì tôi tự lo. Điều lão sợ nhất không phải đói, lão sợ một ngày mình yếu lòng mà ăn hết phần tương lai của con thôi.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "khép/mở vòng circleopen (chỉ khi có trăng/đèn/cửa/motif tròn, nếu không đổi dissolve)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC40-SHOT01",
+    "scene": 40,
+    "shot": 1,
+    "vo": [
+      "VO-178",
+      "VO-179"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Vợ ông giáo (128)"
+    ],
+    "words": 41,
+    "est_sec": 12.23,
+    "dialogue": "Vợ tôi lấy áo cũ của tôi, sửa lại cho lão Hạc, may dưới đèn dầu rất kỹ. Tôi hỏi: lão có nhận không, lão tự trọng lắm đấy bà ạ. Ông cứ nói là áo thừa thôi, lão sẽ nhận.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "cắt khớp đạo cụ match-cut"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC40-SHOT02",
+    "scene": 40,
+    "shot": 2,
+    "vo": [
+      "VO-179",
+      "VO-180"
+    ],
+    "speakers": [
+      "Vợ ông giáo (128)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "Giúp người tự trọng thì phải khéo ông ạ, nói thẳng là người ta không nhận đâu. Tôi hỏi: nói dối thế có sao không hả bà? Bà đáp: dối để người ta đỡ tủi thì không sao đâu,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "trượt ô truyện slideleft"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC40-SHOT03",
+    "scene": 40,
+    "shot": 3,
+    "vo": [
+      "VO-180",
+      "VO-181"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "ông cứ mang sang đi nhé. Kim chỉ dưới đèn dầu, vợ tôi may từng mũi một. Tôi học bài học ấy từ vợ mình, học muộn lắm, muộn đến mức sau này nhớ lại vẫn thấy mình vụng về.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "tối dần fadeblack (đoạn bi)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC41-SHOT01",
+    "scene": 41,
+    "shot": 1,
+    "vo": [
+      "VO-182",
+      "VO-183"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 42,
+    "est_sec": 12.53,
+    "dialogue": "Tôi phải tính cách khác ông giáo ạ. Để tiền của con còn nguyên, mà không phiền ai cả, thế mới yên lòng được. Tôi hỏi: cách gì thế, cụ nói tôi nghe với được không? Lão đáp: chưa đến lúc đâu,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ dần fade"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC41-SHOT02",
+    "scene": 41,
+    "shot": 2,
+    "vo": [
+      "VO-183",
+      "VO-184",
+      "VO-185"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 37,
+    "est_sec": 11.04,
+    "dialogue": "ông yên tâm đi nhé. Tôi cười gượng: cụ yên tâm, còn tôi yên tâm sao được hả cụ? Lão rót nước mời tôi, tay không run chút nào, bình thản đến đáng sợ. Tôi hỏi dồn:",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "cắt lát WindowSlice/hlslice (đoạn hài/chia khung)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC41-SHOT03",
+    "scene": 41,
+    "shot": 3,
+    "vo": [
+      "VO-185"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 44,
+    "est_sec": 13.13,
+    "dialogue": "cụ giấu tôi chuyện gì phải không, cụ lặng thế tôi lo lắm đấy? Lão đáp: ông lo cho tôi, tôi biết mà, cảm ơn ông nhiều nhé. Bình thản của người đã quyết một điều gì đó, mà không ai được biết cả.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC42-SHOT01",
+    "scene": 42,
+    "shot": 1,
+    "vo": [
+      "VO-186",
+      "VO-187"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 44,
+    "est_sec": 13.13,
+    "dialogue": "Cậu gầy theo lão, cá kho thành chuyện xưa rồi. Lông cậu bớt óng, bước chân chậm hơn trước, vậy mà cậu không bỏ đi nhà khác xin ăn đâu. Tôi hỏi: nhà túng đến thế mà sao cậu vẫn không đi hả cụ?",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "gạt theo eyeline smoothleft/right"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC42-SHOT02",
+    "scene": 42,
+    "shot": 2,
+    "vo": [
+      "VO-187",
+      "VO-188"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Lão Hạc (224)"
+    ],
+    "words": 41,
+    "est_sec": 12.23,
+    "dialogue": "Lão đáp: cậu ở đây từ ngày con tôi đi cơ mà, cậu không đi đâu cả đâu ông ạ. Nhà túng đến đâu thì cậu vẫn ở. Cậu ở với tôi, tôi ở với cậu, thế thôi ông giáo ạ.",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "phóng xuyên CrossZoom/zoomin"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC42-SHOT03",
+    "scene": 42,
+    "shot": 3,
+    "vo": [
+      "VO-189"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "Trung thành của cậu làm lão đau lòng hơn cả cơn đói nữa. Ở lại bên một người nghèo, đó là lựa chọn trung thành nhất mà cậu có thể làm, và lão biết rõ điều ấy hơn ai hết.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "gạt chéo diagtl/diagbr"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC43-SHOT01",
+    "scene": 43,
+    "shot": 1,
+    "vo": [
+      "VO-190",
+      "VO-191"
+    ],
+    "speakers": [
+      "Học trò (238)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 35,
+    "est_sec": 10.44,
+    "dialogue": "Thầy ơi, sao cậu Vàng không sang lớp nữa hả thầy? Mấy hôm nay con không thấy cậu nằm phơi nắng nữa đâu. Tôi đáp: cậu mệt rồi, để cậu nghỉ ngơi nhé các em.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "khép/mở vòng circleopen (chỉ khi có trăng/đèn/cửa/motif tròn, nếu không đổi dissolve)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC43-SHOT02",
+    "scene": 43,
+    "shot": 2,
+    "vo": [
+      "VO-191",
+      "VO-192"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 37,
+    "est_sec": 11.04,
+    "dialogue": "Một đứa lại hỏi: cậu có ốm như lão Hạc không hả thầy? Tôi nhìn sang sân lão, không trả lời được ngay. Đứa hay hỏi lại hỏi tiếp: thầy mang cá cho cậu chưa hả thầy?",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "cắt khớp đạo cụ match-cut"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC43-SHOT03",
+    "scene": 43,
+    "shot": 3,
+    "vo": [
+      "VO-193"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 34,
+    "est_sec": 10.14,
+    "dialogue": "Tôi bảo: thầy mang rồi, các em học bài đi nhé. Câu hỏi của trẻ con trong veo lắm, vậy mà chạm đúng chỗ người lớn đang cố né, né mãi không được đâu.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "trượt ô truyện slideleft"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC44-SHOT01",
+    "scene": 44,
+    "shot": 1,
+    "vo": [
+      "VO-194",
+      "VO-195"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 42,
+    "est_sec": 12.53,
+    "dialogue": "Vợ gói mấy củ khoai, bảo tôi mang sang nhà lão. Bà dặn: dạo này lão Hạc lặng lắm đấy ông, ông để ý nhé, đừng có lơ là. Tôi hỏi: lặng là sao, lão vẫn chào tôi mỗi sáng cơ mà?",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "tối dần fadeblack (đoạn bi)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC44-SHOT02",
+    "scene": 44,
+    "shot": 2,
+    "vo": [
+      "VO-195",
+      "VO-196"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Vợ ông giáo (128)"
+    ],
+    "words": 41,
+    "est_sec": 12.23,
+    "dialogue": "Bà đáp: người quyết điều gì lớn thì thường lặng trước ông ạ, lặng khác hẳn ngày thường. Tôi thì không biết đâu, nhưng ông sang đi nhé, đừng hẹn mai nữa. Mai mãi rồi có ngày không kịp đâu ông.",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ dần fade"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC44-SHOT03",
+    "scene": 44,
+    "shot": 3,
+    "vo": [
+      "VO-197"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 34,
+    "est_sec": 10.14,
+    "dialogue": "Tôi cười xòa cho qua chuyện, bảo mai tôi sang sớm. Câu dặn ấy sau này ám tôi mãi, ám mỗi lần tôi nghe ai nói chữ mai một cách nhẹ nhàng như thế.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "cắt lát WindowSlice/hlslice (đoạn hài/chia khung)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC45-SHOT01",
+    "scene": 45,
+    "shot": 1,
+    "vo": [
+      "VO-198",
+      "VO-199"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 43,
+    "est_sec": 12.83,
+    "dialogue": "Sáng hôm sau, lão chải lông cho cậu kỹ hơn mọi ngày: tắm rửa, chải chuốt, vuốt ve từng chỗ lông rối. Cậu vẫy đuôi, tưởng ngày hội sắp đến thật vậy. Tôi hỏi: hôm nay cụ chăm cậu kỹ thế hả cụ?",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ chồng dissolve"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC45-SHOT02",
+    "scene": 45,
+    "shot": 2,
+    "vo": [
+      "VO-199",
+      "VO-200"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 38,
+    "est_sec": 11.34,
+    "dialogue": "Lão đáp: cậu đẹp thì ai cũng thương cậu ông ạ, thương cậu là tốt cho cậu mà. Người ta chỉ chăm kỹ như thế khi sắp chia tay thôi, tôi nghĩ thế mà không dám nói ra.",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "gạt theo eyeline smoothleft/right"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC45-SHOT03",
+    "scene": 45,
+    "shot": 3,
+    "vo": [
+      "VO-200",
+      "VO-201"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Người mua Cậu Vàng (nam, chờ cast)"
+    ],
+    "words": 41,
+    "est_sec": 12.23,
+    "dialogue": "Chiều ấy, người mua ghé cổng, đứng nhìn cậu rất lâu, lâu đến mức tôi thấy bất an. Nhà tôi sân rộng lắm cụ ạ, cậu về ở sẽ được ăn no, cụ yên tâm nhé. Tôi nuôi cậu tử tế,",
+    "shot_type": "CHI TIẾT ĐẠO CỤ / MOTIF",
+    "transition_in": "phóng xuyên CrossZoom/zoomin"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC45-SHOT04",
+    "scene": 45,
+    "shot": 4,
+    "vo": [
+      "VO-201",
+      "VO-202"
+    ],
+    "speakers": [
+      "Người mua Cậu Vàng (nam, chờ cast)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 37,
+    "est_sec": 11.04,
+    "dialogue": "không để cậu đói đâu. Lão gật đầu, tay vẫn vuốt lông cậu, không nói gì cả. Tôi đứng bên hàng rào nhìn sang, lòng ngờ ngợ không yên, mà chẳng biết ngờ điều gì mới đúng.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "gạt chéo diagtl/diagbr"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC46-SHOT01",
+    "scene": 46,
+    "shot": 1,
+    "vo": [
+      "VO-203",
+      "VO-204"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Người bán cá (229)"
+    ],
+    "words": 50,
+    "est_sec": 14.92,
+    "dialogue": "Sáng ấy lão ra chợ, người bán cá hỏi: hôm nay cậu được ăn sang à cụ? Lão cười, người bán gói cá vào lá chuối, buộc kỹ như mọi khi, còn dặn cầm chắc tay kẻo rơi. Cụ cầm chắc nhé, mang về cho cậu ăn nóng mới ngon.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "khép/mở vòng circleopen (chỉ khi có trăng/đèn/cửa/motif tròn, nếu không đổi dissolve)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC46-SHOT02",
+    "scene": 46,
+    "shot": 2,
+    "vo": [
+      "VO-204",
+      "VO-205"
+    ],
+    "speakers": [
+      "Người bán cá (229)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 43,
+    "est_sec": 12.83,
+    "dialogue": "Cậu chờ ở nhà lâu rồi đấy cụ ạ. Trưa ấy lão nấu bữa có cá, ngon hơn mọi ngày hẳn. Phần ngon lão gắp hết cho cậu, còn mình thì ăn cơm trắng thôi, ăn chậm rãi nhìn cậu ăn ngon lành,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "cắt khớp đạo cụ match-cut"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC46-SHOT03",
+    "scene": 46,
+    "shot": 3,
+    "vo": [
+      "VO-205",
+      "VO-206"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 45,
+    "est_sec": 13.43,
+    "dialogue": "đuôi vẫy không ngừng. Tôi hỏi: sao mắt cụ đỏ thế hả cụ? Lão đáp: khói bếp cay ông giáo ạ, cay lắm. Khói bếp không cay đến thế đâu, tôi biết, vậy mà không hỏi nữa, vì hỏi nữa lão cũng chỉ cười thôi.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "trượt ô truyện slideleft"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC47-SHOT01",
+    "scene": 47,
+    "shot": 1,
+    "vo": [
+      "VO-207",
+      "VO-208"
+    ],
+    "speakers": [
+      "Lão Hạc (224)"
+    ],
+    "words": 38,
+    "est_sec": 11.34,
+    "dialogue": "Hôm nay người ta đến nhà đưa cậu đi đấy. Cậu phải ngoan nhé, nghe lời người ta thì người ta mới thương cậu. Tôi thì già rồi, nên không lo cho cậu được nữa đâu cậu ạ.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "tối dần fadeblack (đoạn bi)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC47-SHOT02",
+    "scene": 47,
+    "shot": 2,
+    "vo": [
+      "VO-208",
+      "VO-209"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "Đừng giận tôi nhé, cậu Vàng, đừng giận tôi. Cậu vẫy đuôi, liếm tay lão, tin tuyệt đối không một chút nghi ngờ. Mỗi câu dặn là một lần lão tự đau lòng, đau mà vẫn phải dặn cho hết,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ dần fade"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC47-SHOT03",
+    "scene": 47,
+    "shot": 3,
+    "vo": [
+      "VO-209",
+      "VO-210"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "vì không dặn thì cậu biết nghe ai. Lão dặn cậu phải ngoan, giọng như dặn con trước ngày xa nhà vậy. Cậu nghe, đuôi vẫy chậm dần, còn tôi đứng ngoài hàng rào mà không dám bước vào.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "cắt lát WindowSlice/hlslice (đoạn hài/chia khung)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC48-SHOT01",
+    "scene": 48,
+    "shot": 1,
+    "vo": [
+      "VO-211",
+      "VO-212"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 36,
+    "est_sec": 10.74,
+    "dialogue": "Hôm ấy tôi bận chấm bài, chồng vở cao như núi trước mặt. Vợ nhắc: ông sang nhà lão Hạc xem sao đi, dạo này tôi lo lắm đấy. Tôi đáp: mai tôi sang bà ạ,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ chồng dissolve"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC48-SHOT02",
+    "scene": 48,
+    "shot": 2,
+    "vo": [
+      "VO-212",
+      "VO-213"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 41,
+    "est_sec": 12.23,
+    "dialogue": "hôm nay bận quá, chấm chưa xong đâu. Bà hỏi: mai là mai nào hả ông, ông nói rõ xem nào? Tôi bảo: mai thật mà, bà yên tâm đi nhé. Vợ tôi im lặng, không nói thêm câu nào nữa,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "gạt theo eyeline smoothleft/right"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC48-SHOT03",
+    "scene": 48,
+    "shot": 3,
+    "vo": [
+      "VO-213",
+      "VO-214"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 43,
+    "est_sec": 12.83,
+    "dialogue": "im một cách làm tôi phải nhớ mãi. Chữ mai của tôi hôm ấy nhẹ như gió vậy. Tôi đâu biết có những cái mai không bao giờ đến nữa, và chữ mai ấy tôi sẽ phải trả bằng ân hận cả đời.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "phóng xuyên CrossZoom/zoomin"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC49-SHOT01",
+    "scene": 49,
+    "shot": 1,
+    "vo": [
+      "VO-215"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 36,
+    "est_sec": 10.74,
+    "dialogue": "Người mua đến tận nhà, cậu thấy người lạ thì chạy ra vườn, không dám lại gần. Người mua bảo: cụ gọi nó về đi, nó chỉ nghe cụ thôi, tôi gọi nó không về đâu.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "gạt chéo diagtl/diagbr"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC49-SHOT02",
+    "scene": 49,
+    "shot": 2,
+    "vo": [
+      "VO-216",
+      "VO-217"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 35,
+    "est_sec": 10.44,
+    "dialogue": "Cậu về ăn cơm, về đây với tôi nào cậu. Về đây, tôi cho cậu ăn ngon nhé. Cậu nghe tiếng lão thì chạy về ngay, đuôi vẫy mừng rỡ. Cậu tin lão tuyệt đối,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "khép/mở vòng circleopen (chỉ khi có trăng/đèn/cửa/motif tròn, nếu không đổi dissolve)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC49-SHOT03",
+    "scene": 49,
+    "shot": 3,
+    "vo": [
+      "VO-217",
+      "VO-218"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Người mua Cậu Vàng (nam, chờ cast)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "không một chút nghi ngờ nào, tin như cả đời cậu vẫn tin vậy. Về nhà tôi, cậu sẽ được ăn no, sân rộng tha hồ chạy cụ ạ. Cụ giữ nó lại nhé, đừng để nó chạy nữa.",
+    "shot_type": "CHI TIẾT ĐẠO CỤ / MOTIF",
+    "transition_in": "cắt khớp đạo cụ match-cut"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC49-SHOT04",
+    "scene": 49,
+    "shot": 4,
+    "vo": [
+      "VO-219"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 36,
+    "est_sec": 10.74,
+    "dialogue": "Lão nghe câu ấy thì mặt cúi xuống, tay run run giữ cậu lại. Tiếng gọi về ăn ấy, lão phải trả giá bằng cả đời ân hận, vì chính lão là người gọi cậu về.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "trượt ô truyện slideleft"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC50-SHOT01",
+    "scene": 50,
+    "shot": 1,
+    "vo": [
+      "VO-220",
+      "VO-221"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 42,
+    "est_sec": 12.53,
+    "dialogue": "Người ta đưa cậu đi ngay trong sân nhà lão. Cậu kêu lên, nhìn lão như không hiểu chuyện gì đang xảy ra với mình vậy. Lão đứng lặng người, tay buông thõng bên người, không gọi với theo một tiếng nào.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "tối dần fadeblack (đoạn bi)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC50-SHOT02",
+    "scene": 50,
+    "shot": 2,
+    "vo": [
+      "VO-221",
+      "VO-222"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 46,
+    "est_sec": 13.73,
+    "dialogue": "Cậu bị đưa đi khỏi cổng, tiếng kêu xa dần, xa dần rồi mất hẳn. Sân nhà lão trống từ giây phút ấy, trống đến mức nghe rõ tiếng gió qua hàng rào. Bát của cậu vẫn ở góc hiên, chờ bữa trưa như mọi ngày,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ dần fade"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC50-SHOT03",
+    "scene": 50,
+    "shot": 3,
+    "vo": [
+      "VO-222",
+      "VO-223"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 45,
+    "est_sec": 13.43,
+    "dialogue": "mà bữa trưa ấy không còn ai ăn nữa. Năm đồng tiền bán cậu nằm trên bàn, lão không chạm vào. Khoảng trống cậu để lại không lấp được bằng bất cứ thứ gì, nhất là không lấp được bằng năm đồng tiền ấy đâu.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve chậm"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC51-SHOT01",
+    "scene": 51,
+    "shot": 1,
+    "vo": [
+      "VO-224",
+      "VO-225"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Lão Hạc (224)"
+    ],
+    "words": 43,
+    "est_sec": 12.83,
+    "dialogue": "Tối ấy lão sang nhà tôi, sụp xuống chõng, hai tay bấu chặt mép chõng. Lão nói mà giọng nghẹn lại, nói mãi mới thành câu được. Ông giáo ơi... tôi bán cậu Vàng rồi. Người ta đưa cậu đi rồi ông ạ,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ chồng dissolve"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC51-SHOT02",
+    "scene": 51,
+    "shot": 2,
+    "vo": [
+      "VO-225",
+      "VO-226",
+      "VO-227"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "đưa đi mất rồi. Tôi sững người: cụ bán thật à, sao cụ không nói với tôi một tiếng? Lão nức nở: cậu tin tôi lắm, cứ vẫy đuôi tưởng được gọi về ăn ngon cơ mà. Tôi hỏi khẽ:",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "gạt theo eyeline smoothleft/right"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC51-SHOT03",
+    "scene": 51,
+    "shot": 3,
+    "vo": [
+      "VO-227"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 41,
+    "est_sec": 12.23,
+    "dialogue": "cụ gọi cậu về ăn thật à? Lão đáp: tôi gọi, cậu chạy về ngay, thế là tôi đã lừa cậu rồi ông giáo ạ. Lão khóc như một người cha vừa tự tay đẩy con mình ra khỏi cửa vậy.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve chậm"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC52-SHOT01",
+    "scene": 52,
+    "shot": 1,
+    "vo": [
+      "VO-228",
+      "VO-229"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Lão Hạc (224)"
+    ],
+    "words": 42,
+    "est_sec": 12.53,
+    "dialogue": "Tôi dỗ vụng về: cụ đừng khóc nữa, hoàn cảnh nó thế, cụ đâu còn cách nào khác đâu ạ. Lão lắc đầu, khóc càng dữ hơn, vai rung lên từng hồi. Cậu tin tôi như tin một người cha vậy mà...",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "gạt chéo diagtl/diagbr"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC52-SHOT02",
+    "scene": 52,
+    "shot": 2,
+    "vo": [
+      "VO-229",
+      "VO-230"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 42,
+    "est_sec": 12.53,
+    "dialogue": "vậy mà tôi lại tự tay đưa cậu đi, không còn đường về nữa ông giáo ạ. Tôi hỏi: cụ bán cậu được bao nhiêu hả cụ? Lão đáp: năm đồng thôi, tôi để riêng ra, không ăn một đồng nào đâu,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "khép/mở vòng circleopen (chỉ khi có trăng/đèn/cửa/motif tròn, nếu không đổi dissolve)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC52-SHOT03",
+    "scene": 52,
+    "shot": 3,
+    "vo": [
+      "VO-230",
+      "VO-231"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "ông tin tôi nhé. Lão khóc như đứa trẻ, còn tôi thì chẳng biết an ủi bằng câu gì cho phải. Niềm tin của cậu đặt lên vai lão nặng lắm, nặng hơn mọi lời dặn dò trên đời này.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve chậm"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC53-SHOT01",
+    "scene": 53,
+    "shot": 1,
+    "vo": [
+      "VO-232",
+      "VO-233"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Lão Hạc (224)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "Tôi nói: cụ đâu còn cách nào khác đâu ạ, cụ đừng tự trách nữa. Lão đáp chậm rãi, như đã nghĩ câu này rất lâu rồi mới nói ra được. Ăn vào tiền của con thì tôi không đành.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "trượt ô truyện slideleft"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC53-SHOT02",
+    "scene": 53,
+    "shot": 2,
+    "vo": [
+      "VO-233",
+      "VO-234"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 44,
+    "est_sec": 13.13,
+    "dialogue": "Phiền hàng xóm thì tôi không muốn, bán vườn thì tôi không nỡ ông ạ. Tôi hỏi: thế còn gì là của cụ nữa hả cụ? Lão bảo: chỉ cậu Vàng là của tôi thôi, bán cậu đi thì tiền của con còn nguyên,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "tối dần fadeblack (đoạn bi)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC53-SHOT03",
+    "scene": 53,
+    "shot": 3,
+    "vo": [
+      "VO-234",
+      "VO-235"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 44,
+    "est_sec": 13.13,
+    "dialogue": "vườn của con còn nguyên. Vườn của con, tiền của con, chỉ cậu và chính lão là của lão thôi. Câu ấy nghe như lão vừa mất phần duy nhất thuộc về mình, mất một cách tự nguyện mà đau đến không nói nổi.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve chậm"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC54-SHOT01",
+    "scene": 54,
+    "shot": 1,
+    "vo": [
+      "VO-236",
+      "VO-237"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "Đêm ấy tôi nghe tiếng khóc khẽ qua hàng rào. Lão ngồi sân nhà mình, khóc một mình trong tối, khóc nhỏ lắm mà tôi nghe rõ từng nhịp một. Tôi định sang, rồi lại đứng lại bên nan tre.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "cắt lát WindowSlice/hlslice (đoạn hài/chia khung)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC54-SHOT02",
+    "scene": 54,
+    "shot": 2,
+    "vo": [
+      "VO-237",
+      "VO-238",
+      "VO-239"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Vợ ông giáo (128)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "Sợ sang lúc này làm lão xấu hổ, sợ lão phải nuốt nước mắt vào để tiếp khách nữa thì khổ. Ông không sang à? Lão khóc một mình ngoài sân kia kìa, ông nghe thấy không? Tôi đáp:",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ chồng dissolve"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC54-SHOT03",
+    "scene": 54,
+    "shot": 3,
+    "vo": [
+      "VO-239"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 38,
+    "est_sec": 11.34,
+    "dialogue": "để cụ yên một lúc bà ạ, mai tôi sang sớm. Người ta khóc một mình đôi khi cần được yên, vậy mà chữ mai của tôi đêm ấy nghe xa lắm, xa hơn cả hàng rào này.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve chậm"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC55-SHOT01",
+    "scene": 55,
+    "shot": 1,
+    "vo": [
+      "VO-240",
+      "VO-241"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Vợ ông giáo (128)"
+    ],
+    "words": 42,
+    "est_sec": 12.53,
+    "dialogue": "Tôi tự hỏi: năm đồng để riêng ấy, lão định làm gì vậy? Tôi định đùa một câu cho nhẹ không khí, nhìn chõng trống lại nuốt xuống, nuốt cả câu đùa vào trong. Sao ông im thế, không cười nữa à?",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "phóng xuyên CrossZoom/zoomin"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC55-SHOT02",
+    "scene": 55,
+    "shot": 2,
+    "vo": [
+      "VO-241",
+      "VO-242"
+    ],
+    "speakers": [
+      "Vợ ông giáo (128)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "Mọi hôm ông sang nhà lão về là kể chuyện cậu mãi cơ mà. Tôi đáp: cười nữa thì tôi thấy mình tệ lắm bà ạ. Mọi câu đùa của tôi về cậu, từ hôm ấy hết hạn rồi,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "gạt chéo diagtl/diagbr"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC55-SHOT03",
+    "scene": 55,
+    "shot": 3,
+    "vo": [
+      "VO-242",
+      "VO-243"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 46,
+    "est_sec": 13.73,
+    "dialogue": "tôi tự thu hồi chúng trong im lặng. Tôi xách ấm nước sang, ngồi cạnh lão đến tối, không nói gì nhiều cả. Đôi khi ngồi yên cạnh một người cũng là cách an ủi duy nhất còn làm được, dù biết là chưa đủ đâu.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve chậm"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC56-SHOT01",
+    "scene": 56,
+    "shot": 1,
+    "vo": [
+      "VO-244",
+      "VO-245"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 41,
+    "est_sec": 12.23,
+    "dialogue": "Lão ăn một mình, một bát nhỏ, ăn rất chậm. Không ai vẫy đuôi chờ cá kho nữa, không ai ngồi đúng chỗ của mình nữa, bữa cơm yên đến khó chịu. Tôi hỏi: cụ ăn thêm bát nữa không ạ,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "cắt khớp đạo cụ match-cut"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC56-SHOT02",
+    "scene": 56,
+    "shot": 2,
+    "vo": [
+      "VO-245",
+      "VO-246"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 43,
+    "est_sec": 12.83,
+    "dialogue": "ăn ít thế sao đủ sức? Lão đáp: một bát là đủ rồi ông ạ, suất kia không còn ai ăn nữa đâu. Bữa cơm hai suất thành một suất, sòng phẳng thành cô độc như thế đấy. Tôi nhìn qua hàng rào,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "trượt ô truyện slideleft"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC56-SHOT03",
+    "scene": 56,
+    "shot": 3,
+    "vo": [
+      "VO-246",
+      "VO-247"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 43,
+    "est_sec": 12.83,
+    "dialogue": "bát cơm nhà mình cũng nghẹn lại, nuốt mãi không trôi. Một bát nhỏ, chỗ đối diện trống. Bữa cơm của lão từ nay thiếu một miệng ăn, mà thừa ra một khoảng lặng rất dài, dài hơn cả bữa cơm nữa cơ.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve chậm"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC57-SHOT01",
+    "scene": 57,
+    "shot": 1,
+    "vo": [
+      "VO-248",
+      "VO-249"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Lão Hạc (224)"
+    ],
+    "words": 36,
+    "est_sec": 10.74,
+    "dialogue": "Tôi kéo tay lão: cụ yếu thế này, nghỉ một hôm đi đã chứ? Lão gạt tay tôi ra, cúi xuống nhổ cỏ tiếp, bảo vườn của con phải xanh mới được. Để con tôi về,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ dần fade"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC57-SHOT02",
+    "scene": 57,
+    "shot": 2,
+    "vo": [
+      "VO-249",
+      "VO-250"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 38,
+    "est_sec": 11.34,
+    "dialogue": "nó thấy cha giữ lời hứa đến cùng ông ạ. Vườn xanh thì nó mới yên tâm dựng nghiệp được chứ. Tôi hỏi: cụ ngã ngoài vườn thì ai biết hả cụ? Lão không đáp, cứ tưới tiếp,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "cắt lát WindowSlice/hlslice (đoạn hài/chia khung)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC57-SHOT03",
+    "scene": 57,
+    "shot": 3,
+    "vo": [
+      "VO-250",
+      "VO-251"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 46,
+    "est_sec": 13.73,
+    "dialogue": "người xiêu đi mà vườn vẫn xanh rực quanh lão. Tôi đứng nhìn mà không kéo lão vào được. Vườn vẫn xanh, người xiêu dần, cây cối không biết chủ mình đang yếu đi từng ngày, chỉ có tôi biết mà không làm gì được thôi.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve chậm"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC58-SHOT01",
+    "scene": 58,
+    "shot": 1,
+    "vo": [
+      "VO-252",
+      "VO-253"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 46,
+    "est_sec": 13.73,
+    "dialogue": "Tôi hỏi: tiền bán cậu, cụ ăn dần chứ hả cụ? Lão lắc đầu: năm đồng ấy tôi để riêng ra, cộng với tiền dành dụm của tôi nữa là đủ một khoản rồi ông ạ. Tôi hỏi: khoản ấy để làm gì thế hả cụ?",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "gạt theo eyeline smoothleft/right"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC58-SHOT02",
+    "scene": 58,
+    "shot": 2,
+    "vo": [
+      "VO-253",
+      "VO-254"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 50,
+    "est_sec": 14.92,
+    "dialogue": "Lão đáp: khoản ấy tôi có việc dùng, không ăn vào được đâu, miễn việc ấy chu toàn là thế yên lòng rồi. Yên lòng, lại câu ấy nữa. Tôi nghe mà chưa hiểu, vậy mà lại gật đầu như hiểu rồi, gật đầu cho lão yên tâm còn mình",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "phóng xuyên CrossZoom/zoomin"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC58-SHOT03",
+    "scene": 58,
+    "shot": 3,
+    "vo": [
+      "VO-254",
+      "VO-255"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 43,
+    "est_sec": 12.83,
+    "dialogue": "thì bất an thêm. Tôi hỏi: việc ấy bao giờ cụ mới nói rõ cho tôi nghe? Lão bảo: đến lúc thì ông sẽ biết thôi. Yên lòng của lão là thứ yên lòng làm người bên cạnh không yên chút nào cả.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve chậm"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC59-SHOT01",
+    "scene": 59,
+    "shot": 1,
+    "vo": [
+      "VO-256",
+      "VO-257"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Lão Hạc (224)"
+    ],
+    "words": 35,
+    "est_sec": 10.44,
+    "dialogue": "Chợ phiên sau đó, lão đi chợ một mình. Người bán cá nhìn quanh rồi hỏi: cậu Vàng đâu rồi cụ, hôm nay cậu không đi theo cụ à? Cậu đi xa rồi chú ạ.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "khép/mở vòng circleopen (chỉ khi có trăng/đèn/cửa/motif tròn, nếu không đổi dissolve)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC59-SHOT02",
+    "scene": 59,
+    "shot": 2,
+    "vo": [
+      "VO-257",
+      "VO-258"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 41,
+    "est_sec": 12.23,
+    "dialogue": "Đi xa lắm, không về nữa đâu, chú đừng chờ cậu nữa nhé. Người bán im lặng một lúc, rồi gói thêm miếng cá nhỏ vào lá chuối, buộc kỹ như mọi khi, buộc kỹ hơn cả mọi khi nữa cơ.",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "cắt khớp đạo cụ match-cut"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC59-SHOT03",
+    "scene": 59,
+    "shot": 3,
+    "vo": [
+      "VO-258",
+      "VO-259",
+      "VO-260"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Người bán cá (229)"
+    ],
+    "words": 37,
+    "est_sec": 11.04,
+    "dialogue": "Lão cảm ơn, cầm gói cá về mà không biết cho ai ăn. Cụ lấy thêm cá không ạ? Tôi để rẻ cho cụ như mọi khi đấy, cụ đừng ngại nhé. Lão đáp: thôi chú ạ,",
+    "shot_type": "CHI TIẾT ĐẠO CỤ / MOTIF",
+    "transition_in": "trượt ô truyện slideleft"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC59-SHOT04",
+    "scene": 59,
+    "shot": 4,
+    "vo": [
+      "VO-260"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 38,
+    "est_sec": 11.34,
+    "dialogue": "một mình tôi ăn ít lắm. Thói quen mua cho cậu, tay lão chưa quên được, còn người bán cá thì gói thêm mà không biết gói cho ai, gói cho một thói quen đã mất chủ rồi.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve chậm"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC60-SHOT01",
+    "scene": 60,
+    "shot": 1,
+    "vo": [
+      "VO-261",
+      "VO-262"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Học trò (238)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "Trẻ con lớp tôi để dành miếng cá, mang sang nhà lão. Đứa hay hỏi nhất lớp cầm gói cá bằng hai tay, nói rất nghiêm trang như trao một món quà lớn vậy. Cho cậu Vàng ăn nhé cụ.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ dần fade"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC60-SHOT02",
+    "scene": 60,
+    "shot": 2,
+    "vo": [
+      "VO-262",
+      "VO-263"
+    ],
+    "speakers": [
+      "Học trò (238)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "Con để dành từ bữa trưa đấy, cậu ăn ngon lắm cụ ạ. Lão nhận gói cá, tay run, mắt đỏ hoe. Lão đáp: cụ cảm ơn các cháu nhiều nhé, cậu đi xa rồi, xa lắm các cháu ạ.",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "cắt lát WindowSlice/hlslice (đoạn hài/chia khung)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC60-SHOT03",
+    "scene": 60,
+    "shot": 3,
+    "vo": [
+      "VO-264"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 38,
+    "est_sec": 11.34,
+    "dialogue": "Một đứa hỏi: cậu đi xa bao lâu hả cụ? Lão bảo: lâu lắm, các cháu ngoan nhé, học bài giỏi nhé. Trẻ con đứng lặng trước cổng, không đứa nào cười nữa, lặng như người lớn vậy.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve chậm"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC61-SHOT01",
+    "scene": 61,
+    "shot": 1,
+    "vo": [
+      "VO-265",
+      "VO-266"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 38,
+    "est_sec": 11.34,
+    "dialogue": "Tôi mang khoai sang, bảo: cụ ăn thêm đi, ăn dè sẻn thế này tôi lo lắm đấy. Lão cảm ơn rối rít, rồi chia phần để dành ra, không ăn hết trong một bữa đâu. Tôi nói:",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "gạt theo eyeline smoothleft/right"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC61-SHOT02",
+    "scene": 61,
+    "shot": 2,
+    "vo": [
+      "VO-266",
+      "VO-267"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Lão Hạc (224)"
+    ],
+    "words": 45,
+    "est_sec": 13.43,
+    "dialogue": "cụ ăn cho lại sức đi chứ, để dành làm gì hả cụ? Lão cười mệt: ăn ít cũng không sao đâu ông ạ, tôi già rồi mà. Ăn đủ sống là được rồi ông giáo ạ. Ăn nhiều cũng không khỏe hơn được đâu,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "phóng xuyên CrossZoom/zoomin"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC61-SHOT03",
+    "scene": 61,
+    "shot": 3,
+    "vo": [
+      "VO-267",
+      "VO-268"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 42,
+    "est_sec": 12.53,
+    "dialogue": "ông đừng lo nhé. Lão ăn dè sẻn, chia phần để dành như một người đang thu xếp hành lý cho chuyến đi xa vậy. Lúc ấy tôi chỉ thấy lão tiết kiệm, sau này mới hiểu lão đang thu xếp thật.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve chậm"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC62-SHOT01",
+    "scene": 62,
+    "shot": 1,
+    "vo": [
+      "VO-269",
+      "VO-270"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Lão Hạc (224)"
+    ],
+    "words": 44,
+    "est_sec": 13.13,
+    "dialogue": "Lão vịn vách đi dọc hiên, cổng làng không ai gọi việc nữa. Tôi hỏi: cụ cần gì cứ nói với tôi nhé, đừng ngại gì cả đâu ạ. Tôi không cần gì đâu ông giáo ạ, ông đừng lo cho tôi nữa nhé.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "khép/mở vòng circleopen (chỉ khi có trăng/đèn/cửa/motif tròn, nếu không đổi dissolve)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC62-SHOT02",
+    "scene": 62,
+    "shot": 2,
+    "vo": [
+      "VO-270",
+      "VO-271"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "Tôi tự lo được mà. Nhà tôi giúp được bát cháo, củ khoai là cùng thôi, giúp hơn nữa cũng không có mà giúp. Lão nhận ít, cảm ơn nhiều, không bao giờ đòi hỏi thêm một câu nào.",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "cắt khớp đạo cụ match-cut"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC62-SHOT03",
+    "scene": 62,
+    "shot": 3,
+    "vo": [
+      "VO-272"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 38,
+    "est_sec": 11.34,
+    "dialogue": "Lão yếu dần, không ai gọi việc nữa. Tôi nhìn bóng lão dài trên sân mà nghĩ, người ta yếu đi không chỉ vì bệnh đâu, người ta yếu đi vì không còn ai cần mình nữa cơ.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve chậm"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC63-SHOT01",
+    "scene": 63,
+    "shot": 1,
+    "vo": [
+      "VO-273"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 41,
+    "est_sec": 12.23,
+    "dialogue": "Một câu lỡ lời, lão sẽ rút lui đến đâu, lúc ấy tôi chưa biết. Lão sang xin lửa, đứng khép nép ở cửa: ông giáo cho tôi ít lửa nhé, bếp nhà tôi tắt rồi, không nhóm lại được nữa.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "tối dần fadeblack (đoạn bi)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC63-SHOT02",
+    "scene": 63,
+    "shot": 2,
+    "vo": [
+      "VO-274",
+      "VO-275"
+    ],
+    "speakers": [
+      "Vợ ông giáo (128)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 38,
+    "est_sec": 11.34,
+    "dialogue": "Cụ sang xin lửa hoài thế này, nhà cháu cũng chẳng dư dả đâu cụ ạ. Cụ thông cảm cho nhà cháu nhé. Tôi vội nói: lấy cho cụ ít lửa đi bà, nói thế cụ buồn đấy.",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ dần fade"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC63-SHOT03",
+    "scene": 63,
+    "shot": 3,
+    "vo": [
+      "VO-275",
+      "VO-276"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Lão Hạc (224)"
+    ],
+    "words": 42,
+    "est_sec": 12.53,
+    "dialogue": "Nhưng câu nói đã ra khỏi miệng rồi, rút lại sao được nữa, nhất là với một người tự trọng như lão. Tôi xin lỗi, làm phiền ông bà quá rồi. Từ mai tôi không sang nữa đâu, ông yên tâm nhé,",
+    "shot_type": "CHI TIẾT ĐẠO CỤ / MOTIF",
+    "transition_in": "cắt lát WindowSlice/hlslice (đoạn hài/chia khung)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC63-SHOT04",
+    "scene": 63,
+    "shot": 4,
+    "vo": [
+      "VO-276",
+      "VO-277"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "tôi tự lo được mà. Lão cúi đầu đi ra cổng, nhỏ dần trong tối. Tôi đưa lửa cho lão mà không biết mình đang đưa thứ gì, và câu lỡ lời ấy sẽ đẩy lão đi xa đến đâu.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve chậm"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC64-SHOT01",
+    "scene": 64,
+    "shot": 1,
+    "vo": [
+      "VO-278"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 36,
+    "est_sec": 10.74,
+    "dialogue": "Lão cầm mảnh sành có than hồng, đi chậm ra cổng. Tôi gọi theo: cụ ơi, để tôi tiễn cụ về nhà nhé? Lão xua tay, cúi đầu đi thẳng, không ngoái lại lần nào cả.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "gạt theo eyeline smoothleft/right"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC64-SHOT02",
+    "scene": 64,
+    "shot": 2,
+    "vo": [
+      "VO-279",
+      "VO-280"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 42,
+    "est_sec": 12.53,
+    "dialogue": "Tối ấy vợ tôi ngồi im rất lâu bên bếp. Bà nói khẽ: tôi lỡ lời với lão Hạc rồi ông ạ, lỡ một câu mà không rút lại được nữa. Tôi đáp: mai bà sang xin lỗi cụ là được mà,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "phóng xuyên CrossZoom/zoomin"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC64-SHOT03",
+    "scene": 64,
+    "shot": 3,
+    "vo": [
+      "VO-280",
+      "VO-281"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Vợ ông giáo (128)"
+    ],
+    "words": 42,
+    "est_sec": 12.53,
+    "dialogue": "lão hiền lắm. Bà lắc đầu: lão không giận đâu, lão chỉ không sang nữa thôi, thế mới đáng lo ông ạ. Lão không giận thì tôi càng ân hận. Mai tôi sang xin lỗi, lão có tiếp tôi không hả ông?",
+    "shot_type": "CHI TIẾT ĐẠO CỤ / MOTIF",
+    "transition_in": "gạt chéo diagtl/diagbr"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC64-SHOT04",
+    "scene": 64,
+    "shot": 4,
+    "vo": [
+      "VO-282"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "Tôi bảo: cứ sang đi bà, lão không giận đâu mà. Than hồng trong mảnh sành đỏ rực, nhỏ thôi, vậy mà đủ làm tôi nhớ mãi mỗi khi trời lạnh, nhớ cả câu nói lỡ hôm ấy nữa.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve chậm"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC65-SHOT01",
+    "scene": 65,
+    "shot": 1,
+    "vo": [
+      "VO-283",
+      "VO-284"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Lão Hạc (224)"
+    ],
+    "words": 45,
+    "est_sec": 13.43,
+    "dialogue": "Hôm sau vợ chồng tôi mang khoai, ít gạo sang nhà lão. Vợ tôi nói khẽ: cụ cho cháu xin lỗi chuyện hôm qua nhé, cháu lỡ lời, cụ đừng để bụng ạ. Có gì đâu mà xin lỗi, tôi già rồi hay quên lắm.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "cắt khớp đạo cụ match-cut"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC65-SHOT02",
+    "scene": 65,
+    "shot": 2,
+    "vo": [
+      "VO-284",
+      "VO-285"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 49,
+    "est_sec": 14.62,
+    "dialogue": "Ông bà tốt với tôi thế này, tôi cảm ơn còn không hết nữa cơ. Tôi hỏi: cụ còn giận nhà tôi không hả cụ? Lão đáp: giận gì đâu ông, ông bà tốt với tôi lắm mà. Lão nhận khoai, rồi chia phần để dành như mọi khi,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "trượt ô truyện slideleft"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC65-SHOT03",
+    "scene": 65,
+    "shot": 3,
+    "vo": [
+      "VO-285",
+      "VO-286"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 46,
+    "est_sec": 13.73,
+    "dialogue": "chia rất ngay ngắn. Tôi tự hứa sẽ để ý đến lão hơn, hứa rất thật lòng hôm ấy. Vậy mà lời hứa ấy tôi giữ được rất ít ngày, ít đến mức sau này nghĩ lại, tôi không dám tự tha thứ cho mình đâu.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve chậm"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC66-SHOT01",
+    "scene": 66,
+    "shot": 1,
+    "vo": [
+      "VO-287",
+      "VO-288"
+    ],
+    "speakers": [
+      "Học trò (238)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 41,
+    "est_sec": 12.23,
+    "dialogue": "Thầy ơi, bao giờ cậu Vàng về hả thầy? Lớp mình dạo này yên quá, con không quen đâu thầy ạ. Lớp học dạo này yên hơn hẳn, trẻ con không ngó sang sân nữa. Tôi đáp: cậu đi xa rồi,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ dần fade"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC66-SHOT02",
+    "scene": 66,
+    "shot": 2,
+    "vo": [
+      "VO-288",
+      "VO-289"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 42,
+    "est_sec": 12.53,
+    "dialogue": "các em học bài đi nhé, ngoan nào. Đêm gió lớn, nhà lão tối om, không một ngọn đèn. Ngày trước gió đến là cậu sủa đáp lại ngay, sủa vang cả xóm, còn giờ gió đi qua, sân vắng lặng thinh.",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "cắt lát WindowSlice/hlslice (đoạn hài/chia khung)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC66-SHOT03",
+    "scene": 66,
+    "shot": 3,
+    "vo": [
+      "VO-290"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "Tôi muốn sang ngồi cùng lão một lúc, vậy mà chân cứ chần chừ mãi không bước. Thiếu một tiếng sủa thôi mà cả xóm như thiếu một người gác đêm, thiếu một cách lặng lẽ đến khó chịu.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve chậm"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC67-SHOT01",
+    "scene": 67,
+    "shot": 1,
+    "vo": [
+      "VO-291",
+      "VO-292"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Lão Hạc (224)"
+    ],
+    "words": 47,
+    "est_sec": 14.02,
+    "dialogue": "Binh Tư sang chơi, nhìn quanh sân rồi hỏi rất tự nhiên: cậu Vàng đâu cụ, sao sân vắng thế này? Câu hỏi tự nhiên ấy chạm đúng vết thương chưa kịp khép của lão. Tôi bán cậu rồi anh ạ. Bán rồi, cậu đi xa rồi,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "gạt theo eyeline smoothleft/right"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC67-SHOT02",
+    "scene": 67,
+    "shot": 2,
+    "vo": [
+      "VO-292",
+      "VO-293",
+      "VO-294"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "Binh Tư (245)"
+    ],
+    "words": 42,
+    "est_sec": 12.53,
+    "dialogue": "sân mới vắng thế này đấy. Cụ thương cậu thế mà cũng bán à? Tôi tưởng cụ với cậu ở với nhau mãi chứ, ai ngờ đâu. Thương nên mới phải bán anh ạ. Tôi tự lo được, anh yên tâm nhé,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "phóng xuyên CrossZoom/zoomin"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC67-SHOT03",
+    "scene": 67,
+    "shot": 3,
+    "vo": [
+      "VO-294",
+      "VO-295"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 48,
+    "est_sec": 14.32,
+    "dialogue": "đừng lo cho tôi làm gì. Binh Tư hỏi: cụ cần gì cứ gọi tôi nhé, đừng ngại đấy. Lão đáp: cảm ơn anh, tôi nhớ rồi. Hai người từng khó thân nhau, vậy mà hôm ấy Binh Tư là người hỏi thăm lão thật lòng nhất xóm.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve chậm"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC68-SHOT01",
+    "scene": 68,
+    "shot": 1,
+    "vo": [
+      "VO-296"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 38,
+    "est_sec": 11.34,
+    "dialogue": "Tôi ngỏ ý: cụ nhận ít tiền này đi, ăn cho lại sức nhé, tôi gửi cụ thôi mà. Lão xua tay ngay: ông tốt với tôi, tôi ghi lòng lắm, nhưng tiền này tôi không nhận đâu.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "khép/mở vòng circleopen (chỉ khi có trăng/đèn/cửa/motif tròn, nếu không đổi dissolve)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC68-SHOT02",
+    "scene": 68,
+    "shot": 2,
+    "vo": [
+      "VO-297",
+      "VO-298"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 42,
+    "est_sec": 12.53,
+    "dialogue": "Thêm một món nợ nữa thì tôi biết lấy gì mà trả hả ông? Tôi tự lo được, ông yên tâm đi nhé. Lại câu tự lo được ấy nữa. Tôi lạnh cả người, lạnh từ bàn tay bị chặn lại lan",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "cắt khớp đạo cụ match-cut"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC68-SHOT03",
+    "scene": 68,
+    "shot": 3,
+    "vo": [
+      "VO-298",
+      "VO-299",
+      "VO-300"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Vợ ông giáo (128)"
+    ],
+    "words": 37,
+    "est_sec": 11.04,
+    "dialogue": "lên tận ngực, vì tôi hiểu lão đã quyết xong điều gì đó rồi. Lão Hạc sao rồi hả ông? Ông sang lâu thế mà về mặt tái đi vậy, có chuyện gì không? Tôi đáp chậm:",
+    "shot_type": "CHI TIẾT ĐẠO CỤ / MOTIF",
+    "transition_in": "trượt ô truyện slideleft"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC68-SHOT04",
+    "scene": 68,
+    "shot": 4,
+    "vo": [
+      "VO-300"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 37,
+    "est_sec": 11.04,
+    "dialogue": "lão đã quyết xong điều gì đó rồi bà ạ, quyết từ lâu rồi ấy. Bà hỏi quyết điều gì, tôi bảo tôi chưa biết, chỉ thấy lạnh người thôi, lạnh một cách không giải thích được.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve chậm"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC69-SHOT01",
+    "scene": 69,
+    "shot": 1,
+    "vo": [
+      "VO-301",
+      "VO-302"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "Ông giáo, tôi nhờ ông một việc quan trọng nhé. Việc này tôi chỉ dám nhờ ông thôi, ông giúp tôi được không? Tôi đáp: cụ cứ nói đi, tôi giúp ngay, cụ đừng ngại gì cả đâu ạ.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ dần fade"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC69-SHOT02",
+    "scene": 69,
+    "shot": 2,
+    "vo": [
+      "VO-302",
+      "VO-303"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 38,
+    "est_sec": 11.34,
+    "dialogue": "Lão đặt lên bàn ba mươi đồng và giấy vườn ba sào, đặt ngay ngắn như đặt một lời hứa vậy. Ba mươi đồng ấy gồm tiền dành dụm của lão và năm đồng bán cậu. Tôi hỏi:",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "cắt lát WindowSlice/hlslice (đoạn hài/chia khung)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC69-SHOT03",
+    "scene": 69,
+    "shot": 3,
+    "vo": [
+      "VO-303",
+      "VO-304"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Lão Hạc (224)"
+    ],
+    "words": 41,
+    "est_sec": 12.23,
+    "dialogue": "sao cụ gửi hết cho tôi thế hả cụ, cụ giữ mà tiêu chứ? Tôi gửi ông giữ hộ nhé, ở nhà ông tôi yên lòng hơn. Gửi rồi tôi mới yên lòng được ông ạ, già rồi phải lo xa,",
+    "shot_type": "CHI TIẾT ĐẠO CỤ / MOTIF",
+    "transition_in": "mờ chồng dissolve"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC69-SHOT04",
+    "scene": 69,
+    "shot": 4,
+    "vo": [
+      "VO-304",
+      "VO-305"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 46,
+    "est_sec": 13.73,
+    "dialogue": "phòng khi ốm đau mà. Tôi hỏi: cụ ốm đau thì cứ nhắn tôi, sao phải gửi hết thế này? Lão chỉ cười hiền không đáp. Ba mươi đồng và giấy vườn, lão gửi như gửi cả phần đời còn lại vào tay hàng xóm vậy.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve chậm"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC70-SHOT01",
+    "scene": 70,
+    "shot": 1,
+    "vo": [
+      "VO-306",
+      "VO-307"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 45,
+    "est_sec": 13.43,
+    "dialogue": "Giấy vườn ba sào này, con tôi về thì ông trao lại nhé. Ông nói với nó là cha giữ vườn nguyên vẹn, chờ nó về dựng nghiệp, ông nhớ nói rõ giúp tôi. Tôi hứa: tôi sẽ nói rõ, cụ yên tâm đi nhé.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "phóng xuyên CrossZoom/zoomin"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC70-SHOT02",
+    "scene": 70,
+    "shot": 2,
+    "vo": [
+      "VO-307",
+      "VO-308"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 47,
+    "est_sec": 14.02,
+    "dialogue": "Lão nói tiếp: còn ba mươi đồng này, ông giữ riêng giúp tôi, đừng lẫn với tiền nhà ông đấy. Tôi hỏi: giữ riêng để làm gì hả cụ, cụ nói rõ cho tôi nghe với? Lão đáp: việc ấy tôi nói rõ ngay bây giờ đây,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "gạt chéo diagtl/diagbr"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC70-SHOT03",
+    "scene": 70,
+    "shot": 3,
+    "vo": [
+      "VO-308",
+      "VO-309"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "ông nghe kỹ nhé. Tôi cất cả hai thứ vào hòm gỗ, khóa lại cẩn thận. Hòm gỗ nhẹ tênh, vậy mà tôi thấy nặng như đá, nặng vì tôi chưa biết mình đang giữ điều gì cho lão nữa.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve chậm"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC71-SHOT01",
+    "scene": 71,
+    "shot": 1,
+    "vo": [
+      "VO-310",
+      "VO-311"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 43,
+    "est_sec": 12.83,
+    "dialogue": "Nếu tôi có mệnh hệ gì... thì ba mươi đồng ấy ông lo ma chay cho tôi nhé. Đừng phiền hàng xóm, thế là tôi yên lòng rồi ông ạ. Tôi giật mình: cụ nói gì lạ thế, đừng nghĩ quẩn nhé cụ,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "cắt khớp đạo cụ match-cut"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC71-SHOT02",
+    "scene": 71,
+    "shot": 2,
+    "vo": [
+      "VO-311",
+      "VO-312"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 47,
+    "est_sec": 14.02,
+    "dialogue": "cụ còn phải chờ con về cơ mà. Lão cười hiền: tôi nói phòng xa thôi ông ạ, phòng xa cho yên lòng ấy mà. Tôi hỏi: cụ hứa giữ sức chờ con về chứ, cụ hứa với tôi đi? Lão đáp: tôi hứa, ông tốt quá,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "trượt ô truyện slideleft"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC71-SHOT03",
+    "scene": 71,
+    "shot": 3,
+    "vo": [
+      "VO-312",
+      "VO-313"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 46,
+    "est_sec": 13.73,
+    "dialogue": "tôi không biết lấy gì đền đáp ông nữa. Ba mươi đồng lo hậu sự, lão tính trước cả việc cuối cùng để không phiền ai. Đến phút cuối, lão vẫn sợ làm phiền người khác, sợ hơn cả nỗi sợ của chính mình nữa cơ.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve chậm"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC72-SHOT01",
+    "scene": 72,
+    "shot": 1,
+    "vo": [
+      "VO-314",
+      "VO-315"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 33,
+    "est_sec": 9.85,
+    "dialogue": "Tôi hỏi: cụ dọn nhà đón ai thế, sân sạch lạ thường vậy hả cụ? Lão cười: dọn cho sạch thôi ông ạ, ở cho yên lòng ấy mà. Chõng xếp ngay ngắn,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ dần fade"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC72-SHOT02",
+    "scene": 72,
+    "shot": 2,
+    "vo": [
+      "VO-315",
+      "VO-316"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 36,
+    "est_sec": 10.74,
+    "dialogue": "bát của cậu cất kỹ ở góc hiên, mọi thứ đâu vào đấy cả. Yên lòng, lại câu ấy nữa, tôi nghe mà lạnh gáy, lạnh dần theo từng ngày. Sân quét sạch sẽ lạ thường,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "cắt lát WindowSlice/hlslice (đoạn hài/chia khung)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC72-SHOT03",
+    "scene": 72,
+    "shot": 3,
+    "vo": [
+      "VO-316"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 35,
+    "est_sec": 10.44,
+    "dialogue": "sạch như một người chuẩn bị rời nhà và không muốn để lại dấu vết buồn nào cho người ở lại. Lúc ấy tôi thấy lạ, vậy mà vẫn không hỏi cho ra lẽ được.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve chậm"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC73-SHOT01",
+    "scene": 73,
+    "shot": 1,
+    "vo": [
+      "VO-317",
+      "VO-318"
+    ],
+    "speakers": [
+      "Hàng xóm (nam đại diện, chờ cast)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 42,
+    "est_sec": 12.53,
+    "dialogue": "Ông giáo viết hộ tôi lá thư gửi con nhé. Tôi nói ông viết giúp, chữ tôi xấu lắm, con tôi đọc không nổi đâu ạ. Viết xong, hàng xóm cảm ơn rối rít, cầm thư về như cầm của quý vậy.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "gạt theo eyeline smoothleft/right"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC73-SHOT02",
+    "scene": 73,
+    "shot": 2,
+    "vo": [
+      "VO-318",
+      "VO-319"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 37,
+    "est_sec": 11.04,
+    "dialogue": "Cầm lá thư ấy, tôi lại nghĩ đến con lão Hạc, nghĩ đến lá thư nhà lão đã bặt tin khoảng một năm nay rồi. Tôi viết sẵn một lá thư, để trong hòm cùng giấy vườn,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "phóng xuyên CrossZoom/zoomin"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC73-SHOT03",
+    "scene": 73,
+    "shot": 3,
+    "vo": [
+      "VO-319"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "viết những điều lão dặn và cả những điều lão không dặn nữa. Lá thư bặt tin một năm, lão vẫn chờ, chờ đợi là nghề duy nhất lão làm đến tận cuối mà không ai trả công cả.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve chậm"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC74-SHOT01",
+    "scene": 74,
+    "shot": 1,
+    "vo": [
+      "VO-320",
+      "VO-321"
+    ],
+    "speakers": [
+      "Vợ ông giáo (128)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 42,
+    "est_sec": 12.53,
+    "dialogue": "Lão gửi tiền với giấy vườn thật à ông? Gửi hết cả như thế, tôi nghe mà lo quá ông ạ. Tôi gật đầu: dặn kỹ như người sắp đi xa vậy bà ạ, dặn từng việc một không sót việc nào.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "khép/mở vòng circleopen (chỉ khi có trăng/đèn/cửa/motif tròn, nếu không đổi dissolve)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC74-SHOT02",
+    "scene": 74,
+    "shot": 2,
+    "vo": [
+      "VO-321",
+      "VO-322"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 37,
+    "est_sec": 11.04,
+    "dialogue": "Vợ bảo: ông sang ở với lão mấy hôm đi, đừng để lão một mình nữa nhé. Tôi đáp: mai tôi sang bà ạ. Bà hỏi ngay: lại mai à ông, mai mãi thế này sao được?",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "cắt khớp đạo cụ match-cut"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC74-SHOT03",
+    "scene": 74,
+    "shot": 3,
+    "vo": [
+      "VO-323"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "Bữa cơm vợ chồng tôi hôm ấy ngon mà nuốt không trôi. Bên kia hàng rào, có người đang ăn những bữa cuối một mình, còn tôi thì vẫn hẹn mai, hẹn một cách nhẹ nhàng đến tàn nhẫn.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve chậm"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC75-SHOT01",
+    "scene": 75,
+    "shot": 1,
+    "vo": [
+      "VO-324",
+      "VO-325"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 47,
+    "est_sec": 14.02,
+    "dialogue": "Ông giáo đi dạy sớm thế ạ? Sáng nay trời đẹp, ông đi dạy vui nhé, đừng lo cho tôi đâu. Tôi đáp: cụ ăn sáng chưa, tôi mang khoai sang cho cụ nhé? Lão xua tay: tôi ăn rồi ông ạ, ông cứ đi dạy đi,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "tối dần fadeblack (đoạn bi)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC75-SHOT02",
+    "scene": 75,
+    "shot": 2,
+    "vo": [
+      "VO-325",
+      "VO-326"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 46,
+    "est_sec": 13.73,
+    "dialogue": "chiều tôi bận chút việc, ông đừng sang nhé. Tôi hỏi: chiều tôi sang ngồi chơi một lúc được không ạ? Lão đáp: chiều nay thì thôi ông ạ, để hôm khác nhé. Tôi yên tâm đi dạy, yên tâm một cách giả tạo mà chính",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ dần fade"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC75-SHOT03",
+    "scene": 75,
+    "shot": 3,
+    "vo": [
+      "VO-326",
+      "VO-327"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 42,
+    "est_sec": 12.53,
+    "dialogue": "tôi cũng không biết. Lời chào cuối qua hàng rào nghe bình thường đến đau lòng. Tôi đã đáp lại như mọi ngày, như không có gì sắp xảy ra cả, vậy mà đó là lần cuối tôi nghe lão chào tôi.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve chậm"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC76-SHOT01",
+    "scene": 76,
+    "shot": 1,
+    "vo": [
+      "VO-328",
+      "VO-329"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 46,
+    "est_sec": 13.73,
+    "dialogue": "Trẻ con đang đọc bài bỗng ngừng lại, nhìn ra cổng làng. Tôi nhìn theo thì thấy bóng lão chống gậy đi về phía cuối xóm, đi chậm mà không dừng lại đâu. Tôi gọi với theo: cụ Hạc ơi, cụ đi đâu thế hả cụ?",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ chồng dissolve"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC76-SHOT02",
+    "scene": 76,
+    "shot": 2,
+    "vo": [
+      "VO-329",
+      "VO-330"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 45,
+    "est_sec": 13.43,
+    "dialogue": "Lão chống gậy đi tiếp, không quay đầu lại, qua cổng nhà tôi cũng không ghé vào nữa. Tôi hạ tay xuống, nhìn bóng lão khuất dần cuối xóm. Tiếng đọc bài trong lớp cũng lặng theo, lặng như cả lớp vừa tiễn một người",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "gạt theo eyeline smoothleft/right"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC76-SHOT03",
+    "scene": 76,
+    "shot": 3,
+    "vo": [
+      "VO-330",
+      "VO-331"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 41,
+    "est_sec": 12.23,
+    "dialogue": "đi xa vậy. Bóng lão nhỏ dần trong chiều, tôi nhìn theo mà không gọi lại lần nữa. Đó là điều tôi ân hận nhất, ân hận vì đã để một bóng người đi khuất mà không chạy theo giữ lại.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve chậm"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC77-SHOT01",
+    "scene": 77,
+    "shot": 1,
+    "vo": [
+      "VO-332",
+      "VO-333"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "Chiều hôm sau, lão sang nhà Binh Tư. Tôi không có mặt hôm ấy đâu, Binh Tư kể lại sau này, kể từng chi tiết một mà giọng vẫn còn run. Binh Tư kể: cụ Hạc đứng ở cửa,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "gạt chéo diagtl/diagbr"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC77-SHOT02",
+    "scene": 77,
+    "shot": 2,
+    "vo": [
+      "VO-333",
+      "VO-334"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Binh Tư (245)"
+    ],
+    "words": 36,
+    "est_sec": 10.74,
+    "dialogue": "khép nép lắm ông giáo ạ. Tôi mời vào nhà, cụ cứ đứng ngoài hiên thôi, không chịu bước vào đâu. Cụ sang có việc gì, cụ cứ nói đi ạ. Cụ vào nhà ngồi đã,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "khép/mở vòng circleopen (chỉ khi có trăng/đèn/cửa/motif tròn, nếu không đổi dissolve)"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC77-SHOT03",
+    "scene": 77,
+    "shot": 3,
+    "vo": [
+      "VO-334",
+      "VO-335",
+      "VO-336"
+    ],
+    "speakers": [
+      "Binh Tư (245)",
+      "Lão Hạc (224)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 33,
+    "est_sec": 9.85,
+    "dialogue": "sao cụ cứ đứng ngoài thế này? Tôi đứng đây nói cũng được anh ạ, không cần vào nhà đâu. Anh nghe tôi nói một việc này nhé. Binh Tư ngạc nhiên lắm,",
+    "shot_type": "CHI TIẾT ĐẠO CỤ / MOTIF",
+    "transition_in": "cắt khớp đạo cụ match-cut"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC77-SHOT04",
+    "scene": 77,
+    "shot": 4,
+    "vo": [
+      "VO-336"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "cụ Hạc có bao giờ thế đâu, cụ nói nhỏ như sợ ai nghe thấy vậy. Bước qua ngưỡng cửa ấy là bước qua một quyết định không quay lại được nữa, mà lúc ấy không ai biết cả.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ chồng dissolve chậm"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC78-SHOT01",
+    "scene": 78,
+    "shot": 1,
+    "vo": [
+      "VO-337",
+      "VO-338"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "Binh Tư (245)"
+    ],
+    "words": 44,
+    "est_sec": 13.13,
+    "dialogue": "Anh Binh Tư, tôi xin ít bột đắng nhé. Chó lạ cứ phá vườn nhà tôi, tôi muốn trị nó anh ạ. Cụ mà cũng trị chó à? Cụ thương cậu Vàng thế cơ mà, sao nay cụ lại xin thứ này hả cụ?",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC78-SHOT02",
+    "scene": 78,
+    "shot": 2,
+    "vo": [
+      "VO-339",
+      "VO-340"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "Binh Tư (245)"
+    ],
+    "words": 46,
+    "est_sec": 13.73,
+    "dialogue": "Cậu Vàng thì tôi bán rồi, nên vườn chẳng còn ai trông nữa anh ạ. Chó lạ vào phá từ ngày cậu đi đấy. Cụ chắc chứ, thứ này mạnh lắm đấy cụ ạ. Vườn nhà cụ, chó lạ vào từ bao giờ thế hả cụ?",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC78-SHOT03",
+    "scene": 78,
+    "shot": 3,
+    "vo": [
+      "VO-341"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "Lão đáp: tôi chắc rồi, anh cho tôi xin nhé. Câu nói ấy nghe không xuôi chút nào, Binh Tư kể lại thế, không xuôi vì lão thương chó như con, vậy mà bỗng xin bột đắng trị chó.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC79-SHOT01",
+    "scene": 79,
+    "shot": 1,
+    "vo": [
+      "VO-342",
+      "VO-343"
+    ],
+    "speakers": [
+      "Binh Tư (245)",
+      "Lão Hạc (224)"
+    ],
+    "words": 37,
+    "est_sec": 11.04,
+    "dialogue": "Cụ cẩn thận nhé, thứ này mạnh lắm đấy. Cụ để xa trẻ con, đừng lẫn vào thức ăn, cụ nhớ chưa ạ? Tôi biết rồi anh ạ, anh yên tâm đi nhé. Tôi cẩn thận lắm,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC79-SHOT02",
+    "scene": 79,
+    "shot": 2,
+    "vo": [
+      "VO-343",
+      "VO-344",
+      "VO-345"
+    ],
+    "speakers": [
+      "Lão Hạc (224)",
+      "Binh Tư (245)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 38,
+    "est_sec": 11.34,
+    "dialogue": "anh đừng lo cho tôi làm gì. Cụ có chuyện gì giấu tôi không hả cụ? Cụ đổi ý thì mang trả tôi nhé, tôi nhận lại ngay, cụ đừng ngại đâu. Lão đáp: không có gì đâu,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC79-SHOT03",
+    "scene": 79,
+    "shot": 3,
+    "vo": [
+      "VO-345"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 38,
+    "est_sec": 11.34,
+    "dialogue": "tôi không đổi ý đâu anh ạ. Binh Tư đưa gói khăn, lòng ngờ ngợ không yên, ngờ mà không giữ lão lại được, vì lão nói bình thản quá, bình thản đến mức không ai dám ngăn.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC80-SHOT01",
+    "scene": 80,
+    "shot": 1,
+    "vo": [
+      "VO-346",
+      "VO-347"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 45,
+    "est_sec": 13.43,
+    "dialogue": "Lão cầm gói khăn, đi chậm về nhà. Đến cổng vườn, lão dừng lại, ghé nhìn vườn rất lâu mà không bước vào, nhìn như nhìn mặt con mình vậy. Mọi thứ nguyên vẹn như đã hứa với con: luống rau thẳng, bờ cỏ sạch,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC80-SHOT02",
+    "scene": 80,
+    "shot": 2,
+    "vo": [
+      "VO-347",
+      "VO-348"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 42,
+    "est_sec": 12.53,
+    "dialogue": "cổng vườn khép hờ. Lão gật đầu một mình, rồi quay vào nhà, không nói một lời nào cả. Binh Tư kể: cụ gật đầu với vườn, như chào ai vậy ông giáo ạ. Tôi hỏi: anh có gọi cụ lại không?",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC80-SHOT03",
+    "scene": 80,
+    "shot": 3,
+    "vo": [
+      "VO-348",
+      "VO-349"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 47,
+    "est_sec": 14.02,
+    "dialogue": "Anh đáp: tôi gọi rồi, cụ không quay lại đâu. Vườn xanh vì lời hứa, còn nhà vắng cũng vì lời hứa ấy. Lão nhìn vườn lần cuối, nhìn lâu như muốn ghi nhớ từng luống rau, để mang theo một hình ảnh nguyên vẹn mà đi.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC81-SHOT01",
+    "scene": 81,
+    "shot": 1,
+    "vo": [
+      "VO-350",
+      "VO-351"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 47,
+    "est_sec": 14.02,
+    "dialogue": "Đèn nhà lão tắt sớm hôm ấy, cửa đóng im ỉm. Tôi đi qua cánh cửa đóng ấy... mà không gõ, không gõ một tiếng nào cả. Tôi thì cứ nghĩ lão ngủ sớm cho lại sức, nên nghĩ thế rồi lại bước tiếp về nhà mình,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC81-SHOT02",
+    "scene": 81,
+    "shot": 2,
+    "vo": [
+      "VO-351",
+      "VO-352"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 50,
+    "est_sec": 14.92,
+    "dialogue": "mà không gõ cửa hỏi một câu. Cánh cửa ấy, tôi sẽ nhớ suốt đời, nhớ mỗi lần đi qua một cánh cửa đóng. Binh Tư đêm ấy cũng trằn trọc, định sáng mai sang hỏi lại lão cho rõ. Vậy mà sáng ra thì mọi chuyện đã muộn rồi,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC81-SHOT03",
+    "scene": 81,
+    "shot": 3,
+    "vo": [
+      "VO-352",
+      "VO-353"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 44,
+    "est_sec": 13.13,
+    "dialogue": "muộn cho cả hai chúng tôi. Tôi tôn trọng sự yên tĩnh của lão, vậy mà không biết đó là yên tĩnh cuối cùng. Có những lúc gõ cửa làm phiền người ta một chút, còn hơn đi qua rồi ân hận cả đời.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC82-SHOT01",
+    "scene": 82,
+    "shot": 1,
+    "vo": [
+      "VO-354",
+      "VO-355"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "Đêm ấy tôi trằn trọc mãi không ngủ được, vợ tôi cũng thức giấc theo. Bà hỏi khẽ: ông lo chuyện lão Hạc à, sao ông cứ trở mình mãi thế? Tôi đáp: mai tôi sang sớm bà ạ,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC82-SHOT02",
+    "scene": 82,
+    "shot": 2,
+    "vo": [
+      "VO-355",
+      "VO-356",
+      "VO-357"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Vợ ông giáo (128)"
+    ],
+    "words": 44,
+    "est_sec": 13.13,
+    "dialogue": "ở với cụ cả ngày luôn nhé. Bà bảo: ừ, mai sang sớm nhé ông, đừng hẹn nữa đấy. Ông có sang gõ cửa lão không? Đèn nhà lão tắt sớm thế, tôi cũng thấy lo lo ông ạ. Tôi đáp: mai sang sớm,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC82-SHOT03",
+    "scene": 82,
+    "shot": 3,
+    "vo": [
+      "VO-357"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "giờ để cụ ngủ đã bà ạ. Chữ mai trong đêm ấy nghe xa lắm, nhỏ thôi mà đè lên ngực tôi nặng như đá, còn ngoài sân gió qua hàng rào, không một tiếng sủa nào đáp lại nữa.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC83-SHOT01",
+    "scene": 83,
+    "shot": 1,
+    "vo": [
+      "VO-358",
+      "VO-359"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 41,
+    "est_sec": 12.23,
+    "dialogue": "Sáng hôm sau, người làng xôn xao trước cổng nhà lão. Gọi mãi không ai thưa, cổng vẫn đóng im, đóng một cách khác hẳn mọi ngày, đóng đến mức ai cũng sợ. Tôi chạy sang, hỏi dồn: lão Hạc đâu,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC83-SHOT02",
+    "scene": 83,
+    "shot": 2,
+    "vo": [
+      "VO-359",
+      "VO-360"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Binh Tư (245)"
+    ],
+    "words": 43,
+    "est_sec": 12.83,
+    "dialogue": "lão làm sao rồi hả các bác? Binh Tư cũng chạy đến, mặt tái đi, nói mà giọng nghẹn lại. Tối qua cụ còn sang nhà tôi cơ mà... cụ còn đứng ở cửa nhà tôi nói chuyện hẳn hoi ông giáo ạ.",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC83-SHOT03",
+    "scene": 83,
+    "shot": 3,
+    "vo": [
+      "VO-361"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "Không ai nói thành lời điều mọi người đang sợ cả. Cánh cổng trong câu chuyện mở đầu, chính là lúc này đây, cánh cổng đóng hôm ấy không còn là cổng nữa, nó là một câu trả lời.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC84-SHOT01",
+    "scene": 84,
+    "shot": 1,
+    "vo": [
+      "VO-362",
+      "VO-363"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 49,
+    "est_sec": 14.62,
+    "dialogue": "Cánh cửa mở ra. Bên trong tối và lặng, lặng đến mức tôi không dám bước vào ngay, chỉ đứng ở ngưỡng cửa mà gọi khẽ một tiếng cụ Hạc. Tôi không kể thêm điều gì trong nhà ấy đâu. Lão đã lặng lẽ bước ra khỏi cuộc đời,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC84-SHOT02",
+    "scene": 84,
+    "shot": 2,
+    "vo": [
+      "VO-363",
+      "VO-364"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 44,
+    "est_sec": 13.13,
+    "dialogue": "không phiền ai, không đụng vào tiền của con, đúng như lão đã sắp xếp từ lâu rồi. Yên lòng của lão, thành nỗi đau của người ở lại như thế đấy. Tôi đứng ở ngưỡng cửa rất lâu, gọi thêm một tiếng nữa,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC84-SHOT03",
+    "scene": 84,
+    "shot": 3,
+    "vo": [
+      "VO-364",
+      "VO-365"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 49,
+    "est_sec": 14.62,
+    "dialogue": "vậy mà không ai thưa, lần này không ai thưa thật rồi. Cánh cửa mở ra, và mọi điều tôi không dám nghĩ đều đã ở đó, lặng lẽ chờ tôi hiểu. Tôi hiểu ra thì đã muộn, muộn cho một lời gõ cửa từ đêm hôm trước rồi.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC85-SHOT01",
+    "scene": 85,
+    "shot": 1,
+    "vo": [
+      "VO-366"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "Người làng lặng lẽ lo hậu sự cho lão, lo đúng như lời lão dặn, không phiền ai thêm một đồng nào ngoài khoản lão để riêng. Vợ tôi khóc khẽ: ba mươi đồng lo hậu sự đúng dặn",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC85-SHOT02",
+    "scene": 85,
+    "shot": 2,
+    "vo": [
+      "VO-366",
+      "VO-367"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 46,
+    "est_sec": 13.73,
+    "dialogue": "rồi ông ạ, đúng từng đồng một. Người từng bàn tán đầu ngõ, nay lặng lẽ quét sân nhà lão, quét rất kỹ, không ai bàn tán, không ai cười nữa cả. Giấy vườn vẫn nguyên, chỉ người giữ lời hứa là không còn nữa thôi.",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC85-SHOT03",
+    "scene": 85,
+    "shot": 3,
+    "vo": [
+      "VO-368"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 37,
+    "est_sec": 11.04,
+    "dialogue": "Lão nằm lại ven làng, mộ đơn sơ, cỏ xanh. Từ mộ nhìn ra thấy vườn nhà lão xanh xa xa, xanh như lão vẫn đang trông hộ vậy, trông hộ đến tận khi không còn nữa.",
+    "shot_type": "CHI TIẾT ĐẠO CỤ / MOTIF",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC85-SHOT04",
+    "scene": 85,
+    "shot": 4,
+    "vo": [
+      "VO-369"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "Cả xóm lặng lẽ làm phần việc cuối cho một người cả đời sợ phiền người khác. Việc cuối ấy lão cũng đã lo sẵn rồi, lo đến mức người ở lại chỉ còn biết khóc mà làm theo thôi.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC86-SHOT01",
+    "scene": 86,
+    "shot": 1,
+    "vo": [
+      "VO-370",
+      "VO-371"
+    ],
+    "speakers": [
+      "Binh Tư (245)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 46,
+    "est_sec": 13.73,
+    "dialogue": "Hôm qua cụ Hạc xin tôi gói bột đắng ông giáo ạ. Cụ nói trị chó phá vườn, tôi đã ngờ ngợ rồi, vậy mà tôi vẫn đưa, tôi ân hận quá. Tôi hỏi: anh đưa thật à? Binh Tư đáp: cụ thương cậu Vàng thế,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC86-SHOT02",
+    "scene": 86,
+    "shot": 2,
+    "vo": [
+      "VO-371",
+      "VO-372"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "tôi đâu có ngờ được điều này đâu ông, ai mà ngờ nổi chứ. Tôi bảo: không phải lỗi của anh đâu, cụ quyết từ lâu rồi, từ ngày bán cậu Vàng cơ. Ra đi cũng lo không phiền ai,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC86-SHOT03",
+    "scene": 86,
+    "shot": 3,
+    "vo": [
+      "VO-372",
+      "VO-373"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 45,
+    "est_sec": 13.43,
+    "dialogue": "cụ tính hết cả rồi anh ạ. Binh Tư khóc, tôi nói không phải lỗi của anh. Câu ấy tôi nói cho anh, mà cũng là nói cho chính mình nữa, nói cho người đã đi qua cửa đóng mà không gõ đêm hôm trước.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC87-SHOT01",
+    "scene": 87,
+    "shot": 1,
+    "vo": [
+      "VO-374",
+      "VO-375"
+    ],
+    "speakers": [
+      "Binh Tư (245)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 35,
+    "est_sec": 10.44,
+    "dialogue": "Cụ quyết từ bao giờ hả ông? Tự lo được, yên lòng, cụ nói mãi những câu ấy, tôi nghe mãi mà không hiểu gì cả. Tôi đáp: từ ngày bán cậu cơ anh ạ,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC87-SHOT02",
+    "scene": 87,
+    "shot": 2,
+    "vo": [
+      "VO-375",
+      "VO-376"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 42,
+    "est_sec": 12.53,
+    "dialogue": "để tiền của con còn nguyên vẹn. Tôi cũng nghe mãi, vậy mà hiểu ra quá muộn, muộn như anh vậy thôi. Vợ tôi nấu cháo, định mang sang nhà lão như mọi khi. Rồi nhớ ra, bà đặt bát cháo xuống,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC87-SHOT03",
+    "scene": 87,
+    "shot": 3,
+    "vo": [
+      "VO-376",
+      "VO-377"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Vợ ông giáo (128)"
+    ],
+    "words": 38,
+    "est_sec": 11.34,
+    "dialogue": "khóc lặng lẽ bên bếp, khóc không thành tiếng. Câu xin lửa hôm ấy, tôi ân hận mãi ông ạ. Giá tôi đừng nói câu ấy, lão đã còn sang nhà mình, còn ngồi đây với mình rồi.",
+    "shot_type": "CHI TIẾT ĐẠO CỤ / MOTIF",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC87-SHOT04",
+    "scene": 87,
+    "shot": 4,
+    "vo": [
+      "VO-378"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 36,
+    "est_sec": 10.74,
+    "dialogue": "Tôi đáp: lão không giận bà đâu, lão thương mọi người mà. Có những điều chỉ hiểu được khi đã không còn kịp nữa, hiểu ra rồi thì chỉ còn biết đứng lặng rất lâu thôi.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC88-SHOT01",
+    "scene": 88,
+    "shot": 1,
+    "vo": [
+      "VO-379",
+      "VO-380"
+    ],
+    "speakers": [
+      "Vợ ông giáo (128)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 32,
+    "est_sec": 9.55,
+    "dialogue": "Ông nhớ nhất điều gì ở lão Hạc hả ông? Nhớ câu nào của lão nhất, ông kể tôi nghe với nhé. Tôi đáp: suất cơm sòng phẳng, phân công rõ ràng,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC88-SHOT02",
+    "scene": 88,
+    "shot": 2,
+    "vo": [
+      "VO-380"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 38,
+    "est_sec": 11.34,
+    "dialogue": "những câu ngày ấy nghe là cười được ngay. Ngày ấy thì phân công là chuyện cười, còn sau này thì phân công lại thành lời hứa, tôi giữ vườn, Binh Tư giữ cổng, mỗi người một việc.",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC88-SHOT03",
+    "scene": 88,
+    "shot": 3,
+    "vo": [
+      "VO-381",
+      "VO-382"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "Ngày ấy yên lòng là câu nói thường thôi. Sau này yên lòng là lời lão để lại trước khi đi, để lại cho người ở lại nghe mà đau mãi không thôi. Lão không gàn đâu bà ạ.",
+    "shot_type": "CHI TIẾT ĐẠO CỤ / MOTIF",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC88-SHOT04",
+    "scene": 88,
+    "shot": 4,
+    "vo": [
+      "VO-382"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 38,
+    "est_sec": 11.34,
+    "dialogue": "Lão thương con, thương cậu Vàng, thương đến mức tự mình gánh hết, không để ai gánh thay một phần nào cả. Mọi câu nói đùa ngày trước quay lại, lần này không còn ai cười nữa rồi.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC89-SHOT01",
+    "scene": 89,
+    "shot": 1,
+    "vo": [
+      "VO-383",
+      "VO-384"
+    ],
+    "speakers": [
+      "Binh Tư (245)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 45,
+    "est_sec": 13.43,
+    "dialogue": "Vườn này giữ đến bao giờ hả ông, con cụ có về không? Giữ mãi thế này, ông có mệt không, ông nói tôi nghe với nhé. Tôi đáp: giữ đến khi con cụ về, hoặc đến khi tôi không còn sức nữa anh ạ.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC89-SHOT02",
+    "scene": 89,
+    "shot": 2,
+    "vo": [
+      "VO-384",
+      "VO-385"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 48,
+    "est_sec": 14.32,
+    "dialogue": "Tôi và Binh Tư thay nhau chăm vườn nhà lão, cuốc đất, tưới rau, giữ luống thẳng như lão từng giữ vậy. Mỗi lần ra vườn, tôi lại nhớ câu trông hộ thôi của lão. Giờ đến lượt tôi trông hộ rồi, trông hộ lời hứa của lão,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC89-SHOT03",
+    "scene": 89,
+    "shot": 3,
+    "vo": [
+      "VO-385",
+      "VO-386"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 47,
+    "est_sec": 14.02,
+    "dialogue": "chờ con lão về mà nhận lại vườn. Người gạ vườn đi qua cổng, nhìn vườn xanh, gật đầu chào tôi rồi đi tiếp. Hắn không gạ mua nữa đâu, vườn này không còn là món hàng nữa, nó là một lời hứa đang chờ người về.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC90-SHOT01",
+    "scene": 90,
+    "shot": 1,
+    "vo": [
+      "VO-387",
+      "VO-388"
+    ],
+    "speakers": [
+      "Vợ ông giáo (128)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 47,
+    "est_sec": 14.02,
+    "dialogue": "Con lão về, ông nói gì với anh ta hả ông? Ông tính nói câu đầu tiên là câu gì, ông nghĩ chưa? Tôi đáp: tôi sẽ nói cha anh thương anh lắm, cha chỉ chờ anh về thôi. Giấy vườn ba sào tôi vẫn giữ nguyên",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC90-SHOT02",
+    "scene": 90,
+    "shot": 2,
+    "vo": [
+      "VO-388",
+      "VO-389"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 47,
+    "est_sec": 14.02,
+    "dialogue": "trong hòm gỗ, không thiếu một tờ nào đâu bà ạ. Lá thư tôi viết sẵn kể chuyện cậu Vàng, tiền còn nguyên, vườn vẫn xanh, kể hết những điều cha anh ấy đã giữ. Nếu tôi không còn nữa thì lá thư sẽ nói thay tôi,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC90-SHOT03",
+    "scene": 90,
+    "shot": 3,
+    "vo": [
+      "VO-389",
+      "VO-390"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 46,
+    "est_sec": 13.73,
+    "dialogue": "nói rõ ràng từng việc một. Nếu anh ta về, anh ta sẽ thấy vườn xanh, giấy vườn nguyên vẹn như cha mình đã hứa. Đó là lời hẹn tôi giữ thay lão Hạc, giữ như giữ một cánh cổng chưa được phép đóng lại vậy.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC91-SHOT01",
+    "scene": 91,
+    "shot": 1,
+    "vo": [
+      "VO-391",
+      "VO-392"
+    ],
+    "speakers": [
+      "Học trò (238)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "Thầy ơi, con thuộc bài rồi đấy ạ. Mà lão Hạc đi đâu rồi hả thầy, sao con không thấy lão nữa? Tôi đáp: lão đi xa rồi, các em ngoan nhé, học bài giỏi nhé. Đứa ấy hỏi tiếp:",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC91-SHOT02",
+    "scene": 91,
+    "shot": 2,
+    "vo": [
+      "VO-392",
+      "VO-393"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 37,
+    "est_sec": 11.04,
+    "dialogue": "cậu Vàng có đi theo lão không hả thầy? Tôi im một lúc lâu, rồi gật đầu, gật đầu mà không nói thêm được câu nào. Một đứa khác hỏi khẽ: thầy có nhớ cậu không ạ?",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC91-SHOT03",
+    "scene": 91,
+    "shot": 3,
+    "vo": [
+      "VO-394"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 38,
+    "est_sec": 11.34,
+    "dialogue": "Tôi đáp: nhớ chứ, cả lớp mình nhớ cậu mà, nhớ lắm chứ. Câu hỏi trong veo ấy là lời tiễn biệt đẹp nhất dành cho cậu, đẹp hơn mọi lời người lớn chúng tôi nói với nhau.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC92-SHOT01",
+    "scene": 92,
+    "shot": 1,
+    "vo": [
+      "VO-395"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 43,
+    "est_sec": 12.83,
+    "dialogue": "Tôi bật nói với vợ: một người như thế ấy... một người như thế ấy! Cả đời giữ vườn, giữ tiền cho con, thương cậu như con, vậy mà chúng tôi gọi lão là gàn, gọi một cách nhẹ nhàng đến vô tâm.",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC92-SHOT02",
+    "scene": 92,
+    "shot": 2,
+    "vo": [
+      "VO-396",
+      "VO-397"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)",
+      "Vợ ông giáo (128)"
+    ],
+    "words": 47,
+    "est_sec": 14.02,
+    "dialogue": "Tôi đã cười lão, đã đi qua cửa đóng mà không gõ. Đã thương lão rồi, nhưng thương chưa đủ sớm, thương muộn thì thương mấy cũng thành ân hận thôi bà ạ. Mai ông còn đi qua cửa đóng nữa không? Ông hứa với tôi đi,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC92-SHOT03",
+    "scene": 92,
+    "shot": 3,
+    "vo": [
+      "VO-397",
+      "VO-398"
+    ],
+    "speakers": [
+      "Vợ ông giáo (128)",
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 50,
+    "est_sec": 14.92,
+    "dialogue": "hứa rõ ràng một câu nhé ông. Tôi đáp: không đâu, tôi sẽ gõ cửa, ở lại hỏi cho rõ ràng mới thôi. Một người như thế ấy, nếu còn ở quanh ta, xin hãy gõ cửa sớm hơn nhé, đừng chờ đến khi cổng đóng mới hiểu lòng người.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC93-SHOT01",
+    "scene": 93,
+    "shot": 1,
+    "vo": [
+      "VO-399",
+      "VO-400"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 45,
+    "est_sec": 13.43,
+    "dialogue": "Chiều nay tôi lại đứng bên hàng rào, nhìn sang sân lão. Tôi chào trong lòng: cụ Hạc ơi, tôi nhớ cụ lắm, nhớ cả cậu Vàng nữa cụ ạ. Nắng vẫn vàng, vườn vẫn xanh, nhà vẫn vắng như thế đấy. Không tiếng sủa,",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC93-SHOT02",
+    "scene": 93,
+    "shot": 2,
+    "vo": [
+      "VO-400",
+      "VO-401"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 44,
+    "est_sec": 13.13,
+    "dialogue": "không tiếng lão dỗ cậu ăn cơm nữa, chỉ còn gió qua hàng rào thôi. Tôi nhớ hai suất cơm sòng phẳng ngày nào, nhớ câu cậu buồn trước, tôi buồn theo sau của lão. Giờ cả hai suất đều vắng người ăn rồi,",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC93-SHOT03",
+    "scene": 93,
+    "shot": 3,
+    "vo": [
+      "VO-401",
+      "VO-402"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 51,
+    "est_sec": 15.22,
+    "dialogue": "vắng một cách yên tĩnh đến đau lòng. Cậu Vàng ơi, ông giáo không gọi cậu là chó nữa đâu nhé. Cậu là cậu, là người nhà của lão, là phần còn lại của một người con đi xa, ông giáo hiểu rồi, hiểu muộn nhưng hiểu thật rồi cậu ạ.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC94-SHOT01",
+    "scene": 94,
+    "shot": 1,
+    "vo": [
+      "VO-403"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 43,
+    "est_sec": 12.83,
+    "dialogue": "Bạn từng cười một người, rồi mới biết họ đang gánh một nỗi đau không nói thành lời chưa? Theo bạn, lão bán cậu Vàng là đúng hay sai, và nếu là ông giáo, bạn có nhận ra để ngăn lão lại không?",
+    "shot_type": "TOÀN CẢNH THIẾT LẬP",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC94-SHOT02",
+    "scene": 94,
+    "shot": 2,
+    "vo": [
+      "VO-404"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 36,
+    "est_sec": 10.74,
+    "dialogue": "Bạn sẽ gõ cánh cửa đóng ấy, hay đi qua như tôi đã đi qua? Hãy để lại suy nghĩ của bạn ở phần bình luận nhé, tôi đọc hết, đọc chậm rãi từng dòng một.",
+    "shot_type": "CẬN PHẢN ỨNG",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC94-SHOT03",
+    "scene": 94,
+    "shot": 3,
+    "vo": [
+      "VO-405"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 40,
+    "est_sec": 11.94,
+    "dialogue": "Và theo dõi Truyện Thế Giới nhé, để nghe tiếp những câu chuyện như thế này. Còn bạn, có ai quanh mình đang lặng lẽ giữ một lời hứa như lão không, hãy kể tôi nghe trước khi mọi cánh",
+    "shot_type": "CHI TIẾT ĐẠO CỤ / MOTIF",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  },
+  {
+    "code": "LH-VI-HINH-51-SC94-SHOT04",
+    "scene": 94,
+    "shot": 4,
+    "vo": [
+      "VO-405",
+      "VO-406"
+    ],
+    "speakers": [
+      "NGƯỜI DẪN — ông giáo (GM-1230)"
+    ],
+    "words": 39,
+    "est_sec": 11.64,
+    "dialogue": "cổng khép lại nhé. Cảm ơn bạn đã ở lại đến cuối câu chuyện. Hẹn gặp bạn ở câu chuyện tiếp theo, hẹn gặp ở một cánh cổng khác, nơi chúng ta sẽ gõ cửa sớm hơn một chút.",
+    "shot_type": "TOÀN CẢNH THU / LIA NGƯỢC",
+    "transition_in": "mờ dần fade/dissolve chậm, không hiệu ứng vui"
+  }
+]
