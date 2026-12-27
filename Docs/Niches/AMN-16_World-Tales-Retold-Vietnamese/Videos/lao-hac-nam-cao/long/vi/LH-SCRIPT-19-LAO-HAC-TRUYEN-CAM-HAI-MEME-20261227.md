@@ -1,11 +1,30 @@
 # LH-SCRIPT-19 — LÃO HẠC (Nam Cao) | Kịch bản 94 cảnh truyền cảm, hài tinh tế + meme thoại (2026-12-27)
 
 > Mã số: **LH-SCRIPT-19**. Bản trước LH-SCRIPT-18; owner phán chưa truyền cảm, nhắc hài tinh tế trong lời văn, thêm meme cho thoại giảm sau bán Cậu Vàng, cắt bi cuối. Meme theo rules/08 + bảng thay từ: chỉ lời người dẫn/thoại hài (ông giáo, vợ, học trò, bán cá, Binh Tư đầu), không đùa trên nỗi đau lão, không meme cảnh bi đỉnh, cắt hẳn meme từ cảnh 50 trở đi (giảm mạnh 50–77 chỉ còn ấm/xuống, 78–94 không meme). Mỗi cảnh thêm một nhịp lời dẫn cảm xúc/cảm giác để người nghe hình dung, giữ 94 cảnh/sân khấu phụ/giới thiệu tác phẩm cảnh 02. Bản trước: `01-KICH-BAN-LAO-HAC-BAN-DAI-CUON.md` (94 cảnh, 2026-12-24) + đoạn đầu giật gân/hài và mẫu 52 VO 27/12. Owner chốt 27/12: thêm nhân vật thì kịch bản phải sửa đổi, nhân vật nào cũng phải có sân khấu. Bản này giữ nguyên khung 94 cảnh, không thêm cảnh dư: sân khấu nhân vật phụ được dệt vào cảnh sẵn có thành vòng setup → cao trào → callback.
-> Trạng thái: **chờ owner duyệt kịch bản. Chưa gen giọng/hình toàn tập, chưa đăng.**
+> Trạng thái: **đã bị thay bởi LH-SCRIPT-26 (27/12, viết lại toàn 94 cảnh theo mẫu LH-SCRIPT-24, QC độc lập PASS chờ owner duyệt). File này giữ để truy vết, không dùng làm bản chính. Chưa đăng.**
 > Log đọc rule trước khi sửa: skill `narrated_story_video_production`; mục lục rule gốc `00_MUC_LUC_RULE_GOC.md`; rule liên quan 01 editorial, 03 style/voice, 08 từ nhạy cảm, 13 script/voice (snapshot Youtube-Plan trong skill); bảng 12 nhân vật `LH-NEO-00`; log giọng `LH-LOG-17`. Lệnh owner mới nhất thắng rule cũ khi xung đột.
 > Nguyên tắc kể chuyện bằng lời dẫn (owner 27/12): phim kể chuyện bằng lời dẫn, hình ảnh AI và âm thanh chỉ minh họa; không cắt miêu tả chỉ để show-don't-tell, không mặc định hình truyền tải thay lời kể, không làm nhạt chi tiết khơi gợi có chủ đích; ưu tiên cảm xúc người nghe, nhịp đọc, khả năng hình dung; chỉ sửa khi câu gượng, lặp ý, thiếu logic hoặc đứt mạch cảm xúc.
 > Hài tình huống setup → ngắt → punchline → phản ứng/callback, dày nửa đầu, giảm sau khi bán Cậu Vàng (cảnh 50), cắt hẳn hài/meme/badge vui từ cảnh xin bột đắng (78). Nhạy cảm chỉ hàm ý, quét danh sách ở cuối file = 0.
 > Quy ước: chữ trong ngoặc kép là chữ đưa vào TTS nguyên văn. `...` = ngắt. Thẻ diễn ngoặc vuông đi cùng dòng, ngắt ghi tại điểm ngắt, punchline cuối hơi thở + lặng sau. Dòng `[SÂN KHẤU ...]` là chỉ dẫn sản xuất, không đọc.
+
+## Bảng giới tính + xưng hô 12 nhân vật (khóa theo neo LH-NEO-00, owner nhắc 27/12 21:05)
+
+> ⚠️ Đọc bảng này trước khi viết/sửa thoại, cast giọng, gen hình. Giới tính lấy theo bảng neo nhân vật, không suy từ tên vai. Lỗi đã bắt: người bán cá là **nam** mà thoại gọi "cô" (sửa thành "chú" ở LH-23). Vai nhóm (hàng xóm, học trò) hình cảnh có cả nam lẫn nữ, nhưng nhân vật đại diện có thoại/giọng riêng thì theo neo chính ghi dưới đây.
+
+| Mã | Nhân vật | Giới tính theo neo | Người khác gọi | Tự xưng / gọi người khác | Cấm nhầm |
+|---|---|---|---|---|---|
+| LH-NV-01 | Lão Hạc | Nam, già | cụ / cụ Hạc / lão (lời dẫn ông giáo) | tôi; gọi ông giáo là "ông giáo / ông ạ", Cậu Vàng là "cậu", người bán cá là "chú", con trai là "con / nó" | Không gọi bán cá là cô |
+| LH-NV-02 | Cậu Vàng | Chó đực | cậu / cậu Vàng (mọi người) | Không thoại, chỉ sủa/vẫy đuôi trong lời dẫn | Không gọi là "nó" trong thoại của lão (lão luôn gọi "cậu"); người mua gọi "nó" là cố ý lạnh |
+| LH-NV-03 | Ông giáo (người dẫn) | Nam, trung niên | ông giáo / ông ạ / thầy (học trò) | tôi; gọi lão là "lão / cụ", vợ là "vợ tôi / bà", học trò là "các em" | Người dẫn duy nhất; thoại nhân vật khác không viết kiểu dẫn truyện |
+| LH-NV-04 | Vợ ông giáo | Nữ, trung niên | bà / vợ tôi (ông giáo) | tôi/bà; gọi chồng là "ông" | Không gọi là cô/chị |
+| LH-NV-05 | Binh Tư | Nam, khỏe, láu cá | anh Binh Tư (ông giáo hỏi lão) | tôi; gọi ông giáo là "ông giáo ơi / ông ạ", lão là "cụ Hạc / cụ" | Không phải nữ |
+| LH-NV-06 | Con trai Lão Hạc | Nam, trẻ (vắng mặt) | con / con trai / nó (lão, lời dẫn) | Không thoại, không tên | Không bịa tên/giọng/số phận |
+| LH-NV-07 | Hàng xóm / người làng | Đại diện có thoại: **nam** trung niên (neo 07); cảnh tụm có cả nam lẫn nữ | hàng xóm / người làng | cháu/tôi; gọi lão là "cụ" | Cast giọng đại diện là giọng nam; không gán thoại đại diện cho nhân vật nữ trong cảnh tụm |
+| LH-NV-08 | Người bán cá | **Nam** trung niên (neo LH-NEO-08) | **chú** (lão gọi) | tôi; gọi lão là "cụ / cụ ạ", Cậu Vàng là "cậu" | **Cấm gọi "cô"**; giọng tươi tỉnh chợ sớm, không buồn/mệt |
+| LH-NV-09 | Học trò | Đại diện có thoại: **bé trai** (neo LH-NEO-09); nhóm lớp có cả bé gái | các em / cháu (ông giáo) | em/cháu; gọi ông giáo là "thầy", Cậu Vàng là "cậu" | Giọng 238 đọc mọi thoại trẻ con; không đổi đứa hay hỏi thành bé gái |
+| LH-NV-10 | Người mua Cậu Vàng | Nam trung niên (neo LH-NEO-10) | người mua / hắn (lời dẫn, lạnh) | tôi; gọi lão là "cụ", Cậu Vàng là "nó / cậu" | Cast giọng nam; không ác hóa thành phản diện |
+| LH-NV-11 | Người gạ mua vườn | Nam trung niên (neo LH-NEO-11) | người gạ vườn / hắn (lời dẫn) | tôi/cháu; gọi lão là "cụ" | Cast giọng nam, nói ngọt |
+| LH-NV-12 | Cô gái hồi tưởng | Nữ trẻ (neo LH-NEO-12) | cô gái (lời dẫn) | Không thoại, không tên | Không bịa tên/giọng/số phận |
 
 ## Bảng khóa giọng LH-17 (owner khóa 27/12) + vai chờ cast
 
