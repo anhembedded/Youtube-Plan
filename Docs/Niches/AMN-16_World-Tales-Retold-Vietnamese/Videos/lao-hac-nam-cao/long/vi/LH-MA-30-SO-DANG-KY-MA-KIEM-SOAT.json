@@ -1,0 +1,2023 @@
+{
+  "code": "LH-MA-30",
+  "rule": "Toan bo tai lieu/hinh/video phai co ma so kiem soat (owner 2026-12-27)",
+  "count": 403,
+  "files": [
+    {
+      "code": "LH-XOA-29-HINH-CU-KHONG-TRONG-KICH-BAN",
+      "path": "LH-XOA-29-HINH-CU-KHONG-TRONG-KICH-BAN.md",
+      "bytes": 22594
+    },
+    {
+      "code": "LH-28-BANG-CAST-GIONG",
+      "path": "giong/LH-28-BANG-CAST-GIONG-20261227.md",
+      "bytes": 4239
+    },
+    {
+      "code": "LH-DOC-28",
+      "path": "giong/finish_LH-28.py",
+      "bytes": 7517
+    },
+    {
+      "code": "LH-DOC-28-2",
+      "path": "giong/gen_LH-28.log",
+      "bytes": 2531
+    },
+    {
+      "code": "LH-DOC-28-3",
+      "path": "giong/gen_LH-28.py",
+      "bytes": 6044
+    },
+    {
+      "code": "LH-GIONG-28-SC01-VO-001",
+      "path": "giong/segments/001-SC01-ke.wav",
+      "bytes": 1221164
+    },
+    {
+      "code": "LH-GIONG-28-SC01-VO-002",
+      "path": "giong/segments/002-SC01-binh.wav",
+      "bytes": 307244
+    },
+    {
+      "code": "LH-GIONG-28-SC01-VO-003",
+      "path": "giong/segments/003-SC01-ke.wav",
+      "bytes": 1044524
+    },
+    {
+      "code": "LH-GIONG-28-SC01-VO-004",
+      "path": "giong/segments/004-SC01-binh.wav",
+      "bytes": 380386
+    },
+    {
+      "code": "LH-GIONG-28-SC01-VO-005",
+      "path": "giong/segments/005-SC01-ke.wav",
+      "bytes": 1221164
+    },
+    {
+      "code": "LH-GIONG-28-SC02-VO-006",
+      "path": "giong/segments/006-SC02-ke.wav",
+      "bytes": 1374764
+    },
+    {
+      "code": "LH-GIONG-28-SC02-VO-007",
+      "path": "giong/segments/007-SC02-ke.wav",
+      "bytes": 806444
+    },
+    {
+      "code": "LH-GIONG-28-SC02-VO-008",
+      "path": "giong/segments/008-SC02-ke.wav",
+      "bytes": 844844
+    },
+    {
+      "code": "LH-GIONG-28-SC02-VO-009",
+      "path": "giong/segments/009-SC02-lao.wav",
+      "bytes": 323412
+    },
+    {
+      "code": "LH-GIONG-28-SC02-VO-010",
+      "path": "giong/segments/010-SC02-ke.wav",
+      "bytes": 1213484
+    },
+    {
+      "code": "LH-GIONG-28-SC02-VO-011",
+      "path": "giong/segments/011-SC02-ke.wav",
+      "bytes": 1374764
+    },
+    {
+      "code": "LH-GIONG-28-SC03-VO-012",
+      "path": "giong/segments/012-SC03-ke.wav",
+      "bytes": 1443884
+    },
+    {
+      "code": "LH-GIONG-28-SC03-VO-013",
+      "path": "giong/segments/013-SC03-ke.wav",
+      "bytes": 1459244
+    },
+    {
+      "code": "LH-GIONG-28-SC03-VO-014",
+      "path": "giong/segments/014-SC03-lao.wav",
+      "bytes": 363832
+    },
+    {
+      "code": "LH-GIONG-28-SC03-VO-015",
+      "path": "giong/segments/015-SC03-ke.wav",
+      "bytes": 967724
+    },
+    {
+      "code": "LH-GIONG-28-SC04-VO-016",
+      "path": "giong/segments/016-SC04-ke.wav",
+      "bytes": 1090604
+    },
+    {
+      "code": "LH-GIONG-28-SC04-VO-017",
+      "path": "giong/segments/017-SC04-ke.wav",
+      "bytes": 921644
+    },
+    {
+      "code": "LH-GIONG-28-SC04-VO-018",
+      "path": "giong/segments/018-SC04-ke.wav",
+      "bytes": 890924
+    },
+    {
+      "code": "LH-GIONG-28-SC05-VO-019",
+      "path": "giong/segments/019-SC05-ke.wav",
+      "bytes": 1436204
+    },
+    {
+      "code": "LH-GIONG-28-SC05-VO-020",
+      "path": "giong/segments/020-SC05-vo.wav",
+      "bytes": 632514
+    },
+    {
+      "code": "LH-GIONG-28-SC05-VO-021",
+      "path": "giong/segments/021-SC05-ke.wav",
+      "bytes": 1205804
+    },
+    {
+      "code": "LH-GIONG-28-SC05-VO-022",
+      "path": "giong/segments/022-SC05-ke.wav",
+      "bytes": 952364
+    },
+    {
+      "code": "LH-GIONG-28-SC06-VO-023",
+      "path": "giong/segments/023-SC06-ke.wav",
+      "bytes": 1443884
+    },
+    {
+      "code": "LH-GIONG-28-SC06-VO-024",
+      "path": "giong/segments/024-SC06-ke.wav",
+      "bytes": 1282604
+    },
+    {
+      "code": "LH-GIONG-28-SC07-VO-025",
+      "path": "giong/segments/025-SC07-ke.wav",
+      "bytes": 1497644
+    },
+    {
+      "code": "LH-GIONG-28-SC07-VO-026",
+      "path": "giong/segments/026-SC07-ke.wav",
+      "bytes": 1021484
+    },
+    {
+      "code": "LH-GIONG-28-SC07-VO-027",
+      "path": "giong/segments/027-SC07-tre.wav",
+      "bytes": 216276
+    },
+    {
+      "code": "LH-GIONG-28-SC07-VO-028",
+      "path": "giong/segments/028-SC07-ke.wav",
+      "bytes": 1582124
+    },
+    {
+      "code": "LH-GIONG-28-SC08-VO-029",
+      "path": "giong/segments/029-SC08-ke.wav",
+      "bytes": 944684
+    },
+    {
+      "code": "LH-GIONG-28-SC08-VO-030",
+      "path": "giong/segments/030-SC08-ban.wav",
+      "bytes": 558588
+    },
+    {
+      "code": "LH-GIONG-28-SC08-VO-031",
+      "path": "giong/segments/031-SC08-lao.wav",
+      "bytes": 428506
+    },
+    {
+      "code": "LH-GIONG-28-SC08-VO-032",
+      "path": "giong/segments/032-SC08-ban.wav",
+      "bytes": 579534
+    },
+    {
+      "code": "LH-GIONG-28-SC08-VO-033",
+      "path": "giong/segments/033-SC08-lao.wav",
+      "bytes": 331496
+    },
+    {
+      "code": "LH-GIONG-28-SC08-VO-034",
+      "path": "giong/segments/034-SC08-ban.wav",
+      "bytes": 495752
+    },
+    {
+      "code": "LH-GIONG-28-SC08-VO-035",
+      "path": "giong/segments/035-SC08-lao.wav",
+      "bytes": 371916
+    },
+    {
+      "code": "LH-GIONG-28-SC08-VO-036",
+      "path": "giong/segments/036-SC08-ban.wav",
+      "bytes": 775024
+    },
+    {
+      "code": "LH-GIONG-28-SC08-VO-037",
+      "path": "giong/segments/037-SC08-lao.wav",
+      "bytes": 388086
+    },
+    {
+      "code": "LH-GIONG-28-SC08-VO-038",
+      "path": "giong/segments/038-SC08-ke.wav",
+      "bytes": 622124
+    },
+    {
+      "code": "LH-GIONG-28-SC08-VO-039",
+      "path": "giong/segments/039-SC08-ke.wav",
+      "bytes": 1121324
+    },
+    {
+      "code": "LH-GIONG-28-SC09-VO-040",
+      "path": "giong/segments/040-SC09-ke.wav",
+      "bytes": 1267244
+    },
+    {
+      "code": "LH-GIONG-28-SC09-VO-041",
+      "path": "giong/segments/041-SC09-ke.wav",
+      "bytes": 752684
+    },
+    {
+      "code": "LH-GIONG-28-SC09-VO-042",
+      "path": "giong/segments/042-SC09-vo.wav",
+      "bytes": 512044
+    },
+    {
+      "code": "LH-GIONG-28-SC09-VO-043",
+      "path": "giong/segments/043-SC09-ke.wav",
+      "bytes": 929324
+    },
+    {
+      "code": "LH-GIONG-28-SC09-VO-044",
+      "path": "giong/segments/044-SC09-ke.wav",
+      "bytes": 1129004
+    },
+    {
+      "code": "LH-GIONG-28-SC10-VO-045",
+      "path": "giong/segments/045-SC10-ke.wav",
+      "bytes": 1221164
+    },
+    {
+      "code": "LH-GIONG-28-SC10-VO-046",
+      "path": "giong/segments/046-SC10-ke.wav",
+      "bytes": 806444
+    },
+    {
+      "code": "LH-GIONG-28-SC10-VO-047",
+      "path": "giong/segments/047-SC10-lao.wav",
+      "bytes": 509348
+    },
+    {
+      "code": "LH-GIONG-28-SC10-VO-048",
+      "path": "giong/segments/048-SC10-ke.wav",
+      "bytes": 1152044
+    },
+    {
+      "code": "LH-GIONG-28-SC10-VO-049",
+      "path": "giong/segments/049-SC10-ke.wav",
+      "bytes": 867884
+    },
+    {
+      "code": "LH-GIONG-28-SC11-VO-050",
+      "path": "giong/segments/050-SC11-ke.wav",
+      "bytes": 867884
+    },
+    {
+      "code": "LH-GIONG-28-SC11-VO-051",
+      "path": "giong/segments/051-SC11-lao.wav",
+      "bytes": 719538
+    },
+    {
+      "code": "LH-GIONG-28-SC11-VO-052",
+      "path": "giong/segments/052-SC11-ke.wav",
+      "bytes": 921644
+    },
+    {
+      "code": "LH-GIONG-28-SC11-VO-053",
+      "path": "giong/segments/053-SC11-ke.wav",
+      "bytes": 737324
+    },
+    {
+      "code": "LH-GIONG-28-SC11-VO-054",
+      "path": "giong/segments/054-SC11-lao.wav",
+      "bytes": 735706
+    },
+    {
+      "code": "LH-GIONG-28-SC11-VO-055",
+      "path": "giong/segments/055-SC11-ke.wav",
+      "bytes": 1274924
+    },
+    {
+      "code": "LH-GIONG-28-SC12-VO-056",
+      "path": "giong/segments/056-SC12-ke.wav",
+      "bytes": 1159724
+    },
+    {
+      "code": "LH-GIONG-28-SC12-VO-057",
+      "path": "giong/segments/057-SC12-ke.wav",
+      "bytes": 1006124
+    },
+    {
+      "code": "LH-GIONG-28-SC12-VO-058",
+      "path": "giong/segments/058-SC12-ke.wav",
+      "bytes": 1105964
+    },
+    {
+      "code": "LH-GIONG-28-SC12-VO-059",
+      "path": "giong/segments/059-SC12-ke.wav",
+      "bytes": 883244
+    },
+    {
+      "code": "LH-GIONG-28-SC12-VO-060",
+      "path": "giong/segments/060-SC12-ke.wav",
+      "bytes": 983084
+    },
+    {
+      "code": "LH-GIONG-28-SC13-VO-061",
+      "path": "giong/segments/061-SC13-ke.wav",
+      "bytes": 1290284
+    },
+    {
+      "code": "LH-GIONG-28-SC13-VO-062",
+      "path": "giong/segments/062-SC13-lao.wav",
+      "bytes": 557854
+    },
+    {
+      "code": "LH-GIONG-28-SC13-VO-063",
+      "path": "giong/segments/063-SC13-ke.wav",
+      "bytes": 960044
+    },
+    {
+      "code": "LH-GIONG-28-SC13-VO-064",
+      "path": "giong/segments/064-SC13-lao.wav",
+      "bytes": 549770
+    },
+    {
+      "code": "LH-GIONG-28-SC13-VO-065",
+      "path": "giong/segments/065-SC13-ke.wav",
+      "bytes": 1228844
+    },
+    {
+      "code": "LH-GIONG-28-SC14-VO-066",
+      "path": "giong/segments/066-SC14-ke.wav",
+      "bytes": 921644
+    },
+    {
+      "code": "LH-GIONG-28-SC14-VO-067",
+      "path": "giong/segments/067-SC14-lao.wav",
+      "bytes": 622528
+    },
+    {
+      "code": "LH-GIONG-28-SC14-VO-068",
+      "path": "giong/segments/068-SC14-ke.wav",
+      "bytes": 791084
+    },
+    {
+      "code": "LH-GIONG-28-SC14-VO-069",
+      "path": "giong/segments/069-SC14-lao.wav",
+      "bytes": 630612
+    },
+    {
+      "code": "LH-GIONG-28-SC14-VO-070",
+      "path": "giong/segments/070-SC14-ke.wav",
+      "bytes": 1129004
+    },
+    {
+      "code": "LH-GIONG-28-SC15-VO-071",
+      "path": "giong/segments/071-SC15-ke.wav",
+      "bytes": 990764
+    },
+    {
+      "code": "LH-GIONG-28-SC15-VO-072",
+      "path": "giong/segments/072-SC15-ke.wav",
+      "bytes": 860204
+    },
+    {
+      "code": "LH-GIONG-28-SC15-VO-073",
+      "path": "giong/segments/073-SC15-ke.wav",
+      "bytes": 783404
+    },
+    {
+      "code": "LH-GIONG-28-SC15-VO-074",
+      "path": "giong/segments/074-SC15-lao.wav",
+      "bytes": 541686
+    },
+    {
+      "code": "LH-GIONG-28-SC15-VO-075",
+      "path": "giong/segments/075-SC15-ke.wav",
+      "bytes": 998444
+    },
+    {
+      "code": "LH-GIONG-28-SC16-VO-076",
+      "path": "giong/segments/076-SC16-ke.wav",
+      "bytes": 1129004
+    },
+    {
+      "code": "LH-GIONG-28-SC16-VO-077",
+      "path": "giong/segments/077-SC16-ke.wav",
+      "bytes": 921644
+    },
+    {
+      "code": "LH-GIONG-28-SC16-VO-078",
+      "path": "giong/segments/078-SC16-lao.wav",
+      "bytes": 477012
+    },
+    {
+      "code": "LH-GIONG-28-SC16-VO-079",
+      "path": "giong/segments/079-SC16-ke.wav",
+      "bytes": 952364
+    },
+    {
+      "code": "LH-GIONG-28-SC17-VO-080",
+      "path": "giong/segments/080-SC17-ke.wav",
+      "bytes": 967724
+    },
+    {
+      "code": "LH-GIONG-28-SC17-VO-081",
+      "path": "giong/segments/081-SC17-lao.wav",
+      "bytes": 565938
+    },
+    {
+      "code": "LH-GIONG-28-SC17-VO-082",
+      "path": "giong/segments/082-SC17-ke.wav",
+      "bytes": 721964
+    },
+    {
+      "code": "LH-GIONG-28-SC17-VO-083",
+      "path": "giong/segments/083-SC17-hangxom.wav",
+      "bytes": 453164
+    },
+    {
+      "code": "LH-GIONG-28-SC17-VO-084",
+      "path": "giong/segments/084-SC17-ke.wav",
+      "bytes": 1036844
+    },
+    {
+      "code": "LH-GIONG-28",
+      "path": "giong/ref/ref-LH28-ga-962.wav",
+      "bytes": 336112
+    },
+    {
+      "code": "LH-GIONG-28-2",
+      "path": "giong/ref/ref-LH28-hangxom-121.wav",
+      "bytes": 238192
+    },
+    {
+      "code": "LH-GIONG-28-3",
+      "path": "giong/ref/ref-LH28-mua-007.wav",
+      "bytes": 336112
+    },
+    {
+      "code": "LH-HINH-28-CHECKLIST-QC",
+      "path": "hinh/LH-HINH-28-CHECKLIST-QC.md",
+      "bytes": 2010
+    },
+    {
+      "code": "LH-HINH-28-MANIFEST",
+      "path": "hinh/LH-HINH-28-MANIFEST.md",
+      "bytes": 20545
+    },
+    {
+      "code": "LH-HINH-28-manifest",
+      "path": "hinh/LH-HINH-28-manifest.json",
+      "bytes": 82587
+    },
+    {
+      "code": "LH-HINH-28-SC01",
+      "path": "hinh/SC01-doc.jpg",
+      "bytes": 717451
+    },
+    {
+      "code": "LH-HINH-28-SC01-2",
+      "path": "hinh/SC01-ngang.jpg",
+      "bytes": 1254892
+    },
+    {
+      "code": "LH-HINH-28-SC02",
+      "path": "hinh/SC02-doc.jpg",
+      "bytes": 711892
+    },
+    {
+      "code": "LH-HINH-28-SC02-2",
+      "path": "hinh/SC02-ngang.jpg",
+      "bytes": 1256572
+    },
+    {
+      "code": "LH-HINH-28-SC03",
+      "path": "hinh/SC03-doc.jpg",
+      "bytes": 808995
+    },
+    {
+      "code": "LH-HINH-28-SC03-2",
+      "path": "hinh/SC03-ngang.jpg",
+      "bytes": 1475571
+    },
+    {
+      "code": "LH-HINH-28-SC04",
+      "path": "hinh/SC04-doc.jpg",
+      "bytes": 998859
+    },
+    {
+      "code": "LH-HINH-28-SC04-2",
+      "path": "hinh/SC04-ngang.jpg",
+      "bytes": 1882942
+    },
+    {
+      "code": "LH-HINH-28-SC05",
+      "path": "hinh/SC05-doc.jpg",
+      "bytes": 646691
+    },
+    {
+      "code": "LH-HINH-28-SC05-2",
+      "path": "hinh/SC05-ngang.jpg",
+      "bytes": 1087126
+    },
+    {
+      "code": "LH-HINH-28-SC06",
+      "path": "hinh/SC06-doc.jpg",
+      "bytes": 801514
+    },
+    {
+      "code": "LH-HINH-28-SC06-2",
+      "path": "hinh/SC06-ngang.jpg",
+      "bytes": 1139147
+    },
+    {
+      "code": "LH-HINH-28-SC07",
+      "path": "hinh/SC07-doc.jpg",
+      "bytes": 845304
+    },
+    {
+      "code": "LH-HINH-28-SC07-2",
+      "path": "hinh/SC07-ngang.jpg",
+      "bytes": 1410083
+    },
+    {
+      "code": "LH-HINH-28-SC08",
+      "path": "hinh/SC08-doc.jpg",
+      "bytes": 807326
+    },
+    {
+      "code": "LH-HINH-28-SC08-2",
+      "path": "hinh/SC08-ngang.jpg",
+      "bytes": 1401641
+    },
+    {
+      "code": "LH-HINH-28-SC09",
+      "path": "hinh/SC09-doc.jpg",
+      "bytes": 674682
+    },
+    {
+      "code": "LH-HINH-28-SC09-2",
+      "path": "hinh/SC09-ngang.jpg",
+      "bytes": 1227417
+    },
+    {
+      "code": "LH-HINH-28-SC10",
+      "path": "hinh/SC10-doc.jpg",
+      "bytes": 659221
+    },
+    {
+      "code": "LH-HINH-28-SC10-2",
+      "path": "hinh/SC10-ngang.jpg",
+      "bytes": 1047969
+    },
+    {
+      "code": "LH-HINH-28-SC11",
+      "path": "hinh/SC11-doc.jpg",
+      "bytes": 471896
+    },
+    {
+      "code": "LH-HINH-28-SC11-2",
+      "path": "hinh/SC11-ngang.jpg",
+      "bytes": 700216
+    },
+    {
+      "code": "LH-HINH-28-SC12",
+      "path": "hinh/SC12-doc.jpg",
+      "bytes": 644784
+    },
+    {
+      "code": "LH-HINH-28-SC12-2",
+      "path": "hinh/SC12-ngang.jpg",
+      "bytes": 1204883
+    },
+    {
+      "code": "LH-HINH-28-SC13",
+      "path": "hinh/SC13-doc.jpg",
+      "bytes": 554830
+    },
+    {
+      "code": "LH-HINH-28-SC13-2",
+      "path": "hinh/SC13-ngang.jpg",
+      "bytes": 1493780
+    },
+    {
+      "code": "LH-HINH-28-SC14",
+      "path": "hinh/SC14-doc.jpg",
+      "bytes": 839291
+    },
+    {
+      "code": "LH-HINH-28-SC14-2",
+      "path": "hinh/SC14-ngang.jpg",
+      "bytes": 1452557
+    },
+    {
+      "code": "LH-HINH-28-SC15",
+      "path": "hinh/SC15-doc.jpg",
+      "bytes": 845862
+    },
+    {
+      "code": "LH-HINH-28-SC15-2",
+      "path": "hinh/SC15-ngang.jpg",
+      "bytes": 1418204
+    },
+    {
+      "code": "LH-HINH-28-SC16",
+      "path": "hinh/SC16-doc.jpg",
+      "bytes": 499246
+    },
+    {
+      "code": "LH-HINH-28-SC16-2",
+      "path": "hinh/SC16-ngang.jpg",
+      "bytes": 903916
+    },
+    {
+      "code": "LH-HINH-28-SC17",
+      "path": "hinh/SC17-doc.jpg",
+      "bytes": 715896
+    },
+    {
+      "code": "LH-HINH-28-SC17-2",
+      "path": "hinh/SC17-ngang.jpg",
+      "bytes": 1466218
+    },
+    {
+      "code": "LH-HINH-28-SC18",
+      "path": "hinh/SC18-doc.jpg",
+      "bytes": 657450
+    },
+    {
+      "code": "LH-HINH-28-SC18-2",
+      "path": "hinh/SC18-ngang.jpg",
+      "bytes": 1068547
+    },
+    {
+      "code": "LH-HINH-28-SC19",
+      "path": "hinh/SC19-doc.jpg",
+      "bytes": 712991
+    },
+    {
+      "code": "LH-HINH-28-SC19-2",
+      "path": "hinh/SC19-ngang.jpg",
+      "bytes": 1337294
+    },
+    {
+      "code": "LH-HINH-28-SC20",
+      "path": "hinh/SC20-doc.jpg",
+      "bytes": 699145
+    },
+    {
+      "code": "LH-HINH-28-SC20-2",
+      "path": "hinh/SC20-ngang.jpg",
+      "bytes": 1057739
+    },
+    {
+      "code": "LH-HINH-28-SC21",
+      "path": "hinh/SC21-doc.jpg",
+      "bytes": 381338
+    },
+    {
+      "code": "LH-HINH-28-SC21-2",
+      "path": "hinh/SC21-ngang.jpg",
+      "bytes": 727199
+    },
+    {
+      "code": "LH-HINH-28-SC22",
+      "path": "hinh/SC22-doc.jpg",
+      "bytes": 730605
+    },
+    {
+      "code": "LH-HINH-28-SC22-2",
+      "path": "hinh/SC22-ngang.jpg",
+      "bytes": 1273574
+    },
+    {
+      "code": "LH-HINH-28-SC23",
+      "path": "hinh/SC23-doc.jpg",
+      "bytes": 526844
+    },
+    {
+      "code": "LH-HINH-28-SC23-2",
+      "path": "hinh/SC23-ngang.jpg",
+      "bytes": 876100
+    },
+    {
+      "code": "LH-HINH-28-SC24",
+      "path": "hinh/SC24-doc.jpg",
+      "bytes": 848898
+    },
+    {
+      "code": "LH-HINH-28-SC24-2",
+      "path": "hinh/SC24-ngang.jpg",
+      "bytes": 1272306
+    },
+    {
+      "code": "LH-HINH-28-SC25",
+      "path": "hinh/SC25-doc.jpg",
+      "bytes": 572997
+    },
+    {
+      "code": "LH-HINH-28-SC25-2",
+      "path": "hinh/SC25-ngang.jpg",
+      "bytes": 932691
+    },
+    {
+      "code": "LH-HINH-28-SC26",
+      "path": "hinh/SC26-doc.jpg",
+      "bytes": 806471
+    },
+    {
+      "code": "LH-HINH-28-SC26-2",
+      "path": "hinh/SC26-ngang.jpg",
+      "bytes": 1396364
+    },
+    {
+      "code": "LH-HINH-28-SC27",
+      "path": "hinh/SC27-doc.jpg",
+      "bytes": 809933
+    },
+    {
+      "code": "LH-HINH-28-SC27-2",
+      "path": "hinh/SC27-ngang.jpg",
+      "bytes": 1277177
+    },
+    {
+      "code": "LH-HINH-28-SC28",
+      "path": "hinh/SC28-doc.jpg",
+      "bytes": 340835
+    },
+    {
+      "code": "LH-HINH-28-SC28-2",
+      "path": "hinh/SC28-ngang.jpg",
+      "bytes": 896093
+    },
+    {
+      "code": "LH-HINH-28-SC29",
+      "path": "hinh/SC29-doc.jpg",
+      "bytes": 521007
+    },
+    {
+      "code": "LH-HINH-28-SC29-2",
+      "path": "hinh/SC29-ngang.jpg",
+      "bytes": 798431
+    },
+    {
+      "code": "LH-HINH-28-SC30",
+      "path": "hinh/SC30-doc.jpg",
+      "bytes": 704886
+    },
+    {
+      "code": "LH-HINH-28-SC30-2",
+      "path": "hinh/SC30-ngang.jpg",
+      "bytes": 1210630
+    },
+    {
+      "code": "LH-HINH-28-SC31",
+      "path": "hinh/SC31-doc.jpg",
+      "bytes": 439728
+    },
+    {
+      "code": "LH-HINH-28-SC31-2",
+      "path": "hinh/SC31-ngang.jpg",
+      "bytes": 753415
+    },
+    {
+      "code": "LH-HINH-28-SC32",
+      "path": "hinh/SC32-doc.jpg",
+      "bytes": 533390
+    },
+    {
+      "code": "LH-HINH-28-SC32-2",
+      "path": "hinh/SC32-ngang.jpg",
+      "bytes": 1003725
+    },
+    {
+      "code": "LH-HINH-28-SC33",
+      "path": "hinh/SC33-doc.jpg",
+      "bytes": 537343
+    },
+    {
+      "code": "LH-HINH-28-SC33-2",
+      "path": "hinh/SC33-ngang.jpg",
+      "bytes": 932798
+    },
+    {
+      "code": "LH-HINH-28-SC34",
+      "path": "hinh/SC34-doc.jpg",
+      "bytes": 398010
+    },
+    {
+      "code": "LH-HINH-28-SC34-2",
+      "path": "hinh/SC34-ngang.jpg",
+      "bytes": 1078812
+    },
+    {
+      "code": "LH-HINH-28-SC35",
+      "path": "hinh/SC35-doc.jpg",
+      "bytes": 707487
+    },
+    {
+      "code": "LH-HINH-28-SC35-2",
+      "path": "hinh/SC35-ngang.jpg",
+      "bytes": 1355797
+    },
+    {
+      "code": "LH-HINH-28-SC36",
+      "path": "hinh/SC36-doc.jpg",
+      "bytes": 830235
+    },
+    {
+      "code": "LH-HINH-28-SC36-2",
+      "path": "hinh/SC36-ngang.jpg",
+      "bytes": 1527982
+    },
+    {
+      "code": "LH-HINH-28-SC37",
+      "path": "hinh/SC37-doc.jpg",
+      "bytes": 439405
+    },
+    {
+      "code": "LH-HINH-28-SC37-2",
+      "path": "hinh/SC37-ngang.jpg",
+      "bytes": 857227
+    },
+    {
+      "code": "LH-HINH-28-SC38",
+      "path": "hinh/SC38-doc.jpg",
+      "bytes": 415345
+    },
+    {
+      "code": "LH-HINH-28-SC38-2",
+      "path": "hinh/SC38-ngang.jpg",
+      "bytes": 814585
+    },
+    {
+      "code": "LH-HINH-28-SC39",
+      "path": "hinh/SC39-doc.jpg",
+      "bytes": 512133
+    },
+    {
+      "code": "LH-HINH-28-SC39-2",
+      "path": "hinh/SC39-ngang.jpg",
+      "bytes": 864310
+    },
+    {
+      "code": "LH-HINH-28-SC40",
+      "path": "hinh/SC40-doc.jpg",
+      "bytes": 484047
+    },
+    {
+      "code": "LH-HINH-28-SC40-2",
+      "path": "hinh/SC40-ngang.jpg",
+      "bytes": 938017
+    },
+    {
+      "code": "LH-HINH-28-SC41",
+      "path": "hinh/SC41-doc.jpg",
+      "bytes": 556693
+    },
+    {
+      "code": "LH-HINH-28-SC41-2",
+      "path": "hinh/SC41-ngang.jpg",
+      "bytes": 870897
+    },
+    {
+      "code": "LH-HINH-28-SC42",
+      "path": "hinh/SC42-doc.jpg",
+      "bytes": 540183
+    },
+    {
+      "code": "LH-HINH-28-SC42-2",
+      "path": "hinh/SC42-ngang.jpg",
+      "bytes": 995393
+    },
+    {
+      "code": "LH-HINH-28-SC43",
+      "path": "hinh/SC43-doc.jpg",
+      "bytes": 625875
+    },
+    {
+      "code": "LH-HINH-28-SC43-2",
+      "path": "hinh/SC43-ngang.jpg",
+      "bytes": 1202768
+    },
+    {
+      "code": "LH-HINH-28-SC44",
+      "path": "hinh/SC44-doc.jpg",
+      "bytes": 494008
+    },
+    {
+      "code": "LH-HINH-28-SC44-2",
+      "path": "hinh/SC44-ngang.jpg",
+      "bytes": 967824
+    },
+    {
+      "code": "LH-HINH-28-SC45",
+      "path": "hinh/SC45-doc.jpg",
+      "bytes": 719226
+    },
+    {
+      "code": "LH-HINH-28-SC45-2",
+      "path": "hinh/SC45-ngang.jpg",
+      "bytes": 1183072
+    },
+    {
+      "code": "LH-HINH-28-SC46",
+      "path": "hinh/SC46-doc.jpg",
+      "bytes": 784801
+    },
+    {
+      "code": "LH-HINH-28-SC46-2",
+      "path": "hinh/SC46-ngang.jpg",
+      "bytes": 1463371
+    },
+    {
+      "code": "LH-HINH-28-SC47",
+      "path": "hinh/SC47-doc.jpg",
+      "bytes": 583819
+    },
+    {
+      "code": "LH-HINH-28-SC47-2",
+      "path": "hinh/SC47-ngang.jpg",
+      "bytes": 1011793
+    },
+    {
+      "code": "LH-HINH-28-SC48",
+      "path": "hinh/SC48-doc.jpg",
+      "bytes": 584768
+    },
+    {
+      "code": "LH-HINH-28-SC48-2",
+      "path": "hinh/SC48-ngang.jpg",
+      "bytes": 1013872
+    },
+    {
+      "code": "LH-HINH-28-SC49",
+      "path": "hinh/SC49-doc.jpg",
+      "bytes": 750057
+    },
+    {
+      "code": "LH-HINH-28-SC49-2",
+      "path": "hinh/SC49-ngang.jpg",
+      "bytes": 1308305
+    },
+    {
+      "code": "LH-HINH-28-SC50",
+      "path": "hinh/SC50-doc.jpg",
+      "bytes": 986690
+    },
+    {
+      "code": "LH-HINH-28-SC50-2",
+      "path": "hinh/SC50-ngang.jpg",
+      "bytes": 1376461
+    },
+    {
+      "code": "LH-HINH-28-SC51",
+      "path": "hinh/SC51-doc.jpg",
+      "bytes": 479848
+    },
+    {
+      "code": "LH-HINH-28-SC51-2",
+      "path": "hinh/SC51-ngang.jpg",
+      "bytes": 1011368
+    },
+    {
+      "code": "LH-HINH-28-SC52",
+      "path": "hinh/SC52-doc.jpg",
+      "bytes": 500172
+    },
+    {
+      "code": "LH-HINH-28-SC52-2",
+      "path": "hinh/SC52-ngang.jpg",
+      "bytes": 962115
+    },
+    {
+      "code": "LH-HINH-28-SC53",
+      "path": "hinh/SC53-doc.jpg",
+      "bytes": 532294
+    },
+    {
+      "code": "LH-HINH-28-SC53-2",
+      "path": "hinh/SC53-ngang.jpg",
+      "bytes": 820494
+    },
+    {
+      "code": "LH-HINH-28-SC54",
+      "path": "hinh/SC54-doc.jpg",
+      "bytes": 431301
+    },
+    {
+      "code": "LH-HINH-28-SC54-2",
+      "path": "hinh/SC54-ngang.jpg",
+      "bytes": 805185
+    },
+    {
+      "code": "LH-HINH-28-SC55",
+      "path": "hinh/SC55-doc.jpg",
+      "bytes": 609758
+    },
+    {
+      "code": "LH-HINH-28-SC55-2",
+      "path": "hinh/SC55-ngang.jpg",
+      "bytes": 1229385
+    },
+    {
+      "code": "LH-HINH-28-SC56",
+      "path": "hinh/SC56-doc.jpg",
+      "bytes": 428531
+    },
+    {
+      "code": "LH-HINH-28-SC56-2",
+      "path": "hinh/SC56-ngang.jpg",
+      "bytes": 744511
+    },
+    {
+      "code": "LH-HINH-28-SC57",
+      "path": "hinh/SC57-doc.jpg",
+      "bytes": 920185
+    },
+    {
+      "code": "LH-HINH-28-SC57-2",
+      "path": "hinh/SC57-ngang.jpg",
+      "bytes": 1404723
+    },
+    {
+      "code": "LH-HINH-28-SC58",
+      "path": "hinh/SC58-doc.jpg",
+      "bytes": 364091
+    },
+    {
+      "code": "LH-HINH-28-SC58-2",
+      "path": "hinh/SC58-ngang.jpg",
+      "bytes": 726964
+    },
+    {
+      "code": "LH-HINH-28-SC59",
+      "path": "hinh/SC59-doc.jpg",
+      "bytes": 804411
+    },
+    {
+      "code": "LH-HINH-28-SC59-2",
+      "path": "hinh/SC59-ngang.jpg",
+      "bytes": 1465375
+    },
+    {
+      "code": "LH-HINH-28-SC60",
+      "path": "hinh/SC60-doc.jpg",
+      "bytes": 881347
+    },
+    {
+      "code": "LH-HINH-28-SC60-2",
+      "path": "hinh/SC60-ngang.jpg",
+      "bytes": 1675402
+    },
+    {
+      "code": "LH-HINH-28-SC61",
+      "path": "hinh/SC61-doc.jpg",
+      "bytes": 538818
+    },
+    {
+      "code": "LH-HINH-28-SC61-2",
+      "path": "hinh/SC61-ngang.jpg",
+      "bytes": 1062144
+    },
+    {
+      "code": "LH-HINH-28-SC62",
+      "path": "hinh/SC62-doc.jpg",
+      "bytes": 577962
+    },
+    {
+      "code": "LH-HINH-28-SC62-2",
+      "path": "hinh/SC62-ngang.jpg",
+      "bytes": 1015909
+    },
+    {
+      "code": "LH-HINH-28-SC63",
+      "path": "hinh/SC63-doc.jpg",
+      "bytes": 515900
+    },
+    {
+      "code": "LH-HINH-28-SC63-2",
+      "path": "hinh/SC63-ngang.jpg",
+      "bytes": 951225
+    },
+    {
+      "code": "LH-HINH-28-SC64",
+      "path": "hinh/SC64-doc.jpg",
+      "bytes": 533104
+    },
+    {
+      "code": "LH-HINH-28-SC64-2",
+      "path": "hinh/SC64-ngang.jpg",
+      "bytes": 1050373
+    },
+    {
+      "code": "LH-HINH-28-SC65",
+      "path": "hinh/SC65-doc.jpg",
+      "bytes": 699226
+    },
+    {
+      "code": "LH-HINH-28-SC65-2",
+      "path": "hinh/SC65-ngang.jpg",
+      "bytes": 1305840
+    },
+    {
+      "code": "LH-HINH-28-SC66",
+      "path": "hinh/SC66-doc.jpg",
+      "bytes": 553583
+    },
+    {
+      "code": "LH-HINH-28-SC66-2",
+      "path": "hinh/SC66-ngang.jpg",
+      "bytes": 1139655
+    },
+    {
+      "code": "LH-HINH-28-SC67",
+      "path": "hinh/SC67-doc.jpg",
+      "bytes": 708747
+    },
+    {
+      "code": "LH-HINH-28-SC67-2",
+      "path": "hinh/SC67-ngang.jpg",
+      "bytes": 1233394
+    },
+    {
+      "code": "LH-HINH-28-SC68",
+      "path": "hinh/SC68-doc.jpg",
+      "bytes": 607671
+    },
+    {
+      "code": "LH-HINH-28-SC68-2",
+      "path": "hinh/SC68-ngang.jpg",
+      "bytes": 1029747
+    },
+    {
+      "code": "LH-HINH-28-SC69",
+      "path": "hinh/SC69-doc.jpg",
+      "bytes": 529403
+    },
+    {
+      "code": "LH-HINH-28-SC69-2",
+      "path": "hinh/SC69-ngang.jpg",
+      "bytes": 937777
+    },
+    {
+      "code": "LH-HINH-28-SC70",
+      "path": "hinh/SC70-doc.jpg",
+      "bytes": 556318
+    },
+    {
+      "code": "LH-HINH-28-SC70-2",
+      "path": "hinh/SC70-ngang.jpg",
+      "bytes": 980603
+    },
+    {
+      "code": "LH-HINH-28-SC71",
+      "path": "hinh/SC71-doc.jpg",
+      "bytes": 559114
+    },
+    {
+      "code": "LH-HINH-28-SC71-2",
+      "path": "hinh/SC71-ngang.jpg",
+      "bytes": 1028810
+    },
+    {
+      "code": "LH-HINH-28-SC72",
+      "path": "hinh/SC72-doc.jpg",
+      "bytes": 695966
+    },
+    {
+      "code": "LH-HINH-28-SC72-2",
+      "path": "hinh/SC72-ngang.jpg",
+      "bytes": 1312547
+    },
+    {
+      "code": "LH-HINH-28-SC73",
+      "path": "hinh/SC73-doc.jpg",
+      "bytes": 514448
+    },
+    {
+      "code": "LH-HINH-28-SC73-2",
+      "path": "hinh/SC73-ngang.jpg",
+      "bytes": 982049
+    },
+    {
+      "code": "LH-HINH-28-SC74",
+      "path": "hinh/SC74-doc.jpg",
+      "bytes": 556508
+    },
+    {
+      "code": "LH-HINH-28-SC74-2",
+      "path": "hinh/SC74-ngang.jpg",
+      "bytes": 997102
+    },
+    {
+      "code": "LH-HINH-28-SC75",
+      "path": "hinh/SC75-doc.jpg",
+      "bytes": 708569
+    },
+    {
+      "code": "LH-HINH-28-SC75-2",
+      "path": "hinh/SC75-ngang.jpg",
+      "bytes": 1135949
+    },
+    {
+      "code": "LH-HINH-28-SC76",
+      "path": "hinh/SC76-doc.jpg",
+      "bytes": 783342
+    },
+    {
+      "code": "LH-HINH-28-SC76-2",
+      "path": "hinh/SC76-ngang.jpg",
+      "bytes": 1069743
+    },
+    {
+      "code": "LH-HINH-28-SC77",
+      "path": "hinh/SC77-doc.jpg",
+      "bytes": 637139
+    },
+    {
+      "code": "LH-HINH-28-SC77-2",
+      "path": "hinh/SC77-ngang.jpg",
+      "bytes": 1239177
+    },
+    {
+      "code": "LH-HINH-28-SC78",
+      "path": "hinh/SC78-doc.jpg",
+      "bytes": 476295
+    },
+    {
+      "code": "LH-HINH-28-SC78-2",
+      "path": "hinh/SC78-ngang.jpg",
+      "bytes": 915417
+    },
+    {
+      "code": "LH-HINH-28-SC79",
+      "path": "hinh/SC79-doc.jpg",
+      "bytes": 589498
+    },
+    {
+      "code": "LH-HINH-28-SC79-2",
+      "path": "hinh/SC79-ngang.jpg",
+      "bytes": 1027765
+    },
+    {
+      "code": "LH-HINH-28-SC80",
+      "path": "hinh/SC80-doc.jpg",
+      "bytes": 691337
+    },
+    {
+      "code": "LH-HINH-28-SC80-2",
+      "path": "hinh/SC80-ngang.jpg",
+      "bytes": 1254258
+    },
+    {
+      "code": "LH-HINH-28-SC81",
+      "path": "hinh/SC81-doc.jpg",
+      "bytes": 458483
+    },
+    {
+      "code": "LH-HINH-28-SC81-2",
+      "path": "hinh/SC81-ngang.jpg",
+      "bytes": 674099
+    },
+    {
+      "code": "LH-HINH-28-SC82",
+      "path": "hinh/SC82-doc.jpg",
+      "bytes": 438453
+    },
+    {
+      "code": "LH-HINH-28-SC82-2",
+      "path": "hinh/SC82-ngang.jpg",
+      "bytes": 797240
+    },
+    {
+      "code": "LH-HINH-28-SC83",
+      "path": "hinh/SC83-doc.jpg",
+      "bytes": 733464
+    },
+    {
+      "code": "LH-HINH-28-SC83-2",
+      "path": "hinh/SC83-ngang.jpg",
+      "bytes": 1077264
+    },
+    {
+      "code": "LH-HINH-28-SC84",
+      "path": "hinh/SC84-doc.jpg",
+      "bytes": 534095
+    },
+    {
+      "code": "LH-HINH-28-SC84-2",
+      "path": "hinh/SC84-ngang.jpg",
+      "bytes": 1123183
+    },
+    {
+      "code": "LH-HINH-28-SC85",
+      "path": "hinh/SC85-doc.jpg",
+      "bytes": 550052
+    },
+    {
+      "code": "LH-HINH-28-SC85-2",
+      "path": "hinh/SC85-ngang.jpg",
+      "bytes": 1311900
+    },
+    {
+      "code": "LH-HINH-28-SC86",
+      "path": "hinh/SC86-doc.jpg",
+      "bytes": 650813
+    },
+    {
+      "code": "LH-HINH-28-SC86-2",
+      "path": "hinh/SC86-ngang.jpg",
+      "bytes": 1143462
+    },
+    {
+      "code": "LH-HINH-28-SC87",
+      "path": "hinh/SC87-doc.jpg",
+      "bytes": 546915
+    },
+    {
+      "code": "LH-HINH-28-SC87-2",
+      "path": "hinh/SC87-ngang.jpg",
+      "bytes": 869670
+    },
+    {
+      "code": "LH-HINH-28-SC88",
+      "path": "hinh/SC88-doc.jpg",
+      "bytes": 581746
+    },
+    {
+      "code": "LH-HINH-28-SC88-2",
+      "path": "hinh/SC88-ngang.jpg",
+      "bytes": 1194845
+    },
+    {
+      "code": "LH-HINH-28-SC89",
+      "path": "hinh/SC89-doc.jpg",
+      "bytes": 1008507
+    },
+    {
+      "code": "LH-HINH-28-SC89-2",
+      "path": "hinh/SC89-ngang.jpg",
+      "bytes": 1483438
+    },
+    {
+      "code": "LH-HINH-28-SC90",
+      "path": "hinh/SC90-doc.jpg",
+      "bytes": 325784
+    },
+    {
+      "code": "LH-HINH-28-SC90-2",
+      "path": "hinh/SC90-ngang.jpg",
+      "bytes": 655977
+    },
+    {
+      "code": "LH-HINH-28-SC91",
+      "path": "hinh/SC91-doc.jpg",
+      "bytes": 660195
+    },
+    {
+      "code": "LH-HINH-28-SC91-2",
+      "path": "hinh/SC91-ngang.jpg",
+      "bytes": 1012042
+    },
+    {
+      "code": "LH-HINH-28-SC92",
+      "path": "hinh/SC92-doc.jpg",
+      "bytes": 464091
+    },
+    {
+      "code": "LH-HINH-28-SC92-2",
+      "path": "hinh/SC92-ngang.jpg",
+      "bytes": 1083258
+    },
+    {
+      "code": "LH-HINH-28-SC93",
+      "path": "hinh/SC93-doc.jpg",
+      "bytes": 377867
+    },
+    {
+      "code": "LH-HINH-28-SC93-2",
+      "path": "hinh/SC93-ngang.jpg",
+      "bytes": 534454
+    },
+    {
+      "code": "LH-HINH-28-SC94",
+      "path": "hinh/SC94-doc.jpg",
+      "bytes": 544463
+    },
+    {
+      "code": "LH-HINH-28-SC94-2",
+      "path": "hinh/SC94-ngang.jpg",
+      "bytes": 667047
+    },
+    {
+      "code": "LH-HINH-28-SC01-3",
+      "path": "hinh/inset-badge/SC01-badge.png",
+      "bytes": 27087
+    },
+    {
+      "code": "LH-HINH-28-SC03-3",
+      "path": "hinh/inset-badge/SC03-inset-hai-bat.jpg",
+      "bytes": 486073
+    },
+    {
+      "code": "LH-HINH-28-SC06-3",
+      "path": "hinh/inset-badge/SC06-badge.png",
+      "bytes": 16462
+    },
+    {
+      "code": "LH-HINH-28-SC08-3",
+      "path": "hinh/inset-badge/SC08-inset-goi-la-chuoi.jpg",
+      "bytes": 522695
+    },
+    {
+      "code": "LH-HINH-28-SC13-3",
+      "path": "hinh/inset-badge/SC13-inset-tui-tien-giay-vuon.jpg",
+      "bytes": 538962
+    },
+    {
+      "code": "LH-HINH-28-SC37-3",
+      "path": "hinh/inset-badge/SC37-inset-tui-voi.jpg",
+      "bytes": 698605
+    },
+    {
+      "code": "LH-HINH-28-SC69-3",
+      "path": "hinh/inset-badge/SC69-inset-tui-tien-giay-vuon.jpg",
+      "bytes": 538962
+    },
+    {
+      "code": "LH-HINH-28-SC78-3",
+      "path": "hinh/inset-badge/SC78-inset-goi-khan-kin.jpg",
+      "bytes": 478122
+    },
+    {
+      "code": "LH-HINH-28-SC94-3",
+      "path": "hinh/inset-badge/SC94-inset-ky-uc.jpg",
+      "bytes": 524033
+    },
+    {
+      "code": "LH-HINH-28-SC01-4",
+      "path": "hinh/shot2/SC01-shot2-doc.jpg",
+      "bytes": 813910
+    },
+    {
+      "code": "LH-HINH-28-SC01-5",
+      "path": "hinh/shot2/SC01-shot2-ngang.jpg",
+      "bytes": 1199384
+    },
+    {
+      "code": "LH-HINH-28-SC02-3",
+      "path": "hinh/shot2/SC02-shot2-doc.jpg",
+      "bytes": 779481
+    },
+    {
+      "code": "LH-HINH-28-SC02-4",
+      "path": "hinh/shot2/SC02-shot2-ngang.jpg",
+      "bytes": 1087735
+    },
+    {
+      "code": "LH-HINH-28-SC05-3",
+      "path": "hinh/shot2/SC05-shot1cu-doc.jpg",
+      "bytes": 418808
+    },
+    {
+      "code": "LH-HINH-28-SC05-4",
+      "path": "hinh/shot2/SC05-shot1cu-ngang.jpg",
+      "bytes": 712348
+    },
+    {
+      "code": "LH-HINH-28-SC06-4",
+      "path": "hinh/shot2/SC06-shot1cu-doc.jpg",
+      "bytes": 586258
+    },
+    {
+      "code": "LH-HINH-28-SC06-5",
+      "path": "hinh/shot2/SC06-shot1cu-ngang.jpg",
+      "bytes": 1155769
+    },
+    {
+      "code": "LH-HINH-28-SC07-3",
+      "path": "hinh/shot2/SC07-shot2-doc.jpg",
+      "bytes": 747361
+    },
+    {
+      "code": "LH-HINH-28-SC07-4",
+      "path": "hinh/shot2/SC07-shot2-ngang.jpg",
+      "bytes": 1312737
+    },
+    {
+      "code": "LH-HINH-28-SC08-4",
+      "path": "hinh/shot2/SC08-shot2-doc.jpg",
+      "bytes": 900721
+    },
+    {
+      "code": "LH-HINH-28-SC08-5",
+      "path": "hinh/shot2/SC08-shot2-ngang.jpg",
+      "bytes": 1424395
+    },
+    {
+      "code": "LH-HINH-28-SC10-3",
+      "path": "hinh/shot2/SC10-shot2-doc.jpg",
+      "bytes": 810213
+    },
+    {
+      "code": "LH-HINH-28-SC10-4",
+      "path": "hinh/shot2/SC10-shot2-ngang.jpg",
+      "bytes": 1485115
+    },
+    {
+      "code": "LH-HINH-28-SC11-3",
+      "path": "hinh/shot2/SC11-shot1cu-doc.jpg",
+      "bytes": 557160
+    },
+    {
+      "code": "LH-HINH-28-SC11-4",
+      "path": "hinh/shot2/SC11-shot1cu-ngang.jpg",
+      "bytes": 1040602
+    },
+    {
+      "code": "LH-HINH-28-SC12-3",
+      "path": "hinh/shot2/SC12-shot2-doc.jpg",
+      "bytes": 403225
+    },
+    {
+      "code": "LH-HINH-28-SC12-4",
+      "path": "hinh/shot2/SC12-shot2-ngang.jpg",
+      "bytes": 1162446
+    },
+    {
+      "code": "LH-HINH-28-SC13-4",
+      "path": "hinh/shot2/SC13-shot1cu-doc.jpg",
+      "bytes": 704886
+    },
+    {
+      "code": "LH-HINH-28-SC13-5",
+      "path": "hinh/shot2/SC13-shot1cu-ngang.jpg",
+      "bytes": 1210630
+    },
+    {
+      "code": "LH-HINH-28-SC14-3",
+      "path": "hinh/shot2/SC14-shot1cu-doc.jpg",
+      "bytes": 795660
+    },
+    {
+      "code": "LH-HINH-28-SC14-4",
+      "path": "hinh/shot2/SC14-shot1cu-ngang.jpg",
+      "bytes": 1269282
+    },
+    {
+      "code": "LH-HINH-28-SC15-3",
+      "path": "hinh/shot2/SC15-shot2-doc.jpg",
+      "bytes": 705170
+    },
+    {
+      "code": "LH-HINH-28-SC15-4",
+      "path": "hinh/shot2/SC15-shot2-ngang.jpg",
+      "bytes": 1187432
+    },
+    {
+      "code": "LH-HINH-28-SC17-3",
+      "path": "hinh/shot2/SC17-shot2-doc.jpg",
+      "bytes": 753603
+    },
+    {
+      "code": "LH-HINH-28-SC17-4",
+      "path": "hinh/shot2/SC17-shot2-ngang.jpg",
+      "bytes": 827686
+    },
+    {
+      "code": "LH-HINH-28-SC18-3",
+      "path": "hinh/shot2/SC18-shot1cu-doc.jpg",
+      "bytes": 305723
+    },
+    {
+      "code": "LH-HINH-28-SC18-4",
+      "path": "hinh/shot2/SC18-shot1cu-ngang.jpg",
+      "bytes": 773258
+    },
+    {
+      "code": "LH-HINH-28-SC23-3",
+      "path": "hinh/shot2/SC23-shot2-doc.jpg",
+      "bytes": 577657
+    },
+    {
+      "code": "LH-HINH-28-SC23-4",
+      "path": "hinh/shot2/SC23-shot2-ngang.jpg",
+      "bytes": 944552
+    },
+    {
+      "code": "LH-HINH-28-SC25-3",
+      "path": "hinh/shot2/SC25-shot2-doc.jpg",
+      "bytes": 425765
+    },
+    {
+      "code": "LH-HINH-28-SC25-4",
+      "path": "hinh/shot2/SC25-shot2-ngang.jpg",
+      "bytes": 660591
+    },
+    {
+      "code": "LH-HINH-28-SC29-3",
+      "path": "hinh/shot2/SC29-shot2-doc.jpg",
+      "bytes": 651424
+    },
+    {
+      "code": "LH-HINH-28-SC29-4",
+      "path": "hinh/shot2/SC29-shot2-ngang.jpg",
+      "bytes": 1019460
+    },
+    {
+      "code": "LH-HINH-28-SC33-3",
+      "path": "hinh/shot2/SC33-shot2-doc.jpg",
+      "bytes": 650130
+    },
+    {
+      "code": "LH-HINH-28-SC33-4",
+      "path": "hinh/shot2/SC33-shot2-ngang.jpg",
+      "bytes": 984478
+    },
+    {
+      "code": "LH-HINH-28-SC36-3",
+      "path": "hinh/shot2/SC36-shot2-doc.jpg",
+      "bytes": 773391
+    },
+    {
+      "code": "LH-HINH-28-SC36-4",
+      "path": "hinh/shot2/SC36-shot2-ngang.jpg",
+      "bytes": 1492503
+    },
+    {
+      "code": "LH-HINH-28-SC39-3",
+      "path": "hinh/shot2/SC39-shot2-doc.jpg",
+      "bytes": 417280
+    },
+    {
+      "code": "LH-HINH-28-SC39-4",
+      "path": "hinh/shot2/SC39-shot2-ngang.jpg",
+      "bytes": 1191873
+    },
+    {
+      "code": "LH-HINH-28-SC40-3",
+      "path": "hinh/shot2/SC40-shot2-doc.jpg",
+      "bytes": 491268
+    },
+    {
+      "code": "LH-HINH-28-SC40-4",
+      "path": "hinh/shot2/SC40-shot2-ngang.jpg",
+      "bytes": 757539
+    },
+    {
+      "code": "LH-HINH-28-SC41-3",
+      "path": "hinh/shot2/SC41-shot1cu-doc.jpg",
+      "bytes": 540181
+    },
+    {
+      "code": "LH-HINH-28-SC41-4",
+      "path": "hinh/shot2/SC41-shot1cu-ngang.jpg",
+      "bytes": 815059
+    },
+    {
+      "code": "LH-HINH-28-SC44-3",
+      "path": "hinh/shot2/SC44-shot2-doc.jpg",
+      "bytes": 612577
+    },
+    {
+      "code": "LH-HINH-28-SC44-4",
+      "path": "hinh/shot2/SC44-shot2-ngang.jpg",
+      "bytes": 981064
+    },
+    {
+      "code": "LH-HINH-28-SC49-3",
+      "path": "hinh/shot2/SC49-shot2-doc.jpg",
+      "bytes": 501212
+    },
+    {
+      "code": "LH-HINH-28-SC49-4",
+      "path": "hinh/shot2/SC49-shot2-ngang.jpg",
+      "bytes": 836130
+    },
+    {
+      "code": "LH-HINH-28-SC53-3",
+      "path": "hinh/shot2/SC53-shot1cu-doc.jpg",
+      "bytes": 557331
+    },
+    {
+      "code": "LH-HINH-28-SC53-4",
+      "path": "hinh/shot2/SC53-shot1cu-ngang.jpg",
+      "bytes": 1223453
+    },
+    {
+      "code": "LH-HINH-28-SC54-3",
+      "path": "hinh/shot2/SC54-shot2-doc.jpg",
+      "bytes": 425016
+    },
+    {
+      "code": "LH-HINH-28-SC54-4",
+      "path": "hinh/shot2/SC54-shot2-ngang.jpg",
+      "bytes": 705177
+    },
+    {
+      "code": "LH-HINH-28-SC58-3",
+      "path": "hinh/shot2/SC58-shot1cu-doc.jpg",
+      "bytes": 504730
+    },
+    {
+      "code": "LH-HINH-28-SC58-4",
+      "path": "hinh/shot2/SC58-shot1cu-ngang.jpg",
+      "bytes": 719544
+    },
+    {
+      "code": "LH-HINH-28-SC59-3",
+      "path": "hinh/shot2/SC59-shot2-doc.jpg",
+      "bytes": 651977
+    },
+    {
+      "code": "LH-HINH-28-SC59-4",
+      "path": "hinh/shot2/SC59-shot2-ngang.jpg",
+      "bytes": 1263111
+    },
+    {
+      "code": "LH-HINH-28-SC63-3",
+      "path": "hinh/shot2/SC63-shot1cu-doc.jpg",
+      "bytes": 435851
+    },
+    {
+      "code": "LH-HINH-28-SC63-4",
+      "path": "hinh/shot2/SC63-shot1cu-ngang.jpg",
+      "bytes": 600047
+    },
+    {
+      "code": "LH-HINH-28-SC64-3",
+      "path": "hinh/shot2/SC64-shot2-doc.jpg",
+      "bytes": 583057
+    },
+    {
+      "code": "LH-HINH-28-SC64-4",
+      "path": "hinh/shot2/SC64-shot2-ngang.jpg",
+      "bytes": 947925
+    },
+    {
+      "code": "LH-HINH-28-SC65-3",
+      "path": "hinh/shot2/SC65-shot2-doc.jpg",
+      "bytes": 631003
+    },
+    {
+      "code": "LH-HINH-28-SC65-4",
+      "path": "hinh/shot2/SC65-shot2-ngang.jpg",
+      "bytes": 1099565
+    },
+    {
+      "code": "LH-HINH-28-SC67-3",
+      "path": "hinh/shot2/SC67-shot2-doc.jpg",
+      "bytes": 656670
+    },
+    {
+      "code": "LH-HINH-28-SC67-4",
+      "path": "hinh/shot2/SC67-shot2-ngang.jpg",
+      "bytes": 1161903
+    },
+    {
+      "code": "LH-HINH-28-SC68-3",
+      "path": "hinh/shot2/SC68-shot2-doc.jpg",
+      "bytes": 554779
+    },
+    {
+      "code": "LH-HINH-28-SC68-4",
+      "path": "hinh/shot2/SC68-shot2-ngang.jpg",
+      "bytes": 800735
+    },
+    {
+      "code": "LH-HINH-28-SC69-4",
+      "path": "hinh/shot2/SC69-shot1cu-doc.jpg",
+      "bytes": 447819
+    },
+    {
+      "code": "LH-HINH-28-SC69-5",
+      "path": "hinh/shot2/SC69-shot1cu-ngang.jpg",
+      "bytes": 656130
+    },
+    {
+      "code": "LH-HINH-28-SC70-3",
+      "path": "hinh/shot2/SC70-shot1cu-doc.jpg",
+      "bytes": 469400
+    },
+    {
+      "code": "LH-HINH-28-SC70-4",
+      "path": "hinh/shot2/SC70-shot1cu-ngang.jpg",
+      "bytes": 826062
+    },
+    {
+      "code": "LH-HINH-28-SC71-3",
+      "path": "hinh/shot2/SC71-shot2-doc.jpg",
+      "bytes": 486419
+    },
+    {
+      "code": "LH-HINH-28-SC71-4",
+      "path": "hinh/shot2/SC71-shot2-ngang.jpg",
+      "bytes": 735886
+    },
+    {
+      "code": "LH-HINH-28-SC77-3",
+      "path": "hinh/shot2/SC77-shot2-doc.jpg",
+      "bytes": 530950
+    },
+    {
+      "code": "LH-HINH-28-SC77-4",
+      "path": "hinh/shot2/SC77-shot2-ngang.jpg",
+      "bytes": 716047
+    },
+    {
+      "code": "LH-HINH-28-SC78-4",
+      "path": "hinh/shot2/SC78-shot1cu-doc.jpg",
+      "bytes": 574753
+    },
+    {
+      "code": "LH-HINH-28-SC78-5",
+      "path": "hinh/shot2/SC78-shot1cu-ngang.jpg",
+      "bytes": 945627
+    },
+    {
+      "code": "LH-HINH-28-SC79-3",
+      "path": "hinh/shot2/SC79-shot2-doc.jpg",
+      "bytes": 468316
+    },
+    {
+      "code": "LH-HINH-28-SC79-4",
+      "path": "hinh/shot2/SC79-shot2-ngang.jpg",
+      "bytes": 802122
+    },
+    {
+      "code": "LH-HINH-28-SC80-3",
+      "path": "hinh/shot2/SC80-shot1cu-doc.jpg",
+      "bytes": 648758
+    },
+    {
+      "code": "LH-HINH-28-SC80-4",
+      "path": "hinh/shot2/SC80-shot1cu-ngang.jpg",
+      "bytes": 974210
+    },
+    {
+      "code": "LH-HINH-28-SC84-3",
+      "path": "hinh/shot2/SC84-shot1cu-doc.jpg",
+      "bytes": 640243
+    },
+    {
+      "code": "LH-HINH-28-SC84-4",
+      "path": "hinh/shot2/SC84-shot1cu-ngang.jpg",
+      "bytes": 1125762
+    },
+    {
+      "code": "LH-HINH-28-SC87-3",
+      "path": "hinh/shot2/SC87-shot1cu-doc.jpg",
+      "bytes": 398081
+    },
+    {
+      "code": "LH-HINH-28-SC87-4",
+      "path": "hinh/shot2/SC87-shot1cu-ngang.jpg",
+      "bytes": 608531
+    },
+    {
+      "code": "LH-HINH-28-SC92-3",
+      "path": "hinh/shot2/SC92-shot1cu-doc.jpg",
+      "bytes": 522967
+    },
+    {
+      "code": "LH-HINH-28-SC92-4",
+      "path": "hinh/shot2/SC92-shot1cu-ngang.jpg",
+      "bytes": 665051
+    },
+    {
+      "code": "LH-HINH-28",
+      "path": "hinh/contact-sheet/doc-01-12.jpg",
+      "bytes": 453662
+    },
+    {
+      "code": "LH-HINH-28-2",
+      "path": "hinh/contact-sheet/doc-13-24.jpg",
+      "bytes": 448052
+    },
+    {
+      "code": "LH-HINH-28-3",
+      "path": "hinh/contact-sheet/doc-25-36.jpg",
+      "bytes": 387145
+    },
+    {
+      "code": "LH-HINH-28-4",
+      "path": "hinh/contact-sheet/doc-37-48.jpg",
+      "bytes": 359547
+    },
+    {
+      "code": "LH-HINH-28-5",
+      "path": "hinh/contact-sheet/doc-49-60.jpg",
+      "bytes": 374121
+    },
+    {
+      "code": "LH-HINH-28-6",
+      "path": "hinh/contact-sheet/doc-61-72.jpg",
+      "bytes": 346414
+    },
+    {
+      "code": "LH-HINH-28-7",
+      "path": "hinh/contact-sheet/doc-73-84.jpg",
+      "bytes": 362059
+    },
+    {
+      "code": "LH-HINH-28-8",
+      "path": "hinh/contact-sheet/doc-85-94.jpg",
+      "bytes": 298553
+    },
+    {
+      "code": "LH-HINH-28-9",
+      "path": "hinh/contact-sheet/inset-badge.jpg",
+      "bytes": 444136
+    },
+    {
+      "code": "LH-HINH-28-10",
+      "path": "hinh/contact-sheet/ngang-01-12.jpg",
+      "bytes": 458246
+    },
+    {
+      "code": "LH-HINH-28-11",
+      "path": "hinh/contact-sheet/ngang-13-24.jpg",
+      "bytes": 467843
+    },
+    {
+      "code": "LH-HINH-28-12",
+      "path": "hinh/contact-sheet/ngang-25-36.jpg",
+      "bytes": 398742
+    },
+    {
+      "code": "LH-HINH-28-13",
+      "path": "hinh/contact-sheet/ngang-37-48.jpg",
+      "bytes": 383405
+    },
+    {
+      "code": "LH-HINH-28-14",
+      "path": "hinh/contact-sheet/ngang-49-60.jpg",
+      "bytes": 387710
+    },
+    {
+      "code": "LH-HINH-28-15",
+      "path": "hinh/contact-sheet/ngang-61-72.jpg",
+      "bytes": 358534
+    },
+    {
+      "code": "LH-HINH-28-16",
+      "path": "hinh/contact-sheet/ngang-73-84.jpg",
+      "bytes": 365023
+    },
+    {
+      "code": "LH-HINH-28-17",
+      "path": "hinh/contact-sheet/ngang-85-94.jpg",
+      "bytes": 305012
+    },
+    {
+      "code": "LH-HINH-28-18",
+      "path": "hinh/gen-moi-28/media-generation-create-one-brand-new-full-fram-0-3b11ef9e-c0aa-42bc-a8e1-78bb2253646f.webp",
+      "bytes": 1324760
+    },
+    {
+      "code": "LH-HINH-28-19",
+      "path": "hinh/gen-moi-28/media-generation-create-one-brand-new-full-fram-0-5e5ad763-77b4-4e3a-9324-9c74000d2768.webp",
+      "bytes": 972482
+    },
+    {
+      "code": "LH-HINH-28-20",
+      "path": "hinh/gen-moi-28/media-generation-create-one-brand-new-full-fram-0-7c06e8d4-66c3-4c9a-8638-a7840bb91c30.webp",
+      "bytes": 3215390
+    },
+    {
+      "code": "LH-HINH-28-21",
+      "path": "hinh/gen-moi-28/media-generation-create-one-brand-new-full-fram-0-b454bf3b-74e5-49e2-999c-1de0b4ad8f6e.webp",
+      "bytes": 2353852
+    },
+    {
+      "code": "LH-HINH-28-22",
+      "path": "hinh/gen-moi-28/media-generation-create-one-brand-new-full-frame-horizont-1798383195.json",
+      "bytes": 402
+    },
+    {
+      "code": "LH-HINH-28-23",
+      "path": "hinh/gen-moi-28/media-generation-create-one-brand-new-full-frame-horizont-1798383196.json",
+      "bytes": 402
+    },
+    {
+      "code": "LH-HINH-28-24",
+      "path": "hinh/gen-moi-28/media-generation-create-one-brand-new-full-frame-vertical-1798383193.json",
+      "bytes": 402
+    },
+    {
+      "code": "LH-HINH-28-25",
+      "path": "hinh/gen-moi-28/media-generation-create-one-brand-new-full-frame-vertical-1798383194.json",
+      "bytes": 402
+    }
+  ],
+  "pa2_owner_choice": "PA2 + khuyen nghi muc 4, owner chon 2026-12-27 22:42; file moi them -VI/-JA/-EN, file cu giu legacy + code_pa2"
+}
