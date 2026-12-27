@@ -1,0 +1,848 @@
+[
+ {
+  "file": "LH-VI-BADGE-34-SC01.png",
+  "bytes": 925743,
+  "sha256": "772f0d6a10e57dfbe230f2f1c26d542848b37bf4b96e3ec8782ad10781f78687",
+  "size": [
+   1600,
+   640
+  ]
+ },
+ {
+  "file": "LH-VI-BADGE-34-SC06.png",
+  "bytes": 843813,
+  "sha256": "f716000409f44312d74dc576d5cb6820c7652dce4aab68efb3ee1cb56229d9dc",
+  "size": [
+   1600,
+   640
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-34-SC03.jpg",
+  "bytes": 742202,
+  "sha256": "0745ec058bf38595e15843826bcffe9e359bf37e257e8d7f03c0169a2f18ecb6",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-34-SC08.jpg",
+  "bytes": 655668,
+  "sha256": "95a4290decf4ea0629073aba28c882be2d94fe0324debfab2d0eb2bde61097b8",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-34-SC13.jpg",
+  "bytes": 562143,
+  "sha256": "00d264f65dc75e68b3291a38cc45492741a076f91226def30b56237bdff59c62",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-34-SC37.jpg",
+  "bytes": 496117,
+  "sha256": "42d12885f7cfb52252ea9697a30dd15645b781ad7db5fdc99a5f1f48243a39ce",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-34-SC78.jpg",
+  "bytes": 481391,
+  "sha256": "fc5ba2adb00916fd14d5a141b31fe5a4ee728783514c8a6e32553b5517698819",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-34-SC94.jpg",
+  "bytes": 606190,
+  "sha256": "188583277a1f5302fe6b69a1898ed431e5044cde9ac6966c38f59eacf02a62da",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC02.jpg",
+  "bytes": 849342,
+  "sha256": "7e5ca1a21c63dd96fd4ec3468c6504aef0c3844cf0d3ad1449cb2c246e12af69",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC04.jpg",
+  "bytes": 849824,
+  "sha256": "262cc1873ae7515d30da54cf43ceb9bf14e529c98ff8a9b502a9764d74309386",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC05.jpg",
+  "bytes": 621625,
+  "sha256": "78190736b902111f402965eddaa276e6b62e9f88bb5d147a3b5526559e51dd36",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC07.jpg",
+  "bytes": 712101,
+  "sha256": "9140f87b1cf62f3d9f4ca45a6e53fc307185aef1af7219e607d6b7556c556595",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC09.jpg",
+  "bytes": 833668,
+  "sha256": "2fd2647c21850c5f60d43ea0b0e0dff227be2beac45a7dadb8deb7b05999de77",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC10.jpg",
+  "bytes": 684869,
+  "sha256": "605dc680b0ed48538e33b991d493070df1212ebbf7d903b1a2e635884bd49fd2",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC11.jpg",
+  "bytes": 849886,
+  "sha256": "a1af5efb453577a57e3a00e76dbde3790409eac940264d7640aa5bdec090d8ea",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC12.jpg",
+  "bytes": 754495,
+  "sha256": "0b85435952572d1b5251fdc684d8116d7a44c28d52e490c32d65330453ab88cf",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC14.jpg",
+  "bytes": 687851,
+  "sha256": "8f8f8bdeb840f7a3de964e209fdfdeb872af2a837be42e87bfe48a7b847c6c41",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC15.jpg",
+  "bytes": 457174,
+  "sha256": "813f579dcc0fb183b0b72061e1396088ff08f076d0edae5e498bb1584917aebd",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC16.jpg",
+  "bytes": 443384,
+  "sha256": "d677680e6c6ffca45ab9eff23bbefc19a95935477600cff1b3ae5d41004438b1",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC17.jpg",
+  "bytes": 811903,
+  "sha256": "d4d0edf49f256b98660413ec8f845539c62e02c0ff50c5a0c8bf599ba0f13c09",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC18.jpg",
+  "bytes": 818236,
+  "sha256": "d0d1a4386c9d0420271dfdebfd506044c374e738d51a27fb9be23b850d37c961",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC19.jpg",
+  "bytes": 760599,
+  "sha256": "073ab682c45f6511aa9697973c982fb83ddd8e12ecc9ba4479658fc27d9a7297",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC20.jpg",
+  "bytes": 554302,
+  "sha256": "7abcda32bc85989a7394986a8fe471506da00ebc065dcadb8fb2946477f49fcb",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC21.jpg",
+  "bytes": 571042,
+  "sha256": "dc08fbc363eac6488fd91239de9e0c6e747e068ab7455702f3b4586b9e855ff3",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC22.jpg",
+  "bytes": 698931,
+  "sha256": "35b1ed711db434005b2a2cb7cf306cf028eab49ee5065afafeddae0be2b40713",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC23.jpg",
+  "bytes": 660045,
+  "sha256": "f9a4f62bf67cf036b730ad199cfc41cd348aba7bbf2ab35afd87078658e0e89c",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC24.jpg",
+  "bytes": 652891,
+  "sha256": "d2ea02cf195186eb6aef2d62cf6ea993821d11e4e7c700fd352f3df6ff00876f",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC25.jpg",
+  "bytes": 446292,
+  "sha256": "a9ebc56fda18293a510f9228012439426a46464430899a2bb3af63e2f5d9cd08",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC26.jpg",
+  "bytes": 737209,
+  "sha256": "aa9465a291de0ef2f5fb5e28099fb1b83bf4d4b7e1e81391e29e663193f068bc",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC27.jpg",
+  "bytes": 516426,
+  "sha256": "404d43d7e065f811c26019101e9b572caf264a8b9a114d8f456c25e012f87e82",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC28.jpg",
+  "bytes": 616595,
+  "sha256": "21f951b38bb85c106b0bef66f104ff2c454bce1c50e61ee532cc498a918c9cf5",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC29.jpg",
+  "bytes": 633351,
+  "sha256": "29314a3fab67b7aee93362ee7caa67cacf560422d0552af51a072be1fbe728b8",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC30.jpg",
+  "bytes": 381512,
+  "sha256": "6cb2226745838c40089da185ba01b7d5a1aae6d4bcd38b1b870460df804e2944",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC31.jpg",
+  "bytes": 513896,
+  "sha256": "e5520af2f9878ffbe753f0a5e6ddb75857bf7aa2a5f6b8ba325fd36b762afc84",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC32.jpg",
+  "bytes": 598331,
+  "sha256": "4cf24f1a7ccb40570425a445ef03b40fbc0298fee93fae856dd494eae1bc3f61",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC33.jpg",
+  "bytes": 494945,
+  "sha256": "14d72f05ca0cdb85f046ad8d1fda79f545b1c43f69dcf6170d512954d6acb282",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC34.jpg",
+  "bytes": 486526,
+  "sha256": "d95e4dc7a463264965cb10bd18ce2e61a3298d49408874b12e99cfcc07ad04c5",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC35.jpg",
+  "bytes": 779070,
+  "sha256": "a623b4fe63d62dea84b32aec5a4a2ace8138f66f5223bf255aabedde5f4abde3",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC36.jpg",
+  "bytes": 489472,
+  "sha256": "753b79e1601bc65d87040181f7373280467ba5afa5d83e2872b6d97ae9e15fbb",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC38.jpg",
+  "bytes": 484621,
+  "sha256": "6eb7136fccc113359f07491887fe8a61439a9095c592d115ea29a764674ce74a",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC39.jpg",
+  "bytes": 453830,
+  "sha256": "47a00bc43d265f5dad4275ad55d0bbd1864e5db562a797c23e36eb593e1b6c26",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC40.jpg",
+  "bytes": 679692,
+  "sha256": "2c3f0cec0c48d02f7f2e2734437403aa5df41a4f23ec29b7800677f4c5b272e6",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC41.jpg",
+  "bytes": 706111,
+  "sha256": "2fffef3f072c3f16ecf72b1b0ba0b4186b48f99542f4a2968992c0600e8505f7",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC42.jpg",
+  "bytes": 603593,
+  "sha256": "666c90c9a0b6a7f518afc04779fe65ddd5a9dd2de0e9ba4b4d3f5514ff7b13f0",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC43.jpg",
+  "bytes": 660289,
+  "sha256": "15beb8d4b559fee4bc742aa0ff8651ba7aa832a996798d9234be805d0b4868cd",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC44.jpg",
+  "bytes": 714919,
+  "sha256": "a71c6bb91e0e98f37692ba585790b17326d123d76469462aff427368af663ceb",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC45.jpg",
+  "bytes": 668207,
+  "sha256": "aebe94c1f437b37c3c3fca726243486ae200acc8d28780fd8965476f16936298",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC46.jpg",
+  "bytes": 633885,
+  "sha256": "7e5f84e4c6276a8a1274f4b8dace937e8c27f7013e4eb8b539bebf34c2d173ef",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC47.jpg",
+  "bytes": 602801,
+  "sha256": "4c7d10db0ce057a2cb125228f30d03fcc9927c393bc2073e60d71b66f1e8c5ba",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC48.jpg",
+  "bytes": 400921,
+  "sha256": "1e973636b8fcf4cbd34168ed63b04f7fb33329a462620af6730e131635b43b1e",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC49.jpg",
+  "bytes": 765232,
+  "sha256": "e0d6cd96a610f007dc6182dd9ab7e121088091a52aa012e501c70939838b1b2b",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC50.jpg",
+  "bytes": 732684,
+  "sha256": "55c65dbabbb1245a958305a7c72427106a25f2e5a0f6f64469ec79798a060706",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC51.jpg",
+  "bytes": 612468,
+  "sha256": "f5c7180690bf55334ac216a1484974fd6626686f7e65aca7b318897dc7b375d6",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC52.jpg",
+  "bytes": 454508,
+  "sha256": "eca242a3db0ebeb71a4e511111e6ef130522b4a4c2b973365e1e449208b9a15d",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC53.jpg",
+  "bytes": 588150,
+  "sha256": "3d52cca932e65d9045aca613f7561f3f0eedd1e287fa739e7373e5ab08b9faee",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC54.jpg",
+  "bytes": 432277,
+  "sha256": "8e8bc77a5e85fdc988fda381ddff9499f301f3514c9f1ad4df819d47c63ffd9e",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC55.jpg",
+  "bytes": 479648,
+  "sha256": "d60b4a2a106f80dac2d9b0215793aa161b92f9d8d7eb494bac511ad44dc3002e",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC56.jpg",
+  "bytes": 633129,
+  "sha256": "30974919613aafb70fa6984e0708604a4667b157c7f64fcb21299d3c15e9bb60",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC57.jpg",
+  "bytes": 774677,
+  "sha256": "0d50390be8114393af759d2da26dcae8b7f4413084a6f93d9dda6f5f59027179",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC58.jpg",
+  "bytes": 586468,
+  "sha256": "0f99e4fd3ca37a4ca1b80a138146f71061e7fdd05a5bf187526bc39ace99ebc6",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC59.jpg",
+  "bytes": 826402,
+  "sha256": "d935666593ca3d86fc63188a4f080e9232f38b15206266164db83f831f166872",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC60.jpg",
+  "bytes": 795529,
+  "sha256": "b3580958b333a39e915145a2b021a16c1726bae98da0c6d9693bfc7eb6a6250f",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC61.jpg",
+  "bytes": 593109,
+  "sha256": "c248c61eddf730dbcf071807f0eb27167a7a506a7f8fbdbfbf439d3320cb9dea",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC62.jpg",
+  "bytes": 728587,
+  "sha256": "622964251a7ffb85fe82dd894b2e92ca204a28fa21ed723e745295198ac2f063",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC63.jpg",
+  "bytes": 582382,
+  "sha256": "4986ce8863c116e1374b19bc7a71681e3ae5c30d99336fa0fb287245b98f708a",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC64.jpg",
+  "bytes": 339857,
+  "sha256": "251e5d51c026925e221a690285eee483113d20f987b07fc7378368215d6ab209",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC65.jpg",
+  "bytes": 645333,
+  "sha256": "a534c35221bd5df940a7cf7592a95babe68b048ad7e76c8846414e9e46d284e9",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC66.jpg",
+  "bytes": 599671,
+  "sha256": "5ff0e6f6b554850e472ad115ddfb930d165892426fb871ab06c0c961eb7de57f",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC67.jpg",
+  "bytes": 829058,
+  "sha256": "79c7352379b47844e64d8c036717ce7004dc764fc38d2258d11bb85dd050534b",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC68.jpg",
+  "bytes": 603626,
+  "sha256": "4c64349b02c2d15b701d547d863d4fd2ea2dd622ee128bff27fd63ece5100546",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC69.jpg",
+  "bytes": 538864,
+  "sha256": "45b704efcb59900dfa77aa4c27e495b3a346a12e50c9574c02fd1296edc8042c",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC70.jpg",
+  "bytes": 383708,
+  "sha256": "8f960f9d6bea2fefdc8dc70941a3e60fae34af150982b5e6fbbcfda7eb212b80",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC71.jpg",
+  "bytes": 616891,
+  "sha256": "f82f7bb88f8a5f84dafbdc46cc1f1413758de222a9631d7765f867051012afe5",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC72.jpg",
+  "bytes": 771677,
+  "sha256": "31b33c803da002f517d0828ff4b674515dad48843805133d4183f43bfc834879",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC73.jpg",
+  "bytes": 511176,
+  "sha256": "44aeec469908746338ae9bad076ab349ae16891f832dfa1ad557db624b3716c5",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC74.jpg",
+  "bytes": 530731,
+  "sha256": "4b3accb44f8f6c9e96dfb743202853530b290702364d5d1a78772b94201fe214",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC75.jpg",
+  "bytes": 589558,
+  "sha256": "353c260cdb482a09d10fa50265e4285d08d00093743553d0e56b5d2156407844",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC76.jpg",
+  "bytes": 592108,
+  "sha256": "510ddaf9728cd2d1111bab5010b438bc203b4aa24ed22a267c818ff4a992d3cd",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC77.jpg",
+  "bytes": 341646,
+  "sha256": "10ff06ad81122bc7566d41d505121ead38d4a2ae28c2efd952d9040cf50a656d",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC79.jpg",
+  "bytes": 626768,
+  "sha256": "71600bdc2edc49522e2812cfb295da0dff13aa91501cc14afa59aaf1d42c85e2",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC80.jpg",
+  "bytes": 707715,
+  "sha256": "7c8533e2af5d04d1df1b1196568e2acfd3ab7b84945126f9d4542874a71e0751",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC81.jpg",
+  "bytes": 528310,
+  "sha256": "f14715a08dfea324e113a091969d37f2cbed40ff17d35d986f00641d5c494d21",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC82.jpg",
+  "bytes": 546291,
+  "sha256": "b040c89796c45c977c2526823125cb34f150bf38d152975af8c58fe18d8ad813",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC83.jpg",
+  "bytes": 680563,
+  "sha256": "67137d5dd96abf3a1c54ffaf476c1af3c273fc62553172f92f397ccea408c295",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC84.jpg",
+  "bytes": 326822,
+  "sha256": "3a7cf2cd0376b6f1123e8c33c6521fe00e3359ef82e02a763a0e73454f5338d8",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC85.jpg",
+  "bytes": 546642,
+  "sha256": "50bbfe5838c1ada81049df61e7642d2ab564d7479a81d765d88cb68d35f92a7b",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC86.jpg",
+  "bytes": 412962,
+  "sha256": "3bad14a188b801023eb39151b9a351a55f4d337c52d443419a99c9fbbb9dbbeb",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC87.jpg",
+  "bytes": 446018,
+  "sha256": "425785b5038b6d55b004ea62385d7bb67f5f1716400f1074a7c69bd1baac1233",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC88.jpg",
+  "bytes": 327095,
+  "sha256": "2217d9c9f57bc4de38aa419a0dbdaded10ceec0b33737715213836ddb39eb98c",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC89.jpg",
+  "bytes": 872899,
+  "sha256": "898718d50cf176848f2d44e2d6d4502882158df9a695bf71a30649418a25c287",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC90.jpg",
+  "bytes": 458649,
+  "sha256": "608ce4dab6c222bf0879beba2e18257f2bcdbcc4de62218d22c604b21d2ba306",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC91.jpg",
+  "bytes": 729199,
+  "sha256": "208080428d775a5abd7fb463f64bcf5966d315a1be886bd3932a490da6203518",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC92.jpg",
+  "bytes": 806427,
+  "sha256": "c961457efb6d9d057ef9a45ecb843d0b4dd90b20a40187304954642db94e3a44",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "file": "LH-VI-INSET-35-SC93.jpg",
+  "bytes": 650505,
+  "sha256": "bfce493ed2c7937c11c3bf645be5f98fbee8f41d5c28a80caf4f37539ccc3730",
+  "size": [
+   1600,
+   1200
+  ]
+ }
+]
