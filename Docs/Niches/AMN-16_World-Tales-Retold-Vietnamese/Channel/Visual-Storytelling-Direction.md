@@ -5,6 +5,16 @@
 
 ---
 
+## 0. Định dạng gốc (`CH-9`): Phim kể chuyện minh họa — Người dẫn kể ý đồ, ảnh AI chỉ minh họa
+
+> **Owner chốt 2026-12-27:** Quá trình sản xuất là AI gen ảnh, nên có những ý đồ không thể dùng ảnh nói được theo kiểu `show don't tell`, mà phải do người dẫn kể. Đây là **phim kể chuyện có minh họa hình ảnh và âm thanh**.
+
+1. **Người dẫn là kênh kể chính.** Ý đồ ngầm, tâm lý nhân vật, quan hệ nhân quả, bước ngoặt và payoff phải nằm rõ trong lời người dẫn. Không viết kịch bản trông cậy khán giả tự suy ra từ ánh mắt, cử chỉ nhỏ hay chi tiết nền trong ảnh AI.
+2. **Ảnh AI là minh họa, không phải diễn viên.** Hình ảnh minh họa bối cảnh, không khí, nhân vật, hành động lớn và vật chứng rõ. Block hình viết đơn giản, gen được: một bối cảnh, một hành động rõ, một cảm xúc chung.
+3. **Không giấu cốt truyện trong block hình.** Chi tiết quan trọng cho mạch truyện không được chỉ xuất hiện ở `[HÌNH/ÂM — KHÔNG ĐỌC]`; nếu khán giả không nhìn thấy chi tiết đó trong ảnh, câu chuyện vẫn phải hiểu trọn qua lời kể.
+4. **Thoại nhân vật là điểm nhấn, không gánh mạch.** Giữ thoại ở câu chốt cần nghe tiếng nhân vật; chuyển cảnh, giải thích động cơ và nối nhân quả do người dẫn đảm nhiệm.
+5. **Kiểm tra đúng định dạng:** Nghe không nhìn phải hiểu trọn câu chuyện; nhìn không nghe chỉ cần nhận ra bối cảnh, nhân vật và không khí, không bắt buộc đọc được toàn bộ cốt truyện từ hình. Các kỹ thuật motion-comic ở §1–§7 phục vụ nhịp minh họa, không thay thế lời kể.
+
 ## 1. Nguyên tắc Cốt lõi: Đạo diễn Kể chuyện Trước, Không Dựng Slideshow Tĩnh
 
 > **"Làm cho khung tranh có sự sống ngay cả khi nhân vật không nhúc nhích; diễn hoạt câu chuyện chứ không chỉ lướt từng bức ảnh."**
@@ -46,7 +56,7 @@ Thay vì vẽ tất cả bằng các khung rời rạc không liên kết, mỗi
 2. Vẽ các trạng thái theo timecode. Ghi ô chủ, ô giữ lại, ô chen, tỷ lệ và vị trí, ô nào đổi vai, ô nào rời, lúc tiếng động hoặc thoại dẫn mắt. Chỉ dùng số ô mà câu chuyện cần. Khi nhiều ô cùng hiện, mỗi thời điểm có một điểm nhìn chính. Viền ô có thể lướt qua đá, nền hoặc đạo cụ. Mắt, cằm, động tác tay và chữ phải còn đọc được. **Cấm lặp mặt/đầu cùng một nhân vật trên cùng màn hình (`anti-face-duplication`):** ô cận tay/đạo cụ bắt buộc cắt sạch không lọt nửa mũi/mắt/miệng vào mép ô, và nếu giữ nền cũ khi mở ô cận mặt mới thì phải che trọn đầu/mặt cũ ở nền (hoặc cắt toàn khung sang ảnh mới), kiểm lại tại đúng mốc các ô cùng mở ở `QG-7` và `QG-8`.
 3. Chọn nguồn hình sau khi thiết kế trang. Dùng ảnh hoàn chỉnh cho mỗi ô. Cắt chi tiết từ master khi cần chung không gian và hướng sáng. Dùng master + controlled edit khi đổi nét mặt trên cùng trục. Viết phương thức, cỡ lớn nhất và ảnh nào dùng lại vì đọc đúng ý đồ. Chỉ lập prompt cho phần tranh còn thiếu.
 4. Sau khi hình và tiếng kể rõ, mới thêm FX có chức năng cụ thể. Ghi vùng, thời điểm vào/rút và cue đồng bộ. Chuyển động viền ô là lựa chọn dàn trang; bụi, ánh sáng và đường nhấn chịu trách nhiệm riêng.
-5. Quay lại đầu vòng nếu xem tắt tiếng không đọc được **việc gì xảy ra → ai nhận ra → chuyện đổi ra sao**. Trình khung trước, lúc ô xuất hiện, khi ổn định và sau reset, kèm bản có tiếng 1× ở cỡ điện thoại. Chuỗi tranh phủ kín thay nhau chỉ đáp ứng cảnh có lý do đạo diễn cho từng lần đổi điểm nhìn. Tờ ghép nguồn, FX, zoom và phụ đề tự chúng chưa chứng minh được trang truyện chuyển động.
+5. Quay lại đầu vòng nếu nghe không nhìn không hiểu được **việc gì xảy ra → ai nhận ra → chuyện đổi ra sao** (theo `CH-9`, ý đồ do người dẫn kể; xem tắt tiếng chỉ cần nhận ra bối cảnh, nhân vật và không khí). Trình khung trước, lúc ô xuất hiện, khi ổn định và sau reset, kèm bản có tiếng 1× ở cỡ điện thoại. Chuỗi tranh phủ kín thay nhau chỉ đáp ứng cảnh có lý do đạo diễn cho từng lần đổi điểm nhìn. Tờ ghép nguồn, FX, zoom và phụ đề tự chúng chưa chứng minh được trang truyện chuyển động.
 
 ## 3. Ngữ pháp Dựng Cảnh & Chuyển Không gian (`ENV` vs `PANEL` vs `SHOT`)
 

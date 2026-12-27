@@ -1,4 +1,4 @@
-# Định hướng Biên tập, Cá tính Người kể & Dấu hiệu Tin cậy (`CH-1..CH-5` · `AX-1..AX-8` · `AMN-16`)
+# Định hướng Biên tập, Cá tính Người kể & Dấu hiệu Tin cậy (`CH-1..CH-5` · `CH-9` · `AX-1..AX-9` · `AMN-16`)
 
 - **Hồ sơ cha:** [`Channel/README.md`](README.md) · **Luật ngách:** [`../rules/01_EDITORIAL_RULES.md`](../rules/01_EDITORIAL_RULES.md) · [`../rules/02_EVIDENCE_RULES.md`](../rules/02_EVIDENCE_RULES.md)
 
@@ -15,7 +15,7 @@
 
 ---
 
-## 2. Bộ Nguyên tắc Trải nghiệm Khán giả (`AX-1` đến `AX-8`)
+## 2. Bộ Nguyên tắc Trải nghiệm Khán giả (`AX-1` đến `AX-9`)
 
 | Mã | Nguyên tắc | Yêu cầu cụ thể trên video `AMN-16` |
 | :--- | :--- | :--- |
@@ -27,3 +27,4 @@
 | **`AX-6`** | **Ngôn ngữ tự nhiên, sạch văn dịch** | Tên riêng nhất quán (`Pronunciation Glossary`), số liệu đọc bằng chữ trọn vẹn trong TTS, không mắc lỗi calque tiếng Anh. |
 | **`AX-7`** | **Trả trọn lời hứa câu chuyện & payoff nhân vật** | Nếu mở đầu đặt nghịch lý hay câu hỏi về nhân vật, phần kết phải trả *payoff* trọn vẹn từ chính hành động trong truyện (ghi công tác giả thật ngắn nếu hợp mạch; chi tiết khảo cứu để ở Show Notes/mô tả). |
 | **`AX-8`** | **Kết mở tôn trọng trí tuệ người xem** | Đóng bằng câu gợi suy nghĩ/tranh luận tự nhiên thay vì hô hào *like/subscribe* gượng ép; danh sách nguồn thật hiện rõ ở mô tả & màn cuối. |
+| **`AX-9`** | **Người dẫn kể ý đồ, ảnh chỉ minh họa (`CH-9`)** | Đây là phim kể chuyện minh họa bằng ảnh AI gen và âm thanh, không phải phim quay thật. Không trông cậy `show don't tell`: ý đồ ngầm, tâm lý nhân vật, quan hệ nhân quả và bước ngoặt phải được người dẫn nói rõ trong lời kể. Ảnh minh họa bối cảnh, không khí, nhân vật, vật chứng lớn; chi tiết quan trọng không được chỉ nằm trong block hình/âm. Kiểm tra bằng cách nghe không nhìn: khán giả vẫn hiểu trọn mạch truyện. |
