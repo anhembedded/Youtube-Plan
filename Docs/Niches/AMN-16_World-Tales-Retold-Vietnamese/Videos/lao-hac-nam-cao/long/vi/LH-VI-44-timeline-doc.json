@@ -1,0 +1,835 @@
+{
+ "schema": "timeline/1",
+ "comment": "LH-VI-44 test QC-43 SC01-07 ~5:07, layout42 ngang SC01/03/06, inset 4.5s khong dung lau, polygon nho goc duoi khong che mat/Cau Vang, transition DOC-37, karaoke pack.",
+ "pictures": {
+  "VA-11": {
+   "file": "../../images/VA-11_SC01-doc.jpg"
+  },
+  "VA-12": {
+   "file": "../../images/VA-12_SC02-doc.jpg"
+  },
+  "VA-13": {
+   "file": "../../images/VA-13_SC03-doc.jpg"
+  },
+  "VA-14": {
+   "file": "../../images/VA-14_SC04-doc.jpg"
+  },
+  "VA-15": {
+   "file": "../../images/VA-15_SC05-doc.jpg"
+  },
+  "VA-16": {
+   "file": "../../images/VA-16_SC06-doc.jpg"
+  },
+  "VA-17": {
+   "file": "../../images/VA-17_SC07-doc.jpg"
+  },
+  "VA-21": {
+   "file": "../../images/VA-21_LH-VI-BADGE-34-SC01.png"
+  },
+  "VA-22": {
+   "file": "../../images/VA-22_LH-VI-INSET-35-SC02.jpg"
+  },
+  "VA-23": {
+   "file": "../../images/VA-23_LH-VI-INSET-34-SC03.jpg"
+  },
+  "VA-24": {
+   "file": "../../images/VA-24_LH-VI-INSET-35-SC04.jpg"
+  },
+  "VA-25": {
+   "file": "../../images/VA-25_LH-VI-INSET-35-SC05.jpg"
+  },
+  "VA-26": {
+   "file": "../../images/VA-26_LH-VI-BADGE-34-SC06.png"
+  },
+  "VA-27": {
+   "file": "../../images/VA-27_LH-VI-INSET-35-SC07.jpg"
+  }
+ },
+ "loudness": {
+  "lufs": -14.0,
+  "true_peak_db": -1.5
+ },
+ "tracks": [
+  {
+   "name": "picture",
+   "kind": "video",
+   "clips": [
+    {
+     "id": "1",
+     "picture": "VA-11",
+     "end": {
+      "after": "L5",
+      "plus": 0.35
+     },
+     "frame": {
+      "zoom": 1.0
+     },
+     "move": {
+      "zoom": 1.08
+     }
+    },
+    {
+     "id": "2",
+     "picture": "VA-12",
+     "end": {
+      "after": "L11",
+      "plus": 0.35
+     },
+     "frame": {
+      "zoom": 1.0
+     },
+     "move": {
+      "zoom": 1.08
+     },
+     "transition": {
+      "fx": "crossfade",
+      "seconds": 0.5
+     }
+    },
+    {
+     "id": "3",
+     "picture": "VA-13",
+     "end": {
+      "after": "L15",
+      "plus": 0.35
+     },
+     "frame": {
+      "zoom": 1.0
+     },
+     "move": {
+      "zoom": 1.08
+     },
+     "transition": {
+      "fx": "wipe",
+      "seconds": 0.45
+     }
+    },
+    {
+     "id": "4",
+     "picture": "VA-14",
+     "end": {
+      "after": "L18",
+      "plus": 0.35
+     },
+     "frame": {
+      "zoom": 1.0
+     },
+     "move": {
+      "zoom": 1.08
+     },
+     "transition": {
+      "fx": "soft-open",
+      "seconds": 0.6
+     }
+    },
+    {
+     "id": "5",
+     "picture": "VA-15",
+     "end": {
+      "after": "L22",
+      "plus": 0.35
+     },
+     "frame": {
+      "zoom": 1.0
+     },
+     "move": {
+      "zoom": 1.08
+     },
+     "transition": {
+      "fx": "crossfade",
+      "seconds": 0.5
+     }
+    },
+    {
+     "id": "6",
+     "picture": "VA-16",
+     "end": {
+      "after": "L24",
+      "plus": 0.35
+     },
+     "frame": {
+      "zoom": 1.0
+     },
+     "move": {
+      "zoom": 1.08
+     },
+     "transition": {
+      "fx": "wipe",
+      "seconds": 0.45
+     }
+    },
+    {
+     "id": "7",
+     "picture": "VA-17",
+     "end": {
+      "after": "L28",
+      "plus": 0.6
+     },
+     "frame": {
+      "zoom": 1.0
+     },
+     "move": {
+      "zoom": 1.08
+     },
+     "transition": {
+      "fx": "soft-open",
+      "seconds": 0.6
+     }
+    }
+   ]
+  },
+  {
+   "name": "cards",
+   "kind": "overlay",
+   "clips": [
+    {
+     "id": "I1",
+     "start": {
+      "with": "L2",
+      "plus": 0.3
+     },
+     "end": {
+      "with": "L2",
+      "plus": 4.8
+     },
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-21",
+      "polygon": [
+       [
+        0.03,
+        0.68
+       ],
+       [
+        0.43,
+        0.68
+       ],
+       [
+        0.43,
+        0.78
+       ],
+       [
+        0.03,
+        0.78
+       ]
+      ],
+      "placement": "panel",
+      "focal": [
+       0.5,
+       0.5
+      ],
+      "zoom": 1.0,
+      "enter_offset": [
+       0.08,
+       0
+      ],
+      "enter_seconds": 0.4,
+      "exit_seconds": 0.35,
+      "exit_offset": [
+       0.08,
+       0
+      ],
+      "border_width_ratio": 0.004,
+      "border_colour": [
+       197,
+       160,
+       89
+      ]
+     }
+    },
+    {
+     "id": "I2",
+     "start": {
+      "with": "L7",
+      "plus": 0.3
+     },
+     "end": {
+      "with": "L7",
+      "plus": 4.8
+     },
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-22",
+      "polygon": [
+       [
+        0.03,
+        0.5800000000000001
+       ],
+       [
+        0.43,
+        0.5800000000000001
+       ],
+       [
+        0.43,
+        0.78
+       ],
+       [
+        0.03,
+        0.78
+       ]
+      ],
+      "placement": "panel",
+      "focal": [
+       0.5,
+       0.5
+      ],
+      "zoom": 1.0,
+      "enter_offset": [
+       0.08,
+       0
+      ],
+      "enter_seconds": 0.4,
+      "exit_seconds": 0.35,
+      "exit_offset": [
+       0.08,
+       0
+      ],
+      "border_width_ratio": 0.004,
+      "border_colour": [
+       197,
+       160,
+       89
+      ]
+     }
+    },
+    {
+     "id": "I3",
+     "start": {
+      "with": "L12",
+      "plus": 0.3
+     },
+     "end": {
+      "with": "L12",
+      "plus": 4.8
+     },
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-23",
+      "polygon": [
+       [
+        0.03,
+        0.5800000000000001
+       ],
+       [
+        0.43,
+        0.5800000000000001
+       ],
+       [
+        0.43,
+        0.78
+       ],
+       [
+        0.03,
+        0.78
+       ]
+      ],
+      "placement": "panel",
+      "focal": [
+       0.5,
+       0.5
+      ],
+      "zoom": 1.0,
+      "enter_offset": [
+       0.08,
+       0
+      ],
+      "enter_seconds": 0.4,
+      "exit_seconds": 0.35,
+      "exit_offset": [
+       0.08,
+       0
+      ],
+      "border_width_ratio": 0.004,
+      "border_colour": [
+       197,
+       160,
+       89
+      ]
+     }
+    },
+    {
+     "id": "I4",
+     "start": {
+      "with": "L16",
+      "plus": 0.3
+     },
+     "end": {
+      "with": "L16",
+      "plus": 4.8
+     },
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-24",
+      "polygon": [
+       [
+        0.03,
+        0.5800000000000001
+       ],
+       [
+        0.43,
+        0.5800000000000001
+       ],
+       [
+        0.43,
+        0.78
+       ],
+       [
+        0.03,
+        0.78
+       ]
+      ],
+      "placement": "panel",
+      "focal": [
+       0.5,
+       0.5
+      ],
+      "zoom": 1.0,
+      "enter_offset": [
+       0.08,
+       0
+      ],
+      "enter_seconds": 0.4,
+      "exit_seconds": 0.35,
+      "exit_offset": [
+       0.08,
+       0
+      ],
+      "border_width_ratio": 0.004,
+      "border_colour": [
+       197,
+       160,
+       89
+      ]
+     }
+    },
+    {
+     "id": "I5",
+     "start": {
+      "with": "L20",
+      "plus": 0.3
+     },
+     "end": {
+      "with": "L20",
+      "plus": 4.8
+     },
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-25",
+      "polygon": [
+       [
+        0.03,
+        0.5800000000000001
+       ],
+       [
+        0.43,
+        0.5800000000000001
+       ],
+       [
+        0.43,
+        0.78
+       ],
+       [
+        0.03,
+        0.78
+       ]
+      ],
+      "placement": "panel",
+      "focal": [
+       0.5,
+       0.5
+      ],
+      "zoom": 1.0,
+      "enter_offset": [
+       0.08,
+       0
+      ],
+      "enter_seconds": 0.4,
+      "exit_seconds": 0.35,
+      "exit_offset": [
+       0.08,
+       0
+      ],
+      "border_width_ratio": 0.004,
+      "border_colour": [
+       197,
+       160,
+       89
+      ]
+     }
+    },
+    {
+     "id": "I6",
+     "start": {
+      "with": "L23",
+      "plus": 0.3
+     },
+     "end": {
+      "with": "L23",
+      "plus": 4.8
+     },
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-26",
+      "polygon": [
+       [
+        0.03,
+        0.68
+       ],
+       [
+        0.43,
+        0.68
+       ],
+       [
+        0.43,
+        0.78
+       ],
+       [
+        0.03,
+        0.78
+       ]
+      ],
+      "placement": "panel",
+      "focal": [
+       0.5,
+       0.5
+      ],
+      "zoom": 1.0,
+      "enter_offset": [
+       0.08,
+       0
+      ],
+      "enter_seconds": 0.4,
+      "exit_seconds": 0.35,
+      "exit_offset": [
+       0.08,
+       0
+      ],
+      "border_width_ratio": 0.004,
+      "border_colour": [
+       197,
+       160,
+       89
+      ]
+     }
+    },
+    {
+     "id": "I7",
+     "start": {
+      "with": "L26",
+      "plus": 0.3
+     },
+     "end": {
+      "with": "L26",
+      "plus": 4.8
+     },
+     "layer": {
+      "fx": "comic-panel",
+      "kind": "inset",
+      "picture": "VA-27",
+      "polygon": [
+       [
+        0.03,
+        0.5800000000000001
+       ],
+       [
+        0.43,
+        0.5800000000000001
+       ],
+       [
+        0.43,
+        0.78
+       ],
+       [
+        0.03,
+        0.78
+       ]
+      ],
+      "placement": "panel",
+      "focal": [
+       0.5,
+       0.5
+      ],
+      "zoom": 1.0,
+      "enter_offset": [
+       0.08,
+       0
+      ],
+      "enter_seconds": 0.4,
+      "exit_seconds": 0.35,
+      "exit_offset": [
+       0.08,
+       0
+      ],
+      "border_width_ratio": 0.004,
+      "border_colour": [
+       197,
+       160,
+       89
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "voice",
+   "kind": "voice",
+   "clips": [
+    {
+     "id": "L1",
+     "audio": "../../voice/VA-31_VO-001.wav",
+     "text": "Sáng hôm ấy, tôi đang cầm chén trà còn nóng thì cổng nhà bỗng bị đập dồn dập. Tôi còn chưa kịp hỏi ai đấy thì Binh Tư đã xông vào rồi, mặt tái mét, cứ như người vừa nhìn thấy điều không nên nhìn vậy.",
+     "start": 0.2
+    },
+    {
+     "id": "L2",
+     "audio": "../../voice/VA-32_VO-002.wav",
+     "text": "Ông giáo ơi! Cụ Hạc... cụ Hạc không còn nữa rồi ông ạ!",
+     "start": {
+      "after": "L1",
+      "plus": 0.35
+     }
+    },
+    {
+     "id": "L3",
+     "audio": "../../voice/VA-33_VO-003.wav",
+     "text": "Chén trà trên tay tôi chao đi. Tôi hỏi dồn: đêm qua cụ còn sang nhà tôi cơ mà, còn ngồi nói chuyện hẳn hoi, sao sáng nay lại đã thành ra thế này chứ?",
+     "start": {
+      "after": "L2",
+      "plus": 0.35
+     }
+    },
+    {
+     "id": "L4",
+     "audio": "../../voice/VA-34_VO-004.wav",
+     "text": "Cụ xin gói bột đắng của tôi... rồi cụ ăn mất rồi.",
+     "start": {
+      "after": "L3",
+      "plus": 0.35
+     }
+    },
+    {
+     "id": "L5",
+     "audio": "../../voice/VA-35_VO-005.wav",
+     "text": "Cả sân im phăng phắc. Tôi vốn là thầy giáo cả làng, quen giảng giải mọi điều, vậy mà lúc ấy lại không nói nổi một chữ nào. Trà thì còn nóng, còn người hàng xóm thì đã thành người của buổi sáng hôm qua rồi.",
+     "start": {
+      "after": "L4",
+      "plus": 0.35
+     }
+    },
+    {
+     "id": "L6",
+     "audio": "../../voice/VA-36_VO-006.wav",
+     "text": "Muốn hiểu vì sao một ông lão hiền lành như thế lại chọn cách ra đi dữ dội đến vậy, thì phải quay lại cái ngày tôi còn cười lão. Hôm ấy nắng ấm, sân nhà lão vàng như mật, còn tôi thì buột miệng trêu một câu rất vô tâm.",
+     "start": {
+      "after": "L5",
+      "plus": 0.35
+     }
+    },
+    {
+     "id": "L7",
+     "audio": "../../voice/VA-37_VO-007.wav",
+     "text": "Tôi bảo: cậu gì mà cậu, chó thôi mà. Lão Hạc ngẩng lên, khẽ nói: ông giáo gọi thế thì cậu nghe thấy đấy, cậu buồn đấy ông ạ.",
+     "start": {
+      "after": "L6",
+      "plus": 0.35
+     }
+    },
+    {
+     "id": "L8",
+     "audio": "../../voice/VA-38_VO-008.wav",
+     "text": "Tôi bật cười, hỏi lại: cậu buồn thật à, hay là cụ buồn thay cho cậu thế? Lão đáp tỉnh bơ một câu mà tôi còn nhớ mãi.",
+     "start": {
+      "after": "L7",
+      "plus": 0.35
+     }
+    },
+    {
+     "id": "L9",
+     "audio": "../../voice/VA-39_VO-009.wav",
+     "text": "Cậu thì buồn trước. Còn tôi thì buồn theo sau thôi.",
+     "start": {
+      "after": "L8",
+      "plus": 0.35
+     }
+    },
+    {
+     "id": "L10",
+     "audio": "../../voice/VA-40_VO-010.wav",
+     "text": "Cậu Vàng ngước mắt nhìn tôi, đúng cái kiểu: thầy giáo mà ăn nói thế à, hết cứu rồi. Tôi im luôn. Bị một cậu chó nhìn cho quê như thế, đấy là lần đầu tiên trong đời dạy học của tôi.",
+     "start": {
+      "after": "L9",
+      "plus": 0.35
+     }
+    },
+    {
+     "id": "L11",
+     "audio": "../../voice/VA-41_VO-011.wav",
+     "text": "Đó là Lão Hạc của Nam Cao, còn tôi thì là ông giáo hàng xóm của lão. Nhà tôi sát vách, sáng nào cũng nghe cậu Vàng sủa chào mặt trời. Vậy mà điều quan trọng nhất về lão thì tôi lại biết sau cùng, biết khi đã quá muộn rồi.",
+     "start": {
+      "after": "L10",
+      "plus": 0.35
+     }
+    },
+    {
+     "id": "L12",
+     "audio": "../../voice/VA-42_VO-012.wav",
+     "text": "Nhà lão có hai suất cơm, sòng phẳng đến mức tôi phải bật cười. Hai cái bát đặt cạnh nhau trên chõng, một bát thì có đầu cá, còn một bát thì chỉ có muối vừng thôi. Nhìn thôi đã thấy ai mới là nhân vật chính trong nhà này rồi.",
+     "start": {
+      "after": "L11",
+      "plus": 0.35
+     }
+    },
+    {
+     "id": "L13",
+     "audio": "../../voice/VA-43_VO-013.wav",
+     "text": "Tôi hỏi: sao cậu lại được phần ngon hơn cụ thế? Lão bảo: cậu thì trông nhà cả ngày, còn lão thì chỉ đi làm thuê thôi. Tôi hỏi tiếp: thế cụ làm gì cả ngày ạ? Lão nói: tôi thì trông cậu, phân công rõ ràng mà.",
+     "start": {
+      "after": "L12",
+      "plus": 0.35
+     }
+    },
+    {
+     "id": "L14",
+     "audio": "../../voice/VA-44_VO-014.wav",
+     "text": "Cậu một suất, tôi một suất. Thế là sòng phẳng rồi.",
+     "start": {
+      "after": "L13",
+      "plus": 0.35
+     }
+    },
+    {
+     "id": "L15",
+     "audio": "../../voice/VA-45_VO-015.wav",
+     "text": "Cậu ngước nhìn tôi như hỏi: thế ông giáo có suất không? Không đâu. Ở nhà lão, khách quý đến mấy cũng không chen được vào biên chế hai miệng ăn đâu.",
+     "start": {
+      "after": "L14",
+      "plus": 0.35
+     }
+    },
+    {
+     "id": "L16",
+     "audio": "../../voice/VA-46_VO-016.wav",
+     "text": "Tôi vẫn thắc mắc vì sao lão lại gọi con chó là Cậu Vàng, trịnh trọng như gọi một người trong họ vậy. Lão bảo: nó là của con trai lão để lại, nên gọi cậu cho phải phép.",
+     "start": {
+      "after": "L15",
+      "plus": 0.35
+     }
+    },
+    {
+     "id": "L17",
+     "audio": "../../voice/VA-47_VO-017.wav",
+     "text": "Tôi hỏi: phép với ai ạ? Lão đáp: với cậu chứ còn ai nữa, tỉnh bơ như chuyện hiển nhiên vậy. Tôi gật theo ngay, sợ mình lại thất lễ với cậu.",
+     "start": {
+      "after": "L16",
+      "plus": 0.35
+     }
+    },
+    {
+     "id": "L18",
+     "audio": "../../voice/VA-48_VO-018.wav",
+     "text": "Sau này tôi mới hiểu, chữ cậu lão gọi không phải để đùa đâu. Đó là cách một người cha gọi phần còn lại của con mình, cho căn nhà đỡ trống mà thôi.",
+     "start": {
+      "after": "L17",
+      "plus": 0.35
+     }
+    },
+    {
+     "id": "L19",
+     "audio": "../../voice/VA-49_VO-019.wav",
+     "text": "Ở nhà tôi thì lại khác. Vợ tôi chỉ cần nhìn mặt là biết tôi sắp sang nhà lão, và ngân sách nhà sắp thủng một lỗ vì lòng thương rồi. Bà hỏi: ông lại sang nhà lão Hạc đấy à? Tôi chống chế: tôi sang khuyên lão thôi mà.",
+     "start": {
+      "after": "L18",
+      "plus": 0.35
+     }
+    },
+    {
+     "id": "L20",
+     "audio": "../../voice/VA-50_VO-020.wav",
+     "text": "Khuyên thì được, nhưng đừng hứa giúp đấy nhé. Miệng ông thì chưa hứa đâu, nhưng cái mặt ông thì... hứa rồi chứ còn gì nữa.",
+     "start": {
+      "after": "L19",
+      "plus": 0.35
+     }
+    },
+    {
+     "id": "L21",
+     "audio": "../../voice/VA-51_VO-021.wav",
+     "text": "Tôi kêu: mặt tôi viết chữ à? Vợ tôi bảo: viết còn rõ hơn cả chữ ông dạy trên bảng ấy chứ. Ở nhà, người chấm bài cho tôi là vợ tôi, mà bà chấm thì gắt hơn cả tôi chấm học trò.",
+     "start": {
+      "after": "L20",
+      "plus": 0.35
+     }
+    },
+    {
+     "id": "L22",
+     "audio": "../../voice/VA-52_VO-022.wav",
+     "text": "Vợ hỏi: thế mai ông có sang nữa không? Tôi đáp: sang chứ, mặt tôi hứa rồi mà. Bà chẳng cần xem sổ sách đâu, chỉ xem mặt tôi thôi là đủ rồi.",
+     "start": {
+      "after": "L21",
+      "plus": 0.35
+     }
+    },
+    {
+     "id": "L23",
+     "audio": "../../voice/VA-53_VO-023.wav",
+     "text": "Có lần tôi hỏi: cụ trông cậu Vàng, thế ai trông cụ ạ? Lão cười: cậu trông tôi chứ còn ai nữa. Tôi buồn thì cậu nằm cạnh, tôi vui thì cậu chạy quanh sân, tôi ốm thì cậu nằm im, nhà cần yên thì cậu biết ngay.",
+     "start": {
+      "after": "L22",
+      "plus": 0.35
+     }
+    },
+    {
+     "id": "L24",
+     "audio": "../../voice/VA-54_VO-024.wav",
+     "text": "Nghe lão phân công, tôi bỗng thấy nhà mình mới là nơi thiếu tổ chức. Ở nhà lão, đến nỗi buồn cũng có người trực ca cơ mà. Còn nhà tôi thì một người phân công, một người nghe, mà người nghe ấy lại là tôi.",
+     "start": {
+      "after": "L23",
+      "plus": 0.35
+     }
+    },
+    {
+     "id": "L25",
+     "audio": "../../voice/VA-55_VO-025.wav",
+     "text": "Lớp học của tôi nằm sát sân nhà lão, nên cậu Vàng thành bạn học bất đắc dĩ của cả lớp. Tôi giảng bài, trẻ con nghe được nửa câu, còn nửa câu còn lại thì chúng ngó sang sân, nơi cậu nằm phơi nắng, tai vểnh lên như đang nghe giảng thật vậy.",
+     "start": {
+      "after": "L24",
+      "plus": 0.35
+     }
+    },
+    {
+     "id": "L26",
+     "audio": "../../voice/VA-56_VO-026.wav",
+     "text": "Tôi hỏi cả lớp: ai thuộc bài rồi nào? Cả lớp im. Chỉ có cậu sủa một tiếng, rõ ràng nhất. Đứa hay hỏi nhất lớp hỏi: cậu có phải học bài không thầy?",
+     "start": {
+      "after": "L25",
+      "plus": 0.35
+     }
+    },
+    {
+     "id": "L27",
+     "audio": "../../voice/VA-57_VO-027.wav",
+     "text": "Cậu có phải học bài không hả thầy?",
+     "start": {
+      "after": "L26",
+      "plus": 0.35
+     }
+    },
+    {
+     "id": "L28",
+     "audio": "../../voice/VA-58_VO-028.wav",
+     "text": "Tôi đáp: cậu thuộc rồi, các em lo học đi. Sức hút của thầy giáo mà thua một cậu chó nằm ngủ thì đúng là toang, không cần cãi nữa. Cả lớp học bài, cậu thì học cách nằm yên, ấy thế mà đứa được thầy khen hôm ấy lại là đứa không cầm bút cơ đấy.",
+     "start": {
+      "after": "L27",
+      "plus": 0.35
+     }
+    }
+   ]
+  }
+ ]
+}
