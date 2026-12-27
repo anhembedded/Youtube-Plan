@@ -2,7 +2,7 @@
 
 - **Phạm vi:** Dùng chung cho mọi ngách trong Hệ thống 8 Tầng (`QG-5`, `Voice Quality Gate`, `QG-7`, `QG-8`), đồng bộ với [`GUIDE_VOICEOVER_WRITING.md`](GUIDE_VOICEOVER_WRITING.md), [`D-212`](../../../Decisions/D-212_voice-split-per-line-for-all-niches.md) và [`D-218`](../../../Decisions/D-218_upgrade-layer-5-narrative-connectivity-expressive-scriptwriting-and-qg5.md).
 - **Công cụ đi kèm:** [`.github/scripts/check_voice_acting.py`](../../../../.github/scripts/check_voice_acting.py) (chạy song song với [`check_voice_sync.py`](../../../../.github/scripts/check_voice_sync.py) và [`strip_voice_tags.py`](../../../../.github/scripts/strip_voice_tags.py)).
-- **Ngày tổng hợp & kiểm nguồn:** `2026-12-22`.
+- **Ngày tổng hợp & kiểm nguồn:** `2026-12-22` (cập nhật docs `eleven_v4` & quy ước đa tag ngày `2026-12-27`).
 
 ---
 
@@ -13,7 +13,8 @@
 
 | Hành vi / Tính năng | Sự thật từ tài liệu `eleven_v4` (Fact) | Chính sách dự án (Policy) |
 | :--- | :--- | :--- |
-| **Cú pháp Audio Tags `[ ]`** | Chỉ đạo ngôn ngữ tự nhiên trong ngoặc vuông (cảm xúc, nhịp/giọng, phản ứng, mô tả tùy biến); có thể ghép/xếp chồng | Chỉ dùng **chỉ đạo diễn xuất giọng**; không viết chỉ đạo sân khấu ngoài ngoặc vuông |
+| **Cú pháp Audio Tags `[ ]` & Đa tag giữa dòng** | Chỉ đạo ngôn ngữ tự nhiên trong ngoặc vuông; **có thể đặt nhiều tag trong 1 câu (mid-line shift)** và **ghép mô tả `[a, b]`** | Chỉ dùng **chỉ đạo diễn xuất giọng**; **cho phép nhiều tag/câu tại điểm đổi vế** và **tag ghép mô tả tiết chế** không dính `BANNED_TAGS` (Owner chốt `2026-12-27`). Khai tag ghép ở dòng riêng dưới `Audio Tags dùng:` để tránh `VA-C04` tách nhầm dấu `,` |
+| **Thứ tự ưu tiên tác động (`Prompting Hierarchy`)** | Docs `eleven_v4` (`2026-12-27`): (1) **chất giọng gốc**, (2) **từ ngữ & dấu câu** (`…`, `—`, `!`, `-`), (3) **`stability` & Audio Tags** | Đạo diễn kiểm dấu câu/nhịp câu trước khi thêm tag; `stability` vùng biểu cảm `0.30–0.45` (mặc định kể chuyện `0.42`) |
 | **Hiệu lực lan truyền (`Carry-forward`)** | Tag giữ sắc thái cho các từ/câu kế tiếp cho tới khi gặp tag mới | Với kiến trúc `1 câu = 1 file` (`D-212`), kiểm năng lượng theo **cụm `3–6` câu** liền nhau |
 | **Neo giọng (`Voice Range`)** | Kết quả tag phụ thuộc dải giọng gốc; giọng mềm không hợp `[shouting]` | Phải thử `Scratch A/B` trên đúng `Voice ID` đã khóa trước khi gen hàng loạt |
 | **Dừng/ngắt & SSML `<break>`** | `eleven_v4` **không** hỗ trợ `<break>` SSML legacy; dùng dấu câu (`—`, `…`) hoặc `[pause]`/`[long pause]` | Cấm cả `<break>` lẫn `[pause]`/`[nghỉ]` trong chữ TTS; khoảng nghỉ chính xác theo giây đặt ở `timeline.json` (`D-212`) |
@@ -56,7 +57,7 @@ Chạy bằng `python .github/scripts/check_voice_acting.py <05b> [--script <05>
 | **`VA-C04`** | **Khớp danh sách tag khai báo với thực dùng:** nếu `05b` có khai danh sách tag ở header (`Audio Tags dùng:` / `Tập Audio Tags đã duyệt`), mọi tag khai báo và thực dùng phải khớp | Lỗi thật `lam-di` (khai thừa 3 tag không dùng) | `WARN` |
 | **`VA-C05`** | **Báo cáo số liệu diễn xuất (không quota cứng):** thống kê số cảnh, số câu, tỷ lệ gắn tag, số tag duy nhất, cảnh có `0` tag, và số cảnh ghi đủ 5 yếu tố diễn xuất vs. ghi chú 1 dòng | Đo thực nghiệm 13 tệp kho repo + `05b` template | `INFO` |
 | **`VA-C06`** | **Bảo vệ vùng `[NO-HUMOR ZONE]` (khi có khai báo):** mọi cảnh/beat được đánh dấu `[NO-HUMOR]`/`không đùa` trong `05` hoặc `05b` phải có **`0` tag hài** | Chính sách đạo diễn (`AMN-13`, `AMN-16`) | `FAIL` |
-| **`VA-C07`** | **Phủ đủ nhóm tag trong `Scratch A/B` (chống điểm mù audition):** mọi nhóm sắc thái thực dùng (`laugh/reaction`, `humor/wit`, `warm/reflective`, `somber/measured`, `curiosity/energy`) phải có ít nhất `1` `T-ID` đại diện trong mẫu nghe thử; kiểm bằng `--audition-ids T01,T02,...` | Điểm mù thật `lam-di` `2026-12-22` (quên test `[chuckles]`, `[mischievously]`, `[sarcastic]` ở lượt Scratch A/B đầu) | `INFO` / `FAIL` |
+| **`VA-C07`** | **Phủ đủ nhóm tag trong `Scratch A/B` (chống điểm mù audition):** mọi nhóm sắc thái thực dùng (`laugh/reaction`, `humor/wit`, `warm/reflective`, `somber/measured`, `curiosity/energy`), **cộng mọi tag ghép mô tả mới và câu đa tag chuyển tông giữa dòng**, phải có ít nhất `1` `T-ID` đại diện trong mẫu nghe thử; kiểm bằng `--audition-ids T01,T02,...` | Điểm mù thật `lam-di` `2026-12-22` (quên test `[chuckles]`, `[mischievously]`, `[sarcastic]`) & mở rộng đa tag/tag ghép `2026-12-27` | `INFO` / `FAIL` |
 
 ### 2.2. Tầng `Niche` — Cách từng ngách mở rộng mà không ép nhau
 Mỗi ngách giữ quy tắc thẩm mỹ, từ vựng tag đã kiểm STT và dải tham khảo riêng trong `Docs/Niches/<niche>/rules/03_STYLE_GUIDE.md` (không đưa phong cách riêng lên `Common`):
@@ -70,8 +71,9 @@ Cả hai định dạng `05b` (`SINGLE_STREAM §4` lẫn `DUAL §4b TSV`) đều
 
 | Tình huống | Kênh bắt buộc / khuyến nghị | Lý do kỹ thuật |
 | :--- | :--- | :--- |
-| **Audition / `Scratch A/B` (`≤ 10` take)** | **MCP `creative_generate_speech`** | Có player nghe ngay trên flow canvas, không cần cấu hình API key, hưởng giảm 50% MCP launch discount khi còn hiệu lực. **Bắt buộc phủ đủ mọi nhóm tag thực dùng (`VA-C07`) + từ ngoại ngữ/viết tắt + chuyển tông `[NO-HUMOR]`** trước khi gen batch. |
-| **Gen chính thức cả tập (`> 10` câu, `D-212`)** | **Python REST API (`gen_elevenlabs_tts.py`)** | Truyền **`previous_text`/`next_text` + `previous_request_ids` (Request Stitching)** giữ hơi đọc liền mạch như `mcnamara`, tự tải MP3 thẳng vào `assets/voice/`, tự xuất `manifest.json` + `durations.json`, và chỉ gen lại đúng `T-ID` sửa |
+| **Nhánh A · Audition / `Scratch A/B` (`≤ 10` take)** | **ElevenLabs MCP `creative_generate_speech`** | Có player nghe ngay trên flow canvas, không cần API key, hưởng giảm 50% MCP discount khi còn hiệu lực. **Phủ đủ `VA-C07` + tag ghép + đa tag giữa dòng** trước khi gen batch. |
+| **Nhánh A · Gen chính thức (`> 10` câu, `D-212`)** | **Python REST API (`gen_elevenlabs_tts.py`)** | Truyền **`previous_text`/`next_text` + `previous_request_ids` (Request Stitching)** giữ hơi đọc liền mạch, tải thẳng file + xuất `manifest.json` / `durations.json`. |
+| **Nhánh B · `vibi.pro` (tiết kiệm VND)** | **REST `https://api.vibi.pro` hoặc MCP `https://api.vibi.pro/mcp`** | Dùng cùng `voice_id` và `xi-api-key` (`VIBI_API_KEY`); app có `Eleven v4` (Owner kiểm `2026-12-27`). **Khác biệt:** gọi async polling (`202` → `GET /v1/history/{id}`), chưa có Request Stitching trong `/llms.txt` → bắt buộc xác nhận `model_id` qua `GET /v1/models` và nghe nối 2–3 câu trong `Scratch A/B`. |
 
 ---
 
@@ -82,5 +84,6 @@ Cả hai định dạng `05b` (`SINGLE_STREAM §4` lẫn `DUAL §4b TSV`) đều
   1. `"/pa.ʁi/"` (IPA nội tuyến) **bị lỗi** trên `eleven_v4` tiếng Việt → **không dùng `"/.../"`** trong payload TTS tiếng Việt.
   2. **Từ tiếng Anh / ngoại ngữ / viết tắt trong TTS tiếng Việt luôn dùng phiên âm tiếng Việt** (Owner chốt `2026-12-22`, vd: `CV` → `xi-vi`, `Paris` → `Pa-ri`, `vest` → `vét`; ghi dạng hiển thị phụ đề ở `05b §2 Từ điển phát âm`).
   3. Sáu tag `[dryly]`, `[thoughtful]`, `[warmly]`, `[chuckles]`, `[mischievously]`, `[sarcastic]` **PASS** bằng tai Owner trên `Trọng Nhân` (`eleven_v4` VI).
+  4. **Đang chờ `Scratch A/B` (`2026-12-27`, `lam-di` `05b`):** Owner cho phép **đa tag chuyển tông giữa dòng** và **3 tag ghép mô tả mới** (`[calm, guarded]`, `[cold, restrained]`, `[restrained, weary]`) — chưa đánh dấu `PASS` cho tới khi nghe thật `1×`.
 - **Câu hỏi mở cần đo thêm:**
   1. Cần thu thập thêm số đo mật độ tag & điểm nghe của Owner ở `AMN-14`, `AMN-15`, `AMN-17` trước khi đề xuất bất kỳ profile mở rộng nào cho các ngách đó.

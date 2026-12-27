@@ -32,6 +32,8 @@ import os
 import re
 import subprocess
 import sys
+import tempfile
+import time
 import unicodedata
 import urllib.error
 import urllib.request
@@ -45,17 +47,19 @@ from strip_voice_tags import BANNED_TAGS, strip_all_tags  # noqa: E402
 from voice_line_ids import VOICE_LINE_ID  # noqa: E402
 
 API_BASE = "https://api.elevenlabs.io/v1/text-to-speech"
+VIBI_API_BASE = "https://api.vibi.pro"
 TAG_RE = re.compile(r"\[([^\[\]\n]+)\]")
 SSML_OR_PAUSE_RE = re.compile(r"<\s*break\b|\[(?:pause|long\s+pause|short\s+pause|nghỉ)[^\]]*\]", re.IGNORECASE)
 INLINE_IPA_RE = re.compile(r'"/[^"\n]+/"')
 
-SEC_HEAD_RE = re.compile(r"^###\s+(?:Beat\s+)?`?((?:SC|B)-?\d+)`?(?:[^\n]*)$", re.MULTILINE | re.IGNORECASE)
+FULL_LINE_ID = r"T\d+(?:\.\d+)*[a-z]?"
+SEC_HEAD_RE = re.compile(r"^###\s+(?:Beat\s+)?`?((?:SC|B)-?\d+(?:\.\d+)?)`?(?:[^\n]*)$", re.MULTILINE | re.IGNORECASE)
 SEC4_LINE_RE = re.compile(
-    rf"^\*\*`({VOICE_LINE_ID})`\*\*(?:\s*\(`([^`]+)`\))?[^\n]*?->\s*`([^`]+)`[^\n]*\n```text\s*\n(.*?)\n```",
+    rf"^\*\*`({FULL_LINE_ID})`\*\*(?:\s*\(`([^`]+)`[^)]*\))?[^\n]*?->\s*`([^`]+)`[^\n]*\n```text\s*\n(.*?)\n```",
     re.MULTILINE | re.DOTALL,
 )
 SEC3B_ROW_RE = re.compile(
-    rf"^\|\s*`({VOICE_LINE_ID})`\s*\|\s*`?((?:SC|B)-?\d+)`?\s*\|\s*([^|]+?)\s*\|[^|]*\|\s*`([^`]+)`\s*\|",
+    rf"^\|\s*`({FULL_LINE_ID})`\s*\|\s*`?((?:SC|B)-?\d+(?:\.\d+)?)`?\s*\|\s*([^|]+?)\s*\|[^|]*\|\s*`([^`]+)`\s*\|",
     re.MULTILINE | re.IGNORECASE,
 )
 TSV_BLOCK_RE = re.compile(r"```tsv\s*\n(.*?)\n```", re.DOTALL)
@@ -257,10 +261,116 @@ def call_elevenlabs_tts(
         raise RuntimeError(f"HTTP {exc.code}: {detail}") from exc
 
 
+def load_api_key(env_name: str) -> str:
+    val = os.environ.get(env_name, "").strip()
+    if val:
+        return val
+    env_path = Path(".env")
+    if env_path.exists():
+        for line in env_path.read_text(encoding="utf-8").splitlines():
+            s = line.strip()
+            if s.startswith(f"{env_name}="):
+                return s.split("=", 1)[1].strip().strip('"').strip("'")
+    return ""
+
+
+def convert_to_wav_if_needed(audio_bytes: bytes, dest: Path) -> int:
+    if dest.suffix.lower() != ".wav" or audio_bytes[:4] == b"RIFF":
+        dest.write_bytes(audio_bytes)
+        return len(audio_bytes)
+    with tempfile.NamedTemporaryFile(suffix=".mp3", delete=False) as tf:
+        tf.write(audio_bytes)
+        tmp_mp3 = Path(tf.name)
+    try:
+        subprocess.run(
+            [
+                "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
+                "-i", str(tmp_mp3),
+                "-ar", "44100", "-ac", "1", "-c:a", "pcm_s16le",
+                str(dest),
+            ],
+            check=True,
+        )
+        return dest.stat().st_size
+    finally:
+        tmp_mp3.unlink(missing_ok=True)
+
+
+def call_vibi_tts(
+    *,
+    api_key: str,
+    voice_id: str,
+    model_id: str,
+    text: str,
+    lang: str,
+    stability: float,
+    similarity_boost: float,
+    poll_interval_s: float = 2.0,
+    timeout_s: float = 180.0,
+) -> tuple[bytes, str]:
+    url = f"{VIBI_API_BASE}/v1/text-to-speech/{voice_id}"
+    body = {
+        "text": text,
+        "model_id": model_id,
+        "provider": "elevenlabs",
+        "language_code": lang,
+        "voice_settings": {
+            "stability": stability,
+            "similarity_boost": similarity_boost,
+        },
+    }
+    req = urllib.request.Request(
+        url,
+        data=json.dumps(body).encode("utf-8"),
+        headers={
+            "xi-api-key": api_key,
+            "Content-Type": "application/json",
+            "Accept": "application/json",
+            "User-Agent": "Mozilla/5.0",
+        },
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            created = json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as exc:
+        detail = exc.read().decode("utf-8", errors="replace")[:300]
+        raise RuntimeError(f"VIBI HTTP {exc.code}: {detail}") from exc
+
+    task_id = str(created.get("id", "")).strip()
+    if not task_id:
+        raise RuntimeError(f"VIBI missing task id: {created}")
+
+    deadline = time.monotonic() + timeout_s
+    while time.monotonic() < deadline:
+        time.sleep(poll_interval_s)
+        poll_req = urllib.request.Request(
+            f"{VIBI_API_BASE}/v1/history/{task_id}",
+            headers={"xi-api-key": api_key, "Accept": "application/json", "User-Agent": "Mozilla/5.0"},
+            method="GET",
+        )
+        with urllib.request.urlopen(poll_req, timeout=30) as resp:
+            st = json.loads(resp.read().decode("utf-8"))
+        status = str(st.get("status", "")).lower()
+        if status == "completed":
+            res = st.get("result") or {}
+            audio_url = res.get("audio_url") or st.get("audio_url")
+            if not audio_url:
+                raise RuntimeError(f"VIBI task {task_id} completed without audio_url: {st}")
+            dl_req = urllib.request.Request(audio_url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(dl_req, timeout=60) as aresp:
+                return aresp.read(), task_id
+        if status == "failed":
+            raise RuntimeError(f"VIBI task {task_id} failed: {st}")
+
+    raise RuntimeError(f"VIBI task {task_id} timed out after {timeout_s}s")
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description="Generate per-line ElevenLabs TTS with Request Stitching (dry-run default).")
     ap.add_argument("file_05b", help="Path to 05b_VOICE_PRODUCTION.md")
     ap.add_argument("--out-dir", required=True, help="Output folder for generated audio files + manifest/durations")
+    ap.add_argument("--provider", choices=("elevenlabs", "vibi"), default="elevenlabs", help="TTS provider branch (default: elevenlabs)")
     ap.add_argument("--voice-id", help="Default ElevenLabs voice_id (for single-voice K1)")
     ap.add_argument("--voice-map", help="Optional JSON file mapping UPPERCASE speaker -> voice_id (for multi-voice K2)")
     ap.add_argument("--lang", default="vi", help="ISO language code (default: vi)")
@@ -306,9 +416,10 @@ def main() -> int:
     with_next = sum(1 for it in targets if it["next_text"])
 
     print(
-        f"PLAN: layout={layout}, model={args.model}, lang={args.lang}, format={args.output_format}, "
+        f"PLAN: provider={args.provider}, layout={layout}, model={args.model}, lang={args.lang}, format={args.output_format}, "
         f"stitch={args.stitch_scope}, selected={len(targets)}/{len(all_items)}, "
-        f"chars={total_chars}, has_prev={with_prev}, has_next={with_next}"
+        f"chars={total_chars}, has_prev={with_prev}, has_next={with_next}",
+        flush=True,
     )
     if missing_voices:
         print(f"WARNING: Missing voice_id for speaker(s): {missing_voices}")
@@ -324,9 +435,10 @@ def main() -> int:
         print("DRY-RUN: No API calls made and no credits spent. Pass --execute to generate.")
         return 0
 
-    api_key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+    env_name = "VIBI_API_KEY" if args.provider == "vibi" else "ELEVENLABS_API_KEY"
+    api_key = load_api_key(env_name)
     if not api_key:
-        print("ERROR: ELEVENLABS_API_KEY is not set in environment.", file=sys.stderr)
+        print(f"ERROR: {env_name} is not set in environment or .env.", file=sys.stderr)
         return 1
     if missing_voices:
         print("ERROR: Cannot execute with missing voice_id(s).", file=sys.stderr)
@@ -343,7 +455,7 @@ def main() -> int:
         vid = resolve_voice_id(it["speaker"], args.voice_id, voice_map)
         assert vid is not None
         if dest.exists() and not args.force:
-            print(f"SKIP {it['tid']} -> {dest.name} (exists; pass --force to overwrite)")
+            print(f"SKIP {it['tid']} -> {dest.name} (exists; pass --force to overwrite)", flush=True)
             dur = probe_duration(dest)
             if dur is not None:
                 durations[it["tid"]] = dur
@@ -352,21 +464,32 @@ def main() -> int:
 
         hist_key = (it["unit"], it["speaker"] if args.stitch_scope == "speaker" else "*")
         prev_ids = req_history.get(hist_key, [])
-        audio, req_id = call_elevenlabs_tts(
-            api_key=api_key,
-            voice_id=vid,
-            model_id=args.model,
-            output_format=args.output_format,
-            text=it["payload"],
-            lang=args.lang,
-            stability=args.stability,
-            similarity_boost=args.similarity_boost,
-            previous_text=it["previous_text"],
-            next_text=it["next_text"],
-            previous_request_ids=prev_ids,
-        )
-        dest.write_bytes(audio)
-        if req_id:
+        if args.provider == "vibi":
+            audio, req_id = call_vibi_tts(
+                api_key=api_key,
+                voice_id=vid,
+                model_id=args.model,
+                text=it["payload"],
+                lang=args.lang,
+                stability=args.stability,
+                similarity_boost=args.similarity_boost,
+            )
+        else:
+            audio, req_id = call_elevenlabs_tts(
+                api_key=api_key,
+                voice_id=vid,
+                model_id=args.model,
+                output_format=args.output_format,
+                text=it["payload"],
+                lang=args.lang,
+                stability=args.stability,
+                similarity_boost=args.similarity_boost,
+                previous_text=it["previous_text"],
+                next_text=it["next_text"],
+                previous_request_ids=prev_ids,
+            )
+        written_bytes = convert_to_wav_if_needed(audio, dest)
+        if req_id and args.provider == "elevenlabs":
             req_history.setdefault(hist_key, []).append(req_id)
 
         dur = probe_duration(dest)
@@ -380,7 +503,7 @@ def main() -> int:
             "speaker": it["speaker"],
             "voice_id": vid,
             "file": dest.name,
-            "bytes": len(audio),
+            "bytes": written_bytes,
             "chars": len(it["payload"]),
             "duration_s": dur,
             "request_id": req_id,
@@ -388,7 +511,7 @@ def main() -> int:
             "has_next": bool(it["next_text"]),
             "text": it["payload"],
         })
-        print(f"DONE {it['tid']} -> {dest.name} ({len(audio)} B, {dur} s, req={req_id})")
+        print(f"DONE {it['tid']} -> {dest.name} ({written_bytes} B, {dur} s, req={req_id})", flush=True)
 
     (out_dir / "manifest.json").write_text(
         json.dumps(
