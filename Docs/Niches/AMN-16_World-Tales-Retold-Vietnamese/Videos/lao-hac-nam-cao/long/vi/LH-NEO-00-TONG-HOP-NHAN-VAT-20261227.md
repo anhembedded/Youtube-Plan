@@ -1,6 +1,6 @@
 # LH-NEO-00 — Tổng hợp toàn bộ nhân vật Lão Hạc 94 cảnh (2026-12-27)
 
-Nguồn: `01-KICH-BAN-LAO-HAC-BAN-DAI-CUON.md` (94 cảnh) + `05_SCRIPT-LAO-HAC-FORMAT-LAM-DI.md` + mẫu 52 VO 27/12. Đã đọc skill narrated_story_video_production (neo mọi nhân vật kể cả vai phụ, chỉ góc/biểu cảm/vật phẩm kịch bản dùng, ô gọn, pill dưới chân, không line/mũi tên, duyệt mẫu trước nhân rộng). Giọng theo LH-MP3-17 (mỗi nhân vật một giọng, chờ owner phán).
+Nguồn: `01-KICH-BAN-LAO-HAC-BAN-DAI-CUON.md` (94 cảnh) + `05_SCRIPT-LAO-HAC-FORMAT-LAM-DI.md` + mẫu 52 VO 27/12. Đã đọc skill narrated_story_video_production (neo mọi nhân vật kể cả vai phụ, chỉ góc/biểu cảm/vật phẩm kịch bản dùng, ô gọn, pill dưới chân, không line/mũi tên, duyệt mẫu trước nhân rộng). Giọng theo bảng khóa LH-17 (mỗi nhân vật một giọng, owner đã khóa 27/12). Kịch bản chính hiện tại: LH-SCRIPT-26 (94 cảnh theo mẫu LH-24, QC PASS chờ owner duyệt); bảng giới tính + xưng hô 12 nhân vật ở đầu LH-SCRIPT-26 — bán cá LH-NV-08 là NAM, lão gọi "chú", cấm gọi "cô", giọng tươi tỉnh tempo 1.10.
 
 | Mã | Nhân vật | Vai | Cảnh chính / thoại | Neo | Giọng LH-MP3-17 |
 |---|---|---|---|---|---|
@@ -24,4 +24,4 @@ Nguồn: `01-KICH-BAN-LAO-HAC-BAN-DAI-CUON.md` (94 cảnh) + `05_SCRIPT-LAO-HAC-
 
 ## Trạng thái
 - Đã neo đủ 12/12. Owner duyệt mẫu LH-NEO-08 ngày 27/12; LH-NEO-09–12 gen cùng chuẩn, QC trực quan đạt 27/12.
-- Giọng còn thiếu cast: con trai (nếu thêm thoại), hàng xóm/người làng (20), người mua chó (49), người gạ vườn (36).
+- Giọng còn thiếu cast (3 vai nam phụ, chờ cast mẫu duyệt trước khi gen toàn tập LH-SCRIPT-26): hàng xóm/người làng LH-NV-07, người mua Cậu Vàng LH-NV-10, người gạ mua vườn LH-NV-11. Con trai + cô gái không thoại, không cast.

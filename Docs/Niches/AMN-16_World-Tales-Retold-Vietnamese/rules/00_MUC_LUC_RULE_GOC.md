@@ -10,7 +10,7 @@
 
 1. **Đọc trước khi làm:** trước mỗi tập/video/bài đăng, phải đọc mục lục này + toàn bộ file rule liên quan (mục A + B) trên bản fork mới nhất, ghi ngày/giờ đọc vào hồ sơ tập. Không đọc = chưa được bắt đầu.
 2. **Không bỏ sót vì nhanh:** không được bỏ qua bất kỳ rule nào vì tiến độ, hạn mức hay tiện tay. Thấy rule khó/không áp được thì dừng, báo owner, chờ chốt — không tự ý bỏ.
-3. **Thứ tự ưu tiên khi xung đột:** lệnh mới nhất của owner > Hiến chương `00` (RED-01→06) > rule chuyên đề `01`–`11` > `Workflow/Bang-Rule-AMN16-van-tat.md` > rule ngoài `rules/` ở mục B. Xung đột không tự phân xử được thì hỏi owner, ghi quyết định vào hồ sơ tập.
+3. **Thứ tự ưu tiên khi xung đột:** lệnh mới nhất của owner > Hiến chương `00` (RED-01→06) > rule chuyên đề `01`–`12` > `Workflow/Bang-Rule-AMN16-van-tat.md` > rule ngoài `rules/` ở mục B. Xung đột không tự phân xử được thì hỏi owner, ghi quyết định vào hồ sơ tập.
 4. **Ngoại lệ duy nhất:** chỉ khi owner duyệt rõ ràng cho đúng tập/đúng mục đó, ghi nguyên văn quyết định + ngày vào hồ sơ tập. Ngoại lệ một tập không thành rule cho tập sau.
 5. **Rule mới phát sinh:** viết thành file rule, cập nhật ngay vào mục lục này, push branch fork → PR → tự merge (trừ PR owner dặn không merge); đồng bộ upstream, ghi rõ nếu upstream chưa nhận.
 
@@ -85,6 +85,12 @@
 - Tuần tự tuyệt đối, không song song; agent sau chỉ chạy khi agent trước PASS, phải đọc tài liệu/rule + báo cáo agent trước và check chéo bằng bằng chứng.
 - FAIL là dừng, sửa đúng agent/cổng gây lỗi rồi check lại từ đó; tick kèm bằng chứng; báo tiến độ từng agent; owner duyệt mới đăng.
 
+### 12_RULE_PROMPT_HINH_Y_DO_DIEN_ANH.md — Prompt hình theo ý đồ điện ảnh (owner chốt 2026-12-23)
+- Mỗi cảnh là một shot điện ảnh có ý đồ/subtext riêng; hình kể thêm cảm xúc/thông tin ngoài lời kể, cấm minh họa nguyên văn câu thoại hoặc nhân vật đứng diễn lại câu.
+- Shot brief bắt buộc: ý đồ, cỡ cảnh/góc máy/ống kính cảm nhận, tiền–trung–hậu cảnh, blocking/eyeline, ánh sáng/màu, khoảng trống, đạo cụ kể chuyện, continuity neo, chuyển động/cắt nối, vùng an toàn phụ đề/UI ngang+dọc.
+- Prompt ngang và dọc thiết kế riêng, có negative prompt; khóa neo danh tính/bối cảnh nhưng bắt buộc đổi shot, cấm lặp góc/bố cục máy móc.
+- Inset/badge chỉ là điểm nhấn thị giác, không thay shot chính; QC từng cảnh và bộ hình theo checklist rule 12.
+
 ## B. Rule nằm ngoài `rules/` — dễ sót
 
 ### Workflow/Bang-Rule-AMN16-van-tat.md — Bảng rule vắn tắt (sườn ràng buộc sản xuất)
@@ -134,6 +140,7 @@
 - [ ] Mọi nhân vật kể cả vai phụ có bảng neo nhiều góc + vật dụng, neo bối cảnh mọi cảnh, không bịa (06)
 - [ ] Inset vẽ riêng theo dòng thoại, đọc được trên điện thoại, phả hệ đúng đường (06)
 - [ ] Hình tĩnh comic-panel đúng 05; dọc thiết kế lại từ ảnh gốc, không cắt từ ngang
+- [ ] Shot brief ý đồ điện ảnh đúng 12 cho từng cảnh: hình kể thêm subtext, không minh họa lại thoại, không lặp góc/bố cục, né phụ đề/UI
 
 ### Cổng 3 — Giọng
 - [ ] Mỗi nhân vật một giọng ghim, thẻ biểu cảm/cường độ vào TTS, luyến láy không phẳng (03)

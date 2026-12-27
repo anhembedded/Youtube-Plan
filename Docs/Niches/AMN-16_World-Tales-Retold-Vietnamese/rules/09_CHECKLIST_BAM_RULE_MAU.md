@@ -44,6 +44,8 @@
 | [ ] | Inset vẽ riêng theo dòng thoại, đọc được điện thoại, phả hệ đúng đường | | |
 | [ ] | Ảnh tĩnh comic-panel, mỗi cảnh ảnh riêng ≥2560×1440, người nói trong khung | | |
 | [ ] | Dọc thiết kế lại từ ảnh gốc, không cắt từ ngang | | |
+| [ ] | Shot brief ý đồ điện ảnh từng cảnh theo rule 12: subtext, cỡ cảnh/góc máy, tiền–trung–hậu cảnh, blocking/eyeline, ánh sáng/màu, đạo cụ, continuity, cắt nối, vùng an toàn | | |
+| [ ] | Hình không minh họa nguyên văn thoại, không lặp góc/bố cục máy móc; inset/badge chỉ là điểm nhấn thị giác | | |
 | [ ] | Owner duyệt neo/inset hình | | |
 
 **Kết luận cổng 2:** [ ] ĐẠT / [ ] DỪNG, lý do:
@@ -76,6 +78,7 @@
 | [ ] | QC đối chiếu từng dòng checklist này, pass/fail từng cổng | | |
 | [ ] | QC từ nhạy cảm + NO-HUMOR ZONE + hình đâm/máu/dao | | |
 | [ ] | Quét toàn video: neo khớp, inset đúng dòng, nối, timing, chồng chữ | | |
+| [ ] | QC bộ hình theo rule 12: ý đồ từng shot, nhịp cỡ cảnh/góc máy, callback thị giác, màu/ánh sáng theo beat, dọc né UI | | |
 | [ ] | Loudness ~−14 LUFS, true peak ≤−1 dBTP, decode-scan, khung đầu/giữa/cao trào/cuối/credits | | |
 | [ ] | Ghi rõ phần chưa kiểm được (tai người, bản ngữ JA...) | | |
 
