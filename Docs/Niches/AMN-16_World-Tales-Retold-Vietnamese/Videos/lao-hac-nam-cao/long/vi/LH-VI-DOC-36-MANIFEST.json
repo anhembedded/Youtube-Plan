@@ -1,0 +1,1921 @@
+{
+ "code": "LH-VI-DOC-36",
+ "date": "2026-12-27",
+ "drive_root": "https://drive.google.com/drive/folders/1SVQkAJE5-dxsJL-fu8z7rKhTVk_tgJV6",
+ "local_root": "workspace/your_files/Lao-Hac/LH-VI-36-CAU-TRUC-CHUAN-20261227",
+ "counts": {
+  "00-DOCUMENT": 8,
+  "01-NEO-NHAN-VAT": 13,
+  "02-HINH-CANH-94/doc": 94,
+  "02-HINH-CANH-94/ngang": 94,
+  "03-INSET-BADGE-94": 94,
+  "04-CONTACT-SHEET": 14
+ },
+ "total_files": 317,
+ "total_bytes": 262236598,
+ "duplicate_md5": 0,
+ "files": [
+  {
+   "path": "00-DOCUMENT/LH-SCRIPT-26-LAO-HAC-TOAN-TAP-MAU-LH24-20261227.md",
+   "bytes": 208366,
+   "sha256": "4362c20aaaf88ce96b790a55abfe2db65de425074100c12527b8c844768f7a14",
+   "md5": "1ce338f288541db40920fc1080195304"
+  },
+  {
+   "path": "00-DOCUMENT/LH-VI-DOC-36-CAU-TRUC-THU-MUC-LAO-HAC-20261227.md",
+   "bytes": 3045,
+   "sha256": "c97899979be8aa03ace53e5790c7003872cd9213d8d28e036047abc67893e558",
+   "md5": "11db7a37d383427a5a5b9e0a6babfb40"
+  },
+  {
+   "path": "00-DOCUMENT/LH-VI-HINH-34-MANIFEST.json",
+   "bytes": 42151,
+   "sha256": "c978d99ca7fdc572b5d851ed99ba2f4eff50adc7b017c4e28c643f6dae6728f7",
+   "md5": "9b61a9a88bb5f0394116bce7cbaa978e"
+  },
+  {
+   "path": "00-DOCUMENT/LH-VI-HINH-34-MANIFEST.md",
+   "bytes": 18403,
+   "sha256": "a4752305764cbdcf5cf88b11e491c920865be91bb934097cbcb3618e17571aba",
+   "md5": "ffe347777638f4f464ba3c29dee2fbd6"
+  },
+  {
+   "path": "00-DOCUMENT/LH-VI-INSET-35-MANIFEST.json",
+   "bytes": 16544,
+   "sha256": "7305dfc61676b745621453ea6be8f9819e1928a67281ad0d69297b93e0976303",
+   "md5": "f3502888d8a8ded72de3de5bc634824e"
+  },
+  {
+   "path": "00-DOCUMENT/LH-VI-INSET-35-MANIFEST.md",
+   "bytes": 10303,
+   "sha256": "7c2c28964c50308efe3f512a2f63f177f26f226e70350faca53c76ddb79fe71c",
+   "md5": "3b9f81c6009d0bc8b24e81f466d1d700"
+  },
+  {
+   "path": "00-DOCUMENT/LH-VI-SCRIPT-35-LAO-HAC-NHIEU-INSET-FX-NGACH15-20261227.md",
+   "bytes": 224330,
+   "sha256": "7cdd699fc42fa2bdf9bbff76e2ff78f57a75ac63447cfe65517155828a3004c7",
+   "md5": "3d63be9e8c5920e594bffb27035ad185"
+  },
+  {
+   "path": "00-DOCUMENT/LH-VI-XOA-36-GOP-TRUNG-THU-MUC-20261227.md",
+   "bytes": 1077,
+   "sha256": "0fc8e1b056c65a1becb613934bce7f33a5183261f8aae3cc00a2977f3fdc05b7",
+   "md5": "67610784f92092d00599fbfaa7d9c7e2"
+  },
+  {
+   "path": "01-NEO-NHAN-VAT/01-lao-hac-mo-rong.jpg",
+   "bytes": 986513,
+   "sha256": "8d2851cd1bbab1c1cb170ccc994ba447e21855a9bd20e63cc50d71e050087512",
+   "md5": "247db46ec00cf54573508f7fa64b7756"
+  },
+  {
+   "path": "01-NEO-NHAN-VAT/02-cau-vang-mo-rong.jpg",
+   "bytes": 948015,
+   "sha256": "6f73310e021b313569843af4844b26299c288935da45cc325eec70c6ce44360e",
+   "md5": "0eff5a67a787424fe1d7e9e4a89a14f9"
+  },
+  {
+   "path": "01-NEO-NHAN-VAT/03-ong-giao-mo-rong.jpg",
+   "bytes": 1029039,
+   "sha256": "aa70e10632f7cee5bc4f364ee056a8444d84d7c3869868241e693dadb594e046",
+   "md5": "7556a03bb6d4ffbd144f67dbb7206f96"
+  },
+  {
+   "path": "01-NEO-NHAN-VAT/04-vo-ong-giao-mo-rong.jpg",
+   "bytes": 696215,
+   "sha256": "a5f93ebdc3e07101d8a4a5872b04991c14d5575fc3dc5d77a7d1603e5aeaeecb",
+   "md5": "83b23c664ac7643317d6121405811d7b"
+  },
+  {
+   "path": "01-NEO-NHAN-VAT/05-binh-tu-mo-rong.jpg",
+   "bytes": 810395,
+   "sha256": "7dc4aceb99fbf0d4f8dddc87d9ca7c34d36fb7e8ee54ac54361542557406b13a",
+   "md5": "84f171cdb3dfdd243301baa360452f07"
+  },
+  {
+   "path": "01-NEO-NHAN-VAT/06-con-trai-mo-rong.jpg",
+   "bytes": 718059,
+   "sha256": "fcb20b92ee3b5a48335d3f8ac898a2cd321fb36c4a889ba45121f8464d0dea7a",
+   "md5": "4b5bc9f8e614d8cd8f3758bd9976979e"
+  },
+  {
+   "path": "01-NEO-NHAN-VAT/07-hang-xom-mo-rong.jpg",
+   "bytes": 1056178,
+   "sha256": "7f45b0d54d0c857cb2c56aa8f05224812f89ee1de97baf1ceaa1d493742553e9",
+   "md5": "1ed840c224f2475d6c3f6d97351ae9ac"
+  },
+  {
+   "path": "01-NEO-NHAN-VAT/LH-NEO-00-TONG-HOP-NHAN-VAT-20261227.md",
+   "bytes": 3860,
+   "sha256": "2449750630965365df234beb5f7093b30331f5dd6e8149992aa8ecbdef1ee93e",
+   "md5": "e907df0101cd158c09315ed28a42bd16"
+  },
+  {
+   "path": "01-NEO-NHAN-VAT/LH-NEO-08-nguoi-ban-ca-MAU-DUYET-20261227.jpg",
+   "bytes": 684022,
+   "sha256": "c9fa7e1746b1afcb7cee4d7c0736bf11f627de3475e1b73b81bb9b3cdc2096cd",
+   "md5": "e483e020b3d3dc61859f06f66156eab3"
+  },
+  {
+   "path": "01-NEO-NHAN-VAT/LH-NEO-09-hoc-tro-20261227.jpg",
+   "bytes": 495631,
+   "sha256": "d1099b26a96fbb2f75e0b9690dd20e08c92a19b078c6859b62921544f734e5a0",
+   "md5": "d7580d44708b111ad13a78cd5ab1884b"
+  },
+  {
+   "path": "01-NEO-NHAN-VAT/LH-NEO-10-nguoi-mua-cau-vang-20261227.jpg",
+   "bytes": 441728,
+   "sha256": "21620cec7196991297b30f7aca514f1dfef7a0334edb33524248dd6367a9e688",
+   "md5": "9f999447b350e289006cf50ebed2ac84"
+  },
+  {
+   "path": "01-NEO-NHAN-VAT/LH-NEO-11-nguoi-ga-mua-vuon-20261227.jpg",
+   "bytes": 530843,
+   "sha256": "47cec756cc245f9248aab39033a666c08ccd911581db86efea69d696dfa840ac",
+   "md5": "230b13c3f45cad541ca443c932a32c45"
+  },
+  {
+   "path": "01-NEO-NHAN-VAT/LH-NEO-12-co-gai-hoi-tuong-20261227.jpg",
+   "bytes": 494204,
+   "sha256": "27c63d30c06d4b9252ff3af9c9c56c839f08370d76fcfec49db6135d96040778",
+   "md5": "69ed88432541de5719913c4d1c8ea403"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC01-D.jpg",
+   "bytes": 808200,
+   "sha256": "e4f61215672a19efb6c931f43ce5f5924691cfbf42f9aad34c906bf0afd931e6",
+   "md5": "6fc48535375a4aa2bd5e6dd865e26687"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC02-D.jpg",
+   "bytes": 870914,
+   "sha256": "a09d7fa610618c56663d905625f469b43d151e407e9026fd3114b5ed798548e3",
+   "md5": "e2662b0fed048915439e5a8366ce49d0"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC03-D.jpg",
+   "bytes": 754968,
+   "sha256": "7d93b1d6bbbe9af6e388cab3602b310fa9e58ac24b55d05b411428c047cd6ebf",
+   "md5": "e09e765798b23abc9eaa1adabee520a0"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC04-D.jpg",
+   "bytes": 876500,
+   "sha256": "ca6ab89bad4aeec34fe4b33616dc0fb528742f9dfcb342c3f5cc9964fc2bca96",
+   "md5": "81731cbeed4f551b2245079cda20e47e"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC05-D.jpg",
+   "bytes": 700361,
+   "sha256": "97bf43b3bdd3427582be98d8cd6882fc407115aefcce96644ab404aac31b4eaf",
+   "md5": "ed3bb179157dff865d53cc2ea4c78ede"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC06-D.jpg",
+   "bytes": 735659,
+   "sha256": "e026491e5601c8a038c73e2895f7ce75ceec2eb5288ce19cc0fe5c8e72bb5767",
+   "md5": "16b3cd3da7efd6ca406961713cfdfddf"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC07-D.jpg",
+   "bytes": 888641,
+   "sha256": "bee1d6b615a16f5819de52ed026db18088b080f6628abd9a3d8f36c0676c14cf",
+   "md5": "67482179a6a4212e1b5425c5ec7c0040"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC08-D.jpg",
+   "bytes": 829097,
+   "sha256": "8f27424a448ea5e666e545c294add0a64fa75ab2f0ac45efa2380c6076709b1c",
+   "md5": "1befe0cc31bffced6f95667987f17b2f"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC09-D.jpg",
+   "bytes": 615624,
+   "sha256": "7b761e8470cf7209356fb3856b9b6f252e0a02bb05553b8e74edb6036402a987",
+   "md5": "a6e7b0066a41ce9694da3038db4d19b7"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC10-D.jpg",
+   "bytes": 789308,
+   "sha256": "d3a87bf30ad3ebaec29931f52487ec9b918766db117d24569dacbd1df47f1e45",
+   "md5": "d832f4901f795f3b0d45bdd995e6d760"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC11-D.jpg",
+   "bytes": 713122,
+   "sha256": "7c71d6d58640a77e6ec793a79168f7e003fb5629d60c0d5d788eda0054ece8b7",
+   "md5": "f3d23eda9cc09eeb3064315b24e93d08"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC12-D.jpg",
+   "bytes": 707920,
+   "sha256": "e68163b3df5e7e2107be684da0b584344bad5a965dc8fc8bd23d599f8a1136fc",
+   "md5": "1d0adc598e73af75cf23ed90e060fe33"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC13-D.jpg",
+   "bytes": 739906,
+   "sha256": "8ebeb1f1ea9b8b9253cc2fcdd0ce16f367c4c80f30918b4cd0dd05a5783497e6",
+   "md5": "3210c267514c37faf9bcdf525ec8fa0f"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC14-D.jpg",
+   "bytes": 956990,
+   "sha256": "549144fce1960234f266c43de96e1a531ca2c4db5734c994a34b6d2a3729b8f3",
+   "md5": "4f6ae8092bfc5195e8a88a14bcb96677"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC15-D.jpg",
+   "bytes": 845780,
+   "sha256": "1135a5703d3040388d2ddf0396a651afeb95ece3ac0c50e7792856fbeb69229d",
+   "md5": "8d37cd18afcd2ef14d833cbd0a3a244c"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC16-D.jpg",
+   "bytes": 586988,
+   "sha256": "2a6dcc1f71eb0e071be7b570524c9fdb78b9f535f08c3eaf5b7eaae896b20f9c",
+   "md5": "bf163385f2e217c18ef5f2e81dfef8f4"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC17-D.jpg",
+   "bytes": 886949,
+   "sha256": "a7c6232a23fb1ac46b1e36d268d564f8b874d78f6a83ba70d972a7b725a6e062",
+   "md5": "6285cedd860d7bc45cdf565afd724a33"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC18-D.jpg",
+   "bytes": 841812,
+   "sha256": "9795a2c2d4c60436c7db8c16355a1b841e85c883de7ca633f7bbefff71890dca",
+   "md5": "8211565309adec0e21aeda194d116103"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC19-D.jpg",
+   "bytes": 801697,
+   "sha256": "5aaff85c83e40d6148267e0afd8b77641e89ae3bbfd5032a9c06671f05796563",
+   "md5": "4183ce535bd7e19a3fe28070944fc227"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC20-D.jpg",
+   "bytes": 886485,
+   "sha256": "e3e684c428939fca00c5a7a36b97525617744e7c6b4955ae563411b2dcde05b0",
+   "md5": "42f3ea86833e7f412c9caf38d351dd9e"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC21-D.jpg",
+   "bytes": 611669,
+   "sha256": "b4aa0b9d0dcc4dd6f3055228a7d3eb2a095857ac89cec0e0689242e139b331f4",
+   "md5": "f1479b94a1c13a5c6845f4c5fc3b6ec9"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC22-D.jpg",
+   "bytes": 690011,
+   "sha256": "d45289a53e38f52c0b2b31d3517ddc9d97d9e846f8e7c8efa15b59233476cf83",
+   "md5": "da092dd9017088ad441e8222f83457fe"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC23-D.jpg",
+   "bytes": 725424,
+   "sha256": "95641747c1c57b5a1abfbc256e919f31cf262b7e7b65395c7eafed4c098c38c0",
+   "md5": "234ff3a484f71b1d76f19b5d9a3428f0"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC24-D.jpg",
+   "bytes": 887881,
+   "sha256": "132327ff50f1471334bf819be0bad0f882b6962054277c21d18b34c8a6ee8a38",
+   "md5": "e715d3df5147028f22592310e38b6700"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC25-D.jpg",
+   "bytes": 596311,
+   "sha256": "246cfcc701336a89871979ff53f36a0f05ff1553424b48d46bee01443175315d",
+   "md5": "7347e3d0a39a217dae9be50de27cf531"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC26-D.jpg",
+   "bytes": 894517,
+   "sha256": "d27beb09184510fef12ee077c07678797a9ccc4e12590e272c3793594b007434",
+   "md5": "798676bacd712c850d0c2553839acc7b"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC27-D.jpg",
+   "bytes": 728446,
+   "sha256": "b34b07c269fb8a9c617054da51c33f4df40d4ce7be4a85dee33c045f5a414c8c",
+   "md5": "f316bd2c2c3ab27e8de36c2523a33ef2"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC28-D.jpg",
+   "bytes": 655069,
+   "sha256": "3e0009c1efbf367865cf48f94f206983b29cb5fa27a3e7333fab40c6a4dbe3e8",
+   "md5": "c6660b3ad80c4a36fa4641612e105994"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC29-D.jpg",
+   "bytes": 825456,
+   "sha256": "0f670c72bb65b2b60556fb20409c3cd7179c5817fb238a85537ea7d4d9316698",
+   "md5": "0058d9cad00047355849a973c22bb2f3"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC30-D.jpg",
+   "bytes": 588491,
+   "sha256": "3fc6ffa8cfbe0f58eaf950412d2fc0dd45541f647fa60e648a8b18637fc323d0",
+   "md5": "b9c8f6c55b39e05f863a3117c0b960db"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC31-D.jpg",
+   "bytes": 653732,
+   "sha256": "150481e1cdf11fe0756611294c7af4544dc9b3a79b159b80e0fa595d7533f5f3",
+   "md5": "93a9115921809d74613895c637b22b78"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC32-D.jpg",
+   "bytes": 586257,
+   "sha256": "8a0258a5b975c5f212fa5efe55c96b00364559719aad86d999855bde98d70767",
+   "md5": "e44c3a7d09e009702ea8a33166b46f3f"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC33-D.jpg",
+   "bytes": 753568,
+   "sha256": "3c8c22d2f0f891d6bba921157c6bc7577531113e627494990765ff870c079f2f",
+   "md5": "06b8eedb1bee4a319f5872899fe7c511"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC34-D.jpg",
+   "bytes": 743401,
+   "sha256": "0a6f542494d34a6b3d9afac3fe7fcdeafdac2c935d45e846945b7031bcb31208",
+   "md5": "01c0debac2507a5b30e3018c00c48649"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC35-D.jpg",
+   "bytes": 819571,
+   "sha256": "7985f0c15e40baf67264a24974b27df9a1ea28eb1de1df24e4f3807ab9263caf",
+   "md5": "1bbf0f363cc3efdcf1f6ad6c28ce86eb"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC36-D.jpg",
+   "bytes": 956013,
+   "sha256": "2d6fb1b8b6f558094ae524ddf422e346f652472a349724c05fe9f62ade9d93c6",
+   "md5": "257d14c849e1ba3727116751935fff14"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC37-D.jpg",
+   "bytes": 455477,
+   "sha256": "7a4226347f689f49271a29346678601d6f8118343d9749df5231b4d49d9603b6",
+   "md5": "5e998e0c42dcd10d05f1415b5b13b380"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC38-D.jpg",
+   "bytes": 486461,
+   "sha256": "9417f4a7e76356c9bd346e8dd67e4ae7a758cfeac1cb725cd4e8fdd73c9160aa",
+   "md5": "bc59aa661707c4b77adb9ffffca50b08"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC39-D.jpg",
+   "bytes": 722539,
+   "sha256": "cc78ec76ccdd73808c5f18733191e73eb72343b0f16f38ec45d2d64884613c79",
+   "md5": "d3b44497709e13f5792febb087f9999c"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC40-D.jpg",
+   "bytes": 686442,
+   "sha256": "58a13c9bcd3be013495119a0d5f7260e0da1abbb76be47b7af861494b7a74649",
+   "md5": "1357cd29503ebef8dfb5c6094c639396"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC41-D.jpg",
+   "bytes": 644293,
+   "sha256": "0f139ffde2bec521ccdca4d922be00b83d46334e2a9204ef835d8745c53aee0a",
+   "md5": "ff14e2e13b6320bb716fc5711c1b042b"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC42-D.jpg",
+   "bytes": 697501,
+   "sha256": "e92f54f077b98f0a3458b35799921bb58551c0c522d378bb479b45d269b0e0c3",
+   "md5": "1f1b1883249e3073cc977aec9b25a47c"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC43-D.jpg",
+   "bytes": 749208,
+   "sha256": "2191c7e2de361848ce66fdecd2411b0d2031ddb65972edcf2e7a2b3402164eec",
+   "md5": "a93ad257874e8f5cb859968315cfc773"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC44-D.jpg",
+   "bytes": 631430,
+   "sha256": "bb275487d3eaa83acf04f1f1df5505c63f1a4fc180afba24ac2e9f036a4cfcbb",
+   "md5": "93dc6a0d12d4208df8a7e5be4283b208"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC45-D.jpg",
+   "bytes": 838403,
+   "sha256": "ddebae8ace1da37d264f001503f32e39dba03011f257c6fe52207754976611d6",
+   "md5": "8c5b9cca48ca9725e409973f3174ae75"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC46-D.jpg",
+   "bytes": 773716,
+   "sha256": "ab51fbda4bf2f7b1d1ebac790c4fa7ba6388235550a70c8fafda585d7474f92f",
+   "md5": "bb52b629fa947f25d31eccebbbacec29"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC47-D.jpg",
+   "bytes": 785642,
+   "sha256": "12db7eda067db57ba1949cb2817a0afcc4733cfa4df2e21c4fb7ae9ef986d19a",
+   "md5": "dde73d4f5b20fffb229b0c6ae5caf1c2"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC48-D.jpg",
+   "bytes": 717405,
+   "sha256": "1a36ec5c193e6598a39369102121592f0b6c5d29bb0bff1e7c1c27a9a2e08ab0",
+   "md5": "e0e0034c6485a3bdf06a176aaf448e6b"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC49-D.jpg",
+   "bytes": 897535,
+   "sha256": "21e2db6720ff4f7768a022d1574197a95a5a185c7dcdb161bfd18138a1104a79",
+   "md5": "b8b8ee178d0149757ccf9ccfc922af49"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC50-D.jpg",
+   "bytes": 711329,
+   "sha256": "4e4df02c68f5b22b51ae470f00ca9e36393129fcce6dcf20d797fdad10b01828",
+   "md5": "e999e503d30a29c427b7129bbf4b1e29"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC51-D.jpg",
+   "bytes": 559336,
+   "sha256": "6fc3874a7058ff9453aebdc85d06fa4abf8261604d066c95407e442794afbfa8",
+   "md5": "6737c0fa909cf34952e726c2d0c3a23a"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC52-D.jpg",
+   "bytes": 534981,
+   "sha256": "24f0e5871d0beb3ee035d6ae2432a6870a8e767cbcfbc4893fb5a5b55495b03b",
+   "md5": "6d8c0079d6e8e0a2dc5ee0e9e664c85c"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC53-D.jpg",
+   "bytes": 662015,
+   "sha256": "d4d387c1867c9556a4b2b07947a79368279721fd222da6eff559711b49235d37",
+   "md5": "d7501cbf76015cb4411c93c329fea691"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC54-D.jpg",
+   "bytes": 661268,
+   "sha256": "c84271578faa073ddbf68f4f121605a240dd477faa0aca294d19ae9b4fad6ad1",
+   "md5": "26f99bc71b3d26be99f05a25df427410"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC55-D.jpg",
+   "bytes": 688861,
+   "sha256": "42ea326eeed625ceaca0789953926d29521ac3a47206f8ac1273fb253e110ce0",
+   "md5": "c3038921005a235457de93814b8cacda"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC56-D.jpg",
+   "bytes": 592102,
+   "sha256": "60267903b8eaeed3cd383886654e716c5c40caf9a8de0a4761a254774cc5f70d",
+   "md5": "8ab4949f8c43041c182581321f07a3c1"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC57-D.jpg",
+   "bytes": 1005255,
+   "sha256": "45a0d1569a5a073532c18f852bd7c002f81a8d4b70f660876fe6907086dc27d2",
+   "md5": "e565ba67d037e20fdcb538f793730e75"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC58-D.jpg",
+   "bytes": 671479,
+   "sha256": "49ffebb685df2a6ba2f37a79c653f26683e8eb023446445ea0fd6e1d75ee46f6",
+   "md5": "d243a2f435ff1df937b0a91240c336ca"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC59-D.jpg",
+   "bytes": 776959,
+   "sha256": "6460f1ea28aface162ab3838dc93708076a0ad906e7a3da61fa302fc4994600f",
+   "md5": "4d393ac667491d50669c0f5893386055"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC60-D.jpg",
+   "bytes": 836794,
+   "sha256": "bc44a49585020c2c41cf96dbaa9758320d28defe42d169068acefb9d6130378c",
+   "md5": "53c5f147576dd821db6cdd00311565f1"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC61-D.jpg",
+   "bytes": 688766,
+   "sha256": "46627c439810e8692ea6c6b238afbb376373ddb7364214f5366932886bb3d049",
+   "md5": "e5fdbe0786321f6541a88b9cebefff53"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC62-D.jpg",
+   "bytes": 728276,
+   "sha256": "0d8c311fac1e39280e74a4379a6e6596e81f79744bf98c0c4d5dd4434cd2a689",
+   "md5": "533f0fcc224d146efdac50ef993c922a"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC63-D.jpg",
+   "bytes": 551165,
+   "sha256": "68642cab7c36e7cca07caa6eccb630b74b301cb97c135570dfe30ad57a77c5ff",
+   "md5": "fbc00aa229945ec5ab44a8bf88560c02"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC64-D.jpg",
+   "bytes": 579551,
+   "sha256": "864b399f43de04798dbbbd56940196336b664cc2ec6f6378ed5a8f7aeb2b34c7",
+   "md5": "6129e16ed47176a8e04a91d0cc344610"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC65-D.jpg",
+   "bytes": 869154,
+   "sha256": "3f667c642cc4ae3ae2cefb9e65cbf970e6e680e853a9270976330e2894aa822f",
+   "md5": "6c2e7a7e3099aded665d131cb2ac4dac"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC66-D.jpg",
+   "bytes": 625941,
+   "sha256": "63dedace541adc347a7c8d674cc7b428702aae00017fca98ef8b45b86d4c54e3",
+   "md5": "767e888324d040eaea6a96414e7cdd46"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC67-D.jpg",
+   "bytes": 842361,
+   "sha256": "f6e18faeaa4571abef9aea65944e18607afe088420f9dfea99917b57281e5153",
+   "md5": "f8bf60af6eccb1d93719d5c28231d929"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC68-D.jpg",
+   "bytes": 678590,
+   "sha256": "d2f3bc1d6e882ae076eeeeb93b5c3222ec8067c7a1a799b2fda13a6782cf2c8e",
+   "md5": "945f3d6a27eb002b626ae1a7f2ec4c37"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC69-D.jpg",
+   "bytes": 707181,
+   "sha256": "584dfd71121670f492f2ea3adf09b6f9f587d99d268d786611024700dd29542c",
+   "md5": "579dfb7c15bc752b07e37b087ad5d3ca"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC70-D.jpg",
+   "bytes": 739156,
+   "sha256": "e748965fca72900320a030c921dab9329f6cbb82585cbc234967c41781490244",
+   "md5": "e465e56c34094459a0d11342c378f01d"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC71-D.jpg",
+   "bytes": 688824,
+   "sha256": "89482899c21fbb601677aa07972728018427b2dc119fa3af37fd908b3a39024b",
+   "md5": "1ead8f2cc566b793e3455a69848396ea"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC72-D.jpg",
+   "bytes": 782695,
+   "sha256": "8d4d344ca31e15e349c96f94c8c412f93d70f5ec5ccd38ca467f6e578d59e571",
+   "md5": "f99dcf5871928c5fae6dad353fba9715"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC73-D.jpg",
+   "bytes": 683023,
+   "sha256": "dbf85fe92dcecfa81ccd6d137f44eb4bd270848e1a3463cb22a152e2ac9ac79e",
+   "md5": "4e0e7a8955dc770933155c01733b4d24"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC74-D.jpg",
+   "bytes": 659438,
+   "sha256": "051c840264d7bfe02e00b948f4dc98ca67f315d4ce338360276584fd5e2fd0ac",
+   "md5": "0aa9fda891d5d31cdd011ed031caef20"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC75-D.jpg",
+   "bytes": 818037,
+   "sha256": "913168407caba3b3dbe5c076d3a6166935e94621af8e158c396e067fbe5d4cd7",
+   "md5": "93f349cbba2daebd6e0e0d174d2c9343"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC76-D.jpg",
+   "bytes": 737441,
+   "sha256": "315e49e0a656901795d50b4c0da0a8fe0723f2fc12e9f3d1dfff9ed5a452fe72",
+   "md5": "8614f62f223f3c8faa1ff425b2b6f15f"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC77-D.jpg",
+   "bytes": 536632,
+   "sha256": "1016124eba80bd8e48addad7a155478114551c78a72929969821e74a6c4783af",
+   "md5": "1e26fc7f062d998198694d6660f41b1b"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC78-D.jpg",
+   "bytes": 607112,
+   "sha256": "308bdd2f4a59d3d46035a8f2e3426e18a75b12f782616b3bfebc466de19d5d69",
+   "md5": "98b6ca4272826b39fa71f76549d3c13d"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC79-D.jpg",
+   "bytes": 675959,
+   "sha256": "3619436dbf0aacba376bc504cf8f212dfc7886f09878ce222343bc82a6b89281",
+   "md5": "b6c2cc771db13c5090010268d526517b"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC80-D.jpg",
+   "bytes": 642851,
+   "sha256": "367fe4ee79c317452c49ecd0b584c161c22ca4c8597b35d8302d6fc1e985fff2",
+   "md5": "d9cfcea3290ca0339c93054bd7e5f0b1"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC81-D.jpg",
+   "bytes": 642933,
+   "sha256": "c8b5ece3f3b7700042cfd2dbf4eb38112f478125a499dadf5429bc9f6efe5554",
+   "md5": "d5716d29443fdf2a9bb8627e5489a323"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC82-D.jpg",
+   "bytes": 584098,
+   "sha256": "4a1631b9ccdb582cdecd614e33bb0f252dbfb809bae9f72ca6fbc50fa9b90dbc",
+   "md5": "693850bb9b8b2870e551b900014b5592"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC83-D.jpg",
+   "bytes": 790895,
+   "sha256": "a5696ae7d0ec5cf398e9477a2f5458958714b0e56a15aa0bbb375e16aa362f07",
+   "md5": "e56cba8afcc4aa4e19daed2557bda683"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC84-D.jpg",
+   "bytes": 726326,
+   "sha256": "7527cee0bc8a434546136541073ef5061e0d0dfa5e684e8ac7749fec1948f48a",
+   "md5": "7c67743106a34dfddf99d93b54c796c0"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC85-D.jpg",
+   "bytes": 792841,
+   "sha256": "c3392c13deeba7163386ee6a9953b02ab6818b4044de84ed5320ed52d8d754bc",
+   "md5": "474fb0023ea9837cd9d7e2cf498ea894"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC86-D.jpg",
+   "bytes": 727261,
+   "sha256": "74ae3bf0004122f842a19db68e0ac0a7cc68eb346a52bcd5f455568038721e21",
+   "md5": "56a9d5c0e04cfd35660eaada468058f3"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC87-D.jpg",
+   "bytes": 529760,
+   "sha256": "991be272c556a04708ad3487936d175a5f321dd530deda1bc19cfbfa2033037c",
+   "md5": "4aff0e5df8ec4d0f2315c8dc63fdec88"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC88-D.jpg",
+   "bytes": 643560,
+   "sha256": "d14422770239e4930d1fa7f52db82f344ba1845e7dc835e4c4aa2c3939760acf",
+   "md5": "9655aceffb2536c93a0a4b7bae04ae96"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC89-D.jpg",
+   "bytes": 1024944,
+   "sha256": "b1199b6ac40ad90d584a7a7b89d37c03ba0e3bf42a8baecede743cb093d6ba9e",
+   "md5": "a435ec10448376ba42a439fac42bb60a"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC90-D.jpg",
+   "bytes": 711720,
+   "sha256": "308c2571889cc40e344ee16e347758040745814549b312a4bc1dde410028b788",
+   "md5": "f12d6ce5d64988315cd487fd5d0d6c96"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC91-D.jpg",
+   "bytes": 759040,
+   "sha256": "28df1518c1aff51d28e8caf498e8942511550d51ce3e982771650ef35a9857fa",
+   "md5": "fbd73ee963130bff7108790a85e60826"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC92-D.jpg",
+   "bytes": 794485,
+   "sha256": "ce2d696103eb6ee5f1e9ae57c16b575a970f1e59313f897396c4f504b662a393",
+   "md5": "8d0c7de515558ec71c4c4ab32d3d8574"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC93-D.jpg",
+   "bytes": 787733,
+   "sha256": "2877d36dc5f9af4ad9bb79786e462c3c41a0b45e4210600411a7cc5df769f2d8",
+   "md5": "2bfe862a722e9cf86941ca7f275f3def"
+  },
+  {
+   "path": "02-HINH-CANH-94/doc/LH-VI-HINH-34-SC94-D.jpg",
+   "bytes": 656062,
+   "sha256": "fbb69a5f4fe10d0a674d48b6b85e09c84115dad376c639d3e3481e87c5072715",
+   "md5": "0ddce15de5983ecea27a3c0812eb9445"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC01-N.jpg",
+   "bytes": 1400475,
+   "sha256": "05098dd8ab77235563a9dcdfbfe998fd85259805d38880d1b33d5333ffdfe88e",
+   "md5": "68c383b287664eb62441c1d4e30f385c"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC02-N.jpg",
+   "bytes": 1428727,
+   "sha256": "2e1028a53816f82d576c0272da70745d521413710856332340c22e4a2d76b717",
+   "md5": "81a2fea98b4426b546836bbdd881e6f2"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC03-N.jpg",
+   "bytes": 1377494,
+   "sha256": "05fdb0cbe6032009429d3d8454c8313be99dc7f40b7e296c5277cacc1635b235",
+   "md5": "f449cde0507c40dc63c76de7aaa70bae"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC04-N.jpg",
+   "bytes": 1444211,
+   "sha256": "459c77beb1986408fb8afd5ff14e26410b70bf9e6935198f7e584b0506891ec4",
+   "md5": "3fa3c53dc2e697c1eb060a252f1370a2"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC05-N.jpg",
+   "bytes": 1482719,
+   "sha256": "f42f1074490d020df5f8e9882249939c7b7b829c1fb5d5128fb1d928d8f21f49",
+   "md5": "35997714e7b123c0ef629d1aaec2c017"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC06-N.jpg",
+   "bytes": 1853791,
+   "sha256": "5b9fc43bd5bfa16c6b70154de7744e6c9be9ecc4d4676a8b2ad081dc2dab7d6c",
+   "md5": "3272e4280f4763a3acc99fe8ba86fff0"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC07-N.jpg",
+   "bytes": 1411426,
+   "sha256": "8743da756053ce1f6389488d89a43dfca8ca61287550f91c97fa638b4bb7ac2d",
+   "md5": "f4e4b5cc07a37d61c5926fc6b0a59a21"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC08-N.jpg",
+   "bytes": 1381888,
+   "sha256": "eea7705e16e76d8e0b538033c5110c3260d98b4e83f0dd071e61b3d0bdcae9da",
+   "md5": "4f04d064022be5146b1931623a8aec26"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC09-N.jpg",
+   "bytes": 1264200,
+   "sha256": "9ab27c5cd486ae257accd8a05ffadd40c6cc84240194f939a7555d7fd350d6dc",
+   "md5": "0090bc7c648a810b9ec6853ee7dbf53a"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC10-N.jpg",
+   "bytes": 1450819,
+   "sha256": "e5c007b0ce6837d946f799bfa56cd407649b43435e7e66143d97d56682554557",
+   "md5": "45aa71ec0d39eef3d292c68605db96f6"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC11-N.jpg",
+   "bytes": 1300188,
+   "sha256": "b9d02bb5bcd8edd4e53571069c6194cc9f7bab16ae8ad1e5a3880ffee876f384",
+   "md5": "d159eddafb8e45199f978b29efbc336f"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC12-N.jpg",
+   "bytes": 1343105,
+   "sha256": "12442a4984c3e03382347fcec7c6d955b99acfa104fd011fbd65176ce2a1b8f4",
+   "md5": "5cb3a56a731d56ff44c76751e53609eb"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC13-N.jpg",
+   "bytes": 990318,
+   "sha256": "a73e8d0fe47aa7e7350ed34d1dbaea46099a9f02595f66721eec12519870cc33",
+   "md5": "8b4e176e1559a629f99121338d421e09"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC14-N.jpg",
+   "bytes": 1658074,
+   "sha256": "01c6bdd2084f4bf2e144113b6d3aec38febb3f86ef887c77a2ccaa6bd42696fa",
+   "md5": "bc97067780a1b89e183e109205ef1514"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC15-N.jpg",
+   "bytes": 1450845,
+   "sha256": "9a961247068de61c688973be68bccb952bd8ab9929352b88e9c40b6aa874d37a",
+   "md5": "d41b14d613b83cc53d3295f8c4314cf3"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC16-N.jpg",
+   "bytes": 904238,
+   "sha256": "6b05918bf0a5ce644ae7069abb4659fbb10f933cd8a7e659c0c94000f6c70d63",
+   "md5": "0cb24e369aeb340054af9646fdd9a4e7"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC17-N.jpg",
+   "bytes": 1624035,
+   "sha256": "b5ea133cc06d39e53d492eb99963a1ae7e5839c3cac0f64e752149ba1cc6f766",
+   "md5": "8371e983865a6161e1ce93a7f9941780"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC18-N.jpg",
+   "bytes": 1420205,
+   "sha256": "a30ce5134d776779ceec08e8f57a6379b0a7658d6c9455da8262d8cf0ce58a2a",
+   "md5": "a2dbdfe519f218e054309b2b5d184d02"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC19-N.jpg",
+   "bytes": 1484810,
+   "sha256": "948648e01d83176cdfcd897a4e23c6f235e2921092b2d2f0c22fac7379d15047",
+   "md5": "bdbcaffb2b81284d7a3dcab825009a69"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC20-N.jpg",
+   "bytes": 1202557,
+   "sha256": "1145809f55f79675a2ec7dc8a8cf20ac2b9ebd09fbd2449a9a79808196f6bb19",
+   "md5": "5b964488e227e166b2a66747aa4e3570"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC21-N.jpg",
+   "bytes": 1149725,
+   "sha256": "fb59586d25b67eb58476c281bc0d92fd0120bd5f8d2f0d66d91ce583ae014f20",
+   "md5": "74d1f3a74b256678e349cb9de8fa6677"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC22-N.jpg",
+   "bytes": 1072960,
+   "sha256": "146f48288159e2f464aa332eb7aeb22e62744854497246cbfd1e9d093c68b603",
+   "md5": "d5a60f92e93084c04c185814e15bec6a"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC23-N.jpg",
+   "bytes": 1150424,
+   "sha256": "ba478256dd4bd1d03a5d12df3ee9f42fa9cb4d4f87990b2ab4d7508341a13248",
+   "md5": "3baa48b28947ed215fe2116515731b8c"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC24-N.jpg",
+   "bytes": 1388401,
+   "sha256": "0793b866c2adf3be8011e892473c13b8e2f12439a79c2fd72caa7536364dd24c",
+   "md5": "31344178c5b483897f406d0054101215"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC25-N.jpg",
+   "bytes": 1124156,
+   "sha256": "a02342c2a1d5020822f6f1ff4a0dd1b527aa7a717b19e8dca7efb9becf99f9ca",
+   "md5": "49cbacf4dc622c722147a8d5683ccda7"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC26-N.jpg",
+   "bytes": 1491885,
+   "sha256": "1256781f2392bedbc34aacaee7e3c53f43bbdfacb7fc57e4881179573818287f",
+   "md5": "c9f47b03aa98b0da740b72685e594467"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC27-N.jpg",
+   "bytes": 1517306,
+   "sha256": "6afd05428108556942062983fe93395c97807e1fa79675b8e1ea93cc16f4d474",
+   "md5": "9ecb9b81abb8b3ae540a07cd1ea78f94"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC28-N.jpg",
+   "bytes": 1010548,
+   "sha256": "2503b910c6c375b81f850573f19e6b95f0ccd34ec430540ebed6b3f2ff63f059",
+   "md5": "879169d05cf9eaa21a9ead4d6f131616"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC29-N.jpg",
+   "bytes": 1371935,
+   "sha256": "5b187e2f31f6a8f5e0dedd84193f89e2d4d5e3aeef932e0ee0a6a93fa6e49634",
+   "md5": "46ae06347a6308217f0fe933ca08ec08"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC30-N.jpg",
+   "bytes": 952992,
+   "sha256": "8a9115a490737ac1a533847dcede81bfcb25449433950520e93f4b99cc35aa3c",
+   "md5": "71c3feb3b03d968221a39c478c9676bc"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC31-N.jpg",
+   "bytes": 1044410,
+   "sha256": "3f9af3b11f31a3f7b45dd8f063a30d6242076763db5a667dbbaf7ed74ea1764c",
+   "md5": "569c453685439047e9d7bea1d4b20d4e"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC32-N.jpg",
+   "bytes": 1222769,
+   "sha256": "6904f39a3d868921c0a70de9ae938a18fb2ebcafee3cb31cedefab5d76f77d2b",
+   "md5": "bbf52dfd7bbd134824119d2e0834e841"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC33-N.jpg",
+   "bytes": 1391191,
+   "sha256": "fdd90c66bdd0f3abe70c80a29c599beef9f1a73025e3183f82ef93389ee02e96",
+   "md5": "2f14cb92c4235ec7b868aa8cd61e6b10"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC34-N.jpg",
+   "bytes": 1107360,
+   "sha256": "ceadbde16a14f1a97e32d17eb5d52c5da925419c22872726d73ec75ff0317bd2",
+   "md5": "3b0e029b171872038611f1851db95951"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC35-N.jpg",
+   "bytes": 1483050,
+   "sha256": "0e825e4088204215dd072af8127deeb4ac4fb44d0a6de04e661293dbc80022c7",
+   "md5": "32eea08663cfef467eeb514a5b1700e1"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC36-N.jpg",
+   "bytes": 1649377,
+   "sha256": "369a9dc711b5babf7db5c16dab24c6be5da4c4adc825ba3e283d6ff0e35dc127",
+   "md5": "4bcffc2cf26eb45e288f777a60c0fde6"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC37-N.jpg",
+   "bytes": 662124,
+   "sha256": "7b13ba1fbcc85a41876471968d3b917d8f984e02ab08ed43a8aad1c96ab76d69",
+   "md5": "3f1b86d64f09477b6f5f470f7468ed2f"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC38-N.jpg",
+   "bytes": 832787,
+   "sha256": "e76d14ec69f7aff848d52d58739442b0dbeb347f5763e48cc5a67c928f846cef",
+   "md5": "58acd4e468b0c2bc47bb7ac87544b92b"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC39-N.jpg",
+   "bytes": 1166869,
+   "sha256": "90d0ceefcbde72593d7191fd623c4b56812229bc3ffbb36a818206302a3b88f7",
+   "md5": "51bcb8185a7ab9ac3c218d4c719f40dd"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC40-N.jpg",
+   "bytes": 1155431,
+   "sha256": "f0c8b076a5d470c1bd70c90a4d9313125ea3f55f1228c19ff132ba74ec6f1ac3",
+   "md5": "8d02a2a7c7f296c9d77e0ea0b3a0f580"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC41-N.jpg",
+   "bytes": 1043489,
+   "sha256": "5f1f00034304a1bd9ce9467eb8f162a80c5b692aec1bbbd5940bbde24e886d39",
+   "md5": "b1e7ea1f4458bc1468a5b4f4f8be7eeb"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC42-N.jpg",
+   "bytes": 1250528,
+   "sha256": "accb5e3a7f6ba3aa80dd62c52e85e07ef36b49ccfa29ba1a119be82549ff9ad3",
+   "md5": "7792dacd986d2c64e24e5870dfbf5884"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC43-N.jpg",
+   "bytes": 1189452,
+   "sha256": "f8dcb60dc9d885b2166226fafc8ba7fe386ed7e011d7c6e1e4b7edf81bee757a",
+   "md5": "e6d4b2f4c68485305fc2a080c00cd3f0"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC44-N.jpg",
+   "bytes": 1044370,
+   "sha256": "642528a30b7bb0d7fe28c9676a3a5b97296f34ac38afc4c816a646e402401c02",
+   "md5": "5393f103dae1df60829311782dcc67a2"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC45-N.jpg",
+   "bytes": 1533049,
+   "sha256": "322b366d8025a6eec00717a712e1ade07149f7c66b016938be8726414f35f2f2",
+   "md5": "32d6f022f4364faf92293fea41aee191"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC46-N.jpg",
+   "bytes": 1270427,
+   "sha256": "0429856b2e4ee593a53d3b58c23ba4a4068844e81253af4b7d5c2971087fb25e",
+   "md5": "2fdb3a3587baf53b0132ce809217f8b0"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC47-N.jpg",
+   "bytes": 1337772,
+   "sha256": "d5a736497910f27b36af601a63e94c1ca2c1a5fc74b3b8772c872489e3270f55",
+   "md5": "091b298a2a91c466900822a8287877f8"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC48-N.jpg",
+   "bytes": 951491,
+   "sha256": "85ea5d91ec519120c5c330b5f2e015ece07fe7d32476b73ef84cd0036090b946",
+   "md5": "dca439d687b1d273f27bb48fd932bed2"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC49-N.jpg",
+   "bytes": 1433466,
+   "sha256": "e24154248e6efa25f92cd556330359874cdfa4ad13ae8a28b44dbe6c4211b5ef",
+   "md5": "59e870f9465cc80b0783af6f6c9000fc"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC50-N.jpg",
+   "bytes": 1322280,
+   "sha256": "50fbcd54224ca42d8913614228fbfc1a7181d10b4365e9e1c712736a50153486",
+   "md5": "f754a612c4e421504bd8c2e84bd70ce6"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC51-N.jpg",
+   "bytes": 1023959,
+   "sha256": "66a83aeff4488955b93076c161ce2ed6a38e1dce6aec829eb6f49314b81a3111",
+   "md5": "70e3489109de35d32a7cfbf215348e6b"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC52-N.jpg",
+   "bytes": 903625,
+   "sha256": "fdae7b0cf1275c97a6343abdf1030ee9a1a89a05ff873c1b0793c0647d326fec",
+   "md5": "39f5636eb8704072b75d01890e471bdb"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC53-N.jpg",
+   "bytes": 1110502,
+   "sha256": "ca868d7475d57b4f48bd5556163b5f08808deb9d56f1ece346dcf8c2969987fd",
+   "md5": "95fdf11b872132cf9ee7d9fff417f7bf"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC54-N.jpg",
+   "bytes": 1165731,
+   "sha256": "003d760c9cc26bc1accb0218d73be5aed145a962bb32a226bc374c1e90c81c49",
+   "md5": "4d0df4cc28822a2dc16b42bd8bb66956"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC55-N.jpg",
+   "bytes": 1296338,
+   "sha256": "49501c4f2939dee902612215db084d89b2f6ad8c628a6d4a3cf1b2a209e49999",
+   "md5": "53a4a7d9a19e8eed404bd35e0602b3cd"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC56-N.jpg",
+   "bytes": 1310267,
+   "sha256": "67623ddd856c582f0b62bb0b9b983dc38d1a92899b71f9c6887ca9e3efd64ff1",
+   "md5": "a6e2ac2a7fe2e5d6c864c8d4f11f7aa3"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC57-N.jpg",
+   "bytes": 1697599,
+   "sha256": "5792331fc698de43dce56d0db5c02fcdb63b20f703ae913ed301c8fa4b8acd47",
+   "md5": "c71f7f530d4d3b04db562de5216ac605"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC58-N.jpg",
+   "bytes": 1068415,
+   "sha256": "dc9676ba297334ce0fd522dba3f567b9f62b417907946c8805bfab1aa637e9a5",
+   "md5": "a0bcb1e4850533ceb7be194339a2309b"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC59-N.jpg",
+   "bytes": 1216765,
+   "sha256": "306bfe80b25455c48877202d51e9b0eb51ad4c86731c5698fafb97233816287c",
+   "md5": "b65e86c741a0588804d3b82cb2526187"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC60-N.jpg",
+   "bytes": 1401143,
+   "sha256": "6ded49978295a8fd11bdb80c7bd16b98b2ca9a5aad31da82e1b1e3d97d55c3d4",
+   "md5": "485fbf9f3e31548fa59558859a793692"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC61-N.jpg",
+   "bytes": 1183761,
+   "sha256": "f9d91409fa914ed39cc948d8eebffdd200b55fd89b532b7321e0d5dc2b6731ea",
+   "md5": "1519213d5efa0c4f2a193bfaff8e7470"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC62-N.jpg",
+   "bytes": 1425707,
+   "sha256": "a02e6dd5425c626ff77400524bc8843c8886f5fcbda84a655fe3a8aafb4c308e",
+   "md5": "8966c230d1a51036d5608cb235525780"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC63-N.jpg",
+   "bytes": 1080688,
+   "sha256": "0d14844343723113c88b7c94b3e94ab8a822ae84686ad66e4db520ae897dc4d5",
+   "md5": "db0d8a6f09f8d127924dca62debbfe36"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC64-N.jpg",
+   "bytes": 1027427,
+   "sha256": "706270ffff4b95137c6b78660f9e932a0497e44c55b9865242dc8861720926d8",
+   "md5": "7103a92464c74492d39fcfa94e58aa36"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC65-N.jpg",
+   "bytes": 1558039,
+   "sha256": "997f44c4845a90d487e77e9574794e3b5ac02de798977e537b4eb30bee003ca7",
+   "md5": "2a62a824f195c585a89fb86461c6fc5c"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC66-N.jpg",
+   "bytes": 1297813,
+   "sha256": "1c30c0cba83e9c1749ea0cf31c1e28d1605eeaef1b7cfe61ef9465b4b014ba59",
+   "md5": "98265a951d897384aed28a208f1dd8d1"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC67-N.jpg",
+   "bytes": 1526752,
+   "sha256": "292d2a7e4848f7e08b052fd9e67529d4df11ab546f3490ad82847acaaf2a98f8",
+   "md5": "8e3a1e3ad1a5051f99f9cadd71b4e104"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC68-N.jpg",
+   "bytes": 1156752,
+   "sha256": "c632d6a1e58a7f4d2c991484595b638151732d52f2ada4cf5377652943a87cd1",
+   "md5": "fd36fc10d15800b203e3505220bcc7bc"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC69-N.jpg",
+   "bytes": 1010210,
+   "sha256": "e387321f05246ac94c839a88a6840134f6ddd2649ec42ed0b688d135ce8853e1",
+   "md5": "38fc5650f78f3e03d0fd862a17140fa1"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC70-N.jpg",
+   "bytes": 1168825,
+   "sha256": "d41cfd00348267722c3e1015f0c1c66f657406365674dab8fab634ea451652cb",
+   "md5": "65a0d5f48487554b3bd15f9ba059f3b3"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC71-N.jpg",
+   "bytes": 1177894,
+   "sha256": "146ab3d8bcd544c816069c8fee40e442020b8df74b8e9be09896f7c26e13e438",
+   "md5": "0da75ee61c072af2c3fd4b27c3de4725"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC72-N.jpg",
+   "bytes": 1351630,
+   "sha256": "0a1db5b58f12dcdefeeba59eb182232e6fce73a7e4507e7d575bb967d03d3a11",
+   "md5": "7910899c3186863b60783bd6c85d98e3"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC73-N.jpg",
+   "bytes": 1256007,
+   "sha256": "44cc0b3e0363e4138ee7cd347423f338012692a709d7028c770737805d98236d",
+   "md5": "a04bacf956891e128a1d58577711cc92"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC74-N.jpg",
+   "bytes": 1098772,
+   "sha256": "93a50124e49490e7645ab932d0f93df06fd89761b000530344aec2ee12214ce4",
+   "md5": "352ff7b17f86368f7b69a5a1a74a97c2"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC75-N.jpg",
+   "bytes": 1466366,
+   "sha256": "a9394102f7b5da580a7baa20ae134b48b4b87aabcae0f165c5e19eba3a771c19",
+   "md5": "70551b2cb5b00fc9e6ffcdc85f97389c"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC76-N.jpg",
+   "bytes": 1305301,
+   "sha256": "167679ee9fbccf4e624e7c0c1cab5d41050ba9af7b53f54bd0a8e311bdba5bd6",
+   "md5": "bae709239e0e96e522bbfe2a3ce59af4"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC77-N.jpg",
+   "bytes": 1096909,
+   "sha256": "2d8afbddcd45eb370ebef34515d76208f27c6ff5c29c6803f7c88e7649be7c4e",
+   "md5": "b9f062f9d0106d13dfcf4e8d2d616174"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC78-N.jpg",
+   "bytes": 1038346,
+   "sha256": "705aba7386d08c9084ba51a324558ba6e32943337c125d45ff1cbdffedcb9f5a",
+   "md5": "5c9ef3ece8c2bec00458ef14693d75af"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC79-N.jpg",
+   "bytes": 1083106,
+   "sha256": "a2ed05a940951151bc5c59f9f4079400fd9cbeb9fffaf241d2735b6a2629f360",
+   "md5": "3029a5c78457e5760740c34574b37fad"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC80-N.jpg",
+   "bytes": 1313104,
+   "sha256": "b6b6ce1eb2578a8ec55df363af57d0e757ef9eb07df2ed4e0c6d07550b424f7a",
+   "md5": "f592a3a162943ed30d40808bca5ad6d7"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC81-N.jpg",
+   "bytes": 811108,
+   "sha256": "672be710dbfb8e405d71e9dbc2afd20b277977da78ffd5f8f39d4938d34e585c",
+   "md5": "d4636659b66df9336f90258841f30495"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC82-N.jpg",
+   "bytes": 788724,
+   "sha256": "4c583f2affecd743d34b136970c781e522b375f80d8eb9e6e37337d2943a9472",
+   "md5": "f5a0ed493e72ce2f24edf83ffddfd857"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC83-N.jpg",
+   "bytes": 1484131,
+   "sha256": "210aaf7725bb6d4e06ff9ee850edcdb1041ca3810dd04ab03cf5c4715f93c388",
+   "md5": "83453ad077da734387a3677b11adc4e9"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC84-N.jpg",
+   "bytes": 1206786,
+   "sha256": "53bb38afb9a8cca7e945629cd304545d39d2df4e1f663d1b1348ef577b216514",
+   "md5": "74c9d0cd5588b2ea88d1d7f2d025a59f"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC85-N.jpg",
+   "bytes": 1373418,
+   "sha256": "509bb64935f729838badf585761bfa4fe2c4b8971239476c2c1134150e564a3d",
+   "md5": "67cc50f533407f56b16242c8f457f8fd"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC86-N.jpg",
+   "bytes": 1303446,
+   "sha256": "90d392f38c4fb47e0cee1e24ae09cba6917402fe55302755f7b15d65ceb9bf53",
+   "md5": "d5bacf03c847916e6444939ea7eeaa5b"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC87-N.jpg",
+   "bytes": 1107564,
+   "sha256": "554928a360e19cdd04f2816e1875eae9ed8e85b457fbad60cff2525821fae198",
+   "md5": "63162421b79b4da543152ef3141c83db"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC88-N.jpg",
+   "bytes": 1273498,
+   "sha256": "eba1865590abff0f07da2c661215b669803019c9f711e70e1a065061ed73c162",
+   "md5": "3d9d4569d2d4e7703a79fb2d4e56a2a1"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC89-N.jpg",
+   "bytes": 1662314,
+   "sha256": "fd8a06a99e452f093d6157e0c585b5a809da53b563ec4d774d779d6809bcf9a6",
+   "md5": "446352f712a220e4d42743543ae0114d"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC90-N.jpg",
+   "bytes": 1189791,
+   "sha256": "fa4f98d0be27562b492829ad9c1fe3a09075adafe700e076ffe39e81dbc33e7d",
+   "md5": "aac1c9c3d840dad7141360e4e369eb6e"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC91-N.jpg",
+   "bytes": 1292716,
+   "sha256": "1a3d8fad2c1f4ad43b204aa94b855976498072e45b1e78bb37118696da29cbf7",
+   "md5": "78a44c38817a21e2af86fd8ea921a049"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC92-N.jpg",
+   "bytes": 1449787,
+   "sha256": "0c5c3e3cf7adacb112813f2fa580608c460d33637bf83829e256b5b5296c7ea0",
+   "md5": "53efc540189f7c7ea7714bae59535eb1"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC93-N.jpg",
+   "bytes": 1410247,
+   "sha256": "04d4d13db6a4e663b3183bb1674dc145f441feaf1a6019c2aac5c720781a4a4a",
+   "md5": "5a1fcc8d968fe76f39eb5eec7c4936e9"
+  },
+  {
+   "path": "02-HINH-CANH-94/ngang/LH-VI-HINH-34-SC94-N.jpg",
+   "bytes": 937948,
+   "sha256": "5f7b8439b3bb0facad78a8c463d7ded38b9752b19c18ea510ab1c6efa035259e",
+   "md5": "073e32437b566af748d9ebb5e625f92e"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-BADGE-34-SC01.png",
+   "bytes": 925743,
+   "sha256": "772f0d6a10e57dfbe230f2f1c26d542848b37bf4b96e3ec8782ad10781f78687",
+   "md5": "2108a1c38d6a1e8688148502140223e3"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-BADGE-34-SC06.png",
+   "bytes": 843813,
+   "sha256": "f716000409f44312d74dc576d5cb6820c7652dce4aab68efb3ee1cb56229d9dc",
+   "md5": "c4f3d5fe55eb8f5d127084e620a9339c"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-34-SC03.jpg",
+   "bytes": 742202,
+   "sha256": "0745ec058bf38595e15843826bcffe9e359bf37e257e8d7f03c0169a2f18ecb6",
+   "md5": "656052c7468f32df0c5b7f32c80a1c2f"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-34-SC08.jpg",
+   "bytes": 655668,
+   "sha256": "95a4290decf4ea0629073aba28c882be2d94fe0324debfab2d0eb2bde61097b8",
+   "md5": "24873984b3466b1b79fb1deced64638c"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-34-SC13.jpg",
+   "bytes": 562143,
+   "sha256": "00d264f65dc75e68b3291a38cc45492741a076f91226def30b56237bdff59c62",
+   "md5": "3774bb047212da375bcc24a64575e7f2"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-34-SC37.jpg",
+   "bytes": 496117,
+   "sha256": "42d12885f7cfb52252ea9697a30dd15645b781ad7db5fdc99a5f1f48243a39ce",
+   "md5": "a2b09a02bc2ca716a7a94920de6c8caa"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-34-SC78.jpg",
+   "bytes": 481391,
+   "sha256": "fc5ba2adb00916fd14d5a141b31fe5a4ee728783514c8a6e32553b5517698819",
+   "md5": "b4476f5faaa02853a65e8d9bea875538"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-34-SC94.jpg",
+   "bytes": 606190,
+   "sha256": "188583277a1f5302fe6b69a1898ed431e5044cde9ac6966c38f59eacf02a62da",
+   "md5": "15d19ff8357471c1b5cd118d47d9053e"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC02.jpg",
+   "bytes": 849342,
+   "sha256": "7e5ca1a21c63dd96fd4ec3468c6504aef0c3844cf0d3ad1449cb2c246e12af69",
+   "md5": "50f775b480d65da3bddbacbdb77c7cc9"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC04.jpg",
+   "bytes": 849824,
+   "sha256": "262cc1873ae7515d30da54cf43ceb9bf14e529c98ff8a9b502a9764d74309386",
+   "md5": "71d73af52c58b0677a756461b94addf3"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC05.jpg",
+   "bytes": 621625,
+   "sha256": "78190736b902111f402965eddaa276e6b62e9f88bb5d147a3b5526559e51dd36",
+   "md5": "57fa5e3bfabc37588c0f0aadcf808ba9"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC07.jpg",
+   "bytes": 712101,
+   "sha256": "9140f87b1cf62f3d9f4ca45a6e53fc307185aef1af7219e607d6b7556c556595",
+   "md5": "f99101c757285fc58787c42e6da28818"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC09.jpg",
+   "bytes": 833668,
+   "sha256": "2fd2647c21850c5f60d43ea0b0e0dff227be2beac45a7dadb8deb7b05999de77",
+   "md5": "31e8b384f066f81c2568e117798756f6"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC10.jpg",
+   "bytes": 684869,
+   "sha256": "605dc680b0ed48538e33b991d493070df1212ebbf7d903b1a2e635884bd49fd2",
+   "md5": "1f246f45b1c4d7b743669915266265ff"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC11.jpg",
+   "bytes": 849886,
+   "sha256": "a1af5efb453577a57e3a00e76dbde3790409eac940264d7640aa5bdec090d8ea",
+   "md5": "1b19434700dc076e09a4b4406a4e6524"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC12.jpg",
+   "bytes": 754495,
+   "sha256": "0b85435952572d1b5251fdc684d8116d7a44c28d52e490c32d65330453ab88cf",
+   "md5": "b5bd3ba0ab024bf362a5cd4bbb345306"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC14.jpg",
+   "bytes": 687851,
+   "sha256": "8f8f8bdeb840f7a3de964e209fdfdeb872af2a837be42e87bfe48a7b847c6c41",
+   "md5": "666f963803796650f0cce54dd3ace4dc"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC15.jpg",
+   "bytes": 457174,
+   "sha256": "813f579dcc0fb183b0b72061e1396088ff08f076d0edae5e498bb1584917aebd",
+   "md5": "1ecfbe48f9d806bd862b2916f24bad2e"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC16.jpg",
+   "bytes": 443384,
+   "sha256": "d677680e6c6ffca45ab9eff23bbefc19a95935477600cff1b3ae5d41004438b1",
+   "md5": "5cfa0a9b229ed42e8d0ddd354ff6e1fd"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC17.jpg",
+   "bytes": 811903,
+   "sha256": "d4d0edf49f256b98660413ec8f845539c62e02c0ff50c5a0c8bf599ba0f13c09",
+   "md5": "78ba51e34b193e288b5ce6c9ddb3ac23"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC18.jpg",
+   "bytes": 818236,
+   "sha256": "d0d1a4386c9d0420271dfdebfd506044c374e738d51a27fb9be23b850d37c961",
+   "md5": "5ab239559fda88dbcf3a1d32ac0897eb"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC19.jpg",
+   "bytes": 760599,
+   "sha256": "073ab682c45f6511aa9697973c982fb83ddd8e12ecc9ba4479658fc27d9a7297",
+   "md5": "019431de0fbbfeff2ec8d2ec5cb58bb9"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC20.jpg",
+   "bytes": 554302,
+   "sha256": "7abcda32bc85989a7394986a8fe471506da00ebc065dcadb8fb2946477f49fcb",
+   "md5": "105a5d3bf85c16977230e6e975522c76"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC21.jpg",
+   "bytes": 571042,
+   "sha256": "dc08fbc363eac6488fd91239de9e0c6e747e068ab7455702f3b4586b9e855ff3",
+   "md5": "6afeaed59d12b3210b193ecb668bf153"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC22.jpg",
+   "bytes": 698931,
+   "sha256": "35b1ed711db434005b2a2cb7cf306cf028eab49ee5065afafeddae0be2b40713",
+   "md5": "107cc6644422ff108031ed4ac1739463"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC23.jpg",
+   "bytes": 660045,
+   "sha256": "f9a4f62bf67cf036b730ad199cfc41cd348aba7bbf2ab35afd87078658e0e89c",
+   "md5": "d8701465c7a34081b26dede565ffac91"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC24.jpg",
+   "bytes": 652891,
+   "sha256": "d2ea02cf195186eb6aef2d62cf6ea993821d11e4e7c700fd352f3df6ff00876f",
+   "md5": "63cc9ddb736dc925c26a12bd134f915c"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC25.jpg",
+   "bytes": 446292,
+   "sha256": "a9ebc56fda18293a510f9228012439426a46464430899a2bb3af63e2f5d9cd08",
+   "md5": "62c8b1b605e2548dd3b4a536b45cddb4"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC26.jpg",
+   "bytes": 737209,
+   "sha256": "aa9465a291de0ef2f5fb5e28099fb1b83bf4d4b7e1e81391e29e663193f068bc",
+   "md5": "1a087564fea50abcb54412782c1f34c4"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC27.jpg",
+   "bytes": 516426,
+   "sha256": "404d43d7e065f811c26019101e9b572caf264a8b9a114d8f456c25e012f87e82",
+   "md5": "7bb08517a8bfdc30cbc55449d2501b3a"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC28.jpg",
+   "bytes": 616595,
+   "sha256": "21f951b38bb85c106b0bef66f104ff2c454bce1c50e61ee532cc498a918c9cf5",
+   "md5": "666448fcf488c86a21b74b321648180e"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC29.jpg",
+   "bytes": 633351,
+   "sha256": "29314a3fab67b7aee93362ee7caa67cacf560422d0552af51a072be1fbe728b8",
+   "md5": "6ddc694cfd22e80cdf21aa38613899ea"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC30.jpg",
+   "bytes": 381512,
+   "sha256": "6cb2226745838c40089da185ba01b7d5a1aae6d4bcd38b1b870460df804e2944",
+   "md5": "c7a7696ac837822ea4aef4d9eb9a148e"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC31.jpg",
+   "bytes": 513896,
+   "sha256": "e5520af2f9878ffbe753f0a5e6ddb75857bf7aa2a5f6b8ba325fd36b762afc84",
+   "md5": "543c7d5089b56c2533ada9a0ae989c26"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC32.jpg",
+   "bytes": 598331,
+   "sha256": "4cf24f1a7ccb40570425a445ef03b40fbc0298fee93fae856dd494eae1bc3f61",
+   "md5": "a09c82bd70ec65c350b753c3c22aff56"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC33.jpg",
+   "bytes": 494945,
+   "sha256": "14d72f05ca0cdb85f046ad8d1fda79f545b1c43f69dcf6170d512954d6acb282",
+   "md5": "7b8e46d9b1687135689295b659f05a6e"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC34.jpg",
+   "bytes": 486526,
+   "sha256": "d95e4dc7a463264965cb10bd18ce2e61a3298d49408874b12e99cfcc07ad04c5",
+   "md5": "8b8f944a0b680576ace2969ad25f1621"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC35.jpg",
+   "bytes": 779070,
+   "sha256": "a623b4fe63d62dea84b32aec5a4a2ace8138f66f5223bf255aabedde5f4abde3",
+   "md5": "db757e07833674351382af24b7230490"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC36.jpg",
+   "bytes": 489472,
+   "sha256": "753b79e1601bc65d87040181f7373280467ba5afa5d83e2872b6d97ae9e15fbb",
+   "md5": "c4593dfaa3e8a6a1217c751af9f3698b"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC38.jpg",
+   "bytes": 484621,
+   "sha256": "6eb7136fccc113359f07491887fe8a61439a9095c592d115ea29a764674ce74a",
+   "md5": "aa1063d0decf003640d9208127e1c56e"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC39.jpg",
+   "bytes": 453830,
+   "sha256": "47a00bc43d265f5dad4275ad55d0bbd1864e5db562a797c23e36eb593e1b6c26",
+   "md5": "c953510d9eb6d589fecf34ce8b56c927"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC40.jpg",
+   "bytes": 679692,
+   "sha256": "2c3f0cec0c48d02f7f2e2734437403aa5df41a4f23ec29b7800677f4c5b272e6",
+   "md5": "6652cf385bac0cd7956a8611f2e2f5f0"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC41.jpg",
+   "bytes": 706111,
+   "sha256": "2fffef3f072c3f16ecf72b1b0ba0b4186b48f99542f4a2968992c0600e8505f7",
+   "md5": "ff651ff9ed8f1aafa61da5f8d4ba0a20"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC42.jpg",
+   "bytes": 603593,
+   "sha256": "666c90c9a0b6a7f518afc04779fe65ddd5a9dd2de0e9ba4b4d3f5514ff7b13f0",
+   "md5": "0ea7560bc5273af6b1cfdac8850d3dcf"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC43.jpg",
+   "bytes": 660289,
+   "sha256": "15beb8d4b559fee4bc742aa0ff8651ba7aa832a996798d9234be805d0b4868cd",
+   "md5": "da9113f21880754a619d654d8cea8869"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC44.jpg",
+   "bytes": 714919,
+   "sha256": "a71c6bb91e0e98f37692ba585790b17326d123d76469462aff427368af663ceb",
+   "md5": "3256257c9fd2ab2ad2fbfe9b5e6bd74a"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC45.jpg",
+   "bytes": 668207,
+   "sha256": "aebe94c1f437b37c3c3fca726243486ae200acc8d28780fd8965476f16936298",
+   "md5": "6717de2fd0d179629033c49af209fcf7"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC46.jpg",
+   "bytes": 633885,
+   "sha256": "7e5f84e4c6276a8a1274f4b8dace937e8c27f7013e4eb8b539bebf34c2d173ef",
+   "md5": "216e8b03e59fdb0ed7dd397f5cda32a3"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC47.jpg",
+   "bytes": 602801,
+   "sha256": "4c7d10db0ce057a2cb125228f30d03fcc9927c393bc2073e60d71b66f1e8c5ba",
+   "md5": "1a9235d92607653df5192f56c52dddb2"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC48.jpg",
+   "bytes": 400921,
+   "sha256": "1e973636b8fcf4cbd34168ed63b04f7fb33329a462620af6730e131635b43b1e",
+   "md5": "033365653b044a6d061ba23612635174"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC49.jpg",
+   "bytes": 765232,
+   "sha256": "e0d6cd96a610f007dc6182dd9ab7e121088091a52aa012e501c70939838b1b2b",
+   "md5": "436d23fc7f70504f8c025449813f4069"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC50.jpg",
+   "bytes": 732684,
+   "sha256": "55c65dbabbb1245a958305a7c72427106a25f2e5a0f6f64469ec79798a060706",
+   "md5": "4455d1eeec691dfd2d25c6894443b863"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC51.jpg",
+   "bytes": 612468,
+   "sha256": "f5c7180690bf55334ac216a1484974fd6626686f7e65aca7b318897dc7b375d6",
+   "md5": "8493148e69a9ff93d6b76237405e1a3e"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC52.jpg",
+   "bytes": 454508,
+   "sha256": "eca242a3db0ebeb71a4e511111e6ef130522b4a4c2b973365e1e449208b9a15d",
+   "md5": "9ed61d6c9fbe0c589546d83267f5667a"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC53.jpg",
+   "bytes": 588150,
+   "sha256": "3d52cca932e65d9045aca613f7561f3f0eedd1e287fa739e7373e5ab08b9faee",
+   "md5": "959f17e014e383fe6857e36d762c4710"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC54.jpg",
+   "bytes": 432277,
+   "sha256": "8e8bc77a5e85fdc988fda381ddff9499f301f3514c9f1ad4df819d47c63ffd9e",
+   "md5": "b2778af2b88aa8fc4eab953b8705d572"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC55.jpg",
+   "bytes": 479648,
+   "sha256": "d60b4a2a106f80dac2d9b0215793aa161b92f9d8d7eb494bac511ad44dc3002e",
+   "md5": "38bce3a037ddaa5d3f224680537b5d9e"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC56.jpg",
+   "bytes": 633129,
+   "sha256": "30974919613aafb70fa6984e0708604a4667b157c7f64fcb21299d3c15e9bb60",
+   "md5": "063a9c8f9734895501deddd1de386e85"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC57.jpg",
+   "bytes": 774677,
+   "sha256": "0d50390be8114393af759d2da26dcae8b7f4413084a6f93d9dda6f5f59027179",
+   "md5": "acabe5a66da09364fded7e58b5b957ae"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC58.jpg",
+   "bytes": 586468,
+   "sha256": "0f99e4fd3ca37a4ca1b80a138146f71061e7fdd05a5bf187526bc39ace99ebc6",
+   "md5": "4a71d942b5ff467fffbe1c033f1fcc97"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC59.jpg",
+   "bytes": 826402,
+   "sha256": "d935666593ca3d86fc63188a4f080e9232f38b15206266164db83f831f166872",
+   "md5": "fd1ba1b071de7c6148b85760e8ffe82e"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC60.jpg",
+   "bytes": 795529,
+   "sha256": "b3580958b333a39e915145a2b021a16c1726bae98da0c6d9693bfc7eb6a6250f",
+   "md5": "5ac7122807293dbef41dcc3e9a978a07"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC61.jpg",
+   "bytes": 593109,
+   "sha256": "c248c61eddf730dbcf071807f0eb27167a7a506a7f8fbdbfbf439d3320cb9dea",
+   "md5": "3d16a51c371cb34cc44cb2c31ad75671"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC62.jpg",
+   "bytes": 728587,
+   "sha256": "622964251a7ffb85fe82dd894b2e92ca204a28fa21ed723e745295198ac2f063",
+   "md5": "1a0a7f52a92f978f523a22d08e00ca70"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC63.jpg",
+   "bytes": 582382,
+   "sha256": "4986ce8863c116e1374b19bc7a71681e3ae5c30d99336fa0fb287245b98f708a",
+   "md5": "5a547f9dd4f207da4f358179968a8d06"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC64.jpg",
+   "bytes": 339857,
+   "sha256": "251e5d51c026925e221a690285eee483113d20f987b07fc7378368215d6ab209",
+   "md5": "17df0c802cae642598759565d1bdb07b"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC65.jpg",
+   "bytes": 645333,
+   "sha256": "a534c35221bd5df940a7cf7592a95babe68b048ad7e76c8846414e9e46d284e9",
+   "md5": "e24e688c36740e4660bfcb9f1ec48d6f"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC66.jpg",
+   "bytes": 599671,
+   "sha256": "5ff0e6f6b554850e472ad115ddfb930d165892426fb871ab06c0c961eb7de57f",
+   "md5": "f915c053285e2339ae354e861c371f05"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC67.jpg",
+   "bytes": 829058,
+   "sha256": "79c7352379b47844e64d8c036717ce7004dc764fc38d2258d11bb85dd050534b",
+   "md5": "d13052d055b863b39357b1dc264b8894"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC68.jpg",
+   "bytes": 603626,
+   "sha256": "4c64349b02c2d15b701d547d863d4fd2ea2dd622ee128bff27fd63ece5100546",
+   "md5": "c06b02823d32d982b08a18391a5bc71f"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC69.jpg",
+   "bytes": 538864,
+   "sha256": "45b704efcb59900dfa77aa4c27e495b3a346a12e50c9574c02fd1296edc8042c",
+   "md5": "3feb8e37c85b773f648673fa5c1762aa"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC70.jpg",
+   "bytes": 383708,
+   "sha256": "8f960f9d6bea2fefdc8dc70941a3e60fae34af150982b5e6fbbcfda7eb212b80",
+   "md5": "f737f8c7db1d7cfc82d2321a6c791b8a"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC71.jpg",
+   "bytes": 616891,
+   "sha256": "f82f7bb88f8a5f84dafbdc46cc1f1413758de222a9631d7765f867051012afe5",
+   "md5": "0a5671045f4e4555cc9016f787dba023"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC72.jpg",
+   "bytes": 771677,
+   "sha256": "31b33c803da002f517d0828ff4b674515dad48843805133d4183f43bfc834879",
+   "md5": "c83353ab7d815cb977b8b5a6c37dce9e"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC73.jpg",
+   "bytes": 511176,
+   "sha256": "44aeec469908746338ae9bad076ab349ae16891f832dfa1ad557db624b3716c5",
+   "md5": "2b11a3a27be1dcae39b9338f77155084"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC74.jpg",
+   "bytes": 530731,
+   "sha256": "4b3accb44f8f6c9e96dfb743202853530b290702364d5d1a78772b94201fe214",
+   "md5": "918043c99928ad9d2c303ab0e82994b4"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC75.jpg",
+   "bytes": 589558,
+   "sha256": "353c260cdb482a09d10fa50265e4285d08d00093743553d0e56b5d2156407844",
+   "md5": "6d887868ec58b1d320b38486b047dbd4"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC76.jpg",
+   "bytes": 592108,
+   "sha256": "510ddaf9728cd2d1111bab5010b438bc203b4aa24ed22a267c818ff4a992d3cd",
+   "md5": "079abeefdbe3869b85305eb93a3cdfa3"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC77.jpg",
+   "bytes": 341646,
+   "sha256": "10ff06ad81122bc7566d41d505121ead38d4a2ae28c2efd952d9040cf50a656d",
+   "md5": "295fba8de01ae7f02235bccfffa89ef5"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC79.jpg",
+   "bytes": 626768,
+   "sha256": "71600bdc2edc49522e2812cfb295da0dff13aa91501cc14afa59aaf1d42c85e2",
+   "md5": "79007a3983245a1f576c68d9c9153da6"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC80.jpg",
+   "bytes": 707715,
+   "sha256": "7c8533e2af5d04d1df1b1196568e2acfd3ab7b84945126f9d4542874a71e0751",
+   "md5": "e95fe9811c7998f9a9f0e60554d3956c"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC81.jpg",
+   "bytes": 528310,
+   "sha256": "f14715a08dfea324e113a091969d37f2cbed40ff17d35d986f00641d5c494d21",
+   "md5": "df4979e72ed342c642424c6a4e87e12d"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC82.jpg",
+   "bytes": 546291,
+   "sha256": "b040c89796c45c977c2526823125cb34f150bf38d152975af8c58fe18d8ad813",
+   "md5": "21339036fe28691a38e613d27de4d95b"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC83.jpg",
+   "bytes": 680563,
+   "sha256": "67137d5dd96abf3a1c54ffaf476c1af3c273fc62553172f92f397ccea408c295",
+   "md5": "f66aa8409c0d7c5fd45de936a6ff5841"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC84.jpg",
+   "bytes": 326822,
+   "sha256": "3a7cf2cd0376b6f1123e8c33c6521fe00e3359ef82e02a763a0e73454f5338d8",
+   "md5": "46c4aff0b34acec0d11aee4dbaecfb63"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC85.jpg",
+   "bytes": 546642,
+   "sha256": "50bbfe5838c1ada81049df61e7642d2ab564d7479a81d765d88cb68d35f92a7b",
+   "md5": "2d64911a4838af8e57fd92bfce325622"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC86.jpg",
+   "bytes": 412962,
+   "sha256": "3bad14a188b801023eb39151b9a351a55f4d337c52d443419a99c9fbbb9dbbeb",
+   "md5": "1cde59dc699220e5e8e87adf50214e96"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC87.jpg",
+   "bytes": 446018,
+   "sha256": "425785b5038b6d55b004ea62385d7bb67f5f1716400f1074a7c69bd1baac1233",
+   "md5": "82604a0bb2814efd3637c4d8dd3f87b8"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC88.jpg",
+   "bytes": 327095,
+   "sha256": "2217d9c9f57bc4de38aa419a0dbdaded10ceec0b33737715213836ddb39eb98c",
+   "md5": "0c42fe06e76bfb6881b5e2daf99d6d8f"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC89.jpg",
+   "bytes": 872899,
+   "sha256": "898718d50cf176848f2d44e2d6d4502882158df9a695bf71a30649418a25c287",
+   "md5": "4b9edb7e132794b25d3f3a7b9bcd8fad"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC90.jpg",
+   "bytes": 458649,
+   "sha256": "608ce4dab6c222bf0879beba2e18257f2bcdbcc4de62218d22c604b21d2ba306",
+   "md5": "055d5af5bab44299a665cd941fb53232"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC91.jpg",
+   "bytes": 729199,
+   "sha256": "208080428d775a5abd7fb463f64bcf5966d315a1be886bd3932a490da6203518",
+   "md5": "9ad5bb656d754de2311540e7eff537f2"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC92.jpg",
+   "bytes": 806427,
+   "sha256": "c961457efb6d9d057ef9a45ecb843d0b4dd90b20a40187304954642db94e3a44",
+   "md5": "4e5258a92b320c316b519b618c95b08a"
+  },
+  {
+   "path": "03-INSET-BADGE-94/LH-VI-INSET-35-SC93.jpg",
+   "bytes": 650505,
+   "sha256": "bfce493ed2c7937c11c3bf645be5f98fbee8f41d5c28a80caf4f37539ccc3730",
+   "md5": "e88a47302f3fe743b80f8503782965b4"
+  },
+  {
+   "path": "04-CONTACT-SHEET/LH-VI-HINH-34-contact-mau-doc-SC01-08.jpg",
+   "bytes": 717181,
+   "sha256": "28b169917ee8d5b7aba9bb0a8e79700d77863af3dcdf93c02f9f99e0e17ff654",
+   "md5": "f112ef6c4e6278d7ade575e3b194ef75"
+  },
+  {
+   "path": "04-CONTACT-SHEET/LH-VI-HINH-34-contact-mau-ngang-SC01-08.jpg",
+   "bytes": 731040,
+   "sha256": "9df8ea1df6bd29194f69da5a028d5a11ac5391a0b43a3a3abc43b537d889fd23",
+   "md5": "fadaa82c8ad6ce7369eb5d49a176329b"
+  },
+  {
+   "path": "04-CONTACT-SHEET/LH-VI-HINH-34-contact-toan-tap-doc-01-24.jpg",
+   "bytes": 479045,
+   "sha256": "8c4a6a810334bced65a186f4fffd9e3e6eea5a1c47c0d97228869cf9c3e517ef",
+   "md5": "92deb98c2a8cc2b6ecf7e2098098eaf5"
+  },
+  {
+   "path": "04-CONTACT-SHEET/LH-VI-HINH-34-contact-toan-tap-doc-25-48.jpg",
+   "bytes": 413765,
+   "sha256": "c42bbb884ad48bff96b3a64d2fa81e87d24e395732cf8645447d6a0a99d1f1dc",
+   "md5": "b575ab82895a301aba3477f8d23bf702"
+  },
+  {
+   "path": "04-CONTACT-SHEET/LH-VI-HINH-34-contact-toan-tap-doc-49-72.jpg",
+   "bytes": 422947,
+   "sha256": "81e1008ee6bf810505930edb152ba032168bdabde42dd7b88c2cf78d21c44b4d",
+   "md5": "29d8a6116f574f8f69afa248c0be0892"
+  },
+  {
+   "path": "04-CONTACT-SHEET/LH-VI-HINH-34-contact-toan-tap-doc-73-94.jpg",
+   "bytes": 388808,
+   "sha256": "edea7dc15aacf825e133930f6e615d47c51b5388c38a7b8f59164a8db98b6c70",
+   "md5": "5f6ab637dbce24b0c88185fe30f5bc7e"
+  },
+  {
+   "path": "04-CONTACT-SHEET/LH-VI-HINH-34-contact-toan-tap-ngang-01-24.jpg",
+   "bytes": 485181,
+   "sha256": "4451f9eca7abae0feb3849ee2e69ce19378ceda270c6380d30120d2b9e451215",
+   "md5": "e81289960727a06c734db6fbd8e14e11"
+  },
+  {
+   "path": "04-CONTACT-SHEET/LH-VI-HINH-34-contact-toan-tap-ngang-25-48.jpg",
+   "bytes": 427064,
+   "sha256": "a46981e3014155c93fd556277f88280329b8219568af2ac0e66aa04bf7a75aae",
+   "md5": "13240f4fee19311ea148cacbd24bc7d0"
+  },
+  {
+   "path": "04-CONTACT-SHEET/LH-VI-HINH-34-contact-toan-tap-ngang-49-72.jpg",
+   "bytes": 442392,
+   "sha256": "26147e9e812a08e0b959c775bce1d54b5fe8346a2fc8d08ee0507afe4aa5e527",
+   "md5": "4d8f087d3ab5d2109223066cf9a8c013"
+  },
+  {
+   "path": "04-CONTACT-SHEET/LH-VI-HINH-34-contact-toan-tap-ngang-73-94.jpg",
+   "bytes": 395930,
+   "sha256": "febb174b845bbbd90d2a1210f35268094392c9938bd703024735f7c6dcd47cfd",
+   "md5": "1a946a0008c62f190c576cd1bcac6b99"
+  },
+  {
+   "path": "04-CONTACT-SHEET/LH-VI-INSET-35-contact-1.jpg",
+   "bytes": 985876,
+   "sha256": "9264047f79018822305366fe8dae641419dcc20166876e68fc38742d565b8a32",
+   "md5": "82069912f907d8b166ef2f893a32a498"
+  },
+  {
+   "path": "04-CONTACT-SHEET/LH-VI-INSET-35-contact-2.jpg",
+   "bytes": 869675,
+   "sha256": "818579543cb0569fbce643c7dcc69b70b1fd1baece8aeeddaef0f9f0c2452105",
+   "md5": "0c5cc8232e640e26be6f41199a8cf1fd"
+  },
+  {
+   "path": "04-CONTACT-SHEET/LH-VI-INSET-35-contact-3.jpg",
+   "bytes": 880044,
+   "sha256": "825b47534c4c036f2fb02a730283afced484389305cda90385fca80034745253",
+   "md5": "6675948b0d3e9860e9d73b9bfc57d792"
+  },
+  {
+   "path": "04-CONTACT-SHEET/LH-VI-INSET-35-contact-4.jpg",
+   "bytes": 486421,
+   "sha256": "bb1f37ed75a7000333d28f4437dd10a7562e5b705f1fc0b63d0ea47007d7136b",
+   "md5": "35a78b1de930e187a31f0a27988d42c0"
+  }
+ ]
+}
