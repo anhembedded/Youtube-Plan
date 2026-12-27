@@ -2,9 +2,9 @@
 
 - **Video:** Làm Đĩ (`lam-di-vu-trong-phung`), bản dài `16:9`, tiếng Việt (`AMN-16`)
 - **Ngày lập:** `2026-12-27` (đồng bộ `1:1` theo [05_SCRIPT.md](05_SCRIPT.md) bản khóa [SCRIPT-LOCK-2026-12-27.md](SCRIPT-LOCK-2026-12-27.md))
-- **Trạng thái:** 🟡 **Đang chạy batch gen toàn bộ `SC-03..SC-20` theo lệnh Owner (`2026-12-27`): ĐÃ XONG `SC-01 + SC-02` (`69/790` WAV, `07:12.54` VO sau `NGƯỜI DẪN` `90%`)** · Còn **`721` câu (`SC-03..SC-20`, sau khi tách `T348.02` + thêm Epilogue `43,1 s` `0` giọng)** · Số dư `vibi.pro` trước batch: **`123,959` credits** *(đã khóa `13/13` giọng · **`stability=0.50`** · riêng `NGƯỜI DẪN` tốc độ **`90%`**)*
+- **Trạng thái:** 🟢 **Đã gen xong `790/790` WAV (`SC-01..SC-20`, `01:45:31.00` VO sau `NGƯỜI DẪN` `90%`, `532.6 MiB`, max `2.18 MiB < 50 MiB`) — chờ Owner nghe kiểm `1×`!** · Số dư `vibi.pro`: **`29,088` credits** *(đã khóa `13/13` giọng · **`stability=0.50`** · **`similarity_boost=0.78`** · **`language_code="vi"`** · riêng `NGƯỜI DẪN` hậu kỳ `atempo=0.90`)*
 - **Quy mô thật (đo trực tiếp từ `05_SCRIPT.md`):** **`21` tiêu đề cảnh** (`01–20` + `03.01 Nhà nứt` + `Epilogue 43,1 s` không lời) · **`790` câu `T`** (`0` block `[HÌNH/ÂM]` đưa vào TTS) · *(số từ/ký tự chi tiết sẽ cập nhật cùng `manifest.json` sau khi batch xong)* · **`561.30 s` nghỉ khóa**
-- **Thời lượng dự phóng:** **`~150.9` phút** @`150 wpm` · **`~120.9` phút** theo tốc độ thực đo batch `348T` trước (`190,4 wpm`, `Ngoc Ngan`)
+- **Thời lượng thực đo (`durations.json`):** **`01:45:31.00` (`6,331.004 s`) VO** · cộng **`561.30 s` nghỉ khóa** + **`452.0 s` (`95` block `GIỮ HÌNH`)** + **`43.1 s` Epilogue** ≈ **`02:03:07` (`123.1` phút, chưa tính `22` block `[HÌNH/ÂM]` không ghi giây)**.
 - **Audio Tags dùng:** chuckles, confident, confused, conversational, curious, dryly, excited, measured, mischievously, sad, sarcastic, sober, surprised, thoughtful, warmly
 - **Tag ghép mô tả mới (đã test `audition-vibi-2026-12-27/` · Owner duyệt `12/13` vai đầu):** `[calm, guarded]` (`21` câu), `[cold, restrained]` (`39` lượt / `37` câu), `[restrained, weary]` (`49` câu)
 - **Thống kê tag:** **`429/790` câu = `54.3%`** · **`212` câu đa tag (chuyển tông giữa dòng)** · **`670` lượt tag** · **`0` tag bị cấm (`BANNED_TAGS`)** · **`0` vi phạm `[NO-HUMOR ZONE]`** · **`[sad]` tiết chế tối đa (`5` câu cao trào thật sự)**
@@ -4151,11 +4151,12 @@ Một hành động của Kim? Hay một lời hứa của Tân? Và nếu ngoà
 | :--- | :---: | :---: | :---: | :---: | :--- |
 | Audition `13` vai (`audition-vibi-2026-12-27/`) | 13 | 1,402 | 01:11.76 | **12/13 PASS** | `CHA HUYỀN` đổi sang `Dzung's Voice` (`6CUMYTmKhmikEDVFh7wp`) |
 | **`SC-01`** (`T001–T012.01`) | 40 | *(gộp bên dưới)* | `213.431 s` (`03:33.43`) | **Đã gen (`2026-12-27`)** | `T001` → `NGƯỜI DẪN`; `T001.01.01` bỏ *"Ngập ánh đèn đỏ."*, gen lại `0.50` + `atempo=0.90` |
-| **`SC-02`** (`T012.902–T025.02`) | 29 | *(tổng `SC-01+02`: **7,232** + thử `T012` `0.50`: **188**)* | `219.105 s` (`03:39.11`) | **Đã gen (`2026-12-27`)** | Chờ Owner nghe duyệt `1×` |
-| **Còn lại `SC-03..SC-20`** | **720** | **94,779** *(ước tính 1:1)* | Chưa đo | **Tạm dừng theo lệnh Owner** | Dùng **`--stability 0.50`** + hậu kỳ `atempo=0.90` riêng `NGƯỜI DẪN` · Số dư `vibi.pro`: **`123,959` credits** (dư ~`29,180`) |
-| **Tổng đã gen `SC-01+02`** | **69/789** | **7,232** | **`432.536 s` (`07:12.54`)** | — | Lưu tại `long/vi/voice/locked-2026-12-27/` + `manifest.json` + `durations.json` |
+| **`SC-02`** (`T012.902–T025.02`) | 29 | *(tổng `SC-01+02`: **7,232** + thử `T012` `0.50`: **188**)* | `219.105 s` (`03:39.11`) | **Đã gen (`2026-12-27`)** | Đã nghe mẫu `T012` (`0.50` + `90%`) |
+| **`SC-03..SC-20`** (`T025.902–T348.02`) | **721** | **94,871** *(thực trừ `123,959 → 29,088`)* | **`5,898.468 s` (`01:38:18.47`)** | **✅ Đã gen xong (`2026-12-27`)** | `576` clip `NGƯỜI DẪN` mới đã áp `atempo=0.90`; `0` lỗi, `0` file `< 10 KB` |
+| **Tổng cộng `SC-01..SC-20`** | **790/790** | **~103,693** *(gồm audition + thử)* | **`6,331.004 s` (`01:45:31.00`)** | **✅ Đủ 790/790 WAV** | `long/vi/voice/locked-2026-12-27/` (`532.6 MiB`, max `2.18 MiB`) + `manifest.json` (`101,978` ký tự) + `durations.json` |
 
-- **Điểm tiếp tục (Resume):** chạy `gen_elevenlabs_tts.py --provider vibi --stability 0.50` cho **`SC-03..SC-20`** (`720` câu từ `T025.902` tới `T348.01`) rồi áp `atempo=0.90` **chỉ** cho các file `NGƯỜI DẪN` mới tạo — script tự bỏ qua `69` file `SC-01+02` đã có sẵn (không tốn lại credit).
+- **Thời lượng đo thật từng cảnh (`durations.json`, VO thuần sau `NGƯỜI DẪN` `90%`):** `SC-01` `03:33.43` · `SC-02` `03:39.11` · `SC-03` `03:31.49` · `SC-03.01` `02:51.06` · `SC-04` `03:50.72` · `SC-05` `04:49.37` · `SC-06` `07:22.30` · `SC-07` `04:06.52` · `SC-08` `08:02.15` · `SC-09` `04:42.11` · `SC-10` `10:53.89` · `SC-11` `10:48.85` · `SC-12` `06:44.29` · `SC-13` `11:00.09` · `SC-14` `06:09.28` · `SC-15` `05:14.19` · `SC-16` `02:02.59` · `SC-17` `01:22.67` · `SC-18` `01:34.00` · `SC-19` `01:47.69` · `SC-20` `01:25.22`. **Dự phóng cả phim** (cộng `561.30 s` nghỉ + `452.0 s` `95 GIỮ HÌNH` + `43.1 s` Epilogue): **`02:03:07` (`~123.1` phút)**.
+- **Số dư `vibi.pro` còn lại:** **`29,088` credits** (`GET /v1/auth/me`). **Chờ Owner nghe kiểm `1×`** các đoạn chuyển tông, vai mới (`CHỦ KÊNH`, `NGÂN`, `GIÁO SƯ KHIÊU VŨ`), `CHA HUYỀN` (`Dzung's Voice`), `HUYỀN` (`Linh`) và câu dài/ngoại ngữ trước khi retime `06`/`06b` & build timeline.
 
 | Kiểm mục | Công cụ / Phương pháp | Trạng thái | Ghi chú |
 | :--- | :--- | :--- | :--- |

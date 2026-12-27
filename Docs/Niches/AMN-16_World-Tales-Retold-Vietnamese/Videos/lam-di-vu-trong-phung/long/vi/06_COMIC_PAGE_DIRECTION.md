@@ -105,6 +105,54 @@
 | **`EPILOGUE`** | Lật ngược một khuôn mặt | *(không lời)* | 0 | 0 | — | **10 mốc** | — | `43,1 s` (`BGM-38` + `SFX-80..85`) |
 | **TỔNG** | **`21` cảnh + `Epilogue`** | — | **790** | **117** | **+49** | **166 + 10** | **4.8** | **0 cảnh thưa 1 khung tĩnh** |
 
+### 2b. Kiểm toán mật độ `s/KF` thực đo từ `durations.json` (`locked-2026-12-27`)
+
+> **Ngưỡng cảnh báo:** **`> 20 s/KF`** (VO thuần) = cảnh quá thưa ảnh gốc, cần chia tiếp **Tầng 2 (`SUB`: `NEW_IMG` / `EDIT_FROM_KF` / `VIDKIT_REFRAME` / `HOLD`)** ở nhịp `3–5 s`. Toàn phim `7,388.4 s` (`123.1` phút gồm nghỉ + `95 GIỮ HÌNH` + `Epilogue 43,1 s`).
+
+| Cảnh | VO đo thật (`s`) | `MASTER_KF` | `s/KF` (VO) | Trạng thái | Ước nhịp `@4 s` |
+| :--- | ---: | ---: | ---: | :--- | ---: |
+| `SC-01` | 213.4 | 12 | **17.8** | ✅ Đạt sàn mở rộng | 53 |
+| `SC-02` | 219.1 | 10 | **21.9** | ⚠️ **Quá thưa (`> 20 s`)** | 55 |
+| `SC-03` | 211.5 | 8 | **26.4** | ⚠️ **Quá thưa (`> 20 s`)** | 53 |
+| `SC-03.01` | 171.1 | 6 | **28.5** | ⚠️ **Quá thưa (`> 20 s`)** | 43 |
+| `SC-04` | 230.7 | 6 | **38.5** | ⚠️ **Quá thưa (`> 20 s`)** | 58 |
+| `SC-05` | 289.4 | 7 | **41.3** | ⚠️ **Quá thưa (`> 20 s`)** | 72 |
+| `SC-06` | 442.3 | 9 | **49.1** | ⚠️ **Quá thưa (`> 20 s`)** | 111 |
+| `SC-07` | 246.5 | 5 | **49.3** | ⚠️ **Quá thưa (`> 20 s`)** | 62 |
+| `SC-08` | 482.2 | 14 | **34.4** | ⚠️ **Quá thưa (`> 20 s`)** | 121 |
+| `SC-09` | 282.1 | 6 | **47.0** | ⚠️ **Quá thưa (`> 20 s`)** | 71 |
+| `SC-10` | 653.9 | 12 | **54.5** | ⚠️ **Quá thưa (`> 20 s`)** | 163 |
+| `SC-11` | 648.8 | 10 | **64.9** | ⚠️ **Quá thưa (`> 20 s`)** | 162 |
+| `SC-12` | 404.3 | 8 | **50.5** | ⚠️ **Quá thưa (`> 20 s`)** | 101 |
+| `SC-13` | 660.1 | 12 | **55.0** | ⚠️ **Quá thưa (`> 20 s`)** | 165 |
+| `SC-14` | 369.3 | 9 | **41.0** | ⚠️ **Quá thưa (`> 20 s`)** | 92 |
+| `SC-15` | 314.2 | 9 | **34.9** | ⚠️ **Quá thưa (`> 20 s`)** | 79 |
+| `SC-16` | 122.6 | 5 | **24.5** | ⚠️ **Quá thưa (`> 20 s`)** | 31 |
+| `SC-17` | 82.7 | 4 | **20.7** | ⚠️ **Quá thưa (`> 20 s`)** | 21 |
+| `SC-18` | 94.0 | 4 | **23.5** | ⚠️ **Quá thưa (`> 20 s`)** | 24 |
+| `SC-19` | 107.7 | 5 | **21.5** | ⚠️ **Quá thưa (`> 20 s`)** | 27 |
+| `SC-20` | 85.2 | 5 | **17.0** | ✅ Đạt sàn mở rộng | 21 |
+
+### 2c. Danh sách `Hero 2.5D` chọn lọc toàn phim (Tầng 3 — **không** rải đại trà)
+
+| # | Shot | Cảnh / Mốc | Giây dự kiến | Lớp tách (`bg / subject / fg`) | Hướng parallax & Lưu ý QC |
+| ---: | :--- | :--- | ---: | :--- | :--- |
+| 1 | `SC-01-KF01a` | Mở cửa đèn đỏ | `4,0 s` | `bg`: phòng đỏ · `sub`: Huyền · `fg`: khung cửa/vai Quý | Push-in nhẹ; QC viền tóc & khung cửa |
+| 2 | `SC-01-KF06a` | Cửa mở bóng đổ | `6,0 s` | `bg`: hành lang tối · `sub`: Huyền · `fg`: mép cửa/ly | Reveal chậm; cấm ghost mép tay |
+| 3 | `SC-02-KF01` | Sân trường nắng sáng | `4,0 s` | `bg`: lớp học · `sub`: Huyền áo trắng · `fg`: tán lá mờ | Drift ngang dịu; dust nhẹ ngoài mặt |
+| 4 | `SC-03-KF01` | Quần trắng cắt phòng cha | `4,0 s` | `bg`: phòng khách gỗ · `sub`: Huyền · `fg`: cạnh bàn/báo | Push-in ngắn; khóa màu trắng sạch |
+| 5 | `SC-05-KF01` | Lá thư giữa bàn trưa | `5,0 s` | `bg`: cửa sổ nắng · `sub`: Huyền & Lưu · `fg`: phong bì | Drift ngang chậm; tách mặt khỏi bụi nắng |
+| 6 | `SC-07-KF01` | Đêm trăng ngoài ngưỡng | `5,0 s` | `bg`: sân gạch trăng · `sub`: Lưu ôm sách · `fg`: song cửa | Hold vi mô; không halo xanh quanh tóc |
+| 7 | `SC-08-KF12` | Sau cửa cạnh gấm đỏ | `6,0 s` | `bg`: gấm đỏ treo · `sub`: Huyền ngồi bệt · `fg`: khe cửa | Quiet-hold `≤ 1.04`; **0 particle** |
+| 8 | `SC-09-KF01` | Cô dâu giữa tiệc cưới | `6,0 s` | `bg`: sảnh khách mờ · `sub`: Huyền · `fg`: ly/hoa mờ | Push-in chậm; không pose album |
+| 9 | `SC-11-KF01` | Đồi cỏ Tam Thanh | `8,0 s` | `bg`: thung lũng núi · `sub`: xe/Huyền · `fg`: cỏ/khăn | Drift thoáng gió núi; QC mép tóc bay |
+| 10 | `SC-13-KF12` | Ga Sài Gòn xa lạ | `4,5 s` | `bg`: phố rộng · `sub`: Huyền ôm va ly · `fg`: khách lướt | Pull-back chậm; tách bóng người mờ |
+| 11 | `SC-15-KF09` | Ngã ba 2 cửa không gõ | `4,5 s` | `bg`: phố chiều tắt nắng · `sub`: Huyền · `fg`: cột đèn | Pull-back cô độc; QC viền áo măng tô |
+| 12 | `SC-20-KF01` | Bình minh tắt đèn đỏ | `4,5 s` | `bg`: phố sớm Hà Nội · `sub`: cửa sổ · `fg`: rèm/vở | Quiet-hold sáng trong; dust cực nhẹ |
+| +5 | `END-01,03,05,07,09` | Epilogue `5` chân dung | `31,5 s` | `bg`: bối cảnh thời kỳ · `sub`: chân dung căn mắt · `fg`: bokeh/lá | Parallax ngược 2 lớp; không gen lại mặt |
+
+> **Tổng `Hero 2.5D` toàn phim:** **`12` hero shots chính (`60,5 s`) + `5` chân dung Epilogue (`31,5 s`) = `92,0 s`**, chiếm `~1,25%` thời lượng — đúng chuẩn chọn lọc, giữ hiệu năng render và kiểm soát tuyệt đối mask/halo.
+
 ## 3. Đạo diễn chi tiết từng cảnh (`SC-01..SC-20`)
 
 ### `SC-01` — Mở khung — gặp lại (`T001–T012.01` · `40` câu · `12` KF)
@@ -127,6 +175,71 @@
 | `SC-01-KF10` | `H/A L115` | `T011.901` | 4 s | **MS** · `profile-drift` · neo: Tay Huyền rời bìa nhật ký · *dissolve 0.35s* | **Gốc:** Cô trở ra, ngồi xuống chiếc ghế trống, đặt cuốn nhật ký sờn gáy lên bàn trước mặt người kể. Tay cô rời bìa sách rất chậm. Quý vẫn đứng, nhìn cuốn nhật ký rồi nhìn cô **Đạo diễn:** Vật chứng trung tâm bàn; Quý đứng lệch hậu cảnh mờ, quyền kể đổi chủ. | AMB: room tone, tiếng hát rất xa qua vách · FOLEY: ghế dịch nhẹ, nhật ký trượt trên mặt bàn, trang giấy sột soạt |
 | `SC-01-KF11` | `H/A L120` | `T011.01` | 3 s | **MS** · `quiet-hold` · neo: Ánh nhìn Huyền qua quyển vở · *dissolve 0.35s* | **Gốc:** Huyền nhìn thẳng vào người kể, rồi quay sang Quý. Không ai trả lời. Cuốn nhật ký nằm giữa bàn, dưới ánh đèn đỏ **Đạo diễn:** Ba điểm mắt tạo tam giác tĩnh; không ai cử động, để ánh đèn đỏ đè lên gáy vở. | AMB: room tone, tiếng hát rất xa qua vách · LẶNG: giữ ánh nhìn của Huyền |
 | `SC-01-KF12` | `H/A L125` | `T012` | 4 s | **CU** · `macro-push` · neo: Sợi chỉ gáy & trang đầu · *dissolve 0.55s (J-cut trống trường)* | **Gốc:** Cận bìa nhật ký sờn, sợi chỉ buộc gáy và bàn tay người kể mở trang đầu. Màu sắc trở lại theo tiếng lật trang vở; trang giấy trắng hòa thành sân trường, tiếng trống trường vào J-cut **Đạo diễn:** Macro vật chứng (zoom ≤ 1.12); trang giấy trắng mở sáng hòa sang sân trường `SC-02`. | AMB: room tone phòng đèn đỏ chuyển sang sân trường, ve kêu, học trò xa · FOLEY: bìa sách mở, trang giấy lật, trống trường gõ xa |
+
+
+#### Pilot phân rã 3 tầng cho `SC-01` (`289,18 s` đo thật từ `durations.json` → `56` nhịp, TB **`5,16 s`/nhịp**)
+
+- **Tổng hợp asset `SC-01`:** **`12` `MASTER_KF`** + **`12` `NEW_IMG`** + **`12` `EDIT_FROM_KF`** = **`36` ảnh cần tạo** · **`17` `VIDKIT_REFRAME` + `3` `HOLD`** = **`20` nhịp không tốn gen** · **`Hero 2.5D`:** `2` shot (`10,0 s`: `KF01a`, `KF06a`).
+- **Quy tắc duyệt trước khi nhân rộng:** Owner duyệt cách chia 3 tầng ở mẫu `SC-01` này trước, rồi mới mở rộng tương tự cho `SC-02..SC-20` (ưu tiên `SC-11`, `SC-13`, `SC-10`, `SC-12`, `SC-07`, `SC-06`, `SC-09` đều `> 45 s/KF`).
+
+| Nhịp (`SUB`) | Mốc (`s`) | Dài (`s`) | Neo `T-ID` / `H/A` | Tầng / Nguồn | `2.5D` | Camera / Zoom trần | Chỉ đạo ngắn (chống minh họa literal) |
+| :--- | :---: | ---: | :--- | :--- | :---: | :--- | :--- |
+| `SC01-KF01a` | `0.0–4.0` | 4.0 | `H/A L22` | `MASTER_KF` | 2.5D | WS · `establishing-push` (1.05) | Mở cửa đèn đỏ tràn gạch; Huyền đứng sâu, vai Quý tiền cảnh mờ. |
+| `SC01-KF01b` | `4.0–7.1` | 3.1 | `T001` | `VIDKIT_REFRAME` | — | MS · `quiet-hold` (1.04) | Neo mắt Huyền khi vang câu mở *'Đừng kết tội em…'*; bỏ phụ đề đáy. |
+| `SC01-KF01c` | `7.1–10.2` | 3.1 | `T001.01` | `VIDKIT_REFRAME` | — | MS · `profile-drift` (±0.02) | Trôi nhẹ về phía Quý sững ở mép tối khung cửa. |
+| `SC01-KF01d` | `10.2–15.2` | 5.0 | `T001.01.01` | `EDIT_FROM_KF` | — | MCU · `profile-drift` (1.04) | Chỉnh nhấn ánh đỏ trên áo dài ôm eo và son đỏ (mặt mịn matte, cấm hở). |
+| `SC01-KF01e` | `15.2–21.9` | 6.7 | `T001.01.02` | `NEW_IMG` | — | CU/MS · `macro-push` (1.08) | Chớp góc thấp: chiếc mũ phớt rơi chạm gạch ướt cạnh mũi giày Quý đứng im. |
+| `SC01-KF02a` | `21.9–26.6` | 4.7 | `T002` | `NEW_IMG` | — | CU · `macro-push` (1.10) | Quyển vở cũ sờn mép nằm trên bàn dưới ánh đèn đỏ ấm. |
+| `SC01-KF02b` | `26.6–33.2` | 6.6 | `T002.01` | `EDIT_FROM_KF` | — | MS · `profile-drift` (1.03) | Lùi ra thấy hai bóng đàn ông lặng sau bàn, quyển vở chắn giữa. |
+| `SC01-KF02c` | `33.2–36.8` | 3.6 | `T002.02` | `VIDKIT_REFRAME` | — | MS · `quiet-hold` (1.03) | Giữ nét nghiêng Huyền đối diện bóng Quý trước cú cắt gọi tên. |
+| `SC01-KF03a` | `36.8–38.0` | 1.2 | `T003` | `NEW_IMG` | — | CU · `quiet-hold` (1.02) | Phản ứng Quý ngước mắt sững sờ khi buột gọi *'Huyền?'*. |
+| `SC01-KF04a` | `38.0–44.3` | 6.3 | `T004` | `VIDKIT_REFRAME` | — | CU · `profile-drift` (1.04) | Giữ mắt Huyền khô thẳng — *'Nàng Thơ của cả trường năm nào'*. |
+| `SC01-KF04b` | `44.3–49.9` | 5.6 | `T004.01 (1/2)` | `NEW_IMG` | — | WS · `pull-back` (1.04) | Kéo rộng cả căn phòng nhỏ ánh đỏ giữa 2 người bạn học cũ. |
+| `SC01-KF04c` | `49.9–55.6` | 5.7 | `T004.01 (2/2)` | `EDIT_FROM_KF` | — | MS · `quiet-hold` (1.03) | Hạ ánh đèn xung quanh, chỉ còn gương mặt Huyền bình thản. |
+| `SC01-KF02_BLK` | `55.6–58.6` | 3.0 | `H/A L45` | `MASTER_KF` | — | CU → đen · `quiet-hold` (1.02) | Tối dần thành màn đen; serif mảnh nhỏ `LÀM ĐĨ` giữa vùng tối (`Approach B`). |
+| `SC01-KF03_H1` | `58.6–61.6` | 3.0 | `H/A L47` | `MASTER_KF` | — | WS · `establishing-push` (1.05) | Một giờ trước: nhà người kể đèn vàng ấm, mâm cơm vừa dọn. |
+| `SC01-KF03b` | `61.6–66.2` | 4.6 | `T005 (1/2)` | `NEW_IMG` | — | MS · `profile-drift` (1.03) | Quý ngồi trước chén nước nóng, dáng hơi bồn chồn giấu ý định. |
+| `SC01-KF03c` | `66.2–70.8` | 4.6 | `T005 (2/2)` | `VIDKIT_REFRAME` | — | MS · `profile-drift` (±0.02) | Dịch khung sang phía Tôi quan sát, tách 2 tính cách đối lập. |
+| `SC01-KF03d` | `70.8–77.1` | 6.3 | `T005.01` | `EDIT_FROM_KF` | — | CU · `quiet-hold` (1.03) | Ánh mắt Quý lảng tránh chén nước khi nói lời rủ rê nửa thật nửa đùa. |
+| `SC01-KF03e` | `77.1–83.3` | 6.2 | `T005.02` | `VIDKIT_REFRAME` | — | MS · `profile-drift` (1.03) | Chuyển sang bàn tay cầm chén dừng lại, giữ nhịp hài khô tỉnh bơ. |
+| `SC01-KF03f` | `83.3–88.9` | 5.6 | `T005.03` | `NEW_IMG` | — | MS · `profile-drift` (1.04) | Góc phản ứng Tôi hơi nhướng mày — *'như rủ đi đốt trường học'*. |
+| `SC01-KF03g` | `88.9–96.2` | 7.3 | `T007` | `EDIT_FROM_KF` | — | MS · `pull-back` (1.03) | Hai người đứng dậy rời mâm cơm, đèn bàn hắt bóng dài lên tường. |
+| `SC01-KF03h` | `96.2–102.0` | 5.8 | `T007.01` | `VIDKIT_REFRAME` | — | WS · `establishing-push` (1.03) | Bóng hai người ra tới cửa gỗ tối chuẩn bị bước vào phố đêm. |
+| `SC01-KF04_H1` | `102.0–105.0` | 3.0 | `H/A L62` | `MASTER_KF` | — | WS · `establishing-push` (1.05) | Phố đèn đỏ đêm ẩm; hai người nhỏ dưới mái ngói trước cổng gỗ. |
+| `SC01-KF04d` | `105.0–111.2` | 6.2 | `T009` | `VIDKIT_REFRAME` | — | MS · `profile-drift` (1.03) | Quý lùi nửa bước ngoài ánh đèn đỏ, lộ rõ vẻ rụt rè. |
+| `SC01-KF04e` | `111.2–117.0` | 5.8 | `T009.01` | `NEW_IMG` | — | CU · `profile-drift` (1.04) | Qua song cửa gỗ: bàn tay người kể gõ nhẹ then cổng trong vệt đèn đỏ. |
+| `SC01-KF04f` | `117.0–123.2` | 6.2 | `T009.02` | `VIDKIT_REFRAME` | — | MS · `profile-drift` (1.03) | Tiến dọc hành lang gỗ ẩm, ánh đèn phòng khách xa mờ qua rèm. |
+| `SC01-KF04g` | `123.2–129.8` | 6.6 | `T009.025` | `EDIT_FROM_KF` | — | WS · `establishing-push` (1.04) | Ngưỡng cửa mở he hé, khói thuốc và bóng vách rèm phía trong. |
+| `SC01-KF04h` | `129.8–136.1` | 6.3 | `T009.026` | `NEW_IMG` | — | MS · `profile-drift` (1.03) | Góc sau lưng hai người ngồi xuống mép phòng đỏ xa lạ. |
+| `SC01-KF04i` | `136.1–142.8` | 6.7 | `T009.026.901` | `VIDKIT_REFRAME` | — | MS · `quiet-hold` (1.03) | Chờ cô gái sau cánh cửa khép — giảm chuyển động để nén căng. |
+| `SC01-KF05a` | `142.8–148.8` | 6.0 | `H/A L77` | `MASTER_KF` | — | MS · `profile-drift` (1.04) | Phòng nhỏ đèn đỏ: Quý siết vành mũ trên gối; lia qua 3 ly tới cửa khép. |
+| `SC01-KF06a` | `148.8–154.8` | 6.0 | `H/A L79` | `MASTER_KF` | 2.5D | MS → CU · `establishing-push` (1.05) | Cửa mở chậm: bóng gạch → tà áo dài đỏ → cuối cùng lộ mặt mắt khô. |
+| `SC01-KF06b` | `154.8–159.7` | 4.9 | `T009.027` | `EDIT_FROM_KF` | — | CU · `quiet-hold` (1.03) | Chân dung Huyền dưới ánh đỏ một bên mặt, ánh mắt dừng đúng hướng Quý. |
+| `SC01-KF06c` | `159.7–167.0` | 7.3 | `T009.028` | `NEW_IMG` | — | MS · `profile-drift` (1.04) | Quý đứng bật dậy khỏi ghế, bàn tay buông thõng khiến vành mũ trượt. |
+| `SC01-KF06d` | `167.0–173.2` | 6.2 | `T009.029` | `VIDKIT_REFRAME` | — | CU · `macro-push` (1.10) | Mũ rơi trên gạch hoa cũ cạnh chân ly khẽ rung (logic đạo cụ: 1 mũ duy nhất). |
+| `SC01-KF06e` | `173.2–177.1` | 3.9 | `T009.030` | `HOLD` | — | MS · `quiet-hold` (1.02) | Khoảng lặng hai người nhìn nhau không ai cúi nhặt mũ. |
+| `SC01-KF06f` | `177.1–178.7` | 1.6 | `T009.03` | `VIDKIT_REFRAME` | — | CU · `quiet-hold` (1.02) | Cắt nhanh mặt Quý thì thầm bật tiếng gọi khẽ. |
+| `SC01-KF06g` | `178.7–182.1` | 3.4 | `T009.04` | `EDIT_FROM_KF` | — | CU · `profile-drift` (1.03) | Ánh mắt Quý dao động tìm lại bóng cô học trò năm xưa trên nét đời. |
+| `SC01-KF06h` | `182.1–187.3` | 5.2 | `T009.04.901` | `VIDKIT_REFRAME` | — | MS · `pull-back` (1.03) | Giữa hai người vẫn là khoảng gạch và chiếc mũ không ai nhặt. |
+| `SC01-KF07a` | `187.3–190.3` | 3.0 | `H/A L96` | `MASTER_KF` | — | CU · `quiet-hold` (1.04) | Nửa mặt sáng đỏ, nửa mặt chìm bóng — khóe môi nhếch cười rất mệt. |
+| `SC01-KF07b` | `190.3–196.8` | 6.5 | `T010` | `EDIT_FROM_KF` | — | CU · `quiet-hold` (1.03) | Huyền cất tiếng đều lạnh, giữ mắt khô thẳng nhìn sang Quý. |
+| `SC01-KF07c` | `196.8–201.8` | 5.0 | `T010.901` | `VIDKIT_REFRAME` | — | MS · `profile-drift` (1.03) | Qua vai Huyền thấy hai người đàn ông lặng ngắt không dám chen lời. |
+| `SC01-KF08a` | `201.8–204.8` | 3.0 | `H/A L103` | `MASTER_KF` | — | MS · `pull-back` (1.04) | Quý cúi nhìn chiếc mũ rồi ngẩng lên, bước nửa bước lại dừng tay buông. |
+| `SC01-KF08b` | `204.8–207.5` | 2.7 | `T010.01` | `HOLD` | — | MS · `quiet-hold` (1.02) | Câu ngắn của Quý rơi vào khoảng trống gạch lạnh giữa hai người. |
+| `SC01-KF09a` | `207.5–211.5` | 4.0 | `H/A L108` | `MASTER_KF` | — | MS · `profile-drift` (1.04) | Nụ cười tắt; bóng áo dài đỏ khuất sau rèm, còn Quý đứng với mũ rơi. |
+| `SC01-KF09b` | `211.5–217.2` | 5.7 | `T011 (1/2)` | `EDIT_FROM_KF` | — | WS · `quiet-hold` (1.03) | Rèm khẽ rung sau khi Huyền đi vào; căn phòng đột nhiên rộng lạnh. |
+| `SC01-KF09c` | `217.2–222.8` | 5.6 | `T011 (2/2)` | `NEW_IMG` | — | CU · `profile-drift` (1.03) | Qua khe rèm mờ: bàn tay Huyền mở ngăn kéo rút cuốn nhật ký sờn gáy. |
+| `SC01-KF09d` | `222.8–229.1` | 6.3 | `T011.901` | `VIDKIT_REFRAME` | — | MS · `profile-drift` (1.03) | Quý vẫn đứng chôn chân nhìn tấm rèm đung đưa nhẹ. |
+| `SC01-KF10a` | `229.1–233.1` | 4.0 | `H/A L115` | `MASTER_KF` | — | MS · `profile-drift` (1.04) | Huyền trở ra ngồi ghế trống, đặt cuốn nhật ký lên bàn, tay rời bìa chậm. |
+| `SC01-KF10b` | `233.1–238.8` | 5.7 | `T011.01` | `EDIT_FROM_KF` | — | CU · `quiet-hold` (1.03) | Mắt Huyền sáng tĩnh khi giao hẳn điều kiện nghe hết trước khi phán xét. |
+| `SC01-KF11a` | `238.8–241.8` | 3.0 | `H/A L120` | `MASTER_KF` | — | MS · `quiet-hold` (1.03) | Huyền nhìn thẳng Tôi rồi quay sang Quý; quyển vở nằm giữa đèn đỏ. |
+| `SC01-KF11b` | `241.8–248.2` | 6.4 | `T012 (1/2)` | `VIDKIT_REFRAME` | — | MS · `profile-drift` (1.03) | Bàn tay Tôi tiến lại gần bìa vở sờn, quyền kể bắt đầu chuyển tay. |
+| `SC01-KF11c` | `248.2–254.5` | 6.3 | `T012 (2/2)` | `NEW_IMG` | — | CU · `quiet-hold` (1.03) | Khung chéo trên bàn: mặt bìa vở cũ bên ly rượu còn dở không ai uống. |
+| `SC01-KF12a` | `254.5–258.5` | 4.0 | `H/A L125` | `MASTER_KF` | — | CU · `macro-push` (1.10) | Sợi chỉ buộc gáy & tay mở trang đầu; trang trắng hòa sáng dần sang sân trường. |
+| `SC01-KF12b` | `258.5–266.6` | 8.1 | `T012.005` | `NEW_IMG` | — | MS · `memory-pull` (1.05) | Chớm quá khứ: trang giấy cũ hòa nhẹ thành nắng sớm trên cổng trường Hà Nội 1930. |
+| `SC01-KF12c` | `266.6–274.5` | 7.9 | `T012.006` | `EDIT_FROM_KF` | — | WS · `profile-drift` (1.04) | Chữ *Làm Đĩ* của Vũ Trọng Phụng (không nướng chữ lên tranh, chỉ gợi bối cảnh báo Sông Hương). |
+| `SC01-KF12d` | `274.5–282.3` | 7.8 | `T012.007` | `VIDKIT_REFRAME` | — | WS · `establishing-push` (1.04) | Đường phố Hà Nội cũ buổi sớm mở thoáng — rũ sạch sắc đỏ đêm. |
+| `SC01-KF12e` | `282.3–289.2` | 6.9 | `T012.01` | `HOLD` | — | WS · `pull-back` (1.04) | Dẫn J-cut trống trường sang `SC-02` (*Sân trường Hà Nội buổi sáng*). |
 
 ### `SC-02` — Câu hỏi không ai trả lời (`T012.902–T025.02` · `29` câu · `10` KF)
 
