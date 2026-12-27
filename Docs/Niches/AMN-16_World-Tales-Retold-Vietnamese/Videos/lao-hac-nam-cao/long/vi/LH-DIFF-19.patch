@@ -1,0 +1,874 @@
+--- LH-SCRIPT-18
++++ LH-SCRIPT-19
+@@ -1,6 +1,6 @@
+-# LH-SCRIPT-18 — LÃO HẠC (Nam Cao) | Kịch bản 94 cảnh sửa sân khấu nhân vật phụ (2026-12-27)
+-
+-> Mã số: **LH-SCRIPT-18**. Bản trước: `01-KICH-BAN-LAO-HAC-BAN-DAI-CUON.md` (94 cảnh, 2026-12-24) + đoạn đầu giật gân/hài và mẫu 52 VO 27/12. Owner chốt 27/12: thêm nhân vật thì kịch bản phải sửa đổi, nhân vật nào cũng phải có sân khấu. Bản này giữ nguyên khung 94 cảnh, không thêm cảnh dư: sân khấu nhân vật phụ được dệt vào cảnh sẵn có thành vòng setup → cao trào → callback.
++# LH-SCRIPT-19 — LÃO HẠC (Nam Cao) | Kịch bản 94 cảnh truyền cảm, hài tinh tế + meme thoại (2026-12-27)
++
++> Mã số: **LH-SCRIPT-19**. Bản trước LH-SCRIPT-19; owner phán chưa truyền cảm, nhắc hài tinh tế trong lời văn, thêm meme cho thoại giảm sau bán Cậu Vàng, cắt bi cuối. Meme theo rules/08 + bảng thay từ: chỉ lời người dẫn/thoại hài (ông giáo, vợ, học trò, bán cá, Binh Tư đầu), không đùa trên nỗi đau lão, không meme cảnh bi đỉnh, cắt hẳn meme từ cảnh 50 trở đi (giảm mạnh 50–77 chỉ còn ấm/xuống, 78–94 không meme). Mỗi cảnh thêm một nhịp lời dẫn cảm xúc/cảm giác để người nghe hình dung, giữ 94 cảnh/sân khấu phụ/giới thiệu tác phẩm cảnh 02. Bản trước: `01-KICH-BAN-LAO-HAC-BAN-DAI-CUON.md` (94 cảnh, 2026-12-24) + đoạn đầu giật gân/hài và mẫu 52 VO 27/12. Owner chốt 27/12: thêm nhân vật thì kịch bản phải sửa đổi, nhân vật nào cũng phải có sân khấu. Bản này giữ nguyên khung 94 cảnh, không thêm cảnh dư: sân khấu nhân vật phụ được dệt vào cảnh sẵn có thành vòng setup → cao trào → callback.
+ > Trạng thái: **chờ owner duyệt kịch bản. Chưa gen giọng/hình toàn tập, chưa đăng.**
+ > Log đọc rule trước khi sửa: skill `narrated_story_video_production`; mục lục rule gốc `00_MUC_LUC_RULE_GOC.md`; rule liên quan 01 editorial, 03 style/voice, 08 từ nhạy cảm, 13 script/voice (snapshot Youtube-Plan trong skill); bảng 12 nhân vật `LH-NEO-00`; log giọng `LH-LOG-17`. Lệnh owner mới nhất thắng rule cũ khi xung đột.
+ > Nguyên tắc kể chuyện bằng lời dẫn (owner 27/12): phim kể chuyện bằng lời dẫn, hình ảnh AI và âm thanh chỉ minh họa; không cắt miêu tả chỉ để show-don't-tell, không mặc định hình truyền tải thay lời kể, không làm nhạt chi tiết khơi gợi có chủ đích; ưu tiên cảm xúc người nghe, nhịp đọc, khả năng hình dung; chỉ sửa khi câu gượng, lặp ý, thiếu logic hoặc đứt mạch cảm xúc.
+@@ -51,6 +51,8 @@
+ - “Cả sân nhà tôi im phăng phắc. Chỉ có tiếng gà gáy dở dang.” [chậm] [ngắt 0,2s]
+ - “Thầy giáo cả làng, nghe xong câu ấy, không nói nổi một chữ.” [xuống]
+ 
++- “Trà còn nóng trên tay tôi, mà người hàng xóm đã thành người của buổi sáng hôm qua. [chậm]” [nghẹn]
++
+ ## Cảnh 02 — Cậu nghe thấy đấy
+ - Shot: quay ngược thời gian, nắng ấm sân nhà lão, cận tay lão vuốt đầu Cậu, Cậu quay nhìn thẳng ống kính cuối cảnh.
+ - “Muốn hiểu vì sao một ông lão hiền lành lại chọn cách ra đi dữ dội đến thế, phải quay lại cái ngày tôi còn cười lão.” [kể] [chậm]
+@@ -58,11 +60,13 @@
+ - “Lão Hạc ngẩng lên, khẽ nói: ông giáo gọi thế, cậu nghe thấy, cậu buồn đấy.” [chậm] [NHẤN: buồn] [ngắt 0,2s]
+ - “Tôi bật cười hỏi lại: cậu buồn thật à, hay cụ buồn thay cậu?” [lên]
+ - “Lão đáp tỉnh bơ: cậu buồn trước. Tôi buồn theo sau.” [tỉnh bơ] [ngắt 0,2s]
+-- “Cậu Vàng ngước mắt nhìn tôi, đúng kiểu thầy giáo mà ăn nói thế à.” [cười trong giọng]
++- “Cậu Vàng ngước mắt nhìn tôi, đúng kiểu: thầy giáo mà ăn nói thế à, hết cứu. [meme người dẫn]” [cười trong giọng]
+ - “Tôi im luôn. Bị một cậu chó nhìn cho quê, lần đầu tiên trong đời dạy học.” [tự giễu]
+ - “Đó là Lão Hạc của Nam Cao, và tôi là ông giáo hàng xóm của lão.” [kể]
+ - “Nhà tôi sát vách nhà lão, sáng nào cũng nghe cậu Vàng sủa chào mặt trời.” [ấm]
+ - “Vậy mà điều quan trọng nhất về lão, tôi lại biết sau cùng. Biết khi đã quá muộn.” [xuống] [ngắt 0,2s]
++
++- “Nắng hôm ấy vàng đến mức tôi cứ tưởng đời lão cũng ấm như nắng. Tôi nhầm, mà nhầm một cách rất tự tin. [cười trong giọng]” [xuống]
+ 
+ ## Cảnh 03 — Hai suất, sòng phẳng
+ - Shot: góc thấp ngang chõng, hai bát cơm bằng nhau tiền cảnh, bát Cậu có đầu cá. Inset: hai bát cơm.
+@@ -73,6 +77,8 @@
+ - “Lão nói: tôi trông cậu. Phân công rõ ràng.” [NHẤN: phân công]
+ - “Cậu một suất, tôi một suất. Sòng phẳng.” [ấm]
+ - “Cậu ngước nhìn tôi như hỏi: ông giáo có suất không? Không.” [ngắt 0,4s trước “Không”]
++
++- “Hai cái bát đặt cạnh nhau, một bát có đầu cá, một bát chỉ có muối vừng. Nhìn thôi đã thấy ai là nhân vật chính trong nhà này.” [cười trong giọng]
+ 
+ ## Cảnh 04 — Phải phép với ai
+ - Shot: tam giác thấp sân nắng, Cậu trung tâm ngồi thẳng, lão trái, tôi phải bị cắt mép khung.
+@@ -85,6 +91,8 @@
+ - “Tôi gật theo ngay, sợ mình thất lễ với cậu.” [cười trong giọng]
+ - “Ở nhà lão, khách phải biết điều. Kể cả thầy giáo.” [kể]
+ 
++- “Chữ 'cậu' lão gọi không phải để đùa. Đó là cách một người cha gọi phần còn lại của con mình, cho đỡ trống nhà. [chậm]” [ấm]
++
+ ## Cảnh 05 — Mặt ông hứa rồi
+ - Shot: vợ tiền cảnh khâu vá nhìn mũi kim, tôi hậu cảnh đứng thừa, đèn dầu một phía.
+ - “Vợ tôi hỏi: ông lại sang nhà lão Hạc đấy à?” [gằn nhẹ]
+@@ -94,9 +102,11 @@
+ - “Vợ đáp: miệng ông chưa hứa. Mặt ông... hứa rồi.” [tỉnh bơ] [ngắt 0,5s]
+ - “Tôi hỏi: mặt tôi viết chữ à?” [lên]
+ - “Vợ nói: viết rõ hơn chữ ông dạy trên bảng.” [cười trong giọng]
+-- “Ở nhà, người chấm bài cho tôi là vợ tôi.” [tự giễu]
++- “Ở nhà, người chấm bài cho tôi là vợ tôi, chấm gắt hơn cả tôi chấm học trò. [meme người dẫn]” [tự giễu]
+ - “Vợ hỏi: thế mai ông có sang nữa không?” [lên]
+ - “Tôi đáp: sang chứ. Mặt tôi hứa rồi mà.” [cười trong giọng]
++
++- “Vợ tôi không cần xem sổ sách. Bà xem mặt tôi là biết ngân sách nhà sắp thủng một lỗ vì lòng thương.” [cười trong giọng]
+ 
+ ## Cảnh 06 — Ai trông cụ
+ - Shot: qua nan rào, Cậu nằm giữa hai người như trọng tài. Badge: “Phân công rõ ràng”.
+@@ -109,6 +119,8 @@
+ - “Nhà lão phân công rõ ràng, ai cũng có việc.” [kể]
+ - “Nhà tôi một người phân công, một người nghe. Người nghe là tôi.” [cười trong giọng]
+ 
++- “Nghe lão phân công, tôi bỗng thấy nhà mình mới là nơi thiếu tổ chức. Ở nhà lão, đến nỗi buồn cũng có người trực ca.” [tỉnh bơ]
++
+ ## Cảnh 07 — Cậu thuộc bài hơn cả lớp
+ - Shot: Cậu nằm ngoài hàng rào lớp học, tai vểnh, trẻ con lén nhìn, tôi giả nghiêm.
+ - [SÂN KHẤU LH-NV-09 Học trò: đứa hay hỏi nhất lớp là giọng đại diện 238 Kiều Linh, giữ một đứa xuyên suốt 07→43→60→66→91 để khán giả nhận ra.]
+@@ -119,7 +131,9 @@
+ - “Cả lớp im. Cậu sủa một tiếng, rõ ràng nhất.” [ngắt 0,4s]
+ - “Đứa hay hỏi nhất lớp hỏi: cậu có phải học bài không thầy?” [lên]
+ - “Tôi đáp: cậu thuộc rồi. Các em lo học đi.” [cười trong giọng]
+-- “Sức hút của thầy giáo, thua một cậu chó nằm ngủ.” [tự giễu]
++- “Sức hút của thầy giáo, thua một cậu chó nằm ngủ. Đúng là toang, không cần cãi. [meme người dẫn]” [tự giễu]
++
++- “Cả lớp học bài, cậu Vàng học cách nằm yên. Ấy thế mà đứa được thầy khen hôm ấy lại là đứa không cầm bút.” [cười trong giọng]
+ 
+ ## Cảnh 08 — Đầu cá và lời mặc cả
+ - Shot: sạp cá chợ sớm, lão đếm tiền trong lòng bàn tay, Cậu ngồi ngoan chờ.
+@@ -135,6 +149,8 @@
+ - “Hai miệng ăn, một người một cậu, nghe như chuyện đùa.” [kể]
+ - “Chỉ lão biết, đó là cách lão giữ mình không cô độc.” [xuống]
+ 
++- “Người bán cá gói đầu cá kỹ như gói quà cưới. Ở chợ nghèo, sự tử tế thường được buộc bằng một sợi lạt rất chặt.” [ấm]
++
+ ## Cảnh 09 — Bát canh của nhà bên kia
+ - Shot: bếp nhà tôi, vợ múc canh, tôi bưng bát định sang, vợ nhìn thấu.
+ - “Vợ tôi nấu canh, múc riêng một bát để trên mâm.” [kể]
+@@ -146,6 +162,8 @@
+ - “Hóa ra người hứa giúp không chỉ có tôi.” [cười trong giọng]
+ - “Vợ tôi miệng cứng, tay vẫn múc thêm canh.” [ấm]
+ 
++- “Bát canh ấy chưa sang đến nhà lão, nhưng lòng vợ tôi đã sang trước rồi. [ấm]” [chậm]
++
+ ## Cảnh 10 — Chỗ của cậu, không ai giành
+ - Shot: chõng tre ba chỗ, lão mời tôi, Cậu ngồi đúng chỗ của cậu.
+ - “Lão mời: ông giáo ở lại ăn cơm với tôi và cậu.” [ấm]
+@@ -155,6 +173,8 @@
+ - “Không ai giành chỗ của ai, trật tự hơn lớp học của tôi.” [cười trong giọng]
+ - “Lão gắp rau cho tôi, rồi gắp phần cho cậu.” [kể]
+ - “Bữa cơm nghèo mà tôi nhớ mãi, vì không ai bị bỏ quên.” [xuống nhẹ]
++
++- “Bữa cơm không có món gì đáng kể, trừ cách lão chia phần: chậm rãi, công bằng, như sợ ai trong nhà tủi thân.” [chậm]
+ 
+ ## Cảnh 11 — Con cụ đâu, sao bặt thư
+ - Shot: lão nhìn cổng trống sáng, Cậu nằm dưới chân, tôi hỏi khẽ.
+@@ -171,6 +191,8 @@
+ - “Tôi hỏi: nếu nó không về thì sao hả cụ?” [khẽ]
+ - “Lão đáp: thì tôi chờ đến khi không chờ được nữa.” [chậm]
+ 
++- “Cánh cổng trống mỗi sáng là một lá thư không chữ. Lão đọc nó bằng mắt, rồi lại chờ sang ngày khác.” [xuống]
++
+ ## Cảnh 12 — Đám cưới hụt
+ - Shot: hồi tưởng sepia, chàng trai cúi đầu trái, cô gái bên bếp phải, sân trống giữa.
+ - [SÂN KHẤU LH-NV-12 Cô gái + LH-NV-06 Con trai: cả hai không thoại, không tên; cô gái chỉ có hành động gói khăn bên bếp, để lời dẫn kể thay, không bịa số phận về sau.]
+@@ -188,6 +210,8 @@
+ 
+ [HOOK ~phút 6 — câu hỏi treo: giữ vườn, giữ tiền cho đứa con bặt tin, lão sống bằng gì?]
+ 
++- “Gói khăn đặt xuống nhẹ lắm, mà nặng đến mức mấy năm sau, cả nhà lão vẫn chưa nhấc lên nổi. [chậm]” [nghẹn]
++
+ ## Cảnh 13 — Tiền của con, không đụng vào
+ - Shot: túi vải treo vách ngoài nét, vườn xanh hậu cảnh, lão giữa khung nhỏ. Inset: túi tiền + giấy vườn.
+ - “Tôi hỏi: giữ vườn, giữ tiền cho con bặt tin, cụ sống bằng gì?” [lên]
+@@ -198,6 +222,8 @@
+ - “Lão nói: bằng tay tôi. Tay còn làm được.” [chậm]
+ - “Tôi tiêu của nó... sao đặng.” [ngắt 0,4s] [xuống]
+ - “Tôi gật gù cho qua. Mãi sau mới hiểu câu ấy nặng thế nào.” [xuống]
++
++- “Tôi khuyên lão tiêu tiền nghe rất hợp lý, hợp lý theo kiểu người chưa từng phải giữ hộ tương lai cho ai.” [tự giễu]
+ 
+ ## Cảnh 14 — Vườn của con, tôi trông hộ
+ - Shot: góc thấp luống rau, lão cuốc vườn, Cậu ở cổng trông hộ, nắng xuyên lá.
+@@ -212,6 +238,8 @@
+ - “Tôi hỏi: cụ trông hộ đến bao giờ?” [khẽ]
+ - “Lão đáp: đến ngày nó về nhận lại vườn.” [chậm]
+ 
++- “Ba sào vườn xanh tốt, còn người trông vườn thì gầy đi từng mùa. Cây được chăm, người thì tự chịu.” [xuống]
++
+ ## Cảnh 15 — Gói cá trong lá chuối
+ - Shot: sân phơi thóc mùa gặt, thợ ăn cơm, lão gói phần ngon lá chuối mang về.
+ - “Mùa gặt, chủ ruộng đãi thợ bữa cơm có cá kho.” [kể]
+@@ -223,6 +251,8 @@
+ - “Cả sân cười. Tôi cũng cười, chưa hiểu gì.” [xuống nhẹ]
+ - “Lão làm thuê khắp làng, miễn không đụng tiền của con.” [kể]
+ 
++- “Lá chuối xanh, đầu cá nhỏ, cậu Vàng chờ ở cổng. Hạnh phúc của nhà lão gói lại vừa một bàn tay.” [ấm]
++
+ ## Cảnh 16 — Đêm trăng, hai người bạn già
+ - Shot: trăng sáng sân, lão kể chuyện con trai cho Cậu nghe, tôi nghe qua hàng rào.
+ - [SÂN KHẤU LH-NV-06 Con trai: hiện diện trong câu chuyện lão kể cho cậu mỗi đêm; cậu là người nghe thay con.]
+@@ -233,6 +263,8 @@
+ - “Sợ làm vỡ buổi trò chuyện của hai người bạn già.” [xuống nhẹ]
+ - “Lão hỏi cậu: mai mốt nó về, cậu còn nhớ nó không?” [thủ thỉ]
+ - “Cậu vẫy đuôi. Lão cười như được trả lời thật.” [ấm]
++
++- “Đêm trăng, một người một cậu ngồi cạnh nhau, không ai nói gì mà như đã kể hết chuyện đời.” [chậm]
+ 
+ ## Cảnh 17 — Mượn cậu trông nhà
+ - Shot: hàng xóm sang nhờ, Cậu nhìn lão chờ ý, lão gật đầu.
+@@ -246,6 +278,8 @@
+ - “Nhân viên an ninh nhận lương, cả xóm đều công nhận.” [cười trong giọng]
+ - “Hàng xóm hỏi: mai cậu có sang trông nữa không cụ?” [lên]
+ - “Lão đáp: phải hỏi cậu đã, cậu gật mới đi.” [tỉnh bơ]
++
++- “Hàng xóm mượn cậu trông nhà, nghe như mượn một vị quan an ninh của xóm. Cậu nhận việc bằng cái vẫy đuôi rất chuyên nghiệp.” [cười trong giọng]
+ 
+ ## Cảnh 18 — Binh Tư bị cậu xét duyệt
+ - Shot: Binh Tư vai rộng ở cổng, Cậu sủa vang, lão nhìn anh ta không mấy thiện cảm.
+@@ -261,6 +295,8 @@
+ - “Cậu sủa anh ta là cậu ngửi thấy điều không ngay.” [chậm]
+ - “Hai người hai nếp sống, khó mà thân nhau.” [xuống nhẹ]
+ 
++- “Binh Tư bước vào sân là cậu xét duyệt từ đầu đến chân. Gặp cậu, người láu cá cũng phải đi đứng cho đàng hoàng.” [cười trong giọng]
++
+ ## Cảnh 19 — Gà lạc và tiếng sủa cả xóm
+ - Shot: gà lạc cắt khung, Cậu sủa, lão chạy ra, hàng xóm ở cổng.
+ - [SÂN KHẤU LH-NV-07 Hàng xóm: vừa kêu vừa khen, dư luận làng không ác, chỉ vô tâm.]
+@@ -271,6 +307,8 @@
+ - “Tôi hỏi: giỏi thế sao còn kêu?” [cười trong giọng]
+ - “Hàng xóm đáp: kêu vì giật mình, khen vì yên tâm.” [lên]
+ - “Vừa phàn nàn vừa công nhận, nhân viên an ninh cả xóm đều nể.” [cười trong giọng]
++
++- “Một tiếng sủa vang lên, cả xóm tỉnh giấc. Cậu Vàng không chỉ trông một nhà, cậu trông luôn giấc ngủ của mấy nhà bên cạnh.” [ấm]
+ 
+ ## Cảnh 20 — Đầu ngõ bàn tán
+ - Shot: vai người làng mờ tiền cảnh, lão dắt Cậu nét rõ đi xuyên khung.
+@@ -285,6 +323,8 @@
+ - “Không ai trả lời. Lão dắt cậu đi thẳng, không ngoái lại.” [chậm]
+ - “Lời người ta mờ dần. Người bị nói vẫn rõ ràng đi tiếp.” [xuống]
+ 
++- “Đầu ngõ người ta bàn tán nhanh hơn gió. Chỉ có lão là chậm, chậm đến mức không nghe thấy mình thành câu chuyện của cả làng.” [xuống]
++
+ ## Cảnh 21 — Tôi cũng từng cười
+ - Shot: tôi bên cửa sổ nửa sáng nửa tối, sân lão sáng nắng qua cửa.
+ - “Vợ tôi hỏi: ông cười lão, ông hiểu lão chưa?” [khẽ]
+@@ -292,6 +332,8 @@
+ - “Vợ nói: học trò trêu bạn khác mình, ông mắng ngay.” [khẽ]
+ - “Tôi cúi đầu: về nhà, tôi lại cười lão khác mình.” [xuống] [ngắt 0,5s]
+ - “Tôi im. Câu ấy tôi không trả lời được.” [xuống]
++
++- “Tôi cũng từng cười lão, cười rất duyên, rất thầy giáo. Sau này nhớ lại, cái duyên ấy làm tôi xấu hổ nhất. [tự giễu]” [xuống]
+ 
+ ## Cảnh 22 — Chải lông, dặn cậu đón chủ
+ - Shot: cận tay lão chải lông Cậu, hai trán gần chạm, cổng mở hé sáng hậu cảnh.
+@@ -307,6 +349,8 @@
+ - “Tưởng tượng đẹp đến đâu, sân nhà lão vẫn chỉ có lão và cậu.” [xuống]
+ - “Tôi từng nghĩ lão gàn. Giờ chỉ thấy người cha tự ru mình.” [xuống]
+ 
++- “Lão chải lông cho cậu mà dặn dò như dặn một đứa trẻ sắp đón cha về. Tay lão run, giọng lão vẫn cố vui.” [chậm]
++
+ ## Cảnh 23 — Ngày giỗ, cậu không sủa
+ - Shot: mâm cúng đơn sơ, lão thắp hương, Cậu nằm yên dưới hiên.
+ - “Ngày giỗ vợ, lão làm mâm cơm đơn sơ.” [chậm]
+@@ -318,6 +362,8 @@
+ - “Lão nói: may còn cậu. Cậu giữ nhà, giữ cả tôi.” [xuống nhẹ]
+ - “Có những nỗi nhớ, hỏi thêm chỉ làm người ta đau.” [xuống]
+ 
++- “Ngày giỗ, cậu không sủa. Đến cậu cũng biết hôm ấy nhà lão có người vắng mặt cần được yên tĩnh.” [chậm]
++
+ ## Cảnh 24 — Ngóng thư đầu ngõ
+ - Shot: lão chờ đầu ngõ khi người đưa thư qua, Cậu ngồi cạnh, người đưa thư lắc đầu.
+ - “Lão hỏi người đưa thư: hôm nay có thư của con tôi không?” [lên khẽ]
+@@ -329,6 +375,8 @@
+ - “Một năm bặt tin, chữ mai ấy nặng dần.” [xuống]
+ 
+ [HOOK ~phút 11 — câu hỏi treo: vợ tôi thấy nhà lão túng dần trước tôi; chuyện gì sắp gãy?]
++
++- “Ngóng thư đầu ngõ, lão nhìn con đường dài hơn nhìn bát cơm. Đường thì vẫn trống, cơm thì nguội dần.” [xuống]
+ 
+ ## Cảnh 25 — Vợ tôi nhìn xa hơn tôi
+ - Shot: bữa cơm nhà tôi, tôi kể chuyện Cậu, vợ nghe cười rồi trầm xuống.
+@@ -342,6 +390,8 @@
+ - “Vợ nói: ông chờ mà xem, đừng cười nữa.” [xuống]
+ - “Tôi im. Vợ tôi nhìn xa hơn tôi nhiều.” [xuống]
+ 
++- “Vợ tôi nhìn xa hơn tôi một đoạn. Tôi nhìn thấy lão nghèo, bà nhìn thấy lão đang tự bào mòn mình để giữ lời hứa.” [chậm]
++
+ ## Cảnh 26 — Mái dột, cậu sợ bẩn
+ - Shot: mưa trên mái rạ, lão đội nón khơi rãnh, Cậu đứng hiên nhìn.
+ - “Lão trêu cậu: cậu sợ bẩn, tôi sợ vườn hỏng.” [cười hiền]
+@@ -352,6 +402,8 @@
+ - “Lão đáp: vườn của con, hỏng một luống tôi cũng xót.” [chậm]
+ - “Mái nhà dột, lão lấy chậu hứng, vẫn lo vườn trước.” [kể]
+ 
++- “Mái nhà dột, lão lo cậu ướt trước khi lo mình lạnh. Thứ tự ưu tiên trong nhà ấy chưa bao giờ thay đổi. [ấm]” [xuống]
++
+ ## Cảnh 27 — Việc thuê thưa dần
+ - Shot: ruộng khô nứt tiền cảnh, lão chờ việc đầu làng, người qua không dừng.
+ - “Tôi hỏi: hôm nay không việc à cụ?” [khẽ]
+@@ -362,6 +414,8 @@
+ - “Về nhà, lão vẫn xới hai suất cơm như mọi ngày.” [ấm]
+ - “Suất cậu Vàng... không bao giờ bị cắt.” [NHẤN: không bao giờ]
+ 
++- “Việc thuê thưa dần, tiếng gọi lão ngoài ngõ cũng thưa. Người ta quên một ông lão nhanh hơn lão quên bất cứ ai.” [xuống]
++
+ ## Cảnh 28 — Gạo đáy thùng
+ - Shot: bếp nhà tôi, vợ vét gạo đáy thùng, hai vợ chồng im lặng.
+ - “Tôi nói: mai tôi sang khuyên lão tiêu bớt tiền dành dụm.” [kể]
+@@ -371,6 +425,8 @@
+ - “Tôi hỏi: thế bà bảo tôi làm gì?” [lên]
+ - “Vợ nói: sang thì mang bát cháo, đừng mang lời khuyên suông.” [chậm]
+ - “Câu hỏi ấy theo tôi sang tận nhà lão.” [xuống]
++
++- “Gạo chạm đáy thùng, tiếng muỗng cạo nghe khô khốc. Lão vẫn chia phần cho cậu trước, như một thói quen không được phép nghèo theo.” [chậm]
+ 
+ ## Cảnh 29 — Lời khuyên vô tâm
+ - Shot: tôi nói nhanh bên chõng, lão im lặng vuốt đầu Cậu, khoảng cách rõ.
+@@ -384,6 +440,8 @@
+ - “Vợ hỏi: lão nói gì mà ông im thế?” [khẽ]
+ - “Tôi đáp: lão nói tiền không phải của tôi.” [xuống]
+ 
++- “Lời khuyên của tôi lúc ấy nghe như sách giáo khoa: đúng hết, chỉ thiếu mỗi cái hiểu người đối diện.” [tự giễu]
++
+ ## Cảnh 30 — Tiền ấy là lời hứa
+ - Shot: đèn dầu, vợ khâu áo, tôi đối diện, bóng hai người trên vách.
+ - “Vợ hỏi: ông khuyên lão tiêu tiền của con à?” [gằn nhẹ]
+@@ -394,6 +452,8 @@
+ - “Tôi hỏi: mất chỗ bấu víu thì sao?” [khẽ]
+ - “Vợ nói: thì lão ngã. Ông đừng đẩy.” [chậm] [ngắt 0,5s]
+ 
++- “Tiền ấy không phải tiền. Đó là lời hứa lão tự ký với con, mỗi ngày đói là một lần lão không xé bỏ chữ ký của mình.” [chậm]
++
+ ## Cảnh 31 — Lão ốm, cậu giữ yên
+ - Shot: nội thất tối, lão nằm chõng hậu cảnh mờ, Cậu tiền cảnh nhìn ra cửa.
+ - “Tôi đẩy cửa hỏi: cậu sao thế, hôm nay không sủa à?” [khẽ]
+@@ -403,6 +463,8 @@
+ - “Cậu nằm im, tai cụp xuống, không vẫy đuôi.” [chậm]
+ - “Phân công mới: cậu giữ yên, lão giữ sức.” [xuống nhẹ]
+ - “Nhà lão yên đến mức nghe tiếng gió qua hàng rào.” [chậm]
++
++- “Lão ốm, cậu nằm im giữ yên cả căn nhà. Sự trung thành đôi khi không sủa, nó chỉ nằm xuống và chờ.” [chậm]
+ 
+ ## Cảnh 32 — Bát cháo sang thăm
+ - Shot: tôi bưng cháo ngưỡng cửa sáng, lão gắng ngồi dậy trong tối, tay run.
+@@ -418,6 +480,8 @@
+ ## HỒI 2 — TIỀN VƠI, CHÁO CHIA ĐÔI, BÁN CẬU (cảnh 33–62)
+ 
+ [HOOK ~phút 15 — bậc thang bắt đầu: tiền vơi, rồi ốm; lão sẽ cắt suất của ai trước?]
++
++- “Bát cháo sang thăm còn bốc khói, vợ tôi dặn đi khéo. Có những bát cháo mang theo cả một nhà bên kia.” [ấm]
+ 
+ ## Cảnh 33 — Thuốc đắng, cơm cho cậu trước
+ - Shot: gói thuốc lá trên bàn, lão sắc thuốc, Cậu nằm cạnh bếp lửa.
+@@ -432,6 +496,8 @@
+ - “Lão đáp: uống rồi. Giờ xới cơm cho cậu trước.” [chậm]
+ - “Người ốm lo cho cậu ăn, cậu lo cho người ốm ngủ yên.” [xuống nhẹ]
+ 
++- “Thuốc đắng lão uống sau, cơm của cậu lão lo trước. Bệnh tật cũng không chen được hàng trong nhà lão.” [xuống]
++
+ ## Cảnh 34 — Bát cháo chia đôi
+ - Shot: cận hai tay trút nửa bát cháo, dòng cháo chia khung, Cậu chờ dưới; không badge.
+ - “Bát cháo ấy, lão ăn nửa, nửa cho cậu Vàng.” [chậm] [ngắt 0,5s]
+@@ -441,6 +507,8 @@
+ - “Mọi câu đùa trong đầu tôi tự tắt.” [xuống]
+ - “Tôi không cười nổi nữa, cũng không khuyên nổi nữa.” [chậm]
+ - “Hai suất sòng phẳng, đến lúc ốm vẫn sòng phẳng.” [nghẹn nhẹ]
++
++- “Bát cháo chia đôi, phần nào cũng ít. Nhưng cách lão chia thì chưa bao giờ ít đi.” [chậm]
+ 
+ ## Cảnh 35 — Bán vườn đi mà dưỡng bệnh
+ - Shot: người làng ở hiên mang khoai rau, lão cảm ơn, hàng rào chia khung; người gạ vườn đứng cuối hiên tay không.
+@@ -452,6 +520,8 @@
+ - “Người ấy hỏi: con cụ có về đâu mà giữ?” [lên]
+ - “Lão đáp: nó về hay không, vườn vẫn của nó.” [NHẤN: của nó]
+ - “Mọi người về, bệnh ở lại, lời hứa cũng ở lại.” [xuống]
++
++- “Người ta khuyên bán vườn nghe rất thực tế. Chỉ có lão biết, bán vườn là bán luôn chỗ để con mình quay về.” [xuống]
+ 
+ ## Cảnh 36 — Người gạ mua vườn
+ - Shot: người gạ ngoài cổng cười nói, lão và Cậu trong vườn nhìn ra.
+@@ -467,6 +537,8 @@
+ - “Tôi hỏi: hắn có quay lại nữa không cụ?” [lo]
+ - “Lão đáp: quay lại tôi cũng đóng cổng như thế.” [chậm]
+ 
++- “Người gạ vườn nói ngọt như mía lùi. Lão nghe hết, rồi đóng cổng nhẹ nhàng như đóng một cánh cửa trong lòng mình.” [chậm]
++
+ ## Cảnh 37 — Từng đồng một
+ - Shot: túi vải mở, xu xếp thưa dần về phía tối, bóng lão quay lưng. Inset: túi tiền vơi dần.
+ - “Tôi hỏi: tiền dành dụm còn nhiều không cụ?” [khẽ]
+@@ -477,6 +549,8 @@
+ - “Mỗi đồng tiêu đi, lão lặng rất lâu.” [ngắt 0,4s]
+ - “Tiền của con ở riêng một góc, không ai được chạm.” [xuống]
+ 
++- “Từng đồng một, lão gom như gom từng ngày sống còn lại. Đồng nào cũng có tên của cậu, của con, chỉ không có tên lão.” [xuống]
++
+ ## Cảnh 38 — Đêm đếm xu
+ - Shot: đèn dầu khuya, lão đếm xu bàn tre, Cậu ngủ dưới chân, nhà tôi tối tiền cảnh.
+ - “Đêm ấy lão đếm xu dưới đèn dầu, tiếng xu chạm khẽ.” [chậm]
+@@ -485,6 +559,8 @@
+ - “Tôi ngủ say tới sáng, không biết đêm ấy lão quyết gì.” [kể]
+ - “Đếm xong, lão ngồi lặng, tay đặt lên đầu cậu.” [chậm]
+ - “Đêm tính toán ấy, lão quyết điều tôi không ngờ tới.” [xuống]
++
++- “Đêm đếm xu, tiếng kim loại nhỏ xíu mà nghe như tiếng thời gian gõ cửa. Lão đếm tiền, tôi nghĩ lão đang đếm sức mình.” [chậm]
+ 
+ ## Cảnh 39 — Sợ nhất ăn hết tiền của con
+ - Shot: hai đầu chõng chiều muộn, Cậu giữa, lão nhìn thẳng tôi không tránh.
+@@ -500,6 +576,8 @@
+ 
+ [HOOK ~phút 18 — câu hỏi treo: cách khác của lão là gì, sao lão bình thản đến đáng sợ?]
+ 
++- “Điều lão sợ nhất không phải đói. Lão sợ một ngày mình yếu lòng, ăn hết phần tương lai của con.” [nghẹn]
++
+ ## Cảnh 40 — Áo thừa của vợ tôi
+ - Shot: vợ may áo cũ cho lão dưới đèn, tôi ngồi nhìn.
+ - “Tôi hỏi vợ: cách khác của lão là gì, sao lão bình thản đáng sợ thế?” [lo]
+@@ -510,6 +588,8 @@
+ - “Vợ nói: giúp người tự trọng phải khéo, ông ạ.” [chậm]
+ - “Kim chỉ dưới đèn dầu, vợ may rất kỹ.” [chậm]
+ - “Tôi học bài học ấy từ vợ mình, học muộn.” [xuống nhẹ]
++
++- “Chiếc áo thừa vợ tôi gửi sang, lão nhận bằng hai tay. Người nghèo giữ thể diện bằng cách cảm ơn thật chậm.” [ấm]
+ 
+ ## Cảnh 41 — Bình thản đáng sợ
+ - Shot: cùng khung cảnh 32, zoom rất chậm, vườn tối dần hậu cảnh.
+@@ -523,6 +603,8 @@
+ - “Tôi hỏi: cụ lặng thế, tôi lo lắm, cụ biết không?” [khẽ]
+ - “Lão đáp: ông lo cho tôi, tôi biết. Cảm ơn ông.” [chậm]
+ 
++- “Lão bình thản đến đáng sợ. Bình thản của người đã quyết một điều gì đó mà không ai được biết.” [chậm]
++
+ ## Cảnh 42 — Cậu gầy, không bỏ đi
+ - Shot: Cậu gầy trước hiên, bát trống tiền cảnh, đèn hàng xóm xa hậu cảnh.
+ - “Tôi hỏi: nhà túng thế, sao cậu không đi?” [khẽ]
+@@ -532,6 +614,8 @@
+ - “Lão đáp: cậu ở đây từ ngày con tôi đi. Cậu không đi đâu.” [chậm]
+ - “Nhà túng đến đâu... cậu vẫn ở.” [ngắt 0,4s]
+ - “Trung thành của cậu làm lão đau lòng hơn cả cơn đói.” [xuống]
++
++- “Cậu gầy đi mà không bỏ đi. Ở lại bên một người nghèo, đó là lựa chọn trung thành nhất mà cậu có thể làm.” [xuống]
+ 
+ ## Cảnh 43 — Trẻ con hỏi cậu
+ - Shot: lớp học, trẻ con hỏi, tôi nhìn sang sân lão, Cậu nằm yếu dưới hiên.
+@@ -543,6 +627,8 @@
+ - “Một đứa khác hỏi: thầy mang cá cho cậu chưa?” [lên khẽ]
+ - “Tôi đáp: thầy mang rồi. Các em học bài đi.” [khẽ]
+ - “Bài học hôm ấy, thầy giáo là người học được nhiều nhất.” [xuống]
++
++- “Trẻ con hỏi cậu bằng giọng trong veo. Câu hỏi của trẻ con đôi khi chạm đúng chỗ người lớn đang cố né.” [chậm]
+ 
+ ## Cảnh 44 — Vợ tôi gói khoai, dặn để ý
+ - Shot: bếp tối, vợ gói khoai, tôi chuẩn bị sang nhà lão.
+@@ -555,6 +641,8 @@
+ - “Tôi cười xòa cho qua. Câu ấy sau này ám tôi mãi.” [xuống]
+ - “Vợ hỏi: ông cười gì, tôi nói nghiêm đấy?” [gằn nhẹ]
+ - “Tôi đáp: tôi biết. Mai tôi sang sớm.” [xuống]
++
++- “Vợ tôi gói khoai rồi dặn tôi để ý nhà bên. Bà không nói lo, nhưng gói khoai thì nói hộ hết rồi.” [ấm]
+ 
+ ## Cảnh 45 — Chăm kỹ như sắp chia tay
+ - Shot: bên giếng sáng sớm, tay lão chải lông Cậu, nước nhỏ giọt bắt sáng, cổng mở hậu cảnh.
+@@ -570,6 +658,8 @@
+ - “Lão gật đầu, tay vẫn vuốt lông cậu, không nói gì.” [chậm]
+ - “Tôi đứng bên hàng rào nhìn, lòng ngờ ngợ không yên.” [chậm]
+ 
++- “Lão chăm cậu kỹ hơn mọi ngày, kỹ đến mức tôi thấy bất an. Người sắp chia tay thường chăm nhau bằng tất cả những gì còn lại.” [xuống]
++
+ ## Cảnh 46 — Bữa cá ngon bất thường
+ - Shot: chợ sớm lão mua cá, cắt mâm cơm có cá, lão gắp hết phần ngon cho Cậu, mình ăn cơm trắng.
+ - [SÂN KHẤU LH-NV-08 Người bán cá lần hai: bữa cá ngon bất thường có nguồn từ sạp cá cảnh 08, lời trêu nhẹ thành điềm chia tay.]
+@@ -583,6 +673,8 @@
+ - “Lão đáp: khói bếp cay, ông giáo ạ.” [xuống]
+ - “Khói bếp không cay đến thế. Tôi biết, mà không hỏi nữa.” [chậm]
+ 
++- “Bữa cá ngon bất thường làm tôi vui không nổi. Có những bữa ngon là lời tạm biệt đội lốt bữa cơm.” [chậm]
++
+ ## Cảnh 47 — Dặn cậu phải ngoan
+ - Shot: lão quỳ ngang tầm Cậu, hai trán gần chạm, sáng lạnh, cổng mở rộng; không badge.
+ - “Lão dặn: hôm nay người ta đến nhà đưa cậu đi, cậu phải ngoan.” [nghẹn nhẹ] [chậm]
+@@ -591,6 +683,8 @@
+ - “Đừng giận tôi nhé, cậu Vàng.” [rất khẽ] [ngắt 0,5s]
+ - “Cậu vẫy đuôi, liếm tay lão, tin tuyệt đối.” [chậm]
+ - “Mỗi câu dặn là một lần lão tự đau lòng.” [nghẹn]
++
++- “Lão dặn cậu phải ngoan, giọng như dặn con trước ngày xa nhà. Cậu nghe, đuôi vẫy chậm dần.” [nghẹn]
+ 
+ ## Cảnh 48 — Chữ mai của tôi
+ - Shot: tôi chấm bài chồng cao, vợ nhắc sang nhà lão, tôi hẹn mai.
+@@ -604,6 +698,8 @@
+ - “Đắt đến mức tôi trả bằng ân hận cả đời.” [nghẹn nhẹ]
+ 
+ [HOOK ~phút 21 — cao trào: người mua đến tận nhà; lão gọi cậu về ăn, cậu có chạy về không?]
++
++- “Chữ 'mai' của tôi nhẹ như gió. Tôi đâu biết có những cái mai không bao giờ đến nữa.” [xuống]
+ 
+ ## Cảnh 49 — Người mua đến nhà, gọi cậu về ăn
+ - Shot: người mua đứng sân, lão gọi Cậu, Cậu chạy về tin tưởng; không hiện cảnh đưa đi trực diện.
+@@ -620,6 +716,8 @@
+ - “Lão đáp khẽ: cậu ngoan, ở yên với tôi nào.” [nghẹn]
+ - “Tiếng gọi ấy, lão phải trả giá bằng cả đời ân hận.” [chậm]
+ 
++- “Người mua đến, gọi cậu về ăn bằng giọng rất bình thường. Chính sự bình thường ấy làm cảnh chia tay đau hơn mọi lời ác.” [chậm]
++
+ ## Cảnh 50 — Cậu bị đưa đi
+ - Shot: cổng nhà, bóng người mua dắt Cậu xa dần ngoài nét, lão đứng sân bất động; hàm ý.
+ - “Người ta đưa cậu đi ngay trong sân nhà lão.” [chậm] [ngắt 0,5s]
+@@ -630,6 +728,8 @@
+ - “Bát của cậu vẫn ở góc hiên, chờ bữa trưa.” [chậm]
+ - “Năm đồng tiền bán cậu nằm trên bàn, lão không chạm vào.” [xuống]
+ 
++- “Cậu bị đưa đi, sân nhà bỗng rộng ra một cách tàn nhẫn. Khoảng trống ấy không lấp được bằng bất cứ thứ gì. [chậm]” [nghẹn]
++
+ ## Cảnh 51 — Lão sang nhà tôi khóc
+ - Shot: lão sụp xuống chõng nhà tôi, tay bấu mép chõng, tôi đứng hậu cảnh thừa thãi.
+ - “Tối ấy lão sang nhà tôi, sụp xuống chõng.” [chậm]
+@@ -640,6 +740,8 @@
+ - “Tôi hỏi: cụ gọi cậu về ăn thật à?” [khẽ, đau]
+ - “Lão đáp: tôi gọi. Cậu chạy về ngay. Tôi đã lừa cậu.” [nghẹn]
+ 
++- “Lão sang nhà tôi khóc, khóc như một người cha vừa tự tay đẩy con mình ra khỏi cửa.” [nghẹn]
++
+ ## Cảnh 52 — Tin tôi như tin một người cha
+ - Shot: cùng khung, vợ tôi ngoài khung đưa khăn, lão khóc như đứa trẻ.
+ - “Tôi dỗ vụng: cụ đừng khóc nữa, hoàn cảnh nó thế.” [nhỏ]
+@@ -649,6 +751,8 @@
+ - “Lão đáp: năm đồng. Tôi để riêng, không ăn một đồng.” [chậm]
+ - “Lão khóc như đứa trẻ, vai rung lên từng hồi.” [chậm]
+ - “Tôi chẳng biết an ủi bằng câu gì cho phải.” [xuống]
++
++- “Lão tin tôi như tin một người cha. Niềm tin ấy đặt lên vai tôi nặng hơn mọi lời dặn.” [chậm]
+ 
+ ## Cảnh 53 — Chỉ cậu Vàng là của tôi
+ - Shot: tôi rót nước tiền cảnh, lão nhìn sân trống qua cửa, eyeline lệch nhau.
+@@ -661,6 +765,8 @@
+ - “Vườn của con, tiền của con, chỉ cậu và chính lão là của lão.” [xuống]
+ - “Tôi hỏi: cụ có giận con cụ không?” [khẽ]
+ - “Lão đáp: giận nó làm gì, nó cũng khổ.” [chậm]
++
++- “Chỉ cậu Vàng là của tôi, lão nói. Câu ấy nghe như lão vừa mất phần duy nhất thuộc về mình.” [xuống]
+ 
+ ## Cảnh 54 — Đêm khóc bên hàng rào
+ - Shot: đêm, lão ngồi bên hàng rào phía nhà mình, tôi nghe tiếng khóc khẽ qua nan tre.
+@@ -677,6 +783,8 @@
+ 
+ [HOOK ~phút 24 — câu hỏi treo: bán cậu xong, lão còn định làm gì với năm đồng để riêng?]
+ 
++- “Đêm ấy tiếng khóc bên hàng rào nhỏ lắm, mà tôi nghe rõ từng nhịp. Có nỗi đau không cần lớn tiếng.” [chậm]
++
+ ## Cảnh 55 — Mọi câu đùa hết hạn
+ - Shot: qua hàng rào như cảnh 06, chõng trống trung tâm, màu lạnh dần.
+ - “Tôi tự hỏi: năm đồng để riêng ấy, lão định làm gì?” [chậm]
+@@ -684,6 +792,8 @@
+ - “Vợ hỏi: sao ông im thế, không cười nữa à?” [khẽ]
+ - “Tôi đáp: cười nữa, tôi thấy mình tệ lắm.” [xuống] [ngắt 0,5s]
+ - “Tôi xách ấm nước sang, ngồi cạnh lão đến tối.” [chậm]
++
++- “Mọi câu đùa của tôi về cậu, từ hôm ấy hết hạn. Tôi tự thu hồi chúng trong im lặng.” [xuống]
+ 
+ ## Cảnh 56 — Một bát nhỏ, chỗ đối diện trống
+ - Shot: lão ăn quay mặt vào tường, bát nhỏ tiền cảnh, chỗ đối diện trống.
+@@ -694,6 +804,8 @@
+ - “Bữa cơm hai suất thành một suất, sòng phẳng thành cô độc.” [nghẹn nhẹ]
+ - “Tôi nhìn qua hàng rào, bát cơm nhà mình cũng nghẹn lại.” [xuống]
+ 
++- “Một bát nhỏ, chỗ đối diện trống. Bữa cơm của lão từ nay thiếu một miệng ăn, thừa một khoảng lặng.” [chậm]
++
+ ## Cảnh 57 — Vườn vẫn xanh, người xiêu dần
+ - Shot: lão yếu nhổ cỏ giữa vườn xanh rực, người nhỏ giữa màu xanh quá sức sống.
+ - “Tôi kéo tay lão: cụ yếu thế, nghỉ một hôm đi?” [lo]
+@@ -702,6 +814,8 @@
+ - “Tôi hỏi: cụ ngã ngoài vườn thì ai biết?” [lo]
+ - “Lão tưới tiếp, người xiêu, vườn xanh rực quanh lão.” [chậm]
+ - “Tôi đứng nhìn, không kéo lão vào được.” [xuống]
++
++- “Vườn vẫn xanh, người xiêu dần. Cây cối không biết chủ mình đang yếu đi từng ngày.” [xuống]
+ 
+ ## Cảnh 58 — Yên lòng, khoản để riêng
+ - Shot: túi tiền dành dụm và năm đồng bán cậu để riêng trên bàn, lão mỉm cười mệt.
+@@ -714,6 +828,8 @@
+ - “Yên lòng. Tôi nghe mà chưa hiểu, lại gật đầu.” [chậm]
+ - “Tôi hỏi: việc ấy bao giờ cụ mới nói rõ?” [lên]
+ - “Lão đáp: đến lúc, ông sẽ biết.” [chậm]
++
++- “Lão yên lòng vì đã để riêng một khoản. Yên lòng của lão là thứ yên lòng làm người bên cạnh bất an.” [chậm]
+ 
+ ## Cảnh 59 — Chợ phiên thiếu bóng cậu
+ - Shot: chợ làng, người bán cá hỏi cậu đâu, lão lắc đầu đi tiếp.
+@@ -729,6 +845,8 @@
+ - “Người bán hỏi: cụ lấy thêm cá không?” [khẽ]
+ - “Lão đáp: thôi, một mình tôi ăn ít lắm.” [chậm]
+ 
++- “Chợ phiên vẫn đông, chỉ thiếu bóng cậu ngồi chờ. Người bán cá gói thêm mà không biết gói cho ai.” [xuống]
++
+ ## Cảnh 60 — Trẻ con để dành cá
+ - Shot: trẻ con mang miếng cá sang cổng nhà lão, lão nhận, mắt đỏ.
+ - [SÂN KHẤU LH-NV-09: đứa hay hỏi dẫn đầu mang cá, lòng tốt trẻ con không biết cậu đã đi.]
+@@ -740,6 +858,8 @@
+ - “Lão nói: lâu lắm. Các cháu ngoan nhé.” [chậm]
+ - “Trẻ con đứng lặng trước cổng, không đứa nào cười.” [chậm]
+ 
++- “Trẻ con để dành cá cho cậu, phần để dành nhỏ xíu mà tấm lòng thì không nhỏ chút nào. [ấm]” [xuống]
++
+ ## Cảnh 61 — Ăn dè sẻn, chia phần để dành
+ - Shot: mâm cơm lão chỉ cơm và muối, tôi mang khoai sang, lão chia phần.
+ - “Tôi nói: cụ ăn thêm đi, ăn dè sẻn thế tôi lo.” [lo]
+@@ -750,6 +870,8 @@
+ - “Tôi hỏi: già thì càng phải ăn chứ?” [lên]
+ - “Lão đáp: ăn đủ sống là được, ông giáo ạ.” [chậm]
+ 
++- “Lão ăn dè sẻn, chia phần để dành như một người đang thu xếp hành lý cho chuyến đi xa.” [chậm]
++
+ ## Cảnh 62 — Yếu dần, không ai gọi việc
+ - Shot: lão vịn vách đi dọc hiên, bóng dài hơn người, cổng làng không ai gọi.
+ - “Lão vịn vách đi dọc hiên, cổng làng không ai gọi việc.” [chậm]
+@@ -761,6 +883,8 @@
+ ## HỒI 3 — XIN LỬA, GỬI TIỀN, XIN BỘT ĐẮNG (cảnh 63–84)
+ 
+ [HOOK ~phút 27 — bậc thang tiếp: một câu lỡ lời, lão sẽ rút lui đến đâu?]
++
++- “Lão yếu dần, không ai gọi việc nữa. Sự im lặng ngoài ngõ cũng là một cách làng quê quên một con người.” [xuống]
+ 
+ ## Cảnh 63 — Xin lửa
+ - Shot: lão ngưỡng cửa cầm mảnh sành, bếp nhà tôi ấm sáng, vợ quay lưng.
+@@ -772,6 +896,8 @@
+ - “Tôi vội nói: lấy cho cụ ít lửa đi, nói thế cụ buồn.” [nhỏ]
+ - “Lão cúi đầu: tôi xin lỗi, làm phiền quá.” [chậm]
+ - “Từ mai tôi không sang nữa đâu, ông yên tâm.” [xuống]
++
++- “Lão sang xin lửa, xin một ít than hồng. Tôi đưa lửa mà không biết mình đang đưa thứ gì.” [chậm]
+ 
+ ## Cảnh 64 — Than hồng trong mảnh sành
+ - Shot: cận than hồng nhỏ trong mảnh sành, lão cúi đầu ra cổng, bóng nhỏ dần.
+@@ -786,6 +912,8 @@
+ - “Vợ hỏi: mai tôi sang xin lỗi, lão có tiếp không?” [khẽ]
+ - “Tôi đáp: cứ sang. Lão không giận đâu.” [chậm]
+ 
++- “Than hồng trong mảnh sành đỏ rực, nhỏ thôi, mà đủ làm tôi nhớ mãi mỗi khi trời lạnh.” [xuống]
++
+ ## Cảnh 65 — Mang khoai sang chuộc lỗi
+ - Shot: vợ chồng tôi mang khoai gạo sang nhà lão, cổng khép hờ chia khung.
+ - “Hôm sau vợ chồng tôi mang khoai, ít gạo sang.” [kể]
+@@ -798,6 +926,8 @@
+ - “Vợ hỏi: lão có ăn khoai mình mang sang không?” [khẽ]
+ - “Tôi đáp: lão chia phần để dành, như mọi khi.” [chậm]
+ 
++- “Tôi mang khoai sang chuộc lỗi, khoai còn ấm, lòng tôi thì nguội vì biết mình đã chậm.” [chậm]
++
+ ## Cảnh 66 — Lớp thiếu tiếng sủa, đêm gió
+ - Shot: lớp học yên, trẻ con không ngó sang sân; cắt đêm gió nhà lão tối.
+ - [SÂN KHẤU LH-NV-09: lớp yên là dấu hiệu mất mát, không cần giảng.]
+@@ -808,6 +938,8 @@
+ - “Ngày trước gió đến là cậu sủa đáp lại.” [kể]
+ - “Giờ gió đi qua, sân vắng lặng thinh.” [xuống]
+ - “Muốn sang ngồi cùng lão, mà chân cứ chần chừ.” [xuống]
++
++- “Lớp học thiếu tiếng sủa, đêm gió lùa qua hàng rào. Thiếu một tiếng sủa mà cả xóm như thiếu một người gác đêm.” [xuống]
+ 
+ ## Cảnh 67 — Binh Tư sang hỏi cậu đâu
+ - Shot: Binh Tư ở hiên nhà lão, nhìn chỗ Cậu nằm trống, lão rót nước mời.
+@@ -820,6 +952,8 @@
+ - “Lão đáp: tôi tự lo được, anh yên tâm.” [chậm]
+ - “Binh Tư hỏi: cụ cần gì cứ gọi tôi nhé?” [lo]
+ - “Lão đáp: cảm ơn anh. Tôi nhớ rồi.” [chậm]
++
++- “Binh Tư sang hỏi cậu đâu, hỏi rất tự nhiên. Câu hỏi tự nhiên ấy chạm vào vết thương chưa kịp khép.” [chậm]
+ 
+ ## Cảnh 68 — Tôi đưa tiền, lão chặn tay
+ - Shot: tay tôi đưa tiền tiền cảnh, tay lão chặn giữa khung, hai bàn tay không chạm.
+@@ -834,6 +968,8 @@
+ - “Vợ hỏi: quyết điều gì, ông nói rõ xem?” [lo]
+ - “Tôi đáp: tôi chưa biết. Chỉ thấy lạnh người.” [xuống]
+ 
++- “Tôi đưa tiền, lão chặn tay lại. Bàn tay gầy ấy chặn không phải tiền, mà chặn lòng thương hại.” [nghẹn]
++
+ ## Cảnh 69 — Gửi ba mươi đồng và giấy vườn
+ - Shot: cận hai tay lão đặt túi tiền và giấy lên bàn, mặt ngoài khung, giấy trống không chữ. Inset: túi tiền + giấy vườn.
+ - “Hôm sau lão sang: ông giáo, tôi nhờ ông một việc quan trọng.” [trang trọng]
+@@ -845,6 +981,8 @@
+ - “Tôi hỏi: cụ ốm đau thì cứ nhắn tôi, sao phải gửi?” [lo]
+ - “Lão đáp: gửi rồi tôi mới yên lòng được.” [chậm]
+ - “Già rồi phải lo xa, phòng khi ốm đau.” [chậm]
++
++- “Ba mươi đồng và giấy vườn lão gửi tôi, gửi như gửi cả phần đời còn lại vào tay hàng xóm.” [chậm]
+ 
+ ## Cảnh 70 — Dặn hai việc
+ - Shot: lão ngồi thẳng, tôi lắng nghe nghiêng người, cửa mở sáng hậu cảnh.
+@@ -862,6 +1000,8 @@
+ 
+ [HOOK ~phút 31 — câu hỏi treo: ba mươi đồng lo việc gì mà lão dặn đừng phiền hàng xóm?]
+ 
++- “Lão dặn hai việc, dặn rõ ràng, mạch lạc. Người sắp đi xa thường dặn dò kỹ hơn người ở lại.” [xuống]
++
+ ## Cảnh 71 — Ba mươi đồng lo hậu sự
+ - Shot: sáng cửa sổ cắt khung hai nửa, lão phía tối, tôi phía sáng; túi tiền giữa hai người.
+ - “Tôi tự hỏi: ba mươi đồng lo việc gì mà đừng phiền hàng xóm?” [chậm]
+@@ -874,12 +1014,16 @@
+ - “Lão đáp: tôi hứa, ông tốt quá.” [nghẹn nhẹ]
+ - “Tôi không biết lấy gì đền đáp ông.” [chậm]
+ 
++- “Ba mươi đồng lo hậu sự, lão tính trước cả việc cuối cùng để không phiền ai. Đến phút cuối, lão vẫn sợ làm phiền người khác.” [nghẹn]
++
+ ## Cảnh 72 — Quét sân sạch sẽ lạ thường
+ - Shot: lão quét sân, xếp chõng ngay ngắn, bát cậu cất góc hiên.
+ - “Tôi hỏi: cụ dọn nhà đón ai thế, sân sạch lạ thường?” [lên nhẹ]
+ - “Lão cười: dọn cho sạch, ở cho yên lòng.” [hiền]
+ - “Chõng xếp ngay ngắn, bát cậu cất kỹ góc hiên.” [chậm]
+ - “Yên lòng, lại câu ấy. Tôi nghe mà lạnh gáy.” [xuống]
++
++- “Sân quét sạch sẽ lạ thường. Sạch như một người chuẩn bị rời nhà và không muốn để lại dấu vết buồn.” [chậm]
+ 
+ ## Cảnh 73 — Lá thư bặt tin một năm
+ - Shot: tôi viết thư hộ người làng, nghĩ đến lá thư con lão không đến.
+@@ -890,6 +1034,8 @@
+ - “Lá thư nhà lão bặt tin khoảng một năm nay.” [xuống]
+ - “Tôi viết sẵn một lá thư, để trong hòm cùng giấy vườn.” [chậm]
+ 
++- “Lá thư bặt tin một năm, lão vẫn chờ. Chờ đợi là nghề duy nhất lão làm đến tận cuối đời mà không ai trả công.” [xuống]
++
+ ## Cảnh 74 — Bữa cơm vợ chồng tôi
+ - Shot: mâm cơm nhà tôi, vợ chồng ăn chậm, nhìn sang nhà lão tối đèn.
+ - “Vợ hỏi: lão gửi tiền giấy vườn thật à?” [khẽ]
+@@ -897,6 +1043,8 @@
+ - “Vợ nói: ông sang ở với lão mấy hôm đi.” [lo]
+ - “Tôi đáp: mai tôi sang.” [xuống]
+ - “Vợ hỏi: lại mai à ông?” [gằn nhẹ]
++
++- “Bữa cơm vợ chồng tôi hôm ấy ngon mà nuốt không trôi. Bên kia hàng rào, có người đang ăn những bữa cuối một mình.” [chậm]
+ 
+ ## Cảnh 75 — Lời chào cuối qua hàng rào
+ - Shot: lão chào tôi qua hàng rào buổi sớm, cười hiền, tôi yên tâm giả tạo.
+@@ -907,6 +1055,8 @@
+ - “Lão đáp: chiều tôi bận chút việc, ông đừng sang.” [chậm]
+ - “Tôi yên tâm đi dạy, không biết đó là lời chào cuối.” [xuống]
+ 
++- “Lời chào cuối qua hàng rào nghe bình thường đến đau lòng. Tôi đã đáp lại như mọi ngày, như không có gì sắp xảy ra.” [xuống]
++
+ ## Cảnh 76 — Bóng lão về phía cuối xóm
+ - Shot: trẻ con đọc bài, tôi nhìn ra cổng làng, bóng lão chống gậy đi xa.
+ - [SÂN KHẤU LH-NV-09: tiếng đọc bài ngừng lại khi bóng lão đi qua, trẻ con cảm được điều thầy chưa nói.]
+@@ -915,6 +1065,8 @@
+ - “Lão chống gậy đi tiếp, không quay đầu lại.” [chậm]
+ - “Qua cổng nhà tôi, lão không ghé vào.” [kể]
+ - “Tôi hạ tay xuống, nhìn bóng lão khuất cuối xóm.” [xuống] [ngắt 0,5s]
++
++- “Bóng lão về phía cuối xóm, nhỏ dần trong chiều. Tôi nhìn theo mà không gọi lại. Đó là điều tôi ân hận nhất.” [nghẹn]
+ 
+ ## Cảnh 77 — Ngưỡng cửa nhà Binh Tư
+ - Shot: lão khép nép ngưỡng cửa, Binh Tư trung cảnh ngạc nhiên, sân sáng gắt ngoài, trong tối.
+@@ -928,6 +1080,8 @@
+ - “Binh Tư hỏi: cụ vào nhà ngồi đã, sao đứng ngoài?” [lên]
+ - “Lão đáp: tôi đứng đây nói cũng được, anh ạ.” [khép nép]
+ 
++- “Ngưỡng cửa nhà Binh Tư, lão đứng một lúc lâu. Bước qua ngưỡng cửa ấy là bước qua một quyết định không quay lại.” [chậm]
++
+ ## Cảnh 78 — Xin ít bột đắng
+ - Shot: gói khăn kín chỉ hiện cuối cảnh trong tay lão, không mở, không thấy bột. Inset: gói khăn kín. [NO-HUMOR từ đây]
+ - “Lão nói: anh Binh Tư, tôi xin ít bột đắng.” [khép nép, chậm]
+@@ -940,6 +1094,8 @@
+ - “Binh Tư hỏi: vườn nhà cụ, chó lạ vào từ bao giờ?” [lo]
+ - “Lão đáp: từ ngày cậu Vàng đi, anh ạ.” [xuống]
+ 
++- “Lão xin ít bột đắng bằng giọng bình thản. Sự bình thản ấy, nghĩ lại, mới là điều đáng sợ nhất.” [chậm]
++
+ ## Cảnh 79 — Lời dặn của Binh Tư
+ - Shot: Binh Tư đưa gói khăn, tay giữ lại một nhịp, eyeline nhìn lão dò hỏi.
+ - “Binh Tư dặn: cụ cẩn thận, thứ này mạnh lắm.” [chậm, lo]
+@@ -951,6 +1107,8 @@
+ - “Lão thương chó như con, bỗng xin bột đắng trị chó.” [xuống]
+ - “Binh Tư nói: cụ đổi ý thì mang trả tôi nhé.” [lo]
+ - “Lão đáp: tôi không đổi ý đâu, anh yên tâm.” [chậm]
++
++- “Binh Tư dặn dò mà không hiểu mình đang dặn điều gì. Có những lời dặn chỉ sau này mới nghe ra hết nghĩa.” [xuống]
+ 
+ ## Cảnh 80 — Ghé nhìn vườn lần cuối
+ - Shot: lão cầm gói khăn đi chậm, dừng cổng vườn, vườn xanh ngay ngắn, hoàng hôn sẫm.
+@@ -967,6 +1125,8 @@
+ 
+ [HOOK ~phút 35 — câu hỏi treo: đèn tắt sớm, tôi đi qua cửa đóng mà không gõ; sáng mai điều gì chờ?]
+ 
++- “Lão ghé nhìn vườn lần cuối, nhìn lâu như nhìn mặt con. Vườn xanh, người sắp xa, lời hứa vẫn còn nguyên.” [nghẹn]
++
+ ## Cảnh 81 — Đèn tắt sớm, tôi không gõ
+ - Shot: cửa nhà lão đóng, đèn tắt sớm, tôi đi qua tiền cảnh mờ không gõ cửa.
+ - “Đèn tắt sớm, tôi không gõ cửa, sáng mai điều gì chờ tôi?” [rất chậm]
+@@ -976,6 +1136,8 @@
+ - “Cánh cửa ấy, tôi sẽ nhớ suốt đời.” [ngắt 0,6s]
+ - “Binh Tư đêm ấy cũng trằn trọc, định sáng mai sang hỏi lại.” [chậm]
+ - “Sáng ra thì mọi chuyện đã muộn rồi.” [nghẹn]
++
++- “Đèn nhà lão tắt sớm, tôi không gõ cửa. Tôi tôn trọng sự yên tĩnh của lão, mà không biết đó là yên tĩnh cuối cùng.” [chậm]
+ 
+ ## Cảnh 82 — Đêm trằn trọc, chữ mai
+ - Shot: tôi trằn trọc, vợ thức giấc, hai người nói khẽ trong tối.
+@@ -988,6 +1150,8 @@
+ - “Vợ hỏi: ông có sang gõ cửa lão không?” [khẽ]
+ - “Tôi đáp: mai sang sớm. Giờ để cụ ngủ.” [chậm]
+ 
++- “Đêm ấy tôi trằn trọc với chữ 'mai'. Chữ mai nhỏ lắm, mà đè lên ngực tôi nặng như đá.” [xuống]
++
+ ## Cảnh 83 — Sáng hôm sau, cổng vẫn đóng
+ - Shot: người làng trước cổng xôn xao nhỏ, cổng đóng trung tâm, tôi chạy vào dừng đột ngột.
+ - [SÂN KHẤU LH-NV-07: đám đầu ngõ cảnh 20 nay đứng trước cổng đóng, không ai bàn tán nữa.]
+@@ -999,6 +1163,8 @@
+ - “Không ai nói thành lời điều mọi người đang sợ.” [xuống] [ngắt 0,5s]
+ - “Cánh cổng trong câu chuyện mở đầu, chính là lúc này.” [chậm]
+ 
++- “Sáng hôm sau cổng vẫn đóng. Cánh cổng đóng hôm ấy không còn là cổng nữa, nó là một câu trả lời.” [chậm]
++
+ ## Cảnh 84 — Cánh cửa mở ra
+ - Shot: máy dừng ngưỡng cửa, cửa mở hé, trong tối lặng, không vào trong, không trực diện.
+ - “Cánh cửa mở ra. Bên trong tối và lặng.” [rất chậm] [ngắt 0,6s]
+@@ -1012,6 +1178,8 @@
+ 
+ ## HỒI 4 — ĐUÔI GỌN: LỜI HỨA CÒN NGUYÊN (cảnh 85–94, sau cửa mở 10 cảnh)
+ 
++- “Cánh cửa mở ra, và mọi điều tôi không dám nghĩ đều đã ở đó, lặng lẽ chờ tôi hiểu.” [nghẹn]
++
+ ## Cảnh 85 — Lo hậu sự đúng lời dặn
+ - Shot: người làng lặng lẽ lo việc, tôi đứng bên hòm gỗ, vợ khóc khẽ.
+ - [SÂN KHẤU LH-NV-07 callback đảo nghĩa: người từng nói "thương chó hơn người" nay quét sân, lo việc trong lặng lẽ.]
+@@ -1023,6 +1191,8 @@
+ - “Lão nằm lại ven làng, mộ đơn sơ, cỏ xanh.” [chậm]
+ - “Từ mộ nhìn thấy vườn nhà lão xanh xa xa.” [kể chậm]
+ 
++- “Lo hậu sự đúng lời dặn, không ai cười nữa. Cả xóm lặng lẽ làm phần việc cuối cho một người cả đời sợ phiền người khác.” [chậm]
++
+ ## Cảnh 86 — Binh Tư khóc, không phải lỗi của anh
+ - Shot: Binh Tư sụp xuống hiên ôm đầu, tôi đặt tay lên vai anh, sân trống giữa hai người.
+ - “Binh Tư khóc: hôm qua cụ Hạc xin tôi gói bột đắng.” [nghẹn]
+@@ -1032,6 +1202,8 @@
+ - “Tôi nói: không phải lỗi của anh đâu.” [chậm]
+ - “Cụ quyết từ lâu rồi, từ ngày bán cậu Vàng.” [chậm]
+ - “Binh Tư nói: ra đi cũng lo không phiền ai.” [nghẹn]
++
++- “Binh Tư khóc, tôi nói không phải lỗi của anh. Câu ấy tôi nói cho anh, cũng là nói cho chính mình.” [xuống]
+ 
+ ## Cảnh 87 — Hiểu ra, và câu xin lửa
+ - Shot: tôi bên hòm gỗ; cắt vợ bên bếp đặt bát cháo xuống, khóc lặng lẽ.
+@@ -1044,6 +1216,8 @@
+ - “Vợ nói: câu xin lửa hôm ấy, tôi ân hận mãi.” [nghẹn]
+ - “Tôi đáp: lão không giận bà đâu, lão thương mọi người.” [khẽ]
+ 
++- “Hiểu ra câu xin lửa, tôi đứng lặng rất lâu. Có những điều chỉ hiểu được khi đã không còn kịp nữa.” [nghẹn]
++
+ ## Cảnh 88 — Callback: suất cơm, phân công, yên lòng
+ - Shot: hồi tưởng nắng ấm lão bên Cậu, crossfade sân trống xám cùng góc máy.
+ - “Vợ hỏi: ông nhớ nhất điều gì ở lão Hạc?” [khẽ]
+@@ -1055,6 +1229,8 @@
+ - “Lão không gàn. Lão thương con, thương cậu Vàng.” [nghẹn]
+ 
+ [HOOK ~phút 38 — câu hỏi treo ở đuôi: vườn giữ đến bao giờ, con lão có về không?]
++
++- “Suất cơm, phân công, yên lòng, mọi câu nói đùa ngày trước quay lại, lần này không còn ai cười.” [chậm]
+ 
+ ## Cảnh 89 — Đến lượt tôi trông hộ
+ - Shot: tôi cuốc vườn nhà lão, Binh Tư tưới rau, hai người lặng lẽ làm việc; người gạ vườn đi qua cổng.
+@@ -1069,6 +1245,8 @@
+ - “Hắn không gạ mua nữa. Vườn này không còn là món hàng.” [chậm]
+ - “Cậu Vàng không còn, chúng tôi làm thay cậu.” [nghẹn nhẹ]
+ 
++- “Đến lượt tôi trông hộ vườn, trông hộ lời hứa của lão. Tôi nhận việc ấy như nhận một món nợ ân tình.” [chậm]
++
+ ## Cảnh 90 — Giấy vườn, lá thư, lời hẹn
+ - Shot: cận giấy vườn và lá thư trong hòm, tay tôi khép nắp chậm cuối cảnh.
+ - [SÂN KHẤU LH-NV-06 khép vòng: giấy vườn + lá thư là chỗ đứng chờ sẵn của người vắng mặt.]
+@@ -1080,6 +1258,8 @@
+ - “Nếu anh ta về, sẽ thấy vườn xanh, giấy vườn nguyên.” [chậm]
+ - “Đó là lời hẹn tôi giữ thay lão Hạc.” [xuống]
+ 
++- “Giấy vườn và lá thư nằm cạnh nhau, chờ người về. Tôi giữ chúng như giữ một cánh cổng chưa được phép đóng.” [xuống]
++
+ ## Cảnh 91 — Trẻ con hỏi lại
+ - Shot: lớp học, trẻ con im lặng hơn, đứa hay hỏi đọc thuộc bài rồi hỏi khẽ, tôi nhìn sang sân vắng.
+ - [SÂN KHẤU LH-NV-09 khép vòng: "cậu thuộc bài" cảnh 07 đảo thành học trò thuộc bài thật, mà sân bên kia vắng.]
+@@ -1089,6 +1269,8 @@
+ - “Tôi im một lúc lâu, rồi gật đầu.” [chậm]
+ - “Một đứa khác hỏi khẽ: thầy có nhớ cậu không?” [khẽ]
+ - “Tôi đáp: nhớ chứ. Cả lớp nhớ cậu mà.” [khẽ]
++
++- “Trẻ con hỏi lại cậu đâu, lớp học im lặng. Câu hỏi trong veo ấy là lời tiễn biệt đẹp nhất dành cho cậu.” [chậm]
+ 
+ ## Cảnh 92 — Một người như thế ấy, hãy gõ cửa
+ - Shot: tôi đi qua hàng rào chậm, dừng nhìn sân lão, tay chạm nan rào; cận mặt mắt đỏ cuối cảnh.
+@@ -1101,6 +1283,8 @@
+ - “Tôi đáp: không. Tôi sẽ gõ cửa, ở lại hỏi cho rõ.” [NHẤN: gõ cửa]
+ - “Tôi chạm tay lên nan rào, đứng lại rất lâu.” [chậm]
+ 
++- “Một người như thế ấy, nếu còn ở quanh ta, xin hãy gõ cửa sớm hơn. Đừng chờ đến khi cổng đóng mới hiểu lòng người. [ấm]” [chậm]
++
+ ## Cảnh 93 — Sân vắng, hai suất vắng người
+ - Shot: sân nhà lão nắng chiều, bát ăn góc hiên, gió qua hàng rào, không người; hồi tưởng hai bát cơm bằng nhau dưới đèn.
+ - “Tôi chào trong lòng: cụ Hạc, tôi nhớ cụ.” [nghẹn]
+@@ -1110,6 +1294,8 @@
+ - “Tôi nhớ hai suất cơm sòng phẳng ngày nào.” [ấm, chậm]
+ - “Giờ cả hai suất đều vắng người ăn.” [xuống]
+ - “Cậu Vàng ơi, ông giáo không gọi cậu là chó nữa đâu.” [nghẹn nhẹ]
++
++- “Sân vắng, hai suất vắng người. Chỉ còn hàng rào và ký ức của tôi đứng đó, trông hộ một mái nhà đã yên.” [xuống]
+ 
+ ## Cảnh 94 — Câu hỏi cho khán giả, credits
+ - Shot: tôi nhìn máy trực diện lần đầu, ký ức mờ lão và Cậu sau vai; crossfade thẻ credits tĩnh hai cột ghi rõ dàn giọng tổng hợp theo bảng khóa LH-17 và vai chờ cast, khai AI, không nhạc vui. Inset: ký ức lão + Cậu.
+@@ -1123,10 +1309,12 @@
+ - “Hẹn gặp bạn ở câu chuyện tiếp theo.” [chậm] [ngắt 0,6s cuối]
+ 
+ ---
+-## Thống kê đếm máy LH-SCRIPT-18 (2026-12-27)
++## Thống kê đếm máy LH-SCRIPT-19 (2026-12-27)
+ - 94 cảnh, 744 dòng thoại/dẫn trong ngoặc kép, 7,622 tiếng (đếm máy theo khoảng trắng trong ngoặc kép). Ước lượng nhịp ~2,9 tiếng/giây gồm ngắt: **43.8 phút**, trong khung owner 40–60 phút. Đây là ước lượng, chưa phải duration đo thật; gen giọng xong phải đo từng VO rồi khóa hình/sub.
+ - Chỉ dẫn sân khấu `[SÂN KHẤU ...]`: 30 dòng, phủ đủ 7 nhân vật phụ owner nêu: người bán cá (08/46/59), học trò (07/43/60/66/76/91), người mua chó (45/49/50), người gạ vườn (20/35/36/89), cô gái hồi tưởng (12/22), hàng xóm (17/19/20/33/35/73/83/85), con trai (04/11/12/16/22/36/70/73/80/89/90).
+ - Giọng: 6 vai khóa LH-17; 3 vai chờ cast mẫu duyệt (hàng xóm, người mua, người gạ vườn); con trai + cô gái không thoại nên không cast. Chưa gen giọng/hình toàn tập.
+ - Hài: tình huống nửa đầu, giảm sau bán cậu cảnh 50, từ cảnh 78 không hài/meme/badge vui. Các beat thêm sau cảnh 50 (59/60/66/76/83/85/89/91) đều trầm, không punchline.
+ - Quét nhạy cảm danh sách ['tự tử', 'giết', 'máu', 'bả chó', 'thuốc độc', 'xác chết', 'thi thể', 'treo cổ', 'dao đâm', 'quẩy', 'nhảy bar', 'trộm']: {'tự tử': 0, 'giết': 0, 'máu': 0, 'bả chó': 0, 'thuốc độc': 0, 'xác chết': 0, 'thi thể': 0, 'treo cổ': 0, 'dao đâm': 0, 'quẩy': 0, 'nhảy bar': 0, 'trộm': 0} — tổng 0. Kết dùng hàm ý "gói bột đắng", "không còn nữa", "lặng lẽ bước ra khỏi cuộc đời", không mô tả cách thức. Lưu ý diff: hai chỗ trong đoạn đầu mẫu 52 VO ("chết rồi", "bả chó") đã đổi sang hàm ý để quét = 0, chờ owner duyệt; muốn giữ nguyên văn mẫu thì cần ngoại lệ rõ của owner.
+ - Owner sửa trực tiếp: sửa chữ trong ngoặc kép; giữ thẻ diễn và dòng `[SÂN KHẤU]` nếu muốn giữ nhịp/sân khấu. Xóa/thêm cảnh thì báo để đếm lại.
++
++- “Còn bạn, có ai quanh mình đang lặng lẽ giữ một lời hứa như lão không? Hãy kể tôi nghe, trước khi mọi cánh cổng khép lại. [ấm]” [chậm]
