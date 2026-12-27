@@ -1,0 +1,1373 @@
+{
+ "code": "LH-VI-DOC-48",
+ "source_script": "LH-VI-SCRIPT-48",
+ "scenes": 94,
+ "slowmotion_scenes": [
+  34,
+  49
+ ],
+ "repos": [
+  "gl-transitions/gl-transitions",
+  "scriptituk/xfade-easing",
+  "FFmpeg xfade",
+  "PowerPoint Morph"
+ ],
+ "items": [
+  {
+   "scene": 1,
+   "title": "Cụ Hạc không còn nữa rồi",
+   "fx_doc37": "FREEZE 0,4s ở tiếng cổng + zoom-punch nhẹ vào chén trà, rồi crossfade.",
+   "types": [
+    "đứng hình phản ứng",
+    "phóng/thu chậm",
+    "mờ dần",
+    "mờ chồng"
+   ],
+   "duration_s": 0.3,
+   "slowmotion": false,
+   "variants": [
+    "đứng hình phản ứng: gl-transitions `ZoomPunch/freeze` → FFmpeg xfade `zoomin + freeze` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph: phóng 1,00→1,06 rồi đứng hình",
+    "phóng/thu chậm: gl-transitions `CrossZoom` → FFmpeg xfade `zoomin` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph zoom 1,00→1,08 easing cubic",
+    "mờ dần: gl-transitions `Fade` → FFmpeg xfade `fade` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph opacity 1→0",
+    "mờ chồng: gl-transitions `CrossFade` → FFmpeg xfade `fade/dissolve` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph hòa hai lớp"
+   ]
+  },
+  {
+   "scene": 2,
+   "title": "Cậu nghe thấy đấy",
+   "fx_doc37": "PANEL-SLIDE từ phải, khớp eyeline cậu → ông giáo.",
+   "types": [
+    "ô truyện trượt vào",
+    "lia máy chậm"
+   ],
+   "duration_s": 0.45,
+   "slowmotion": false,
+   "variants": [
+    "ô truyện trượt vào: gl-transitions `DirectionalWipe/panel` → FFmpeg xfade `slideleft/smoothleft` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph ô truyện trượt+phóng 0,92→1,00",
+    "lia máy chậm: gl-transitions `DirectionalWipe` → FFmpeg xfade `smoothleft/right` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph lia 5% easing"
+   ]
+  },
+  {
+   "scene": 3,
+   "title": "Hai suất, sòng phẳng",
+   "fx_doc37": "MATCH-CUT hai bát cơm → mặt lão, crossfade.",
+   "types": [
+    "cắt khớp hình",
+    "mờ dần",
+    "mờ chồng"
+   ],
+   "duration_s": 0.6,
+   "slowmotion": false,
+   "variants": [
+    "cắt khớp hình: gl-transitions `Morph/match-cut` → FFmpeg xfade `fade (match-cut)` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph đạo cụ cùng vị trí/kích thước",
+    "mờ dần: gl-transitions `FadeGrayscale` → FFmpeg xfade `fadegrays` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph màu→xám→mờ",
+    "mờ chồng: gl-transitions `Morph (gl)` → FFmpeg xfade `dissolve` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph biến hình mềm đạo cụ"
+   ]
+  },
+  {
+   "scene": 4,
+   "title": "Phải phép với ai",
+   "fx_doc37": "ZOOM chậm vào khoảng trống, dip nhẹ.",
+   "types": [
+    "tối dần",
+    "phóng/thu chậm"
+   ],
+   "duration_s": 0.6,
+   "slowmotion": false,
+   "variants": [
+    "tối dần: gl-transitions `FadeBlack` → FFmpeg xfade `fadeblack` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph tối dần",
+    "phóng/thu chậm: gl-transitions `DirectionalWarp/zoom` → FFmpeg xfade `zoomin` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph zoom+lia 3% theo eyeline"
+   ]
+  },
+  {
+   "scene": 5,
+   "title": "Mặt ông hứa rồi",
+   "fx_doc37": "WHIP-PAN ngắn vợ → ông giáo đúng punchline, freeze reaction 0,3s.",
+   "types": [
+    "đứng hình phản ứng",
+    "lia máy nhanh",
+    "lia máy chậm"
+   ],
+   "duration_s": 0.3,
+   "slowmotion": false,
+   "variants": [
+    "đứng hình phản ứng: gl-transitions `CrossZoom/freeze` → FFmpeg xfade `zoomin + freeze` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph: thu nhẹ 1,04→1,00, giữ phản ứng",
+    "lia máy nhanh: gl-transitions `DirectionalWarp` → FFmpeg xfade `smoothleft (nhanh)` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph whip-pan 0,3s",
+    "lia máy chậm: gl-transitions `Wind/pan` → FFmpeg xfade `slideleft` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph lia theo hướng nhìn"
+   ]
+  },
+  {
+   "scene": 6,
+   "title": "Ai trông cụ",
+   "fx_doc37": "SPLIT-WIPE theo nan rào mở sang cảnh lớp học.",
+   "types": [
+    "chia khung ghép hình"
+   ],
+   "duration_s": 0.6,
+   "slowmotion": false,
+   "variants": [
+    "chia khung ghép hình: gl-transitions `Puzzle/split` → FFmpeg xfade `diagtl/diagbr` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph các ô ghép lệch 0,08–0,12s"
+   ]
+  },
+  {
+   "scene": 7,
+   "title": "Cậu thuộc bài hơn cả lớp",
+   "fx_doc37": "PANEL-SLIDE lớp học, manpu sao nhỏ quanh cậu.",
+   "types": [
+    "ô truyện trượt vào",
+    "lia máy chậm"
+   ],
+   "duration_s": 0.45,
+   "slowmotion": false,
+   "variants": [
+    "ô truyện trượt vào: gl-transitions `WindowSlice/panel` → FFmpeg xfade `hlslice` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph ô truyện cắt lát ghép vào",
+    "lia máy chậm: gl-transitions `DirectionalWipe` → FFmpeg xfade `smoothleft/right` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph lia 5% easing"
+   ]
+  },
+  {
+   "scene": 8,
+   "title": "Đầu cá và lời mặc cả",
+   "fx_doc37": "MATCH-CUT xu trong tay → gói lá chuối cuối cảnh.",
+   "types": [
+    "cắt khớp hình"
+   ],
+   "duration_s": 0.6,
+   "slowmotion": false,
+   "variants": [
+    "cắt khớp hình: gl-transitions `CrossZoom/match-cut` → FFmpeg xfade `zoomin (match-cut)` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph phóng vào đạo cụ→mở cảnh sau"
+   ]
+  },
+  {
+   "scene": 9,
+   "title": "Bát canh của nhà bên kia",
+   "fx_doc37": "Crossfade theo làn khói (smoke-wipe mềm).",
+   "types": [
+    "mờ dần",
+    "mờ chồng"
+   ],
+   "duration_s": 0.6,
+   "slowmotion": false,
+   "variants": [
+    "mờ dần: gl-transitions `Fade` → FFmpeg xfade `fade` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph opacity 1→0",
+    "mờ chồng: gl-transitions `CrossFade` → FFmpeg xfade `fade/dissolve` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph hòa hai lớp"
+   ]
+  },
+  {
+   "scene": 10,
+   "title": "Chỗ của cậu, không ai giành",
+   "fx_doc37": "ZOOM-PUNCH nhẹ vào góc chõng rồi pull-back.",
+   "types": [
+    "phóng/thu chậm"
+   ],
+   "duration_s": 0.3,
+   "slowmotion": false,
+   "variants": [
+    "phóng/thu chậm: gl-transitions `CrossZoom` → FFmpeg xfade `zoomin` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph zoom 1,00→1,08 easing cubic"
+   ]
+  },
+  {
+   "scene": 11,
+   "title": "Con cụ đâu, sao bặt thư",
+   "fx_doc37": "DIP-TO-EMPTY: fade qua khung sân trống 0,5s.",
+   "types": [
+    "tối dần",
+    "mờ dần"
+   ],
+   "duration_s": 0.6,
+   "slowmotion": false,
+   "variants": [
+    "tối dần: gl-transitions `CircleClose/dip` → FFmpeg xfade `circleclose` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph khép tối quanh chủ thể",
+    "mờ dần: gl-transitions `FadeGrayscale` → FFmpeg xfade `fadegrays` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph màu→xám→mờ"
+   ]
+  },
+  {
+   "scene": 12,
+   "title": "Đám cưới hụt",
+   "fx_doc37": "PAGE-TURN comic chậm vào hồi tưởng, màu ấm hơn.",
+   "types": [
+    "lật trang"
+   ],
+   "duration_s": 0.6,
+   "slowmotion": false,
+   "variants": [
+    "lật trang: gl-transitions `BookFlip/page-curl` → FFmpeg xfade `xfade-easing pagecurl (biểu thức)` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph lật trang hồi tưởng"
+   ]
+  },
+  {
+   "scene": 13,
+   "title": "Tiền của con, không đụng vào",
+   "fx_doc37": "FREEZE trên túi tiền 0,4s, crossfade.",
+   "types": [
+    "đứng hình phản ứng",
+    "mờ dần",
+    "mờ chồng"
+   ],
+   "duration_s": 0.4,
+   "slowmotion": false,
+   "variants": [
+    "đứng hình phản ứng: gl-transitions `ZoomPunch/freeze` → FFmpeg xfade `zoomin + freeze` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph: phóng 1,00→1,06 rồi đứng hình",
+    "mờ dần: gl-transitions `Fade` → FFmpeg xfade `fade` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph opacity 1→0",
+    "mờ chồng: gl-transitions `Morph (gl)` → FFmpeg xfade `dissolve` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph biến hình mềm đạo cụ"
+   ]
+  },
+  {
+   "scene": 14,
+   "title": "Vườn của con, tôi trông hộ",
+   "fx_doc37": "PAN dọc theo hàng rào (camera pan trong hình tĩnh).",
+   "types": [
+    "lia máy chậm"
+   ],
+   "duration_s": 0.6,
+   "slowmotion": false,
+   "variants": [
+    "lia máy chậm: gl-transitions `Wind/pan` → FFmpeg xfade `slideleft` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph lia theo hướng nhìn"
+   ]
+  },
+  {
+   "scene": 15,
+   "title": "Gói cá trong lá chuối",
+   "fx_doc37": "MATCH-CUT gói cá chợ 08 → gói cá bữa cơm.",
+   "types": [
+    "cắt khớp hình"
+   ],
+   "duration_s": 0.6,
+   "slowmotion": false,
+   "variants": [
+    "cắt khớp hình: gl-transitions `Morph/match-cut` → FFmpeg xfade `fade (match-cut)` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph đạo cụ cùng vị trí/kích thước"
+   ]
+  },
+  {
+   "scene": 16,
+   "title": "Đêm trăng, hai người bạn già",
+   "fx_doc37": "IRIS-IN chậm từ trăng xuống sân.",
+   "types": [
+    "khép/mở vòng tròn"
+   ],
+   "duration_s": 0.6,
+   "slowmotion": false,
+   "variants": [
+    "khép/mở vòng tròn: gl-transitions `CircleOpen` → FFmpeg xfade `circleopen` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph mở vòng từ nguồn sáng"
+   ]
+  },
+  {
+   "scene": 17,
+   "title": "Mượn cậu trông nhà",
+   "fx_doc37": "PANEL-SLIDE + freeze cậu nghiêm trang gây cười.",
+   "types": [
+    "đứng hình phản ứng",
+    "ô truyện trượt vào",
+    "lia máy chậm"
+   ],
+   "duration_s": 0.4,
+   "slowmotion": false,
+   "variants": [
+    "đứng hình phản ứng: gl-transitions `CrossZoom/freeze` → FFmpeg xfade `zoomin + freeze` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph: thu nhẹ 1,04→1,00, giữ phản ứng",
+    "ô truyện trượt vào: gl-transitions `DirectionalWipe/panel` → FFmpeg xfade `slideleft/smoothleft` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph ô truyện trượt+phóng 0,92→1,00",
+    "lia máy chậm: gl-transitions `DirectionalWipe` → FFmpeg xfade `smoothleft/right` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph lia 5% easing"
+   ]
+  },
+  {
+   "scene": 18,
+   "title": "Binh Tư bị cậu xét duyệt",
+   "fx_doc37": "ZOOM-PUNCH qua lại Binh Tư ↔ cậu (shot-reverse panel).",
+   "types": [
+    "phóng/thu chậm",
+    "lia máy chậm"
+   ],
+   "duration_s": 0.3,
+   "slowmotion": false,
+   "variants": [
+    "phóng/thu chậm: gl-transitions `DirectionalWarp/zoom` → FFmpeg xfade `zoomin` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph zoom+lia 3% theo eyeline",
+    "lia máy chậm: gl-transitions `Wind/pan` → FFmpeg xfade `slideleft` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph lia theo hướng nhìn"
+   ]
+  },
+  {
+   "scene": 19,
+   "title": "Gà lạc và tiếng sủa cả xóm",
+   "fx_doc37": "WHIP-PAN theo đàn gà, sfx chữ bật rồi tắt trước punchline.",
+   "types": [
+    "lia máy nhanh",
+    "lia máy chậm"
+   ],
+   "duration_s": 0.3,
+   "slowmotion": false,
+   "variants": [
+    "lia máy nhanh: gl-transitions `GlitchMemories nhẹ` → FFmpeg xfade `hlslice (nhanh)` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph gạt nhanh hài",
+    "lia máy chậm: gl-transitions `DirectionalWipe` → FFmpeg xfade `smoothleft/right` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph lia 5% easing"
+   ]
+  },
+  {
+   "scene": 20,
+   "title": "Đầu ngõ bàn tán",
+   "fx_doc37": "PANEL-SLIDE ngang đầu ngõ như dải truyện tranh.",
+   "types": [
+    "ô truyện trượt vào",
+    "lia máy chậm"
+   ],
+   "duration_s": 0.45,
+   "slowmotion": false,
+   "variants": [
+    "ô truyện trượt vào: gl-transitions `WindowSlice/panel` → FFmpeg xfade `hlslice` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph ô truyện cắt lát ghép vào",
+    "lia máy chậm: gl-transitions `Wind/pan` → FFmpeg xfade `slideleft` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph lia theo hướng nhìn"
+   ]
+  },
+  {
+   "scene": 21,
+   "title": "Tôi cũng từng cười",
+   "fx_doc37": "DISSOLVE ký ức, màu nhạt dần về hiện tại.",
+   "types": [
+    "hòa hình"
+   ],
+   "duration_s": 0.6,
+   "slowmotion": false,
+   "variants": [
+    "hòa hình: gl-transitions `Morph (gl)` → FFmpeg xfade `dissolve` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph hòa ký ức"
+   ]
+  },
+  {
+   "scene": 22,
+   "title": "Chải lông, dặn cậu đón chủ",
+   "fx_doc37": "PAGE-TURN tưởng tượng, rồi snap về thực tại ở câu chốt.",
+   "types": [
+    "lật trang"
+   ],
+   "duration_s": 0.6,
+   "slowmotion": false,
+   "variants": [
+    "lật trang: gl-transitions `PageCurl` → FFmpeg xfade `xfade-easing pagecurl` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph cuốn trang tưởng tượng"
+   ]
+  },
+  {
+   "scene": 23,
+   "title": "Ngày giỗ, cậu không sủa",
+   "fx_doc37": "Crossfade rất chậm, không FX vui.",
+   "types": [
+    "mờ dần",
+    "mờ chồng"
+   ],
+   "duration_s": 0.6,
+   "slowmotion": false,
+   "variants": [
+    "mờ dần: gl-transitions `FadeGrayscale` → FFmpeg xfade `fadegrays` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph màu→xám→mờ",
+    "mờ chồng: gl-transitions `CrossFade` → FFmpeg xfade `fade/dissolve` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph hòa hai lớp"
+   ]
+  },
+  {
+   "scene": 24,
+   "title": "Ngóng thư đầu ngõ",
+   "fx_doc37": "ZOOM-OUT chậm để khoảng trống nuốt bóng người.",
+   "types": [
+    "phóng/thu chậm"
+   ],
+   "duration_s": 0.6,
+   "slowmotion": false,
+   "variants": [
+    "phóng/thu chậm: gl-transitions `CrossZoom` → FFmpeg xfade `zoomin` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph zoom 1,00→1,08 easing cubic"
+   ]
+  },
+  {
+   "scene": 25,
+   "title": "Vợ tôi nhìn xa hơn tôi",
+   "fx_doc37": "FREEZE reaction ông giáo 0,3s sau punchline.",
+   "types": [
+    "đứng hình phản ứng"
+   ],
+   "duration_s": 0.4,
+   "slowmotion": false,
+   "variants": [
+    "đứng hình phản ứng: gl-transitions `ZoomPunch/freeze` → FFmpeg xfade `zoomin + freeze` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph: phóng 1,00→1,06 rồi đứng hình"
+   ]
+  },
+  {
+   "scene": 26,
+   "title": "Mái dột, cậu sợ bẩn",
+   "fx_doc37": "MATCH-CUT giọt nước → mặt cậu sợ bẩn, hài nhẹ.",
+   "types": [
+    "cắt khớp hình"
+   ],
+   "duration_s": 0.6,
+   "slowmotion": false,
+   "variants": [
+    "cắt khớp hình: gl-transitions `CrossZoom/match-cut` → FFmpeg xfade `zoomin (match-cut)` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph phóng vào đạo cụ→mở cảnh sau"
+   ]
+  },
+  {
+   "scene": 27,
+   "title": "Việc thuê thưa dần",
+   "fx_doc37": "PAN chậm qua dụng cụ lao động, dip xám.",
+   "types": [
+    "tối dần",
+    "lia máy chậm"
+   ],
+   "duration_s": 0.6,
+   "slowmotion": false,
+   "variants": [
+    "tối dần: gl-transitions `FadeBlack` → FFmpeg xfade `fadeblack` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph tối dần",
+    "lia máy chậm: gl-transitions `DirectionalWipe` → FFmpeg xfade `smoothleft/right` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph lia 5% easing"
+   ]
+  },
+  {
+   "scene": 28,
+   "title": "Gạo đáy thùng",
+   "fx_doc37": "ZOOM-PUNCH vào đáy thùng, lặng 0,3s.",
+   "types": [
+    "phóng/thu chậm"
+   ],
+   "duration_s": 0.3,
+   "slowmotion": false,
+   "variants": [
+    "phóng/thu chậm: gl-transitions `DirectionalWarp/zoom` → FFmpeg xfade `zoomin` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph zoom+lia 3% theo eyeline"
+   ]
+  },
+  {
+   "scene": 29,
+   "title": "Lời khuyên vô tâm",
+   "fx_doc37": "PANEL-SLIDE, bong bóng vỡ đúng câu vô tâm.",
+   "types": [
+    "ô truyện trượt vào",
+    "lia máy chậm"
+   ],
+   "duration_s": 0.45,
+   "slowmotion": false,
+   "variants": [
+    "ô truyện trượt vào: gl-transitions `DirectionalWipe/panel` → FFmpeg xfade `slideleft/smoothleft` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph ô truyện trượt+phóng 0,92→1,00",
+    "lia máy chậm: gl-transitions `Wind/pan` → FFmpeg xfade `slideleft` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph lia theo hướng nhìn"
+   ]
+  },
+  {
+   "scene": 30,
+   "title": "Tiền ấy là lời hứa",
+   "fx_doc37": "FREEZE túi tiền, crossfade (callback cảnh 13).",
+   "types": [
+    "đứng hình phản ứng",
+    "mờ dần",
+    "mờ chồng"
+   ],
+   "duration_s": 0.4,
+   "slowmotion": false,
+   "variants": [
+    "đứng hình phản ứng: gl-transitions `CrossZoom/freeze` → FFmpeg xfade `zoomin + freeze` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph: thu nhẹ 1,04→1,00, giữ phản ứng",
+    "mờ dần: gl-transitions `Fade` → FFmpeg xfade `fade` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph opacity 1→0",
+    "mờ chồng: gl-transitions `Morph (gl)` → FFmpeg xfade `dissolve` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph biến hình mềm đạo cụ"
+   ]
+  },
+  {
+   "scene": 31,
+   "title": "Lão ốm, cậu giữ yên",
+   "fx_doc37": "Crossfade chậm, manpu tắt hẳn.",
+   "types": [
+    "mờ dần",
+    "mờ chồng"
+   ],
+   "duration_s": 0.6,
+   "slowmotion": false,
+   "variants": [
+    "mờ dần: gl-transitions `FadeGrayscale` → FFmpeg xfade `fadegrays` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph màu→xám→mờ",
+    "mờ chồng: gl-transitions `CrossFade` → FFmpeg xfade `fade/dissolve` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph hòa hai lớp"
+   ]
+  },
+  {
+   "scene": 32,
+   "title": "Bát cháo sang thăm",
+   "fx_doc37": "MATCH-CUT khói cháo → mặt lão gắng ngồi dậy.",
+   "types": [
+    "cắt khớp hình"
+   ],
+   "duration_s": 0.6,
+   "slowmotion": false,
+   "variants": [
+    "cắt khớp hình: gl-transitions `Morph/match-cut` → FFmpeg xfade `fade (match-cut)` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph đạo cụ cùng vị trí/kích thước"
+   ]
+  },
+  {
+   "scene": 33,
+   "title": "Thuốc đắng, cơm cho cậu trước",
+   "fx_doc37": "SPLIT-WIPE thuốc của lão / cơm của cậu.",
+   "types": [
+    "chia khung ghép hình"
+   ],
+   "duration_s": 0.6,
+   "slowmotion": false,
+   "variants": [
+    "chia khung ghép hình: gl-transitions `WindowSlice/split` → FFmpeg xfade `vuslice/vdslice` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph chia khung theo vật thật"
+   ]
+  },
+  {
+   "scene": 34,
+   "title": "Bát cháo chia đôi",
+   "fx_doc37": "SLOW-MOTION ngắn dòng cháo rót 1s, crossfade.",
+   "types": [
+    "slowmotion",
+    "mờ dần",
+    "mờ chồng"
+   ],
+   "duration_s": 1.2,
+   "slowmotion": true,
+   "variants": [
+    "slowmotion: gl-transitions `Morph slowmotion` → FFmpeg xfade `zoomin+dissolve (easing)` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph phóng rất chậm+hòa lớp+giữ lặng",
+    "mờ dần: gl-transitions `Fade` → FFmpeg xfade `fade` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph opacity 1→0",
+    "mờ chồng: gl-transitions `Morph (gl)` → FFmpeg xfade `dissolve` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph biến hình mềm đạo cụ"
+   ]
+  },
+  {
+   "scene": 35,
+   "title": "Bán vườn đi mà dưỡng bệnh",
+   "fx_doc37": "PANEL-SLIDE, nụ cười freeze 0,3s gây khó chịu.",
+   "types": [
+    "đứng hình phản ứng",
+    "ô truyện trượt vào",
+    "lia máy chậm"
+   ],
+   "duration_s": 0.4,
+   "slowmotion": false,
+   "variants": [
+    "đứng hình phản ứng: gl-transitions `ZoomPunch/freeze` → FFmpeg xfade `zoomin + freeze` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph: phóng 1,00→1,06 rồi đứng hình",
+    "ô truyện trượt vào: gl-transitions `WindowSlice/panel` → FFmpeg xfade `hlslice` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph ô truyện cắt lát ghép vào",
+    "lia máy chậm: gl-transitions `DirectionalWipe` → FFmpeg xfade `smoothleft/right` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph lia 5% easing"
+   ]
+  },
+  {
+   "scene": 36,
+   "title": "Người gạ mua vườn",
+   "fx_doc37": "ZOOM chậm giấy vườn, dip khi lão lắc đầu.",
+   "types": [
+    "tối dần",
+    "phóng/thu chậm"
+   ],
+   "duration_s": 0.6,
+   "slowmotion": false,
+   "variants": [
+    "tối dần: gl-transitions `CircleClose/dip` → FFmpeg xfade `circleclose` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph khép tối quanh chủ thể",
+    "phóng/thu chậm: gl-transitions `CrossZoom` → FFmpeg xfade `zoomin` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph zoom 1,00→1,08 easing cubic"
+   ]
+  },
+  {
+   "scene": 37,
+   "title": "Từng đồng một",
+   "fx_doc37": "MATCH-CUT từng đồng xu theo nhịp đếm thoại.",
+   "types": [
+    "cắt khớp hình"
+   ],
+   "duration_s": 0.6,
+   "slowmotion": false,
+   "variants": [
+    "cắt khớp hình: gl-transitions `CrossZoom/match-cut` → FFmpeg xfade `zoomin (match-cut)` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph phóng vào đạo cụ→mở cảnh sau"
+   ]
+  },
+  {
+   "scene": 38,
+   "title": "Đêm đếm xu",
+   "fx_doc37": "IRIS-IN đèn dầu, bóng phóng lớn rồi thu.",
+   "types": [
+    "khép/mở vòng tròn"
+   ],
+   "duration_s": 0.6,
+   "slowmotion": false,
+   "variants": [
+    "khép/mở vòng tròn: gl-transitions `CircleClose` → FFmpeg xfade `circleclose` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph khép vòng vào tối"
+   ]
+  },
+  {
+   "scene": 39,
+   "title": "Sợ nhất ăn hết tiền của con",
+   "fx_doc37": "FREEZE nút thắt, lặng trước câu sợ nhất.",
+   "types": [
+    "đứng hình phản ứng"
+   ],
+   "duration_s": 0.4,
+   "slowmotion": false,
+   "variants": [
+    "đứng hình phản ứng: gl-transitions `CrossZoom/freeze` → FFmpeg xfade `zoomin + freeze` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph: thu nhẹ 1,04→1,00, giữ phản ứng"
+   ]
+  },
+  {
+   "scene": 40,
+   "title": "Áo thừa của vợ tôi",
+   "fx_doc37": "Crossfade ấm, panel tay trao áo.",
+   "types": [
+    "lia máy chậm",
+    "mờ dần",
+    "mờ chồng"
+   ],
+   "duration_s": 0.6,
+   "slowmotion": false,
+   "variants": [
+    "lia máy chậm: gl-transitions `Wind/pan` → FFmpeg xfade `slideleft` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph lia theo hướng nhìn",
+    "mờ dần: gl-transitions `FadeGrayscale` → FFmpeg xfade `fadegrays` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph màu→xám→mờ",
+    "mờ chồng: gl-transitions `CrossFade` → FFmpeg xfade `fade/dissolve` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph hòa hai lớp"
+   ]
+  },
+  {
+   "scene": 41,
+   "title": "Bình thản đáng sợ",
+   "fx_doc37": "FREEZE toàn khung 0,5s — bình thản đáng sợ.",
+   "types": [
+    "đứng hình phản ứng"
+   ],
+   "duration_s": 0.4,
+   "slowmotion": false,
+   "variants": [
+    "đứng hình phản ứng: gl-transitions `ZoomPunch/freeze` → FFmpeg xfade `zoomin + freeze` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph: phóng 1,00→1,06 rồi đứng hình"
+   ]
+  },
+  {
+   "scene": 42,
+   "title": "Cậu gầy, không bỏ đi",
+   "fx_doc37": "ZOOM chậm, crossfade.",
+   "types": [
+    "phóng/thu chậm",
+    "mờ dần",
+    "mờ chồng"
+   ],
+   "duration_s": 0.6,
+   "slowmotion": false,
+   "variants": [
+    "phóng/thu chậm: gl-transitions `DirectionalWarp/zoom` → FFmpeg xfade `zoomin` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph zoom+lia 3% theo eyeline",
+    "mờ dần: gl-transitions `Fade` → FFmpeg xfade `fade` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph opacity 1→0",
+    "mờ chồng: gl-transitions `Morph (gl)` → FFmpeg xfade `dissolve` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph biến hình mềm đạo cụ"
+   ]
+  },
+  {
+   "scene": 43,
+   "title": "Trẻ con hỏi cậu",
+   "fx_doc37": "PANEL-SLIDE lớp học (callback cảnh 07).",
+   "types": [
+    "ô truyện trượt vào",
+    "lia máy chậm"
+   ],
+   "duration_s": 0.45,
+   "slowmotion": false,
+   "variants": [
+    "ô truyện trượt vào: gl-transitions `DirectionalWipe/panel` → FFmpeg xfade `slideleft/smoothleft` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph ô truyện trượt+phóng 0,92→1,00",
+    "lia máy chậm: gl-transitions `DirectionalWipe` → FFmpeg xfade `smoothleft/right` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph lia 5% easing"
+   ]
+  },
+  {
+   "scene": 44,
+   "title": "Vợ tôi gói khoai, dặn để ý",
+   "fx_doc37": "MATCH-CUT gói khoai → ánh mắt vợ dặn.",
+   "types": [
+    "cắt khớp hình"
+   ],
+   "duration_s": 0.6,
+   "slowmotion": false,
+   "variants": [
+    "cắt khớp hình: gl-transitions `Morph/match-cut` → FFmpeg xfade `fade (match-cut)` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph đạo cụ cùng vị trí/kích thước"
+   ]
+  },
+  {
+   "scene": 45,
+   "title": "Chăm kỹ như sắp chia tay",
+   "fx_doc37": "PAN từ tay chải lông ra cổng, freeze bóng người mua.",
+   "types": [
+    "đứng hình phản ứng",
+    "lia máy chậm"
+   ],
+   "duration_s": 0.4,
+   "slowmotion": false,
+   "variants": [
+    "đứng hình phản ứng: gl-transitions `CrossZoom/freeze` → FFmpeg xfade `zoomin + freeze` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph: thu nhẹ 1,04→1,00, giữ phản ứng",
+    "lia máy chậm: gl-transitions `Wind/pan` → FFmpeg xfade `slideleft` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph lia theo hướng nhìn"
+   ]
+  },
+  {
+   "scene": 46,
+   "title": "Bữa cá ngon bất thường",
+   "fx_doc37": "MATCH-CUT gói cá, màu ấm bất thường rồi chùng.",
+   "types": [
+    "cắt khớp hình"
+   ],
+   "duration_s": 0.6,
+   "slowmotion": false,
+   "variants": [
+    "cắt khớp hình: gl-transitions `CrossZoom/match-cut` → FFmpeg xfade `zoomin (match-cut)` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph phóng vào đạo cụ→mở cảnh sau"
+   ]
+  },
+  {
+   "scene": 47,
+   "title": "Dặn cậu phải ngoan",
+   "fx_doc37": "ZOOM-IN rất chậm, crossfade.",
+   "types": [
+    "phóng/thu chậm",
+    "mờ dần",
+    "mờ chồng"
+   ],
+   "duration_s": 0.6,
+   "slowmotion": false,
+   "variants": [
+    "phóng/thu chậm: gl-transitions `CrossZoom` → FFmpeg xfade `zoomin` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph zoom 1,00→1,08 easing cubic",
+    "mờ dần: gl-transitions `FadeGrayscale` → FFmpeg xfade `fadegrays` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph màu→xám→mờ",
+    "mờ chồng: gl-transitions `CrossFade` → FFmpeg xfade `fade/dissolve` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph hòa hai lớp"
+   ]
+  },
+  {
+   "scene": 48,
+   "title": "Chữ mai của tôi",
+   "fx_doc37": "PAGE-TURN lịch trống, dip.",
+   "types": [
+    "lật trang",
+    "tối dần"
+   ],
+   "duration_s": 0.6,
+   "slowmotion": false,
+   "variants": [
+    "lật trang: gl-transitions `BookFlip/page-curl` → FFmpeg xfade `xfade-easing pagecurl (biểu thức)` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph lật trang hồi tưởng",
+    "tối dần: gl-transitions `FadeBlack` → FFmpeg xfade `fadeblack` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph tối dần"
+   ]
+  },
+  {
+   "scene": 49,
+   "title": "Người mua đến nhà, gọi cậu về ăn",
+   "fx_doc37": "SLOW-MOTION ngắn cậu quay đầu nhìn lão 1s.",
+   "types": [
+    "slowmotion"
+   ],
+   "duration_s": 1.2,
+   "slowmotion": true,
+   "variants": [
+    "slowmotion: gl-transitions `Morph slowmotion` → FFmpeg xfade `zoomin+dissolve (easing)` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph phóng rất chậm+hòa lớp+giữ lặng"
+   ]
+  },
+  {
+   "scene": 50,
+   "title": "Cậu bị đưa đi",
+   "fx_doc37": "DIP-TO-GREY khi cổng khép, lặng dài.",
+   "types": [
+    "tối dần"
+   ],
+   "duration_s": 0.8,
+   "slowmotion": false,
+   "variants": [
+    "tối dần: gl-transitions `CircleClose/dip` → FFmpeg xfade `circleclose` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph khép tối quanh chủ thể"
+   ]
+  },
+  {
+   "scene": 51,
+   "title": "Lão sang nhà tôi khóc",
+   "fx_doc37": "Crossfade chậm, freeze vai run.",
+   "types": [
+    "đứng hình phản ứng",
+    "mờ dần",
+    "mờ chồng"
+   ],
+   "duration_s": 0.8,
+   "slowmotion": false,
+   "variants": [
+    "đứng hình phản ứng: gl-transitions `ZoomPunch/freeze` → FFmpeg xfade `zoomin + freeze` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph: phóng 1,00→1,06 rồi đứng hình",
+    "mờ dần: gl-transitions `Fade` → FFmpeg xfade `fade` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph opacity 1→0",
+    "mờ chồng: gl-transitions `Morph (gl)` → FFmpeg xfade `dissolve` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph biến hình mềm đạo cụ"
+   ]
+  },
+  {
+   "scene": 52,
+   "title": "Tin tôi như tin một người cha",
+   "fx_doc37": "DISSOLVE ký ức mắt cậu, về mặt lão.",
+   "types": [
+    "hòa hình"
+   ],
+   "duration_s": 0.8,
+   "slowmotion": false,
+   "variants": [
+    "hòa hình: gl-transitions `Ripple/dissolve` → FFmpeg xfade `hblur+dissolve` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph sóng mờ ký ức"
+   ]
+  },
+  {
+   "scene": 53,
+   "title": "Chỉ cậu Vàng là của tôi",
+   "fx_doc37": "ZOOM-OUT chậm, khoảng trống lớn dần.",
+   "types": [
+    "phóng/thu chậm"
+   ],
+   "duration_s": 0.8,
+   "slowmotion": false,
+   "variants": [
+    "phóng/thu chậm: gl-transitions `DirectionalWarp/zoom` → FFmpeg xfade `zoomin` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph zoom+lia 3% theo eyeline"
+   ]
+  },
+  {
+   "scene": 54,
+   "title": "Đêm khóc bên hàng rào",
+   "fx_doc37": "IRIS-OUT chậm vào bóng tối hàng rào.",
+   "types": [
+    "khép/mở vòng tròn"
+   ],
+   "duration_s": 0.8,
+   "slowmotion": false,
+   "variants": [
+    "khép/mở vòng tròn: gl-transitions `CircleOpen` → FFmpeg xfade `circleopen` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph mở vòng từ nguồn sáng"
+   ]
+  },
+  {
+   "scene": 55,
+   "title": "Mọi câu đùa hết hạn",
+   "fx_doc37": "FADE badge tắt hẳn — từ đây hài giảm sâu.",
+   "types": [
+    "mờ dần"
+   ],
+   "duration_s": 0.8,
+   "slowmotion": false,
+   "variants": [
+    "mờ dần: gl-transitions `FadeGrayscale` → FFmpeg xfade `fadegrays` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph màu→xám→mờ"
+   ]
+  },
+  {
+   "scene": 56,
+   "title": "Một bát nhỏ, chỗ đối diện trống",
+   "fx_doc37": "MATCH-CUT hai bát cảnh 03 → một bát, lặng.",
+   "types": [
+    "cắt khớp hình"
+   ],
+   "duration_s": 0.8,
+   "slowmotion": false,
+   "variants": [
+    "cắt khớp hình: gl-transitions `Morph/match-cut` → FFmpeg xfade `fade (match-cut)` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph đạo cụ cùng vị trí/kích thước"
+   ]
+  },
+  {
+   "scene": 57,
+   "title": "Vườn vẫn xanh, người xiêu dần",
+   "fx_doc37": "PAN vườn xanh → bóng lão, crossfade.",
+   "types": [
+    "lia máy chậm",
+    "mờ dần",
+    "mờ chồng"
+   ],
+   "duration_s": 0.8,
+   "slowmotion": false,
+   "variants": [
+    "lia máy chậm: gl-transitions `DirectionalWipe` → FFmpeg xfade `smoothleft/right` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph lia 5% easing",
+    "mờ dần: gl-transitions `Fade` → FFmpeg xfade `fade` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph opacity 1→0",
+    "mờ chồng: gl-transitions `CrossFade` → FFmpeg xfade `fade/dissolve` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph hòa hai lớp"
+   ]
+  },
+  {
+   "scene": 58,
+   "title": "Yên lòng, khoản để riêng",
+   "fx_doc37": "SPLIT panel hai túi tiền, freeze.",
+   "types": [
+    "đứng hình phản ứng",
+    "lia máy chậm"
+   ],
+   "duration_s": 0.8,
+   "slowmotion": false,
+   "variants": [
+    "đứng hình phản ứng: gl-transitions `CrossZoom/freeze` → FFmpeg xfade `zoomin + freeze` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph: thu nhẹ 1,04→1,00, giữ phản ứng",
+    "lia máy chậm: gl-transitions `Wind/pan` → FFmpeg xfade `slideleft` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph lia theo hướng nhìn"
+   ]
+  },
+  {
+   "scene": 59,
+   "title": "Chợ phiên thiếu bóng cậu",
+   "fx_doc37": "MATCH-CUT gói cá 46 → gói thừa 59.",
+   "types": [
+    "cắt khớp hình"
+   ],
+   "duration_s": 0.8,
+   "slowmotion": false,
+   "variants": [
+    "cắt khớp hình: gl-transitions `CrossZoom/match-cut` → FFmpeg xfade `zoomin (match-cut)` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph phóng vào đạo cụ→mở cảnh sau"
+   ]
+  },
+  {
+   "scene": 60,
+   "title": "Trẻ con để dành cá",
+   "fx_doc37": "PANEL-SLIDE nhỏ, ấm, không cười lớn.",
+   "types": [
+    "ô truyện trượt vào",
+    "lia máy chậm"
+   ],
+   "duration_s": 0.8,
+   "slowmotion": false,
+   "variants": [
+    "ô truyện trượt vào: gl-transitions `WindowSlice/panel` → FFmpeg xfade `hlslice` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph ô truyện cắt lát ghép vào",
+    "lia máy chậm: gl-transitions `DirectionalWipe` → FFmpeg xfade `smoothleft/right` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph lia 5% easing"
+   ]
+  },
+  {
+   "scene": 61,
+   "title": "Ăn dè sẻn, chia phần để dành",
+   "fx_doc37": "ZOOM chậm đĩa ăn, crossfade.",
+   "types": [
+    "phóng/thu chậm",
+    "mờ dần",
+    "mờ chồng"
+   ],
+   "duration_s": 0.8,
+   "slowmotion": false,
+   "variants": [
+    "phóng/thu chậm: gl-transitions `CrossZoom` → FFmpeg xfade `zoomin` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph zoom 1,00→1,08 easing cubic",
+    "mờ dần: gl-transitions `FadeGrayscale` → FFmpeg xfade `fadegrays` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph màu→xám→mờ",
+    "mờ chồng: gl-transitions `Morph (gl)` → FFmpeg xfade `dissolve` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph biến hình mềm đạo cụ"
+   ]
+  },
+  {
+   "scene": 62,
+   "title": "Yếu dần, không ai gọi việc",
+   "fx_doc37": "FREEZE nắng đứng, dip xám.",
+   "types": [
+    "đứng hình phản ứng",
+    "tối dần"
+   ],
+   "duration_s": 0.8,
+   "slowmotion": false,
+   "variants": [
+    "đứng hình phản ứng: gl-transitions `ZoomPunch/freeze` → FFmpeg xfade `zoomin + freeze` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph: phóng 1,00→1,06 rồi đứng hình",
+    "tối dần: gl-transitions `FadeBlack` → FFmpeg xfade `fadeblack` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph tối dần"
+   ]
+  },
+  {
+   "scene": 63,
+   "title": "Xin lửa",
+   "fx_doc37": "MATCH-CUT mảnh sành trống → bếp nhà ông giáo.",
+   "types": [
+    "cắt khớp hình"
+   ],
+   "duration_s": 0.8,
+   "slowmotion": false,
+   "variants": [
+    "cắt khớp hình: gl-transitions `Morph/match-cut` → FFmpeg xfade `fade (match-cut)` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph đạo cụ cùng vị trí/kích thước"
+   ]
+  },
+  {
+   "scene": 64,
+   "title": "Than hồng trong mảnh sành",
+   "fx_doc37": "IRIS-IN than hồng, sáng lan chậm.",
+   "types": [
+    "khép/mở vòng tròn"
+   ],
+   "duration_s": 0.8,
+   "slowmotion": false,
+   "variants": [
+    "khép/mở vòng tròn: gl-transitions `CircleClose` → FFmpeg xfade `circleclose` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph khép vòng vào tối"
+   ]
+  },
+  {
+   "scene": 65,
+   "title": "Mang khoai sang chuộc lỗi",
+   "fx_doc37": "PANEL-SLIDE cổng, freeze tay gõ.",
+   "types": [
+    "đứng hình phản ứng",
+    "ô truyện trượt vào",
+    "lia máy chậm"
+   ],
+   "duration_s": 0.8,
+   "slowmotion": false,
+   "variants": [
+    "đứng hình phản ứng: gl-transitions `CrossZoom/freeze` → FFmpeg xfade `zoomin + freeze` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph: thu nhẹ 1,04→1,00, giữ phản ứng",
+    "ô truyện trượt vào: gl-transitions `DirectionalWipe/panel` → FFmpeg xfade `slideleft/smoothleft` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph ô truyện trượt+phóng 0,92→1,00",
+    "lia máy chậm: gl-transitions `Wind/pan` → FFmpeg xfade `slideleft` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph lia theo hướng nhìn"
+   ]
+  },
+  {
+   "scene": 66,
+   "title": "Lớp thiếu tiếng sủa, đêm gió",
+   "fx_doc37": "DISSOLVE chỗ trống lớp học (callback 07/43).",
+   "types": [
+    "hòa hình"
+   ],
+   "duration_s": 0.8,
+   "slowmotion": false,
+   "variants": [
+    "hòa hình: gl-transitions `Morph (gl)` → FFmpeg xfade `dissolve` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph hòa ký ức"
+   ]
+  },
+  {
+   "scene": 67,
+   "title": "Binh Tư sang hỏi cậu đâu",
+   "fx_doc37": "PANEL-SLIDE, lặng sau câu hỏi.",
+   "types": [
+    "ô truyện trượt vào",
+    "lia máy chậm"
+   ],
+   "duration_s": 0.8,
+   "slowmotion": false,
+   "variants": [
+    "ô truyện trượt vào: gl-transitions `WindowSlice/panel` → FFmpeg xfade `hlslice` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph ô truyện cắt lát ghép vào",
+    "lia máy chậm: gl-transitions `DirectionalWipe` → FFmpeg xfade `smoothleft/right` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph lia 5% easing"
+   ]
+  },
+  {
+   "scene": 68,
+   "title": "Tôi đưa tiền, lão chặn tay",
+   "fx_doc37": "FREEZE hai bàn tay chạm nhau 0,5s.",
+   "types": [
+    "đứng hình phản ứng"
+   ],
+   "duration_s": 0.8,
+   "slowmotion": false,
+   "variants": [
+    "đứng hình phản ứng: gl-transitions `ZoomPunch/freeze` → FFmpeg xfade `zoomin + freeze` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph: phóng 1,00→1,06 rồi đứng hình"
+   ]
+  },
+  {
+   "scene": 69,
+   "title": "Gửi ba mươi đồng và giấy vườn",
+   "fx_doc37": "ZOOM-PUNCH nhẹ túi tiền rồi pull-back tôn trọng.",
+   "types": [
+    "phóng/thu chậm"
+   ],
+   "duration_s": 0.8,
+   "slowmotion": false,
+   "variants": [
+    "phóng/thu chậm: gl-transitions `DirectionalWarp/zoom` → FFmpeg xfade `zoomin` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph zoom+lia 3% theo eyeline"
+   ]
+  },
+  {
+   "scene": 70,
+   "title": "Dặn hai việc",
+   "fx_doc37": "MATCH-CUT từng ngón tay theo hai lời dặn.",
+   "types": [
+    "cắt khớp hình"
+   ],
+   "duration_s": 0.8,
+   "slowmotion": false,
+   "variants": [
+    "cắt khớp hình: gl-transitions `CrossZoom/match-cut` → FFmpeg xfade `zoomin (match-cut)` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph phóng vào đạo cụ→mở cảnh sau"
+   ]
+  },
+  {
+   "scene": 71,
+   "title": "Ba mươi đồng lo hậu sự",
+   "fx_doc37": "FREEZE hàng xu, crossfade chậm.",
+   "types": [
+    "đứng hình phản ứng",
+    "mờ dần",
+    "mờ chồng"
+   ],
+   "duration_s": 0.8,
+   "slowmotion": false,
+   "variants": [
+    "đứng hình phản ứng: gl-transitions `CrossZoom/freeze` → FFmpeg xfade `zoomin + freeze` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph: thu nhẹ 1,04→1,00, giữ phản ứng",
+    "mờ dần: gl-transitions `Fade` → FFmpeg xfade `fade` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph opacity 1→0",
+    "mờ chồng: gl-transitions `CrossFade` → FFmpeg xfade `fade/dissolve` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph hòa hai lớp"
+   ]
+  },
+  {
+   "scene": 72,
+   "title": "Quét sân sạch sẽ lạ thường",
+   "fx_doc37": "PAN chậm sân sạch, sáng phẳng bất an.",
+   "types": [
+    "lia máy chậm"
+   ],
+   "duration_s": 0.8,
+   "slowmotion": false,
+   "variants": [
+    "lia máy chậm: gl-transitions `Wind/pan` → FFmpeg xfade `slideleft` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph lia theo hướng nhìn"
+   ]
+  },
+  {
+   "scene": 73,
+   "title": "Lá thư bặt tin một năm",
+   "fx_doc37": "DISSOLVE khoảng trống lá thư (callback 11/24).",
+   "types": [
+    "hòa hình"
+   ],
+   "duration_s": 0.8,
+   "slowmotion": false,
+   "variants": [
+    "hòa hình: gl-transitions `Ripple/dissolve` → FFmpeg xfade `hblur+dissolve` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph sóng mờ ký ức"
+   ]
+  },
+  {
+   "scene": 74,
+   "title": "Bữa cơm vợ chồng tôi",
+   "fx_doc37": "MATCH-CUT mâm đầy → nghĩ tới nhà lão, dip.",
+   "types": [
+    "cắt khớp hình",
+    "tối dần"
+   ],
+   "duration_s": 0.8,
+   "slowmotion": false,
+   "variants": [
+    "cắt khớp hình: gl-transitions `Morph/match-cut` → FFmpeg xfade `fade (match-cut)` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph đạo cụ cùng vị trí/kích thước",
+    "tối dần: gl-transitions `CircleClose/dip` → FFmpeg xfade `circleclose` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph khép tối quanh chủ thể"
+   ]
+  },
+  {
+   "scene": 75,
+   "title": "Lời chào cuối qua hàng rào",
+   "fx_doc37": "ZOOM-OUT chậm qua hàng rào, sáng sớm.",
+   "types": [
+    "phóng/thu chậm"
+   ],
+   "duration_s": 0.8,
+   "slowmotion": false,
+   "variants": [
+    "phóng/thu chậm: gl-transitions `CrossZoom` → FFmpeg xfade `zoomin` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph zoom 1,00→1,08 easing cubic"
+   ]
+  },
+  {
+   "scene": 76,
+   "title": "Bóng lão về phía cuối xóm",
+   "fx_doc37": "PAN theo bóng lão, panel lớp học tắt dần.",
+   "types": [
+    "lia máy chậm"
+   ],
+   "duration_s": 0.8,
+   "slowmotion": false,
+   "variants": [
+    "lia máy chậm: gl-transitions `DirectionalWipe` → FFmpeg xfade `smoothleft/right` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph lia 5% easing"
+   ]
+  },
+  {
+   "scene": 77,
+   "title": "Ngưỡng cửa nhà Binh Tư",
+   "fx_doc37": "DIP-TO-DARK chậm, không FX vui.",
+   "types": [
+    "tối dần"
+   ],
+   "duration_s": 0.8,
+   "slowmotion": false,
+   "variants": [
+    "tối dần: gl-transitions `FadeBlack` → FFmpeg xfade `fadeblack` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph tối dần"
+   ]
+  },
+  {
+   "scene": 78,
+   "title": "Xin ít bột đắng",
+   "fx_doc37": "Crossfade rất chậm, freeze gói khăn cuối cảnh.",
+   "types": [
+    "đứng hình phản ứng",
+    "mờ dần",
+    "mờ chồng"
+   ],
+   "duration_s": 1.0,
+   "slowmotion": false,
+   "variants": [
+    "đứng hình phản ứng: gl-transitions `ZoomPunch/freeze` → FFmpeg xfade `zoomin + freeze` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph: phóng 1,00→1,06 rồi đứng hình",
+    "mờ dần: gl-transitions `FadeGrayscale` → FFmpeg xfade `fadegrays` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph màu→xám→mờ",
+    "mờ chồng: gl-transitions `Morph (gl)` → FFmpeg xfade `dissolve` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph biến hình mềm đạo cụ"
+   ]
+  },
+  {
+   "scene": 79,
+   "title": "Lời dặn của Binh Tư",
+   "fx_doc37": "Crossfade chậm, lặng giữa VO.",
+   "types": [
+    "mờ dần",
+    "mờ chồng"
+   ],
+   "duration_s": 1.0,
+   "slowmotion": false,
+   "variants": [
+    "mờ dần: gl-transitions `Fade` → FFmpeg xfade `fade` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph opacity 1→0",
+    "mờ chồng: gl-transitions `CrossFade` → FFmpeg xfade `fade/dissolve` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph hòa hai lớp"
+   ]
+  },
+  {
+   "scene": 80,
+   "title": "Ghé nhìn vườn lần cuối",
+   "fx_doc37": "PAN vườn lần cuối, màu ấm tắt dần.",
+   "types": [
+    "lia máy chậm"
+   ],
+   "duration_s": 1.0,
+   "slowmotion": false,
+   "variants": [
+    "lia máy chậm: gl-transitions `Wind/pan` → FFmpeg xfade `slideleft` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph lia theo hướng nhìn"
+   ]
+  },
+  {
+   "scene": 81,
+   "title": "Đèn tắt sớm, tôi không gõ",
+   "fx_doc37": "DIP đèn tắt trong khung, freeze tay không gõ.",
+   "types": [
+    "đứng hình phản ứng",
+    "tối dần"
+   ],
+   "duration_s": 1.0,
+   "slowmotion": false,
+   "variants": [
+    "đứng hình phản ứng: gl-transitions `CrossZoom/freeze` → FFmpeg xfade `zoomin + freeze` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph: thu nhẹ 1,04→1,00, giữ phản ứng",
+    "tối dần: gl-transitions `CircleClose/dip` → FFmpeg xfade `circleclose` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph khép tối quanh chủ thể"
+   ]
+  },
+  {
+   "scene": 82,
+   "title": "Đêm trằn trọc, chữ mai",
+   "fx_doc37": "DISSOLVE chữ mai tan vào tối.",
+   "types": [
+    "hòa hình"
+   ],
+   "duration_s": 1.0,
+   "slowmotion": false,
+   "variants": [
+    "hòa hình: gl-transitions `Morph (gl)` → FFmpeg xfade `dissolve` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph hòa ký ức"
+   ]
+  },
+  {
+   "scene": 83,
+   "title": "Sáng hôm sau, cổng vẫn đóng",
+   "fx_doc37": "PANEL-SLIDE chậm đầu ngõ, không bong bóng vui.",
+   "types": [
+    "ô truyện trượt vào",
+    "lia máy chậm"
+   ],
+   "duration_s": 1.0,
+   "slowmotion": false,
+   "variants": [
+    "ô truyện trượt vào: gl-transitions `DirectionalWipe/panel` → FFmpeg xfade `slideleft/smoothleft` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph ô truyện trượt+phóng 0,92→1,00",
+    "lia máy chậm: gl-transitions `DirectionalWipe` → FFmpeg xfade `smoothleft/right` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph lia 5% easing"
+   ]
+  },
+  {
+   "scene": 84,
+   "title": "Cánh cửa mở ra",
+   "fx_doc37": "IRIS-IN vệt sáng cửa mở, lặng dài.",
+   "types": [
+    "khép/mở vòng tròn"
+   ],
+   "duration_s": 1.0,
+   "slowmotion": false,
+   "variants": [
+    "khép/mở vòng tròn: gl-transitions `CircleOpen` → FFmpeg xfade `circleopen` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph mở vòng từ nguồn sáng"
+   ]
+  },
+  {
+   "scene": 85,
+   "title": "Lo hậu sự đúng lời dặn",
+   "fx_doc37": "Crossfade chậm từng món đồ, tôn trọng.",
+   "types": [
+    "mờ dần",
+    "mờ chồng"
+   ],
+   "duration_s": 1.0,
+   "slowmotion": false,
+   "variants": [
+    "mờ dần: gl-transitions `FadeGrayscale` → FFmpeg xfade `fadegrays` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph màu→xám→mờ",
+    "mờ chồng: gl-transitions `Morph (gl)` → FFmpeg xfade `dissolve` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph biến hình mềm đạo cụ"
+   ]
+  },
+  {
+   "scene": 86,
+   "title": "Binh Tư khóc, không phải lỗi của anh",
+   "fx_doc37": "FREEZE vai run, crossfade.",
+   "types": [
+    "đứng hình phản ứng",
+    "mờ dần",
+    "mờ chồng"
+   ],
+   "duration_s": 1.0,
+   "slowmotion": false,
+   "variants": [
+    "đứng hình phản ứng: gl-transitions `ZoomPunch/freeze` → FFmpeg xfade `zoomin + freeze` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph: phóng 1,00→1,06 rồi đứng hình",
+    "mờ dần: gl-transitions `Fade` → FFmpeg xfade `fade` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph opacity 1→0",
+    "mờ chồng: gl-transitions `CrossFade` → FFmpeg xfade `fade/dissolve` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph hòa hai lớp"
+   ]
+  },
+  {
+   "scene": 87,
+   "title": "Hiểu ra, và câu xin lửa",
+   "fx_doc37": "DISSOLVE than hồng ký ức → mặt ông giáo hiểu ra.",
+   "types": [
+    "hòa hình"
+   ],
+   "duration_s": 1.0,
+   "slowmotion": false,
+   "variants": [
+    "hòa hình: gl-transitions `Ripple/dissolve` → FFmpeg xfade `hblur+dissolve` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph sóng mờ ký ức"
+   ]
+  },
+  {
+   "scene": 88,
+   "title": "Callback: suất cơm, phân công, yên lòng",
+   "fx_doc37": "MATCH-CUT ba motif callback, mỗi motif 0,4s.",
+   "types": [
+    "cắt khớp hình"
+   ],
+   "duration_s": 1.0,
+   "slowmotion": false,
+   "variants": [
+    "cắt khớp hình: gl-transitions `CrossZoom/match-cut` → FFmpeg xfade `zoomin (match-cut)` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph phóng vào đạo cụ→mở cảnh sau"
+   ]
+  },
+  {
+   "scene": 89,
+   "title": "Đến lượt tôi trông hộ",
+   "fx_doc37": "PAN người gạ qua cổng, crossfade.",
+   "types": [
+    "lia máy chậm",
+    "mờ dần",
+    "mờ chồng"
+   ],
+   "duration_s": 1.0,
+   "slowmotion": false,
+   "variants": [
+    "lia máy chậm: gl-transitions `Wind/pan` → FFmpeg xfade `slideleft` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph lia theo hướng nhìn",
+    "mờ dần: gl-transitions `FadeGrayscale` → FFmpeg xfade `fadegrays` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph màu→xám→mờ",
+    "mờ chồng: gl-transitions `Morph (gl)` → FFmpeg xfade `dissolve` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph biến hình mềm đạo cụ"
+   ]
+  },
+  {
+   "scene": 90,
+   "title": "Giấy vườn, lá thư, lời hẹn",
+   "fx_doc37": "ZOOM chậm giấy + thư, sáng dịu.",
+   "types": [
+    "phóng/thu chậm"
+   ],
+   "duration_s": 1.0,
+   "slowmotion": false,
+   "variants": [
+    "phóng/thu chậm: gl-transitions `DirectionalWarp/zoom` → FFmpeg xfade `zoomin` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph zoom+lia 3% theo eyeline"
+   ]
+  },
+  {
+   "scene": 91,
+   "title": "Trẻ con hỏi lại",
+   "fx_doc37": "PANEL-SLIDE lớp học, lặng sau câu hỏi.",
+   "types": [
+    "ô truyện trượt vào",
+    "lia máy chậm"
+   ],
+   "duration_s": 1.0,
+   "slowmotion": false,
+   "variants": [
+    "ô truyện trượt vào: gl-transitions `WindowSlice/panel` → FFmpeg xfade `hlslice` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph ô truyện cắt lát ghép vào",
+    "lia máy chậm: gl-transitions `DirectionalWipe` → FFmpeg xfade `smoothleft/right` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph lia 5% easing"
+   ]
+  },
+  {
+   "scene": 92,
+   "title": "Một người như thế ấy, hãy gõ cửa",
+   "fx_doc37": "MATCH-CUT cổng đóng 84 → cổng mở hé, sáng ấm.",
+   "types": [
+    "cắt khớp hình"
+   ],
+   "duration_s": 1.0,
+   "slowmotion": false,
+   "variants": [
+    "cắt khớp hình: gl-transitions `Morph/match-cut` → FFmpeg xfade `fade (match-cut)` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph đạo cụ cùng vị trí/kích thước"
+   ]
+  },
+  {
+   "scene": 93,
+   "title": "Sân vắng, hai suất vắng người",
+   "fx_doc37": "ZOOM-OUT sân vắng, dip ấm.",
+   "types": [
+    "tối dần",
+    "phóng/thu chậm"
+   ],
+   "duration_s": 1.0,
+   "slowmotion": false,
+   "variants": [
+    "tối dần: gl-transitions `FadeBlack` → FFmpeg xfade `fadeblack` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph tối dần",
+    "phóng/thu chậm: gl-transitions `CrossZoom` → FFmpeg xfade `zoomin` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph zoom 1,00→1,08 easing cubic"
+   ]
+  },
+  {
+   "scene": 94,
+   "title": "Câu hỏi cho khán giả, credits",
+   "fx_doc37": "Crossfade ký ức → credits tĩnh, không nhạc vui.",
+   "types": [
+    "mờ dần",
+    "mờ chồng"
+   ],
+   "duration_s": 1.0,
+   "slowmotion": false,
+   "variants": [
+    "mờ dần: gl-transitions `Fade` → FFmpeg xfade `fade` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph opacity 1→0",
+    "mờ chồng: gl-transitions `CrossFade` → FFmpeg xfade `fade/dissolve` + xfade-easing cubic-bezier chậm đầu–nhanh giữa–chậm cuối; Morph hòa hai lớp"
+   ]
+  }
+ ]
+}
