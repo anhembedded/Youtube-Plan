@@ -1,0 +1,561 @@
+--- 01-KICH-BAN-LAO-HAC-BAN-DAI-CUON.md
++++ LH-SCRIPT-18-LAO-HAC-SAN-KHAU-NHAN-VAT-PHU-20261227.md
+@@ -1,38 +1,74 @@
+-# LÃO HẠC — Nam Cao | Kịch bản BẢN DÀI CUỐN 40–50 phút, một giọng người kể (2026-12-24)
+-
+-> Bản sửa nhịp của bản dài 139 cảnh: mở bằng xung đột, hook treo ghi mốc `[HOOK ~phút X]` và câu hỏi treo nằm ngay trong thoại tại cảnh đặt mốc, mọi cảnh mở bằng đối thoại/câu hỏi treo hoặc hành động/sự kiện cụ thể, giảng trực tiếp còn sót đã chuyển thành tình huống/đối thoại, callback lặp là có chủ ý (đã sửa sau QC vòng 1 và vòng 2). Người kể duy nhất: Ông giáo, giọng `avocado_v2:miles`; thoại mọi nhân vật do người kể trích lại, attribution rõ. Không nhảy bar/show. Hài tình huống dày nửa đầu, giảm sau khi bán Cậu Vàng, cắt hẳn meme/badge/nhạc vui từ cảnh xin bột đắng. Nhạy cảm chỉ hàm ý.
+-> Quy ước: chữ trong ngoặc kép là chữ đưa vào TTS nguyên văn. `...` = ngắt. Thẻ diễn trong ngoặc vuông đi cùng dòng. Shot brief ngắn mỗi cảnh; inset/badge chỉ khi thêm thông tin.
+-> Số tiếng/thời lượng đếm máy ở cuối file, nhịp miles ~2,9 tiếng/giây gồm ngắt. Đã có 3 MP3 mẫu trong mp3-mau/; chưa dựng video, chưa đăng.
++# LH-SCRIPT-18 — LÃO HẠC (Nam Cao) | Kịch bản 94 cảnh sửa sân khấu nhân vật phụ (2026-12-27)
++
++> Mã số: **LH-SCRIPT-18**. Bản trước: `01-KICH-BAN-LAO-HAC-BAN-DAI-CUON.md` (94 cảnh, 2026-12-24) + đoạn đầu giật gân/hài và mẫu 52 VO 27/12. Owner chốt 27/12: thêm nhân vật thì kịch bản phải sửa đổi, nhân vật nào cũng phải có sân khấu. Bản này giữ nguyên khung 94 cảnh, không thêm cảnh dư: sân khấu nhân vật phụ được dệt vào cảnh sẵn có thành vòng setup → cao trào → callback.
++> Trạng thái: **chờ owner duyệt kịch bản. Chưa gen giọng/hình toàn tập, chưa đăng.**
++> Log đọc rule trước khi sửa: skill `narrated_story_video_production`; mục lục rule gốc `00_MUC_LUC_RULE_GOC.md`; rule liên quan 01 editorial, 03 style/voice, 08 từ nhạy cảm, 13 script/voice (snapshot Youtube-Plan trong skill); bảng 12 nhân vật `LH-NEO-00`; log giọng `LH-LOG-17`. Lệnh owner mới nhất thắng rule cũ khi xung đột.
++> Nguyên tắc kể chuyện bằng lời dẫn (owner 27/12): phim kể chuyện bằng lời dẫn, hình ảnh AI và âm thanh chỉ minh họa; không cắt miêu tả chỉ để show-don't-tell, không mặc định hình truyền tải thay lời kể, không làm nhạt chi tiết khơi gợi có chủ đích; ưu tiên cảm xúc người nghe, nhịp đọc, khả năng hình dung; chỉ sửa khi câu gượng, lặp ý, thiếu logic hoặc đứt mạch cảm xúc.
++> Hài tình huống setup → ngắt → punchline → phản ứng/callback, dày nửa đầu, giảm sau khi bán Cậu Vàng (cảnh 50), cắt hẳn hài/meme/badge vui từ cảnh xin bột đắng (78). Nhạy cảm chỉ hàm ý, quét danh sách ở cuối file = 0.
++> Quy ước: chữ trong ngoặc kép là chữ đưa vào TTS nguyên văn. `...` = ngắt. Thẻ diễn ngoặc vuông đi cùng dòng, ngắt ghi tại điểm ngắt, punchline cuối hơi thở + lặng sau. Dòng `[SÂN KHẤU ...]` là chỉ dẫn sản xuất, không đọc.
++
++## Bảng khóa giọng LH-17 (owner khóa 27/12) + vai chờ cast
++
++| Mã | Nhân vật | Giọng | Trạng thái |
++|---|---|---|---|
++| LH-NV-03 | Ông giáo (kể + thoại) | GM-1230 Nguyễn Ngọc Ngạn AI, giữ y nguyên chất | 🔒 Khóa LH-17 |
++| LH-NV-01 | Lão Hạc | 224 Đào Tấn Thành | 🔒 Khóa LH-17 |
++| LH-NV-05 | Binh Tư | 245 Minh Hào | 🔒 Khóa LH-17 |
++| LH-NV-04 | Vợ ông giáo | 128 Liên Hương | 🔒 Khóa LH-17 |
++| LH-NV-08 | Người bán cá | 229 Khôi Nguyên | 🔒 Khóa LH-17 |
++| LH-NV-09 | Học trò (đứa hay hỏi + mọi thoại trẻ con) | 238 Kiều Linh đọc mọi thoại trẻ con | 🔒 Khóa LH-17 |
++| LH-NV-02 | Cậu Vàng | Không thoại, chỉ tiếng sủa/vẫy đuôi trong lời dẫn | — |
++| LH-NV-07 | Hàng xóm / người làng (một giọng đại diện đọc mọi thoại người làng) | Chưa cast | ⏳ Chờ mẫu giọng duyệt trước khi gen |
++| LH-NV-10 | Người mua Cậu Vàng | Chưa cast | ⏳ Chờ mẫu giọng duyệt trước khi gen |
++| LH-NV-11 | Người gạ mua vườn | Chưa cast | ⏳ Chờ mẫu giọng duyệt trước khi gen |
++| LH-NV-06 | Con trai Lão Hạc | Không thoại trong bản này (vắng mặt/hồi tưởng/tưởng tượng) | Không cần cast, tránh bịa giọng/tên |
++| LH-NV-12 | Cô gái hồi tưởng | Không thoại trong bản này | Không cần cast, tránh bịa giọng/tên/số phận |
++
++## Bản đồ sân khấu nhân vật phụ (mỗi người một vòng cung, không tạo dư)
++
++| Mã | Nhân vật | Sân khấu (cảnh) | Mục đích trong truyện | Hook / callback |
++|---|---|---|---|---|
++| LH-NV-08 | Người bán cá | 08 chợ sớm → 46 bữa cá cuối → 59 chợ thiếu bóng cậu | Nhân chứng ngoài nhà nhìn thấy "hai miệng ăn"; người duy nhất ở chợ nhớ suất của cậu | Gói cá lá chuối 08 → gói kỹ bữa cuối 46 → gói thêm mà không ai ăn 59 |
++| LH-NV-09 | Học trò | 07 lớp học → 43 hỏi cậu → 60 mang cá → 66 hỏi bao giờ về → 76 ngừng đọc nhìn bóng lão → 91 hỏi lại | Gương trong trẻo của lớp học; cậu Vàng là "bạn học" của chúng | "Cậu thuộc bài" 07 → đứa hay hỏi thuộc bài thật 91, lớp vắng tiếng sủa |
++| LH-NV-10 | Người mua Cậu Vàng | 45 ghé cổng xem cậu → 49 gọi cậu về ăn → 50 đưa cậu đi | Không ác, chỉ là người mua bình thường; chính sự bình thường ấy làm lão đau vì mình không lo nổi cho cậu | Hứa sân rộng, ăn no 45/49 → lão tự trách đã lừa cậu 51–52 |
++| LH-NV-11 | Người gạ mua vườn | 20 nghe bàn tán đầu ngõ → 35 gợi bán lúc thăm bệnh → 36 quay lại trả giá cao hơn → 89 đi qua cổng, không gạ nữa | Áp lực tiền bạc mặc áo người; thử thách lời hứa giữ vườn | "Bán vườn là bán chỗ con quay về" 36 → vườn xanh, hắn lặng lẽ gật đầu 89 |
++| LH-NV-12 | Cô gái hồi tưởng | 12 bên bếp (không thoại) → 22 trong tưởng tượng cưới vợ của lão | Lý do đám cưới hụt; người vắng mặt thứ hai, không bịa tên/số phận | Gói khăn bên bếp 12 → mâm cưới tưởng tượng 22 không thành |
++| LH-NV-07 | Hàng xóm / người làng | 17 mượn cậu trông nhà → 19 kêu rồi khen → 20 bàn tán đầu ngõ → 33 mang thuốc → 35 thăm khoai rau → 73 nhờ viết thư → 83 xôn xao cổng đóng → 85 lặng lẽ lo hậu sự | Dư luận làng: vừa cười lão, vừa nể cậu, vừa thương lão; đảo nghĩa ở đuôi | Bàn tán "thương chó hơn người" 20 → không ai cười nữa 85 |
++| LH-NV-06 | Con trai | 04 của con để lại → 11–12 bặt thư, đám cưới hụt → 16 lão kể chuyện cho cậu nghe → 22 tưởng tượng ngày về → 36 chỗ quay về → 70 giấy vườn → 73 lá thư không đến → 80 vườn nguyên vẹn → 89–90 chờ và lá thư gửi lại | Nhân vật vắng mặt là động cơ của mọi quyết định: giữ vườn, giữ tiền, bán cậu, ra đi không phiền ai | "Phải phép với người đi xa" 04 → giấy vườn + lá thư chờ người về 90 |
+ 
+ ## HỒI 1 — CÁNH CỬA ĐÓNG VÀ CẬU CHÓ CÓ VỊ THẾ (cảnh 01–32)
+ 
+ [HOOK ~phút 0 — xung đột mở đầu, câu hỏi treo: vì sao cổng đóng, và tôi đã bỏ lỡ điều gì?]
+ 
+-## Cảnh 01 — Gọi mãi không ai thưa
+-- Shot: cổng nhà lão đóng kín tiền cảnh, Binh Tư đập cổng, tôi chạy vào khung dừng đột ngột. Badge: “Gọi mãi không ai thưa”.
+-- “Binh Tư đập cổng gọi: ông giáo! Cổng nhà cụ Hạc đóng từ đêm qua!” [gấp] [lên]
+-- “Tôi chạy sang, gọi: cụ Hạc ơi! Cụ có trong nhà không?” [gấp]
+-- “Không tiếng thưa. Không tiếng cậu Vàng sủa.” [chậm] [ngắt 0,5s]
+-- “Binh Tư mặt tái: tối qua cụ còn sang nhà tôi mà...” [lo]
+-- “Tôi đứng chết trân trước cánh cổng mình đi qua mỗi ngày.” [xuống]
+-- “Muốn hiểu cánh cổng ấy, phải quay lại ngày tôi còn cười lão.” [chậm]
+-- “Ngày tôi bảo: cậu gì mà cậu, chó thôi mà!” [cười trong giọng, tự giễu]
++## Cảnh 01 — Binh Tư đập cổng báo tin dữ
++- Shot: cổng nhà tôi, Binh Tư đập cổng mặt tái mét, tôi cầm chén trà sững người giữa sân. Badge: “Cụ Hạc không còn nữa”.
++- [SÂN KHẤU LH-NV-05 Binh Tư: mở màn bằng người báo tin, gieo câu hỏi treo cả tập; callback cảnh 83–84 chính là buổi sáng này.]
++- “Sáng hôm ấy, Binh Tư đập cổng nhà tôi, mặt tái mét!” [gấp] [lên]
++- “Hắn gào: ông giáo ơi! Cụ Hạc... cụ Hạc không còn nữa rồi!” [gấp] [ngắt 0,2s]
++- “Tôi sững người. Chén trà trên tay suýt rơi xuống đất.” [chậm] [ngắt 0,2s]
++- “Tôi hỏi dồn: sao lại thế? Đêm qua cụ còn sang nhà tôi mà!” [gấp] [lên]
++- “Binh Tư nuốt khan: cụ xin gói bột đắng của tôi... rồi cụ ăn.” [xuống] [khẽ] [ngắt 0,2s]
++- “Cả sân nhà tôi im phăng phắc. Chỉ có tiếng gà gáy dở dang.” [chậm] [ngắt 0,2s]
++- “Thầy giáo cả làng, nghe xong câu ấy, không nói nổi một chữ.” [xuống]
+ 
+ ## Cảnh 02 — Cậu nghe thấy đấy
+-- Shot: cận tay lão vuốt đầu Cậu, Cậu quay nhìn thẳng ống kính cuối cảnh.
+-- “Lão đáp rất khẽ: ông giáo gọi thế, cậu nghe thấy, cậu buồn đấy.” [chậm] [NHẤN: buồn]
+-- “Tôi hỏi: cậu buồn thật à, hay cụ buồn thay cậu?” [lên]
+-- “Lão nói: cậu buồn trước. Tôi buồn theo sau.” [deadpan]
+-- “Thầy giáo cả làng, bị một cậu chó nhìn cho im luôn.” [ngắt 0,4s] [cười trong giọng]
+-- “Đó là Lão Hạc của Nam Cao, chuyện qua lời ông giáo hàng xóm.” [kể]
+-- “Tôi ở sát vách, nghe cậu sủa mỗi sáng.” [ấm]
+-- “Vậy mà điều quan trọng nhất, tôi biết sau cùng.” [xuống] [ngắt 0,5s]
++- Shot: quay ngược thời gian, nắng ấm sân nhà lão, cận tay lão vuốt đầu Cậu, Cậu quay nhìn thẳng ống kính cuối cảnh.
++- “Muốn hiểu vì sao một ông lão hiền lành lại chọn cách ra đi dữ dội đến thế, phải quay lại cái ngày tôi còn cười lão.” [kể] [chậm]
++- “Hôm ấy tôi sang chơi, buột miệng trêu: cậu gì mà cậu, chó thôi mà!” [cười trong giọng]
++- “Lão Hạc ngẩng lên, khẽ nói: ông giáo gọi thế, cậu nghe thấy, cậu buồn đấy.” [chậm] [NHẤN: buồn] [ngắt 0,2s]
++- “Tôi bật cười hỏi lại: cậu buồn thật à, hay cụ buồn thay cậu?” [lên]
++- “Lão đáp tỉnh bơ: cậu buồn trước. Tôi buồn theo sau.” [tỉnh bơ] [ngắt 0,2s]
++- “Cậu Vàng ngước mắt nhìn tôi, đúng kiểu thầy giáo mà ăn nói thế à.” [cười trong giọng]
++- “Tôi im luôn. Bị một cậu chó nhìn cho quê, lần đầu tiên trong đời dạy học.” [tự giễu]
++- “Đó là Lão Hạc của Nam Cao, và tôi là ông giáo hàng xóm của lão.” [kể]
++- “Nhà tôi sát vách nhà lão, sáng nào cũng nghe cậu Vàng sủa chào mặt trời.” [ấm]
++- “Vậy mà điều quan trọng nhất về lão, tôi lại biết sau cùng. Biết khi đã quá muộn.” [xuống] [ngắt 0,2s]
+ 
+ ## Cảnh 03 — Hai suất, sòng phẳng
+ - Shot: góc thấp ngang chõng, hai bát cơm bằng nhau tiền cảnh, bát Cậu có đầu cá. Inset: hai bát cơm.
+ - “Lão dỗ: cậu ăn đi, đầu cá của cậu đấy.” [thủ thỉ]
+ - “Tôi hỏi: sao cậu được phần ngon hơn cụ?” [lên]
+-- “Lão đáp: cậu trông nhà cả ngày, tôi chỉ đi làm thuê.” [deadpan]
++- “Lão đáp: cậu trông nhà cả ngày, tôi chỉ đi làm thuê.” [tỉnh bơ]
+ - “Tôi hỏi tiếp: thế cụ làm gì cả ngày?” [lên]
+ - “Lão nói: tôi trông cậu. Phân công rõ ràng.” [NHẤN: phân công]
+ - “Cậu một suất, tôi một suất. Sòng phẳng.” [ấm]
+@@ -40,11 +76,12 @@
+ 
+ ## Cảnh 04 — Phải phép với ai
+ - Shot: tam giác thấp sân nắng, Cậu trung tâm ngồi thẳng, lão trái, tôi phải bị cắt mép khung.
++- [SÂN KHẤU LH-NV-06 Con trai: vắng mặt nhưng được gọi tên vai trò ngay từ đầu — của con để lại; mọi việc lão làm đều vì người này.]
+ - “Tôi hỏi: sao cụ gọi nó là Cậu Vàng, trịnh trọng thế?” [lên cuối]
+ - “Lão bảo: nó là của con trai tôi để lại.” [chậm]
+ - “Tôi gọi cậu cho phải phép, ông giáo ạ.” [NHẤN: phải phép]
+ - “Tôi hỏi: phép... với ai ạ?” [ngắt 0,3s] [lên]
+-- “Lão đáp: với cậu chứ ai.” [deadpan] [ngắt 0,5s]
++- “Lão đáp: với cậu chứ ai.” [tỉnh bơ] [ngắt 0,5s]
+ - “Tôi gật theo ngay, sợ mình thất lễ với cậu.” [cười trong giọng]
+ - “Ở nhà lão, khách phải biết điều. Kể cả thầy giáo.” [kể]
+ 
+@@ -54,7 +91,7 @@
+ - “Tôi chống chế: tôi sang khuyên lão thôi.” [xuống]
+ - “Vợ chốt: khuyên được, đừng hứa giúp.” [chậm] [NHẤN: đừng hứa]
+ - “Tôi kêu: tôi có hứa đâu!” [lên]
+-- “Vợ đáp: miệng ông chưa hứa. Mặt ông... hứa rồi.” [deadpan] [ngắt 0,5s]
++- “Vợ đáp: miệng ông chưa hứa. Mặt ông... hứa rồi.” [tỉnh bơ] [ngắt 0,5s]
+ - “Tôi hỏi: mặt tôi viết chữ à?” [lên]
+ - “Vợ nói: viết rõ hơn chữ ông dạy trên bảng.” [cười trong giọng]
+ - “Ở nhà, người chấm bài cho tôi là vợ tôi.” [tự giễu]
+@@ -74,30 +111,34 @@
+ 
+ ## Cảnh 07 — Cậu thuộc bài hơn cả lớp
+ - Shot: Cậu nằm ngoài hàng rào lớp học, tai vểnh, trẻ con lén nhìn, tôi giả nghiêm.
++- [SÂN KHẤU LH-NV-09 Học trò: đứa hay hỏi nhất lớp là giọng đại diện 238 Kiều Linh, giữ một đứa xuyên suốt 07→43→60→66→91 để khán giả nhận ra.]
+ - “Tôi giảng bài, trẻ con nghe được nửa câu.” [nhanh]
+ - “Nửa câu còn lại, chúng ngó sang sân nhà lão.” [lên]
+ - “Cậu Vàng nằm phơi nắng, đứa nào cũng muốn sang vuốt.” [ấm]
+ - “Tôi hỏi cả lớp: ai thuộc bài rồi?” [nghiêm giả]
+ - “Cả lớp im. Cậu sủa một tiếng, rõ ràng nhất.” [ngắt 0,4s]
+-- “Một đứa hỏi: cậu có phải học bài không thầy?” [lên]
++- “Đứa hay hỏi nhất lớp hỏi: cậu có phải học bài không thầy?” [lên]
+ - “Tôi đáp: cậu thuộc rồi. Các em lo học đi.” [cười trong giọng]
+ - “Sức hút của thầy giáo, thua một cậu chó nằm ngủ.” [tự giễu]
+ 
+ ## Cảnh 08 — Đầu cá và lời mặc cả
+ - Shot: sạp cá chợ sớm, lão đếm tiền trong lòng bàn tay, Cậu ngồi ngoan chờ.
++- [SÂN KHẤU LH-NV-08 Người bán cá, giọng 229 Khôi Nguyên: setup gói cá lá chuối và câu "hai miệng ăn", callback cảnh 46 và 59.]
+ - “Người bán hỏi: cụ lấy đầu cá không, để rẻ cho cụ?” [lên]
+ - “Lão đếm tiền, đếm đi đếm lại, rồi gật đầu.” [chậm]
+ - “Người bán trêu: cụ mua cho cậu hay mua cho cụ?” [lên]
+ - “Lão cười hiền: mua cho cả nhà, nhà tôi có hai miệng ăn.” [ấm]
+ - “Tôi hỏi: hai miệng ăn mà một đầu cá, chia sao?” [lên]
+-- “Lão đáp: đầu cá của cậu. Tôi ăn muối vừng quen rồi.” [deadpan]
++- “Lão đáp: đầu cá của cậu. Tôi ăn muối vừng quen rồi.” [tỉnh bơ]
++- “Người bán gói đầu cá vào lá chuối, buộc kỹ, đưa tận tay lão.” [kể]
++- “Người bán dặn: cụ mang về kẻo cậu ở nhà chờ lâu.” [ấm]
+ - “Hai miệng ăn, một người một cậu, nghe như chuyện đùa.” [kể]
+ - “Chỉ lão biết, đó là cách lão giữ mình không cô độc.” [xuống]
+ 
+ ## Cảnh 09 — Bát canh của nhà bên kia
+ - Shot: bếp nhà tôi, vợ múc canh, tôi bưng bát định sang, vợ nhìn thấu.
+ - “Vợ tôi nấu canh, múc riêng một bát để trên mâm.” [kể]
+-- “Tôi chưa nói gì, vợ đã bảo: bát ấy của nhà bên kia.” [deadpan]
++- “Tôi chưa nói gì, vợ đã bảo: bát ấy của nhà bên kia.” [tỉnh bơ]
+ - “Tôi hỏi: sao bà biết tôi định sang?” [lên]
+ - “Vợ đáp: mặt ông lại hứa rồi.” [ngắt 0,4s]
+ - “Tôi hỏi: thế bà có cho tôi sang không?” [lên]
+@@ -110,13 +151,14 @@
+ - “Lão mời: ông giáo ở lại ăn cơm với tôi và cậu.” [ấm]
+ - “Tôi ngồi xuống, cậu Vàng ngồi đúng chỗ của cậu.” [kể]
+ - “Tôi hỏi: tôi ngồi đây có phạm phép không?” [cười trong giọng]
+-- “Lão đáp: ông là khách, cậu là chủ nhà. Không sao.” [deadpan]
++- “Lão đáp: ông là khách, cậu là chủ nhà. Không sao.” [tỉnh bơ]
+ - “Không ai giành chỗ của ai, trật tự hơn lớp học của tôi.” [cười trong giọng]
+ - “Lão gắp rau cho tôi, rồi gắp phần cho cậu.” [kể]
+ - “Bữa cơm nghèo mà tôi nhớ mãi, vì không ai bị bỏ quên.” [xuống nhẹ]
+ 
+ ## Cảnh 11 — Con cụ đâu, sao bặt thư
+ - Shot: lão nhìn cổng trống sáng, Cậu nằm dưới chân, tôi hỏi khẽ.
++- [SÂN KHẤU LH-NV-06 Con trai: sân khấu của người vắng mặt là cánh cổng trống và lá thư không đến.]
+ - “Tôi hỏi: con cụ đi xa lâu chưa, có thư không?” [lên nhẹ]
+ - “Lão đáp: nó đi đồn điền cao su năm sáu năm rồi.” [trầm]
+ - “Tôi hỏi: trước còn thư chứ?” [khẽ]
+@@ -131,12 +173,16 @@
+ 
+ ## Cảnh 12 — Đám cưới hụt
+ - Shot: hồi tưởng sepia, chàng trai cúi đầu trái, cô gái bên bếp phải, sân trống giữa.
++- [SÂN KHẤU LH-NV-12 Cô gái + LH-NV-06 Con trai: cả hai không thoại, không tên; cô gái chỉ có hành động gói khăn bên bếp, để lời dẫn kể thay, không bịa số phận về sau.]
+ - “Lão kể: nó thương một cô gái, nhà gái thách cưới nặng.” [chậm]
+ - “Tôi hỏi: rồi cụ tính sao?” [khẽ]
+ - “Lão đáp: nó muốn bán vườn lấy tiền cưới, tôi ngăn.” [chậm]
+ - “Tôi hỏi: sao không bán, cưới vợ là việc lớn?” [lên]
+ - “Lão nói: vườn là của để dành cho nó, bán đi lấy gì sống?” [kể]
++- “Cô gái bên bếp lặng lẽ gói chiếc khăn, đặt xuống, không ngẩng lên.” [chậm]
++- “Chàng trai nhìn gói khăn rất lâu, rồi quay đi.” [chậm]
+ - “Chàng trai giận, bỏ làng đi đồn điền cao su.” [xuống]
++- “Cô gái ấy sau này ra sao, lão không kể, tôi cũng không dám hỏi.” [khẽ]
+ - “Một đám cưới hụt, đổi lấy mấy năm chờ đợi của người cha.” [ngắt 0,5s]
+ - “Tôi nghe xong, không dám khuyên thêm câu nào.” [xuống]
+ 
+@@ -173,12 +219,13 @@
+ - “Người ta trêu: cụ để dành cho ai mà kỹ thế?” [lên]
+ - “Lão cười: để dành cho cậu ở nhà, cậu trông nhà cả ngày.” [ấm]
+ - “Tôi hỏi: cậu trông nhà có lương không?” [cười trong giọng]
+-- “Lão đáp: lương trả bằng cơm, không thiếu một bữa.” [deadpan]
++- “Lão đáp: lương trả bằng cơm, không thiếu một bữa.” [tỉnh bơ]
+ - “Cả sân cười. Tôi cũng cười, chưa hiểu gì.” [xuống nhẹ]
+ - “Lão làm thuê khắp làng, miễn không đụng tiền của con.” [kể]
+ 
+ ## Cảnh 16 — Đêm trăng, hai người bạn già
+ - Shot: trăng sáng sân, lão kể chuyện con trai cho Cậu nghe, tôi nghe qua hàng rào.
++- [SÂN KHẤU LH-NV-06 Con trai: hiện diện trong câu chuyện lão kể cho cậu mỗi đêm; cậu là người nghe thay con.]
+ - “Đêm trăng sáng, lão ngồi sân kể chuyện cho cậu nghe.” [kể chậm]
+ - “Chuyện con trai hồi nhỏ, chuyện vườn, chuyện cưới vợ.” [ấm]
+ - “Cậu nằm nghe, tai vểnh, mắt nhìn lão không chớp.” [kể]
+@@ -189,32 +236,34 @@
+ 
+ ## Cảnh 17 — Mượn cậu trông nhà
+ - Shot: hàng xóm sang nhờ, Cậu nhìn lão chờ ý, lão gật đầu.
++- [SÂN KHẤU LH-NV-07 Hàng xóm: một giọng đại diện chờ cast; vòng cung từ nhờ cậy, bàn tán, đến lặng lẽ lo hậu sự cảnh 85.]
+ - “Hàng xóm sang nhờ: cụ cho cậu trông nhà hộ cháu một buổi?” [lên]
+ - “Cậu nhìn lão, chờ lão gật đầu mới đứng dậy.” [ấm]
+ - “Lão dặn: sang trông nhà người ta, phải ngoan nhé.” [hiền]
+ - “Tôi hỏi: cậu đi làm thuê cũng phải xin phép à?” [cười trong giọng]
+-- “Lão đáp: cậu có chủ, đi đâu phải thưa.” [deadpan]
++- “Lão đáp: cậu có chủ, đi đâu phải thưa.” [tỉnh bơ]
+ - “Tối cậu về, được thưởng miếng cá kho.” [kể]
+ - “Nhân viên an ninh nhận lương, cả xóm đều công nhận.” [cười trong giọng]
+ - “Hàng xóm hỏi: mai cậu có sang trông nữa không cụ?” [lên]
+-- “Lão đáp: phải hỏi cậu đã, cậu gật mới đi.” [deadpan]
++- “Lão đáp: phải hỏi cậu đã, cậu gật mới đi.” [tỉnh bơ]
+ 
+ ## Cảnh 18 — Binh Tư bị cậu xét duyệt
+ - Shot: Binh Tư vai rộng ở cổng, Cậu sủa vang, lão nhìn anh ta không mấy thiện cảm.
+ - “Binh Tư kêu ở cổng: cậu nhà cụ xét duyệt khách kỹ thật!” [lên]
+ - “Cậu Vàng sủa vang không dứt, không cho anh ta yên.” [nhanh]
+ - “Binh Tư ở cuối xóm, người to khỏe, tiếng nói vang.” [kể]
+-- “Làng đồn anh ta hay trộm vặt, lão Hạc không ưa.” [kể]
++- “Làng đồn anh ta hay lấy vặt của người ta, lão Hạc không ưa.” [kể]
+ - “Lão đáp nhạt: cậu trông nhà quen rồi, anh thông cảm.” [chậm]
+ - “Binh Tư hỏi: cụ không cho tôi vào à?” [lên]
+ - “Lão nói: anh vào, cậu sủa là việc của cậu.” [chậm]
+ - “Tôi hỏi lão: sao cụ không ưa anh Binh Tư?” [khẽ]
+-- “Lão đáp: anh ta hay trộm vặt, tay chân không sạch.” [chậm]
++- “Lão đáp: anh ta hay lấy vặt của người ta, tay chân không sạch.” [chậm]
+ - “Cậu sủa anh ta là cậu ngửi thấy điều không ngay.” [chậm]
+ - “Hai người hai nếp sống, khó mà thân nhau.” [xuống nhẹ]
+ 
+ ## Cảnh 19 — Gà lạc và tiếng sủa cả xóm
+ - Shot: gà lạc cắt khung, Cậu sủa, lão chạy ra, hàng xóm ở cổng.
++- [SÂN KHẤU LH-NV-07 Hàng xóm: vừa kêu vừa khen, dư luận làng không ác, chỉ vô tâm.]
+ - “Cậu sủa vang vì gà lạc vào vườn nhà lão.” [nhanh, rối]
+ - “Lão chạy ra dỗ: thôi nào, gà người ta lạc vào thôi.” [hiền]
+ - “Hàng xóm kêu: cụ giữ cậu kỹ vào, cả xóm giật mình.” [lên]
+@@ -225,11 +274,15 @@
+ 
+ ## Cảnh 20 — Đầu ngõ bàn tán
+ - Shot: vai người làng mờ tiền cảnh, lão dắt Cậu nét rõ đi xuyên khung.
++- [SÂN KHẤU LH-NV-07 + LH-NV-11 Người gạ vườn, giọng chờ cast: gieo mầm áp lực bán vườn từ lời bàn tán đầu ngõ, callback cảnh 35–36.]
+ - “Người làng cười: thương chó hơn người, giữ tiền cho đứa xa.” [gằn nhẹ]
+-- “Một người khác nói: không biết sống chết ra sao, giữ làm gì?” [kể]
++- “Một người khác nói: không biết còn hay mất ra sao, giữ làm gì?” [kể]
+ - “Lão đi qua, không cãi, chỉ dắt cậu đi thẳng.” [chậm]
+ - “Tôi hỏi: cụ không giận à?” [khẽ]
+ - “Lão đáp: giận thì cậu buồn theo. Thôi.” [chậm]
++- “Cuối đám bàn tán, người gạ mua vườn đứng nghe, mắt nhìn về phía vườn nhà lão.” [kể]
++- “Hắn hỏi nhỏ: vườn nhà cụ ấy mấy sào nhỉ?” [khẽ]
++- “Không ai trả lời. Lão dắt cậu đi thẳng, không ngoái lại.” [chậm]
+ - “Lời người ta mờ dần. Người bị nói vẫn rõ ràng đi tiếp.” [xuống]
+ 
+ ## Cảnh 21 — Tôi cũng từng cười
+@@ -242,12 +295,16 @@
+ 
+ ## Cảnh 22 — Chải lông, dặn cậu đón chủ
+ - Shot: cận tay lão chải lông Cậu, hai trán gần chạm, cổng mở hé sáng hậu cảnh.
++- [SÂN KHẤU LH-NV-06 + LH-NV-12: ngày về và đám cưới chỉ là tưởng tượng của lão, hình mờ sáng, ghi rõ trong lời dẫn là mơ, không khẳng định thật.]
+ - “Lão thủ thỉ: mai mốt con tôi về, cậu phải ngoan.” [thủ thỉ]
+ - “Chiều nào lão cũng chải lông, bắt rận cho cậu.” [kể]
+ - “Cậu ngửa bụng, lim dim như khách quý.” [lên]
+ - “Đừng sủa nó, nó là chủ của cậu đấy.” [chậm]
+ - “Nó về, nhà mình đông vui, tôi cưới vợ cho nó.” [lên dần]
+ - “Rồi có cháu bế, cậu trông cháu, phân công rõ ràng.” [cười hiền]
++- “Trong tưởng tượng của lão, cổng mở, bóng con trai đứng xa xa.” [chậm]
++- “Bên bếp, cô gái năm ấy lại gói khăn, lần này ngẩng lên cười.” [ấm, chậm]
++- “Tưởng tượng đẹp đến đâu, sân nhà lão vẫn chỉ có lão và cậu.” [xuống]
+ - “Tôi từng nghĩ lão gàn. Giờ chỉ thấy người cha tự ru mình.” [xuống]
+ 
+ ## Cảnh 23 — Ngày giỗ, cậu không sủa
+@@ -310,7 +367,7 @@
+ - “Tôi nói: mai tôi sang khuyên lão tiêu bớt tiền dành dụm.” [kể]
+ - “Nhà tôi cũng túng, gạo chỉ còn đáy thùng.” [kể]
+ - “Vợ vét gạo, nấu cháo loãng cho hai vợ chồng.” [chậm]
+-- “Vợ đáp: ông khuyên người ta, nhà mình đã lo xong chưa?” [deadpan]
++- “Vợ đáp: ông khuyên người ta, nhà mình đã lo xong chưa?” [tỉnh bơ]
+ - “Tôi hỏi: thế bà bảo tôi làm gì?” [lên]
+ - “Vợ nói: sang thì mang bát cháo, đừng mang lời khuyên suông.” [chậm]
+ - “Câu hỏi ấy theo tôi sang tận nhà lão.” [xuống]
+@@ -364,8 +421,10 @@
+ 
+ ## Cảnh 33 — Thuốc đắng, cơm cho cậu trước
+ - Shot: gói thuốc lá trên bàn, lão sắc thuốc, Cậu nằm cạnh bếp lửa.
++- [SÂN KHẤU LH-NV-07 Hàng xóm: người từng bàn tán nay mang thuốc sang, lòng tốt vụng về của làng.]
+ - “Tôi hỏi: tiền vơi, cụ lại ốm, cụ cắt suất của ai trước?” [lo]
+-- “Hàng xóm mang thuốc lá sang cho lão sắc uống.” [kể]
++- “Hàng xóm mang thuốc lá sang, dặn: cụ sắc uống cho khỏe.” [ấm]
++- “Cậu còn chờ cụ xới cơm, cụ ốm lâu cậu buồn đấy.” [khẽ]
+ - “Lão sắc thuốc, mùi đắng lan khắp gian nhà nhỏ.” [chậm]
+ - “Cậu nằm cạnh bếp, hắt hơi vì mùi thuốc.” [ấm nhẹ]
+ - “Lão cười yếu: cậu cũng ốm theo tôi à?” [hiền]
+@@ -384,8 +443,10 @@
+ - “Hai suất sòng phẳng, đến lúc ốm vẫn sòng phẳng.” [nghẹn nhẹ]
+ 
+ ## Cảnh 35 — Bán vườn đi mà dưỡng bệnh
+-- Shot: người làng ở hiên mang khoai rau, lão cảm ơn, hàng rào chia khung.
+-- “Có người bảo: cụ bán bớt vườn đi mà dưỡng bệnh.” [lên]
++- Shot: người làng ở hiên mang khoai rau, lão cảm ơn, hàng rào chia khung; người gạ vườn đứng cuối hiên tay không.
++- [SÂN KHẤU LH-NV-11 Người gạ vườn lần một: lẫn trong đoàn thăm bệnh để gợi bán vườn, hàng xóm nhìn nhau khó xử.]
++- “Người gạ vườn bảo: cụ bán bớt vườn đi mà dưỡng bệnh.” [lên]
++- “Hàng xóm mang khoai rau nhìn nhau, không ai nói thêm.” [chậm]
+ - “Hàng xóm sang thăm, người củ khoai, người mớ rau.” [kể]
+ - “Lão lắc đầu ngay: vườn của con tôi, không bán được.” [chậm]
+ - “Người ấy hỏi: con cụ có về đâu mà giữ?” [lên]
+@@ -394,10 +455,12 @@
+ 
+ ## Cảnh 36 — Người gạ mua vườn
+ - Shot: người gạ ngoài cổng cười nói, lão và Cậu trong vườn nhìn ra.
++- [SÂN KHẤU LH-NV-11 lần hai: quay lại trả giá cao hơn, bị đóng cổng; callback cảnh 89 hắn không gạ nữa.]
+ - “Có người gạ mua vườn, nói ngọt như môi giới.” [cười nhẹ]
+ - “Hắn bảo: bán vườn sống nhàn, tuổi cụ còn lo gì.” [lên]
+ - “Lão hỏi: bán vườn rồi con tôi về ở đâu?” [chậm]
+ - “Hắn đáp: lúc ấy tính sau, cụ cứ sướng trước đã.” [nhanh]
++- “Hắn nói thêm: tôi trả cao hơn hôm qua, cụ nghĩ lại đi.” [nhanh]
+ - “Lão lắc đầu: bán vườn là bán chỗ con quay về.” [NHẤN: chỗ con quay về]
+ - “Cậu Vàng đứng cạnh lão, cùng nhìn ra cổng.” [kể]
+ - “Người gạ về tay không. Cổng nhà lão đóng lại yên tĩnh.” [xuống nhẹ]
+@@ -472,7 +535,8 @@
+ 
+ ## Cảnh 43 — Trẻ con hỏi cậu
+ - Shot: lớp học, trẻ con hỏi, tôi nhìn sang sân lão, Cậu nằm yếu dưới hiên.
+-- “Trẻ con hỏi: sao cậu Vàng không sang lớp nữa thầy?” [lên]
++- [SÂN KHẤU LH-NV-09 Học trò: đứa hay hỏi cảnh 07 quay lại, câu hỏi trẻ con chạm đúng chỗ đau.]
++- “Đứa hay hỏi nhất lớp hỏi: sao cậu Vàng không sang lớp nữa thầy?” [lên]
+ - “Tôi đáp: cậu mệt, để cậu nghỉ ngơi.” [khẽ]
+ - “Một đứa hỏi: cậu có ốm như lão Hạc không?” [lên]
+ - “Tôi nhìn sang sân lão, không trả lời được ngay.” [chậm]
+@@ -494,16 +558,23 @@
+ 
+ ## Cảnh 45 — Chăm kỹ như sắp chia tay
+ - Shot: bên giếng sáng sớm, tay lão chải lông Cậu, nước nhỏ giọt bắt sáng, cổng mở hậu cảnh.
++- [SÂN KHẤU LH-NV-10 Người mua Cậu Vàng, giọng chờ cast: ghé cổng xem cậu trước một hôm, gieo suspense; hắn không ác, chỉ bình thường.]
+ - “Sáng hôm sau, lão chải lông cho cậu kỹ hơn mọi ngày.” [kể chậm]
+ - “Tắm rửa, chải chuốt, vuốt ve từng chỗ lông rối.” [kể]
+ - “Cậu vẫy đuôi, tưởng ngày hội sắp đến.” [ấm]
+ - “Tôi hỏi: hôm nay cụ chăm cậu kỹ thế?” [lên nhẹ]
+ - “Lão đáp: cậu đẹp thì ai cũng thương cậu.” [chậm]
+ - “Người ta chỉ chăm kỹ như thế... khi sắp chia tay.” [ngắt 0,4s] [xuống]
++- “Chiều ấy, người mua ghé cổng, đứng nhìn cậu rất lâu.” [chậm]
++- “Hắn nói: nhà tôi sân rộng, cậu về ở sẽ được ăn no.” [kể]
++- “Lão gật đầu, tay vẫn vuốt lông cậu, không nói gì.” [chậm]
+ - “Tôi đứng bên hàng rào nhìn, lòng ngờ ngợ không yên.” [chậm]
+ 
+ ## Cảnh 46 — Bữa cá ngon bất thường
+-- Shot: mâm cơm có cá, lão gắp hết phần ngon cho Cậu, mình ăn cơm trắng.
++- Shot: chợ sớm lão mua cá, cắt mâm cơm có cá, lão gắp hết phần ngon cho Cậu, mình ăn cơm trắng.
++- [SÂN KHẤU LH-NV-08 Người bán cá lần hai: bữa cá ngon bất thường có nguồn từ sạp cá cảnh 08, lời trêu nhẹ thành điềm chia tay.]
++- “Sáng ấy lão ra chợ, người bán cá hỏi: hôm nay cậu được ăn sang à cụ?” [lên nhẹ]
++- “Lão cười, người bán gói cá vào lá chuối buộc kỹ như mọi khi.” [chậm]
+ - “Trưa ấy lão nấu bữa có cá, ngon hơn mọi ngày.” [kể]
+ - “Phần ngon lão gắp hết cho cậu, mình ăn cơm trắng.” [chậm]
+ - “Cậu ăn ngon lành, đuôi vẫy không ngừng.” [ấm]
+@@ -535,22 +606,25 @@
+ [HOOK ~phút 21 — cao trào: người mua đến tận nhà; lão gọi cậu về ăn, cậu có chạy về không?]
+ 
+ ## Cảnh 49 — Người mua đến nhà, gọi cậu về ăn
+-- Shot: người mua đứng sân, lão gọi Cậu, Cậu chạy về tin tưởng; không hiện cảnh bắt trực diện.
++- Shot: người mua đứng sân, lão gọi Cậu, Cậu chạy về tin tưởng; không hiện cảnh đưa đi trực diện.
++- [SÂN KHẤU LH-NV-10 cao trào: lời hứa sân rộng, ăn no cảnh 45 quay lại, lão nghe mà đau vì chính mình không lo nổi.]
+ - “Người mua đến tận nhà, lão gọi cậu về ăn, cậu có chạy về không?” [chậm]
+ - “Cậu thấy người lạ, chạy ra vườn, không dám lại gần.” [kể]
+ - “Người mua nói: cụ gọi nó về, nó chỉ nghe cụ thôi.” [chậm]
+ - “Lão gọi: cậu về ăn cơm, về đây với tôi.” [nghẹn nhẹ]
+ - “Cậu nghe tiếng lão, chạy về, đuôi vẫy mừng.” [ấm, chậm]
+ - “Cậu tin lão tuyệt đối, không một chút nghi ngờ.” [xuống]
++- “Người mua nói: về nhà tôi, cậu sẽ được ăn no, sân rộng.” [chậm]
++- “Lão nghe câu ấy, mặt cúi xuống, tay run run.” [nghẹn nhẹ]
+ - “Người mua nói: cụ giữ nó lại, đừng để nó chạy nữa.” [chậm]
+ - “Lão đáp khẽ: cậu ngoan, ở yên với tôi nào.” [nghẹn]
+ - “Tiếng gọi ấy, lão phải trả giá bằng cả đời ân hận.” [chậm]
+ 
+ ## Cảnh 50 — Cậu bị đưa đi
+ - Shot: cổng nhà, bóng người mua dắt Cậu xa dần ngoài nét, lão đứng sân bất động; hàm ý.
+-- “Người ta bắt cậu ngay trong sân nhà lão.” [chậm] [ngắt 0,5s]
++- “Người ta đưa cậu đi ngay trong sân nhà lão.” [chậm] [ngắt 0,5s]
+ - “Cậu kêu lên, nhìn lão như không hiểu chuyện gì.” [nghẹn]
+-- “Lão đứng chết lặng, tay buông thõng bên người.” [chậm]
++- “Lão đứng lặng người, tay buông thõng bên người.” [chậm]
+ - “Cậu bị đưa đi khỏi cổng, tiếng kêu xa dần.” [xuống]
+ - “Sân nhà lão trống từ giây phút ấy.” [ngắt 0,6s]
+ - “Bát của cậu vẫn ở góc hiên, chờ bữa trưa.” [chậm]
+@@ -643,12 +717,13 @@
+ 
+ ## Cảnh 59 — Chợ phiên thiếu bóng cậu
+ - Shot: chợ làng, người bán cá hỏi cậu đâu, lão lắc đầu đi tiếp.
++- [SÂN KHẤU LH-NV-08 callback: gói lá chuối cảnh 08 và 46 quay lại, lần này không còn ai chờ ở nhà.]
+ - “Chợ phiên sau đó, lão đi chợ một mình.” [kể chậm]
+ - “Người bán cá hỏi: cậu Vàng đâu cụ?” [lên]
+ - “Lão lắc đầu: cậu đi xa rồi.” [xuống]
+ - “Người bán hỏi tiếp: đi xa có về không?” [khẽ]
+ - “Lão đáp: không về nữa đâu.” [chậm]
+-- “Người bán im lặng, gói thêm miếng cá nhỏ.” [chậm]
++- “Người bán im lặng, gói thêm miếng cá nhỏ vào lá chuối, buộc kỹ như mọi khi.” [chậm]
+ - “Lão cảm ơn, cầm gói cá về, không biết cho ai.” [nghẹn nhẹ]
+ - “Thói quen mua cho cậu, tay lão chưa quên được.” [xuống]
+ - “Người bán hỏi: cụ lấy thêm cá không?” [khẽ]
+@@ -656,8 +731,9 @@
+ 
+ ## Cảnh 60 — Trẻ con để dành cá
+ - Shot: trẻ con mang miếng cá sang cổng nhà lão, lão nhận, mắt đỏ.
++- [SÂN KHẤU LH-NV-09: đứa hay hỏi dẫn đầu mang cá, lòng tốt trẻ con không biết cậu đã đi.]
+ - “Trẻ con lớp tôi để dành miếng cá, mang sang nhà lão.” [kể]
+-- “Chúng nói: cho cậu Vàng ăn nhé cụ.” [lên khẽ]
++- “Đứa hay hỏi nói: cho cậu Vàng ăn nhé cụ.” [lên khẽ]
+ - “Lão nhận gói cá, tay run, mắt đỏ hoe.” [chậm]
+ - “Lão đáp: cụ cảm ơn các cháu, cậu đi xa rồi.” [nghẹn]
+ - “Một đứa hỏi: cậu đi xa bao lâu hả cụ?” [lên khẽ]
+@@ -724,7 +800,8 @@
+ 
+ ## Cảnh 66 — Lớp thiếu tiếng sủa, đêm gió
+ - Shot: lớp học yên, trẻ con không ngó sang sân; cắt đêm gió nhà lão tối.
+-- “Một đứa hỏi: bao giờ cậu Vàng về hả thầy?” [lên]
++- [SÂN KHẤU LH-NV-09: lớp yên là dấu hiệu mất mát, không cần giảng.]
++- “Đứa hay hỏi nhất lớp hỏi khẽ: bao giờ cậu Vàng về hả thầy?” [lên]
+ - “Lớp học dạo này yên hơn, trẻ con không ngó sang sân.” [kể]
+ - “Tôi đáp: cậu đi xa rồi, các em học bài đi.” [khẽ]
+ - “Đêm gió lớn, nhà lão tối om, không đèn.” [kể chậm]
+@@ -771,6 +848,7 @@
+ 
+ ## Cảnh 70 — Dặn hai việc
+ - Shot: lão ngồi thẳng, tôi lắng nghe nghiêng người, cửa mở sáng hậu cảnh.
++- [SÂN KHẤU LH-NV-06: giấy vườn là sân khấu giấy tờ của người vắng mặt, trao tay ông giáo chờ ngày về.]
+ - “Lão dặn: giấy vườn ba sào, con tôi về thì trao lại.” [chậm]
+ - “Nói cha giữ vườn nguyên, chờ nó về dựng nghiệp.” [chậm]
+ - “Tôi hứa: tôi sẽ nói rõ, cụ yên tâm.” [chậm]
+@@ -805,8 +883,10 @@
+ 
+ ## Cảnh 73 — Lá thư bặt tin một năm
+ - Shot: tôi viết thư hộ người làng, nghĩ đến lá thư con lão không đến.
+-- “Người làng nhờ: ông giáo viết hộ tôi lá thư gửi con.” [kể]
+-- “Viết xong, tôi lại nghĩ đến con lão Hạc.” [kể]
++- [SÂN KHẤU LH-NV-07 + LH-NV-06: hàng xóm có thư gửi con, nhà lão thì bặt thư một năm, hai cánh cổng hai số phận.]
++- “Hàng xóm nhờ: ông giáo viết hộ tôi lá thư gửi con.” [kể]
++- “Viết xong, hàng xóm cảm ơn rối rít, cầm thư về.” [ấm]
++- “Cầm lá thư ấy, tôi lại nghĩ đến con lão Hạc.” [kể]
+ - “Lá thư nhà lão bặt tin khoảng một năm nay.” [xuống]
+ - “Tôi viết sẵn một lá thư, để trong hòm cùng giấy vườn.” [chậm]
+ 
+@@ -829,7 +909,9 @@
+ 
+ ## Cảnh 76 — Bóng lão về phía cuối xóm
+ - Shot: trẻ con đọc bài, tôi nhìn ra cổng làng, bóng lão chống gậy đi xa.
+-- “Trẻ con đọc bài, tôi gọi với: cụ Hạc ơi!” [lên]
++- [SÂN KHẤU LH-NV-09: tiếng đọc bài ngừng lại khi bóng lão đi qua, trẻ con cảm được điều thầy chưa nói.]
++- “Trẻ con đang đọc bài bỗng ngừng lại, nhìn ra cổng làng.” [chậm]
++- “Tôi gọi với: cụ Hạc ơi!” [lên]
+ - “Lão chống gậy đi tiếp, không quay đầu lại.” [chậm]
+ - “Qua cổng nhà tôi, lão không ghé vào.” [kể]
+ - “Tôi hạ tay xuống, nhìn bóng lão khuất cuối xóm.” [xuống] [ngắt 0,5s]
+@@ -872,6 +954,7 @@
+ 
+ ## Cảnh 80 — Ghé nhìn vườn lần cuối
+ - Shot: lão cầm gói khăn đi chậm, dừng cổng vườn, vườn xanh ngay ngắn, hoàng hôn sẫm.
++- [SÂN KHẤU LH-NV-06: vườn nguyên vẹn là lời chào gửi người vắng mặt.]
+ - “Lão cầm gói khăn, đi chậm về nhà.” [chậm]
+ - “Lão ghé nhìn vườn rất lâu, không bước vào.” [chậm]
+ - “Mọi thứ nguyên vẹn như đã hứa với con.” [NHẤN: nguyên vẹn]
+@@ -907,6 +990,7 @@
+ 
+ ## Cảnh 83 — Sáng hôm sau, cổng vẫn đóng
+ - Shot: người làng trước cổng xôn xao nhỏ, cổng đóng trung tâm, tôi chạy vào dừng đột ngột.
++- [SÂN KHẤU LH-NV-07: đám đầu ngõ cảnh 20 nay đứng trước cổng đóng, không ai bàn tán nữa.]
+ - “Sáng hôm sau, người làng xôn xao trước cổng.” [nhanh dần]
+ - “Gọi mãi không ai thưa, cổng vẫn đóng im.” [kể]
+ - “Tôi chạy sang: lão Hạc đâu, lão làm sao rồi?” [lên, hoảng]
+@@ -930,8 +1014,10 @@
+ 
+ ## Cảnh 85 — Lo hậu sự đúng lời dặn
+ - Shot: người làng lặng lẽ lo việc, tôi đứng bên hòm gỗ, vợ khóc khẽ.
++- [SÂN KHẤU LH-NV-07 callback đảo nghĩa: người từng nói "thương chó hơn người" nay quét sân, lo việc trong lặng lẽ.]
+ - “Vợ tôi khóc khẽ: ba mươi đồng lo hậu sự đúng dặn rồi.” [nghẹn nhẹ]
+ - “Người làng lặng lẽ lo hậu sự cho lão.” [kể chậm]
++- “Người từng bàn tán đầu ngõ lặng lẽ quét sân nhà lão.” [chậm]
+ - “Không ai bàn tán, không ai cười nữa.” [chậm]
+ - “Giấy vườn vẫn nguyên, chỉ người giữ lời hứa không còn.” [xuống] [ngắt 0,6s]
+ - “Lão nằm lại ven làng, mộ đơn sơ, cỏ xanh.” [chậm]
+@@ -971,17 +1057,21 @@
+ [HOOK ~phút 38 — câu hỏi treo ở đuôi: vườn giữ đến bao giờ, con lão có về không?]
+ 
+ ## Cảnh 89 — Đến lượt tôi trông hộ
+-- Shot: tôi cuốc vườn nhà lão, Binh Tư tưới rau, hai người lặng lẽ làm việc.
++- Shot: tôi cuốc vườn nhà lão, Binh Tư tưới rau, hai người lặng lẽ làm việc; người gạ vườn đi qua cổng.
++- [SÂN KHẤU LH-NV-11 khép vòng + LH-NV-06: vườn vẫn chờ con lão, người từng gạ mua nay không gạ nữa.]
+ - “Binh Tư hỏi: vườn này giữ đến bao giờ, con cụ có về không?” [khẽ]
+ - “Tôi đáp: đến khi con cụ về, hoặc tôi không còn sức.” [chậm]
+ - “Tôi và Binh Tư thay nhau chăm vườn nhà lão.” [kể chậm]
+ - “Cuốc đất, tưới rau, giữ luống thẳng như lão từng giữ.” [chậm]
+ - “Mỗi lần ra vườn, tôi lại nhớ câu trông hộ thôi.” [kể]
+ - “Giờ đến lượt tôi trông hộ, chờ con lão về.” [chậm]
++- “Người gạ vườn đi qua cổng, nhìn vườn xanh, gật đầu chào tôi.” [chậm]
++- “Hắn không gạ mua nữa. Vườn này không còn là món hàng.” [chậm]
+ - “Cậu Vàng không còn, chúng tôi làm thay cậu.” [nghẹn nhẹ]
+ 
+ ## Cảnh 90 — Giấy vườn, lá thư, lời hẹn
+ - Shot: cận giấy vườn và lá thư trong hòm, tay tôi khép nắp chậm cuối cảnh.
++- [SÂN KHẤU LH-NV-06 khép vòng: giấy vườn + lá thư là chỗ đứng chờ sẵn của người vắng mặt.]
+ - “Vợ hỏi: con lão về, ông nói gì với anh ta?” [khẽ]
+ - “Tôi đáp: cha anh thương anh lắm, cha chỉ chờ anh về.” [nghẹn nhẹ]
+ - “Giấy vườn ba sào tôi vẫn giữ nguyên trong hòm gỗ.” [chậm]
+@@ -991,12 +1081,13 @@
+ - “Đó là lời hẹn tôi giữ thay lão Hạc.” [xuống]
+ 
+ ## Cảnh 91 — Trẻ con hỏi lại
+-- Shot: lớp học, trẻ con im lặng hơn, một đứa hỏi khẽ, tôi nhìn sang sân vắng.
+-- “Trẻ con hỏi: lão Hạc đi đâu rồi thầy?” [lên khẽ]
++- Shot: lớp học, trẻ con im lặng hơn, đứa hay hỏi đọc thuộc bài rồi hỏi khẽ, tôi nhìn sang sân vắng.
++- [SÂN KHẤU LH-NV-09 khép vòng: "cậu thuộc bài" cảnh 07 đảo thành học trò thuộc bài thật, mà sân bên kia vắng.]
++- “Đứa hay hỏi đọc thuộc bài vanh vách, rồi hỏi khẽ: lão Hạc đi đâu rồi thầy?” [lên khẽ]
+ - “Tôi đáp: lão đi xa rồi, các em ngoan nhé.” [khẽ]
+-- “Một đứa hỏi: cậu Vàng có đi theo lão không?” [lên]
++- “Đứa ấy hỏi tiếp: cậu Vàng có đi theo lão không?” [lên]
+ - “Tôi im một lúc lâu, rồi gật đầu.” [chậm]
+-- “Một đứa khác hỏi: thầy có nhớ cậu không?” [khẽ]
++- “Một đứa khác hỏi khẽ: thầy có nhớ cậu không?” [khẽ]
+ - “Tôi đáp: nhớ chứ. Cả lớp nhớ cậu mà.” [khẽ]
+ 
+ ## Cảnh 92 — Một người như thế ấy, hãy gõ cửa
+@@ -1021,7 +1112,7 @@
+ - “Cậu Vàng ơi, ông giáo không gọi cậu là chó nữa đâu.” [nghẹn nhẹ]
+ 
+ ## Cảnh 94 — Câu hỏi cho khán giả, credits
+-- Shot: tôi nhìn máy trực diện lần đầu, ký ức mờ lão và Cậu sau vai; crossfade thẻ credits tĩnh hai cột ghi rõ một giọng tổng hợp `avocado_v2:miles`, khai AI, không nhạc vui. Inset: ký ức lão + Cậu.
++- Shot: tôi nhìn máy trực diện lần đầu, ký ức mờ lão và Cậu sau vai; crossfade thẻ credits tĩnh hai cột ghi rõ dàn giọng tổng hợp theo bảng khóa LH-17 và vai chờ cast, khai AI, không nhạc vui. Inset: ký ức lão + Cậu.
+ - “Bạn từng cười một người, rồi mới biết họ gánh nỗi đau không nói thành lời chưa?” [chậm] [lên cuối]
+ - “Theo bạn, lão bán cậu Vàng đúng hay sai?” [chậm]
+ - “Nếu là ông giáo, bạn có nhận ra để ngăn lão?” [chậm]
+@@ -1032,15 +1123,10 @@
+ - “Hẹn gặp bạn ở câu chuyện tiếp theo.” [chậm] [ngắt 0,6s cuối]
+ 
+ ---
+-## Thống kê đếm máy (2026-12-24, sau sửa QC vòng 2)
+-- 94 cảnh, 715 dòng thoại/dẫn, 7.154 tiếng trong ngoặc kép (đếm bằng script: tách tiếng theo khoảng trắng trong ngoặc kép của các dòng bắt đầu `- “`; bản trước sửa vòng 2 đếm lại là 7.126 tiếng, không phải 7.130 như tuyên bố cũ).
+-- Ước lượng nhịp miles ~2,9 tiếng/giây gồm ngắt: **41,1 phút** (nhịp chậm 2,7 tiếng/giây: 44,2 phút), trong khung 40–50 phút. Đây là ước lượng, chưa phải duration đo thật; thẻ ngắt dài đoạn bi có thể cộng thêm 1–2 phút.
+-- Hook treo 11 mốc, câu hỏi nằm ngay trong thoại dòng đầu cảnh đặt mốc (cảnh 01 hook xung đột + câu hỏi dòng 2): trước cảnh 01/13/25/33/40/49/55/63/71/81/89, tiếng tích lũy đếm máy 0 / 978 / 1.938 / 2.540 / 3.069 / 3.736 / 4.216 / 4.748 / 5.472 / 6.131 / 6.702, phút thật @2,9 là 0,0 / 5,6 / 11,1 / 14,6 / 17,6 / 21,5 / 24,2 / 27,3 / 31,4 / 35,2 / 38,5; khoảng cách giữa hai hook liên tiếp 2,8–5,6 phút (làm tròn), sau hook cuối còn 452 tiếng ≈ 2,6 phút tới hết. Bảng ở `02-BANG-THAY-DOI-NHIP.md`.
+-- Mở cảnh (phân loại thủ công dòng đầu như QC vòng 1/2): 67/94 mở bằng đối thoại/câu hỏi treo, 27/94 mở bằng hành động/sự kiện cụ thể, 0/94 mở bằng nền/trạng thái/giảng. Ba cảnh QC vòng 2 xếp nền/trạng thái/kể (31, 57, 76) đã mở lại bằng đối thoại/xung đột.
+-- Giảng trực tiếp còn sót ở cảnh 21, 41, 55, 64, 87, 92 đã cắt/chuyển thành tình huống/đối thoại. Không tuyên bố cắt lặp tuyệt đối: callback lặp là **có chủ ý** và còn đếm được trong thoại — “yên lòng” 12 lần, “suất” 13, “phân công” 8, “tự lo được” 6, “trông hộ” 6, “không phiền” 4, “giấy vườn” 7 — để đảo nghĩa ở đuôi (88, 93).
+-- Đuôi sau cảnh cửa mở (84): 10 cảnh (85–94), 71 dòng, 734 tiếng, ~4,2 phút; CTA/câu hỏi khán giả ở cảnh cuối 94 cùng credits ghi giọng `avocado_v2:miles`.
+-- Đoạn đệm 72–76: 5 cảnh, 23 dòng, 223 tiếng.
+-- Đối thoại có attribution (proxy đếm máy: dòng chứa dấu hai chấm trong ngoặc kép): 384/715 dòng (53,7%); 59 cảnh có ≥4 lượt đối thoại theo proxy; 154 dòng câu hỏi.
+-- Hài đếm máy: thẻ diễn chứa chữ “cười” 21 dòng, cảnh cuối là 36; thoại “lão cười…” cuối ở cảnh 75; từ cảnh 78 không badge/meme mới, thoại chứa “cười” còn 4 dòng bi/meta (85, 88, 92, 94).
+-- Quét từ nhạy cảm trong lời thoại: tự tử/giết/máu/bả chó/thuốc độc/quẩy/nhảy bar/show = 0. Kết dùng hàm ý “gói bột đắng”, “lặng lẽ bước ra khỏi cuộc đời”, không mô tả cách thức.
+-- Owner sửa trực tiếp: sửa chữ trong ngoặc kép; giữ thẻ diễn nếu muốn giữ nhịp. Xóa/thêm cảnh thì báo để đếm lại.
++## Thống kê đếm máy LH-SCRIPT-18 (2026-12-27)
++- 94 cảnh, 744 dòng thoại/dẫn trong ngoặc kép, 7,622 tiếng (đếm máy theo khoảng trắng trong ngoặc kép). Ước lượng nhịp ~2,9 tiếng/giây gồm ngắt: **43.8 phút**, trong khung owner 40–60 phút. Đây là ước lượng, chưa phải duration đo thật; gen giọng xong phải đo từng VO rồi khóa hình/sub.
++- Chỉ dẫn sân khấu `[SÂN KHẤU ...]`: 30 dòng, phủ đủ 7 nhân vật phụ owner nêu: người bán cá (08/46/59), học trò (07/43/60/66/76/91), người mua chó (45/49/50), người gạ vườn (20/35/36/89), cô gái hồi tưởng (12/22), hàng xóm (17/19/20/33/35/73/83/85), con trai (04/11/12/16/22/36/70/73/80/89/90).
++- Giọng: 6 vai khóa LH-17; 3 vai chờ cast mẫu duyệt (hàng xóm, người mua, người gạ vườn); con trai + cô gái không thoại nên không cast. Chưa gen giọng/hình toàn tập.
++- Hài: tình huống nửa đầu, giảm sau bán cậu cảnh 50, từ cảnh 78 không hài/meme/badge vui. Các beat thêm sau cảnh 50 (59/60/66/76/83/85/89/91) đều trầm, không punchline.
++- Quét nhạy cảm danh sách ['tự tử', 'giết', 'máu', 'bả chó', 'thuốc độc', 'xác chết', 'thi thể', 'treo cổ', 'dao đâm', 'quẩy', 'nhảy bar', 'trộm']: {'tự tử': 0, 'giết': 0, 'máu': 0, 'bả chó': 0, 'thuốc độc': 0, 'xác chết': 0, 'thi thể': 0, 'treo cổ': 0, 'dao đâm': 0, 'quẩy': 0, 'nhảy bar': 0, 'trộm': 0} — tổng 0. Kết dùng hàm ý "gói bột đắng", "không còn nữa", "lặng lẽ bước ra khỏi cuộc đời", không mô tả cách thức. Lưu ý diff: hai chỗ trong đoạn đầu mẫu 52 VO ("chết rồi", "bả chó") đã đổi sang hàm ý để quét = 0, chờ owner duyệt; muốn giữ nguyên văn mẫu thì cần ngoại lệ rõ của owner.
++- Owner sửa trực tiếp: sửa chữ trong ngoặc kép; giữ thẻ diễn và dòng `[SÂN KHẤU]` nếu muốn giữ nhịp/sân khấu. Xóa/thêm cảnh thì báo để đếm lại.

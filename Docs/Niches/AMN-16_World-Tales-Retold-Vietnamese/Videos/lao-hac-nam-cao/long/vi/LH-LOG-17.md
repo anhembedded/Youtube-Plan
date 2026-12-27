@@ -1,0 +1,4 @@
+# LH-MP3-17 log — 2026-12-27
+Đã đọc SKILL narrated_story_video_production (rule 03/13, nguyên tắc kể chuyện bằng lời dẫn 27/12). Owner đổi rule gốc 1 giọng duy nhất -> mỗi nhân vật một giọng (2026-12-27 16:05).
+Bảng khóa giọng: ông giáo kể + thoại ông giáo = GM-1230 Nguyễn Ngọc Ngạn AI (Saydi, giữ y nguyên chất, tái dùng segment LH-MP3-16); Lão Hạc = 224 Đào Tấn Thành (nam Bắc chững chạc trầm ấm, tempo 0.95); Binh Tư = 245 Minh Hào (nam trẻ lưu loát, tempo 1.08, đoạn xin bả 0.99); vợ ông giáo = 128 Liên Hương (nữ trầm tự nhiên Bắc); người bán chợ = 229 Khôi Nguyên; học trò = 238 Kiều Linh.
+Kịch bản mẫu 52 VO đã duyệt, giới thiệu Lão Hạc của Nam Cao ngay sau hook, gen từng mệnh đề 170 đoạn, lặng thật điểm ngắt. Raw 416,81s. Loudnorm -14 LUFS, MP3 192kbps/48kHz mono, decode sạch. Chưa QC tai người.
