@@ -1,5 +1,7 @@
 # LH-MA-25 — Định nghĩa mã số Lão Hạc (đọc file này trước khi làm việc với dự án)
 
+> **CẬP NHẬT 27/12/2026 22:42 — Owner chọn PA2 + khuyến nghị mục 4:** chuẩn mở rộng `<TÁC PHẨM>-<NGÔN NGỮ>-<LOẠI>-<SỐ>`, file mới thêm `-VI-`/`-JA-`/`-EN-`; file cũ giữ mã legacy, sổ ghi ánh xạ `code_pa2`, không đổi tên hàng loạt. Rule chính thức: `LH-VI-RULE-32`.
+
 > **Mã của file này: LH-MA-25.** MA = bảng tra **mã** số. File này giải thích mọi mã đang dùng trong dự án Lão Hạc để người mới đọc vào hiểu ngay: mã này là loại file gì, số phía sau nghĩa là gì, bản nào là bản chính, bản nào chỉ là test, bản nào đã bị thay thế. Owner chốt 27/12/2026: mỗi file sửa đều phải có mã số để gọi tên cho chuẩn; 27/12 21:12 owner yêu cầu viết định nghĩa cho từng mã số.
 
 ## 1. Cách đọc một mã số (cấu tạo chung)
@@ -125,3 +127,4 @@ Tên file hình đọc như sau: `LH-HINH-20-SC08-dau-ca-hai-mieng-an-ngang-2560
 - Số lấy tiếp dãy đang chạy (sau LH-SCRIPT-26 là 27...), không tái dùng số cũ, không nhảy số tùy tiện; SCRIPT và MP3 của cùng một đợt dùng chung một số.
 - Bản thử chưa duyệt: thêm `-TEST` ngay sau số. Khi owner duyệt và thành bản chính thì bỏ TEST ở bản phát hành, ghi rõ trong file là thay thế mã test nào.
 - Đầu mỗi file ghi một dòng: mã của file, mã bản trước nó thay thế/kế thừa, trạng thái (test/chờ duyệt/đã khóa/đã bị thay), để người khác không cần hỏi.
+

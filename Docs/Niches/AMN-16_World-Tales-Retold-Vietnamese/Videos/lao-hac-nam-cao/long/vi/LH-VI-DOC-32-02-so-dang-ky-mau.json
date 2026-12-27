@@ -1,0 +1,183 @@
+{
+ "code": "LH-VI-DOC-32-02",
+ "manifest_example": {
+  "batch": 32,
+  "code": "LH-VI-GOI-32",
+  "files": [
+   {
+    "batch": 32,
+    "bytes": 0,
+    "code": "LH-VI-SCRIPT-32",
+    "path": "LH-VI-SCRIPT-32.md",
+    "sha256": "<dien>",
+    "status": "cho-duyet"
+   }
+  ],
+  "inventory": {
+   "hinh_D": 94,
+   "hinh_N": 94,
+   "inset_badge": 9,
+   "missing": [],
+   "scenes": 94,
+   "vo": 406
+  },
+  "lang": "VI",
+  "qc": "LH-VI-QC-32 PASS",
+  "scan": "LH-VI-DOC-32-01-kiem-soat-ma.py: SACH",
+  "script_source": "LH-VI-SCRIPT-26",
+  "storage": [
+   "drive:<folder id>",
+   "github:anhembedded/Youtube-Plan@<path>"
+  ],
+  "work": "LH"
+ },
+ "prefix_registry_example": [
+  {
+   "langs": [
+    "VI",
+    "JA",
+    "EN"
+   ],
+   "prefix": "LH",
+   "registry": "LH-MA-30",
+   "work": "Lao Hac"
+  },
+  {
+   "langs": [
+    "VI",
+    "JA",
+    "EN"
+   ],
+   "prefix": "LD",
+   "registry": null,
+   "work": "Lam Di"
+  },
+  {
+   "langs": [
+    "VI",
+    "EN"
+   ],
+   "prefix": "AB",
+   "registry": null,
+   "work": "Ali Baba"
+  },
+  {
+   "langs": [
+    "VI"
+   ],
+   "prefix": "LL",
+   "registry": null,
+   "work": "Link Link VietSub"
+  },
+  {
+   "langs": [
+    "VI",
+    "EN"
+   ],
+   "prefix": "CN",
+   "registry": null,
+   "work": "Cho Nail Viet"
+  },
+  {
+   "langs": [
+    "VI"
+   ],
+   "prefix": "GM",
+   "registry": "DANH-SACH-GIONG",
+   "work": "Giong mau VoiceStudio (he rieng)"
+  }
+ ],
+ "purpose": "Schema + mau so dang ky / manifest dot giao / XOA theo LH-MA-32 PA2",
+ "registry_example": {
+  "code": "LH-VI-MA-32",
+  "files": [
+   {
+    "batch": 26,
+    "bytes": 207809,
+    "code": "LH-SCRIPT-26",
+    "code_pa2": "LH-VI-SCRIPT-26",
+    "path": "kich-ban/LH-SCRIPT-26.md",
+    "sha256": "<dien khi cap nhat so>",
+    "status": "da-duyet",
+    "storage": [
+     "local",
+     "drive:1uHj9vVgf8GKU9SoCRqeJxfpW2ClBy2e0"
+    ]
+   },
+   {
+    "batch": 32,
+    "bytes": 0,
+    "code": "LH-VI-HINH-32-SC08-N",
+    "orient": "N",
+    "path": "hinh/LH-VI-HINH-32-SC08-N.jpg",
+    "scene": 8,
+    "sha256": "<dien>",
+    "source": "LH-NEO-08",
+    "status": "cho-duyet",
+    "storage": [
+     "local"
+    ]
+   },
+   {
+    "batch": 20,
+    "bytes": 0,
+    "code": "LH-HINH-20-SC08-N",
+    "code_pa2": "LH-VI-HINH-20-SC08-N",
+    "note": "tombstone: ma khong cap lai, file khong duoc lo lai vao goi giao",
+    "orient": "N",
+    "path": "",
+    "scene": 8,
+    "sha256": "<giu de truy vet>",
+    "status": "da-xoa",
+    "xoa_code": "LH-XOA-29"
+   }
+  ],
+  "lang": "VI",
+  "next_batch": 33,
+  "work": "LH"
+ },
+ "registry_schema": {
+  "batch": 32,
+  "bytes": 0,
+  "code": "LH-VI-SCRIPT-32 (PA2) hoac LH-SCRIPT-26 (legacy)",
+  "code_pa2": "LH-VI-SCRIPT-26 — bat buoc voi file legacy",
+  "note": "ghi chu ngan",
+  "orient": "N | D",
+  "path": "duong/dan/tuong-doi/trong-kho.md",
+  "scene": 8,
+  "sha256": "64 ky tu hex",
+  "source": "LH-VI-SCRIPT-26 / LH-NEO-08",
+  "status": "dang-lam | test | cho-duyet | da-duyet | final | da-thay-the | da-xoa",
+  "storage": [
+   "local",
+   "drive:<id>",
+   "github:<repo>@<path>"
+  ],
+  "superseded_by": null,
+  "supersedes": "LH-VI-SCRIPT-26",
+  "vo": "VO-030 (khi la segment giong)",
+  "xoa_code": "LH-VI-XOA-33 (chi khi status=da-xoa)"
+ },
+ "xoa_example": {
+  "approved_by_owner": "YYYY-MM-DD HH:MM, nguyen van lenh",
+  "code": "LH-VI-XOA-33",
+  "files": [
+   {
+    "bytes": 0,
+    "code": "LH-VI-HINH-20-SC08-N",
+    "path": "hinh/cu.jpg",
+    "reason": "ngoai-kich-ban",
+    "where": "local"
+   }
+  ],
+  "keep": [
+   "file dang dung trong kich ban",
+   "neo",
+   "so/manifest"
+  ],
+  "reason": "ngoai-kich-ban | da-thay-the | trung | hong",
+  "recoverable": "thung rac 30 ngay | vinh vien",
+  "total_bytes": 0,
+  "total_files": 1
+ }
+}
