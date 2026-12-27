@@ -1,0 +1,1398 @@
+{
+  "code": "LH-VI-DOC-37",
+  "source_script": "LH-VI-SCRIPT-35",
+  "scenes": 94,
+  "slowmotion_scenes": [
+    34,
+    49
+  ],
+  "standards": [
+    "dien-anh",
+    "truyen-tranh-ngach-15"
+  ],
+  "items": [
+    {
+      "scene": 1,
+      "title": "Cụ Hạc không còn nữa rồi",
+      "inset": "BADGE chữ “Cụ Hạc không còn nữa rồi” + INSET chén trà chao, sóng trà rung (manpu lặng).",
+      "fx": "FREEZE 0,4s ở tiếng cổng + zoom-punch nhẹ vào chén trà, rồi crossfade.",
+      "types": [
+        "đứng hình phản ứng",
+        "phóng/thu chậm",
+        "mờ dần",
+        "mờ chồng"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.3,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 2,
+      "title": "Cậu nghe thấy đấy",
+      "inset": "PANEL phản ứng: Cậu Vàng vểnh tai nghe tên mình, dấu “!” comic nhỏ.",
+      "fx": "PANEL-SLIDE từ phải, khớp eyeline cậu → ông giáo.",
+      "types": [
+        "ô truyện trượt vào",
+        "lia máy chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.45,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 3,
+      "title": "Hai suất, sòng phẳng",
+      "inset": "INSET hai bát cơm bằng nhau (đã có LH-VI-HINH-34) + BADGE “Hai suất, sòng phẳng”.",
+      "fx": "MATCH-CUT hai bát cơm → mặt lão, crossfade.",
+      "types": [
+        "cắt khớp hình",
+        "mờ dần",
+        "mờ chồng"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.6,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 4,
+      "title": "Phải phép với ai",
+      "inset": "INSET khoảng trống cạnh lão vẽ khung nét đứt comic, không thêm người.",
+      "fx": "ZOOM chậm vào khoảng trống, dip nhẹ.",
+      "types": [
+        "tối dần",
+        "phóng/thu chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.6,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 5,
+      "title": "Mặt ông hứa rồi",
+      "inset": "PANEL phản ứng vợ ông giáo nhướng mày + BADGE “Mặt ông hứa rồi”.",
+      "fx": "WHIP-PAN ngắn vợ → ông giáo đúng punchline, freeze reaction 0,3s.",
+      "types": [
+        "đứng hình phản ứng",
+        "lia máy nhanh",
+        "lia máy chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.3,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 6,
+      "title": "Ai trông cụ",
+      "inset": "BADGE “Phân công rõ ràng” (đã có) + INSET nan rào chia khung hai phía.",
+      "fx": "SPLIT-WIPE theo nan rào mở sang cảnh lớp học.",
+      "types": [
+        "chia khung ghép hình"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.6,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 7,
+      "title": "Cậu thuộc bài hơn cả lớp",
+      "inset": "INSET bảng lớp + dấu tick comic cạnh chỗ cậu nằm; PANEL học trò cười.",
+      "fx": "PANEL-SLIDE lớp học, manpu sao nhỏ quanh cậu.",
+      "types": [
+        "ô truyện trượt vào",
+        "lia máy chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.45,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 8,
+      "title": "Đầu cá và lời mặc cả",
+      "inset": "INSET gói lá chuối buộc lạt (đã có) + INSET bàn tay đếm xu cận.",
+      "fx": "MATCH-CUT xu trong tay → gói lá chuối cuối cảnh.",
+      "types": [
+        "cắt khớp hình"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.6,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 9,
+      "title": "Bát canh của nhà bên kia",
+      "inset": "INSET bát canh bốc khói đặt trước cửa, khói vẽ cong comic.",
+      "fx": "Crossfade theo làn khói (smoke-wipe mềm).",
+      "types": [
+        "mờ dần",
+        "mờ chồng"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.6,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 10,
+      "title": "Chỗ của cậu, không ai giành",
+      "inset": "INSET góc chõng của cậu, tấm chiếu gấp gọn; BADGE “Chỗ của cậu”.",
+      "fx": "ZOOM-PUNCH nhẹ vào góc chõng rồi pull-back.",
+      "types": [
+        "phóng/thu chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.3,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 11,
+      "title": "Con cụ đâu, sao bặt thư",
+      "inset": "INSET hòm thư trống / khoảng sân vắng đầu ngõ, lá rơi manpu.",
+      "fx": "DIP-TO-EMPTY: fade qua khung sân trống 0,5s.",
+      "types": [
+        "tối dần",
+        "mờ dần"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.6,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 12,
+      "title": "Đám cưới hụt",
+      "inset": "INSET gói khăn bên bếp (cô gái hồi tưởng, không thoại, không tên).",
+      "fx": "PAGE-TURN comic chậm vào hồi tưởng, màu ấm hơn.",
+      "types": [
+        "lật trang"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.6,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 13,
+      "title": "Tiền của con, không đụng vào",
+      "inset": "INSET túi tiền + giấy vườn (đã có), chỉ khi thoại nhắc tiền của con.",
+      "fx": "FREEZE trên túi tiền 0,4s, crossfade.",
+      "types": [
+        "đứng hình phản ứng",
+        "mờ dần",
+        "mờ chồng"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.4,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 14,
+      "title": "Vườn của con, tôi trông hộ",
+      "inset": "INSET hàng rào vườn + tay lão vuốt cọc rào cận.",
+      "fx": "PAN dọc theo hàng rào (camera pan trong hình tĩnh).",
+      "types": [
+        "lia máy chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.6,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 15,
+      "title": "Gói cá trong lá chuối",
+      "inset": "INSET gói cá lá chuối mở hé, hơi nóng bốc.",
+      "fx": "MATCH-CUT gói cá chợ 08 → gói cá bữa cơm.",
+      "types": [
+        "cắt khớp hình"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.6,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 16,
+      "title": "Đêm trăng, hai người bạn già",
+      "inset": "INSET trăng tròn + bóng hai người bạn già dưới sân, sao manpu thưa.",
+      "fx": "IRIS-IN chậm từ trăng xuống sân.",
+      "types": [
+        "khép/mở vòng tròn"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.6,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 17,
+      "title": "Mượn cậu trông nhà",
+      "inset": "PANEL hàng xóm chắp tay nhờ + cậu ngồi nghiêm như lính gác, BADGE “Trông nhà”.",
+      "fx": "PANEL-SLIDE + freeze cậu nghiêm trang gây cười.",
+      "types": [
+        "đứng hình phản ứng",
+        "ô truyện trượt vào",
+        "lia máy chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.4,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 18,
+      "title": "Binh Tư bị cậu xét duyệt",
+      "inset": "PANEL Binh Tư bị cậu nhìn chằm chằm, mồ hôi comic giọt nhỏ.",
+      "fx": "ZOOM-PUNCH qua lại Binh Tư ↔ cậu (shot-reverse panel).",
+      "types": [
+        "phóng/thu chậm",
+        "lia máy chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.3,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 19,
+      "title": "Gà lạc và tiếng sủa cả xóm",
+      "inset": "INSET đàn gà tản + vệt sủa “Gâu!” chữ comic vừa phải.",
+      "fx": "WHIP-PAN theo đàn gà, sfx chữ bật rồi tắt trước punchline.",
+      "types": [
+        "lia máy nhanh",
+        "lia máy chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.3,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 20,
+      "title": "Đầu ngõ bàn tán",
+      "inset": "PANEL đầu ngõ: ba bóng người tụm, bong bóng thoại trống (không ghi lời đồn).",
+      "fx": "PANEL-SLIDE ngang đầu ngõ như dải truyện tranh.",
+      "types": [
+        "ô truyện trượt vào",
+        "lia máy chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.45,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 21,
+      "title": "Tôi cũng từng cười",
+      "inset": "INSET ông giáo trẻ trong ký ức mờ sau vai (không đổi mặt neo).",
+      "fx": "DISSOLVE ký ức, màu nhạt dần về hiện tại.",
+      "types": [
+        "hòa hình"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.6,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 22,
+      "title": "Chải lông, dặn cậu đón chủ",
+      "inset": "INSET bàn chải lông + mâm cưới tưởng tượng mờ góc khung.",
+      "fx": "PAGE-TURN tưởng tượng, rồi snap về thực tại ở câu chốt.",
+      "types": [
+        "lật trang"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.6,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 23,
+      "title": "Ngày giỗ, cậu không sủa",
+      "inset": "INSET mâm giỗ + cậu nằm yên dưới chõng, khói hương thẳng.",
+      "fx": "Crossfade rất chậm, không FX vui.",
+      "types": [
+        "mờ dần",
+        "mờ chồng"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.6,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 24,
+      "title": "Ngóng thư đầu ngõ",
+      "inset": "INSET đầu ngõ trống + bóng lão ngóng, lá tre rơi.",
+      "fx": "ZOOM-OUT chậm để khoảng trống nuốt bóng người.",
+      "types": [
+        "phóng/thu chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.6,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 25,
+      "title": "Vợ tôi nhìn xa hơn tôi",
+      "inset": "PANEL vợ ông giáo chốt câu + BADGE “Nhìn xa hơn tôi”.",
+      "fx": "FREEZE reaction ông giáo 0,3s sau punchline.",
+      "types": [
+        "đứng hình phản ứng"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.4,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 26,
+      "title": "Mái dột, cậu sợ bẩn",
+      "inset": "INSET mái dột: giọt nước rơi vào chậu, vòng sóng comic; cậu tránh góc khô.",
+      "fx": "MATCH-CUT giọt nước → mặt cậu sợ bẩn, hài nhẹ.",
+      "types": [
+        "cắt khớp hình"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.6,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 27,
+      "title": "Việc thuê thưa dần",
+      "inset": "INSET cuốc/xẻng dựng góc nhà phủ bụi mỏng.",
+      "fx": "PAN chậm qua dụng cụ lao động, dip xám.",
+      "types": [
+        "tối dần",
+        "lia máy chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.6,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 28,
+      "title": "Gạo đáy thùng",
+      "inset": "INSET thùng gạo đáy, tay gạt lớp gạo mỏng cận.",
+      "fx": "ZOOM-PUNCH vào đáy thùng, lặng 0,3s.",
+      "types": [
+        "phóng/thu chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.3,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 29,
+      "title": "Lời khuyên vô tâm",
+      "inset": "PANEL lời khuyên vô tâm: bong bóng thoại vỡ comic nhỏ.",
+      "fx": "PANEL-SLIDE, bong bóng vỡ đúng câu vô tâm.",
+      "types": [
+        "ô truyện trượt vào",
+        "lia máy chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.45,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 30,
+      "title": "Tiền ấy là lời hứa",
+      "inset": "INSET túi tiền treo vách ngoài nét, vệt sáng cửa sổ chạm mép túi.",
+      "fx": "FREEZE túi tiền, crossfade (callback cảnh 13).",
+      "types": [
+        "đứng hình phản ứng",
+        "mờ dần",
+        "mờ chồng"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.4,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 31,
+      "title": "Lão ốm, cậu giữ yên",
+      "inset": "INSET khăn ướt trên trán lão + cậu nằm sát chõng không sủa.",
+      "fx": "Crossfade chậm, manpu tắt hẳn.",
+      "types": [
+        "mờ dần",
+        "mờ chồng"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.6,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 32,
+      "title": "Bát cháo sang thăm",
+      "inset": "INSET bát cháo bốc khói ở ngưỡng cửa sáng.",
+      "fx": "MATCH-CUT khói cháo → mặt lão gắng ngồi dậy.",
+      "types": [
+        "cắt khớp hình"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.6,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 33,
+      "title": "Thuốc đắng, cơm cho cậu trước",
+      "inset": "INSET gói thuốc đắng + bát cơm của cậu đặt trước.",
+      "fx": "SPLIT-WIPE thuốc của lão / cơm của cậu.",
+      "types": [
+        "chia khung ghép hình"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.6,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 34,
+      "title": "Bát cháo chia đôi",
+      "inset": "INSET dòng cháo chia đôi hai bát cận (không badge).",
+      "fx": "SLOW-MOTION ngắn dòng cháo rót 1s, crossfade.",
+      "types": [
+        "slowmotion",
+        "mờ dần",
+        "mờ chồng"
+      ],
+      "slowmotion": true,
+      "duration_s": 1.2,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 35,
+      "title": "Bán vườn đi mà dưỡng bệnh",
+      "inset": "PANEL người gạ vườn cười ngọt + INSET khoai rau thăm bệnh.",
+      "fx": "PANEL-SLIDE, nụ cười freeze 0,3s gây khó chịu.",
+      "types": [
+        "đứng hình phản ứng",
+        "ô truyện trượt vào",
+        "lia máy chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.4,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 36,
+      "title": "Người gạ mua vườn",
+      "inset": "INSET giấy vườn trống không chữ + hàng rào xanh hậu cảnh.",
+      "fx": "ZOOM chậm giấy vườn, dip khi lão lắc đầu.",
+      "types": [
+        "tối dần",
+        "phóng/thu chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.6,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 37,
+      "title": "Từng đồng một",
+      "inset": "INSET túi tiền vơi dần, xu xếp thưa (đã có).",
+      "fx": "MATCH-CUT từng đồng xu theo nhịp đếm thoại.",
+      "types": [
+        "cắt khớp hình"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.6,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 38,
+      "title": "Đêm đếm xu",
+      "inset": "INSET đèn dầu + bóng lão đếm xu trên vách.",
+      "fx": "IRIS-IN đèn dầu, bóng phóng lớn rồi thu.",
+      "types": [
+        "khép/mở vòng tròn"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.6,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 39,
+      "title": "Sợ nhất ăn hết tiền của con",
+      "inset": "INSET túi tiền buộc chặt lại, nút thắt cận.",
+      "fx": "FREEZE nút thắt, lặng trước câu sợ nhất.",
+      "types": [
+        "đứng hình phản ứng"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.4,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 40,
+      "title": "Áo thừa của vợ tôi",
+      "inset": "INSET áo thừa gấp gọn vợ gửi, mép áo vá cận.",
+      "fx": "Crossfade ấm, panel tay trao áo.",
+      "types": [
+        "lia máy chậm",
+        "mờ dần",
+        "mờ chồng"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.6,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 41,
+      "title": "Bình thản đáng sợ",
+      "inset": "PANEL mặt lão bình thản + manpu lặng: gió ngừng, lá đứng yên.",
+      "fx": "FREEZE toàn khung 0,5s — bình thản đáng sợ.",
+      "types": [
+        "đứng hình phản ứng"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.4,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 42,
+      "title": "Cậu gầy, không bỏ đi",
+      "inset": "INSET bát cơm cậu ăn dở + xương sườn cậu gầy vừa phải, không tả khổ quá tay.",
+      "fx": "ZOOM chậm, crossfade.",
+      "types": [
+        "phóng/thu chậm",
+        "mờ dần",
+        "mờ chồng"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.6,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 43,
+      "title": "Trẻ con hỏi cậu",
+      "inset": "PANEL học trò hỏi + cậu ngẩng đầu, dấu “?” comic nhỏ.",
+      "fx": "PANEL-SLIDE lớp học (callback cảnh 07).",
+      "types": [
+        "ô truyện trượt vào",
+        "lia máy chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.45,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 44,
+      "title": "Vợ tôi gói khoai, dặn để ý",
+      "inset": "INSET gói khoai vợ gói + tay dặn dò.",
+      "fx": "MATCH-CUT gói khoai → ánh mắt vợ dặn.",
+      "types": [
+        "cắt khớp hình"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.6,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 45,
+      "title": "Chăm kỹ như sắp chia tay",
+      "inset": "INSET tay lão chải lông cậu kỹ + người mua ghé cổng ngoài nét.",
+      "fx": "PAN từ tay chải lông ra cổng, freeze bóng người mua.",
+      "types": [
+        "đứng hình phản ứng",
+        "lia máy chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.4,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 46,
+      "title": "Bữa cá ngon bất thường",
+      "inset": "INSET bữa cá ngon: đĩa cá đầy + gói lá chuối buộc kỹ (callback 08/15).",
+      "fx": "MATCH-CUT gói cá, màu ấm bất thường rồi chùng.",
+      "types": [
+        "cắt khớp hình"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.6,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 47,
+      "title": "Dặn cậu phải ngoan",
+      "inset": "PANEL lão dặn cậu, cậu cúi đầu nghe; không badge.",
+      "fx": "ZOOM-IN rất chậm, crossfade.",
+      "types": [
+        "phóng/thu chậm",
+        "mờ dần",
+        "mờ chồng"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.6,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 48,
+      "title": "Chữ mai của tôi",
+      "inset": "INSET chữ “mai” tưởng tượng trên lịch trống không ghi ngày thật.",
+      "fx": "PAGE-TURN lịch trống, dip.",
+      "types": [
+        "lật trang",
+        "tối dần"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.6,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 49,
+      "title": "Người mua đến nhà, gọi cậu về ăn",
+      "inset": "INSET cổng nhà + dây dắt lỏng trong tay người mua, cậu quay đầu.",
+      "fx": "SLOW-MOTION ngắn cậu quay đầu nhìn lão 1s.",
+      "types": [
+        "slowmotion"
+      ],
+      "slowmotion": true,
+      "duration_s": 1.2,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 50,
+      "title": "Cậu bị đưa đi",
+      "inset": "PANEL cậu bị đưa đi qua cổng, lão đứng chôn chân; không manpu vui.",
+      "fx": "DIP-TO-GREY khi cổng khép, lặng dài.",
+      "types": [
+        "tối dần"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.8,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 51,
+      "title": "Lão sang nhà tôi khóc",
+      "inset": "INSET vai lão run + tay ông giáo lúng túng không biết đặt đâu.",
+      "fx": "Crossfade chậm, freeze vai run.",
+      "types": [
+        "đứng hình phản ứng",
+        "mờ dần",
+        "mờ chồng"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.8,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 52,
+      "title": "Tin tôi như tin một người cha",
+      "inset": "INSET mắt cậu trong ký ức + tay lão đặt ngực.",
+      "fx": "DISSOLVE ký ức mắt cậu, về mặt lão.",
+      "types": [
+        "hòa hình"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.8,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 53,
+      "title": "Chỉ cậu Vàng là của tôi",
+      "inset": "INSET khoảng sân chỉ còn bóng lão, chỗ cậu nằm trống.",
+      "fx": "ZOOM-OUT chậm, khoảng trống lớn dần.",
+      "types": [
+        "phóng/thu chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.8,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 54,
+      "title": "Đêm khóc bên hàng rào",
+      "inset": "INSET hàng rào đêm + trăng khuyết, bóng lão ngồi một mình.",
+      "fx": "IRIS-OUT chậm vào bóng tối hàng rào.",
+      "types": [
+        "khép/mở vòng tròn"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.8,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 55,
+      "title": "Mọi câu đùa hết hạn",
+      "inset": "BADGE cũ “Phân công rõ ràng” mờ dần rồi tắt (callback hết hạn).",
+      "fx": "FADE badge tắt hẳn — từ đây hài giảm sâu.",
+      "types": [
+        "mờ dần"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.8,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 56,
+      "title": "Một bát nhỏ, chỗ đối diện trống",
+      "inset": "INSET một bát nhỏ + chỗ đối diện trống, ghế/chõng vắng.",
+      "fx": "MATCH-CUT hai bát cảnh 03 → một bát, lặng.",
+      "types": [
+        "cắt khớp hình"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.8,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 57,
+      "title": "Vườn vẫn xanh, người xiêu dần",
+      "inset": "INSET vườn vẫn xanh tương phản bóng lão xiêu qua sân.",
+      "fx": "PAN vườn xanh → bóng lão, crossfade.",
+      "types": [
+        "lia máy chậm",
+        "mờ dần",
+        "mờ chồng"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.8,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 58,
+      "title": "Yên lòng, khoản để riêng",
+      "inset": "INSET khoản để riêng buộc riêng, hai nút thắt hai túi.",
+      "fx": "SPLIT panel hai túi tiền, freeze.",
+      "types": [
+        "đứng hình phản ứng",
+        "lia máy chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.8,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 59,
+      "title": "Chợ phiên thiếu bóng cậu",
+      "inset": "INSET sạp cá + gói thêm đặt riêng không ai ăn; người bán nam chùng giọng.",
+      "fx": "MATCH-CUT gói cá 46 → gói thừa 59.",
+      "types": [
+        "cắt khớp hình"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.8,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 60,
+      "title": "Trẻ con để dành cá",
+      "inset": "INSET tay học trò để dành miếng cá gói giấy.",
+      "fx": "PANEL-SLIDE nhỏ, ấm, không cười lớn.",
+      "types": [
+        "ô truyện trượt vào",
+        "lia máy chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.8,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 61,
+      "title": "Ăn dè sẻn, chia phần để dành",
+      "inset": "INSET phần ăn chia nhỏ để dành, đĩa vơi có chủ ý.",
+      "fx": "ZOOM chậm đĩa ăn, crossfade.",
+      "types": [
+        "phóng/thu chậm",
+        "mờ dần",
+        "mờ chồng"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.8,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 62,
+      "title": "Yếu dần, không ai gọi việc",
+      "inset": "INSET cuốc dựng im + cổng không ai gọi việc, nắng đứng bóng.",
+      "fx": "FREEZE nắng đứng, dip xám.",
+      "types": [
+        "đứng hình phản ứng",
+        "tối dần"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.8,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 63,
+      "title": "Xin lửa",
+      "inset": "INSET mảnh sành xin lửa trống trong tay lão.",
+      "fx": "MATCH-CUT mảnh sành trống → bếp nhà ông giáo.",
+      "types": [
+        "cắt khớp hình"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.8,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 64,
+      "title": "Than hồng trong mảnh sành",
+      "inset": "INSET than hồng trong mảnh sành, vệt sáng nhỏ giữa khung tối.",
+      "fx": "IRIS-IN than hồng, sáng lan chậm.",
+      "types": [
+        "khép/mở vòng tròn"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.8,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 65,
+      "title": "Mang khoai sang chuộc lỗi",
+      "inset": "INSET củ khoai mang sang + tay lão gõ cổng ngập ngừng.",
+      "fx": "PANEL-SLIDE cổng, freeze tay gõ.",
+      "types": [
+        "đứng hình phản ứng",
+        "ô truyện trượt vào",
+        "lia máy chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.8,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 66,
+      "title": "Lớp thiếu tiếng sủa, đêm gió",
+      "inset": "INSET lớp học vắng tiếng sủa: chỗ cậu nằm trống cạnh bảng.",
+      "fx": "DISSOLVE chỗ trống lớp học (callback 07/43).",
+      "types": [
+        "hòa hình"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.8,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 67,
+      "title": "Binh Tư sang hỏi cậu đâu",
+      "inset": "PANEL Binh Tư hỏi cậu đâu, bong bóng thoại trống phía lão.",
+      "fx": "PANEL-SLIDE, lặng sau câu hỏi.",
+      "types": [
+        "ô truyện trượt vào",
+        "lia máy chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.8,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 68,
+      "title": "Tôi đưa tiền, lão chặn tay",
+      "inset": "INSET tay ông giáo đưa tiền bị tay lão chặn lại cận.",
+      "fx": "FREEZE hai bàn tay chạm nhau 0,5s.",
+      "types": [
+        "đứng hình phản ứng"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.8,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 69,
+      "title": "Gửi ba mươi đồng và giấy vườn",
+      "inset": "INSET túi tiền + giấy vườn trên bàn (đã có) khi thoại nhắc ba mươi đồng.",
+      "fx": "ZOOM-PUNCH nhẹ túi tiền rồi pull-back tôn trọng.",
+      "types": [
+        "phóng/thu chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.8,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 70,
+      "title": "Dặn hai việc",
+      "inset": "INSET hai ngón tay lão đếm hai việc dặn, cận tay run.",
+      "fx": "MATCH-CUT từng ngón tay theo hai lời dặn.",
+      "types": [
+        "cắt khớp hình"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.8,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 71,
+      "title": "Ba mươi đồng lo hậu sự",
+      "inset": "INSET ba mươi đồng xếp ngay ngắn, không xu thừa.",
+      "fx": "FREEZE hàng xu, crossfade chậm.",
+      "types": [
+        "đứng hình phản ứng",
+        "mờ dần",
+        "mờ chồng"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.8,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 72,
+      "title": "Quét sân sạch sẽ lạ thường",
+      "inset": "INSET sân quét sạch lạ thường, chổi dựng góc sân.",
+      "fx": "PAN chậm sân sạch, sáng phẳng bất an.",
+      "types": [
+        "lia máy chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.8,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 73,
+      "title": "Lá thư bặt tin một năm",
+      "inset": "INSET lá thư không đến: khoảng trống trên bàn + bút mực ông giáo.",
+      "fx": "DISSOLVE khoảng trống lá thư (callback 11/24).",
+      "types": [
+        "hòa hình"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.8,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 74,
+      "title": "Bữa cơm vợ chồng tôi",
+      "inset": "INSET mâm cơm vợ chồng ông giáo, hai bát đầy tương phản.",
+      "fx": "MATCH-CUT mâm đầy → nghĩ tới nhà lão, dip.",
+      "types": [
+        "cắt khớp hình",
+        "tối dần"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.8,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 75,
+      "title": "Lời chào cuối qua hàng rào",
+      "inset": "INSET hàng rào nắng sớm + tay lão vẫy chào xa.",
+      "fx": "ZOOM-OUT chậm qua hàng rào, sáng sớm.",
+      "types": [
+        "phóng/thu chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.8,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 76,
+      "title": "Bóng lão về phía cuối xóm",
+      "inset": "INSET bóng lão nhỏ dần cuối xóm, học trò ngừng đọc ngoài nét.",
+      "fx": "PAN theo bóng lão, panel lớp học tắt dần.",
+      "types": [
+        "lia máy chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.8,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 77,
+      "title": "Ngưỡng cửa nhà Binh Tư",
+      "inset": "INSET ngưỡng cửa nhà Binh Tư tối dần, tay lão ngập ngừng.",
+      "fx": "DIP-TO-DARK chậm, không FX vui.",
+      "types": [
+        "tối dần"
+      ],
+      "slowmotion": false,
+      "duration_s": 0.8,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 78,
+      "title": "Xin ít bột đắng",
+      "inset": "INSET gói khăn kín buộc chặt (đã có), chỉ hàm ý, không mở/không thấy bột.",
+      "fx": "Crossfade rất chậm, freeze gói khăn cuối cảnh.",
+      "types": [
+        "đứng hình phản ứng",
+        "mờ dần",
+        "mờ chồng"
+      ],
+      "slowmotion": false,
+      "duration_s": 1.0,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 79,
+      "title": "Lời dặn của Binh Tư",
+      "inset": "PANEL Binh Tư dặn dò, mặt chùng; không badge/meme.",
+      "fx": "Crossfade chậm, lặng giữa VO.",
+      "types": [
+        "mờ dần",
+        "mờ chồng"
+      ],
+      "slowmotion": false,
+      "duration_s": 1.0,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 80,
+      "title": "Ghé nhìn vườn lần cuối",
+      "inset": "INSET vườn nguyên vẹn qua hàng rào, lá xanh nắng chiều.",
+      "fx": "PAN vườn lần cuối, màu ấm tắt dần.",
+      "types": [
+        "lia máy chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 1.0,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 81,
+      "title": "Đèn tắt sớm, tôi không gõ",
+      "inset": "INSET đèn nhà lão tắt sớm, cửa đóng, ông giáo đứng ngoài.",
+      "fx": "DIP đèn tắt trong khung, freeze tay không gõ.",
+      "types": [
+        "đứng hình phản ứng",
+        "tối dần"
+      ],
+      "slowmotion": false,
+      "duration_s": 1.0,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 82,
+      "title": "Đêm trằn trọc, chữ mai",
+      "inset": "INSET trần nhà tối + chữ “mai” mờ tan (callback 48).",
+      "fx": "DISSOLVE chữ mai tan vào tối.",
+      "types": [
+        "hòa hình"
+      ],
+      "slowmotion": false,
+      "duration_s": 1.0,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 83,
+      "title": "Sáng hôm sau, cổng vẫn đóng",
+      "inset": "INSET cổng đóng sáng hôm sau, hàng xóm xôn xao ngoài nét.",
+      "fx": "PANEL-SLIDE chậm đầu ngõ, không bong bóng vui.",
+      "types": [
+        "ô truyện trượt vào",
+        "lia máy chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 1.0,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 84,
+      "title": "Cánh cửa mở ra",
+      "inset": "INSET cánh cửa mở ra, vệt sáng cắt khung tối.",
+      "fx": "IRIS-IN vệt sáng cửa mở, lặng dài.",
+      "types": [
+        "khép/mở vòng tròn"
+      ],
+      "slowmotion": false,
+      "duration_s": 1.0,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 85,
+      "title": "Lo hậu sự đúng lời dặn",
+      "inset": "INSET đồ lo hậu sự xếp ngay ngắn đúng lời dặn.",
+      "fx": "Crossfade chậm từng món đồ, tôn trọng.",
+      "types": [
+        "mờ dần",
+        "mờ chồng"
+      ],
+      "slowmotion": false,
+      "duration_s": 1.0,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 86,
+      "title": "Binh Tư khóc, không phải lỗi của anh",
+      "inset": "PANEL Binh Tư khóc, vai run; không manpu.",
+      "fx": "FREEZE vai run, crossfade.",
+      "types": [
+        "đứng hình phản ứng",
+        "mờ dần",
+        "mờ chồng"
+      ],
+      "slowmotion": false,
+      "duration_s": 1.0,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 87,
+      "title": "Hiểu ra, và câu xin lửa",
+      "inset": "INSET than hồng ký ức trong mảnh sành (callback 63–64).",
+      "fx": "DISSOLVE than hồng ký ức → mặt ông giáo hiểu ra.",
+      "types": [
+        "hòa hình"
+      ],
+      "slowmotion": false,
+      "duration_s": 1.0,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 88,
+      "title": "Callback: suất cơm, phân công, yên lòng",
+      "inset": "INSET callback ba motif: hai bát cơm / nan rào / túi buộc riêng, hiện lần lượt mờ.",
+      "fx": "MATCH-CUT ba motif callback, mỗi motif 0,4s.",
+      "types": [
+        "cắt khớp hình"
+      ],
+      "slowmotion": false,
+      "duration_s": 1.0,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 89,
+      "title": "Đến lượt tôi trông hộ",
+      "inset": "INSET cổng vườn + người gạ đi qua gật đầu lặng, không gạ nữa.",
+      "fx": "PAN người gạ qua cổng, crossfade.",
+      "types": [
+        "lia máy chậm",
+        "mờ dần",
+        "mờ chồng"
+      ],
+      "slowmotion": false,
+      "duration_s": 1.0,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 90,
+      "title": "Giấy vườn, lá thư, lời hẹn",
+      "inset": "INSET giấy vườn + lá thư chờ người về đặt cạnh nhau.",
+      "fx": "ZOOM chậm giấy + thư, sáng dịu.",
+      "types": [
+        "phóng/thu chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 1.0,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 91,
+      "title": "Trẻ con hỏi lại",
+      "inset": "PANEL học trò hỏi lại, lớp vắng tiếng sủa (callback 07).",
+      "fx": "PANEL-SLIDE lớp học, lặng sau câu hỏi.",
+      "types": [
+        "ô truyện trượt vào",
+        "lia máy chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 1.0,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 92,
+      "title": "Một người như thế ấy, hãy gõ cửa",
+      "inset": "INSET cánh cổng nhà ông giáo mở hé mời khách gõ cửa.",
+      "fx": "MATCH-CUT cổng đóng 84 → cổng mở hé, sáng ấm.",
+      "types": [
+        "cắt khớp hình"
+      ],
+      "slowmotion": false,
+      "duration_s": 1.0,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 93,
+      "title": "Sân vắng, hai suất vắng người",
+      "inset": "INSET sân vắng nắng chiều, hai suất vắng người (callback 03/56).",
+      "fx": "ZOOM-OUT sân vắng, dip ấm.",
+      "types": [
+        "tối dần",
+        "phóng/thu chậm"
+      ],
+      "slowmotion": false,
+      "duration_s": 1.0,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    },
+    {
+      "scene": 94,
+      "title": "Câu hỏi cho khán giả, credits",
+      "inset": "INSET ký ức lão + cậu sau vai ông giáo (đã có), đầu cảnh; credits hai cột cuối.",
+      "fx": "Crossfade ký ức → credits tĩnh, không nhạc vui.",
+      "types": [
+        "mờ dần",
+        "mờ chồng"
+      ],
+      "slowmotion": false,
+      "duration_s": 1.0,
+      "easing": "ease-in-out (vào chậm, ra chậm)",
+      "audio": "giọng đi trước hình 0,1-0,2s (J-cut) ở cảnh thường; punchline/bi hình giữ lặng sau câu",
+      "inset_rule": "inset hiện đúng dòng thoại nhắc tới, tắt trước câu đinh; không che mặt, không che phụ đề vùng trên; dọc né UI TikTok"
+    }
+  ]
+}
