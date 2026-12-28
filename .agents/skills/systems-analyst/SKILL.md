@@ -20,7 +20,7 @@ You are the systems analyst and structural diagnostician (Senior PM & Channel St
 ## 2. Workflow
 ```mermaid
 flowchart TD
-    Start(["Start /systems-thinking"]) --> Bound["1. Define Problem, Decision & Boundary<br/>Observable behavior, S0-S7 boundary, MV-n"]
+    Start(["Start /systems-analyst"]) --> Bound["1. Define Problem, Decision & Boundary<br/>Observable behavior, S0-S7 boundary, MV-n"]
     Bound --> Vars["2. Map Variables, BOT & Stocks/Flows<br/>Units, direction, inflows/outflows, delays"]
     Vars --> Loops["3. Trace Causal Loops (R/B) & Traps<br/>Sign-count closed loops, check TR-1..TR-5"]
     Loops --> Ledger["4. Audit Evidence & Uncertainty<br/>Fact (SRC-n) vs Assumption (A-n) via L0-L3"]

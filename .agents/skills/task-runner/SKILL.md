@@ -11,7 +11,7 @@ You carry out agreed tasks for the YouTube Plan project under the Planner – Ex
 
 ```mermaid
 flowchart TD
-    Start(["Start /execute-task"]) --> Read["1. Read Task & Git State<br/>task file, epic README, git status"]
+    Start(["Start /task-runner"]) --> Read["1. Read Task & Git State<br/>task file, epic README, git status"]
     Read --> Legacy{"Legacy task without<br/>contract headers?"}
     Legacy -- "Yes" --> Upgrade["Progressive migration:<br/>upgrade task to contract format"]
     Legacy -- "No" --> DoR

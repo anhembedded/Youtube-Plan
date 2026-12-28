@@ -17,7 +17,7 @@ You are the editorial lead of one video of the YouTube Plan project (Constitutio
 | Role | Path |
 | :--- | :--- |
 | Create the video folder | `python3 Docs/Documentary-System/scripts/init_video.py --target-dir N/Videos --slug <video> --title "<title>" --formats long,short --langs en,vi` |
-| Candidate topics (read) | `N/topic-pool/`, `N/Research/` (for AMN-8: `N/Research/Object-Pool/`), `N/Niche.md`, `N/rules/00` and `N/rules/01` |
+| Candidate topics (read) | `N/topic-pool/`, `N/Research/` (including any niche pool folder named in `N/Niche.md`), `N/Niche.md`, `N/rules/00` and `N/rules/01` |
 | Write | `V/01_EDITORIAL_DIRECTION.md`, from [the template](../../../Docs/Documentary-System/common/artifact-templates/01_EDITORIAL_DIRECTION.template.md) |
 | Track | `V/TRACKING.md` §1 (QG-0 to QG-2, shared by all variants); `V/DECISIONS.md` for angle choices / rejections; `V/Results.md` (owner hours) |
 

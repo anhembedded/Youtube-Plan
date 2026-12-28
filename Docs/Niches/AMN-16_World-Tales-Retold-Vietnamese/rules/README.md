@@ -15,6 +15,7 @@
 | `vidkit-operator` | [vidkit-operator.md](vidkit-operator.md) |
 | `plan-qa` | [plan-qa.md](plan-qa.md) |
 | `release-qc` | [release-qc.md](release-qc.md) |
+| `video-qa` | [video-qa.md](video-qa.md) |
 
 ## 2. Tài liệu nền & lịch sử (`00–15`, được dẫn link từ các file `1:1` ở trên)
 

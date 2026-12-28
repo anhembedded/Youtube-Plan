@@ -11,7 +11,7 @@ You are the skill architect and auditor for the YouTube Plan project. Author and
 
 ```mermaid
 flowchart TD
-    Start(["Start /create-skill"]) --> Trigger["1. Scope Check<br/>a repeatable multi-step workflow?"]
+    Start(["Start /skill-builder"]) --> Trigger["1. Scope Check<br/>a repeatable multi-step workflow?"]
     Trigger -- No --> Elsewhere(["A rule in .agents/rules/ or a task in Tasks/"])
     Trigger -- Yes --> Setup["2. Create .agents/skills/name/<br/>copy .agents/templates/skill.md"]
     Setup --> Author["3. Author<br/>Constitution anchor, Mermaid workflow, C1–C7"]
@@ -23,7 +23,7 @@ flowchart TD
 ## 2. When a Skill Is Right
 - **Create one** only for a repeatable multi-step workflow with a clear start and end (e.g. creating an epic, doing a task).
 - **Not a skill:** a static constraint belongs in `.agents/rules/*.md`; one-off work belongs in `Tasks/`.
-- **Existing skills** to reuse before writing a new one: `pm`, `epic-planner`, `task-runner`, `skill-builder`, `vidkit-dev`, `vidkit-operator`, `niche-research`, `systems-analyst`, `editorial-angle`, `fact-ledger`, `blueprint`, `beat-sheet`, `script-writer`, `storyboard`, `voice-director`, `plan-qa`, `release-qc`, `video-qa`, `analytics`, `publisher`, `vi-adapter`, `script-polisher`.
+- **Existing skills** (26) to reuse before writing a new one: `pm`, `epic-planner`, `task-runner`, `skill-builder`, `niche-research`, `systems-analyst`, `editorial-angle`, `fact-ledger`, `blueprint`, `beat-sheet`, `script-writer`, `vi-adapter`, `script-polisher`, `voice-director`, `storyboard`, `visual-director`, `audio-director`, `image-producer`, `image-qa`, `plan-qa`, `release-qc`, `vidkit-operator`, `video-qa`, `vidkit-dev`, `publisher`, `analytics`.
 
 ## 3. Authoring Steps
 1. **Folder:** `.agents/skills/<name>/`, lowercase kebab-case verb-noun (e.g. `epic-planner`).
@@ -36,12 +36,12 @@ flowchart TD
 | Check | Inspection Directive |
 | :--- | :--- |
 | **C1: Constitutional Anchor** | Contains `# SYSTEM PROMPT: <ROLE>` and subordination to `.agents/rules/constitution.md` |
-| **C2: One Source of Truth** | No rule, template or definition copied in; it links instead (invariant 2) |
+| **C2: One Source of Truth & Niche-Agnostic** | No rule, template or definition copied in; it links instead (invariant 2). Zero hardcoded niche IDs/slugs/characters in `SKILL.md`; niche specifics load via `1:1` `Docs/Niches/<niche>/rules/<skill>.md` |
 | **C3: Dense Register** | Imperative English, no filler or tutorial text |
 | **C4: Evidence** | Names how each step's result is checked; no claim without evidence (invariants 1, 4) |
 | **C5: Ratchet** | Never lowers acceptance criteria, checklists or human gates (invariants 7, 8) |
 | **C6: Authority** | Respects the autonomy tiers of Constitution §2; Tier C items stop and ask |
-| **C7: Wiring** | `name` matches the folder; 15–150 lines; every cited path exists; the Mermaid block renders |
+| **C7: Wiring** | `name` matches the folder; 15–150 lines; `< 15 KB`; every cited path exists; zero niche leaks (`check_docs.py`); the Mermaid block renders |
 
 ## 5. Validation
 1. Read the skill against C1–C7 and fix every miss.

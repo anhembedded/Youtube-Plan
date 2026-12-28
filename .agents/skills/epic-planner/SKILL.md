@@ -11,7 +11,7 @@ You are the epic architect and Planner for the YouTube Plan project under the Pl
 
 ```mermaid
 flowchart TD
-    Start(["Start /create-epic"]) --> Scan["1. Scan Highest Epic ID<br/>Scan Tasks/epics/ for EPIC-nnn"]
+    Start(["Start /epic-planner"]) --> Scan["1. Scan Highest Epic ID<br/>Scan Tasks/epics/ for EPIC-nnn"]
     Scan --> Assess["2. Assess the Phases<br/>Charter, Discover, De-risk: write or skip, with the reason (section 4)"]
     Assess --> Scaffold["3. Scaffold Directory Tree<br/>README, TRACKING, incomplete/, completed/ only"]
     Scaffold --> Manifest["4. Epic Manifest & Tracking<br/>epic.md to README.md, tracking.md to TRACKING.md with its Gantt"]
@@ -79,7 +79,7 @@ The order is Charter → Discover → De-risk → decision records → child tas
 1. **Epic ID (`EPIC-{nnn}`):** scan `Tasks/epics/` on disk for the highest number; increment by 1. Never reuse a cancelled or skipped ID.
 2. **Child task ID (`EPIC-{nnn}{Letter}`):** sequential uppercase letter (`EPIC-002A`, `EPIC-002B` …). Past 26, use phase-sliced IDs (`EPIC-002D1`).
 3. **Decision ID (`D-{nnn}`):** one global sequence in `Docs/Decisions/`; take the next number from the decision log in `Docs/README.md` §4.
-4. **Item IDs:** follow `.agents/rules/document-rules.md` rule 5: IDs in a niche's documents are cited with the niche (`AMN-8 DS-3`), IDs in an epic's own charter with the epic (`EPIC-002 AC1`); A, Q, D, R, SRC, PRO, EPIC and TASK are global.
+4. **Item IDs:** follow `.agents/rules/document-rules.md` rule 5: IDs in a niche's documents are cited with the niche prefix (e.g. `<NICHE> DS-3`), IDs in an epic's own charter with the epic (`EPIC-002 AC1`); A, Q, D, R, SRC, PRO, EPIC and TASK are global.
 
 ## 6. Epic Creation & Task Decomposition Workflow (Planner Rules)
 1. **Assess:** settle section 4's verdict for each phase before creating any folder.

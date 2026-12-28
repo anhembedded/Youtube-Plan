@@ -461,6 +461,23 @@ def check_skill_sizes():
             fail(path, f"skill file size {size_kb:.1f} KB exceeds 15 KB ceiling (EPIC-015D)")
 
 
+NICHE_LEAK_RE = re.compile(
+    r"\b(AMN-\d+|Museum-Object-Stories|Vietnam-War-Vietnamese-Eyes|"
+    r"English-Learning-System|World-Tales-Retold-Vietnamese|"
+    r"Best-Practice-Visuals|Channel-vi|Object-Pool|"
+    r"gulf-of-tonkin-1964|lam-di-vu-trong-phung|lao-hac-nam-cao)\b"
+)
+
+
+def check_skill_niche_agnostics():
+    """Global skills (.agents/skills/*/SKILL.md) must stay strictly niche-agnostic."""
+    for path in md_files(".agents/skills/*/SKILL.md"):
+        text = read(path)
+        for m in NICHE_LEAK_RE.finditer(text):
+            line_no = text.count("\n", 0, m.start()) + 1
+            fail(path, f"line {line_no}: niche-specific reference '{m.group(0)}' in global SKILL.md (move to Docs/Niches/<niche>/rules/<skill>.md)")
+
+
 def check_resume():
     """CLAUDE.md, Starting a session: every in-progress task says where to pick it up, so a new session knows the next action."""
     for path in md_files("Tasks/**/incomplete/*.md", "Tasks/backlog/*.md"):
@@ -913,6 +930,7 @@ def main():
         (check_status_page, ()),
         (check_file_sizes, ()),
         (check_skill_sizes, ()),
+        (check_skill_niche_agnostics, ()),
         (check_resume, ()),
         (check_task_contracts, (target_md if args.diff else None,)),
         (check_voice_sync_files, (target_md if args.diff else None,)),
