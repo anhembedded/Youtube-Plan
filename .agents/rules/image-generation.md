@@ -54,7 +54,7 @@ Inspect every generated image at full size before showing or committing it. Chec
 
 ### Binary asset delivery to the repository
 
-The GitHub MCP connector pushes text files only; PNG/WebP binaries are rejected. Plan delivery before generating a batch: commit text (README, plans) by MCP on a branch and merge by PR; deliver images as an optimized WebP set (1920x1080, quality about 90) in a zip for Owner upload into the merged folder, or use an Owner-approved deploy key for direct git push. Never promise a binary push through MCP.
+The GitHub MCP connector pushes text files only; PNG/WebP binaries are rejected. **Format policy:** keep **masters for character anchors, multi-frame grids awaiting slicing, and editable intermediates** as **`PNG` (lossless)** (avoid repeatedly re-saving lossy files and avoid `JPG` compression artifacts on smooth skin/dark hair); encode **final film frame batches** as optimized **`WebP` (`1920×1080` or `2048×1152`, quality `~90`)** for fast Drive/`vidkit` delivery under `D-028` (`< 50 MiB/file`). Plan delivery before generating a batch: commit text (README, plans) by MCP on a branch and merge by PR; deliver images in a zip for Owner upload into the merged folder, or use an Owner-approved deploy key for direct git push. Never promise a binary push through MCP.
 
 ## 3. Allowed Local Image Processing
 Once the Owner provides the generated image (or when working from existing repository reference assets), the assistant **may** use Python (`Pillow`, `OpenCV`) locally for deterministic post-processing:
