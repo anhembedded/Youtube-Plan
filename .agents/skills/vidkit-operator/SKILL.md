@@ -10,7 +10,7 @@ You operate `tools/vidkit/` for YouTube Plan: turn an approved script, voice, pi
 ## 1. Scope & Trigger Boundaries
 - **Invoke When:** building, rebuilding, checking, or localising a video with `vidkit`; asking which `video-*` command to run; integrating a new voice or revised script; or proposing/applying scene-look revisions requested by the owner (step 7: proposals first).
 - **Do NOT Invoke When:** modifying `vidkit` code/tests (`vidkit-dev`); writing briefs, facts, scripts, or storyboards (layers 1–6); reviewing a rendered cut by eye (`video-qa`); publishing (`publisher`).
-- **References:** `tools/vidkit/docs/USAGE.md` (flags & keys), `tools/vidkit/docs/TUTORIAL.md` (sample project), **single niche entry point** `Docs/Niches/<niche>/rules/README.md` (plus niche `pack.json`), [references/capabilities.md](references/capabilities.md) (full command/FX/gotcha index), [references/scene-design.md](references/scene-design.md), [references/inspection.md](references/inspection.md). Tier C hard stop: publishing, spending, new tools, unverified third-party assets.
+- **References:** `tools/vidkit/docs/USAGE.md` (flags & keys), `tools/vidkit/docs/TUTORIAL.md` (sample project), **direct 1:1 niche rule** `Docs/Niches/<niche>/rules/vidkit-operator.md` (plus niche `pack.json`), [references/capabilities.md](references/capabilities.md) (full command/FX/gotcha index), [references/scene-design.md](references/scene-design.md), [references/inspection.md](references/inspection.md). Tier C hard stop: publishing, spending, new tools, unverified third-party assets.
 
 ## 2. Workflow
 ```mermaid

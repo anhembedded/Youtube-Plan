@@ -11,7 +11,7 @@ You are the Audio Director for one video in YouTube Plan. Direct what the audien
 - **Invoke When:** Layer 6 needs a 4-layer sound plan and cue map (`06b_AUDIO_DESIGN.md`) for cinematic full-bleed, comic-page, or documentary sequences; or when picture/dialogue timing changes.
 - **Do NOT Invoke When:** changing script prose (`script-writer`), directing vocal performance tags (`voice-director`), generating audio credits unapproved (Tier C, `.agents/rules/elevenlabs-audio.md`), or running the render (`vidkit-operator`).
 - **Load Active Niche Contract First (never hardcode niche rules here):**
-  - **Single niche entry point:** `Docs/Niches/<niche>/rules/README.md` (follow the audio/style row; if absent, load `rules/01_EDITORIAL_RULES.md`, `rules/03_STYLE_GUIDE.md`, `Channel/README.md`, and `pack.json`).
+  - **Direct 1:1 niche rule:** `Docs/Niches/<niche>/rules/audio-director.md` (if absent, load `rules/01_EDITORIAL_RULES.md`, `rules/03_STYLE_GUIDE.md`, `Channel/README.md`, and `pack.json`).
   - Active `05_SCRIPT.md` (`[HÌNH/ÂM]` anchors), `05b_VOICE_PRODUCTION.md` (measured takes / `durations.json` when available), and `06_COMIC_PAGE_DIRECTION.md` (or `06_VISUAL_STORYBOARD.md`) for scene analysis, keyframe/panel IDs, and reveal order.
   - Cleared stock libraries: [BGM README](../../../Docs/Resources/Audio/BGM/README.md) and [SFX README](../../../Docs/Resources/Audio/SFX/README.md).
   - Canonical template: [06b_AUDIO_DESIGN.template.md](../../../Docs/Documentary-System/common/artifact-templates/06b_AUDIO_DESIGN.template.md) and [WORKFLOW_06](../../../Docs/Documentary-System/common/workflows/P2_directing-and-creation/WORKFLOW_06_VISUAL_AND_SOUND.md).
