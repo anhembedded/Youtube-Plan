@@ -9,7 +9,7 @@
 - **Ảnh `STYLE REF` mặc định bắt buộc đính ở Part (1):**
   - `Channel/visual-references/samples/bp05-do-02-nested-frames-zdepth-departure.jpg` *(bảng màu, không khí & cọ nền)*
   - `Channel/visual-references/samples/bp05-do-01-ots-glass-reflection-shoes.jpg` *(da/mặt mịn matte & ánh sáng phản chiếu)*
-  - *Tùy chọn theo mood (`BP-06`, chỉ lấy ánh sáng/bảng màu, không lấy làm anchor mặt, giữ tổng ref `≤ 4` ảnh/lượt):* `style-ref-rainy-hanoi-night-tramway.jpg` *(đêm mưa vàng–xanh lạnh)* · `style-ref-golden-hanoi-courtyard-daylight.jpg` *(nắng vàng sân trường/ngoại cảnh ngày)* · `ref-06`/`ref-07` *(ánh sáng đèn đỏ trong tập Làm Đĩ)*.
+  - *Tùy chọn theo mood (`BP-06`, chỉ lấy phong cách vẽ/ánh sáng/bảng màu, KHÔNG dùng làm anchor nhân vật, giữ tổng ref `≤ 4` ảnh/lượt):* `style-ref-redlight-interior-male-mood.jpg` *(nội thất đèn đỏ ấm & cọ sơn dầu)* · `style-ref-rainy-hanoi-night-tramway.jpg` *(đêm mưa vàng–xanh lạnh)* · `style-ref-golden-hanoi-courtyard-daylight.jpg` *(nắng vàng ngoại cảnh ngày)* · `ref-06`/`ref-07` *(đèn đỏ `16:9` trong tập Làm Đĩ)*.
   - **Cấm** đính `bp05-dont-*` làm mẫu đẹp; chỉ lấy chất liệu/bảng màu/ánh sáng — **không** copy mặt/áo/bố cục của mẫu.
 - **`Master Style Block` (copy thẳng vào Part (1) của mọi prompt `AMN-16`):**
   ```text
