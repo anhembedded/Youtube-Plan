@@ -1,0 +1,79 @@
+# RULE PHỄU SHORTS 60 GIÂY — Kéo người xem về video dài
+
+- **Mã rule:** `SHORT-FUNNEL-01`
+- **Phạm vi:** RULE CHUNG cho mọi video/tác phẩm/kênh về sau, không riêng một tác phẩm nào. Ví dụ minh họa trong file này lấy từ Lão Hạc (2026-12-28); khi áp cho tác phẩm khác, thay tên tác phẩm/kênh/nhân vật tương ứng.
+- **Ghép đồng bộ:** rule này là bản thống nhất thay cho rule phễu Shorts cũ (16/12/2026: video dài duyệt/final xong mới làm Short phễu, 1–3 clip dọc 30–45s, CTA về video dài, link trong mô tả/bình luận ghim/related video, gói chưa hoàn chỉnh nếu thiếu Shorts). Không dùng song song hai bản trùng/mâu thuẫn; mọi tham chiếu rule phễu cũ chuyển sang `SHORT-FUNNEL-01`.
+- **Phân biệt F1 trailer:** Short phễu theo rule này dài 30–60 giây, mục tiêu chính 45–60 giây. F1 Story Narrative Trailer 60–90 giây (nếu còn giữ ở Style-Menu) là loại khác, phải ghi rõ loại trong brief, không trộn số liệu hai loại.
+
+## 1. Tiền điều kiện và số lượng
+
+1. Video dài phải được duyệt/final trước, rồi mới làm Short phễu từ hook/điểm sáng của bản đã duyệt; làm Short sớm khi bản dài còn sửa sẽ lệch bản cuối.
+2. Mỗi video dài tối thiểu 2–3 Short phễu; mở rộng 5–7 Short khi truyện giàu tình huống hoặc owner chốt kế hoạch theo ngày. Gói sản phẩm chưa hoàn chỉnh nếu thiếu Shorts.
+3. Sản xuất Short trước theo đợt, owner duyệt một lượt từng bản, rồi mới hẹn giờ public khoảng 20:00, mỗi ngày một Short chính. Chưa duyệt thì không xếp lịch, không đăng.
+4. Chống tái sử dụng giữa ngôn ngữ/nền: mỗi nền/ngôn ngữ đổi hook chữ, cover/thumbnail, caption; không bê nguyên một file đăng khắp nơi, không clone timeline.
+
+## 2. Cấu trúc một Short
+
+1. Độ dài 30–60 giây, mục tiêu chính 45–60 giây, khổ dọc 1080×1920, 30fps, H.264 High/yuv420p, AAC.
+2. Hook 2 giây đầu: mặt/chủ thể lớn + một câu hỏi tò mò, không giới thiệu dài dòng, không thẻ tiêu đề im lặng.
+3. Một Short một câu hỏi chưa trả lời hết; dừng ở chỗ căng/cảm xúc để kéo sang video dài, không kể hết kết cục trong Short.
+4. Kịch bản bám nguyên tác/dữ liệu đã duyệt, không bịa chi tiết/số tiền/sự kiện ngoài truyện.
+
+## 3. Hình, inset, nhân vật
+
+1. Inset phải LỚN, rõ chi tiết trên điện thoại (chuẩn tham chiếu: khoảng 540–660px chiều ngang trên khung 1080×1920). Inset nhỏ không đọc được chi tiết là lỗi QC, phải phóng lớn/render lại.
+2. Nhiều inset được phép nhưng phải tách nhau theo thời gian/vị trí; cấm double inset chồng/che nhau; cấm inset che mặt nhân vật, nhân vật chính/Cậu Vàng (hoặc chủ thể chính của tác phẩm), thân người chính, karaoke, header.
+3. Inset đặt vào vùng trống thật của từng shot, vào tại chỗ không quét qua mặt, giữ ngắn đúng cụm từ khóa rồi tắt trước câu đinh; đổi kiểu khung/cách vào theo thoại, không một kiểu lặp lại gây chán.
+4. Script nhắc nhân vật nào, hình/inset phải thấy nhân vật đó rõ đúng đoạn ấy; không để thoại nhắc người mà khung hình không có người đó.
+5. Karaoke cụm ngắn một dòng vùng trên dưới header, nền đen ôm chữ, đọc rõ trên điện thoại, không ở đáy nơi UI nền tảng che.
+6. Thumbnail riêng từng Short: mặt/chủ thể lớn + một dòng tò mò; biến thể hook/cover riêng từng nền tảng, thiết kế riêng từng khổ, không cắt ngang thành dọc.
+
+## 4. Meme, comic, slowmotion
+
+1. Meme hài tình huống theo nhịp setup → ngắt → punchline → phản ứng/callback; meme GenZ chọn lọc trong lời dẫn/thoại/inset, đúng chất từng đoạn; không rải meme rồi giải thích joke, không dùng lung tung.
+2. Meme giảm dần khi truyện chuyển bi, cắt hẳn ở đoạn bi cuối. Ví dụ Lão Hạc: giảm sau khi bán Cậu Vàng, đoạn khóc/bi cuối không meme.
+3. Hiệu ứng comic scrapbook + hiệu ứng bố cục/bong bóng/inset ngách AMN-15 (mã GIF 160–206) và UI inset theo bối cảnh, chọn lọc theo kịch bản; phải ghi hiệu ứng vào kịch bản/shot plan trước khi render, mỗi điểm hiệu ứng ghi mã.
+4. Slowmotion mượt smoothstep trên ảnh gốc độ phân giải cao, chuyển động một chiều chậm, không crop nguyên pixel gây giật, không zoom giật; dùng ở điểm cảm xúc/cao trào, không lạm dụng toàn Short; nhịp chuyển cảnh watchable, không quá nhanh/chậm.
+5. Nhạc tự tạo, chìm dưới giọng; không nhạc có bản quyền chưa rõ quyền.
+
+## 5. CTA và đăng bài
+
+1. Mọi Short kết bằng câu kết GIỌNG ĐỌC kêu gọi, mẫu chung: "Xem trọn [tên tác phẩm] ở video dài nhé! Bấm thích và theo dõi [tên kênh] để nghe thêm nhiều truyện hay."
+2. Chữ trên hình ở đoạn kết chỉ là câu kêu gọi ngắn (ví dụ "Like + theo dõi [tên kênh]"); cấm in link `youtu.be/...` lên hình vì người xem không bấm được trên video. Link video dài để trong mô tả, bình luận ghim và related video.
+3. Setup đăng đầy đủ mỗi Short: tiêu đề hook + #Shorts, mô tả kèm link video dài, hashtag/tag, thumbnail riêng, playlist, related video là video dài, not made for kids, khai báo AI, category, language, public theo lịch đã duyệt.
+4. Bình luận ghim = link video dài + một câu hỏi tranh luận để kéo bình luận.
+5. Đo lượt xem, giữ chân/xem hết, thích, bình luận, người theo dõi mới sau 24 giờ và 48 giờ; hook thắng mới nhân bản sang tác phẩm sau.
+
+## 6. QC bắt buộc trước khi giao owner duyệt
+
+- [ ] Hook 2 giây đầu mặt/chủ thể lớn + câu hỏi tò mò
+- [ ] Inset lớn rõ chi tiết, tách nhau, không double/che mặt/chủ thể chính/karaoke/header (sheet khung chứng minh)
+- [ ] Nhân vật script nhắc tới hiện rõ đúng đoạn
+- [ ] Karaoke cụm ngắn vùng trên, đọc rõ trên điện thoại
+- [ ] Meme/comic/slowmotion đúng đoạn, có mã hiệu ứng trong shot plan, bi cuối không meme
+- [ ] Giọng CTA cuối đủ xem video dài + like + theo dõi; không link chữ trên hình
+- [ ] Thumbnail riêng từng Short
+- [ ] Decode sạch toàn file, thời lượng/độ phân giải/fps đúng chuẩn, ghi số đo thật
+- [ ] Owner duyệt bản cuối trước khi hẹn giờ/đăng
+
+## 7. Ví dụ triển khai — Lão Hạc (2026-12-28)
+
+- Video dài public: https://youtu.be/XesaPeUbPao (Truyện Thế Giới @TruyenTheGioiABC), thumbnail tùy chỉnh đã gắn, setup đầy đủ.
+- Short 208 "Ông bán con chó để giữ lòng tự trọng?" đã public: https://youtube.com/shorts/0t0k41uxrpc
+- Short 210 "Tiền để dành của Lão Hạc đi đâu?" đã public: https://youtube.com/shorts/ikdb9QvmONY
+- Cả 208/210: thumbnail tùy chỉnh, playlist Văn Học Việt Nam, related video dài, bình luận ghim kèm link, not made for kids, khai báo AI Yes, paid promotion No, language Vietnamese, category Entertainment, copyright/community không vấn đề.
+- Short 209 "Cậu Vàng không phải chó thường!" owner chê inset ở 0:03 nhỏ, đã sửa bản 217 inset lớn, chờ duyệt, chưa đăng.
+- Năm Short A–E sản xuất trước chờ owner duyệt rồi hẹn giờ 30/12/2026–03/01/2027: A nhịn đói giữ tiền của con, B Binh Tư xin bả chó, C bán Cậu Vàng khóc vì điều gì, D ông giáo hiểu lầm, E mảnh vườn giữ cho ai.
+
+## 8. Thumbnail/cover vùng an toàn cắt (bổ sung 2026-12-28)
+
+1. Mặt/chủ thể chính và chữ hook phải nằm trong vùng an toàn giữa khung; không đặt mặt/chữ sát mép trên/dưới/trái/phải nơi nền tảng cắt.
+2. Trước khi đăng, kiểm crop 3:4 và 1:1 của thumbnail/cover: mặt không bị cắt, chữ hook đọc trọn trong cả hai crop.
+3. Áp dụng cho thumbnail video dài, Shorts và cover TikTok/nền dọc khác; biến thể từng nền vẫn phải qua kiểm crop.
+4. Ví dụ: bộ thumbnail 218 Lão Hạc an toàn vùng cắt (mặt/chữ giữa khung, đã kiểm crop 3:4 + 1:1) đã thay trên YouTube video dài + Short 208/210 và cover TikTok 208/210, owner duyệt 2026-12-28.
+
+## 9. Biến thể nền khác (TikTok) — trạng thái ví dụ Lão Hạc
+
+- TikTok biến thể Short 208 đã đăng public 2026-12-28 trên @thegioitruyencotichvn2: https://www.tiktok.com/@thegioitruyencotichvn2/video/7724364207541456129
+- TikTok biến thể Short 210 đã đăng public 2026-12-28 trên @thegioitruyencotichvn2: https://www.tiktok.com/@thegioitruyencotichvn2/video/7724364995533769991
+- Khai báo AI bật; bình luận kênh kèm link YouTube đã đăng, nhưng web TikTok không ghim được — ghim cần app điện thoại.

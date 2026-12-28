@@ -91,6 +91,13 @@
 - Prompt ngang và dọc thiết kế riêng, có negative prompt; khóa neo danh tính/bối cảnh nhưng bắt buộc đổi shot, cấm lặp góc/bố cục máy móc.
 - Inset/badge chỉ là điểm nhấn thị giác, không thay shot chính; QC từng cảnh và bộ hình theo checklist rule 12.
 
+
+### 16_RULE_PHEU_SHORTS_60_GIAY.md — RULE PHỄU SHORTS 60 GIÂY (SHORT-FUNNEL-01, owner chốt 2026-12-28)
+- Rule CHUNG cho mọi video/tác phẩm/kênh về sau, ghép đồng bộ thay rule phễu cũ 16/12; Lão Hạc chỉ là ví dụ.
+- Video dài duyệt trước mới làm Short; 30–60s mục tiêu 45–60s; tối thiểu 2–3 Short, mở rộng 5–7 khi truyện giàu tình huống/owner chốt kế hoạch; gói thiếu Shorts là chưa hoàn chỉnh.
+- Hook mặt/chủ thể lớn + câu hỏi 2 giây đầu; inset LỚN tách nhau không double/che; nhân vật nhắc tới hiện rõ đúng đoạn; karaoke vùng trên; thumbnail/biến thể nền riêng.
+- CTA giọng đọc mẫu chung [tên tác phẩm]/[tên kênh], không in link chữ lên hình; meme/comic/slowmotion mượt ghi mã trong shot plan; sản xuất trước, owner duyệt rồi hẹn giờ ~20:00; bình luận ghim link + câu hỏi tranh luận; đo 24h/48h.
+
 ## B. Rule nằm ngoài `rules/` — dễ sót
 
 ### Workflow/Bang-Rule-AMN16-van-tat.md — Bảng rule vắn tắt (sườn ràng buộc sản xuất)
