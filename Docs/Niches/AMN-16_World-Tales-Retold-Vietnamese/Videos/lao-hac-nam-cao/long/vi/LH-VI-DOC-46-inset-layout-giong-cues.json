@@ -1,0 +1,2225 @@
+{
+ "code": "LH-VI-DOC-46",
+ "script": "LH-VI-SCRIPT-46",
+ "layout": {
+  "ngang": {
+   "canvas": [
+    1920,
+    1080
+   ],
+   "inset": [
+    640,
+    480
+   ],
+   "panel": [
+    560,
+    420
+   ],
+   "badge": [
+    720,
+    160
+   ],
+   "karaoke_font_px": 56,
+   "karaoke_box_h_px": 76,
+   "header_px": 36,
+   "sub_zone_top_pct": 20,
+   "inset_reserve_w_pct": 38,
+   "inset_reserve_h_pct": 48
+  },
+  "doc": {
+   "canvas": [
+    1080,
+    1920
+   ],
+   "inset": [
+    620,
+    465
+   ],
+   "panel": [
+    560,
+    420
+   ],
+   "badge": [
+    760,
+    170
+   ],
+   "karaoke_font_px": 54,
+   "karaoke_box_h_px": 74,
+   "header_px": 36,
+   "inset_side": "left",
+   "inset_bottom_pct": 78
+  }
+ },
+ "cues": [
+  {
+   "scene": 1,
+   "type": "CHI-TIET",
+   "content": "Cận chén trà chao, sóng trà rung",
+   "trigger_vo": "VO-003",
+   "trigger_phrase": "Chén trà trên tay tôi chao đi",
+   "duration_s": 2.0,
+   "side_ngang": "R",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 1,
+   "type": "BADGE",
+   "content": "Badge sau câu đinh: Cụ Hạc không còn nữa rồi",
+   "trigger_vo": "VO-002",
+   "trigger_phrase": "cụ Hạc không còn nữa rồi",
+   "duration_s": 1.4,
+   "side_ngang": "R",
+   "size": "ngang 720×160, dọc 760×170",
+   "position": "ngang góc dưới-phải (lề 48px), dọc căn trái lề 36px đáy 78% cao",
+   "fx": "bật sau câu đinh 0,15s, giữ rồi mờ tắt; không hiện trước punchline"
+  },
+  {
+   "scene": 2,
+   "type": "PHAN-UNG",
+   "content": "Cận Cậu Vàng vểnh tai, mắt nhìn ông giáo",
+   "trigger_vo": "VO-007",
+   "trigger_phrase": "cậu nghe thấy đấy",
+   "duration_s": 1.6,
+   "side_ngang": "L",
+   "size": "ngang 560×420, dọc 560×420",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào theo hướng eyeline + phóng 94%→100% trong 0,3s, ra mờ 0,3s"
+  },
+  {
+   "scene": 3,
+   "type": "CHI-TIET",
+   "content": "Cận hai bát: đầu cá / muối vừng, chênh rõ",
+   "trigger_vo": "VO-012",
+   "trigger_phrase": "một bát thì có đầu cá",
+   "duration_s": 2.2,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 4,
+   "type": "MOTIF",
+   "content": "Khoảng trống cạnh lão, khung nét đứt, không thêm người",
+   "trigger_vo": "VO-018",
+   "trigger_phrase": "phần còn lại của con mình",
+   "duration_s": 2.4,
+   "side_ngang": "R",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 5,
+   "type": "PHAN-UNG",
+   "content": "Cận vợ nhướng mày nhìn mũi kim",
+   "trigger_vo": "VO-020",
+   "trigger_phrase": "cái mặt ông thì",
+   "duration_s": 1.4,
+   "side_ngang": "L",
+   "size": "ngang 560×420, dọc 560×420",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào theo hướng eyeline + phóng 94%→100% trong 0,3s, ra mờ 0,3s"
+  },
+  {
+   "scene": 6,
+   "type": "CHIA-KHUNG",
+   "content": "Chia khung theo nan rào: lão | cậu | ông giáo",
+   "trigger_vo": "VO-023",
+   "trigger_phrase": "cậu trông tôi chứ còn ai nữa",
+   "duration_s": 2.2,
+   "side_ngang": "R",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "đường chia chạy theo vật thật trong khung, ghép hình 0,45s rồi trả full-frame"
+  },
+  {
+   "scene": 7,
+   "type": "PHAN-UNG",
+   "content": "Cận cậu vểnh tai ngoài rào + lớp lén nhìn",
+   "trigger_vo": "VO-026",
+   "trigger_phrase": "Chỉ có cậu sủa một tiếng",
+   "duration_s": 1.8,
+   "side_ngang": "L",
+   "size": "ngang 560×420, dọc 560×420",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào theo hướng eyeline + phóng 94%→100% trong 0,3s, ra mờ 0,3s"
+  },
+  {
+   "scene": 8,
+   "type": "CHI-TIET",
+   "content": "Cận bàn tay đếm xu trong lòng bàn tay",
+   "trigger_vo": "VO-031",
+   "trigger_phrase": "để tôi đếm lại đã nhé",
+   "duration_s": 2.0,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 8,
+   "type": "CHI-TIET",
+   "content": "Cận gói lá chuối buộc lạt chặt",
+   "trigger_vo": "VO-036",
+   "trigger_phrase": "gói kỹ vào lá chuối",
+   "duration_s": 2.2,
+   "side_ngang": "R",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 9,
+   "type": "CHI-TIET",
+   "content": "Cận bát canh múc riêng, muôi gắp thêm rau",
+   "trigger_vo": "VO-043",
+   "trigger_phrase": "gắp thêm mấy miếng rau non",
+   "duration_s": 2.0,
+   "side_ngang": "R",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 10,
+   "type": "CHI-TIET",
+   "content": "Cận góc chõng/chiếu gấp của cậu, bát của cậu",
+   "trigger_vo": "VO-045",
+   "trigger_phrase": "ngồi đúng chỗ của cậu",
+   "duration_s": 2.0,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 11,
+   "type": "MOTIF",
+   "content": "Cổng trống + đường làng không bóng người",
+   "trigger_vo": "VO-052",
+   "trigger_phrase": "bặt giấy má hẳn rồi",
+   "duration_s": 2.4,
+   "side_ngang": "R",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 12,
+   "type": "KY-UC",
+   "content": "Cận gói khăn đặt xuống bên bếp, tay cô gái rút lại",
+   "trigger_vo": "VO-058",
+   "trigger_phrase": "gói chiếc khăn lại",
+   "duration_s": 2.6,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "mờ chồng ký ức vào, mờ chồng ra; không manpu"
+  },
+  {
+   "scene": 13,
+   "type": "CHI-TIET",
+   "content": "Cận túi tiền treo vách, tay lão không chạm",
+   "trigger_vo": "VO-062",
+   "trigger_phrase": "Tiền ấy là của nó",
+   "duration_s": 2.2,
+   "side_ngang": "R",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 14,
+   "type": "CHI-TIET",
+   "content": "Cận tay lão vuốt cọc rào / luống rau thẳng",
+   "trigger_vo": "VO-068",
+   "trigger_phrase": "Luống rau thì thẳng",
+   "duration_s": 2.0,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 15,
+   "type": "CHI-TIET",
+   "content": "Cận nửa con cá gói lá chuối trong tay nải",
+   "trigger_vo": "VO-071",
+   "trigger_phrase": "gói vào lá chuối",
+   "duration_s": 2.2,
+   "side_ngang": "R",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 16,
+   "type": "MOTIF",
+   "content": "Hai bóng lão + cậu dưới trăng, cận hơn tranh chính",
+   "trigger_vo": "VO-079",
+   "trigger_phrase": "một người một cậu ngồi cạnh nhau",
+   "duration_s": 2.6,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 17,
+   "type": "PHAN-UNG",
+   "content": "Cận cậu nhìn lão chờ gật đầu rồi đứng dậy",
+   "trigger_vo": "VO-080",
+   "trigger_phrase": "chờ lão gật đầu",
+   "duration_s": 1.8,
+   "side_ngang": "R",
+   "size": "ngang 560×420, dọc 560×420",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào theo hướng eyeline + phóng 94%→100% trong 0,3s, ra mờ 0,3s"
+  },
+  {
+   "scene": 18,
+   "type": "PHAN-UNG",
+   "content": "Cận cậu chằm chằm xét duyệt Binh Tư ngoài cổng",
+   "trigger_vo": "VO-086",
+   "trigger_phrase": "chưa cho qua cổng",
+   "duration_s": 1.6,
+   "side_ngang": "L",
+   "size": "ngang 560×420, dọc 560×420",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào theo hướng eyeline + phóng 94%→100% trong 0,3s, ra mờ 0,3s"
+  },
+  {
+   "scene": 19,
+   "type": "PHAN-UNG",
+   "content": "Gà lạc cắt ngang + cậu sủa, vệt chuyển động ngắn",
+   "trigger_vo": "VO-090",
+   "trigger_phrase": "gà nhà ai lạc vào vườn",
+   "duration_s": 1.6,
+   "side_ngang": "R",
+   "size": "ngang 560×420, dọc 560×420",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào theo hướng eyeline + phóng 94%→100% trong 0,3s, ra mờ 0,3s"
+  },
+  {
+   "scene": 20,
+   "type": "PHAN-UNG",
+   "content": "Bóng người gạ vườn cuối đám bàn tán nhìn về vườn",
+   "trigger_vo": "VO-096",
+   "trigger_phrase": "mắt cứ nhìn về phía vườn",
+   "duration_s": 2.0,
+   "side_ngang": "L",
+   "size": "ngang 560×420, dọc 560×420",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào theo hướng eyeline + phóng 94%→100% trong 0,3s, ra mờ 0,3s"
+  },
+  {
+   "scene": 21,
+   "type": "PHAN-UNG",
+   "content": "Cận ông giáo cúi xuống, nửa mặt tối cửa sổ",
+   "trigger_vo": "VO-101",
+   "trigger_phrase": "Tôi cũng từng cười lão",
+   "duration_s": 2.0,
+   "side_ngang": "R",
+   "size": "ngang 560×420, dọc 560×420",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào theo hướng eyeline + phóng 94%→100% trong 0,3s, ra mờ 0,3s"
+  },
+  {
+   "scene": 22,
+   "type": "KY-UC",
+   "content": "Mâm cưới tưởng tượng mờ, cổng mở bóng con xa",
+   "trigger_vo": "VO-105",
+   "trigger_phrase": "cổng mở ra",
+   "duration_s": 2.6,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "mờ chồng ký ức vào, mờ chồng ra; không manpu"
+  },
+  {
+   "scene": 23,
+   "type": "CHI-TIET",
+   "content": "Cận nén hương + cậu nằm yên dưới hiên",
+   "trigger_vo": "VO-108",
+   "trigger_phrase": "không sủa một tiếng nào",
+   "duration_s": 2.4,
+   "side_ngang": "R",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 24,
+   "type": "MOTIF",
+   "content": "Đầu ngõ trống, bóng người đưa thư đi xa",
+   "trigger_vo": "VO-112",
+   "trigger_phrase": "Người đưa thư lắc đầu",
+   "duration_s": 2.2,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 25,
+   "type": "PHAN-UNG",
+   "content": "Cận vợ trầm xuống sau tiếng cười",
+   "trigger_vo": "VO-116",
+   "trigger_phrase": "bỗng trầm xuống",
+   "duration_s": 1.8,
+   "side_ngang": "R",
+   "size": "ngang 560×420, dọc 560×420",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào theo hướng eyeline + phóng 94%→100% trong 0,3s, ra mờ 0,3s"
+  },
+  {
+   "scene": 26,
+   "type": "CHI-TIET",
+   "content": "Cận giọt dột rơi vào chậu + cậu tránh góc khô",
+   "trigger_vo": "VO-123",
+   "trigger_phrase": "lấy chậu hứng nước",
+   "duration_s": 2.0,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 27,
+   "type": "MOTIF",
+   "content": "Đầu làng trống, người qua không dừng",
+   "trigger_vo": "VO-124",
+   "trigger_phrase": "chẳng ai gọi",
+   "duration_s": 2.2,
+   "side_ngang": "R",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 28,
+   "type": "CHI-TIET",
+   "content": "Cận muỗng cạo đáy thùng gạo",
+   "trigger_vo": "VO-128",
+   "trigger_phrase": "gạo chỉ còn ở đáy thùng",
+   "duration_s": 2.0,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 29,
+   "type": "PHAN-UNG",
+   "content": "Cận tay lão vuốt đầu cậu, không cãi",
+   "trigger_vo": "VO-133",
+   "trigger_phrase": "chỉ vuốt đầu cậu Vàng",
+   "duration_s": 2.0,
+   "side_ngang": "R",
+   "size": "ngang 560×420, dọc 560×420",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào theo hướng eyeline + phóng 94%→100% trong 0,3s, ra mờ 0,3s"
+  },
+  {
+   "scene": 30,
+   "type": "MOTIF",
+   "content": "Túi tiền ngoài nét sau đèn dầu, vệt sáng chạm mép",
+   "trigger_vo": "VO-137",
+   "trigger_phrase": "giữ được lời hứa",
+   "duration_s": 2.2,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 31,
+   "type": "PHAN-UNG",
+   "content": "Cận cậu nằm im gác cửa, tai hướng vào chõng",
+   "trigger_vo": "VO-142",
+   "trigger_phrase": "cậu giữ yên",
+   "duration_s": 2.2,
+   "side_ngang": "R",
+   "size": "ngang 560×420, dọc 560×420",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào theo hướng eyeline + phóng 94%→100% trong 0,3s, ra mờ 0,3s"
+  },
+  {
+   "scene": 32,
+   "type": "CHI-TIET",
+   "content": "Cận bát cháo sóng sánh trên tay run",
+   "trigger_vo": "VO-147",
+   "trigger_phrase": "bát cháo sóng sánh",
+   "duration_s": 2.0,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 33,
+   "type": "CHIA-KHUNG",
+   "content": "Chia khung: gói thuốc của lão | bát cơm của cậu",
+   "trigger_vo": "VO-151",
+   "trigger_phrase": "xới cơm cho cậu trước",
+   "duration_s": 2.4,
+   "side_ngang": "R",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "đường chia chạy theo vật thật trong khung, ghép hình 0,45s rồi trả full-frame"
+  },
+  {
+   "scene": 34,
+   "type": "CHI-TIET",
+   "content": "Slowmotion cận dòng cháo chia hai bát",
+   "trigger_vo": "VO-152",
+   "trigger_phrase": "còn một nửa thì cho cậu Vàng",
+   "duration_s": 2.8,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "slowmotion phóng rất chậm trong inset + hòa về tranh chính, giữ lặng sau câu"
+  },
+  {
+   "scene": 35,
+   "type": "PHAN-UNG",
+   "content": "Cận người gạ vườn tay không cuối hiên, cười ngọt",
+   "trigger_vo": "VO-157",
+   "trigger_phrase": "bán bớt vườn đi",
+   "duration_s": 1.8,
+   "side_ngang": "R",
+   "size": "ngang 560×420, dọc 560×420",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào theo hướng eyeline + phóng 94%→100% trong 0,3s, ra mờ 0,3s"
+  },
+  {
+   "scene": 36,
+   "type": "MOTIF",
+   "content": "Giấy vườn trống không chữ + rào xanh sau lưng lão",
+   "trigger_vo": "VO-164",
+   "trigger_phrase": "bán chỗ con tôi quay về",
+   "duration_s": 2.4,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 37,
+   "type": "CHI-TIET",
+   "content": "Cận xu xếp thưa dần, tay lão dừng lâu",
+   "trigger_vo": "VO-168",
+   "trigger_phrase": "Mỗi đồng tiêu đi",
+   "duration_s": 2.2,
+   "side_ngang": "R",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 38,
+   "type": "CHI-TIET",
+   "content": "Cận đèn dầu + bóng tay đếm xu trên vách",
+   "trigger_vo": "VO-170",
+   "trigger_phrase": "đếm xu dưới đèn dầu",
+   "duration_s": 2.4,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 39,
+   "type": "CHI-TIET",
+   "content": "Cận nút thắt túi tiền buộc chặt lại",
+   "trigger_vo": "VO-174",
+   "trigger_phrase": "ăn hết tiền của con",
+   "duration_s": 2.2,
+   "side_ngang": "R",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 40,
+   "type": "CHI-TIET",
+   "content": "Cận kim chỉ may áo thừa dưới đèn dầu",
+   "trigger_vo": "VO-178",
+   "trigger_phrase": "may dưới đèn dầu rất kỹ",
+   "duration_s": 2.0,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 41,
+   "type": "PHAN-UNG",
+   "content": "Cận tay lão rót nước không run",
+   "trigger_vo": "VO-184",
+   "trigger_phrase": "tay không run chút nào",
+   "duration_s": 2.0,
+   "side_ngang": "R",
+   "size": "ngang 560×420, dọc 560×420",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào theo hướng eyeline + phóng 94%→100% trong 0,3s, ra mờ 0,3s"
+  },
+  {
+   "scene": 42,
+   "type": "PHAN-UNG",
+   "content": "Cận cậu gầy nằm trước hiên, mắt nhìn lão",
+   "trigger_vo": "VO-188",
+   "trigger_phrase": "cậu vẫn ở",
+   "duration_s": 2.2,
+   "side_ngang": "L",
+   "size": "ngang 560×420, dọc 560×420",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào theo hướng eyeline + phóng 94%→100% trong 0,3s, ra mờ 0,3s"
+  },
+  {
+   "scene": 43,
+   "type": "PHAN-UNG",
+   "content": "Cận đứa hay hỏi nhìn sang sân trống",
+   "trigger_vo": "VO-190",
+   "trigger_phrase": "sao cậu Vàng không sang lớp nữa",
+   "duration_s": 1.8,
+   "side_ngang": "R",
+   "size": "ngang 560×420, dọc 560×420",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào theo hướng eyeline + phóng 94%→100% trong 0,3s, ra mờ 0,3s"
+  },
+  {
+   "scene": 44,
+   "type": "CHI-TIET",
+   "content": "Cận gói khoai trên tay vợ, tay siết gói",
+   "trigger_vo": "VO-196",
+   "trigger_phrase": "đừng hẹn mai nữa",
+   "duration_s": 2.0,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 45,
+   "type": "CHI-TIET",
+   "content": "Cận tay chải lông kỹ từng chỗ rối",
+   "trigger_vo": "VO-198",
+   "trigger_phrase": "chải lông cho cậu kỹ hơn mọi ngày",
+   "duration_s": 2.2,
+   "side_ngang": "R",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 45,
+   "type": "PHAN-UNG",
+   "content": "Bóng người mua ghé cổng ngoài nét",
+   "trigger_vo": "VO-200",
+   "trigger_phrase": "người mua ghé cổng",
+   "duration_s": 1.8,
+   "side_ngang": "L",
+   "size": "ngang 560×420, dọc 560×420",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào theo hướng eyeline + phóng 94%→100% trong 0,3s, ra mờ 0,3s"
+  },
+  {
+   "scene": 46,
+   "type": "CHI-TIET",
+   "content": "Cận đĩa cá, phần ngon gắp hết sang bát cậu",
+   "trigger_vo": "VO-205",
+   "trigger_phrase": "Phần ngon lão gắp hết cho cậu",
+   "duration_s": 2.2,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 47,
+   "type": "PHAN-UNG",
+   "content": "Cận cậu liếm tay lão, đuôi vẫy chậm",
+   "trigger_vo": "VO-209",
+   "trigger_phrase": "liếm tay lão",
+   "duration_s": 2.4,
+   "side_ngang": "R",
+   "size": "ngang 560×420, dọc 560×420",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào theo hướng eyeline + phóng 94%→100% trong 0,3s, ra mờ 0,3s"
+  },
+  {
+   "scene": 48,
+   "type": "MOTIF",
+   "content": "Chồng vở cao che mặt bàn, vợ đứng sau im lặng",
+   "trigger_vo": "VO-213",
+   "trigger_phrase": "Vợ tôi im lặng",
+   "duration_s": 2.0,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 49,
+   "type": "PHAN-UNG",
+   "content": "Slowmotion cậu quay đầu nhìn lão khi bị giữ lại",
+   "trigger_vo": "VO-219",
+   "trigger_phrase": "tay run run giữ cậu lại",
+   "duration_s": 2.8,
+   "side_ngang": "R",
+   "size": "ngang 560×420, dọc 560×420",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "slowmotion phóng rất chậm trong inset + hòa về tranh chính, giữ lặng sau câu"
+  },
+  {
+   "scene": 50,
+   "type": "MOTIF",
+   "content": "Bát của cậu góc hiên sau khi cổng khép",
+   "trigger_vo": "VO-222",
+   "trigger_phrase": "Bát của cậu vẫn ở góc hiên",
+   "duration_s": 2.6,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 51,
+   "type": "PHAN-UNG",
+   "content": "Cận hai tay lão bấu chặt mép chõng",
+   "trigger_vo": "VO-224",
+   "trigger_phrase": "hai tay bấu chặt mép chõng",
+   "duration_s": 2.2,
+   "side_ngang": "R",
+   "size": "ngang 560×420, dọc 560×420",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào theo hướng eyeline + phóng 94%→100% trong 0,3s, ra mờ 0,3s"
+  },
+  {
+   "scene": 52,
+   "type": "KY-UC",
+   "content": "Ký ức cận mắt cậu tin tưởng nhìn lão",
+   "trigger_vo": "VO-229",
+   "trigger_phrase": "tin tôi như tin một người cha",
+   "duration_s": 2.6,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "mờ chồng ký ức vào, mờ chồng ra; không manpu"
+  },
+  {
+   "scene": 53,
+   "type": "MOTIF",
+   "content": "Chỗ cậu nằm trống trong sân, bóng lão một mình",
+   "trigger_vo": "VO-234",
+   "trigger_phrase": "chỉ cậu Vàng là của tôi thôi",
+   "duration_s": 2.6,
+   "side_ngang": "R",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 54,
+   "type": "MOTIF",
+   "content": "Nan rào đêm, bóng lão ngồi một mình sân tối",
+   "trigger_vo": "VO-236",
+   "trigger_phrase": "khóc một mình trong tối",
+   "duration_s": 2.6,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 55,
+   "type": "MOTIF",
+   "content": "Chõng trống qua nan rào, ấm nước đặt xuống",
+   "trigger_vo": "VO-240",
+   "trigger_phrase": "nhìn chõng trống",
+   "duration_s": 2.2,
+   "side_ngang": "R",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 56,
+   "type": "MOTIF",
+   "content": "Một bát nhỏ + chỗ đối diện trống, callback hai bát",
+   "trigger_vo": "VO-244",
+   "trigger_phrase": "một bát nhỏ",
+   "duration_s": 2.6,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 57,
+   "type": "MOTIF",
+   "content": "Vườn xanh rực tương phản bóng lão xiêu",
+   "trigger_vo": "VO-251",
+   "trigger_phrase": "Vườn vẫn xanh, người xiêu dần",
+   "duration_s": 2.6,
+   "side_ngang": "R",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 58,
+   "type": "CHIA-KHUNG",
+   "content": "Chia khung hai khoản: dành dụm | năm đồng để riêng",
+   "trigger_vo": "VO-252",
+   "trigger_phrase": "năm đồng ấy tôi để riêng ra",
+   "duration_s": 2.4,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "đường chia chạy theo vật thật trong khung, ghép hình 0,45s rồi trả full-frame"
+  },
+  {
+   "scene": 59,
+   "type": "CHI-TIET",
+   "content": "Cận gói thêm miếng cá buộc kỹ hơn mọi khi",
+   "trigger_vo": "VO-258",
+   "trigger_phrase": "gói thêm miếng cá nhỏ",
+   "duration_s": 2.4,
+   "side_ngang": "R",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 60,
+   "type": "CHI-TIET",
+   "content": "Cận gói cá nhỏ hai tay đứa hay hỏi cầm",
+   "trigger_vo": "VO-261",
+   "trigger_phrase": "cầm gói cá bằng hai tay",
+   "duration_s": 2.2,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 61,
+   "type": "CHI-TIET",
+   "content": "Cận phần khoai chia ra để dành trên mâm",
+   "trigger_vo": "VO-265",
+   "trigger_phrase": "chia phần để dành ra",
+   "duration_s": 2.2,
+   "side_ngang": "R",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 62,
+   "type": "MOTIF",
+   "content": "Cổng làng trống, bóng lão dài trên sân",
+   "trigger_vo": "VO-269",
+   "trigger_phrase": "không ai gọi việc nữa",
+   "duration_s": 2.4,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 63,
+   "type": "CHI-TIET",
+   "content": "Cận mảnh sành xin lửa trống trong tay lão",
+   "trigger_vo": "VO-273",
+   "trigger_phrase": "Lão sang xin lửa",
+   "duration_s": 2.2,
+   "side_ngang": "R",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 64,
+   "type": "CHI-TIET",
+   "content": "Cận than hồng đỏ trong mảnh sành",
+   "trigger_vo": "VO-278",
+   "trigger_phrase": "mảnh sành có than hồng",
+   "duration_s": 2.6,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 65,
+   "type": "CHI-TIET",
+   "content": "Cận giỏ khoai gạo trước cổng khép hờ",
+   "trigger_vo": "VO-283",
+   "trigger_phrase": "mang khoai, ít gạo sang",
+   "duration_s": 2.0,
+   "side_ngang": "R",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 66,
+   "type": "MOTIF",
+   "content": "Chỗ cậu nằm trống cạnh lớp học yên",
+   "trigger_vo": "VO-288",
+   "trigger_phrase": "trẻ con không ngó sang sân nữa",
+   "duration_s": 2.4,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 67,
+   "type": "PHAN-UNG",
+   "content": "Cận Binh Tư nhìn quanh sân vắng",
+   "trigger_vo": "VO-291",
+   "trigger_phrase": "sao sân vắng thế này",
+   "duration_s": 1.8,
+   "side_ngang": "R",
+   "size": "ngang 560×420, dọc 560×420",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào theo hướng eyeline + phóng 94%→100% trong 0,3s, ra mờ 0,3s"
+  },
+  {
+   "scene": 68,
+   "type": "CHI-TIET",
+   "content": "Cận tay lão chặn tay đưa tiền, không chạm",
+   "trigger_vo": "VO-298",
+   "trigger_phrase": "bàn tay bị chặn lại",
+   "duration_s": 2.4,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 69,
+   "type": "CHI-TIET",
+   "content": "Cận ba mươi đồng + giấy vườn đặt lên bàn",
+   "trigger_vo": "VO-302",
+   "trigger_phrase": "ba mươi đồng và giấy vườn ba sào",
+   "duration_s": 2.6,
+   "side_ngang": "R",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 70,
+   "type": "CHI-TIET",
+   "content": "Cận hòm gỗ mở, giấy + túi tiền đặt vào",
+   "trigger_vo": "VO-309",
+   "trigger_phrase": "cất cả hai thứ vào hòm gỗ",
+   "duration_s": 2.4,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 71,
+   "type": "CHI-TIET",
+   "content": "Cận túi ba mươi đồng giữa hai người, sáng cắt khung",
+   "trigger_vo": "VO-310",
+   "trigger_phrase": "ba mươi đồng ấy ông lo ma chay",
+   "duration_s": 2.6,
+   "side_ngang": "R",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 72,
+   "type": "MOTIF",
+   "content": "Sân sạch không lá + bát cậu cất góc hiên",
+   "trigger_vo": "VO-315",
+   "trigger_phrase": "bát của cậu cất kỹ ở góc hiên",
+   "duration_s": 2.4,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 73,
+   "type": "CHI-TIET",
+   "content": "Cận lá thư viết dở + khoảng trống trên bàn",
+   "trigger_vo": "VO-319",
+   "trigger_phrase": "viết sẵn một lá thư",
+   "duration_s": 2.4,
+   "side_ngang": "R",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 74,
+   "type": "MOTIF",
+   "content": "Cửa sổ nhà lão tối đèn sau mâm cơm đầy",
+   "trigger_vo": "VO-323",
+   "trigger_phrase": "Bên kia hàng rào",
+   "duration_s": 2.4,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 75,
+   "type": "PHAN-UNG",
+   "content": "Cận tay lão xua tay qua nan rào nắng sớm",
+   "trigger_vo": "VO-325",
+   "trigger_phrase": "Lão xua tay",
+   "duration_s": 1.8,
+   "side_ngang": "R",
+   "size": "ngang 560×420, dọc 560×420",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào theo hướng eyeline + phóng 94%→100% trong 0,3s, ra mờ 0,3s"
+  },
+  {
+   "scene": 76,
+   "type": "MOTIF",
+   "content": "Bóng lão chống gậy nhỏ dần cuối xóm",
+   "trigger_vo": "VO-328",
+   "trigger_phrase": "bóng lão chống gậy",
+   "duration_s": 2.6,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 77,
+   "type": "PHAN-UNG",
+   "content": "Cận lão khép nép ngoài hiên, không bước vào",
+   "trigger_vo": "VO-333",
+   "trigger_phrase": "cứ đứng ngoài hiên thôi",
+   "duration_s": 2.2,
+   "side_ngang": "R",
+   "size": "ngang 560×420, dọc 560×420",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào theo hướng eyeline + phóng 94%→100% trong 0,3s, ra mờ 0,3s"
+  },
+  {
+   "scene": 78,
+   "type": "CHI-TIET",
+   "content": "Cận gói khăn kín buộc chặt, không mở",
+   "trigger_vo": "VO-337",
+   "trigger_phrase": "xin ít bột đắng",
+   "duration_s": 2.6,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 79,
+   "type": "PHAN-UNG",
+   "content": "Cận tay Binh Tư giữ gói khăn lại một nhịp",
+   "trigger_vo": "VO-344",
+   "trigger_phrase": "mang trả tôi nhé",
+   "duration_s": 2.2,
+   "side_ngang": "R",
+   "size": "ngang 560×420, dọc 560×420",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào theo hướng eyeline + phóng 94%→100% trong 0,3s, ra mờ 0,3s"
+  },
+  {
+   "scene": 80,
+   "type": "MOTIF",
+   "content": "Vườn nguyên vẹn qua rào, lão đứng ngoài cổng",
+   "trigger_vo": "VO-346",
+   "trigger_phrase": "ghé nhìn vườn rất lâu",
+   "duration_s": 2.6,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 81,
+   "type": "MOTIF",
+   "content": "Đèn tắt sớm, cửa đóng, bóng ông giáo đi qua",
+   "trigger_vo": "VO-350",
+   "trigger_phrase": "Đèn nhà lão tắt sớm",
+   "duration_s": 2.6,
+   "side_ngang": "R",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 82,
+   "type": "MOTIF",
+   "content": "Trần nhà tối, tay ông giáo nắm mép chăn",
+   "trigger_vo": "VO-354",
+   "trigger_phrase": "trằn trọc mãi không ngủ được",
+   "duration_s": 2.4,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 83,
+   "type": "MOTIF",
+   "content": "Cổng đóng sáng hôm sau, người làng ngoài nét",
+   "trigger_vo": "VO-358",
+   "trigger_phrase": "cổng vẫn đóng im",
+   "duration_s": 2.6,
+   "side_ngang": "R",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 84,
+   "type": "MOTIF",
+   "content": "Vệt sáng cánh cửa mở hé cắt khung tối",
+   "trigger_vo": "VO-362",
+   "trigger_phrase": "Cánh cửa mở ra",
+   "duration_s": 2.8,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 85,
+   "type": "CHI-TIET",
+   "content": "Cận hòm gỗ + giấy vườn khi lo hậu sự",
+   "trigger_vo": "VO-366",
+   "trigger_phrase": "lo đúng như lời lão dặn",
+   "duration_s": 2.4,
+   "side_ngang": "R",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 86,
+   "type": "PHAN-UNG",
+   "content": "Cận Binh Tư ôm đầu khóc ngoài sân trống",
+   "trigger_vo": "VO-370",
+   "trigger_phrase": "tôi ân hận quá",
+   "duration_s": 2.4,
+   "side_ngang": "L",
+   "size": "ngang 560×420, dọc 560×420",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào theo hướng eyeline + phóng 94%→100% trong 0,3s, ra mờ 0,3s"
+  },
+  {
+   "scene": 87,
+   "type": "KY-UC",
+   "content": "Ký ức than hồng trong mảnh sành mờ chồng bếp",
+   "trigger_vo": "VO-376",
+   "trigger_phrase": "đặt bát cháo xuống",
+   "duration_s": 2.6,
+   "side_ngang": "R",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "mờ chồng ký ức vào, mờ chồng ra; không manpu"
+  },
+  {
+   "scene": 88,
+   "type": "MOTIF",
+   "content": "Ba motif lần lượt: hai bát / nan rào / túi buộc riêng",
+   "trigger_vo": "VO-380",
+   "trigger_phrase": "suất cơm sòng phẳng",
+   "duration_s": 2.8,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 89,
+   "type": "MOTIF",
+   "content": "Người gạ vườn qua cổng gật đầu, không gạ nữa",
+   "trigger_vo": "VO-386",
+   "trigger_phrase": "Hắn không gạ mua nữa đâu",
+   "duration_s": 2.4,
+   "side_ngang": "R",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 90,
+   "type": "CHI-TIET",
+   "content": "Cận giấy vườn + lá thư cạnh nhau trong hòm",
+   "trigger_vo": "VO-388",
+   "trigger_phrase": "Giấy vườn ba sào",
+   "duration_s": 2.6,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 91,
+   "type": "PHAN-UNG",
+   "content": "Cận đứa hay hỏi thuộc bài, nhìn cửa sổ sân vắng",
+   "trigger_vo": "VO-391",
+   "trigger_phrase": "con thuộc bài rồi đấy ạ",
+   "duration_s": 2.2,
+   "side_ngang": "R",
+   "size": "ngang 560×420, dọc 560×420",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào theo hướng eyeline + phóng 94%→100% trong 0,3s, ra mờ 0,3s"
+  },
+  {
+   "scene": 92,
+   "type": "MOTIF",
+   "content": "Tay ông giáo chạm nan rào, cổng mở hé sáng ấm",
+   "trigger_vo": "VO-398",
+   "trigger_phrase": "tôi sẽ gõ cửa",
+   "duration_s": 2.6,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 93,
+   "type": "MOTIF",
+   "content": "Sân vắng nắng chiều, bát góc hiên, hai suất vắng",
+   "trigger_vo": "VO-401",
+   "trigger_phrase": "hai suất cơm sòng phẳng",
+   "duration_s": 2.8,
+   "side_ngang": "R",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-phải (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "trượt vào phía vùng trống + phóng 94%→100% trong 0,3s, ra thu 96% + mờ 0,3s"
+  },
+  {
+   "scene": 94,
+   "type": "KY-UC",
+   "content": "Ký ức lão + cậu sau vai ông giáo, mờ dần credits",
+   "trigger_vo": "VO-403",
+   "trigger_phrase": "Bạn từng cười một người",
+   "duration_s": 2.8,
+   "side_ngang": "L",
+   "size": "ngang 640×480, dọc 620×465",
+   "position": "ngang góc dưới-trái (lề 48px, đáy 48px), dọc bên trái (lề 36px, đáy 78% cao, né cột nút phải + caption đáy)",
+   "fx": "mờ chồng ký ức vào, mờ chồng ra; không manpu"
+  }
+ ],
+ "voice_split": [
+  {
+   "sc": 2,
+   "vo": "VO-007",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão Hạc ngẩng lên, khẽ nói:"
+   ]
+  },
+  {
+   "sc": 3,
+   "vo": "VO-013",
+   "voices": [
+    "Lão Hạc 224",
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão bảo:",
+    "Lão nói:"
+   ]
+  },
+  {
+   "sc": 4,
+   "vo": "VO-016",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão bảo:"
+   ]
+  },
+  {
+   "sc": 4,
+   "vo": "VO-017",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 5,
+   "vo": "VO-019",
+   "voices": [
+    "Vợ ông giáo 128"
+   ],
+   "intros": [
+    "Bà hỏi:"
+   ]
+  },
+  {
+   "sc": 5,
+   "vo": "VO-021",
+   "voices": [
+    "Vợ ông giáo 128"
+   ],
+   "intros": [
+    "Vợ tôi bảo:"
+   ]
+  },
+  {
+   "sc": 5,
+   "vo": "VO-022",
+   "voices": [
+    "Vợ ông giáo 128"
+   ],
+   "intros": [
+    "Vợ hỏi:"
+   ]
+  },
+  {
+   "sc": 6,
+   "vo": "VO-023",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão cười:"
+   ]
+  },
+  {
+   "sc": 7,
+   "vo": "VO-026",
+   "voices": [
+    "Học trò 238"
+   ],
+   "intros": [
+    "Đứa hay hỏi nhất lớp hỏi:"
+   ]
+  },
+  {
+   "sc": 9,
+   "vo": "VO-041",
+   "voices": [
+    "Vợ ông giáo 128"
+   ],
+   "intros": [
+    "Bà đáp tỉnh bơ:"
+   ]
+  },
+  {
+   "sc": 10,
+   "vo": "VO-046",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 11,
+   "vo": "VO-052",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão bảo:"
+   ]
+  },
+  {
+   "sc": 11,
+   "vo": "VO-053",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 11,
+   "vo": "VO-055",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 12,
+   "vo": "VO-057",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão bảo:"
+   ]
+  },
+  {
+   "sc": 13,
+   "vo": "VO-063",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 15,
+   "vo": "VO-072",
+   "voices": [
+    "Hàng xóm (chờ cast nam)",
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Người ta trêu:",
+    "Lão cười:"
+   ]
+  },
+  {
+   "sc": 15,
+   "vo": "VO-073",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp tỉnh bơ:"
+   ]
+  },
+  {
+   "sc": 17,
+   "vo": "VO-080",
+   "voices": [
+    "Hàng xóm (chờ cast nam)"
+   ],
+   "intros": [
+    "Hàng xóm sang nhờ:"
+   ]
+  },
+  {
+   "sc": 17,
+   "vo": "VO-082",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 17,
+   "vo": "VO-084",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão bảo:"
+   ]
+  },
+  {
+   "sc": 18,
+   "vo": "VO-087",
+   "voices": [
+    "Lão Hạc 224",
+    "Binh Tư 245",
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp nhạt:",
+    "Binh Tư hỏi:",
+    "Lão bảo:"
+   ]
+  },
+  {
+   "sc": 18,
+   "vo": "VO-088",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 19,
+   "vo": "VO-092",
+   "voices": [
+    "Hàng xóm (chờ cast nam)"
+   ],
+   "intros": [
+    "Hàng xóm đáp:"
+   ]
+  },
+  {
+   "sc": 20,
+   "vo": "VO-095",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 21,
+   "vo": "VO-099",
+   "voices": [
+    "Vợ ông giáo 128"
+   ],
+   "intros": [
+    "Vợ tôi hỏi:"
+   ]
+  },
+  {
+   "sc": 22,
+   "vo": "VO-105",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão bảo:"
+   ]
+  },
+  {
+   "sc": 23,
+   "vo": "VO-109",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 23,
+   "vo": "VO-110",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão bảo:"
+   ]
+  },
+  {
+   "sc": 24,
+   "vo": "VO-112",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão hỏi người đưa thư:"
+   ]
+  },
+  {
+   "sc": 24,
+   "vo": "VO-113",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão cười trừ:"
+   ]
+  },
+  {
+   "sc": 24,
+   "vo": "VO-114",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 25,
+   "vo": "VO-118",
+   "voices": [
+    "Vợ ông giáo 128"
+   ],
+   "intros": [
+    "Bà đáp:"
+   ]
+  },
+  {
+   "sc": 25,
+   "vo": "VO-119",
+   "voices": [
+    "Vợ ông giáo 128"
+   ],
+   "intros": [
+    "Bà bảo:"
+   ]
+  },
+  {
+   "sc": 26,
+   "vo": "VO-122",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 27,
+   "vo": "VO-125",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão cười hiền:"
+   ]
+  },
+  {
+   "sc": 28,
+   "vo": "VO-129",
+   "voices": [
+    "Vợ ông giáo 128"
+   ],
+   "intros": [
+    "Vợ tôi đáp ngay:"
+   ]
+  },
+  {
+   "sc": 29,
+   "vo": "VO-134",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão bảo:"
+   ]
+  },
+  {
+   "sc": 29,
+   "vo": "VO-135",
+   "voices": [
+    "Vợ ông giáo 128"
+   ],
+   "intros": [
+    "Vợ hỏi:"
+   ]
+  },
+  {
+   "sc": 30,
+   "vo": "VO-136",
+   "voices": [
+    "Vợ ông giáo 128"
+   ],
+   "intros": [
+    "Vợ hỏi:"
+   ]
+  },
+  {
+   "sc": 30,
+   "vo": "VO-138",
+   "voices": [
+    "Vợ ông giáo 128"
+   ],
+   "intros": [
+    "Bà đáp:"
+   ]
+  },
+  {
+   "sc": 32,
+   "vo": "VO-146",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 33,
+   "vo": "VO-151",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 34,
+   "vo": "VO-153",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 35,
+   "vo": "VO-158",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão lắc đầu ngay:"
+   ]
+  },
+  {
+   "sc": 35,
+   "vo": "VO-160",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 36,
+   "vo": "VO-161",
+   "voices": [
+    "Người gạ vườn (chờ cast nam)"
+   ],
+   "intros": [
+    "Hắn bảo:"
+   ]
+  },
+  {
+   "sc": 37,
+   "vo": "VO-167",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 39,
+   "vo": "VO-175",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 39,
+   "vo": "VO-176",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão bảo:"
+   ]
+  },
+  {
+   "sc": 39,
+   "vo": "VO-177",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 40,
+   "vo": "VO-180",
+   "voices": [
+    "Vợ ông giáo 128"
+   ],
+   "intros": [
+    "Bà đáp:"
+   ]
+  },
+  {
+   "sc": 41,
+   "vo": "VO-183",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 41,
+   "vo": "VO-185",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 42,
+   "vo": "VO-187",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 43,
+   "vo": "VO-191",
+   "voices": [
+    "Học trò 238"
+   ],
+   "intros": [
+    "Một đứa lại hỏi:"
+   ]
+  },
+  {
+   "sc": 43,
+   "vo": "VO-192",
+   "voices": [
+    "Học trò 238"
+   ],
+   "intros": [
+    "Đứa hay hỏi lại hỏi tiếp:"
+   ]
+  },
+  {
+   "sc": 44,
+   "vo": "VO-194",
+   "voices": [
+    "Vợ ông giáo 128"
+   ],
+   "intros": [
+    "Bà dặn:"
+   ]
+  },
+  {
+   "sc": 44,
+   "vo": "VO-195",
+   "voices": [
+    "Vợ ông giáo 128"
+   ],
+   "intros": [
+    "Bà đáp:"
+   ]
+  },
+  {
+   "sc": 45,
+   "vo": "VO-199",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 46,
+   "vo": "VO-206",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 48,
+   "vo": "VO-212",
+   "voices": [
+    "Vợ ông giáo 128"
+   ],
+   "intros": [
+    "Bà hỏi:"
+   ]
+  },
+  {
+   "sc": 49,
+   "vo": "VO-215",
+   "voices": [
+    "Người mua (chờ cast nam)"
+   ],
+   "intros": [
+    "Người mua bảo:"
+   ]
+  },
+  {
+   "sc": 51,
+   "vo": "VO-227",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 52,
+   "vo": "VO-230",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 53,
+   "vo": "VO-234",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão bảo:"
+   ]
+  },
+  {
+   "sc": 56,
+   "vo": "VO-245",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 58,
+   "vo": "VO-252",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão lắc đầu:"
+   ]
+  },
+  {
+   "sc": 58,
+   "vo": "VO-253",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 58,
+   "vo": "VO-255",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão bảo:"
+   ]
+  },
+  {
+   "sc": 59,
+   "vo": "VO-256",
+   "voices": [
+    "Người bán cá 229"
+   ],
+   "intros": [
+    "Người bán cá nhìn quanh rồi hỏi:"
+   ]
+  },
+  {
+   "sc": 59,
+   "vo": "VO-260",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 60,
+   "vo": "VO-263",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 60,
+   "vo": "VO-264",
+   "voices": [
+    "Học trò 238",
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Một đứa hỏi:",
+    "Lão bảo:"
+   ]
+  },
+  {
+   "sc": 61,
+   "vo": "VO-266",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão cười mệt:"
+   ]
+  },
+  {
+   "sc": 64,
+   "vo": "VO-279",
+   "voices": [
+    "Vợ ông giáo 128"
+   ],
+   "intros": [
+    "Bà nói khẽ:"
+   ]
+  },
+  {
+   "sc": 64,
+   "vo": "VO-280",
+   "voices": [
+    "Vợ ông giáo 128"
+   ],
+   "intros": [
+    "Bà lắc đầu:"
+   ]
+  },
+  {
+   "sc": 65,
+   "vo": "VO-283",
+   "voices": [
+    "Vợ ông giáo 128"
+   ],
+   "intros": [
+    "Vợ tôi nói khẽ:"
+   ]
+  },
+  {
+   "sc": 65,
+   "vo": "VO-285",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 67,
+   "vo": "VO-295",
+   "voices": [
+    "Binh Tư 245",
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Binh Tư hỏi:",
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 68,
+   "vo": "VO-296",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão xua tay ngay:"
+   ]
+  },
+  {
+   "sc": 70,
+   "vo": "VO-307",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão nói tiếp:"
+   ]
+  },
+  {
+   "sc": 70,
+   "vo": "VO-308",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 71,
+   "vo": "VO-311",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão cười hiền:"
+   ]
+  },
+  {
+   "sc": 71,
+   "vo": "VO-312",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 72,
+   "vo": "VO-314",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão cười:"
+   ]
+  },
+  {
+   "sc": 74,
+   "vo": "VO-321",
+   "voices": [
+    "Vợ ông giáo 128"
+   ],
+   "intros": [
+    "Vợ bảo:"
+   ]
+  },
+  {
+   "sc": 74,
+   "vo": "VO-322",
+   "voices": [
+    "Vợ ông giáo 128"
+   ],
+   "intros": [
+    "Bà hỏi ngay:"
+   ]
+  },
+  {
+   "sc": 75,
+   "vo": "VO-325",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão xua tay:"
+   ]
+  },
+  {
+   "sc": 75,
+   "vo": "VO-326",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 77,
+   "vo": "VO-333",
+   "voices": [
+    "Binh Tư 245"
+   ],
+   "intros": [
+    "Binh Tư kể:"
+   ]
+  },
+  {
+   "sc": 78,
+   "vo": "VO-341",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 79,
+   "vo": "VO-345",
+   "voices": [
+    "Lão Hạc 224"
+   ],
+   "intros": [
+    "Lão đáp:"
+   ]
+  },
+  {
+   "sc": 80,
+   "vo": "VO-348",
+   "voices": [
+    "Binh Tư 245",
+    "Binh Tư 245"
+   ],
+   "intros": [
+    "Binh Tư kể:",
+    "Anh đáp:"
+   ]
+  },
+  {
+   "sc": 82,
+   "vo": "VO-354",
+   "voices": [
+    "Vợ ông giáo 128"
+   ],
+   "intros": [
+    "Bà hỏi khẽ:"
+   ]
+  },
+  {
+   "sc": 82,
+   "vo": "VO-355",
+   "voices": [
+    "Vợ ông giáo 128"
+   ],
+   "intros": [
+    "Bà bảo:"
+   ]
+  },
+  {
+   "sc": 86,
+   "vo": "VO-371",
+   "voices": [
+    "Binh Tư 245"
+   ],
+   "intros": [
+    "Binh Tư đáp:"
+   ]
+  },
+  {
+   "sc": 91,
+   "vo": "VO-392",
+   "voices": [
+    "Học trò 238"
+   ],
+   "intros": [
+    "Đứa ấy hỏi tiếp:"
+   ]
+  },
+  {
+   "sc": 91,
+   "vo": "VO-393",
+   "voices": [
+    "Học trò 238"
+   ],
+   "intros": [
+    "Một đứa khác hỏi khẽ:"
+   ]
+  }
+ ]
+}
