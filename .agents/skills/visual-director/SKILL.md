@@ -9,8 +9,16 @@ Direct each scene from **context, subtext, power and concealment** — never gen
 
 ## 1. Trigger and inputs
 
-- Invoke at Layer 6 with [storyboard](../storyboard/SKILL.md) for illustrated narrative episodes (`cinematic full-bleed` default, or `comic-page` when explicitly selected). At Layer 3 the [blueprint](../blueprint/SKILL.md) records treatment and scope only.
-- Read in order: [cinematic-presentation.md](references/cinematic-presentation.md) (single source of truth for full-bleed look, smooth matte skin, camera jobs, zoom/grain caps, AV matrix and timeline realization audit — do **not** restate copies elsewhere); active script (`05_SCRIPT.md`); available take/cue map (`05b_VOICE_PRODUCTION.md` or measured `durations.json`); active channel `rules/03_STYLE_GUIDE.md`, `Channel/README.md`, and `Channel/visual-references/README.md`; approved episode art direction (`RETRO-IMAGE-DIRECTION.md` or equivalent). Only load [comic-page-direction.md](../../rules/comic-page-direction.md) when the treatment uses comic pages/grids.
+- **3-Layer Separation (never mix layers):**
+
+| Layer | Source | What it supplies |
+| :--- | :--- | :--- |
+| **1. Universal Craft** *(this skill)* | `.agents/skills/visual-director/SKILL.md` | Timeless directing: subtext, power/blocking, eye path, pacing, silence, mute test |
+| **2. Medium Grammar** *(pick 1 per video)* | [cinematic-presentation.md](references/cinematic-presentation.md) *(default)* **OR** [comic-page-direction.md](../../rules/comic-page-direction.md) *(only when blueprint selects comic pages)* | Reusable format rules: full-bleed 7-pillar camera & Anti-Stage Gate vs. unequal comic panels, gutters & reading order |
+| **3. Niche Bible ("Pro in the Niche")** | `Docs/Niches/<niche>/rules/`, `Channel/README.md`, `Channel/visual-references/README.md` | Channel taste, Pro North-Stars, hard DON'Ts, material/beauty lock, era & costume logic, episode direction file |
+
+- Invoke at Layer 6 with [storyboard](../storyboard/SKILL.md) for illustrated narrative episodes. At Layer 3 the [blueprint](../blueprint/SKILL.md) records treatment (medium choice) and scope only.
+- Read in order: Layer 2 medium doc above (single source of truth — do **not** restate copies elsewhere); active script (`05_SCRIPT.md`); available take/cue map (`05b_VOICE_PRODUCTION.md` or measured `durations.json`); Layer 3 active niche docs (`rules/03_STYLE_GUIDE.md`, `Channel/README.md`, `Channel/visual-references/README.md`, and any niche image/cinematic profile); approved episode art direction (`RETRO-IMAGE-DIRECTION.md` or equivalent).
 - **Parse `[HÌNH/ÂM]` script anchors (MANDATORY when present):** extract every `[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH <số> s · ...]` block from `05_SCRIPT.md`. Treat each block as a **minimum keyframe anchor** with its requested hold duration and hand off its `AMB/FOLEY/SFX/LẶNG/J-L-CUT` notes verbatim to [audio-director](../audio-director/SKILL.md) and `06b_AUDIO_DESIGN.md`.
 - **1 scene ≠ 1 keyframe (anti-static floor) + 3-tier frame breakdown:** `[HÌNH/ÂM]` blocks are the **minimum floor**, never the ceiling. When measured voice durations (`durations.json`) are available, compute **`s/KF` per scene** and **flag any scene `> 20 s/KF`**. Break long shots into **3 explicit tiers** (never blindly generate one new AI image per `3–5 s` beat — see [cinematic-presentation.md §8.1–§8.2](references/cinematic-presentation.md)):
   - **Tier 1 — `MASTER_KF`:** primary unique AI image anchoring each location/turn/evidence beat.
