@@ -141,12 +141,14 @@ Owner duyệt 21 take Major ưu tiên 2 ngày 2026-12-23; canonical PG01–PG64 
 
 | ID | Asset & file | Source | Licence |
 | :--- | :--- | :--- | :--- |
-| `VA-320` | anchor Huyền (khóa mặt `5` chặng) · `../../assets/anchors/huyen-5-stages-board.png` + `refs-huyen-owner/` | Owner cung cấp `2026-12-28` (*vừa yếu đuối vừa thách thức*: `16t`, cafe, gấm đỏ cưới, xanh chàm sa cơ, phố đèn đỏ) | In-house |
+| `VA-320` | anchor Huyền (khóa mặt `5` chặng, `7` ảnh gốc) · `../../assets/anchors/huyen-5-stages-board.png` + `refs-huyen-owner/` (`ref-01..ref-07`) | Owner cung cấp `2026-12-28` (*vừa yếu đuối vừa thách thức*: `16t`, cafe, gấm đỏ cưới, xanh chàm sa cơ, phố đèn đỏ dọc + nghiêng `ref-06` `2000×1125` + phố đèn đỏ `16:9` `ref-07` `1920×1080`) | In-house |
 | `VA-321` | anchor Ông Phán (`~50t`, vét Tây) · `../../assets/anchors/ong-phan-cha.png` | Nano Banana `2026-12-28`, `1344×756` PNG, `image-qa` **`PASS`** (thay `VA-304`) | In-house |
 | `VA-322` | anchor Kim (không ria/kính) · `../../assets/anchors/kim.png` | Nano Banana `2026-12-28`, `1344×756` PNG, đã sửa xóa mũ phớt lơ lửng, `image-qa` **`ACCEPT_MINOR`** (thay `VA-307`) | In-house |
 | `VA-323` | anchor Tân (vét trắng, nhẫn tay trái) · `../../assets/anchors/tan.png` | Nano Banana `2026-12-28`, `1344×756` PNG (ứng viên chính; lưu ý mặt hơi bảnh so với khóa mặt thường) | In-house |
 | `VA-324` | turnaround dáng/tuổi Huyền · `../../assets/anchors/huyen-01-identity.png` | Nano Banana `2026-12-28`, `1344×756` PNG (dùng phụ cho dáng/tỷ lệ; mặt gốc ưu tiên `VA-320`) | In-house |
 | `VA-325` | `20` bảng Reference Board `4K` · `../../assets/anchors/boards/` (`3840×2160` PNG) | Ghép từ `166` ảnh đã lọc `VP-905_vi` (`2026-12-28`), **cắt solo** `luu`, `kim`, `tan`, `quy`; chỉ mục tại `boards/README.md` *(đã commit trực tiếp trong Git)* | In-house |
+| `VA-326` | ứng viên nam đèn đỏ (gile kem + sổ tay + mũ phớt xám) · `../../assets/anchors/candidate-male-redlight-diary-vest.jpg` | Owner cung cấp `2026-12-28`, `2000×1125` JPG *(chờ chốt vai: Tôi / Quý / chỉ tham chiếu sáng; lưu ý mặt hơi bảnh và gộp sổ + mũ phớt)* | In-house |
+| `VA-327` | mẫu ánh sáng `BP-06` (`2` ảnh vuông không lộ mặt) · `../../../../Channel/visual-references/samples/style-ref-rainy-hanoi-night-tramway.jpg` + `style-ref-golden-hanoi-courtyard-daylight.jpg` | Owner cung cấp `2026-12-28`, `640×640` JPG *(chỉ dùng tham chiếu bảng màu/ánh sáng đêm mưa & nắng sân trường, không làm anchor mặt)* | In-house |
 | `VA-301` | *(SUPERSEDED / đã xóa `2026-12-28`)* `01-huyen-anchor.png` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1Ar16i018IEr_aFwhDObtoGG19RvKIXvJ`; lịch sử `2026-12-22/23` | In-house |
 | `VA-302` | *(SUPERSEDED / đã xóa `2026-12-28`)* `02-quy-anchor.png` | Google Drive: `AMN-16_lam-di-masters`, file id `1Nptqm4faPvyACrSl2Qg9xt_zq67ihGMm`; lịch sử `2026-12-22/23` | In-house |
 | `VA-303` | *(SUPERSEDED / đã xóa `2026-12-28`)* `03-nguoi-ke-toi-anchor.jpg` | Google Drive: `AMN-16_lam-di-masters`, file id `1Z-Jkdgyv5wZjLaV2cgPsKYjCReWOsgbf`; lịch sử `2026-12-22/23` | In-house |

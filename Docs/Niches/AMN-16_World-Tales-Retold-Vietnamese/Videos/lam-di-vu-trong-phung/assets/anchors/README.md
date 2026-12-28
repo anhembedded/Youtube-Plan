@@ -9,11 +9,14 @@
 | File (`assets/anchors/`) | Vai trò | Trạng thái |
 | :--- | :--- | :--- |
 | `huyen-5-stages-board.png` (`2048×1152` PNG) | **Khóa mặt chính thức Huyền** — ghép từ `5` ảnh gốc chủ dự án gửi (*vừa yếu đuối, vừa thách thức*) | **Owner-approved** |
-| `refs-huyen-owner/` (`5` ảnh gốc) | `ref-02` (~16t học trò) · `ref-05` (tân thời/cafe) · `ref-01` (gấm đỏ cưới) · `ref-03` (xanh chàm sa cơ) · `ref-04` (phố đèn đỏ) | **Owner-approved** |
+| `refs-huyen-owner/` (`7` ảnh gốc) | `ref-02` (~16t học trò) · `ref-05` (tân thời/cafe) · `ref-01` (gấm đỏ cưới) · `ref-03` (xanh chàm sa cơ) · `ref-04` (phố đèn đỏ dọc) · `ref-06` (`2000×1125`, **nghiêng profile đèn đỏ**) · `ref-07` (`1920×1080`, **phố đèn đỏ `16:9`**) | **Owner-approved** |
 | `ong-phan-cha.png` (`1344×756` PNG) | Ông Phán **`~50t`, vét Tây 3 mảnh, không khăn xếp / gậy / râu** (kèm ảnh phụ say rượu) | **`PASS`** *(thay thế hoàn toàn bản cũ)* |
 | `kim.png` (`1344×756` PNG) | Kim **`~38–42t`, không ria / không kính**, đồng hồ vàng tay trái, đã xóa mũ phớt lơ lửng | **`ACCEPT_MINOR`** |
 | `tan.png` (`1344×756` PNG) | Tân **`~32–36t`**, vét trắng, nhẫn kim cương **tay trái**, violon *(lưu ý: mặt hơi bảnh so với khóa mặt thường)* | Ứng viên chính |
-| `huyen-01-identity.png` (`1344×756` PNG) | Turnaround toàn thân & tiến trình tuổi Huyền *(bản trước khi có `5` ảnh mặt `refs-huyen-owner/`)* | Tham chiếu dáng/tỷ lệ |
+| `candidate-male-redlight-diary-vest.jpg` (`2000×1125` JPG) | Nam trẻ mặc gile kem, áo sơ mi trắng, cà vạt sẫm, **cầm sổ tay sờn + mũ phớt xám** dưới đèn đỏ *(lưu ý: mặt hơi bảnh so với khóa mặt thường; gộp gile kem/sổ của Tôi với mũ phớt của Quý)* | **Ứng viên — chờ chủ dự án chốt vai (`Tôi` / `Quý` / chỉ tham chiếu sáng)** |
+| `huyen-01-identity.png` (`1344×756` PNG) | Turnaround toàn thân & tiến trình tuổi Huyền *(bản trước khi có `7` ảnh mặt `refs-huyen-owner/`)* | Tham chiếu dáng/tỷ lệ |
+
+*(2 ảnh vuông bối cảnh/ánh sáng không lộ mặt do chủ dự án gửi ngày `2026-12-28` đã đưa vào kho mẫu kênh chung **`BP-06`** tại [`../../../../Channel/visual-references/README.md`](../../../../Channel/visual-references/README.md): `style-ref-rainy-hanoi-night-tramway.jpg` và `style-ref-golden-hanoi-courtyard-daylight.jpg`.)*
 
 ## 2. Bảng `4K` Reference Board (`boards/`, `20` bảng `3840×2160` PNG)
 
