@@ -4,7 +4,7 @@
 
 - **Chuẩn đối chiếu bắt buộc:**
   - Khóa mỹ thuật & 5 điều CẤM cứng (`VP-906`, `BP-05`): [15_RULE_AMN16_IMAGE_AND_CINEMATIC_PROFILE.md](15_RULE_AMN16_IMAGE_AND_CINEMATIC_PROFILE.md).
-  - Mẫu đối chiếu đạt / lỗi sân khấu phẳng (`BP-05`): [Channel/visual-references/README.md](../Channel/visual-references/README.md).
+  - **Mẫu `STYLE REF` chuẩn đối chiếu da mịn matte & chất sơn dầu (`DEF-8`):** `Channel/visual-references/samples/bp05-do-02-nested-frames-zdepth-departure.jpg` và `bp05-do-01-ots-glass-reflection-shoes.jpg` *(đối chiếu cả lỗi ảnh chụp studio lẫn da sần impasto; bảng `do/dont` đầy đủ tại [Channel/visual-references/README.md](../Channel/visual-references/README.md))*.
   - **Anchor đối chiếu duy nhất của tập phim:** **`Videos/<video>/assets/anchors/README.md`** (master sheets + bảng `4K` `boards/` đã cắt solo; **cấm** đối chiếu theo bộ `01..12*` cũ đã xóa).
   - Khóa nhân vật & trang phục theo từng cảnh: lấy trực tiếp từ `06_COMIC_PAGE_DIRECTION.md §1a–§1b` của tập đang làm (không nhớ mang máng).
 - **Lỗi đặc thù `AMN-16` phải soi kỹ (`DEF-1..DEF-8`):**
