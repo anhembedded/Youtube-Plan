@@ -19,11 +19,10 @@
 
 ## The 8 Real-World AI Image Pain Points
 
-### `DEF-1` · Identity, Age & Inter-Character Scale Drift
-- **Why AI fails:** Reference conditioning keeps basic likeness in front portraits, yet profile/3⁄4 turns, strong emotion, or crowding cause face morphing, age jumps (`±15–20` years), and inconsistent head-height ratios (teens shrunk like children beside adults, or adults scaled as giants).
+### `DEF-1` · Identity & Age Drift
+- **Why AI fails:** Reference conditioning keeps basic likeness in front portraits, yet profile/3⁄4 turns, strong emotion, or crowding cause face morphing and age jumps (`±15–20` years).
 - **What to inspect:**
   - Compare face structure, nose/brow/jaw, hairstyle, and signature marks directly against the locked identity anchor.
-  - Measure rough head-heights across characters standing on the same depth plane (`~7–7.5` heads adult; `~7` teen; heads near-equal unless perspective explains size).
   - Verify **beauty/prominence hierarchy**: background or secondary roles must not visually outshine the lead.
 - **Typical severity:** Wrong person / major age jump (`> 10` yr) = **`Critical` / `Major`**; subtle side-angle drift = **`Minor`**.
 
@@ -36,13 +35,13 @@
   - Micro-drift across cut neighbors: buttons/parting/earrings/collar side/sleeve length.
 - **Typical severity:** Formal anchor outfit in bed/kitchen/bath = **`Major`**; anachronistic modern object = **`Critical` / `Major`**; tiny button flip = **`Minor`**.
 
-### `DEF-3` · Hands, Grip & Anatomical Occlusion
-- **Why AI fails:** Simple solo portraits rarely fail modern models anymore, **but** diffusion models still lack a 3D physics/occlusion solver. **Complex interactions break constantly**: interlocking hands, shaking hands, tight grips around pens/cups/letters/handles, hands touching faces/collars, and small hands in wide/crowd shots.
+### `DEF-3` · Proportions, Anatomy, Hands & Pose
+- **Why AI fails:** Simple solo portraits rarely fail modern models anymore, **but** diffusion models still lack a 3D skeletal/occlusion solver. Scale drifts between characters, necks/torsos twist awkwardly, poses turn stiff/mannequin-like, and **complex hand interactions break constantly** (interlocking hands, tight grips around pens/cups/handles, hands touching faces, tiny hands in wide/crowd shots).
 - **What to inspect:**
-  - Count fingers & joints only after checking **grip physics**: do fingers actually wrap *around* the object or float/pass *through* it?
-  - Check interlocking hands, hugs, shoulders/wrists (merged fingers, reversed thumbs, extra wrist bends).
-  - Zoom into **small hands in medium/wide shots** (melted claws, mitten shapes) and feet/shoes touching the floor (floating heels, twisted ankles).
-- **Typical severity:** Broken focal hand/grip/extra limb = **`Major`**; tiny warped crowd hand far from focus = **`Minor`**.
+  - **Proportions & scale:** head-height ratio (`~7–7.5` heads adult; `~7` teen), shoulder width, torso-to-leg ratio, consistent head sizes on the same depth plane.
+  - **Pose & weight:** natural center of gravity, believable spine/neck turn, relaxed elbows/shoulders (no stiff catalog mannequin or impossible joint twist), feet grounded firmly on the floor.
+  - **Hands & grip:** check grip physics *before* counting fingers (do fingers wrap *around* the object or pass *through* it?); zoom into small hands in medium/wide shots (no claws/mittens).
+- **Typical severity:** Broken focal hand/grip, wrong limb/proportion, floating feet, or giant/tiny character scale = **`Major`**; tiny warped crowd hand far from focus = **`Minor`**.
 
 ### `DEF-4` · Lighting Direction, Shadow & Multi-Source Physics
 - **Why AI fails:** Models paint cinematic *mood* convincingly while violating optics — key light on the left with shadows falling left or straight down, unmotivated rim glow, or **multi-source confusion** (candle + window + neon producing flat, contradictory highlights with zero ambient occlusion).
@@ -60,31 +59,34 @@
 - **What to inspect:** match foreground head angle, hand position, outfit, prop placement, and background geometry directly against the reflected surface.
 - **Typical severity:** Missing/contradictory focal mirror reflection = **`Critical` / `Major`**; minor background window reflection blur = **`Minor`**.
 
-### `DEF-6` · Spatial Logic, Prop Permanence, Physics & Garbled Text
-- **Why AI fails:** Models lack object permanence and commonsense physics across a frame or sequence.
+### `DEF-6` · Physics (Hair, Cloth, Objects), Prop Permanence & Text
+- **Why AI fails:** Models lack 3D physics, gravity, wind-direction, and object permanence across a frame or sequence.
 - **What to inspect:**
+  - **Hair & cloth physics:** hair strands/ponytails/scarves/hems blowing in **one consistent wind direction** (not floating weirdly indoors or crossing through shoulders/collars); wet vs. dry hair clumping matches weather/bath state; no hair merging into dark backgrounds or morphing length/parting mid-scene.
   - **Prop permanence across cuts:** if a hat fell off, nobody is still wearing it; if a diary was handed over, it is not still on the old table.
   - **Paired-object symmetry:** left vs. right shoes matching color/style, matching earrings, matching eyeglasses frames, consistent door hinge/knob side.
-  - **Commonsense physics:** pouring liquids flowing upward/behind cups, smoke/rain/cloth blowing opposite directions, floating chairs, impossible staircases/doorways.
+  - **Object & fluid physics:** pouring liquids flowing cleanly, smoke/rain/cloth sharing one wind vector, resting objects grounded (no floating chairs/cups), believable staircases/doorways.
   - **Text/UI/watermark contamination:** gibberish signage, unintended words painted onto walls, baked-in subtitles, speech bubbles, logos, or watermarks (when the niche locks clean artwork).
-- **Typical severity:** Readable garbled text/logo/watermark, breached safety/withhold rule, or impossible focal physics = **`Critical`**; mismatched paired prop (e.g. shoe color) = **`Major`**.
+- **Typical severity:** Readable garbled text/logo/watermark, breached safety/withhold rule, or impossible focal physics = **`Critical`**; floating/clipping hair or mismatched paired prop (e.g. shoe color) = **`Major`**.
 
-### `DEF-7` · Storytelling Failure — Theater Blocking, Dead Eyelines & Literalism
+### `DEF-7` · Gaze, Interaction & Cinematic Staging (Camera · Occlusion · Depth · Eye Path)
 - **Why AI fails:** Without strict cinematic framing, generators produce pretty "stock" tableaus instead of film frames:
   - **Flat Stage Blocking:** `≥ 3` actors lined horizontally along the X-axis, eye-level camera perpendicular to a back wall, or **dollhouse cutaway** showing two rooms simultaneously.
-  - **Dead Eyelines / Posing *Near* Each Other:** characters look off-frame or at the camera instead of *at* each other, turning emotional dialogue into a posed group/wedding-album photo.
+  - **Dead Gaze & Fake Interaction:** characters pose *near* each other looking off-frame, past each other, or straight at the camera instead of connecting via real eyelines, turning emotional dialogue into a posed group/wedding-album photo.
+  - **Missing Depth / Occlusion / Eye Path:** no `FG / MG / BG` separation, no foreground framing/occlusion (shoulder, doorframe, pillar, glass), unclear `A → B → C` eye path.
   - **Emotional Over-Acting:** default melodramatic crying, wide-open screaming mouths, or stiff soap-opera poses where restraint/dry eyes were directed.
   - **Prompt Leakage / Literalism:** abstract concepts painted literally (e.g. a wall displaying the word *"STRESSED"*, floating metaphor icons, or drawing every noun mentioned in dialogue).
-- **What to inspect:** run the **mute test** — with zero captions/audio, can you tell *who holds power, what changed, and what is being hidden*? Check `FG / MG / BG + occlusion` depth, eye path (`A → B → C`), and eyeline lock.
-- **Typical severity:** Flat lineup/cutaway/catalog pose replacing directed cinematic blocking, or literalized prompt leakage = **`Major`** (or **`Critical`** if it spoils a withheld reveal/safety rule).
+- **What to inspect:** run the **mute test** — with zero captions/audio, can you tell *who holds power, what changed, and what is being hidden*? Verify camera Angle/POV, `FG / MG / BG + occlusion` depth, eye path (`A → B → C`), and real gaze/interaction lines.
+- **Typical severity:** Flat lineup/cutaway/catalog pose, broken gaze interaction, missing POV/occlusion/depth, or literalized prompt leakage = **`Major`** (or **`Critical`** if it spoils a withheld reveal/safety rule).
 
-### `DEF-8` · Surface Material, AI Sheen & Resolution Artifacts
-- **Why AI fails:** Painterly prompts over-apply impasto/brush noise onto human faces and hands (creating **crusty, stucco, aged-looking skin**), while beauty/lighting words push toward **glossy plastic/doll sheen** or **airbrushed AI symmetry**. Low-resolution crops stretched in post amplify coarse texture into obvious mud.
+### `DEF-8` · Style Consistency, Surface Material & Resolution Artifacts
+- **Why AI fails:** Across a sequence, models drift between painterly oil, semi-anime, photorealistic, or glossy AI sheen. Painterly prompts over-apply impasto/brush noise onto human faces and hands (creating **crusty, stucco, aged-looking skin**), while beauty words push toward **glossy plastic/doll face**. Low-resolution crops stretched in post amplify coarse texture into obvious mud.
 - **What to inspect:**
-  - Zoom to `100%` on **faces, neck, and hands**: verify surface texture matches the approved niche style reference (no crusty stucco, no waxy plastic sheen, no oversharpened halos).
+  - **Style lock vs. pilot/style ref:** compare palette temperature, brushwork density, edge softness, and realism level directly against the approved niche style reference.
+  - Zoom to `100%` on **faces, neck, and hands**: verify surface texture matches the approved niche style ref (no crusty stucco, no waxy plastic sheen, no oversharpened halos).
   - Verify actual pixel dimensions satisfy target display size after camera zoom (no heavy upscaling of tiny cropped sub-panels).
   - Check **zero unrequested color cast** (orange-tinted skin, crushed pure-black shadows losing form).
-- **Typical severity:** Crusty skin on lead / glossy doll face / low-res muddy focal frame = **`Major`** → **always `REGEN_3REF` (never patch via blur/filter in the video renderer)**.
+- **Typical severity:** Off-style drift, crusty skin on lead, glossy doll face, or low-res muddy focal frame = **`Major`** → **always `REGEN_3REF` (never patch via blur/filter in the video renderer)**.
 
 ---
 

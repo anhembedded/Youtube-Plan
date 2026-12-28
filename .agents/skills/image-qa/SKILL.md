@@ -32,15 +32,15 @@ flowchart TD
    - Open **every** image individually at full resolution (thumbnails hide hand, mirror, text, and skin-texture bugs).
    - Also inspect **character-grouped** and **costume-state-grouped** strips to catch slow drift across scenes (face morphing, button/jewelry switching, wardrobe creep).
    - *Context honesty:* state clearly that visual inspection uses an image tool, not human taste — Owner visual approval remains final for style lock.
-3. **Run the `8`-class defect audit** ([ai-image-defect-taxonomy.md](references/ai-image-defect-taxonomy.md)):
-   - **`DEF-1` Identity, Age & Scale** — face vs. anchor, relative head-height scale, age drift, secondary roles outshining lead.
-   - **`DEF-2` Costume, Era & Body State** — anchor outfit leaking into home/sleep/kitchen/travel, mid-scene drift, fresh hair/makeup after rain/bath/sleep.
-   - **`DEF-3` Hands, Grip & Anatomy** — interlocking hands, object grips, occluded fingers, small hands in wide/crowd shots, extra/missing limbs.
+3. **Run the `8`-class defect audit** ([ai-image-defect-taxonomy.md](references/ai-image-defect-taxonomy.md)) covering every real-world AI failure factor:
+   - **`DEF-1` Identity & Age** — face vs. anchor, age drift, secondary roles outshining lead.
+   - **`DEF-2` Costume & Body-State Continuity** — anchor outfit leaking into home/sleep/kitchen/travel, mid-scene drift, fresh hair/makeup after rain/bath/sleep.
+   - **`DEF-3` Proportions, Anatomy, Hands & Pose** — head-height scale (`~7–7.5` adult / `~7` teen), limb/torso/neck proportions, stiff/impossible poses, interlocking hands, object grips, occluded fingers, tiny crowd hands, floating feet.
    - **`DEF-4` Lighting & Shadow Physics** — key light vs. cast shadow direction, multi-source confusion, flat equal lighting erasing mood.
    - **`DEF-5` Mirrors, Glass & Reflections** — *vampire effect* (missing reflection), wrong reflected room/angle/pose, independent duplicate subject in glass.
-   - **`DEF-6` Spatial Logic, Props & Text** — vanished/duplicated props, mismatched paired items (left vs. right shoe/earring), impossible liquid/gravity, garbled text/UI/watermarks/logos.
-   - **`DEF-7` Staging, Eyeline & Storytelling** — flat X-axis stage lineup (`≥ 3` actors), dollhouse cutaway, characters posing *near* rather than looking *at* each other, album/catalog pose, literalized prompt words painted on walls, unprompted crying.
-   - **`DEF-8` Surface Material & Resolution** — crusty/rough impasto skin, glossy/plastic doll face, AI sheen, low-res crop upscale exposing coarse texture.
+   - **`DEF-6` Physics (Hair, Cloth, Objects), Props & Text** — unnatural/floating hair or wind mismatch, wet vs. dry hair/cloth, vanished/duplicated props, mismatched paired items (left vs. right shoe/earring), impossible liquid/gravity, garbled text/UI/watermarks/logos.
+   - **`DEF-7` Gaze, Interaction & Cinematic Staging** — camera angle/POV, Z-depth & occlusion, eye path (`A → B → C`), flat X-axis lineup (`≥ 3` actors), dollhouse cutaway, characters posing *near* rather than looking *at* each other, album/catalog pose, literalized prompt words, unprompted crying.
+   - **`DEF-8` Style Consistency & Surface Material** — drift from niche style ref (palette, brushwork, realism level), crusty/rough impasto skin, glossy/plastic doll face, AI sheen, low-res crop upscale exposing coarse texture.
 4. **Assign severity + exact fix route (never vague "looks off"):**
    - **`Critical`:** wrong character/age/era, broken withhold/safety rule, garbled text/watermark/logo, impossible prop/mirror contradiction in focal zone, unapproved copyrighted likeness. → **Block timeline use.**
    - **`Major`:** leaked anchor outfit, broken hand grip on focal object, crusty skin on lead, flat stage blocking where cinematic staging was locked, mismatched paired props, direction-breaking shadow error. → **Must fix before batch pass.**
