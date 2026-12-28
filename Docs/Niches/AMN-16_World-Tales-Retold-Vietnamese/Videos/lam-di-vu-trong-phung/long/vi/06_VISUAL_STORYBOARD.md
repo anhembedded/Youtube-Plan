@@ -1,10 +1,10 @@
 # 06 — Visual Storyboard · *Làm Đĩ* (`AMN-16`, bản dài `16:9`)
 
 > **Đồng bộ 1:1 với bản khóa `2026-12-27`:**
-> - Kịch bản gốc: [05_SCRIPT.md](05_SCRIPT.md) (`21` cảnh `SC-01..SC-20` gồm `SC-03.01 Nhà nứt` + `Epilogue 43,1 s`, **`789` `T-ID`**, **`117` block `[HÌNH/ÂM]`**).
-> - Hồ sơ giọng đọc: [05b_VOICE_PRODUCTION.md](05b_VOICE_PRODUCTION.md) (`13` vai `K2`, `789` câu, `stability=0.50`, `NGƯỜI DẪN 90%`).
+> - Kịch bản gốc: [05_SCRIPT.md](05_SCRIPT.md) (`21` cảnh `SC-01..SC-20` gồm `SC-03.01 Nhà nứt` + `Epilogue 60,0 s`, **`785` `T-ID`**, **`117` block `[HÌNH/ÂM]`**).
+> - Hồ sơ giọng đọc: [05b_VOICE_PRODUCTION.md](05b_VOICE_PRODUCTION.md) (`13` vai `K2`, `785` câu, `stability=0.50`, `NGƯỜI DẪN 90%`).
 > - Đạo diễn khung hình (**nguồn sự thật duy nhất cho keyframes, packet & camera job**): [06_COMIC_PAGE_DIRECTION.md](06_COMIC_PAGE_DIRECTION.md) (**`166` keyframes chính + `10` mốc Epilogue**).
-> - Thiết kế âm thanh: [06b_AUDIO_DESIGN.md](06b_AUDIO_DESIGN.md) (`4` lớp + `AV Matrix` từng cảnh + kho `BGM/SFX` thật + `Epilogue` `BGM-38`/`SFX-80..85`).
+> - Thiết kế âm thanh: [06b_AUDIO_DESIGN.md](06b_AUDIO_DESIGN.md) (`4` lớp + `AV Matrix` từng cảnh + kho `BGM/SFX` thật + `Epilogue` `BGM-39`/`SFX-80..85`).
 >
 > *Bản `2026-12-23` cũ (`64` cảnh / `236` câu / `157` panel giấy kem) đã được thay thế hoàn toàn.*
 
@@ -13,16 +13,16 @@
 - **Treatment mặc định:** **Cinematic Full-Bleed `16:9`** (tranh sơn dầu toàn khung, da/tay mịn matte, impasto chỉ vải/gỗ/nền; không viền giấy kem, không dải phụ đề đáy — phụ đề là overlay hậu kỳ). Chuẩn canonical duy nhất: tài liệu `cinematic-presentation.md` (`VP-906`, **`§2.1` 7 trụ điện ảnh & Anti-Stage Gate**, khóa `2026-12-28`), bảng đối chiếu **`BP-05`** ([visual-references/README.md](../../../../Channel/visual-references/README.md)), và [RETRO-IMAGE-DIRECTION.md](RETRO-IMAGE-DIRECTION.md). **Anti-Stage Gate:** cấm dàn hàng ngang `≥ 3` người cùng trục X, cấm nhà cắt đôi kiểu hộp búp bê (*cutaway*), cấm sáng phẳng đều mất chia phe; mọi khung `KF`/`END` ghi kèm gợi ý `POV/BP-05` đồng bộ 1:1 với [06_COMIC_PAGE_DIRECTION.md](06_COMIC_PAGE_DIRECTION.md).
 - **Production Approach theo cảnh/shot:**
   - **`A` (Complete Artwork — mặc định):** `16:9` full-bleed trọn khung; Vidkit chỉ chạy camera job (`establishing-push`, `profile-drift`, `quiet-hold`, `pull-back`, `memory-pull`, `macro-push` chỉ vật chứng) + grade địa điểm + grain `≤ 0.015`.
-  - **`B` (+ Dynamic Overlay):** dùng riêng cho màn đen tựa **`LÀM ĐĨ`** (`SC-01-KF02`), chú thích **`ÔNG PHÁN (1930s)`** (`SC-02-KF05`), dòng ghi nguồn cuối **`SC-20-KF05`**, và chữ serif nghiêng góc dưới trái của **`Epilogue` (`43,1 s`)**.
+  - **`B` (+ Dynamic Overlay):** dùng riêng cho màn đen tựa **`LÀM ĐĨ`** (`SC-01-KF02`), chú thích **`ÔNG PHÁN (1930s)`** (`SC-02-KF05`), dòng ghi nguồn cuối **`SC-20-KF05`**, và chữ serif nghiêng góc dưới trái của **`Epilogue` (`60,0 s`)**.
   - **`C` (Layered / Hero 2.5D):** **chỉ áp dụng có chọn lọc** cho `5` chân dung Epilogue (tách nền bối cảnh thời kỳ + 2 lớp parallax ngược hướng + tiền cảnh mờ) và các hero shot được duyệt mask/halo riêng trước build (`~8` hero shot, báo rõ số giây thật khi audit timeline).
 - **Visual Purpose chuẩn:** `HOOK` · `ESTABLISH` · `CHARACTER` · `TURN` · `EVIDENCE` · `WITHHOLD` · `COUNTERPOINT` · `PAYOFF` · `BOOKEND`.
 - **Kiểm soát asset:** ảnh nhị phân lưu theo bundle/Drive dự án (không commit ảnh nhị phân nặng vào repo); mọi `KF` đánh dấu `planned / assemble` cho tới khi kiểm khớp manifest MD5 trên máy dựng. Thời lượng có `*` là ước lượng tạm, sẽ retime chính xác theo `durations.json` thật.
 
-## 1. Bảng ánh xạ tổng thể (`21` cảnh + `Epilogue` · `789` `T-ID` ↔ `166` KF ↔ `06b` Cue)
+## 1. Bảng ánh xạ tổng thể (`21` cảnh + `Epilogue` · `785` `T-ID` ↔ `166` KF ↔ `06b` Cue)
 
 | Cảnh | Dải `T-ID` | Câu | Dải `KF` (`06_COMIC_PAGE_DIRECTION`) | Số KF | Mã âm thanh (`06b`) | BGM chính | Approach |
 | :--- | :--- | ---: | :--- | ---: | :--- | :--- | :--- |
-| `SC-01` | `T001–T012.01` | 39 | `SC-01-KF01..SC-01-KF12` | **12** | `ASC-01-*` | `BGM-35` | A + B (chữ overlay sạch) |
+| `SC-01` | `T001–T012` | 35 | `SC-01-KF01..SC-01-KF12` | **12** | `ASC-01-*` | `BGM-35` | A + B (chữ overlay sạch) |
 | `SC-02` | `T012.902–T025.02` | 29 | `SC-02-KF01..SC-02-KF10` | **10** | `ASC-02-*` | `BGM-36` | A + B (chữ overlay sạch) |
 | `SC-03` | `T025.902–T035.03` | 26 | `SC-03-KF01..SC-03-KF08` | **8** | `ASC-03-*` | `BGM-37` | A |
 | `SC-03.01` | `T035.902–T042` | 15 | `SC-03_01-KF01..SC-03_01-KF06` | **6** | `ASC-03_01-*` | `BGM-37` | A |
@@ -42,13 +42,13 @@
 | `SC-17` | `T320–T327.01` | 12 | `SC-17-KF01..SC-17-KF04` | **4** | `ASC-17-*` | *(tắt nhạc)* | A |
 | `SC-18` | `T332.901–T335.02` | 11 | `SC-18-KF01..SC-18-KF04` | **4** | `ASC-18-*` | *(tắt nhạc)* | A |
 | `SC-19` | `T340–T343.15.901` | 16 | `SC-19-KF01..SC-19-KF05` | **5** | `ASC-19-*` | `BGM-45` | A |
-| `SC-20` | `T346–T348.02` | 12 | `SC-20-KF01..SC-20-KF05` | **5** | `ASC-20-*` | `BGM-45`, `BGM-38` | A + B (chữ overlay sạch) |
-| **`EPILOGUE`** | *(không lời)* | 0 | `END-01..END-10` | **10** | `A_END-*` | `BGM-38` (`43,1 s`) | **C** (5 chân dung parallax) + **B** (chữ) |
-| **TỔNG** | **`789` `T-ID`** | **789** | **`166` KF + `10` END** | **166+10** | **100% có mã `06b`** | — | **100% map 1:1** |
+| `SC-20` | `T346–T348.02` | 12 | `SC-20-KF01..SC-20-KF05` | **5** | `ASC-20-*` | `BGM-45`, `BGM-39` | A + B (chữ overlay sạch) |
+| **`EPILOGUE`** | *(không lời)* | 0 | `END-01..END-10` | **10** | `A_END-*` | `BGM-39` (`60,0 s`) | **C** (5 chân dung parallax) + **B** (chữ) |
+| **TỔNG** | **`785` `T-ID`** | **785** | **`166` KF + `10` END** | **166+10** | **100% có mã `06b`** | — | **100% map 1:1** |
 
 ## 2. Chi tiết Storyboard từng cảnh (`SC-01..SC-20`)
 
-### `SC-01` — Mở khung — gặp lại (`T001–T012.01` · `39` câu · `12` KF)
+### `SC-01` — Mở khung — gặp lại (`T001–T012` · `35` câu · `12` KF)
 
 | Shot / KF | Neo `T-ID` | Giữ | Purpose | Approach | Camera / Focal / Transition · `POV/BP-05` | Nội dung & Ý đồ (`06_COMIC_PAGE_DIRECTION`) | Cue `06b` |
 | :--- | :--- | :--- | :--- | :---: | :--- | :--- | :--- |
@@ -63,7 +63,7 @@
 | `SC-01-KF09` | `T010.01` | 4 s | `TURN` | `A` | **MS** · `profile-drift` · neo: Rèm cửa lay & mũ dưới sàn · *dissolve 0.45s* · *POV/BP-05: góc trung chéo qua bàn rượu nhìn sâu vào tấm rèm lụa đang khép · FG: mép ly rượu/cạnh bàn mờ* | Cô không đáp ngay. Nụ cười tắt dần. Cô quay vào trong, bóng áo dài đỏ khuất sau rèm cửa; chỉ còn Quý đứng giữa phòng và chiếc mũ nằm dưới sàn **Đạo diễn:** Bóng áo dài khuất sau rèm, khun... | `ASC-01-09` |
 | `SC-01-KF10` | `T011.901` | 4 s | `TURN` | `A` | **MS** · `profile-drift` · neo: Tay Huyền rời bìa nhật ký · *dissolve 0.35s* · *POV/BP-05: góc cao chéo 35° qua vai Tôi nhìn xuống mặt bàn và tay Huyền · FG: cạnh vai Tôi/cốc rượu mờ* | Cô trở ra, ngồi xuống chiếc ghế trống, đặt cuốn nhật ký sờn gáy lên bàn trước mặt người kể. Tay cô rời bìa sách rất chậm. Quý vẫn đứng, nhìn cuốn nhật ký rồi nhìn cô **Đạo diễn:** Vật chứ... | `ASC-01-10` |
 | `SC-01-KF11` | `T011.01` | 3 s | `TURN` | `A` | **MS** · `quiet-hold` · neo: Ánh nhìn Huyền qua quyển vở · *dissolve 0.35s* · *POV/BP-05: góc trung thấp chéo qua gáy quyển vở trên bàn nhìn thẳng lên hai điểm mắt lệch · FG: gáy vở sờn & ly rượu phản sáng mờ* | Huyền nhìn thẳng vào người kể, rồi quay sang Quý. Không ai trả lời. Cuốn nhật ký nằm giữa bàn, dưới ánh đèn đỏ **Đạo diễn:** Ba điểm mắt tạo tam giác tĩnh; không ai cử động, để ánh đèn đỏ... | `ASC-01-11` |
-| `SC-01-KF12` | `T012` | 4 s | `EVIDENCE` | `A` | **CU** · `macro-push` · neo: Sợi chỉ gáy & trang đầu · *dissolve 0.55s (J-cut trống trường)* · *POV/BP-05: góc cận cao chéo ngay trên bàn tay Tôi mở trang vở cũ · FG: sợi chỉ buộc gáy & mép bìa sờn* | Cận bìa nhật ký sờn, sợi chỉ buộc gáy và bàn tay người kể mở trang đầu. Màu sắc trở lại theo tiếng lật trang vở; trang giấy trắng hòa thành sân trường, tiếng trống trường vào J-cut ... | `ASC-01-12` |
+| `SC-01-KF12` | `T012` | 4 s | `EVIDENCE` | `A` | **CU** · `macro-push` · neo: Sợi chỉ gáy & trang đầu · *dissolve 0.55s (J-cut trống trường; crossfade không xếp chồng sang `SC-02-KF01`)* · *POV/BP-05: góc cận cao chéo ngay trên bàn tay Tôi mở trang vở cũ · FG: sợi chỉ buộc gáy & mép bìa sờn* | Cận bìa nhật ký sờn, sợi chỉ buộc gáy và bàn tay người kể mở trang đầu. Trang giấy trắng **crossfade chồng lấp** sang sân trường `SC-02-KF01` (không cộng dồn `1,40 s` nghỉ sau `T012` + `4 s` giữ `SC-01` + `4 s` mở `SC-02` thành dead air; trùng J-cut trống trường). | `ASC-01-12` |
 
 ### `SC-02` — Câu hỏi không ai trả lời (`T012.902–T025.02` · `29` câu · `10` KF)
 
@@ -319,22 +319,22 @@
 | `SC-20-KF04` | `T347.04` | 5 s* | `PAYOFF` | `A` | **WS** · `pull-back` · neo: Phố bình minh rộng dần, không ai phán xét · *dissolve 0.55s* · *POV/BP-05: góc rộng cao lùi chậm qua tầng mái ngói cổ và dòng người sớm · FG: góc mái ngói/cành cây buổi sớm mờ* | [+] Máy lùi chậm qua mái nhà cổ và người qua đường sớm; câu hỏi mở để lại trên khoảng không thoáng. | `ASC-20-04` |
 | `SC-20-KF05` | `T348.02` | 4,5 s* | `BOOKEND` | `B` | **MS** · `quiet-hold` · neo: Màn tối dịu ghi nguồn / chờ Epilogue · *crossfade 0.8s → Epilogue* · *POV/BP-05: góc trung thấp gần như tĩnh trên mảng tối dịu sạch *(approach B — chữ bookend & nguồn)* · FG: không vật cản che chữ* | [+] Giữ khung sạch tĩnh đọc câu bookend `T348.01` và ghi nguồn `T348.02`; **không đặt thẻ credits cũ `UI-922` ở đây**. | `ASC-20-05` |
 
-## 3. Storyboard Đoạn kết (`Epilogue`, `43,1 s` — Lật ngược một khuôn mặt)
+## 3. Storyboard Đoạn kết (`Epilogue`, `60,0 s` — khớp `BGM-39` — Lật ngược một khuôn mặt)
 
 | Shot | Mốc | Purpose | Approach | Hình ảnh & Căn landmark | Camera / Chuyển cảnh · `POV/BP-05` | Chữ trên hình (nguyên văn) | Cue `06b` |
 | :--- | :--- | :--- | :---: | :--- | :--- | :--- | :--- |
-| `END-01` | `0,0–6,0s` | `BOOKEND` | `C+B` | **Hiện tại.** Huyền áo sẫm ôm nhật ký, nền phố bình minh, bụi sáng | `ending-hold` neo mắt; `crossfade 0,8s` từ `SC-20` · *POV/BP-05: cận trung 3/4 hơi thấp (`Hero 2.5D` 2 lớp parallax) neo đường mắt trên nền phố sáng · FG: bụi sáng rất nhẹ rìa thấp* | `HIỆN TẠI` / “Cuốn nhật ký còn ở đây.” | `A_END-01` |
-| `END-02` | `6,0–7,5s` | `EVIDENCE` | `A` | Insert: tay đóng cuốn nhật ký | Pan chậm, `dissolve 0,55s` hai đầu · *POV/BP-05: cận cao chéo (macro vật chứng) sát hai bàn tay trên mặt bàn gỗ · FG: cạnh bìa vở sờn mờ* | — | `A_END-02` |
-| `END-03` | `7,5–13,5s` | `TURN` | `C+B` | **Phố đèn đỏ.** Cận áo đỏ, phố đèn lồng, bokeh đỏ, sáng nhấp nháy | Pull-back neo mắt · *POV/BP-05: cận 3/4 chéo hơi cao (`Hero 2.5D` parallax ngược) trên nền đèn lồng phố đêm · FG: bokeh đèn đỏ mềm rìa khung (không che mắt)* | `PHỐ ĐÈN ĐỎ` / “Tên thật nằm trong sổ nợ.” | `A_END-03` |
-| `END-04` | `13,5–15,0s` | `EVIDENCE` | `A` | Insert: sổ nợ | Pan ngược hướng `END-02` · *POV/BP-05: cận cao chéo (macro vật chứng) ngược hướng pan với `END-02` · FG: mép bàn gỗ sẫm mờ* | — | `A_END-04` |
-| `END-05` | `15,0–21,0s` | `TURN` | `C+B` | **Lấy chồng.** Áo gấm đỏ rượu, dây chuyền vàng, cổng cưới, bokeh nến | Push-in chậm, flicker nến nhẹ · *POV/BP-05: cận 3/4 chéo ngang vai (`Hero 2.5D` parallax) trước cổng cưới xa mờ · FG: bokeh nến vàng ấm mềm rìa ngoài* | `LẤY CHỒNG` / “Đám cưới không chú rể.” | `A_END-05` |
-| `END-06` | `21,0–22,5s` | `EVIDENCE` | `A` | Insert: nhẫn cưới cạnh hoa héo | Tĩnh, zoom rất chậm (`≤ 1.04`) · *POV/BP-05: cận chéo (macro vật chứng) tĩnh lặng sát mặt bàn gỗ tối · FG: cánh hoa cưới héo rủ mờ* | — | `A_END-06` |
-| `END-07` | `22,5–28,5s` | `TURN` | `C+B` | **Tân thời.** Áo hồng, nền phố mưa/quán, bokeh quán | Pull-back chậm · *POV/BP-05: cận 3/4 chéo hơi cao (`Hero 2.5D` parallax) qua kính quán mưa mờ · FG: bokeh đèn quán vàng hồng mờ rìa thấp* | `TÂN THỜI` / “Người chịu nghe đã đến.” | `A_END-07` |
-| `END-08` | `28,5–30,0s` | `EVIDENCE` | `A` | Insert: tay vịn ghế | Pan chậm · *POV/BP-05: cận chéo (macro vật chứng) sát tay vịn ghế gỗ bóng · FG: cạnh mép bàn quán mờ* | — | `A_END-08` |
-| `END-09` | `30,0–37,5s` | `PAYOFF` | `C+B` | **Áo trắng.** Học trò ôm sách, sân trường nắng, vệt nắng lá (lâu nhất) | Push-in chậm nhất (`≤ 1.05`) · *POV/BP-05: cận 3/4 chéo hơi thấp (`Hero 2.5D` parallax, lâu nhất `7,5s`) dưới nắng lá sân trường · FG: vệt nắng lá mờ rìa trên* | `ÁO TRẮNG` / “Câu hỏi mẹ không trả lời.” | `A_END-09` |
-| `END-10` | `37,5–43,1s` | `BOOKEND` | `B` | Fade đen `1,4s` (`37,5–38,9s`) → màn đen tĩnh (`38,9–43,1s`) | Tĩnh tuyệt đối · *POV/BP-05: fade-black tĩnh (`END-10a` rút sáng → `END-10b` nền đen tuyệt đối chữ trắng ngà mảnh)* | “Đừng kết tội em khi chưa đọc hết.” → `LÀM ĐĨ · Vũ Trọng Phụng · 1936–1939` | `A_END-10` *(im `1 s` trước chữ)* |
+| `END-01` | `0,0–8,0s` | `BOOKEND` | `C+B` | **Hiện tại.** Huyền áo sẫm ôm nhật ký, nền phố bình minh, bụi sáng | `ending-hold` neo mắt; `crossfade 0,8s` từ `SC-20` · *POV/BP-05: cận trung 3/4 hơi thấp (`Hero 2.5D` 2 lớp parallax) neo đường mắt trên nền phố sáng · FG: bụi sáng rất nhẹ rìa thấp* | `HIỆN TẠI` / “Cuốn nhật ký còn ở đây.” | `A_END-01` |
+| `END-02` | `8,0–10,0s` | `EVIDENCE` | `A` | Insert: tay đóng cuốn nhật ký | Pan chậm, `dissolve 0,55s` hai đầu · *POV/BP-05: cận cao chéo (macro vật chứng) sát hai bàn tay trên mặt bàn gỗ · FG: cạnh bìa vở sờn mờ* | — | `A_END-02` |
+| `END-03` | `10,0–18,0s` | `TURN` | `C+B` | **Phố đèn đỏ.** Cận áo đỏ, phố đèn lồng, bokeh đỏ, sáng nhấp nháy | Pull-back neo mắt · *POV/BP-05: cận 3/4 chéo hơi cao (`Hero 2.5D` parallax ngược) trên nền đèn lồng phố đêm · FG: bokeh đèn đỏ mềm rìa khung (không che mắt)* | `PHỐ ĐÈN ĐỎ` / “Tên thật nằm trong sổ nợ.” | `A_END-03` |
+| `END-04` | `18,0–20,0s` | `EVIDENCE` | `A` | Insert: sổ nợ | Pan ngược hướng `END-02` · *POV/BP-05: cận cao chéo (macro vật chứng) ngược hướng pan với `END-02` · FG: mép bàn gỗ sẫm mờ* | — | `A_END-04` |
+| `END-05` | `20,0–28,0s` | `TURN` | `C+B` | **Lấy chồng.** Áo gấm đỏ rượu, dây chuyền vàng, cổng cưới, bokeh nến | Push-in chậm, flicker nến nhẹ · *POV/BP-05: cận 3/4 chéo ngang vai (`Hero 2.5D` parallax) trước cổng cưới xa mờ · FG: bokeh nến vàng ấm mềm rìa ngoài* | `LẤY CHỒNG` / “Đám cưới không chú rể.” | `A_END-05` |
+| `END-06` | `28,0–30,0s` | `EVIDENCE` | `A` | Insert: nhẫn cưới cạnh hoa héo | Tĩnh, zoom rất chậm (`≤ 1.04`) · *POV/BP-05: cận chéo (macro vật chứng) tĩnh lặng sát mặt bàn gỗ tối · FG: cánh hoa cưới héo rủ mờ* | — | `A_END-06` |
+| `END-07` | `30,0–37,0s` | `TURN` | `C+B` | **Tân thời.** Áo hồng, nền phố mưa/quán, bokeh quán | Pull-back chậm · *POV/BP-05: cận 3/4 chéo hơi cao (`Hero 2.5D` parallax) qua kính quán mưa mờ · FG: bokeh đèn quán vàng hồng mờ rìa thấp* | `TÂN THỜI` / “Người chịu nghe đã đến.” | `A_END-07` |
+| `END-08` | `37,0–38,5s` | `EVIDENCE` | `A` | Insert: tay vịn ghế | Pan chậm · *POV/BP-05: cận chéo (macro vật chứng) sát tay vịn ghế gỗ bóng · FG: cạnh mép bàn quán mờ* | — | `A_END-08` |
+| `END-09` | `38,5–48,5s` | `PAYOFF` | `C+B` | **Áo trắng.** Học trò ôm sách, sân trường nắng, vệt nắng lá (lâu nhất) | Push-in chậm nhất (`≤ 1.05`) · *POV/BP-05: cận 3/4 chéo hơi thấp (`Hero 2.5D` parallax, lâu nhất `10,0s`) dưới nắng lá sân trường · FG: vệt nắng lá mờ rìa trên* | `ÁO TRẮNG` / “Câu hỏi mẹ không trả lời.” | `A_END-09` |
+| `END-10` | `48,5–60,0s` | `BOOKEND` | `B` | Fade đen `1,5s` (`48,5–50,0s`) → màn đen tĩnh (`50,0–60,0s`) | Tĩnh tuyệt đối · *POV/BP-05: fade-black tĩnh (`END-10a` rút sáng → `END-10b` nền đen tuyệt đối chữ trắng ngà mảnh)* | “Đừng kết tội em khi chưa đọc hết.” → `LÀM ĐĨ · Vũ Trọng Phụng · 1936–1939` | `A_END-10` *(im `1 s` trước chữ)* |
 
 ## 4. Tự kiểm chứng & Bước tiếp theo
 
-- **Khớp 100% chuỗi tài liệu (`2026-12-28` — đã khóa `BP-05` & đồng bộ hook `SC-01` mới):** `21/21` cảnh + `Epilogue` · `789/789` `T-ID` (`SC-01`: `39` câu, chờ gen lại `5` WAV hook) · `166` `KF` + `10` `END` (tất cả có gợi ý `POV/BP-05` khớp 1:1 với [06_COMIC_PAGE_DIRECTION.md](06_COMIC_PAGE_DIRECTION.md) và [BP-05](../../../../Channel/visual-references/README.md)) · toàn bộ mã cue `A<sc>-nn` liên kết 1:1 tới [06b_AUDIO_DESIGN.md](06b_AUDIO_DESIGN.md).
+- **Khớp 100% chuỗi tài liệu (`2026-12-28` — đã khóa `BP-05` & đồng bộ hook `SC-01` mới):** `21/21` cảnh + `Epilogue` · `785/785` `T-ID` (`SC-01`: `35` câu, đã lược `4` câu kết cũ, chờ gen lại `5` WAV hook) · `166` `KF` + `10` `END` (tất cả có gợi ý `POV/BP-05` khớp 1:1 với [06_COMIC_PAGE_DIRECTION.md](06_COMIC_PAGE_DIRECTION.md) và [BP-05](../../../../Channel/visual-references/README.md)) · toàn bộ mã cue `A<sc>-nn` liên kết 1:1 tới [06b_AUDIO_DESIGN.md](06b_AUDIO_DESIGN.md).
 - **Việc cần làm sau khi đủ asset & giọng:** (1) Retime theo `durations.json` thật; (2) Render preview khung từng `KF` & trang review HTML; (3) Chạy Timeline Realization Audit (`cinematic-presentation.md §8`) trước khi build bản preview dài.

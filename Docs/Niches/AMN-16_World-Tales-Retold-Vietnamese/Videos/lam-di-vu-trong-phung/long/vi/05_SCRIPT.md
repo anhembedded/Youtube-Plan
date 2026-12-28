@@ -122,15 +122,6 @@
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 4 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Cận bìa nhật ký sờn, sợi chỉ buộc gáy và bàn tay người kể mở trang đầu. Màu sắc trở lại theo tiếng lật trang vở; trang giấy trắng hòa thành sân trường, tiếng trống trường vào J-cut | AMB: room tone phòng đèn đỏ chuyển sang sân trường, ve kêu, học trò xa | FOLEY: bìa sách mở, trang giấy lật, trống trường gõ xa]
 
-- **T012.005 · NGƯỜI DẪN · [Lưu ý chuyển thể] · nghỉ 0,85 s**
-  > Trước khi mở trang đầu, xin nói rõ một điều. Đây là *Làm đĩ* của Vũ Trọng Phụng, nhưng không phải bản đọc nguyên văn.
-- **T012.006 · NGƯỜI DẪN · [Lưu ý chuyển thể] · nghỉ 0,85 s**
-  > Chúng tôi biên tập lại, sáng tạo thêm lời thoại và chi tiết. Và người kể sẽ bình luận thẳng, không giấu quan điểm.
-- **T012.007 · NGƯỜI DẪN · [Lưu ý chuyển thể] · nghỉ 0,85 s**
-  > Một góc nhìn riêng, sắc và lạnh. Nghe hết rồi, có khi bạn sẽ phải nhìn lại chính sự phán xét của mình.
-- **T012.01 · NGƯỜI DẪN · nghỉ 0,65 s**
-  > Vậy thì đừng đọc từ đoạn giữa nữa. Lật lại trang đầu tiên — Huyền của những năm áo dài trắng đi học.
-
 ---
 
 ## Cảnh 02 — Câu hỏi không ai trả lời
@@ -2041,8 +2032,8 @@
 
 ## Đoạn kết (Epilogue) — Lật ngược một khuôn mặt `[HÌNH/ÂM — KHÔNG ĐỌC]`
 
-> Đoạn kết **không có lời thoại mới**, không thêm tình tiết ngoài tác phẩm (`0` credit TTS, không đưa vào `05b_VOICE_PRODUCTION.md`). Nó bắt đầu ngay sau câu ghi nguồn **`T348.02` của Cảnh 20 (*Bình minh*)** và thay thẻ credits hình cũ (`UI-922`): credits chỉ xuất hiện một lần, ở màn đen cuối đoạn kết. Thời lượng **`43,1` giây**.
-> Nhạc/SFX đã có sẵn trong kho: **`BGM-38`** (`45,02 s` cắt còn `43,1 s`, motif `A–F–D–E`) + **`SFX-80..85`** (`Docs/Resources/Audio/`). Đặc tả dựng đầy đủ: `produce/VP-905_vi/ENDING.md`.
+> Đoạn kết **không có lời thoại mới**, không thêm tình tiết ngoài tác phẩm (`0` credit TTS, không đưa vào `05b_VOICE_PRODUCTION.md`). Nó bắt đầu ngay sau câu ghi nguồn **`T348.02` của Cảnh 20 (*Bình minh*)** và thay thẻ credits hình cũ (`UI-922`): credits chỉ xuất hiện một lần, ở màn đen cuối đoạn kết. Thời lượng **`60,0` giây** *(đồng bộ khóa `2026-12-24` — thay bản cũ `43,1 s / BGM-38`)*.
+> Nhạc/SFX đã có sẵn trong kho: **`BGM-39`** (`BGM-39_hanoi-1930-timelapse-memory-ending.mp3`, `60,03 s` — giây `50,0 s` chuyển sang thẻ đen *“Đừng kết tội em khi chưa đọc hết.”*, `50–60 s` thả nốt treo rơi vào lặng) + **`SFX-80..85`** (`Docs/Resources/Audio/`). *(`BGM-38` `45,02 s` giữ làm dự phòng cũ.)* Đặc tả dựng đầy đủ: `produce/VP-905_vi/ENDING.md`.
 
 ### Ý đồ đạo diễn
 
@@ -2054,23 +2045,23 @@ Ba khóa hình ảnh, sai một khóa là đoạn kết hỏng:
 2. **Căn đồng bộ vị trí nhân vật.** Năm chân dung gốc có góc đứng và tỉ lệ đầu lệch nhau (khung hiện tại mặt nhỏ hơn hẳn). Khi dựng phải căn theo landmark mắt/cằm/đỉnh đầu về cùng một đường mắt, cùng chiều cao đầu, cùng tâm mặt trong khung; chuyển động push-in/pull-back neo tại điểm mắt để mặt không nhảy vị trí hay kích thước khi dissolve. Chỉ crop/scale/align ảnh gốc — không gen lại mặt, vì giá trị của bộ chân dung này là dấu vết thời gian tự nhiên trên khuôn mặt.
 3. **Chữ ít và đúng nguyên văn.** Mỗi giai đoạn chỉ một tiêu đề + một câu, chữ serif nghiêng mảnh ở vùng tối góc dưới trái, hiện mờ dần, không plate, không khung viền, không che mặt. Chữ không giải thích cảm xúc; nó gọi tên vật chứng của chặng đời đó rồi để hình tự nói.
 
-Nhạc (`BGM-38`) là motif bốn nốt **A–F–D–E** không giải quyết, lớp nhạc rút dần theo chiều lật ngược: hiện tại piano/cello/pad trầm, phố đèn đỏ thêm reed jazz xa + brush pulse bồn chồn, lấy chồng dây đàn, tân thời pulse piano nhanh dần, áo trắng chỉ còn piano + chuông trường, treo nốt E rồi **cắt im lặng** trước câu chữ cuối. Cái bồn chồn nằm ở hợp âm treo và khoảng lặng, không nằm ở nhạc to.
+Nhạc (**`BGM-39`**, ~122 BPM, D minor, `60,03 s`) mở bằng felt-piano arpeggio dồn dập kiểu quay ngược ký ức (`0–15 s`) → cello pulse (`15 s`) → violin/viola dâng trào tiếc nuối (`30–47 s`) → thả nốt treo rơi vào lặng (`50–60 s`), khớp đúng điểm chuyển **`50,0 s`** sang thẻ đen cuối. Cái bồn chồn nằm ở nhịp quay ngược, hợp âm treo và khoảng lặng, không nằm ở nhạc to.
 
-### Bảng dựng từng giai đoạn (`43,1` giây)
+### Bảng dựng từng giai đoạn (`60,0` giây — khớp `BGM-39`)
 
 | Mốc | Hình ảnh | Camera / chuyển cảnh | Chữ trên hình (nguyên văn) | Nhạc / SFX |
 | :--- | :--- | :--- | :--- | :--- |
-| `0,0–6,0s` | **Hiện tại.** Huyền áo sẫm ôm nhật ký, chân dung hòa trên phố bình minh mờ, bụi sáng tiền cảnh | Push-in chậm neo điểm mắt; vào từ **Cảnh 20 (`T348.02`)** bằng crossfade `0,8s` | `HIỆN TẠI` / “Cuốn nhật ký còn ở đây.” | `BGM-38` (piano + cello + pad trầm, motif A–F–D–E lần đầu); SFX phòng yên rất nhỏ |
-| `6,0–7,5s` | Insert: tay đóng cuốn nhật ký | Pan chậm, dissolve `0,55s` hai đầu | — | `SFX-80..85`: tiếng bìa/gáy nhật ký khép, giấy sột soạt |
-| `7,5–13,5s` | **Phố đèn đỏ.** Cận mặt áo đỏ, nền phố đèn lồng, bokeh đỏ tiền cảnh, sáng nhấp nháy | Pull-back chậm neo điểm mắt; nhiệt màu đỏ ấm | `PHỐ ĐÈN ĐỎ` / “Tên thật nằm trong sổ nợ.” | Reed jazz xa + brush pulse bồn chồn dưới motif; phố đêm xa, guốc gỗ, nhạc phòng khách bị rèm chặn |
-| `13,5–15,0s` | Insert: sổ nợ | Pan ngược hướng insert trước | — | Ngòi bút cào giấy sổ, trang giấy lật |
-| `15,0–21,0s` | **Lấy chồng.** Áo gấm đỏ rượu, dây chuyền vàng, nền cổng cưới, bokeh nến | Push-in chậm; flicker nến nhẹ | `LẤY CHỒNG` / “Đám cưới không chú rể.” | Dây đàn + piano thưa, motif chậm lại; nến/voan, phòng cưới xa, không pháo, không chúc tụng |
-| `21,0–22,5s` | Insert: nhẫn cưới cạnh hoa héo | Tĩnh, zoom rất chậm | — | Im lặng gần như tuyệt đối, tiếng kim loại rất nhỏ khi nhẫn chạm mặt bàn (giữ dưới nhạc) |
-| `22,5–28,5s` | **Tân thời.** Áo hồng, nền phố mưa/quán, bokeh quán tiền cảnh | Pull-back chậm; nhiệt màu ấm hồng | `TÂN THỜI` / “Người chịu nghe đã đến.” | Pulse piano nhanh dần, motif sáng hơn nhưng chưa giải quyết; quán cà phê xa, tách thìa, tàu điện xa một lần |
-| `28,5–30,0s` | Insert: tay vịn ghế | Pan chậm | — | Im lặng dưới nhạc (không SFX ghế riêng) |
-| `30,0–37,5s` | **Áo trắng.** Học trò áo trắng ôm sách, nền sân trường nắng, vệt nắng lá tiền cảnh. Giữ lâu nhất đoạn kết | Push-in chậm nhất, gần như tĩnh ở cuối; sáng trong | `ÁO TRẮNG` / “Câu hỏi mẹ không trả lời.” | Chỉ piano + chuông trường xa, motif lần cuối, treo nốt E; gió lá sân trường |
-| `37,5–38,9s` | Fade đen từ khuôn mặt áo trắng | Fade `1,4s`, letterbox rút dần | — | Nhạc cắt hết, im lặng |
-| `38,9–43,1s` | Màn đen | Tĩnh | “Đừng kết tội em khi chưa đọc hết.” rồi credits nhỏ `LÀM ĐĨ · Vũ Trọng Phụng · 1936–1939` | Im lặng tuyệt đối (`1 s` trước khi hiện chữ) |
+| `0,0–8,0s` | **Hiện tại.** Huyền áo sẫm ôm nhật ký, chân dung hòa trên phố bình minh mờ, bụi sáng tiền cảnh | Push-in chậm neo điểm mắt; vào từ **Cảnh 20 (`T348.02`)** bằng crossfade `0,8s` | `HIỆN TẠI` / “Cuốn nhật ký còn ở đây.” | `BGM-39` (`0–15 s` felt-piano arpeggio quay ngược ký ức); SFX phòng yên rất nhỏ |
+| `8,0–10,0s` | Insert: tay đóng cuốn nhật ký | Pan chậm, dissolve `0,55s` hai đầu | — | `SFX-80..85`: tiếng bìa/gáy nhật ký khép, giấy sột soạt |
+| `10,0–18,0s` | **Phố đèn đỏ.** Cận mặt áo đỏ, nền phố đèn lồng, bokeh đỏ tiền cảnh, sáng nhấp nháy | Pull-back chậm neo điểm mắt; nhiệt màu đỏ ấm | `PHỐ ĐÈN ĐỎ` / “Tên thật nằm trong sổ nợ.” | `BGM-39` (`15 s` cello pulse nhập nhịp bồn chồn); phố đêm xa, guốc gỗ, nhạc phòng khách bị rèm chặn |
+| `18,0–20,0s` | Insert: sổ nợ | Pan ngược hướng insert trước | — | Ngòi bút cào giấy sổ, trang giấy lật |
+| `20,0–28,0s` | **Lấy chồng.** Áo gấm đỏ rượu, dây chuyền vàng, nền cổng cưới, bokeh nến | Push-in chậm; flicker nến nhẹ | `LẤY CHỒNG` / “Đám cưới không chú rể.” | `BGM-39` cello pulse dày lên; nến/voan, phòng cưới xa, không pháo, không chúc tụng |
+| `28,0–30,0s` | Insert: nhẫn cưới cạnh hoa héo | Tĩnh, zoom rất chậm | — | Im lặng gần như tuyệt đối, tiếng kim loại rất nhỏ khi nhẫn chạm mặt bàn (giữ dưới nhạc) |
+| `30,0–37,0s` | **Tân thời.** Áo hồng, nền phố mưa/quán, bokeh quán tiền cảnh | Pull-back chậm; nhiệt màu ấm hồng | `TÂN THỜI` / “Người chịu nghe đã đến.” | `BGM-39` (`30–47 s` violin/viola dâng tiếc nuối); quán cà phê xa, tách thìa, tàu điện xa một lần |
+| `37,0–38,5s` | Insert: tay vịn ghế | Pan chậm | — | Im lặng dưới nhạc (không SFX ghế riêng) |
+| `38,5–48,5s` | **Áo trắng.** Học trò áo trắng ôm sách, nền sân trường nắng, vệt nắng lá tiền cảnh. Giữ lâu nhất đoạn kết (`10,0 s`) | Push-in chậm nhất, gần như tĩnh ở cuối; sáng trong | `ÁO TRẮNG` / “Câu hỏi mẹ không trả lời.” | `BGM-39` đỉnh `47 s` rồi thả dịu xuống nốt treo + chuông trường xa; gió lá sân trường |
+| `48,5–50,0s` | Fade đen từ khuôn mặt áo trắng | Fade `1,5s`, letterbox rút dần | — | `BGM-39` thả về điểm chuyển `50,0 s` |
+| `50,0–60,0s` | Màn đen | Tĩnh | “Đừng kết tội em khi chưa đọc hết.” rồi credits nhỏ `LÀM ĐĨ · Vũ Trọng Phụng · 1936–1939` | `BGM-39` (`50–60 s`) thả nốt treo rơi vào lặng (`1 s` lặng đầu thẻ trước chữ) |
 
 ### Điều cấm
 
