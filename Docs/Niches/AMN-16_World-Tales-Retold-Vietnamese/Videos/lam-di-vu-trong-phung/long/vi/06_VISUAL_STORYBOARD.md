@@ -1,8 +1,8 @@
 # 06 — Visual Storyboard · *Làm Đĩ* (`AMN-16`, bản dài `16:9`)
 
 > **Đồng bộ 1:1 với bản khóa `2026-12-27`:**
-> - Kịch bản gốc: [05_SCRIPT.md](05_SCRIPT.md) (`21` cảnh `SC-01..SC-20` gồm `SC-03.01 Nhà nứt` + `Epilogue 43,1 s`, **`790` `T-ID`**, **`117` block `[HÌNH/ÂM]`**).
-> - Hồ sơ giọng đọc: [05b_VOICE_PRODUCTION.md](05b_VOICE_PRODUCTION.md) (`13` vai `K2`, `790` câu, `stability=0.50`, `NGƯỜI DẪN 90%`).
+> - Kịch bản gốc: [05_SCRIPT.md](05_SCRIPT.md) (`21` cảnh `SC-01..SC-20` gồm `SC-03.01 Nhà nứt` + `Epilogue 43,1 s`, **`789` `T-ID`**, **`117` block `[HÌNH/ÂM]`**).
+> - Hồ sơ giọng đọc: [05b_VOICE_PRODUCTION.md](05b_VOICE_PRODUCTION.md) (`13` vai `K2`, `789` câu, `stability=0.50`, `NGƯỜI DẪN 90%`).
 > - Đạo diễn khung hình (**nguồn sự thật duy nhất cho keyframes, packet & camera job**): [06_COMIC_PAGE_DIRECTION.md](06_COMIC_PAGE_DIRECTION.md) (**`166` keyframes chính + `10` mốc Epilogue**).
 > - Thiết kế âm thanh: [06b_AUDIO_DESIGN.md](06b_AUDIO_DESIGN.md) (`4` lớp + `AV Matrix` từng cảnh + kho `BGM/SFX` thật + `Epilogue` `BGM-38`/`SFX-80..85`).
 >
@@ -18,11 +18,11 @@
 - **Visual Purpose chuẩn:** `HOOK` · `ESTABLISH` · `CHARACTER` · `TURN` · `EVIDENCE` · `WITHHOLD` · `COUNTERPOINT` · `PAYOFF` · `BOOKEND`.
 - **Kiểm soát asset:** ảnh nhị phân lưu theo bundle/Drive dự án (không commit ảnh nhị phân nặng vào repo); mọi `KF` đánh dấu `planned / assemble` cho tới khi kiểm khớp manifest MD5 trên máy dựng. Thời lượng có `*` là ước lượng tạm, sẽ retime chính xác theo `durations.json` thật.
 
-## 1. Bảng ánh xạ tổng thể (`21` cảnh + `Epilogue` · `790` `T-ID` ↔ `166` KF ↔ `06b` Cue)
+## 1. Bảng ánh xạ tổng thể (`21` cảnh + `Epilogue` · `789` `T-ID` ↔ `166` KF ↔ `06b` Cue)
 
 | Cảnh | Dải `T-ID` | Câu | Dải `KF` (`06_COMIC_PAGE_DIRECTION`) | Số KF | Mã âm thanh (`06b`) | BGM chính | Approach |
 | :--- | :--- | ---: | :--- | ---: | :--- | :--- | :--- |
-| `SC-01` | `T001–T012.01` | 40 | `SC-01-KF01..SC-01-KF12` | **12** | `ASC-01-*` | `BGM-35` | A + B (chữ overlay sạch) |
+| `SC-01` | `T001–T012.01` | 39 | `SC-01-KF01..SC-01-KF12` | **12** | `ASC-01-*` | `BGM-35` | A + B (chữ overlay sạch) |
 | `SC-02` | `T012.902–T025.02` | 29 | `SC-02-KF01..SC-02-KF10` | **10** | `ASC-02-*` | `BGM-36` | A + B (chữ overlay sạch) |
 | `SC-03` | `T025.902–T035.03` | 26 | `SC-03-KF01..SC-03-KF08` | **8** | `ASC-03-*` | `BGM-37` | A |
 | `SC-03.01` | `T035.902–T042` | 15 | `SC-03_01-KF01..SC-03_01-KF06` | **6** | `ASC-03_01-*` | `BGM-37` | A |
@@ -44,11 +44,11 @@
 | `SC-19` | `T340–T343.15.901` | 16 | `SC-19-KF01..SC-19-KF05` | **5** | `ASC-19-*` | `BGM-45` | A |
 | `SC-20` | `T346–T348.02` | 12 | `SC-20-KF01..SC-20-KF05` | **5** | `ASC-20-*` | `BGM-45`, `BGM-38` | A + B (chữ overlay sạch) |
 | **`EPILOGUE`** | *(không lời)* | 0 | `END-01..END-10` | **10** | `A_END-*` | `BGM-38` (`43,1 s`) | **C** (5 chân dung parallax) + **B** (chữ) |
-| **TỔNG** | **`790` `T-ID`** | **790** | **`166` KF + `10` END** | **166+10** | **100% có mã `06b`** | — | **100% map 1:1** |
+| **TỔNG** | **`789` `T-ID`** | **789** | **`166` KF + `10` END** | **166+10** | **100% có mã `06b`** | — | **100% map 1:1** |
 
 ## 2. Chi tiết Storyboard từng cảnh (`SC-01..SC-20`)
 
-### `SC-01` — Mở khung — gặp lại (`T001–T012.01` · `40` câu · `12` KF)
+### `SC-01` — Mở khung — gặp lại (`T001–T012.01` · `39` câu · `12` KF)
 
 | Shot / KF | Neo `T-ID` | Giữ | Purpose | Approach | Camera / Focal / Transition · `POV/BP-05` | Nội dung & Ý đồ (`06_COMIC_PAGE_DIRECTION`) | Cue `06b` |
 | :--- | :--- | :--- | :--- | :---: | :--- | :--- | :--- |
@@ -336,5 +336,5 @@
 
 ## 4. Tự kiểm chứng & Bước tiếp theo
 
-- **Khớp 100% chuỗi tài liệu (`2026-12-28` — đã khóa `BP-05`):** `21/21` cảnh + `Epilogue` · `790/790` `T-ID` · `166` `KF` + `10` `END` (tất cả có gợi ý `POV/BP-05` khớp 1:1 với [06_COMIC_PAGE_DIRECTION.md](06_COMIC_PAGE_DIRECTION.md) và [BP-05](../../../../Channel/visual-references/README.md)) · toàn bộ mã cue `A<sc>-nn` liên kết 1:1 tới [06b_AUDIO_DESIGN.md](06b_AUDIO_DESIGN.md).
+- **Khớp 100% chuỗi tài liệu (`2026-12-28` — đã khóa `BP-05` & đồng bộ hook `SC-01` mới):** `21/21` cảnh + `Epilogue` · `789/789` `T-ID` (`SC-01`: `39` câu, chờ gen lại `5` WAV hook) · `166` `KF` + `10` `END` (tất cả có gợi ý `POV/BP-05` khớp 1:1 với [06_COMIC_PAGE_DIRECTION.md](06_COMIC_PAGE_DIRECTION.md) và [BP-05](../../../../Channel/visual-references/README.md)) · toàn bộ mã cue `A<sc>-nn` liên kết 1:1 tới [06b_AUDIO_DESIGN.md](06b_AUDIO_DESIGN.md).
 - **Việc cần làm sau khi đủ asset & giọng:** (1) Retime theo `durations.json` thật; (2) Render preview khung từng `KF` & trang review HTML; (3) Chạy Timeline Realization Audit (`cinematic-presentation.md §8`) trước khi build bản preview dài.

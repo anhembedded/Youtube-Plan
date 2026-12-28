@@ -1,6 +1,6 @@
 # 06b — Audio Design · *Làm Đĩ* (`AMN-16`, bản dài `16:9`)
 
-> **Đồng bộ 1:1 với bản khóa `2026-12-27`:** [05_SCRIPT.md](05_SCRIPT.md) (`21` cảnh + `Epilogue 43,1 s`, **`790` `T-ID`**, **`117` block `[HÌNH/ÂM]`**), [05b_VOICE_PRODUCTION.md](05b_VOICE_PRODUCTION.md) (`13` vai `K2`, `vibi.pro` · `eleven_v4`, `stability=0.50`, `NGƯỜI DẪN` `atempo=0.90`), [06_COMIC_PAGE_DIRECTION.md](06_COMIC_PAGE_DIRECTION.md) (`166` `KF` + `10` `END`), và [06_VISUAL_STORYBOARD.md](06_VISUAL_STORYBOARD.md).
+> **Đồng bộ 1:1 với bản khóa `2026-12-27` (cập nhật hook `SC-01` `2026-12-28`):** [05_SCRIPT.md](05_SCRIPT.md) (`21` cảnh + `Epilogue 43,1 s`, **`789` `T-ID`**, **`117` block `[HÌNH/ÂM]`**), [05b_VOICE_PRODUCTION.md](05b_VOICE_PRODUCTION.md) (`13` vai `K2`, `vibi.pro` · `eleven_v4`, `stability=0.50`, `NGƯỜI DẪN` `atempo=0.90`; `5` câu hook `SC-01` chờ gen lại), [06_COMIC_PAGE_DIRECTION.md](06_COMIC_PAGE_DIRECTION.md) (`166` `KF` + `10` `END`), và [06_VISUAL_STORYBOARD.md](06_VISUAL_STORYBOARD.md).
 >
 > *Thay thế hoàn toàn bản cũ `2026-12-23` (`64` cảnh, toàn bộ stock `pending`, và lệnh cấm sai tiếng mưa ở cảnh mưa / cấm nhạc đám cưới ở đám cưới).*
 
@@ -249,4 +249,4 @@
 
 1. **Test nhắm mắt (tắt hình):** nghe đoạn mẫu mưa (`SC-08`/`SC-14`), lễ cưới (`SC-09`), phòng nhảy/phố (`SC-06`/`SC-10`), vùng lặng (`SC-12`/`SC-16`/`SC-18`), bình minh (`SC-20`), và `Epilogue` (`43,1 s`) — nhắm mắt phải nhận ra đúng nơi chốn, thời tiết và sự kiện.
 2. **Test tắt tiếng nhìn hình:** mọi nguồn âm thấy trên khung (mưa, tiệc, tách, kéo, vở, cửa, xe, tàu) đều có cue thật hoặc lý do `intentional silence` đã ghi ở `§2`.
-3. **Retime & Mix Audit:** khi xong toàn bộ `790` WAV (`durations.json`), xuất bảng `LUFS` từng vai trước–sau, mức `below_voice_db` đo thật, Foley cue count, và xác nhận `integrated LUFS / LRA / true peak`.
+3. **Retime & Mix Audit:** khi xong toàn bộ `789` WAV (`durations.json` sau khi gen lại `5` câu hook `SC-01`), xuất bảng `LUFS` từng vai trước–sau, mức `below_voice_db` đo thật, Foley cue count, và xác nhận `integrated LUFS / LRA / true peak`.

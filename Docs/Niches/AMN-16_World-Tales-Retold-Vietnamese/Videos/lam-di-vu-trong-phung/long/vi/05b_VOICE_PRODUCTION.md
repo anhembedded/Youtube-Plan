@@ -2,19 +2,19 @@
 
 - **Video:** Làm Đĩ (`lam-di-vu-trong-phung`), bản dài `16:9`, tiếng Việt (`AMN-16`)
 - **Ngày lập:** `2026-12-27` (đồng bộ `1:1` theo [05_SCRIPT.md](05_SCRIPT.md) bản khóa [SCRIPT-LOCK-2026-12-27.md](SCRIPT-LOCK-2026-12-27.md))
-- **Trạng thái:** 🟢 **Đã gen xong `790/790` WAV (`SC-01..SC-20`, `01:45:31.00` VO sau `NGƯỜI DẪN` `90%`, `532.6 MiB`, max `2.18 MiB < 50 MiB`) — chờ Owner nghe kiểm `1×`!** · Số dư `vibi.pro`: **`29,088` credits** *(đã khóa `13/13` giọng · **`stability=0.50`** · **`similarity_boost=0.78`** · **`language_code="vi"`** · riêng `NGƯỜI DẪN` hậu kỳ `atempo=0.90`)*
-- **Quy mô thật (đo trực tiếp từ `05_SCRIPT.md`):** **`21` tiêu đề cảnh** (`01–20` + `03.01 Nhà nứt` + `Epilogue 43,1 s` không lời) · **`790` câu `T`** (`0` block `[HÌNH/ÂM]` đưa vào TTS) · *(số từ/ký tự chi tiết sẽ cập nhật cùng `manifest.json` sau khi batch xong)* · **`561.30 s` nghỉ khóa**
-- **Thời lượng thực đo (`durations.json`):** **`01:45:31.00` (`6,331.004 s`) VO** · cộng **`561.30 s` nghỉ khóa** + **`452.0 s` (`95` block `GIỮ HÌNH`)** + **`43.1 s` Epilogue** ≈ **`02:03:07` (`123.1` phút, chưa tính `22` block `[HÌNH/ÂM]` không ghi giây)**.
+- **Trạng thái:** 🟡 **Cập nhật hook `SC-01` (`2026-12-28`, `789` câu `T`) — `784/789` WAV khớp bản `locked-2026-12-27`, còn `5` câu hook `SC-01` (`390` ký tự) chờ Owner duyệt gen lại (`T001.01.01`, `T001.01.02`, `T002`, `T002.01`, `T004.01`)!** · Số dư `vibi.pro`: **`29,088` credits** *(đã khóa `13/13` giọng · **`stability=0.50`** · **`similarity_boost=0.78`** · **`language_code="vi"`** · riêng `NGƯỜI DẪN` hậu kỳ `atempo=0.90`)*
+- **Quy mô thật (đo trực tiếp từ `05_SCRIPT.md`):** **`21` tiêu đề cảnh** (`01–20` + `03.01 Nhà nứt` + `Epilogue 43,1 s` không lời) · **`789` câu `T`** (`0` block `[HÌNH/ÂM]` đưa vào TTS) · **`21,211` từ nguyên vẹn / `101,797` ký tự TTS** · **`561.85 s` nghỉ khóa** *(đếm trực tiếp từ `§4` khớp 1:1 `05_SCRIPT.md`; bỏ 1 câu dẫn cũ trước `T003` `-0.60 s`, đổi `T003` `+0.15 s` = ròng `-0.45 s` so với tổng `§4` cũ `562.30 s`)*
+- **Thời lượng thực đo (`durations.json` — tạm tính trước khi gen lại `5` câu hook `SC-01`):** **`01:45:31.00` (`6,331.004 s`) VO** *(đo từ kho WAV cũ `2026-12-27` — sẽ cập nhật sau khi thay `5` WAV mới & bỏ 1 câu dẫn cũ trước `T003`)* · cộng **`561.85 s` nghỉ khóa** + **`452.0 s` (`95` block `GIỮ HÌNH`)** + **`43.1 s` Epilogue** ≈ **`02:03:08` (`123.1` phút, chưa tính `22` block `[HÌNH/ÂM]` không ghi giây)**.
 - **Audio Tags dùng:** chuckles, confident, confused, conversational, curious, dryly, excited, measured, mischievously, sad, sarcastic, sober, surprised, thoughtful, warmly
 - **Tag ghép mô tả mới (đã test `audition-vibi-2026-12-27/` · Owner duyệt `12/13` vai đầu):** `[calm, guarded]` (`21` câu), `[cold, restrained]` (`39` lượt / `37` câu), `[restrained, weary]` (`49` câu)
-- **Thống kê tag:** **`429/790` câu = `54.3%`** · **`212` câu đa tag (chuyển tông giữa dòng)** · **`670` lượt tag** · **`0` tag bị cấm (`BANNED_TAGS`)** · **`0` vi phạm `[NO-HUMOR ZONE]`** · **`[sad]` tiết chế tối đa (`5` câu cao trào thật sự)**
-- **So với kho `348` WAV cũ (`locked-2026-12-24`):** vì đổi `HUYỀN` → `Linh` và `CHA HUYỀN` → `Dzung's Voice` cộng nâng cấp tag, chỉ còn `1` câu untagged khớp nguyên văn (`T194`, `42` ký tự) → gen đồng bộ **`790/790` câu** trên `vibi.pro` `eleven_v4`.
+- **Thống kê tag:** **`432/789` câu = `54.8%`** · **`211` câu đa tag (chuyển tông giữa dòng)** · **`672` lượt tag** · **`0` tag bị cấm (`BANNED_TAGS`)** · **`0` vi phạm `[NO-HUMOR ZONE]`** · **`[sad]` tiết chế tối đa (`5` câu cao trào thật sự)**
+- **So với kho `348` WAV cũ (`locked-2026-12-24`):** vì đổi `HUYỀN` → `Linh` và `CHA HUYỀN` → `Dzung's Voice` cộng nâng cấp tag, bản `locked-2026-12-27` đã gen mới toàn bộ trên `vibi.pro` `eleven_v4`; đợt sửa hook `SC-01` `2026-12-28` chỉ cần gen lại **`5` câu (`390` ký tự)**, giữ nguyên `T001`, `T001.01`, `T003` (`nghỉ 0,45 → 0,60 s`), `T004`.
 
 ---
 
 ## 1. Cấu hình giọng (`K2` · 13 vai thực dùng)
 
-- **Kiểu kể:** `K2` nhiều giọng theo đúng `13` vai trong bản khóa `05_SCRIPT.md` (`NGƯỜI DẪN` chiếm **`80.1%`** số câu theo hướng *narrator-led* `CH-9`). Không gộp vai khác nhau vào chung một dòng (`VA-C01`).
+- **Kiểu kể:** `K2` nhiều giọng theo đúng `13` vai trong bản khóa `05_SCRIPT.md` (`NGƯỜI DẪN` chiếm **`80.2%`** số câu theo hướng *narrator-led* `CH-9`). Không gộp vai khác nhau vào chung một dòng (`VA-C01`).
 - **Model:** `eleven_v4`, `language_code="vi"`, mỗi câu một file `.wav` `44.1 kHz` mono PCM16 (`D-212`). Khoảng nghỉ nằm ở `timeline.json`, **tuyệt đối không** nhúng `<break>` hoặc `[pause]`/`[nghỉ]`.
 - **Thông số khóa (Owner chốt `2026-12-27`):** `stability=0.50`, `similarity_boost=0.78`, `language_code="vi"`; không gửi `style`, `speed`, `speaker_boost`, SSML. Riêng vai **`NGƯỜI DẪN`** áp hậu kỳ FFmpeg **`atempo=0.90` (`90%`)** giữ nguyên cao độ (`0` credit); các vai thoại giữ `100%`.
 - **Kênh sinh audio:**
@@ -24,7 +24,7 @@
 
 | Vai | Số câu | Từ | Ký tự TTS | Chất giọng & Định vị | Voice ID | Trạng thái |
 | :--- | ---: | ---: | ---: | :--- | :--- | :--- |
-| NGƯỜI DẪN | 634 | 17,533* | 83,522* | Ngoc Ngan - Vietnamese Storyteller (chuẩn, lớn tuổi, trầm) — nam lớn tuổi/trầm kể chuyện cổ điển, tỉnh bơ hóm khô đúng chỗ, nghiêm tĩnh ở vùng không đùa | `qLk6yIwQI3GT5JfYLzBU` | Kế thừa `voices.json` |
+| NGƯỜI DẪN | 633 | 17,509 | 83,416 | Ngoc Ngan - Vietnamese Storyteller (chuẩn, lớn tuổi, trầm) — nam lớn tuổi/trầm kể chuyện cổ điển, tỉnh bơ hóm khô đúng chỗ, nghiêm tĩnh ở vùng không đùa | `qLk6yIwQI3GT5JfYLzBU` | Kế thừa `voices.json` |
 | HUYỀN | 59 | 1,060 | 5,453 | Linh - A clear, bright, and warm Northern (Bắc, trong trẻo, sáng ấm — owner chốt 2026-12-27 thay `Momo`) — đầu trong trẻo, giữa sắc lạnh, cuối điềm tĩnh giữ phẩm giá | `4jsOeH77EQG67sG0KIPH` | Owner khóa `2026-12-27` |
 | KIM | 22 | 819 | 3,890 | Huy Bùi - Firm, Calm and Professional (Bắc, trung niên) — nam trung niên, tự mãn khoe vợ rồi lạnh gắt khi đối chất | `VkftF4RyfVI5yIYa6wFa` | Kế thừa `voices.json` |
 | TÂN | 21 | 700 | 3,390 | Tony Hoang (Bắc, trẻ, tự tin) — nam trẻ, ngọt trơn tru, lịch thiệp nhưng thoái thác khéo | `K7ewtjKRNtwwt3lKQ6M0` | Kế thừa `voices.json` |
@@ -122,32 +122,27 @@ Toàn bộ khoảng nghỉ (`0,35–0,45 s` đối đáp nhanh; `0,60–0,85 s` 
 Đó là câu đầu tiên Huyền nói với chúng tôi.
 ```
 
-**`T001.01.01`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[sober]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T001.01.01_NGUOI_DAN_1944b8dd226c.wav`
+**`T001.01.01`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[sober]`) -> *(cần gen lại — text mới `2026-12-28`)*
 ```text
-[sober] Trong căn phòng ở phố đèn đỏ. Áo dài ôm eo. Son đỏ.
+[sober] Trong căn phòng ngậm ánh đèn đỏ. Áo dài ôm eo. Son đỏ.
 ```
 
-**`T001.01.02`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[measured]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T001.01.02_NGUOI_DAN_b42ced038d44.wav`
+**`T001.01.02`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[measured]`) -> *(cần gen lại — text mới `2026-12-28`)*
 ```text
-[measured] Ánh mắt khô và thẳng. Quý đứng sững. Chiếc mũ trên tay rơi xuống nền gạch mà anh cũng chẳng buồn nhặt.
+[measured] Ánh mắt khô và thẳng đến mức Quý đánh rơi cả chiếc mũ.
 ```
 
-**`T002`** (`NGƯỜI DẪN` · nghỉ 0,60 s) -> `voice/locked-2026-12-27/NGUOI_DAN/T002_NGUOI_DAN_20b1f1a0b916.wav`
+**`T002`** (`NGƯỜI DẪN` · nghỉ 0,60 s · `[sober]`) -> *(cần gen lại — text mới `2026-12-28`)*
 ```text
-Trên bàn là một quyển vở cũ. Những trang giấy đã sờn mép.
+[sober] Đây là cuốn nhật ký của một cô gái nhà lành, viết khi cô ở trong một ngôi nhà nơi phố đèn đỏ.
 ```
 
-**`T002.01`** (`NGƯỜI DẪN` · nghỉ 0,60 s) -> `voice/locked-2026-12-27/NGUOI_DAN/T002.01_NGUOI_DAN_471574c01d10.wav`
+**`T002.01`** (`NGƯỜI DẪN` · nghỉ 0,60 s · `[thoughtful]`) -> *(cần gen lại — text mới `2026-12-28`)*
 ```text
-Không ai ngờ, thứ nằm trong quyển vở ấy lại đủ sức khiến hai người đàn ông phải nhìn lại một người phụ nữ.
+[thoughtful] Đọc hết, bạn sẽ phải chọn: lỗi ở cô ấy, hay ở tất cả những người buộc cô ấy phải ngoan.
 ```
 
-**`T002.02`** (`NGƯỜI DẪN` · nghỉ 0,60 s) -> `voice/locked-2026-12-27/NGUOI_DAN/T002.02_NGUOI_DAN_3d79216820d8.wav`
-```text
-Người phụ nữ mà họ từng tưởng mình hiểu rất rõ.
-```
-
-**`T003`** (`QUÝ` · nghỉ 0,45 s · `[confused]`) -> `voice/locked-2026-12-27/QUY/T003_QUY_7fa242ea3fbf.wav`
+**`T003`** (`QUÝ` · nghỉ 0,60 s · `[confused]`) -> `voice/locked-2026-12-27/QUY/T003_QUY_7fa242ea3fbf.wav`
 ```text
 [confused] Huyền?
 ```
@@ -157,9 +152,9 @@ Người phụ nữ mà họ từng tưởng mình hiểu rất rõ.
 [sober] Phải. Chính là Huyền. Con gái ông phán, Nàng Thơ của cả trường năm nào.
 ```
 
-**`T004.01`** (`NGƯỜI DẪN` · nghỉ 0,85 s) -> `voice/locked-2026-12-27/NGUOI_DAN/T004.01_NGUOI_DAN_ea0bb9ba40e4.wav`
+**`T004.01`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[measured]`) -> *(cần gen lại — text mới `2026-12-28`)*
 ```text
-[sober] Vậy mà giờ đây, cô đang đứng giữa một căn phòng đèn đỏ. Trước mặt hai người đàn ông từng biết mình từ thuở còn đi học. [measured] Hà Nội những năm một chín ba mươi, thời Pháp thuộc.
+[measured] Hà Nội những năm một chín ba mươi, thời Pháp thuộc.
 ```
 
 **`T005`** (`NGƯỜI DẪN` · nghỉ 0,65 s) -> `voice/locked-2026-12-27/NGUOI_DAN/T005_NGUOI_DAN_e2196812fc84.wav`
@@ -4150,18 +4145,18 @@ Một hành động của Kim? Hay một lời hứa của Tân? Và nếu ngoà
 | Hạng mục | Số câu | Credits thực đo | Thời lượng VO đo thật | Trạng thái | Ghi chú |
 | :--- | :---: | :---: | :---: | :---: | :--- |
 | Audition `13` vai (`audition-vibi-2026-12-27/`) | 13 | 1,402 | 01:11.76 | **12/13 PASS** | `CHA HUYỀN` đổi sang `Dzung's Voice` (`6CUMYTmKhmikEDVFh7wp`) |
-| **`SC-01`** (`T001–T012.01`) | 40 | *(gộp bên dưới)* | `213.431 s` (`03:33.43`) | **Đã gen (`2026-12-27`)** | `T001` → `NGƯỜI DẪN`; `T001.01.01` bỏ *"Ngập ánh đèn đỏ."*, gen lại `0.50` + `atempo=0.90` |
+| **`SC-01`** (`T001–T012.01`) | 39 | *(gộp bên dưới)* | `213.431 s*` *(bản cũ 40 câu)* | **🟡 Chờ gen lại `5` câu hook (`2026-12-28`)** | `T001`, `T001.01`, `T003` (`nghỉ 0,45 → 0,60 s`), `T004` giữ nguyên WAV; bỏ 1 câu dẫn cũ trước `T003`; cần gen lại `T001.01.01`, `T001.01.02`, `T002`, `T002.01`, `T004.01` (`390` ký tự) |
 | **`SC-02`** (`T012.902–T025.02`) | 29 | *(tổng `SC-01+02`: **7,232** + thử `T012` `0.50`: **188**)* | `219.105 s` (`03:39.11`) | **Đã gen (`2026-12-27`)** | Đã nghe mẫu `T012` (`0.50` + `90%`) |
 | **`SC-03..SC-20`** (`T025.902–T348.02`) | **721** | **94,871** *(thực trừ `123,959 → 29,088`)* | **`5,898.468 s` (`01:38:18.47`)** | **✅ Đã gen xong (`2026-12-27`)** | `576` clip `NGƯỜI DẪN` mới đã áp `atempo=0.90`; `0` lỗi, `0` file `< 10 KB` |
-| **Tổng cộng `SC-01..SC-20`** | **790/790** | **~103,693** *(gồm audition + thử)* | **`6,331.004 s` (`01:45:31.00`)** | **✅ Đủ 790/790 WAV** | `long/vi/voice/locked-2026-12-27/` (`532.6 MiB`, max `2.18 MiB`) + `manifest.json` (`101,978` ký tự) + `durations.json` |
+| **Tổng cộng `SC-01..SC-20`** | **789** (`784` sẵn / `5` chờ) | **~103,693** *(+~`390` credits cho `5` câu hook mới)* | **`6,331.004 s*` (`01:45:31.00`, đo bản cũ)** | **🟡 784/789 khớp bản mới** | `long/vi/voice/locked-2026-12-27/` + `manifest.json` + `durations.json` *(chưa ghi đè `5` WAV mới)* |
 
-- **Thời lượng đo thật từng cảnh (`durations.json`, VO thuần sau `NGƯỜI DẪN` `90%`):** `SC-01` `03:33.43` · `SC-02` `03:39.11` · `SC-03` `03:31.49` · `SC-03.01` `02:51.06` · `SC-04` `03:50.72` · `SC-05` `04:49.37` · `SC-06` `07:22.30` · `SC-07` `04:06.52` · `SC-08` `08:02.15` · `SC-09` `04:42.11` · `SC-10` `10:53.89` · `SC-11` `10:48.85` · `SC-12` `06:44.29` · `SC-13` `11:00.09` · `SC-14` `06:09.28` · `SC-15` `05:14.19` · `SC-16` `02:02.59` · `SC-17` `01:22.67` · `SC-18` `01:34.00` · `SC-19` `01:47.69` · `SC-20` `01:25.22`. **Dự phóng cả phim** (cộng `561.30 s` nghỉ + `452.0 s` `95 GIỮ HÌNH` + `43.1 s` Epilogue): **`02:03:07` (`~123.1` phút)**.
+- **Thời lượng đo thật từng cảnh (`durations.json`, VO thuần sau `NGƯỜI DẪN` `90%`):** `SC-01` `03:33.43*` *(tạm trước regen `5` câu)* · `SC-02` `03:39.11` · `SC-03` `03:31.49` · `SC-03.01` `02:51.06` · `SC-04` `03:50.72` · `SC-05` `04:49.37` · `SC-06` `07:22.30` · `SC-07` `04:06.52` · `SC-08` `08:02.15` · `SC-09` `04:42.11` · `SC-10` `10:53.89` · `SC-11` `10:48.85` · `SC-12` `06:44.29` · `SC-13` `11:00.09` · `SC-14` `06:09.28` · `SC-15` `05:14.19` · `SC-16` `02:02.59` · `SC-17` `01:22.67` · `SC-18` `01:34.00` · `SC-19` `01:47.69` · `SC-20` `01:25.22`. **Dự phóng cả phim** (cộng `561.85 s` nghỉ + `452.0 s` `95 GIỮ HÌNH` + `43.1 s` Epilogue): **`02:03:08` (`~123.1` phút, tạm tính trước khi retime `SC-01`)**.
 - **Số dư `vibi.pro` còn lại:** **`29,088` credits** (`GET /v1/auth/me`). **Chờ Owner nghe kiểm `1×`** các đoạn chuyển tông, vai mới (`CHỦ KÊNH`, `NGÂN`, `GIÁO SƯ KHIÊU VŨ`), `CHA HUYỀN` (`Dzung's Voice`), `HUYỀN` (`Linh`) và câu dài/ngoại ngữ trước khi retime `06`/`06b` & build timeline.
 
 | Kiểm mục | Công cụ / Phương pháp | Trạng thái | Ghi chú |
 | :--- | :--- | :--- | :--- |
-| Đồng bộ `05` ↔ `05b` | Parse 1:1 `T-ID`, speaker, text sau hoàn phiên âm `§2` | **PASS cơ học** (`2026-12-27`) | `789/789` câu `T`, `21,235` từ nguyên vẹn, `0` block `[HÌNH/ÂM]` lọt vào TTS, `0` dấu `*` markdown |
-| Hàng rào diễn xuất (`Common` + `AMN-16`) | `check_voice_acting.py --profile amn16` | **Đã chạy — xem báo cáo phiên** | `429/789` câu gắn tag (`54.4%`), `212` câu đa tag, `18` tag duy nhất (`15` đơn + `3` ghép mới `WARN` chờ `Scratch A/B`) |
+| Đồng bộ `05` ↔ `05b` | Parse 1:1 `T-ID`, speaker, text sau hoàn phiên âm `§2` | **PASS cơ học** (`2026-12-28`) | `789/789` câu `T`, `21,211` từ nguyên vẹn, `0` block `[HÌNH/ÂM]` lọt vào TTS, `0` dấu `*` markdown |
+| Hàng rào diễn xuất (`Common` + `AMN-16`) | `check_voice_acting.py --profile amn16` | **Đã chạy — xem báo cáo phiên** | `432/789` câu gắn tag (`54.8%`), `211` câu đa tag, `18` tag duy nhất (`15` đơn + `3` ghép mới `WARN` chờ `Scratch A/B`) |
 | Sàng STT & phát âm ngoại ngữ | Whisper local / Scribe STT sau khi gen | Chưa chạy | Ưu tiên kiểm `3` tag ghép mới + `T099` (`ăng-tre-nê`), `T137.04`, `T161`, `T205.01`, `T230.005`, `T231`, `T248.002` |
 | Nghe thật `1×` (`Voice Quality Gate`) | Tai Owner | **Pending** | Máy không thay thế tai người; chưa gen audio bản khóa `2026-12-27` |
 
@@ -4195,13 +4190,15 @@ Một hành động của Kim? Hay một lời hứa của Tân? Và nếu ngoà
 - **Không kế thừa `PASS` cũ** cho bất kỳ câu nào đổi lời, đổi vai, đổi `Voice ID` (`HUYỀN` → `Linh`, `CHA HUYỀN` → `Dzung's Voice`), hoặc đổi Audio Tag.
 - **`1` câu chưa gắn tag khớp `100%` nguyên văn + cùng `Voice ID` với `locked-2026-12-24` (`T194`, `TÂN`, `42` ký tự):** khuyến nghị gen mới luôn để đồng bộ model `vibi.pro` `eleven_v4` (`789/789` câu).
 
-### Phân bố Audio Tags thực dùng (`670` lượt tag trên `429/789` câu · `212` câu đa tag)
+- **Đợt sửa hook `SC-01` (`2026-12-28` — `5` câu cần gen lại, `390` ký tự, chờ Owner duyệt):** `T001.01.01` (`62`), `T001.01.02` (`65`), `T002` (`101`), `T002.01` (`100`), `T004.01` (`62`). Đã bỏ 1 câu dẫn thừa cũ trước `T003` và đổi nghỉ `T003` (`QUÝ`: `0,45 → 0,60 s`, giữ nguyên `T003_QUY_7fa242ea3fbf.wav`). **Không kế thừa `PASS` cũ** cho `5` câu sửa và kiểm nghe liền mạch với câu kế cận (`T001.01`, `T003`, `T004`, `T005`).
+
+### Phân bố Audio Tags thực dùng (`672` lượt tag trên `432/789` câu · `211` câu đa tag)
 | Tag | Số lượt | Số câu | Phân loại / Vai trò diễn xuất |
 | :--- | ---: | ---: | :--- |
 | `[sober]` | 136 | 136 | *(AMN-16 verified)* nghiêm tĩnh, lạnh sắc, vùng không đùa |
-| `[measured]` | 106 | 106 | *(AMN-16 verified)* đều nhịp, rõ chữ, kìm nén, hook chuyển ý |
+| `[measured]` | 107 | 107 | *(AMN-16 verified)* đều nhịp, rõ chữ, kìm nén, hook chuyển ý |
 | `[dryly]` | 91 | 89 | *(AMN-16 verified)* tỉnh bơ, châm biếm khô, deadpan punchline |
-| `[thoughtful]` | 66 | 66 | *(AMN-16 verified)* trầm lắng, suy tư, mở tả cảnh |
+| `[thoughtful]` | 67 | 67 | *(AMN-16 verified)* trầm lắng, suy tư, mở tả cảnh |
 | `[restrained, weary]` | 49 | 49 | *(Mới — chờ Scratch A/B)* kìm nén, mệt mỏi cam chịu (`SC-01..19`) |
 | `[cold, restrained]` | 39 | 37 | *(Mới — chờ Scratch A/B)* lạnh sắc, kiềm chế cơn giận/sự cứng cỏi |
 | `[warmly]` | 35 | 35 | *(AMN-16 verified)* ấm, gần, mở lòng hoặc tâm sự cuối phim |

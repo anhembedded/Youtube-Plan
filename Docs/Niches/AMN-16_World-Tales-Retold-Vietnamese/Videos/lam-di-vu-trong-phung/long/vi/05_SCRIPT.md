@@ -26,21 +26,19 @@
 - **T001.01 · NGƯỜI DẪN · nghỉ 0,45 s**
   > Đó là câu đầu tiên Huyền nói với chúng tôi.
 - **T001.01.01 · NGƯỜI DẪN · nghỉ 0,45 s**
-  > Trong căn phòng ở phố đèn đỏ. Áo dài ôm eo. Son đỏ.
+  > Trong căn phòng ngậm ánh đèn đỏ. Áo dài ôm eo. Son đỏ.
 - **T001.01.02 · NGƯỜI DẪN · nghỉ 0,45 s**
-  > Ánh mắt khô và thẳng. Quý đứng sững. Chiếc mũ trên tay rơi xuống nền gạch mà anh cũng chẳng buồn nhặt.
+  > Ánh mắt khô và thẳng đến mức Quý đánh rơi cả chiếc mũ.
 - **T002 · NGƯỜI DẪN · nghỉ 0,60 s**
-  > Trên bàn là một quyển vở cũ. Những trang giấy đã sờn mép.
+  > Đây là cuốn nhật ký của một cô gái nhà lành, viết khi cô ở trong một ngôi nhà nơi phố đèn đỏ.
 - **T002.01 · NGƯỜI DẪN · nghỉ 0,60 s**
-  > Không ai ngờ, thứ nằm trong quyển vở ấy lại đủ sức khiến hai người đàn ông phải nhìn lại một người phụ nữ.
-- **T002.02 · NGƯỜI DẪN · nghỉ 0,60 s**
-  > Người phụ nữ mà họ từng tưởng mình hiểu rất rõ.
-- **T003 · QUÝ · nghỉ 0,45 s**
+  > Đọc hết, bạn sẽ phải chọn: lỗi ở cô ấy, hay ở tất cả những người buộc cô ấy phải ngoan.
+- **T003 · QUÝ · nghỉ 0,60 s**
   > Huyền?
 - **T004 · NGƯỜI DẪN · nghỉ 0,85 s**
   > Phải. Chính là Huyền. Con gái ông phán, Nàng Thơ của cả trường năm nào.
 - **T004.01 · NGƯỜI DẪN · nghỉ 0,85 s**
-  > Vậy mà giờ đây, cô đang đứng giữa một căn phòng đèn đỏ. Trước mặt hai người đàn ông từng biết mình từ thuở còn đi học. Hà Nội những năm một chín ba mươi, thời Pháp thuộc.
+  > Hà Nội những năm một chín ba mươi, thời Pháp thuộc.
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Giữ cận mặt Huyền một nhịp, rồi hình tối dần thành màn đen. Chỉ còn tiếng hát xa tắt dần và room tone. Trên nền đen hiện rất nhỏ: LÀM ĐĨ. Giữ đen đủ lâu để khán giả hiểu phim bắt đầu từ đây. Tiếng chén đũa trong nhà người kể vào trước hình bằng J-cut]
 
