@@ -57,4 +57,5 @@ flowchart TD
 ## 4. Reporting & Handoff
 - Lead with verdict (`APPROVE PILOT/BATCH`, `REVISE <N> FRAMES`, or `SYSTEMIC STOP — FIX BRIEF/ANCHOR`).
 - Present the defect table + systemic root-cause notes + recommended fix route per frame.
-- Hand approved frames + verified list to `image-producer` (for manifest/Drive) or `vidkit-operator`. Hand failed frames back to `image-producer` / `visual-director` (regeneration requires Owner delegation when spending credits).
+- Hand approved frames + verified list to `image-producer` (for Owner visual lock, manifest `md5`/size & Drive) → `storyboard` / `vidkit-operator` → `plan-qa` / `release-qc`. Hand failed frames back to `image-producer` (regen/inpaint — requires Owner delegation when spending credits) or `visual-director` (`BRIEF_FIX`).
+- **Pipeline position:** `visual-director` → `image-producer` *(prevents `DEF-1..DEF-8`)* → **`image-qa`** *(independent gate)* → Owner visual lock → `manifest` + Drive → `storyboard` / `vidkit-operator`.
