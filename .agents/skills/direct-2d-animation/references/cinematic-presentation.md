@@ -31,8 +31,23 @@ Refer: mặt mịn SC08; DO/DON'T mặt sần vs mặt mịn — trên là DON'T
 1. Style refer mặt mịn đã duyệt (đính ảnh thật, không chỉ viết chữ "oil painting").
 2. Anchor identity từng nhân vật trong khung (đính ảnh thật).
 3. Anchor state/trang phục + location/prop nếu có.
-4. Scene Visual Packet: tuổi, quan hệ/quyền lực, thời điểm, thời tiết, nguồn sáng, hành động, gaze/khoảng cách, foreground/midground/background, negative space, vật chứng.
-5. Negative locks: no crusty/rough impasto skin, no glossy doll face, no beauty filter, no text/UI/watermark, no wedding-album pose, đúng các khóa identity của hệ (vd không ria/kính nếu anchor khóa vậy).
+4. Scene Visual Packet: tuổi, quan hệ/quyền lực, thời điểm, thời tiết, nguồn sáng, hành động, **7 trụ ngôn ngữ điện ảnh (`§2.1` bên dưới)**, vật chứng.
+5. Negative locks: no crusty/rough impasto skin, no glossy doll face, no beauty filter, no text/UI/watermark, no wedding-album pose, no flat theatrical stage blocking, no dollhouse cutaway, đúng các khóa identity của hệ (vd không ria/kính nếu anchor khóa vậy).
+
+### 2.1 Ngôn ngữ điện ảnh từng frame vs. Anti-Stage Gate (`BP-05`, owner chốt 2026-12-28)
+
+Tách rõ **chuyển động máy hậu kỳ của Vidkit** (`establishing-push`, `profile-drift`, `quiet-hold`...) khỏi **vị trí máy quay trong tranh** (`OTS`, `góc thấp/cao`, `qua khe cửa`, `phản chiếu`). Không có 7 trụ này thì generator mặc định dàn **sân khấu phẳng** (ngang tầm mắt vuông góc tường, xếp hàng ngang trục X, sáng đều — xem đối chiếu `AMN-16/Channel/visual-references/README.md` **`BP-05`**):
+
+- **`LOCKED` trên từng frame `MASTER_KF` & `NEW_IMG` / `EDIT_FROM_KF`:**
+  1. **Ý đồ / Subtext (1 câu):** khung kể thêm điều gì *ngoài* thoại (quyền lực, giấu giếm, chia cắt, mất mát).
+  2. **Góc máy & Điểm nhìn (`Angle / POV`):** cấm mặc định *ngang tầm mắt vuông góc tường*. Ghi rõ `OTS` (qua vai), `low`, `high`, `sau lưng`, `qua khe cửa/cửa sổ`, `qua mặt kính phản chiếu`, hoặc `từ trong nhìn ra`.
+  3. **Chiều sâu trục Z & Tiền cảnh che (`FG / MG / BG + Occlusion`):** ít nhất 3 lớp chiều sâu; tiền cảnh che nhẹ 1 phần khung (vai, mép cửa, cột, song gỗ, tủ kính) đẩy mắt vào trung/hậu cảnh.
+  4. **Đường dẫn mắt (`Eye Path`):** thứ tự nhìn `A → B → C` rõ ràng.
+  5. **Khung trong khung / Vật chia cắt (`Framing Device`):** cột, ngưỡng cửa, khung kính, bóng tối — **cấm viết** `"A bên trái, B bên phải, C ở giữa"` trần trụi không kèm trục Z và vật chắn.
+  6. **Tương phản sáng–tối có nghĩa (`Light Split`):** nguồn sáng thật chia phe (ngược sáng vs tối, ấm vs lạnh); cấm sáng phẳng đều cả dàn diễn viên.
+  7. **Eyeline / Giấu mặt (`Withhold & Negative Space`):** ai nhìn ai, ai quay đi, mặt ai được giấu trong bóng/sau lưng/phản chiếu.
+- **`OPEN` (chống bó cứng — để AI vẽ sống):** cử chỉ tay/nếp vải phụ tự nhiên (`secondary hand/fabric folds`), đồ lặt vặt nền, hoa văn gạch/cây/rèm, `mm` ống kính chính xác, chất cọ impasto trên nền/gỗ/vải.
+- **Anti-Stage Gate (FAIL phải sửa brief/gen lại):** xếp hàng ngang `≥ 3` người cùng mặt phẳng trục X · cắt đôi nhà kiểu hộp búp bê sân khấu (*cutaway*) · sáng đều phẳng mất chia phe · thiếu đồng thời góc máy POV + tiền cảnh che + chiều sâu Z *(trừ cảnh `quiet-hold`/đối xứng có chủ ý ghi rõ lý do)*.
 
 ## 3. Camera, tiền cảnh, chuyển cảnh
 
