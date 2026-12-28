@@ -137,23 +137,31 @@ Owner duyệt 21 take Major ưu tiên 2 ngày 2026-12-23; canonical PG01–PG64 
 
 ## Character anchors (reference, không vào timeline)
 
+> **Đồng bộ `2026-12-28`:** Đã **xóa `12` file anchor cũ** (`VA-301..VA-312` tại `assets/anchors/01..12*`) và thay bằng bộ anchor duy nhất tại [../../assets/anchors/README.md](../../assets/anchors/README.md). Các dòng `VA-301..VA-315` giữ lại để tra cứu Drive ID lịch sử.
+
 | ID | Asset & file | Source | Licence |
 | :--- | :--- | :--- | :--- |
-| `VA-301` | anchor · `../../assets/anchors/01-huyen-anchor.png` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1Ar16i018IEr_aFwhDObtoGG19RvKIXvJ`; AI-generated in-house 2026-12-22/23 | In-house |
-| `VA-302` | anchor · `../../assets/anchors/02-quy-anchor.png` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1Nptqm4faPvyACrSl2Qg9xt_zq67ihGMm`; AI-generated in-house 2026-12-22/23 | In-house |
-| `VA-303` | anchor · `../../assets/anchors/03-nguoi-ke-toi-anchor.jpg` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1Z-Jkdgyv5wZjLaV2cgPsKYjCReWOsgbf`; AI-generated in-house 2026-12-22/23 | In-house |
-| `VA-304` | anchor · `../../assets/anchors/04-cha-huyen-ong-phan-anchor.jpg` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1uDRlUDnjGPY-NKkplPgR1cGOFoAOhndL`; AI-generated in-house 2026-12-22/23 | In-house |
-| `VA-305` | anchor · `../../assets/anchors/05-me-huyen-anchor.jpg` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1TXfKMVn61lYiFB0f36a4qezRvnwATHQ-`; AI-generated in-house 2026-12-22/23 | In-house |
-| `VA-306` | anchor · `../../assets/anchors/06-vo-be-cua-cha-anchor.png` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1GBq66TSWOrAZdTTcgvPEOM6YSYfoOsKk`; AI-generated in-house 2026-12-22/23 | In-house |
-| `VA-307` | anchor · `../../assets/anchors/07-kim-anchor.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1_kHezD-fzMitazWMZ6LAOk8_B5XRSFmo`; AI-generated in-house 2026-12-22/23 | In-house |
-| `VA-308` | anchor · `../../assets/anchors/08-tan-anchor.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1vVY-mBaNRh6rcRgueuUSU7B-Ax2IYNwq`; AI-generated in-house 2026-12-22/23 | In-house |
-| `VA-309` | anchor · `../../assets/anchors/09-luu-anchor.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1bZ2El11Pl05NpeO9775fKxXxzx2cxR8X`; AI-generated in-house 2026-12-22/23 | In-house |
-| `VA-310` | anchor · `../../assets/anchors/10-ba-chu-anchor.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1hjZP8DalVdR1PlgwR8Nk4F8B7I2zNhd8`; AI-generated in-house 2026-12-22/23 | In-house |
-| `VA-311` | anchor · `../../assets/anchors/11-kim-huyen-wedding-anchor.png` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1dnOPwr5cbosK1ry4LTQ8wRFQGSY4Gok6`; AI-generated in-house 2026-12-22/23 | In-house |
-| `VA-312` | anchor · `../../assets/anchors/12-huyen-den-do-anchor.png` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1JEGIzf_Fgkpt8Xd6G8Q0e_hwB4htLp38`; AI-generated in-house 2026-12-22/23 | In-house |
-| `VA-313` | anchor Lưu chuẩn owner · `../../assets/anchors/09-luu-anchor-owner.png` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1wWVUOxs0roeLi6LGyTEvRgaEtBKOvZFu`; owner gửi 2026-12-23, thắng `09-luu-anchor.webp` cũ, cảnh có Lưu bắt buộc đính refer | In-house |
-| `VA-314` | anchor Tân plain (nhóm C, thắng `VA-308`) · `../../assets/anchors/08-tan-anchor-plain.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1ZUZ-74BBtKUHhABD4y-4yBsY7lKBlKcS`; AI-generated in-house 2026-12-23, mặt thường ~40–45, vét trắng, nhẫn kim cương tay trái, không tài tử; md5 `623966b537877389dddc39fa6a7410b8` | In-house |
-| `VA-315` | anchor người hầu (nhóm C) · `../../assets/anchors/14-nguoi-hau-anchor.webp` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `17F14KNdP-RZQohC1nikoQRjpGBLMLVBB`; AI-generated in-house 2026-12-23, ~40 plain, áo cánh nâu, tóc vấn; md5 `eec79dcbc0a64857b685eb4e2844f1fb` | In-house |
+| `VA-320` | anchor Huyền (khóa mặt `5` chặng) · `../../assets/anchors/huyen-5-stages-board.png` + `refs-huyen-owner/` | Owner cung cấp `2026-12-28` (*vừa yếu đuối vừa thách thức*: `16t`, cafe, gấm đỏ cưới, xanh chàm sa cơ, phố đèn đỏ) | In-house |
+| `VA-321` | anchor Ông Phán (`~50t`, vét Tây) · `../../assets/anchors/ong-phan-cha.png` | Nano Banana `2026-12-28`, `1344×756` PNG, `image-qa` **`PASS`** (thay `VA-304`) | In-house |
+| `VA-322` | anchor Kim (không ria/kính) · `../../assets/anchors/kim.png` | Nano Banana `2026-12-28`, `1344×756` PNG, đã sửa xóa mũ phớt lơ lửng, `image-qa` **`ACCEPT_MINOR`** (thay `VA-307`) | In-house |
+| `VA-323` | anchor Tân (vét trắng, nhẫn tay trái) · `../../assets/anchors/tan.png` | Nano Banana `2026-12-28`, `1344×756` PNG (ứng viên chính; lưu ý mặt hơi bảnh so với khóa mặt thường) | In-house |
+| `VA-324` | turnaround dáng/tuổi Huyền · `../../assets/anchors/huyen-01-identity.png` | Nano Banana `2026-12-28`, `1344×756` PNG (dùng phụ cho dáng/tỷ lệ; mặt gốc ưu tiên `VA-320`) | In-house |
+| `VA-325` | `20` bảng Reference Board `4K` · `../../assets/anchors/boards/` (`3840×2160` PNG) | Ghép từ `166` ảnh đã lọc `VP-905_vi` (`2026-12-28`), **cắt solo** `luu`, `kim`, `tan`, `quy`; chỉ mục tại `boards/README.md` *(local / chưa đẩy binary lên Git)* | In-house |
+| `VA-301` | *(SUPERSEDED / đã xóa `2026-12-28`)* `01-huyen-anchor.png` | Google Drive: `AMN-16_lam-di-masters` (id `19OQ7GPTJF0AQIwBLk-h--TnptTArhAAu`), file id `1Ar16i018IEr_aFwhDObtoGG19RvKIXvJ`; lịch sử `2026-12-22/23` | In-house |
+| `VA-302` | *(SUPERSEDED / đã xóa `2026-12-28`)* `02-quy-anchor.png` | Google Drive: `AMN-16_lam-di-masters`, file id `1Nptqm4faPvyACrSl2Qg9xt_zq67ihGMm`; lịch sử `2026-12-22/23` | In-house |
+| `VA-303` | *(SUPERSEDED / đã xóa `2026-12-28`)* `03-nguoi-ke-toi-anchor.jpg` | Google Drive: `AMN-16_lam-di-masters`, file id `1Z-Jkdgyv5wZjLaV2cgPsKYjCReWOsgbf`; lịch sử `2026-12-22/23` | In-house |
+| `VA-304` | *(SUPERSEDED / đã xóa `2026-12-28`)* `04-cha-huyen-ong-phan-anchor.jpg` | Google Drive: `AMN-16_lam-di-masters`, file id `1uDRlUDnjGPY-NKkplPgR1cGOFoAOhndL`; lịch sử `2026-12-22/23` | In-house |
+| `VA-305` | *(SUPERSEDED / đã xóa `2026-12-28`)* `05-me-huyen-anchor.jpg` | Google Drive: `AMN-16_lam-di-masters`, file id `1TXfKMVn61lYiFB0f36a4qezRvnwATHQ-`; lịch sử `2026-12-22/23` | In-house |
+| `VA-306` | *(SUPERSEDED / đã xóa `2026-12-28`)* `06-vo-be-cua-cha-anchor.png` | Google Drive: `AMN-16_lam-di-masters`, file id `1GBq66TSWOrAZdTTcgvPEOM6YSYfoOsKk`; lịch sử `2026-12-22/23` | In-house |
+| `VA-307` | *(SUPERSEDED / đã xóa `2026-12-28`)* `07-kim-anchor.webp` | Google Drive: `AMN-16_lam-di-masters`, file id `1_kHezD-fzMitazWMZ6LAOk8_B5XRSFmo`; lịch sử `2026-12-22/23` | In-house |
+| `VA-308` | *(SUPERSEDED / đã xóa `2026-12-28`)* `08-tan-anchor.webp` | Google Drive: `AMN-16_lam-di-masters`, file id `1vVY-mBaNRh6rcRgueuUSU7B-Ax2IYNwq`; lịch sử `2026-12-22/23` | In-house |
+| `VA-309` | *(SUPERSEDED / đã xóa `2026-12-28`)* `09-luu-anchor.webp` | Google Drive: `AMN-16_lam-di-masters`, file id `1bZ2El11Pl05NpeO9775fKxXxzx2cxR8X`; lịch sử `2026-12-22/23` | In-house |
+| `VA-310` | *(SUPERSEDED / đã xóa `2026-12-28`)* `10-ba-chu-anchor.webp` | Google Drive: `AMN-16_lam-di-masters`, file id `1hjZP8DalVdR1PlgwR8Nk4F8B7I2zNhd8`; lịch sử `2026-12-22/23` | In-house |
+| `VA-311` | *(SUPERSEDED / đã xóa `2026-12-28`)* `11-kim-huyen-wedding-anchor.png` | Google Drive: `AMN-16_lam-di-masters`, file id `1dnOPwr5cbosK1ry4LTQ8wRFQGSY4Gok6`; lịch sử `2026-12-22/23` | In-house |
+| `VA-312` | *(SUPERSEDED / đã xóa `2026-12-28`)* `12-huyen-den-do-anchor.png` | Google Drive: `AMN-16_lam-di-masters`, file id `1JEGIzf_Fgkpt8Xd6G8Q0e_hwB4htLp38`; lịch sử `2026-12-22/23` | In-house |
+| `VA-313` | *(lưu trên Drive, không có cục bộ)* `09-luu-anchor-owner.png` | Google Drive: `AMN-16_lam-di-masters`, file id `1wWVUOxs0roeLi6LGyTEvRgaEtBKOvZFu`; lịch sử `2026-12-23` | In-house |
+| `VA-314` | *(lưu trên Drive, không có cục bộ)* `08-tan-anchor-plain.webp` | Google Drive: `AMN-16_lam-di-masters`, file id `1ZUZ-74BBtKUHhABD4y-4yBsY7lKBlKcS`; lịch sử `2026-12-23` | In-house |
+| `VA-315` | *(lưu trên Drive, không có cục bộ)* `14-nguoi-hau-anchor.webp` | Google Drive: `AMN-16_lam-di-masters`, file id `17F14KNdP-RZQohC1nikoQRjpGBLMLVBB`; lịch sử `2026-12-23` | In-house |
 
 ## Take map Major ưu tiên 2 (owner duyệt 2026-12-23)
 

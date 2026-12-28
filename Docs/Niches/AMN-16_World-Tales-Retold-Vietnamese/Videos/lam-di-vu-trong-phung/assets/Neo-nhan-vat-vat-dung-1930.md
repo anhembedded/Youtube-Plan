@@ -1,6 +1,6 @@
 # Neo nhân vật + vật dụng — Hà Nội 1930
 
-> **Cập nhật `2026-12-28`:** Bộ `12` anchor cũ tại `assets/anchors/` đã lỗi thời (lệch tuổi ông phán, ria/kính Kim, thang sắc đẹp, phong cách giấy kem comic, thiếu nhân vật phụ bản khóa `2026-12-27`). Xem bộ **`18` prompt tạo lại anchor v2** (gồm khóa khí chất Huyền *vừa yếu đuối vừa thách thức*) tại [ANCHOR-PROMPTS-V2-2026-12-28.md](../long/vi/ANCHOR-PROMPTS-V2-2026-12-28.md) — lưu ảnh mới tại `assets/anchors/v2/`.
+> **Khóa chính thức `2026-12-28` (thay thế hoàn toàn `12` anchor cũ):** Bộ `01..12` cũ đã **xóa bỏ** và chuyển sang **bộ anchor chuẩn duy nhất** tại [assets/anchors/README.md](anchors/README.md) — gồm: `huyen-5-stages-board.png` + `refs-huyen-owner/` (`5` giai đoạn mặt gốc Huyền *vừa yếu đuối vừa thách thức*), `ong-phan-cha.png` (`~50t` vét Tây, `PASS`), `kim.png` (không ria/kính, `ACCEPT_MINOR`), `tan.png`, và **`20` bảng `4K` `boards/`** (đã cắt solo sạch `luu`, `kim`, `tan`, `quy`). Các mục chi tiết bên dưới từ `2026-12-22/23` chỉ còn giá trị ghi chép lịch sử khi có xung đột với [anchors/README.md](anchors/README.md).
 
 Mỗi nhân vật kể cả phụ: sheet neo sạch nhiều góc (toàn thân chính diện/nghiêng/3-4/sau lưng, cận mặt chính diện/nghiêng, dáng hành động, dáng thư giãn) + vật dụng riêng + bảng màu. Thiếu neo chưa sản xuất cảnh đó. Huyền cần 4 phiên bản theo chặng đời, cùng một khuôn mặt.
 
