@@ -6,5 +6,5 @@
 - **Phụ đề theo định dạng:**
   - **Bản dài `16:9` (mặc định):** full-bleed không chừa dải phụ đề đáy; phụ đề là lớp hiển thị hậu kỳ theo [15_RULE_AMN16_IMAGE_AND_CINEMATIC_PROFILE.md](15_RULE_AMN16_IMAGE_AND_CINEMATIC_PROFILE.md).
   - **Bản ngắn dọc `9:16` (Reels/Shorts):** áp [07_RULE_PHU_DE_PHIA_TREN_TRANH_CHE_UI.md](07_RULE_PHU_DE_PHIA_TREN_TRANH_CHE_UI.md) để tránh che giao diện nền tảng.
-- **Tham chiếu nội dung & phong cách:** [01_EDITORIAL_RULES.md](01_EDITORIAL_RULES.md) · [03_STYLE_GUIDE.md](03_STYLE_GUIDE.md) · [Channel/visual-references/README.md](../Channel/visual-references/README.md).
+- **Tham chiếu nội dung, anchor & phong cách:** [01_EDITORIAL_RULES.md](01_EDITORIAL_RULES.md) · [03_STYLE_GUIDE.md](03_STYLE_GUIDE.md) · [Channel/visual-references/README.md](../Channel/visual-references/README.md) · **anchor chuẩn từng tập tại `Videos/<video>/assets/anchors/README.md`** (gồm `boards/` `4K` đã cắt solo).
 - **Chống khung tĩnh kéo dài:** mọi khối `[HÌNH/ÂM]` trong `05_SCRIPT.md` là sàn tối thiểu; kiểm `s/KF` theo thời lượng giọng đo thật (`> 20 s/KF` phải chia tầng `MASTER_KF / SUB`).

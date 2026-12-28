@@ -8,7 +8,7 @@
 | :---: | :--- | :--- |
 | **1** | Chỉ đạo mới nhất của Owner trong chat | Phạm vi ủy quyền tạo hình / quyết định ghi đè của chủ dự án |
 | **2** | `.agents/rules/image-generation.md` | Cổng ủy quyền, packet nhân vật, giải phẫu `7–7.5` đầu, tỉ lệ, mắt khô, đạo cụ |
-| **3** | `.agents/skills/direct-2d-animation/references/cinematic-presentation.md` | Chuẩn trình bày **Cinematic Full-Bleed** (**không chừa dải phụ đề đáy** — phụ đề là overlay hậu kỳ), da mịn matte, zoom/grain caps |
+| **3** | `.agents/skills/visual-director/references/cinematic-presentation.md` | Chuẩn trình bày **Cinematic Full-Bleed** (**không chừa dải phụ đề đáy** — phụ đề là overlay hậu kỳ), da mịn matte, zoom/grain caps |
 | **4** | [12_RULE_PROMPT_HINH_Y_DO_DIEN_ANH.md](12_RULE_PROMPT_HINH_Y_DO_DIEN_ANH.md) | 3 lớp hình điện ảnh, cấm minh họa literal lời thoại, chống đối xứng |
 | **5** | [05_RULE_HINH_ANH_TINH_COMIC_PANEL.md](05_RULE_HINH_ANH_TINH_COMIC_PANEL.md) | Ảnh nguồn sạch toàn khung *(mọi ghi chú cũ về dải phụ đề đáy bị thay bởi hàng 3)* |
 | **6** | Hồ sơ tập phim (vd *Làm Đĩ*: `06_COMIC_PAGE_DIRECTION.md`, `RETRO-IMAGE-DIRECTION.md`, `subframes/`) | Anchor 3 lớp, costume matrix theo từng cảnh, `[NO-HUMOR ZONE]`, `MASTER_KF`/`SUB` |

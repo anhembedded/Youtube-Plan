@@ -10,5 +10,5 @@
   3. Minh họa literal câu thoại, pose album cưới/catalog, khóc lố mặc định.
   4. Sai trang phục ngữ cảnh (mặc áo dài ra phố vào cảnh ngủ/bếp/mới dậy không lý do).
   5. Chừa dải phụ đề đáy hoặc chèn chữ/số/UI/watermark trong tranh nguồn `16:9` full-bleed.
-- **Khóa đạo cụ & nhãn:** nếu khung có nhãn định danh nhân vật/vật phẩm, áp [10_RULE_NHAN_GAN_NHAN_VAT_VAT_PHAM.md](10_RULE_NHAN_GAN_NHAN_VAT_VAT_PHAM.md).
+- **Khóa anchor, đạo cụ & nhãn:** nguồn anchor chuẩn duy nhất của từng tập nằm tại **`Videos/<video>/assets/anchors/README.md`** (master sheets + bảng `4K` `boards/` đã cắt solo — **cấm** dẫn về `01..12*` cũ đã xóa). Nếu khung có nhãn định danh nhân vật/vật phẩm, áp [10_RULE_NHAN_GAN_NHAN_VAT_VAT_PHAM.md](10_RULE_NHAN_GAN_NHAN_VAT_VAT_PHAM.md).
 - **3 chốt duyệt nhanh của chủ kênh:** (1) `3–5` khung thích + `2–3` khung ghét ở `Channel/visual-references/`; (2) duyệt pilot `5–8` khung trước khi mở rộng; (3) test tắt tiếng đọc quyền lực & thay đổi trong cảnh.
