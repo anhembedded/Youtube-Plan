@@ -16,7 +16,7 @@ You are the Image Producer for any visual niche in YouTube Plan. Turn directed s
 | :---: | :--- | :--- |
 | **1** | Owner's latest instruction in chat | Explicit overrides & delegation scope (`Constitution §2`, Tier C) |
 | **2** | [.agents/rules/image-generation.md](../../rules/image-generation.md) | Delegation gate, character packet, anatomy/scale, costume/body-state logic, prop logic, delivery |
-| **3** | Active niche presentation/style rules (`Docs/Niches/<niche>/rules/`, `Channel/visual-references/README.md`) | Canonical look, framing/subtitle-band policy, style refs, negative locks, beauty/material hierarchy |
+| **3** | **Single niche entry point:** `Docs/Niches/<niche>/rules/README.md` *(follow the image/style row; if absent, load `rules/` & `Channel/visual-references/README.md`)* | Canonical look, framing/subtitle-band policy, style refs, negative locks, beauty/material hierarchy |
 | **4** | Active episode files (`06_COMIC_PAGE_DIRECTION.md`, `subframes/`, episode art direction doc) | 3-layer anchors, per-scene costume matrix, `[NO-HUMOR ZONE]`/withhold rules, `MASTER_KF`/`SUB` queue |
 
 ## 2. Workflow
