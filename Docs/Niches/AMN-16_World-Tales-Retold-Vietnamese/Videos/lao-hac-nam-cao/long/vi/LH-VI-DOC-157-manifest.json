@@ -1,0 +1,82 @@
+{
+  "code": "LH-VI-DOC-157",
+  "approved": "LH-VI-154",
+  "date": "2026-12-28",
+  "media_drive": [
+    {
+      "file": "LH-VI-VIDEO-154-TEST-5P-SC01-07-NGANG.mp4",
+      "bytes": 78299173,
+      "sha256": "315b924e2ff548b52065cd3a5e6f053dc03439359b35679a203bb556f24fa1be"
+    },
+    {
+      "file": "LH-VI-VIDEO-154-TEST-5P-SC01-07-DOC.mp4",
+      "bytes": 69454899,
+      "sha256": "07f41b3566cb09dbf3895c6150b967911d56660a0a8eb876078a0aaa61a26730"
+    },
+    {
+      "file": "LH-VI-MP3-155-MAU-45S-NHAC-CUONG-DIEU-NGAN.mp3",
+      "bytes": 1081197,
+      "sha256": "ada4c609933b0e60d04daac323ec6f695b60555fa201cc591406ed4bf8b19e54"
+    },
+    {
+      "file": "LH-VI-MP3-155-NHAC-NEN-CUONG-DIEU-NGAN-TEST-5P.mp3",
+      "bytes": 7379329,
+      "sha256": "c22df72bded8c9b2af120d84e4934548cee6fd86a4bdfe1cbcfb072f4655c702"
+    },
+    {
+      "file": "LH-VI-MP3-155-STINGER-CHUYEN-CANH-NGAN.mp3",
+      "bytes": 7379329,
+      "sha256": "05ed2ff8390417b47d5be757d93a7705e311972792a24e8695e41bb44b6a8c5a"
+    }
+  ],
+  "documents_github_drive": [
+    {
+      "file": "LH-VI-DOC-147-UI-INSET-BOI-CANH-DIEN-ANH.md",
+      "bytes": 3473,
+      "sha256": "716e36350946ea279ed3e07f9c8304ca5750b39d9f4f7f1a7a2691e3c37b6cc1"
+    },
+    {
+      "file": "LH-VI-DOC-149-KICH-BAN-AM-THANH-NHAC-TEST-5P.md",
+      "bytes": 3037,
+      "sha256": "dff4f4dd61738d49f7dc9e8e6da0ba4a32d24698307b09996c22b2264f4f8974"
+    },
+    {
+      "file": "LH-VI-DOC-151-NHAC-AM-QUE-BOT-BUON-TEST-5P.md",
+      "bytes": 2269,
+      "sha256": "5834715799baf4d1ed90806cf718bf6091df1dacc6ebcbc45225b812a89d4092"
+    },
+    {
+      "file": "LH-VI-DOC-153-CUE-NHAC-CHUYEN-CANH-SC01-07.md",
+      "bytes": 5188,
+      "sha256": "0f484bdece9f9614863e2a6fd9e99aa71936071ea6c0bae26f42a2bb07253390"
+    },
+    {
+      "file": "LH-VI-DOC-155-NHAC-CUONG-DIEU-NGAN.md",
+      "bytes": 1117,
+      "sha256": "018311d6e249f2332251e66006c313c4ca39740ad94824f63ca2496c4e75c8cf"
+    },
+    {
+      "file": "LH-VI-DOC-156-TAI-LIEU-RULES-CHUAN-DUYET-154.md",
+      "bytes": 12816,
+      "sha256": "1722c412516229623e799b3fbf0be6f0e3759021811a28a0f606afde5ea9b93c"
+    },
+    {
+      "file": "LH-VI-DOC-157-MANIFEST-DUYET-154.md",
+      "bytes": 2399,
+      "sha256": "9468ca71f290c60e3210feb8be373a9aa414fa3806099e7c3cf8d91cf6435812"
+    },
+    {
+      "file": "LH-VI-QC-154-CHECKLIST.md",
+      "bytes": 1250,
+      "sha256": "0800b7ad34a4bebe150c2bb7bb010564f5220611c8b87f9e1c8522f3219463a9"
+    }
+  ],
+  "excluded": [
+    "LH-VI-142",
+    "LH-VI-144",
+    "LH-VI-MP3-149",
+    "UI comic hien dai lac boi canh",
+    "GIF truyen tranh chua chon",
+    "media trung gian 146/148/150/152"
+  ]
+}
