@@ -10,6 +10,8 @@
 - **Ngách:** {{NICHE_NAME}}
 - **Ngày lập:** {{DATE}} <!-- FORMAT: YYYY-MM-DD -->
 - **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.0` · `UPSTREAM_VERSIONS: 01 v1.0, 02 v1.0, 03 v1.0, 04 v1.0, 05 v1.0` · `LAST_VALIDATED: {{DATE}}`
+- **Quy chuẩn ngách (`1:1`):** `Docs/Niches/<niche>/rules/storyboard.md` · **Hồ sơ đạo diễn khung:** `06_COMIC_PAGE_DIRECTION.md` (+ `subframes/` nếu có) · **Âm thanh:** `06b_AUDIO_DESIGN.md`
+- **Production Approach (`A/B/C`) & `s/KF`:** ghi `A` (ảnh trọn khung), `B` (+ chữ overlay sạch), hoặc `C` (`Hero 2.5D` chọn lọc) cho từng cảnh; kiểm `s/KF` theo thời lượng giọng thật (báo cờ nếu `> 20 s/KF`); `16:9` full-bleed không chừa dải phụ đề đáy.
 - **Cổng chất lượng:** `QG-6` (sau khi đạt chuyển sang Hội đồng 5 vai `QG-7` trước khi trình 🔴 **HUMAN GATE 2**)
 - **Trạng thái:** {{STATUS}} <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-6)" -->
 

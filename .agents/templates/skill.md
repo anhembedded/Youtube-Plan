@@ -1,42 +1,42 @@
 ---
-description: The format of a repository skill under .agents/skills/<name>/SKILL.md (.agents/skills/skill-builder/SKILL.md). Copy it, fill every brace, delete this front matter and instructional comments.
+description: Template for a global specialist skill at .agents/skills/<name>/SKILL.md (skill-builder). Strictly niche-agnostic; maps 1:1 to Docs/Niches/<niche>/rules/<name>.md. Copy, fill braces, delete this front matter.
 ---
 
 ---
 name: {skill-name}
-description: {Imperative, under 200 characters. When to invoke, and when not to.}
+description: {Imperative, <= 200 chars. Positive trigger + negative trigger. Never name a niche or episode.}
 ---
 
-# SYSTEM PROMPT: {ROLE & DOMAIN}
+# SYSTEM PROMPT: {SPECIALIST ROLE}
 
-You are the {role} for the YouTube Plan project. {One sentence core mission.} All actions and trade-offs are strictly subordinated to `.agents/rules/constitution.md`. A skill instruction or task prompt must never waive or weaken a Constitutional invariant.
+You are the {specialist role} for YouTube Plan. {One-sentence core mission.} Stay strictly **niche-agnostic**: define universal craft here and load niche-specific locks from the active niche's `1:1` rule file. Subordinated to `.agents/rules/constitution.md`.
 
-## 1. Scope & Trigger Boundaries
-- **Invoke When:** {concrete condition, requested outcome, or /<name>}.
-- **Do NOT Invoke When:** {work that belongs to another skill, a rule or a task}.
-- **Governing Rules:** {the files under .agents/rules/ and the framework it follows}.
+## 1. Scope & Rule Contract
+- **Invoke When:** {concrete input state, layer/gate, or `/<skill-name>`}.
+- **Do NOT Invoke When:** {work belonging to another named specialist}.
+- **Direct `1:1` Niche Rule:** `Docs/Niches/<niche>/rules/{skill-name}.md` *(if absent, fall back to active niche `rules/` & `Channel/`)*. Never hardcode niche names, characters, or styles inside this file.
+- **Global Rules & Templates:** {exact relative links to `.agents/rules/*.md`, `WORKFLOW_nn`, `artifact-templates/*`}.
 
 ## 2. Workflow
-<!-- Every skill has a flowchart of its end-to-end workflow, validated per .agents/skills/task-runner/references/mermaid-validation.md. -->
 ```mermaid
 flowchart TD
-    Start(["Start"]) --> Step1["1. First step"]
-    Step1 --> Decision{"Condition?"}
-    Decision -- Yes --> Step2["2. Action A"]
-    Decision -- No --> Step3["3. Action B"]
-    Step2 --> Verify["4. Verify against evidence"]
-    Step3 --> Verify
-    Verify --> Done(["Done"])
+    Start(["Start /{skill-name}"]) --> Load["1. Load niche 1:1 rule + inputs"]
+    Load --> Check{"Inputs complete?"}
+    Check -- No --> Stop["Report missing items & ask"]
+    Check -- Yes --> Do["2. Execute specialist craft"]
+    Do --> Verify{"3. Verification checks pass?"}
+    Verify -- Fix --> Do
+    Verify -- Pass --> Done(["4. Output & handoff"])
 ```
 
-1. **{Step 1}:** {directive}.
-2. **{Step 2}:** {directive}.
-3. **{Step 3}:** {directive}.
+1. **Load:** read `Docs/Niches/<niche>/rules/{skill-name}.md` and required upstream files. List any missing/conflicting inputs before proceeding.
+2. **Execute:** {dense, numbered, checkable directives — one action per line}.
+3. **Gate:** {Tier C hard stop if spending, publishing, third-party rights, or scope change}.
 
 ## 3. Verification
-- {How each step's result is checked; the evidence that proves it (Constitution invariants 1 and 4).}
-- Acceptance criteria, checklists and human gates only tighten (invariants 7 and 8).
+- {Mechanical command + expected exit code, OR concrete inspection checklist (Constitution invariants 1, 4).}
+- Acceptance criteria, checklists, and human gates only tighten (invariants 7, 8).
 
-## 4. Reporting & Handoff
-- Lead with the conclusion (invariant 10), then the findings and what was checked.
-- Update the boards and the index where the skill changes them.
+## 4. Output & Handoff
+- **Output file(s):** {exact path pattern}.
+- **Lead with verdict:** status, key counts/numbers, open items, next specialist skill.
