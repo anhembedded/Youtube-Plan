@@ -2,7 +2,7 @@
 
 > Chủ dự án đã rà và lọc xong ngày `2026-12-28` (`208 + 13 stage1b → 166` file đã giữ lại, có bổ sung `image.png` mới ở `huyen/stage4-fallen/`). Toàn bộ ảnh gốc tại `long/vi/produce/VP-905_vi/assets/img/` vẫn nguyên vẹn.
 >
-> **Lưu ý Git (`LOCAL-ONLY`):** `166` file ảnh (`116.5 MB`) hiện **chỉ nằm cục bộ trên ổ đĩa, chưa đẩy lên Git / chưa đăng ký Drive ID** (tránh nhân đôi dữ liệu với `VP-905_vi/assets/img/`).
+> **Lưu ý Git:** Toàn bộ `166` file ảnh (`116.5 MB`, mọi file `< 50 MiB`) được **lưu trực tiếp trong Git** để dự phòng cắt thêm khi cần.
 
 | Thư mục | Số ảnh | Vai trò & Lưu ý khóa |
 | :--- | ---: | :--- |

@@ -2,7 +2,7 @@
 
 > **Nguồn sự thật duy nhất về anchor nhân vật của tập *Làm Đĩ*.** Toàn bộ `12` anchor cũ (`01-huyen-anchor.png..12-huyen-den-do-anchor.png`) đã được gỡ bỏ ngày `2026-12-28`. Khi tạo bất kỳ cảnh phim mới nào, chỉ đính kèm **tối đa `3–4` file** từ danh mục dưới đây.
 >
-> **Lưu ý Git / máy mới (`LOCAL-ONLY`):** Chỉ `5` master PNG ở thư mục gốc (`huyen-5-stages-board.png`, `huyen-01-identity.png`, `ong-phan-cha.png`, `kim.png`, `tan.png`) và `refs-huyen-owner/` (`5` ảnh) được đẩy lên Git. Hai thư mục **`boards/` (`179.2 MB`, `20` bảng `4K`)** và **`candidates/` (`116.5 MB`, `166` ảnh gốc trích từ `VP-905_vi`)** hiện **chỉ nằm cục bộ trên ổ đĩa** (chưa đẩy Git / chưa có Drive ID) để tránh phình repo.
+> **Lưu ý Git:** Toàn bộ bộ anchor (`5` master PNG gốc + `refs-huyen-owner/` + `boards/` `20` bảng `4K` + `candidates/` `166` ảnh đã lọc) đều được **lưu trực tiếp trong Git** (mọi file `< 50 MiB` theo `D-028`).
 
 ## 1. Master Anchors & Khóa mặt gốc
 
