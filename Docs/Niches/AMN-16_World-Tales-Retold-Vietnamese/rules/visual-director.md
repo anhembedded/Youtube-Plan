@@ -3,7 +3,7 @@
 > **Quy tắc:** Mọi chỉ đạo hình ảnh của ngách `AMN-16` (*World Tales Retold in Vietnamese*) đi qua file này. Thứ tự ưu tiên: chỉ đạo mới nhất của chủ kênh → `00_PROJECT_CONSTITUTION.md` → file này → tài liệu chi tiết được dẫn link dưới đây.
 
 - **Định vị thẩm mỹ (*Pro North-Stars*):** *Điện ảnh sơn dầu văn học Việt Nam* — ánh sáng chia phe có chiều sâu, kể tâm lý/quyền lực ngoài lời thoại (`supplement / counterpoint / withhold`, test tắt tiếng vẫn đọc ra quan hệ).
-- **Chuẩn trình bày & 7 trụ điện ảnh (`VP-906`, `BP-05`):** [15_RULE_AMN16_IMAGE_AND_CINEMATIC_PROFILE.md](15_RULE_AMN16_IMAGE_AND_CINEMATIC_PROFILE.md) · bảng đối chiếu đạt/lỗi sân khấu phẳng: [Channel/visual-references/README.md](../Channel/visual-references/README.md) · chi tiết 3 lớp ý đồ điện ảnh: [12_RULE_PROMPT_HINH_Y_DO_DIEN_ANH.md](12_RULE_PROMPT_HINH_Y_DO_DIEN_ANH.md).
+- **Chuẩn trình bày, mỹ thuật & 7 trụ điện ảnh (`VP-906`, `BP-06`, `BP-05`):** [15_RULE_AMN16_IMAGE_AND_CINEMATIC_PROFILE.md](15_RULE_AMN16_IMAGE_AND_CINEMATIC_PROFILE.md) · bảng mẫu mỹ thuật **`BP-06`** & đối chiếu bố cục **`BP-05`**: [Channel/visual-references/README.md](../Channel/visual-references/README.md) · chi tiết 3 lớp ý đồ điện ảnh: [12_RULE_PROMPT_HINH_Y_DO_DIEN_ANH.md](12_RULE_PROMPT_HINH_Y_DO_DIEN_ANH.md).
 - **5 điều CẤM cứng:**
   1. Dàn hàng ngang `≥ 3` người cùng trục X, sáng đều phẳng, hoặc nhà cắt đôi kiểu hộp búp bê (*cutaway*).
   2. Mặt/tay sần impasto đắp vữa, glossy/doll, hoặc filter nhựa.

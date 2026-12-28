@@ -1,4 +1,4 @@
-# 15 — AMN-16 Image & Cinematic Presentation Profile (`VP-906`, `BP-05`)
+# 15 — AMN-16 Image & Cinematic Presentation Profile (`VP-906`, `BP-05`, `BP-06`)
 
 > **Nguồn sự thật riêng của ngách `AMN-16` (*World Tales Retold in Vietnamese*).** Tài liệu này tách toàn bộ quy tắc đặc thù của `AMN-16` / *Làm Đĩ* ra khỏi bộ quy trình dùng chung. Mọi công đoạn chỉ đọc tài liệu này theo ngách đang chạy, **không** ghi cứng nội dung này vào quy trình toàn cục.
 
@@ -15,21 +15,21 @@
 
 ## 2. Mỹ thuật & khóa nhận diện đặc thù `AMN-16`
 
-- **Chất liệu chuẩn (`VP-906`):** sơn dầu lãng mạn, **da và tay mịn, sáng, matte tự nhiên**; impasto chỉ ở vải, rèm, gỗ, tường, mưa, nền. Cấm glossy/doll, cấm beauty-filter nhựa, cấm anime/airbrush. Da sần/đắp vữa = gen lại nguồn với đủ `3` ref (ảnh gốc + anchor đúng nhân vật + style mặt mịn đã duyệt), cấm vá bằng filter/blur/renderer.
+- **Chất liệu chuẩn (`VP-906`, `BP-06`):** sơn dầu lãng mạn, **da và tay mịn, sáng, matte tự nhiên**; impasto chỉ ở vải, rèm, gỗ, tường, mưa, nền. Cấm glossy/doll, cấm beauty-filter nhựa, cấm anime/airbrush. Da sần/đắp vữa = gen lại nguồn với đủ `3` ref (ảnh gốc + anchor đúng nhân vật + style mặt mịn **`BP-06`** `Channel/visual-references/samples/style-ref-*.jpg`), cấm vá bằng filter/blur/renderer.
 - **Ví dụ khóa nhân vật của *Làm Đĩ* (xem nguồn chuẩn duy nhất tại `Videos/<video>/assets/anchors/README.md`, không tự áp sang truyện khác):**
   - **Huyền:** *vừa yếu đuối vừa thách thức* (`huyen-5-stages-board.png` + `refs-huyen-owner/`), tóc đen dài qua vai mọi giai đoạn, đúng tuổi cảnh (gồm cả chặng **`~19–20t` chưa tân thời**), mắt khô mặc định (chỉ ướt đúng beat script gọi).
   - **Kim:** trung niên `~38–42`, **không ria, không kính**, mặt bóng rượu, răng hơi vàng (`kim.png`).
   - **Tân:** trung niên `~32–36`, **mặt thường** (vẻ hào hoa đến từ vét trắng, nhẫn kim cương tay trái, thái độ — lưu ý ứng viên `tan.png` hiện tại còn hơi bảnh).
   - **Ông phán (Cha Huyền):** `~50` tuổi, vét thẳng tắp khi đi làm/phòng khách (`ong-phan-cha.png`, cấm dáng `~70` khăn đóng chống gậy).
   - **Bà ấm:** áo bà ba lụa **đen** (cấm áo đỏ của Huyền).
-- **Bảng đối chiếu bố cục & 7 trụ điện ảnh (`BP-05`):** [Channel/visual-references/README.md](../Channel/visual-references/README.md).
+- **Bảng mẫu mỹ thuật kênh (`BP-06`) & đối chiếu bố cục `7` trụ điện ảnh (`BP-05`):** [Channel/visual-references/README.md](../Channel/visual-references/README.md).
 - **Chuẩn kiểm tra `AMN-16` tại Layer 7/8:** xem `cinematic-presentation.md §2.1 & §8` (7 trụ điện ảnh, Anti-Stage Gate, `face ≤ 1.06`, `macro ≤ 1.12`, `grain ≤ 0.015`, `0` mưa procedural, grade địa điểm gần trung tính).
 
 ## 3. Kim chỉ nam thẩm mỹ ("Pro North-Stars") & 5 điều CẤM cứng
 
 - **Định vị ngách:** *Điện ảnh sơn dầu văn học Việt Nam* — ánh sáng có chiều sâu và chia phe rõ, bố cục kể tâm lý/quyền lực thay vì minh họa chữ.
 - **Chuẩn tham chiếu (chỉ lấy ngôn ngữ ánh sáng/góc máy/chất liệu, không sao chép pose):**
-  - Mẫu đối chiếu nội bộ đã duyệt: **`BP-05`** tại [Channel/visual-references/README.md](../Channel/visual-references/README.md) (đặt cạnh nhau bản đạt vs. bản lỗi sân khấu phẳng).
+  - Mẫu đối chiếu nội bộ đã duyệt: **`BP-06`** (phong cách mỹ thuật kênh) & **`BP-05`** (đặt cạnh nhau bản đạt vs. bản lỗi sân khấu phẳng) tại [Channel/visual-references/README.md](../Channel/visual-references/README.md).
   - Tinh thần thị giác: khung cửa/lớp che chiều sâu kiểu phim điện ảnh nghệ thuật Đông Á + chân dung sơn dầu lãng mạn da mịn matte + hiện thực trang phục/đồ dùng đúng thời đại (vd Hà Nội `1930s`).
 - **5 điều CẤM cứng (gặp 1 lỗi là phải sửa mô tả hoặc tạo lại ảnh nguồn):**
   1. **Cấm sân khấu phẳng:** dàn hàng ngang `≥ 3` người cùng mặt phẳng trục X, sáng đều phẳng không chia phe, hoặc nhà cắt đôi kiểu hộp búp bê (*cutaway*).
