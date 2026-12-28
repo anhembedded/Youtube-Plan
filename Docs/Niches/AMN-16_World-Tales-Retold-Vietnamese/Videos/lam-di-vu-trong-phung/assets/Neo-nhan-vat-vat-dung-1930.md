@@ -1,5 +1,7 @@
 # Neo nhân vật + vật dụng — Hà Nội 1930
 
+> **Cập nhật `2026-12-28`:** Bộ `12` anchor cũ tại `assets/anchors/` đã lỗi thời (lệch tuổi ông phán, ria/kính Kim, thang sắc đẹp, phong cách giấy kem comic, thiếu nhân vật phụ bản khóa `2026-12-27`). Xem bộ **`18` prompt tạo lại anchor v2** (gồm khóa khí chất Huyền *vừa yếu đuối vừa thách thức*) tại [ANCHOR-PROMPTS-V2-2026-12-28.md](../long/vi/ANCHOR-PROMPTS-V2-2026-12-28.md) — lưu ảnh mới tại `assets/anchors/v2/`.
+
 Mỗi nhân vật kể cả phụ: sheet neo sạch nhiều góc (toàn thân chính diện/nghiêng/3-4/sau lưng, cận mặt chính diện/nghiêng, dáng hành động, dáng thư giãn) + vật dụng riêng + bảng màu. Thiếu neo chưa sản xuất cảnh đó. Huyền cần 4 phiên bản theo chặng đời, cùng một khuôn mặt.
 
 | Nhân vật | Neo/trang phục | Vật dụng kèm theo |
