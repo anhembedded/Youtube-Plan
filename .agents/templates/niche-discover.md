@@ -1,5 +1,5 @@
 ---
-description: The output of the Discover of one niche — Docs/Niches/AMN-n_<slug>/Research/Discover.md (the epic only plans and tracks), written by .agents/skills/discover-niche/SKILL.md. One subsection per evidence area DA-1 to DA-10 (Niche-Criteria §4); never a criteria list of its own. Copy it, fill every brace, delete this front matter and the comments.
+description: The output of the Discover of one niche — Docs/Niches/AMN-n_<slug>/Research/Discover.md (the epic only plans and tracks), written by .agents/skills/niche-research/SKILL.md. One subsection per evidence area DA-1 to DA-10 (Niche-Criteria §4); never a criteria list of its own. Copy it, fill every brace, delete this front matter and the comments.
 ---
 
 # Discover — AMN-{n} {tên ngách} (epic theo dõi: EPIC-{nnn})

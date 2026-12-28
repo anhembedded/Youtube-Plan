@@ -4,7 +4,7 @@ description: The format of a standalone task (Tasks/backlog/TASK-nnn_slug.md) or
 
 # {task id} — {the outcome, not the activity}
 
-<!-- TASK-nnn for a standalone task, EPIC-nnnA for an epic child. Choose one value for status, task type, reasoning demand, readiness, risk and size. Never hardcode specific AI model names. Remove optional fields that do not apply. Keep project/task prose free of AI-layer words (Constitution, Tier A/B/C, skill, hat, singular "invariant" — use "owner decision" and plural "invariants"). Contract rules: .agents/skills/execute-task/references/task-contract.md. Done through .agents/skills/execute-task/SKILL.md. -->
+<!-- TASK-nnn for a standalone task, EPIC-nnnA for an epic child. Choose one value for status, task type, reasoning demand, readiness, risk and size. Never hardcode specific AI model names. Remove optional fields that do not apply. Keep project/task prose free of AI-layer words (Constitution, Tier A/B/C, skill, hat, singular "invariant" — use "owner decision" and plural "invariants"). Contract rules: .agents/skills/task-runner/references/task-contract.md. Done through .agents/skills/task-runner/SKILL.md. -->
 **Status:** {🔵 Backlog / 🟡 In progress / ✅ Done (YYYY-MM-DD) / ❌ Cancelled (YYYY-MM-DD; reason)}
 **Task type:** {Research / Design / Execution / Review}
 **Reasoning demand:** {Low / Medium / High} — {why: cognitive complexity and ambiguity, distinct from Size and Risk}

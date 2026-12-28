@@ -2,7 +2,7 @@
 
 - **Ngách:** `{{NICHE_ID}}` — {{NICHE_TITLE}}
 - **Ngày khởi tạo:** {{DATE}}
-- **Vai trò:** Nguồn sự thật trực quan bắt buộc cho Tầng 6 (`06_VISUAL_STORYBOARD.md`), Tầng 7 (`review-preproduction`), Tầng 8 (`scenes.json` / `vidkit`) và kiểm định thành phẩm (`review-video`). Mọi ảnh tham chiếu đặt trong `samples/` và phải dưới `50 MiB/tệp` (`D-028`).
+- **Vai trò:** Nguồn sự thật trực quan bắt buộc cho Tầng 6 (`06_VISUAL_STORYBOARD.md`), Tầng 7 (`plan-qa`), Tầng 8 (`scenes.json` / `vidkit`) và kiểm định thành phẩm (`video-qa`). Mọi ảnh tham chiếu đặt trong `samples/` và phải dưới `50 MiB/tệp` (`D-028`).
 
 ---
 

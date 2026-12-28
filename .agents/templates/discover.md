@@ -4,7 +4,7 @@ description: The format of a Discover document — the project Discover (Docs/Pr
 
 # Discover — {the project, or EPIC-{nnn} short title}
 
-<!-- An epic writes one only when create-epic §4 calls for it. Every statement is a Fact (source and date checked), an Assumption (how to check it) or an Open question (who answers). Long research may live in its own file beside this one (Markdown or images only). -->
+<!-- An epic writes one only when epic-planner §4 calls for it. Every statement is a Fact (source and date checked), an Assumption (how to check it) or an Open question (who answers). Long research may live in its own file beside this one (Markdown or images only). -->
 | Field | Value |
 | :--- | :--- |
 | Version | {0.1} ({Draft / Reviewed}) |

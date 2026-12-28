@@ -23,7 +23,7 @@
 
 <!-- REQUIRED: VISUAL_SPECS_TABLE -->
 
-<!-- Trường: Tiêu chuẩn kiểm tra · Quy chuẩn bắt buộc theo `ACTIVE_PRODUCTION_PROFILE` · Kết quả đo thực tế (`vidkit` probe & `review-video`) · Trạng thái -->
+<!-- Trường: Tiêu chuẩn kiểm tra · Quy chuẩn bắt buộc theo `ACTIVE_PRODUCTION_PROFILE` · Kết quả đo thực tế (`vidkit` probe & `video-qa`) · Trạng thái -->
 ### Cổng Lint trước dựng (`Demo-First Gate`)
 - **Quy chuẩn bắt buộc theo `ACTIVE_PRODUCTION_PROFILE`:** `video-check` & `video-build --lint-only`: `0` lỗi, `0` cảnh báo `LINT-FOOTAGE-FIT` / `LINT-SFX-CEILING` / `LINT-MAP-EMPTY`
 - **Kết quả đo thực tế:** [Ghi kết quả lệnh lint & dựng thử `video-scene --quality sample`]
@@ -39,7 +39,7 @@
 - **Kết quả đo thực tế:** [Số frame & thời lượng thực tế]
 - **Trạng thái:** 🟢 Đạt
 
-### Kiểm tra Contact Sheet & Bảo toàn Hình khối Chủ thể (`review-video`)
+### Kiểm tra Contact Sheet & Bảo toàn Hình khối Chủ thể (`video-qa`)
 - **Quy chuẩn bắt buộc theo `ACTIVE_PRODUCTION_PROFILE`:** Soi 100% contact sheet (`0.0s..end`) đối chiếu ảnh gốc: `VI-1..VI-3` PASS, mọi vật thể/khí tài giữ trọn dáng nhận diện (không bị crop thành mảng tường/chi tiết rời mất bối cảnh, không hụt đỉnh/đáy ở ảnh dọc/siêu rộng), đóng 100% mục `chờ dựng`
 - **Kết quả đo thực tế:** [Số tấm contact sheet đã mở kiểm; kết quả đối chiếu ảnh gốc & `VI-1..3`]
 - **Trạng thái:** 🟢 Đạt
@@ -116,7 +116,7 @@
 - [ ] `[QG8-CRIT-1]` (`[RULE-08-ENGINEERING-FIDELITY]`): Demo/Scene-First Gate followed (`video-check` & `video-build --lint-only` pass with `0` errors / `0` `LINT-FOOTAGE-FIT` / `0` `LINT-AI-DISCLOSURE` warnings); master `.mkv` rendered in `1080p+`, `30 fps` (or `24 fps` when `CED-01` profile is bound per D-183), H.264/AAC with `0` dropped frames, actual required layers/motion/alpha verified, and all deferred `chờ giọng` / `chờ dựng` items from `07_REVIEW_REPORT.md` resolved.
 - [ ] `[QG8-CRIT-2]`: Measured audio probes confirm the approved delivery targets, normally **−14 LUFS integrated (±1.0)** and **≤ −1 dBTP**. Measured configured-voice timing and listening evidence confirm the render preserves approved spoken copy, pronunciation, intelligibility, cues and intentional silence.
 - [ ] `[QG8-CRIT-3]` (`[RULE-08-SAFE-ZONE]`): Subtitles 100% synchronized word-for-word, spelled accurately, clear of the target platform UI and other text, with container/subtitle policy D-185 verified (document `N/A — no speech` where applicable; Long clean picture + soft track; Short burned + `*_CC_youtube.srt` sidecar with 0 embedded streams in `.mkv`), and actual audio-to-script comparison recorded separately.
-- [ ] `[QG8-CRIT-4]` (`[RULE-08-MAP-CHECK]` & Contact-Sheet Audit): 100% of second-by-second contact sheets inspected via `review-video` (`0` unresolved `FLAG` rows) and cross-checked against full raw `VA-*` sources for whole-object legibility (no unrecognized over-cropped fuselage/wall fragments or clipped top/bottom aircraft parts on portrait/wide plates); each map communicates its purpose on mute with needed disclosure. Verify motion when specified (`[RULE-06-MAP-SELF-EXPLANATORY]`). Doubtful frames read with `video-frame --info`; `video-doctor`, the layout lint rules and `video-sound` answered (`.agents/skills/use-vidkit/references/inspection.md`).
+- [ ] `[QG8-CRIT-4]` (`[RULE-08-MAP-CHECK]` & Contact-Sheet Audit): 100% of second-by-second contact sheets inspected via `video-qa` (`0` unresolved `FLAG` rows) and cross-checked against full raw `VA-*` sources for whole-object legibility (no unrecognized over-cropped fuselage/wall fragments or clipped top/bottom aircraft parts on portrait/wide plates); each map communicates its purpose on mute with needed disclosure. Verify motion when specified (`[RULE-06-MAP-SELF-EXPLANATORY]`). Doubtful frames read with `video-frame --info`; `video-doctor`, the layout lint rules and `video-sound` answered (`.agents/skills/vidkit-operator/references/inspection.md`).
 - [ ] `[QG8-CRIT-5]` (`[RULE-08-PACKAGING-CONTINUITY]`, `D-233`): `Publish-Pack.md` passes the **7-Point Audience-First Audit** aligned with `PACKAGING-LOCKED` (`03` Module 2 & `01_EDITORIAL_DIRECTION.md` §3; any proposed change clearly flagged for Owner `HG-3`): Audience Intent/Surface/Payoff verified against cut, 2–3 distinct promise-pair options (`<= 55` Short / `< 60` Long unless justified; zero AI clichés, causal inflation, or `"Every"/"NO AI"/"real footage"` overclaims), benefit-first Description, human Pinned Comment (D-053, zero internal `[SRC-xx]`/`[F-xx]` leaks), and rendered thumbnail/cover inspected on frame.
 - [ ] `[QG8-CRIT-6]` (`Step 5 Niche Publishing Deliverables`): All niche-specific publishing deliverables declared at `QG-1` / Layer 0 verified (Selected Sources card, End-Screen space, public Research Notes timecode match, AI disclosure / provenance compliance; else marked `N/A`).
 - [ ] `[QG8-CRIT-7]`: Verify the exported film with sound against the approved opening, visual payoffs, legibility, pacing and ending. For Long, inspect the full export for comprehension, purposeful holds, card sequences, continuity and actual listening quality.

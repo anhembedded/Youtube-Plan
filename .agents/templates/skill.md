@@ -1,5 +1,5 @@
 ---
-description: The format of a repository skill under .agents/skills/<name>/SKILL.md (.agents/skills/create-skill/SKILL.md). Copy it, fill every brace, delete this front matter and instructional comments.
+description: The format of a repository skill under .agents/skills/<name>/SKILL.md (.agents/skills/skill-builder/SKILL.md). Copy it, fill every brace, delete this front matter and instructional comments.
 ---
 
 ---
@@ -17,7 +17,7 @@ You are the {role} for the YouTube Plan project. {One sentence core mission.} Al
 - **Governing Rules:** {the files under .agents/rules/ and the framework it follows}.
 
 ## 2. Workflow
-<!-- Every skill has a flowchart of its end-to-end workflow, validated per .agents/skills/execute-task/references/mermaid-validation.md. -->
+<!-- Every skill has a flowchart of its end-to-end workflow, validated per .agents/skills/task-runner/references/mermaid-validation.md. -->
 ```mermaid
 flowchart TD
     Start(["Start"]) --> Step1["1. First step"]

@@ -80,7 +80,7 @@ A change is done only when: it cites the `VK-nn` it serves; its tests exist at t
 ## 8. Vocabulary
 1. **Names follow the project Vocabulary** (`Docs/VOCABULARY/README.md` section 4): class, document and commit wording use the defined spelling; no second name for a defined term (document rules 15).
 2. **A new term, class family or concept is added to Vocabulary section 4 in the same change** that introduces it; a renamed term is changed everywhere; a retired term moves to the retired section.
-3. **Every design document and every `docs/` index links the Vocabulary** at its head; the `develop-vidkit` skill reads it first (`.agents/skills/develop-vidkit/SKILL.md`).
+3. **Every design document and every `docs/` index links the Vocabulary** at its head; the `vidkit-dev` skill reads it first (`.agents/skills/vidkit-dev/SKILL.md`).
 
 ## 9. No hard assumptions (owner, D-076)
 1. **The core only builds video.** `core`, `scene`, `fx`, `audio`, `media` and `render` know nothing about a channel, niche, platform, frame size or length.

@@ -16,7 +16,7 @@ Welcome to the **YouTube-Plan** workspace. This repository manages the plans, de
 ## 2. Rules & Customizations
 Detailed project rules and guidelines are maintained in [.agents/rules/](.agents/rules):
 - **Constitution**: [constitution.md](.agents/rules/constitution.md)
-- **Image Generation**: [image-generation.md](.agents/rules/image-generation.md) *(Gemini/AI assistants MUST NOT generate images; output prompt + reference image paths for the Owner to generate)*
+- **Image Generation**: [image-generation.md](.agents/rules/image-generation.md) *(Default: Owner generates; assistant outputs prompt + reference image paths — generates a named batch only when explicitly delegated by the Owner)*
 - **ElevenLabs Audio**: [elevenlabs-audio.md](.agents/rules/elevenlabs-audio.md) *(`eleven_v4` only, acting-only tags, `eleven_music_v2_5` instrumental, Tier C credits)*
 - **Document Rules**: [document-rules.md](.agents/rules/document-rules.md)
 - **AI Glossary**: [ai-glossary.md](.agents/rules/ai-glossary.md)
@@ -27,4 +27,4 @@ Workspace skills are available in [.agents/skills/](.agents/skills).
 ## 3. Starting a session
 The owner creates `.agents/HANDOVER.md` when transferring work between AI assistants. If it exists, read it first; its absence is normal.
 
-Before acting on a request, find where the work stands: read `Docs/README.md` §1 (Next, Waiting for the owner) and the `## Resume` section of every task marked 🟡 In progress under `Tasks/`. When the owner asks what to do next or to continue, continue from the next action of those Resume sections, using the skill that covers it (a video step: the skill of its layer, see the layer table in `.agents/skills/create-epic/SKILL.md` §3). Before ending a turn that leaves a task unfinished, update its Resume section (last verified result, unchecked criteria, blocker, next action); the guard fails an in-progress task that has none.
+Before acting on a request, find where the work stands: read `Docs/README.md` §1 (Next, Waiting for the owner) and the `## Resume` section of every task marked 🟡 In progress under `Tasks/`. When the owner asks what to do next or to continue, continue from the next action of those Resume sections, using the skill that covers it (a video step: the skill of its layer, see the layer table in `.agents/skills/epic-planner/SKILL.md` §3). Before ending a turn that leaves a task unfinished, update its Resume section (last verified result, unchecked criteria, blocker, next action); the guard fails an in-progress task that has none.

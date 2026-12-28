@@ -1,5 +1,5 @@
 ---
-description: The format of an epic's README.md under Tasks/epics/EPIC-nnn_slug/ (.agents/skills/create-epic/SKILL.md). Copy it, fill every brace, delete this front matter.
+description: The format of an epic's README.md under Tasks/epics/EPIC-nnn_slug/ (.agents/skills/epic-planner/SKILL.md). Copy it, fill every brace, delete this front matter.
 ---
 
 # EPIC-{nnn} — {the outcome}
@@ -8,7 +8,7 @@ description: The format of an epic's README.md under Tasks/epics/EPIC-nnn_slug/ 
 - **Status:** {🔵 Planned / 🟡 Phase n in progress / ✅ Done (YYYY-MM-DD) / ❌ Cancelled (YYYY-MM-DD; reason)}
 - **Origin:** {PRO-nnn, the Plan document, or the owner's words quoted once and translated}
 - **North star:** {the project document under `Docs/` this epic delivers, or its charter under `Docs/`; the epic summarises it and does not repeat it}
-- **Phases:** {one entry per optional phase, written or skipped with the reason (create-epic §4), e.g. `Charter: skipped — project Clarify covers it · Discover: written · De-risk: skipped — no costly assumption`}
+- **Phases:** {one entry per optional phase, written or skipped with the reason (epic-planner §4), e.g. `Charter: skipped — project Clarify covers it · Discover: written · De-risk: skipped — no costly assumption`}
 - **Tracking:** the epic's `TRACKING.md` (required; its Gantt is refreshed whenever a child changes state)
 - **Decisions (optional):** {Docs/Decisions/D-{nnn}_{slug}.md — one line per record}
 - **Dependencies:** {other epic or task links and prerequisites, or None}
@@ -24,7 +24,7 @@ description: The format of an epic's README.md under Tasks/epics/EPIC-nnn_slug/ 
 | {…} | {…} | {e.g. target, until the owner confirms it} |
 
 ## 3. Child tasks, ordered by risk
-<!-- This table is the epic's Kanban: it is rendered in chat before any child starts or resumes. Separate Research/Design tasks from Execution and Review tasks (.agents/skills/execute-task/references/task-contract.md). State each child's task type, reasoning demand and readiness in its row without hardcoding model names. Refresh each status from evidence. -->
+<!-- This table is the epic's Kanban: it is rendered in chat before any child starts or resumes. Separate Research/Design tasks from Execution and Review tasks (.agents/skills/task-runner/references/task-contract.md). State each child's task type, reasoning demand and readiness in its row without hardcoding model names. Refresh each status from evidence. -->
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
 | {EPIC-nnnA, linked to its task file} | {outcome (`Research` / `Design` / `Execution` / `Review` · Reasoning: `Low` / `Medium` / `High`)} | {task ids or None} | {🟢 / 🟡 / 🔴} | {🔵 Planned / 🟡 In progress / ✅ Done / ❌ Cancelled (`Draft` / `Ready` / `Blocked`)} |

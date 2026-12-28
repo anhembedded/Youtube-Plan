@@ -6,7 +6,7 @@ IDs cited but never defined, the assumption log and the source register,
 the document map and the board, project documents free of AI-process words, the assumption backbone (epic folders hold only planning, settled assumptions and closed risks cite their evidence, no hardcoded charter-ID ranges in assistant files, niche Discover has its Clarify trace),
 Executable Task Contract classification and Definition of Ready (DoR) structural completeness on Ready tasks (structural check only, never a substitute for substantive quality review),
 and no secrets. Exit code 1 lists every finding; 0 means all checks passed.
-Rules: .agents/rules/document-rules.md; checks: .agents/skills/Project-Manager/references/framework.md §5.
+Rules: .agents/rules/document-rules.md; checks: .agents/skills/pm/references/framework.md §5.
 
 Usage: python3 .github/scripts/check_docs.py [--extract-mermaid DIR] [--diff] [--jobs N]
 """
@@ -497,7 +497,7 @@ def _md_table_data_rows(block):
 
 
 def validate_task_contract_text(path, text):
-    """Mechanical structural validation of an Executable Task Contract (.agents/skills/execute-task/references/task-contract.md).
+    """Mechanical structural validation of an Executable Task Contract (.agents/skills/task-runner/references/task-contract.md).
 
     Enforces classification headers and Definition of Ready (DoR) structural completeness on Execution tasks marked Ready.
     Legacy tasks without classification headers are skipped for backward compatibility.

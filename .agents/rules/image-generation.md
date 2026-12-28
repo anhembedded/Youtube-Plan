@@ -50,7 +50,7 @@ When preparing a YouTube `16:9` Thumbnail or `9:16` Shorts/Reels Cover prompt fo
 
 ### Acceptance gate before delivery
 
-Inspect every generated image at full size before showing or committing it. Check: anatomy and inter-character scale; face identity against anchors; costume age/stage; grid count and reading order; subtitle band clear of faces/hands/key props; no text, letters, numbers, UI, badges or watermarks; prop logic; emotion restraint. Report defects found in the same message as the images. A praised image is not a locked style until the Owner confirms it.
+Inspect every generated image at full size before showing or committing it. Check: anatomy and inter-character scale; face identity against anchors; costume age/stage; grid count and reading order (comic-page mode only); subtitle band clear of faces/hands/key props (**legacy comic/reserved-band layouts only** — `VP-906` cinematic full-bleed uses full `16:9` with no reserved subtitle band); no text, letters, numbers, UI, badges or watermarks; prop logic; emotion restraint. Report defects found in the same message as the images. A praised image is not a locked style until the Owner confirms it.
 
 ### Binary asset delivery to the repository
 

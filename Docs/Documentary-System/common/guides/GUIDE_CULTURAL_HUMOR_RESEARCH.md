@@ -2,7 +2,7 @@
 
 - **Scope:** All channels and niches in YouTube Plan (adapt voice, language, and cultural register to each channel's target audience; never impose one niche's humor onto another).
 - **Principle:** *Researching the topic tells us **what** to say. Researching the audience's living culture tells us **how** to say it so people enjoy listening.*
-- **Companion gate:** `AER — Audience Experience Lens` (`11` Experience Gaps, `.agents/skills/review-preproduction/SKILL.md` Step `2a`).
+- **Companion gate:** `AER — Audience Experience Lens` (`11` Experience Gaps, `.agents/skills/plan-qa/SKILL.md` Step `2a`).
 
 ---
 
