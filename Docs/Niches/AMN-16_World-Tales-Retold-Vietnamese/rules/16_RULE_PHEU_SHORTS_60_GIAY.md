@@ -77,3 +77,11 @@
 - TikTok biến thể Short 208 đã đăng public 2026-12-28 trên @thegioitruyencotichvn2: https://www.tiktok.com/@thegioitruyencotichvn2/video/7724364207541456129
 - TikTok biến thể Short 210 đã đăng public 2026-12-28 trên @thegioitruyencotichvn2: https://www.tiktok.com/@thegioitruyencotichvn2/video/7724364995533769991
 - Khai báo AI bật; bình luận kênh kèm link YouTube đã đăng, nhưng web TikTok không ghim được — ghim cần app điện thoại.
+
+## 10. Build lại từ đầu — cấm dùng lại hình/giọng video dài (owner lệnh 2026-12-28 21:47 "build lai từ đầu đi")
+
+1. Short phễu phải build LẠI TỪ ĐẦU: kịch bản hook viết mới riêng cho Short; hình dọc gen mới nguyên bức bám neo nhân vật/bối cảnh, không dùng lại khung hình của video dài; inset/meme/comic gen mới; giọng thu mới theo kịch bản Short với đúng cast đã duyệt; slowmotion mượt, karaoke vùng trên, CTA giọng đọc mẫu chung.
+2. Mỗi nền một biến thể build riêng: YouTube/TikTok/Facebook khác mở đầu hook, thứ tự cảnh, inset, cover/thumbnail, caption. Cấm bê cùng một file qua nền khác chỉ đổi caption/cover.
+3. Bản sửa tạm từ bản cũ (ví dụ Lão Hạc 209 bản 217 sửa inset từ 216) không đăng nếu owner không duyệt riêng; phải build lại từ đầu mã PA2 mới.
+4. Short đã public và owner đã duyệt (ví dụ 208/210 YouTube/TikTok) giữ nguyên, không xóa/đăng lại bản trùng trừ khi owner lệnh riêng.
+5. Vẫn giữ toàn bộ chuẩn trên: inset lớn tách nhau không double/che, nhân vật nhắc tới hiện rõ đúng đoạn, meme giảm khi chuyển bi cắt hẳn bi cuối, comic ghi kịch bản/shot plan trước render, thumbnail vùng an toàn kiểm crop 3:4 + 1:1, sản xuất trước owner duyệt rồi hẹn giờ.
