@@ -1,0 +1,15 @@
+# AMN-16 — `image-qa` (Điểm vào duy nhất)
+
+> **Quy tắc:** Điểm vào duy nhất cho vòng kiểm tra độc lập ảnh AI đã tạo của ngách `AMN-16` (*World Tales Retold in Vietnamese*) trước khi đưa vào `timeline.json` hoặc Drive chính.
+
+- **Chuẩn đối chiếu bắt buộc:**
+  - Khóa mỹ thuật & 5 điều CẤM cứng (`VP-906`, `BP-05`): [15_RULE_AMN16_IMAGE_AND_CINEMATIC_PROFILE.md](15_RULE_AMN16_IMAGE_AND_CINEMATIC_PROFILE.md).
+  - Mẫu đối chiếu đạt / lỗi sân khấu phẳng (`BP-05`): [Channel/visual-references/README.md](../Channel/visual-references/README.md).
+  - Khóa nhân vật & trang phục theo từng cảnh: lấy trực tiếp từ `06_COMIC_PAGE_DIRECTION.md §1a–§1b` của tập đang làm (không nhớ mang máng).
+- **Lỗi đặc thù `AMN-16` phải soi kỹ (`DEF-1..DEF-8`):**
+  1. **`DEF-8` Da sần / đắp vữa (`Critical/Major`):** soi `100%` mặt, cổ, tay — sơn dầu lãng mạn `AMN-16` bắt buộc **da/tay mịn matte**, impasto chỉ ở vải/rèm/gỗ/tường/nền. Da sần = **`REGEN_3REF`** (cấm vá bằng filter/blur trong bộ dựng).
+  2. **`DEF-1` Sai tuổi & nét nhân vật:** *Làm Đĩ* ví dụ — Huyền tóc đen dài qua vai đẹp đúng tuổi cảnh (không già/tiều tụy quá mức); Kim `~38–42` không ria/không kính; Tân `~32–36` mặt thường; ông phán `~50` vét thẳng (cấm dáng `~70` khăn đóng chống gậy).
+  3. **`DEF-2` Trang phục ngữ cảnh & thời đại `1930s`:** ở nhà áo cánh/bà ba, **cấm** áo dài ra phố lọt vào cảnh ngủ/vừa thức dậy/làm bếp nếu không có lý do; bà ấm áo đen (cấm áo đỏ Huyền); cấm đồ hiện đại (khóa kéo nhựa, đồng hồ điện tử, kính râm hiện đại).
+  4. **`DEF-5` & `DEF-6` Gương & đạo cụ cặp:** đôi giày, khuyên tai, nhẫn, mũ phớt, sổ nợ, quyển nhật ký — kiểm tra đồng màu/hình trái–phải và tính liên tục giữa các cảnh (mũ đã rơi không còn trên đầu).
+  5. **`DEF-7` Anti-Stage Gate (`BP-05`):** chặn ngay dàn hàng ngang `≥ 3` người cùng trục X, nhà cắt đôi kiểu hộp búp bê (*cutaway*), sáng đều phẳng, pose album cưới/khóc lố mặc định, tranh có chữ/số/UI/watermark.
+- **Quyết định cuối:** mọi ảnh `Critical` hoặc `Major` đều chặn chưa cho vào `timeline.json`; báo lỗi trung thực theo bảng từng file và chuyển lại bước sửa nguồn (hoặc duyệt chốt thẩm mỹ cuối cùng bởi chủ kênh).

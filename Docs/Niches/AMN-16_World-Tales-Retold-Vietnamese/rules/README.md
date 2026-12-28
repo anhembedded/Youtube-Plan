@@ -8,6 +8,7 @@
 | :--- | :--- |
 | `visual-director` | [visual-director.md](visual-director.md) |
 | `image-producer` | [image-producer.md](image-producer.md) |
+| `image-qa` | [image-qa.md](image-qa.md) |
 | `audio-director` | [audio-director.md](audio-director.md) |
 | `voice-director` | [voice-director.md](voice-director.md) |
 | `storyboard` | [storyboard.md](storyboard.md) |

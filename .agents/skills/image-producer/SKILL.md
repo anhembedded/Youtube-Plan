@@ -51,4 +51,4 @@ flowchart TD
 ## 3. Verification & Handoff
 - Verify all anchor and target paths exist on disk before handoff.
 - Report `PASS / Minor / Major / Critical` counts with exact defect list and file paths; never claim style lock without Owner confirmation.
-- Respect binary delivery rules (`image-generation.md §2`, `D-028` `< 50 MiB/file`). Hand approved assets + manifest (`md5`/size) to `vidkit-operator` and `video-qa`. Never push/merge unasked.
+- Respect binary delivery rules (`image-generation.md §2`, `D-028` `< 50 MiB/file`). Hand returned batches to independent [`image-qa`](../image-qa/SKILL.md) before locking them into the manifest/`vidkit-operator`. Never push/merge unasked.

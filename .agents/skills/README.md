@@ -24,13 +24,14 @@
 | [`script-polisher`](script-polisher/SKILL.md) | **L5 (ear)** — spoken syntax, rhythm, narrator voice | `edit-narration` |
 | [`voice-director`](voice-director/SKILL.md) | **L5b** — vocal performance, Audio Tags, TTS branch | `direct-voice-acting` |
 
-## Video Pipeline — Picture, Sound & Images (`4`)
+## Video Pipeline — Picture, Sound & Images (`5`)
 | Skill | Layer / Role | Previous name |
 | :--- | :--- | :--- |
 | [`storyboard`](storyboard/SKILL.md) | **L6 (`QG-6`)** — assembler, stock check, HTML review page | `write-storyboard` |
 | [`visual-director`](visual-director/SKILL.md) | **L6** — scene subtext, cinematic full-bleed / comic direction | `direct-2d-animation` |
 | [`audio-director`](audio-director/SKILL.md) | **L6** — 4-layer sound, AV matrix, Foley, LUFS | `direct-audio` (`direct-comic-audio`) |
-| [`image-producer`](image-producer/SKILL.md) | **L6** — 5-part prompts, delegated batches, 5-axis QA | `produce-images` (`generate-amn16-images`) |
+| [`image-producer`](image-producer/SKILL.md) | **L6** — 5-part prompts, delegated batches, regen fixes | `produce-images` (`generate-amn16-images`) |
+| [`image-qa`](image-qa/SKILL.md) | **L6 (QA)** — independent 8-class review of generated images (`DEF-1..DEF-8`) | *(new)* |
 
 ## QA, Build & Publish (`7`)
 | Skill | Layer / Role | Previous name |
