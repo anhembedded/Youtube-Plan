@@ -14,14 +14,14 @@ Mỗi nhân vật kể cả phụ: sheet neo sạch nhiều góc (toàn thân ch
 | Quý | vest tối, mũ phớt | đồng hồ quả quýt |
 | Lưu | vest học trò/áo the | sách, thư tuyệt mệnh |
 | Kim | vest Tây, **không ria/không kính**, mặt bóng rượu, răng vàng nhẹ | ô tô, đồng hồ đeo tay, ly rượu |
-| Tân | vest trắng, mặt thường ~40–45 không tài tử (`08-tan-anchor-plain.webp`, VA-314) | nhẫn kim cương tay trái, xe hơi, hộp nữ trang |
+| Tân | vest trắng, mặt thường ~32–36 *(bản cũ `08-tan-anchor-plain.webp` `VA-314` ~40–45 chỉ còn trên Drive; hiện xem `anchors/tan.png`)* | nhẫn kim cương tay trái, xe hơi, hộp nữ trang |
 | Cha Huyền | khăn xếp/vest | gậy, cặp da công sở |
 | Mẹ Huyền | áo dài tối khăn vấn | tràng hạt/quạt nan |
 | Vợ bé | áo dài hoa | hộp phấn, gương tay |
 | Anh trai | vest học trò | sách đèn học |
 | Bà chủ nhà thổ | áo dài nhung | quạt, sổ ghi nợ, chìa khóa |
 | Bạn gái tân thời | áo dài cách tân | tạp chí thời trang, túi xách |
-| Người hầu nhà Kim | ~40 plain, áo cánh nâu, tóc vấn (`14-nguoi-hau-anchor.webp`, VA-315) | khay trà/rượu, chổi |
+| Người hầu nhà Kim | ~40 plain, áo cánh nâu, tóc vấn *(bản cũ `14-nguoi-hau-anchor.webp` `VA-315` chỉ còn trên Drive; hiện xem `anchors/boards/board-nguoi-hau.png`)* | khay trà/rượu, chổi |
 
 ## Bối cảnh/vật dụng thời đại
 Phố Hà Nội 1930, xe kéo tay, xe đạp, tramway, đèn dầu/đèn điện vàng, nhà hát lớn, cà phê, ga Hàng Cỏ, tiệm vàng, nhà thổ có giấy phép (biển mờ không chữ), áo dài, khăn xếp, vest, mũ phớt. Master hình không chữ đọc được; chữ Việt/JA/EN xuất lớp riêng.

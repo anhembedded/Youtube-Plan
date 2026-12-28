@@ -1,6 +1,10 @@
 # Bộ Prompt Tạo Lại Anchor Nhân Vật v2 — *Làm Đĩ* (`AMN-16`, `2026-12-28`)
 
-> **Mục đích:** Thay thế hoàn toàn bộ `12` anchor cũ (`assets/anchors/`) đang lệch tuổi, lệch tạo hình, sai chuẩn mỹ thuật (`VP-906`), và thiếu các nhân vật quan trọng trong bản khóa `05_SCRIPT.md` (`2026-12-27`, `21` cảnh / `790 T-ID`). Chủ dự án tự tạo ảnh bằng công cụ ngoài và chép file về đúng đường dẫn `assets/anchors/<filename>`.
+> **Trạng thái `2026-12-28` (bản khóa hiện tại tại [assets/anchors/README.md](../../assets/anchors/README.md)):**
+> - **Đã hoàn tất & xóa `12` anchor cũ (`01..12*`):** đã có `huyen-5-stages-board.png` + `refs-huyen-owner/` (`5` chặng gốc), `huyen-01-identity.png`, `ong-phan-cha.png` (`PASS`), `kim.png` (`ACCEPT_MINOR`), `tan.png` (ứng viên chính), và **`20` bảng `4K` `boards/`** (che phủ `quy`, `luu`, `me-huyen`, `ba-hai-vo-be`, `nguoi-dan-toi`, `ba-am-ba-chu`, `nguoi-hau`, `ban-tan-thoi` một phần, `props`).
+> - **Còn thiếu, CẦN TẠO MỚI:** **`#14 ba-hoi-chaperone.png`** (`SC-11`), **`#15 chu-khach-san-saigon.png`** (`SC-14`), và *(tùy chọn)* `#17 sc06-ban-tan-thoi-lineup.png`.
+>
+> **Mục đích gốc:** Thay thế hoàn toàn bộ `12` anchor cũ đang lệch tuổi, lệch tạo hình, sai chuẩn mỹ thuật (`VP-906`), và thiếu các nhân vật quan trọng trong bản khóa `05_SCRIPT.md` (`2026-12-27`, `21` cảnh / `790 T-ID`). Chủ dự án tự tạo ảnh bằng công cụ ngoài và chép file về đúng đường dẫn `assets/anchors/<filename>`.
 >
 > **Phong cách chung bắt buộc (`VP-906`, `15_RULE_AMN16_IMAGE_AND_CINEMATIC_PROFILE.md`):** Tranh sơn dầu văn học lãng mạn Hà Nội `1930s`. **Da mặt, cổ, bàn tay mịn, sáng, matte tự nhiên**; nét cọ impasto **chỉ** ở vải, gỗ, tường, nền. **Không** chữ, **không** nhãn tên, **không** watermark, **không** viền giấy kem comic cũ, **không** da sần đắp vữa, **không** mặt búp bê/anime/glossy.
 
@@ -8,18 +12,18 @@
 
 | File cũ (`assets/anchors/`) | Kết luận kiểm tra | Dùng làm tham chiếu phụ? |
 | :--- | :--- | :--- |
-| `01-huyen-anchor.png` | **Lỗi thời nặng:** phong cách giấy kem comic; chặng 4 ghi *"Tiều tụy / 30+"* hốc hác (trái khóa *~24–26 luôn đẹp, phẩm giá*); chặng 3 búi tóc; ghi *"Tập"* thay vì **nhật ký**; thiếu đồ ngủ, áo cánh bếp, măng tô, xanh ngọc | Có — chỉ mượn dáng mặt oval hiền ở ô chặng 1–2 |
-| `02-quy-anchor.png` | **Lỗi thời phong cách/đồ:** dáng mặt hiền buồn dùng được, nhưng phong cách giấy kem và thiếu đồ học trò / vét than sẫm + mũ phớt xám | Có — mượn nét mặt & dáng hơi đậm buồn |
-| `03-nguoi-ke-toi-anchor.jpg` | **Sai thang sắc đẹp:** vẽ quá điển trai kiểu tài tử, vét be (bản khóa yêu cầu **mặt thường, trí thức trẻ giản dị, vét sẫm**) | Không — tạo mới |
-| `04-cha-huyen-ong-phan-anchor.jpg` | **Sai hoàn toàn (`BP-05` anti-pattern):** vẽ ông lão `~70t` khăn xếp, râu dê, chống gậy (bản khóa yêu cầu **`~50t`, vét Tây thẳng tắp, không khăn xếp, không gậy**) | Không — tạo mới |
-| `05-me-huyen-anchor.jpg` | **Quá mờ (`313×234`, `20 KB`)** và thiếu áo bà ba nâu ở nhà | Có — chỉ mượn dáng buồn cam chịu |
-| `06-vo-be-cua-cha-anchor.png` | **Sai thang sắc đẹp:** đẹp ngang Huyền (bản khóa yêu cầu **mặt sắc sảo bình thường, không cạnh tranh Huyền**) | Không — chỉ giữ tông áo dài kem hoa hồng |
-| `07-kim-anchor.webp` | **Sai khóa nhân vật:** **có ria mép**, da mặt sần impasto nặng, cả hàm răng vàng bóng (bản khóa: **`~38–42t`, KHÔNG ria, KHÔNG kính, bóng rượu, ánh vàng rất nhẹ ở 1 răng**) | Không — tạo mới |
-| `08-tan-anchor.webp` | **Sai thang sắc đẹp:** quá đẹp kiểu nam thần, da sần impasto, nhẫn lệch tay (bản `08-tan-anchor-plain.webp` chưa có cục bộ) | Không — tạo mới |
-| `09-luu-anchor.webp` | **Sai thang sắc đẹp:** mặt kiểu idol trẻ (bản `09-luu-anchor-owner.png` chưa có cục bộ; cần **mặt thường gầy hiền `~24t`**) | Không — tạo mới |
-| `10-ba-chu-anchor.webp` | **Sai tạo hình:** vẽ thon gọn sang trọng mặc áo dài nhung (bản khóa: **bà ấm to béo, áo bà ba lụa đen**) | Không — tạo mới |
-| `11-kim-huyen-wedding-anchor.png` | **Xung đột:** Kim **đeo kính** (bị cấm) | Có — chỉ mượn mood/tông gấm đỏ cưới |
-| `12-huyen-den-do-anchor.png` | **Thiếu góc mặt:** chỉ quay lưng, đầm hở lưng rườm rà; bản khóa cần **áo dài đỏ sẫm cổ đứng, khuyên nụ tròn nhỏ** | Có — chỉ mượn ánh sáng đỏ ấm & chất lụa |
+| `01-huyen-anchor.png` | **Lỗi thời nặng:** phong cách giấy kem comic; chặng 4 ghi *"Tiều tụy / 30+"* hốc hác (trái khóa *~24–26 luôn đẹp, phẩm giá*); chặng 3 búi tóc; ghi *"Tập"* thay vì **nhật ký**; thiếu đồ ngủ, áo cánh bếp, măng tô, xanh ngọc | **Đã xóa `2026-12-28`** *(thay bằng `huyen-5-stages-board.png` + `refs-huyen-owner/`)* |
+| `02-quy-anchor.png` | **Lỗi thời phong cách/đồ:** dáng mặt hiền buồn dùng được, nhưng phong cách giấy kem và thiếu đồ học trò / vét than sẫm + mũ phớt xám | **Đã xóa `2026-12-28`** *(thay bằng `boards/board-quy.png`)* |
+| `03-nguoi-ke-toi-anchor.jpg` | **Sai thang sắc đẹp:** vẽ quá điển trai kiểu tài tử, vét be (bản khóa yêu cầu **mặt thường, trí thức trẻ giản dị, vét sẫm**) | **Đã xóa `2026-12-28`** *(thay bằng `boards/board-nguoi-dan-toi.png`)* |
+| `04-cha-huyen-ong-phan-anchor.jpg` | **Sai hoàn toàn (`BP-05` anti-pattern):** vẽ ông lão `~70t` khăn xếp, râu dê, chống gậy (bản khóa yêu cầu **`~50t`, vét Tây thẳng tắp, không khăn xếp, không gậy**) | **Đã xóa `2026-12-28`** *(thay bằng `ong-phan-cha.png` `PASS`)* |
+| `05-me-huyen-anchor.jpg` | **Quá mờ (`313×234`, `20 KB`)** và thiếu áo bà ba nâu ở nhà | **Đã xóa `2026-12-28`** *(thay bằng `boards/board-me-huyen.png`)* |
+| `06-vo-be-cua-cha-anchor.png` | **Sai thang sắc đẹp:** đẹp ngang Huyền (bản khóa yêu cầu **mặt sắc sảo bình thường, không cạnh tranh Huyền**) | **Đã xóa `2026-12-28`** *(thay bằng `boards/board-ba-hai-vo-be.png`)* |
+| `07-kim-anchor.webp` | **Sai khóa nhân vật:** **có ria mép**, da mặt sần impasto nặng, cả hàm răng vàng bóng (bản khóa: **`~38–42t`, KHÔNG ria, KHÔNG kính, bóng rượu, ánh vàng rất nhẹ ở 1 răng**) | **Đã xóa `2026-12-28`** *(thay bằng `kim.png` `ACCEPT_MINOR`)* |
+| `08-tan-anchor.webp` | **Sai thang sắc đẹp:** quá đẹp kiểu nam thần, da sần impasto, nhẫn lệch tay (bản `08-tan-anchor-plain.webp` chỉ còn trên Drive) | **Đã xóa `2026-12-28`** *(xem `tan.png` + `boards/board-tan-vp905.png`)* |
+| `09-luu-anchor.webp` | **Sai thang sắc đẹp:** mặt kiểu idol trẻ (bản `09-luu-anchor-owner.png` chỉ còn trên Drive) | **Đã xóa `2026-12-28`** *(thay bằng `boards/board-luu.png`)* |
+| `10-ba-chu-anchor.webp` | **Sai tạo hình:** vẽ thon gọn sang trọng mặc áo dài nhung (bản khóa: **bà ấm to béo, áo bà ba lụa đen**) | **Đã xóa `2026-12-28`** *(thay bằng `boards/board-ba-am-ba-chu.png`)* |
+| `11-kim-huyen-wedding-anchor.png` | **Xung đột:** Kim **đeo kính** (bị cấm) | **Đã xóa `2026-12-28`** *(xem `refs-huyen-owner/ref-01-huyen-burgundy-defiant.jpg`)* |
+| `12-huyen-den-do-anchor.png` | **Thiếu góc mặt:** chỉ quay lưng, đầm hở lưng rườm rà; bản khóa cần **áo dài đỏ sẫm cổ đứng, khuyên nụ tròn nhỏ** | **Đã xóa `2026-12-28`** *(xem `refs-huyen-owner/ref-04-huyen-redlight-defiant.jpg`)* |
 
 *(Ghi chú: `neo-anh-trai-Huyen` đã **lỗi thời hoàn toàn** — `0` lần xuất hiện trong `05_SCRIPT.md` bản khóa `2026-12-27`.)*
 
@@ -82,13 +86,13 @@
 ```
 
 #### 3. `assets/anchors/huyen-03-outfits-marriage-fall.png` — Huyền (Wardrobe B: cưới, xanh ngọc, xó bếp, măng tô)
-- **Tham chiếu đính kèm:** `huyen-01-identity.png` *(khóa mặt & tóc dài)* + `bp05-do-02` *(style)* + *(tùy chọn)* `11-kim-huyen-wedding-anchor.png` *(chỉ lấy sắc gấm đỏ vàng, bỏ Kim/kính)*.
+- **Tham chiếu đính kèm:** `huyen-5-stages-board.png` *(khóa mặt & tóc dài)* + `refs-huyen-owner/ref-01-huyen-burgundy-defiant.jpg` *(tông gấm đỏ vàng cưới)* + `bp05-do-02` *(style)*.
 ```text
 16:9 widescreen four-panel wardrobe reference sheet on a clean muted warm-taupe neutral backdrop, NO text, NO labels, NO frame borders. Match the attached HUYEN identity sheet exactly for face (sculpted delicate cheekbones, softly defined chin, BOTH fragile/vulnerable AND quietly defiant/challenging eyes), realistic 7.2-head proportions, smooth luminous matte skin, dry dignified eyes, and long black hair past shoulders (never haggard or aged beyond 24–26). Romantic Vietnamese literary oil painting, painterly impasto ONLY on fabrics and backdrop. Four full-body 1930s contexts, one exact outfit per column: (1) Wedding bride: deep burgundy-red silk brocade ao dai embroidered with muted gold motifs, antique-gold wide trousers, refined gold pendant necklace, red lipstick, composed fragile-yet-unbroken expression (no tears, no catalog smile). (2) Highland outing: elegant jade-green silk fitted 1930s ao dai, soft pale trousers, gently waved long black hair, red lipstick, black heels, soft yearning mixed with guarded pride. (3) Kitchen/scullery servant punishment: faded coarse brown cotton home ao canh blouse and black trousers, completely bare face, ZERO jewelry, low simple loose tie keeping long hair past shoulder line, tired slender frame refusing to bow her head. (4) Long-distance train travel & return: worn dark charcoal wool overcoat layered over a crumpled muted grey ao dai, worn scuffed dark leather shoes, ZERO jewelry, bare tired face, carrying one small battered vintage leather suitcase, eyes wounded yet fiercely unbowed. Consistent upper-left key light and grounded shadows. Negative: text, labels, watermarks, bland passive doll face, crusty stucco skin, glossy look, jewelry in outfits 3–4, crying, haggard 35+ face, modern luggage wheels, zippers.
 ```
 
 #### 4. `assets/anchors/huyen-04-outfits-redlight.png` — Huyền (Wardrobe C: đêm đèn đỏ `SC-01`, `SC-16–17`)
-- **Tham chiếu đính kèm:** `huyen-01-identity.png` *(khóa mặt & tóc)* + `12-huyen-den-do-anchor.png` *(chỉ lấy tông đỏ đèn ấm, bỏ đầm hở lưng rườm rà)* + `bp05-do-01` *(style ánh sáng)*.
+- **Tham chiếu đính kèm:** `huyen-5-stages-board.png` *(khóa mặt & tóc)* + `refs-huyen-owner/ref-04-huyen-redlight-defiant.jpg` *(tông đỏ đèn ấm)* + `bp05-do-01` *(style ánh sáng)*.
 ```text
 16:9 widescreen character state reference sheet on a dark muted warm-charcoal backdrop kissed by subtle warm red-amber rim light from the right, NO text, NO labels, NO borders. Match the attached HUYEN identity sheet exactly: Vietnamese woman age 24–26, strikingly beautiful with unforgettable literary duality — BOTH vulnerable/wounded underneath AND quietly defiant/challenging in her steady unblinking eyes and slightly lifted chin — realistic 7.2-head proportions, smooth luminous matte skin, dry fearless eyes, red lipstick, long glossy black hair worn loose past the shoulders. Exact locked costume: modest tailored dark crimson-red silk 1930s ao dai with HIGH standing collar and fitted waist (opaque dignified silk, NOT sheer open-back gown), tiny simple round gold stud earrings ONLY (no dangling earrings, no hair ornaments, no heavy necklaces), dark trousers. Show 4 views: full-body front standing poised (slender yet unyielding), full-body three-quarter, close-up front face looking straight back as if refusing to be judged, and seated side-three-quarter profile resting one hand beside a worn 1930s cloth-bound diary. Painterly brushwork ONLY on silk folds and dark backdrop. Negative: text, labels, watermarks, bland sweet oval doll face, sheer/revealing dress, open back, dangling earrings, hairpins, crusty skin, glossy plastic face, tears/crying, cigarettes, melodramatic seduction pose.
 ```
@@ -100,7 +104,7 @@
 ```
 
 #### 6. `assets/anchors/quy.png` — Quý
-- **Tham chiếu đính kèm:** `bp05-do-02` *(style)* + *(tùy chọn)* `02-quy-anchor.png` *(chỉ mượn dáng mặt tròn buồn, KHÔNG copy nền giấy kem)*.
+- **Tham chiếu đính kèm:** `bp05-do-02` *(style)* + `boards/board-quy.png` *(nếu có cục bộ; `02-quy-anchor.png` cũ đã xóa khỏi repo)*.
 ```text
 16:9 widescreen character reference sheet on a clean muted warm-taupe neutral backdrop, NO text, NO labels, NO borders. Romantic Vietnamese literary oil painting, smooth natural matte skin, painterly brushwork only on clothing/backdrop. Subject: QUY, a Vietnamese scholar friend in 1930s Hanoi, age 24–26, slightly stocky medium-short build (7 head-heights), plain earnest round-oval face, slightly drooping eyebrows, melancholic wistful dark eyes, neat short black hair (definitely ordinary, not handsome). Main outfit: dark charcoal 1930s three-piece suit, off-white shirt, dark tie, slightly worn classic GREY wool fedora with dark ribbon, modest brass pocket-watch chain across vest. Show 5 clear views: full-body front wearing fedora, side profile, three-quarter holding grey fedora to chest, back view, and close-up headshots (one with fedora, one bareheaded showing hairline). Plus one small waist-up inset of his age-16 schoolboy look in plain white cotton shirt. Soft upper-left lighting, grounded shadows. Negative: text, labels, watermarks, movie-star face, crusty stucco skin, glossy plastic face, brown/beige suit, crying, modern attire.
 ```
@@ -112,7 +116,7 @@
 ```
 
 #### 8. `assets/anchors/me-huyen.png` — Mẹ Huyền
-- **Tham chiếu đính kèm:** `bp05-do-02` *(style)* + *(tùy chọn)* `05-me-huyen-anchor.jpg` *(chỉ mượn vẻ hiền buồn, bỏ độ phân giải thấp & nền giấy)*.
+- **Tham chiếu đính kèm:** `bp05-do-02` *(style)* + `boards/board-me-huyen.png` *(nếu có cục bộ; `05-me-huyen-anchor.jpg` cũ đã xóa khỏi repo)*.
 ```text
 16:9 widescreen character reference sheet on a clean muted warm-taupe neutral backdrop, NO text, NO labels, NO borders. Romantic Vietnamese literary oil painting, smooth natural matte skin, painterly brushwork only on fabrics/backdrop. Subject: HUYEN'S MOTHER, a meek resigned middle-aged Vietnamese woman in 1930s Hanoi, age 45–48, plain gentle tired face with soft fine age lines, eyes lowered calmly, black hair parted neatly into a low tidy chignon bun (subtle plain dark fabric headband/khan van optional). Show 2 exact outfits clearly separated: (left half, 3 views: front, side, 3/4) everyday HOME outfit — plain dark-brown cotton ao ba ba blouse over black wide trousers, simple cloth slippers, holding sewing needle/cloth or white handkerchief; (right half, 2 views: front leaving home, close-up face) OUTING/DEPARTURE outfit — modest plain dark charcoal-brown traditional ao dai with off-white trousers, carrying a small cloth-tied bundle (tay nai). Realistic 7-head proportions, grounded contact shadows. Negative: text, labels, watermarks, crusty impasto skin, glossy plastic face, glamorous youthful face, bright floral prints, jewelry, crying/screaming.
 ```
@@ -189,6 +193,6 @@
 
 ## 5. Quy trình khi chủ dự án trả ảnh
 
-1. Lưu đúng `18` file vào `assets/anchors/` (khuyến nghị làm **nhóm pilot 4 ảnh trước**: `huyen-01-identity.png`, `ong-phan-cha.png`, `kim.png`, `tan.png` rồi chốt phong cách trước khi tạo nốt `14` ảnh còn lại).
+1. **Còn cần tạo ngay** tại `assets/anchors/`: **`#14 ba-hoi-chaperone.png`**, **`#15 chu-khach-san-saigon.png`**, và *(tùy chọn)* `#17 sc06-ban-tan-thoi-lineup.png` *(nhóm pilot `#1/#7/#11/#12` đã có mặt trên đĩa; các vai khác đã có `boards/` — xem [assets/anchors/README.md](../../assets/anchors/README.md))*.
 2. Khi nhận ảnh về, chuyển thẳng sang kiểm tra độc lập bằng **`image-qa`** (`DEF-1..DEF-8`, soi đủ kích thước thật — đặc biệt kiểm tra: Kim **không ria/không kính**, Ông Phán **`~50t` vét thẳng**, Tân **mặt thường + nhẫn tay trái**, Huyền **da mịn matte + tóc dài đúng tuổi**, đôi giày **đồng màu đen**, và **không có chữ bịa**).
 3. Chỉ sau khi `image-qa` báo `PASS` và chủ dự án chốt mắt (`owner-approved`), mới cập nhật `asset-register.md` / Drive và chuyển sang tạo `MASTER_KF` cho tập phim.

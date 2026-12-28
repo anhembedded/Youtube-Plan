@@ -1,6 +1,8 @@
 # Bảng Reference Board Chính thức v2 — *Làm Đĩ* (`20` bảng `4K` `3840×2160` PNG)
 
 > **Cách dùng khi tạo cảnh phim:** Đính kèm **tối đa `3–4` ảnh** một lần: **`1` board đúng chặng của Huyền** (hoặc `../huyen-5-stages-board.png`) + **`1` board nhân vật phụ** + **`1` style ref da mịn** (`bp05-do-02`). Tất cả bảng đều **không chữ, không viền, giữ nguyên tỷ lệ gốc từng khung (`contain`)**.
+>
+> **Lưu ý Git (`LOCAL-ONLY`):** Toàn bộ `20` file `*.png` (`179.2 MB`) hiện **chỉ nằm cục bộ trên máy này, chưa đẩy lên Git / chưa đăng ký Drive ID**. Máy clone mới cần tải từ bản backup / Drive sau khi chủ dự án upload, hoặc tái tạo bằng script từ `VP-905_vi/assets/img/`. Tổng số ô hiển thị: **`161` ô** *(lọc từ `166` ảnh trong `candidates/` do bỏ `5` khung mờ/lẫn người ở `tan/`)*.
 
 | Board (`assets/anchors/boards/`) | Số ảnh | Lưới | Dùng cho |
 | :--- | ---: | :---: | :--- |
