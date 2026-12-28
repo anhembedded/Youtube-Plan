@@ -27,8 +27,11 @@ Chi tiết đầy đủ tại [boards/README.md](boards/README.md). Các bảng 
 
 Chi tiết tại [candidates/README.md](candidates/README.md) — giữ nguyên ảnh gốc trích từ `VP-905_vi/assets/img/` để dự phòng cắt thêm khi cần.
 
-## 4. Còn thiếu (`2` nhân vật chưa có ảnh trong `VP-905_vi`)
+## 4. Còn thiếu (`4` tấm để phủ kín `100%` `21` cảnh `§1b`)
 
 Prompt sẵn tại [ANCHOR-PROMPTS-V2-2026-12-28.md](../../long/vi/ANCHOR-PROMPTS-V2-2026-12-28.md):
+- `huyen-outfits-missing.png` (`#0` — đồ ngủ · xanh ngọc `SC-11` · măng tô đi tàu + va ly `SC-13..15` · áo cánh KS Sài Gòn `SC-14`)
 - `ba-hoi-chaperone.png` (`SC-11`, `22` lần nhắc) — mục `#14`
 - `chu-khach-san-saigon.png` (`SC-14`, `11` lần nhắc) — mục `#15`
+- `sc06-ban-tan-thoi-lineup.png` (`SC-06` — `Paul Sanh`, `Mai Thiên Tố`, `Huỳnh Liên`, `Bích Ngọc`, `giáo sư khiêu vũ`) — mục `#17`
+- *(Biến thể nhỏ tùy chọn: Lưu sơ mi trắng thô `SC-07`, Mẹ Huyền áo dài tối mang tay nải `SC-03.01`, Người dẫn sơ mi học trò `SC-02`.)*

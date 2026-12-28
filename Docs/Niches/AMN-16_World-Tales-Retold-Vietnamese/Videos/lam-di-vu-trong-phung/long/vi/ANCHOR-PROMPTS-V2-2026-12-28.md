@@ -1,8 +1,13 @@
 # Bộ Prompt Tạo Lại Anchor Nhân Vật v2 — *Làm Đĩ* (`AMN-16`, `2026-12-28`)
 
 > **Trạng thái `2026-12-28` (bản khóa hiện tại tại [assets/anchors/README.md](../../assets/anchors/README.md)):**
-> - **Đã hoàn tất & xóa `12` anchor cũ (`01..12*`):** đã có `huyen-5-stages-board.png` + `refs-huyen-owner/` (`5` chặng gốc), `huyen-01-identity.png`, `ong-phan-cha.png` (`PASS`), `kim.png` (`ACCEPT_MINOR`), `tan.png` (ứng viên chính), và **`20` bảng `4K` `boards/`** (che phủ `quy`, `luu`, `me-huyen`, `ba-hai-vo-be`, `nguoi-dan-toi`, `ba-am-ba-chu`, `nguoi-hau`, `ban-tan-thoi` một phần, `props`).
-> - **Còn thiếu, CẦN TẠO MỚI:** **`#14 ba-hoi-chaperone.png`** (`SC-11`), **`#15 chu-khach-san-saigon.png`** (`SC-14`), và *(tùy chọn)* `#17 sc06-ban-tan-thoi-lineup.png`.
+> - **Đã hoàn tất & xóa `12` anchor cũ (`01..12*`):** đã có `huyen-5-stages-board.png` + `refs-huyen-owner/` (`5` chặng gốc), `huyen-01-identity.png`, `ong-phan-cha.png` (`PASS`), `kim.png` (`ACCEPT_MINOR`), `tan.png` (ứng viên chính), và **`20` bảng `4K` `boards/`** (đã cắt solo `quy`, `luu`, `kim`, `tan`).
+> - **Còn thiếu **`4` tấm** để phủ kín `100%` trang phục & nhân vật của `21` cảnh (`§1b`):**
+>   1. **`huyen-outfits-missing.png`** *(mục `#0` bên dưới — `4` bộ đồ còn thiếu của Huyền: đồ ngủ, xanh ngọc Tam Thanh, măng tô đi tàu + va ly, áo cánh KS Sài Gòn)*
+>   2. **`#14 ba-hoi-chaperone.png`** (`SC-11`, `22` lần nhắc)
+>   3. **`#15 chu-khach-san-saigon.png`** (`SC-14`, `11` lần nhắc)
+>   4. **`#17 sc06-ban-tan-thoi-lineup.png`** (`SC-06` — `Paul Sanh`, `Mai Thiên Tố`, `Huỳnh Liên`, `Bích Ngọc`, `giáo sư khiêu vũ`)
+> - *(Biến thể nhỏ tùy chọn: Lưu sơ mi trắng thô `SC-07`, Mẹ Huyền áo dài tối mang tay nải `SC-03.01`, Người dẫn sơ mi học trò `SC-02`.)*
 >
 > **Mục đích gốc:** Thay thế hoàn toàn bộ `12` anchor cũ đang lệch tuổi, lệch tạo hình, sai chuẩn mỹ thuật (`VP-906`), và thiếu các nhân vật quan trọng trong bản khóa `05_SCRIPT.md` (`2026-12-27`, `21` cảnh / `790 T-ID`). Chủ dự án tự tạo ảnh bằng công cụ ngoài và chép file về đúng đường dẫn `assets/anchors/<filename>`.
 >
@@ -70,6 +75,16 @@
 ---
 
 ## 4. Toàn bộ `18` Prompt copy-paste (tiếng Anh)
+
+### Nhóm 0 — Bổ sung gấp (`4` bộ đồ còn thiếu của Huyền theo `06_COMIC_PAGE_DIRECTION.md §1b`)
+
+#### 0. `assets/anchors/huyen-outfits-missing.png` — Huyền (đồ ngủ · xanh ngọc · măng tô · KS Sài Gòn)
+- **Tham chiếu đính kèm (đúng `1` file):** `assets/anchors/huyen-5-stages-board.png` *(khóa mặt gốc & khí chất vừa yếu đuối vừa thách thức)*.
+```text
+16:9 widescreen four-column wardrobe reference sheet on a clean seamless muted warm-taupe/olive-grey oil-painted studio backdrop (NO text, NO labels, NO outer borders, NO grid seams). Match the EXACT woman's face, delicate heart-tapered V-soft chin, fragile-yet-defiant dark almond eyes, smooth luminous natural matte skin, realistic 7.2-head proportions, and long glossy wavy black hair past the shoulders from the attached 5-stage reference board. Classical romantic Vietnamese Indochina oil painting; painterly brushwork ONLY on fabrics and backdrop. Show 4 full-body standing views side by side, ONE exact 1930s outfit per column: (1) At-home sleepwear (SC-06/07/09/10): loose modest ivory-cotton long-sleeve high-collar ao canh pajama top with wide dark charcoal sleep trousers, slightly tousled loose long black hair, completely bare face, reed slippers; (2) Highland outing (SC-11): fitted elegant jade-green silk 1930s ao dai, soft off-white wide trousers, gently waved long black hair, subtle red lipstick, low black heels; (3) Train travel & return (SC-13/14/15): worn dark charcoal wool overcoat layered over a crumpled muted grey ao dai, scuffed dark leather shoes, ZERO jewelry, bare tired yet dignified face, carrying one small battered vintage brown leather suitcase; (4) Cheap Saigon hotel room (SC-14): faded pale muted-cream coarse cotton home ao canh blouse, black wide trousers, simple cloth slippers, ZERO jewelry, completely bare face, loose hair past shoulders, vulnerable yet unbowed eyes. Soft upper-left studio key light, grounded contact shadows. Negative: text, labels, watermarks, crusty impasto stucco skin, glossy doll face, jewelry in columns 1/3/4, ao dai in sleepwear column 1, crying/tears, haggard 30+ look, modern zippers/wheels, bun hair.
+```
+
+---
 
 ### Nhóm 1 — Nhân vật chính & tủ đồ cốt lõi
 
@@ -193,6 +208,6 @@
 
 ## 5. Quy trình khi chủ dự án trả ảnh
 
-1. **Còn cần tạo ngay** tại `assets/anchors/`: **`#14 ba-hoi-chaperone.png`**, **`#15 chu-khach-san-saigon.png`**, và *(tùy chọn)* `#17 sc06-ban-tan-thoi-lineup.png` *(nhóm pilot `#1/#7/#11/#12` đã có mặt trên đĩa; các vai khác đã có `boards/` — xem [assets/anchors/README.md](../../assets/anchors/README.md))*.
+1. **Còn cần tạo ngay** tại `assets/anchors/`: **`#0 huyen-outfits-missing.png`**, **`#14 ba-hoi-chaperone.png`**, **`#15 chu-khach-san-saigon.png`**, và **`#17 sc06-ban-tan-thoi-lineup.png`** *(biến thể phụ nhỏ tùy chọn: Lưu sơ mi trắng thô `SC-07`, Mẹ áo dài tối mang tay nải `SC-03.01`, Người dẫn sơ mi học trò `SC-02`; nhóm pilot `#1/#7/#11/#12` đã có mặt trên đĩa; các vai khác đã có `boards/` `4K` — xem [assets/anchors/README.md](../../assets/anchors/README.md))*.
 2. Khi nhận ảnh về, chuyển thẳng sang kiểm tra độc lập bằng **`image-qa`** (`DEF-1..DEF-8`, soi đủ kích thước thật — đặc biệt kiểm tra: Kim **không ria/không kính**, Ông Phán **`~50t` vét thẳng**, Tân **mặt thường + nhẫn tay trái**, Huyền **da mịn matte + tóc dài đúng tuổi**, đôi giày **đồng màu đen**, và **không có chữ bịa**).
 3. Chỉ sau khi `image-qa` báo `PASS` và chủ dự án chốt mắt (`owner-approved`), mới cập nhật `asset-register.md` / Drive và chuyển sang tạo `MASTER_KF` cho tập phim.
