@@ -177,19 +177,19 @@
 | `SC-08` | [SC06-09.md](subframes/SC06-09.md) | 597.80 | 597.8 | -0.00 | 116 | 5.15 | 14 | 29 | 28 | **71** | 38 | 7 | 45 | 1 (6.0s) |
 | `SC-09` | [SC06-09.md](subframes/SC06-09.md) | 341.81 | 341.8 | -0.01 | 69 | 4.95 | 6 | 18 | 17 | **41** | 25 | 3 | 28 | 1 (6.0s) |
 | `SC-10` | [SC10-12.md](subframes/SC10-12.md) | 735.98 | 736.0 | +0.02 | 149 | 4.94 | 12 | 30 | 29 | **71** | 72 | 6 | 78 | 0 (0.0s) |
-| `SC-11` | [SC10-12.md](subframes/SC10-12.md) | 715.50 | 715.5 | +0.00 | 139 | 5.15 | 10 | 34 | 40 | **84** | 36 | 19 | 55 | 1 (8.0s) |
+| `SC-11` | [SC10-12.md](subframes/SC10-12.md) | 715.50 | 715.5 | +0.00 | 140 | 5.11 | 10 | 36 | 42 | **88** | 35 | 17 | 52 | 1 (8.0s) |
 | `SC-12` | [SC10-12.md](subframes/SC10-12.md) | 442.09 | 442.1 | +0.01 | 87 | 5.08 | 8 | 18 | 23 | **49** | 24 | 14 | 38 | 0 (0.0s) |
 | `SC-13` | [SC13-15.md](subframes/SC13-15.md) | 746.04 | 745.8 | -0.24 | 144 | 5.18 | 12 | 42 | 23 | **77** | 54 | 13 | 67 | 1 (4.0s) |
-| `SC-14` | [SC13-15.md](subframes/SC13-15.md) | 409.38 | 409.3 | -0.08 | 83 | 4.93 | 9 | 18 | 13 | **40** | 33 | 10 | 43 | 0 (0.0s) |
-| `SC-15` | [SC13-15.md](subframes/SC13-15.md) | 344.64 | 344.8 | +0.16 | 61 | 5.65 | 9 | 16 | 9 | **34** | 22 | 5 | 27 | 1 (6.4s) |
+| `SC-14` | [SC13-15.md](subframes/SC13-15.md) | 409.38 | 409.3 | -0.08 | 83 | 4.93 | 9 | 19 | 14 | **42** | 33 | 8 | 41 | 0 (0.0s) |
+| `SC-15` | [SC13-15.md](subframes/SC13-15.md) | 344.64 | 344.8 | +0.16 | 61 | 5.65 | 9 | 17 | 11 | **37** | 20 | 4 | 24 | 1 (6.4s) |
 | `SC-16` | [SC16-20.md](subframes/SC16-20.md) | 135.59 | 135.6 | +0.01 | 25 | 5.42 | 5 | 4 | 5 | **14** | 8 | 3 | 11 | 0 (0.0s) |
 | `SC-17` | [SC16-20.md](subframes/SC16-20.md) | 91.82 | 91.8 | -0.02 | 20 | 4.59 | 4 | 3 | 3 | **10** | 9 | 1 | 10 | 0 (0.0s) |
 | `SC-18` | [SC16-20.md](subframes/SC16-20.md) | 102.45 | 102.5 | +0.05 | 20 | 5.13 | 4 | 3 | 4 | **11** | 7 | 2 | 9 | 0 (0.0s) |
 | `SC-19` | [SC16-20.md](subframes/SC16-20.md) | 122.99 | 123.0 | +0.01 | 23 | 5.35 | 5 | 3 | 4 | **12** | 10 | 1 | 11 | 0 (0.0s) |
 | `SC-20` | [SC16-20.md](subframes/SC16-20.md) | 99.22 | 99.2 | -0.02 | 20 | 4.96 | 5 | 2 | 3 | **10** | 8 | 2 | 10 | 1 (5.6s) |
 | **`EPILOGUE`** | `§4` bên dưới | 60.00 | 60.0 | 0.00 | 10 | 6.00 | 9 | 0 | 0 | **9** *(gốc căn mắt)* | 0 | 1 | 1 | 5 (41.0s) |
-| **TỔNG (`SC-01..20`)** | **`1` pilot + `5` file** | **7314.63*** | **7314.5*** | **-0.13** | **1423** | **5.14*** | **166** | **332** | **312** | **810** | **500** | **113** | **613** | **12 (63.0s)** |
-| **TỔNG CẢ PHIM (+Epilogue)** | — | **7374.63*** | **7374.5*** | **-0.13** | **1433** | **5.15*** | **175** | **332** | **312** | **819** *(tiết kiệm 42.8% nhịp 0 gen!)* | **500** | **114** | **614** | **17 (104.0s)** |
+| **TỔNG (`SC-01..20`)** | **`1` pilot + `5` file** | **7314.63*** | **7314.5*** | **-0.13** | **1424** | **5.14*** | **166** | **336** | **317** | **819** | **497** | **108** | **605** | **12 (63.0s)** |
+| **TỔNG CẢ PHIM (+Epilogue)** | — | **7374.63*** | **7374.5*** | **-0.13** | **1434** | **5.14*** | **175** | **336** | **317** | **828** *(tiết kiệm 42.3% nhịp 0 gen!)* | **497** | **109** | **606** | **17 (104.0s)** |
 
 ## 3. Đạo diễn chi tiết từng cảnh (`SC-01..SC-20`)
 
@@ -1164,6 +1164,6 @@
   - **Đồng bộ neo & Anti-Stage Gate (`2026-12-28`):** khóa Quý **`vét than sẫm`** theo `assets/anchors/boards/board-quy.png` (thay cho `02-quy-anchor.png` cũ đã xóa) trên toàn file; khóa **khuyên tai nụ tròn nhỏ (stud)** đồng nhất trên các cảnh đèn đỏ `SC-01` (`KF01`, `KF01a`, `KF01d`, `KF06`, `KF06a`, `KF06b`, `KF07`, `KF07a`, `KF07b`, `KF10`, `KF10a`, `KF11`, `KF11a`); làm rõ hướng sáng cửa hé `SC-01-KF01`/`SC01-KF01a`; viết lại `SC-03.01` (`KF02..KF06`) theo [BP-05](../../../../Channel/visual-references/README.md) (`KF03` tách 2 nhịp montage, **0** cutaway hộp búp bê; `KF04` bám `bp05-do-03` cột chia sáng/tối + neo cha `~50t vét thẳng`; `KF05` bám `bp05-do-02`; `KF06` bám `bp05-do-01` đôi giày đen đồng màu hai chiếc).
 - **Trạng thái đồng bộ các tài liệu đi kèm (đã kiểm trực tiếp trên ổ đĩa):**
   1. [06_VISUAL_STORYBOARD.md](06_VISUAL_STORYBOARD.md) và [06b_AUDIO_DESIGN.md](06b_AUDIO_DESIGN.md): **đã đồng bộ bản khóa `2026-12-27`, chuẩn `BP-05` & hook `SC-01` mới (`2026-12-28`)** (`21` cảnh / `785` câu / `166` `KF` + `10` `END`, bổ sung gợi ý `POV/BP-05` khớp 1:1 trong cột camera của `06_VISUAL_STORYBOARD.md`, giữ nguyên toàn bộ mã `06b` và `Approach A/B/C`).
-  2. **Tài liệu `subframes/*.md` (`19/20` cảnh đã nâng cấp 11 cột `BP-05`):** toàn bộ **`SC-03..SC-20` (`744` shot cần gen / `1,320` dòng)** trong [SC02-05.md](subframes/SC02-05.md), [SC06-09.md](subframes/SC06-09.md), [SC10-12.md](subframes/SC10-12.md), [SC13-15.md](subframes/SC13-15.md), [SC16-20.md](subframes/SC16-20.md) **đã nâng cấp đầy đủ** lên 11 cột `BP-05` (`7` trụ + `Inline State` + `LOCKED`/`OPEN`). Riêng **`SC-02` (`52` dòng)** giữ bảng `8` cột cũ (đã gen & chờ owner duyệt); cần nâng trước nếu gen lại qua Anti-Stage Gate.
+  2. **Tài liệu `subframes/*.md` (`19/20` cảnh đã nâng cấp 11 cột `BP-05`):** toàn bộ **`SC-03..SC-20` (`753` shot cần gen / `1,321` dòng)** trong [SC02-05.md](subframes/SC02-05.md), [SC06-09.md](subframes/SC06-09.md), [SC10-12.md](subframes/SC10-12.md), [SC13-15.md](subframes/SC13-15.md), [SC16-20.md](subframes/SC16-20.md) **đã nâng cấp đầy đủ** lên 11 cột `BP-05` (`7` trụ + `Inline State` + `LOCKED`/`OPEN`). Riêng **`SC-02` (`52` dòng)** giữ bảng `8` cột cũ (đã gen & chờ owner duyệt); cần nâng trước nếu gen lại qua Anti-Stage Gate.
   3. **`Hero 2.5D` tại `SC-15` đã chốt (`2026-12-28`, đồng bộ `1d6bde98`):** khóa **`SC-15-KF07`** (`SC15-KF07a`, **`6.4 s`** — *Ngã ba 2 cánh cửa chưa đóng mà Huyền không dám gõ*), tổng `Hero 2.5D` toàn phim **`12 (63.0 s) + 5 Epilogue (41.0 s) = 17 (104.0 s)`**.
   4. **Pilot hình ảnh & Audit timeline thật:** duyệt pilot đại diện (Huyền các ngữ cảnh áo trắng / quần trắng / tân thời / gấm cưới / xó bếp / áo nâu / măng tô / đèn đỏ; Kim không ria/kính; Tân vét trắng mặt thường; bà ấm áo đen) kiểm contact sheet da mịn matte trước khi gen hàng loạt; trước khi render preview dài/final phải chạy **Timeline Realization Audit** (`cinematic-presentation.md §8`: % thời lượng camera job, hướng pan, hero depth, particle restraint, Foley coverage, dialogue QC).

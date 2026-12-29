@@ -25,7 +25,7 @@ flowchart TD
     Reg -- No --> Root["6. Check systemic root cause (>=2 frames same DEF)"]
     Dual --> Root
     Root -- "Systemic / BRIEF_FIX" --> Dir["Route upstream to /visual-director"]
-    Root -- "Critical / Major" --> Back["Return to /image-producer (no defective ref on REGEN_PACKET)"]
+    Root -- "Critical / Major" --> Back["Return to /image-producer (RE_IDENTITY_EDIT / REGEN_3REF / REGEN_PACKET / INPAINT)"]
     Root -- "PASS / Minor" --> Ready["Eligible for Owner visual lock & manifest"]
 ```
 
@@ -47,10 +47,10 @@ flowchart TD
    - **`Critical`:** wrong character/age/era, broken withhold/safety rule, garbled text/watermark/logo, impossible prop/mirror contradiction in focal zone, unapproved copyrighted likeness. → **Block timeline use.**
    - **`Major`:** leaked anchor outfit, broken hand grip on focal object, crusty skin on lead, flat stage blocking where cinematic staging was locked, mismatched paired props, direction-breaking shadow error. → **Must fix before batch pass.**
    - **`Minor`:** subtle background clutter, distant crowd detail, faint edge softness unlikely to distract at viewing distance. → **Log honestly; Owner decides accept vs. fix.**
-   - **Fix routes:** `REGEN_3REF` (surface/skin `DEF-8` ONLY: original + anchor + style ref), `REGEN_PACKET` (identity/costume/age/staging `DEF-7` failure — **do NOT attach the defective/flat image as a layout ref**; rebuild fresh from locked packet + anchors + niche refs), `REGIONAL_INPAINT` (isolated hand/mirror/prop error inside an otherwise great frame), `REFRAME_LIMIT` (soft edge/crop — cap zoom), `BRIEF_FIX` (flaw came from ambiguous prompt/spec → route to `visual-director`), `ACCEPT_MINOR`.
+   - **Fix routes:** `RE_IDENTITY_EDIT` (face/anchor update inside an already-approved frame — Ref 1 locks lighting/framing/brushwork, Ref 2 = `face identity ONLY`, no default hair/outfit, neutral-light, background, camera-distance, or pose bleed), `REGEN_3REF` (surface/skin `DEF-8` ONLY: original + anchor + style ref), `REGEN_PACKET` (identity/costume/age/staging `DEF-7` failure — **do NOT attach the defective/flat image as a layout ref**; rebuild fresh from locked packet + anchors + niche refs), `REGIONAL_INPAINT` (isolated hand/mirror/prop error inside an otherwise great frame), `REFRAME_LIMIT` (soft edge/crop — cap zoom), `BRIEF_FIX` (flaw came from ambiguous prompt/spec → route to `visual-director`), `ACCEPT_MINOR`.
 5. **Re-check / Regression Gate for `v2+` regenerated frames:** Never judge a revised frame only on *"is the old complaint gone?"* Audit **both** axes against the original locked shot spec:
    - **`Fix Check`:** Did the exact flagged `DEF-n` defect resolve completely (e.g., flat staging replaced with real angle/POV, Z-depth occlusion, and light split)?
-   - **`Director-Intent Regression Check`:** Compare side-by-side against the locked brief (`Subtext · Power dynamic · Withhold · Eyeline · Costume/Body-state · Neighboring beat`). **Any** unintended drift (wrong power holder, premature reveal, shifted eyeline/mood, lost continuity) fails the frame as **`Major` (`REGEN_PACKET`)** — never let a "prettier" or "less stagey" fix quietly break the director's intent.
+   - **`Director-Intent Regression Check`:** Compare side-by-side against the locked brief (`Subtext · Power dynamic · Withhold · Eyeline · Costume/Body-state · Neighboring beat`). **Any** unintended drift — including **flattened `light split` / neutral anchor-light bleed (`DEF-4`)** or **shot-size pullback / premature prop or action reveal (`DEF-7`, e.g., `CU` drifting to `MS`)** — fails the frame as **`Major` (`RE_IDENTITY_EDIT` or `REGEN_PACKET`)**; never let a better likeness or "prettier" fix quietly erase mood or continuity.
 6. **Check prompt-to-defect root cause:** if `≥ 2` frames share the same defect, flag it as a **systemic anchor/brief defect** (route back to `visual-director` or niche `rules/`) rather than ordering repeated blind regenerations.
 
 ## 3. Verification
