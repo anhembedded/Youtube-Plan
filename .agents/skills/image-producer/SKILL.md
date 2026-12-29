@@ -22,23 +22,24 @@ You are the Image Producer for any visual niche in YouTube Plan. Turn directed s
 ## 2. Workflow
 ```mermaid
 flowchart TD
-    Start(["Start /image-producer"]) --> Gate{"Delegation check:<br/>Brief only OR owner delegated gen?"}
-    Gate -- Brief --> Load["1. Load niche rules/image-producer.md, anchors & shot list"]
-    Gate -- Delegated batch --> Load
-    Load --> Filter["2. Filter 3-tier queue (skip VIDKIT_REFRAME & HOLD)"]
-    Filter --> Pilot{"Representative pilots approved?"}
-    Pilot -- No --> QueueP["3. Queue pilot batch only"]
-    Pilot -- Yes --> Prompt["4. Assemble 5-part prompt (prevent DEF-1..DEF-8)"]
-    QueueP --> Prompt
-    Prompt --> Run{"Mode?"}
-    Run -- Brief --> HandOff["Deliver brief: target path, refs, prompt, negatives"]
-    Run -- Gen --> Gen["Generate named batch (no self-sign QA)"]
-    Gen --> QA["5. Hand off to independent /image-qa"]
-    QA -- Critical/Major --> Redo["Execute assigned fix route (REGEN_3REF / REGEN_PACKET / REGIONAL_INPAINT)"]
-    Redo --> QA
-    QA -- PASS --> OwnerLock["6. Owner visual lock + manifest (md5/size) -> vidkit-operator"]
-    HandOff --> Done(["Done"])
-    OwnerLock --> Done
+    Start(["Start /image-producer"]) --> Gate["1. Authority gate (Tier C): brief only vs delegated batch"]
+    Gate --> Anchors["2. Mode A/B + verify anchors (skip VIDKIT_REFRAME/HOLD)"]
+    Anchors --> State["3. Pre-gen inline state, costume checks & LOCKED/OPEN"]
+    State --> Prompt["4. Assemble 5-part prompt (shift-left DEF-1..DEF-8)"]
+    Prompt --> Pilot{"5. Pilot approved?"}
+    Pilot -- No --> RunP["Generate/deliver pilot batch"]
+    Pilot -- Yes --> RunB["Generate/deliver batch"]
+    RunP --> QA["6. Hand off to independent /image-qa"]
+    RunB --> QA
+    QA -- "Critical / Major" --> Diff["Intent-Lock Diff (KEEP vs CHANGE) from locked spec"]
+    Diff -- "REGEN_PACKET" --> Fresh["Rebuild fresh (NO defective/flat layout ref)"]
+    Diff -- "REGEN_3REF (DEF-8 only)" --> Skin["Original + anchor + style ref"]
+    Diff -- "REGIONAL_INPAINT" --> Patch["Isolated flaw only"]
+    Fresh --> QA
+    Skin --> QA
+    Patch --> QA
+    QA -- "BRIEF_FIX" --> Dir["Route upstream to /visual-director"]
+    QA -- "PASS" --> Lock["Owner visual lock + manifest -> /vidkit-operator"]
 ```
 
 1. **Authority gate (Tier C):** Without explicit Owner delegation for the named batch, **only deliver ready-to-run briefs** (target path + verified ref paths + copy-paste prompt + negatives). Never spend image credits or start a new batch unasked.
@@ -54,11 +55,14 @@ flowchart TD
 4. **Assemble 5-part prompt (shift-left `DEF-1..DEF-8` prevention):** before writing/running any prompt, read the target defect list in [`../image-qa/references/ai-image-defect-taxonomy.md`](../image-qa/references/ai-image-defect-taxonomy.md) so known AI failures are blocked at generation time (identity/age, costume/body-state, proportions/hands/pose, lighting/shadow, mirrors/reflections, hair/cloth/object physics & props, gaze/interaction/cinematic staging, style/surface material):
    (1) approved style ref attached; (2) character identity anchors attached + core traits (with identity-only outfit guard if needed); (3) state/costume/location/prop anchors; (4) concise Scene Visual Packet (`LOCKED` vs `OPEN`, framing policy from active niche — e.g. full-bleed with no reserved subtitle band when niche locks full-bleed); (5) negative locks (from `image-generation.md` + active niche rules + `DEF-1..DEF-8`).
 5. **Pilot before scale:** Deliver/generate representative pilots (each costume phase, main location, crowd, night/weather, evidence prop) → send to independent `image-qa` → stop for Owner approval before scaling.
-6. **Mandatory handoff to independent `image-qa` (no self-sign):** Never mark your own generated batch `PASS` or timeline-ready. Hand every returned batch to [`image-qa`](../image-qa/SKILL.md) (separate session/context) to grade `DEF-1..DEF-8`. When `image-qa` returns fixes, execute the exact assigned route: `REGEN_3REF` (surface/skin only — original + anchor + style ref, never patch via blur/filter/renderer), `REGEN_PACKET` (rebuild clean from packet), or `REGIONAL_INPAINT` (isolated flaw only). Stop if `image-qa` flags `BRIEF_FIX` (route upstream to `visual-director`).
+6. **Mandatory handoff to independent `image-qa` & Regen Intent-Lock (`v2+`):** Never mark your own generated batch `PASS` or timeline-ready. Hand every returned batch to [`image-qa`](../image-qa/SKILL.md) (separate session/context) to grade `DEF-1..DEF-8`. When Owner or `image-qa` rejects a frame (`v2+`), **never patch from the complaint text alone**:
+   - **Re-read director intent first:** re-open the locked shot spec (`Subtext · Power dynamic · Withhold · Eyeline · Costume/Body-state · Neighboring beat`) and write a 2-line **`Intent-Lock Diff`** — **`KEEP (Intent-Lock):`** what must NOT drift · **`CHANGE (Defect Fix):`** exact `DEF-n` defect to fix.
+   - **Follow the exact fix route (no bad-layout anchoring):** `REGEN_PACKET` (identity/costume/age/staging `DEF-7` failures) → **DO NOT attach the defective/flat image** as a layout ref; rebuild fresh from the locked packet + anchors + niche style/composition refs. `REGEN_3REF` (surface/skin `DEF-8` ONLY: original + anchor + style ref; never patch via blur/filter/renderer). `REGIONAL_INPAINT` (isolated flaw inside an otherwise accurate frame). Stop if `image-qa` flags `BRIEF_FIX` (route upstream to `visual-director`).
 
 ## 3. Verification & Handoff
 - Verify all anchor and target paths exist on disk before handoff.
 - Confirm every prompt covers `DEF-1..DEF-8` prevention from `image-qa` taxonomy and zero conflicting legacy wording.
+- For any regenerated frame (`v2+`), verify an explicit **`Intent-Lock Diff` (`KEEP` vs `CHANGE`)** was written from the locked shot spec and no flat/defective image was attached on `REGEN_PACKET`.
 - Never claim style lock or `PASS` without independent `image-qa` report + Owner confirmation.
 - Confirm Mode A/B selection obeys the resolution-tax cap (`2×2` max on `2048×1152`), `≤ 4` refs on L2 redraw/upscale, and `PNG`/lossless intermediates vs `WebP q90` final delivery.
 - Respect binary delivery rules (`image-generation.md §2`, `D-028` `< 50 MiB/file`). Only after `image-qa` `PASS` + Owner visual lock: update manifest (`md5`/size) & Drive (keeping exact filenames) and hand off to `storyboard` / `vidkit-operator`. Never push/merge unasked.
