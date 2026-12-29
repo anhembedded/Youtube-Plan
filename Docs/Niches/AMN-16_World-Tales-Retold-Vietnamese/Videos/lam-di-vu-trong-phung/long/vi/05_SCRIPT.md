@@ -122,6 +122,8 @@
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 4 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Cận bìa nhật ký sờn, sợi chỉ buộc gáy và bàn tay người kể mở trang đầu. Màu sắc trở lại theo tiếng lật trang vở; trang giấy trắng hòa thành sân trường, tiếng trống trường vào J-cut | AMB: room tone phòng đèn đỏ chuyển sang sân trường, ve kêu, học trò xa | FOLEY: bìa sách mở, trang giấy lật, trống trường gõ xa]
 
+[HÌNH/ÂM — KHÔNG ĐỌC · KHÔNG VOICE · PRODUCTION TAKE CẢNH 01 (2026-12-29): bảng take 34 hình của Cảnh 01 (frame nào dùng file nào, trạng thái chờ owner duyệt) ghi đầy đủ trong `06_COMIC_PAGE_DIRECTION.md`, mục `Take SC-01 — file hình dùng cho từng frame` ngay sau bảng pilot SC-01, ảnh ở `images/sc01-20261229/`. Không ghi bảng take vào file kịch bản khóa này để tránh làm bẩn thoại/T lines và tránh hai bản take lệch nhau. Trạng thái lúc ghi: 29 hình bản 1 giữ nguyên (Minor không gen lại theo owner chốt) + KF06a/KF04e/KF08a đã gen lại chờ owner duyệt + KF04b/KF04h đang gen lại theo ý owner, chưa chốt take; KF12b-v3/KF12c loại khỏi timeline]
+
 ---
 
 ## Cảnh 02 — Câu hỏi không ai trả lời
@@ -214,6 +216,8 @@
 - **T025.02 · NGƯỜI DẪN · [Hook, nhấn] · nghỉ 0,85 s**
   > Lần này không phải bằng một câu hỏi. Chỉ bằng một thứ rất nhỏ cô mặc trên người, nhỏ đến mức cha cô nhìn thấy là gọi thẳng con gái mình là đồ đĩ.
 
+[HÌNH/ÂM — KHÔNG ĐỌC · KHÔNG VOICE · PRODUCTION TAKE CẢNH 02 (2026-12-29): bảng take 32 hình của Cảnh 02 (frame nào dùng file nào, trạng thái chờ owner duyệt) ghi đầy đủ trong `06_COMIC_PAGE_DIRECTION.md`, mục `Take SC-02 — file hình dùng cho từng frame` ngay sau bảng master SC-02, ảnh ở `images/sc02-20261229/`. Không ghi bảng take vào file kịch bản khóa này để tránh làm bẩn thoại/T lines và tránh hai bản take lệch nhau. Trạng thái lúc ghi: QA độc lập PASS 16 / Minor 16 / Major 0 / Critical 0, Minor giữ nguyên không gen lại theo quy tắc owner, chờ owner duyệt (QA nội bộ không phải owner duyệt)]
+
 ---
 
 ## Cảnh 03 — Cái quần trắng
@@ -295,6 +299,8 @@
 
 ---
 
+[HÌNH/ÂM — KHÔNG ĐỌC · KHÔNG VOICE · PRODUCTION TAKE CẢNH 03 (2026-12-29): bảng take 34 hình của Cảnh 03 (frame nào dùng file nào, QA PASS 17 · Minor 17 · Major 0, chờ owner duyệt) ghi đầy đủ trong `06_COMIC_PAGE_DIRECTION.md`, mục `Take SC-03 — file hình dùng cho từng frame`, ảnh ở `images/sc03-20261229/`. Không ghi bảng take vào file kịch bản khóa này để tránh làm bẩn thoại/T lines.]
+
 ## Cảnh 03.01 — Nhà nứt
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 8 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Montage thời gian trôi: Huyền quần trắng bước qua cổng nhà nhiều lần, mùa nắng sang mùa mưa; hiệu thợ may, tiệm chụp ảnh, rửa phim, đàn ca, chợ phiên, bạn nhà giàu tân thời cười nói. Áo Huyền dần có màu, tóc uốn sóng, môi điểm son, giày cao gót gõ nhịp trên vỉa hè Hàng Gai | AMB: phố Hà Nội chuyển mùa, xe kéo, chuông tàu điện, đàn ca xa, chợ phiên rì rào | FOLEY: kéo cắt vải, máy ảnh chụp, phim rửa trong nước, giày cao gót trên vỉa hè, tiếng cười bạn]
@@ -344,6 +350,9 @@
   > Huyền đứng lâu trước tủ kính Hàng Gai. Trong tủ là đôi giày cao gót đen. Bạn cười giục đi, cô vẫn chưa rời mắt.
 - **T042 · NGƯỜI DẪN · [Hook] · nghỉ 0,85 s**
   > Và đúng lúc ấy, trong hộp gương lược của Huyền xuất hiện một lá thư kỳ quái. Không ngày, không tên người nhận, không chữ ký.
+
+
+[HÌNH/ÂM — KHÔNG ĐỌC · KHÔNG VOICE · PRODUCTION TAKE CẢNH 03.01 (2026-12-29): bảng take 25 hình của Cảnh 03.01 (frame nào dùng file nào, QA nội bộ PASS 12 · Minor 13 · Major 0, chờ owner duyệt) ghi đầy đủ trong `06_COMIC_PAGE_DIRECTION.md`, mục `Take SC-03.01 — file hình dùng cho từng frame`, ảnh ở `images/sc0301-20261229/`. Không ghi bảng take vào file kịch bản khóa này để tránh làm bẩn thoại/T lines.]
 
 ---
 
