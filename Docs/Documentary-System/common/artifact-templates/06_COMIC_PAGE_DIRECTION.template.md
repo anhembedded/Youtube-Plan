@@ -28,8 +28,8 @@
 | `{TÊN CHÍNH}` | {tuổi, vóc, nét mặt, tóc} | {giai đoạn / đồ} | {vị thế, khoảng cách, ưu tiên sáng} | {`owner-approved` / `candidate`} |
 | `{TÊN PHỤ}` | {tuổi, plain, không lấn tuyến chính} | {đồ theo vai} | {chắn/lùi/đứng biên} | {`owner-approved` / `candidate`} |
 
-### 1b. Costume & Body-State Continuity Matrix (`1` dòng mỗi cảnh — ngữ cảnh thắng giai đoạn)
-| Cảnh | Không gian / Giờ / Các buổi trong cảnh | Nhân vật chính (**1 bộ cụ thể mỗi bối cảnh**: `kiểu + màu + chất liệu`; **cấm** `A/B`, **cấm** nhãn mơ hồ như `"áo màu nhạt"`/`"áo thường"`) | Nhân vật phụ & Đạo cụ | Trạng thái cơ thể (khô/ướt/ngủ/vừa dậy/mệt) | Lý do đổi / giữ đồ |
+### 1b. Costume, Occasion Styling & Body-State Continuity Matrix (`1` dòng mỗi cảnh — ngữ cảnh & nghi lễ thắng giai đoạn)
+| Cảnh | Không gian / Giờ / Dịp đặc biệt | Nhân vật chính (**1 bộ cụ thể mỗi bối cảnh**: `kiểu + màu + chất liệu`; nếu là **dịp đặc biệt/nghi lễ** khóa đủ `6` lớp `tóc · đội/cài đầu · trang sức · trang điểm · giày · phụ kiện` — anchor không khóa cứng tóc mặc định; **cấm** `A/B` & nhãn mơ hồ) | Nhân vật phụ & Đạo cụ | Trạng thái cơ thể (khô/ướt/ngủ/vừa dậy/mệt) | Lý do đổi / giữ đồ & Đường cong tạo hình |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | `SC-01` | {nơi, giờ, thời tiết — tách rõ nếu cảnh qua nhiều ngày/buổi hoặc trong nhà ↔ ra phố} | {đúng 1 bộ cụ thể + màu + chất liệu + tóc/son/giày cho mỗi bối cảnh} | {đồ + vật chứng} | {cụ thể} | {mở đầu / chuyển ngày / trong nhà→ra phố / giữ vì…} |
 
@@ -54,7 +54,7 @@
 - **Chiến lược & Vùng âm (`06b`):** `{supplement | counterpoint | withhold}` · `{ASC-01-*}` · `{BGM-nn / lặng}`
 
 #### `SC-01-KF01` · `{MASTER_KF | NEW_IMG | EDIT_FROM_KF | VIDKIT_REFRAME | HOLD}` · `{T-ID}` · `{giữ X s}`
-- **Inline state:** `Ai:` {tên rõ} · `Trang phục/đạo cụ:` {**đúng 1 bộ rõ `kiểu + màu + chất liệu`**, cấm `A/B` và nhãn mơ hồ; tách theo buổi/trong nhà ↔ ra phố; thêm *`chỉ lấy mặt/tóc từ anchor, cấm copy trang phục anchor`* nếu khác anchor} · `Biểu cảm/ánh mắt:` {mắt khô mặc định} · `Giờ/sáng:` {buổi, thời tiết, nguồn sáng}
+- **Inline state:** `Ai:` {tên rõ} · `Trang phục/đạo cụ:` {**đúng 1 bộ rõ `kiểu + màu + chất liệu`**, cấm `A/B` và nhãn mơ hồ; tách theo buổi/trong nhà ↔ ra phố; dịp đặc biệt/nghi lễ khóa đủ `tóc · đội/cài đầu · trang sức · trang điểm · giày · phụ kiện`; thêm *`chỉ lấy mặt từ anchor, cấm copy kiểu tóc/trang phục mặc định của anchor`* khi khác} · `Biểu cảm/ánh mắt:` {mắt khô mặc định} · `Giờ/sáng:` {buổi, thời tiết, nguồn sáng}
 - **7 trụ điện ảnh (`LOCKED`):** `Subtext:` {1 câu} · `Góc/POV:` {OTS/low/high/khe cửa/phản chiếu — cấm mặc định ngang mắt vuông tường} · `Z/Occlusion:` {FG/MG/BG + vật che} · `Eye path:` {A → B → C} · `Khung/Chắn:` {cột/cửa/kính} · `Light split:` {chia phe sáng–tối} · `Eyeline/Withhold:` {ai nhìn ai/giấu mặt ai}
 - **`OPEN`:** {chi tiết phụ, nếp vải/tay phụ, hoa văn nền, chất cọ}
 - **Post-Move (Vidkit):** `{establishing-push | profile-drift | macro-push | pull-back | memory-pull | quiet-hold | ending-hold}` · zoom `{<= trần}` · pan `{<= trần}` · chuyển `{dissolve/fade-black}`

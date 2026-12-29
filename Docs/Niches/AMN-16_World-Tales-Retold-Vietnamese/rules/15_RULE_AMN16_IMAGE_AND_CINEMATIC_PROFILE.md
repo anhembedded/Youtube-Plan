@@ -30,7 +30,7 @@
   1. **Cấm sân khấu phẳng:** dàn hàng ngang `≥ 3` người cùng mặt phẳng trục X, sáng đều phẳng không chia phe, hoặc nhà cắt đôi kiểu hộp búp bê (*cutaway*).
   2. **Cấm da sần/nhựa:** mặt/tay impasto đắp vữa, mặt búp bê glossy, hoặc filter làm mịn giả.
   3. **Cấm minh họa câu chữ / ảnh catalog:** nhân vật xếp hàng cười trực diện, pose album cưới, khóc lố mặc định.
-  4. **Cấm sai trang phục ngữ cảnh hoặc ghi áo mơ hồ:** cấm mặc lễ phục/trang phục ra phố vào cảnh ngủ, vừa thức dậy, làm bếp hoặc ở nhà không lý do; **cấm** ghi nhãn chung chung không màu/kiểu cụ thể (`"áo màu nhạt"`, `"áo thường"`, `"tông sẫm"`, `"A/B"`) và phải tách trang phục khi cảnh qua nhiều ngày/buổi/trong nhà ↔ ra phố.
+  4. **Cấm sai trang phục ngữ cảnh, ghi áo mơ hồ hoặc thiếu tạo hình nghi lễ:** cấm mặc lễ phục/trang phục ra phố vào cảnh ngủ, vừa thức dậy, làm bếp hoặc ở nhà không lý do; **cấm** ghi nhãn chung chung không màu/kiểu cụ thể (`"áo màu nhạt"`, `"áo thường"`, `"tông sẫm"`, `"A/B"`) và phải tách trang phục khi cảnh qua nhiều ngày/buổi/trong nhà ↔ ra phố; với **dịp đặc biệt/nghi lễ** (cưới, tang, dạ tiệc, tòa…) bắt buộc khóa đủ `6` lớp **`tóc · đội/cài đầu · trang sức · trang điểm · giày · phụ kiện`** đúng văn hóa/thời đại (anchor không khóa cứng kiểu tóc mặc định).
   5. **Cấm chừa dải phụ đề đáy** hoặc chèn chữ/số/UI/watermark trực tiếp trong tranh nguồn (`16:9` full-bleed sạch).
 - **3 chốt duyệt nhanh của chủ kênh (không cần chuyên môn đạo diễn):**
   1. *Mỗi ngách 1 lần:* chọn `3–5` khung thích nhất và `2–3` khung ghét nhất lưu tại `Channel/visual-references/`.

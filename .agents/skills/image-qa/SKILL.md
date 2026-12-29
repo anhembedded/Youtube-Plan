@@ -36,7 +36,7 @@ flowchart TD
    - *Context honesty:* state clearly that visual inspection uses an image tool, not human taste — Owner visual approval remains final for style lock.
 3. **Run the `8`-class defect audit** ([ai-image-defect-taxonomy.md](references/ai-image-defect-taxonomy.md)) covering every real-world AI failure factor:
    - **`DEF-1` Identity & Age** — face vs. anchor, age drift, secondary roles outshining lead.
-   - **`DEF-2` Costume & Body-State Continuity** — anchor outfit leaking into home/sleep/kitchen/travel, mid-scene drift, fresh hair/makeup after rain/bath/sleep.
+   - **`DEF-2` Costume, Occasion Styling & Body-State Continuity** — anchor outfit/hair leaking into home/sleep/kitchen/travel **or** into ceremonies/special roles (1-second muted role test: does a bride/mourner/VIP read unmistakably across `hair · headwear/pins · jewelry/insignia · makeup · footwear · hand props`, not just an everyday anchor with a recolored shirt?), mid-scene drift, fresh hair/makeup after rain/bath/sleep.
    - **`DEF-3` Proportions, Anatomy, Hands & Pose** — head-height scale (`~7–7.5` adult / `~7` teen), limb/torso/neck proportions, stiff/impossible poses, interlocking hands, object grips, occluded fingers, tiny crowd hands, floating feet.
    - **`DEF-4` Lighting & Shadow Physics** — key light vs. cast shadow direction, multi-source confusion, flat equal lighting erasing mood.
    - **`DEF-5` Mirrors, Glass & Reflections** — *vampire effect* (missing reflection), wrong reflected room/angle/pose, independent duplicate subject in glass.
