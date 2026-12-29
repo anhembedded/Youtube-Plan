@@ -1227,6 +1227,8 @@
 
 ---
 
+[HÌNH/ÂM — KHÔNG ĐỌC · KHÔNG VOICE · PRODUCTION TAKE CẢNH 10 (2026-12-29): bảng take 71 hình ghi đầy đủ trong `06_COMIC_PAGE_DIRECTION.md`, mục `Take SC-10 — file hình dùng cho từng frame`, ảnh ở `images/sc10-20261229/`, QA log `images/sc10-20261229/IMAGE_QA_LOG-SC10.md`, chờ owner duyệt. Không ghi bảng take vào file kịch bản khóa này để tránh làm bẩn thoại/T lines.]
+
 ## Cảnh 11 — Picnic đồi cỏ và chiếc xe bên cánh đồng
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 8 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Ô tô Tân trên đường Lạng Sơn, bà Hội áo dài nâu ngủ gật cạnh Huyền áo dài lụa xanh ngọc ôm eo tóc uốn sóng son đỏ, Tân vét trắng lái xe; picnic đồi cỏ Tam Thanh khăn trải cỏ, đồ hộp, chai rượu đỏ, bà Hội nằm nghiêng ngủ dưới gốc cây | AMB: động cơ ô tô trên đường Lạng Sơn, gió rừng lùa qua cửa xe, chim rừng gọi xa, suối xa, gió đồi cỏ | FOLEY: bánh xe nghiến sỏi, tóc và tà áo bay trong gió, bà Hội ngáy khẽ theo nhịp xe, ly rượu chạm nhau, vải khăn picnic lay trong gió, giày cao gót bước trên cỏ mềm]
@@ -1403,6 +1405,8 @@
 
 ---
 
+[HÌNH/ÂM — KHÔNG ĐỌC · KHÔNG VOICE · PRODUCTION TAKE CẢNH 11 (2026-12-29): bảng take 84 hình ghi đầy đủ trong `06_COMIC_PAGE_DIRECTION.md`, mục `Take SC-11 — file hình dùng cho từng frame`, ảnh ở `images/sc11-20261229/`, QA log `images/sc11-20261229/IMAGE_QA_LOG-SC11.md`, chờ owner duyệt. Không ghi bảng take vào file kịch bản khóa này để tránh làm bẩn thoại/T lines.]
+
 ## Cảnh 12 — Người chồng đã biết
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 6 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Phòng khách nhà Kim buổi chiều vắng người hầu, Kim vét xám khoanh tay đứng nghiêm, Huyền áo dài đứng đối diện | AMB: room tone nhà Kim buổi chiều, phố ngoài cổng xa | FOLEY: đồng hồ tích tắc, tách trà đặt xuống bàn]
@@ -1504,6 +1508,8 @@
   > Nhưng cái giá phải trả không chỉ là mất mát tình yêu hay danh dự. Một cuộc đời khổ nhục mà Kim vừa tuyên bố. Giờ mới thực sự bắt đầu.
 
 ---
+
+[HÌNH/ÂM — KHÔNG ĐỌC · KHÔNG VOICE · PRODUCTION TAKE CẢNH 12 (2026-12-29): bảng take 49 hình ghi đầy đủ trong `06_COMIC_PAGE_DIRECTION.md`, mục `Take SC-12 — file hình dùng cho từng frame`, ảnh ở `images/sc12-20261229/`, QA log `images/sc12-20261229/IMAGE_QA_LOG-SC12.md`, chờ owner duyệt. Không ghi bảng take vào file kịch bản khóa này để tránh làm bẩn thoại/T lines.]
 
 ## Cảnh 13 — Người tình không muốn cưới
 
@@ -1693,6 +1699,9 @@
 
 ---
 
+
+[HÌNH/ÂM — KHÔNG ĐỌC · KHÔNG VOICE · PRODUCTION TAKE CẢNH 13 (2026-12-29): bảng take 77 hình trong `06_COMIC_PAGE_DIRECTION.md`, ảnh `images/sc13-20261229/`, QA log `images/sc13-20261229/IMAGE_QA_LOG-SC13.md`, chờ owner duyệt.]
+
 ## Cảnh 14 — Đáy bể mò kim
 
 [HÌNH/ÂM — KHÔNG ĐỌC: Montage đuổi theo Tân: Sài Gòn, Angkor, Nam Vang, quay về Sài Gòn; va ly nhỏ, túi tiền nhẹ dần; mưa Sài Gòn, phố đèn vàng | AMB: phố Sài Gòn, mưa rào, khách sạn đông khách, tàu điện | FOLEY: bánh va ly trên vỉa hè ướt, đồng xu đếm ít dần, cửa khách sạn đóng]
@@ -1796,6 +1805,9 @@
 
 ---
 
+
+[HÌNH/ÂM — KHÔNG ĐỌC · KHÔNG VOICE · PRODUCTION TAKE CẢNH 14 (2026-12-29): bảng take 40 hình trong `06_COMIC_PAGE_DIRECTION.md`, ảnh `images/sc14-20261229/`, QA log `images/sc14-20261229/IMAGE_QA_LOG-SC14.md`, chờ owner duyệt.]
+
 ## Cảnh 15 — Về Bắc
 
 [HÌNH/ÂM — KHÔNG ĐỌC: Tàu về Bắc, Hà Nội hiện ra, Huyền mang va ly nhỏ trở về phố cũ. Hình ảnh chỉ minh họa lời kể | AMB: tiếng tàu, phố Hà Nội, xe kéo | FOLEY: bánh sắt trên ray, bước chân, va ly đặt xuống]
@@ -1873,6 +1885,9 @@
 
 ---
 
+
+[HÌNH/ÂM — KHÔNG ĐỌC · KHÔNG VOICE · PRODUCTION TAKE CẢNH 15 (2026-12-29): bảng take 34 hình trong `06_COMIC_PAGE_DIRECTION.md`, ảnh `images/sc15-20261229/`, QA log `images/sc15-20261229/IMAGE_QA_LOG-SC15.md`, chờ owner duyệt.]
+
 ## Cảnh 16 — Quyển vở
 
 [HÌNH/ÂM — KHÔNG ĐỌC: Phòng đèn đỏ Hà Nội đêm khuya, Huyền bỏ quyển vở xuống cạnh gối, rót nước uống, hai chai bia cạn, đèn dầu héo hắt, Quý và người dẫn ngồi lặng | AMB: room tone phòng đèn đỏ, phố đêm xa | FOLEY: quyển vở đặt xuống, nước rót, vỏ hạt dưa]
@@ -1913,6 +1928,8 @@
 - **T306.05 · NGƯỜI DẪN · [Quyển vở] · nghỉ 1,20 s**
   > Tôi không biết sau đêm ấy Huyền sẽ đi đâu, hay cuộc đời cô rồi sẽ ra sao. Nhưng ít nhất, đêm nay, có người đã nghe cô kể hết câu chuyện của mình.
 
+[HÌNH/ÂM — KHÔNG ĐỌC · KHÔNG VOICE · PRODUCTION TAKE CẢNH 16 (2026-12-29): bảng take 14 hình trong `06_COMIC_PAGE_DIRECTION.md`, ảnh `images/sc16-20261229/`, QA log `images/sc16-20261229/IMAGE_QA_LOG-SC16.md`, QA độc lập PASS 3 · Minor 11 · Major 0 (`KF03a-v2` thay v1), chờ owner duyệt.]
+
 ---
 
 ## Cảnh 17 — Công bố
@@ -1944,6 +1961,8 @@
 - **T327.01 · NGƯỜI DẪN · [Quý im lặng] · nghỉ 1,20 s**
   > Quý im lặng nhìn quyển vở. Hắn không nói gì. Nhưng gương mặt hắn đã khác lúc đầu đêm.
 
+[HÌNH/ÂM — KHÔNG ĐỌC · KHÔNG VOICE · PRODUCTION TAKE CẢNH 17 (2026-12-29): bảng take 10 hình trong `06_COMIC_PAGE_DIRECTION.md`, ảnh `images/sc17-20261229/`, QA log `images/sc17-20261229/IMAGE_QA_LOG-SC17.md`, QA độc lập PASS 2 · Minor 8 · Major 0 (`KF03a-v2` thay v1), chờ owner duyệt.]
+
 ---
 
 ## Cảnh 18 — Quý bạc
@@ -1973,6 +1992,8 @@
 
 - **T335.02 · NGƯỜI DẪN · [Mũ và thơ] · nghỉ 0,85 s**
   > Quý nhặt chiếc mũ rơi từ lúc nhận ra Huyền, phủi bụi rồi đội lên. Bài thơ tám khổ trong túi áo, hắn không lấy ra nữa. Nàng Thơ đã chết, chỉ còn người đàn bà thật ngồi trong phòng này.
+
+[HÌNH/ÂM — KHÔNG ĐỌC · KHÔNG VOICE · PRODUCTION TAKE CẢNH 18 (2026-12-29): bảng take 11 hình trong `06_COMIC_PAGE_DIRECTION.md`, ảnh `images/sc18-20261229/`, QA log `images/sc18-20261229/IMAGE_QA_LOG-SC18.md`, QA độc lập PASS 4 · Minor 7 · Major 0, chờ owner duyệt.]
 
 ---
 
@@ -2018,6 +2039,8 @@
 
 [HÌNH/ÂM — KHÔNG ĐỌC: Bóng người phụ nữ đứng trước khoảng trời rộng tan dần. Chuyển trở lại Huyền trong căn phòng khách sạn. Ngoài cửa sổ, Sài Gòn đã sáng | AMB: tiếng phố đêm chuyển sang buổi sáng | FOLEY: tiếng cửa mở nhẹ]
 
+[HÌNH/ÂM — KHÔNG ĐỌC · KHÔNG VOICE · PRODUCTION TAKE CẢNH 19 (2026-12-29): bảng take 12 hình của Cảnh 19 (frame nào dùng file nào, master 2048×1152 / hình phụ 1920×1080, chờ QA độc lập + owner duyệt) ghi đầy đủ trong `06_COMIC_PAGE_DIRECTION.md`, mục `Take SC19 — file hình dùng cho từng frame`, ảnh ở `images/sc19-20261229/`. Không ghi bảng take vào file kịch bản khóa này để tránh làm bẩn thoại/T lines.]
+
 ---
 
 ## Cảnh 20 — Bình minh
@@ -2050,6 +2073,8 @@
   > Chuyển thể từ tiểu thuyết *Làm đĩ* của nhà văn Vũ Trọng Phụng. Từng đăng trên báo Sông Hương, bản sách Mai Lĩnh năm một chín ba chín.
 
 ---
+
+[HÌNH/ÂM — KHÔNG ĐỌC · KHÔNG VOICE · PRODUCTION TAKE CẢNH 20 (2026-12-29): bảng take 10 hình của Cảnh 20 (frame nào dùng file nào, master 2048×1152 / hình phụ 1920×1080, chờ QA độc lập + owner duyệt) ghi đầy đủ trong `06_COMIC_PAGE_DIRECTION.md`, mục `Take SC20 — file hình dùng cho từng frame`, ảnh ở `images/sc20-20261229/`. Không ghi bảng take vào file kịch bản khóa này để tránh làm bẩn thoại/T lines.]
 
 ## Đoạn kết (Epilogue) — Lật ngược một khuôn mặt `[HÌNH/ÂM — KHÔNG ĐỌC]`
 
