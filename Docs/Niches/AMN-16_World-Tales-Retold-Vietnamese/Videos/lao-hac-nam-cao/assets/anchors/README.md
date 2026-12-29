@@ -40,3 +40,6 @@
 - **Tạo `boards/` `4K` đã cắt solo cục bộ:** Khi tải `12` sheet từ Drive về máy dựng, cắt solo từng tư thế chính/đạo cụ sạch người lạ vào `assets/anchors/boards/` (`PNG` lossless `< 50 MiB`), không để nguyên sheet nhiều ô kèm chữ nhãn pill khi đính làm `image ref` (dễ làm AI vẽ lẫn chữ/nhiều người vào cảnh).
 - **Đồng bộ `25` neo bối cảnh:** Danh sách `neo-boi-canh/raw/01..25` đã khóa SHA-256 ở [`../../02_SOURCE_DOSSIER.md`](../../02_SOURCE_DOSSIER.md) — chỉ dùng tham chiếu kiến trúc/ánh sáng làng Bắc Bộ 1940s, **không** dùng làm ảnh nền dán phẳng vào cảnh mới (`VP-906`).
 - **Nhật ký kiểm ảnh:** Khi bắt đầu gen lại `SC01..SC94`, tạo `long/vi/IMAGE_QA_LOG.md` từ `Docs/Documentary-System/common/artifact-templates/IMAGE_QA_LOG.template.md`.
+
+## 5. Tài liệu Prompt Sheet đi kèm
+- Prompt tạo mới `13` bảng anchor sạch nền (`VP-906` / `BP-06`, đủ `12/12` vai `LH-NV-01..12` + đạo cụ + tạo hình nghi lễ `SC12/23/85`): [`ANCHOR-PROMPTS-LAO-HAC-2026-12-29.md`](ANCHOR-PROMPTS-LAO-HAC-2026-12-29.md).
