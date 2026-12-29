@@ -1,3 +1,0 @@
-file 'hook.mp4'
-file 'segment-gioi-thieu.mp4'
-file 'rest.mp4'

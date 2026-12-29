@@ -1,7 +1,7 @@
 # Lão Hạc — Nam Cao
 
 Cấu trúc chuẩn theo mẫu `Videos/lam-di-vu-trong-phung` (upstream anhembedded/Youtube-Plan), sắp xếp 2026-12-23.
-Thư mục cũ `../../Lao-Hac-Nam-Cao/` giữ nguyên làm archive/nguồn đối chiếu, không xóa khi chưa có lệnh owner; từ nay tài liệu mới đặt tại đây.
+Thư mục cũ `../../Lao-Hac-Nam-Cao/` đã xóa khỏi nhánh chính ngày `2026-12-29` theo lệnh owner (vẫn tra lại được trong lịch sử Git nếu cần); toàn bộ tài liệu hiện hành đặt tại đây.
 
 ## Cây thư mục
 - `01_EDITORIAL_DIRECTION.md`, `02_SOURCE_DOSSIER.md`, `TRACKING.md`
