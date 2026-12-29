@@ -7,7 +7,7 @@
 - **Nguồn đối chiếu khóa (`1:1`):** `{06_COMIC_PAGE_DIRECTION.md}` + `{subframes/<lô>.md}` + `{assets/anchors/README.md}` + `{Channel/visual-references/README.md}`
 - **Thư mục take:** `{images/scxx-YYYYMMDD/ | link Drive}`
 - **Bối cảnh reviewer:** `{Phiên độc lập — KHÔNG phải người/session đã gen lô này (Constitution §1)}`
-- **Kết luận lô:** **`{PASS | CONDITIONAL PASS | FAIL}`** · `PASS: {n}` · `Minor: {n}` · `Major: {n}` · `Critical: {n}` · **Chờ chủ kênh duyệt cuối:** `{Có / Đã duyệt YYYY-MM-DD}`
+- **Kết luận lô:** **`{APPROVE PILOT/BATCH | REVISE <N> FRAMES | SYSTEMIC STOP — FIX BRIEF/ANCHOR}`** *(tương ứng `PASS / CONDITIONAL PASS / FAIL`)* · `PASS: {n}` · `Minor: {n}` · `Major: {n}` · `Critical: {n}` · **Chờ chủ kênh duyệt cuối:** `{Có / Đã duyệt YYYY-MM-DD}`
 
 > **Quy tắc chốt:** Mọi `Critical` / `Major` đều **chặn** chưa cho vào `timeline.json`. Lỗi `Minor` ghi nhận trung thực (mặc định giữ nguyên không tốn credit gen lại trừ khi chủ kênh chỉ đạo). **`DEF-8` da sần = `REGEN_3REF`** (cấm vá bằng blur/filter/renderer).
 
@@ -15,7 +15,7 @@
 
 | # | Frame | Tầng | File take | Mức cao nhất | Mã lỗi (`DEF-1..8`) | Fix route | Ghi chú ngắn (thấy gì ở 100%) | Trạng thái |
 | ---: | :--- | :---: | :--- | :---: | :--- | :--- | :--- | :---: |
-| 1 | `SCxx-KF01a` | `MASTER_KF` | `SCxx-KF01a.png` | `{PASS \| Minor \| Major \| Critical}` | `{— \| DEF-n}` | `{— \| REGEN_PACKET \| REGEN_3REF \| REGIONAL_INPAINT \| BRIEF_FIX}` | {chi tiết cụ thể vị trí lỗi / xác nhận đạt} | `{Chờ owner \| Đã gen lại v2 \| Loại}` |
+| 1 | `SCxx-KF01a` | `MASTER_KF` | `SCxx-KF01a.png` | `{PASS \| Minor \| Major \| Critical}` | `{— \| DEF-n}` | `{— \| REGEN_PACKET \| REGEN_3REF \| REGIONAL_INPAINT \| REFRAME_LIMIT \| BRIEF_FIX \| ACCEPT_MINOR}` | {chi tiết cụ thể vị trí lỗi / xác nhận đạt} | `{Chờ owner \| Đã gen lại v2 \| Loại}` |
 
 ## 2. Phiếu sửa `v2+` — `Intent-Lock Diff` & Kiểm hồi quy 2 trục
 

@@ -13,7 +13,7 @@ Bộ mẫu **trung tính ngách** (không gắn nhân vật, niên đại hay b�
 | **Tầng 5 (`QG-5`)** | [05_SCRIPT.template.md](05_SCRIPT.template.md) | `script-writer`, `script-polisher` | Kịch bản đọc tai & neo `[HÌNH/ÂM]` |
 | **Tầng 5 (Giọng)** | [05b_VOICE_PRODUCTION.template.md](05b_VOICE_PRODUCTION.template.md) | `voice-director` | *Riêng `AMN-16` có bản `05b_VOICE_PRODUCTION.amn16.template.md` tại `Workflow/templates/`* |
 | **Tầng 6 (Đạo diễn hình)** | [06_COMIC_PAGE_DIRECTION.template.md](06_COMIC_PAGE_DIRECTION.template.md) | `visual-director` | Mặc định `Cinematic Full-Bleed`; tùy chọn `Comic Page` |
-| **Tầng 6 (Tách lô `SUB`)** | [SUBFRAMES_BATCH.template.md](SUBFRAMES_BATCH.template.md) | `visual-director`, `image-producer` | Bảng `11` cột `BP-05` khi tập dài tách `subframes/<lô>.md` ngoài `06` |
+| **Tầng 6 (Tách lô `SUB`)** | [SUBFRAMES_BATCH.template.md](SUBFRAMES_BATCH.template.md) | `visual-director`, `image-producer` | Bảng `11` cột (`cinematic-presentation.md §2.1`) khi tập dài tách `subframes/<lô>.md` ngoài `06` |
 | **Tầng 6 (Mỹ thuật riêng)** | [06_EPISODE_ART_DIRECTION.template.md](06_EPISODE_ART_DIRECTION.template.md) | `visual-director` | Ghi lựa chọn mỹ thuật khác biệt của tập |
 | **Tầng 6 (Anchor tập)** | [ANCHORS_README.template.md](ANCHORS_README.template.md) | `visual-director`, `image-producer`, `image-qa` | Mẫu `Videos/<video>/assets/anchors/README.md` (tách `STYLE`/`DO-DON'T`/`IDENTITY`) |
 | **Tầng 6 (Storyboard)** | [06_VISUAL_STORYBOARD.template.md](06_VISUAL_STORYBOARD.template.md) | `storyboard` | Khớp `1:1` với `06` & `06b` |

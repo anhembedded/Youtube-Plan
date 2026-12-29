@@ -9,9 +9,9 @@
 
 | Lớp | Đường dẫn chuẩn | Công dụng | Quy tắc dùng (`≤ 4` ảnh ref / lượt) |
 | :--- | :--- | :--- | :--- |
-| **A. Mỹ thuật kênh (`STYLE REF`)** | `../../../Channel/visual-references/README.md` | Chỉ khóa **nét cọ, chất liệu, da mịn/bảng màu & ánh sáng** | **`1` ảnh/lượt** đúng ánh sáng cảnh (**cấm** copy mặt/đồ/đạo cụ của ảnh mẫu) |
-| **B. Bố cục / góc máy (`DO/DON'T`)** | `../../../Channel/visual-references/README.md` | Khóa chiều sâu Z, OTS, occlusion, chia sáng–tối | Tùy chọn **`0–1` ảnh/lượt** khi cần chống bố cục phẳng (**cấm** đính mẫu `DON'T`) |
-| **C. Anchor tập phim (`IDENTITY / WARDROBE`)** | Thư mục hiện tại (`assets/anchors/`) | Chỉ khóa **mặt, tuổi, vóc dáng, tỷ lệ & trang phục đặc thù của tập** | Tối đa **`2` ảnh/lượt**; thêm *`face/hair identity ONLY — DO NOT copy anchor outfit`* nếu đồ anchor khác cảnh |
+| **A. Mỹ thuật kênh (`STYLE REF`)** | `../../../../Channel/visual-references/README.md` | Chỉ khóa **nét cọ, chất liệu, da mịn/bảng màu & ánh sáng** | **`1` ảnh/lượt** đúng ánh sáng cảnh (**cấm** copy mặt/đồ/đạo cụ của ảnh mẫu) |
+| **B. Bố cục / góc máy (`DO/DON'T`)** | `../../../../Channel/visual-references/README.md` | Khóa chiều sâu Z, OTS, occlusion, chia sáng–tối | Tùy chọn **`0–1` ảnh/lượt** khi cần chống bố cục phẳng (**cấm** đính mẫu `DON'T`) |
+| **C. Anchor tập phim (`IDENTITY / WARDROBE`)** | Thư mục hiện tại (`assets/anchors/`) | Chỉ khóa **mặt, tuổi, vóc dáng, tỷ lệ & trang phục đặc thù của tập** | Tối đa **`2` ảnh/lượt** *(ở Mode B L2 phải tính cả `sliced tile` trong trần `≤ 4` ảnh ref)*; thêm *`face/hair identity ONLY — DO NOT copy anchor outfit`* nếu đồ anchor khác cảnh |
 
 *(Ngoại lệ: **Anti-Stage Gate** không áp cho bảng anchor/turnaround/wardrobe/ensemble lineup trên nền trung tính.)*
 
@@ -20,14 +20,14 @@
 | # | Nhân vật / Vai | File chuẩn (`PNG` lossless, `< 50 MiB`) | Độ phân giải | Phạm vi / Giai đoạn dùng | Khóa nhận diện & Lưu ý cấm | Trạng thái |
 | ---: | :--- | :--- | :---: | :--- | :--- | :---: |
 | 1 | `{Nhân vật chính}` | `boards/{board-main}.png` | `3840×2160` | `{các giai đoạn tuổi}` | {đặc điểm mặt/tóc/thần thái cố định; lỗi thường gặp cần tránh} | `{owner-approved \| candidate \| superseded}` |
-| 2 | `{Trang phục thiếu}` | `{sheet-outfits}.png` | `2048×1152` | `{các cảnh bổ sung}` | {kiểu + màu + chất liệu từng bộ} | `{owner-approved \| candidate}` |
+| 2 | `{Trang phục thiếu}` | `boards/{sheet-outfits}.png` *(hoặc đặt ở gốc `assets/anchors/`)* | `2048×1152` | `{các cảnh bổ sung}` | {kiểu + màu + chất liệu từng bộ} | `{owner-approved \| candidate}` |
 | 3 | `{Tuyến phụ}` | `boards/{board-sub}.png` | `2048×1152` | `{các cảnh}` | {plain, không lấn tuyến chính; tuổi & phụ kiện cố định} | `{owner-approved \| candidate}` |
 
 ## 3. Ảnh tham chiếu trực tiếp của chủ kênh (`refs-<ten>-owner/`)
 
 | Mã | File | Dùng cho cảnh / giai đoạn | Ghi chú từ chủ kênh | Trạng thái |
 | :--- | :--- | :--- | :--- | :---: |
-| `ref-01` | `refs-owner/{file}.png` | `{tuổi / biểu cảm}` | {nét mặt / khí chất cần giữ} | `{owner-approved}` |
+| `ref-01` | `refs-<ten>-owner/{file}.png` | `{tuổi / biểu cảm}` | {nét mặt / khí chất cần giữ} | `{owner-approved}` |
 
 ## 4. Bản cũ đã loại (`superseded` — DO NOT USE)
 
