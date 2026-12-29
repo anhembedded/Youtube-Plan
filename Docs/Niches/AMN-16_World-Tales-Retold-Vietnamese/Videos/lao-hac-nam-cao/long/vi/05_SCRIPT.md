@@ -2,8 +2,8 @@
 
 ## QUY ƯỚC VOICE / DIRECTION — BẮT BUỘC KHI GEN
 
-- **Nguồn thoại khóa nguyên văn (2026-12-29):** Chuyển đổi định dạng từ `LH-VI-SCRIPT-51-LAO-HAC-CHUYEN-CANH-10-15S-TOAN-TAP-20261228.md` (`94` cảnh, **`402` dòng thoại** `T001–T406`, **`12.869` từ**, ước lượng `~64,0` phút theo `3,35` từ/giây). **Lời thoại sau `  > ` giữ nguyên 100% từng chữ — không biên tập lại, không cắt bớt.** Bản `05_SCRIPT.md` cũ (v3 15 phút) đã lưu tại `../../archive/05_SCRIPT-v3-15p-legacy.md`.
-- **Mã `T-ID` kế thừa 1:1 từ `VO-xxx` gốc:** Không đánh số lại để giữ đối chiếu trực tiếp với `LH-VI-SCRIPT-51` và `LH-VI-DOC-51-shot-plan.json`. `4` mã trống lịch sử từ bản nguồn: `T009, T014, T020, T035` (`0` trùng mã).
+- **Nguồn thoại khóa nguyên văn (2026-12-29):** Chuyển đổi định dạng từ `LH-VI-SCRIPT-51-LAO-HAC-CHUYEN-CANH-10-15S-TOAN-TAP-20261228.md` (`94` cảnh, **`402` dòng thoại** `T001–T406`, **`12.869` từ**, ước lượng **`~64,0` phút thoại thuần / `~69,5` phút gồm nghỉ sau `T-ID`** theo `3,35` từ/giây). **Lời thoại sau `  > ` giữ nguyên 100% từng chữ — không biên tập lại, không cắt bớt.** Bản `05_SCRIPT.md` cũ (v3 15 phút) đã lưu tại `../../archive/05_SCRIPT-v3-15p-legacy.md`.
+- **Mã `T-ID` kế thừa 1:1 từ `VO-xxx` gốc:** Không đánh số lại để giữ đối chiếu trực tiếp với `LH-VI-SCRIPT-51` và `LH-VI-DOC-51-shot-plan.json`. `4` mã trống lịch sử từ bản nguồn: `T009, T014, T020, T035` (`0` trùng mã; lưu ý nguồn còn `1` ref inset mồ côi `VO-020` không dùng).
 - **Chế độ Tông (`Tone Mode A` — truyện văn học kể ấm, bi–hài có chiều sâu):**
   - **`SC01` (`T001–T005`):** `[NO-HUMOR ZONE]` *(Hook tin dữ mở đầu — nghiêm, gọn, không đùa)*.
   - **`SC02–SC48` (`T006–T214`):** `Tone Mode A` *(ấm, mộc mạc, hài tình huống nhẹ & tự giễu ở `NGƯỜI DẪN`; tuyệt đối không đùa trên nỗi đau con trai đi xa hay bệnh tật của lão)*.
@@ -147,7 +147,7 @@
 
 ## Cảnh 09 — Bát canh của nhà bên kia
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh bếp nhà ông giáo, máy ngang tầm mâm; tiền cảnh bát canh múc riêng bốc khói, trung cảnh vợ cầm muôi nhìn mũi muôi chứ không nhìn chồng, hậu cảnh ông giáo đứng thừa ở cửa; eyeline vợ → bát canh, ông giáo →… | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, bát sứ, đũa chạm nhẹ, tiếng than/củi lách tách khẽ]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh bếp nhà ông giáo, máy ngang tầm mâm; tiền cảnh bát canh múc riêng bốc khói, trung cảnh vợ cầm muôi nhìn mũi muôi chứ không nhìn chồng, hậu cảnh ông giáo đứng thừa ở cửa; eyeline vợ → bát canh, ông giáo → vợ; sáng đèn dầu ấm một phía | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, bát sứ, đũa chạm nhẹ, tiếng than/củi lách tách khẽ]
 
 - **T040 · NGƯỜI DẪN · nghỉ 0,55 s**
   > Tối hôm ấy, vợ tôi nấu canh rồi múc riêng ra một bát, để ngay ngắn trên mâm. Tôi còn chưa kịp nói gì thì bà đã bảo: bát ấy là của nhà bên kia đấy, ông đừng có giả vờ không biết nhé.
@@ -164,7 +164,7 @@
 
 ## Cảnh 10 — Chỗ của cậu, không ai giành
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Toàn cảnh thấp ngang chõng tre ba chỗ ngồi; tiền cảnh ba bát cơm không bằng nhau, trung cảnh lão trái — cậu giữa ngồi thẳng — ông giáo phải, hậu cảnh cổng mở sáng; eyeline lão → cậu trước, rồi mới → khách; nắng chiều… | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, bát sứ, đũa chạm nhẹ, chõng tre cọt kẹt nhẹ]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Toàn cảnh thấp ngang chõng tre ba chỗ ngồi; tiền cảnh ba bát cơm không bằng nhau, trung cảnh lão trái — cậu giữa ngồi thẳng — ông giáo phải, hậu cảnh cổng mở sáng; eyeline lão → cậu trước, rồi mới → khách; nắng chiều xiên qua hiên | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, bát sứ, đũa chạm nhẹ, chõng tre cọt kẹt nhẹ]
 
 - **T045 · NGƯỜI DẪN · nghỉ 0,55 s**
   > Có hôm lão mời tôi ở lại ăn cơm, bảo là ăn với tôi và cậu cho vui. Tôi ngồi xuống chõng thì cậu Vàng cũng ngồi đúng chỗ của cậu, thẳng lưng, nghiêm trang như chủ nhà tiếp khách vậy.
@@ -181,7 +181,7 @@
 
 ## Cảnh 11 — Con cụ đâu, sao bặt thư
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh sân sáng, máy đặt sau vai ông giáo; tiền cảnh vai áo ông giáo mờ, trung cảnh lão nhìn ra cổng trống, cậu nằm dưới chân lão, hậu cảnh con đường làng không bóng người; eyeline lão → cổng, ông giáo → lão;… | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, tiếng chân/đuôi chó trên sân đất]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh sân sáng, máy đặt sau vai ông giáo; tiền cảnh vai áo ông giáo mờ, trung cảnh lão nhìn ra cổng trống, cậu nằm dưới chân lão, hậu cảnh con đường làng không bóng người; eyeline lão → cổng, ông giáo → lão; sáng sớm trong mà lạnh | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, tiếng chân/đuôi chó trên sân đất]
 
 - **T050 · NGƯỜI DẪN · nghỉ 0,55 s**
   > Tôi hỏi khẽ: con cụ đi xa lâu chưa, dạo này có thư về không ạ? Lão nhìn ra cổng một lúc rồi mới đáp, giọng trầm hẳn xuống.
@@ -200,7 +200,7 @@
 
 ## Cảnh 12 — Đám cưới hụt
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3,5 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Toàn cảnh hồi tưởng tông sepia nhạt, máy cố định; tiền cảnh sân trống chiếm giữa khung, trung cảnh chàng trai cúi đầu bên trái và cô gái bên bếp bên phải, hậu cảnh hàng rào mờ; eyeline hai người không gặp nhau; sáng… | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: tiếng than/củi lách tách khẽ, tiếng vải sột soạt nhẹ]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3,5 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Toàn cảnh hồi tưởng tông sepia nhạt, máy cố định; tiền cảnh sân trống chiếm giữa khung, trung cảnh chàng trai cúi đầu bên trái và cô gái bên bếp bên phải, hậu cảnh hàng rào mờ; eyeline hai người không gặp nhau; sáng bếp một phía, phía chàng trai tối hơn | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: tiếng than/củi lách tách khẽ, tiếng vải sột soạt nhẹ]
 
 - **T056 · NGƯỜI DẪN · nghỉ 0,55 s**
   > Lão kể rằng con trai lão thương một cô gái trong làng, nhưng nhà gái thách cưới nặng quá. Nó muốn bán vườn lấy tiền cưới vợ, còn lão thì ngăn lại, vì vườn là của để dành cho chính nó sau này.
@@ -217,7 +217,7 @@
 
 ## Cảnh 13 — Tiền của con, không đụng vào
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh trong nhà, máy ngang tầm chõng; tiền cảnh túi vải treo vách ngoài nét, trung cảnh lão nhỏ giữa khung, ông giáo đối diện, hậu cảnh vườn xanh qua cửa; eyeline ông giáo → túi tiền, lão → ông giáo không tránh;… | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, đồng xu/túi vải đặt nhẹ, giấy cũ sột soạt]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh trong nhà, máy ngang tầm chõng; tiền cảnh túi vải treo vách ngoài nét, trung cảnh lão nhỏ giữa khung, ông giáo đối diện, hậu cảnh vườn xanh qua cửa; eyeline ông giáo → túi tiền, lão → ông giáo không tránh; sáng cửa sổ cắt đôi khung | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, đồng xu/túi vải đặt nhẹ, giấy cũ sột soạt]
 
 - **T061 · NGƯỜI DẪN · nghỉ 0,55 s**
   > Tôi hỏi: giữ vườn, giữ tiền cho đứa con bặt tin như thế, thì cụ sống bằng gì hả cụ? Rồi tôi khuyên rất nhanh, rất vô tâm: cụ giữ tiền làm gì cho khổ, cứ tiêu đi cho khỏe người đã chứ.
@@ -234,7 +234,7 @@
 
 ## Cảnh 14 — Vườn của con, tôi trông hộ
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Góc thấp ngang luống rau, máy lia rất chậm theo đường cuốc; tiền cảnh luống rau thẳng tắp, trung cảnh lão cuốc vườn lưng còng, hậu cảnh cậu ngồi ở cổng trông hộ; eyeline lão → luống rau, cậu → cổng; nắng xuyên lá đốm… | AMB: vườn quê ban ngày, gió lay lá cây và chim xa | FOLEY: cổng tre/cửa gỗ kẽo kẹt, giấy cũ sột soạt, tiếng cuốc đất nhẹ/nước tưới rau]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Góc thấp ngang luống rau, máy lia rất chậm theo đường cuốc; tiền cảnh luống rau thẳng tắp, trung cảnh lão cuốc vườn lưng còng, hậu cảnh cậu ngồi ở cổng trông hộ; eyeline lão → luống rau, cậu → cổng; nắng xuyên lá đốm sáng | AMB: vườn quê ban ngày, gió lay lá cây và chim xa | FOLEY: cổng tre/cửa gỗ kẽo kẹt, giấy cũ sột soạt, tiếng cuốc đất nhẹ/nước tưới rau]
 
 - **T066 · NGƯỜI DẪN · nghỉ 0,55 s**
   > Ai khen vườn đẹp thì lão cũng cười mà bảo: vườn của con tôi đấy, tôi chỉ trông hộ thôi. Tôi hỏi: trông hộ mà sao cụ chăm kỹ hơn vườn của mình thế?
@@ -268,7 +268,7 @@
 
 ## Cảnh 16 — Đêm trăng, hai người bạn già
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Toàn cảnh sân đêm trăng, máy sau hàng rào nhìn qua nan tre; tiền cảnh nan rào mờ, trung cảnh lão và cậu ngồi cạnh nhau dưới trăng, hậu cảnh mái nhà tối; eyeline lão → cậu, cậu → lão; sáng trăng lạnh, một vệt sáng ấm… | AMB: đêm làng Bắc Bộ tĩnh, tiếng dế ngoài vườn tre và gió nhẹ | FOLEY: cổng tre/cửa gỗ kẽo kẹt, tiếng chân/đuôi chó trên sân đất]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Toàn cảnh sân đêm trăng, máy sau hàng rào nhìn qua nan tre; tiền cảnh nan rào mờ, trung cảnh lão và cậu ngồi cạnh nhau dưới trăng, hậu cảnh mái nhà tối; eyeline lão → cậu, cậu → lão; sáng trăng lạnh, một vệt sáng ấm từ cửa sổ nhà ông giáo | AMB: đêm làng Bắc Bộ tĩnh, tiếng dế ngoài vườn tre và gió nhẹ | FOLEY: cổng tre/cửa gỗ kẽo kẹt, tiếng chân/đuôi chó trên sân đất]
 
 - **T076 · NGƯỜI DẪN · nghỉ 0,70 s**
   > Đêm trăng sáng, lão ngồi ngoài sân kể chuyện cho cậu nghe. Chuyện con trai hồi nhỏ, chuyện vườn ba sào, rồi chuyện mai mốt cưới vợ cho nó, kể chậm rãi như kể cho một người bạn già vậy.
@@ -300,7 +300,7 @@
 
 ## Cảnh 18 — Binh Tư bị cậu xét duyệt
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh cổng nhà lão, máy đặt trong sân nhìn ra; tiền cảnh cậu sủa vang chiếm góc khung, trung cảnh Binh Tư vai rộng đứng ngoài cổng, hậu cảnh lão đứng hiên nhìn nhạt; eyeline cậu → Binh Tư, Binh Tư → lão cầu cứu;… | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, tiếng chân/đuôi chó trên sân đất]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh cổng nhà lão, máy đặt trong sân nhìn ra; tiền cảnh cậu sủa vang chiếm góc khung, trung cảnh Binh Tư vai rộng đứng ngoài cổng, hậu cảnh lão đứng hiên nhìn nhạt; eyeline cậu → Binh Tư, Binh Tư → lão cầu cứu; nắng gắt ngoài cổng, hiên mát | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, tiếng chân/đuôi chó trên sân đất]
 
 - **T085 · NGƯỜI DẪN · nghỉ 0,55 s**
   > Binh Tư ở cuối xóm, người to khỏe, tiếng nói vang như chuông. Làng đồn anh ta hay lấy vặt của người ta, nên lão Hạc không ưa, còn cậu Vàng thì xét duyệt anh ta kỹ nhất xóm.
@@ -332,7 +332,7 @@
 
 ## Cảnh 20 — Đầu ngõ bàn tán
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh đầu ngõ, máy đặt thấp; tiền cảnh vai người làng mờ hai bên khung, trung cảnh lão dắt cậu nét rõ đi xuyên qua, hậu cảnh vườn nhà lão xanh xa; eyeline người làng → lão, lão → thẳng phía trước không ngoái;… | AMB: đường đất làng vắng buổi sớm/chiều, gió qua lũy tre | FOLEY: tiếng chân/đuôi chó trên sân đất]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh đầu ngõ, máy đặt thấp; tiền cảnh vai người làng mờ hai bên khung, trung cảnh lão dắt cậu nét rõ đi xuyên qua, hậu cảnh vườn nhà lão xanh xa; eyeline người làng → lão, lão → thẳng phía trước không ngoái; sáng chiều xiên, bụi đường | AMB: đường đất làng vắng buổi sớm/chiều, gió qua lũy tre | FOLEY: tiếng chân/đuôi chó trên sân đất]
 
 - **T094 · NGƯỜI DẪN · nghỉ 0,55 s**
   > Đầu ngõ, người làng bàn tán: thương cậu hơn người, giữ tiền cho đứa con xa tít, không biết còn hay mất ra sao mà giữ làm gì. Lão đi qua nghe hết, vậy mà không cãi một câu, chỉ dắt cậu đi thẳng.
@@ -349,7 +349,7 @@
 
 ## Cảnh 21 — Tôi cũng từng cười
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Cận trung cảnh bên cửa sổ nhà ông giáo, máy cố định; tiền cảnh khung cửa chia khung, trung cảnh ông giáo nửa sáng nửa tối, hậu cảnh sân lão sáng nắng qua cửa; eyeline ông giáo → sân lão rồi cúi xuống; sáng cửa sổ một… | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Cận trung cảnh bên cửa sổ nhà ông giáo, máy cố định; tiền cảnh khung cửa chia khung, trung cảnh ông giáo nửa sáng nửa tối, hậu cảnh sân lão sáng nắng qua cửa; eyeline ông giáo → sân lão rồi cúi xuống; sáng cửa sổ một phía | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt]
 
 - **T099 · NGƯỜI DẪN · nghỉ 0,55 s**
   > Vợ tôi hỏi: ông cười lão như thế, ông đã hiểu lão chưa? Tôi đáp: tôi cười trong bụng thôi, có nói ra đâu mà bà lo.
@@ -364,7 +364,7 @@
 
 ## Cảnh 22 — Chải lông, dặn cậu đón chủ
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Cận cảnh tay lão chải lông cậu, máy ngang tầm hai trán gần chạm; tiền cảnh bàn tay run và lược tre, trung cảnh lão và cậu, hậu cảnh cổng mở hé sáng mờ như mơ; eyeline lão → cậu, cậu lim dim; nắng chiều ấm, hậu cảnh… | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, tiếng chân/đuôi chó trên sân đất]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Cận cảnh tay lão chải lông cậu, máy ngang tầm hai trán gần chạm; tiền cảnh bàn tay run và lược tre, trung cảnh lão và cậu, hậu cảnh cổng mở hé sáng mờ như mơ; eyeline lão → cậu, cậu lim dim; nắng chiều ấm, hậu cảnh sáng hơn thực | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, tiếng chân/đuôi chó trên sân đất]
 
 - **T103 · NGƯỜI DẪN · nghỉ 0,70 s**
   > Chiều nào lão cũng chải lông, bắt rận cho cậu, chải kỹ như chải cho một đứa trẻ. Cậu ngửa bụng lim dim như khách quý, còn lão thì thủ thỉ dặn dò đủ điều.
@@ -411,7 +411,7 @@
 
 ## Cảnh 25 — Vợ tôi nhìn xa hơn tôi
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh bữa cơm nhà ông giáo, máy ngang tầm mâm; tiền cảnh mâm cơm hai vợ chồng, trung cảnh vợ trầm xuống giữa câu chuyện, hậu cảnh cửa sổ nhìn sang nhà lão; eyeline vợ → cửa sổ, ông giáo → vợ; đèn dầu ấm, ngoài… | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, bát sứ, đũa chạm nhẹ]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh bữa cơm nhà ông giáo, máy ngang tầm mâm; tiền cảnh mâm cơm hai vợ chồng, trung cảnh vợ trầm xuống giữa câu chuyện, hậu cảnh cửa sổ nhìn sang nhà lão; eyeline vợ → cửa sổ, ông giáo → vợ; đèn dầu ấm, ngoài cửa tối dần | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, bát sứ, đũa chạm nhẹ]
 
 - **T116 · NGƯỜI DẪN · nghỉ 0,55 s**
   > Tối về tôi kể vợ nghe chuyện cậu Vàng cả xóm đều nể. Vợ tôi cười một lúc, rồi bỗng trầm xuống, hỏi một câu làm tôi khựng lại.
@@ -486,7 +486,7 @@
 
 ## Cảnh 30 — Tiền ấy là lời hứa
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh đèn dầu nhà ông giáo, máy ngang tầm hai vợ chồng; tiền cảnh ngọn đèn giữa khung, trung cảnh vợ khâu áo và ông giáo đối diện, hậu cảnh bóng hai người trên vách; eyeline vợ → mũi kim rồi → chồng; sáng đèn… | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: bước chân trên nền đất và gió qua rào]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh đèn dầu nhà ông giáo, máy ngang tầm hai vợ chồng; tiền cảnh ngọn đèn giữa khung, trung cảnh vợ khâu áo và ông giáo đối diện, hậu cảnh bóng hai người trên vách; eyeline vợ → mũi kim rồi → chồng; sáng đèn một phía, bóng lớn hơn người | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: bước chân trên nền đất và gió qua rào]
 
 - **T136 · NGƯỜI DẪN · nghỉ 0,55 s**
   > Vợ hỏi: ông khuyên lão tiêu tiền của con thật à? Tôi gật đầu, bà lắc đầu ngay: tiền ấy là lời hứa của lão đấy ông ạ, không phải tiền tiêu đâu.
@@ -516,7 +516,7 @@
 
 ## Cảnh 32 — Bát cháo sang thăm
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh ngưỡng cửa nhà lão, máy đặt ngoài sáng nhìn vào tối; tiền cảnh bát cháo bốc khói trên tay ông giáo, trung cảnh lão gắng ngồi dậy trong tối, hậu cảnh cậu nằm dưới chõng; eyeline ông giáo → lão, lão → bát… | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, bát sứ, đũa chạm nhẹ, chõng tre cọt kẹt nhẹ]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh ngưỡng cửa nhà lão, máy đặt ngoài sáng nhìn vào tối; tiền cảnh bát cháo bốc khói trên tay ông giáo, trung cảnh lão gắng ngồi dậy trong tối, hậu cảnh cậu nằm dưới chõng; eyeline ông giáo → lão, lão → bát cháo; sáng ngưỡng cửa cắt khung sáng tối | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, bát sứ, đũa chạm nhẹ, chõng tre cọt kẹt nhẹ]
 
 - **T144 · NGƯỜI DẪN · nghỉ 0,55 s**
   > Tôi bưng cháo sang thăm, hỏi: cụ ốm sao không nhắn tôi một tiếng? Ăn ít cháo cho nóng đi cụ, cháo vợ tôi nấu đấy, bà dặn tôi đi khéo kẻo đổ.
@@ -561,7 +561,7 @@
 
 ## Cảnh 35 — Bán vườn đi mà dưỡng bệnh
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh hiên nhà lão, máy đặt trong sân; tiền cảnh khoai rau hàng xóm mang đến, trung cảnh lão cảm ơn, hậu cảnh người gạ vườn đứng cuối hiên tay không; eyeline hàng xóm nhìn nhau khó xử, lão → người gạ; sáng hiên… | AMB: vườn quê ban ngày, gió lay lá cây và chim xa | FOLEY: bước chân trên nền đất và gió qua rào]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh hiên nhà lão, máy đặt trong sân; tiền cảnh khoai rau hàng xóm mang đến, trung cảnh lão cảm ơn, hậu cảnh người gạ vườn đứng cuối hiên tay không; eyeline hàng xóm nhìn nhau khó xử, lão → người gạ; sáng hiên mát, ngoài sân nắng | AMB: vườn quê ban ngày, gió lay lá cây và chim xa | FOLEY: bước chân trên nền đất và gió qua rào]
 
 - **T156 · NGƯỜI DẪN · nghỉ 0,55 s**
   > Hàng xóm sang thăm, người mang củ khoai, người mang mớ rau. Vậy mà cuối hiên, người gạ vườn cũng đứng đó, tay không, rồi buông một câu nghe rất thực tế.
@@ -578,7 +578,7 @@
 
 ## Cảnh 36 — Người gạ mua vườn
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh cổng vườn, máy đặt trong vườn nhìn ra; tiền cảnh luống rau xanh, trung cảnh lão và cậu đứng trong vườn, hậu cảnh người gạ ngoài cổng cười nói; eyeline lão và cậu cùng → cổng; nắng sáng vườn xanh rực, ngoài… | AMB: vườn quê ban ngày, gió lay lá cây và chim xa | FOLEY: cổng tre/cửa gỗ kẽo kẹt, tiếng chân/đuôi chó trên sân đất]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh cổng vườn, máy đặt trong vườn nhìn ra; tiền cảnh luống rau xanh, trung cảnh lão và cậu đứng trong vườn, hậu cảnh người gạ ngoài cổng cười nói; eyeline lão và cậu cùng → cổng; nắng sáng vườn xanh rực, ngoài cổng bụi | AMB: vườn quê ban ngày, gió lay lá cây và chim xa | FOLEY: cổng tre/cửa gỗ kẽo kẹt, tiếng chân/đuôi chó trên sân đất]
 
 - **T161 · NGƯỜI DẪN · nghỉ 0,55 s**
   > Có người gạ mua vườn, nói ngọt như môi giới. Hắn bảo: bán vườn đi sống nhàn, tuổi cụ còn lo gì nữa, tôi trả cao hơn hôm qua, cụ nghĩ lại đi nhé.
@@ -610,7 +610,7 @@
 
 ## Cảnh 38 — Đêm đếm xu
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh đêm trong nhà lão, máy cố định xa; tiền cảnh đèn dầu và xu trên bàn tre, trung cảnh lão đếm xu, cậu ngủ dưới chân, hậu cảnh cửa sổ tối hướng nhà ông giáo; eyeline lão → xu rồi → cậu ngủ; sáng đèn dầu nhỏ… | AMB: đêm làng Bắc Bộ tĩnh, tiếng dế ngoài vườn tre và gió nhẹ | FOLEY: cổng tre/cửa gỗ kẽo kẹt, đồng xu/túi vải đặt nhẹ, tiếng chân/đuôi chó trên sân đất]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh đêm trong nhà lão, máy cố định xa; tiền cảnh đèn dầu và xu trên bàn tre, trung cảnh lão đếm xu, cậu ngủ dưới chân, hậu cảnh cửa sổ tối hướng nhà ông giáo; eyeline lão → xu rồi → cậu ngủ; sáng đèn dầu nhỏ giữa tối lớn | AMB: đêm làng Bắc Bộ tĩnh, tiếng dế ngoài vườn tre và gió nhẹ | FOLEY: cổng tre/cửa gỗ kẽo kẹt, đồng xu/túi vải đặt nhẹ, tiếng chân/đuôi chó trên sân đất]
 
 - **T170 · NGƯỜI DẪN · nghỉ 0,70 s**
   > Đêm ấy lão đếm xu dưới đèn dầu, tiếng xu chạm nhau khẽ lắm. Lão tính tiền ăn, tính tiền của con, rồi tính cả việc không muốn làm nhất, tính đi tính lại đến khuya.
@@ -655,7 +655,7 @@
 
 ## Cảnh 41 — Bình thản đáng sợ
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh chõng nhà lão cùng góc cảnh 32, máy zoom rất chậm; tiền cảnh ấm nước lão rót, trung cảnh lão bình thản, ông giáo đối diện lo lắng, hậu cảnh vườn tối dần; eyeline ông giáo → lão dò hỏi, lão → chén nước;… | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: chén trà chạm bàn gỗ, chõng tre cọt kẹt nhẹ]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh chõng nhà lão cùng góc cảnh 32, máy zoom rất chậm; tiền cảnh ấm nước lão rót, trung cảnh lão bình thản, ông giáo đối diện lo lắng, hậu cảnh vườn tối dần; eyeline ông giáo → lão dò hỏi, lão → chén nước; sáng chiều tắt dần | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: chén trà chạm bàn gỗ, chõng tre cọt kẹt nhẹ]
 
 - **T182 · LÃO HẠC · nghỉ 0,75 s**
   > Tôi phải tính cách khác ông giáo ạ. Để tiền của con còn nguyên, mà không phiền ai cả, thế mới yên lòng được.
@@ -715,7 +715,7 @@
 
 ## Cảnh 45 — Chăm kỹ như sắp chia tay
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh bên giếng sáng sớm, máy thấp ngang tầm tay chải; tiền cảnh nước nhỏ giọt bắt sáng trên lông cậu, trung cảnh lão chải chuốt từng chỗ rối, hậu cảnh cổng mở và bóng người mua đứng xa; eyeline lão → cậu, người… | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, tiếng chân/đuôi chó trên sân đất]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh bên giếng sáng sớm, máy thấp ngang tầm tay chải; tiền cảnh nước nhỏ giọt bắt sáng trên lông cậu, trung cảnh lão chải chuốt từng chỗ rối, hậu cảnh cổng mở và bóng người mua đứng xa; eyeline lão → cậu, người mua → cậu; sáng sớm trong, cổng sáng gắt | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, tiếng chân/đuôi chó trên sân đất]
 
 - **T198 · NGƯỜI DẪN · nghỉ 0,70 s**
   > Sáng hôm sau, lão chải lông cho cậu kỹ hơn mọi ngày: tắm rửa, chải chuốt, vuốt ve từng chỗ lông rối. Cậu vẫy đuôi, tưởng ngày hội sắp đến thật vậy.
@@ -732,7 +732,7 @@
 
 ## Cảnh 46 — Bữa cá ngon bất thường
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh mâm cơm nhà lão cắt từ chợ sớm, máy ngang tầm mâm; tiền cảnh gói lá chuối mở ra, trung cảnh lão gắp hết phần ngon cho cậu, mình ăn cơm trắng, hậu cảnh bếp khói mờ; eyeline lão → cậu ăn, cậu → lão; sáng… | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: bát sứ, đũa chạm nhẹ, tiếng than/củi lách tách khẽ, tiếng chân/đuôi chó trên sân đất]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh mâm cơm nhà lão cắt từ chợ sớm, máy ngang tầm mâm; tiền cảnh gói lá chuối mở ra, trung cảnh lão gắp hết phần ngon cho cậu, mình ăn cơm trắng, hậu cảnh bếp khói mờ; eyeline lão → cậu ăn, cậu → lão; sáng trưa ấm mà buồn | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: bát sứ, đũa chạm nhẹ, tiếng than/củi lách tách khẽ, tiếng chân/đuôi chó trên sân đất]
 
 - **T203 · NGƯỜI DẪN · nghỉ 0,55 s**
   > Sáng ấy lão ra chợ, người bán cá hỏi: hôm nay cậu được ăn sang à cụ? Lão cười, người bán gói cá vào lá chuối, buộc kỹ như mọi khi, còn dặn cầm chắc tay kẻo rơi.
@@ -762,7 +762,7 @@
 
 ## Cảnh 48 — Chữ mai của tôi
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh bàn chấm bài nhà ông giáo, máy ngang tầm chồng vở; tiền cảnh chồng vở cao che nửa khung, trung cảnh ông giáo chấm bài, hậu cảnh vợ đứng cửa nhắc; eyeline vợ → chồng, ông giáo → chồng vở không ngẩng; đèn… | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh bàn chấm bài nhà ông giáo, máy ngang tầm chồng vở; tiền cảnh chồng vở cao che nửa khung, trung cảnh ông giáo chấm bài, hậu cảnh vợ đứng cửa nhắc; eyeline vợ → chồng, ông giáo → chồng vở không ngẩng; đèn dầu khuya | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt]
 
 - **T211 · NGƯỜI DẪN · nghỉ 0,55 s**
   > Hôm ấy tôi bận chấm bài, chồng vở cao như núi trước mặt. Vợ nhắc: ông sang nhà lão Hạc xem sao đi, dạo này tôi lo lắm đấy.
@@ -794,7 +794,7 @@
 
 ## Cảnh 50 — Cậu bị đưa đi `[NO-HUMOR ZONE — BẮT ĐẦU TỚI HẾT TẬP]`
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 4 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Toàn cảnh cổng nhà lão, máy cố định trong sân; tiền cảnh bát của cậu ở góc hiên, trung cảnh lão đứng bất động giữa sân, hậu cảnh bóng người mua dắt cậu xa dần ngoài nét; eyeline lão → cổng không chớp; sáng trưa trắng… | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, bát sứ, đũa chạm nhẹ, đồng xu/túi vải đặt nhẹ | LẶNG: giữ nhịp lặng room tone nhẹ, cấm hiệu ứng/nhạc vui]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 4 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Toàn cảnh cổng nhà lão, máy cố định trong sân; tiền cảnh bát của cậu ở góc hiên, trung cảnh lão đứng bất động giữa sân, hậu cảnh bóng người mua dắt cậu xa dần ngoài nét; eyeline lão → cổng không chớp; sáng trưa trắng lạnh | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, bát sứ, đũa chạm nhẹ, đồng xu/túi vải đặt nhẹ | LẶNG: giữ nhịp lặng room tone nhẹ, cấm hiệu ứng/nhạc vui]
 
 - **T220 · NGƯỜI DẪN · nghỉ 0,80 s**
   > Người ta đưa cậu đi ngay trong sân nhà lão. Cậu kêu lên, nhìn lão như không hiểu chuyện gì đang xảy ra với mình vậy.
@@ -824,7 +824,7 @@
 
 ## Cảnh 52 — Tin tôi như tin một người cha `[NO-HUMOR ZONE]`
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh chõng nhà ông giáo cùng góc cảnh 51, máy cố định; tiền cảnh chiếc khăn vợ đưa từ ngoài khung, trung cảnh lão khóc như đứa trẻ, hậu cảnh ông giáo ngồi cạnh bất lực; eyeline lão → khoảng trống trước mặt; đèn… | AMB: đêm làng Bắc Bộ tĩnh, tiếng dế ngoài vườn tre và gió nhẹ | FOLEY: chõng tre cọt kẹt nhẹ, tiếng vải sột soạt nhẹ | LẶNG: giữ nhịp lặng room tone nhẹ, cấm hiệu ứng/nhạc vui]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh chõng nhà ông giáo cùng góc cảnh 51, máy cố định; tiền cảnh chiếc khăn vợ đưa từ ngoài khung, trung cảnh lão khóc như đứa trẻ, hậu cảnh ông giáo ngồi cạnh bất lực; eyeline lão → khoảng trống trước mặt; đèn dầu tối, khăn sáng một góc | AMB: đêm làng Bắc Bộ tĩnh, tiếng dế ngoài vườn tre và gió nhẹ | FOLEY: chõng tre cọt kẹt nhẹ, tiếng vải sột soạt nhẹ | LẶNG: giữ nhịp lặng room tone nhẹ, cấm hiệu ứng/nhạc vui]
 
 - **T228 · NGƯỜI DẪN · nghỉ 0,80 s**
   > Tôi dỗ vụng về: cụ đừng khóc nữa, hoàn cảnh nó thế, cụ đâu còn cách nào khác đâu ạ. Lão lắc đầu, khóc càng dữ hơn, vai rung lên từng hồi.
@@ -839,7 +839,7 @@
 
 ## Cảnh 53 — Chỉ cậu Vàng là của tôi `[NO-HUMOR ZONE]`
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh nhà ông giáo, máy ngang tầm hai người; tiền cảnh ấm nước ông giáo rót, trung cảnh lão nhìn qua cửa sang sân trống nhà mình, hậu cảnh sân lão tối; eyeline lão → sân trống, ông giáo → lão, hai eyeline lệch… | AMB: đêm làng Bắc Bộ tĩnh, tiếng dế ngoài vườn tre và gió nhẹ | FOLEY: chén trà chạm bàn gỗ, cổng tre/cửa gỗ kẽo kẹt]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh nhà ông giáo, máy ngang tầm hai người; tiền cảnh ấm nước ông giáo rót, trung cảnh lão nhìn qua cửa sang sân trống nhà mình, hậu cảnh sân lão tối; eyeline lão → sân trống, ông giáo → lão, hai eyeline lệch nhau; đèn dầu một phía | AMB: đêm làng Bắc Bộ tĩnh, tiếng dế ngoài vườn tre và gió nhẹ | FOLEY: chén trà chạm bàn gỗ, cổng tre/cửa gỗ kẽo kẹt]
 
 - **T232 · NGƯỜI DẪN · nghỉ 0,80 s**
   > Tôi nói: cụ đâu còn cách nào khác đâu ạ, cụ đừng tự trách nữa. Lão đáp chậm rãi, như đã nghĩ câu này rất lâu rồi mới nói ra được.
@@ -854,7 +854,7 @@
 
 ## Cảnh 54 — Đêm khóc bên hàng rào `[NO-HUMOR ZONE]`
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3,5 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Toàn cảnh đêm hai sân, máy đặt bên sân ông giáo; tiền cảnh nan rào tối, trung cảnh bóng lão ngồi sân nhà mình khóc khẽ, hậu cảnh cửa sổ nhà ông giáo sáng nhỏ; eyeline ông giáo → qua nan rào, không bước qua; sáng… | AMB: đêm làng Bắc Bộ tĩnh, tiếng dế ngoài vườn tre và gió nhẹ | FOLEY: cổng tre/cửa gỗ kẽo kẹt | LẶNG: giữ nhịp lặng room tone nhẹ, cấm hiệu ứng/nhạc vui]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3,5 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Toàn cảnh đêm hai sân, máy đặt bên sân ông giáo; tiền cảnh nan rào tối, trung cảnh bóng lão ngồi sân nhà mình khóc khẽ, hậu cảnh cửa sổ nhà ông giáo sáng nhỏ; eyeline ông giáo → qua nan rào, không bước qua; sáng trăng lạnh, một ô cửa ấm | AMB: đêm làng Bắc Bộ tĩnh, tiếng dế ngoài vườn tre và gió nhẹ | FOLEY: cổng tre/cửa gỗ kẽo kẹt | LẶNG: giữ nhịp lặng room tone nhẹ, cấm hiệu ứng/nhạc vui]
 
 - **T236 · NGƯỜI DẪN · nghỉ 0,80 s**
   > Đêm ấy tôi nghe tiếng khóc khẽ qua hàng rào. Lão ngồi sân nhà mình, khóc một mình trong tối, khóc nhỏ lắm mà tôi nghe rõ từng nhịp một.
@@ -884,7 +884,7 @@
 
 ## Cảnh 56 — Một bát nhỏ, chỗ đối diện trống `[NO-HUMOR ZONE]`
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Cận trung cảnh mâm cơm nhà lão, máy ngang tầm mâm; tiền cảnh một bát nhỏ, trung cảnh lão ăn quay mặt vào tường, hậu cảnh chỗ đối diện trống và bát cậu cất góc hiên; eyeline lão → tường, tránh chỗ trống; sáng nhạt… | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: bát sứ, đũa chạm nhẹ]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Cận trung cảnh mâm cơm nhà lão, máy ngang tầm mâm; tiền cảnh một bát nhỏ, trung cảnh lão ăn quay mặt vào tường, hậu cảnh chỗ đối diện trống và bát cậu cất góc hiên; eyeline lão → tường, tránh chỗ trống; sáng nhạt buổi trưa | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: bát sứ, đũa chạm nhẹ]
 
 - **T244 · NGƯỜI DẪN · nghỉ 0,80 s**
   > Lão ăn một mình, một bát nhỏ, ăn rất chậm. Không ai vẫy đuôi chờ cá kho nữa, không ai ngồi đúng chỗ của mình nữa, bữa cơm yên đến khó chịu.
@@ -899,7 +899,7 @@
 
 ## Cảnh 57 — Vườn vẫn xanh, người xiêu dần `[NO-HUMOR ZONE]`
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Toàn cảnh vườn nhà lão, máy đặt thấp giữa luống; tiền cảnh luống rau xanh rực, trung cảnh lão yếu nhổ cỏ người nhỏ giữa màu xanh, hậu cảnh cổng vườn; eyeline lão → cỏ dưới tay, ông giáo → lão lo lắng; nắng xanh quá… | AMB: vườn quê ban ngày, gió lay lá cây và chim xa | FOLEY: cổng tre/cửa gỗ kẽo kẹt]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Toàn cảnh vườn nhà lão, máy đặt thấp giữa luống; tiền cảnh luống rau xanh rực, trung cảnh lão yếu nhổ cỏ người nhỏ giữa màu xanh, hậu cảnh cổng vườn; eyeline lão → cỏ dưới tay, ông giáo → lão lo lắng; nắng xanh quá sức sống | AMB: vườn quê ban ngày, gió lay lá cây và chim xa | FOLEY: cổng tre/cửa gỗ kẽo kẹt]
 
 - **T248 · NGƯỜI DẪN · nghỉ 0,80 s**
   > Tôi kéo tay lão: cụ yếu thế này, nghỉ một hôm đi đã chứ? Lão gạt tay tôi ra, cúi xuống nhổ cỏ tiếp, bảo vườn của con phải xanh mới được.
@@ -914,7 +914,7 @@
 
 ## Cảnh 58 — Yên lòng, khoản để riêng `[NO-HUMOR ZONE]`
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Cận cảnh bàn nhà lão, máy chếch trên xuống; tiền cảnh túi tiền dành dụm và năm đồng để riêng tách hai góc bàn, trung cảnh tay lão đặt ngay ngắn, hậu cảnh mặt lão mỉm cười mệt mờ; eyeline lão → khoản để riêng; sáng… | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, đồng xu/túi vải đặt nhẹ]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Cận cảnh bàn nhà lão, máy chếch trên xuống; tiền cảnh túi tiền dành dụm và năm đồng để riêng tách hai góc bàn, trung cảnh tay lão đặt ngay ngắn, hậu cảnh mặt lão mỉm cười mệt mờ; eyeline lão → khoản để riêng; sáng cửa sổ nhạt | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, đồng xu/túi vải đặt nhẹ]
 
 - **T252 · NGƯỜI DẪN · nghỉ 0,80 s**
   > Tôi hỏi: tiền bán cậu, cụ ăn dần chứ hả cụ? Lão lắc đầu: năm đồng ấy tôi để riêng ra, cộng với tiền dành dụm của tôi nữa là đủ một khoản rồi ông ạ.
@@ -929,7 +929,7 @@
 
 ## Cảnh 59 — Chợ phiên thiếu bóng cậu `[NO-HUMOR ZONE]`
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh sạp cá chợ phiên, máy ngang tầm sạp; tiền cảnh gói lá chuối buộc kỹ, trung cảnh người bán cá và lão đối diện, hậu cảnh chợ đông mờ; eyeline người bán → chỗ cậu hay ngồi trống, lão → gói cá; sáng chợ sớm… | AMB: chợ quê sáng sớm xa, tiếng người rì rào không rõ lời | FOLEY: bước chân trên nền đất và gió qua rào]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh sạp cá chợ phiên, máy ngang tầm sạp; tiền cảnh gói lá chuối buộc kỹ, trung cảnh người bán cá và lão đối diện, hậu cảnh chợ đông mờ; eyeline người bán → chỗ cậu hay ngồi trống, lão → gói cá; sáng chợ sớm nhạt hơn cảnh 08 | AMB: chợ quê sáng sớm xa, tiếng người rì rào không rõ lời | FOLEY: bước chân trên nền đất và gió qua rào]
 
 - **T256 · NGƯỜI DẪN · nghỉ 0,80 s**
   > Chợ phiên sau đó, lão đi chợ một mình. Người bán cá nhìn quanh rồi hỏi: cậu Vàng đâu rồi cụ, hôm nay cậu không đi theo cụ à?
@@ -991,7 +991,7 @@
 
 ## Cảnh 63 — Xin lửa `[NO-HUMOR ZONE]`
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh ngưỡng cửa nhà ông giáo, máy đặt trong bếp ấm nhìn ra; tiền cảnh mảnh sành trên tay lão, trung cảnh lão khép nép ở cửa, hậu cảnh vợ quay lưng bên bếp; eyeline lão → mảnh sành, vợ không nhìn lão; bếp ấm… | AMB: đêm làng Bắc Bộ tĩnh, tiếng dế ngoài vườn tre và gió nhẹ | FOLEY: cổng tre/cửa gỗ kẽo kẹt, tiếng than/củi lách tách khẽ]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh ngưỡng cửa nhà ông giáo, máy đặt trong bếp ấm nhìn ra; tiền cảnh mảnh sành trên tay lão, trung cảnh lão khép nép ở cửa, hậu cảnh vợ quay lưng bên bếp; eyeline lão → mảnh sành, vợ không nhìn lão; bếp ấm sáng, ngoài cửa tối | AMB: đêm làng Bắc Bộ tĩnh, tiếng dế ngoài vườn tre và gió nhẹ | FOLEY: cổng tre/cửa gỗ kẽo kẹt, tiếng than/củi lách tách khẽ]
 
 - **T273 · NGƯỜI DẪN · nghỉ 0,80 s**
   > Một câu lỡ lời, lão sẽ rút lui đến đâu, lúc ấy tôi chưa biết. Lão sang xin lửa, đứng khép nép ở cửa: ông giáo cho tôi ít lửa nhé, bếp nhà tôi tắt rồi, không nhóm lại được nữa.
@@ -1025,7 +1025,7 @@
 
 ## Cảnh 65 — Mang khoai sang chuộc lỗi `[NO-HUMOR ZONE]`
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh cổng nhà lão khép hờ, máy đặt ngoài cổng; tiền cảnh giỏ khoai gạo, trung cảnh vợ chồng ông giáo đứng ngoài, hậu cảnh lão trong sân xua tay cười; eyeline vợ → lão áy náy, lão → giỏ khoai tránh mắt; sáng sớm… | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh cổng nhà lão khép hờ, máy đặt ngoài cổng; tiền cảnh giỏ khoai gạo, trung cảnh vợ chồng ông giáo đứng ngoài, hậu cảnh lão trong sân xua tay cười; eyeline vợ → lão áy náy, lão → giỏ khoai tránh mắt; sáng sớm nhạt | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt]
 
 - **T283 · NGƯỜI DẪN · nghỉ 0,80 s**
   > Hôm sau vợ chồng tôi mang khoai, ít gạo sang nhà lão. Vợ tôi nói khẽ: cụ cho cháu xin lỗi chuyện hôm qua nhé, cháu lỡ lời, cụ đừng để bụng ạ.
@@ -1040,7 +1040,7 @@
 
 ## Cảnh 66 — Lớp thiếu tiếng sủa, đêm gió `[NO-HUMOR ZONE]`
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Hai khung nối nhau: trung cảnh lớp học yên, trẻ con không ngó sang sân; cắt toàn cảnh đêm gió nhà lão tối om; tiền cảnh cửa sổ lớp, hậu cảnh sân lão vắng; eyeline trẻ con → bảng, ông giáo → sân lão; sáng lớp nhạt… | AMB: lớp học làng buổi sáng, tiếng gió tán đa và sân nắng ngoài cửa sổ | FOLEY: cổng tre/cửa gỗ kẽo kẹt]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Hai khung nối nhau: trung cảnh lớp học yên, trẻ con không ngó sang sân; cắt toàn cảnh đêm gió nhà lão tối om; tiền cảnh cửa sổ lớp, hậu cảnh sân lão vắng; eyeline trẻ con → bảng, ông giáo → sân lão; sáng lớp nhạt chuyển đêm tối | AMB: lớp học làng buổi sáng, tiếng gió tán đa và sân nắng ngoài cửa sổ | FOLEY: cổng tre/cửa gỗ kẽo kẹt]
 
 - **T287 · HỌC TRÒ · nghỉ 0,45 s**
   > Thầy ơi, bao giờ cậu Vàng về hả thầy? Lớp mình dạo này yên quá, con không quen đâu thầy ạ.
@@ -1089,7 +1089,7 @@
 
 ## Cảnh 69 — Gửi ba mươi đồng và giấy vườn `[NO-HUMOR ZONE]`
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3,5 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Cận cảnh hai tay lão đặt túi tiền và giấy lên bàn, máy chếch trên xuống; tiền cảnh túi tiền và tờ giấy trống không chữ, trung cảnh tay lão run nhẹ, hậu cảnh mặt ông giáo ngoài nét; eyeline ông giáo → giấy vườn; sáng… | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, đồng xu/túi vải đặt nhẹ, giấy cũ sột soạt]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3,5 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Cận cảnh hai tay lão đặt túi tiền và giấy lên bàn, máy chếch trên xuống; tiền cảnh túi tiền và tờ giấy trống không chữ, trung cảnh tay lão run nhẹ, hậu cảnh mặt ông giáo ngoài nét; eyeline ông giáo → giấy vườn; sáng cửa sổ nhạt | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, đồng xu/túi vải đặt nhẹ, giấy cũ sột soạt]
 
 - **T301 · LÃO HẠC · nghỉ 0,45 s**
   > Ông giáo, tôi nhờ ông một việc quan trọng nhé. Việc này tôi chỉ dám nhờ ông thôi, ông giúp tôi được không?
@@ -1106,7 +1106,7 @@
 
 ## Cảnh 70 — Dặn hai việc `[NO-HUMOR ZONE]`
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh nhà ông giáo, máy ngang tầm hai người; tiền cảnh hòm gỗ mở, trung cảnh lão ngồi thẳng dặn dò, ông giáo nghiêng người lắng nghe, hậu cảnh cửa mở sáng; eyeline lão → ông giáo thẳng, ông giáo → hòm gỗ; sáng… | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, giấy cũ sột soạt]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh nhà ông giáo, máy ngang tầm hai người; tiền cảnh hòm gỗ mở, trung cảnh lão ngồi thẳng dặn dò, ông giáo nghiêng người lắng nghe, hậu cảnh cửa mở sáng; eyeline lão → ông giáo thẳng, ông giáo → hòm gỗ; sáng cửa hậu cảnh | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, giấy cũ sột soạt]
 
 - **T306 · LÃO HẠC · nghỉ 0,75 s**
   > Giấy vườn ba sào này, con tôi về thì ông trao lại nhé. Ông nói với nó là cha giữ vườn nguyên vẹn, chờ nó về dựng nghiệp, ông nhớ nói rõ giúp tôi.
@@ -1121,7 +1121,7 @@
 
 ## Cảnh 71 — Ba mươi đồng lo hậu sự `[NO-HUMOR ZONE]`
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh sáng cửa sổ cắt khung hai nửa, máy cố định; tiền cảnh túi tiền giữa hai người, trung cảnh lão phía tối, ông giáo phía sáng, hậu cảnh cửa sổ sáng nhạt; eyeline lão → túi tiền, ông giáo → lão hoảng; sáng tối… | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, đồng xu/túi vải đặt nhẹ]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh sáng cửa sổ cắt khung hai nửa, máy cố định; tiền cảnh túi tiền giữa hai người, trung cảnh lão phía tối, ông giáo phía sáng, hậu cảnh cửa sổ sáng nhạt; eyeline lão → túi tiền, ông giáo → lão hoảng; sáng tối chia đôi khung | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, đồng xu/túi vải đặt nhẹ]
 
 - **T310 · LÃO HẠC · nghỉ 0,75 s**
   > Nếu tôi có mệnh hệ gì... thì ba mươi đồng ấy ông lo ma chay cho tôi nhé. Đừng phiền hàng xóm, thế là tôi yên lòng rồi ông ạ.
@@ -1149,7 +1149,7 @@
 
 ## Cảnh 73 — Lá thư bặt tin một năm `[NO-HUMOR ZONE]`
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh bàn viết thư nhà ông giáo, máy ngang tầm tay viết; tiền cảnh lá thư đang viết dở, trung cảnh hàng xóm chờ cầm thư, hậu cảnh cửa sổ thấy cổng nhà lão trống; eyeline ông giáo → lá thư rồi → cổng lão; sáng… | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, giấy cũ sột soạt]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh bàn viết thư nhà ông giáo, máy ngang tầm tay viết; tiền cảnh lá thư đang viết dở, trung cảnh hàng xóm chờ cầm thư, hậu cảnh cửa sổ thấy cổng nhà lão trống; eyeline ông giáo → lá thư rồi → cổng lão; sáng đèn bàn | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, giấy cũ sột soạt]
 
 - **T317 · HÀNG XÓM · nghỉ 0,45 s**
   > Ông giáo viết hộ tôi lá thư gửi con nhé. Tôi nói ông viết giúp, chữ tôi xấu lắm, con tôi đọc không nổi đâu ạ.
@@ -1207,7 +1207,7 @@
 
 ## Cảnh 77 — Ngưỡng cửa nhà Binh Tư `[NO-HUMOR ZONE]`
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3,5 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh ngưỡng cửa nhà Binh Tư, máy đặt trong nhà nhìn ra; tiền cảnh khung cửa tối, trung cảnh lão khép nép ngoài hiên sáng gắt, hậu cảnh Binh Tư ngạc nhiên trong nhà; eyeline Binh Tư → lão dò hỏi, lão → mặt đất;… | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3,5 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh ngưỡng cửa nhà Binh Tư, máy đặt trong nhà nhìn ra; tiền cảnh khung cửa tối, trung cảnh lão khép nép ngoài hiên sáng gắt, hậu cảnh Binh Tư ngạc nhiên trong nhà; eyeline Binh Tư → lão dò hỏi, lão → mặt đất; ngoài sáng gắt, trong tối | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt]
 
 - **T332 · NGƯỜI DẪN · nghỉ 0,80 s**
   > Chiều hôm sau, lão sang nhà Binh Tư. Tôi không có mặt hôm ấy đâu, Binh Tư kể lại sau này, kể từng chi tiết một mà giọng vẫn còn run.
@@ -1224,7 +1224,7 @@
 
 ## Cảnh 78 — Xin ít bột đắng `[NO-HUMOR ZONE]`
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3,5 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Cận cảnh gói khăn kín trong tay lão chỉ hiện cuối cảnh, máy cố định; tiền cảnh gói khăn buộc chặt, trung cảnh lão và Binh Tư hai phía khung, hậu cảnh sân nhà Binh Tư tối dần; eyeline Binh Tư → lão dò hỏi, lão → gói… | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: tiếng vải sột soạt nhẹ | LẶNG: giữ nhịp lặng room tone nhẹ, cấm hiệu ứng/nhạc vui]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3,5 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Cận cảnh gói khăn kín trong tay lão chỉ hiện cuối cảnh, máy cố định; tiền cảnh gói khăn buộc chặt, trung cảnh lão và Binh Tư hai phía khung, hậu cảnh sân nhà Binh Tư tối dần; eyeline Binh Tư → lão dò hỏi, lão → gói khăn; sáng chiều tắt | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: tiếng vải sột soạt nhẹ | LẶNG: giữ nhịp lặng room tone nhẹ, cấm hiệu ứng/nhạc vui]
 
 - **T337 · LÃO HẠC · nghỉ 0,45 s**
   > Anh Binh Tư, tôi xin ít bột đắng nhé. Chó lạ cứ phá vườn nhà tôi, tôi muốn trị nó anh ạ.
@@ -1256,7 +1256,7 @@
 
 ## Cảnh 80 — Ghé nhìn vườn lần cuối `[NO-HUMOR ZONE]`
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Toàn cảnh cổng vườn hoàng hôn, máy đặt trong vườn nhìn ra; tiền cảnh luống rau thẳng bờ cỏ sạch, trung cảnh lão cầm gói khăn đứng cổng không bước vào, hậu cảnh hoàng hôn sẫm; eyeline lão → vườn rất lâu; sáng hoàng… | AMB: đường đất làng vắng buổi sớm/chiều, gió qua lũy tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, tiếng vải sột soạt nhẹ]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Toàn cảnh cổng vườn hoàng hôn, máy đặt trong vườn nhìn ra; tiền cảnh luống rau thẳng bờ cỏ sạch, trung cảnh lão cầm gói khăn đứng cổng không bước vào, hậu cảnh hoàng hôn sẫm; eyeline lão → vườn rất lâu; sáng hoàng hôn sẫm xanh | AMB: đường đất làng vắng buổi sớm/chiều, gió qua lũy tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt, tiếng vải sột soạt nhẹ]
 
 - **T346 · NGƯỜI DẪN · nghỉ 0,80 s**
   > Lão cầm gói khăn, đi chậm về nhà. Đến cổng vườn, lão dừng lại, ghé nhìn vườn rất lâu mà không bước vào, nhìn như nhìn mặt con mình vậy.
@@ -1286,7 +1286,7 @@
 
 ## Cảnh 82 — Đêm trằn trọc, chữ mai `[NO-HUMOR ZONE]`
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3,5 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh giường nhà ông giáo đêm, máy cố định; tiền cảnh mép chăn và bàn tay ông giáo, trung cảnh hai vợ chồng thức giấc nói khẽ, hậu cảnh cửa sổ tối gió qua rào; eyeline cả hai → trần nhà tối; tối, một vệt sáng… | AMB: đêm làng Bắc Bộ tĩnh, tiếng dế ngoài vườn tre và gió nhẹ | FOLEY: cổng tre/cửa gỗ kẽo kẹt | LẶNG: giữ nhịp lặng room tone nhẹ, cấm hiệu ứng/nhạc vui]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3,5 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh giường nhà ông giáo đêm, máy cố định; tiền cảnh mép chăn và bàn tay ông giáo, trung cảnh hai vợ chồng thức giấc nói khẽ, hậu cảnh cửa sổ tối gió qua rào; eyeline cả hai → trần nhà tối; tối, một vệt sáng trăng qua cửa | AMB: đêm làng Bắc Bộ tĩnh, tiếng dế ngoài vườn tre và gió nhẹ | FOLEY: cổng tre/cửa gỗ kẽo kẹt | LẶNG: giữ nhịp lặng room tone nhẹ, cấm hiệu ứng/nhạc vui]
 
 - **T354 · NGƯỜI DẪN · nghỉ 0,80 s**
   > Đêm ấy tôi trằn trọc mãi không ngủ được, vợ tôi cũng thức giấc theo. Bà hỏi khẽ: ông lo chuyện lão Hạc à, sao ông cứ trở mình mãi thế?
@@ -1316,7 +1316,7 @@
 
 ## Cảnh 84 — Cánh cửa mở ra `[NO-HUMOR ZONE]`
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 4 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh ngưỡng cửa nhà lão, máy dừng cố định không tiến vào; tiền cảnh khung cửa tối, trung cảnh cánh cửa mở hé, hậu cảnh trong nhà tối và lặng; eyeline ông giáo → khoảng tối, không bước qua; sáng ngoài gắt, trong… | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt | LẶNG: giữ nhịp lặng room tone nhẹ, cấm hiệu ứng/nhạc vui]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 4 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh ngưỡng cửa nhà lão, máy dừng cố định không tiến vào; tiền cảnh khung cửa tối, trung cảnh cánh cửa mở hé, hậu cảnh trong nhà tối và lặng; eyeline ông giáo → khoảng tối, không bước qua; sáng ngoài gắt, trong tối hẳn | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt | LẶNG: giữ nhịp lặng room tone nhẹ, cấm hiệu ứng/nhạc vui]
 
 - **T362 · NGƯỜI DẪN · nghỉ 0,80 s**
   > Cánh cửa mở ra. Bên trong tối và lặng, lặng đến mức tôi không dám bước vào ngay, chỉ đứng ở ngưỡng cửa mà gọi khẽ một tiếng cụ Hạc.
@@ -1346,7 +1346,7 @@
 
 ## Cảnh 86 — Binh Tư khóc, không phải lỗi của anh `[NO-HUMOR ZONE]`
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3,5 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh hiên nhà lão, máy ngang tầm hai người; tiền cảnh sân trống giữa hai người, trung cảnh Binh Tư sụp xuống ôm đầu, hậu cảnh ông giáo đặt tay lên vai anh ta; eyeline Binh Tư → mặt đất, ông giáo → Binh Tư; sáng… | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: bước chân trên nền đất và gió qua rào | LẶNG: giữ nhịp lặng room tone nhẹ, cấm hiệu ứng/nhạc vui]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3,5 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh hiên nhà lão, máy ngang tầm hai người; tiền cảnh sân trống giữa hai người, trung cảnh Binh Tư sụp xuống ôm đầu, hậu cảnh ông giáo đặt tay lên vai anh ta; eyeline Binh Tư → mặt đất, ông giáo → Binh Tư; sáng xám nhạt | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: bước chân trên nền đất và gió qua rào | LẶNG: giữ nhịp lặng room tone nhẹ, cấm hiệu ứng/nhạc vui]
 
 - **T370 · BINH TƯ · nghỉ 0,75 s**
   > Hôm qua cụ Hạc xin tôi gói bột đắng ông giáo ạ. Cụ nói trị chó phá vườn, tôi đã ngờ ngợ rồi, vậy mà tôi vẫn đưa, tôi ân hận quá.
@@ -1378,7 +1378,7 @@
 
 ## Cảnh 88 — Callback: suất cơm, phân công, yên lòng `[NO-HUMOR ZONE]`
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh sân nhà lão cùng góc cảnh 02, máy cố định; tiền cảnh chõng trống, trung cảnh hồi tưởng nắng ấm lão bên cậu mờ chồng lên, hậu cảnh sân trống xám hiện tại; eyeline ông giáo → khoảng trống nơi cậu từng ngồi;… | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: bát sứ, đũa chạm nhẹ, chõng tre cọt kẹt nhẹ]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh sân nhà lão cùng góc cảnh 02, máy cố định; tiền cảnh chõng trống, trung cảnh hồi tưởng nắng ấm lão bên cậu mờ chồng lên, hậu cảnh sân trống xám hiện tại; eyeline ông giáo → khoảng trống nơi cậu từng ngồi; nắng hồi tưởng vàng, hiện tại xám | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: bát sứ, đũa chạm nhẹ, chõng tre cọt kẹt nhẹ]
 
 - **T379 · VỢ ÔNG GIÁO · nghỉ 0,45 s**
   > Ông nhớ nhất điều gì ở lão Hạc hả ông? Nhớ câu nào của lão nhất, ông kể tôi nghe với nhé.
@@ -1393,7 +1393,7 @@
 
 ## Cảnh 89 — Đến lượt tôi trông hộ `[NO-HUMOR ZONE]`
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Toàn cảnh vườn nhà lão, máy đặt giữa luống; tiền cảnh luống rau thẳng, trung cảnh ông giáo cuốc đất và Binh Tư tưới rau lặng lẽ, hậu cảnh cổng vườn người gạ đi qua gật đầu; eyeline hai người → luống rau, người gạ →… | AMB: vườn quê ban ngày, gió lay lá cây và chim xa | FOLEY: cổng tre/cửa gỗ kẽo kẹt, tiếng cuốc đất nhẹ/nước tưới rau]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Toàn cảnh vườn nhà lão, máy đặt giữa luống; tiền cảnh luống rau thẳng, trung cảnh ông giáo cuốc đất và Binh Tư tưới rau lặng lẽ, hậu cảnh cổng vườn người gạ đi qua gật đầu; eyeline hai người → luống rau, người gạ → vườn xanh; nắng sáng xanh | AMB: vườn quê ban ngày, gió lay lá cây và chim xa | FOLEY: cổng tre/cửa gỗ kẽo kẹt, tiếng cuốc đất nhẹ/nước tưới rau]
 
 - **T383 · BINH TƯ · nghỉ 0,45 s**
   > Vườn này giữ đến bao giờ hả ông, con cụ có về không? Giữ mãi thế này, ông có mệt không, ông nói tôi nghe với nhé.
@@ -1438,7 +1438,7 @@
 
 ## Cảnh 92 — Một người như thế ấy, hãy gõ cửa `[NO-HUMOR ZONE]`
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 4 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh hàng rào chiều, máy theo ông giáo đi chậm rồi dừng; tiền cảnh nan rào và tay ông giáo chạm lên, trung cảnh ông giáo mắt đỏ, hậu cảnh sân lão vắng nắng chiều; eyeline ông giáo → sân lão rất lâu; nắng chiều… | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 4 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Trung cảnh hàng rào chiều, máy theo ông giáo đi chậm rồi dừng; tiền cảnh nan rào và tay ông giáo chạm lên, trung cảnh ông giáo mắt đỏ, hậu cảnh sân lão vắng nắng chiều; eyeline ông giáo → sân lão rất lâu; nắng chiều vàng buồn | AMB: sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre | FOLEY: cổng tre/cửa gỗ kẽo kẹt]
 
 - **T395 · NGƯỜI DẪN · nghỉ 0,80 s**
   > Tôi bật nói với vợ: một người như thế ấy... một người như thế ấy! Cả đời giữ vườn, giữ tiền cho con, thương cậu như con, vậy mà chúng tôi gọi lão là gàn, gọi một cách nhẹ nhàng đến vô tâm.

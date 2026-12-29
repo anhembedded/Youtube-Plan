@@ -17,8 +17,8 @@
 
 | Thông số | Giá trị cấu hình | Vai trò diễn xuất & Giới hạn |
 | :--- | :--- | :--- |
-| **Kiểu kể (`Style-Menu`)** | **`K2` (đa giọng phân vai)** *(hoặc `K1` 1 giọng kể nếu Owner chọn tiết kiệm chi phí)* | `9` vai có thoại; lưu ý `LH-VI-SCRIPT-51` còn `99` đoạn trích ngắn nằm trong `NGƯỜI DẪN` — chốt tách hay giữ khi `Scratch A/B` |
-| **Model & Ngôn ngữ** | `eleven_v4` · `language_code="vi"` · Request Stitching | **1 luồng duy nhất tại `§4`**; rút chữ sạch qua `strip_voice_tags.py --markdown`; không chèn IPA `"/.../"` |
+| **Kiểu kể (`Style-Menu`)** | **`K2` (đa giọng phân vai)** *(hoặc `K1` 1 giọng kể nếu chủ dự án chọn tiết kiệm chi phí)* | `9` vai có thoại; lưu ý `LH-VI-SCRIPT-51` còn `107` đoạn trích ngắn nằm trong `NGƯỜI DẪN` — chốt tách hay giữ khi `Scratch A/B` |
+| **Model & Ngôn ngữ** | `eleven_v4` · `language_code="vi"` · Request Stitching *(Branch A ElevenLabs / Branch B `vibi.pro` — chờ chủ dự án chốt)* | **1 luồng duy nhất tại `§4`**; rút chữ sạch qua `strip_voice_tags.py --markdown`; không chèn IPA `"/.../"` |
 | **Phương thức sinh audio** | `Scratch A/B (≤ 10 take)` → mẫu `~5 phút (~1.000 tiếng)` → Full batch `.github/scripts/gen_elevenlabs_tts.py` | Mặc định `--dry-run`, chỉ `--execute` sau khi chủ dự án duyệt chi phí; khóa thời lượng bằng `durations.json` đo thật |
 | **Thông số giọng dự kiến** | `stability=0.45 · similarity_boost=0.78` *(chờ chốt sau nghe mẫu)* | Đủ biến hóa cho đoạn `Mode A` ấm/tự giễu (`SC02–SC48`) và phẳng trầm lắng ở `[NO-HUMOR ZONE]` (`SC50–SC94`) |
 | **Tập Audio Tags cho phép** | `chuckles, conversational, curious, dryly, excited, measured, mischievously, sad, sober, surprised, thoughtful, warmly` | **`0` thẻ `BANNED_TAGS`** (`inhales deeply, sighs, annoyed, serious, firmly, quietly, whisper, whispers, whispering, softly, hushed`); **0 thẻ hài trong `SC01` & `SC50–SC94`** |
@@ -26,17 +26,17 @@
 
 ### 1a. Bảng phân vai (`9` vai nói — tham chiếu `LH-17` / `LH-NEO-00`)
 
-| Vai trong `05_SCRIPT.md` | Slug file | Số dòng `T` | Tham chiếu `LH-17` cũ | Trạng thái trên `eleven_v4` | Định hướng màu giọng |
+| Vai | Tên nhân vật | Số dòng `T` | Tham chiếu `LH-17` cũ | Trạng thái trên `eleven_v4` | Định hướng màu giọng |
 | :--- | :--- | ---: | :--- | :--- | :--- |
-| `NGƯỜI DẪN` | `Narrator` | 305 | `NGƯỜI DẪN — ông giáo (GM-1230)` | Cần map sang `Voice ID` ElevenLabs *(chờ Owner)* | Ấm, điềm tĩnh, tự giễu duyên ở `SC02–SC48`; trầm phẳng không gồng từ `SC50` |
-| `LÃO HẠC` | `LaoHac` | 46 | `Lão Hạc (224)` | Cần map sang `Voice ID` ElevenLabs *(chờ Owner)* | Nam già miền Bắc mộc mạc, hiền ấm, chậm, nén đau (không rung giả) |
-| `VỢ ÔNG GIÁO` | `VoOngGiao` | 18 | `Vợ ông giáo (128)` | Cần map sang `Voice ID` ElevenLabs *(chờ Owner)* | Nữ trung niên thực tế, gọn câu, cứng miệng mà thương người |
-| `BINH TƯ` | `BinhTu` | 13 | `Binh Tư (245)` | Cần map sang `Voice ID` ElevenLabs *(chờ Owner)* | Nam nông dân thật thà, hơi cộc đầu truyện, vỡ òa ân hận ở `SC86` |
-| `NGƯỜI BÁN CÁ` | `NguoiBanCa` | 6 | `Người bán cá (229)` | Cần map sang `Voice ID` ElevenLabs *(chờ Owner)* | Nam bán cá chợ quê (`chú`, **cấm** gọi `cô`), tươi tỉnh nhanh nhẹn |
-| `HỌC TRÒ` | `HocTro` | 5 | `Học trò (238)` | Cần map sang `Voice ID` ElevenLabs *(chờ Owner)* | Bé trai học trò làng, trong trẻo, hỏi tự nhiên |
-| `NGƯỜI GẠ MUA VƯỜN` | `NguoiGaVuon` | 4 | `Người gạ mua vườn (nam, chờ cast)` | **Chưa cast** *(chờ Owner)* | Nam trung niên nói ngọt khôn khéo kiểu môi giới đất |
-| `HÀNG XÓM` | `HangXom` | 3 | `Hàng xóm (nam đại diện, chờ cast)` | **Chưa cast** *(chờ Owner)* | Nam dân làng, tò mò đầu ngõ |
-| `NGƯỜI MUA CẬU VÀNG` | `NguoiMuaCho` | 2 | `Người mua Cậu Vàng (nam, chờ cast)` | **Chưa cast** *(chờ Owner)* | Nam khách mua chó, nói bình thường thản nhiên (làm cảnh đau hơn) |
+| Narrator | `NGƯỜI DẪN` | 305 | `NGƯỜI DẪN — ông giáo (GM-1230)` | Cần map sang `Voice ID` ElevenLabs *(chờ Owner)* | Ấm, điềm tĩnh, tự giễu duyên ở `SC02–SC48`; trầm phẳng không gồng từ `SC50` |
+| LaoHac | `LÃO HẠC` | 46 | `Lão Hạc (224)` | Cần map sang `Voice ID` ElevenLabs *(chờ Owner)* | Nam già miền Bắc mộc mạc, hiền ấm, chậm, nén đau (không rung giả) |
+| VoOngGiao | `VỢ ÔNG GIÁO` | 18 | `Vợ ông giáo (128)` | Cần map sang `Voice ID` ElevenLabs *(chờ Owner)* | Nữ trung niên thực tế, gọn câu, cứng miệng mà thương người |
+| BinhTu | `BINH TƯ` | 13 | `Binh Tư (245)` | Cần map sang `Voice ID` ElevenLabs *(chờ Owner)* | Nam nông dân thật thà, hơi cộc đầu truyện, vỡ òa ân hận ở `SC86` |
+| NguoiBanCa | `NGƯỜI BÁN CÁ` | 6 | `Người bán cá (229)` | Cần map sang `Voice ID` ElevenLabs *(chờ Owner)* | Nam bán cá chợ quê (`chú`, **cấm** gọi `cô`), tươi tỉnh nhanh nhẹn |
+| HocTro | `HỌC TRÒ` | 5 | `Học trò (238)` | Cần map sang `Voice ID` ElevenLabs *(chờ Owner)* | Bé trai học trò làng, trong trẻo, hỏi tự nhiên |
+| NguoiGaVuon | `NGƯỜI GẠ MUA VƯỜN` | 4 | `Người gạ mua vườn (nam, chờ cast)` | **Chưa cast** *(chờ Owner)* | Nam trung niên nói ngọt khôn khéo kiểu môi giới đất |
+| HangXom | `HÀNG XÓM` | 3 | `Hàng xóm (nam đại diện, chờ cast)` | **Chưa cast** *(chờ Owner)* | Nam dân làng, tò mò đầu ngõ |
+| NguoiMuaCho | `NGƯỜI MUA CẬU VÀNG` | 2 | `Người mua Cậu Vàng (nam, chờ cast)` | **Chưa cast** *(chờ Owner)* | Nam khách mua chó, nói bình thường thản nhiên (làm cảnh đau hơn) |
 
 ### 1b. Chỉ đạo Giọng đọc & Âm thanh Tổng thể (`AI Voice & Audio Direction Brief`)
 
@@ -51,7 +51,7 @@
 | `Lão Hạc` | `Lão Hạc` | Rõ thanh ngã `Lão`, nặng gọn `Hạc` | `T002, T007, T395` |
 | `Cậu Vàng` | `Cậu Vàng` | Không nhấn giễu sau `SC49` | `T007, T216, T402` |
 | `Binh Tư` | `Binh Tư` | Thanh ngang, dứt gọn | `T001, T332, T337` |
-| `ba mươi đồng` | `ba mươi đồng` | Giữ trọn số chữ theo kịch bản, không đổi thành chữ số | `SC69, SC71` |
+| `ba mươi đồng` | `ba mươi đồng` | Giữ trọn số chữ theo kịch bản, không đổi thành chữ số | `T302, T303, T305, T307, T310, T313` |
 | `năm đồng` | `năm đồng` | Không đọc nuốt âm `n/l` | `T223, T230` |
 | `ba sào` | `ba sào` | Rõ phụ âm `s` / phân biệt vùng miền nhất quán theo giọng đã chọn | `T388` |
 | `bột đắng` | `bột đắng` | Đọc phẳng, không kịch hóa rùng rợn | `T004, T337` |
@@ -63,22 +63,22 @@
 
 - **1 luồng duy nhất (`§4`):** Mỗi `T-ID` là 1 khối ```` ```text ```` khớp nguyên văn lời thoại `05_SCRIPT.md`, gắn tối đa `1` Audio Tag `eleven_v4` ở đầu câu khi thật sự cần sắc thái. Bản gốc `[[...]]` tiếng Việt từ `LH-VI-SCRIPT-51` được giữ trong ghi chú `*(`gốc: ...`)*` để truy vết.
 - **Khoảng lặng tách ngoài file âm thanh:** Không chèn `<break>` / `[pause]` / `ngắt 0,2s` vào nội dung TTS. Các dấu nghỉ lớn (`1,20–2,20 s`) đặt tại `timeline.json` đúng bảng `05_SCRIPT.md`.
-- **Rà soát `99` đoạn thoại trích lồng trong `NGƯỜI DẪN`:** Ghi chú `Sửa giọng` từ `LH-VI-SCRIPT-51` được bảo lưu ở từng cụm dưới đây để Owner chọn khi dựng: **(A)** giữ nguyên `1` file `NGƯỜI DẪN` (tiết kiệm, liền mạch như tự sự ông giáo), hoặc **(B)** tách hậu tố `.a/.b` gán sang giọng nhân vật tương ứng (chỉ tách sau khi Owner duyệt `K2` & chi phí).
+- **Rà soát `107` đoạn thoại trích lồng trong `NGƯỜI DẪN`:** Ghi chú `Sửa giọng` từ `LH-VI-SCRIPT-51` được bảo lưu ở từng cụm dưới đây để chủ dự án chọn khi dựng: **(A)** giữ nguyên `1` file `NGƯỜI DẪN` (tiết kiệm, liền mạch như tự sự ông giáo), hoặc **(B)** tách hậu tố `.a/.b` gán sang giọng nhân vật tương ứng (chỉ tách sau khi chủ dự án duyệt `K2` & chi phí; lưu ý Request Stitching không nối mượt giữa `2` `voice_id` khác nhau).
 
 ### 3a. Chỉ đạo Diễn xuất Từng Cụm Beat (`5` Yếu tố Bắt buộc)
 
 | Cụm / Cảnh | Dải `T-ID` | Ý đồ diễn xuất | Trạng thái cảm xúc | Thái độ người kể | Ngữ điệu, nhịp & ngắt nghỉ | Điểm chuyển / `[NO-HUMOR ZONE]` |
 | :--- | :---: | :--- | :--- | :--- | :--- | :--- |
 | `SC01` | `T001–T005` | Hook tin dữ ngay giây đầu | Gấp → sững lặng | Người chứng bàng hoàng | Binh Tư gấp; câu cuối `T005` chậm rơi xuống | **`[NO-HUMOR ZONE]`** mở đầu |
-| `SC02–SC10` | `T006–T050` | Mở tính cách lão, Cậu Vàng, vợ ông giáo, lớp học, chợ cá | Ấm, duyên, tự giễu nhẹ | Người bạn kể hóm hỉnh | Nhịp thoại gọn `0,45 s`, nhấn nhẹ cuối câu tự trào | `Mode A` — cấm đùa lên phận con đi xa |
-| `SC11–SC24` | `T051–T115` | Kể chuyện con trai, đám cưới hụt, lời hứa giữ vườn & tiền | Ấm pha lo âu kín | Tôn trọng, bắt đầu lắng | `SC12` chậm xuống; `SC17–SC21` mở nhẹ hài làng xóm | Chạm `SC12` giữ tiết chế |
+| `SC02–SC10` | `T006–T049` | Mở tính cách lão, Cậu Vàng, vợ ông giáo, lớp học, chợ cá | Ấm, duyên, tự giễu nhẹ | Người bạn kể hóm hỉnh | Nhịp thoại gọn `0,45 s`, nhấn nhẹ cuối câu tự trào | `Mode A` — cấm đùa lên phận con đi xa |
+| `SC11–SC24` | `T050–T115` | Kể chuyện con trai, đám cưới hụt, lời hứa giữ vườn & tiền | Ấm pha lo âu kín | Tôn trọng, bắt đầu lắng | `SC12` chậm xuống; `SC17–SC21` mở nhẹ hài làng xóm | Chạm `SC12` giữ tiết chế |
 | `SC25–SC39` | `T116–T177` | Đói kém, lão ốm, bát cháo chia đôi, gạ mua vườn | Lo lắng → nén chịu | Thương nhưng bất lực | Chậm dần, khoảng nghỉ dài hơn giữa câu | Không tag cười/đùa khi lão ốm |
 | `SC40–SC48` | `T178–T214` | Cậu gầy không bỏ đi, chăm kỹ như sắp chia tay, chữ `mai` | Bất an dồn nén | Ân hận ngầm | Nhịp đều nặng dần tới `T214` | Rút sạch yếu tố hài |
 | `SC49` | `T215–T219` | Gọi cậu về ăn — cú phản bội không muốn làm | Vỡ nhẹ, chững lại | Sững sờ, né nhìn | Đọc chậm, giữ lặng trước `T219` | **ĐỆM CHUYỂN GIỌNG** |
-| `SC50–SC68` | `T220–T295` | Cậu bị đưa đi, đêm khóc, mọi câu đùa hết hạn, từ chối tiền | Đau nén, gầy mòn | Phẳng, nghiêm, nâng niu | Tốc độ giảm, nghỉ cuối cảnh `1,50–2,20 s` | **`[NO-HUMOR ZONE]`** (`0` tag hài) |
-| `SC69–SC76` | `T296–T331` | Gửi `30` đồng & giấy vườn, quét sân sạch, lời chào cuối | Thanh thản lạ thường | Linh cảm nhưng không kịp | Mộc mạc, không báo trước kiểu bi lụy | **`[NO-HUMOR ZONE]`** |
-| `SC77–SC84` | `T332–T364` | Xin bột đắng, đèn tắt sớm, sáng hôm sau cửa mở | Căng lặng → lạnh buốt | Tự trách chậm rãi | `T337–T341` đọc phẳng, `SC84` nghỉ dài `2,20 s` | **`[NO-HUMOR ZONE]`** |
-| `SC85–SC94` | `T365–T406` | Hậu sự, Binh Tư khóc, giấy vườn chờ người về, câu hỏi cuối | Lắng sâu, mở ra yên | Chân thành, không giảng đạo | Đều, ấm rất nhẹ ở `SC93–SC94`, thả vào Epilogue | **`[NO-HUMOR ZONE]`** tới hết tập |
+| `SC50–SC68` | `T220–T300` | Cậu bị đưa đi, đêm khóc, mọi câu đùa hết hạn, từ chối tiền | Đau nén, gầy mòn | Phẳng, nghiêm, nâng niu | Tốc độ giảm, nghỉ cuối cảnh `1,50–2,20 s` | **`[NO-HUMOR ZONE]`** (`0` tag hài) |
+| `SC69–SC76` | `T301–T331` | Gửi `30` đồng & giấy vườn, quét sân sạch, lời chào cuối | Thanh thản lạ thường | Linh cảm nhưng không kịp | Mộc mạc, không báo trước kiểu bi lụy | **`[NO-HUMOR ZONE]`** |
+| `SC77–SC84` | `T332–T365` | Xin bột đắng, đèn tắt sớm, sáng hôm sau cửa mở | Căng lặng → lạnh buốt | Tự trách chậm rãi | `T337–T341` đọc phẳng, `SC84` nghỉ dài `2,20 s` | **`[NO-HUMOR ZONE]`** |
+| `SC85–SC94` | `T366–T406` | Hậu sự, Binh Tư khóc, giấy vườn chờ người về, câu hỏi cuối | Lắng sâu, mở ra yên | Chân thành, không giảng đạo | Đều, ấm rất nhẹ ở `SC93–SC94`, thả vào Epilogue | **`[NO-HUMOR ZONE]`** tới hết tập |
 
 ---
 
@@ -117,7 +117,7 @@ Cả sân im phăng phắc. Tôi vốn là thầy giáo cả làng, quen giảng
 
 ### `SC02` (`201` tiếng) — `Cậu nghe thấy đấy` · `T006–T011`
 - **Diễn xuất:** Giới thiệu tác phẩm/tác giả sớm (VO-011) sau hook; hài tình huống: thầy giáo bị cậu chó nhìn cho quê.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-007 tách đoạn trích sau “Lão Hạc ngẩng lên, khẽ nói:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T007 tách đoạn trích sau “Lão Hạc ngẩng lên, khẽ nói:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `tiếng chân/đuôi chó trên sân đất`
 
 **`T006`** (`Narrator`) -> `voice/T006_Narrator_sc02.wav` *(`gốc: [kể] [ấm dần]`)*
@@ -147,7 +147,7 @@ Cả sân im phăng phắc. Tôi vốn là thầy giáo cả làng, quen giảng
 
 ### `SC03` (`131` tiếng) — `Hai suất, sòng phẳng` · `T012–T015`
 - **Diễn xuất:** Setup hài hai suất cơm; punchline “sòng phẳng”, reaction ông giáo không có suất.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-013 tách đoạn trích sau “Lão bảo:” sang giọng Lão Hạc 224 (+1 đoạn trích nữa trong cùng VO, tách lần lượt đúng người nói). Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T013 tách đoạn trích sau “Lão bảo:” sang giọng Lão Hạc 224 (+1 đoạn trích nữa trong cùng VO, tách lần lượt đúng người nói). Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `bát sứ, đũa chạm nhẹ, chõng tre cọt kẹt nhẹ, tiếng chân/đuôi chó trên sân đất`
 
 **`T012`** (`Narrator`) -> `voice/T012_Narrator_sc03.wav` *(`gốc: [kể] [cười nhẹ]`)*
@@ -167,7 +167,7 @@ Tôi hỏi: sao cậu lại được phần ngon hơn cụ thế? Lão bảo: c�
 
 ### `SC04` (`105` tiếng) — `Phải phép với ai` · `T016–T018`
 - **Diễn xuất:** Giải nghĩa chữ “cậu”: hài nhẹ chuyển sang cảm động, gieo động cơ con trai vắng mặt.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-016 tách đoạn trích sau “Lão bảo:” sang giọng Lão Hạc 224; VO-017 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T016 tách đoạn trích sau “Lão bảo:” sang giọng Lão Hạc 224; T017 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `tiếng chân/đuôi chó trên sân đất`
 
 **`T016`** (`Narrator`) -> `voice/T016_Narrator_sc04.wav` *(`gốc: [thắc mắc]`)*
@@ -187,7 +187,7 @@ Sau này tôi mới hiểu, chữ cậu lão gọi không phải để đùa đ�
 
 ### `SC05` (`126` tiếng) — `Mặt ông hứa rồi` · `T019–T022`
 - **Diễn xuất:** Hài vợ chồng: setup khuyên/hứa, pause trước punchline “mặt ông thì… hứa rồi chứ còn gì nữa”, giữ đủ từ nối thì…thì/nhưng/đâu/chứ.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-019 tách đoạn trích sau “Bà hỏi:” sang giọng Vợ ông giáo 128; VO-021 tách đoạn trích sau “Vợ tôi bảo:” sang giọng Vợ ông giáo 128; VO-022 tách đoạn trích sau “Vợ hỏi:” sang giọng Vợ ông giáo 128. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T019 tách đoạn trích sau “Bà hỏi:” sang giọng Vợ ông giáo 128; T021 tách đoạn trích sau “Vợ tôi bảo:” sang giọng Vợ ông giáo 128; T022 tách đoạn trích sau “Vợ hỏi:” sang giọng Vợ ông giáo 128. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `bước chân trên nền đất và gió qua rào`
 
 **`T019`** (`Narrator`) -> `voice/T019_Narrator_sc05.wav` *(`gốc: [kể] [tự giễu]`)*
@@ -207,7 +207,7 @@ Sau này tôi mới hiểu, chữ cậu lão gọi không phải để đùa đ�
 
 ### `SC06` (`94` tiếng) — `Ai trông cụ` · `T023–T024`
 - **Diễn xuất:** Callback phân công: cậu trông lão, nỗi buồn cũng có người trực ca; hài tinh tế, ấm.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-023 tách đoạn trích sau “Lão cười:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T023 tách đoạn trích sau “Lão cười:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `tiếng chân/đuôi chó trên sân đất`
 
 **`T023`** (`Narrator`) -> `voice/T023_Narrator_sc06.wav` *(`gốc: [ấm] [liệt kê có nhịp]`)*
@@ -222,7 +222,7 @@ Có lần tôi hỏi: cụ trông cậu Vàng, thế ai trông cụ ạ? Lão c�
 
 ### `SC07` (`153` tiếng) — `Cậu thuộc bài hơn cả lớp` · `T025–T028`
 - **Diễn xuất:** Hài lớp học, sân khấu học trò: đứa hay hỏi là bé trai, thoại giao tiếp trực tiếp với thầy.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-026 cắt phần trích câu hỏi khỏi giọng người dẫn (chỉ giữ khung “…Đứa hay hỏi nhất lớp hỏi:”), học trò 238 đọc một lần ở VO-027, không đọc trùng. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T026 cắt phần trích câu hỏi khỏi giọng người dẫn (chỉ giữ khung “…Đứa hay hỏi nhất lớp hỏi:”), học trò 238 đọc một lần ở T027, không đọc trùng. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `lớp học làng buổi sáng, tiếng gió tán đa và sân nắng ngoài cửa sổ` · FOLEY `tiếng chân/đuôi chó trên sân đất`
 
 **`T025`** (`Narrator`) -> `voice/T025_Narrator_sc07.wav` *(`gốc: [kể] [nhanh nhẹ]`)*
@@ -301,7 +301,7 @@ Hai miệng ăn, một người một cậu, nghe thì như chuyện đùa vậy
 
 ### `SC09` (`166` tiếng) — `Bát canh của nhà bên kia` · `T040–T044`
 - **Diễn xuất:** Callback “mặt hứa rồi”: vợ cứng miệng mà mềm tay, gieo lòng tốt của nhà ông giáo.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-041 tách đoạn trích sau “Bà đáp tỉnh bơ:” sang giọng Vợ ông giáo 128. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T041 tách đoạn trích sau “Bà đáp tỉnh bơ:” sang giọng Vợ ông giáo 128. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `cổng tre/cửa gỗ kẽo kẹt, bát sứ, đũa chạm nhẹ, tiếng than/củi lách tách khẽ`
 
 **`T040`** (`Narrator`) -> `voice/T040_Narrator_sc09.wav` *(`gốc: [kể]`)*
@@ -331,7 +331,7 @@ Bát canh ấy chưa sang đến nhà lão, nhưng lòng vợ tôi thì đã san
 
 ### `SC10` (`162` tiếng) — `Chỗ của cậu, không ai giành` · `T045–T049`
 - **Diễn xuất:** Hài trật tự bữa cơm: cậu là chủ nhà, khách là thầy giáo; ấm áp trước khi đời lão thắt lại.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-046 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T046 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `cổng tre/cửa gỗ kẽo kẹt, bát sứ, đũa chạm nhẹ, chõng tre cọt kẹt nhẹ`
 
 **`T045`** (`Narrator`) -> `voice/T045_Narrator_sc10.wav` *(`gốc: [kể]`)*
@@ -361,7 +361,7 @@ Bữa cơm nghèo hôm ấy tôi nhớ mãi, không phải vì món gì ngon đ�
 
 ### `SC11` (`190` tiếng) — `Con cụ đâu, sao bặt thư` · `T050–T055`
 - **Diễn xuất:** Mở động cơ chính: con trai bặt thư, vườn và cậu là của con để lại; hook giữ vườn/giữ tiền.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-052 tách đoạn trích sau “Lão bảo:” sang giọng Lão Hạc 224; VO-053 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224; VO-055 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T052 tách đoạn trích sau “Lão bảo:” sang giọng Lão Hạc 224; T053 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224; T055 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `cổng tre/cửa gỗ kẽo kẹt, tiếng chân/đuôi chó trên sân đất`
 
 **`T050`** (`Narrator`) -> `voice/T050_Narrator_sc11.wav` *(`gốc: [kể]`)*
@@ -396,7 +396,7 @@ Tôi hỏi: nếu nó không về thì sao hả cụ? Lão đáp: thì tôi ch�
 
 ### `SC12` (`184` tiếng) — `Đám cưới hụt` · `T056–T060`
 - **Diễn xuất:** Hồi tưởng nguyên nhân con trai bỏ đi; cô gái không thoại, không bịa số phận.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-057 tách đoạn trích sau “Lão bảo:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T057 tách đoạn trích sau “Lão bảo:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `tiếng than/củi lách tách khẽ, tiếng vải sột soạt nhẹ`
 
 **`T056`** (`Narrator`) -> `voice/T056_Narrator_sc12.wav` *(`gốc: [kể]`)*
@@ -426,7 +426,7 @@ Rồi nó giận cha, bỏ làng đi đồn điền cao su từ ngày ấy. Cô 
 
 ### `SC13` (`164` tiếng) — `Tiền của con, không đụng vào` · `T061–T065`
 - **Diễn xuất:** Khóa nguyên tắc giữ tiền: lời khuyên vô tâm của ông giáo đối đầu lời hứa của lão.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-063 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T063 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `cổng tre/cửa gỗ kẽo kẹt, đồng xu/túi vải đặt nhẹ, giấy cũ sột soạt`
 
 **`T061`** (`Narrator`) -> `voice/T061_Narrator_sc13.wav` *(`gốc: [kể]`)*
@@ -485,7 +485,7 @@ Ba sào vườn xanh tốt dần lên, còn người trông vườn thì gầy �
 
 ### `SC15` (`145` tiếng) — `Gói cá trong lá chuối` · `T071–T075`
 - **Diễn xuất:** Hài ấm mùa gặt: lương của cậu trả bằng cơm; callback gói lá chuối cảnh 08.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-072 tách đoạn trích sau “Người ta trêu:” sang giọng Hàng xóm (chờ cast nam) (+1 đoạn trích nữa trong cùng VO, tách lần lượt đúng người nói); VO-073 tách đoạn trích sau “Lão đáp tỉnh bơ:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T072 tách đoạn trích sau “Người ta trêu:” sang giọng Hàng xóm (chờ cast nam) (+1 đoạn trích nữa trong cùng VO, tách lần lượt đúng người nói); T073 tách đoạn trích sau “Lão đáp tỉnh bơ:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `bát sứ, đũa chạm nhẹ`
 
 **`T071`** (`Narrator`) -> `voice/T071_Narrator_sc15.wav` *(`gốc: [kể]`)*
@@ -539,7 +539,7 @@ Cậu vẫy đuôi, thế là lão cười như vừa được trả lời thậ
 
 ### `SC17` (`145` tiếng) — `Mượn cậu trông nhà` · `T080–T084`
 - **Diễn xuất:** Sân khấu hàng xóm: cậu có vị thế trong xóm, đi làm cũng phải thưa chủ.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-080 tách đoạn trích sau “Hàng xóm sang nhờ:” sang giọng Hàng xóm (chờ cast nam); VO-082 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224; VO-084 tách đoạn trích sau “Lão bảo:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T080 tách đoạn trích sau “Hàng xóm sang nhờ:” sang giọng Hàng xóm (chờ cast nam); T082 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224; T084 tách đoạn trích sau “Lão bảo:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `cổng tre/cửa gỗ kẽo kẹt, tiếng chân/đuôi chó trên sân đất`
 
 **`T080`** (`Narrator`) -> `voice/T080_Narrator_sc17.wav` *(`gốc: [kể]`)*
@@ -569,7 +569,7 @@ Hàng xóm sang nhờ: cụ cho cậu trông nhà hộ cháu một buổi đư�
 
 ### `SC18` (`170` tiếng) — `Binh Tư bị cậu xét duyệt` · `T085–T089`
 - **Diễn xuất:** Giới thiệu Binh Tư và nếp sống đối nghịch; hài xét duyệt, gieo mầm cho cảnh 77–79.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-087 tách đoạn trích sau “Lão đáp nhạt:” sang giọng Lão Hạc 224 (+2 đoạn trích nữa trong cùng VO, tách lần lượt đúng người nói); VO-088 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T087 tách đoạn trích sau “Lão đáp nhạt:” sang giọng Lão Hạc 224 (+2 đoạn trích nữa trong cùng VO, tách lần lượt đúng người nói); T088 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `cổng tre/cửa gỗ kẽo kẹt, tiếng chân/đuôi chó trên sân đất`
 
 **`T085`** (`Narrator`) -> `voice/T085_Narrator_sc18.wav` *(`gốc: [kể]`)*
@@ -599,7 +599,7 @@ Sau tôi hỏi lão: sao cụ không ưa anh Binh Tư thế? Lão đáp: anh ta 
 
 ### `SC19` (`125` tiếng) — `Gà lạc và tiếng sủa cả xóm` · `T090–T093`
 - **Diễn xuất:** Hàng xóm vừa kêu vừa khen: dư luận làng vô tâm chứ không ác.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-092 tách đoạn trích sau “Hàng xóm đáp:” sang giọng Hàng xóm (chờ cast nam). Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T092 tách đoạn trích sau “Hàng xóm đáp:” sang giọng Hàng xóm (chờ cast nam). Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `cổng tre/cửa gỗ kẽo kẹt, tiếng chân/đuôi chó trên sân đất`
 
 **`T090`** (`Narrator`) -> `voice/T090_Narrator_sc19.wav` *(`gốc: [kể]`)*
@@ -624,7 +624,7 @@ Vừa phàn nàn vừa công nhận, nhân viên an ninh của xóm được c�
 
 ### `SC20` (`165` tiếng) — `Đầu ngõ bàn tán` · `T094–T098`
 - **Diễn xuất:** Dư luận làng + gieo mầm người gạ vườn; lão đi xuyên qua lời bàn tán.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-095 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T095 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `đường đất làng vắng buổi sớm/chiều, gió qua lũy tre` · FOLEY `tiếng chân/đuôi chó trên sân đất`
 
 **`T094`** (`Narrator`) -> `voice/T094_Narrator_sc20.wav` *(`gốc: [kể]`)*
@@ -654,7 +654,7 @@ Không ai trả lời hắn cả. Lão dắt cậu đi thẳng, không ngoái l�
 
 ### `SC21` (`111` tiếng) — `Tôi cũng từng cười` · `T099–T102`
 - **Diễn xuất:** Ông giáo tự soi: người dạy học trò đừng trêu bạn khác mình lại cười lão.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-099 tách đoạn trích sau “Vợ tôi hỏi:” sang giọng Vợ ông giáo 128. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T099 tách đoạn trích sau “Vợ tôi hỏi:” sang giọng Vợ ông giáo 128. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `cổng tre/cửa gỗ kẽo kẹt`
 
 **`T099`** (`Narrator`) -> `voice/T099_Narrator_sc21.wav` *(`gốc: [kể]`)*
@@ -679,7 +679,7 @@ Tôi im luôn, câu ấy tôi không trả lời được đâu. Tôi cũng từ
 
 ### `SC22` (`161` tiếng) — `Chải lông, dặn cậu đón chủ` · `T103–T107`
 - **Diễn xuất:** Tưởng tượng ngày con về và đám cưới chỉ là mơ của lão, nói rõ là tưởng tượng.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-105 tách đoạn trích sau “Lão bảo:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T105 tách đoạn trích sau “Lão bảo:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `cổng tre/cửa gỗ kẽo kẹt, tiếng chân/đuôi chó trên sân đất`
 
 **`T103`** (`Narrator`) -> `voice/T103_Narrator_sc22.wav` *(`gốc: [kể chậm]`)*
@@ -709,7 +709,7 @@ Tôi từng nghĩ lão gàn. Giờ nghĩ lại, tôi chỉ thấy một người
 
 ### `SC23` (`124` tiếng) — `Ngày giỗ, cậu không sủa` · `T108–T111`
 - **Diễn xuất:** Nỗi vắng trong nhà lão: vợ mất, con đi xa, may còn cậu.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-109 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224; VO-110 tách đoạn trích sau “Lão bảo:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T109 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224; T110 tách đoạn trích sau “Lão bảo:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `gian nhà lá nhỏ sáng trong ngày giỗ, tiếng gió nhẹ ngoài cửa` · FOLEY `bát sứ, đũa chạm nhẹ, tiếng chân/đuôi chó trên sân đất`
 
 **`T108`** (`Narrator`) -> `voice/T108_Narrator_sc23.wav` *(`gốc: [kể chậm]`)*
@@ -734,7 +734,7 @@ Có những nỗi nhớ, hỏi thêm chỉ làm người ta đau thêm thôi. H�
 
 ### `SC24` (`126` tiếng) — `Ngóng thư đầu ngõ` · `T112–T115`
 - **Diễn xuất:** Chữ “mai” gieo mầm: thư không đến, lão vẫn chờ sang ngày khác.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-112 tách đoạn trích sau “Lão hỏi người đưa thư:” sang giọng Lão Hạc 224; VO-113 tách đoạn trích sau “Lão cười trừ:” sang giọng Lão Hạc 224; VO-114 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T112 tách đoạn trích sau “Lão hỏi người đưa thư:” sang giọng Lão Hạc 224; T113 tách đoạn trích sau “Lão cười trừ:” sang giọng Lão Hạc 224; T114 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `đêm làng Bắc Bộ tĩnh, tiếng dế ngoài vườn tre và gió nhẹ` · FOLEY `bát sứ, đũa chạm nhẹ, tiếng chân/đuôi chó trên sân đất`
 
 **`T112`** (`Narrator`) -> `voice/T112_Narrator_sc24.wav` *(`gốc: [kể]`)*
@@ -759,7 +759,7 @@ Một năm bặt tin, chữ mai ấy nặng dần lên từng ngày. Ngóng thư
 
 ### `SC25` (`119` tiếng) — `Vợ tôi nhìn xa hơn tôi` · `T116–T119`
 - **Diễn xuất:** Vợ thấy trước điều sắp gãy: túng đến mức phải chọn; hook hồi sau.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-118 tách đoạn trích sau “Bà đáp:” sang giọng Vợ ông giáo 128; VO-119 tách đoạn trích sau “Bà bảo:” sang giọng Vợ ông giáo 128. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T118 tách đoạn trích sau “Bà đáp:” sang giọng Vợ ông giáo 128; T119 tách đoạn trích sau “Bà bảo:” sang giọng Vợ ông giáo 128. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `cổng tre/cửa gỗ kẽo kẹt, bát sứ, đũa chạm nhẹ`
 
 **`T116`** (`Narrator`) -> `voice/T116_Narrator_sc25.wav` *(`gốc: [kể]`)*
@@ -784,7 +784,7 @@ Tôi hỏi: túng đến mức nào hả bà? Bà bảo: ông chờ mà xem, đ�
 
 ### `SC26` (`115` tiếng) — `Mái dột, cậu sợ bẩn` · `T120–T123`
 - **Diễn xuất:** Mưa dầm, vườn ngập: lão lo vườn và cậu trước lo mình.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-122 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T122 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `mưa quê gõ mái lá/rạ, giọt rơi hiên đất` · FOLEY `tiếng chân/đuôi chó trên sân đất`
 
 **`T120`** (`Narrator`) -> `voice/T120_Narrator_sc26.wav` *(`gốc: [kể]`)*
@@ -809,7 +809,7 @@ Mái nhà dột, lão lấy chậu hứng nước, vậy mà vẫn lo vườn tr
 
 ### `SC27` (`129` tiếng) — `Việc thuê thưa dần` · `T124–T127`
 - **Diễn xuất:** Kinh tế thắt lại: không ai gọi việc, suất cậu vẫn không bị cắt.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-125 tách đoạn trích sau “Lão cười hiền:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T125 tách đoạn trích sau “Lão cười hiền:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `bước chân trên nền đất và gió qua rào`
 
 **`T124`** (`Narrator`) -> `voice/T124_Narrator_sc27.wav` *(`gốc: [kể]`)*
@@ -834,7 +834,7 @@ Việc thuê thưa dần, tiếng gọi lão ngoài ngõ cũng thưa theo. Chỉ
 
 ### `SC28` (`124` tiếng) — `Gạo đáy thùng` · `T128–T131`
 - **Diễn xuất:** Nhà ông giáo cũng túng: lời khuyên suông đối đầu bát cháo thật.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-129 tách đoạn trích sau “Vợ tôi đáp ngay:” sang giọng Vợ ông giáo 128. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T129 tách đoạn trích sau “Vợ tôi đáp ngay:” sang giọng Vợ ông giáo 128. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `tiếng than/củi lách tách khẽ`
 
 **`T128`** (`Narrator`) -> `voice/T128_Narrator_sc28.wav` *(`gốc: [kể]`)*
@@ -859,7 +859,7 @@ Câu hỏi ấy theo tôi sang tận nhà lão, theo cả vào giấc ngủ. G�
 
 ### `SC29` (`139` tiếng) — `Lời khuyên vô tâm` · `T132–T135`
 - **Diễn xuất:** Ông giáo khuyên tiêu tiền của con, lão đáp một câu làm ông im cả tối.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-134 tách đoạn trích sau “Lão bảo:” sang giọng Lão Hạc 224; VO-135 tách đoạn trích sau “Vợ hỏi:” sang giọng Vợ ông giáo 128. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T134 tách đoạn trích sau “Lão bảo:” sang giọng Lão Hạc 224; T135 tách đoạn trích sau “Vợ hỏi:” sang giọng Vợ ông giáo 128. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `chõng tre cọt kẹt nhẹ, tiếng chân/đuôi chó trên sân đất`
 
 **`T132`** (`Narrator`) -> `voice/T132_Narrator_sc29.wav` *(`gốc: [kể]`)*
@@ -884,7 +884,7 @@ Tôi về nhà, câu ấy vướng trong đầu cả tối không gỡ ra đư�
 
 ### `SC30` (`119` tiếng) — `Tiền ấy là lời hứa` · `T136–T139`
 - **Diễn xuất:** Vợ giải nghĩa tiền của con là lời hứa, bắt tiêu là bắt thất hứa.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-136 tách đoạn trích sau “Vợ hỏi:” sang giọng Vợ ông giáo 128; VO-138 tách đoạn trích sau “Bà đáp:” sang giọng Vợ ông giáo 128. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T136 tách đoạn trích sau “Vợ hỏi:” sang giọng Vợ ông giáo 128; T138 tách đoạn trích sau “Bà đáp:” sang giọng Vợ ông giáo 128. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `bước chân trên nền đất và gió qua rào`
 
 **`T136`** (`Narrator`) -> `voice/T136_Narrator_sc30.wav` *(`gốc: [kể]`)*
@@ -933,7 +933,7 @@ Lão ốm, cậu nằm im giữ yên cả căn nhà. Tôi đứng ở cửa nhì
 
 ### `SC32` (`128` tiếng) — `Bát cháo sang thăm` · `T144–T147`
 - **Diễn xuất:** Bát cháo vợ nấu, tay lão run mà câu “tự lo được” không run; hook bậc thang.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-146 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T146 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `cổng tre/cửa gỗ kẽo kẹt, bát sứ, đũa chạm nhẹ, chõng tre cọt kẹt nhẹ`
 
 **`T144`** (`Narrator`) -> `voice/T144_Narrator_sc32.wav` *(`gốc: [kể]`)*
@@ -958,7 +958,7 @@ Tay lão run, bát cháo sóng sánh mãi không yên. Vậy mà giọng nói t�
 
 ### `SC33` (`136` tiếng) — `Thuốc đắng, cơm cho cậu trước` · `T148–T151`
 - **Diễn xuất:** Hàng xóm mang thuốc; người ốm lo cơm cậu trước khi lo thuốc mình.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-151 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T151 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `cổng tre/cửa gỗ kẽo kẹt, bát sứ, đũa chạm nhẹ, tiếng than/củi lách tách khẽ`
 
 **`T148`** (`Narrator`) -> `voice/T148_Narrator_sc33.wav` *(`gốc: [kể]`)*
@@ -983,7 +983,7 @@ Tôi hỏi: cụ uống thuốc chưa hả cụ? Lão đáp: uống rồi ông �
 
 ### `SC34` (`131` tiếng) — `Bát cháo chia đôi` · `T152–T155`
 - **Diễn xuất:** Đỉnh ấm bi: nửa bát cho cậu, mọi câu đùa tự tắt.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-153 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T153 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `cổng tre/cửa gỗ kẽo kẹt, bát sứ, đũa chạm nhẹ, chõng tre cọt kẹt nhẹ`
 
 **`T152`** (`Narrator`) -> `voice/T152_Narrator_sc34.wav` *(`gốc: [chậm]`)*
@@ -1008,7 +1008,7 @@ Cậu ăn chậm, thỉnh thoảng lại ngước lên nhìn lão, như kiểm t
 
 ### `SC35` (`134` tiếng) — `Bán vườn đi mà dưỡng bệnh` · `T156–T160`
 - **Diễn xuất:** Người gạ vườn lẫn trong đoàn thăm bệnh gợi bán vườn lần một.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-158 tách đoạn trích sau “Lão lắc đầu ngay:” sang giọng Lão Hạc 224; VO-160 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T158 tách đoạn trích sau “Lão lắc đầu ngay:” sang giọng Lão Hạc 224; T160 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `vườn quê ban ngày, gió lay lá cây và chim xa` · FOLEY `bước chân trên nền đất và gió qua rào`
 
 **`T156`** (`Narrator`) -> `voice/T156_Narrator_sc35.wav` *(`gốc: [kể]`)*
@@ -1038,7 +1038,7 @@ Lão đáp: nó về hay không thì vườn vẫn là của nó, anh ạ. Mọi
 
 ### `SC36` (`132` tiếng) — `Người gạ mua vườn` · `T161–T165`
 - **Diễn xuất:** Gạ lần hai giá cao hơn, lão đóng cổng: bán vườn là bán chỗ con quay về.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-161 tách đoạn trích sau “Hắn bảo:” sang giọng Người gạ vườn (chờ cast nam). Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T161 tách đoạn trích sau “Hắn bảo:” sang giọng Người gạ vườn (chờ cast nam). Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `vườn quê ban ngày, gió lay lá cây và chim xa` · FOLEY `cổng tre/cửa gỗ kẽo kẹt, tiếng chân/đuôi chó trên sân đất`
 
 **`T161`** (`Narrator`) -> `voice/T161_Narrator_sc36.wav` *(`gốc: [kể]`)*
@@ -1068,7 +1068,7 @@ Cậu Vàng đứng cạnh lão, cùng nhìn ra cổng, không sủa một tiế
 
 ### `SC37` (`138` tiếng) — `Từng đồng một` · `T166–T169`
 - **Diễn xuất:** Tiền dành dụm của lão vơi dần, tiền của con ở riêng không ai chạm.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-167 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T167 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `đồng xu/túi vải đặt nhẹ, tiếng chân/đuôi chó trên sân đất`
 
 **`T166`** (`Narrator`) -> `voice/T166_Narrator_sc37.wav` *(`gốc: [kể]`)*
@@ -1117,7 +1117,7 @@ Tiếng kim loại nhỏ xíu mà nghe như tiếng thời gian gõ cửa vậy.
 
 ### `SC39` (`144` tiếng) — `Sợ nhất ăn hết tiền của con` · `T174–T177`
 - **Diễn xuất:** Lão nói rõ nỗi sợ và úp mở “cách khác, không phiền ai”; hook treo.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-175 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224; VO-176 tách đoạn trích sau “Lão bảo:” sang giọng Lão Hạc 224; VO-177 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T175 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224; T176 tách đoạn trích sau “Lão bảo:” sang giọng Lão Hạc 224; T177 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `đồng xu/túi vải đặt nhẹ, chõng tre cọt kẹt nhẹ, tiếng chân/đuôi chó trên sân đất`
 
 **`T174`** (`LaoHac`) -> `voice/T174_LaoHac_sc39.wav` *(`gốc: [chậm]`)*
@@ -1142,7 +1142,7 @@ Tôi gật đầu, tưởng lão nghĩ ra cách làm thuê mới nào đó. Tôi
 
 ### `SC40` (`120` tiếng) — `Áo thừa của vợ tôi` · `T178–T181`
 - **Diễn xuất:** Giúp người tự trọng phải khéo: vợ sửa áo cũ, nói là áo thừa.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-180 tách đoạn trích sau “Bà đáp:” sang giọng Vợ ông giáo 128. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T180 tách đoạn trích sau “Bà đáp:” sang giọng Vợ ông giáo 128. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `tiếng vải sột soạt nhẹ`
 
 **`T178`** (`Narrator`) -> `voice/T178_Narrator_sc40.wav` *(`gốc: [kể]`)*
@@ -1167,7 +1167,7 @@ Kim chỉ dưới đèn dầu, vợ tôi may từng mũi một. Tôi học bài 
 
 ### `SC41` (`123` tiếng) — `Bình thản đáng sợ` · `T182–T185`
 - **Diễn xuất:** Lão bình thản úp mở cách khác; ông giáo lo mà không moi được lời nào.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-183 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224; VO-185 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T183 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224; T185 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `chén trà chạm bàn gỗ, chõng tre cọt kẹt nhẹ`
 
 **`T182`** (`LaoHac`) -> `voice/T182_LaoHac_sc41.wav` *(`gốc: [chậm]`)*
@@ -1192,7 +1192,7 @@ Tôi hỏi dồn: cụ giấu tôi chuyện gì phải không, cụ lặng thế
 
 ### `SC42` (`125` tiếng) — `Cậu gầy, không bỏ đi` · `T186–T189`
 - **Diễn xuất:** Cậu gầy theo lão mà không bỏ sang nhà khác; trung thành làm lão đau hơn đói.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-187 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T187 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `cổng tre/cửa gỗ kẽo kẹt, bát sứ, đũa chạm nhẹ, tiếng chân/đuôi chó trên sân đất`
 
 **`T186`** (`Narrator`) -> `voice/T186_Narrator_sc42.wav` *(`gốc: [kể]`)*
@@ -1217,7 +1217,7 @@ Trung thành của cậu làm lão đau lòng hơn cả cơn đói nữa. Ở l�
 
 ### `SC43` (`106` tiếng) — `Trẻ con hỏi cậu` · `T190–T193`
 - **Diễn xuất:** Học trò hỏi cậu, câu hỏi trong veo chạm đúng chỗ đau.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-191 tách đoạn trích sau “Một đứa lại hỏi:” sang giọng Học trò 238; VO-192 tách đoạn trích sau “Đứa hay hỏi lại hỏi tiếp:” sang giọng Học trò 238. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T191 tách đoạn trích sau “Một đứa lại hỏi:” sang giọng Học trò 238; T192 tách đoạn trích sau “Đứa hay hỏi lại hỏi tiếp:” sang giọng Học trò 238. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `lớp học làng buổi sáng, tiếng gió tán đa và sân nắng ngoài cửa sổ` · FOLEY `cổng tre/cửa gỗ kẽo kẹt, tiếng chân/đuôi chó trên sân đất`
 
 **`T190`** (`HocTro`) -> `voice/T190_HocTro_sc43.wav` *(`gốc: [lên]`)*
@@ -1242,7 +1242,7 @@ Tôi bảo: thầy mang rồi, các em học bài đi nhé. Câu hỏi của tr�
 
 ### `SC44` (`117` tiếng) — `Vợ tôi gói khoai, dặn để ý` · `T194–T197`
 - **Diễn xuất:** Vợ dặn đừng hẹn mai; ông giáo cười xòa, câu dặn ám mãi về sau.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-194 tách đoạn trích sau “Bà dặn:” sang giọng Vợ ông giáo 128; VO-195 tách đoạn trích sau “Bà đáp:” sang giọng Vợ ông giáo 128. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T194 tách đoạn trích sau “Bà dặn:” sang giọng Vợ ông giáo 128; T195 tách đoạn trích sau “Bà đáp:” sang giọng Vợ ông giáo 128. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `tiếng than/củi lách tách khẽ`
 
 **`T194`** (`Narrator`) -> `voice/T194_Narrator_sc44.wav` *(`gốc: [kể]`)*
@@ -1267,7 +1267,7 @@ Tôi cười xòa cho qua chuyện, bảo mai tôi sang sớm. Câu dặn ấy s
 
 ### `SC45` (`159` tiếng) — `Chăm kỹ như sắp chia tay` · `T198–T202`
 - **Diễn xuất:** Lão tắm chải cậu kỹ bất thường; người mua ghé cổng gieo suspense.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-199 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T199 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `cổng tre/cửa gỗ kẽo kẹt, tiếng chân/đuôi chó trên sân đất`
 
 **`T198`** (`Narrator`) -> `voice/T198_Narrator_sc45.wav` *(`gốc: [kể chậm]`)*
@@ -1297,7 +1297,7 @@ Lão gật đầu, tay vẫn vuốt lông cậu, không nói gì cả. Tôi đ�
 
 ### `SC46` (`138` tiếng) — `Bữa cá ngon bất thường` · `T203–T206`
 - **Diễn xuất:** Bán cá lần hai: bữa cá ngon là lời tạm biệt đội lốt bữa cơm.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-206 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T206 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `bát sứ, đũa chạm nhẹ, tiếng than/củi lách tách khẽ, tiếng chân/đuôi chó trên sân đất`
 
 **`T203`** (`Narrator`) -> `voice/T203_Narrator_sc46.wav` *(`gốc: [kể]`)*
@@ -1346,7 +1346,7 @@ Cậu vẫy đuôi, liếm tay lão, tin tuyệt đối không một chút nghi 
 
 ### `SC48` (`120` tiếng) — `Chữ mai của tôi` · `T211–T214`
 - **Diễn xuất:** Ông giáo hẹn mai vì bận chấm bài; chữ mai đắt giá nhất đời ông.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-212 tách đoạn trích sau “Bà hỏi:” sang giọng Vợ ông giáo 128. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T212 tách đoạn trích sau “Bà hỏi:” sang giọng Vợ ông giáo 128. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `cổng tre/cửa gỗ kẽo kẹt`
 
 **`T211`** (`Narrator`) -> `voice/T211_Narrator_sc48.wav` *(`gốc: [kể]`)*
@@ -1371,7 +1371,7 @@ Chữ mai của tôi hôm ấy nhẹ như gió vậy. Tôi đâu biết có nh�
 
 ### `SC49` (`146` tiếng) — `Người mua đến nhà, gọi cậu về ăn` · `T215–T219` · `[ĐỆM CHUYỂN]`
 - **Diễn xuất:** Cao trào: cậu tin lão chạy về; sự bình thường của người mua làm cảnh đau hơn.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-215 tách đoạn trích sau “Người mua bảo:” sang giọng Người mua (chờ cast nam). Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T215 tách đoạn trích sau “Người mua bảo:” sang giọng Người mua (chờ cast nam). Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `bát sứ, đũa chạm nhẹ, đồng xu/túi vải đặt nhẹ, tiếng chân/đuôi chó trên sân đất`
 
 **`T215`** (`Narrator`) -> `voice/T215_Narrator_sc49.wav` *(`gốc: [kể]`)*
@@ -1425,7 +1425,7 @@ Năm đồng tiền bán cậu nằm trên bàn, lão không chạm vào. Khoả
 
 ### `SC51` (`124` tiếng) — `Lão sang nhà tôi khóc` · `T224–T227` · `[NO-HUMOR ZONE]`
 - **Diễn xuất:** Lão thú nhận đã bán cậu và đã lừa cậu; khóc như cha đẩy con ra cửa.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-227 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T227 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `đêm làng Bắc Bộ tĩnh, tiếng dế ngoài vườn tre và gió nhẹ` · FOLEY `chõng tre cọt kẹt nhẹ` · giữ nhịp lặng room tone nhẹ, cấm hiệu ứng/nhạc vui
 
 **`T224`** (`Narrator`) -> `voice/T224_Narrator_sc51.wav` *(`gốc: [chậm]`)*
@@ -1440,7 +1440,7 @@ Tối ấy lão sang nhà tôi, sụp xuống chõng, hai tay bấu chặt mép 
 
 **`T226`** (`Narrator`) -> `voice/T226_Narrator_sc51.wav` *(`gốc: [hoảng]`)*
 ```text
-[sad] Tôi sững người: cụ bán thật à, sao cụ không nói với tôi một tiếng? Lão nức nở: cậu tin tôi lắm, cứ vẫy đuôi tưởng được gọi về ăn ngon cơ mà.
+[measured] Tôi sững người: cụ bán thật à, sao cụ không nói với tôi một tiếng? Lão nức nở: cậu tin tôi lắm, cứ vẫy đuôi tưởng được gọi về ăn ngon cơ mà.
 ```
 
 **`T227`** (`Narrator`) -> `voice/T227_Narrator_sc51.wav` *(`gốc: [đau]`)*
@@ -1450,7 +1450,7 @@ Tối ấy lão sang nhà tôi, sụp xuống chõng, hai tay bấu chặt mép 
 
 ### `SC52` (`124` tiếng) — `Tin tôi như tin một người cha` · `T228–T231` · `[NO-HUMOR ZONE]`
 - **Diễn xuất:** Sửa chủ thể đúng: cậu tin lão như tin một người cha, vậy mà lão đưa cậu đi.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-230 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T230 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `đêm làng Bắc Bộ tĩnh, tiếng dế ngoài vườn tre và gió nhẹ` · FOLEY `chõng tre cọt kẹt nhẹ, tiếng vải sột soạt nhẹ` · giữ nhịp lặng room tone nhẹ, cấm hiệu ứng/nhạc vui
 
 **`T228`** (`Narrator`) -> `voice/T228_Narrator_sc52.wav` *(`gốc: [nhỏ]`)*
@@ -1475,7 +1475,7 @@ Lão khóc như đứa trẻ, còn tôi thì chẳng biết an ủi bằng câu 
 
 ### `SC53` (`128` tiếng) — `Chỉ cậu Vàng là của tôi` · `T232–T235` · `[NO-HUMOR ZONE]`
 - **Diễn xuất:** Lão giải thích lựa chọn: vườn của con, tiền của con, chỉ cậu là của lão.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-234 tách đoạn trích sau “Lão bảo:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T234 tách đoạn trích sau “Lão bảo:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `đêm làng Bắc Bộ tĩnh, tiếng dế ngoài vườn tre và gió nhẹ` · FOLEY `chén trà chạm bàn gỗ, cổng tre/cửa gỗ kẽo kẹt`
 
 **`T232`** (`Narrator`) -> `voice/T232_Narrator_sc53.wav` *(`gốc: [nhỏ]`)*
@@ -1548,7 +1548,7 @@ Tôi xách ấm nước sang, ngồi cạnh lão đến tối, không nói gì n
 
 ### `SC56` (`127` tiếng) — `Một bát nhỏ, chỗ đối diện trống` · `T244–T247` · `[NO-HUMOR ZONE]`
 - **Diễn xuất:** Bữa cơm hai suất thành một suất, sòng phẳng thành cô độc.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-245 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T245 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `bát sứ, đũa chạm nhẹ`
 
 **`T244`** (`Narrator`) -> `voice/T244_Narrator_sc56.wav` *(`gốc: [chậm]`)*
@@ -1597,7 +1597,7 @@ Tôi đứng nhìn mà không kéo lão vào được. Vườn vẫn xanh, ngư�
 
 ### `SC58` (`139` tiếng) — `Yên lòng, khoản để riêng` · `T252–T255` · `[NO-HUMOR ZONE]`
 - **Diễn xuất:** Năm đồng cộng tiền dành dụm thành khoản để riêng; yên lòng làm người bên cạnh bất an.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-252 tách đoạn trích sau “Lão lắc đầu:” sang giọng Lão Hạc 224; VO-253 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224; VO-255 tách đoạn trích sau “Lão bảo:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T252 tách đoạn trích sau “Lão lắc đầu:” sang giọng Lão Hạc 224; T253 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224; T255 tách đoạn trích sau “Lão bảo:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `cổng tre/cửa gỗ kẽo kẹt, đồng xu/túi vải đặt nhẹ`
 
 **`T252`** (`Narrator`) -> `voice/T252_Narrator_sc58.wav` *(`gốc: [kể]`)*
@@ -1622,7 +1622,7 @@ Tôi hỏi: việc ấy bao giờ cụ mới nói rõ cho tôi nghe? Lão bảo:
 
 ### `SC59` (`151` tiếng) — `Chợ phiên thiếu bóng cậu` · `T256–T260` · `[NO-HUMOR ZONE]`
 - **Diễn xuất:** Callback bán cá lần ba: gói thêm miếng cá mà không biết gói cho ai.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-256 tách đoạn trích sau “Người bán cá nhìn quanh rồi hỏi:” sang giọng Người bán cá 229; VO-260 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T256 tách đoạn trích sau “Người bán cá nhìn quanh rồi hỏi:” sang giọng Người bán cá 229; T260 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `chợ quê sáng sớm xa, tiếng người rì rào không rõ lời` · FOLEY `bước chân trên nền đất và gió qua rào`
 
 **`T256`** (`Narrator`) -> `voice/T256_Narrator_sc59.wav` *(`gốc: [kể chậm]`)*
@@ -1652,7 +1652,7 @@ Lão đáp: thôi chú ạ, một mình tôi ăn ít lắm. Thói quen mua cho c
 
 ### `SC60` (`118` tiếng) — `Trẻ con để dành cá` · `T261–T264` · `[NO-HUMOR ZONE]`
 - **Diễn xuất:** Học trò mang cá cho cậu, lòng tốt trẻ con không biết cậu đã đi xa.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-263 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224; VO-264 tách đoạn trích sau “Một đứa hỏi:” sang giọng Học trò 238 (+1 đoạn trích nữa trong cùng VO, tách lần lượt đúng người nói). Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T263 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224; T264 tách đoạn trích sau “Một đứa hỏi:” sang giọng Học trò 238 (+1 đoạn trích nữa trong cùng VO, tách lần lượt đúng người nói). Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `cổng tre/cửa gỗ kẽo kẹt`
 
 **`T261`** (`Narrator`) -> `voice/T261_Narrator_sc60.wav` *(`gốc: [kể]`)*
@@ -1677,7 +1677,7 @@ Một đứa hỏi: cậu đi xa bao lâu hả cụ? Lão bảo: lâu lắm, cá
 
 ### `SC61` (`125` tiếng) — `Ăn dè sẻn, chia phần để dành` · `T265–T268` · `[NO-HUMOR ZONE]`
 - **Diễn xuất:** Lão ăn ít chia phần, như thu xếp hành lý cho chuyến đi xa.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-266 tách đoạn trích sau “Lão cười mệt:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T266 tách đoạn trích sau “Lão cười mệt:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `bát sứ, đũa chạm nhẹ, tiếng than/củi lách tách khẽ`
 
 **`T265`** (`Narrator`) -> `voice/T265_Narrator_sc61.wav` *(`gốc: [lo]`)*
@@ -1755,7 +1755,7 @@ Lão cúi đầu đi ra cổng, nhỏ dần trong tối. Tôi đưa lửa cho l�
 
 ### `SC64` (`159` tiếng) — `Than hồng trong mảnh sành` · `T278–T282` · `[NO-HUMOR ZONE]`
 - **Diễn xuất:** Vợ ân hận ngay tối ấy: lão không giận, lão chỉ không sang nữa.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-279 tách đoạn trích sau “Bà nói khẽ:” sang giọng Vợ ông giáo 128; VO-280 tách đoạn trích sau “Bà lắc đầu:” sang giọng Vợ ông giáo 128. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T279 tách đoạn trích sau “Bà nói khẽ:” sang giọng Vợ ông giáo 128; T280 tách đoạn trích sau “Bà lắc đầu:” sang giọng Vợ ông giáo 128. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `đêm làng Bắc Bộ tĩnh, tiếng dế ngoài vườn tre và gió nhẹ` · FOLEY `cổng tre/cửa gỗ kẽo kẹt, tiếng than/củi lách tách khẽ`
 
 **`T278`** (`Narrator`) -> `voice/T278_Narrator_sc64.wav` *(`gốc: [chậm]`)*
@@ -1785,7 +1785,7 @@ Tôi bảo: cứ sang đi bà, lão không giận đâu mà. Than hồng trong m
 
 ### `SC65` (`140` tiếng) — `Mang khoai sang chuộc lỗi` · `T283–T286` · `[NO-HUMOR ZONE]`
 - **Diễn xuất:** Vợ chồng mang khoai gạo sang xin lỗi, lão tha thứ mà vẫn giữ khoảng cách.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-283 tách đoạn trích sau “Vợ tôi nói khẽ:” sang giọng Vợ ông giáo 128; VO-285 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T283 tách đoạn trích sau “Vợ tôi nói khẽ:” sang giọng Vợ ông giáo 128; T285 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `cổng tre/cửa gỗ kẽo kẹt`
 
 **`T283`** (`Narrator`) -> `voice/T283_Narrator_sc65.wav` *(`gốc: [kể]`)*
@@ -1834,7 +1834,7 @@ Tôi muốn sang ngồi cùng lão một lúc, vậy mà chân cứ chần chừ
 
 ### `SC67` (`137` tiếng) — `Binh Tư sang hỏi cậu đâu` · `T291–T295` · `[NO-HUMOR ZONE]`
 - **Diễn xuất:** Binh Tư hỏi tự nhiên chạm vết thương; gieo quan hệ để cảnh 77 lão sang nhà anh ta.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-295 tách đoạn trích sau “Binh Tư hỏi:” sang giọng Binh Tư 245 (+1 đoạn trích nữa trong cùng VO, tách lần lượt đúng người nói). Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T295 tách đoạn trích sau “Binh Tư hỏi:” sang giọng Binh Tư 245 (+1 đoạn trích nữa trong cùng VO, tách lần lượt đúng người nói). Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `chén trà chạm bàn gỗ`
 
 **`T291`** (`Narrator`) -> `voice/T291_Narrator_sc67.wav` *(`gốc: [kể]`)*
@@ -1864,7 +1864,7 @@ Binh Tư hỏi: cụ cần gì cứ gọi tôi nhé, đừng ngại đấy. Lão
 
 ### `SC68` (`154` tiếng) — `Tôi đưa tiền, lão chặn tay` · `T296–T300` · `[NO-HUMOR ZONE]`
 - **Diễn xuất:** Tiền giúp bị chặn lại: lão chặn lòng thương hại, ông giáo lạnh người.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-296 tách đoạn trích sau “Lão xua tay ngay:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T296 tách đoạn trích sau “Lão xua tay ngay:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `cổng tre/cửa gỗ kẽo kẹt, đồng xu/túi vải đặt nhẹ`
 
 **`T296`** (`Narrator`) -> `voice/T296_Narrator_sc68.wav` *(`gốc: [ấm]`)*
@@ -1923,7 +1923,7 @@ Tôi hỏi: cụ ốm đau thì cứ nhắn tôi, sao phải gửi hết thế n
 
 ### `SC70` (`132` tiếng) — `Dặn hai việc` · `T306–T309` · `[NO-HUMOR ZONE]`
 - **Diễn xuất:** Dặn giấy vườn trao con, ba mươi đồng giữ riêng; hook khoản tiền lo việc gì.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-307 tách đoạn trích sau “Lão nói tiếp:” sang giọng Lão Hạc 224; VO-308 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T307 tách đoạn trích sau “Lão nói tiếp:” sang giọng Lão Hạc 224; T308 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `cổng tre/cửa gỗ kẽo kẹt, giấy cũ sột soạt`
 
 **`T306`** (`LaoHac`) -> `voice/T306_LaoHac_sc70.wav` *(`gốc: [chậm]`)*
@@ -1948,7 +1948,7 @@ Tôi hỏi: giữ riêng để làm gì hả cụ, cụ nói rõ cho tôi nghe v
 
 ### `SC71` (`136` tiếng) — `Ba mươi đồng lo hậu sự` · `T310–T313` · `[NO-HUMOR ZONE]`
 - **Diễn xuất:** Lão dặn tiền lo việc cuối, đừng phiền hàng xóm; hàm ý, không mô tả cách thức.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-311 tách đoạn trích sau “Lão cười hiền:” sang giọng Lão Hạc 224; VO-312 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T311 tách đoạn trích sau “Lão cười hiền:” sang giọng Lão Hạc 224; T312 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `cổng tre/cửa gỗ kẽo kẹt, đồng xu/túi vải đặt nhẹ`
 
 **`T310`** (`LaoHac`) -> `voice/T310_LaoHac_sc71.wav` *(`gốc: [chậm]`)*
@@ -1973,7 +1973,7 @@ Tôi hỏi: giữ riêng để làm gì hả cụ, cụ nói rõ cho tôi nghe v
 
 ### `SC72` (`104` tiếng) — `Quét sân sạch sẽ lạ thường` · `T314–T316` · `[NO-HUMOR ZONE]`
 - **Diễn xuất:** Sân sạch như người chuẩn bị rời nhà, câu yên lòng làm lạnh gáy.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-314 tách đoạn trích sau “Lão cười:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T314 tách đoạn trích sau “Lão cười:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `bát sứ, đũa chạm nhẹ, chổi tre quét sân đất, chõng tre cọt kẹt nhẹ`
 
 **`T314`** (`Narrator`) -> `voice/T314_Narrator_sc72.wav` *(`gốc: [kể]`)*
@@ -2012,7 +2012,7 @@ Tôi viết sẵn một lá thư, để trong hòm cùng giấy vườn, viết 
 
 ### `SC74` (`118` tiếng) — `Bữa cơm vợ chồng tôi` · `T320–T323` · `[NO-HUMOR ZONE]`
 - **Diễn xuất:** Vợ giục sang ở với lão, ông giáo lại hẹn mai; chữ mai lặp lại đáng sợ.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-321 tách đoạn trích sau “Vợ bảo:” sang giọng Vợ ông giáo 128; VO-322 tách đoạn trích sau “Bà hỏi ngay:” sang giọng Vợ ông giáo 128. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T321 tách đoạn trích sau “Vợ bảo:” sang giọng Vợ ông giáo 128; T322 tách đoạn trích sau “Bà hỏi ngay:” sang giọng Vợ ông giáo 128. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `cổng tre/cửa gỗ kẽo kẹt, bát sứ, đũa chạm nhẹ`
 
 **`T320`** (`VoOngGiao`) -> `voice/T320_VoOngGiao_sc74.wav` *(`gốc: [khẽ]`)*
@@ -2037,7 +2037,7 @@ Bữa cơm vợ chồng tôi hôm ấy ngon mà nuốt không trôi. Bên kia h�
 
 ### `SC75` (`135` tiếng) — `Lời chào cuối qua hàng rào` · `T324–T327` · `[NO-HUMOR ZONE]`
 - **Diễn xuất:** Lời chào bình thường đến đau lòng, ông giáo yên tâm giả tạo đi dạy.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-325 tách đoạn trích sau “Lão xua tay:” sang giọng Lão Hạc 224; VO-326 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T325 tách đoạn trích sau “Lão xua tay:” sang giọng Lão Hạc 224; T326 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `bước chân trên nền đất và gió qua rào`
 
 **`T324`** (`LaoHac`) -> `voice/T324_LaoHac_sc75.wav` *(`gốc: [hiền]`)*
@@ -2086,7 +2086,7 @@ Tôi hạ tay xuống, nhìn bóng lão khuất dần cuối xóm. Tiếng đọ
 
 ### `SC77` (`147` tiếng) — `Ngưỡng cửa nhà Binh Tư` · `T332–T336` · `[NO-HUMOR ZONE]`
 - **Diễn xuất:** Lão khép nép ngưỡng cửa nhà Binh Tư, bước qua là quyết định không quay lại.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-333 tách đoạn trích sau “Binh Tư kể:” sang giọng Binh Tư 245. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T333 tách đoạn trích sau “Binh Tư kể:” sang giọng Binh Tư 245. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `cổng tre/cửa gỗ kẽo kẹt`
 
 **`T332`** (`Narrator`) -> `voice/T332_Narrator_sc77.wav` *(`gốc: [kể chậm]`)*
@@ -2116,7 +2116,7 @@ Binh Tư ngạc nhiên lắm, cụ Hạc có bao giờ thế đâu, cụ nói nh
 
 ### `SC78` (`129` tiếng) — `Xin ít bột đắng` · `T337–T341` · `[NO-HUMOR ZONE]`
 - **Diễn xuất:** Từ đây cắt hẳn hài/meme/badge vui; gói khăn kín chỉ hàm ý, không mở, không thấy bột.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-341 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T341 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `tiếng vải sột soạt nhẹ` · giữ nhịp lặng room tone nhẹ, cấm hiệu ứng/nhạc vui
 
 **`T337`** (`LaoHac`) -> `voice/T337_LaoHac_sc78.wav` *(`gốc: [khép nép]`)*
@@ -2126,12 +2126,12 @@ Binh Tư ngạc nhiên lắm, cụ Hạc có bao giờ thế đâu, cụ nói nh
 
 **`T338`** (`BinhTu`) -> `voice/T338_BinhTu_sc78.wav` *(`gốc: [lên]`)*
 ```text
-[curious] Cụ mà cũng trị chó à? Cụ thương cậu Vàng thế cơ mà, sao nay cụ lại xin thứ này hả cụ?
+[sober] Cụ mà cũng trị chó à? Cụ thương cậu Vàng thế cơ mà, sao nay cụ lại xin thứ này hả cụ?
 ```
 
 **`T339`** (`LaoHac`) -> `voice/T339_LaoHac_sc78.wav` *(`gốc: [xuống]`)*
 ```text
-[sober] Cậu Vàng thì tôi bán rồi, nên vườn chẳng còn ai trông nữa anh ạ. Chó lạ vào phá từ ngày cậu đi đấy.
+Cậu Vàng thì tôi bán rồi, nên vườn chẳng còn ai trông nữa anh ạ. Chó lạ vào phá từ ngày cậu đi đấy.
 ```
 
 **`T340`** (`BinhTu`) -> `voice/T340_BinhTu_sc78.wav` *(`gốc: [lo]`)*
@@ -2146,7 +2146,7 @@ Lão đáp: tôi chắc rồi, anh cho tôi xin nhé. Câu nói ấy nghe không
 
 ### `SC79` (`113` tiếng) — `Lời dặn của Binh Tư` · `T342–T345` · `[NO-HUMOR ZONE]`
 - **Diễn xuất:** Binh Tư dặn cẩn thận mà không hiểu mình đang dặn điều gì.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-345 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T345 tách đoạn trích sau “Lão đáp:” sang giọng Lão Hạc 224. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `cổng tre/cửa gỗ kẽo kẹt, tiếng vải sột soạt nhẹ`
 
 **`T342`** (`BinhTu`) -> `voice/T342_BinhTu_sc79.wav` *(`gốc: [lo]`)*
@@ -2171,7 +2171,7 @@ Lão đáp: không có gì đâu, tôi không đổi ý đâu anh ạ. Binh Tư 
 
 ### `SC80` (`134` tiếng) — `Ghé nhìn vườn lần cuối` · `T346–T349` · `[NO-HUMOR ZONE]`
 - **Diễn xuất:** Vườn nguyên vẹn là lời chào gửi người vắng mặt; lão gật đầu với vườn.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-348 tách đoạn trích sau “Binh Tư kể:” sang giọng Binh Tư 245 (+1 đoạn trích nữa trong cùng VO, tách lần lượt đúng người nói). Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T348 tách đoạn trích sau “Binh Tư kể:” sang giọng Binh Tư 245 (+1 đoạn trích nữa trong cùng VO, tách lần lượt đúng người nói). Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `đường đất làng vắng buổi sớm/chiều, gió qua lũy tre` · FOLEY `cổng tre/cửa gỗ kẽo kẹt, tiếng vải sột soạt nhẹ`
 
 **`T346`** (`Narrator`) -> `voice/T346_Narrator_sc80.wav` *(`gốc: [chậm]`)*
@@ -2220,7 +2220,7 @@ Tôi tôn trọng sự yên tĩnh của lão, vậy mà không biết đó là y
 
 ### `SC82` (`123` tiếng) — `Đêm trằn trọc, chữ mai` · `T354–T357` · `[NO-HUMOR ZONE]`
 - **Diễn xuất:** Đêm cuối chữ mai đè nặng ngực, gió qua rào không tiếng sủa đáp.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-354 tách đoạn trích sau “Bà hỏi khẽ:” sang giọng Vợ ông giáo 128; VO-355 tách đoạn trích sau “Bà bảo:” sang giọng Vợ ông giáo 128. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T354 tách đoạn trích sau “Bà hỏi khẽ:” sang giọng Vợ ông giáo 128; T355 tách đoạn trích sau “Bà bảo:” sang giọng Vợ ông giáo 128. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `đêm làng Bắc Bộ tĩnh, tiếng dế ngoài vườn tre và gió nhẹ` · FOLEY `cổng tre/cửa gỗ kẽo kẹt` · giữ nhịp lặng room tone nhẹ, cấm hiệu ứng/nhạc vui
 
 **`T354`** (`Narrator`) -> `voice/T354_Narrator_sc82.wav` *(`gốc: [kể chậm]`)*
@@ -2317,7 +2317,7 @@ Cả xóm lặng lẽ làm phần việc cuối cho một người cả đời s
 
 ### `SC86` (`131` tiếng) — `Binh Tư khóc, không phải lỗi của anh` · `T370–T373` · `[NO-HUMOR ZONE]`
 - **Diễn xuất:** Binh Tư tự trách, ông giáo nói câu an ủi cũng là nói cho chính mình.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-371 tách đoạn trích sau “Binh Tư đáp:” sang giọng Binh Tư 245. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T371 tách đoạn trích sau “Binh Tư đáp:” sang giọng Binh Tư 245. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `sân đất/nhà lá Bắc Bộ yên tĩnh ban ngày, gió nhẹ qua hàng rào tre` · FOLEY `bước chân trên nền đất và gió qua rào` · giữ nhịp lặng room tone nhẹ, cấm hiệu ứng/nhạc vui
 
 **`T370`** (`BinhTu`) -> `voice/T370_BinhTu_sc86.wav` *(`gốc: [nghẹn]`)*
@@ -2443,7 +2443,7 @@ Nếu anh ta về, anh ta sẽ thấy vườn xanh, giấy vườn nguyên vẹn
 
 ### `SC91` (`115` tiếng) — `Trẻ con hỏi lại` · `T391–T394` · `[NO-HUMOR ZONE]`
 - **Diễn xuất:** Đứa hay hỏi thuộc bài thật, sân bên kia vắng; lời tiễn biệt trong veo.
-- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** VO-392 tách đoạn trích sau “Đứa ấy hỏi tiếp:” sang giọng Học trò 238; VO-393 tách đoạn trích sau “Một đứa khác hỏi khẽ:” sang giọng Học trò 238. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
+- **Lưu ý tách trích (`LH-VI-SCRIPT-51`):** T392 tách đoạn trích sau “Đứa ấy hỏi tiếp:” sang giọng Học trò 238; T393 tách đoạn trích sau “Một đứa khác hỏi khẽ:” sang giọng Học trò 238. Người dẫn GM-1230 chỉ đọc phần khung dẫn, nối lặng 0,2s giữa các segment.
 - **Âm thanh / nhịp cảnh:** AMB `lớp học làng buổi sáng, tiếng gió tán đa và sân nắng ngoài cửa sổ` · FOLEY `cổng tre/cửa gỗ kẽo kẹt`
 
 **`T391`** (`HocTro`) -> `voice/T391_HocTro_sc91.wav` *(`gốc: [lên khẽ]`)*
@@ -2544,9 +2544,9 @@ Bạn sẽ gõ cánh cửa đóng ấy, hay đi qua như tôi đã đi qua? Hãy
 
 | Kiểm mục | Phương pháp | Kết quả / Trạng thái | Ghi chú thực tế |
 | :--- | :--- | :--- | :--- |
-| Đồng bộ `05` ↔ `05b` & Diễn xuất | `check_voice_sync.py` + `check_voice_acting.py --profile amn16` | Chờ chạy sau ghi file | `402` `T-ID`, tỷ lệ gắn tag: `163/402` (`41%`) |
-| Sàng đọc nhầm tag & từ mượn | Scribe STT (`scribe_v2`) trên mẫu `~5 phút` | Chưa chạy | Chờ chủ dự án duyệt chọn giọng & chi phí |
-| Nghe thử `Scratch A/B` | Owner nghe mẫu `~1.000` tiếng phủ đủ nhóm tag + `SC01`/`SC02`/`SC49`/`SC84` | Chờ Owner duyệt | Chưa sinh audio |
+| Đồng bộ `05` ↔ `05b` & Diễn xuất | `check_voice_acting.py --profile amn16 --audition-ids ...` | `PASS` *(đã kiểm máy)* | `402` `T-ID`, tỷ lệ gắn tag: `162/402` (`40.3%`), `0` `BANNED_TAGS` |
+| Sàng đọc nhầm tag & từ mượn | Scribe STT (`scribe_v2`) trên mẫu `Scratch A/B` | Chưa chạy | Chờ chủ dự án duyệt chọn giọng & chi phí |
+| Nghe thử `Scratch A/B` (`--audition-ids`) | `T001,T002,T003,T006,T007,T008,T016,T030,T031,T042,T083,T097,T163,T201,T226,T293,T311,T338,T362` *(phủ đủ `9/9` vai, `5/5` họ tag & vùng chuyển giọng `SC49/51/78/84`)* | Chờ chủ dự án duyệt | Chưa sinh audio |
 | `8` tiêu chí Voice Quality Gate (`rules/03`) | Đánh giá trên audio thật | Chờ audio thật | Cấm dùng kết quả máy thay tai nghe |
 | Tổng thời lượng & `durations.json` | Đo `.wav` thật sau full batch | Chưa đo | Hiện dùng ước lượng `~64,0 phút` (`3,35` từ/s) |
 

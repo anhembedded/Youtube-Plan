@@ -50,8 +50,8 @@ Subject: Old rural northern Vietnamese peasant man (Lao Hac), age 62-65, very le
 Four cleanly separated full-body/bust poses left to right:
 1. Front-facing head-and-shoulders neutral calm portrait, wearing a neat old faded dark-brown coarse cotton buttoned shirt (ao canh vai tho nau sam).
 2. Three-quarter profile head-and-shoulders quiet weary expression looking slightly off-camera, wearing the same faded dark-brown shirt.
-3. Full-body standing pose (healthy early act, SC02-25): slightly stooped gentle posture, old dark-brown coarse cotton shirt, rolled black coarse cotton trousers, barefoot.
-4. Full-body standing pose (thin worn later act, SC55-68): noticeably thinner shoulders, heavily faded patched earthy-brown shirt with visible hand-sewn shoulder patch, worn black rolled trousers, barefoot, hands resting calmly.
+3. Full-body standing pose (healthy early act, SC02-25): slightly stooped gentle posture, old dark-brown coarse cotton shirt with chest placket (cua ga) and knotted cloth frog-knot buttons (cuc vai), rolled deep-crotch wide-leg black drawstring trousers (quan la toa), barefoot.
+4. Full-body standing pose (thin worn later act, SC55-68): noticeably thinner shoulders, heavily faded patched earthy-brown shirt with visible hand-sewn shoulder patch and cloth frog-knot buttons (cuc vai), worn rolled black wide-leg drawstring trousers (quan la toa), barefoot, hands resting calmly.
 
 Restrained literary realism, humble northern Vietnamese village 1940s, no theatrical grimacing, no cartoon exaggeration, no glossy plastic skin, no stucco impasto on face.
 ```
@@ -65,7 +65,7 @@ Same elderly northern Vietnamese man from identity reference (age 62-65, very le
 
 Four cleanly separated poses left to right:
 1. Death anniversary ceremony (SC23): clean neatly buttoned long dark-brown coarse cotton traditional tunic (ao dai vai tho nau sam), worn black pleated cotton turban wrap (khan xep den cu) neatly on head, black cotton trousers, barefoot, serene solemn upright posture.
-2. Failed modest betrothal memory (SC12): cleanest patched dark-brown long-sleeved cotton shirt buttoned up to collar with traditional knotted cloth frog-knot buttons (cuc vai), black cotton trousers, simple worn black cotton cloth wrap on head, barefoot, wistful humble face.
+2. Failed modest betrothal memory (SC12): cleanest patched dark-brown long-sleeved cotton shirt buttoned up to collar with chest placket (cua ga) and traditional knotted cloth frog-knot buttons (cuc vai), deep-crotch wide-leg black drawstring trousers (quan la toa), bare head, barefoot, wistful humble face.
 3. Sick in bed (SC31-34): rumpled loose dark-brown old cotton shirt slightly open at collar, thin faded grey cotton blanket (chan chien xam) draped over shoulders while seated weakly, sparse messy grey hair, pale tired face with dry lips.
 4. Unusually neat final days (SC72-80): cleanest dark-brown long-sleeved cotton shirt neatly buttoned and smoothed, tidy combed hair and trimmed beard, pressed black trousers, barefoot, eerily calm composed dignity.
 
@@ -175,7 +175,7 @@ Subject: MUST BE A MAN — rural northern Vietnamese village fish seller (Nguoi 
 
 Three cleanly separated poses left to right:
 1. Head-and-shoulders cheerful teasing expression, faded blue-brown coarse cotton rolled-sleeve shirt, grey cloth towel draped over shoulder.
-2. Full-body standing market vendor pose: faded blue-brown cotton shirt (ao canh vai nau xanh bac mau xan tay), black trousers rolled to calves, weathered conical palm hat (non la cu) hanging on his back, barefoot.
+2. Full-body standing market vendor pose: faded blue-brown cotton shirt with cloth frog-knot buttons (ao canh vai nau xanh bac mau xan tay cuc vai), deep-crotch wide-leg black drawstring trousers (quan la toa) rolled to calves, weathered conical palm hat (non la cu) hanging on his back, barefoot.
 3. Full-body pose holding bamboo carrying pole with two woven bamboo fish baskets (ganh thung ca tre dan) lined with green banana leaves containing small modest silver river fish.
 
 Authentic 1940s northern Vietnamese village market man, strictly MALE, no women, no modern plastic buckets, no text.
@@ -206,7 +206,7 @@ Subject: Ordinary rural northern Vietnamese man (dog buyer, SC49-50), aged 38-45
 
 Three cleanly separated poses left to right:
 1. Head-and-shoulders neutral calm everyday expression, old faded dark indigo-blue cotton shirt.
-2. Full-body standing calmly waiting: faded dark indigo-blue coarse cotton shirt (ao canh vai cham xanh den cu), black cotton trousers, barefoot, loosely holding a weathered coiled hemp rope (day thung gai) in one hand.
+2. Full-body standing calmly waiting: faded dark indigo-blue coarse cotton shirt with cloth frog-knot buttons (ao canh vai cham xanh den cu cuc vai), deep-crotch wide-leg black drawstring trousers (quan la toa), barefoot, loosely holding a weathered coiled hemp rope (day thung gai) in one hand.
 3. Back/three-quarter receding walking pose holding coiled rope at side (for SC50 blurred departure silhouette).
 
 No weapons, no villain face, no modern clothes, no blood, no text.

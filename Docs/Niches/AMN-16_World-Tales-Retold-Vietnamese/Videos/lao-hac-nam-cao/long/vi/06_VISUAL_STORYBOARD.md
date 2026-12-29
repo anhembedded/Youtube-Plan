@@ -2,7 +2,7 @@
 
 > **Đồng bộ `1:1`:**
 > - Kịch bản gốc: [`05_SCRIPT.md`](05_SCRIPT.md) (`94` cảnh + `Epilogue 14 s`, **`402` `T-ID`** nguyên văn `LH-VI-SCRIPT-51`)
-- **Hồ sơ giọng đọc:** [`05b_VOICE_PRODUCTION.md`](05b_VOICE_PRODUCTION.md) (`eleven_v4` tạm dự kiến, chờ chủ dự án duyệt)
+> - Hồ sơ giọng đọc: [`05b_VOICE_PRODUCTION.md`](05b_VOICE_PRODUCTION.md) (`eleven_v4` tạm dự kiến, chờ chủ dự án duyệt)
 > - Đạo diễn khung hình: [`06_COMIC_PAGE_DIRECTION.md`](06_COMIC_PAGE_DIRECTION.md) + `4` lô [`subframes/`](subframes/SC01-24.md) (**`312` ảnh tạo mới + `312` nhịp `0 gen` = `624` nhịp**)
 > - Thiết kế âm thanh: [`06b_AUDIO_DESIGN.md`](06b_AUDIO_DESIGN.md) (`AV Matrix` `94` cảnh + `§3b` gap nông thôn `1940s`)
 
@@ -114,6 +114,6 @@
 
 ## 2. Cổng kiểm trước khi giao `image-producer` & `plan-qa`
 - [ ] Tải `12` sheet anchor từ Drive, cắt solo vào `assets/anchors/boards/` (`PNG` lossless `< 50 MiB`).
-- [ ] Duyệt pilot `6–8` khung `SC01–SC02` + `SC49` + `SC84` trước khi gen batch toàn tập.
+- [ ] Duyệt pilot **`4` ảnh `SC01`** theo [`BRIEF-SC01.md`](BRIEF-SC01.md) *(sau đó mở rộng kiểm thêm `SC02/49/84` nếu cần)* trước khi gen batch toàn tập.
 - [ ] Sinh giọng `eleven_v4` (`Scratch A/B` → full batch sau khi chủ dự án duyệt), khóa `durations.json` và retime bảng `subframes/`.
 - [ ] Tạo `06_VISUAL_STORYBOARD_review.html` và `preview/` khi đã có ảnh thật đầu tiên.
