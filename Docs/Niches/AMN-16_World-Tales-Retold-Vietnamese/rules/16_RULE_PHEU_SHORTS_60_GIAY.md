@@ -47,6 +47,7 @@
 ## 6. QC bắt buộc trước khi giao owner duyệt
 
 - [ ] Hook 2 giây đầu mặt/chủ thể lớn + câu hỏi tò mò
+- [ ] KHÔNG shot nào mặt nhân vật bị banner hook/inset/karaoke/header/chữ/hiệu ứng che, mờ hoặc quá nhỏ (sheet frame chứng minh từng shot; một shot che mặt = FAIL)
 - [ ] Inset lớn rõ chi tiết, tách nhau, không double/che mặt/chủ thể chính/karaoke/header (sheet khung chứng minh)
 - [ ] Nhân vật script nhắc tới hiện rõ đúng đoạn
 - [ ] Karaoke cụm ngắn vùng trên, đọc rõ trên điện thoại
@@ -85,3 +86,13 @@
 3. Bản sửa tạm từ bản cũ (ví dụ Lão Hạc 209 bản 217 sửa inset từ 216) không đăng nếu owner không duyệt riêng; phải build lại từ đầu mã PA2 mới.
 4. Short đã public và owner đã duyệt (ví dụ 208/210 YouTube/TikTok) giữ nguyên, không xóa/đăng lại bản trùng trừ khi owner lệnh riêng.
 5. Vẫn giữ toàn bộ chuẩn trên: inset lớn tách nhau không double/che, nhân vật nhắc tới hiện rõ đúng đoạn, meme giảm khi chuyển bi cắt hẳn bi cuối, comic ghi kịch bản/shot plan trước render, thumbnail vùng an toàn kiểm crop 3:4 + 1:1, sản xuất trước owner duyệt rồi hẹn giờ.
+
+## 11. Tuyệt đối không che mặt nhân vật (owner lệnh 2026-12-29, kèm ảnh Short E banner hook "VƯỜN GIỮ CHO AI?" che nhân vật nhỏ/xa)
+
+Owner phán: "có rất nhiều video bị che mặt như thế này. các video sau nhớ sửa lại và tránh che mặt đi nhé" và "viết vào rule". Áp dụng cho MỌI video về sau: Short và video dài, mọi nền tảng, mọi ngôn ngữ.
+
+1. Tuyệt đối không che mặt nhân vật bằng banner hook, inset, karaoke, header, chữ, badge hay hiệu ứng. Mặt nhân vật chính phải lớn, rõ, thấy biểu cảm, đặc biệt ở hook 2 giây đầu; cấm lấy nhân vật nhỏ/xa/mờ giữa khung cảnh làm chủ thể chính.
+2. Chữ hook, inset, karaoke và mọi lớp phủ chỉ đặt vào vùng trống thật của từng khung. Không có vùng trống đủ an toàn thì đổi bố cục hoặc gen lại hình cho có vùng trống, tuyệt đối không đè lên mặt, thân chính hoặc vật trung tâm của cảnh.
+3. Trước khi render phải xem trước layout toàn bộ từng shot: vị trí mặt nhân vật chính, vùng đặt banner/inset/karaoke/header không giao nhau; shot nào giao nhau phải sửa bố cục trước, không render rồi mới vá.
+4. QC độc lập quét MỌI shot: mặt bị che, mặt mờ, mặt quá nhỏ, nhân vật chính xa không thấy biểu cảm đều là lỗi; tick kèm bằng chứng frame từng shot trong sheet QC. Một shot che mặt = FAIL, phải sửa và QC lại, không giao owner duyệt, không hẹn giờ/đăng.
+5. Lỗi một shot phải rà toàn bộ shot cùng loại trong cùng video và các video cùng đợt, sửa triệt để trước khi giao.
