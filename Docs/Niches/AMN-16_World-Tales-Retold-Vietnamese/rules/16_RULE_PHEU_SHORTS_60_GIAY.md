@@ -54,6 +54,8 @@
 - [ ] Meme/comic/slowmotion đúng đoạn, có mã hiệu ứng trong shot plan, bi cuối không meme
 - [ ] Giọng CTA cuối đủ xem video dài + like + theo dõi; không link chữ trên hình
 - [ ] Thumbnail riêng từng Short
+- [ ] Hài lôi kéo người xem: 2–3 điểm hài rõ ở đầu/giữa theo setup → ngắt nhịp → punchline → phản ứng/callback (mục 15); bi cuối không hài/meme; điểm hài + mã hiệu ứng ghi trong kịch bản trước render
+- [ ] Hình mở đầu + thumbnail/cover gây tò mò click: mặt lớn biểu cảm mạnh/đang dở hành động, chi tiết lạ gây câu hỏi, chữ hook 2–4 từ thật lớn không che mặt, kiểm kích thước điện thoại nhỏ + crop 3:4/1:1, kèm QC sheet riêng ghi câu hỏi tò mò (mục 16)
 - [ ] Decode sạch toàn file, thời lượng/độ phân giải/fps đúng chuẩn, ghi số đo thật
 - [ ] Bảng đối chiếu khác biệt giữa các biến thể nền/ngôn ngữ đã lập và QC độc lập đã kiểm (mục 12); biến thể nào copy-paste là FAIL
 - [ ] Phân công render đúng mục 14: Short xử lý trên web AI; chỉ video dài mới render trên PC owner bằng vidkit qua Antigravity mailbox
@@ -123,3 +125,28 @@ Owner phán: "có rất nhiều video bị che mặt như thế này. các video
 2. **Video dài:** chỉ video dài mới render trên PC owner bằng vidkit, giao việc qua Antigravity mailbox (thư mục hộp thư trên PC owner, ví dụ `D:\GitHub\Youtube-Plan\MUSE-ANTIGRAVITY\`): Muse gửi gói việc kèm link GitHub (tài liệu/kịch bản/rule trong repo `anhembedded/Youtube-Plan`) và link Google Drive (media/source), Antigravity trên PC owner kéo về render vidkit, trả kết quả/QC qua mailbox/Drive. Không gửi media lên GitHub; GitHub chỉ giữ tài liệu.
 3. Tài khoản Antigravity hết quota thì dùng tài khoản khác do owner chỉ định; không tự tạo tài khoản lách, không tự bật lại vòng theo dõi/monitor khi owner đã bảo tắt. Trước khi giao việc phải chắc phía nhận có bản tài liệu mới nhất trên GitHub và link Drive mở được.
 4. Chuẩn đầu ra không đổi theo nơi render: Short 1080×1920 và video dài ngang 1920×1080 (dọc 1080×1920 nếu bản dọc), 30fps, H.264 High/yuv420p, AAC, decode sạch, QC độc lập + owner duyệt trước khi đăng/hẹn giờ.
+
+## 15. Hài lôi kéo người xem — bắt buộc mọi Short (owner chốt 2026-12-29 09:20 "ko có chút hài hước nào để lôi kéo người xem nhỉ")
+
+Áp dụng cho MỌI Short về sau, mọi nền tảng, mọi ngôn ngữ (Việt/Nhật/Anh). Short không có hài lôi kéo người xem là chưa đạt, trừ đoạn bi cuối theo khoản 5 dưới đây.
+
+1. Hài phải là hài tình huống theo nhịp: setup → ngắt nhịp → punchline → phản ứng/callback. Không rải meme rồi giải thích joke, không hài gượng, không hài lạc truyện/ngoài tính cách nhân vật.
+2. Hook 2 giây đầu vừa gây tò mò vừa có cú hài hoặc thoại duyên, để người xem dừng lại ngay từ đầu; không mở đầu nhạt rồi mới "để dành" hài về sau.
+3. Mỗi Short có 2–3 điểm hài rõ, đặt ở đầu và giữa Short; câu CTA cuối cũng viết duyên, nối được với điểm hài/câu hỏi của Short, không đọc CTA khô như thông báo.
+4. Meme GenZ chọn lọc đúng thoại/đúng đoạn, comic scrapbook và inset meme phải LỚN, tách nhau theo thời gian/vị trí, không che mặt nhân vật, không double inset chồng nhau (giữ nguyên chuẩn mục 3, mục 11 và mục 13). Slowmotion mượt chỉ dùng ở điểm đinh để nhấn cú hài/cảm xúc; stinger âm thanh phải hợp cảnh, đúng nhịp punchline/phản ứng, không chèn bừa.
+5. Tác phẩm bi hài phải hài cực điểm ở phần đầu rồi giảm dần khi truyện chuyển bi; ví dụ Lão Hạc: hài mạnh ở đầu, giảm sau khi bán Cậu Vàng, đoạn bi cuối và Short C (bán Cậu Vàng) cắt hẳn hài/meme. Không chèn hài vào đoạn bi cuối làm loãng cảm xúc.
+6. Kịch bản/shot plan phải ghi trước khi render: điểm hài nằm ở giây nào, setup/punchline/phản ứng là gì, mã hiệu ứng/inset/meme/stinger của từng điểm. Chưa ghi điểm hài vào kịch bản thì chưa render.
+7. Giọng đọc phải luyến láy, biểu cảm đúng nhịp hài (ngắt nhịp trước punchline, nhấn đúng từ đinh, phản ứng nghe ra cảm xúc); không đọc phẳng làm mất cú hài. Biến thể Nhật/Anh phải bản địa hóa cú hài/thoại duyên theo ngôn ngữ/văn hóa đó (mục 12), không dịch máy móc joke Việt; bản Nhật vẫn kèm bản Việt song song để owner duyệt.
+
+## 16. Hình mở đầu gây tò mò click — bắt buộc mọi Short (owner chốt 2026-12-29 09:22 "hình mở đầu, phải có sự thu hút người xem, người xem phải tò mò mới click vào")
+
+Áp dụng cho MỌI Short về sau, mọi nền tảng, mọi ngôn ngữ (Việt/Nhật/Anh), cho cả hình mở đầu (khung đầu tiên người xem thấy) và thumbnail/cover của Short.
+
+1. Hình mở đầu và thumbnail/cover phải có mặt nhân vật LỚN với biểu cảm mạnh, hoặc nhân vật đang dở một hành động chưa giải quyết (đang làm dở, sắp xảy ra chuyện), để người xem phải tò mò chuyện gì tiếp theo. Cấm toàn cảnh nhạt, nhân vật nhỏ/xa/mờ làm chủ thể chính (giữ nguyên chuẩn mục 11 và mục 13).
+2. Phải có một vật/chi tiết lạ, bất thường hoặc mâu thuẫn trong khung gây câu hỏi ngay khi nhìn; câu hỏi tò mò đó phải liên quan thật tới nội dung Short/video dài, không câu view bằng chi tiết bịa ngoài truyện.
+3. Tương phản màu sáng, chủ thể nổi rõ khỏi nền; không hình tối/xám/nhạt làm mặt và chi tiết lạ chìm vào nền.
+4. Chữ hook chỉ 2–4 từ, thật lớn, đặt ở vùng trống thật của khung, không che mặt nhân vật, không che vật/chi tiết lạ gây tò mò. Chữ dài, chữ nhỏ phải nheo mắt đọc là lỗi QC.
+5. Không lộ hết kết cục trong hình mở đầu/thumbnail: chỉ hé câu hỏi, giữ đáp án cho Short và video dài.
+6. Trước khi giao owner duyệt phải kiểm ở kích thước điện thoại nhỏ (thu nhỏ như lúc người xem lướt feed) và kiểm crop 3:4 + 1:1 (mục 8): mặt/biểu cảm vẫn rõ, chữ hook vẫn đọc trọn, chi tiết lạ vẫn thấy và vẫn gây tò mò trong cả hai crop. Không đạt ở kích thước nhỏ hoặc một crop là phải sửa hình/chữ, không đăng.
+7. QC sheet riêng cho hình mở đầu + thumbnail/cover từng Short: đính hình mở đầu, thumbnail/cover, bản thu nhỏ điện thoại và hai crop 3:4/1:1, kèm ghi rõ câu hỏi tò mò mà hình đặt ra cho người xem. Thiếu QC sheet này hoặc không nêu được câu hỏi tò mò là chưa qua QC, không giao owner duyệt, không hẹn giờ/đăng.
+8. Biến thể từng nền/ngôn ngữ (Việt/Nhật/Anh) phải làm lại hình mở đầu/thumbnail/chữ hook theo nền và ngôn ngữ đó (mục 12), vẫn giữ đủ chuẩn trên; không bê nguyên một hình/chữ đăng khắp nơi.
