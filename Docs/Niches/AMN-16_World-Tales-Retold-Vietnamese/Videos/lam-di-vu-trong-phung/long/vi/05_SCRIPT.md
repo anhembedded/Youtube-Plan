@@ -422,6 +422,8 @@
 - **T054 · NGƯỜI DẪN · [Hook cuối cảnh] · nghỉ 0,85 s**
   > Huyền xét mãi. Trong nhà này, người đủ chăm chỉ để dịch cả một bài luân lý về ái tình, rồi lén nhét vào hộp lược của cô, xem ra chỉ có một ứng viên. Thủ phạm chưa thú nhận, nhưng hồ sơ đã khá rõ. Huyền quyết định hỏi phăng ngay cho ra manh mối.
 
+[HÌNH/ÂM — KHÔNG ĐỌC · KHÔNG VOICE · PRODUCTION TAKE CẢNH 04 (2026-12-29): bảng take 31 hình của Cảnh 04 (frame nào dùng file nào, QA độc lập PASS 17 · Minor 14 · Major 0, master 2048×1152 / hình phụ 1920×1080, chờ owner duyệt) ghi đầy đủ trong `06_COMIC_PAGE_DIRECTION.md`, mục `Take SC-04 — file hình dùng cho từng frame`, ảnh ở `images/sc04-20261229/`. Không ghi bảng take vào file kịch bản khóa này để tránh làm bẩn thoại/T lines.]
+
 ---
 
 ## Cảnh 05 — Lá thư trong hộp lược
@@ -528,6 +530,8 @@
   > Lưu và Huyền hết sức tránh nhau. Nhưng càng chạy xa ái tình bao nhiêu, lại càng bị ái tình đuổi theo rất gấp.
 - **T084 · NGƯỜI DẪN · [Deadpan, đóng hồ sơ] · nghỉ 0,65 s**
   > Thủ phạm đã thú nhận. Hồ sơ khép lại. Chỉ có điều, người đi tra khảo sắp trở thành nạn nhân của tình ái.
+
+[HÌNH/ÂM — KHÔNG ĐỌC · KHÔNG VOICE · PRODUCTION TAKE CẢNH 05 (2026-12-29): bảng take 37 hình của Cảnh 05 (frame nào dùng file nào, QA PASS 19 · Minor 18 · Major 0, master 2048×1152 / hình phụ 1920×1080, chờ owner duyệt) ghi đầy đủ trong `06_COMIC_PAGE_DIRECTION.md`, mục `Take SC-05 — file hình dùng cho từng frame`, ảnh ở `images/sc05-20261229/`. Không ghi bảng take vào file kịch bản khóa này để tránh làm bẩn thoại/T lines.]
 
 ---
 
@@ -654,6 +658,8 @@
 
 ---
 
+[HÌNH/ÂM — KHÔNG ĐỌC · KHÔNG VOICE · PRODUCTION TAKE CẢNH 06 (2026-12-29): bảng take 59 hình của Cảnh 06 (frame nào dùng file nào, QA PASS 39 · Minor 20 · Major 0, master 2048×1152 / hình phụ 1920×1080, chờ owner duyệt) ghi đầy đủ trong `06_COMIC_PAGE_DIRECTION.md`, mục `Take SC-06 — file hình dùng cho từng frame`, ảnh ở `images/sc06-20261229/`. Không ghi bảng take vào file kịch bản khóa này để tránh làm bẩn thoại/T lines.]
+
 ## Cảnh 07 — Đêm trăng, những câu hỏi
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 5 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Phòng học đêm trăng, Huyền ngồi ghế mây bên cửa sổ, Lưu đứng ngoài ngưỡng cửa, sách cũ ôm trước ngực, trăng đổ qua sân gạch | AMB: room tone phòng học đêm, côn trùng sân, đồng hồ quả lắc xa | FOLEY: dép Lưu dừng trên gạch, ghế mây kêu khẽ]
@@ -727,6 +733,8 @@
   > Mẹ không về một mình. Bà mang theo một tin cả nhà đã giấu Huyền: nhà cậu Kim đã sang hỏi cưới, và cha cô đã gật đầu.
 
 ---
+
+[HÌNH/ÂM — KHÔNG ĐỌC · KHÔNG VOICE · PRODUCTION TAKE CẢNH 07 (2026-12-29): bảng take 34 hình của Cảnh 07 (frame nào dùng file nào, QA độc lập PASS 18 · Minor 16 · Major 0, master 2048×1152 / hình phụ 1920×1080, chờ owner duyệt) ghi đầy đủ trong `06_COMIC_PAGE_DIRECTION.md`, mục `Take SC-07 — file hình dùng cho từng frame`, ảnh ở `images/sc07-20261229/`. Không ghi bảng take vào file kịch bản khóa này để tránh làm bẩn thoại/T lines.]
 
 ## Cảnh 08 — Ba hôm trước ngày cưới
 
@@ -908,6 +916,8 @@
 
 ---
 
+[HÌNH/ÂM — KHÔNG ĐỌC · KHÔNG VOICE · PRODUCTION TAKE CẢNH 08 (2026-12-29): bảng take 71 hình của Cảnh 08 (frame nào dùng file nào, QA độc lập PASS 57 · Minor 14 · Major 0, master 2048×1152 / hình phụ 1920×1080, chờ owner duyệt) ghi đầy đủ trong `06_COMIC_PAGE_DIRECTION.md`, mục `Take SC-08 — file hình dùng cho từng frame`, ảnh ở `images/sc08-20261229/`. Không ghi bảng take vào file kịch bản khóa này để tránh làm bẩn thoại/T lines.]
+
 ## Cảnh 09 — Cô dâu để tang
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 6 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Xe hoa dừng trước nhà Kim, pháo nổ, khách cười nói, Huyền áo gấm đỏ rượu tóc đen dài xõa bước xuống, mặt đẹp mà mắt trống, Kim nắm cổ tay cô giữa khách | AMB: tiệc cưới, pháo xa, khách nâng ly, ô tô đỗ trước nhà | FOLEY: pháo nổ, ly rượu chạm nhau, ghế tiệc dịch | NHẠC DIEGETIC: nhạc cưới trong tiệc, duck dưới thoại]
@@ -1010,6 +1020,8 @@
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 5 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Sáng nhà Kim, người hầu dọn ly tiệc cưới, Huyền áo dài ôm eo tóc uốn sóng chỉnh tóc, Kim vét xám chuẩn bị ra phố; còi ô tô ngoài cổng | AMB: nhà Kim buổi sáng, phố Hà Nội, người hầu đi lại | FOLEY: ly chạm nhau khi dọn, gương đặt xuống, còi ô tô xa | J/L-CUT: còi ô tô kéo sang trường đua cảnh 10]
 
 ---
+
+[HÌNH/ÂM — KHÔNG ĐỌC · KHÔNG VOICE · PRODUCTION TAKE CẢNH 09 (2026-12-29): bảng take 41 hình của Cảnh 09 (frame nào dùng file nào, QA độc lập PASS 18 · Minor 23 · Major 0, master 2048×1152 / hình phụ 1920×1080, chờ owner duyệt) ghi đầy đủ trong `06_COMIC_PAGE_DIRECTION.md`, mục `Take SC-09 — file hình dùng cho từng frame`, ảnh ở `images/sc09-20261229/`. Không ghi bảng take vào file kịch bản khóa này để tránh làm bẩn thoại/T lines.]
 
 ## Cảnh 10 — Tiếp đãi mặn mà hơn nữa
 
