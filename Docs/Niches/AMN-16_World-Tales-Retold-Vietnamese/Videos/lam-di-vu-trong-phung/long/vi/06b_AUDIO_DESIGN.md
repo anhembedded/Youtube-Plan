@@ -28,11 +28,17 @@
 
 ### 0b. Routing `DM&E`, Sidechain, EQ `1–3.5 kHz` & Khung bảng `LUFS` giọng đọc
 
-| Bus / Stem | Thành phần đi vào | Xử lý khởi điểm khi mix *(đo & tinh chỉnh bằng tai sau khi dựng)* | Xuất riêng cho `EN`/`JA` |
+| Bus / Stem | Thành phần đi vào | Xử lý khởi điểm khi mix *(đã khóa mốc tham chiếu `SC-01 v4` ngày `2026-12-30`)* | Xuất riêng cho `EN`/`JA` |
 | :--- | :--- | :--- | :--- |
-| **`D` (Dialogue)** | Toàn bộ `27` nhãn vai (`19` giọng thật trong `voices.json`) | HPF `75–80 Hz`; chuẩn hóa mọi vai về median `LUFS` của **`NGƯỜI DẪN`** (giữ `~50%` độ lệch từng clip); không nén quá tay làm mất hơi thở | Không đưa vào `M&E` |
-| **`M` (Music)** | `BGM-35..37, 39, 43..46` *(gồm `BGM-46` violon)* + lớp jazz nghẹt của `SFX-96`/`SFX-81` | HPF `50 Hz`; EQ cắt **`2–4 dB`** (`Q ≈ 1.0–1.5`) tại **`1–3.5 kHz`** khi có thoại; sidechain từ bus `D` (`ratio ~3:1`, `attack ~25 ms`, `release ~300–450 ms`); *worldize* LPF `1.2–2.2 kHz` cho nhạc diegetic qua vách/cửa | Giữ trong `M&E` |
-| **`E` (Effects)** | Ambience bed, Foley vật chứng, `SFX-80/82/83/84/85` (Epilogue), `SFX-113..123` | HPF `60–80 Hz` cho nền ồn; cắt nhẹ `2–3 dB` vùng `1.5–3 kHz` ở bed mưa/đám đông (`SFX-86..90, 93, 97, 100`) khi đè chữ; transient limiter riêng cho Foley đỉnh cao (`SFX-80/82/101`) | Giữ trong `M&E` |
+| **`D` (Dialogue)** | Toàn bộ `27` nhãn vai (`20` giọng thật trong `voices.json`) | HPF `70–80 Hz`; chuẩn hóa mọi vai về median `LUFS` của **`NGƯỜI DẪN`** (giữ `~50%` độ lệch từng clip); không nén quá tay làm mất hơi thở | Không đưa vào `M&E` |
+| **`M` (Music + AMB nền)** | `BGM-35..37, 39, 43..46` *(gồm `BGM-46` violon)* + `SFX-92` room tone + jazz nghẹt `SFX-96`/`SFX-81` + phố nền `SFX-93` | HPF `55–60 Hz`; EQ cắt **`−3.5 dB`** (`Q ≈ 1.2`) tại **`2 kHz`**; sidechain nhẹ từ bus `D` (**`threshold=0.08`, `ratio=1.8:1`, `attack=25 ms`, `release=380 ms`**); *worldize* LPF `1.6 kHz` cho jazz qua vách. **Không cắt `BGM` về `0` suốt hồi tưởng dài** — chỉ hạ nhẹ `~2 s` ở màn đen tựa rồi chạy mượt tiếp | Giữ trong `M&E` |
+| **`E` (Foley / SFX one-shot & J-cut)** | Foley vật chứng (`SFX-74`, `SFX-103`, `SFX-124`, `SFX-28`, `SFX-137`, `SFX-80/82..85`, `SFX-113..123`) & J-cut chuyển cảnh (`SFX-135`, `SFX-95`) | **Tách riêng bus, KHÔNG đi qua sidechain giọng nói** để giữ rõ chi tiết điện ảnh; transient limiter riêng cho Foley đỉnh cao (`SFX-80/82/101`) | Giữ trong `M&E` |
+
+- **Thông số mix khóa mẫu `SC-01 v4` (owner duyệt `2026-12-30`, file `voice/sc01-regen-2026-12-29/SC01-FULL-MIX-PREVIEW-v4-2026-12-30.mp3`):**
+  - **`BGM-35`:** hook **`0.55`** · màn đen tựa (`~2 s`) **`0.12`** · hồi tưởng **`0.28`** · phòng đèn đỏ **`0.50`** · fade J-cut cuối cảnh `3.5 s`.
+  - **Ambience nền (trên bus `M` duck nhẹ `1.8:1`):** `SFX-92` room tone **`0.12`** · `SFX-96` jazz nghẹt (`LPF 1.6 kHz`) **`0.24`** (hook) / **`0.06`** (đầu hồi tưởng) / **`0.20`** (phòng đèn đỏ) · `SFX-93` phố đêm **`0.22`**.
+  - **Foley / SFX one-shot (bus `E` KHÔNG duck):** `SFX-74` mũ rơi **`1.25`** (hook) / **`1.40`** (Quý rơi mũ) · `SFX-103` then/cửa **`1.35`** (khép) / **`1.20`** (mở) · `SFX-124` lụa **`1.00`** · `SFX-28` lật trang **`1.10`** · `SFX-137` trống trường J-cut **`0.90`** · `SFX-135` ve **`0.42`** · `SFX-95` sân trường **`0.38`**.
+  - **Master bus:** `loudnorm=I=-14:TP=-1.5:LRA=11` → đo thực tế `v4` (`ffmpeg ebur128`): **`I: −16.0 LUFS` · `LRA: 3.3 LU` · `True Peak: −1.7 dBFS`**.
 
 - **Bảng chuẩn hóa `LUFS` `20` giọng thật (`voices.json` — *cập nhật `CHỦ KÊNH` = `Hoàng Anh 3` / `QBan3PftbJbxr3R3nEOR` `2026-12-29`, chờ đo từ `durations.json` sau khi hoàn tất `785` WAV*):** `NGƯỜI DẪN` (mốc median: `TBD LUFS`), `HUYỀN` / `HUYỀN · ĐỌC NHẬT KÝ`, `QUÝ`, `MẸ HUYỀN`, `CHA HUYỀN`, `BÀ HAI`, `LƯU`, `BẠN TRỌ`, `KIM`, `TÂN`, `BÀ CHỦ` / `BÀ CHỦ HÀ NỘI`, `BÀ CHỦ SÀI GÒN`, `BẠN GÁI` / `BẠN GÁI CŨ` / `NGÂN`, `VỢ NGƯỜI KỂ`, `DUYÊN`, `NGƯỜI HẦU`, `KHÁCH` / `KHÁCH HÀ NỘI`, `KHÁCH GIẢNG LUÂN LÝ`, `CHỦ KÊNH` *(giọng thật Owner — Hoàng Anh 3)*, `KHÁCH LÀM THƠ` / `THẦY THUỐC` / `GIÁO SƯ KHIÊU VŨ` → điền `LUFS gốc / gain_db / LUFS sau mix` trước khi xuất bản cuối.
 

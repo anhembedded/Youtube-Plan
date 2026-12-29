@@ -2029,7 +2029,7 @@
 - **T343.12 · CHỦ KÊNH · [Chuyện thật của tôi] · nghỉ 1,20 s**
   > Nói thẳng ra, đủ sức thách thức cả tam quan của đại chúng. Nhưng quý vị biết điều thú vị nhất là gì không? Người phụ nữ ấy bây giờ thực sự là một chiến tướng.
 - **T343.13 · CHỦ KÊNH · [Chuyện thật của tôi] · nghỉ 1,20 s**
-  > Đánh Đông dẹp Tây, chẳng phải nói quá. Vậy nên khi nhìn Huyền, tôi không chỉ thấy một người đàn bà ngoại tình rồi sa ngã. Tôi thấy một thứ bản lĩnh rất dữ.
+  > Đánh Đông dẹp Tây, chẳng phải nói quá. Vậy nên khi nhìn Huyền, tôi không chỉ thấy một người đàn bà ngoại tình rồi sa ngã. Tôi thấy một thứ bản lĩnh rất gai góc.
 - **T343.14 · CHỦ KÊNH · [Chuyện thật của tôi] · nghỉ 1,20 s**
   > Nhưng sinh nhầm thời, gặp nhầm người. Rồi bị chính những lựa chọn của mình đẩy vào đường cùng. Nếu đặt Huyền vào thời nay, cho cô ấy thêm cơ hội và chút may mắn.
 - **T343.15 · CHỦ KÊNH · [Chuyện thật của tôi] · nghỉ 1,20 s**

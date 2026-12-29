@@ -5,8 +5,8 @@
 - **Trạng thái:** 🟡 **Bản tái đạo diễn diễn xuất `2026-12-29` (đã sửa đủ `F-01..F-11` sau QA `261e9bcb` — `785` câu `T`, `21` cảnh `SC-01..SC-20` gồm `SC-03.01`):** `780` con trỏ WAV `voice/locked-2026-12-27/` giữ nguyên (`0` mất file), **`5` câu hook `SC-01`** chờ gen mới (`T001.01.01`, `T001.01.02`, `T002`, `T002.01`, `T004.01`, `390` ký tự), **`10` WAV không còn tham chiếu** trên đĩa (`5` câu cũ đã bỏ: `T002.02`, `T012.005`, `T012.006`, `T012.007`, `T012.01` + `5` bản hook cũ chờ thay — chưa xóa file). **Tổng câu đổi chỉ đạo/tag/dấu câu so với `HEAD`: `535/785` (`§5a`).** · Số dư `vibi.pro`: **`29,088` credits** *(đã khóa `13/13` giọng thực dùng · **`--stability-map stability-map.json`** `0.36–0.68` (`120` mục, đã gỡ `T242.04` trùng ID) · **`similarity_boost=0.78`** · **`language_code="vi"`** · riêng `NGƯỜI DẪN` đang ghi `atempo=0.90` — **CẢNH BÁO: bắt buộc `Scratch A/B` `0.90` vs `0.95` vs `1.00` trước khi khóa!**)*
 - **Quy mô thật (đo trực tiếp từ `05_SCRIPT.md`):** **`21` tiêu đề cảnh** (`01–20` + `03.01 Nhà nứt` + `Epilogue 60,0 s` không lời) · **`785` câu `T`** (`0` block `[HÌNH/ÂM]` đưa vào TTS) · **`21,116` từ nguyên vẹn / `101,289` ký tự TTS** · **`558.65 s` nghỉ khóa** *(đếm trực tiếp từ `§4` khớp 1:1 `05_SCRIPT.md`; so với mốc `789` câu `561.85 s`, bỏ `4` câu meta cuối `SC-01` giảm `0.85×3 + 0.65 = 3.20 s`)*
 - **Thời lượng thực đo (`durations.json` — mốc `790` clip cũ, tạm tính trước khi gen lại `5` câu hook `SC-01` & loại `4` WAV đã bỏ):** **`01:45:31.00` (`6,331.004 s`) VO** *(đo từ kho WAV cũ `790` clip `2026-12-27` — chưa cập nhật cho tới khi thay `5` WAV mới, loại `4` WAV cũ cuối `SC-01` (`27.473 s` bản cũ) và `1` clip cũ trước `T003`)* · cộng **`558.65 s` nghỉ khóa** + **`452.0 s` (`95` block `GIỮ HÌNH`)** + **`60.0 s` Epilogue** ≈ **`02:03:05` (`123.1` phút, tạm tính dựa trên mốc `790` clip cũ, chưa tính `22` block `[HÌNH/ÂM]` không ghi giây)**.
-- **Audio Tags dùng:** `[brisk]`, `[calm, conversational]`, `[calm, weary]`, `[chuckles]`, `[clipped]`, `[confident]`, `[confused]`, `[conversational]`, `[cool, poised]`, `[curious]`, `[disbelieving]`, `[dryly]`, `[excited]`, `[flatly]`, `[flustered]`, `[gentle, close]`, `[gentle, reflective]`, `[guarded]`, `[hesitant]`, `[hollow]`, `[hushed]`, `[icy]`, `[low, steady]`, `[low, threatening]`, `[measured]`, `[mischievously]`, `[quietly]`, `[quietly, bitter]`, `[quietly, firmly]`, `[quietly, trembling]`, `[quietly, weary]`, `[sarcastic]`, `[slightly hushed]`, `[smooth]`, `[smug]`, `[sober]`, `[softly]`, `[steady]`, `[stern]`, `[surprised]`, `[tender]`, `[thoughtful]`, `[tired, flat]`, `[urgent]`, `[warmly]`, `[wryly]`
-- **Phân loại tag (`BANNED_TAGS` documentary cũ đã bỏ `2026-12-29`):** **`14`** tag đơn `AMN-16` đã test STT (`chuckles, confident, confused, conversational, curious, dryly, excited, measured, mischievously, sarcastic, sober, surprised, thoughtful, warmly`; chủ ý bỏ `[sad]` = `0` lượt) · **`28`** tag diễn xuất & cận mic mới (`brisk, calm, weary, clipped, cool, poised, disbelieving, flatly, flustered, gentle, close, guarded, hesitant, hollow, hushed, icy, low, steady, low, threatening, quietly, quietly, bitter, quietly, trembling, quietly, weary, smooth, smug, softly, steady, stern, tender, tired, flat, urgent, wryly` — chủ ý bỏ `[sighs]` = `0` lượt, bỏ `[whisper]` = `0` lượt theo tai owner `2026-12-29` *mất tự nhiên tiếng Việt, thay bằng `[hushed]`*; **tất cả `42/42` khai đủ header & phủ `100%` tại `§5b` `Scratch A/B`**). *(Lưu ý công cụ: `check_voice_acting.py` tách dấu phẩy trong thẻ ghép khi đọc `VA-C04` — kiểm độc lập xác nhận `0` thẻ thiếu/dư.)*
+- **Audio Tags dùng:** `[brisk]`, `[calm, conversational]`, `[calm, weary]`, `[chuckles]`, `[clipped]`, `[confident]`, `[confused]`, `[conversational]`, `[cool, poised]`, `[curious]`, `[disbelieving]`, `[dryly]`, `[excited]`, `[flatly]`, `[flustered]`, `[gentle, close]`, `[gentle, reflective]`, `[guarded]`, `[hesitant]`, `[hollow]`, `[low tone]`, `[icy]`, `[low, steady]`, `[low, threatening]`, `[measured]`, `[mischievously]`, `[quietly]`, `[quietly, bitter]`, `[quietly, firmly]`, `[quietly, trembling]`, `[quietly, weary]`, `[sarcastic]`, `[slightly hushed]`, `[smooth]`, `[smug]`, `[sober]`, `[softly]`, `[steady]`, `[stern]`, `[surprised]`, `[tender]`, `[thoughtful]`, `[tired, flat]`, `[urgent]`, `[warmly]`, `[wryly]`, `[conversational, steady]`, `[dryly, steady]`, `[mischievously, steady]`, `[sarcastic, steady]`, `[wryly, steady]`, `[dryly, steady, reciting poetry]`, `[mischievously, steady, reciting poetry]`, `[sarcastic, steady, reciting poetry]`, `[steady, reciting poetry]`, `[wryly, steady, reciting poetry]`
+- **Phân loại tag (`BANNED_TAGS` documentary cũ đã bỏ `2026-12-29`):** **`14`** tag đơn `AMN-16` đã test STT (`chuckles, confident, confused, conversational, curious, dryly, excited, measured, mischievously, sarcastic, sober, surprised, thoughtful, warmly`; chủ ý bỏ `[sad]` = `0` lượt) · **`28`** tag diễn xuất & cận mic mới (`brisk, calm, weary, clipped, cool, poised, disbelieving, flatly, flustered, gentle, close, guarded, hesitant, hollow, hushed, icy, low, steady, low, threatening, quietly, quietly, bitter, quietly, trembling, quietly, weary, smooth, smug, softly, steady, stern, tender, tired, flat, urgent, wryly` — chủ ý bỏ `[sighs]` = `0` lượt, bỏ `[whisper]` = `0` lượt theo tai owner `2026-12-29` *mất tự nhiên tiếng Việt, thay bằng `[low tone]`*; **tất cả `42/42` khai đủ header & phủ `100%` tại `§5b` `Scratch A/B`**). *(Lưu ý công cụ: `check_voice_acting.py` tách dấu phẩy trong thẻ ghép khi đọc `VA-C04` — kiểm độc lập xác nhận `0` thẻ thiếu/dư.)*
 - **Thống kê tag:** **`608/785` câu = `77.5%`** *(bù thiếu Request Stitching trên `vibi.pro`, dưới trần `85%`)* · **`126` câu đa tag (`0` chuyển tag gắt `< 12` từ)** · **`748` lượt tag** · **`43` tag duy nhất** · **`0` tag cấm engine (`<break>`/`[pause]`/`[nghỉ]`/SFX)** · **`0` vi phạm `[NO-HUMOR ZONE]`** · **`[sad]` = `0`** · **`[sighs]` = `0`**
 - **So với kho `348` WAV cũ (`locked-2026-12-24`):** vì đổi `HUYỀN` → `Linh` và `CHA HUYỀN` → `Dzung's Voice` cộng nâng cấp tag, bản `locked-2026-12-27` đã gen mới toàn bộ trên `vibi.pro` `eleven_v4`; đợt sửa hook `SC-01` `2026-12-28` chỉ cần gen lại **`5` câu (`390` ký tự)**, giữ nguyên `T001`, `T001.01`, `T003` (`nghỉ 0,45 → 0,60 s`), `T004`.
 
@@ -128,22 +128,22 @@ Toàn bộ khoảng nghỉ (`0,35–0,45 s` đối đáp nhanh; `0,60–0,85 s` 
 Đó là câu đầu tiên Huyền nói với chúng tôi.
 ```
 
-**`T001.01.01`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[hushed]`) -> *(cần gen lại — text mới `2026-12-28`)*
+**`T001.01.01`** (`NGƯỜI DẪN` · nghỉ 0,45 s) -> `voice/locked-2026-12-27/NGUOI_DAN/T001.01.01_NGUOI_DAN_sc01hook29.wav`
 ```text
-[hushed] Trong căn phòng ngậm ánh đèn đỏ. Áo dài ôm eo. Son đỏ.
+Trong căn phòng ngậm ánh đèn đỏ. Áo dài ôm eo. Son đỏ.
 ```
 
-**`T001.01.02`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[measured]`) -> *(cần gen lại — text mới `2026-12-28`)*
+**`T001.01.02`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[measured]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T001.01.02_NGUOI_DAN_sc01hook29.wav`
 ```text
 [measured] Ánh mắt khô và thẳng… đến mức Quý đánh rơi cả chiếc mũ.
 ```
 
-**`T002`** (`NGƯỜI DẪN` · nghỉ 0,60 s · `[sober]`) -> *(cần gen lại — text mới `2026-12-28`)*
+**`T002`** (`NGƯỜI DẪN` · nghỉ 0,60 s · `[sober]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T002_NGUOI_DAN_sc01hook29.wav`
 ```text
 [sober] Đây là cuốn nhật ký của một cô gái nhà lành, viết khi cô ở trong một ngôi nhà nơi phố đèn đỏ.
 ```
 
-**`T002.01`** (`NGƯỜI DẪN` · nghỉ 0,60 s · `[thoughtful]`) -> *(cần gen lại — text mới `2026-12-28`)*
+**`T002.01`** (`NGƯỜI DẪN` · nghỉ 0,60 s · `[thoughtful]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T002.01_NGUOI_DAN_sc01hook29.wav`
 ```text
 [thoughtful] Đọc hết, bạn sẽ phải chọn: lỗi ở cô ấy… hay ở tất cả những người buộc cô ấy phải ngoan.
 ```
@@ -158,7 +158,7 @@ Toàn bộ khoảng nghỉ (`0,35–0,45 s` đối đáp nhanh; `0,60–0,85 s` 
 [sober] Phải. Chính là Huyền. Con gái ông phán, Nàng Thơ của cả trường năm nào.
 ```
 
-**`T004.01`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[steady]`) -> *(cần gen lại — text mới `2026-12-28`)*
+**`T004.01`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[steady]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T004.01_NGUOI_DAN_sc01hook29.wav`
 ```text
 [steady] Hà Nội những năm một chín ba mươi, thời Pháp thuộc.
 ```
@@ -193,14 +193,14 @@ Anh là bạn học cũ, nay dạy học tận thượng du, đã có vợ con, 
 Hai đứa đi qua mấy con phố tối, đến trước một ngôi nhà có ánh đèn đỏ hắt ra cửa.
 ```
 
-**`T009`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[hushed]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T009_NGUOI_DAN_5c854241eeda.wav`
+**`T009`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[low tone]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T009_NGUOI_DAN_5c854241eeda.wav`
 ```text
-[hushed] Bà chủ dẫn chúng tôi vào một căn phòng nhỏ rồi khép cửa. Then cửa cài lại sau lưng.
+Bà chủ dẫn chúng tôi vào một căn phòng nhỏ rồi khép cửa. Then cửa cài lại sau lưng.
 ```
 
 **`T009.01`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[quietly]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T009.01_NGUOI_DAN_486f428fbe94.wav`
 ```text
-[quietly] Ánh đèn đỏ hắt lên tường. Khói thuốc lơ lửng. Rèm cửa lay nhẹ.
+Ánh đèn đỏ hắt lên tường. Khói thuốc lơ lửng. Rèm cửa lay nhẹ.
 ```
 
 **`T009.02`** (`NGƯỜI DẪN` · nghỉ 0,85 s) -> `voice/locked-2026-12-27/NGUOI_DAN/T009.02_NGUOI_DAN_c9e12ddeb124.wav`
@@ -208,9 +208,9 @@ Hai đứa đi qua mấy con phố tối, đến trước một ngôi nhà có �
 Trên bàn có chai rượu, ba chiếc ly và một chiếc ghế trống. Chúng tôi ngồi chờ.
 ```
 
-**`T009.025`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[hushed]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T009.025_NGUOI_DAN_0443c8b4793a.wav`
+**`T009.025`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[low tone]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T009.025_NGUOI_DAN_0443c8b4793a.wav`
 ```text
-[hushed] Từ phòng bên, tiếng hát và tiếng đàn vọng qua vách. Ngoài hiên, mưa rơi rất nhẹ.
+Từ phòng bên, tiếng hát và tiếng đàn vọng qua vách. Ngoài hiên, mưa rơi rất nhẹ.
 ```
 
 **`T009.026`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[measured]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T009.026_NGUOI_DAN_fa94f64e868a.wav`
@@ -218,9 +218,9 @@ Trên bàn có chai rượu, ba chiếc ly và một chiếc ghế trống. Chú
 [measured] Rồi ngoài hành lang, tiếng guốc đi qua. Chậm dần… và dừng lại sau cánh cửa.
 ```
 
-**`T009.026.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[hushed]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T009.026.901_NGUOI_DAN_f7fb58621f6d.wav`
+**`T009.026.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T009.026.901_NGUOI_DAN_f7fb58621f6d.wav`
 ```text
-[hushed] Quý giữ chặt vành mũ trên gối. Tôi rót rượu mà chưa uống. Hai người cùng nhìn cánh cửa khép.
+Quý giữ chặt vành mũ trên gối. Tôi rót rượu mà chưa uống. Hai người cùng nhìn cánh cửa khép.
 ```
 
 **`T009.027`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[quietly]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T009.027_NGUOI_DAN_c5321d8894b5.wav`
@@ -238,9 +238,9 @@ Trên bàn có chai rượu, ba chiếc ly và một chiếc ghế trống. Chú
 [steady] Quý vừa nhìn thấy đã đứng bật dậy. Chiếc mũ rơi xuống nền gạch. Anh không cúi nhặt.
 ```
 
-**`T009.030`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[hushed]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T009.030_NGUOI_DAN_2583e88758fb.wav`
+**`T009.030`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[low tone]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T009.030_NGUOI_DAN_2583e88758fb.wav`
 ```text
-[hushed] Chỉ nhìn người đàn bà ấy… rồi bật thốt.
+Chỉ nhìn người đàn bà ấy… rồi bật thốt.
 ```
 
 **`T009.03`** (`QUÝ` · nghỉ 0,85 s · `[surprised]`) -> `voice/locked-2026-12-27/QUY/T009.03_QUY_a795ea57e820.wav`
@@ -268,9 +268,9 @@ Trên bàn có chai rượu, ba chiếc ly và một chiếc ghế trống. Chú
 Quý bước nửa bước về phía cô… rồi dừng lại. Hai tay buông thõng.
 ```
 
-**`T010.01`** (`QUÝ` · nghỉ 0,85 s · `[hushed]`) -> `voice/locked-2026-12-27/QUY/T010.01_QUY_d8cc4d21f3c6.wav`
+**`T010.01`** (`QUÝ` · nghỉ 0,85 s · `[low tone]`) -> `voice/locked-2026-12-27/QUY/T010.01_QUY_d8cc4d21f3c6.wav`
 ```text
-[hushed] Ai đã đẩy em ra nông nỗi này?
+[hesitant] Ai đã đẩy em ra nông nỗi này?
 ```
 
 **`T011`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[dryly] → [measured]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T011_NGUOI_DAN_f20dd5f19b05.wav`
@@ -543,9 +543,9 @@ Ngoài phố, thiếu nữ tân thời đi qua, đàn ông ngoái nhìn theo.
 [dryly] Mà trong mắt một số người, cứ tân thời là đua đòi. Đua đòi là hư hỏng. Hư hỏng thì… thôi, khỏi cần điều tra thêm.
 ```
 
-**`T034.07.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[hushed]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T034.07.901_NGUOI_DAN_4fa1408fe91c.wav`
+**`T034.07.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T034.07.901_NGUOI_DAN_4fa1408fe91c.wav`
 ```text
-[hushed] Sau cổng, hàng xóm xì xào với nhau.
+[low tone] Sau cổng, hàng xóm xì xào với nhau.
 ```
 
 **`T034.08`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[flatly]` · ghi chú gốc: *Sắc lạnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T034.08_NGUOI_DAN_1f97c4ab693a.wav`
@@ -623,9 +623,9 @@ Huyền khựng lại nửa nhịp… rồi cô ngẩng đầu lên.
 [sober] Trước những lời công kích của phái cổ, Huyền lại càng hóa ra kiêu ngạo, càng thêm tự tín. Bởi những tiếng lãng mạn, hư hỏng mà người ta buộc cho cô, thực chẳng có nghĩa lý gì. Cô chưa phải lòng một ai, vẫn còn trinh trắng. Những lời khuyên răn chỉ khiến cô thêm ác cảm. Ít lâu sau, người ta cũng đành để mặc Huyền tự do, mặc thích vẫy vùng.
 ```
 
-**`T038.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[hushed]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T038.901_NGUOI_DAN_a77b60ddb133.wav`
+**`T038.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T038.901_NGUOI_DAN_a77b60ddb133.wav`
 ```text
-[hushed] Ba giờ đêm, cha say, xe kéo đưa về tới cổng. Trong nhà, mẹ vẫn chờ bên mâm cơm đã nguội.
+[low tone] Ba giờ đêm, cha say, xe kéo đưa về tới cổng. Trong nhà, mẹ vẫn chờ bên mâm cơm đã nguội.
 ```
 
 **`T038`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[dryly]` · ghi chú gốc: *Trầm, lạnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T038_NGUOI_DAN_f2411b17905c.wav`
@@ -668,9 +668,9 @@ Cha đưa người vợ bé bụng lùm lùm vào nhà. Mẹ sững lại ở ng
 [measured] Huyền đứng lâu trước tủ kính Hàng Gai. Trong tủ là đôi giày cao gót đen. Bạn cười giục đi… cô vẫn chưa rời mắt.
 ```
 
-**`T042`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[hushed]` · ghi chú gốc: *Hook*) -> `voice/locked-2026-12-27/NGUOI_DAN/T042_NGUOI_DAN_dbf38a3e3aae.wav`
+**`T042`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[low tone]` · ghi chú gốc: *Hook*) -> `voice/locked-2026-12-27/NGUOI_DAN/T042_NGUOI_DAN_dbf38a3e3aae.wav`
 ```text
-[hushed] Và đúng lúc ấy, trong hộp gương lược của Huyền xuất hiện một lá thư kỳ quái. Không ngày… không tên người nhận… không chữ ký.
+[low tone] Và đúng lúc ấy, trong hộp gương lược của Huyền xuất hiện một lá thư kỳ quái. Không ngày… không tên người nhận… không chữ ký.
 ```
 
 ### `SC-04` — Người anh họ · `T042.902–T054`
@@ -783,9 +783,9 @@ Lá thư không đề tên người gửi, cũng chẳng ghi người nhận. Ch
 [thoughtful] Người viết khuyên đừng thề nguyền, bởi lòng người dễ đổi thay khi dục vọng nổi lên. Lời lẽ nghe như đang dạy đời. Nhưng điều lạ nhất là: người viết dường như biết rất rõ mình muốn cảnh cáo ai.
 ```
 
-**`T052.01.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[hushed]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T052.01.901_NGUOI_DAN_7ca22c95ce6f.wav`
+**`T052.01.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T052.01.901_NGUOI_DAN_7ca22c95ce6f.wav`
 ```text
-[hushed] Sau cánh cửa, bóng Lưu ôm sách dừng lại. Hắn nhíu mày, lắng nghe phản ứng của Huyền.
+[low tone] Sau cánh cửa, bóng Lưu ôm sách dừng lại. Hắn nhíu mày, lắng nghe phản ứng của Huyền.
 ```
 
 **`T053`** (`HUYỀN` · nghỉ 0,65 s · `[wryly]` · ghi chú gốc: *Nhỏ, tự ái*) -> `voice/locked-2026-12-27/HUYEN/T053_HUYEN_ff54a2b31504.wav`
@@ -808,9 +808,9 @@ Lá thư không đề tên người gửi, cũng chẳng ghi người nhận. Ch
 - **Diễn xuất:** Căng dần buổi trưa vắng, chân thành ở Lưu, chuyển mượt sang bình luận tỉnh bơ cuối cảnh. *(Cấm lặp: Không chen hài hay `[dryly]` vào `T075–T083` lúc Lưu thú nhận.)*
 - **Âm thanh / nhịp cảnh:** Ve trưa, đồng hồ quả lắc xa, lá thư sột soạt, im lặng căng giữa hai ghế.
 
-**`T054.902`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[hushed]` · ghi chú gốc: *Chuyển cảnh văn học*) -> `voice/locked-2026-12-27/NGUOI_DAN/T054.902_NGUOI_DAN_ab5bbc84ec54.wav`
+**`T054.902`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[low tone]` · ghi chú gốc: *Chuyển cảnh văn học*) -> `voice/locked-2026-12-27/NGUOI_DAN/T054.902_NGUOI_DAN_ab5bbc84ec54.wav`
 ```text
-[hushed] Trưa hôm sau, nhà vắng. Ve kêu ngoài sân. Đồng hồ quả lắc xa xa. Huyền cầm lá thư đi qua hành lang, nhẹ như sợ đánh thức cả căn nhà.
+[low tone] Trưa hôm sau, nhà vắng. Ve kêu ngoài sân. Đồng hồ quả lắc xa xa. Huyền cầm lá thư đi qua hành lang, nhẹ như sợ đánh thức cả căn nhà.
 ```
 
 **`T069`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[quietly]` · ghi chú gốc: *Kể, chậm*) -> `voice/locked-2026-12-27/NGUOI_DAN/T069_NGUOI_DAN_f28b029a6221.wav`
@@ -868,9 +868,9 @@ Lưu mắt đỏ, giọng nghẹn lại. Huyền khựng lại, nụ cười mai
 [quietly] Có lẽ Huyền đã đoán được Lưu muốn nói gì rồi. Chỉ là đoán trong đầu một chuyện, nghe người ta nói thẳng ra lại là chuyện khác. Một nửa trong cô muốn nghe cho hết, một nửa chỉ muốn bịt tai chạy đi. Cô muốn van anh đừng nói nữa, mà cổ cứ nghẹn lại. Sợ anh nói tiếp, lại cũng sợ anh im luôn. Vì một khi đã nghe rồi, cô không thể giả vờ như chưa biết nữa.
 ```
 
-**`T078`** (`HUYỀN` · nghỉ 0,45 s · `[hushed]` · ghi chú gốc: *Van, nghẹn*) -> `voice/locked-2026-12-27/HUYEN/T078_HUYEN_3fe14d9a8a8d.wav`
+**`T078`** (`HUYỀN` · nghỉ 0,45 s · `[low tone]` · ghi chú gốc: *Van, nghẹn*) -> `voice/locked-2026-12-27/HUYEN/T078_HUYEN_3fe14d9a8a8d.wav`
 ```text
-[hushed] Thôi anh im đi! Anh im đi… tôi van anh.
+[low tone] Thôi anh im đi! Anh im đi… tôi van anh.
 ```
 
 **`T079`** (`LƯU` · nghỉ 0,45 s · `[quietly, trembling]` · ghi chú gốc: *Khóc, nghẹn*) -> `voice/locked-2026-12-27/LUU/T079_LUU_e3d0af01d009.wav`
@@ -1015,7 +1015,7 @@ Muốn nói thì không dám, muốn thôi thì không được. Dồn nén mãi
 
 ### `SC-06` — Càng tránh càng đuổi · `T084.902–T112.01`
 **Cổng ngữ cảnh 5 lớp (`voice-director`):**
-- *1. Không gian & mic:* Phòng trọ khiêu vũ ồn ào (`T094–T103`, thoáng hơn) → gác chiều nắng nghiêng nhà vắng (`T105.07–T105.10`, tĩnh, vừa mic `[measured]`/`[steady]`) → hành lang tối 3 giờ sáng cạnh phòng cha và vợ bé (`T109.01–T112.01`, cận mic `[hushed]`/`[softly]` — *đổi từ `[whisper]` theo tai owner `2026-12-29`*).
+- *1. Không gian & mic:* Phòng trọ khiêu vũ ồn ào (`T094–T103`, thoáng hơn) → gác chiều nắng nghiêng nhà vắng (`T105.07–T105.10`, tĩnh, vừa mic `[measured]`/`[steady]`) → hành lang tối 3 giờ sáng cạnh phòng cha và vợ bé (`T109.01–T112.01`, cận mic `[low tone]`/`[softly]` — *đổi từ `[whisper]` theo tai owner `2026-12-29`*).
 - *2. Thể loại / Safe zone:* Trào phúng văn hóa 1930 (*nhảy đầm/me Tây*, `T096.01–T097`) → kín đáo tuyệt đối, 0 gợi dục/rên thở ở `T101.01`, `T105.07–T109.02`.
 - *3. Tâm lý, muốn/giấu & arc:* Huyền vừa khao khát vừa sợ hãi tuổi mới lớn; Ngân hào hứng vô tư; Giáo sư khiêu vũ trơn tru sành sỏi.
 - *4. POV / trích lời trực tiếp:* Người kể xen giải thích xã hội học 1930 (`Lục xì`, `me Tây`) rồi thu về rất sát Huyền trong đêm 3 giờ.
@@ -1198,9 +1198,9 @@ Huyền cũng vậy. Cô chưa phân biệt nổi đâu là tình yêu, đâu l�
 [quietly] Huyền nhặt lên. Những người đàn bà Tây phương trong ảnh không mặc gì để che. Mặt cô nóng bừng, tim đập mạnh, như vừa mở nhầm một cánh cửa không nên mở.
 ```
 
-**`T105.10`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[hushed]` · ghi chú gốc: *Chậm, ám*) -> `voice/locked-2026-12-27/NGUOI_DAN/T105.10_NGUOI_DAN_74488944c410.wav`
+**`T105.10`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[low tone]` · ghi chú gốc: *Chậm, ám*) -> `voice/locked-2026-12-27/NGUOI_DAN/T105.10_NGUOI_DAN_74488944c410.wav`
 ```text
-[hushed] Cô ngồi bên cửa sổ nắng nghiêng, xem mãi không dứt ra được. Càng xem… cánh cửa ấy càng không khép lại.
+[low tone] Cô ngồi bên cửa sổ nắng nghiêng, xem mãi không dứt ra được. Càng xem… cánh cửa ấy càng không khép lại.
 ```
 
 **`T108`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[quietly]` · ghi chú gốc: *Trầm*) -> `voice/locked-2026-12-27/NGUOI_DAN/T108_NGUOI_DAN_609b93704490.wav`
@@ -1213,19 +1213,19 @@ Huyền cũng vậy. Cô chưa phân biệt nổi đâu là tình yêu, đâu l�
 Huyền thiếp đi lúc nào không biết. Trong mơ toàn những hình ảnh chập chờn, nóng hổi, đáng sợ. Rồi cô tỉnh dậy.
 ```
 
-**`T109.01`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[hushed]` · ghi chú gốc: *Đêm, đồng hồ*) -> `voice/locked-2026-12-27/NGUOI_DAN/T109.01_NGUOI_DAN_ddfe32bc917d.wav`
+**`T109.01`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *Đêm, đồng hồ*) -> `voice/locked-2026-12-27/NGUOI_DAN/T109.01_NGUOI_DAN_ddfe32bc917d.wav`
 ```text
-[hushed] Đồng hồ dưới nhà điểm ba giờ đêm. Căn gác tối om. Huyền nằm im, nghe tiếng tim mình đập trong chăn.
+[low tone] Đồng hồ dưới nhà điểm ba giờ đêm. Căn gác tối om. Huyền nằm im, nghe tiếng tim mình đập trong chăn.
 ```
 
-**`T109.02`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[slightly hushed]` · ghi chú gốc: *Qua vách, chậm* — hạ nhẹ từ `[hushed]` theo tai owner `2026-12-29`) -> `voice/locked-2026-12-27/NGUOI_DAN/T109.02_NGUOI_DAN_166075eb116b.wav`
+**`T109.02`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[slightly hushed]` · ghi chú gốc: *Qua vách, chậm* — hạ nhẹ từ `[low tone]` theo tai owner `2026-12-29`) -> `voice/locked-2026-12-27/NGUOI_DAN/T109.02_NGUOI_DAN_166075eb116b.wav`
 ```text
 [slightly hushed] Sau vách gỗ là phòng cha với vợ bé. [slightly hushed] Tiếng hôn rất khẽ. Tiếng thở gấp. Giường lò xo rung lên từng hồi… như cả không gian bị ái tình của người lớn chiếm hết.
 ```
 
-**`T110`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[hushed]` · ghi chú gốc: *Trầm, rón rén*) -> `voice/locked-2026-12-27/NGUOI_DAN/T110_NGUOI_DAN_7b68db5051f9.wav`
+**`T110`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *Trầm, rón rén*) -> `voice/locked-2026-12-27/NGUOI_DAN/T110_NGUOI_DAN_7b68db5051f9.wav`
 ```text
-[hushed] Huyền thở dài… Cô rón rén xuống giường, xỏ dép, lần mò xuống thang như tên trộm trong chính nhà mình.
+[low tone] Huyền thở dài… Cô rón rén xuống giường, xỏ dép, lần mò xuống thang như tên trộm trong chính nhà mình.
 ```
 
 **`T110.01`** (`NGƯỜI DẪN` · nghỉ 0,75 s · `[quietly]` · ghi chú gốc: *Trăng, chờ*) -> `voice/locked-2026-12-27/NGUOI_DAN/T110.01_NGUOI_DAN_c79f15ddc4eb.wav`
@@ -1233,19 +1233,19 @@ Huyền thiếp đi lúc nào không biết. Trong mơ toàn những hình ảnh
 [quietly] Qua sân, cô trốn vào phòng học của anh, kéo ghế ra cửa sổ ngồi nhìn trăng sao, như tìm một khoảng trời sạch để thở. Mệt lắm rồi mà không dám quay về giường, vì sau vách gỗ, đêm của người lớn vẫn chưa chịu ngủ.
 ```
 
-**`T111`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[hushed]` · ghi chú gốc: *Hook, chậm*) -> `voice/locked-2026-12-27/NGUOI_DAN/T111_NGUOI_DAN_5e7f54f1d72a.wav`
+**`T111`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *Hook, chậm*) -> `voice/locked-2026-12-27/NGUOI_DAN/T111_NGUOI_DAN_5e7f54f1d72a.wav`
 ```text
-[hushed] Rồi có tiếng người từ gác trên đi xuống. Bước chân chậm, ngập ngừng… như cũng đang chạy trốn một điều gì sau vách gỗ.
+[low tone] Rồi có tiếng người từ gác trên đi xuống. Bước chân chậm, ngập ngừng… như cũng đang chạy trốn một điều gì sau vách gỗ.
 ```
 
-**`T111.01`** (`NGƯỜI DẪN` · nghỉ 0,75 s · `[hushed]` · ghi chú gốc: *Hồi hộp, xấu hổ*) -> `voice/locked-2026-12-27/NGUOI_DAN/T111.01_NGUOI_DAN_8dda91e4024c.wav`
+**`T111.01`** (`NGƯỜI DẪN` · nghỉ 0,75 s · `[low tone]` · ghi chú gốc: *Hồi hộp, xấu hổ*) -> `voice/locked-2026-12-27/NGUOI_DAN/T111.01_NGUOI_DAN_8dda91e4024c.wav`
 ```text
-[hushed] Huyền khựng lại, mặt nóng bừng. Cô sợ người ấy biết vì sao mình ngồi đây. Sợ hơn nữa… người ấy cũng đang chạy trốn tiếng ái tình sau vách như mình.
+[low tone] Huyền khựng lại, mặt nóng bừng. Cô sợ người ấy biết vì sao mình ngồi đây. Sợ hơn nữa… người ấy cũng đang chạy trốn tiếng ái tình sau vách như mình.
 ```
 
-**`T112`** (`LƯU` · nghỉ 0,85 s · `[hushed]` · ghi chú gốc: *Ngạc nhiên, khẽ*) -> `voice/locked-2026-12-27/LUU/T112_LUU_23e4a79fb19a.wav`
+**`T112`** (`LƯU` · nghỉ 0,85 s · `[low tone]` · ghi chú gốc: *Ngạc nhiên, khẽ*) -> `voice/locked-2026-12-27/LUU/T112_LUU_23e4a79fb19a.wav`
 ```text
-[hushed] Huyền ngồi đấy à?
+[low tone] Huyền ngồi đấy à?
 ```
 
 **`T112.01`** (`NGƯỜI DẪN` · nghỉ 0,75 s · `[measured]` · ghi chú gốc: *Chuyển cảnh, tả*) -> `voice/locked-2026-12-27/NGUOI_DAN/T112.01_NGUOI_DAN_8b7d6da79b8e.wav`
@@ -1255,7 +1255,7 @@ Huyền thiếp đi lúc nào không biết. Trong mơ toàn những hình ảnh
 
 ### `SC-07` — Đêm trăng, những câu hỏi · `T112.902–T132.02`
 **Cổng ngữ cảnh 5 lớp (`voice-director`):**
-- *1. Không gian & mic:* Phòng học đêm trăng yên tĩnh, chỉ mùi sách cũ và côn trùng (rất gần mic: `[softly]`, `[hushed]`, `[quietly]` toàn bộ đoạn đối thoại & cao trào!).
+- *1. Không gian & mic:* Phòng học đêm trăng yên tĩnh, chỉ mùi sách cũ và côn trùng (rất gần mic: `[softly]`, `[low tone]`, `[quietly]` toàn bộ đoạn đối thoại & cao trào!).
 - *2. Thể loại / Safe zone:* Thân mật tiết chế, trang trọng, 0 hài, 0 gợi dục trực diện; neo biểu tượng **`T129` *"Nửa trang trắng… không một chữ."* **
 - *3. Tâm lý, muốn/giấu & arc:* Huyền bước qua phòng vệ sang chủ động chọn yêu (khác hẳn `SC-01` sau này); Lưu hạ bỏ mặt nạ đạo đức, thành thật vụng về.
 - *4. POV / trích lời trực tiếp:* Người kể hạ giọng như người đọc lại đúng nửa trang trắng trong nhật ký — không phán xét, không sến.
@@ -1263,9 +1263,9 @@ Huyền thiếp đi lúc nào không biết. Trong mơ toàn những hình ảnh
 - **Diễn xuất:** Chậm, rõ chữ, chân thành không kịch; tăng nhẹ nhịp lo âu ở 2 câu hook cuối cảnh. *(Cấm lặp: Không gợi dục, không lãng mạn hóa sến súa, không tag cười trong toàn cảnh.)*
 - **Âm thanh / nhịp cảnh:** Trăng đêm, côn trùng, ghế gỗ kéo nhẹ, sáng chim/nắng, tiếng guốc mẹ gấp cuối cảnh.
 
-**`T112.902`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[hushed]` · ghi chú gốc: *Chuyển cảnh văn học*) -> `voice/locked-2026-12-27/NGUOI_DAN/T112.902_NGUOI_DAN_69c45b47b2d0.wav`
+**`T112.902`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[low tone]` · ghi chú gốc: *Chuyển cảnh văn học*) -> `voice/locked-2026-12-27/NGUOI_DAN/T112.902_NGUOI_DAN_69c45b47b2d0.wav`
 ```text
-[hushed] Đêm xuống. Trăng đổ qua sân gạch. Phòng học chỉ còn mùi sách cũ và tiếng côn trùng ngoài cửa sổ.
+[low tone] Đêm xuống. Trăng đổ qua sân gạch. Phòng học chỉ còn mùi sách cũ và tiếng côn trùng ngoài cửa sổ.
 ```
 
 **`T113`** (`HUYỀN` · nghỉ 0,45 s · `[guarded]` · ghi chú gốc: *Lạnh, hơi châm chọc*) -> `voice/locked-2026-12-27/HUYEN/T113_HUYEN_2debfc0296de.wav`
@@ -1348,9 +1348,9 @@ Hai người cùng không ngủ được, lại gặp nhau trong phòng học. N
 [gentle, close] Lưu ngồi xuống. Huyền không tránh ánh mắt anh nữa. Cô vẫn chưa biết những lời vừa nghe có đáng tin hay không… nhưng ít nhất, đêm ấy, cô muốn nghe anh nói tiếp.
 ```
 
-**`T125`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[hushed]` · ghi chú gốc: *Chậm, gợi*) -> `voice/locked-2026-12-27/NGUOI_DAN/T125_NGUOI_DAN_820f046c1827.wav`
+**`T125`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *Chậm, gợi*) -> `voice/locked-2026-12-27/NGUOI_DAN/T125_NGUOI_DAN_820f046c1827.wav`
 ```text
-[hushed] Huyền nhìn Lưu rất lâu. Cô đã thách thức đủ rồi, thử lòng đủ rồi. Giờ chỉ còn một câu hỏi không nói thành lời: anh có dám ở lại với em không, ngay cả khi em không ngoan?
+[low tone] Huyền nhìn Lưu rất lâu. Cô đã thách thức đủ rồi, thử lòng đủ rồi. Giờ chỉ còn một câu hỏi không nói thành lời: anh có dám ở lại với em không, ngay cả khi em không ngoan?
 ```
 
 **`T126`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[gentle, close]` · ghi chú gốc: *Tinh tế, thân mật*) -> `voice/locked-2026-12-27/NGUOI_DAN/T126_NGUOI_DAN_89475b9f488f.wav`
@@ -1368,9 +1368,9 @@ Hai người cùng không ngủ được, lại gặp nhau trong phòng học. N
 [gentle, close] Họ nói những câu không đầu không cuối, càng nói càng nhỏ. [slightly hushed] Tay Lưu khẽ chạm vào cổ tay Huyền, chỗ mạch đập nhanh đến mức anh cảm nhận được. Hơi ấm từ bàn tay anh lan chậm… [tender] Lưu ôm cô vào lòng. Ánh trăng lướt trên cổ Huyền, trên môi son còn nguyên từ buổi chiều, xuống bờ vai vừa lộ khi tóc đen dài trượt sang một bên và đường cong eo thon dưới lớp áo mỏng. [slightly hushed] Anh nhìn Huyền như nhìn một quyển sách không dám mở, cũng chẳng muốn đóng: mở sợ rách những trang đầu đời cô, đóng thì cả đời không biết trong ấy viết gì.
 ```
 
-**`T129`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[hushed] → [softly] → [quietly]` · ghi chú gốc: *Chậm, fade* · **cần regen WAV sau sửa `2026-12-29`**) -> `voice/locked-2026-12-27/NGUOI_DAN/T129_NGUOI_DAN_02d0e6b9c0c7.wav`
+**`T129`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[low tone] → [softly] → [quietly]` · ghi chú gốc: *Chậm, fade* · **cần regen WAV sau sửa `2026-12-29`**) -> `voice/locked-2026-12-27/NGUOI_DAN/T129_NGUOI_DAN_02d0e6b9c0c7.wav`
 ```text
-[hushed] Họ không còn nói gì nữa. Chỉ có nhịp thở của cả hai dần không còn đều. Ngoài sân, trăng vẫn sáng. Tà áo mỏng bay nhẹ rồi yên. Trong phòng học, bóng hai người trên vách chậm rãi nhập làm một. [softly] Rồi trong cuốn nhật ký Huyền trao cho tôi, cô bỏ trống nửa trang cho đêm ấy. Nửa trang trắng… không một chữ. [quietly] Có những đêm, chữ nghĩa đứng ngoài cửa như người thừa. Cô chỉ để lại nửa trang trắng, như một ký ức cô chỉ muốn giữ cho riêng mình.
+[low tone] Họ không còn nói gì nữa. Chỉ có nhịp thở của cả hai dần không còn đều. Ngoài sân, trăng vẫn sáng. Tà áo mỏng bay nhẹ rồi yên. Trong phòng học, bóng hai người trên vách chậm rãi nhập làm một. [softly] Rồi trong cuốn nhật ký Huyền trao cho tôi, cô bỏ trống nửa trang cho đêm ấy. Nửa trang trắng… không một chữ. [quietly] Có những đêm, chữ nghĩa đứng ngoài cửa như người thừa. Cô chỉ để lại nửa trang trắng, như một ký ức cô chỉ muốn giữ cho riêng mình.
 ```
 
 **`T129.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T129.901_NGUOI_DAN_69d8aaa551f5.wav`
@@ -1448,9 +1448,9 @@ Rồi hai người chờ. Hộp thư ngoài cổng mở ra đóng vào, Huyền 
 [low, steady] Chờ thư Nam Kỳ, chờ một chỗ dạy học, chờ một lối thoát không phải quỳ xin cha mẹ.
 ```
 
-**`T134.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[hushed]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T134.901_NGUOI_DAN_c53d5200f4e9.wav`
+**`T134.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T134.901_NGUOI_DAN_c53d5200f4e9.wav`
 ```text
-[hushed] Bữa cơm tối cả nhà quây quanh mâm. Mẹ cúi mặt. Bà hai phe quạt. Ngoài hành lang, Lưu ôm sách đứng nghe.
+[low tone] Bữa cơm tối cả nhà quây quanh mâm. Mẹ cúi mặt. Bà hai phe quạt. Ngoài hành lang, Lưu ôm sách đứng nghe.
 ```
 
 **`T134`** (`HUYỀN` · nghỉ 0,45 s · `[guarded]` · ghi chú gốc: *Thẳng, thách thức*) -> `voice/locked-2026-12-27/HUYEN/T134_HUYEN_bfb2ccc1f80a.wav`
@@ -1563,9 +1563,9 @@ Huyền cố yên tâm trông cậy nơi Lưu. Cô không biết lời trấn an
 [low, steady] Rồi một buổi sáng, ghế của Lưu bên bàn cơm trống. Buổi tối, phòng học cũng trống. Huyền hỏi, cha chỉ gạt đi. Cô không dám hỏi nữa, chỉ nghe tiếng thợ may, tiếng họ hàng, tiếng chuẩn bị cưới mỗi ngày một gần, còn người mình chờ thì không thấy đâu.
 ```
 
-**`T147.01.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[hushed]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T147.01.901_NGUOI_DAN_afe854c86427.wav`
+**`T147.01.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T147.01.901_NGUOI_DAN_afe854c86427.wav`
 ```text
-[hushed] Đêm ấy Lưu ngồi một mình. Thư Nam Kỳ vẫn chưa đến. Sách mở trước mặt mà không đọc nổi một chữ… hắn ôm đầu.
+[low tone] Đêm ấy Lưu ngồi một mình. Thư Nam Kỳ vẫn chưa đến. Sách mở trước mặt mà không đọc nổi một chữ… hắn ôm đầu.
 ```
 
 **`T147.01`** (`NGƯỜI DẪN` · nghỉ 0,75 s · `[quietly]` · ghi chú gốc: *Tâm lý Lưu*) -> `voice/locked-2026-12-27/NGUOI_DAN/T147.01_NGUOI_DAN_7e3b9759e48b.wav`
@@ -1573,9 +1573,9 @@ Huyền cố yên tâm trông cậy nơi Lưu. Cô không biết lời trấn an
 [quietly] Huyền không biết Lưu đang ở đâu. Cô chỉ biết mỗi ngày trôi qua, áo cưới gần xong hơn, sính lễ đầy sân hơn, còn lời hứa của Lưu mỏng dần như sợi chỉ. Ban ngày cô tự nhủ còn hai tuần, còn thư Nam Kỳ, còn cách. Ban đêm, nghe tiếng họ hàng bàn chuyện cưới dưới nhà, cô nằm im, ruột gan nóng như lửa đốt, sợ nhất là sáng mai thức dậy vẫn không thấy anh.
 ```
 
-**`T148`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[hushed]` · ghi chú gốc: *Không lãng mạn hóa*) -> `voice/locked-2026-12-27/NGUOI_DAN/T148_NGUOI_DAN_ac96d0d09b1b.wav`
+**`T148`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[low tone]` · ghi chú gốc: *Không lãng mạn hóa*) -> `voice/locked-2026-12-27/NGUOI_DAN/T148_NGUOI_DAN_ac96d0d09b1b.wav`
 ```text
-[hushed] Sáng hôm ấy, nhà ông phán bỗng yên lạ. Không tiếng thợ may, không tiếng họ hàng cười nói. Mẹ Huyền đi qua sân rất chậm, tay nắm chặt mép áo. Huyền nhìn qua khe cửa, tim đập thình thịch, linh cảm có chuyện không lành mà không dám gọi mẹ hỏi.
+[low tone] Sáng hôm ấy, nhà ông phán bỗng yên lạ. Không tiếng thợ may, không tiếng họ hàng cười nói. Mẹ Huyền đi qua sân rất chậm, tay nắm chặt mép áo. Huyền nhìn qua khe cửa, tim đập thình thịch, linh cảm có chuyện không lành mà không dám gọi mẹ hỏi.
 ```
 
 **`T148.01`** (`NGƯỜI DẪN` · nghỉ 0,55 s · ghi chú gốc: *Chuyển cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T148.01_NGUOI_DAN_c13ee4a1d1c1.wav`
@@ -1583,19 +1583,19 @@ Huyền cố yên tâm trông cậy nơi Lưu. Cô không biết lời trấn an
 Mẹ dừng trước cửa phòng Huyền rất lâu.
 ```
 
-**`T148.02`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[hushed]` · ghi chú gốc: *Nín thở*) -> `voice/locked-2026-12-27/NGUOI_DAN/T148.02_NGUOI_DAN_b11413fa13bc.wav`
+**`T148.02`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[low tone]` · ghi chú gốc: *Nín thở*) -> `voice/locked-2026-12-27/NGUOI_DAN/T148.02_NGUOI_DAN_b11413fa13bc.wav`
 ```text
-[hushed] Huyền đứng sau cánh cửa cài then, không dám thở mạnh.
+[low tone] Huyền đứng sau cánh cửa cài then, không dám thở mạnh.
 ```
 
-**`T148.03`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[hushed]` · ghi chú gốc: *Mẹ gọi*) -> `voice/locked-2026-12-27/NGUOI_DAN/T148.03_NGUOI_DAN_ca032bb55f96.wav`
+**`T148.03`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *Mẹ gọi*) -> `voice/locked-2026-12-27/NGUOI_DAN/T148.03_NGUOI_DAN_ca032bb55f96.wav`
 ```text
-[hushed] Rồi mẹ khẽ gọi, giọng như sợ chính mình nghe thấy.
+[low tone] Rồi mẹ khẽ gọi, giọng như sợ chính mình nghe thấy.
 ```
 
-**`T149`** (`MẸ HUYỀN` · nghỉ 0,65 s · `[hushed]` · ghi chú gốc: *Đau, muộn*) -> `voice/locked-2026-12-27/ME_HUYEN/T149_ME_HUYEN_48a6bff4d29c.wav`
+**`T149`** (`MẸ HUYỀN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *Đau, muộn*) -> `voice/locked-2026-12-27/ME_HUYEN/T149_ME_HUYEN_48a6bff4d29c.wav`
 ```text
-[hushed] Huyền… cậu Lưu… đi rồi.
+[low tone] Huyền… cậu Lưu… đi rồi.
 ```
 
 **`T150`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[flatly]` · ghi chú gốc: *Không khóc ngay*) -> `voice/locked-2026-12-27/NGUOI_DAN/T150_NGUOI_DAN_9f2bcb152adc.wav`
@@ -1618,9 +1618,9 @@ Rồi cô chợt nhớ tiếng Lưu dặn đừng rối trí, nhớ bàn tay anh
 [hollow] Những thứ ấy còn rất gần… gần đến mức cô không hiểu sao người vừa hứa lại không còn nữa.
 ```
 
-**`T150.004`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[hushed]` · ghi chú gốc: *Ngồi thụp*) -> `voice/locked-2026-12-27/NGUOI_DAN/T150.004_NGUOI_DAN_1ccc340847be.wav`
+**`T150.004`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *Ngồi thụp*) -> `voice/locked-2026-12-27/NGUOI_DAN/T150.004_NGUOI_DAN_1ccc340847be.wav`
 ```text
-[hushed] Huyền ôm ngực, ngồi thụp xuống sau cánh cửa, cắn chặt môi để không bật thành tiếng.
+[low tone] Huyền ôm ngực, ngồi thụp xuống sau cánh cửa, cắn chặt môi để không bật thành tiếng.
 ```
 
 **`T150.005`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[hollow]` · ghi chú gốc: *Đám tang*) -> `voice/locked-2026-12-27/NGUOI_DAN/T150.005_NGUOI_DAN_68966be88995.wav`
@@ -1633,9 +1633,9 @@ Rồi cô chợt nhớ tiếng Lưu dặn đừng rối trí, nhớ bàn tay anh
 Cô muốn hỏi mẹ anh ra đi thế nào, ở đâu, có ai bên cạnh không, có để lại lời gì cho cô không.
 ```
 
-**`T150.011`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[hushed]` · ghi chú gốc: *Khép lại*) -> `voice/locked-2026-12-27/NGUOI_DAN/T150.011_NGUOI_DAN_ffef010c5b01.wav`
+**`T150.011`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *Khép lại*) -> `voice/locked-2026-12-27/NGUOI_DAN/T150.011_NGUOI_DAN_ffef010c5b01.wav`
 ```text
-[hushed] Nhưng miệng mở ra… rồi lại khép lại.
+[low tone] Nhưng miệng mở ra… rồi lại khép lại.
 ```
 
 **`T150.012`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[flatly]` · ghi chú gốc: *Cô dâu*) -> `voice/locked-2026-12-27/NGUOI_DAN/T150.012_NGUOI_DAN_9c8ba343e300.wav`
@@ -1888,9 +1888,9 @@ Anh ốm à? Sao phải kiêng?
 [dryly] Tôn trọng ở đây là tôn trọng sự tự tin của anh.
 ```
 
-**`T179.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[hushed]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T179.901_NGUOI_DAN_87177d671d11.wav`
+**`T179.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T179.901_NGUOI_DAN_87177d671d11.wav`
 ```text
-[hushed] Đêm tân hôn, Kim đặt tay lên vai Huyền từ phía sau. Trước gương, cô cứng người lại.
+[low tone] Đêm tân hôn, Kim đặt tay lên vai Huyền từ phía sau. Trước gương, cô cứng người lại.
 ```
 
 **`T179`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú gốc: *Đêm đầu*) -> `voice/locked-2026-12-27/NGUOI_DAN/T179_NGUOI_DAN_0e19ff39f1c0.wav`
@@ -1903,9 +1903,9 @@ Anh ốm à? Sao phải kiêng?
 [quietly] Đêm sau, Kim ôm cô rất lâu, tay vuốt lưng, hơi thở nặng mùi rượu phả vào cổ.
 ```
 
-**`T179.02`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[hushed]` · ghi chú gốc: *Khêu dậy*) -> `voice/locked-2026-12-27/NGUOI_DAN/T179.02_NGUOI_DAN_585e9550941c.wav`
+**`T179.02`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *Khêu dậy*) -> `voice/locked-2026-12-27/NGUOI_DAN/T179.02_NGUOI_DAN_585e9550941c.wav`
 ```text
-[hushed] Cơ thể Huyền nóng lên, tim đập nhanh, cô vừa sợ vừa chờ một điều gì đó trọn vẹn.
+[low tone] Cơ thể Huyền nóng lên, tim đập nhanh, cô vừa sợ vừa chờ một điều gì đó trọn vẹn.
 ```
 
 **`T179.03`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[flatly]` · ghi chú gốc: *Quay lưng*) -> `voice/locked-2026-12-27/NGUOI_DAN/T179.03_NGUOI_DAN_d4159ab200c7.wav`
@@ -2048,14 +2048,14 @@ Cô tự hỏi, mình sao thế này. Chưa ai chạm vào ai. Chưa một lời
 [gentle, reflective] Điều làm cô sợ hơn là cảm giác ấy không biến mất khi cô tự mắng mình. Nó ở lại. Ấm. Và rõ. [thoughtful] Như lần đầu cô dám thừa nhận một điều. Cô không muốn làm ngọn lửa thắp lên rồi bỏ mặc nữa. Cô muốn có người ngồi lại bên lửa. Thêm củi. Che gió. Để ngọn lửa bừng lớn dần. Lớn đến đỉnh điểm. [softly] Rồi mới dịu xuống trong vòng tay người ấy.
 ```
 
-**`T191`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[hushed]` · ghi chú gốc: *Chủ nhật*) -> `voice/locked-2026-12-27/NGUOI_DAN/T191_NGUOI_DAN_2b59865bf89a.wav`
+**`T191`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *Chủ nhật*) -> `voice/locked-2026-12-27/NGUOI_DAN/T191_NGUOI_DAN_2b59865bf89a.wav`
 ```text
-[hushed] Chủ nhật sau, Kim về quê. Nhà vắng hoe. Ngoài cổng, còi ô tô bóp một tiếng dài. Huyền mở tủ gương lấy áo dài. Tay cô dừng lại. Trong nhà yên lặng. Chỉ còn tiếng tim cô đập. Nhanh hơn tiếng còi xe.
+[low tone] Chủ nhật sau, Kim về quê. Nhà vắng hoe. Ngoài cổng, còi ô tô bóp một tiếng dài. Huyền mở tủ gương lấy áo dài. Tay cô dừng lại. Trong nhà yên lặng. Chỉ còn tiếng tim cô đập. Nhanh hơn tiếng còi xe.
 ```
 
-**`T191.01`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[hushed]` · ghi chú gốc: *Tủ gương*) -> `voice/locked-2026-12-27/NGUOI_DAN/T191.01_NGUOI_DAN_8e4d0d277d50.wav`
+**`T191.01`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *Tủ gương*) -> `voice/locked-2026-12-27/NGUOI_DAN/T191.01_NGUOI_DAN_8e4d0d277d50.wav`
 ```text
-[hushed] Tiếng giày ngoài hiên. Rồi dừng yên. Trong gương, sau lưng Huyền… một bóng vét trắng. Tóc cô xõa xuống lưng. Áo cánh mỏng tang. Cô chưa quay lại.
+[low tone] Tiếng giày ngoài hiên. Rồi dừng yên. Trong gương, sau lưng Huyền… một bóng vét trắng. Tóc cô xõa xuống lưng. Áo cánh mỏng tang. Cô chưa quay lại.
 ```
 
 **`T191.02`** (`NGƯỜI DẪN` · nghỉ 0,75 s · `[cool, poised] → [thoughtful]` · ghi chú gốc: *Dềnh dàng*) -> `voice/locked-2026-12-27/NGUOI_DAN/T191.02_NGUOI_DAN_aeff86e9b555.wav`
@@ -2063,9 +2063,9 @@ Cô tự hỏi, mình sao thế này. Chưa ai chạm vào ai. Chưa một lời
 [cool, poised] Huyền biết hắn đang nhìn. Cô không giật mình che chắn. Chỉ chậm rãi khoác áo dài lên vai. Dềnh dàng thêm vài giây… như cố tình để ánh mắt ấy cháy lâu hơn. [thoughtful] Trong gương, cô thấy mình vừa mong manh. Vừa nguy hiểm. Và lần đầu cô hiểu. Chỉ một ánh mắt của mình cũng đủ làm lòng Tân dậy sóng.
 ```
 
-**`T191.03`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[hushed]` · ghi chú gốc: *Ngưỡng cửa*) -> `voice/locked-2026-12-27/NGUOI_DAN/T191.03_NGUOI_DAN_1797b7b05cc4.wav`
+**`T191.03`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *Ngưỡng cửa*) -> `voice/locked-2026-12-27/NGUOI_DAN/T191.03_NGUOI_DAN_1797b7b05cc4.wav`
 ```text
-[hushed] Tân vét trắng đứng sững ở ngưỡng cửa. Mũ cầm trong tay. Nắng chủ nhật rọi qua rèm. Hắn nuốt khan. Mắt không biết đặt vào đâu cho phải phép.
+[low tone] Tân vét trắng đứng sững ở ngưỡng cửa. Mũ cầm trong tay. Nắng chủ nhật rọi qua rèm. Hắn nuốt khan. Mắt không biết đặt vào đâu cho phải phép.
 ```
 
 **`T192`** (`TÂN` · nghỉ 0,35 s · `[smooth]`) -> `voice/locked-2026-12-27/TAN/T192_TAN_50f11d93199c.wav`
@@ -2150,107 +2150,107 @@ Huyền cúi xuống chén cơm, giấu một nụ cười rất nhỏ. Kim vẫ
 
 **`T201.04`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[conversational] → [mischievously]` · ghi chú gốc: *Dẫn vào thơ*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.04_NGUOI_DAN_726dd28a0134.wav`
 ```text
-[conversational] Đến nước này thì tôi cũng cạn lời với sếp Kim thật rồi. Thôi thì chẳng biết nói gì hơn. [mischievously] Xin dành tặng riêng sếp một bài thơ. Mong rằng nghe xong… Sếp sẽ hiểu được đôi điều.
+[conversational, steady] Đến nước này thì tôi cũng cạn lời với sếp Kim thật rồi. Thôi thì chẳng biết nói gì hơn. [mischievously] Xin dành tặng riêng sếp một bài thơ. Mong rằng nghe xong… Sếp sẽ hiểu được đôi điều.
 ```
 
-**`T201.05`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[mischievously]` · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.05_NGUOI_DAN_0bdb54f2f747.wav`
+**`T201.05`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[mischievously, steady, reciting poetry]` · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.05_NGUOI_DAN_0bdb54f2f747.wav`
 ```text
-[mischievously] Chiều về Kim nổi cơn la.
+[mischievously, steady, reciting poetry] Chiều về Kim nổi cơn la.
 ```
 
-**`T201.06`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[dryly]` · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.06_NGUOI_DAN_a5b05974d632.wav`
+**`T201.06`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[dryly, steady, reciting poetry]` · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.06_NGUOI_DAN_a5b05974d632.wav`
 ```text
-[dryly] Trách Huyền tiếp khách sao mà nhạt ghê.
+[dryly, steady, reciting poetry] Trách Huyền tiếp khách sao mà nhạt ghê.
 ```
 
-**`T201.07`** (`NGƯỜI DẪN` · nghỉ 0,45 s · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.07_NGUOI_DAN_f13e789642df.wav`
+**`T201.07`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[steady, reciting poetry]` · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.07_NGUOI_DAN_f13e789642df.wav`
 ```text
-Khách sang phải biết vỗ về.
+[steady, reciting poetry] Khách sang phải biết vỗ về.
 ```
 
-**`T201.08`** (`NGƯỜI DẪN` · nghỉ 0,45 s · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.08_NGUOI_DAN_0275c5c6387b.wav`
+**`T201.08`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[steady, reciting poetry]` · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.08_NGUOI_DAN_0275c5c6387b.wav`
 ```text
-Phải cho người ta muốn về lại thăm.
+[steady, reciting poetry] Phải cho người ta muốn về lại thăm.
 ```
 
-**`T201.09`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[wryly]` · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.09_NGUOI_DAN_1ec1537fab69.wav`
+**`T201.09`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[wryly, steady, reciting poetry]` · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.09_NGUOI_DAN_1ec1537fab69.wav`
 ```text
-[wryly] Huyền nghe trong dạ mừng thầm.
+[wryly, steady, reciting poetry] Huyền nghe trong dạ mừng thầm.
 ```
 
-**`T201.10`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[dryly]` · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.10_NGUOI_DAN_5cbf6be9ceac.wav`
+**`T201.10`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[dryly, steady, reciting poetry]` · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.10_NGUOI_DAN_5cbf6be9ceac.wav`
 ```text
-[dryly] Tưởng đâu bị mắng, ai ngờ được tha.
+[dryly, steady, reciting poetry] Tưởng đâu bị mắng, ai ngờ được tha.
 ```
 
-**`T201.11`** (`NGƯỜI DẪN` · nghỉ 0,45 s · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.11_NGUOI_DAN_ff5f4bc4b94a.wav`
+**`T201.11`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[steady, reciting poetry]` · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.11_NGUOI_DAN_ff5f4bc4b94a.wav`
 ```text
-Từ nay Tân cứ ghé nhà.
+[steady, reciting poetry] Từ nay Tân cứ ghé nhà.
 ```
 
-**`T201.12`** (`NGƯỜI DẪN` · nghỉ 0,45 s · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.12_NGUOI_DAN_c89e940c7fea.wav`
+**`T201.12`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[steady, reciting poetry]` · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.12_NGUOI_DAN_c89e940c7fea.wav`
 ```text
-Chẳng lo chồng hỏi, chẳng màng chồng nghi.
+[steady, reciting poetry] Chẳng lo chồng hỏi, chẳng màng chồng nghi.
 ```
 
-**`T201.13`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[dryly]` · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.13_NGUOI_DAN_611f6cd731b7.wav`
+**`T201.13`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[dryly, steady, reciting poetry]` · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.13_NGUOI_DAN_611f6cd731b7.wav`
 ```text
-[dryly] Kim còn khuyến khích Tân đi.
+[dryly, steady, reciting poetry] Kim còn khuyến khích Tân đi.
 ```
 
-**`T201.14`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[wryly]` · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.14_NGUOI_DAN_1cf7af8805bd.wav`
+**`T201.14`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[wryly, steady, reciting poetry]` · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.14_NGUOI_DAN_1cf7af8805bd.wav`
 ```text
-[wryly] Khách sang cứ đến, ngại gì mà không.
+[wryly, steady, reciting poetry] Khách sang cứ đến, ngại gì mà không.
 ```
 
-**`T201.15`** (`NGƯỜI DẪN` · nghỉ 0,45 s · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.15_NGUOI_DAN_1c7cb7b51237.wav`
+**`T201.15`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[steady, reciting poetry]` · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.15_NGUOI_DAN_1c7cb7b51237.wav`
 ```text
-Tưởng mình dạy vợ thành công.
+[steady, reciting poetry] Tưởng mình dạy vợ thành công.
 ```
 
-**`T201.16`** (`NGƯỜI DẪN` · nghỉ 0,45 s · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.16_NGUOI_DAN_64732fe1fb46.wav`
+**`T201.16`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[steady, reciting poetry]` · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.16_NGUOI_DAN_64732fe1fb46.wav`
 ```text
-Nào ngờ vợ hiểu còn thông hơn thầy.
+[steady, reciting poetry] Nào ngờ vợ hiểu còn thông hơn thầy.
 ```
 
-**`T201.17`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[sarcastic]` · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.17_NGUOI_DAN_41b7a62d8331.wav`
+**`T201.17`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[sarcastic, steady, reciting poetry]` · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.17_NGUOI_DAN_41b7a62d8331.wav`
 ```text
-[sarcastic] Văn minh thời đại là đây.
+[sarcastic, steady, reciting poetry] Văn minh thời đại là đây.
 ```
 
-**`T201.18`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[dryly]` · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.18_NGUOI_DAN_8edb5f4c5071.wav`
+**`T201.18`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[dryly, steady, reciting poetry]` · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.18_NGUOI_DAN_8edb5f4c5071.wav`
 ```text
-[dryly] Khách víp đến phải đầy nhiệt tâm.
+[dryly, steady, reciting poetry] Khách víp mà đến phải đầy nhiệt tâm.
 ```
 
-**`T201.19`** (`NGƯỜI DẪN` · nghỉ 0,45 s · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.19_NGUOI_DAN_abf6661674a3.wav`
+**`T201.19`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[steady, reciting poetry]` · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.19_NGUOI_DAN_abf6661674a3.wav`
 ```text
-Chồng lo tiếp đón ân cần.
+[steady, reciting poetry] Chồng lo tiếp đón ân cần.
 ```
 
-**`T201.20`** (`NGƯỜI DẪN` · nghỉ 0,45 s · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.20_NGUOI_DAN_371cf79e04fc.wav`
+**`T201.20`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[steady, reciting poetry]` · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.20_NGUOI_DAN_371cf79e04fc.wav`
 ```text
-Vợ lo giữ khách đôi lần ghé chơi.
+[steady, reciting poetry] Vợ lo giữ khách đôi lần ghé chơi.
 ```
 
-**`T201.21`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[wryly]` · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.21_NGUOI_DAN_74b13f4b8c6b.wav`
+**`T201.21`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[wryly, steady, reciting poetry]` · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.21_NGUOI_DAN_74b13f4b8c6b.wav`
 ```text
-[wryly] Chồng thì cứ tưởng mình tinh.
+[wryly, steady, reciting poetry] Chồng thì cứ tưởng mình tinh.
 ```
 
-**`T201.22`** (`NGƯỜI DẪN` · nghỉ 0,45 s · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.22_NGUOI_DAN_9e1d149014af.wav`
+**`T201.22`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[steady, reciting poetry]` · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.22_NGUOI_DAN_9e1d149014af.wav`
 ```text
-Dạy người văn minh, tự mình mở đường.
+[steady, reciting poetry] Dạy người văn minh, tự mình mở đường.
 ```
 
-**`T201.23`** (`NGƯỜI DẪN` · nghỉ 0,45 s · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.23_NGUOI_DAN_9ab022450c0a.wav`
+**`T201.23`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[steady, reciting poetry]` · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.23_NGUOI_DAN_9ab022450c0a.wav`
 ```text
-Văn minh nghe thật phi thường.
+[steady, reciting poetry] Văn minh nghe thật phi thường.
 ```
 
-**`T201.24`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[sarcastic]` · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.24_NGUOI_DAN_493a1e363b4c.wav`
+**`T201.24`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[sarcastic, steady, reciting poetry]` · ghi chú gốc: *Thơ Kim về*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.24_NGUOI_DAN_493a1e363b4c.wav`
 ```text
-[sarcastic] Khách chưa cần gọi, chồng nhường lối vô.
+[sarcastic, steady, reciting poetry] Khách chưa cần gọi, chồng nhường lối vô.
 ```
 
 **`T201.25`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú gốc: *Chuyển*) -> `voice/locked-2026-12-27/NGUOI_DAN/T201.25_NGUOI_DAN_bbdb003e36b8.wav`
@@ -2303,9 +2303,9 @@ Anh nghĩ thế, ai dám yêu anh nữa?
 [dryly] Nói theo thời nay. Đây là rét flác to đùng. Hồ sơ Tin-đơ mà ghi thế này. Không tìm mối quan hệ nghiêm túc. Chỉ tìm mối quan hệ ngắn hạn. [sarcastic] Huyền nghe mà không chạy. Cô còn thấy hắn khổ tâm. Cờ đỏ cắm ngay trước mặt. Cô tưởng cờ hội.
 ```
 
-**`T206.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[hushed]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T206.901_NGUOI_DAN_0f7e1e30d907.wav`
+**`T206.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T206.901_NGUOI_DAN_0f7e1e30d907.wav`
 ```text
-[hushed] Lúc cáo lui, Tân giữ tay Huyền lâu hơn phép lịch sự. Huyền biết. Cô không rút tay lại.
+[low tone] Lúc cáo lui, Tân giữ tay Huyền lâu hơn phép lịch sự. Huyền biết. Cô không rút tay lại.
 ```
 
 **`T206`** (`NGƯỜI DẪN` · nghỉ 0,55 s · ghi chú gốc: *Còi xe*) -> `voice/locked-2026-12-27/NGUOI_DAN/T206_NGUOI_DAN_0c49520ac735.wav`
@@ -2483,9 +2483,9 @@ Huyền cũng vậy. Cô biết mình đã có chồng. Biết người đàn ô
 [measured] Tân hôm nay khác hẳn vẻ bông đùa thường ngày. Hắn không còn những lời tán tỉnh nửa đùa nửa thật. Cũng chẳng cố làm Huyền bật cười.
 ```
 
-**`T213.003.01`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[hushed]` · ghi chú gốc: *Khoảng cách*) -> `voice/locked-2026-12-27/NGUOI_DAN/T213.003.01_NGUOI_DAN_600d92fefd2e.wav`
+**`T213.003.01`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *Khoảng cách*) -> `voice/locked-2026-12-27/NGUOI_DAN/T213.003.01_NGUOI_DAN_600d92fefd2e.wav`
 ```text
-[hushed] Hắn chỉ lặng lẽ nhìn cô. Rồi chậm rãi đưa tay ra. Những ngón tay vừa chạm nhau, Huyền đã khẽ giật mình.
+[low tone] Hắn chỉ lặng lẽ nhìn cô. Rồi chậm rãi đưa tay ra. Những ngón tay vừa chạm nhau, Huyền đã khẽ giật mình.
 ```
 
 **`T213.003.02`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[slightly hushed]` · ghi chú gốc: *Khoảng cách*) -> `voice/locked-2026-12-27/NGUOI_DAN/T213.003.02_NGUOI_DAN_0cfc91c240bf.wav`
@@ -2618,14 +2618,14 @@ Mọi chuyện tưởng chừng chẳng có gì thay đổi. Chỉ tiếc rằng
 [low, steady] Nhưng khi trở về… cô đã mang theo một bí mật mà chồng mình không hề hay biết.
 ```
 
-**`T216`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[hushed]` · ghi chú gốc: *Những chuyến xe đêm*) -> `voice/locked-2026-12-27/NGUOI_DAN/T216_NGUOI_DAN_8837fb7b850e.wav`
+**`T216`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[low tone]` · ghi chú gốc: *Những chuyến xe đêm*) -> `voice/locked-2026-12-27/NGUOI_DAN/T216_NGUOI_DAN_8837fb7b850e.wav`
 ```text
-[hushed] Sau chuyến đi Lạng Sơn, có một chuyện khá lạ. Chiếc ô tô của Tân thường xuyên rời Hà Nội vào lúc đêm khuya. Nhưng những chuyến đi ấy chẳng có điểm đến nào rõ ràng. Hắn chỉ lái chừng năm cây số. Rồi dừng lại bên một con đường vắng. Giữa cánh đồng mênh mông.
+[low tone] Sau chuyến đi Lạng Sơn, có một chuyện khá lạ. Chiếc ô tô của Tân thường xuyên rời Hà Nội vào lúc đêm khuya. Nhưng những chuyến đi ấy chẳng có điểm đến nào rõ ràng. Hắn chỉ lái chừng năm cây số. Rồi dừng lại bên một con đường vắng. Giữa cánh đồng mênh mông.
 ```
 
-**`T216.001`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[hushed]` · ghi chú gốc: *Cây gạo dưới trăng*) -> `voice/locked-2026-12-27/NGUOI_DAN/T216.001_NGUOI_DAN_a4b63d4de7c7.wav`
+**`T216.001`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *Cây gạo dưới trăng*) -> `voice/locked-2026-12-27/NGUOI_DAN/T216.001_NGUOI_DAN_a4b63d4de7c7.wav`
 ```text
-[hushed] Ở đó có một cây gạo già đứng lặng dưới ánh trăng. Xung quanh chẳng có nhà cửa. Chỉ có tiếng dế rả rích và gió thổi qua đồng lúa. Đêm nào cũng vậy, khi động cơ vừa tắt. Một ngọn đèn xanh nhỏ lại sáng lên trong xe. Nhưng Tân không đi một mình.
+[low tone] Ở đó có một cây gạo già đứng lặng dưới ánh trăng. Xung quanh chẳng có nhà cửa. Chỉ có tiếng dế rả rích và gió thổi qua đồng lúa. Đêm nào cũng vậy, khi động cơ vừa tắt. Một ngọn đèn xanh nhỏ lại sáng lên trong xe. Nhưng Tân không đi một mình.
 ```
 
 **`T216.002`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[quietly] → [measured] → [low, steady]` · ghi chú gốc: *Dấu son đỏ*) -> `voice/locked-2026-12-27/NGUOI_DAN/T216.002_NGUOI_DAN_29fce204aa9f.wav`
@@ -2633,14 +2633,14 @@ Mọi chuyện tưởng chừng chẳng có gì thay đổi. Chỉ tiếc rằng
 [quietly] Dưới ánh đèn xanh mờ, một bàn tay phụ nữ khẽ đặt lên thành ghế. Rồi một tiếng cười rất nhỏ vang lên. [measured] Tân nghiêng người sang bên cạnh. Trên ve áo vét trắng của hắn. Chẳng biết từ lúc nào đã xuất hiện một vệt son đỏ. [low, steady] Màu son ấy, nếu sếp Kim trông thấy. Có lẽ ông sẽ nhận ra ngay. Bởi đó chính là màu son Huyền vẫn thường dùng.
 ```
 
-**`T216.003`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[hushed]` · ghi chú gốc: *Sau lớp kính mờ*) -> `voice/locked-2026-12-27/NGUOI_DAN/T216.003_NGUOI_DAN_1740a6e2456c.wav`
+**`T216.003`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *Sau lớp kính mờ*) -> `voice/locked-2026-12-27/NGUOI_DAN/T216.003_NGUOI_DAN_1740a6e2456c.wav`
 ```text
-[hushed] Huyền ngồi sát bên Tân. Mái tóc đen dài buông xuống một bên vai. Dưới ánh đèn xanh, gương mặt cô vừa quen thuộc.
+[low tone] Huyền ngồi sát bên Tân. Mái tóc đen dài buông xuống một bên vai. Dưới ánh đèn xanh, gương mặt cô vừa quen thuộc.
 ```
 
-**`T216.003.01`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[hushed]` · ghi chú gốc: *Sau lớp kính mờ*) -> `voice/locked-2026-12-27/NGUOI_DAN/T216.003.01_NGUOI_DAN_2f0764362f3c.wav`
+**`T216.003.01`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *Sau lớp kính mờ*) -> `voice/locked-2026-12-27/NGUOI_DAN/T216.003.01_NGUOI_DAN_2f0764362f3c.wav`
 ```text
-[hushed] Vừa có gì đó khác hẳn người vợ đoan trang thường xuất hiện bên cạnh Kim. Tân kéo cô lại gần. Huyền vòng tay qua cổ hắn.
+[low tone] Vừa có gì đó khác hẳn người vợ đoan trang thường xuất hiện bên cạnh Kim. Tân kéo cô lại gần. Huyền vòng tay qua cổ hắn.
 ```
 
 **`T216.003.02`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[quietly]` · ghi chú gốc: *Sau lớp kính mờ*) -> `voice/locked-2026-12-27/NGUOI_DAN/T216.003.02_NGUOI_DAN_2e0852ff11bf.wav`
@@ -2648,14 +2648,14 @@ Mọi chuyện tưởng chừng chẳng có gì thay đổi. Chỉ tiếc rằng
 [quietly] Màu son đỏ lại in thêm một vệt trên áo vét trắng. Tiếng vải lụa khẽ sột soạt… hòa cùng tiếng gió ngoài đồng.
 ```
 
-**`T216.003.03`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[hushed]` · ghi chú gốc: *Sau lớp kính mờ*) -> `voice/locked-2026-12-27/NGUOI_DAN/T216.003.03_NGUOI_DAN_aca164efec49.wav`
+**`T216.003.03`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *Sau lớp kính mờ*) -> `voice/locked-2026-12-27/NGUOI_DAN/T216.003.03_NGUOI_DAN_aca164efec49.wav`
 ```text
-[hushed] Ngoài kia, cây gạo vẫn đứng im dưới trăng. Còn trong chiếc xe nhỏ, những lời thì thầm dần lắng xuống. Trên cửa kính, một lớp hơi nước mỏng dần phủ kín.
+[low tone] Ngoài kia, cây gạo vẫn đứng im dưới trăng. Còn trong chiếc xe nhỏ, những lời thì thầm dần lắng xuống. Trên cửa kính, một lớp hơi nước mỏng dần phủ kín.
 ```
 
-**`T216.003.04`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[hushed]` · ghi chú gốc: *Sau lớp kính mờ*) -> `voice/locked-2026-12-27/NGUOI_DAN/T216.003.04_NGUOI_DAN_a63061d4b6f0.wav`
+**`T216.003.04`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *Sau lớp kính mờ*) -> `voice/locked-2026-12-27/NGUOI_DAN/T216.003.04_NGUOI_DAN_a63061d4b6f0.wav`
 ```text
-[hushed] Che khuất ánh đèn xanh… và những bóng người phía trong.
+[low tone] Che khuất ánh đèn xanh… và những bóng người phía trong.
 ```
 
 **`T216.005`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[measured]` · ghi chú gốc: *Những cái cớ*) -> `voice/locked-2026-12-27/NGUOI_DAN/T216.005_NGUOI_DAN_a72f4d777535.wav`
@@ -2798,9 +2798,9 @@ Huyền giật mình. Cô lúng túng. Muốn đáp ngay mà không đáp ngay �
 [icy] Huyền không trả lời được à? Để anh nói hộ nhé. Hạnh phúc của một người đàn bà văn minh là có một người chồng có tiền của. Có danh giá. Yêu chiều mình hết sức. [clipped] Để rồi cho chồng mọc sừng.
 ```
 
-**`T229`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[hushed]` · ghi chú gốc: *Lạnh giá*) -> `voice/locked-2026-12-27/NGUOI_DAN/T229_NGUOI_DAN_6c29f06f02c8.wav`
+**`T229`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *Lạnh giá*) -> `voice/locked-2026-12-27/NGUOI_DAN/T229_NGUOI_DAN_6c29f06f02c8.wav`
 ```text
-[hushed] Huyền lạnh giá cả người. Cô cúi mặt xuống. Y như thú tội. Nhà hôm ấy vắng. Người hầu đã bị Kim sai đi hết. Không còn ai để cô cầu cứu.
+[low tone] Huyền lạnh giá cả người. Cô cúi mặt xuống. Y như thú tội. Nhà hôm ấy vắng. Người hầu đã bị Kim sai đi hết. Không còn ai để cô cầu cứu.
 ```
 
 **`T229.01`** (`KIM` · nghỉ 0,55 s · `[low, threatening] → [clipped]` · ghi chú gốc: *Kết tội*) -> `voice/locked-2026-12-27/KIM/T229.01_KIM_8e06efa53013.wav`
@@ -2858,9 +2858,9 @@ Huyền hiểu rằng chối cãi lúc này chỉ khiến mọi chuyện tồi t
 [icy] Được lắm. Biết điều lắm. Thế nào, ly dị nhé? Để tao dắt mày về nhà. Cho bố mẹ mày nghe những chuyện đê nhục của mày. Rồi dắt mày đến tòa. Cho mày nhận tội trước mặt quan tòa. [low, threatening] Rồi mày muốn lấy đứa nào thì lấy. Đi theo thằng nào thì theo.
 ```
 
-**`T237.005`** (`HUYỀN` · nghỉ 0,55 s · `[hushed]` · ghi chú gốc: *Không ly dị*) -> `voice/locked-2026-12-27/HUYEN/T237.005_HUYEN_1e6840e2a1c2.wav`
+**`T237.005`** (`HUYỀN` · nghỉ 0,55 s · `[low tone]` · ghi chú gốc: *Không ly dị*) -> `voice/locked-2026-12-27/HUYEN/T237.005_HUYEN_1e6840e2a1c2.wav`
 ```text
-[hushed] Không… không ly dị.
+[low tone] Không… không ly dị.
 ```
 
 **`T237.01`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú gốc: *Sợ bố mẹ nhục*) -> `voice/locked-2026-12-27/NGUOI_DAN/T237.01_NGUOI_DAN_2b7af2ccfa46.wav`
@@ -3513,9 +3513,9 @@ Trước kia, Huyền có thể ngồi hàng giờ nghĩ xem Tân yêu mình th�
 Mai lấy tiền nào trả khách sạn? Bụng đói có cái tài rất lạ. Nó khiến những chuyện từng tưởng lớn bằng trời bỗng bé lại.
 ```
 
-**`T248.02d`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[hushed]` · ghi chú gốc: *Hai bữa nữa*) -> `voice/locked-2026-12-27/NGUOI_DAN/T248.02d_NGUOI_DAN_1a1675b82ca2.wav`
+**`T248.02d`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[low tone]` · ghi chú gốc: *Hai bữa nữa*) -> `voice/locked-2026-12-27/NGUOI_DAN/T248.02d_NGUOI_DAN_1a1675b82ca2.wav`
 ```text
-[hushed] Ông chủ khách sạn bắt đầu nhìn cô khác trước. Bọn bồi cũng xì xào. Một người đàn bà trẻ, ở trọ một mình, ngày ngày đi tìm đàn ông, lại sắp hết tiền.
+[low tone] Ông chủ khách sạn bắt đầu nhìn cô khác trước. Bọn bồi cũng xì xào. Một người đàn bà trẻ, ở trọ một mình, ngày ngày đi tìm đàn ông, lại sắp hết tiền.
 ```
 
 **`T248.02e`** (`NGƯỜI DẪN` · nghỉ 0,85 s · ghi chú gốc: *Hai bữa nữa*) -> `voice/locked-2026-12-27/NGUOI_DAN/T248.02e_NGUOI_DAN_65a7b3e0e956.wav`
@@ -3843,9 +3843,9 @@ Người đàn bà từng muốn làm lại cuộc đời. Cuối cùng vẫn ch
 [measured] Nhưng khoan đã. Đó mới chỉ là những dòng cuối cùng trong cuốn nhật ký ấy, cuốn Huyền gọi là quyển vở. [softly] Tiếng phố Hà Nội của những năm tháng ấy dường như lùi xa.
 ```
 
-**`T260.33`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[hushed]` · ghi chú gốc: *Trở lại căn phòng*) -> `voice/locked-2026-12-27/NGUOI_DAN/T260.33_NGUOI_DAN_3b9b63b19209.wav`
+**`T260.33`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[low tone]` · ghi chú gốc: *Trở lại căn phòng*) -> `voice/locked-2026-12-27/NGUOI_DAN/T260.33_NGUOI_DAN_3b9b63b19209.wav`
 ```text
-[hushed] Thay vào đó là căn phòng nhỏ dưới ánh đèn dầu héo hắt, hai chai bia đã cạn và quyển vở nằm bên gối. Người đàn bà mà chúng ta vừa theo chân qua bao nhiêu biến cố. Giờ đang ngồi ngay trước mặt người kể chuyện.
+[low tone] Thay vào đó là căn phòng nhỏ dưới ánh đèn dầu héo hắt, hai chai bia đã cạn và quyển vở nằm bên gối. Người đàn bà mà chúng ta vừa theo chân qua bao nhiêu biến cố. Giờ đang ngồi ngay trước mặt người kể chuyện.
 ```
 
 **`T260.34`** (`NGƯỜI DẪN` · nghỉ 1,20 s · `[low, steady]` · ghi chú gốc: *Trở lại căn phòng*) -> `voice/locked-2026-12-27/NGUOI_DAN/T260.34_NGUOI_DAN_addfa39c3622.wav`
@@ -3863,9 +3863,9 @@ Người đàn bà từng muốn làm lại cuộc đời. Cuối cùng vẫn ch
 - **Diễn xuất:** Thấp, gần, chậm; đối xứng ấm/lạnh với `SC-01`. *(Cấm lặp: CẤM tag cười/mỉa; không diễn Huyền suy sụp hay van xin.)*
 - **Âm thanh / nhịp cảnh:** Đêm tĩnh, đèn đỏ xa rất nhỏ, giấy vở lật khẽ.
 
-**`T300.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[hushed]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T300.901_NGUOI_DAN_dcd2498ed66f.wav`
+**`T300.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T300.901_NGUOI_DAN_dcd2498ed66f.wav`
 ```text
-[hushed] Đêm đã khuya. Chúng tôi lại ở trong căn phòng đèn đỏ ở Hà Nội, quyển vở nằm bên gối Huyền.
+[low tone] Đêm đã khuya. Chúng tôi lại ở trong căn phòng đèn đỏ ở Hà Nội, quyển vở nằm bên gối Huyền.
 ```
 
 **`T300`** (`NGƯỜI DẪN` · nghỉ 0,75 s · `[tired, flat]` · ghi chú gốc: *Hết chuyện*) -> `voice/locked-2026-12-27/NGUOI_DAN/T300_NGUOI_DAN_4eec0deca040.wav`
@@ -4013,9 +4013,9 @@ Vậy nhờ anh sửa đổi, thêm bớt, xếp đặt sao cho thành ra nghe �
 [low, steady] Điều ấy, em không phải dặn. Vả cũng không phải sửa mấy tí.
 ```
 
-**`T327.01`** (`NGƯỜI DẪN` · nghỉ 1,20 s · `[hushed]` · ghi chú gốc: *Quý im lặng*) -> `voice/locked-2026-12-27/NGUOI_DAN/T327.01_NGUOI_DAN_9ddad2c42f33.wav`
+**`T327.01`** (`NGƯỜI DẪN` · nghỉ 1,20 s · `[low tone]` · ghi chú gốc: *Quý im lặng*) -> `voice/locked-2026-12-27/NGUOI_DAN/T327.01_NGUOI_DAN_9ddad2c42f33.wav`
 ```text
-[hushed] Quý im lặng nhìn quyển vở. Hắn không nói gì. Nhưng gương mặt hắn… đã khác lúc đầu đêm.
+[low tone] Quý im lặng nhìn quyển vở. Hắn không nói gì. Nhưng gương mặt hắn… đã khác lúc đầu đêm.
 ```
 
 ### `SC-18` — Quý bạc · `T332.901–T335.02` [NO-HUMOR ZONE]
@@ -4028,9 +4028,9 @@ Vậy nhờ anh sửa đổi, thêm bớt, xếp đặt sao cho thành ra nghe �
 - **Diễn xuất:** Điềm tĩnh, hơi xa, đóng gọn tuyến Nàng Thơ. *(Cấm lặp: CẤM tag cười/mỉa Quý ở đây — bookend chiếc mũ cần sự nghiêm tĩnh cay đắng.)*
 - **Âm thanh / nhịp cảnh:** Room tone đêm, tiếng mũ phủi bụi rất khẽ.
 
-**`T332.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[hushed]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T332.901_NGUOI_DAN_f1a15a972cc0.wav`
+**`T332.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T332.901_NGUOI_DAN_f1a15a972cc0.wav`
 ```text
-[hushed] Huyền xuống nhà dưới, sai pha nước. Trong phòng chỉ còn Quý và tôi.
+[low tone] Huyền xuống nhà dưới, sai pha nước. Trong phòng chỉ còn Quý và tôi.
 ```
 
 **`T332`** (`NGƯỜI DẪN` · nghỉ 0,75 s · `[quietly]` · ghi chú gốc: *Đêm ấy*) -> `voice/locked-2026-12-27/NGUOI_DAN/T332_NGUOI_DAN_3c29e0656669.wav`
@@ -4138,39 +4138,39 @@ Cam tâm làm ra như ngu dốt. Và do thế di hại cho kẻ biết bao nhiê
 [gentle, reflective] Liệu biết hết quá khứ của một người, có đồng nghĩa với việc đã hiểu hết con người họ?
 ```
 
-**`T343.10`** (`CHỦ KÊNH` · nghỉ 1,20 s · `[gentle, close] → [thoughtful]` · ghi chú gốc: *Chuyện thật của tôi*) -> `voice/locked-2026-12-27/CHU_KENH/T343.10_CHU_KENH_a1a1aceb95fb.wav`
+**`T343.10`** (`CHỦ KÊNH` · nghỉ 1,20 s · `[warmly]` · ghi chú gốc: *Chuyện thật của tôi* · `stab=0.54`) -> `voice/locked-2026-12-27/CHU_KENH/T343.10_CHU_KENH_a1a1aceb95fb.wav`
 ```text
-[gentle, close] Đến đây, tôi muốn nói một chuyện riêng. Chuyện thật của tôi, không phải chuyện trong sách. [thoughtful] Tôi từng yêu một người phụ nữ rất giống Huyền.
+[warmly] Đến đây, tôi muốn nói một chuyện riêng. Chuyện thật của tôi, không phải chuyện trong sách. Tôi từng yêu một người phụ nữ rất giống Huyền.
 ```
 
-**`T343.11`** (`CHỦ KÊNH` · nghỉ 1,20 s · `[calm, conversational] → [thoughtful]` · ghi chú gốc: *Chuyện thật của tôi* — neo tránh giọng hùng hồn tự phát theo tai owner `2026-12-29`) -> `voice/locked-2026-12-27/CHU_KENH/T343.11_CHU_KENH_e5b32920b0a2.wav`
+**`T343.11`** (`CHỦ KÊNH` · nghỉ 1,20 s · `[conversational]` · ghi chú gốc: *Chuyện thật của tôi* · `stab=0.54` · phonetic TTS `Gan lỳ` → sub `Gan lì`) -> `voice/locked-2026-12-27/CHU_KENH/T343.11_CHU_KENH_e5b32920b0a2.wav`
 ```text
-[calm, conversational] Gan lì, bướng bỉnh, đã muốn điều gì thì dám lao theo đến cùng. [thoughtful] Quá khứ của cô ấy cũng đầy bóng tối. Có những chuyện cô ấy từng làm.
+[conversational] Gan lỳ, bướng bỉnh, đã muốn điều gì thì dám lao theo đến cùng. Quá khứ của cô ấy cũng đầy bóng tối. Có những chuyện cô ấy từng làm.
 ```
 
-**`T343.12`** (`CHỦ KÊNH` · nghỉ 1,20 s · `[conversational] → [confident]` · ghi chú gốc: *Chuyện thật của tôi*) -> `voice/locked-2026-12-27/CHU_KENH/T343.12_CHU_KENH_4314d85cce03.wav`
+**`T343.12`** (`CHỦ KÊNH` · nghỉ 1,20 s · `[conversational]` · ghi chú gốc: *Chuyện thật của tôi* · `stab=0.54`) -> `voice/locked-2026-12-27/CHU_KENH/T343.12_CHU_KENH_4314d85cce03.wav`
 ```text
-[conversational] Nói thẳng ra, đủ sức thách thức cả tam quan của đại chúng. Nhưng quý vị biết điều thú vị nhất là gì không? [confident] Người phụ nữ ấy bây giờ thực sự là một chiến tướng.
+[conversational] Nói thẳng ra, đủ sức thách thức cả tam quan của đại chúng. Nhưng quý vị biết điều thú vị nhất là gì không? Người phụ nữ ấy bây giờ thực sự là một chiến tướng.
 ```
 
-**`T343.13`** (`CHỦ KÊNH` · nghỉ 1,20 s · `[warmly] → [low, steady]` · ghi chú gốc: *Chuyện thật của tôi*) -> `voice/locked-2026-12-27/CHU_KENH/T343.13_CHU_KENH_2fe49febebc1.wav`
+**`T343.13`** (`CHỦ KÊNH` · nghỉ 1,20 s · `[warmly]` · ghi chú gốc: *Chuyện thật của tôi* · `stab=0.54`) -> `voice/locked-2026-12-27/CHU_KENH/T343.13_CHU_KENH_2fe49febebc1.wav`
 ```text
-[warmly] Đánh Đông dẹp Tây, chẳng phải nói quá. Vậy nên khi nhìn Huyền, tôi không chỉ thấy một người đàn bà ngoại tình rồi sa ngã. [low, steady] Tôi thấy một thứ bản lĩnh rất dữ.
+[warmly] Đánh Đông dẹp Tây, chẳng phải nói quá. Vậy nên khi nhìn Huyền, tôi không chỉ thấy một người đàn bà ngoại tình rồi sa ngã. Tôi thấy một thứ bản lĩnh rất gai góc.
 ```
 
-**`T343.14`** (`CHỦ KÊNH` · nghỉ 1,20 s · `[gentle, close] → [thoughtful]` · ghi chú gốc: *Chuyện thật của tôi*) -> `voice/locked-2026-12-27/CHU_KENH/T343.14_CHU_KENH_34a9e30aabb7.wav`
+**`T343.14`** (`CHỦ KÊNH` · nghỉ 1,20 s · `[thoughtful]` · ghi chú gốc: *Chuyện thật của tôi* · `stab=0.54`) -> `voice/locked-2026-12-27/CHU_KENH/T343.14_CHU_KENH_34a9e30aabb7.wav`
 ```text
-[gentle, close] Nhưng sinh nhầm thời, gặp nhầm người. Rồi bị chính những lựa chọn của mình đẩy vào đường cùng. [thoughtful] Nếu đặt Huyền vào thời nay, cho cô ấy thêm cơ hội và chút may mắn.
+[thoughtful] Nhưng sinh nhầm thời, gặp nhầm người. Rồi bị chính những lựa chọn của mình đẩy vào đường cùng. Nếu đặt Huyền vào thời nay, cho cô ấy thêm cơ hội và chút may mắn.
 ```
 
-**`T343.15`** (`CHỦ KÊNH` · nghỉ 1,20 s · `[gentle, reflective]` · ghi chú gốc: *Chuyện thật của tôi* — đổi từ `[softly]` đầu câu theo tai owner `2026-12-29`) -> `voice/locked-2026-12-27/CHU_KENH/T343.15_CHU_KENH_98462ca8866e.wav`
+**`T343.15`** (`CHỦ KÊNH` · nghỉ 1,20 s · `[thoughtful]` · ghi chú gốc: *Chuyện thật của tôi* · `stab=0.54`) -> `voice/locked-2026-12-27/CHU_KENH/T343.15_CHU_KENH_98462ca8866e.wav`
 ```text
-[gentle, reflective] Biết đâu câu chuyện đã khác… Có những con người, nếu chỉ nhìn vào quá khứ của họ… ta sẽ chẳng bao giờ hình dung nổi họ có thể đi xa đến đâu.
+[thoughtful] Biết đâu câu chuyện đã khác… Có những con người, nếu chỉ nhìn vào quá khứ của họ… ta sẽ chẳng bao giờ hình dung nổi họ có thể đi xa đến đâu.
 ```
 
-**`T343.15.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[hushed]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T343.15.901_NGUOI_DAN_f1a6bfac9002.wav`
+**`T343.15.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T343.15.901_NGUOI_DAN_f1a6bfac9002.wav`
 ```text
-[hushed] Hình ảnh ấy tan đi. Chúng tôi vẫn ở Hà Nội, trong căn phòng nhỏ ấy.
+[low tone] Hình ảnh ấy tan đi. Chúng tôi vẫn ở Hà Nội, trong căn phòng nhỏ ấy.
 ```
 
 ### `SC-20` — Bình minh · `T346–T348.01`
@@ -4279,9 +4279,9 @@ Một hành động của Kim? Hay một lời hứa của Tân? Và nếu ngoà
 | 6 | `T079` | LƯU | `[quietly, trembling]` · `stab=0.38` | Thay `[sad]` bằng kìm run + `quietly, trembling` |
 | 7 | `T098` | NGÂN | `[excited]` · `stab=0.41` | `curiosity/energy` + vai `NGÂN` |
 | 8 | `T099` | GIÁO SƯ KHIÊU VŨ | `[smooth]` → `[mischievously]` · `stab=0.49` | Vai phụ bóng bẩy + `smooth` + `ăng-tre-nê` |
-| 9 | `T128` | NGƯỜI DẪN | `[softly]` → `[tender]` → `[hushed]` · **`stab=0.36` vs `0.42` A/B** | **Cận mic đỉnh `SC-07`** + kiểm cực `stability` thấp (`F-11`) + `atempo` |
-| 10 | `T129` | NGƯỜI DẪN | `[hushed]` → `[softly]` → `[quietly]` · `stab=0.38` | **Neo *"Nửa trang trắng… không một chữ."*** + `quietly` + STT sạch |
-| 11 | `T149` | MẸ HUYỀN | `[hushed]` · `stab=0.38` | `[NO-HUMOR ZONE]` `SC-08`, thay `[sad]` 5 từ bằng thì thầm |
+| 9 | `T128` | NGƯỜI DẪN | `[softly]` → `[tender]` → `[low tone]` · **`stab=0.36` vs `0.42` A/B** | **Cận mic đỉnh `SC-07`** + kiểm cực `stability` thấp (`F-11`) + `atempo` |
+| 10 | `T129` | NGƯỜI DẪN | `[low tone]` → `[softly]` → `[quietly]` · `stab=0.38` | **Neo *"Nửa trang trắng… không một chữ."*** + `quietly` + STT sạch |
+| 11 | `T149` | MẸ HUYỀN | `[low tone]` · `stab=0.38` | `[NO-HUMOR ZONE]` `SC-08`, thay `[sad]` 5 từ bằng thì thầm |
 | 12 | `T236` | HUYỀN | `[quietly, weary]` · `stab=0.38` | `[NO-HUMOR ZONE]` `SC-12`, thay `[sad]` quỳ xin + `quietly, weary` |
 | 13 | `T343.10` | CHỦ KÊNH | `[gentle, close]` → `[thoughtful]` · `stab=0.42` | Vai `CHỦ KÊNH` (`Hoàng Anh 3` / `QBan3PftbJbxr3R3nEOR`) + `gentle, close` |
 | 14 | `T348.02` | NGƯỜI DẪN | `[measured]` · **`stab=0.68` vs `0.55` A/B** | Đọc credit cuối + kiểm cực `stability` cao (`F-11`) |
@@ -4304,10 +4304,10 @@ Một hành động của Kim? Hay một lời hứa của Tân? Và nếu ngoà
 | 27 | `T004.01` | NGƯỜI DẪN | `[steady]` · `stab=0.48` | Tag mới `steady` (câu hook nền `SC-01`) |
 | 28 | `T242` | NGƯỜI DẪN | `[tired, flat]` · `stab=0.54` | Tag mới `tired, flat` (mệt mỏi xó bếp) |
 | 29 | `T132.01` | NGƯỜI DẪN | `[urgent]` · `stab=0.40` | Tag mới `urgent` (tin cưới ập tới) |
-| 30 | `T109.02` | NGƯỜI DẪN | `[hushed]` · `stab=0.42` | Hạ từ `[whisper]` xuống `[hushed]` (tai owner `2026-12-29` — giữ thanh điệu Việt tự nhiên) |
+| 30 | `T109.02` | NGƯỜI DẪN | `[low tone]` · `stab=0.42` | Hạ từ `[whisper]` xuống `[low tone]` (tai owner `2026-12-29` — giữ thanh điệu Việt tự nhiên) |
 | 31 | `T024.04` | NGƯỜI DẪN | `[wryly]` · `stab=0.48` | Tag mới `wryly` (mỉa chua nhẹ) |
 | 32 | `T302` | HUYỀN | `[calm, weary]` · `stab=0.40` | Tag mới `calm, weary` (Huyền mệt nhẹ nhõm cuối phim) |
-| 33 | `T001.01.01` | NGƯỜI DẪN | `[hushed]` · `stab=0.48` | Kiểm `SC-01` hook mới |
+| 33 | `T001.01.01` | NGƯỜI DẪN | `[low tone]` · `stab=0.48` | Kiểm `SC-01` hook mới |
 
 - **Kiểm thêm phát âm & liền mạch:** `T009.027–T009.030` (nối không stitching trên `vibi.pro`), `T230.005` (`Pôn Be`), `T231` (`Mô-rít Lông`). **Chưa tốn credit cho tới khi Owner duyệt.**
 - **Chi phí ước tính:** bộ **`33` take `Scratch A/B`** = **`3,873` ký tự** (`3,750` ký tự trên `31/33` dòng có con trỏ `gen_elevenlabs_tts.py` dry-run + `123` ký tự của `2` dòng hook chưa gắn file `T001.01.01` & `T004.01`); `5` câu hook `SC-01` = `390` ký tự; full batch `785` câu tham chiếu ≈ `101,289` ký tự (`§5.0`). *(Thêm `2` biến thể A/B `T128` `stab=0.42` và `T348.02` `stab=0.55` nếu test cả cặp cực trị.)*
@@ -4325,7 +4325,7 @@ Một hành động của Kim? Hay một lời hứa của Tân? Và nếu ngoà
 - **`1` câu chưa gắn tag khớp `100%` nguyên văn + cùng `Voice ID` với `locked-2026-12-24` (`T194`, `TÂN`, `42` ký tự):** khuyến nghị gen mới luôn để đồng bộ model `vibi.pro` `eleven_v4` (`785/785` câu).
 
 - **Đợt sửa hook `SC-01` (`2026-12-28` — `5` câu cần gen lại, `390` ký tự, chờ Owner duyệt):** `T001.01.01` (`62`), `T001.01.02` (`65`), `T002` (`101`), `T002.01` (`100`), `T004.01` (`62`). Đã bỏ `1` câu dẫn thừa cũ trước `T003` và đổi nghỉ `T003` (`QUÝ`: `0,45 → 0,60 s`, giữ nguyên `T003_QUY_7fa242ea3fbf.wav`). **Đã gỡ khỏi `05`/`05b` `4` câu meta cuối `SC-01`** (`508` ký tự TTS, `3.20 s` nghỉ; `4` file WAV tương ứng trong `voice/locked-2026-12-27/` nay không dùng, **chưa xóa**, chờ Owner duyệt dọn). Giữ nghỉ `T012` tại `1,40 s` và lưu ý timeline không cộng dồn với `[HÌNH/ÂM 4 s]` cuối `SC-01` + `[HÌNH/ÂM 4 s]` đầu `SC-02`. **Không kế thừa `PASS` cũ** cho `5` câu sửa và kiểm nghe liền mạch với câu kế cận (`T001.01`, `T003`, `T004`, `T005`).
-- **Bản tái đạo diễn `2026-12-29` (`Re-render` tracker — chưa gen, chưa tốn credit):** so với `HEAD`, có **`535/785` dòng `T`** thay đổi chỉ đạo diễn xuất (`[tag]` hoặc dấu `…`/`—`), **0 thay đổi từ vựng**. Gồm `5` câu hook `SC-01` chưa có WAV mới (`T001.01.01`, `T001.01.02`, `T002`, `T002.01`, `T004.01`, `390` ký tự), các câu đỉnh mới chỉnh như **`T001`** (khung trích lời Huyền), **`T009.04`** (mượt tag `<12` từ), **`T128`–`T129`** (`[softly]`/`[hushed]`/`[tender]` + nhịp thở `…`), **`T149`** (`[hushed]` thay `[sad]`), **`T241.05.05`/`T249.01`/`T332.03`** (gắn cờ trích lời trực/gián tiếp), **`T236`** (`[quietly, weary]` thay `[sad]`), **`T250.03`** (`[quietly]` + `[hollow]` thay `[sad]`), cùng các chuỗi kịch tính đã neo lại cho `vibi.pro`. **Không kế thừa `PASS` cũ** cho mọi dòng sửa; khuyến nghị chỉ gen `Scratch A/B` trước (`§5b`) rồi Owner quyết phạm vi gen lại.
+- **Bản tái đạo diễn `2026-12-29` (`Re-render` tracker — chưa gen, chưa tốn credit):** so với `HEAD`, có **`535/785` dòng `T`** thay đổi chỉ đạo diễn xuất (`[tag]` hoặc dấu `…`/`—`), **0 thay đổi từ vựng**. Gồm `5` câu hook `SC-01` chưa có WAV mới (`T001.01.01`, `T001.01.02`, `T002`, `T002.01`, `T004.01`, `390` ký tự), các câu đỉnh mới chỉnh như **`T001`** (khung trích lời Huyền), **`T009.04`** (mượt tag `<12` từ), **`T128`–`T129`** (`[softly]`/`[low tone]`/`[tender]` + nhịp thở `…`), **`T149`** (`[low tone]` thay `[sad]`), **`T241.05.05`/`T249.01`/`T332.03`** (gắn cờ trích lời trực/gián tiếp), **`T236`** (`[quietly, weary]` thay `[sad]`), **`T250.03`** (`[quietly]` + `[hollow]` thay `[sad]`), cùng các chuỗi kịch tính đã neo lại cho `vibi.pro`. **Không kế thừa `PASS` cũ** cho mọi dòng sửa; khuyến nghị chỉ gen `Scratch A/B` trước (`§5b`) rồi Owner quyết phạm vi gen lại.
 - **⚠️ Kiểm tra file WAV trên đĩa (`voice/locked-2026-12-27/`):** `780/780` con trỏ trong `§4` tồn tại thật (`0` thiếu); tổng trên đĩa có `790` file → **`10` WAV không còn tham chiếu** (gồm **`5` câu cũ đã xóa khỏi kịch bản chờ Owner dọn**: `T002.02`, `T012.005`, `T012.006`, `T012.007`, `T012.01`, và `5` bản hook cũ chờ ghi đè: `T001.01.01`, `T001.01.02`, `T002`, `T002.01`, `T004.01`).
 - **⚠️ Lệch từ vựng có sẵn giữa `05_SCRIPT.md` (uncommitted) và `05b` (giữ nguyên WAV khóa cũ):** `2` câu `T048` (`SC-04`: `05` ghi *"cha thứ hai của em"*, `05b` giữ *"cha em thứ hai"*) và `T083.07` (`SC-05`: `05` ghi *"Và đến đây"*, `05b` giữ *"Nói thật, đến đây"*). Chưa tự ý sửa từ trong `05b` để không lệch bản thu đã khóa — chờ Owner chốt đồng bộ.
 
@@ -4334,7 +4334,7 @@ Một hành động của Kim? Hay một lời hứa của Tân? Và nếu ngoà
 | :--- | ---: | ---: | ---: | :--- |
 | `[quietly]` | 68 | 68 | 9.1% | *(Mới — phủ `§5b` Scratch A/B)* |
 | `[dryly]` | 61 | 61 | 8.2% | *(AMN-16 verified)* |
-| `[hushed]` | 49 | 49 | 6.6% | *(Mới — phủ `§5b` Scratch A/B)* |
+| `[low tone]` | 49 | 49 | 6.6% | *(Mới — phủ `§5b` Scratch A/B)* |
 | `[low, steady]` | 45 | 45 | 6.0% | *(Mới — phủ `§5b` Scratch A/B)* |
 | `[thoughtful]` | 45 | 45 | 6.0% | *(AMN-16 verified)* |
 | `[flatly]` | 45 | 45 | 6.0% | *(Mới — phủ `§5b` Scratch A/B)* |
@@ -4369,7 +4369,7 @@ Một hành động của Kim? Hay một lời hứa của Tân? Và nếu ngoà
 | `[quietly, trembling]` | 4 | 4 | 0.5% | *(Mới — phủ `§5b` Scratch A/B)* |
 | `[flustered]` | 3 | 3 | 0.4% | *(Mới — phủ `§5b` Scratch A/B)* |
 | `[confused]` | 3 | 3 | 0.4% | *(AMN-16 verified)* |
-| `[hushed]` *(đã gộp `3` câu từ `[whisper]`)* | 52 | 47 | 7.0% | *(Mới — thay `[whisper]` mất tự nhiên tiếng Việt)* |
+| `[low tone]` *(đã gộp `3` câu từ `[whisper]`)* | 52 | 47 | 7.0% | *(Mới — thay `[whisper]` mất tự nhiên tiếng Việt)* |
 | `[calm, weary]` | 3 | 3 | 0.4% | *(Mới — phủ `§5b` Scratch A/B)* |
 | `[excited]` | 2 | 2 | 0.3% | *(AMN-16 verified)* |
 | `[urgent]` | 2 | 2 | 0.3% | *(Mới — phủ `§5b` Scratch A/B)* |
