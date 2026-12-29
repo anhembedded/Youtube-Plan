@@ -23,21 +23,14 @@ import sys
 import unicodedata
 from collections import Counter
 
-# Project/Owner editorial bans for standalone documentary narration cues (NOT ElevenLabs engine limits).
-# Compound cues (e.g. "[calm, measured]") should avoid banned standalone names; exact-match only.
-BANNED_TAGS = [
-    "inhales deeply",
-    "sighs",
-    "annoyed",
-    "serious",
-    "firmly",
-    "quietly",
-    "whisper",
-    "whispers",
-    "whispering",
-    "softly",
-    "hushed",
-]
+# Legacy standalone documentary BANNED_TAGS retired by Owner (2026-12-29).
+# ElevenLabs `eleven_v4` natively supports acting cues such as [softly], [quietly],
+# [whisper], [sighs], [hushed], mid-line multi-tag shifts, and compound tags.
+# Real engine/production guardrails remain enforced in check_voice_acting.py &
+# gen_elevenlabs_tts.py: no SSML <break>, no baked [pause]/[nghỉ], no SFX tags,
+# and no inline IPA in Vietnamese TTS. Pass explicit tags to strip_tags() or use
+# --allow=... when a specific episode wants a custom allowlist.
+BANNED_TAGS: list[str] = []
 
 ANY_TAG_RE = re.compile(r"[ \t]*\[\s*([^\]\n]+?)\s*\][ \t]*")
 

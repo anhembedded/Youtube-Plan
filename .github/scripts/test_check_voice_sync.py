@@ -102,10 +102,10 @@ class TestVoiceSync(unittest.TestCase):
         self.assertEqual(stats["sec4_count"], 2)
         self.assertEqual(stats["tagged_lines"], 1)
 
-    def test_single_stream_catches_banned_tag_and_allowlist(self):
-        bad = VALID_SINGLE_05B.replace("[dryly]", "[whispers]")
-        errs, _ = validate_voice_sync(bad, allow=["dryly", "whispers"])
-        self.assertTrue(any("banned tag" in e for e in errs), errs)
+    def test_single_stream_allows_acting_cues_and_checks_allowlist(self):
+        with_whisper = VALID_SINGLE_05B.replace("[dryly]", "[whispers]")
+        errs, _ = validate_voice_sync(with_whisper, allow=["dryly", "whispers"])
+        self.assertEqual(errs, [], errs)
 
         bad_allow = VALID_SINGLE_05B.replace("[dryly]", "[excited]")
         errs2, _ = validate_voice_sync(bad_allow, allow=["dryly"])
@@ -133,10 +133,10 @@ class TestVoiceSync(unittest.TestCase):
         self.assertEqual(stats["mode"], "DUAL_PROFILE")
         self.assertEqual(stats["tagged_lines"], 1)
 
-    def test_catches_banned_tag_in_4b(self):
-        bad = VALID_DUAL_05B.replace("[dryly]", "[whispers]")
-        errs, _ = validate_voice_sync(bad, allow=["dryly", "whispers"], require_expressive=True)
-        self.assertTrue(any("banned tag" in e for e in errs), errs)
+    def test_allows_literary_acting_tag_in_4b(self):
+        with_whisper = VALID_DUAL_05B.replace("[dryly]", "[whispers]")
+        errs, _ = validate_voice_sync(with_whisper, allow=["dryly", "whispers"], require_expressive=True)
+        self.assertEqual(errs, [], errs)
 
     def test_catches_unapproved_tag_outside_allowlist(self):
         bad = VALID_DUAL_05B.replace("[dryly]", "[laughing_out_loud]")

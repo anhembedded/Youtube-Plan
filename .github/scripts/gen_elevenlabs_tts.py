@@ -376,7 +376,8 @@ def main() -> int:
     ap.add_argument("--lang", default="vi", help="ISO language code (default: vi)")
     ap.add_argument("--model", default="eleven_v4", help="ElevenLabs model_id (default: eleven_v4)")
     ap.add_argument("--output-format", default="mp3_44100_192", help="API output format (default: mp3_44100_192)")
-    ap.add_argument("--stability", type=float, default=0.42, help="voice_settings.stability (default: 0.42)")
+    ap.add_argument("--stability", type=float, default=0.42, help="Default voice_settings.stability (default: 0.42; overridden by --stability-map)")
+    ap.add_argument("--stability-map", help="Optional JSON file mapping T-ID or scene/unit key (e.g. 'SC-07') -> stability float [0.0, 1.0]")
     ap.add_argument("--similarity-boost", type=float, default=0.78, help="voice_settings.similarity_boost (default: 0.78)")
     ap.add_argument("--stitch-scope", choices=("speaker", "unit"), default="speaker", help="Context stitching scope")
     ap.add_argument("--ids", help="Comma-separated subset of T-IDs (e.g. T001,T002)")
@@ -450,10 +451,29 @@ def main() -> int:
     beat_totals: dict[str, float] = {}
     req_history: dict[tuple[str, str], list[str]] = {}
 
+    stability_map: dict[str, float] = {}
+    if args.stability_map:
+        raw_smap = json.loads(Path(args.stability_map).read_text(encoding="utf-8"))
+        for k, v in raw_smap.items():
+            fv = float(v)
+            if not (0.0 <= fv <= 1.0):
+                raise SystemExit(f"Invalid stability value for {k!r}: {v} (must be in [0.0, 1.0])")
+            stability_map[str(k).strip().upper()] = fv
+
+    def _line_stability(item: dict) -> float:
+        tid_k = item["tid"].strip().upper()
+        unit_k = item["unit"].strip().upper()
+        if tid_k in stability_map:
+            return stability_map[tid_k]
+        if unit_k in stability_map:
+            return stability_map[unit_k]
+        return args.stability
+
     for it in targets:
         dest = out_dir / Path(it["file"]).name
         vid = resolve_voice_id(it["speaker"], args.voice_id, voice_map)
         assert vid is not None
+        line_stab = _line_stability(it)
         if dest.exists() and not args.force:
             print(f"SKIP {it['tid']} -> {dest.name} (exists; pass --force to overwrite)", flush=True)
             dur = probe_duration(dest)
@@ -471,7 +491,7 @@ def main() -> int:
                 model_id=args.model,
                 text=it["payload"],
                 lang=args.lang,
-                stability=args.stability,
+                stability=line_stab,
                 similarity_boost=args.similarity_boost,
             )
         else:
@@ -482,7 +502,7 @@ def main() -> int:
                 output_format=args.output_format,
                 text=it["payload"],
                 lang=args.lang,
-                stability=args.stability,
+                stability=line_stab,
                 similarity_boost=args.similarity_boost,
                 previous_text=it["previous_text"],
                 next_text=it["next_text"],
@@ -502,6 +522,7 @@ def main() -> int:
             "unit": it["unit"],
             "speaker": it["speaker"],
             "voice_id": vid,
+            "stability": line_stab,
             "file": dest.name,
             "bytes": written_bytes,
             "chars": len(it["payload"]),

@@ -391,7 +391,7 @@
 - **T047 · LƯU · [Khó chịu, cố giữ lễ] · nghỉ 0,45 s**
   > Cô đi chơi khuya thế này, người ta lại nói ra nói vào.
 - **T048 · HUYỀN · [Kiêu, đáp trả] · nghỉ 0,45 s**
-  > Người ta nói quen rồi anh. Anh ở nhà em, hay anh định làm cha em thứ hai?
+  > Người ta nói quen rồi anh. Anh ở nhà em, hay anh định làm cha thứ hai của em?
 - **T048.901 · NGƯỜI DẪN · [CH-9 tả cảnh] · nghỉ 0,65 s**
   > Lưu sững lại, cúi xuống ôm sách. Hắn rút vào phòng, khép cửa.
 
@@ -508,7 +508,7 @@
 - **T083.06 · NGƯỜI DẪN · [Trầm, gợi] · nghỉ 0,85 s**
   > Có lẽ vì điều cụ muốn mổ xẻ không phải một chuyện tình đẹp, mà là những gì xảy ra khi tình yêu đụng phải luân lý và hoàn cảnh. Dù vậy, nói thật, tôi vẫn muốn được thấy thêm một chút quá trình ấy.
 - **T083.07 · NGƯỜI DẪN · [Tỉnh bơ, bất ngờ] · nghỉ 0,55 s**
-  > Nói thật, đến đây tôi cũng hơi bất ngờ.
+  > Và đến đây tôi cũng hơi bất ngờ.
 - **T083.08 · NGƯỜI DẪN · [Trò chuyện với khán giả] · nghỉ 0,55 s**
   > Từ đầu cứ tưởng Lưu là kiểu thanh niên nghiêm túc, sách vở đầy mình, nói chuyện đâu ra đấy.
 - **T083.09 · NGƯỜI DẪN · [Deadpan, hài] · nghỉ 0,55 s**
@@ -713,9 +713,9 @@
 - **T127 · NGƯỜI DẪN · [Ẩn dụ, chậm] · nghỉ 0,65 s**
   > Ánh trăng vẫn trải dài giữa hai chiếc ghế, nhưng Huyền bước qua vệt sáng ấy. Bước qua cái tên anh em họ, qua lời dặn con gái phải ngoan, qua cả nỗi sợ bị gọi là đồ đĩ.
 - **T128 · NGƯỜI DẪN · [Gợi cảm tinh tế] · nghỉ 0,75 s**
-  > Lưu ôm cô vào lòng. Ánh trăng lướt trên cổ Huyền, trên đường cong eo thon dưới lớp áo mỏng. Anh nhìn cô như nhìn một trang sách mình không dám lật, mà cũng không nỡ gấp lại.
+  > Họ nói những câu không đầu không cuối, càng nói càng nhỏ. Tay Lưu khẽ chạm vào cổ tay Huyền, chỗ mạch đập nhanh đến mức anh cảm nhận được. Hơi ấm từ bàn tay anh lan chậm. Lưu ôm cô vào lòng. Ánh trăng lướt trên cổ Huyền, trên môi son còn nguyên từ buổi chiều, xuống bờ vai vừa lộ khi tóc đen dài trượt sang một bên và đường cong eo thon dưới lớp áo mỏng. Anh nhìn Huyền như nhìn một quyển sách không dám mở, cũng chẳng muốn đóng: mở sợ rách những trang đầu đời cô, đóng thì cả đời không biết trong ấy viết gì.
 - **T129 · NGƯỜI DẪN · [Chậm, fade] · nghỉ 0,85 s**
-  > Ngoài sân, trăng vẫn sáng. Trong phòng học, bóng hai người trên vách chậm rãi nhập làm một. Rồi trong cuốn nhật ký Huyền trao cho tôi, cô bỏ trống nửa trang cho đêm ấy. Nửa trang trắng, không một chữ. Có những đêm, chữ nghĩa đứng ngoài cửa như người thừa. Cô chỉ để lại nửa trang trắng, như một ký ức cô chỉ muốn giữ cho riêng mình.
+  > Họ không còn nói gì nữa. Chỉ có nhịp thở của cả hai dần không còn đều. Ngoài sân, trăng vẫn sáng. Tà áo mỏng bay nhẹ rồi yên. Trong phòng học, bóng hai người trên vách chậm rãi nhập làm một. Rồi trong cuốn nhật ký Huyền trao cho tôi, cô bỏ trống nửa trang cho đêm ấy. Nửa trang trắng, không một chữ. Có những đêm, chữ nghĩa đứng ngoài cửa như người thừa. Cô chỉ để lại nửa trang trắng, như một ký ức cô chỉ muốn giữ cho riêng mình.
 - **T129.901 · NGƯỜI DẪN · [CH-9 tả cảnh] · nghỉ 0,65 s**
   > Sáng hôm sau, Huyền ôm bụng dưới, mặt tái đi. Ngoài cửa, Lưu đứng đó. Hắn không dám bước vào.
 
