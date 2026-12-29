@@ -30,3 +30,8 @@ Không có Major/Critical. Không khung nào phải gen lại theo QA độc l�
 ## Kết luận
 
 **APPROVE BATCH:** 10/10 giữ (PASS 5 + Minor 5), không gen lại, chờ owner duyệt mắt cuối. Không ghi owner-approved, không commit/push.
+
+
+## Owner duyệt — 2026-12-29
+
+Owner duyệt toàn bộ take SC20 (10 hình) ngày 2026-12-29. Trạng thái take trong `06_COMIC_PAGE_DIRECTION.md` đã cập nhật thành owner duyệt 2026-12-29.

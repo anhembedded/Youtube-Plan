@@ -1276,98 +1276,98 @@
 | 76 | `SC13-KF12e` | [SC13-KF12e.png](images/sc13-20261229/SC13-KF12e.png) | chờ owner duyệt |
 | 77 | `SC13-KF12a` | [SC13-KF12a.png](images/sc13-20261229/SC13-KF12a.png) | **owner chọn bản cũ 2026-12-29** (tuổi/mặt hợp; chiều cao hơn người khác chấp nhận) — `SC13-KF12a-v2.png` ngoài timeline, không dùng, giữ file |
 
-#### Take `SC-14` — file hình dùng cho từng frame (`2026-12-29`, chờ owner duyệt)
+#### Take `SC-14` — file hình dùng cho từng frame (`2026-12-29`, owner duyệt 2026-12-29)
 
-> 83 nhịp = 42 gen + 41 không gen (gồm 2 tactile beat mới `4f02f88c` hàng 41–42, chờ QA độc lập); QA độc lập PASS 24 Minor 16 Major 0. QA độc lập section riêng hẳn producer. Internal QA không phải owner duyệt. Chưa commit/push.
-
-| # | Frame | File take | Trạng thái |
-|---|---|---|---|
-| 1 | `SC14-KF01a` | [SC14-KF01a.png](images/sc14-20261229/SC14-KF01a.png) | chờ owner duyệt |
-| 2 | `SC14-KF01b-v2` | [SC14-KF01b-v2.png](images/sc14-20261229/SC14-KF01b-v2.png) | chờ owner duyệt |
-| 3 | `SC14-KF01d` | [SC14-KF01d.png](images/sc14-20261229/SC14-KF01d.png) | chờ owner duyệt |
-| 4 | `SC14-KF02a` | [SC14-KF02a.png](images/sc14-20261229/SC14-KF02a.png) | chờ owner duyệt |
-| 5 | `SC14-KF02b` | [SC14-KF02b.png](images/sc14-20261229/SC14-KF02b.png) | chờ owner duyệt |
-| 6 | `SC14-KF02c` | [SC14-KF02c.png](images/sc14-20261229/SC14-KF02c.png) | chờ owner duyệt |
-| 7 | `SC14-KF02e` | [SC14-KF02e.png](images/sc14-20261229/SC14-KF02e.png) | chờ owner duyệt |
-| 8 | `SC14-KF02f` | [SC14-KF02f.png](images/sc14-20261229/SC14-KF02f.png) | chờ owner duyệt |
-| 9 | `SC14-KF03a-v3` | [SC14-KF03a-v3.png](images/sc14-20261229/SC14-KF03a-v3.png) | chờ owner duyệt |
-| 10 | `SC14-KF03c` | [SC14-KF03c.png](images/sc14-20261229/SC14-KF03c.png) | chờ owner duyệt |
-| 11 | `SC14-KF03d` | [SC14-KF03d.png](images/sc14-20261229/SC14-KF03d.png) | chờ owner duyệt |
-| 12 | `SC14-KF03f` | [SC14-KF03f.png](images/sc14-20261229/SC14-KF03f.png) | chờ owner duyệt |
-| 13 | `SC14-KF03h` | [SC14-KF03h.png](images/sc14-20261229/SC14-KF03h.png) | chờ owner duyệt |
-| 14 | `SC14-KF03i` | [SC14-KF03i.png](images/sc14-20261229/SC14-KF03i.png) | chờ owner duyệt |
-| 15 | `SC14-KF04a` | [SC14-KF04a.png](images/sc14-20261229/SC14-KF04a.png) | chờ owner duyệt |
-| 16 | `SC14-KF04c` | [SC14-KF04c.png](images/sc14-20261229/SC14-KF04c.png) | chờ owner duyệt |
-| 17 | `SC14-KF05b` | [SC14-KF05b.png](images/sc14-20261229/SC14-KF05b.png) | chờ owner duyệt |
-| 18 | `SC14-KF05c` | [SC14-KF05c.png](images/sc14-20261229/SC14-KF05c.png) | chờ owner duyệt |
-| 19 | `SC14-KF05e` | [SC14-KF05e.png](images/sc14-20261229/SC14-KF05e.png) | chờ owner duyệt |
-| 20 | `SC14-KF05g` | [SC14-KF05g.png](images/sc14-20261229/SC14-KF05g.png) | chờ owner duyệt |
-| 21 | `SC14-KF05a` | [SC14-KF05a.png](images/sc14-20261229/SC14-KF05a.png) | chờ owner duyệt |
-| 22 | `SC14-KF06b` | [SC14-KF06b.png](images/sc14-20261229/SC14-KF06b.png) | chờ owner duyệt |
-| 23 | `SC14-KF06a` | [SC14-KF06a.png](images/sc14-20261229/SC14-KF06a.png) | chờ owner duyệt |
-| 24 | `SC14-KF07a` | [SC14-KF07a.png](images/sc14-20261229/SC14-KF07a.png) | chờ owner duyệt |
-| 25 | `SC14-KF07b` | [SC14-KF07b.png](images/sc14-20261229/SC14-KF07b.png) | chờ owner duyệt |
-| 26 | `SC14-KF07d` | [SC14-KF07d.png](images/sc14-20261229/SC14-KF07d.png) | chờ owner duyệt |
-| 27 | `SC14-KF08b` | [SC14-KF08b.png](images/sc14-20261229/SC14-KF08b.png) | chờ owner duyệt |
-| 28 | `SC14-KF08c` | [SC14-KF08c.png](images/sc14-20261229/SC14-KF08c.png) | chờ owner duyệt |
-| 29 | `SC14-KF08d` | [SC14-KF08d.png](images/sc14-20261229/SC14-KF08d.png) | chờ owner duyệt |
-| 30 | `SC14-KF08a` | [SC14-KF08a.png](images/sc14-20261229/SC14-KF08a.png) | chờ owner duyệt |
-| 31 | `SC14-KF08f` | [SC14-KF08f.png](images/sc14-20261229/SC14-KF08f.png) | chờ owner duyệt |
-| 32 | `SC14-KF09b` | [SC14-KF09b.png](images/sc14-20261229/SC14-KF09b.png) | chờ owner duyệt |
-| 33 | `SC14-KF09d` | [SC14-KF09d.png](images/sc14-20261229/SC14-KF09d.png) | chờ owner duyệt |
-| 34 | `SC14-KF09e` | [SC14-KF09e.png](images/sc14-20261229/SC14-KF09e.png) | chờ owner duyệt |
-| 35 | `SC14-KF09f` | [SC14-KF09f.png](images/sc14-20261229/SC14-KF09f.png) | chờ owner duyệt |
-| 36 | `SC14-KF09g` | [SC14-KF09g.png](images/sc14-20261229/SC14-KF09g.png) | chờ owner duyệt |
-| 37 | `SC14-KF09h` | [SC14-KF09h.png](images/sc14-20261229/SC14-KF09h.png) | chờ owner duyệt |
-| 38 | `SC14-KF09j` | [SC14-KF09j.png](images/sc14-20261229/SC14-KF09j.png) | chờ owner duyệt |
-| 39 | `SC14-KF09l` | [SC14-KF09l.png](images/sc14-20261229/SC14-KF09l.png) | chờ owner duyệt |
-| 40 | `SC14-KF09a` | [SC14-KF09a.png](images/sc14-20261229/SC14-KF09a.png) | chờ owner duyệt |
-| 41 | `SC14-KF06b2` | [SC14-KF06b2-v2.png](images/sc14-20261229/SC14-KF06b2-v2.png) | v2 regen Major tactile `2026-12-29` (image-producer, REGEN_PACKET không đính ảnh lỗi): chăn bông ngà xám sờn khử teal, tay siết mép chăn, thành sắt FG, áo cánh kem — chờ QA độc lập hồi quy + owner duyệt, producer không tự PASS; bản cũ giữ file, ngoài timeline |
-| 42 | `SC14-KF06c` | [SC14-KF06c.png](images/sc14-20261229/SC14-KF06c.png) | tactile beat mới `4f02f88c`, gen `2026-12-29` (image-producer) — chờ QA độc lập + owner duyệt, producer không tự PASS |
-
-#### Take `SC-15` — file hình dùng cho từng frame (`2026-12-29`, chờ owner duyệt)
-
-> 61 nhịp = 37 gen + 24 không gen (gồm 3 tactile beat mới `4f02f88c` hàng 35–37, chờ QA độc lập); QA độc lập PASS 13 Minor 21 Major 0. QA độc lập section riêng hẳn producer. Internal QA không phải owner duyệt. Chưa commit/push.
+> 83 nhịp = 42 gen + 41 không gen (gồm 2 tactile beat mới `4f02f88c` hàng 41–42, owner duyệt 2026-12-29); QA độc lập PASS 24 Minor 16 Major 0. QA độc lập section riêng hẳn producer. Owner duyệt 2026-12-29. Chưa commit/push.
 
 | # | Frame | File take | Trạng thái |
 |---|---|---|---|
-| 1 | `SC15-KF02a` | [SC15-KF02a.png](images/sc15-20261229/SC15-KF02a.png) | chờ owner duyệt |
-| 2 | `SC15-KF02b` | [SC15-KF02b.png](images/sc15-20261229/SC15-KF02b.png) | chờ owner duyệt |
-| 3 | `SC15-KF02d` | [SC15-KF02d.png](images/sc15-20261229/SC15-KF02d.png) | chờ owner duyệt |
-| 4 | `SC15-KF01a` | [SC15-KF01a.png](images/sc15-20261229/SC15-KF01a.png) | chờ owner duyệt |
-| 5 | `SC15-KF03a` | [SC15-KF03a.png](images/sc15-20261229/SC15-KF03a.png) | chờ owner duyệt |
-| 6 | `SC15-KF03c` | [SC15-KF03c.png](images/sc15-20261229/SC15-KF03c.png) | chờ owner duyệt |
-| 7 | `SC15-KF01b` | [SC15-KF01b.png](images/sc15-20261229/SC15-KF01b.png) | chờ owner duyệt |
-| 8 | `SC15-KF04a` | [SC15-KF04a.png](images/sc15-20261229/SC15-KF04a.png) | chờ owner duyệt |
-| 9 | `SC15-KF04c-v2` | [SC15-KF04c-v2.png](images/sc15-20261229/SC15-KF04c-v2.png) | chờ owner duyệt |
-| 10 | `SC15-KF04d` | [SC15-KF04d.png](images/sc15-20261229/SC15-KF04d.png) | chờ owner duyệt |
-| 11 | `SC15-KF04e` | [SC15-KF04e.png](images/sc15-20261229/SC15-KF04e.png) | chờ owner duyệt |
-| 12 | `SC15-KF05b-v2` | [SC15-KF05b-v2.png](images/sc15-20261229/SC15-KF05b-v2.png) | chờ owner duyệt |
-| 13 | `SC15-KF05c` | [SC15-KF05c.png](images/sc15-20261229/SC15-KF05c.png) | chờ owner duyệt |
-| 14 | `SC15-KF05a` | [SC15-KF05a.png](images/sc15-20261229/SC15-KF05a.png) | chờ owner duyệt |
-| 15 | `SC15-KF05e` | [SC15-KF05e.png](images/sc15-20261229/SC15-KF05e.png) | chờ owner duyệt |
-| 16 | `SC15-KF06b` | [SC15-KF06b.png](images/sc15-20261229/SC15-KF06b.png) | chờ owner duyệt |
-| 17 | `SC15-KF06c` | [SC15-KF06c.png](images/sc15-20261229/SC15-KF06c.png) | chờ owner duyệt |
-| 18 | `SC15-KF06a` | [SC15-KF06a.png](images/sc15-20261229/SC15-KF06a.png) | chờ owner duyệt |
-| 19 | `SC15-KF06e-v2` | [SC15-KF06e-v2.png](images/sc15-20261229/SC15-KF06e-v2.png) | chờ owner duyệt |
-| 20 | `SC15-KF07b` | [SC15-KF07b.png](images/sc15-20261229/SC15-KF07b.png) | chờ owner duyệt |
-| 21 | `SC15-KF07d` | [SC15-KF07d.png](images/sc15-20261229/SC15-KF07d.png) | chờ owner duyệt |
-| 22 | `SC15-KF07f` | [SC15-KF07f.png](images/sc15-20261229/SC15-KF07f.png) | chờ owner duyệt |
-| 23 | `SC15-KF07g` | [SC15-KF07g.png](images/sc15-20261229/SC15-KF07g.png) | chờ owner duyệt |
-| 24 | `SC15-KF07a` | [SC15-KF07a.png](images/sc15-20261229/SC15-KF07a.png) | chờ owner duyệt |
-| 25 | `SC15-KF08b` | [SC15-KF08b.png](images/sc15-20261229/SC15-KF08b.png) | chờ owner duyệt |
-| 26 | `SC15-KF08a` | [SC15-KF08a.png](images/sc15-20261229/SC15-KF08a.png) | chờ owner duyệt |
-| 27 | `SC15-KF08e` | [SC15-KF08e.png](images/sc15-20261229/SC15-KF08e.png) | chờ owner duyệt |
-| 28 | `SC15-KF08f` | [SC15-KF08f.png](images/sc15-20261229/SC15-KF08f.png) | chờ owner duyệt |
-| 29 | `SC15-KF08h` | [SC15-KF08h.png](images/sc15-20261229/SC15-KF08h.png) | chờ owner duyệt |
-| 30 | `SC15-KF08i-v2` | [SC15-KF08i-v2.png](images/sc15-20261229/SC15-KF08i-v2.png) | chờ owner duyệt |
-| 31 | `SC15-KF09b` | [SC15-KF09b.png](images/sc15-20261229/SC15-KF09b.png) | chờ owner duyệt |
-| 32 | `SC15-KF09c` | [SC15-KF09c.png](images/sc15-20261229/SC15-KF09c.png) | chờ owner duyệt |
-| 33 | `SC15-KF09a` | [SC15-KF09a.png](images/sc15-20261229/SC15-KF09a.png) | chờ owner duyệt |
-| 34 | `SC15-KF09e` | [SC15-KF09e.png](images/sc15-20261229/SC15-KF09e.png) | chờ owner duyệt |
-| 35 | `SC15-KF08g` | [SC15-KF08g.png](images/sc15-20261229/SC15-KF08g.png) | tactile beat mới `4f02f88c`, gen `2026-12-29` (image-producer) — chờ QA độc lập + owner duyệt, producer không tự PASS |
-| 36 | `SC15-KF08h2` | [SC15-KF08h2.png](images/sc15-20261229/SC15-KF08h2.png) | tactile beat mới `4f02f88c`, gen `2026-12-29` (image-producer) — chờ QA độc lập + owner duyệt, producer không tự PASS |
-| 37 | `SC15-KF08j` | [SC15-KF08j.png](images/sc15-20261229/SC15-KF08j.png) | tactile beat mới `4f02f88c`, gen `2026-12-29` (image-producer) — chờ QA độc lập + owner duyệt, producer không tự PASS |
+| 1 | `SC14-KF01a` | [SC14-KF01a.png](images/sc14-20261229/SC14-KF01a.png) | owner duyệt 2026-12-29 |
+| 2 | `SC14-KF01b-v2` | [SC14-KF01b-v2.png](images/sc14-20261229/SC14-KF01b-v2.png) | owner duyệt 2026-12-29 |
+| 3 | `SC14-KF01d` | [SC14-KF01d.png](images/sc14-20261229/SC14-KF01d.png) | owner duyệt 2026-12-29 |
+| 4 | `SC14-KF02a` | [SC14-KF02a.png](images/sc14-20261229/SC14-KF02a.png) | owner duyệt 2026-12-29 |
+| 5 | `SC14-KF02b` | [SC14-KF02b.png](images/sc14-20261229/SC14-KF02b.png) | owner duyệt 2026-12-29 |
+| 6 | `SC14-KF02c` | [SC14-KF02c.png](images/sc14-20261229/SC14-KF02c.png) | owner duyệt 2026-12-29 |
+| 7 | `SC14-KF02e` | [SC14-KF02e.png](images/sc14-20261229/SC14-KF02e.png) | owner duyệt 2026-12-29 |
+| 8 | `SC14-KF02f` | [SC14-KF02f.png](images/sc14-20261229/SC14-KF02f.png) | owner duyệt 2026-12-29 |
+| 9 | `SC14-KF03a-v3` | [SC14-KF03a-v3.png](images/sc14-20261229/SC14-KF03a-v3.png) | owner duyệt 2026-12-29 |
+| 10 | `SC14-KF03c` | [SC14-KF03c.png](images/sc14-20261229/SC14-KF03c.png) | owner duyệt 2026-12-29 |
+| 11 | `SC14-KF03d` | [SC14-KF03d.png](images/sc14-20261229/SC14-KF03d.png) | owner duyệt 2026-12-29 |
+| 12 | `SC14-KF03f` | [SC14-KF03f.png](images/sc14-20261229/SC14-KF03f.png) | owner duyệt 2026-12-29 |
+| 13 | `SC14-KF03h` | [SC14-KF03h.png](images/sc14-20261229/SC14-KF03h.png) | owner duyệt 2026-12-29 |
+| 14 | `SC14-KF03i` | [SC14-KF03i.png](images/sc14-20261229/SC14-KF03i.png) | owner duyệt 2026-12-29 |
+| 15 | `SC14-KF04a` | [SC14-KF04a.png](images/sc14-20261229/SC14-KF04a.png) | owner duyệt 2026-12-29 |
+| 16 | `SC14-KF04c` | [SC14-KF04c.png](images/sc14-20261229/SC14-KF04c.png) | owner duyệt 2026-12-29 |
+| 17 | `SC14-KF05b` | [SC14-KF05b.png](images/sc14-20261229/SC14-KF05b.png) | owner duyệt 2026-12-29 |
+| 18 | `SC14-KF05c` | [SC14-KF05c.png](images/sc14-20261229/SC14-KF05c.png) | owner duyệt 2026-12-29 |
+| 19 | `SC14-KF05e` | [SC14-KF05e.png](images/sc14-20261229/SC14-KF05e.png) | owner duyệt 2026-12-29 |
+| 20 | `SC14-KF05g` | [SC14-KF05g.png](images/sc14-20261229/SC14-KF05g.png) | owner duyệt 2026-12-29 |
+| 21 | `SC14-KF05a` | [SC14-KF05a.png](images/sc14-20261229/SC14-KF05a.png) | owner duyệt 2026-12-29 |
+| 22 | `SC14-KF06b` | [SC14-KF06b.png](images/sc14-20261229/SC14-KF06b.png) | owner duyệt 2026-12-29 |
+| 23 | `SC14-KF06a` | [SC14-KF06a.png](images/sc14-20261229/SC14-KF06a.png) | owner duyệt 2026-12-29 |
+| 24 | `SC14-KF07a` | [SC14-KF07a.png](images/sc14-20261229/SC14-KF07a.png) | owner duyệt 2026-12-29 |
+| 25 | `SC14-KF07b` | [SC14-KF07b.png](images/sc14-20261229/SC14-KF07b.png) | owner duyệt 2026-12-29 |
+| 26 | `SC14-KF07d` | [SC14-KF07d.png](images/sc14-20261229/SC14-KF07d.png) | owner duyệt 2026-12-29 |
+| 27 | `SC14-KF08b` | [SC14-KF08b.png](images/sc14-20261229/SC14-KF08b.png) | owner duyệt 2026-12-29 |
+| 28 | `SC14-KF08c` | [SC14-KF08c.png](images/sc14-20261229/SC14-KF08c.png) | owner duyệt 2026-12-29 |
+| 29 | `SC14-KF08d` | [SC14-KF08d.png](images/sc14-20261229/SC14-KF08d.png) | owner duyệt 2026-12-29 |
+| 30 | `SC14-KF08a` | [SC14-KF08a.png](images/sc14-20261229/SC14-KF08a.png) | owner duyệt 2026-12-29 |
+| 31 | `SC14-KF08f` | [SC14-KF08f.png](images/sc14-20261229/SC14-KF08f.png) | owner duyệt 2026-12-29 |
+| 32 | `SC14-KF09b` | [SC14-KF09b.png](images/sc14-20261229/SC14-KF09b.png) | owner duyệt 2026-12-29 |
+| 33 | `SC14-KF09d` | [SC14-KF09d.png](images/sc14-20261229/SC14-KF09d.png) | owner duyệt 2026-12-29 |
+| 34 | `SC14-KF09e` | [SC14-KF09e.png](images/sc14-20261229/SC14-KF09e.png) | owner duyệt 2026-12-29 |
+| 35 | `SC14-KF09f` | [SC14-KF09f.png](images/sc14-20261229/SC14-KF09f.png) | owner duyệt 2026-12-29 |
+| 36 | `SC14-KF09g` | [SC14-KF09g.png](images/sc14-20261229/SC14-KF09g.png) | owner duyệt 2026-12-29 |
+| 37 | `SC14-KF09h` | [SC14-KF09h.png](images/sc14-20261229/SC14-KF09h.png) | owner duyệt 2026-12-29 |
+| 38 | `SC14-KF09j` | [SC14-KF09j.png](images/sc14-20261229/SC14-KF09j.png) | owner duyệt 2026-12-29 |
+| 39 | `SC14-KF09l` | [SC14-KF09l.png](images/sc14-20261229/SC14-KF09l.png) | owner duyệt 2026-12-29 |
+| 40 | `SC14-KF09a` | [SC14-KF09a.png](images/sc14-20261229/SC14-KF09a.png) | owner duyệt 2026-12-29 |
+| 41 | `SC14-KF06b2` | [SC14-KF06b2-v2.png](images/sc14-20261229/SC14-KF06b2-v2.png) | v2 regen Major tactile `2026-12-29` (image-producer, REGEN_PACKET không đính ảnh lỗi): chăn bông ngà xám sờn khử teal, tay siết mép chăn, thành sắt FG, áo cánh kem — owner duyệt 2026-12-29, producer không tự PASS; bản cũ giữ file, ngoài timeline |
+| 42 | `SC14-KF06c` | [SC14-KF06c.png](images/sc14-20261229/SC14-KF06c.png) | tactile beat mới `4f02f88c`, gen `2026-12-29` (image-producer) — owner duyệt 2026-12-29, producer không tự PASS |
+
+#### Take `SC-15` — file hình dùng cho từng frame (`2026-12-29`, owner duyệt 2026-12-29)
+
+> 61 nhịp = 37 gen + 24 không gen (gồm 3 tactile beat mới `4f02f88c` hàng 35–37, owner duyệt 2026-12-29); QA độc lập PASS 13 Minor 21 Major 0. QA độc lập section riêng hẳn producer. Owner duyệt 2026-12-29. Chưa commit/push.
+
+| # | Frame | File take | Trạng thái |
+|---|---|---|---|
+| 1 | `SC15-KF02a` | [SC15-KF02a.png](images/sc15-20261229/SC15-KF02a.png) | owner duyệt 2026-12-29 |
+| 2 | `SC15-KF02b` | [SC15-KF02b.png](images/sc15-20261229/SC15-KF02b.png) | owner duyệt 2026-12-29 |
+| 3 | `SC15-KF02d` | [SC15-KF02d.png](images/sc15-20261229/SC15-KF02d.png) | owner duyệt 2026-12-29 |
+| 4 | `SC15-KF01a` | [SC15-KF01a.png](images/sc15-20261229/SC15-KF01a.png) | owner duyệt 2026-12-29 |
+| 5 | `SC15-KF03a` | [SC15-KF03a.png](images/sc15-20261229/SC15-KF03a.png) | owner duyệt 2026-12-29 |
+| 6 | `SC15-KF03c` | [SC15-KF03c.png](images/sc15-20261229/SC15-KF03c.png) | owner duyệt 2026-12-29 |
+| 7 | `SC15-KF01b` | [SC15-KF01b.png](images/sc15-20261229/SC15-KF01b.png) | owner duyệt 2026-12-29 |
+| 8 | `SC15-KF04a` | [SC15-KF04a.png](images/sc15-20261229/SC15-KF04a.png) | owner duyệt 2026-12-29 |
+| 9 | `SC15-KF04c-v2` | [SC15-KF04c-v2.png](images/sc15-20261229/SC15-KF04c-v2.png) | owner duyệt 2026-12-29 |
+| 10 | `SC15-KF04d` | [SC15-KF04d.png](images/sc15-20261229/SC15-KF04d.png) | owner duyệt 2026-12-29 |
+| 11 | `SC15-KF04e` | [SC15-KF04e.png](images/sc15-20261229/SC15-KF04e.png) | owner duyệt 2026-12-29 |
+| 12 | `SC15-KF05b-v2` | [SC15-KF05b-v2.png](images/sc15-20261229/SC15-KF05b-v2.png) | owner duyệt 2026-12-29 |
+| 13 | `SC15-KF05c` | [SC15-KF05c.png](images/sc15-20261229/SC15-KF05c.png) | owner duyệt 2026-12-29 |
+| 14 | `SC15-KF05a` | [SC15-KF05a.png](images/sc15-20261229/SC15-KF05a.png) | owner duyệt 2026-12-29 |
+| 15 | `SC15-KF05e` | [SC15-KF05e.png](images/sc15-20261229/SC15-KF05e.png) | owner duyệt 2026-12-29 |
+| 16 | `SC15-KF06b` | [SC15-KF06b.png](images/sc15-20261229/SC15-KF06b.png) | owner duyệt 2026-12-29 |
+| 17 | `SC15-KF06c` | [SC15-KF06c.png](images/sc15-20261229/SC15-KF06c.png) | owner duyệt 2026-12-29 |
+| 18 | `SC15-KF06a` | [SC15-KF06a.png](images/sc15-20261229/SC15-KF06a.png) | owner duyệt 2026-12-29 |
+| 19 | `SC15-KF06e-v2` | [SC15-KF06e-v2.png](images/sc15-20261229/SC15-KF06e-v2.png) | owner duyệt 2026-12-29 |
+| 20 | `SC15-KF07b` | [SC15-KF07b.png](images/sc15-20261229/SC15-KF07b.png) | owner duyệt 2026-12-29 |
+| 21 | `SC15-KF07d` | [SC15-KF07d.png](images/sc15-20261229/SC15-KF07d.png) | owner duyệt 2026-12-29 |
+| 22 | `SC15-KF07f` | [SC15-KF07f.png](images/sc15-20261229/SC15-KF07f.png) | owner duyệt 2026-12-29 |
+| 23 | `SC15-KF07g` | [SC15-KF07g.png](images/sc15-20261229/SC15-KF07g.png) | owner duyệt 2026-12-29 |
+| 24 | `SC15-KF07a` | [SC15-KF07a.png](images/sc15-20261229/SC15-KF07a.png) | owner duyệt 2026-12-29 |
+| 25 | `SC15-KF08b` | [SC15-KF08b.png](images/sc15-20261229/SC15-KF08b.png) | owner duyệt 2026-12-29 |
+| 26 | `SC15-KF08a` | [SC15-KF08a.png](images/sc15-20261229/SC15-KF08a.png) | owner duyệt 2026-12-29 |
+| 27 | `SC15-KF08e` | [SC15-KF08e.png](images/sc15-20261229/SC15-KF08e.png) | owner duyệt 2026-12-29 |
+| 28 | `SC15-KF08f` | [SC15-KF08f.png](images/sc15-20261229/SC15-KF08f.png) | owner duyệt 2026-12-29 |
+| 29 | `SC15-KF08h` | [SC15-KF08h.png](images/sc15-20261229/SC15-KF08h.png) | owner duyệt 2026-12-29 |
+| 30 | `SC15-KF08i-v2` | [SC15-KF08i-v2.png](images/sc15-20261229/SC15-KF08i-v2.png) | owner duyệt 2026-12-29 |
+| 31 | `SC15-KF09b` | [SC15-KF09b.png](images/sc15-20261229/SC15-KF09b.png) | owner duyệt 2026-12-29 |
+| 32 | `SC15-KF09c` | [SC15-KF09c.png](images/sc15-20261229/SC15-KF09c.png) | owner duyệt 2026-12-29 |
+| 33 | `SC15-KF09a` | [SC15-KF09a.png](images/sc15-20261229/SC15-KF09a.png) | owner duyệt 2026-12-29 |
+| 34 | `SC15-KF09e` | [SC15-KF09e.png](images/sc15-20261229/SC15-KF09e.png) | owner duyệt 2026-12-29 |
+| 35 | `SC15-KF08g` | [SC15-KF08g.png](images/sc15-20261229/SC15-KF08g.png) | tactile beat mới `4f02f88c`, gen `2026-12-29` (image-producer) — owner duyệt 2026-12-29, producer không tự PASS |
+| 36 | `SC15-KF08h2` | [SC15-KF08h2.png](images/sc15-20261229/SC15-KF08h2.png) | tactile beat mới `4f02f88c`, gen `2026-12-29` (image-producer) — owner duyệt 2026-12-29, producer không tự PASS |
+| 37 | `SC15-KF08j` | [SC15-KF08j.png](images/sc15-20261229/SC15-KF08j.png) | tactile beat mới `4f02f88c`, gen `2026-12-29` (image-producer) — owner duyệt 2026-12-29, producer không tự PASS |
 
 #### Take `SC-16` — file hình dùng cho từng frame (`2026-12-29`, chờ owner duyệt)
 
@@ -1380,8 +1380,8 @@
 
 | # | Frame | File take | Trạng thái |
 |---|---|---|---|
-| 1 | `SC16-KF01a` | [`SC16-KF01a-v4.png`](images/sc16-20261229/SC16-KF01a-v4.png) | Gen lại 2026-12-29 theo owner lock áo dài ren đỏ cổ V nhỏ hở nhẹ + mặt ~24–26 + cử chỉ phóng khoáng đời — chờ QA độc lập + owner duyệt |
-| 2 | `SC16-KF01b` | [`SC16-KF01b-v3.png`](images/sc16-20261229/SC16-KF01b-v3.png) | Gen lại 2026-12-29 theo owner lock áo dài ren đỏ cổ V nhỏ hở nhẹ + mặt ~24–26 + cử chỉ phóng khoáng đời — chờ QA độc lập + owner duyệt |
+| 1 | `SC16-KF01a` | [`SC16-KF01a-v6.png`](images/sc16-20261229/SC16-KF01a-v6.png) | Update identity đèn đỏ 2026-12-29: mặt theo ảnh mẫu owner `image-56f1cc52.png` (Huyền lúc đó), dấu vết rất nhẹ không già/nặng, ánh sáng A đỏ thật split mạnh, áo ren đỏ cổ V nhỏ, stud một hạt; v5 Major (khuyên giọt/vật kiểu bút/tay) sửa inpaint thành v6, QA độc lập Minor ACCEPT_MINOR — **owner duyệt 2026-12-29**, đã lên Drive thay bản cũ trong `takes-sc01-20-current-2026-12-29/sc16`; v4/v5 ngoài timeline giữ file |
+| 2 | `SC16-KF01b` | [`SC16-KF01b-v4.png`](images/sc16-20261229/SC16-KF01b-v4.png) | Update identity đèn đỏ 2026-12-29: mặt theo ảnh mẫu owner `image-56f1cc52.png`, dấu vết rất nhẹ, ánh sáng A đỏ thật, áo ren đỏ cổ V nhỏ, stud một hạt, QA độc lập Minor ACCEPT_MINOR — **owner duyệt 2026-12-29**, đã lên Drive thay bản cũ trong `takes-sc01-20-current-2026-12-29/sc16`; v3 ngoài timeline giữ file |
 | 3 | `SC16-KF01c` | [`SC16-KF01c-v3.png`](images/sc16-20261229/SC16-KF01c-v3.png) | Gen lại 2026-12-29 theo owner lock áo dài ren đỏ cổ V nhỏ hở nhẹ + mặt ~24–26 + cử chỉ phóng khoáng đời — chờ QA độc lập + owner duyệt |
 | 4 | `SC16-KF01e` | [SC16-KF01e.png](images/sc16-20261229/SC16-KF01e.png) | chờ owner duyệt |
 | 5 | `SC16-KF01f` | [`SC16-KF01f-v4.png`](images/sc16-20261229/SC16-KF01f-v4.png) | Gen lại 2026-12-29 theo owner lock áo dài ren đỏ cổ V nhỏ hở nhẹ + mặt ~24–26 + cử chỉ phóng khoáng đời — chờ QA độc lập + owner duyệt **Update identity đèn đỏ 2026-12-29 (producer):** gen lại theo ảnh mẫu `image-56f1cc52.png` là Huyền lúc đó/identity CHÍNH (REGEN_PACKET, không dùng ảnh cũ/fail làm refer), dấu vết thời gian rất nhẹ (mí hơi mệt, quầng cực nhẹ, má còn đầy, không già/nặng), áo dài ren đỏ ôm eo cổ V nhỏ hở nhẹ, phóng khoáng đời, anti-stage 4 lớp — chờ QA độc lập + owner duyệt, producer chưa tự PASS. **Sửa Major QA 2026-12-29 (producer):** request REGIONAL_INPAINT (stud, tay phải ren dài, V nhỏ nông, giữ pose/mặt) bị safety check chặn, producer không retry vòng — giữ take v4, chờ owner/QA quyết vòng sau, chưa PASS. **Owner chọn A/B đèn đỏ 2026-12-29: B** (`SC16-KF01f-v4.png` vào take; bản A `SC16-KF01f-v3.png` ngoài timeline, giữ file). |
@@ -1608,24 +1608,24 @@
 | `SC-19-KF05` | `H/A L2009` | `T343.15.901` | 3–5 s* | **WS** · `quiet-hold` · neo: Bóng tan về phòng đèn dầu Hà Nội · *dissolve 0.7s* | Subtext: `[NO-HUMOR ZONE]` — Kéo tâm trí từ khoảng trời vô biên trở về căn phòng đèn dầu nhỏ bé ở Hà Nội trước phút bình minh. · Góc/POV: góc rộng chéo tĩnh từ cạnh cửa sổ còn đóng nhìn sâu vào căn phòng Hà Nội lúc tàn đêm · Z/Occlusion: FG mép rèm cửa tối mờ → MG chiếc bàn nhỏ, quyển vở khép và hai bóng đàn ông lặng dưới đèn dầu yếu → BG bức tường ám khói tối dần ngả sắc xanh sớm nhạt · Eye path: khung cửa sổ mờ sáng rìa → đèn dầu yếu giữa bàn → hai dáng người lặng im · Khung/Chắn: song cửa sổ và bóng rèm đóng khung căn phòng nhỏ đối lập thẳng khoảng trời vừa qua · Light split: đèn dầu vàng héo gần cạn hòa nhẹ ánh xanh lam sắp hửng ngoài kính cửa · Eyeline/Withhold: không lộ cận mặt ai; giữ yên tĩnh tuyệt đối trước bước mở cửa sang `SC-20` | **Gốc (`H/A L2009`):** Bóng người phụ nữ đứng trước khoảng trời rộng tan dần; ghi chú cũ quay lại KS Sài Gòn sáng. **Đạo diễn (bám lời `T343.15.901`, đồng bộ `SC16-20.md`):** Hòa ngược thẳng về **phòng đèn dầu Hà Nội** lúc tàn đêm để giữ yên căn phòng nhỏ trước khi mở cửa ra bình minh `SC-20`. | **Ai:** Tôi/Người dẫn (~24–26t) và Quý (~24–26t) (bóng nhỏ yên lặng trong phòng Hà Nội theo `T343.15.901`) — **`[NO-HUMOR ZONE]`** · **Trang phục/đạo cụ:** Tôi vét sẫm bên **quyển vở sờn khép**; Quý vét than sẫm đội mũ phớt xám; đèn dầu gần cạn, cửa sổ hé sắc xanh sớm · **Biểu cảm/ánh mắt:** Trầm lặng chờ bình minh, không bi lụy · **Giờ/sáng:** Đêm tàn ngả sang hửng sáng Hà Nội (`redlight-teal` tan nhẹ sang xanh sớm) | **LOCKED:** 16:9 full-bleed; **`[NO-HUMOR ZONE]`**; bám lời `T343.15.901` về **phòng đèn dầu Hà Nội** (thay ghi chú cũ KS Sài Gòn sáng, đồng bộ `SC16-20.md`); `0` chữ/UI; **0 hạt mưa procedural** · **OPEN:** nếp rèm cửa, bóng chén sứ/chai cạn rìa bàn, độ mờ nền tường | AMB: room tone đêm tàn chuyển dần sang sáng sớm Hà Nội · FOLEY: tiếng cửa khép khẽ |
 
 
-#### Take `SC19` — file hình dùng cho từng frame (`2026-12-29`, QA độc lập vòng 3: PASS 4 / Minor 8 / Major 0 — KF02a-v8 Minor giữ, toàn lô chờ owner duyệt; không owner-approved)
+#### Take `SC19` — file hình dùng cho từng frame (`2026-12-29`, QA độc lập vòng 3: PASS 4 / Minor 8 / Major 0 — KF02a-v8 Minor giữ, toàn lô owner duyệt 2026-12-29)
 
-> 12 hình gen timeline (5 MASTER_KF 2048×1152 + 3 NEW_IMG + 4 EDIT_FROM_KF 1920×1080; VIDKIT_REFRAME/HOLD không gen) theo subframes/SC16-20.md, khóa đèn đỏ/ánh sáng thật owner 2026-12-29, `[NO-HUMOR ZONE]`. Producer tự kiểm: KF01c/KF01g/KF03c v1 lỗi Major (mũ biến dạng / thiếu 1 người / bóng ngồi) đã gen lại v2 và lấy v2 làm take (file `-v2.png` giữ cùng thư mục). QA độc lập vòng 1 2026-12-29: PASS 4 / Minor 6 / Major 2 (KF01c hai vành mũ, KF02a tay 3 ngón — chi tiết `images/sc19-20261229/IMAGE_QA_LOG-SC19.md`). Producer gen lại 2 Major cùng ngày: KF01c `REGEN_PACKET` → `SC19-KF01c-v3.png` (+ `BRIEF_FIX` bỏ FG vành mũ trong `subframes/SC16-20.md`), KF02a `REGEN_PACKET` v3–v5 tay vẫn 4 ngón loại khỏi take → `REGIONAL_INPAINT` vùng tay trên bản trung gian v5 → `SC19-KF02a-v6.png`; không đính ảnh fail gốc làm refer, producer không tự PASS. QA độc lập vòng 2 2026-12-29 (full-size + crop zoom 2×, đếm ngón): KF01c-v3 **Minor** (đúng 1 mũ, 0 vành thứ hai mép trên; trán sáng ấm/mặt hơi chững tuổi) giữ chờ owner duyệt; KF02a-v6 **Major DEF-3** — zoom đếm đúng 4 đầu ngón/4 móng, chưa đủ 5, phải inpaint/regen vùng tay + QA đếm lại. Toàn lô PASS 4 / Minor 7 / Major 1, không ghi owner-approved. Producer sửa tiếp KF02a cùng ngày: `REGEN_PACKET` fresh (board người dẫn + keeper KF05a style/ánh sáng, không đính bản fail v6/v1) đổi hẳn tư thế tay — v7 tay phẳng nhìn chéo vẫn chỉ 4 đầu ngón rõ + tay/chén quá to, loại khỏi take; v8 mu tay nhìn chéo từ trên xuống, ngón xòe quạt trong mặt phẳng hình, producer crop zoom 2× tự đếm đủ **5 đầu ngón/5 móng** tách khe (út ngắn phía sau-trên, cái tách phía dưới hướng camera) → lấy `SC19-KF02a-v8.png` làm take chờ QA độc lập vòng 3 zoom đếm lại + regression, producer không tự PASS. QA độc lập vòng 3 2026-12-29 (full-size + crop zoom 2× tay/mặt, đếm điểm đầu ngón): KF02a-v8 **Minor** `ACCEPT_MINOR` — zoom đếm đủ **5 đầu ngón/5 móng tách khe, ngón cái tách riêng phía dưới**, vở mỏng sờn khép 0 chữ, đèn dầu vàng hắt thật + split ấm/teal/đỏ, 4 lớp anti-stage, mắt thẳng ngang trái; Minor mặt còn bảnh hơn khóa plain (systemic) + tay tiền cảnh phóng đại/ngón dài, vở khổ lớn, tay phẳng trên bìa thay vì ôm gáy. Toàn lô **PASS 4 / Minor 8 / Major 0**, giữ chờ owner duyệt mắt cuối, không ghi owner-approved.
+> 12 hình gen timeline (5 MASTER_KF 2048×1152 + 3 NEW_IMG + 4 EDIT_FROM_KF 1920×1080; VIDKIT_REFRAME/HOLD không gen) theo subframes/SC16-20.md, khóa đèn đỏ/ánh sáng thật owner 2026-12-29, `[NO-HUMOR ZONE]`. Producer tự kiểm: KF01c/KF01g/KF03c v1 lỗi Major (mũ biến dạng / thiếu 1 người / bóng ngồi) đã gen lại v2 và lấy v2 làm take (file `-v2.png` giữ cùng thư mục). QA độc lập vòng 1 2026-12-29: PASS 4 / Minor 6 / Major 2 (KF01c hai vành mũ, KF02a tay 3 ngón — chi tiết `images/sc19-20261229/IMAGE_QA_LOG-SC19.md`). Producer gen lại 2 Major cùng ngày: KF01c `REGEN_PACKET` → `SC19-KF01c-v3.png` (+ `BRIEF_FIX` bỏ FG vành mũ trong `subframes/SC16-20.md`), KF02a `REGEN_PACKET` v3–v5 tay vẫn 4 ngón loại khỏi take → `REGIONAL_INPAINT` vùng tay trên bản trung gian v5 → `SC19-KF02a-v6.png`; không đính ảnh fail gốc làm refer, producer không tự PASS. QA độc lập vòng 2 2026-12-29 (full-size + crop zoom 2×, đếm ngón): KF01c-v3 **Minor** (đúng 1 mũ, 0 vành thứ hai mép trên; trán sáng ấm/mặt hơi chững tuổi) giữ, owner duyệt 2026-12-29; KF02a-v6 **Major DEF-3** — zoom đếm đúng 4 đầu ngón/4 móng, chưa đủ 5, phải inpaint/regen vùng tay + QA đếm lại. Toàn lô PASS 4 / Minor 7 / Major 1, owner duyệt 2026-12-29. Producer sửa tiếp KF02a cùng ngày: `REGEN_PACKET` fresh (board người dẫn + keeper KF05a style/ánh sáng, không đính bản fail v6/v1) đổi hẳn tư thế tay — v7 tay phẳng nhìn chéo vẫn chỉ 4 đầu ngón rõ + tay/chén quá to, loại khỏi take; v8 mu tay nhìn chéo từ trên xuống, ngón xòe quạt trong mặt phẳng hình, producer crop zoom 2× tự đếm đủ **5 đầu ngón/5 móng** tách khe (út ngắn phía sau-trên, cái tách phía dưới hướng camera) → lấy `SC19-KF02a-v8.png` làm take owner duyệt 2026-12-29 vòng 3 zoom đếm lại + regression, producer không tự PASS. QA độc lập vòng 3 2026-12-29 (full-size + crop zoom 2× tay/mặt, đếm điểm đầu ngón): KF02a-v8 **Minor** `ACCEPT_MINOR` — zoom đếm đủ **5 đầu ngón/5 móng tách khe, ngón cái tách riêng phía dưới**, vở mỏng sờn khép 0 chữ, đèn dầu vàng hắt thật + split ấm/teal/đỏ, 4 lớp anti-stage, mắt thẳng ngang trái; Minor mặt còn bảnh hơn khóa plain (systemic) + tay tiền cảnh phóng đại/ngón dài, vở khổ lớn, tay phẳng trên bìa thay vì ôm gáy. Toàn lô **PASS 4 / Minor 8 / Major 0**, giữ owner duyệt 2026-12-29.
 
 | # | Frame | File take | Trạng thái |
 |---|---|---|---|
-| 1 | `SC19-KF01a` | [SC19-KF01a.png](images/sc19-20261229/SC19-KF01a.png) | QA độc lập 2026-12-29: **Minor** (vở FG dày bìa da, tay FG út khuất) — giữ, chờ owner duyệt (`images/sc19-20261229/IMAGE_QA_LOG-SC19.md`) |
-| 2 | `SC19-KF01c` | [SC19-KF01c-v3.png](images/sc19-20261229/SC19-KF01c-v3.png) | QA vòng 2 **Minor** `ACCEPT_MINOR`: đúng 1 mũ phớt xám, 0 vành thứ hai mép trên (zoom dải trên), cau mày đạo mạo sạch râu, đèn dầu hắt thật + split, 4 lớp; Minor trán sáng ấm chưa chìm bóng lạnh + mặt hơi chững tuổi — giữ, **chờ owner duyệt, không owner-approved** (bản cũ giữ ngoài take) |
-| 3 | `SC19-KF01d` | [SC19-KF01d.png](images/sc19-20261229/SC19-KF01d.png) | QA độc lập 2026-12-29: **Minor** (người dẫn bảnh/trẻ hơn khóa plain) — giữ, chờ owner duyệt |
-| 4 | `SC19-KF01g` | [SC19-KF01g.png](images/sc19-20261229/SC19-KF01g.png) | QA độc lập 2026-12-29: **PASS** — chờ owner duyệt |
-| 5 | `SC19-KF02a` | [SC19-KF02a-v8.png](images/sc19-20261229/SC19-KF02a-v8.png) | QA vòng 3 **Minor** `ACCEPT_MINOR`: zoom 2× đếm đủ **5 đầu ngón/5 móng tách khe, ngón cái tách riêng phía dưới** (hết lỗi 3→4 ngón v1/v6), vở mỏng sờn khép 0 chữ, đèn dầu vàng hắt thật rõ đốt/móng + split ấm/teal/đỏ, 4 lớp anti-stage, mắt thẳng ngang trái; Minor mặt còn bảnh hơn khóa plain (systemic) + tay tiền cảnh phóng đại/ngón dài, vở khổ lớn, tay phẳng trên bìa thay vì ôm gáy — giữ, **chờ owner duyệt, không owner-approved** (v1/v3–v7 giữ ngoài take) |
-| 6 | `SC19-KF02b` | [SC19-KF02b.png](images/sc19-20261229/SC19-KF02b.png) | QA độc lập 2026-12-29: **Minor** (Dutch tilt mạnh, vở mở dày trang trắng sáng) — giữ, chờ owner duyệt |
-| 7 | `SC19-KF03a` | [SC19-KF03a.png](images/sc19-20261229/SC19-KF03a.png) | QA độc lập 2026-12-29: **PASS** (Huyền áo cánh kem quay lưng, không ren đỏ) — chờ owner duyệt |
-| 8 | `SC19-KF03c` | [SC19-KF03c.png](images/sc19-20261229/SC19-KF03c.png) | QA độc lập 2026-12-29: **Minor** (trời cam cháy postcard, pose silhouette trùng hệ KF03e/KF04a) — giữ, chờ owner duyệt |
-| 9 | `SC19-KF03e` | [SC19-KF03e.png](images/sc19-20261229/SC19-KF03e.png) | QA độc lập 2026-12-29: **PASS** — chờ owner duyệt |
-| 10 | `SC19-KF04a` | [SC19-KF04a.png](images/sc19-20261229/SC19-KF04a.png) | QA độc lập 2026-12-29: **Minor** (rhyme bố cục silhouette KF03e) — giữ, chờ owner duyệt |
-| 11 | `SC19-KF04c` | [SC19-KF04c.png](images/sc19-20261229/SC19-KF04c.png) | QA độc lập 2026-12-29: **Minor** (bóng hơi ma mị, khung cửa đọc yếu) — giữ, chờ owner duyệt |
-| 12 | `SC19-KF05a` | [SC19-KF05a.png](images/sc19-20261229/SC19-KF05a.png) | QA độc lập 2026-12-29: **PASS** — chờ owner duyệt |
+| 1 | `SC19-KF01a` | [SC19-KF01a.png](images/sc19-20261229/SC19-KF01a.png) | QA độc lập 2026-12-29: **Minor** (vở FG dày bìa da, tay FG út khuất) — giữ, owner duyệt 2026-12-29 (`images/sc19-20261229/IMAGE_QA_LOG-SC19.md`) |
+| 2 | `SC19-KF01c` | [SC19-KF01c-v3.png](images/sc19-20261229/SC19-KF01c-v3.png) | QA vòng 2 **Minor** `ACCEPT_MINOR`: đúng 1 mũ phớt xám, 0 vành thứ hai mép trên (zoom dải trên), cau mày đạo mạo sạch râu, đèn dầu hắt thật + split, 4 lớp; Minor trán sáng ấm chưa chìm bóng lạnh + mặt hơi chững tuổi — giữ, **owner duyệt 2026-12-29** (bản cũ giữ ngoài take) |
+| 3 | `SC19-KF01d` | [SC19-KF01d.png](images/sc19-20261229/SC19-KF01d.png) | QA độc lập 2026-12-29: **Minor** (người dẫn bảnh/trẻ hơn khóa plain) — giữ, owner duyệt 2026-12-29 |
+| 4 | `SC19-KF01g` | [SC19-KF01g.png](images/sc19-20261229/SC19-KF01g.png) | QA độc lập 2026-12-29: **PASS** — owner duyệt 2026-12-29 |
+| 5 | `SC19-KF02a` | [SC19-KF02a-v8.png](images/sc19-20261229/SC19-KF02a-v8.png) | QA vòng 3 **Minor** `ACCEPT_MINOR`: zoom 2× đếm đủ **5 đầu ngón/5 móng tách khe, ngón cái tách riêng phía dưới** (hết lỗi 3→4 ngón v1/v6), vở mỏng sờn khép 0 chữ, đèn dầu vàng hắt thật rõ đốt/móng + split ấm/teal/đỏ, 4 lớp anti-stage, mắt thẳng ngang trái; Minor mặt còn bảnh hơn khóa plain (systemic) + tay tiền cảnh phóng đại/ngón dài, vở khổ lớn, tay phẳng trên bìa thay vì ôm gáy — giữ, **owner duyệt 2026-12-29** (v1/v3–v7 giữ ngoài take) |
+| 6 | `SC19-KF02b` | [SC19-KF02b.png](images/sc19-20261229/SC19-KF02b.png) | QA độc lập 2026-12-29: **Minor** (Dutch tilt mạnh, vở mở dày trang trắng sáng) — giữ, owner duyệt 2026-12-29 |
+| 7 | `SC19-KF03a` | [SC19-KF03a.png](images/sc19-20261229/SC19-KF03a.png) | QA độc lập 2026-12-29: **PASS** (Huyền áo cánh kem quay lưng, không ren đỏ) — owner duyệt 2026-12-29 |
+| 8 | `SC19-KF03c` | [SC19-KF03c.png](images/sc19-20261229/SC19-KF03c.png) | QA độc lập 2026-12-29: **Minor** (trời cam cháy postcard, pose silhouette trùng hệ KF03e/KF04a) — giữ, owner duyệt 2026-12-29 |
+| 9 | `SC19-KF03e` | [SC19-KF03e.png](images/sc19-20261229/SC19-KF03e.png) | QA độc lập 2026-12-29: **PASS** — owner duyệt 2026-12-29 |
+| 10 | `SC19-KF04a` | [SC19-KF04a.png](images/sc19-20261229/SC19-KF04a.png) | QA độc lập 2026-12-29: **Minor** (rhyme bố cục silhouette KF03e) — giữ, owner duyệt 2026-12-29 |
+| 11 | `SC19-KF04c` | [SC19-KF04c.png](images/sc19-20261229/SC19-KF04c.png) | QA độc lập 2026-12-29: **Minor** (bóng hơi ma mị, khung cửa đọc yếu) — giữ, owner duyệt 2026-12-29 |
+| 12 | `SC19-KF05a` | [SC19-KF05a.png](images/sc19-20261229/SC19-KF05a.png) | QA độc lập 2026-12-29: **PASS** — owner duyệt 2026-12-29 |
 
 ### `SC-20` — Bình minh (`T346–T348.02` · `12` câu · `5` KF)
 
@@ -1642,22 +1642,22 @@
 | `SC-20-KF05` | `EXTRA` | `T348.02` | 4,5 s* | **MS** · `quiet-hold` · neo: Màn tối dịu ghi nguồn / chờ Epilogue · *crossfade 0.8s → Epilogue* | Subtext: Điểm dừng tĩnh thanh lịch giữ nguyên sự tôn trọng cho tác phẩm gốc trước khi sang Epilogue. · Góc/POV: góc trung thấp gần như tĩnh trên mảng tối dịu sạch *(approach B — chữ bookend & nguồn)* · Z/Occlusion: FG không vật cản che chữ → MG khoảng không dịu tối sạch chừa chỗ chữ bookend `T348.01` và nguồn `T348.02` → BG dư ảnh mờ ánh bình minh tan dần · Eye path: vùng chữ lower-third → dư ảnh sáng dịu → khoảng tối chuẩn bị Epilogue · Khung/Chắn: negative space thoáng sạch tuyệt đối, không đặt thẻ credits cũ `UI-922` · Light split: ánh bình minh hạ êm về nền tối trung tính, sẵn sàng crossfade 0.8s sang `END-01` · Eyeline/Withhold: không lộ nhân vật; giấu trọn cảm xúc cuối để nhường sân cho 5 chân dung Epilogue | **[BỔ SUNG]** Giữ khung sạch tĩnh đọc câu bookend `T348.01` và ghi nguồn `T348.02`; **không đặt thẻ credits cũ `UI-922` ở đây**. | **Ai:** Không người (màn tối dịu sạch chờ Epilogue) · **Trang phục/đạo cụ:** Khung chuyển tối dịu để overlay hậu kỳ câu bookend `T348.01` và dòng nguồn `T348.02` · **Biểu cảm/ánh mắt:** Khoảng thở lắng cuối phần truyện chính · **Giờ/sáng:** Từ bình minh nhạt dần sang tối ấm sạch (chờ crossfade `0,8 s` sang Epilogue) | **LOCKED:** 16:9 full-bleed; **CẤM vẽ chữ/credits `UI-922` trực tiếp trong tranh** (mọi chữ là overlay hậu kỳ); chuyển mượt không đen cụt · **OPEN:** độ dốc vignette tối mềm, sắc nền trầm sạch tự nhiên | AMB phố sớm rút êm sang `BGM-39` (`60,03 s`, felt-piano arpeggio). |
 
 
-#### Take `SC20` — file hình dùng cho từng frame (`2026-12-29`, QA độc lập xong: PASS 5 / Minor 5 / Major 0 — chờ owner duyệt)
+#### Take `SC20` — file hình dùng cho từng frame (`2026-12-29`, QA độc lập xong: PASS 5 / Minor 5 / Major 0 — owner duyệt 2026-12-29)
 
-> 10 hình gen timeline (5 MASTER_KF 2048×1152 + 2 NEW_IMG + 3 EDIT_FROM_KF 1920×1080; VIDKIT_REFRAME/HOLD không gen) theo subframes/SC16-20.md, bình minh thật có hướng/split rõ, KF05a màn tối sạch không chữ (overlay hậu kỳ). QA độc lập 2026-12-29: PASS 4 / Minor 6 / Major 2 (KF01c hai vành mũ, KF02a tay 3 ngón — chi tiết `images/sc19-20261229/IMAGE_QA_LOG-SC19.md`); chưa owner duyệt, không ghi owner-approved.
+> 10 hình gen timeline (5 MASTER_KF 2048×1152 + 2 NEW_IMG + 3 EDIT_FROM_KF 1920×1080; VIDKIT_REFRAME/HOLD không gen) theo subframes/SC16-20.md, bình minh thật có hướng/split rõ, KF05a màn tối sạch không chữ (overlay hậu kỳ). QA độc lập 2026-12-29: PASS 4 / Minor 6 / Major 2 (KF01c hai vành mũ, KF02a tay 3 ngón — chi tiết `images/sc19-20261229/IMAGE_QA_LOG-SC19.md`); owner duyệt 2026-12-29.
 
 | # | Frame | File take | Trạng thái |
 |---|---|---|---|
-| 1 | `SC20-KF01a` | [SC20-KF01a.png](images/sc20-20261229/SC20-KF01a.png) | QA độc lập 2026-12-29: **PASS** — chờ owner duyệt (`images/sc20-20261229/IMAGE_QA_LOG-SC20.md`) |
-| 2 | `SC20-KF01c` | [SC20-KF01c.png](images/sc20-20261229/SC20-KF01c.png) | QA độc lập 2026-12-29: **Minor** (chén/bút ngoài brief, vở dày) — giữ, chờ owner duyệt |
-| 3 | `SC20-KF02a` | [SC20-KF02a.png](images/sc20-20261229/SC20-KF02a.png) | QA độc lập 2026-12-29: **Minor** (người dẫn bảnh; xe máy/biển số xa lọt thời) — giữ, chờ owner duyệt |
-| 4 | `SC20-KF03a` | [SC20-KF03a.png](images/sc20-20261229/SC20-KF03a.png) | QA độc lập 2026-12-29: **Minor** (tay macro gân/già hơn tuổi; zoom ngón grip hợp lý) — giữ, chờ owner duyệt |
-| 5 | `SC20-KF03b` | [SC20-KF03b.png](images/sc20-20261229/SC20-KF03b.png) | QA độc lập 2026-12-29: **Minor** (rhyme KF03a, chấm xe đỏ xa) — giữ, chờ owner duyệt |
-| 6 | `SC20-KF03e` | [SC20-KF03e.png](images/sc20-20261229/SC20-KF03e.png) | QA độc lập 2026-12-29: **PASS** — chờ owner duyệt |
-| 7 | `SC20-KF03g` | [SC20-KF03g.png](images/sc20-20261229/SC20-KF03g.png) | QA độc lập 2026-12-29: **Minor** (tay đọc 4 ngón út khuất, vở dày hơn KF03a) — giữ, chờ owner duyệt |
-| 8 | `SC20-KF04a` | [SC20-KF04a.png](images/sc20-20261229/SC20-KF04a.png) | QA độc lập 2026-12-29: **PASS** — chờ owner duyệt |
-| 9 | `SC20-KF04d` | [SC20-KF04d.png](images/sc20-20261229/SC20-KF04d.png) | QA độc lập 2026-12-29: **PASS** — chờ owner duyệt |
-| 10 | `SC20-KF05a` | [SC20-KF05a.png](images/sc20-20261229/SC20-KF05a.png) | QA độc lập 2026-12-29: **PASS** (màn tối sạch 0 chữ) — chờ owner duyệt |
+| 1 | `SC20-KF01a` | [SC20-KF01a.png](images/sc20-20261229/SC20-KF01a.png) | QA độc lập 2026-12-29: **PASS** — owner duyệt 2026-12-29 (`images/sc20-20261229/IMAGE_QA_LOG-SC20.md`) |
+| 2 | `SC20-KF01c` | [SC20-KF01c.png](images/sc20-20261229/SC20-KF01c.png) | QA độc lập 2026-12-29: **Minor** (chén/bút ngoài brief, vở dày) — giữ, owner duyệt 2026-12-29 |
+| 3 | `SC20-KF02a` | [SC20-KF02a.png](images/sc20-20261229/SC20-KF02a.png) | QA độc lập 2026-12-29: **Minor** (người dẫn bảnh; xe máy/biển số xa lọt thời) — giữ, owner duyệt 2026-12-29 |
+| 4 | `SC20-KF03a` | [SC20-KF03a.png](images/sc20-20261229/SC20-KF03a.png) | QA độc lập 2026-12-29: **Minor** (tay macro gân/già hơn tuổi; zoom ngón grip hợp lý) — giữ, owner duyệt 2026-12-29 |
+| 5 | `SC20-KF03b` | [SC20-KF03b.png](images/sc20-20261229/SC20-KF03b.png) | QA độc lập 2026-12-29: **Minor** (rhyme KF03a, chấm xe đỏ xa) — giữ, owner duyệt 2026-12-29 |
+| 6 | `SC20-KF03e` | [SC20-KF03e.png](images/sc20-20261229/SC20-KF03e.png) | QA độc lập 2026-12-29: **PASS** — owner duyệt 2026-12-29 |
+| 7 | `SC20-KF03g` | [SC20-KF03g.png](images/sc20-20261229/SC20-KF03g.png) | QA độc lập 2026-12-29: **Minor** (tay đọc 4 ngón út khuất, vở dày hơn KF03a) — giữ, owner duyệt 2026-12-29 |
+| 8 | `SC20-KF04a` | [SC20-KF04a.png](images/sc20-20261229/SC20-KF04a.png) | QA độc lập 2026-12-29: **PASS** — owner duyệt 2026-12-29 |
+| 9 | `SC20-KF04d` | [SC20-KF04d.png](images/sc20-20261229/SC20-KF04d.png) | QA độc lập 2026-12-29: **PASS** — owner duyệt 2026-12-29 |
+| 10 | `SC20-KF05a` | [SC20-KF05a.png](images/sc20-20261229/SC20-KF05a.png) | QA độc lập 2026-12-29: **PASS** (màn tối sạch 0 chữ) — owner duyệt 2026-12-29 |
 
 ## 4. Đoạn kết (`Epilogue`, `60,0 s` — `BGM-39`) — Lật ngược một khuôn mặt
 
@@ -1679,15 +1679,25 @@
 | `END-10b` | `50,0–60,0s` | Màn đen | Tĩnh | Subtext: Câu kết giữ nguyên lời mở phim: không còn hình ảnh minh họa nào đứng trên lời tự minh oan. · Góc/POV: khung tĩnh tuyệt đối (`approach B` typography trên nền đen sâu) · Z/Occlusion: FG không vật cản → MG câu serif mảnh “Đừng kết tội em khi chưa đọc hết.” → BG chuyển sang `LÀM ĐĨ · Vũ Trọng Phụng · 1936–1939` · Eye path: khoảng im đen 1s → câu nói mở lại → tên tác phẩm & năm · Khung/Chắn: negative space đen kín toàn khung khóa trọn nhịp im lặng tuyệt đối · Light split: chữ trắng ngà mảnh nổi sạch trên nền đen sâu, không hộp nền · Eyeline/Withhold: vắng hẳn hình nhân vật (withhold cuối cùng) để câu hỏi đọng lại nơi người xem | “Đừng kết tội em khi chưa đọc hết.” rồi credits nhỏ `LÀM ĐĨ · Vũ Trọng Phụng · 1936–1939` | **Ai:** Không người (màn đen sạch) · **Trang phục/đạo cụ:** Nền đen sạch; hậu kỳ overlay câu bookend + credits nhỏ · **Biểu cảm/ánh mắt:** `1 s` im lặng tuyệt đối trước khi hiện chữ · **Giờ/sáng:** Đen tĩnh tuyệt đối | **LOCKED:** Nền đen sạch `#000000`; chữ serif mảnh *“Đừng kết tội em khi chưa đọc hết.”* + credits nhỏ là overlay hậu kỳ (không gen ảnh) · **OPEN:** không có (màn đen tĩnh) | `BGM-39` (`50–60 s`) thả nốt treo rơi vào lặng (`1 s` lặng đầu thẻ trước chữ) |
 
 
-### Take Epilogue (`END`) — chờ QA độc lập + owner duyệt
+### Take Epilogue (`END`) — owner duyệt 2026-12-29
 
 | # | Mã | File take | Trạng thái |
 | :--- | :--- | :--- | :--- |
-| 1 | `END-03` | [`END-03-v1.png`](images/epilogue-20261229/END-03-v1.png) | Gen 2026-12-29 theo owner lock áo dài ren đỏ ôm eo cổ V nhỏ hở ngực nhẹ tinh tế (đồng bộ SC-01/SC-16/SC-17) + mặt ~24–26 + cử chỉ phóng khoáng đời — **QA độc lập 2026-12-29: Minor (DEF-2/7, `ACCEPT_MINOR`)** — mặt ~24–25 cùng họ ref-08, mắt khô bình tĩnh, stud vàng tròn, 4 lớp FG bokeh đỏ/MG Huyền/BG đèn lồng/BG xa teal, light split đỏ-teal; Minor: cổ V sâu hơn "nhỏ/hở nhẹ" một nấc (vẫn tinh tế, không phô) + bokeh đỏ góc dưới-trái chiếm góc chữ lower-third (dịch chữ/darkening hậu kỳ). Log: [`IMAGE_QA_LOG-EPILOGUE.md`](images/epilogue-20261229/IMAGE_QA_LOG-EPILOGUE.md) — chờ owner duyệt (chưa owner-approved) |
-| 2 | `END-03` | [`END-03-v2.png`](images/epilogue-20261229/END-03-v2.png) | Gen lại 2026-12-29 theo owner chỉ v1 "có dấu vết thời gian 1 xíu" (`REGEN_PACKET`, ref `ref-08` identity + proposal áo ren, không đính v1 làm refer) — mặt trải đời ~25–26, quầng mắt nhẹ đọc rõ, má bớt đầy, mắt khô mệt bình tĩnh, vẫn đẹp; cử chỉ quay lại giữa phố phóng khoáng/đời, thân 3/4 anti-stage, không tay trong khung; áo dài ren đỏ ôm eo **cổ V nhỏ nông** (đỉnh V cao, không khe ngực), tay ren xuyên nhẹ, tóc đen xõa khô, son đỏ hơi mòn, khuyên nụ tròn vàng nhỏ; 4 lớp FG bokeh đỏ hai rìa (góc dưới-trái tối trống cho chữ) → MG Huyền → BG phố đèn lồng → BG xa teal, light split đỏ–teal. **QA độc lập 2026-12-29: Minor (DEF-1, `ACCEPT_MINOR`)** — soi full-size + zoom mặt/cổ áo/khuyên: Fix Check đạt (dấu vết thời gian rõ hơn v1: quầng mắt nhẹ, hõm má, son hơi mòn, đọc ~25–26 vẫn đẹp; cổ V nông đúng "nhỏ" hết Minor DEF-2 v1) + Regression Check đạt (4 lớp FG bokeh đỏ hai rìa/MG Huyền/BG đèn lồng/BG xa teal, anti-stage thân 3/4 quay lại, góc dưới-trái tối trống hết Minor DEF-7 v1, mắt khô mệt bình tĩnh không mời gọi, stud vàng tròn); Minor gu duy nhất: quầng/hõm má ở zoom rõ hơn "1 xíu" một chút, owner phán vừa hay quá tay — **chờ owner duyệt (chưa owner-approved)**. Log: [`IMAGE_QA_LOG-EPILOGUE.md`](images/epilogue-20261229/IMAGE_QA_LOG-EPILOGUE.md) |
+| 1 | `END-03` | [`END-03-v1.png`](images/epilogue-20261229/END-03-v1.png) | Gen 2026-12-29 theo owner lock áo dài ren đỏ ôm eo cổ V nhỏ hở ngực nhẹ tinh tế (đồng bộ SC-01/SC-16/SC-17) + mặt ~24–26 + cử chỉ phóng khoáng đời — **QA độc lập 2026-12-29: Minor (DEF-2/7, `ACCEPT_MINOR`)** — mặt ~24–25 cùng họ ref-08, mắt khô bình tĩnh, stud vàng tròn, 4 lớp FG bokeh đỏ/MG Huyền/BG đèn lồng/BG xa teal, light split đỏ-teal; Minor: cổ V sâu hơn "nhỏ/hở nhẹ" một nấc (vẫn tinh tế, không phô) + bokeh đỏ góc dưới-trái chiếm góc chữ lower-third (dịch chữ/darkening hậu kỳ). Log: [`IMAGE_QA_LOG-EPILOGUE.md`](images/epilogue-20261229/IMAGE_QA_LOG-EPILOGUE.md) — owner duyệt 2026-12-29 (chưa owner-approved) |
+| 2 | `END-03` | [`END-03-v2.png`](images/epilogue-20261229/END-03-v2.png) | Gen lại 2026-12-29 theo owner chỉ v1 "có dấu vết thời gian 1 xíu" (`REGEN_PACKET`, ref `ref-08` identity + proposal áo ren, không đính v1 làm refer) — mặt trải đời ~25–26, quầng mắt nhẹ đọc rõ, má bớt đầy, mắt khô mệt bình tĩnh, vẫn đẹp; cử chỉ quay lại giữa phố phóng khoáng/đời, thân 3/4 anti-stage, không tay trong khung; áo dài ren đỏ ôm eo **cổ V nhỏ nông** (đỉnh V cao, không khe ngực), tay ren xuyên nhẹ, tóc đen xõa khô, son đỏ hơi mòn, khuyên nụ tròn vàng nhỏ; 4 lớp FG bokeh đỏ hai rìa (góc dưới-trái tối trống cho chữ) → MG Huyền → BG phố đèn lồng → BG xa teal, light split đỏ–teal. **QA độc lập 2026-12-29: Minor (DEF-1, `ACCEPT_MINOR`)** — soi full-size + zoom mặt/cổ áo/khuyên: Fix Check đạt (dấu vết thời gian rõ hơn v1: quầng mắt nhẹ, hõm má, son hơi mòn, đọc ~25–26 vẫn đẹp; cổ V nông đúng "nhỏ" hết Minor DEF-2 v1) + Regression Check đạt (4 lớp FG bokeh đỏ hai rìa/MG Huyền/BG đèn lồng/BG xa teal, anti-stage thân 3/4 quay lại, góc dưới-trái tối trống hết Minor DEF-7 v1, mắt khô mệt bình tĩnh không mời gọi, stud vàng tròn); Minor gu duy nhất: quầng/hõm má ở zoom rõ hơn "1 xíu" một chút, owner phán vừa hay quá tay — **owner duyệt 2026-12-29 (chưa owner-approved)**. Log: [`IMAGE_QA_LOG-EPILOGUE.md`](images/epilogue-20261229/IMAGE_QA_LOG-EPILOGUE.md) |
 | 3 | `END-03` | [`END-03-v3.png`](images/epilogue-20261229/END-03-v3.png) | Gen lại 2026-12-29 theo owner phán v2 già kinh dị quá (`REGEN_PACKET`, ref `ref-08` identity + proposal áo ren, **không đính v2 fail làm refer**) — dấu vết thời gian RẤT nhẹ: vẫn đẹp trẻ ~23–24, má còn đầy nhẹ, da mịn, chỉ mắt khô bình thản/quầng cực nhẹ, không rãnh sâu/má hóp/già sọm; áo dài ren đỏ ôm eo cổ V nhỏ hở nhẹ không khe ngực, tay ren xuyên nhẹ, tóc đen xõa khô, son đỏ, khuyên nụ tròn vàng nhỏ; thân 3/4 quay lại anti-stage lệch phải, không tay trong khung; 4 lớp FG bokeh đỏ hai rìa (góc dưới-trái tối trống cho chữ) → MG Huyền → BG phố đèn lồng → BG xa teal, light split đỏ–teal. **Chờ QA độc lập + owner duyệt (producer không tự chấm PASS, chưa owner-approved)**. Log: [`IMAGE_QA_LOG-EPILOGUE.md`](images/epilogue-20261229/IMAGE_QA_LOG-EPILOGUE.md) |
-| 4 | `END-03` | [`END-03-v4.png`](images/epilogue-20261229/END-03-v4.png) | Gen lại 2026-12-29 theo ảnh mẫu mức dấu vết thời gian owner gửi (`image-56f1cc52.png`, ref mức tuổi/thần thái ONLY — không copy tóc ướt/khuyên giọt/bố cục dọc; `REGEN_PACKET`, ref `ref-08` identity + proposal áo ren, **không đính v2 fail làm refer**) — trẻ đẹp khớp mức mẫu: mắt hơi mệt/quầng rất nhẹ, da mịn đầy, má còn đầy, không rãnh sâu/má hóp/già; áo dài ren đỏ ôm eo cổ V nhỏ nông không khe ngực, tay ren xuyên nhẹ, tóc đen xõa khô phồng, son đỏ, khuyên nụ tròn vàng nhỏ (zoom đọc hai hạt chồng nhỏ); thân 3/4 quay lại anti-stage lệch phải, không tay trong khung; 4 lớp FG bokeh đỏ hai rìa (góc dưới-trái tối trống cho chữ) → MG Huyền → BG phố đèn lồng → BG xa teal, light split đỏ–teal. **QA độc lập 2026-12-29: Minor (DEF-6, `ACCEPT_MINOR`)** — soi full-size + zoom mặt/cổ áo/khuyên đối chiếu ảnh mẫu owner: Fix Check đạt (trẻ đẹp ~22–24, má đầy, da mịn, quầng rất nhẹ/mắt hơi mệt đúng cỡ mẫu — nhẹ hơn mẫu một chút, không rãnh sâu/má hóp/già, không quá tay như v2) + Regression Check đạt (4 lớp FG bokeh đỏ hai rìa/MG Huyền/BG đèn lồng/BG xa teal, anti-stage thân 3/4 quay lại, góc dưới-trái tối trống, cổ V nhỏ nông không khe ngực, tóc khô phồng không copy tóc ướt/khuyên giọt của mẫu, mắt khô bình thản không mời gọi); Minor duy nhất: khuyên zoom đọc hai hạt vàng chồng dọc thay vì một nụ stud (full-size rất nhỏ; muốn đúng một hạt thì `REGIONAL_INPAINT` vùng tai) — **chờ owner duyệt (chưa owner-approved)**. Log: [`IMAGE_QA_LOG-EPILOGUE.md`](images/epilogue-20261229/IMAGE_QA_LOG-EPILOGUE.md) |
-| 5 | `END-03` | [`END-03-v5.png`](images/epilogue-20261229/END-03-v5.png) | Gen lại 2026-12-29 theo owner phán v4 sai mặt Huyền + vẫn nặng, và owner sửa: ảnh mẫu `image-56f1cc52.png` **là Huyền lúc đó, identity CHÍNH** (mặt đúng ảnh mẫu), `ref-08` chỉ phụ/nét họ Huyền (`REGEN_PACKET`, không đính v4/v2 fail làm refer; proposal áo ren cấu trúc ONLY đổi đỏ) — mặt đúng họ mẫu: oval mềm, má đầy mềm, mày mềm không xếch, mắt hơi mệt/quầng rất nhẹ đúng cỡ mẫu, son đỏ muted, makeup nhẹ, da ấm mịn không sứ lạnh, ánh đỏ dịu không nhuộm gắt nửa mặt, trẻ đẹp ~22–24, thần thái nhẹ; áo dài ren đỏ ôm eo cổ V nhỏ nông đỉnh V trên ngực không khe ngực, tay ren xuyên nhẹ, tóc đen dài xõa khô phồng (không copy tóc ướt bết/khuyên giọt/bố cục dọc của mẫu), khuyên nụ tròn vàng nhỏ **một hạt stud**; cận 3/4 lệch phải anti-stage, không tay trong khung; 4 lớp FG bokeh đỏ hai rìa (không che mắt) → MG Huyền → BG phố đèn lồng nhòa → BG xa teal, góc dưới-trái tối trống lower-third. **QA độc lập 2026-12-29: PASS (không DEF chặn)** — soi full-size + zoom mặt/cổ áo/khuyên đối chiếu ảnh mẫu identity chính + ref-08 phụ + v4: Fix Check đạt (mặt cùng người với ảnh mẫu: oval mềm, má đầy mềm, mày mềm không xếch, môi đầy son đỏ muted; hết nặng của v4 — makeup nhẹ, ánh đỏ không nhuộm gắt nửa mặt, da ấm mịn matte, dấu vết rất nhẹ: mí hơi mệt/quầng cực nhẹ, không rãnh sâu/má hóp/già, trẻ đẹp ~22–24, thần thái nhẹ) + Regression Check đạt (4 lớp FG bokeh đỏ hai rìa/MG Huyền/BG đèn lồng/BG xa teal, anti-stage lệch phải, góc dưới-trái tối trống, cổ V nhỏ nông không khe ngực, tóc xõa khô không copy tóc ướt/khuyên giọt của mẫu, khuyên đúng một hạt stud, mắt bình thản không mời gọi/không hài-kịch, clean oil da mịn matte, 0 chữ); điểm gu chờ owner: quầng ở full-size nhẹ hơn mẫu một chút (QA đề xuất giữ để tránh quay lại nặng) + bokeh FG hai rìa khá lớn/sáng nhưng trong OPEN, không che mắt — **chờ owner duyệt (chưa owner-approved)**. Log: [`IMAGE_QA_LOG-EPILOGUE.md`](images/epilogue-20261229/IMAGE_QA_LOG-EPILOGUE.md) |
+| 4 | `END-03` | [`END-03-v4.png`](images/epilogue-20261229/END-03-v4.png) | Gen lại 2026-12-29 theo ảnh mẫu mức dấu vết thời gian owner gửi (`image-56f1cc52.png`, ref mức tuổi/thần thái ONLY — không copy tóc ướt/khuyên giọt/bố cục dọc; `REGEN_PACKET`, ref `ref-08` identity + proposal áo ren, **không đính v2 fail làm refer**) — trẻ đẹp khớp mức mẫu: mắt hơi mệt/quầng rất nhẹ, da mịn đầy, má còn đầy, không rãnh sâu/má hóp/già; áo dài ren đỏ ôm eo cổ V nhỏ nông không khe ngực, tay ren xuyên nhẹ, tóc đen xõa khô phồng, son đỏ, khuyên nụ tròn vàng nhỏ (zoom đọc hai hạt chồng nhỏ); thân 3/4 quay lại anti-stage lệch phải, không tay trong khung; 4 lớp FG bokeh đỏ hai rìa (góc dưới-trái tối trống cho chữ) → MG Huyền → BG phố đèn lồng → BG xa teal, light split đỏ–teal. **QA độc lập 2026-12-29: Minor (DEF-6, `ACCEPT_MINOR`)** — soi full-size + zoom mặt/cổ áo/khuyên đối chiếu ảnh mẫu owner: Fix Check đạt (trẻ đẹp ~22–24, má đầy, da mịn, quầng rất nhẹ/mắt hơi mệt đúng cỡ mẫu — nhẹ hơn mẫu một chút, không rãnh sâu/má hóp/già, không quá tay như v2) + Regression Check đạt (4 lớp FG bokeh đỏ hai rìa/MG Huyền/BG đèn lồng/BG xa teal, anti-stage thân 3/4 quay lại, góc dưới-trái tối trống, cổ V nhỏ nông không khe ngực, tóc khô phồng không copy tóc ướt/khuyên giọt của mẫu, mắt khô bình thản không mời gọi); Minor duy nhất: khuyên zoom đọc hai hạt vàng chồng dọc thay vì một nụ stud (full-size rất nhỏ; muốn đúng một hạt thì `REGIONAL_INPAINT` vùng tai) — **owner duyệt 2026-12-29 (chưa owner-approved)**. Log: [`IMAGE_QA_LOG-EPILOGUE.md`](images/epilogue-20261229/IMAGE_QA_LOG-EPILOGUE.md) |
+| 5 | `END-03` | [`END-03-v5.png`](images/epilogue-20261229/END-03-v5.png) | Gen lại 2026-12-29 theo owner phán v4 sai mặt Huyền + vẫn nặng, và owner sửa: ảnh mẫu `image-56f1cc52.png` **là Huyền lúc đó, identity CHÍNH** (mặt đúng ảnh mẫu), `ref-08` chỉ phụ/nét họ Huyền (`REGEN_PACKET`, không đính v4/v2 fail làm refer; proposal áo ren cấu trúc ONLY đổi đỏ) — mặt đúng họ mẫu: oval mềm, má đầy mềm, mày mềm không xếch, mắt hơi mệt/quầng rất nhẹ đúng cỡ mẫu, son đỏ muted, makeup nhẹ, da ấm mịn không sứ lạnh, ánh đỏ dịu không nhuộm gắt nửa mặt, trẻ đẹp ~22–24, thần thái nhẹ; áo dài ren đỏ ôm eo cổ V nhỏ nông đỉnh V trên ngực không khe ngực, tay ren xuyên nhẹ, tóc đen dài xõa khô phồng (không copy tóc ướt bết/khuyên giọt/bố cục dọc của mẫu), khuyên nụ tròn vàng nhỏ **một hạt stud**; cận 3/4 lệch phải anti-stage, không tay trong khung; 4 lớp FG bokeh đỏ hai rìa (không che mắt) → MG Huyền → BG phố đèn lồng nhòa → BG xa teal, góc dưới-trái tối trống lower-third. **QA độc lập 2026-12-29: PASS (không DEF chặn)** — soi full-size + zoom mặt/cổ áo/khuyên đối chiếu ảnh mẫu identity chính + ref-08 phụ + v4: Fix Check đạt (mặt cùng người với ảnh mẫu: oval mềm, má đầy mềm, mày mềm không xếch, môi đầy son đỏ muted; hết nặng của v4 — makeup nhẹ, ánh đỏ không nhuộm gắt nửa mặt, da ấm mịn matte, dấu vết rất nhẹ: mí hơi mệt/quầng cực nhẹ, không rãnh sâu/má hóp/già, trẻ đẹp ~22–24, thần thái nhẹ) + Regression Check đạt (4 lớp FG bokeh đỏ hai rìa/MG Huyền/BG đèn lồng/BG xa teal, anti-stage lệch phải, góc dưới-trái tối trống, cổ V nhỏ nông không khe ngực, tóc xõa khô không copy tóc ướt/khuyên giọt của mẫu, khuyên đúng một hạt stud, mắt bình thản không mời gọi/không hài-kịch, clean oil da mịn matte, 0 chữ); điểm gu chờ owner: quầng ở full-size nhẹ hơn mẫu một chút (QA đề xuất giữ để tránh quay lại nặng) + bokeh FG hai rìa khá lớn/sáng nhưng trong OPEN, không che mắt — **owner duyệt 2026-12-29 (chưa owner-approved)**. Log: [`IMAGE_QA_LOG-EPILOGUE.md`](images/epilogue-20261229/IMAGE_QA_LOG-EPILOGUE.md) |
+
+| 6 | `END-01` | [`END-01-v1.png`](images/epilogue-20261229/END-01-v1.png) | Gen 2026-12-29 (producer): hiện tại áo sẫm ôm nhật ký, nền phố bình minh, ~24–26 dấu vết rất nhẹ, căn trục mắt/cằm/đỉnh đầu theo `END-03-v5` — **chờ QA độc lập + owner duyệt, chưa owner-approved** |
+| 7 | `END-05` | [`END-05-v1.png`](images/epilogue-20261229/END-05-v1.png) | Gen 2026-12-29 (producer): lấy chồng gấm đỏ rượu, búi cô dâu, trang sức vàng, mắt trống ~19–20 (ref-08), căn trục theo `END-03-v5` — **chờ QA độc lập + owner duyệt, chưa owner-approved** |
+| 8 | `END-07` | [`END-07-v1.png`](images/epilogue-20261229/END-07-v1.png) | Gen 2026-12-29 (producer): tân thời áo dài hồng tóc sóng ~18–19 (ref-08), nền phố mưa/quán, căn trục theo `END-03-v5` — **chờ QA độc lập + owner duyệt, chưa owner-approved** |
+| 9 | `END-09` | [`END-09-v1.png`](images/epilogue-20261229/END-09-v1.png) | Gen 2026-12-29 (producer): áo trắng học trò 16t ôm sách sân trường nắng (ref-02, tóc thẳng khô), căn trục theo `END-03-v5`, giữ 10s — **chờ QA độc lập + owner duyệt, chưa owner-approved** |
+| 10 | `END-01` | [`END-01-v2.png`](images/epilogue-20261229/END-01-v2.png) | Gen lại 2026-12-30 (producer, bố cục 2 lớp theo ảnh mẫu owner): cận lớn 3/4 bên phải ~45% khung hiện tại áo sẫm ôm nhật ký ~24–26 dấu vết rất nhẹ + bóng xa quay lưng cùng trang phục đi vào phố bình minh trái-trung + vùng trống tối bên trái cho chữ (không vẽ chữ), tiền cảnh cành/dưới mờ, 4 lớp sâu; ref `END-01-v1` identity/trang phục + `ref-08` phụ + ảnh mẫu bố cục ONLY. Tách hero 2.5D `images/hero-2.5d-20261229/END-01/` (cận = subject, bóng xa ở bg, fg rìa, bg harmonic không ghost). **QA độc lập Minor/PASS, owner duyệt 2026-12-30 (“OK tốt”)** |
+| 11 | `END-03` | [`END-03-v6.png`](images/epilogue-20261229/END-03-v6.png) | Gen lại 2026-12-30 (producer, bố cục 2 lớp): cận lớn 3/4 bên phải áo dài ren đỏ, identity chính ảnh mẫu `image-56f1cc52.png` dấu vết thời gian rất nhẹ, **cổ V xẻ sâu hơn v5 một xíu hở nhẹ phần ngực trên, vẫn tinh tế không phô** (owner bổ sung 2026-12-30) + bóng xa quay lưng ren đỏ đi vào phố đèn lồng trái-trung + vùng trống tối teal bên trái cho chữ, fg bokeh đèn đỏ trên/phải/dưới-phải, sáng đỏ chia trên da/cổ/ren. Candidate loại: `END-03-v6-candA-rejected.webp` (bokeh đỏ chiếm góc dưới-trái + mặt gầy/mệt hơn mẫu), `END-03-v6-candB-rejected.webp` (bóng xa lệch hẳn trái lấn vùng chữ) — không phải take, không push. Tách hero `images/hero-2.5d-20261229/END-03/`. **QA độc lập Minor/PASS, owner duyệt 2026-12-30 (“OK tốt”)** |
+| 12 | `END-05` | [`END-05-v2.png`](images/epilogue-20261229/END-05-v2.png) | Gen lại 2026-12-30 (producer, bố cục 2 lớp): cận lớn 3/4 bên phải lấy chồng gấm đỏ rượu, búi rủ cô dâu, dây chuyền vàng, mắt trống ~19–20, giữ identity/trang phục `END-05-v1` owner vừa nói đạt + bóng xa quay lưng cô dâu cùng gấm/búi đi vào cổng cưới trái-trung + vùng trống tối bên trái cho chữ, fg bokeh nến/cột cổng, sáng nến ấm chia mặt/gấm/vàng. Tách hero `images/hero-2.5d-20261229/END-05/`. **QA độc lập Minor/PASS, owner duyệt 2026-12-30 (“OK tốt”)** |
+| 13 | `END-07` | [`END-07-v2.png`](images/epilogue-20261229/END-07-v2.png) | Gen lại 2026-12-30 (producer, bố cục 2 lớp, pilot khóa bố cục): cận lớn 3/4 bên phải tân thời áo dài hồng tóc sóng ~19–20 + bóng xa quay lưng áo hồng đi vào phố mưa/quán trái-trung + vùng trống tối bên trái cho chữ, fg bokeh quán dưới-phải, sáng hồng ấm/quán chia mặt, nền mưa teal lạnh. Tách hero `images/hero-2.5d-20261229/END-07/`. **QA độc lập Minor/PASS, owner duyệt 2026-12-30 (“OK tốt”)** |
+| 14 | `END-09` | [`END-09-v2.png`](images/epilogue-20261229/END-09-v2.png) | Gen lại 2026-12-30 (producer, bố cục 2 lớp): cận lớn 3/4 bên phải học sinh áo trắng 16 tuổi tóc thẳng khô ôm sách + bóng xa quay lưng áo trắng đi vào sân trường nắng trái-trung + vùng trái bóng râm tối cho chữ (không vẽ chữ), fg lá nắng trên-phải, sáng nắng lá chia mặt/áo trắng. Candidate loại `END-09-v2-candA-rejected.webp` (vùng trái sáng nắng, không có vùng tối cho chữ) — không phải take, không push. Tách hero `images/hero-2.5d-20261229/END-09/`. **QA độc lập Minor/PASS, owner duyệt 2026-12-30 (“OK tốt”)** |
 
 ## 5. Trạng thái đồng bộ, Tự kiểm chứng & Bước tiếp theo
 
@@ -1699,6 +1709,6 @@
   - **Đồng bộ neo & Anti-Stage Gate (`2026-12-28`):** khóa Quý **`vét than sẫm`** theo `assets/anchors/boards/board-quy.png` (thay cho `02-quy-anchor.png` cũ đã xóa) trên toàn file; khóa **khuyên tai nụ tròn nhỏ (stud)** đồng nhất trên các cảnh đèn đỏ `SC-01` (`KF01`, `KF01a`, `KF01d`, `KF06`, `KF06a`, `KF06b`, `KF07`, `KF07a`, `KF07b`, `KF10`, `KF10a`, `KF11`, `KF11a`); làm rõ hướng sáng cửa hé `SC-01-KF01`/`SC01-KF01a`; viết lại `SC-03.01` (`KF02..KF06`) theo [BP-05](../../../../Channel/visual-references/README.md) (`KF03` tách 2 nhịp montage, **0** cutaway hộp búp bê; `KF04` bám `bp05-do-03` cột chia sáng/tối + neo cha `~50t vét thẳng`; `KF05` bám `bp05-do-02`; `KF06` bám `bp05-do-01` đôi giày đen đồng màu hai chiếc).
 - **Trạng thái đồng bộ các tài liệu đi kèm (đã kiểm trực tiếp trên ổ đĩa):**
   1. [06_VISUAL_STORYBOARD.md](06_VISUAL_STORYBOARD.md) và [06b_AUDIO_DESIGN.md](06b_AUDIO_DESIGN.md): **đã đồng bộ bản khóa `2026-12-27`, chuẩn `BP-05` & hook `SC-01` mới (`2026-12-28`)** (`21` cảnh / `785` câu / `166` `KF` + `10` `END`, bổ sung gợi ý `POV/BP-05` khớp 1:1 trong cột camera của `06_VISUAL_STORYBOARD.md`, giữ nguyên toàn bộ mã `06b` và `Approach A/B/C`).
-  2. **Tài liệu `subframes/*.md` (`19/20` cảnh đã nâng cấp 11 cột `BP-05`):** toàn bộ **`SC-03..SC-20` (`753` shot cần gen / `1,321` dòng)** trong [SC02-05.md](subframes/SC02-05.md), [SC06-09.md](subframes/SC06-09.md), [SC10-12.md](subframes/SC10-12.md), [SC13-15.md](subframes/SC13-15.md), [SC16-20.md](subframes/SC16-20.md) **đã nâng cấp đầy đủ** lên 11 cột `BP-05` (`7` trụ + `Inline State` + `LOCKED`/`OPEN`). Riêng **`SC-02` (`52` dòng)** giữ bảng `8` cột cũ (đã gen & chờ owner duyệt); cần nâng trước nếu gen lại qua Anti-Stage Gate.
+  2. **Tài liệu `subframes/*.md` (`19/20` cảnh đã nâng cấp 11 cột `BP-05`):** toàn bộ **`SC-03..SC-20` (`753` shot cần gen / `1,321` dòng)** trong [SC02-05.md](subframes/SC02-05.md), [SC06-09.md](subframes/SC06-09.md), [SC10-12.md](subframes/SC10-12.md), [SC13-15.md](subframes/SC13-15.md), [SC16-20.md](subframes/SC16-20.md) **đã nâng cấp đầy đủ** lên 11 cột `BP-05` (`7` trụ + `Inline State` + `LOCKED`/`OPEN`). Riêng **`SC-02` (`52` dòng)** giữ bảng `8` cột cũ (đã gen & owner duyệt 2026-12-29); cần nâng trước nếu gen lại qua Anti-Stage Gate.
   3. **`Hero 2.5D` tại `SC-15` đã chốt (`2026-12-28`, đồng bộ `1d6bde98`):** khóa **`SC-15-KF07`** (`SC15-KF07a`, **`6.4 s`** — *Ngã ba 2 cánh cửa chưa đóng mà Huyền không dám gõ*), tổng `Hero 2.5D` toàn phim **`12 (63.0 s) + 5 Epilogue (41.0 s) = 17 (104.0 s)`**.
   4. **Pilot hình ảnh & Audit timeline thật:** duyệt pilot đại diện (Huyền các ngữ cảnh áo trắng / quần trắng / tân thời / gấm cưới / xó bếp / áo nâu / măng tô / đèn đỏ; Kim không ria/kính; Tân vét trắng mặt thường; bà ấm áo đen) kiểm contact sheet da mịn matte trước khi gen hàng loạt; trước khi render preview dài/final phải chạy **Timeline Realization Audit** (`cinematic-presentation.md §8`: % thời lượng camera job, hướng pan, hero depth, particle restraint, Foley coverage, dialogue QC).

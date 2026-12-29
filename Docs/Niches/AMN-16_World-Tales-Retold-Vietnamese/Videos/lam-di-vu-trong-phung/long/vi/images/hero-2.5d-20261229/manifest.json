@@ -1,0 +1,155 @@
+[
+ {
+  "code": "SC01-KF01a",
+  "src": "images/sc01-20261229/SC01-KF01a-v3.png",
+  "size": "1920x1080",
+  "parallax": "Push-in nhẹ",
+  "qc": "QC viền tóc & khung cửa",
+  "sub_cov": 0.041,
+  "fg_cov": 0.27
+ },
+ {
+  "code": "SC01-KF06a",
+  "src": "images/sc01-20261229/SC01-KF06a-v6.png",
+  "size": "1920x1080",
+  "parallax": "Reveal chậm",
+  "qc": "cấm ghost mép tay; take v6 giữ nguyên",
+  "sub_cov": 0.132,
+  "fg_cov": 0.22
+ },
+ {
+  "code": "SC02-KF01a",
+  "src": "images/sc02-20261229/SC02-KF01a.png",
+  "size": "2048x1152",
+  "parallax": "Drift ngang dịu",
+  "qc": "dust nhẹ ngoài mặt; fg tán lá",
+  "sub_cov": 0.056,
+  "fg_cov": 0.278
+ },
+ {
+  "code": "SC03-KF01a",
+  "src": "images/sc03-20261229/SC03-KF01a.png",
+  "size": "2048x1152",
+  "parallax": "Push-in ngắn 3s",
+  "qc": "fg cạnh bàn/báo",
+  "sub_cov": 0.074,
+  "fg_cov": 0.132
+ },
+ {
+  "code": "SC05-KF01a",
+  "src": "images/sc05-20261229/SC05-KF01a-v2.png",
+  "size": "2048x1152",
+  "parallax": "Drift ngang chậm",
+  "qc": "sub Huyền&Lưu; fg phong bì/mép bàn",
+  "sub_cov": 0.238,
+  "fg_cov": 0.105
+ },
+ {
+  "code": "SC07-KF01a",
+  "src": "images/sc07-20261229/SC07-KF01a.png",
+  "size": "2048x1152",
+  "parallax": "Hold vi mô",
+  "qc": "cấm halo xanh quanh tóc Lưu; fg gồm lưng Huyền/ghế tiền cảnh + mép cửa phải",
+  "sub_cov": 0.038,
+  "fg_cov": 0.244
+ },
+ {
+  "code": "SC08-KF12a",
+  "src": "images/sc08-20261229/SC08-KF12a-v2.png",
+  "size": "2048x1152",
+  "parallax": "Quiet-hold ≤1.04",
+  "qc": "0 particle; fg khe/cánh cửa trái",
+  "sub_cov": 0.228,
+  "fg_cov": 0.17
+ },
+ {
+  "code": "SC09-KF01a",
+  "src": "images/sc09-20261229/SC09-KF01a-v4.png",
+  "size": "2048x1152",
+  "parallax": "Push-in chậm",
+  "qc": "sub Huyền+Kim (tránh lỗ); fg ly/hoa mờ",
+  "sub_cov": 0.342,
+  "fg_cov": 0.21
+ },
+ {
+  "code": "SC11-KF01a",
+  "src": "images/sc11-20261229/SC11-KF01a.png",
+  "size": "2048x1152",
+  "parallax": "Drift thoáng gió núi",
+  "qc": "sub xe+Huyền+Tân cạnh xe; fg cỏ dưới",
+  "sub_cov": 0.111,
+  "fg_cov": 0.293
+ },
+ {
+  "code": "SC13-KF12a",
+  "src": "images/sc13-20261229/SC13-KF12a.png",
+  "size": "2048x1152",
+  "parallax": "Pull-back chậm",
+  "qc": "Huyền cao hơn đám đông là chủ ý owner; fg khách tiền cảnh dưới",
+  "sub_cov": 0.025,
+  "fg_cov": 0.181
+ },
+ {
+  "code": "SC15-KF07a",
+  "src": "images/sc15-20261229/SC15-KF07a.png",
+  "size": "2048x1152",
+  "parallax": "Quiet-hold ≤1.04",
+  "qc": "sub Huyền nhỏ lưng ôm va ly; fg mép cổng hai rìa",
+  "sub_cov": 0.012,
+  "fg_cov": 0.25
+ },
+ {
+  "code": "SC20-KF01a",
+  "src": "images/sc20-20261229/SC20-KF01a.png",
+  "size": "2048x1152",
+  "parallax": "Quiet-hold sáng trong",
+  "qc": "sub cửa sổ/phố; fg rèm trái + người/vở phải-dưới",
+  "sub_cov": 0.267,
+  "fg_cov": 0.652
+ },
+ {
+  "code": "END-03",
+  "src": "images/epilogue-20261229/END-03-v6.png",
+  "size": "2048x1152",
+  "parallax": "Parallax ngược 2 lớp",
+  "qc": "chờ QA lại lớp fg + owner duyệt; bản 2 lớp cổ V sâu hơn một xíu hở nhẹ ngực trên; cận phải = subject, bóng lưng xa ở bg, fg 3 đèn lồng ellipse feather theo quầng đỏ (producer fix 2026-12-30 sau QA Major mép thẳng polygon, chưa QA lại); vùng trái tối cho chữ",
+  "sub_cov": 0.358,
+  "fg_cov": 0.092
+ },
+ {
+  "code": "END-01",
+  "src": "images/epilogue-20261229/END-01-v2.png",
+  "size": "2048x1152",
+  "parallax": "Parallax ngược; push-in neo mắt",
+  "qc": "chờ QA độc lập + owner duyệt; bản 2 lớp: cận phải ôm vở = subject, bóng lưng xa ở bg, fg cành/dưới-trái; vùng trái tối cho chữ",
+  "sub_cov": 0.331,
+  "fg_cov": 0.12
+ },
+ {
+  "code": "END-05",
+  "src": "images/epilogue-20261229/END-05-v2.png",
+  "size": "2048x1152",
+  "parallax": "Parallax ngược; push-in",
+  "qc": "chờ QA độc lập + owner duyệt; bản 2 lớp gấm đỏ rượu búi rủ + dây chuyền vàng; cận phải = subject, bóng lưng cô dâu ở bg, fg cột nến trái/cổng phải",
+  "sub_cov": 0.255,
+  "fg_cov": 0.133
+ },
+ {
+  "code": "END-07",
+  "src": "images/epilogue-20261229/END-07-v2.png",
+  "size": "2048x1152",
+  "parallax": "Parallax ngược; pull-back",
+  "qc": "chờ QA độc lập + owner duyệt; bản 2 lớp áo hồng tân thời; cận phải = subject, bóng lưng xa ở bg, fg bokeh quán dưới-phải",
+  "sub_cov": 0.308,
+  "fg_cov": 0.1
+ },
+ {
+  "code": "END-09",
+  "src": "images/epilogue-20261229/END-09-v2.png",
+  "size": "2048x1152",
+  "parallax": "Parallax ngược; push-in ≤1.05, giữ 10s",
+  "qc": "chờ QA độc lập + owner duyệt; bản 2 lớp áo trắng 16t; cận phải = subject, bóng lưng xa ở bg, fg lá trên-phải; trái bóng râm tối cho chữ",
+  "sub_cov": 0.291,
+  "fg_cov": 0.055
+ }
+]

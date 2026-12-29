@@ -117,3 +117,8 @@
 | `SC14-KF06b2-v2.png` | **Minor** | **Đạt:** chăn/ga focal nay là vải bông **ngà xám sờn, khử hẳn bão hòa teal** của bản gốc — nếp nhăn/xơ vải đọc là cotton cũ, không còn impasto lụa/nước, khớp continuity ga xám đêm đầu; vệt vàng khe cửa hành lang yếu ở BG phải. | **Giữ ý đồ:** crop tay đếm đủ **5 ngón** — ngón cái đè trên nếp chăn (móng rõ) + 4 ngón dài co siết xếp chồng dưới (đốt/móng riêng từng ngón, út dưới cùng), grip đúng vật lý vải bị vò giữa cái và các ngón; thành giường sắt tối gỉ FG chéo khung kẹp tay đơn độc, tay áo cánh kem bạc màu rìa trái, phòng tối lạnh/sàn ẩm BG, 0 lộ mặt/thân thể, 0 gợi dục — đúng ranh giới cuối đêm đầu, đối lập chai lì KF09. **Minor DEF-6/8 giữ:** da ngón/cổ tay hơi bóng ẩm dưới vệt sáng, tờ giấy tường BG có vệt mờ giả chữ (không đọc được chữ nào ở full-size), khe cửa hé sáng rõ hơn "vệt cực yếu" một nấc; không phá eye-path thành sắt → tay siết → bóng tối/khe cửa, không chặn timeline. | `ACCEPT_MINOR` — đủ điều kiện trình owner duyệt, không gen lại vì các lỗi này |
 
 **Verdict hồi quy: KF06b2-v2 Minor giữ, hết Major chặn timeline của khung này.** Lô tactile SC14 nếu thay take bằng v2: **PASS 0 / Minor 2 / Major 0 / Critical 0** — trình owner duyệt; owner là mắt cuối, internal QA không phải owner duyệt.
+
+
+## Owner duyệt — 2026-12-29
+
+Owner duyệt toàn bộ take SC14 (42 hình) ngày 2026-12-29. Trạng thái take trong `06_COMIC_PAGE_DIRECTION.md` đã cập nhật thành owner duyệt 2026-12-29.

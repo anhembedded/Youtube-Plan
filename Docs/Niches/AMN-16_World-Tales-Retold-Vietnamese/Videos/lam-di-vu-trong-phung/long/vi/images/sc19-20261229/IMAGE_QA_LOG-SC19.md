@@ -87,3 +87,8 @@
 - **Fix Check (DEF-3 tay thiếu ngón): ĐẠT.** Crop zoom 2× đếm đủ **5 đầu ngón / 5 móng tách khe rõ**: út ngắn nhất phía trên-trái (móng nhỏ), nhẫn, giữa, trỏ dài xòe quạt trên bìa, **ngón cái tách riêng phía dưới hướng về camera**; mỗi ngón có bóng riêng trên bìa vở tối, khớp/cổ tay/cuff liền mạch, 0 ngón nhập/khuất/thừa. Hết lỗi 3 ngón (v1) → 4 ngón (v6).
 - **Director-Intent Regression Check: ĐẠT phần lớn.** Tay đặt chắc phẳng trên **vở mỏng sờn khép 0 chữ** (bìa trống tuyệt đối, gáy/mép trang mòn rìa trái), đèn dầu vàng hắt thật từ trước-trái rõ đốt/móng tay + nửa mặt, light split mạnh ấm vàng tay/mặt vs khe cửa teal trái vs rèm đỏ phải; 4 lớp anti-stage thật khác scale/blur/light (FG chén sứ hoa xanh cắt rìa trái → MG tay/vở nét focal → near-BG mặt/vai người dẫn lệch phải → far-BG khe teal + rèm đỏ), bàn chéo lệch trục, không dàn hàng/postcard; mắt thẳng ngang sang trái, kiên định không né (hết lỗi mắt xuống-phải v6), `[NO-HUMOR ZONE]` 0 đùa, 0 chữ/UI.
 - **Minor còn lại:** DEF-1 mặt vẫn bảnh sắc nét kiểu idol (hàm gọn, mày rậm) hơn khóa plain ~24–26t — systemic Minor vòng 1, không riêng khung này; DEF-3 tay tiền cảnh phóng đại theo phối cảnh (ngón dài, đốt tay gân/nhăn hơi già hơn tuổi khóa) và vở khổ lớn hơn vở mỏng thường, tay phẳng trên bìa thay vì ôm gáy vở như brief gốc — đọc vẫn là cái đặt tay dứt khoát, không phá subtext cam kết. Giữ chờ owner duyệt gu, không bắt gen lại.
+
+
+## Owner duyệt — 2026-12-29
+
+Owner duyệt toàn bộ take SC19 (12 hình) ngày 2026-12-29. Trạng thái take trong `06_COMIC_PAGE_DIRECTION.md` đã cập nhật thành owner duyệt 2026-12-29.

@@ -137,3 +137,58 @@ A = trước update identity, B = mặt Huyền mới theo ảnh mẫu. Take tro
 - SC16-KF05a: **A** — `SC16-KF05a-v3.png`
 
 SC16-KF01a/KF01b chưa có bản B (tool chặn) nên không nằm trong vòng chọn này, giữ take hiện tại.
+
+---
+
+# IMAGE QA LOG — SC16 (2026-12-29)
+
+> Phạm vi mục này: QA độc lập 2 khung mới `SC16-KF01a-v5.png` + `SC16-KF01b-v4.png` (2048×1152), đối chiếu brief/take `06_COMIC_PAGE_DIRECTION.md` + `subframes/SC16-20.md` mục SC16 `KF01a/KF01b`, khóa Huyền đèn đỏ trong `06`, và ảnh mẫu owner `image-56f1cc52.png` (identity chính).
+> Tiêu chí owner áp dụng: mặt đúng ảnh mẫu ~24–26 vẫn đẹp trẻ, dấu vết thời gian rất nhẹ (không già/nặng), phóng khoáng/đời, biểu cảm nhẹ; ánh sáng bản A đỏ thật hắt da/cổ/ren, nửa sáng nửa chìm, split mạnh (không phẳng kiểu B); áo dài ren đỏ cổ V nhỏ hở nhẹ tinh tế, tóc xõa khô, son muted, stud tròn nhỏ vàng một hạt; 4 lớp depth, anti-stage, vở mỏng, tay đúng giải phẫu, 0 chữ, không kịch/copy.
+> Phương pháp: mở từng ảnh full-size + crop zoom mặt/tay (đếm ngón tay rõ). Section QA độc lập, không gen/sửa ảnh. **Chưa cập nhật take `06`, chưa commit/push.** Internal QA không phải owner duyệt.
+
+## Kết luận mục này
+
+**REVISE 1 FRAME — PASS 0 · Minor 1 · Major 1 · Critical 0**
+
+| Frame / file | Verdict | DEF | Bằng chứng / lý do cụ thể | Fix route |
+|---|---|---|---|---|
+| `SC16-KF01a` `SC16-KF01a-v5.png` (md5 `f808d0b86664b19df4b087899d0ed88a`) | **Major** | DEF-2/DEF-6 (khóa stud), DEF-6 (đạo cụ thừa), DEF-3 phụ | **Defect chính — khuyên tai sai khóa:** zoom mặt thấy trên dái tai một hạt nhỏ **cộng một hạt tròn lớn treo phía dưới dái tai**, đọc thành khuyên giọt/ngọc hai phần kiểu ảnh mẫu, không phải **stud tròn nhỏ vàng một hạt** đã khóa đồng nhất SC-01/SC-16. **Đạo cụ thừa:** zoom tay thấy vật đen nhọn kiểu đầu bút thò dưới đầu ngón trỏ ở mép vở — brief chỉ có quyển vở sờn cạnh gối, không có bút. **Tay trái phụ:** khối da trơn không ngón rõ, đọc hơi cụt trên đùi/ren (tay phải chính: 4 ngón thấy rõ, ngón còn lại khuất hợp lý, không thừa ngón). Phần đạt: mặt 3/4 cúi xuống, nét mày/mũi/môi/cằm cùng họ identity ảnh mẫu, trẻ ~22–25, má đầy, mệt rất nhẹ, không già/nặng, biểu cảm nhẹ không kịch; ánh sáng A đỏ thật rất mạnh — đèn chụp đỏ phải khung hắt đỏ tường/ren/cổ/hàm, mặt nửa ấm sáng nửa chìm trong tóc/bóng, split rõ không phẳng; áo ren đỏ tay dài, cổ V nhỏ hở nhẹ tinh tế, son muted; 4 lớp rõ (FG 2 chai bia + mép bàn mờ → MG Huyền/giường/vở → near-BG bàn đèn/vách đỏ → far-BG Quý + Tôi chìm bóng phải), anti-stage, vở mỏng 0 chữ, không copy pose ảnh mẫu. Lấn cấn phụ: vài sợi tóc trước trán/má trông ẩm/bết sợi hơn tóc khô đã khóa; tư thế khá tĩnh/hiền, “phóng khoáng” chưa rõ bằng độ đời. | Producer sửa đúng defect: ưu tiên `REGIONAL_INPAINT` khuyên tai thành **một** stud vàng nhỏ sát dái tai + xóa vật kiểu bút ở mép vở (giữ nguyên mặt/pose/ánh sáng A/4 lớp); nếu inpaint không sạch thì `REGEN_PACKET` theo brief + identity mẫu, **không** dùng khung lỗi này làm layout ref. Tay trái/tóc ẩm chỉ sửa kèm nếu không làm hỏng khung. |
+| `SC16-KF01b` `SC16-KF01b-v4.png` (md5 `b3af83e9fb6006a1422a8bd6e638999f`) | **Minor — giữ, chờ owner duyệt** | DEF-6/DEF-7/DEF-3 nhẹ | Mặt 3/4 cúi lớn, rõ hơn `KF01a`: mày/mũi/môi/cằm cùng họ identity ảnh mẫu, trẻ ~23–25, má đầy, mí mệt rất nhẹ, không già/hóp/nặng, biểu cảm nhẹ, mắt khô nhìn xuống vở, không kịch/copy. Ánh sáng A đỏ thật: chụp đèn đỏ FG trái, đỏ hắt mạnh lên tay/cổ/ren/gối, mặt ấm một phía và phía kia chìm vào tóc/bóng nâu — split đạt, không phẳng kiểu B (mặt ấm đều hơn `KF01a-v5` một chút). Áo ren đỏ tay ren xuyên nhẹ, cổ V nhỏ hở nhẹ tinh tế, son muted; **stud một hạt tròn vàng nhỏ sát dái tai — đúng khóa** (zoom mặt xác nhận). Tay phải đặt vở: 4 ngón thấy rõ, không thừa/thiếu đọc được, ngón còn lại khuất sau các ngón/vở hợp lý; vở mỏng, 0 chữ. Depth/anti-stage: FG chụp đèn + chai mờ trái → MG gối/Huyền/vở → BG vách tối; lớp far thứ 4 yếu (vách phẳng, nửa phải khung là khoảng tối trống) nhưng vẫn có tách lớp focus/sáng và không stage/hàng ngang. Minor còn lại: sợi tóc trước trán/má trông ẩm/bết sợi, chưa khô hẳn theo khóa; tay trái phụ phía sau nhập thành khối mờ ít ngón (nhỏ, ngoài focal); dáng áo đọc thiên váy ren hơn tà áo dài vì ngồi khép, eo/tà ít rõ. | `ACCEPT_MINOR` — không gen lại vì các điểm trên; owner quyết gu (tóc ẩm nhẹ + khoảng tối phải khung) khi duyệt. |
+
+## Regression gate (khung v2+)
+
+| Frame | Fix Check | Director-Intent Regression Check |
+|---|---|---|
+| `SC16-KF01a-v5` | Ánh sáng A/split mạnh, mặt trẻ identity mẫu, áo V nhỏ, 4 lớp: đạt. **Chưa đạt:** stud một hạt (thành khuyên hai phần) + đạo cụ bút thừa. | Ý đồ brief giữ: WS khép vòng phòng đèn đỏ, Huyền cạnh gối/vở, 2 chai bia FG, Quý + Tôi lặng far-BG, không ai nhìn ai, NO-HUMOR. Không trôi shot-size/eyeline; defect nằm ở chi tiết khóa, không phải staging. |
+| `SC16-KF01b-v4` | Stud một hạt, ánh sáng A đỏ, mặt trẻ identity mẫu, tay đặt vở: đạt. | Ý đồ brief giữ: MS 3/4 ngang giường, tay đặt vở cạnh gối, mắt nhìn xuống gáy vở, đèn/chai FG, vách tối BG. Lớp far yếu hơn brief 4 lớp lý tưởng nhưng không phá subtext/eyeline/withhold. |
+
+## Hệ thống / caveat
+
+- **Tóc ẩm/bết sợi là Minor hệ thống cả 2 khung** (sợi trước trán/má bóng và dính sợi, gần tóc ướt của ảnh mẫu hơn tóc xõa khô đã khóa). Ở `KF01b-v4` chỉ Minor giữ; nếu owner thấy đây là khóa cứng, producer cần sửa ở prompt/brief vòng sau (`BRIEF_FIX` nhấn tóc khô tơi), không tự nâng Major cho cả bộ trong mục này.
+- Identity cả 2 khung đều cúi 3/4 nên đối chiếu ảnh mẫu kém chắc hơn mặt chính diện; kết luận dựa trên họ nét mày–mũi–môi–cằm + tuổi/độ đầy má, owner vẫn là người chốt gu/identity cuối.
+- `SC16-KF01a-v5` Major: không đưa vào timeline/take trước khi producer sửa stud + vật kiểu bút và QA lại. `SC16-KF01b-v4` Minor: đủ điều kiện trình owner duyệt.
+- Chưa sửa take `06` (vẫn trỏ bản cũ), chưa canonical hoá, chưa commit/push.
+
+## Producer log — sửa Major KF01a-v5 → v6 2026-12-29 (chưa QA độc lập, chưa PASS)
+
+Intent-Lock Diff: KEEP mặt identity mẫu `image-56f1cc52.png`, pose ngồi cạnh gối mắt khô nhìn xuống, ánh sáng A đỏ split mạnh, áo ren đỏ cổ V nhỏ tay ren dài, 4 lớp (chai FG → Huyền/vở MG → bàn đèn near-BG → Quý + Tôi far-BG), vở mỏng 0 chữ; CHANGE khuyên hai phần → stud tròn nhỏ vàng một hạt sát dái tai, xóa vật kiểu bút dưới ngón trỏ mép vở, tay trái phụ khối trơn → rõ ngón tự nhiên. Route: `REGIONAL_INPAINT` từ v5 (1 request, sạch — không cần REGEN_PACKET). Producer tự soi full-size + zoom tai/tay: stud một hạt không giọt treo, hết vật bút, tay trái đủ 5 ngón (cái + 4), tay phải 4 ngón thấy rõ không thừa; mặt/pose/sáng/lớp giữ nguyên. File: `SC16-KF01a-v6.png` 2048×1152 (md5 `e26f272c2441792157060701f3c6560c`), không ghi đè v5. Chưa tự PASS, chưa sửa take `06`, chờ image-qa độc lập + owner duyệt. Không commit/push.
+
+## QA độc lập kiểm cuối — SC16-KF01a-v6 2026-12-29 (section image-qa riêng, không phải producer)
+
+> Soi full-size 2048×1152 (md5 `e26f272c2441792157060701f3c6560c`) + zoom crop ×3 tai/mặt và hai tay/vở, đối chiếu v5 Major ở trên, brief `subframes/SC16-20.md` §SC16-KF01a, ảnh mẫu identity `image-56f1cc52.png`. Không gen/sửa, không sửa take `06`, không commit/push. Internal QA không phải owner duyệt.
+
+**Verdict: Minor — `ACCEPT_MINOR`, đủ điều kiện trình owner duyệt (PASS 0 / Minor 1 / Major 0 / Critical 0 cho khung này).**
+
+| Kiểm | Kết quả |
+|---|---|
+| Fix 1 — khuyên tai (DEF-2/6 Major v5) | **Đã sửa.** Zoom tai: đúng **một stud tròn nhỏ vàng sát dái tai**, hạt giọt/ngọc lớn treo dưới dái tai của v5 biến mất hoàn toàn. Đúng khóa stud SC-01/SC-16, không copy khuyên giọt của ảnh mẫu. |
+| Fix 2 — vật kiểu bút ở mép vở (DEF-6 Major v5) | **Đã sửa.** Zoom tay/vở: vật đen nhọn thò dưới ngón trỏ biến mất; đầu ngón trỏ chạm mép vở sạch, không đạo cụ thừa, vở mỏng 0 chữ. |
+| Fix 3 — tay trái phụ khối trơn/cụt (DEF-3 phụ v5) | **Đã sửa.** Zoom đếm ngón: tay trái (phải khung) rõ **đủ 5 ngón** — cái tách riêng + trỏ/giữa/áp út/út thứ tự đúng, có móng, đặt tự nhiên trên đùi/ren. Tay phải (trái khung) 4 ngón thấy rõ chạm mép vở, ngón còn lại khuất hợp lý, **không thừa ngón** cả hai tay. |
+| Regression — mặt/identity | Không trôi: mặt 3/4 cúi xuống giữ nguyên họ nét mày–mũi–môi–cằm của ảnh mẫu, trẻ ~23–25, má đầy, mí mệt rất nhẹ, mắt khô nhìn xuống, biểu cảm nhẹ không kịch/hài, không già/nặng. |
+| Regression — ánh A / áo / 4 lớp / vở | Ánh A đỏ thật giữ nguyên: chụp đèn đỏ phải khung hắt đỏ tường/ren/cổ/hàm, mặt nửa ấm sáng nửa chìm tóc/bóng, split mạnh không phẳng. Áo dài ren đỏ tay ren dài hai bên khớp, cổ V nhỏ hở nhẹ tinh tế, son muted. 4 lớp rõ: FG 2 chai bia + mép bàn mờ → MG Huyền/giường/vở mỏng cạnh gối → near-BG bàn đèn dầu/vách đỏ → far-BG Quý + Tôi vét sẫm chìm bóng phải, anti-stage, không ai nhìn ai, `[NO-HUMOR ZONE]`, 0 chữ/nhãn đọc được. Đúng ý đồ brief WS khép vòng phòng đèn đỏ. |
+| Minor còn lại | DEF-6/3 nhẹ, kế thừa v5 (không phải hồi quy inpaint): vài sợi tóc trước trán/má vẫn trông ẩm/bết sợi hơn tóc xõa khô đã khóa; ngón tay hơi dài/gân so tuổi mặt; tư thế tĩnh/hiền, độ phóng khoáng chưa rõ. Không chặn timeline — owner quyết gu khi duyệt; nếu tóc khô là khóa cứng thì xử lý ở packet vòng sau (`BRIEF_FIX`), không gen lại riêng khung này. |
+
+
+## Owner duyệt + Drive — 2026-12-29
+
+Owner duyệt hai khung SC16 mới `SC16-KF01a-v6.png` và `SC16-KF01b-v4.png` ngày 2026-12-29. Đã lên Drive thay bản cũ `SC16-KF01a-v4.png` / `SC16-KF01b-v3.png` trong folder `takes-sc01-20-current-2026-12-29/sc16` (thay nội dung + đổi tên, giữ nguyên vị trí; folder sc16 vẫn đủ 14 take, không còn bản cũ). Trạng thái hai khung trong `06_COMIC_PAGE_DIRECTION.md` đã cập nhật thành owner duyệt 2026-12-29.
