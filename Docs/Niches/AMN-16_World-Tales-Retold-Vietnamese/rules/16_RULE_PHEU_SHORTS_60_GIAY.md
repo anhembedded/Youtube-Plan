@@ -55,6 +55,7 @@
 - [ ] Giọng CTA cuối đủ xem video dài + like + theo dõi; không link chữ trên hình
 - [ ] Thumbnail riêng từng Short
 - [ ] Hài lôi kéo người xem: 2–3 điểm hài rõ ở đầu/giữa theo setup → ngắt nhịp → punchline → phản ứng/callback (mục 15); bi cuối không hài/meme; điểm hài + mã hiệu ứng ghi trong kịch bản trước render
+- [ ] Đoạn cảm động bắt buộc (mục 17): kịch bản/QC ghi rõ mốc giây, vật/chi tiết kỷ niệm, hy sinh thầm lặng, chi tiết hé lộ mở nút thắt, khoảnh khắc lặng/nước mắt; đặt sau đoạn hài để tương phản bi hài, không giảng đạo lý/tổng kết đạo đức; thiếu đoạn cảm động = FAIL chưa giao duyệt
 - [ ] Hình mở đầu + thumbnail/cover gây tò mò click: mặt lớn biểu cảm mạnh/đang dở hành động, chi tiết lạ gây câu hỏi, chữ hook 2–4 từ thật lớn không che mặt, kiểm kích thước điện thoại nhỏ + crop 3:4/1:1, kèm QC sheet riêng ghi câu hỏi tò mò (mục 16)
 - [ ] Decode sạch toàn file, thời lượng/độ phân giải/fps đúng chuẩn, ghi số đo thật
 - [ ] Bảng đối chiếu khác biệt giữa các biến thể nền/ngôn ngữ đã lập và QC độc lập đã kiểm (mục 12); biến thể nào copy-paste là FAIL
@@ -150,3 +151,21 @@ Owner phán: "có rất nhiều video bị che mặt như thế này. các video
 6. Trước khi giao owner duyệt phải kiểm ở kích thước điện thoại nhỏ (thu nhỏ như lúc người xem lướt feed) và kiểm crop 3:4 + 1:1 (mục 8): mặt/biểu cảm vẫn rõ, chữ hook vẫn đọc trọn, chi tiết lạ vẫn thấy và vẫn gây tò mò trong cả hai crop. Không đạt ở kích thước nhỏ hoặc một crop là phải sửa hình/chữ, không đăng.
 7. QC sheet riêng cho hình mở đầu + thumbnail/cover từng Short: đính hình mở đầu, thumbnail/cover, bản thu nhỏ điện thoại và hai crop 3:4/1:1, kèm ghi rõ câu hỏi tò mò mà hình đặt ra cho người xem. Thiếu QC sheet này hoặc không nêu được câu hỏi tò mò là chưa qua QC, không giao owner duyệt, không hẹn giờ/đăng.
 8. Biến thể từng nền/ngôn ngữ (Việt/Nhật/Anh) phải làm lại hình mở đầu/thumbnail/chữ hook theo nền và ngôn ngữ đó (mục 12), vẫn giữ đủ chuẩn trên; không bê nguyên một hình/chữ đăng khắp nơi.
+
+## 17. Đoạn cảm động bắt buộc — tương phản bi hài (owner lệnh 2026-12-29, kèm Short tham chiếu cảm động: "tôi muốn những kịch bản sau này phải có một đoạn cảm động như thế này")
+
+Áp dụng cho MỌI kịch bản về sau: Short và video dài, mọi nền tảng, mọi ngôn ngữ (Việt/Nhật/Anh). Chỉ lấy cấu trúc cảm xúc của Short tham chiếu, không sao chép nội dung, nhân vật, lời thoại hay chi tiết của video tham chiếu; đoạn cảm động phải sinh ra từ chính nguyên tác/dữ kiện đã khóa của tác phẩm đang làm, không bịa chi tiết ngoài truyện.
+
+1. **Bắt buộc có ít nhất một đoạn cảm động rõ** trong mỗi kịch bản. Đoạn cảm động đặt SAU đoạn hài (mục 15) để tạo tương phản bi hài: hài lôi kéo người xem ở đầu/giữa, rồi cảm động giữ người xem ở lại và khiến họ nhớ truyện; không chèn hài/meme vào đoạn cảm động và đoạn bi cuối (mục 4, mục 15 khoản 5).
+2. **Cấu trúc đoạn cảm động (đủ các nhịp, theo thứ tự):**
+   - Hiểu lầm hoặc nỗi đau kéo dài: người xem (và/hoặc nhân vật trong truyện) tưởng nhân vật chính lạnh lùng, ích kỷ, vô tâm hoặc đáng trách.
+   - Vật kỷ niệm nhỏ giữ suốt đời: một vật/chi tiết nhỏ, cụ thể, được nhân vật giữ gìn qua năm tháng, là đầu mối cảm xúc xuyên suốt đoạn.
+   - Hy sinh/chịu khổ tích lũy thầm lặng: nhân vật âm thầm chịu thiệt, nhịn, gánh phần khổ về mình trong thời gian dài mà không kể công, không giải thích.
+   - Hành trình tìm sự thật: một nhân vật (hoặc người xem qua lời dẫn) lần theo vật kỷ niệm/dấu vết để hiểu chuyện thật phía sau.
+   - Chi tiết nhỏ mở nút thắt: một chi tiết rất nhỏ, cụ thể làm lộ ra sự thật và tháo nút hiểu lầm; không giải thích dài dòng thay cho chi tiết.
+   - Cái kết đảo ngược nhận thức: điều người xem tưởng là vô tâm/ích kỷ hóa ra là tình thương/hy sinh; nhận thức về nhân vật đảo ngược hoàn toàn.
+   - Phản ứng lặng, nước mắt: kết đoạn bằng khoảnh khắc lặng — ánh mắt, giọt nước mắt, câu nói ngắn nghẹn lại, khoảng lặng có chủ đích; tuyệt đối không giảng đạo lý, không tổng kết đạo đức, không câu kết luận "bài học là..." làm loãng cảm xúc.
+3. **Ví dụ áp dụng — Lão Hạc:** hiểu lầm Lão Hạc keo kiệt/khó hiểu → tiền dành dụm và mảnh vườn giữ nguyên cho con trai là vật/chi tiết kỷ niệm giữ suốt đời, Cậu Vàng là người thân cuối cùng bên cạnh → hy sinh thầm lặng: nhịn ăn, không dám tiêu tiền của con, bán Cậu Vàng trong đau đớn → ông giáo lần theo lời trăn trối gửi gắm tiền và mảnh vườn cho con → chi tiết nhỏ mở nút: lời trăn trối cho thấy mọi đồng tiền/mảnh vườn chưa từng là của riêng lão → đảo ngược nhận thức: không phải keo kiệt mà là tình cha giữ trọn cho con → phản ứng lặng của ông giáo, nước mắt, không giảng đạo lý.
+4. **Ghi rõ trong kịch bản và QC (cổng cứng):** kịch bản/shot plan phải ghi trước khi render đoạn cảm động gồm: mốc giây bắt đầu–kết thúc, vật/chi tiết kỷ niệm là gì, hy sinh thầm lặng nằm ở đâu, chi tiết nhỏ hé lộ mở nút thắt là gì, khoảnh khắc lặng/nước mắt ở giây nào, và vị trí tương quan với đoạn hài phía trước. QC độc lập kiểm đủ các mục này đối chiếu bản dựng thật (hình, giọng, nhạc chìm dưới giọng, không meme/hài chen vào đoạn cảm động).
+5. **Thiếu đoạn cảm động = FAIL:** kịch bản không có đoạn cảm động rõ, hoặc có nhưng thiếu nhịp cốt lõi (vật kỷ niệm, hy sinh thầm lặng, chi tiết hé lộ, khoảnh khắc lặng), hoặc kết bằng giảng đạo lý/tổng kết đạo đức, đều là FAIL — chưa giao owner duyệt, chưa render final, chưa hẹn giờ/đăng; phải viết lại kịch bản bổ sung đoạn cảm động rồi QC lại.
+6. **Biến thể nền/ngôn ngữ:** mỗi biến thể (mục 12) phải tự dựng đoạn cảm động theo cách khán giả nền/ngôn ngữ đó cảm nhận, giữ nguyên cấu trúc nhịp ở khoản 2 và dữ kiện nguyên tác; không copy-paste nguyên đoạn cảm động, lời thoại hay hình của bản gốc sang biến thể khác. Bản Nhật vẫn kèm bản Việt song song để owner duyệt.
