@@ -61,7 +61,7 @@ flowchart TD
 - Acceptance criteria and human gates only tighten (Constitution invariants 7, 8).
 
 ## 4. Reporting & Handoff
-- Lead with verdict (`APPROVE PILOT/BATCH`, `REVISE <N> FRAMES`, or `SYSTEMIC STOP — FIX BRIEF/ANCHOR`).
+- Lead with verdict (`APPROVE PILOT/BATCH`, `REVISE <N> FRAMES`, or `SYSTEMIC STOP — FIX BRIEF/ANCHOR`), recorded in [IMAGE_QA_LOG.template.md](../../../Docs/Documentary-System/common/artifact-templates/IMAGE_QA_LOG.template.md) (referencing `assets/anchors/README.md` and the exact `06` / `subframes/<batch>.md` rows).
 - Present the defect table + systemic root-cause notes + recommended fix route per frame.
 - Hand approved frames + verified list to `image-producer` (for Owner visual lock, manifest `md5`/size & Drive) → `storyboard` / `vidkit-operator` → `plan-qa` / `release-qc`. Hand failed frames back to `image-producer` (regen/inpaint — requires Owner delegation when spending credits) or `visual-director` (`BRIEF_FIX`).
 - **Pipeline position:** `visual-director` → `image-producer` *(prevents `DEF-1..DEF-8`)* → **`image-qa`** *(independent gate)* → Owner visual lock → `manifest` + Drive → `storyboard` / `vidkit-operator`.
