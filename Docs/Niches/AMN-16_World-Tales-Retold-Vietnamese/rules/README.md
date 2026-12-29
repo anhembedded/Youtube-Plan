@@ -7,6 +7,7 @@
 | Vai trò | File duy nhất (`1:1`) |
 | :--- | :--- |
 | `script-writer` | [script-writer.md](script-writer.md) |
+| `script-polisher` | [script-polisher.md](script-polisher.md) |
 | `visual-director` | [visual-director.md](visual-director.md) |
 | `image-producer` | [image-producer.md](image-producer.md) |
 | `image-qa` | [image-qa.md](image-qa.md) |
