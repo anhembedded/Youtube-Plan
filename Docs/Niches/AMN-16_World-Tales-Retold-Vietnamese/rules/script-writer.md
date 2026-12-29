@@ -27,8 +27,8 @@ Mở đầu bằng `## QUY ƯỚC VOICE / DIRECTION — BẮT BUỘC KHI GEN` (k
    - Ngay dòng sau là **blockquote thụt đúng 2 dấu cách (`  > `)** chứa duy nhất lời sẽ đọc thành tiếng.
    - **Quy tắc bộ tách lời đọc:** **chỉ** trích dòng `  > ` nằm ngay dưới dòng `- **T<id> · ...**`; **tuyệt đối KHÔNG** trích dòng `>` không thụt lề trong phần `## Đoạn kết (Epilogue) ... [HÌNH/ÂM — KHÔNG ĐỌC]`.
    - **Mã `T-ID` ổn định:** không đánh số lại câu đã khóa; chèn câu mới dùng hậu tố thập phân 2–3 tầng (`T001.01`, `T001.01.01`, `T009.026.901`) hoặc chữ cái (`T248.01a`–`e`, `T248.02a`–`f`).
-   - **Phân biệt thẻ `[...]`:** nhãn `[...]` trong `05_SCRIPT.md` (vd `[CH-9 tả cảnh]`, `[Chuyển cảnh văn học]`, `[Lời bình]`) là **ghi chú biên tập / ngữ cảnh**, **KHÔNG** đẩy thẳng vào TTS; chỉ dẫn diễn xuất cho ElevenLabs nằm riêng tại `05b_VOICE_PRODUCTION.md`.
-   - **Quy tắc viết lời `  > ` (tiết chế văn học):** Không giấu tình tiết hay cú chuyển quan trọng trong `[...]`. Cảm xúc phải **cảm được** qua lựa chọn từ ngữ, nhịp câu, hành động và khoảng nghỉ trong `  > ` — **không gọi tên cảm xúc thay nhân vật**. Câu càng đau càng viết ngắn, phẳng, ít tính từ.
+   - **Phân biệt thẻ `[...]`:** nhãn `[...]` trong `05_SCRIPT.md` (vd `[CH-9 tả cảnh]`, `[Chuyển cảnh văn học]`, `[Lời bình]`) **chỉ ghi ngữ cảnh cấu trúc/biên tập** — **cấm** nhét chỉ dẫn giọng/cảm xúc (`[run rẩy]`, `[nghẹn]`, `[thì thầm]`) vào đây và **KHÔNG** đẩy thẳng vào TTS; chỉ dẫn diễn xuất cho ElevenLabs nằm độc quyền tại `05b_VOICE_PRODUCTION.md`.
+   - **Quy tắc viết lời `  > ` (tiết chế văn học):** Không giấu tình tiết hay cú chuyển quan trọng trong `[...]`. Cảm xúc phải **cảm được** qua lựa chọn từ ngữ, nhịp câu, hành động và khoảng nghỉ trong `  > ` — **không gọi tên cảm xúc thay nhân vật**. Ở **đỉnh đau**, ưu tiên đối lập **câu dài dồn nén → câu cụt đánh rơi** (không băm đều cả cảnh thành chùm câu ngắn khô cứng).
    - **Tên vai:** ghi rõ `NGƯỜI DẪN` hoặc tên nhân vật (cảnh khóa xung đột tối thiểu `3` lượt thoại thật, không tóm tắt mất thoại); chọn **1 giọng kể hay phân vai đa giọng** do [voice-director.md](voice-director.md) chốt ở `05b`.
 
 2. **Block HÌNH / ÂM (tuyệt đối KHÔNG đọc, KHÔNG sinh giọng):**
@@ -68,6 +68,6 @@ Mở đầu bằng `## QUY ƯỚC VOICE / DIRECTION — BẮT BUỘC KHI GEN` (k
 - Ambience chạy xuyên cut; vùng lặng giữ room tone nhẹ (chỉ im tuyệt đối ở màn đen/trang trắng ngắn).
 
 ## 4. Cổng kiểm tra trước khi bàn giao sang `script-polisher` & `voice-director`
-- **Kiểm chất lượng kể chuyện:** mọi cảnh đều có xoay chuyển giá trị (`A → B`); đọc cảnh bi kịch ở giọng phẳng (*flat read*) vẫn thấy nặng; test che tên nhân vật phân biệt được vai; `3` câu cuối tập không giảng đạo.
+- **Kiểm chất lượng kể chuyện:** mọi cảnh đều có xoay chuyển giá trị (`A → B`); đọc cảnh bi kịch ở giọng phẳng (*flat read*) vẫn thấy nặng; test che tên nhân vật phân biệt được vai **nhờ cách nghĩ/nhịp nói/từ vựng (không tính đại từ xưng hô)**; `3` câu cuối tập không giảng đạo.
 - **Kiểm an toàn & bộ tách lời đọc:** rà theo **`YouTube EDSA`** ([01_EDITORIAL_RULES.md](01_EDITORIAL_RULES.md)) + `python .github/scripts/check_script_safety.py <05> --lang vi`; mọi câu thoại nằm ở `  > ` ngay dưới `- **T...**`, không dính `>` Epilogue, không có mã `VO-001` cũ.
 - **Bàn giao:** [script-polisher.md](script-polisher.md) *(gọt văn nói Việt, AI-slop, che tên, `[RED-03]`, `Meme Pass`)* → [voice-director.md](voice-director.md) *(độc quyền `05b_VOICE_PRODUCTION.md`, cắt mẫu `~5` phút đầu `~1.000` tiếng trước khi gen full, khóa timing thật `~−14 LUFS`)*.

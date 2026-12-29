@@ -1,6 +1,6 @@
 # Quy chuẩn Ngách `AMN-16` — Bản đồ `1:1` theo Chuyên gia
 
-> **Quy ước:** Mỗi vai trò chỉ đọc **đúng 1 file `<vai-trò>.md`** mang đúng tên của mình dưới thư mục này. Không cần nhảy qua nhiều file hay đoán giữa các bản cũ đánh số `00–15`.
+> **Quy ước & thứ tự ưu tiên:** Mỗi vai trò chỉ đọc **đúng 1 file `<vai-trò>.md`** mang đúng tên của mình dưới thư mục này. **Khi có mâu thuẫn, file `1:1` (`script-writer.md`, `script-polisher.md`, `voice-director.md`, …) luôn thắng các tài liệu nền đánh số `00–15` bên dưới.**
 
 ## 1. Điểm vào `1:1` cho từng vai trò (Active)
 

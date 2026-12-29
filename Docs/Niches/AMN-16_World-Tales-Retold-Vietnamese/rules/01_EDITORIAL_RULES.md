@@ -10,10 +10,10 @@
 
 | Mã | Nguyên tắc | Yêu cầu thực thi | Hành vi bị cấm |
 | :--- | :--- | :--- | :--- |
-| `[ED-PRIN-01]` | **Narrator Personality Pass** | Người kể là **người bạn mê truyện có cá tính, quan điểm, óc quan sát và khiếu hài hước riêng**; chủ động bình luận hành động, quyết định, thói hư tật xấu và nghịch lý trong truyện. | Cấm chỉ tóm tắt diễn biến khô khan như đọc biên bản hay audiobook nguyên văn. |
+| `[ED-PRIN-01]` | **Narrator Personality Pass** | **`Mode A`:** người kể là **người bạn mê truyện có cá tính, quan điểm, óc quan sát và khiếu hài hước riêng**; **`Mode B` (hiện thực/bi kịch tiết chế — xem [script-writer.md](script-writer.md)):** người chứng sắc lạnh, trầm tĩnh, hài khô rất tiết chế. | Cấm chỉ tóm tắt diễn biến khô khan như đọc biên bản hay audiobook nguyên văn; cấm ép giọng hài vào `Mode B`. |
 | `[ED-PRIN-02]` | **Kỹ thuật Hài qua Tình huống & Tương phản** | Tạo tiếng cười qua liên tưởng đời thường (đi làm, bảo mật, tài chính), châm biếm, *deadpan*, tương phản và nhận xét bất ngờ; xây chuỗi *callback / running joke* xuyên tập khi hợp cảnh. | Cấm hài nhảm phá logic nhân quả của truyện hoặc ép *"mỗi cảnh một câu chốt đùa"* theo công thức. |
 | `[ED-PRIN-03]` | **Tham khảo Định hướng Giải trí Không Sao chép** | Tham khảo cách tiếp cận người bạn trò chuyện của các kênh Việt Nam như *Vui Vẻ* và *Văn Vở* ở tinh thần gần gũi, dễ nghe và có chính kiến; phát triển bản sắc riêng cho `AMN-16`. | Cấm chép câu chữ, câu cửa miệng đặc trưng hoặc dàn ý video của bất kỳ kênh tham khảo nào. |
-| `[ED-PRIN-04]` | **Meme & Cultural Relevance Pass (Bắt buộc trước khóa script & tạo giọng)** | Nghiên cứu cộng đồng Facebook, nhóm meme, TikTok, Threads và văn hóa Gen Z Việt Nam đang thịnh hành tại thời điểm sản xuất; ghi nguồn, ngày nghiên cứu, ngữ cảnh, ý nghĩa và mức độ hợp khán giả trưởng thành (`02_EVIDENCE_RULES.md` §2). | Cấm áp quota meme tối thiểu; cấm nhồi slang khi tình huống chưa tạo cớ; cấm bịa trend hoặc che giấu nền tảng bị chặn. |
+| `[ED-PRIN-04]` | **Meme & Cultural Relevance Pass (chỉ bắt buộc với `Mode A`)** | Áp bắt buộc cho **`Mode A`** trước khóa script & tạo giọng: nghiên cứu nhóm meme/TikTok/Threads/văn hóa Gen Z Việt Nam hiện hành; ghi nguồn, ngày, ngữ cảnh, ý nghĩa (`02_EVIDENCE_RULES.md` §2). **`Mode B` không ép meme** (xem [script-writer.md](script-writer.md)). | Cấm áp quota meme tối thiểu; cấm nhồi slang khi tình huống chưa tạo cớ; cấm ép meme vào `Mode B`; cấm bịa trend hoặc che nền tảng bị chặn. |
 | `[ED-PRIN-05]` | **Tình tiết & Ngôn ngữ Khẩu ngữ (`[RULE-05-ORAL-SYNTAX]`)** | Mạch dẫn nối liên tục bằng ngữ nghĩa, câu hỏi tò mò, đối lập và hồi đáp; câu chữ bản thân đã tự diễn được (ngập ngừng, phản ứng khẽ, *deadpan*) trước khi gắn Audio Tags; giữ thì hiện tại khi đặt người xem vào khoảnh khắc truyện (`Production-Standard §2.2`). | Cấm văn phong dịch sách, công thức *"hiện hình → chốt slang"* lặp máy móc, hoặc dựa hoàn toàn vào tag để cứu câu viết phẳng. |
 | `[ED-PRIN-06]` | **Van Điều tiết Bi kịch (`[NO-HUMOR ZONE]`)** | Ngắt chất đùa rõ rệt trước các đoạn tử vong, tang lễ, áp bức hoặc nô lệ; nhường chỗ cho tông lắng, rõ, tôn trọng; không đặt tag hài ở vùng nghiêm. | Cấm chuyển tông đột ngột từ đùa cợt sang thương tâm trong cùng một hơi câu chưa có khoảng thở. |
 | `[ED-PRIN-07]` | **Kể chuyện có chiều sâu, không biến thành bài giảng** | Dữ kiện nguồn gốc/ghi công chỉ xuất hiện thật ngắn khi làm sâu payoff nhân vật (`T168–169` ở Ali Baba) hoặc chuyển xuống **Show Notes / mô tả** (`§2d`), giữ mức độ chắc chắn trung thực (`[F/I/H/U]`). Bản Short `9:16` là **Story Narrative Trailer** (độ dài tùy video) gợi tò mò dẫn sang bản dài. | Cấm mở lời hứa "lật hồ sơ khảo cứu" rồi biến đoạn kết thành bài giảng lịch sử văn bản, hoặc làm Short dạng tóm tắt kiến thức/bật mí hết kết cục (`Spoiler`). |
@@ -98,17 +98,12 @@ lại, không dựng lại nguyên tập nếu không cần.
 
 ### Cổng 1 — Script
 
-- Truyện là chủ đề, kiến thức chỉ đóng khung, kỹ thuật phục vụ truyện. Video dài
-  56–72 cảnh; không nén cảnh để kịp số lượng.
+- Truyện là chủ đề, kiến thức chỉ đóng khung, kỹ thuật phục vụ truyện. Số cảnh linh hoạt theo nhịp truyện (ghi chú cũ *56–72 cảnh* chỉ còn là mốc tham khảo lịch sử, không ép nén hay kéo dài cảnh).
 - Người dẫn là trục tuyến tính: nói rõ ai, ở đâu, chuyện gì, vì sao; thoại nhân
   vật dồn ở điểm nút, cảnh khóa tối thiểu 3 lượt thoại, thoại mượt đủ ý.
-- Hài duyên dáng/châm biếm + bi kịch cuốn hút theo chất riêng từng tập; meme đại
-  chúng chọn lọc chủ yếu ở lời người dẫn, không phá cao trào/bi kịch, không giảng đạo.
-- Hook quảng cáo cường điệu mà đúng truyện ngay giây đầu, chữ lớn, cắt nhanh, câu
-  hỏi treo gây tò mò, chưa lộ nguyên nhân/kết cục. Tên tác giả (nếu có) ở intro
-  và credits.
-- Mỗi dòng thoại có thẻ biểu cảm/cường độ/điểm ngắt và phân loại [THOẠI] /
-  [SUY NGHĨ] / [DẪN] trước khi lồng tiếng.
+- Hài duyên dáng/châm biếm + bi kịch cuốn hút theo `Tone Mode A/B` từng tập (xem [script-writer.md](script-writer.md)); meme đại chúng chỉ bắt buộc ở `Mode A`, không phá cao trào/bi kịch, không giảng đạo.
+- Hook sắc đúng truyện ngay giây đầu, chữ lớn, cắt nhanh, câu hỏi treo gây tò mò, chưa lộ nguyên nhân/kết cục *(bỏ yêu cầu "cường điệu quảng cáo" cũ với `Mode B`)*. Tên tác giả (nếu có) ở intro và credits.
+- *(Đã thay bởi [script-writer.md](script-writer.md) & [voice-director.md](voice-director.md)):* không còn gắn thẻ `[THOẠI] / [SUY NGHĨ] / [DẪN]` và thẻ biểu cảm/cường độ ngay trong `05_SCRIPT.md`; tên vai nằm ở header `T-ID`, Audio Tags ElevenLabs nằm độc quyền ở `05b_VOICE_PRODUCTION.md`.
 - Script phải qua kiểm tra nghe một lần kể lại được; chủ kênh duyệt script/khung
   trước khi làm neo và giọng hàng loạt.
 

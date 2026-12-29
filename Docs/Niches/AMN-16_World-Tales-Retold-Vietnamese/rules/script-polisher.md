@@ -16,7 +16,7 @@
 4. **Rào đỏ bản sắc:**
    - **`[RED-03]`:** thấy slang/từ lóng/ví von hiện đại trong miệng nhân vật thế giới truyện → gỡ hoặc đẩy về `NGƯỜI DẪN`.
    - **`[NO-HUMOR ZONE]`:** thấy câu đùa/chơi chữ/meme lọt vào vùng cấm đùa (chết chóc, tang lễ, áp bức, tự hại, xâm hại) hoặc thiếu đệm chuyển giọng → cắt/sửa ngay.
-   - **`Meme Pass` (chỉ áp khi tập là `Mode A`, hoặc vùng ngoài `[NO-HUMOR ZONE]` ở `Mode B`):** meme phải nảy tự nhiên từ tình huống, không nhồi ép; câu gượng → bỏ.
+   - **`Meme Pass`:** chỉ chạy khi tập là **`Mode A`** (meme phải nảy tự nhiên từ tình huống, không nhồi ép; câu gượng → bỏ). Ở **`Mode B`**, **không ép meme** — chỉ giữ châm biếm xã hội cực tiết chế khi tình huống thật sự đòi hỏi.
 5. **Chống lặp `Show OR Tell`:** soi từng cặp `[HÌNH/ÂM]` ↔ `  > ` kế nhau; xóa động từ/tính từ tả trùng ở `  > `. Giữ nguyên tuyệt đối cấu trúc thụt `  > ` và mã `T-ID` (nếu đổi/xóa câu, báo rõ `T-ID` để `voice-director` cập nhật `05b`).
 6. **Kiểm tra từ nhạy cảm theo `YouTube EDSA`:** [01_EDITORIAL_RULES.md](01_EDITORIAL_RULES.md) + `python .github/scripts/check_script_safety.py <05> --lang vi` *(không dùng bảng né từ cũ `08`)*.
 
