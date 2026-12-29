@@ -10,7 +10,7 @@
 1. Video dài phải được duyệt/final trước, rồi mới làm Short phễu từ hook/điểm sáng của bản đã duyệt; làm Short sớm khi bản dài còn sửa sẽ lệch bản cuối.
 2. Mỗi video dài tối thiểu 2–3 Short phễu; mở rộng 5–7 Short khi truyện giàu tình huống hoặc owner chốt kế hoạch theo ngày. Gói sản phẩm chưa hoàn chỉnh nếu thiếu Shorts.
 3. Sản xuất Short trước theo đợt, owner duyệt một lượt từng bản, rồi mới hẹn giờ public khoảng 20:00, mỗi ngày một Short chính. Chưa duyệt thì không xếp lịch, không đăng.
-4. Chống tái sử dụng giữa ngôn ngữ/nền: mỗi nền/ngôn ngữ đổi hook chữ, cover/thumbnail, caption; không bê nguyên một file đăng khắp nơi, không clone timeline.
+4. Chống tái sử dụng giữa ngôn ngữ/nền: mỗi biến thể nền/ngôn ngữ phải KHÁC THẬT, không copy-paste (chi tiết mục 12); không bê nguyên một file đăng khắp nơi, không clone timeline, không chỉ đổi caption/cover rồi coi là biến thể mới.
 
 ## 2. Cấu trúc một Short
 
@@ -55,6 +55,8 @@
 - [ ] Giọng CTA cuối đủ xem video dài + like + theo dõi; không link chữ trên hình
 - [ ] Thumbnail riêng từng Short
 - [ ] Decode sạch toàn file, thời lượng/độ phân giải/fps đúng chuẩn, ghi số đo thật
+- [ ] Bảng đối chiếu khác biệt giữa các biến thể nền/ngôn ngữ đã lập và QC độc lập đã kiểm (mục 12); biến thể nào copy-paste là FAIL
+- [ ] Phân công render đúng mục 14: Short xử lý trên web AI; chỉ video dài mới render trên PC owner bằng vidkit qua Antigravity mailbox
 - [ ] Owner duyệt bản cuối trước khi hẹn giờ/đăng
 
 ## 7. Ví dụ triển khai — Lão Hạc (2026-12-28)
@@ -96,3 +98,28 @@ Owner phán: "có rất nhiều video bị che mặt như thế này. các video
 3. Trước khi render phải xem trước layout toàn bộ từng shot: vị trí mặt nhân vật chính, vùng đặt banner/inset/karaoke/header không giao nhau; shot nào giao nhau phải sửa bố cục trước, không render rồi mới vá.
 4. QC độc lập quét MỌI shot: mặt bị che, mặt mờ, mặt quá nhỏ, nhân vật chính xa không thấy biểu cảm đều là lỗi; tick kèm bằng chứng frame từng shot trong sheet QC. Một shot che mặt = FAIL, phải sửa và QC lại, không giao owner duyệt, không hẹn giờ/đăng.
 5. Lỗi một shot phải rà toàn bộ shot cùng loại trong cùng video và các video cùng đợt, sửa triệt để trước khi giao.
+
+## 12. Mỗi biến thể nền/ngôn ngữ khác thật — cấm copy-paste, bản địa hóa văn hóa (bổ sung 2026-12-29)
+
+Áp dụng cho MỌI biến thể: đổi nền tảng (YouTube/TikTok/Facebook/Rumble...), đổi ngôn ngữ (Việt/Nhật/Anh...), hoặc cả hai. Biến thể mới là một bản sản xuất mới, không phải bản cũ dịch chữ/đổi vỏ.
+
+1. **Khác thật ở mọi lớp:** hook (góc câu hỏi + chữ trên hình), cấu trúc kịch bản, thứ tự cảnh/shot, hình gen mới nguyên bức, inset (nhãn + vị trí + kiểu khung), meme/caption meme, giọng (người kể + cast + nhịp đọc), cover/thumbnail, caption/title/mô tả/hashtag, câu hỏi kết + bình luận ghim. Thiếu khác biệt ở một lớp là chưa đạt; chỉ đổi caption/cover/ngôn ngữ chữ trên cùng timeline/hình/giọng là copy-paste, cấm đăng.
+2. **Bản địa hóa văn hóa, không dịch nguyên văn:** viết lại kịch bản theo cách khán giả nền/ngôn ngữ đó đặt câu hỏi và cảm nhận truyện (ví dụ bản Nhật Lão Hạc hỏi vì sao gọi chó là「坊ちゃん」,「最後の嘘」,「庭は誰のものか」; bản Anh hỏi theo góc gia đình/lời hứa/nơi trở về của khán giả Anh-Mỹ), giữ đúng nguyên tác/dữ kiện đã khóa, không bịa chi tiết. Meme/hài phải là meme của văn hóa đích, giảm khi chuyển bi, cắt hẳn bi cuối; không bê meme GenZ Việt dịch máy sang nền/ngôn ngữ khác.
+3. **Giọng riêng từng biến thể:** đổi người kể/cast hoặc ít nhất đổi rõ nhịp/sắc thái đọc theo ngôn ngữ đích; bản ngoại ngữ luôn kèm bản Việt song song để owner duyệt (owner không biết tiếng Nhật). Chưa QC tai người thì ghi rõ giới hạn, không khẳng định phát âm/nhấn nhá đã chuẩn.
+4. **Không hứa thứ chưa có:** biến thể ở nền/ngôn ngữ chưa có video dài tương ứng thì CTA chỉ mời like/theo dõi/đăng ký kênh đó, không hứa "xem video dài" của ngôn ngữ/nền chưa tồn tại, không gắn related/link sang video dài ngôn ngữ khác để câu view.
+5. **QC bảng đối chiếu khác biệt (cổng cứng):** mỗi đợt biến thể phải có bảng đối chiếu từng hạng mục ở khoản 1 giữa các bản (bản gốc, từng nền, từng ngôn ngữ) trong tài liệu của đợt. QC độc lập kiểm bảng này đối chiếu file thật (hook/cấu trúc/thứ tự cảnh/hình/inset/meme/giọng/cover/caption/câu hỏi) trước khi giao owner duyệt; hạng mục nào trùng nguyên bản là FAIL, sửa/build lại rồi QC lại. Không có bảng đối chiếu = chưa qua QC, không giao duyệt, không hẹn giờ/đăng.
+
+## 13. Củng cố rule KHÔNG CHE MẶT — overlay không đè mặt/thân/chủ thể (bổ sung 2026-12-29, đi cùng mục 11)
+
+1. Mọi lớp phủ (overlay) đều bị cấm đè lên mặt, thân chính và chủ thể chính của cảnh: banner hook, inset, karaoke, header, chữ, badge, meme pill, CTA pill, hiệu ứng comic/bong bóng. Kể cả "chạm nhẹ/sát vai/che chân" cũng tính là che nếu đè lên người/chủ thể; phải dời sang vùng trống thật hoặc thu nhỏ/đổi bố cục.
+2. Mặt chính lớn, rõ biểu cảm ngay hook 2 giây đầu; cấm nhân vật nhỏ/xa/mờ, quay lưng không thấy mặt, hoặc tay/vật che mặt làm chủ thể hook. Shot hook không cứu được bằng crop/bố cục thì gen hình mới mặt lớn, chỉ dùng cho dòng hook nếu cần, ghi rõ trong QC.
+3. Chữ/inset/meme/CTA chỉ vào vùng trống thật của từng shot (trời, tường, đất, hàng rào, mái... không có người/chủ thể). Không có vùng trống đủ an toàn thì đổi bố cục/gen lại hình; cấm lấy cớ "không còn chỗ" để đè lên mặt/thân.
+4. QC độc lập quét MỌI shot (frame hook, giữa mỗi shot, frame inset/meme, frame CTA) kèm sheet frame chứng minh trước/sau sửa. Một shot che mặt/thân/chủ thể = FAIL toàn bản: sửa, render lại, QC lại; không giao owner duyệt, không hẹn giờ/đăng khi còn FAIL. Lỗi một shot phải rà mọi shot cùng loại trong cùng đợt.
+5. Ngoại lệ duy nhất là nội dung cảnh gốc không phải overlay (ví dụ nhân vật xa trong cảnh kể chuyện ngoài hook, nhân vật tự ôm mặt khóc theo truyện): phải ghi rõ trong tài liệu QC để owner phán, không tự coi là PASS im lặng.
+
+## 14. Phân công render: Shorts xử lý web AI — chỉ video dài render PC owner bằng vidkit/Antigravity (bổ sung 2026-12-29)
+
+1. **Shorts (mọi nền/ngôn ngữ):** sản xuất/xử lý trên web AI (gen hình, giọng, dựng, QC frame) ở phía Muse; không chiếm PC owner, không đưa Short vào hàng render vidkit trên PC owner.
+2. **Video dài:** chỉ video dài mới render trên PC owner bằng vidkit, giao việc qua Antigravity mailbox (thư mục hộp thư trên PC owner, ví dụ `D:\GitHub\Youtube-Plan\MUSE-ANTIGRAVITY\`): Muse gửi gói việc kèm link GitHub (tài liệu/kịch bản/rule trong repo `anhembedded/Youtube-Plan`) và link Google Drive (media/source), Antigravity trên PC owner kéo về render vidkit, trả kết quả/QC qua mailbox/Drive. Không gửi media lên GitHub; GitHub chỉ giữ tài liệu.
+3. Tài khoản Antigravity hết quota thì dùng tài khoản khác do owner chỉ định; không tự tạo tài khoản lách, không tự bật lại vòng theo dõi/monitor khi owner đã bảo tắt. Trước khi giao việc phải chắc phía nhận có bản tài liệu mới nhất trên GitHub và link Drive mở được.
+4. Chuẩn đầu ra không đổi theo nơi render: Short 1080×1920 và video dài ngang 1920×1080 (dọc 1080×1920 nếu bản dọc), 30fps, H.264 High/yuv420p, AAC, decode sạch, QC độc lập + owner duyệt trước khi đăng/hẹn giờ.
