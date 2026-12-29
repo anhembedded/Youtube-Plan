@@ -56,6 +56,7 @@
 - [ ] Thumbnail riêng từng Short
 - [ ] Hài lôi kéo người xem: 2–3 điểm hài rõ ở đầu/giữa theo setup → ngắt nhịp → punchline → phản ứng/callback (mục 15); bi cuối không hài/meme; điểm hài + mã hiệu ứng ghi trong kịch bản trước render
 - [ ] Đoạn cảm động bắt buộc (mục 17): kịch bản/QC ghi rõ mốc giây, vật/chi tiết kỷ niệm, hy sinh thầm lặng, chi tiết hé lộ mở nút thắt, khoảnh khắc lặng/nước mắt; đặt sau đoạn hài để tương phản bi hài, không giảng đạo lý/tổng kết đạo đức; thiếu đoạn cảm động = FAIL chưa giao duyệt
+- [ ] Cảm xúc THẬT (mục 18): một cảnh/khoảnh khắc cụ thể đủ lâu, thoại qua lại, chi tiết đắt/vật kỷ niệm, lặng thật 0,75–1,5 giây ở điểm đinh (đo số thật), thoại cụm ngắn gen riêng từng cụm đúng cast, thẻ biểu cảm đã diễn giải thành dấu câu/cụm đứt/lặng thật, mặt cận lớn biểu cảm thật/nước mắt, nhạc rút trước câu đinh và dâng ở khoảng lặng sau; mẫu cao trào 15–20 giây đã được owner duyệt cảm xúc trước khi dựng full; QC đã NGHE/XEM thật — giọng phẳng, kể ý không có cảnh, mặt hiền/mỉm cười sai cảm xúc hoặc nhạc đều = FAIL
 - [ ] Hình mở đầu + thumbnail/cover gây tò mò click: mặt lớn biểu cảm mạnh/đang dở hành động, chi tiết lạ gây câu hỏi, chữ hook 2–4 từ thật lớn không che mặt, kiểm kích thước điện thoại nhỏ + crop 3:4/1:1, kèm QC sheet riêng ghi câu hỏi tò mò (mục 16)
 - [ ] Decode sạch toàn file, thời lượng/độ phân giải/fps đúng chuẩn, ghi số đo thật
 - [ ] Bảng đối chiếu khác biệt giữa các biến thể nền/ngôn ngữ đã lập và QC độc lập đã kiểm (mục 12); biến thể nào copy-paste là FAIL
@@ -169,3 +170,57 @@ Owner phán: "có rất nhiều video bị che mặt như thế này. các video
 4. **Ghi rõ trong kịch bản và QC (cổng cứng):** kịch bản/shot plan phải ghi trước khi render đoạn cảm động gồm: mốc giây bắt đầu–kết thúc, vật/chi tiết kỷ niệm là gì, hy sinh thầm lặng nằm ở đâu, chi tiết nhỏ hé lộ mở nút thắt là gì, khoảnh khắc lặng/nước mắt ở giây nào, và vị trí tương quan với đoạn hài phía trước. QC độc lập kiểm đủ các mục này đối chiếu bản dựng thật (hình, giọng, nhạc chìm dưới giọng, không meme/hài chen vào đoạn cảm động).
 5. **Thiếu đoạn cảm động = FAIL:** kịch bản không có đoạn cảm động rõ, hoặc có nhưng thiếu nhịp cốt lõi (vật kỷ niệm, hy sinh thầm lặng, chi tiết hé lộ, khoảnh khắc lặng), hoặc kết bằng giảng đạo lý/tổng kết đạo đức, đều là FAIL — chưa giao owner duyệt, chưa render final, chưa hẹn giờ/đăng; phải viết lại kịch bản bổ sung đoạn cảm động rồi QC lại.
 6. **Biến thể nền/ngôn ngữ:** mỗi biến thể (mục 12) phải tự dựng đoạn cảm động theo cách khán giả nền/ngôn ngữ đó cảm nhận, giữ nguyên cấu trúc nhịp ở khoản 2 và dữ kiện nguyên tác; không copy-paste nguyên đoạn cảm động, lời thoại hay hình của bản gốc sang biến thể khác. Bản Nhật vẫn kèm bản Việt song song để owner duyệt.
+
+## 18. Cảm xúc THẬT — chuẩn thực thi đoạn cảm động (owner phán mẫu 263/266, bổ sung 2026-12-29, đi cùng mục 17)
+
+Áp dụng cho MỌI kịch bản về sau: Short và video dài, mọi nền tảng, mọi ngôn ngữ (Việt/Nhật/Anh). Mục 17 quy định đoạn cảm động phải CÓ và cấu trúc nhịp của nó; mục này quy định đoạn đó phải được viết, đọc, vẽ và dựng thế nào để người xem THẬT SỰ cảm được. Có đủ nhịp trên giấy mà xem/nghe không có cảm xúc vẫn là FAIL.
+
+### 18.1. Bằng chứng gốc — hai mẫu đối chứng
+
+- Mẫu cảm động 263 bị owner bác: "chưa có sự cảm động nào, cảm xúc cũng ko có dù chỉ một chút".
+- Mẫu cao trào 266 sửa lại theo chuẩn dưới đây được owner duyệt: "Có cảm xúc rồi".
+- Từ nay lấy cặp 263 (FAIL) / 266 (PASS) làm mốc đối chứng: bản mới phải đạt phía 266, không được rơi lại phía 263. Khi QC phân vân, so trực tiếp với hai mốc này thay vì tự chấm cảm tính.
+
+### 18.2. Chẩn đoán vì sao 263 không có cảm xúc (cấm lặp lại)
+
+1. **Kịch bản kể ý, không có cảnh:** lời dẫn tóm tắt ý nghĩa ("ông thương con", "đó là hy sinh") thay vì cho người xem chứng kiến một cảnh cụ thể diễn ra trước mắt. Kể ý thì người xem hiểu, nhưng không cảm.
+2. **Giọng phẳng, thẻ biểu cảm không vào TTS:** kịch bản ghi thẻ biểu cảm nhưng pipeline sinh giọng bỏ qua style/thẻ, nên âm thanh xuất ra vẫn đều đều một nhịp; thẻ nằm trên giấy không tính là đã diễn.
+3. **Nhịp đều, lặng giả:** các khoảng lặng chỉ 0,25–0,69 giây, đều nhau như dấu phẩy máy, dải động hẹp (LRA 2,30) — không có điểm nào thật sự chùng xuống để cảm xúc kịp thấm.
+4. **Hình hiền, mỉm cười:** mặt nhân vật hiền hòa/mỉm cười trong khi thoại đang đau/xót; hình và lời ngược cảm xúc nhau nên triệt tiêu lẫn nhau.
+5. **Nhạc đều:** nhạc chạy một mức từ đầu tới cuối, không rút xuống trước câu đinh, không dâng lên ở khoảng lặng sau, nên không nâng được cao trào.
+
+### 18.3. Chuẩn mới — viết cảnh cảm xúc
+
+1. **Một cảnh/khoảnh khắc cụ thể, đủ lâu:** đoạn cảm động phải là MỘT cảnh hoặc khoảnh khắc cụ thể (ai, ở đâu, đang làm gì, vật gì trên tay/trước mặt) được giữ đủ lâu để người xem sống trong cảnh đó, không cắt vụn thành nhiều ý tóm tắt lướt qua. Cấm thay cảnh bằng lời dẫn kể ý/giải thích cảm xúc của nhân vật.
+2. **Thoại qua lại thật:** nhân vật nói với nhau (hỏi–đáp, ngắt lời, ngập ngừng, câu ngắn đứt quãng đúng lúc nghẹn), không phải một giọng dẫn độc thoại kể lại toàn bộ. Người dẫn chỉ nối cảnh, không nói thay cảm xúc của nhân vật.
+3. **Chi tiết đắt:** phải có một chi tiết đắt — vật kỷ niệm nhỏ giữ suốt đời, hành động nhỏ lặp lại nhiều năm, con số/câu nói cụ thể — làm điểm tựa cảm xúc và là chi tiết mở nút thắt (mục 17). Chi tiết đắt phải nhìn thấy/nghe thấy trong cảnh, không chỉ được nhắc tên trong lời dẫn.
+4. **Không giảng đạo lý:** kết đoạn bằng phản ứng lặng, ánh mắt, nước mắt hoặc câu nói ngắn nghẹn lại; cấm câu tổng kết đạo đức, cấm "bài học là...", cấm giải thích ý nghĩa thay cho cảnh. Người xem tự cảm, không bị dạy phải cảm.
+5. Kịch bản/shot plan ghi trước khi render: cảnh cảm xúc là cảnh nào, mốc giây, thoại qua lại gồm những lượt nào, chi tiết đắt/vật kỷ niệm là gì, câu đinh là câu nào, khoảng lặng nằm ở đâu, nhạc rút/dâng ở giây nào.
+
+### 18.4. Chuẩn mới — giọng và khoảng lặng
+
+1. **Khoảng lặng thật 0,75–1,5 giây ở điểm đinh:** ngay trước hoặc ngay sau câu đinh phải có một khoảng lặng thật dài 0,75–1,5 giây (đo trên file âm thanh thật, ghi số đo vào QC), không phải lặng giả 0,25–0,69 giây đều nhau. Lặng phải đặt đúng điểm đinh, không rải đều khắp đoạn.
+2. **Thoại cụm ngắn, gen riêng từng cụm, đúng cast:** chia thoại cảm xúc thành cụm ngắn và sinh giọng riêng từng cụm để kiểm soát được nhịp, độ nghẹn, chỗ đứt câu; mỗi nhân vật đúng giọng cast đã duyệt, người dẫn giọng riêng. Cấm gen một mạch dài rồi để máy tự chia nhịp đều.
+3. **Thẻ biểu cảm phải diễn giải thành thứ TTS thật sự đọc được:** thẻ như [nghẹn]/[ngắt]/[NHẤN]/[lên]/[xuống] phải được chuyển thành dấu câu, cụm đứt, xuống dòng ngắt cụm và khoảng lặng thật chèn vào âm thanh. Nếu pipeline sinh giọng bỏ style/thẻ, cấm ghi thẻ literal vào text đưa TTS rồi coi như đã có biểu cảm; phải kiểm chứng bằng tai trên file xuất ra: không nghe ra ngắt/nhấn/nghẹn thì coi như thẻ chưa vào giọng.
+4. **Diễn cảm xúc thật, không làm phẳng:** cao độ, tốc độ và âm lượng phải biến thiên theo cảm xúc của cảnh (chậm lại, nhỏ lại, nghẹn lại ở câu đinh); cấm đọc đều một nhịp, cấm kéo chậm cả câu/làm rung giọng giả tạo để "diễn". Chuẩn hóa âm lượng từng dòng vẫn phải giữ biến thiên cảm xúc, tiếng thì thầm/nghẹn vẫn nghe rõ.
+5. QC ghi số đo thật của khoảng lặng điểm đinh và nhận xét nghe thật từng cụm; chỉ nhìn kịch bản có thẻ biểu cảm mà tick PASS là lỗi QC.
+
+### 18.5. Chuẩn mới — hình và nhạc
+
+1. **Mặt cận lớn, biểu cảm thật:** ở khoảnh khắc cảm xúc, mặt nhân vật phải cận và lớn, biểu cảm thật đúng cảm xúc của cảnh — mắt đỏ, nước mắt, môi run, nghẹn không nói nên lời. Cấm mặt hiền/mỉm cười, mặt nhỏ/xa/mờ ở điểm đinh (giữ nguyên chuẩn không che mặt mục 11 và mục 13: inset/karaoke/banner không đè mặt đang diễn).
+2. Hình phải khớp thoại từng đoạn: nhân vật/vật kỷ niệm được nhắc tới phải hiện rõ đúng đoạn đó; biểu cảm trên hình và cảm xúc trong giọng phải cùng một hướng, lệch nhau là FAIL.
+3. **Nhạc chìm, rút trước câu đinh, dâng ở lặng sau:** nhạc luôn chìm dưới giọng; trước câu đinh nhạc rút xuống (nhỏ lại hoặc tắt hẳn) để câu đinh và khoảng lặng đứng một mình, rồi dâng lên trong khoảng lặng sau câu đinh để nâng cảm xúc. Cấm nhạc đều một mức suốt đoạn cảm động.
+4. Không meme/hài/hiệu ứng comic chen vào đoạn cảm xúc thật và đoạn bi cuối (mục 4, mục 15 khoản 5, mục 17 khoản 1); slowmotion mượt chỉ dùng để giữ khoảnh khắc lặng/nước mắt, không dùng làm trò.
+
+### 18.6. Mẫu cao trào duyệt trước — cổng cứng
+
+1. Trước khi dựng full bất kỳ Short/video dài nào có đoạn cảm động, phải dựng **mẫu cao trào 15–20 giây** gồm đúng cảnh cảm xúc, thoại qua lại, chi tiết đắt, câu đinh, khoảng lặng thật, mặt cận và nhạc rút/dâng theo chuẩn trên, gửi owner duyệt CẢM XÚC trước.
+2. Owner chưa duyệt mẫu cao trào thì không gen giọng full, không dựng full, không nhân sang biến thể nền/ngôn ngữ. Mẫu bị bác thì sửa đúng nguyên nhân trong chẩn đoán mục 18.2 (cảnh, giọng, lặng, mặt, nhạc) rồi gửi mẫu lại; cấm dựng full hy vọng "dài hơn sẽ cảm hơn".
+3. Mẫu được duyệt là chuẩn âm thanh/hình ảnh cho bản full: bản full phải khớp mẫu đã duyệt về cast, nhịp lặng, biểu cảm và nhạc; lệch mẫu là lỗi, phải sửa về đúng mẫu.
+
+### 18.7. QC cảm xúc thật — nghe/xem thật, giọng phẳng là FAIL
+
+1. QC độc lập phải **nghe và xem thật** đoạn cảm động trên file dựng (không chỉ đọc kịch bản/shot plan): có cảnh cụ thể đủ lâu không, thoại có qua lại không, chi tiết đắt có hiện rõ không, lặng điểm đinh đo được 0,75–1,5 giây không, mặt cận có biểu cảm thật/nước mắt không, nhạc có rút trước câu đinh và dâng ở lặng sau không, có câu giảng đạo lý nào không.
+2. **Giọng phẳng = FAIL:** giọng đều một nhịp, không nghe ra ngắt/nhấn/nghẹn, thẻ biểu cảm không vào được âm thanh, đều là FAIL toàn bản dù kịch bản ghi đủ thẻ. Tương tự FAIL: kể ý không có cảnh, lặng giả ngắn đều, mặt hiền/mỉm cười sai cảm xúc, nhạc đều, kết bằng giảng đạo lý, chưa có mẫu cao trào 15–20 giây được owner duyệt.
+3. FAIL cảm xúc thì sửa ở lớp gây lỗi (viết lại cảnh, gen lại cụm thoại, chèn lặng thật, gen lại mặt cận, chỉnh nhạc) rồi QC nghe/xem lại từ đầu đoạn cảm động; không giao owner duyệt bản full, không hẹn giờ/đăng khi còn FAIL.
+4. Biến thể Việt/Nhật/Anh và từng nền tảng đều phải tự đạt chuẩn này trong ngôn ngữ/nền đó (mục 12): dịch nguyên văn đoạn cảm động mà giọng/mặt/nhạc phẳng ở bản đích vẫn là FAIL; bản Nhật kèm bản Việt song song để owner duyệt cảm xúc, và mẫu cao trào của từng ngôn ngữ duyệt riêng trước khi dựng full ngôn ngữ đó.
