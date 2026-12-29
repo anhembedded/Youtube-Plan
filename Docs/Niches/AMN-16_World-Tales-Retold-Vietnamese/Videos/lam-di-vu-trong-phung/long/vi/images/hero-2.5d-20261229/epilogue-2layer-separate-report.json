@@ -1,0 +1,42 @@
+[
+ {
+  "code": "END-01",
+  "src": "images/epilogue-20261229/END-01-v2.png",
+  "size": "2048x1152",
+  "sub_cov": 0.331,
+  "fg_cov": 0.12,
+  "hole_cov": 0.48
+ },
+ {
+  "code": "END-03",
+  "src": "images/epilogue-20261229/END-03-v6.png",
+  "size": "2048x1152",
+  "sub_cov": 0.358,
+  "fg_cov": 0.092,
+  "hole_cov": 0.482
+ },
+ {
+  "code": "END-05",
+  "src": "images/epilogue-20261229/END-05-v2.png",
+  "size": "2048x1152",
+  "sub_cov": 0.255,
+  "fg_cov": 0.133,
+  "hole_cov": 0.424
+ },
+ {
+  "code": "END-07",
+  "src": "images/epilogue-20261229/END-07-v2.png",
+  "size": "2048x1152",
+  "sub_cov": 0.308,
+  "fg_cov": 0.1,
+  "hole_cov": 0.43
+ },
+ {
+  "code": "END-09",
+  "src": "images/epilogue-20261229/END-09-v2.png",
+  "size": "2048x1152",
+  "sub_cov": 0.291,
+  "fg_cov": 0.055,
+  "hole_cov": 0.366
+ }
+]

@@ -1,0 +1,47 @@
+{
+  "stem": "END-09",
+  "fill_method": "blur-fill",
+  "size": [
+    2048,
+    1152
+  ],
+  "master_sha256": "525db307e5402dc35f2509fc6353109633e60a57e94ffdcded3e4e6c44d1dc73",
+  "subject_coverage": 0.2906,
+  "alpha_extrema": [
+    0,
+    254
+  ],
+  "files": {
+    "bg": "END-09-bg.png",
+    "subject": "END-09-subject.png",
+    "mask": "END-09-mask.png",
+    "fg": "END-09-fg.png",
+    "sheet": "END-09-layer-sheet.png"
+  },
+  "suggested_depth_stack": [
+    {
+      "picture": "END-09-bg",
+      "role": "background",
+      "parallax_px": 5,
+      "blur_px": 2.0,
+      "scale_from": 1.0,
+      "scale_to": 1.015
+    },
+    {
+      "picture": "END-09-subject",
+      "role": "subject",
+      "parallax_px": 12,
+      "blur_px": 0.0,
+      "scale_from": 1.0,
+      "scale_to": 1.035
+    },
+    {
+      "picture": "END-09-fg",
+      "role": "foreground",
+      "parallax_px": 30,
+      "blur_px": 4.0,
+      "scale_from": 1.0,
+      "scale_to": 1.06
+    }
+  ]
+}

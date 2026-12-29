@@ -92,3 +92,8 @@
 | `SC15-KF08j.png` | Minor | DEF-7 Minor: song cửa gỗ nặng/nét và trục khung nghiêng nhẹ, đọc hơi như song sắt; phố ướt chỉ chiếm nửa phải. POV trong rèm đỏ hai bên, đường đá ướt phản đèn vàng, 0 người/0 chữ/0 xe hiện đại/0 hạt mưa procedural, chốt câu tự vấn đạt. | `ACCEPT_MINOR` |
 
 **Verdict tactile SC15: PASS 1 / Minor 2 / Major 0 / Critical 0 — đủ điều kiện trình owner duyệt.**
+
+
+## Owner duyệt — 2026-12-29
+
+Owner duyệt toàn bộ take SC15 (37 hình) ngày 2026-12-29. Trạng thái take trong `06_COMIC_PAGE_DIRECTION.md` đã cập nhật thành owner duyệt 2026-12-29.

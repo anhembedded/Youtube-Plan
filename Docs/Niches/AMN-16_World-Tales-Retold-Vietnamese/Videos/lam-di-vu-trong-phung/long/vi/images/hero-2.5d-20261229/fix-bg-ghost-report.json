@@ -1,0 +1,104 @@
+[
+ {
+  "code": "SC01-KF01a",
+  "hole_cov": 0.34,
+  "outside_hole_max_diff_vs_src": 0,
+  "subject_fg_unchanged": true
+ },
+ {
+  "code": "SC01-KF06a",
+  "hole_cov": 0.391,
+  "outside_hole_max_diff_vs_src": 0,
+  "subject_fg_unchanged": true
+ },
+ {
+  "code": "SC02-KF01a",
+  "hole_cov": 0.365,
+  "outside_hole_max_diff_vs_src": 0,
+  "subject_fg_unchanged": true
+ },
+ {
+  "code": "SC03-KF01a",
+  "hole_cov": 0.232,
+  "outside_hole_max_diff_vs_src": 0,
+  "subject_fg_unchanged": true
+ },
+ {
+  "code": "SC05-KF01a",
+  "hole_cov": 0.386,
+  "outside_hole_max_diff_vs_src": 0,
+  "subject_fg_unchanged": true
+ },
+ {
+  "code": "SC07-KF01a",
+  "hole_cov": 0.325,
+  "outside_hole_max_diff_vs_src": 0,
+  "subject_fg_unchanged": true
+ },
+ {
+  "code": "SC08-KF12a",
+  "hole_cov": 0.425,
+  "outside_hole_max_diff_vs_src": 0,
+  "subject_fg_unchanged": true
+ },
+ {
+  "code": "SC09-KF01a",
+  "hole_cov": 0.588,
+  "outside_hole_max_diff_vs_src": 0,
+  "subject_fg_unchanged": true
+ },
+ {
+  "code": "SC11-KF01a",
+  "hole_cov": 0.446,
+  "outside_hole_max_diff_vs_src": 0,
+  "subject_fg_unchanged": true
+ },
+ {
+  "code": "SC13-KF12a",
+  "hole_cov": 0.227,
+  "outside_hole_max_diff_vs_src": 0,
+  "subject_fg_unchanged": true
+ },
+ {
+  "code": "SC15-KF07a",
+  "hole_cov": 0.286,
+  "outside_hole_max_diff_vs_src": 0,
+  "subject_fg_unchanged": true
+ },
+ {
+  "code": "SC20-KF01a",
+  "hole_cov": 0.957,
+  "outside_hole_max_diff_vs_src": 0,
+  "subject_fg_unchanged": true
+ },
+ {
+  "code": "END-03",
+  "hole_cov": 0.607,
+  "outside_hole_max_diff_vs_src": 0,
+  "subject_fg_unchanged": true
+ },
+ {
+  "code": "END-01",
+  "hole_cov": 0.555,
+  "outside_hole_max_diff_vs_src": 0,
+  "subject_fg_unchanged": true
+ },
+ {
+  "code": "END-05",
+  "hole_cov": 0.567,
+  "outside_hole_max_diff_vs_src": 0,
+  "subject_fg_unchanged": true
+ },
+ {
+  "code": "END-07",
+  "hole_cov": 0.551,
+  "outside_hole_max_diff_vs_src": 0,
+  "subject_fg_unchanged": true
+ },
+ {
+  "code": "END-09",
+  "hole_cov": 0.485,
+  "outside_hole_max_diff_vs_src": 0,
+  "subject_fg_unchanged": true
+ }
+]

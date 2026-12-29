@@ -1,0 +1,2816 @@
+{
+ "schema": "timeline/1",
+ "comment": "VP-907 clone VP-906, SC01 animatic take moi + voice locked-2026-12-27, 5 cau hook thieu voice de lang+phu de",
+ "pictures": {
+  "VA-2001": {
+   "file": "assets/img/SC01-KF01a-v3.png"
+  },
+  "VA-2002": {
+   "file": "assets/img/SC01-KF01d-v3.png"
+  },
+  "VA-2003": {
+   "file": "assets/img/SC01-KF01e.png"
+  },
+  "VA-2004": {
+   "file": "assets/img/SC01-KF02a.png"
+  },
+  "VA-2005": {
+   "file": "assets/img/SC01-KF02b-v3.png"
+  },
+  "VA-2006": {
+   "file": "assets/img/SC01-KF03a-v2.png"
+  },
+  "VA-2007": {
+   "file": "assets/img/SC01-KF04b-v8.png"
+  },
+  "VA-2008": {
+   "file": "assets/img/SC01-KF04c-v2.png"
+  },
+  "VA-2009": {
+   "file": "assets/img/SC01-KF02_BLK-v2.png"
+  },
+  "VA-2010": {
+   "file": "assets/img/SC01-KF03_H1-v2.png"
+  },
+  "VA-2011": {
+   "file": "assets/img/SC01-KF03b-v2.png"
+  },
+  "VA-2012": {
+   "file": "assets/img/SC01-KF03d-v2.png"
+  },
+  "VA-2013": {
+   "file": "assets/img/SC01-KF03f.png"
+  },
+  "VA-2014": {
+   "file": "assets/img/SC01-KF03g.png"
+  },
+  "VA-2015": {
+   "file": "assets/img/SC01-KF04_H1.png"
+  },
+  "VA-2016": {
+   "file": "assets/img/SC01-KF04e-v2.png"
+  },
+  "VA-2017": {
+   "file": "assets/img/SC01-KF04g-v2.png"
+  },
+  "VA-2018": {
+   "file": "assets/img/SC01-KF04h-v3.png"
+  },
+  "VA-2019": {
+   "file": "assets/img/SC01-KF05a.png"
+  },
+  "VA-2020": {
+   "file": "assets/img/SC01-KF06a-v6.png"
+  },
+  "VA-2021": {
+   "file": "assets/img/SC01-KF06b-v3.png"
+  },
+  "VA-2022": {
+   "file": "assets/img/SC01-KF06c-v3.png"
+  },
+  "VA-2023": {
+   "file": "assets/img/SC01-KF06g.png"
+  },
+  "VA-2024": {
+   "file": "assets/img/SC01-KF07a-v3.png"
+  },
+  "VA-2025": {
+   "file": "assets/img/SC01-KF07b-v3.png"
+  },
+  "VA-2026": {
+   "file": "assets/img/SC01-KF08a-v8.png"
+  },
+  "VA-2027": {
+   "file": "assets/img/SC01-KF09a-v4.png"
+  },
+  "VA-2028": {
+   "file": "assets/img/SC01-KF09b-v2.png"
+  },
+  "VA-2029": {
+   "file": "assets/img/SC01-KF09c-v2.png"
+  },
+  "VA-2030": {
+   "file": "assets/img/SC01-KF10a-v2.png"
+  },
+  "VA-2031": {
+   "file": "assets/img/SC01-KF10b-v2.png"
+  },
+  "VA-2032": {
+   "file": "assets/img/SC01-KF11a-v2.png"
+  },
+  "VA-2033": {
+   "file": "assets/img/SC01-KF11c.png"
+  },
+  "VA-2034": {
+   "file": "assets/img/SC01-KF12a.png"
+  }
+ },
+ "tracks": [
+  {
+   "name": "voice",
+   "kind": "voice",
+   "clips": [
+    {
+     "id": "T001",
+     "audio": "assets/voice/MISSING_T001_silence.wav",
+     "text": "Đừng kết tội em khi chưa đọc hết.",
+     "start": 4.0
+    },
+    {
+     "id": "T001.01",
+     "audio": "assets/voice/MISSING_T001.01_silence.wav",
+     "text": "Đó là câu đầu tiên Huyền nói với chúng tôi.",
+     "start": 7.1
+    },
+    {
+     "id": "T001.01.01",
+     "audio": "assets/voice/MISSING_T001.01.01_silence.wav",
+     "text": "Trong căn phòng ngậm ánh đèn đỏ. Áo dài ôm eo. Son đỏ.",
+     "start": 10.2
+    },
+    {
+     "id": "T001.01.02",
+     "audio": "assets/voice/MISSING_T001.01.02_silence.wav",
+     "text": "Ánh mắt khô và thẳng đến mức Quý đánh rơi cả chiếc mũ.",
+     "start": 15.2
+    },
+    {
+     "id": "T002",
+     "audio": "assets/voice/MISSING_T002_silence.wav",
+     "text": "Đây là cuốn nhật ký của một cô gái nhà lành, viết khi cô ở trong một ngôi nhà nơi phố đèn đỏ.",
+     "start": 19.4
+    },
+    {
+     "id": "T002.01",
+     "audio": "assets/voice/MISSING_T002.01_silence.wav",
+     "text": "Đọc hết, bạn sẽ phải chọn: lỗi ở cô ấy, hay ở tất cả những người buộc cô ấy phải ngoan.",
+     "start": 25.4
+    },
+    {
+     "id": "T003",
+     "audio": "assets/voice/MISSING_T003_silence.wav",
+     "text": "Huyền?",
+     "start": 32.2
+    },
+    {
+     "id": "T004",
+     "audio": "assets/voice/MISSING_T004_silence.wav",
+     "text": "Phải. Chính là Huyền. Con gái ông phán, Nàng Thơ của cả trường năm nào.",
+     "start": 34.3
+    },
+    {
+     "id": "T004.01",
+     "audio": "assets/voice/MISSING_T004.01_silence.wav",
+     "text": "Hà Nội những năm một chín ba mươi, thời Pháp thuộc.",
+     "start": 40.6
+    },
+    {
+     "id": "T005",
+     "audio": "assets/voice/MISSING_T005_silence.wav",
+     "text": "Nhưng khoan đã. Muốn biết vì sao chúng tôi gặp lại Huyền ở nơi này, phải quay về một giờ trước. Khi ấy, Quý còn ngồi trong nhà tôi.",
+     "start": 51.6
+    },
+    {
+     "id": "T005.01",
+     "audio": "assets/voice/MISSING_T005.01_silence.wav",
+     "text": "Anh là bạn học cũ, nay dạy học tận thượng du, đã có vợ con, về Hà Nội ít hôm.",
+     "start": 60.8
+    },
+    {
+     "id": "T005.02",
+     "audio": "assets/voice/MISSING_T005.02_silence.wav",
+     "text": "Tôi bỏ học sớm, đi viết báo. Ăn cơm xong, tôi rủ anh ra phố đèn đỏ một vòng.",
+     "start": 67.1
+    },
+    {
+     "id": "T005.03",
+     "audio": "assets/voice/MISSING_T005.03_silence.wav",
+     "text": "Quý nhìn tôi như tôi vừa rủ anh đi đốt trường học. Tôi tưởng anh sẽ từ chối.",
+     "start": 73.3
+    },
+    {
+     "id": "T007",
+     "audio": "assets/voice/MISSING_T007_silence.wav",
+     "text": "Ai dè, ông thầy giáo gật đầu cái rụp. Còn tôi thì muốn xem Hà Nội về đêm đang sống thế nào để viết.",
+     "start": 78.9
+    },
+    {
+     "id": "T007.01",
+     "audio": "assets/voice/MISSING_T007.01_silence.wav",
+     "text": "Hai đứa đi qua mấy con phố tối, đến trước một ngôi nhà có ánh đèn đỏ hắt ra cửa.",
+     "start": 86.2
+    },
+    {
+     "id": "T009",
+     "audio": "assets/voice/MISSING_T009_silence.wav",
+     "text": "Bà chủ dẫn chúng tôi vào một căn phòng nhỏ rồi khép cửa. Then cửa cài lại sau lưng.",
+     "start": 95.0
+    },
+    {
+     "id": "T009.01",
+     "audio": "assets/voice/MISSING_T009.01_silence.wav",
+     "text": "Ánh đèn đỏ hắt lên tường. Khói thuốc lơ lửng. Rèm cửa lay nhẹ.",
+     "start": 101.2
+    },
+    {
+     "id": "T009.02",
+     "audio": "assets/voice/MISSING_T009.02_silence.wav",
+     "text": "Trên bàn có chai rượu, ba chiếc ly và một chiếc ghế trống. Chúng tôi ngồi chờ.",
+     "start": 107.0
+    },
+    {
+     "id": "T009.025",
+     "audio": "assets/voice/MISSING_T009.025_silence.wav",
+     "text": "Từ phòng bên, tiếng hát và tiếng đàn vọng qua vách. Ngoài hiên, mưa rơi rất nhẹ.",
+     "start": 113.2
+    },
+    {
+     "id": "T009.026",
+     "audio": "assets/voice/MISSING_T009.026_silence.wav",
+     "text": "Rồi ngoài hành lang, tiếng guốc đi qua. Chậm dần. Và dừng lại sau cánh cửa.",
+     "start": 119.8
+    },
+    {
+     "id": "T009.026.901",
+     "audio": "assets/voice/MISSING_T009.026.901_silence.wav",
+     "text": "Quý giữ chặt vành mũ trên gối. Tôi rót rượu mà chưa uống. Hai người cùng nhìn cánh cửa khép.",
+     "start": 126.1
+    },
+    {
+     "id": "T009.027",
+     "audio": "assets/voice/MISSING_T009.027_silence.wav",
+     "text": "Cửa mở. Một người đàn bà mặc áo dài đỏ sẫm bước vào.",
+     "start": 144.8
+    },
+    {
+     "id": "T009.028",
+     "audio": "assets/voice/MISSING_T009.028_silence.wav",
+     "text": "Mái tóc đen dài buông xuống vai. Môi tô son đỏ. Gương mặt phảng phất vẻ mệt mỏi.",
+     "start": 149.7
+    },
+    {
+     "id": "T009.029",
+     "audio": "assets/voice/MISSING_T009.029_silence.wav",
+     "text": "Quý vừa nhìn thấy đã đứng bật dậy. Chiếc mũ rơi xuống nền gạch. Anh không cúi nhặt.",
+     "start": 157.0
+    },
+    {
+     "id": "T009.030",
+     "audio": "assets/voice/MISSING_T009.030_silence.wav",
+     "text": "Chỉ nhìn người đàn bà ấy. Rồi bật thốt.",
+     "start": 163.2
+    },
+    {
+     "id": "T009.03",
+     "audio": "assets/voice/MISSING_T009.03_silence.wav",
+     "text": "Huyền!",
+     "start": 167.1
+    },
+    {
+     "id": "T009.04",
+     "audio": "assets/voice/MISSING_T009.04_silence.wav",
+     "text": "Là em thật sao? Sao em lại ở chỗ này?",
+     "start": 169.45
+    },
+    {
+     "id": "T009.04.901",
+     "audio": "assets/voice/MISSING_T009.04.901_silence.wav",
+     "text": "Huyền nhìn Quý một lúc. Khóe môi cô nhếch lên thành một nụ cười rất mệt.",
+     "start": 172.85
+    },
+    {
+     "id": "T010",
+     "audio": "assets/voice/MISSING_T010_silence.wav",
+     "text": "Phấn son dày thế này mà anh vẫn nhận ra. Ngày xưa, anh nhìn em cũng kỹ như thế.",
+     "start": 181.05
+    },
+    {
+     "id": "T010.901",
+     "audio": "assets/voice/MISSING_T010.901_silence.wav",
+     "text": "Quý bước nửa bước về phía cô rồi dừng lại. Hai tay buông thõng.",
+     "start": 187.55
+    },
+    {
+     "id": "T010.01",
+     "audio": "assets/voice/MISSING_T010.01_silence.wav",
+     "text": "Ai đã đẩy em ra nông nỗi này?",
+     "start": 195.55
+    },
+    {
+     "id": "T011",
+     "audio": "assets/voice/MISSING_T011_silence.wav",
+     "text": "Quý hỏi như thể đời một người chỉ cần tìm ra một thủ phạm là xong. Cô không đáp. Lát sau, cô trở ra với một cuốn nhật ký đã sờn gáy, đặt nó trước mặt tôi.",
+     "start": 202.25
+    },
+    {
+     "id": "T011.901",
+     "audio": "assets/voice/MISSING_T011.901_silence.wav",
+     "text": "Huyền ngồi xuống chiếc ghế trống. Tay cô rời bìa nhật ký rất chậm. Quý vẫn đứng sững.",
+     "start": 213.55
+    },
+    {
+     "id": "T011.01",
+     "audio": "assets/voice/MISSING_T011.01_silence.wav",
+     "text": "Muốn biết vì sao, thì đọc từ đầu. Đừng cắt lấy đoạn giữa rồi kết tội em.",
+     "start": 223.85
+    },
+    {
+     "id": "T012",
+     "audio": "assets/voice/MISSING_T012_silence.wav",
+     "text": "Cả câu chuyện đời cô nằm trong đó. Cũng chính là *Làm Đĩ*, cuốn tiểu thuyết Vũ Trọng Phụng từng đăng trên báo Sông Hương, bản sách Mai Lĩnh năm một chín ba chín. Tôi mở trang đầu.",
+     "start": 232.55
+    }
+   ]
+  },
+  {
+   "name": "video",
+   "kind": "video",
+   "clips": [
+    {
+     "id": "SC01-KF01a",
+     "start": 0.0,
+     "end": 4.0,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2001",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "establishing-push",
+       "zoom_from": 1.0,
+       "zoom_to": 1.05,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 12,
+       "radius_px": [
+        24,
+        52
+       ],
+       "blur_px": 14,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.55,
+       "seed": 912
+      }
+     }
+    },
+    {
+     "id": "SC01-KF01b",
+     "start": 4.0,
+     "end": 7.1,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2001",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.02,
+       "zoom_to": 1.04,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 22,
+       "radius_px": [
+        4,
+        10
+       ],
+       "blur_px": 4,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.4,
+       "seed": 913,
+       "exclude": [
+        [
+         0.3,
+         0.1,
+         0.7,
+         0.65
+        ]
+       ]
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF01c",
+     "start": 7.1,
+     "end": 10.2,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2001",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.04,
+       "zoom_to": 1.05,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 16,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        3,
+        1.5
+       ],
+       "strength": 0.5,
+       "seed": 914
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF01d",
+     "start": 10.2,
+     "end": 15.2,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2002",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.04,
+       "zoom_to": 1.05,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 16,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        3,
+        1.5
+       ],
+       "strength": 0.5,
+       "seed": 915
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF01e",
+     "start": 15.2,
+     "end": 19.4,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2003",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "macro-push",
+       "zoom_from": 1.0,
+       "zoom_to": 1.1,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 42,
+       "radius_px": [
+        2,
+        5
+       ],
+       "blur_px": 2,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.35,
+       "seed": 916,
+       "exclude": [
+        [
+         0.3,
+         0.1,
+         0.7,
+         0.65
+        ]
+       ]
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF02a",
+     "start": 19.4,
+     "end": 25.4,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2004",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "macro-push",
+       "zoom_from": 1.0,
+       "zoom_to": 1.1,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 42,
+       "radius_px": [
+        2,
+        5
+       ],
+       "blur_px": 2,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.35,
+       "seed": 917,
+       "exclude": [
+        [
+         0.3,
+         0.1,
+         0.7,
+         0.65
+        ]
+       ]
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF02b",
+     "start": 25.4,
+     "end": 32.2,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2005",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.04,
+       "zoom_to": 1.05,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 16,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        3,
+        1.5
+       ],
+       "strength": 0.5,
+       "seed": 918
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF03a",
+     "start": 32.2,
+     "end": 34.3,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2006",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.02,
+       "zoom_to": 1.04,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 22,
+       "radius_px": [
+        4,
+        10
+       ],
+       "blur_px": 4,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.4,
+       "seed": 919,
+       "exclude": [
+        [
+         0.3,
+         0.1,
+         0.7,
+         0.65
+        ]
+       ]
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF04a",
+     "start": 34.3,
+     "end": 40.6,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2006",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.04,
+       "zoom_to": 1.05,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 16,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        3,
+        1.5
+       ],
+       "strength": 0.5,
+       "seed": 920
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF04b",
+     "start": 40.6,
+     "end": 43.1,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2007",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "pull-back",
+       "zoom_from": 1.05,
+       "zoom_to": 1.0,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 12,
+       "radius_px": [
+        24,
+        52
+       ],
+       "blur_px": 14,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.55,
+       "seed": 921
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF04c",
+     "start": 43.1,
+     "end": 45.6,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2008",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.02,
+       "zoom_to": 1.04,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 22,
+       "radius_px": [
+        4,
+        10
+       ],
+       "blur_px": 4,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.4,
+       "seed": 922,
+       "exclude": [
+        [
+         0.3,
+         0.1,
+         0.7,
+         0.65
+        ]
+       ]
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF02_BLK",
+     "start": 45.6,
+     "end": 48.6,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2009",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.02,
+       "zoom_to": 1.04,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 22,
+       "radius_px": [
+        4,
+        10
+       ],
+       "blur_px": 4,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.4,
+       "seed": 923,
+       "exclude": [
+        [
+         0.3,
+         0.1,
+         0.7,
+         0.65
+        ]
+       ]
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF03_H1",
+     "start": 48.6,
+     "end": 51.6,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2010",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "establishing-push",
+       "zoom_from": 1.0,
+       "zoom_to": 1.05,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "candle-bokeh",
+      "flicker": true,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 12,
+       "radius_px": [
+        24,
+        52
+       ],
+       "blur_px": 14,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.468,
+       "seed": 924
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF03b",
+     "start": 51.6,
+     "end": 56.2,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2011",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.04,
+       "zoom_to": 1.05,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "candle-bokeh",
+      "flicker": true,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 16,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        3,
+        1.5
+       ],
+       "strength": 0.425,
+       "seed": 925
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF03c",
+     "start": 56.2,
+     "end": 60.8,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2011",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.04,
+       "zoom_to": 1.05,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 16,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        3,
+        1.5
+       ],
+       "strength": 0.5,
+       "seed": 926
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF03d",
+     "start": 60.8,
+     "end": 67.1,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2012",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.02,
+       "zoom_to": 1.04,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "candle-bokeh",
+      "flicker": true,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 22,
+       "radius_px": [
+        4,
+        10
+       ],
+       "blur_px": 4,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.34,
+       "seed": 927,
+       "exclude": [
+        [
+         0.3,
+         0.1,
+         0.7,
+         0.65
+        ]
+       ]
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF03e",
+     "start": 67.1,
+     "end": 73.3,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2012",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.04,
+       "zoom_to": 1.05,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 16,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        3,
+        1.5
+       ],
+       "strength": 0.5,
+       "seed": 928
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF03f",
+     "start": 73.3,
+     "end": 78.9,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2013",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.04,
+       "zoom_to": 1.05,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "candle-bokeh",
+      "flicker": true,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 16,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        3,
+        1.5
+       ],
+       "strength": 0.425,
+       "seed": 929
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF03g",
+     "start": 78.9,
+     "end": 86.2,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2014",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "pull-back",
+       "zoom_from": 1.05,
+       "zoom_to": 1.0,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "candle-bokeh",
+      "flicker": true,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 12,
+       "radius_px": [
+        24,
+        52
+       ],
+       "blur_px": 14,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.468,
+       "seed": 930
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF03h",
+     "start": 86.2,
+     "end": 92.0,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2014",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "establishing-push",
+       "zoom_from": 1.0,
+       "zoom_to": 1.05,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "candle-bokeh",
+      "flicker": true,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 12,
+       "radius_px": [
+        24,
+        52
+       ],
+       "blur_px": 14,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.468,
+       "seed": 931
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF04_H1",
+     "start": 92.0,
+     "end": 95.0,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2015",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "establishing-push",
+       "zoom_from": 1.0,
+       "zoom_to": 1.05,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 12,
+       "radius_px": [
+        24,
+        52
+       ],
+       "blur_px": 14,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.55,
+       "seed": 932
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF04d",
+     "start": 95.0,
+     "end": 101.2,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2015",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.04,
+       "zoom_to": 1.05,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 16,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        3,
+        1.5
+       ],
+       "strength": 0.5,
+       "seed": 933
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF04e",
+     "start": 101.2,
+     "end": 107.0,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2016",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.04,
+       "zoom_to": 1.05,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 16,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        3,
+        1.5
+       ],
+       "strength": 0.5,
+       "seed": 934
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF04f",
+     "start": 107.0,
+     "end": 113.2,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2016",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.04,
+       "zoom_to": 1.05,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 16,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        3,
+        1.5
+       ],
+       "strength": 0.5,
+       "seed": 935
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF04g",
+     "start": 113.2,
+     "end": 119.8,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2017",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "establishing-push",
+       "zoom_from": 1.0,
+       "zoom_to": 1.05,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 12,
+       "radius_px": [
+        24,
+        52
+       ],
+       "blur_px": 14,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.55,
+       "seed": 936
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF04h",
+     "start": 119.8,
+     "end": 126.1,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2018",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.04,
+       "zoom_to": 1.05,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 16,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        3,
+        1.5
+       ],
+       "strength": 0.5,
+       "seed": 937
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF04i",
+     "start": 126.1,
+     "end": 132.8,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2018",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.02,
+       "zoom_to": 1.04,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 22,
+       "radius_px": [
+        4,
+        10
+       ],
+       "blur_px": 4,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.4,
+       "seed": 938,
+       "exclude": [
+        [
+         0.3,
+         0.1,
+         0.7,
+         0.65
+        ]
+       ]
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF05a",
+     "start": 132.8,
+     "end": 138.8,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2019",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.04,
+       "zoom_to": 1.05,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 16,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        3,
+        1.5
+       ],
+       "strength": 0.5,
+       "seed": 939
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF06a",
+     "start": 138.8,
+     "end": 144.8,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2020",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "establishing-push",
+       "zoom_from": 1.0,
+       "zoom_to": 1.05,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 12,
+       "radius_px": [
+        24,
+        52
+       ],
+       "blur_px": 14,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.55,
+       "seed": 940
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF06b",
+     "start": 144.8,
+     "end": 149.7,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2021",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.02,
+       "zoom_to": 1.04,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 22,
+       "radius_px": [
+        4,
+        10
+       ],
+       "blur_px": 4,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.4,
+       "seed": 941,
+       "exclude": [
+        [
+         0.3,
+         0.1,
+         0.7,
+         0.65
+        ]
+       ]
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF06c",
+     "start": 149.7,
+     "end": 157.0,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2022",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.04,
+       "zoom_to": 1.05,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 16,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        3,
+        1.5
+       ],
+       "strength": 0.5,
+       "seed": 942
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF06d",
+     "start": 157.0,
+     "end": 163.2,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2022",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "macro-push",
+       "zoom_from": 1.0,
+       "zoom_to": 1.1,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 42,
+       "radius_px": [
+        2,
+        5
+       ],
+       "blur_px": 2,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.35,
+       "seed": 943,
+       "exclude": [
+        [
+         0.3,
+         0.1,
+         0.7,
+         0.65
+        ]
+       ]
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF06e",
+     "start": 163.2,
+     "end": 167.1,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2022",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.02,
+       "zoom_to": 1.04,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 22,
+       "radius_px": [
+        4,
+        10
+       ],
+       "blur_px": 4,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.4,
+       "seed": 944,
+       "exclude": [
+        [
+         0.3,
+         0.1,
+         0.7,
+         0.65
+        ]
+       ]
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF06f",
+     "start": 167.1,
+     "end": 169.45,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2022",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.02,
+       "zoom_to": 1.04,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 22,
+       "radius_px": [
+        4,
+        10
+       ],
+       "blur_px": 4,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.4,
+       "seed": 945,
+       "exclude": [
+        [
+         0.3,
+         0.1,
+         0.7,
+         0.65
+        ]
+       ]
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF06g",
+     "start": 169.45,
+     "end": 172.85,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2023",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.04,
+       "zoom_to": 1.05,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 16,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        3,
+        1.5
+       ],
+       "strength": 0.5,
+       "seed": 946
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF06h",
+     "start": 172.85,
+     "end": 178.05,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2023",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "pull-back",
+       "zoom_from": 1.05,
+       "zoom_to": 1.0,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 12,
+       "radius_px": [
+        24,
+        52
+       ],
+       "blur_px": 14,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.55,
+       "seed": 947
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF07a",
+     "start": 178.05,
+     "end": 181.05,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2024",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.02,
+       "zoom_to": 1.04,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 22,
+       "radius_px": [
+        4,
+        10
+       ],
+       "blur_px": 4,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.4,
+       "seed": 948,
+       "exclude": [
+        [
+         0.3,
+         0.1,
+         0.7,
+         0.65
+        ]
+       ]
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF07b",
+     "start": 181.05,
+     "end": 187.55,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2025",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.02,
+       "zoom_to": 1.04,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 22,
+       "radius_px": [
+        4,
+        10
+       ],
+       "blur_px": 4,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.4,
+       "seed": 949,
+       "exclude": [
+        [
+         0.3,
+         0.1,
+         0.7,
+         0.65
+        ]
+       ]
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF07c",
+     "start": 187.55,
+     "end": 192.55,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2025",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.04,
+       "zoom_to": 1.05,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 16,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        3,
+        1.5
+       ],
+       "strength": 0.5,
+       "seed": 950
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF08a",
+     "start": 192.55,
+     "end": 195.55,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2026",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "pull-back",
+       "zoom_from": 1.05,
+       "zoom_to": 1.0,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 12,
+       "radius_px": [
+        24,
+        52
+       ],
+       "blur_px": 14,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.55,
+       "seed": 951
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF08b",
+     "start": 195.55,
+     "end": 198.25,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2026",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.02,
+       "zoom_to": 1.04,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 22,
+       "radius_px": [
+        4,
+        10
+       ],
+       "blur_px": 4,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.4,
+       "seed": 952,
+       "exclude": [
+        [
+         0.3,
+         0.1,
+         0.7,
+         0.65
+        ]
+       ]
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF09a",
+     "start": 198.25,
+     "end": 202.25,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2027",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.04,
+       "zoom_to": 1.05,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 16,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        3,
+        1.5
+       ],
+       "strength": 0.5,
+       "seed": 953
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF09b",
+     "start": 202.25,
+     "end": 207.9,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2028",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.02,
+       "zoom_to": 1.04,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 22,
+       "radius_px": [
+        4,
+        10
+       ],
+       "blur_px": 4,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.4,
+       "seed": 954,
+       "exclude": [
+        [
+         0.3,
+         0.1,
+         0.7,
+         0.65
+        ]
+       ]
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF09c",
+     "start": 207.9,
+     "end": 213.55,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2029",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.04,
+       "zoom_to": 1.05,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 16,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        3,
+        1.5
+       ],
+       "strength": 0.5,
+       "seed": 955
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF09d",
+     "start": 213.55,
+     "end": 219.85,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2029",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.04,
+       "zoom_to": 1.05,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 16,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        3,
+        1.5
+       ],
+       "strength": 0.5,
+       "seed": 956
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF10a",
+     "start": 219.85,
+     "end": 223.85,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2030",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.04,
+       "zoom_to": 1.05,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 16,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        3,
+        1.5
+       ],
+       "strength": 0.5,
+       "seed": 957
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF10b",
+     "start": 223.85,
+     "end": 229.55,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2031",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.02,
+       "zoom_to": 1.04,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 22,
+       "radius_px": [
+        4,
+        10
+       ],
+       "blur_px": 4,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.4,
+       "seed": 958,
+       "exclude": [
+        [
+         0.3,
+         0.1,
+         0.7,
+         0.65
+        ]
+       ]
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF11a",
+     "start": 229.55,
+     "end": 232.55,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2032",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.02,
+       "zoom_to": 1.04,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 22,
+       "radius_px": [
+        4,
+        10
+       ],
+       "blur_px": 4,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.4,
+       "seed": 959,
+       "exclude": [
+        [
+         0.3,
+         0.1,
+         0.7,
+         0.65
+        ]
+       ]
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF11b",
+     "start": 232.55,
+     "end": 238.9,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2032",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.04,
+       "zoom_to": 1.05,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 16,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        3,
+        1.5
+       ],
+       "strength": 0.5,
+       "seed": 960
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF11c",
+     "start": 238.9,
+     "end": 245.25,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2033",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.02,
+       "zoom_to": 1.04,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 22,
+       "radius_px": [
+        4,
+        10
+       ],
+       "blur_px": 4,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.4,
+       "seed": 961,
+       "exclude": [
+        [
+         0.3,
+         0.1,
+         0.7,
+         0.65
+        ]
+       ]
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC01-KF12a",
+     "start": 245.25,
+     "end": 249.25,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2034",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "camera": {
+       "move": "macro-push",
+       "zoom_from": 1.0,
+       "zoom_to": 1.1,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "ease": "smoothstep"
+      },
+      "foreground": "red-glow",
+      "flicker": true,
+      "grade": "redlight-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 42,
+       "radius_px": [
+        2,
+        5
+       ],
+       "blur_px": 2,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.35,
+       "seed": 962,
+       "exclude": [
+        [
+         0.3,
+         0.1,
+         0.7,
+         0.65
+        ]
+       ]
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    }
+   ]
+  },
+  {
+   "name": "overlay",
+   "kind": "overlay",
+   "clips": [
+    {
+     "id": "CINE-TITLE",
+     "start": 0,
+     "end": 3.6,
+     "layer": {
+      "fx": "title-typography",
+      "title": "LÀM ĐĨ",
+      "subtitle": "Vũ Trọng Phụng",
+      "style": "serif lower-third over opening picture, fade in/out"
+     }
+    }
+   ]
+  },
+  {
+   "name": "bgm",
+   "kind": "bgm",
+   "clips": [
+    {
+     "id": "BGM-SC01",
+     "sound": "assets/bgm/BGM-35_hanoi-1930-red-lantern-noir.mp3",
+     "loop": true,
+     "start": 0,
+     "end": 249.25,
+     "below_voice_db": 15,
+     "fade_in": 1.0,
+     "fade_out": 1.2
+    }
+   ]
+  }
+ ]
+}

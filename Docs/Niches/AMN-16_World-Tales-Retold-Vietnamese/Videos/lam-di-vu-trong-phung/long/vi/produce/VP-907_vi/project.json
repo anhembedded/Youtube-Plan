@@ -1,0 +1,20 @@
+{
+ "schema": 1,
+ "id": "VP-907",
+ "name": "lam-di-sc01-animatic-2026-12-29",
+ "niche": "AMN-16",
+ "lang": "vi",
+ "composition": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30
+ },
+ "inputs": {
+  "timeline": "timeline.json",
+  "register": "asset-register.md",
+  "images": "assets",
+  "sounds": "assets"
+ },
+ "output": "build",
+ "note": "Clone VP-906 cinematic presentation, timeline sua lai chi canh 01: 34 take moi 2026-12-29 + voice locked-2026-12-27. 5 cau hook chua co voice (T001.01.01,T001.01.02,T002,T002.01,T004.01) de khoang lang + phu de, KHONG gen voice. Animatic preview, chua commit/push."
+}

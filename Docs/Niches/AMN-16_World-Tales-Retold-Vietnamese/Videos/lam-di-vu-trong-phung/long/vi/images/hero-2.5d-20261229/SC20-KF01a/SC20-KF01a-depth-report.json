@@ -1,0 +1,47 @@
+{
+  "stem": "SC20-KF01a",
+  "fill_method": "blur-fill",
+  "size": [
+    2048,
+    1152
+  ],
+  "master_sha256": "15b98f7bc909168fe377718456da1ceb1959ef5f463a72ec2bf1adda22b926a3",
+  "subject_coverage": 0.2699,
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "files": {
+    "bg": "SC20-KF01a-bg.png",
+    "subject": "SC20-KF01a-subject.png",
+    "mask": "SC20-KF01a-mask.png",
+    "fg": "SC20-KF01a-fg.png",
+    "sheet": "SC20-KF01a-layer-sheet.png"
+  },
+  "suggested_depth_stack": [
+    {
+      "picture": "SC20-KF01a-bg",
+      "role": "background",
+      "parallax_px": 5,
+      "blur_px": 2.0,
+      "scale_from": 1.0,
+      "scale_to": 1.015
+    },
+    {
+      "picture": "SC20-KF01a-subject",
+      "role": "subject",
+      "parallax_px": 12,
+      "blur_px": 0.0,
+      "scale_from": 1.0,
+      "scale_to": 1.035
+    },
+    {
+      "picture": "SC20-KF01a-fg",
+      "role": "foreground",
+      "parallax_px": 30,
+      "blur_px": 4.0,
+      "scale_from": 1.0,
+      "scale_to": 1.06
+    }
+  ]
+}
