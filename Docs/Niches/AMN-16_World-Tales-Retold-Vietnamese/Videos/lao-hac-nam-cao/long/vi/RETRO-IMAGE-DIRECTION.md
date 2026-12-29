@@ -24,7 +24,7 @@
 ### 2.1 Nam nông dân (`Lão Hạc`, `Binh Tư`, `Người mua`, `Người bán cá`, `Hàng xóm nam`)
 - **KHÔNG gọi `áo bà ba` cho nam Bắc Bộ** (`áo bà ba` là phom Nam Bộ; tránh làm AI vẽ cổ/tà Nam Bộ).
 - **Chuẩn Bắc Bộ `1940s`:**
-  - **`Áo cánh nâu sồng`**: vải thô dệt tay nhuộm củ nâu (sắc nâu trầm/nâu đất chống bẩn), xẻ ngực hoặc vạt khách có dải nẹp che ngực (**`cựa gà`**), cài **`cúc vải tết` / `khuy tết`** — **cấm** cúc nhựa, **cấm** dây thắt cổ kiểu cà vạt Tây (`"cloth tie"`).
+  - **`Áo cánh nâu sồng`**: vải thô dệt tay nhuộm củ nâu (sắc nâu trầm/nâu đất chống bẩn), xẻ ngực hoặc vạt khách có dải nẹp che ngực (**`cựa gà`**), cài **`cúc vải tết` / `khuy tết`** xếp **một hàng dọc** trên nẹp cựa gà — **cấm** cúc nhựa, **cấm** dây thắt cổ kiểu cà vạt Tây (`"cloth tie"`), **cấm khuy tàu ngang / cúc chéo** (negative lock prompt: `no Chinese frog buttons, no horizontal toggle closures, vertical cloth-knot buttons only` — lỗi hệ thống anchor #01 + take SC02–SC04, QA bắt 2026-12-29).
   - **`Quần lá tọa`**: ống rộng thẳng, đũng sâu, cạp to bản gấp nếp trước bụng buộc dây rút vải (khi lao động xắn gấu cao tới bắp chân/đầu gối).
   - **Đầu & chân:** ngày thường **`đầu trần`** hoặc **`khăn vải mộc`** chít gọn *(lưu ý: `khăn rìu` chủ yếu dùng hội làng/lễ tục, không mặc định làm việc đồng)*; **chân đất** chai sần khi làm vườn/đi làng.
 - **Ông giáo (`LH-NV-03` — trí thức nghèo nông thôn `1940s`):** ở nhà mặc **`sơ mi vải phin trắng ngà`** (cổ bẻ giản dị, cúc xà cừ nhỏ, xắn tay) + quần vải đen dài + chân đất; đi dạy (`SC07/43/91`) và tang lễ (`SC85`) mặc **`áo dài the thâm/đen`** + guốc mộc *(khóa rõ, **cấm** viết nước đôi `áo cánh/sơ mi` hay `áo bà ba/sơ mi`)*.
@@ -68,6 +68,8 @@
   - **Nhà tranh vách đất:** khung tre/gỗ xoan, vách trát **bùn trộn rơm rạ**, mái lợp **tranh/rạ** (tương phản rõ lúc trời mưa `SC26` mái dột).
   - **Ngoại cảnh:** sân đất nện, **cổng tre** & hàng rào dâm bụt/tre thưa, giếng đất/đá ong, lũy tre làng, luống rau xanh.
   - **Nội thất & đạo cụ:** **`chõng tre`** (phản tre già), **`điếu cày`** ống tre/nứa, **`đèn dầu lạc`** hoặc **`đèn hoa kỳ`** nhỏ (ánh vàng vọt, cô độc), bát gốm sành thô mẻ cạnh, ấm sành, hòm gỗ cũ.
+  - **Đạo cụ lớp học (`SC07/43/91`):** chỉ **`bút lông chì gỗ`** (cán gỗ mộc, ngòi chấm mực), **`lọ mực sành nhỏ`** nâu xám, **`phấn trắng`** viết bảng đen, vở giấy thô. **Cấm** bút bi, bút máy/bút kim loại bóng hiện đại (negative lock prompt: `no ballpoint pen, no modern metal fountain pen, wooden dip pen and stoneware ink pot only` — lỗi QA bắt ở SC07-KF01a/KF02a, 2026-12-29).
+  - **Đạo cụ chén/cốc nước:** chỉ **`chén sành nhỏ nâu xám`** thô matte (uống trà/nước, chén cúng bàn thờ). **Cấm** cốc/ly thủy tinh trong suốt hiện đại (negative lock prompt: `no transparent drinking glass, small brown-grey stoneware cup only` — lỗi QA bắt ở SC22-KF01a, SC23-KF01a/02a/03a, 2026-12-29).
 
 ---
 
