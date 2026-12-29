@@ -1,12 +1,13 @@
 # Bộ Prompt Tạo Lại Anchor Nhân Vật v2 — *Làm Đĩ* (`AMN-16`, `2026-12-28`)
 
-> **Trạng thái `2026-12-28` (bản khóa hiện tại tại [assets/anchors/README.md](../../assets/anchors/README.md)):**
-> - **Đã hoàn tất & xóa `12` anchor cũ (`01..12*`):** đã có `huyen-5-stages-board.png` + `refs-huyen-owner/` (`7` ảnh gốc: `ref-01..ref-07`), `huyen-01-identity.png`, `ong-phan-cha.png` (`PASS`), `kim.png` (`ACCEPT_MINOR`), `tan.png` (ứng viên chính), và **`20` bảng `4K` `boards/`** (đã cắt solo `quy`, `luu`, `kim`, `tan`).
-> - **Còn thiếu **`4` tấm** để phủ kín `100%` trang phục & nhân vật của `21` cảnh (`§1b`):**
->   1. **`huyen-outfits-missing.png`** *(mục `#0` bên dưới — `4` bộ đồ còn thiếu của Huyền: đồ ngủ, xanh ngọc Tam Thanh, măng tô đi tàu + va ly, áo cánh KS Sài Gòn)*
->   2. **`#14 ba-hoi-chaperone.png`** (`SC-11`, `22` lần nhắc)
->   3. **`#15 chu-khach-san-saigon.png`** (`SC-14`, `11` lần nhắc)
->   4. **`#17 sc06-ban-tan-thoi-lineup.png`** (`SC-06` — `Paul Sanh`, `Mai Thiên Tố`, `Huỳnh Liên`, `Bích Ngọc`, `giáo sư khiêu vũ`)
+> **Trạng thái `2026-12-29` (bản khóa hiện tại tại [assets/anchors/README.md](../../assets/anchors/README.md)):**
+> - **Đã hoàn tất & xóa `12` anchor cũ (`01..12*`):** đã có `huyen-5-stages-board.png` + `refs-huyen-owner/` (`8` ảnh gốc: `ref-01..ref-08`), `huyen-01-identity.png`, `ong-phan-cha.png` (`PASS`), `kim.png` (`ACCEPT_MINOR`), `tan.png` (ứng viên chính), và **`20` bảng `4K` `boards/`** (đã cắt solo `quy`, `luu`, `kim`, `tan`).
+> - **Đã tải đủ `4/4` tấm từng thiếu từ Drive (`takes-2026-12-29/anchors/`, `2026-12-29`):**
+>   1. ✅ **`huyen-outfits-missing.png`** (`#0`, `2048×1152` PNG)
+>   2. ✅ **`#14 ba-hoi-chaperone.png`** (`2048×1152` PNG)
+>   3. ✅ **`#15 chu-khach-san-saigon.png`** (`2048×1152` PNG)
+>   4. ✅ **`#17 sc06-ban-tan-thoi-lineup.png`** (`2048×1152` PNG)
+>   5. ✅ **`refs-huyen-owner/ref-08-huyen-age20-challenging.png`** (`1002×962` PNG)
 > - *(Biến thể nhỏ tùy chọn: Lưu sơ mi trắng thô `SC-07`, Mẹ Huyền áo dài tối mang tay nải `SC-03.01`, Người dẫn sơ mi học trò `SC-02`.)*
 >
 > **Mục đích gốc:** Thay thế hoàn toàn bộ `12` anchor cũ đang lệch tuổi, lệch tạo hình, sai chuẩn mỹ thuật (`VP-906`), và thiếu các nhân vật quan trọng trong bản khóa `05_SCRIPT.md` (`2026-12-27`, `21` cảnh / `790 T-ID`). Chủ dự án tự tạo ảnh bằng công cụ ngoài và chép file về đúng đường dẫn `assets/anchors/<filename>`.

@@ -9,7 +9,11 @@
 | File (`assets/anchors/`) | Vai trò | Trạng thái |
 | :--- | :--- | :--- |
 | `huyen-5-stages-board.png` (`2048×1152` PNG) | **Khóa mặt chính thức Huyền** — ghép từ `5` ảnh gốc chủ dự án gửi (*vừa yếu đuối, vừa thách thức*) | **Owner-approved** |
-| `refs-huyen-owner/` (`7` ảnh gốc) | `ref-02` (~16t học trò) · `ref-05` (tân thời/cafe) · `ref-01` (gấm đỏ cưới) · `ref-03` (xanh chàm sa cơ) · `ref-04` (phố đèn đỏ dọc) · `ref-06` (`2000×1125`, góc nghiêng đèn đỏ) · `ref-07` (`1920×1080`, đèn đỏ `16:9`) | **Owner-approved** *(mặt Huyền + kiêm tham chiếu phong cách đèn đỏ)* |
+| `refs-huyen-owner/` (`8` ảnh gốc) | `ref-02` (~16t học trò) · **`ref-08`** (`1002×962`, **~19–20t thách thức/ngước nhìn**) · `ref-05` (tân thời/cafe) · `ref-01` (gấm đỏ cưới) · `ref-03` (xanh chàm sa cơ) · `ref-04` (phố đèn đỏ dọc) · `ref-06` (`2000×1125`, góc nghiêng đèn đỏ) · `ref-07` (`1920×1080`, đèn đỏ `16:9`) | **Owner-approved / Drive `2026-12-29`** *(mặt Huyền + `ref-06`/`ref-07` kiêm tham chiếu đèn đỏ)* |
+| `huyen-outfits-missing.png` (`2048×1152` PNG) | **#0 Huyền (`4` bộ đồ còn thiếu):** đồ ngủ cotton trắng ngà · xanh ngọc `SC-11` · măng tô đi tàu + va ly `SC-13..15` · áo cánh KS Sài Gòn `SC-14` | **Đã tải từ Drive `2026-12-29`** *(chờ owner chốt mắt cuối)* |
+| `ba-hoi-chaperone.png` (`2048×1152` PNG) | **#14 Bà Hội (`SC-11`)** — áo dài nâu, khăn choàng, kèm dáng ngồi ngủ gật | **Đã tải từ Drive `2026-12-29`** *(chờ owner chốt mắt cuối)* |
+| `chu-khach-san-saigon.png` (`2048×1152` PNG) | **#15 Chủ khách sạn Sài Gòn (`SC-14`)** — áo bà ba trắng cổ tàu, chùm chìa khóa đồng | **Đã tải từ Drive `2026-12-29`** *(chờ owner chốt mắt cuối)* |
+| `sc06-ban-tan-thoi-lineup.png` (`2048×1152` PNG) | **#17 Nhóm bạn tân thời & giáo sư khiêu vũ (`SC-06`)** — `6` vai mặt thường (`Ngân`, `Paul Sanh`, `Mai Thiên Tố`, `Huỳnh Liên`, `Bích Ngọc`, `giáo sư`) *(ghi chú nhẹ: `Paul Sanh` và `giáo sư` hơi giống nét mặt — dùng bình thường)* | **Đã tải từ Drive `2026-12-29`** *(chờ owner chốt mắt cuối)* |
 | `ong-phan-cha.png` (`1344×756` PNG) | Ông Phán **`~50t`, vét Tây 3 mảnh, không khăn xếp / gậy / râu** (kèm ảnh phụ say rượu) | **`PASS`** *(thay thế hoàn toàn bản cũ)* |
 | `kim.png` (`1344×756` PNG) | Kim **`~38–42t`, không ria / không kính**, đồng hồ vàng tay trái, đã xóa mũ phớt lơ lửng | **`ACCEPT_MINOR`** |
 | `tan.png` (`1344×756` PNG) | Tân **`~32–36t`**, vét trắng, nhẫn kim cương **tay trái**, violon *(lưu ý: mặt hơi bảnh so với khóa mặt thường)* | Ứng viên chính |
@@ -29,11 +33,13 @@ Chi tiết đầy đủ tại [boards/README.md](boards/README.md). Các bảng 
 
 Chi tiết tại [candidates/README.md](candidates/README.md) — giữ nguyên ảnh gốc trích từ `VP-905_vi/assets/img/` để dự phòng cắt thêm khi cần.
 
-## 4. Còn thiếu (`4` tấm để phủ kín `100%` `21` cảnh `§1b`)
+## 4. Trạng thái phủ kín `21` cảnh `§1b` (`2026-12-29`)
 
-Prompt sẵn tại [ANCHOR-PROMPTS-V2-2026-12-28.md](../../long/vi/ANCHOR-PROMPTS-V2-2026-12-28.md):
-- `huyen-outfits-missing.png` (`#0` — đồ ngủ · xanh ngọc `SC-11` · măng tô đi tàu + va ly `SC-13..15` · áo cánh KS Sài Gòn `SC-14`)
-- `ba-hoi-chaperone.png` (`SC-11`, `22` lần nhắc) — mục `#14`
-- `chu-khach-san-saigon.png` (`SC-14`, `11` lần nhắc) — mục `#15`
-- `sc06-ban-tan-thoi-lineup.png` (`SC-06` — `Paul Sanh`, `Mai Thiên Tố`, `Huỳnh Liên`, `Bích Ngọc`, `giáo sư khiêu vũ`) — mục `#17`
-- *(Biến thể nhỏ tùy chọn: Lưu sơ mi trắng thô `SC-07`, Mẹ Huyền áo dài tối mang tay nải `SC-03.01`, Người dẫn sơ mi học trò `SC-02`.)*
+**Đã phủ kín `4/4` tấm còn thiếu** (tải từ Google Drive `takes-2026-12-29/anchors/`, `id: 1ujHD_pvb8ehRDdCPDNUOf_1BmFT8r07N`, tất cả `< 50 MiB` theo `D-028`):
+- ✅ `huyen-outfits-missing.png` (`#0`, `3.13 MB`)
+- ✅ `ba-hoi-chaperone.png` (`#14`, `2.76 MB`)
+- ✅ `chu-khach-san-saigon.png` (`#15`, `3.26 MB`)
+- ✅ `sc06-ban-tan-thoi-lineup.png` (`#17`, `3.34 MB`)
+- ✅ `refs-huyen-owner/ref-08-huyen-age20-challenging.png` (`1.59 MB`, bổ sung chặng `~19–20t`)
+
+*(Prompt gốc lưu trữ tại [ANCHOR-PROMPTS-V2-2026-12-28.md](../../long/vi/ANCHOR-PROMPTS-V2-2026-12-28.md). Biến thể nhỏ tùy chọn chưa bắt buộc: Lưu sơ mi trắng thô `SC-07`, Mẹ Huyền áo dài tối mang tay nải `SC-03.01`, Người dẫn sơ mi học trò `SC-02`.)*

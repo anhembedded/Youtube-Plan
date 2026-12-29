@@ -27,6 +27,6 @@
 | `board-props-1.png` | 15 | 4×4 | Đạo cụ chứng cứ phần 1 (`nhật ký`, `bút`, `mũ rơi`, `thư`…) |
 | `board-props-2.png` | 15 | 4×4 | Đạo cụ chứng cứ phần 2 (`nhẫn`, `gấm đỏ`, `va ly`, `tiền`…) |
 
-**Còn thiếu `2` nhân vật chưa có ảnh trong `VP-905_vi`** *(xem prompt ở `long/vi/ANCHOR-PROMPTS-V2-2026-12-28.md`)*:
-- `ba-hoi-chaperone.png` (`SC-11`, mục `#14`)
-- `chu-khach-san-saigon.png` (`SC-14`, mục `#15`)
+**Đã bổ sung đủ `2` nhân vật từng thiếu (`2026-12-29`, lưu tại thư mục cha `../`):**
+- ✅ `../ba-hoi-chaperone.png` (`SC-11`, mục `#14`)
+- ✅ `../chu-khach-san-saigon.png` (`SC-14`, mục `#15`)
