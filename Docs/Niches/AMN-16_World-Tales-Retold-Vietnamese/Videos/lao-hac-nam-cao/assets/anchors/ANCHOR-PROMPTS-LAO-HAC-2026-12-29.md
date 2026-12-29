@@ -13,7 +13,7 @@
 - **Bắt buộc chép kèm câu khóa chặn đô thị hóa khi dùng `BP-06`:**
   > *`Use reference ONLY for painterly Indochine oil brushwork, atmospheric lighting, and smooth matte skin texture. DO NOT copy modern urban Hanoi streets, red-light glamour, western suits, vests, fedora hats, diaries, or square 1:1 crop.`*
 - **Thông số chung mọi sheet:** tỷ lệ **`16:9` widescreen** (`1920×1080` hoặc `2048×1152`), nền xám nâu ấm trung tính phẳng sạch (giúp tách cắt solo không dính viền ô), **KHÔNG chữ, KHÔNG nhãn tên, KHÔNG mũi tên, KHÔNG khung comic, KHÔNG watermark**.
-- **Lưu ý riêng `02-lao-hac-rituals-outfits.png`, `04-ong-giao-identity-outfits.png`, `05-vo-ong-giao.png`, `06-binh-tu.png`, `07-con-trai-lao-hac.png`:** tạo **`01`** trước rồi đính làm `identity ref` cho **`02`** (giữ cùng khuôn mặt) và **`07`** (Con trai mang nét trẻ của Lão Hạc).
+- **Lưu ý riêng `02-lao-hac-rituals-outfits.png` và `07-con-trai-lao-hac.png`:** tạo **`01`** trước rồi đính làm `identity ref` cho **`02`** (giữ cùng khuôn mặt) và **`07`** (Con trai mang nét trẻ của Lão Hạc). Các bảng còn lại (`03–06, 08–14`) tạo độc lập với `BP-06`.
 
 ## 2. Danh mục **`14` bảng anchor** (`LH-NV-01..12` + quần chúng & `14` đạo cụ)
 
@@ -77,15 +77,15 @@ No modern clothes, no bright saturated colors, no jewelry, no theatrical crying,
 ```text
 Animal character reference sheet on a clean flat warm grey-brown studio background, 16:9 widescreen, generous spacing between poses, NO borders, NO text, NO labels, NO arrows, NO watermarks. Painterly 1940s Indochine literary oil painting style matching reference brushwork ONLY (DO NOT copy urban streets, western suits, or square 1:1 crop). Soft natural fur texture with expressive dark soulful eyes — strictly realistic Vietnamese native dog (cho vang ta), ZERO cartoon or Pixar anthropomorphism.
 
-Subject: Medium-sized native northern Vietnamese golden-yellow village dog (Cau Vang), warm sandy-gold short-to-medium coat, soft slightly darker muzzle, natural curled tail, alert slightly folded triangular ears, gentle loyal dark brown eyes.
+Subject: Medium-sized lean native northern Vietnamese yellow village dog (cho co vang ta, 10-20 kg), tall slender agile build, short sleek flat straw-gold coat close to skin (suitable for humid northern Vietnam — NOT fluffy double coat), long slender V-shaped tapered muzzle (NOT fox-faced or bear-faced), thin mobile triangular shell-like ears, long gently curved crescent shrimp tail (duoi tom — NOT tightly curled over back), gentle loyal dark brown eyes.
 
 Four cleanly separated poses left to right:
-1. Healthy sitting upright facing three-quarter view (SC02-25): attentive ears slightly perked, calm trusting gaze, glossy healthy golden-yellow coat.
+1. Healthy sitting upright facing three-quarter view (SC02-25): attentive thin ears perked, calm trusting gaze, sleek healthy golden-yellow coat.
 2. Lying peacefully resting head on front paws (sunbathing courtyard pose, SC07/23).
-3. Standing side profile slightly thinner lean body (hardship stage, SC42-48): visible mild rib/waist leanness, slightly scruffy duller golden fur, faithful quiet posture.
+3. Standing side profile slightly thinner lean body (hardship stage, SC42-48): visible mild rib/waist leanness, slightly duller short golden coat, faithful quiet posture.
 4. Sitting head slightly turned back looking loyally over shoulder wearing a simple weathered old hemp rope loop around neck (SC49-50, no metal chain, no flashy collar).
 
-No exaggerated smiling mouth, no human eyebrows, no text, no background clutter.
+Strictly native Vietnamese village dog — NOT Shiba Inu, NOT Akita, NOT Golden Retriever, NOT Corgi, no fluffy thick fur, no tightly curled ring tail, no exaggerated smiling mouth, no human eyebrows, no text, no background clutter.
 ```
 
 ### 4. `04-ong-giao-identity-outfits.png` — Ông giáo (`LH-NV-03`, người dẫn & thầy giáo làng)
@@ -99,7 +99,7 @@ Four cleanly separated poses left to right:
 1. Head-and-shoulders neutral reflective portrait, wearing a humble off-white worn cotton shirt (so mi vai phin trang nga son co).
 2. Full-body everyday home pose: faded off-white cotton shirt with rolled sleeves, loose black cotton trousers, barefoot.
 3. Full-body teaching pose (SC07/43/91): worn humble dark-charcoal sheer-cotton traditional tunic (ao dai the tham son), black cotton trousers, simple wooden clogs (guoc moc), calm attentive posture.
-4. Full-body rural funeral mourning pose (SC85): buttoned dark-black traditional cotton tunic (ao dai the den) and a plain rough unbleached white coarse-gauze mourning headband (khan tang vai xo trang tho) tied neatly around head, wooden clogs, restrained grieving expression with dry reddened eyes.
+4. Full-body rural funeral mourning pose (SC85): buttoned dark-black traditional cotton tunic (ao dai the den) and a plain rough unbleached white coarse-gauze mourning headband (khan tang vai xo trang tho) tied neatly around head, wooden clogs, restrained grieving expression with dry reddened eyes. (NO straw mourning hat mu rom and NO straw waist rope — those belong strictly to biological sons, who are absent.)
 
 No modern eyeglasses, no wristwatch, no luxury western suit, no text.
 ```
@@ -112,12 +112,12 @@ Character reference sheet on a clean flat warm grey-brown studio background, 16:
 Subject: Rural northern Vietnamese schoolteacher's wife (Vo Ong Giao), woman aged 28-35, plain warm grounded face marked by modest household labor, quiet practical eyes (stern mouth yet kind heart), dark black hair, zero makeup, zero jewelry.
 
 Four cleanly separated poses left to right:
-1. Head-and-shoulders slight guarded expression, dark-brown cotton traditional side-buttoned blouse (ao ba ba vai nau sam), neat low bun hair.
-2. Full-body daytime household pose: dark-brown cotton side-buttoned blouse, black cotton trousers, black triangular scarf wrap (khan mo qua den), barefoot.
-3. Full-body quiet night home pose: faded pale-grey worn cotton side-buttoned blouse, black cotton trousers, loose neat low bun hair.
-4. Full-body rural funeral mourning pose (SC85): clean dark-brown cotton blouse, black cotton trousers, thin rough unbleached white mourning headband (khan tang vai xo mong) neatly tied around head, barefoot, dry somber eyes.
+1. Head-and-shoulders slight guarded expression, dark-brown coarse cotton northern Vietnamese traditional short blouse with cloth frog-knot buttons (ao canh vai tho nau sam cuc vai), neat low bun hair.
+2. Full-body daytime household pose: dark-brown coarse cotton blouse with cloth frog-knot buttons (ao canh nau sam cuc vai), long black coarse cotton wrap skirt (vay dup den), black triangular scarf wrap (khan mo qua den), barefoot.
+3. Full-body quiet night home pose: faded pale-grey worn coarse cotton blouse with cloth frog-knot buttons (ao canh xam nhat cuc vai), black coarse cotton wrap skirt (vay dup den), neat low bun hair.
+4. Full-body rural funeral mourning pose (SC85): clean dark-brown cotton blouse with cloth frog-knot buttons (ao canh nau sam cuc vai), black coarse cotton wrap skirt (vay dup den), thin rough unbleached white mourning headband (khan tang vai xo mong) neatly tied around head, barefoot, dry somber eyes.
 
-Humble 1940s northern Vietnamese village realism, no glamorous ao dai, no silk shine, no text.
+Humble 1940s northern Vietnamese village realism (NOT southern ao ba ba, NOT glamorous ao dai, NO silk shine, NO straw mourning hat mu rom, NO straw waist rope — straw mourning gear is strictly for biological sons who are absent), no text.
 ```
 
 ### 6. `06-binh-tu.png` — Binh Tư (`LH-NV-05`)
@@ -128,12 +128,12 @@ Character reference sheet on a clean flat warm grey-brown studio background, 16:
 Subject: Rural northern Vietnamese village laborer (Binh Tu), man aged 30-35, sturdy working build, sun-tanned ordinary weathered face — MUST look like a real flawed poor villager capable of remorse, NOT an evil villain caricature. Slightly messy short black hair, earnest tired eyes.
 
 Four cleanly separated poses left to right:
-1. Head-and-shoulders honest startled/troubled expression, patched earthy-brown coarse cotton shirt.
+1. Head-and-shoulders honest startled/troubled expression, patched earthy-brown coarse cotton shirt with cloth frog-knot buttons (ao canh nau dat va vai cuc vai).
 2. Head-and-shoulders deep quiet remorse portrait (SC86, restrained brow, dry shadowed eyes, head bowed slightly).
-3. Full-body everyday pose: worn earthy-brown coarse cotton shirt with visible shoulder patch (ao canh nau dat va vai), black cotton trousers rolled to knees, barefoot.
-4. Full-body rural funeral mourning pose (SC85): cleaner buttoned earthy-brown cotton shirt, rough unbleached white coarse mourning headband (khan tang trang tho) tied around head, black trousers, barefoot, respectful bowed posture.
+3. Full-body everyday pose: worn earthy-brown coarse cotton shirt with visible shoulder patch and traditional knotted cloth frog-knot buttons (ao canh nau dat va vai cuc vai), deep-crotch wide-leg black drawstring trousers (quan la toa) rolled to knees, barefoot.
+4. Full-body rural funeral mourning pose (SC85): cleaner buttoned earthy-brown cotton shirt with cloth frog-knot buttons (ao canh nau dat cuc vai), rough unbleached white coarse mourning headband (khan tang trang tho) tied around head, wide-leg black drawstring trousers (quan la toa), barefoot, respectful bowed posture.
 
-No weapons, no villainous sneer, no modern clothes, no text.
+NO southern ao ba ba, NO plastic buttons, NO cloth tie/necktie, NO straw mourning hat mu rom, NO straw waist rope (biological son is absent), no weapons, no villainous sneer, no modern clothes, no text.
 ```
 
 ### 7. `07-con-trai-lao-hac.png` — Con trai Lão Hạc (`LH-NV-06`, hồi tưởng)
