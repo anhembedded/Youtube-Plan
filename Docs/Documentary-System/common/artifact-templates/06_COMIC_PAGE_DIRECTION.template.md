@@ -29,9 +29,9 @@
 | `{TÊN PHỤ}` | {tuổi, plain, không lấn tuyến chính} | {đồ theo vai} | {chắn/lùi/đứng biên} | {`owner-approved` / `candidate`} |
 
 ### 1b. Costume & Body-State Continuity Matrix (`1` dòng mỗi cảnh — ngữ cảnh thắng giai đoạn)
-| Cảnh | Không gian / Giờ | Nhân vật chính (1 bộ duy nhất — **cấm** `A/B`) | Nhân vật phụ & Đạo cụ | Trạng thái cơ thể (khô/ướt/ngủ/vừa dậy/mệt) | Lý do đổi / giữ đồ |
+| Cảnh | Không gian / Giờ / Các buổi trong cảnh | Nhân vật chính (**1 bộ cụ thể mỗi bối cảnh**: `kiểu + màu + chất liệu`; **cấm** `A/B`, **cấm** nhãn mơ hồ như `"áo màu nhạt"`/`"áo thường"`) | Nhân vật phụ & Đạo cụ | Trạng thái cơ thể (khô/ướt/ngủ/vừa dậy/mệt) | Lý do đổi / giữ đồ |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `SC-01` | {nơi, giờ, thời tiết} | {đúng 1 bộ cụ thể + tóc/son/giày} | {đồ + vật chứng} | {cụ thể} | {mở đầu / chuyển cảnh / giữ vì…} |
+| `SC-01` | {nơi, giờ, thời tiết — tách rõ nếu cảnh qua nhiều ngày/buổi hoặc trong nhà ↔ ra phố} | {đúng 1 bộ cụ thể + màu + chất liệu + tóc/son/giày cho mỗi bối cảnh} | {đồ + vật chứng} | {cụ thể} | {mở đầu / chuyển ngày / trong nhà→ra phố / giữ vì…} |
 
 ### 1c. Motif Vật chứng & Không gian lặp (vòng mở → đóng)
 | Vật chứng / Không gian | Chuỗi cảnh | Dịch chuyển ý nghĩa |
@@ -42,7 +42,7 @@
 
 ## 2. Đạo diễn từng Cảnh (`Cinematic Full-Bleed` — mặc định)
 
-> **Quy tắc `3` tầng chống khung tĩnh:** `MASTER_KF` (ảnh gốc chính) → `SUB` (`3–5 s` refresh gắn nhãn `NEW_IMG` / `EDIT_FROM_KF` / `VIDKIT_REFRAME` / `HOLD`) → `Hero 2.5D` (chọn lọc `~8–15` cảnh đinh). Kiểm `s/KF` theo `durations.json` (báo cờ nếu `> 20 s/KF`).
+> **Quy tắc `3` tầng chống khung tĩnh:** `MASTER_KF` (ảnh gốc chính) → `SUB` (`3–5 s` refresh gắn nhãn `NEW_IMG` / `EDIT_FROM_KF` / `VIDKIT_REFRAME` / `HOLD`) → `Hero 2.5D` (chọn lọc `~8–15` cảnh đinh). Kiểm `s/KF` theo `durations.json` (báo cờ nếu `> 20 s/KF`). Nếu tập dài tách bảng `SUB` sang thư mục `subframes/<lô>.md`, ghi rõ link ngay đầu cảnh để `image-producer` bắt buộc đọc trước khi gen.
 
 ### `SC-01` — {Tên cảnh} · `{T-ID dải}` · `{giây thật}` · `{s/KF}`
 - **Phân tích 5 câu:**
@@ -54,7 +54,7 @@
 - **Chiến lược & Vùng âm (`06b`):** `{supplement | counterpoint | withhold}` · `{ASC-01-*}` · `{BGM-nn / lặng}`
 
 #### `SC-01-KF01` · `{MASTER_KF | NEW_IMG | EDIT_FROM_KF | VIDKIT_REFRAME | HOLD}` · `{T-ID}` · `{giữ X s}`
-- **Inline state:** `Ai:` {tên rõ} · `Trang phục/đạo cụ:` {**đúng 1 bộ**; thêm *`chỉ lấy mặt/tóc từ anchor, cấm copy trang phục anchor`* nếu khác anchor} · `Biểu cảm/ánh mắt:` {mắt khô mặc định} · `Giờ/sáng:` {buổi, thời tiết, nguồn sáng}
+- **Inline state:** `Ai:` {tên rõ} · `Trang phục/đạo cụ:` {**đúng 1 bộ rõ `kiểu + màu + chất liệu`**, cấm `A/B` và nhãn mơ hồ; tách theo buổi/trong nhà ↔ ra phố; thêm *`chỉ lấy mặt/tóc từ anchor, cấm copy trang phục anchor`* nếu khác anchor} · `Biểu cảm/ánh mắt:` {mắt khô mặc định} · `Giờ/sáng:` {buổi, thời tiết, nguồn sáng}
 - **7 trụ điện ảnh (`LOCKED`):** `Subtext:` {1 câu} · `Góc/POV:` {OTS/low/high/khe cửa/phản chiếu — cấm mặc định ngang mắt vuông tường} · `Z/Occlusion:` {FG/MG/BG + vật che} · `Eye path:` {A → B → C} · `Khung/Chắn:` {cột/cửa/kính} · `Light split:` {chia phe sáng–tối} · `Eyeline/Withhold:` {ai nhìn ai/giấu mặt ai}
 - **`OPEN`:** {chi tiết phụ, nếp vải/tay phụ, hoa văn nền, chất cọ}
 - **Post-Move (Vidkit):** `{establishing-push | profile-drift | macro-push | pull-back | memory-pull | quiet-hold | ending-hold}` · zoom `{<= trần}` · pan `{<= trần}` · chuyển `{dissolve/fade-black}`
