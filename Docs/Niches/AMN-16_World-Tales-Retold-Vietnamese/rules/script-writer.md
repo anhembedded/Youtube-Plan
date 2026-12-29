@@ -14,7 +14,7 @@
 Mở đầu bằng `## QUY ƯỚC VOICE / DIRECTION — BẮT BUỘC KHI GEN`, tách cảnh bằng `## Cảnh NN — <Tên cảnh>` (có thể dùng số thập phân như `## Cảnh 03.01 — <Tên cảnh>` và đường kẻ `---` giữa các cảnh). Phần kết không lời dùng `## Đoạn kết (Epilogue) — <Tên> [HÌNH/ÂM — KHÔNG ĐỌC]`. **Mọi dòng chỉ thuộc đúng 1 trong 2 loại block sau:**
 
 1. **Dòng VOICE (duy nhất được đọc / sinh giọng):**
-   - Header: `- **<T-ID> · <NGƯỜI NÓI> · [<ghi chú biên tập/đạo diễn tùy chọn>] · nghỉ <X,XX> s**`
+   - Header: `- **<T-ID> · <NGƯỜI NÓI> · [<ghi chú biên tập/đạo diễn tùy chọn>] · nghỉ <X,XX> s**` *(bỏ luôn cả dấu `·` đi kèm nếu không có ghi chú)*
    - Ngay dòng sau là **blockquote thụt đúng 2 dấu cách (`  > `)** chứa duy nhất lời sẽ đọc thành tiếng.
    - **Quy tắc bộ tách lời đọc (bắt buộc):** **chỉ** trích dòng `  > ` nằm ngay dưới dòng `- **T<id> · ...**`; **tuyệt đối KHÔNG** trích dòng `>` không thụt lề trong phần `## Đoạn kết (Epilogue) ... [HÌNH/ÂM — KHÔNG ĐỌC]` hay các ghi chú ngoài mã `T-ID`.
    - **Mã `T-ID` ổn định:** không đánh số lại câu đã khóa; chèn câu mới dùng hậu tố thập phân 2–3 tầng (`T001.01`, `T001.01.01`, `T009.026.901`) hoặc chữ cái (`T248.01a`–`e`, `T248.02a`–`f`).

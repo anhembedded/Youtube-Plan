@@ -28,7 +28,8 @@ flowchart TD
     Read --> Fact{"5. Every factual claim grounded?"}
     Fact -- No --> Back2["Backtrack to /fact-ledger"]
     Fact -- Yes --> Voice["6. Build matching 05b_VOICE_PRODUCTION.md (no unapproved TTS spend)"]
-    Voice --> Check["7. Run format/sync/safety checks & hand off"]
+    Voice --> Adapt["7. Adapt secondary tracks via /vi-adapter (if planned)"]
+    Adapt --> Check["8. Verify & hand off (§3)"]
 ```
 
 1. **Load inputs & niche contract:** Read `N/rules/script-writer.md`, approved `03_DIRECTOR_BLUEPRINT.md`, `04_STORY_ARCHITECTURE.md`, `02_SOURCE_DOSSIER.md`, and character/voice guides if used. Note language, target runtime, tone (restraint vs. wit vs. documentary — **never force humor or one persona onto another niche**), and red lines.
@@ -42,11 +43,11 @@ flowchart TD
    - **Cold Read:** read **only** the spoken lines (strip IDs, tags, visual blocks, and notes). Catch tongue-twisters, unnatural phrasing, ambiguous references, flat runs, hidden audience assumptions, and tone breaks.
    - **Flow Read:** judge 3–6 consecutive lines together for cadence, emotional variation, pacing, and transitions. Distinguish **Script Review** (text) from **Voice Performance Review** (real audio takes).
 5. **Evidence & runtime integrity:** Keep every factual claim grounded to its dossier source (`F/I/H/U` rules where applicable); if a claim lacks evidence, backtrack to `fact-ledger`. Check estimated runtime against beat windows using the niche's speaking-rate proxy, clearly labeling *estimated* vs. *measured* duration. If essential story cannot fit, rebalance with `beat-sheet`.
-6. **Build matching `05b_VOICE_PRODUCTION.md`:** Align `05b` 1:1 with `05_SCRIPT.md` using the niche's scene headings (e.g. `### SC-nn` or `### Bnn`) and line IDs. Include voice plan, casting decision, pronunciation guidance (respecting language rules, e.g. no inline IPA inside Vietnamese TTS), pause map in seconds, and **acting-only** delivery cues (never editorial labels or SFX descriptions). **Tier C stop:** never choose paid providers, spend credits, or run full TTS batches without explicit Owner approval.
+6. **Build matching `05b_VOICE_PRODUCTION.md`:** Align `05b` 1:1 with `05_SCRIPT.md` using the niche's scene headings (e.g. `### SC-nn` or `### Bnn`), line IDs, and required profile (single-source vs. dual-profile `CLEAN` + `EXPRESSIVE_TAGGED`). Include voice plan, casting decision, pronunciation guidance (respecting language rules, e.g. no inline IPA inside Vietnamese TTS), pause map in seconds, and **acting-only** delivery cues (never editorial labels or SFX descriptions). **Tier C stop:** never choose paid providers, spend credits, or run full TTS batches without explicit Owner approval.
 7. **Other language tracks:** When planned, derive secondary tracks via [`vi-adapter`](../vi-adapter/SKILL.md) (native phrasing, same beats and evidence — never word-by-word literal translation).
 
 ## 3. Verification & Handoff
 - Confirm spoken-copy parity between `05_SCRIPT.md` and `05b_VOICE_PRODUCTION.md` (zero spoken text inside non-spoken blocks, zero un-indented metadata accidentally matched by the voice parser).
-- Run niche-compatible checks and fix findings: `python3 .github/scripts/check_docs.py --diff`, plus format-compatible validators (`strip_voice_tags.py`, `check_voice_acting.py`, `check_script_safety.py`; note `check_voice_sync.py` currently targets the legacy `Lời dẫn` / `Narration` format — verify manually on native `T-ID` + `  > ` scripts until parser support lands).
-- Report unit count (words/lines/beats), estimated vs. measured runtime, reading/listening status, selected opening, deferred checks, and any required Owner read-aloud gate.
+- Run niche-compatible checks and fix findings: `python3 .github/scripts/check_docs.py --diff`, `python3 .github/scripts/strip_voice_tags.py <05b> --markdown --check`, `python3 .github/scripts/check_voice_acting.py <05b> --script <05>`, and `python3 .github/scripts/check_script_safety.py <05> --voice <05b> --lang <vi|en>` (`SS-01..SS-04` `EDSA` safety screen). *(Note: `check_voice_sync.py` currently parses legacy `Lời dẫn` / `Narration` blocks only — verify parity manually on native `T-ID` + `  > ` scripts until parser support lands.)*
+- Record `QG-5` status in `V/TRACKING.md` §2 (applying the §3–§4 reset rule on any backtrack), and report unit count (words/lines/beats), estimated vs. measured runtime, reading/listening status, selected opening, deferred checks, and any required Owner read-aloud gate.
 - **Pipeline handoff:** `script-polisher` (optional ear pass) → `voice-director` → secondary language track (if planned) → `storyboard` → `plan-qa`.
