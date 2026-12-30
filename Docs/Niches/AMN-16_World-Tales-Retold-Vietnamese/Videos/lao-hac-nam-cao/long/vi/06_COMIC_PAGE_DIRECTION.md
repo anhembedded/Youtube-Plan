@@ -277,9 +277,9 @@ Không áp dụng (tập này dùng **`Cinematic Full-Bleed 16:9`**, `VP-906`).
 
 ---
 
-## 5. Bảng take đã duyệt (`312` hình, `SC01–SC94`, owner-approved 2026-12-29)
+## 5. Bảng take đã duyệt (`371` hình = `312` gốc + `59` bổ sung nhịp 4–5s, `SC01–SC94`)
 
-Toàn bộ `312/312` khung `a` (`MASTER_KF` / `NEW_IMG` / `EDIT_FROM_KF`, `2560×1440` PNG) đã được owner duyệt theo từng lô, ghi tại `IMAGE_QA_LOG.md` mục 41 (SC90 theo bản v2 sửa thao tác mở rương). Ảnh take lưu trên Google Drive tại thư mục [`takes-lao-hac-sc01-94-2026-12-29`](https://drive.google.com/drive/folders/1MhRPQ7h6fPw6aPS7FTSmgGMKRxaQOb9D) (giữ cấu trúc thư mục theo cảnh `scXX-20261229/`, verify đủ `312/312` file, khớp dung lượng bản local). Binary PNG không push qua GitHub connector; bản local trong `images/` là bản canonical, Drive là bản lưu take đã duyệt. Chỉ các file trong bảng này là take dùng cho dựng phim; ảnh preview/thừa/fail không nằm trong bảng và không được dùng.
+Toàn bộ `312/312` khung `a` gốc (`MASTER_KF` / `NEW_IMG` / `EDIT_FROM_KF`, `2560×1440` PNG) đã được owner duyệt theo từng lô, ghi tại `IMAGE_QA_LOG.md` mục 41 (SC90 theo bản v2 sửa thao tác mở rương). Ảnh take lưu trên Google Drive tại thư mục [`takes-lao-hac-sc01-94-2026-12-29`](https://drive.google.com/drive/folders/1MhRPQ7h6fPw6aPS7FTSmgGMKRxaQOb9D) (giữ cấu trúc thư mục theo cảnh `scXX-20261229/`, verify đủ `371/371` file sau khi bổ sung 59 take ngày 2026-12-30, khớp dung lượng bản local). Binary PNG không push qua GitHub connector; bản local trong `images/` là bản canonical, Drive là bản lưu take đã duyệt. Chỉ các file trong bảng này là take dùng cho dựng phim; ảnh preview/thừa/fail không nằm trong bảng và không được dùng.
 
 | Mã khung | File take (canonical, local) | Trạng thái |
 | :--- | :--- | :--- |
@@ -595,3 +595,69 @@ Toàn bộ `312/312` khung `a` (`MASTER_KF` / `NEW_IMG` / `EDIT_FROM_KF`, `2560�
 | `SC94-KF02a` | [`images/sc94-20261229/SC94-KF02a.png`](images/sc94-20261229/SC94-KF02a.png) | owner-approved 2026-12-29 |
 | `SC94-KF03a` | [`images/sc94-20261229/SC94-KF03a.png`](images/sc94-20261229/SC94-KF03a.png) | owner-approved 2026-12-29 |
 | `SC94-KF04a` | [`images/sc94-20261229/SC94-KF04a.png`](images/sc94-20261229/SC94-KF04a.png) | owner-approved 2026-12-29 |
+
+### 5.1. Take bổ sung nhịp 4–5s (`59` hình, owner-approved 2026-12-30)
+
+47 `EDIT_FROM_KF` + 12 `NEW_IMG` theo `subframes/SUBFRAME-EXPANSION-4-5S.md` (211 `VIDKIT_REFRAME` là nhịp cắt cận 0 gen, không có file take riêng). QA độc lập hết Major sau các vòng sửa, gồm `SC50-KF02c` v2 gen lại sau khi owner bắt "kịch quá". Tổng take dùng dựng phim: **371**.
+
+| Mã khung | File take (canonical, local) | Loại | Trạng thái |
+| :--- | :--- | :--- | :--- |
+| `SC01-KF03c` | [`images/sc01-20261229/SC01-KF03c.png`](images/sc01-20261229/SC01-KF03c.png) | `NEW_IMG` | owner-approved 2026-12-30 |
+| `SC03-KF03c` | [`images/sc03-20261229/SC03-KF03c.png`](images/sc03-20261229/SC03-KF03c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC05-KF02c` | [`images/sc05-20261229/SC05-KF02c.png`](images/sc05-20261229/SC05-KF02c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC06-KF01d` | [`images/sc06-20261229/SC06-KF01d.png`](images/sc06-20261229/SC06-KF01d.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC12-KF03c` | [`images/sc12-20261229/SC12-KF03c.png`](images/sc12-20261229/SC12-KF03c.png) | `NEW_IMG` | owner-approved 2026-12-30 |
+| `SC16-KF01c` | [`images/sc16-20261229/SC16-KF01c.png`](images/sc16-20261229/SC16-KF01c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC19-KF02c` | [`images/sc19-20261229/SC19-KF02c.png`](images/sc19-20261229/SC19-KF02c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC23-KF01c` | [`images/sc23-20261229/SC23-KF01c.png`](images/sc23-20261229/SC23-KF01c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC24-KF03c` | [`images/sc24-20261229/SC24-KF03c.png`](images/sc24-20261229/SC24-KF03c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC27-KF03c` | [`images/sc27-20261229/SC27-KF03c.png`](images/sc27-20261229/SC27-KF03c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC28-KF02c` | [`images/sc28-20261229/SC28-KF02c.png`](images/sc28-20261229/SC28-KF02c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC29-KF02c` | [`images/sc29-20261229/SC29-KF02c.png`](images/sc29-20261229/SC29-KF02c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC31-KF02c` | [`images/sc31-20261229/SC31-KF02c.png`](images/sc31-20261229/SC31-KF02c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC32-KF01c` | [`images/sc32-20261229/SC32-KF01c.png`](images/sc32-20261229/SC32-KF01c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC33-KF01c` | [`images/sc33-20261229/SC33-KF01c.png`](images/sc33-20261229/SC33-KF01c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC34-KF02c` | [`images/sc34-20261229/SC34-KF02c.png`](images/sc34-20261229/SC34-KF02c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC35-KF03c` | [`images/sc35-20261229/SC35-KF03c.png`](images/sc35-20261229/SC35-KF03c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC36-KF02c` | [`images/sc36-20261229/SC36-KF02c.png`](images/sc36-20261229/SC36-KF02c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC37-KF01c` | [`images/sc37-20261229/SC37-KF01c.png`](images/sc37-20261229/SC37-KF01c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC37-KF02c` | [`images/sc37-20261229/SC37-KF02c.png`](images/sc37-20261229/SC37-KF02c.png) | `NEW_IMG` | owner-approved 2026-12-30 |
+| `SC38-KF03c` | [`images/sc38-20261229/SC38-KF03c.png`](images/sc38-20261229/SC38-KF03c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC41-KF02c` | [`images/sc41-20261229/SC41-KF02c.png`](images/sc41-20261229/SC41-KF02c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC42-KF03c` | [`images/sc42-20261229/SC42-KF03c.png`](images/sc42-20261229/SC42-KF03c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC46-KF02c` | [`images/sc46-20261229/SC46-KF02c.png`](images/sc46-20261229/SC46-KF02c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC49-KF03c` | [`images/sc49-20261229/SC49-KF03c.png`](images/sc49-20261229/SC49-KF03c.png) | `NEW_IMG` | owner-approved 2026-12-30 |
+| `SC50-KF01c` | [`images/sc50-20261229/SC50-KF01c.png`](images/sc50-20261229/SC50-KF01c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC50-KF02c` | [`images/sc50-20261229/SC50-KF02c.png`](images/sc50-20261229/SC50-KF02c.png) | `NEW_IMG` | owner-approved 2026-12-30 |
+| `SC51-KF02c` | [`images/sc51-20261229/SC51-KF02c.png`](images/sc51-20261229/SC51-KF02c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC52-KF03c` | [`images/sc52-20261229/SC52-KF03c.png`](images/sc52-20261229/SC52-KF03c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC53-KF01c` | [`images/sc53-20261229/SC53-KF01c.png`](images/sc53-20261229/SC53-KF01c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC55-KF02c` | [`images/sc55-20261229/SC55-KF02c.png`](images/sc55-20261229/SC55-KF02c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC56-KF01c` | [`images/sc56-20261229/SC56-KF01c.png`](images/sc56-20261229/SC56-KF01c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC58-KF03c` | [`images/sc58-20261229/SC58-KF03c.png`](images/sc58-20261229/SC58-KF03c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC61-KF01c` | [`images/sc61-20261229/SC61-KF01c.png`](images/sc61-20261229/SC61-KF01c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC63-KF03c` | [`images/sc63-20261229/SC63-KF03c.png`](images/sc63-20261229/SC63-KF03c.png) | `NEW_IMG` | owner-approved 2026-12-30 |
+| `SC65-KF01c` | [`images/sc65-20261229/SC65-KF01c.png`](images/sc65-20261229/SC65-KF01c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC66-KF03c` | [`images/sc66-20261229/SC66-KF03c.png`](images/sc66-20261229/SC66-KF03c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC67-KF02c` | [`images/sc67-20261229/SC67-KF02c.png`](images/sc67-20261229/SC67-KF02c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC69-KF04c` | [`images/sc69-20261229/SC69-KF04c.png`](images/sc69-20261229/SC69-KF04c.png) | `NEW_IMG` | owner-approved 2026-12-30 |
+| `SC70-KF03c` | [`images/sc70-20261229/SC70-KF03c.png`](images/sc70-20261229/SC70-KF03c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC71-KF01c` | [`images/sc71-20261229/SC71-KF01c.png`](images/sc71-20261229/SC71-KF01c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC75-KF03c` | [`images/sc75-20261229/SC75-KF03c.png`](images/sc75-20261229/SC75-KF03c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC76-KF03c` | [`images/sc76-20261229/SC76-KF03c.png`](images/sc76-20261229/SC76-KF03c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC77-KF01c` | [`images/sc77-20261229/SC77-KF01c.png`](images/sc77-20261229/SC77-KF01c.png) | `NEW_IMG` | owner-approved 2026-12-30 |
+| `SC78-KF03c` | [`images/sc78-20261229/SC78-KF03c.png`](images/sc78-20261229/SC78-KF03c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC80-KF02c` | [`images/sc80-20261229/SC80-KF02c.png`](images/sc80-20261229/SC80-KF02c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC81-KF03c` | [`images/sc81-20261229/SC81-KF03c.png`](images/sc81-20261229/SC81-KF03c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC82-KF01c` | [`images/sc82-20261229/SC82-KF01c.png`](images/sc82-20261229/SC82-KF01c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC83-KF03c` | [`images/sc83-20261229/SC83-KF03c.png`](images/sc83-20261229/SC83-KF03c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC84-KF01c` | [`images/sc84-20261229/SC84-KF01c.png`](images/sc84-20261229/SC84-KF01c.png) | `NEW_IMG` | owner-approved 2026-12-30 |
+| `SC84-KF02c` | [`images/sc84-20261229/SC84-KF02c.png`](images/sc84-20261229/SC84-KF02c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC85-KF02c` | [`images/sc85-20261229/SC85-KF02c.png`](images/sc85-20261229/SC85-KF02c.png) | `NEW_IMG` | owner-approved 2026-12-30 |
+| `SC86-KF02c` | [`images/sc86-20261229/SC86-KF02c.png`](images/sc86-20261229/SC86-KF02c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC89-KF01c` | [`images/sc89-20261229/SC89-KF01c.png`](images/sc89-20261229/SC89-KF01c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC90-KF01c` | [`images/sc90-20261229/SC90-KF01c.png`](images/sc90-20261229/SC90-KF01c.png) | `NEW_IMG` | owner-approved 2026-12-30 |
+| `SC90-KF03c` | [`images/sc90-20261229/SC90-KF03c.png`](images/sc90-20261229/SC90-KF03c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC92-KF01c` | [`images/sc92-20261229/SC92-KF01c.png`](images/sc92-20261229/SC92-KF01c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC93-KF02c` | [`images/sc93-20261229/SC93-KF02c.png`](images/sc93-20261229/SC93-KF02c.png) | `EDIT_FROM_KF` | owner-approved 2026-12-30 |
+| `SC94-KF01c` | [`images/sc94-20261229/SC94-KF01c.png`](images/sc94-20261229/SC94-KF01c.png) | `NEW_IMG` | owner-approved 2026-12-30 |

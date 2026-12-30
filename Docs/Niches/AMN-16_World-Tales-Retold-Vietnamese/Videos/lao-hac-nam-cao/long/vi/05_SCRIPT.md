@@ -2,7 +2,7 @@
 
 ## QUY ƯỚC VOICE / DIRECTION — BẮT BUỘC KHI GEN
 
-- **Take hình đã duyệt:** `312/312` khung `SC01–SC94` owner-approved 2026-12-29; bảng take đầy đủ tại `06_COMIC_PAGE_DIRECTION.md` §5, ảnh take trên Drive `takes-lao-hac-sc01-94-2026-12-29`. Dòng này chỉ là tham chiếu, không sửa thoại khóa.
+- **Take hình đã duyệt:** `371` khung `SC01–SC94` (312 gốc owner-approved 2026-12-29 + 59 bổ sung nhịp 4–5s owner-approved 2026-12-30); bảng take đầy đủ tại `06_COMIC_PAGE_DIRECTION.md` §5, ảnh take trên Drive `takes-lao-hac-sc01-94-2026-12-29`. Dòng này chỉ là tham chiếu, không sửa thoại khóa.
 
 - **Nguồn thoại khóa nguyên văn (2026-12-29):** Chuyển đổi định dạng từ `LH-VI-SCRIPT-51-LAO-HAC-CHUYEN-CANH-10-15S-TOAN-TAP-20261228.md` (`94` cảnh, **`402` dòng thoại** `T001–T406`, **`12.869` từ**, ước lượng **`~64,0` phút thoại thuần / `~69,5` phút gồm nghỉ sau `T-ID`** theo `3,35` từ/giây). **Lời thoại sau `  > ` giữ nguyên 100% từng chữ — không biên tập lại, không cắt bớt.** Bản `05_SCRIPT.md` cũ (v3 15 phút) đã lưu tại `../../archive/05_SCRIPT-v3-15p-legacy.md`.
 - **Mã `T-ID` kế thừa 1:1 từ `VO-xxx` gốc:** Không đánh số lại để giữ đối chiếu trực tiếp với `LH-VI-SCRIPT-51` và `LH-VI-DOC-51-shot-plan.json`. `4` mã trống lịch sử từ bản nguồn: `T009, T014, T020, T035` (`0` trùng mã; lưu ý nguồn còn `1` ref inset mồ côi `VO-020` không dùng).
