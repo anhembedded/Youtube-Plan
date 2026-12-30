@@ -10,8 +10,8 @@ from typing import Callable
 
 from vidkit.core import Reporter, VidkitError
 
-from .console_reporter import ConsoleReporter
 from .json_reporter import JsonReporter
+from .rich_console_reporter import make_terminal_reporter
 
 __all__ = ["add_json_argument", "make_reporter", "run_with_json"]
 
@@ -31,7 +31,7 @@ def make_reporter(args: argparse.Namespace) -> Reporter:
     >>> type(make_reporter(argparse.Namespace(json=True))).__name__
     'JsonReporter'
     """
-    return JsonReporter() if getattr(args, "json", False) else ConsoleReporter()
+    return JsonReporter() if getattr(args, "json", False) else make_terminal_reporter(no_color=getattr(args, "no_color", False))
 
 
 def _dup_stdout_to_stderr() -> int | None:

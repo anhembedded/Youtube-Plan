@@ -3,12 +3,22 @@ from __future__ import annotations
 
 import hashlib
 import json
-from collections.abc import Sequence
+from collections.abc import Callable, Sequence
 from pathlib import Path
+from typing import Protocol, runtime_checkable
 
 from vidkit.core import Loudness, SoundCue
 
-__all__ = ["audio_mix_key", "cached_mix"]
+__all__ = ["ProgressMixer", "audio_mix_key", "cached_mix"]
+
+
+@runtime_checkable
+class ProgressMixer(Protocol):
+    """Optional capability for mixers that report incremental progress."""
+
+    def mix_with_progress(self, cues: Sequence[SoundCue], seconds: float, out: Path,
+                          loudness: Loudness | None = None,
+                          on_progress: Callable[[float, float, str], None] | None = None) -> Path: ...
 
 
 def _cue_entry(cue: SoundCue) -> dict:
@@ -61,6 +71,12 @@ def cached_mix(mixer, cues: Sequence[SoundCue], seconds: float, out_wav: Path,
                 reporter.info(f"audio mix cache hit: {out_wav.name}")
             return out_wav, True
     sidecar.unlink(missing_ok=True)
-    path = mixer.mix(cues, seconds, out_wav, loudness)
+    if reporter is not None:
+        reporter.info(f"audio mix cache miss: {len(cues)} cues, {seconds:.1f} s -> {out_wav.name}")
+    if isinstance(mixer, ProgressMixer):
+        on_progress = (lambda d, t, info: reporter.progress("audio mix", d, t, info)) if reporter is not None else None
+        path = mixer.mix_with_progress(cues, seconds, out_wav, loudness, on_progress)
+    else:
+        path = mixer.mix(cues, seconds, out_wav, loudness)
     sidecar.write_text(key + "\n", encoding="utf-8")
     return path, False

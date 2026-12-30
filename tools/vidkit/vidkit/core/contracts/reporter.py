@@ -25,6 +25,20 @@ class Reporter(ABC):
         """An error finding or command failure."""
         self.warn(message)
 
+    def phase_start(self, name: str, detail: str = "") -> None:
+        """Mark the start of a long-running phase (EPIC-058)."""
+        suffix = f": {detail}" if detail else ""
+        self.info(f"phase {name} start{suffix}")
+
+    def phase_end(self, name: str, seconds: float, detail: str = "") -> None:
+        """Mark the end of a long-running phase with elapsed seconds (EPIC-058)."""
+        suffix = f" ({detail})" if detail else ""
+        self.info(f"phase {name}: {seconds:.2f} s{suffix}")
+
+    def progress(self, label: str, done: float, total: float | None = None, detail: str = "") -> None:
+        """Report incremental progress for a running operation (EPIC-058)."""
+        return None
+
     def record_finding(self, code: str, severity: str, message: str, scene: str | None = None, second: float | None = None, file: str | None = None, fix: str | None = None, pointer: str | None = None) -> None:
         """Structured copy for `--json` (D-179); the default keeps nothing. `pointer` is `"<file>#<JSON Pointer>"` of the scene-file item at fault (D-191 3.2a)."""
         return None

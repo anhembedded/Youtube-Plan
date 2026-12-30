@@ -66,8 +66,9 @@ class FrameSceneRenderer(SceneRenderer, RangeFrameSource):
                 rate = done / max(now - start, 1e-9)
                 pace = (done - 1) / max(now - first, 1e-9)
                 left = f", about {(total - done) / pace:.0f} s left" if done >= total * ETA_AFTER else ""
-                ctx.reporter.info(f"{scene.name}: {done}/{total} frames, {rate:.1f} frames/s{left}")
+                ctx.reporter.progress(scene.name, done, total, f"{rate:.1f} frames/s{left}")
         elapsed = self._watch.seconds() - start
+        ctx.reporter.progress(scene.name, total, total, f"{elapsed:.1f} s")
         ctx.reporter.info(f"{scene.name}: {total} frames in {elapsed:.1f} s, {elapsed / total * 1000:.0f} ms per frame")
 
     def render(self, scene: Scene, ctx: Ctx, encoder: Encoder, audio: Path | None, out: Path) -> None:

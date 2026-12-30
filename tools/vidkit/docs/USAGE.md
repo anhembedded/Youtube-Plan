@@ -276,3 +276,9 @@ Thêm `--background-fill blur-fill`, `--background-fill opencv-inpaint` hoặc `
 - **Lệnh `video-depth-prep`:** `video-depth-prep <master> (--mask <mask.png> | --auto-mask [--model birefnet-general] [--no-defringe] [--erode PX]) [--fg-mask <fg.png>] --out <dir> [--background-fill blur-fill|opencv-inpaint|clone-mirror] [--json]`. `--auto-mask` gọi `rembg` + `pymatting` để tách nhân vật trực tiếp mà không cần mask thủ công.
 - **Named profiles (`vidkit.project.impl.render_profiles`):** `smoke360p5` (`640×360@5`), `preview480p10` (`854×480@10`), `pilot720p15` (`1280×720@15`), `final1080p24` (`1920×1080@24`).
 - **Tiện ích mới:** `prepare_depth_package()` (`vidkit.assets.impl.depth_prep`) xuất đủ `bg`/`subject`/`fg`/`mask`/sheet tối+checker/report JSON; `dialogue_qc.worst_windows()` + `write_dialogue_qc_csv()` xuất top-20 cửa sổ thoại tệ nhất.
+
+### Logging màu, timestamp và tiến độ (`EPIC-058`)
+
+- `vidkit` dùng `rich>=13.7` (dependency chính) qua `RichConsoleReporter` khi chạy trên TTY có màu: hiển thị `[HH:MM:SS +mm:ss]`, màu theo mức (`INFO`, `WARNING`, `ERROR`, `phase`), và thanh tiến độ/spinner trực tiếp cho `audio mix` (`ffmpeg -progress pipe:1`) và render frame.
+- Khi output không phải TTY hoặc có biến `NO_COLOR`, `make_reporter()` tự fallback về `ConsoleReporter` thuần vẫn có timestamp `[HH:MM:SS +mm:ss]`.
+- Với `--json`, stdout vẫn giữ JSON sạch schema 1; `messages[]` bổ sung `ts` và `elapsed_s`, còn bản gương text kèm timestamp ghi ra stderr.

@@ -3,10 +3,13 @@ from __future__ import annotations
 
 import json
 import sys
+import time
 from pathlib import Path
 from typing import IO
 
 from vidkit.core import Reporter
+
+from .console_reporter import format_stamp
 
 __all__ = ["JsonReporter"]
 
@@ -20,28 +23,49 @@ class JsonReporter(Reporter):
 
     ENVELOPE_KEYS = frozenset({"vidkit", "command", "status", "exit_code", "error", "findings", "rows", "outputs", "messages"})
 
-    def __init__(self) -> None:
-        self._messages: list[dict[str, str]] = []
+    def __init__(self, err_stream: IO[str] | None = None) -> None:
+        self._messages: list[dict[str, object]] = []
         self._findings: list[dict[str, object]] = []
         self._rows: list[dict[str, str]] = []
         self._outputs: list[dict[str, str]] = []
         self._error: dict[str, object] | None = None
         self._data: dict[str, object] = {}
+        self._started = time.monotonic()
+        self._err = err_stream
+
+    def _record_message(self, level: str, message: str, **extra: object) -> None:
+        now = time.monotonic()
+        entry: dict[str, object] = {
+            "level": level, "text": message,
+            "ts": time.strftime("%H:%M:%S"),
+            "elapsed_s": round(max(0.0, now - self._started), 2),
+        }
+        entry.update(extra)
+        self._messages.append(entry)
+        stream = self._err if self._err is not None else sys.stderr
+        print(f"{format_stamp(self._started, now)} {message}", file=stream, flush=True)
 
     def info(self, message: str) -> None:
         """Record an info line and mirror it to stderr."""
-        self._messages.append({"level": "info", "text": message})
-        print(message, file=sys.stderr, flush=True)
+        self._record_message("info", message)
 
     def warn(self, message: str) -> None:
         """Record a warning line and mirror it to stderr."""
-        self._messages.append({"level": "warn", "text": message})
-        print(message, file=sys.stderr, flush=True)
+        self._record_message("warn", message)
 
     def error(self, message: str) -> None:
         """Record an error line and mirror it to stderr."""
-        self._messages.append({"level": "error", "text": message})
-        print(message, file=sys.stderr, flush=True)
+        self._record_message("error", message)
+
+    def phase_start(self, name: str, detail: str = "") -> None:
+        """Record a structured phase start event."""
+        suffix = f": {detail}" if detail else ""
+        self._record_message("info", f"phase {name} start{suffix}", phase=name, event="start", detail=detail)
+
+    def phase_end(self, name: str, seconds: float, detail: str = "") -> None:
+        """Record a structured phase end event."""
+        suffix = f" ({detail})" if detail else ""
+        self._record_message("info", f"phase {name}: {seconds:.2f} s{suffix}", phase=name, event="end", seconds=round(seconds, 4), detail=detail)
 
     def record_finding(self, code: str, severity: str, message: str, scene: str | None = None, second: float | None = None, file: str | None = None, fix: str | None = None, pointer: str | None = None) -> None:
         """Store one structured lint or check finding."""

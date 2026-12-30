@@ -30,6 +30,7 @@ from .cinematic_continuity import continuity_lint_findings
 from .build_delivery_files import BuildDeliveryFiles
 from .composition_delivery_policy import CompositionDeliveryPolicy
 from .console_reporter import ConsoleReporter
+from .output_mode import make_reporter
 from .json_delivery_record import JsonDeliveryRecord
 from .lint_rule_set import lint_rules
 from .encoder_choice import add_encoder_argument, choose_codec, make_encoder
@@ -205,8 +206,8 @@ class StandardBuildCommand(BuildCommand):
         return int(options.motion.cache_gb * 2**30)
 
     def _phase(self, phases: dict[str, float] | None, name: str, seconds: float) -> None:
-        """Print `phase <name>: N s` and keep the seconds for the run-time history."""
-        self._reporter.info(f"phase {name}: {seconds:.2f} s")
+        """Emit `phase_end` and keep the seconds for the run-time history."""
+        self._reporter.phase_end(name, seconds)
         if phases is not None:
             phases[name] = seconds
 
@@ -251,6 +252,7 @@ class StandardBuildCommand(BuildCommand):
             if options.audio_only and options.no_audio:
                 raise VidkitError("cannot combine --audio-only with --no-audio/--images-only", fix="choose one mode")
             extra = {"dry": True} if options.estimate_only else ({"dry": False, "audio_planner": SilentAudioPlanner()} if options.no_audio else {"dry": False})
+            self._reporter.phase_start("scene build")
             built, ctx, linter = compose_video(project, pack, accel=options.accel, quality=options.quality, motion=options.motion, reporter=self._reporter, **extra)
             phases: dict[str, float] = {}
             self._phase(phases, "scene build", watch.seconds() - t0)
@@ -268,7 +270,7 @@ class StandardBuildCommand(BuildCommand):
                 return 0
             return self._deliver(options, project, built, ctx, profile.suffix, watch, t_start, phases, codec, zones)
         except (VidkitError, OSError) as e:
-            self._reporter.error(f"ERROR: {e}")
+            self._reporter.error(str(e))
             self._reporter.record_error(str(getattr(e, "message", e)), getattr(e, "file", None), getattr(e, "scene", None), getattr(e, "second", None), getattr(e, "fix", None), getattr(e, "pointer", None))
             return 1
 
@@ -306,6 +308,7 @@ class StandardBuildCommand(BuildCommand):
             track = None
             self._reporter.info("phase audio mix: skipped (--no-audio)")
         else:
+            self._reporter.phase_start("audio mix", f"{len(built.cues)} cues, {built.seconds:.1f} s")
             track, _ = cached_mix(self._sound_mixer, built.cues, built.seconds, out / f"{project.name}{suffix}_mix.wav", built.loudness, self._reporter)
             self._phase(phases, "audio mix", watch.seconds() - t2)
         try:
@@ -391,4 +394,4 @@ def run_video_build(args: argparse.Namespace, workers: int | None = None, report
         verify_scene_cache=getattr(args, "verify_scene_cache", False),
         clear_scene_cache=getattr(args, "clear_scene_cache", False),
     )
-    return CommandWiring.create(repo_root=repo, reporter=reporter or ConsoleReporter()).build_command(workers=opts.workers).run(opts)
+    return CommandWiring.create(repo_root=repo, reporter=reporter or make_reporter(args)).build_command(workers=opts.workers).run(opts)

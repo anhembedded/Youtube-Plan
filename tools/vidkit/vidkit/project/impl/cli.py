@@ -21,6 +21,7 @@ from .standard_clip_builder import StandardClipBuilder
 from .console_reporter import ConsoleReporter
 from .json_reporter import JsonReporter
 from .output_mode import make_reporter, run_with_json
+from .rich_console_reporter import make_terminal_reporter
 from .video_build_cli import add_build_arguments, run_video_build
 from .video_doctor_cli import add_doctor_arguments, run_video_doctor
 from .video_sound_cli import add_sound_arguments, run_video_sound
@@ -61,12 +62,13 @@ def compose(workers: int = 1, max_image_bytes: int | None = None) -> StandardCli
 
 def _fx_demos(args: argparse.Namespace) -> int:
     """Run the `fx-demos` command and return its exit code."""
+    reporter = make_terminal_reporter()
     try:
         clips = run_fx_demos(args, workers_for(available_cores(), args.workers))
     except VidkitError as e:
-        print("ERROR: " + str(e), file=sys.stderr)
+        reporter.error(str(e))
         return 1
-    print("wrote " + ", ".join(str(c) for c in clips))
+    reporter.info("wrote " + ", ".join(str(c) for c in clips))
     return 0
 
 
@@ -151,7 +153,7 @@ def main(argv: list[str] | None = None) -> int:
     try:
         result = compose(workers_for(available_cores(), args.workers)).build(BuildRequest(args.image, args.caption, args.source, args.out, Composition(args.width, args.height, args.fps, args.seconds)))
     except VidkitError as e:
-        print("ERROR: " + str(e), file=sys.stderr)
+        (reporter or make_terminal_reporter()).error(str(e))
         return 1
-    print(f"wrote {result.video}")
+    (reporter or make_terminal_reporter()).info(f"wrote {result.video}")
     return 0

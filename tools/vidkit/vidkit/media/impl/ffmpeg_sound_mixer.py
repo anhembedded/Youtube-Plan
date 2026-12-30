@@ -1,16 +1,18 @@
 """Mixes sound cues with ffmpeg."""
 from __future__ import annotations
 
+import os
 import shutil
 import subprocess
-from collections.abc import Sequence
+from collections.abc import Callable, Sequence
 from pathlib import Path
 
-from vidkit.core import Loudness, SoundCue, SoundMixer
+from vidkit.core import Loudness, Reporter, SoundCue, SoundMixer
 
 from ..models.errors import MediaError, ToolNotFound
+from .ffmpeg_progress import parse_out_time_us, run_ffmpeg_with_progress
 
-__all__ = ["FfmpegSoundMixer"]
+__all__ = ["FfmpegSoundMixer", "parse_out_time_us"]
 
 
 class FfmpegSoundMixer(SoundMixer):
@@ -105,36 +107,45 @@ class FfmpegSoundMixer(SoundMixer):
         return out + (f"afade=t=out:st={t(cue.seconds - cue.fade_out)}:d={t(cue.fade_out)}," if cue.fade_out > 0 else "")
 
     @staticmethod
-    def _run_cmd(cmd: list[str], out: Path) -> subprocess.CompletedProcess[str]:
-        if sum(len(a) + 1 for a in cmd) <= 24000 or "-filter_complex" not in cmd:
-            return subprocess.run(cmd, capture_output=True, text=True)
-        idx, script = cmd.index("-filter_complex"), out.with_suffix(".fc")
-        script.write_text(cmd[idx + 1], encoding="utf-8")
-        head = list(cmd[:idx])
-        # Windows CreateProcess caps argv at ~32k chars: shorten -i paths via common cwd
-        cwd = None
-        i_idxs = [i + 1 for i in range(len(head) - 1) if head[i] == "-i" and head[i + 1] != "anullsrc=" + head[i + 1].split("=", 1)[-1] and not head[i + 1].startswith("anullsrc=")]
-        resolved = [Path(head[idx]).resolve() for idx in i_idxs]
-        if resolved:
-            import os
-            common = Path(os.path.commonpath([str(p.parent) for p in resolved]))
-            for j, rp in zip(i_idxs, resolved):
-                head[j] = Path(os.path.relpath(rp, common)).as_posix()
-            cwd = str(common)
-        tail = list(cmd[idx + 2:])
-        if tail:
-            tail[-1] = out.resolve().as_posix()
+    def _run_cmd(cmd: list[str], out: Path, seconds: float = 0.0,
+                 on_progress: Callable[[float, float, str], None] | None = None) -> subprocess.CompletedProcess[str]:
+        cwd, script = None, None
+        run_cmd = cmd
+        if sum(len(a) + 1 for a in cmd) > 24000 and "-filter_complex" in cmd:
+            idx, script = cmd.index("-filter_complex"), out.with_suffix(".fc")
+            script.write_text(cmd[idx + 1], encoding="utf-8")
+            head = list(cmd[:idx])
+            i_idxs = [i + 1 for i in range(len(head) - 1) if head[i] == "-i" and not head[i + 1].startswith("anullsrc=")]
+            resolved = [Path(head[i]).resolve() for i in i_idxs]
+            if resolved:
+                common = Path(os.path.commonpath([str(p.parent) for p in resolved]))
+                for j, rp in zip(i_idxs, resolved):
+                    head[j] = Path(os.path.relpath(rp, common)).as_posix()
+                cwd = str(common)
+            tail = list(cmd[idx + 2:])
+            if tail:
+                tail[-1] = out.resolve().as_posix()
+            run_cmd = head + ["-/filter_complex", script.resolve().as_posix()] + tail
         try:
-            return subprocess.run(head + ["-/filter_complex", script.resolve().as_posix()] + tail, cwd=cwd, capture_output=True, text=True)
+            if on_progress is not None and seconds > 0:
+                return run_ffmpeg_with_progress(run_cmd, seconds, on_progress, cwd=cwd)
+            return subprocess.run(run_cmd, cwd=cwd, capture_output=True, text=True, encoding="utf-8", errors="replace")
         finally:
-            script.unlink(missing_ok=True)
+            if script is not None:
+                script.unlink(missing_ok=True)
 
-    def mix(self, cues: Sequence[SoundCue], seconds: float, out: Path, loudness: Loudness | None = None) -> Path:
+    def mix_with_progress(self, cues: Sequence[SoundCue], seconds: float, out: Path,
+                          loudness: Loudness | None = None,
+                          on_progress: Callable[[float, float, str], None] | None = None) -> Path:
         exe = shutil.which(self.executable)
         if exe is None:
             raise ToolNotFound("ffmpeg was not found on PATH", fix="install ffmpeg and make sure `ffmpeg` runs in a terminal")
-        run = self._run_cmd(self.command(exe, cues, seconds, Path(out), self._rate, loudness), Path(out))
+        run = self._run_cmd(self.command(exe, cues, seconds, Path(out), self._rate, loudness), Path(out), seconds, on_progress)
         if run.returncode != 0:
             Path(out).unlink(missing_ok=True)
             raise MediaError("ffmpeg could not mix the sounds: " + run.stderr.strip(), file=str(out), fix="check that every sound file exists and opens")
         return Path(out)
+
+    def mix(self, cues: Sequence[SoundCue], seconds: float, out: Path, loudness: Loudness | None = None, reporter: Reporter | None = None) -> Path:
+        on_progress = (lambda d, t, info: reporter.progress("audio mix", d, t, info)) if reporter is not None else None
+        return self.mix_with_progress(cues, seconds, out, loudness, on_progress)

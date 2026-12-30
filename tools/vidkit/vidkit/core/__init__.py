@@ -17,6 +17,7 @@ from .contracts.map import MapSource
 from .contracts.registry import Registry
 from .contracts.sound_mixer import SoundMixer
 from .contracts.reporter import Reporter
+from .contracts.reporter_sinks import MessageSink, PhaseObserver, ProgressObserver, StructuredRecorder
 from .contracts.text import TextRenderer
 from .contracts.transform import Transform
 from .impl.affine import Affine
@@ -53,4 +54,4 @@ from .models.types import Colour, Composition, DeliveryPlan, Frame, MediaFacts, 
 from .contracts.picture_reference import PictureReference
 
 __all__ = ["TransparentCanvasFactory", "BackEasing", "BounceEasing", "CubicBezierEasing", "EasingResolver", "ElasticEasing", "ExpoEasing", "HoldEasing", "PowerEasing", "StandardEasingResolver", "Blender", "PillowBlender", "DeliveryPlan", "SubtitleStreamFacts", "SubtitleTrack", "Affine", "CvCubicSampler", "CvFrameBlender", "CvLanczos4Sampler", "CvImageWarper", "ImageWarper", "PillowImageWarper", "Effect", "FONT_ROLES", "PaddedLanczosSampler", "Camera", "CameraFactory", "CropPath", "CropPlanner", "FixedPointCropPath", "FocusCropPlanner", "HermiteCropPath", "ImageCamera", "ImagePatch", "ImageSampler", "PlannedCameraFactory", "DictRegistry", "Easing", "FootageClip", "FootageSource", "FrameBlender", "Interpolator", "LinearEasing", "LinearInterpolator", "PillowFrameBlender", "Registry", "RoleFontSource", "Loudness", "SoundCue", "SoundMixer", "SmoothStep", "SpringEasing", "CameraBox", "CameraKey", "Canvas", "CanvasFactory", "Crop", "CropKey", "Rect", "Span", "TextShadow", "TextStyle", "Colour", "Composition", "Ctx", "FontSource", "Frame", "MediaFacts", "Picture", "PillowCanvas", "PillowCanvasFactory",
-           "MotionCache", "MotionRenderer", "PictureReference", "PillowTextRenderer", "Reporter", "TextRenderer", "Theme", "Transform", "VidkitError", "MapSource", "validate_bridge_manifest"]
+           "MotionCache", "MotionRenderer", "PictureReference", "PillowTextRenderer", "Reporter", "MessageSink", "PhaseObserver", "ProgressObserver", "StructuredRecorder", "TextRenderer", "Theme", "Transform", "VidkitError", "MapSource", "validate_bridge_manifest"]
