@@ -929,7 +929,7 @@
 - **T154 · NGƯỜI DẪN · [Chuyển cảnh] · nghỉ 0,65 s**
   > Ngày cưới, Huyền bước lên xe hoa. Ngoài mặt là cô dâu nhà ông phán gả cho cậu Kim tham tá. Trong lòng, cô vẫn để tang một người không ai trong tiệc cưới dám nhắc tên.
 - **T155 · NGƯỜI DẪN · [Để tang] · nghỉ 0,65 s**
-  > Cô không khóc nữa. Nước mắt đã khô sau cánh cửa cài then. Chỉ còn im lặng, và một điều gì đó đổi khác mà chưa ai biết.
+  > Cô không khóc nữa. Nước mắt đã khô sau cánh cửa cài then. Chỉ còn im lặng.
 - **T156 · KIM · [Nhắc cười] · nghỉ 0,45 s**
   > Em cười lên. Người ta đang nhìn vợ anh đấy.
 - **T157 · HUYỀN · [Sắc, lạnh] · nghỉ 0,45 s**
@@ -947,7 +947,7 @@
 - **T160 · CHA HUYỀN · [Tử tế] · nghỉ 0,65 s**
   > Nhà tôi gả con là phải chọn chỗ tử tế. Cậu Kim có chức, có xe, có nhà, sau này con Huyền chỉ việc hưởng phúc.
 - **T161 · NGƯỜI DẪN · [Tử tế] · nghỉ 0,65 s**
-  > “Tử tế” gồm có chức, có xe, có nhà. Tính cách xét sau, bảo hành hết hạn khi cưới xong. Nói theo Gen Z bây giờ, hôn nhân này đúng kiểu dự án ma: brochure đẹp, pháp lý mơ hồ, chủ đầu tư là cha cô dâu.
+  > “Tử tế” là gồm có chức, có xe, có nhà. Còn tính cách thì xét sau, và bảo hành hết hạn khi cưới xong. Nếu nói theo kiểu Gen Z bây giờ, thì hôn nhân này đúng kiểu dự án ma: brochure đẹp nhưng pháp lý mơ hồ, còn chủ đầu tư là cha cô dâu.
 - **T161.01 · NGƯỜI DẪN · [Hồ sơ] · nghỉ 0,75 s**
   > Cha Huyền duyệt hồ sơ của Kim như duyệt hồ sơ vay vốn: kiểm cả ô tô, kiểm cả răng vàng, chỉ quên phỏng vấn con gái mình một câu: con có muốn không?
 
@@ -975,7 +975,7 @@
 - **T177 · NGƯỜI DẪN · [Plot twist] · nghỉ 0,65 s**
   > Plot twist đêm tân hôn là đây.
 - **T177.01 · NGƯỜI DẪN · [Profile] · nghỉ 0,65 s**
-  > Cha Huyền duyệt profile Kim rất kỹ: tham tá, ô tô riêng, nhà riêng, răng vàng sáng bàn tiệc. Ông chỉ quên mục sức khỏe chú rể.
+  > Cha Huyền duyệt profile Kim rất kỹ: tham tá, ô tô riêng, nhà riêng, răng vàng sáng bàn tiệc. Nhưng ông chỉ quên duyệt mục sức khỏe của chú rể.
 - **T177.02 · NGƯỜI DẪN · [Xe sang] · nghỉ 0,55 s**
   > Xe sang giấy tờ đẹp, nội thất bóng loáng.
 - **T177.03 · NGƯỜI DẪN · [Niêm phong] · nghỉ 0,55 s**
@@ -989,10 +989,6 @@
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 5 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Kim bước lại sau lưng Huyền, đặt tay lên vai cô, cúi gần tai; Huyền cứng người trước gương | AMB: room tone phòng ngủ, tiếng thở Kim nặng mùi rượu | FOLEY: vải vét cọ áo gấm, ghế trang điểm kêu khẽ]
 
-- **T179.901 · NGƯỜI DẪN · [CH-9 tả cảnh] · nghỉ 0,65 s**
-  > Đêm tân hôn, Kim đặt tay lên vai Huyền từ phía sau. Trước gương, cô cứng người lại.
-- **T179 · NGƯỜI DẪN · [Đêm đầu] · nghỉ 0,65 s**
-  > Đêm đầu tiên, Huyền tưởng mình được tôn trọng.
 - **T179.01 · NGƯỜI DẪN · [Đêm sau] · nghỉ 0,65 s**
   > Đêm sau, Kim ôm cô rất lâu, tay vuốt lưng, hơi thở nặng mùi rượu phả vào cổ.
 - **T179.02 · NGƯỜI DẪN · [Khêu dậy] · nghỉ 0,65 s**

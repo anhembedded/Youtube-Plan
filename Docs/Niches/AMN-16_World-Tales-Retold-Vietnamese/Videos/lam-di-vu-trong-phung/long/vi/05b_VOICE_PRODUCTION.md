@@ -1743,9 +1743,9 @@ Cô bước lên xe hoa với một lời hứa đã chết, một lá thư khô
 - **Diễn xuất:** Đối lập giữa bề mặt rộn ràng (pháo, khách, Kim tự mãn) và giọng kể tỉnh bơ chua chát. *(Cấm lặp: Không cười vào Huyền cô dâu; hài chỉ chĩa vào lễ cưới phô trương và thói duyệt *profile* của ông phán.)*
 - **Âm thanh / nhịp cảnh:** Pháo nổ, tiệc cưới diegetic `BGM-43`, ly tách, chuyển sang room tone lạnh đêm tân hôn, còi ô tô.
 
-**`T153.902`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[brisk]` · ghi chú gốc: *Chuyển cảnh văn học*) -> `voice/locked-2026-12-27/NGUOI_DAN/T153.902_NGUOI_DAN_ba58da5098a1.wav`
+**`T153.902`** (`NGƯỜI DẪN` · nghỉ 0,85 s · ghi chú gốc: *Chuyển cảnh văn học*) -> `voice/locked-2026-12-27/NGUOI_DAN/T153.902_NGUOI_DAN_ba58da5098a1.wav`
 ```text
-[brisk] Rồi pháo nổ. Khách cười nói. Xe hoa dừng trước nhà Kim, và đời Huyền rẽ sang một con phố khác.
+Rồi pháo nổ. Khách cười nói. Xe hoa dừng trước nhà Kim, và đời Huyền rẽ sang một con phố khác.
 ```
 
 **`T154.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T154.901_NGUOI_DAN_27131ff7599b.wav`
@@ -1760,7 +1760,7 @@ Xe hoa đến nhà Kim giữa bao nhiêu khách khứa. Kim nắm lấy cổ tay
 
 **`T155`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[flatly]` · ghi chú gốc: *Để tang*) -> `voice/locked-2026-12-27/NGUOI_DAN/T155_NGUOI_DAN_10db22a67a41.wav`
 ```text
-[flatly] Cô không khóc nữa. Nước mắt đã khô sau cánh cửa cài then. Chỉ còn im lặng… và một điều gì đó đổi khác mà chưa ai biết.
+[flatly] Cô không khóc nữa. Nước mắt đã khô sau cánh cửa cài then. Chỉ còn im lặng…
 ```
 
 **`T156`** (`KIM` · nghỉ 0,45 s · `[smug]` · ghi chú gốc: *Nhắc cười*) -> `voice/locked-2026-12-27/KIM/T156_KIM_75c87a9bd90d.wav`
@@ -1768,9 +1768,9 @@ Xe hoa đến nhà Kim giữa bao nhiêu khách khứa. Kim nắm lấy cổ tay
 [smug] Em cười lên. Người ta đang nhìn vợ anh đấy.
 ```
 
-**`T157`** (`HUYỀN` · nghỉ 0,45 s · `[cool, poised]` · ghi chú gốc: *Sắc, lạnh*) -> `voice/locked-2026-12-27/HUYEN/T157_HUYEN_b1ae6fe9ab26.wav`
+**`T157`** (`HUYỀN` · nghỉ 0,45 s · ghi chú gốc: *Sắc, lạnh*) -> `voice/locked-2026-12-27/HUYEN/T157_HUYEN_b1ae6fe9ab26.wav`
 ```text
-[cool, poised] Em cười rồi đấy. Anh xem có vừa ý khách không?
+Em cười rồi đấy. Anh xem có vừa ý khách không?
 ```
 
 **`T158`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú gốc: *Tiệc cưới*) -> `voice/locked-2026-12-27/NGUOI_DAN/T158_NGUOI_DAN_9ed57767cdc8.wav`
@@ -1805,7 +1805,7 @@ Xe hoa đến nhà Kim giữa bao nhiêu khách khứa. Kim nắm lấy cổ tay
 
 **`T161`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[sarcastic] → [dryly]` · ghi chú gốc: *Tử tế*) -> `voice/locked-2026-12-27/NGUOI_DAN/T161_NGUOI_DAN_48d010ea6c1f.wav`
 ```text
-[sarcastic] “Tử tế” gồm có chức, có xe, có nhà. Tính cách xét sau, bảo hành hết hạn khi cưới xong. [dryly] Nói theo Gen Dét bây giờ, hôn nhân này đúng kiểu dự án ma: brô-sua đẹp, pháp lý mơ hồ, chủ đầu tư là cha cô dâu.
+[sarcastic] “Tử tế” là gồm có chức, có xe, có nhà. Còn tính cách thì xét sau, và bảo hành hết hạn khi cưới xong. [dryly] Nếu nói theo kiểu Gen Dét bây giờ, thì hôn nhân này đúng kiểu dự án ma: brô-sua đẹp nhưng pháp lý mơ hồ, còn chủ đầu tư là cha cô dâu.
 ```
 
 **`T161.01`** (`NGƯỜI DẪN` · nghỉ 0,75 s · `[dryly] → [flatly]` · ghi chú gốc: *Hồ sơ*) -> `voice/locked-2026-12-27/NGUOI_DAN/T161.01_NGUOI_DAN_e1b45b44b013.wav`
@@ -1813,9 +1813,9 @@ Xe hoa đến nhà Kim giữa bao nhiêu khách khứa. Kim nắm lấy cổ tay
 [dryly] Cha Huyền duyệt hồ sơ của Kim như duyệt hồ sơ vay vốn: kiểm cả ô tô, kiểm cả răng vàng — [flatly] chỉ quên phỏng vấn con gái mình một câu: con có muốn không?
 ```
 
-**`T171`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[quietly]` · ghi chú gốc: *Đêm tân hôn*) -> `voice/locked-2026-12-27/NGUOI_DAN/T171_NGUOI_DAN_c06f987f1882.wav`
+**`T171`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú gốc: *Đêm tân hôn*) -> `voice/locked-2026-12-27/NGUOI_DAN/T171_NGUOI_DAN_c06f987f1882.wav`
 ```text
-[quietly] Đêm tân hôn, tiệc cưới ngoài phố đã tan, phòng ngủ nhà Kim chỉ còn tiếng đồng hồ và mùi rượu sót lại. Huyền ngồi trước gương, tháo từng món trang sức đặt xuống bàn, áo gấm đỏ rượu vẫn nặng trên vai, tóc đen dài xõa xuống lưng.
+Đêm tân hôn, tiệc cưới ngoài phố đã tan, phòng ngủ nhà Kim chỉ còn tiếng đồng hồ và mùi rượu sót lại. Huyền ngồi trước gương, tháo từng món trang sức đặt xuống bàn, áo gấm đỏ rượu vẫn nặng trên vai, tóc đen dài xõa xuống lưng.
 ```
 
 **`T171.01`** (`NGƯỜI DẪN` · nghỉ 0,75 s · `[hollow]` · ghi chú gốc: *Gương*) -> `voice/locked-2026-12-27/NGUOI_DAN/T171.01_NGUOI_DAN_7f41ca9c84af.wav`
@@ -1828,9 +1828,9 @@ Xe hoa đến nhà Kim giữa bao nhiêu khách khứa. Kim nắm lấy cổ tay
 Em tháo trang sức đi, mệt cả ngày rồi. Anh ngồi đây thôi, không làm gì em đâu.
 ```
 
-**`T173`** (`HUYỀN` · nghỉ 0,45 s · `[surprised]` · ghi chú gốc: *Ngạc nhiên*) -> `voice/locked-2026-12-27/HUYEN/T173_HUYEN_45ccf099f94d.wav`
+**`T173`** (`HUYỀN` · nghỉ 0,45 s · ghi chú gốc: *Ngạc nhiên*) -> `voice/locked-2026-12-27/HUYEN/T173_HUYEN_45ccf099f94d.wav`
 ```text
-[surprised] Anh nói thật à? Đêm tân hôn mà anh để em yên thế này sao?
+Anh nói thật à? Đêm tân hôn mà anh để em yên thế này sao?
 ```
 
 **`T174`** (`KIM` · nghỉ 0,55 s · ghi chú gốc: *Cười gượng*) -> `voice/locked-2026-12-27/KIM/T174_KIM_4ee802ee3a2a.wav`
@@ -1860,12 +1860,12 @@ Anh ốm à? Sao phải kiêng?
 
 **`T177.01`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[dryly] → [sarcastic]` · ghi chú gốc: *Profile*) -> `voice/locked-2026-12-27/NGUOI_DAN/T177.01_NGUOI_DAN_e23651f7f04f.wav`
 ```text
-[dryly] Cha Huyền duyệt prô-fai Kim rất kỹ: tham tá, ô tô riêng, nhà riêng, răng vàng sáng bàn tiệc. [sarcastic] Ông chỉ quên mục sức khỏe chú rể.
+[dryly] Cha Huyền duyệt prô-fai Kim rất kỹ: tham tá, ô tô riêng, nhà riêng, răng vàng sáng bàn tiệc. [sarcastic] Nhưng ông chỉ quên duyệt mục sức khỏe của chú rể.
 ```
 
-**`T177.02`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[dryly]` · ghi chú gốc: *Xe sang*) -> `voice/locked-2026-12-27/NGUOI_DAN/T177.02_NGUOI_DAN_22f744bdd903.wav`
+**`T177.02`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[chuckles]` · ghi chú gốc: *Xe sang*) -> `voice/locked-2026-12-27/NGUOI_DAN/T177.02_NGUOI_DAN_22f744bdd903.wav`
 ```text
-[dryly] Xe sang giấy tờ đẹp, nội thất bóng loáng.
+[chuckles] Xe sang giấy tờ đẹp, nội thất bóng loáng.
 ```
 
 **`T177.03`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[dryly]` · ghi chú gốc: *Niêm phong*) -> `voice/locked-2026-12-27/NGUOI_DAN/T177.03_NGUOI_DAN_aa746138109e.wav`
@@ -1883,19 +1883,9 @@ Anh ốm à? Sao phải kiêng?
 [flatly] Cổ điển, tôn trọng.
 ```
 
-**`T177.06`** (`NGƯỜI DẪN` · nghỉ 0,75 s · `[dryly]` · ghi chú gốc: *Tự tin*) -> `voice/locked-2026-12-27/NGUOI_DAN/T177.06_NGUOI_DAN_d4344ad2fbf2.wav`
+**`T177.06`** (`NGƯỜI DẪN` · nghỉ 0,75 s · `[chuckles]` · ghi chú gốc: *Tự tin*) -> `voice/locked-2026-12-27/NGUOI_DAN/T177.06_NGUOI_DAN_d4344ad2fbf2.wav`
 ```text
-[dryly] Tôn trọng ở đây là tôn trọng sự tự tin của anh.
-```
-
-**`T179.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T179.901_NGUOI_DAN_87177d671d11.wav`
-```text
-[low tone] Đêm tân hôn, Kim đặt tay lên vai Huyền từ phía sau. Trước gương, cô cứng người lại.
-```
-
-**`T179`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú gốc: *Đêm đầu*) -> `voice/locked-2026-12-27/NGUOI_DAN/T179_NGUOI_DAN_0e19ff39f1c0.wav`
-```text
-Đêm đầu tiên, Huyền tưởng mình được tôn trọng.
+[chuckles] Tôn trọng ở đây là tôn trọng sự tự tin của anh.
 ```
 
 **`T179.01`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[quietly]` · ghi chú gốc: *Đêm sau*) -> `voice/locked-2026-12-27/NGUOI_DAN/T179.01_NGUOI_DAN_b9645a6e0a95.wav`
@@ -1913,9 +1903,9 @@ Anh ốm à? Sao phải kiêng?
 [flatly] Rồi Kim chợt nhớ bác sĩ dặn kiêng, buông cô ra, quay lưng đi ngáy.
 ```
 
-**`T179.04`** (`NGƯỜI DẪN` · nghỉ 0,75 s · `[quietly, weary]` · ghi chú gốc: *Bóng tối*) -> `voice/locked-2026-12-27/NGUOI_DAN/T179.04_NGUOI_DAN_23b379c3648d.wav`
+**`T179.04`** (`NGƯỜI DẪN` · nghỉ 0,75 s · `[weary]` · ghi chú gốc: *Bóng tối*) -> `voice/locked-2026-12-27/NGUOI_DAN/T179.04_NGUOI_DAN_23b379c3648d.wav`
 ```text
-[quietly, weary] Huyền nằm trong bóng tối, người còn run, lòng vừa ghê mùi rượu bệnh tật của chồng, vừa xấu hổ vì mình vẫn khao khát được ôm tiếp.
+[weary] Huyền nằm trong bóng tối, người còn run, lòng vừa ghê mùi rượu bệnh tật của chồng, vừa xấu hổ vì mình vẫn khao khát được ôm tiếp.
 ```
 
 **`T179.05`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[thoughtful]` · ghi chú gốc: *Hỏi*) -> `voice/locked-2026-12-27/NGUOI_DAN/T179.05_NGUOI_DAN_f5164dcdced6.wav`
