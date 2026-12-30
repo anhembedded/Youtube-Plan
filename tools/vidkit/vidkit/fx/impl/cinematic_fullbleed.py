@@ -20,7 +20,7 @@ from vidkit.scene import Layer, LayerKind
 from .drawing import ease, fade
 from .cinematic_depth import composite_depth, REFERENCE_HEIGHT
 from .cinematic_particles import default_particle_options, legacy_foreground_sprite, particle_tile, particle_frame, practical_light, repeat_particle_tile
-from .cinematic_options import validate_particle_options, validate_light_options
+from .cinematic_options import validate_camera_options, validate_light_options, validate_particle_options
 from .surface_texture import apply_grain, grain_tile, vignette_mask
 
 __all__ = ["CinematicFullbleed", "CinematicTypography", "camera_ease", "effective_grain", "zoom_cap"]
@@ -146,6 +146,7 @@ class CinematicFullbleed(Layer):
         self._bar_cache: dict[tuple[int, int], tuple[Image.Image, Image.Image]] = {}
 
     def _setup_camera(self, cam, focal, camera_seconds, focal_from=None, focal_to=None):
+        validate_camera_options(cam)
         self._camera_seconds = camera_seconds
         self.continuity = cam.get("continuity", "")
         if not isinstance(self.continuity, str):

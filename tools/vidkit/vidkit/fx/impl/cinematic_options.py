@@ -1,9 +1,42 @@
-"""Validation for optional cinematic light and particle controls."""
+"""Validation for optional cinematic camera, light and particle controls."""
 from __future__ import annotations
 
+import difflib
 import math
 from collections.abc import Mapping
 from vidkit.core import VidkitError
+
+__all__ = ["validate_camera_options", "validate_light_options", "validate_particle_options"]
+
+_CAMERA_KEYS = ("move", "zoom_from", "zoom_to", "pan_x", "pan_y", "easing", "continuity")
+_PARTICLE_KEYS = ("count", "seed", "radius_px", "blur_px", "speed", "strength", "exclude")
+_LIGHT_KEYS = ("threshold", "radius_px", "strength")
+
+
+def _reject_unknown_keys(label: str, options: Mapping, allowed: tuple[str, ...]) -> None:
+    unknown = sorted(set(options) - set(allowed))
+    if not unknown:
+        return
+    hints = []
+    for key in unknown:
+        if label == "camera" and key == "ease":
+            hints.append("use 'easing' (smooth/linear/through) instead of 'ease'")
+        else:
+            matches = difflib.get_close_matches(key, allowed, n=1, cutoff=0.55)
+            if matches:
+                hints.append(f"did you mean '{matches[0]}' for '{key}'?")
+    fix = "; ".join(hints) if hints else f"allowed keys: {', '.join(allowed)}"
+    raise VidkitError(f"unknown {label} keys: {unknown}", fix=fix)
+
+
+def validate_camera_options(options: Mapping | None) -> Mapping:
+    """Validate `cinematic-fullbleed` `camera` keys so typos like `easng` or `ease` fail loudly."""
+    if options is None:
+        return {}
+    if not isinstance(options, Mapping):
+        raise VidkitError("cinematic camera must be an object")
+    _reject_unknown_keys("camera", options, _CAMERA_KEYS)
+    return options
 
 
 def validate_particle_options(options: Mapping | None) -> dict | None:
@@ -11,9 +44,7 @@ def validate_particle_options(options: Mapping | None) -> dict | None:
         return None
     if not isinstance(options, Mapping):
         raise VidkitError("particle_options must be an object")
-    unknown = set(options) - {"count", "seed", "radius_px", "blur_px", "speed", "strength", "exclude"}
-    if unknown:
-        raise VidkitError(f"unknown particle_options keys: {sorted(unknown)}")
+    _reject_unknown_keys("particle_options", options, _PARTICLE_KEYS)
     try:
         count, seed = int(options.get("count", 24)), int(options.get("seed", 906))
         radius = tuple(float(x) for x in options.get("radius_px", (3, 10)))
@@ -35,8 +66,9 @@ def validate_particle_options(options: Mapping | None) -> dict | None:
 def validate_light_options(options: Mapping | None) -> tuple[int, float, float] | None:
     if options is None:
         return None
-    if not isinstance(options, Mapping) or set(options) - {"threshold", "radius_px", "strength"}:
+    if not isinstance(options, Mapping):
         raise VidkitError("invalid light_options")
+    _reject_unknown_keys("light_options", options, _LIGHT_KEYS)
     try:
         threshold = int(options.get("threshold", 200))
         radius = float(options.get("radius_px", 8))

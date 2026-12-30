@@ -7,6 +7,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw
 
+from ..models.matting import CutoutSettings
 from .aligned_cutout import aligned_cutout
 from .background_fill import fill_background
 
@@ -54,8 +55,22 @@ def _suggested_stack(stem: str, has_fg: bool) -> list[dict]:
     return stack
 
 
-def prepare_depth_package(master_path: Path, mask_path: Path, out_dir: Path,
-                          fill_method: str = "blur-fill", fg_mask_path: Path | None = None) -> dict:
+def _subject_and_mask(master: Image.Image, mask_path: Path | None, matter, settings):
+    if mask_path is not None and matter is not None:
+        raise ValueError("pass either mask_path or matter, not both")
+    if mask_path is not None:
+        mask = Image.open(mask_path).convert("L")
+        return aligned_cutout(master, mask).convert("RGBA"), mask, "mask-file", ()
+    if matter is None:
+        raise ValueError("pass either mask_path or matter")
+    cutout = matter.cut(master, settings or CutoutSettings())
+    subject = cutout.image.convert("RGBA")
+    return subject, subject.getchannel("A"), "auto-matting", cutout.report.warnings
+
+
+def prepare_depth_package(master_path: Path, mask_path: Path | None, out_dir: Path,
+                          fill_method: str = "blur-fill", fg_mask_path: Path | None = None,
+                          matter=None, settings=None) -> dict:
     """Emit aligned bg/subject/fg PNGs, mask, dark+checker sheet, report and suggested depth_stack.
 
     >>> prepare_depth_package.__name__
@@ -64,12 +79,9 @@ def prepare_depth_package(master_path: Path, mask_path: Path, out_dir: Path,
     out_dir.mkdir(parents=True, exist_ok=True)
     stem = master_path.stem
     master = Image.open(master_path).convert("RGB")
-    mask = Image.open(mask_path).convert("L")
-    subject = aligned_cutout(master, mask).convert("RGBA")
+    subject, mask, mask_source, warnings = _subject_and_mask(master, mask_path, matter, settings)
     bg = fill_background(master, mask, fill_method)
-    fg = None
-    if fg_mask_path is not None:
-        fg = aligned_cutout(master, Image.open(fg_mask_path).convert("L")).convert("RGBA")
+    fg = aligned_cutout(master, Image.open(fg_mask_path).convert("L")).convert("RGBA") if fg_mask_path is not None else None
     bg_p, sub_p, mask_p = out_dir / f"{stem}-bg.png", out_dir / f"{stem}-subject.png", out_dir / f"{stem}-mask.png"
     bg.save(bg_p); subject.save(sub_p); mask.save(mask_p)
     files = {"bg": bg_p.name, "subject": sub_p.name, "mask": mask_p.name}
@@ -77,12 +89,12 @@ def prepare_depth_package(master_path: Path, mask_path: Path, out_dir: Path,
         fg_p = out_dir / f"{stem}-fg.png"
         fg.save(fg_p)
         files["fg"] = fg_p.name
-    sheet_p = _write_sheet(out_dir, stem, master, bg, subject, fg)
-    files["sheet"] = sheet_p.name
+    files["sheet"] = _write_sheet(out_dir, stem, master, bg, subject, fg).name
     alpha_hist = subject.getchannel("A").histogram()
     total = max(1, subject.size[0] * subject.size[1])
     report = {
-        "stem": stem, "fill_method": fill_method, "size": list(master.size),
+        "stem": stem, "fill_method": fill_method, "mask_source": mask_source,
+        "cutout_warnings": list(warnings), "size": list(master.size),
         "master_sha256": hashlib.sha256(master_path.read_bytes()).hexdigest(),
         "subject_coverage": round((total - alpha_hist[0]) / total, 4),
         "alpha_extrema": list(subject.getchannel("A").getextrema()),

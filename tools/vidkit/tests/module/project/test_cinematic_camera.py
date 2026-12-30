@@ -69,3 +69,19 @@ class TestCinematicCamera(unittest.TestCase):
         p_end = layer.camera_state_at(4.0, (320, 180))[6]
         self.assertLess(p_start, p_mid)
         self.assertLess(p_mid, p_end)
+
+    def test_camera_rejects_typo_and_ease_alias_loudly(self):
+        for bad_key, expected in (("easng", "easing"), ("ease", "easing")):
+            item = {"fx": "cinematic-fullbleed", "picture": "VA-01", "camera": {bad_key: "linear"}}
+            with self.subTest(bad_key=bad_key), self.assertRaises(VidkitError) as ctx:
+                CinematicFullbleedFactory().make(item, replace(scope(), slot_seconds=4.0, render_seconds=4.0))
+            self.assertIn(expected, str(ctx.exception.fix))
+
+    def test_undeclared_continuity_findings_and_strict_mode(self):
+        from vidkit.project.impl.cinematic_continuity import continuity_findings
+        first = make_layer(1.06, 1.015, focal=0.5, pan=0.0, group="")
+        second = make_layer(1.0, 1.055, focal=0.5, pan=0.0, group="")
+        video = sequence(first, second, Join(15, Crossfade(PillowFrameBlender())))
+        self.assertTrue(continuity_findings(video))
+        with self.assertRaisesRegex(VidkitError, "cinematic continuity"):
+            check_cinematic_continuity(video, strict=True)

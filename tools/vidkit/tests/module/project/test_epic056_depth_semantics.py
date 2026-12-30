@@ -108,3 +108,30 @@ class TestEpic056(unittest.TestCase):
         cmd = " ".join(FfmpegSoundMixer.command("ffmpeg", [SoundCue(Path("a.wav"), 0.0)], 3.0, Path("o.wav"), loudness=Loudness(-14.0, -1.0), measured=measured))
         self.assertIn("linear=true", cmd)
         self.assertIn("measured_I=-20.1", cmd)
+
+    def test_prepare_depth_package_auto_mask_and_cli_xor(self):
+        import argparse
+        from vidkit.assets import AlphaPredictor, CutoutSettings, StandardArtifactMatter
+        from vidkit.project.impl.video_depth_prep_cli import add_depth_prep_arguments, run_video_depth_prep
+
+        class BoxPredictor(AlphaPredictor):
+            def alpha(self, image):
+                m = Image.new("L", image.size, 0)
+                ImageDraw.Draw(m).rectangle((16, 6, 48, 30), fill=255)
+                return m
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            master = Image.new("RGB", (64, 36), (30, 50, 70))
+            ImageDraw.Draw(master).rectangle((16, 6, 48, 30), fill=(220, 180, 140))
+            mp = root / "hero.png"
+            master.save(mp)
+            matter = StandardArtifactMatter(BoxPredictor(), None)
+            report = prepare_depth_package(mp, None, root / "out", matter=matter, settings=CutoutSettings(defringe=False))
+            self.assertEqual(report["mask_source"], "auto-matting")
+            self.assertTrue((root / "out" / report["files"]["subject"]).is_file())
+            self.assertGreater(report["subject_coverage"], 0.2)
+            p = argparse.ArgumentParser()
+            add_depth_prep_arguments(p)
+            self.assertEqual(run_video_depth_prep(p.parse_args([str(mp), "--out", str(root / "o1")])), 1)
+            self.assertEqual(run_video_depth_prep(p.parse_args([str(mp), "--mask", "k.png", "--auto-mask", "--out", str(root / "o2")])), 1)

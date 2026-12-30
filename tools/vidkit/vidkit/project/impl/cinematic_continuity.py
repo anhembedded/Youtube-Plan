@@ -146,12 +146,25 @@ def continuity_report(video: SequentialScene) -> dict:
             "reversals": reversals, "boundary_jumps": boundary_jumps, "max_jump": max_jump}
 
 
-def check_cinematic_continuity(video: SequentialScene) -> None:
-    """Reject mismatched direct cuts within explicitly declared continuity groups.
+def continuity_findings(video: SequentialScene) -> list[dict]:
+    """Return structured warning records for undeclared same-master issues and mid-clip reversals."""
+    return [issue for issue in continuity_report(video)["issues"] if not issue.get("declared")]
 
-    Legacy timelines without `camera.continuity` remain buildable; use
-    `continuity_report()` to audit undeclared same-master pairs and mid-clip reversals.
+
+def check_cinematic_continuity(video: SequentialScene, *, strict: bool = False) -> None:
+    """Reject mismatched direct cuts within declared continuity groups (or all same-master pairs when `strict=True`).
+
+    Legacy timelines without `camera.continuity` remain buildable when `strict=False`;
+    use `continuity_findings()` or `continuity_report()` to surface undeclared warnings.
     """
+    if strict:
+        report = continuity_report(video)
+        if report["issues"]:
+            first = report["issues"][0]
+            raise VidkitError("cinematic continuity: " + "; ".join(first["problems"]),
+                              scene=first["scene"], second=first["second"],
+                              fix="match rendered crops and camera speed, or remove mid-clip reversals")
+        return
     cameras = [_camera(scene) for scene in video.scenes]
     fps = video.composition.fps
     for index, (left, right) in enumerate(zip(cameras, cameras[1:])):
