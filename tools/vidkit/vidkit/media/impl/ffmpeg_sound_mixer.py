@@ -45,12 +45,17 @@ class FfmpegSoundMixer(SoundMixer):
     def _duck_chain(voice_ks: list[int], bgm_ks: list[int], seconds: float, sidechain: tuple[float, float, int, int]) -> list[str]:
         parts = [f"[v{k}]asplit=2[c{k}][control{k}]" for k in voice_ks]
         voices = "".join(f"[control{k}]" for k in voice_ks)
-        splits = "".join(f"[vs{n}]" for n in range(len(bgm_ks)))
         parts.append(f"{voices}amix=inputs={len(voice_ks)}:normalize=0:duration=longest,"
-                     f"apad=whole_dur={seconds:.6f},asplit={len(bgm_ks)}{splits}")
+                     f"apad=whole_dur={seconds:.6f}[voice_sc]")
+        if len(bgm_ks) == 1:
+            bgm_src = f"[b{bgm_ks[0]}]"
+        else:
+            bgms = "".join(f"[b{k}]" for k in bgm_ks)
+            parts.append(f"{bgms}amix=inputs={len(bgm_ks)}:normalize=0:duration=longest,"
+                         f"apad=whole_dur={seconds:.6f}[bgm_bus]")
+            bgm_src = "[bgm_bus]"
         thr, ratio, attack, release = sidechain
-        for n, k in enumerate(bgm_ks):
-            parts.append(f"[b{k}][vs{n}]sidechaincompress=threshold={thr:g}:ratio={ratio:g}:attack={attack}:release={release}:makeup=1:detection=rms[c{k}]")
+        parts.append(f"{bgm_src}[voice_sc]sidechaincompress=threshold={thr:g}:ratio={ratio:g}:attack={attack}:release={release}:makeup=1:detection=rms[bgm_duck]")
         return parts
 
     @staticmethod
@@ -75,11 +80,13 @@ class FfmpegSoundMixer(SoundMixer):
         cmd = [exe, "-y", "-loglevel", "error", "-f", "lavfi", "-t", f"{seconds:.6f}", "-i", f"anullsrc=r={rate}:cl=stereo"] + inputs
         if duck:
             parts.extend(FfmpegSoundMixer._duck_chain(voice_ks, bgm_ks, seconds, sidechain))
-        output_ks = [k for k, cue in enumerate(cues, 1) if include_voice or cue.kind != "voice"]
+        output_ks = [k for k, cue in enumerate(cues, 1) if (include_voice or cue.kind != "voice") and not (duck and cue.kind == "bgm")]
         if not include_voice:
             parts.extend(f"[c{k}]anullsink" for k in voice_ks)
-        labels = "[0:a]" + "".join(f"[c{k}]" for k in output_ks)
-        parts.append(f"{labels}amix=inputs={len(output_ks) + 1}:normalize=0:duration=first" + ("[m]" if loudness is None else "[x]"))
+        duck_label = "[bgm_duck]" if duck else ""
+        labels = "[0:a]" + "".join(f"[c{k}]" for k in output_ks) + duck_label
+        total_inputs = len(output_ks) + 1 + int(duck)
+        parts.append(f"{labels}amix=inputs={total_inputs}:normalize=0:duration=first" + ("[m]" if loudness is None else "[x]"))
         if loudness is not None:
             parts.append(FfmpegSoundMixer._loudnorm_chain(loudness, rate, measured))
         return cmd + ["-filter_complex", ";".join(parts), "-map", "[m]", "-t", f"{seconds:.6f}", "-c:a", "pcm_s16le", out.as_posix()]
@@ -134,17 +141,58 @@ class FfmpegSoundMixer(SoundMixer):
             if script is not None:
                 script.unlink(missing_ok=True)
 
+    @staticmethod
+    def _measure_loudnorm(exe: str, wav: Path, loudness: Loudness) -> dict | None:
+        """Pass 1 of two-pass linear loudnorm: measure integrated LUFS/TP/LRA of `wav`."""
+        import json as _json
+        import re as _re
+        ceiling_db = min(loudness.true_peak_db, -1.5)
+        af = f"loudnorm=I={loudness.lufs:g}:TP={ceiling_db:g}:LRA=11:print_format=json"
+        r = subprocess.run([exe, "-y", "-hide_banner", "-i", wav.as_posix(), "-af", af, "-f", "null", "-"],
+                           capture_output=True, text=True, encoding="utf-8", errors="replace")
+        if r.returncode != 0:
+            return None
+        m = _re.search(r"\{\s*\"input_i\".*?\}", r.stderr, _re.S)
+        if not m:
+            return None
+        try:
+            data = _json.loads(m.group(0))
+        except ValueError:
+            return None
+        if str(data.get("input_i", "-inf")).lower() in ("-inf", "inf", "nan"):
+            return None
+        return data
+
     def mix_with_progress(self, cues: Sequence[SoundCue], seconds: float, out: Path,
                           loudness: Loudness | None = None,
                           on_progress: Callable[[float, float, str], None] | None = None) -> Path:
         exe = shutil.which(self.executable)
         if exe is None:
             raise ToolNotFound("ffmpeg was not found on PATH", fix="install ffmpeg and make sure `ffmpeg` runs in a terminal")
-        run = self._run_cmd(self.command(exe, cues, seconds, Path(out), self._rate, loudness), Path(out), seconds, on_progress)
-        if run.returncode != 0:
-            Path(out).unlink(missing_ok=True)
-            raise MediaError("ffmpeg could not mix the sounds: " + run.stderr.strip(), file=str(out), fix="check that every sound file exists and opens")
-        return Path(out)
+        out_p = Path(out)
+        if loudness is None:
+            run = self._run_cmd(self.command(exe, cues, seconds, out_p, self._rate, None), out_p, seconds, on_progress)
+            if run.returncode != 0:
+                out_p.unlink(missing_ok=True)
+                raise MediaError("ffmpeg could not mix the sounds: " + run.stderr.strip(), file=str(out_p), fix="check that every sound file exists and opens")
+            return out_p
+        # Two-pass linear loudnorm via one raw sum pass (never pumps quiet room tone with 1-pass dynamic AGC).
+        raw_p = out_p.with_suffix(".raw_sum.wav")
+        try:
+            run = self._run_cmd(self.command(exe, cues, seconds, raw_p, self._rate, None), raw_p, seconds, on_progress)
+            if run.returncode != 0:
+                raw_p.unlink(missing_ok=True)
+                raise MediaError("ffmpeg could not mix the sounds: " + run.stderr.strip(), file=str(out_p), fix="check that every sound file exists and opens")
+            measured = self._measure_loudnorm(exe, raw_p, loudness)
+            ln = self._loudnorm_chain(loudness, self._rate, measured).replace("[x]", "").replace("[m]", "")
+            run2 = subprocess.run([exe, "-y", "-loglevel", "error", "-i", raw_p.as_posix(), "-af", ln, "-c:a", "pcm_s16le", out_p.as_posix()],
+                                  capture_output=True, text=True, encoding="utf-8", errors="replace")
+            if run2.returncode != 0:
+                out_p.unlink(missing_ok=True)
+                raise MediaError("ffmpeg could not normalize the mix: " + run2.stderr.strip(), file=str(out_p))
+            return out_p
+        finally:
+            raw_p.unlink(missing_ok=True)
 
     def mix(self, cues: Sequence[SoundCue], seconds: float, out: Path, loudness: Loudness | None = None, reporter: Reporter | None = None) -> Path:
         on_progress = (lambda d, t, info: reporter.progress("audio mix", d, t, info)) if reporter is not None else None
