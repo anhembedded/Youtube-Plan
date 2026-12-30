@@ -124,7 +124,7 @@ Review độc lập trước owner, theo thứ tự:
 
 ## 8. Timeline realization audit — storyboard hay chưa đủ, adapter phải giữ grammar (owner-locked 2026-12-25)
 
-Lỗi từng gặp trên bản preview dài: storyboard có camera job từng beat, nhưng adapter timeline hardcode mọi sub-beat `establishing-push` + zoom-in + pan phải; review ảnh 1fps và validator continuity đều pass nên lỗi lọt tới lúc sắp render 71 phút. Từ nay **không build preview dài/final khi chưa audit timeline đã sinh ra**, không chỉ audit storyboard/JSON nguồn.
+Lỗi từng gặp trên bản preview dài: storyboard có camera job từng beat, nhưng adapter timeline hardcode mọi sub-beat `establishing-push` + zoom-in + pan phải; review ảnh 1fps và validator continuity đều pass nên lỗi lọt tới lúc sắp render 71 phút. Từ nay **không build/trình bất kỳ preview nào (mọi độ dài, kể cả một cảnh/animatic) hoặc final khi chưa audit timeline đã sinh ra theo từng beat** đối chiếu `06` + `subframes/` (job, hướng zoom, trần zoom, focal neo mắt/vật chứng, pan/eyeline, continuity cùng tranh, nhịp gộp hero), không chỉ audit storyboard/JSON nguồn. Render xong phải qua `video-qa` độc lập; **QA PASS mới trình owner**, còn P0/P1 chưa sửa thì không trình (owner-locked 2026-12-30).
 
 ### 8.1 Camera phải sống sót qua adapter
 
@@ -148,9 +148,9 @@ Lỗi từng gặp trên bản preview dài: storyboard có camera job từng be
 - Foley one-shot phải phủ hành động cận/đổi nghĩa: cửa/then, giấy/thư, nhẫn, guốc/giày, vải, ô tô, sổ/tiền/cân, tiệm may/vàng, hành lang, quạt/sổ, gió/lá khi hình/thoại gọi tên. Báo số cue Foley, asset nào chưa dùng và vì sao; vài cue rải 71 phút không tự gọi là phủ Foley.
 - Bed/music/Foley không stack che thoại. Voice-forward đo dialogue-gated/short-term LUFS, mức BGM/SFX dưới thoại, phone-mono, integrated/LRA/true peak sau preview. Pilot excerpt pass không thay dialogue QC toàn phim.
 
-### 8.4 Proof và checklist trước preview dài/final
+### 8.4 Proof và checklist trước mọi preview/final
 
-Trước preview toàn phim trên 20 phút hoặc final, phải có:
+Trước mọi preview (mọi độ dài) hoặc final, phải có:
 
 1. **Review ảnh 1fps/contact sheet** toàn phim: asset/thoại/bối cảnh/người nói/trang phục/vật chứng, đen khung, ghost/halo, typography, ending. Ảnh tĩnh không duyệt camera.
 2. **Motion proof 45–60s** ở profile preview thật, gồm establishing-push, profile-drift, pull-back/memory, quiet-hold, macro-evidence, hero depth, ending-hold và transition đại diện. Soi chuyển động thật: không giật tới-lui, không nhảy biên, không zoom mặt quá tay, depth không ghost/halo, particle không tuyết.
