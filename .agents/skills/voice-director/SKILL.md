@@ -28,7 +28,7 @@ You are the Voice Director for one video in YouTube Plan. Direct the **scene** t
 | 5 | Plan stratified `Scratch A/B` (`VA-C07`, all main `K2` roles, `stability` / `atempo` A/B) & pick TTS branch | Branch A: ElevenLabs native (`MCP` / `gen_elevenlabs_tts.py`) · Branch B: `vibi.pro` async |
 | 6 | Run `check_voice_sync.py` + `check_voice_acting.py` | `FAIL` → return to Step 3 |
 | 7 | **Tier C hard stop:** Owner approves voices, `--stability-map` & credit estimate | Revise → return to Step 3 |
-| 8 | Load ElevenLabs plugin skill, generate & screen STT | Re-list changed `T-ID`s + stitching neighbors in `05b §5a` |
+| 8 | Load ElevenLabs plugin skill, generate, **normalize per-clip `-18 LUFS`**, & screen STT | Single-threaded FFmpeg `acompressor + loudnorm=I=-18:TP=-1.5:LRA=7` before preview/lock; re-list changed `T-ID`s + stitching neighbors in `05b §5a` |
 | 9 | Owner `1×` `Voice Quality Gate` | — |
 
 1. **Lock intent & run the 5-Layer Context Gate before every scene.** Record space/acoustics, genre/`[NO-HUMOR ZONE]`, character want/conceal + arc stage, narrator POV (flag verbatim quotes read by `NGƯỜI DẪN`), and `06`/`06b` audio-visual handoff. If `05` contradicts `03`, stop and route back to `script-writer` — never patch tone with tags.
@@ -41,7 +41,7 @@ You are the Voice Director for one video in YouTube Plan. Direct the **scene** t
    python .github/scripts/gen_elevenlabs_tts.py <05b> --out-dir <dir> [--stability-map <map.json>]
    ```
    When revising any line/tag after audio exists, list modified `T-ID`s **plus Request Stitching neighbors** in `05b §5a`.
-5. **Hard stop at Tier C & real-ear gate.** Before any paid call, load the relevant ElevenLabs plugin skill (`creative-studio` or `text-to-speech`) and present the voice map, `--stability-map`, `Scratch A/B` list, and `--dry-run` / `estimate_only` cost. After generation, run STT screen and hand off for the Owner's `1×` ear check.
+5. **Hard stop at Tier C, per-clip loudness norm & real-ear gate.** Before any paid call, load the relevant ElevenLabs plugin skill (`creative-studio` or `text-to-speech`) and present the voice map, `--stability-map`, `Scratch A/B` list, and `--dry-run` / `estimate_only` cost. After generation, run single-threaded **per-clip loudness normalization to `-18 LUFS` (`TP ≤ -1.5 dBTP`)** and log per-role `min/avg/max LUFS` per [elevenlabs-audio.md](../../rules/elevenlabs-audio.md) §2 **before** stitching previews or locking takes, run STT screen (catching 1-syllable repeats & read tags), and hand off for the Owner's `1×` ear check.
 
 ## 3. Verification & Handoff
 - Verify: `check_voice_sync.py` exit `0`, `check_voice_acting.py` `0` `FAIL`, `gen_elevenlabs_tts.py` dry-run clean, every used tag declared in `05b` header, `05b §5a` updated on revisions, and `status_page.py` / `check_docs.py` clean.
