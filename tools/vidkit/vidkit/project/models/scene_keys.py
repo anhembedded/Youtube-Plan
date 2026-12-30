@@ -187,6 +187,8 @@ FX_KEYS_CINEMATIC = (
         KeySpec("vignette", "any", "Cường độ vignette hoặc soft."),
         KeySpec("letterbox_ratio", "number", "Tỷ lệ thanh đen trên chiều cao."),
         KeySpec("letterbox_px_1080", "number", "Chiều cao thanh đen tính ở 1080p."),
+        KeySpec("span_offset", "number", "Độ lệch thời gian theo giây khi nối liên tục nhiều clip cùng shot (`D-251`)."),
+        KeySpec("total_seconds", "number", "Tổng thời lượng của shot liên tục theo giây (`D-251`)."),
     )),
 )
 

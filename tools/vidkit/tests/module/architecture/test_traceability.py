@@ -174,6 +174,14 @@ KNOWN_DEFECTS = {
     "a named `look` or pack `ease` was refused on the timeline path because only `particle_presets` of the niche pack reached the scene reader (independent review of the vidkit docs, 2026-12-14)": ("test_regression_a_timeline_uses_the_pack_look_ease_and_default", None),
     "the fix of an unknown layer key named `video-keys`, a command that does not exist (independent review of the vidkit docs, 2026-12-14)": ("test_regression_unknown_layer_key_fix_names_a_command_that_exists", None),
     "setting scene-level `source: \"none\"` skipped lint yet `_frame_layers` rendered literal \"none\" onto frames (video AMN-13 EP-06 preview review, 2026-12-16)": ("test_regression_scene_source_none_not_rendered", None),
+    "depth_stack parallax reset per clip with no parallax_from/parallax_to chaining across same-master clips (incident 2026-12-30)": ("test_regression_parallax_from_to_chaining_and_hero_exit", None),
+    "depth_stack parallax reset across clips and snapped to 0 when exiting hero 2.5D to a flat clip (incident 2026-12-30)": ("test_regression_depth_stack_continuity_and_hero_exit", None),
+    "LINT-CAM-CONT only emitted a warning and allowed continuity/hero-exit jumps to pass video-build and --lint-only (incident 2026-12-30)": ("test_regression_lint_cam_cont_fails_build_as_error", None),
+    "only linear easing held final frame through dissolves (incident 2026-12-30, RF-04)": ("test_regression_easing_hold_frame_unified", None),
+    "depth_stack scale jump exiting hero to flat was unchecked (incident 2026-12-30, RF-12)": ("test_regression_depth_scale_jump_exiting_hero", None),
+    "camera and comic sine phase reset across split beats and clamp warnings were silent (incident 2026-12-30, RF-01/RF-05/RF-23)": ("test_regression_continuous_shot_span_offset_and_comic_phase", None),
+    "MaskSubjectRule and LookDriftRule swapped Finding positional args causing AttributeError (incident 2026-12-30, RF-21)": ("test_regression_mask_and_look_drift_finding_arg_order", None),
+    "omitted transition silently inserted default pack dissolve instead of hard cut (incident 2026-12-30, RF-17)": ("test_regression_omitted_transition_is_hard_cut", None),
 }
 
 

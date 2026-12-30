@@ -125,7 +125,7 @@ class ComicMotionFactory(LayerFactory):
 
     def make(self, spec: BaseLayerSpec | dict, scope: SceneScope) -> Layer:
         raw = _spec(spec).extra
-        opts = options_of(raw, scope, numbers=("amplitude_ratio", "period_seconds"))
+        opts = options_of(raw, scope, numbers=("amplitude_ratio", "period_seconds", "span_offset", "total_seconds"))
         if "motion_kind" in raw:
             opts["motion_kind"] = str(raw["motion_kind"])
         try:

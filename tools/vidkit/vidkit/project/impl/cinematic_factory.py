@@ -64,9 +64,15 @@ def _depth_params(item, role, scope):
     blend = item.get("blend", "normal")
     if not math.isfinite(parallax) or abs(parallax) > cap or not math.isfinite(opacity) or not 0 <= opacity <= 1 or blend not in ("normal", "screen"):
         raise VidkitError("invalid depth parallax, opacity or blend", scene=scope.name)
+    raw_from, raw_to = item.get("parallax_from"), item.get("parallax_to")
+    p_from = float(raw_from) if raw_from is not None else None
+    p_to = float(raw_to) if raw_to is not None else None
+    for value in (p_from, p_to):
+        if value is not None and (not math.isfinite(value) or abs(value) > cap):
+            raise VidkitError(f"depth parallax_from/parallax_to must be within +/-{cap}", scene=scope.name)
     if not all(math.isfinite(s) and 0.85 <= s <= 1.25 for s in (scale_from, scale_to)):
         raise VidkitError("depth scale_from/scale_to must be between 0.85 and 1.25", scene=scope.name)
-    return parallax, blur, opacity, blend, scale_from, scale_to, anchor
+    return parallax, blur, opacity, blend, scale_from, scale_to, anchor, p_from, p_to
 
 
 def _depth_layers(extra, picture, scope):
@@ -75,7 +81,7 @@ def _depth_layers(extra, picture, scope):
         return ()
     if not isinstance(raw, list) or len(raw) < 2:
         raise VidkitError("depth needs at least two layers", scene=scope.name, fix="add background and subject layers")
-    allowed = {"picture", "role", "parallax_px", "opacity", "blend", "blur_px", "scale_from", "scale_to", "scale_anchor"}
+    allowed = {"picture", "role", "parallax_px", "parallax_from", "parallax_to", "opacity", "blend", "blur_px", "scale_from", "scale_to", "scale_anchor"}
     layers, roles = [], []
     for index, item in enumerate(raw):
         if not isinstance(item, dict) or not isinstance(item.get("picture"), str):
@@ -94,18 +100,18 @@ def _depth_layers(extra, picture, scope):
         if index and resolved.image.mode != "RGBA":
             raise VidkitError("depth subject and foreground need RGBA", scene=scope.name,
                               fix="export the layer as an RGBA PNG")
-        parallax, blur, opacity, blend, s_from, s_to, anchor = _depth_params(item, role, scope)
+        parallax, blur, opacity, blend, s_from, s_to, anchor, p_from, p_to = _depth_params(item, role, scope)
         # VK-DEPTH-08: blur_px is specified in 720p reference units and scaled to plate height.
         eff_blur = blur * (resolved.image.size[1] / 720.0)
         plate = Picture(resolved.image.convert("RGBa").filter(ImageFilter.GaussianBlur(eff_blur)).convert("RGBA"), resolved.backdrop) if eff_blur else resolved
-        layers.append(depth_plate_spec(plate, parallax, opacity, blend, s_from, s_to, anchor))
+        layers.append(depth_plate_spec(plate, parallax, opacity, blend, s_from, s_to, anchor, p_from, p_to))
     _validate_role_order(roles, scope)
     _validate_background(layers[0], scope)
     return tuple(layers)
 
 
 def _validate_background(layer, scope):
-    background, shift, opacity, blend = layer[:4]
+    background, opacity, blend = layer.picture, layer.opacity, layer.blend
     if opacity != 1 or blend != "normal":
         raise VidkitError("depth background must be opaque and normal blend", scene=scope.name,
                           fix="use an opaque filled background plate")
@@ -154,7 +160,7 @@ class CinematicFullbleedFactory(LayerFactory):
         camera = extra.get("camera") or {}
         span = span_of(spec, scope)
         camera_seconds = None
-        if camera.get("easing") == "linear" and spec.span is None:
+        if spec.span is None:
             camera_seconds = scope.slot_seconds or scope.seconds
             if scope.render_seconds is not None:
                 span = Span(0.0, scope.render_seconds)
@@ -169,6 +175,8 @@ class CinematicFullbleedFactory(LayerFactory):
             particle_index=particle_index,
             focal_from=tuple(extra["focal_from"]) if extra.get("focal_from") else None,
             focal_to=tuple(extra["focal_to"]) if extra.get("focal_to") else None,
+            span_offset=float(extra.get("span_offset", 0.0)),
+            total_seconds=float(extra["total_seconds"]) if extra.get("total_seconds") else None,
             foreground=str(extra.get("foreground", "none")),
             flicker=bool(extra.get("flicker", False)),
             grade=str(extra.get("grade", "amber-teal")),

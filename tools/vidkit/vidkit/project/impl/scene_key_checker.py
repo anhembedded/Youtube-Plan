@@ -88,7 +88,7 @@ def check_keys(data: dict, keys: tuple[KeySpec, ...], file: str, scene: str | No
         if k not in allowed:
             matches = difflib.get_close_matches(k, allowed, n=1, cutoff=0.6)
             fix = f"did you mean '{matches[0]}'?" if matches else f"allowed keys: {', '.join(sorted(allowed))}"
-            diags.append(Diagnostic("warning", file, scene, idx, k, f"unknown key {k!r}", fix))
+            diags.append(Diagnostic("error", file, scene, idx, k, f"unknown key {k!r}", fix))
 
 
 def check_kinds(data: dict, keys: tuple[KeySpec, ...], file: str, scene: str | None, idx: int | None, diags: list[Diagnostic]) -> bool:

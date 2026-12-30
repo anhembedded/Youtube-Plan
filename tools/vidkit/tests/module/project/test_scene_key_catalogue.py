@@ -135,20 +135,22 @@ class TestSceneKeyCatalogue(unittest.TestCase):
     """VK-98: verify 21 real projects, wrong-type errors, two-way AST parity, and defaults."""
 
     def test_regression_real_projects_have_only_the_known_warnings(self):
-        """VK-98: incident of 2026-11-29 (D-178): 474 false unknown-key warnings hid 23 real FX-01 `focus` warnings."""
+        """VK-98: incident of 2026-11-29 (D-178) & D-251 (OPT-B): the 23 real FX-01 `focus` unknown keys now fail loudly as errors."""
         reader = SceneFileReader()
-        unknown_warnings: list[str] = []
+        unknown_errors: list[str] = []
         for path in sorted((REPO / "Docs" / "Niches").glob("**/produce/VP-*/scenes.json")):
             proj = json.loads((path.parent / "project.json").read_text(encoding="utf-8"))
             rep = _RecordingReporter()
-            reader.read(path, proj.get("lang", "en"), reporter=rep)
+            try:
+                reader.read(path, proj.get("lang", "en"), reporter=rep)
+            except VidkitError as exc:
+                for line in str(exc).splitlines():
+                    if "unknown key" in line:
+                        unknown_errors.append(f"{path.parent.name}:{line}")
             for w in rep.warnings:
                 self.assertNotIn("should be", w, f"{path.name}: {w}")
-                if "unknown key" in w:
-                    unknown_warnings.append(f"{path.parent.name}:{w}")
-        # 23 FX-01 `focus` warnings (D-178); the 2 `sounds` warnings of VP-025_vi were removed with the keys (2026-12-02)
-        self.assertEqual(len(unknown_warnings), 23, unknown_warnings)
-        self.assertTrue(all("unknown key 'focus'" in w for w in unknown_warnings), unknown_warnings)
+        self.assertEqual(len(unknown_errors), 23, unknown_errors)
+        self.assertTrue(all("unknown key 'focus'" in e for e in unknown_errors), unknown_errors)
 
     def test_regression_a_wrong_type_is_a_reported_error_not_a_traceback(self):
         """VK-42, VK-98: D-178 review, 2026-11-29: wrong value types on converted keys raise VidkitError with fix, not ValueError."""

@@ -1,6 +1,7 @@
 """Compiles a resolved timeline down to plain scene data: one scene per `video` clip, overlays inside the scene that holds them (VK-166, CR-5)."""
 from __future__ import annotations
 
+import json
 from collections.abc import Mapping
 
 from ..contracts.edit_compiler import EditCompiler
@@ -46,6 +47,7 @@ class SceneEditCompiler(EditCompiler):
         videos = sorted((c for t in spec.tracks if t.kind == "video" for c in t.clips), key=lambda c: at[c.id].start)
         joins = [self._join(c, i, defaults) for i, c in enumerate(videos)]
         scenes = [self._scene(i, c, at[c.id], spec, picture_sizes, frame_size, defaults, joins) for i, c in enumerate(videos)]
+        self._link_continuous_shots(scenes, videos, at, joins)
         times: list[list[tuple[int, float, float]]] = [[] for _ in scenes]
         for t in spec.tracks:
             for c in (c for c in t.clips if t.kind == "overlay"):
@@ -68,7 +70,7 @@ class SceneEditCompiler(EditCompiler):
                 raise TimelineError(f"the first clip {clip.id} has a transition, there is no scene before it", code="TL-13", pointer=f"{clip.pointer}/transition", fix="remove `transition`")
             return None
         if t is None:
-            return {"fx": defaults.join_fx, "seconds": defaults.join_seconds}
+            return None  # D-251 (OPT-B): omitted transition is an explicit hard cut, never a hidden pack dissolve.
         if isinstance(t, tuple):
             fx, seconds = t
             aliases = dict(JOIN_ALIASES)
@@ -84,6 +86,40 @@ class SceneEditCompiler(EditCompiler):
             raise TimelineError(f"transition `{t}` is not in the niche pack ({', '.join(n for n, _ in defaults.transitions) or 'none'})", code="TL-13",
                                 pointer=f"{clip.pointer}/transition", fix='use a name of the pack, or write {"fx": ..., "seconds": ...}')
         return {"fx": named[0], "seconds": named[1]}
+
+    @staticmethod
+    def _link_continuous_shots(scenes: list[dict], videos: list[EditClip], at: dict[str, PlacedClip], joins: list[dict | None]) -> None:
+        """Assign ``span_offset``/``total_seconds`` across adjacent hard-cut clips sharing a canonical shot key (D-251 OPT-B)."""
+        def _canonical_key(scene: dict) -> str | None:
+            layers = scene.get("layers") or []
+            if len(layers) != 1 or "span_offset" in layers[0]:
+                return None
+            layer = layers[0]
+            fx = layer.get("fx")
+            if fx == "cinematic-fullbleed":
+                payload = {"fx": fx, "picture": layer.get("picture"), "depth_stack": layer.get("depth_stack"), "camera": layer.get("camera")}
+            elif fx == "comic-motion":
+                payload = {"fx": fx, "picture": layer.get("picture"), "motion_kind": layer.get("motion_kind"),
+                           "amplitude_ratio": layer.get("amplitude_ratio"), "period_seconds": layer.get("period_seconds")}
+            else:
+                return None
+            return json.dumps(payload, sort_keys=True, separators=(",", ":"))
+        run_start = 0
+        while run_start < len(scenes):
+            k = _canonical_key(scenes[run_start])
+            run_end = run_start + 1
+            while (k is not None and run_end < len(scenes)
+                   and joins[run_end] is None
+                   and abs(at[videos[run_end].id].start - at[videos[run_end - 1].id].end) <= EPS
+                   and _canonical_key(scenes[run_end]) == k):
+                run_end += 1
+            if k is not None and run_end - run_start > 1:
+                t0 = at[videos[run_start].id].start
+                total = at[videos[run_end - 1].id].end - t0
+                for idx in range(run_start, run_end):
+                    scenes[idx]["layers"][0]["span_offset"] = at[videos[idx].id].start - t0
+                    scenes[idx]["layers"][0]["total_seconds"] = total
+            run_start = run_end
 
     def _scene(self, i: int, clip: EditClip, p: PlacedClip, spec: EditTimeline, sizes: Mapping[str, tuple[int, int]], frame_size: tuple[int, int],
                defaults: EditDefaults, joins: list[dict | None]) -> dict:

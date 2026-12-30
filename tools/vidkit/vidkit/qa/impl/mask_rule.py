@@ -27,9 +27,11 @@ class MaskSubjectRule(LintRule):
             missing = getattr(item.layer, "missing_subject", None)
             if isinstance(item.layer, MaskedLayer) and missing:
                 out.append(Finding(
-                    self.code, "error",
+                    self.code,
                     f"mask subject {missing!r} not found in picture subjects",
-                    item.scene or scene.name, round(item.start, 2),
+                    item.scene or scene.name,
+                    round(item.start, 2),
+                    severity="error",
                     fix=f"declare {missing!r} under `subjects`",
                 ))
         return out

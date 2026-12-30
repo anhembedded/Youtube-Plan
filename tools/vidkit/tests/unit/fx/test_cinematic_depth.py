@@ -67,3 +67,41 @@ class TestCinematicDepth(unittest.TestCase):
                               Crop(0, 0, 20), (20, 20), 0, make_ctx(), u=1.0)
         self.assertEqual(start.getpixel((5, 10)), (10, 20, 30))
         self.assertGreater(end.getpixel((5, 10))[0], 100)
+
+    def test_regression_parallax_from_to_chaining_and_hero_exit(self):
+        """Regression (2026-12-30): depth_stack parallax reset per clip with no phase/endpoint chaining."""
+        from vidkit.fx.impl.cinematic_depth import depth_motion_report, depth_plate_spec, plate_shift_bounds, plate_shift_px
+        pic = Picture(Image.new("RGBA", (16, 16), (0, 0, 0, 255)), (0, 0, 0))
+        legacy = depth_plate_spec(pic, 16)
+        # D-251 (OPT-B): origin-anchored default (0 -> parallax_px).
+        self.assertEqual(plate_shift_bounds(legacy), (0.0, 16.0))
+        self.assertEqual(plate_shift_px(legacy, 0.0), 0.0)
+        self.assertEqual(plate_shift_px(legacy, 1.0), 16.0)
+        clip_a = depth_plate_spec(pic, 16, parallax_from=-8.0, parallax_to=0.0)
+        clip_b = depth_plate_spec(pic, 16, parallax_from=0.0, parallax_to=8.0)
+        self.assertEqual(plate_shift_px(clip_a, 1.0), plate_shift_px(clip_b, 0.0))
+        self.assertEqual(plate_shift_px(clip_a, 1.0), 0.0)
+        report = depth_motion_report((clip_a, clip_b), (1280, 720))
+        self.assertEqual((report[0]["shift_start_720"], report[0]["shift_end_720"], report[0]["actual_travel_720"]),
+                         (-8.0, 0.0, 8.0))
+        self.assertEqual((report[1]["shift_start_720"], report[1]["shift_end_720"], report[1]["actual_travel_720"]),
+                         (0.0, 8.0, 8.0))
+        # Verify exact non-zero pixel shift at 720p scale on a subject layer (index 1, not bg clamped).
+        big_base = Image.new("RGB", (128, 720), (0, 0, 0))
+        big_bg = Picture(Image.new("RGBA", (128, 720), (10, 20, 30, 255)), (0, 0, 0))
+        big_sub_img = Image.new("RGBA", (128, 720), (0, 0, 0, 0))
+        big_sub_img.putpixel((64, 360), (240, 200, 40, 255))
+        big_sub = Picture(big_sub_img, (0, 0, 0))
+        a_end = composite_depth(
+            big_base,
+            (depth_plate_spec(big_bg, 0), depth_plate_spec(big_sub, 0, parallax_from=0.0, parallax_to=16.0)),
+            Crop(0, 0, 128), (128, 720), 0.0, make_ctx(), u=1.0,
+        )
+        b_start = composite_depth(
+            big_base,
+            (depth_plate_spec(big_bg, 0), depth_plate_spec(big_sub, 0, parallax_from=16.0, parallax_to=24.0)),
+            Crop(0, 0, 128), (128, 720), 0.0, make_ctx(), u=0.0,
+        )
+        self.assertEqual(max(range(128), key=lambda x: a_end.getpixel((x, 360))[0]), 80)
+        self.assertEqual(max(range(128), key=lambda x: b_start.getpixel((x, 360))[0]), 80)
+

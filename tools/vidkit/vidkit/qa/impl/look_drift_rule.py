@@ -35,9 +35,11 @@ class LookDriftRule(LintRule):
         drift = abs(warmth - self._target)
         if drift > self._max_drift:
             return [Finding(
-                self.code, "warning",
+                self.code,
                 f"scene warmth {warmth:.1f} drifts {drift:.1f} from niche target {self._target:.1f}",
-                scene.name, round(t, 2),
+                scene.name,
+                round(t, 2),
+                severity="warning",
                 fix="adjust `look` or `picture_tones` to match the niche look profile",
             )]
         return []

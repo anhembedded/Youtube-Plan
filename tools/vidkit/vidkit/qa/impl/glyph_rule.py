@@ -72,11 +72,11 @@ class GlyphRule(LintRule):
                 self._ctx.reporter.info(f"LINT-GLYPH: {blind} of {len(faces)} faces cannot be checked for missing characters (not a FreeType font, or an empty missing box)")
                 noted = True
             if gone:
-                found.append(Finding(self.code, f"the text has characters no font of the project has: {self._describe(gone)}", i.scene, i.start, severity="warning",
+                found.append(Finding(self.code, f"the text has characters no font of the project has: {self._describe(gone)}", i.scene, i.start, severity="error",
                                      pointer=self._pointers.get(id(i.layer)), fix="use a font that has the characters (a `fonts` entry of the niche pack) or change the text"))
         for va, text in self._motion:
             gone, _ = missing_chars(text, faces)
             if gone:
-                found.append(Finding(self.code, f"the text {text!r} of `motions[{va!r}]` has characters no font of the project has: {self._describe(gone)}", severity="warning",
+                found.append(Finding(self.code, f"the text {text!r} of `motions[{va!r}]` has characters no font of the project has: {self._describe(gone)}", severity="error",
                                      fix="use a font that has the characters or change the text in `props` of the motion"))
         return found

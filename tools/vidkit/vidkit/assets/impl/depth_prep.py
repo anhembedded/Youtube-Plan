@@ -46,6 +46,7 @@ def _write_sheet(out_dir: Path, stem: str, master: Image.Image, bg: Image.Image,
 
 
 def _suggested_stack(stem: str, has_fg: bool) -> list[dict]:
+    # D-251 (OPT-B): parallax_px is origin-anchored (0 -> parallax_px at 720p).
     stack = [
         {"picture": f"{stem}-bg", "role": "background", "parallax_px": 5, "blur_px": 2.0, "scale_from": 1.0, "scale_to": 1.015},
         {"picture": f"{stem}-subject", "role": "subject", "parallax_px": 12, "blur_px": 0.0, "scale_from": 1.0, "scale_to": 1.035},

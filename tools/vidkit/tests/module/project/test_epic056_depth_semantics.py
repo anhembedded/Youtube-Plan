@@ -26,8 +26,9 @@ class TestEpic056(unittest.TestCase):
         sub = Picture(sub_img, (0, 0, 0))
         layers = ((bg, 0, 1, "normal"), (sub, 30, 1, "normal", 1.0, 1.0, (0.5, 0.5)))
         report = depth_motion_report(layers, (1280, 720))
+        # D-251 (OPT-B): origin-anchored default (0 -> parallax_px @ 720p).
         self.assertEqual((report[1]["shift_start_720"], report[1]["shift_end_720"], report[1]["actual_travel_720"]),
-                         (-15.0, 15.0, 30.0))
+                         (0.0, 30.0, 30.0))
         # At 720p output with scale=1, a 10px shift across u=0..1 puts the dot left at u=0 and right at u=1.
         small_layers = ((bg, 0, 1, "normal"), (sub, 10, 1, "normal", 1.0, 1.0, (0.5, 0.5)))
         # Verify at u=0 vs u=1 on a 100x720 crop equivalent (scaled cleanly).

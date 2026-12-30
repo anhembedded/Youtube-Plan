@@ -34,6 +34,8 @@ FX_KEYS_COMIC: tuple[tuple[str, tuple[KeySpec, ...]], ...] = (
         KeySpec("motion_kind", "string", "Chuyển động nhẹ: `static` (mặc định), `breath`, `bob`, `slide_in`, `parallax`."),
         KeySpec("amplitude_ratio", "number", "Biên độ theo phần khung (mặc định 0,015)."),
         KeySpec("period_seconds", "number", "Chu kỳ (giây, phải trên 0 khi có chuyển động)."),
+        KeySpec("span_offset", "number", "Độ lệch pha theo giây khi nối liên tục nhiều clip cùng plate (`D-251`)."),
+        KeySpec("total_seconds", "number", "Tổng thời lượng của shot liên tục theo giây (`D-251`)."),
     )),
     ("comic-bubble", (
         KeySpec("style", "string", "Kiểu bong bóng: `normal`, `spiky_shout`, `dashed_whisper`, `cloud_thought`, `hesitation`, `deadpan_minimal`, `extracted_overlay`."),

@@ -66,7 +66,7 @@ class BandingRule(LintRule):
                 worst = (step, levels, t)
         if worst is None or worst[0] <= self._max * scene.composition.width / self._ctx.theme.reference_width:
             return []
-        return [Finding(self.code, f"a dark gradient shows steps {worst[0]} px long over {worst[1]} grey levels (the limit is {self._max} px of {self._ctx.theme.reference_width}): use `precision` float on the vignette or glow, or add `dither`", scene.name, worst[2])]
+        return [Finding(self.code, f"a dark gradient shows steps {worst[0]} px long over {worst[1]} grey levels (the limit is {self._max} px of {self._ctx.theme.reference_width}): use `precision` float on the vignette or glow, or add `dither`", scene.name, worst[2], severity="warning")]
 
     def _frame(self, scene: Scene, t: float) -> tuple[int, int]:
         grey = scene.frame(t, self._ctx).convert("L")

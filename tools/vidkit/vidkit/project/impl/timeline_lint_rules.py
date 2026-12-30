@@ -22,7 +22,7 @@ def timeline_rules(lint: LintSettings) -> tuple[TimelineRule, ...]:
     if lint.crop_zoom_warn is not None and lint.crop_zoom_error is not None:
         rules.append(DoubleCropRule(lint.crop_loss_min, lint.crop_zoom_warn, lint.crop_zoom_error, level))
     if lint.overlay_static:
-        rules.append(OverlayMotionRule(level))
+        rules.append(OverlayMotionRule("error"))
     if lint.zoom_in_share is not None:
         rules.append(CameraMixRule(lint.zoom_in_share, level))
     if lint.join_mix:

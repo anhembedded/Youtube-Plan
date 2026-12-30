@@ -27,7 +27,7 @@ def _check_intent_keys(obj: dict, allowed: tuple[str, ...], file: str, scene: st
         if key not in allowed:
             near = difflib.get_close_matches(key, allowed, n=1, cutoff=0.6)
             fix = f"rename to '{near[0]}'" if near else f"use one of {', '.join(allowed)}"
-            diags.append(Diagnostic("warning", file, scene, None, f"{ptr}/{key}", f"unknown intent key '{key}'", fix))
+            diags.append(Diagnostic("error", file, scene, None, f"{ptr}/{key}", f"unknown intent key '{key}'", fix))
 
 
 def _check_shot(shot: object, idx: int, file: str, scene: str, diags: list[Diagnostic]) -> None:

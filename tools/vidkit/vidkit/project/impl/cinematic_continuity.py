@@ -1,6 +1,9 @@
-"""Check the render crop on both sides of declared cinematic continuations."""
+"""Check rendered crop, depth position/scale, and clamp warnings across cinematic continuations (D-251)."""
+from __future__ import annotations
+
 from vidkit.core import VidkitError
 from vidkit.fx import CinematicFullbleed
+from vidkit.qa import Finding
 from vidkit.scene import SequentialScene
 
 
@@ -48,16 +51,41 @@ def _mid_clip_reversals(camera, duration, size, samples=5):
     hits = []
     for axis, name in enumerate(("zoom", "focal_x", "focal_y")):
         diffs = [pts[i + 1][axis] - pts[i][axis] for i in range(samples)]
-        pos = any(d > 1e-6 for d in diffs)
-        neg = any(d < -1e-6 for d in diffs)
-        if pos and neg:
+        if any(d > 1e-6 for d in diffs) and any(d < -1e-6 for d in diffs):
             hits.append(name)
     return tuple(hits)
 
 
+def _depth_boundary_problems(left, right, boundary, size, step):
+    depth_end, depth_start = left.depth_offsets(boundary, size), right.depth_offsets(0.0, size)
+    scale_end = left.depth_scales(boundary) if hasattr(left, "depth_scales") else ()
+    scale_start = right.depth_scales(0.0) if hasattr(right, "depth_scales") else ()
+    pos_tol, scale_tol = size[0] * 0.001, 0.005
+    if depth_end and not depth_start:
+        if any(abs(x) > pos_tol for x in depth_end):
+            yield "depth plate position jumps to 0 exiting hero"
+        if any(abs(s - 1.0) > scale_tol for s in scale_end):
+            yield "depth plate scale jumps to 1.0 exiting hero"
+        return
+    if depth_start and not depth_end:
+        if any(abs(x) > pos_tol for x in depth_start):
+            yield "depth plate position jumps from 0 entering hero"
+        if any(abs(s - 1.0) > scale_tol for s in scale_start):
+            yield "depth plate scale jumps from 1.0 entering hero"
+        return
+    if len(depth_end) != len(depth_start) or any(abs(x) > pos_tol for x in _difference(depth_start, depth_end)):
+        yield "depth plate position jumps at the cut"
+    elif depth_end:
+        d_before = _difference(depth_end, left.depth_offsets(boundary - step, size))
+        d_after = _difference(right.depth_offsets(step, size), depth_start)
+        if any(a * b < 0 and min(abs(a), abs(b)) > 1e-4 for a, b in zip(d_before, d_after)):
+            yield "depth parallax reverses at the cut"
+    if len(scale_end) == len(scale_start) and any(abs(a - b) > scale_tol for a, b in zip(scale_end, scale_start)):
+        yield "depth plate scale jumps at the cut"
+
+
 def _problems(left, right, boundary, right_duration, size, step):
-    end = _transform(left, boundary, size)
-    start = _transform(right, 0.0, size)
+    end, start = _transform(left, boundary, size), _transform(right, 0.0, size)
     before = _difference(end, _transform(left, boundary - step, size))
     after = _difference(_transform(right, step, size), start)
     if any(abs(x) > 0.001 for x in _difference(start, end)):
@@ -69,16 +97,7 @@ def _problems(left, right, boundary, right_duration, size, step):
     mid = _mid_clip_reversals(right, right_duration, size)
     if mid:
         yield f"camera reverses mid-clip on {', '.join(mid)}"
-    depth_end = left.depth_offsets(boundary, size)
-    depth_start = right.depth_offsets(0.0, size)
-    if len(depth_end) != len(depth_start) or any(abs(x) > size[0] * 0.001
-                                                for x in _difference(depth_start, depth_end)):
-        yield "depth plate position jumps at the cut"
-    elif depth_end:
-        d_before = _difference(depth_end, left.depth_offsets(boundary - step, size))
-        d_after = _difference(right.depth_offsets(step, size), depth_start)
-        if any(a * b < 0 and min(abs(a), abs(b)) > 1e-4 for a, b in zip(d_before, d_after)):
-            yield "depth parallax reverses at the cut"
+    yield from _depth_boundary_problems(left, right, boundary, size, step)
     if any(abs(x) / step > 0.005 for x in _difference(after, before)):
         yield "camera speed changes by more than 0.005 per second"
 
@@ -147,40 +166,34 @@ def continuity_report(video: SequentialScene) -> dict:
 
 
 def continuity_findings(video: SequentialScene) -> list[dict]:
-    """Return structured warning records for undeclared same-master issues and mid-clip reversals."""
+    """Return structured records for undeclared same-master issues and mid-clip reversals."""
     return [issue for issue in continuity_report(video)["issues"] if not issue.get("declared")]
 
 
-def check_cinematic_continuity(video: SequentialScene, *, strict: bool = False) -> None:
-    """Reject mismatched direct cuts within declared continuity groups (or all same-master pairs when `strict=True`).
-
-    Legacy timelines without `camera.continuity` remain buildable when `strict=False`;
-    use `continuity_findings()` or `continuity_report()` to surface undeclared warnings.
-    """
-    if strict:
-        report = continuity_report(video)
-        if report["issues"]:
-            first = report["issues"][0]
-            raise VidkitError("cinematic continuity: " + "; ".join(first["problems"]),
-                              scene=first["scene"], second=first["second"],
-                              fix="match rendered crops and camera speed, or remove mid-clip reversals")
-        return
-    cameras = [_camera(scene) for scene in video.scenes]
+def continuity_lint_findings(video: SequentialScene) -> list[Finding]:
+    """Single lint path emitting ``LINT-CAM-CONT`` errors and ``LINT-CLAMP`` warnings (RF-05, RF-19)."""
+    if not hasattr(video, "scenes"):
+        return []
+    out: list[Finding] = [
+        Finding("LINT-CAM-CONT", "; ".join(ci["problems"]), ci["scene"], ci["second"], "error",
+                fix="match rendered crops/parallax/scale/speeds (or return hero to 0/1.0 before exiting) or declare camera.continuity")
+        for ci in continuity_findings(video)
+    ]
     fps = video.composition.fps
-    for index, (left, right) in enumerate(zip(cameras, cameras[1:])):
-        if not left or not right or not left.continuity or left.continuity != right.continuity:
-            continue
-        slot = video.slots[index]
-        boundary = slot.frames / fps
-        if not _same_master(left, right):
-            problems = ["the continuation changes its master picture"]
-        elif video.joins[index].frames:
-            problems = ["the continuation uses an overlapping transition"]
-        else:
-            problems = list(_problems(left, right, boundary, video.slots[index + 1].frames / fps,
-                                      video.composition.size, 1 / fps))
-        if problems:
-            raise VidkitError("cinematic continuity: " + "; ".join(problems),
-                              scene=video.scenes[index + 1].name,
-                              second=(slot.start + slot.frames) / fps,
-                              fix="match rendered crops and camera speed, or use separate groups for a deliberate cut")
+    for scene, slot in zip(video.scenes, video.slots):
+        cam = _camera(scene)
+        for msg in (getattr(cam, "clamp_warnings", ()) if cam is not None else ()):
+            out.append(Finding("LINT-CLAMP", msg, scene.name, round(slot.start / fps, 4), "warning",
+                               fix="stay within skin-safe caps or adjust the value explicitly"))
+    return out
+
+
+def check_cinematic_continuity(video: SequentialScene, *, strict: bool = False) -> None:
+    """Reject continuity violations via ``continuity_report()`` (single traversal loop)."""
+    report = continuity_report(video)
+    candidates = report["issues"] if strict else [i for i in report["issues"] if i.get("declared")]
+    if candidates:
+        first = candidates[0]
+        raise VidkitError("cinematic continuity: " + "; ".join(first["problems"]),
+                          scene=first["scene"], second=first["second"],
+                          fix="match rendered crops, parallax, scale and camera speed, or use separate groups for a deliberate cut")

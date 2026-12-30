@@ -152,6 +152,7 @@ AMN-13 đã hoàn tất cả 3 tập bản dài tiếng Anh cho series [The Stra
 | [EPIC-054 — Vidkit Cinematic 2.5D](../Tasks/epics/EPIC-054_vidkit-cinematic-25d/README.md) | Quy trình sản xuất (Vidkit) | Done (10/10, owner waived real-film Test150 gate 2026-12-25). [Đánh giá spec](Project-Management/Initiation-phase/De-risk/Vidkit-Cinematic-25D-Spec-Assessment.md) |
 | [EPIC-055 — Vidkit Cinematic Clean Redesign](../Tasks/epics/EPIC-055_vidkit-cinematic-clean-redesign/README.md) | Quy trình sản xuất (Vidkit) | Done (6/6, 2026-12-25); đã qua `055F` rà design pattern ([Pattern-Review.md](Evidence/EPIC-055/Pattern-Review.md)) |
 | [EPIC-056 — Vidkit Depth Semantics, Draft Profiles & QC](../Tasks/epics/EPIC-056_vidkit-depth-semantics-and-draft-profiles/README.md) | Quy trình sản xuất (Vidkit) | Done (7/7, 2026-12-25); đã qua `056G` rà design pattern ([Pattern-Review.md](Evidence/EPIC-056/Pattern-Review.md)) |
+| [EPIC-057 — Vidkit Editor Intuition Redesign](../Tasks/epics/EPIC-057_vidkit-editor-intuition-redesign/README.md) | Quy trình sản xuất (Vidkit) | Done (2026-12-30); `D-251` `OPT-B` + redesign sạch, Round 2 `PASS WITH MINOR` ([Pattern-Review.md](Evidence/EPIC-057/Pattern-Review.md)) |
 | [EPIC-050 — Kiểm tự động để mỗi video ba điểm duyệt](../Tasks/epics/EPIC-050_video-process-fewer-approvals/README.md) | Quy trình sản xuất (vidkit) | Backlog (`0/4`); bản nháp |
 | [EPIC-048 — Discover AMN-16](../Tasks/epics/EPIC-048_discover-world-tales-vietnamese/README.md) | 2 Discover (`AMN-16`) | In progress (`2/2` task); Gate 2 PASS (`D-223`) |
 | [AMN-15 English Learning System](Niches/AMN-15_English-Learning-System/Niche.md) | 3 De-risk (`EPIC-038`) | 1.4 Gate 2 PASS (`OPT-A`, [D-204](Decisions/D-204_amn15-gate2-pass-sl04-narrow-derisk.md)); cập nhật `No Vietnamese Narration`, `Creative Vision`, `CVLS v0.1` và mở `Spike S-2` (`15–20s` `Gemma × Cap`, [D-206](Decisions/D-206_amn15-cvls-and-15s-remotion-spike.md)) trước Pilot 01 |
@@ -511,6 +512,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-248 | [Lấy trang truyện làm đơn vị đạo diễn và bàn giao cho Vidkit](Decisions/D-248_comic-page-direction-handoff.md) | D-247, TASK-039 | Accepted (Owner) | 2026-12-21 |
 | D-249 | [Dùng một master mỗi trang và cắt từng ô để dựng](Decisions/D-249_comic-page-master-first.md) | D-248, TASK-041 | Accepted (Owner) | 2026-12-21 |
 | D-250 | [Đạo diễn âm thanh riêng cho đoạn truyện tranh động](Decisions/D-250_comic-sound-direction.md) | D-248, TASK-043 | Accepted (Owner) | 2026-12-22 |
+| D-251 | [Thiết kế lại triết lý dựng phim user-end của `vidkit` theo mô hình NLE-native (`OPT-B`)](Decisions/D-251_vidkit-editor-intuition-redesign.md) | EPIC-057, `Editor-Intuition-Audit.md` | Accepted (Owner: *"ok B"*) | 2026-12-30 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.

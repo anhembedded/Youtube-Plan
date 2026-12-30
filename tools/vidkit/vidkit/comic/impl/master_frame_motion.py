@@ -32,6 +32,8 @@ class MasterFrameMotionLayer(MasterFrameMotion):
         amplitude_ratio: float = 0.015,
         period_seconds: float = 2.0,
         source: str = "MasterFrame",
+        span_offset: float = 0.0,
+        total_seconds: float | None = None,
     ) -> None:
         if motion_kind != "static" and period_seconds <= 0:
             raise ComicError("period_seconds must be > 0 for animated motion_kind", fix="set positive period_seconds")
@@ -41,6 +43,8 @@ class MasterFrameMotionLayer(MasterFrameMotion):
         self._amp = amplitude_ratio
         self._period = period_seconds
         self._source = source
+        self._span_offset = float(span_offset)
+        self._total_seconds = float(total_seconds) if total_seconds else None
 
     @property
     def kind(self) -> LayerKind:
@@ -72,7 +76,7 @@ class MasterFrameMotionLayer(MasterFrameMotion):
         if not self.active(t):
             return
         w, h = canvas.size
-        dt = max(0.0, t - self._span.start)
+        dt = self._span_offset + max(0.0, t - self._span.start)
         src = self._picture.image.convert("RGBA")
         if self._motion == "breath":
             scale = 1.0 + self._amp * (0.5 - 0.5 * math.cos(2.0 * math.pi * dt / self._period))
