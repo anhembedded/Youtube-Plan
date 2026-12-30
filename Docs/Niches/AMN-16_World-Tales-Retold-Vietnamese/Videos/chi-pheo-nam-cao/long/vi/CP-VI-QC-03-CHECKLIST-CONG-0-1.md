@@ -1,0 +1,11 @@
+# CP-VI-QC-03 — Checklist cổng 0–1 Chí Phèo
+- [x] Đọc skill + mục lục rule + rule 06/09, ghi log trong CP-VI-DOC-01 (30/12/2026)
+- [x] Kênh Truyện Thế Giới @TruyenTheGioiABC, tiếng Việt trước, không bịa tên
+- [x] Trục Chí trung tâm, Thị Nở mở cửa lương thiện, Bá Kiến đối trọng, người dẫn vô danh
+- [x] 64 cảnh (chuẩn 56–72), hook giây đầu "Ai cho tao lương thiện?", giới thiệu tác giả cảnh 01
+- [x] Sole hài–bi, hài giảm sau cháo hành, cắt hài từ cảnh 21
+- [x] Đoạn cảm động bát cháo hành cảnh 17, thủ pháp tay run/hơi cháo/khoảng trống
+- [x] Cảnh khóa ≥3 lượt thoại (09,10,14,15,17,18,21,22,24)
+- [x] Quét nhạy cảm: rượu→chai nút lá/chén cay, chửi thề→chửi đổng kể lại, bạo lực hàm ý ngoài khung, 0 nguyên văn tục
+- [x] Bảng tuổi/xưng hô/giọng đề xuất từng vai kể cả vai phụ
+- [ ] Owner duyệt kịch bản CP-VI-SCRIPT-02 ← DỪNG tại đây, chưa neo/giọng/render
