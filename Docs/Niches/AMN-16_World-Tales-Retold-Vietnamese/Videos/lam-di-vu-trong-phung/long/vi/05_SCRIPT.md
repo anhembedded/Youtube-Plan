@@ -865,7 +865,7 @@
   > Ngoài sân, sính lễ vẫn đỏ. Trong phòng, một đám tang không ai dám gọi tên vừa bắt đầu.
 
 - **T150.01 · NGƯỜI DẪN · [Muốn hỏi] · nghỉ 0,65 s**
-  > Cô muốn hỏi mẹ anh ra đi thế nào, ở đâu, có ai bên cạnh không, có để lại lời gì cho cô không.
+  > Cô muốn hỏi mẹ, anh ra đi thế nào, ở đâu, có ai bên cạnh không, có để lại lời gì cho cô không.
 - **T150.011 · NGƯỜI DẪN · [Khép lại] · nghỉ 0,65 s**
   > Nhưng miệng mở ra rồi lại khép lại.
 - **T150.012 · NGƯỜI DẪN · [Cô dâu] · nghỉ 0,65 s**
@@ -884,7 +884,7 @@
 - **T150.024 · NGƯỜI DẪN · [Tương lai] · nghỉ 0,65 s**
   > Mới hôm qua thôi, tương lai còn là một căn phòng nhỏ, một chỗ dạy học, một đời sống nghèo mà có nhau.
 - **T150.025 · NGƯỜI DẪN · [Âm dương] · nghỉ 0,85 s**
-  > Hôm nay, người ở lại bước lên xe hoa, người ra đi nằm dưới đất lạnh. Âm dương cách biệt, vậy mà tiếng anh dặn đừng rối trí vẫn còn vang bên tai cô.
+  > Hôm nay, người ở lại bước lên xe hoa, người ra đi nằm dưới đất lạnh. Âm dương cách biệt, vậy mà tiếng Lưu dặn đừng rối trí vẫn còn vang bên tai cô.
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 6 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Phòng khách thợ may trải gấm đỏ rượu, hoa cưới đầy bàn, Huyền ngồi giữa hoa, thước dây vòng eo | AMB: room tone phòng khách sáng, họ hàng xì xào xa, phố xa | FOLEY: kéo cắt vải đều, thước dây trượt, hoa cưới sột soạt]
 
@@ -899,7 +899,7 @@
 - **T152.01 · NGƯỜI DẪN · [Cha không biết] · nghỉ 0,55 s**
   > Cha không biết vì sao con gái khóc.
 - **T152.02 · NGƯỜI DẪN · [Xấu mặt] · nghỉ 0,65 s**
-  > Ông chỉ thấy mắt sưng làm xấu mặt nhà ông phán trước ngày cưới.
+  > Ông chỉ thấy mắt sưng làm xấu mặt nhà ông trước ngày cưới.
 - **T152.03 · NGƯỜI DẪN · [Cúi đầu] · nghỉ 0,75 s**
   > Huyền cúi đầu, không giải thích. Giải thích cũng không ai tin một cô dâu sắp cưới lại đang để tang người khác trong lòng.
 
@@ -910,7 +910,7 @@
 - **T153.01 · NGƯỜI DẪN · [Không khóc] · nghỉ 0,55 s**
   > Huyền không khóc nữa.
 - **T153.02 · NGƯỜI DẪN · [Xe hoa] · nghỉ 0,75 s**
-  > Cô bước lên xe hoa với một lời hứa đã chết, một lá thư không bao giờ đến, và một câu hỏi không ai trong nhà dám hỏi: nếu Lưu còn sống, hôm nay cô đã ở đâu?
+  > Cô bước lên xe hoa với một lời hứa đã chết, một lá thư không bao giờ đến, và một câu hỏi không ai trong nhà dám hỏi: nếu Lưu còn sống, thì hôm nay Huyền sẽ ở đâu?
 - **T153.03 · NGƯỜI DẪN · [Im lặng] · nghỉ 1,20 s**
   > Im lặng của cô đáng sợ hơn tiếng khóc, vì trong im lặng ấy, có một điều gì đó vừa đổi khác. Chưa ai biết, kể cả Huyền.
 
