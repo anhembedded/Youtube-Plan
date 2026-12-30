@@ -478,9 +478,9 @@ Thời ấy, con gái học chữ thì ít, học ngoan thì nhiều.
 [stern] Huyền… Đứng lại.
 ```
 
-**`T031.01`** (`HUYỀN` · nghỉ 0,40 s · `[confused]` · ghi chú gốc: *Ngơ ngác*) -> `voice/locked-2026-12-27/HUYEN/T031.01_HUYEN_13c2562ad763.wav`
+**`T031.01`** (`HUYỀN` · nghỉ 0,40 s · ghi chú gốc: *Ngơ ngác, lễ phép Bắc Bộ — đổi từ `"Dạ?"` Nam Bộ*) -> `voice/locked-2026-12-27/HUYEN/T031.01_HUYEN_13c2562ad763.wav`
 ```text
-[confused] Dạ?
+Thưa thầy, gọi con ạ?
 ```
 
 **`T031.02`** (`CHA HUYỀN` · nghỉ 0,45 s · `[icy]` · ghi chú gốc: *Sa sầm*) -> `voice/locked-2026-12-27/CHA_HUYEN/T031.02_CHA_HUYEN_7919f9a51fe4.wav`
@@ -505,12 +505,12 @@ Huyền cúi nhìn xuống mình. Lúc ấy cô mới hiểu cha đang nói đ�
 
 **`T034.01`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[quietly]` · ghi chú gốc: *Trầm, kể*) -> `voice/locked-2026-12-27/NGUOI_DAN/T034.01_NGUOI_DAN_7ac667e9fc4b.wav`
 ```text
-[quietly] Huyền chưa dám cãi một lời. Cô chỉ đứng yên, tay siết chặt quai cặp. Cha cô im lặng — cái im lặng của người đàn ông quen dùng khinh bỉ thay cho lý lẽ.
+Huyền chưa dám cãi một lời. Cô chỉ đứng yên, tay siết chặt quai cặp. Cha cô im lặng — cái im lặng của người đàn ông quen dùng khinh bỉ thay cho lý lẽ.
 ```
 
 **`T034.02`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[conversational]` · ghi chú gốc: *Gần gũi, hài nhẹ*) -> `voice/locked-2026-12-27/NGUOI_DAN/T034.02_NGUOI_DAN_b1e1a4822578.wav`
 ```text
-[conversational] Bây giờ nghe chuyện mặc quần trắng mà bị chửi là đĩ, chắc nhiều người thấy khó hiểu. Mặc cái quần thôi mà, có cần căng đến thế không?
+[conversational] Bây giờ nghe chuyện mặc quần trắng mà bị chửi là đĩ, chắc nhiều người thấy khó hiểu. [chuckles] Mặc cái quần thôi mà, có cần căng đến thế không?
 ```
 
 **`T034.03`** (`NGƯỜI DẪN` · nghỉ 0,55 s · ghi chú gốc: *Trầm, dẫn vào bối cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T034.03_NGUOI_DAN_7bbd65a44442.wav`
@@ -545,7 +545,7 @@ Ngoài phố, thiếu nữ tân thời đi qua, đàn ông ngoái nhìn theo.
 
 **`T034.07.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T034.07.901_NGUOI_DAN_4fa1408fe91c.wav`
 ```text
-[low tone] Sau cổng, hàng xóm xì xào với nhau.
+Sau cổng, hàng xóm xì xào với nhau.
 ```
 
 **`T034.08`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[flatly]` · ghi chú gốc: *Sắc lạnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T034.08_NGUOI_DAN_1f97c4ab693a.wav`
@@ -575,7 +575,7 @@ Từ hôm ấy, Huyền vẫn mặc quần trắng. Cha mẹ vẫn lườm nguý
 
 **`T035.01`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[quietly]` · ghi chú gốc: *Trầm*) -> `voice/locked-2026-12-27/NGUOI_DAN/T035.01_NGUOI_DAN_9b2d34103234.wav`
 ```text
-[quietly] Cô thắng được chiếc quần trắng… nhưng lại mất dần lòng tin yêu của họ hàng, bạn thân, những người nhất nhất coi quần trắng là dấu hiệu hư thân mất nết.
+Cô thắng được chiếc quần trắng… nhưng lại mất dần lòng tin yêu của họ hàng, bạn thân, những người nhất nhất coi quần trắng là dấu hiệu hư thân mất nết.
 ```
 
 **`T035.02`** (`NGƯỜI DẪN` · nghỉ 1,20 s · `[sober] → [thoughtful]` · ghi chú gốc: *Sắc lạnh, thức tỉnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T035.02_NGUOI_DAN_ebe8f9edfaf6.wav`
@@ -605,7 +605,7 @@ Từ hôm ấy, Huyền vẫn mặc quần trắng. Cha mẹ vẫn lườm nguý
 
 **`T036`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[brisk]` · ghi chú gốc: *Kể, hài nhẹ*) -> `voice/locked-2026-12-27/NGUOI_DAN/T036_NGUOI_DAN_92856d519d01.wav`
 ```text
-[brisk] Chinh phục được cái quần trắng, Huyền kết bạn với mấy cô nhà giàu đặc tân thời. Nay chụp ảnh, mai rửa phim, sáng hiệu thợ may, trưa đàn ca, chiều chợ phiên, tối đáp lễ bạn mới.
+[brisk slight] Chinh phục được cái quần trắng, Huyền kết bạn với mấy cô nhà giàu đặc tân thời. Nay chụp ảnh, mai rửa phim, sáng hiệu thợ may, trưa đàn ca, chiều chợ phiên, tối đáp lễ bạn mới.
 ```
 
 **`T036.01`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[dryly]` · ghi chú gốc: *Trào phúng*) -> `voice/locked-2026-12-27/NGUOI_DAN/T036.01_NGUOI_DAN_a873c2bc605b.wav`
@@ -650,7 +650,7 @@ Cha đưa người vợ bé bụng lùm lùm vào nhà. Mẹ sững lại ở ng
 
 **`T040.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[quietly]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T040.901_NGUOI_DAN_528f8b463b7a.wav`
 ```text
-[quietly] Mẹ dắt con nhỏ về quê. Huyền ở lại, đứng giữa sân nhìn theo. Sau cửa sổ, bà hai phe phẩy quạt. Cổng khép lại.
+Mẹ dắt con nhỏ về quê. Huyền ở lại, đứng giữa sân nhìn theo. Sau cửa sổ, bà hai phe phẩy quạt. Cổng khép lại.
 ```
 
 **`T040`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[wryly] → [dryly]` · ghi chú gốc: *Tỉnh bơ, châm biếm sắc lạnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T040_NGUOI_DAN_e735e859207c.wav`
@@ -685,7 +685,7 @@ Cha đưa người vợ bé bụng lùm lùm vào nhà. Mẹ sững lại ở ng
 
 **`T042.902`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[quietly]` · ghi chú gốc: *Chuyển cảnh văn học*) -> `voice/locked-2026-12-27/NGUOI_DAN/T042.902_NGUOI_DAN_416c8a8fcc8e.wav`
 ```text
-[quietly] Một buổi chiều, then cổng khẽ mở. Tiếng sách cũ chạm nhau ngoài sân. Người anh họ bước vào nhà, lặng như một cái bóng.
+Một buổi chiều, then cổng khẽ mở. Tiếng sách cũ chạm nhau ngoài sân. Người anh họ bước vào nhà, lặng như một cái bóng.
 ```
 
 **`T043`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[measured]` · ghi chú gốc: *Hook, trầm*) -> `voice/locked-2026-12-27/NGUOI_DAN/T043_NGUOI_DAN_9317dede8687.wav`
@@ -745,7 +745,7 @@ Huyền nhếch môi nhìn Lưu cắm cúi học.
 
 **`T048`** (`HUYỀN` · nghỉ 0,45 s · `[clipped]` · ghi chú gốc: *Kiêu, đáp trả*) -> `voice/locked-2026-12-27/HUYEN/T048_HUYEN_6c2285a25a0a.wav`
 ```text
-[clipped] Người ta nói quen rồi anh. Anh ở nhà em, hay anh định làm cha em thứ hai?
+[clipped] Người ta nói quen rồi anh. Anh ở nhà em, hay anh định làm cha thứ hai của em ?
 ```
 
 **`T048.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T048.901_NGUOI_DAN_17252a2e01e4.wav`
@@ -765,7 +765,7 @@ Lưu hết sức phản đối những cử chỉ tân thời của Huyền. Khi
 
 **`T050.01`** (`NGƯỜI DẪN` · nghỉ 0,75 s · `[conversational] → [dryly]` · ghi chú gốc: *Giải thích đời thường, mỉa mai nhẹ*) -> `voice/locked-2026-12-27/NGUOI_DAN/T050.01_NGUOI_DAN_0d79d08b2b30.wav`
 ```text
-[conversational] “Lạm quyền trong tình họ mạc”, nghe hơi cổ nhỉ? Nói dễ hiểu, Lưu là anh họ, nên có thể lấy danh nghĩa người nhà mà khuyên bảo Huyền. Nhưng khuyên một hồi, anh bắt đầu quản luôn chuyện cô đi đâu, chơi với ai. [dryly] Mà khổ nỗi, cái khiến anh khó chịu lại chẳng hẳn là tình anh em. Anh ghen. Chỉ là chưa có tư cách người yêu, nên đành mượn tạm tư cách anh họ.
+[chuckles conversational ] “Lạm quyền trong tình họ mạc”, nghe hơi cổ nhỉ? Nói dễ hiểu, Lưu là anh họ, nên có thể lấy danh nghĩa người nhà mà khuyên bảo Huyền. Nhưng khuyên một hồi, anh bắt đầu quản luôn chuyện cô đi đâu, chơi với ai. [dryly] Mà khổ nỗi, cái khiến anh khó chịu lại chẳng hẳn là tình anh em. Anh ghen. Chỉ là chưa có tư cách người yêu, nên đành mượn tạm tư cách anh họ.
 ```
 
 **`T051`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[curious]` · ghi chú gốc: *Chậm, gợi*) -> `voice/locked-2026-12-27/NGUOI_DAN/T051_NGUOI_DAN_1ce7729af299.wav`
@@ -785,7 +785,7 @@ Lá thư không đề tên người gửi, cũng chẳng ghi người nhận. Ch
 
 **`T052.01.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T052.01.901_NGUOI_DAN_7ca22c95ce6f.wav`
 ```text
-[low tone] Sau cánh cửa, bóng Lưu ôm sách dừng lại. Hắn nhíu mày, lắng nghe phản ứng của Huyền.
+Sau cánh cửa, bóng Lưu ôm sách dừng lại. Hắn nhíu mày, lắng nghe phản ứng của Huyền.
 ```
 
 **`T053`** (`HUYỀN` · nghỉ 0,65 s · `[wryly]` · ghi chú gốc: *Nhỏ, tự ái*) -> `voice/locked-2026-12-27/HUYEN/T053_HUYEN_ff54a2b31504.wav`
@@ -795,7 +795,7 @@ Lá thư không đề tên người gửi, cũng chẳng ghi người nhận. Ch
 
 **`T054`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[steady]` · ghi chú gốc: *Hook cuối cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T054_NGUOI_DAN_5b318dce83b5.wav`
 ```text
-[steady] Huyền xét mãi. Trong nhà này, người đủ chăm chỉ để dịch cả một bài luân lý về ái tình, rồi lén nhét vào hộp lược của cô, xem ra chỉ có một ứng viên. Thủ phạm chưa thú nhận, nhưng hồ sơ đã khá rõ. Huyền quyết định hỏi phăng ngay cho ra manh mối.
+[steady] Huyền xét mãi. [chuckles] Trong nhà này, người đủ chăm chỉ để dịch cả một bài luân lý về ái tình, rồi lén nhét vào hộp lược của cô, xem ra chỉ có một ứng viên. Thủ phạm chưa thú nhận, nhưng hồ sơ đã khá rõ. Huyền quyết định hỏi phăng ngay cho ra manh mối.
 ```
 
 ### `SC-05` — Lá thư trong hộp lược · `T054.902–T084`

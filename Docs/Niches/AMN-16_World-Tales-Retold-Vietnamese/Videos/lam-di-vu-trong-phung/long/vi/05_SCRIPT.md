@@ -235,8 +235,8 @@
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 2 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Huyền khựng lại giữa phòng khách, tay siết quai cặp, quay nhìn cha, chưa hiểu chuyện gì | AMB: room tone lặng dần, đồng hồ quả lắc | FOLEY: guốc dừng trên gạch, quai cặp siết trong tay]
 
-- **T031.01 · HUYỀN · [Ngơ ngác] · nghỉ 0,40 s**
-  > Dạ?
+- **T031.01 · HUYỀN · [Ngơ ngác, lễ phép] · nghỉ 0,40 s**
+  > Thưa thầy, gọi con ạ?
 - **T031.02 · CHA HUYỀN · [Sa sầm] · nghỉ 0,45 s**
   > Mày mặc cái gì thế kia?
 - **T031.02.901 · NGƯỜI DẪN · [CH-9 tả cảnh] · nghỉ 0,65 s**
