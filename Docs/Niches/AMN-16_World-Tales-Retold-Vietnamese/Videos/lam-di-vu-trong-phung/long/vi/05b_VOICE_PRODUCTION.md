@@ -1045,7 +1045,7 @@ Từ bữa ấy, Huyền thay đổi hẳn. Lúc nào cũng buồn buồn, bạn
 
 **`T093.02`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[thoughtful] → [softly]` · ghi chú gốc: *Ấm, gợi*) -> `voice/locked-2026-12-27/NGUOI_DAN/T093.02_NGUOI_DAN_3f7afb2be431.wav`
 ```text
-[thoughtful] Miệng thì bảo không muốn gặp, mà tai cứ nghe ngóng tiếng bước chân ngoài hành lang. [softly] Tránh thì tránh… nhưng người ta đi vắng lại thấy thiếu.
+[thoughtful] Miệng thì bảo không muốn gặp, mà tai cứ nghe ngóng tiếng bước chân ngoài hành lang. [wryly] Tránh thì tránh… nhưng người ta đi vắng lại thấy thiếu.
 ```
 
 **`T094`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[conversational] → [curious]` · ghi chú gốc: *Kể, chậm*) -> `voice/locked-2026-12-27/NGUOI_DAN/T094_NGUOI_DAN_9be3b27064fc.wav`
@@ -1195,7 +1195,7 @@ Huyền cũng vậy. Cô chưa phân biệt nổi đâu là tình yêu, đâu l�
 
 **`T105.09`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[quietly]` · ghi chú gốc: *Tinh tế, ẩn dụ*) -> `voice/locked-2026-12-27/NGUOI_DAN/T105.09_NGUOI_DAN_5b2dc6ae0f1e.wav`
 ```text
-[quietly] Huyền nhặt lên. Những người đàn bà Tây phương trong ảnh không mặc gì để che. Mặt cô nóng bừng, tim đập mạnh, như vừa mở nhầm một cánh cửa không nên mở.
+[steady] Huyền nhặt lên. Những người đàn bà Tây phương trong ảnh không mặc gì để che. Mặt cô nóng bừng, tim đập mạnh, như vừa mở nhầm một cánh cửa không nên mở.
 ```
 
 **`T105.10`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[low tone]` · ghi chú gốc: *Chậm, ám*) -> `voice/locked-2026-12-27/NGUOI_DAN/T105.10_NGUOI_DAN_74488944c410.wav`
@@ -1205,7 +1205,7 @@ Huyền cũng vậy. Cô chưa phân biệt nổi đâu là tình yêu, đâu l�
 
 **`T108`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[quietly]` · ghi chú gốc: *Trầm*) -> `voice/locked-2026-12-27/NGUOI_DAN/T108_NGUOI_DAN_609b93704490.wav`
 ```text
-[quietly] Xem xong cô lại xấu hổ, tự thấy mình hư, vội cất ảnh vào cặp. Nhưng ảnh không chịu ở trong cặp, nó chui theo vào chăn. Nhắm mắt lại vẫn thấy chiếu đi chiếu lại. Cô cắn ngón tay, úp mặt xuống gối, mãi mới mệt lả thiếp đi.
+[low tone] Xem xong cô lại xấu hổ, tự thấy mình hư, vội cất ảnh vào cặp. Nhưng ảnh không chịu ở trong cặp, nó chui theo vào chăn. Nhắm mắt lại vẫn thấy chiếu đi chiếu lại. Cô cắn ngón tay, úp mặt xuống gối, mãi mới mệt lả thiếp đi.
 ```
 
 **`T109`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú gốc: *Chậm, đêm*) -> `voice/locked-2026-12-27/NGUOI_DAN/T109_NGUOI_DAN_c31ba5c36eb0.wav`
@@ -1220,12 +1220,12 @@ Huyền thiếp đi lúc nào không biết. Trong mơ toàn những hình ảnh
 
 **`T109.02`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[slightly hushed]` · ghi chú gốc: *Qua vách, chậm* — hạ nhẹ từ `[low tone]` theo tai owner `2026-12-29`) -> `voice/locked-2026-12-27/NGUOI_DAN/T109.02_NGUOI_DAN_166075eb116b.wav`
 ```text
-[slightly hushed] Sau vách gỗ là phòng cha với vợ bé. [slightly hushed] Tiếng hôn rất khẽ. Tiếng thở gấp. Giường lò xo rung lên từng hồi… như cả không gian bị ái tình của người lớn chiếm hết.
+[low tone] Sau vách gỗ là phòng cha với vợ bé. [slightly hushed] Tiếng hôn rất khẽ. Tiếng thở gấp. Giường lò xo rung lên từng hồi… như cả không gian bị ái tình của người lớn chiếm hết.
 ```
 
 **`T110`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *Trầm, rón rén*) -> `voice/locked-2026-12-27/NGUOI_DAN/T110_NGUOI_DAN_7b68db5051f9.wav`
 ```text
-[low tone] Huyền thở dài… Cô rón rén xuống giường, xỏ dép, lần mò xuống thang như tên trộm trong chính nhà mình.
+Huyền thở dài… Cô rón rén xuống giường, xỏ dép, lần mò xuống thang như tên trộm trong chính nhà mình.
 ```
 
 **`T110.01`** (`NGƯỜI DẪN` · nghỉ 0,75 s · `[quietly]` · ghi chú gốc: *Trăng, chờ*) -> `voice/locked-2026-12-27/NGUOI_DAN/T110.01_NGUOI_DAN_c79f15ddc4eb.wav`
@@ -1245,7 +1245,7 @@ Huyền thiếp đi lúc nào không biết. Trong mơ toàn những hình ảnh
 
 **`T112`** (`LƯU` · nghỉ 0,85 s · `[low tone]` · ghi chú gốc: *Ngạc nhiên, khẽ*) -> `voice/locked-2026-12-27/LUU/T112_LUU_23e4a79fb19a.wav`
 ```text
-[low tone] Huyền ngồi đấy à?
+[low tone, curious] Huyền ngồi đấy à?
 ```
 
 **`T112.01`** (`NGƯỜI DẪN` · nghỉ 0,75 s · `[measured]` · ghi chú gốc: *Chuyển cảnh, tả*) -> `voice/locked-2026-12-27/NGUOI_DAN/T112.01_NGUOI_DAN_8b7d6da79b8e.wav`
