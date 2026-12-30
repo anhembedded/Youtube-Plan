@@ -51,6 +51,56 @@ class TestLoudnessFilter(unittest.TestCase):
                 got = FfmpegSoundMixer._measure_loudnorm("ffmpeg", Path("raw.wav"), Loudness(-14.0, -1.5))
                 self.assertEqual(got is not None, expected_ok)
 
+    def test_fast_ebur128_measurement_and_linear_gain_filter(self):
+        from unittest import mock
+        from vidkit.core import Loudness
+        eb_out = "Summary:\n  Integrated loudness:\n    I:         -18.4 LUFS\n"
+        cases = (
+            (0, eb_out, -18.4),
+            (0, "Summary:\n    I: -70.0 LUFS", None),
+            (0, "Summary:\n    I: -. LUFS", None),
+            (0, "Summary:\n    I: 1.2.3 LUFS", None),
+            (0, "no summary", None),
+            (1, eb_out, None),
+        )
+        for rc, stderr, expected in cases:
+            with mock.patch("subprocess.run", return_value=mock.Mock(returncode=rc, stderr=stderr)):
+                self.assertEqual(FfmpegSoundMixer._measure_ebur128("ffmpeg", Path("raw.wav")), expected)
+        flt = FfmpegSoundMixer._linear_gain_filter(Loudness(-14.0, -1.5), -18.4, 48000)
+        self.assertEqual(
+            flt,
+            "volume=4.400dB,aresample=192000,alimiter=limit=0.8414:level=disabled:attack=5:release=50:latency=true,aresample=48000",
+        )
+        warns = []
+        capped = FfmpegSoundMixer._linear_gain_filter(Loudness(-14.0, -1.5), -60.0, 48000, warns.append)
+        self.assertTrue(capped.startswith("volume=24.000dB,"))
+        self.assertEqual(len(warns), 1)
+
+    def test_normalize_wav_fallbacks_and_on_warn(self):
+        from unittest import mock
+        from vidkit.core import Loudness
+        loud = Loudness(-14.0, -1.5)
+        valid_ln = {"input_i": "-18.2", "input_tp": "-1.0", "input_lra": "4.5", "input_thresh": "-28.0", "target_offset": "0.2"}
+        # Case A: ebur128 fails -> 2-pass loudnorm fallback (no warning)
+        warns_a = []
+        with mock.patch.object(FfmpegSoundMixer, "_measure_ebur128", return_value=None), \
+             mock.patch.object(FfmpegSoundMixer, "_measure_loudnorm", return_value=valid_ln), \
+             mock.patch("subprocess.run", return_value=mock.Mock(returncode=0, stderr="")) as mrun:
+            FfmpegSoundMixer.normalize_wav("ffmpeg", Path("raw.wav"), Path("out.wav"), loud, 48000, warns_a.append)
+            af = mrun.call_args.args[0][mrun.call_args.args[0].index("-af") + 1]
+            self.assertIn("linear=true", af)
+            self.assertEqual(warns_a, [])
+        # Case B: both fail -> 1-pass loudnorm fallback + warning
+        warns_b = []
+        with mock.patch.object(FfmpegSoundMixer, "_measure_ebur128", return_value=None), \
+             mock.patch.object(FfmpegSoundMixer, "_measure_loudnorm", return_value=None), \
+             mock.patch("subprocess.run", return_value=mock.Mock(returncode=0, stderr="")) as mrun:
+            FfmpegSoundMixer.normalize_wav("ffmpeg", Path("raw.wav"), Path("out.wav"), loud, 48000, warns_b.append)
+            af = mrun.call_args.args[0][mrun.call_args.args[0].index("-af") + 1]
+            self.assertIn("loudnorm=I=-14", af)
+            self.assertNotIn("linear=true", af)
+            self.assertEqual(len(warns_b), 1)
+
 
 class TestClipAndSpeed(unittest.TestCase):
     def graph(self, cue):

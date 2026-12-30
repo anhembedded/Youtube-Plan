@@ -282,3 +282,9 @@ Thêm `--background-fill blur-fill`, `--background-fill opencv-inpaint` hoặc `
 - `vidkit` dùng `rich>=13.7` (dependency chính) qua `RichConsoleReporter` khi chạy trên TTY có màu: hiển thị `[HH:MM:SS +mm:ss]`, màu theo mức (`INFO`, `WARNING`, `ERROR`, `phase`), và thanh tiến độ/spinner trực tiếp cho `audio mix` (`ffmpeg -progress pipe:1`) và render frame.
 - Khi output không phải TTY hoặc có biến `NO_COLOR`, `make_reporter()` tự fallback về `ConsoleReporter` thuần vẫn có timestamp `[HH:MM:SS +mm:ss]`. Đặt `FORCE_COLOR=1` để ép bật màu Rich kể cả khi output bị pipe/chạy nền (`NO_COLOR` luôn ưu tiên hơn).
 - Với `--json`, stdout vẫn giữ JSON sạch schema 1; `messages[]` bổ sung `ts` và `elapsed_s`, còn bản gương text kèm timestamp ghi ra stderr.
+
+### Backend mix audio nhanh (`EPIC-059`)
+
+- Mặc định (`VIDKIT_MIXER=auto`), `vidkit` chọn `StemAccumulatorMixer` khi có `numpy`: giải mã từng cue song song, cộng vào 3 stem thô `.f32` theo chunk `300 s` (`~345 MB` RAM đệm tối đa), rồi chỉ gọi FFmpeg **một lần cuối** trên tối đa 3 file stem cho `sidechaincompress` + chuẩn hóa `ebur128` (`peak=none`) + gain tuyến tính tĩnh + `alimiter` oversample `4×` (`latency=true`, fallback `loudnorm` khi gần im lặng).
+- Đặt `VIDKIT_MIXER=ffmpeg` để ép dùng `FfmpegSoundMixer` truyền thống (hoặc tự fallback khi thiếu `numpy`).
+- Cache mix (`*_mix.wav.sha256`) tính thêm `(backend, mixer_version, rate)` để đổi backend không bị dùng nhầm cache cũ.

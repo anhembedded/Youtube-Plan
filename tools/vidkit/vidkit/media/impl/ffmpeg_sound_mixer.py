@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import math
 import os
 import re
 import shutil
@@ -19,7 +20,8 @@ __all__ = ["FfmpegSoundMixer", "parse_out_time_us"]
 
 class FfmpegSoundMixer(SoundMixer):
     """One input per cue, each delayed to its start and set to its gain, summed without normalising (so a cue keeps the level it was given), padded with
-    silence and cut to the length asked for (with a `Loudness`, normalized with two-pass linear `loudnorm` via a float intermediate WAV); written as 48 kHz stereo PCM.
+    silence and cut to the length asked for (with a `Loudness`, normalized with native-rate `ebur128` + static linear gain + 4x-oversampled `alimiter`
+    via a float intermediate WAV, falling back to `loudnorm` on near-silence); written as 48 kHz stereo PCM.
 
     >>> cmd = FfmpegSoundMixer.command("ffmpeg", [SoundCue(Path("a.wav"), 1.0, -6.0)], 3.0, Path("o.wav"))
     >>> (cmd[0], "adelay=1000|1000" in cmd[cmd.index("-filter_complex") + 1])
@@ -131,10 +133,13 @@ class FfmpegSoundMixer(SoundMixer):
             i_idxs = [i + 1 for i in range(len(head) - 1) if head[i] == "-i" and not head[i + 1].startswith("anullsrc=")]
             resolved = [Path(head[i]).resolve() for i in i_idxs]
             if resolved:
-                common = Path(os.path.commonpath([str(p.parent) for p in resolved]))
-                for j, rp in zip(i_idxs, resolved):
-                    head[j] = Path(os.path.relpath(rp, common)).as_posix()
-                cwd = str(common)
+                try:
+                    common = Path(os.path.commonpath([str(p.parent) for p in resolved]))
+                    for j, rp in zip(i_idxs, resolved):
+                        head[j] = Path(os.path.relpath(rp, common)).as_posix()
+                    cwd = str(common)
+                except ValueError:
+                    cwd = None  # multi-drive paths on Windows (e.g. C: vs D:) keep absolute paths
             tail = list(cmd[idx + 2:])
             if tail:
                 tail[-1] = out.resolve().as_posix()
@@ -146,6 +151,62 @@ class FfmpegSoundMixer(SoundMixer):
         finally:
             if script is not None:
                 script.unlink(missing_ok=True)
+
+    @staticmethod
+    def _measure_ebur128(exe: str, wav: Path) -> float | None:
+        """Fast native-rate integrated loudness measurement via `ebur128` (`peak=none` avoids wasted 4x oversampling)."""
+        r = subprocess.run([exe, "-y", "-hide_banner", "-i", wav.as_posix(), "-af", "ebur128=framelog=quiet:peak=none", "-f", "null", "-"],
+                           capture_output=True, text=True, encoding="utf-8", errors="replace")
+        if r.returncode != 0:
+            return None
+        tail = r.stderr.split("Summary:")[-1] if "Summary:" in r.stderr else ""
+        m = re.search(r"I:\s*(-?\d+(?:\.\d+)?)\s*LUFS", tail)
+        if not m:
+            return None
+        try:
+            val = float(m.group(1))
+        except ValueError:
+            return None
+        if not math.isfinite(val) or val <= -69.5:
+            return None
+        return val
+
+    @staticmethod
+    def _linear_gain_filter(loudness: Loudness, measured_i: float, rate: int = 48000,
+                            on_warn: Callable[[str], None] | None = None) -> str:
+        """Static linear gain + 4x-oversampled true-peak `alimiter` with latency compensation."""
+        gain_db = loudness.lufs - measured_i
+        if gain_db > 24.0:
+            if on_warn is not None:
+                on_warn(f"linear loudness gain {gain_db:+.1f} dB exceeds +24 dB cap; clamping to +24.0 dB")
+            gain_db = 24.0
+        elif gain_db < -40.0:
+            gain_db = -40.0
+        ceiling_db = min(loudness.true_peak_db, -1.5)
+        limit = min(1.0, max(0.0625, 10.0 ** (ceiling_db / 20.0)))
+        return (f"volume={gain_db:.3f}dB,aresample={rate * 4},"
+                f"alimiter=limit={limit:.4f}:level=disabled:attack=5:release=50:latency=true,"
+                f"aresample={rate}")
+
+    @classmethod
+    def normalize_wav(cls, exe: str, raw_p: Path, out_p: Path, loudness: Loudness, rate: int,
+                      on_warn: Callable[[str], None] | None = None) -> Path:
+        """Normalize float intermediate WAV `raw_p` to `out_p` (ebur128 + linear gain + oversampled limiter; loudnorm fallback)."""
+        measured_i = cls._measure_ebur128(exe, raw_p)
+        if measured_i is not None:
+            af = cls._linear_gain_filter(loudness, measured_i, rate, on_warn)
+        else:
+            measured = cls._measure_loudnorm(exe, raw_p, loudness)
+            if measured is None and on_warn is not None:
+                on_warn("loudness pass 1 returned no measurement; falling back to 1-pass dynamic loudnorm")
+            af = cls._loudnorm_filter(loudness, rate, measured)
+        run2 = subprocess.run([exe, "-y", "-loglevel", "error", "-i", raw_p.as_posix(),
+                               "-af", af, "-c:a", "pcm_s16le", out_p.as_posix()],
+                              capture_output=True, text=True, encoding="utf-8", errors="replace")
+        if run2.returncode != 0:
+            out_p.unlink(missing_ok=True)
+            raise MediaError("ffmpeg could not normalize the mix: " + run2.stderr.strip(), file=str(out_p))
+        return out_p
 
     @staticmethod
     def _measure_loudnorm(exe: str, wav: Path, loudness: Loudness) -> dict | None:
@@ -169,7 +230,8 @@ class FfmpegSoundMixer(SoundMixer):
 
     def mix_with_progress(self, cues: Sequence[SoundCue], seconds: float, out: Path,
                           loudness: Loudness | None = None,
-                          on_progress: Callable[[float, float, str], None] | None = None) -> Path:
+                          on_progress: Callable[[float, float, str], None] | None = None,
+                          on_warn: Callable[[str], None] | None = None) -> Path:
         exe = shutil.which(self.executable)
         if exe is None:
             raise ToolNotFound("ffmpeg was not found on PATH", fix="install ffmpeg and make sure `ffmpeg` runs in a terminal")
@@ -180,23 +242,19 @@ class FfmpegSoundMixer(SoundMixer):
                 out_p.unlink(missing_ok=True)
                 raise MediaError("ffmpeg could not mix the sounds: " + run.stderr.strip(), file=str(out_p), fix="check that every sound file exists and opens")
             return out_p
-        # Two-pass linear loudnorm via a 32-bit float intermediate WAV so peaks > 0 dBFS never hard-clip before attenuation.
+        # Fast two-pass linear normalization at native sample rate (ebur128 + static gain + alimiter)
+        # via a 32-bit float intermediate WAV so peaks > 0 dBFS never hard-clip before attenuation.
+        # Falls back to loudnorm if ebur128 returns no usable measurement (e.g. near-silence).
         raw_p = out_p.with_suffix(".raw_sum.wav")
         try:
             run = self._run_cmd(self.command(exe, cues, seconds, raw_p, self._rate, None, codec="pcm_f32le"), raw_p, seconds, on_progress)
             if run.returncode != 0:
                 raise MediaError("ffmpeg could not mix the sounds: " + run.stderr.strip(), file=str(out_p), fix="check that every sound file exists and opens")
-            measured = self._measure_loudnorm(exe, raw_p, loudness)
-            ln = self._loudnorm_filter(loudness, self._rate, measured)
-            run2 = subprocess.run([exe, "-y", "-loglevel", "error", "-i", raw_p.as_posix(), "-af", ln, "-c:a", "pcm_s16le", out_p.as_posix()],
-                                  capture_output=True, text=True, encoding="utf-8", errors="replace")
-            if run2.returncode != 0:
-                out_p.unlink(missing_ok=True)
-                raise MediaError("ffmpeg could not normalize the mix: " + run2.stderr.strip(), file=str(out_p))
-            return out_p
+            return self.normalize_wav(exe, raw_p, out_p, loudness, self._rate, on_warn)
         finally:
             raw_p.unlink(missing_ok=True)
 
     def mix(self, cues: Sequence[SoundCue], seconds: float, out: Path, loudness: Loudness | None = None, reporter: Reporter | None = None) -> Path:
         on_progress = (lambda d, t, info: reporter.progress("audio mix", d, t, info)) if reporter is not None else None
-        return self.mix_with_progress(cues, seconds, out, loudness, on_progress)
+        on_warn = reporter.warn if reporter is not None else None
+        return self.mix_with_progress(cues, seconds, out, loudness, on_progress, on_warn)
