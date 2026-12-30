@@ -750,7 +750,7 @@ Huyền nhếch môi nhìn Lưu cắm cúi học.
 
 **`T048.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T048.901_NGUOI_DAN_17252a2e01e4.wav`
 ```text
-Lưu sững lại, cúi xuống ôm sách. Hắn rút vào phòng, khép cửa.
+Lưu sững lại, cúi xuống ôm sách. Anh rút vào phòng, khép cửa.
 ```
 
 **`T049`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú gốc: *Trầm*) -> `voice/locked-2026-12-27/NGUOI_DAN/T049_NGUOI_DAN_7deb9c0ce850.wav`
@@ -785,7 +785,7 @@ Lá thư không đề tên người gửi, cũng chẳng ghi người nhận. Ch
 
 **`T052.01.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T052.01.901_NGUOI_DAN_7ca22c95ce6f.wav`
 ```text
-Sau cánh cửa, bóng Lưu ôm sách dừng lại. Hắn nhíu mày, lắng nghe phản ứng của Huyền.
+Sau cánh cửa, bóng Lưu ôm sách dừng lại. Anh nhíu mày, lắng nghe phản ứng của Huyền.
 ```
 
 **`T053`** (`HUYỀN` · nghỉ 0,65 s · `[wryly]` · ghi chú gốc: *Nhỏ, tự ái*) -> `voice/locked-2026-12-27/HUYEN/T053_HUYEN_ff54a2b31504.wav`
@@ -1265,17 +1265,17 @@ Huyền thở dài… Cô rón rén xuống giường, xỏ dép, lần mò xu�
 
 **`T112.902`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[low tone]` · ghi chú gốc: *Chuyển cảnh văn học*) -> `voice/locked-2026-12-27/NGUOI_DAN/T112.902_NGUOI_DAN_69c45b47b2d0.wav`
 ```text
-[low tone] Đêm xuống. Trăng đổ qua sân gạch. Phòng học chỉ còn mùi sách cũ và tiếng côn trùng ngoài cửa sổ.
+Đêm xuống. Trăng đổ qua sân gạch. Phòng học chỉ còn mùi sách cũ và tiếng côn trùng ngoài cửa sổ.
 ```
 
 **`T113`** (`HUYỀN` · nghỉ 0,45 s · `[guarded]` · ghi chú gốc: *Lạnh, hơi châm chọc*) -> `voice/locked-2026-12-27/HUYEN/T113_HUYEN_2debfc0296de.wav`
 ```text
-[guarded] Anh đứng đấy làm gì? Lại định xem em có làm điều gì hư hỏng không à?
+[guarded slight] Anh đứng đấy làm gì? Lại định xem em có làm điều gì hư hỏng không à?
 ```
 
 **`T114`** (`LƯU` · nghỉ 0,55 s · `[quietly]` · ghi chú gốc: *Ngập ngừng, mệt mỏi*) -> `voice/locked-2026-12-27/LUU/T114_LUU_ade250640991.wav`
 ```text
-[quietly] Anh không ngủ được. Trên gác ồn quá.
+Anh không ngủ được. Trên gác ồn quá.
 ```
 
 **`T115`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú gốc: *Trầm, chậm*) -> `voice/locked-2026-12-27/NGUOI_DAN/T115_NGUOI_DAN_0b3835e1ce82.wav`
@@ -1290,7 +1290,7 @@ Hai người cùng không ngủ được, lại gặp nhau trong phòng học. N
 
 **`T117`** (`LƯU` · nghỉ 0,75 s · `[quietly] → [softly]` · ghi chú gốc: *Trầm, nghẹn nhẹ, nhìn thẳng*) -> `voice/locked-2026-12-27/LUU/T117_LUU_9ed1bd6b0ab4.wav`
 ```text
-[quietly] Anh không dám nhận lòng mình hoàn toàn cao thượng. Anh có ghen, có ích kỷ, có muốn giữ em cho riêng mình. [softly] Nhưng thương một người đâu có nghĩa là được quyền sở hữu người ấy. Điều đó… anh hiểu hơi muộn.
+Anh không dám nhận lòng mình hoàn toàn cao thượng. Anh có ghen, có ích kỷ, có muốn giữ em cho riêng mình. [softly] Nhưng thương một người đâu có nghĩa là được quyền sở hữu người ấy. Điều đó… anh hiểu hơi muộn.
 ```
 
 **`T118`** (`HUYỀN` · nghỉ 0,55 s · `[guarded]` · ghi chú gốc: *Cười nhạt, sắc*) -> `voice/locked-2026-12-27/HUYEN/T118_HUYEN_4f4f2fed2ffc.wav`
@@ -1315,7 +1315,7 @@ Hai người cùng không ngủ được, lại gặp nhau trong phòng học. N
 
 **`T122`** (`LƯU` · nghỉ 0,65 s · `[gentle, close]` · ghi chú gốc: *Nhỏ, hổ thẹn*) -> `voice/locked-2026-12-27/LUU/T122_LUU_3f24ad275217.wav`
 ```text
-[gentle, close] Anh biết… Bây giờ thì biết. Anh xin lỗi em.
+[gentle] Anh biết… Bây giờ thì biết. Anh xin lỗi em.
 ```
 
 **`T123`** (`HUYỀN` · nghỉ 0,55 s · `[guarded]` · ghi chú gốc: *Ngừng một nhịp, hỏi khẽ*) -> `voice/locked-2026-12-27/HUYEN/T123_HUYEN_b64b843ff13f.wav`
@@ -1325,7 +1325,7 @@ Hai người cùng không ngủ được, lại gặp nhau trong phòng học. N
 
 **`T124`** (`LƯU` · nghỉ 0,65 s · `[gentle, close]` · ghi chú gốc: *Chậm, vụng về*) -> `voice/locked-2026-12-27/LUU/T124_LUU_98cb7fe2c261.wav`
 ```text
-[gentle, close] Anh không dám nói mình sẽ chẳng bao giờ khó chịu… Nhưng anh sẽ cố đừng lấy cái khó chịu của mình mà bắt em phải đổi khác.
+[gentle] Anh không dám nói mình sẽ chẳng bao giờ khó chịu… Nhưng anh sẽ cố đừng lấy cái khó chịu của mình mà bắt em phải đổi khác.
 ```
 
 **`T124.01`** (`HUYỀN` · nghỉ 0,65 s · `[gentle, close]` · ghi chú gốc: *Nửa đùa, nửa thật, dịu giọng*) -> `voice/locked-2026-12-27/HUYEN/T124.01_HUYEN_66262720e57d.wav`
@@ -1370,12 +1370,12 @@ Hai người cùng không ngủ được, lại gặp nhau trong phòng học. N
 
 **`T129`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[low tone] → [softly] → [quietly]` · ghi chú gốc: *Chậm, fade* · **cần regen WAV sau sửa `2026-12-29`**) -> `voice/locked-2026-12-27/NGUOI_DAN/T129_NGUOI_DAN_02d0e6b9c0c7.wav`
 ```text
-[low tone] Họ không còn nói gì nữa. Chỉ có nhịp thở của cả hai dần không còn đều. Ngoài sân, trăng vẫn sáng. Tà áo mỏng bay nhẹ rồi yên. Trong phòng học, bóng hai người trên vách chậm rãi nhập làm một. [softly] Rồi trong cuốn nhật ký Huyền trao cho tôi, cô bỏ trống nửa trang cho đêm ấy. Nửa trang trắng… không một chữ. [quietly] Có những đêm, chữ nghĩa đứng ngoài cửa như người thừa. Cô chỉ để lại nửa trang trắng, như một ký ức cô chỉ muốn giữ cho riêng mình.
+[tender] Họ không còn nói gì nữa. Chỉ có nhịp thở của cả hai dần không còn đều. Ngoài sân, trăng vẫn sáng. Tà áo mỏng bay nhẹ rồi yên. Trong phòng học, bóng hai người trên vách chậm rãi nhập làm một. [softly] Rồi trong cuốn nhật ký Huyền trao cho tôi, cô bỏ trống nửa trang cho đêm ấy. Nửa trang trắng… không một chữ. [quietly] Có những đêm, chữ nghĩa đứng ngoài cửa như người thừa. Cô chỉ để lại nửa trang trắng, như một ký ức cô chỉ muốn giữ cho riêng mình.
 ```
 
 **`T129.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T129.901_NGUOI_DAN_69d8aaa551f5.wav`
 ```text
-Sáng hôm sau, Huyền ôm bụng dưới, mặt tái đi. Ngoài cửa, Lưu đứng đó. Hắn không dám bước vào.
+Sáng hôm sau, Huyền ôm bụng dưới, mặt tái đi. Ngoài cửa, Lưu đứng đó. Anh không dám bước vào.
 ```
 
 **`T130`** (`NGƯỜI DẪN` · nghỉ 0,75 s · `[quietly] → [thoughtful] → [curious]` · ghi chú gốc: *Trầm, hậu quả*) -> `voice/locked-2026-12-27/NGUOI_DAN/T130_NGUOI_DAN_b99c2a85ba83.wav`
@@ -1395,7 +1395,7 @@ Huyền cũng vậy. Cô không sợ đêm qua bằng sợ sáng nay phải đ�
 
 **`T132.01`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[urgent]` · ghi chú gốc: *Hook, kịch tính*) -> `voice/locked-2026-12-27/NGUOI_DAN/T132.01_NGUOI_DAN_d7babff15de6.wav`
 ```text
-[urgent] Đúng lúc Huyền còn chưa biết phải nhìn Lưu thế nào sáng nay, ngoài cổng bỗng có tiếng xe kéo phanh lại. Tiếng guốc mẹ Huyền từ quê trở về, gấp gáp qua sân gạch.
+Đúng lúc Huyền còn chưa biết phải nhìn Lưu thế nào sáng nay, ngoài cổng bỗng có tiếng xe kéo phanh lại. Tiếng guốc mẹ Huyền từ quê trở về, gấp gáp qua sân gạch.
 ```
 
 **`T132.02`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[flatly]` · ghi chú gốc: *Hook, tin dữ*) -> `voice/locked-2026-12-27/NGUOI_DAN/T132.02_NGUOI_DAN_2dd36fc6c39c.wav`
@@ -1565,7 +1565,7 @@ Huyền cố yên tâm trông cậy nơi Lưu. Cô không biết lời trấn an
 
 **`T147.01.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T147.01.901_NGUOI_DAN_afe854c86427.wav`
 ```text
-[low tone] Đêm ấy Lưu ngồi một mình. Thư Nam Kỳ vẫn chưa đến. Sách mở trước mặt mà không đọc nổi một chữ… hắn ôm đầu.
+[low tone] Đêm ấy Lưu ngồi một mình. Thư Nam Kỳ vẫn chưa đến. Sách mở trước mặt mà không đọc nổi một chữ… anh ôm đầu.
 ```
 
 **`T147.01`** (`NGƯỜI DẪN` · nghỉ 0,75 s · `[quietly]` · ghi chú gốc: *Tâm lý Lưu*) -> `voice/locked-2026-12-27/NGUOI_DAN/T147.01_NGUOI_DAN_7e3b9759e48b.wav`

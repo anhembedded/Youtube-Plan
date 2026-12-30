@@ -393,7 +393,7 @@
 - **T048 · HUYỀN · [Kiêu, đáp trả] · nghỉ 0,45 s**
   > Người ta nói quen rồi anh. Anh ở nhà em, hay anh định làm cha thứ hai của em?
 - **T048.901 · NGƯỜI DẪN · [CH-9 tả cảnh] · nghỉ 0,65 s**
-  > Lưu sững lại, cúi xuống ôm sách. Hắn rút vào phòng, khép cửa.
+  > Lưu sững lại, cúi xuống ôm sách. Anh rút vào phòng, khép cửa.
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Lưu sững lại, cúi xuống cuốn sách, không đáp. Huyền đi qua, tà áo màu lướt qua hành lang. Cửa phòng học khép khẽ | AMB: room tone hành lang, đồng hồ quả lắc | FOLEY: guốc Huyền xa dần, then cửa khép]
 
@@ -413,7 +413,7 @@
 - **T052.01 · NGƯỜI DẪN · [Sắc lạnh, gợi tò mò] · nghỉ 0,65 s**
   > Người viết khuyên đừng thề nguyền, bởi lòng người dễ đổi thay khi dục vọng nổi lên. Lời lẽ nghe như đang dạy đời. Nhưng điều lạ nhất là: người viết dường như biết rất rõ mình muốn cảnh cáo ai.
 - **T052.01.901 · NGƯỜI DẪN · [CH-9 tả cảnh] · nghỉ 0,65 s**
-  > Sau cánh cửa, bóng Lưu ôm sách dừng lại. Hắn nhíu mày, lắng nghe phản ứng của Huyền.
+  > Sau cánh cửa, bóng Lưu ôm sách dừng lại. Anh nhíu mày, lắng nghe phản ứng của Huyền.
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 4 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Cận lá thư đánh máy trong tay Huyền, gương phản chiếu khuôn mặt cô đang nhíu mày. Ngoài hành lang, bóng Lưu ôm sách đi qua rồi dừng lại rất khẽ sau cửa | AMB: room tone buổi trưa, ve kêu | FOLEY: giấy thư run nhẹ, bước chân ngoài hành lang dừng lại]
 
@@ -717,7 +717,7 @@
 - **T129 · NGƯỜI DẪN · [Chậm, fade] · nghỉ 0,85 s**
   > Họ không còn nói gì nữa. Chỉ có nhịp thở của cả hai dần không còn đều. Ngoài sân, trăng vẫn sáng. Tà áo mỏng bay nhẹ rồi yên. Trong phòng học, bóng hai người trên vách chậm rãi nhập làm một. Rồi trong cuốn nhật ký Huyền trao cho tôi, cô bỏ trống nửa trang cho đêm ấy. Nửa trang trắng, không một chữ. Có những đêm, chữ nghĩa đứng ngoài cửa như người thừa. Cô chỉ để lại nửa trang trắng, như một ký ức cô chỉ muốn giữ cho riêng mình.
 - **T129.901 · NGƯỜI DẪN · [CH-9 tả cảnh] · nghỉ 0,65 s**
-  > Sáng hôm sau, Huyền ôm bụng dưới, mặt tái đi. Ngoài cửa, Lưu đứng đó. Hắn không dám bước vào.
+  > Sáng hôm sau, Huyền ôm bụng dưới, mặt tái đi. Ngoài cửa, Lưu đứng đó. Anh không dám bước vào.
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 6 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Sáng hôm sau, Huyền ngồi bên giường gác, áo xộc xệch, tay ôm bụng dưới, mặt tái, nhìn vệt nắng qua cửa sổ, Lưu đứng ngoài cửa không dám vào | AMB: room tone sáng, phố xa, chim sân | FOLEY: giường kêu, áo sột soạt, hơi thở run]
 
@@ -829,7 +829,7 @@
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 5 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Lưu đêm, ngồi một mình, thư Nam Kỳ chưa đến, sách mở không đọc, tay ôm đầu | AMB: mưa mái tôn, còi tàu xa | FOLEY: giấy thư cũ sột soạt, ghế dịch]
 
 - **T147.01.901 · NGƯỜI DẪN · [CH-9 tả cảnh] · nghỉ 0,65 s**
-  > Đêm ấy Lưu ngồi một mình. Thư Nam Kỳ vẫn chưa đến. Sách mở trước mặt mà không đọc nổi một chữ, hắn ôm đầu.
+  > Đêm ấy Lưu ngồi một mình. Thư Nam Kỳ vẫn chưa đến. Sách mở trước mặt mà không đọc nổi một chữ, anh ôm đầu.
 - **T147.01 · NGƯỜI DẪN · [Tâm lý Lưu] · nghỉ 0,75 s**
   > Huyền không biết Lưu đang ở đâu. Cô chỉ biết mỗi ngày trôi qua, áo cưới gần xong hơn, sính lễ đầy sân hơn, còn lời hứa của Lưu mỏng dần như sợi chỉ. Ban ngày cô tự nhủ còn hai tuần, còn thư Nam Kỳ, còn cách. Ban đêm, nghe tiếng họ hàng bàn chuyện cưới dưới nhà, cô nằm im, ruột gan nóng như lửa đốt, sợ nhất là sáng mai thức dậy vẫn không thấy anh.
 
