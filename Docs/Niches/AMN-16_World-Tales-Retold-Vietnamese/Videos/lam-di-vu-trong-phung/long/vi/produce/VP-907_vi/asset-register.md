@@ -752,3 +752,127 @@
 | `VF-3405` | T153.01 voice locked · `assets/voice/T153.01_NGUOI_DAN_847693545559.wav` | voice/locked-2026-12-27 owner-approved take (SC08 v2 normalized -18 LUFS, merge 5499dcf46) | In-house |
 | `VF-3406` | T153.02 voice locked · `assets/voice/T153.02_NGUOI_DAN_9241cc9b61a2.wav` | voice/locked-2026-12-27 owner-approved take (SC08 v2 normalized -18 LUFS, merge 5499dcf46) | In-house |
 | `VF-3407` | T153.03 voice locked · `assets/voice/T153.03_NGUOI_DAN_6f6e917c5058.wav` | voice/locked-2026-12-27 owner-approved take (SC08 v2 normalized -18 LUFS, merge 5499dcf46) | In-house |
+| `VA-2379` | reframe-dissolve duplicate of same take · `assets/img/SC05-KF06i.png` | QA P1-2 fix 2026-12-30: macro->wide / pull->macro reframe dissolve, same in-house take file, no new image | In-house |
+| `VA-2380` | reframe-dissolve duplicate of same take · `assets/img/SC05-KF06q.png` | QA P1-2 fix 2026-12-30: macro->wide / pull->macro reframe dissolve, same in-house take file, no new image | In-house |
+| `VA-2381` | reframe-dissolve duplicate of same take · `assets/img/SC06-KF03c.png` | QA P1-2 fix 2026-12-30: macro->wide / pull->macro reframe dissolve, same in-house take file, no new image | In-house |
+| `VA-2382` | reframe-dissolve duplicate of same take · `assets/img/SC06-KF05i.png` | QA P1-2 fix 2026-12-30: macro->wide / pull->macro reframe dissolve, same in-house take file, no new image | In-house |
+| `VA-2383` | reframe-dissolve duplicate of same take · `assets/img/SC06-KF06d.png` | QA P1-2 fix 2026-12-30: macro->wide / pull->macro reframe dissolve, same in-house take file, no new image | In-house |
+| `VA-2384` | reframe-dissolve duplicate of same take · `assets/img/SC06-KF08d-v2.png` | QA P1-2 fix 2026-12-30: macro->wide / pull->macro reframe dissolve, same in-house take file, no new image | In-house |
+| `VA-2385` | reframe-dissolve duplicate of same take · `assets/img/SC07-KF03b.png` | QA P1-2 fix 2026-12-30: macro->wide / pull->macro reframe dissolve, same in-house take file, no new image | In-house |
+| `VA-2386` | reframe-dissolve duplicate of same take · `assets/img/SC07-KF04f.png` | QA P1-2 fix 2026-12-30: macro->wide / pull->macro reframe dissolve, same in-house take file, no new image | In-house |
+| `VA-2387` | reframe-dissolve duplicate of same take · `assets/img/SC07-KF04k.png` | QA P1-2 fix 2026-12-30: macro->wide / pull->macro reframe dissolve, same in-house take file, no new image | In-house |
+| `VA-2388` | reframe-dissolve duplicate of same take · `assets/img/SC08-KF02c.png` | QA P1-2 fix 2026-12-30: macro->wide / pull->macro reframe dissolve, same in-house take file, no new image | In-house |
+| `VA-2389` | reframe-dissolve duplicate of same take · `assets/img/SC08-KF06d.png` | QA P1-2 fix 2026-12-30: macro->wide / pull->macro reframe dissolve, same in-house take file, no new image | In-house |
+| `VA-2390` | reframe-dissolve duplicate of same take · `assets/img/SC08-KF09a.png` | QA P1-2 fix 2026-12-30: macro->wide / pull->macro reframe dissolve, same in-house take file, no new image | In-house |
+| `VA-2391` | reframe-dissolve duplicate of same take · `assets/img/SC08-KF09a.png` | QA P1-2 fix 2026-12-30: macro->wide / pull->macro reframe dissolve, same in-house take file, no new image | In-house |
+| `VA-2392` | reframe-dissolve duplicate of same take · `assets/img/SC08-KF13b.png` | QA P1-2 fix 2026-12-30: macro->wide / pull->macro reframe dissolve, same in-house take file, no new image | In-house |
+
+| `VA-2393` | SC09-KF01a take · `assets/img/SC09-KF01a-v4.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2394` | SC09-KF01b take · `assets/img/SC09-KF01b.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2395` | SC09-KF01d take · `assets/img/SC09-KF01d-v3.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2396` | SC09-KF01f take · `assets/img/SC09-KF01f-v3.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2397` | SC09-KF01g take · `assets/img/SC09-KF01g-v3.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2398` | SC09-KF01i take · `assets/img/SC09-KF01i-v4.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2399` | SC09-KF01j take · `assets/img/SC09-KF01j-v3.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2400` | SC09-KF01l take · `assets/img/SC09-KF01l-v3.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2401` | SC09-KF01m take · `assets/img/SC09-KF01m-v3.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2402` | SC09-KF01o take · `assets/img/SC09-KF01o-v4.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2403` | SC09-KF01q take · `assets/img/SC09-KF01q-v3.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2404` | SC09-KF01r take · `assets/img/SC09-KF01r.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2405` | SC09-KF01t take · `assets/img/SC09-KF01t.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2406` | SC09-KF01v take · `assets/img/SC09-KF01v.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2407` | SC09-KF01y take · `assets/img/SC09-KF01y-v4.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2408` | SC09-KF02a take · `assets/img/SC09-KF02a.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2409` | SC09-KF02b take · `assets/img/SC09-KF02b.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2410` | SC09-KF02d take · `assets/img/SC09-KF02d.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2411` | SC09-KF02e take · `assets/img/SC09-KF02e.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2412` | SC09-KF02g take · `assets/img/SC09-KF02g.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2413` | SC09-KF02i take · `assets/img/SC09-KF02i-v2.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2414` | SC09-KF02k take · `assets/img/SC09-KF02k.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2415` | SC09-KF03a take · `assets/img/SC09-KF03a.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2416` | SC09-KF03d take · `assets/img/SC09-KF03d.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2417` | SC09-KF03g take · `assets/img/SC09-KF03g.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2418` | SC09-KF03h take · `assets/img/SC09-KF03h.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2419` | SC09-KF04a take · `assets/img/SC09-KF04a.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2420` | SC09-KF04c take · `assets/img/SC09-KF04c.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2421` | SC09-KF04d take · `assets/img/SC09-KF04d.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2422` | SC09-KF04e take · `assets/img/SC09-KF04e.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2423` | SC09-KF04f take · `assets/img/SC09-KF04f.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2424` | SC09-KF04g take · `assets/img/SC09-KF04g.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2425` | SC09-KF04i take · `assets/img/SC09-KF04i.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2426` | SC09-KF05a take · `assets/img/SC09-KF05a.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2427` | SC09-KF05b take · `assets/img/SC09-KF05b.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2428` | SC09-KF05c take · `assets/img/SC09-KF05c-v2.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2429` | SC09-KF05d take · `assets/img/SC09-KF05d.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2430` | SC09-KF05e take · `assets/img/SC09-KF05e.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2431` | SC09-KF05f take · `assets/img/SC09-KF05f.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2432` | SC09-KF05h take · `assets/img/SC09-KF05h.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2433` | SC09-KF06a take · `assets/img/SC09-KF06a.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2434` | SC09-KF01a hero bg · `assets/img/SC09-KF01a-bg.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2435` | SC09-KF01a hero subject · `assets/img/SC09-KF01a-subject.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2436` | SC09-KF01a hero fg · `assets/img/SC09-KF01a-fg.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2437` | SC09-KF01p reframe-dissolve duplicate · `assets/img/SC09-KF01o-v4.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VA-2438` | SC09-KF01x reframe-dissolve duplicate · `assets/img/SC09-KF01v.png` | SC09 take 2026-12-29 / hero layer, in-house | In-house |
+| `VF-3408` | T153.902 voice locked · `assets/voice/T153.902_NGUOI_DAN_ba58da5098a1.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3409` | T154.901 voice locked · `assets/voice/T154.901_NGUOI_DAN_27131ff7599b.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3410` | T154 voice locked · `assets/voice/T154_NGUOI_DAN_b53651342b50.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3411` | T155 voice locked · `assets/voice/T155_NGUOI_DAN_10db22a67a41.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3412` | T156 voice locked · `assets/voice/T156_KIM_75c87a9bd90d.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3413` | T157 voice locked · `assets/voice/T157_HUYEN_b1ae6fe9ab26.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3414` | T158 voice locked · `assets/voice/T158_NGUOI_DAN_9ed57767cdc8.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3415` | T158.01 voice locked · `assets/voice/T158.01_NGUOI_DAN_0227c2b93f08.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3416` | T158.02 voice locked · `assets/voice/T158.02_NGUOI_DAN_1eaf44e36baa.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3417` | T158.03 voice locked · `assets/voice/T158.03_NGUOI_DAN_bf41b6224496.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3418` | T159 voice locked · `assets/voice/T159_KHACH_93ddf2802fb4.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3419` | T160 voice locked · `assets/voice/T160_CHA_HUYEN_8e5cba11e145.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3420` | T161 voice locked · `assets/voice/T161_NGUOI_DAN_48d010ea6c1f.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3421` | T161.01 voice locked · `assets/voice/T161.01_NGUOI_DAN_e1b45b44b013.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3422` | T171 voice locked · `assets/voice/T171_NGUOI_DAN_c06f987f1882.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3423` | T171.01 voice locked · `assets/voice/T171.01_NGUOI_DAN_7f41ca9c84af.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3424` | T172 voice locked · `assets/voice/T172_KIM_93b534867dcb.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3425` | T173 voice locked · `assets/voice/T173_HUYEN_45ccf099f94d.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3426` | T174 voice locked · `assets/voice/T174_KIM_4ee802ee3a2a.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3427` | T175 voice locked · `assets/voice/T175_HUYEN_aa1e7482ac2f.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3428` | T176 voice locked · `assets/voice/T176_KIM_adedc6b5753e.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3429` | T176.01 voice locked · `assets/voice/T176.01_NGUOI_DAN_0379a34d75cd.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3430` | T177 voice locked · `assets/voice/T177_NGUOI_DAN_bf076d30cb8d.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3431` | T177.01 voice locked · `assets/voice/T177.01_NGUOI_DAN_e23651f7f04f.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3432` | T177.02 voice locked · `assets/voice/T177.02_NGUOI_DAN_22f744bdd903.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3433` | T177.03 voice locked · `assets/voice/T177.03_NGUOI_DAN_aa746138109e.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3434` | T177.04 voice locked · `assets/voice/T177.04_NGUOI_DAN_49d277556b8a.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3435` | T177.05 voice locked · `assets/voice/T177.05_NGUOI_DAN_918e3cecd9ae.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3436` | T177.06 voice locked · `assets/voice/T177.06_NGUOI_DAN_d4344ad2fbf2.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3437` | T179.01 voice locked · `assets/voice/T179.01_NGUOI_DAN_b9645a6e0a95.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3438` | T179.02 voice locked · `assets/voice/T179.02_NGUOI_DAN_585e9550941c.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3439` | T179.03 voice locked · `assets/voice/T179.03_NGUOI_DAN_d4159ab200c7.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3440` | T179.04 voice locked · `assets/voice/T179.04_NGUOI_DAN_23b379c3648d.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3441` | T179.05 voice locked · `assets/voice/T179.05_NGUOI_DAN_f5164dcdced6.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3442` | T181.001 voice locked · `assets/voice/T181.001_NGUOI_DAN_57e44372e6df.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3443` | T181.01 voice locked · `assets/voice/T181.01_NGUOI_DAN_ce887677facd.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3444` | T181.02 voice locked · `assets/voice/T181.02_NGUOI_DAN_4036264fdd01.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3445` | T181.025 voice locked · `assets/voice/T181.025_NGUOI_DAN_ed14bbb71c56.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `VF-3446` | T181.03 voice locked · `assets/voice/T181.03_NGUOI_DAN_0450b0da4dc2.wav` | voice/locked-2026-12-27 SC09 v2 normalized -18 LUFS, pull merge fa89993a0 | In-house |
+| `BGM-43` | BGM-43_hanoi-1930-wedding-diegetic.mp3 · `assets/bgm/BGM-43_hanoi-1930-wedding-diegetic.mp3` | Docs/Resources/Audio in-house | In-house |
+| `SFX-90` | SFX-90_wedding-banquet-glasses-murmur.mp3 · `assets/sfx/SFX-90_wedding-banquet-glasses-murmur.mp3` | Docs/Resources/Audio in-house | In-house |
+| `SFX-114` | SFX-114_distant-wedding-firecrackers-1930.mp3 · `assets/sfx/SFX-114_distant-wedding-firecrackers-1930.mp3` | Docs/Resources/Audio in-house | In-house |
+| `SFX-101` | SFX-101_gold-ring-on-wood-table.mp3 · `assets/sfx/SFX-101_gold-ring-on-wood-table.mp3` | Docs/Resources/Audio in-house | In-house |
+| `SFX-148` | SFX-148_restrained-male-snore-night.mp3 · `assets/sfx/SFX-148_restrained-male-snore-night.mp3` | Docs/Resources/Audio in-house | In-house |
+| `VA-2439` | reframe-dissolve duplicate of same take · `assets/img/SC09-KF01b.png` | QA camera-cap fix SC09 2026-12-30, same in-house take | In-house |
+| `VA-2440` | reframe-dissolve duplicate of same take · `assets/img/SC09-KF01d-v3.png` | QA camera-cap fix SC09 2026-12-30, same in-house take | In-house |
+| `VA-2441` | reframe-dissolve duplicate of same take · `assets/img/SC09-KF01g-v3.png` | QA camera-cap fix SC09 2026-12-30, same in-house take | In-house |
+| `VA-2442` | reframe-dissolve duplicate of same take · `assets/img/SC09-KF01v.png` | QA camera-cap fix SC09 2026-12-30, same in-house take | In-house |
+| `VA-2443` | reframe-dissolve duplicate of same take · `assets/img/SC09-KF01y-v4.png` | QA camera-cap fix SC09 2026-12-30, same in-house take | In-house |
+| `VA-2444` | reframe-dissolve duplicate of same take · `assets/img/SC09-KF02e.png` | QA camera-cap fix SC09 2026-12-30, same in-house take | In-house |
+| `VA-2445` | reframe-dissolve duplicate of same take · `assets/img/SC09-KF02i-v2.png` | QA camera-cap fix SC09 2026-12-30, same in-house take | In-house |
+| `VA-2446` | reframe-dissolve duplicate of same take · `assets/img/SC09-KF03a.png` | QA camera-cap fix SC09 2026-12-30, same in-house take | In-house |
+| `VA-2447` | reframe-dissolve duplicate of same take · `assets/img/SC09-KF03a.png` | QA camera-cap fix SC09 2026-12-30, same in-house take | In-house |
+| `VA-2448` | reframe-dissolve duplicate of same take · `assets/img/SC09-KF03d.png` | QA camera-cap fix SC09 2026-12-30, same in-house take | In-house |
+| `VA-2449` | reframe-dissolve duplicate of same take · `assets/img/SC09-KF03d.png` | QA camera-cap fix SC09 2026-12-30, same in-house take | In-house |
+| `VA-2450` | reframe-dissolve duplicate of same take · `assets/img/SC09-KF03h.png` | QA camera-cap fix SC09 2026-12-30, same in-house take | In-house |
+| `VA-2451` | reframe-dissolve duplicate of same take · `assets/img/SC09-KF03h.png` | QA camera-cap fix SC09 2026-12-30, same in-house take | In-house |
+| `VA-2452` | reframe-dissolve duplicate of same take · `assets/img/SC09-KF04a.png` | QA camera-cap fix SC09 2026-12-30, same in-house take | In-house |
+| `VA-2453` | reframe-dissolve duplicate of same take · `assets/img/SC09-KF04g.png` | QA camera-cap fix SC09 2026-12-30, same in-house take | In-house |
+| `VA-2454` | reframe-dissolve duplicate of same take · `assets/img/SC09-KF04i.png` | QA camera-cap fix SC09 2026-12-30, same in-house take | In-house |
+| `VA-2455` | reframe-dissolve duplicate of same take · `assets/img/SC09-KF05d.png` | QA camera-cap fix SC09 2026-12-30, same in-house take | In-house |
+| `VA-2456` | reframe-dissolve duplicate of same take · `assets/img/SC09-KF05f.png` | QA camera-cap fix SC09 2026-12-30, same in-house take | In-house |
+| `VA-2457` | reframe-dissolve duplicate · `assets/img/SC09-KF02b.png` | SC09 KF02c macro->wide dissolve | In-house |
