@@ -722,7 +722,7 @@
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 6 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Sáng hôm sau, Huyền ngồi bên giường gác, áo xộc xệch, tay ôm bụng dưới, mặt tái, nhìn vệt nắng qua cửa sổ, Lưu đứng ngoài cửa không dám vào | AMB: room tone sáng, phố xa, chim sân | FOLEY: giường kêu, áo sột soạt, hơi thở run]
 
 - **T130 · NGƯỜI DẪN · [Trầm, hậu quả] · nghỉ 0,75 s**
-  > Sáng hôm sau, Huyền soi gương rất lâu. Vẫn gương mặt ấy, vẫn đôi mắt ấy, mà cô cứ thấy mình khác rồi. Đau một chút, sợ một chút, xấu hổ một chút, rồi lại tự hỏi: mình có hư không, hay mình chỉ vừa lớn lên theo cách không ai chịu dạy?
+  > Huyền soi gương rất lâu. Vẫn gương mặt ấy, vẫn đôi mắt ấy, mà cô cứ thấy mình khác rồi. Đau một chút, sợ một chút, xấu hổ một chút, rồi lại tự hỏi: mình có hư không, hay mình chỉ vừa lớn lên theo cách không ai chịu dạy?
 - **T131 · NGƯỜI DẪN · [Sắc, chốt] · nghỉ 0,85 s**
   > Tui nghĩ nhiều cô gái từng có buổi sáng như thế. Không hẳn hối hận, cũng chưa chắc hạnh phúc. Chỉ là nằm im nghe tim mình đập, vừa muốn người ấy nhắn một câu tử tế, vừa sợ nếu người ta quay lưng thì mình biết giấu mặt vào đâu.
 - **T132 · NGƯỜI DẪN · [Hook] · nghỉ 0,85 s**

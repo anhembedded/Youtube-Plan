@@ -6,7 +6,7 @@
   "narrator_tempo": 0.9,
   "total_clips_expected": 790,
   "total_clips_measured": 790,
-  "total_vo_seconds": 6396.561,
+  "total_vo_seconds": 6396.321,
   "total_vo_hhmmss": "01:46:21.92",
   "beat_totals_s": {
     "SC-01": 213.431,
@@ -275,7 +275,7 @@
     "T128": 32.4,
     "T129": 31.36,
     "T129.901": 7.28,
-    "T130": 16.48,
+    "T130": 16.24,
     "T131": 14.16,
     "T132": 12.72,
     "T132.01": 10.16,
@@ -823,5 +823,5 @@
     "T348.01": 8.826,
     "T348.02": 7.845
   },
-  "total_vo_mmss": "106:36.56"
+  "total_vo_mmss": "106:36.32"
 }

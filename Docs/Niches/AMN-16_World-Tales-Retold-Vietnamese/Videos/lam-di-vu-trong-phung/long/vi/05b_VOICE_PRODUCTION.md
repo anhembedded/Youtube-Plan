@@ -1380,7 +1380,7 @@ Sáng hôm sau, Huyền ôm bụng dưới, mặt tái đi. Ngoài cửa, Lưu �
 
 **`T130`** (`NGƯỜI DẪN` · nghỉ 0,75 s · `[quietly] → [thoughtful] → [curious]` · ghi chú gốc: *Trầm, hậu quả*) -> `voice/locked-2026-12-27/NGUOI_DAN/T130_NGUOI_DAN_b99c2a85ba83.wav`
 ```text
-[quietly] Sáng hôm sau, Huyền soi gương rất lâu. Vẫn gương mặt ấy, vẫn đôi mắt ấy, mà cô cứ thấy mình khác rồi. [thoughtful] Đau một chút, sợ một chút, xấu hổ một chút, rồi lại tự hỏi: [curious] mình có hư không, hay mình chỉ vừa lớn lên theo cách không ai chịu dạy?
+[quietly] Huyền soi gương rất lâu. Vẫn gương mặt ấy, vẫn đôi mắt ấy, mà cô cứ thấy mình khác rồi. [thoughtful] Đau một chút, sợ một chút, xấu hổ một chút, rồi lại tự hỏi: [curious] mình có hư không, hay mình chỉ vừa lớn lên theo cách không ai chịu dạy?
 ```
 
 **`T131`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[gentle, reflective]` · ghi chú gốc: *Sắc, chốt*) -> `voice/locked-2026-12-27/NGUOI_DAN/T131_NGUOI_DAN_8f13d407163f.wav`
