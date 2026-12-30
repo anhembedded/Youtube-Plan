@@ -310,7 +310,7 @@ Huyền ngồi xuống chiếc ghế trống. Tay cô rời bìa nhật ký rấ
 
 **`T016`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[warmly]` · ghi chú gốc: *Tả cảnh, chậm*) -> `voice/locked-2026-12-27/NGUOI_DAN/T016_NGUOI_DAN_05efc5181ab3.wav`
 ```text
-[warmly] Trang nhật ký mở ra một sân trường. Huyền mười sáu tuổi, áo dài trắng, tóc đen dài xõa xuống lưng, cặp sách ôm trước ngực như một tấm khiên.
+[warmly] Huyền mười sáu tuổi, áo dài trắng, tóc đen dài xõa xuống lưng, cặp sách ôm trước ngực như một tấm khiên.
 ```
 
 **`T017`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[conversational]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T017_NGUOI_DAN_1b26218927d1.wav`
@@ -353,9 +353,9 @@ Nhà ông phán có đèn điện sáng trưng, đồ gỗ Tây bóng loáng. Kh
 Ông là ông phán, viên chức người Việt làm giấy tờ cho sở Pháp, lương cao, đi đâu cũng chỉn chu từ cổ áo tới gót giày.
 ```
 
-**`T020.04`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[quietly]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T020.04_NGUOI_DAN_23fa26a3e653.wav`
+**`T020.04`** (`NGƯỜI DẪN` · nghỉ 0,65 s) -> `voice/locked-2026-12-27/NGUOI_DAN/T020.04_NGUOI_DAN_23fa26a3e653.wav`
 ```text
-[quietly] Huyền lớn lên trong ngôi nhà ấy. Ban ngày, cô học cách làm một đứa con gái ngoan. Tối về, cha mẹ đóng cửa buồng, còn cô nằm nghe tiếng đồng hồ quả lắc ngoài phòng khách. Không ai thấy có gì cần phải giải thích.
+Huyền lớn lên trong ngôi nhà ấy. Ban ngày, cô học cách làm một đứa con gái ngoan. Tối về, cha mẹ đóng cửa buồng, còn cô nằm nghe tiếng đồng hồ quả lắc ngoài phòng khách. Không ai thấy có gì cần phải giải thích.
 ```
 
 **`T020.05`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[thoughtful] → [dryly] → [quietly]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T020.05_NGUOI_DAN_8ecc90152812.wav`
@@ -428,9 +428,9 @@ Thời ấy, con gái học chữ thì ít, học ngoan thì nhiều.
 [dryly] Họ gọi tò mò là hư, gọi im lặng là ngoan.
 ```
 
-**`T024.07`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[quietly]` · ghi chú gốc: *Trầm, lạnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T024.07_NGUOI_DAN_e41cec5db332.wav`
+**`T024.07`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[wryly]` · ghi chú gốc: *Trầm, lạnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T024.07_NGUOI_DAN_e41cec5db332.wav`
 ```text
-[quietly] Sau cánh cửa buồng, khi đèn đã tắt, người lớn làm gì với nhau — câu ấy, Huyền phải tự đi tìm.
+[wryly] Sau cánh cửa buồng, khi đèn đã tắt, người lớn làm gì với nhau — câu ấy, Huyền phải tự đi tìm.
 ```
 
 **`T025`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[wryly]` · ghi chú gốc: *Thức tỉnh, công kích*) -> `voice/locked-2026-12-27/NGUOI_DAN/T025_NGUOI_DAN_8ccee11bbaa2.wav`
@@ -443,9 +443,9 @@ Thời ấy, con gái học chữ thì ít, học ngoan thì nhiều.
 [dryly] Vài tháng sau, Huyền lại làm một chuyện khiến cả nhà nổi sóng.
 ```
 
-**`T025.02`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[low, steady]` · ghi chú gốc: *Hook, nhấn*) -> `voice/locked-2026-12-27/NGUOI_DAN/T025.02_NGUOI_DAN_f73af86fdbd3.wav`
+**`T025.02`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[steady]` · ghi chú gốc: *Hook, nhấn*) -> `voice/locked-2026-12-27/NGUOI_DAN/T025.02_NGUOI_DAN_f73af86fdbd3.wav`
 ```text
-[low, steady] Lần này không phải bằng một câu hỏi… chỉ bằng một thứ rất nhỏ cô mặc trên người, nhỏ đến mức cha cô nhìn thấy là gọi thẳng con gái mình là đồ đĩ.
+[steady] Lần này không phải bằng một câu hỏi… chỉ bằng một thứ rất nhỏ cô mặc trên người, nhỏ đến mức cha cô nhìn thấy là gọi thẳng con gái mình là đồ đĩ.
 ```
 
 ### `SC-03` — Cái quần trắng · `T025.902–T035.03`

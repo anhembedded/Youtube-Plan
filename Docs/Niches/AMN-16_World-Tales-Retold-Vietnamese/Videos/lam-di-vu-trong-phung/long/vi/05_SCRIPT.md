@@ -133,7 +133,7 @@
 - **T012.902 · NGƯỜI DẪN · [Chuyển cảnh văn học] · nghỉ 0,85 s**
   > Trang giấy trắng mở ra. Tiếng hát qua vách xa dần. Thay vào đó là tiếng trống trường, tiếng ve, và nắng sớm trên sân gạch.
 - **T016 · NGƯỜI DẪN · [Tả cảnh, chậm] · nghỉ 0,65 s**
-  > Trang nhật ký mở ra một sân trường. Huyền mười sáu tuổi, áo dài trắng, tóc đen dài xõa xuống lưng, cặp sách ôm trước ngực như một tấm khiên.
+  > Huyền mười sáu tuổi, áo dài trắng, tóc đen dài xõa xuống lưng, cặp sách ôm trước ngực như một tấm khiên.
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 4 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Lớp học Hà Nội những năm 1930, áo dài trắng, bàn gỗ, cửa sổ mở ra sân trường. Huyền ngẩng lên nhìn bảng; ở bàn sau, Quý và người kể còn trẻ vội cúi xuống vở. Cận bài thơ tám khổ viết dở, nhiều chữ bị gạch sửa | AMB: room tone lớp học, ve kêu ngoài sân, học trò rì rào | FOLEY: bút viết trên giấy, trang vở lật vội, thước kẻ chạm bàn]
 
