@@ -1,7 +1,9 @@
 """Mixes sound cues with ffmpeg."""
 from __future__ import annotations
 
+import json
 import os
+import re
 import shutil
 import subprocess
 from collections.abc import Callable, Sequence
@@ -17,7 +19,7 @@ __all__ = ["FfmpegSoundMixer", "parse_out_time_us"]
 
 class FfmpegSoundMixer(SoundMixer):
     """One input per cue, each delayed to its start and set to its gain, summed without normalising (so a cue keeps the level it was given), padded with
-    silence and cut to the length asked for (with a `Loudness`, then set to its level by one `loudnorm` pass); written as 48 kHz stereo PCM.
+    silence and cut to the length asked for (with a `Loudness`, normalized with two-pass linear `loudnorm` via a float intermediate WAV); written as 48 kHz stereo PCM.
 
     >>> cmd = FfmpegSoundMixer.command("ffmpeg", [SoundCue(Path("a.wav"), 1.0, -6.0)], 3.0, Path("o.wav"))
     >>> (cmd[0], "adelay=1000|1000" in cmd[cmd.index("-filter_complex") + 1])
@@ -59,7 +61,7 @@ class FfmpegSoundMixer(SoundMixer):
         return parts
 
     @staticmethod
-    def _loudnorm_chain(loudness: Loudness, rate: int, measured: dict | None = None) -> str:
+    def _loudnorm_filter(loudness: Loudness, rate: int, measured: dict | None = None) -> str:
         ceiling_db = min(loudness.true_peak_db, -1.5)
         limit = 10.0 ** (ceiling_db / 20.0)
         ln = f"loudnorm=I={loudness.lufs:g}:TP={ceiling_db:g}:LRA=11"
@@ -68,10 +70,14 @@ class FfmpegSoundMixer(SoundMixer):
                    f":measured_LRA={measured['input_lra']}:measured_thresh={measured['input_thresh']}"
                    f":offset={measured['target_offset']}:linear=true")
         # Run alimiter before downsampling (192 kHz oversampled) to cap inter-sample true peak.
-        return f"[x]{ln},alimiter=limit={limit:.4f}:level=disabled,aresample={rate}[m]"
+        return f"{ln},alimiter=limit={limit:.4f}:level=disabled,aresample={rate}"
 
     @staticmethod
-    def command(exe: str, cues: Sequence[SoundCue], seconds: float, out: Path, rate: int = 48000, loudness: Loudness | None = None, include_voice: bool = True, sidechain: tuple[float, float, int, int] = (0.03, 3.0, 25, 400), measured: dict | None = None) -> list[str]:
+    def _loudnorm_chain(loudness: Loudness, rate: int, measured: dict | None = None) -> str:
+        return f"[x]{FfmpegSoundMixer._loudnorm_filter(loudness, rate, measured)}[m]"
+
+    @staticmethod
+    def command(exe: str, cues: Sequence[SoundCue], seconds: float, out: Path, rate: int = 48000, loudness: Loudness | None = None, include_voice: bool = True, sidechain: tuple[float, float, int, int] = (0.03, 3.0, 25, 400), measured: dict | None = None, codec: str = "pcm_s16le") -> list[str]:
         """The ffmpeg argument list (pure; paths are written with `/`)."""
         voice_ks = [k for k, c in enumerate(cues, 1) if c.kind == "voice"]
         bgm_ks = [k for k, c in enumerate(cues, 1) if c.kind == "bgm"]
@@ -89,7 +95,7 @@ class FfmpegSoundMixer(SoundMixer):
         parts.append(f"{labels}amix=inputs={total_inputs}:normalize=0:duration=first" + ("[m]" if loudness is None else "[x]"))
         if loudness is not None:
             parts.append(FfmpegSoundMixer._loudnorm_chain(loudness, rate, measured))
-        return cmd + ["-filter_complex", ";".join(parts), "-map", "[m]", "-t", f"{seconds:.6f}", "-c:a", "pcm_s16le", out.as_posix()]
+        return cmd + ["-filter_complex", ";".join(parts), "-map", "[m]", "-t", f"{seconds:.6f}", "-c:a", codec, out.as_posix()]
 
     def mix_ducked_background(self, cues: Sequence[SoundCue], seconds: float, out: Path) -> Path:
         """Render the post-duck background while keeping voice as a control signal."""
@@ -144,19 +150,17 @@ class FfmpegSoundMixer(SoundMixer):
     @staticmethod
     def _measure_loudnorm(exe: str, wav: Path, loudness: Loudness) -> dict | None:
         """Pass 1 of two-pass linear loudnorm: measure integrated LUFS/TP/LRA of `wav`."""
-        import json as _json
-        import re as _re
         ceiling_db = min(loudness.true_peak_db, -1.5)
         af = f"loudnorm=I={loudness.lufs:g}:TP={ceiling_db:g}:LRA=11:print_format=json"
         r = subprocess.run([exe, "-y", "-hide_banner", "-i", wav.as_posix(), "-af", af, "-f", "null", "-"],
                            capture_output=True, text=True, encoding="utf-8", errors="replace")
         if r.returncode != 0:
             return None
-        m = _re.search(r"\{\s*\"input_i\".*?\}", r.stderr, _re.S)
+        m = re.search(r"\{\s*\"input_i\".*?\}", r.stderr, re.S)
         if not m:
             return None
         try:
-            data = _json.loads(m.group(0))
+            data = json.loads(m.group(0))
         except ValueError:
             return None
         if str(data.get("input_i", "-inf")).lower() in ("-inf", "inf", "nan"):
@@ -176,15 +180,14 @@ class FfmpegSoundMixer(SoundMixer):
                 out_p.unlink(missing_ok=True)
                 raise MediaError("ffmpeg could not mix the sounds: " + run.stderr.strip(), file=str(out_p), fix="check that every sound file exists and opens")
             return out_p
-        # Two-pass linear loudnorm via one raw sum pass (never pumps quiet room tone with 1-pass dynamic AGC).
+        # Two-pass linear loudnorm via a 32-bit float intermediate WAV so peaks > 0 dBFS never hard-clip before attenuation.
         raw_p = out_p.with_suffix(".raw_sum.wav")
         try:
-            run = self._run_cmd(self.command(exe, cues, seconds, raw_p, self._rate, None), raw_p, seconds, on_progress)
+            run = self._run_cmd(self.command(exe, cues, seconds, raw_p, self._rate, None, codec="pcm_f32le"), raw_p, seconds, on_progress)
             if run.returncode != 0:
-                raw_p.unlink(missing_ok=True)
                 raise MediaError("ffmpeg could not mix the sounds: " + run.stderr.strip(), file=str(out_p), fix="check that every sound file exists and opens")
             measured = self._measure_loudnorm(exe, raw_p, loudness)
-            ln = self._loudnorm_chain(loudness, self._rate, measured).replace("[x]", "").replace("[m]", "")
+            ln = self._loudnorm_filter(loudness, self._rate, measured)
             run2 = subprocess.run([exe, "-y", "-loglevel", "error", "-i", raw_p.as_posix(), "-af", ln, "-c:a", "pcm_s16le", out_p.as_posix()],
                                   capture_output=True, text=True, encoding="utf-8", errors="replace")
             if run2.returncode != 0:

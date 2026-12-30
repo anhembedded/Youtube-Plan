@@ -40,6 +40,17 @@ class TestLoudnessFilter(unittest.TestCase):
             with self.assertRaises(ValueError):
                 Loudness(*args)
 
+    def test_command_supports_float_intermediate_codec_and_measure_loudnorm(self):
+        from unittest import mock
+        from vidkit.core import Loudness
+        cmd = FfmpegSoundMixer.command("ffmpeg", [SoundCue(Path("a.wav"), 0.0)], 2.0, Path("raw.wav"), codec="pcm_f32le")
+        self.assertEqual(cmd[cmd.index("-c:a") + 1], "pcm_f32le")
+        valid = '{"input_i": "-18.2", "input_tp": "-1.0", "input_lra": "4.5", "input_thresh": "-28.0", "target_offset": "0.2"}'
+        for rc, stderr, expected_ok in ((0, valid, True), (0, '{"input_i": "-inf"}', False), (0, "bad json", False), (1, valid, False)):
+            with mock.patch("subprocess.run", return_value=mock.Mock(returncode=rc, stderr=stderr)):
+                got = FfmpegSoundMixer._measure_loudnorm("ffmpeg", Path("raw.wav"), Loudness(-14.0, -1.5))
+                self.assertEqual(got is not None, expected_ok)
+
 
 class TestClipAndSpeed(unittest.TestCase):
     def graph(self, cue):
