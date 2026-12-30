@@ -815,7 +815,7 @@ Sau cánh cửa, bóng Lưu ôm sách dừng lại. Hắn nhíu mày, lắng ngh
 
 **`T069`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[quietly]` · ghi chú gốc: *Kể, chậm*) -> `voice/locked-2026-12-27/NGUOI_DAN/T069_NGUOI_DAN_f28b029a6221.wav`
 ```text
-[quietly] Buổi trưa hôm ấy, thừa lúc nhà vắng, Lưu đang ôm trán trước quyển toán pháp. Huyền rón rén đến bên, đặt lá thư giữa bàn. Lưu trông thấy mẩu giấy là ngẩn mặt ra. Cử chỉ ấy đã đủ tố cáo anh, vì nếu không phải thủ phạm, sự tò mò hẳn đã buộc anh đọc kỹ.
+[quietly] Buổi trưa hôm ấy, thừa lúc nhà vắng, Lưu đang ôm trán trước quyển toán pháp. Huyền rón rén đến bên, đặt lá thư giữa bàn. Lưu trông thấy mẩu giấy là ngẩn mặt ra. Cử chỉ ấy đã đủ tố cáo anh.
 ```
 
 **`T070`** (`HUYỀN` · nghỉ 0,45 s · `[guarded]` · ghi chú gốc: *Dịu dàng, tra hỏi*) -> `voice/locked-2026-12-27/HUYEN/T070_HUYEN_eeeca2d9fe09.wav`
@@ -930,12 +930,12 @@ Bọn thiếu niên vẫn chim Huyền bằng cười cợt, liếc mắt, bông
 
 **`T083`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[softly] → [thoughtful]` · ghi chú gốc: *Chậm, gợi*) -> `voice/locked-2026-12-27/NGUOI_DAN/T083_NGUOI_DAN_a25ebad4b089.wav`
 ```text
-[slightly hushed] Huyền đứng mãi, không dám quay mặt lại, vẫn ra ý đợi chờ xem Lưu có nói thêm gì nữa không. Anh chỉ trầm ngâm. Thì cô ung dung xuống dưới nhà. [thoughtful] Nhưng chính thật ra, cô đã bị một mũi tên của ái tình trúng giữa tim rồi, hết phương cứu chữa.
+[slightly hushed] Huyền đứng mãi, không dám quay mặt lại, vẫn ra ý đợi chờ xem Lưu có nói thêm gì nữa không. Anh chỉ trầm ngâm. Thì cô ung dung xuống dưới nhà. [thoughtful] Nhưng chính thật ra, cô đã bị một mũi tên của ái tình trúng giữa tim rồi, [chuckles] hết phương cứu chữa.
 ```
 
 **`T083.01`** (`NGƯỜI DẪN` · nghỉ 0,55 s · ghi chú gốc: *Tỉnh bơ, phá tường thứ tư*) -> `voice/locked-2026-12-27/NGUOI_DAN/T083.01_NGUOI_DAN_2348334e3c8a.wav`
 ```text
-Khoan đã. Đến đây chắc có bạn đang thắc mắc giống tôi.
+[thoughtful] Khoan đã. Đến đây chắc có bạn đang thắc mắc giống tôi.
 ```
 
 **`T083.02`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[curious]` · ghi chú gốc: *Hỏi khán giả*) -> `voice/locked-2026-12-27/NGUOI_DAN/T083.02_NGUOI_DAN_4b578c9db9b5.wav`
@@ -965,7 +965,7 @@ Có lẽ vì điều cụ muốn mổ xẻ không phải một chuyện tình đ
 
 **`T083.07`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[dryly]` · ghi chú gốc: *Tỉnh bơ, bất ngờ*) -> `voice/locked-2026-12-27/NGUOI_DAN/T083.07_NGUOI_DAN_bb42c85f4928.wav`
 ```text
-[dryly] Nói thật, đến đây tôi cũng hơi bất ngờ.
+[dryly] Đến đây tôi cũng hơi bất ngờ.
 ```
 
 **`T083.08`** (`NGƯỜI DẪN` · nghỉ 0,55 s · ghi chú gốc: *Trò chuyện với khán giả*) -> `voice/locked-2026-12-27/NGUOI_DAN/T083.08_NGUOI_DAN_1f9d73ed8fea.wav`
@@ -980,7 +980,7 @@ Từ đầu cứ tưởng Lưu là kiểu thanh niên nghiêm túc, sách vở �
 
 **`T083.10`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[sarcastic]` · ghi chú gốc: *Trào phúng Gen Z*) -> `voice/locked-2026-12-27/NGUOI_DAN/T083.10_NGUOI_DAN_01849ca59bbd.wav`
 ```text
-[sarcastic] Đúng là kiểu sinh viên Bách khoa điển hình. Đại số tuyến tính thì bảy điểm, nhưng đến bài toán tình cảm là bắt đầu vô nghiệm.
+[sarcastic, chuckles] Đúng là kiểu sinh viên Bách khoa điển hình. Đại số tuyến tính thì bảy điểm, nhưng đến bài toán tình cảm là bắt đầu vô nghiệm.
 ```
 
 **`T083.11`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[warmly]` · ghi chú gốc: *Chậm lại, đồng cảm*) -> `voice/locked-2026-12-27/NGUOI_DAN/T083.11_NGUOI_DAN_3e4f4001007a.wav`
@@ -1000,7 +1000,7 @@ Muốn nói thì không dám, muốn thôi thì không được. Dồn nén mãi
 
 **`T083.14`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[quietly]` · ghi chú gốc: *Trầm, payoff cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T083.14_NGUOI_DAN_421ab34c5df1.wav`
 ```text
-[quietly] Từ bữa ấy, Huyền lúc nào cũng buồn bã. Cô không còn sống những cuộc vui với bạn, những cuộc vui Lưu không ưa.
+[quietly] Từ bữa ấy, Huyền lúc nào cũng bần thần. Cô không còn sống những cuộc vui với bạn, những cuộc vui Lưu không ưa.
 ```
 
 **`T083.15`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[low, steady]` · ghi chú gốc: *Sắc lạnh, hook*) -> `voice/locked-2026-12-27/NGUOI_DAN/T083.15_NGUOI_DAN_e665a3e4305a.wav`
@@ -1010,7 +1010,7 @@ Muốn nói thì không dám, muốn thôi thì không được. Dồn nén mãi
 
 **`T084`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[dryly]` · ghi chú gốc: *Deadpan, đóng hồ sơ*) -> `voice/locked-2026-12-27/NGUOI_DAN/T084_NGUOI_DAN_54840e0e68e7.wav`
 ```text
-[dryly] Thủ phạm đã thú nhận. Hồ sơ khép lại. Chỉ có điều, người đi tra khảo sắp trở thành nạn nhân của tình ái.
+[dryly] Vậy là thủ phạm bức thư trong hộp lược đã thú nhận. Hồ sơ khép lại. [wryly] Chỉ có điều, người đi tra khảo sắp trở thành nạn nhân của tình ái.
 ```
 
 ### `SC-06` — Càng tránh càng đuổi · `T084.902–T112.01`

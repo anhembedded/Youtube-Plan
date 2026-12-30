@@ -433,7 +433,7 @@
 - **T054.902 · NGƯỜI DẪN · [Chuyển cảnh văn học] · nghỉ 0,85 s**
   > Trưa hôm sau, nhà vắng. Ve kêu ngoài sân. Đồng hồ quả lắc xa xa. Huyền cầm lá thư đi qua hành lang, nhẹ như sợ đánh thức cả căn nhà.
 - **T069 · NGƯỜI DẪN · [Kể, chậm] · nghỉ 0,65 s**
-  > Buổi trưa hôm ấy, thừa lúc nhà vắng, Lưu đang ôm trán trước quyển toán pháp. Huyền rón rén đến bên, đặt lá thư giữa bàn. Lưu trông thấy mẩu giấy là ngẩn mặt ra. Cử chỉ ấy đã đủ tố cáo anh, vì nếu không phải thủ phạm, sự tò mò hẳn đã buộc anh đọc kỹ.
+  > Buổi trưa hôm ấy, thừa lúc nhà vắng, Lưu đang ôm trán trước quyển toán pháp. Huyền rón rén đến bên, đặt lá thư giữa bàn. Lưu trông thấy mẩu giấy là ngẩn mặt ra. Cử chỉ ấy đã đủ tố cáo anh.
 - **T070 · HUYỀN · [Dịu dàng, tra hỏi] · nghỉ 0,45 s**
   > Anh để thư này vào hộp lược của em làm gì?
 
@@ -508,7 +508,7 @@
 - **T083.06 · NGƯỜI DẪN · [Trầm, gợi] · nghỉ 0,85 s**
   > Có lẽ vì điều cụ muốn mổ xẻ không phải một chuyện tình đẹp, mà là những gì xảy ra khi tình yêu đụng phải luân lý và hoàn cảnh. Dù vậy, nói thật, tôi vẫn muốn được thấy thêm một chút quá trình ấy.
 - **T083.07 · NGƯỜI DẪN · [Tỉnh bơ, bất ngờ] · nghỉ 0,55 s**
-  > Và đến đây tôi cũng hơi bất ngờ.
+  > Đến đây tôi cũng hơi bất ngờ.
 - **T083.08 · NGƯỜI DẪN · [Trò chuyện với khán giả] · nghỉ 0,55 s**
   > Từ đầu cứ tưởng Lưu là kiểu thanh niên nghiêm túc, sách vở đầy mình, nói chuyện đâu ra đấy.
 - **T083.09 · NGƯỜI DẪN · [Deadpan, hài] · nghỉ 0,55 s**
@@ -525,11 +525,11 @@
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 6 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Montage nhiều ngày sau tỏ tình: Huyền buồn bã ngồi một mình, bạn rủ đi chơi cô lắc đầu; hành lang nhà, Huyền và Lưu tránh mặt nhau, một người vừa tới cửa phòng học người kia quay đi; đồng hồ quả lắc, nắng đổi chiều, áo màu của Huyền nhạt dần trong khung hình | AMB: room tone nhà nhiều buổi nối nhau, phố xa, đồng hồ quả lắc | FOLEY: cổng khép, bước chân tránh nhau trên gạch, trang sách lật chậm]
 
 - **T083.14 · NGƯỜI DẪN · [Trầm, payoff cảnh] · nghỉ 0,65 s**
-  > Từ bữa ấy, Huyền lúc nào cũng buồn bã. Cô không còn sống những cuộc vui với bạn, những cuộc vui Lưu không ưa.
+  > Từ bữa ấy, Huyền lúc nào cũng bần thần. Cô không còn sống những cuộc vui với bạn, những cuộc vui Lưu không ưa.
 - **T083.15 · NGƯỜI DẪN · [Sắc lạnh, hook] · nghỉ 0,85 s**
   > Lưu và Huyền hết sức tránh nhau. Nhưng càng chạy xa ái tình bao nhiêu, lại càng bị ái tình đuổi theo rất gấp.
 - **T084 · NGƯỜI DẪN · [Deadpan, đóng hồ sơ] · nghỉ 0,65 s**
-  > Thủ phạm đã thú nhận. Hồ sơ khép lại. Chỉ có điều, người đi tra khảo sắp trở thành nạn nhân của tình ái.
+  > Vậy là thủ phạm bức thư trong hộp lược đã thú nhận. Hồ sơ khép lại. Chỉ có điều, người đi tra khảo sắp trở thành nạn nhân của tình ái.
 
 [HÌNH/ÂM — KHÔNG ĐỌC · KHÔNG VOICE · PRODUCTION TAKE CẢNH 05 (2026-12-29): bảng take 37 hình của Cảnh 05 (frame nào dùng file nào, QA PASS 19 · Minor 18 · Major 0, master 2048×1152 / hình phụ 1920×1080, chờ owner duyệt) ghi đầy đủ trong `06_COMIC_PAGE_DIRECTION.md`, mục `Take SC-05 — file hình dùng cho từng frame`, ảnh ở `images/sc05-20261229/`. Không ghi bảng take vào file kịch bản khóa này để tránh làm bẩn thoại/T lines.]
 
