@@ -1,0 +1,302 @@
+[
+ {
+  "slug": "CHI-PHEO",
+  "name": "CHÍ PHÈO",
+  "file": "CP-VI-HINH-30-NEO-CHI-PHEO.jpg",
+  "clean": "sach-khong-nhan/CP-VI-HINH-30-NEO-CHI-PHEO-SACH.jpg",
+  "raw": "raw/raw-chi-pheo.jpg",
+  "size": [
+   2560,
+   2420
+  ],
+  "fields": {
+   "Giới tính / tuổi": "Nam, 35–40 tuổi",
+   "Xưng hô": "Anh; say tự xưng tao, gọi đời bằng mày/tao",
+   "Giọng": "Nam khàn: say lè nhè rõ, yếu đuối mà mạnh mẽ đáng thương; tỉnh nghẹn, rõ chữ",
+   "Chiều cao tương đối": "~1,68 m, gầy chắc, thấp hơn Đội Tảo, cao hơn Thị Nở/Bà cô",
+   "Màu da / tóc": "Da nâu sạm nắng; đầu húi cua, râu quai nón ngắn",
+   "Dấu đặc trưng không đổi": "Sẹo chằng chịt trên mặt, mắt đỏ khi say, ngực áo rách hở",
+   "Trang phục theo trạng thái": "Thường: áo nâu rách + quần đen xắn + dây thừng thắt lưng, chân đất. Tỉnh: vẫn bộ này, cài gọn hơn, mặt sạch nước mắt",
+   "Biểu cảm kịch bản dùng": "Say gào dữ / tỉnh nghẹn khóc / van xin lương thiện / nghiêng lặng",
+   "Dáng đi / cử chỉ": "Say: lảo đảo, vung chai, chỉ tay thách thức. Tỉnh: cúi đầu, tay run ôm bát cháo",
+   "Vật phẩm": "Chai rượu nút lá chuối + bát cháo hành bốc khói, thìa (vẽ riêng, dải dưới phải)",
+   "Quan hệ": "Yêu hàm ý Thị Nở; bị Bá Kiến vu oan/hại đời; bà góa mù nuôi lúc nhỏ",
+   "CẤM ĐỔI": "Cấm đổi mặt, giới tính, tuổi, sẹo, trang phục nhận diện ở mọi shot"
+  }
+ },
+ {
+  "slug": "THI-NO",
+  "name": "THỊ NỞ",
+  "file": "CP-VI-HINH-30-NEO-THI-NO.jpg",
+  "clean": "sach-khong-nhan/CP-VI-HINH-30-NEO-THI-NO-SACH.jpg",
+  "raw": "raw/raw-thi-no.jpg",
+  "size": [
+   2560,
+   2420
+  ],
+  "fields": {
+   "Giới tính / tuổi": "Nữ, ~30 tuổi",
+   "Xưng hô": "Chị / em; với Chí gọi anh–em khi mềm lòng",
+   "Giọng": "Nữ mộc mạc, ấm, thẳng tỉnh bơ, chăm bằng việc cụ thể",
+   "Chiều cao tương đối": "~1,55 m, thấp hơn Chí, ngang Bà ba",
+   "Màu da / tóc": "Da nâu rám; tóc búi, sợi tóc lòa xòa",
+   "Dấu đặc trưng không đổi": "Mặt xấu mà duyên: mũi to, răng hô nhẹ, mắt hiền",
+   "Trang phục theo trạng thái": "Thường: áo bà ba nâu + váy/quần đen, chân đất. Mang cháo: vẫn bộ này, tay bưng bát cẩn thận",
+   "Biểu cảm kịch bản dùng": "Cười thẳng ấm / chăm sóc / sững sờ đau / nghiêng lặng",
+   "Dáng đi / cử chỉ": "Đi nhanh, tay luôn có việc; bưng bát hai tay, thổi cháo",
+   "Vật phẩm": "Bát cháo hành bốc khói, thìa + thúng đi chợ (vẽ riêng, dải dưới phải)",
+   "Quan hệ": "Cháu bà cô; yêu hàm ý Chí Phèo, mang thai cuối truyện",
+   "CẤM ĐỔI": "Cấm đổi mặt, giới tính, tuổi, nét xấu-duyên, trang phục nhận diện"
+  }
+ },
+ {
+  "slug": "BA-KIEN",
+  "name": "BÁ KIẾN",
+  "file": "CP-VI-HINH-30-NEO-BA-KIEN.jpg",
+  "clean": "sach-khong-nhan/CP-VI-HINH-30-NEO-BA-KIEN-SACH.jpg",
+  "raw": "raw/raw-ba-kien.jpg",
+  "size": [
+   2560,
+   2420
+  ],
+  "fields": {
+   "Giới tính / tuổi": "Nam, ~60 tuổi",
+   "Xưng hô": "Cụ; dân làng gọi cụ Bá",
+   "Giọng": "Nam già ngọt độc, chậm, cười mà đe",
+   "Chiều cao tương đối": "~1,65 m, bụng phệ, thấp hơn Chí nhưng uy hơn",
+   "Màu da / tóc": "Da sáng hơn dân làng; râu ria bạc, tóc búi",
+   "Dấu đặc trưng không đổi": "Mắt gian hẹp, bụng phệ, nụ cười ngọt độc",
+   "Trang phục theo trạng thái": "Áo dài gấm sẫm + quần trắng; ở nhà vẫn áo dài, quạt luôn tay",
+   "Biểu cảm kịch bản dùng": "Cười ngọt độc / đe lạnh / tính toán / nghiêng uy",
+   "Dáng đi / cử chỉ": "Đi chậm, chống gậy, phẩy quạt, vuốt râu khi tính kế",
+   "Vật phẩm": "Quạt xếp + gậy chống (vẽ riêng, dải dưới phải)",
+   "Quan hệ": "Chồng bà ba; chủ mưu hại Chí; Tự Lãng/Đội Tảo/Lý Cường là tay sai",
+   "CẤM ĐỔI": "Cấm đổi mặt, giới tính, tuổi, râu bạc, bụng phệ, áo gấm nhận diện"
+  }
+ },
+ {
+  "slug": "BA-CO-THI-NO",
+  "name": "BÀ CÔ THỊ NỞ",
+  "file": "CP-VI-HINH-30-NEO-BA-CO-THI-NO.jpg",
+  "clean": "sach-khong-nhan/CP-VI-HINH-30-NEO-BA-CO-THI-NO-SACH.jpg",
+  "raw": "raw/raw-ba-co-thi-no.jpg",
+  "size": [
+   2560,
+   2420
+  ],
+  "fields": {
+   "Giới tính / tuổi": "Nữ, ~55 tuổi",
+   "Xưng hô": "Bà; Thị Nở gọi bà cô",
+   "Giọng": "Nữ sắc, gọn, mắng vì sợ làng cười",
+   "Chiều cao tương đối": "~1,52 m, gầy, thấp nhất nhóm chính trừ bà góa",
+   "Màu da / tóc": "Da nâu nhăn; khăn mỏ quạ đen, tóc bạc búi",
+   "Dấu đặc trưng không đổi": "Mặt sắc, môi mím, khăn mỏ quạ không rời",
+   "Trang phục theo trạng thái": "Áo bà ba nâu sạch + váy đen; cự tuyệt: vẫn bộ này, đứng chắn cửa",
+   "Biểu cảm kịch bản dùng": "Mắng sắc / sợ tiếng làng / cự tuyệt cứng / nghiêng nghiêm",
+   "Dáng đi / cử chỉ": "Đi nhanh, chống nạnh, chỉ tay, nhai trầu",
+   "Vật phẩm": "Cơ trầu cau: hộp đồng, cau, lá trầu, bình vôi (vẽ riêng, dải dưới phải)",
+   "Quan hệ": "Dì/bà cô của Thị Nở; ngăn cản Chí–Thị Nở",
+   "CẤM ĐỔI": "Cấm đổi mặt, giới tính, tuổi, khăn mỏ quạ, trang phục nhận diện"
+  }
+ },
+ {
+  "slug": "NGUOI-DAN-VO-DANH",
+  "name": "NGƯỜI DẪN VÔ DANH",
+  "file": "CP-VI-HINH-30-NEO-NGUOI-DAN-VO-DANH.jpg",
+  "clean": "sach-khong-nhan/CP-VI-HINH-30-NEO-NGUOI-DAN-VO-DANH-SACH.jpg",
+  "raw": "raw/raw-nguoi-dan-vo-danh.jpg",
+  "size": [
+   2560,
+   2420
+  ],
+  "fields": {
+   "Giới tính / tuổi": "Nam, ~40 tuổi, không tên",
+   "Xưng hô": "Anh (người kể); không bịa tên",
+   "Giọng": "Nam ấm, rõ chữ, hài thâm thúy, rút dần khi bi tăng",
+   "Chiều cao tương đối": "~1,70 m, dáng đời thường",
+   "Màu da / tóc": "Da nâu vừa; tóc đen ngắn",
+   "Dấu đặc trưng không đổi": "Mặt đời thường, mắt biết cười rồi lặng",
+   "Trang phục theo trạng thái": "Áo nâu sáng + quần đen; khung kể chuyện giữ nguyên bộ này",
+   "Biểu cảm kịch bản dùng": "Cười thâm thúy / thương cảm / lặng nặng / nghiêng kể",
+   "Dáng đi / cử chỉ": "Đứng/ngồi kể, tay cầm sổ, gật đầu theo nhịp truyện",
+   "Vật phẩm": "Sổ tay kể chuyện + bút tre (vẽ riêng, dải dưới phải)",
+   "Quan hệ": "Người kể ngoài truyện, dẫn khán giả qua làng Vũ Đại",
+   "CẤM ĐỔI": "Cấm đổi mặt, giới tính, tuổi, cấm đặt tên, cấm đổi trang phục nhận diện"
+  }
+ },
+ {
+  "slug": "BA-BA",
+  "name": "BÀ BA",
+  "file": "CP-VI-HINH-30-NEO-BA-BA.jpg",
+  "clean": "sach-khong-nhan/CP-VI-HINH-30-NEO-BA-BA-SACH.jpg",
+  "raw": "raw/raw-ba-ba.jpg",
+  "size": [
+   2560,
+   2420
+  ],
+  "fields": {
+   "Giới tính / tuổi": "Nữ, ~30 tuổi",
+   "Xưng hô": "Bà ba",
+   "Giọng": "Nữ ngọt lả, sắc khi ghen",
+   "Chiều cao tương đối": "~1,58 m, cao hơn Thị Nở một chút",
+   "Màu da / tóc": "Da sáng; tóc búi gọn, son phấn nhẹ đúng thời",
+   "Dấu đặc trưng không đổi": "Mặt đẹp sắc, mắt liếc, môi son nhẹ",
+   "Trang phục theo trạng thái": "Áo lụa sẫm xanh-nâu + váy; ở nhà Bá Kiến giữ nguyên nhận diện này",
+   "Biểu cảm kịch bản dùng": "Cười ngọt / liếc ghen / khinh lạnh / nghiêng sắc",
+   "Dáng đi / cử chỉ": "Đi uyển chuyển, phẩy quạt, liếc mắt",
+   "Vật phẩm": "Quạt xếp + hộp trầu đồng nhỏ (vẽ riêng, dải dưới phải)",
+   "Quan hệ": "Vợ ba Bá Kiến; nguồn cơn Bá Kiến ghen, vu oan Chí",
+   "CẤM ĐỔI": "Cấm đổi mặt, giới tính, tuổi, nét đẹp sắc, trang phục nhận diện"
+  }
+ },
+ {
+  "slug": "BA-GOA-MU",
+  "name": "BÀ GÓA MÙ",
+  "file": "CP-VI-HINH-30-NEO-BA-GOA-MU.jpg",
+  "clean": "sach-khong-nhan/CP-VI-HINH-30-NEO-BA-GOA-MU-SACH.jpg",
+  "raw": "raw/raw-ba-goa-mu.jpg",
+  "size": [
+   2560,
+   2420
+  ],
+  "fields": {
+   "Giới tính / tuổi": "Nữ, ~70 tuổi",
+   "Xưng hô": "Bà",
+   "Giọng": "Nữ già run, yếu, hiền",
+   "Chiều cao tương đối": "~1,48 m, lưng còng, thấp nhất dàn nhân vật",
+   "Màu da / tóc": "Da nâu nhăn sâu; tóc bạc búi",
+   "Dấu đặc trưng không đổi": "Mắt mù đục, lưng còng, tay lần đường",
+   "Trang phục theo trạng thái": "Áo nâu vá + váy đen; mọi cảnh giữ nguyên",
+   "Biểu cảm kịch bản dùng": "Hiền yếu / nghe bằng tai / nhớ thương / nghiêng lặng",
+   "Dáng đi / cử chỉ": "Chống gậy tre, bước chậm, tay sờ tìm",
+   "Vật phẩm": "Gậy tre + bọc vải vá (vẽ riêng, dải dưới phải)",
+   "Quan hệ": "Nhặt/nuôi Chí Phèo lúc nhỏ",
+   "CẤM ĐỔI": "Cấm đổi mặt, giới tính, tuổi, mắt mù, lưng còng, trang phục nhận diện"
+  }
+ },
+ {
+  "slug": "TU-LANG",
+  "name": "TỰ LÃNG",
+  "file": "CP-VI-HINH-30-NEO-TU-LANG.jpg",
+  "clean": "sach-khong-nhan/CP-VI-HINH-30-NEO-TU-LANG-SACH.jpg",
+  "raw": "raw/raw-tu-lang.jpg",
+  "size": [
+   2560,
+   2420
+  ],
+  "fields": {
+   "Giới tính / tuổi": "Nam, ~35 tuổi",
+   "Xưng hô": "Anh Tự Lãng",
+   "Giọng": "Nam bợ đỡ, nịnh, nhanh miệng",
+   "Chiều cao tương đối": "~1,66 m, gầy",
+   "Màu da / tóc": "Da nâu; ria mép mỏng, tóc ngắn",
+   "Dấu đặc trưng không đổi": "Mặt lấm lét, mắt đảo, cười nịnh",
+   "Trang phục theo trạng thái": "Áo nâu + quần đen; đi việc làng vẫn bộ này",
+   "Biểu cảm kịch bản dùng": "Cười nịnh / liếc lo / tính tham / nghiêng lấm lét",
+   "Dáng đi / cử chỉ": "Khom lưng trước cụ, xoa tay, ôm sổ sưu",
+   "Vật phẩm": "Sổ sưu/thuế buộc dây + nghiên mực, bút lông (vẽ riêng, dải dưới phải)",
+   "Quan hệ": "Tay sai Bá Kiến, cùng phe Đội Tảo/Lý Cường",
+   "CẤM ĐỔI": "Cấm đổi mặt, giới tính, tuổi, ria mép, trang phục nhận diện"
+  }
+ },
+ {
+  "slug": "DOI-TAO",
+  "name": "ĐỘI TẢO",
+  "file": "CP-VI-HINH-30-NEO-DOI-TAO.jpg",
+  "clean": "sach-khong-nhan/CP-VI-HINH-30-NEO-DOI-TAO-SACH.jpg",
+  "raw": "raw/raw-doi-tao.jpg",
+  "size": [
+   2560,
+   2420
+  ],
+  "fields": {
+   "Giới tính / tuổi": "Nam, ~40 tuổi",
+   "Xưng hô": "Đội Tảo",
+   "Giọng": "Nam to, cười theo cụ, quát dân",
+   "Chiều cao tương đối": "~1,72 m, to con nhất dàn nhân vật",
+   "Màu da / tóc": "Da nâu sạm; tóc ngắn, ria mép",
+   "Dấu đặc trưng không đổi": "Dáng to, mặt dữ, vai rộng",
+   "Trang phục theo trạng thái": "Áo lính lệ nâu-đen + quần đen; mọi cảnh giữ nguyên",
+   "Biểu cảm kịch bản dùng": "Cười theo cụ / trừng nạt / giật mình sợ / nghiêng dữ",
+   "Dáng đi / cử chỉ": "Đi oai, tay cầm roi mây cuộn, ưỡn ngực",
+   "Vật phẩm": "Roi mây cuộn (không đánh người) + gậy gỗ (vẽ riêng, dải dưới phải)",
+   "Quan hệ": "Tay sai Bá Kiến, cùng phe Tự Lãng/Lý Cường",
+   "CẤM ĐỔI": "Cấm đổi mặt, giới tính, tuổi, dáng to, trang phục lính lệ nhận diện"
+  }
+ },
+ {
+  "slug": "LY-CUONG",
+  "name": "LÝ CƯỜNG",
+  "file": "CP-VI-HINH-30-NEO-LY-CUONG.jpg",
+  "clean": "sach-khong-nhan/CP-VI-HINH-30-NEO-LY-CUONG-SACH.jpg",
+  "raw": "raw/raw-ly-cuong.jpg",
+  "size": [
+   2560,
+   2420
+  ],
+  "fields": {
+   "Giới tính / tuổi": "Nam, ~45 tuổi",
+   "Xưng hô": "Lý Cường / ông Lý",
+   "Giọng": "Nam nịnh hót, ngọt miệng",
+   "Chiều cao tương đối": "~1,64 m, bụng tròn",
+   "Màu da / tóc": "Da nâu vừa; ria mép mỏng, tóc búi",
+   "Dấu đặc trưng không đổi": "Mặt tròn gian, bụng tròn, cười nịnh",
+   "Trang phục theo trạng thái": "Áo dài đen + quần trắng; mọi cảnh giữ nguyên",
+   "Biểu cảm kịch bản dùng": "Cười nịnh / thì thầm mưu / hoảng / nghiêng gian",
+   "Dáng đi / cử chỉ": "Khom trước cụ, phẩy quạt, xoa bụng",
+   "Vật phẩm": "Quạt xếp + sổ sưu/thuế (vẽ riêng, dải dưới phải)",
+   "Quan hệ": "Con/tay sai nhà Bá Kiến, cùng phe Tự Lãng/Đội Tảo",
+   "CẤM ĐỔI": "Cấm đổi mặt, giới tính, tuổi, mặt tròn, áo dài đen nhận diện"
+  }
+ },
+ {
+  "slug": "DAN-LANG-NAM",
+  "name": "DÂN LÀNG NAM",
+  "file": "CP-VI-HINH-30-NEO-DAN-LANG-NAM.jpg",
+  "clean": "sach-khong-nhan/CP-VI-HINH-30-NEO-DAN-LANG-NAM-SACH.jpg",
+  "raw": "raw/raw-dan-lang-nam.jpg",
+  "size": [
+   2560,
+   2420
+  ],
+  "fields": {
+   "Giới tính / tuổi": "Nam, trung niên ~45 tuổi",
+   "Xưng hô": "Bác",
+   "Giọng": "Nam đời, hốt hoảng khi có biến",
+   "Chiều cao tương đối": "~1,67 m, gầy nông dân",
+   "Màu da / tóc": "Da cháy nắng; tóc ngắn điểm bạc",
+   "Dấu đặc trưng không đổi": "Mặt nắng gió, tay chai cuốc",
+   "Trang phục theo trạng thái": "Áo nâu + quần đen xắn, chân đất; mọi cảnh giữ nguyên",
+   "Biểu cảm kịch bản dùng": "Hốt hoảng / tò mò bàn tán / thương hại / nghiêng đời",
+   "Dáng đi / cử chỉ": "Chống cuốc, chạy tới khi nghe la, chỉ trỏ bàn tán",
+   "Vật phẩm": "Cuốc + thúng tre (vẽ riêng, dải dưới phải)",
+   "Quan hệ": "Dân làng Vũ Đại, chứng nhân, sợ Bá Kiến",
+   "CẤM ĐỔI": "Cấm đổi mặt, giới tính, tuổi, trang phục nông dân nhận diện; cấm mặt lạ thay thế"
+  }
+ },
+ {
+  "slug": "DAN-LANG-NU",
+  "name": "DÂN LÀNG NỮ",
+  "file": "CP-VI-HINH-30-NEO-DAN-LANG-NU.jpg",
+  "clean": "sach-khong-nhan/CP-VI-HINH-30-NEO-DAN-LANG-NU-SACH.jpg",
+  "raw": "raw/raw-dan-lang-nu.jpg",
+  "size": [
+   2560,
+   2420
+  ],
+  "fields": {
+   "Giới tính / tuổi": "Nữ, trung niên ~42 tuổi",
+   "Xưng hô": "Thím",
+   "Giọng": "Nữ đời, cuống quýt, bàn tán nhanh",
+   "Chiều cao tương đối": "~1,54 m",
+   "Màu da / tóc": "Da nâu nắng; khăn mỏ quạ đen",
+   "Dấu đặc trưng không đổi": "Mặt đời nắng gió, khăn mỏ quạ",
+   "Trang phục theo trạng thái": "Áo bà ba nâu + váy đen, chân đất; mọi cảnh giữ nguyên",
+   "Biểu cảm kịch bản dùng": "Cuống quýt / bàn tán / thương hại / nghiêng đời",
+   "Dáng đi / cử chỉ": "Ôm thúng, chạy tới, che miệng bàn tán",
+   "Vật phẩm": "Thúng tre + nón lá (vẽ riêng, dải dưới phải)",
+   "Quan hệ": "Dân làng Vũ Đại, chứng nhân, sợ Bá Kiến",
+   "CẤM ĐỔI": "Cấm đổi mặt, giới tính, tuổi, khăn mỏ quạ, trang phục nhận diện; cấm mặt lạ thay thế"
+  }
+ }
+]
