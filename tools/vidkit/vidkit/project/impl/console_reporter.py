@@ -69,6 +69,7 @@ class ConsoleReporter(Reporter):
         extra = f" ({detail})" if detail else ""
         if total and total > 0:
             pct = min(100.0, max(0.0, 100.0 * done / total))
+            extra = "" if detail == f"{done:.1f}/{total:.1f} s" else extra
             self._emit(f"{label}: {done:.1f}/{total:.1f} ({pct:.0f}%){extra}", self._err)
         else:
             self._emit(f"{label}: {done:.1f}{extra}", self._err)

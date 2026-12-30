@@ -280,5 +280,5 @@ Thêm `--background-fill blur-fill`, `--background-fill opencv-inpaint` hoặc `
 ### Logging màu, timestamp và tiến độ (`EPIC-058`)
 
 - `vidkit` dùng `rich>=13.7` (dependency chính) qua `RichConsoleReporter` khi chạy trên TTY có màu: hiển thị `[HH:MM:SS +mm:ss]`, màu theo mức (`INFO`, `WARNING`, `ERROR`, `phase`), và thanh tiến độ/spinner trực tiếp cho `audio mix` (`ffmpeg -progress pipe:1`) và render frame.
-- Khi output không phải TTY hoặc có biến `NO_COLOR`, `make_reporter()` tự fallback về `ConsoleReporter` thuần vẫn có timestamp `[HH:MM:SS +mm:ss]`.
+- Khi output không phải TTY hoặc có biến `NO_COLOR`, `make_reporter()` tự fallback về `ConsoleReporter` thuần vẫn có timestamp `[HH:MM:SS +mm:ss]`. Đặt `FORCE_COLOR=1` để ép bật màu Rich kể cả khi output bị pipe/chạy nền (`NO_COLOR` luôn ưu tiên hơn).
 - Với `--json`, stdout vẫn giữ JSON sạch schema 1; `messages[]` bổ sung `ts` và `elapsed_s`, còn bản gương text kèm timestamp ghi ra stderr.

@@ -64,11 +64,17 @@ class TestRichLogging(unittest.TestCase):
         self.assertNotIn("WARNING: WARNING:", err.getvalue())
         self.assertNotIn("ERROR: ERROR:", err.getvalue())
 
-    def test_make_reporter_respects_no_color_and_non_tty(self):
+    def test_make_reporter_respects_no_color_force_color_and_non_tty(self):
         buf = io.StringIO()
-        self.assertIsInstance(make_terminal_reporter(stream=buf), ConsoleReporter)
-        with mock.patch.dict(os.environ, {"NO_COLOR": "1"}):
-            self.assertIsInstance(make_terminal_reporter(stream=buf), ConsoleReporter)
+        with mock.patch.dict(os.environ, {}, clear=False):
+            os.environ.pop("FORCE_COLOR", None)
+            os.environ.pop("NO_COLOR", None)
+            self.assertIsInstance(make_terminal_reporter(stream=buf, err_stream=buf), ConsoleReporter)
+        with mock.patch.dict(os.environ, {"FORCE_COLOR": "1"}):
+            os.environ.pop("NO_COLOR", None)
+            self.assertIsInstance(make_terminal_reporter(stream=buf, err_stream=buf), RichConsoleReporter)
+        with mock.patch.dict(os.environ, {"FORCE_COLOR": "1", "NO_COLOR": "1"}):
+            self.assertIsInstance(make_terminal_reporter(stream=buf, err_stream=buf), ConsoleReporter)
 
     def test_json_reporter_adds_ts_elapsed_and_structured_phases(self):
         err = io.StringIO()

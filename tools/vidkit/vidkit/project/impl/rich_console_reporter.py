@@ -17,9 +17,15 @@ from .console_reporter import ConsoleReporter, format_stamp
 __all__ = ["RichConsoleReporter", "make_terminal_reporter"]
 
 
+def _force_color() -> bool:
+    return bool(os.environ.get("FORCE_COLOR")) and os.environ.get("FORCE_COLOR") != "0"
+
+
 def _use_rich(stream: IO[str], no_color: bool = False) -> bool:
     if no_color or os.environ.get("NO_COLOR"):
         return False
+    if _force_color():
+        return True
     return bool(getattr(stream, "isatty", lambda: False)())
 
 
@@ -120,5 +126,7 @@ def make_terminal_reporter(stream: IO[str] | None = None, err_stream: IO[str] | 
     out = stream if stream is not None else sys.stdout
     err = err_stream if err_stream is not None else sys.stderr
     if _use_rich(out, no_color=no_color) and _use_rich(err, no_color=no_color):
-        return RichConsoleReporter(stream=out, err_stream=err)
+        forced = True if (not no_color and not os.environ.get("NO_COLOR") and _force_color()) else None
+        color_sys = "truecolor" if forced else "auto"
+        return RichConsoleReporter(stream=out, err_stream=err, force_terminal=forced, color_system=color_sys)
     return ConsoleReporter(stream=out, err_stream=err)
