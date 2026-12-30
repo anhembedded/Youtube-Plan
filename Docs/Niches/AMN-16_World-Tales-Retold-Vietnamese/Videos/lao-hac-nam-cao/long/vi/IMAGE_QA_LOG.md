@@ -244,3 +244,21 @@ Owner: "OK, giờ làm gì nữa nào ní?" sau khi xem SC90 v2 — 37 hình SC8
 
 ## 42. Ghi take + up Drive (2026-12-29)
 Verify local đủ 312/312 file take canonical `images/scXX-20261229/SCXX-KF0Na.png`, đúng mã theo subframes, 2560x1440 PNG, không thiếu/thừa/trùng mã. Bảng take đầy đủ ghi tại `06_COMIC_PAGE_DIRECTION.md` §5, tham chiếu ngắn ở `05_SCRIPT.md`. Up Google Drive thư mục `takes-lao-hac-sc01-94-2026-12-29` (https://drive.google.com/drive/folders/1MhRPQ7h6fPw6aPS7FTSmgGMKRxaQOb9D), cấu trúc 94 thư mục cảnh, verify 312/312 file khớp dung lượng local (1 bản trùng SC13-KF03a do up lại đã đưa vào thùng rác Drive). Chỉ ảnh take, không preview/thừa/fail.
+
+## 43. Gen 59 hình bổ sung nhịp 4–5s (2026-12-30)
+Owner duyệt docs `subframes/SUBFRAME-EXPANSION-4-5S.md`, lệnh gen 59 hình edit/new trước. Producer gen đủ 47 EDIT_FROM_KF + 12 NEW_IMG theo manifest docs (4 đợt SC01–36/SC37–63/SC65–83/SC84–94), không gen 211 VIDKIT_REFRAME. Verify 59/59 canonical `images/scXX-20261229/<mã>.png` 2560x1440 PNG <50MiB, preview `~/workspace/your_files/<mã>-20261230.png` md5 khớp, mã không trùng. Producer tự kiểm, chưa QA độc lập, chưa owner duyệt hình. Chưa commit/push/upload.
+
+## 44. Sửa 8 khung Major trong 59 hình bổ sung (2026-12-30)
+Producer (4 section song song, mỗi section 2 khung) sửa: SC03-KF03c tay đan ngón tách/mắt lệch ông giáo hết cười nhìn máy; SC28-KF02c vợ hết nhìn thẳng máy/glaring, mắt về chồng OTS; SC51-KF02c chén sứ hoa lam + đĩa lót -> chén sành nâu xám nhỏ bỏ đĩa; SC53-KF01c nẹp khuy tàu -> cúc vải tết dọc thưa (ref board lao-hac-bust); SC61-KF01c bỏ vá chữ nhật cam giữa ngực, áo nâu liền, vá vai sờn mờ giữ; SC69-KF04c mặt lặng khô [NO-HUMOR] hết cười, giấy mở phẳng -> gói giấy gấp buộc dây gai; SC78-KF03c regen bố cục khác hẳn một OTS duy nhất hết nhân đôi lưng, áo sạch nhất cài kín cúc dọc; SC84-KF02c tay macro khung cửa 5 ngón tách da smooth matte. Giữ bố cục/4 lớp/identity trừ SC78 regen, tối đa 3 lần/khung, tự kiểm zoom. Verify 8/8 canonical 2560x1440 PNG <50MiB, preview ~/workspace/your_files/<mã>-fix-20261230.png md5 khớp. Producer không tự tuyên PASS — chờ QA độc lập + owner duyệt. Chưa commit/push/upload.
+
+## SC03-KF03c inpaint nẹp áo (2026-12-30)
+Producer REGIONAL_INPAINT 2 lượt, đính board lao-hac-bust sạch: ba khuy vòng thanh ngang khuy tàu -> cúc vải tết dọc thưa. Ghép feather dải nẹp, ngoài vùng giữ pixel gốc (tay đan/mặt/bố cục/4 lớp). Preview SC03-KF03c-fix2-20261230.png. Chờ image-qa độc lập, chưa owner duyệt bản sửa.
+
+## Producer fix seam SC03-KF03c (2026-12-30)
+Vệt ghép chữ nhật quanh nẹp áo (hai cạnh dọc + vệt ngang đáy trên đùi, vải phẳng/mờ) đã blend/inpaint lại mask feather rộng (crop edit + ghép feather 90px), khôi phục nếp vải liền mạch, giữ hàng cúc vải tết dọc, tay đan, mặt, bố cục. Tự kiểm zoom + full-size: hết seam đọc được. Preview SC03-KF03c-fix3-20261230.png. Chờ image-qa độc lập, chưa owner duyệt bản sửa, chưa commit/push.
+
+## 45. Owner bắt SC50-KF02c "kịch quá" — gen lại v2 (2026-12-30)
+Bản cũ lão đứng profile dàn cảnh nhìn theo người mua dắt Cậu Vàng như sân khấu. Gen lại bố cục khác hẳn, không dùng ảnh fail làm layout ref: tiền cảnh rào tre/lá chuối mờ chiếm ~1/3 trái, lão bị cắt ở mép phải lưng quay ba-phần-tư tay bám cột cổng, sân/ngõ trống giữa khung, người mua dắt Cậu Vàng nhỏ xa sương ngõ dây nối cổ đuôi tôm. Producer tự kiểm anti-stage đạt, chờ QA độc lập + owner duyệt, chưa tuyên PASS.
+
+## 46. Owner duyệt 59 hình bổ sung + ghi take (2026-12-30)
+QA độc lập: vòng đầu PASS 6 / Minor 45 / Major 8, producer sửa 8 khung; kiểm cuối lộ SC03-KF03c khuy tàu + seam nẹp, đã sửa sạch; SC50-KF02c owner bắt "kịch quá", gen lại v2 candid (lão cắt mép phải lưng quay, tiền cảnh rào mờ 1/3, người mua dắt Cậu Vàng xa sương), QA Minor. Owner: "OK duyệt" 2026-12-30 — 59/59 hình bổ sung (47 EDIT_FROM_KF + 12 NEW_IMG) owner-approved. Verify 59/59 canonical 2560x1440 đúng manifest docs expansion. Bảng take tại `06_COMIC_PAGE_DIRECTION.md` §5.1, tổng 371 take; tham chiếu ngắn ở `05_SCRIPT.md`. Push text + up Drive 59 take vào thư mục takes hiện có theo lệnh owner.
