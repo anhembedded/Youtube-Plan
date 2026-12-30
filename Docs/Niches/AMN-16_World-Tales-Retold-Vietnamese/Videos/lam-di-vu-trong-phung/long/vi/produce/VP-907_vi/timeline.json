@@ -1,6 +1,6 @@
 {
  "schema": "timeline/1",
- "comment": "VP-907 clone VP-906, SC01 animatic take moi + voice locked-2026-12-27, 5 cau hook thieu voice de lang+phu de",
+ "comment": "VP-907 clone VP-906, SC01 animatic: voice locked-2026-12-27 that (35 cau) + BGM-35/SFX theo 06b ASC-01 + hero 2.5D KF01a/KF06a + hat do dung mau phong + camera fix 2026-12-30 (easing dung khoa; duong camera lien tuc cung master, linear joins, zoom>=1.02 khi pan) + sync fix 2026-12-30 (hook retime, title on black, BGM crossfade, foley/rain/room-tone/J-cut aligned) + depth-exit fix 2026-12-30 (KF01a-c merged one 0-10.2s hero clip; no depth->flat snap at 4.0s) + SC02 appended 2026-12-30 (voice v2 pull, 52 beats retimed real voice, hero KF01 merged depth, BGM-36/ASC-02) | QA 2026-12-30: merged hero SC01-KF01a absorbs KF01b quiet-hold + KF01c profile-drift; SC02-KF01a absorbs KF01b memory-pull (depth continuity, VidKit depth reset limitation). Same-picture zoom reversals are documented job changes in 06/subframes, intentional exception, scale/focal continuous.",
  "pictures": {
   "VA-2001": {
    "file": "assets/img/SC01-KF01a-v3.png"
@@ -103,6 +103,129 @@
   },
   "VA-2034": {
    "file": "assets/img/SC01-KF12a.png"
+  },
+  "VA-2101": {
+   "file": "assets/img/hero/SC01-KF01a-bg.png"
+  },
+  "VA-2102": {
+   "file": "assets/img/hero/SC01-KF01a-subject.png"
+  },
+  "VA-2103": {
+   "file": "assets/img/hero/SC01-KF01a-fg.png"
+  },
+  "VA-2104": {
+   "file": "assets/img/hero/SC01-KF06a-bg.png"
+  },
+  "VA-2105": {
+   "file": "assets/img/hero/SC01-KF06a-subject.png"
+  },
+  "VA-2106": {
+   "file": "assets/img/hero/SC01-KF06a-fg.png"
+  },
+  "VA-2035": {
+   "file": "assets/img/SC02-KF01a.png"
+  },
+  "VA-2036": {
+   "file": "assets/img/SC02-KF01c.png"
+  },
+  "VA-2037": {
+   "file": "assets/img/SC02-KF01d-v2.png"
+  },
+  "VA-2038": {
+   "file": "assets/img/SC02-KF02a.png"
+  },
+  "VA-2039": {
+   "file": "assets/img/SC02-KF02c.png"
+  },
+  "VA-2040": {
+   "file": "assets/img/SC02-KF02d.png"
+  },
+  "VA-2041": {
+   "file": "assets/img/SC02-KF03a-v5.png"
+  },
+  "VA-2042": {
+   "file": "assets/img/SC02-KF03c.png"
+  },
+  "VA-2043": {
+   "file": "assets/img/SC02-KF04a.png"
+  },
+  "VA-2044": {
+   "file": "assets/img/SC02-KF04c-v2.png"
+  },
+  "VA-2045": {
+   "file": "assets/img/SC02-KF04d.png"
+  },
+  "VA-2046": {
+   "file": "assets/img/SC02-KF05a-v2.png"
+  },
+  "VA-2047": {
+   "file": "assets/img/SC02-KF05c-v2.png"
+  },
+  "VA-2048": {
+   "file": "assets/img/SC02-KF06a-v2.png"
+  },
+  "VA-2049": {
+   "file": "assets/img/SC02-KF06b.png"
+  },
+  "VA-2050": {
+   "file": "assets/img/SC02-KF06c-v2.png"
+  },
+  "VA-2051": {
+   "file": "assets/img/SC02-KF06d.png"
+  },
+  "VA-2052": {
+   "file": "assets/img/SC02-KF07a-v4.png"
+  },
+  "VA-2053": {
+   "file": "assets/img/SC02-KF07c-v7.png"
+  },
+  "VA-2054": {
+   "file": "assets/img/SC02-KF08a.png"
+  },
+  "VA-2055": {
+   "file": "assets/img/SC02-KF08b.png"
+  },
+  "VA-2056": {
+   "file": "assets/img/SC02-KF08d-v3.png"
+  },
+  "VA-2057": {
+   "file": "assets/img/SC02-KF09a.png"
+  },
+  "VA-2058": {
+   "file": "assets/img/SC02-KF10a.png"
+  },
+  "VA-2059": {
+   "file": "assets/img/SC02-KF10c.png"
+  },
+  "VA-2060": {
+   "file": "assets/img/SC02-KF10e.png"
+  },
+  "VA-2061": {
+   "file": "assets/img/SC02-KF10f.png"
+  },
+  "VA-2062": {
+   "file": "assets/img/SC02-KF10h-v2.png"
+  },
+  "VA-2063": {
+   "file": "assets/img/SC02-KF10j.png"
+  },
+  "VA-2064": {
+   "file": "assets/img/SC02-KF10l.png"
+  },
+  "VA-2065": {
+   "file": "assets/img/SC02-KF10m.png"
+  },
+  "VA-2066": {
+   "file": "assets/img/SC02-KF10o.png"
+  },
+  "VA-2107": {
+   "file": "assets/img/hero/SC02-KF01a-bg.png"
+  },
+  "VA-2108": {
+   "file": "assets/img/hero/SC02-KF01a-subject.png"
+  },
+  "VA-2109": {
+   "file": "assets/img/hero/SC02-KF01a-fg.png"
   }
  },
  "tracks": [
@@ -112,213 +235,387 @@
    "clips": [
     {
      "id": "T001",
-     "audio": "assets/voice/MISSING_T001_silence.wav",
+     "audio": "assets/voice/T001_NGUOI_DAN_43fb58f006a6.wav",
      "text": "Đừng kết tội em khi chưa đọc hết.",
      "start": 4.0
     },
     {
      "id": "T001.01",
-     "audio": "assets/voice/MISSING_T001.01_silence.wav",
+     "audio": "assets/voice/T001.01_NGUOI_DAN_7de702c98b68.wav",
      "text": "Đó là câu đầu tiên Huyền nói với chúng tôi.",
      "start": 7.1
     },
     {
      "id": "T001.01.01",
-     "audio": "assets/voice/MISSING_T001.01.01_silence.wav",
+     "audio": "assets/voice/T001.01.01_NGUOI_DAN_sc01hook29.wav",
      "text": "Trong căn phòng ngậm ánh đèn đỏ. Áo dài ôm eo. Son đỏ.",
      "start": 10.2
     },
     {
      "id": "T001.01.02",
-     "audio": "assets/voice/MISSING_T001.01.02_silence.wav",
+     "audio": "assets/voice/T001.01.02_NGUOI_DAN_sc01hook29.wav",
      "text": "Ánh mắt khô và thẳng đến mức Quý đánh rơi cả chiếc mũ.",
-     "start": 15.2
+     "start": 15.76
     },
     {
      "id": "T002",
-     "audio": "assets/voice/MISSING_T002_silence.wav",
+     "audio": "assets/voice/T002_NGUOI_DAN_sc01hook29.wav",
      "text": "Đây là cuốn nhật ký của một cô gái nhà lành, viết khi cô ở trong một ngôi nhà nơi phố đèn đỏ.",
-     "start": 19.4
+     "start": 19.96
     },
     {
      "id": "T002.01",
-     "audio": "assets/voice/MISSING_T002.01_silence.wav",
+     "audio": "assets/voice/T002.01_NGUOI_DAN_sc01hook29.wav",
      "text": "Đọc hết, bạn sẽ phải chọn: lỗi ở cô ấy, hay ở tất cả những người buộc cô ấy phải ngoan.",
-     "start": 25.4
+     "start": 25.96
     },
     {
      "id": "T003",
-     "audio": "assets/voice/MISSING_T003_silence.wav",
+     "audio": "assets/voice/T003_QUY_7fa242ea3fbf.wav",
      "text": "Huyền?",
-     "start": 32.2
+     "start": 32.76
     },
     {
      "id": "T004",
-     "audio": "assets/voice/MISSING_T004_silence.wav",
+     "audio": "assets/voice/T004_NGUOI_DAN_48361c6ad7d9.wav",
      "text": "Phải. Chính là Huyền. Con gái ông phán, Nàng Thơ của cả trường năm nào.",
-     "start": 34.3
+     "start": 34.86
     },
     {
      "id": "T004.01",
-     "audio": "assets/voice/MISSING_T004.01_silence.wav",
+     "audio": "assets/voice/T004.01_NGUOI_DAN_sc01hook29.wav",
      "text": "Hà Nội những năm một chín ba mươi, thời Pháp thuộc.",
-     "start": 40.6
+     "start": 41.16
     },
     {
      "id": "T005",
-     "audio": "assets/voice/MISSING_T005_silence.wav",
+     "audio": "assets/voice/T005_NGUOI_DAN_e2196812fc84.wav",
      "text": "Nhưng khoan đã. Muốn biết vì sao chúng tôi gặp lại Huyền ở nơi này, phải quay về một giờ trước. Khi ấy, Quý còn ngồi trong nhà tôi.",
      "start": 51.6
     },
     {
      "id": "T005.01",
-     "audio": "assets/voice/MISSING_T005.01_silence.wav",
+     "audio": "assets/voice/T005.01_NGUOI_DAN_592719c4adfe.wav",
      "text": "Anh là bạn học cũ, nay dạy học tận thượng du, đã có vợ con, về Hà Nội ít hôm.",
      "start": 60.8
     },
     {
      "id": "T005.02",
-     "audio": "assets/voice/MISSING_T005.02_silence.wav",
+     "audio": "assets/voice/T005.02_NGUOI_DAN_96d05c4c723e.wav",
      "text": "Tôi bỏ học sớm, đi viết báo. Ăn cơm xong, tôi rủ anh ra phố đèn đỏ một vòng.",
      "start": 67.1
     },
     {
      "id": "T005.03",
-     "audio": "assets/voice/MISSING_T005.03_silence.wav",
+     "audio": "assets/voice/T005.03_NGUOI_DAN_5be731ef189c.wav",
      "text": "Quý nhìn tôi như tôi vừa rủ anh đi đốt trường học. Tôi tưởng anh sẽ từ chối.",
      "start": 73.3
     },
     {
      "id": "T007",
-     "audio": "assets/voice/MISSING_T007_silence.wav",
+     "audio": "assets/voice/T007_NGUOI_DAN_395d27a33c7e.wav",
      "text": "Ai dè, ông thầy giáo gật đầu cái rụp. Còn tôi thì muốn xem Hà Nội về đêm đang sống thế nào để viết.",
      "start": 78.9
     },
     {
      "id": "T007.01",
-     "audio": "assets/voice/MISSING_T007.01_silence.wav",
+     "audio": "assets/voice/T007.01_NGUOI_DAN_4426348f1568.wav",
      "text": "Hai đứa đi qua mấy con phố tối, đến trước một ngôi nhà có ánh đèn đỏ hắt ra cửa.",
      "start": 86.2
     },
     {
      "id": "T009",
-     "audio": "assets/voice/MISSING_T009_silence.wav",
+     "audio": "assets/voice/T009_NGUOI_DAN_5c854241eeda.wav",
      "text": "Bà chủ dẫn chúng tôi vào một căn phòng nhỏ rồi khép cửa. Then cửa cài lại sau lưng.",
      "start": 95.0
     },
     {
      "id": "T009.01",
-     "audio": "assets/voice/MISSING_T009.01_silence.wav",
+     "audio": "assets/voice/T009.01_NGUOI_DAN_486f428fbe94.wav",
      "text": "Ánh đèn đỏ hắt lên tường. Khói thuốc lơ lửng. Rèm cửa lay nhẹ.",
      "start": 101.2
     },
     {
      "id": "T009.02",
-     "audio": "assets/voice/MISSING_T009.02_silence.wav",
+     "audio": "assets/voice/T009.02_NGUOI_DAN_c9e12ddeb124.wav",
      "text": "Trên bàn có chai rượu, ba chiếc ly và một chiếc ghế trống. Chúng tôi ngồi chờ.",
      "start": 107.0
     },
     {
      "id": "T009.025",
-     "audio": "assets/voice/MISSING_T009.025_silence.wav",
+     "audio": "assets/voice/T009.025_NGUOI_DAN_0443c8b4793a.wav",
      "text": "Từ phòng bên, tiếng hát và tiếng đàn vọng qua vách. Ngoài hiên, mưa rơi rất nhẹ.",
      "start": 113.2
     },
     {
      "id": "T009.026",
-     "audio": "assets/voice/MISSING_T009.026_silence.wav",
+     "audio": "assets/voice/T009.026_NGUOI_DAN_fa94f64e868a.wav",
      "text": "Rồi ngoài hành lang, tiếng guốc đi qua. Chậm dần. Và dừng lại sau cánh cửa.",
      "start": 119.8
     },
     {
      "id": "T009.026.901",
-     "audio": "assets/voice/MISSING_T009.026.901_silence.wav",
+     "audio": "assets/voice/T009.026.901_NGUOI_DAN_f7fb58621f6d.wav",
      "text": "Quý giữ chặt vành mũ trên gối. Tôi rót rượu mà chưa uống. Hai người cùng nhìn cánh cửa khép.",
      "start": 126.1
     },
     {
      "id": "T009.027",
-     "audio": "assets/voice/MISSING_T009.027_silence.wav",
+     "audio": "assets/voice/T009.027_NGUOI_DAN_c5321d8894b5.wav",
      "text": "Cửa mở. Một người đàn bà mặc áo dài đỏ sẫm bước vào.",
      "start": 144.8
     },
     {
      "id": "T009.028",
-     "audio": "assets/voice/MISSING_T009.028_silence.wav",
+     "audio": "assets/voice/T009.028_NGUOI_DAN_825f5d366be5.wav",
      "text": "Mái tóc đen dài buông xuống vai. Môi tô son đỏ. Gương mặt phảng phất vẻ mệt mỏi.",
      "start": 149.7
     },
     {
      "id": "T009.029",
-     "audio": "assets/voice/MISSING_T009.029_silence.wav",
+     "audio": "assets/voice/T009.029_NGUOI_DAN_e17617246de3.wav",
      "text": "Quý vừa nhìn thấy đã đứng bật dậy. Chiếc mũ rơi xuống nền gạch. Anh không cúi nhặt.",
      "start": 157.0
     },
     {
      "id": "T009.030",
-     "audio": "assets/voice/MISSING_T009.030_silence.wav",
+     "audio": "assets/voice/T009.030_NGUOI_DAN_2583e88758fb.wav",
      "text": "Chỉ nhìn người đàn bà ấy. Rồi bật thốt.",
      "start": 163.2
     },
     {
      "id": "T009.03",
-     "audio": "assets/voice/MISSING_T009.03_silence.wav",
+     "audio": "assets/voice/T009.03_QUY_a795ea57e820.wav",
      "text": "Huyền!",
      "start": 167.1
     },
     {
      "id": "T009.04",
-     "audio": "assets/voice/MISSING_T009.04_silence.wav",
+     "audio": "assets/voice/T009.04_QUY_cb6d3eb5a3d1.wav",
      "text": "Là em thật sao? Sao em lại ở chỗ này?",
      "start": 169.45
     },
     {
      "id": "T009.04.901",
-     "audio": "assets/voice/MISSING_T009.04.901_silence.wav",
+     "audio": "assets/voice/T009.04.901_NGUOI_DAN_6c5438b9fa82.wav",
      "text": "Huyền nhìn Quý một lúc. Khóe môi cô nhếch lên thành một nụ cười rất mệt.",
      "start": 172.85
     },
     {
      "id": "T010",
-     "audio": "assets/voice/MISSING_T010_silence.wav",
+     "audio": "assets/voice/T010_HUYEN_82f0ff1df829.wav",
      "text": "Phấn son dày thế này mà anh vẫn nhận ra. Ngày xưa, anh nhìn em cũng kỹ như thế.",
      "start": 181.05
     },
     {
      "id": "T010.901",
-     "audio": "assets/voice/MISSING_T010.901_silence.wav",
+     "audio": "assets/voice/T010.901_NGUOI_DAN_7506ab6ca5eb.wav",
      "text": "Quý bước nửa bước về phía cô rồi dừng lại. Hai tay buông thõng.",
      "start": 187.55
     },
     {
      "id": "T010.01",
-     "audio": "assets/voice/MISSING_T010.01_silence.wav",
+     "audio": "assets/voice/T010.01_QUY_d8cc4d21f3c6.wav",
      "text": "Ai đã đẩy em ra nông nỗi này?",
      "start": 195.55
     },
     {
      "id": "T011",
-     "audio": "assets/voice/MISSING_T011_silence.wav",
+     "audio": "assets/voice/T011_NGUOI_DAN_f20dd5f19b05.wav",
      "text": "Quý hỏi như thể đời một người chỉ cần tìm ra một thủ phạm là xong. Cô không đáp. Lát sau, cô trở ra với một cuốn nhật ký đã sờn gáy, đặt nó trước mặt tôi.",
      "start": 202.25
     },
     {
      "id": "T011.901",
-     "audio": "assets/voice/MISSING_T011.901_silence.wav",
+     "audio": "assets/voice/T011.901_NGUOI_DAN_ea7a91f6dee9.wav",
      "text": "Huyền ngồi xuống chiếc ghế trống. Tay cô rời bìa nhật ký rất chậm. Quý vẫn đứng sững.",
      "start": 213.55
     },
     {
      "id": "T011.01",
-     "audio": "assets/voice/MISSING_T011.01_silence.wav",
+     "audio": "assets/voice/T011.01_HUYEN_da777fbae6b0.wav",
      "text": "Muốn biết vì sao, thì đọc từ đầu. Đừng cắt lấy đoạn giữa rồi kết tội em.",
      "start": 223.85
     },
     {
      "id": "T012",
-     "audio": "assets/voice/MISSING_T012_silence.wav",
+     "audio": "assets/voice/T012_NGUOI_DAN_49626114b325.wav",
      "text": "Cả câu chuyện đời cô nằm trong đó. Cũng chính là *Làm Đĩ*, cuốn tiểu thuyết Vũ Trọng Phụng từng đăng trên báo Sông Hương, bản sách Mai Lĩnh năm một chín ba chín. Tôi mở trang đầu.",
      "start": 232.55
+    },
+    {
+     "id": "T012.902",
+     "audio": "assets/voice/T012.902_NGUOI_DAN_2c8d7cfb7aaf.wav",
+     "text": "Trang giấy trắng mở ra. Tiếng hát qua vách xa dần. Thay vào đó là tiếng trống trường, tiếng ve, và nắng sớm trên sân gạch.",
+     "start": 253.25
+    },
+    {
+     "id": "T016",
+     "audio": "assets/voice/T016_NGUOI_DAN_05efc5181ab3.wav",
+     "text": "Huyền mười sáu tuổi, áo dài trắng, tóc đen dài xõa xuống lưng, cặp sách ôm trước ngực như một tấm khiên.",
+     "start": 263.14
+    },
+    {
+     "id": "T017",
+     "audio": "assets/voice/T017_NGUOI_DAN_1b26218927d1.wav",
+     "text": "Cả lớp năm ấy có một quy luật ngầm: Huyền cứ ngẩng lên là mấy ông bàn sau tự động biến thành thi sĩ.",
+     "start": 275.23
+    },
+    {
+     "id": "T017.01",
+     "audio": "assets/voice/T017.01_NGUOI_DAN_d75d2f654fbf.wav",
+     "text": "Chép bài thì ít. Làm thơ tặng Huyền thì nhiều. Simp từ thời chưa có chữ simp.",
+     "start": 281.84
+    },
+    {
+     "id": "T018",
+     "audio": "assets/voice/T018_QUY_6cfec41abe59.wav",
+     "text": "Mày thấy không, tao mới làm tặng cô ấy bài thơ tám khổ.",
+     "start": 288.25
+    },
+    {
+     "id": "T019",
+     "audio": "assets/voice/T019_NGUOI_DAN_bce8ebd8a3c2.wav",
+     "text": "Bài thơ tám khổ ấy Quý cất kỹ tới tận cuối năm, không dám đưa. Nó bảo đấy là manifest. Manifest kiểu gì mà người ta còn chưa biết mình tồn tại.",
+     "start": 295.22
+    },
+    {
+     "id": "T020",
+     "audio": "assets/voice/T020_NGUOI_DAN_bd32b7351328.wav",
+     "text": "Cả trường giữ hình ảnh Huyền y như thế: gọn gàng, sạch sẽ, không một vết xước. Cho tới khi cô tan học và bước chân về nhà.",
+     "start": 310.43
+    },
+    {
+     "id": "T020.901",
+     "audio": "assets/voice/T020.901_NGUOI_DAN_12a39af10733.wav",
+     "text": "Nhà ông phán có đèn điện sáng trưng, đồ gỗ Tây bóng loáng. Khá giả và tân thời bên ngoài, cổ hủ bên trong.",
+     "start": 319.64
+    },
+    {
+     "id": "T020.01",
+     "audio": "assets/voice/T020.01_NGUOI_DAN_e37ada686103.wav",
+     "text": "Mở cửa nhà ra, thứ đầu tiên đập vào mắt không phải sự bình yên — mà là bộ vét thẳng tắp như thước kẻ của cha cô.",
+     "start": 332.45
+    },
+    {
+     "id": "T020.02",
+     "audio": "assets/voice/T020.02_NGUOI_DAN_7d1c40ab3294.wav",
+     "text": "Ông là ông phán, viên chức người Việt làm giấy tờ cho sở Pháp, lương cao, đi đâu cũng chỉn chu từ cổ áo tới gót giày.",
+     "start": 340.42
+    },
+    {
+     "id": "T020.04",
+     "audio": "assets/voice/T020.04_NGUOI_DAN_23fa26a3e653.wav",
+     "text": "Huyền lớn lên trong ngôi nhà ấy. Ban ngày, cô học cách làm một đứa con gái ngoan. Tối về, cha mẹ đóng cửa buồng, còn cô nằm nghe tiếng đồng hồ quả lắc ngoài phòng khách. Không ai thấy có gì cần phải giải thích.",
+     "start": 353.19
+    },
+    {
+     "id": "T020.05",
+     "audio": "assets/voice/T020.05_NGUOI_DAN_8ecc90152812.wav",
+     "text": "Nhưng tuổi dậy thì không chịu yên như thế. Càng lớn, Huyền càng nhận ra người lớn có một đời sống khác sau cánh cửa buồng. Ai cũng biết, chỉ riêng cô là không được hỏi. Ngày nay còn có điện thoại để lén tra. Huyền chỉ có cánh cửa buồng và trí tưởng tượng. Người đầu tiên cô hỏi là mẹ.",
+     "start": 367.44
+    },
+    {
+     "id": "T021",
+     "audio": "assets/voice/T021_NGUOI_DAN_90f088dceb40.wav",
+     "text": "Một buổi chiều, nắng nghiêng qua khung cửa gỗ. Mẹ Huyền ngồi cúi đầu khâu áo, mũi kim đều tăm tắp. Huyền ngồi cạnh mẹ, ngập ngừng rồi buột miệng hỏi đúng điều cả nhà luôn né tránh.",
+     "start": 390.69
+    },
+    {
+     "id": "T021.01",
+     "audio": "assets/voice/T021.01_HUYEN_d3693d1be219.wav",
+     "text": "Mẹ này, con hỏi thật nhé… Sao hai vợ chồng ngủ chung một buồng rồi lại có em bé? Em bé ở đâu ra hả mẹ?",
+     "start": 403.7
+    },
+    {
+     "id": "T021.02",
+     "audio": "assets/voice/T021.02_NGUOI_DAN_36a6aa1c333a.wav",
+     "text": "Mũi kim trên tay bà khựng hẳn lại. Bà vẫn cúi gằm, không ngẩng lên nhìn con.",
+     "start": 414.41
+    },
+    {
+     "id": "T022",
+     "audio": "assets/voice/T022_ME_HUYEN_ddac003db9eb.wav",
+     "text": "Con gái con đứa! Hỏi những chuyện ấy làm gì?",
+     "start": 420.14
+    },
+    {
+     "id": "T023",
+     "audio": "assets/voice/T023_HUYEN_e803e312b9d2.wav",
+     "text": "Con chỉ muốn biết thôi. Sao ai cũng biết mà chẳng ai chịu nói?",
+     "start": 423.07
+    },
+    {
+     "id": "T024",
+     "audio": "assets/voice/T024_ME_HUYEN_59ce57da64d9.wav",
+     "text": "Bao giờ lấy chồng khắc rõ. Vào buồng học bài!",
+     "start": 430.74
+    },
+    {
+     "id": "T024.901",
+     "audio": "assets/voice/T024.901_NGUOI_DAN_65d1adccd838.wav",
+     "text": "Cửa buồng khép lại trước mặt Huyền. Tiếng cắt chỉ của mẹ cũng im bặt.",
+     "start": 434.03
+    },
+    {
+     "id": "T024.01",
+     "audio": "assets/voice/T024.01_NGUOI_DAN_3372a88b9b21.wav",
+     "text": "Thời ấy, con gái học chữ thì ít, học ngoan thì nhiều.",
+     "start": 443.08
+    },
+    {
+     "id": "T024.02",
+     "audio": "assets/voice/T024.02_NGUOI_DAN_ba90051f3af6.wav",
+     "text": "Công, dung, ngôn, hạnh nghe rất sang; nói trắng ra là phải đẹp, phải khéo, phải ít nói, phải biết nhường.",
+     "start": 447.63
+    },
+    {
+     "id": "T024.03",
+     "audio": "assets/voice/T024.03_NGUOI_DAN_6eddec6214a9.wav",
+     "text": "Chuyện người lớn thì không được hỏi. Nhưng ngoan là ngoan thế nào? Giữ mình là giữ khỏi cái gì? Không ai nói rõ.",
+     "start": 455.86
+    },
+    {
+     "id": "T024.04",
+     "audio": "assets/voice/T024.04_NGUOI_DAN_02032ef772c8.wav",
+     "text": "Người lớn sợ một đứa con gái biết quá sớm, nhưng lại không sợ nó chẳng biết gì rồi tự trả giá.",
+     "start": 464.81
+    },
+    {
+     "id": "T024.05",
+     "audio": "assets/voice/T024.05_NGUOI_DAN_6bfa7f474f29.wav",
+     "text": "Nghe có quen không? Ai từng qua tuổi dậy thì chắc hiểu cảm giác của Huyền lúc này: người lớn bảo mình đã lớn, nhưng câu hỏi lớn nhất của tuổi mới lớn lại bị cấm.",
+     "start": 472.0
+    },
+    {
+     "id": "T024.06",
+     "audio": "assets/voice/T024.06_NGUOI_DAN_794207299a0d.wav",
+     "text": "Họ gọi tò mò là hư, gọi im lặng là ngoan.",
+     "start": 482.71
+    },
+    {
+     "id": "T024.07",
+     "audio": "assets/voice/T024.07_NGUOI_DAN_e41cec5db332.wav",
+     "text": "Sau cánh cửa buồng, khi đèn đã tắt, người lớn làm gì với nhau — câu ấy, Huyền phải tự đi tìm.",
+     "start": 487.02
+    },
+    {
+     "id": "T025",
+     "audio": "assets/voice/T025_NGUOI_DAN_8ccee11bbaa2.wav",
+     "text": "“Khắc rõ” nghe như lời dạy, thật ra là cách người lớn trốn một câu hỏi khó. Họ tưởng im lặng là giữ con trong sạch. Nhưng đứa trẻ không vì thế mà hết tò mò. Nó chỉ học được hai điều: cơ thể mình là chuyện đáng xấu hổ, còn câu trả lời thì phải tự đi nhặt ngoài đường.",
+     "start": 494.31
+    },
+    {
+     "id": "T025.01",
+     "audio": "assets/voice/T025.01_NGUOI_DAN_0bf5a5efb37a.wav",
+     "text": "Vài tháng sau, Huyền lại làm một chuyện khiến cả nhà nổi sóng.",
+     "start": 512.44
+    },
+    {
+     "id": "T025.02",
+     "audio": "assets/voice/T025.02_NGUOI_DAN_f73af86fdbd3.wav",
+     "text": "Lần này không phải bằng một câu hỏi. Chỉ bằng một thứ rất nhỏ cô mặc trên người, nhỏ đến mức cha cô nhìn thấy là gọi thẳng con gái mình là đồ đĩ.",
+     "start": 516.83
     }
    ]
   },
@@ -329,24 +626,24 @@
     {
      "id": "SC01-KF01a",
      "start": 0.0,
-     "end": 4.0,
+     "end": 10.2,
      "layer": {
       "fx": "cinematic-fullbleed",
       "picture": "VA-2001",
       "focal": [
-       0.5,
-       0.4
+       0.36,
+       0.3
       ],
       "camera": {
        "move": "establishing-push",
-       "zoom_from": 1.0,
-       "zoom_to": 1.05,
-       "pan_x": 0.012,
+       "zoom_from": 1.02,
+       "zoom_to": 1.045,
+       "pan_x": 0.008,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "smooth"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
@@ -354,63 +651,98 @@
       "particle_options": {
        "count": 12,
        "radius_px": [
-        24,
-        52
+        6,
+        16
        ],
-       "blur_px": 14,
+       "blur_px": 8,
        "speed": [
-        2,
-        1
+        2.5,
+        1.25
        ],
-       "strength": 0.55,
-       "seed": 912
-      }
+       "strength": 0.35,
+       "seed": 912,
+       "exclude": [
+        [
+         0.25,
+         0.05,
+         0.75,
+         0.7
+        ]
+       ]
+      },
+      "depth_stack": [
+       {
+        "picture": "VA-2101",
+        "role": "background",
+        "parallax_px": 4,
+        "blur_px": 2.0,
+        "scale_from": 1.0,
+        "scale_to": 1.015
+       },
+       {
+        "picture": "VA-2102",
+        "role": "subject",
+        "parallax_px": 10,
+        "blur_px": 0.0,
+        "scale_from": 1.0,
+        "scale_to": 1.035
+       },
+       {
+        "picture": "VA-2103",
+        "role": "foreground",
+        "parallax_px": 24,
+        "blur_px": 4.0,
+        "scale_from": 1.0,
+        "scale_to": 1.06
+       }
+      ],
+      "particle_between": "subject-foreground"
      }
     },
     {
-     "id": "SC01-KF01b",
-     "start": 4.0,
-     "end": 7.1,
+     "id": "SC01-KF01d",
+     "start": 10.2,
+     "end": 15.76,
      "layer": {
       "fx": "cinematic-fullbleed",
-      "picture": "VA-2001",
+      "picture": "VA-2002",
       "focal": [
-       0.5,
-       0.4
+       0.6,
+       0.22
       ],
       "camera": {
-       "move": "quiet-hold",
+       "move": "profile-drift",
        "zoom_from": 1.02,
-       "zoom_to": 1.04,
+       "zoom_to": 1.032,
        "pan_x": -0.012,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "smooth"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 22,
+       "count": 12,
        "radius_px": [
-        4,
-        10
+        6,
+        16
        ],
-       "blur_px": 4,
+       "blur_px": 8,
        "speed": [
-        2,
-        1
+        3,
+        1.5
        ],
-       "strength": 0.4,
-       "seed": 913,
+       "strength": 0.35,
+       "seed": 915,
        "exclude": [
         [
-         0.3,
-         0.1,
-         0.7,
-         0.65
+         0.25,
+         0.05,
+         0.75,
+         0.7
         ]
        ]
       }
@@ -421,122 +753,32 @@
      }
     },
     {
-     "id": "SC01-KF01c",
-     "start": 7.1,
-     "end": 10.2,
-     "layer": {
-      "fx": "cinematic-fullbleed",
-      "picture": "VA-2001",
-      "focal": [
-       0.5,
-       0.4
-      ],
-      "camera": {
-       "move": "profile-drift",
-       "zoom_from": 1.04,
-       "zoom_to": 1.05,
-       "pan_x": 0.012,
-       "pan_y": 0.0,
-       "ease": "smoothstep"
-      },
-      "foreground": "red-glow",
-      "flicker": true,
-      "grade": "redlight-teal",
-      "grain": 0.01,
-      "vignette": "soft",
-      "letterbox_ratio": 0.0444,
-      "particle_options": {
-       "count": 16,
-       "radius_px": [
-        10,
-        24
-       ],
-       "blur_px": 8,
-       "speed": [
-        3,
-        1.5
-       ],
-       "strength": 0.5,
-       "seed": 914
-      }
-     },
-     "transition": {
-      "fx": "dissolve",
-      "seconds": 0.35
-     }
-    },
-    {
-     "id": "SC01-KF01d",
-     "start": 10.2,
-     "end": 15.2,
-     "layer": {
-      "fx": "cinematic-fullbleed",
-      "picture": "VA-2002",
-      "focal": [
-       0.5,
-       0.4
-      ],
-      "camera": {
-       "move": "profile-drift",
-       "zoom_from": 1.04,
-       "zoom_to": 1.05,
-       "pan_x": -0.012,
-       "pan_y": 0.0,
-       "ease": "smoothstep"
-      },
-      "foreground": "red-glow",
-      "flicker": true,
-      "grade": "redlight-teal",
-      "grain": 0.01,
-      "vignette": "soft",
-      "letterbox_ratio": 0.0444,
-      "particle_options": {
-       "count": 16,
-       "radius_px": [
-        10,
-        24
-       ],
-       "blur_px": 8,
-       "speed": [
-        3,
-        1.5
-       ],
-       "strength": 0.5,
-       "seed": 915
-      }
-     },
-     "transition": {
-      "fx": "dissolve",
-      "seconds": 0.35
-     }
-    },
-    {
      "id": "SC01-KF01e",
-     "start": 15.2,
-     "end": 19.4,
+     "start": 15.76,
+     "end": 19.96,
      "layer": {
       "fx": "cinematic-fullbleed",
       "picture": "VA-2003",
       "focal": [
-       0.5,
-       0.4
+       0.36,
+       0.44
       ],
       "camera": {
        "move": "macro-push",
-       "zoom_from": 1.0,
-       "zoom_to": 1.1,
-       "pan_x": 0.012,
+       "zoom_from": 1.02,
+       "zoom_to": 1.08,
+       "pan_x": 0.006,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "smooth"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 42,
+       "count": 12,
        "radius_px": [
         2,
         5
@@ -550,10 +792,10 @@
        "seed": 916,
        "exclude": [
         [
-         0.3,
-         0.1,
-         0.7,
-         0.65
+         0.25,
+         0.05,
+         0.75,
+         0.7
         ]
        ]
       }
@@ -565,31 +807,31 @@
     },
     {
      "id": "SC01-KF02a",
-     "start": 19.4,
-     "end": 25.4,
+     "start": 19.96,
+     "end": 25.96,
      "layer": {
       "fx": "cinematic-fullbleed",
       "picture": "VA-2004",
       "focal": [
-       0.5,
-       0.4
+       0.42,
+       0.63
       ],
       "camera": {
        "move": "macro-push",
-       "zoom_from": 1.0,
-       "zoom_to": 1.1,
-       "pan_x": -0.012,
+       "zoom_from": 1.02,
+       "zoom_to": 1.08,
+       "pan_x": -0.006,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "smooth"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 42,
+       "count": 12,
        "radius_px": [
         2,
         5
@@ -603,10 +845,10 @@
        "seed": 917,
        "exclude": [
         [
-         0.3,
-         0.1,
-         0.7,
-         0.65
+         0.25,
+         0.05,
+         0.75,
+         0.7
         ]
        ]
       }
@@ -618,42 +860,50 @@
     },
     {
      "id": "SC01-KF02b",
-     "start": 25.4,
-     "end": 32.2,
+     "start": 25.96,
+     "end": 32.76,
      "layer": {
       "fx": "cinematic-fullbleed",
       "picture": "VA-2005",
       "focal": [
-       0.5,
-       0.4
+       0.47,
+       0.36
       ],
       "camera": {
        "move": "profile-drift",
-       "zoom_from": 1.04,
-       "zoom_to": 1.05,
+       "zoom_from": 1.02,
+       "zoom_to": 1.032,
        "pan_x": 0.012,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "smooth"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 16,
+       "count": 12,
        "radius_px": [
-        10,
-        24
+        6,
+        16
        ],
        "blur_px": 8,
        "speed": [
         3,
         1.5
        ],
-       "strength": 0.5,
-       "seed": 918
+       "strength": 0.35,
+       "seed": 918,
+       "exclude": [
+        [
+         0.25,
+         0.05,
+         0.75,
+         0.7
+        ]
+       ]
       }
      },
      "transition": {
@@ -663,31 +913,31 @@
     },
     {
      "id": "SC01-KF03a",
-     "start": 32.2,
-     "end": 34.3,
+     "start": 32.76,
+     "end": 34.86,
      "layer": {
       "fx": "cinematic-fullbleed",
       "picture": "VA-2006",
       "focal": [
-       0.5,
-       0.4
+       0.68,
+       0.3
       ],
       "camera": {
        "move": "quiet-hold",
        "zoom_from": 1.02,
-       "zoom_to": 1.04,
-       "pan_x": -0.012,
+       "zoom_to": 1.026,
+       "pan_x": -0.003,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "linear"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 22,
+       "count": 12,
        "radius_px": [
         4,
         10
@@ -697,14 +947,14 @@
         2,
         1
        ],
-       "strength": 0.4,
+       "strength": 0.35,
        "seed": 919,
        "exclude": [
         [
-         0.3,
-         0.1,
-         0.7,
-         0.65
+         0.25,
+         0.05,
+         0.75,
+         0.7
         ]
        ]
       }
@@ -716,42 +966,50 @@
     },
     {
      "id": "SC01-KF04a",
-     "start": 34.3,
-     "end": 40.6,
+     "start": 34.86,
+     "end": 40.7,
      "layer": {
       "fx": "cinematic-fullbleed",
       "picture": "VA-2006",
       "focal": [
-       0.5,
-       0.4
+       0.6725,
+       0.3
       ],
       "camera": {
        "move": "profile-drift",
-       "zoom_from": 1.04,
-       "zoom_to": 1.05,
-       "pan_x": 0.012,
+       "zoom_from": 1.026,
+       "zoom_to": 1.038,
+       "pan_x": -0.012,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "linear"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 16,
+       "count": 12,
        "radius_px": [
-        10,
-        24
+        6,
+        16
        ],
        "blur_px": 8,
        "speed": [
         3,
         1.5
        ],
-       "strength": 0.5,
-       "seed": 920
+       "strength": 0.35,
+       "seed": 920,
+       "exclude": [
+        [
+         0.25,
+         0.05,
+         0.75,
+         0.7
+        ]
+       ]
       }
      },
      "transition": {
@@ -761,25 +1019,25 @@
     },
     {
      "id": "SC01-KF04b",
-     "start": 40.6,
-     "end": 43.1,
+     "start": 40.7,
+     "end": 43.2,
      "layer": {
       "fx": "cinematic-fullbleed",
       "picture": "VA-2007",
       "focal": [
-       0.5,
-       0.4
+       0.4,
+       0.3
       ],
       "camera": {
        "move": "pull-back",
-       "zoom_from": 1.05,
-       "zoom_to": 1.0,
-       "pan_x": -0.012,
+       "zoom_from": 1.045,
+       "zoom_to": 1.025,
+       "pan_x": -0.007,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "smooth"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
@@ -787,16 +1045,24 @@
       "particle_options": {
        "count": 12,
        "radius_px": [
-        24,
-        52
+        6,
+        16
        ],
        "blur_px": 14,
        "speed": [
         2,
         1
        ],
-       "strength": 0.55,
-       "seed": 921
+       "strength": 0.35,
+       "seed": 921,
+       "exclude": [
+        [
+         0.25,
+         0.05,
+         0.75,
+         0.7
+        ]
+       ]
       }
      },
      "transition": {
@@ -806,31 +1072,31 @@
     },
     {
      "id": "SC01-KF04c",
-     "start": 43.1,
-     "end": 45.6,
+     "start": 43.2,
+     "end": 45.7,
      "layer": {
       "fx": "cinematic-fullbleed",
       "picture": "VA-2008",
       "focal": [
-       0.5,
-       0.4
+       0.56,
+       0.34
       ],
       "camera": {
        "move": "quiet-hold",
        "zoom_from": 1.02,
-       "zoom_to": 1.04,
-       "pan_x": 0.012,
+       "zoom_to": 1.026,
+       "pan_x": 0.003,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "smooth"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 22,
+       "count": 12,
        "radius_px": [
         4,
         10
@@ -840,14 +1106,14 @@
         2,
         1
        ],
-       "strength": 0.4,
+       "strength": 0.35,
        "seed": 922,
        "exclude": [
         [
-         0.3,
-         0.1,
-         0.7,
-         0.65
+         0.25,
+         0.05,
+         0.75,
+         0.7
         ]
        ]
       }
@@ -859,78 +1125,55 @@
     },
     {
      "id": "SC01-KF02_BLK",
-     "start": 45.6,
-     "end": 48.6,
+     "start": 45.7,
+     "end": 48.7,
      "layer": {
       "fx": "cinematic-fullbleed",
       "picture": "VA-2009",
       "focal": [
-       0.5,
-       0.4
+       0.3,
+       0.33
       ],
       "camera": {
        "move": "quiet-hold",
        "zoom_from": 1.02,
-       "zoom_to": 1.04,
-       "pan_x": -0.012,
+       "zoom_to": 1.026,
+       "pan_x": -0.003,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "smooth"
       },
-      "foreground": "red-glow",
-      "flicker": true,
-      "grade": "redlight-teal",
+      "flicker": false,
+      "grade": "none",
       "grain": 0.01,
       "vignette": "soft",
-      "letterbox_ratio": 0.0444,
-      "particle_options": {
-       "count": 22,
-       "radius_px": [
-        4,
-        10
-       ],
-       "blur_px": 4,
-       "speed": [
-        2,
-        1
-       ],
-       "strength": 0.4,
-       "seed": 923,
-       "exclude": [
-        [
-         0.3,
-         0.1,
-         0.7,
-         0.65
-        ]
-       ]
-      }
+      "letterbox_ratio": 0.0444
      },
      "transition": {
-      "fx": "dissolve",
-      "seconds": 0.35
+      "fx": "fade-black",
+      "seconds": 0.7
      }
     },
     {
      "id": "SC01-KF03_H1",
-     "start": 48.6,
+     "start": 48.7,
      "end": 51.6,
      "layer": {
       "fx": "cinematic-fullbleed",
       "picture": "VA-2010",
       "focal": [
-       0.5,
-       0.4
+       0.32,
+       0.24
       ],
       "camera": {
        "move": "establishing-push",
-       "zoom_from": 1.0,
-       "zoom_to": 1.05,
-       "pan_x": 0.012,
+       "zoom_from": 1.02,
+       "zoom_to": 1.045,
+       "pan_x": 0.008,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "smooth"
       },
       "foreground": "candle-bokeh",
-      "flicker": true,
+      "flicker": false,
       "grade": "warm-home",
       "grain": 0.01,
       "vignette": "soft",
@@ -938,21 +1181,29 @@
       "particle_options": {
        "count": 12,
        "radius_px": [
-        24,
-        52
+        6,
+        16
        ],
        "blur_px": 14,
        "speed": [
         2,
         1
        ],
-       "strength": 0.468,
-       "seed": 924
+       "strength": 0.35,
+       "seed": 924,
+       "exclude": [
+        [
+         0.25,
+         0.05,
+         0.75,
+         0.7
+        ]
+       ]
       }
      },
      "transition": {
-      "fx": "dissolve",
-      "seconds": 0.35
+      "fx": "fade-black",
+      "seconds": 0.7
      }
     },
     {
@@ -963,36 +1214,44 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2011",
       "focal": [
-       0.5,
-       0.4
+       0.56,
+       0.35
       ],
       "camera": {
        "move": "profile-drift",
-       "zoom_from": 1.04,
-       "zoom_to": 1.05,
+       "zoom_from": 1.02,
+       "zoom_to": 1.032,
        "pan_x": -0.012,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "linear"
       },
       "foreground": "candle-bokeh",
-      "flicker": true,
+      "flicker": false,
       "grade": "warm-home",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 16,
+       "count": 12,
        "radius_px": [
-        10,
-        24
+        6,
+        16
        ],
        "blur_px": 8,
        "speed": [
         3,
         1.5
        ],
-       "strength": 0.425,
-       "seed": 925
+       "strength": 0.35,
+       "seed": 925,
+       "exclude": [
+        [
+         0.25,
+         0.05,
+         0.75,
+         0.7
+        ]
+       ]
       }
      },
      "transition": {
@@ -1008,36 +1267,44 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2011",
       "focal": [
-       0.5,
-       0.4
+       0.548,
+       0.35
       ],
       "camera": {
        "move": "profile-drift",
-       "zoom_from": 1.04,
-       "zoom_to": 1.05,
-       "pan_x": 0.012,
+       "zoom_from": 1.032,
+       "zoom_to": 1.044,
+       "pan_x": -0.012,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "linear"
       },
-      "foreground": "red-glow",
-      "flicker": true,
-      "grade": "redlight-teal",
+      "foreground": "candle-bokeh",
+      "flicker": false,
+      "grade": "warm-home",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 16,
+       "count": 12,
        "radius_px": [
-        10,
-        24
+        6,
+        16
        ],
        "blur_px": 8,
        "speed": [
         3,
         1.5
        ],
-       "strength": 0.5,
-       "seed": 926
+       "strength": 0.35,
+       "seed": 926,
+       "exclude": [
+        [
+         0.25,
+         0.05,
+         0.75,
+         0.7
+        ]
+       ]
       }
      },
      "transition": {
@@ -1053,25 +1320,25 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2012",
       "focal": [
-       0.5,
-       0.4
+       0.62,
+       0.32
       ],
       "camera": {
        "move": "quiet-hold",
        "zoom_from": 1.02,
-       "zoom_to": 1.04,
-       "pan_x": -0.012,
+       "zoom_to": 1.026,
+       "pan_x": -0.003,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "linear"
       },
       "foreground": "candle-bokeh",
-      "flicker": true,
+      "flicker": false,
       "grade": "warm-home",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 22,
+       "count": 12,
        "radius_px": [
         4,
         10
@@ -1085,10 +1352,10 @@
        "seed": 927,
        "exclude": [
         [
-         0.3,
-         0.1,
-         0.7,
-         0.65
+         0.25,
+         0.05,
+         0.75,
+         0.7
         ]
        ]
       }
@@ -1106,36 +1373,44 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2012",
       "focal": [
-       0.5,
-       0.4
+       0.6125,
+       0.32
       ],
       "camera": {
        "move": "profile-drift",
-       "zoom_from": 1.04,
-       "zoom_to": 1.05,
-       "pan_x": 0.012,
+       "zoom_from": 1.026,
+       "zoom_to": 1.038,
+       "pan_x": -0.012,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "linear"
       },
-      "foreground": "red-glow",
-      "flicker": true,
-      "grade": "redlight-teal",
+      "foreground": "candle-bokeh",
+      "flicker": false,
+      "grade": "warm-home",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 16,
+       "count": 12,
        "radius_px": [
-        10,
-        24
+        6,
+        16
        ],
        "blur_px": 8,
        "speed": [
         3,
         1.5
        ],
-       "strength": 0.5,
-       "seed": 928
+       "strength": 0.35,
+       "seed": 928,
+       "exclude": [
+        [
+         0.25,
+         0.05,
+         0.75,
+         0.7
+        ]
+       ]
       }
      },
      "transition": {
@@ -1151,36 +1426,44 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2013",
       "focal": [
-       0.5,
-       0.4
+       0.3,
+       0.35
       ],
       "camera": {
        "move": "profile-drift",
-       "zoom_from": 1.04,
-       "zoom_to": 1.05,
+       "zoom_from": 1.02,
+       "zoom_to": 1.032,
        "pan_x": -0.012,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "smooth"
       },
       "foreground": "candle-bokeh",
-      "flicker": true,
+      "flicker": false,
       "grade": "warm-home",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 16,
+       "count": 12,
        "radius_px": [
-        10,
-        24
+        6,
+        16
        ],
        "blur_px": 8,
        "speed": [
         3,
         1.5
        ],
-       "strength": 0.425,
-       "seed": 929
+       "strength": 0.35,
+       "seed": 929,
+       "exclude": [
+        [
+         0.25,
+         0.05,
+         0.75,
+         0.7
+        ]
+       ]
       }
      },
      "transition": {
@@ -1196,37 +1479,22 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2014",
       "focal": [
-       0.5,
-       0.4
+       0.7,
+       0.38
       ],
       "camera": {
        "move": "pull-back",
-       "zoom_from": 1.05,
-       "zoom_to": 1.0,
-       "pan_x": 0.012,
+       "zoom_from": 1.045,
+       "zoom_to": 1.025,
+       "pan_x": 0.007,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "linear"
       },
-      "foreground": "candle-bokeh",
-      "flicker": true,
+      "flicker": false,
       "grade": "warm-home",
       "grain": 0.01,
       "vignette": "soft",
-      "letterbox_ratio": 0.0444,
-      "particle_options": {
-       "count": 12,
-       "radius_px": [
-        24,
-        52
-       ],
-       "blur_px": 14,
-       "speed": [
-        2,
-        1
-       ],
-       "strength": 0.468,
-       "seed": 930
-      }
+      "letterbox_ratio": 0.0444
      },
      "transition": {
       "fx": "dissolve",
@@ -1241,37 +1509,22 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2014",
       "focal": [
-       0.5,
-       0.4
+       0.7075,
+       0.38
       ],
       "camera": {
        "move": "establishing-push",
-       "zoom_from": 1.0,
+       "zoom_from": 1.025,
        "zoom_to": 1.05,
-       "pan_x": -0.012,
+       "pan_x": 0.008,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "linear"
       },
-      "foreground": "candle-bokeh",
-      "flicker": true,
+      "flicker": false,
       "grade": "warm-home",
       "grain": 0.01,
       "vignette": "soft",
-      "letterbox_ratio": 0.0444,
-      "particle_options": {
-       "count": 12,
-       "radius_px": [
-        24,
-        52
-       ],
-       "blur_px": 14,
-       "speed": [
-        2,
-        1
-       ],
-       "strength": 0.468,
-       "seed": 931
-      }
+      "letterbox_ratio": 0.0444
      },
      "transition": {
       "fx": "dissolve",
@@ -1286,19 +1539,19 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2015",
       "focal": [
-       0.5,
-       0.4
+       0.63,
+       0.45
       ],
       "camera": {
        "move": "establishing-push",
-       "zoom_from": 1.0,
-       "zoom_to": 1.05,
-       "pan_x": 0.012,
+       "zoom_from": 1.02,
+       "zoom_to": 1.045,
+       "pan_x": 0.008,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "linear"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
@@ -1306,16 +1559,24 @@
       "particle_options": {
        "count": 12,
        "radius_px": [
-        24,
-        52
+        6,
+        16
        ],
        "blur_px": 14,
        "speed": [
         2,
         1
        ],
-       "strength": 0.55,
-       "seed": 932
+       "strength": 0.35,
+       "seed": 932,
+       "exclude": [
+        [
+         0.25,
+         0.05,
+         0.75,
+         0.7
+        ]
+       ]
       }
      },
      "transition": {
@@ -1331,36 +1592,44 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2015",
       "focal": [
-       0.5,
-       0.4
+       0.64,
+       0.45
       ],
       "camera": {
        "move": "profile-drift",
-       "zoom_from": 1.04,
-       "zoom_to": 1.05,
-       "pan_x": -0.012,
+       "zoom_from": 1.045,
+       "zoom_to": 1.057,
+       "pan_x": 0.012,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "linear"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 16,
+       "count": 12,
        "radius_px": [
-        10,
-        24
+        6,
+        16
        ],
        "blur_px": 8,
        "speed": [
         3,
         1.5
        ],
-       "strength": 0.5,
-       "seed": 933
+       "strength": 0.35,
+       "seed": 933,
+       "exclude": [
+        [
+         0.25,
+         0.05,
+         0.75,
+         0.7
+        ]
+       ]
       }
      },
      "transition": {
@@ -1376,36 +1645,44 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2016",
       "focal": [
-       0.5,
-       0.4
+       0.53,
+       0.45
       ],
       "camera": {
        "move": "profile-drift",
-       "zoom_from": 1.04,
-       "zoom_to": 1.05,
+       "zoom_from": 1.02,
+       "zoom_to": 1.032,
        "pan_x": 0.012,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "linear"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 16,
+       "count": 12,
        "radius_px": [
-        10,
-        24
+        6,
+        16
        ],
        "blur_px": 8,
        "speed": [
         3,
         1.5
        ],
-       "strength": 0.5,
-       "seed": 934
+       "strength": 0.35,
+       "seed": 934,
+       "exclude": [
+        [
+         0.25,
+         0.05,
+         0.75,
+         0.7
+        ]
+       ]
       }
      },
      "transition": {
@@ -1421,36 +1698,44 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2016",
       "focal": [
-       0.5,
-       0.4
+       0.542,
+       0.45
       ],
       "camera": {
        "move": "profile-drift",
-       "zoom_from": 1.04,
-       "zoom_to": 1.05,
-       "pan_x": -0.012,
+       "zoom_from": 1.032,
+       "zoom_to": 1.044,
+       "pan_x": 0.012,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "linear"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 16,
+       "count": 12,
        "radius_px": [
-        10,
-        24
+        6,
+        16
        ],
        "blur_px": 8,
        "speed": [
         3,
         1.5
        ],
-       "strength": 0.5,
-       "seed": 935
+       "strength": 0.35,
+       "seed": 935,
+       "exclude": [
+        [
+         0.25,
+         0.05,
+         0.75,
+         0.7
+        ]
+       ]
       }
      },
      "transition": {
@@ -1466,19 +1751,19 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2017",
       "focal": [
-       0.5,
-       0.4
+       0.6,
+       0.55
       ],
       "camera": {
        "move": "establishing-push",
-       "zoom_from": 1.0,
-       "zoom_to": 1.05,
-       "pan_x": 0.012,
+       "zoom_from": 1.02,
+       "zoom_to": 1.045,
+       "pan_x": 0.008,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "smooth"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
@@ -1486,16 +1771,24 @@
       "particle_options": {
        "count": 12,
        "radius_px": [
-        24,
-        52
+        6,
+        16
        ],
        "blur_px": 14,
        "speed": [
         2,
         1
        ],
-       "strength": 0.55,
-       "seed": 936
+       "strength": 0.35,
+       "seed": 936,
+       "exclude": [
+        [
+         0.25,
+         0.05,
+         0.75,
+         0.7
+        ]
+       ]
       }
      },
      "transition": {
@@ -1511,36 +1804,44 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2018",
       "focal": [
-       0.5,
-       0.4
+       0.67,
+       0.38
       ],
       "camera": {
        "move": "profile-drift",
-       "zoom_from": 1.04,
-       "zoom_to": 1.05,
+       "zoom_from": 1.02,
+       "zoom_to": 1.032,
        "pan_x": -0.012,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "linear"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 16,
+       "count": 12,
        "radius_px": [
-        10,
-        24
+        6,
+        16
        ],
        "blur_px": 8,
        "speed": [
         3,
         1.5
        ],
-       "strength": 0.5,
-       "seed": 937
+       "strength": 0.35,
+       "seed": 937,
+       "exclude": [
+        [
+         0.25,
+         0.05,
+         0.75,
+         0.7
+        ]
+       ]
       }
      },
      "transition": {
@@ -1556,25 +1857,25 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2018",
       "focal": [
-       0.5,
-       0.4
+       0.6625,
+       0.38
       ],
       "camera": {
        "move": "quiet-hold",
-       "zoom_from": 1.02,
-       "zoom_to": 1.04,
-       "pan_x": 0.012,
+       "zoom_from": 1.032,
+       "zoom_to": 1.038,
+       "pan_x": -0.003,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "linear"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 22,
+       "count": 12,
        "radius_px": [
         4,
         10
@@ -1584,14 +1885,14 @@
         2,
         1
        ],
-       "strength": 0.4,
+       "strength": 0.35,
        "seed": 938,
        "exclude": [
         [
-         0.3,
-         0.1,
-         0.7,
-         0.65
+         0.25,
+         0.05,
+         0.75,
+         0.7
         ]
        ]
       }
@@ -1609,36 +1910,44 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2019",
       "focal": [
-       0.5,
-       0.4
+       0.3,
+       0.31
       ],
       "camera": {
        "move": "profile-drift",
-       "zoom_from": 1.04,
-       "zoom_to": 1.05,
+       "zoom_from": 1.02,
+       "zoom_to": 1.032,
        "pan_x": -0.012,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "smooth"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 16,
+       "count": 12,
        "radius_px": [
-        10,
-        24
+        6,
+        16
        ],
        "blur_px": 8,
        "speed": [
         3,
         1.5
        ],
-       "strength": 0.5,
-       "seed": 939
+       "strength": 0.35,
+       "seed": 939,
+       "exclude": [
+        [
+         0.25,
+         0.05,
+         0.75,
+         0.7
+        ]
+       ]
       }
      },
      "transition": {
@@ -1654,19 +1963,19 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2020",
       "focal": [
-       0.5,
-       0.4
+       0.7,
+       0.22
       ],
       "camera": {
        "move": "establishing-push",
-       "zoom_from": 1.0,
-       "zoom_to": 1.05,
-       "pan_x": 0.012,
+       "zoom_from": 1.02,
+       "zoom_to": 1.045,
+       "pan_x": 0.008,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "smooth"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
@@ -1674,17 +1983,52 @@
       "particle_options": {
        "count": 12,
        "radius_px": [
-        24,
-        52
+        6,
+        16
        ],
        "blur_px": 14,
        "speed": [
         2,
         1
        ],
-       "strength": 0.55,
-       "seed": 940
-      }
+       "strength": 0.35,
+       "seed": 940,
+       "exclude": [
+        [
+         0.25,
+         0.05,
+         0.75,
+         0.7
+        ]
+       ]
+      },
+      "depth_stack": [
+       {
+        "picture": "VA-2104",
+        "role": "background",
+        "parallax_px": 4,
+        "blur_px": 2.0,
+        "scale_from": 1.0,
+        "scale_to": 1.015
+       },
+       {
+        "picture": "VA-2105",
+        "role": "subject",
+        "parallax_px": 10,
+        "blur_px": 0.0,
+        "scale_from": 1.0,
+        "scale_to": 1.035
+       },
+       {
+        "picture": "VA-2106",
+        "role": "foreground",
+        "parallax_px": 24,
+        "blur_px": 4.0,
+        "scale_from": 1.0,
+        "scale_to": 1.06
+       }
+      ],
+      "particle_between": "subject-foreground"
      },
      "transition": {
       "fx": "dissolve",
@@ -1700,24 +2044,24 @@
       "picture": "VA-2021",
       "focal": [
        0.5,
-       0.4
+       0.32
       ],
       "camera": {
        "move": "quiet-hold",
        "zoom_from": 1.02,
-       "zoom_to": 1.04,
-       "pan_x": -0.012,
+       "zoom_to": 1.026,
+       "pan_x": -0.003,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "smooth"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 22,
+       "count": 12,
        "radius_px": [
         4,
         10
@@ -1727,14 +2071,14 @@
         2,
         1
        ],
-       "strength": 0.4,
+       "strength": 0.35,
        "seed": 941,
        "exclude": [
         [
-         0.3,
-         0.1,
-         0.7,
-         0.65
+         0.25,
+         0.05,
+         0.75,
+         0.7
         ]
        ]
       }
@@ -1752,36 +2096,44 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2022",
       "focal": [
-       0.5,
-       0.4
+       0.63,
+       0.22
       ],
       "camera": {
        "move": "profile-drift",
-       "zoom_from": 1.04,
-       "zoom_to": 1.05,
+       "zoom_from": 1.02,
+       "zoom_to": 1.032,
        "pan_x": 0.012,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "linear"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 16,
+       "count": 12,
        "radius_px": [
-        10,
-        24
+        6,
+        16
        ],
        "blur_px": 8,
        "speed": [
         3,
         1.5
        ],
-       "strength": 0.5,
-       "seed": 942
+       "strength": 0.35,
+       "seed": 942,
+       "exclude": [
+        [
+         0.25,
+         0.05,
+         0.75,
+         0.7
+        ]
+       ]
       }
      },
      "transition": {
@@ -1798,24 +2150,24 @@
       "picture": "VA-2022",
       "focal": [
        0.5,
-       0.4
+       0.65
       ],
       "camera": {
        "move": "macro-push",
-       "zoom_from": 1.0,
-       "zoom_to": 1.1,
-       "pan_x": -0.012,
+       "zoom_from": 1.02,
+       "zoom_to": 1.034,
+       "pan_x": 0.006,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "linear"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 42,
+       "count": 12,
        "radius_px": [
         2,
         5
@@ -1829,10 +2181,10 @@
        "seed": 943,
        "exclude": [
         [
-         0.3,
-         0.1,
-         0.7,
-         0.65
+         0.25,
+         0.05,
+         0.75,
+         0.7
         ]
        ]
       }
@@ -1850,25 +2202,25 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2022",
       "focal": [
-       0.5,
-       0.4
+       0.63,
+       0.22
       ],
       "camera": {
        "move": "quiet-hold",
-       "zoom_from": 1.02,
+       "zoom_from": 1.034,
        "zoom_to": 1.04,
-       "pan_x": 0.012,
+       "pan_x": 0.003,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "linear"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 22,
+       "count": 12,
        "radius_px": [
         4,
         10
@@ -1878,14 +2230,14 @@
         2,
         1
        ],
-       "strength": 0.4,
+       "strength": 0.35,
        "seed": 944,
        "exclude": [
         [
-         0.3,
-         0.1,
-         0.7,
-         0.65
+         0.25,
+         0.05,
+         0.75,
+         0.7
         ]
        ]
       }
@@ -1903,25 +2255,25 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2022",
       "focal": [
-       0.5,
-       0.4
+       0.633,
+       0.22
       ],
       "camera": {
        "move": "quiet-hold",
-       "zoom_from": 1.02,
+       "zoom_from": 1.04,
        "zoom_to": 1.04,
-       "pan_x": -0.012,
+       "pan_x": 0.003,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "linear"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 22,
+       "count": 12,
        "radius_px": [
         4,
         10
@@ -1931,14 +2283,14 @@
         2,
         1
        ],
-       "strength": 0.4,
+       "strength": 0.35,
        "seed": 945,
        "exclude": [
         [
-         0.3,
-         0.1,
-         0.7,
-         0.65
+         0.25,
+         0.05,
+         0.75,
+         0.7
         ]
        ]
       }
@@ -1956,36 +2308,44 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2023",
       "focal": [
-       0.5,
-       0.4
+       0.57,
+       0.34
       ],
       "camera": {
        "move": "profile-drift",
-       "zoom_from": 1.04,
-       "zoom_to": 1.05,
+       "zoom_from": 1.02,
+       "zoom_to": 1.032,
        "pan_x": 0.012,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "linear"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 16,
+       "count": 12,
        "radius_px": [
-        10,
-        24
+        6,
+        16
        ],
        "blur_px": 8,
        "speed": [
         3,
         1.5
        ],
-       "strength": 0.5,
-       "seed": 946
+       "strength": 0.35,
+       "seed": 946,
+       "exclude": [
+        [
+         0.25,
+         0.05,
+         0.75,
+         0.7
+        ]
+       ]
       }
      },
      "transition": {
@@ -2001,19 +2361,19 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2023",
       "focal": [
-       0.5,
-       0.4
+       0.5795,
+       0.34
       ],
       "camera": {
        "move": "pull-back",
-       "zoom_from": 1.05,
-       "zoom_to": 1.0,
-       "pan_x": -0.012,
+       "zoom_from": 1.032,
+       "zoom_to": 1.02,
+       "pan_x": 0.007,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "linear"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
@@ -2021,16 +2381,24 @@
       "particle_options": {
        "count": 12,
        "radius_px": [
-        24,
-        52
+        6,
+        16
        ],
        "blur_px": 14,
        "speed": [
         2,
         1
        ],
-       "strength": 0.55,
-       "seed": 947
+       "strength": 0.35,
+       "seed": 947,
+       "exclude": [
+        [
+         0.25,
+         0.05,
+         0.75,
+         0.7
+        ]
+       ]
       }
      },
      "transition": {
@@ -2046,25 +2414,25 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2024",
       "focal": [
-       0.5,
-       0.4
+       0.63,
+       0.36
       ],
       "camera": {
        "move": "quiet-hold",
        "zoom_from": 1.02,
-       "zoom_to": 1.04,
-       "pan_x": 0.012,
+       "zoom_to": 1.026,
+       "pan_x": 0.003,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "smooth"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 22,
+       "count": 12,
        "radius_px": [
         4,
         10
@@ -2074,14 +2442,14 @@
         2,
         1
        ],
-       "strength": 0.4,
+       "strength": 0.35,
        "seed": 948,
        "exclude": [
         [
-         0.3,
-         0.1,
-         0.7,
-         0.65
+         0.25,
+         0.05,
+         0.75,
+         0.7
         ]
        ]
       }
@@ -2099,25 +2467,25 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2025",
       "focal": [
-       0.5,
-       0.4
+       0.48,
+       0.27
       ],
       "camera": {
        "move": "quiet-hold",
        "zoom_from": 1.02,
-       "zoom_to": 1.04,
-       "pan_x": -0.012,
+       "zoom_to": 1.026,
+       "pan_x": -0.003,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "linear"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 22,
+       "count": 12,
        "radius_px": [
         4,
         10
@@ -2127,14 +2495,14 @@
         2,
         1
        ],
-       "strength": 0.4,
+       "strength": 0.35,
        "seed": 949,
        "exclude": [
         [
-         0.3,
-         0.1,
-         0.7,
-         0.65
+         0.25,
+         0.05,
+         0.75,
+         0.7
         ]
        ]
       }
@@ -2152,36 +2520,44 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2025",
       "focal": [
-       0.5,
-       0.4
+       0.4725,
+       0.27
       ],
       "camera": {
        "move": "profile-drift",
-       "zoom_from": 1.04,
-       "zoom_to": 1.05,
-       "pan_x": 0.012,
+       "zoom_from": 1.026,
+       "zoom_to": 1.038,
+       "pan_x": -0.012,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "linear"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 16,
+       "count": 12,
        "radius_px": [
-        10,
-        24
+        6,
+        16
        ],
        "blur_px": 8,
        "speed": [
         3,
         1.5
        ],
-       "strength": 0.5,
-       "seed": 950
+       "strength": 0.35,
+       "seed": 950,
+       "exclude": [
+        [
+         0.25,
+         0.05,
+         0.75,
+         0.7
+        ]
+       ]
       }
      },
      "transition": {
@@ -2197,19 +2573,19 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2026",
       "focal": [
-       0.5,
-       0.4
+       0.53,
+       0.22
       ],
       "camera": {
        "move": "pull-back",
-       "zoom_from": 1.05,
-       "zoom_to": 1.0,
-       "pan_x": -0.012,
+       "zoom_from": 1.045,
+       "zoom_to": 1.025,
+       "pan_x": -0.007,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "linear"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
@@ -2217,16 +2593,24 @@
       "particle_options": {
        "count": 12,
        "radius_px": [
-        24,
-        52
+        6,
+        16
        ],
        "blur_px": 14,
        "speed": [
         2,
         1
        ],
-       "strength": 0.55,
-       "seed": 951
+       "strength": 0.35,
+       "seed": 951,
+       "exclude": [
+        [
+         0.25,
+         0.05,
+         0.75,
+         0.7
+        ]
+       ]
       }
      },
      "transition": {
@@ -2242,25 +2626,25 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2026",
       "focal": [
-       0.5,
-       0.4
+       0.525,
+       0.22
       ],
       "camera": {
        "move": "quiet-hold",
-       "zoom_from": 1.02,
-       "zoom_to": 1.04,
-       "pan_x": 0.012,
+       "zoom_from": 1.025,
+       "zoom_to": 1.031,
+       "pan_x": -0.003,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "linear"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 22,
+       "count": 12,
        "radius_px": [
         4,
         10
@@ -2270,14 +2654,14 @@
         2,
         1
        ],
-       "strength": 0.4,
+       "strength": 0.35,
        "seed": 952,
        "exclude": [
         [
-         0.3,
-         0.1,
-         0.7,
-         0.65
+         0.25,
+         0.05,
+         0.75,
+         0.7
         ]
        ]
       }
@@ -2295,36 +2679,44 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2027",
       "focal": [
-       0.5,
-       0.4
+       0.65,
+       0.47
       ],
       "camera": {
        "move": "profile-drift",
-       "zoom_from": 1.04,
-       "zoom_to": 1.05,
+       "zoom_from": 1.02,
+       "zoom_to": 1.032,
        "pan_x": -0.012,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "smooth"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 16,
+       "count": 12,
        "radius_px": [
-        10,
-        24
+        6,
+        16
        ],
        "blur_px": 8,
        "speed": [
         3,
         1.5
        ],
-       "strength": 0.5,
-       "seed": 953
+       "strength": 0.35,
+       "seed": 953,
+       "exclude": [
+        [
+         0.25,
+         0.05,
+         0.75,
+         0.7
+        ]
+       ]
       }
      },
      "transition": {
@@ -2340,25 +2732,25 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2028",
       "focal": [
-       0.5,
-       0.4
+       0.36,
+       0.35
       ],
       "camera": {
        "move": "quiet-hold",
        "zoom_from": 1.02,
-       "zoom_to": 1.04,
-       "pan_x": 0.012,
+       "zoom_to": 1.026,
+       "pan_x": 0.003,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "smooth"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 22,
+       "count": 12,
        "radius_px": [
         4,
         10
@@ -2368,14 +2760,14 @@
         2,
         1
        ],
-       "strength": 0.4,
+       "strength": 0.35,
        "seed": 954,
        "exclude": [
         [
-         0.3,
-         0.1,
-         0.7,
-         0.65
+         0.25,
+         0.05,
+         0.75,
+         0.7
         ]
        ]
       }
@@ -2393,36 +2785,44 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2029",
       "focal": [
-       0.5,
-       0.4
+       0.43,
+       0.62
       ],
       "camera": {
        "move": "profile-drift",
-       "zoom_from": 1.04,
-       "zoom_to": 1.05,
+       "zoom_from": 1.02,
+       "zoom_to": 1.032,
        "pan_x": -0.012,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "linear"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 16,
+       "count": 12,
        "radius_px": [
-        10,
-        24
+        6,
+        16
        ],
        "blur_px": 8,
        "speed": [
         3,
         1.5
        ],
-       "strength": 0.5,
-       "seed": 955
+       "strength": 0.35,
+       "seed": 955,
+       "exclude": [
+        [
+         0.25,
+         0.05,
+         0.75,
+         0.7
+        ]
+       ]
       }
      },
      "transition": {
@@ -2438,36 +2838,44 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2029",
       "focal": [
-       0.5,
-       0.4
+       0.418,
+       0.62
       ],
       "camera": {
        "move": "profile-drift",
-       "zoom_from": 1.04,
-       "zoom_to": 1.05,
-       "pan_x": 0.012,
+       "zoom_from": 1.032,
+       "zoom_to": 1.044,
+       "pan_x": -0.012,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "linear"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 16,
+       "count": 12,
        "radius_px": [
-        10,
-        24
+        6,
+        16
        ],
        "blur_px": 8,
        "speed": [
         3,
         1.5
        ],
-       "strength": 0.5,
-       "seed": 956
+       "strength": 0.35,
+       "seed": 956,
+       "exclude": [
+        [
+         0.25,
+         0.05,
+         0.75,
+         0.7
+        ]
+       ]
       }
      },
      "transition": {
@@ -2483,36 +2891,44 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2030",
       "focal": [
-       0.5,
-       0.4
+       0.68,
+       0.33
       ],
       "camera": {
        "move": "profile-drift",
-       "zoom_from": 1.04,
-       "zoom_to": 1.05,
+       "zoom_from": 1.02,
+       "zoom_to": 1.032,
        "pan_x": -0.012,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "smooth"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 16,
+       "count": 12,
        "radius_px": [
-        10,
-        24
+        6,
+        16
        ],
        "blur_px": 8,
        "speed": [
         3,
         1.5
        ],
-       "strength": 0.5,
-       "seed": 957
+       "strength": 0.35,
+       "seed": 957,
+       "exclude": [
+        [
+         0.25,
+         0.05,
+         0.75,
+         0.7
+        ]
+       ]
       }
      },
      "transition": {
@@ -2528,25 +2944,25 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2031",
       "focal": [
-       0.5,
-       0.4
+       0.45,
+       0.27
       ],
       "camera": {
        "move": "quiet-hold",
        "zoom_from": 1.02,
-       "zoom_to": 1.04,
-       "pan_x": 0.012,
+       "zoom_to": 1.026,
+       "pan_x": 0.003,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "smooth"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 22,
+       "count": 12,
        "radius_px": [
         4,
         10
@@ -2556,14 +2972,14 @@
         2,
         1
        ],
-       "strength": 0.4,
+       "strength": 0.35,
        "seed": 958,
        "exclude": [
         [
-         0.3,
-         0.1,
-         0.7,
-         0.65
+         0.25,
+         0.05,
+         0.75,
+         0.7
         ]
        ]
       }
@@ -2581,25 +2997,25 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2032",
       "focal": [
-       0.5,
-       0.4
+       0.53,
+       0.24
       ],
       "camera": {
        "move": "quiet-hold",
        "zoom_from": 1.02,
-       "zoom_to": 1.04,
-       "pan_x": -0.012,
+       "zoom_to": 1.026,
+       "pan_x": -0.003,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "linear"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 22,
+       "count": 12,
        "radius_px": [
         4,
         10
@@ -2609,14 +3025,14 @@
         2,
         1
        ],
-       "strength": 0.4,
+       "strength": 0.35,
        "seed": 959,
        "exclude": [
         [
-         0.3,
-         0.1,
-         0.7,
-         0.65
+         0.25,
+         0.05,
+         0.75,
+         0.7
         ]
        ]
       }
@@ -2634,36 +3050,44 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2032",
       "focal": [
-       0.5,
-       0.4
+       0.5225,
+       0.24
       ],
       "camera": {
        "move": "profile-drift",
-       "zoom_from": 1.04,
-       "zoom_to": 1.05,
-       "pan_x": 0.012,
+       "zoom_from": 1.026,
+       "zoom_to": 1.038,
+       "pan_x": -0.012,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "linear"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 16,
+       "count": 12,
        "radius_px": [
-        10,
-        24
+        6,
+        16
        ],
        "blur_px": 8,
        "speed": [
         3,
         1.5
        ],
-       "strength": 0.5,
-       "seed": 960
+       "strength": 0.35,
+       "seed": 960,
+       "exclude": [
+        [
+         0.25,
+         0.05,
+         0.75,
+         0.7
+        ]
+       ]
       }
      },
      "transition": {
@@ -2679,25 +3103,25 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2033",
       "focal": [
-       0.5,
-       0.4
+       0.48,
+       0.62
       ],
       "camera": {
        "move": "quiet-hold",
        "zoom_from": 1.02,
-       "zoom_to": 1.04,
-       "pan_x": -0.012,
+       "zoom_to": 1.026,
+       "pan_x": -0.003,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "smooth"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 22,
+       "count": 12,
        "radius_px": [
         4,
         10
@@ -2707,14 +3131,14 @@
         2,
         1
        ],
-       "strength": 0.4,
+       "strength": 0.35,
        "seed": 961,
        "exclude": [
         [
-         0.3,
-         0.1,
-         0.7,
-         0.65
+         0.25,
+         0.05,
+         0.75,
+         0.7
         ]
        ]
       }
@@ -2732,25 +3156,25 @@
       "fx": "cinematic-fullbleed",
       "picture": "VA-2034",
       "focal": [
-       0.5,
-       0.4
+       0.63,
+       0.52
       ],
       "camera": {
        "move": "macro-push",
-       "zoom_from": 1.0,
-       "zoom_to": 1.1,
-       "pan_x": 0.012,
+       "zoom_from": 1.02,
+       "zoom_to": 1.08,
+       "pan_x": 0.006,
        "pan_y": 0.0,
-       "ease": "smoothstep"
+       "easing": "smooth"
       },
       "foreground": "red-glow",
-      "flicker": true,
+      "flicker": false,
       "grade": "redlight-teal",
       "grain": 0.01,
       "vignette": "soft",
       "letterbox_ratio": 0.0444,
       "particle_options": {
-       "count": 42,
+       "count": 12,
        "radius_px": [
         2,
         5
@@ -2762,6 +3186,176 @@
        ],
        "strength": 0.35,
        "seed": 962,
+       "exclude": [
+        [
+         0.25,
+         0.05,
+         0.75,
+         0.7
+        ]
+       ]
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF01a",
+     "start": 249.25,
+     "end": 258.25,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2035",
+      "focal": [
+       0.41,
+       0.33
+      ],
+      "camera": {
+       "move": "establishing-push",
+       "zoom_from": 1.02,
+       "zoom_to": 1.045,
+       "pan_x": 0.008,
+       "pan_y": 0.0,
+       "easing": "smooth"
+      },
+      "foreground": "sun-dust",
+      "flicker": false,
+      "grade": "amber-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 14,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.4,
+       "seed": 1000
+      },
+      "depth_stack": [
+       {
+        "picture": "VA-2107",
+        "role": "background",
+        "parallax_px": 4,
+        "blur_px": 2.0,
+        "scale_from": 1.0,
+        "scale_to": 1.01
+       },
+       {
+        "picture": "VA-2108",
+        "role": "subject",
+        "parallax_px": 8,
+        "blur_px": 0.0,
+        "scale_from": 1.0,
+        "scale_to": 1.025
+       },
+       {
+        "picture": "VA-2109",
+        "role": "foreground",
+        "parallax_px": 16,
+        "blur_px": 4.0,
+        "scale_from": 1.0,
+        "scale_to": 1.04
+       }
+      ],
+      "particle_between": "subject-foreground"
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.55
+     }
+    },
+    {
+     "id": "SC02-KF01c",
+     "start": 258.25,
+     "end": 263.14,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2036",
+      "focal": [
+       0.3,
+       0.35
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.02,
+       "zoom_to": 1.032,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "easing": "smooth"
+      },
+      "foreground": "sun-dust",
+      "flicker": false,
+      "grade": "amber-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 14,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.4,
+       "seed": 1002
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF01d",
+     "start": 263.14,
+     "end": 267.19,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2037",
+      "focal": [
+       0.41,
+       0.27
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.02,
+       "zoom_to": 1.032,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "foreground": "sun-dust",
+      "flicker": false,
+      "grade": "amber-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 22,
+       "radius_px": [
+        4,
+        10
+       ],
+       "blur_px": 4,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.4,
+       "seed": 1003,
        "exclude": [
         [
          0.3,
@@ -2776,6 +3370,1642 @@
       "fx": "dissolve",
       "seconds": 0.35
      }
+    },
+    {
+     "id": "SC02-KF01e",
+     "start": 267.19,
+     "end": 271.23,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2037",
+      "focal": [
+       0.4195,
+       0.27
+      ],
+      "camera": {
+       "move": "pull-back",
+       "zoom_from": 1.032,
+       "zoom_to": 1.02,
+       "pan_x": 0.007,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "foreground": "sun-dust",
+      "flicker": false,
+      "grade": "amber-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 14,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.4,
+       "seed": 1004
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF02a",
+     "start": 271.23,
+     "end": 275.23,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2038",
+      "focal": [
+       0.68,
+       0.28
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.02,
+       "zoom_to": 1.032,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "foreground": "sun-dust",
+      "flicker": false,
+      "grade": "amber-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 14,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.4,
+       "seed": 1005
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF02b",
+     "start": 275.23,
+     "end": 281.84,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2038",
+      "focal": [
+       0.668,
+       0.28
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.032,
+       "zoom_to": 1.044,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "foreground": "sun-dust",
+      "flicker": false,
+      "grade": "amber-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 14,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.4,
+       "seed": 1006
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF02c",
+     "start": 281.84,
+     "end": 288.25,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2039",
+      "focal": [
+       0.42,
+       0.4
+      ],
+      "camera": {
+       "move": "macro-push",
+       "zoom_from": 1.02,
+       "zoom_to": 1.08,
+       "pan_x": 0.006,
+       "pan_y": 0.0,
+       "easing": "smooth"
+      },
+      "foreground": "sun-dust",
+      "flicker": false,
+      "grade": "amber-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 22,
+       "radius_px": [
+        4,
+        10
+       ],
+       "blur_px": 4,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.4,
+       "seed": 1007,
+       "exclude": [
+        [
+         0.3,
+         0.1,
+         0.7,
+         0.65
+        ]
+       ]
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF02d",
+     "start": 288.25,
+     "end": 292.22,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2040",
+      "focal": [
+       0.4,
+       0.36
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.02,
+       "zoom_to": 1.032,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "easing": "smooth"
+      },
+      "foreground": "sun-dust",
+      "flicker": false,
+      "grade": "amber-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 14,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.4,
+       "seed": 1008
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF03a",
+     "start": 292.22,
+     "end": 295.22,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2041",
+      "focal": [
+       0.65,
+       0.37
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.02,
+       "zoom_to": 1.032,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "foreground": "sun-dust",
+      "flicker": false,
+      "grade": "amber-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 14,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.4,
+       "seed": 1009
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF03b",
+     "start": 295.22,
+     "end": 300.88,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2041",
+      "focal": [
+       0.6575,
+       0.37
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.032,
+       "zoom_to": 1.038,
+       "pan_x": 0.003,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "foreground": "sun-dust",
+      "flicker": false,
+      "grade": "amber-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 14,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.4,
+       "seed": 1010
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF03c",
+     "start": 300.88,
+     "end": 306.43,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2042",
+      "focal": [
+       0.52,
+       0.65
+      ],
+      "camera": {
+       "move": "macro-push",
+       "zoom_from": 1.02,
+       "zoom_to": 1.08,
+       "pan_x": -0.006,
+       "pan_y": 0.0,
+       "easing": "smooth"
+      },
+      "foreground": "sun-dust",
+      "flicker": false,
+      "grade": "amber-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 22,
+       "radius_px": [
+        4,
+        10
+       ],
+       "blur_px": 4,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.4,
+       "seed": 1011,
+       "exclude": [
+        [
+         0.3,
+         0.1,
+         0.7,
+         0.65
+        ]
+       ]
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF04a",
+     "start": 306.43,
+     "end": 310.43,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2043",
+      "focal": [
+       0.42,
+       0.56
+      ],
+      "camera": {
+       "move": "pull-back",
+       "zoom_from": 1.045,
+       "zoom_to": 1.025,
+       "pan_x": 0.007,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "foreground": "sun-dust",
+      "flicker": false,
+      "grade": "amber-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 14,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.4,
+       "seed": 1012
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF04b",
+     "start": 310.43,
+     "end": 315.04,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2043",
+      "focal": [
+       0.4295,
+       0.56
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.025,
+       "zoom_to": 1.037,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "foreground": "sun-dust",
+      "flicker": false,
+      "grade": "amber-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 14,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.4,
+       "seed": 1013
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF04c",
+     "start": 315.04,
+     "end": 319.64,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2044",
+      "focal": [
+       0.47,
+       0.39
+      ],
+      "camera": {
+       "move": "pull-back",
+       "zoom_from": 1.045,
+       "zoom_to": 1.025,
+       "pan_x": -0.007,
+       "pan_y": 0.0,
+       "easing": "smooth"
+      },
+      "foreground": "sun-dust",
+      "flicker": false,
+      "grade": "amber-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 14,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.4,
+       "seed": 1014
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF04d",
+     "start": 319.64,
+     "end": 328.45,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2045",
+      "focal": [
+       0.36,
+       0.42
+      ],
+      "camera": {
+       "move": "establishing-push",
+       "zoom_from": 1.02,
+       "zoom_to": 1.045,
+       "pan_x": 0.008,
+       "pan_y": 0.0,
+       "easing": "smooth"
+      },
+      "foreground": "sun-dust",
+      "flicker": false,
+      "grade": "amber-teal",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444,
+      "particle_options": {
+       "count": 14,
+       "radius_px": [
+        10,
+        24
+       ],
+       "blur_px": 8,
+       "speed": [
+        2,
+        1
+       ],
+       "strength": 0.4,
+       "seed": 1015
+      }
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF05a",
+     "start": 328.45,
+     "end": 332.45,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2046",
+      "focal": [
+       0.65,
+       0.35
+      ],
+      "camera": {
+       "move": "establishing-push",
+       "zoom_from": 1.02,
+       "zoom_to": 1.034,
+       "pan_x": -0.008,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF05b",
+     "start": 332.45,
+     "end": 340.42,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2046",
+      "focal": [
+       0.65,
+       0.35
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.034,
+       "zoom_to": 1.04,
+       "pan_x": -0.003,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF05c",
+     "start": 340.42,
+     "end": 349.19,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2047",
+      "focal": [
+       0.57,
+       0.26
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.02,
+       "zoom_to": 1.032,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "easing": "smooth"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF06a",
+     "start": 349.19,
+     "end": 353.19,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2048",
+      "focal": [
+       0.7,
+       0.52
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.02,
+       "zoom_to": 1.032,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "easing": "smooth"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF06b",
+     "start": 353.19,
+     "end": 360.32,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2049",
+      "focal": [
+       0.53,
+       0.4
+      ],
+      "camera": {
+       "move": "pull-back",
+       "zoom_from": 1.045,
+       "zoom_to": 1.025,
+       "pan_x": 0.007,
+       "pan_y": 0.0,
+       "easing": "smooth"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF06c",
+     "start": 360.32,
+     "end": 367.44,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2050",
+      "focal": [
+       0.45,
+       0.35
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.02,
+       "zoom_to": 1.026,
+       "pan_x": -0.003,
+       "pan_y": 0.0,
+       "easing": "smooth"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF06d",
+     "start": 367.44,
+     "end": 373.89,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2051",
+      "focal": [
+       0.7,
+       0.35
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.02,
+       "zoom_to": 1.032,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF06e",
+     "start": 373.89,
+     "end": 380.34,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2051",
+      "focal": [
+       0.7075,
+       0.35
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.032,
+       "zoom_to": 1.038,
+       "pan_x": 0.003,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF06f",
+     "start": 380.34,
+     "end": 386.69,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2051",
+      "focal": [
+       0.7105,
+       0.35
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.038,
+       "zoom_to": 1.04,
+       "pan_x": 0.003,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF07a",
+     "start": 386.69,
+     "end": 390.69,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2052",
+      "focal": [
+       0.65,
+       0.3
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.02,
+       "zoom_to": 1.032,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF07b",
+     "start": 390.69,
+     "end": 397.2,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2052",
+      "focal": [
+       0.638,
+       0.3
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.032,
+       "zoom_to": 1.044,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF07c",
+     "start": 397.2,
+     "end": 403.7,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2053",
+      "focal": [
+       0.45,
+       0.35
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.02,
+       "zoom_to": 1.026,
+       "pan_x": 0.003,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF07d",
+     "start": 403.7,
+     "end": 411.91,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2053",
+      "focal": [
+       0.45,
+       0.35
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.026,
+       "zoom_to": 1.038,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF08a",
+     "start": 411.91,
+     "end": 414.41,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2054",
+      "focal": [
+       0.53,
+       0.5
+      ],
+      "camera": {
+       "move": "macro-push",
+       "zoom_from": 1.02,
+       "zoom_to": 1.08,
+       "pan_x": -0.006,
+       "pan_y": 0.0,
+       "easing": "smooth"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF08b",
+     "start": 414.41,
+     "end": 420.14,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2055",
+      "focal": [
+       0.72,
+       0.35
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.02,
+       "zoom_to": 1.026,
+       "pan_x": 0.003,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF08c",
+     "start": 420.14,
+     "end": 423.07,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2055",
+      "focal": [
+       0.72,
+       0.35
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.026,
+       "zoom_to": 1.038,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF08d",
+     "start": 423.07,
+     "end": 428.24,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2056",
+      "focal": [
+       0.44,
+       0.22
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.02,
+       "zoom_to": 1.026,
+       "pan_x": -0.003,
+       "pan_y": 0.0,
+       "easing": "smooth"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF09a",
+     "start": 428.24,
+     "end": 430.74,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2057",
+      "focal": [
+       0.57,
+       0.62
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.02,
+       "zoom_to": 1.026,
+       "pan_x": 0.003,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF09b",
+     "start": 430.74,
+     "end": 434.03,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2057",
+      "focal": [
+       0.573,
+       0.62
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.026,
+       "zoom_to": 1.032,
+       "pan_x": 0.003,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF09c",
+     "start": 434.03,
+     "end": 439.08,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2057",
+      "focal": [
+       0.578,
+       0.62
+      ],
+      "camera": {
+       "move": "pull-back",
+       "zoom_from": 1.032,
+       "zoom_to": 1.02,
+       "pan_x": 0.007,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF10a",
+     "start": 439.08,
+     "end": 443.08,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2058",
+      "focal": [
+       0.44,
+       0.65
+      ],
+      "camera": {
+       "move": "pull-back",
+       "zoom_from": 1.045,
+       "zoom_to": 1.025,
+       "pan_x": -0.007,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF10b",
+     "start": 443.08,
+     "end": 447.63,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2058",
+      "focal": [
+       0.435,
+       0.65
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.025,
+       "zoom_to": 1.031,
+       "pan_x": -0.003,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF10c",
+     "start": 447.63,
+     "end": 451.79,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2059",
+      "focal": [
+       0.52,
+       0.42
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.02,
+       "zoom_to": 1.032,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF10d",
+     "start": 451.79,
+     "end": 455.86,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2059",
+      "focal": [
+       0.5275,
+       0.42
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.032,
+       "zoom_to": 1.038,
+       "pan_x": 0.003,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF10e",
+     "start": 455.86,
+     "end": 464.81,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2060",
+      "focal": [
+       0.42,
+       0.65
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.02,
+       "zoom_to": 1.032,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "easing": "smooth"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF10f",
+     "start": 464.81,
+     "end": 472.0,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2061",
+      "focal": [
+       0.7,
+       0.35
+      ],
+      "camera": {
+       "move": "pull-back",
+       "zoom_from": 1.045,
+       "zoom_to": 1.025,
+       "pan_x": 0.007,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF10g",
+     "start": 472.0,
+     "end": 477.3,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2061",
+      "focal": [
+       0.7,
+       0.35
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.025,
+       "zoom_to": 1.031,
+       "pan_x": 0.003,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF10h",
+     "start": 477.3,
+     "end": 482.71,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2062",
+      "focal": [
+       0.43,
+       0.48
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.02,
+       "zoom_to": 1.032,
+       "pan_x": -0.012,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF10i",
+     "start": 482.71,
+     "end": 487.02,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2062",
+      "focal": [
+       0.4225,
+       0.48
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.032,
+       "zoom_to": 1.038,
+       "pan_x": -0.003,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF10j",
+     "start": 487.02,
+     "end": 494.31,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2063",
+      "focal": [
+       0.58,
+       0.52
+      ],
+      "camera": {
+       "move": "pull-back",
+       "zoom_from": 1.045,
+       "zoom_to": 1.025,
+       "pan_x": 0.007,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF10k",
+     "start": 494.31,
+     "end": 500.39,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2063",
+      "focal": [
+       0.5895,
+       0.52
+      ],
+      "camera": {
+       "move": "profile-drift",
+       "zoom_from": 1.025,
+       "zoom_to": 1.037,
+       "pan_x": 0.012,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF10l",
+     "start": 500.39,
+     "end": 506.36,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2064",
+      "focal": [
+       0.65,
+       0.5
+      ],
+      "camera": {
+       "move": "pull-back",
+       "zoom_from": 1.045,
+       "zoom_to": 1.025,
+       "pan_x": -0.007,
+       "pan_y": 0.0,
+       "easing": "smooth"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF10m",
+     "start": 506.36,
+     "end": 512.44,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2065",
+      "focal": [
+       0.47,
+       0.65
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.02,
+       "zoom_to": 1.026,
+       "pan_x": 0.003,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF10n",
+     "start": 512.44,
+     "end": 516.83,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2065",
+      "focal": [
+       0.4755,
+       0.65
+      ],
+      "camera": {
+       "move": "establishing-push",
+       "zoom_from": 1.026,
+       "zoom_to": 1.051,
+       "pan_x": 0.008,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF10o",
+     "start": 516.83,
+     "end": 521.84,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2066",
+      "focal": [
+       0.68,
+       0.62
+      ],
+      "camera": {
+       "move": "macro-push",
+       "zoom_from": 1.02,
+       "zoom_to": 1.034,
+       "pan_x": -0.006,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
+    },
+    {
+     "id": "SC02-KF10p",
+     "start": 521.84,
+     "end": 526.96,
+     "layer": {
+      "fx": "cinematic-fullbleed",
+      "picture": "VA-2066",
+      "focal": [
+       0.68,
+       0.62
+      ],
+      "camera": {
+       "move": "quiet-hold",
+       "zoom_from": 1.034,
+       "zoom_to": 1.04,
+       "pan_x": -0.003,
+       "pan_y": 0.0,
+       "easing": "linear"
+      },
+      "flicker": false,
+      "grade": "warm-home",
+      "grain": 0.01,
+      "vignette": "soft",
+      "letterbox_ratio": 0.0444
+     },
+     "transition": {
+      "fx": "dissolve",
+      "seconds": 0.35
+     }
     }
    ]
   },
@@ -2785,8 +5015,8 @@
    "clips": [
     {
      "id": "CINE-TITLE",
-     "start": 0,
-     "end": 3.6,
+     "start": 45.85,
+     "end": 48.55,
      "layer": {
       "fx": "title-typography",
       "title": "LÀM ĐĨ",
@@ -2797,18 +5027,1304 @@
    ]
   },
   {
-   "name": "bgm",
+   "name": "sfx",
+   "kind": "sfx",
+   "clips": [
+    {
+     "id": "AMB-92-ROOM-1",
+     "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+     "start": 0,
+     "end": 15,
+     "gain_db": -24,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-96-HOOK-1",
+     "sound": "assets/sfx/SFX-96_red-light-jazz-muffled-bed.mp3",
+     "start": 0,
+     "end": 15,
+     "gain_db": -20,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "SFX103-DOOR-OPEN",
+     "sound": "assets/sfx/SFX-103_old-door-open-latch.mp3",
+     "start": 0.3,
+     "gain_db": -16,
+     "comment": "sync fix 2026-12-30: foley aligned to narration/action"
+    },
+    {
+     "id": "AMB-92-ROOM-2",
+     "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+     "start": 13.6,
+     "end": 28.6,
+     "gain_db": -24,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-96-HOOK-2",
+     "sound": "assets/sfx/SFX-96_red-light-jazz-muffled-bed.mp3",
+     "start": 13.6,
+     "end": 28.6,
+     "gain_db": -20,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "SFX74-HAT-HOOK",
+     "sound": "assets/sfx/SFX-74_felt-hat-drop-tile.mp3",
+     "start": 18.25,
+     "gain_db": -14,
+     "comment": "sync fix 2026-12-30: foley aligned to narration/action"
+    },
+    {
+     "id": "SFX80-DIARY-PLACE",
+     "sound": "assets/sfx/SFX-80_diary-pages-turn-close.mp3",
+     "start": 21.3,
+     "gain_db": -18,
+     "comment": "sync fix 2026-12-30: foley aligned to narration/action"
+    },
+    {
+     "id": "AMB-92-ROOM-3",
+     "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+     "start": 27.2,
+     "end": 42.2,
+     "gain_db": -24,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-96-HOOK-3",
+     "sound": "assets/sfx/SFX-96_red-light-jazz-muffled-bed.mp3",
+     "start": 27.2,
+     "end": 42.2,
+     "gain_db": -20,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-92-ROOM-4",
+     "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+     "start": 40.8,
+     "end": 55.8,
+     "gain_db": -24,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-96-HOOK-4",
+     "sound": "assets/sfx/SFX-96_red-light-jazz-muffled-bed.mp3",
+     "start": 40.8,
+     "end": 45.7,
+     "gain_db": -20,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-93-HOME-1",
+     "sound": "assets/sfx/SFX-93_hanoi-1930-street-tram-bell.mp3",
+     "start": 47.5,
+     "end": 62.5,
+     "gain_db": -25,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "SFX75-CHOPSTICKS-JCUT",
+     "sound": "assets/sfx/SFX-75_teacup-chopsticks-wood.mp3",
+     "start": 47.5,
+     "gain_db": -18,
+     "comment": "sync fix 2026-12-30: foley aligned to narration/action"
+    },
+    {
+     "id": "AMB-92-ROOM-5",
+     "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+     "start": 54.4,
+     "end": 69.4,
+     "gain_db": -24,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-93-HOME-2",
+     "sound": "assets/sfx/SFX-93_hanoi-1930-street-tram-bell.mp3",
+     "start": 61.1,
+     "end": 76.1,
+     "gain_db": -25,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-92-ROOM-6",
+     "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+     "start": 68.0,
+     "end": 83.0,
+     "gain_db": -24,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-93-HOME-3",
+     "sound": "assets/sfx/SFX-93_hanoi-1930-street-tram-bell.mp3",
+     "start": 74.7,
+     "end": 89.7,
+     "gain_db": -25,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-92-ROOM-7",
+     "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+     "start": 81.6,
+     "end": 96.6,
+     "gain_db": -24,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-93-HOME-4",
+     "sound": "assets/sfx/SFX-93_hanoi-1930-street-tram-bell.mp3",
+     "start": 88.3,
+     "end": 92.0,
+     "gain_db": -25,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-96-RED-1",
+     "sound": "assets/sfx/SFX-96_red-light-jazz-muffled-bed.mp3",
+     "start": 90.6,
+     "end": 105.6,
+     "gain_db": -20,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "SFX103-GATE",
+     "sound": "assets/sfx/SFX-103_old-door-open-latch.mp3",
+     "start": 90.6,
+     "gain_db": -16,
+     "comment": "sync fix 2026-12-30: foley aligned to narration/action"
+    },
+    {
+     "id": "SFX102-CLOGS-STREET",
+     "sound": "assets/sfx/SFX-102_wooden-clogs-hallway.mp3",
+     "start": 90.9,
+     "gain_db": -18,
+     "comment": "sync fix 2026-12-30: foley aligned to narration/action",
+     "end": 93.0,
+     "fade_out": 0.8
+    },
+    {
+     "id": "AMB-92-ROOM-8",
+     "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+     "start": 95.2,
+     "end": 110.2,
+     "gain_db": -24,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "SFX103-LATCH-CLOSE",
+     "sound": "assets/sfx/SFX-103_old-door-open-latch_take2.mp3",
+     "start": 98.6,
+     "gain_db": -16,
+     "comment": "sync fix 2026-12-30: foley aligned to narration/action"
+    },
+    {
+     "id": "AMB-96-RED-2",
+     "sound": "assets/sfx/SFX-96_red-light-jazz-muffled-bed.mp3",
+     "start": 104.2,
+     "end": 119.2,
+     "gain_db": -20,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-92-ROOM-9",
+     "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+     "start": 108.8,
+     "end": 123.8,
+     "gain_db": -24,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-87-RAIN-1",
+     "sound": "assets/sfx/SFX-87_rain-window-eaves-drips.mp3",
+     "start": 111.8,
+     "end": 126.8,
+     "gain_db": -26,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-96-RED-3",
+     "sound": "assets/sfx/SFX-96_red-light-jazz-muffled-bed.mp3",
+     "start": 117.8,
+     "end": 132.8,
+     "gain_db": -20,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "SFX102-CLOGS-HALL",
+     "sound": "assets/sfx/SFX-102_wooden-clogs-hallway_take2.mp3",
+     "start": 121.0,
+     "gain_db": -18,
+     "comment": "sync fix 2026-12-30: foley aligned to narration/action",
+     "end": 125.0,
+     "fade_out": 0.8
+    },
+    {
+     "id": "AMB-92-ROOM-10",
+     "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+     "start": 122.4,
+     "end": 137.4,
+     "gain_db": -24,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-87-RAIN-2",
+     "sound": "assets/sfx/SFX-87_rain-window-eaves-drips.mp3",
+     "start": 125.4,
+     "end": 140.4,
+     "gain_db": -26,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "SFX128-WINE-POUR",
+     "sound": "assets/sfx/SFX-128_wine-pour-small-glass.mp3",
+     "start": 129.3,
+     "gain_db": -18,
+     "comment": "sync fix 2026-12-30: foley aligned to narration/action"
+    },
+    {
+     "id": "AMB-96-RED-4",
+     "sound": "assets/sfx/SFX-96_red-light-jazz-muffled-bed.mp3",
+     "start": 131.4,
+     "end": 146.4,
+     "gain_db": -20,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-92-ROOM-11",
+     "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+     "start": 136.0,
+     "end": 151.0,
+     "gain_db": -24,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "SFX103-DOOR-HUYEN",
+     "sound": "assets/sfx/SFX-103_old-door-open-latch_take3.mp3",
+     "start": 138.9,
+     "gain_db": -16,
+     "comment": "sync fix 2026-12-30: foley aligned to narration/action"
+    },
+    {
+     "id": "AMB-87-RAIN-3",
+     "sound": "assets/sfx/SFX-87_rain-window-eaves-drips.mp3",
+     "start": 139.0,
+     "end": 154.0,
+     "gain_db": -26,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "SFX102-CLOGS-ENTER",
+     "sound": "assets/sfx/SFX-102_wooden-clogs-hallway_take3.mp3",
+     "start": 140.5,
+     "gain_db": -18,
+     "comment": "sync fix 2026-12-30: foley aligned to narration/action"
+    },
+    {
+     "id": "AMB-96-RED-5",
+     "sound": "assets/sfx/SFX-96_red-light-jazz-muffled-bed.mp3",
+     "start": 145.0,
+     "end": 160.0,
+     "gain_db": -20,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-92-ROOM-12",
+     "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+     "start": 149.6,
+     "end": 164.6,
+     "gain_db": -24,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-87-RAIN-4",
+     "sound": "assets/sfx/SFX-87_rain-window-eaves-drips.mp3",
+     "start": 152.6,
+     "end": 167.6,
+     "gain_db": -26,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-96-RED-6",
+     "sound": "assets/sfx/SFX-96_red-light-jazz-muffled-bed.mp3",
+     "start": 158.6,
+     "end": 173.6,
+     "gain_db": -20,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "SFX74-HAT-QUY",
+     "sound": "assets/sfx/SFX-74_felt-hat-drop-tile.mp3",
+     "start": 160.2,
+     "gain_db": -14,
+     "comment": "sync fix 2026-12-30: foley aligned to narration/action"
+    },
+    {
+     "id": "AMB-92-ROOM-13",
+     "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+     "start": 163.2,
+     "end": 178.2,
+     "gain_db": -24,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-87-RAIN-5",
+     "sound": "assets/sfx/SFX-87_rain-window-eaves-drips.mp3",
+     "start": 166.2,
+     "end": 181.2,
+     "gain_db": -26,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-96-RED-7",
+     "sound": "assets/sfx/SFX-96_red-light-jazz-muffled-bed.mp3",
+     "start": 172.2,
+     "end": 187.2,
+     "gain_db": -20,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-92-ROOM-14",
+     "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+     "start": 176.8,
+     "end": 191.8,
+     "gain_db": -24,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-87-RAIN-6",
+     "sound": "assets/sfx/SFX-87_rain-window-eaves-drips.mp3",
+     "start": 179.8,
+     "end": 194.8,
+     "gain_db": -26,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-96-RED-8",
+     "sound": "assets/sfx/SFX-96_red-light-jazz-muffled-bed.mp3",
+     "start": 185.8,
+     "end": 200.8,
+     "gain_db": -20,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-92-ROOM-15",
+     "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+     "start": 190.4,
+     "end": 205.4,
+     "gain_db": -24,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-87-RAIN-7",
+     "sound": "assets/sfx/SFX-87_rain-window-eaves-drips.mp3",
+     "start": 193.4,
+     "end": 208.4,
+     "gain_db": -26,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "SFX124-SILK-CURTAIN",
+     "sound": "assets/sfx/SFX-124_silk-fabric-sheet-rustle.mp3",
+     "start": 198.0,
+     "gain_db": -18,
+     "comment": "sync fix 2026-12-30: foley aligned to narration/action"
+    },
+    {
+     "id": "SFX102-CLOGS-LEAVE",
+     "sound": "assets/sfx/SFX-102_wooden-clogs-hallway_take4.mp3",
+     "start": 198.4,
+     "gain_db": -18,
+     "comment": "sync fix 2026-12-30: foley aligned to narration/action",
+     "end": 201.4,
+     "fade_out": 0.8
+    },
+    {
+     "id": "AMB-96-RED-9",
+     "sound": "assets/sfx/SFX-96_red-light-jazz-muffled-bed.mp3",
+     "start": 199.4,
+     "end": 214.4,
+     "gain_db": -20,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "SFX131-DRAWER",
+     "sound": "assets/sfx/SFX-131_suitcase-latch-wooden-drawer.mp3",
+     "start": 200.8,
+     "gain_db": -17,
+     "comment": "sync fix 2026-12-30: foley aligned to narration/action"
+    },
+    {
+     "id": "AMB-92-ROOM-16",
+     "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+     "start": 204.0,
+     "end": 219.0,
+     "gain_db": -24,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-87-RAIN-8",
+     "sound": "assets/sfx/SFX-87_rain-window-eaves-drips.mp3",
+     "start": 207.0,
+     "end": 222.0,
+     "gain_db": -26,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-96-RED-10",
+     "sound": "assets/sfx/SFX-96_red-light-jazz-muffled-bed.mp3",
+     "start": 213.0,
+     "end": 228.0,
+     "gain_db": -20,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "SFX80-DIARY-TABLE",
+     "sound": "assets/sfx/SFX-80_diary-pages-turn-close_take2.mp3",
+     "start": 215.2,
+     "gain_db": -18,
+     "comment": "sync fix 2026-12-30: foley aligned to narration/action"
+    },
+    {
+     "id": "AMB-92-ROOM-17",
+     "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+     "start": 217.6,
+     "end": 232.6,
+     "gain_db": -24,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-87-RAIN-9",
+     "sound": "assets/sfx/SFX-87_rain-window-eaves-drips.mp3",
+     "start": 220.6,
+     "end": 235.6,
+     "gain_db": -26,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-96-RED-11",
+     "sound": "assets/sfx/SFX-96_red-light-jazz-muffled-bed.mp3",
+     "start": 226.6,
+     "end": 241.6,
+     "gain_db": -20,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-92-ROOM-18",
+     "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+     "start": 231.2,
+     "end": 246.2,
+     "gain_db": -24,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-87-RAIN-10",
+     "sound": "assets/sfx/SFX-87_rain-window-eaves-drips.mp3",
+     "start": 234.2,
+     "end": 247.75,
+     "gain_db": -26,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-96-RED-12",
+     "sound": "assets/sfx/SFX-96_red-light-jazz-muffled-bed.mp3",
+     "start": 240.2,
+     "end": 247.75,
+     "gain_db": -20,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "SFX80-PAGE-OPEN",
+     "sound": "assets/sfx/SFX-80_diary-pages-turn-close.mp3",
+     "start": 242.4,
+     "gain_db": -18,
+     "comment": "sync fix 2026-12-30: foley aligned to narration/action"
+    },
+    {
+     "id": "AMB-92-ROOM-19",
+     "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+     "start": 244.8,
+     "end": 249.25,
+     "gain_db": -24,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 1.4,
+     "fade_out": 1.4
+    },
+    {
+     "id": "AMB-95-SCHOOL-JCUT-1",
+     "sound": "assets/sfx/SFX-95_schoolyard-morning-ambience.mp3",
+     "start": 247.75,
+     "end": 249.25,
+     "gain_db": -23,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 0.68,
+     "fade_out": 0.68
+    },
+    {
+     "id": "AMB-135-CICADA-JCUT-1",
+     "sound": "assets/sfx/SFX-135_north-vietnam-summer-cicadas.mp3",
+     "start": 247.75,
+     "end": 249.25,
+     "gain_db": -25,
+     "comment": "sync fix 2026-12-30: continuous bed, 1.4s crossfade tiles",
+     "fade_in": 0.68,
+     "fade_out": 0.68
+    },
+    {
+     "id": "SFX137-DRUM-JCUT",
+     "sound": "assets/sfx/SFX-137_vintage-wooden-school-drum.mp3",
+     "start": 248.0,
+     "gain_db": -17,
+     "comment": "sync fix 2026-12-30: foley aligned to narration/action",
+     "end": 249.25,
+     "fade_out": 0.61
+    },
+    {
+     "id": "AMB-95-SCHOOL-SC02-1",
+     "sound": "assets/sfx/SFX-95_schoolyard-morning-ambience.mp3",
+     "start": 247.75,
+     "end": 262.75,
+     "gain_db": -23,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-95-SCHOOL-SC02-2",
+     "sound": "assets/sfx/SFX-95_schoolyard-morning-ambience.mp3",
+     "start": 261.35,
+     "end": 276.35,
+     "gain_db": -23,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-95-SCHOOL-SC02-3",
+     "sound": "assets/sfx/SFX-95_schoolyard-morning-ambience.mp3",
+     "start": 274.95,
+     "end": 289.95,
+     "gain_db": -23,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-95-SCHOOL-SC02-4",
+     "sound": "assets/sfx/SFX-95_schoolyard-morning-ambience.mp3",
+     "start": 288.55,
+     "end": 303.55,
+     "gain_db": -23,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-95-SCHOOL-SC02-5",
+     "sound": "assets/sfx/SFX-95_schoolyard-morning-ambience.mp3",
+     "start": 302.15,
+     "end": 317.15,
+     "gain_db": -23,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-95-SCHOOL-SC02-6",
+     "sound": "assets/sfx/SFX-95_schoolyard-morning-ambience.mp3",
+     "start": 315.75,
+     "end": 328.45,
+     "gain_db": -23,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-135-CICADA-SC02-1",
+     "sound": "assets/sfx/SFX-135_north-vietnam-summer-cicadas.mp3",
+     "start": 247.75,
+     "end": 262.75,
+     "gain_db": -25,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-135-CICADA-SC02-2",
+     "sound": "assets/sfx/SFX-135_north-vietnam-summer-cicadas.mp3",
+     "start": 261.35,
+     "end": 276.35,
+     "gain_db": -25,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-135-CICADA-SC02-3",
+     "sound": "assets/sfx/SFX-135_north-vietnam-summer-cicadas.mp3",
+     "start": 274.95,
+     "end": 289.95,
+     "gain_db": -25,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-135-CICADA-SC02-4",
+     "sound": "assets/sfx/SFX-135_north-vietnam-summer-cicadas.mp3",
+     "start": 288.55,
+     "end": 303.55,
+     "gain_db": -25,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-135-CICADA-SC02-5",
+     "sound": "assets/sfx/SFX-135_north-vietnam-summer-cicadas.mp3",
+     "start": 302.15,
+     "end": 310.43,
+     "gain_db": -25,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-112-LEAVES-SC02-1",
+     "sound": "assets/sfx/SFX-112_indian-almond-leaves-wind.mp3",
+     "start": 249.25,
+     "end": 261.25,
+     "gain_db": -26,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-112-LEAVES-SC02-2",
+     "sound": "assets/sfx/SFX-112_indian-almond-leaves-wind.mp3",
+     "start": 259.85,
+     "end": 271.85,
+     "gain_db": -26,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-112-LEAVES-SC02-3",
+     "sound": "assets/sfx/SFX-112_indian-almond-leaves-wind.mp3",
+     "start": 270.45,
+     "end": 282.45,
+     "gain_db": -26,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-112-LEAVES-SC02-4",
+     "sound": "assets/sfx/SFX-112_indian-almond-leaves-wind.mp3",
+     "start": 281.05,
+     "end": 293.05,
+     "gain_db": -26,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-112-LEAVES-SC02-5",
+     "sound": "assets/sfx/SFX-112_indian-almond-leaves-wind.mp3",
+     "start": 291.65,
+     "end": 303.65,
+     "gain_db": -26,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-112-LEAVES-SC02-6",
+     "sound": "assets/sfx/SFX-112_indian-almond-leaves-wind.mp3",
+     "start": 302.25,
+     "end": 306.43,
+     "gain_db": -26,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-91-ROOMDAY-SC02-1",
+     "sound": "assets/sfx/SFX-91_house-room-tone-day.mp3",
+     "start": 327.05,
+     "end": 342.05,
+     "gain_db": -24,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-91-ROOMDAY-SC02-2",
+     "sound": "assets/sfx/SFX-91_house-room-tone-day.mp3",
+     "start": 340.65,
+     "end": 355.65,
+     "gain_db": -24,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-91-ROOMDAY-SC02-3",
+     "sound": "assets/sfx/SFX-91_house-room-tone-day.mp3",
+     "start": 354.25,
+     "end": 369.25,
+     "gain_db": -24,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-91-ROOMDAY-SC02-4",
+     "sound": "assets/sfx/SFX-91_house-room-tone-day.mp3",
+     "start": 367.85,
+     "end": 382.85,
+     "gain_db": -24,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-91-ROOMDAY-SC02-5",
+     "sound": "assets/sfx/SFX-91_house-room-tone-day.mp3",
+     "start": 381.45,
+     "end": 396.45,
+     "gain_db": -24,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-91-ROOMDAY-SC02-6",
+     "sound": "assets/sfx/SFX-91_house-room-tone-day.mp3",
+     "start": 395.05,
+     "end": 410.05,
+     "gain_db": -24,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-91-ROOMDAY-SC02-7",
+     "sound": "assets/sfx/SFX-91_house-room-tone-day.mp3",
+     "start": 408.65,
+     "end": 423.65,
+     "gain_db": -24,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-91-ROOMDAY-SC02-8",
+     "sound": "assets/sfx/SFX-91_house-room-tone-day.mp3",
+     "start": 422.25,
+     "end": 437.25,
+     "gain_db": -24,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-91-ROOMDAY-SC02-9",
+     "sound": "assets/sfx/SFX-91_house-room-tone-day.mp3",
+     "start": 435.85,
+     "end": 450.85,
+     "gain_db": -24,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-91-ROOMDAY-SC02-10",
+     "sound": "assets/sfx/SFX-91_house-room-tone-day.mp3",
+     "start": 449.45,
+     "end": 464.45,
+     "gain_db": -24,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-91-ROOMDAY-SC02-11",
+     "sound": "assets/sfx/SFX-91_house-room-tone-day.mp3",
+     "start": 463.05,
+     "end": 478.05,
+     "gain_db": -24,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-91-ROOMDAY-SC02-12",
+     "sound": "assets/sfx/SFX-91_house-room-tone-day.mp3",
+     "start": 476.65,
+     "end": 491.65,
+     "gain_db": -24,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-91-ROOMDAY-SC02-13",
+     "sound": "assets/sfx/SFX-91_house-room-tone-day.mp3",
+     "start": 490.25,
+     "end": 505.25,
+     "gain_db": -24,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-91-ROOMDAY-SC02-14",
+     "sound": "assets/sfx/SFX-91_house-room-tone-day.mp3",
+     "start": 503.85,
+     "end": 518.85,
+     "gain_db": -24,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-91-ROOMDAY-SC02-15",
+     "sound": "assets/sfx/SFX-91_house-room-tone-day.mp3",
+     "start": 517.45,
+     "end": 526.96,
+     "gain_db": -24,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-32-CLOCK-SC02-3",
+     "sound": "assets/sfx/SFX-32_clock-tick-slow.mp3",
+     "start": 329.23,
+     "end": 342.03,
+     "gain_db": -27,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-32-CLOCK-SC02-4",
+     "sound": "assets/sfx/SFX-32_clock-tick-slow.mp3",
+     "start": 340.63,
+     "end": 353.43,
+     "gain_db": -27,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-32-CLOCK-SC02-5",
+     "sound": "assets/sfx/SFX-32_clock-tick-slow.mp3",
+     "start": 352.03,
+     "end": 364.83,
+     "gain_db": -27,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-32-CLOCK-SC02-6",
+     "sound": "assets/sfx/SFX-32_clock-tick-slow.mp3",
+     "start": 363.43,
+     "end": 376.23,
+     "gain_db": -27,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-32-CLOCK-SC02-7",
+     "sound": "assets/sfx/SFX-32_clock-tick-slow.mp3",
+     "start": 374.83,
+     "end": 387.63,
+     "gain_db": -27,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-32-CLOCK-SC02-8",
+     "sound": "assets/sfx/SFX-32_clock-tick-slow.mp3",
+     "start": 386.23,
+     "end": 399.03,
+     "gain_db": -27,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-32-CLOCK-SC02-9",
+     "sound": "assets/sfx/SFX-32_clock-tick-slow.mp3",
+     "start": 397.63,
+     "end": 410.43,
+     "gain_db": -27,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-32-CLOCK-SC02-10",
+     "sound": "assets/sfx/SFX-32_clock-tick-slow.mp3",
+     "start": 409.03,
+     "end": 421.83,
+     "gain_db": -27,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-32-CLOCK-SC02-11",
+     "sound": "assets/sfx/SFX-32_clock-tick-slow.mp3",
+     "start": 420.43,
+     "end": 433.23,
+     "gain_db": -27,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-32-CLOCK-SC02-12",
+     "sound": "assets/sfx/SFX-32_clock-tick-slow.mp3",
+     "start": 431.83,
+     "end": 444.63,
+     "gain_db": -27,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-32-CLOCK-SC02-13",
+     "sound": "assets/sfx/SFX-32_clock-tick-slow.mp3",
+     "start": 443.23,
+     "end": 456.03,
+     "gain_db": -27,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-32-CLOCK-SC02-14",
+     "sound": "assets/sfx/SFX-32_clock-tick-slow.mp3",
+     "start": 454.63,
+     "end": 467.43,
+     "gain_db": -27,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-32-CLOCK-SC02-15",
+     "sound": "assets/sfx/SFX-32_clock-tick-slow.mp3",
+     "start": 466.03,
+     "end": 478.83,
+     "gain_db": -27,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-32-CLOCK-SC02-16",
+     "sound": "assets/sfx/SFX-32_clock-tick-slow.mp3",
+     "start": 477.43,
+     "end": 490.23,
+     "gain_db": -27,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-32-CLOCK-SC02-17",
+     "sound": "assets/sfx/SFX-32_clock-tick-slow.mp3",
+     "start": 488.83,
+     "end": 501.63,
+     "gain_db": -27,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-32-CLOCK-SC02-18",
+     "sound": "assets/sfx/SFX-32_clock-tick-slow.mp3",
+     "start": 500.23,
+     "end": 513.03,
+     "gain_db": -27,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-32-CLOCK-SC02-19",
+     "sound": "assets/sfx/SFX-32_clock-tick-slow.mp3",
+     "start": 511.63,
+     "end": 524.43,
+     "gain_db": -27,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-32-CLOCK-SC02-20",
+     "sound": "assets/sfx/SFX-32_clock-tick-slow.mp3",
+     "start": 523.03,
+     "end": 526.96,
+     "gain_db": -27,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-136-RICKSHAW-SC02-1",
+     "sound": "assets/sfx/SFX-136_hanoi-1930-rickshaw-day-bell.mp3",
+     "start": 306.43,
+     "end": 318.43,
+     "gain_db": -28,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "AMB-136-RICKSHAW-SC02-2",
+     "sound": "assets/sfx/SFX-136_hanoi-1930-rickshaw-day-bell.mp3",
+     "start": 317.03,
+     "end": 328.45,
+     "gain_db": -28,
+     "fade_in": 1.4,
+     "fade_out": 1.4,
+     "comment": "SC02 ASC-02 bed"
+    },
+    {
+     "id": "SFX70-BELL-SC02",
+     "sound": "assets/sfx/SFX-70_vintage-bronze-school-bell.mp3",
+     "start": 249.55,
+     "gain_db": -18,
+     "comment": "SC02 ASC-02 foley"
+    },
+    {
+     "id": "SFX142-PENCIL-SC02",
+     "sound": "assets/sfx/SFX-142_pencil-write-roll-wood.mp3",
+     "start": 271.73,
+     "gain_db": -20,
+     "comment": "SC02 ASC-02 foley"
+    },
+    {
+     "id": "SFX29-PEN-SC02",
+     "sound": "assets/sfx/SFX-29_pen-scratch.mp3",
+     "start": 282.34,
+     "gain_db": -20,
+     "comment": "SC02 ASC-02 foley"
+    },
+    {
+     "id": "SFX28-PAPER-SC02",
+     "sound": "assets/sfx/SFX-28_paper-rustle.mp3",
+     "start": 292.62,
+     "gain_db": -18,
+     "comment": "SC02 ASC-02 foley"
+    },
+    {
+     "id": "SFX137-DRUM-OUT-SC02",
+     "sound": "assets/sfx/SFX-137_vintage-wooden-school-drum.mp3",
+     "start": 306.73,
+     "gain_db": -17,
+     "comment": "SC02 ASC-02 foley"
+    },
+    {
+     "id": "SFX102-CLOGS-SC02",
+     "sound": "assets/sfx/SFX-102_wooden-clogs-hallway.mp3",
+     "start": 320.14,
+     "gain_db": -18,
+     "comment": "SC02 ASC-02 foley"
+    },
+    {
+     "id": "SFX103-GATE-SC02",
+     "sound": "assets/sfx/SFX-103_old-door-open-latch.mp3",
+     "start": 328.85,
+     "gain_db": -16,
+     "comment": "SC02 ASC-02 foley"
+    },
+    {
+     "id": "SFX71-SCISSORS1-SC02",
+     "sound": "assets/sfx/SFX-71_sewing-scissors-snip.mp3",
+     "start": 387.69,
+     "gain_db": -18,
+     "comment": "SC02 ASC-02 foley"
+    },
+    {
+     "id": "SFX71-SCISSORS2-SC02",
+     "sound": "assets/sfx/SFX-71_sewing-scissors-snip.mp3",
+     "start": 429.04,
+     "gain_db": -18,
+     "comment": "SC02 ASC-02 foley"
+    },
+    {
+     "id": "SFX103-DOOR-SC02",
+     "sound": "assets/sfx/SFX-103_old-door-open-latch.mp3",
+     "start": 434.03,
+     "gain_db": -16,
+     "comment": "SC02 ASC-02 foley",
+     "end": 434.55
+    }
+   ]
+  },
+  {
+   "name": "bgm35",
    "kind": "bgm",
    "clips": [
     {
-     "id": "BGM-SC01",
+     "id": "BGM35-HOOK",
      "sound": "assets/bgm/BGM-35_hanoi-1930-red-lantern-noir.mp3",
      "loop": true,
      "start": 0,
-     "end": 249.25,
-     "below_voice_db": 15,
+     "end": 45.7,
+     "below_voice_db": 17,
      "fade_in": 1.0,
-     "fade_out": 1.2
+     "fade_out": 2.0,
+     "comment": "sync fix: crossfade into title dip, no hard restart"
+    },
+    {
+     "id": "BGM35-TITLE",
+     "sound": "assets/bgm/BGM-35_hanoi-1930-red-lantern-noir.mp3",
+     "loop": true,
+     "start": 43.7,
+     "end": 49.7,
+     "below_voice_db": 29,
+     "fade_in": 2.0,
+     "fade_out": 2.0,
+     "comment": "sync fix: dip centred on black title 45.7-48.7"
+    },
+    {
+     "id": "BGM35-HOME",
+     "sound": "assets/bgm/BGM-35_hanoi-1930-red-lantern-noir.mp3",
+     "loop": true,
+     "start": 47.7,
+     "end": 93.4,
+     "below_voice_db": 21,
+     "fade_in": 2.0,
+     "fade_out": 1.4,
+     "comment": "sync fix: crossfade home to red room"
+    },
+    {
+     "id": "BGM35-RED",
+     "sound": "assets/bgm/BGM-35_hanoi-1930-red-lantern-noir.mp3",
+     "loop": true,
+     "start": 92.0,
+     "end": 249.25,
+     "below_voice_db": 18,
+     "fade_in": 1.4,
+     "fade_out": 3.5,
+     "comment": "sync fix: fade out under final J-cut"
+    },
+    {
+     "id": "BGM36-SCHOOL",
+     "sound": "assets/bgm/BGM-36_hanoi-1930-school-courtyard.mp3",
+     "loop": true,
+     "start": 249.25,
+     "end": 328.45,
+     "below_voice_db": 20,
+     "fade_in": 1.4,
+     "fade_out": 2.5,
+     "comment": "ASC-02: BGM-36 school only, cut at home"
     }
    ]
   }
