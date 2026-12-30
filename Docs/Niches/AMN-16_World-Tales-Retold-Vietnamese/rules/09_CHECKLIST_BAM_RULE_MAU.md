@@ -39,7 +39,7 @@
 ## Cổng 2 — Neo/inset
 | Tick | Mục | Bằng chứng | Người tick/ngày |
 |---|---|---|---|
-| [ ] | Mọi nhân vật kể cả vai phụ: bảng neo nhiều góc + vật dụng, không bịa | | |
+| [ ] | Mọi nhân vật kể cả vai phụ: bảng nhận diện + hình neo Rule 10 (giới tính/tuổi/xưng hô/giọng/quan hệ, mặt/dáng/chiều cao/màu da/dấu đặc trưng, trang phục trạng thái, biểu cảm kịch bản dùng, cử chỉ/vật phẩm, nhãn pill không đường kẻ/mũi tên), test nhiều bối cảnh, QC so neo, không bịa | | |
 | [ ] | Neo bối cảnh mọi cảnh | | |
 | [ ] | Inset vẽ riêng theo dòng thoại, đọc được điện thoại, phả hệ đúng đường | | |
 | [ ] | Ảnh tĩnh comic-panel, mỗi cảnh ảnh riêng ≥2560×1440, người nói trong khung | | |

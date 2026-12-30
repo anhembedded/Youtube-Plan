@@ -144,7 +144,7 @@
 - [ ] Meme đã qua Cultural Relevance Pass có nguồn + ngày tra (02)
 
 ### Cổng 2 — Neo/inset
-- [ ] Mọi nhân vật kể cả vai phụ có bảng neo nhiều góc + vật dụng, neo bối cảnh mọi cảnh, không bịa (06)
+- [ ] Mọi nhân vật kể cả vai phụ có bảng nhận diện + hình neo theo Rule 10: giới tính, tuổi, xưng hô, giọng, quan hệ, mặt/dáng/chiều cao/màu da/dấu đặc trưng, trang phục trạng thái, biểu cảm kịch bản dùng, cử chỉ/vật phẩm, nhãn pill dưới chân không đường kẻ/mũi tên; test nhiều bối cảnh, QC so neo; neo bối cảnh mọi cảnh, không bịa (06, 10)
 - [ ] Inset vẽ riêng theo dòng thoại, đọc được trên điện thoại, phả hệ đúng đường (06)
 - [ ] Hình tĩnh comic-panel đúng 05; dọc thiết kế lại từ ảnh gốc, không cắt từ ngang
 - [ ] Shot brief ý đồ điện ảnh đúng 12 cho từng cảnh: hình kể thêm subtext, không minh họa lại thoại, không lặp góc/bố cục, né phụ đề/UI
