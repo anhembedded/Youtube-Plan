@@ -135,7 +135,8 @@ classDiagram
     }
 
     class StemAccumulatorMixer {
-        -ResourceBroker _broker
+        -float _chunk_seconds
+        -int _workers
     }
 
     HostResourceProbe <|.. DefaultHostProbe : implements
@@ -155,7 +156,7 @@ classDiagram
 
     ProjectSceneBuilder --> ResourceBroker : depends on
     ParallelSceneRenderer --> ResourceBroker : depends on
-    StemAccumulatorMixer --> ResourceBroker : depends on
+    ProjectSceneBuilder ..> StemAccumulatorMixer : passes plain limits
 ```
 
 ### 3.2 UML Sequence Diagram (Admission Control Lifecycle)
@@ -215,7 +216,7 @@ flowchart TB
 
     Proj -- "uses" --> IBroker
     Render -- "uses" --> IBroker
-    Media -- "uses" --> IBroker
+    Proj -. "passes plain limits" .-> Media
     Proj -. "progress / logs" .-> Reporter
     Render -. "checks stop" .-> Cancel
     Media -. "checks stop" .-> Cancel
@@ -462,3 +463,31 @@ flowchart LR
    Scans `tools/vidkit/vidkit/` and **fails CI/tests** if any file outside `vidkit/runtime/` and a shrinking legacy allowlist calls `os.cpu_count()` or `os.sched_getaffinity()`.
 3. **Ring 3 — Discoverable Rules (`.agents/rules/vidkit-code-rules.md` §11 & `vidkit-dev/SKILL.md`):**
    Every future AI session reads the rule automatically before editing `tools/vidkit/`, so it never has to hunt for `EPIC-061`.
+
+---
+
+## 9. Production Lessons Learned (`VP-907_vi`, 2026-12-31)
+
+Real runs on a **7.71 GB RAM laptop (`i5-1145G7`, 4C/8T, ~960–1180 MiB free RAM)** uncovered five practical SA lessons now enforced in code:
+
+### 9.1 Three-Tier OOM Defense Model
+Software cannot invent RAM beyond physical + pagefile limits, so it must defend in three layers:
+1. **Prevention:** `ResourceBroker` drops to `workers=1`, `cache=32 MiB`, `chunk=15 s`, `segment=300 s`, streams frames/audio instead of buffering, and releases finished scene caches.
+2. **Resilience / Resume:** `SegmentedFfmpegEncoder` writes video-only segments to a persistent `.<stem>_segments` folder (deleted only after lossless `concat -c copy` succeeds) guarded by `manifest.json` (`width`, `height`, `fps`, `frames`, `seg_frames`, `codec`, `profile`, `zones`). Mismatched manifests wipe stale segments automatically.
+   - *Trade-off:* iterator-based resume skips FFmpeg encoding only; skipping frame *rendering* requires a seekable `RangeFrameSource` API.
+3. **Graceful Fail:** On Windows, a dying FFmpeg pipe may raise `OSError(errno.EINVAL)` instead of `BrokenPipeError`. `FfmpegEncoder` catches `EPIPE`/`EINVAL` **strictly around `proc.stdin.write(raw)`** (never masking generator errors) and surfaces the real exit code + `stderr`. At the CLI boundary, `cli.py` catches Python `MemoryError` and exits `1` with actionable resume guidance.
+
+### 9.2 Per-Scene Cache Lifecycle & Shared-Cache Thrashing
+- **Root cause of `task-4566`:** `ParallelSceneRenderer` cleared caches after each chunk, but `FrameSceneRenderer` (`workers=1`) never called `clear_cache()` across 646 child scenes inside `SequentialScene`.
+- **Fix:** `SequentialScene.release_before(frame_index)` uses a **monotonic cursor (`_released_up_to`)** to clear each finished scene **exactly once** (keeping the outgoing dissolve join scene alive). Without the monotonic cursor, re-clearing old scenes every 30 frames thrashes the shared `ImageSampler` LRU cache; `gc.collect()` is also gated on newly released scenes only.
+
+### 9.3 Single Source of Truth for FFmpeg/ffprobe Flags (`EPIC-062`)
+- **`DEFAULT_FFMPEG_LOGLEVEL = "warning"`** balances clean output with visibility into OOM/timestamp warnings (`error` hides root causes; `info` floods the console).
+- **`DEFAULT_FFPROBE_LOGLEVEL = "error"`** keeps machine-parsed JSON stdout clean.
+- Centralizing flags in `vidkit/media/impl/ffmpeg_args.py` (including `DEFAULT_AUDIO_KBPS = 192` and `require_executable()`) eliminated 20 duplicated flag literals across 15 files, enforced by `tests/module/architecture/test_ffmpeg_single_source.py` (checking both `list` and `tuple` literals).
+
+### 9.4 Tighter AST Guard Coverage
+- `tests/module/architecture/test_resource_allocation_guard.py` now blocks `os.cpu_count`, `os.sched_getaffinity`, `os.process_cpu_count`, `multiprocessing.cpu_count`, and `from ... import ...` aliases outside `vidkit/runtime/`, and fails on stale entries left in `LEGACY_ALLOWLIST`.
+
+### 9.5 Real-World Hardware Observation (Not a Bug)
+- On ultrabook CPUs like `i5-1145G7` (15 W TDP), running `workers=1` keeps utilization around ~23% and thermal/power throttling + unplugged battery plans can lower clocks to ~1.1 GHz. Plug in AC power, select *Best performance*, ensure airflow, and reboot periodically if uptime exceeds several days.
