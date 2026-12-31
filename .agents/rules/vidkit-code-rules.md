@@ -96,3 +96,9 @@ A change is done only when: it cites the `VK-nn` it serves; its tests exist at t
 4. **Errors point to the fix.** Every validation diagnostic and `VidkitError` includes a `pointer` (file, scene, shot/layer) and an actionable `fix`; every key is typed in the key catalogue (`VK-98`). **[test]** (`IntentExpander` error contract test).
 5. **Small edits stay small.** Data is separated into niche pack, video registry, and scene intent (`include` per scene, `VK-99`), so changing one shot or one source touches one line.
 
+## 11. Resource allocation (`ResourceBroker`, EPIC-061)
+1. **No ad-hoc host probing outside `vidkit/runtime/`.** New features that need parallel workers, RAM caches, audio chunk lengths, GPU/VRAM gating, or segmented encoding must obtain an `Allocation` from `vidkit.runtime.ResourceBroker` (passed via constructor/parameter injection, never by calling `os.cpu_count()` or `os.sched_getaffinity()` directly). **[test]** (`tests/module/architecture/test_resource_allocation_guard.py`; the legacy allowlist only shrinks).
+2. **Typed intent at boundaries.** Prefer passing `Allocation` (or a required `ResourceBroker` at composition roots) instead of bare hardcoded `int`/`float` resource constants so the code itself documents where limits come from.
+3. **Keep `media` pure of `runtime`.** `project` (the composition root) calls `ResourceBroker.allocate(...)` and passes plain limits or selects `SegmentedFfmpegEncoder` vs `FfmpegEncoder` (`encoder_choice.py`).
+
+

@@ -232,7 +232,7 @@ flowchart TB
 ```
 
 > **Reading the boundary rule (Clean Architecture / Dependency Rule):**
-> Notice that every arrow from **Domain** points inward to the **interface** `ResourceBroker` (`IBroker`), never to `HostResourceBroker` or `Host OS & Hardware`. Only `vidkit.runtime` knows about Win32, `/proc/meminfo`, cgroup v2, or `nvidia-smi`.
+> Notice that every arrow from **Domain** points inward to the **interface** `ResourceBroker` (`IBroker`), never to `HostResourceBroker` or `Host OS & Hardware`. Only `vidkit.runtime` knows about Win32, `/proc/meminfo`, cgroup v2, or `nvidia-smi`. *(In code, `vidkit.project` acts as the composition root and passes plain `chunk_seconds` / `max_workers` limits into `StemAccumulatorMixer` so `vidkit.media` stays strictly free of `vidkit.runtime` per `test_dependencies.py`.)*
 
 ---
 
@@ -441,3 +441,24 @@ Before approving `EPIC-061B`, try answering these three questions:
 1. Why must Windows check **both** `ullAvailPhys` and `ullAvailPageFile` in `GlobalMemoryStatusEx`?
 2. If `vidkit` runs inside a Docker container capped at 8 GB on a 64 GB host, what goes wrong if you only read `/proc/meminfo`?
 3. If you later swap `StandardCueDecoder` for a Rust or GPU decoder, which contracts change and which stay untouched?
+
+---
+
+## 8. Pit of Success & Mechanical Enforcement (Why Docs Alone Fail)
+
+Even a clean `ResourceBroker` fails over time if a new feature (or a fresh AI session) forgets to call it and falls back to `os.cpu_count()` or hardcoded MB limits.
+
+To enforce the architecture mechanically (*Mechanism over memory*):
+
+```mermaid
+flowchart LR
+    API["Ring 1: Pit of Success API<br/>Resource-bound factories accept<br/>typed Allocation / ResourceBroker"] --> Net["Ring 2: AST Architecture Guard<br/>test_resource_allocation_guard.py<br/>blocks new os.cpu_count / sched_getaffinity"]
+    Net --> Rule["Ring 3: AI & Developer Rules<br/>vidkit-code-rules.md §11<br/>+ vidkit-dev/SKILL.md"]
+```
+
+1. **Ring 1 — Make Intent Visible in Types (`encoder_for_allocation`):**
+   Resource-bound entry points expose typed `Allocation` factories (`encoder_for_allocation(allocation, ...)`) so readers immediately see that worker count, cache bytes, chunk size, and segment length come from `ResourceBroker`.
+2. **Ring 2 — Mechanical AST Guard (`tests/module/architecture/test_resource_allocation_guard.py`):**
+   Scans `tools/vidkit/vidkit/` and **fails CI/tests** if any file outside `vidkit/runtime/` and a shrinking legacy allowlist calls `os.cpu_count()` or `os.sched_getaffinity()`.
+3. **Ring 3 — Discoverable Rules (`.agents/rules/vidkit-code-rules.md` §11 & `vidkit-dev/SKILL.md`):**
+   Every future AI session reads the rule automatically before editing `tools/vidkit/`, so it never has to hunt for `EPIC-061`.

@@ -5,9 +5,9 @@ import argparse
 
 from vidkit.core import SubtitleTrack
 from vidkit.media import ENCODER_CHOICES, EncodeProfile, EncoderChooser, FfmpegCommandBuilder, FfmpegEncoder, ProbingEncoderChooser, SegmentedFfmpegEncoder
-from vidkit.runtime import HostResourceBroker, ResourceBroker, WorkloadSpec
+from vidkit.runtime import Allocation, HostResourceBroker, ResourceBroker, WorkloadSpec
 
-__all__ = ["add_encoder_argument", "choose_codec", "make_encoder"]
+__all__ = ["add_encoder_argument", "choose_codec", "encoder_for_allocation", "make_encoder"]
 
 
 def add_encoder_argument(parser: argparse.ArgumentParser) -> None:
@@ -36,6 +36,19 @@ def choose_codec(args: argparse.Namespace, chooser: EncoderChooser | None = None
     return codec
 
 
+def encoder_for_allocation(allocation: Allocation, profile: EncodeProfile, codec: str,
+                           subtitle: SubtitleTrack | None = None,
+                           zones: tuple[tuple[int, int, int, int], ...] = ()) -> FfmpegEncoder | SegmentedFfmpegEncoder:
+    """Build the encoder dictated by a broker-issued ``Allocation`` (Pit of Success API, EPIC-061).
+
+    >>> type(encoder_for_allocation(Allocation(1, 32 * 2**20, 15.0, False, "low", 300.0), EncodeProfile.sample(), "libx264")).__name__
+    'SegmentedFfmpegEncoder'
+    """
+    if allocation.segment_seconds is not None:
+        return SegmentedFfmpegEncoder(allocation.segment_seconds, profile=profile, codec=codec, subtitle=subtitle, zones=zones)
+    return FfmpegEncoder(profile=profile, builder=FfmpegCommandBuilder(codec, subtitle, zones))
+
+
 def make_encoder(args: argparse.Namespace, profile: EncodeProfile, chooser: EncoderChooser | None = None, reporter=None,
                  subtitle: SubtitleTrack | None = None, codec: str | None = None,
                  zones: tuple[tuple[int, int, int, int], ...] = (),
@@ -52,6 +65,4 @@ def make_encoder(args: argparse.Namespace, profile: EncodeProfile, chooser: Enco
     if reporter is not None:
         seg = f"{alloc.segment_seconds:g}s" if alloc.segment_seconds is not None else "single"
         reporter.info(f"resource allocation [video_render]: workers={alloc.workers} cache={alloc.cache_bytes // (1024 * 1024)}MiB segment={seg} ({alloc.reason})")
-    if alloc.segment_seconds is not None:
-        return SegmentedFfmpegEncoder(alloc.segment_seconds, profile=profile, codec=codec, subtitle=subtitle, zones=zones)
-    return FfmpegEncoder(profile=profile, builder=FfmpegCommandBuilder(codec, subtitle, zones))
+    return encoder_for_allocation(alloc, profile, codec, subtitle, zones)
