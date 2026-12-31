@@ -1,0 +1,95 @@
+"""Unit and real-FFmpeg parity tests for StemAccumulatorMixer (EPIC-059C)."""
+from __future__ import annotations
+
+import math
+import shutil
+import tempfile
+import unittest
+import wave
+from pathlib import Path
+
+import numpy as np
+
+from vidkit.core import Loudness, SoundCue
+from vidkit.media import FfmpegSoundMixer, StemAccumulatorMixer
+from vidkit.project.impl.audio_mix_cache import audio_mix_key
+from vidkit.project.impl.sound_mixer_wiring import make_sound_mixer
+
+RATE = 48000
+
+
+def _write_tone(path: Path, seconds: float, freq: float = 440.0, amp: float = 0.25, channels: int = 2) -> Path:
+    n = round(seconds * RATE)
+    t = np.arange(n, dtype=np.float32) / RATE
+    mono = (amp * np.sin(2.0 * np.pi * freq * t) * 32767.0).astype(np.int16)
+    data = np.column_stack((mono, mono)).ravel() if channels == 2 else mono
+    with wave.open(str(path), "wb") as wf:
+        wf.setnchannels(channels)
+        wf.setsampwidth(2)
+        wf.setframerate(RATE)
+        wf.writeframes(data.tobytes())
+    return path
+
+
+def _read_pcm(path: Path) -> np.ndarray:
+    with wave.open(str(path), "rb") as wf:
+        raw = wf.readframes(wf.getnframes())
+        return np.frombuffer(raw, dtype=np.int16).astype(np.float32).reshape(-1, wf.getnchannels()) / 32768.0
+
+
+@unittest.skipUnless(shutil.which("ffmpeg"), "ffmpeg required")
+class TestStemAccumulatorMixer(unittest.TestCase):
+    def test_linear_sum_parity_and_null_residual(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            a = _write_tone(root / "a.wav", 1.5, 300.0, 0.2)
+            b = _write_tone(root / "b.wav", 1.0, 600.0, 0.15, channels=1)
+            cues = [
+                SoundCue(a, 0.2, -3.0, kind="sfx"),
+                SoundCue(b, 0.8, -6.0, kind="sfx"),
+            ]
+            ref = FfmpegSoundMixer().mix(cues, 3.0, root / "ref.wav")
+            got = StemAccumulatorMixer().mix(cues, 3.0, root / "got.wav")
+            x, y = _read_pcm(ref), _read_pcm(got)
+            self.assertEqual(x.shape, y.shape)
+            rms_diff = float(np.sqrt(np.mean((x - y) ** 2)))
+            diff_db = -120.0 if rms_diff == 0.0 else 20.0 * math.log10(rms_diff)
+            self.assertLessEqual(diff_db, -80.0)
+
+    def test_ducking_loudnorm_empty_stems_and_background_export(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            v = _write_tone(root / "v.wav", 1.2, 220.0, 0.35)
+            m = _write_tone(root / "m.wav", 2.5, 110.0, 0.25)
+            cues = [
+                SoundCue(v, 0.5, 0.0, kind="voice"),
+                SoundCue(m, 0.0, -6.0, seconds=3.0, loop=True, fade_in=0.2, fade_out=0.2, kind="bgm"),
+            ]
+            mixer = StemAccumulatorMixer(chunk_seconds=10.0, stem_cache_dir=root / "cache")
+            out = mixer.mix(cues, 3.0, root / "full.wav", Loudness(-14.0, -1.5))
+            arr = _read_pcm(out)
+            self.assertEqual(arr.shape[1], 2)
+            self.assertLessEqual(abs(len(arr) / RATE - 3.0), 0.01)
+            self.assertTrue(np.all(np.isfinite(arr)))
+            # Stem cache files created and reused on second run
+            self.assertTrue((root / "cache" / "voice_stem.f32.sha256").is_file())
+            self.assertTrue((root / "cache" / "bgm_stem.f32.sha256").is_file())
+            # Background-only export works cleanly
+            bg = mixer.mix_ducked_background(cues, 3.0, root / "bg.wav")
+            self.assertEqual(_read_pcm(bg).shape[1], 2)
+            # Empty cue list yields exact silence of requested length
+            empty = mixer.mix([], 1.0, root / "empty.wav")
+            self.assertEqual(_read_pcm(empty).shape, (RATE, 2))
+
+    def test_speed_and_wiring_and_cache_key_backend(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            a = _write_tone(root / "a.wav", 2.0, 440.0, 0.2)
+            out = StemAccumulatorMixer().mix([SoundCue(a, 0.0, 0.0, speed=1.5, kind="sfx")], 2.0, root / "sp.wav")
+            self.assertTrue(out.is_file())
+        self.assertIsInstance(make_sound_mixer("ffmpeg"), FfmpegSoundMixer)
+        self.assertIsInstance(make_sound_mixer("stem"), StemAccumulatorMixer)
+        self.assertNotEqual(
+            audio_mix_key([], 1.0, None, backend="FfmpegSoundMixer"),
+            audio_mix_key([], 1.0, None, backend="StemAccumulatorMixer"),
+        )

@@ -59,6 +59,43 @@ class TestVoiceTrack(unittest.TestCase):
         self.assertIn("none.wav", str(cm.exception))
         self.assertTrue(cm.exception.fix)
 
+    def test_voice_joiner_progress_corrupt_hash_empty_out_and_backend_switch(self):
+        from unittest import mock
+
+        class ProgressStub(SoundMixer):
+            def __init__(self, version="1"):
+                self.version = version
+                self.calls = 0
+
+            def mix(self, cues, seconds, out, loudness=None):
+                raise AssertionError("should call mix_with_progress")
+
+            def mix_with_progress(self, cues, seconds, out, loudness=None, on_progress=None, on_warn=None):
+                self.calls += 1
+                if on_progress is not None:
+                    on_progress(1.0, seconds, "1.0/6.0 s")
+                Path(out).write_bytes(b"wav")
+                return Path(out)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            found, out, rep = lines(root), root / "voice.wav", mock.Mock()
+            m1 = ProgressStub("v1")
+            j1 = HashedVoiceJoiner(m1, reporter=rep)
+            j1.join(found, 6.0, out)
+            j1.join(found, 6.0, out)
+            self.assertEqual(m1.calls, 1)
+            rep.progress.assert_any_call("voice join", 1.0, 6.0, "1.0/6.0 s")
+            out.write_bytes(b"")  # empty file must not count as cache hit
+            j1.join(found, 6.0, out)
+            self.assertEqual(m1.calls, 2)
+            out.with_suffix(".hash").write_bytes(b"\xff\xfe")  # corrupt UTF-8
+            j1.join(found, 6.0, out)
+            self.assertEqual(m1.calls, 3)
+            m2 = ProgressStub("v2")  # different backend version invalidates cache
+            HashedVoiceJoiner(m2, reporter=rep).join(found, 6.0, out)
+            self.assertEqual(m2.calls, 1)
+
 
 class TestCaptions(unittest.TestCase):
     def test_vk167_subtitles_come_from_line_text(self):

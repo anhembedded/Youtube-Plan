@@ -4,8 +4,8 @@
 - **Reasoning demand:** High
 - **Risk:** Low
 - **Size:** S
-- **Readiness:** Draft (blocked on `EPIC-059D`)
-- **Status:** ⏳ Pending
+- **Readiness:** Done
+- **Status:** ✅ Done (2026-12-30) — Verdict: `APPROVE WITH FOLLOW-UPS` (`Keep` core)
 - **Depends on:** `EPIC-059D`
 
 ## Goal

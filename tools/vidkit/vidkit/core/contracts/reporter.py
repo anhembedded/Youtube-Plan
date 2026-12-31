@@ -1,12 +1,14 @@
 """The abstract place progress and findings go; library code never prints."""
 from __future__ import annotations
 
-from abc import ABC, abstractmethod
+from abc import abstractmethod
+
+from .reporter_sinks import MessageSink, PhaseObserver, ProgressObserver, StructuredRecorder
 
 __all__ = ["Reporter"]
 
 
-class Reporter(ABC):
+class Reporter(MessageSink, PhaseObserver, ProgressObserver, StructuredRecorder):
     """Receives messages from any module.
 
     >>> sorted(Reporter.__abstractmethods__)

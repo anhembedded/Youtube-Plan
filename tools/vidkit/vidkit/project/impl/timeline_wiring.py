@@ -3,7 +3,8 @@ from __future__ import annotations
 
 from vidkit.assets import ImageStore, MarkdownAssetRegister
 from vidkit.audio import CharShareCaptionSplitter, SrtWriter
-from vidkit.media import FfmpegSoundMixer, FfprobeAudioProbe
+from vidkit.core import Reporter
+from vidkit.media import FfprobeAudioProbe
 from vidkit.timeline import EditDefaults, GeometryEditChecker, GraphEditResolver, JsonEditParser, RatioFrameFitter, SceneEditCompiler
 
 from ..contracts.audio_planner import AudioPlanner
@@ -14,6 +15,7 @@ from .image_picture_sizer import ImagePictureSizer
 from .project_scene_builder import ProjectSceneBuilder
 from .scene_file_reader import SceneFileReader
 from .scene_key_catalogue import SceneKeyCatalogue
+from .sound_mixer_wiring import make_sound_mixer
 from .splitter_caption_planner import SplitterCaptionPlanner
 from .standard_timeline_analyst import StandardTimelineAnalyst
 from .timeline_video_builder import TimelineVideoBuilder
@@ -42,7 +44,7 @@ def timeline_analyst(pack: NichePack) -> TimelineAnalyst:
                                    GraphEditResolver(), SceneKeyCatalogue(), edit_defaults(pack), lambda size: GeometryEditChecker(fitter, size))
 
 
-def timeline_builder(scenes: ProjectSceneBuilder, audio: AudioPlanner, pack: NichePack, dry: bool = False, portrait: bool = False) -> TimelineVideoBuilder:
+def timeline_builder(scenes: ProjectSceneBuilder, audio: AudioPlanner, pack: NichePack, dry: bool = False, portrait: bool = False, reporter: Reporter | None = None) -> TimelineVideoBuilder:
     """The builder of a project whose `inputs` name a timeline; the scene builder and the audio planner are the ones every other path uses.
 
     >>> timeline_builder.__name__
@@ -50,5 +52,5 @@ def timeline_builder(scenes: ProjectSceneBuilder, audio: AudioPlanner, pack: Nic
     """
     style = pack.subtitles_portrait if (portrait and pack.subtitles_portrait is not None) else pack.subtitles
     captions = SplitterCaptionPlanner(CharShareCaptionSplitter(style.max_chars, style.punctuation_min, style.min_seconds, style.merge_max))
-    return TimelineVideoBuilder(timeline_analyst(pack), SceneEditCompiler(RatioFrameFitter()), scenes, audio, SceneFileReader(pack.particle_presets, pack.looks, pack.easings, pack.defaults), HashedVoiceJoiner(FfmpegSoundMixer()),
-                                captions, SrtWriter(), edit_defaults(pack), dry)
+    return TimelineVideoBuilder(timeline_analyst(pack), SceneEditCompiler(RatioFrameFitter()), scenes, audio, SceneFileReader(pack.particle_presets, pack.looks, pack.easings, pack.defaults),
+                                HashedVoiceJoiner(make_sound_mixer(reporter=reporter), reporter=reporter), captions, SrtWriter(), edit_defaults(pack), dry, reporter=reporter)

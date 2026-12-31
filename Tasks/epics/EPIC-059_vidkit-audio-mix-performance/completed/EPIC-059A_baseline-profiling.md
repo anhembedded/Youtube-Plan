@@ -4,8 +4,8 @@
 - **Reasoning demand:** Medium
 - **Risk:** Low
 - **Size:** S
-- **Readiness:** Ready
-- **Status:** ⏳ Pending
+- **Readiness:** Done
+- **Status:** ✅ Done (2026-12-30) — Evidence: [Baseline-Profile.md](../../../../Docs/Evidence/EPIC-059/Baseline-Profile.md)
 - **Depends on:** None
 
 ## Required Inputs

@@ -36,13 +36,17 @@ def _cue_entry(cue: SoundCue) -> dict:
     }
 
 
-def audio_mix_key(cues: Sequence[SoundCue], seconds: float, loudness: Loudness | None) -> str:
-    """Stable SHA-256 key over audio cues, duration and loudness target.
+def audio_mix_key(cues: Sequence[SoundCue], seconds: float, loudness: Loudness | None,
+                  *, backend: str = "ffmpeg", mixer_version: str = "1", rate: int = 48000) -> str:
+    """Stable SHA-256 key over audio cues, duration, loudness target and backend version.
 
     >>> len(audio_mix_key([], 1.0, None))
     64
     """
     payload = {
+        "backend": backend,
+        "mixer_version": mixer_version,
+        "rate": rate,
         "seconds": round(seconds, 6),
         "loudness": [loudness.lufs, loudness.true_peak_db] if loudness is not None else None,
         "cues": [_cue_entry(c) for c in cues],
@@ -60,7 +64,10 @@ def cached_mix(mixer, cues: Sequence[SoundCue], seconds: float, out_wav: Path,
     """
     out_wav = Path(out_wav)
     sidecar = out_wav.with_suffix(out_wav.suffix + ".sha256")
-    key = audio_mix_key(cues, seconds, loudness)
+    backend = type(mixer).__name__
+    rate = getattr(mixer, "_rate", 48000)
+    version = getattr(mixer, "version", "1")
+    key = audio_mix_key(cues, seconds, loudness, backend=backend, mixer_version=version, rate=rate)
     if out_wav.is_file() and out_wav.stat().st_size > 0 and sidecar.is_file():
         try:
             stored = sidecar.read_text(encoding="utf-8").strip()
@@ -75,7 +82,11 @@ def cached_mix(mixer, cues: Sequence[SoundCue], seconds: float, out_wav: Path,
         reporter.info(f"audio mix cache miss: {len(cues)} cues, {seconds:.1f} s -> {out_wav.name}")
     if isinstance(mixer, ProgressMixer):
         on_progress = (lambda d, t, info: reporter.progress("audio mix", d, t, info)) if reporter is not None else None
-        path = mixer.mix_with_progress(cues, seconds, out_wav, loudness, on_progress)
+        try:
+            path = mixer.mix_with_progress(cues, seconds, out_wav, loudness, on_progress,
+                                           on_warn=(reporter.warn if reporter is not None else None))
+        except TypeError:
+            path = mixer.mix_with_progress(cues, seconds, out_wav, loudness, on_progress)
     else:
         path = mixer.mix(cues, seconds, out_wav, loudness)
     sidecar.write_text(key + "\n", encoding="utf-8")

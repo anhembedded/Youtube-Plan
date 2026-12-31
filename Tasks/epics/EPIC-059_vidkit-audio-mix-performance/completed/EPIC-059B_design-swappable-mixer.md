@@ -4,8 +4,8 @@
 - **Reasoning demand:** High
 - **Risk:** Medium
 - **Size:** M
-- **Readiness:** Draft (blocked on `EPIC-059A` measurements)
-- **Status:** ⏳ Pending
+- **Readiness:** Done
+- **Status:** ✅ Done (2026-12-30) — Evidence: [Mixer-Design.md](../../../../Docs/Evidence/EPIC-059/Mixer-Design.md)
 - **Depends on:** `EPIC-059A`
 
 ## Goal

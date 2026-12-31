@@ -2,9 +2,10 @@
 from __future__ import annotations
 
 import dataclasses
+import time
 
 from vidkit.audio import SceneSpan, SubtitleWriter
-from vidkit.core import VidkitError
+from vidkit.core import Reporter, VidkitError
 from vidkit.timeline import EditCompiler, EditDefaults, TimelineError
 
 from ..contracts.audio_planner import AudioPlanner
@@ -33,15 +34,30 @@ class TimelineVideoBuilder(VideoBuilder):
     """
 
     def __init__(self, analyst: TimelineAnalyst, compiler: EditCompiler, scenes: ProjectSceneBuilder, audio: AudioPlanner, reader: SceneReader,
-                 voice: VoiceJoiner, captions: CaptionPlanner, srt: SubtitleWriter, defaults: EditDefaults, dry: bool = False) -> None:
+                 voice: VoiceJoiner, captions: CaptionPlanner, srt: SubtitleWriter, defaults: EditDefaults, dry: bool = False, reporter: Reporter | None = None) -> None:
         self._analyst, self._compiler, self._scenes, self._audio, self._reader = analyst, compiler, scenes, audio, reader
         self._voice, self._captions, self._srt, self._defaults = voice, captions, srt, defaults
         self._dry = dry      # an estimate: the scenes are built but no voice track and no caption file is written (VK-112)
+        self._reporter = reporter
+
+    def _timed(self, label: str, fn, detail: str = ""):
+        if self._reporter is not None:
+            self._reporter.info(f"scene build: {label}" + (f" ({detail})" if detail else ""))
+        started = time.monotonic()
+        status = "done"
+        try:
+            return fn()
+        except BaseException:
+            status = "failed"
+            raise
+        finally:
+            if self._reporter is not None:
+                self._reporter.info(f"scene build: {label} {status} in {time.monotonic() - started:.2f} s")
 
     def build(self, project: VideoProject) -> BuiltVideo:
         file = project.script
         with guarded(str(file)):
-            spec, _, sizes, placed, issues = self._analyst.analyse(project)
+            spec, _, sizes, placed, issues = self._timed("analyse timeline", lambda: self._analyst.analyse(project), file.name)
             if issues:
                 first = issues[0]
                 more = f" (and {len(issues) - 1} more: run `video-timeline`)" if len(issues) > 1 else ""
@@ -53,7 +69,7 @@ class TimelineVideoBuilder(VideoBuilder):
             if not compiled.voice:
                 raise VidkitError("the timeline has no spoken line: a timeline project needs a `voice` track with at least one clip", file=str(file),
                                   fix="add a `voice` track with an `audio` file for each spoken line (D-212)")
-            voice = project.voice if self._dry else self._voice.join([(file.parent / f, s, n, g) for f, s, n, g in compiled.voice], compiled.seconds, project.voice)
+            voice = project.voice if self._dry else self._timed("voice join", lambda: self._voice.join([(file.parent / f, s, n, g) for f, s, n, g in compiled.voice], compiled.seconds, project.voice), f"{len(compiled.voice)} lines, {compiled.seconds:.1f} s")
             cues = self._captions.cues(compiled.lines)
             if not cues and not self._dry:
                 project.subtitles.unlink(missing_ok=True)      # an old caption file must never stay beside a build with none
@@ -67,7 +83,7 @@ class TimelineVideoBuilder(VideoBuilder):
             scene_spec = dataclasses.replace(scene_spec, scenes=tuple(dataclasses.replace(s, times=t) for s, t in zip(scene_spec.scenes, compiled.times)))
         spans = {n: SceneSpan(n, a, b) for n, a, b in compiled.spans}
         origins: dict[int, LayerOrigin] = {}
-        video, seconds = self._scenes.build_scene(scene_spec, project, spans, NumericMomentResolver(spans), cues, origins, picture_sizes=sizes)
-        sounds = self._audio.plan_sounds(scene_spec, dataclasses.replace(project, voice=voice), spans, NumericMomentResolver(spans), str(file))
+        video, seconds = self._timed("build scenes", lambda: self._scenes.build_scene(scene_spec, project, spans, NumericMomentResolver(spans), cues, origins, picture_sizes=sizes), f"{len(spans)} scenes")
+        sounds = self._timed("plan sounds", lambda: self._audio.plan_sounds(scene_spec, dataclasses.replace(project, voice=voice), spans, NumericMomentResolver(spans), str(file)))
         return BuiltVideo(video, sounds, voice, seconds, self._audio.plan_loudness(scene_spec), scene_spans=tuple(spans.values()),
                           subtitle_setup=self._scenes.subtitle_setup(scene_spec, project), origins=origins, scene_file=scene_spec, plan=(spec, placed, sizes))

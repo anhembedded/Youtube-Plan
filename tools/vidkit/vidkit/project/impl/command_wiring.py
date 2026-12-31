@@ -8,7 +8,7 @@ from typing import Callable
 from vidkit.assets import MarkdownAssetRegister
 from vidkit.audio import MarkdownScriptVoiceReader, SrtReader, SrtWriter
 from vidkit.core import VidkitError
-from vidkit.media import FallbackProbe, FfmpegFrameGrabber, FfmpegInfoProbe, FfmpegMeter, FfmpegRemuxer, FfmpegSoundMixer, FfmpegTrackCutter, FfprobeProbe
+from vidkit.media import FallbackProbe, FfmpegFrameGrabber, FfmpegInfoProbe, FfmpegMeter, FfmpegRemuxer, FfmpegTrackCutter, FfprobeProbe
 from vidkit.qa import GridSheetMaker, MeterVideoChecks
 
 from ..contracts.commands import (
@@ -25,6 +25,7 @@ from ..contracts.commands import (
 from ..contracts.review import VideoReviewer
 from ..contracts.wiring import CommandFactory
 from .console_reporter import ConsoleReporter
+from .sound_mixer_wiring import make_sound_mixer
 from .file_next_step_advisor import FileNextStepAdvisor
 from .file_project_checker import FileProjectChecker
 from .json_build_manifest import JsonBuildManifest
@@ -58,7 +59,7 @@ class CommandWiring(CommandFactory):
         self._probe = probe or FallbackProbe(FfprobeProbe(), FfmpegInfoProbe())
         self._meter = meter or FfmpegMeter()
         self._frame_grabber = frame_grabber or FfmpegFrameGrabber(reporter=self._reporter)
-        self._sound_mixer = sound_mixer or FfmpegSoundMixer()
+        self._sound_mixer = sound_mixer or make_sound_mixer(reporter=self._reporter)
         self._remuxer = remuxer or FfmpegRemuxer()
         self._track_cutter = FfmpegTrackCutter()
         self._srt_reader = SrtReader()

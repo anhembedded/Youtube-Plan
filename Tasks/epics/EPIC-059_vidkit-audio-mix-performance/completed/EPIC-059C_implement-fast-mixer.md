@@ -4,8 +4,8 @@
 - **Reasoning demand:** High
 - **Risk:** High
 - **Size:** M
-- **Readiness:** Draft (blocked on `EPIC-059B` design approval)
-- **Status:** ⏳ Pending
+- **Readiness:** Done
+- **Status:** ✅ Done (2026-12-30) — `53/53` tests green; reviewed and findings fixed
 - **Depends on:** `EPIC-059B`
 
 ## Goal
