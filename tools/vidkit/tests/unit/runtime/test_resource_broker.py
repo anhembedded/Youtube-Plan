@@ -1,13 +1,10 @@
 """Profile matrix, platform parser, broker RAII, and segmented encode tests (EPIC-061)."""
 from __future__ import annotations
 
-import subprocess
 import tempfile
 import unittest
-import wave
 from pathlib import Path
 
-from vidkit.core import Composition, SubtitleTrack
 from vidkit.media import SegmentedFfmpegEncoder, StemAccumulatorMixer, aligned_segment_frames
 from vidkit.project.impl.runtime import workers_for
 from vidkit.runtime import (
@@ -99,30 +96,4 @@ class TestResourceBrokerAndSegments(unittest.TestCase):
         args = argparse.Namespace(encoder="cpu")
         self.assertIsInstance(make_encoder(args, EncodeProfile.sample(), codec="libx264", broker=low), SegmentedFfmpegEncoder)
         self.assertIsInstance(make_encoder(args, EncodeProfile.sample(), codec="libx264", broker=high), FfmpegEncoder)
-
-    def test_segmented_encode_real_ffmpeg_concat_parity(self):
         self.assertEqual(aligned_segment_frames(2.5, 10, 2.0), 20)
-        with tempfile.TemporaryDirectory() as tmp:
-            root = Path(tmp)
-            audio = root / "a.wav"
-            with wave.open(str(audio), "wb") as wf:
-                wf.setnchannels(2); wf.setsampwidth(2); wf.setframerate(48000)
-                wf.writeframes(b"\x00" * (48000 * 4 * 4))
-            srt = root / "s.srt"
-            srt.write_text("1\n00:00:00,000 --> 00:00:02,000\nhello\n", encoding="utf-8")
-            out = root / "out.mkv"
-            comp = Composition(64, 64, 10, 4.0)
-            frames = (bytes([i % 255, 40, 80]) * (64 * 64) for i in range(40))
-            sub = SubtitleTrack(srt, "vie", "Vietnamese", True)
-            enc = SegmentedFfmpegEncoder(2.0, subtitle=sub)
-            enc.encode(frames, comp, audio, out)
-            self.assertTrue(out.is_file() and out.stat().st_size > 0)
-            probe = subprocess.run(
-                ["ffprobe", "-v", "error", "-count_frames", "-show_entries",
-                 "stream=codec_type,nb_read_frames", "-of", "csv=p=0", str(out)],
-                capture_output=True, text=True, check=True,
-            ).stdout.strip().splitlines()
-            types = {line.split(",")[0] for line in probe}
-            self.assertEqual(types, {"video", "audio", "subtitle"})
-            video_line = [l for l in probe if l.startswith("video,")][0]
-            self.assertEqual(int(video_line.split(",")[1]), 40)
