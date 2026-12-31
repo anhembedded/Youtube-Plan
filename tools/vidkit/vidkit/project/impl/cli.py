@@ -124,6 +124,14 @@ def _utf8_output() -> None:
             stream.reconfigure(encoding="utf-8", errors="replace")
 
 
+def _memory_error_message() -> str:
+    return (
+        "out of memory (MemoryError): host RAM/pagefile exhausted during build — "
+        "fix: close heavy background apps or increase pagefile, then re-run to resume "
+        "from saved segments (.<name>_segments) and build/cache/scenes"
+    )
+
+
 def main(argv: list[str] | None = None) -> int:
     """`python -m vidkit build --image A --caption B --source C --out D`; returns the exit code.
 
@@ -147,11 +155,14 @@ def main(argv: list[str] | None = None) -> int:
     _add_video_commands(sub)
     args = parser.parse_args(argv)
     reporter = make_reporter(args)
-    handled = _run_video_command(args, reporter)
-    if handled is not None:
-        return handled
     try:
+        handled = _run_video_command(args, reporter)
+        if handled is not None:
+            return handled
         result = compose(workers_for(available_cores(), args.workers)).build(BuildRequest(args.image, args.caption, args.source, args.out, Composition(args.width, args.height, args.fps, args.seconds)))
+    except MemoryError:
+        (reporter or make_terminal_reporter()).error(_memory_error_message())
+        return 1
     except VidkitError as e:
         (reporter or make_terminal_reporter()).error(str(e))
         return 1

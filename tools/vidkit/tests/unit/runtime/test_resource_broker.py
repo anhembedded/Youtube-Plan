@@ -97,3 +97,10 @@ class TestResourceBrokerAndSegments(unittest.TestCase):
         self.assertIsInstance(make_encoder(args, EncodeProfile.sample(), codec="libx264", broker=low), SegmentedFfmpegEncoder)
         self.assertIsInstance(make_encoder(args, EncodeProfile.sample(), codec="libx264", broker=high), FfmpegEncoder)
         self.assertEqual(aligned_segment_frames(2.5, 10, 2.0), 20)
+
+    def test_cli_catches_memory_error_gracefully(self):
+        from unittest import mock
+        from vidkit.project.impl.cli import main
+        with mock.patch("vidkit.project.impl.cli._run_video_command", side_effect=MemoryError("oom")):
+            code = main(["video-doctor"])
+        self.assertEqual(code, 1)
