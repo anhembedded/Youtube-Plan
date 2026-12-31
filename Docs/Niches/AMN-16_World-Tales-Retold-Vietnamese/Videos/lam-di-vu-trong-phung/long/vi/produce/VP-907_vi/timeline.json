@@ -36183,8 +36183,8 @@
        "move": "quiet-hold",
        "zoom_from": 1.02,
        "zoom_to": 1.038,
-       "pan_x": -0.004,
-       "pan_y": -0.004,
+       "pan_x": 0.0,
+       "pan_y": 0.0,
        "easing": "smooth"
       },
       "flicker": false,
@@ -42720,7 +42720,7 @@
      "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
      "start": 3200.85,
      "end": 3215.85,
-     "gain_db": -25.7,
+     "gain_db": -15.7,
      "fade_in": 1.4,
      "fade_out": 1.4,
      "comment": "SC09 ASC-09-02..04 bedroom room tone"
@@ -42730,7 +42730,7 @@
      "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
      "start": 3214.45,
      "end": 3229.45,
-     "gain_db": -25.7,
+     "gain_db": -15.7,
      "fade_in": 1.4,
      "fade_out": 1.4,
      "comment": "SC09 ASC-09-02..04 bedroom room tone"
@@ -42740,7 +42740,7 @@
      "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
      "start": 3228.05,
      "end": 3243.05,
-     "gain_db": -25.7,
+     "gain_db": -15.7,
      "fade_in": 1.4,
      "fade_out": 1.4,
      "comment": "SC09 ASC-09-02..04 bedroom room tone"
@@ -42750,7 +42750,7 @@
      "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
      "start": 3241.65,
      "end": 3256.65,
-     "gain_db": -25.7,
+     "gain_db": -15.7,
      "fade_in": 1.4,
      "fade_out": 1.4,
      "comment": "SC09 ASC-09-02..04 bedroom room tone"
@@ -42760,7 +42760,7 @@
      "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
      "start": 3255.25,
      "end": 3270.25,
-     "gain_db": -25.7,
+     "gain_db": -15.7,
      "fade_in": 1.4,
      "fade_out": 1.4,
      "comment": "SC09 ASC-09-02..04 bedroom room tone"
@@ -42770,7 +42770,7 @@
      "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
      "start": 3268.85,
      "end": 3283.85,
-     "gain_db": -25.7,
+     "gain_db": -15.7,
      "fade_in": 1.4,
      "fade_out": 1.4,
      "comment": "SC09 ASC-09-02..04 bedroom room tone"
@@ -42780,7 +42780,7 @@
      "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
      "start": 3282.45,
      "end": 3297.45,
-     "gain_db": -25.7,
+     "gain_db": -15.7,
      "fade_in": 1.4,
      "fade_out": 1.4,
      "comment": "SC09 ASC-09-02..04 bedroom room tone"
@@ -42790,7 +42790,7 @@
      "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
      "start": 3296.05,
      "end": 3311.05,
-     "gain_db": -25.7,
+     "gain_db": -15.7,
      "fade_in": 1.4,
      "fade_out": 1.4,
      "comment": "SC09 ASC-09-02..04 bedroom room tone"
@@ -42800,7 +42800,7 @@
      "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
      "start": 3309.65,
      "end": 3324.65,
-     "gain_db": -25.7,
+     "gain_db": -15.7,
      "fade_in": 1.4,
      "fade_out": 1.4,
      "comment": "SC09 ASC-09-02..04 bedroom room tone"
@@ -42810,7 +42810,7 @@
      "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
      "start": 3323.25,
      "end": 3338.25,
-     "gain_db": -25.7,
+     "gain_db": -15.7,
      "fade_in": 1.4,
      "fade_out": 1.4,
      "comment": "SC09 ASC-09-02..04 bedroom room tone"
@@ -42820,7 +42820,7 @@
      "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
      "start": 3336.85,
      "end": 3351.85,
-     "gain_db": -25.7,
+     "gain_db": -15.7,
      "fade_in": 1.4,
      "fade_out": 1.4,
      "comment": "SC09 ASC-09-02..04 bedroom room tone"
@@ -42830,7 +42830,7 @@
      "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
      "start": 3350.45,
      "end": 3362.03,
-     "gain_db": -25.7,
+     "gain_db": -15.7,
      "fade_in": 1.4,
      "fade_out": 1.4,
      "comment": "SC09 ASC-09-02..04 bedroom room tone"
@@ -42840,7 +42840,7 @@
      "sound": "assets/sfx/SFX-91_house-room-tone-day.mp3",
      "start": 3365.63,
      "end": 3380.63,
-     "gain_db": -25.7,
+     "gain_db": -15.7,
      "fade_in": 1.4,
      "fade_out": 1.4,
      "comment": "SC09 ASC-09-06 morning house"
@@ -42850,7 +42850,7 @@
      "sound": "assets/sfx/SFX-91_house-room-tone-day.mp3",
      "start": 3379.23,
      "end": 3394.23,
-     "gain_db": -25.7,
+     "gain_db": -15.7,
      "fade_in": 1.4,
      "fade_out": 1.4,
      "comment": "SC09 ASC-09-06 morning house"
@@ -42860,7 +42860,7 @@
      "sound": "assets/sfx/SFX-91_house-room-tone-day.mp3",
      "start": 3392.83,
      "end": 3407.83,
-     "gain_db": -25.7,
+     "gain_db": -15.7,
      "fade_in": 1.4,
      "fade_out": 1.4,
      "comment": "SC09 ASC-09-06 morning house"
@@ -42870,7 +42870,7 @@
      "sound": "assets/sfx/SFX-91_house-room-tone-day.mp3",
      "start": 3406.43,
      "end": 3417.71,
-     "gain_db": -25.7,
+     "gain_db": -15.7,
      "fade_in": 1.4,
      "fade_out": 1.4,
      "comment": "SC09 ASC-09-06 morning house"
@@ -42880,7 +42880,7 @@
      "sound": "assets/sfx/SFX-32_clock-tick-slow_sec.mp3",
      "start": 3200.85,
      "end": 3213.65,
-     "gain_db": -32.0,
+     "gain_db": -26.9,
      "fade_in": 1.4,
      "fade_out": 1.4,
      "comment": "SC09 clock secondary"
@@ -42890,7 +42890,7 @@
      "sound": "assets/sfx/SFX-32_clock-tick-slow_sec.mp3",
      "start": 3214.45,
      "end": 3227.25,
-     "gain_db": -32.0,
+     "gain_db": -26.9,
      "fade_in": 1.4,
      "fade_out": 1.4,
      "comment": "SC09 clock secondary"
@@ -42900,7 +42900,7 @@
      "sound": "assets/sfx/SFX-32_clock-tick-slow_sec.mp3",
      "start": 3228.05,
      "end": 3240.85,
-     "gain_db": -32.0,
+     "gain_db": -26.9,
      "fade_in": 1.4,
      "fade_out": 1.4,
      "comment": "SC09 clock secondary"
@@ -42910,7 +42910,7 @@
      "sound": "assets/sfx/SFX-32_clock-tick-slow_sec.mp3",
      "start": 3241.65,
      "end": 3254.45,
-     "gain_db": -32.0,
+     "gain_db": -26.9,
      "fade_in": 1.4,
      "fade_out": 1.4,
      "comment": "SC09 clock secondary"
@@ -42920,7 +42920,7 @@
      "sound": "assets/sfx/SFX-32_clock-tick-slow_sec.mp3",
      "start": 3255.25,
      "end": 3268.05,
-     "gain_db": -32.0,
+     "gain_db": -26.9,
      "fade_in": 1.4,
      "fade_out": 1.4,
      "comment": "SC09 clock secondary"
@@ -42930,7 +42930,7 @@
      "sound": "assets/sfx/SFX-32_clock-tick-slow_sec.mp3",
      "start": 3268.85,
      "end": 3281.65,
-     "gain_db": -32.0,
+     "gain_db": -26.9,
      "fade_in": 1.4,
      "fade_out": 1.4,
      "comment": "SC09 clock secondary"
@@ -42940,7 +42940,7 @@
      "sound": "assets/sfx/SFX-32_clock-tick-slow_sec.mp3",
      "start": 3282.45,
      "end": 3295.25,
-     "gain_db": -32.0,
+     "gain_db": -26.9,
      "fade_in": 1.4,
      "fade_out": 1.4,
      "comment": "SC09 clock secondary"
@@ -42950,7 +42950,7 @@
      "sound": "assets/sfx/SFX-32_clock-tick-slow_sec.mp3",
      "start": 3296.05,
      "end": 3308.85,
-     "gain_db": -32.0,
+     "gain_db": -26.9,
      "fade_in": 1.4,
      "fade_out": 1.4,
      "comment": "SC09 clock secondary"
@@ -42960,7 +42960,7 @@
      "sound": "assets/sfx/SFX-32_clock-tick-slow_sec.mp3",
      "start": 3309.65,
      "end": 3322.45,
-     "gain_db": -32.0,
+     "gain_db": -26.9,
      "fade_in": 1.4,
      "fade_out": 1.4,
      "comment": "SC09 clock secondary"
@@ -42970,7 +42970,7 @@
      "sound": "assets/sfx/SFX-32_clock-tick-slow_sec.mp3",
      "start": 3323.25,
      "end": 3336.05,
-     "gain_db": -32.0,
+     "gain_db": -26.9,
      "fade_in": 1.4,
      "fade_out": 1.4,
      "comment": "SC09 clock secondary"
@@ -42980,7 +42980,7 @@
      "sound": "assets/sfx/SFX-32_clock-tick-slow_sec.mp3",
      "start": 3336.85,
      "end": 3349.65,
-     "gain_db": -32.0,
+     "gain_db": -26.9,
      "fade_in": 1.4,
      "fade_out": 1.4,
      "comment": "SC09 clock secondary"
@@ -42990,7 +42990,7 @@
      "sound": "assets/sfx/SFX-32_clock-tick-slow_sec.mp3",
      "start": 3350.45,
      "end": 3363.25,
-     "gain_db": -32.0,
+     "gain_db": -26.9,
      "fade_in": 1.4,
      "fade_out": 1.4,
      "comment": "SC09 clock secondary"
@@ -43046,7 +43046,7 @@
      "id": "SFX106-SC09-OTO",
      "sound": "assets/sfx/SFX-106_1930s-vintage-car-pass.mp3",
      "start": 3075.71,
-     "gain_db": -8.3,
+     "gain_db": -12.3,
      "comment": "SC09 car arrival"
     },
     {
@@ -43074,21 +43074,21 @@
      "id": "SFX76-SC09-GHE",
      "sound": "assets/sfx/SFX-76_wooden-chair-scrape-tile_take3.mp3",
      "start": 3263.14,
-     "gain_db": -12.2,
+     "gain_db": -16.2,
      "comment": "SC09 dressing chair"
     },
     {
      "id": "SFX124-SC09-VAI",
      "sound": "assets/sfx/SFX-124_silk-fabric-sheet-rustle_take2.mp3",
      "start": 3311.08,
-     "gain_db": -10.9,
+     "gain_db": -14.9,
      "comment": "SC09 silk fabric"
     },
     {
      "id": "SFX134-SC09-NEM",
      "sound": "assets/sfx/SFX-134_old-wood-bedframe-creak.mp3",
      "start": 3361.83,
-     "gain_db": -12.8,
+     "gain_db": -16.8,
      "comment": "SC09 mattress"
     },
     {
@@ -43102,7 +43102,7 @@
      "id": "SFX130-SC09-COI-JCUT",
      "sound": "assets/sfx/SFX-130_1930s-vintage-car-horn.mp3",
      "start": 3411.51,
-     "gain_db": -13.0,
+     "gain_db": -19.7,
      "comment": "SC09 J-cut car horn to SC10"
     },
     {
@@ -43110,7 +43110,7 @@
      "sound": "assets/sfx/SFX-91_house-room-tone-day.mp3",
      "start": 3361.21,
      "end": 3376.21,
-     "gain_db": -25.7,
+     "gain_db": -15.7,
      "fade_in": 1.4,
      "fade_out": 1.4,
      "comment": "SC09 ASC-09-06 morning house"

@@ -1,0 +1,4582 @@
+{
+  "schema": "timeline/1",
+  "comment": "SC-09 v2 DM&E + Depth + TRUE Hard Cuts & Continuous Camera Demo (2026-12-31)",
+  "pictures": {
+    "VA-2393": {
+      "file": "assets/img/SC09-KF01a-v4.png"
+    },
+    "VA-2394": {
+      "file": "assets/img/SC09-KF01b.png"
+    },
+    "VA-2395": {
+      "file": "assets/img/SC09-KF01d-v3.png"
+    },
+    "VA-2396": {
+      "file": "assets/img/SC09-KF01f-v3.png"
+    },
+    "VA-2397": {
+      "file": "assets/img/SC09-KF01g-v3.png"
+    },
+    "VA-2398": {
+      "file": "assets/img/SC09-KF01i-v4.png"
+    },
+    "VA-2399": {
+      "file": "assets/img/SC09-KF01j-v3.png"
+    },
+    "VA-2400": {
+      "file": "assets/img/SC09-KF01l-v3.png"
+    },
+    "VA-2401": {
+      "file": "assets/img/SC09-KF01m-v3.png"
+    },
+    "VA-2402": {
+      "file": "assets/img/SC09-KF01o-v4.png"
+    },
+    "VA-2403": {
+      "file": "assets/img/SC09-KF01q-v3.png"
+    },
+    "VA-2404": {
+      "file": "assets/img/SC09-KF01r.png"
+    },
+    "VA-2405": {
+      "file": "assets/img/SC09-KF01t.png"
+    },
+    "VA-2406": {
+      "file": "assets/img/SC09-KF01v.png"
+    },
+    "VA-2407": {
+      "file": "assets/img/SC09-KF01y-v4.png"
+    },
+    "VA-2408": {
+      "file": "assets/img/SC09-KF02a.png"
+    },
+    "VA-2409": {
+      "file": "assets/img/SC09-KF02b.png"
+    },
+    "VA-2410": {
+      "file": "assets/img/SC09-KF02d.png"
+    },
+    "VA-2411": {
+      "file": "assets/img/SC09-KF02e.png"
+    },
+    "VA-2412": {
+      "file": "assets/img/SC09-KF02g.png"
+    },
+    "VA-2413": {
+      "file": "assets/img/SC09-KF02i-v2.png"
+    },
+    "VA-2414": {
+      "file": "assets/img/SC09-KF02k.png"
+    },
+    "VA-2415": {
+      "file": "assets/img/SC09-KF03a.png"
+    },
+    "VA-2416": {
+      "file": "assets/img/SC09-KF03d.png"
+    },
+    "VA-2417": {
+      "file": "assets/img/SC09-KF03g.png"
+    },
+    "VA-2418": {
+      "file": "assets/img/SC09-KF03h.png"
+    },
+    "VA-2419": {
+      "file": "assets/img/SC09-KF04a.png"
+    },
+    "VA-2420": {
+      "file": "assets/img/SC09-KF04c.png"
+    },
+    "VA-2421": {
+      "file": "assets/img/SC09-KF04d.png"
+    },
+    "VA-2422": {
+      "file": "assets/img/SC09-KF04e.png"
+    },
+    "VA-2423": {
+      "file": "assets/img/SC09-KF04f.png"
+    },
+    "VA-2424": {
+      "file": "assets/img/SC09-KF04g.png"
+    },
+    "VA-2425": {
+      "file": "assets/img/SC09-KF04i.png"
+    },
+    "VA-2426": {
+      "file": "assets/img/SC09-KF05a.png"
+    },
+    "VA-2427": {
+      "file": "assets/img/SC09-KF05b.png"
+    },
+    "VA-2428": {
+      "file": "assets/img/SC09-KF05c-v2.png"
+    },
+    "VA-2429": {
+      "file": "assets/img/SC09-KF05d.png"
+    },
+    "VA-2430": {
+      "file": "assets/img/SC09-KF05e.png"
+    },
+    "VA-2431": {
+      "file": "assets/img/SC09-KF05f.png"
+    },
+    "VA-2432": {
+      "file": "assets/img/SC09-KF05h.png"
+    },
+    "VA-2433": {
+      "file": "assets/img/SC09-KF06a.png"
+    },
+    "VA-2434": {
+      "file": "assets/img/SC09-KF01a-bg.png"
+    },
+    "VA-2435": {
+      "file": "assets/img/SC09-KF01a-subject.png"
+    },
+    "VA-2436": {
+      "file": "assets/img/SC09-KF01a-fg.png"
+    },
+    "VA-2437": {
+      "file": "assets/img/SC09-KF01o-v4.png"
+    },
+    "VA-2438": {
+      "file": "assets/img/SC09-KF01v.png"
+    },
+    "VA-2439": {
+      "file": "assets/img/SC09-KF01b.png"
+    },
+    "VA-2440": {
+      "file": "assets/img/SC09-KF01d-v3.png"
+    },
+    "VA-2441": {
+      "file": "assets/img/SC09-KF01g-v3.png"
+    },
+    "VA-2442": {
+      "file": "assets/img/SC09-KF01v.png"
+    },
+    "VA-2443": {
+      "file": "assets/img/SC09-KF01y-v4.png"
+    },
+    "VA-2444": {
+      "file": "assets/img/SC09-KF02e.png"
+    },
+    "VA-2445": {
+      "file": "assets/img/SC09-KF02i-v2.png"
+    },
+    "VA-2446": {
+      "file": "assets/img/SC09-KF03a.png"
+    },
+    "VA-2447": {
+      "file": "assets/img/SC09-KF03a.png"
+    },
+    "VA-2448": {
+      "file": "assets/img/SC09-KF03d.png"
+    },
+    "VA-2449": {
+      "file": "assets/img/SC09-KF03d.png"
+    },
+    "VA-2450": {
+      "file": "assets/img/SC09-KF03h.png"
+    },
+    "VA-2451": {
+      "file": "assets/img/SC09-KF03h.png"
+    },
+    "VA-2452": {
+      "file": "assets/img/SC09-KF04a.png"
+    },
+    "VA-2453": {
+      "file": "assets/img/SC09-KF04g.png"
+    },
+    "VA-2454": {
+      "file": "assets/img/SC09-KF04i.png"
+    },
+    "VA-2455": {
+      "file": "assets/img/SC09-KF05d.png"
+    },
+    "VA-2456": {
+      "file": "assets/img/SC09-KF05f.png"
+    },
+    "VA-2457": {
+      "file": "assets/img/SC09-KF02b.png"
+    }
+  },
+  "tracks": [
+    {
+      "name": "voice",
+      "kind": "voice",
+      "clips": [
+        {
+          "id": "T153.902",
+          "audio": "assets/voice/T153.902_NGUOI_DAN_ba58da5098a1.wav",
+          "text": "Rồi pháo nổ. Khách cười nói. Xe hoa dừng trước nhà Kim, và đời Huyền rẽ sang một con phố khác.",
+          "start": 6.0,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T154.901",
+          "audio": "assets/voice/T154.901_NGUOI_DAN_27131ff7599b.wav",
+          "text": "Xe hoa đến nhà Kim giữa bao nhiêu khách khứa. Kim nắm lấy cổ tay Huyền.",
+          "start": 14.29,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T154",
+          "audio": "assets/voice/T154_NGUOI_DAN_b53651342b50.wav",
+          "text": "Ngày cưới, Huyền bước lên xe hoa. Ngoài mặt là cô dâu nhà ông phán gả cho cậu Kim tham tá. Trong lòng, cô vẫn để tang một người không ai trong tiệc cưới dám nhắc tên.",
+          "start": 19.74,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T155",
+          "audio": "assets/voice/T155_NGUOI_DAN_10db22a67a41.wav",
+          "text": "Cô không khóc nữa. Nước mắt đã khô sau cánh cửa cài then. Chỉ còn im lặng.",
+          "start": 31.99,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T156",
+          "audio": "assets/voice/T156_KIM_75c87a9bd90d.wav",
+          "text": "Em cười lên. Người ta đang nhìn vợ anh đấy.",
+          "start": 38.0,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T157",
+          "audio": "assets/voice/T157_HUYEN_b1ae6fe9ab26.wav",
+          "text": "Em cười rồi đấy. Anh xem có vừa ý khách không?",
+          "start": 41.81,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T158",
+          "audio": "assets/voice/T158_NGUOI_DAN_9ed57767cdc8.wav",
+          "text": "Đám cưới đủ pháo, trống chiêng, ô tô và khách khứa.",
+          "start": 45.54,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T158.01",
+          "audio": "assets/voice/T158.01_NGUOI_DAN_0227c2b93f08.wav",
+          "text": "Chú rể đứng cạnh cô dâu như chủ showroom đứng cạnh sản phẩm đắt tiền, chờ thiên hạ khen mình chọn hàng khéo.",
+          "start": 50.11,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T158.02",
+          "audio": "assets/voice/T158.02_NGUOI_DAN_1eaf44e36baa.wav",
+          "text": "Huyền áo gấm đỏ rượu ôm eo, tóc đen dài xõa xuống lưng, cổ trắng, mắt ướt mà nhìn thẳng không né ai. Cô đẹp kiểu mong manh khiến đàn ông muốn che chở, lại kiêu đến mức ai cũng muốn chinh phục. Cả phòng ngoái nhìn, còn cô chỉ cười nhẹ như biết rõ mình đang làm họ mất tập trung.",
+          "start": 57.32,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T158.03",
+          "audio": "assets/voice/T158.03_NGUOI_DAN_bf41b6224496.wav",
+          "text": "Cô ngồi ở vị trí đẹp nhất tiệc cưới, nhiệm vụ duy nhất là không tự ý lên tiếng.",
+          "start": 75.97,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T159",
+          "audio": "assets/voice/T159_KHACH_93ddf2802fb4.wav",
+          "text": "Đẹp đôi quá trời! Cô dâu xinh thế này, chú rể lại tham tá, có ô tô riêng nữa. Ông phán gả con vào chỗ tử tế rồi còn gì.",
+          "start": 81.76,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T160",
+          "audio": "assets/voice/T160_CHA_HUYEN_8e5cba11e145.wav",
+          "text": "Nhà tôi gả con là phải chọn chỗ tử tế. Cậu Kim có chức, có xe, có nhà, sau này con Huyền chỉ việc hưởng phúc.",
+          "start": 90.57,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T161",
+          "audio": "assets/voice/T161_NGUOI_DAN_48d010ea6c1f.wav",
+          "text": "“Tử tế” là gồm có chức, có xe, có nhà. Còn tính cách thì xét sau, và bảo hành hết hạn khi cưới xong. Nếu nói theo kiểu Gen Z bây giờ, thì hôn nhân này đúng kiểu dự án ma: brochure đẹp nhưng pháp lý mơ hồ, còn chủ đầu tư là cha cô dâu.",
+          "start": 100.1,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T161.01",
+          "audio": "assets/voice/T161.01_NGUOI_DAN_e1b45b44b013.wav",
+          "text": "Cha Huyền duyệt hồ sơ của Kim như duyệt hồ sơ vay vốn: kiểm cả ô tô, kiểm cả răng vàng, chỉ quên phỏng vấn con gái mình một câu: con có muốn không?",
+          "start": 116.83,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T171",
+          "audio": "assets/voice/T171_NGUOI_DAN_c06f987f1882.wav",
+          "text": "Đêm tân hôn, tiệc cưới ngoài phố đã tan, phòng ngủ nhà Kim chỉ còn tiếng đồng hồ và mùi rượu sót lại. Huyền ngồi trước gương, tháo từng món trang sức đặt xuống bàn, áo gấm đỏ rượu vẫn nặng trên vai, tóc đen dài xõa xuống lưng.",
+          "start": 133.34,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T171.01",
+          "audio": "assets/voice/T171.01_NGUOI_DAN_7f41ca9c84af.wav",
+          "text": "Mặt trong gương vẫn đẹp, mắt vẫn sưng nhẹ. Cô nhìn mình như nhìn một người vừa được bàn giao sang nhà khác, kèm sính lễ và áo gấm.",
+          "start": 149.27,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T172",
+          "audio": "assets/voice/T172_KIM_93b534867dcb.wav",
+          "text": "Em tháo trang sức đi, mệt cả ngày rồi. Anh ngồi đây thôi, không làm gì em đâu.",
+          "start": 159.3,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T173",
+          "audio": "assets/voice/T173_HUYEN_45ccf099f94d.wav",
+          "text": "Anh nói thật à? Đêm tân hôn mà anh để em yên thế này sao?",
+          "start": 164.81,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T174",
+          "audio": "assets/voice/T174_KIM_4ee802ee3a2a.wav",
+          "text": "Anh cũng muốn gần vợ lắm chứ. Nhưng bác sĩ dặn phải kiêng một thời gian.",
+          "start": 168.86,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T175",
+          "audio": "assets/voice/T175_HUYEN_aa1e7482ac2f.wav",
+          "text": "Anh ốm à? Sao phải kiêng?",
+          "start": 173.89,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T176",
+          "audio": "assets/voice/T176_KIM_adedc6b5753e.wav",
+          "text": "Anh đang chữa bệnh phong tình. Đàn ông bây giờ mắc bệnh ấy là chuyện thường, người ta còn năm lần bảy lượt. Anh mới lần đầu, thế là ngoan lắm rồi, mợ biết chưa?",
+          "start": 176.58,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T176.01",
+          "audio": "assets/voice/T176.01_NGUOI_DAN_0379a34d75cd.wav",
+          "text": "Huyền đứng sững trước gương. Kim nói rất tự hào, như vừa khoe một đức tính.",
+          "start": 192.63,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T177",
+          "audio": "assets/voice/T177_NGUOI_DAN_bf076d30cb8d.wav",
+          "text": "Plot twist đêm tân hôn là đây.",
+          "start": 198.4,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T177.01",
+          "audio": "assets/voice/T177.01_NGUOI_DAN_e23651f7f04f.wav",
+          "text": "Cha Huyền duyệt profile Kim rất kỹ: tham tá, ô tô riêng, nhà riêng, răng vàng sáng bàn tiệc. Nhưng ông chỉ quên duyệt mục sức khỏe của chú rể.",
+          "start": 201.85,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T177.02",
+          "audio": "assets/voice/T177.02_NGUOI_DAN_22f744bdd903.wav",
+          "text": "Xe sang giấy tờ đẹp, nội thất bóng loáng.",
+          "start": 212.26,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T177.03",
+          "audio": "assets/voice/T177.03_NGUOI_DAN_aa746138109e.wav",
+          "text": "Nhưng máy niêm phong bảo trì, hãng dặn tạm không được lái.",
+          "start": 216.49,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T177.04",
+          "audio": "assets/voice/T177.04_NGUOI_DAN_49d277556b8a.wav",
+          "text": "Kim còn tự hào mình ngoan vì bệnh phong tình mới lần đầu, chưa năm lần bảy lượt như thiên hạ.",
+          "start": 221.12,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T177.05",
+          "audio": "assets/voice/T177.05_NGUOI_DAN_918e3cecd9ae.wav",
+          "text": "Cổ điển, tôn trọng.",
+          "start": 228.07,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T177.06",
+          "audio": "assets/voice/T177.06_NGUOI_DAN_d4344ad2fbf2.wav",
+          "text": "Tôn trọng ở đây là tôn trọng sự tự tin của anh.",
+          "start": 230.3,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T179.01",
+          "audio": "assets/voice/T179.01_NGUOI_DAN_b9645a6e0a95.wav",
+          "text": "Đêm sau, Kim ôm cô rất lâu, tay vuốt lưng, hơi thở nặng mùi rượu phả vào cổ.",
+          "start": 245.37,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T179.02",
+          "audio": "assets/voice/T179.02_NGUOI_DAN_585e9550941c.wav",
+          "text": "Cơ thể Huyền nóng lên, tim đập nhanh, cô vừa sợ vừa chờ một điều gì đó trọn vẹn.",
+          "start": 252.1,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T179.03",
+          "audio": "assets/voice/T179.03_NGUOI_DAN_d4159ab200c7.wav",
+          "text": "Rồi Kim chợt nhớ bác sĩ dặn kiêng, buông cô ra, quay lưng đi ngáy.",
+          "start": 258.27,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T179.04",
+          "audio": "assets/voice/T179.04_NGUOI_DAN_23b379c3648d.wav",
+          "text": "Huyền nằm trong bóng tối, người còn run, lòng vừa ghê mùi rượu bệnh tật của chồng, vừa xấu hổ vì mình vẫn khao khát được ôm tiếp.",
+          "start": 263.72,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T179.05",
+          "audio": "assets/voice/T179.05_NGUOI_DAN_f5164dcdced6.wav",
+          "text": "Lễ giáo dạy cô xấu hổ vì khao khát. Nhưng nằm nghe chồng ngáy, cô tự hỏi: nếu khao khát là hư, vì sao kẻ khêu dậy nó rồi bỏ mặc lại được gọi là chồng tử tế?",
+          "start": 273.59,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T181.001",
+          "audio": "assets/voice/T181.001_NGUOI_DAN_57e44372e6df.wav",
+          "text": "Sáng hôm sau, tiếng ly tiệc cưới còn leng keng dưới nhà, người hầu dọn bàn, còi ô tô Kim bóp ngoài cổng. Huyền áo dài ôm eo, tóc uốn sóng, đứng trước gương tập cười như tập một vai diễn.",
+          "start": 292.12,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T181.01",
+          "audio": "assets/voice/T181.01_NGUOI_DAN_ce887677facd.wav",
+          "text": "Kim giao việc rất rõ: tối nay tiếp khách quan trọng, em mặc đẹp, cười nhiều, cho thiên hạ thấy vợ mình tân thời.",
+          "start": 305.73,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T181.02",
+          "audio": "assets/voice/T181.02_NGUOI_DAN_4036264fdd01.wav",
+          "text": "Huyền mới lấy chồng đã phải học vai phu nhân: cười đúng lúc, đẹp đúng chỗ, tiếp khách chu đáo để chồng nở mặt.",
+          "start": 313.5,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T181.025",
+          "audio": "assets/voice/T181.025_NGUOI_DAN_ed14bbb71c56.wav",
+          "text": "Từ hôm ấy, Kim bắt đầu đưa Huyền đi khắp nơi: tiệc tùng, chợ phiên, trường đua, phòng trà. Đi đâu anh cũng giới thiệu vợ mình trước, cười rất hãnh diện.",
+          "start": 321.43,
+          "gain_db": -0.45
+        },
+        {
+          "id": "T181.03",
+          "audio": "assets/voice/T181.03_NGUOI_DAN_0450b0da4dc2.wav",
+          "text": "Kim đem vợ đẹp đi tiếp khách, tưởng là khôn. Anh ta không biết mình vừa đưa mồi tới trước mặt bạn.",
+          "start": 330.72,
+          "gain_db": -0.45
+        }
+      ]
+    },
+    {
+      "name": "video",
+      "kind": "video",
+      "clips": [
+        {
+          "id": "SC09-KF01a",
+          "start": 0.0,
+          "end": 6.0,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2393",
+            "focal": [
+              0.3,
+              0.28
+            ],
+            "focal_from": [
+              0.3,
+              0.28
+            ],
+            "focal_to": [
+              0.3,
+              0.28
+            ],
+            "camera": {
+              "move": "establishing-push",
+              "zoom_from": 1.01,
+              "zoom_to": 1.11,
+              "pan_x": 0.026,
+              "pan_y": 0.0,
+              "easing": "smooth"
+            },
+            "flicker": false,
+            "grade": "wedding-amber",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "warm-bokeh",
+            "particle_options": {
+              "count": 45,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 8,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.68,
+              "seed": 1500,
+              "exclude": [
+                [
+                  0.09999999999999998,
+                  0.060000000000000026,
+                  0.5,
+                  0.5800000000000001
+                ]
+              ]
+            },
+            "depth_stack": [
+              {
+                "picture": "VA-2434",
+                "role": "background",
+                "blur_px": 2.0,
+                "scale_from": 1.015,
+                "scale_to": 1.0,
+                "parallax_from": 4,
+                "parallax_to": 0
+              },
+              {
+                "picture": "VA-2435",
+                "role": "subject",
+                "blur_px": 0.0,
+                "scale_from": 1.035,
+                "scale_to": 1.0,
+                "parallax_from": 10,
+                "parallax_to": 0
+              },
+              {
+                "picture": "VA-2436",
+                "role": "foreground",
+                "blur_px": 4.0,
+                "scale_from": 1.06,
+                "scale_to": 1.0,
+                "parallax_from": 24,
+                "parallax_to": 0
+              }
+            ],
+            "particle_between": "subject-foreground"
+          }
+        },
+        {
+          "id": "SC09-KF01b",
+          "start": 6.0,
+          "end": 10.15,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2394",
+            "focal": [
+              0.72,
+              0.42
+            ],
+            "focal_from": [
+              0.72,
+              0.42
+            ],
+            "focal_to": [
+              0.72,
+              0.42
+            ],
+            "camera": {
+              "move": "establishing-push",
+              "zoom_from": 1.0,
+              "zoom_to": 1.0701,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-amber",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "warm-bokeh",
+            "particle_options": {
+              "count": 45,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 8,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.68,
+              "seed": 1501,
+              "exclude": [
+                [
+                  0.52,
+                  0.19999999999999998,
+                  0.9199999999999999,
+                  0.72
+                ]
+              ]
+            }
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF01c",
+          "start": 10.15,
+          "end": 14.29,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2439",
+            "focal": [
+              0.72,
+              0.42
+            ],
+            "focal_from": [
+              0.72,
+              0.42
+            ],
+            "focal_to": [
+              0.72,
+              0.42
+            ],
+            "camera": {
+              "move": "profile-drift",
+              "zoom_from": 1.0701,
+              "zoom_to": 1.14,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-amber",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "warm-bokeh",
+            "particle_options": {
+              "count": 25,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 8,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.68,
+              "seed": 1502,
+              "exclude": [
+                [
+                  0.52,
+                  0.19999999999999998,
+                  0.9199999999999999,
+                  0.72
+                ]
+              ]
+            }
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF01d",
+          "start": 14.29,
+          "end": 19.74,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2395",
+            "focal": [
+              0.52,
+              0.38
+            ],
+            "focal_from": [
+              0.52,
+              0.38
+            ],
+            "focal_to": [
+              0.52,
+              0.38
+            ],
+            "camera": {
+              "move": "macro-push",
+              "zoom_from": 1.0,
+              "zoom_to": 1.0659,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-amber",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "warm-bokeh",
+            "particle_options": {
+              "count": 25,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 8,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.68,
+              "seed": 1503,
+              "exclude": [
+                [
+                  0.32,
+                  0.16,
+                  0.72,
+                  0.6799999999999999
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "id": "SC09-KF01e",
+          "start": 19.74,
+          "end": 25.86,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2440",
+            "focal": [
+              0.52,
+              0.38
+            ],
+            "focal_from": [
+              0.52,
+              0.38
+            ],
+            "focal_to": [
+              0.52,
+              0.38
+            ],
+            "camera": {
+              "move": "profile-drift",
+              "zoom_from": 1.0659,
+              "zoom_to": 1.14,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-amber",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "warm-bokeh",
+            "particle_options": {
+              "count": 25,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 8,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.68,
+              "seed": 1504,
+              "exclude": [
+                [
+                  0.32,
+                  0.16,
+                  0.72,
+                  0.6799999999999999
+                ]
+              ]
+            }
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF01f",
+          "start": 25.86,
+          "end": 31.99,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2396",
+            "focal": [
+              0.55,
+              0.42
+            ],
+            "focal_from": [
+              0.55,
+              0.42
+            ],
+            "focal_to": [
+              0.55,
+              0.42
+            ],
+            "camera": {
+              "move": "pull-back",
+              "zoom_from": 1.12,
+              "zoom_to": 1.02,
+              "pan_x": -0.022,
+              "pan_y": 0.0,
+              "easing": "smooth"
+            },
+            "flicker": false,
+            "grade": "wedding-amber",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "warm-bokeh",
+            "particle_options": {
+              "count": 45,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 8,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.68,
+              "seed": 1505,
+              "exclude": [
+                [
+                  0.35000000000000003,
+                  0.19999999999999998,
+                  0.75,
+                  0.72
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "id": "SC09-KF01g",
+          "start": 31.99,
+          "end": 34.99,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2397",
+            "focal": [
+              0.72,
+              0.3
+            ],
+            "focal_from": [
+              0.72,
+              0.3
+            ],
+            "focal_to": [
+              0.72,
+              0.3
+            ],
+            "camera": {
+              "move": "quiet-hold",
+              "zoom_from": 1.0,
+              "zoom_to": 1.019,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-amber",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "none"
+          }
+        },
+        {
+          "id": "SC09-KF01h",
+          "start": 34.99,
+          "end": 38.0,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2441",
+            "focal": [
+              0.72,
+              0.3
+            ],
+            "focal_from": [
+              0.72,
+              0.3
+            ],
+            "focal_to": [
+              0.72,
+              0.3
+            ],
+            "camera": {
+              "move": "quiet-hold",
+              "zoom_from": 1.019,
+              "zoom_to": 1.038,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-amber",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "none"
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF01i",
+          "start": 38.0,
+          "end": 41.81,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2398",
+            "focal": [
+              0.8,
+              0.3
+            ],
+            "focal_from": [
+              0.8,
+              0.3
+            ],
+            "focal_to": [
+              0.8,
+              0.3
+            ],
+            "camera": {
+              "move": "profile-drift",
+              "zoom_from": 1.05,
+              "zoom_to": 1.09,
+              "pan_x": -0.026,
+              "pan_y": 0.0,
+              "easing": "smooth"
+            },
+            "flicker": false,
+            "grade": "wedding-amber",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "warm-bokeh",
+            "particle_options": {
+              "count": 25,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 8,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.68,
+              "seed": 1508,
+              "exclude": [
+                [
+                  0.6000000000000001,
+                  0.07999999999999999,
+                  1,
+                  0.6
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "id": "SC09-KF01j",
+          "start": 41.81,
+          "end": 45.54,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2399",
+            "focal": [
+              0.18,
+              0.34
+            ],
+            "focal_from": [
+              0.18,
+              0.34
+            ],
+            "focal_to": [
+              0.18,
+              0.34
+            ],
+            "camera": {
+              "move": "quiet-hold",
+              "zoom_from": 1.0,
+              "zoom_to": 1.018,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-amber",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "none"
+          }
+        },
+        {
+          "id": "SC09-KF01k",
+          "start": 45.54,
+          "end": 50.11,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2399",
+            "focal": [
+              0.18,
+              0.34
+            ],
+            "focal_from": [
+              0.18,
+              0.34
+            ],
+            "focal_to": [
+              0.18,
+              0.34
+            ],
+            "camera": {
+              "move": "profile-drift",
+              "zoom_from": 1.018,
+              "zoom_to": 1.04,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-amber",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "warm-bokeh",
+            "particle_options": {
+              "count": 45,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 8,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.68,
+              "seed": 1510,
+              "exclude": [
+                [
+                  0,
+                  0.12000000000000002,
+                  0.38,
+                  0.64
+                ]
+              ]
+            }
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF01l",
+          "start": 50.11,
+          "end": 57.32,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2400",
+            "focal": [
+              0.72,
+              0.36
+            ],
+            "focal_from": [
+              0.72,
+              0.36
+            ],
+            "focal_to": [
+              0.72,
+              0.36
+            ],
+            "camera": {
+              "move": "pull-back",
+              "zoom_from": 1.12,
+              "zoom_to": 1.02,
+              "pan_x": -0.022,
+              "pan_y": 0.0,
+              "easing": "smooth"
+            },
+            "flicker": false,
+            "grade": "wedding-amber",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "warm-bokeh",
+            "particle_options": {
+              "count": 25,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 8,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.68,
+              "seed": 1511,
+              "exclude": [
+                [
+                  0.52,
+                  0.13999999999999999,
+                  0.9199999999999999,
+                  0.6599999999999999
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "id": "SC09-KF01m",
+          "start": 57.32,
+          "end": 61.98,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2401",
+            "focal": [
+              0.55,
+              0.36
+            ],
+            "focal_from": [
+              0.55,
+              0.36
+            ],
+            "focal_to": [
+              0.55,
+              0.36
+            ],
+            "camera": {
+              "move": "profile-drift",
+              "zoom_from": 1.0,
+              "zoom_to": 1.02,
+              "pan_x": -0.018,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-amber",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "warm-bokeh",
+            "particle_options": {
+              "count": 25,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 8,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.68,
+              "seed": 1512,
+              "exclude": [
+                [
+                  0.35000000000000003,
+                  0.13999999999999999,
+                  0.75,
+                  0.6599999999999999
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "id": "SC09-KF01n",
+          "start": 61.98,
+          "end": 66.65,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2401",
+            "focal": [
+              0.55,
+              0.36
+            ],
+            "focal_from": [
+              0.55,
+              0.36
+            ],
+            "focal_to": [
+              0.55,
+              0.36
+            ],
+            "camera": {
+              "move": "quiet-hold",
+              "zoom_from": 1.02,
+              "zoom_to": 1.04,
+              "pan_x": -0.012,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-amber",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "none"
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF01o",
+          "start": 66.65,
+          "end": 71.31,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2402",
+            "focal": [
+              0.38,
+              0.36
+            ],
+            "focal_from": [
+              0.38,
+              0.36
+            ],
+            "focal_to": [
+              0.38,
+              0.36
+            ],
+            "camera": {
+              "move": "pull-back",
+              "zoom_from": 1.13,
+              "zoom_to": 1.065,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-amber",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "warm-bokeh",
+            "particle_options": {
+              "count": 25,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 8,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.68,
+              "seed": 1514,
+              "exclude": [
+                [
+                  0.18,
+                  0.13999999999999999,
+                  0.5800000000000001,
+                  0.6599999999999999
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "id": "SC09-KF01p",
+          "start": 71.31,
+          "end": 75.97,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2437",
+            "focal": [
+              0.38,
+              0.36
+            ],
+            "focal_from": [
+              0.38,
+              0.36
+            ],
+            "focal_to": [
+              0.38,
+              0.36
+            ],
+            "camera": {
+              "move": "pull-back",
+              "zoom_from": 1.065,
+              "zoom_to": 1.0,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-amber",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "warm-bokeh",
+            "particle_options": {
+              "count": 45,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 8,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.68,
+              "seed": 1515,
+              "exclude": [
+                [
+                  0.18,
+                  0.13999999999999999,
+                  0.5800000000000001,
+                  0.6599999999999999
+                ]
+              ]
+            }
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF01q",
+          "start": 75.97,
+          "end": 81.76,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2403",
+            "focal": [
+              0.58,
+              0.4
+            ],
+            "focal_from": [
+              0.58,
+              0.4
+            ],
+            "focal_to": [
+              0.58,
+              0.4
+            ],
+            "camera": {
+              "move": "quiet-hold",
+              "zoom_from": 1.0,
+              "zoom_to": 1.028,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "smooth"
+            },
+            "flicker": false,
+            "grade": "wedding-amber",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "none"
+          }
+        },
+        {
+          "id": "SC09-KF01r",
+          "start": 81.76,
+          "end": 86.17,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2404",
+            "focal": [
+              0.72,
+              0.36
+            ],
+            "focal_from": [
+              0.72,
+              0.36
+            ],
+            "focal_to": [
+              0.72,
+              0.36
+            ],
+            "camera": {
+              "move": "profile-drift",
+              "zoom_from": 1.0,
+              "zoom_to": 1.0701,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-amber",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "warm-bokeh",
+            "particle_options": {
+              "count": 25,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 8,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.68,
+              "seed": 1517,
+              "exclude": [
+                [
+                  0.52,
+                  0.13999999999999999,
+                  0.9199999999999999,
+                  0.6599999999999999
+                ]
+              ]
+            }
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF01s",
+          "start": 86.17,
+          "end": 90.57,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2404",
+            "focal": [
+              0.72,
+              0.36
+            ],
+            "focal_from": [
+              0.72,
+              0.36
+            ],
+            "focal_to": [
+              0.72,
+              0.36
+            ],
+            "camera": {
+              "move": "profile-drift",
+              "zoom_from": 1.0701,
+              "zoom_to": 1.14,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-amber",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "warm-bokeh",
+            "particle_options": {
+              "count": 25,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 8,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.68,
+              "seed": 1518,
+              "exclude": [
+                [
+                  0.52,
+                  0.13999999999999999,
+                  0.9199999999999999,
+                  0.6599999999999999
+                ]
+              ]
+            }
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF01t",
+          "start": 90.57,
+          "end": 95.34,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2405",
+            "focal": [
+              0.2,
+              0.36
+            ],
+            "focal_from": [
+              0.2,
+              0.36
+            ],
+            "focal_to": [
+              0.2,
+              0.36
+            ],
+            "camera": {
+              "move": "profile-drift",
+              "zoom_from": 1.0,
+              "zoom_to": 1.02,
+              "pan_x": 0.018,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-amber",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "warm-bokeh",
+            "particle_options": {
+              "count": 25,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 8,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.68,
+              "seed": 1519,
+              "exclude": [
+                [
+                  0,
+                  0.13999999999999999,
+                  0.4,
+                  0.6599999999999999
+                ]
+              ]
+            }
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF01u",
+          "start": 95.34,
+          "end": 100.1,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2405",
+            "focal": [
+              0.2,
+              0.36
+            ],
+            "focal_from": [
+              0.2,
+              0.36
+            ],
+            "focal_to": [
+              0.2,
+              0.36
+            ],
+            "camera": {
+              "move": "quiet-hold",
+              "zoom_from": 1.02,
+              "zoom_to": 1.04,
+              "pan_x": 0.012,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-amber",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "none"
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF01v",
+          "start": 100.1,
+          "end": 105.68,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2406",
+            "focal": [
+              0.62,
+              0.58
+            ],
+            "focal_from": [
+              0.62,
+              0.58
+            ],
+            "focal_to": [
+              0.62,
+              0.58
+            ],
+            "camera": {
+              "move": "pull-back",
+              "zoom_from": 1.13,
+              "zoom_to": 1.0866,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-amber",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "warm-bokeh",
+            "particle_options": {
+              "count": 25,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 8,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.68,
+              "seed": 1521,
+              "exclude": [
+                [
+                  0.42,
+                  0.36,
+                  0.8200000000000001,
+                  0.8799999999999999
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "id": "SC09-KF01w",
+          "start": 105.68,
+          "end": 111.25,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2442",
+            "focal": [
+              0.62,
+              0.58
+            ],
+            "focal_from": [
+              0.62,
+              0.58
+            ],
+            "focal_to": [
+              0.62,
+              0.58
+            ],
+            "camera": {
+              "move": "pull-back",
+              "zoom_from": 1.0866,
+              "zoom_to": 1.0434,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-amber",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "warm-bokeh",
+            "particle_options": {
+              "count": 25,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 8,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.68,
+              "seed": 1522,
+              "exclude": [
+                [
+                  0.42,
+                  0.36,
+                  0.8200000000000001,
+                  0.8799999999999999
+                ]
+              ]
+            }
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF01x",
+          "start": 111.25,
+          "end": 116.83,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2438",
+            "focal": [
+              0.62,
+              0.58
+            ],
+            "focal_from": [
+              0.62,
+              0.58
+            ],
+            "focal_to": [
+              0.62,
+              0.58
+            ],
+            "camera": {
+              "move": "pull-back",
+              "zoom_from": 1.0434,
+              "zoom_to": 1.0,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-amber",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "warm-bokeh",
+            "particle_options": {
+              "count": 45,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 8,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.68,
+              "seed": 1523,
+              "exclude": [
+                [
+                  0.42,
+                  0.36,
+                  0.8200000000000001,
+                  0.8799999999999999
+                ]
+              ]
+            }
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF01y",
+          "start": 116.83,
+          "end": 122.09,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2407",
+            "focal": [
+              0.62,
+              0.34
+            ],
+            "focal_from": [
+              0.62,
+              0.34
+            ],
+            "focal_to": [
+              0.62,
+              0.34
+            ],
+            "camera": {
+              "move": "pull-back",
+              "zoom_from": 1.04,
+              "zoom_to": 1.02,
+              "pan_x": -0.018,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-amber",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "warm-bokeh",
+            "particle_options": {
+              "count": 45,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 8,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.68,
+              "seed": 1524,
+              "exclude": [
+                [
+                  0.42,
+                  0.12000000000000002,
+                  0.8200000000000001,
+                  0.64
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "id": "SC09-KF01z",
+          "start": 122.09,
+          "end": 127.34,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2443",
+            "focal": [
+              0.62,
+              0.34
+            ],
+            "focal_from": [
+              0.62,
+              0.34
+            ],
+            "focal_to": [
+              0.62,
+              0.34
+            ],
+            "camera": {
+              "move": "quiet-hold",
+              "zoom_from": 1.02,
+              "zoom_to": 1.0,
+              "pan_x": -0.012,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-amber",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "none"
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF02a",
+          "start": 127.34,
+          "end": 133.34,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2408",
+            "focal": [
+              0.68,
+              0.38
+            ],
+            "focal_from": [
+              0.68,
+              0.38
+            ],
+            "focal_to": [
+              0.68,
+              0.38
+            ],
+            "camera": {
+              "move": "profile-drift",
+              "zoom_from": 1.05,
+              "zoom_to": 1.09,
+              "pan_x": -0.026,
+              "pan_y": 0.0,
+              "easing": "smooth"
+            },
+            "flicker": true,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "candle-bokeh",
+            "particle_options": {
+              "count": 20,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 8,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.5,
+              "seed": 1526,
+              "exclude": [
+                [
+                  0.48000000000000004,
+                  0.16,
+                  0.8800000000000001,
+                  0.6799999999999999
+                ]
+              ]
+            }
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.9
+          }
+        },
+        {
+          "id": "SC09-KF02b",
+          "start": 133.34,
+          "end": 138.65,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2409",
+            "focal": [
+              0.55,
+              0.48
+            ],
+            "focal_from": [
+              0.55,
+              0.48
+            ],
+            "focal_to": [
+              0.55,
+              0.48
+            ],
+            "camera": {
+              "move": "macro-push",
+              "zoom_from": 1.0,
+              "zoom_to": 1.07,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": true,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "candle-bokeh",
+            "particle_options": {
+              "count": 20,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 8,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.5,
+              "seed": 1527,
+              "exclude": [
+                [
+                  0.35000000000000003,
+                  0.26,
+                  0.75,
+                  0.78
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "id": "SC09-KF02c",
+          "start": 138.65,
+          "end": 143.96,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2457",
+            "focal": [
+              0.55,
+              0.48
+            ],
+            "focal_from": [
+              0.55,
+              0.48
+            ],
+            "focal_to": [
+              0.55,
+              0.48
+            ],
+            "camera": {
+              "move": "establishing-push",
+              "zoom_from": 1.07,
+              "zoom_to": 1.14,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": true,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "candle-bokeh",
+            "particle_options": {
+              "count": 20,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 8,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.5,
+              "seed": 1528,
+              "exclude": [
+                [
+                  0.35000000000000003,
+                  0.26,
+                  0.75,
+                  0.78
+                ]
+              ]
+            }
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF02d",
+          "start": 143.96,
+          "end": 149.27,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2410",
+            "focal": [
+              0.5,
+              0.34
+            ],
+            "focal_from": [
+              0.5,
+              0.34
+            ],
+            "focal_to": [
+              0.5,
+              0.34
+            ],
+            "camera": {
+              "move": "profile-drift",
+              "zoom_from": 1.05,
+              "zoom_to": 1.09,
+              "pan_x": -0.026,
+              "pan_y": 0.0,
+              "easing": "smooth"
+            },
+            "flicker": true,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "candle-bokeh",
+            "particle_options": {
+              "count": 20,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 8,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.5,
+              "seed": 1529,
+              "exclude": [
+                [
+                  0.3,
+                  0.15,
+                  0.7,
+                  0.85
+                ]
+              ]
+            }
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF02e",
+          "start": 149.27,
+          "end": 154.29,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2411",
+            "focal": [
+              0.24,
+              0.42
+            ],
+            "focal_from": [
+              0.24,
+              0.42
+            ],
+            "focal_to": [
+              0.24,
+              0.42
+            ],
+            "camera": {
+              "move": "quiet-hold",
+              "zoom_from": 1.0,
+              "zoom_to": 1.019,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "none"
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF02f",
+          "start": 154.29,
+          "end": 159.3,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2444",
+            "focal": [
+              0.24,
+              0.42
+            ],
+            "focal_from": [
+              0.24,
+              0.42
+            ],
+            "focal_to": [
+              0.24,
+              0.42
+            ],
+            "camera": {
+              "move": "quiet-hold",
+              "zoom_from": 1.019,
+              "zoom_to": 1.038,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "none"
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF02g",
+          "start": 159.3,
+          "end": 164.81,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2412",
+            "focal": [
+              0.62,
+              0.42
+            ],
+            "focal_from": [
+              0.62,
+              0.42
+            ],
+            "focal_to": [
+              0.62,
+              0.42
+            ],
+            "camera": {
+              "move": "profile-drift",
+              "zoom_from": 1.0,
+              "zoom_to": 1.0231,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": true,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "candle-bokeh",
+            "particle_options": {
+              "count": 20,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 8,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.5,
+              "seed": 1532,
+              "exclude": [
+                [
+                  0.42,
+                  0.19999999999999998,
+                  0.8200000000000001,
+                  0.72
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "id": "SC09-KF02h",
+          "start": 164.81,
+          "end": 168.86,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2412",
+            "focal": [
+              0.62,
+              0.42
+            ],
+            "focal_from": [
+              0.62,
+              0.42
+            ],
+            "focal_to": [
+              0.62,
+              0.42
+            ],
+            "camera": {
+              "move": "quiet-hold",
+              "zoom_from": 1.0231,
+              "zoom_to": 1.04,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "none"
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF02i",
+          "start": 168.86,
+          "end": 173.89,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2413",
+            "focal": [
+              0.6,
+              0.4
+            ],
+            "focal_from": [
+              0.6,
+              0.4
+            ],
+            "focal_to": [
+              0.6,
+              0.4
+            ],
+            "camera": {
+              "move": "profile-drift",
+              "zoom_from": 1.0,
+              "zoom_to": 1.0261,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": true,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "candle-bokeh",
+            "particle_options": {
+              "count": 20,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 8,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.5,
+              "seed": 1534,
+              "exclude": [
+                [
+                  0.39999999999999997,
+                  0.18000000000000002,
+                  0.8,
+                  0.7
+                ]
+              ]
+            }
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF02j",
+          "start": 173.89,
+          "end": 176.58,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2445",
+            "focal": [
+              0.6,
+              0.4
+            ],
+            "focal_from": [
+              0.6,
+              0.4
+            ],
+            "focal_to": [
+              0.6,
+              0.4
+            ],
+            "camera": {
+              "move": "quiet-hold",
+              "zoom_from": 1.0261,
+              "zoom_to": 1.04,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "none"
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF02k",
+          "start": 176.58,
+          "end": 182.11,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2414",
+            "focal": [
+              0.58,
+              0.42
+            ],
+            "focal_from": [
+              0.58,
+              0.42
+            ],
+            "focal_to": [
+              0.58,
+              0.42
+            ],
+            "camera": {
+              "move": "profile-drift",
+              "zoom_from": 1.0,
+              "zoom_to": 1.02,
+              "pan_x": -0.018,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": true,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "candle-bokeh",
+            "particle_options": {
+              "count": 20,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 8,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.5,
+              "seed": 1536,
+              "exclude": [
+                [
+                  0.37999999999999995,
+                  0.19999999999999998,
+                  0.78,
+                  0.72
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "id": "SC09-KF02l",
+          "start": 182.11,
+          "end": 187.63,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2414",
+            "focal": [
+              0.58,
+              0.42
+            ],
+            "focal_from": [
+              0.58,
+              0.42
+            ],
+            "focal_to": [
+              0.58,
+              0.42
+            ],
+            "camera": {
+              "move": "quiet-hold",
+              "zoom_from": 1.02,
+              "zoom_to": 1.04,
+              "pan_x": -0.012,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "none"
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF03a",
+          "start": 187.63,
+          "end": 192.63,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2415",
+            "focal": [
+              0.72,
+              0.4
+            ],
+            "focal_from": [
+              0.72,
+              0.4
+            ],
+            "focal_to": [
+              0.72,
+              0.4
+            ],
+            "camera": {
+              "move": "quiet-hold",
+              "zoom_from": 1.0,
+              "zoom_to": 1.0134,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "none"
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.9
+          }
+        },
+        {
+          "id": "SC09-KF03b",
+          "start": 192.63,
+          "end": 198.4,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2446",
+            "focal": [
+              0.72,
+              0.4
+            ],
+            "focal_from": [
+              0.72,
+              0.4
+            ],
+            "focal_to": [
+              0.72,
+              0.4
+            ],
+            "camera": {
+              "move": "quiet-hold",
+              "zoom_from": 1.0134,
+              "zoom_to": 1.0288,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "none"
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF03c",
+          "start": 198.4,
+          "end": 201.85,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2447",
+            "focal": [
+              0.72,
+              0.4
+            ],
+            "focal_from": [
+              0.72,
+              0.4
+            ],
+            "focal_to": [
+              0.72,
+              0.4
+            ],
+            "camera": {
+              "move": "quiet-hold",
+              "zoom_from": 1.0288,
+              "zoom_to": 1.038,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "none"
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF03d",
+          "start": 201.85,
+          "end": 207.06,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2416",
+            "focal": [
+              0.86,
+              0.42
+            ],
+            "focal_from": [
+              0.86,
+              0.42
+            ],
+            "focal_to": [
+              0.86,
+              0.42
+            ],
+            "camera": {
+              "move": "profile-drift",
+              "zoom_from": 1.0,
+              "zoom_to": 1.0142,
+              "pan_x": -0.018,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": true,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "candle-bokeh",
+            "particle_options": {
+              "count": 20,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 8,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.5,
+              "seed": 1541,
+              "exclude": [
+                [
+                  0.6599999999999999,
+                  0.19999999999999998,
+                  1,
+                  0.72
+                ]
+              ]
+            }
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF03e",
+          "start": 207.06,
+          "end": 212.26,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2448",
+            "focal": [
+              0.86,
+              0.42
+            ],
+            "focal_from": [
+              0.86,
+              0.42
+            ],
+            "focal_to": [
+              0.86,
+              0.42
+            ],
+            "camera": {
+              "move": "quiet-hold",
+              "zoom_from": 1.0142,
+              "zoom_to": 1.0284,
+              "pan_x": -0.0085,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "none"
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF03f",
+          "start": 212.26,
+          "end": 216.49,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2449",
+            "focal": [
+              0.86,
+              0.42
+            ],
+            "focal_from": [
+              0.86,
+              0.42
+            ],
+            "focal_to": [
+              0.86,
+              0.42
+            ],
+            "camera": {
+              "move": "profile-drift",
+              "zoom_from": 1.0284,
+              "zoom_to": 1.04,
+              "pan_x": -0.018,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": true,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "candle-bokeh",
+            "particle_options": {
+              "count": 20,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 8,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.5,
+              "seed": 1543,
+              "exclude": [
+                [
+                  0.6599999999999999,
+                  0.19999999999999998,
+                  1,
+                  0.72
+                ]
+              ]
+            }
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF03g",
+          "start": 216.49,
+          "end": 221.12,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2417",
+            "focal": [
+              0.48,
+              0.52
+            ],
+            "focal_from": [
+              0.48,
+              0.52
+            ],
+            "focal_to": [
+              0.48,
+              0.52
+            ],
+            "camera": {
+              "move": "macro-push",
+              "zoom_from": 1.02,
+              "zoom_to": 1.18,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "smooth"
+            },
+            "flicker": true,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "candle-bokeh",
+            "particle_options": {
+              "count": 20,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 8,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.5,
+              "seed": 1544,
+              "exclude": [
+                [
+                  0.27999999999999997,
+                  0.30000000000000004,
+                  0.6799999999999999,
+                  0.8200000000000001
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "id": "SC09-KF03h",
+          "start": 221.12,
+          "end": 228.07,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2418",
+            "focal": [
+              0.62,
+              0.48
+            ],
+            "focal_from": [
+              0.62,
+              0.48
+            ],
+            "focal_to": [
+              0.62,
+              0.48
+            ],
+            "camera": {
+              "move": "quiet-hold",
+              "zoom_from": 1.0,
+              "zoom_to": 1.0185,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "none"
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF03i",
+          "start": 228.07,
+          "end": 230.3,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2450",
+            "focal": [
+              0.62,
+              0.48
+            ],
+            "focal_from": [
+              0.62,
+              0.48
+            ],
+            "focal_to": [
+              0.62,
+              0.48
+            ],
+            "camera": {
+              "move": "quiet-hold",
+              "zoom_from": 1.0185,
+              "zoom_to": 1.0245,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "none"
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF03j",
+          "start": 230.3,
+          "end": 235.37,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2451",
+            "focal": [
+              0.62,
+              0.48
+            ],
+            "focal_from": [
+              0.62,
+              0.48
+            ],
+            "focal_to": [
+              0.62,
+              0.48
+            ],
+            "camera": {
+              "move": "quiet-hold",
+              "zoom_from": 1.0245,
+              "zoom_to": 1.038,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "none"
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF04a",
+          "start": 235.37,
+          "end": 240.37,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2419",
+            "focal": [
+              0.48,
+              0.42
+            ],
+            "focal_from": [
+              0.48,
+              0.42
+            ],
+            "focal_to": [
+              0.48,
+              0.42
+            ],
+            "camera": {
+              "move": "profile-drift",
+              "zoom_from": 1.0,
+              "zoom_to": 1.0267,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": true,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "candle-bokeh",
+            "particle_options": {
+              "count": 12,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 6.5,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.5,
+              "seed": 1548,
+              "exclude": [
+                [
+                  0.27999999999999997,
+                  0.19999999999999998,
+                  0.6799999999999999,
+                  0.72
+                ]
+              ]
+            }
+          },
+          "transition": {
+            "fx": "fade-black",
+            "seconds": 0.8
+          }
+        },
+        {
+          "id": "SC09-KF04b",
+          "start": 240.37,
+          "end": 242.87,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2452",
+            "focal": [
+              0.48,
+              0.42
+            ],
+            "focal_from": [
+              0.48,
+              0.42
+            ],
+            "focal_to": [
+              0.48,
+              0.42
+            ],
+            "camera": {
+              "move": "quiet-hold",
+              "zoom_from": 1.0267,
+              "zoom_to": 1.04,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "none"
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF04c",
+          "start": 242.87,
+          "end": 245.37,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2420",
+            "focal": [
+              0.62,
+              0.52
+            ],
+            "focal_from": [
+              0.62,
+              0.52
+            ],
+            "focal_to": [
+              0.62,
+              0.52
+            ],
+            "camera": {
+              "move": "quiet-hold",
+              "zoom_from": 1.0,
+              "zoom_to": 1.028,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "smooth"
+            },
+            "flicker": false,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "none"
+          }
+        },
+        {
+          "id": "SC09-KF04d",
+          "start": 245.37,
+          "end": 252.1,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2421",
+            "focal": [
+              0.62,
+              0.55
+            ],
+            "focal_from": [
+              0.62,
+              0.55
+            ],
+            "focal_to": [
+              0.62,
+              0.55
+            ],
+            "camera": {
+              "move": "profile-drift",
+              "zoom_from": 1.05,
+              "zoom_to": 1.09,
+              "pan_x": -0.026,
+              "pan_y": 0.0,
+              "easing": "smooth"
+            },
+            "flicker": true,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "candle-bokeh",
+            "particle_options": {
+              "count": 12,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 6.5,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.5,
+              "seed": 1551,
+              "exclude": [
+                [
+                  0.42,
+                  0.33000000000000007,
+                  0.8200000000000001,
+                  0.8500000000000001
+                ]
+              ]
+            }
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF04e",
+          "start": 252.1,
+          "end": 258.27,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2422",
+            "focal": [
+              0.62,
+              0.62
+            ],
+            "focal_from": [
+              0.62,
+              0.62
+            ],
+            "focal_to": [
+              0.62,
+              0.62
+            ],
+            "camera": {
+              "move": "quiet-hold",
+              "zoom_from": 1.0,
+              "zoom_to": 1.028,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "smooth"
+            },
+            "flicker": false,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "none"
+          }
+        },
+        {
+          "id": "SC09-KF04f",
+          "start": 258.27,
+          "end": 263.72,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2423",
+            "focal": [
+              0.42,
+              0.52
+            ],
+            "focal_from": [
+              0.42,
+              0.52
+            ],
+            "focal_to": [
+              0.42,
+              0.52
+            ],
+            "camera": {
+              "move": "pull-back",
+              "zoom_from": 1.12,
+              "zoom_to": 1.02,
+              "pan_x": 0.022,
+              "pan_y": 0.0,
+              "easing": "smooth"
+            },
+            "flicker": true,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "candle-bokeh",
+            "particle_options": {
+              "count": 12,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 6.5,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.5,
+              "seed": 1553,
+              "exclude": [
+                [
+                  0.21999999999999997,
+                  0.30000000000000004,
+                  0.62,
+                  0.8200000000000001
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "id": "SC09-KF04g",
+          "start": 263.72,
+          "end": 268.66,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2424",
+            "focal": [
+              0.38,
+              0.48
+            ],
+            "focal_from": [
+              0.38,
+              0.48
+            ],
+            "focal_to": [
+              0.38,
+              0.48
+            ],
+            "camera": {
+              "move": "quiet-hold",
+              "zoom_from": 1.0,
+              "zoom_to": 1.019,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "none"
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF04h",
+          "start": 268.66,
+          "end": 273.59,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2453",
+            "focal": [
+              0.38,
+              0.48
+            ],
+            "focal_from": [
+              0.38,
+              0.48
+            ],
+            "focal_to": [
+              0.38,
+              0.48
+            ],
+            "camera": {
+              "move": "quiet-hold",
+              "zoom_from": 1.019,
+              "zoom_to": 1.038,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "none"
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF04i",
+          "start": 273.59,
+          "end": 279.86,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2425",
+            "focal": [
+              0.52,
+              0.52
+            ],
+            "focal_from": [
+              0.52,
+              0.52
+            ],
+            "focal_to": [
+              0.52,
+              0.52
+            ],
+            "camera": {
+              "move": "pull-back",
+              "zoom_from": 1.04,
+              "zoom_to": 1.02,
+              "pan_x": -0.018,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": true,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "candle-bokeh",
+            "particle_options": {
+              "count": 12,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 6.5,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.5,
+              "seed": 1556,
+              "exclude": [
+                [
+                  0.32,
+                  0.30000000000000004,
+                  0.72,
+                  0.8200000000000001
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "id": "SC09-KF04j",
+          "start": 279.86,
+          "end": 286.12,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2454",
+            "focal": [
+              0.52,
+              0.52
+            ],
+            "focal_from": [
+              0.52,
+              0.52
+            ],
+            "focal_to": [
+              0.52,
+              0.52
+            ],
+            "camera": {
+              "move": "quiet-hold",
+              "zoom_from": 1.02,
+              "zoom_to": 1.0,
+              "pan_x": -0.012,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "wedding-night",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "none"
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF05a",
+          "start": 286.12,
+          "end": 292.12,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2426",
+            "focal": [
+              0.55,
+              0.48
+            ],
+            "focal_from": [
+              0.55,
+              0.48
+            ],
+            "focal_to": [
+              0.55,
+              0.48
+            ],
+            "camera": {
+              "move": "pull-back",
+              "zoom_from": 1.12,
+              "zoom_to": 1.02,
+              "pan_x": -0.022,
+              "pan_y": 0.0,
+              "easing": "smooth"
+            },
+            "flicker": false,
+            "grade": "dawn",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "dust",
+            "particle_options": {
+              "count": 12,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 6.5,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.5,
+              "seed": 1558,
+              "exclude": [
+                [
+                  0.35000000000000003,
+                  0.26,
+                  0.75,
+                  0.78
+                ]
+              ]
+            }
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.9
+          }
+        },
+        {
+          "id": "SC09-KF05b",
+          "start": 292.12,
+          "end": 298.93,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2427",
+            "focal": [
+              0.55,
+              0.55
+            ],
+            "focal_from": [
+              0.55,
+              0.55
+            ],
+            "focal_to": [
+              0.55,
+              0.55
+            ],
+            "camera": {
+              "move": "establishing-push",
+              "zoom_from": 1.01,
+              "zoom_to": 1.11,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "smooth"
+            },
+            "flicker": false,
+            "grade": "dawn",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "dust",
+            "particle_options": {
+              "count": 60,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 6.5,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.5,
+              "seed": 1559,
+              "exclude": [
+                [
+                  0.35000000000000003,
+                  0.33000000000000007,
+                  0.75,
+                  0.8500000000000001
+                ]
+              ]
+            }
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF05c",
+          "start": 298.93,
+          "end": 305.73,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2428",
+            "focal": [
+              0.42,
+              0.42
+            ],
+            "focal_from": [
+              0.42,
+              0.42
+            ],
+            "focal_to": [
+              0.42,
+              0.42
+            ],
+            "camera": {
+              "move": "profile-drift",
+              "zoom_from": 1.05,
+              "zoom_to": 1.09,
+              "pan_x": 0.026,
+              "pan_y": 0.0,
+              "easing": "smooth"
+            },
+            "flicker": false,
+            "grade": "dawn",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "dust",
+            "particle_options": {
+              "count": 60,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 6.5,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.5,
+              "seed": 1560,
+              "exclude": [
+                [
+                  0.21999999999999997,
+                  0.15,
+                  0.62,
+                  0.85
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "id": "SC09-KF05d",
+          "start": 305.73,
+          "end": 309.62,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2429",
+            "focal": [
+              0.42,
+              0.42
+            ],
+            "focal_from": [
+              0.42,
+              0.42
+            ],
+            "focal_to": [
+              0.42,
+              0.42
+            ],
+            "camera": {
+              "move": "profile-drift",
+              "zoom_from": 1.0,
+              "zoom_to": 1.02,
+              "pan_x": 0.018,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "dawn",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "dust",
+            "particle_options": {
+              "count": 60,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 6.5,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.5,
+              "seed": 1561,
+              "exclude": [
+                [
+                  0.21999999999999997,
+                  0.15,
+                  0.62,
+                  0.85
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "id": "SC09-KF05d2",
+          "start": 309.62,
+          "end": 313.5,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2455",
+            "focal": [
+              0.42,
+              0.42
+            ],
+            "focal_from": [
+              0.42,
+              0.42
+            ],
+            "focal_to": [
+              0.42,
+              0.42
+            ],
+            "camera": {
+              "move": "quiet-hold",
+              "zoom_from": 1.02,
+              "zoom_to": 1.04,
+              "pan_x": 0.012,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "dawn",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "none"
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF05e",
+          "start": 313.5,
+          "end": 317.47,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2430",
+            "focal": [
+              0.42,
+              0.42
+            ],
+            "focal_from": [
+              0.42,
+              0.42
+            ],
+            "focal_to": [
+              0.42,
+              0.42
+            ],
+            "camera": {
+              "move": "quiet-hold",
+              "zoom_from": 1.0,
+              "zoom_to": 1.02,
+              "pan_x": 0.012,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "dawn",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "none"
+          }
+        },
+        {
+          "id": "SC09-KF05e2",
+          "start": 317.47,
+          "end": 321.43,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2430",
+            "focal": [
+              0.42,
+              0.42
+            ],
+            "focal_from": [
+              0.42,
+              0.42
+            ],
+            "focal_to": [
+              0.42,
+              0.42
+            ],
+            "camera": {
+              "move": "profile-drift",
+              "zoom_from": 1.02,
+              "zoom_to": 1.04,
+              "pan_x": 0.018,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "dawn",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "dust",
+            "particle_options": {
+              "count": 60,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 6.5,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.5,
+              "seed": 1564,
+              "exclude": [
+                [
+                  0.21999999999999997,
+                  0.15,
+                  0.62,
+                  0.85
+                ]
+              ]
+            }
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF05f",
+          "start": 321.43,
+          "end": 326.08,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2431",
+            "focal": [
+              0.48,
+              0.42
+            ],
+            "focal_from": [
+              0.48,
+              0.42
+            ],
+            "focal_to": [
+              0.48,
+              0.42
+            ],
+            "camera": {
+              "move": "profile-drift",
+              "zoom_from": 1.0,
+              "zoom_to": 1.0701,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "dawn",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "dust",
+            "particle_options": {
+              "count": 60,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 6.5,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.5,
+              "seed": 1565,
+              "exclude": [
+                [
+                  0.27999999999999997,
+                  0.19999999999999998,
+                  0.6799999999999999,
+                  0.72
+                ]
+              ]
+            }
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF05g",
+          "start": 326.08,
+          "end": 330.72,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2456",
+            "focal": [
+              0.48,
+              0.42
+            ],
+            "focal_from": [
+              0.48,
+              0.42
+            ],
+            "focal_to": [
+              0.48,
+              0.42
+            ],
+            "camera": {
+              "move": "profile-drift",
+              "zoom_from": 1.0701,
+              "zoom_to": 1.14,
+              "pan_x": 0.0,
+              "pan_y": 0.0,
+              "easing": "linear"
+            },
+            "flicker": false,
+            "grade": "dawn",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "dust",
+            "particle_options": {
+              "count": 60,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 6.5,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.5,
+              "seed": 1566,
+              "exclude": [
+                [
+                  0.27999999999999997,
+                  0.19999999999999998,
+                  0.6799999999999999,
+                  0.72
+                ]
+              ]
+            }
+          },
+          "transition": {
+            "fx": "dissolve",
+            "seconds": 0.35
+          }
+        },
+        {
+          "id": "SC09-KF05h",
+          "start": 330.72,
+          "end": 338.0,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2432",
+            "focal": [
+              0.55,
+              0.48
+            ],
+            "focal_from": [
+              0.55,
+              0.48
+            ],
+            "focal_to": [
+              0.55,
+              0.48
+            ],
+            "camera": {
+              "move": "pull-back",
+              "zoom_from": 1.12,
+              "zoom_to": 1.02,
+              "pan_x": -0.022,
+              "pan_y": 0.0,
+              "easing": "smooth"
+            },
+            "flicker": false,
+            "grade": "dawn",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "dust",
+            "particle_options": {
+              "count": 60,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 6.5,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.5,
+              "seed": 1567,
+              "exclude": [
+                [
+                  0.35000000000000003,
+                  0.26,
+                  0.75,
+                  0.78
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "id": "SC09-KF06a",
+          "start": 338.0,
+          "end": 343.0,
+          "layer": {
+            "fx": "cinematic-fullbleed",
+            "picture": "VA-2433",
+            "focal": [
+              0.82,
+              0.48
+            ],
+            "focal_from": [
+              0.82,
+              0.48
+            ],
+            "focal_to": [
+              0.82,
+              0.48
+            ],
+            "camera": {
+              "move": "establishing-push",
+              "zoom_from": 1.01,
+              "zoom_to": 1.11,
+              "pan_x": -0.026,
+              "pan_y": 0.0,
+              "easing": "smooth"
+            },
+            "flicker": false,
+            "grade": "dawn",
+            "grain": 0.01,
+            "vignette": "soft",
+            "letterbox_ratio": 0.0444,
+            "foreground": "dust",
+            "particle_options": {
+              "count": 28,
+              "radius_px": [
+                3,
+                6
+              ],
+              "blur_px": 6.5,
+              "speed": [
+                2,
+                1
+              ],
+              "strength": 0.5,
+              "seed": 1568,
+              "exclude": [
+                [
+                  0.6199999999999999,
+                  0.26,
+                  1,
+                  0.78
+                ]
+              ]
+            }
+          },
+          "transition": {
+            "fx": "fade-black",
+            "seconds": 0.8
+          }
+        }
+      ]
+    },
+    {
+      "name": "sfx",
+      "kind": "sfx",
+      "clips": [
+        {
+          "id": "AMB-90-TIEC-1",
+          "sound": "assets/sfx/SFX-90_wedding-banquet-glasses-murmur.mp3",
+          "start": 0.0,
+          "end": 11.8,
+          "gain_db": -14.0,
+          "fade_in": 0.8,
+          "fade_out": 1.4
+        },
+        {
+          "id": "AMB-90-TIEC-2",
+          "sound": "assets/sfx/SFX-90_wedding-banquet-glasses-murmur.mp3",
+          "start": 10.4,
+          "end": 22.2,
+          "gain_db": -14.0,
+          "fade_in": 1.2,
+          "fade_out": 1.4
+        },
+        {
+          "id": "AMB-90-TIEC-3",
+          "sound": "assets/sfx/SFX-90_wedding-banquet-glasses-murmur.mp3",
+          "start": 20.8,
+          "end": 32.6,
+          "gain_db": -14.0,
+          "fade_in": 1.2,
+          "fade_out": 1.4
+        },
+        {
+          "id": "AMB-90-TIEC-4",
+          "sound": "assets/sfx/SFX-90_wedding-banquet-glasses-murmur.mp3",
+          "start": 31.2,
+          "end": 43.0,
+          "gain_db": -14.0,
+          "fade_in": 1.2,
+          "fade_out": 1.4
+        },
+        {
+          "id": "AMB-90-TIEC-5",
+          "sound": "assets/sfx/SFX-90_wedding-banquet-glasses-murmur.mp3",
+          "start": 41.6,
+          "end": 53.4,
+          "gain_db": -14.0,
+          "fade_in": 1.2,
+          "fade_out": 1.4
+        },
+        {
+          "id": "AMB-90-TIEC-6",
+          "sound": "assets/sfx/SFX-90_wedding-banquet-glasses-murmur.mp3",
+          "start": 52.0,
+          "end": 63.8,
+          "gain_db": -14.0,
+          "fade_in": 1.2,
+          "fade_out": 1.4
+        },
+        {
+          "id": "AMB-90-TIEC-7",
+          "sound": "assets/sfx/SFX-90_wedding-banquet-glasses-murmur.mp3",
+          "start": 62.4,
+          "end": 74.2,
+          "gain_db": -14.0,
+          "fade_in": 1.2,
+          "fade_out": 1.4
+        },
+        {
+          "id": "AMB-90-TIEC-8",
+          "sound": "assets/sfx/SFX-90_wedding-banquet-glasses-murmur.mp3",
+          "start": 72.8,
+          "end": 84.6,
+          "gain_db": -14.0,
+          "fade_in": 1.2,
+          "fade_out": 1.4
+        },
+        {
+          "id": "AMB-90-TIEC-9",
+          "sound": "assets/sfx/SFX-90_wedding-banquet-glasses-murmur.mp3",
+          "start": 83.2,
+          "end": 95.0,
+          "gain_db": -14.0,
+          "fade_in": 1.2,
+          "fade_out": 1.4
+        },
+        {
+          "id": "AMB-90-TIEC-10",
+          "sound": "assets/sfx/SFX-90_wedding-banquet-glasses-murmur.mp3",
+          "start": 93.6,
+          "end": 105.4,
+          "gain_db": -14.0,
+          "fade_in": 1.2,
+          "fade_out": 1.4
+        },
+        {
+          "id": "AMB-90-TIEC-11",
+          "sound": "assets/sfx/SFX-90_wedding-banquet-glasses-murmur.mp3",
+          "start": 104.0,
+          "end": 115.8,
+          "gain_db": -14.0,
+          "fade_in": 1.2,
+          "fade_out": 1.4
+        },
+        {
+          "id": "AMB-90-TIEC-12",
+          "sound": "assets/sfx/SFX-90_wedding-banquet-glasses-murmur.mp3",
+          "start": 114.4,
+          "end": 126.2,
+          "gain_db": -14.0,
+          "fade_in": 1.2,
+          "fade_out": 1.4
+        },
+        {
+          "id": "AMB-90-TIEC-13",
+          "sound": "assets/sfx/SFX-90_wedding-banquet-glasses-murmur.mp3",
+          "start": 124.8,
+          "end": 128.0,
+          "gain_db": -14.0,
+          "fade_in": 1.2,
+          "fade_out": 1.4
+        },
+        {
+          "id": "AMB-90-LPF-TAIL",
+          "sound": "assets/sfx/SFX-90_wedding-banquet-glasses-murmur_lpf.mp3",
+          "start": 125.8,
+          "end": 136.2,
+          "gain_db": -18.0,
+          "fade_in": 1.6,
+          "fade_out": 4.2
+        },
+        {
+          "id": "AMB-92-DEM-1",
+          "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+          "start": 125.9,
+          "end": 140.7,
+          "gain_db": -15.7,
+          "fade_in": 1.4,
+          "fade_out": 1.4
+        },
+        {
+          "id": "AMB-92-DEM-2",
+          "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+          "start": 139.3,
+          "end": 154.1,
+          "gain_db": -15.7,
+          "fade_in": 1.4,
+          "fade_out": 1.4
+        },
+        {
+          "id": "AMB-92-DEM-3",
+          "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+          "start": 152.7,
+          "end": 167.5,
+          "gain_db": -15.7,
+          "fade_in": 1.4,
+          "fade_out": 1.4
+        },
+        {
+          "id": "AMB-92-DEM-4",
+          "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+          "start": 166.1,
+          "end": 180.9,
+          "gain_db": -15.7,
+          "fade_in": 1.4,
+          "fade_out": 1.4
+        },
+        {
+          "id": "AMB-92-DEM-5",
+          "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+          "start": 179.5,
+          "end": 194.3,
+          "gain_db": -15.7,
+          "fade_in": 1.4,
+          "fade_out": 1.4
+        },
+        {
+          "id": "AMB-92-DEM-6",
+          "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+          "start": 192.9,
+          "end": 207.7,
+          "gain_db": -15.7,
+          "fade_in": 1.4,
+          "fade_out": 1.4
+        },
+        {
+          "id": "AMB-92-DEM-7",
+          "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+          "start": 206.3,
+          "end": 221.1,
+          "gain_db": -15.7,
+          "fade_in": 1.4,
+          "fade_out": 1.4
+        },
+        {
+          "id": "AMB-92-DEM-8",
+          "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+          "start": 219.7,
+          "end": 234.5,
+          "gain_db": -15.7,
+          "fade_in": 1.4,
+          "fade_out": 1.4
+        },
+        {
+          "id": "AMB-92-DEM-9",
+          "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+          "start": 233.1,
+          "end": 247.9,
+          "gain_db": -15.7,
+          "fade_in": 1.4,
+          "fade_out": 1.4
+        },
+        {
+          "id": "AMB-92-DEM-10",
+          "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+          "start": 246.5,
+          "end": 261.3,
+          "gain_db": -15.7,
+          "fade_in": 1.4,
+          "fade_out": 1.4
+        },
+        {
+          "id": "AMB-92-DEM-11",
+          "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+          "start": 259.9,
+          "end": 274.7,
+          "gain_db": -15.7,
+          "fade_in": 1.4,
+          "fade_out": 1.4
+        },
+        {
+          "id": "AMB-92-DEM-12",
+          "sound": "assets/sfx/SFX-92_house-room-tone-night.mp3",
+          "start": 273.3,
+          "end": 287.6,
+          "gain_db": -15.7,
+          "fade_in": 1.4,
+          "fade_out": 1.4
+        },
+        {
+          "id": "AMB-32-DONGHO-1",
+          "sound": "assets/sfx/SFX-32_clock-tick-slow_sec.mp3",
+          "start": 126.2,
+          "end": 138.8,
+          "gain_db": -22.0,
+          "fade_in": 1.0,
+          "fade_out": 1.2
+        },
+        {
+          "id": "AMB-32-DONGHO-2",
+          "sound": "assets/sfx/SFX-32_clock-tick-slow_sec.mp3",
+          "start": 137.6,
+          "end": 150.2,
+          "gain_db": -22.0,
+          "fade_in": 1.0,
+          "fade_out": 1.2
+        },
+        {
+          "id": "AMB-32-DONGHO-3",
+          "sound": "assets/sfx/SFX-32_clock-tick-slow_sec.mp3",
+          "start": 149.0,
+          "end": 161.6,
+          "gain_db": -22.0,
+          "fade_in": 1.0,
+          "fade_out": 1.2
+        },
+        {
+          "id": "AMB-32-DONGHO-4",
+          "sound": "assets/sfx/SFX-32_clock-tick-slow_sec.mp3",
+          "start": 160.4,
+          "end": 173.0,
+          "gain_db": -22.0,
+          "fade_in": 1.0,
+          "fade_out": 1.2
+        },
+        {
+          "id": "AMB-32-DONGHO-5",
+          "sound": "assets/sfx/SFX-32_clock-tick-slow_sec.mp3",
+          "start": 171.8,
+          "end": 184.4,
+          "gain_db": -22.0,
+          "fade_in": 1.0,
+          "fade_out": 1.2
+        },
+        {
+          "id": "AMB-32-DONGHO-6",
+          "sound": "assets/sfx/SFX-32_clock-tick-slow_sec.mp3",
+          "start": 183.2,
+          "end": 195.8,
+          "gain_db": -22.0,
+          "fade_in": 1.0,
+          "fade_out": 1.2
+        },
+        {
+          "id": "AMB-32-DONGHO-7",
+          "sound": "assets/sfx/SFX-32_clock-tick-slow_sec.mp3",
+          "start": 194.6,
+          "end": 207.2,
+          "gain_db": -22.0,
+          "fade_in": 1.0,
+          "fade_out": 1.2
+        },
+        {
+          "id": "AMB-32-DONGHO-8",
+          "sound": "assets/sfx/SFX-32_clock-tick-slow_sec.mp3",
+          "start": 206.0,
+          "end": 218.6,
+          "gain_db": -22.0,
+          "fade_in": 1.0,
+          "fade_out": 1.2
+        },
+        {
+          "id": "AMB-32-DONGHO-9",
+          "sound": "assets/sfx/SFX-32_clock-tick-slow_sec.mp3",
+          "start": 217.4,
+          "end": 230.0,
+          "gain_db": -22.0,
+          "fade_in": 1.0,
+          "fade_out": 1.2
+        },
+        {
+          "id": "AMB-32-DONGHO-10",
+          "sound": "assets/sfx/SFX-32_clock-tick-slow_sec.mp3",
+          "start": 228.8,
+          "end": 241.4,
+          "gain_db": -22.0,
+          "fade_in": 1.0,
+          "fade_out": 1.2
+        },
+        {
+          "id": "AMB-32-DONGHO-11",
+          "sound": "assets/sfx/SFX-32_clock-tick-slow_sec.mp3",
+          "start": 240.2,
+          "end": 252.8,
+          "gain_db": -22.0,
+          "fade_in": 1.0,
+          "fade_out": 1.2
+        },
+        {
+          "id": "AMB-32-DONGHO-12",
+          "sound": "assets/sfx/SFX-32_clock-tick-slow_sec.mp3",
+          "start": 251.6,
+          "end": 264.2,
+          "gain_db": -22.0,
+          "fade_in": 1.0,
+          "fade_out": 1.2
+        },
+        {
+          "id": "AMB-32-DONGHO-13",
+          "sound": "assets/sfx/SFX-32_clock-tick-slow_sec.mp3",
+          "start": 263.0,
+          "end": 275.6,
+          "gain_db": -22.0,
+          "fade_in": 1.0,
+          "fade_out": 1.2
+        },
+        {
+          "id": "AMB-32-DONGHO-14",
+          "sound": "assets/sfx/SFX-32_clock-tick-slow_sec.mp3",
+          "start": 274.4,
+          "end": 287.0,
+          "gain_db": -22.0,
+          "fade_in": 1.0,
+          "fade_out": 1.2
+        },
+        {
+          "id": "AMB-148-NGAY-1",
+          "sound": "assets/sfx/SFX-148_restrained-male-snore-night.mp3",
+          "start": 258.3,
+          "end": 268.1,
+          "gain_db": -18.0,
+          "fade_in": 1.0,
+          "fade_out": 1.2
+        },
+        {
+          "id": "AMB-148-NGAY-2",
+          "sound": "assets/sfx/SFX-148_restrained-male-snore-night.mp3",
+          "start": 266.9,
+          "end": 276.7,
+          "gain_db": -18.0,
+          "fade_in": 1.0,
+          "fade_out": 1.2
+        },
+        {
+          "id": "AMB-148-NGAY-3",
+          "sound": "assets/sfx/SFX-148_restrained-male-snore-night.mp3",
+          "start": 275.5,
+          "end": 285.3,
+          "gain_db": -18.0,
+          "fade_in": 1.0,
+          "fade_out": 1.2
+        },
+        {
+          "id": "AMB-148-NGAY-4",
+          "sound": "assets/sfx/SFX-148_restrained-male-snore-night.mp3",
+          "start": 284.1,
+          "end": 286.2,
+          "gain_db": -18.0,
+          "fade_in": 0.84,
+          "fade_out": 0.84
+        },
+        {
+          "id": "AMB-91-SANG-1",
+          "sound": "assets/sfx/SFX-91_house-room-tone-day.mp3",
+          "start": 284.9,
+          "end": 299.7,
+          "gain_db": -15.7,
+          "fade_in": 1.4,
+          "fade_out": 1.4
+        },
+        {
+          "id": "AMB-91-SANG-2",
+          "sound": "assets/sfx/SFX-91_house-room-tone-day.mp3",
+          "start": 298.3,
+          "end": 313.1,
+          "gain_db": -15.7,
+          "fade_in": 1.4,
+          "fade_out": 1.4
+        },
+        {
+          "id": "AMB-91-SANG-3",
+          "sound": "assets/sfx/SFX-91_house-room-tone-day.mp3",
+          "start": 311.7,
+          "end": 326.5,
+          "gain_db": -15.7,
+          "fade_in": 1.4,
+          "fade_out": 1.4
+        },
+        {
+          "id": "AMB-91-SANG-4",
+          "sound": "assets/sfx/SFX-91_house-room-tone-day.mp3",
+          "start": 325.1,
+          "end": 339.9,
+          "gain_db": -15.7,
+          "fade_in": 1.4,
+          "fade_out": 1.4
+        },
+        {
+          "id": "AMB-91-SANG-5",
+          "sound": "assets/sfx/SFX-91_house-room-tone-day.mp3",
+          "start": 338.5,
+          "end": 343.0,
+          "gain_db": -15.7,
+          "fade_in": 1.4,
+          "fade_out": 1.4
+        },
+        {
+          "id": "SFX114-SC09-PHAO",
+          "sound": "assets/sfx/SFX-114_distant-wedding-firecrackers-1930.mp3",
+          "start": 0.3,
+          "gain_db": -10.5
+        },
+        {
+          "id": "SFX106-SC09-OTO",
+          "sound": "assets/sfx/SFX-106_1930s-vintage-car-pass.mp3",
+          "start": 1.0,
+          "gain_db": -12.0
+        },
+        {
+          "id": "SFX127-SC09-LY1",
+          "sound": "assets/sfx/SFX-127_crystal-wine-glasses-clink.mp3",
+          "start": 38.5,
+          "gain_db": -15.5
+        },
+        {
+          "id": "SFX127-SC09-LY2",
+          "sound": "assets/sfx/SFX-127_crystal-wine-glasses-clink.mp3",
+          "start": 82.26,
+          "gain_db": -15.5
+        },
+        {
+          "id": "SFX101-SC09-NHAN",
+          "sound": "assets/sfx/SFX-101_gold-ring-on-wood-table.mp3",
+          "start": 134.34,
+          "gain_db": -13.0
+        },
+        {
+          "id": "SFX126-SC09-CHIME",
+          "sound": "assets/sfx/SFX-126_pendulum-clock-chime-hours.mp3",
+          "start": 187.8,
+          "gain_db": -16.0
+        },
+        {
+          "id": "SFX76-SC09-GHE",
+          "sound": "assets/sfx/SFX-76_wooden-chair-scrape-tile_take3.mp3",
+          "start": 188.43,
+          "gain_db": -14.5
+        },
+        {
+          "id": "SFX124-SC09-VAI",
+          "sound": "assets/sfx/SFX-124_silk-fabric-sheet-rustle_take2.mp3",
+          "start": 236.37,
+          "gain_db": -14.0
+        },
+        {
+          "id": "SFX134-SC09-NEM",
+          "sound": "assets/sfx/SFX-134_old-wood-bedframe-creak.mp3",
+          "start": 287.12,
+          "gain_db": -15.5
+        },
+        {
+          "id": "SFX127-SC09-DONLY",
+          "sound": "assets/sfx/SFX-127_crystal-wine-glasses-clink.mp3",
+          "start": 293.12,
+          "gain_db": -15.5
+        },
+        {
+          "id": "SFX130-SC09-COI-JCUT",
+          "sound": "assets/sfx/SFX-130_1930s-vintage-car-horn.mp3",
+          "start": 336.8,
+          "gain_db": -20.5
+        }
+      ]
+    },
+    {
+      "name": "bgm35",
+      "kind": "bgm",
+      "clips": [
+        {
+          "id": "BGM43-SC09-BANQUET",
+          "sound": "assets/bgm/BGM-43_hanoi-1930-wedding-diegetic.mp3",
+          "loop": true,
+          "start": 0.0,
+          "end": 127.6,
+          "below_voice_db": 11,
+          "fade_in": 1.4,
+          "fade_out": 2.4,
+          "comment": "SC09 banquet diegetic BGM-43 bright exterior/hall (~-36 LUFS ducked w/ pocket EQ)"
+        },
+        {
+          "id": "BGM43-SC09-BEDROOM-LPF",
+          "sound": "assets/bgm/BGM-43_hanoi-1930-wedding-diegetic_lpf.mp3",
+          "loop": true,
+          "start": 125.2,
+          "end": 162.0,
+          "below_voice_db": 19,
+          "fade_in": 2.4,
+          "fade_out": 16.0,
+          "comment": "Worldized LPF (680 Hz) BGM-43 muffled behind closed bedroom door (~-42 LUFS)"
+        }
+      ]
+    }
+  ],
+  "loudness": {
+    "lufs": -14,
+    "true_peak_db": -1.8
+  }
+}
