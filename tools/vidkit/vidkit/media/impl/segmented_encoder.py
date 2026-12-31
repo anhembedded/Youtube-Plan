@@ -14,9 +14,9 @@ from vidkit.render import Encoder
 from ..contracts.command_builder import CommandBuilder
 from ..models.errors import MediaError, ToolNotFound
 from ..models.profile import EncodeProfile
+from .ffmpeg_args import extra_media_inputs, ffmpeg_base_args, mux_output_args
 from .ffmpeg_command_builder import FfmpegCommandBuilder
 from .ffmpeg_encoder import FfmpegEncoder
-from .subtitle_args import stream_args
 
 __all__ = ["SegmentedFfmpegEncoder", "aligned_segment_frames"]
 
@@ -34,21 +34,9 @@ def aligned_segment_frames(segment_seconds: float, fps: int, keyframe_seconds: f
 
 def _concat_command(exe: str, list_file: Path, composition: Composition, audio: Path | None,
                     subtitle: SubtitleTrack | None, profile: EncodeProfile, out: Path) -> list[str]:
-    cmd = [exe, "-y", "-loglevel", "warning", "-f", "concat", "-safe", "0", "-i", list_file.as_posix()]
-    maps = ["-map", "0:v:0"]
-    files = [f for f in (audio, subtitle.path if subtitle else None) if f is not None]
-    for f in files:
-        cmd += ["-i", f.as_posix()]
-    if audio is not None:
-        maps += ["-map", "1:a:0"]
-    if subtitle is not None:
-        maps += ["-map", f"{len(files)}:s:0"]
-    cmd += maps + ["-c:v", "copy"]
-    if audio is not None:
-        cmd += ["-c:a", "aac", "-b:a", f"{profile.audio_kbps}k"]
-    cmd += stream_args(audio is not None, subtitle)
-    if audio is not None or subtitle is not None:
-        cmd += ["-t", f"{composition.seconds:g}"]
+    cmd = [*ffmpeg_base_args(exe), "-f", "concat", "-safe", "0", "-i", list_file.as_posix()]
+    cmd += extra_media_inputs(audio, subtitle)
+    cmd += ["-c:v", "copy", *mux_output_args(composition, audio, subtitle, profile)]
     return cmd + [out.as_posix()]
 
 

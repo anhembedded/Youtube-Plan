@@ -7,7 +7,7 @@ from vidkit.core import Composition, SubtitleTrack
 
 from ..contracts.command_builder import CommandBuilder
 from ..models.profile import EncodeProfile
-from .subtitle_args import stream_args
+from .ffmpeg_args import extra_media_inputs, ffmpeg_base_args, mux_output_args
 
 __all__ = ["FfmpegCommandBuilder"]
 
@@ -44,30 +44,16 @@ class FfmpegCommandBuilder(CommandBuilder):
         return ["-c:v", "libx264", *common, "-sc_threshold", "0", "-crf", str(profile.crf), *limits, "-preset", profile.preset]
 
     def build(self, executable: str, composition: Composition, audio: PurePath | None, out: PurePath, profile: EncodeProfile) -> list[str]:
-        cmd = [executable, "-y", "-loglevel", "warning", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{composition.width}x{composition.height}",
+        cmd = [*ffmpeg_base_args(executable), "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{composition.width}x{composition.height}",
                "-r", str(composition.fps), "-i", "-"]
-        cmd += self._extra_inputs(audio)
+        cmd += extra_media_inputs(audio, self._subtitle)
         cmd += ["-vf", self._filters(), "-colorspace", "bt709", "-color_primaries", "bt709",
                 "-color_trc", "bt709", "-color_range", "tv",
                 *self._codec_args(profile, max(1, round(profile.keyframe_seconds * composition.fps)))]
-        if audio is not None:
-            cmd += ["-c:a", "aac", "-b:a", f"{profile.audio_kbps}k"]
-        cmd += stream_args(audio is not None, self._subtitle)
-        if audio is not None or self._subtitle is not None:
-            cmd += ["-t", f"{composition.seconds:g}"]
+        cmd += mux_output_args(composition, audio, self._subtitle, profile)
         return cmd + [out.as_posix()]
 
     def _filters(self) -> str:
         """The video filters: a translucent red box over each zone, drawn on the frame as it comes (before the colour conversion), then the format of the channel (VK-182)."""
         boxes = [f"drawbox=x={x}:y={y}:w={w}:h={h}:color={ZONE_COLOUR}:t=fill," for x, y, w, h in self._zones]
         return "".join(boxes) + "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p"
-
-    def _extra_inputs(self, audio: PurePath | None) -> list[str]:
-        """The inputs after the frames (the sound, the subtitle file) and the maps that name every stream of the output."""
-        files = [f for f in (audio, self._subtitle.path if self._subtitle else None) if f is not None]
-        maps = ["-map", "0:v:0"]
-        if audio is not None:
-            maps += ["-map", "1:a:0"]
-        if self._subtitle is not None:
-            maps += ["-map", f"{len(files)}:s:0"]
-        return [part for f in files for part in ("-i", f.as_posix())] + maps
