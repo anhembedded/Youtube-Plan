@@ -9,6 +9,7 @@ from vidkit.core import VidkitError
 
 from ..contracts.proxy_maker import ProxyMaker
 from ..models.errors import ToolNotFound
+from .ffmpeg_args import ffmpeg_base_args
 
 __all__ = ["FfmpegProxyMaker"]
 
@@ -34,7 +35,7 @@ class FfmpegProxyMaker(ProxyMaker):
         if exe is None:
             raise ToolNotFound("ffmpeg was not found on PATH", fix="install ffmpeg and make sure `ffmpeg` runs in a terminal")
         out.parent.mkdir(parents=True, exist_ok=True)
-        cmd = [exe, "-y", "-loglevel", "error", "-i", source.as_posix(), "-vf", f"scale=-2:{height}", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "28", "-g", "1", out.as_posix()]
+        cmd = [*ffmpeg_base_args(exe, loglevel="error"), "-i", source.as_posix(), "-vf", f"scale=-2:{height}", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "28", "-g", "1", out.as_posix()]
         run = subprocess.run(cmd, capture_output=True, text=True, check=False)
         if run.returncode != 0:
             out.unlink(missing_ok=True)

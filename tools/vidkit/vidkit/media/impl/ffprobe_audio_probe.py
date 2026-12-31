@@ -10,6 +10,7 @@ from vidkit.core import MediaFacts
 from vidkit.qa import MediaProbe
 
 from ..models.errors import MediaError, ToolNotFound
+from .ffmpeg_args import ffprobe_base_args
 
 __all__ = ["FfprobeAudioProbe"]
 
@@ -28,7 +29,7 @@ class FfprobeAudioProbe(MediaProbe):
         exe = shutil.which(self.executable)
         if exe is None:
             raise ToolNotFound("ffprobe was not found on PATH", fix="install ffmpeg (it includes ffprobe)")
-        run = subprocess.run([exe, "-v", "error", "-print_format", "json", "-show_format", "-show_streams", str(path)], capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=120)
+        run = subprocess.run([*ffprobe_base_args(exe), "-print_format", "json", "-show_format", "-show_streams", str(path)], capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=120)
         if run.returncode != 0:
             raise MediaError("ffprobe failed: " + run.stderr.strip(), file=str(path), fix="check that the file is a sound file")
         data = json.loads(run.stdout)

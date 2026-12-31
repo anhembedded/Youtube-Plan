@@ -10,6 +10,7 @@ from vidkit.audio import AudioError, SrtReader
 from vidkit.qa import SubtitleExtractor, SubtitleLine
 
 from ..models.errors import MediaError, ToolNotFound
+from .ffmpeg_args import ffmpeg_base_args
 
 __all__ = ["FfmpegSubtitleExtractor"]
 
@@ -31,7 +32,7 @@ class FfmpegSubtitleExtractor(SubtitleExtractor):
             raise ToolNotFound("ffmpeg was not found on PATH", fix="install ffmpeg")
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp) / "track.srt"
-            run = subprocess.run([exe, "-y", "-loglevel", "error", "-copyts", "-i", Path(video).as_posix(), "-map", "0:s:0", "-f", "srt", out.as_posix()],
+            run = subprocess.run([*ffmpeg_base_args(exe, loglevel="error"), "-copyts", "-i", Path(video).as_posix(), "-map", "0:s:0", "-f", "srt", out.as_posix()],
                                  capture_output=True, text=True, errors="replace")
             if run.returncode != 0:
                 raise MediaError("ffmpeg could not read a subtitle track: " + run.stderr.strip(), file=str(video), fix="build the video again")

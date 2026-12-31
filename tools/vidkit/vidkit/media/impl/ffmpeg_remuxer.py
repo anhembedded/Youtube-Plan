@@ -11,6 +11,7 @@ from vidkit.core import SubtitleTrack
 
 from ..contracts.remuxer import MediaRemuxer
 from ..models.errors import MediaError, ToolNotFound
+from .ffmpeg_args import audio_codec_args, ffmpeg_base_args
 from .subtitle_args import stream_args
 
 __all__ = ["FfmpegRemuxer"]
@@ -35,7 +36,7 @@ class FfmpegRemuxer(MediaRemuxer):
         if subtitle is not None:
             inputs += ["-i", subtitle.path.as_posix()]
             maps += ["-map", "2:s:0"]
-        return [exe, "-y", "-loglevel", "error", *inputs, *maps, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+        return [*ffmpeg_base_args(exe, loglevel="error"), *inputs, *maps, "-c:v", "copy", *audio_codec_args(),
                 *stream_args(True, subtitle), "-t", f"{seconds:g}", video_out.as_posix()]
 
     def remux_audio(self, video_in: Path, audio_in: Path, video_out: Path, seconds: float, subtitle: SubtitleTrack | None = None) -> None:

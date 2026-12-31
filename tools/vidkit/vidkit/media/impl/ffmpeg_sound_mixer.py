@@ -13,6 +13,7 @@ from pathlib import Path
 from vidkit.core import Loudness, Reporter, SoundCue, SoundMixer
 
 from ..models.errors import MediaError, ToolNotFound
+from .ffmpeg_args import ffmpeg_base_args
 from .ffmpeg_progress import parse_out_time_us, run_ffmpeg_with_progress
 
 __all__ = ["FfmpegSoundMixer", "parse_out_time_us"]
@@ -85,7 +86,7 @@ class FfmpegSoundMixer(SoundMixer):
         bgm_ks = [k for k, c in enumerate(cues, 1) if c.kind == "bgm"]
         duck = bool(voice_ks) and bool(bgm_ks)
         inputs, parts = FfmpegSoundMixer._cue_chain(cues, rate, duck)
-        cmd = [exe, "-y", "-loglevel", "error", "-f", "lavfi", "-t", f"{seconds:.6f}", "-i", f"anullsrc=r={rate}:cl=stereo"] + inputs
+        cmd = [*ffmpeg_base_args(exe, loglevel="error"), "-f", "lavfi", "-t", f"{seconds:.6f}", "-i", f"anullsrc=r={rate}:cl=stereo"] + inputs
         if duck:
             parts.extend(FfmpegSoundMixer._duck_chain(voice_ks, bgm_ks, seconds, sidechain))
         output_ks = [k for k, cue in enumerate(cues, 1) if (include_voice or cue.kind != "voice") and not (duck and cue.kind == "bgm")]
@@ -200,7 +201,7 @@ class FfmpegSoundMixer(SoundMixer):
             if measured is None and on_warn is not None:
                 on_warn("loudness pass 1 returned no measurement; falling back to 1-pass dynamic loudnorm")
             af = cls._loudnorm_filter(loudness, rate, measured)
-        run2 = subprocess.run([exe, "-y", "-loglevel", "error", "-i", raw_p.as_posix(),
+        run2 = subprocess.run([*ffmpeg_base_args(exe, loglevel="error"), "-i", raw_p.as_posix(),
                                "-af", af, "-c:a", "pcm_s16le", out_p.as_posix()],
                               capture_output=True, text=True, encoding="utf-8", errors="replace")
         if run2.returncode != 0:

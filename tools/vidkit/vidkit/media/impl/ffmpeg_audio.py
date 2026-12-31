@@ -9,6 +9,7 @@ from pathlib import Path
 from vidkit.audio import AudioDecoder, LevelMeter, Pause, PauseDetector, Pauses, TrackCutter
 
 from ..models.errors import MediaError, ToolNotFound
+from .ffmpeg_args import ffmpeg_base_args
 
 __all__ = ["FfmpegAudioDecoder", "FfmpegLevelMeter", "FfmpegPauseDetector"]
 
@@ -58,7 +59,7 @@ class FfmpegAudioDecoder(AudioDecoder):
         self.executable, self.rate = ffmpeg, rate
 
     def decode(self, source: Path, out: Path) -> Path:
-        _run(self.executable, ["-y", "-loglevel", "error", "-i", Path(source).as_posix(), "-ac", "1", "-ar", str(self.rate), "-c:a", "pcm_s16le", Path(out).as_posix()], source, "decode the audio")
+        _run(self.executable, [*ffmpeg_base_args(self.executable, loglevel="error")[1:], "-i", Path(source).as_posix(), "-ac", "1", "-ar", str(self.rate), "-c:a", "pcm_s16le", Path(out).as_posix()], source, "decode the audio")
         return Path(out)
 
 
@@ -107,6 +108,6 @@ class FfmpegTrackCutter(TrackCutter):
     def cut(self, source: Path, start: float, seconds: float, out: Path) -> Path:
         if start < 0 or seconds <= 0:
             raise MediaError(f"the part from {start} s for {seconds} s is not usable", file=str(source), fix="ask for a start of 0 or more and a length above 0")
-        _run(self.executable, ["-y", "-loglevel", "error", "-ss", f"{start:.6f}", "-t", f"{seconds:.6f}", "-i", Path(source).as_posix(), "-c:a", "pcm_s16le",
+        _run(self.executable, [*ffmpeg_base_args(self.executable, loglevel="error")[1:], "-ss", f"{start:.6f}", "-t", f"{seconds:.6f}", "-i", Path(source).as_posix(), "-c:a", "pcm_s16le",
                                Path(out).as_posix()], source, "cut the audio")
         return Path(out)

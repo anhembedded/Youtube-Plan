@@ -12,6 +12,7 @@ from vidkit.core import Composition
 from vidkit.render import Encoder
 
 from ..models.errors import MediaError, ToolNotFound
+from .ffmpeg_args import ffmpeg_base_args
 
 __all__ = ["PngSequenceEncoder", "ProResAlphaEncoder"]
 
@@ -53,7 +54,7 @@ class ProResAlphaEncoder(Encoder):
         exe = shutil.which(self.executable)
         if exe is None:
             raise ToolNotFound("ffmpeg was not found on PATH", fix="install ffmpeg, or export a PNG sequence with `--alpha png`")
-        return [exe, "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{composition.width}x{composition.height}", "-r", str(composition.fps), "-i", "-",
+        return [*ffmpeg_base_args(exe, loglevel="error"), "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{composition.width}x{composition.height}", "-r", str(composition.fps), "-i", "-",
                 "-c:v", "prores_ks", "-profile:v", "4444", "-pix_fmt", "yuva444p10le", Path(out).as_posix()]
 
     def encode(self, frames: Iterator[bytes], composition: Composition, audio: Path | None, out: Path) -> None:

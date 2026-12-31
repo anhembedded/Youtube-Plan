@@ -16,6 +16,7 @@ from vidkit.core import Loudness, Reporter, SoundCue, SoundMixer
 from ..contracts.cue_decoder import CueDecoder
 from ..models.errors import MediaError, ToolNotFound
 from .cue_decoder import StandardCueDecoder
+from .ffmpeg_args import ffmpeg_base_args
 from .ffmpeg_progress import run_ffmpeg_with_progress
 from .ffmpeg_sound_mixer import FfmpegSoundMixer
 
@@ -204,7 +205,7 @@ class StemAccumulatorMixer(SoundMixer):
 
     def _final_command(self, exe: str, stems: dict[str, Path], seconds: float, out: Path,
                        include_voice: bool, codec: str) -> list[str]:
-        cmd = [exe, "-y", "-loglevel", "error", "-f", "lavfi", "-t", f"{seconds:.6f}",
+        cmd = [*ffmpeg_base_args(exe, loglevel="error"), "-f", "lavfi", "-t", f"{seconds:.6f}",
                "-i", f"anullsrc=r={self._rate}:cl=stereo"]
         idx_map: dict[str, int] = {}
         for i, (name, path) in enumerate(stems.items(), 1):

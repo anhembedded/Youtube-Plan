@@ -12,6 +12,7 @@ from vidkit.core import Composition
 from vidkit.render import SegmentStore, SegmentWriter
 
 from ..models.errors import MediaError, ToolNotFound
+from .ffmpeg_args import ffmpeg_base_args
 
 __all__ = ["Ffv1SegmentStore"]
 
@@ -89,7 +90,7 @@ class Ffv1SegmentStore(SegmentStore):
     def writer(self, key: str, composition: Composition) -> SegmentWriter:
         self.folder.mkdir(parents=True, exist_ok=True)
         part = self.folder / f"{key}.{os.getpid()}.mkv.part"
-        command = [self._exe(), "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{composition.width}x{composition.height}", "-r", str(composition.fps),
+        command = [*ffmpeg_base_args(self._exe(), loglevel="error"), "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{composition.width}x{composition.height}", "-r", str(composition.fps),
                    "-i", "-", "-c:v", "ffv1", "-level", "3", "-g", "1", "-pix_fmt", "bgr0", "-f", "matroska", str(part)]
         return _Ffv1Writer(command, part, self._path(key))
 
@@ -98,7 +99,7 @@ class Ffv1SegmentStore(SegmentStore):
         if not path.is_file():
             raise MediaError(f"scene segment {key} is not stored", fix="run the build again; it draws the scene")
         os.utime(path)                                   # the time of last use, for `prune`
-        proc = subprocess.Popen([self._exe(), "-v", "error", "-i", str(path), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+        proc = subprocess.Popen([*ffmpeg_base_args(self._exe(), overwrite=False, loglevel="error"), "-i", str(path), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
         try:
             for _ in range(frames):
                 raw = proc.stdout.read(size)

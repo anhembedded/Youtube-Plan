@@ -10,6 +10,7 @@ from vidkit.core import SoundCue
 
 from ..contracts.cue_decoder import CueDecoder
 from ..models.errors import MediaError, ToolNotFound
+from .ffmpeg_args import ffmpeg_base_args, ffprobe_base_args
 
 __all__ = ["StandardCueDecoder"]
 
@@ -152,7 +153,7 @@ class StandardCueDecoder(CueDecoder):
             exe = shutil.which(self._ffprobe)
             if exe is None:
                 raise ToolNotFound("ffprobe was not found on PATH", fix="install ffmpeg/ffprobe")
-            r = subprocess.run([exe, "-v", "error", "-show_entries", "format=duration",
+            r = subprocess.run([*ffprobe_base_args(exe), "-show_entries", "format=duration",
                                 "-of", "default=noprint_wrappers=1:nokey=1", path.as_posix()],
                                capture_output=True, text=True, encoding="utf-8", errors="replace")
             if r.returncode != 0:
@@ -182,7 +183,7 @@ class StandardCueDecoder(CueDecoder):
         exe = shutil.which(self._ffmpeg)
         if exe is None:
             raise ToolNotFound("ffmpeg was not found on PATH", fix="install ffmpeg")
-        cmd = [exe, "-v", "error", "-i", cue.path.as_posix(),
+        cmd = [*ffmpeg_base_args(exe, overwrite=False, loglevel="error"), "-i", cue.path.as_posix(),
                "-af", af, "-f", "f32le", "-ac", "2", "-ar", str(rate), "pipe:1"]
         r = subprocess.run(cmd, capture_output=True)
         if r.returncode != 0:

@@ -14,6 +14,7 @@ from PIL import Image
 from vidkit.qa import FrameGrabber
 
 from ..models.errors import MediaError, ToolNotFound
+from .ffmpeg_args import ffmpeg_base_args
 
 __all__ = ["FfmpegFrameGrabber"]
 
@@ -52,7 +53,7 @@ class FfmpegFrameGrabber(FrameGrabber):
         exe = shutil.which(self.executable)
         if exe is None:
             raise ToolNotFound("ffmpeg was not found on PATH", fix="install ffmpeg and make sure `ffmpeg` runs in a terminal")
-        cmd = [exe, "-v", "error", "-ss", f"{second:.3f}", "-i", Path(path).as_posix(), "-frames:v", "1", "-vf", f"scale={width}:-2", "-f", "image2pipe", "-vcodec", "png", "-"]
+        cmd = [*ffmpeg_base_args(exe, overwrite=False, loglevel="error"), "-ss", f"{second:.3f}", "-i", Path(path).as_posix(), "-frames:v", "1", "-vf", f"scale={width}:-2", "-f", "image2pipe", "-vcodec", "png", "-"]
         run = subprocess.run(cmd, capture_output=True)
         if run.returncode != 0:
             raise MediaError(f"ffmpeg could not take the frame at {second:g} s: " + run.stderr.decode("utf-8", "replace").strip()[-200:], file=str(path), fix="check that the file is a video")

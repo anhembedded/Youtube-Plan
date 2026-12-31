@@ -6,6 +6,7 @@ import subprocess
 
 from ..contracts.encoder_chooser import ENCODER_CHOICES, EncoderChooser
 from ..models.errors import MediaError
+from .ffmpeg_args import ffmpeg_base_args
 
 __all__ = ["ProbingEncoderChooser"]
 
@@ -30,7 +31,7 @@ class ProbingEncoderChooser(EncoderChooser):
         exe = shutil.which(self.executable)
         if exe is None:
             return False
-        cmd = [exe, "-v", "error", "-f", "lavfi", "-i", "color=c=gray:s=256x256:r=30:d=0.2", "-frames:v", "1", "-pix_fmt", "yuv420p", "-c:v", codec, "-f", "null", "-"]
+        cmd = [*ffmpeg_base_args(exe, overwrite=False, loglevel="error"), "-f", "lavfi", "-i", "color=c=gray:s=256x256:r=30:d=0.2", "-frames:v", "1", "-pix_fmt", "yuv420p", "-c:v", codec, "-f", "null", "-"]
         try:
             return subprocess.run(cmd, capture_output=True, timeout=PROBE_SECONDS).returncode == 0
         except (OSError, subprocess.SubprocessError):

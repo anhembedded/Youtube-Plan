@@ -8,6 +8,7 @@ from pathlib import Path
 from vidkit.core import VidkitError
 
 from ..contracts.alpha_probe import AlphaProbe
+from .ffmpeg_args import ffprobe_base_args
 
 __all__ = ["FfprobeAlphaProbe"]
 
@@ -28,7 +29,7 @@ class FfprobeAlphaProbe(AlphaProbe):
         exe = shutil.which(self.executable)
         if exe is None:
             raise VidkitError("ffprobe was not found on PATH", fix="install ffmpeg (it includes ffprobe)")
-        run = subprocess.run([exe, "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=pix_fmt", "-of", "default=nw=1:nk=1", str(path)], capture_output=True, text=True)
+        run = subprocess.run([*ffprobe_base_args(exe), "-select_streams", "v:0", "-show_entries", "stream=pix_fmt", "-of", "default=nw=1:nk=1", str(path)], capture_output=True, text=True)
         if run.returncode != 0:
             raise VidkitError("ffprobe failed: " + run.stderr.strip(), file=str(path), fix="check that the file is a complete video")
         return run.stdout.strip().startswith(_WITH_ALPHA)

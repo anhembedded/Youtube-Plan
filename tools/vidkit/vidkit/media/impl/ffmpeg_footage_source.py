@@ -13,6 +13,7 @@ from PIL import Image
 from vidkit.core import FootageClip, FootageSource, VidkitError, validate_bridge_manifest
 
 from ..models.errors import MediaError, ToolNotFound
+from .ffmpeg_args import ffmpeg_base_args
 
 __all__ = ["FfmpegFootageSource", "SequenceFootageClip"]
 
@@ -119,7 +120,7 @@ class FfmpegFootageSource(FootageSource):
         work = folder.with_name(f"{folder.name}.cut{os.getpid()}")
         shutil.rmtree(work, ignore_errors=True)
         work.mkdir(parents=True, exist_ok=True)
-        cmd = [exe, "-v", "error", "-y", "-ss", f"{start:.3f}", "-t", f"{seconds:.3f}", "-i", path.as_posix(), "-an", "-vf", f"scale=trunc(iw*sar/2)*2:ih,setsar=1,fps={fps:g}", "-q:v", "2", (work / "%05d.jpg").as_posix()]
+        cmd = [*ffmpeg_base_args(exe, loglevel="error"), "-ss", f"{start:.3f}", "-t", f"{seconds:.3f}", "-i", path.as_posix(), "-an", "-vf", f"scale=trunc(iw*sar/2)*2:ih,setsar=1,fps={fps:g}", "-q:v", "2", (work / "%05d.jpg").as_posix()]
         run = subprocess.run(cmd, capture_output=True)
         if run.returncode != 0:
             shutil.rmtree(work, ignore_errors=True)
