@@ -33,6 +33,7 @@ from .contracts.cue_decoder import CueDecoder
 from .impl.cue_decoder import StandardCueDecoder
 from .impl.ffmpeg_progress import parse_out_time_us, run_ffmpeg_with_progress
 from .impl.ffmpeg_sound_mixer import FfmpegSoundMixer
+from .impl.segmented_encoder import SegmentedFfmpegEncoder, aligned_segment_frames
 from .impl.stem_accumulator_mixer import MIXER_VERSION, StemAccumulatorMixer
 from .impl.ffmpeg_subtitle_extractor import FfmpegSubtitleExtractor
 from .impl.ffprobe_audio_probe import FfprobeAudioProbe
@@ -40,5 +41,5 @@ from .impl.ffprobe_probe import FfprobeProbe
 from .models.errors import MediaError, ToolNotFound
 from .models.profile import EncodeProfile
 
-__all__ = ["Ffv1SegmentStore", "LocalFileFingerprintReader", "LucasKanadeTracker", "MotionTracker", "TrackResult", "AlphaProbe", "FfmpegProxyMaker", "FfprobeAlphaProbe", "ProxyMaker", "PngSequenceEncoder", "ProResAlphaEncoder", "FfmpegSubtitleExtractor", "CommandBuilder", "ContentAddressedMotionCache", "ENCODER_CHOICES", "EncoderChooser", "MediaRemuxer", "ProbingEncoderChooser", "EncodeProfile", "FallbackProbe", "FfmpegAudioDecoder", "FfmpegTrackCutter", "FfmpegCommandBuilder", "FfmpegLevelMeter", "FfmpegPauseDetector", "FfmpegEncoder", "FfmpegFootageSource", "FfmpegFrameGrabber", "FfmpegInfoProbe", "FfmpegMeter", "FfmpegRemuxer", "CueDecoder", "StandardCueDecoder", "StemAccumulatorMixer", "MIXER_VERSION", "FfmpegSoundMixer", "parse_out_time_us", "run_ffmpeg_with_progress", "FfprobeAudioProbe", "FfprobeProbe", "FallbackMotionCache", "GL_BACKENDS", "RemotionMotionRenderer", "MediaError",
+__all__ = ["Ffv1SegmentStore", "LocalFileFingerprintReader", "LucasKanadeTracker", "MotionTracker", "TrackResult", "AlphaProbe", "FfmpegProxyMaker", "FfprobeAlphaProbe", "ProxyMaker", "PngSequenceEncoder", "ProResAlphaEncoder", "FfmpegSubtitleExtractor", "CommandBuilder", "ContentAddressedMotionCache", "ENCODER_CHOICES", "EncoderChooser", "MediaRemuxer", "ProbingEncoderChooser", "EncodeProfile", "FallbackProbe", "FfmpegAudioDecoder", "FfmpegTrackCutter", "FfmpegCommandBuilder", "FfmpegLevelMeter", "FfmpegPauseDetector", "FfmpegEncoder", "SegmentedFfmpegEncoder", "aligned_segment_frames", "FfmpegFootageSource", "FfmpegFrameGrabber", "FfmpegInfoProbe", "FfmpegMeter", "FfmpegRemuxer", "CueDecoder", "StandardCueDecoder", "StemAccumulatorMixer", "MIXER_VERSION", "FfmpegSoundMixer", "parse_out_time_us", "run_ffmpeg_with_progress", "FfprobeAudioProbe", "FfprobeProbe", "FallbackMotionCache", "GL_BACKENDS", "RemotionMotionRenderer", "MediaError",
            "LazyMotionFootageClip", "RemotionMotionRenderer", "SequenceFootageClip", "ToolNotFound", "FfmpegGrader", "FfmpegDucker", "FfmpegFootageFilter"]

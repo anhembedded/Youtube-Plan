@@ -73,5 +73,9 @@ class FfmpegEncoder(Encoder):
             raise MediaError("ffmpeg failed: " + err.strip(), file=str(out), fix="read the ffmpeg message and check the input frames")
         if cut:
             Path(out).unlink(missing_ok=True)
-            raise MediaError(f"ffmpeg stopped reading after {written} of {composition.frames} frames, so the video would be cut short",
-                             file=str(out), fix="make the audio at least as long as the video")
+            detail = f" (stderr: {err.strip()})" if err.strip() else " (stderr empty; ffmpeg may have exited on memory/commit pressure or -t)"
+            raise MediaError(
+                f"ffmpeg stopped reading after {written} of {composition.frames} frames (exit={code}){detail}",
+                file=str(out),
+                fix="check free RAM/pagefile, verify audio/subtitle durations, or re-run with smaller segments / --workers 1",
+            )

@@ -12,6 +12,7 @@ from vidkit.core import (
 )
 from vidkit.fx import ArtilleryFlash, ChartTone, NightGrade, SourceLineLayer, SubtitleLayer, TextLayer
 from vidkit.niche import ImageSource
+from vidkit.runtime import HostResourceBroker, ResourceBroker, WorkloadSpec
 from vidkit.scene import Join, Layer, LayeredScene, Scene, Scheduler, SequentialScene, StandardParentRegistry
 
 from ..contracts.delivery import DeliveryPolicy
@@ -49,12 +50,14 @@ class ProjectSceneBuilder(SceneGraphBuilder):
                  sampler: ImageSampler, blender: FrameBlender, cameras: CameraFactory,
                  scheduler: Scheduler, pack: NichePack | None = None,
                  maps: MapChecker | None = None, footage: FootageSource | None = None,
-                 motion_cache: MotionCache | None = None, delivery_policy: DeliveryPolicy | None = None, envelope_analyst: EnvelopeAnalyst | None = None) -> None:
+                 motion_cache: MotionCache | None = None, delivery_policy: DeliveryPolicy | None = None,
+                 envelope_analyst: EnvelopeAnalyst | None = None, broker: ResourceBroker | None = None) -> None:
         self._analyst = envelope_analyst or WaveEnvelopeAnalyst()
         self._delivery = delivery_policy or CompositionDeliveryPolicy()
         self._images, self._layers, self._transitions = images, layers, transitions
         self._sampler, self._blender, self._cameras, self._scheduler = sampler, blender, cameras, scheduler
         self._pack, self._maps, self._footage, self._motion_cache = pack or NichePack("default"), maps, footage, motion_cache
+        self._broker = broker or HostResourceBroker()
 
     def _envelopes(self, project: VideoProject) -> dict[str, LazyEnvelope]:
         """The sounds a layer may react to (`react.to`, VK-139): the voice, and the music bed when it is a WAV file; each is read only when a layer asks."""
@@ -74,8 +77,9 @@ class ProjectSceneBuilder(SceneGraphBuilder):
             if va not in files:
                 raise VidkitError(f"picture_tones names {va!r}, which is not in `pictures`", file=name, fix="use a VA id of the `pictures` table")
         if sizes is not None:
-            # Per process. Several full-size images fit during overlapping shots without retaining the film.
-            cache = BoundedPictureCache(self._images, 96 * 2**20)
+            # Per process budget decided by ResourceBroker (EPIC-061).
+            cache_bytes = self._broker.allocate(WorkloadSpec("picture_cache", 0, 10 * 2**20)).cache_bytes
+            cache = BoundedPictureCache(self._images, cache_bytes)
             return {va: FilePicture((project.images / n).resolve(), sizes[va], cache, picture_tone(va, tones, name)) for va, n in files.items()}
         pictures = {va: self._images.load(project.images / n) for va, n in files.items()}
         return {va: self._toned(va, pic, tones, name) for va, pic in pictures.items()}
