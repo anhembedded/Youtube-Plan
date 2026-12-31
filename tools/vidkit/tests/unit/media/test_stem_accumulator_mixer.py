@@ -93,3 +93,46 @@ class TestStemAccumulatorMixer(unittest.TestCase):
             audio_mix_key([], 1.0, None, backend="FfmpegSoundMixer"),
             audio_mix_key([], 1.0, None, backend="StemAccumulatorMixer"),
         )
+
+    def test_dme_pocket_eq_and_stem_export(self):
+        from vidkit.media import MIXER_VERSION
+        self.assertEqual(MIXER_VERSION, "stem-v2")
+        self.assertNotEqual(StemAccumulatorMixer(pocket_eq=True).version,
+                            StemAccumulatorMixer(pocket_eq=False).version)
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            v = _write_tone(root / "v.wav", 1.5, 220.0, 0.3)
+            m = _write_tone(root / "m.wav", 2.0, 2200.0, 0.25)
+            e = _write_tone(root / "e.wav", 1.0, 2400.0, 0.2)
+            cues = [
+                SoundCue(v, 0.2, 0.0, kind="voice"),
+                SoundCue(m, 0.0, -6.0, seconds=2.0, loop=True, fade_in=0.1, fade_out=0.1, kind="bgm"),
+                SoundCue(e, 0.5, -9.0, kind="sfx"),
+            ]
+            stems_eq = root / "stems_eq"
+            stems_flat = root / "stems_flat"
+            stems_bg = root / "stems_bg"
+            stems_novoice = root / "stems_novoice"
+            StemAccumulatorMixer(pocket_eq=True, export_stems_dir=stems_eq).mix(cues, 2.0, root / "eq.wav")
+            StemAccumulatorMixer(pocket_eq=False, export_stems_dir=stems_flat).mix(cues, 2.0, root / "flat.wav")
+            StemAccumulatorMixer(pocket_eq=True, export_stems_dir=stems_bg).mix_ducked_background(cues, 2.0, root / "bg.wav")
+            StemAccumulatorMixer(pocket_eq=True, export_stems_dir=stems_novoice).mix(cues[1:], 2.0, root / "nv.wav")
+            for name in ("D_dialogue.wav", "M_music_ducked.wav", "E_effects.wav"):
+                self.assertTrue((stems_eq / name).is_file(), name)
+                self.assertEqual(_read_pcm(stems_eq / name).shape, (2 * RATE, 2))
+            self.assertFalse((stems_bg / "D_dialogue.wav").exists())
+            self.assertTrue((stems_bg / "M_music_ducked.wav").is_file())
+            self.assertTrue((stems_bg / "E_effects.wav").is_file())
+            def rms_db(a, b):
+                ra, rb = float(np.sqrt(np.mean(a ** 2))), float(np.sqrt(np.mean(b ** 2)))
+                return 20.0 * math.log10(ra / rb)
+            self.assertLess(rms_db(_read_pcm(stems_eq / "M_music_ducked.wav"), _read_pcm(stems_flat / "M_music_ducked.wav")), -2.0)
+            self.assertGreater(rms_db(_read_pcm(stems_eq / "M_music_ducked.wav"), _read_pcm(stems_flat / "M_music_ducked.wav")), -4.5)
+            self.assertLess(rms_db(_read_pcm(stems_eq / "E_effects.wav"), _read_pcm(stems_flat / "E_effects.wav")), -1.0)
+            self.assertGreater(rms_db(_read_pcm(stems_eq / "E_effects.wav"), _read_pcm(stems_flat / "E_effects.wav")), -2.2)
+            self.assertAlmostEqual(rms_db(_read_pcm(stems_eq / "D_dialogue.wav"), _read_pcm(stems_flat / "D_dialogue.wav")), 0.0, places=3)
+            # Without voice, pocket_eq must be a strict no-op on M and E.
+            stems_nv_flat = root / "stems_nv_flat"
+            StemAccumulatorMixer(pocket_eq=False, export_stems_dir=stems_nv_flat).mix(cues[1:], 2.0, root / "nvf.wav")
+            self.assertAlmostEqual(rms_db(_read_pcm(stems_novoice / "M_music_ducked.wav"), _read_pcm(stems_nv_flat / "M_music_ducked.wav")), 0.0, places=3)
+            self.assertAlmostEqual(rms_db(_read_pcm(stems_novoice / "E_effects.wav"), _read_pcm(stems_nv_flat / "E_effects.wav")), 0.0, places=3)

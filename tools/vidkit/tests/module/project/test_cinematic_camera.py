@@ -300,4 +300,17 @@ class TestCinematicCamera(unittest.TestCase):
             EditDefaults("FX-11", 0.5, (), "smooth", (12.0, 30.0), 22.0),
         )
         self.assertNotIn("join", out.scenes[1])
+        # End-to-end regression (2026-12-31): omitted transition must remain Join(0) after scene_data -> SceneFileReader -> ProjectSceneBuilder,
+        # never falling back to NichePack.join (FX-11 / 0.5 s dissolve).
+        from pathlib import Path
+        from vidkit.project.impl.project_scene_builder import ProjectSceneBuilder
+        from vidkit.project.impl.scene_file_reader import SceneFileReader
+        from vidkit.project.impl.timeline_scene_data import scene_data
+        from vidkit.project.models.niche_pack import JoinSettings, NichePack
+        sd = scene_data(spec, out, {"P": (2000, 1000)}, Path("."), Path("."))
+        self.assertEqual(sd["scenes"][1]["join"], {"fx": "FX-11", "seconds": 0.0})
+        reader_spec = SceneFileReader().read_data(sd, "t")
+        builder = ProjectSceneBuilder.__new__(ProjectSceneBuilder)
+        builder._pack = NichePack("N", join=JoinSettings("FX-11", 0.5))
+        self.assertEqual(builder._join(reader_spec.scenes[1].join, 10).frames, 0)
 

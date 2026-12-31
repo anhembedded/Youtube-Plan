@@ -28,14 +28,14 @@ Read `video-sound` (`.agents/skills/vidkit-operator/references/inspection.md`) b
 | ID | Check | Pass |
 | :--- | :--- | :--- |
 | AU-1 | Integrated loudness | −14 LUFS ± 1 (`CH-8`). YouTube publishes no target (SRC-196); the EBU broadcast target is −23 LUFS ± 0.5 LU (SRC-279), which a phone video does not follow |
-| AU-2 | True peak | ≤ −1 dBTP (SRC-279; Editor-Brief §4). Loudness on target does not guarantee the peak |
+| AU-2 | True peak | ≤ −1 dBTP (SRC-279; Editor-Brief §4). Loudness on target does not guarantee the peak. For AAC-encoded `.mkv`, set WAV limiter `true_peak_db = -1.8` (`cinematic-presentation.md §5`) to avoid AAC overshoot |
 | AU-3 | Loudness range | report only; a sudden jump between scenes is a P1 (re-listen where `ebur128` momentary loudness jumps) |
 | AU-4 | Silence | none ≥ 0.8 s inside speech (`silencedetect`, SRC-282); the tail after the last word is the end card |
 | AU-5 | First speech | starts ≤ 0.5 s (e.g.; the hook, `AX-1`) |
 | AU-6 | Effects against speech | effects under the voice, none masking a word (`CH-11`, D-039); no music |
 | AU-7 | Names and terms | read the IPA table of the script against the voice; the assistant cannot hear, so this row is the owner's or a listener's |
 | AU-8 | Phone speaker | speech clear on a phone speaker: the owner's phone check (Editor-Brief §8) |
-| AU-9 | BGM audibility presence (`video-sound`) | scored documentary music bed measures in the audible target range (`8–15 dB` under voice / `<= 16.5 dB` for `AMN-13` `BP-08`; no unintended `SOUND-QUIET` warning where music should carry energy); deep `18–25 dB` beds reserved only for sparse solemn holds |
+| AU-9 | BGM audibility & DM&E stem balance (`video-sound` / `VIDKIT_EXPORT_STEMS`) | scored documentary music bed measures in `8–15 dB` under voice (`<= 16.5 dB` `AMN-13` `BP-08`; no unintended `SOUND-QUIET`); for illustrated narrative (`cinematic-presentation.md §5`, `stem-v2`), measure exported `D/M/E` stems **per section** (confirm Pocket EQ active, diegetic music audible in source space & worldized LPF drop behind closed barriers, required `06b` Foley present, `0` `-40 dB` silences) |
 
 ## 3. Colour (CO)
 | ID | Check | Pass |
@@ -75,12 +75,13 @@ Read `video-sound` (`.agents/skills/vidkit-operator/references/inspection.md`) b
 | MO-3 | Hold | ≥ 2.5 s on a key detail (`AX-12`) |
 | MO-4 | Orientation | a close-up is reached from the whole, never by a jump (owner feedback, SRC-242, SRC-243) |
 | MO-5 | Comfort | no continuous large swings; total camera travel per scene is explainable by what the voice says |
-| MO-6 | Transitions & move diversity | deliberate transition mix matching beat structure (`cut` / `0.08 s` fast crossfade, `0.35 s` `crossfade`, `wipe`, `soft-open`; zero 100% monotonic single-transition runs); camera moves mix `>= 4` move types (`PAN`, `TILT`, `ZOOM_OUT`, `SLOW_IN/OUT`, `ZOOM_IN`, `STILLNESS`) with no `zoom-in` dominance (`> 45%` without beat justification) |
+| MO-6 | Transitions & move diversity | deliberate transition mix matching beat structure (`cut` = **true 1-frame hard cut verified via MAD pixel spike**, `0.35 s` `crossfade`, `0.7–1.0 s` dissolve, `0.8 s` `fade-black`, `wipe`, `soft-open`; zero `>85%` uniform `0.35 s` dissolve runs, zero hidden `pack.join` dissolves); camera moves mix `>= 4` move types (`PAN`, `TILT`, `ZOOM_OUT`, `SLOW_IN/OUT`, `ZOOM_IN`, `STILLNESS`) with no `zoom-in` dominance (`> 45%` without beat justification) |
 | MO-7 | Cadence | something new to see or learn about every 15–20 s (`AX-3`): count them on the sheets |
 | MO-8 to MO-10 | Measured shots and motion | **auto**: cut count and shot length; motion per second with the busiest seconds, to look at them first; longest near-static run. Numbers point the eye, they do not judge; whether a move is sensible is RE-1 and RE-6 |
 | MO-11 | Strict layer separation & `0` `"none"` | camera motion (`zoompan`, `kenburns`, `camera`) moves photography/footage ONLY; `0 px` drift on titles, category pills, HUD cards, and map labels across `t_start / t_mid / t_end` at `1080p`; `0` literal `"none"` text rendered anywhere on frame (`video-frame --info`) |
 | MO-12 | Canonical-asset dwell & Short stillness cap | trace every `PL-*` plate in `timeline.json` back to its canonical `VA-nn` / `VF-nn` asset: on Short `9:16`, zero single canonical `VA-nn` photo holds across consecutive shots `> 7.0 s` (`> 15%` runtime) and zero static (`dz=0.0`) still shot exceeds `4.5 s` (`CR-15`, `CR-16`; Long `16:9` still `<= 7.5 s` / consecutive `VA-nn` `<= 16 s` unless progressive overlay) |
 | MO-13 | Source-frame retention & anti-double-crop ceiling | for overview/establishing/whole-vehicle photos (`VA-*`), NEVER combine `fit_cover` aspect cropping (`4:3 -> 16:9`) with heavy `zoompan` (`>= 1.12x`) when that chops tracks, gun muzzles, roofs, or battlefield context; keep raw aspect + feathered Obsidian edges (`contain` height on `16:9`, full `1080 px` width on `9:16`) and limit animated zoom delta to `<= 1.05x` (`>= 85%` source subject retained unless marked tight `CU` insert) |
+| MO-14 | Cinematic full-bleed camera, depth & particle restraint | for illustrated narrative (`cinematic-presentation.md §3, §5 & §8`, owner-locked `2026-12-31`): zoom caps (`1.14` / `1.04` / `1.06` / `1.20`), `0` micro-moves (`|pan_x|<0.015` & `|Δzoom|<0.02` outside hold), `0` reversed `pull-back`, `0` `freezedetect (d=1.5s)`, `|pan_x| ≤ 0.028` away from closer edge (`0` `LINT-CAM-CONT`), same-file group continuity (`linear`, matching `focal`), grade shifts per space/time, source-lit `flicker`, and softened particles (`blur_px ≥ 6`, `strength ≤ 0.55`, restrained `count`) |
 
 ## 6. Text and subtitles (TX)
 | ID | Check | Pass |

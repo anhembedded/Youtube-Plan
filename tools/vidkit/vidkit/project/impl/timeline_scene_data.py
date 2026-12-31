@@ -59,6 +59,10 @@ def scene_data(spec: EditTimeline, compiled: CompiledEdit, sizes: Mapping[str, t
     [{'name': 'SC-A'}]
     """
     scenes = [dict(s) for s in compiled.scenes]
+    for k in range(1, len(scenes)):
+        if scenes[k].get("join") is None:
+            # Explicit 0 s join keeps omitted timeline transitions as hard cuts instead of falling back to pack.join (D-251 OPT-B).
+            scenes[k]["join"] = {"fx": "FX-11", "seconds": 0.0}
     levels = _sounds(scenes, compiled, timeline_dir)
     data: dict = {"version": 1, "pictures": {p.id: relative_to(images, p.file, timeline_dir) for p in spec.pictures},
                   "clips": {cid: relative_to(images, f, timeline_dir) for cid, f in spec.clips_table}, "scenes": scenes}

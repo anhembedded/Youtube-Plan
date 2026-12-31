@@ -49,6 +49,11 @@
 - **Kết quả đo thực tế:** [Kết quả ba lệnh; cảnh nào có cảnh báo và cách xử lý]
 - **Trạng thái:** 🟢 Đạt
 
+### Chuyển động camera, chiều sâu & phối nhịp chuyển cảnh (`MO-6` / `MO-14`, truyện minh họa)
+- **Quy chuẩn bắt buộc theo `ACTIVE_PRODUCTION_PROFILE`:** Trần zoom (`1.14` / `1.04` / `1.06` / `1.20`), `0` micro-move/`pull-back` ngược/`freezedetect (d=1.5s)`/`LINT-CAM-CONT`, gom nhóm cùng file PNG chia dải zoom 1 chiều, **hard cut thật 1 frame xác minh bằng MAD** (không bị `pack.join` biến thành dissolve) & `dissolve 0.35s ≤ 85%`, đổi `grade` theo từng không gian/thời gian, `flicker` nguồn thật, hạt mềm `blur_px ≥ 6`, `Hero 2.5D` `3 fps` không halo
+- **Kết quả đo thực tế:** [Thống kê move, `freezedetect`, `LINT-CAM-CONT`, % `hard cut` (MAD) / `dissolve` / `fade-black`, `grade`/`flicker`/`blur_px`, kết quả `D/M/E` theo từng đoạn không gian]
+- **Trạng thái:** [Chờ kiểm tra]
+
 ### Bản đồ tự hiểu khi tắt tiếng (`RULE-08-MAP-CHECK`)
 - **Quy chuẩn bắt buộc theo `ACTIVE_PRODUCTION_PROFILE`:** Bản đồ làm rõ ý định khi tắt tiếng, nhãn và nguồn đọc được, kiểm chuyển động nếu được duyệt
 - **Kết quả đo thực tế:** [Dẫn các shot bản đồ `Sxx` đã kiểm trên contact sheet]
@@ -72,7 +77,7 @@
 - **Trạng thái:** 🟢 Đạt
 
 ### Đỉnh âm lượng thực (`AU-2` True Peak)
-- **Quy chuẩn bắt buộc:** **`≤ -1 dBTP`**
+- **Quy chuẩn bắt buộc:** **`≤ -1 dBTP`** *(đặt WAV limiter **`true_peak_db = -1.8`** để dự phòng AAC overshoot)*
 - **Kết quả đo thực tế (`AU-1..AU-5`):** `[Ví dụ: -1.4 dBTP]`
 - **Trạng thái:** 🟢 Đạt
 

@@ -68,7 +68,7 @@ def cached_mix(mixer, cues: Sequence[SoundCue], seconds: float, out_wav: Path,
     rate = getattr(mixer, "_rate", 48000)
     version = getattr(mixer, "version", "1")
     key = audio_mix_key(cues, seconds, loudness, backend=backend, mixer_version=version, rate=rate)
-    if out_wav.is_file() and out_wav.stat().st_size > 0 and sidecar.is_file():
+    if getattr(mixer, "_export_stems_dir", None) is None and out_wav.is_file() and out_wav.stat().st_size > 0 and sidecar.is_file():
         try:
             stored = sidecar.read_text(encoding="utf-8").strip()
         except (OSError, UnicodeDecodeError):

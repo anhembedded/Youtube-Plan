@@ -15,7 +15,7 @@ from PIL import Image, ImageChops, ImageEnhance
 from vidkit.core import Canvas, Crop, Ctx, ImagePatch, ImageSampler, Picture, PictureReference, Span, VidkitError
 from vidkit.scene import Layer, LayerKind
 
-from .cinematic_camera import ZOOM_CAPS, camera_ease, clamp_with_note, validate_easing, zoom_cap, zoom_range
+from .cinematic_camera import camera_ease, clamp_with_note, validate_easing, zoom_cap, zoom_range
 from .cinematic_depth import REFERENCE_HEIGHT, as_depth_plate, composite_depth
 from .cinematic_options import validate_camera_options, validate_light_options, validate_particle_options
 from .cinematic_particles import default_particle_options, legacy_foreground_sprite, particle_frame, particle_tile, practical_light, repeat_particle_tile
@@ -69,8 +69,8 @@ def _lut_for(flicker_factor: float, grade: str = "amber-teal") -> tuple[int, ...
 class CinematicFullbleed(Layer):
     """A full-frame still with restrained camera, living light and grade.
 
-    >>> CinematicFullbleed.zoom_range("memory-pull", 1.13, 1.05)
-    (1.06, 1.05)
+    >>> CinematicFullbleed.zoom_range("memory-pull", 1.18, 1.05)
+    (1.14, 1.05)
     """
 
     kind = LayerKind.IMAGE

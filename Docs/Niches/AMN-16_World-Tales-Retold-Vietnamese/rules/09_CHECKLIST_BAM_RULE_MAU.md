@@ -78,8 +78,9 @@
 | [ ] | QC đối chiếu từng dòng checklist này, pass/fail từng cổng | | |
 | [ ] | QC từ nhạy cảm + NO-HUMOR ZONE + hình đâm/máu/dao | | |
 | [ ] | Quét toàn video: neo khớp, inset đúng dòng, nối, timing, chồng chữ | | |
-| [ ] | QC bộ hình theo rule 12: ý đồ từng shot, nhịp cỡ cảnh/góc máy, callback thị giác, màu/ánh sáng theo beat, dọc né UI | | |
-| [ ] | Loudness ~−14 LUFS, true peak ≤−1 dBTP, decode-scan, khung đầu/giữa/cao trào/cuối/credits | | |
+| [ ] | QC bộ hình theo rule 12 & 15: ý đồ từng shot, nhịp cỡ cảnh/góc máy, callback thị giác, màu/ánh sáng theo beat, dọc né UI | | |
+| [ ] | QC chuyển động, chiều sâu & nhịp dựng (`2026-12-31`): trần zoom (`1.14 / 1.04 / 1.06 / 1.20`), `0` micro-move/`pull-back` ngược/`freezedetect`/`LINT-CAM-CONT`, gom nhóm cùng file PNG, **hard cut thật 1 frame (MAD)** & `dissolve 0.35s ≤ 85%`, đổi `grade` theo không gian, `flicker` nguồn thật, hạt mềm `blur_px ≥ 6`, `Hero 2.5D` `3 fps` không halo | | |
+| [ ] | QC `DM&E` `stem-v2` & âm thanh: đo 3 stem `D/M/E` **theo từng đoạn không gian** (`VIDKIT_EXPORT_STEMS`, Pocket EQ, worldized LPF sau cửa kín, đủ Foley `06b`, `0` silence), loudness ~−14 LUFS, WAV limiter `−1.8 dBTP` (AAC đầu ra ≤−1.0 dBTP), decode-scan, khung đầu/giữa/cao trào/cuối/credits | | |
 | [ ] | Ghi rõ phần chưa kiểm được (tai người, bản ngữ JA...) | | |
 
 **Kết luận cổng 5:** [ ] ĐẠT / [ ] DỪNG, lý do: — QC chưa đạt = KHÔNG giao, KHÔNG đăng.

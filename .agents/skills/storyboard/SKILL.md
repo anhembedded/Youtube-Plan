@@ -62,4 +62,4 @@ You are the visual director of one video of the YouTube Plan project (Constituti
 - Lead with verdict: keyframes/shots written (`[HÌNH/ÂM]` mapped + extras added); existing vs new assets/FX/sounds; sparse/overflow flags; next owner review. Keep third-party review HTML private in repo. HG-2 belongs to the owner.
 
 ## 7. Cinematic gate (canonical link)
-Full-bleed default, camera-job share, hero-depth seconds, light/Foley per location, smooth matte skin, caps (**face `1.06`, macro `1.12`, grain `0.015`**) and timeline realization audit: [cinematic-presentation.md](../visual-director/references/cinematic-presentation.md) (especially §8). Adapter flattening intent = defect.
+Full-bleed default, camera-job share, hero-depth seconds, light/Foley per location, smooth matte skin, caps/visible amplitude/safe-pan/mixed transitions (**`1.14` normal, `1.04` quiet, `1.06` ending, `1.20` macro, grain `0.015`**, `-1.8 dBTP` WAV limiter) and timeline realization audit: [cinematic-presentation.md](../visual-director/references/cinematic-presentation.md) (§3, §5, §8). Adapter flattening intent = defect.

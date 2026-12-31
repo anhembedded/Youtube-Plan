@@ -285,7 +285,9 @@ Thêm `--background-fill blur-fill`, `--background-fill opencv-inpaint` hoặc `
 
 ### Backend mix audio nhanh (`EPIC-059`)
 
-- Mặc định (`VIDKIT_MIXER=auto`), `vidkit` chọn `StemAccumulatorMixer` khi có `numpy`: giải mã từng cue song song, cộng vào 3 stem thô `.f32` theo chunk `300 s` (`~345 MB` RAM đệm tối đa), rồi chỉ gọi FFmpeg **một lần cuối** trên tối đa 3 file stem cho `sidechaincompress` + chuẩn hóa `ebur128` (`peak=none`) + gain tuyến tính tĩnh + `alimiter` oversample `4×` (`latency=true`, fallback `loudnorm` khi gần im lặng).
+- Mặc định (`VIDKIT_MIXER=auto`), `vidkit` chọn `StemAccumulatorMixer` (`stem-v2`) khi có `numpy`: giải mã từng cue song song, cộng vào 3 stem thô `.f32` theo chunk `300 s` (`~345 MB` RAM đệm tối đa), rồi chỉ gọi FFmpeg **một lần cuối** trên tối đa 3 file stem cho **DM&E Pocket EQ** (`-3.0 dB @ 2.2 kHz` trên `M`, `-1.5 dB @ 2.4 kHz` trên `E` chỉ khi có `voice`, tắt qua `VIDKIT_POCKET_EQ=0`) + `sidechaincompress` + chuẩn hóa `ebur128` (`peak=none`) + gain tuyến tính tĩnh + `alimiter` oversample `4×` (`latency=true`, fallback `loudnorm` khi gần im lặng).
+- Đặt `VIDKIT_EXPORT_STEMS=<thư mục>` để xuất 3 stem pre-loudnorm `D_dialogue.wav`, `M_music_ducked.wav`, `E_effects.wav` cùng độ dài video (khi bật biến này, `cached_mix` tự bỏ qua cache hit để luôn ghi đủ stem).
 - Đặt `VIDKIT_MIXER=ffmpeg` để ép dùng `FfmpegSoundMixer` truyền thống (hoặc tự fallback khi thiếu `numpy`).
-- Cache mix (`*_mix.wav.sha256`) tính thêm `(backend, mixer_version, rate)` để đổi backend không bị dùng nhầm cache cũ.
+- Cache mix (`*_mix.wav.sha256`) tính thêm `(backend, mixer_version, rate)` (`stem-v2` vs `stem-v2-noeq`) để đổi backend hoặc Pocket EQ không bị dùng nhầm cache cũ.
+- Với `timeline.json`, bỏ trống `transition` luôn là **hard cut thật 1 frame (`Join(0)`)** nhờ `timeline_scene_data.py` xuất `{"fx": "FX-11", "seconds": 0.0}` — không còn fallback ngầm về `pack.join`.
 - `LINT-VOICE-TAIL` (cảnh báo khi `video-build` / `--lint-only`): quét `50 ms` cuối của từng file `.wav` voice gốc; báo warning kèm ID/tên file/timestamp nếu RMS `> 0.02` (nghi ngờ file TTS bị cắt cụt giữa chữ).

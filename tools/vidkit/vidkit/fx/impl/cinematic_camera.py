@@ -8,9 +8,9 @@ from vidkit.core import VidkitError
 __all__ = ["ZOOM_CAPS", "camera_ease", "clamp_with_note", "validate_easing", "zoom_cap", "zoom_range"]
 
 ZOOM_CAPS = (
-    ("establishing-push", 1.06), ("profile-drift", 1.06), ("pan", 1.06),
-    ("memory-pull", 1.06), ("pull-back", 1.06), ("quiet-hold", 1.04),
-    ("ending-hold", 1.05), ("macro-push", 1.12),
+    ("establishing-push", 1.14), ("profile-drift", 1.14), ("pan", 1.14),
+    ("memory-pull", 1.14), ("pull-back", 1.14), ("quiet-hold", 1.04),
+    ("ending-hold", 1.06), ("macro-push", 1.20),
 )
 
 
@@ -18,7 +18,7 @@ def zoom_cap(move: str) -> float:
     """The highest zoom a camera move may use in the cinematic layer.
 
     >>> zoom_cap("profile-drift"), zoom_cap("macro-push"), zoom_cap("unknown")
-    (1.06, 1.12, 1.06)
+    (1.14, 1.2, 1.06)
     """
     return dict(ZOOM_CAPS).get(move, 1.06)
 
@@ -26,8 +26,8 @@ def zoom_cap(move: str) -> float:
 def zoom_range(move: str, zoom_from: float, zoom_to: float) -> tuple[float, float]:
     """Clamp ``(zoom_from, zoom_to)`` to ``[1.0, zoom_cap(move)]``.
 
-    >>> zoom_range("memory-pull", 1.13, 1.05)
-    (1.06, 1.05)
+    >>> zoom_range("memory-pull", 1.18, 1.05)
+    (1.14, 1.05)
     """
     cap = zoom_cap(move)
     return (max(1.0, min(cap, float(zoom_from))), max(1.0, min(cap, float(zoom_to))))

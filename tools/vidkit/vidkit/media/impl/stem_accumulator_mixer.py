@@ -21,7 +21,9 @@ from .ffmpeg_sound_mixer import FfmpegSoundMixer
 
 __all__ = ["MIXER_VERSION", "StemAccumulatorMixer"]
 
-MIXER_VERSION = "stem-v1"
+MIXER_VERSION = "stem-v2"
+POCKET_EQ_BGM = "equalizer=f=2200:t=q:w=1.2:g=-3.0"
+POCKET_EQ_SFX = "equalizer=f=2400:t=q:w=1.4:g=-1.5"
 ProgressCallback = Callable[[float, float, str], None]
 
 
@@ -48,20 +50,28 @@ def _stem_cache_key(cues: Sequence[SoundCue], seconds: float, rate: int) -> str:
 class StemAccumulatorMixer(SoundMixer):
     """Sums cues into 3 headerless raw ``.f32`` stems in fixed 300 s chunks, then runs one FFmpeg final pass.
 
+    When ``pocket_eq=True`` and a ``voice`` stem is present (including during ``mix_ducked_background()``),
+    gentle vocal-pocket EQ notches are carved on ``bgm`` and ``other``. When ``export_stems_dir`` is set,
+    pre-loudnorm ``D_dialogue.wav``, ``M_music_ducked.wav``, and ``E_effects.wav`` stems are written alongside
+    the mix.
+
     >>> StemAccumulatorMixer.__name__
     'StemAccumulatorMixer'
     """
 
     def __init__(self, ffmpeg: str = "ffmpeg", rate: int = 48000, *,
                  decoder: CueDecoder | None = None, chunk_seconds: float = 300.0,
-                 max_workers: int | None = None, stem_cache_dir: Path | None = None) -> None:
+                 max_workers: int | None = None, stem_cache_dir: Path | None = None,
+                 pocket_eq: bool = True, export_stems_dir: Path | None = None) -> None:
         self.executable = ffmpeg
-        self.version = MIXER_VERSION
+        self._pocket_eq = bool(pocket_eq)
+        self.version = MIXER_VERSION if self._pocket_eq else f"{MIXER_VERSION}-noeq"
         self._rate = rate
         self._decoder = decoder or StandardCueDecoder(ffmpeg)
         self._chunk_seconds = max(10.0, float(chunk_seconds))
         self._workers = max_workers or min(8, os.cpu_count() or 4)
         self._stem_cache_dir = Path(stem_cache_dir) if stem_cache_dir is not None else None
+        self._export_stems_dir = Path(export_stems_dir) if export_stems_dir is not None else None
         self._ffmpeg_mixer = FfmpegSoundMixer(ffmpeg, rate)
 
     def _partition(self, cues: Sequence[SoundCue]) -> dict[str, list[SoundCue]]:
@@ -137,6 +147,61 @@ class StemAccumulatorMixer(SoundMixer):
                 paths[name] = target
         return paths
 
+    @staticmethod
+    def _tap(label: str, key: str, export_map: dict[str, Path], tag: str,
+             parts: list[str], mix_labels: list[str]) -> None:
+        if key in export_map:
+            parts.append(f"{label}asplit=2[{tag}_m][{tag}_out]")
+            mix_labels.append(f"[{tag}_m]")
+        else:
+            mix_labels.append(label)
+
+    def _dme_filter_chain(self, idx_map: dict[str, int], include_voice: bool,
+                          export_map: dict[str, Path]) -> tuple[list[str], list[str]]:
+        parts: list[str] = []
+        mix_labels = ["[0:a]"]
+        has_voice = "voice" in idx_map
+        use_eq = self._pocket_eq and has_voice
+        if has_voice and "bgm" in idx_map:
+            vi, bi = idx_map["voice"], idx_map["bgm"]
+            if include_voice and "D" in export_map:
+                parts.append(f"[{vi}:a]asplit=3[vc][vs][d_out]")
+                mix_labels.append("[vc]")
+            elif include_voice:
+                parts.append(f"[{vi}:a]asplit=2[vc][vs]")
+                mix_labels.append("[vc]")
+            else:
+                parts.append(f"[{vi}:a]anull[vs]")
+            bgm_src = f"[{bi}:a]{POCKET_EQ_BGM}[bp];[bp]" if use_eq else f"[{bi}:a]"
+            parts.append(f"{bgm_src}[vs]sidechaincompress=threshold=0.03:ratio=3:attack=25:release=400:makeup=1:detection=rms[bd]")
+            self._tap("[bd]", "M", export_map, "m", parts, mix_labels)
+        else:
+            if has_voice and include_voice:
+                self._tap(f"[{idx_map['voice']}:a]", "D", export_map, "d", parts, mix_labels)
+            elif has_voice:
+                parts.append(f"[{idx_map['voice']}:a]anullsink")
+            if "bgm" in idx_map:
+                self._tap(f"[{idx_map['bgm']}:a]", "M", export_map, "m", parts, mix_labels)
+        if "other" in idx_map:
+            ol = f"[{idx_map['other']}:a]"
+            if use_eq:
+                parts.append(f"{ol}{POCKET_EQ_SFX}[ep]")
+                ol = "[ep]"
+            self._tap(ol, "E", export_map, "e", parts, mix_labels)
+        return parts, mix_labels
+
+    def _export_targets(self, stems: dict[str, Path], include_voice: bool) -> dict[str, Path]:
+        if self._export_stems_dir is None:
+            return {}
+        targets: dict[str, Path] = {}
+        if include_voice and "voice" in stems:
+            targets["D"] = self._export_stems_dir / "D_dialogue.wav"
+        if "bgm" in stems:
+            targets["M"] = self._export_stems_dir / "M_music_ducked.wav"
+        if "other" in stems:
+            targets["E"] = self._export_stems_dir / "E_effects.wav"
+        return targets
+
     def _final_command(self, exe: str, stems: dict[str, Path], seconds: float, out: Path,
                        include_voice: bool, codec: str) -> list[str]:
         cmd = [exe, "-y", "-loglevel", "error", "-f", "lavfi", "-t", f"{seconds:.6f}",
@@ -145,34 +210,21 @@ class StemAccumulatorMixer(SoundMixer):
         for i, (name, path) in enumerate(stems.items(), 1):
             cmd += ["-f", "f32le", "-ar", str(self._rate), "-ac", "2", "-i", path.as_posix()]
             idx_map[name] = i
-        parts, mix_labels = [], ["[0:a]"]
-        duck = "voice" in idx_map and "bgm" in idx_map
-        if duck:
-            vi, bi = idx_map["voice"], idx_map["bgm"]
-            if include_voice:
-                parts.append(f"[{vi}:a]asplit=2[vc][vs]")
-                mix_labels.append("[vc]")
-            else:
-                parts.append(f"[{vi}:a]anull[vs]")
-            parts.append(f"[{bi}:a][vs]sidechaincompress=threshold=0.03:ratio=3:attack=25:release=400:makeup=1:detection=rms[bd]")
-            mix_labels.append("[bd]")
-        else:
-            if "voice" in idx_map:
-                if include_voice:
-                    mix_labels.append(f"[{idx_map['voice']}:a]")
-                else:
-                    parts.append(f"[{idx_map['voice']}:a]anullsink")
-            if "bgm" in idx_map:
-                mix_labels.append(f"[{idx_map['bgm']}:a]")
-        if "other" in idx_map:
-            mix_labels.append(f"[{idx_map['other']}:a]")
+        export_map = self._export_targets(stems, include_voice)
+        parts, mix_labels = self._dme_filter_chain(idx_map, include_voice, export_map)
         parts.append(f"{''.join(mix_labels)}amix=inputs={len(mix_labels)}:normalize=0:duration=first[m]")
-        return cmd + ["-filter_complex", ";".join(parts), "-map", "[m]",
-                      "-t", f"{seconds:.6f}", "-c:a", codec, out.as_posix()]
+        tail = ["-map", "[m]", "-t", f"{seconds:.6f}", "-c:a", codec, out.as_posix()]
+        for key, spath in export_map.items():
+            tag = key.lower()
+            parts.append(f"[{tag}_out]apad=whole_dur={seconds:.6f}[{tag}_pad]")
+            tail += ["-map", f"[{tag}_pad]", "-t", f"{seconds:.6f}", "-c:a", "pcm_s16le", spath.as_posix()]
+        return cmd + ["-filter_complex", ";".join(parts)] + tail
 
     def _run_final(self, exe: str, stems: dict[str, Path], seconds: float, out_p: Path,
                    loudness: Loudness | None, include_voice: bool,
                    on_progress: ProgressCallback | None, on_warn: Callable[[str], None] | None) -> Path:
+        if self._export_stems_dir is not None:
+            self._export_stems_dir.mkdir(parents=True, exist_ok=True)
         if loudness is None:
             cmd = self._final_command(exe, stems, seconds, out_p, include_voice, "pcm_s16le")
             run = run_ffmpeg_with_progress(cmd, seconds, on_progress) if on_progress else subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
