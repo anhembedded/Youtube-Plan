@@ -1230,9 +1230,9 @@
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 8 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Ô tô Tân trên đường Lạng Sơn, bà Hội áo dài nâu ngủ gật cạnh Huyền áo dài lụa xanh ngọc ôm eo tóc uốn sóng son đỏ, Tân vét trắng lái xe; picnic đồi cỏ Tam Thanh khăn trải cỏ, đồ hộp, chai rượu đỏ, bà Hội nằm nghiêng ngủ dưới gốc cây | AMB: động cơ ô tô trên đường Lạng Sơn, gió rừng lùa qua cửa xe, chim rừng gọi xa, suối xa, gió đồi cỏ | FOLEY: bánh xe nghiến sỏi, tóc và tà áo bay trong gió, bà Hội ngáy khẽ theo nhịp xe, ly rượu chạm nhau, vải khăn picnic lay trong gió, giày cao gót bước trên cỏ mềm]
 
 - **T211.902 · NGƯỜI DẪN · [Chuyển cảnh văn học] · nghỉ 0,85 s**
-  > Sáng hôm sau, ngoài cổng nhà Kim, động cơ ô tô nổ máy. Tiếng máy rung lên, rồi con đường Lạng Sơn mở ra trước mặt, gió rừng đã ở đâu đó rất gần.
+  > Sáng hôm sau, ngoài cổng nhà Kim, sương còn đọng trên mui xe; động cơ vừa nổ máy, bánh xe đã lăn khỏi phố.
 - **T212 · NGƯỜI DẪN · [Đường Lạng Sơn] · nghỉ 0,65 s**
-  > Sáng hôm sau, chiếc xe đưa ba người rời Hà Nội. Hướng về phía Lạng Sơn. Phố phường dần lùi lại phía sau.
+  > Chiếc xe đưa ba người rời Hà Nội, hướng về phía Lạng Sơn. Phố phường dần lùi lại phía sau.
 - **T212.01 · NGƯỜI DẪN · [Đường Lạng Sơn] · nghỉ 0,65 s**
   > Nhường chỗ cho những triền núi xanh nối nhau đến tận chân trời. Con đường quanh co uốn lượn giữa núi rừng. Lúc ẩn dưới bóng cây.
 - **T212.02 · NGƯỜI DẪN · [Đường Lạng Sơn] · nghỉ 0,65 s**
@@ -1372,7 +1372,7 @@
 - **T219.01.03 · NGƯỜI DẪN · [Lời hứa khéo léo] · nghỉ 0,75 s**
   > Đôi khi chỉ một lời hứa có vẻ chắc chắn cũng đủ khiến người ta tự thuyết phục mình.
 - **T219.02 · NGƯỜI DẪN · [Lời bình] · nghỉ 0,75 s**
-  > Nói cho công bằng, Huyền sai. Ngoại tình vẫn là ngoại tình. Chẳng có nỗi niềm nào biến điều sai thành đúng.
+  > Nói cho công bằng. Ngoại tình vẫn là ngoại tình. Chẳng có nỗi niềm nào biến điều sai thành đúng.
 - **T219.02.01 · NGƯỜI DẪN · [Lời bình] · nghỉ 0,75 s**
   > Nhưng muốn hiểu vì sao cô đi đến bước đường này. Cũng phải nhìn lại cuộc hôn nhân của cô. Kim cho vợ tiền bạc, danh phận và những cuộc vui.
 - **T219.02.02 · NGƯỜI DẪN · [Lời bình] · nghỉ 0,75 s**
@@ -1522,7 +1522,7 @@
 - **T242.04 · NGƯỜI DẪN · [Ba bốn tháng xó bếp] · nghỉ 0,75 s**
   > Không một lời sai bảo. Chính sách khinh bỉ bằng im lặng ấy tàn nhẫn bằng vạn sự chửi rủa. Có khi một câu mắng còn dễ chịu hơn sự im lặng kéo dài ngày này sang ngày khác.
 - **T242.01 · NGƯỜI DẪN · [Về thăm nhà] · nghỉ 0,75 s**
-  > Một hôm về thăm nhà, cả nhà lãnh đạm hẳn với Huyền. Thầy cô lườm một cái, xo vai thất vọng. Me cô cũng không thèm hỏi một lời.
+  > Một hôm về thăm nhà, cả nhà lãnh đạm hẳn với Huyền. Thầy cô lườm một cái, xo vai thất vọng. Mẹ cô cũng không thèm hỏi một lời.
 - **T242.01.01 · NGƯỜI DẪN · [Về thăm nhà] · nghỉ 0,75 s**
   > Chị cô gọi xuống bếp, khẽ hỏi hai vợ chồng ăn ở ra sao. Huyền đáp bừa rằng mình chẳng hề làm gì cả. Nước mắt lập tức cải chính lời nói ấy.
 - **T242.01.02 · NGƯỜI DẪN · [Về thăm nhà] · nghỉ 0,75 s**
