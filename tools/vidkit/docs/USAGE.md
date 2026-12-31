@@ -288,3 +288,4 @@ Thêm `--background-fill blur-fill`, `--background-fill opencv-inpaint` hoặc `
 - Mặc định (`VIDKIT_MIXER=auto`), `vidkit` chọn `StemAccumulatorMixer` khi có `numpy`: giải mã từng cue song song, cộng vào 3 stem thô `.f32` theo chunk `300 s` (`~345 MB` RAM đệm tối đa), rồi chỉ gọi FFmpeg **một lần cuối** trên tối đa 3 file stem cho `sidechaincompress` + chuẩn hóa `ebur128` (`peak=none`) + gain tuyến tính tĩnh + `alimiter` oversample `4×` (`latency=true`, fallback `loudnorm` khi gần im lặng).
 - Đặt `VIDKIT_MIXER=ffmpeg` để ép dùng `FfmpegSoundMixer` truyền thống (hoặc tự fallback khi thiếu `numpy`).
 - Cache mix (`*_mix.wav.sha256`) tính thêm `(backend, mixer_version, rate)` để đổi backend không bị dùng nhầm cache cũ.
+- `LINT-VOICE-TAIL` (cảnh báo khi `video-build` / `--lint-only`): quét `50 ms` cuối của từng file `.wav` voice gốc; báo warning kèm ID/tên file/timestamp nếu RMS `> 0.02` (nghi ngờ file TTS bị cắt cụt giữa chữ).
