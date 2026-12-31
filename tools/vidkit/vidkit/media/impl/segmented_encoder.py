@@ -34,7 +34,7 @@ def aligned_segment_frames(segment_seconds: float, fps: int, keyframe_seconds: f
 
 def _concat_command(exe: str, list_file: Path, composition: Composition, audio: Path | None,
                     subtitle: SubtitleTrack | None, profile: EncodeProfile, out: Path) -> list[str]:
-    cmd = [exe, "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", list_file.as_posix()]
+    cmd = [exe, "-y", "-loglevel", "warning", "-f", "concat", "-safe", "0", "-i", list_file.as_posix()]
     maps = ["-map", "0:v:0"]
     files = [f for f in (audio, subtitle.path if subtitle else None) if f is not None]
     for f in files:

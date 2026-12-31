@@ -44,7 +44,7 @@ class FfmpegCommandBuilder(CommandBuilder):
         return ["-c:v", "libx264", *common, "-sc_threshold", "0", "-crf", str(profile.crf), *limits, "-preset", profile.preset]
 
     def build(self, executable: str, composition: Composition, audio: PurePath | None, out: PurePath, profile: EncodeProfile) -> list[str]:
-        cmd = [executable, "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{composition.width}x{composition.height}",
+        cmd = [executable, "-y", "-loglevel", "warning", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{composition.width}x{composition.height}",
                "-r", str(composition.fps), "-i", "-"]
         cmd += self._extra_inputs(audio)
         cmd += ["-vf", self._filters(), "-colorspace", "bt709", "-color_primaries", "bt709",
