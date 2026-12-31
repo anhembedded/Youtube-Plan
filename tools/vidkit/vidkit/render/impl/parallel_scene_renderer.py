@@ -1,6 +1,7 @@
 """Rendering frames on several processes at once (VK-32): possible because a frame is a pure function of its time (VK-01)."""
 from __future__ import annotations
 
+import dataclasses
 import multiprocessing
 import pickle
 from collections import deque
@@ -8,7 +9,7 @@ from collections.abc import Iterator, Sequence
 from concurrent.futures import Future, ProcessPoolExecutor
 from concurrent.futures.process import BrokenProcessPool
 
-from vidkit.core import Ctx, VidkitError
+from vidkit.core import Ctx, NullReporter, VidkitError
 from vidkit.scene import Scene
 
 from ..contracts.picture_sharer import PictureSharer
@@ -101,9 +102,10 @@ class ParallelSceneRenderer(FrameSceneRenderer):
         pending: deque[tuple[Future, int, int]] = deque()
         self._clear_caches(scene)
         reporter = getattr(ctx, "reporter", None)
+        worker_ctx = dataclasses.replace(ctx, reporter=NullReporter()) if reporter is not None else ctx
         with self._sharer.sharing(reporter):
-            self._sendable(scene, ctx)
-            with ProcessPoolExecutor(self._workers, mp_context=multiprocessing.get_context("spawn"), initializer=_start, initargs=(scene, ctx)) as pool:
+            self._sendable(scene, worker_ctx)
+            with ProcessPoolExecutor(self._workers, mp_context=multiprocessing.get_context("spawn"), initializer=_start, initargs=(scene, worker_ctx)) as pool:
                 try:
                     for first, count in self._chunks(ranges):
                         pending.append((pool.submit(_chunk, first, count), first, count))

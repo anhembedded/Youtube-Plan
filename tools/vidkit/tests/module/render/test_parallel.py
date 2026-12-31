@@ -32,8 +32,10 @@ class TestParallel(unittest.TestCase):
     def test_parallel_render_reports_progress_like_the_sequential_one(self):
         """VK-32: the progress and time-per-frame lines come from the parent process in both renderers."""
         ctx = make_ctx()
+        ticks = []
+        ctx.reporter.progress = lambda label, done, total=None, detail="": ticks.append((label, done, total))
         ParallelSceneRenderer(FakeStopwatch(), workers=2, chunk=4, report_every=5).render(scene(), ctx, RecordingEncoder(), None, Path(tempfile.gettempdir()) / "x.bin")
-        self.assertTrue(any("5/20 frames" in m for m in ctx.reporter.infos))
+        self.assertIn(("SC-P", 5, 20), ticks)
         self.assertTrue(any("ms per frame" in m for m in ctx.reporter.infos))
 
     def test_a_scene_that_cannot_be_pickled_is_a_render_error_with_a_fix(self):
@@ -142,3 +144,14 @@ class TestWorkerFailures(unittest.TestCase):
             render(ParallelSceneRenderer(FakeStopwatch(), workers=2, chunk=4), scene((DieLayer((0.0, 2.0)),), frames=20))
         self.assertIn("worker process died", str(cm.exception))
         self.assertIn("fewer workers", str(cm.exception))
+
+    def test_parallel_render_accepts_unpicklable_console_reporter(self):
+        """Regression: ConsoleReporter holds TextIOWrapper handles; workers receive picklable NullReporter instead."""
+        import dataclasses
+        import io
+        from vidkit.project import ConsoleReporter
+        ctx = dataclasses.replace(make_ctx(), reporter=ConsoleReporter(stream=io.StringIO(), err_stream=io.StringIO()))
+        enc = RecordingEncoder()
+        with tempfile.TemporaryDirectory() as tmp:
+            ParallelSceneRenderer(FakeStopwatch(), workers=2, chunk=3).render(scene(frames=6), ctx, enc, None, Path(tmp) / "cr.bin")
+        self.assertEqual(len(enc.frames), 6)
