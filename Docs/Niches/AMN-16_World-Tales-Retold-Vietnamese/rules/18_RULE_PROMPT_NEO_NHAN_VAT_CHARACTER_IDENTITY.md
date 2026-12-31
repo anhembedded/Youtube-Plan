@@ -1,5 +1,7 @@
 # 18 — Rule prompt neo nhân vật Character Identity Fixed Reference Chart
 
+> **Cập nhật 31/12/2026 (rule 20):** prompt neo hiện hành là `20_RULE_PROMPT_NEO_CHARACTER_CHOT.md` — bố cục đúng hình character Chí Phèo bổ sung owner duyệt (bảng 11 dòng, bảng màu 6 ô, 3 toàn thân + 4 mặt/đầu, 9 cận cảnh, ma trận 3×3 trạng thái kịch bản, 4 dáng/cử chỉ, 4 đạo cụ). File này giữ prompt identity gốc làm nền; xung đột bố cục/nội dung ô thì rule 20 thắng.
+>
 > **Cập nhật 31/12/2026 (rule 19):** khóa mắt người tự nhiên — tròng nâu sẫm, lòng trắng trắng tự nhiên, KHÔNG đỏ/hồng/vằn máu/phát sáng ở mọi panel/biểu cảm kể cả say dữ/chửi/giận; biểu cảm dữ chỉ bằng mày/miệng/hàm/tư thế/tay, không bằng màu mắt. Cấm vẽ nhân vật thành quỷ/quái vật. Prompt neo cải thiện đầy đủ ở `19_RULE_PROMPT_KICH_BAN_VA_NEO_CAI_THIEN.md`; xung đột thì rule 19 thắng. Một shot mắt đỏ = QC FAIL, tạo lại nguyên bức.
 >
 
