@@ -1,5 +1,8 @@
 # 18 — Rule prompt neo nhân vật Character Identity Fixed Reference Chart
 
+> **Cập nhật 31/12/2026 (rule 19):** khóa mắt người tự nhiên — tròng nâu sẫm, lòng trắng trắng tự nhiên, KHÔNG đỏ/hồng/vằn máu/phát sáng ở mọi panel/biểu cảm kể cả say dữ/chửi/giận; biểu cảm dữ chỉ bằng mày/miệng/hàm/tư thế/tay, không bằng màu mắt. Cấm vẽ nhân vật thành quỷ/quái vật. Prompt neo cải thiện đầy đủ ở `19_RULE_PROMPT_KICH_BAN_VA_NEO_CAI_THIEN.md`; xung đột thì rule 19 thắng. Một shot mắt đỏ = QC FAIL, tạo lại nguyên bức.
+>
+
 > Owner chốt 31/12/2026; bổ sung vật phẩm kèm theo từng nhân vật 31/12/2026. Prompt chuẩn để tạo bảng neo nhận diện nhân vật từ ảnh gốc, khóa cứng cùng một nhân vật ở mọi góc/biểu cảm, không trôi mặt thành nhiều người giống nhau.
 >
 > Liên quan bắt buộc: `10_RULE_NHAN_GAN_NHAN_VAT_VAT_PHAM.md` — bảng nhận diện đầy đủ trên hình (giới tính/tuổi/xưng hô/giọng, chiều cao tương đối, màu da/tóc, dấu đặc trưng không đổi, trang phục theo trạng thái, biểu cảm kịch bản dùng, dáng đi/cử chỉ, quan hệ nhân vật, cấm đổi), vật phẩm đặc trưng vẽ riêng, nhãn pill sát vùng/dưới chân, không đường kẻ/mũi tên/đè mặt, tránh giống người thật ngoài đời, bám rule repo về bản quyền/điều khoản cộng đồng.
