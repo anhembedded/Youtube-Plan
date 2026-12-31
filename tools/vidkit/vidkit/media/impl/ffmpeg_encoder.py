@@ -44,6 +44,14 @@ class FfmpegEncoder(Encoder):
         except OSError:
             pass                                    # the pipe is already broken; the caller reports the real error
 
+    def _abort(self, proc: subprocess.Popen, reader: threading.Thread, out: Path) -> None:
+        proc.kill()
+        self._close(proc.stdin)
+        proc.wait()
+        reader.join(timeout=1.0)
+        self._close(proc.stderr)
+        Path(out).unlink(missing_ok=True)       # no half-written video is left behind
+
     def encode(self, frames: Iterator[bytes], composition: Composition, audio: Path | None, out: Path) -> None:
         proc = subprocess.Popen(self._command(composition, audio, Path(out)), stdin=subprocess.PIPE, stderr=subprocess.PIPE)
         err_chunks: list[bytes] = []
@@ -52,25 +60,16 @@ class FfmpegEncoder(Encoder):
         written, cut = 0, False
         try:
             for raw in frames:
-                proc.stdin.write(raw)
+                try:
+                    proc.stdin.write(raw)
+                except OSError as exc:
+                    if isinstance(exc, BrokenPipeError) or exc.errno in (errno.EPIPE, errno.EINVAL):
+                        cut = True              # ffmpeg stopped reading; the exit code and stderr say why
+                        break
+                    raise
                 written += 1
-        except (BrokenPipeError, OSError) as exc:
-            if not isinstance(exc, BrokenPipeError) and exc.errno not in (errno.EPIPE, errno.EINVAL):
-                proc.kill()
-                self._close(proc.stdin)
-                proc.wait()
-                reader.join(timeout=1.0)
-                self._close(proc.stderr)
-                Path(out).unlink(missing_ok=True)
-                raise
-            cut = True                              # ffmpeg stopped reading; the exit code and stderr say why
         except BaseException:
-            proc.kill()
-            self._close(proc.stdin)
-            proc.wait()
-            reader.join(timeout=1.0)
-            self._close(proc.stderr)
-            Path(out).unlink(missing_ok=True)       # no half-written video is left behind
+            self._abort(proc, reader, Path(out))
             raise
         self._close(proc.stdin)
         reader.join()

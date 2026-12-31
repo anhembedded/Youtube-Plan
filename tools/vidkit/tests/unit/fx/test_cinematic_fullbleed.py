@@ -86,7 +86,7 @@ class TestContinuousCamera(unittest.TestCase):
         self.assertLess(start.top, end.top)
 
     def test_location_grades_are_known_and_unknown_grade_is_rejected(self):
-        for grade in (*GRADES, "none"):
+        for grade in (*(k for k, _ in GRADES), "none"):
             item = CinematicFullbleed(FakePicture(), (0.0, 4.0), "", FakeSampler(), grade=grade)
             self.assertIn(f"grade={grade}", item.detail)
         from vidkit.core import VidkitError

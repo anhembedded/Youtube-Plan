@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import itertools
+import json
 import shutil
 import subprocess
 from collections.abc import Iterator
@@ -64,9 +65,23 @@ class SegmentedFfmpegEncoder(Encoder):
         self._video_builder = FfmpegCommandBuilder(codec=codec, subtitle=None, zones=self._zones)
         self._segment_dir = Path(segment_dir) if segment_dir is not None else None
 
+    def _prepare_work_dir(self, work: Path, composition: Composition, seg_frames: int) -> None:
+        """Keep resumable segments only when the encoding manifest matches; wipe stale ones otherwise."""
+        manifest_p = work / "manifest.json"
+        spec = {
+            "width": composition.width, "height": composition.height, "fps": composition.fps,
+            "frames": composition.frames, "seg_frames": seg_frames, "codec": self._codec,
+            "profile": repr(self._profile), "zones": [list(z) for z in self._zones],
+        }
+        payload = json.dumps(spec, sort_keys=True)
+        if work.exists() and (not manifest_p.is_file() or manifest_p.read_text(encoding="utf-8") != payload):
+            shutil.rmtree(work, ignore_errors=True)
+        work.mkdir(parents=True, exist_ok=True)
+        manifest_p.write_text(payload, encoding="utf-8")
+
     def _encode_segments(self, frames: Iterator[bytes], composition: Composition,
                          seg_frames: int, work: Path) -> list[Path]:
-        work.mkdir(parents=True, exist_ok=True)
+        self._prepare_work_dir(work, composition, seg_frames)
         seg_paths: list[Path] = []
         idx = 0
         it = iter(frames)

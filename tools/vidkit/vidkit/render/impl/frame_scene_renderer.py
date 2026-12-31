@@ -61,8 +61,7 @@ class FrameSceneRenderer(SceneRenderer, RangeFrameSource):
         release = getattr(scene, "release_before", None)
         for done, raw in enumerate(self._raw(scene, ctx), 1):
             yield raw
-            if release is not None and done % self._every == 0:
-                release(done)
+            if release is not None and done % self._every == 0 and release(done):
                 gc.collect()
             if first is None:
                 first = self._watch.seconds()

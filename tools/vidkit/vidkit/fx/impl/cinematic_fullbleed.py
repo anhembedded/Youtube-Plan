@@ -123,6 +123,7 @@ class CinematicFullbleed(Layer):
         self._legacy_particles = bool(legacy_particles)
         self._particle_index = particle_index
         self._foreground, self._flicker, self._grade = foreground, bool(flicker), grade
+        self._grade_params = _grade_map().get(grade)
         self._grain = clamp_with_note("grain", grain, 0.0, MAX_GRAIN, self._clamp_warnings)
         self._grain_tile = grain_tile(self._grain, 906) if self._grain > 0 else None
         raw_vig = 0.16 if vignette == "soft" else float(vignette)
@@ -239,7 +240,7 @@ class CinematicFullbleed(Layer):
         factor = 1.0 + 0.008 * math.sin(t * 7.3) * math.sin(t * 2.9 + 1.7) if self._flicker else 1.0
         if self._grade != "none":
             frame = frame.point(list(_lut_for(factor, self._grade)))
-            _lift, _slope, _hi, _shadow, saturation, brightness = _grade_map()[self._grade]
+            _lift, _slope, _hi, _shadow, saturation, brightness = self._grade_params
             if saturation != 1.0:
                 frame = ImageEnhance.Color(frame).enhance(saturation)
             if brightness != 1.0:

@@ -29,6 +29,7 @@ class SequentialScene(Scene):
     def __init__(self, name: str, composition: Composition, scenes: Sequence[Scene], slots: Sequence[Slot], joins: Sequence[Join], easing: Easing | None) -> None:
         self._name, self._composition = name, composition
         self._scenes, self._slots, self._joins, self._easing = tuple(scenes), tuple(slots), tuple(joins), easing
+        self._released_up_to = 0
         self._validate()
 
     def _fail(self, message: str, fix: str) -> SceneError:
@@ -118,16 +119,22 @@ class SequentialScene(Scene):
         """Clears transient render caches across all child scenes (PRB-5, EPIC-016F)."""
         for sc in self._scenes:
             sc.clear_cache()
+        self._released_up_to = 0
 
     def release_before(self, frame_index: int) -> int:
-        """Clear caches of child scenes that can no longer affect ``frame_index`` or later frames.
+        """Clear caches of newly finished child scenes (monotonic cursor avoids thrashing active sampler cache).
 
-        Returns the number of scenes released (keeps the outgoing join scene alive until the join ends).
+        Returns the number of scenes newly released (keeps the outgoing join scene alive until the join ends).
         """
         released = 0
-        for j, slot in enumerate(self._slots):
+        while self._released_up_to < len(self._slots):
+            j = self._released_up_to
+            slot = self._slots[j]
             join_tail = self._joins[j].frames if j < len(self._joins) else 0
             if slot.start + slot.frames + join_tail <= frame_index:
                 self._scenes[j].clear_cache()
+                self._released_up_to += 1
                 released += 1
+            else:
+                break
         return released
