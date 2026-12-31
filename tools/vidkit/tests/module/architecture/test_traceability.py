@@ -182,6 +182,8 @@ KNOWN_DEFECTS = {
     "camera and comic sine phase reset across split beats and clamp warnings were silent (incident 2026-12-30, RF-01/RF-05/RF-23)": ("test_regression_continuous_shot_span_offset_and_comic_phase", None),
     "MaskSubjectRule and LookDriftRule swapped Finding positional args causing AttributeError (incident 2026-12-30, RF-21)": ("test_regression_mask_and_look_drift_finding_arg_order", None),
     "omitted transition silently inserted default pack dissolve instead of hard cut (incident 2026-12-30, RF-17)": ("test_regression_omitted_transition_is_hard_cut", None),
+    "_depth_layers pinned resolved RGBA plates outside BoundedPictureCache and ImageStore copied RGBA causing MemoryError on large timelines (incident 2026-12-31)": ("test_regression_depth_plates_stay_lazy_and_avoid_rgba_copy", None),
+    "_try_decode_wav_fast ignored chunk window [f0, f1] and decoded entire 57-minute WAV per chunk causing MemoryError (incident 2026-12-31)": ("test_regression_cue_decoder_windowed_wav_read", None),
 }
 
 

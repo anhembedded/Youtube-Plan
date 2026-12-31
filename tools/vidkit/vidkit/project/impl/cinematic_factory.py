@@ -13,7 +13,7 @@ import math
 
 from PIL import ImageFilter
 
-from vidkit.core import Picture, Span, VidkitError
+from vidkit.core import Picture, PictureReference, Span, VidkitError
 from vidkit.fx import CinematicFullbleed, CinematicTypography, depth_plate_spec
 from vidkit.scene import Layer
 
@@ -75,6 +75,26 @@ def _depth_params(item, role, scope):
     return parallax, blur, opacity, blend, scale_from, scale_to, anchor, p_from, p_to
 
 
+class _BlurredPicture(PictureReference):
+    """Lazy Gaussian-blurred depth plate so build_scene() does not pin decoded RGBA bitmaps."""
+
+    def __init__(self, source: Picture | PictureReference, radius: float) -> None:
+        self._source, self._radius = source, radius
+
+    @property
+    def size(self) -> tuple[int, int]:
+        return self._source.size
+
+    def with_backdrop(self, colour) -> PictureReference:
+        target = self._source.with_backdrop(colour) if hasattr(self._source, "with_backdrop") else self._source
+        return _BlurredPicture(target, self._radius)
+
+    def resolve(self) -> Picture:
+        resolved = self._source.resolve() if hasattr(self._source, "resolve") else self._source
+        blurred = resolved.image.convert("RGBa").filter(ImageFilter.GaussianBlur(self._radius)).convert("RGBA")
+        return Picture(blurred, resolved.backdrop, path=resolved.path)
+
+
 def _depth_layers(extra, picture, scope):
     raw = extra.get("depth_stack")
     if raw is None:
@@ -93,17 +113,18 @@ def _depth_layers(extra, picture, scope):
         if role not in ("background", "subject", "foreground"):
             raise VidkitError(f"invalid depth role {role!r}", scene=scope.name)
         roles.append(role)
-        plate = lookup(scope.pictures, item["picture"], "picture", scope)
-        if plate.size != picture.size:
+        raw_plate = lookup(scope.pictures, item["picture"], "picture", scope)
+        if raw_plate.size != picture.size:
             raise VidkitError("depth layer size must match master", scene=scope.name)
-        resolved = plate.resolve() if hasattr(plate, "resolve") else plate
-        if index and resolved.image.mode != "RGBA":
-            raise VidkitError("depth subject and foreground need RGBA", scene=scope.name,
-                              fix="export the layer as an RGBA PNG")
+        if index:
+            resolved = raw_plate.resolve() if hasattr(raw_plate, "resolve") else raw_plate
+            if resolved.image.mode != "RGBA":
+                raise VidkitError("depth subject and foreground need RGBA", scene=scope.name,
+                                  fix="export the layer as an RGBA PNG")
         parallax, blur, opacity, blend, s_from, s_to, anchor, p_from, p_to = _depth_params(item, role, scope)
         # VK-DEPTH-08: blur_px is specified in 720p reference units and scaled to plate height.
-        eff_blur = blur * (resolved.image.size[1] / 720.0)
-        plate = Picture(resolved.image.convert("RGBa").filter(ImageFilter.GaussianBlur(eff_blur)).convert("RGBA"), resolved.backdrop) if eff_blur else resolved
+        eff_blur = blur * (raw_plate.size[1] / 720.0)
+        plate = _BlurredPicture(raw_plate, eff_blur) if eff_blur else raw_plate
         layers.append(depth_plate_spec(plate, parallax, opacity, blend, s_from, s_to, anchor, p_from, p_to))
     _validate_role_order(roles, scope)
     _validate_background(layers[0], scope)
@@ -115,8 +136,10 @@ def _validate_background(layer, scope):
     if opacity != 1 or blend != "normal":
         raise VidkitError("depth background must be opaque and normal blend", scene=scope.name,
                           fix="use an opaque filled background plate")
-    resolved_bg = background.resolve() if hasattr(background, "resolve") else background
-    if resolved_bg.image.convert("RGBA").getchannel("A").getextrema() != (255, 255):
+    source = background._source if isinstance(background, _BlurredPicture) else background
+    resolved_bg = source.resolve() if hasattr(source, "resolve") else source
+    bg_img = resolved_bg.image if resolved_bg.image.mode == "RGBA" else resolved_bg.image.convert("RGBA")
+    if bg_img.getchannel("A").getextrema() != (255, 255):
         raise VidkitError("depth background has transparent pixels", scene=scope.name,
                           fix="supply an opaque filled background plate")
 

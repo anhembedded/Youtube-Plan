@@ -14,51 +14,96 @@ from ..models.errors import MediaError, ToolNotFound
 __all__ = ["StandardCueDecoder"]
 
 
-def _apply_fades_and_gain(arr, cue: SoundCue, rate: int):
+def _apply_fades_and_gain(arr, cue: SoundCue, rate: int, *, offset: int = 0, total_frames: int | None = None):
     import numpy as np
+    out_len = len(arr) if total_frames is None else total_frames
+    w0, w1 = offset, offset + len(arr)
     if cue.fade_in > 0 and len(arr) > 0:
-        n = min(len(arr), round(cue.fade_in * rate))
-        if n > 0:
-            arr[:n] *= np.linspace(0.0, 1.0, n, dtype=np.float32)[:, None]
+        n_in = min(out_len, round(cue.fade_in * rate))
+        if n_in > 0 and w0 < n_in:
+            hi_in = min(w1, n_in)
+            ramp = (np.zeros(hi_in - w0, dtype=np.float32) if n_in == 1
+                    else np.arange(w0, hi_in, dtype=np.float32) / float(n_in - 1))
+            arr[:hi_in - w0] *= ramp[:, None]
     if cue.fade_out > 0 and len(arr) > 0:
-        n = min(len(arr), round(cue.fade_out * rate))
-        if n > 0:
-            arr[-n:] *= np.linspace(1.0, 0.0, n, dtype=np.float32)[:, None]
+        n_out = min(out_len, round(cue.fade_out * rate))
+        fo_start = out_len - n_out
+        if n_out > 0 and w1 > fo_start:
+            lo_out = max(w0, fo_start)
+            ramp = (np.ones(w1 - lo_out, dtype=np.float32) if n_out == 1
+                    else 1.0 - np.arange(lo_out - fo_start, w1 - fo_start, dtype=np.float32) / float(n_out - 1))
+            arr[lo_out - w0:w1 - w0] *= ramp[:, None]
     if cue.gain_db != 0.0:
         arr *= float(10.0 ** (cue.gain_db / 20.0))
     return arr
 
 
-def _try_decode_wav_fast(cue: SoundCue, rate: int):
+def _read_wav_loop(wf, start_f: int, span_len: int, ch: int, w0: int, count: int) -> bytes:
+    chunks, pos, rem, frame_bytes = [], w0 % span_len, count, 2 * ch
+    while rem > 0:
+        take = min(rem, span_len - pos)
+        wf.setpos(start_f + pos)
+        data = wf.readframes(take)
+        got = len(data) // frame_bytes
+        if got <= 0:
+            break
+        chunks.append(data[:got * frame_bytes])
+        rem -= got
+        pos = (pos + got) % span_len
+    return b"".join(chunks)
+
+
+def _read_wav_slice(path: Path, cue: SoundCue, rate: int, window: tuple[int, int] | None):
+    with wave.open(str(path), "rb") as wf:
+        if wf.getframerate() != rate or wf.getsampwidth() != 2 or wf.getnchannels() not in (1, 2):
+            return None
+        total, ch = wf.getnframes(), wf.getnchannels()
+        start_f = max(0, min(round(cue.clip[0] * rate) if cue.clip else 0, total))
+        end_f = min(total, round(cue.clip[1] * rate)) if cue.clip else total
+        span_len = max(0, end_f - start_f)
+        if cue.loop and cue.seconds is not None:
+            out_len = round(cue.seconds * rate)
+        elif cue.seconds is not None:
+            out_len = min(span_len, round(cue.seconds * rate))
+        else:
+            out_len = span_len
+        if window is not None:
+            w0, w1 = max(0, window[0]), min(out_len, window[1])
+            if w1 <= w0 or span_len == 0:
+                return b"", ch, 0, out_len
+            if cue.loop:
+                return _read_wav_loop(wf, start_f, span_len, ch, w0, w1 - w0), ch, w0, out_len
+            wf.setpos(start_f + w0)
+            return wf.readframes(w1 - w0), ch, w0, out_len
+        wf.setpos(start_f)
+        return wf.readframes(span_len if cue.loop else out_len), ch, 0, out_len
+
+
+def _try_decode_wav_fast(cue: SoundCue, rate: int, window: tuple[int, int] | None = None):
     import numpy as np
-    if cue.path.suffix.lower() != ".wav" or cue.speed != 1.0:
+    if cue.path.suffix.lower() != ".wav" or cue.speed != 1.0 or (cue.loop and cue.seconds is None):
         return None
     try:
-        with wave.open(str(cue.path), "rb") as wf:
-            if wf.getframerate() != rate or wf.getsampwidth() != 2 or wf.getnchannels() not in (1, 2):
-                return None
-            total = wf.getnframes()
-            ch = wf.getnchannels()
-            start_f = round(cue.clip[0] * rate) if cue.clip else 0
-            end_f = min(total, round(cue.clip[1] * rate)) if cue.clip else total
-            start_f = max(0, min(start_f, total))
-            wf.setpos(start_f)
-            raw = wf.readframes(max(0, end_f - start_f))
+        loaded = _read_wav_slice(cue.path, cue, rate, window)
     except (wave.Error, OSError, EOFError):
         return None
+    if loaded is None:
+        return None
+    raw, ch, w0, out_len = loaded
+    frame_bytes = 2 * ch
+    raw = raw[:(len(raw) // frame_bytes) * frame_bytes]
+    if not raw:
+        return np.zeros((0, 2), dtype=np.float32)
     arr = np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32768.0
-    if ch == 1:
-        # Match FFmpeg swresample equal-power mono->stereo upmix (-3.01 dB, 1/sqrt(2)).
-        arr = np.column_stack((arr, arr)) * np.float32(2.0 ** -0.5)
-    else:
-        arr = arr.reshape(-1, 2)
+    arr = (np.column_stack((arr, arr)) * np.float32(2.0 ** -0.5)) if ch == 1 else arr.reshape(-1, 2)
+    if window is not None:
+        return _apply_fades_and_gain(arr, cue, rate, offset=w0, total_frames=out_len)
     if cue.loop and cue.seconds is not None and len(arr) > 0:
         target = round(cue.seconds * rate)
-        reps = (target + len(arr) - 1) // len(arr)
-        arr = np.tile(arr, (reps, 1))[:target]
+        arr = np.tile(arr, ((target + len(arr) - 1) // len(arr), 1))[:target]
     elif cue.seconds is not None:
         arr = arr[:round(cue.seconds * rate)]
-    return _apply_fades_and_gain(arr.copy(), cue, rate)
+    return _apply_fades_and_gain(arr, cue, rate)
 
 
 def _cue_filter(cue: SoundCue, rate: int) -> str:
@@ -132,16 +177,13 @@ class StandardCueDecoder(CueDecoder):
         base = (cue.clip[1] - cue.clip[0]) if cue.clip else self._probe_raw(cue.path)
         return max(0.0, base / cue.speed)
 
-    def decode(self, cue: SoundCue, rate: int):
+    def _run_ffmpeg_decode(self, cue: SoundCue, rate: int, af: str):
         import numpy as np
-        fast = _try_decode_wav_fast(cue, rate)
-        if fast is not None:
-            return fast
         exe = shutil.which(self._ffmpeg)
         if exe is None:
             raise ToolNotFound("ffmpeg was not found on PATH", fix="install ffmpeg")
         cmd = [exe, "-v", "error", "-i", cue.path.as_posix(),
-               "-af", _cue_filter(cue, rate), "-f", "f32le", "-ac", "2", "-ar", str(rate), "pipe:1"]
+               "-af", af, "-f", "f32le", "-ac", "2", "-ar", str(rate), "pipe:1"]
         r = subprocess.run(cmd, capture_output=True)
         if r.returncode != 0:
             err = r.stderr.decode("utf-8", errors="replace").strip()
@@ -149,3 +191,20 @@ class StandardCueDecoder(CueDecoder):
         if not r.stdout:
             return np.zeros((0, 2), dtype=np.float32)
         return np.frombuffer(r.stdout, dtype=np.float32).reshape(-1, 2).copy()
+
+    def decode_window(self, cue: SoundCue, rate: int, offset_frame: int, end_frame: int):
+        import numpy as np
+        lo, hi = max(0, offset_frame), end_frame
+        if hi <= lo:
+            return np.zeros((0, 2), dtype=np.float32)
+        fast = _try_decode_wav_fast(cue, rate, window=(lo, hi))
+        if fast is not None:
+            return fast
+        af = f"{_cue_filter(cue, rate)},atrim=start_sample={lo}:end_sample={hi},asetpts=PTS-STARTPTS"
+        return self._run_ffmpeg_decode(cue, rate, af)
+
+    def decode(self, cue: SoundCue, rate: int):
+        fast = _try_decode_wav_fast(cue, rate)
+        if fast is not None:
+            return fast
+        return self._run_ffmpeg_decode(cue, rate, _cue_filter(cue, rate))

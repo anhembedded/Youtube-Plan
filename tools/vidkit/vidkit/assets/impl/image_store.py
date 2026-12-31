@@ -47,7 +47,12 @@ class ImageStore(ImageSource):
         path = self._checked(path)
         try:
             with Image.open(path) as im:
-                img = im.convert("RGBA")
+                if im.mode == "RGBA":
+                    # Pillow's convert("RGBA") copies even when already RGBA, doubling peak RAM.
+                    im.load()
+                    img = im
+                else:
+                    img = im.convert("RGBA")
         except (OSError, ValueError, Image.DecompressionBombError) as e:
             raise self._unreadable(path, e) from e
         w, h = img.size

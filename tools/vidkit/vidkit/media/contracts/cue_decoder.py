@@ -23,3 +23,12 @@ class CueDecoder(ABC):
     @abstractmethod
     def decode(self, cue: SoundCue, rate: int) -> Any:
         """Return a 2D ``float32`` numpy array ``(frames, 2)`` at ``rate`` with fades and gain applied."""
+
+    def decode_window(self, cue: SoundCue, rate: int, offset_frame: int, end_frame: int) -> Any:
+        """Return frames ``[offset_frame, end_frame)`` of the cue output at ``rate`` with fades and gain."""
+        arr = self.decode(cue, rate)
+        if len(arr) == 0:
+            return arr
+        lo = max(0, offset_frame)
+        hi = min(len(arr), end_frame)
+        return arr[lo:hi] if hi > lo else arr[:0]

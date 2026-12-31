@@ -136,3 +136,36 @@ class TestEpic056(unittest.TestCase):
             add_depth_prep_arguments(p)
             self.assertEqual(run_video_depth_prep(p.parse_args([str(mp), "--out", str(root / "o1")])), 1)
             self.assertEqual(run_video_depth_prep(p.parse_args([str(mp), "--mask", "k.png", "--auto-mask", "--out", str(root / "o2")])), 1)
+
+    def test_regression_depth_plates_stay_lazy_and_avoid_rgba_copy(self):
+        """Incident 2026-12-31: _depth_layers pinned resolved RGBA plates outside BoundedPictureCache and ImageStore copied RGBA."""
+        from vidkit.assets.impl.image_store import ImageStore
+        from vidkit.core import PictureReference
+
+        class LazyRef(PictureReference):
+            def __init__(self, pic: Picture):
+                self._pic, self.resolves = pic, 0
+            @property
+            def size(self) -> tuple[int, int]: return self._pic.size
+            def with_backdrop(self, colour): return LazyRef(self._pic.with_backdrop(colour))
+            def resolve(self) -> Picture:
+                self.resolves += 1
+                return self._pic
+
+        size = (32, 32)
+        refs = {k: LazyRef(Picture(Image.new("RGBA", size, c), (0, 0, 0), path=f"{k}.png"))
+                for k, c in (("master", (10, 20, 30, 255)), ("bg", (20, 30, 40, 255)), ("sub", (200, 100, 50, 128)))}
+        spec = {"fx": "cinematic-fullbleed", "picture": "master",
+                "depth_stack": [{"picture": "bg", "role": "background", "blur_px": 2},
+                                {"picture": "sub", "role": "subject"}]}
+        bg_plate, sub_plate = CinematicFullbleedFactory().make(spec, replace(scope(), pictures=refs))._depth
+        self.assertIsInstance(bg_plate.picture, PictureReference)
+        self.assertIs(sub_plate.picture, refs["sub"])
+        self.assertEqual(refs["bg"].resolves, 1)
+        self.assertEqual(bg_plate.picture.with_backdrop((1, 2, 3)).resolve().path, "bg.png")
+
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp) / "rgba.png"
+            Image.new("RGBA", (16, 16), (11, 22, 33, 144)).save(p)
+            loaded = ImageStore().load(p)
+            self.assertEqual((loaded.image.mode, loaded.image.getpixel((0, 0))), ("RGBA", (11, 22, 33, 144)))

@@ -136,3 +136,70 @@ class TestStemAccumulatorMixer(unittest.TestCase):
             StemAccumulatorMixer(pocket_eq=False, export_stems_dir=stems_nv_flat).mix(cues[1:], 2.0, root / "nvf.wav")
             self.assertAlmostEqual(rms_db(_read_pcm(stems_novoice / "M_music_ducked.wav"), _read_pcm(stems_nv_flat / "M_music_ducked.wav")), 0.0, places=3)
             self.assertAlmostEqual(rms_db(_read_pcm(stems_novoice / "E_effects.wav"), _read_pcm(stems_nv_flat / "E_effects.wav")), 0.0, places=3)
+
+    def test_regression_cue_decoder_windowed_wav_read(self):
+        """Incident 2026-12-31: _try_decode_wav_fast ignored chunk window and decoded full 57-min WAV each chunk."""
+        from vidkit.media.impl.cue_decoder import StandardCueDecoder
+        with tempfile.TemporaryDirectory() as tmp:
+            wav_p = _write_tone(Path(tmp) / "long.wav", 4.0, 440.0, 0.4)
+            cue = SoundCue(wav_p, 0.0, -3.0, seconds=3.0, clip=(0.5, 3.5), fade_in=0.4, fade_out=0.6, kind="voice")
+            dec = StandardCueDecoder()
+            full = dec.decode(cue, RATE)
+            chunks = [dec.decode_window(cue, RATE, f0, f0 + RATE // 2) for f0 in range(0, len(full), RATE // 2)]
+            self.assertTrue(all(len(c) <= RATE // 2 for c in chunks))
+            self.assertTrue(np.allclose(np.vstack(chunks), full, atol=1e-6))
+
+    def test_windowed_decode_edge_cases_and_memory_bound(self):
+        import tracemalloc
+        from vidkit.media.impl.cue_decoder import StandardCueDecoder
+        dec = StandardCueDecoder()
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            mono_p = root / "mono.wav"
+            with wave.open(str(mono_p), "wb") as wf:
+                wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(RATE)
+                wf.writeframes((np.sin(np.linspace(0, 800, RATE, dtype=np.float32)) * 12000).astype(np.int16).tobytes())
+            # Mono windowed decode + touching fades + out-of-bounds window
+            m_cue = SoundCue(mono_p, 0.0, 0.0, seconds=1.0, fade_in=0.5, fade_out=0.5, kind="voice")
+            m_full = dec.decode(m_cue, RATE)
+            m_parts = [dec.decode_window(m_cue, RATE, 0, RATE // 3), dec.decode_window(m_cue, RATE, RATE // 3, RATE * 2)]
+            self.assertTrue(np.allclose(np.vstack(m_parts), m_full, atol=1e-6))
+            self.assertEqual(len(dec.decode_window(m_cue, RATE, RATE * 2, RATE * 3)), 0)
+            # 1-frame fade
+            f1 = SoundCue(mono_p, 0.0, 0.0, seconds=0.2, fade_in=1.0 / RATE, fade_out=1.0 / RATE, kind="sfx")
+            self.assertTrue(np.allclose(dec.decode_window(f1, RATE, 0, RATE), dec.decode(f1, RATE), atol=1e-6))
+            # Truncated odd-byte WAV
+            bad_p = root / "trunc.wav"
+            bad_p.write_bytes(mono_p.read_bytes()[:-1])
+            self.assertEqual(len(dec.decode_window(SoundCue(bad_p, 0.0, 0.0, kind="sfx"), RATE, 0, RATE)), RATE - 1)
+
+            # Looping WAV modulo parity + bounded tracemalloc peak for a 600 s loop
+            loop_p = _write_tone(root / "loop.wav", 2.0, 330.0, 0.3)
+            small_loop = SoundCue(loop_p, 0.0, -3.0, seconds=5.0, clip=(0.25, 1.75), fade_in=0.5, fade_out=0.5, loop=True, kind="bgm")
+            l_full = dec.decode(small_loop, RATE)
+            l_parts = [dec.decode_window(small_loop, RATE, i, i + RATE) for i in range(0, len(l_full), RATE)]
+            self.assertTrue(np.allclose(np.vstack(l_parts), l_full, atol=1e-6))
+            huge_loop = SoundCue(loop_p, 0.0, 0.0, seconds=600.0, loop=True, kind="bgm")
+            tracemalloc.start()
+            try:
+                w_arr = dec.decode_window(huge_loop, RATE, 300 * RATE, 302 * RATE)
+                _, peak = tracemalloc.get_traced_memory()
+            finally:
+                tracemalloc.stop()
+            self.assertEqual(len(w_arr), 2 * RATE)
+            self.assertLess(peak, 20 * 1024 * 1024)
+
+    def test_windowed_ffmpeg_fallback_parity_and_defaults(self):
+        from vidkit.media.impl.cue_decoder import StandardCueDecoder
+        mixer = StemAccumulatorMixer()
+        self.assertEqual(mixer._chunk_seconds, 30.0)
+        self.assertLessEqual(mixer._workers, 4)
+        with tempfile.TemporaryDirectory() as tmp:
+            p = _write_tone(Path(tmp) / "sp.wav", 2.0, 440.0, 0.3)
+            cue = SoundCue(p, 0.0, 0.0, seconds=1.2, speed=1.25, kind="sfx")
+            dec = StandardCueDecoder()
+            full = dec.decode(cue, RATE)
+            w0, w1 = RATE // 4, (RATE * 3) // 4
+            win = dec.decode_window(cue, RATE, w0, w1)
+            self.assertEqual(len(win), w1 - w0)
+            self.assertTrue(np.allclose(win, full[w0:w1], atol=1e-5))

@@ -48,7 +48,7 @@ def _stem_cache_key(cues: Sequence[SoundCue], seconds: float, rate: int) -> str:
 
 
 class StemAccumulatorMixer(SoundMixer):
-    """Sums cues into 3 headerless raw ``.f32`` stems in fixed 300 s chunks, then runs one FFmpeg final pass.
+    """Sums cues into 3 headerless raw ``.f32`` stems in fixed 30 s chunks, then runs one FFmpeg final pass.
 
     When ``pocket_eq=True`` and a ``voice`` stem is present (including during ``mix_ducked_background()``),
     gentle vocal-pocket EQ notches are carved on ``bgm`` and ``other``. When ``export_stems_dir`` is set,
@@ -60,7 +60,7 @@ class StemAccumulatorMixer(SoundMixer):
     """
 
     def __init__(self, ffmpeg: str = "ffmpeg", rate: int = 48000, *,
-                 decoder: CueDecoder | None = None, chunk_seconds: float = 300.0,
+                 decoder: CueDecoder | None = None, chunk_seconds: float = 30.0,
                  max_workers: int | None = None, stem_cache_dir: Path | None = None,
                  pocket_eq: bool = True, export_stems_dir: Path | None = None) -> None:
         self.executable = ffmpeg
@@ -69,7 +69,7 @@ class StemAccumulatorMixer(SoundMixer):
         self._rate = rate
         self._decoder = decoder or StandardCueDecoder(ffmpeg)
         self._chunk_seconds = max(10.0, float(chunk_seconds))
-        self._workers = max_workers or min(8, os.cpu_count() or 4)
+        self._workers = max_workers or min(4, os.cpu_count() or 2)
         self._stem_cache_dir = Path(stem_cache_dir) if stem_cache_dir is not None else None
         self._export_stems_dir = Path(export_stems_dir) if export_stems_dir is not None else None
         self._ffmpeg_mixer = FfmpegSoundMixer(ffmpeg, rate)
@@ -106,17 +106,17 @@ class StemAccumulatorMixer(SoundMixer):
     def _accumulate_chunk(self, active: list[SoundCue], f0: int, f1: int, buf) -> None:
         if not active:
             return
+        def _load(cue: SoundCue):
+            cs = round(cue.start * self._rate)
+            off = max(0, f0 - cs)
+            return cs + off, self._decoder.decode_window(cue, self._rate, off, f1 - cs)
         with concurrent.futures.ThreadPoolExecutor(max_workers=min(self._workers, len(active))) as pool:
-            futs = {pool.submit(self._decoder.decode, c, self._rate): c for c in active}
-            for fut in concurrent.futures.as_completed(futs):
-                cue = futs[fut]
-                arr = fut.result()
+            for dst_start, arr in pool.map(_load, active):
                 if len(arr) == 0:
                     continue
-                cs = round(cue.start * self._rate)
-                lo, hi = max(f0, cs), min(f1, cs + len(arr))
-                if hi > lo:
-                    buf[lo - f0:hi - f0] += arr[lo - cs:hi - cs]
+                hi = min(f1, dst_start + len(arr))
+                if hi > dst_start:
+                    buf[dst_start - f0:hi - f0] += arr[:hi - dst_start]
 
     def _build_stems(self, cues: Sequence[SoundCue], seconds: float, work_dir: Path,
                      on_progress: ProgressCallback | None) -> dict[str, Path]:
