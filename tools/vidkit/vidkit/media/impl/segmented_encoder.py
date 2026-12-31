@@ -17,6 +17,7 @@ from ..models.profile import EncodeProfile
 from .ffmpeg_args import extra_media_inputs, ffmpeg_base_args, mux_output_args
 from .ffmpeg_command_builder import FfmpegCommandBuilder
 from .ffmpeg_encoder import FfmpegEncoder
+from .ffmpeg_progress import run_ffmpeg_with_progress
 
 __all__ = ["SegmentedFfmpegEncoder", "aligned_segment_frames"]
 
@@ -54,7 +55,7 @@ class SegmentedFfmpegEncoder(Encoder):
                  profile: EncodeProfile | None = None, builder: CommandBuilder | None = None,
                  codec: str = "libx264", subtitle: SubtitleTrack | None = None,
                  zones: tuple[tuple[int, int, int, int], ...] = (),
-                 segment_dir: Path | None = None) -> None:
+                 segment_dir: Path | None = None, reporter=None) -> None:
         self.executable = ffmpeg
         self._segment_seconds = segment_seconds
         self._profile = profile or EncodeProfile.sample()
@@ -64,6 +65,7 @@ class SegmentedFfmpegEncoder(Encoder):
         self._builder = builder or FfmpegCommandBuilder(codec=codec, subtitle=subtitle, zones=self._zones)
         self._video_builder = FfmpegCommandBuilder(codec=codec, subtitle=None, zones=self._zones)
         self._segment_dir = Path(segment_dir) if segment_dir is not None else None
+        self._reporter = reporter
 
     def _prepare_work_dir(self, work: Path, composition: Composition, seg_frames: int) -> None:
         """Keep resumable segments only when the encoding manifest matches; wipe stale ones otherwise."""
@@ -120,7 +122,12 @@ class SegmentedFfmpegEncoder(Encoder):
         lines = [f"file '{p.resolve().as_posix().replace(chr(39), chr(39) + chr(92) + chr(39) + chr(39))}'" for p in seg_paths]
         list_file.write_text("\n".join(lines) + "\n", encoding="utf-8")
         cmd = _concat_command(exe, list_file, composition, audio, self._subtitle, self._profile, out)
-        res = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
+        if self._reporter is not None:
+            self._reporter.info(f"concat & muxing {len(seg_paths)} segments ({composition.seconds:.1f} s) -> {out.name}")
+            on_prog = lambda d, t, info: self._reporter.progress("concat mux", d, t, info)
+            res = run_ffmpeg_with_progress(cmd, composition.seconds, on_prog)
+        else:
+            res = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
         if res.returncode != 0:
             out.unlink(missing_ok=True)
             raise MediaError("ffmpeg concat failed: " + res.stderr.strip(), file=str(out))

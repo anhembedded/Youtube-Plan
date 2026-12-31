@@ -39,14 +39,15 @@ def choose_codec(args: argparse.Namespace, chooser: EncoderChooser | None = None
 
 def encoder_for_allocation(allocation: Allocation, profile: EncodeProfile, codec: str,
                            subtitle: SubtitleTrack | None = None,
-                           zones: tuple[tuple[int, int, int, int], ...] = ()) -> FfmpegEncoder | SegmentedFfmpegEncoder:
+                           zones: tuple[tuple[int, int, int, int], ...] = (),
+                           reporter=None) -> FfmpegEncoder | SegmentedFfmpegEncoder:
     """Build the encoder dictated by a broker-issued ``Allocation`` (Pit of Success API, EPIC-061).
 
     >>> type(encoder_for_allocation(Allocation(1, 32 * 2**20, 15.0, False, "low", 300.0), EncodeProfile.sample(), "libx264")).__name__
     'SegmentedFfmpegEncoder'
     """
     if allocation.segment_seconds is not None:
-        return SegmentedFfmpegEncoder(allocation.segment_seconds, profile=profile, codec=codec, subtitle=subtitle, zones=zones)
+        return SegmentedFfmpegEncoder(allocation.segment_seconds, profile=profile, codec=codec, subtitle=subtitle, zones=zones, reporter=reporter)
     return FfmpegEncoder(profile=profile, builder=FfmpegCommandBuilder(codec, subtitle, zones))
 
 
@@ -66,4 +67,4 @@ def make_encoder(args: argparse.Namespace, profile: EncodeProfile, chooser: Enco
     if reporter is not None:
         seg = f"{alloc.segment_seconds:g}s" if alloc.segment_seconds is not None else "single"
         reporter.info(f"resource allocation [video_render]: workers={alloc.workers} cache={alloc.cache_bytes // (1024 * 1024)}MiB segment={seg} ({alloc.reason})")
-    return encoder_for_allocation(alloc, profile, codec, subtitle, zones)
+    return encoder_for_allocation(alloc, profile, codec, subtitle, zones, reporter=reporter)
