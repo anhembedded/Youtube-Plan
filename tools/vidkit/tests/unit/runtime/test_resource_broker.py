@@ -90,6 +90,16 @@ class TestResourceBrokerAndSegments(unittest.TestCase):
         self.assertGreater(live.total_ram_bytes, 0)
         self.assertGreaterEqual(live.cpu_cores, 1)
 
+    def test_make_encoder_selects_segmented_by_broker_profile(self):
+        import argparse
+        from vidkit.media import EncodeProfile, FfmpegEncoder
+        from vidkit.project.impl.encoder_choice import make_encoder
+        low = HostResourceBroker(_FakeProbe(HostCapacity("windows", 8, 8 * GIB, 700 * MIB)))
+        high = HostResourceBroker(_FakeProbe(HostCapacity("linux", 16, 32 * GIB, 20 * GIB)))
+        args = argparse.Namespace(encoder="cpu")
+        self.assertIsInstance(make_encoder(args, EncodeProfile.sample(), codec="libx264", broker=low), SegmentedFfmpegEncoder)
+        self.assertIsInstance(make_encoder(args, EncodeProfile.sample(), codec="libx264", broker=high), FfmpegEncoder)
+
     def test_segmented_encode_real_ffmpeg_concat_parity(self):
         self.assertEqual(aligned_segment_frames(2.5, 10, 2.0), 20)
         with tempfile.TemporaryDirectory() as tmp:
