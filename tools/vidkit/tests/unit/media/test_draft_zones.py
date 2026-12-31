@@ -17,7 +17,7 @@ def _filters(builder: FfmpegCommandBuilder) -> str:
 class TestZoneBoxes(unittest.TestCase):
     def test_vk182_no_zone_leaves_the_filter_as_it_was(self):
         """VK-182: with no zone the video filter is the channel's own, so a delivery is byte for byte as before."""
-        self.assertEqual(_filters(FfmpegCommandBuilder()), "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p")
+        self.assertEqual(_filters(FfmpegCommandBuilder()), "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709:range=tv")
 
     def test_vk182_each_zone_is_one_translucent_box_drawn_before_the_colour_conversion(self):
         """VK-182: every zone is a `drawbox` of red you can see through, ahead of `scale`."""

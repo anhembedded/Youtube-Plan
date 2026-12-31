@@ -54,6 +54,6 @@ class FfmpegCommandBuilder(CommandBuilder):
         return cmd + [out.as_posix()]
 
     def _filters(self) -> str:
-        """The video filters: a translucent red box over each zone, drawn on the frame as it comes (before the colour conversion), then the format of the channel (VK-182)."""
+        """The video filters: translucent zone boxes ahead of BT.709 conversion, yuv420p, and `setparams` metadata stamp (VK-182, F-04)."""
         boxes = [f"drawbox=x={x}:y={y}:w={w}:h={h}:color={ZONE_COLOUR}:t=fill," for x, y, w, h in self._zones]
-        return "".join(boxes) + "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p"
+        return "".join(boxes) + "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709:range=tv"

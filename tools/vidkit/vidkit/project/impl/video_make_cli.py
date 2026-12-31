@@ -9,7 +9,7 @@ from pathlib import Path
 from vidkit.assets import MarkdownAssetRegister
 from vidkit.audio import SrtReader, SrtWriter
 from vidkit.core import VidkitError
-from vidkit.media import FallbackProbe, FfmpegFrameGrabber, FfmpegInfoProbe, FfmpegMeter, FfmpegSoundMixer, FfprobeProbe
+from vidkit.media import FallbackProbe, FfmpegFrameGrabber, FfmpegInfoProbe, FfmpegMeter, FfprobeProbe
 from vidkit.render import MonotonicStopwatch
 
 from .scene_cache_wiring import positive_gb
@@ -31,6 +31,7 @@ from .render_adapters import (
     add_acceleration_argument, add_draft_fps_argument, add_draft_scale_argument, add_motion_arguments, add_safe_zone_argument, add_quality_argument, make_sampler, motion_settings, render_profile, scaled_project,
 )
 from .repo_root import find_repo_root
+from .sound_mixer_wiring import make_sound_mixer
 from .system_clock import SystemClock
 from .video_build_cli import StandardBuildCommand, load_pack, run_video_build
 from .video_review_cli import StandardVideoReviewer
@@ -321,7 +322,7 @@ def run_video_make(args: argparse.Namespace, workers: int | None = None, reporte
         pack_loader=pack_loader,
         checker_factory=checker_factory,
         manifest_factory=manifest_factory,
-        build_cmd=build_ov or StandardBuildCommand(project_loader, pack_loader, rep, renderer(actual_workers), probe, FfmpegSoundMixer(), SrtReader(), SrtWriter(), find_repo_root),
+        build_cmd=build_ov or StandardBuildCommand(project_loader, pack_loader, rep, renderer(actual_workers), probe, make_sound_mixer(reporter=rep), SrtReader(), SrtWriter(), find_repo_root),
         reviewer=reviewer,
         reporter=rep,
         repo_finder=find_repo_root,
