@@ -1,6 +1,7 @@
 """Encodes raw RGB frames into an H.264 video with ffmpeg, the way render_lib.encode does (rawvideo through a pipe)."""
 from __future__ import annotations
 
+import errno
 import shutil
 import subprocess
 import threading
@@ -53,8 +54,16 @@ class FfmpegEncoder(Encoder):
             for raw in frames:
                 proc.stdin.write(raw)
                 written += 1
-        except BrokenPipeError:
-            cut = True                              # ffmpeg stopped reading; the exit code and the frame count say why
+        except (BrokenPipeError, OSError) as exc:
+            if not isinstance(exc, BrokenPipeError) and exc.errno not in (errno.EPIPE, errno.EINVAL):
+                proc.kill()
+                self._close(proc.stdin)
+                proc.wait()
+                reader.join(timeout=1.0)
+                self._close(proc.stderr)
+                Path(out).unlink(missing_ok=True)
+                raise
+            cut = True                              # ffmpeg stopped reading; the exit code and stderr say why
         except BaseException:
             proc.kill()
             self._close(proc.stdin)

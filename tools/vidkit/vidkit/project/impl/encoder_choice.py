@@ -5,7 +5,8 @@ import argparse
 
 from vidkit.core import SubtitleTrack
 from vidkit.media import ENCODER_CHOICES, EncodeProfile, EncoderChooser, FfmpegCommandBuilder, FfmpegEncoder, ProbingEncoderChooser, SegmentedFfmpegEncoder
-from vidkit.runtime import Allocation, HostResourceBroker, ResourceBroker, WorkloadSpec
+from vidkit.runtime import Allocation, HostResourceBroker, ResourceBroker
+from .runtime import video_render_spec
 
 __all__ = ["add_encoder_argument", "choose_codec", "encoder_for_allocation", "make_encoder"]
 
@@ -61,7 +62,7 @@ def make_encoder(args: argparse.Namespace, profile: EncodeProfile, chooser: Enco
     'ffmpeg'
     """
     codec = codec or choose_codec(args, chooser, reporter)
-    alloc = (broker or HostResourceBroker()).allocate(WorkloadSpec("video_render", 120 * 2**20, 35 * 2**20, max_workers_cap=4))
+    alloc = (broker or HostResourceBroker()).allocate(video_render_spec())
     if reporter is not None:
         seg = f"{alloc.segment_seconds:g}s" if alloc.segment_seconds is not None else "single"
         reporter.info(f"resource allocation [video_render]: workers={alloc.workers} cache={alloc.cache_bytes // (1024 * 1024)}MiB segment={seg} ({alloc.reason})")

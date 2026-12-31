@@ -14,7 +14,11 @@ REFERENCE_HEIGHT = 720
 
 @dataclass(frozen=True)
 class DepthPlate:
-    """Single canonical depth-plate specification (replaces variable 4..9-tuples)."""
+    """Single canonical depth-plate specification (replaces variable 4..9-tuples).
+
+    >>> DepthPlate("p", 0.0, 12.0).parallax_px
+    12.0
+    """
 
     picture: Picture | PictureReference
     parallax_from: float

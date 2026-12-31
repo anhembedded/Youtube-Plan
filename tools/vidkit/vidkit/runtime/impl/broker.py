@@ -6,13 +6,10 @@ from collections.abc import Iterator
 from contextlib import contextmanager
 
 from ..contracts.resource_broker import AllocationPolicy, HostResourceProbe, ResourceBroker
-from ..models.resources import Allocation, HostCapacity, WorkloadSpec
+from ..models.resources import Allocation, GIB, HostCapacity, MIB, WorkloadSpec
 from .probes import DefaultHostProbe
 
 __all__ = ["HostResourceBroker", "StandardAllocationPolicy"]
-
-MIB = 1024 * 1024
-GIB = 1024 * MIB
 
 
 def _segment_seconds_for(total_ram: int, available_ram: int, emergency: bool) -> float | None:

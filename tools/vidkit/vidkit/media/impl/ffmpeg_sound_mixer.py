@@ -161,14 +161,16 @@ class FfmpegSoundMixer(SoundMixer):
         if r.returncode != 0:
             return None
         tail = r.stderr.split("Summary:")[-1] if "Summary:" in r.stderr else ""
-        m = re.search(r"I:\s*(-?\d+(?:\.\d+)?)\s*LUFS", tail)
-        if not m:
-            return None
-        try:
-            val = float(m.group(1))
-        except ValueError:
-            return None
-        if not math.isfinite(val) or val <= -69.5:
+        val: float | None = None
+        for line in tail.splitlines():
+            tokens = line.split()
+            if len(tokens) >= 3 and tokens[0] == "I:" and tokens[2] == "LUFS":
+                try:
+                    val = float(tokens[1])
+                except ValueError:
+                    return None
+                break
+        if val is None or not math.isfinite(val) or val <= -69.5:
             return None
         return val
 

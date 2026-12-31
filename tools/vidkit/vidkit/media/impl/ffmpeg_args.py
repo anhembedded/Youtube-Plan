@@ -2,9 +2,11 @@
 from __future__ import annotations
 
 from pathlib import PurePath
+import shutil
 
 from vidkit.core import Composition, SubtitleTrack
 
+from ..models.errors import ToolNotFound
 from ..models.profile import EncodeProfile
 from .subtitle_args import stream_args
 
@@ -17,6 +19,7 @@ __all__ = [
     "ffmpeg_base_args",
     "ffprobe_base_args",
     "mux_output_args",
+    "require_executable",
 ]
 
 DEFAULT_FFMPEG_LOGLEVEL = "warning"
@@ -38,6 +41,14 @@ def ffprobe_base_args(executable: str, *, loglevel: str = DEFAULT_FFPROBE_LOGLEV
 def audio_codec_args(kbps: int = DEFAULT_AUDIO_KBPS) -> list[str]:
     """Shared AAC audio encoder flags."""
     return ["-c:a", "aac", "-b:a", f"{kbps}k"]
+
+
+def require_executable(name: str, fix: str | None = None) -> str:
+    """Resolve an external binary on PATH or raise ``ToolNotFound`` consistently."""
+    exe = shutil.which(name)
+    if exe is None:
+        raise ToolNotFound(f"{name} was not found on PATH", fix=fix or f"install {name} and ensure it runs on PATH")
+    return exe
 
 
 def extra_media_inputs(audio: PurePath | None, subtitle: SubtitleTrack | None) -> list[str]:

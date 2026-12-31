@@ -4,7 +4,6 @@ from __future__ import annotations
 import itertools
 import shutil
 import subprocess
-import tempfile
 from collections.abc import Iterator
 from pathlib import Path
 
@@ -78,6 +77,12 @@ class SegmentedFfmpegEncoder(Encoder):
                 break
             final_p = work / f"seg_{idx:04d}.mkv"
             part_p = work / f"seg_{idx:04d}.part.mkv"
+            if final_p.is_file() and final_p.stat().st_size > 0:
+                for _ in itertools.islice(it, seg_frames - 1):
+                    pass
+                seg_paths.append(final_p)
+                idx += 1
+                continue
 
             def _stream_seg(head: bytes = first) -> Iterator[bytes]:
                 yield head
@@ -114,11 +119,8 @@ class SegmentedFfmpegEncoder(Encoder):
         if composition.frames <= seg_frames:
             FfmpegEncoder(self.executable, self._profile, self._builder).encode(frames, composition, audio, out_p)
             return
-        if self._segment_dir is not None:
-            segs = self._encode_segments(frames, composition, seg_frames, self._segment_dir)
-            self._concat(segs, composition, audio, out_p, self._segment_dir)
-            return
-        with tempfile.TemporaryDirectory(prefix="vidkit-seg-") as tmp:
-            work = Path(tmp)
-            segs = self._encode_segments(frames, composition, seg_frames, work)
-            self._concat(segs, composition, audio, out_p, work)
+        work = self._segment_dir or out_p.with_name(f".{out_p.stem}_segments")
+        segs = self._encode_segments(frames, composition, seg_frames, work)
+        self._concat(segs, composition, audio, out_p, work)
+        if self._segment_dir is None:
+            shutil.rmtree(work, ignore_errors=True)

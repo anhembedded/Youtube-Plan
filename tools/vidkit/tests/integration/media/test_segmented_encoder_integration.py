@@ -102,3 +102,32 @@ class TestSegmentedEncoderIntegration(unittest.TestCase):
             args = argparse.Namespace(encoder="cpu")
             self.assertIsInstance(make_encoder(args, EncodeProfile.sample(), codec="libx264", broker=low), SegmentedFfmpegEncoder)
             self.assertIsInstance(make_encoder(args, EncodeProfile.sample(), codec="libx264", broker=high), FfmpegEncoder)
+
+    def test_resume_skips_completed_segments_and_einval_surfaces_stderr(self):
+        """Regression (task-4566): keep completed segments resumable and do not swallow stderr on Windows EINVAL."""
+        import errno
+        from unittest import mock
+        from vidkit.media import MediaError
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            seg_dir = root / "segs"
+            audio = root / "a.wav"
+            _write_wav(audio, 4.0)
+            out = root / "resumed.mkv"
+            comp = Composition(64, 64, 10, 4.0)
+            make_frames = lambda: (bytes([i * 6 % 256, 30, 70]) * (64 * 64) for i in range(40))
+            SegmentedFfmpegEncoder(2.0, segment_dir=seg_dir).encode(make_frames(), comp, audio, out)
+            seg0 = seg_dir / "seg_0000.mkv"
+            mtime0 = seg0.stat().st_mtime_ns
+            SegmentedFfmpegEncoder(2.0, segment_dir=seg_dir).encode(make_frames(), comp, audio, out)
+            self.assertEqual(seg0.stat().st_mtime_ns, mtime0, "completed segment should be reused on resume")
+
+            fake_proc = mock.MagicMock()
+            fake_proc.stdin.write.side_effect = OSError(errno.EINVAL, "Invalid argument")
+            fake_proc.stderr.read.return_value = b"simulated ENOMEM -12"
+            fake_proc.wait.return_value = 0
+            with mock.patch("vidkit.media.impl.ffmpeg_encoder.subprocess.Popen", return_value=fake_proc):
+                with self.assertRaises(MediaError) as ctx:
+                    FfmpegEncoder().encode(iter([b"\x00" * (64 * 64 * 3)]), Composition(64, 64, 10, 0.1), None, root / "x.mkv")
+            self.assertIn("simulated ENOMEM -12", str(ctx.exception))

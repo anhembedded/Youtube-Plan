@@ -4,9 +4,18 @@ from __future__ import annotations
 import os
 
 from vidkit.render import FrameSceneRenderer, MonotonicStopwatch, ParallelSceneRenderer, SceneRenderer
-from vidkit.runtime import ResourceBroker, WorkloadSpec
+from vidkit.runtime import MIB, ResourceBroker, WorkloadSpec
 
-__all__ = ["available_cores", "renderer", "workers_for"]
+__all__ = ["available_cores", "renderer", "video_render_spec", "workers_for"]
+
+
+def video_render_spec() -> WorkloadSpec:
+    """Canonical ``WorkloadSpec`` for video rendering (single source of truth, EPIC-063).
+
+    >>> video_render_spec().name
+    'video_render'
+    """
+    return WorkloadSpec("video_render", 120 * MIB, 35 * MIB, max_workers_cap=4)
 
 
 def workers_for(cores: int, requested: int | None = None, broker: ResourceBroker | None = None) -> int:
@@ -18,7 +27,7 @@ def workers_for(cores: int, requested: int | None = None, broker: ResourceBroker
     if requested is not None:
         return max(1, requested)
     if broker is not None:
-        return broker.allocate(WorkloadSpec("video_render", 120 * 2**20, 35 * 2**20, max_workers_cap=4)).workers
+        return broker.allocate(video_render_spec()).workers
     if cores <= 2:
         return 1
     return min(4, cores - 1)

@@ -8,11 +8,10 @@ import sys
 from pathlib import Path
 
 from ..contracts.resource_broker import GpuProbe, HostResourceProbe
-from ..models.resources import HostCapacity
+from ..models.resources import HostCapacity, MIB
 
 __all__ = ["DefaultHostProbe", "LinuxCgroupProbe", "NvidiaSmiGpuProbe", "WindowsMemoryProbe"]
 
-MIB = 1024 * 1024
 DEFAULT_GPU_SESSIONS = 2
 
 

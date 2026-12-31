@@ -11,7 +11,11 @@ __all__ = ["AllocationPolicy", "GpuProbe", "HostResourceProbe", "ResourceBroker"
 
 
 class GpuProbe(ABC):
-    """Optional GPU VRAM sensor; implementations must fail safe to CPU."""
+    """Optional GPU VRAM sensor; implementations must fail safe to CPU.
+
+    >>> GpuProbe.__abstractmethods__ == frozenset({"probe_free_vram"})
+    True
+    """
 
     @abstractmethod
     def probe_free_vram(self) -> tuple[str | None, int, int]:
@@ -19,7 +23,11 @@ class GpuProbe(ABC):
 
 
 class HostResourceProbe(ABC):
-    """Reads live host RAM, CPU, and optional GPU capacity."""
+    """Reads live host RAM, CPU, and optional GPU capacity.
+
+    >>> HostResourceProbe.__abstractmethods__ == frozenset({"snapshot"})
+    True
+    """
 
     @abstractmethod
     def snapshot(self) -> HostCapacity:
@@ -27,7 +35,11 @@ class HostResourceProbe(ABC):
 
 
 class AllocationPolicy(ABC):
-    """Translates ``HostCapacity`` + ``WorkloadSpec`` into a safe ``Allocation``."""
+    """Translates ``HostCapacity`` + ``WorkloadSpec`` into a safe ``Allocation``.
+
+    >>> AllocationPolicy.__abstractmethods__ == frozenset({"decide"})
+    True
+    """
 
     @abstractmethod
     def decide(self, capacity: HostCapacity, spec: WorkloadSpec, reserved_bytes: int = 0) -> Allocation:
@@ -35,7 +47,11 @@ class AllocationPolicy(ABC):
 
 
 class ResourceBroker(ABC):
-    """Single boundary domain modules depend on for resource limits."""
+    """Single boundary domain modules depend on for resource limits.
+
+    >>> ResourceBroker.__abstractmethods__ == frozenset({"allocate", "admit"})
+    True
+    """
 
     @abstractmethod
     def allocate(self, spec: WorkloadSpec) -> Allocation:

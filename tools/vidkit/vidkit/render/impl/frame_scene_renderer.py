@@ -1,6 +1,7 @@
 """Sequential rendering of one scene."""
 from __future__ import annotations
 
+import gc
 from collections.abc import Iterator, Sequence
 from pathlib import Path
 
@@ -57,8 +58,12 @@ class FrameSceneRenderer(SceneRenderer, RangeFrameSource):
     def _reported(self, scene: Scene, ctx: Ctx) -> Iterator[bytes]:
         total, start = scene.composition.frames, self._watch.seconds()
         first = None                                     # when the first frame came out: the time left is measured from it, so worker start-up does not count
+        release = getattr(scene, "release_before", None)
         for done, raw in enumerate(self._raw(scene, ctx), 1):
             yield raw
+            if release is not None and done % self._every == 0:
+                release(done)
+                gc.collect()
             if first is None:
                 first = self._watch.seconds()
             if done % self._every == 0 and done < total:
@@ -73,4 +78,8 @@ class FrameSceneRenderer(SceneRenderer, RangeFrameSource):
 
     def render(self, scene: Scene, ctx: Ctx, encoder: Encoder, audio: Path | None, out: Path) -> None:
         ctx.reporter.info(f"{scene.name}: rendering {scene.composition.frames} frames")
-        encoder.encode(self._reported(scene, ctx), scene.composition, audio, out)
+        try:
+            encoder.encode(self._reported(scene, ctx), scene.composition, audio, out)
+        finally:
+            scene.clear_cache()
+            gc.collect()

@@ -27,15 +27,19 @@ __all__ = ["CinematicFullbleed", "CinematicTypography", "camera_ease", "effectiv
 
 MAX_GRAIN = 0.015
 FOREGROUNDS = ("none", "warm-bokeh", "candle-bokeh", "dust", "sun-dust", "rain", "mist", "red-glow")
-GRADES = {
-    "amber-teal": (0.018, 0.972, (0.018, 0.004, -0.020), (-0.004, 0.003, 0.010), 1.0, 1.0),
-    "warm-home": (0.020, 0.968, (0.030, 0.008, -0.026), (0.004, 0.001, -0.006), 1.03, 1.01),
-    "redlight-teal": (0.014, 0.978, (0.026, -0.004, -0.018), (-0.010, 0.004, 0.018), 1.05, 1.0),
-    "rain-teal": (0.020, 0.966, (-0.010, 0.002, 0.014), (-0.012, 0.004, 0.020), 1.0, 1.0),
-    "wedding-amber": (0.016, 0.976, (0.034, 0.010, -0.028), (0.002, 0.001, -0.004), 1.06, 1.02),
-    "wedding-night": (0.014, 0.972, (0.018, 0.002, -0.016), (-0.008, 0.003, 0.014), 0.99, 1.0),
-    "dawn": (0.026, 0.962, (0.022, 0.008, -0.010), (-0.006, 0.002, 0.012), 1.0, 1.02),
-}
+GRADES = (
+    ("amber-teal", (0.018, 0.972, (0.018, 0.004, -0.020), (-0.004, 0.003, 0.010), 1.0, 1.0)),
+    ("warm-home", (0.020, 0.968, (0.030, 0.008, -0.026), (0.004, 0.001, -0.006), 1.03, 1.01)),
+    ("redlight-teal", (0.014, 0.978, (0.026, -0.004, -0.018), (-0.010, 0.004, 0.018), 1.05, 1.0)),
+    ("rain-teal", (0.020, 0.966, (-0.010, 0.002, 0.014), (-0.012, 0.004, 0.020), 1.0, 1.0)),
+    ("wedding-amber", (0.016, 0.976, (0.034, 0.010, -0.028), (0.002, 0.001, -0.004), 1.06, 1.02)),
+    ("wedding-night", (0.014, 0.972, (0.018, 0.002, -0.016), (-0.008, 0.003, 0.014), 0.99, 1.0)),
+    ("dawn", (0.026, 0.962, (0.022, 0.008, -0.010), (-0.006, 0.002, 0.012), 1.0, 1.02)),
+)
+
+
+def _grade_map() -> dict[str, tuple]:
+    return dict(GRADES)
 
 
 def effective_grain(value: float) -> float:
@@ -48,7 +52,7 @@ def effective_grain(value: float) -> float:
 
 
 def _grade_lut(grade: str = "amber-teal") -> list[int]:
-    lift, slope, highlight, shadow, _sat, _bright = GRADES[grade]
+    lift, slope, highlight, shadow, _sat, _bright = _grade_map()[grade]
     lut: list[int] = []
     for channel in range(3):
         for v in range(256):
@@ -107,9 +111,10 @@ class CinematicFullbleed(Layer):
         if foreground not in FOREGROUNDS:
             raise VidkitError(f"cinematic-fullbleed foreground {foreground!r} is not known",
                               fix=f"use one of {', '.join(FOREGROUNDS)}")
-        if grade not in (*GRADES, "none"):
+        grades = _grade_map()
+        if grade not in (*grades, "none"):
             raise VidkitError(f"cinematic-fullbleed grade {grade!r} is not known",
-                              fix=f"use one of {', '.join((*GRADES, 'none'))}")
+                              fix=f"use one of {', '.join((*grades, 'none'))}")
 
     def _setup_look(self, foreground, flicker, grade, grain, vignette, letterbox_ratio,
                     light_options, particle_options, particle_index, legacy_particles) -> None:
@@ -234,7 +239,7 @@ class CinematicFullbleed(Layer):
         factor = 1.0 + 0.008 * math.sin(t * 7.3) * math.sin(t * 2.9 + 1.7) if self._flicker else 1.0
         if self._grade != "none":
             frame = frame.point(list(_lut_for(factor, self._grade)))
-            _lift, _slope, _hi, _shadow, saturation, brightness = GRADES[self._grade]
+            _lift, _slope, _hi, _shadow, saturation, brightness = _grade_map()[self._grade]
             if saturation != 1.0:
                 frame = ImageEnhance.Color(frame).enhance(saturation)
             if brightness != 1.0:

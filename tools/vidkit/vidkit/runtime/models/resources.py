@@ -3,7 +3,10 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-__all__ = ["Allocation", "HostCapacity", "WorkloadSpec"]
+__all__ = ["Allocation", "GIB", "HostCapacity", "MIB", "WorkloadSpec"]
+
+MIB = 1024 * 1024
+GIB = 1024 * MIB
 
 
 @dataclass(frozen=True)
