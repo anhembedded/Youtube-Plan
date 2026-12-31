@@ -1713,7 +1713,7 @@
 - **T248.004 · NGƯỜI DẪN · [Đáy bể mò kim] · nghỉ 0,85 s**
   > Huyền lại tất tả trở về. Tân đi du lịch một vòng cho vui. Huyền chạy theo một vòng, gần sạch túi.
 - **T248.005 · NGƯỜI DẪN · [Đáy bể mò kim] · nghỉ 0,85 s**
-  > Đếm đi đếm lại, tiền còn đủ đúng hai bữa ăn. Mà khổ một nỗi, hai bữa cơm thì ăn hết rất nhanh. Còn người cần tìm, vẫn chẳng thấy mặt đâu.
+  > Đếm đi đếm lại, tiền còn đủ đúng hai bữa ăn…
 - **T248.01 · NGƯỜI DẪN · [Vọng Các] · nghỉ 0,85 s**
   > Về tới Sài Gòn, Huyền lại dò được chỗ trọ của Tân. Tưởng trời thương, phen này cho gặp. Nhưng không.
 - **T248.01a · NGƯỜI DẪN · [Vọng Các] · nghỉ 0,85 s**
@@ -1787,7 +1787,7 @@
 - **T252.04 · NGƯỜI DẪN · [Lần thứ ba] · nghỉ 0,85 s**
   > Có những việc lần đầu làm, người ta xấu hổ đến không dám nhìn lại mình. Lần thứ hai, còn biết tự trách. Nhưng đến lần thứ ba, điều từng khiến người ta đau đớn lại bắt đầu trở nên quen thuộc.
 - **T252.05 · NGƯỜI DẪN · [Lần thứ ba] · nghỉ 0,85 s**
-  > Người ta vẫn nói, có công mài sắt, có ngày nên kim. Chỉ tiếc, Huyền đang bị cuộc đời rèn theo một cách mà cô chưa từng mong muốn.
+  > Người ta vẫn nói, có công mài sắt, có ngày nên kim. Chỉ tiếc, Huyền đang bị cuộc đời mài theo một cách mà cô chưa từng mong muốn.
 
 
 - **T252.06 · NGƯỜI DẪN · [Hook đảo góc nhìn] · nghỉ 0,85 s**
@@ -1810,8 +1810,6 @@
 
 - **T260 · NGƯỜI DẪN · [Tân đi Pháp] · nghỉ 0,85 s**
   > Cuối cùng, Huyền cũng có tin chắc chắn về Tân. Hắn đã rời Vọng Các, xuống tàu sang Pháp. Văn minh lắm.
-- **T260.01 · NGƯỜI DẪN · [Tân đi Pháp] · nghỉ 0,85 s**
-  > Người đàn ông từng giảng giải rằng ái tình không cần hôn nhân. Giờ ung dung sang Pháp, để lại sau lưng một người đàn bà đã vì hắn mà mất gần như tất cả. Lý thuyết của Tân, xem ra được chính hắn thực hành đến nơi đến chốn.
 - **T260.02 · NGƯỜI DẪN · [Chuyến tàu trở về] · nghỉ 0,85 s**
   > Vậy là hết. Không còn địa chỉ nào để hỏi, không còn khách sạn nào để tìm. Cũng chẳng còn chuyến xe nào đáng để đuổi theo.
 - **T260.03 · NGƯỜI DẪN · [Chuyến tàu trở về] · nghỉ 0,85 s**
@@ -1848,8 +1846,6 @@
   > Nhưng nước mắt lại rơi xuống trước khi cô kịp giấu. Lần ấy, cô đã vội vã ra về như người đi trốn. Giờ nếu trở lại, cô sẽ nói gì?
 - **T260.19 · NGƯỜI DẪN · [Nhà cha mẹ] · nghỉ 0,85 s**
   > Rằng mình đã bỏ nhà vào Nam tìm Tân? Rằng đã đi khắp nơi mà không gặp được hắn? Hay kể cả những chuyện ở khách sạn Sài Gòn?
-- **T260.20 · NGƯỜI DẪN · [Nhà cha mẹ] · nghỉ 0,85 s**
-  > Có những lời, chỉ nghĩ đến chuyện phải nói ra trước mặt cha mẹ. Người ta đã không còn đủ can đảm.
 - **T260.21 · NGƯỜI DẪN · [Quãng đường khó nhất] · nghỉ 0,85 s**
   > Huyền đứng giữa Hà Nội, lòng ngổn ngang. Ngoài phố, người xe vẫn qua lại. Ai có việc nấy, chẳng ai biết người đàn bà mang chiếc va ly nhỏ kia đang phải lựa chọn điều gì.
 - **T260.22 · NGƯỜI DẪN · [Quãng đường khó nhất] · nghỉ 0,85 s**
