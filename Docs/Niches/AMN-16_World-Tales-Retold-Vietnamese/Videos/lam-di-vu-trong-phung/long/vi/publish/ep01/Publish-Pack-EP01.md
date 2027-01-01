@@ -4,10 +4,10 @@
 - **File khóa (`video-qa` `PASS`):** `EP01_SC03_QuanTrangBiGoiLaDi_v3_music_plus2dB_1080p.mkv`
   - **SHA-256:** `72788a036165fb39081bb20e77180c10ce4d4ad919a4f669be8f3a60784fbf3e` (`sha256_12: 72788a036165`)
   - **Thông số:** `150.77 MiB` · `04:40.23` (`280.231 s`) · `1920×1080 @ 24 fps` · `bt709` · `I = −14.0 LUFS` / `LRA = 5.1 LU` / `TP = −1.7 dBFS` · `0` clip · phụ đề mềm `subrip vie` (`93` cue, `0` cue trên `SCR-01`/`SCR-04`)
-- **Thumbnail (`1920×1080` JPEG `< 2 MiB`, `sRGB`, góc dưới phải sạch hộp `4:40`):**
-  - Slot 1: `thumbnail_1_lam-di.jpg` *(mẫu gốc chủ kênh gửi — chữ `LÀM ĐĨ` / `AI ĐẨY HUYỀN SA NGÃ?`)*
-  - Slot 2: `thumbnail_2_quan-trang.jpg` *(an toàn đề xuất/quảng cáo — chữ `QUẦN TRẮNG` / `AI ĐẨY HUYỀN SA NGÃ?`)*
-  - Slot 3: `thumbnail_3_lam-di-masked.jpg` *(né bộ lọc chữ thô — chữ `LÀM Đ*` / `AI ĐẨY HUYỀN SA NGÃ?`)*
+- **Thumbnail (`1920×1080` JPEG `< 2 MiB`, `sRGB`, góc dưới phải sạch hộp `4:40`, có huy hiệu `TẬP 3` góc trên trái):**
+  - Slot 1: `thumbnail_1_lam-di.jpg` *(chữ `LÀM ĐĨ` / `AI ĐẨY HUYỀN SA NGÃ?` + `TẬP 3`)*
+  - Slot 2: `thumbnail_2_quan-trang.jpg` *(an toàn đề xuất/quảng cáo — chữ `QUẦN TRẮNG` / `AI ĐẨY HUYỀN SA NGÃ?` + `TẬP 3`)*
+  - Slot 3: `thumbnail_3_lam-di-masked.jpg` *(né bộ lọc chữ thô — chữ `LÀM Đ*` / `AI ĐẨY HUYỀN SA NGÃ?` + `TẬP 3`)*
 - **Nền tảng mục tiêu:** YouTube Long (`16:9`, `Not Made for Kids` theo [D-222](../../../../../../../../Decisions/D-222_amn16-adult-audience.md)).
 
 ---
@@ -20,17 +20,17 @@
   - **Cơ hội khác biệt (`EDITORIAL HYPOTHESIS / UNMEASURED`):** video **kể chuyện điện ảnh ngắn `4:40`** có tranh sơn dầu, diễn xuất nhiều giọng, âm nhạc đổi thời đại (`1930s → Gen Z → 1930s`) và móc tò mò mạnh thay vì đọc nguyên văn hoặc giảng văn học.
 - **Cảnh báo thương hiệu cần lưu ý:** trên YouTube đã có kênh ***Văn Vở*** từng làm video *Làm Đĩ*. Chủ kênh đã chốt nhận diện chính thức **`VĂN VỞ NỔI LOẠN`** ([`CH-11`](../../../../../../Channel/Brand-Identity.md)) — tách biệt rõ bằng biểu tượng **ấn triện đỏ** (`brand-kit/`) và phong cách kể chuyện điện ảnh minh họa.
 - **Rủi ro chính sách & phân phối:** chữ **“đĩ”** nằm cả trên tiêu đề và thumbnail dễ kích hoạt bộ lọc từ nhạy cảm (giảm đề xuất Browse hoặc vàng tiền) dù là tác phẩm văn học kinh điển Vũ Trọng Phụng (1936). Dùng **`Test & Compare`** trên YouTube Studio để đo dữ liệu thật giữa 3 biến thể thay vì đoán.
-- **Lưu ý khác biệt năm xuất bản:** một số video sách nói ghi `1937` (in sách) trong khi bản màn tựa dùng `1936` (đăng báo *Hà Nội báo*) — giữ nhất quán chú thích rõ trong mô tả công khai để tránh khán giả bắt bẻ.
+- **Chủ đích ghi `TẬP 3` (chiến thuật tương tác do chủ kênh chốt `2027-01-01`):** dù đăng `SC-03` đầu tiên để làm video mũi nhọn, chủ kênh **cố ý đánh số `Tập 3`** trên cả tiêu đề lẫn thumbnail để khơi gợi bình luận hỏi *“Tập 1, 2 đâu?”*, đồng thời khớp đúng số thứ tự cảnh `SC-03` trong mạch tác phẩm gốc. Chuẩn bị sẵn câu trả lời ghim/hậu trường duyên dáng để biến người xem tò mò thành người đăng ký.
 
 ---
 
-## 2. Kế hoạch 3 cặp Tiêu đề / Thumbnail (`Test & Compare`)
+## 2. Kế hoạch 3 cặp Tiêu đề / Thumbnail (`Test & Compare` — gắn `Tập 3` & khớp 1–1 với *AI Đẩy Huyền Sa Ngã?*)
 
-| Biến thể | Vai trò | Tiêu đề YouTube (độ dài mobile) | Thumbnail ghép cặp | Bề mặt ưu tiên |
+| Biến thể | Vai trò | Tiêu đề YouTube (độ dài mobile `< 60`) | Thumbnail ghép cặp | Bề mặt ưu tiên |
 | :---: | :--- | :--- | :--- | :--- |
-| **A (Mặc định theo mẫu chủ kênh)** | Test nguyên bản kinh điển | `Quần Trắng Bị Gọi Là Đĩ \| Làm Đĩ — Vũ Trọng Phụng` *(49 ký tự)* | `thumbnail_1_lam-di.jpg` | Search + Browse |
-| **B (Khuyến nghị an toàn phân phối)** | Tránh cờ chữ thô, khớp `SC-03` | `Chỉ Vì Chiếc Quần Trắng, Ai Đẩy Huyền Sa Ngã? \| Vũ Trọng Phụng` *(61 ký tự)* | `thumbnail_2_quan-trang.jpg` | Browse + Suggested |
-| **C (Biến thể né bộ lọc chữ)** | Giữ lực sát nguyên tác | `Quần Trắng Bị Gọi Là Đ* \| Làm Đ* — Vũ Trọng Phụng` *(50 ký tự)* | `thumbnail_3_lam-di-masked.jpg` | Browse / Test A-B-C |
+| **A (Mặc định theo mẫu chủ kênh)** | Test nguyên bản kinh điển | `Làm Đĩ · Tập 3 \| Quần Trắng Bị Gọi Là Đĩ — Ai Đẩy Huyền?` *(58 ký tự)* | `thumbnail_1_lam-di.jpg` | Search + Browse |
+| **B (Khuyến nghị an toàn phân phối)** | Tránh cờ chữ thô, khớp `SC-03` & hook | `Chỉ Vì Quần Trắng, Ai Đẩy Huyền Sa Ngã? \| Làm Đĩ · Tập 3` *(56 ký tự)* | `thumbnail_2_quan-trang.jpg` | Browse + Suggested |
+| **C (Biến thể né bộ lọc chữ)** | Giữ lực sát nguyên tác | `Làm Đ* · Tập 3 \| Quần Trắng Bị Gọi Là Đ* — Vũ Trọng Phụng` *(57 ký tự)* | `thumbnail_3_lam-di-masked.jpg` | Browse / Test A-B-C |
 
 - **Chế độ thử nghiệm YouTube Studio:** dùng **`Test & Compare` (Thumbnails + Titles kết hợp, hoặc cô lập Thumbnail-only với tiêu đề B)** để đo watch-time share thật. Nếu YouTube Studio chưa mở `Test & Compare` cho kênh mới, đăng **Biến thể B** trước hoặc **A** theo quyết định chủ kênh và ghi rõ là thử nối tiếp (không coi như A/B ngẫu nhiên).
 
@@ -40,19 +40,19 @@
 
 ### Tiêu đề khuyến nghị (copy `1` dòng)
 ```text
-Quần Trắng Bị Gọi Là Đĩ | Làm Đĩ — Vũ Trọng Phụng
+Làm Đĩ · Tập 3 | Quần Trắng Bị Gọi Là Đĩ — Ai Đẩy Huyền?
 ```
-*(Bản an toàn đề xuất/quảng cáo: `Chỉ Vì Chiếc Quần Trắng, Ai Đẩy Huyền Sa Ngã? | Vũ Trọng Phụng`)*
+*(Bản an toàn đề xuất/quảng cáo: `Chỉ Vì Quần Trắng, Ai Đẩy Huyền Sa Ngã? | Làm Đĩ · Tập 3`)*
 
 ### Mô tả video (dán nguyên khối)
 ```text
 Ở Hà Nội thập niên 1930, chỉ vì mặc một chiếc quần trắng đầu tiên, Huyền — cô gái nhà ông phán — lập tức bị mắng là “đĩ”. Gần một trăm năm trôi qua, chiếc quần trắng đã thành bình thường, nhưng “hội đồng đạo đức” đứng ngoài phán xét người khác thì dường như chẳng bao giờ lỗi mốt.
 
-Tập 1 mở màn series kể chuyện minh họa chuyển thể cảm hứng từ tiểu thuyết Làm Đĩ của nhà văn Vũ Trọng Phụng (đăng báo từ năm 1936). Từ một cái quần trắng ở nhà ông phán đến nhà thổ trong Phố Đèn Đỏ — rốt cuộc, ai mới là người đẩy Huyền đi xa đến thế?
+Tập 3 trong series kể chuyện minh họa chuyển thể cảm hứng từ tiểu thuyết Làm Đĩ của nhà văn Vũ Trọng Phụng (đăng báo từ năm 1936). Từ một cái quần trắng ở nhà ông phán đến nhà thổ trong Phố Đèn Đỏ — rốt cuộc, ai mới là người đẩy Huyền đi xa đến thế?
 
 ⏱️ MỤC LỤC
 00:00 “Đồ đĩ!” — Cơn giận của người cha
-00:04 Giới thiệu Làm Đĩ · Tập 1
+00:04 Giới thiệu Làm Đĩ · Tập 3
 00:07 Chiếc quần trắng đầu tiên ở nhà ông phán
 02:41 Từ chiếc quần trắng đến chữ “đĩ”
 03:01 Hội đồng đạo đức thời nay
@@ -72,9 +72,9 @@ Chữ nghĩa đàng hoàng, tư tưởng bất trị.
 Nội dung không dành cho trẻ em.
 ```
 
-### Bình luận ghim (Pinned Comment)
+### Bình luận ghim (Pinned Comment — giữ mạch trả lời câu hỏi “Tập 1, 2 đâu?”)
 ```text
-Theo bạn, thứ đẩy Huyền đi xa nhất là chiếc quần trắng, cách người lớn trong nhà dồn cô vào góc, hay “hội đồng đạo đức” xung quanh? Đọc xong bình luận của bạn mình sẽ chọn đoạn nào lên trước ở Tập 2 nhé.
+Ai vào tìm Tập 1, Tập 2 thì mình chọn lên sóng Tập 3 trước vì đoạn chiếc quần trắng này quá gắt — Tập 1 & 2 đang làm kỹ sẽ lên sớm nhé. Theo bạn, thứ đẩy Huyền đi xa nhất là chiếc quần trắng, cách người lớn dồn cô vào góc, hay “hội đồng đạo đức” xung quanh?
 Kênh đọc mọi bình luận. Không chỉ để nghe, mà còn để nghĩ.
 ```
 

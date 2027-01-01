@@ -14,7 +14,7 @@
 | Hạng mục | Nội dung khóa |
 | :--- | :--- |
 | Cảnh nguồn trong `VP-907_vi` | **`SC-03`** (`08:47 – 13:01`, `526.96–780.51 s`, dài gốc **`04:14`** / `253.6 s`, `92` cue phụ đề) |
-| Tên tập (bản chủ kênh chốt) | **`Quần trắng bị gọi là đĩ`** |
+| Tên tập (bản chủ kênh chốt) | **`Quần trắng bị gọi là đĩ`** *(nhãn đăng công khai: **`Tập 3`** — chủ kênh cố ý đăng `SC-03` gắn `Tập 3` trước để tạo thảo luận hỏi “Tập 1, 2 đâu?”; chi tiết tiêu đề/thumbnail ở [`Publish-Pack-EP01.md`](publish/ep01/Publish-Pack-EP01.md))* |
 | **Hook kết (nguyên văn)** | *"Từ một cái quần trắng ở nhà ông phán đến nhà thổ trong Phố Đèn Đỏ — rốt cuộc, ai mới là người đẩy Huyền đi xa đến thế?"* |
 | **CTA kết (nguyên văn)** | *"Đăng ký kênh — để đừng bỏ lỡ phần tiếp theo, nơi những người lớn đứng ra phán xét… mới thật sự lộ mặt."* |
 | Ghi chú chính sách phân phối YouTube | Tiêu đề/thumbnail có từ **"đĩ"** (tác phẩm văn học Vũ Trọng Phụng 1936): cần cân nhắc rủi ro hạn chế đề xuất/quảng cáo hoặc giới hạn độ tuổi khi thiết kế tiêu đề hiển thị & thumbnail công khai trước ngày đăng. *(Nội dung trong phim & màn tựa giữ nguyên tên tác phẩm theo duyệt của chủ kênh.)* |
