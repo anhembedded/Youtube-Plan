@@ -5,7 +5,8 @@ import dataclasses
 from pathlib import Path
 
 from vidkit.audio import BelowVoiceBedPlanner, LevelMeter, SceneSpan
-from vidkit.core import Loudness, SoundCue, VidkitError
+from vidkit.core import Loudness, Reporter, SoundCue, VidkitError
+from vidkit.qa import Finding
 
 from ..contracts.audio_planner import AudioPlanner
 from ..contracts.video_builder import MomentResolver
@@ -21,12 +22,15 @@ __all__ = ["ProjectAudioPlanner"]
 class ProjectAudioPlanner(AudioPlanner):
     """Plans sound cues and loudness for a video project from a SceneFileSpec."""
 
-    def __init__(self, meter: LevelMeter | None = None, pack: NichePack | None = None) -> None:
+    def __init__(self, meter: LevelMeter | None = None, pack: NichePack | None = None, reporter: Reporter | None = None) -> None:
         self._meter = meter
         self._pack = pack or NichePack("default")
+        self._reporter = reporter
+        self.boost_warnings: list[Finding] = []
 
     def plan_sounds(self, spec: SceneFileSpec, project: VideoProject, spans: dict[str, SceneSpan],
                     resolver: MomentResolver, file: str) -> tuple[SoundCue, ...]:
+        self.boost_warnings = []
         levels = spec.sound_levels
         voice_db = spec.voice_mean_db if spec.voice_mean_db is not None else self._mean(project.voice, None, file)
         cues: list[SoundCue] = [SoundCue(project.voice, 0.0, 0.0, kind="voice"), *self._bed(project, spec, voice_db, file)]
@@ -64,36 +68,63 @@ class ProjectAudioPlanner(AudioPlanner):
         below = spec.music_below_db if spec.music_below_db is not None else self._pack.bed_default_db
         return [dataclasses.replace(planner.cue(project.music, voice_db, self._mean(project.music, None, file), below), kind="bgm")]
 
+    def _cap_sfx_boost(self, raw_db: float, offset: float, mean: float, sfx_id: str, wav_path: Path, scene_name: str, at: float) -> float:
+        cap = float(self._pack.sfx_max_gain_db)
+        if raw_db <= cap:
+            return raw_db
+        msg = (f"sound effect {sfx_id} ({wav_path.name}) raw boost {raw_db:+.1f} dB "
+               f"(offset={offset:g}, file_mean={mean:.1f} dB) exceeds cap {cap:+.1f} dB; clamped to {cap:+.1f} dB")
+        finding = Finding(
+            "LINT-SFX-BOOST", msg, scene_name, at, "warning", file=str(wav_path),
+            fix="lower offset, use a hotter/trimmed SFX recording, or adjust pack sfx_max_gain_db",
+        )
+        self.boost_warnings.append(finding)
+        if self._reporter is not None:
+            self._reporter.warn(f"LINT-SFX-BOOST {scene_name} {at:.1f} s: {msg}")
+            self._reporter.record_finding("LINT-SFX-BOOST", "warning", msg, scene_name, at, str(wav_path), finding.fix)
+        return cap
+
+    def _sfx_mean(self, path: Path, scene: str, file: str) -> float:
+        if self._meter is not None and hasattr(self._meter, "active_mean_db"):
+            return self._meter.active_mean_db(path)
+        return self._mean(path, scene, file)
+
+    def _sfx_level(self, sfx: SfxSpec, lvl, wav_path: Path, scene_name: str, file: str) -> tuple[str, float, float]:
+        mode = getattr(sfx, "gain_mode", "relative")
+        if mode not in ("relative", "absolute"):
+            raise VidkitError(f"sound effect {sfx.id} has invalid gain_mode {mode!r}", file=file, scene=scene_name, fix='use "relative" or "absolute"')
+        offset = lvl.offset_db
+        mean = 0.0 if mode == "absolute" else (lvl.file_mean_db if lvl.file_mean_db is not None else self._sfx_mean(wav_path, scene_name, file))
+        max_off = self._pack.lint.sound_max_offset_db.get(logical_id(sfx.id))
+        if mode == "relative" and max_off is not None and offset > max_off:
+            raise VidkitError(f"sound effect {sfx.id} offset {offset:g} dB exceeds ceiling {max_off:g} dB (LINT-SFX-CEILING)",
+                              file=file, scene=scene_name, fix=f"lower {sfx.id} in sound_levels to <= {max_off:g}")
+        return mode, offset, mean
+
     def _sfx_cue(self, project: VideoProject, levels: dict, scene: SceneSpec, sfx: SfxSpec,
                  span: SceneSpan, resolver: MomentResolver, voice_db: float, file: str,
                  spec: SceneFileSpec | None = None) -> SoundCue:
         if sfx.id not in levels:
             raise VidkitError(f"sound effect {sfx.id} has no entry in sound_levels", file=file, scene=scene.name,
                               fix=f"add {sfx.id} to `sound_levels` in the scene file")
-        lvl = levels[sfx.id]
         files = [Path(sfx.id)] if is_sound_path(sfx.id) and Path(sfx.id).is_file() else sorted(Path(project.sounds).glob(f"{sfx.id}_*.mp3"))
         if not files:
             raise VidkitError(f"sound file {sfx.id} not found", scene=scene.name, file=str(project.sounds),
                               fix="point `sounds` at the folder of the SFX files")
-        offset, mean = (lvl.offset_db, lvl.file_mean_db or self._mean(files[0], scene.name, file))
-        max_off = self._pack.lint.sound_max_offset_db.get(logical_id(sfx.id))
-        if max_off is not None and offset > max_off:
-            raise VidkitError(
-                f"sound effect {sfx.id} offset {offset:g} dB exceeds ceiling {max_off:g} dB (LINT-SFX-CEILING)",
-                file=file, scene=scene.name, fix=f"lower {sfx.id} in sound_levels to <= {max_off:g}"
-            )
-        target_db = voice_db + offset - mean + self._pack.sfx_gain_db
+        mode, offset, mean = self._sfx_level(sfx, levels[sfx.id], files[0], scene.name, file)
+        at = span.start + resolver.at(scene.name, sfx.at)
+        if at < 0:
+            raise VidkitError(f"sound {sfx.id} would start before the video", file=file, scene=scene.name, second=at, fix="move its `at` later")
+        raw_target_db = offset if mode == "absolute" else (voice_db + offset - mean + self._pack.sfx_gain_db)
+        target_db = self._cap_sfx_boost(raw_target_db, offset, mean, sfx.id, files[0], scene.name, at)
         if project.music is not None and spec is not None:
             below = spec.music_below_db if spec.music_below_db is not None else self._pack.bed_default_db
             bed_db = voice_db - below
             if target_db < bed_db - 18.0:
                 raise VidkitError(
                     f"sound effect {sfx.id} ({target_db:.1f} dB) is {bed_db - target_db:.1f} dB below music bed ({bed_db:.1f} dB), outside 18 dB audible limit (LINT-SFX-LEVEL)",
-                    file=file, scene=scene.name, fix="raise offset in sound_levels or pack sfx_gain_db"
+                    file=file, scene=scene.name, fix="raise offset in sound_levels, pack sfx_gain_db, or pack sfx_max_gain_db (if clamped by LINT-SFX-BOOST)"
                 )
-        at = span.start + resolver.at(scene.name, sfx.at)
-        if at < 0:
-            raise VidkitError(f"sound {sfx.id} would start before the video", file=file, scene=scene.name, second=at, fix="move its `at` later")
         seconds = sfx.seconds if sfx.seconds is not None else (span.start + resolver.at(scene.name, sfx.until) - at) if sfx.until is not None else None
         if seconds is not None and seconds <= 0:
             raise VidkitError(f"sound {sfx.id} would play for {seconds:g} s", file=file, scene=scene.name, fix="make `until` later than `at`, or `seconds` above 0")

@@ -1,9 +1,12 @@
 """Audio work done by ffmpeg: pauses, decoding and mean level."""
 from __future__ import annotations
 
+import array
+import math
 import re
 import shutil
 import subprocess
+import sys
 from pathlib import Path
 
 from vidkit.audio import AudioDecoder, LevelMeter, Pause, PauseDetector, Pauses, TrackCutter
@@ -73,6 +76,7 @@ class FfmpegLevelMeter(LevelMeter):
     def __init__(self, ffmpeg: str = "ffmpeg") -> None:
         self.executable = ffmpeg
         self._means: dict[tuple[str, int, int], float] = {}
+        self._active: dict[tuple[str, int, int, float], float] = {}
 
     def mean_db(self, path: Path) -> float:
         """A file used in several scenes is measured once per instance, keyed by path, size and modified time (EPIC-014B); a silent file is an error each time."""
@@ -93,6 +97,41 @@ class FfmpegLevelMeter(LevelMeter):
             raise MediaError("the file is silent: it has no level to measure" if silent else "ffmpeg did not report a mean volume (is there an audio stream?)", file=str(path),
                              fix="use a file with sound" if silent else "check that the file has an audio stream")
         return float(found.group(1))
+
+    def active_mean_db(self, path: Path, gate_below_peak_db: float = 20.0) -> float:
+        """Gated RMS dB over 50 ms windows within ``gate_below_peak_db`` of the peak window (ignores silence padding)."""
+        try:
+            info = Path(path).stat()
+            stamp = (str(Path(path).resolve()), info.st_size, info.st_mtime_ns, float(gate_below_peak_db))
+        except OSError:
+            return self._measure_active(path, gate_below_peak_db)
+        if stamp not in self._active:
+            self._active[stamp] = self._measure_active(path, gate_below_peak_db)
+        return self._active[stamp]
+
+    def _measure_active(self, path: Path, gate_below_peak_db: float) -> float:
+        exe = shutil.which(self.executable)
+        if exe is None:
+            return self.mean_db(path)
+        proc = subprocess.run([exe, "-v", "error", "-i", Path(path).as_posix(),
+                               "-f", "f32le", "-ac", "1", "-ar", "16000", "pipe:1"], capture_output=True)
+        if proc.returncode != 0 or not proc.stdout:
+            return self.mean_db(path)
+        samples = array.array("f")
+        samples.frombytes(proc.stdout[:(len(proc.stdout) // 4) * 4])
+        if sys.byteorder == "big":
+            samples.byteswap()
+        win = 800  # 50 ms at 16 kHz
+        energies = [sum(x * x for x in samples[i:i + win]) / max(1, len(samples[i:i + win]))
+                    for i in range(0, len(samples), win) if samples[i:i + win]]
+        if not energies:
+            return self.mean_db(path)
+        peak_e = max(energies)
+        if peak_e <= 10.0 ** (SILENT_FLOOR_DB / 10.0):
+            return self.mean_db(path)
+        gate = peak_e * (10.0 ** (-abs(gate_below_peak_db) / 10.0))
+        active = [e for e in energies if e >= gate]
+        return 10.0 * math.log10(sum(active) / len(active))
 
 
 class FfmpegTrackCutter(TrackCutter):

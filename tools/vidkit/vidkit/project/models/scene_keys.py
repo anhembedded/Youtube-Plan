@@ -99,6 +99,7 @@ SFX_KEYS: tuple[KeySpec, ...] = (
     KeySpec("seconds", "number", "Thời lượng phát tính bằng giây.", converted=True),
     KeySpec("loop", "bool", "Lặp lại cho tới `until`.", default=False),
     KeySpec("fade", "any", "Thời gian mờ vào/ra (một số hoặc `[vào, ra]`).", converted=True),
+    KeySpec("gain_mode", "string", "Chế độ mức SFX: `relative` (mặc định, trừ `file_mean_db`) hoặc `absolute` (dB gốc).", default="relative", choices=("relative", "absolute")),
 )
 
 MUSIC_KEYS: tuple[KeySpec, ...] = (

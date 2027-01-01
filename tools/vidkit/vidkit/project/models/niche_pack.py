@@ -151,6 +151,7 @@ class NichePack:
     bed_below_db: tuple[float, float] = (26.0, 30.0)
     bed_default_db: float = 28.0
     sfx_gain_db: float = 0.0
+    sfx_max_gain_db: float = 6.0
     focus_height: float = 0.5
     pacing: PacingRules = field(default_factory=PacingRules)
     particle_presets: dict[str, dict] = field(default_factory=dict)

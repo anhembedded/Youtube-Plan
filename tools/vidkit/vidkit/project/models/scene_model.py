@@ -285,6 +285,7 @@ class SfxSpec:
     seconds: float | None = None
     loop: bool = False
     fade: tuple[float, float] = (0.0, 0.0)
+    gain_mode: str = "relative"
 
 
 @dataclass(frozen=True)

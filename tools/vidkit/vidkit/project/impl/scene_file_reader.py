@@ -336,7 +336,7 @@ class SceneFileReader(SceneReader):
             return SfxSpec(sid, sfx.get("at", 0.0), sfx.get("until"), None, False, (0.0, 0.0))
         fade = (float(sfx["fade"][0]), float(sfx["fade"][1])) if isinstance(sfx.get("fade"), (list, tuple)) else (float(sfx.get("fade", 0.0)), float(sfx.get("fade", 0.0)))
         sec = float(sfx["seconds"]) if "seconds" in sfx else None
-        return SfxSpec(sid, sfx.get("at", 0.0), sfx.get("until"), sec, bool(sfx.get("loop", False)), fade)
+        return SfxSpec(sid, sfx.get("at", 0.0), sfx.get("until"), sec, bool(sfx.get("loop", False)), fade, str(sfx.get("gain_mode", "relative")))
 
     def _parse_music(self, spec: Any, scene: str, file: str, diags: list[Diagnostic]) -> list[SceneMusicSpec]:
         if not spec:

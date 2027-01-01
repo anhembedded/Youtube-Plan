@@ -140,7 +140,7 @@ def compose_video(project, pack, accel: str = "auto", quality: str = "sample", m
     scenes = ProjectSceneBuilder(ImageStore(pack.assets.max_image_bytes), standard_layer_registry(pack.theme, _map_source(project)), standard_transition_registry(), make_sampler(accel, quality=quality),
                                  make_blender(accel), PlannedCameraFactory(FocusCropPlanner(pack.focus_height, project.height), SmoothStep()), CumulativeBoundary(), pack,
                                  PolicyMapChecker(pack.map), FfmpegFootageSource(Path(project.folder) / "build" / "footage"), cache)
-    planner = SilentAudioPlanner() if (dry and audio_planner is None) else (audio_planner or ProjectAudioPlanner(FfmpegLevelMeter(), pack))
+    planner = SilentAudioPlanner() if (dry and audio_planner is None) else (audio_planner or ProjectAudioPlanner(FfmpegLevelMeter(), pack, reporter=rep))
     if not project.timeline:
         raise VidkitError(f"the project {project.folder} has no `timeline.json`: the `scenes.json` path was removed (D-213)", file=str(project.folder / "project.json"),
                           fix="write `inputs.timeline` in project.json and build from a timeline (docs/TUTORIAL.md §5c); the last version that built `scenes.json` is commit f1d9635")
