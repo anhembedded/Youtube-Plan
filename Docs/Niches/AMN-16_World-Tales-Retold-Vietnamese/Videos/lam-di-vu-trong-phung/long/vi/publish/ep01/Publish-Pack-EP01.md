@@ -4,10 +4,10 @@
 - **File khóa (`video-qa` `PASS`):** `EP01_SC03_QuanTrangBiGoiLaDi_v3_music_plus2dB_1080p.mkv`
   - **SHA-256:** `72788a036165fb39081bb20e77180c10ce4d4ad919a4f669be8f3a60784fbf3e` (`sha256_12: 72788a036165`)
   - **Thông số:** `150.77 MiB` · `04:40.23` (`280.231 s`) · `1920×1080 @ 24 fps` · `bt709` · `I = −14.0 LUFS` / `LRA = 5.1 LU` / `TP = −1.7 dBFS` · `0` clip · phụ đề mềm `subrip vie` (`93` cue, `0` cue trên `SCR-01`/`SCR-04`)
-- **Thumbnail (`1920×1080` JPEG `< 2 MiB`, `sRGB`, góc dưới phải sạch hộp `4:40`, có huy hiệu `TẬP 3` góc trên trái):**
-  - Slot 1: `thumbnail_1_lam-di.jpg` *(chữ `LÀM ĐĨ` / `AI ĐẨY HUYỀN SA NGÃ?` + `TẬP 3`)*
-  - Slot 2: `thumbnail_2_quan-trang.jpg` *(an toàn đề xuất/quảng cáo — chữ `QUẦN TRẮNG` / `AI ĐẨY HUYỀN SA NGÃ?` + `TẬP 3`)*
-  - Slot 3: `thumbnail_3_lam-di-masked.jpg` *(né bộ lọc chữ thô — chữ `LÀM Đ*` / `AI ĐẨY HUYỀN SA NGÃ?` + `TẬP 3`)*
+- **Thumbnail (`1920×1080` JPEG `< 2 MiB`, `sRGB`, góc dưới phải sạch hộp `4:40`, có huy hiệu `TẬP 3` góc trên trái, câu chữ bám thẳng vụ quần trắng `SC-03`):**
+  - Slot 1: `thumbnail_1_lam-di.jpg` *(`LÀM ĐĨ` / `CHỈ VÌ MẶC QUẦN TRẮNG?` + `TẬP 3`)*
+  - Slot 2: `thumbnail_2_quan-trang.jpg` *(an toàn đề xuất/quảng cáo — `QUẦN TRẮNG` / `MÀ BỊ CHỬI MẤT NẾT?` + `TẬP 3`)*
+  - Slot 3: `thumbnail_3_lam-di-masked.jpg` *(né bộ lọc chữ thô — `LÀM Đ*` / `CHỈ VÌ MẶC QUẦN TRẮNG?` + `TẬP 3`)*
 - **Nền tảng mục tiêu:** YouTube Long (`16:9`, `Not Made for Kids` theo [D-222](../../../../../../../../Decisions/D-222_amn16-adult-audience.md)).
 
 ---
@@ -24,13 +24,13 @@
 
 ---
 
-## 2. Kế hoạch 3 cặp Tiêu đề / Thumbnail (`Test & Compare` — gắn `Tập 3` & khớp 1–1 với *AI Đẩy Huyền Sa Ngã?*)
+## 2. Kế hoạch 3 cặp Tiêu đề / Thumbnail (`Test & Compare` — gắn `Tập 3` & bám thẳng vụ *quần trắng* `SC-03`)
 
 | Biến thể | Vai trò | Tiêu đề YouTube (độ dài mobile `< 60`) | Thumbnail ghép cặp | Bề mặt ưu tiên |
 | :---: | :--- | :--- | :--- | :--- |
-| **A (Mặc định theo mẫu chủ kênh)** | Test nguyên bản kinh điển | `Làm Đĩ · Tập 3 \| Quần Trắng Bị Gọi Là Đĩ — Ai Đẩy Huyền?` *(58 ký tự)* | `thumbnail_1_lam-di.jpg` | Search + Browse |
-| **B (Khuyến nghị an toàn phân phối)** | Tránh cờ chữ thô, khớp `SC-03` & hook | `Chỉ Vì Quần Trắng, Ai Đẩy Huyền Sa Ngã? \| Làm Đĩ · Tập 3` *(56 ký tự)* | `thumbnail_2_quan-trang.jpg` | Browse + Suggested |
-| **C (Biến thể né bộ lọc chữ)** | Giữ lực sát nguyên tác | `Làm Đ* · Tập 3 \| Quần Trắng Bị Gọi Là Đ* — Vũ Trọng Phụng` *(57 ký tự)* | `thumbnail_3_lam-di-masked.jpg` | Browse / Test A-B-C |
+| **A (Mặc định theo mẫu chủ kênh)** | Test nguyên bản kinh điển | `Làm Đĩ · Tập 3 \| Chỉ Vì Mặc Quần Trắng Mà Bị Gọi Là Đĩ?` *(57 ký tự)* | `thumbnail_1_lam-di.jpg` | Search + Browse |
+| **B (Khuyến nghị an toàn phân phối)** | Tránh cờ chữ thô, khớp `SC-03` | `Mặc Quần Trắng Mà Bị Chửi Mất Nết? \| Làm Đĩ · Tập 3` *(51 ký tự)* | `thumbnail_2_quan-trang.jpg` | Browse + Suggested |
+| **C (Biến thể né bộ lọc chữ)** | Cặp A/B công bằng với Slot A | `Làm Đ* · Tập 3 \| Chỉ Vì Mặc Quần Trắng Mà Bị Gọi Là Đ*?` *(56 ký tự)* | `thumbnail_3_lam-di-masked.jpg` | Browse / Test A-B-C |
 
 - **Chế độ thử nghiệm YouTube Studio:** dùng **`Test & Compare` (Thumbnails + Titles kết hợp, hoặc cô lập Thumbnail-only với tiêu đề B)** để đo watch-time share thật. Nếu YouTube Studio chưa mở `Test & Compare` cho kênh mới, đăng **Biến thể B** trước hoặc **A** theo quyết định chủ kênh và ghi rõ là thử nối tiếp (không coi như A/B ngẫu nhiên).
 
@@ -40,9 +40,9 @@
 
 ### Tiêu đề khuyến nghị (copy `1` dòng)
 ```text
-Làm Đĩ · Tập 3 | Quần Trắng Bị Gọi Là Đĩ — Ai Đẩy Huyền?
+Làm Đĩ · Tập 3 | Chỉ Vì Mặc Quần Trắng Mà Bị Gọi Là Đĩ?
 ```
-*(Bản an toàn đề xuất/quảng cáo: `Chỉ Vì Quần Trắng, Ai Đẩy Huyền Sa Ngã? | Làm Đĩ · Tập 3`)*
+*(Bản an toàn đề xuất/quảng cáo: `Mặc Quần Trắng Mà Bị Chửi Mất Nết? | Làm Đĩ · Tập 3`)*
 
 ### Mô tả video (dán nguyên khối)
 ```text
