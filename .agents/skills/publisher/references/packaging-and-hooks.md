@@ -119,7 +119,14 @@ Design from the audience promise, not a prescribed layout. Use focal hierarchy, 
 
 ### Mobile safe zones
 
-For long 16:9, reserve time badge clearance, verify the key subject is readable at phone scale, and do not obscure critical detail. For 9:16, conservative working text zone 20–65% height; avoid top 15% and bottom 26% for mandatory text; check side controls and actual platform/account previews (YouTube Shorts and Facebook Reels differ). Treat these as internal design margins, not universal platform measurements. Essential provenance labels remain where required; keep text legible without unnecessary badges.
+For long 16:9, reserve the **bottom-right duration-badge corner** (e.g., `x >= 84%, y >= 80%` — **never place channel logo seals or text there**), verify the key subject is readable at `160×90 px` phone scale, and do not obscure critical detail. For 9:16, conservative working text zone 20–65% height; avoid top 15% and bottom 26% for mandatory text (keep Short CTA pointers clear above YouTube's bottom-left `Related Video` chip zone); check side controls and actual platform/account previews (YouTube Shorts and Facebook Reels differ). Treat these as internal design margins, not universal platform measurements. Essential provenance labels remain where required; keep text legible without unnecessary badges.
+
+### Cold-Scroller Series Equity (Standalone Episodes & Shorts → Long Funnel)
+
+- **Episode-specific hook on thumbnails:** On a serialized story, never spend a cold viewer's split-second glance on an abstract series-wide question alone when the episode's concrete conflict is stronger. Match the thumbnail hook lines directly to **this episode's inciting scandal/turn**, avoiding word repetition with the main title block.
+- **Borrow cultural prestige in spoken CTAs:** A scrolling stranger has zero stake in *"Episode 3"*. Any spoken Short/Reel CTA driving to a long video must **name the recognizable work title and author** (e.g., *“[Work Title], by [Author]”*), not just an internal episode number, and preserve the niche's typography/visual grammar ([Cross-Format Aesthetic Continuity](../../visual-director/references/cinematic-presentation.md#1-presentation-mặc-định)).
+- **Sensitive literary words (`Test & Compare`):** When an authentic classic work contains a profanity/sensitive word, do not guess whether filters will throttle reach. Prepare up to 3 honest variants (`original classic` / `ad-safe conflict framing` / `masked character`) and test via YouTube Studio `Test & Compare` when eligible.
+- **Intentional non-sequential numbering:** If an owner intentionally posts a high-drama middle episode first with its real series number (e.g., `Episode 3`) to spark *"Where are 1 & 2?"* comment engagement, document the strategy explicitly and pair it with a warm, transparent pinned comment.
 
 ## 4. Brand consistency — niche identity, not universal palette
 
