@@ -57,7 +57,7 @@
 
 ## 5. Thông số thực chiến đã thắng (mốc chuẩn `EP01 / Tập 3`, `2027-01-01`)
 
-> *Đúc kết trực tiếp từ bản cuối đã `PASS` kiểm định độc lập và được chủ kênh duyệt (*"chôt,"*, *"ok. lưu lại các thông số đẵ thắng nhé"*): [`SERIES_EP01_SC03.md`](../Videos/lam-di-vu-trong-phung/long/vi/SERIES_EP01_SC03.md) · [`Publish-Pack-EP01.md`](../Videos/lam-di-vu-trong-phung/long/vi/publish/ep01/Publish-Pack-EP01.md) · commit `9190a6ee` / `5af04a01` / `2e8b51d3`.*
+> *Case study / mốc khởi điểm từ riêng **`EP01` (*Làm Đĩ*, tông châm biếm 1930s)** — không sao chép cứng sang *Lão Hạc*, *Chí Phèo* hay cổ tích khuyết danh. Đúc kết trực tiếp từ bản cuối đã `PASS` kiểm định độc lập và được chủ kênh duyệt (*"chôt,"*, *"ok. lưu lại các thông số đẵ thắng nhé"*): [`SERIES_EP01_SC03.md`](../Videos/lam-di-vu-trong-phung/long/vi/SERIES_EP01_SC03.md) · [`Publish-Pack-EP01.md`](../Videos/lam-di-vu-trong-phung/long/vi/publish/ep01/Publish-Pack-EP01.md) · commit `9190a6ee` / `5af04a01` / `2e8b51d3`.*
 
 ### 5a. Cấu trúc & Hình ảnh (`BP-08`)
 - **Định dạng xuất:** `1920×1080 @ 24 fps`, H.264 `yuv420p`, **`bt709/bt709/bt709/tv`**, `crf 18`, `AAC 256k 48 kHz stereo`, phụ đề mềm `subrip vie` (`0` cue trên màn tựa & End Screen).
