@@ -23,7 +23,7 @@ flowchart TD
 ## 2. When a Skill Is Right
 - **Create one** only for a repeatable multi-step workflow with a clear start and end (e.g. creating an epic, doing a task).
 - **Not a skill:** a static constraint belongs in `.agents/rules/*.md`; one-off work belongs in `Tasks/`.
-- **Existing skills** (26) to reuse before writing a new one: `pm`, `epic-planner`, `task-runner`, `skill-builder`, `niche-research`, `systems-analyst`, `editorial-angle`, `fact-ledger`, `blueprint`, `beat-sheet`, `script-writer`, `vi-adapter`, `script-polisher`, `voice-director`, `storyboard`, `visual-director`, `audio-director`, `image-producer`, `image-qa`, `plan-qa`, `release-qc`, `vidkit-operator`, `video-qa`, `vidkit-dev`, `publisher`, `analytics`.
+- **Existing skills** (27) to reuse before writing a new one: `pm`, `epic-planner`, `task-runner`, `skill-builder`, `fix-bug`, `niche-research`, `systems-analyst`, `editorial-angle`, `fact-ledger`, `blueprint`, `beat-sheet`, `script-writer`, `vi-adapter`, `script-polisher`, `voice-director`, `storyboard`, `visual-director`, `audio-director`, `image-producer`, `image-qa`, `plan-qa`, `release-qc`, `vidkit-operator`, `video-qa`, `vidkit-dev`, `publisher`, `analytics`.
 
 ## 3. Authoring Steps
 1. **Folder:** `.agents/skills/<name>/`, lowercase kebab-case verb-noun (e.g. `epic-planner`).

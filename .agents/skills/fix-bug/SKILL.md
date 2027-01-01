@@ -23,7 +23,7 @@ flowchart TD
     Review --> Verdict{"Verdict == PASS?"}
     Verdict -- "Execution defect" --> Fix
     Verdict -- "Design defect" --> Escalate
-    Verdict -- "PASS" --> Commit["6. Atomic Commit & Push<br/>Single fix: commit to main (no PR, D-173)"]
+    Verdict -- "PASS" --> Commit["6. Atomic Commit & Push<br/>Single fix: commit to main or wip/<niche> (no PR, D-173)"]
     Commit --> Done(["Done"])
 ```
 
@@ -52,13 +52,13 @@ flowchart TD
 - **Visual & audio output proof:** For any change affecting rendered frames, motion, FX, or audio mix, inspect real output directly (`>= 3 fps` contact sheet via `video-frame` for visuals; `--audio-only` remix or measured sample/stem metrics for audio) per `.agents/rules/vidkit-code-rules.md` §7.3a.
 
 ## 6. Verification & Green-Gate Escapes
-- **Tests:** Run the relevant scope in `tools/vidkit/run_tests.py` (`--changed`, `--module <name>`, or `--full` for shared/cross-module changes). Report which test levels actually ran; never silently skip media tests (`VIDKIT_SKIP_MEDIA=1` must be explicitly stated).
+- **Tests:** Run the relevant scope in `tools/vidkit/run_tests.py` (`--changed`, `--module <name>`, or `--full` for shared/cross-module changes). Report which test levels actually ran; never silently skip media/regression tests (`VIDKIT_SKIP_MEDIA=1` / `VIDKIT_SKIP_REGRESSION=1` must be explicitly stated).
 - **Doc guard:** When docs, rules, tasks, or skills change, run `python .github/scripts/check_docs.py` (and `python .github/scripts/status_page.py` if tracked status changed).
-- **Design & docs sync:** Update affected `modules/<module>.md`, `docs/USAGE.md`, `Docs/VOCABULARY/README.md`, or `KNOWN_DEFECTS` (`tools/vidkit/tests/module/architecture/test_traceability.py`) in the same commit.
+- **Design & docs sync:** Update affected `tools/vidkit/docs/modules/<module>.md`, `tools/vidkit/docs/USAGE.md`, `Docs/VOCABULARY/README.md`, or `KNOWN_DEFECTS` (`tools/vidkit/tests/module/architecture/test_traceability.py`) in the same commit.
 - **Green-gate escape:** When a live defect slipped past an existing test, guard, or review checklist and the same blind spot remains open elsewhere, ship the automated test/guard closing it in the same commit and record the lesson in the task `## Notes` or `Docs/Evidence/`.
 
 ## 7. Independent Review & Atomic Commit
-1. **Independent review (never self-certify):** Spawn a fresh-context reviewer subagent given the defect evidence, diff, relevant rules/contracts, and rendered/audio proof (Constitution §1, `vidkit-code-rules.md` §7). Re-review fixes for any blocking or needs-fixing findings. State the review scope and round limit clearly.
+1. **Independent review (never self-certify):** Spawn a fresh-context reviewer subagent given the defect evidence, diff, relevant rules/contracts, and rendered/audio proof (Constitution §1, `vidkit-code-rules.md` §7). Re-review fixes for any blocking or needs-fixing findings. State the review scope, round limit, and context-only (same-model) independence limit in the log (`vidkit-code-rules.md` §7.2).
 2. **Atomic commit:** Ship the fix, its regression test, and synced design/doc updates in one `fix:` commit. Include in the commit body (or task `## Notes`):
    - **Root cause:** exact `file:line` and mechanism.
    - **Corrective action:** what changed and why it fixes the family.
