@@ -25,7 +25,7 @@
 | `02-banner/` | `banner-2560x1440.jpg` | Ảnh biểu ngữ kênh (tên + slogan gọn trong vùng an toàn `1235×338` giữa ảnh) |
 | `03-watermark/` | `watermark-150x150-transparent.png` *(+`500`)* | Dấu chìm video góc dưới phải (bấm đăng ký) |
 | `04-logo/` | Ngang sáng/tối, dọc, biểu tượng `1000×1000` (nền trong suốt) | Chèn tài liệu, video, mạng xã hội |
-| `05-thumbnail/` | Mẫu `1280×720` (ví dụ + trống) | Tham chiếu bố cục cơ bản (chữ nửa trái, góc dưới phải tránh mốc giờ YouTube; thumbnail xuất thật có thể dùng `1920×1080` theo từng tập) |
+| `05-thumbnail/` | Mẫu `1280×720` (ví dụ + trống) | Tham chiếu bố cục cơ bản (chữ nửa trái, góc dưới phải tránh mốc giờ YouTube). **Chuẩn thắng thực chiến (`BP-08`, `CH-10 §5c`):** xuất `1920×1080` JPEG `< 0.85 MiB`, cụm **`[VĂN VỞ NỔI LOẠN]`** đỏ + **`[TẬP N]`** viền vàng đồng `#C5A059`, `2` dòng hook `#F46652` bám thẳng xung đột của tập, **cấm đặt logo tròn góc dưới phải**. |
 | `06-shorts/` | `shorts-cover-template-1080x1920.jpg` | Bìa Shorts / khung dọc |
 | `07-end-screen/` | `end-screen-clean` & `guide-1920x1080.jpg` | Mẫu nền giấy cũ dự phòng *(riêng video phim tối `AMN-16` ưu tiên bộ `BP-07` chiaroscuro tại [`Series-Packaging-and-End-Screen.md`](Series-Packaging-and-End-Screen.md))* |
 | `08-intro-outro/` | `intro-title-card` & `outro-card-1920x1080.jpg` | Thẻ mở/kết phong cách giấy cũ (trailer kênh / bài phân tích) |
