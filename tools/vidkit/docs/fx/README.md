@@ -65,7 +65,8 @@ Không có hàng mới trong bảng ở mục 1: đây là khóa mới của cá
 | :--- | :--- | :--- |
 | FX-06 Split compare | `layout` (`"rows"` \| `"columns"`), `marks`, `sources` | hai ảnh cạnh nhau (trái và phải) với vạch chia dọc; nhấn FX-24 (gạch chân, tô sáng, khung) trong nửa của từng ảnh; mỗi ảnh một dòng nguồn riêng |
 | FX-07, FX-09, FX-10 thẻ | `column` | thẻ nằm trong một cột của khung, hai thẻ đứng cạnh nhau, chữ giữ cỡ của thẻ toàn khung (`ColumnCardPainter`) |
-| FX-22 Object caption | `at`, `align`, `size` | chú thích đặt cạnh vật thể, trong vùng an toàn, cỡ chữ đọc được trên điện thoại |
+| FX-22 Object caption | `at`, `align`, `size`, `style`, `edge`, `tracking`, `accent`, `text_colour`, `rule_opacity`, `scrim`, `drift_px` | chú thích đặt cạnh vật thể; `style: "literary"` (PRO-026) dùng nhãn hồi nhỏ giãn chữ + đường kẻ mảnh mờ + câu chủ đề in nghiêng có chân trên chuyển tối góc mềm (`ObjectCaption._draw_literary`) |
+| FX-29 Editorial title | `style`, `mode`, `tracking`, `sub_tracking`, `accent`, `text_colour`, `rule_opacity`, `letterbox_rules`, `scrim`, `background`, `drift_px` | `style: "literary"` (PRO-026) bỏ 2 đường viền ngang letterbox và vầng xám giữa khung; hỗ trợ `mode: "title"` và `mode: "quote"` (`EditorialTitle._draw_literary`) |
 | Dòng nguồn (FX-19 và `SourceLineLayer`) | `source_y`, `source_column` của mục và của cảnh | đặt dòng nguồn thấp hơn hay trong một cột, để không đè dòng chữ đầu của trang tài liệu |
 
 Demo: một khung nhỏ cho mỗi khóa trong [demos/fx/gaps](../../demos/fx/gaps/README.md).

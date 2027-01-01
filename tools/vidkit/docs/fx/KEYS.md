@@ -97,6 +97,7 @@ Chỉ hai nhóm bảng áp dụng cho `timeline.json` (D-213): **Khóa chung c�
 | `seconds` | `number` | — | Thời lượng phát tính bằng giây. |
 | `loop` | `bool` | `False` | Lặp lại cho tới `until`. |
 | `fade` | `any` | — | Thời gian mờ vào/ra (một số hoặc `[vào, ra]`). |
+| `gain_mode` | `string` | `relative` | Chế độ mức SFX: `relative` (mặc định, trừ `file_mean_db`) hoặc `absolute` (dB gốc). (chọn: `relative`, `absolute`) |
 
 ## Khóa nhạc nền (`music`)
 
@@ -410,12 +411,20 @@ Chỉ hai nhóm bảng áp dụng cho `timeline.json` (D-213): **Khóa chung c�
 
 | Khóa | Kiểu | Mặc định | Mô tả |
 |---|---|---|---|
-| `name` | `string` | — | Tên hiện vật. |
-| `lines` | `list` | — | Các dòng phụ (bảo tàng, số hiệu, nguồn ảnh). |
+| `name` | `string` | — | Tên hiện vật hoặc nhãn hồi. |
+| `lines` | `list` | — | Các dòng phụ (bảo tàng, số hiệu, nguồn ảnh hoặc câu chủ đề). |
 | `top` | `number` | — | Tọa độ đỉnh khối chú thích. |
 | `at` | `point` | — | Tọa độ `[x, y]` đặt cạnh vật thể. |
 | `align` | `string` | — | Căn lề khối chú thích. |
-| `size` | `integer` | — | Cỡ chữ chú thích. |
+| `size` | `integer` | — | Cỡ chữ chú thích (trong `literary` là cỡ câu chủ đề). |
+| `edge` | `number` | — | Thời gian mờ vào/ra (giây). |
+| `style` | `string` | `default` | Phong cách hiển thị (`default` hoặc `literary`, PRO-026). (chọn: `default`, `literary`) |
+| `tracking` | `number` | `0.24` | Độ giãn chữ nhãn hồi trong `literary`. |
+| `accent` | `rgb` | — | Màu nhấn đường kẻ mảnh. |
+| `text_colour` | `rgb` | — | Màu chữ chính. |
+| `rule_opacity` | `number` | `0.55` | Độ đục đường kẻ mảnh (0 đến 1). |
+| `scrim` | `number` | `0.72` | Độ tối góc lan mềm trong `literary` (0 đến 1). |
+| `drift_px` | `number` | — | Biên độ trượt dọc nhẹ khi tan vào (pixel tham chiếu). |
 
 ## Hiệu ứng `FX-23`
 
@@ -496,12 +505,23 @@ Chỉ hai nhóm bảng áp dụng cho `timeline.json` (D-213): **Khóa chung c�
 | Khóa | Kiểu | Mặc định | Mô tả |
 |---|---|---|---|
 | `eyebrow` | `string` | — | Dòng đề mục nhỏ phía trên tiêu đề. |
-| `title` | `string` | — | Tiêu đề mở đầu phim tài liệu. |
+| `title` | `string` | — | Tiêu đề mở đầu phim tài liệu hoặc câu trích dẫn. |
 | `subtitle` | `string` | — | Phụ đề bên dưới tiêu đề. |
 | `x` | `number` | — | Tọa độ ngang của tiêu đề. |
 | `y` | `number` | — | Tọa độ dọc của tiêu đề. |
 | `size` | `integer` | — | Cỡ chữ tiêu đề. |
 | `edge` | `number` | — | Thời gian mờ vào/ra (giây). |
+| `style` | `string` | `default` | Phong cách hiển thị (`default` hoặc `literary`, PRO-026). (chọn: `default`, `literary`) |
+| `mode` | `string` | `title` | Chế độ thẻ trong `literary` (`title` hoặc `quote`). (chọn: `title`, `quote`) |
+| `tracking` | `number` | — | Độ giãn chữ tựa chính. |
+| `sub_tracking` | `number` | `0.08` | Độ giãn chữ dòng phụ đề. |
+| `accent` | `rgb` | — | Màu nhấn đường kẻ mảnh. |
+| `text_colour` | `rgb` | — | Màu chữ chính. |
+| `rule_opacity` | `number` | `0.55` | Độ đục đường kẻ mảnh (0 đến 1). |
+| `letterbox_rules` | `bool` | — | Hiện 2 đường viền ngang trên/dưới dải letterbox. |
+| `scrim` | `bool` | — | Hiện vầng tối mờ giữa khung. |
+| `background` | `rgb` | — | Màu nền phẳng tùy chọn phủ toàn khung. |
+| `drift_px` | `number` | `0.0` | Biên độ trượt dọc nhẹ khi tan vào (pixel tham chiếu). |
 
 ## Hiệu ứng `adjust`
 
@@ -536,6 +556,8 @@ Chỉ hai nhóm bảng áp dụng cho `timeline.json` (D-213): **Khóa chung c�
 | `vignette` | `any` | — | Cường độ vignette hoặc soft. |
 | `letterbox_ratio` | `number` | — | Tỷ lệ thanh đen trên chiều cao. |
 | `letterbox_px_1080` | `number` | — | Chiều cao thanh đen tính ở 1080p. |
+| `span_offset` | `number` | — | Độ lệch thời gian theo giây khi nối liên tục nhiều clip cùng shot (`D-251`). |
+| `total_seconds` | `number` | — | Tổng thời lượng của shot liên tục theo giây (`D-251`). |
 
 ## Hiệu ứng `comic-bubble`
 
@@ -597,6 +619,8 @@ Chỉ hai nhóm bảng áp dụng cho `timeline.json` (D-213): **Khóa chung c�
 | `motion_kind` | `string` | — | Chuyển động nhẹ: `static` (mặc định), `breath`, `bob`, `slide_in`, `parallax`. |
 | `amplitude_ratio` | `number` | — | Biên độ theo phần khung (mặc định 0,015). |
 | `period_seconds` | `number` | — | Chu kỳ (giây, phải trên 0 khi có chuyển động). |
+| `span_offset` | `number` | — | Độ lệch pha theo giây khi nối liên tục nhiều clip cùng plate (`D-251`). |
+| `total_seconds` | `number` | — | Tổng thời lượng của shot liên tục theo giây (`D-251`). |
 
 ## Hiệu ứng `comic-panel`
 

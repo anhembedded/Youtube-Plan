@@ -81,7 +81,7 @@ class CellGridFactory(LayerFactory):
 
 
 class EditorialTitleFactory(LayerFactory):
-    """FX-29: full-bleed documentary opening title lower-third with gradient scrim and bronze rule."""
+    """FX-29: full-bleed documentary opening title or literary borderless title/quote card (PRO-026)."""
 
     def make(self, spec: BaseLayerSpec | dict, scope: SceneScope) -> Layer:
         if isinstance(spec, dict):
@@ -90,8 +90,14 @@ class EditorialTitleFactory(LayerFactory):
         title = str(raw.get("title", ""))
         if not title:
             raise VidkitError("the FX-29 entry has no `title`", scene=scope.name, fix="add `title` to the entry")
-        opts = options_of(spec, scope, numbers=("x", "y", "edge"))
+        opts = options_of(spec, scope, numbers=("x", "y", "edge", "tracking", "sub_tracking", "rule_opacity", "drift_px"), colours=("accent", "text_colour", "background"))
         if "size" in raw:
             opts["size"] = int(raw["size"])
+        for key in ("style", "mode"):
+            if key in raw:
+                opts[key] = str(raw[key])
+        for key in ("letterbox_rules", "scrim"):
+            if key in raw:
+                opts[key] = bool(raw[key])
         return EditorialTitle(title, span_of(spec, scope), eyebrow=str(raw.get("eyebrow", "")),
                               subtitle=str(raw.get("subtitle", "")), **opts)

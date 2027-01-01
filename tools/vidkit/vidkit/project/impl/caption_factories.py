@@ -9,6 +9,7 @@ from ..contracts.video_builder import LayerFactory
 from ..models.caption_layer_specs import DatelineLayerSpec, EndCardLayerSpec, MiniMapLayerSpec, ObjectCaptionLayerSpec, SourceTagLayerSpec
 from ..models.video_build import SceneScope
 from .factory_helpers import lookup, span_of
+from .gap_factories import options_of
 from .scene_file_reader import parse_layer_spec
 
 __all__ = ["DatelineFactory", "EndCardFactory", "MiniMapFactory", "ObjectCaptionFactory", "SourceTagFactory"]
@@ -45,7 +46,7 @@ class DatelineFactory(LayerFactory):
 
 
 class ObjectCaptionFactory(LayerFactory):
-    """FX-22: museum object detail caption."""
+    """FX-22: museum object detail caption or literary chapter label (PRO-026)."""
 
     def make(self, spec: ObjectCaptionLayerSpec | dict, scope: SceneScope) -> Layer:
         if isinstance(spec, dict):
@@ -53,9 +54,10 @@ class ObjectCaptionFactory(LayerFactory):
         if not spec.name:
             raise VidkitError("the FX-22 entry has no `name`", scene=scope.name, fix="add `name` to the entry")
         extra = {"top": spec.top} if spec.top is not None else {}
-        for key in ("at", "align", "size"):
+        extra.update(options_of(spec, scope, numbers=("edge", "tracking", "rule_opacity", "scrim", "drift_px"), pairs=("at",), colours=("accent", "text_colour")))
+        for key in ("align", "size", "style"):
             if spec.extra.get(key) is not None:
-                extra[key] = tuple(spec.extra[key]) if key == "at" else spec.extra[key]
+                extra[key] = spec.extra[key]
         return ObjectCaption(spec.name, span_of(spec, scope), spec.lines, **extra)
 
 
