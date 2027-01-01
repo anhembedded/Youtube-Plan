@@ -1766,3 +1766,45 @@
 | `SFX-165` | SFX-121_old-ceiling-fan-slow-creak.mp3 · `assets/sfx/SFX-121_old-ceiling-fan-slow-creak.mp3` | Docs/Resources/Audio/SFX | In-house |
 | `SFX-166` | SFX-122_foggy-gray-harbor-steamship-1930.mp3 · `assets/sfx/SFX-122_foggy-gray-harbor-steamship-1930.mp3` | Docs/Resources/Audio/SFX | In-house |
 | `SFX-167` | SFX-123_distant-night-steam-train-whistle.mp3 · `assets/sfx/SFX-123_distant-night-steam-train-whistle.mp3` | Docs/Resources/Audio/SFX | In-house |
+| `VA-2879` | SC01-KF02_BLK_pure.png · `assets/img/SC01-KF02_BLK_pure.png` | Pure #000000 title card background for SC01-KF02_BLK (TASK-045) | In-house |
+| `BGM-148` | BGM-43_hanoi-1930-wedding-diegetic_lpf.mp3 · `assets/bgm/BGM-43_hanoi-1930-wedding-diegetic_lpf.mp3` | Derived worldized LPF (680 Hz) copy of BGM-43 for SC-09 closed bedroom door (TASK-045) | In-house |
+| `SFX-168` | SFX-90_wedding-banquet-glasses-murmur_lpf.mp3 · `assets/sfx/SFX-90_wedding-banquet-glasses-murmur_lpf.mp3` | Derived worldized LPF (720 Hz) copy of SFX-90 for SC-09 closed bedroom door (TASK-045) | In-house |
+| `VA-2880` | END-01-v2.png · `assets/img/END-01-v2.png` | images/epilogue-20261229 (owner approved 2026-12-30) | In-house |
+| `VA-2881` | END-03-v6.png · `assets/img/END-03-v6.png` | images/epilogue-20261229 (owner approved 2026-12-30) | In-house |
+| `VA-2882` | END-05-v2.png · `assets/img/END-05-v2.png` | images/epilogue-20261229 (owner approved 2026-12-30) | In-house |
+| `VA-2883` | END-07-v2.png · `assets/img/END-07-v2.png` | images/epilogue-20261229 (owner approved 2026-12-30) | In-house |
+| `VA-2884` | END-09-v2.png · `assets/img/END-09-v2.png` | images/epilogue-20261229 (owner approved 2026-12-30) | In-house |
+| `VA-2885` | END-01-bg.png · `assets/img/hero/END-01/END-01-bg.png` | images/hero-2.5d-20261229/END-01 (2026-12-29 Drive copy; pre-feather archive) | In-house |
+| `VA-2886` | END-01-subject.png · `assets/img/hero/END-01/END-01-subject.png` | images/hero-2.5d-20261229/END-01 (2026-12-29 Drive copy; pre-feather archive) | In-house |
+| `VA-2887` | END-01-fg.png · `assets/img/hero/END-01/END-01-fg.png` | images/hero-2.5d-20261229/END-01 (2026-12-29 Drive copy; pre-feather archive) | In-house |
+| `VA-2888` | END-03-bg.png · `assets/img/hero/END-03/END-03-bg.png` | images/hero-2.5d-20261229/END-03 (2026-12-29 Drive copy; pre-feather archive) | In-house |
+| `VA-2889` | END-03-subject.png · `assets/img/hero/END-03/END-03-subject.png` | images/hero-2.5d-20261229/END-03 (2026-12-29 Drive copy; pre-feather archive) | In-house |
+| `VA-2890` | END-03-fg.png · `assets/img/hero/END-03/END-03-fg.png` | images/hero-2.5d-20261229/END-03 (2026-12-29 Drive copy; pre-feather archive) | In-house |
+| `VA-2891` | END-05-bg.png · `assets/img/hero/END-05/END-05-bg.png` | images/hero-2.5d-20261229/END-05 (2026-12-29 Drive copy; pre-feather archive) | In-house |
+| `VA-2892` | END-05-subject.png · `assets/img/hero/END-05/END-05-subject.png` | images/hero-2.5d-20261229/END-05 (2026-12-29 Drive copy; pre-feather archive) | In-house |
+| `VA-2893` | END-05-fg.png · `assets/img/hero/END-05/END-05-fg.png` | images/hero-2.5d-20261229/END-05 (2026-12-29 Drive copy; pre-feather archive) | In-house |
+| `VA-2894` | END-07-bg.png · `assets/img/hero/END-07/END-07-bg.png` | images/hero-2.5d-20261229/END-07 (2026-12-29 Drive copy; pre-feather archive) | In-house |
+| `VA-2895` | END-07-subject.png · `assets/img/hero/END-07/END-07-subject.png` | images/hero-2.5d-20261229/END-07 (2026-12-29 Drive copy; pre-feather archive) | In-house |
+| `VA-2896` | END-07-fg.png · `assets/img/hero/END-07/END-07-fg.png` | images/hero-2.5d-20261229/END-07 (2026-12-29 Drive copy; pre-feather archive) | In-house |
+| `VA-2897` | END-09-bg.png · `assets/img/hero/END-09/END-09-bg.png` | images/hero-2.5d-20261229/END-09 (2026-12-29 Drive copy; pre-feather archive) | In-house |
+| `VA-2898` | END-09-subject.png · `assets/img/hero/END-09/END-09-subject.png` | images/hero-2.5d-20261229/END-09 (2026-12-29 Drive copy; pre-feather archive) | In-house |
+| `VA-2899` | END-09-fg.png · `assets/img/hero/END-09/END-09-fg.png` | images/hero-2.5d-20261229/END-09 (2026-12-29 Drive copy; pre-feather archive) | In-house |
+| `SFX-169` | SFX-81_hanoi-1930-red-light-street-night.mp3 · `assets/sfx/SFX-81_hanoi-1930-red-light-street-night.mp3` | Docs/Resources/Audio/SFX (Epilogue A_END) | In-house |
+| `SFX-170` | SFX-82_fountain-pen-debt-ledger-turn.mp3 · `assets/sfx/SFX-82_fountain-pen-debt-ledger-turn.mp3` | Docs/Resources/Audio/SFX (Epilogue A_END) | In-house |
+| `SFX-171` | SFX-83_vintage-wedding-room-quiet.mp3 · `assets/sfx/SFX-83_vintage-wedding-room-quiet.mp3` | Docs/Resources/Audio/SFX (Epilogue A_END) | In-house |
+| `SFX-172` | SFX-84_hanoi-1930-cafe-after-rain-tram.mp3 · `assets/sfx/SFX-84_hanoi-1930-cafe-after-rain-tram.mp3` | Docs/Resources/Audio/SFX (Epilogue A_END) | In-house |
+| `SFX-173` | SFX-85_hanoi-1930-morning-schoolyard-bell.mp3 · `assets/sfx/SFX-85_hanoi-1930-morning-schoolyard-bell.mp3` | Docs/Resources/Audio/SFX (Epilogue A_END) | In-house |
+| `SFX-174` | SFX-88_rain-wet-street-night_warm.mp3 · `assets/sfx/SFX-88_rain-wet-street-night_warm.mp3` | Derived LPF copy of SFX-88 (HP 110 Hz, LP 2.4 kHz, SC-14 indoor rain warmth) | In-house |
+| `BGM-149` | BGM-47_hanoi-1930-huyen-moonlight-theme.mp3 · `assets/bgm/BGM-47_hanoi-1930-huyen-moonlight-theme.mp3` | Spotting Map Option C — Huyền moonlight theme (SC-05/07/11) | In-house |
+| `BGM-150` | BGM-48_saigon-1930-rain-quiet-despair.mp3 · `assets/bgm/BGM-48_saigon-1930-rain-quiet-despair.mp3` | Spotting Map Option C — Saigon rain quiet despair (SC-14) | In-house |
+| `BGM-151` | BGM-49_hanoi-1930-broken-marriage-cold.mp3 · `assets/bgm/BGM-49_hanoi-1930-broken-marriage-cold.mp3` | Spotting Map Option C — Broken marriage cold drone (SC-03.01/08/11/12/13) | In-house |
+| `BGM-152` | BGM-50_hanoi-1930-diary-dignity-theme.mp3 · `assets/bgm/BGM-50_hanoi-1930-diary-dignity-theme.mp3` | Spotting Map Option C — Diary dignity theme (SC-16/17/19 CHỦ KÊNH) | In-house |
+| `BGM-153` | BGM-51_hanoi-1930-hollow-au-hoa-waltz.mp3 · `assets/bgm/BGM-51_hanoi-1930-hollow-au-hoa-waltz.mp3` | Spotting Map Option C — Hollow Âu hóa waltz (SC-03/03.01/06/10) | In-house |
+| `BGM-154` | BGM-52_hanoi-1930-first-blush-youth.mp3 · `assets/bgm/BGM-52_hanoi-1930-first-blush-youth.mp3` | Spotting Map Option C — First blush youth theme (SC-02/04/05) | In-house |
+| `BGM-155` | BGM-53_hanoi-1930-racetrack-mirage-tango.mp3 · `assets/bgm/BGM-53_hanoi-1930-racetrack-mirage-tango.mp3` | Spotting Map Option C — Racetrack mirage tango (SC-10) | In-house |
+| `BGM-156` | BGM-54_hanoi-1930-exile-night-train.mp3 · `assets/bgm/BGM-54_hanoi-1930-exile-night-train.mp3` | Spotting Map Option C — Exile night train (SC-13/15) | In-house |
+| `BGM-157` | BGM-55_hanoi-1930-red-lantern-solitude.mp3 · `assets/bgm/BGM-55_hanoi-1930-red-lantern-solitude.mp3` | Spotting Map Option C — Red lantern solitude (SC-01/15) | In-house |
+| `BGM-158` | BGM-56_hanoi-1930-dawn-awakening-coda.mp3 · `assets/bgm/BGM-56_hanoi-1930-dawn-awakening-coda.mp3` | Spotting Map Option C — Dawn awakening coda (SC-20) | In-house |
+| `BGM-159` | BGM-36_hanoi-1930-school-courtyard_lra.mp3 · `assets/bgm/BGM-36_hanoi-1930-school-courtyard_lra.mp3` | LRA-compressed derived copy of BGM-36 (14.3->10.8 LU, SC-02) | In-house |
+| `BGM-160` | BGM-44_hanoi-1930-parlor-dance-muffled_lra.mp3 · `assets/bgm/BGM-44_hanoi-1930-parlor-dance-muffled_lra.mp3` | LRA-compressed derived copy of BGM-44 (12.6->7.4 LU, SC-06/10) | In-house |
+| `BGM-161` | BGM-45_hanoi-1930-diary-motif_lra.mp3 · `assets/bgm/BGM-45_hanoi-1930-diary-motif_lra.mp3` | LRA-compressed derived copy of BGM-45 (19.6->12.6 LU, SC-04/15) | In-house |

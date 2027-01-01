@@ -32,7 +32,7 @@ Read `video-sound` (`.agents/skills/vidkit-operator/references/inspection.md`) b
 | AU-3 | Loudness range | report only; a sudden jump between scenes is a P1 (re-listen where `ebur128` momentary loudness jumps) |
 | AU-4 | Silence | none ≥ 0.8 s inside speech (`silencedetect`, SRC-282); the tail after the last word is the end card |
 | AU-5 | First speech | starts ≤ 0.5 s (e.g.; the hook, `AX-1`) |
-| AU-6 | Effects against speech | effects under the voice, none masking a word (`CH-11`, D-039); no music |
+| AU-6 | Effects against speech | effects under the voice, none masking a word (`CH-11`, D-039); *"no music"* applies only to music-free niches — scored niches check `AU-9` & `pack.json` |
 | AU-7 | Names and terms | read the IPA table of the script against the voice; the assistant cannot hear, so this row is the owner's or a listener's |
 | AU-8 | Phone speaker | speech clear on a phone speaker: the owner's phone check (Editor-Brief §8) |
 | AU-9 | BGM audibility & DM&E stem balance (`video-sound` / `VIDKIT_EXPORT_STEMS`) | scored documentary music bed measures in `8–15 dB` under voice (`<= 16.5 dB` `AMN-13` `BP-08`; no unintended `SOUND-QUIET`); for illustrated narrative (`cinematic-presentation.md §5`, `stem-v2`), measure exported `D/M/E` stems **per section** (confirm Pocket EQ active, diegetic music audible in source space & worldized LPF drop behind closed barriers, required `06b` Foley present, `0` `-40 dB` silences) |

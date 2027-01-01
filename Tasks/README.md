@@ -29,6 +29,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [PRO-023](proposal/PRO-023.md) | Rút gọn các điểm owner phải duyệt mỗi video về ba | ✅ Accepted một phần ([D-227](../Docs/Decisions/D-227_accept-pro023-three-approval-points.md)) → [EPIC-050](epics/EPIC-050_video-process-fewer-approvals/README.md) | 2026-12-15 |
 | [PRO-024](proposal/PRO-024.md) | AMN-15 Short · thử Learn through Comedy trên Pilot 01 | ✅ Accepted v0.2 ([D-230](../Docs/Decisions/D-230_amn15-approve-pro024-short-pilot.md)) | 2026-12-16 |
 | [PRO-025](proposal/PRO-025.md) | AMN-17 BÓC NGHĨA, Discover mỏng cho ngách châm biếm xã hội bằng tiếng Việt | ✅ Accepted B ([D-238](../Docs/Decisions/D-238_amn17-discover-only-cap-exception.md)) | 2026-12-19 |
+| [PRO-026](proposal/PRO-026.md) | Nâng cấp thẩm mỹ điện ảnh cho `FX-22` và `FX-29` (ngôn ngữ chữ văn học thập niên 1930, `AMN-16`) | ✅ Accepted B | 2027-01-01 |
 
 ## Epics
 

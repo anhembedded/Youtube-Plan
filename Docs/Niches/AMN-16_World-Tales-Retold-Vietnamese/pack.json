@@ -42,6 +42,7 @@
     "luma_floor": 0.0,
     "source_line": false,
     "text_overlap": true,
+    "bed_db_range": [10, 16],
     "safe_zone": {"portrait": {"top": 288, "bottom": 499}}
   },
   "subtitles": {
@@ -86,7 +87,7 @@
     "lufs": -14.0,
     "true_peak_db": -1.5
   },
-  "bed_below_db": [10, 30],
+  "bed_below_db": [0, 30],
   "focus_height": 0.5,
   "sheet_step": 1.0
 }
