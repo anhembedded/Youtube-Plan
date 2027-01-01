@@ -1,5 +1,7 @@
 # 19 — Prompt kịch bản + prompt neo cải thiện (mắt người tự nhiên, không đỏ quỷ)
 
+> **Cập nhật 31/12/2026 (rule 20):** mục B dưới đây (prompt neo cải thiện) đã được thay bằng `20_RULE_PROMPT_NEO_CHARACTER_CHOT.md` theo hình character Chí Phèo bổ sung owner duyệt; khóa mắt người tự nhiên ở file này vẫn bắt buộc và đã nằm trong rule 20. Prompt kịch bản mục A giữ nguyên hiệu lực.
+>
 > Owner chốt 31/12/2026 sau lỗi neo Chí Phèo mắt đỏ như quỷ: **viết lại cả prompt kịch bản lẫn prompt neo**. Nguyên nhân gốc: kịch bản/prompt dùng chữ "say dữ / quỷ dữ / dữ chửi" mà không khóa ngoại hình, AI hiểu theo nghĩa đen và vẽ mắt đỏ phát sáng. Từ nay hai prompt dưới đây là bản hiện hành; rule 18 vẫn giữ prompt identity gốc của owner nhưng phải cộng thêm khóa mắt ở rule này (đã đồng bộ vào rule 18).
 >
 > Liên quan bắt buộc: rule 10 (bảng nhận diện + vật phẩm), rule 12 (hình điện ảnh), rule 17 (tâm lý hành vi giọng), rule 18 (neo identity + vật phẩm kèm theo).
