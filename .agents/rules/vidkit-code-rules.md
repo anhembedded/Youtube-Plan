@@ -66,6 +66,7 @@ A fix is not done until the same commit adds a regression test named `test_regre
 6. Errors are subclasses of one `VidkitError` and name the file, scene and second at fault and how to fix it (VK-42).
 7. A new third-party package is a Tier C decision: never add it in a code change (D-067).
 8. The minimum Python version is written once in `tools/vidkit/pyproject.toml` (3.12, the version of CI; tested locally on 3.13; lower versions untested).
+9. **Design docs cite symbols, not line numbers:** documents under `tools/vidkit/docs/` cite code as `` `<path>.py` → `<symbol>` `` (class, function, method, constant), never bare line numbers that drift on unrelated edits. Point-in-time records (bug findings, commit bodies, task notes) may cite `file:line` when paired with the commit SHA read.
 
 ## 6. Definition of done for a change in `tools/vidkit/`
 A change is done only when: it cites the `VK-nn` it serves; its tests exist at the right level and pass in the scope in §3; a fixed bug has its regression test (§4); the full suite includes import-direction and public API checks; the SPEC and SAD change in the same commit if the change touches them; and `python3 .github/scripts/check_docs.py` passes.
