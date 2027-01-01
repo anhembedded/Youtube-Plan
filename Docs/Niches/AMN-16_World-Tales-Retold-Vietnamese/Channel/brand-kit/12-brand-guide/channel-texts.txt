@@ -1,0 +1,46 @@
+VĂN VỞ NỔI LOẠN — văn bản kênh (copy-paste)
+============================================
+
+TÊN KÊNH
+VĂN VỞ NỔI LOẠN
+
+SLOGAN
+Chữ nghĩa đàng hoàng, tư tưởng bất trị.
+
+MÔ TẢ KÊNH (About)
+Ở đây, những câu chuyện quen thuộc được nhìn bằng một góc nhìn khác, nơi cái thiện không phải lúc nào cũng đơn giản, cái ác không phải lúc nào cũng dễ hiểu, và mỗi câu chuyện đều có điều đáng để suy ngẫm.
+
+Không chỉ để nghe, mà còn để nghĩ.
+
+Nội dung không dành cho trẻ em.
+
+MẪU MÔ TẢ VIDEO (thay phần trong ngoặc vuông)
+[Tóm tắt 2–3 câu: câu chuyện này quen thuộc ở đâu, và kênh nhìn nó khác đi như thế nào.]
+
+Chữ nghĩa đàng hoàng, tư tưởng bất trị.
+Đăng ký VĂN VỞ NỔI LOẠN để nghe câu chuyện tiếp theo: [link kênh]
+
+Chương:
+00:00 [Mở đầu]
+[mm:ss] [Tên chương]
+
+#VanVoNoiLoan #[hashtag theo tác phẩm] #[hashtag theo chủ đề]
+
+Nội dung không dành cho trẻ em.
+
+BÌNH LUẬN GHIM MẪU
+Theo bạn, trong câu chuyện này ai mới thật sự là người đáng thương, và ai đáng trách?
+Kênh đọc mọi bình luận. Không chỉ để nghe, mà còn để nghĩ.
+
+TỪ KHÓA KÊNH (Channel keywords, dán vào Studio → Cài đặt → Kênh)
+văn vở nổi loạn, kể chuyện, truyện văn học, phân tích truyện, góc nhìn khác, truyện Việt Nam, văn học Việt Nam, kể chuyện đêm khuya, audio truyện, suy ngẫm
+
+CHECKLIST ĐĂNG VIDEO
+[ ] Tiêu đề: rõ câu chuyện + góc nhìn khác, tránh giật tít sai nội dung
+[ ] Thumbnail 1280×720 theo mẫu 05-thumbnail, chữ lớn đọc được trên điện thoại
+[ ] Mô tả theo mẫu trên, có chương (timestamps) nếu video dài
+[ ] Đánh dấu "Không dành cho trẻ em" (made for kids = No)
+[ ] End screen 20 giây cuối: nút đăng ký + video tiếp theo (mẫu 07-end-screen)
+[ ] Thẻ (cards) nếu nhắc tới video khác trong kênh
+[ ] Bình luận ghim câu hỏi thảo luận
+[ ] Kiểm tra phụ đề tiếng Việt trước khi công khai

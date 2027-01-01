@@ -6,7 +6,7 @@
 > - **Quy chuẩn kênh & kho chung:** [`pack.json`](../../../../pack.json) (`−14.0 LUFS`, `−1.5 dBTP`, `bed_below_db: [10, 30]`), [Voice-Acting-and-Sound-Direction.md](../../../../Channel/Voice-Acting-and-Sound-Direction.md), [BGM/README.md](../../../../../../Resources/Audio/BGM/README.md), [SFX/README.md](../../../../../../Resources/Audio/SFX/README.md), [Outro/README.md](../../../../../../Resources/Audio/Outro/README.md) (`AMN-16` **chưa** có `OUTRO-nn` riêng — **cấm** dùng `OUTRO-01` của `AMN-8`).
 > - **Kiểm chứng kho stock (`2026-12-29`):** `check_stock.py` (`--format long --lang vi`, lệnh chuẩn tại tài liệu công cụ dựng) → **exit `0`**, **`98 codes, 0 missing and not declared new`** (`9` `BGM` + `83` `SFX` đang dùng + `5` `SFX` dự phòng/ứng viên + `1` `OUTRO-01` nhắc cấm dùng; đã tạo đủ `BGM-46`, `SFX-113..123`, `SFX-124..134`, `SFX-135..151` + `Tier 2` `_take2..4` và tái dùng `SFX-51` ngày `2026-12-29`; công cụ chỉ quét `06_VISUAL_STORYBOARD.md` & `06b_AUDIO_DESIGN.md`, không quét `subframes/*.md`).
 >
-> *Thay thế hoàn toàn bản cũ `2026-12-23` (`64` cảnh, stock `pending`) và cập nhật bổ sung từ bản `2026-12-29 00:19` (đo `LUFS` thật từng file, đồng bộ `subframes/`, bổ sung `BGM` arc, `PoA`/`Worldizing`, EQ `1–4 kHz` pocket, `DM&E` stems và `GAP-09..10`).*
+> *Thay thế hoàn toàn bản cũ `2026-12-23` (`64` cảnh, stock `pending`) và cập nhật bổ sung từ bản `2026-12-29 00:19` (đo `LUFS` thật từng file, đồng bộ `subframes/`, bổ sung `BGM` arc, `PoA`/`Worldizing`, EQ `1–4 kHz` pocket, `DM&E` stems và `GAP-09..10`). **Bổ sung sản xuất thực tế `2027-01-01` (Full Score `Option C` `BGM-47..56`, bộ trộn `stem-v3`, trần tăng gain `SFX` `+6.0 dB` và dâng nhạc thủ công `Cách C` cho series) xem [§6](#6-cập-nhật-sản-xuất-thực-tế-2027-01-01--option-c-stem-v3--trần-sfx).***
 
 ## 0. Khóa âm thanh điện ảnh, `PoA` / *Worldizing*, `1–4 kHz` Pocket & `DM&E`
 
@@ -339,3 +339,41 @@
 2. **Test tắt tiếng nhìn hình + đối chiếu Foley `subframes/*.md`:** mọi nguồn âm nhìn thấy trong `06` **và `subframes/*.md`** (mưa, nền gạch ướt sau mưa tạnh, tiệc, pháo, trường đua, quạt trần, thuốc lào, tách, kéo, vở, cửa, xe, tàu) đều có cue thật hoặc lý do `intentional silence` đã ghi ở `§2`.
 3. **Test gập mono / loa điện thoại & kiểm EQ `1–4 kHz`:** kiểm tra không triệt pha, lời thoại nổi rõ trên loa điện thoại nhỏ ngay cả tại cảnh mưa/tiệc cưới (`BGM-43`, `SFX-88`, `SFX-90`), xác nhận bus `BGM`/`AMB` đã cắt pocket `2–4 dB` vùng `1–3.5 kHz`.
 4. **Retime, Stem `DM&E` & Mix Audit cuối:** khi hoàn tất đủ `785` WAV (`durations.json` sau khi duyệt gen lại `5` câu hook `SC-01` và loại `4` WAV cũ cuối `SC-01`), xuất: (a) bảng `LUFS` `19` giọng (`27` nhãn vai `voices.json`) trước–sau *(chú ý trần `−1.5 dBTP` với `BGM-35/39/43/44/45`, `SFX-131_take4`, `SFX-132_take2..4`, `SFX-149_take2`, `SFX-151` và kiểm boost `SFX-148_take2` `−59.3 LUFS`)*, (b) `below_voice_db` đo thật (`[10, 30]` theo `pack.json`), (c) `3` stem **`D` / `M` / `E`** (+ bản **`M&E`** sạch cho `EN`/`JA`), (d) xác nhận toàn video đạt **`−14.0 LUFS` / `TP ≤ −1.5 dBTP`** và ghi nhận `LRA` đo thật.
+
+## 6. Cập nhật sản xuất thực tế (`2027-01-01`) — `Option C`, `stem-v3` & trần `SFX`
+
+> *Phần này ghi nhận cấu hình âm thanh thực tế đang chạy trong `VP-907_vi` (`commit 9ec96936` & `7d38c4cb`, đã kiểm định `PASS` tại [08_FINAL_QC.md](08_FINAL_QC.md)); ghi đè các thông số `stem-v2` / `BGM-35..46` cũ ở §0b–§1 phía trên khi có khác biệt.*
+
+### 6a. Full Score `Option C` (`BGM-47..56`, độ phủ `27.5% → 67.3%`)
+
+Đã tạo bổ sung **`10` bản nhạc không lời** (`eleven_music_v2_5`, `48 kHz stereo 192 kbps`, tổng `960.24 s`, chi `13,204` tín dụng gói Creator) đăng ký đầy đủ tại [BGM/README.md](../../../../../../Resources/Audio/BGM/README.md):
+
+| Mã | Dài (`s`) | `I` (`LUFS`) | `LRA` (`LU`) | `TP` (`dBFS`) | Cụm cảnh chính trên `VP-907_vi` |
+| :--- | ---: | ---: | ---: | ---: | :--- |
+| `BGM-47` | `90.02` | `−13.1` | `6.4` | `−1.7` | `SC-05 >T083`, `SC-07`, `SC-11` đồi cỏ |
+| `BGM-48` | `120.02` | `−19.2` | `15.4` | `−1.3` | `SC-14` *(bản local giới hạn đỉnh `TP −2.3 dBFS`)* |
+| `BGM-49` | `90.02` | `−21.0` | `5.0` | `−6.7` | `SC-03.01 >T041`, `SC-08 ≥T144`, `SC-12 >T233`, `SC-13` bếp |
+| `BGM-50` | `90.02` | `−16.8` | `4.2` | `−1.4` | `SC-16`, `SC-17`, `SC-19` (`CHỦ KÊNH`) |
+| `BGM-51` | `90.02` | `−16.7` | `3.4` | `−1.1` | `SC-03`, `SC-03.01`, `SC-06`, `SC-10` |
+| `BGM-52` | `90.02` | `−16.6` | `4.1` | `−1.4` | `SC-02`, `SC-04`, `SC-05` đầu |
+| `BGM-53` | `90.02` | `−15.6` | `3.5` | `−1.0` | `SC-10` trường đua & Tân tới |
+| `BGM-54` | `120.02` | `−14.5` | `8.5` | `−0.8` | `SC-13` xé báo/ga tàu, `SC-15` tàu thủy/về Bắc |
+| `BGM-55` | `90.02` | `−20.7` | `8.4` | `−3.3` | `SC-01` nửa sau, `SC-15` 2 cửa cũ |
+| `BGM-56` | `90.02` | `−13.7` | `5.6` | `−0.4` | `SC-20` → nối mượt sang `BGM-39` (`Epilogue`) |
+
+- **Xử lý bản gốc & nối cảnh:** tạo bản nén trước `LRA` cho **`BGM-36_lra`**, **`BGM-44_lra`**, **`BGM-45_lra`** trong `VP-907_vi/assets/bgm/`; tỷ lệ chiếm sóng của `BGM-45` giảm từ **`38.9% → 1.9%`**; thay đoạn `BGM39-SC20-ENDING` cũ bằng **`BGM-56`** để xóa đường nối lặp tại `7415.62 s`; nâng `Epilogue 0–50 s` từ **`−25.7 → −13.9 LUFS`**.
+
+### 6b. Bộ trộn `stem-v3`, sửa trần tăng `SFX` (`7d38c4cb`) & `SFX-88_warm`
+
+- **Tham số `stem-v3` khóa trên [`pack.json`](../../../../pack.json):** `sidechaincompress` **`threshold=0.06 / ratio=1.8 / attack=30 ms / release=600 ms`**, `POCKET_EQ_BGM` **`−1.5 dB`**, `bed_below_db: [0, 30]`, `lint.bed_db_range: [10, 16]`.
+- **Chặn nhiễu trắng nền `SFX` (`7d38c4cb`):** giới hạn tăng gain tối đa `sfx_max_gain_db: +6.0 dB`, thêm đo `active_mean_db()` và cảnh báo `LINT-SFX-BOOST`. Riêng `SC-14` thay mưa nền bằng **`SFX-88_rain-wet-street-night_warm.mp3`** (`−23.0 dB`) và hạ `SFX-92` xuống `−26.7 dB` → mức `E_effects` `[6275–6360 s]` giảm **`−34.9 → −40.4 LUFS`**.
+- **Số đo tổng thể `full_mix.wav` (`1,435,321,678 B`):** **`I = −14.1 LUFS`**, **`LRA = 3.4 LU`**, **`TP = −2.5 dBFS`**, `0` clip.
+
+### 6c. Dâng nhạc ở đoạn trống lời mở/kết series (`CH-10` — `Cách C`) & nhạc Gen Z **`BGM-57`** (`EP01 v3`)
+
+- Vì `sidechaincompress` của `stem-v3` chỉ hạ nhẹ khi có thoại (`makeup=1`, không tự đẩy nhạc lên), để tránh bơm/giật nhạc giữa các câu thoại ngắn, bản **Tập Mũi Nhọn #1 (`EP01` — `SC-03`)** áp **`Cách C`**: tự chia cue và **dâng nhạc thủ công** tại màn tựa **`SCR-01`** (`2.8 s`), khoảng lấy hơi/nghỉ/đuôi trên **`SCR-04`** (`20.0 s`), rồi hạ êm khi lời thoại vào. Cơ chế tự động theo khoảng trống thoại toàn cục (`gap ≥ 4.0 s`) để sau khi đo thực tế trên `EP01`.
+- **Vá khoảng trống nhạc `03:05 → 04:19` trên `EP01` (`2027-01-01`, chủ kênh chốt bản `v3` nâng nhạc `+2.0 dB`):**
+  - `BGM-37` kéo đến `03:00.5` (`fade_out 0.8 s`) → nghỉ `0.48 s`.
+  - **`BGM-57`** (*Modern Gen-Z Scroll Satire*, `45.024 s`, `633` credit, `0` vocal — cắt `12.0 → 40.82 s` lấy đuôi thu gọn tự nhiên) tại **`03:00.98 → 03:29.80`** đúng đoạn bình luận *"hội đồng đạo đức vào họp"* (`M − D = −10.5 dB` ở `v3`).
+  - Nghỉ rửa tai `0.54 s` → **`BGM-47`** (`huyen-moonlight-theme`, `03:30.34 → 04:19.80`, `fade_in 2.2 s / fade_out 3.2 s`, đoạn `04:05–04:15` nở ấm `−23.7 LUFS`, `M − D = −6.0 dB` ở `v3`) → nghỉ `0.41 s` → **`BGM-49`** (`SCR-04`).
+  - Toàn bus nhạc đi qua limiter **`−1.8 dBTP`** trước khi trộn (`I = −14.0 LUFS / LRA = 5.1 LU / TP = −1.7 dBFS`, `0` clip).
