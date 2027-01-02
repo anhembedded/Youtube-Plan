@@ -99,11 +99,11 @@ Làm Đĩ, Vũ Trọng Phụng, văn học Việt Nam, kể chuyện văn học,
 
 ---
 
-## 5. Ghi chép sau khi đăng *(điền sau khi chủ kênh báo)*
+## 5. Ghi chép sau khi đăng *(cập nhật từ số liệu Studio chủ kênh dán `2027-01-02`)*
 
-- Link YouTube: `TODO`
-- Giờ đăng (giờ Việt Nam): `TODO`
-- Biến thể Title/Thumbnail chốt đăng (hoặc `Test & Compare` 3 ô): `TODO`
-- Cảnh báo bản quyền / hạn chế quảng cáo: `TODO`
-- Số phút thao tác tải lên: `TODO`
-- **Mốc đọc số liệu đầu tiên:** sau `24–48 giờ` (quan sát nhanh impressions/CTR) và chính thức sau **`7 ngày`** cùng khung giờ.
+- **Link YouTube:** https://www.youtube.com/watch?v=6s10P7TUmC0 (`6s10P7TUmC0`)
+- **Tiêu đề đã đăng thực tế:** `Chỉ Vì Mặc Quần Trắng Mà Bị Gọi Là Đĩ? | Làm Đĩ · Tập 3 - Vũ Trọng Phụng`
+- **Tuổi video tại lần đọc sớm:** ~`19 giờ` (`2027-01-02`, giờ đăng chính xác & số phút thao tác: `TODO` chủ kênh bổ sung)
+- **Kết quả chi tiết & đánh giá:** xem [`../../Results.md`](../../Results.md) *(mẫu nhỏ `34` lượt xem — **`PENDING`**, chưa kết luận nhân quả)*.
+- **Cảnh báo bản quyền / hạn chế quảng cáo:** `TODO` (chưa có ảnh chụp màn hình Studio Checks).
+- **Mốc đọc số liệu tiếp theo:** **`Day 7`** (`~2027-01-08` / `2027-01-09` cùng khung giờ), chụp kèm biểu đồ giữ chân (`Key moments for audience retention`) & bảng `Traffic sources` (`Browse` / `Suggested` / `Search`).

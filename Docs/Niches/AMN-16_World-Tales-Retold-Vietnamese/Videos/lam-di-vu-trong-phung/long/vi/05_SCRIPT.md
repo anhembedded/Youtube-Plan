@@ -1,4 +1,4 @@
-# Làm Đĩ — Script Revision 2026-12-24 (cảnh 01–20, toàn phim)
+# Làm Đĩ — Script Revision 2026-12-24 (cập nhật Tập 1 SC-01–SC-03.01 ngày 2027-01-02)
 
 ## QUY ƯỚC VOICE / DIRECTION — BẮT BUỘC KHI GEN
 
@@ -7,7 +7,7 @@
 - Mọi âm thanh chỉ nằm trong block không đọc. Không dùng block trích dẫn cho âm thanh.
 - Cảm xúc, tâm lý, gợi tình, tình tiết quan trọng khán giả cần nghe phải nằm trong VOICE của NGƯỜI DẪN hoặc thoại nhân vật. Ngoặc vuông chỉ chứa camera/hành động ngắn, ambience, Foley, nhạc có nguồn, khoảng lặng và chuyển cảnh.
 - Ambience là bed theo địa điểm chạy qua cut, không chỉ establishing 2–4 giây. Nguồn âm nhìn thấy phải nghe thấy. Vùng lặng vẫn còn room tone rất nhẹ, trừ trang giấy trắng/màn đen ngắn. Âm thanh duck dưới thoại; gain sản xuất theo LUFS đo thật.
-- **Phạm vi sync:** cảnh 01–20 theo nguyên tác mức 2, gồm khung cuối và credits. Đây là file làm việc, chưa sửa script repo canonical, chưa gen voice/hình, chưa push, chưa merge.
+- **Phạm vi sync:** cảnh 01–20 theo nguyên tác mức 2, gồm khung cuối và credits (`SC-01 → SC-03.01` đã gộp bản làm lại bám nguyên tác ngày `2027-01-02`; `SC-04 → Epilogue` giữ nguyên). Đây là file làm việc, chưa sửa script repo canonical, chưa gen voice/hình, chưa push, chưa merge.
 - **Chiến lược phát hành/kiếm tiền owner chốt 2026-12-24:** giữ nguyên nghệ thuật và gợi tình tinh tế trong script, chấp nhận video có thể bị giới hạn quảng cáo. Kênh mới ưu tiên khán giả, giờ xem, subscriber, niềm tin và định vị kênh hơn quảng cáo của riêng video flagship này. Vẫn phải tránh age restriction/strike/kéo sai khán giả bằng đóng gói reach-safe: title văn học/nhân vật lên trước, thumbnail nhật ký/giấy thú tội/hai nhẫn/cánh cửa thay vì cơ thể sexualized, 30 giây đầu sạch, hình cảnh nóng bằng bóng/gương/tay/vật chứng không zoom ngực/eo/hông hay áo sheer focal, voice không rên/thở gợi dục, description nêu ngữ cảnh văn học Vũ Trọng Phụng, báo Sông Hương, bản sách Mai Lĩnh 1939, khai self-certification trung thực và request human review nếu bị giới hạn.
 - **Ghi nghỉ giây:** thoại thường qua lại nhanh 0,35–0,45 s; thoại đau/chậm và người dẫn chuyển ý 0,65–0,85 s; hook cuối cảnh 1,2–1,6 s; khoảng lặng đau đặc biệt 2,0–3,0 s dùng tiết chế. Ghi nghỉ là nhịp dự kiến cho voice/timeline, chưa phải thời lượng voice thật.
 - **Nghỉ chuyển cảnh/chương:** ghi nghỉ sau T là toàn bộ khoảng lặng voice sau câu đó trước T kế, không cộng thêm nghỉ đầu cảnh riêng. Hook cuối cảnh 1,20–1,60 s; chuyển chương lớn/mốc đời 1,60–2,00 s chỉ khi thật cần; chuyển nhỏ cùng mạch 0,85–1,20 s; montage nén thời gian 0,45–0,65 s giữa các beat. Establishing hình, trang giấy trắng/màn đen giữ hình và J/L-cut ambience phải nằm trong khoảng nghỉ ấy, không cộng dồn thành khoảng chết; ambience cảnh mới vào trước hình (J-cut) hoặc ambience cảnh cũ kéo qua cut (L-cut) thì tai đã được dẫn, không kéo dài nghỉ thêm. Câu đầu cảnh mới vào hành động/thoại rủi ro sớm; nhảy thời gian lớn phải rõ mốc trong VOICE/montage, không trông cậy khoảng lặng dài.
@@ -21,7 +21,7 @@
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 4 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Mở thẳng trong phòng đèn đỏ. Cửa mở, ánh đỏ tràn vào; Huyền áo dài ôm eo, son đỏ, tóc đen dài xõa, mắt khô nhìn thẳng. Cuốn nhật ký trên bàn. Quý đứng chết lặng, chiếc mũ rơi xuống sàn | AMB: room tone ngôi nhà ở phố đèn đỏ, tiếng hát xa qua vách, phố đêm ngoài cửa | FOLEY: cửa mở, mũ rơi chạm gạch, nhật ký đặt xuống bàn]
 
-- **T001 · NGƯỜI DẪN · [Bình thản, nhìn thẳng] · nghỉ 1,00 s**
+- **T001 · NGƯỜI DẪN · [Mở khung] · nghỉ 1,00 s**
   > Đừng kết tội em khi chưa đọc hết.
 - **T001.01 · NGƯỜI DẪN · nghỉ 0,45 s**
   > Đó là câu đầu tiên Huyền nói với chúng tôi.
@@ -37,7 +37,7 @@
   > Huyền?
 - **T004 · NGƯỜI DẪN · nghỉ 0,85 s**
   > Phải. Chính là Huyền. Con gái ông phán, Nàng Thơ của cả trường năm nào.
-- **T004.01 · NGƯỜI DẪN · nghỉ 0,85 s**
+- **T004.01 · NGƯỜI DẪN · [Gợi ý chữ nhỏ trên màn đen sau câu này: *LÀM ĐĨ · Vũ Trọng Phụng · Sông Hương 1936 · Mai Lĩnh 1939*] · nghỉ 0,85 s**
   > Hà Nội những năm một chín ba mươi, thời Pháp thuộc.
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Giữ cận mặt Huyền một nhịp, rồi hình tối dần thành màn đen. Chỉ còn tiếng hát xa tắt dần và room tone. Trên nền đen hiện rất nhỏ: LÀM ĐĨ. Giữ đen đủ lâu để khán giả hiểu phim bắt đầu từ đây. Tiếng chén đũa trong nhà người kể vào trước hình bằng J-cut]
@@ -48,12 +48,20 @@
   > Nhưng khoan đã. Muốn biết vì sao chúng tôi gặp lại Huyền ở nơi này, phải quay về một giờ trước. Khi ấy, Quý còn ngồi trong nhà tôi.
 - **T005.01 · NGƯỜI DẪN · nghỉ 0,65 s**
   > Anh là bạn học cũ, nay dạy học tận thượng du, đã có vợ con, về Hà Nội ít hôm.
-- **T005.02 · NGƯỜI DẪN · nghỉ 0,65 s**
-  > Tôi bỏ học sớm, đi viết báo. Ăn cơm xong, tôi rủ anh ra phố đèn đỏ một vòng.
-- **T005.03 · NGƯỜI DẪN · [Hài, có cười nhẹ] · nghỉ 0,65 s**
-  > Quý nhìn tôi như tôi vừa rủ anh đi đốt trường học. Tôi tưởng anh sẽ từ chối.
-- **T007 · NGƯỜI DẪN · [Giọng hài] · nghỉ 0,65 s**
-  > Ai dè, ông thầy giáo gật đầu cái rụp. Còn tôi thì muốn xem Hà Nội về đêm đang sống thế nào để viết.
+- **T005.02 · NGƯỜI DẪN · nghỉ 0,55 s**
+  > Tôi bỏ học sớm, đi viết báo. Ăn cơm xong, vợ tôi còn lúi húi dưới bếp, tôi lấm lét nhìn trước nhìn sau rồi khẽ nháy Quý.
+- **T005.03 · NGƯỜI DẪN · nghỉ 0,35 s**
+  > Đi chơi nhé?
+- **T005.04 · QUÝ · nghỉ 0,40 s**
+  > Ừ, đi thì đi! Nhưng mà… đi đâu?
+- **T005.05 · NGƯỜI DẪN · nghỉ 0,45 s**
+  > Tửu, sắc, yên, và… đổ!
+- **T005.06 · QUÝ · nghỉ 0,50 s**
+  > Tối bất khả! Mày phải biết chứ, tao… hiện nay, ít ra tao cũng là một nhà mô phạm hẳn hoi rồi!
+- **T005.07 · NGƯỜI DẪN · nghỉ 0,55 s**
+  > Ông ghét nhất những quân đạo đức giả!
+- **T007 · NGƯỜI DẪN · [Hài nhẹ · Gợi ý góc màn hình: *Tửu, sắc, yên, đổ = rượu, gái, thuốc phiện, cờ bạc*] · nghỉ 0,65 s**
+  > Quý vênh mặt lên khinh bỉ tôi chứ không đáp. Ấy vậy mà rồi vẫn lẽo đẽo xuống bếp xin phép vợ tôi đi chơi phiếm, “vâng vâng” rõ ngoan trước lời dặn mười giờ về — xong là ra phố luôn.
 - **T007.01 · NGƯỜI DẪN · nghỉ 0,65 s**
   > Hai đứa đi qua mấy con phố tối, đến trước một ngôi nhà có ánh đèn đỏ hắt ra cửa.
 
@@ -69,12 +77,12 @@
   > Từ phòng bên, tiếng hát và tiếng đàn vọng qua vách. Ngoài hiên, mưa rơi rất nhẹ.
 - **T009.026 · NGƯỜI DẪN · nghỉ 0,85 s**
   > Rồi ngoài hành lang, tiếng guốc đi qua. Chậm dần. Và dừng lại sau cánh cửa.
-- **T009.026.901 · NGƯỜI DẪN · [CH-9 tả cảnh] · nghỉ 0,65 s**
+- **T009.026.901 · NGƯỜI DẪN · [Tả cảnh] · nghỉ 0,65 s**
   > Quý giữ chặt vành mũ trên gối. Tôi rót rượu mà chưa uống. Hai người cùng nhìn cánh cửa khép.
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 6 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Phòng nhỏ ánh đỏ, khói thuốc lơ lửng, rèm cửa lay nhẹ. Quý đặt mũ lên gối, hai tay giữ chặt vành mũ; người kể rót rượu nhưng chưa uống. Camera lia chậm qua ba chiếc ly và chiếc ghế trống đối diện, rồi dừng ở cánh cửa khép | AMB: room tone phòng kín, tiếng hát và đàn từ phòng bên vọng qua vách, mưa rất nhẹ ngoài hiên | FOLEY: then cửa khép, ghế gỗ dịch trên gạch, rượu rót vào ly, guốc bước ngoài hành lang rồi dừng | LẶNG: giữ cánh cửa khép một nhịp]
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 6 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Cửa mở chậm. Bóng người con gái đổ dài trên nền gạch, rồi tà áo dài đỏ sẫm, bàn tay giữ mép cửa, cuối cùng mới đến khuôn mặt: tóc đen dài xõa, son đỏ, mắt khô mà mệt. Cô nhìn thẳng vào Quý. Quý đứng bật dậy, chiếc mũ rơi xuống sàn, không ai cúi nhặt | AMB: tiếng hát phòng bên xa dần, room tone phòng đèn đỏ | FOLEY: bản lề cửa, guốc bước vào phòng, mũ rơi chạm gạch, ly rượu khẽ rung | LẶNG: giữ hai người nhìn nhau]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 6 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Cửa mở chậm. Bóng người con gái đổ dài trên nền gạch, rồi tà áo dài đỏ sẫm, bàn tay giữ mép cửa, cuối cùng mới đến khuôn mặt: tóc đen dài xõa, son đỏ, mắt mệt mỏi bỡ ngỡ. Quý đứng bật dậy, chiếc mũ rơi xuống sàn, không ai cúi nhặt | AMB: tiếng hát phòng bên xa dần, room tone phòng đèn đỏ | FOLEY: bản lề cửa, guốc bước vào phòng, mũ rơi chạm gạch, ly rượu khẽ rung | LẶNG: giữ hai người nhìn nhau]
 
 - **T009.027 · NGƯỜI DẪN · nghỉ 0,85 s**
   > Cửa mở. Một người đàn bà mặc áo dài đỏ sẫm bước vào.
@@ -83,104 +91,192 @@
 - **T009.029 · NGƯỜI DẪN · nghỉ 0,85 s**
   > Quý vừa nhìn thấy đã đứng bật dậy. Chiếc mũ rơi xuống nền gạch. Anh không cúi nhặt.
 - **T009.030 · NGƯỜI DẪN · nghỉ 0,85 s**
-  > Chỉ nhìn người đàn bà ấy. Rồi bật thốt.
+  > Chỉ nhìn người đàn bà ấy. Rồi khản cổ thất thanh.
 - **T009.03 · QUÝ · nghỉ 0,85 s**
   > Huyền!
-- **T009.04 · QUÝ · nghỉ 0,65 s**
-  > Là em thật sao? Sao em lại ở chỗ này?
-- **T009.04.901 · NGƯỜI DẪN · [CH-9 tả cảnh] · nghỉ 0,65 s**
-  > Huyền nhìn Quý một lúc. Khóe môi cô nhếch lên thành một nụ cười rất mệt.
+- **T009.04 · NGƯỜI DẪN · nghỉ 0,85 s**
+  > Huyền! Phải, chính là Huyền. Còn Huyền thì vẫn cứ bỡ ngỡ mãi, vì không nhớ được ra chúng tôi là ai.
+- **T009.04.901 · NGƯỜI DẪN · [Tả cảnh] · nghỉ 0,65 s**
+  > Tôi khẽ lay vai Quý, rồi nhẹ nhàng gọi cô vào ngồi cho đỡ ngượng.
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Cận mặt cô gái dưới ánh đỏ, một bên mặt sáng, một bên chìm trong bóng. Cô nhìn Quý một lúc, khóe môi nhếch lên thành một nụ cười rất mệt | AMB: room tone, tiếng hát xa qua vách | FOLEY: giọt nước ngoài hiên, ly rượu đặt xuống rất nhẹ]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Cận mặt cô gái dưới ánh đỏ, một bên mặt sáng, một bên chìm trong bóng. Cô bỡ ngỡ nhìn qua Quý rồi sang người kể, chưa nhận ra hai người bạn học cũ | AMB: room tone, tiếng hát xa qua vách | FOLEY: giọt nước ngoài hiên, ly rượu đặt xuống rất nhẹ]
 
-- **T010 · HUYỀN · nghỉ 0,65 s**
-  > Phấn son dày thế này mà anh vẫn nhận ra. Ngày xưa, anh nhìn em cũng kỹ như thế.
-- **T010.901 · NGƯỜI DẪN · [CH-9 tả cảnh] · nghỉ 0,65 s**
-  > Quý bước nửa bước về phía cô rồi dừng lại. Hai tay buông thõng.
+- **T010 · NGƯỜI DẪN · nghỉ 0,65 s**
+  > Huyền ơi, em còn nhớ ra các anh không? Em vào hẳn đây đi.
+- **T010.001 · HUYỀN · nghỉ 0,65 s**
+  > Trông các anh quen lắm!
+- **T010.901 · NGƯỜI DẪN · [Tả cảnh] · nghỉ 0,85 s**
+  > Tôi nhắc tên Quý, bạn học cũ năm nào, rồi buột miệng kể hồi ấy anh thương em lắm — mà chắc đến giờ vẫn còn thương. Huyền sực nhớ ra, cười tái nhợt, nói khẽ như đang tự thương thân.
+- **T010.002 · HUYỀN · nghỉ 0,85 s**
+  > Khổ quá! Cái thân đời em nào còn có ra gì mà vẫn cứ có người thương yêu em như thế! Người nào thương yêu em cũng chỉ làm cho em càng khổ tâm mà thôi.
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Quý cúi xuống chiếc mũ dưới sàn, rồi lại ngẩng lên. Anh bước nửa bước về phía cô rồi dừng lại, hai tay buông thõng | AMB: room tone phòng đèn đỏ, mưa nhẹ ngoài hiên | LẶNG: giữ khoảng cách giữa hai người]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Quý đứng sững giữa phòng, vai chùng xuống, mắt đỏ nghẹn ngào nhìn cô; giữa hai người là khoảng gạch lạnh dưới ánh đèn đỏ | AMB: room tone phòng đèn đỏ, mưa nhẹ ngoài hiên | LẶNG: giữ khoảng cách giữa hai người]
 
-- **T010.01 · QUÝ · nghỉ 0,85 s**
-  > Ai đã đẩy em ra nông nỗi này?
+- **T010.01 · QUÝ · nghỉ 1,10 s**
+  > Tôi hỏng duyên phận đã đành, cớ sao người tôi yêu quý nhất đời lại cũng đến nỗi này được!
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 4 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Cô không đáp ngay. Nụ cười tắt dần. Cô quay vào trong, bóng áo dài đỏ khuất sau rèm cửa; chỉ còn Quý đứng giữa phòng và chiếc mũ nằm dưới sàn | AMB: tiếng guốc xa dần sau rèm, tiếng hát phòng bên vọng qua vách | FOLEY: rèm cửa lay, guốc bước trên gạch, ngăn kéo mở rất khẽ | LẶNG: chờ cô trở ra]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Huyền lặng đi, mắt ướt nhìn Quý một nhịp rồi đưa tay lau nhanh khóe mắt; cả căn phòng im phăng phắc dưới ánh đèn đỏ | AMB: room tone phòng đèn đỏ, tiếng hát phòng bên rất xa | LẶNG: giữ hai người đối diện trong nước mắt]
 
-- **T011 · NGƯỜI DẪN · nghỉ 0,85 s**
-  > Quý hỏi như thể đời một người chỉ cần tìm ra một thủ phạm là xong. Cô không đáp. Lát sau, cô trở ra với một cuốn nhật ký đã sờn gáy, đặt nó trước mặt tôi.
-- **T011.901 · NGƯỜI DẪN · [CH-9 tả cảnh] · nghỉ 0,65 s**
-  > Huyền ngồi xuống chiếc ghế trống. Tay cô rời bìa nhật ký rất chậm. Quý vẫn đứng sững.
+- **T011 · NGƯỜI DẪN · nghỉ 0,65 s**
+  > Thế là Huyền cũng sụt sịt khóc.
+- **T011.01 · HUYỀN · nghỉ 1,00 s**
+  > Em cảm ơn anh… vâng, cảm ơn anh. Em chỉ biết có cảm ơn mà thôi, chứ cũng chả biết làm thế nào mà đáp lại tấm lòng quý hóa của anh cho được!
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 4 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Cô trở ra, ngồi xuống chiếc ghế trống, đặt cuốn nhật ký sờn gáy lên bàn trước mặt người kể. Tay cô rời bìa sách rất chậm. Quý vẫn đứng, nhìn cuốn nhật ký rồi nhìn cô | AMB: room tone, tiếng hát rất xa qua vách | FOLEY: ghế dịch nhẹ, nhật ký trượt trên mặt bàn, trang giấy sột soạt]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Sau câu cảm ơn, Huyền lặng lẽ quay vào trong, bóng áo dài đỏ khuất sau rèm cửa; Quý vẫn đứng lặng giữa phòng. Một lát sau cô trở ra, ngồi xuống chiếc ghế trống, đặt cuốn nhật ký sờn gáy lên bàn trước mặt người kể | AMB: tiếng guốc xa dần sau rèm, tiếng hát phòng bên vọng qua vách | FOLEY: rèm cửa lay, ngăn kéo mở rất khẽ, ghế dịch nhẹ, nhật ký trượt trên mặt bàn | LẶNG: khép cao trào nước mắt, hạ nhịp]
 
-- **T011.01 · HUYỀN · nghỉ 0,85 s**
-  > Muốn biết vì sao, thì đọc từ đầu. Đừng cắt lấy đoạn giữa rồi kết tội em.
+- **T011.901 · NGƯỜI DẪN · [Tả cảnh] · nghỉ 0,85 s**
+  > Cô lặng lẽ vào sau rèm một lát, rồi trở ra ngồi xuống chiếc ghế trống. Trước mặt tôi, cô đặt nhẹ một cuốn nhật ký đã sờn gáy, tay rời bìa vở rất chậm.
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Huyền nhìn thẳng vào người kể, rồi quay sang Quý. Không ai trả lời. Cuốn nhật ký nằm giữa bàn, dưới ánh đèn đỏ | AMB: room tone, tiếng hát rất xa qua vách | LẶNG: giữ ánh nhìn của Huyền]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Huyền ngồi lặng, ánh nhìn yếu ớt và trầm tĩnh qua cuốn nhật ký hướng sang người kể rồi sang Quý. Không ai trả lời. Cuốn nhật ký nằm giữa bàn, dưới ánh đèn đỏ | AMB: room tone, tiếng hát rất xa qua vách | LẶNG: giữ ánh nhìn của Huyền]
 
 - **T012 · NGƯỜI DẪN · nghỉ 1,40 s**
-  > Cả câu chuyện đời cô nằm trong đó. Cũng chính là *Làm Đĩ*, cuốn tiểu thuyết Vũ Trọng Phụng từng đăng trên báo Sông Hương, bản sách Mai Lĩnh năm một chín ba chín. Tôi mở trang đầu.
+  > Cả câu chuyện đời cô nằm trong đó. Tại sao con gái một nhà tử tế lại đến nông nỗi này? Thiên hạ chỉ buông một chữ: “Tại nó hư.” Nhưng mà… vì sao nó hư? Tôi mở trang đầu.
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 4 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Cận bìa nhật ký sờn, sợi chỉ buộc gáy và bàn tay người kể mở trang đầu. Màu sắc trở lại theo tiếng lật trang vở; trang giấy trắng hòa thành sân trường, tiếng trống trường vào J-cut | AMB: room tone phòng đèn đỏ chuyển sang sân trường, ve kêu, học trò xa | FOLEY: bìa sách mở, trang giấy lật, trống trường gõ xa]
 
-[HÌNH/ÂM — KHÔNG ĐỌC · KHÔNG VOICE · PRODUCTION TAKE CẢNH 01 (2026-12-29): bảng take 34 hình của Cảnh 01 (frame nào dùng file nào, trạng thái chờ owner duyệt) ghi đầy đủ trong `06_COMIC_PAGE_DIRECTION.md`, mục `Take SC-01 — file hình dùng cho từng frame` ngay sau bảng pilot SC-01, ảnh ở `images/sc01-20261229/`. Không ghi bảng take vào file kịch bản khóa này để tránh làm bẩn thoại/T lines và tránh hai bản take lệch nhau. Trạng thái lúc ghi: 29 hình bản 1 giữ nguyên (Minor không gen lại theo owner chốt) + KF06a/KF04e/KF08a đã gen lại chờ owner duyệt + KF04b/KF04h đang gen lại theo ý owner, chưa chốt take; KF12b-v3/KF12c loại khỏi timeline]
+---
+
+[HÌNH/ÂM — KHÔNG ĐỌC · KHÔNG VOICE · PRODUCTION TAKE CẢNH 01 (2026-12-29): bảng take 34 hình của Cảnh 01 (frame nào dùng file nào, trạng thái cập nhật 2027-01-02: kiểm lại delta sau khi gộp bản làm lại Tập 1) ghi đầy đủ trong `06_COMIC_PAGE_DIRECTION.md`, mục `Take SC-01 — file hình dùng cho từng frame` ngay sau bảng pilot SC-01, ảnh ở `images/sc01-20261229/`. Không ghi bảng take vào file kịch bản khóa này để tránh làm bẩn thoại/T lines và tránh hai bản take lệch nhau. Trạng thái lúc ghi: 29 hình bản 1 giữ nguyên (Minor không gen lại theo owner chốt) + KF06a/KF04e/KF08a đã gen lại cập nhật 2027-01-02: kiểm lại delta sau khi gộp bản làm lại Tập 1 + KF04b/KF04h đang gen lại theo ý owner, chưa chốt take; KF12b-v3/KF12c loại khỏi timeline]
 
 ---
 
 ## Cảnh 02 — Câu hỏi không ai trả lời
 
+
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 4 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Sân trường Hà Nội buổi sáng, nắng qua hàng cây, học trò áo trắng qua lại. Huyền mười sáu tuổi áo dài trắng, tóc đen dài xõa, cặp sách ôm trước ngực; lớp học lễ nghĩa qua cửa sổ | AMB: sân trường, ve kêu, trống xa, học trò rì rào chạy qua cut | FOLEY: giấy bút trong lớp, thước kẻ chạm bàn, guốc học trò trên sân]
 
 - **T012.902 · NGƯỜI DẪN · [Chuyển cảnh văn học] · nghỉ 0,85 s**
   > Trang giấy trắng mở ra. Tiếng hát qua vách xa dần. Thay vào đó là tiếng trống trường, tiếng ve, và nắng sớm trên sân gạch.
-- **T016 · NGƯỜI DẪN · [Tả cảnh, chậm] · nghỉ 0,65 s**
+- **T016 · NGƯỜI DẪN · [Tả cảnh] · nghỉ 0,65 s**
   > Huyền mười sáu tuổi, áo dài trắng, tóc đen dài xõa xuống lưng, cặp sách ôm trước ngực như một tấm khiên.
+- **T016.01 · NGƯỜI DẪN · nghỉ 0,75 s**
+  > Nó đẹp, ngoan, đứng đắn, con nhà lương thiện, con một ông phán, cháu một ông đốc tờ… Chúng tôi đã ngầm tôn Huyền là một nữ lang hoàn toàn…
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 4 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Lớp học Hà Nội những năm 1930, áo dài trắng, bàn gỗ, cửa sổ mở ra sân trường. Huyền ngẩng lên nhìn bảng; ở bàn sau, Quý và người kể còn trẻ vội cúi xuống vở. Cận bài thơ tám khổ viết dở, nhiều chữ bị gạch sửa | AMB: room tone lớp học, ve kêu ngoài sân, học trò rì rào | FOLEY: bút viết trên giấy, trang vở lật vội, thước kẻ chạm bàn]
 
-- **T017 · NGƯỜI DẪN · nghỉ 0,45 s**
+- **T017 · NGƯỜI DẪN · [Hài nhẹ] · nghỉ 0,45 s**
   > Cả lớp năm ấy có một quy luật ngầm: Huyền cứ ngẩng lên là mấy ông bàn sau tự động biến thành thi sĩ.
-- **T017.01 · NGƯỜI DẪN · [Hài, deadpan] · nghỉ 0,65 s**
-  > Chép bài thì ít. Làm thơ tặng Huyền thì nhiều. Simp từ thời chưa có chữ simp.
-- **T018 · QUÝ · nghỉ 0,45 s**
+- **T017.01 · NGƯỜI DẪN · nghỉ 0,55 s**
+  > Chép bài thì ít. Làm thơ tặng Huyền thì nhiều.
+- **T018 · QUÝ · [Bài thơ tám khổ] · nghỉ 0,45 s**
   > Mày thấy không, tao mới làm tặng cô ấy bài thơ tám khổ.
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Quý trẻ chìa vở thơ cho người kể xem, rồi vội úp lại khi Huyền quay xuống. Huyền không hề biết, chỉ cúi xuống chép bài, tóc đen dài đổ qua vai áo trắng | AMB: lớp học room tone, ve ngoài sân | FOLEY: vở úp xuống bàn, giấy sột soạt, bút chì lăn trên mặt gỗ]
 
-- **T019 · NGƯỜI DẪN · [Hài, trêu Quý] · nghỉ 0,65 s**
-  > Bài thơ tám khổ ấy Quý cất kỹ tới tận cuối năm, không dám đưa. Nó bảo đấy là manifest. Manifest kiểu gì mà người ta còn chưa biết mình tồn tại.
+- **T019 · NGƯỜI DẪN · nghỉ 0,65 s**
+  > Bài thơ tám khổ ấy Quý cất kỹ tới tận cuối năm, không dám đưa. Cứ lẩm nhẩm mong người ta hiểu lòng — mà người ta còn chưa biết mình tồn tại.
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 4 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Tan học, học trò áo trắng ùa ra sân, nắng chiều qua hàng cây. Huyền ôm cặp đi giữa sân trường, gọn gàng và sạch sẽ. Tiếng trống tan trường tắt dần, thay bằng tiếng đồng hồ quả lắc nặng trịch trong nhà ông phán | AMB: sân trường chuyển sang room tone nhà buổi chiều, xe kéo xa ngoài phố | FOLEY: trống trường, guốc học trò trên sân, cổng nhà mở, đồng hồ quả lắc]
 
 - **T020 · NGƯỜI DẪN · nghỉ 0,65 s**
   > Cả trường giữ hình ảnh Huyền y như thế: gọn gàng, sạch sẽ, không một vết xước. Cho tới khi cô tan học và bước chân về nhà.
-- **T020.901 · NGƯỜI DẪN · [CH-9 tả cảnh] · nghỉ 0,65 s**
+- **T020.901 · NGƯỜI DẪN · [Tả cảnh] · nghỉ 0,65 s**
   > Nhà ông phán có đèn điện sáng trưng, đồ gỗ Tây bóng loáng. Khá giả và tân thời bên ngoài, cổ hủ bên trong.
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 4 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Huyền ôm cặp qua cổng nhà ông phán. Ngoài cổng có đèn điện, trong nhà đồ gỗ kiểu Tây, đồng hồ quả lắc, bàn ghế ngay ngắn. Cha Huyền đứng ở phòng khách, bộ vét thẳng tắp, cổ áo phẳng, giày bóng. Hiện thẻ chú thích góc màn hình 2–3 giây, không át phụ đề: ÔNG PHÁN (1930s) | AMB: room tone nhà buổi chiều, phố xa ngoài cổng, đồng hồ quả lắc | FOLEY: cổng mở, guốc bước trên gạch, cửa nhà khép]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 4 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Huyền ôm cặp qua cổng nhà ông phán. Ngoài cổng có đèn điện và bóng chiếc xe nhà sơn đen, trong nhà đồ gỗ kiểu Tây, đồng hồ quả lắc, bàn ghế ngay ngắn. Cha Huyền đứng ở phòng khách, bộ vét thẳng tắp, cổ áo phẳng, giày bóng. Hiện thẻ chú thích góc màn hình 2–3 giây, không át phụ đề: ÔNG PHÁN (1930s) | AMB: room tone nhà buổi chiều, phố xa ngoài cổng, đồng hồ quả lắc | FOLEY: cổng mở, guốc bước trên gạch, cửa nhà khép]
 
-- **T020.01 · NGƯỜI DẪN · [Deadpan nhẹ] · nghỉ 0,45 s**
+- **T020.01 · NGƯỜI DẪN · [Hài khô] · nghỉ 0,45 s**
   > Mở cửa nhà ra, thứ đầu tiên đập vào mắt không phải sự bình yên — mà là bộ vét thẳng tắp như thước kẻ của cha cô.
-- **T020.02 · NGƯỜI DẪN · nghỉ 0,45 s**
-  > Ông là ông phán, viên chức người Việt làm giấy tờ cho sở Pháp, lương cao, đi đâu cũng chỉn chu từ cổ áo tới gót giày.
+- **T020.02 · NGƯỜI DẪN · nghỉ 0,65 s**
+  > Trong nhật ký, Huyền kể: Thầy em mỗi ngày bốn buổi chễm chệ trên chiếc xe nhà sơn đen từ nhà ra đi hoặc từ sở về nhà, và mỗi khi nói đến thầy em, ai cũng gọi là “ông Phán”.
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 4 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Lia chậm từ đèn điện ngoài cổng, bộ vét của cha, bàn ghế kiểu Tây, rồi dừng ở cánh cửa buồng khép và mẹ Huyền cúi đầu khâu áo | AMB: room tone nhà buổi chiều, đồng hồ quả lắc rõ dần | FOLEY: công tắc đèn điện, cửa buồng khép rất nhẹ]
 
 - **T020.04 · NGƯỜI DẪN · nghỉ 0,65 s**
   > Huyền lớn lên trong ngôi nhà ấy. Ban ngày, cô học cách làm một đứa con gái ngoan. Tối về, cha mẹ đóng cửa buồng, còn cô nằm nghe tiếng đồng hồ quả lắc ngoài phòng khách. Không ai thấy có gì cần phải giải thích.
 - **T020.05 · NGƯỜI DẪN · nghỉ 0,85 s**
-  > Nhưng tuổi dậy thì không chịu yên như thế. Càng lớn, Huyền càng nhận ra người lớn có một đời sống khác sau cánh cửa buồng. Ai cũng biết, chỉ riêng cô là không được hỏi. Ngày nay còn có điện thoại để lén tra. Huyền chỉ có cánh cửa buồng và trí tưởng tượng. Người đầu tiên cô hỏi là mẹ.
+  > Nhưng tuổi dậy thì không chịu yên như thế. Càng lớn, Huyền càng nhận ra người lớn có một đời sống khác sau cánh cửa buồng. Ai cũng biết, chỉ riêng cô là không được hỏi. Thắc mắc ấy thật ra đã nhen từ hồi cô còn bé xíu, khi mẹ cô sắp sinh thêm em.
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 4 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Một buổi chiều khác, nắng nghiêng qua khung cửa gỗ. Mẹ Huyền cúi đầu khâu áo, mũi kim đều tăm tắp. Huyền ngồi cạnh mẹ, cặp sách đặt dưới chân, ngập ngừng nhìn cánh cửa buồng rồi nhìn mẹ | AMB: room tone nhà buổi chiều, đồng hồ quả lắc, phố xa | FOLEY: kim chỉ qua vải đều đặn, kéo cắt chỉ đặt trên bàn]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 4 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Hồi Huyền còn thơ bé, buổi chiều nắng nghiêng qua khung cửa gỗ. Mẹ Huyền bụng lùm lùm ngồi khâu áo, mũi kim đều tăm tắp. Bé Huyền đứng cạnh mẹ, ngước lên nhìn mẹ ngây thơ | AMB: room tone nhà buổi chiều, đồng hồ quả lắc, phố xa | FOLEY: kim chỉ qua vải đều đặn, kéo cắt chỉ đặt trên bàn]
 
-- **T021 · NGƯỜI DẪN · [Tả cảnh, chậm] · nghỉ 0,45 s**
-  > Một buổi chiều, nắng nghiêng qua khung cửa gỗ. Mẹ Huyền ngồi cúi đầu khâu áo, mũi kim đều tăm tắp. Huyền ngồi cạnh mẹ, ngập ngừng rồi buột miệng hỏi đúng điều cả nhà luôn né tránh.
-- **T021.01 · HUYỀN · nghỉ 0,45 s**
-  > Mẹ này, con hỏi thật nhé… Sao hai vợ chồng ngủ chung một buồng rồi lại có em bé? Em bé ở đâu ra hả mẹ?
+- **T021 · NGƯỜI DẪN · nghỉ 0,55 s**
+  > Hồi còn thơ, thấy bụng mẹ mỗi ngày một to, lại nghe bàn chuyện vào nhà thương, Huyền ngây thơ hỏi ngay.
+- **T021.01 · HUYỀN · nghỉ 0,40 s**
+  > Me ơi, sao bụng me lại to thế?
+- **T021.02 · NGƯỜI DẪN · nghỉ 0,35 s**
+  > Me em gọi em lại gần, hiền từ xoa đầu em, khẽ đáp:
+- **T021.03 · MẸ HUYỀN · nghỉ 0,45 s**
+  > Vì chị Huyền sắp có em bé nữa đấy, chị Huyền ạ.
+- **T021.04 · HUYỀN · nghỉ 0,40 s**
+  > Me có gãy tay đâu mà đi nhà thương?
+- **T021.05 · MẸ HUYỀN · nghỉ 0,45 s**
+  > Vào nhà thương để đẻ em bé, chị Huyền à.
+- **T021.06 · HUYỀN · nghỉ 0,35 s**
+  > Em bé ở đâu?
+- **T021.07 · MẸ HUYỀN · nghỉ 0,45 s**
+  > Ở trong bụng me đây.
+- **T021.08 · NGƯỜI DẪN · nghỉ 0,50 s**
+  > Em càng kinh ngạc. Em cho là người lớn nói dối em — vì bất cứ lúc nào, bất cứ việc gì, người lớn cũng chỉ nói dối. Em bèn nói gọn:
+- **T021.08.1 · HUYỀN · nghỉ 0,35 s**
+  > Chỉ dối!
+- **T021.08.2 · CÔ EM *(em gái cha)* · nghỉ 0,45 s**
+  > Thật đấy, em bé trong bụng me ấy.
+- **T021.08.3 · HUYỀN · nghỉ 0,40 s**
+  > Thế nó bú vào đâu? Sao không thấy nó khóc?
+- **T021.08.4 · MẸ HUYỀN · nghỉ 0,40 s**
+  > Đẻ xong nó mới bú chứ!
+- **T021.08.5 · HUYỀN · nghỉ 0,40 s**
+  > Thế đẻ ra bằng chỗ nào?
+- **T021.08.6 · NGƯỜI DẪN · nghỉ 0,35 s**
+  > Đến đây mẹ nín. Cô em cười mà bảo:
+- **T021.08.7 · CÔ EM · nghỉ 0,45 s**
+  > Đẻ ra đằng nách.
+- **T021.08.8 · HUYỀN · nghỉ 0,40 s**
+  > Làm thế nào thì có con?
+- **T021.08.9 · NGƯỜI DẪN · nghỉ 0,35 s**
+  > Mẹ chưa kịp đáp, thầy em đã sa sầm nét mặt:
+- **T021.08.10 · CHA HUYỀN · nghỉ 0,70 s**
+  > Thế mà cũng nói mãi được! Đi chơi! Đi ngay!
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 2,5 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Mũi kim trên tay mẹ khựng hẳn lại. Bà vẫn cúi gằm, không ngẩng lên nhìn con. Đồng hồ quả lắc nghe rõ hơn trong khoảng lặng | AMB: room tone, đồng hồ quả lắc | FOLEY: kim dừng giữa vải, chỉ căng rất nhẹ | LẶNG: giữ mũi kim khựng]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Vườn sau nhà buổi sáng, chuồng gà gỗ cạnh giàn mướp. Bé Huyền đứng ngẩn nhìn con gà mái xù lông đẻ một quả trứng trắng; vú già bưng rổ quần áo bước vào phơi bên hàng rào | AMB: vườn trưa yên ả, tiếng gà cục tác xa | FOLEY: bước chân trên đất, vải quần áo rũ phơi trên dây]
 
-- **T021.02 · NGƯỜI DẪN · nghỉ 0,45 s**
-  > Mũi kim trên tay bà khựng hẳn lại. Bà vẫn cúi gằm, không ngẩng lên nhìn con.
+- **T021.08.11 · NGƯỜI DẪN · nghỉ 0,55 s**
+  > Sự sợ hãi không làm em bớt tò mò. Ít lâu sau, ra vườn sau chơi, Huyền tình cờ xem được con gà mái đẻ trứng. Thấy vú già vào phơi quần áo, em phô ngay chuyện — thì bị mắng là cứ xem gà đẻ rồi lang ben ăn mặt. Rồi vú già làu nhàu:
+- **T021.08.12 · VÚ GIÀ · nghỉ 0,45 s**
+  > Nó ăn no thì đẻ chứ làm sao nữa! Nó đẻ đằng đít chứ còn đằng nào nữa!
+- **T021.08.13 · HUYỀN · nghỉ 0,40 s**
+  > Sao nó không đẻ gà con mà lại đẻ trứng?
+- **T021.08.14 · VÚ GIÀ · nghỉ 0,40 s**
+  > Đẻ trứng rồi trứng mới nở ra gà con.
+- **T021.08.15 · HUYỀN · nghỉ 0,35 s**
+  > Thế me cũng đẻ ra trứng như gà à?
+- **T021.08.16 · VÚ GIÀ · nghỉ 0,30 s**
+  > Ừ!
+- **T021.08.17 · HUYỀN · nghỉ 0,40 s**
+  > Thế me đẻ đằng nào? Có như gà không?
+- **T021.08.18 · VÚ GIÀ · nghỉ 0,55 s**
+  > Me đẻ đằng bụng. Thôi, đi chơi, hỏi ít chứ!
+- **T021.08.19 · NGƯỜI DẪN · nghỉ 0,60 s**
+  > Thế là từ đấy, em bắt đầu không tin lời mẹ nữa — chỉ còn yên trí rằng muốn đẻ con thì cứ việc ăn cho rõ no. Và do sự ấy, em đã bị một trận đòn nhục nhã.
+
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Mâm cỗ ngày giỗ đông họ hàng. Bé Huyền ngồi ngay ngắn bên bàn ăn. Đối diện là một cô giáo trẻ đẹp đỏ bừng mặt cạnh đĩa nộm; người lớn quanh mâm có kẻ tủm tỉm cười, có kẻ trừng mắt giận dữ | AMB: nhà có giỗ đông người, chén đũa lách cách | FOLEY: đũa đặt xuống bát, ghế khẽ cọt kẹt | LẶNG: cả mâm sững lại sau câu nói của Huyền]
+
+- **T021.08.20 · NGƯỜI DẪN · nghỉ 0,55 s**
+  > Bữa giỗ họ hàng đông lắm. Dưới bếp, Huyền nghe chị phô với anh rằng cô giáo trẻ đẹp kia từng chửa hoang một lần — em chẳng hiểu chữ hoang, chỉ biết cô ấy đã đẻ. Đến lúc ăn cỗ, cô giáo cười bảo:
+- **T021.08.21 · CÔ GIÁO · nghỉ 0,45 s**
+  > Đĩa nộm ngon lắm, lúc nãy ở dưới bếp tôi đã ăn vụng mãi.
+- **T021.08.22 · HUYỀN · nghỉ 0,50 s**
+  > Dì ăn vụng thế, nhỡ quá no mà đẻ em bé thì xấu lắm.
+- **T021.08.23 · NGƯỜI DẪN · nghỉ 0,45 s**
+  > Cô giáo đỏ cả mặt. Thấy chị tủm tỉm cười, Huyền ngây thơ nói tiếp:
+- **T021.08.24 · HUYỀN · nghỉ 0,40 s**
+  > Nay mai me cháu cũng đẻ, mà chắc là đẻ ra trứng.
+- **T021.08.25 · CẢ NHÀ · nghỉ 0,65 s**
+  > Câm ngay! Rõ con nhà vô phúc!
+
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3,5 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: [KHÔNG HÀI] Buổi tối, ánh đèn dầu vàng sẫm trong buồng ngủ. Bé Huyền nằm úp mặt trên giường gỗ, tay nắm chặt mép chiếu; bóng thầy em cao lớn đứng bên cạnh, tay cầm cây xe điếu. Cắt nhanh ra bóng cửa khép, không tả bạo lực trực diện | AMB: room tone tối đặc, đồng hồ quả lắc chậm nặng | FOLEY: tiếng xe điếu chạm gỗ đanh gọn xa nhịp, hơi thở nín khóc | LẶNG: giữ bóng tối một nhịp dài sau roi thứ mười]
+
+- **T021.08.26 · NGƯỜI DẪN · [KHÔNG HÀI] · nghỉ 0,70 s**
+  > Tối hôm ấy, thầy em bắt em lên giường nằm, cầm xe điếu, bảo từ rày không được nói láo như thế, và vụt em mười cái. Mỗi lần vụt lại điểm một câu:
+- **T021.08.27 · CHA HUYỀN · [KHÔNG HÀI] · nghỉ 0,80 s**
+  > Mày nhớ chưa?
+- **T021.08.28 · NGƯỜI DẪN · [KHÔNG HÀI] · nghỉ 0,90 s**
+  > Cố nhiên em nhớ trận đòn ấy mãi đến bây giờ. Vì đó là lần đầu thầy em đánh em, và cũng là lần đầu em phải oán ghét thầy em. Em chỉ còn sợ mà thôi, chứ không thể nào yêu thầy em như xưa được nữa. Lúc phải đòn, em muốn cãi, lại cấm cả khóc nữa.
+
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 2,5 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Chuyển sang Huyền lớn hơn ngồi cạnh mẹ khâu áo. Mũi kim trên tay mẹ khựng hẳn lại. Bà vẫn cúi gằm, không ngẩng lên nhìn con. Đồng hồ quả lắc nghe rõ hơn trong khoảng lặng | AMB: room tone, đồng hồ quả lắc | FOLEY: kim dừng giữa vải, chỉ căng rất nhẹ | LẶNG: giữ mũi kim khựng]
+
+- **T021.09 · NGƯỜI DẪN · nghỉ 0,65 s**
+  > Lúc còn bé, mẹ còn xoa đầu mà dỗ dành qua chuyện. Đến khi Huyền lớn hơn, cũng câu hỏi ấy mà chẳng còn ai chịu cười hiền nữa. Một buổi chiều khác, nghe cô ngập ngừng hỏi chuyện vợ chồng sau cánh cửa buồng, mũi kim trên tay mẹ khựng hẳn lại. Bà vẫn cúi gằm, không ngẩng lên nhìn con.
 - **T022 · MẸ HUYỀN · nghỉ 0,45 s**
   > Con gái con đứa! Hỏi những chuyện ấy làm gì?
 - **T023 · HUYỀN · nghỉ 0,45 s**
@@ -190,169 +286,146 @@
 
 - **T024 · MẸ HUYỀN · nghỉ 0,65 s**
   > Bao giờ lấy chồng khắc rõ. Vào buồng học bài!
-- **T024.901 · NGƯỜI DẪN · [CH-9 tả cảnh] · nghỉ 0,65 s**
+- **T024.901 · NGƯỜI DẪN · [Tả cảnh] · nghỉ 0,65 s**
   > Cửa buồng khép lại trước mặt Huyền. Tiếng cắt chỉ của mẹ cũng im bặt.
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 4 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Huyền ôm cặp đi vào buồng. Cánh cửa buồng khép lại trước mặt cô. Ngoài phòng khách, mẹ cầm kéo cắt chỉ, tiếng kéo kêu tách một tiếng rồi im bặt. Đóng băng nhẹ khung hình cánh cửa buồng, hạ màu, giọng người dẫn gần lại | AMB: room tone mỏng dần, đồng hồ quả lắc | FOLEY: cửa buồng khép, kéo cắt chỉ kêu tách | LẶNG: giữ cánh cửa buồng khép]
 
-- **T024.01 · NGƯỜI DẪN · [Gần gũi, đời] · nghỉ 0,55 s**
-  > Thời ấy, con gái học chữ thì ít, học ngoan thì nhiều.
-- **T024.02 · NGƯỜI DẪN · [Mỉa mai] · nghỉ 0,55 s**
+- **T024.02 · NGƯỜI DẪN · [Mỉa mai gọn] · nghỉ 0,55 s**
   > Công, dung, ngôn, hạnh nghe rất sang; nói trắng ra là phải đẹp, phải khéo, phải ít nói, phải biết nhường.
-- **T024.03 · NGƯỜI DẪN · [Sắc lạnh] · nghỉ 0,55 s**
-  > Chuyện người lớn thì không được hỏi. Nhưng ngoan là ngoan thế nào? Giữ mình là giữ khỏi cái gì? Không ai nói rõ.
-- **T024.04 · NGƯỜI DẪN · [Công kích] · nghỉ 0,55 s**
-  > Người lớn sợ một đứa con gái biết quá sớm, nhưng lại không sợ nó chẳng biết gì rồi tự trả giá.
-- **T024.05 · NGƯỜI DẪN · [Liên hệ khán giả] · nghỉ 0,55 s**
-  > Nghe có quen không? Ai từng qua tuổi dậy thì chắc hiểu cảm giác của Huyền lúc này: người lớn bảo mình đã lớn, nhưng câu hỏi lớn nhất của tuổi mới lớn lại bị cấm.
-- **T024.06 · NGƯỜI DẪN · [Trào phúng] · nghỉ 0,55 s**
-  > Họ gọi tò mò là hư, gọi im lặng là ngoan.
-- **T024.07 · NGƯỜI DẪN · [Trầm, lạnh] · nghỉ 0,65 s**
-  > Sau cánh cửa buồng, khi đèn đã tắt, người lớn làm gì với nhau — câu ấy, Huyền phải tự đi tìm.
-- **T025 · NGƯỜI DẪN · [Thức tỉnh, công kích] · nghỉ 0,85 s**
-  > “Khắc rõ” nghe như lời dạy, thật ra là cách người lớn trốn một câu hỏi khó. Họ tưởng im lặng là giữ con trong sạch. Nhưng đứa trẻ không vì thế mà hết tò mò. Nó chỉ học được hai điều: cơ thể mình là chuyện đáng xấu hổ, còn câu trả lời thì phải tự đi nhặt ngoài đường.
-- **T025.01 · NGƯỜI DẪN · [Hook cuối cảnh, deadpan] · nghỉ 0,55 s**
+- **T025 · NGƯỜI DẪN · nghỉ 0,85 s**
+  > Họ gọi tò mò là hư, gọi im lặng là ngoan. “Khắc rõ” nghe như lời dạy, thật ra là cách người lớn trốn một câu hỏi khó. Còn đứa trẻ thì chỉ học được hai điều: cơ thể mình là chuyện đáng xấu hổ, và câu trả lời phải tự đi nhặt ngoài đường.
+- **T025.01 · NGƯỜI DẪN · [Chuyển cảnh] · nghỉ 0,55 s**
   > Vài tháng sau, Huyền lại làm một chuyện khiến cả nhà nổi sóng.
-- **T025.02 · NGƯỜI DẪN · [Hook, nhấn] · nghỉ 0,85 s**
+- **T025.02 · NGƯỜI DẪN · [Điểm nhấn cuối cảnh] · nghỉ 0,85 s**
   > Lần này không phải bằng một câu hỏi. Chỉ bằng một thứ rất nhỏ cô mặc trên người, nhỏ đến mức cha cô nhìn thấy là gọi thẳng con gái mình là đồ đĩ.
 
-[HÌNH/ÂM — KHÔNG ĐỌC · KHÔNG VOICE · PRODUCTION TAKE CẢNH 02 (2026-12-29): bảng take 32 hình của Cảnh 02 (frame nào dùng file nào, trạng thái chờ owner duyệt) ghi đầy đủ trong `06_COMIC_PAGE_DIRECTION.md`, mục `Take SC-02 — file hình dùng cho từng frame` ngay sau bảng master SC-02, ảnh ở `images/sc02-20261229/`. Không ghi bảng take vào file kịch bản khóa này để tránh làm bẩn thoại/T lines và tránh hai bản take lệch nhau. Trạng thái lúc ghi: QA độc lập PASS 16 / Minor 16 / Major 0 / Critical 0, Minor giữ nguyên không gen lại theo quy tắc owner, chờ owner duyệt (QA nội bộ không phải owner duyệt)]
+---
+
+[HÌNH/ÂM — KHÔNG ĐỌC · KHÔNG VOICE · PRODUCTION TAKE CẢNH 02 (2026-12-29): bảng take 32 hình của Cảnh 02 (frame nào dùng file nào, trạng thái cập nhật 2027-01-02: kiểm lại delta sau khi gộp bản làm lại Tập 1) ghi đầy đủ trong `06_COMIC_PAGE_DIRECTION.md`, mục `Take SC-02 — file hình dùng cho từng frame` ngay sau bảng master SC-02, ảnh ở `images/sc02-20261229/`. Không ghi bảng take vào file kịch bản khóa này để tránh làm bẩn thoại/T lines và tránh hai bản take lệch nhau. Trạng thái lúc ghi: QA độc lập PASS 16 / Minor 16 / Major 0 / Critical 0, Minor giữ nguyên không gen lại theo quy tắc owner, cập nhật 2027-01-02: kiểm lại delta sau khi gộp bản làm lại Tập 1 (QA nội bộ không phải owner duyệt)]
 
 ---
 
 ## Cảnh 03 — Cái quần trắng
 
+
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Phòng khách nhà ông phán buổi chiều, nắng nghiêng qua khung cửa, đồng hồ quả lắc. Cha ngồi đọc báo. Huyền ôm cặp từ ngoài sân bước vào, áo dài trắng, tóc đen dài đổ qua vai, quần trắng thay quần thâm, đi ngang qua cha | AMB: room tone nhà buổi chiều, đồng hồ quả lắc, phố xa ngoài cổng | FOLEY: báo giấy sột soạt, guốc Huyền bước trên gạch]
 
 - **T025.902 · NGƯỜI DẪN · [Chuyển cảnh văn học] · nghỉ 0,85 s**
   > Tiếng trống tan trường tắt sau lưng. Con phố nhỏ dần. Rồi chỉ còn tiếng đồng hồ quả lắc trong nhà ông phán, đều đều như đếm từng ngày con gái lớn lên.
-- **T030 · NGƯỜI DẪN · [Tả cảnh, chậm, êm] · nghỉ 0,65 s**
+- **T030 · NGƯỜI DẪN · [Tả cảnh] · nghỉ 0,65 s**
   > Vài tháng sau, vào một buổi chiều yên ả, nắng nghiêng qua khung cửa, tiếng đồng hồ quả lắc đều đều trong phòng khách. Huyền ôm cặp đi ngang qua cha, dáng vẻ chẳng có gì khác mọi ngày. À, chỉ trừ một chuyện nhỏ. Hôm ấy, cô mặc quần trắng thay vì quần thâm.
-- **T030.01 · NGƯỜI DẪN · [Hóm hỉnh nhẹ, chuyển sang mỉa mai] · nghỉ 0,50 s**
+- **T030.01 · NGƯỜI DẪN · [Hài nhẹ] · nghỉ 0,50 s**
   > Với Huyền, đó chỉ là một chiếc quần hợp mốt. Nhưng với cha cô, hình như cả nền nếp gia phong đang gặp nguy hiểm. Ông đặt tờ báo xuống, trừng mắt nhìn con gái.
-- **T031 · CHA HUYỀN · [Gằn giọng] · nghỉ 0,45 s**
+- **T031 · CHA HUYỀN · nghỉ 0,45 s**
   > Huyền. Đứng lại.
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 2 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Huyền khựng lại giữa phòng khách, tay siết quai cặp, quay nhìn cha, chưa hiểu chuyện gì | AMB: room tone lặng dần, đồng hồ quả lắc | FOLEY: guốc dừng trên gạch, quai cặp siết trong tay]
 
-- **T031.01 · HUYỀN · [Ngơ ngác, lễ phép] · nghỉ 0,40 s**
+- **T031.01 · HUYỀN · nghỉ 0,40 s**
   > Thưa thầy, gọi con ạ?
-- **T031.02 · CHA HUYỀN · [Sa sầm] · nghỉ 0,45 s**
+- **T031.02 · CHA HUYỀN · nghỉ 0,45 s**
   > Mày mặc cái gì thế kia?
-- **T031.02.901 · NGƯỜI DẪN · [CH-9 tả cảnh] · nghỉ 0,65 s**
+- **T031.02.901 · NGƯỜI DẪN · [Tả cảnh] · nghỉ 0,65 s**
   > Huyền cúi nhìn xuống mình. Lúc ấy cô mới hiểu cha đang nói đến cái quần trắng.
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 2 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Huyền cúi xuống nhìn mình, rồi mới hiểu cha đang nói chiếc quần trắng | AMB: đồng hồ quả lắc | FOLEY: vải áo khẽ sột soạt]
 
-- **T033 · CHA HUYỀN · [Quát] · nghỉ 0,50 s**
+- **T033 · CHA HUYỀN · nghỉ 0,50 s**
   > Đồ đĩ! Tao đã cho phép mày ăn mặc như thế đấy à?
-- **T034 · MẸ HUYỀN · [Lo lắng, trách móc] · nghỉ 0,50 s**
+- **T034 · MẸ HUYỀN · nghỉ 0,50 s**
   > Con nhà làm ăn mà quần với áo như thế ai người ta dám rước đi nữa?
-- **T034.01 · NGƯỜI DẪN · [Trầm, kể] · nghỉ 0,65 s**
+- **T034.01 · NGƯỜI DẪN · nghỉ 0,65 s**
   > Huyền chưa dám cãi một lời. Cô chỉ đứng yên, tay siết chặt quai cặp. Cha cô im lặng, cái im lặng của người đàn ông quen dùng khinh bỉ thay cho lý lẽ.
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 4 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Cả phòng khách lặng đi. Huyền đứng yên tay siết quai cặp, cha nhìn con gái, mẹ im lặng phía sau. Đóng băng nhẹ khung hình Huyền trong quần trắng, hạ màu, giọng người dẫn gần lại như nói riêng với khán giả | AMB: room tone mỏng dần, chỉ còn đồng hồ quả lắc | FOLEY: guốc dừng hẳn, vải áo khẽ động | LẶNG: giữ khung hình Huyền trong quần trắng]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 4 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Cả phòng khách lặng đi. Huyền đứng yên tay siết quai cặp, cha nhìn con gái, mẹ im lặng phía sau. Đóng băng nhẹ khung hình Huyền trong quần trắng, hạ màu, giọng người dẫn gần lại | AMB: room tone mỏng dần, chỉ còn đồng hồ quả lắc | FOLEY: guốc dừng hẳn, vải áo khẽ động | LẶNG: giữ khung hình Huyền trong quần trắng]
 
-- **T034.02 · NGƯỜI DẪN · [Gần gũi, hài nhẹ] · nghỉ 0,55 s**
-  > Bây giờ nghe chuyện mặc quần trắng mà bị chửi là đĩ, chắc nhiều người thấy khó hiểu. Mặc cái quần thôi mà, có cần căng đến thế không?
-- **T034.03 · NGƯỜI DẪN · [Trầm, dẫn vào bối cảnh] · nghỉ 0,55 s**
-  > Nhưng ở Hà Nội những năm một chín ba mươi, chuyện ăn mặc của phụ nữ không đơn giản vậy đâu.
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Cảnh phố Hà Nội 1930: con gái nhà lành quần thâm răng đen đi kín đáo qua phố, cắt sang thiếu nữ tân thời quần trắng răng trắng phấn son giày cao gót được đàn ông ngoái nhìn | AMB: phố Hà Nội xưa, xe kéo, chuông tàu điện xa | FOLEY: guốc trên vỉa hè, giày cao gót gõ nhịp]
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Montage Hà Nội 1930: con gái nhà lành quần thâm răng đen đi kín đáo qua phố, cắt sang thiếu nữ tân thời quần trắng răng trắng phấn son giày cao gót được đàn ông ngoái nhìn | AMB: phố Hà Nội xưa, xe kéo, chuông tàu điện xa | FOLEY: guốc trên vỉa hè, giày cao gót gõ nhịp]
-
-- **T034.04.901 · NGƯỜI DẪN · [CH-9 tả cảnh] · nghỉ 0,65 s**
-  > Ngoài phố, thiếu nữ tân thời đi qua, đàn ông ngoái nhìn theo.
-- **T034.04 · NGƯỜI DẪN · [Giải thích đời thường] · nghỉ 0,55 s**
-  > Nói cho dễ hình dung, quần thâm là quần vải màu đen hoặc nâu sẫm. Còn quần trắng thì đúng như tên gọi, là quần màu trắng, thường mặc bên dưới áo dài. Chẳng phải hai loại quần gì ghê gớm. Khác nhau mỗi màu vải thôi.
 - **T034.05 · NGƯỜI DẪN · [Mỉa mai] · nghỉ 0,55 s**
   > Nhưng khổ nỗi, thời ấy người ta lại thích gắn đạo đức vào màu quần.
-- **T034.06 · NGƯỜI DẪN · [Kể, rõ ý] · nghỉ 0,55 s**
+- **T034.06 · NGƯỜI DẪN · nghỉ 0,55 s**
   > Quần thâm, răng đen thì được xem là nền nếp, đoan trang. Còn quần trắng, răng trắng, giày cao gót, phấn son lại gắn với hình ảnh những cô gái tân thời, những người bắt đầu sống khác với khuôn phép cũ.
-- **T034.07 · NGƯỜI DẪN · [Trào phúng, tăng nhịp] · nghỉ 0,55 s**
+- **T034.07 · NGƯỜI DẪN · nghỉ 0,55 s**
   > Mà trong mắt một số người, cứ tân thời là đua đòi. Đua đòi là hư hỏng. Hư hỏng thì… thôi, khỏi cần điều tra thêm.
-- **T034.07.901 · NGƯỜI DẪN · [CH-9 tả cảnh] · nghỉ 0,65 s**
+- **T034.07.901 · NGƯỜI DẪN · [Tả cảnh] · nghỉ 0,65 s**
   > Sau cổng, hàng xóm xì xào với nhau.
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Cận chiếc quần trắng dưới tà áo dài, rồi cận miệng cha mắng, mẹ lo lắng, hàng xóm xì xào sau cổng | AMB: room tone nhà ông phán, đồng hồ quả lắc | FOLEY: tiếng xì xào rất xa, cổng khẽ động]
 
-- **T034.08 · NGƯỜI DẪN · [Sắc lạnh] · nghỉ 0,65 s**
+- **T034.08 · NGƯỜI DẪN · nghỉ 0,65 s**
   > Thế là từ một cái quần trắng đến chữ “đĩ”, người ta chỉ cần đúng một câu mắng.
-- **T034.09 · NGƯỜI DẪN · [Hài, liên hệ hiện đại] · nghỉ 0,55 s**
-  > Ngẫm cũng buồn cười. Gần trăm năm trôi qua, cái quần trắng từng bị xem là dấu hiệu hư hỏng, giờ lại thành trang phục hết sức bình thường. Chỉ có cái thói nhìn quần áo rồi kết luận nhân phẩm người khác là vẫn sống khỏe.
-- **T034.10 · NGƯỜI DẪN · [Gen Z, trào phúng] · nghỉ 0,55 s**
-  > Ngày xưa, con gái mặc quần trắng thì bị mắng mất nết. Bây giờ, một cô gái đăng tấm ảnh không vừa mắt ai đó, có khi chưa kịp đọc hết bình luận đã thấy cả một hội đồng đạo đức vào họp.
-
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 3 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Màn hình điện thoại hiện đại, ảnh một cô gái, bình luận đạo đức nhảy lên liên tục như hội đồng họp không ai mời | AMB: room tone hiện đại rất nhẹ | FOLEY: thông báo điện thoại, ngón tay lướt màn hình]
-
-- **T034.11 · NGƯỜI DẪN · [Deadpan, punchline] · nghỉ 0,85 s**
-  > Mà hội đồng này cũng lạ. Chẳng ai mời, chẳng ai trả lương, nhưng làm việc rất nhiệt tình. Hóa ra thời trang thay đổi từng năm, còn cái thói thích làm quan tòa cuộc đời người khác thì chẳng bao giờ chịu lỗi mốt.
-- **T035 · NGƯỜI DẪN · [Chậm, lạnh] · nghỉ 0,65 s**
+- **T035 · NGƯỜI DẪN · nghỉ 0,65 s**
   > Từ hôm ấy, Huyền vẫn mặc quần trắng. Cha mẹ vẫn lườm nguýt, nhưng nói mãi hóa nhàm, dần dần cũng không ai bắt bẻ nữa.
-- **T035.01 · NGƯỜI DẪN · [Trầm] · nghỉ 0,65 s**
+- **T035.01 · NGƯỜI DẪN · nghỉ 0,65 s**
   > Cô thắng được chiếc quần trắng, nhưng lại mất dần lòng tin yêu của họ hàng, bạn thân, những người nhất nhất coi quần trắng là dấu hiệu hư thân mất nết.
-- **T035.02 · NGƯỜI DẪN · [Sắc lạnh, thức tỉnh] · nghỉ 1,20 s**
+- **T035.02 · NGƯỜI DẪN · nghỉ 1,20 s**
   > Giá họ đừng nghiệt ngã quá, biết vừa phải, đừng dồn con bé vào góc, có lẽ Huyền đã không đến nỗi nào. Nhưng vì họ quá đáng, cô yên trí họ là hủ bại mất rồi. Từ đó, cả những lời khuyên đáng nghe nhất cũng không còn giá trị với cô nữa.
+- **T035.02.1 · NGƯỜI DẪN · nghỉ 1,00 s**
+  > Trong nhật ký, Huyền tự viết: Em đã nói, sự hư hỏng của em bắt đầu bằng cái quần trắng, đó không là điều vu khoát. Vì rằng nó thay đổi hẳn quan niệm về y phục và cử chỉ của em, và mở đầu cho cái tự do, sự xã giao, sự ham mê hình sắc — nói tóm lại thì đủ cái thói xấu ngụ trong hai chữ tân thời.
 - **T035.03 · NGƯỜI DẪN · [Áo trắng giày đầu] · nghỉ 0,85 s**
   > Năm ấy Huyền có chiếc áo trắng cô thích nhất, và đôi giày cao gót đầu tiên trong đời. Cô giữ cả hai như giữ một phần tuổi trẻ.
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 5 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Montage vài tháng sau: Huyền vẫn mặc quần trắng bước qua phòng khách nhiều lần, cha mẹ lườm nguýt rồi quay đi, họ hàng xì xào sau lưng. Cuối montage Huyền bước ra cổng trong nắng chiều, tà quần trắng lướt qua nền gạch | AMB: room tone nhà buổi chiều chuyển sang sân nhà, phố xa | FOLEY: guốc bước trên gạch, cổng mở, tiếng xì xào xa dần]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 5 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Chuỗi hình vài tháng sau: Huyền vẫn mặc quần trắng bước qua phòng khách nhiều lần, cha mẹ lườm nguýt rồi quay đi, họ hàng xì xào sau lưng. Cuối cảnh Huyền bước ra cổng trong nắng chiều, tà quần trắng lướt qua nền gạch | AMB: room tone nhà buổi chiều chuyển sang sân nhà, phố xa | FOLEY: guốc bước trên gạch, cổng mở, tiếng xì xào xa dần]
 
 ---
 
-[HÌNH/ÂM — KHÔNG ĐỌC · KHÔNG VOICE · PRODUCTION TAKE CẢNH 03 (2026-12-29): bảng take 34 hình của Cảnh 03 (frame nào dùng file nào, QA PASS 17 · Minor 17 · Major 0, chờ owner duyệt) ghi đầy đủ trong `06_COMIC_PAGE_DIRECTION.md`, mục `Take SC-03 — file hình dùng cho từng frame`, ảnh ở `images/sc03-20261229/`. Không ghi bảng take vào file kịch bản khóa này để tránh làm bẩn thoại/T lines.]
+[HÌNH/ÂM — KHÔNG ĐỌC · KHÔNG VOICE · PRODUCTION TAKE CẢNH 03 (2026-12-29): bảng take 34 hình của Cảnh 03 (frame nào dùng file nào, QA PASS 17 · Minor 17 · Major 0, cập nhật 2027-01-02: kiểm lại delta sau khi gộp bản làm lại Tập 1) ghi đầy đủ trong `06_COMIC_PAGE_DIRECTION.md`, mục `Take SC-03 — file hình dùng cho từng frame`, ảnh ở `images/sc03-20261229/`. Không ghi bảng take vào file kịch bản khóa này để tránh làm bẩn thoại/T lines.]
+
+---
 
 ## Cảnh 03.01 — Nhà nứt
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 8 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Montage thời gian trôi: Huyền quần trắng bước qua cổng nhà nhiều lần, mùa nắng sang mùa mưa; hiệu thợ may, tiệm chụp ảnh, rửa phim, đàn ca, chợ phiên, bạn nhà giàu tân thời cười nói. Áo Huyền dần có màu, tóc uốn sóng, môi điểm son, giày cao gót gõ nhịp trên vỉa hè Hàng Gai | AMB: phố Hà Nội chuyển mùa, xe kéo, chuông tàu điện, đàn ca xa, chợ phiên rì rào | FOLEY: kéo cắt vải, máy ảnh chụp, phim rửa trong nước, giày cao gót trên vỉa hè, tiếng cười bạn]
+
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 8 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Chuỗi hình thời gian trôi: Huyền quần trắng bước qua cổng nhà nhiều lần, mùa nắng sang mùa mưa; hiệu thợ may, tiệm chụp ảnh, rửa phim, đàn ca, chợ phiên, bạn nhà giàu tân thời cười nói. Áo Huyền dần có màu, tóc uốn sóng, môi điểm son, giày cao gót gõ nhịp trên vỉa hè Hàng Gai | AMB: phố Hà Nội chuyển mùa, xe kéo, chuông tàu điện, đàn ca xa, chợ phiên rì rào | FOLEY: kéo cắt vải, máy ảnh chụp, phim rửa trong nước, giày cao gót trên vỉa hè, tiếng cười bạn]
 
 - **T035.902 · NGƯỜI DẪN · [Chuyển cảnh văn học] · nghỉ 0,85 s**
   > Mùa nắng qua. Mùa mưa tới. Chiếc quần trắng đi qua cổng nhà hết lần này đến lần khác, cho đến khi không ai còn ngoái nhìn nó nữa.
-- **T036 · NGƯỜI DẪN · [Kể, hài nhẹ] · nghỉ 0,55 s**
+- **T036 · NGƯỜI DẪN · [Hài nhẹ] · nghỉ 0,55 s**
   > Chinh phục được cái quần trắng, Huyền kết bạn với mấy cô nhà giàu đặc tân thời. Nay chụp ảnh, mai rửa phim, sáng hiệu thợ may, trưa đàn ca, chiều chợ phiên, tối đáp lễ bạn mới.
-- **T036.01 · NGƯỜI DẪN · [Trào phúng] · nghỉ 0,65 s**
+- **T036.01 · NGƯỜI DẪN · nghỉ 0,65 s**
   > Không bao lâu, em đã hết nữ hạnh, nữ công để trở nên một gái tân thời ghê gớm.
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 4 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Họ hàng, hàng xóm xì xào sau cổng khi Huyền áo màu son phấn đi qua. Huyền nghe thấy, khựng nửa nhịp, rồi ngẩng đầu bước tiếp, tóc đen dài uốn sóng đổ qua vai | AMB: phố chiều, tiếng xì xào xa dần | FOLEY: giày cao gót gõ đều, cổng khép sau lưng]
 
-- **T037.901 · NGƯỜI DẪN · [CH-9 tả cảnh] · nghỉ 0,65 s**
+- **T037.901 · NGƯỜI DẪN · [Tả cảnh] · nghỉ 0,65 s**
   > Huyền khựng lại nửa nhịp. Rồi cô ngẩng đầu lên.
-- **T037 · NGƯỜI DẪN · [Sắc lạnh] · nghỉ 0,65 s**
+- **T037 · NGƯỜI DẪN · nghỉ 0,65 s**
   > Trước những lời công kích của phái cổ, Huyền lại càng hóa ra kiêu ngạo, càng thêm tự tín. Bởi những tiếng lãng mạn, hư hỏng mà người ta buộc cho cô, thực chẳng có nghĩa lý gì. Cô chưa phải lòng một ai, vẫn còn trinh trắng. Những lời khuyên răn chỉ khiến cô thêm ác cảm. Ít lâu sau, người ta cũng đành để mặc Huyền tự do, mặc thích vẫy vùng.
 
-[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 8 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Montage nhà nứt: đồng hồ quả lắc chỉ ba giờ đêm, cha say khướt được xe kéo đưa về cổng; mẹ chờ bên mâm cơm nguội, khóc lặng, người sút dần, mặt hốc hác. Ban ngày nhà vẫn yên vui, bàn ghế ngay ngắn, cha bộ vét thẳng tắp đi làm | AMB: đêm khuya, xe kéo xa, đồng hồ quả lắc, mưa rả rích ngoài hiên | FOLEY: then cổng mở khuya, bước chân loạng choạng, chén cơm nguội chạm đũa, mẹ khóc nấc rất khẽ]
+[HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 8 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Chuỗi hình nhà nứt: đồng hồ quả lắc chỉ ba giờ đêm, cha say khướt được xe kéo đưa về cổng; mẹ chờ bên mâm cơm nguội, khóc lặng, người sút dần, mặt hốc hác. Ban ngày nhà vẫn yên vui, bàn ghế ngay ngắn, cha bộ vét thẳng tắp đi làm | AMB: đêm khuya, xe kéo xa, đồng hồ quả lắc, mưa rả rích ngoài hiên | FOLEY: then cổng mở khuya, bước chân loạng choạng, chén cơm nguội chạm đũa, mẹ khóc nấc rất khẽ]
 
-- **T038.901 · NGƯỜI DẪN · [CH-9 tả cảnh] · nghỉ 0,65 s**
+- **T038.901 · NGƯỜI DẪN · [Tả cảnh] · nghỉ 0,65 s**
   > Ba giờ đêm, cha say, xe kéo đưa về tới cổng. Trong nhà, mẹ vẫn chờ bên mâm cơm đã nguội.
-- **T038 · NGƯỜI DẪN · [Trầm, lạnh] · nghỉ 0,65 s**
+- **T038 · NGƯỜI DẪN · [Hài khô] · nghỉ 0,65 s**
   > Trong khi Huyền ngày một tân thời, cha cô cũng bỗng dưng thay đổi cả tâm tính. Xưa kia đạo đức bao nhiêu, bây giờ đâm ra chơi bời bấy nhiêu. Thường đêm nào cũng đến ba giờ sáng mới về. Không hiểu cờ bạc hay trai gái, có khi là đủ cả combo.
-- **T038.01 · NGƯỜI DẪN · [Đời, xót] · nghỉ 0,65 s**
+- **T038.01 · NGƯỜI DẪN · nghỉ 0,65 s**
   > Mẹ Huyền tủi thân khóc lóc, người sút dần, mặt hốc hác. Bề ngoài gia đình vẫn yên vui. Bên trong, cái thế trận đã đổ sụp từ lâu.
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 6 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Cha đưa một người đàn bà trẻ áo dài kem hoa hồng phấn cầm quạt gấp vào nhà, bụng đã lùm lùm. Mẹ đứng ở ngưỡng cửa, tay giữ mép áo. Huyền nhìn cha, rồi nhìn người đàn bà mới. Không ai giới thiệu dài dòng | AMB: room tone nhà buổi chiều, đồng hồ quả lắc, phố xa ngoài cổng | FOLEY: cổng mở, guốc bước trên gạch, quạt gấp mở khẽ, cửa nhà khép]
 
-- **T039.901 · NGƯỜI DẪN · [CH-9 tả cảnh] · nghỉ 0,65 s**
+- **T039.901 · NGƯỜI DẪN · [Tả cảnh] · nghỉ 0,65 s**
   > Cha đưa người vợ bé bụng lùm lùm vào nhà. Mẹ sững lại ở ngưỡng cửa.
-- **T039 · NGƯỜI DẪN · [Sắc lạnh, mỉa] · nghỉ 0,65 s**
-  > Rồi một hôm, cha Huyền thú nhận đã trót ăn nằm với một chị ả đào, nay người ta có mang. Sau vài trận cãi cọ với vợ, ông oanh liệt rước cô vợ bé về nhà. Thật cũng lạ đời. Người từng mắng con gái mặc quần trắng là đồ đĩ, nay lại đường hoàng đưa vợ lẽ về sống chung. Hóa ra, trong căn nhà ấy, đạo đức cũng có hai bộ luật. Một dành cho con gái, một dành cho ông bố.
+- **T039 · NGƯỜI DẪN · nghỉ 0,65 s**
+  > Rồi một hôm, cha Huyền thú nhận đã trót ăn nằm với một chị ả đào, nay người ta có mang. Sau vài trận cãi cọ với vợ, ông oanh liệt rước cô vợ bé về nhà. Thật cũng lạ đời. Người từng mắng con gái mặc quần trắng là đồ đĩ, nay lại đường hoàng đưa vợ lẽ về sống chung.
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 6 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Mẹ thu xếp tay nải, dắt mấy đứa con nhỏ ra cổng về quê ở riêng. Huyền đứng trong sân nhìn theo, áo màu son phấn, tay buông thõng. Bà hai đứng sau cửa sổ nhìn ra, quạt gấp phe phẩy rất chậm. Cổng khép lại | AMB: sân nhà buổi sáng, xe kéo xa, chim kêu trong vườn | FOLEY: tay nải buộc dây, guốc mẹ xa dần, then cổng cài]
 
-- **T040.901 · NGƯỜI DẪN · [CH-9 tả cảnh] · nghỉ 0,65 s**
+- **T040.901 · NGƯỜI DẪN · [Tả cảnh] · nghỉ 0,65 s**
   > Mẹ dắt con nhỏ về quê. Huyền ở lại, đứng giữa sân nhìn theo. Sau cửa sổ, bà hai phe phẩy quạt. Cổng khép lại.
-- **T040 · NGƯỜI DẪN · [Tỉnh bơ, châm biếm sắc lạnh] · nghỉ 0,65 s**
+- **T040 · NGƯỜI DẪN · [Hài khô] · nghỉ 0,65 s**
   > Mẹ Huyền không chịu nổi, dắt mấy đứa con nhỏ về quê. Cha cô thì mải mê với vợ bé. Cái nhà từng nổi trận lôi đình vì một chiếc quần trắng, giờ tan tác vì chính người đứng ra giữ gìn gia phong. Nói theo cách bây giờ, tình hình hơi khê. Nhưng người gây ra chuyện thì có vẻ chẳng thấy khê chút nào.
-- **T041 · NGƯỜI DẪN · [Trầm, chậm, bỏ hẳn giọng đùa] · nghỉ 0,85 s**
+- **T041 · NGƯỜI DẪN · nghỉ 0,85 s**
   > Còn Huyền, lại tân thời hơn một chút nữa. Tuổi xuân đang nảy nở mạnh mẽ, gia đình thì mỗi người một ngả. Cô đã mất lòng tôn kính cha, nhưng chưa biết phải đặt lòng tin vào đâu.
 
 [HÌNH/ÂM — KHÔNG ĐỌC · GIỮ HÌNH 4 s · KHÔNG VOICE · AMB/FOLEY/SFX chạy suốt beat: Chiều xuống, Huyền đứng trước tủ kính tiệm may phố Hàng Gai, đôi giày cao gót đen bên trong phản chiếu khuôn mặt cô. Bạn tân thời đứng cạnh, cười giục. Huyền nhìn đôi giày rất lâu | AMB: phố Hàng Gai buổi chiều, xe kéo xa, chuông tàu điện xa | FOLEY: giày cao gót của bạn gõ vỉa hè, kính tủ rung khẽ]
 
-- **T042.901 · NGƯỜI DẪN · [CH-9 tả cảnh] · nghỉ 0,65 s**
+- **T042.901 · NGƯỜI DẪN · [Tả cảnh] · nghỉ 0,65 s**
   > Huyền đứng lâu trước tủ kính Hàng Gai. Trong tủ là đôi giày cao gót đen. Bạn cười giục đi, cô vẫn chưa rời mắt.
-- **T042 · NGƯỜI DẪN · [Hook] · nghỉ 0,85 s**
+- **T042 · NGƯỜI DẪN · [Lá thư trong hộp gương lược] · nghỉ 0,85 s**
   > Và đúng lúc ấy, trong hộp gương lược của Huyền xuất hiện một lá thư kỳ quái. Không ngày, không tên người nhận, không chữ ký.
 
-
-[HÌNH/ÂM — KHÔNG ĐỌC · KHÔNG VOICE · PRODUCTION TAKE CẢNH 03.01 (2026-12-29): bảng take 25 hình của Cảnh 03.01 (frame nào dùng file nào, QA nội bộ PASS 12 · Minor 13 · Major 0, chờ owner duyệt) ghi đầy đủ trong `06_COMIC_PAGE_DIRECTION.md`, mục `Take SC-03.01 — file hình dùng cho từng frame`, ảnh ở `images/sc0301-20261229/`. Không ghi bảng take vào file kịch bản khóa này để tránh làm bẩn thoại/T lines.]
+[HÌNH/ÂM — KHÔNG ĐỌC · KHÔNG VOICE · PRODUCTION TAKE CẢNH 03.01 (2026-12-29): bảng take 25 hình của Cảnh 03.01 (frame nào dùng file nào, QA nội bộ PASS 12 · Minor 13 · Major 0, cập nhật 2027-01-02: kiểm lại delta sau khi gộp bản làm lại Tập 1) ghi đầy đủ trong `06_COMIC_PAGE_DIRECTION.md`, mục `Take SC-03.01 — file hình dùng cho từng frame`, ảnh ở `images/sc0301-20261229/`. Không ghi bảng take vào file kịch bản khóa này để tránh làm bẩn thoại/T lines.]
 
 ---
 
