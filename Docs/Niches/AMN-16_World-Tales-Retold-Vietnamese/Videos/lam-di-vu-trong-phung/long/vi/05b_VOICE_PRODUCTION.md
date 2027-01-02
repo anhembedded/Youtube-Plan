@@ -1,8 +1,8 @@
 # 05b — Hồ sơ Sản xuất Giọng đọc · Làm Đĩ (Single-Stream · Audio Tags · Bản khóa 2026-12-27)
 
 - **Video:** Làm Đĩ (`lam-di-vu-trong-phung`), bản dài `16:9`, tiếng Việt (`AMN-16`)
-- **Ngày lập:** `2026-12-27` (đồng bộ `1:1` theo [05_SCRIPT.md](05_SCRIPT.md) bản khóa [SCRIPT-LOCK-2026-12-27.md](SCRIPT-LOCK-2026-12-27.md))
-- **Trạng thái:** 🟡 **Bản tái đạo diễn diễn xuất `2026-12-29` (đã sửa đủ `F-01..F-11` sau QA `261e9bcb` — `785` câu `T`, `21` cảnh `SC-01..SC-20` gồm `SC-03.01`):** `780` con trỏ WAV `voice/locked-2026-12-27/` giữ nguyên (`0` mất file), **`5` câu hook `SC-01`** chờ gen mới (`T001.01.01`, `T001.01.02`, `T002`, `T002.01`, `T004.01`, `390` ký tự), **`10` WAV không còn tham chiếu** trên đĩa (`5` câu cũ đã bỏ: `T002.02`, `T012.005`, `T012.006`, `T012.007`, `T012.01` + `5` bản hook cũ chờ thay — chưa xóa file). **Tổng câu đổi chỉ đạo/tag/dấu câu so với `HEAD`: `535/785` (`§5a`).** · Số dư `vibi.pro`: **`29,088` credits** *(đã khóa `13/13` giọng thực dùng · **`--stability-map stability-map.json`** `0.36–0.68` (`120` mục, đã gỡ `T242.04` trùng ID) · **`similarity_boost=0.78`** · **`language_code="vi"`** · riêng `NGƯỜI DẪN` đang ghi `atempo=0.90` — **CẢNH BÁO: bắt buộc `Scratch A/B` `0.90` vs `0.95` vs `1.00` trước khi khóa!**)*
+- **Ngày lập:** `2026-12-27` · **Cập nhật đồng bộ `EP01_FULL` (`SC-01 → SC-03.01`):** `2027-01-02` theo [05_SCRIPT.md](05_SCRIPT.md) (`dee4b9f7`) & [SERIES_EP01_FULL.md](SERIES_EP01_FULL.md) (`SC-04 → Epilogue` giữ nguyên)
+- **Trạng thái:** 🟢 **`EP01_FULL` (`SC-01 → SC-03.01`, `135` `T` + `3` đóng gói = `138` clip) ĐÃ ĐỒNG BỘ & THU XONG (`2027-01-02`):** **`74` file mới** tại `voice/ep01-full-rework-2027-01-02/` (`71` `T` + `3` `EP01_FULL_*`/`EP02_BRIDGE`, **`477.134 s`**, **`2,995` credits delta** theo `manifest.json`, **`STT 0` lỗi thật**, `[-18.2, -17.8] LUFS`, `TP ≤ -1.7 dBTP`) + **`64` WAV tái dùng** (`4` `sc01-regen-2026-12-29/` + `3` `sc02-regen-2026-12-30/` + `57` `locked-2026-12-27/` → **bắt buộc chuẩn hóa toàn bộ `138` clip về `-18.0 LUFS` khi mix `vidkit`**). `SC-04 → Epilogue` (`665` `T` cũ) **không đụng trong lượt này** (xem `§5.0` & `§5a`).
 - **Quy mô thật (đo trực tiếp từ `05_SCRIPT.md`):** **`21` tiêu đề cảnh** (`01–20` + `03.01 Nhà nứt` + `Epilogue 60,0 s` không lời) · **`785` câu `T`** (`0` block `[HÌNH/ÂM]` đưa vào TTS) · **`21,116` từ nguyên vẹn / `101,289` ký tự TTS** · **`558.65 s` nghỉ khóa** *(đếm trực tiếp từ `§4` khớp 1:1 `05_SCRIPT.md`; so với mốc `789` câu `561.85 s`, bỏ `4` câu meta cuối `SC-01` giảm `0.85×3 + 0.65 = 3.20 s`)*
 - **Thời lượng thực đo (`durations.json` — mốc `790` clip cũ, tạm tính trước khi gen lại `5` câu hook `SC-01` & loại `4` WAV đã bỏ):** **`01:45:31.00` (`6,331.004 s`) VO** *(đo từ kho WAV cũ `790` clip `2026-12-27` — chưa cập nhật cho tới khi thay `5` WAV mới, loại `4` WAV cũ cuối `SC-01` (`27.473 s` bản cũ) và `1` clip cũ trước `T003`)* · cộng **`558.65 s` nghỉ khóa** + **`452.0 s` (`95` block `GIỮ HÌNH`)** + **`60.0 s` Epilogue** ≈ **`02:03:05` (`123.1` phút, tạm tính dựa trên mốc `790` clip cũ, chưa tính `22` block `[HÌNH/ÂM]` không ghi giây)**.
 - **Audio Tags dùng:** `[brisk]`, `[calm, conversational]`, `[calm, weary]`, `[chuckles]`, `[clipped]`, `[confident]`, `[confused]`, `[conversational]`, `[cool, poised]`, `[curious]`, `[disbelieving]`, `[dryly]`, `[excited]`, `[flatly]`, `[flustered]`, `[gentle, close]`, `[gentle, reflective]`, `[guarded]`, `[hesitant]`, `[hollow]`, `[low tone]`, `[icy]`, `[low, steady]`, `[low, threatening]`, `[measured]`, `[mischievously]`, `[quietly]`, `[quietly, bitter]`, `[quietly, firmly]`, `[quietly, trembling]`, `[quietly, weary]`, `[sarcastic]`, `[slightly hushed]`, `[smooth]`, `[smug]`, `[sober]`, `[softly]`, `[steady]`, `[stern]`, `[surprised]`, `[tender]`, `[thoughtful]`, `[tired, flat]`, `[urgent]`, `[warmly]`, `[wryly]`, `[conversational, steady]`, `[dryly, steady]`, `[mischievously, steady]`, `[sarcastic, steady]`, `[wryly, steady]`, `[dryly, steady, reciting poetry]`, `[mischievously, steady, reciting poetry]`, `[sarcastic, steady, reciting poetry]`, `[steady, reciting poetry]`, `[wryly, steady, reciting poetry]`
@@ -37,6 +37,15 @@
 | GIÁO SƯ KHIÊU VŨ | 2 | 82 | 417 | Xuan Hi - Emotional, Warm & Gentle (chuẩn, trung niên — đề xuất mới) — nam trung niên, bóng bẩy trơn tru kiểu thầy dạy nhảy 1930 | `TSQmL8GUTyX83rgaewuP` | Đề xuất mới |
 | BÀ HAI | 1 | 35 | 175 | Ngọc Huyền - Warm & Expressive (Bắc, trẻ) — nữ trẻ Bắc, khéo léo nói đỡ nhà chồng | `SlIbvAdjmZF2ISXRI3SJ` | Kế thừa `voices.json` |
 | KHÁCH | 1 | 30 | 131 | Tung Anh - Narration & Entertainment (chuẩn, trung niên) — nam trung niên, rộn ràng khen sáo rỗng | `cKxI7IOUsPeiDfNgV1cE` | Kế thừa `voices.json` |
+
+### 1c. Vai phụ mới phát sinh cho `EP01_FULL` (`SC-02` · `2027-01-02`, đã thu `ep01-full-rework-2027-01-02/`)
+
+| Vai | Số câu | `T-ID` | Voice ID & Xử lý hậu kỳ | Ghi chú casting |
+| :--- | ---: | :--- | :--- | :--- |
+| `CÔ EM` *(em gái cha)* | 2 | `T021.08.2`, `T021.08.7` | `SlIbvAdjmZF2ISXRI3SJ` (`Ngọc Huyền - Warm & Expressive`, dùng chung `BÀ HAI`) | Lém lỉnh, buột miệng *"Đẻ ra đằng nách"* |
+| `VÚ GIÀ` | 4 | `T021.08.12`, `T021.08.14`, `T021.08.16`, `T021.08.18` | `W1EobEchs73BviCXuqmA` (`Ms Quin - Soft, Clear`, dùng chung `MẸ HUYỀN`) + **`PA-A` FFmpeg `post_fx`** | `asetrate=44100*0.9170040432,aresample=44100,atempo=1.0468874,equalizer=f=300:t=q:w=1.0:g=1.5` (hạ trầm ~1,5 cung, ấm `+1.5 dB @300 Hz`, già dặn làu nhàu) |
+| `CÔ GIÁO` | 1 | `T021.08.21` | `pz0gj8dO9QMrQeD0KDR2` (`Lan Anh - Northern Vietnamese Female`, dùng chung `BẠN GÁI`/`NGÂN`) | Trẻ đẹp, tự nhiên, lịch thiệp |
+| `CẢ NHÀ` *(đồng thanh)* | 1 | `T021.08.25` | **`ENSEMBLE` ghép `3` lớp:** `CHA HUYỀN` (`6CUMYTmKhmikEDVFh7wp`) + `MẸ HUYỀN` (`W1EobEchs73BviCXuqmA`) + `CÔ EM` (`SlIbvAdjmZF2ISXRI3SJ`) | Đồng thanh *"Câm ngay! Rõ con nhà vô phúc!"* |
 
 ### 1b. Chỉ đạo tổng thể — Đạo diễn ngược (`Restraint-First`)
 Không minh họa nhãn cảm xúc. Giọng chọn **supplement** (bổ sung tầng mỉa/bối cảnh lời thoại chưa nói), **counterpoint** (đọc phẳng trước biến cố đau để khán giả tự thắt lòng), hoặc **withhold** (để khoảng nghỉ và tiếng nền làm việc). Hài tỉnh bơ chỉ nằm ở `NGƯỜI DẪN` nhắm vào đạo đức giả, thói phô trương, *Âu hóa nửa mùa* — **không bao giờ cười trên Huyền, học trò, hay nạn nhân**. Vùng không đùa **`[NO-HUMOR ZONE]`**: `SC-08` (từ `T144` tới hết cảnh), `SC-12`, `SC-14`, `SC-16`, `SC-18`, `SC-19`; riêng `SC-06` (`T105.*`) và `SC-11` (`T216.*`) giữ tuyệt đối kín đáo, không rên thở gợi dục.
@@ -80,10 +89,10 @@ Toàn bộ khoảng nghỉ (`0,35–0,45 s` đối đáp nhanh; `0,60–0,85 s` 
 
 | Cảnh | Câu hỏi kịch tính | Muốn / Giấu | Dịch chuyển nhận thức | Điểm chuyển cảm xúc | Cấm lặp & Lựa chọn giọng |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `SC-01` — Mở khung — gặp lại | Hai người đàn ông từng biết Huyền từ thuở đi học có dám nghe hết câu chuyện không? | Huyền muốn quyền được kể từ đầu, giấu nỗi đau dưới mắt khô; Quý sững sờ nhưng vẫn giữ sĩ diện thầy giáo; người kể muốn nhìn đời thật. | Từ cái sững gặp lại dưới ánh đèn đỏ → quay lại 1 giờ trước (hài nhẹ) → bước vào căn phòng → đặt quyển vở và khóa khung *Làm Đĩ*. | `T001` phẳng lạnh; `T005.03–T007` mở hài nhẹ; `T009–T011` chùng hẳn khi nhận ra Huyền; `T012` mở trang đầu. | Không bi lụy hóa `T001` (thoại đã thẳng), không cười lớn trên `T005.03–T007` (hài tỉnh bơ ở người kể). *(Counterpoint ở mở đầu (`T001–T004`), Supplement hài khô ở `T005.03–T007`, Withhold trước tiếng gọi `Huyền?` (`T003`, `T009.01`).)* |
-| `SC-02` — Câu hỏi không ai trả lời | Vì sao câu hỏi đầu đời của Huyền về chuyện vợ chồng và em bé lại bị cả nhà bóp nghẹt? | Huyền chỉ muốn hiểu điều cả nhà né tránh; mẹ sợ mất mặt hơn sợ con khổ, giấu sự bất lực sau chữ *khắc rõ*. | Sân trường sáng trong → Quý làm thơ cất kỹ (trêu nhẹ) → nhà ông phán gia trưởng → kim khâu khựng → bình luận công dung ngôn hạnh. | `T017–T019` trêu Quý khô; `T020.01` chùng vào nhà ông phán; `T024.01–T025` sắc lạnh; `T025.01–T025.02` hook bí mật sang cảnh 03. | Không cười vào Huyền học trò; không biến mẹ thành vai ác (bà gắt vì sợ). *(Supplement hài nhẹ cho Quý; Withhold ở mũi kim khựng; Counterpoint lạnh khi bóc *khắc rõ*.)* |
-| `SC-03` — Cái quần trắng | Tại sao một chiếc quần trắng lại đủ để người cha gọi con gái mình là *đồ đĩ*? | Cha muốn giữ thể diện và quyền phán xét; mẹ sợ miệng đời; Huyền muốn mặc như người trẻ thời mới mà chưa dám cãi. | Buổi chiều yên → cha quát *đồ đĩ* → đóng băng giải nghĩa quần thâm vs quần trắng/hội đồng đạo đức → Huyền vẫn chọn áo trắng giày đầu. | `T030` êm rồi đứt ngang ở `T031` gằn giọng; `T034.02–T034.11` mở trào phúng sắc lạnh; `T035–T035.03` trầm lắng sang đôi giày. | Không gào thét kịch hóa quá tay ở `T033`; không kéo đùa sang `T035`. *(Counterpoint giữa nỗi sợ hàng xóm và vật rất nhỏ; Supplement deadpan ở đoạn hội đồng đạo đức.)* |
-| `SC-03.01` — Nhà nứt | Khi chính người cha đạo đức nhất nhà phá vỡ giới hạn, Huyền còn tin ai? | Cha giữ hai bộ luật (khắt khe với con, thả lỏng với mình); mẹ cam chịu rồi về quê; Huyền lớn lên trong sự rạn nứt. | Montage thời gian → cha chơi bời đêm khuya, rước vợ bé → mất hẳn lòng tôn kính → hook lá thư kỳ quái trong hộp gương lược. | `T036–T037` mỉa nhẹ; `T038–T040` sắc lạnh, chua; `T041` dứt hẳn giọng đùa; `T042` hạ thấp mở bí ẩn lá thư. | Tuyệt đối không đùa từ `T041` trở đi khi mẹ rút về quê. *(Counterpoint tỉnh bơ cho hai bộ luật; Withhold ở mất tôn kính (`T041`).)* |
+| `SC-01` — Mở khung — gặp lại | Hai người đàn ông từng biết Huyền thuở đi học có dám nghe hết câu chuyện không? | Huyền bỡ ngỡ rồi nghẹn tự thương thân; Quý giữ mác mô phạm rồi thất thanh; Người kể rủ đi chơi *tửu, sắc, yên, đổ*. | Gặp lại đèn đỏ → `1` giờ trước (`T005.03–07`) → nhận ra Huyền → khóc cảm ơn (`T011.01`) → đặt vở (`T011.901`) → *"vì sao nó hư?"* (`T012`). | `T001` phẳng; `T005.03–07` hài khô; `T009.03–T011.01` nghẹn dần; `T012` trầm mở vở. | Đồng bộ `2027-01-02` (`41` `T`, `T011.01 → T011.901`). |
+| `SC-02` — Câu hỏi không ai trả lời | Vì sao câu hỏi đầu đời của Huyền bị cả nhà gạt đi và trừng phạt? | Huyền hỏi thật từ bé tới lớn; người lớn nói dối/gạt vì sợ; cha dùng đòn xe điếu khóa im lặng. | Sân trường → chuyện bé hỏi bụng mẹ (`CÔ EM`), vườn gà (`VÚ GIÀ`), cỗ giỗ (`CÔ GIÁO`/`CẢ NHÀ`) → **đòn xe điếu `[KHÔNG HÀI]` (`T021.08.26–28`)** → chiều khâu áo lớn hơn (`T021.09–T024`). | `T017–T019` hóm nhẹ; `T021–T021.08.25` ngây thơ rồi sững; **`T021.08.26–28` `[KHÔNG HÀI]`**; `T024.02–T025.02` sắc gọn. | Bỏ `6` câu bình hiện đại cũ; thêm `4` vai phụ mới (`59` `T`, `2027-01-02`). |
+| `SC-03` — Cái quần trắng | Tại sao một chiếc quần trắng đủ để người cha gọi con gái mình là *đồ đĩ*? | Cha giữ thể diện; mẹ sợ miệng đời; Huyền lễ phép (`T031.01`) rồi im lặng giữ quần trắng. | Buổi chiều yên → cha quát → mỉa gọn màu quần (`T034.05–08`) → **trích nhật ký `T035.02.1`** → áo trắng giày đầu (`T035.03`). | `T030` êm đứt ngang `T031`; `T034.05–08` mỉa gọn; `T035.02.1` trang trọng lắng. | Bỏ `7` câu bình hiện đại & `BGM-57` khỏi Tập 1 đầy đủ (`20` `T`, `2027-01-02`). |
+| `SC-03.01` — Nhà nứt | Khi chính người cha đạo đức nhất nhà phá vỡ giới hạn, Huyền còn tin ai? | Cha giữ hai bộ luật; mẹ về quê; Huyền mất lòng tôn kính cha. | Montage → cha chơi bời đêm khuya, rước vợ bé (`T039` mới) → dứt đùa `T041` → cliffhanger lá thư `T042`. | `T036–T040` mỉa khô; `T041` dứt đùa; `T042` hạ thấp mở Tập 2 (`SCR-04`). | Tuyệt đối không đùa từ `T041` (`15` `T`, `2027-01-02`). |
 | `SC-04` — Người anh họ | Người anh họ nghèo hiền lành Lưu thực sự bước vào đời Huyền như thế nào? | Lưu muốn giữ hình ảnh đứng đắn nhưng che giấu sự ghen tuông dưới danh nghĩa họ mạc; Huyền từ dửng dưng chuyển sang chú ý. | Hook lá thư → quay về ngày Lưu ôm sách đến trọ → thiện cảm dần → Lưu sa sầm lạm quyền họ mạc → Huyền nghi đúng thủ phạm. | `T043` gợi mở; `T046.01` lắng; `T050–T050.01` mỉa nhẹ chuyện lạm quyền; `T053–T054` trêu nhẹ kiểu hồ sơ thủ phạm. | Không biến Lưu thành nhân vật phản diện lộ liễu; giữ sự nghèo và vụng về thật. *(Supplement hài khô cho thói mượn danh họ mạc; Withhold sự thật lá thư đến cảnh 05.)* |
 | `SC-05` — Lá thư trong hộp lược | Người đi tra khảo lá thư có giữ được khoảng cách khi đối diện lời tỏ tình thật? | Huyền muốn bóc mẽ Lưu nhưng lộ sự run rẩy; Lưu giấu không nổi nữa, vừa khóc vừa xin giữ kín lòng mình. | Tra khảo gay gắt → nghẹn trước sự thú nhận → Lưu khóc chân thành → cao trào cảm xúc → đoạn bình hài Bách khoa → tránh mặt. | `T075–T083` giữ nghiêm/thẳng hoàn toàn; `T083.01–T083.13` phá tường hài tỉnh bơ (phân tích tâm lý); `T084` chốt hook nạn nhân tình ái. | Không chen hài hay `[dryly]` vào `T075–T083` lúc Lưu thú nhận. *(Withhold trong đối chất (`T077.01`); Counterpoint bằng đoạn bình hài khô sau cao trào.)* |
 | `SC-06` — Càng tránh càng đuổi | Càng cố tránh nhau, điều gì kéo Huyền trượt nhanh hơn về phía bản năng và Lưu? | Huyền cố giữ vẻ ngoan nhưng tò mò thắng dần; Ngân vô tư kéo bạn vào cuộc vui; giáo sư khiêu vũ ve vãn sành sỏi. | Tránh mặt chung nhà → bị kéo tới tiệc khiêu vũ → đoạn bình nhảy đầm / me Tây → tập ảnh giấu kín → đêm trăng gặp Lưu. | `T096.01–T096.04` trào phúng đời; `T099/T102` giáo sư trơn tru; `T105.01–T105.10` chậm, bảo vệ (cấm gợi dục!); `T112–T112.01` lắng lạnh. | Tuyệt đối không rên thở, không gợi dục trực diện ở `T101.01`, `T105.07–T105.10`. *(Supplement văn hóa thời 1930 ở `T096.01–T096.04`; Withhold/kiềm chế ở cảnh ảnh và bước chân đêm.)* |
@@ -108,569 +117,737 @@ Toàn bộ khoảng nghỉ (`0,35–0,45 s` đối đáp nhanh; `0,60–0,85 s` 
 
 *Mỗi dòng `T` có đúng một khối ```` ```text ```` chứa lời đọc thật gửi `eleven_v4`. Bản tái đạo diễn **`2026-12-29`** áp dụng đủ **Cổng ngữ cảnh 5 lớp** ngay dưới mỗi tiêu đề cảnh, **`--stability-map stability-map.json`**, **cận mic tiết chế (`softly`, `quietly`, `hushed`, `whisper`, `sighs`)**, dấu câu diễn xuất (`…`, `—`), và neo liên tục cho kênh không có Request Stitching (`vibi.pro`). Đã loại bỏ hoàn toàn `[sad]` bề mặt và 3 tag lặp rập khuôn (`[restrained, weary]` 49×, `[cold, restrained]` 39×, `[calm, guarded]` 21×). Nguồn chuẩn duy nhất của tag là khối ```` ```text ```` dưới mỗi `T-ID`; giữ nguyên `100%` từ vựng và con trỏ file `voice/locked-2026-12-27/`.*
 
-### `SC-01` — Mở khung — gặp lại · `T001–T012`
+### `SC-01` — Mở khung — gặp lại · `T001–T012` (`41` câu · đồng bộ `2027-01-02`)
 **Cổng ngữ cảnh 5 lớp (`voice-director`):**
-- *1. Không gian & mic:* Phòng đèn đỏ khép kín ban đêm (cận mic, giữ hơi thấp ở `T001–T004`, `T009–T011.01`) ↔ nhà người kể 1 giờ trước (`T005–T007.01`, khoảng cách trò chuyện tự nhiên).
-- *2. Thể loại / Safe zone:* Noir mở khung + hài khô nhẹ ở flashback quán báo (`T005.02–T007`); không bi lụy hóa mở đầu.
-- *3. Tâm lý, muốn/giấu & arc:* Huyền giai đoạn cuối (mắt khô, phẩm giá, muốn quyền được kể từ đầu); Quý sốc nhưng giữ sĩ diện thầy giáo; Người kể tỉnh táo quan sát.
-- *4. POV / trích lời trực tiếp:* **LƯU Ý `T001`** — `NGƯỜI DẪN` (`Ngoc Ngan`) đọc nguyên văn lời thoại đầu của Huyền; giữ `[low, steady]` + dấu `…` tách rõ đây là trích lời trực tiếp (bắt buộc đưa vào `Scratch A/B`).
-- *5. Bàn giao `06`/`06b` & `stability`:* `BGM-35` mỏng (`−35…−37 LUFS`), jazz nghẹt `SFX-96` qua vách, tiếng mũ rơi `SFX-74`, cửa/then `SFX-103`; target `stability=0.48` (peak `T001=0.44`, `T009.03=0.40`, `T010=0.42`).
-- **Diễn xuất:** Gặp lại phẳng sắc; quay 1 giờ trước hài khô tự nhiên; giới thiệu tác phẩm rõ chữ Vũ Trọng Phụng. *(Cấm lặp: Không bi lụy hóa `T001` (thoại đã thẳng), không cười lớn trên `T005.03–T007` (hài tỉnh bơ ở người kể).)*
-- **Âm thanh / nhịp cảnh:** Room tone phố đèn đỏ, hát xa qua vách, cửa mở, mũ rơi, chén đũa J-cut nhà người kể. *(Lưu ý timeline chuyển `SC-01 → SC-02`: giữ nghỉ `T012` ở `1,40 s` nhưng **không cộng dồn nghỉ** khi `T012` đi thẳng vào `[HÌNH/ÂM 4 s]` cuối `SC-01` + `[HÌNH/ÂM 4 s]` mở `SC-02`.)*
+- *1. Không gian & mic:* Phòng đèn đỏ khép kín ban đêm (cận mic, giữ hơi thấp ở `T001–T004`, `T009–T011.901`) ↔ nhà người kể 1 giờ trước (`T005–T007.01`, đối đáp tự nhiên vợ còn dưới bếp).
+- *2. Thể loại / Safe zone:* Noir mở khung + đối đáp hài khô *tửu, sắc, yên, đổ* (`T005.03–T007`); không bi lụy hóa mở đầu, màn đen tựa `LÀM ĐĨ` sau `T004.01`.
+- *3. Tâm lý, muốn/giấu & arc:* Huyền giai đoạn cuối bỡ ngỡ rồi vỡ òa tự thương thân (`T010.001–T010.002`, `T011.01`); Quý giữ mác mô phạm rồi thất thanh nghẹn ngào (`T005.06`, `T010.01`); Người kể lấm lét rủ đi chơi rồi trầm lại.
+- *4. POV / trích lời trực tiếp:* **`T001`** (`NGƯỜI DẪN` trích nguyên văn lời Huyền, `[steady]`) · **`T005.03/05/07`** (đối đáp nhanh `NGƯỜI DẪN` ↔ `QUÝ`) · **Đảo đúng thứ tự `T011.01` (`HUYỀN` cảm ơn) → `T011.901` (`NGƯỜI DẪN` đặt cuốn nhật ký)**.
+- *5. Bàn giao `06`/`06b` & nguồn WAV:* `24` file mới `ep01-full-rework-2027-01-02/` (`-18.0 LUFS`) + `4` tái dùng `sc01-regen-2026-12-29/` + `13` tái dùng `locked-2026-12-27/` *(chuẩn hóa toàn bộ `-18.0 LUFS` khi mix `vidkit`)*; `BGM-35`, `SFX-96`, `SFX-74`, `SFX-103`.
+- **Diễn xuất:** Gặp lại phẳng sắc; flashback *tửu sắc yên đổ* tỉnh bơ; đoạn nhận ra nhau dâng nghẹn tiết chế, kết `T012` đặt câu hỏi *"vì sao nó hư?"*.
+- **Âm thanh / nhịp cảnh:** Room tone phố đèn đỏ, hát xa qua vách, cửa mở, mũ rơi, chén đũa J-cut nhà người kể. *(Chữ gợi ý màn đen sau `T004.01`, chú thích góc màn hình tại `T007` — không đọc thành tiếng.)*
 
-**`T001`** (`NGƯỜI DẪN` · nghỉ 1,00 s · `[steady]` · ghi chú gốc: *Bình thản, nhìn thẳng* · trích lời trực tiếp Huyền — đổi từ `[low, steady]` theo tai owner `2026-12-29`) -> `voice/locked-2026-12-27/NGUOI_DAN/T001_NGUOI_DAN_43fb58f006a6.wav`
+**`T001`** (`NGƯỜI DẪN` · nghỉ 1,00 s · `[steady]` · ghi chú `05`: *Mở khung* · tái dùng `locked-12-27` · `2.320 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T001_NGUOI_DAN_43fb58f006a6.wav`
 ```text
 [steady] Đừng kết tội em khi chưa đọc hết.
 ```
 
-**`T001.01`** (`NGƯỜI DẪN` · nghỉ 0,45 s) -> `voice/locked-2026-12-27/NGUOI_DAN/T001.01_NGUOI_DAN_7de702c98b68.wav`
+**`T001.01`** (`NGƯỜI DẪN` · nghỉ 0,45 s · tái dùng `locked-12-27` · `2.560 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T001.01_NGUOI_DAN_7de702c98b68.wav`
 ```text
 Đó là câu đầu tiên Huyền nói với chúng tôi.
 ```
 
-**`T001.01.01`** (`NGƯỜI DẪN` · nghỉ 0,45 s) -> `voice/locked-2026-12-27/NGUOI_DAN/T001.01.01_NGUOI_DAN_sc01hook29.wav`
+**`T001.01.01`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[sober]` · mới `ep01-full` · `5.120 s` · `-18.2 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T001.01.01_NGUOI_DAN.wav`
 ```text
-Trong căn phòng ngậm ánh đèn đỏ. Áo dài ôm eo. Son đỏ.
+[sober] Trong căn phòng ngậm ánh đèn đỏ. Áo dài ôm eo. Son đỏ.
 ```
 
-**`T001.01.02`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[measured]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T001.01.02_NGUOI_DAN_sc01hook29.wav`
+**`T001.01.02`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[measured]` · mới `ep01-full` · `3.760 s` · `-18.0 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T001.01.02_NGUOI_DAN.wav`
 ```text
-[measured] Ánh mắt khô và thẳng… đến mức Quý đánh rơi cả chiếc mũ.
+[measured] Ánh mắt khô và thẳng đến mức Quý đánh rơi cả chiếc mũ.
 ```
 
-**`T002`** (`NGƯỜI DẪN` · nghỉ 0,60 s · `[sober]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T002_NGUOI_DAN_sc01hook29.wav`
+**`T002`** (`NGƯỜI DẪN` · nghỉ 0,60 s · `[sober]` · mới `ep01-full` · `6.240 s` · `-18.0 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T002_NGUOI_DAN.wav`
 ```text
 [sober] Đây là cuốn nhật ký của một cô gái nhà lành, viết khi cô ở trong một ngôi nhà nơi phố đèn đỏ.
 ```
 
-**`T002.01`** (`NGƯỜI DẪN` · nghỉ 0,60 s · `[thoughtful]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T002.01_NGUOI_DAN_sc01hook29.wav`
+**`T002.01`** (`NGƯỜI DẪN` · nghỉ 0,60 s · `[thoughtful]` · mới `ep01-full` · `6.160 s` · `-18.0 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T002.01_NGUOI_DAN.wav`
 ```text
-[thoughtful] Đọc hết, bạn sẽ phải chọn: lỗi ở cô ấy… hay ở tất cả những người buộc cô ấy phải ngoan.
+[thoughtful] Đọc hết, bạn sẽ phải chọn: lỗi ở cô ấy, hay ở tất cả những người buộc cô ấy phải ngoan.
 ```
 
-**`T003`** (`QUÝ` · nghỉ 0,60 s · `[hesitant]`) -> `voice/locked-2026-12-27/QUY/T003_QUY_7fa242ea3fbf.wav`
+**`T003`** (`QUÝ` · nghỉ 0,60 s · `[hesitant]` · tái dùng `locked-12-27` · `0.800 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/QUY/T003_QUY_7fa242ea3fbf.wav`
 ```text
 [hesitant] Huyền?
 ```
 
-**`T004`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[sober]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T004_NGUOI_DAN_48361c6ad7d9.wav`
+**`T004`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[sober]` · tái dùng `locked-12-27` · `5.840 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T004_NGUOI_DAN_48361c6ad7d9.wav`
 ```text
 [sober] Phải. Chính là Huyền. Con gái ông phán, Nàng Thơ của cả trường năm nào.
 ```
 
-**`T004.01`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[steady]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T004.01_NGUOI_DAN_sc01hook29.wav`
+**`T004.01`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[steady]` · ghi chú `05`: *Gợi ý chữ nhỏ trên màn đen sau câu này: *LÀM ĐĨ · Vũ Trọng Phụng · Sông Hương 1936 · Mai Lĩnh 1939** · mới `ep01-full` · `3.440 s` · `-18.0 LUFS` · `TP -1.8` · `retried` · `STT: 1930↔một chín ba mươi (0 lỗi thật)`) -> `voice/ep01-full-rework-2027-01-02/T004.01_NGUOI_DAN.wav`
 ```text
 [steady] Hà Nội những năm một chín ba mươi, thời Pháp thuộc.
 ```
 
-**`T005`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[conversational]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T005_NGUOI_DAN_e2196812fc84.wav`
+**`T005`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[conversational]` · tái dùng `locked-12-27` · `7.840 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T005_NGUOI_DAN_e2196812fc84.wav`
 ```text
 [conversational] Nhưng khoan đã. Muốn biết vì sao chúng tôi gặp lại Huyền ở nơi này, phải quay về một giờ trước. Khi ấy, Quý còn ngồi trong nhà tôi.
 ```
 
-**`T005.01`** (`NGƯỜI DẪN` · nghỉ 0,65 s) -> `voice/locked-2026-12-27/NGUOI_DAN/T005.01_NGUOI_DAN_592719c4adfe.wav`
+**`T005.01`** (`NGƯỜI DẪN` · nghỉ 0,65 s · tái dùng `locked-12-27` · `6.160 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T005.01_NGUOI_DAN_592719c4adfe.wav`
 ```text
 Anh là bạn học cũ, nay dạy học tận thượng du, đã có vợ con, về Hà Nội ít hôm.
 ```
 
-**`T005.02`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[conversational]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T005.02_NGUOI_DAN_96d05c4c723e.wav`
+**`T005.02`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[conversational]` · mới `ep01-full` · `8.480 s` · `-18.1 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T005.02_NGUOI_DAN.wav`
 ```text
-[conversational] Tôi bỏ học sớm, đi viết báo. Ăn cơm xong… tôi rủ anh ra phố đèn đỏ một vòng.
+[conversational] Tôi bỏ học sớm, đi viết báo. Ăn cơm xong, vợ tôi còn lúi húi dưới bếp, tôi lấm lét nhìn trước nhìn sau rồi khẽ nháy Quý.
 ```
 
-**`T005.03`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[chuckles]` · ghi chú gốc: *Hài, có cười nhẹ*) -> `voice/locked-2026-12-27/NGUOI_DAN/T005.03_NGUOI_DAN_5be731ef189c.wav`
+**`T005.03`** (`NGƯỜI DẪN` · nghỉ 0,35 s · `[mischievously]` · mới `ep01-full` · `0.720 s` · `-18.0 LUFS` · `TP -6.9`) -> `voice/ep01-full-rework-2027-01-02/T005.03_NGUOI_DAN.wav`
 ```text
-[chuckles] Quý nhìn tôi như tôi vừa rủ anh đi đốt trường học. Tôi tưởng anh sẽ từ chối.
+[mischievously] Đi chơi nhé?
 ```
 
-**`T007`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[dryly]` · ghi chú gốc: *Giọng hài*) -> `voice/locked-2026-12-27/NGUOI_DAN/T007_NGUOI_DAN_395d27a33c7e.wav`
+**`T005.04`** (`QUÝ` · nghỉ 0,40 s · `[curious]` · mới `ep01-full` · `3.360 s` · `-17.9 LUFS` · `TP -2.9`) -> `voice/ep01-full-rework-2027-01-02/T005.04_QUY.wav`
 ```text
-[dryly] Ai dè, ông thầy giáo gật đầu cái rụp. Còn tôi thì muốn xem Hà Nội về đêm đang sống thế nào để viết.
+[curious] Ừ, đi thì đi! Nhưng mà… đi đâu?
 ```
 
-**`T007.01`** (`NGƯỜI DẪN` · nghỉ 0,65 s) -> `voice/locked-2026-12-27/NGUOI_DAN/T007.01_NGUOI_DAN_4426348f1568.wav`
+**`T005.05`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[dryly]` · mới `ep01-full` · `3.200 s` · `-18.2 LUFS` · `TP -1.7`) -> `voice/ep01-full-rework-2027-01-02/T005.05_NGUOI_DAN.wav`
+```text
+[dryly] Tửu, sắc, yên, và… đổ!
+```
+
+**`T005.06`** (`QUÝ` · nghỉ 0,50 s · `[confident]` · mới `ep01-full` · `6.320 s` · `-18.1 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T005.06_QUY.wav`
+```text
+[confident] Tối bất khả! Mày phải biết chứ, tao… hiện nay, ít ra tao cũng là một nhà mô phạm hẳn hoi rồi!
+```
+
+**`T005.07`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[sarcastic]` · mới `ep01-full` · `2.160 s` · `-18.0 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T005.07_NGUOI_DAN.wav`
+```text
+[sarcastic] Ông ghét nhất những quân đạo đức giả!
+```
+
+**`T007`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[dryly]` · ghi chú `05`: *Hài nhẹ · Gợi ý góc màn hình: *Tửu, sắc, yên, đổ = rượu, gái, thuốc phiện, cờ bạc** · mới `ep01-full` · `12.560 s` · `-18.0 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T007_NGUOI_DAN.wav`
+```text
+[dryly] Quý vênh mặt lên khinh bỉ tôi chứ không đáp. Ấy vậy mà rồi vẫn lẽo đẽo xuống bếp xin phép vợ tôi đi chơi phiếm, “vâng vâng” rõ ngoan trước lời dặn mười giờ về — xong là ra phố luôn.
+```
+
+**`T007.01`** (`NGƯỜI DẪN` · nghỉ 0,65 s · tái dùng `locked-12-27` · `5.280 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T007.01_NGUOI_DAN_4426348f1568.wav`
 ```text
 Hai đứa đi qua mấy con phố tối, đến trước một ngôi nhà có ánh đèn đỏ hắt ra cửa.
 ```
 
-**`T009`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[low tone]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T009_NGUOI_DAN_5c854241eeda.wav`
+**`T009`** (`NGƯỜI DẪN` · nghỉ 0,85 s · tái dùng `sc01-regen` · `6.080 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/sc01-regen-2026-12-29/T009_NGUOI_DAN_5c854241eeda.wav`
 ```text
 Bà chủ dẫn chúng tôi vào một căn phòng nhỏ rồi khép cửa. Then cửa cài lại sau lưng.
 ```
 
-**`T009.01`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[quietly]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T009.01_NGUOI_DAN_486f428fbe94.wav`
+**`T009.01`** (`NGƯỜI DẪN` · nghỉ 0,85 s · tái dùng `sc01-regen` · `5.040 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/sc01-regen-2026-12-29/T009.01_NGUOI_DAN_486f428fbe94.wav`
 ```text
 Ánh đèn đỏ hắt lên tường. Khói thuốc lơ lửng. Rèm cửa lay nhẹ.
 ```
 
-**`T009.02`** (`NGƯỜI DẪN` · nghỉ 0,85 s) -> `voice/locked-2026-12-27/NGUOI_DAN/T009.02_NGUOI_DAN_c9e12ddeb124.wav`
+**`T009.02`** (`NGƯỜI DẪN` · nghỉ 0,85 s · tái dùng `locked-12-27` · `5.520 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T009.02_NGUOI_DAN_c9e12ddeb124.wav`
 ```text
 Trên bàn có chai rượu, ba chiếc ly và một chiếc ghế trống. Chúng tôi ngồi chờ.
 ```
 
-**`T009.025`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[low tone]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T009.025_NGUOI_DAN_0443c8b4793a.wav`
+**`T009.025`** (`NGƯỜI DẪN` · nghỉ 0,85 s · tái dùng `sc01-regen` · `6.000 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/sc01-regen-2026-12-29/T009.025_NGUOI_DAN_0443c8b4793a.wav`
 ```text
 Từ phòng bên, tiếng hát và tiếng đàn vọng qua vách. Ngoài hiên, mưa rơi rất nhẹ.
 ```
 
-**`T009.026`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[measured]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T009.026_NGUOI_DAN_fa94f64e868a.wav`
+**`T009.026`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[measured]` · tái dùng `locked-12-27` · `6.080 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T009.026_NGUOI_DAN_fa94f64e868a.wav`
 ```text
 [measured] Rồi ngoài hành lang, tiếng guốc đi qua. Chậm dần… và dừng lại sau cánh cửa.
 ```
 
-**`T009.026.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T009.026.901_NGUOI_DAN_f7fb58621f6d.wav`
+**`T009.026.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú `05`: *Tả cảnh* · tái dùng `sc01-regen` · `6.320 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/sc01-regen-2026-12-29/T009.026.901_NGUOI_DAN_f7fb58621f6d.wav`
 ```text
 Quý giữ chặt vành mũ trên gối. Tôi rót rượu mà chưa uống. Hai người cùng nhìn cánh cửa khép.
 ```
 
-**`T009.027`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[quietly]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T009.027_NGUOI_DAN_c5321d8894b5.wav`
+**`T009.027`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[quietly]` · tái dùng `locked-12-27` · `3.840 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T009.027_NGUOI_DAN_c5321d8894b5.wav`
 ```text
 [quietly] Cửa mở. Một người đàn bà mặc áo dài đỏ sẫm bước vào.
 ```
 
-**`T009.028`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[measured]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T009.028_NGUOI_DAN_825f5d366be5.wav`
+**`T009.028`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[measured]` · tái dùng `locked-12-27` · `6.320 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T009.028_NGUOI_DAN_825f5d366be5.wav`
 ```text
 [measured] Mái tóc đen dài buông xuống vai. Môi tô son đỏ. Gương mặt phảng phất vẻ mệt mỏi.
 ```
 
-**`T009.029`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[steady]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T009.029_NGUOI_DAN_e17617246de3.wav`
+**`T009.029`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[steady]` · tái dùng `locked-12-27` · `5.360 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T009.029_NGUOI_DAN_e17617246de3.wav`
 ```text
 [steady] Quý vừa nhìn thấy đã đứng bật dậy. Chiếc mũ rơi xuống nền gạch. Anh không cúi nhặt.
 ```
 
-**`T009.030`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[low tone]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T009.030_NGUOI_DAN_2583e88758fb.wav`
+**`T009.030`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[measured]` · mới `ep01-full` · `3.760 s` · `-18.0 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T009.030_NGUOI_DAN.wav`
 ```text
-Chỉ nhìn người đàn bà ấy… rồi bật thốt.
+[measured] Chỉ nhìn người đàn bà ấy. Rồi khản cổ thất thanh.
 ```
 
-**`T009.03`** (`QUÝ` · nghỉ 0,85 s · `[surprised]`) -> `voice/locked-2026-12-27/QUY/T009.03_QUY_a795ea57e820.wav`
+**`T009.03`** (`QUÝ` · nghỉ 0,85 s · `[surprised]` · tái dùng `locked-12-27` · `0.720 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/QUY/T009.03_QUY_a795ea57e820.wav`
 ```text
 [surprised] Huyền!
 ```
 
-**`T009.04`** (`QUÝ` · nghỉ 0,65 s · `[disbelieving]`) -> `voice/locked-2026-12-27/QUY/T009.04_QUY_cb6d3eb5a3d1.wav`
+**`T009.04`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[sober]` · mới `ep01-full` · `7.600 s` · `-17.9 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T009.04_NGUOI_DAN.wav`
 ```text
-[disbelieving] Là em thật sao… sao em lại ở chỗ này?
+[sober] Huyền! Phải, chính là Huyền. Còn Huyền thì vẫn cứ bỡ ngỡ mãi, vì không nhớ được ra chúng tôi là ai.
 ```
 
-**`T009.04.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[thoughtful]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T009.04.901_NGUOI_DAN_6c5438b9fa82.wav`
+**`T009.04.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[softly]` · ghi chú `05`: *Tả cảnh* · mới `ep01-full` · `4.640 s` · `-18.0 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T009.04.901_NGUOI_DAN.wav`
 ```text
-[thoughtful] Huyền nhìn Quý một lúc. Khóe môi cô nhếch lên thành một nụ cười rất mệt.
+[softly] Tôi khẽ lay vai Quý, rồi nhẹ nhàng gọi cô vào ngồi cho đỡ ngượng.
 ```
 
-**`T010`** (`HUYỀN` · nghỉ 0,65 s · `[cool, poised]`) -> `voice/locked-2026-12-27/HUYEN/T010_HUYEN_82f0ff1df829.wav`
+**`T010`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[warmly]` · mới `ep01-full` · `4.000 s` · `-17.8 LUFS` · `TP -2.4`) -> `voice/ep01-full-rework-2027-01-02/T010_NGUOI_DAN.wav`
 ```text
-[cool, poised] Phấn son dày thế này mà anh vẫn nhận ra… Ngày xưa, anh nhìn em cũng kỹ như thế.
+[warmly] Huyền ơi, em còn nhớ ra các anh không? Em vào hẳn đây đi.
 ```
 
-**`T010.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T010.901_NGUOI_DAN_7506ab6ca5eb.wav`
+**`T010.001`** (`HUYỀN` · nghỉ 0,65 s · `[hesitant]` · mới `ep01-full` · `1.600 s` · `-18.0 LUFS` · `TP -3.1`) -> `voice/ep01-full-rework-2027-01-02/T010.001_HUYEN.wav`
 ```text
-Quý bước nửa bước về phía cô… rồi dừng lại. Hai tay buông thõng.
+[hesitant] Trông các anh quen lắm!
 ```
 
-**`T010.01`** (`QUÝ` · nghỉ 0,85 s · `[low tone]`) -> `voice/locked-2026-12-27/QUY/T010.01_QUY_d8cc4d21f3c6.wav`
+**`T010.901`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[thoughtful]` · ghi chú `05`: *Tả cảnh* · mới `ep01-full` · `13.520 s` · `-18.1 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T010.901_NGUOI_DAN.wav`
 ```text
-[hesitant] Ai đã đẩy em ra nông nỗi này?
+[thoughtful] Tôi nhắc tên Quý, bạn học cũ năm nào, rồi buột miệng kể hồi ấy anh thương em lắm — mà chắc đến giờ vẫn còn thương. Huyền sực nhớ ra, cười tái nhợt, nói khẽ như đang tự thương thân.
 ```
 
-**`T011`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[dryly] → [measured]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T011_NGUOI_DAN_f20dd5f19b05.wav`
+**`T010.002`** (`HUYỀN` · nghỉ 0,85 s · `[quietly, weary]` · mới `ep01-full` · `11.120 s` · `-18.0 LUFS` · `TP -2.6`) -> `voice/ep01-full-rework-2027-01-02/T010.002_HUYEN.wav`
 ```text
-[dryly] Quý hỏi như thể đời một người chỉ cần tìm ra một thủ phạm là xong. [measured] Cô không đáp. Lát sau, cô trở ra với một cuốn nhật ký đã sờn gáy, đặt nó trước mặt tôi.
+[quietly, weary] Khổ quá! Cái thân đời em nào còn có ra gì mà vẫn cứ có người thương yêu em như thế! Người nào thương yêu em cũng chỉ làm cho em càng khổ tâm mà thôi.
 ```
 
-**`T011.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T011.901_NGUOI_DAN_ea7a91f6dee9.wav`
+**`T010.01`** (`QUÝ` · nghỉ 1,10 s · `[quietly, trembling]` · mới `ep01-full` · `5.200 s` · `-18.0 LUFS` · `TP -1.9`) -> `voice/ep01-full-rework-2027-01-02/T010.01_QUY.wav`
 ```text
-Huyền ngồi xuống chiếc ghế trống. Tay cô rời bìa nhật ký rất chậm. Quý vẫn đứng sững.
+[quietly, trembling] Tôi hỏng duyên phận đã đành, cớ sao người tôi yêu quý nhất đời lại cũng đến nỗi này được!
 ```
 
-**`T011.01`** (`HUYỀN` · nghỉ 0,85 s · `[cool, poised]`) -> `voice/locked-2026-12-27/HUYEN/T011.01_HUYEN_da777fbae6b0.wav`
+**`T011`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[quietly]` · mới `ep01-full` · `2.080 s` · `-18.0 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T011_NGUOI_DAN.wav`
 ```text
-[cool, poised] Muốn biết vì sao, thì đọc từ đầu — Đừng cắt lấy đoạn giữa rồi kết tội em.
+[quietly] Thế là Huyền cũng sụt sịt khóc.
 ```
 
-**`T012`** (`NGƯỜI DẪN` · nghỉ 1,40 s · `[measured]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T012_NGUOI_DAN_49626114b325.wav`
+**`T011.01`** (`HUYỀN` · nghỉ 1,00 s · `[quietly]` · mới `ep01-full` · `9.760 s` · `-18.0 LUFS` · `TP -2.6`) -> `voice/ep01-full-rework-2027-01-02/T011.01_HUYEN.wav`
 ```text
-[measured] Cả câu chuyện đời cô nằm trong đó. Cũng chính là Làm Đĩ, cuốn tiểu thuyết Vũ Trọng Phụng từng đăng trên báo Sông Hương, bản sách Mai Lĩnh năm một chín ba chín. Tôi mở trang đầu.
+[quietly] Em cảm ơn anh… vâng, cảm ơn anh. Em chỉ biết có cảm ơn mà thôi, chứ cũng chả biết làm thế nào mà đáp lại tấm lòng quý hóa của anh cho được!
 ```
 
-### `SC-02` — Câu hỏi không ai trả lời · `T012.902–T025.02`
+**`T011.901`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[measured]` · ghi chú `05`: *Tả cảnh* · mới `ep01-full` · `10.640 s` · `-18.2 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T011.901_NGUOI_DAN.wav`
+```text
+[measured] Cô lặng lẽ vào sau rèm một lát, rồi trở ra ngồi xuống chiếc ghế trống. Trước mặt tôi, cô đặt nhẹ một cuốn nhật ký đã sờn gáy, tay rời bìa vở rất chậm.
+```
+
+**`T012`** (`NGƯỜI DẪN` · nghỉ 1,40 s · `[measured] → [sober] → [quietly]` · mới `ep01-full` · `14.880 s` · `-18.0 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T012_NGUOI_DAN.wav`
+```text
+[measured] Cả câu chuyện đời cô nằm trong đó. Tại sao con gái một nhà tử tế lại đến nông nỗi này? Thiên hạ chỉ buông một chữ: “Tại nó hư.” [sober] Nhưng mà… vì sao nó hư? [quietly] Tôi mở trang đầu.
+```
+
+### `SC-02` — Câu hỏi không ai trả lời · `T012.902–T025.02` (`59` câu · đồng bộ `2027-01-02`)
 **Cổng ngữ cảnh 5 lớp (`voice-director`):**
-- *1. Không gian & mic:* Sân trường sáng thoáng (`T012.902–T020`, mở hơi ấm) → phòng khách nhà ông phán chiều kín tiếng đồng hồ (`T020.01–T025.02`, hạ giọng gần).
-- *2. Thể loại / Safe zone:* Hoài niệm hóm hỉnh học trò (`T017–T019`) → mỉa nhẹ lễ giáo (`T024.02`, `T025`); cấm cười trên Huyền tuổi 16.
-- *3. Tâm lý, muốn/giấu & arc:* Huyền học trò tò mò trong trẻo (chưa hề cay đắng như `SC-01`); Mẹ Huyền lúng túng/sợ miệng đời chứ không ác; Quý tự tin ngây thơ.
-- *4. POV / trích lời trực tiếp:* Người kể quay về ngôi thứ ba, xen bình luận tỉnh bơ (`T024.01–T025.02`) trước cú hook sang `SC-03`.
-- *5. Bàn giao `06`/`06b` & `stability`:* `BGM-36` chỉ sân trường (`KF01–04`), cắt sạch khi vào nhà chỉ còn `SFX-32` đồng hồ và kéo chỉ `SFX-71`; target `stability=0.48` (`T021.01=0.41`, `T024=0.56`).
-- **Diễn xuất:** Tươi sáng ở lớp học rồi chùng dần về buổi chiều khâu áo; sắc lạnh vừa phải ở đoạn bình lễ giáo. *(Cấm lặp: Không cười vào Huyền học trò; không biến mẹ thành vai ác (bà gắt vì sợ).)*
-- **Âm thanh / nhịp cảnh:** Trống trường, xào xạc sân trường, đồng hồ quả lắc, kéo cắt chỉ, cửa buồng khép.
+- *1. Không gian & mic:* Sân trường sáng thoáng (`T012.902–T020`) → nhà ông phán chiều (`T020.01–T021.08.10`) → vườn chuồng gà buổi sáng (`T021.08.11–19`) → mâm cỗ giỗ đông họ hàng (`T021.08.20–25`) → buồng tối đèn dầu `[KHÔNG HÀI]` (`T021.08.26–28`) → chiều khâu áo (`T021.09–T025.02`).
+- *2. Thể loại / Safe zone:* Hoài niệm học trò → ngây thơ buồn cười tuổi thơ (`T021–T021.08.25`) → **`[KHÔNG HÀI]` tuyệt đối tại `T021.08.26–T021.08.28`** (trận đòn xe điếu, 0 tag hài/mỉa!) → lắng lạnh sắc gọn (`T024.02–T025.02`).
+- *3. Tâm lý, muốn/giấu & arc:* Huyền từ bé xíu hồn nhiên hỏi dồn → sững sợ oán cha sau trận đòn đầu đời (`T021.08.28`) → tuổi lớn hơn vẫn bị chặn (`T021.09–T024`). Thêm `4` vai phụ mới: `CÔ EM`, `VÚ GIÀ` (`PA-A`), `CÔ GIÁO`, `CẢ NHÀ` (3 lớp).
+- *4. POV / trích lời trực tiếp:* Bám sát nguyên tác (bỏ `6` câu bình hiện đại cũ `T024.01`, `T024.03–T024.07`), giữ `T020.02` trích nhật ký *ông Phán* và `T024.02` *công dung ngôn hạnh* gọn.
+- *5. Bàn giao `06`/`06b` & nguồn WAV:* `44` file mới `ep01-full-rework-2027-01-02/` (`-18.0 LUFS`) + `3` tái dùng `sc02-regen-2026-12-30/` + `12` tái dùng `locked-2026-12-27/` *(chuẩn hóa toàn bộ `-18.0 LUFS` khi mix `vidkit`)*; `BGM-36` sân trường, tiếng gà vườn, chén đũa giỗ, bóng cửa xe điếu `[KHÔNG HÀI]`, đồng hồ `SFX-32`.
+- **Diễn xuất:** Tách rõ trẻ thơ (`HUYỀN` ngây thơ), `CÔ EM` lém lỉnh, `VÚ GIÀ` trầm khàn `PA-A` làu nhàu, `CẢ NHÀ` đồng thanh `3` lớp đanh gọn; hạ phẳng tuyệt đối tại `T021.08.26–28`.
+- **Âm thanh / nhịp cảnh:** Trống trường, chuồng gà/vải phơi, cỗ giỗ sững lặng, đèn dầu buồng tối xe điếu chạm gỗ xa nhịp, kéo cắt chỉ & cửa buồng khép.
 
-**`T012.902`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[measured]` · ghi chú gốc: *Chuyển cảnh văn học*) -> `voice/locked-2026-12-27/NGUOI_DAN/T012.902_NGUOI_DAN_2c8d7cfb7aaf.wav`
+**`T012.902`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[measured]` · ghi chú `05`: *Chuyển cảnh văn học* · tái dùng `locked-12-27` · `9.040 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T012.902_NGUOI_DAN_2c8d7cfb7aaf.wav`
 ```text
 [measured] Trang giấy trắng mở ra. Tiếng hát qua vách xa dần. Thay vào đó là tiếng trống trường, tiếng ve, và nắng sớm trên sân gạch.
 ```
 
-**`T016`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[warmly]` · ghi chú gốc: *Tả cảnh, chậm*) -> `voice/locked-2026-12-27/NGUOI_DAN/T016_NGUOI_DAN_05efc5181ab3.wav`
+**`T016`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[warmly]` · ghi chú `05`: *Tả cảnh* · tái dùng `sc02-regen` · `7.440 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/sc02-regen-2026-12-30/T016_NGUOI_DAN_05efc5181ab3.wav`
 ```text
 [warmly] Huyền mười sáu tuổi, áo dài trắng, tóc đen dài xõa xuống lưng, cặp sách ôm trước ngực như một tấm khiên.
 ```
 
-**`T017`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[conversational]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T017_NGUOI_DAN_1b26218927d1.wav`
+**`T016.01`** (`NGƯỜI DẪN` · nghỉ 0,75 s · `[warmly]` · mới `ep01-full` · `10.560 s` · `-18.0 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T016.01_NGUOI_DAN.wav`
+```text
+[warmly] Nó đẹp, ngoan, đứng đắn, con nhà lương thiện, con một ông phán, cháu một ông đốc tờ… Chúng tôi đã ngầm tôn Huyền là một nữ lang hoàn toàn…
+```
+
+**`T017`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[conversational]` · ghi chú `05`: *Hài nhẹ* · tái dùng `locked-12-27` · `6.160 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T017_NGUOI_DAN_1b26218927d1.wav`
 ```text
 [conversational] Cả lớp năm ấy có một quy luật ngầm: Huyền cứ ngẩng lên là mấy ông bàn sau tự động biến thành thi sĩ.
 ```
 
-**`T017.01`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[dryly]` · ghi chú gốc: *Hài, deadpan*) -> `voice/locked-2026-12-27/NGUOI_DAN/T017.01_NGUOI_DAN_d75d2f654fbf.wav`
+**`T017.01`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[dryly]` · mới `ep01-full` · `3.440 s` · `-17.9 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T017.01_NGUOI_DAN.wav`
 ```text
-[dryly] Chép bài thì ít. Làm thơ tặng Huyền thì nhiều. Xim từ thời chưa có chữ xim.
+[dryly] Chép bài thì ít. Làm thơ tặng Huyền thì nhiều.
 ```
 
-**`T018`** (`QUÝ` · nghỉ 0,45 s · `[confident]`) -> `voice/locked-2026-12-27/QUY/T018_QUY_6cfec41abe59.wav`
+**`T018`** (`QUÝ` · nghỉ 0,45 s · `[confident]` · ghi chú `05`: *Bài thơ tám khổ* · tái dùng `locked-12-27` · `3.520 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/QUY/T018_QUY_6cfec41abe59.wav`
 ```text
 [confident] Mày thấy không, tao mới làm tặng cô ấy bài thơ tám khổ.
 ```
 
-**`T019`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[dryly]` · ghi chú gốc: *Hài, trêu Quý*) -> `voice/locked-2026-12-27/NGUOI_DAN/T019_NGUOI_DAN_bce8ebd8a3c2.wav`
+**`T019`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[dryly]` · mới `ep01-full` · `10.000 s` · `-17.9 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T019_NGUOI_DAN.wav`
 ```text
-[dryly] Bài thơ tám khổ ấy Quý cất kỹ tới tận cuối năm, không dám đưa. Nó bảo đấy là ma-ni-phét. Ma-ni-phét kiểu gì mà người ta còn chưa biết mình tồn tại.
+[dryly] Bài thơ tám khổ ấy Quý cất kỹ tới tận cuối năm, không dám đưa. Cứ lẩm nhẩm mong người ta hiểu lòng — mà người ta còn chưa biết mình tồn tại.
 ```
 
-**`T020`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[warmly] → [sober]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T020_NGUOI_DAN_bd32b7351328.wav`
+**`T020`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[warmly] → [sober]` · tái dùng `locked-12-27` · `8.560 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T020_NGUOI_DAN_bd32b7351328.wav`
 ```text
 [warmly] Cả trường giữ hình ảnh Huyền y như thế: gọn gàng, sạch sẽ, không một vết xước. [sober] Cho tới khi cô tan học và bước chân về nhà.
 ```
 
-**`T020.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T020.901_NGUOI_DAN_12a39af10733.wav`
+**`T020.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú `05`: *Tả cảnh* · tái dùng `locked-12-27` · `8.160 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T020.901_NGUOI_DAN_12a39af10733.wav`
 ```text
 Nhà ông phán có đèn điện sáng trưng, đồ gỗ Tây bóng loáng. Khá giả và tân thời bên ngoài, cổ hủ bên trong.
 ```
 
-**`T020.01`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[dryly]` · ghi chú gốc: *Deadpan nhẹ*) -> `voice/locked-2026-12-27/NGUOI_DAN/T020.01_NGUOI_DAN_e37ada686103.wav`
+**`T020.01`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[dryly]` · ghi chú `05`: *Hài khô* · tái dùng `locked-12-27` · `7.520 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T020.01_NGUOI_DAN_e37ada686103.wav`
 ```text
 [dryly] Mở cửa nhà ra, thứ đầu tiên đập vào mắt không phải sự bình yên — mà là bộ vét thẳng tắp như thước kẻ của cha cô.
 ```
 
-**`T020.02`** (`NGƯỜI DẪN` · nghỉ 0,45 s) -> `voice/locked-2026-12-27/NGUOI_DAN/T020.02_NGUOI_DAN_7d1c40ab3294.wav`
+**`T020.02`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[measured]` · mới `ep01-full` · `12.800 s` · `-18.1 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T020.02_NGUOI_DAN.wav`
 ```text
-Ông là ông phán, viên chức người Việt làm giấy tờ cho sở Pháp, lương cao, đi đâu cũng chỉn chu từ cổ áo tới gót giày.
+[measured] Trong nhật ký, Huyền kể: Thầy em mỗi ngày bốn buổi chễm chệ trên chiếc xe nhà sơn đen từ nhà ra đi hoặc từ sở về nhà, và mỗi khi nói đến thầy em, ai cũng gọi là “ông Phán”.
 ```
 
-**`T020.04`** (`NGƯỜI DẪN` · nghỉ 0,65 s) -> `voice/locked-2026-12-27/NGUOI_DAN/T020.04_NGUOI_DAN_23fa26a3e653.wav`
+**`T020.04`** (`NGƯỜI DẪN` · nghỉ 0,65 s · tái dùng `sc02-regen` · `13.600 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/sc02-regen-2026-12-30/T020.04_NGUOI_DAN_23fa26a3e653.wav`
 ```text
 Huyền lớn lên trong ngôi nhà ấy. Ban ngày, cô học cách làm một đứa con gái ngoan. Tối về, cha mẹ đóng cửa buồng, còn cô nằm nghe tiếng đồng hồ quả lắc ngoài phòng khách. Không ai thấy có gì cần phải giải thích.
 ```
 
-**`T020.05`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[thoughtful] → [dryly] → [quietly]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T020.05_NGUOI_DAN_8ecc90152812.wav`
+**`T020.05`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[thoughtful]` · mới `ep01-full` · `17.280 s` · `-18.1 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T020.05_NGUOI_DAN.wav`
 ```text
-[thoughtful] Nhưng tuổi dậy thì không chịu yên như thế. Càng lớn, Huyền càng nhận ra người lớn có một đời sống khác sau cánh cửa buồng. Ai cũng biết, chỉ riêng cô là không được hỏi. [dryly] Ngày nay còn có điện thoại để lén tra. Huyền chỉ có cánh cửa buồng và trí tưởng tượng. [quietly] Người đầu tiên cô hỏi là mẹ.
+[thoughtful] Nhưng tuổi dậy thì không chịu yên như thế. Càng lớn, Huyền càng nhận ra người lớn có một đời sống khác sau cánh cửa buồng. Ai cũng biết, chỉ riêng cô là không được hỏi. Thắc mắc ấy thật ra đã nhen từ hồi cô còn bé xíu, khi mẹ cô sắp sinh thêm em.
 ```
 
-**`T021`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[measured]` · ghi chú gốc: *Tả cảnh, chậm*) -> `voice/locked-2026-12-27/NGUOI_DAN/T021_NGUOI_DAN_90f088dceb40.wav`
+**`T021`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[warmly]` · mới `ep01-full` · `6.880 s` · `-18.0 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T021_NGUOI_DAN.wav`
 ```text
-[measured] Một buổi chiều, nắng nghiêng qua khung cửa gỗ. Mẹ Huyền ngồi cúi đầu khâu áo, mũi kim đều tăm tắp. Huyền ngồi cạnh mẹ, ngập ngừng rồi buột miệng hỏi đúng điều cả nhà luôn né tránh.
+[warmly] Hồi còn thơ, thấy bụng mẹ mỗi ngày một to, lại nghe bàn chuyện vào nhà thương, Huyền ngây thơ hỏi ngay.
 ```
 
-**`T021.01`** (`HUYỀN` · nghỉ 0,45 s · `[hesitant]`) -> `voice/locked-2026-12-27/HUYEN/T021.01_HUYEN_d3693d1be219.wav`
+**`T021.01`** (`HUYỀN` · nghỉ 0,40 s · `[curious]` · mới `ep01-full` · `2.960 s` · `-18.1 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T021.01_HUYEN.wav`
 ```text
-[hesitant] Mẹ này, con hỏi thật nhé… Sao hai vợ chồng ngủ chung một buồng rồi lại có em bé? Em bé ở đâu ra hả mẹ?
+[curious] Me ơi, sao bụng me lại to thế?
 ```
 
-**`T021.02`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[steady]`) -> `voice/locked-2026-12-27/NGUOI_DAN/T021.02_NGUOI_DAN_36a6aa1c333a.wav`
+**`T021.02`** (`NGƯỜI DẪN` · nghỉ 0,35 s · `[softly]` · mới `ep01-full` · `4.560 s` · `-18.0 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T021.02_NGUOI_DAN.wav`
 ```text
-[steady] Mũi kim trên tay bà khựng hẳn lại. Bà vẫn cúi gằm, không ngẩng lên nhìn con.
+[softly] Me em gọi em lại gần, hiền từ xoa đầu em, khẽ đáp:
 ```
 
-**`T022`** (`MẸ HUYỀN` · nghỉ 0,45 s · `[flustered]`) -> `voice/locked-2026-12-27/ME_HUYEN/T022_ME_HUYEN_ddac003db9eb.wav`
+**`T021.03`** (`MẸ HUYỀN` · nghỉ 0,45 s · `[warmly]` · mới `ep01-full` · `3.200 s` · `-17.9 LUFS` · `TP -3.9`) -> `voice/ep01-full-rework-2027-01-02/T021.03_ME_HUYEN.wav`
+```text
+[warmly] Vì chị Huyền sắp có em bé nữa đấy, chị Huyền ạ.
+```
+
+**`T021.04`** (`HUYỀN` · nghỉ 0,40 s · `[curious]` · mới `ep01-full` · `2.240 s` · `-18.0 LUFS` · `TP -3.5`) -> `voice/ep01-full-rework-2027-01-02/T021.04_HUYEN.wav`
+```text
+[curious] Me có gãy tay đâu mà đi nhà thương?
+```
+
+**`T021.05`** (`MẸ HUYỀN` · nghỉ 0,45 s · `[warmly]` · mới `ep01-full` · `2.720 s` · `-18.0 LUFS` · `TP -5.4`) -> `voice/ep01-full-rework-2027-01-02/T021.05_ME_HUYEN.wav`
+```text
+[warmly] Vào nhà thương để đẻ em bé, chị Huyền à.
+```
+
+**`T021.06`** (`HUYỀN` · nghỉ 0,35 s · `[curious]` · mới `ep01-full` · `0.960 s` · `-18.0 LUFS` · `TP -5.2`) -> `voice/ep01-full-rework-2027-01-02/T021.06_HUYEN.wav`
+```text
+[curious] Em bé ở đâu?
+```
+
+**`T021.07`** (`MẸ HUYỀN` · nghỉ 0,45 s · `[softly]` · mới `ep01-full` · `1.440 s` · `-18.0 LUFS` · `TP -6.1`) -> `voice/ep01-full-rework-2027-01-02/T021.07_ME_HUYEN.wav`
+```text
+[softly] Ở trong bụng me đây.
+```
+
+**`T021.08`** (`NGƯỜI DẪN` · nghỉ 0,50 s · `[dryly]` · mới `ep01-full` · `9.600 s` · `-18.1 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T021.08_NGUOI_DAN.wav`
+```text
+[dryly] Em càng kinh ngạc. Em cho là người lớn nói dối em — vì bất cứ lúc nào, bất cứ việc gì, người lớn cũng chỉ nói dối. Em bèn nói gọn:
+```
+
+**`T021.08.1`** (`HUYỀN` · nghỉ 0,35 s · `[flatly]` · mới `ep01-full` · `0.880 s` · `-18.0 LUFS` · `TP -3.1`) -> `voice/ep01-full-rework-2027-01-02/T021.08.1_HUYEN.wav`
+```text
+[flatly] Chỉ dối!
+```
+
+**`T021.08.2`** (`CÔ EM *(em gái cha)*` · nghỉ 0,45 s · `[conversational]` · mới `ep01-full` · `2.240 s` · `-18.0 LUFS` · `TP -3.2`) -> `voice/ep01-full-rework-2027-01-02/T021.08.2_CO_EM.wav`
+```text
+[conversational] Thật đấy, em bé trong bụng me ấy.
+```
+
+**`T021.08.3`** (`HUYỀN` · nghỉ 0,40 s · `[curious]` · mới `ep01-full` · `2.640 s` · `-18.0 LUFS` · `TP -3.0`) -> `voice/ep01-full-rework-2027-01-02/T021.08.3_HUYEN.wav`
+```text
+[curious] Thế nó bú vào đâu? Sao không thấy nó khóc?
+```
+
+**`T021.08.4`** (`MẸ HUYỀN` · nghỉ 0,40 s · `[conversational]` · mới `ep01-full` · `1.680 s` · `-17.9 LUFS` · `TP -7.1`) -> `voice/ep01-full-rework-2027-01-02/T021.08.4_ME_HUYEN.wav`
+```text
+[conversational] Đẻ xong nó mới bú chứ!
+```
+
+**`T021.08.5`** (`HUYỀN` · nghỉ 0,40 s · `[curious]` · mới `ep01-full` · `1.840 s` · `-18.0 LUFS` · `TP -2.3`) -> `voice/ep01-full-rework-2027-01-02/T021.08.5_HUYEN.wav`
+```text
+[curious] Thế đẻ ra bằng chỗ nào?
+```
+
+**`T021.08.6`** (`NGƯỜI DẪN` · nghỉ 0,35 s · `[dryly]` · mới `ep01-full` · `2.960 s` · `-18.0 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T021.08.6_NGUOI_DAN.wav`
+```text
+[dryly] Đến đây mẹ nín. Cô em cười mà bảo:
+```
+
+**`T021.08.7`** (`CÔ EM` · nghỉ 0,45 s · `[mischievously]` · mới `ep01-full` · `1.120 s` · `-18.2 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T021.08.7_CO_EM.wav`
+```text
+[mischievously] Đẻ ra đằng nách.
+```
+
+**`T021.08.8`** (`HUYỀN` · nghỉ 0,40 s · `[curious]` · mới `ep01-full` · `1.520 s` · `-18.0 LUFS` · `TP -3.4`) -> `voice/ep01-full-rework-2027-01-02/T021.08.8_HUYEN.wav`
+```text
+[curious] Làm thế nào thì có con?
+```
+
+**`T021.08.9`** (`NGƯỜI DẪN` · nghỉ 0,35 s · `[sober]` · mới `ep01-full` · `3.280 s` · `-18.0 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T021.08.9_NGUOI_DAN.wav`
+```text
+[sober] Mẹ chưa kịp đáp, thầy em đã sa sầm nét mặt:
+```
+
+**`T021.08.10`** (`CHA HUYỀN` · nghỉ 0,70 s · `[stern]` · mới `ep01-full` · `3.040 s` · `-17.9 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T021.08.10_CHA_HUYEN.wav`
+```text
+[stern] Thế mà cũng nói mãi được! Đi chơi! Đi ngay!
+```
+
+**`T021.08.11`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[conversational]` · mới `ep01-full` · `16.720 s` · `-18.0 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T021.08.11_NGUOI_DAN.wav`
+```text
+[conversational] Sự sợ hãi không làm em bớt tò mò. Ít lâu sau, ra vườn sau chơi, Huyền tình cờ xem được con gà mái đẻ trứng. Thấy vú già vào phơi quần áo, em phô ngay chuyện — thì bị mắng là cứ xem gà đẻ rồi lang ben ăn mặt. Rồi vú già làu nhàu:
+```
+
+**`T021.08.12`** (`VÚ GIÀ` · nghỉ 0,45 s · `[flatly]` · mới `ep01-full` · `5.268 s` · `-18.0 LUFS` · `TP -4.0` · `PA-A post_fx`) -> `voice/ep01-full-rework-2027-01-02/T021.08.12_VU_GIA.wav`
+```text
+[flatly] Nó ăn no thì đẻ chứ làm sao nữa! Nó đẻ đằng đít chứ còn đằng nào nữa!
+```
+
+**`T021.08.13`** (`HUYỀN` · nghỉ 0,40 s · `[curious]` · mới `ep01-full` · `2.960 s` · `-18.0 LUFS` · `TP -3.3`) -> `voice/ep01-full-rework-2027-01-02/T021.08.13_HUYEN.wav`
+```text
+[curious] Sao nó không đẻ gà con mà lại đẻ trứng?
+```
+
+**`T021.08.14`** (`VÚ GIÀ` · nghỉ 0,40 s · `[flatly]` · mới `ep01-full` · `3.165 s` · `-18.0 LUFS` · `TP -3.0` · `PA-A post_fx`) -> `voice/ep01-full-rework-2027-01-02/T021.08.14_VU_GIA.wav`
+```text
+[flatly] Đẻ trứng rồi trứng mới nở ra gà con.
+```
+
+**`T021.08.15`** (`HUYỀN` · nghỉ 0,35 s · `[curious]` · mới `ep01-full` · `2.320 s` · `-18.0 LUFS` · `TP -3.6`) -> `voice/ep01-full-rework-2027-01-02/T021.08.15_HUYEN.wav`
+```text
+[curious] Thế me cũng đẻ ra trứng như gà à?
+```
+
+**`T021.08.16`** (`VÚ GIÀ` · nghỉ 0,30 s · `[flatly]` · mới `ep01-full` · `0.672 s` · `-17.9 LUFS` · `TP -7.6` · `PA-A post_fx` · `retried`) -> `voice/ep01-full-rework-2027-01-02/T021.08.16_VU_GIA.wav`
+```text
+[flatly] Ừ!
+```
+
+**`T021.08.17`** (`HUYỀN` · nghỉ 0,40 s · `[curious]` · mới `ep01-full` · `2.640 s` · `-18.0 LUFS` · `TP -3.1`) -> `voice/ep01-full-rework-2027-01-02/T021.08.17_HUYEN.wav`
+```text
+[curious] Thế me đẻ đằng nào? Có như gà không?
+```
+
+**`T021.08.18`** (`VÚ GIÀ` · nghỉ 0,55 s · `[tired, flat]` · mới `ep01-full` · `4.669 s` · `-18.0 LUFS` · `TP -3.1` · `PA-A post_fx`) -> `voice/ep01-full-rework-2027-01-02/T021.08.18_VU_GIA.wav`
+```text
+[tired, flat] Me đẻ đằng bụng. Thôi, đi chơi, hỏi ít chứ!
+```
+
+**`T021.08.19`** (`NGƯỜI DẪN` · nghỉ 0,60 s · `[measured]` · mới `ep01-full` · `11.600 s` · `-18.2 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T021.08.19_NGUOI_DAN.wav`
+```text
+[measured] Thế là từ đấy, em bắt đầu không tin lời mẹ nữa — chỉ còn yên trí rằng muốn đẻ con thì cứ việc ăn cho rõ no. Và do sự ấy, em đã bị một trận đòn nhục nhã.
+```
+
+**`T021.08.20`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[conversational]` · mới `ep01-full` · `13.120 s` · `-18.1 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T021.08.20_NGUOI_DAN.wav`
+```text
+[conversational] Bữa giỗ họ hàng đông lắm. Dưới bếp, Huyền nghe chị phô với anh rằng cô giáo trẻ đẹp kia từng chửa hoang một lần — em chẳng hiểu chữ hoang, chỉ biết cô ấy đã đẻ. Đến lúc ăn cỗ, cô giáo cười bảo:
+```
+
+**`T021.08.21`** (`CÔ GIÁO` · nghỉ 0,45 s · `[warmly]` · mới `ep01-full` · `3.920 s` · `-18.0 LUFS` · `TP -3.6`) -> `voice/ep01-full-rework-2027-01-02/T021.08.21_CO_GIAO.wav`
+```text
+[warmly] Đĩa nộm ngon lắm, lúc nãy ở dưới bếp tôi đã ăn vụng mãi.
+```
+
+**`T021.08.22`** (`HUYỀN` · nghỉ 0,50 s · `[curious]` · mới `ep01-full` · `4.240 s` · `-18.0 LUFS` · `TP -2.0`) -> `voice/ep01-full-rework-2027-01-02/T021.08.22_HUYEN.wav`
+```text
+[curious] Dì ăn vụng thế, nhỡ quá no mà đẻ em bé thì xấu lắm.
+```
+
+**`T021.08.23`** (`NGƯỜI DẪN` · nghỉ 0,45 s · `[dryly]` · mới `ep01-full` · `4.960 s` · `-17.8 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T021.08.23_NGUOI_DAN.wav`
+```text
+[dryly] Cô giáo đỏ cả mặt. Thấy chị tủm tỉm cười, Huyền ngây thơ nói tiếp:
+```
+
+**`T021.08.24`** (`HUYỀN` · nghỉ 0,40 s · `[conversational]` · mới `ep01-full` · `3.440 s` · `-18.0 LUFS` · `TP -2.8`) -> `voice/ep01-full-rework-2027-01-02/T021.08.24_HUYEN.wav`
+```text
+[conversational] Nay mai me cháu cũng đẻ, mà chắc là đẻ ra trứng.
+```
+
+**`T021.08.25`** (`CẢ NHÀ` · nghỉ 0,65 s · `[stern]` · mới `ep01-full` · `2.400 s` · `-18.0 LUFS` · `TP -3.8` · `ENSEMBLE 3 lớp`) -> `voice/ep01-full-rework-2027-01-02/T021.08.25_CA_NHA.wav`
+```text
+[stern] Câm ngay! Rõ con nhà vô phúc!
+```
+
+**`T021.08.26`** (`NGƯỜI DẪN` · nghỉ 0,70 s · `[sober]` · ghi chú `05`: *KHÔNG HÀI* · mới `ep01-full` · `10.560 s` · `-18.0 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T021.08.26_NGUOI_DAN.wav`
+```text
+[sober] Tối hôm ấy, thầy em bắt em lên giường nằm, cầm xe điếu, bảo từ rày không được nói láo như thế, và vụt em mười cái. Mỗi lần vụt lại điểm một câu:
+```
+
+**`T021.08.27`** (`CHA HUYỀN` · nghỉ 0,80 s · `[stern]` · ghi chú `05`: *KHÔNG HÀI* · mới `ep01-full` · `1.040 s` · `-18.0 LUFS` · `TP -4.1`) -> `voice/ep01-full-rework-2027-01-02/T021.08.27_CHA_HUYEN.wav`
+```text
+[stern] Mày nhớ chưa?
+```
+
+**`T021.08.28`** (`NGƯỜI DẪN` · nghỉ 0,90 s · `[flatly]` · ghi chú `05`: *KHÔNG HÀI* · mới `ep01-full` · `16.640 s` · `-18.1 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T021.08.28_NGUOI_DAN.wav`
+```text
+[flatly] Cố nhiên em nhớ trận đòn ấy mãi đến bây giờ. Vì đó là lần đầu thầy em đánh em, và cũng là lần đầu em phải oán ghét thầy em. Em chỉ còn sợ mà thôi, chứ không thể nào yêu thầy em như xưa được nữa. Lúc phải đòn, em muốn cãi, lại cấm cả khóc nữa.
+```
+
+**`T021.09`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[measured]` · mới `ep01-full` · `19.280 s` · `-18.1 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T021.09_NGUOI_DAN.wav`
+```text
+[measured] Lúc còn bé, mẹ còn xoa đầu mà dỗ dành qua chuyện. Đến khi Huyền lớn hơn, cũng câu hỏi ấy mà chẳng còn ai chịu cười hiền nữa. Một buổi chiều khác, nghe cô ngập ngừng hỏi chuyện vợ chồng sau cánh cửa buồng, mũi kim trên tay mẹ khựng hẳn lại. Bà vẫn cúi gằm, không ngẩng lên nhìn con.
+```
+
+**`T022`** (`MẸ HUYỀN` · nghỉ 0,45 s · `[flustered]` · tái dùng `locked-12-27` · `2.480 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/ME_HUYEN/T022_ME_HUYEN_ddac003db9eb.wav`
 ```text
 [flustered] Con gái con đứa! Hỏi những chuyện ấy làm gì?
 ```
 
-**`T023`** (`HUYỀN` · nghỉ 0,45 s · `[hesitant]`) -> `voice/locked-2026-12-27/HUYEN/T023_HUYEN_e803e312b9d2.wav`
+**`T023`** (`HUYỀN` · nghỉ 0,45 s · `[hesitant]` · tái dùng `locked-12-27` · `4.720 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/HUYEN/T023_HUYEN_e803e312b9d2.wav`
 ```text
 [hesitant] Con chỉ muốn biết thôi… Sao ai cũng biết mà chẳng ai chịu nói?
 ```
 
-**`T024`** (`MẸ HUYỀN` · nghỉ 0,65 s · `[clipped]`) -> `voice/locked-2026-12-27/ME_HUYEN/T024_ME_HUYEN_59ce57da64d9.wav`
+**`T024`** (`MẸ HUYỀN` · nghỉ 0,65 s · `[clipped]` · tái dùng `locked-12-27` · `2.640 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/ME_HUYEN/T024_ME_HUYEN_59ce57da64d9.wav`
 ```text
 [clipped] Bao giờ lấy chồng khắc rõ. Vào buồng học bài!
 ```
 
-**`T024.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T024.901_NGUOI_DAN_65d1adccd838.wav`
+**`T024.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú `05`: *Tả cảnh* · tái dùng `locked-12-27` · `4.400 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T024.901_NGUOI_DAN_65d1adccd838.wav`
 ```text
 Cửa buồng khép lại trước mặt Huyền. Tiếng cắt chỉ của mẹ cũng im bặt.
 ```
 
-**`T024.01`** (`NGƯỜI DẪN` · nghỉ 0,55 s · ghi chú gốc: *Gần gũi, đời*) -> `voice/locked-2026-12-27/NGUOI_DAN/T024.01_NGUOI_DAN_3372a88b9b21.wav`
-```text
-Thời ấy, con gái học chữ thì ít, học ngoan thì nhiều.
-```
-
-**`T024.02`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[sarcastic]` · ghi chú gốc: *Mỉa mai*) -> `voice/locked-2026-12-27/NGUOI_DAN/T024.02_NGUOI_DAN_ba90051f3af6.wav`
+**`T024.02`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[sarcastic]` · ghi chú `05`: *Mỉa mai gọn* · tái dùng `locked-12-27` · `7.680 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T024.02_NGUOI_DAN_ba90051f3af6.wav`
 ```text
 [sarcastic] Công, dung, ngôn, hạnh nghe rất sang; nói trắng ra là phải đẹp, phải khéo, phải ít nói, phải biết nhường.
 ```
 
-**`T024.03`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[sober]` · ghi chú gốc: *Sắc lạnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T024.03_NGUOI_DAN_6eddec6214a9.wav`
+**`T025`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[sober]` · mới `ep01-full` · `17.360 s` · `-18.1 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T025_NGUOI_DAN.wav`
 ```text
-[sober] Chuyện người lớn thì không được hỏi. Nhưng ngoan là ngoan thế nào? Giữ mình là giữ khỏi cái gì? Không ai nói rõ.
+[sober] Họ gọi tò mò là hư, gọi im lặng là ngoan. “Khắc rõ” nghe như lời dạy, thật ra là cách người lớn trốn một câu hỏi khó. Còn đứa trẻ thì chỉ học được hai điều: cơ thể mình là chuyện đáng xấu hổ, và câu trả lời phải tự đi nhặt ngoài đường.
 ```
 
-**`T024.04`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[wryly]` · ghi chú gốc: *Công kích*) -> `voice/locked-2026-12-27/NGUOI_DAN/T024.04_NGUOI_DAN_02032ef772c8.wav`
-```text
-[wryly] Người lớn sợ một đứa con gái biết quá sớm, nhưng lại không sợ nó chẳng biết gì rồi tự trả giá.
-```
-
-**`T024.05`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[conversational]` · ghi chú gốc: *Liên hệ khán giả*) -> `voice/locked-2026-12-27/NGUOI_DAN/T024.05_NGUOI_DAN_6bfa7f474f29.wav`
-```text
-[conversational] Nghe có quen không? Ai từng qua tuổi dậy thì chắc hiểu cảm giác của Huyền lúc này: người lớn bảo mình đã lớn, nhưng câu hỏi lớn nhất của tuổi mới lớn lại bị cấm.
-```
-
-**`T024.06`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[dryly]` · ghi chú gốc: *Trào phúng*) -> `voice/locked-2026-12-27/NGUOI_DAN/T024.06_NGUOI_DAN_794207299a0d.wav`
-```text
-[dryly] Họ gọi tò mò là hư, gọi im lặng là ngoan.
-```
-
-**`T024.07`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[wryly]` · ghi chú gốc: *Trầm, lạnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T024.07_NGUOI_DAN_e41cec5db332.wav`
-```text
-[wryly] Sau cánh cửa buồng, khi đèn đã tắt, người lớn làm gì với nhau — câu ấy, Huyền phải tự đi tìm.
-```
-
-**`T025`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[wryly]` · ghi chú gốc: *Thức tỉnh, công kích*) -> `voice/locked-2026-12-27/NGUOI_DAN/T025_NGUOI_DAN_8ccee11bbaa2.wav`
-```text
-[wryly] “Khắc rõ” nghe như lời dạy, thật ra là cách người lớn trốn một câu hỏi khó. Họ tưởng im lặng là giữ con trong sạch. Nhưng đứa trẻ không vì thế mà hết tò mò. Nó chỉ học được hai điều: cơ thể mình là chuyện đáng xấu hổ, còn câu trả lời thì phải tự đi nhặt ngoài đường.
-```
-
-**`T025.01`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[dryly]` · ghi chú gốc: *Hook cuối cảnh, deadpan*) -> `voice/locked-2026-12-27/NGUOI_DAN/T025.01_NGUOI_DAN_0bf5a5efb37a.wav`
+**`T025.01`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[dryly]` · ghi chú `05`: *Chuyển cảnh* · tái dùng `locked-12-27` · `3.840 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T025.01_NGUOI_DAN_0bf5a5efb37a.wav`
 ```text
 [dryly] Vài tháng sau, Huyền lại làm một chuyện khiến cả nhà nổi sóng.
 ```
 
-**`T025.02`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[steady]` · ghi chú gốc: *Hook, nhấn*) -> `voice/locked-2026-12-27/NGUOI_DAN/T025.02_NGUOI_DAN_f73af86fdbd3.wav`
+**`T025.02`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[steady]` · ghi chú `05`: *Điểm nhấn cuối cảnh* · tái dùng `sc02-regen` · `9.280 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/sc02-regen-2026-12-30/T025.02_NGUOI_DAN_f73af86fdbd3.wav`
 ```text
 [steady] Lần này không phải bằng một câu hỏi… chỉ bằng một thứ rất nhỏ cô mặc trên người, nhỏ đến mức cha cô nhìn thấy là gọi thẳng con gái mình là đồ đĩ.
 ```
 
-### `SC-03` — Cái quần trắng · `T025.902–T035.03`
+### `SC-03` — Cái quần trắng · `T025.902–T035.03` (`20` câu · đồng bộ `2027-01-02`)
 **Cổng ngữ cảnh 5 lớp (`voice-director`):**
-- *1. Không gian & mic:* Phòng khách nhà ông phán chiều nắng xiên (đối chất cứng, không gào rè) → montage phố 1930 & ẩn dụ điện thoại hiện đại (thoáng, sắc).
-- *2. Thể loại / Safe zone:* Bi kịch nhỏ gia đình → châm biếm xã hội/hội đồng đạo đức (`T034.02–T034.11`); không kéo hài sang `T035–T035.03`.
-- *3. Tâm lý, muốn/giấu & arc:* Cha gia trưởng giữ thể diện bằng uy quyền lạnh; Mẹ lo sợ hàng xóm; Huyền ngơ ngác (`T031.01`) rồi im lặng cứng đầu giữ chiếc quần trắng.
-- *4. POV / trích lời trực tiếp:* Người kể đứng hẳn ngoài khung bình luận thời 1930 vs hiện đại (`T034.09–T034.11`).
-- *5. Bàn giao `06`/`06b` & `stability`:* Cắt nền ở `T031` để đồng hồ `SFX-32` gánh khoảng lặng; `BGM-37` chỉ đoạn mỉa; `SFX-116` thông báo ĐT ở `KF07`; target `stability=0.50` (`T031=0.62`, `T033=0.60`, `T034.11=0.42`).
-- **Diễn xuất:** Mở chậm đều, cắt gắt ở tiếng cha gọi, tỉnh bơ ở đoạn giải thích xã hội, trầm xuống cuối cảnh. *(Cấm lặp: Không gào thét kịch hóa quá tay ở `T033`; không kéo đùa sang `T035`.)*
-- **Âm thanh / nhịp cảnh:** Đồng hồ quả lắc, guốc trên gạch, báo đặt xuống bàn, freeze nền lặng 4 s.
+- *1. Không gian & mic:* Phòng khách nhà ông phán chiều nắng xiên (đối chất cứng, không gào rè) → phố Hà Nội 1930 (bỏ hoàn toàn ẩn dụ điện thoại / hội đồng đạo đức hiện đại).
+- *2. Thể loại / Safe zone:* Bi kịch nhỏ gia đình → mỉa gọn lối gắn đạo đức vào màu quần (`T034.05–T034.08`) → lắng lại trích nhật ký nguyên tác **`T035.02.1`** về nguồn gốc hai chữ *tân thời*.
+- *3. Tâm lý, muốn/giấu & arc:* Cha gia trưởng giữ thể diện bằng uy quyền lạnh; Mẹ lo sợ hàng xóm; Huyền đáp lễ phép (`T031.01`: *"Thưa thầy, gọi con ạ?"*) rồi lặng lẽ giữ chiếc quần trắng.
+- *4. POV / trích lời trực tiếp:* Bỏ `7` câu bình hiện đại (`T034.02`, `T034.03`, `T034.04.901`, `T034.04`, `T034.09`, `T034.10`, `T034.11`); bổ sung `T035.02.1` trích thẳng tự thuật Huyền trong nhật ký.
+- *5. Bàn giao `06`/`06b` & nguồn WAV:* `2` file mới `ep01-full-rework-2027-01-02/` (`T031.01`, `T035.02.1`, `-18.0 LUFS`) + `18` tái dùng `locked-2026-12-27/` *(chuẩn hóa toàn bộ `-18.0 LUFS` khi mix `vidkit`)*; **bỏ `BGM-57` (Gen Z)** khỏi Tập 1 đầy đủ, `100%` không khí 1930s.
+- **Diễn xuất:** Đứt nhịp ở `T031`, lạnh sắc `T033`, trang trọng phẳng lắng ở `T035.02.1` và ấm nhẹ ở `T035.03` (áo trắng, đôi giày cao gót đầu tiên).
+- **Âm thanh / nhịp cảnh:** Cắt nền ở `T031` để đồng hồ `SFX-32` gánh khoảng lặng; bỏ `SC03-KF06f/g` & `SFX-116` điện thoại khỏi Tập 1 đầy đủ.
 
-**`T025.902`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[measured]` · ghi chú gốc: *Chuyển cảnh văn học*) -> `voice/locked-2026-12-27/NGUOI_DAN/T025.902_NGUOI_DAN_b98d89779f30.wav`
+**`T025.902`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[measured]` · ghi chú `05`: *Chuyển cảnh văn học* · tái dùng `locked-12-27` · `11.040 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T025.902_NGUOI_DAN_b98d89779f30.wav`
 ```text
 [measured] Tiếng trống tan trường tắt sau lưng. Con phố nhỏ dần. Rồi chỉ còn tiếng đồng hồ quả lắc trong nhà ông phán, đều đều như đếm từng ngày con gái lớn lên.
 ```
 
-**`T030`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[thoughtful] → [mischievously]` · ghi chú gốc: *Tả cảnh, chậm, êm*) -> `voice/locked-2026-12-27/NGUOI_DAN/T030_NGUOI_DAN_6c0fb1cd4a26.wav`
+**`T030`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[thoughtful] → [mischievously]` · ghi chú `05`: *Tả cảnh* · tái dùng `locked-12-27` · `17.040 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T030_NGUOI_DAN_6c0fb1cd4a26.wav`
 ```text
 [thoughtful] Vài tháng sau, vào một buổi chiều yên ả, nắng nghiêng qua khung cửa, tiếng đồng hồ quả lắc đều đều trong phòng khách. Huyền ôm cặp đi ngang qua cha, dáng vẻ chẳng có gì khác mọi ngày. [mischievously] À, chỉ trừ một chuyện nhỏ. Hôm ấy, cô mặc quần trắng thay vì quần thâm.
 ```
 
-**`T030.01`** (`NGƯỜI DẪN` · nghỉ 0,50 s · `[dryly]` · ghi chú gốc: *Hóm hỉnh nhẹ, chuyển sang mỉa mai*) -> `voice/locked-2026-12-27/NGUOI_DAN/T030.01_NGUOI_DAN_2d6b2ebe0e90.wav`
+**`T030.01`** (`NGƯỜI DẪN` · nghỉ 0,50 s · `[dryly]` · ghi chú `05`: *Hài nhẹ* · tái dùng `locked-12-27` · `10.800 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T030.01_NGUOI_DAN_2d6b2ebe0e90.wav`
 ```text
 [dryly] Với Huyền, đó chỉ là một chiếc quần hợp mốt. Nhưng với cha cô, hình như cả nền nếp gia phong đang gặp nguy hiểm. Ông đặt tờ báo xuống, trừng mắt nhìn con gái.
 ```
 
-**`T031`** (`CHA HUYỀN` · nghỉ 0,45 s · `[stern]` · ghi chú gốc: *Gằn giọng*) -> `voice/locked-2026-12-27/CHA_HUYEN/T031_CHA_HUYEN_5d33ed23a516.wav`
+**`T031`** (`CHA HUYỀN` · nghỉ 0,45 s · `[stern]` · tái dùng `locked-12-27` · `1.360 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/CHA_HUYEN/T031_CHA_HUYEN_5d33ed23a516.wav`
 ```text
 [stern] Huyền… Đứng lại.
 ```
 
-**`T031.01`** (`HUYỀN` · nghỉ 0,40 s · ghi chú gốc: *Ngơ ngác, lễ phép Bắc Bộ — đổi từ `"Dạ?"` Nam Bộ*) -> `voice/locked-2026-12-27/HUYEN/T031.01_HUYEN_13c2562ad763.wav`
+**`T031.01`** (`HUYỀN` · nghỉ 0,40 s · `[hesitant]` · mới `ep01-full` · `1.920 s` · `-18.0 LUFS` · `TP -2.3`) -> `voice/ep01-full-rework-2027-01-02/T031.01_HUYEN.wav`
 ```text
-Thưa thầy, gọi con ạ?
+[hesitant] Thưa thầy, gọi con ạ?
 ```
 
-**`T031.02`** (`CHA HUYỀN` · nghỉ 0,45 s · `[icy]` · ghi chú gốc: *Sa sầm*) -> `voice/locked-2026-12-27/CHA_HUYEN/T031.02_CHA_HUYEN_7919f9a51fe4.wav`
+**`T031.02`** (`CHA HUYỀN` · nghỉ 0,45 s · `[icy]` · tái dùng `locked-12-27` · `1.280 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/CHA_HUYEN/T031.02_CHA_HUYEN_7919f9a51fe4.wav`
 ```text
 [icy] Mày mặc cái gì thế kia?
 ```
 
-**`T031.02.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T031.02.901_NGUOI_DAN_26e0e294b752.wav`
+**`T031.02.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú `05`: *Tả cảnh* · tái dùng `locked-12-27` · `5.280 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T031.02.901_NGUOI_DAN_26e0e294b752.wav`
 ```text
 Huyền cúi nhìn xuống mình. Lúc ấy cô mới hiểu cha đang nói đến cái quần trắng.
 ```
 
-**`T033`** (`CHA HUYỀN` · nghỉ 0,50 s · `[stern]` · ghi chú gốc: *Quát*) -> `voice/locked-2026-12-27/CHA_HUYEN/T033_CHA_HUYEN_4e1fcfd7c0f5.wav`
+**`T033`** (`CHA HUYỀN` · nghỉ 0,50 s · `[stern]` · tái dùng `locked-12-27` · `3.360 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/CHA_HUYEN/T033_CHA_HUYEN_4e1fcfd7c0f5.wav`
 ```text
 [stern] Đồ đĩ! Tao đã cho phép mày ăn mặc như thế đấy à?
 ```
 
-**`T034`** (`MẸ HUYỀN` · nghỉ 0,50 s · `[flustered]` · ghi chú gốc: *Lo lắng, trách móc*) -> `voice/locked-2026-12-27/ME_HUYEN/T034_ME_HUYEN_54e763899420.wav`
+**`T034`** (`MẸ HUYỀN` · nghỉ 0,50 s · `[flustered]` · tái dùng `locked-12-27` · `3.920 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/ME_HUYEN/T034_ME_HUYEN_54e763899420.wav`
 ```text
 [flustered] Con nhà làm ăn mà quần với áo như thế ai người ta dám rước đi nữa?
 ```
 
-**`T034.01`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[quietly]` · ghi chú gốc: *Trầm, kể*) -> `voice/locked-2026-12-27/NGUOI_DAN/T034.01_NGUOI_DAN_7ac667e9fc4b.wav`
+**`T034.01`** (`NGƯỜI DẪN` · nghỉ 0,65 s · tái dùng `locked-12-27` · `10.480 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T034.01_NGUOI_DAN_7ac667e9fc4b.wav`
 ```text
 Huyền chưa dám cãi một lời. Cô chỉ đứng yên, tay siết chặt quai cặp. Cha cô im lặng — cái im lặng của người đàn ông quen dùng khinh bỉ thay cho lý lẽ.
 ```
 
-**`T034.02`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[conversational]` · ghi chú gốc: *Gần gũi, hài nhẹ*) -> `voice/locked-2026-12-27/NGUOI_DAN/T034.02_NGUOI_DAN_b1e1a4822578.wav`
-```text
-[conversational] Bây giờ nghe chuyện mặc quần trắng mà bị chửi là đĩ, chắc nhiều người thấy khó hiểu. [chuckles] Mặc cái quần thôi mà, có cần căng đến thế không?
-```
-
-**`T034.03`** (`NGƯỜI DẪN` · nghỉ 0,55 s · ghi chú gốc: *Trầm, dẫn vào bối cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T034.03_NGUOI_DAN_7bbd65a44442.wav`
-```text
-Nhưng ở Hà Nội những năm một chín ba mươi, chuyện ăn mặc của phụ nữ không đơn giản vậy đâu.
-```
-
-**`T034.04.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T034.04.901_NGUOI_DAN_46d893aa0504.wav`
-```text
-Ngoài phố, thiếu nữ tân thời đi qua, đàn ông ngoái nhìn theo.
-```
-
-**`T034.04`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[conversational] → [dryly]` · ghi chú gốc: *Giải thích đời thường*) -> `voice/locked-2026-12-27/NGUOI_DAN/T034.04_NGUOI_DAN_cbe6553b8b86.wav`
-```text
-[conversational] Nói cho dễ hình dung, quần thâm là quần vải màu đen hoặc nâu sẫm. Còn quần trắng thì đúng như tên gọi, là quần màu trắng, thường mặc bên dưới áo dài. Chẳng phải hai loại quần gì ghê gớm. [dryly] Khác nhau mỗi màu vải thôi.
-```
-
-**`T034.05`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[sarcastic]` · ghi chú gốc: *Mỉa mai*) -> `voice/locked-2026-12-27/NGUOI_DAN/T034.05_NGUOI_DAN_80fe15392d4f.wav`
+**`T034.05`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[sarcastic]` · ghi chú `05`: *Mỉa mai* · tái dùng `locked-12-27` · `4.640 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T034.05_NGUOI_DAN_80fe15392d4f.wav`
 ```text
 [sarcastic] Nhưng khổ nỗi, thời ấy người ta lại thích gắn đạo đức vào màu quần.
 ```
 
-**`T034.06`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[measured]` · ghi chú gốc: *Kể, rõ ý*) -> `voice/locked-2026-12-27/NGUOI_DAN/T034.06_NGUOI_DAN_59bdfb28d1ea.wav`
+**`T034.06`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[measured]` · tái dùng `locked-12-27` · `13.120 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T034.06_NGUOI_DAN_59bdfb28d1ea.wav`
 ```text
 [measured] Quần thâm, răng đen thì được xem là nền nếp, đoan trang. Còn quần trắng, răng trắng, giày cao gót, phấn son lại gắn với hình ảnh những cô gái tân thời, những người bắt đầu sống khác với khuôn phép cũ.
 ```
 
-**`T034.07`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[dryly]` · ghi chú gốc: *Trào phúng, tăng nhịp*) -> `voice/locked-2026-12-27/NGUOI_DAN/T034.07_NGUOI_DAN_07696567be52.wav`
+**`T034.07`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[dryly]` · tái dùng `locked-12-27` · `8.640 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T034.07_NGUOI_DAN_07696567be52.wav`
 ```text
 [dryly] Mà trong mắt một số người, cứ tân thời là đua đòi. Đua đòi là hư hỏng. Hư hỏng thì… thôi, khỏi cần điều tra thêm.
 ```
 
-**`T034.07.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T034.07.901_NGUOI_DAN_4fa1408fe91c.wav`
+**`T034.07.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú `05`: *Tả cảnh* · tái dùng `locked-12-27` · `2.640 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T034.07.901_NGUOI_DAN_4fa1408fe91c.wav`
 ```text
 Sau cổng, hàng xóm xì xào với nhau.
 ```
 
-**`T034.08`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[flatly]` · ghi chú gốc: *Sắc lạnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T034.08_NGUOI_DAN_1f97c4ab693a.wav`
+**`T034.08`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[flatly]` · tái dùng `locked-12-27` · `4.480 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T034.08_NGUOI_DAN_1f97c4ab693a.wav`
 ```text
 [flatly] Thế là từ một cái quần trắng đến chữ “đĩ”, người ta chỉ cần đúng một câu mắng.
 ```
 
-**`T034.09`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[wryly]` · ghi chú gốc: *Hài, liên hệ hiện đại*) -> `voice/locked-2026-12-27/NGUOI_DAN/T034.09_NGUOI_DAN_5d0f0098e365.wav`
-```text
-[wryly] Ngẫm cũng buồn cười. Gần trăm năm trôi qua, cái quần trắng từng bị xem là dấu hiệu hư hỏng, giờ lại thành trang phục hết sức bình thường. Chỉ có cái thói nhìn quần áo rồi kết luận nhân phẩm người khác là vẫn sống khỏe.
-```
-
-**`T034.10`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[dryly]` · ghi chú gốc: *Gen Z, trào phúng*) -> `voice/locked-2026-12-27/NGUOI_DAN/T034.10_NGUOI_DAN_448175914b0b.wav`
-```text
-[dryly] Ngày xưa, con gái mặc quần trắng thì bị mắng mất nết. Bây giờ, một cô gái đăng tấm ảnh không vừa mắt ai đó, có khi chưa kịp đọc hết bình luận đã thấy cả một hội đồng đạo đức vào họp.
-```
-
-**`T034.11`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[sarcastic]` · ghi chú gốc: *Deadpan, punchline*) -> `voice/locked-2026-12-27/NGUOI_DAN/T034.11_NGUOI_DAN_06018bf8c371.wav`
-```text
-[sarcastic] Mà hội đồng này cũng lạ. Chẳng ai mời, chẳng ai trả lương, nhưng làm việc rất nhiệt tình. Hóa ra thời trang thay đổi từng năm, còn cái thói thích làm quan tòa cuộc đời người khác thì chẳng bao giờ chịu lỗi mốt.
-```
-
-**`T035`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú gốc: *Chậm, lạnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T035_NGUOI_DAN_8acaabe66418.wav`
+**`T035`** (`NGƯỜI DẪN` · nghỉ 0,65 s · tái dùng `locked-12-27` · `8.320 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T035_NGUOI_DAN_8acaabe66418.wav`
 ```text
 Từ hôm ấy, Huyền vẫn mặc quần trắng. Cha mẹ vẫn lườm nguýt, nhưng nói mãi hóa nhàm, dần dần cũng không ai bắt bẻ nữa.
 ```
 
-**`T035.01`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[quietly]` · ghi chú gốc: *Trầm*) -> `voice/locked-2026-12-27/NGUOI_DAN/T035.01_NGUOI_DAN_9b2d34103234.wav`
+**`T035.01`** (`NGƯỜI DẪN` · nghỉ 0,65 s · tái dùng `locked-12-27` · `9.280 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T035.01_NGUOI_DAN_9b2d34103234.wav`
 ```text
 Cô thắng được chiếc quần trắng… nhưng lại mất dần lòng tin yêu của họ hàng, bạn thân, những người nhất nhất coi quần trắng là dấu hiệu hư thân mất nết.
 ```
 
-**`T035.02`** (`NGƯỜI DẪN` · nghỉ 1,20 s · `[sober] → [thoughtful]` · ghi chú gốc: *Sắc lạnh, thức tỉnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T035.02_NGUOI_DAN_ebe8f9edfaf6.wav`
+**`T035.02`** (`NGƯỜI DẪN` · nghỉ 1,20 s · `[sober] → [thoughtful]` · tái dùng `locked-12-27` · `15.680 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T035.02_NGUOI_DAN_ebe8f9edfaf6.wav`
 ```text
 [sober] Giá họ đừng nghiệt ngã quá, biết vừa phải, đừng dồn con bé vào góc, có lẽ Huyền đã không đến nỗi nào. [thoughtful] Nhưng vì họ quá đáng, cô yên trí họ là hủ bại mất rồi. Từ đó, cả những lời khuyên đáng nghe nhất cũng không còn giá trị với cô nữa.
 ```
 
-**`T035.03`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[measured]` · ghi chú gốc: *Áo trắng giày đầu*) -> `voice/locked-2026-12-27/NGUOI_DAN/T035.03_NGUOI_DAN_46427a33caea.wav`
+**`T035.02.1`** (`NGƯỜI DẪN` · nghỉ 1,00 s · `[thoughtful] → [measured]` · mới `ep01-full` · `21.200 s` · `-18.1 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T035.02.1_NGUOI_DAN.wav`
+```text
+[thoughtful] Trong nhật ký, Huyền tự viết: Em đã nói, sự hư hỏng của em bắt đầu bằng cái quần trắng, đó không là điều vu khoát. Vì rằng nó thay đổi hẳn quan niệm về y phục và cử chỉ của em, và mở đầu cho cái tự do, sự xã giao, sự ham mê hình sắc — [measured] nói tóm lại thì đủ cái thói xấu ngụ trong hai chữ tân thời.
+```
+
+**`T035.03`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[measured]` · ghi chú `05`: *Áo trắng giày đầu* · tái dùng `locked-12-27` · `8.240 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T035.03_NGUOI_DAN_46427a33caea.wav`
 ```text
 [measured] Năm ấy Huyền có chiếc áo trắng cô thích nhất, và đôi giày cao gót đầu tiên trong đời. Cô giữ cả hai như giữ một phần tuổi trẻ.
 ```
 
-### `SC-03.01` — Nhà nứt · `T035.902–T042`
+### `SC-03.01` — Nhà nứt · `T035.902–T042` (`15` câu · đồng bộ `2027-01-02`)
 **Cổng ngữ cảnh 5 lớp (`voice-director`):**
 - *1. Không gian & mic:* Phố Hàng Gai nhộn nhịp sau mưa (nhịp nhanh `brisk`) → sân/ngưỡng cửa nhà ông phán 3 giờ sáng & sáng mẹ rời đi (hạ giọng thấp, cận).
-- *2. Thể loại / Safe zone:* Trào phúng châm biếm hai bộ luật đạo đức (`T036–T040`) → dứt hẳn đùa từ `T041` khi mẹ dắt em về quê.
-- *3. Tâm lý, muốn/giấu & arc:* Huyền chuyển dần từ học trò sang tân thời (`~19–20t`), mất lòng tin cha; người cha phơi bày sự giả đạo đức.
-- *4. POV / trích lời trực tiếp:* Người kể dẫn montage nén thời gian rồi hạ giọng mở bí ẩn lá thư (`T042`).
-- *5. Bàn giao `06`/`06b` & `stability`:* `BGM-37` chỉ `T036–T037`, tắt hẳn từ `T041`; `SFX-126` điểm 3h, `SFX-150` quạt bà Hai; target `stability=0.52` (`T041–T042=0.46`).
-- **Diễn xuất:** Nhịp montage đều nhưng sắc; tắt hẳn mỉa mai ở đoạn mẹ héo và hook lá thư cuối cảnh. *(Cấm lặp: Tuyệt đối không đùa từ `T041` trở đi khi mẹ rút về quê.)*
-- **Âm thanh / nhịp cảnh:** Mưa/nắng đổi mùa, đồng hồ 3 giờ đêm, cổng khép, giấy thư gấp khẽ.
+- *2. Thể loại / Safe zone:* Trào phúng hai bộ luật đạo đức (`T036–T040`, riêng `T039` thu lại bỏ *oanh liệt*) → dứt hẳn đùa từ `T041` khi mẹ dắt em về quê.
+- *3. Tâm lý, muốn/giấu & arc:* Huyền chuyển dần sang tân thời (`~19–20t`), mất lòng tôn kính cha; người cha phơi bày sự giả đạo đức.
+- *4. POV / trích lời trực tiếp:* Người kể dẫn montage nén thời gian rồi hạ giọng mở cliffhanger Tập 1 (`T042`: *lá thư không ngày, không tên, không chữ ký*).
+- *5. Bàn giao `06`/`06b` & nguồn WAV:* `1` file mới `ep01-full-rework-2027-01-02/` (`T039`, `-18.0 LUFS`) + `14` tái dùng `locked-2026-12-27/` *(chuẩn hóa toàn bộ `-18.0 LUFS` khi mix `vidkit`)*; `BGM-37` chỉ `T036–T037`, tắt hẳn từ `T041`; `SFX-126` điểm 3h, `SFX-150` quạt bà Hai.
+- **Diễn xuất:** Hài khô đúng `T036–T040`, dứt hẳn đùa ở `T041`, hạ giọng thấp `T042` nối mượt sang `SCR-04` (`EP01_FULL_HOOK_NEXT`).
+- **Âm thanh / nhịp cảnh:** Phố Hà Nội chuyển mùa, xe kéo, đồng hồ điểm 3h, mẹ dắt con qua cổng, rồi giữ yên sau `T042` chuyển vào `SCR-04`.
 
-**`T035.902`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[measured]` · ghi chú gốc: *Chuyển cảnh văn học*) -> `voice/locked-2026-12-27/NGUOI_DAN/T035.902_NGUOI_DAN_9ed4243bb62e.wav`
+**`T035.902`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[measured]` · ghi chú `05`: *Chuyển cảnh văn học* · tái dùng `locked-12-27` · `9.040 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T035.902_NGUOI_DAN_9ed4243bb62e.wav`
 ```text
 [measured] Mùa nắng qua. Mùa mưa tới. Chiếc quần trắng đi qua cổng nhà hết lần này đến lần khác… cho đến khi không ai còn ngoái nhìn nó nữa.
 ```
 
-**`T036`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[brisk]` · ghi chú gốc: *Kể, hài nhẹ*) -> `voice/locked-2026-12-27/NGUOI_DAN/T036_NGUOI_DAN_92856d519d01.wav`
+**`T036`** (`NGƯỜI DẪN` · nghỉ 0,55 s · `[brisk slight]` · ghi chú `05`: *Hài nhẹ* · tái dùng `locked-12-27` · `11.120 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T036_NGUOI_DAN_92856d519d01.wav`
 ```text
 [brisk slight] Chinh phục được cái quần trắng, Huyền kết bạn với mấy cô nhà giàu đặc tân thời. Nay chụp ảnh, mai rửa phim, sáng hiệu thợ may, trưa đàn ca, chiều chợ phiên, tối đáp lễ bạn mới.
 ```
 
-**`T036.01`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[dryly]` · ghi chú gốc: *Trào phúng*) -> `voice/locked-2026-12-27/NGUOI_DAN/T036.01_NGUOI_DAN_a873c2bc605b.wav`
+**`T036.01`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[dryly]` · tái dùng `locked-12-27` · `5.840 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T036.01_NGUOI_DAN_a873c2bc605b.wav`
 ```text
 [dryly] Không bao lâu, em đã hết nữ hạnh, nữ công để trở nên một gái tân thời ghê gớm.
 ```
 
-**`T037.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T037.901_NGUOI_DAN_52e0771056c8.wav`
+**`T037.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú `05`: *Tả cảnh* · tái dùng `locked-12-27` · `3.440 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T037.901_NGUOI_DAN_52e0771056c8.wav`
 ```text
 Huyền khựng lại nửa nhịp… rồi cô ngẩng đầu lên.
 ```
 
-**`T037`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[sober]` · ghi chú gốc: *Sắc lạnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T037_NGUOI_DAN_c39346adfa26.wav`
+**`T037`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[sober]` · tái dùng `locked-12-27` · `21.120 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T037_NGUOI_DAN_c39346adfa26.wav`
 ```text
 [sober] Trước những lời công kích của phái cổ, Huyền lại càng hóa ra kiêu ngạo, càng thêm tự tín. Bởi những tiếng lãng mạn, hư hỏng mà người ta buộc cho cô, thực chẳng có nghĩa lý gì. Cô chưa phải lòng một ai, vẫn còn trinh trắng. Những lời khuyên răn chỉ khiến cô thêm ác cảm. Ít lâu sau, người ta cũng đành để mặc Huyền tự do, mặc thích vẫy vùng.
 ```
 
-**`T038.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T038.901_NGUOI_DAN_a77b60ddb133.wav`
+**`T038.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[low tone]` · ghi chú `05`: *Tả cảnh* · tái dùng `locked-12-27` · `6.960 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T038.901_NGUOI_DAN_a77b60ddb133.wav`
 ```text
 [low tone] Ba giờ đêm, cha say, xe kéo đưa về tới cổng. Trong nhà, mẹ vẫn chờ bên mâm cơm đã nguội.
 ```
 
-**`T038`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[dryly]` · ghi chú gốc: *Trầm, lạnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T038_NGUOI_DAN_f2411b17905c.wav`
+**`T038`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[dryly]` · ghi chú `05`: *Hài khô* · tái dùng `locked-12-27` · `15.360 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T038_NGUOI_DAN_f2411b17905c.wav`
 ```text
 [dryly] Trong khi Huyền ngày một tân thời, cha cô cũng bỗng dưng thay đổi cả tâm tính. Xưa kia đạo đức bao nhiêu, bây giờ đâm ra chơi bời bấy nhiêu. Thường đêm nào cũng đến ba giờ sáng mới về. Không hiểu cờ bạc hay trai gái, có khi là đủ cả com-bô.
 ```
 
-**`T038.01`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[quietly, weary] → [flatly]` · ghi chú gốc: *Đời, xót*) -> `voice/locked-2026-12-27/NGUOI_DAN/T038.01_NGUOI_DAN_3b7994ad7596.wav`
+**`T038.01`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[quietly, weary] → [flatly]` · tái dùng `locked-12-27` · `9.680 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T038.01_NGUOI_DAN_3b7994ad7596.wav`
 ```text
 [quietly, weary] Mẹ Huyền tủi thân khóc lóc, người sút dần, mặt hốc hác. Bề ngoài gia đình vẫn yên vui. [flatly] Bên trong, cái thế trận đã đổ sụp từ lâu.
 ```
 
-**`T039.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T039.901_NGUOI_DAN_62037a8124bb.wav`
+**`T039.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú `05`: *Tả cảnh* · tái dùng `locked-12-27` · `4.880 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T039.901_NGUOI_DAN_62037a8124bb.wav`
 ```text
 Cha đưa người vợ bé bụng lùm lùm vào nhà. Mẹ sững lại ở ngưỡng cửa.
 ```
 
-**`T039`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[sarcastic] → [wryly]` · ghi chú gốc: *Sắc lạnh, mỉa*) -> `voice/locked-2026-12-27/NGUOI_DAN/T039_NGUOI_DAN_16b85c263194.wav`
+**`T039`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[dryly]` · mới `ep01-full` · `18.800 s` · `-18.0 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/T039_NGUOI_DAN.wav`
 ```text
-[sarcastic] Rồi một hôm, cha Huyền thú nhận đã trót ăn nằm với một chị ả đào, nay người ta có mang. Sau vài trận cãi cọ với vợ, ông oanh liệt rước cô vợ bé về nhà. [wryly] Thật cũng lạ đời. Người từng mắng con gái mặc quần trắng là đồ đĩ, nay lại đường hoàng đưa vợ lẽ về sống chung. Hóa ra, trong căn nhà ấy, đạo đức cũng có hai bộ luật. Một dành cho con gái, một dành cho ông bố.
+[dryly] Rồi một hôm, cha Huyền thú nhận đã trót ăn nằm với một chị ả đào, nay người ta có mang. Sau vài trận cãi cọ với vợ, ông oanh liệt rước cô vợ bé về nhà. Thật cũng lạ đời. Người từng mắng con gái mặc quần trắng là đồ đĩ, nay lại đường hoàng đưa vợ lẽ về sống chung.
 ```
 
-**`T040.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[quietly]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T040.901_NGUOI_DAN_528f8b463b7a.wav`
+**`T040.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · ghi chú `05`: *Tả cảnh* · tái dùng `locked-12-27` · `8.880 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T040.901_NGUOI_DAN_528f8b463b7a.wav`
 ```text
 Mẹ dắt con nhỏ về quê. Huyền ở lại, đứng giữa sân nhìn theo. Sau cửa sổ, bà hai phe phẩy quạt. Cổng khép lại.
 ```
 
-**`T040`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[wryly] → [dryly]` · ghi chú gốc: *Tỉnh bơ, châm biếm sắc lạnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T040_NGUOI_DAN_e735e859207c.wav`
+**`T040`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[wryly] → [dryly]` · ghi chú `05`: *Hài khô* · tái dùng `locked-12-27` · `19.520 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T040_NGUOI_DAN_e735e859207c.wav`
 ```text
 [wryly] Mẹ Huyền không chịu nổi, dắt mấy đứa con nhỏ về quê. Cha cô thì mải mê với vợ bé. Cái nhà từng nổi trận lôi đình vì một chiếc quần trắng, giờ tan tác vì chính người đứng ra giữ gìn gia phong. [dryly] Nói theo cách bây giờ, tình hình hơi khê. Nhưng người gây ra chuyện thì có vẻ chẳng thấy khê chút nào.
 ```
 
-**`T041`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[low, steady]` · ghi chú gốc: *Trầm, chậm, bỏ hẳn giọng đùa*) -> `voice/locked-2026-12-27/NGUOI_DAN/T041_NGUOI_DAN_adb6aa4474b3.wav`
+**`T041`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[low, steady]` · tái dùng `locked-12-27` · `12.240 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T041_NGUOI_DAN_adb6aa4474b3.wav`
 ```text
 [low, steady] Còn Huyền, lại tân thời hơn một chút nữa. Tuổi xuân đang nảy nở mạnh mẽ, gia đình thì mỗi người một ngả. Cô đã mất lòng tôn kính cha… nhưng chưa biết phải đặt lòng tin vào đâu.
 ```
 
-**`T042.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[measured]` · ghi chú gốc: *CH-9 tả cảnh*) -> `voice/locked-2026-12-27/NGUOI_DAN/T042.901_NGUOI_DAN_d412c57624bd.wav`
+**`T042.901`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[measured]` · ghi chú `05`: *Tả cảnh* · tái dùng `locked-12-27` · `7.840 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T042.901_NGUOI_DAN_d412c57624bd.wav`
 ```text
 [measured] Huyền đứng lâu trước tủ kính Hàng Gai. Trong tủ là đôi giày cao gót đen. Bạn cười giục đi… cô vẫn chưa rời mắt.
 ```
 
-**`T042`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[low tone]` · ghi chú gốc: *Hook*) -> `voice/locked-2026-12-27/NGUOI_DAN/T042_NGUOI_DAN_dbf38a3e3aae.wav`
+**`T042`** (`NGƯỜI DẪN` · nghỉ 0,85 s · `[low tone]` · ghi chú `05`: *Lá thư trong hộp gương lược* · tái dùng `locked-12-27` · `8.640 s` · *chuẩn hóa `-18.0 LUFS` khi mix `vidkit`*) -> `voice/locked-2026-12-27/NGUOI_DAN/T042_NGUOI_DAN_dbf38a3e3aae.wav`
 ```text
 [low tone] Và đúng lúc ấy, trong hộp gương lược của Huyền xuất hiện một lá thư kỳ quái. Không ngày… không tên người nhận… không chữ ký.
+```
+
+### Đóng gói Tập 1 (`SCR-04`) & Cầu nối Tập 2 (`EP02-OPEN`) · `SERIES_EP01_FULL.md` (`3` câu · đồng bộ `2027-01-02`)
+- **Nguồn:** [`SERIES_EP01_FULL.md`](SERIES_EP01_FULL.md) · `BGM-49` · cả `3` clip đã gen tại `voice/ep01-full-rework-2027-01-02/` (`-18.0 LUFS`, `STT 1.0`).
+
+**`EP01_FULL_HOOK_NEXT`** (`NGƯỜI DẪN` · nghỉ 1,00 s · `[measured] → [sober]` · *SCR-04 · 1.00–8.50 s+ · nối sang Tập 2* · mới `ep01-full` · `10.960 s` · `-18.0 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/EP01_FULL_HOOK_NEXT_NGUOI_DAN.wav`
+```text
+[measured] Lá thư không ngày, không tên, không chữ ký. Kẻ lén đặt nó vào hộp gương lược của Huyền… [sober] lại chính là người vẫn âm thầm bước qua cổng nhà từ những tháng trước.
+```
+
+**`EP01_FULL_CTA`** (`NGƯỜI DẪN` · đuôi `BGM-49` tới `20.0 s` · `[warmly]` · *SCR-04 · sau HOOK_NEXT · CTA cuối Tập 1* · mới `ep01-full` · `7.120 s` · `-18.0 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/EP01_FULL_CTA_NGUOI_DAN.wav`
+```text
+[warmly] Ở lại cùng Văn Vở Nổi Loạn — để xem người anh họ đứng đắn ấy sắp giữ gìn Huyền, hay trở thành vết nứt đầu tiên.
+```
+
+**`EP02_BRIDGE`** (`NGƯỜI DẪN` · nghỉ 0,65 s · `[measured]` · *EP02-OPEN · sau thẻ tựa `SCR-01` Tập 2 · nối vào `T042.902`* · mới `ep01-full` · `10.000 s` · `-18.0 LUFS` · `TP -1.8`) -> `voice/ep01-full-rework-2027-01-02/EP02_BRIDGE_NGUOI_DAN.wav`
+```text
+[measured] Sau khi bị cha mắng vì chiếc quần trắng và thấy ông rước vợ bé về nhà, Huyền không còn tin ai nữa — cho tới chiều một người anh họ ôm sách cũ bước vào cổng.
 ```
 
 ### `SC-04` — Người anh họ · `T042.902–T054`
@@ -4245,6 +4422,18 @@ Một hành động của Kim? Hay một lời hứa của Tân? Và nếu ngoà
 | Hàng rào diễn xuất (`Common` + `AMN-16`) | `check_voice_acting.py --profile amn16` + kiểm Python đủ `785` câu | **WARN (`0` fail)** (`2026-12-29`) | **`608/785` (`77.5%`)**, **`126` câu đa tag (`0` `< 12` từ)**, **`43` tag duy nhất** (`14` đã test STT + `29` mới phủ `100%` `§5b`; **`[sad]=0`**, **`[sighs]=0`**). *(`13` vai thực dùng trong tập này nằm trong bảng tổng `voices.json` `19` giọng thật / `27` nhãn vai dùng cho `06b`.)* |
 | Sàng STT & phát âm ngoại ngữ | Whisper local / Scribe STT sau khi gen | Chưa chạy | Ưu tiên kiểm `29` tag mới + `T099` (`ăng-tre-nê`), `T137.04`, `T161`, `T205.01`, `T230.005`, `T231`, `T248.002` |
 | Nghe thật `1×` (`Voice Quality Gate`) | Tai Owner | **Pending** | Máy không thay thế tai người; chờ Owner duyệt `Scratch A/B` (`§5b`) |
+
+
+### 5.0b. Cập nhật đồng bộ **`EP01_FULL` (`SC-01 → SC-03.01` + `3` câu đóng gói · `2027-01-02`)**
+| Hạng mục | Số lượng | Nguồn WAV | Thời lượng VO đo thật | Ghi chú chuẩn hóa & STT |
+| :--- | ---: | :--- | ---: | :--- |
+| **`ep01-full-rework-2027-01-02/`** | **`74`** (`71` `T` + `3` đóng gói) | ElevenLabs native `eleven_v4` (`similarity_boost=0.78`) | **`477.134 s`** (`07:57.13`) | `78` lần gọi (`2` retry: `T004.01`, `T021.08.16`→`1.0`); **`2,995` credits delta** theo `manifest.json` (`58,957 → 61,952`; *tổng nếu gồm cả lượt thử ngoài manifest trước đó là `3,458`*); **`STT 0` lỗi thật** (`T004.01` chỉ khác cách ghi `1930`↔`một chín ba mươi`); `[-18.2, -17.8] LUFS`, `TP ≤ -1.7 dBTP` |
+| **`sc01-regen-2026-12-29/`** *(tái dùng)* | **`4`** | `T009`, `T009.01`, `T009.025`, `T009.026.901` | `23.440 s` | *Bắt buộc chuẩn hóa `-18.0 LUFS` khi mix `vidkit`* |
+| **`sc02-regen-2026-12-30/`** *(tái dùng)* | **`3`** | `T016`, `T020.04`, `T025.02` *(đã bỏ `T024.07`)* | `30.320 s` | *Trùng thời lượng bản `locked/NGUOI_DAN/`, khác SHA — trỏ thẳng `sc02-regen-2026-12-30/`; chuẩn hóa `-18.0 LUFS` khi mix `vidkit`* |
+| **`locked-2026-12-27/`** *(tái dùng)* | **`57`** | Giữ nguyên con trỏ cũ `§4` (`SC-01`: `13`, `SC-02`: `12`, `SC-03`: `18`, `SC-03.01`: `14`) | `411.520 s` | *Bắt buộc chuẩn hóa `-18.0 LUFS` khi mix `vidkit`* |
+| **Tổng `EP01_FULL` (`SC-01..SC-03.01`)** | **`135` `T` + `3` đóng gói = `138`** | `74` mới + `64` tái dùng | **`914.334 s` (`135` `T`) + `28.080 s` (`3` đóng gói) = `942.414 s` VO** | Nghỉ khóa `84.50 s` + `GIỮ HÌNH` `147.50 s` (`38` block) · **`13` mã cũ đã bỏ:** `T024.01`, `T024.03–T024.07`, `T034.02–T034.04`, `T034.04.901`, `T034.09–T034.11` · **`43` mã mới thêm** (`T005.04–07`, `T010.001–002`, `T016.01`, `T021.03–T021.08.28`, `T021.09`, `T035.02.1`, và `EP01_FULL_HOOK_NEXT`/`EP01_FULL_CTA`/`EP02_BRIDGE` ngoài `135` `T`) |
+
+- **Quy tắc mix `vidkit` (`EP01_FULL`):** **chuẩn hóa toàn bộ `138` clip** (`74` mới + `64` tái dùng) về **`-18.0 LUFS`** trước khi ghép `BGM`/`SFX`; **không** dùng `BGM-57` (Gen Z) trong Tập 1 đầy đủ. Ghi chú chênh nhỏ từ `64` tái dùng: trên đĩa `sc02-regen-2026-12-30/` giữ **`3`** câu còn trong `05_SCRIPT.md` (`T016`, `T020.04`, `T025.02`, do `T024.07` đã cắt) và `locked-2026-12-27/` giữ **`57`** câu (`4 + 3 + 57 = 64`).
 
 ### 5b. Danh sách `Scratch A/B` phân tầng (`33` take · phủ `100%` `29/29` tag mới, `5/5` nhóm tag, `K2`, `T001` trích lời, `stability` cực trị & `atempo` A/B)
 
