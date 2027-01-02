@@ -12,7 +12,7 @@ State only what the owner confirmed; do not fill gaps with assumptions.
 ## Who and where
 
 - The owner (`Nathan Tran`, the user in chat) runs the project alone (solo project). The owner approves every gate and every Tier C item (Clarify C7).
-- This repository is used for project management of the channel: plans, decisions, research and checklists. It also holds the media of each video (images, clips, voice, the final cut) in its video folder, each file under 50 MiB (D-028).
+- This repository is used for project management of the channel: plans, decisions, research and checklists. Heavy video media stays outside Git (Google Drive / local master), tracked via `media-manifest.json` SHA256 (D-253, replacing the media-storage rule of D-028); only tiny binary exceptions (`Docs/Resources/Fonts/`, `tools/vidkit/tests/regression/golden/`, `brand-kit/` `<= 25 MiB/niche`, and temporary `visual-references/`) stay in Git.
 - The owner's method is in [Docs/Project-Process](../../Docs/Project-Process/Guide/Thinking%20New%20project.md) (Clarify, Discover, De-risk, Plan, Implement, Validate).
 
 ## Why the project exists

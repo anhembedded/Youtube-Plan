@@ -245,3 +245,48 @@ Docs/Niches/*/Research/*/godot_bench/build/
 
 # preview of each beat folder, made by `video-storyboard --previews` (D-188)
 Docs/Niches/*/Videos/*/produce/*/scenes/*/preview.png
+
+# D-253: stop committing new heavy media; store off-Git (Google Drive / local) + media-manifest.json SHA256
+# Exceptions kept in Git: Docs/Resources/Fonts/, tools/vidkit/tests/regression/golden/,
+# Docs/Niches/*/Channel/brand-kit/ (<= 25 MiB/niche), and visual-references/ (temporary pending Drive/compression)
+Docs/Niches/*/Videos/**/*.mp4
+Docs/Niches/*/Videos/**/*.mkv
+Docs/Niches/*/Videos/**/*.mov
+Docs/Niches/*/Videos/**/*.webm
+Docs/Niches/*/Videos/**/*.avi
+Docs/Niches/*/Videos/**/*.wav
+Docs/Niches/*/Videos/**/*.mp3
+Docs/Niches/*/Videos/**/*.m4a
+Docs/Niches/*/Videos/**/*.flac
+Docs/Resources/Audio/**/*.mp4
+Docs/Resources/Audio/**/*.mkv
+Docs/Resources/Audio/**/*.mov
+Docs/Resources/Audio/**/*.webm
+Docs/Resources/Audio/**/*.avi
+Docs/Resources/Audio/**/*.wav
+Docs/Resources/Audio/**/*.mp3
+Docs/Resources/Audio/**/*.m4a
+Docs/Resources/Audio/**/*.flac
+Docs/Niches/*/Videos/**/images/
+Docs/Niches/*/Videos/**/assets/
+Docs/Niches/*/Videos/**/owner-review/
+Docs/Niches/*/Videos/**/final/
+Docs/Niches/*/Videos/**/plates_rendered/
+Docs/Niches/*/Videos/**/*.pdf
+Docs/Niches/*/Evidence/**/images/
+Docs/Niches/*/Evidence/**/assets/
+Docs/Niches/*/Evidence/**/owner-review/
+Docs/Niches/*/Evidence/**/final/
+Docs/Niches/*/Evidence/**/plates_rendered/
+Docs/Niches/*/Evidence/**/*.pdf
+**/Evidence/**/images/
+**/Evidence/**/assets/
+**/Evidence/**/owner-review/
+**/Evidence/**/final/
+**/Evidence/**/plates_rendered/
+**/Evidence/**/*.pdf
+!Docs/Niches/*/Videos/**/media-manifest.json
+!Docs/Niches/*/Videos/**/build-manifest*.json
+!Docs/Resources/Audio/**/media-manifest.json
+!Docs/Niches/*/Evidence/**/media-manifest.json
+!**/Evidence/**/media-manifest.json

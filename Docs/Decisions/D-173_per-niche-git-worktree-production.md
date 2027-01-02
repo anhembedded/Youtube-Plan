@@ -21,8 +21,9 @@
 
 1. **Mỗi ngách đang sản xuất có 1 Git Worktree + nhánh riêng:**
    - Ví dụ cho `AMN-8`: worktree `../Youtube-Plan-amn8` trên nhánh `wip/amn8` (tương tự `wip/amn13`, `wip/amn14` khi cần sản xuất độc lập).
-2. **Commit thường xuyên theo từng bước nhỏ đã kiểm chứng trong worktree:**
-   - Sau mỗi bước nhỏ đạt kết quả (cập nhật proposal/spec, tạo nhóm asset `< 50 MiB` theo `D-028`, nâng cấp/kiểm thử cảnh hoặc sửa `vidkit` cho ngách), commit ngay vào nhánh `wip/<niche>` của worktree đó để có điểm phục hồi rõ ràng.
+2. **Commit thường xuyên theo từng bước nhỏ đã kiểm chứng trong worktree (không commit media nặng mới theo `D-253`):**
+   - Sau mỗi bước nhỏ đạt kết quả (cập nhật proposal/spec, cập nhật `media-manifest.json` SHA256 theo [`D-253`](D-253_stop-committing-heavy-media-in-git.md) thay cho việc commit asset nhị phân theo `D-028` cũ, nâng cấp/kiểm thử cảnh hoặc sửa `vidkit` cho ngách), commit ngay vào nhánh `wip/<niche>` của worktree đó để có điểm phục hồi rõ ràng.
+   - Trên Windows, các thư mục media master nằm ngoài Git được nối vào worktree qua **directory junction** tương tự cách nối `node_modules` ở mục 4 để không nhân bản tệp nặng và không đưa media vào Git.
 3. **Nhịp hợp nhất về `main`:**
    - Chỉ merge trực tiếp về `main` (không mở Pull Request) **khi hoàn thành cả video** hoặc **khi owner yêu cầu merge**.
    - Các thay đổi quy chuẩn/tài liệu cấp toàn dự án không gắn riêng một video đang làm dở vẫn có thể commit thẳng lên `main`.

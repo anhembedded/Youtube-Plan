@@ -302,12 +302,21 @@ def check_backbone():
             except ValueError as e:
                 fail(mp_rel, f"build manifest is not valid JSON: {e}")
                 continue
+            mm_path = os.path.join(os.path.dirname(mp), "media-manifest.json")
+            media_archived = False
+            if os.path.exists(mm_path):
+                try:
+                    media_archived = json.loads(open(mm_path, encoding="utf-8").read()).get("status") == "archived"
+                except (OSError, ValueError):
+                    media_archived = False
             if mp in kit_manifests:
                 # D-083: the manifest of a vidkit build (video-make): every input it names exists and is as it was built (a text input may have either line ending)
+                # D-253: if a sibling media-manifest.json has status == "archived", skip existence check on missing off-Git inputs
                 for key, inp in man.get("inputs", {}).items():
                     f = inp.get("file") or ""
                     if not f or not os.path.exists(os.path.join(ROOT, f)):
-                        fail(mp_rel, f"vidkit build manifest input '{key}' is missing in the repository: {f}")
+                        if not media_archived:
+                            fail(mp_rel, f"vidkit build manifest input '{key}' is missing in the repository: {f}")
                     elif inp.get("sha256_12") not in (text_sha12_variants(f) if f.endswith((".srt", ".json", ".md")) else {file_sha12(f)}):
                         fail(mp_rel, f"input '{key}' ({f}) changed after this build: run video-make again, then review the new cut (D-056)")
                 continue
@@ -325,7 +334,8 @@ def check_backbone():
             for key in ("voice", "subtitles"):
                 inp = man["inputs"].get(key, {})
                 if not inp.get("file") or not os.path.exists(os.path.join(ROOT, inp["file"])):
-                    fail(mp_rel, f"build manifest input '{key}' is missing in the repository: {inp.get('file')}")
+                    if not media_archived:
+                        fail(mp_rel, f"build manifest input '{key}' is missing in the repository: {inp.get('file')}")
                 elif inp.get("sha256_12") not in (text_sha12_variants(inp["file"]) if inp["file"].endswith(".srt") else {file_sha12(inp["file"])}):
                     fail(mp_rel, f"input '{key}' ({inp['file']}) changed after this build: build again (D-056)")
         if os.path.exists(pp_path):

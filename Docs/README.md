@@ -516,6 +516,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-250 | [Đạo diễn âm thanh riêng cho đoạn truyện tranh động](Decisions/D-250_comic-sound-direction.md) | D-248, TASK-043 | Accepted (Owner) | 2026-12-22 |
 | D-251 | [Thiết kế lại triết lý dựng phim user-end của `vidkit` theo mô hình NLE-native (`OPT-B`)](Decisions/D-251_vidkit-editor-intuition-redesign.md) | EPIC-057, `Editor-Intuition-Audit.md` | Accepted (Owner: *"ok B"*) | 2026-12-30 |
 | D-252 | [Chuẩn đóng gói Series (`CH-10`), `BP-07`, `PRO-026` & Full Score `stem-v3` cho *Làm Đĩ* (`AMN-16`)](Decisions/D-252_amn16-series-packaging-and-literary-cinema-standards.md) | AMN-16, CH-10, BP-07, PRO-026 | Accepted (Owner) | 2027-01-01 |
+| D-253 | [Dừng commit media nặng mới vào Git; chuyển sang Google Drive/local + `media-manifest.json` SHA256 (Phương án A)](Decisions/D-253_stop-committing-heavy-media-in-git.md) | Toàn dự án, D-028, D-056, D-173 | Accepted (Owner) | 2027-01-02 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.

@@ -2,7 +2,7 @@
 
 **Scope:** AMN-8, mọi video từ video 06; video 01 đến 05 giữ nguyên
 **Date:** 2026-11-11
-**Status:** Accepted; thay phần "lưu video trong repo" của [D-028](D-028_store-videos-and-assistant-final-edit.md) cho video từ 06 (phần còn lại của D-028 vẫn đúng: phụ đề làm từ file giọng của owner, trợ lý dựng bản cuối)
+**Status:** Accepted; thay phần "lưu video trong repo" của [D-028](D-028_store-videos-and-assistant-final-edit.md) cho video từ 06 (phần còn lại của D-028 vẫn đúng: phụ đề làm từ file giọng của owner, trợ lý dựng bản cuối); mở rộng ra toàn dự án (mọi ngách, mọi media nặng mới) bởi [D-253](D-253_stop-committing-heavy-media-in-git.md) từ ngày 2027-01-02
 **Decided by:** The owner hỏi: *"trong ngách này, mình ko push video, nhưng có thể xây cơ chế build local ko? script build? tl ko code"* (chat, 2026-11-11); sau khi trợ lý đề xuất, owner trả lời: *"đồng ý, làm đi. 2 vẫn có thể gửi file qua chat"* (chat, 2026-11-11), đồng ý với phương án trợ lý đề xuất: để nguyên video 01 đến 05, áp dụng từ video 06, vẫn gửi file qua chat.
 
 | Label | Meaning |
