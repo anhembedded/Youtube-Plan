@@ -401,6 +401,8 @@
 
 #### Delta Tập 1 (`2027-01-02`) — `3` cụm bối cảnh MỚI (`8` ảnh sẵn sàng Owner gen) & `5` dòng giảng đạo cũ loại khỏi timeline
 
+> **Owner duyệt 2027-01-02 (ghi đè tuổi + take):** 8 khung `SC02-NEW` đã gen xong, QA độc lập PASS 3 / Minor 5 / Major 0 và owner duyệt. Tuổi Huyền trong cụm này chốt **15 tuổi** vì an toàn chính sách YouTube, ghi đè khóa ~6–7t ghi trong bảng/prompt bên dưới; bố cục điện ảnh 4 lớp chiều sâu. Take duyệt: `SC02-NEW-01a-v4.png`, `01b-v4`, `01c-v5`, `02a-v4`, `02b-v6`, `02c-v6`, `03a-v5` (buồng tối biểu tượng chiếu trống + bóng cha), `03b-v4`. Master trên Drive `AMN-16_lam-di-masters/takes-sc01-20-current-2026-12-29/sc02`; đăng ký `VA-2009`–`VA-2016` trong `asset-register.md`.
+
 - **Loại khỏi timeline Tập 1 (giữ nguyên file ảnh trên đĩa, KHÔNG xóa):** `5` dòng giảng đạo cũ đã rút khỏi `05_SCRIPT.md` ngày `2027-01-02` → gỡ các nhịp tương ứng trong `subframes/SC02-05.md`:
   - `T024.01` → `SC02-KF10b` (`VIDKIT_REFRAME`, 0 file riêng)
   - `T024.03` → `SC02-KF10e` (`SC02-KF10e.png`)
